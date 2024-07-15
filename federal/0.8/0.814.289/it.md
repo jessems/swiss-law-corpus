@@ -4,26 +4,22 @@ sr: "0.814.289"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242"
 title: "Convenzione internazionale del 29 novembre 1969 sull'intervento in alto mare in caso di sinistri che causino o possano causare inquinamento da idrocarburi (con All.)"
 lang: "it"
-version: "2017-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20170712/it/xml/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20170712-it-xml-2.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20240716/it/xml/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20240716-it-xml-5.xml"
 format: "akn"
 ---
 
 0.814.289
 
-[^1]ro Traduzione
+RU **1988** 1242; FF **1986** II 541
+
+Traduzione
 
 Convenzione internazionale<br>sull’intervento in alto mare in caso di sinistri <br>che causino o possano causare <br>inquinamento da idrocarburi
 
-Conclusa a Bruxelles il 29 novembre 1969
+Conclusa a Bruxelles il 29 novembre 1969<br>Approvata dall’Assemblea federale il 9 marzo 1987[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987<br>Entrata in vigore per la Svizzera il 14 marzo 1988
 
-Approvata dall’Assemblea federale il 9 marzo 1987[^2]
-
-Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987
-
-Entrata in vigore per la Svizzera il 14 marzo 1988
-
-(Stato 12 luglio 2017)
+(Stato 16 luglio 2024)
 
 Gli Stati parti della presente Convenzione,
 
@@ -166,7 +162,7 @@ Il Segretario generale dell’Organizzazione:
 
 ###### Art. XVI
 
-Non appena la presente Convenzione sarà entrata in vigore, il Segretario generale dell’Organizzazione ne trasmetterà il testo al Segretario delle Nazioni Unite per la realizzazione e la pubblicazione ai sensi dell’articolo 102 della Carta delle Nazioni Unite[^3].
+Non appena la presente Convenzione sarà entrata in vigore, il Segretario generale dell’Organizzazione ne trasmetterà il testo al Segretario delle Nazioni Unite per la realizzazione e la pubblicazione ai sensi dell’articolo 102 della Carta delle Nazioni Unite[^2].
 
 ###### Art. XVII
 
@@ -212,7 +208,7 @@ A meno che le Parti interessate non convengano altrimenti, la procedura di conci
 
 ###### Art. 5
 
-<sup>1.</sup> Salvo diverso accordo fra le Parti, la Commissione di conciliazione fissa il <br>proprio regolamento interno, e, in ogni caso, le procedure devono essere quelle del contraddittorio. Per quanto attiene all’inchiesta, la Commissione, a meno che non decida altrimenti all’unanimità, si uniforma alle disposizioni contenute nel Titolo III della Convenzione dell’Aja del 18 ottobre 1907[^4] per la composizione pacifica delle controversie internazionali.
+<sup>1.</sup> Salvo diverso accordo fra le Parti, la Commissione di conciliazione fissa il <br>proprio regolamento interno, e, in ogni caso, le procedure devono essere quelle del contraddittorio. Per quanto attiene all’inchiesta, la Commissione, a meno che non decida altrimenti all’unanimità, si uniforma alle disposizioni contenute nel Titolo III della Convenzione dell’Aja del 18 ottobre 1907[^3] per la composizione pacifica delle controversie internazionali.
 
 <sup>2.</sup> Le Parti sono rappresentate presso la Commissione di conciliazione da agenti aventi il compito di servire da intermediari fra le Parti. Ogni Parte può, inoltre, farsi assistere da consiglieri e da esperti da lei nominati a tale scopo e chiedere che venga ascoltata ogni persona la cui testimonianza possa apparirle utile.
 
@@ -302,9 +298,9 @@ Le Parti facilitano i lavori del tribunale; a tal fine, conformemente alla loro 
 
 <sup>2.</sup> Ogni controversia che potrebbe sorgere fra le Parti circa l’interpretazione o l’esecuzione della sentenza può essere sottoposta dalla Parte più diligente al giudizio del tribunale che l’ha pronunziata o, ove quest’ultimo non possa essere investito, verrà sottoposto al giudizio di un altro tribunale costituito a tale scopo allo stesso modo del primo.
 
-Campo d'applicazione il 12 luglio 2017
+Campo d’applicazione il 16 luglio 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 21 novembre | 2011 A | 19 febbraio | 2012 |
 | Angola | 4 ottobre | 2001 A | 2 gennaio | 2002 |
@@ -321,7 +317,7 @@ Campo d'applicazione il 12 luglio 2017
 | Cile | 28 febbraio | 1995 A | 29 maggio | 1995 |
 | Cina | 23 febbraio | 1990 A | 24 maggio | 1990 |
 | [tab]Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
-| Congo (Kinshasa) | 19 maggio | 2014 A | 19 maggio | 2014 |
+| Congo (Kinshasa) | 19 maggio | 2014 A | 17 agosto | 2014 |
 | Côte d'Ivoire | 8 gennaio | 1988 | 7 aprile | 1988 |
 | Croazia | 27 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba | 5 maggio | 1976 A | 3 agosto | 1976 |
@@ -361,7 +357,7 @@ Campo d'applicazione il 12 luglio 2017
 | Montenegro | 3 giugno | 2006 S | 3 giugno | 2006 |
 | Namibia | 12 marzo | 2004 A | 10 giugno | 2004 |
 | Nicaragua | 15 novembre | 1994 A | 13 febbraio | 1995 |
-| Nigeria | 27 febbraio | 2004 A | 24 maggio | 2004 |
+| Nigeria | 24 febbraio | 2004 A | 24 maggio | 2004 |
 | Norvegia | 12 luglio | 1972 A | 6 maggio | 1975 |
 | Nuova Zelanda | 26 marzo | 1975 A | 6 maggio | 1975 |
 | Oman | 24 gennaio | 1985 A | 24 aprile | 1985 |
@@ -393,6 +389,7 @@ Campo d'applicazione il 12 luglio 2017
 | Saint Kitts e Nevis | 7 ottobre | 2004 A | 5 gennaio | 2005 |
 | Saint Lucia | 20 maggio | 2004 A | 18 maggio | 2004 |
 | Saint Vincent e Grenadine | 12 maggio | 1999 A | 10 agosto | 1999 |
+| San Marino | 19 aprile | 2021 A | 18 luglio | 2021 |
 | Senegal | 27 marzo | 1972 A | 6 maggio | 1975 |
 | Serbia | 27 aprile | 1992 S | 3 maggio | 1976 |
 | Siria | 6 febbraio | 1975 A | 6 maggio | 1975 |
@@ -400,7 +397,7 @@ Campo d'applicazione il 12 luglio 2017
 | Spagna | 8 novembre | 1973 | 6 maggio | 1975 |
 | Sri Lanka | 12 aprile | 1983 A | 11 luglio | 1983 |
 | Stati Uniti d’America <sup>b</sup> <sup>c</sup> | 21 febbraio | 1975 | 6 maggio | 1975 |
-| Commonwealth delle Isole Marianne Settentrionali | 4 novembre | 1986 | 4 novembre | 1986 |
+| Commonwealth delle <br> Isole Marianne Settentrionali | 4 novembre | 1986 | 4 novembre | 1986 |
 | Guam | 9 settembre | 1975 | 6 maggio | 1975 |
 | Portorico | 9 settembre | 1975 | 6 maggio | 1975 |
 | Samoa Americane | 9 settembre | 1975 | 6 maggio | 1975 |
@@ -416,24 +413,9 @@ Campo d'applicazione il 12 luglio 2017
 | Tunisia | 4 maggio | 1976 A | 2 agosto | 1976 |
 | Ucraina | 3 gennaio | 1994 S | 21 dicembre | 1991 |
 | Vanuatu | 14 settembre | 1992 A | 13 dicembre | 1992 |
-| Yemen (Sana'a) | 6 marzo | 1979 A | 4 giugno | 1979 |
-| * | Dichiarazione, vedi qui appresso. |  |  |  |
+| Yemen | 6 marzo | 1979 A | 4 giugno | 1979 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nel RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 6 mag. 1975 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Il processo di retrocessione progressivo della Zona del Canale a Panama, convenuto nel 1977 tra gli Stati Uniti d’America e il Panama, è terminato il 31 dicembre 1999. A partire da questa data il Panama esercita la piena sovranità sul territorio della Zona del Canale e sul Canale stesso.<sup>c</sup> Le risoluzioni n. 683 (1990) e 956 (1994) del Consiglio di sicurezza dell’ONU hanno posto fine al regime americano di amministrazione fiduciaria delle Isole del Pacifico come segue: per le Isole Marshall, il 21 ott. 1986, per la Micronesia, il 3 nov. 1986 e per Palau, il <br>1° ott. 1984. |  |  |  |  |
 
-- <sup>a</sup> Dal 6 mag. 1975 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
-- <sup>b</sup> Il processo di retrocessione progressivo della Zona del Canale a Panama, convenuto nel 1977 tra gli Stati Uniti d’America e il Panama, è terminato il 31 dicembre 1999. A partire da questa data il Panama esercita la piena sovranità sul territorio della Zona del Canale e sul Canale stesso.
-- <sup>c</sup> Le risoluzioni n. 683 (1990) e 956 (1994) del Consiglio di sicurezza dell’ONU hanno posto fine al regime americano di amministrazione fiduciaria delle Isole del Pacifico come segue: per le Isole Marshall, il 21 ottobre 1986, per la Micronesia, il 3 novembre 1986 e per Palau, il 1° ottobre 1984.
-
-Dichiarazioni
-
-**Australia**
-
-L’Australia rammenta la dichiarazione fatta dalla sua delegazione durante la Conferenza internazionale del 1973 sull’inquinamento marino:
-
-- «L’Australia è convinta che nessuno Stato rivierasco si asterrà dal prendere provvedimenti che potessero essere necessari per proteggere le zone sottostanti alla sua giurisdizione da gravi danni all’ambiente. È inoltre del parere che il diritto internazionale consuetudinario riconosca allo Stato rivierasco il diritto d’intervenire in alto mare per proteggere le zone sottostanti alla sua giurisdizione.»
-
-Con la partecipazione alla convenzione, l’Australia si dichiara convinta di poter prendere in ogni momento, per proteggere le zone e le risorse naturali sottostanti alla sua giurisdizione, provvedimenti consentiti giusta il diritto internazionale consuetudinario e conformi alla convenzione.
-
-[^1]: RU 1988 1242; FF 1986 II 541
-[^2]: Art. 1 cpv. 1 lett. a DF del 9 mar. 1987 (RU 1988 1240).
-[^3]: RS 0.120
-[^4]: RS 0.193.212
+[^1]: Art. 1 cpv. 1 lett. a DF del 9 mar. 1987 (RU 1988 1240).
+[^2]: RS 0.120
+[^3]: RS 0.193.212

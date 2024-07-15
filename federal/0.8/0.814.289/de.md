@@ -4,20 +4,22 @@ sr: "0.814.289"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242"
 title: "Internationales Übereinkommen vom 29. November 1969 über Massnahmen auf Hoher See bei Ölverschmutzungsunfällen (mit Anlage)"
 lang: "de"
-version: "2017-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20170712/de/xml/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20170712-de-xml-2.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20240716/de/xml/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20240716-de-xml-5.xml"
 format: "akn"
 ---
 
 0.814.289
 
-[^1]as Übersetzung
+AS **1988** 1242; BBl **1986** II 717
+
+Übersetzung
 
 Internationales Übereinkommen <br>über Massnahmen auf Hoher See <br>bei Ölverschmutzungsunfällen
 
-Abgeschlossen in Brüssel am 29. November 1969 <br>Von der Bundesversammlung genehmigt am 9. März 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 14. März 1988
+Abgeschlossen in Brüssel am 29. November 1969 <br>Von der Bundesversammlung genehmigt am 9. März 1987[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 12. Juli 2017)
+(Stand am 16. Juli 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -46,7 +48,7 @@ Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende Bede
   - a) mit der See verbundene Tätigkeiten in Küsten‑, Hafen‑ oder Mündungsgebieten einschliesslich der Fischerei, soweit sie ein wesentliches Mittel zum Lebensunterhalt der betroffenen Personen darstellen;
   - b) touristische Anziehungspunkte in dem betroffenen Gebiet;
   - c) die Gesundheit der Küstenbevölkerung und das Wohl des betroffenen Gebiets einschliesslich der Erhaltung der lebenden Schätze des Meeres sowie der Tier‑ und Pflanzenwelt;
-- 5. «Organisation» bedeutet die Zwischenstaatliche Beratende Seeschifffahrts-<br> Organisation[^3].
+- 5. «Organisation» bedeutet die Zwischenstaatliche Beratende Seeschifffahrts-<br> Organisation[^2].
 
 ###### Art. III
 
@@ -153,7 +155,7 @@ Soweit nicht ausdrücklich etwas anderes bestimmt ist, beeinträchtigt dieses Ü
 
 ###### Art. XVI
 
-Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Generalsekretär der <br>Organisation dem Sekretariat der Vereinten Nationen den Wortlaut des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^4].
+Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Generalsekretär der <br>Organisation dem Sekretariat der Vereinten Nationen den Wortlaut des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^3].
 
 ###### Art. XVII
 
@@ -199,7 +201,7 @@ Sofern die betroffenen Vertragsparteien nicht etwas anderes beschliessen, wird d
 
 ###### Art. 5
 
-<sup>1.</sup> Sofern nicht die Parteien etwas anderes vereinbaren, bestimmt die Vergleichskommission ihr Verfahren selbst; dieses muss in allen Fällen kontradiktorisch sein. Bei der Untersuchung richtet sich die Kommission, sofern sie nicht einstimmig etwas anderes beschliesst, nach Kapitel III des Haager Abkommens vom 18. Oktober 1907[^5] zur friedlichen Regelung internationaler Streitfälle.
+<sup>1.</sup> Sofern nicht die Parteien etwas anderes vereinbaren, bestimmt die Vergleichskommission ihr Verfahren selbst; dieses muss in allen Fällen kontradiktorisch sein. Bei der Untersuchung richtet sich die Kommission, sofern sie nicht einstimmig etwas anderes beschliesst, nach Kapitel III des Haager Abkommens vom 18. Oktober 1907[^4] zur friedlichen Regelung internationaler Streitfälle.
 
 <sup>2.</sup> Die Parteien werden vor der Vergleichskommission durch Beauftragte vertreten, welche die Aufgabe haben, als Mittelspersonen zwischen den Parteien und der Kommission tätig zu sein. Jede Partei kann auch den Beistand von Beratern und Sachverständigen in Anspruch nehmen, die sie zu diesem Zweck ernannt hat, und kann die Vernehmung aller Personen verlangen, deren Aussage sie für nützlich hält.
 
@@ -287,9 +289,9 @@ Ein nach dieser Anlage errichtetes Schiedsgericht gibt sich seine Verfahrensordn
 
 <sup>2.</sup> Jede Streitigkeit zwischen den Parteien über die Auslegung und Vollstreckung des Schiedsspruchs kann von jeder Partei dem Gericht, das den Spruch gefällt hat, oder, wenn es nicht zur Verfügung steht, einem anderen auf dieselbe Weise wie das ursprüngliche Gericht für diesen Zweck errichteten Gericht zur Entscheidung vorgelegt werden.
 
-Geltungsbereich am 12. Juli 2017
+Geltungsbereich am 16. Juli 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 3. Februar | 1989 B | 4. Mai | 1989 |
 | Algerien | 21. November | 2011 B | 19. Februar | 2012 |
@@ -306,7 +308,7 @@ Geltungsbereich am 12. Juli 2017
 | Bulgarien | 2. November | 1983 B | 31. Januar | 1984 |
 | Chile | 28. Februar | 1995 B | 29. Mai | 1995 |
 | China | 23. Februar | 1990 B | 24. Mai | 1990 |
-| [tab]Hongkong<sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
+| [tab]Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
 | Côte d’Ivoire | 8. Januar | 1988 | 7. April | 1988 |
 | Dänemark | 18. Dezember | 1970 U | 6. Mai | 1975 |
 | Deutschland | 7. Mai | 1975 | 5. August | 1975 |
@@ -331,7 +333,7 @@ Geltungsbereich am 12. Juli 2017
 | Jemen | 6. März | 1979 B | 4. Juni | 1979 |
 | Kamerun | 14. Mai | 1984 | 12. August | 1984 |
 | Katar | 2. Juni | 1988 B | 31. August | 1988 |
-| Kongo (Kinshasa) | 19. Mai | 2014 B | 19. Mai | 2014 |
+| Kongo (Kinshasa) | 19. Mai | 2014 B | 17. August | 2014 |
 | Kroatien | 27. Juli | 1992 N | 8. Oktober | 1991 |
 | Kuba | 5. Mai | 1976 B | 3. August | 1976 |
 | Kuwait | 2. April | 1981 B | 1. Juli | 1981 |
@@ -353,7 +355,7 @@ Geltungsbereich am 12. Juli 2017
 | Curaçao | 19. September | 1975 | 18. Dezember | 1975 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 19. September | 1975 | 18. Dezember | 1975 |
 | Sint Maarten | 19. September | 1975 | 18. Dezember | 1975 |
-| Nigeria | 27. Februar | 2004 B | 24. Mai | 2004 |
+| Nigeria | 24. Februar | 2004 B | 24. Mai | 2004 |
 | Norwegen | 12. Juli | 1972 B | 6. Mai | 1975 |
 | Oman | 24. Januar | 1985 B | 24. April | 1985 |
 | Pakistan | 13. Januar | 1995 B | 13. April | 1995 |
@@ -362,6 +364,7 @@ Geltungsbereich am 12. Juli 2017
 | Polen | 1. Juni | 1976 | 30. August | 1976 |
 | Portugal | 15. Februar | 1980 | 15. Mai | 1980 |
 | Russland | 30. Dezember | 1974 B | 6. Mai | 1975 |
+| San Marino | 19. April | 2021 B | 18. Juli | 2021 |
 | Schweden | 8. Februar | 1973 | 6. Mai | 1975 |
 | Schweiz | 15. Dezember | 1987 | 14. März | 1988 |
 | Senegal | 27. März | 1972 B | 6. Mai | 1975 |
@@ -386,7 +389,7 @@ Geltungsbereich am 12. Juli 2017
 | Vereinigte Staaten <sup>b</sup> <sup>c</sup> | 21. Februar | 1974 | 6. Mai | 1975 |
 | Amerikanische Jungferninseln | 9. September | 1986 | 6. Mai | 1975 |
 | Amerikanisch Samoa | 9. September | 1986 | 6. Mai | 1975 |
-| Commonwealth der Nördlichen Marianen | 4. November | 1986 | 4. November | 1986 |
+| Commonwealth der <br> Nördlichen Marianen | 4. November | 1986 | 4. November | 1986 |
 | Guam | 9. September | 1986 | 6. Mai | 1975 |
 | Puerto Rico | 9. September | 1986 | 6. Mai | 1975 |
 | Vereinigtes Königreich | 12. Januar | 1971 | 6. Mai | 1975 |
@@ -402,20 +405,9 @@ Geltungsbereich am 12. Juli 2017
 | Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 8. September | 1982 | 8. September | 1982 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 8. September | 1982 | 8. September | 1982 |
 | Turks- und Caicosinseln | 8. September | 1982 | 8. September | 1982 |
-| * Vorbehalte und Erklärungen siehe hiernach.<sup>a</sup> Vom 6. Mai 1975 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Der im Jahre 1977 zwischen den Vereinigten Staaten von Amerika und Panama vereinbarte schrittweise Rückgabeprozess der Kanalzone an Panama wurde am 31. Dezember 1999 abgeschlossen. Ab diesem Datum übt Panama die vollständige Hoheitsgewalt über die Kanalzone und den Kanal aus.<sup>c</sup> Mittels Resolutionen des UNO Sicherheitsrats Nr. 683 (1990) und 956 (1994) ist die treuhänderische Verwaltung der Pazifik-Inseln unter amerikanischer Verwaltung wie folgt aufgehoben worden: Marshall-Inseln mit Wirkung vom 21. Oktober 1986, für Mikronesien am 3. November 1986 und Palau am 1. Oktober 1984. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 6. Mai 1975 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Der im Jahre 1977 zwischen den Vereinigten Staaten von Amerika und Panama vereinbarte schrittweise Rückgabeprozess der Kanalzone an Panama wurde am 31. Dezember 1999 abgeschlossen. Ab diesem Datum übt Panama die vollständige Hoheitsgewalt über die Kanalzone und den Kanal aus.<sup>c</sup> Mittels Resolutionen des UNO Sicherheitsrats Nr. 683 (1990) und 956 (1994) ist die treuhänderische Verwaltung der Pazifik-Inseln unter amerikanischer Verwaltung wie folgt aufgehoben worden: Marshall-Inseln mit Wirkung vom 21. Oktober 1986, für Mikronesien am 3. November 1986 und Palau am 1. Oktober 1984. |  |  |  |  |
 
-Erklärung
-
-**Australien**
-
-Australien erinnert an die Erklärung der australischen Delegation auf der Internationalen Konferenz von 1973 über Meeresverschmutzung, die wie folgt lautete:
-
-«Australien vertritt die Auffassung, dass kein Küstenstaat es unterlassen würde, alle notwendigen Massnahmen zum Schutz von Gebieten unter seiner Hoheitsgewalt vor ernsthaften Umweltschäden zu ergreifen, sowie die Auffassung, dass dieses Recht eines Küstenstaats, zum Schutz von Gebieten unter seiner Hoheitsgewalt auf der Hohen See tätig zu werden, nach dem Völkergewohnheitsrecht anerkannt ist.»
-
-Zu dem Zeitpunkt, zu dem Australien Vertragspartei des Übereinkommens wird, erklärt es, dass es nach seiner Auffassung weiterhin Massnahmen zum Schutz von Gebieten und Naturschätzen unter seiner Hoheitsgewalt treffen kann, die nach dem Völkergewohnheitsrecht zulässig sind und mit dem Übereinkommen in Einklang stehen.
-
-[^1]: AS 1988 1242; BBl 1986 II 717
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 9. März 1987 (AS 1988 1240).
-[^3]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschifffahrts‑Organisation».
-[^4]: SR 0.120
-[^5]: SR 0.193.212
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 9. März 1987 (AS 1988 1240).
+[^2]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschifffahrts‑Organisation».
+[^3]: SR 0.120
+[^4]: SR 0.193.212
