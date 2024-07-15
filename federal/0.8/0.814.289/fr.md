@@ -4,8 +4,8 @@ sr: "0.814.289"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242"
 title: "Convention internationale du 29 novembre 1969 sur l'intervention en haute mer en cas d'accident entraînant ou pouvant entraîner une pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2017-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20170712/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20170712-fr-xml-2.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20240716/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20240716-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,17 +17,11 @@ Texte original
 
 Convention internationale<br>sur l’intervention en haute mer en cas d’accident entraînant ou pouvant entraîner une pollution par les hydrocarbures
 
-Conclue à Bruxelles le 29 novembre 1969
+Conclue à Bruxelles le 29 novembre 1969<br>Approuvée par l’Assemblée fédérale le 9 mars 1987[^1]<br>Instrument de ratification déposé par la Suisse le 15 décembre 1987<br>Entrée en vigueur pour la Suisse le 14 mars 1988
 
-Approuvée par l’Assemblée fédérale le 9 mars 1987[^1]
+(État le 16 juillet 2024)
 
-Instrument de ratification déposé par la Suisse le 15 décembre 1987
-
-Entrée en vigueur pour la Suisse le 14 mars 1988
-
-(Etat le 12 juillet 2017)
-
-Les Etats parties à la présente Convention,
+Les États parties à la présente Convention,
 
 conscients de la nécessité de protéger les intérêts de leurs populations contre les graves conséquences d’un accident de mer entraînant un risque de pollution de la mer et du littoral par les hydrocarbures,
 
@@ -39,7 +33,7 @@ sont convenus de ce qui suit:
 
 <sup>1.</sup> Les Parties à la présente Convention peuvent prendre en haute mer les mesures nécessaires pour prévenir, atténuer ou éliminer les dangers graves et imminents que présentent pour leurs côtes ou intérêts connexes une pollution ou une menace de pollution des eaux de la mer par les hydrocarbures à la suite d’un accident de mer ou des actions afférentes à un tel accident, susceptibles selon toute vraisemblance d’avoir des conséquences dommageables très importantes.
 
-<sup>2.</sup> Toutefois, aucune mesure ne sera prise en vertu de la présente Convention à l’encontre des bâtiments de guerre ou d’autres navires appartenant à un Etat ou exploités par lui et affectés exclusivement, à l’époque considérée, à un service gouvernemental non commercial.
+<sup>2.</sup> Toutefois, aucune mesure ne sera prise en vertu de la présente Convention à l’encontre des bâtiments de guerre ou d’autres navires appartenant à un État ou exploités par lui et affectés exclusivement, à l’époque considérée, à un service gouvernemental non commercial.
 
 ###### Art. II
 
@@ -52,7 +46,7 @@ Aux fins de la présente Convention:
   - b. de tout engin flottant, à l’exception des installations ou autres dispositifs utilisés pour l’exploration du fond des mers, des océans et de leur sous‑sol ou l’exploitation de leurs ressources;
 - 3. l’expression «hydrocarbures» s’entend du pétrole brut, du fuel‑oil, de l’huile diesel et de l’huile de graissage;
 - 4.
-  l’expression «intérêts connexes» s’entend des intérêts d’un Etat riverain directement affectés ou menacés par l’accident de mer et qui ont trait notamment:
+  l’expression «intérêts connexes» s’entend des intérêts d’un État riverain directement affectés ou menacés par l’accident de mer et qui ont trait notamment:
   - a. aux activités maritimes, côtières, portuaires, ou d’estuaires y compris aux activités de pêcheries, constituant un moyen d’existence essentiel pour les intéressés;
   - b. à l’attrait touristique de la région considérée;
   - c. à la santé des populations riveraines et au bien‑être de la région considérée, y compris la conservation des ressources biologiques marines, de la faune et de la flore;
@@ -60,26 +54,26 @@ Aux fins de la présente Convention:
 
 ###### Art. III
 
-Le droit d’un Etat riverain de prendre des mesures, conformément à l’article premier, est exercé dans les conditions ci‑après:
+Le droit d’un État riverain de prendre des mesures, conformément à l’article premier, est exercé dans les conditions ci‑après:
 
-- a. avant de prendre des mesures, un Etat riverain consulte les autres Etats mis en cause par l’accident de mer, en particulier le ou les Etats du pavillon;
-- b. l’Etat riverain notifie sans délai les mesures envisagées aux personnes physiques ou morales qui sont connues de lui ou qui lui ont été signalées au cours des consultations comme ayant des intérêts qui pourraient vraisemblablement être compromis ou affectés par ces mesures. L’Etat riverain prend en considération les avis que ces personnes peuvent lui soumettre;
-- c. avant de prendre des mesures, l’Etat riverain peut procéder à la consultation d’experts indépendants qui seront choisis sur une liste tenue à jour par l’Organisation;
-- d. en cas d’urgence appelant des mesures immédiates, l’Etat riverain peut prendre les mesures rendues nécessaires par l’urgence sans notification ou consultations préalables ou sans poursuivre les consultations en cours;
-- e. l’Etat riverain, avant de prendre de telles mesures et au cours de leur exécution, s’emploie de son mieux à éviter tout risque pour les vies humaines et à apporter aux personnes en détresse toute l’aide dont elles peuvent avoir besoin, à ne pas entraver et à faciliter, dans les cas appropriés, le rapatriement des équipages des navires;
-- f. les mesures qui ont été prises en application de l’article premier doivent être notifiées sans délai aux Etats et aux personnes physiques ou morales intéressées qui sont connues, ainsi qu’au Secrétaire général de l’Organisation.
+- a. avant de prendre des mesures, un État riverain consulte les autres États mis en cause par l’accident de mer, en particulier le ou les États du pavillon;
+- b. l’État riverain notifie sans délai les mesures envisagées aux personnes physiques ou morales qui sont connues de lui ou qui lui ont été signalées au cours des consultations comme ayant des intérêts qui pourraient vraisemblablement être compromis ou affectés par ces mesures. L’État riverain prend en considération les avis que ces personnes peuvent lui soumettre;
+- c. avant de prendre des mesures, l’État riverain peut procéder à la consultation d’experts indépendants qui seront choisis sur une liste tenue à jour par l’Organisation;
+- d. en cas d’urgence appelant des mesures immédiates, l’État riverain peut prendre les mesures rendues nécessaires par l’urgence sans notification ou consultations préalables ou sans poursuivre les consultations en cours;
+- e. l’État riverain, avant de prendre de telles mesures et au cours de leur exécution, s’emploie de son mieux à éviter tout risque pour les vies humaines et à apporter aux personnes en détresse toute l’aide dont elles peuvent avoir besoin, à ne pas entraver et à faciliter, dans les cas appropriés, le rapatriement des équipages des navires;
+- f. les mesures qui ont été prises en application de l’article premier doivent être notifiées sans délai aux États et aux personnes physiques ou morales intéressées qui sont connues, ainsi qu’au Secrétaire général de l’Organisation.
 
 ###### Art. IV
 
 <sup>1.</sup> Sous le contrôle de l’Organisation, sera établie et tenue à jour la liste d’experts visée à l’article III de la présente Convention. L’Organisation édicte les règles appropriées à ce sujet et détermine les qualifications requises.
 
-<sup>2.</sup> Les Etats membres de l’Organisation et les Parties à la présente Convention peuvent soumettre des noms en vue de l’établissement de la liste. Les experts sont rétribués par les Etats ayant recours à eux en fonction des services rendus.
+<sup>2.</sup> Les États membres de l’Organisation et les Parties à la présente Convention peuvent soumettre des noms en vue de l’établissement de la liste. Les experts sont rétribués par les États ayant recours à eux en fonction des services rendus.
 
 ###### Art. V
 
-<sup>1.</sup> Les mesures d’intervention prises par l’Etat riverain conformément aux dispositions de l’article premier doivent être proportionnées aux dommages qu’il a effectivement subis ou dont il est menacé.
+<sup>1.</sup> Les mesures d’intervention prises par l’État riverain conformément aux dispositions de l’article premier doivent être proportionnées aux dommages qu’il a effectivement subis ou dont il est menacé.
 
-<sup>2.</sup> Ces mesures ne doivent pas aller au‑delà de celles que l’on peut raisonnablement considérer comme nécessaires pour atteindre le but mentionné à l’article premier, et elles doivent prendre fin dès que ce but a été atteint; elles ne doivent pas empiéter sans nécessité sur les droits et intérêts de l’Etat du pavillon, d’Etats tiers ou de toute autre personne physique ou morale intéressée.
+<sup>2.</sup> Ces mesures ne doivent pas aller au‑delà de celles que l’on peut raisonnablement considérer comme nécessaires pour atteindre le but mentionné à l’article premier, et elles doivent prendre fin dès que ce but a été atteint; elles ne doivent pas empiéter sans nécessité sur les droits et intérêts de l’État du pavillon, d’États tiers ou de toute autre personne physique ou morale intéressée.
 
 <sup>3.</sup>
 
@@ -109,27 +103,27 @@ Sauf disposition expresse contraire, rien dans la présente Convention ne modifi
 
 <sup>2.</sup>
 
-Les Etats membres de l’Organisation des Nations Unies, de l’une quelconque de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice peuvent devenir parties à la présente Convention par:
+Les États membres de l’Organisation des Nations Unies, de l’une quelconque de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice peuvent devenir parties à la présente Convention par:
 
 - a. signature sans réserve quant à la ratification, acceptation ou approbation;
-- b. signature sous réserve de ratification, acceptation ou approbation, suivie de ratification, acceptation ou approbation; ou
+- b. signature sous réserve de ratification, acceptation ou approbation, suivie de ratification, acceptation ou approbation, ou
 - c. adhésion.
 
 ###### Art. X
 
 <sup>1.</sup> La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt d’un instrument en bonne et due forme auprès de Secrétaire général de l’Organisation.
 
-<sup>2.</sup> Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déposé après l’entrée en vigueur d’un amendement à la présente Convention à l’égard de tous les Etats déjà parties à la Convention ou après l’accomplissement de toutes les mesures requises pour l’entrée en vigueur de l’amendement à l’égard desdits Etats, est réputé s’appliquer à la Convention modifiée par l’amendement.
+<sup>2.</sup> Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déposé après l’entrée en vigueur d’un amendement à la présente Convention à l’égard de tous les États déjà parties à la Convention ou après l’accomplissement de toutes les mesures requises pour l’entrée en vigueur de l’amendement à l’égard desdits États, est réputé s’appliquer à la Convention modifiée par l’amendement.
 
 ###### Art. XI
 
-<sup>1.</sup> La présente Convention entre en vigueur le quatre‑vingt‑dixième jour après la date à laquelle les gouvernements de quinze Etats soit l’ont signée sans réserve quant à la ratification, acceptation ou approbation, soit ont déposé un instrument de ratification, acceptation, approbation ou d’adhésion auprès du Secrétaire général de l’Organisation.
+<sup>1.</sup> La présente Convention entre en vigueur le quatre‑vingt‑dixième jour après la date à laquelle les gouvernements de quinze États soit l’ont signée sans réserve quant à la ratification, acceptation ou approbation, soit ont déposé un instrument de ratification, acceptation, approbation ou d’adhésion auprès du Secrétaire général de l’Organisation.
 
-<sup>2.</sup> Pour chacun des Etats qui ratifient, acceptent, approuvent la Convention ou y adhèrent ultérieurement, elle entre en vigueur le quatre‑vingt-dixième jour après le dépôt par cet Etat de l’instrument approprié.
+<sup>2.</sup> Pour chacun des États qui ratifient, acceptent, approuvent la Convention ou y adhèrent ultérieurement, elle entre en vigueur le quatre‑vingt-dixième jour après le dépôt par cet État de l’instrument approprié.
 
 ###### Art. XII
 
-<sup>1.</sup> La présente Convention peut être dénoncée par l’une quelconque des Parties à tout moment à compter de la date à laquelle la Convention entre en vigueur à l’égard de cet Etat.
+<sup>1.</sup> La présente Convention peut être dénoncée par l’une quelconque des Parties à tout moment à compter de la date à laquelle la Convention entre en vigueur à l’égard de cet État.
 
 <sup>2.</sup> La dénonciation s’effectue par le dépôt d’un instrument auprès du Secrétaire général de l’Organisation.
 
@@ -137,7 +131,7 @@ Les Etats membres de l’Organisation des Nations Unies, de l’une quelconque d
 
 ###### Art. XIII
 
-<sup>1.</sup> L’Organisation des Nations Unies lorsqu’elle assume la responsabilité de l’administration d’un territoire, ou tout Etat partie à la présente Convention chargé d’assurer les relations internationales d’un territoire, consulte dès que possible les autorités compétentes de ce territoire ou prend toute autre mesure appropriée pour lui étendre l’application de la présente Convention et peut, à tout moment, par notification écrite adressée au Secrétaire général de l’Organisation, faire connaître que cette extension a eu lieu.
+<sup>1.</sup> L’Organisation des Nations Unies lorsqu’elle assume la responsabilité de l’administration d’un territoire, ou tout État partie à la présente Convention chargé d’assurer les relations internationales d’un territoire, consulte dès que possible les autorités compétentes de ce territoire ou prend toute autre mesure appropriée pour lui étendre l’application de la présente Convention et peut, à tout moment, par notification écrite adressée au Secrétaire général de l’Organisation, faire connaître que cette extension a eu lieu.
 
 <sup>2.</sup> L’application de la présente Convention est étendue au territoire désigné dans la notification à partir de la date de réception de celle‑ci ou telle autre date qui serait indiquée.
 
@@ -149,7 +143,7 @@ Les Etats membres de l’Organisation des Nations Unies, de l’une quelconque d
 
 <sup>1.</sup> L’Organisation peut convoquer une Conférence ayant pour objet de reviser ou d’amender la présente Convention.
 
-<sup>2.</sup> L’Organisation convoque une conférence des Etats parties à la présente Convention ayant pour objet de reviser ou d’amender la présente Convention à la demande du tiers au moins des Parties.
+<sup>2.</sup> L’Organisation convoque une conférence des États parties à la présente Convention ayant pour objet de reviser ou d’amender la présente Convention à la demande du tiers au moins des Parties.
 
 ###### Art. XV
 
@@ -158,11 +152,11 @@ Les Etats membres de l’Organisation des Nations Unies, de l’une quelconque d
 <sup>2.</sup> Le Secrétaire général de l’Organisation
 
 - a.
-  informe tous les Etats qui ont signé la Convention ou y ont adhéré:
+  informe tous les États qui ont signé la Convention ou y ont adhéré:
   - i. de toute signature nouvelle ou dépôt d’instrument nouveau et de la date à laquelle cette signature ou ce dépôt sont intervenus;
   - ii. de tout dépôt d’instrument dénonçant la présente Convention et de la date à laquelle ce dépôt est intervenu;
   - iii. de l’extension à tout territoire de la présente Convention en vertu du paragraphe 1 de l’article XIII et de la cessation de toute extension susdite en vertu du paragraphe 4 du même article, en indiquant dans chaque cas la date à laquelle l’extension de la présente Convention a pris ou prendra fin;
-- b. transmet des copies conformes de la présente Convention à tous les Etats signataires de cette Convention et à tous les Etats qui y adhèrent.
+- b. transmet des copies conformes de la présente Convention à tous les États signataires de cette Convention et à tous les États qui y adhèrent.
 
 ###### Art. XVI
 
@@ -184,7 +178,7 @@ Annexe
 
 ###### Art. 1
 
-A moins que les Parties intéressées n’en conviennent autrement, la procédure de conciliation est organisée conformément aux dispositions du présent chapitre.
+À moins que les Parties intéressées n’en conviennent autrement, la procédure de conciliation est organisée conformément aux dispositions du présent chapitre.
 
 ###### Art. 2
 
@@ -192,11 +186,11 @@ A moins que les Parties intéressées n’en conviennent autrement, la procédur
 
 <sup>2.</sup> La demande de conciliation présentée par une Partie contient l’objet de la demande ainsi que toutes pièces justificatives à l’appui de son exposé du cas.
 
-<sup>3.</sup> Si une procédure a été engagée entre deux Parties, toute autre Partie dont les ressortissants ou les biens ont été affectés par les mesures considérées, ou qui, en sa qualité d’Etat riverain, a pris des mesures analogues, peut se joindre à la procédure de conciliation en en avisant par écrit les Parties qui sont engagées dans cette procédure, à moins qu’une de celles‑ci ne s’y oppose.
+<sup>3.</sup> Si une procédure a été engagée entre deux Parties, toute autre Partie dont les ressortissants ou les biens ont été affectés par les mesures considérées, ou qui, en sa qualité d’État riverain, a pris des mesures analogues, peut se joindre à la procédure de conciliation en en avisant par écrit les Parties qui sont engagées dans cette procédure, à moins qu’une de celles‑ci ne s’y oppose.
 
 ###### Art. 3
 
-<sup>1.</sup> La Commission de conciliation est composée de trois membres: un membre nommé par l’Etat riverain qui a pris les mesures d’intervention, un membre nommé par l’Etat dont relèvent les personnes ou les biens affectés par ces mesures, et un troisième membre, désigné d’un commun accord par les deux premiers, qui assume la présidence de la Commission.
+<sup>1.</sup> La Commission de conciliation est composée de trois membres: un membre nommé par l’État riverain qui a pris les mesures d’intervention, un membre nommé par l’État dont relèvent les personnes ou les biens affectés par ces mesures, et un troisième membre, désigné d’un commun accord par les deux premiers, qui assume la présidence de la Commission.
 
 <sup>2.</sup> Ces conciliateurs sont choisis sur une liste de personnes établie à l’avance selon la procédure fixée à l’article 4 ci‑dessous.
 
@@ -255,13 +249,13 @@ Les Parties au différend peuvent à tout moment de la procédure de conciliatio
 
 ###### Art. 13
 
-<sup>1.</sup> A moins que les Parties n’en disposent autrement, la procédure d’arbitrage est conduite conformément aux dispositions du présent chapitre.
+<sup>1.</sup> À moins que les Parties n’en disposent autrement, la procédure d’arbitrage est conduite conformément aux dispositions du présent chapitre.
 
 <sup>2.</sup> En cas d’échec de la conciliation, la demande d’arbitrage doit être présentée dans les 180 jours qui suivent cet échec.
 
 ###### Art. 14
 
-Le tribunal arbitral est composé de trois membres; un arbitre nommé par l’Etat riverain qui a pris les mesures d’intervention, un arbitre nommé par l’Etat dont relèvent les personnes ou les biens affectés par ces mesures, et un autre arbitre qui assume la présidence du tribunal désigné d’un commun accord par les deux premiers.
+Le tribunal arbitral est composé de trois membres; un arbitre nommé par l’État riverain qui a pris les mesures d’intervention, un arbitre nommé par l’État dont relèvent les personnes ou les biens affectés par ces mesures, et un autre arbitre qui assume la présidence du tribunal désigné d’un commun accord par les deux premiers.
 
 ###### Art. 15
 
@@ -277,7 +271,7 @@ Le tribunal arbitral est composé de trois membres; un arbitre nommé par l’Et
 
 ###### Art. 16
 
-Si une procédure a été engagée entre deux Parties, toute autre Partie dont les ressortissants ou les biens ont été affectés par les mesures considérées, ou qui, en sa qualité d’Etat riverain, a pris des mesures analogues, peut se joindre à la procédure d’arbitrage en avisant par écrit les Parties qui ont engagé cette procédure à moins que l’une de celles‑ci ne s’y oppose.
+Si une procédure a été engagée entre deux Parties, toute autre Partie dont les ressortissants ou les biens ont été affectés par les mesures considérées, ou qui, en sa qualité d’État riverain, a pris des mesures analogues, peut se joindre à la procédure d’arbitrage en avisant par écrit les Parties qui ont engagé cette procédure à moins que l’une de celles‑ci ne s’y oppose.
 
 ###### Art. 17
 
@@ -302,9 +296,9 @@ Les Parties facilitent les travaux du tribunal; à cette fin, conformément à l
 
 <sup>2.</sup> Tout différend qui pourrait surgir entre les Parties concernant l’interprétation et l’exécution de la sentence peut être soumis par la Partie la plus diligente au jugement du tribunal qui l’a rendue ou, si ce dernier ne peut en être saisi, d’un autre tribunal constitué à cet effet de la même manière que le premier.
 
-Champ d’application le 12 juillet 2017
+Champ d’application le 16 juillet 2024
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 1<sup>er</sup> juillet | 1986 A | 29 septembre | 1986 |
 | Algérie | 21 novembre | 2011 A | 19 février | 2012 |
@@ -322,22 +316,22 @@ Champ d’application le 12 juillet 2017
 | Cameroun | 14 mai | 1984 | 12 août | 1984 |
 | Chili | 28 février | 1995 A | 29 mai | 1995 |
 | Chine | 23 février | 1990 A | 24 mai | 1990 |
-| Hong Kong<sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| Congo (Kinshasa) | 19 mai | 2014 A | 19 mai | 2014 |
+| Hong Kong <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Congo (Kinshasa) | 19 mai | 2014 A | 17 août | 2014 |
 | Côte d’Ivoire | 8 janvier | 1988 | 7 avril | 1988 |
 | Croatie | 27 juillet | 1992 S | 8 octobre | 1991 |
 | Cuba | 5 mai | 1976 A | 3 août | 1976 |
 | Danemark | 18 décembre | 1970 Si | 6 mai | 1975 |
 | Djibouti | 1<sup>er</sup> mars | 1990 A | 30 mai | 1990 |
-| Egypte | 3 février | 1989 A | 4 mai | 1989 |
-| Emirats arabes unis | 15 décembre | 1983 A | 14 mars | 1984 |
-| Equateur | 23 décembre | 1976 A | 23 mars | 1977 |
+| Égypte | 3 février | 1989 A | 4 mai | 1989 |
+| Émirats arabes unis | 15 décembre | 1983 A | 14 mars | 1984 |
+| Équateur | 23 décembre | 1976 A | 23 mars | 1977 |
 | Espagne | 8 novembre | 1973 | 6 mai | 1975 |
 | Estonie | 16 mai | 2008 A | 14 août | 2008 |
-| Etats-Unis <sup>c</sup> <sup>d</sup> | 21 février | 1974 | 6 mai | 1975 |
-| Commonwealth des Iles Mariannes du Nord | 4 novembre | 1986 | 4 novembre | 1986 |
+| États-Unis <sup>b c</sup> | 21 février | 1974 | 6 mai | 1975 |
+| Commonwealth <br> des Îles Mariannes du Nord | 4 novembre | 1986 | 4 novembre | 1986 |
 | Guam | 9 septembre | 1975 | 6 mai | 1975 |
-| Iles Vierges américaines | 9 septembre | 1975 | 6 mai | 1975 |
+| Îles Vierges américaines | 9 septembre | 1975 | 6 mai | 1975 |
 | Porto Rico | 9 septembre | 1975 | 6 mai | 1975 |
 | Samoa américaines | 9 septembre | 1975 | 6 mai | 1975 |
 | Fidji | 15 août | 1972 A | 6 mai | 1975 |
@@ -348,7 +342,7 @@ Champ d’application le 12 juillet 2017
 | Ghana | 20 avril | 1978 | 19 juillet | 1978 |
 | Guinée équatoriale | 24 avril | 1996 A | 23 juillet | 1996 |
 | Guyana | 10 décembre | 1997 A | 10 mars | 1998 |
-| Iles Marshall | 16 octobre | 1995 A | 14 janvier | 1996 |
+| Îles Marshall | 16 octobre | 1995 A | 14 janvier | 1996 |
 | Inde | 16 juin | 2000 A | 14 septembre | 2000 |
 | Iran | 25 juillet | 1997 A | 23 octobre | 1997 |
 | Irlande | 21 août | 1980 | 19 novembre | 1980 |
@@ -368,7 +362,7 @@ Champ d’application le 12 juillet 2017
 | Monténégro | 3 juin | 2006 S | 3 juin | 2006 |
 | Namibie | 12 mars | 2004 A | 10 juin | 2004 |
 | Nicaragua | 15 novembre | 1994 A | 13 février | 1995 |
-| Nigéria | 27 février | 2004 A | 24 mai | 2004 |
+| Nigéria | 24 février | 2004 A | 24 mai | 2004 |
 | Norvège | 12 juillet | 1972 A | 6 mai | 1975 |
 | Nouvelle-Zélande | 26 mars | 1975 A | 6 mai | 1975 |
 | Oman | 24 janvier | 1985 A | 24 avril | 1985 |
@@ -388,18 +382,19 @@ Champ d’application le 12 juillet 2017
 | Akrotiri et Dhekelia | 8 septembre | 1982 | 8 septembre | 1982 |
 | Anguilla | 8 septembre | 1982 | 8 septembre | 1982 |
 | Bermudes | 19 septembre | 1980 | 1<sup>er</sup> décembre | 1980 |
-| Ile de Man | 27 juin | 1995 | 27 juin | 1995 |
-| Iles Cayman | 8 septembre | 1982 | 8 septembre | 1982 |
-| Iles Falkland et dépendances<br> (Géorgie du Sud et îles<br> Sandwich du Sud) | 8 septembre | 1982 | 8 septembre | 1982 |
-| Iles Pitcairn (Ducie, Oeno,<br> Henderson et Pitcairn) | 8 septembre | 1982 | 8 septembre | 1982 |
-| Iles Turques et Caïques | 8 septembre | 1982 | 8 septembre | 1982 |
-| Iles Vierges britanniques | 8 septembre | 1982 | 8 septembre | 1982 |
+| Île de Man | 27 juin | 1995 | 27 juin | 1995 |
+| Îles Cayman | 8 septembre | 1982 | 8 septembre | 1982 |
+| Îles Falkland et dépendances<br> (Géorgie du Sud et îles<br> Sandwich du Sud) | 8 septembre | 1982 | 8 septembre | 1982 |
+| Îles Pitcairn (Ducie, Oeno,<br> Henderson et Pitcairn) | 8 septembre | 1982 | 8 septembre | 1982 |
+| Îles Turques et Caïques | 8 septembre | 1982 | 8 septembre | 1982 |
+| Îles Vierges britanniques | 8 septembre | 1982 | 8 septembre | 1982 |
 | Montserrat | 8 septembre | 1982 | 8 septembre | 1982 |
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 8 septembre | 1982 | 8 septembre | 1982 |
 | Territoire antarctique britannique | 8 septembre | 1982 | 8 septembre | 1982 |
 | Russie | 30 décembre | 1974 A | 6 mai | 1975 |
 | Sainte-Lucie | 20 mai | 2004 A | 18 mai | 2004 |
 | Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 5 janvier | 2005 |
+| Saint-Marin | 19 avril | 2021 A | 18 juillet | 2021 |
 | Saint-Vincent-et-les Grenadines | 12 mai | 1999 A | 10 août | 1999 |
 | Sénégal | 27 mars | 1972 A | 6 mai | 1975 |
 | Serbie | 27 avril | 1992 S | 3 mai | 1976 |
@@ -416,21 +411,8 @@ Champ d’application le 12 juillet 2017
 | Tunisie | 4 mai | 1976 A | 2 août | 1976 |
 | Ukraine | 3 janvier | 1994 S | 21 décembre | 1991 |
 | Vanuatu | 14 septembre | 1992 A | 13 décembre | 1992 |
-| Yémen | 6 mars | 1979 A | 4 juin | 1976 |
-| <sup>*</sup> Déclaration, voir ci-après. |  |  |  |  |
-| <sup>a</sup>Du 6 mai 1975 au 30 juin 1997, la Conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup> Le procédé de rétrocession par étapes de la Zone du Canal du Panama convenu en 1977 entre les Etats-Unis d’Amérique et le Panama s’est achevé le 31 décembre 1999. A partir de cette date, le Panama exerce la pleine souveraineté sur la Zone du Canal et le Canal lui‑même. |  |  |  |  |
-| <sup>c</sup> Le régime des territoires sous tutelle américaine des Iles pacifiques a été terminé pour les les Marshall le 21 octobre 1986, pour la Micronésie le 3 novembre 1986 et pour Palaos, le 1<sup>er</sup> octobre 1984 par Résolutions du Conseil de sécurité de l’ONU n<sup>o</sup> 683 (1990) et 956 (1994). |  |  |  |  |
-
-Déclaration
-
-Australie
-
-L’Australie rappelle la déclaration faite comme suit par la délégation australienne lors de la Conférence internationale de 1973 sur la pollution des mers:
-
-- «L’Australie est convaincue qu’aucun Etat riverain ne s’abstiendrait de prendre les mesures qui pourraient être nécessaires pour protéger les zones relevant de sa juridiction de dommages graves au milieu. Le droit international coutumier reconnaît d’ailleurs, à son avis, à l’Etat riverain, le droit d’intervenir en haute mer pour protéger les zones relevant de sa juridiction.»
-
-Devenant Partie à la convention, l’Australie se déclare convaincue qu’elle peut toujours, pour protéger les zones et ressources relevant de sa juridiction, prendre des mesures qui sont permises en vertu de droit international coutumier et qui sont conformes à la convention.
+| Yémen | 6 mars | 1979 A | 4 juin | 1979 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 6 mai 1975 au 30 juin 1997, la Conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Le procédé de rétrocession par étapes de la Zone du Canal du Panama convenu en 1977 entre les États-Unis d’Amérique et le Panama s’est achevé le 31 décembre 1999. À partir de cette date, le Panama exerce la pleine souveraineté sur la Zone du Canal et le Canal lui‑même.<sup>c</sup> Le régime des territoires sous tutelle américaine des Îles pacifiques a été terminé pour les Îles Marshall le 21 octobre 1986, pour la Micronésie le 3 novembre 1986 et pour Palaos, le 1<sup>er</sup> octobre 1984 par Résolutions du Conseil de sécurité de l’ONU n<sup>o</sup> 683 (1990) et 956 (1994). |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a AF du 9 mars 1987 (RO 1988 1240)
 [^2]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
