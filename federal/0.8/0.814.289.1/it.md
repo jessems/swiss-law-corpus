@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocollo del 1973 del 2 novembre 1973 sull'intervento in alto mare in caso di inquinamento da sostanze diverse dagli idrocarburi (con All.)"
 lang: "it"
-version: "2017-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20170713/it/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20170713-it-xml-4.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20240716/it/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20240716-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo del 1973<br>sull’intervento in alto mare in caso di inquinamento<br
 
 Concluso a Londra il 2 novembre 1973<br>Approvato dall’Assemblea federale il 9 marzo 1987[^1]<br>Ratificato dalla Svizzera con strumento depositato il 15 dicembre 1987<br>Entrato in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 13 luglio 2017)
+(Stato 16 luglio 2024)
 
 Le Parti del presente Protocollo,
 
@@ -131,17 +131,13 @@ Il presente Protocollo viene redatto in un unico esemplare in lingua inglese, fr
 
 Fatto a Londra il 2 novembre 1973.
 
-(
-
-Seguono le firme
-
-)
+(Seguono le firme)
 
 Allegato
 
-Campo d’applicazione il 13 luglio 2017
+Campo d’applicazione il 16 luglio 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 21 novembre | 2011 A | 19 febbraio | 2012 |
 | Australia* | 7 novembre | 1983 A | 5 febbraio | 1984 |
@@ -202,8 +198,9 @@ Campo d’applicazione il 13 luglio 2017
 | Terra antartica britannica | 9 settembre | 1982 | 30 marzo | 1983 |
 | gruppo Pitcairn (Ducie, <br> Oeno, Henderson e Pitcairn) | 9 settembre | 1982 | 30 marzo | 1983 |
 | Russia | 30 dicembre | 1982 | 30 marzo | 1983 |
-| Saint Lucia | 20 maggio | 2004 A | 18 aprile | 2004 |
+| Saint Lucia | 20 maggio | 2004 A | 18 agosto | 2004 |
 | Saint Vincent e Grenadine | 12 maggio | 1999 A | 10 agosto | 1999 |
+| San Marino | 19 aprile | 2021 A | 18 luglio | 2021 |
 | Serbia | 31 ottobre | 1980 A | 30 marzo | 1983 |
 | Slovenia | 12 novembre | 1992 S | 25 giugno | 1991 |
 | Spagna | 14 marzo | 1994 A | 12 giugno | 1994 |
@@ -212,12 +209,12 @@ Campo d’applicazione il 13 luglio 2017
 | Svezia | 28 giugno | 1976 | 30 marzo | 1983 |
 | Svizzera | 15 dicembre | 1987 A | 14 marzo | 1988 |
 | Tanzania | 23 novembre | 2006 A | 21 febbraio | 2007 |
-| Togo | 10 ottobre | 2016 A | 8 gennaio | 2016 |
+| Togo | 10 ottobre | 2016 A | 8 gennaio | 2017 |
 | Tonga | 1° febbraio | 1996 A | 1° maggio | 1996 |
 | Tunisia | 4 maggio | 1976 A | 30 marzo | 1983 |
 | Vanuatu | 14 settembre | 1992 A | 13 dicembre | 1992 |
 | Yemen | 6 marzo | 1979 A | 30 marzo | 1983 |
-| <sup>*</sup> Riserve e dichiarazione, vedi qui appresso.<sup>a</sup> Dal 30 mar. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nel RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 30 mar. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: Art. 3 lett. b del DF del 9 mar. 1987 (RU 1988 1240).
 [^2]: RS 0.814.289
