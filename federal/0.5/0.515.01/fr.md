@@ -4,30 +4,24 @@ sr: "0.515.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/195_190_191"
 title: "Traité du 5 août 1963 interdisant les essais d'armes nucléaires dans l'atmosphère, dans l'espace cosmique et sous l'eau"
 lang: "fr"
-version: "2009-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/195_190_191/20091006/fr/xml/fedlex-data-admin-ch-eli-cc-1964-195_190_191-20091006-fr-xml-2.xml"
+version: "2024-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/195_190_191/20240717/fr/xml/fedlex-data-admin-ch-eli-cc-1964-195_190_191-20240717-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.515.01
 
-RO **1964** 190; FF **1963** II 601
+<sup></sup>RO **1964** 190; FF **1963** II 601
 
 Traduction
 
 Traité<br>interdisant les essais d’armes nucléaires dans l’atmosphère, dans l’espace cosmique et sous l’eau
 
-Conclu à Moscou le 5 août 1963
+Conclu à Moscou le 5 août 1963<br>Approuvé par l’Assemblée fédérale le 18 décembre 1963[^1]<br>Instrument de ratification déposé par la Suisse le 16 janvier 1964<br>Entré en vigueur pour la Suisse le 16 janvier 1964
 
-Approuvé par l’Assemblée fédérale le 18 décembre 1963[^1]
+(État le 17 juillet 2024)
 
-Instrument de ratification déposé par la Suisse le 16 janvier 1964
-
-Entré en vigueur pour la Suisse le 16 janvier 1964
-
-(Etat le 6 octobre 2009)
-
-Les Gouvernements des Etats‑Unis d’Amérique, du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord et de l’Union des Républiques socialistes soviétiques, <br>appelés ci‑après «parties originaires»,
+Les Gouvernements des États‑Unis d’Amérique, du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord et de l’Union des Républiques socialistes soviétiques, <br>appelés ci‑après «parties originaires»,
 
 proclamant que leur objectif principal est la réalisation, dans les délais les plus rapides, d’un accord portant sur un désarmement général et complet sous un contrôle international strict, conformément aux buts des Nations Unies, accord qui mettrait fin à la course aux armements et ferait cesser toute incitation à la production et aux expériences de tous genres d’armes, dont les armes nucléaires,
 
@@ -41,8 +35,8 @@ sont convenus de ce qui suit:
 
 Chacune des parties à ce traité s’engage à interdire, à empêcher et à s’abstenir de réaliser toute explosion expérimentale d’armes nucléaires, ou toute autre explosion nucléaire, en tout lieu situé sous sa juridiction ou son contrôle:
 
-- a. dans l’atmosphère, au‑delà de ses limites, y compris l’espace cosmique, ou sous l’eau, y compris les eaux territoriales ou la haute mer; ou
-- b. dans tout autre lieu si une telle explosion provoque la chute de déchets radioactifs en dehors des limites territoriales de l’Etat sous la juridiction ou le contrôle duquel a été réalisée l’explosion. Il est convenu à ce sujet que les stipulations de ce sous‑paragraphe ne préjugeront pas la conclusion d’un traité interdisant d’une façon permanente toutes les expériences nucléaires, y compris toutes les explosions souterraines, traité à la conclusion duquel les parties, ainsi qu’elles l’ont déclaré dans le préambule du présent traité, s’efforcent de parvenir.
+- a. dans l’atmosphère, au‑delà de ses limites, y compris l’espace cosmique, ou sous l’eau, y compris les eaux territoriales ou la haute mer, ou
+- b. dans tout autre lieu si une telle explosion provoque la chute de déchets radioactifs en dehors des limites territoriales de l’État sous la juridiction ou le contrôle duquel a été réalisée l’explosion. Il est convenu à ce sujet que les stipulations de ce sous‑paragraphe ne préjugeront pas la conclusion d’un traité interdisant d’une façon permanente toutes les expériences nucléaires, y compris toutes les explosions souterraines, traité à la conclusion duquel les parties, ainsi qu’elles l’ont déclaré dans le préambule du présent traité, s’efforcent de parvenir.
 
 <sup>2.</sup> Chacune des parties à ce traité s’engage de plus à s’abstenir de provoquer, d’encourager ou de participer de quelque manière que ce soit, à l’exécution de toute explosion expérimentale d’armes nucléaires, ou de toute autre explosion nucléaire, qui se déroulerait où que ce soit dans les lieux cités ci‑dessus ou qui aurait les conséquences mentionnées dans le par. 1 de cet article.
 
@@ -54,15 +48,15 @@ Chacune des parties à ce traité s’engage à interdire, à empêcher et à s�
 
 ###### Art. III
 
-<sup>1.</sup> Ce traité sera ouvert à la signature de tout Etat. Tout Etat qui n’aurait pas signé ce traité avant son entrée en vigueur, selon le par. 3 de cet article, pourra y adhérer à tout moment.
+<sup>1.</sup> Ce traité sera ouvert à la signature de tout État. Tout État qui n’aurait pas signé ce traité avant son entrée en vigueur, selon le par. 3 de cet article, pourra y adhérer à tout moment.
 
-<sup>2.</sup> Ce traité sera soumis à la ratification des Etats signataires. Les instruments de ratification et les instruments d’adhésion seront déposés auprès des Gouvernements des parties originaires – les Etats‑Unis d’Amérique, le Royaume‑Uni de Grande-Bretagne et d’Irlande du Nord et l’Union des Républiques socialistes soviétiques – qui sont, par le présent traité, désignés comme Gouvernements dépositaires.
+<sup>2.</sup> Ce traité sera soumis à la ratification des États signataires. Les instruments de ratification et les instruments d’adhésion seront déposés auprès des Gouvernements des parties originaires – les États‑Unis d’Amérique, le Royaume‑Uni de Grande-Bretagne et d’Irlande du Nord et l’Union des Républiques socialistes soviétiques – qui sont, par le présent traité, désignés comme Gouvernements dépositaires.
 
 <sup>3.</sup> Ce traité entrera en vigueur après sa ratification par toutes les parties originaires et après le dépôt de leurs instruments de ratification.
 
-<sup>4.</sup> Pour les Etats dont les instruments de ratification ou d’adhésion seront déposés ultérieurement à l’entrée en vigueur de ce traité, ce dernier entrera en vigueur à la date du dépôt de leurs instruments de ratification ou d’adhésion.
+<sup>4.</sup> Pour les États dont les instruments de ratification ou d’adhésion seront déposés ultérieurement à l’entrée en vigueur de ce traité, ce dernier entrera en vigueur à la date du dépôt de leurs instruments de ratification ou d’adhésion.
 
-<sup>5.</sup> Les Gouvernements dépositaires informeront rapidement tous les Etats signataires et adhérents de la date de chaque signature, de la date du dépôt de chaque instrument de ratification de ce traité et d’adhésion à celui‑ci, de la date de son entrée en vigueur et de la date de réception de toute demande visant des conférences ou d’autres communications.
+<sup>5.</sup> Les Gouvernements dépositaires informeront rapidement tous les États signataires et adhérents de la date de chaque signature, de la date du dépôt de chaque instrument de ratification de ce traité et d’adhésion à celui‑ci, de la date de son entrée en vigueur et de la date de réception de toute demande visant des conférences ou d’autres communications.
 
 <sup>6.</sup> Ce traité sera enregistré par les Gouvernements dépositaires conformément à l’art. 102 de la Charte des Nations Unies[^2].
 
@@ -74,7 +68,7 @@ Chaque partie, dans l’exercice de sa souveraineté nationale, aura le droit de
 
 ###### Art. V
 
-Ce traité, dont les textes anglais et russe font également foi, sera déposé dans les archives des Gouvernements dépositaires. Des copies dûment certifiées seront transmises par les Gouvernements dépositaires aux Gouvernements des Etats signataires et adhérents.
+Ce traité, dont les textes anglais et russe font également foi, sera déposé dans les archives des Gouvernements dépositaires. Des copies dûment certifiées seront transmises par les Gouvernements dépositaires aux Gouvernements des États signataires et adhérents.
 
 *En foi de quoi,* les soussignés, dûment autorisés, ont signé ce traité.
 
@@ -82,9 +76,9 @@ Fait à Moscou, en trois exemplaires, le cinq août mil neuf cent soixante-trois
 
 (Suivent les signatures)
 
-Champ d’application le 6 octobre 2009
+Champ d’application le 17 juillet 2024
 
-| Etats parties | Ratification<sup>a</sup> Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification <sup>a</sup><br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 12 mars | 1964 | 12 mars | 1964 |
 | Afrique du Sud | 10 octobre | 1963 A | 10 octobre | 1963 |
@@ -116,11 +110,12 @@ Champ d’application le 6 octobre 2009
 | Côte d’Ivoire | 5 février | 1965 | 5 février | 1965 |
 | Croatie | 12 juin | 1993 S | 8 octobre | 1991 |
 | Danemark | 15 janvier | 1964 | 15 janvier | 1964 |
-| Egypte | 10 janvier | 1964 | 10 janvier | 1964 |
+| Égypte | 10 janvier | 1964 | 10 janvier | 1964 |
 | El Salvador | 3 décembre | 1964 | 3 décembre | 1964 |
-| Equateur | 6 mai | 1964 | 6 mai | 1964 |
+| Équateur | 6 mai | 1964 | 6 mai | 1964 |
 | Espagne | 17 décembre | 1964 | 17 décembre | 1964 |
-| Etats-Unis | 10 octobre | 1963 | 10 octobre | 1963 |
+| Eswatini | 29 mai | 1969 A | 29 mai | 1969 |
+| États-Unis | 10 octobre | 1963 | 10 octobre | 1963 |
 | Fidji | 18 juillet | 1972 S | 10 octobre | 1970 |
 | Finlande | 9 janvier | 1964 | 9 janvier | 1964 |
 | Gabon | 20 février | 1964 | 20 février | 1964 |
@@ -139,10 +134,11 @@ Champ d’application le 6 octobre 2009
 | Islande | 29 avril | 1964 | 29 avril | 1964 |
 | Israël | 15 janvier | 1964 | 15 janvier | 1964 |
 | Italie | 10 décembre | 1964 | 10 décembre | 1964 |
+| Jamaïque | 22 novembre | 1991 | 22 novembre | 1991 |
 | Japon | 15 juin | 1964 | 15 juin | 1964 |
 | Jordanie | 29 mai | 1964 | 29 mai | 1964 |
 | Kenya | 10 juin | 1965 A | 10 juin | 1965 |
-| Koweït<sup>*</sup> | 20 mai | 1965 | 20 mai | 1965 |
+| Koweït* | 20 mai | 1965 | 20 mai | 1965 |
 | Laos | 10 février | 1965 | 10 février | 1965 |
 | Liban | 14 mai | 1965 | 14 mai | 1965 |
 | Libéria | 19 mai | 1964 | 19 mai | 1964 |
@@ -169,9 +165,11 @@ Champ d’application le 6 octobre 2009
 | Pakistan | 3 mars | 1988 | 3 mars | 1988 |
 | Panama | 24 février | 1966 | 24 février | 1966 |
 | Papouasie-Nouvelle-Guinée | 27 octobre | 1980 S | 16 septembre | 1975 |
-| Pays-Bas | 14 septembre | 1964 | 14 septembre | 1964 |
-| [tab]Antilles néerlandaises | 14 septembre | 1964 | 14 septembre | 1964 |
-| [tab]Aruba | 20 décembre | 1985 | 1<sup>er</sup> janvier | 1986 |
+| Pays-Bas* | 14 septembre | 1964 | 14 septembre | 1964 |
+| Aruba | 14 septembre | 1964 | 14 septembre | 1964 |
+| Curaçao | 14 septembre | 1964 | 14 septembre | 1964 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 14 septembre | 1964 | 14 septembre | 1964 |
+| Sint Maarten | 14 septembre | 1964 | 14 septembre | 1964 |
 | Pérou | 20 juillet | 1964 | 20 juillet | 1964 |
 | Philippines | 10 novembre | 1965 | 10 novembre | 1965 |
 | Pologne | 14 octobre | 1963 | 14 octobre | 1963 |
@@ -196,7 +194,6 @@ Champ d’application le 6 octobre 2009
 | Suède | 9 décembre | 1963 | 9 décembre | 1963 |
 | Suisse | 16 janvier | 1964 | 16 janvier | 1964 |
 | Suriname | 6 janvier | 1993 A | 6 janvier | 1993 |
-| Swaziland | 29 mai | 1969 A | 29 mai | 1969 |
 | Syrie | 1<sup>er</sup> juin | 1964 | 1<sup>er</sup> juin | 1964 |
 | Taiwan (Taipei chinois) | 18 mai | 1964 | 18 mai | 1964 |
 | Tanzanie | 6 février | 1964 | 6 février | 1964 |
@@ -212,8 +209,7 @@ Champ d’application le 6 octobre 2009
 | Venezuela | 22 février | 1965 | 22 février | 1965 |
 | Yémen | 1<sup>er</sup> juin | 1979 A | 1<sup>er</sup> juin | 1979 |
 | Zambie | 11 janvier | 1965 S | 24 octobre | 1964 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes pourront être obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Les instruments de ratification ou d’adhésion ou les déclarations de succession sont déposés auprès des Gouvernements des Etats-Unis, du Royaume-Uni et de la Fédération de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou de plusieurs des Gouvernements précités. Les dates figurant dans la présente liste sont celles qui sont relatives à la première ratification, adhésion ou déclaration de succession intervenue. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés sur les sites Internet des Gouvernements dépositaires du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (https://www.gov.uk/government/publications/treaty-banning-nuclear-weapon-tests-in-the-atmosphere-in-outer-space-and-under-water-moscow-581963) et des États-Unis d’Amérique (https://www.state.gov/limited-test-ban-treaty) – ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Les instruments de ratification ou d’adhésion ou les déclarations de succession sont déposés auprès des Gouvernements des États-Unis, du Royaume-Uni et de la Fédération de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou de plusieurs des Gouvernements précités. Les dates figurant dans la présente liste sont celles qui sont relatives à la première ratification, adhésion ou déclaration de succession intervenue. |  |  |  |  |
 
 [^1]: RO 1964 189
 [^2]: RS 0.120
