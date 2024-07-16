@@ -4,8 +4,8 @@ sr: "0.515.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/195_190_191"
 title: "Abkommen vom 5. August 1963 über das Verbot von Kernwaffenversuchen in der Luft, im Weltraum und unter Wasser"
 lang: "de"
-version: "2009-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/195_190_191/20091006/de/xml/fedlex-data-admin-ch-eli-cc-1964-195_190_191-20091006-de-xml-2.xml"
+version: "2024-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/195_190_191/20240717/de/xml/fedlex-data-admin-ch-eli-cc-1964-195_190_191-20240717-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen <br>über das Verbot von Kernwaffenversuchen <br>in der Luft, im Weltra
 
 Abgeschlossen in Moskau am 5. August 1963 <br>Von der Bundesversammlung genehmigt am 18. Dezember 1963[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Januar 1964 <br>In Kraft getreten für die Schweiz am 16. Januar 1964
 
-(Stand am 6. Oktober 2009)
+(Stand am 17. Juli 2024)
 
 Die Regierungen der Union der Sozialistischen Sowjetrepubliken, des Vereinigten Königreiches von Grossbritannien und Nordirland und der Vereinigten Staaten von Amerika, die im folgenden als die «Ursprünglichen Parteien» bezeichnet werden,
 
@@ -74,7 +74,7 @@ Geschehen in Moskau, in drei Exemplaren, am fünften August neunzehnhundertdreiu
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Oktober 2009
+Geltungsbereich am 17. Juli 2024
 
 | Vertragsstaaten | Ratifikation<sup>a</sup> <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -104,6 +104,7 @@ Geltungsbereich am 6. Oktober 2009
 | Dominikanische Republik | 3. Juni | 1964 | 3. Juni | 1964 |
 | Ecuador | 6. Mai | 1964 | 6. Mai | 1964 |
 | El Salvador | 3. Dezember | 1964 | 3. Dezember | 1964 |
+| Eswatini | 29. Mai | 1969 B | 29. Mai | 1969 |
 | Fidschi | 18. Juli | 1972 N | 10. Oktober | 1970 |
 | Finnland | 9. Januar | 1964 | 9. Januar | 1964 |
 | Gabun | 20. Februar | 1964 | 20. Februar | 1964 |
@@ -120,6 +121,7 @@ Geltungsbereich am 6. Oktober 2009
 | Island | 29. April | 1964 | 29. April | 1964 |
 | Israel | 15. Januar | 1964 | 15. Januar | 1964 |
 | Italien | 10. Dezember | 1964 | 10. Dezember | 1964 |
+| Jamaika | 22. November | 1991 | 22. November | 1991 |
 | Japan | 15. Juni | 1964 | 15. Juni | 1964 |
 | Jemen | 1. Juni | 1979 B | 1. Juni | 1979 |
 | Jordanien | 29. Mai | 1964 | 29. Mai | 1964 |
@@ -150,9 +152,11 @@ Geltungsbereich am 6. Oktober 2009
 | Nepal | 7. Oktober | 1964 | 7. Oktober | 1964 |
 | Neuseeland | 10. Oktober | 1963 | 10. Oktober | 1963 |
 | Nicaragua | 26. Januar | 1965 | 26. Januar | 1965 |
-| Niederlande | 14. September | 1964 | 14. September | 1964 |
-| [tab]Aruba | 20. Dezember | 1985 | 1. Januar | 1986 |
-| [tab]Niederländische Antillen | 14. September | 1964 | 14. September | 1964 |
+| Niederlande* | 14. September | 1964 | 14. September | 1964 |
+| Aruba | 14. September | 1964 | 14. September | 1964 |
+| Curaçao | 14. September | 1964 | 14. September | 1964 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 14. September | 1964 | 14. September | 1964 |
+| Sint Maarten | 14. September | 1964 | 14. September | 1964 |
 | Niger | 3. Juli | 1964 | 3. Juli | 1964 |
 | Nigeria | 17. Februar | 1967 | 17. Februar | 1967 |
 | Norwegen | 21. November | 1963 | 21. November | 1963 |
@@ -183,7 +187,6 @@ Geltungsbereich am 6. Oktober 2009
 | Südafrika | 10. Oktober | 1963 B | 10. Oktober | 1963 |
 | Sudan | 4. März | 1966 | 4. März | 1966 |
 | Suriname | 6. Januar | 1993 B | 6. Januar | 1993 |
-| Swasiland | 29. Mai | 1969 B | 29. Mai | 1969 |
 | Syrien | 1. Juni | 1964 | 1. Juni | 1964 |
 | Taiwan (Chinesisches Taipei) | 18. Mai | 1964 | 18. Mai | 1964 |
 | Tansania | 6. Februar | 1964 | 6. Februar | 1964 |
@@ -204,9 +207,7 @@ Geltungsbereich am 6. Oktober 2009
 | Vereinigtes Königreich | 10. Oktober | 1963 | 10. Oktober | 1963 |
 | Zentralafrikanische Republik | 22. Dezember | 1964 B | 22. Dezember | 1964 |
 | Zypern | 15. April | 1965 | 15. April | 1965 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene Hinterlegung. |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf den Internetseiten der Depositarregierungen – des Vereinigten Königreiches von Grossbritannien und Nordirland (https://www.gov.uk/government/publications/treaty-banning-nuclear-weapon-tests-in-the-atmosphere-in-outer-space-and-under-water-moscow-581963) und der Vereinigten Staaten von Amerika (https://www.state.gov/limited-test-ban-treaty) – eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene Hinterlegung. |  |  |  |  |
 
 [^1]: AS 1964 193
 [^2]: SR 0.120

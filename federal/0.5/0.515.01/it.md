@@ -4,26 +4,22 @@ sr: "0.515.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/195_190_191"
 title: "Accordo del 5 agosto 1963 sulla proibizione degli esperimenti con armi nucleari nell'atmosfera, nello spazio e sott'acqua"
 lang: "it"
-version: "2009-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/195_190_191/20091006/it/xml/fedlex-data-admin-ch-eli-cc-1964-195_190_191-20091006-it-xml-2.xml"
+version: "2024-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/195_190_191/20240717/it/xml/fedlex-data-admin-ch-eli-cc-1964-195_190_191-20240717-it-xml-2.xml"
 format: "akn"
 ---
 
 0.515.01
 
+RU **1964** 191; FF **1963** 1349
+
 Traduzione
 
 Accordo <br>sulla proibizione degli esperimenti <br>con armi nucleari nell’atmosfera, nello spazio e sott’acqua
 
-Conchiuso a Mosca il 5 agosto 1963
+Conchiuso a Mosca il 5 agosto 1963<br>Approvato dall’Assemblea federale il 18 dicembre 1963[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 16 gennaio 1964<br>Entrato in vigore per la Svizzera il 16 gennaio 1964
 
-Approvato dall’Assemblea federale il 18 dicembre 1963[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 16 gennaio 1964
-
-Entrato in vigore per la Svizzera il 16 gennaio 1964
-
-(Stato 6 ottobre 2009)
+(Stato 17 luglio 2024)
 
 I Governi del Regno Unito di Gran Bretagna e dell’Irlanda del Nord, degli Stati Uniti d’America e dell’Unione delle Repubbliche Socialiste Sovietiche, <br>chiamate di seguito «parti originali»
 
@@ -80,9 +76,9 @@ Fatto a Mosca, in tre esemplari, il cinque agosto millenovecentosessantatre.
 
 (Seguono le firme)
 
-Campo d'applicazione il 6 ottobre 2009
+Campo d’applicazione il 17 luglio 2024
 
-| Stati partecipanti | Ratifica<sup>a</sup><br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <sup>a</sup><br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 12 marzo | 1964 | 12 marzo | 1964 |
 | Antigua e Barbuda | 16 novembre | 1988 S | 1° novembre | 1981 |
@@ -118,6 +114,7 @@ Campo d'applicazione il 6 ottobre 2009
 | Ecuador | 6 maggio | 1964 | 6 maggio | 1964 |
 | Egitto | 10 gennaio | 1964 | 10 gennaio | 1964 |
 | El Salvador | 3 dicembre | 1964 | 3 dicembre | 1964 |
+| Eswatini | 29 maggio | 1969 A | 29 maggio | 1969 |
 | Figi | 18 luglio | 1972 S | 10 ottobre | 1970 |
 | Filippine | 10 novembre | 1965 | 10 novembre | 1965 |
 | Finlandia | 9 gennaio | 1964 | 9 gennaio | 1964 |
@@ -125,6 +122,7 @@ Campo d'applicazione il 6 ottobre 2009
 | Gambia | 27 aprile | 1965 S | 18 febbraio | 1965 |
 | Germania | 1° dicembre | 1964 | 1° dicembre | 1964 |
 | Ghana | 27 novembre | 1963 | 27 novembre | 1963 |
+| Giamaica | 22 novembre | 1991 | 22 novembre | 1991 |
 | Giappone | 15 giugno | 1964 | 15 giugno | 1964 |
 | Giordania | 29 maggio | 1964 | 29 maggio | 1964 |
 | Grecia | 18 dicembre | 1963 | 18 dicembre | 1963 |
@@ -163,9 +161,11 @@ Campo d'applicazione il 6 ottobre 2009
 | Nigeria | 17 febbraio | 1967 | 17 febbraio | 1967 |
 | Norvegia | 21 novembre | 1963 | 21 novembre | 1963 |
 | Nuova Zelanda | 10 ottobre | 1963 | 10 ottobre | 1963 |
-| Paesi Bassi | 14 settembre | 1964 | 14 settembre | 1964 |
-| [tab]Antille olandesi | 14 settembre | 1964 | 14 settembre | 1964 |
-| [tab]Aruba | 20 dicembre | 1985 | 1° gennaio | 1986 |
+| Paesi Bassi* | 14 settembre | 1964 | 14 settembre | 1964 |
+| Aruba | 14 settembre | 1964 | 14 settembre | 1964 |
+| Curaçao | 14 settembre | 1964 | 14 settembre | 1964 |
+| Parte caraibica (Bonaire, <br> Sint Eustatius e Saba) | 14 settembre | 1964 | 14 settembre | 1964 |
+| Sint Maarten | 14 settembre | 1964 | 14 settembre | 1964 |
 | Pakistan | 3 marzo | 1988 | 3 marzo | 1988 |
 | Panama | 24 febbraio | 1966 | 24 febbraio | 1966 |
 | Papua Nuova Guinea | 27 ottobre | 1980 S | 16 settembre | 1975 |
@@ -194,7 +194,6 @@ Campo d'applicazione il 6 ottobre 2009
 | Suriname | 6 gennaio | 1993 A | 6 gennaio | 1993 |
 | Svezia | 9 dicembre | 1963 | 9 dicembre | 1963 |
 | Svizzera | 16 gennaio | 1964 | 16 gennaio | 1964 |
-| Swaziland | 29 maggio | 1969 A | 29 maggio | 1969 |
 | Taiwan (Taipei cinese) | 18 maggio | 1964 | 18 maggio | 1964 |
 | Tanzania | 6 febbraio | 1964 | 6 febbraio | 1964 |
 | Thailandia | 15 novembre | 1963 | 15 novembre | 1963 |
@@ -210,8 +209,8 @@ Campo d'applicazione il 6 ottobre 2009
 | Venezuela | 22 febbraio | 1965 | 22 febbraio | 1965 |
 | Yemen | 1° giugno | 1979 A | 1° giugno | 1979 |
 | Zambia | 11 gennaio | 1965 S | 24 ottobre | 1964 |
-| <sup>*</sup> | Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Gli strumenti di ratifica o d’adesione sono stati depositati presso i Governi degli Stati Uniti, del Regno Unito e dell’Unione Sovietica, sia simultaneamente, sia in date diverse, sia presso uno o più dei citati Governi. Le date elencate si riferiscono alla prima ratifica, rispettivamente adesione. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese si possono consultare sul siti internet dei Governi depositari – Regno Unito di Gran Bretagna e dell’Irlanda del Nord (https://www.gov.uk/government/publications/treaty-banning-nuclear-weapon-tests-in-the-atmosphere-in-outer-space-and-under-water-moscow-581963) e gli Stati Uniti d'America (https://www.state.gov/limited-test-ban-treaty) – o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Gli strumenti di ratifica o d’adesione sono stati depositati presso i Governi degli Stati Uniti, del Regno Unito e dell’Unione Sovietica, sia simultaneamente, sia in date diverse, sia presso uno o più dei citati Governi. Le date elencate si riferiscono alla prima ratifica, rispettivamente adesione. |  |  |  |  |
 
 [^1]: RU 1964 189
 [^2]: RS 0.120
