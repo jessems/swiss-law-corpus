@@ -4,28 +4,22 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convention internationale de 2004 du 13 février 2004 pour le contrôle et la gestion des eaux de ballast et sédiments des navires (avec annexes)"
 lang: "fr"
-version: "2021-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20211124/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20211124-fr-xml-2.xml"
+version: "2024-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20240718/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20240718-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.814.296
 
-RO **2017** 3837; FF **2012** 7979
+<sup></sup>RO **2017** 3837; FF **2012** 7979
 
 Texte original
 
 Convention internationale de 2004 <br>pour le contrôle et la gestion des eaux de ballast et sédiments des navires
 
-Conclue à Londres le 13 février 2004
+Conclue à Londres le 13 février 2004<br>Approuvée par l’Assemblée fédérale le 22 mars 2013[^1]<br>Instrument d’adhésion déposé par la Suisse le 24 septembre 2013<br>Entrée en vigueur pour la Suisse le 8 septembre 2017
 
-Approuvée par l’Assemblée fédérale le 22 mars 2013[^1]
-
-Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
-
-Entrée en vigueur pour la Suisse le 8 septembre 2017
-
-(Etat le 24 novembre 2021)
+(État le 18 juillet 2024)
 
 Les Parties à la présente Convention,
 
@@ -107,7 +101,7 @@ Aux fins de la présente Convention, sauf disposition expresse contraire:
 
 Sauf disposition expresse contraire de la présente Convention, celle-ci s’applique:
 
-- a) aux navires qui sont autorisés à battre le pavillon d’une Partie; et
+- a) aux navires qui sont autorisés à battre le pavillon d’une Partie, et
 - b) aux navires qui ne sont pas autorisés à battre le pavillon d’une Partie mais qui sont exploités sous l’autorité d’une Partie.
 
 <sup>2</sup>
@@ -118,7 +112,7 @@ La présente Convention ne s’applique pas:
 - b) aux navires d’une Partie qui sont exploités uniquement dans les eaux relevant de la juridiction de cette Partie, à moins que celle-ci ne décide que le rejet d’eaux de ballast par de tels navires porterait atteinte ou nuirait à son environnement, à la santé humaine, aux biens ou aux ressources, ou à ceux d’États adjacents ou d’autres États;
 - c) aux navires d’une Partie qui sont exploités uniquement dans les eaux relevant de la juridiction d’une autre Partie, à condition que cette exclusion soit autorisée par la seconde Partie. Une Partie ne doit en aucun cas accorder une telle autorisation si cela risque de porter atteinte ou nuire à son environnement, à la santé humaine, aux biens ou aux ressources, ou à ceux d’États adjacents ou d’autres États. Toute Partie qui refuse d’accorder une telle autorisation doit notifier à l’Administration du navire intéressé que la présente Convention s’applique au navire en question;
 - d) aux navires qui sont exploités uniquement dans les eaux relevant de la juridiction d’une Partie et en haute mer, à l’exception de ceux auxquels une autorisation visée à l’al. c) ci-dessus n’a pas été accordée, à moins que cette Partie ne décide que le rejet d’eaux de ballast par de tels navires porterait atteinte ou nuirait à son environnement, à la santé humaine, aux biens ou aux ressources, ou à ceux d’États adjacents ou d’autres États;
-- e) aux navires de guerre, aux navires de guerre auxiliaires ou autres navires appartenant à un État ou exploités par lui et utilisés exclusivement, à l’époque considérée, pour un service public non commercial. Cependant, chaque Partie s’assure, en prenant des mesures appropriées qui ne compromettent pas les opérations ou la capacité opérationnelle des navires de ce type lui appartenant ou exploités par elle, que ceux-ci agissent d’une manière compatible avec la présente Convention, pour autant que cela soit raisonnable et possible dans la pratique; et
+- e) aux navires de guerre, aux navires de guerre auxiliaires ou autres navires appartenant à un État ou exploités par lui et utilisés exclusivement, à l’époque considérée, pour un service public non commercial. Cependant, chaque Partie s’assure, en prenant des mesures appropriées qui ne compromettent pas les opérations ou la capacité opérationnelle des navires de ce type lui appartenant ou exploités par elle, que ceux-ci agissent d’une manière compatible avec la présente Convention, pour autant que cela soit raisonnable et possible dans la pratique, et
 - f) aux eaux de ballast permanentes dans des citernes scellées à bord des navires, qui ne font pas l’objet d’un rejet.
 
 <sup>3</sup> Dans le cas des navires d’États non Parties à la présente Convention, les Parties appliquent les prescriptions de la présente Convention dans la mesure nécessaire pour que ces navires ne bénéficient pas d’un traitement plus favorable.
@@ -141,7 +135,7 @@ La présente Convention ne s’applique pas:
 
 Les Parties s’efforcent, individuellement ou collectivement, de:
 
-- a) promouvoir et faciliter la recherche scientifique et technique en matière de gestion des eaux de ballast; et
+- a) promouvoir et faciliter la recherche scientifique et technique en matière de gestion des eaux de ballast, et
 - b) surveiller les effets de la gestion des eaux de ballast dans les eaux relevant de leur juridiction.
 
 Ces activités de recherche et de surveillance devraient consister à observer, mesurer, échantillonner, évaluer et analyser l’efficacité et les impacts défavorables de toute technologie ou méthode ainsi que les impacts défavorables causés par les organismes et agents pathogènes qui ont été identifiés comme ayant été transférés par les eaux de ballast des navires.
@@ -150,7 +144,7 @@ Ces activités de recherche et de surveillance devraient consister à observer, 
 
 Pour promouvoir les objectifs de la présente Convention, chaque Partie facilite l’accès des autres Parties qui en font la demande aux renseignements pertinents sur:
 
-- a) les mesures techniques et les programmes scientifiques et technologiques entrepris dans le domaine de la gestion des eaux de ballast; et
+- a) les mesures techniques et les programmes scientifiques et technologiques entrepris dans le domaine de la gestion des eaux de ballast, et
 - b) l’efficacité de la gestion des eaux de ballast, telle qu’observée lors des programmes de surveillance et d’évaluation.
 
 ###### Art. 7 Visites et délivrance des certificats
@@ -167,7 +161,7 @@ Pour promouvoir les objectifs de la présente Convention, chaque Partie facilite
 
 Toute infraction aux prescriptions de la présente Convention commise dans la juridiction d’une Partie est interdite et sanctionnée par la législation de cette Partie. Chaque fois qu’une telle infraction se produit, la Partie doit:
 
-- a) faire en sorte que des poursuites soient engagées conformément à sa législation; ou
+- a) faire en sorte que des poursuites soient engagées conformément à sa législation, ou
 - b) fournir à l’Administration dont relève le navire en cause les informations et les preuves qu’elle pourrait détenir attestant qu’il y a eu infraction.
 
 <sup>3</sup> Les sanctions prévues par la législation d’une Partie en application du présent article doivent être, par leur rigueur, de nature à décourager les infractions à la présente Convention où qu’elles soient commises.
@@ -178,15 +172,15 @@ Toute infraction aux prescriptions de la présente Convention commise dans la ju
 
 Un navire auquel s’applique la présente Convention peut, dans tout port ou terminal au large d’une autre Partie, être inspecté par des agents dûment autorisés par cette Partie, aux fins de déterminer s’il satisfait à la présente Convention. Sous réserve des dispositions du par. 2 du présent article, une inspection de ce type se limite à:
 
-- a) vérifier que le navire a à bord un certificat valable qui, dans ce cas, doit être accepté; et
-- b) inspecter le registre des eaux de ballast; et/ou
+- a) vérifier que le navire a à bord un certificat valable qui, dans ce cas, doit être accepté, et
+- b) inspecter le registre des eaux de ballast, et/ou
 - c) prélever des échantillons de l’eau de ballast du navire conformément aux directives élaborées par l’Organisation. Toutefois, le délai requis pour analyser ces échantillons ne doit pas être invoqué pour retarder indûment l’exploitation, le mouvement ou le départ du navire.
 
 <sup>2</sup>
 
 Si le navire n’est pas muni d’un certificat valable ou s’il existe de bonnes raisons de penser que:
 
-- a) l’état du navire ou de son équipement ne correspond pas en substance aux indications du certificat; ou que
+- a) l’état du navire ou de son équipement ne correspond pas en substance aux indications du certificat, ou que
 - b) le capitaine ou l’équipage n’est pas familiarisé avec les procédures de bord essentielles concernant la gestion des eaux de ballast ou ne les a pas appliquées,
 
 une inspection approfondie peut être effectuée.
@@ -225,7 +219,7 @@ Les Parties s’engagent, directement ou par l’intermédiaire de l’Organisat
 
 - a) former du personnel;
 - b) assurer la disponibilité de technologies, de matériel et d’installations appropriés;
-- c) mettre en train des programmes communs de recherche-développement; et
+- c) mettre en train des programmes communs de recherche-développement, et
 - d) prendre d’autres mesures pour la mise en œuvre effective de la présente Convention et des directives y relatives élaborées par l’Organisation.
 
 <sup>2</sup> Les Parties s’engagent à coopérer activement, sous réserve de leurs législation, réglementation et politique nationales, au transfert de technologie en matière de contrôle et de gestion des eaux de ballast et sédiments des navires.
@@ -239,7 +233,7 @@ Les Parties s’engagent, directement ou par l’intermédiaire de l’Organisat
 Chaque Partie fournit à l’Organisation et, selon qu’il convient, communique à d’autres Parties les renseignements suivants:
 
 - a) toutes prescriptions et procédures relatives à la gestion des eaux de ballast, notamment ses lois, règlements et directives pour l’application de la présente Convention;
-- b) la disponibilité et l’emplacement des installations de réception pour l’évacuation des eaux de ballast et des sédiments sans danger pour l’environnement; et
+- b) la disponibilité et l’emplacement des installations de réception pour l’évacuation des eaux de ballast et des sédiments sans danger pour l’environnement, et
 - c) toutes prescriptions concernant les renseignements requis des navires qui ne peuvent pas satisfaire aux dispositions de la présente Convention pour les raisons spécifiées aux règles A-3 et B-4 de l’Annexe.
 
 <sup>2</sup> L’Organisation informe les Parties de toute communication reçue en vertu du présent article et diffuse à toutes les Parties les renseignements qui lui ont été communiqués en vertu des al. 1 b) et c) du présent article.
@@ -260,8 +254,8 @@ Aucune disposition de la présente Convention ne porte atteinte aux droits et ob
 
 Les États peuvent devenir Parties à la Convention par:
 
-- a) signature sans réserve quant à la ratification, l’acceptation ou l’approbation; ou
-- b) signature sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation; ou
+- a) signature sans réserve quant à la ratification, l’acceptation ou l’approbation, ou
+- b) signature sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation, ou
 - c) adhésion.
 
 <sup>3</sup> La ratification, l’acceptation, l’approbation ou l’adhésion s’effectue par le dépôt d’un instrument à cet effet auprès du Secrétaire général.
@@ -301,7 +295,7 @@ Amendements après examen au sein de l’Organisation:
   - i) Un amendement à un article de la présente Convention entre en vigueur à l’égard des Parties qui ont déclaré l’avoir accepté six mois après la date à laquelle il est réputé avoir été accepté conformément à l’al. e) i).
   - ii)
     Un amendement à l’Annexe entre en vigueur à l’égard de toutes les Parties six mois après la date à laquelle il est réputé avoir été accepté, à l’exception de toute Partie qui a:
-    - 1) notifié son objection à l’amendement conformément à l’al. e) ii) et n’a pas retiré cette objection; ou
+    - 1) notifié son objection à l’amendement conformément à l’al. e) ii) et n’a pas retiré cette objection, ou
     - 2) notifié au Secrétaire général, avant l’entrée en vigueur de cet amendement, que celui-ci entrera en vigueur à son égard uniquement après notification ultérieure de son acceptation.
 - g) i) Une Partie qui a notifié une objection en vertu de l’al. f) ii) 1) peut par la suite notifier au Secrétaire général qu’elle accepte l’amendement. Cet amendement entre en vigueur pour cette Partie six mois après la date de la notification de son acceptation, ou la date d’entrée en vigueur de l’amendement, si cette dernière date est postérieure.
   - ii) Si une Partie qui a adressé une notification visée à l’al. f) ii) 2) notifie au Secrétaire général qu’elle accepte un amendement, cet amendement entre en vigueur à l’égard de cette Partie six mois après la date de la notification de son acceptation, ou la date d’entrée en vigueur de l’amendement, si cette dernière date est postérieure.
@@ -322,7 +316,7 @@ Amendement par une conférence:
 
 Le Secrétaire général informe les Parties et les Membres de l’Organisation:
 
-- a) de tout amendement qui entre en vigueur et de la date de son entrée en vigueur en général et à l’égard de chaque Partie; et
+- a) de tout amendement qui entre en vigueur et de la date de son entrée en vigueur en général et à l’égard de chaque Partie, et
 - b) de toute notification faite en vertu du présent article.
 
 ###### Art. 20 Dénonciation
@@ -342,8 +336,8 @@ Outre les fonctions spécifiées dans d’autres dispositions de la présente Co
 - a)
   informe tous les États qui ont signé la présente Convention ou qui y ont adhéré:
   - i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de leur date;
-  - ii) de la date d’entrée en vigueur de la présente Convention; et
-  - iii) du dépôt de tout instrument de dénonciation de la Convention, ainsi que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet; et
+  - ii) de la date d’entrée en vigueur de la présente Convention, et
+  - iii) du dépôt de tout instrument de dénonciation de la Convention, ainsi que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet, et
 - b) dès l’entrée en vigueur de la présente Convention, en transmet le texte au Secrétariat de l’Organisation des Nations Unies en vue de son enregistrement et de sa publication conformément à l’art. 102 de la Charte des Nations Unies[^5].
 
 ###### Art. 22 Langues
@@ -374,16 +368,16 @@ Aux fins de la présente Annexe:
 
 <sup>4</sup> «Construit», s’agissant d’un navire, désigne le stade auquel:
 
-- 1. la quille est posée; ou
-- 2. une construction identifiable au navire particulier commence; ou
-- 3. le montage du navire considéré a commencé, employant au moins 50 tonnes ou 1 pour cent de la masse estimée de tous les matériaux de construction, si cette dernière valeur est inférieure; ou
+- 1. la quille est posée, ou
+- 2. une construction identifiable au navire particulier commence, ou
+- 3. le montage du navire considéré a commencé, employant au moins 50 tonnes ou 1 pour cent de la masse estimée de tous les matériaux de construction, si cette dernière valeur est inférieure, ou
 - 4. le navire subit une transformation importante.
 
 <sup>5</sup> «Transformation importante» désigne une transformation:
 
-- 1. qui modifie la capacité en eaux de ballast d’un navire de 15 % ou plus; ou
-- 2. qui change le type du navire; ou
-- 3. qui vise, de l’avis de l’Administration, à prolonger la vie d’un navire de 10 ans ou plus; ou
+- 1. qui modifie la capacité en eaux de ballast d’un navire de 15 % ou plus, ou
+- 2. qui change le type du navire, ou
+- 3. qui vise, de l’avis de l’Administration, à prolonger la vie d’un navire de 10 ans ou plus, ou
 - 4. qui entraîne des modifications du système d’eaux de ballast d’un navire autres que le remplacement des éléments. La transformation d’un navire pour répondre aux dispositions de la règle D-1 ne doit pas être considérée comme constituant une transformation importante aux fins de la présente Annexe.
 
 <sup>6</sup> «À partir de la terre la plus proche» signifie à partir de la ligne de base qui sert à déterminer la mer territoriale du territoire en question conformément au droit international; toutefois, aux fins de la Convention, l’expression «à partir de la terre la plus proche» de la côte nord-est de l’Australie signifie à partir d’une ligne reliant le point de latitude 11°00’S et de longitude 142°08’E sur la côte australienne et le point de latitude 10°35’S et de longitude 141°55’E, puis les points suivants:
@@ -420,12 +414,12 @@ Sauf disposition expresse contraire, le rejet des eaux de ballast ne doit être 
 
 Les prescriptions de la règle B-3, ou les mesures éventuellement adoptées par une Partie conformément aux dispositions de l’art. 2 par. 3 ou de la section C, ne s’appliquent pas:
 
-- 1. à la prise ou au rejet d’eaux de ballast et de sédiments nécessaire pour garantir la sécurité d’un navire dans des situations d’urgence ou la sauvegarde de la vie humaine en mer; ou
+- 1. à la prise ou au rejet d’eaux de ballast et de sédiments nécessaire pour garantir la sécurité d’un navire dans des situations d’urgence ou la sauvegarde de la vie humaine en mer, ou
 - 2.
   au rejet accidentel ou à l’entrée d’eaux de ballast et de sédiments résultant d’une avarie survenue au navire ou à son équipement:
-  - 1. à condition que toutes les précautions raisonnables aient été prises avant et après la survenance de l’avarie ou la découverte de l’avarie ou du rejet pour empêcher ou réduire au minimum ce rejet; et
+  - 1. à condition que toutes les précautions raisonnables aient été prises avant et après la survenance de l’avarie ou la découverte de l’avarie ou du rejet pour empêcher ou réduire au minimum ce rejet, et
   - 2. à moins que l’avarie ne soit due à un acte délibéré ou téméraire du propriétaire, de la compagnie ou de l’officier ayant la charge du navire;
-- 3. à la prise et au rejet d’eaux de ballast et de sédiments lorsque ces opérations ont pour but d’éviter ou de réduire au minimum un événement de pollution par le navire; ou
+- 3. à la prise et au rejet d’eaux de ballast et de sédiments lorsque ces opérations ont pour but d’éviter ou de réduire au minimum un événement de pollution par le navire, ou
 - 4. à la prise et au rejet ultérieur en haute mer des mêmes eaux de ballast et sédiments ou;
 - 5. au rejet d’eaux de ballast et de sédiments par un navire, sur le lieu même d’origine de la totalité des eaux de ballast et sédiments et à condition qu’il n’y ait pas de mélange avec des eaux de ballast non gérées et des sédiments provenant d’autres zones. Si un mélange s’est produit, les eaux de ballast provenant d’autres zones sont soumises à la gestion des eaux de ballast conformément à la présente Annexe.
 
@@ -435,7 +429,7 @@ Les prescriptions de la règle B-3, ou les mesures éventuellement adoptées par
 
 - 1. accordées à un ou plusieurs navires effectuant une ou plusieurs traversées entre des ports ou lieux spécifiés; ou à un navire exploité exclusivement entre des ports ou lieux spécifiés;
 - 2. valables pour une période ne dépassant pas cinq ans, sous réserve d’un examen dans l’intervalle;
-- 3. accordées à des navires qui ne mélangent pas d’eaux de ballast et de sédiments autres que ceux provenant des ports ou lieux spécifiés au par. 1.1; et
+- 3. accordées à des navires qui ne mélangent pas d’eaux de ballast et de sédiments autres que ceux provenant des ports ou lieux spécifiés au par. 1.1, et
 - 4. accordées conformément aux directives sur l’évaluation des risques élaborées par l’Organisation.
 
 <sup>2</sup> Les dispenses accordées en application du par. 1 ne doivent pas prendre effet avant d’avoir été communiquées à l’Organisation et avant que les renseignements pertinents aient été diffusés aux Parties.
@@ -458,11 +452,11 @@ Chaque navire doit avoir à bord et mettre en œuvre un plan de gestion des eaux
 - 2. fournir une description détaillée des mesures à prendre pour mettre en œuvre les prescriptions relatives à la gestion des eaux de ballast et les pratiques complémentaires de gestion des eaux de ballast qui sont énoncées dans la présente Convention;
 - 3.
   décrire en détail les procédures d’évacuation des sédiments:
-  - 1. en mer; et
+  - 1. en mer, et
   - 2. à terre;
 - 4. décrire les procédures de coordination de la gestion des eaux de ballast à bord qui impliquent le rejet en mer, avec les autorités de l’État dans les eaux duquel ce rejet sera effectué;
 - 5. désigner l’officier de bord chargé d’assurer la mise en œuvre correcte du plan;
-- 6. contenir les prescriptions en matière de notification applicables aux navires en vertu de la présente Convention; et
+- 6. contenir les prescriptions en matière de notification applicables aux navires en vertu de la présente Convention, et
 - 7. être rédigé dans la langue de travail du navire. Si la langue utilisée n’est ni l’anglais, ni l’espagnol, ni le français, le plan doit comprendre une traduction dans l’une de ces langues.
 
 ### Règle B-2Registre des eaux de ballast
@@ -538,7 +532,7 @@ Les officiers et les membres d’équipage doivent être familiarisés avec les 
   informer l’Organisation de leur intention d’établir des mesures supplémentaires au moins 6 mois avant la date prévue de mise en œuvre desdites mesures, sauf en cas d’urgence ou d’épidémie. La notification doit indiquer:
   - 1. les coordonnées géographiques exactes des lieux où ces mesures supplémentaires s’appliquent;
   - 2. la nécessité et la justification de l’application des mesures supplémentaires, y compris, si possible, les avantages de ces mesures;
-  - 3. une description des mesures supplémentaires; et
+  - 3. une description des mesures supplémentaires, et
   - 4. tout arrangement éventuellement prévu pour faciliter le respect par les navires des mesures supplémentaires;
 - 3. dans la mesure requise par le droit international coutumier, tel que défini dans la Convention des Nations Unies sur le droit de la mer, obtenir l’approbation de l’Organisation.
 
@@ -553,7 +547,7 @@ Les officiers et les membres d’équipage doivent être familiarisés avec les 
 <sup>1</sup> Une Partie doit s’efforcer de diffuser des avis aux navigateurs concernant les zones relevant de leur juridiction dans lesquelles les navires ne devraient pas prendre d’eaux de ballast en raison de conditions connues. La Partie doit préciser dans ces avis les coordonnées géographiques exactes de la ou des zones susvisées et, si possible, l’emplacement d’une ou de plusieurs autres zones convenant à la prise d’eaux de ballast. Des avis peuvent être diffusés concernant:
 
 - 1. les zones où l’on sait qu’existent des éclosions, infestations ou populations d’organismes aquatiques nuisibles ou d’agents pathogènes (par exemple, proliférations d’algues toxiques) susceptibles d’avoir une incidence sur la prise ou le rejet d’eaux de ballast;
-- 2. les zones proches de points de rejet des eaux usées; ou
+- 2. les zones proches de points de rejet des eaux usées, ou
 - 3. les zones où l’action de chasse des marées est insuffisante, ou encore les périodes pendant lesquelles on sait qu’un courant de marée cause une turbidité accrue.
 
 <sup>2</sup> Outre les avis diffusés aux navigateurs conformément aux dispositions du par. 1, une Partie doit notifier à l’Organisation et aux États côtiers qui pourraient être affectés toute zone identifiée conformément au par. 1, ainsi que la période durant laquelle l’avis restera probablement valable. La notification adressée à l’Organisation et aux États côtiers qui pourraient être affectés doit spécifier les coordonnées géographiques exactes de la zone ou des zones susmentionnées et, si possible, indiquer l’emplacement d’une ou plusieurs autres zones convenant à la prise d’eaux de ballast. L’avis doit indiquer aux navires qui ont besoin de prendre des eaux de ballast dans la zone les autres dispositions prévues à cet égard. La Partie doit également informer les gens de mer, l’Organisation et les États côtiers qui pourraient être affectés lorsqu’un avis donné n’est plus applicable.
@@ -610,7 +604,7 @@ L’Organisation doit diffuser, par tout moyen approprié, les renseignements qu
 - 1. des considérations liées à la sécurité du navire et de l’équipage;
 - 2. de leur acceptabilité sur le plan écologique, c’est-à-dire qu’elles ne doivent pas avoir davantage d’impacts sur l’environnement que ceux qu’elles permettent d’éviter;
 - 3. de leur aspect pratique, c’est-à-dire leur compatibilité avec la conception et l’exploitation du navire;
-- 4. de leur rapport coût-efficacité, c’est-à-dire leur caractère économique; et
+- 4. de leur rapport coût-efficacité, c’est-à-dire leur caractère économique, et
 - 5. de leur efficacité sur le plan biologique au sens où elles permettent d’éliminer ou de rendre non viables les organismes aquatiques nuisibles et les agents pathogènes présents dans les eaux de ballast.
 
 <sup>3</sup> Le Comité peut constituer un ou plusieurs groupes chargés de procéder à l’examen ou aux examens visés au par. 1. Le Comité arrête la composition et le mandat de tels groupes, ainsi que les questions précises qui leurs sont confiées. Ces groupes peuvent élaborer et recommander des propositions d’amendement à la présente Annexe pour examen par les Parties. Seules les Parties peuvent participer à la formulation de recommandations et aux décisions prises par le Comité à l’égard des amendements.
@@ -635,7 +629,7 @@ L’Organisation doit diffuser, par tout moyen approprié, les renseignements qu
 
 <sup>4</sup> Toute Administration qui désigne des inspecteurs ou des organismes reconnus pour effectuer les visites prévues au par. 3 doit au moins habiliter ces inspecteurs ou organismes reconnus[^7] à:
 
-- 1. exiger qu’un navire soumis à une visite satisfasse aux dispositions de la présente Convention; et
+- 1. exiger qu’un navire soumis à une visite satisfasse aux dispositions de la présente Convention, et
 - 2. effectuer des visites et des inspections à la requête des autorités compétentes d’un État du port qui est Partie.
 
 <sup>5</sup> L’Administration doit notifier à l’Organisation les responsabilités spécifiques confiées aux inspecteurs désignés ou aux organismes reconnus et les conditions de leur habilitation afin qu’elle les diffuse aux Parties pour l’information de leurs agents.
@@ -700,7 +694,7 @@ Le certificat doit être établi dans la langue officielle de la Partie qui le d
 
 - 1. si la structure, l’équipement, les systèmes, les installations, les aménagements et les matériaux nécessaires pour satisfaire pleinement à la présente Convention ont fait l’objet d’un changement, d’un remplacement ou d’une réparation importante et si un visa n’a pas été apposé sur le certificat conformément à la présente Annexe;
 - 2. si un navire passe sous le pavillon d’un autre État. Un nouveau certificat ne doit être délivré que si la Partie délivrant le nouveau certificat a la certitude que le navire satisfait aux prescriptions de la règle E-1. Dans le cas d’un transfert de pavillon entre Parties, si la demande lui en est faite dans un délai de trois mois à compter du transfert, la Partie dont le navire était autorisé précédemment à battre le pavillon adresse dès que possible à l’Administration des copies du certificat dont le navire était muni avant le transfert, ainsi que des copies des rapports de visite, le cas échéant;
-- 3. si les visites pertinentes ne sont pas achevées dans les délais spécifiés à la règle E-1.1; ou
+- 3. si les visites pertinentes ne sont pas achevées dans les délais spécifiés à la règle E-1.1, ou
 - 4. si le visa prévu à la règle E-1.1 n’a pas été apposé sur le certificat.
 
 Appendice I
@@ -717,7 +711,7 @@ par
 
 *(Titre officiel complet de la personne compétente ou de l’organisme autorisé en vertu des dispositions de la Convention)*
 
-Caractéristiques du navire*[^8]*
+Caractéristiques du navire[^8]
 
 Nom du navire
 
@@ -753,7 +747,7 @@ La(les) principale(s) méthode(s) utilisée(s) pour procéder à la gestion des 
 
 Il est certifié:
 
-- 1 que le navire a été visité conformément à la règle E-1 de l’Annexe de la Convention; et
+- 1 que le navire a été visité conformément à la règle E-1 de l’Annexe de la Convention, et
 - 2 qu’à la suite cette visite, il a été constaté que la gestion des eaux de ballast à bord du navire satisfaisait aux dispositions de l’Annexe de la Convention.
 
 Le présent certificat est valable jusqu’au sous réserve des visites prévues à la règle E-1 de l’Annexe de la Convention.
@@ -958,13 +952,13 @@ Numéro ou lettres distinctifs:
 |  | Signature du capitaine: |
 |---|---|
 
-Champ d’application le 24 novembre 2021
+Champ d’application le 18 juillet 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 15 avril | 2008 A | 8 septembre | 2017 |
 | Albanie | 15 janvier | 2009 A | 8 septembre | 2017 |
-| Allemagne | 20 juin | 2013 | 8 septembre | 2017 |
+| Allemagne | 20 juin | 2013 A | 8 septembre | 2017 |
 | Antigua-et-Barbuda | 19 décembre | 2008 A | 8 septembre | 2017 |
 | Arabie Saoudite | 27 avril | 2017 A | 8 septembre | 2017 |
 | Argentine | 2 août | 2017 | 2 novembre | 2017 |
@@ -973,20 +967,22 @@ Champ d’application le 24 novembre 2021
 | Bangladesh | 7 juin | 2018 A | 7 septembre | 2018 |
 | Barbade | 11 mai | 2007 A | 8 septembre | 2017 |
 | Bélarus | 23 mars | 2020 A | 23 juin | 2020 |
-| Belgique | 7 mars | 2016 | 8 septembre | 2017 |
+| Belgique | 7 mars | 2016 A | 8 septembre | 2017 |
 | Brésil | 14 avril | 2010 | 8 septembre | 2017 |
 | Bulgarie | 30 avril | 2018 A | 30 juillet | 2018 |
+| Cameroun | 29 juin | 2022 A | 29 septembre | 2022 |
 | Canada | 8 avril | 2010 A | 8 septembre | 2017 |
-| Chine |  |  |  |  |
-| Hong Kong | 13 mai | 2020 | 13 août | 2020 |
+| Chine | 22 octobre | 2018 A | 22 janvier | 2019 |
+| Hong Kong | 13 août | 2020 | 13 août | 2020 |
 | Macao | 22 janvier | 2019 | 22 janvier | 2019 |
 | Chypre | 8 août | 2018 A | 8 novembre | 2018 |
 | Congo (Kinshasa) | 19 mai | 2014 A | 8 septembre | 2017 |
 | Corée (Sud) | 10 décembre | 2009 A | 8 septembre | 2017 |
+| Côte d’Ivoire | 17 mars | 2023 A | 17 juin | 2023 |
 | Croatie* | 29 juin | 2010 A | 8 septembre | 2017 |
-| Danemark* <sup>a</sup> | 11 septembre | 2012 | 8 septembre | 2017 |
-| Îles Féroé | 28 août | 2015 | 8 septembre | 2017 |
+| Danemark | 11 septembre | 2012 A | 8 septembre | 2017 |
 | Groenland | 16 décembre | 2020 | 16 décembre | 2020 |
+| Îles Féroé | 28 août | 2015 | 8 septembre | 2017 |
 | Égypte | 11 mai | 2007 A | 8 septembre | 2017 |
 | Émirats arabes unis | 6 juin | 2017 A | 8 septembre | 2017 |
 | Espagne | 14 septembre | 2005 | 8 septembre | 2017 |
@@ -999,17 +995,18 @@ Champ d’application le 24 novembre 2021
 | Ghana | 26 novembre | 2015 A | 8 septembre | 2017 |
 | Grèce | 26 juin | 2017 A | 26 septembre | 2017 |
 | Grenade | 26 juillet | 2018 A | 26 octobre | 2018 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
 | Guyana | 20 février | 2019 A | 20 mai | 2019 |
 | Honduras | 10 juillet | 2017 A | 10 octobre | 2017 |
-| Îles Cook | 2 février | 2010 | 8 septembre | 2017 |
 | Îles Marshall | 26 novembre | 2009 A | 8 septembre | 2017 |
-| Indonésie | 24 novembre | 2015 | 8 septembre | 2017 |
+| Indonésie | 24 novembre | 2015 A | 8 septembre | 2017 |
 | Iraq | 30 septembre | 2021 A | 30 décembre | 2021 |
 | Iran* | 6 avril | 2011 A | 8 septembre | 2017 |
+| Irlande | 30 novembre | 2023 A | 29 février | 2024 |
 | Jamaïque | 11 septembre | 2017 A | 11 décembre | 2017 |
 | Japon* | 10 octobre | 2014 A | 8 septembre | 2017 |
 | Jordanie | 9 septembre | 2014 A | 8 septembre | 2017 |
-| Kenya | 14 janvier | 2008 | 8 septembre | 2017 |
+| Kenya | 14 janvier | 2008 A | 8 septembre | 2017 |
 | Kiribati | 5 février | 2007 A | 8 septembre | 2017 |
 | Lettonie | 11 octobre | 2018 A | 11 janvier | 2019 |
 | Liban | 15 décembre | 2011 A | 8 septembre | 2017 |
@@ -1019,30 +1016,36 @@ Champ d’application le 24 novembre 2021
 | Malaisie | 27 septembre | 2010 A | 8 septembre | 2017 |
 | Maldives | 22 juin | 2005 | 8 septembre | 2017 |
 | Malte | 7 septembre | 2017 A | 7 décembre | 2017 |
-| Maroc | 23 novembre | 2015 | 8 septembre | 2017 |
+| Maroc | 23 novembre | 2015 A | 8 septembre | 2017 |
 | Mexique | 18 mars | 2008 A | 8 septembre | 2017 |
 | Mongolie | 28 septembre | 2011 A | 8 septembre | 2017 |
 | Monténégro | 29 novembre | 2011 A | 8 septembre | 2017 |
+| Myanmar | 17 août | 2022 A | 17 novembre | 2022 |
 | Namibie | 15 juillet | 2020 A | 15 octobre | 2020 |
 | Nauru | 23 mars | 2020 A | 23 juin | 2020 |
 | Nigéria | 13 octobre | 2005 A | 8 septembre | 2017 |
-| Nioué | 18 mai | 2012 A | 8 septembre | 2017 |
 | Norvège | 29 mars | 2007 A | 8 septembre | 2017 |
 | Nouvelle-Zélande | 9 janvier | 2017 A | 8 septembre | 2017 |
+| Îles Cook | 2 février | 2010 | 8 septembre | 2017 |
+| Nioué | 18 mai | 2012 A | 8 septembre | 2017 |
+| Oman | 1<sup>er</sup> février | 2022 A | 1<sup>er</sup> mai | 2022 |
 | Palaos | 28 septembre | 2011 A | 8 septembre | 2017 |
 | Panama* | 19 octobre | 2016 A | 8 septembre | 2017 |
 | Pays-Bas | 10 mai | 2010 | 8 septembre | 2017 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 20 février | 2014 | 8 septembre | 2017 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 20 février | 2014 | 8 septembre | 2017 |
 | Pérou | 10 juin | 2016 A | 8 septembre | 2017 |
 | Philippines | 6 juin | 2018 A | 6 septembre | 2018 |
 | Pologne | 26 août | 2020 A | 26 novembre | 2020 |
 | Portugal | 19 octobre | 2017 A | 19 janvier | 2018 |
 | Qatar | 8 février | 2018 A | 8 mai | 2018 |
 | République dominicaine | 12 octobre | 2021 A | 12 janvier | 2022 |
+| Royaume-Uni | 26 mai | 2022 A | 26 août | 2022 |
+| Bermudes | 8 mai | 2024 | 8 mai | 2024 |
 | Russie | 24 mai | 2012 A | 8 septembre | 2017 |
 | Saint-Kitts-et-Nevis | 30 août | 2005 A | 8 septembre | 2017 |
 | Saint-Vincent-et-les Grenadines | 2 juillet | 2020 A | 2 octobre | 2020 |
 | Sainte-Lucie | 26 mai | 2016 | 8 septembre | 2017 |
+| Sao Tomé-et-Principe | 15 août | 2022 A | 15 novembre | 2022 |
 | Serbie | 26 juillet | 2018 A | 26 octobre | 2018 |
 | Seychelles | 27 novembre | 2017 A | 27 février | 2018 |
 | Sierra Leone | 21 novembre | 2007 A | 8 septembre | 2017 |
@@ -1055,7 +1058,8 @@ Champ d’application le 24 novembre 2021
 | Trinité-et-Tobago | 3 janvier | 2012 A | 8 septembre | 2017 |
 | Turquie* | 14 octobre | 2014 A | 8 septembre | 2017 |
 | Tuvalu | 2 décembre | 2005 A | 8 septembre | 2017 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas au Groënland. |  |  |  |  |
+| Vietnam | 24 janvier | 2024 A | 24 avril | 2024 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2013 5523
 [^2]: RS 0.747.305.15
