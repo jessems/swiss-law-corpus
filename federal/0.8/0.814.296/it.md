@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convenzione internazionale del 2004 del 13 febbraio 2004 per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi (con all.)"
 lang: "it"
-version: "2021-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20211124/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20211124-it-xml-2.xml"
+version: "2024-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20240718/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20240718-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 
 Entrata in vigore per la Svizzera l’8 settembre 2017
 
-(Stato 24 novembre 2021)
+(Stato 18 luglio 2024)
 
 Le Parti alla presente Convenzione,
 
@@ -354,15 +354,15 @@ La presente Convenzione è redatta in un unico originale in lingua araba, cinese
 
 Fatto a Londra, il tredici febbraio duemila e quattro.
 
-*(Seguono le firme)*
+(Seguono le firme)
 
-*Allegato*
+Allegato
 
-Regolamenti per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi
+# Regolamenti per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi
 
-# Sezione A: Disposizioni generali
+## Sezione A: Disposizioni generali
 
-## Regolamento A-1Definizioni
+### Regolamento A-1Definizioni
 
 Ai fini del presente Allegato:
 
@@ -410,11 +410,11 @@ e infine il punto di latitudine 24°42' S, longitudine 153°15' E sulla costa au
 
 <sup>7</sup> Per «sostanza attiva» s’intende una sostanza o un organismo, inclusi un virus o un fungo, che svolge un’azione generale o specifica su organismi acquatici nocivi e agenti patogeni.
 
-## Regolamento A-2Applicazione Generale
+### Regolamento A-2Applicazione Generale
 
 Salvo ove espresso diversamente, lo scarico di acqua di zavorra deve essere condotto solo attraverso la*gestione delle acque di zavorra*in conformità con le disposizioni del presente allegato.
 
-## Regolamento A-3Eccezioni
+### Regolamento A-3Eccezioni
 
 I requisiti del regolamento B-3, o eventuali misure adottate da una Parte ai sensi dell’articolo 2 paragrafo 3 o della Sezione C, non si applicano:
 
@@ -427,7 +427,7 @@ I requisiti del regolamento B-3, o eventuali misure adottate da una Parte ai sen
 - 4. al carico e al conseguente scarico in alto mare della stessa acqua di zavorra e dei sedimenti; o
 - 5. allo scarico d’acqua di zavorra e sedimenti esattamente nello stesso punto da cui quell’acqua e quei sedimenti provengono, ammesso che non si uniscano con acque di zavorra e sedimenti provenienti da altre aree. Se la miscelazione si è verificata, l’acqua di zavorra presa da altre aree sarà soggetta alla gestione delle acque di zavorra in conformità con il presente Allegato.
 
-## Regolamento A-4Esenzioni
+### Regolamento A-4Esenzioni
 
 <sup>1</sup> Una o più Parti, nelle acque sotto la propria giurisdizione, possono concedere deroghe ai requisiti per applicare i regolamenti B-3 o C-1, in aggiunta alle esenzioni contenute in altre parti della presente Convenzione, ma solo quando dette deroghe:
 
@@ -442,13 +442,13 @@ I requisiti del regolamento B-3, o eventuali misure adottate da una Parte ai sen
 
 <sup>4</sup> Ciascuna deroga concessa ai sensi del presente regolamento deve essere iscritta nel registro delle acque di zavorra.
 
-## Regolamento A-5Conformità equivalente
+### Regolamento A-5Conformità equivalente
 
 Nel caso di imbarcazioni da diporto utilizzate esclusivamente per fini ricreativi o competizioni o imbarcazioni utilizzate principalmente per la ricerca ed il soccorso, con lunghezza totale inferiore ai 50 metri e con una capacità massima di acqua di zavorra di 8 metri cubi, la conformità equivalente al presente Allegato deve essere determinata dall’Amministrazione, tenendo conto delle linee guida elaborate dall’Organizzazione.
 
-# Sezione B: Requisiti di gestione e di controllo applicabili alle navi
+## Sezione B: Requisiti di gestione e di controllo applicabili alle navi
 
-## Regolamento B-1Piano di gestione delle acque di zavorra
+### Regolamento B-1Piano di gestione delle acque di zavorra
 
 Ogni nave deve avere a bordo e attuare un piano di gestione delle acque di zavorra. Tale piano deve essere approvato dall’Amministrazione tenendo conto delle linee guida sviluppate dall’Organizzazione. Il piano di gestione delle acque di zavorra deve essere specifico per ogni nave e deve almeno:
 
@@ -463,7 +463,7 @@ Ogni nave deve avere a bordo e attuare un piano di gestione delle acque di zavor
 - 6. avere i requisiti di notifica per le navi previsti dalla presente Convenzione; e
 - 7. essere scritto nella lingua di lavoro della nave. Se la lingua utilizzata non è l’inglese, il francese o lo spagnolo, una traduzione in una di queste lingue deve essere inclusa.
 
-## Regolamento B-2Registro delle acque di zavorra
+### Regolamento B-2Registro delle acque di zavorra
 
 <sup>1</sup> Ogni nave deve avere a bordo un registro delle acque di zavorra, che può essere un sistema di registrazione elettronico o essere integrato in un altro registro o sistema di registro, e deve almeno contenere le informazioni di cui all’Appendice II.
 
@@ -477,7 +477,7 @@ Ogni nave deve avere a bordo e attuare un piano di gestione delle acque di zavor
 
 <sup>6</sup> I funzionari debitamente autorizzati da una Parte possono ispezionare il registro delle acque di zavorra a bordo di una nave cui si applica il presente regolamento mentre la nave è nel suo porto o in un terminale offshore, e possono fare una copia di una registrazione, e chiedere al comandante di certificare che la copia sia una copia autentica. Ogni copia così certificata deve essere ammessa in qualsiasi procedimento giudiziario come prova dei fatti dichiarati nell’annotazione. L’ispezione del registro delle acque di zavorra e l’estrazione delle copie certificate deve essere effettuata il più rapidamente possibile senza causare alla nave ingiustificati ritardi.
 
-## Regolamento B-3Gestione delle acque di zavorra per le navi
+### Regolamento B-3Gestione delle acque di zavorra per le navi
 
 <sup>1</sup> Una nave costruita prima del 2009:
 
@@ -496,7 +496,7 @@ Ogni nave deve avere a bordo e attuare un piano di gestione delle acque di zavor
 
 <sup>7</sup> Si possono accettare anche altri metodi di gestione delle acque di zavorra in alternativa ai requisiti di cui ai paragrafi 1–5, a condizione che tali metodi garantiscano almeno lo stesso livello di protezione per l’ambiente, la salute umana, i beni o le risorse e siano approvati in linea di principio dal Comitato.
 
-## Regolamento B-4Scambio delle acque di zavorra per le navi
+### Regolamento B-4Scambio delle acque di zavorra per le navi
 
 <sup>1</sup> Una nave che attua lo scambio delle acque di zavorra per soddisfare gli standard di cui al regolamento D-1 deve attenersi a quanto segue:
 
@@ -511,19 +511,19 @@ Ogni nave deve avere a bordo e attuare un piano di gestione delle acque di zavor
 
 <sup>5</sup> Quando una nave deve effettuare lo scambio delle acque di zavorra e non lo fa in conformità al presente regolamento, i motivi devono essere riportati nel registro delle acque di zavorra.
 
-## Regolamento B-5Gestione dei sedimenti delle navi
+### Regolamento B-5Gestione dei sedimenti delle navi
 
 <sup>1</sup> Tutte le navi devono rimuovere e smaltire i sedimenti dagli spazi designati a portare l’acqua di zavorra in conformità con le disposizioni del piano di gestione delle acque di zavorra della nave.
 
 <sup>2</sup> Le navi di cui ai regolamenti dal B-3.3 al B-3.5 dovrebbero, senza compromettere la sicurezza o l’efficienza operativa, essere progettate e costruite al fine di minimizzare il prelievo indesiderato di sedimenti, facilitare la rimozione di questi, e fornire un accesso sicuro per consentire la rimozione dei sedimenti ed il campionamento, tenendo conto delle linee guida definite dall’Organizzazione. Le navi descritte nel regolamento B-3.1 dovrebbero, per quanto possibile, essere conformi al presente paragrafo.
 
-## Regolamento B-6Doveri degli ufficiali e dell’equipaggio
+### Regolamento B-6Doveri degli ufficiali e dell’equipaggio
 
 Gli ufficiali e l’equipaggio devono avere familiarità con le loro funzioni nella realizzazione della gestione delle acque di zavorra specifica per la nave in cui prestano servizio e, nella misura in cui rispondono ai propri doveri, avere familiarità con il piano di gestione delle acque di zavorra della nave.
 
-# Sezione C: Prescrizioni speciali in alcune aree
+## Sezione C: Prescrizioni speciali in alcune aree
 
-## Regolamento C-1Misure aggiuntive
+### Regolamento C-1Misure aggiuntive
 
 <sup>1</sup> Se una Parte, individualmente o congiuntamente con altre Parti, stabilisce che alcune misure in aggiunta a quelle della sezione B sono necessarie per prevenire, ridurre o eliminare il trasferimento di organismi acquatici nocivi e agenti patogeni attraverso l’acqua di zavorra ed i sedimenti delle navi in zone di propria giurisdizione, tale Parte o Parti possono, in linea con il diritto internazionale, chiedere alle navi di aderire a un determinato standard o requisito.
 
@@ -546,7 +546,7 @@ Gli ufficiali e l’equipaggio devono avere familiarità con le loro funzioni ne
 
 <sup>6</sup> La Parte o le Parti che introducono misure supplementari possono derogare queste misure per un periodo di tempo o in circostanze specifiche, come si ritiene opportuno.
 
-## Regolamento C-2Avvisi riguardanti il carico delle acque di zavorra in alcune aree e relative misure dello Stato di bandiera
+### Regolamento C-2Avvisi riguardanti il carico delle acque di zavorra in alcune aree e relative misure dello Stato di bandiera
 
 <sup>1</sup> Le Parti si devono adoperare per informare i naviganti circa le zone sotto la loro giurisdizione in cui le navi non dovrebbero caricare l’acqua di zavorra a causa di condizioni note. Le Parti devono includere in tali avvisi le coordinate esatte dell’area o delle aree in questione, e, ove possibile, la posizione di qualsiasi area o aree alternative per il carico di acqua di zavorra. Gli avvisi possono essere rilasciati per le aree:
 
@@ -556,19 +556,19 @@ Gli ufficiali e l’equipaggio devono avere familiarità con le loro funzioni ne
 
 <sup>2</sup> Oltre a informare i naviganti delle aree in conformità con le disposizioni del paragrafo 1, la Parte notifica all’Organizzazione e a tutti gli Stati costieri circa eventuali aree di cui al punto 1 e avvisa dei periodi in cui tali disposizioni potrebbero essere in vigore. La notifica all’Organizzazione e agli eventuali Stati costieri interessati deve includere le coordinate esatte dell’area o delle aree, e, ove possibile, la posizione di qualsiasi area o aree alternative per il carico di acqua di zavorra. L’avviso deve contenere consigli alle navi che necessitano di caricare l’acqua di zavorra nella zona, descrivendo le modalità adottate per forniture alternative. Le parti devono anche notificare ai naviganti, all’Organizzazione, e a tutti gli Stati costieri potenzialmente colpiti quando un determinato procedimento non sia più in vigore.
 
-## Regolamento C-3Comunicazione di informazioni
+### Regolamento C-3Comunicazione di informazioni
 
 L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le informazioni comunicate ai sensi dei regolamenti C-1 e C-2.
 
-# Sezione D: Standard per la gestione delle acque di zavorra
+## Sezione D: Standard per la gestione delle acque di zavorra
 
-## Regolamento D-1Standard per lo scambio delle acque di zavorra
+### Regolamento D-1Standard per lo scambio delle acque di zavorra
 
 <sup>1</sup> Le navi che eseguono lo scambio delle acque di zavorra in conformità con il presente regolamento, devono farlo con un’efficienza pari ad almeno il 95 per cento di riscambio volumetrico di acqua di zavorra.
 
 <sup>2</sup> Per le navi che eseguono lo scambio delle acque di zavorra attraverso il metodo del pompaggio, è conforme alla norma di cui al paragrafo 1 il pompaggio di tre volte il volume di ogni cisterna di acqua zavorra. Si può accettare un pompaggio inferiore a tre volte il volume di ogni cisterna a condizione che la nave dimostri che sia stato effettuato almeno il 95 per cento di riscambio volumetrico di acqua di zavorra.
 
-## Regolamento D-2Standard per l’efficacia della gestione delle acquedi zavorra
+### Regolamento D-2Standard per l’efficacia della gestione delle acquedi zavorra
 
 <sup>1</sup> Le navi che attuano la gestione delle acque di zavorra in conformità con il presente regolamento devono scaricare meno di 10 organismi vitali per metro cubo la cui dimensione minima sia uguale o superiore a 50 micrometri e meno di 10 organismi vitali per ml la cui dimensione minima sia inferiore a 50 micrometri e superiore o uguale a 10 micrometri e lo scarico di microorganismi indicatori non deve superare le concentrazioni di cui al paragrafo 2.
 
@@ -578,7 +578,7 @@ L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le i
 - 2. *Escherichia coli*: meno di 250 UFC per 100 millilitri;
 - 3. enterococchi intestinali: meno di 100 UFC per 100 millilitri.
 
-## Regolamento D-3Norme per l’approvazione dei sistemi di gestione delle acque di zavorra
+### Regolamento D-3Norme per l’approvazione dei sistemi di gestione delle acque di zavorra
 
 <sup>1</sup> Fatto salvo quanto specificato al paragrafo 2, i sistemi di gestione delle acque di zavorra utilizzati per adempiere a quanto predisposto dalla presente Convenzione devono essere approvati dall’Amministrazione tenendo conto delle linee guida definite dall’Organizzazione.
 
@@ -586,7 +586,7 @@ L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le i
 
 <sup>3</sup> I sistemi di gestione delle acque di zavorra utilizzati per conformarsi alla presente Convenzione devono essere sicuri per la nave, l’equipaggio e l’equipaggiamento.
 
-## Regolamento D-4Prototipi di tecnologie per il trattamento delle acquedi zavorra
+### Regolamento D-4Prototipi di tecnologie per il trattamento delle acquedi zavorra
 
 <sup>1</sup> Per qualunque nave che, prima della data in cui lo standard di cui al regolamento D-2 entri in vigore per la stessa nave, partecipi a un programma approvato dall’Amministrazione per verificare e valutare promettenti tecnologie di trattamento delle acque di zavorra, lo standard di cui al regolamento D-2 non si applica fino a che non siano trascorsi cinque anni dalla data in cui alla nave sarebbe richiesta l’applicazione dello standard.
 
@@ -599,7 +599,7 @@ L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le i
 
 <sup>4</sup> Per tutto il periodo di prova e valutazione, il sistema di trattamento deve funzionare regolarmente e così come è stato progettato.
 
-## Regolamento D-5Revisione degli standard da parte dell’Organizzazione
+### Regolamento D-5Revisione degli standard da parte dell’Organizzazione
 
 <sup>1</sup> Nel corso di una riunione del Comitato da tenersi non più tardi di tre anni prima della prima data effettiva di entrata in vigore dello standard di cui al regolamento D‑2, il Comitato deve procedere a una revisione che preveda di determinare se sono disponibili tecnologie adeguate per il raggiungimento dello standard, una valutazione dei criteri di cui al paragrafo 2, e una valutazione delle ripercussioni socio-economiche sui paesi in via di sviluppo, in particolar modo sugli Stati rappresentati da piccole isole. Il Comitato si impegna inoltre ad attuare revisioni periodiche, se necessario, per esaminare i requisiti adatti per le navi descritte nel regolamento B-3.1, così come ogni altro aspetto riguardante la gestione di acqua di zavorra presente nell’Allegato, comprese le linee guida sviluppate dall’Organizzazione.
 
@@ -615,9 +615,9 @@ L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le i
 
 <sup>4</sup> Se, sulla base delle revisioni descritte nel presente regolamento, le Parti decidono di apportare delle modifiche al presente Allegato, tali modifiche devono essere adottate ed entrare in vigore in conformità con le procedure di cui all’articolo 19 della presente Convenzione.
 
-# Sezione E: Norme su ispezione e certificazione per la gestione delle acque di zavorra
+## Sezione E: Norme su ispezione e certificazione per la gestione delle acque di zavorra
 
-## Regolamento E-1Ispezioni
+### Regolamento E-1Ispezioni
 
 <sup>1</sup> Le navi di stazza lorda pari o superiore alle 400 tonnellate a cui si applica la Convenzione, ad esclusione delle piattaforme galleggianti, delle FSU e delle FPSO, sono soggette alle ispezioni descritte qui di seguito:
 
@@ -648,13 +648,13 @@ L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le i
 
 <sup>10</sup> Dopo che ogni ispezione della nave è stata completata secondo le direttive del paragrafo 1, nessun cambiamento deve essere fatto nella struttura, nelle attrezzature, apparecchiature, impianti e materiali esaminati dall’ispezione e legati al piano di gestione delle acque di zavorra come richiesto dal regolamento B-1, senza che l’Amministrazione abbia richiesto la loro autorizzazione, ad eccezione della sostituzione di tali apparecchiature ed accessori con altri uguali.
 
-## Regolamento E-2Rilascio o approvazione del certificato
+### Regolamento E-2Rilascio o approvazione del certificato
 
 <sup>1</sup> L’Amministrazione deve assicurarsi che a ogni nave cui si applica il regolamento E-1 venga rilasciato il certificato dopo il compimento di un’ispezione andata a buon fine in conformità del regolamento E-1. Ciascun certificato rilasciato sotto l’autorità di una Parte deve essere accettato dalle altre Parti e considerato a tutti gli effetti avere la stessa validità di un certificato rilasciato dalla Parte stessa.
 
 <sup>2</sup> I certificati devono essere rilasciati o convalidati dall’Amministrazione o da qualsiasi persona o organizzazione debitamente autorizzata da essa. In ogni caso, l’Amministrazione si assume la piena responsabilità dei certificati.
 
-## Regolamento E-3Rilascio e approvazione del certificato da un’altra Parte
+### Regolamento E-3Rilascio e approvazione del certificato da un’altra Parte
 
 <sup>1</sup> Su richiesta dell’Amministrazione, un’altra Parte può sottoporre una nave a ispezione e, se ritiene che le disposizioni della presente Convenzione siano rispettate, può accordare o autorizzare il rilascio di un certificato per la nave e, se necessario, approvare o autorizzare la convalida di tale certificato sulla nave, in conformità con il presente Allegato.
 
@@ -664,11 +664,11 @@ L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le i
 
 <sup>4</sup> Nessun certificato può essere rilasciato a una nave battente bandiera di uno Stato che non è una Parte alla Convenzione.
 
-## Regolamento E-4Modello del certificato
+### Regolamento E-4Modello del certificato
 
 Il certificato deve essere redatto nella lingua ufficiale della Parte che lo emette, nella forma di cui all’Appendice I. Se la lingua usata non è né inglese né francese né spagnolo, il testo dovrà includere una traduzione in una di queste lingue.
 
-## Regolamento E-5Durata e validità del certificato
+### Regolamento E-5Durata e validità del certificato
 
 <sup>1</sup> Un certificato deve essere rilasciato per un periodo specificato dall’Amministrazione, che comunque non può eccedere i cinque anni.
 
@@ -715,7 +715,7 @@ da
 
 (nome per intero delle persone competenti o organizzazioni autorizzate dalle disposizioni della Convenzione)
 
-Dettagli della nave*[^8]*
+Dettagli della nave[^8]
 
 Nome della nave
 
@@ -956,9 +956,9 @@ Numeri o lettere di identificazione:
 |  | Firma del comandante: |
 |---|---|
 
-Campo d’applicazione il 24 novembre 2021
+Campo d’applicazione il 18 luglio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 15 gennaio | 2009 A | 8 settembre | 2017 |
 | Antigua e Barbuda | 19 dicembre | 2008 A | 8 settembre | 2017 |
@@ -968,19 +968,21 @@ Campo d’applicazione il 24 novembre 2021
 | Bahamas | 8 giugno | 2017 A | 8 settembre | 2017 |
 | Bangladesh | 7 giugno | 2018 A | 7 settembre | 2018 |
 | Barbados | 11 maggio | 2007 A | 8 settembre | 2017 |
-| Belgio | 7 marzo | 2016 | 8 settembre | 2017 |
+| Belgio | 7 marzo | 2016 A | 8 settembre | 2017 |
 | Bielorussia | 23 marzo | 2020 A | 23 giugno | 2020 |
 | Brasile | 14 aprile | 2010 | 8 settembre | 2017 |
 | Bulgaria | 30 aprile | 2018 A | 30 luglio | 2018 |
+| Camerun | 29 giugno | 2022 A | 29 settembre | 2022 |
 | Canada | 8 aprile | 2010 A | 8 settembre | 2017 |
-| Cina |  |  |  |  |
-| Hong Kong | 13 maggio | 2020 | 13 agosto | 2020 |
+| Cina | 22 ottobre | 2018 A | 22 gennaio | 2019 |
+| Hong Kong | 13 agosto | 2020 | 13 agosto | 2020 |
 | Macao | 22 gennaio | 2019 | 22 gennaio | 2019 |
 | Cipro | 8 agosto | 2018 A | 8 novembre | 2018 |
 | Congo (Kinshasa) | 19 maggio | 2014 A | 8 settembre | 2017 |
 | Corea (Sud) | 10 dicembre | 2009 A | 8 settembre | 2017 |
+| Costa d’Avorio | 17 marzo | 2023 A | 17 giugno | 2023 |
 | Croazia* | 29 giugno | 2010 A | 8 settembre | 2017 |
-| Danimarca* <sup>a</sup> | 11 settembre | 2012 | 8 settembre | 2017 |
+| Danimarca | 11 settembre | 2012 | 8 settembre | 2017 |
 | Groenlandia | 16 dicembre | 2020 | 16 dicembre | 2020 |
 | Isole Faeröer | 28 agosto | 2015 | 8 settembre | 2017 |
 | Egitto | 11 maggio | 2007 A | 8 settembre | 2017 |
@@ -992,18 +994,20 @@ Campo d’applicazione il 24 novembre 2021
 | Francia* | 24 settembre | 2008 A | 8 settembre | 2017 |
 | Gabon | 17 aprile | 2019 A | 17 luglio | 2020 |
 | Georgia | 12 gennaio | 2015 A | 8 settembre | 2017 |
-| Germania | 20 giugno | 2013 | 8 settembre | 2017 |
+| Germania | 20 giugno | 2013 A | 8 settembre | 2017 |
 | Ghana | 26 novembre | 2015 A | 8 settembre | 2017 |
 | Giamaica | 11 settembre | 2017 A | 11 dicembre | 2017 |
 | Giappone* | 10 ottobre | 2014 A | 8 settembre | 2017 |
 | Giordania | 9 settembre | 2014 A | 8 settembre | 2017 |
 | Grecia | 26 giugno | 2017 A | 26 settembre | 2017 |
 | Grenada | 26 luglio | 2018 A | 26 ottobre | 2018 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
 | Guyana | 20 febbraio | 2019 A | 20 maggio | 2019 |
 | Honduras | 10 luglio | 2017 A | 10 ottobre | 2017 |
-| Indonesia | 24 novembre | 2015 | 8 settembre | 2017 |
+| Indonesia | 24 novembre | 2015 A | 8 settembre | 2017 |
 | Iran* | 6 aprile | 2011 A | 8 settembre | 2017 |
 | Iraq | 30 settembre | 2021 A | 30 dicembre | 2021 |
+| Irlanda | 30 novembre | 2023 A | 29 febbraio | 2024 |
 | Isole Cook | 2 febbraio | 2010 | 8 settembre | 2017 |
 | Isole Marshall | 26 novembre | 2009 A | 8 settembre | 2017 |
 | Kenya | 14 gennaio | 2008 | 8 settembre | 2017 |
@@ -1016,16 +1020,18 @@ Campo d’applicazione il 24 novembre 2021
 | Malaysia | 27 settembre | 2010 A | 8 settembre | 2017 |
 | Maldive | 22 giugno | 2005 | 8 settembre | 2017 |
 | Malta | 7 settembre | 2017 A | 7 dicembre | 2017 |
-| Marocco | 23 novembre | 2015 | 8 settembre | 2017 |
+| Marocco | 23 novembre | 2015 A | 8 settembre | 2017 |
 | Messico | 18 marzo | 2008 A | 8 settembre | 2017 |
 | Mongolia | 28 settembre | 2011 A | 8 settembre | 2017 |
 | Montenegro | 29 novembre | 2011 A | 8 settembre | 2017 |
+| Myanmar | 17 agosto | 2022 A | 17 novembre | 2022 |
 | Namibia | 15 luglio | 2020 A | 15 ottobre | 2020 |
 | Nauru | 23 marzo | 2020 A | 23 giugno | 2020 |
 | Nigeria | 13 ottobre | 2005 A | 8 settembre | 2017 |
 | Niue | 18 maggio | 2012 A | 8 settembre | 2017 |
 | Norvegia | 29 marzo | 2007 A | 8 settembre | 2017 |
 | Nuova Zelanda | 9 gennaio | 2017 A | 8 settembre | 2017 |
+| Oman | 1° febbraio | 2022 A | 1° maggio | 2022 |
 | Paesi Bassi | 10 maggio | 2010 | 8 settembre | 2017 |
 | Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 20 febbraio | 2014 | 8 settembre | 2017 |
 | Palau | 28 settembre | 2011 A | 8 settembre | 2017 |
@@ -1034,11 +1040,14 @@ Campo d’applicazione il 24 novembre 2021
 | Polonia | 26 agosto | 2020 A | 26 novembre | 2020 |
 | Portogallo | 19 ottobre | 2017 A | 19 gennaio | 2018 |
 | Qatar | 8 febbraio | 2018 A | 8 maggio | 2018 |
+| Regno Unito | 26 maggio | 2022 A | 26 agosto | 2022 |
+| Bermuda | 8 maggio | 2024 | 8 maggio | 2024 |
 | Russia | 24 maggio | 2012 A | 8 settembre | 2017 |
 | Repubblica Dominicana | 12 ottobre | 2021 A | 12 gennaio | 2022 |
 | Saint Kitts e Nevis | 30 agosto | 2005 A | 8 settembre | 2017 |
 | Saint Lucia | 26 maggio | 2016 | 8 settembre | 2017 |
 | Saint Vincent e Grenadine | 2 luglio | 2020 A | 2 ottobre | 2020 |
+| São Tomé e Príncipe | 15 agosto | 2022 A | 15 novembre | 2022 |
 | Seicelle | 27 novembre | 2017 A | 27 febbraio | 2018 |
 | Serbia | 26 luglio | 2018 A | 26 ottobre | 2018 |
 | Sierra Leone | 21 novembre | 2007 A | 8 settembre | 2017 |
@@ -1053,8 +1062,8 @@ Campo d’applicazione il 24 novembre 2021
 | Trinidad e Tobago | 3 gennaio | 2012 A | 8 settembre | 2017 |
 | Turchia* | 14 ottobre | 2014 A | 8 settembre | 2017 |
 | Tuvalu | 2 dicembre | 2005 A | 8 settembre | 2017 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, a eccezione di quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica alla Groenlandia. |  |  |  |  |
+| Vietnam | 24 gennaio | 2024 A | 24 aprile | 2024 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2013 5523
 [^2]: RS 0.747.305.15

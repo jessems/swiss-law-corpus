@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Internationales Übereinkommen von 2004 vom 13. Februar 2004 zur Kontrolle und Behandlung von Ballastwasser und Sedimenten von Schiffen (mit Anhängen)"
 lang: "de"
-version: "2021-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20211124/de/xml/fedlex-data-admin-ch-eli-cc-2017-459-20211124-de-xml-2.xml"
+version: "2024-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20240718/de/xml/fedlex-data-admin-ch-eli-cc-2017-459-20240718-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 
 In Kraft getreten für die Schweiz am 8. September 2017
 
-(Stand am 24. November 2021)
+(Stand am 18. Juli 2024)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -714,9 +714,9 @@ Ausgestellt nach dem Internationalen Übereinkommen zur Kontrolle und Behandlung
 
 durch
 
-*(vollständige Bezeichnung der gemäss dem Übereinkommen zuständigen Person beziehung**s**weise ermächtigten Stelle)*
+*(vollständige Bezeichnung der gemäss dem Übereinkommen zuständigen Person beziehungsweise ermächtigten Stelle)*
 
-Angaben zum Schiff *[^8]*
+Angaben zum Schiff [^8]
 
 Name des Schiffes
 
@@ -958,9 +958,9 @@ Unterscheidungssignal:
 |  | Unterschrift des Kapitäns: |
 |---|---|
 
-Geltungsbereich am 24. November 2021
+Geltungsbereich am 18. Juli 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 11. Mai | 2007 B | 8. September | 2017 |
 | Albanien | 15. Januar | 2009 B | 8. September | 2017 |
@@ -971,15 +971,15 @@ Geltungsbereich am 24. November 2021
 | Bangladesch | 7. Juni | 2018 B | 7. September | 2018 |
 | Barbados | 11. Mai | 2007 B | 8. September | 2017 |
 | Belarus | 23. März | 2020 B | 23. Juni | 2020 |
-| Belgien | 7. März | 2016 | 8. September | 2017 |
+| Belgien | 7. März | 2016 B | 8. September | 2017 |
 | Brasilien | 14. April | 2010 | 8. September | 2017 |
 | Bulgarien | 30. April | 2018 B | 30. Juli | 2018 |
-| China |  |  |  |  |
-| Hongkong | 13. Mai | 2020 | 13. August | 2020 |
+| China | 22. Oktober | 2018 B | 22. Januar | 2019 |
+| Hongkong | 13. August | 2020 | 13. August | 2020 |
 | Macau | 22. Januar | 2019 | 22. Januar | 2019 |
-| Cook-Inseln | 2. Februar | 2010 | 8. September | 2017 |
-| Deutschland | 20. Juni | 2013 | 8. September | 2017 |
-| Dänemark* <sup>a</sup> | 11. September | 2012 | 8. September | 2017 |
+| Côte d’Ivoire | 17. März | 2023 B | 17. Juni | 2023 |
+| Deutschland | 20. Juni | 2013 B | 8. September | 2017 |
+| Dänemark | 11. September | 2012 B | 8. September | 2017 |
 | Färöer | 28. August | 2015 | 8. September | 2017 |
 | Grönland | 16. Dezember | 2020 | 16. Dezember | 2020 |
 | Dominikanische Republik | 12. Oktober | 2021 B | 12. Januar | 2022 |
@@ -992,17 +992,20 @@ Geltungsbereich am 24. November 2021
 | Ghana | 26. November | 2015 B | 8. September | 2017 |
 | Grenada | 26. Juli | 2018 B | 26. Oktober | 2018 |
 | Griechenland | 26. Juni | 2017 B | 26. September | 2017 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. August | 2022 |
 | Guyana | 20. Februar | 2019 B | 20. Mai | 2019 |
 | Honduras | 10. Juli | 2017 B | 10. Oktober | 2017 |
-| Indonesien | 24. November | 2015 | 8. September | 2017 |
+| Indonesien | 24. November | 2015 B | 8. September | 2017 |
 | Irak | 30. September | 2021 B | 30. Dezember | 2021 |
 | Iran* | 6. April | 2011 B | 8. September | 2017 |
+| Irland | 30. November | 2023 B | 29. Februar | 2024 |
 | Jamaika | 11. September | 2017 B | 11. Dezember | 2017 |
 | Japan* | 10. Oktober | 2014 B | 8. September | 2017 |
 | Jordanien | 9. September | 2014 B | 8. September | 2017 |
+| Kamerun | 29. Juni | 2022 B | 29. September | 2022 |
 | Kanada | 8. April | 2010 B | 8. September | 2017 |
 | Katar | 8. Februar | 2018 B | 8. Mai | 2018 |
-| Kenia | 14. Januar | 2008 | 8. September | 2017 |
+| Kenia | 14. Januar | 2008 B | 8. September | 2017 |
 | Kiribati | 5. Februar | 2007 B | 8. September | 2017 |
 | Kongo (Kinshasa) | 19. Mai | 2014 B | 8. September | 2017 |
 | Korea (Süd-) | 10. Dezember | 2009 B | 8. September | 2017 |
@@ -1015,19 +1018,22 @@ Geltungsbereich am 24. November 2021
 | Malaysia | 27. September | 2010 B | 8. September | 2017 |
 | Malediven | 22. Juni | 2005 | 8. September | 2017 |
 | Malta | 7. September | 2017 B | 7. Dezember | 2017 |
-| Marokko | 23. November | 2015 | 8. September | 2017 |
+| Marokko | 23. November | 2015 B | 8. September | 2017 |
 | Marshallinseln | 26. November | 2009 B | 8. September | 2017 |
 | Mexiko | 18. März | 2008 B | 8. September | 2017 |
 | Mongolei | 28. September | 2011 B | 8. September | 2017 |
 | Montenegro | 29. November | 2011 B | 8. September | 2017 |
+| Myanmar | 17. August | 2022 B | 17. November | 2022 |
 | Namibia | 15. Juli | 2020 B | 15. Oktober | 2020 |
 | Nauru | 23. März | 2020 B | 23. Juni | 2020 |
 | Neuseeland | 9. Januar | 2017 B | 8. September | 2017 |
+| Cook-Inseln | 2. Februar | 2010 | 8. September | 2017 |
+| Niue | 18. Mai | 2012 B | 8. September | 2017 |
 | Niederlande | 10. Mai | 2010 | 8. September | 2017 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 20. Februar | 2014 | 8. September | 2017 |
 | Nigeria | 13. Oktober | 2005 B | 8. September | 2017 |
-| Niue | 18. Mai | 2012 B | 8. September | 2017 |
 | Norwegen | 29. März | 2007 B | 8. September | 2017 |
+| Oman | 1. Februar | 2022 B | 1. Mai | 2022 |
 | Palau | 28. September | 2011 B | 8. September | 2017 |
 | Panama* | 19. Oktober | 2016 B | 8. September | 2017 |
 | Peru | 10. Juni | 2016 B | 8. September | 2017 |
@@ -1036,6 +1042,7 @@ Geltungsbereich am 24. November 2021
 | Portugal | 19. Oktober | 2017 B | 19. Januar | 2018 |
 | Russland | 24. Mai | 2012 B | 8. September | 2017 |
 | Saudi-Arabien | 27. April | 2017 B | 8. September | 2017 |
+| São Tomé und Príncipe | 15. August | 2022 B | 15. November | 2022 |
 | Schweden* | 24. November | 2009 | 8. September | 2017 |
 | Schweiz | 24. September | 2013 B | 8. September | 2017 |
 | Serbien | 26. Juli | 2018 B | 26. Oktober | 2018 |
@@ -1054,8 +1061,11 @@ Geltungsbereich am 24. November 2021
 | Tuvalu | 2. Dezember | 2005 B | 8. September | 2017 |
 | Türkei* | 14. Oktober | 2014 B | 8. September | 2017 |
 | Vereinigte Arabische Emirate | 6. Juni | 2017 B | 8. September | 2017 |
+| Vereinigtes Königreich | 26. Mai | 2022 B | 26. August | 2022 |
+| Bermudas | 8. Mai | 2024 | 8. Mai | 2024 |
+| Vietnam | 24. Januar | 2024 B | 24. April | 2024 |
 | Zypern | 8. August | 2018 B | 8. November | 2018 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 2013 5523
 [^2]: SR 0.747.305.15
