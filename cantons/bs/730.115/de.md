@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2021-11-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/5370/show_as_json"
+version: "2024-07-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/6366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 22. November 2021)
+Vom 29. März 2018 (Stand 18. Juli 2024)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -374,23 +374,19 @@ beschliesst:
 
 <sup>1</sup> Das Bau- und Gastgewerbeinspektorat kann im Bauentscheid für ein Bauvorhaben die Eingabe von Ausführungsplänen verlangen.
 
-###### § 36 Erdbebentüchtigkeit
+###### § 36 Erdbebensicherheit \*
 
-<sup>1</sup> Bei Neubauten sind die Bestimmungen der Tragwerksnormen SIA 260 bis SIA 267 einzuhalten.
+<sup>1</sup> Bauten und Anlagen sind nach den Anforderungen der anerkannten Regeln der Technik zu erstellen und zu unterhalten, um die Sicherheit vor Erdbeben zu gewährleisten. \*
 
-<sup>2</sup> Bei Neubauten, die der Verordnung über den Schutz von Störfällen (Störfallverordnung StFV) vom 27. Februar 1991 unterstehen, müssen Abweichungen von der Bauwerksklasse (BWK) III begründet werden. Ein Nachweis der Gebrauchstauglichkeit ist bei diesen Gebäuden nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261 betreffend sekundärer Bauteile, Installationen und Einrichtungen, von denen eine Gefährdung für Personen und der Umwelt ausgeht, sind einzuhalten.
+<sup>2</sup> Im Baubewilligungsverfahren ist, wenn die Baukostensumme Fr. 1 Mio. und mehr beträgt, mit dem Baubegehren der Ingenieurbericht einzureichen sowie zu deklarieren, ob gemäss diesem Ingenieurbericht Ertüchtigungsmassnahmen umzusetzen sind oder nicht. Ausgenommen davon sind Einfamilienhäuser. \*
 
-<sup>3</sup> Die Überprüfung bestehender Gebäude bezüglich Erdbeben erfolgt nach SIA-Norm 269/8.
+<sup>3</sup> Betrifft das Baubegehren Anlagen im Geltungsbereich der Störfallverordnung (StFV), müssen Abweichungen von der Bauwerksklasse (BWK) III begründet werden. Für Anlagen, bei denen eine schwere Schädigung nicht ausgeschlossen werden kann, ist der Schutzgrad unter Einbezug der zuständigen Vollzugsbehörde festzulegen. Die Gebrauchstauglichkeit ist bezüglich dem Schutzziel «Aufrechterhaltung der Sicherheitsbarriere» nachzuweisen. Mit dem Baubegehren sind die Ergebnisse der Arbeitsschritte, die Nutzungsvereinbarung, die Projektbasis und der Ingenieurbericht einzureichen. \*
 
-<sup>4</sup> Bei Umbauten (z.B. Anbau, Aufbau oder Aufstockung, Eingriff in die Tragstruktur) sind ausser bei Bagatellfällen erforderliche Ertüchtigungsmassnahmen gemäss SIA-Norm 269/8 umzusetzen. Falls bei Umbauten die Kriterien der SIA-Norm 269/8 keine verhältnismässige Ertüchtigungsmassnahme belegen, darf keine Verschlechterung des bisherigen Sicherheitsniveaus erfolgen.
+<sup>4</sup> Für die Richtigkeit der Angaben im Baubegehren und den Inhalt der eingereichten Dokumente ist die Projektverfasserin bzw. der Projektverfasser verantwortlich. Die Bewilligungsbehörde prüft lediglich die Vollständigkeit der eingereichten Dokumente. \*
 
-<sup>5</sup> Als Bagatellfälle gemäss Abs. 4 hiervor gelten:
+<sup>5</sup> … \*
 
-- a) wenn die baulichen Eingriffe nicht mehr als 10% des Gebäudeversicherungswertes ausmachen oder die Gesamtsanierungskosten von 1 Mio. Franken nicht überstiegen werden;
-- b) Dachgeschossausbauten zu Wohnzwecken;
-- c) Umbauten von Einfamilienhäusern.
-
-<sup>6</sup> Bei Umbauten an Objekten, die der StFV unterstehen, kommt der Absatz 5 hiervor nicht zur Anwendung. Abweichungen von der BWK III müssen begründet werden. Ein Nachweis der Gebrauchstauglichkeit ist bei diesen Gebäuden nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261 betreffend sekundärer Bauteile, Installationen und Einrichtungen, von denen eine Gefährdung für Personen und der Umwelt ausgeht, sind einzuhalten.
+<sup>6</sup> … \*
 
 ###### § 37 Anträge auf Ausnahmebewilligung (§ 80 ff. BPG und § 25 BPV)
 
@@ -674,6 +670,13 @@ KB 25.04.2018
 | 11.11.2021 | 22.11.2021 | § 12 Abs. 1, lit. e) | geändert | KB 17.11.2021 |
 | 11.11.2021 | 22.11.2021 | § 14 Abs. 1, lit. s) | geändert | KB 17.11.2021 |
 | 11.11.2021 | 22.11.2021 | § 14 Abs. 1, lit. t) | eingefügt | KB 17.11.2021 |
+| 05.07.2024 | 18.07.2024 | § 36 | Titel geändert | KB 13.07.2024 |
+| 05.07.2024 | 18.07.2024 | § 36 Abs. 1 | geändert | KB 13.07.2024 |
+| 05.07.2024 | 18.07.2024 | § 36 Abs. 2 | geändert | KB 13.07.2024 |
+| 05.07.2024 | 18.07.2024 | § 36 Abs. 3 | geändert | KB 13.07.2024 |
+| 05.07.2024 | 18.07.2024 | § 36 Abs. 4 | geändert | KB 13.07.2024 |
+| 05.07.2024 | 18.07.2024 | § 36 Abs. 5 | aufgehoben | KB 13.07.2024 |
+| 05.07.2024 | 18.07.2024 | § 36 Abs. 6 | aufgehoben | KB 13.07.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -703,6 +706,13 @@ KB 25.04.2018
 | § 24 | 03.04.2020 | 05.05.2020 | Titel geändert | KB 25.04.2020 |
 | § 24 Abs. 1 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 24 Abs. 3 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
+| § 36 | 05.07.2024 | 18.07.2024 | Titel geändert | KB 13.07.2024 |
+| § 36 Abs. 1 | 05.07.2024 | 18.07.2024 | geändert | KB 13.07.2024 |
+| § 36 Abs. 2 | 05.07.2024 | 18.07.2024 | geändert | KB 13.07.2024 |
+| § 36 Abs. 3 | 05.07.2024 | 18.07.2024 | geändert | KB 13.07.2024 |
+| § 36 Abs. 4 | 05.07.2024 | 18.07.2024 | geändert | KB 13.07.2024 |
+| § 36 Abs. 5 | 05.07.2024 | 18.07.2024 | aufgehoben | KB 13.07.2024 |
+| § 36 Abs. 6 | 05.07.2024 | 18.07.2024 | aufgehoben | KB 13.07.2024 |
 | § 43 Abs. 1 | 04.01.2021 | 11.01.2021 | geändert | KB 06.01.2021 |
 | § 43 Abs. 2 | 04.01.2021 | 11.01.2021 | geändert | KB 06.01.2021 |
 
