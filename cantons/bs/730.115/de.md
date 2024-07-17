@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2021-11-22"
-source: "https://www.lexfind.ch/tolv/240449/de"
+version: "2024-07-18"
+source: "https://www.lexfind.ch/tolv/241807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung
 
 1)
 
-Vom 29. März 2018 (Stand 22. November 2021)
+Vom 29. März 2018 (Stand 18. Juli 2024)
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 gestützt auf § 67 der Bau- und Planungsverordnung (BPV) vom 19. Dezember 2000 2),
 beschliesst:
@@ -719,47 +719,41 @@ Ausführungsplänen verlangen.
 
 § 36
 
-Erdbebentüchtigkeit
+Erdbebensicherheit *
 
-Bei Neubauten sind die Bestimmungen der Tragwerksnormen SIA 260 bis SIA 267 einzuhalten.
-Bei Neubauten, die der Verordnung über den Schutz von Störfällen (Störfallverordnung StFV) vom
-27. Februar 1991 unterstehen, müssen Abweichungen von der Bauwerksklasse (BWK) III begründet
-werden. Ein Nachweis der Gebrauchstauglichkeit ist bei diesen Gebäuden nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261 betreffend sekundärer Bauteile, Installationen und Einrichtungen, von denen eine Gefährdung für Personen und der Umwelt ausgeht, sind einzuhalten.
-3
-Die Überprüfung bestehender Gebäude bezüglich Erdbeben erfolgt nach SIA-Norm 269/8.
-4
-Bei Umbauten (z.B. Anbau, Aufbau oder Aufstockung, Eingriff in die Tragstruktur) sind ausser bei
-Bagatellfällen erforderliche Ertüchtigungsmassnahmen gemäss SIA-Norm 269/8 umzusetzen. Falls bei
-Umbauten die Kriterien der SIA-Norm 269/8 keine verhältnismässige Ertüchtigungsmassnahme belegen, darf keine Verschlechterung des bisherigen Sicherheitsniveaus erfolgen.
-5
-Als Bagatellfälle gemäss Abs. 4 hiervor gelten:
-a)
-wenn die baulichen Eingriffe nicht mehr als 10% des Gebäudeversicherungswertes ausmachen oder die Gesamtsanierungskosten von 1 Mio. Franken nicht überstiegen werden;
-b)
-Dachgeschossausbauten zu Wohnzwecken;
-c)
-Umbauten von Einfamilienhäusern.
-1
+Bauten und Anlagen sind nach den Anforderungen der anerkannten Regeln der Technik zu erstellen
+und zu unterhalten, um die Sicherheit vor Erdbeben zu gewährleisten. *
 2
-
-Bei Umbauten an Objekten, die der StFV unterstehen, kommt der Absatz 5 hiervor nicht zur Anwendung. Abweichungen von der BWK III müssen begründet werden. Ein Nachweis der Gebrauchstauglichkeit ist bei diesen Gebäuden nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261
-betreffend sekundärer Bauteile, Installationen und Einrichtungen, von denen eine Gefährdung für Personen und der Umwelt ausgeht, sind einzuhalten.
+Im Baubewilligungsverfahren ist, wenn die Baukostensumme Fr. 1 Mio. und mehr beträgt, mit dem
+Baubegehren der Ingenieurbericht einzureichen sowie zu deklarieren, ob gemäss diesem Ingenieurbericht Ertüchtigungsmassnahmen umzusetzen sind oder nicht. Ausgenommen davon sind Einfamilienhäuser. *
+3
+Betrifft das Baubegehren Anlagen im Geltungsbereich der Störfallverordnung (StFV), müssen Abweichungen von der Bauwerksklasse (BWK) III begründet werden. Für Anlagen, bei denen eine
+schwere Schädigung nicht ausgeschlossen werden kann, ist der Schutzgrad unter Einbezug der zuständigen Vollzugsbehörde festzulegen. Die Gebrauchstauglichkeit ist bezüglich dem Schutzziel «Aufrechterhaltung der Sicherheitsbarriere» nachzuweisen. Mit dem Baubegehren sind die Ergebnisse der
+Arbeitsschritte, die Nutzungsvereinbarung, die Projektbasis und der Ingenieurbericht einzureichen. *
+4
+Für die Richtigkeit der Angaben im Baubegehren und den Inhalt der eingereichten Dokumente ist die
+Projektverfasserin bzw. der Projektverfasser verantwortlich. Die Bewilligungsbehörde prüft lediglich
+die Vollständigkeit der eingereichten Dokumente. *
+5
+…*
 6
-
-10
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
+…*
+1
 
 § 37
-
-730.115
 
 Anträge auf Ausnahmebewilligung (§ 80 ff. BPG und § 25 BPV)
 
 Wenn das Bauvorhaben Abweichungen von Bauvorschriften vorsieht, sind die Anträge auf Ausnahmebewilligungen und die entsprechende Begründung in der Regel mit dem Baubegehren einzureichen.
 1
 
+10
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
 § 38
+
+730.115
 
 Publikation
 
@@ -834,6 +828,13 @@ Bau- und Verkehrsdepartement bezeichneten Gerät in Selbstbedienung unentgeltlic
 Formaten A4 oder A3 erstellt werden. Kopien in grösseren Formaten sind nicht möglich. *
 1
 
+§ 44
+
+Akteneinsicht nach Ablauf der Einsprachefrist
+
+Nach Ablauf der Auflage- resp. Einsprachefrist haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht. In die Stellungnahmen der mitwirkenden Behörden ist vor dem Entscheid nur den Verfahrensbeteiligten Einsicht zu geben. Kopien sind wie während der Auflage- resp. Einsprachefrist möglich.
+1
+
 4)
 
 www.bgi.bs.ch
@@ -842,20 +843,14 @@ www.bgi.bs.ch
 
 Bau- und Planungsverordnung: Ausführungsbestimmungen
 
-§ 44
-
 730.115
 
-Akteneinsicht nach Ablauf der Einsprachefrist
-
-Nach Ablauf der Auflage- resp. Einsprachefrist haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht. In die Stellungnahmen der mitwirkenden Behörden ist vor dem Entscheid nur den Verfahrensbeteiligten Einsicht zu geben. Kopien sind wie während der Auflage- resp. Einsprachefrist möglich.
-2
 Bis zur Baufreigabe haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher
 Anspruch auf Akteneinsicht in das gesamte Dossier. Vorbehalten bleibt die Einschränkung durch besondere Geheimhaltungsinteressen der Bauherrin oder des Bauherrn. Kopien sind wie während der
 Auflage- resp. Einsprachefrist möglich.
 3
 Besondere Geheimhaltungsinteressen sind von den Verfahrensbeteiligten darzulegen. In solchen Fällen ist nach Möglichkeit eine Trennung der Unterlagen vorzunehmen.
-1
+2
 
 § 45
 
@@ -908,20 +903,19 @@ Das Bau- und Gastgewerbeinspektorat und die mitwirkenden Behörden können Beans
 präzisierende Anforderungen mit grüner Farbe in den Plänen, Beilagen und Nachweisen des Baubegehrens bezeichnen. Solche Plankorrekturen sind Auflagen des Entscheides gleichgestellt, sie bilden
 Bestandteil des Bauentscheides. Massgebend sind jedoch die Auflagen im Bauentscheid und gehen
 den Plankorrekturen vor.
+3
+Soll die Festsetzung einer allfälligen Mehrwertabgabe erst nach Erteilung der Baubewilligung erfolgen, so wird ein diesbezüglicher Vorbehalt in den Bauentscheid aufgenommen. Die Zahlung der
+Mehrwertabgabe muss spätestens bis zur Bauvollendung resp. definitiven Nutzungsfreigabe erfolgt
+sein.
 1
 
 12
 
 Bau- und Planungsverordnung: Ausführungsbestimmungen
 
-730.115
-
-Soll die Festsetzung einer allfälligen Mehrwertabgabe erst nach Erteilung der Baubewilligung erfolgen, so wird ein diesbezüglicher Vorbehalt in den Bauentscheid aufgenommen. Die Zahlung der
-Mehrwertabgabe muss spätestens bis zur Bauvollendung resp. definitiven Nutzungsfreigabe erfolgt
-sein.
-3
-
 § 49
+
+730.115
 
 Einspracheentscheid
 
@@ -1497,6 +1491,76 @@ eingefügt
 
 KB 17.11.2021
 
+05.07.2024
+
+18.07.2024
+
+§ 36
+
+Titel geändert
+
+KB 13.07.2024
+
+05.07.2024
+
+18.07.2024
+
+§ 36 Abs. 1
+
+geändert
+
+KB 13.07.2024
+
+05.07.2024
+
+18.07.2024
+
+§ 36 Abs. 2
+
+geändert
+
+KB 13.07.2024
+
+05.07.2024
+
+18.07.2024
+
+§ 36 Abs. 3
+
+geändert
+
+KB 13.07.2024
+
+05.07.2024
+
+18.07.2024
+
+§ 36 Abs. 4
+
+geändert
+
+KB 13.07.2024
+
+05.07.2024
+
+18.07.2024
+
+§ 36 Abs. 5
+
+aufgehoben
+
+KB 13.07.2024
+
+05.07.2024
+
+18.07.2024
+
+§ 36 Abs. 6
+
+aufgehoben
+
+KB 13.07.2024
+
 18
 
 730.115
@@ -1753,6 +1817,76 @@ KB 25.04.2020
 geändert
 
 KB 25.04.2020
+
+§ 36
+
+05.07.2024
+
+18.07.2024
+
+Titel geändert
+
+KB 13.07.2024
+
+§ 36 Abs. 1
+
+05.07.2024
+
+18.07.2024
+
+geändert
+
+KB 13.07.2024
+
+§ 36 Abs. 2
+
+05.07.2024
+
+18.07.2024
+
+geändert
+
+KB 13.07.2024
+
+§ 36 Abs. 3
+
+05.07.2024
+
+18.07.2024
+
+geändert
+
+KB 13.07.2024
+
+§ 36 Abs. 4
+
+05.07.2024
+
+18.07.2024
+
+geändert
+
+KB 13.07.2024
+
+§ 36 Abs. 5
+
+05.07.2024
+
+18.07.2024
+
+aufgehoben
+
+KB 13.07.2024
+
+§ 36 Abs. 6
+
+05.07.2024
+
+18.07.2024
+
+aufgehoben
+
+KB 13.07.2024
 
 § 43 Abs. 1
 
