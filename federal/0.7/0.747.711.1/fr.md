@@ -4,28 +4,22 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocole de 2005 du 14 octobre 2005 relatif au Protocole pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20200611/fr/xml/fedlex-data-admin-ch-eli-cc-2010-457-20200611-fr-xml-2.xml"
+version: "2024-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20240722/fr/xml/fedlex-data-admin-ch-eli-cc-2010-457-20240722-fr-xml-5.xml"
 format: "akn"
 ---
 
 0.747.711.1
 
-RO **2010** 3345; FF **2008** 1041
+<sup></sup>RO **2010** 3345; FF **2008** 1041
 
 Texte original
 
 Protocole de 2005<br>relatif au Protocole pour la répression d’actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental
 
-Conclu à Londres le 14 octobre 2005
+Conclu à Londres le 14 octobre 2005<br>Approuvé par l’Assemblée fédérale le 13 juin 2008[^1]<br>Instrument de ratification déposé par la Suisse le 15 octobre 2008<br>Entré en vigueur pour la Suisse le 28 juillet 2010
 
-Approuvé par l’Assemblée fédérale le 13 juin 2008[^1]
-
-Instrument de ratification déposé par la Suisse le 15 octobre 2008
-
-Entré en vigueur pour la Suisse le 28 juillet 2010
-
-(Etat le 11 juin 2020)
+(État le 22 juillet 2024)
 
 Les États parties au présent Protocole,
 
@@ -195,15 +189,16 @@ Fait à Londres, ce quatorze octobre deux mille cinq.
 
 (Suivent les signatures)
 
-Champ d’application le 11 juin 2020
+Champ d’application le 22 juillet 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 25 janvier | 2011 A | 25 avril | 2011 |
 | Allemagne | 29 janvier | 2016 | 28 avril | 2016 |
 | Antigua-et-Barbuda | 24 novembre | 2015 | 22 février | 2016 |
 | Arabie Saoudite | 31 juillet | 2013 A | 29 octobre | 2013 |
 | Autriche | 18 juin | 2010 | 16 septembre | 2010 |
+| Barbade | 8 mars | 2023 A | 6 juin | 2023 |
 | Belgique | 2 juillet | 2019 A | 2 octobre | 2019 |
 | Bénin | 28 juin | 2018 A | 26 septembre | 2018 |
 | Bulgarie | 7 octobre | 2010 | 5 janvier | 2011 |
@@ -216,10 +211,12 @@ Champ d’application le 11 juin 2020
 | Estonie | 16 mai | 2008 | 28 juillet | 2010 |
 | États-Unis | 28 août | 2015 | 26 novembre | 2015 |
 | Fidji | 21 mai | 2008 A | 28 juillet | 2010 |
+| Finlande | 26 mai | 2020 | 24 août | 2020 |
 | France* | 9 mai | 2018 | 7 août | 2018 |
 | Ghana | 18 novembre | 2019 A | 16 février | 2020 |
 | Grèce | 11 septembre | 2013 | 10 décembre | 2013 |
 | Îles Marshall | 9 mai | 2008 A | 28 juillet | 2010 |
+| Iraq | 6 mars | 2024 A | 4 juin | 2024 |
 | Jamaïque | 28 novembre | 2013 A | 26 février | 2014 |
 | Kazakhstan | 3 mai | 2019 A | 1<sup>er</sup> août | 2019 |
 | Lettonie | 16 novembre | 2009 A | 28 juillet | 2010 |
@@ -244,7 +241,7 @@ Champ d’application le 11 juin 2020
 | Turquie | 21 juin | 2019 | 19 septembre | 2019 |
 | Uruguay | 29 avril | 2015 A | 28 juillet | 2015 |
 | Vanuatu | 20 août | 2008 A | 28 juillet | 2010 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org/ > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groenland.<sup>b</sup>Pour le Royaume en Europe et la partie caribéenne des Pays-Bas (Bonaire, Sint Eustatius et Saba). |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groenland.<sup>b</sup> Pour le Royaume en Europe et la partie caribéenne des Pays-Bas (Bonaire, Sint Eustatius et Saba). |  |  |  |  |
 
 [^1]: RO 2010 3343
 [^2]: RS 0.747.711
