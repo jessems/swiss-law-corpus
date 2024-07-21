@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo al Protocollo per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20200611/it/xml/fedlex-data-admin-ch-eli-cc-2010-457-20200611-it-xml-2.xml"
+version: "2024-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20240722/it/xml/fedlex-data-admin-ch-eli-cc-2010-457-20240722-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumento depositato dalla Svizzera il 15 ottobre 2008
 
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 11 giugno 2020)
+(Stato 22 luglio 2024)
 
 Gli Stati Parte al presente Protocollo,
 
@@ -195,7 +195,7 @@ Fatto a Londra il quattordici ottobre due mila cinque.
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 giugno 2020
+Campo d’applicazione il 22 luglio 2024
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -203,6 +203,7 @@ Campo d’applicazione l’11 giugno 2020
 | Antigua e Barbuda | 24 novembre | 2015 | 22 febbraio | 2016 |
 | Arabia Saudita | 31 luglio | 2013 A | 29 ottobre | 2013 |
 | Austria | 18 giugno | 2010 | 16 settembre | 2010 |
+| Barbados | 8 marzo | 2023 A | 6 giugno | 2023 |
 | Belgio | 2 luglio | 2019 A | 2 ottobre | 2019 |
 | Benin | 28 giugno | 2018 A | 26 settembre | 2018 |
 | Bulgaria | 7 ottobre | 2010 | 5 gennaio | 2011 |
@@ -213,12 +214,14 @@ Campo d’applicazione l’11 giugno 2020
 | Dominicana, Repubblica | 9 ottobre | 2010 A | 28 luglio | 2010 |
 | Estonia | 16 maggio | 2008 | 28 luglio | 2010 |
 | Figi | 21 maggio | 2008 A | 28 luglio | 2010 |
+| Finlandia | 26 maggio | 2020 | 24 agosto | 2020 |
 | Francia* | 9 maggio | 2018 | 7 agosto | 2018 |
 | Germania | 29 gennaio | 2016 | 28 aprile | 2016 |
 | Ghana | 18 novembre | 2019 A | 16 febbraio | 2020 |
 | Giamaica | 28 novembre | 2013 A | 26 febbraio | 2014 |
 | Gibuti | 23 aprile | 2014 A | 22 luglio | 2014 |
 | Grecia | 11 settembre | 2013 | 10 dicembre | 2013 |
+| Iraq | 6 marzo | 2024 A | 4 giugno | 2024 |
 | Kazakistan | 3 maggio | 2019 A | 1° agosto | 2019 |
 | Lettonia | 16 novembre | 2009 A | 28 luglio | 2010 |
 | Liechtenstein | 28 agosto | 2009 | 28 luglio | 2010 |
@@ -244,7 +247,7 @@ Campo d’applicazione l’11 giugno 2020
 | Turchia | 21 giugno | 2019 | 19 settembre | 2019 |
 | Uruguay | 29 aprile | 2015 A | 28 luglio | 2015 |
 | Vanuatu | 20 agosto | 2008 A | 28 luglio | 2010 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere ottenuto sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org/ > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.<sup>b</sup> Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba). |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.<sup>b</sup> Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba). |  |  |  |  |
 
 [^1]: RU 2010 3343
 [^2]: RS 0.747.711

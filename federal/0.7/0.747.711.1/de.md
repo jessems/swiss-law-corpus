@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20200611/de/xml/fedlex-data-admin-ch-eli-cc-2010-457-20200611-de-xml-2.xml"
+version: "2024-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20240722/de/xml/fedlex-data-admin-ch-eli-cc-2010-457-20240722-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 11. Juni 2020)
+(Stand am 22. Juli 2024)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -123,7 +123,7 @@ Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit 
 
 Folgender Wortlaut wird als Artikel 4<sup>bis</sup> des Protokolls eingefügt:
 
-Art. 4<sup>bis</sup>Schlussklauseln des Protokolls von 2005 zur Bekämpfung <br>widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
+Art. 4<sup>bis</sup> Schlussklauseln des Protokolls von 2005 zur Bekämpfung <br>widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
 
 Die Schlussklauseln des Protokolls von 2005 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden, sind die Artikel 8–13 des Protokolls von 2005 zum Protokoll von 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden. Bezugnahmen auf Vertragsstaaten im vorliegenden Protokoll gelten als Bezugnahmen auf Vertragsstaaten des Protokolls von 2005.
 
@@ -195,25 +195,28 @@ Geschehen zu London am 14. Oktober 2005.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. Juni 2020
+Geltungsbereich am 22. Juli 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 25. Januar | 2011 B | 25. April | 2011 |
 | Antigua und Barbuda | 24. November | 2015 | 22. Februar | 2016 |
+| Barbados | 8. März | 2023 B | 6. Juni | 2023 |
 | Belgien | 2. Juli | 2019 B | 2. Oktober | 2019 |
 | Benin | 28. Juni | 2018 B | 26. September | 2018 |
 | Bulgarien | 7. Oktober | 2010 | 5. Januar | 2011 |
 | Côte d’Ivoire | 23. März | 2012 B | 21. Juni | 2012 |
-| Dänemark<sup>*</sup> <sup>a</sup> | 14. September | 2018 | 13. Dezember | 2018 |
+| Dänemark* <sup>a</sup> | 14. September | 2018 | 13. Dezember | 2018 |
 | Deutschland | 29. Januar | 2016 | 28. April | 2016 |
 | Dominikanische Republik | 9. Oktober | 2010 B | 28. Juli | 2010 |
 | Dschibuti | 23. April | 2014 B | 22. Juli | 2014 |
 | Estland | 16. Mai | 2008 | 28. Juli | 2010 |
 | Fidschi | 21. Mai | 2008 B | 28. Juli | 2010 |
-| Frankreich<sup>*</sup> | 9. Mai | 2018 | 7. August | 2018 |
+| Finnland | 26. Mai | 2020 | 24. August | 2020 |
+| Frankreich* | 9. Mai | 2018 | 7. August | 2018 |
 | Ghana | 18. November | 2019 B | 16. Februar | 2020 |
 | Griechenland | 11. September | 2013 | 10. Dezember | 2013 |
+| Irak | 6. März | 2024 B | 4. Juni | 2024 |
 | Jamaika | 28. November | 2013 B | 26. Februar | 2014 |
 | Kasachstan | 3. Mai | 2019 B | 1. August | 2019 |
 | Katar | 10. Januar | 2014 B | 10. April | 2014 |
@@ -244,7 +247,7 @@ Geltungsbereich am 11. Juni 2020
 | Uruguay | 29. April | 2015 B | 28. Juli | 2015 |
 | Vanuatu | 20. August | 2008 B | 28. Juli | 2010 |
 | Vereinigte Staaten | 28. August | 2015 | 26. November | 2015 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und für Grönland.<sup>b</sup> Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, Sint Eustatius und Saba). |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und für Grönland.<sup>b</sup> Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, <br>Sint Eustatius und Saba). |  |  |  |  |
 
 [^1]: AS 2010 3343
 [^2]: SR 0.747.711
