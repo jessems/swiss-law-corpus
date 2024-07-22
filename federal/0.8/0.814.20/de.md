@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Übereinkommen vom 17. März 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen (mit Anhängen)"
 lang: "de"
-version: "2023-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20230420/de/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20230420-de-xml-3.xml"
+version: "2024-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20240723/de/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20240723-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1997** 835; BBl **1994** I 261
 
 Abgeschlossen in Helsinki am 17. März 1992 <br>Von der Bundesversammlung genehmigt am 2. Juni 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1995 <br>In Kraft getreten für die Schweiz am 6. Oktober 1996
 
-(Stand am 20. April 2023)
+(Stand am 23. Juli 2024)
 
 Präambel
 
@@ -435,7 +435,7 @@ indem sie alle ihnen zur Verfügung stehenden Mittel nutzen.
 
 18. Jede sich zwischen den Vertragsparteien aufgrund der Auslegung oder der Ausführung des Schiedsspruchs ergebende Streitigkeit kann von jeder Partei dem Schiedsgericht, welches den Schiedsspruch aussprach, vorgelegt werden oder kann, wenn dieses Schiedsgericht nicht zur Verfügung steht, einem für diesen Zweck in derselben Art und Weise eingesetzten Gericht vorgelegt werden.
 
-Geltungsbereich am 20. April 2023
+Geltungsbereich am 23. Juli 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -445,12 +445,14 @@ Geltungsbereich am 20. April 2023
 | Belgien <sup>a</sup> | 8. November | 2000 | 6. Februar | 2001 |
 | Bosnien und Herzegowina <sup>a</sup> | 3. Dezember | 2009 B | 3. März | 2010 |
 | Bulgarien <sup>a</sup> | 28. Oktober | 2003 | 27. Januar | 2004 |
+| Côte d’Ivoire <sup>a</sup> | 10. Juli | 2024 B | 8. Oktober | 2024 |
 | Dänemark* <sup>a</sup> | 28. Mai | 1997 | 26. August | 1997 |
 | Deutschland* <sup>a</sup> | 30. Januar | 1995 | 6. Oktober | 1996 |
 | Estland <sup>a</sup> | 16. Juni | 1995 | 6. Oktober | 1996 |
 | Europäische Union (EU)<sup>a</sup> | 14. September | 1995 | 6. Oktober | 1996 |
 | Finnland <sup>a</sup> | 21. Februar | 1996 | 6. Oktober | 1996 |
 | Frankreich* <sup>a</sup> | 30. Juni | 1998 | 28. September | 1998 |
+| Gambia <sup>a</sup> | 17. Juli | 2023 B | 15. Oktober | 2023 |
 | Ghana <sup>a</sup> | 22. Juni | 2020 B | 20. September | 2020 |
 | Griechenland <sup>a</sup> | 6. September | 1996 | 5. Dezember | 1996 |
 | Guinea-Bissau <sup>a</sup> | 14. Juni | 2021 B | 12. September | 2021 |
@@ -465,11 +467,13 @@ Geltungsbereich am 20. April 2023
 | Luxemburg <sup>a</sup> | 7. Juni | 1994 | 6. Oktober | 1996 |
 | Moldau <sup>a</sup> | 4. Januar | 1994 B | 6. Oktober | 1996 |
 | Montenegro <sup>a</sup> | 23. Juni | 2014 B | 21. September | 2014 |
+| Namibia <sup>a</sup> | 8. Juni | 2023 B | 6. September | 2023 |
 | Niederlande* <sup>a b</sup> | 14. März | 1995 | 6. Oktober | 1996 |
 | Nigeria <sup>a</sup> | 22. März | 2023 B | 20. Juni | 2023 |
 | Nordmazedonien <sup>a</sup> | 28. Juli | 2015 B | 26. Oktober | 2015 |
 | Norwegen <sup>a</sup> | 1. April | 1993 | 6. Oktober | 1996 |
 | Österreich* <sup>a</sup> | 25. Juli | 1996 | 23. Oktober | 1996 |
+| Panama <sup>a</sup> | 6. Juli | 2023 B | 4. Oktober | 2023 |
 | Polen <sup>a</sup> | 15. März | 2000 | 13. Juni | 2000 |
 | Portugal <sup>a</sup> | 9. Dezember | 1994 | 6. Oktober | 1996 |
 | Rumänien <sup>a</sup> | 31. Mai | 1995 | 6. Oktober | 1996 |
@@ -478,6 +482,7 @@ Geltungsbereich am 20. April 2023
 | Schweiz <sup>a</sup> | 23. Mai | 1995 | 6. Oktober | 1996 |
 | Senegal <sup>a</sup> | 31. August | 2018 B | 29. November | 2018 |
 | Serbien* <sup>a</sup> | 27. August | 2010 B | 25. November | 2010 |
+| Simbabwe <sup>a</sup> | 19. Juli | 2024 B | 17. Oktober | 2024 |
 | Slowakei <sup>a</sup> | 7. Juli | 1999 B | 5. Oktober | 1999 |
 | Slowenien <sup>a</sup> | 13. April | 1999 B | 12. Juli | 1999 |
 | Spanien* <sup>a</sup> | 16. Februar | 2000 | 16. Mai | 2000 |
@@ -488,7 +493,7 @@ Geltungsbereich am 20. April 2023
 | Ukraine <sup>a</sup> | 8. Oktober | 1999 B | 6. Januar | 2000 |
 | Ungarn <sup>a</sup> | 2. September | 1994 | 6. Oktober | 1996 |
 | Usbekistan <sup>a</sup> | 4. September | 2007 B | 3. Dezember | 2007 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat den Beschluss III/1 vom 28. November 2003 angenommen <br>(Änderung der Artikel 25 und 26 des Übereinkommens).<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat den Beschluss III/1 vom 28. November 2003 angenommen <br>(Änderung der Artikel 25 und 26 des Übereinkommens).<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1997 834
 [^2]: Eingefügt durch Beschluss III/1 vom 28. Nov. 2003, in Kraft seit 6. Febr. 2013 (AS 2013 377).
