@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen)"
 lang: "de"
-version: "2022-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20220916/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20220916-de-xml-3.xml"
+version: "2024-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20240723/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20240723-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 6. Oktober 2017
 
 In Kraft getreten für die Schweiz am 5. November 2017
 
-(Stand am 16. September 2022)
+(Stand am 23. Juli 2024)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -453,9 +453,9 @@ Geschehen zu Paris am 12. Dezember 2015.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. September 2022
+Geltungsbereich am 23. Juli 2024
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 15. Februar | 2017 | 17. März | 2017 |
 | Ägypten | 29. Juni | 2017 | 29. Juli | 2017 |
@@ -491,16 +491,17 @@ Geltungsbereich am 16. September 2022
 | China | 3. September | 2016 | 4. November | 2016 |
 | Hongkong | 3. September | 2016 | 4. November | 2016 |
 | Macau | 3. September | 2016 | 4. November | 2016 |
-| Cook-Inseln* | 1. September | 2016 | 4. November | 2016 |
 | Costa Rica | 13. Oktober | 2016 | 12. November | 2016 |
 | Côte d’Ivoire | 25. Oktober | 2016 | 24. November | 2016 |
-| Dänemark <sup>a</sup> | 1. November | 2016 | 1. Dezember | 2016 |
+| Dänemark | 1. November | 2016 | 1. Dezember | 2016 |
+| Grönland | 2. Juli | 2024 | 2. Juli | 2024 |
 | Deutschland | 5. Oktober | 2016 | 4. November | 2016 |
 | Dominica | 21. September | 2016 | 4. November | 2016 |
 | Dominikanische Republik | 21. September | 2017 | 21. Oktober | 2017 |
 | Dschibuti | 11. November | 2016 | 11. Dezember | 2016 |
 | Ecuador | 20. September | 2017 | 20. Oktober | 2017 |
 | El Salvador | 27. März | 2017 | 26. April | 2017 |
+| Eritrea | 7. Februar | 2023 | 9. März | 2023 |
 | Estland | 4. November | 2016 | 4. Dezember | 2016 |
 | Eswatini | 21. September | 2016 | 4. November | 2016 |
 | Europäische Union* | 5. Oktober | 2016 | 4. November | 2016 |
@@ -512,7 +513,7 @@ Geltungsbereich am 16. September 2022
 | Georgien | 8. Mai | 2017 | 7. Juni | 2017 |
 | Ghana | 21. September | 2016 | 4. November | 2016 |
 | Grenada | 22. April | 2016 | 4. November | 2016 |
-| Griechenland | 14. Oktober | 2016 | 13. November | 2016 |
+| Griechenland** | 14. Oktober | 2016 | 13. November | 2016 |
 | Guatemala | 25. Januar | 2017 | 24. Februar | 2017 |
 | Guinea | 21. September | 2016 | 4. November | 2016 |
 | Guinea-Bissau | 22. Oktober | 2018 | 21. November | 2018 |
@@ -577,12 +578,13 @@ Geltungsbereich am 16. September 2022
 | Namibia | 21. September | 2016 | 4. November | 2016 |
 | Nauru* | 22. April | 2016 | 4. November | 2016 |
 | Nepal | 5. Oktober | 2016 | 4. November | 2016 |
-| Neuseeland <sup>b</sup> | 4. Oktober | 2016 | 4. November | 2016 |
+| Neuseeland <sup>a</sup> | 4. Oktober | 2016 | 4. November | 2016 |
+| Cook-Inseln* | 1. September | 2016 | 4. November | 2016 |
+| Niue* | 28. Oktober | 2016 | 27. November | 2016 |
 | Nicaragua | 23. Oktober | 2017 B | 22. November | 2017 |
-| Niederlande* <sup>c</sup> | 28. Juli | 2017 | 27. August | 2017 |
+| Niederlande* <sup>b</sup> | 28. Juli | 2017 | 27. August | 2017 |
 | Niger | 21. September | 2016 | 4. November | 2016 |
 | Nigeria | 16. Mai | 2017 | 15. Juni | 2017 |
-| Niue* | 28. Oktober | 2016 | 27. November | 2016 |
 | Nordmazedonien | 9. Januar | 2018 | 8. Februar | 2018 |
 | Norwegen | 20. Juni | 2016 | 4. November | 2016 |
 | Oman | 22. Mai | 2019 | 21. Juni | 2019 |
@@ -650,11 +652,14 @@ Geltungsbereich am 16. September 2022
 | Vereinigte Arabische Emirate | 21. September | 2016 | 4. November | 2016 |
 | Vereinigte Staaten | 20. Januar | 2021 | 19. Februar | 2021 |
 | Vereinigtes Königreich | 18. November | 2016 | 18. Dezember | 2016 |
+| Gibraltar | 23. September | 2022 | 23. September | 2022 |
+| Guernsey | 6. Dezember | 2023 | 6. Dezember | 2023 |
+| Insel Man | 23. März | 2023 | 23. März | 2023 |
 | Jersey | 29. April | 2022 | 29. April | 2022 |
 | Vietnam | 3. November | 2016 | 3. Dezember | 2016 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 | 10. November | 2016 |
 | Zypern | 4. Januar | 2017 | 3. Februar | 2017 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Grönland.<sup>b</sup> Das Abkommen gilt nicht für Tokelau.<sup>c</sup> Für den europäischen Teil der Niederlande. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Tokelau.<sup>b</sup> Für den europäischen Teil der Niederlande. |  |  |  |  |
 
 [^1]: Amtliche deutsche Übersetzung des Originaltexts.
 [^2]: Berichtigung vom 8. Dez. 2020 (AS 2020 5373).
