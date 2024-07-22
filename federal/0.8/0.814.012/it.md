@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima)"
 lang: "it"
-version: "2022-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20220916/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20220916-it-xml-3.xml"
+version: "2024-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20240723/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20240723-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Accordo di Parigi
 
 Concluso a Parigi il 12 dicembre 2015<br>Approvato dall’Assemblea federale il 16 giugno 2017[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 6 ottobre 2017<br>Entrato in vigore per la Svizzera il 5 novembre 2017
 
-(Stato 16 settembre 2022)
+(Stato 23 luglio 2024)
 
 Le Parti del presente Accordo,
 
@@ -447,7 +447,7 @@ Fatto a Parigi, il 12 dicembre 2015.
 
 (Seguono le firme)
 
-Campo d’applicazione il 16 settembre 2022
+Campo d’applicazione il 23 luglio 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -500,12 +500,14 @@ Campo d’applicazione il 16 settembre 2022
 | Costa Rica | 13 ottobre | 2016 | 12 novembre | 2016 |
 | Croazia | 24 maggio | 2017 | 23 giugno | 2017 |
 | Cuba | 28 dicembre | 2016 | 27 gennaio | 2017 |
-| Danimarca <sup>a</sup> | 1° novembre | 2016 | 1° dicembre | 2016 |
+| Danimarca | 1° novembre | 2016 | 1° dicembre | 2016 |
+| Groenlandia | 2 luglio | 2024 | 2 luglio | 2024 |
 | Dominica | 21 settembre | 2016 | 4 novembre | 2016 |
 | Ecuador | 20 settembre | 2017 | 20 ottobre | 2017 |
 | Egitto | 29 giugno | 2017 | 29 luglio | 2017 |
 | El Salvador | 27 marzo | 2017 | 26 aprile | 2017 |
 | Emirati Arabi Uniti | 21 settembre | 2016 | 4 novembre | 2016 |
+| Eritrea | 7 febbraio | 2023 | 9 marzo | 2023 |
 | Estonia | 4 novembre | 2016 | 4 dicembre | 2016 |
 | Eswatini | 21 settembre | 2016 | 4 novembre | 2016 |
 | Etiopia | 9 marzo | 2017 | 8 aprile | 2017 |
@@ -522,7 +524,7 @@ Campo d’applicazione il 16 settembre 2022
 | Giappone | 8 novembre | 2016 | 8 dicembre | 2016 |
 | Gibuti | 11 novembre | 2016 | 11 dicembre | 2016 |
 | Giordania | 4 novembre | 2016 | 4 dicembre | 2016 |
-| Grecia | 14 ottobre | 2016 | 13 novembre | 2016 |
+| Grecia** | 14 ottobre | 2016 | 13 novembre | 2016 |
 | Grenada | 22 aprile | 2016 | 4 novembre | 2016 |
 | Guatemala | 25 gennaio | 2017 | 24 febbraio | 2017 |
 | Guinea | 21 settembre | 2016 | 4 novembre | 2016 |
@@ -536,7 +538,6 @@ Campo d’applicazione il 16 settembre 2022
 | Iraq | 1° novembre | 2021 | 1° dicembre | 2021 |
 | Irlanda | 4 novembre | 2016 | 4 dicembre | 2016 |
 | Islanda | 21 settembre | 2016 | 4 novembre | 2016 |
-| Isole Cook* | 1° settembre | 2016 | 4 novembre | 2016 |
 | Isole Marshall* | 22 aprile | 2016 | 4 novembre | 2016 |
 | Isole Salomon* | 21 settembre | 2016 | 4 novembre | 2016 |
 | Israele* | 22 novembre | 2016 | 22 dicembre | 2016 |
@@ -578,11 +579,12 @@ Campo d’applicazione il 16 settembre 2022
 | Nicaragua | 23 ottobre | 2017 A | 22 novembre | 2017 |
 | Niger | 21 settembre | 2016 | 4 novembre | 2016 |
 | Nigeria | 16 maggio | 2017 | 15 giugno | 2017 |
-| Niue* | 28 ottobre | 2016 | 27 novembre | 2016 |
 | Norvegia | 20 giugno | 2016 | 4 novembre | 2016 |
-| Nuova Zelanda <sup>b</sup> | 4 ottobre | 2016 | 4 novembre | 2016 |
+| Nuova Zelanda <sup>a</sup> | 4 ottobre | 2016 | 4 novembre | 2016 |
+| Isole Cook* | 1° settembre | 2016 | 4 novembre | 2016 |
+| Niue* | 28 ottobre | 2016 | 27 novembre | 2016 |
 | Oman | 22 maggio | 2019 | 21 giugno | 2019 |
-| Paesi Bassi* <sup>c</sup> | 28 luglio | 2017 | 27 agosto | 2017 |
+| Paesi Bassi* <sup>b</sup> | 28 luglio | 2017 | 27 agosto | 2017 |
 | Pakistan | 10 novembre | 2016 | 10 dicembre | 2016 |
 | Palau | 22 aprile | 2016 | 4 novembre | 2016 |
 | Palestina | 22 aprile | 2016 | 4 novembre | 2016 |
@@ -594,6 +596,9 @@ Campo d’applicazione il 16 settembre 2022
 | Portogallo | 5 ottobre | 2016 | 4 novembre | 2016 |
 | Qatar | 23 giugno | 2017 | 23 luglio | 2017 |
 | Regno Unito | 18 novembre | 2016 | 18 dicembre | 2016 |
+| Gibilterra | 23 settembre | 2022 | 23 settembre | 2022 |
+| Guernsey | 6 dicembre | 2023 | 6 dicembre | 2023 |
+| Isola di Man | 23 marzo | 2023 | 23 marzo | 2023 |
 | Jersey | 29 aprile | 2022 | 29 aprile | 2022 |
 | Repubblica Ceca | 5 ottobre | 2017 | 4 novembre | 2017 |
 | Repubblica Centrafricana | 11 ottobre | 2016 | 10 novembre | 2016 |
@@ -648,10 +653,9 @@ Campo d’applicazione il 16 settembre 2022
 | Vietnam | 3 novembre | 2016 | 3 dicembre | 2016 |
 | Zambia | 9 dicembre | 2016 | 8 gennaio | 2017 |
 | Zimbabwe | 7 agosto | 2017 | 6 settembre | 2017 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> L’Acc. non si applica alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> L’Acc. si applica a Tokelau. |  |  |  |  |
-| <sup>c</sup> Per il territorio europeo dei Paesi Bassi. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> L’Acc. si applica a Tokelau. |  |  |  |  |
+| <sup>b</sup> Per il territorio europeo dei Paesi Bassi. |  |  |  |  |
 
 [^1]: Correzione dell’8 dic. 2020 (RU 2020 5373).
 [^2]: RU 2017 5733

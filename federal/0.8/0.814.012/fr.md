@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accord de Paris du 12 décembre 2015 (Accord sur le climat)"
 lang: "fr"
-version: "2022-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20220916/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20220916-fr-xml-3.xml"
+version: "2024-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20240723/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20240723-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Accord de Paris
 
 (Accord sur le climat)<sup>[^1]</sup>
 
-Conclu à Paris le 12 décembre 2015
+Conclu à Paris le 12 décembre 2015<br>Approuvé par l’Assemblée fédérale le 16 juin 2017[^2]<br>Instrument de ratification déposé par la Suisse le 6 octobre 2017<br>Entré en vigueur pour la Suisse le 5 novembre 2017
 
-Approuvé par l’Assemblée fédérale le 16 juin 2017[^2]
-
-Instrument de ratification déposé par la Suisse le 6 octobre 2017
-
-Entré en vigueur pour la Suisse le 5 novembre 2017
-
-(État le 16 septembre 2022)
+(État le 23 juillet 2024)
 
 Les Parties au présent Accord,
 
@@ -454,9 +448,9 @@ Fait à Paris le douze décembre deux mille quinze.
 
 (Suivent les signatures)
 
-Champ d’application le 16 septembre 2022
+Champ d’application le 23 juillet 2024
 
-| États parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 15 février | 2017 | 17 mars | 2017 |
 | Afrique du Sud | 1<sup>er</sup> novembre | 2016 | 1<sup>er</sup> décembre | 2016 |
@@ -508,13 +502,15 @@ Champ d’application le 16 septembre 2022
 | Côte d’Ivoire | 25 octobre | 2016 | 24 novembre | 2016 |
 | Croatie | 24 mai | 2017 | 23 juin | 2017 |
 | Cuba | 28 décembre | 2016 | 27 janvier | 2017 |
-| Danemark <sup>a</sup> | 1<sup>er</sup> novembre | 2016 | 1<sup>er</sup> décembre | 2016 |
+| Danemark | 1<sup>er</sup> novembre | 2016 | 1<sup>er</sup> décembre | 2016 |
+| Groenland | 2 juillet | 2024 | 2 juillet | 2024 |
 | Djibouti | 11 novembre | 2016 | 11 décembre | 2016 |
 | Dominique | 21 septembre | 2016 | 4 novembre | 2016 |
 | Égypte | 29 juin | 2017 | 29 juillet | 2017 |
 | El Salvador | 27 mars | 2017 | 26 avril | 2017 |
 | Émirats arabes unis | 21 septembre | 2016 | 4 novembre | 2016 |
 | Équateur | 20 septembre | 2017 | 20 octobre | 2017 |
+| Érythrée | 7 février | 2023 | 9 mars | 2023 |
 | Espagne* | 12 janvier | 2017 | 11 février | 2017 |
 | Estonie | 4 novembre | 2016 | 4 décembre | 2016 |
 | Eswatini | 21 septembre | 2016 | 4 novembre | 2016 |
@@ -528,7 +524,7 @@ Champ d’application le 16 septembre 2022
 | Géorgie | 8 mai | 2017 | 7 juin | 2017 |
 | Ghana | 21 septembre | 2016 | 4 novembre | 2016 |
 | Grenade | 22 avril | 2016 | 4 novembre | 2016 |
-| Grèce | 14 octobre | 2016 | 13 novembre | 2016 |
+| Grèce** | 14 octobre | 2016 | 13 novembre | 2016 |
 | Guatemala | 25 janvier | 2017 | 24 février | 2017 |
 | Guinée | 21 septembre | 2016 | 4 novembre | 2016 |
 | Guinée-Bissau | 22 octobre | 2018 | 21 novembre | 2018 |
@@ -537,7 +533,6 @@ Champ d’application le 16 septembre 2022
 | Haïti | 31 juillet | 2017 | 30 août | 2017 |
 | Honduras | 21 septembre | 2016 | 4 novembre | 2016 |
 | Hongrie | 5 octobre | 2016 | 4 novembre | 2016 |
-| Îles Cook* | 1<sup>er</sup> septembre | 2016 | 4 novembre | 2016 |
 | Îles Marshall* | 22 avril | 2016 | 4 novembre | 2016 |
 | Îles Salomon* | 21 septembre | 2016 | 4 novembre | 2016 |
 | Inde* | 2 octobre | 2016 | 4 novembre | 2016 |
@@ -587,9 +582,10 @@ Champ d’application le 16 septembre 2022
 | Nicaragua | 23 octobre | 2017 A | 22 novembre | 2017 |
 | Niger | 21 septembre | 2016 | 4 novembre | 2016 |
 | Nigéria | 16 mai | 2017 | 15 juin | 2017 |
-| Nioué* | 28 octobre | 2016 | 27 novembre | 2016 |
 | Norvège | 20 juin | 2016 | 4 novembre | 2016 |
-| Nouvelle-Zélande <sup>b</sup> | 4 octobre | 2016 | 4 novembre | 2016 |
+| Nouvelle-Zélande <sup>a</sup> | 4 octobre | 2016 | 4 novembre | 2016 |
+| Îles Cook* | 1<sup>er</sup> septembre | 2016 | 4 novembre | 2016 |
+| Nioué* | 28 octobre | 2016 | 27 novembre | 2016 |
 | Oman | 22 mai | 2019 | 21 juin | 2019 |
 | Ouganda | 21 septembre | 2016 | 4 novembre | 2016 |
 | Ouzbékistan | 9 novembre | 2018 | 9 décembre | 2018 |
@@ -599,7 +595,7 @@ Champ d’application le 16 septembre 2022
 | Panama | 21 septembre | 2016 | 4 novembre | 2016 |
 | Papouasie-Nouvelle-Guinée | 21 septembre | 2016 | 4 novembre | 2016 |
 | Paraguay | 14 octobre | 2016 | 13 novembre | 2016 |
-| Pays-Bas* <sup>c</sup> | 28 juillet | 2017 | 27 août | 2017 |
+| Pays-Bas* <sup>b</sup> | 28 juillet | 2017 | 27 août | 2017 |
 | Pérou | 25 juillet | 2016 | 4 novembre | 2016 |
 | Philippines* | 23 mars | 2017 | 22 avril | 2017 |
 | Pologne* | 7 octobre | 2016 | 6 novembre | 2016 |
@@ -610,6 +606,9 @@ Champ d’application le 16 septembre 2022
 | République tchèque | 5 octobre | 2017 | 4 novembre | 2017 |
 | Roumanie | 1<sup>er</sup> juin | 2017 | 1<sup>er</sup> juillet | 2017 |
 | Royaume-Uni | 18 novembre | 2016 | 18 décembre | 2016 |
+| Gibraltar | 23 septembre | 2022 | 23 septembre | 2022 |
+| Guernesey | 6 décembre | 2023 | 6 décembre | 2023 |
+| Île de Man | 23 mars | 2023 | 23 mars | 2023 |
 | Jersey | 29 avril | 2022 | 29 avril | 2022 |
 | Russie* | 7 octobre | 2019 | 6 novembre | 2019 |
 | Rwanda | 6 octobre | 2016 | 5 novembre | 2016 |
@@ -655,7 +654,7 @@ Champ d’application le 16 septembre 2022
 | Vietnam | 3 novembre | 2016 | 3 décembre | 2016 |
 | Zambie | 9 décembre | 2016 | 8 janvier | 2017 |
 | Zimbabwe | 7 août | 2017 | 6 septembre | 2017 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Accord ne s’applique pas au Groenland.<sup>b</sup> L’Accord s’applique aux Tokélaou.<sup>c</sup> Pour la partie européenne des Pays-Bas. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Accord s’applique aux Tokélaou.<sup>b</sup> Pour la partie européenne des Pays-Bas. |  |  |  |  |
 
 [^1]: Erratum du 8 déc. 2020 (RO 2020 5373).
 [^2]: RO 2017 5733
