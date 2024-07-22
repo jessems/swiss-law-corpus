@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convenzione del 17 marzo 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali (con All.)"
 lang: "it"
-version: "2023-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20230420/it/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20230420-it-xml-3.xml"
+version: "2024-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20240723/it/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20240723-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla protezione e l’utilizzazione dei corsi d’acqua<br>trans
 
 Conclusa a Helsinki 17 marzo 1992<br>Approvata dall’Assemblea federale il 2 giugno 1994[^1]<br>Ratificata dalla Svizzera con strumento depositato il 23 maggio 1995<br>Entrata in vigore per la Svizzera il 6 ottobre 1996
 
-(Stato 20 aprile 2023)
+(Stato 23 luglio 2024)
 
 Preambolo
 
@@ -444,7 +444,7 @@ Annesso IV
 
 18. Ogni controversia tra le Parti riguardo all’interpretazione o all’esecuzione del lodo arbitrale può essere sottoposta da una delle Parti al Tribunale arbitrale che ha reso la sentenza oppure, se quest’ultimo non può esserne investito, ad un altro Tribunale costituito a tal fine nella stessa maniera del primo.
 
-Campo d’applicazione il 20 aprile 2023
+Campo d’applicazione il 23 luglio 2024
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -458,11 +458,13 @@ Campo d’applicazione il 20 aprile 2023
 | Camerun <sup>a</sup> | 1° novembre | 2022 A | 30 gennaio | 2023 |
 | Ceca, Repubblica <sup>a</sup> | 12 giugno | 2000 A | 10 settembre | 2000 |
 | Ciad <sup>a</sup> | 22 febbraio | 2018 A | 23 maggio | 2018 |
+| Costa d’Avorio <sup>a</sup> | 10 luglio | 2024 A | 8 ottobre | 2024 |
 | Croazia <sup>a</sup> | 8 luglio | 1996 A | 6 ottobre | 1996 |
 | Danimarca<sup>*</sup> <sup>a</sup> | 28 maggio | 1997 | 26 agosto | 1997 |
 | Estonia <sup>a</sup> | 16 giugno | 1995 | 6 ottobre | 1996 |
 | Finlandia <sup>a</sup> | 21 febbraio | 1996 | 6 ottobre | 1996 |
 | Francia<sup>*</sup> <sup>a</sup> | 30 giugno | 1998 | 28 settembre | 1998 |
+| Gambia <sup>a</sup> | 17 luglio | 2023 A | 15 ottobre | 2023 |
 | Germania<sup>*</sup> <sup>a</sup> | 30 gennaio | 1995 | 6 ottobre | 1996 |
 | Ghana <sup>a</sup> | 22 giugno | 2020 A | 20 settembre | 2020 |
 | Grecia <sup>a</sup> | 6 settembre | 1996 | 5 dicembre | 1996 |
@@ -477,9 +479,11 @@ Campo d’applicazione il 20 aprile 2023
 | Macedonia del Nord <sup>a</sup> | 28 luglio | 2015 A | 26 ottobre | 2015 |
 | Moldova <sup>a</sup> | 4 gennaio | 1994 A | 6 ottobre | 1996 |
 | Montenegro <sup>a</sup> | 23 giugno | 2014 A | 21 settembre | 2014 |
+| Namibia <sup>a</sup> | 8 giugno | 2023 A | 6 settembre | 2023 |
 | Nigeria <sup>a</sup> | 22 marzo | 2023 A | 20 giugno | 2023 |
 | Norvegia <sup>a</sup> | 1° aprile | 1993 | 6 ottobre | 1996 |
-| Paesi Bassi<sup>*</sup> <sup>a</sup> <sup>b</sup> | 14 marzo | 1995 | 6 ottobre | 1996 |
+| Paesi Bassi<sup>*</sup><sup>a</sup> <sup>b</sup> | 14 marzo | 1995 | 6 ottobre | 1996 |
+| Panama <sup>a</sup> | 6 luglio | 2023 A | 4 ottobre | 2023 |
 | Polonia <sup>a</sup> | 15 marzo | 2000 | 13 giugno | 2000 |
 | Portogallo <sup>a</sup> | 9 dicembre | 1994 | 6 ottobre | 1996 |
 | Romania <sup>a</sup> | 31 maggio | 1995 | 6 ottobre | 1996 |
@@ -497,7 +501,8 @@ Campo d’applicazione il 20 aprile 2023
 | Ungheria <sup>a</sup> | 2 settembre | 1994 | 6 ottobre | 1996 |
 | Unione europea (UE) <sup>a</sup> | 14 settembre | 1995 | 6 ottobre | 1996 |
 | Uzbekistan <sup>a</sup> | 4 settembre | 2007 A | 3 dicembre | 2007 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Zimbabwe <sup>a</sup> | 19 luglio | 2024 A | 17 ottobre | 2024 |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Questo Stato partecipante ha accettato la dec. III/1 del 28 nov. 2003 (emendamento agli art. 25 e 26). |  |  |  |  |
 | <sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
