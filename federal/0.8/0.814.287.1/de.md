@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protokoll von 1996 vom 7. November 1996 zum Übereinkommen von 1972 über die Verhütung der Meeresverschmutzung durch das Einbringen von Abfällen und anderen Stoffen (mit Anlagen)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20240101-de-xml-3.xml"
+version: "2024-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20240725/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20240725-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 8. September 2000
 
 In Kraft getreten für die Schweiz am 24. März 2006
 
-(Stand am 1. Januar 2024)
+(Stand am 25. Juli 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -583,11 +583,11 @@ Die Streitparteien erleichtern die Arbeit des Gerichts und werden insbesondere n
 
 Das Gericht fällt seinen Spruch binnen fünf Monaten nach seiner Errichtung, es sei denn, es erachtet es als notwendig, die Frist zu verlängern, wobei die Verlängerungsfrist fünf Monate nicht überschreiten darf. Dem Spruch des Gerichts ist eine Begründung beizugeben. Der Spruch ist rechtsgültig und kann nicht angefochten werden; er wird dem Generalsekretär übermittelt, der die Vertragsparteien unterrichtet. Die Streitparteien führen den Spruch sofort aus.
 
-Geltungsbereich am 21. März 2019
+Geltungsbereich am 25. Juli 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
-| Ägypten | 26. Mai | 2004 B | 24. März | 2006 |
+| Ägypten | 20. Mai | 2004 B | 24. März | 2006 |
 | Angola | 4. Oktober | 2001 B | 24. März | 2006 |
 | Antigua und Barbuda | 24. November | 2015 B | 24. Dezember | 2015 |
 | Australien | 4. Dezember | 2000 | 24. März | 2006 |
@@ -600,12 +600,13 @@ Geltungsbereich am 21. März 2019
 | Grönland | 29. Oktober | 1997 | 24. März | 2006 |
 | Deutschland | 16. Oktober | 1998 | 24. März | 2006 |
 | Estland* | 10. Juli | 2013 B | 9. August | 2013 |
-| Finnland | 9. Oktober | 2017 | 9. November | 2017 |
+| Finnland | 9. Oktober | 2017 | 8. November | 2017 |
 | Frankreich | 7. Januar | 2004 B | 24. März | 2006 |
 | Georgien | 18. April | 2000 B | 24. März | 2006 |
 | Ghana | 2. Juni | 2010 B | 2. Juli | 2010 |
 | Guatemala | 25. Februar | 2019 B | 27. Februar | 2019 |
 | Guyana | 20. Februar | 2019 B | 22. März | 2019 |
+| Irak | 11. September | 2023 B | 11. Oktober | 2023 |
 | Iran | 23. November | 2016 B | 23. Dezember | 2016 |
 | Irland | 26. April | 2001 B | 24. März | 2006 |
 | Island | 21. Mai | 2003 | 24. März | 2006 |
@@ -617,7 +618,7 @@ Geltungsbereich am 21. März 2019
 | Kongo (Kinshasa) | 19. Mai | 2014 B | 18. Juni | 2014 |
 | Korea (Süd-)* | 22. Januar | 2009 B | 21. Februar | 2009 |
 | Luxemburg | 21. November | 2005 B | 24. März | 2006 |
-| Madagaskar | 27. Juli | 2017 B | 27. Oktober | 2017 |
+| Madagaskar | 27. Juli | 2017 B | 26. August | 2017 |
 | Marokko | 25. Februar | 2016 | 26. März | 2016 |
 | Marshallinseln | 9. Mai | 2008 B | 8. Juni | 2008 |
 | Mexiko | 22. Februar | 2006 B | 24. März | 2006 |
@@ -632,7 +633,7 @@ Geltungsbereich am 21. März 2019
 | Schweden* | 16. Oktober | 2000 | 24. März | 2006 |
 | Schweiz | 8. September | 2000 | 24. März | 2006 |
 | Sierra Leone | 10. März | 2008 B | 9. April | 2008 |
-| Slowenien | 3. März | 2006 B | 2. April | 2006 |
+| Slowenien | 3. März | 2006 | 2. April | 2006 |
 | Spanien | 24. März | 1999 | 24. März | 2006 |
 | St. Kitts und Nevis | 7. Oktober | 2004 B | 24. März | 2006 |
 | Südafrika | 23. Dezember | 1998 B | 24. März | 2006 |
@@ -645,13 +646,13 @@ Geltungsbereich am 21. März 2019
 | Bermudas | 15. Dezember | 1998 | 24. März | 2006 |
 | Britische Jungferninseln | 15. Dezember | 1998 | 24. März | 2006 |
 | Falkland-Inseln und <br> abhängige Gebiete <br> (Südgeorgien und Südliche <br> Sandwich-Inseln) | 15. Dezember | 1998 | 24. März | 2006 |
-| Guernsey | 19. Oktober | 2001 | 24. März | 2006 |
+| Guernsey | 22. Oktober | 2001 | 24. März | 2006 |
 | Insel Man | 15. Dezember | 1998 | 24. März | 2006 |
 | Jersey | 15. Dezember | 1998 | 24. März | 2006 |
 | Kaimaninseln | 15. Dezember | 1998 | 24. März | 2006 |
 | Montserrat | 15. Dezember | 1998 | 24. März | 2006 |
 | St. Helena und Nebengebiete <br> Ascension und Tristan da <br> Cunha) | 15. Dezember | 1998 | 24. März | 2006 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Publications bezogen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, eingesehen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Macao. |  |  |  |  |
 | <sup>b</sup> Das Protokoll gilt nicht für die Färöer. |  |  |  |  |
 
