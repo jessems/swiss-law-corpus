@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordinanza sull'energia del 1° novembre 2017 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20240201-it-xml-2.xml"
+version: "2024-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20240725/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20240725-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’energia
 
 (OEn)
 
-del 1° novembre 2017 (Stato 1° febbraio 2024)
+del 1° novembre 2017 (Stato 25 luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -1062,7 +1062,7 @@ I dati personali e i dati di persone giuridiche, inclusi i dati degni di partico
 
 <sup>1</sup> L’UFE esegue la presente ordinanza, nella misura in cui la legge o la presente ordinanza non assegni la competenza ad altro organo.
 
-<sup>2</sup> Altri uffici federali, con l’approvazione dell’UFE, possono concedere contributi di promozione secondo gli articoli 52–54.
+<sup>2</sup> Altri uffici federali, con l’approvazione dell’UFE, possono concedere contributi di promozione secondo gli articoli 52–54.[^70]
 
 # Capitolo 12: Organo d’esecuzione
 
@@ -1094,9 +1094,9 @@ I dati personali e i dati di persone giuridiche, inclusi i dati degni di partico
 
 <sup>1</sup> L’anno contabile corrisponde all’anno civile.
 
-<sup>2</sup> Il conto annuale viene redatto conformemente alle prescrizioni del CO[^70] in materia di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)[^71] della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
+<sup>2</sup> Il conto annuale viene redatto conformemente alle prescrizioni del CO[^71] in materia di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)[^72] della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
 
-###### Art. 76[^72] Rendiconto
+###### Art. 76[^73] Rendiconto
 
 L’organo d’esecuzione trasmette all’UFE entro il 6 gennaio dell’anno successivo le indicazioni necessarie al rendiconto finanziario dell’Amministrazione federale.
 
@@ -1116,7 +1116,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> L’etichettatura dell’elettricità per contratti di fornitura pluriennali conclusi prima del 1° novembre 2017 può essere effettuata fino all’anno di fornitura 2020 secondo le disposizioni del diritto previgente.
 
-<sup>3</sup> Il mix del fornitore può essere pubblicato per l’anno di fornitura 2018 entro la fine del 2019 secondo l’articolo 4 capoverso 3.[^73]
+<sup>3</sup> Il mix del fornitore può essere pubblicato per l’anno di fornitura 2018 entro la fine del 2019 secondo l’articolo 4 capoverso 3.[^74]
 
 ###### Art. 80 Disposizione transitoria relativa al rimborso del supplemento rete
 
@@ -1136,7 +1136,7 @@ Allegato 2
 
 ## 1 Requisiti minimi
 
-- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^74] sulla promozione dell’energia.
+- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^75] sulla promozione dell’energia.
 
 ## 2 Costi d’investimento computabili
 
@@ -1207,12 +1207,12 @@ Allegato 2
 - 3.4.5 Su richiesta, l’UFE accerta se si è in presenza di un successo, un successo parziale o un insuccesso ed eventualmente stabilisce l’ammontare dell’importo da versare in virtù della garanzia per la geotermia. A tal fine esso si orienta ai criteri raccomandati dal gruppo di esperti e al rapporto sui risultati da questo redatto.
 - 3.5 Calcolo dell’importo da versare
 - 3.5.1 In caso di versamento proporzionale l’UFE calcola il relativo importo sulla base di un’analisi del valore attuale netto di tutti gli afflussi e i deflussi di cassa scontati.
-- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’allegato 3 dell’ordinanza del 1° novembre 2017[^75] sulla promozione dell’energia.
+- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’allegato 3 dell’ordinanza del 1° novembre 2017[^76] sulla promozione dell’energia.
 
 ## 4 Geodati
 
 - 4.1 Il richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^76] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^77] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^77] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^78] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 4.3 Se la garanzia per la geotermia viene versata, swisstopo mette a disposizione del pubblico i geodati primari e i geodati primari processati.
 
 Allegato 3
@@ -1243,7 +1243,7 @@ Allegato 3
 
 -
   L’autorità cantonale competente e l’UFAM valutano la domanda in relazione ai seguenti aspetti:
-  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^78] nonché all’articolo 10 LFSP[^79];
+  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^79] nonché all’articolo 10 LFSP[^80];
   - b. economicità delle misure.
 
 ## 3 Costi computabili
@@ -1282,7 +1282,7 @@ Allegato 5
 
 # Calcolo del plusvalore lordo
 
-Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^80] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
+Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^81] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
 
 - a. secondo il procedimento della sottrazione:
 
@@ -1333,13 +1333,13 @@ Allegato 7
 
 I
 
-L’ordinanza del 7 dicembre 1998[^81] sull’energia è abrogata.
+L’ordinanza del 7 dicembre 1998[^82] sull’energia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^82]
+...[^83]
 
 [^1]: RS 730.0
 [^2]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 783).
@@ -1410,16 +1410,17 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^67]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
 [^68]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
 [^69]: Nuovo testo giusta l’all. 2 n. II 74 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^70]: RS 220
-[^71]: www.fer.ch
-[^72]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
-[^73]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^74]: RS 730.03
+[^70]: La correzione del 25 lug. 2024 concerne soltanto il testo francese (RU 2024 386).
+[^71]: RS 220
+[^72]: www.fer.ch
+[^73]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
+[^74]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
 [^75]: RS 730.03
-[^76]: RS 510.62
-[^77]: RS 510.624
-[^78]: RS 814.20
-[^79]: RS 923.0
-[^80]: RS 220
-[^81]: [RU 1999 207; 2002 181, 3005 II; 2004 4709; 2006 2411 n. II, 4889 all. 2 n. 2; 2007 4477 n. IV 19, 4525 n. II 4; 2008 1223 all. n. 2; 2009 3473; 2010 809, 6125 n. II; 2011 1955 all. n. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 3631, 4479 all. n. 2, 4593 art. 62 cpv. 2 n. 2; 2014 611, 2193 n. II, 2229, 3683; 2015 1415, 4781; 2016 2479 n. II 2729, 2871, 4617]
-[^82]: Le mod. possono essere consultate alla RU 2017 6889.
+[^76]: RS 730.03
+[^77]: RS 510.62
+[^78]: RS 510.624
+[^79]: RS 814.20
+[^80]: RS 923.0
+[^81]: RS 220
+[^82]: [RU 1999 207; 2002 181, 3005 II; 2004 4709; 2006 2411 n. II, 4889 all. 2 n. 2; 2007 4477 n. IV 19, 4525 n. II 4; 2008 1223 all. n. 2; 2009 3473; 2010 809, 6125 n. II; 2011 1955 all. n. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 3631, 4479 all. n. 2, 4593 art. 62 cpv. 2 n. 2; 2014 611, 2193 n. II, 2229, 3683; 2015 1415, 4781; 2016 2479 n. II 2729, 2871, 4617]
+[^83]: Le mod. possono essere consultate alla RU 2017 6889.
