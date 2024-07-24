@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protocollo del 1996 del 7 novembre 1996 alla Convenzione del 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con all.)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-327-20240101-it-xml-3.xml"
+version: "2024-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20240725/it/xml/fedlex-data-admin-ch-eli-cc-2006-327-20240725-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Ratificato con strumenti depositati dalla Svizzera l’8 settembre 2000
 
 Entrato in vigore per la Svizzera il 24 marzo 2006
 
-(Stato 1° gennaio 2024)
+(Stato 25 luglio 2024)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -585,7 +585,7 @@ Le parti in causa facilitano i lavori del tribunale; a tal fine, conformemente a
 
 Il tribunale emana la sua sentenza entro cinque mesi dalla sua costituzione, a meno che non ritenga necessario prorogare questo termine, al massimo di altri cinque mesi. La sentenza deve essere motivata. Essa è definitiva e senza appello e viene comunicata al Segretario generale dell’Organizzazione che ne informa le Parti contraenti. Le parti in causa devono conformarvisi senza indugio.
 
-Campo d’applicazione il 21 marzo 2019
+Campo d’applicazione il 25 luglio 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -603,10 +603,10 @@ Campo d’applicazione il 21 marzo 2019
 | Corea del Sud* | 22 gennaio | 2009 A | 21 febbraio | 2009 |
 | Danimarca <sup>b</sup> | 17 aprile | 1997 F | 24 marzo | 2006 |
 | Groenlandia | 29 ottobre | 1997 | 24 marzo | 2006 |
-| Egitto | 26 maggio | 2004 A | 24 marzo | 2006 |
+| Egitto | 20 maggio | 2004 A | 24 marzo | 2006 |
 | Estonia* | 10 luglio | 2013 A | 9 agosto | 2013 |
 | Filippine | 9 maggio | 2012 A | 8 giugno | 2012 |
-| Finlandia | 9 ottobre | 2017 | 9 novembre | 2017 |
+| Finlandia | 9 ottobre | 2017 | 8 novembre | 2017 |
 | Francia | 7 gennaio | 2004 A | 24 marzo | 2006 |
 | Georgia | 18 aprile | 2000 A | 24 marzo | 2006 |
 | Germania | 16 ottobre | 1998 | 24 marzo | 2006 |
@@ -615,12 +615,13 @@ Campo d’applicazione il 21 marzo 2019
 | Guatemala | 25 febbraio | 2019 A | 27 febbraio | 2019 |
 | Guyana | 20 febbraio | 2019 A | 22 marzo | 2019 |
 | Iran | 23 novembre | 2016 A | 23 dicembre | 2016 |
+| Iraq | 11 settembre | 2023 A | 11 ottobre | 2023 |
 | Irlanda | 26 aprile | 2001 A | 24 marzo | 2006 |
 | Islanda | 21 maggio | 2003 | 24 marzo | 2006 |
 | Italia | 13 ottobre | 2006 A | 12 novembre | 2006 |
 | Kenya | 14 gennaio | 2008 A | 13 febbraio | 2008 |
 | Lussemburgo | 21 novembre | 2005 A | 24 marzo | 2006 |
-| Madagascar | 27 luglio | 2017 A | 27 ottobre | 2017 |
+| Madagascar | 27 luglio | 2017 A | 26 agosto | 2017 |
 | Marocco | 25 febbraio | 2016 | 26 marzo | 2016 |
 | Marshall, Isole | 9 maggio | 2008 A | 8 giugno | 2008 |
 | Messico | 22 febbraio | 2006 A | 24 marzo | 2006 |
@@ -632,7 +633,7 @@ Campo d’applicazione il 21 marzo 2019
 | Perù* | 31 ottobre | 2018 A | 30 novembre | 2019 |
 | Regno Unito* | 15 dicembre | 1998 | 24 marzo | 2006 |
 | Bermuda | 15 dicembre | 1998 | 24 marzo | 2006 |
-| Guernesey | 19 ottobre | 2001 | 24 marzo | 2006 |
+| Guernesey | 22 ottobre | 2001 | 24 marzo | 2006 |
 | Isola di Man | 15 dicembre | 1998 | 24 marzo | 2006 |
 | Isole Caimane | 15 dicembre | 1998 | 24 marzo | 2006 |
 | Isole Falkland e dipendenze <br> (Georgia del Sud e Isole <br> Sandwich del Sud) | 15 dicembre | 1998 | 24 marzo | 2006 |
@@ -642,7 +643,7 @@ Campo d’applicazione il 21 marzo 2019
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 15 dicembre | 1998 | 24 marzo | 2006 |
 | Saint Kitts e Nevis | 7 ottobre | 2004 A | 24 marzo | 2006 |
 | Sierra Leone | 10 marzo | 2008 A | 9 aprile | 2008 |
-| Slovenia | 3 marzo | 2006 A | 2 aprile | 2006 |
+| Slovenia | 3 marzo | 2006 | 2 aprile | 2006 |
 | Spagna | 24 marzo | 1999 | 24 marzo | 2006 |
 | Sudafrica | 23 dicembre | 1998 A | 24 marzo | 2006 |
 | Suriname | 11 febbraio | 2007 A | 13 marzo | 2007 |
@@ -653,7 +654,7 @@ Campo d’applicazione il 21 marzo 2019
 | Uruguay | 17 dicembre | 2013 A | 16 gennaio | 2014 |
 | Vanuatu | 18 febbraio | 1999 A | 24 marzo | 2006 |
 | Yemen | 24 gennaio | 2011 A | 23 febbraio | 2011 |
-| * Riserve e dichiarazioni.<br>I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non vale per la Regione amministrativa speciale (RAS) Macao.<sup>b</sup> Il Prot. non vale per le Isole Färöer. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non vale per la Regione amministrativa speciale (RAS) Macao.<sup>b</sup> Il Prot. non vale per le Isole Färöer. |  |  |  |  |
 
 [^1]: RU 2006 2047
 [^2]: RS 0.814.287
