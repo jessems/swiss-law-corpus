@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2024-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240430/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240430-it-xml-2.xml"
+version: "2024-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240729/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240729-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla protezione e la promozione<br>della diversità delle espres
 
 Conclusa a Parigi il 20 ottobre 2005<br>Approvata dall’Assemblea federale il 20 marzo 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008<br>Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 30 aprile 2024)
+(Stato 29 luglio 2024)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -507,7 +507,7 @@ La Commissione di conciliazione adotta le sue decisioni alla maggioranza dei vot
 
 Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazione, spetta alla Commissione stessa decidere in merito.
 
-Campo d’applicazione il 30 aprile 2024
+Campo d’applicazione il 29 luglio 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -516,7 +516,8 @@ Campo d’applicazione il 30 aprile 2024
 | Algeria | 26 febbraio | 2015 | 26 maggio | 2015 |
 | Andorra | 6 febbraio | 2007 A | 6 maggio | 2007 |
 | Angola | 7 febbraio | 2012 A | 7 maggio | 2012 |
-| Antigua e Barbuda | 25 aprile | 2013 | 25 luglio | 2013 |
+| Antigua e Barbuda | 25 aprile | 2013 A | 25 luglio | 2013 |
+| Arabia Saudita | 22 aprile | 2024 A | 22 luglio | 2024 |
 | Argentina<sup>*</sup> | 7 maggio | 2008 | 7 agosto | 2008 |
 | Armenia | 27 febbraio | 2007 A | 27 maggio | 2007 |
 | Australia<sup>*</sup> | 18 settembre | 2009 A | 18 dicembre | 2009 |
@@ -527,7 +528,7 @@ Campo d’applicazione il 30 aprile 2024
 | Barbados | 2 ottobre | 2008 A | 2 gennaio | 2009 |
 | Belarus | 6 settembre | 2006 | 18 marzo | 2007 |
 | Belgio | 9 agosto | 2013 | 9 novembre | 2013 |
-| Belize | 24 marzo | 2015 | 24 giugno | 2015 |
+| Belize | 24 marzo | 2015 A | 24 giugno | 2015 |
 | Benin | 20 dicembre | 2007 | 20 marzo | 2008 |
 | Bolivia | 4 agosto | 2006 | 18 marzo | 2007 |
 | Bosnia ed Erzegovina | 27 gennaio | 2009 | 27 aprile | 2009 |
@@ -550,7 +551,7 @@ Campo d’applicazione il 30 aprile 2024
 | Cipro | 19 dicembre | 2006 | 19 marzo | 2007 |
 | Colombia | 19 marzo | 2013 | 19 giugno | 2013 |
 | Comore | 20 novembre | 2013 | 20 febbraio | 2014 |
-| Congo (Brazzaville) | 22 ottobre | 2008 | 22 febbraio | 2009 |
+| Congo (Brazzaville) | 22 ottobre | 2008 | 22 gennaio | 2009 |
 | Congo (Kinshasa) | 28 settembre | 2010 | 28 dicembre | 2010 |
 | Corea (Sud) | 1° aprile | 2010 | 1° luglio | 2010 |
 | Costa Rica | 15 marzo | 2011 | 15 giugno | 2011 |
@@ -568,6 +569,7 @@ Campo d’applicazione il 30 aprile 2024
 | Estonia | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Eswatini | 30 ottobre | 2012 | 30 gennaio | 2013 |
 | Etiopia | 2 settembre | 2008 | 2 dicembre | 2008 |
+| Filippine | 31 maggio | 2024 | 31 agosto | 2024 |
 | Finlandia | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Francia | 18 dicembre | 2006 A | 18 marzo | 2007 |
 | Gabon | 15 maggio | 2007 | 15 agosto | 2007 |
@@ -583,9 +585,9 @@ Campo d’applicazione il 30 aprile 2024
 | Guatemala | 25 ottobre | 2006 | 18 marzo | 2007 |
 | Guinea | 20 febbraio | 2008 | 20 maggio | 2008 |
 | Guinea equatoriale | 17 giugno | 2010 | 17 settembre | 2010 |
-| Guyana | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Guyana | 14 dicembre | 2009 A | 14 marzo | 2010 |
 | Haiti | 8 febbraio | 2010 | 8 maggio | 2010 |
-| Honduras | 31 agosto | 2010 | 30 novembre | 2010 |
+| Honduras | 31 agosto | 2010 A | 30 novembre | 2010 |
 | India | 15 dicembre | 2006 | 18 marzo | 2007 |
 | Indonesia* | 12 gennaio | 2012 A | 12 aprile | 2012 |
 | Iraq | 22 luglio | 2013 | 22 ottobre | 2013 |
@@ -601,7 +603,7 @@ Campo d’applicazione il 30 aprile 2024
 | Lussemburgo | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Macedonia del Nord | 22 maggio | 2007 | 22 agosto | 2007 |
 | Madagascar | 11 settembre | 2006 | 18 marzo | 2007 |
-| Malawi | 16 marzo | 2010 | 16 giugno | 2010 |
+| Malawi | 16 marzo | 2010 A | 16 giugno | 2010 |
 | Mali | 9 novembre | 2006 | 18 marzo | 2007 |
 | Malta | 18 dicembre | 2006 A | 18 marzo | 2007 |
 | Marocco | 4 giugno | 2013 | 4 settembre | 2013 |
@@ -632,11 +634,12 @@ Campo d’applicazione il 30 aprile 2024
 | Qatar | 21 aprile | 2009 A | 21 luglio | 2009 |
 | Regno Unito | 7 dicembre | 2008 | 7 marzo | 2008 |
 | Romania | 20 luglio | 2006 A | 18 marzo | 2007 |
+| Ruanda | 16 luglio | 2012 | 16 ottobre | 2012 |
 | Saint Kitts e Nevis | 26 aprile | 2016 | 26 luglio | 2016 |
 | Saint Lucia | 1° febbraio | 2007 | 1° maggio | 2007 |
 | Saint Vincent e Grenadine | 25 settembre | 2009 A | 25 dicembre | 2009 |
 | Samoa | 23 ottobre | 2015 A | 23 gennaio | 2016 |
-| Seicelle | 20 giugno | 2008 | 20 settembre | 2008 |
+| Seicelle | 20 giugno | 2008 A | 20 settembre | 2008 |
 | Senegal | 7 novembre | 2006 | 18 marzo | 2007 |
 | Serbia | 2 luglio | 2009 | 2 ottobre | 2009 |
 | Siria | 5 febbraio | 2008 A | 5 maggio | 2008 |
@@ -666,7 +669,8 @@ Campo d’applicazione il 30 aprile 2024
 | Vietnam<sup>*</sup> | 7 agosto | 2007 | 7 novembre | 2007 |
 | Zambia | 11 luglio | 2023 A | 11 ottobre | 2023 |
 | Zimbabwe | 15 maggio | 2008 | 15 agosto | 2008 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, puo essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Liens utiles > Ressources > Textes fondamentaux > Textes juridiques > 2005 Diversité des expressions culturelles, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Yemen | 5 giugno | 2024 | 5 settembre | 2024 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, puo essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per Tokelau. |  |  |  |  |
 
 [^1]: RU 2008 4821

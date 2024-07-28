@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2024-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240430/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240430-fr-xml-2.xml"
+version: "2024-07-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240729/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240729-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 16 juillet 2008
 
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(État le 30 avril 2024)
+(État le 29 juillet 2024)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture,
 
@@ -514,9 +514,9 @@ La Commission de conciliation prend ses décisions à la majorité des voix de s
 
 En cas de désaccord au sujet de la compétence de la Commission de conciliation, celle-ci décide si elle est ou non compétente.
 
-Champ d’application le 30 avril 2024
+Champ d’application le 29 juillet 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 30 mars | 2009 | 30 juin | 2009 |
 | Afrique du Sud | 21 décembre | 2006 | 21 mars | 2007 |
@@ -525,7 +525,8 @@ Champ d’application le 30 avril 2024
 | Allemagne | 12 mars | 2007 | 18 mars | 2007 |
 | Andorre | 6 février | 2007 A | 6 mai | 2007 |
 | Angola | 7 février | 2012 A | 7 mai | 2012 |
-| Antigua-et-Barbuda | 25 avril | 2013 | 25 juillet | 2013 |
+| Antigua-et-Barbuda | 25 avril | 2013 A | 25 juillet | 2013 |
+| Arabie Saoudite | 22 avril | 2024 A | 22 juillet | 2024 |
 | Argentine* | 7 mai | 2008 | 7 août | 2008 |
 | Arménie | 27 février | 2007 A | 27 mai | 2007 |
 | Australie* | 18 septembre | 2009 A | 18 décembre | 2009 |
@@ -536,7 +537,7 @@ Champ d’application le 30 avril 2024
 | Barbade | 2 octobre | 2008 A | 2 janvier | 2009 |
 | Bélarus | 6 septembre | 2006 | 18 mars | 2007 |
 | Belgique | 9 août | 2013 | 9 novembre | 2013 |
-| Belize | 24 mars | 2015 | 24 juin | 2015 |
+| Belize | 24 mars | 2015 A | 24 juin | 2015 |
 | Bénin | 20 décembre | 2007 | 20 mars | 2008 |
 | Bolivie | 4 août | 2006 | 18 mars | 2007 |
 | Bosnie et Herzégovine | 27 janvier | 2009 | 27 avril | 2009 |
@@ -556,7 +557,7 @@ Champ d’application le 30 avril 2024
 | Chypre | 19 décembre | 2006 | 19 mars | 2007 |
 | Colombie | 19 mars | 2013 | 19 juin | 2013 |
 | Comores | 20 novembre | 2013 | 20 février | 2014 |
-| Congo (Brazzaville) | 22 octobre | 2008 | 22 février | 2009 |
+| Congo (Brazzaville) | 22 octobre | 2008 | 22 janvier | 2009 |
 | Congo (Kinshasa) | 28 septembre | 2010 | 28 décembre | 2010 |
 | Corée (Sud) | 1<sup>er</sup> avril | 2010 | 1<sup>er</sup> juillet | 2010 |
 | Costa Rica | 15 mars | 2011 | 15 juin | 2011 |
@@ -586,9 +587,9 @@ Champ d’application le 30 avril 2024
 | Guatemala | 25 octobre | 2006 | 18 mars | 2007 |
 | Guinée | 20 février | 2008 | 20 mai | 2008 |
 | Guinée équatoriale | 17 juin | 2010 | 17 septembre | 2010 |
-| Guyana | 14 décembre | 2009 | 14 mars | 2010 |
+| Guyana | 14 décembre | 2009 A | 14 mars | 2010 |
 | Haïti | 8 février | 2010 | 8 mai | 2010 |
-| Honduras | 31 août | 2010 | 30 novembre | 2010 |
+| Honduras | 31 août | 2010 A | 30 novembre | 2010 |
 | Hongrie | 9 mai | 2008 | 9 août | 2008 |
 | Inde | 15 décembre | 2006 | 18 mars | 2007 |
 | Indonésie* | 12 janvier | 2012 A | 12 avril | 2012 |
@@ -607,7 +608,7 @@ Champ d’application le 30 avril 2024
 | Luxembourg | 18 décembre | 2006 | 18 mars | 2007 |
 | Macédoine du Nord | 22 mai | 2007 | 22 août | 2007 |
 | Madagascar | 11 septembre | 2006 | 18 mars | 2007 |
-| Malawi | 16 mars | 2010 | 16 juin | 2010 |
+| Malawi | 16 mars | 2010 A | 16 juin | 2010 |
 | Mali | 9 novembre | 2006 | 18 mars | 2007 |
 | Malte | 18 décembre | 2006 A | 18 mars | 2007 |
 | Maroc | 4 juin | 2013 | 4 septembre | 2013 |
@@ -635,6 +636,7 @@ Champ d’application le 30 avril 2024
 | Paraguay | 30 octobre | 2007 | 30 janvier | 2008 |
 | Pays-Bas | 9 octobre | 2009 A | 9 janvier | 2010 |
 | Pérou | 16 octobre | 2006 A | 18 mars | 2007 |
+| Philippines | 31 mai | 2024 | 31 août | 2024 |
 | Pologne | 17 août | 2007 A | 17 novembre | 2007 |
 | Portugal | 16 mars | 2007 | 16 juin | 2007 |
 | Qatar | 21 avril | 2009 A | 21 juillet | 2009 |
@@ -643,13 +645,14 @@ Champ d’application le 30 avril 2024
 | République tchèque | 12 août | 2010 A | 12 novembre | 2010 |
 | Roumanie | 20 juillet | 2006 A | 18 mars | 2007 |
 | Royaume-Uni | 7 décembre | 2008 | 7 mars | 2008 |
+| Rwanda | 16 juillet | 2012 | 16 octobre | 2012 |
 | Saint-Kitts-et-Nevis | 26 avril | 2016 | 26 juillet | 2016 |
 | Saint-Vincent-et-les Grenadines | 25 septembre | 2009 A | 25 décembre | 2009 |
 | Sainte-Lucie | 1<sup>er</sup> février | 2007 | 1<sup>er</sup> mai | 2007 |
 | Samoa | 23 octobre | 2015 A | 23 janvier | 2016 |
 | Sénégal | 7 novembre | 2006 | 18 mars | 2007 |
 | Serbie | 2 juillet | 2009 | 2 octobre | 2009 |
-| Seychelles | 20 juin | 2008 | 20 septembre | 2008 |
+| Seychelles | 20 juin | 2008 A | 20 septembre | 2008 |
 | Slovaquie | 18 décembre | 2006 | 18 mars | 2007 |
 | Slovénie | 18 décembre | 2006 | 18 mars | 2007 |
 | Soudan | 19 juin | 2008 | 19 septembre | 2008 |
@@ -671,9 +674,10 @@ Champ d’application le 30 avril 2024
 | Uruguay | 18 janvier | 2007 | 18 avril | 2007 |
 | Venezuela | 28 mai | 2013 | 28 août | 2013 |
 | Vietnam* | 7 août | 2007 | 7 novembre | 2007 |
+| Yémen | 5 juin | 2024 | 5 septembre | 2024 |
 | Zambie | 11 juillet | 2023 A | 11 octobre | 2023 |
 | Zimbabwe | 15 mai | 2008 | 15 août | 2008 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
 
 [^1]: RO 2008 4821
 [^2]: RS 0.120
