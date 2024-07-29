@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protocollo emendativo del 4 aprile 2014 della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili"
 lang: "it"
-version: "2023-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20230731/it/xml/fedlex-data-admin-ch-eli-cc-2021-469-20230731-it-xml-3.xml"
+version: "2024-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20240730/it/xml/fedlex-data-admin-ch-eli-cc-2021-469-20240730-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protocollo <br>emendativo della Convenzione concernente le infrazioni <br>e talu
 
 Concluso a Montreal il 4 aprile 2014<br>Approvato dall’Assemblea federale il 18 dicembre 2020[^1]<br>Strumento di adesione depositato dalla Svizzera il 10 giugno 2021<br>Entrato in vigore per la Svizzera il 1° agosto 2021
 
-(Stato 31 luglio 2023)
+(Stato 30 luglio 2024)
 
 Gli Stati Parte del presente Protocollo,
 
@@ -219,12 +219,13 @@ Fatto a Montreal il quarto giorno di aprile dell’anno duemilaquattordici in li
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 luglio 2023
+Campo d’applicazione il 30 luglio 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Angola | 4 ottobre | 2022 | 1° dicembre | 2022 |
 | Armenia | 17 febbraio | 2022 A | 1° aprile | 2022 |
+| Azerbaigian | 26 aprile | 2024 A | 1° giugno | 2024 |
 | Bahrein | 26 febbraio | 2016 A | 1° gennaio | 2020 |
 | Botswana | 30 aprile | 2021 A | 1° giugno | 2021 |
 | Cipro | 10 maggio | 2023 A | 1° luglio | 2023 |
@@ -241,18 +242,21 @@ Campo d’applicazione il 31 luglio 2023
 | Giordania | 10 giugno | 2016 | 1° gennaio | 2020 |
 | Guyana | 10 giugno | 2016 A | 1° gennaio | 2020 |
 | Honduras | 23 agosto | 2021 A | 1° ottobre | 2021 |
+| Iraq | 23 luglio | 2024 A | 1° settembre | 2024 |
 | Kazakistan | 14 febbraio | 2019 A | 1° gennaio | 2020 |
 | Kenya | 7 ottobre | 2022 A | 1° dicembre | 2022 |
 | Kuwait | 11 dicembre | 2018 | 1° gennaio | 2020 |
 | Lussemburgo | 19 novembre | 2021 A | 1° gennaio | 2022 |
 | Malaysia | 7 marzo | 2019 | 1° gennaio | 2020 |
 | Malta | 29 giugno | 2016 A | 1° gennaio | 2020 |
+| Mongolia | 3 luglio | 2024 A | 1° settembre | 2024 |
 | Mozambico | 17 agosto | 2016 A | 1° gennaio | 2020 |
+| Namibia | 17 luglio | 2024 A | 1° settembre | 2024 |
 | Niger | 7 marzo | 2022 | 1° maggio | 2022 |
 | Nigeria | 26 novembre | 2019 | 1° gennaio | 2020 |
 | Oman | 9 febbraio | 2023 A | 1° aprile | 2023 |
 | Paesi Bassi | 4 marzo | 2021 | 1° maggio | 2021 |
-| [tab] Parte caraibica (Bonaire, <br>Sant’Eustachio e Saba) | 4 marzo | 2021 | 1° maggio | 2021 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 4 marzo | 2021 | 1° maggio | 2021 |
 | Paraguay | 7 agosto | 2019 | 1° gennaio | 2020 |
 | Perù | 28 settembre | 2022 A | 1° novembre | 2022 |
 | Portogallo | 24 ottobre | 2017 A | 1° gennaio | 2020 |
@@ -266,10 +270,12 @@ Campo d’applicazione il 31 luglio 2023
 | Sierra Leone | 7 ottobre | 2022 | 1° dicembre | 2022 |
 | Singapore | 25 settembre | 2018 A | 1° gennaio | 2020 |
 | Svizzera | 10 giugno | 2021 A | 1° agosto | 2021 |
+| Tunisia | 24 novembre | 2023 A | 1° gennaio | 2024 |
 | Turchia | 14 marzo | 2019 | 1° gennaio | 2020 |
 | Uganda | 28 novembre | 2017 A | 1° gennaio | 2020 |
+| Ungheria | 14 novembre | 2023 A | 1° gennaio | 2024 |
 | Uruguay | 5 giugno | 2019 A | 1° gennaio | 2020 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Listes actualisées des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2021 468
 [^2]: RS 0.748.710.1
