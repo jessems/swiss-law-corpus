@@ -4,24 +4,26 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protokoll vom 28. September 1955 zur Änderung des Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929"
 lang: "de"
-version: "2011-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20111115/de/xml/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20111115-de-xml-2.xml"
+version: "2024-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20240731/de/xml/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20240731-de-xml-2.xml"
 format: "akn"
 ---
 
 0.748.410.1
 
-Übersetzung*[^1]*
+<sup></sup>AS **1963** 665; BBl **1962** I 1401
 
-Protokoll zur Änderung des Abkommens zur <br>Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929**<sup>[^2]</sup>**
+Übersetzung
 
-Abgeschlossen in Den Haag am 28. September 1955 <br>Von der Bundesversammlung genehmigt am 20. September 1962[^3] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 19. Oktober 1962 <br>in Kraft getreten für die Schweiz am 1. August 1963
+Protokoll zur Änderung des Abkommens zur <br>Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929<sup>[^1]</sup>
 
-(Stand am 15. November 2011)
+Abgeschlossen in Den Haag am 28. September 1955<br>Von der Bundesversammlung genehmigt am 20. September 1962[^2]<br>Ratifikationsurkunde von der Schweiz hinterlegt am 19. Oktober 1962<br>in Kraft getreten für die Schweiz am 1. August 1963
 
-Die unterzeichneten Regierungen
+(Stand am 31. Juli 2024)
 
-in der Erwägung, dass es wünschenswert ist, das Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929[^4], zu ändern,
+Die unterzeichneten Regierungen,
+
+in der Erwägung, dass es wünschenswert ist, das Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929[^3], zu ändern,
 
 sind wie folgt übereingekommen:
 
@@ -268,9 +270,9 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 
 (Es folgen die Unterschriften)
 
-# Geltungsbereich am 15. November 2011<sup>[^5]</sup>
+Geltungsbereich am 31. Juli 2024
 
-| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 20. Februar | 1969 B | 21. Mai | 1969 |
 | Ägypten | 26. April | 1956 | 1. August | 1963 |
@@ -285,7 +287,6 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 | Belarus | 17. Januar | 1961 | 1. August | 1963 |
 | Belgien | 27. August | 1963 | 25. November | 1963 |
 | Benin | 9. Januar | 1962 N | 1. August | 1963 |
-| Bolivien | 29. Dezember | 1998 B | 29. März | 1999 |
 | Bosnien und Herzegowina | 3. März | 1995 N | 6. März | 1992 |
 | Brasilien | 16. Juni | 1964 | 14. September | 1964 |
 | Bulgarien | 14. Dezember | 1963 B | 13. März | 1964 |
@@ -301,6 +302,7 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 | Ecuador | 1. Dezember | 1969 B | 1. März | 1970 |
 | El Salvador | 17. September | 1956 | 1. August | 1963 |
 | Estland | 16. März | 1998 B | 14. Juni | 1998 |
+| Eswatini | 20. Juli | 1971 B | 18. Oktober | 1971 |
 | Fidschi | 25. Februar | 1972 N | 10. Oktober | 1970 |
 | Finnland | 25. Mai | 1977 B | 23. August | 1977 |
 | Frankreich | 19. Mai | 1959 | 1. August | 1963 |
@@ -349,8 +351,7 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 | Malediven | 13. Oktober | 1995 B | 11. Januar | 1996 |
 | Mali | 30. Dezember | 1963 | 29. März | 1964 |
 | Marokko | 17. November | 1975 | 15. Februar | 1976 |
-| Mauritius | 17. Oktober | 1989 B | 15. Januar | 1990 |
-| Mazedonien | 1. September | 1994 N | 17. September | 1991 |
+| Mauritius* | 17. Oktober | 1989 B | 15. Januar | 1990 |
 | Mexiko | 24. Mai | 1957 | 1. August | 1963 |
 | Moldau | 20. März | 1997 B | 19. Juni | 1997 |
 | Monaco | 9. April | 1979 B | 8. Juli | 1979 |
@@ -366,6 +367,7 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 | Sint Maarten | 21. September | 1960 | 1. August | 1963 |
 | Niger | 20. Februar | 1962 N | 1. August | 1963 |
 | Nigeria | 1. Juli | 1969 B | 29. September | 1969 |
+| Nordmazedonien | 1. September | 1994 N | 17. September | 1991 |
 | Norwegen | 3. Mai | 1963 | 1. August | 1963 |
 | Oman | 4. August | 1987 B | 2. November | 1987 |
 | Österreich | 26. März | 1971 B | 24. Juni | 1971 |
@@ -399,7 +401,6 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 | Südafrika | 18. September | 1967 B | 17. Dezember | 1967 |
 | Sudan | 11. Februar | 1975 B | 12. Mai | 1975 |
 | Suriname | 19. Oktober | 2004 B | 17. Januar | 2005 |
-| Swasiland | 20. Juli | 1971 B | 18. Oktober | 1971 |
 | Syrien | 2. März | 1959 N | 1. August | 1963 |
 | Togo | 2. Juli | 1980 B | 30. September | 1980 |
 | Tonga | 21. Februar | 1977 B | 22. Mai | 1977 |
@@ -409,6 +410,7 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 | Türkei | 25. März | 1978 B | 23. Juni | 1978 |
 | Ukraine | 23. Juni | 1960 | 1. August | 1963 |
 | Ungarn | 4. Oktober | 1957 | 1. August | 1963 |
+| Usbekistan | 27. Februar | 1997 B | 28. Mai | 1997 |
 | Vanuatu | 26. Oktober | 1981 B | 24. Januar | 1982 |
 | Venezuela* | 26. August | 1960 | 1. August | 1963 |
 | Vereinigte Arabische Emirate | 18. Oktober | 1993 B | 17. Januar | 1994 |
@@ -416,10 +418,8 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 | Vereinigtes Königreich* | 3. März | 1967 | 1. Juni | 1967 |
 | Vietnam | 11. Oktober | 1982 B | 9. Januar | 1983 |
 | Zypern | 23. Juli | 1970 B | 21. Oktober | 1970 |
-| * | Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/secretariat/legal/Pages/FR/IndividualStates_FR.aspx eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Listes actualisées des parties aux traités de droit aérien oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-[^1]: AS 1963 665; BBl 1962 I 1401 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Siehe auch die Zusatzprot. Nr. 2 und 4 vom 25. Sept. 1975 (SR 0.748.410.4/.6).
-[^3]: AS 1963 663
-[^4]: SR 0.748.410
-[^5]: AS 1971 1824, 1976 499, 1978 495, 1981 1630, 1983 236, 1986 905, 1987 1159, 1989 862, 2004 2793, 2007 4207 und 2012 385. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+[^1]: Siehe auch die Zusatzprot. Nr. 2 und 4 vom 25. Sept. 1975 (SR 0.748.410.4, 0.748.410.6).
+[^2]: AS 1963 663
+[^3]: SR 0.748.410

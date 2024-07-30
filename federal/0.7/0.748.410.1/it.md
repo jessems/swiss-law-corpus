@@ -4,24 +4,26 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protocollo d'emendamento del 28 settembre 1955 della convenzione per l'unificazione di alcune norme sul trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929"
 lang: "it"
-version: "2011-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20111115/it/xml/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20111115-it-xml-2.xml"
+version: "2024-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20240731/it/xml/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20240731-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.410.1
 
-Traduzione*[^1]*
+RU **1963** 685; FF **1962** I 1401 ted. 1449 franc.
 
-Protocollo d’emendamento<br>della convenzione per l’unificazione di alcune norme<br>sul trasporto aereo internazionale,<br>firmata a Varsavia il 12 ottobre 1929**[^2]**
+Traduzione
 
-Conchiuso all’Aia il 28 settembre 1955<br>Approvato dall’Assemblea federale il 20 settembre 1962[^3]<br>Ratificazione depositata dalla Svizzera il 19 ottobre 1962<br>Entrata in vigore per la Svizzera il 1<sup>o</sup> agosto 1963
+Protocollo d’emendamento<br>della convenzione per l’unificazione di alcune norme<br>sul trasporto aereo internazionale,<br>firmata a Varsavia il 12 ottobre 1929[^1]
 
-(Stato 15 novembre 2011)
+Conchiuso all’Aia il 28 settembre 1955<br>Approvato dall’Assemblea federale il 20 settembre 1962[^2]<br>Ratificazione depositata dalla Svizzera il 19 ottobre 1962<br>Entrata in vigore per la Svizzera il 1<sup>o</sup> agosto 1963
+
+(Stato 31 luglio 2024)
 
 I Governi sottoscritti,
 
-considerata l’opportunità d’emendare la convenzione per l’unificazione di alcune norme sul trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929[^4],
+considerata l’opportunità d’emendare la convenzione per l’unificazione di alcune norme sul trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929[^3],
 
 hanno convenuto quanto segue:
 
@@ -280,7 +282,7 @@ Seguono le firme
 
 )
 
-Campo d'applicazione il 15 novembre 2011
+Campo d’applicazione il 31 luglio 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -327,6 +329,7 @@ Campo d'applicazione il 15 novembre 2011
 | El Salvador | 17 settembre | 1956 | 1° agosto | 1963 |
 | Emirati Arabi Uniti | 18 ottobre | 1993 A | 17 gennaio | 1994 |
 | Estonia | 16 marzo | 1998 A | 14 giugno | 1998 |
+| Eswatini | 20 luglio | 1971 A | 18 ottobre | 1971 |
 | Figi | 25 febbraio | 1972 S | 10 ottobre | 1970 |
 | Filippine | 30 novembre | 1966 | 28 febbraio | 1967 |
 | Finlandia | 25 maggio | 1977 A | 23 agosto | 1977 |
@@ -359,14 +362,14 @@ Campo d'applicazione il 15 novembre 2011
 | Liechtenstein | 3 gennaio | 1966 | 3 aprile | 1966 |
 | Lituania | 21 novembre | 1996 A | 19 febbraio | 1997 |
 | Lussemburgo | 13 febbraio | 1957 | 1° agosto | 1963 |
-| Macedonia | 1° settembre | 1994 S | 17 settembre | 1991 |
+| Macedonia del Nord | 1° settembre | 1994 S | 17 settembre | 1991 |
 | Madagascar | 17 agosto | 1962 S | 1° agosto | 1963 |
 | Malawi | 9 giugno | 1971 A | 7 settembre | 1971 |
 | Malaysia<sup>*</sup> | 20 settembre | 1974 A | 19 dicembre | 1974 |
 | Maldive | 13 ottobre | 1995 A | 11 gennaio | 1996 |
 | Mali | 30 dicembre | 1963 | 29 marzo | 1964 |
 | Marocco | 17 novembre | 1975 | 15 febbraio | 1976 |
-| Maurizio | 17 ottobre | 1989 A | 15 gennaio | 1990 |
+| Maurizio<sup>*</sup> | 17 ottobre | 1989 A | 15 gennaio | 1990 |
 | Messico | 24 maggio | 1957 | 1° agosto | 1963 |
 | Moldova | 20 marzo | 1997 A | 19 giugno | 1997 |
 | Monaco | 9 aprile | 1979 A | 8 luglio | 1979 |
@@ -414,7 +417,6 @@ Campo d'applicazione il 15 novembre 2011
 | Suriname | 19 ottobre | 2004 A | 17 gennaio | 2005 |
 | Svezia | 3 maggio | 1963 | 1° agosto | 1963 |
 | Svizzera | 19 ottobre | 1962 | 1° agosto | 1963 |
-| Swaziland | 20 luglio | 1971 A | 18 ottobre | 1971 |
 | Togo | 2 luglio | 1980 A | 30 settembre | 1980 |
 | Tonga | 21 febbraio | 1977 A | 22 maggio | 1977 |
 | Trinidad e Tobago | 10 maggio | 1983 A | 8 agosto | 1983 |
@@ -422,16 +424,15 @@ Campo d'applicazione il 15 novembre 2011
 | Turchia | 25 marzo | 1978 A | 23 giugno | 1978 |
 | Ucraina | 23 giugno | 1960 | 1° agosto | 1963 |
 | Ungheria | 4 ottobre | 1957 | 1° agosto | 1963 |
+| Uzbekistan | 27 febbraio | 1997 A | 28 maggio | 1997 |
 | Vanuatu | 26 ottobre | 1981 A | 24 gennaio | 1982 |
 | Venezuela<sup>*</sup> | 26 agosto | 1960 | 1° agosto | 1963 |
 | Vietnam | 11 ottobre | 1982 A | 9 gennaio | 1983 |
 | Yemen | 6 maggio | 1982 A | 4 agosto | 1982 |
 | Zambia | 25 marzo | 1970 A | 23 giugno | 1970 |
 | Zimbabwe | 27 ottobre | 1980 A | 25 gennaio | 1981 |
+| * Riserve e dichiarazioniLe riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
-- <sup>*</sup> Riserve e dichiarazioni.<br> Riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/Secretariat/Legal/Pages/TreatyCollection.aspx od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-[^1]: RU 1963 685; FF 1962 I 1401 ted. 1449 franc. Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Vedere anche Prot. add. n° 2 e 4 del 25 set. 1975 (RS 0.748.410.4/.6).
-[^3]: RU 1963 683
-[^4]: RS 0.748.410. Dette mod. sono state inserite nel testo menzionato.
+[^1]: Vedere anche Prot. add. n° 2 e 4 del 25 set. 1975 (RS 0.748.410.4, 0.748.410.6).
+[^2]: RU 1963 683
+[^3]: RS 0.748.410. Dette mod. sono state inserite nel testo menzionato.
