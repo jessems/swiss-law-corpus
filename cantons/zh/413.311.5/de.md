@@ -3,83 +3,64 @@ jurisdiction: "ZH"
 number: "413.311.5"
 title: "Verordnung über die Anforderungen an Lehrpersonen in Berufsvorbereitungsjahren"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/134113/de"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/413.311.5-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23980"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Anforderungen an Lehrpersonen in Berufsvorbereitungsjahren
+Verordnung über die Anforderungen an Lehrpersonen in Berufsvorbereitungsjahren (ALBV)[^1]
 
-413.311.5
+(vom 16. Juni 2014)[^2][^3]
 
-Verordnung
-über die Anforderungen an Lehrpersonen
-in Berufsvorbereitungsjahren
-(vom 16. Juni 2014)1, 2
 Der Bildungsrat,
-gestützt auf § 7 Abs. 1 lit. b des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)3,
+
+gestützt auf § 7 Abs. 1 lit. b des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)[^4],
+
 beschliesst:
-§ 1. Lehrpersonen für den berufspraktischen Unterricht verfügen Berufspraktischer
-über:
-Unterricht
-a. eine berufliche Grundbildung mit eidgenössischem Fähigkeitszeugnis sowie über einen Abschluss der höheren Berufsbildung auf dem
-Gebiet, in dem sie unterrichten,
-b. mindestens zwei Jahre berufliche Praxis im Lehrgebiet,
-c. mindestens zwei Jahre Erfahrung in der betrieblichen Ausbildung
-von Lernenden,
-d. eine berufspädagogische Bildung im Umfang von:
-1. 600 Lernstunden bei hauptamtlicher Tätigkeit,
-2. 300 Lernstunden bei nebenamtlicher Tätigkeit.
-§ 2. Lehrpersonen für den allgemeinbildenden Unterricht ver- Allgemeinfügen mindestens über eine Zulassung zum Schuldienst für die Sekun- bildender
-darstufe I gemäss den gesetzlichen Bestimmungen über die Lehrer- Unterricht
-bildung.
-§ 3. Lehrpersonen, welche das Lernfeld Berufswelt unterrichten, Zusatzverfügen neben einer Qualifikation gemäss § 1 oder 2 über eine Zu- qualifikationen
-satzausbildung als Fachlehrerin bzw. Fachlehrer Berufswahlunterricht a. Lernfeld
-oder als Berufswahlcoach im Umfang von 15 ECTS-Kreditpunkten Berufswelt
-bzw. 450 Lernstunden.
-§ 4. Lehrpersonen, welche im integrationsorientierten Angebot b. Integrationsdas Fach Deutsch unterrichten, verfügen neben einer Qualifikation orientiertes
-gemäss § 2 über einen Abschluss eines zertifizierten Lehrganges in Angebot
-Deutsch als Zweitsprache im Umfang von 10 ECTS-Kreditpunkten
-bzw. 300 Lernstunden.
 
-1. 10. 14 - 86
+###### § 1[^1] Berufskundlicher Unterricht
 
-1
+Lehrpersonen, die berufskundliche Fächer unterrichten, verfügen über:
 
-413.311.5
+- a. eine berufliche Grundbildung mit eidgenössischem Fähigkeitszeugnis sowie über einen Abschluss der höheren Berufsbildung auf dem Gebiet, in dem sie unterrichten,
+- b. mindestens zwei Jahre berufliche Praxis im Lehrgebiet,
+- c. mindestens zwei Jahre Erfahrung in der betrieblichen Ausbildung von Lernenden,
+- d. eine berufspädagogische Bildung im Umfang von:
+  - 1. mindestens 20 ECTS-Kreditpunkten bzw. 600 Lernstunden bei hauptamtlicher Tätigkeit,
+  - 2. mindestens 10 ECTS-Kreditpunkten bzw. 300 Lernstunden bei nebenamtlicher Tätigkeit.
 
-Anforderungen an Lehrpersonen in Berufsvorbereitungsjahren
+###### § 2 Allgemeinbildender Unterricht
 
-Zusätzliche
-Begleitung
+Lehrpersonen für den allgemeinbildenden Unterricht verfügen mindestens über eine Zulassung zum Schuldienst für die Sekundarstufe I gemäss den gesetzlichen Bestimmungen über die Lehrerbildung.
 
-§ 5. Personen, welche die zusätzliche Begleitung gemäss § 8 der
-Verordnung zum EG BBG vom 8. Juli 20094 durchführen, verfügen über
-eine Zusatzausbildung mit dem Schwerpunkt «Fachkundige individuelle
-Begleitung» im Umfang von 10 ECTS-Kreditpunkten bzw. 300 Lernstunden.
+###### § 3[^1] Zusatzqualifikationen – a. Berufliche Orientierung
 
-Ausnahmen
+Lehrpersonen, die berufliche Orientierung unterrichten, verfügen neben einer Qualifikation gemäss § 1 oder § 2 über eine Zusatzqualifikation im Bereich «Berufliche Orientierung» im Umfang von 10 ECTS-Kreditpunkten bzw. 300 Lernstunden.
 
-§ 6. 1 Erfüllt eine Person die Anforderungen gemäss §§ 1–5 nicht,
-darf sie nur mit Zustimmung des Mittelschul- und Berufsbildungsamtes (Amt) eingesetzt werden.
-2 Das Amt entscheidet, ob fehlende Qualifikationen nachzuholen
-sind.
-3 Nachqualifikationen gemäss Abs. 2 sind innerhalb von fünf Jahren nach der Zulassung zum Unterricht nachzuholen und dem Amt zu
-belegen.
+###### § 4 b. Deutsch als Zweitsprache
 
-Schlussbestimmung
+Lehrpersonen, welche im integrationsorientierten Angebot das Fach Deutsch unterrichten, verfügen neben einer Qualifikation gemäss § 2 über einen Abschluss eines zertifizierten Lehrganges in Deutsch als Zweitsprache im Umfang von 10 ECTS-Kreditpunkten bzw. 300 Lernstunden.
 
-§ 7. Lehrpersonen, welche vor dem Inkrafttreten dieses Reglements vom Amt für den Unterricht zugelassen wurden, unterstehen in
-denjenigen Fächern, auf die sich die Zulassung bezieht, nicht diesem
-Reglement.
+###### § 5 Zusätzliche Begleitung
 
-1
+Personen, welche die zusätzliche Begleitung gemäss § 8 der Verordnung zum EG BBG vom 8. Juli 2009[^5] durchführen, verfügen über eine Zusatzausbildung mit dem Schwerpunkt «Fachkundige individuelle Begleitung» im Umfang von 10 ECTS-Kreditpunkten bzw. 300 Lernstunden.
 
-OS 69, 333; Begründung siehe ABl 2014-07-04.
-Inkrafttreten: 18. August 2014.
-3 LS 413.31.
-4 LS 413.311.
-2
+###### § 6 Ausnahmen
 
-2
+<sup>1</sup> Erfüllt eine Person die Anforderungen gemäss §§ 1–5 nicht, darf sie nur mit Zustimmung des Mittelschul- und Berufsbildungsamtes (Amt) eingesetzt werden.
+
+<sup>2</sup> Das Amt entscheidet, ob fehlende Qualifikationen nachzuholen sind.
+
+<sup>3</sup> Nachqualifikationen gemäss Abs. 2 sind innerhalb von fünf Jahren nach der Zulassung zum Unterricht nachzuholen und dem Amt zu belegen.
+
+###### § 7 Schlussbestimmung
+
+Lehrpersonen, welche vor dem Inkrafttreten dieses Reglements vom Amt für den Unterricht zugelassen wurden, unterstehen in denjenigen Fächern, auf die sich die Zulassung bezieht, nicht diesem Reglement.
+
+[^1]: Fassung gemäss Beschluss des Bildungsrates vom 13. Mai 2024 (OS 79, 224; ABl 2024-05-17). In Kraft seit 1. August 2024.
+[^2]: OS 69, 333; Begründung siehe ABl 2014-07-04.
+[^3]: Inkrafttreten: 18. August 2014.
+[^4]: LS 413.31.
+[^5]: LS 413.311.
