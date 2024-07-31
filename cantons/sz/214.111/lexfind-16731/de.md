@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.111"
 title: "Verordnung zum kantonalen Geoinformationsgesetz"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238870/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16731"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung zum kantonalen Geoinformationsgesetz (KGeoiV) 1
 (Vom 18. Dezember 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf das kantonale Geoinformationsgesetz vom 24. Juni 2010 (KGeoiG), 2
+gestützt auf das kantonale Geoinformationsgesetz vom 24. Juni 2010 (KGeoiG),2
 
 beschliesst:
 I. Geobasisdaten des Kantons und des kantonalen Rechts
@@ -3424,12 +3424,28 @@ X
 
 87-SZ
 
+Autorisierte Reinigungsstellen für
+Schiffe
+
+SRSZ 784.312
+§4
+
+Amt für Gewässer
+
+A
+
+X
+
+X
+
+86-SZ
+
 1
 
 GS 23-66 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
 GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des
-Umweltdepartements, GS 26-7c), vom 9. November 2021 (GS 26 65) und vom 5. März 2024
-(StraV, GS 27-29b).
+Umweltdepartements, GS 26-7c), vom 9. November 2021 (GS 26 65), vom 5. März 2024 (StraV,
+GS 27-29b) und vom 18. Juni 2024 (VSMRP, GS 27-39a).
 2
 SRSZ 214.110.
 3
@@ -3448,18 +3464,18 @@ Abs. 3 in der Fassung vom 3. Juni 2020; Überschrift in der Fassung vom 9. Novem
 Neu eingefügt am 9. November 2021.
 10
 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 9. November 2021.
-11
-Abs. 1 Bst. b in der Fassung vom 3. Juni 2020.
-12
-Abs. 1 in der Fassung vom 3. Juni 2020.
-13
-Abs. 1 Bst. c in der Fassung vom 3. Juni 2020.
 20
 
 214.111
-14
+11
 
+Abs. 1 Bst. b in der Fassung vom 3. Juni 2020.
+Abs. 1 in der Fassung vom 3. Juni 2020.
+13
+Abs. 1 Bst. c in der Fassung vom 3. Juni 2020.
+14
 Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
+15
 Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
 16
 Fassung vom 3. Juni 2020.
@@ -3468,12 +3484,13 @@ SRSZ 214.112.
 18
 Abl 2013 8; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom
 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 9. November 2021 am 1. Januar 2022 (Abl
-2021 3028) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in Kraft getreten.
+2021 3028), vom 5. März 2024 am 1. April 2024 (Abl 2024 680) und vom 18. Juni 2024 am 1.
+August 2024 (Abl 2024 1572) in Kraft getreten.
 19
 Fassung vom 5. März 2024.
 20
-Fassung vom 5. März 2024.
-15
+Fassung vom 18. Juni 2024.
+12
 
 SRSZ 1.2.2025
 
