@@ -4,8 +4,8 @@ sr: "742.140.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/675"
 title: "Bundesbeschluss vom 21. Juni 2019 über den Ausbauschritt 2035 für die Eisenbahninfrastruktur"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/675/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-675-20200101-de-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/675/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2019-675-20240801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesbeschluss*<br>*über den Ausbauschritt 2035<br>für die Eisenbahninfrastruktur
 
-vom 21. Juni 2019 (Stand am 1. Januar 2020)
+vom 21. Juni 2019 (Stand am 1. August 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -44,7 +44,8 @@ Dieser umfasst:
   - 11. Winterthur–Konstanz, Winterthur–Romanshorn und Winterthur–St. Gallen–St. Margrethen mit Doppelspur Rorschach–Rorschach Stadt: Kapazitätsausbau und Beschleunigung,
   - 12. Ziegelbrücke–Linthal: Kapazitätsausbau,
   - 13. Olten–Luzern: Kapazitätsausbau,
-  - 14. Luzern–Zug–Zürich: Kapazitätsausbau und Beschleunigung;
+  - 14.[^3] Luzern–Zug–Zürich: Kapazitätsausbau und Beschleunigung, inklusive Ausbau Bahnhof Ebikon (mit vier Perronkanten),
+  - 15.[^4] Integration Vorleistung für Meilibachtunnel;
 - b.
   bei folgenden Infrastrukturbetreiberinnen Leistungssteigerungen oder Kapazitätsausbauten:
   - 1. Compagnie du chemin de fer Lausanne-Echallens-Bercher SA: Lausanne–Echallens,
@@ -54,7 +55,7 @@ Dieser umfasst:
   - 5. Transports Publics du Chablais SA: Aigle–Monthey–Champéry, Aigle–Leysin,
   - 6. Matterhorn Gotthard Infrastruktur AG: Visp–Zermatt,
   - 7. Transports publics fribourgeois Infrastructure (TPF INFRA) SA: Broc Fabrique–Fribourg/Freiburg,
-  - 8. BLS Netz AG: Ferden–Mitholz und Frutigen–Wengi-Ey (Bahntechnik-Ausrüstung), Ausbau Bahnhof Brig, Bern–Niederscherli, Ausbau Bahnhof Ins,
+  - 8.[^5] BLS Netz AG: Ferden–Mitholz–Frutigen (Vollausbau) und Frutigen–Wengi-Ey (Bahntechnik-Ausrüstung), Ausbau Bahnhof Brig, Bern–Niederscherli, Ausbau Bahnhof Ins,
   - 9. Regionalverkehr Bern-Solothurn AG: Bern–Zollikofen, Bern–Deisswil, Bern–Gümligen Siloah,
   - 10. Baselland Transport AG: Leimental–Basel, Waldenburg–Liestal,
   - 11. Aare Seeland mobil AG: Solothurn–Flumenthal,
@@ -68,7 +69,7 @@ Dieser umfasst:
   - 19. Ferrovie Autolinee Regionali Ticinesi SA: Locarno–Intragna;
 - c.
   neue Haltestellen:
-  - 1. SBB: St-Imier-La-Clef, Yverdon Y-Parc, Collombey-Muraz la Barme, Agy, Thun Nord, Dornach Apfelsee, Oensingen Dorf, Winterthur Grüze Nord, Bellinzona Piazza Indipendenza,
+  - 1.[^6] SBB: St-Imier-La-Clef, Yverdon Y-Parc, Collombey-Muraz La Barme, Agy, Thun Nord, Dornach Apfelsee, Oensingen Dorf, Winterthur Grüze Nord, Bellinzona Piazza Indipendenza, Basel Morgartenring,
   - 2. Transports de Martigny et Régions SA: Martigny-Expo,
   - 3. Berner Oberland-Bahn AG: Wilderswil Flugplatz,
   - 4. BLS Netz AG: Kleinwabern,
@@ -77,10 +78,13 @@ Dieser umfasst:
 - d. betriebliche Anlagen;
 - e. Bundesbeitrag zur Finanzierung von grenzüberscheitenden Massnahmen;
 - f. verschiedene Einzelinvestitionen;
-- g. Planungsarbeiten für den nächsten Ausbauschritt: Langfristperspektive, Planungen und Vorstudien;
+- g.[^7] Planungsarbeiten für den nächsten Ausbauschritt: Langfristperspektive, Planungen und Vorstudien, inklusive Studien Westschweiz (ArcExpress, Bypass Bussigny);
 - h. Projektierung (inkl. Auflageprojekt) für Kapazitätsausbau Knoten Luzern (Durchgangsbahnhof);
 - i. Projektierung für Kapazitätsausbau Knoten Basel (Herzstück der trinationalen S-Bahn Basel);
-- j. Projektaufsicht.
+- j. Projektaufsicht;
+- k.[^8] Projektierung des multifunktionalen Grimseltunnels in Abstimmung mit dem Netzprojekt der Swissgrid;
+- l.[^9] erste Massnahmen zur Behebung negativer Auswirkungen des Fahrplans 2025 in der Westschweiz;
+- m.[^10] Zürich–Chur: Kapazitätsausbau (Projektierung Doppelspurausbau Tiefenwinkel).
 
 <sup>3</sup>
 
@@ -101,8 +105,16 @@ Der Bundesrat legt der Bundesversammlung bis 2026 eine Botschaft zu einem nächs
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2020[^3]
+Datum des Inkrafttretens: 1. Januar 2020[^11]
 
 [^1]: SR 742.101
 [^2]: BBl 2018 7321
-[^3]: BRB vom 12. Nov. 2019
+[^3]: Fassung gemäss Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^4]: Eingefügt durch Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^5]: Fassung gemäss Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^6]: Fassung gemäss Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^7]: Fassung gemäss Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^8]: Eingefügt durch Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^9]: Eingefügt durch Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^10]: Eingefügt durch Ziff. I 2 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^11]: BRB vom 12. Nov. 2019
