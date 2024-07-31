@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.21"
 title: "Verordnung über die Maturitätsprüfungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.21/versions/3741/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.21/versions/3869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2019"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Maturitätsprüfungen
 
-Vom 05.07.2005 (Stand 01.01.2022)
+Vom 05.07.2005 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -37,7 +37,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Zugelassen werden Schülerinnen und Schüler, welche die beiden letzten Jahre regelmässig an einer Maturitätsschule und das letzte Jahr am prüfenden Gymnasium absolviert haben. \*
 
-<sup>2</sup> Die Schulleitungskonferenz der Gymnasien (Schulleitungskonferenz) kann in besonderen Fällen Ausnahmen bewilligen.
+<sup>2</sup> Die Hauptabteilung Berufs- und Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) kann in besonderen Fällen Ausnahmen bewilligen. \*
 
 <sup>3</sup> ... \*
 
@@ -49,9 +49,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die Schulleitungskonferenz koordiniert die Prüfungstermine unter den einzelnen Gymnasien.
 
-###### § 6 Aufsicht über die Prüfungen
-
-<sup>1</sup> Der Schulrat des jeweiligen Gymnasiums beaufsichtigt die Prüfungen.
+###### § 6 \* …
 
 ###### § 6a \* Ressortgruppen und Ressortleitung
 
@@ -146,7 +144,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 - 13. \* Musik (nicht für die Profile M, Z);
 - 14. Sport (nicht für die Profile M, Z).
 
-<sup>5</sup> Der Schulrat kann auf Antrag der Schulleitung das Angebot aufgrund der Anmeldezahlen und des Schulprogrammes reduzieren.
+<sup>5</sup> Die Schulleitung kann das Angebot aufgrund der Anmeldezahlen und des Schulprogramms reduzieren. Sie informiert den Schulrat darüber. \*
 
 <sup>6</sup> Voraussetzung für die Wahl eines Ergänzungsfachs ist eine Vorbildung im Umfang von mindestens 2 Jahreslektionen.
 
@@ -192,7 +190,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die schriftlichen Prüfungen in den Grundlagen- und in den Schwerpunktfächern sind für die einzelnen Gymnasien identisch.
 
-<sup>2</sup> Der Schulrat kann Ausnahmen bewilligen.
+<sup>2</sup> Die Schulleitungskonferenz kann Ausnahmen bewilligen. \*
 
 <sup>3</sup> In den Ergänzungsfächern sind die schriftlichen Prüfungen eines Gymnasiums mindestens einheitlich bezüglich der geprüften Kompetenzen und deren Anforderungsniveaus.
 
@@ -509,6 +507,10 @@ GS 35.0602
 | 23.11.2021 | 01.01.2022 | § 26 | Titel geändert | GS 2021.102 |
 | 23.11.2021 | 01.01.2022 | § 26 Abs. 1 | geändert | GS 2021.102 |
 | 23.11.2021 | 01.01.2022 | § 26 Abs. 5 | eingefügt | GS 2021.102 |
+| 19.12.2023 | 01.08.2024 | § 4 Abs. 2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 6 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 9 Abs. 5 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 12a Abs. 2 | geändert | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -520,10 +522,12 @@ GS 35.0602
 | § 3a | 24.06.2014 | 01.08.2014 | aufgehoben | GS 2014.063 |
 | § 4 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014.063 |
 | § 4 Abs. 1 | 23.11.2021 | 01.01.2022 | geändert | GS 2021.102 |
+| § 4 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 4 Abs. 3 | 01.04.2008 | 01.08.2008 | aufgehoben | GS 36.556 |
 | § 4 Abs. 4 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
 | § 4 Abs. 4 | 23.11.2021 | 01.01.2022 | aufgehoben | GS 2021.102 |
 | § 4 Abs. 5 | 23.11.2021 | 01.01.2022 | aufgehoben | GS 2021.102 |
+| § 6 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 6a | 18.12.2012 | 01.08.2013 | eingefügt | GS 37.1240 |
 | § 7 Abs. 1 <sup>bis</sup> | 18.12.2012 | 01.08.2013 | eingefügt | GS 37.1240 |
 | § 7 Abs. 3 | 18.12.2012 | 01.08.2013 | geändert | GS 37.1240 |
@@ -538,6 +542,7 @@ GS 35.0602
 | § 9 | 01.04.2008 | 01.08.2008 | totalrevidiert | GS 36.556 |
 | § 9 Abs. 4, Bst. 12. | 24.06.2014 | 01.08.2014 | geändert | GS 2014.063 |
 | § 9 Abs. 4, Bst. 13. | 24.06.2014 | 01.08.2014 | geändert | GS 2014.063 |
+| § 9 Abs. 5 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 9 Abs. 7 | 24.06.2014 | 01.08.2014 | geändert | GS 2014.063 |
 | § 10 Abs. 5 | 01.04.2008 | 01.08.2008 | geändert | GS 36.556 |
 | § 10 Abs. 6 | 01.04.2008 | 01.08.2008 | geändert | GS 36.556 |
@@ -548,6 +553,7 @@ GS 35.0602
 | § 11 Abs. 2 | 01.04.2008 | 01.08.2008 | geändert | GS 36.556 |
 | § 11 Abs. 3 | 01.04.2008 | 01.08.2008 | eingefügt | GS 36.556 |
 | § 12a | 18.12.2012 | 01.08.2013 | eingefügt | GS 37.1240 |
+| § 12a Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 13 | 18.12.2012 | 01.08.2013 | totalrevidiert | GS 37.1240 |
 | § 13a | 18.12.2012 | 01.08.2013 | eingefügt | GS 37.1240 |
 | § 14 | 24.06.2014 | 01.08.2014 | aufgehoben | GS 2014.063 |
