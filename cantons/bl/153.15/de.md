@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.15"
 title: "Verordnung über den Auslagenersatz"
 lang: "de"
-version: "2014-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.15/versions/3726/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.15/versions/3891/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3036"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den Auslagenersatz
 
-Vom 15.06.1999 (Stand 01.07.2014)
+Vom 15.06.1999 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 31 Abs. 1 Bst. a des Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^2], \*
 
 beschliesst:
 
@@ -160,11 +160,35 @@ beschliesst:
 
 <sup>2</sup> Die Vergütung ist steuer- und sozialversicherungspflichtig.
 
+# 3a Auslagenersatz für schulspezifische Auslagen \*
+
+###### § 11d \* Auslagenersatz für Arbeitswochen, Schullager, Klassenaustausch, Sprachaufenthalt und Bildungsreisen
+
+<sup>1</sup> Für Arbeitswochen, Klassenaustausch und Sprachaufenthalt, die ausserhalb des eigenen Schulorts durchgeführt werden, wird höchstens 2 Lehrpersonen pro Klasse Auslagenersatz gewährt.
+
+<sup>2</sup> Für Schullager auf der Sekundarstufe II wird den Leiterinnen und Leitern (maximal 2 pro Klasse) ein Pauschalbetrag für Unterkunft und Verpflegung vergütet. Die Pauschale wird durch die Dienststelle Berufsbildung, Mittelschulen und Hochschulen festgelegt.
+
+<sup>3</sup> Für Bildungsreisen auf der Sekundarstufe II wird den höchstens 2 Lehrpersonen pro Klasse Auslagenersatz vergütet. Die Höhe des Auslagenersatzes wird durch die Dienststelle Berufsbildung, Mittelschulen und Hochschulen festgelegt.
+
+###### § 11e \* Auslagenersatz für die Nutzung privater Informatikmittel
+
+<sup>1</sup> Für die Nutzung privater Informatikmittel als Arbeitsinstrumente erhalten die Lehrpersonen der Sekundarstufen I und II pro Schuljahr einen Pauschalbeitrag.
+
+<sup>2</sup> Der Pauschalbeitrag beträgt pro Schuljahr:
+
+- a. bei einem Pensum von 51–100 % CHF 200.–;
+- b. bei einem Pensum von 15–50 % CHF 100.–;
+- c. bei einem Pensum von weniger als 15 % CHF 50.–.
+
+<sup>3</sup> Mitglieder der Schulleitungen der Sekundarstufen I und II erhalten für die Nutzung privater Mobilfunkgeräte einen Pauschalbeitrag von CHF 200.– pro Schuljahr. Davon ausgenommen sind Mitarbeiter und Mitarbeiterinnen, denen der Kanton ein entsprechendes Gerät zur Verfügung stellt.
+
+<sup>4</sup> Voraussetzungen für die Ausrichtung des Beitrags sind die Einhaltung der Mindestanforderungen für den Einsatz privater Geräte, welche durch das Steuergremium Schulinformatik (SGSI) erlassen werden, sowie die Unterzeichnung der entsprechenden Weisung.
+
 # 4 Schlussbestimmungen
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über den Auslagenersatz (Spesenverordnung) vom 13. Dezember 1983[^2] wird aufgehoben.
+<sup>1</sup> Die Verordnung über den Auslagenersatz (Spesenverordnung) vom 13. Dezember 1983[^3] wird aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -201,12 +225,17 @@ GS 33.0691
 | 08.07.2014 | 01.07.2014 | § 4 | totalrevidiert | GS 2014.075 |
 | 08.07.2014 | 01.07.2014 | § 9 Abs. 1 | geändert | GS 2014.075 |
 | 08.07.2014 | 01.07.2014 | § 10 | totalrevidiert | GS 2014.075 |
+| 06.02.2024 | 01.08.2024 | Ingress | geändert | GS 2024.011 |
+| 06.02.2024 | 01.08.2024 | Titel 3a | eingefügt | GS 2024.011 |
+| 06.02.2024 | 01.08.2024 | § 11d | eingefügt | GS 2024.011 |
+| 06.02.2024 | 01.08.2024 | § 11e | eingefügt | GS 2024.011 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.06.1999 | 01.08.1999 | Erstfassung | GS 33.0691 |
+| Ingress | 06.02.2024 | 01.08.2024 | geändert | GS 2024.011 |
 | § 2 Abs. 2 | 17.03.2009 | 01.04.2009 | geändert | GS 36.974 |
 | § 3a | 24.04.2012 | 01.05.2012 | eingefügt | GS 37.890 |
 | § 4 | 08.07.2014 | 01.07.2014 | totalrevidiert | GS 2014.075 |
@@ -231,6 +260,10 @@ GS 33.0691
 | § 11a Abs. 3 | 04.06.2013 | 01.07.2013 | geändert | GS 38.138 |
 | § 11b | 22.11.2011 | 01.12.2011 | eingefügt | GS 37.716 |
 | § 11c | 24.04.2012 | 01.05.2012 | eingefügt | GS 37.890 |
+| Titel 3a | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
+| § 11d | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
+| § 11e | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
 
-[^1]: SGS 150
-[^2]: GS 28.428, SGS 157.81
+[^1]: SGS 100
+[^2]: SGS 150
+[^3]: GS 28.428, SGS 157.81
