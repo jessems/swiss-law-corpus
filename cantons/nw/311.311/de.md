@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2023-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/311.311/versions/1118/show_as_json"
+version: "2024-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.311/versions/1287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Regionales Schulabkommen Zentralschweiz
 
 (RSZ)
 
-vom 19.05.2011 (Stand 01.08.2023)
+vom 19.05.2011 (Stand 01.08.2024)
 
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffen folgendes Abkommen:
 
@@ -89,11 +89,11 @@ Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffe
 
 # 3 Lernende
 
-###### Art. 8 Behandlung von Lernenden aus Vereinbarungskantonen
+###### Art. 8 Behandlung von Lernenden aus Vereinbarungskantonen \*
 
 <sup>1</sup> Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den Lernenden, deren Schulbesuch dieser Vereinbarung untersteht, die gleiche Rechtsstellung wie den eigenen Lernenden.
 
-###### Art. 9 Behandlung von Lernenden aus Nicht-Vereinbarungskantonen
+###### Art. 9 Behandlung von Lernenden aus Nicht-Vereinbarungskantonen \*
 
 <sup>1</sup> Lernende aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Ausbildungsgang zugelassen werden, wenn die Lernenden aus den Vereinbarungskantonen Aufnahme gefunden haben.
 
@@ -137,7 +137,7 @@ Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffe
 
 <sup>2</sup> Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird das Schiedsgericht durch die Konferenz der Vereinbarungskantone bestimmt.
 
-<sup>3</sup> Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969[^1]
+<sup>3</sup> Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969[^1] \*
 
 <sup>4</sup> Das Schiedsgericht entscheidet endgültig.
 
@@ -205,7 +205,7 @@ Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffe
 |---|---|---|
 | Fachschulen und Höhere Fachschulen, Vollzeitausbildungen | 11'330.– \* | Art. 4 dieser Vereinbarung \* |
 | Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion | 380.– \* | Art. 4 dieser Vereinbarung \* |
-| Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt | Je ECTS-Punkt 1/60 von 25'300.– \* | Interkantonale Fachhochschulvereinbarung \* |
+| Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt | Je ECTS-Punkt 1/60 von 25'600.– \* | Interkantonale Fachhochschulvereinbarung \* |
 
 # A2 Anhang 2: Liste der Schulen
 
@@ -239,12 +239,19 @@ A 2011, 1585, 1587, A 2012, 558
 | 14.02.2020 | 01.08.2020 | Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale III" | aufgehoben | 2022-013 |
 | 09.02.2023 | 01.08.2023 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | geändert | 2023-010 |
 | 09.02.2023 | 01.08.2023 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | geändert | 2023-010 |
+| 19.02.2024 | 01.08.2024 | Art. 8 | Titel geändert | 2024-008 |
+| 19.02.2024 | 01.08.2024 | Art. 9 | Titel geändert | 2024-008 |
+| 19.02.2024 | 01.08.2024 | Art. 12 Abs. 3 | geändert | 2024-008 |
+| 19.02.2024 | 01.08.2024 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | geändert | 2024-008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2011 | 01.08.2012 | Erstfassung | A 2011, 1585, 1587, A 2012, 558 |
+| Art. 8 | 19.02.2024 | 01.08.2024 | Titel geändert | 2024-008 |
+| Art. 9 | 19.02.2024 | 01.08.2024 | Titel geändert | 2024-008 |
+| Art. 12 Abs. 3 | 19.02.2024 | 01.08.2024 | geändert | 2024-008 |
 | Art. A1-1 Abs. 1, Tabelle, "Sekundarstufe I (inkl. Untergymnasium)" / "Beitrag pro Schuljahr" | 09.02.2020 | 01.08.2022 | geändert | 2022-014 |
 | Art. A1-1 Abs. 2, Tabelle, "Gymnasien (nach MAR)" / "Beitrag pro Schuljahr" | 09.02.2020 | 01.08.2022 | geändert | 2022-014 |
 | Art. A1-1 Abs. 2, Tabelle, "Fachmittelschulen, Vollzeitausbildung" / "Beitrag pro Schuljahr" | 09.02.2020 | 01.08.2022 | geändert | 2022-014 |
@@ -262,10 +269,11 @@ A 2011, 1585, 1587, A 2012, 558
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 09.02.2020 | 01.08.2022 | geändert | 2022-014 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 09.02.2023 | 01.08.2023 | geändert | 2023-010 |
+| Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 19.02.2024 | 01.08.2024 | geändert | 2024-008 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | 09.02.2023 | 01.08.2023 | geändert | 2023-010 |
 
-[^1]: Das Konkordat über die Schiedsgerichtsbarkeit wurde mit der Einführung der eidgenössischen Zivilprozessordnung per 1. Januar 2011 ausser Kraft gesetzt. Das Verfahren richtet sich heute nach der Schweizerischen Zivilprozessordnung (SR 279) finden Anwendung.
+[^1]: Das Konkordat über die Schiedsgerichtsbarkeit wurde mit der Einführung der eidgenössischen Zivilprozessordnung per 1. Januar 2011 ausser Kraft gesetzt. Das Verfahren richtet sich heute nach der Schweizerischen Zivilprozessordnung (SR 279).
 [^2]: Vom Landrat genehmigt am 23. November 2011, A 2011, 1585; mit Beschluss der Bildungsdirektoren-Konferenz Zentralschweiz (BKZ) vom 9. März 2012; A 2012, 558; in Kraft seit 1. August 2012
 [^3]: A 1993, 1379
 [^4]: A 1999, 207
