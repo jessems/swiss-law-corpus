@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordinanza del 23 maggio 2012 sulla promozione dello sport e dell'attività fisica (Ordinanza sulla promozione dello sport, OPSpo)"
 short: "OPSpo"
 lang: "it"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20230301/it/xml/fedlex-data-admin-ch-eli-cc-2012-461-20230301-it-xml-3.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2012-461-20240801-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla promozione dello sport e dell’attività fisica
 
 (Ordinanza sulla promozione dello sport, OPSpo)
 
-del 23 maggio 2012 (Stato 1° marzo 2023)
+del 23 maggio 2012 (Stato 1° agosto 2024)
 
 Il Consiglio federale svizzero,
 
@@ -948,14 +948,17 @@ A complemento delle statistiche dell’Ufficio federale di statistica l’UFSPO 
 
 <sup>2</sup> Può sostenere le scuole sportive fino al livello secondario II che, oltre alla formazione scolastica, promuovono in particolare lo sport giovanile di competizione.
 
-###### Art. 72 Manifestazioni e congressi sportivi internazionali
+###### Art. 72 Manifestazioni e congressi sportivi internazionali a carattere unico[^99]
 
-- [tab] <sup>1</sup> La Confederazione può partecipare alle spese per la candidatura o l’organizzazione di una manifestazione sportiva internazionale, se:
+<sup>1</sup>
+
+La Confederazione può partecipare alle spese per la candidatura o l’organizzazione di una manifestazione sportiva internazionale a carattere unico se:[^100]
+
 - a. la disciplina sportiva in questione è particolarmente importante in Svizzera o la manifestazione è particolarmente rilevante per la piazza svizzera;
 - b. si tratta di un evento di importanza europea o mondiale che non si tiene regolarmente in Svizzera;
 - c. si tratta di un evento che non rientra nelle competizioni che si svolgono a scadenze regolari;
 - d. l’organizzazione della manifestazione sportiva è assegnata da una federazione internazionale o da un organizzatore internazionale sulla base di una procedura di candidatura; e
-- e. sono adottate misure di promozione particolari secondo l’articolo 72*a* capoverso 1 in relazione all’organizzazione della manifestazione.[^99]
+- e. sono adottate misure di promozione particolari secondo l’articolo 72*a* capoverso 1 in relazione all’organizzazione della manifestazione.[^101]
 
 <sup>2</sup> Il contributo ammonta al massimo alla metà dell’importo computabile concesso complessivamente alla manifestazione dai Cantoni e dai Comuni. Il DDPS stabilisce l’importo computabile.
 
@@ -972,7 +975,7 @@ L’ammontare dell’importo si fonda su:
 
 <sup>5</sup> Per il sostegno ai congressi internazionali dedicati allo sport sono applicabili per analogia i capoversi 1 lettere a e b nonché 2 e 3.
 
-###### Art. 72a[^100] Misure di promozione particolari in relazione a manifestazioni sportive internazionali
+###### Art. 72a[^102] Misure di promozione particolari in relazione a manifestazioni sportive internazionali
 
 <sup>1</sup> Sono considerate misure di promozione particolari le misure in relazione alla manifestazione sportiva internazionale che generano un valore aggiunto per la promozione della disciplina sportiva in questione in Svizzera.
 
@@ -1001,7 +1004,28 @@ Il contributo della Confederazione si fonda su:
 
 <sup>8</sup> Essa tiene una contabilità separata per quanto concerne l’attuazione delle misure. Riferisce all’UFSPO in merito all’attuazione e all’efficacia delle misure.
 
-###### Art. 72b[^101] Formazione e formazione continua degli allenatori
+###### Art. 72a<sup>bis</sup>[^103] Manifestazioni sportive internazionali ricorrenti
+
+<sup>1</sup>
+
+La Confederazione può partecipare alle spese per l’organizzazione di manifestazioni sportive internazionali ricorrenti se:
+
+- a. la disciplina sportiva in questione è particolarmente importante in Svizzera o la manifestazione è particolarmente rilevante per la piazza svizzera;
+- b. la manifestazione è un evento di importanza europea o mondiale;
+- c. l’organizzazione della manifestazione è assegnata nel quadro di una serie di competizioni o se si tratta di una manifestazione con un formato unico nel suo genere, nella misura in cui la serie di competizioni o la manifestazione con un formato unico nel suo genere si svolgano regolarmente in Svizzera; e
+- d. la manifestazione si integra nel programma di promozione della federazione sportiva nazionale competente.
+
+<sup>2</sup>
+
+Il contributo massimo corrisponde al più esiguo dei seguenti importi:
+
+- a. la lacuna di copertura preventivata della manifestazione;
+- b. il 10 per cento delle risorse finanziarie approvate dall’Assemblea federale a sostegno delle manifestazioni sportive internazionali ricorrenti per l’anno in questione;
+- c. la metà del contributo finanziario preventivato concesso complessivamente alla manifestazione dai Cantoni e dai Comuni.
+
+<sup>3</sup> Il DDPS stabilisce l’importo effettivo nel rispetto del capoverso 2.
+
+###### Art. 72b[^104] Formazione e formazione continua degli allenatori
 
 <sup>1</sup> L’UFSPO dirige un centro di competenze per la formazione e la formazione continua degli allenatori nello sport giovanile di competizione e nello sport di punta.
 
@@ -1011,15 +1035,15 @@ Il contributo della Confederazione si fonda su:
 
 <sup>4</sup> Può collaborare con organizzazioni del mondo del lavoro nel settore della formazione professionale degli allenatori e con ulteriori istituzioni svizzere o estere nel settore della formazione degli allenatori.
 
-# Titolo 4: Correttezza e sicurezza[^102]
+# Titolo 4: Correttezza e sicurezza[^105]
 
-## Capitolo 1:[^103] Misure generali
+## Capitolo 1:[^106] Misure generali
 
 ###### Art. 72c Principio
 
 Sono concessi aiuti finanziari all’associazione mantello delle federazioni sportive svizzere o ad altre organizzazioni sportive e organizzatori responsabili di manifestazioni sportive (organizzazioni sportive) a condizione che i beneficiari dei contributi adottino misure efficaci al fine di:
 
-- a. impedire violazioni degli obblighi di comportamento risultanti dalla Carta etica dello sport svizzero 2015[^104] (comportamenti scorretti);
+- a. impedire violazioni degli obblighi di comportamento risultanti dalla Carta etica dello sport svizzero 2015[^107] (comportamenti scorretti);
 - b. impedire violazioni delle direttive relative a una buona organizzazione e amministrazione presso le organizzazioni sportive (irregolarità) ed eliminare le irregolarità esistenti;
 - c. attuare i principi della Carta etica dello sport svizzero;
 - d. impedire incidenti e lesioni nell’ambito dello sport e dell’attività fisica.
@@ -1031,7 +1055,7 @@ Sono concessi aiuti finanziari all’associazione mantello delle federazioni spo
 Tra le misure efficaci ai sensi dell’articolo 72*c*rientrano le direttive che l’associazione mantello adotta in merito a:
 
 - a.
-  gli obblighi di comportamento risultanti dalla Carta etica dello sport svizzero 2015[^105] destinati in particolare ad allenatori, atleti, accompagnatori, funzionari nonché impiegati e delegati delle organizzazioni sportive, in particolare direttive riguardanti:
+  gli obblighi di comportamento risultanti dalla Carta etica dello sport svizzero 2015[^108] destinati in particolare ad allenatori, atleti, accompagnatori, funzionari nonché impiegati e delegati delle organizzazioni sportive, in particolare direttive riguardanti:
   - 1. la protezione dalla discriminazione,
   - 2. la protezione dalla violenza fisica, dallo sfruttamento e dagli abusi sessuali,
   - 3. la protezione dal sovraccarico e dalle lesioni dell’integrità psichica quali minacce, umiliazioni, molestie o mobbing,
@@ -1134,7 +1158,7 @@ Qualora un’organizzazione sportiva trasferisca aiuti finanziari della Confeder
 
 <sup>2</sup> Qualora i beneficiari di cui al capoverso 1 non rispettino gli obblighi legati alla concessione dei contributi, l’UFSPO chiede all’organizzazione sportiva la restituzione degli aiuti finanziari.
 
-## Capitolo 1a: Doping[^106]
+## Capitolo 1a: Doping[^109]
 
 ###### Art. 73 Agenzia nazionale antidoping
 
@@ -1227,7 +1251,7 @@ Le autorità giudiziarie e di perseguimento penale possono trasmettere le inform
 - a. non si ledono i diritti della personalità di terzi; e
 - b. non si compromette lo scopo dell’inchiesta penale.
 
-## Capitolo 2:[^107] Manipolazione delle competizioni nello sport
+## Capitolo 2:[^110] Manipolazione delle competizioni nello sport
 
 ###### Art. 78a
 
@@ -1246,25 +1270,25 @@ Concede aiuti finanziari soltanto a organizzazioni sportive che nel loro ambito 
 - b. sensibilizzare i suoi membri sul rischio di una manipolazione delle competizioni sportive mediante formazione, consulenza, documentazione e informazione;
 - c. provvedere affinché i giudici e gli arbitri previsti per una competizione siano nominati il più tardi possibile.
 
-<sup>4</sup> L’UFSPO può sopprimere o ridurre gli aiuti finanziari alle organizzazioni sportive qualora queste ultime violino gli obblighi di comunicazione secondo l’articolo 64 capoverso 2 della legge federale del 29 settembre 2017[^108] sui giochi in denaro.
+<sup>4</sup> L’UFSPO può sopprimere o ridurre gli aiuti finanziari alle organizzazioni sportive qualora queste ultime violino gli obblighi di comunicazione secondo l’articolo 64 capoverso 2 della legge federale del 29 settembre 2017[^111] sui giochi in denaro.
 
 # Titolo 5 : Esecuzione
 
 ###### Art. 79 Procedura per il versamento degli aiuti finanziari
 
-Fatte salve le disposizioni contrarie di cui all’articolo 32 LPSpo e le disposizioni derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 1990[^109] sugli aiuti finanziari e le indennità.
+Fatte salve le disposizioni contrarie di cui all’articolo 32 LPSpo e le disposizioni derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 1990[^112] sugli aiuti finanziari e le indennità.
 
 ###### Art. 80 Emolumenti e prezzi per le prestazioni dell’UFSPO
 
-<sup>1</sup> ...[^110]
+<sup>1</sup> ...[^113]
 
-<sup>2</sup> L’UFSPO fissa i prezzi dei perfezionamenti di cui all’articolo 57 capoverso 2 conformemente ai principi dell’articolo 9 della legge federale del 20 giugno 2014**[^111]** sulla formazione continua.[^112]
+<sup>2</sup> L’UFSPO fissa i prezzi dei perfezionamenti di cui all’articolo 57 capoverso 2 conformemente ai principi dell’articolo 9 della legge federale del 20 giugno 2014**[^114]** sulla formazione continua.[^115]
 
 <sup>3</sup> L’UFSPO pubblica i listini dei prezzi delle prestazioni commerciali fornite regolarmente.
 
 <sup>4</sup> In caso di ritardi nel pagamento di emolumenti l’UFSPO è autorizzato a rifiutare ai debitori ulteriori prestazioni fino all’avvenuto completo pagamento.
 
-###### Art. 80a[^113] Equipaggiamento dei collaboratori dell’UFSPO
+###### Art. 80a[^116] Equipaggiamento dei collaboratori dell’UFSPO
 
 <sup>1</sup> L’UFSPO può consegnare ai propri collaboratori capi d’abbigliamento uniformi per renderli riconoscibili, in particolare nelle attività di formazione o in altre attività svolte a contatto con terzi.
 
@@ -1276,36 +1300,34 @@ Fatte salve le disposizioni contrarie di cui all’articolo 32 LPSpo e le dispos
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 21 ottobre 1987[^114] sul promovimento della ginnastica e dello sport;
-- 2. ordinanza del 14 giugno 1976[^115] sull’educazione fisica nelle scuole professionali;
-- 3. ordinanza del 21 ottobre 1987[^116] sulla preparazione dei maestri di ginnastica e sport nelle università;
-- 4. ordinanza del 17 ottobre 2001[^117] sui requisiti minimi per l’esecuzione di controlli antidoping.
+- 1. ordinanza del 21 ottobre 1987[^117] sul promovimento della ginnastica e dello sport;
+- 2. ordinanza del 14 giugno 1976[^118] sull’educazione fisica nelle scuole professionali;
+- 3. ordinanza del 21 ottobre 1987[^119] sulla preparazione dei maestri di ginnastica e sport nelle università;
+- 4. ordinanza del 17 ottobre 2001[^120] sui requisiti minimi per l’esecuzione di controlli antidoping.
 
 ###### Art. 82 Modifica del diritto vigente
 
-...[^118]
+...[^121]
 
 ###### Art. 83 Disposizioni transitorie
 
 <sup>1</sup> Le offerte G+S destinate a bambini e giovani nei GU 1–5 e le offerte della formazione dei quadri G+S già iniziate alla data dell’entrata in vigore della presente ordinanza vengono portate a termine e conteggiate secondo il diritto anteriore.
 
-<sup>2</sup> Le offerte G+S del GU 7 già iniziate alla data dell’entrata in vigore della presente ordinanza vengono svolte secondo le nuove disposizioni. L’UFSPO può stipulare con gli organizzatori accordi per un sostegno forfettario. Questi accordi sono validi fino al 30 settembre 2014 al più tardi.[^119]
+<sup>2</sup> Le offerte G+S del GU 7 già iniziate alla data dell’entrata in vigore della presente ordinanza vengono svolte secondo le nuove disposizioni. L’UFSPO può stipulare con gli organizzatori accordi per un sostegno forfettario. Questi accordi sono validi fino al 30 settembre 2014 al più tardi.[^122]
 
 <sup>3</sup> Il programma quadro d’insegnamento secondo l’articolo 53 deve essere emanato entro due anni dall’entrata in vigore della presente ordinanza. I programmi d’insegnamento dell’educazione fisica devono essere emanati entro due anni dall’entrata in vigore del programma quadro.
 
-###### Art. 83a[^120] Disposizione transitoria della modifica del 20 agosto 2014
+###### Art. 83a[^123] Disposizione transitoria della modifica del 20 agosto 2014
 
 Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre 2015 al più tardi.
 
-###### Art. 83b[^121] Disposizione transitoria della modifica dell’11 settembre 2015
+###### Art. 83b[^124] Disposizione transitoria della modifica dell’11 settembre 2015
 
 Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre 2019 al più tardi.
 
-###### Art. 83c[^122]
+###### Art. 83c[^125]
 
-## Capitolo 1a: Doping[^123]
-
-###### Art. 83d[^124] Disposizioni transitorie della modifica del 25 gennaio 2023
+###### Art. 83d[^126] Disposizioni transitorie della modifica del 25 gennaio 2023
 
 <sup>1</sup> I beneficiari di aiuti finanziari devono attuare le direttive di cui all’articolo 72*d* capoverso 1 lettera a al più tardi dal 1° gennaio 2024.
 
@@ -1313,7 +1335,7 @@ Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre
 
 <sup>3</sup> Il servizio di segnalazione e l’organo disciplinare devono adeguare le loro disposizioni organizzative e procedurali ai requisiti degli articoli 72*f*–72*h* entro il 31 dicembre 2024.
 
-###### Art. 83e[^125] Disposizione transitoria della modifica del 30 marzo 2022
+###### Art. 83e[^127] Disposizione transitoria della modifica del 30 marzo 2022
 
 <sup>1</sup> Le offerte G+S di organizzatori che hanno chiuso un’offerta fra il 1° dicembre 2019 e il 30 novembre 2022 sono autorizzate fino al 30 novembre 2025 anche se gli organizzatori non sono registrati ai sensi dell’articolo 10*a*.
 
@@ -1502,30 +1524,32 @@ I seguenti metodi, potenzialmente in grado di migliorare la prestazione atletica
 [^96]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
 [^97]: [RU 1984 28; 1992 1027 art. 29; 1993 901 all. 3 n. 3, 2080 all. n. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 all. n. 39; 2008 433; 2010 651; 2011 4497, 4565 n. II cpv. 1; 2012 3655. RU 2013 4425 art. 57 cpv. 1 e 2]. Vedi ora la LF del 14 dic. 2012 (RS 420.1).
 [^98]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
-[^99]: Nuovo testo giusta il n. I dell’O del 2 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 810).
-[^100]: Introdotto dal n. I dell’O del 2 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 810).
-[^101]: Originario art. 72a. Introdotto dal n. I dell’O dell’11 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 498).
-[^102]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^103]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 1° mar. 2023 (RU 2023 57).
-[^104]: La Carta etica può essere consultata all’indirizzo: https://www.swissolympic.ch/fr/ > Association faîtière > Fédérations > Valeurs & Éthique > Statuts en matière d’éthique > Charte d’éthique (IT).
-[^105]: La Carta etica può essere consultata all’indirizzo: https://www.swissolympic.ch/fr/ > Association faîtière > Fédérations > Valeurs & Éthique > Statuts en matière d’éthique > Charte d’éthique (IT).
-[^106]: Originario cap. 1. Introdotto dall’all. 2 n. II 1 dell’O dell’7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^107]: Introdotto dall’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^108]: RS 935.51
-[^109]: RS 616.1
-[^110]: Abrogato dall’art. 10 dell’O del 15 nov. 2017 sugli emolumenti dell’Ufficio federale dello sport, con effetto dal 1° gen. 2018 (RU 2017 6601).
-[^111]: RS 419.1
-[^112]: Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 498).
-[^113]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
-[^114]: [RU 1987 1703; 1990 981; 1994 1392; 1996 3018; 1998 1472; 2000 2427, 2966; 2002 723 all. 2 n. 2, 4003; 2004 4593; 2005 257; 2006 4705 n. II 28; 2007 4297, 5823 n. I 3; 2011 5227 n. I 4.2]
-[^115]: [RU 1976 1403, 1998 1822 art. 24 cpv. 1 lett. e]
-[^116]: [RU 1987 1464,1996 2243 n. I 22, 3021]
-[^117]: [RU 2001 2971, 2007 1469 all. 4 n. 6]
-[^118]: Le mod. possono essere consultate alla RU 2012 3967.
-[^119]: Vedi anche l’art 83a.
-[^120]: Introdotto dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2841).
-[^121]: Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (RU 2015 3701).
-[^122]: Introdotto dal n. I dell’O del 3 apr. 2020 (RU 2020 1513). Abrogato dal n. I dell’O del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 217).
-[^123]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 1° mar. 2023 (RU 2023 57).
-[^124]: Introdotto dal n. I dell’O del 20 mag. 2020 (RU 2020 1757). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 1° mar. 2023 (RU 2023 57).
-[^125]: Introdotto dal n. I dell’O del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 217).
+[^99]: Nuovo testo giusta il n. I dell’O del 19 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 304).
+[^100]: Nuovo testo giusta il n. I dell’O del 19 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 304).
+[^101]: Nuovo testo giusta il n. I dell’O del 2 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 810).
+[^102]: Introdotto dal n. I dell’O del 2 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 810).
+[^103]: Introdotto dal n. I dell’O del 19 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 304).
+[^104]: Originario art. 72a. Introdotto dal n. I dell’O dell’11 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 498).
+[^105]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^106]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 1° mar. 2023 (RU 2023 57).
+[^107]: La Carta etica può essere consultata all’indirizzo: https://www.swissolympic.ch/fr/ > Association faîtière > Fédérations > Valeurs & Éthique > Statuts en matière d’éthique > Charte d’éthique (IT).
+[^108]: La Carta etica può essere consultata all’indirizzo: https://www.swissolympic.ch/fr/ > Association faîtière > Fédérations > Valeurs & Éthique > Statuts en matière d’éthique > Charte d’éthique (IT).
+[^109]: Originario cap. 1. Introdotto dall’all. 2 n. II 1 dell’O dell’7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^110]: Introdotto dall’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^111]: RS 935.51
+[^112]: RS 616.1
+[^113]: Abrogato dall’art. 10 dell’O del 15 nov. 2017 sugli emolumenti dell’Ufficio federale dello sport, con effetto dal 1° gen. 2018 (RU 2017 6601).
+[^114]: RS 419.1
+[^115]: Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 498).
+[^116]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+[^117]: [RU 1987 1703; 1990 981; 1994 1392; 1996 3018; 1998 1472; 2000 2427, 2966; 2002 723 all. 2 n. 2, 4003; 2004 4593; 2005 257; 2006 4705 n. II 28; 2007 4297, 5823 n. I 3; 2011 5227 n. I 4.2]
+[^118]: [RU 1976 1403, 1998 1822 art. 24 cpv. 1 lett. e]
+[^119]: [RU 1987 1464,1996 2243 n. I 22, 3021]
+[^120]: [RU 2001 2971, 2007 1469 all. 4 n. 6]
+[^121]: Le mod. possono essere consultate alla RU 2012 3967.
+[^122]: Vedi anche l’art 83a.
+[^123]: Introdotto dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2841).
+[^124]: Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (RU 2015 3701).
+[^125]: Introdotto dal n. I dell’O del 3 apr. 2020 (RU 2020 1513). Abrogato dal n. I dell’O del 30 mar. 2022, con effetto dal 1° dic. 2022 (RU 2022 217).
+[^126]: Introdotto dal n. I dell’O del 20 mag. 2020 (RU 2020 1757). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 1° mar. 2023 (RU 2023 57).
+[^127]: Introdotto dal n. I dell’O del 30 mar. 2022, in vigore dal 1° dic. 2022 (RU 2022 217).

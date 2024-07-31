@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordonnance du 23 mai 2012 sur l'encouragement du sport et de l'activité physique (Ordonnance sur l'encouragement du sport, OESp)"
 short: "OESp"
 lang: "fr"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20230301/fr/xml/fedlex-data-admin-ch-eli-cc-2012-461-20230301-fr-xml-3.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2012-461-20240801-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement du sport et de l’activité physique
 
 (Ordonnance sur l’encouragement du sport, OESp)
 
-du 23 mai 2012 (État le 1<sup>er</sup> mars 2023)
+du 23 mai 2012 (État le 1<sup>er</sup> août 2024)
 
 Le Conseil fédéral suisse,
 
@@ -947,17 +947,17 @@ L’OFSPO peut, en complément des statistiques de l’Office fédéral de la st
 
 <sup>2</sup> Il peut, jusqu’au degré secondaire II, soutenir des écoles de sport qui, outre la formation scolaire, prennent des mesures spéciales pour encourager la relève dans le sport de compétition.
 
-###### Art. 72 Manifestations et congrès sportifs internationaux
+###### Art. 72 Manifestations et congrès sportifs internationaux uniques[^100]
 
 <sup>1</sup>
 
-La Confédération peut participer aux frais de candidature et d’organisation d’une manifestation sportive internationale si les conditions suivantes sont remplies:
+La Confédération peut participer aux frais de candidature et d’organisation d’une manifestation sportive internationale unique si les conditions suivantes sont remplies:[^101]
 
 - a. le sport concerné revêt une importance particulière en Suisse ou la manifestation revêt une importance particulière pour l’économie suisse;
 - b. il s’agit d’un événement d’envergure européenne ou mondiale qui n’a pas lieu régulièrement en Suisse;
 - c. il s’agit d’un événement qui ne s’inscrit pas dans les séries de compétitions disputées régulièrement;
 - d. l’organisation de la manifestation sportive est attribuée par une fédération internationale ou un organisateur international sur la base d’une candidature;
-- e. des mesures d’encouragement particulières au sens de l’art. 72*a*, al. 1, sont prises en lien avec la manifestation concernée.[^100]
+- e. des mesures d’encouragement particulières au sens de l’art. 72*a*, al. 1, sont prises en lien avec la manifestation concernée.[^102]
 
 <sup>2</sup> La participation s’élève au maximum à la moitié du montant imputable alloué conjointement par les cantons et les communes à la manifestation. Le DDPS fixe le montant imputable.
 
@@ -974,7 +974,7 @@ Le montant de la participation dépend:
 
 <sup>5</sup> L’al. 1, let. a et b ainsi que les al. 2 et 3 sont applicables par analogie au soutien des congrès de sport internationaux.
 
-###### Art. 72a[^101] Mesures d’encouragement particulières en lien avec les manifestations sportives internationales
+###### Art. 72a[^103] Mesures d’encouragement particulières en lien avec les manifestations sportives internationales
 
 <sup>1</sup> Sont considérées comme mesures d’encouragement particulières les mesures prises en lien avec la manifestation sportive internationale qui génèrent une plus-value pour l’encouragement du sport concerné en Suisse.
 
@@ -1003,7 +1003,28 @@ Le montant de la participation de la Confédération dépend:
 
 <sup>8</sup> Elle établit une comptabilité distincte concernant la mise en œuvre des mesures. Elle rend compte à l’OFSPO de leur mise en œuvre et de leur effet.
 
-###### Art. 72b[^102] Formation et formation continue des entraîneurs
+###### Art. 72a<sup>bis</sup>[^104] Manifestations sportives internationales récurrentes
+
+<sup>1</sup>
+
+La Confédération peut participer aux frais d’organisation d’une manifestation sportive internationale récurrente si les conditions suivantes sont réunies:
+
+- a. le sport concerné revêt une importance particulière en Suisse ou la manifestation revêt une importance particulière pour l’économie suisse;
+- b. la manifestation est un événement d’envergure européenne ou mondiale;
+- c. l’organisation de la manifestation est attribuée dans le cadre d’une série de compétitions ou il s’agit d’une manifestation au format unique, pour autant que la série de compétitions ou la manifestation au format unique ait lieu en Suisse régulièrement;
+- d. la manifestation fait partie de la stratégie d’encouragement de la fédération sportive nationale concernée.
+
+<sup>2</sup>
+
+La participation maximale correspond au plus faible des montants suivants:
+
+- a. le défaut de couverture de la manifestation prévu au budget;
+- b. 10 % des moyens financiers alloués par l’Assemblée fédérale pour soutenir les manifestations sportives internationales récurrentes durant l’année concernée;
+- c. la moitié de la contribution financière conjointe des cantons et des communes prévue au budget de la manifestation.
+
+<sup>3</sup> Le DDPS fixe le montant de la participation effective conformément à l’al. 2.
+
+###### Art. 72b[^105] Formation et formation continue des entraîneurs
 
 <sup>1</sup> L’OFSPO gère un centre de compétences pour la formation et la formation continue des entraîneurs de la relève dans le sport de compétition et des sportifs d’élite.
 
@@ -1013,15 +1034,15 @@ Le montant de la participation de la Confédération dépend:
 
 <sup>4</sup> Il peut collaborer avec des organisations du monde du travail dans le domaine de la formation professionnelle des entraîneurs ainsi qu’avec d’autres institutions suisses ou étrangères dans le domaine de la formation des entraîneurs.
 
-# Titre 4 Éthique et sécurité[^103]
+# Titre 4 Éthique et sécurité[^106]
 
-## Chapitre 1[^104] Mesures générales
+## Chapitre 1[^107] Mesures générales
 
 ###### Art. 72c Principe
 
 Les aides financières destinées à l’organisation faîtière des fédérations sportives suisses ou à d’autres organisations sportives ou organisations responsables de manifestations sportives (organisations sportives) sont octroyées pour autant que les bénéficiaires prennent des mesures efficaces pour:
 
-- a. prévenir les manquements aux obligations de comportement découlant de la Charte d’éthique du sport suisse 2015[^105] (comportements inappropriés);
+- a. prévenir les manquements aux obligations de comportement découlant de la Charte d’éthique du sport suisse 2015[^108] (comportements inappropriés);
 - b. prévenir les manquements aux prescriptions régissant l’organisation et la gestion administrative des organisations sportives (irrégularités) et éliminer les irrégularités existantes;
 - c. mettre en œuvre les principes de la Charte d’éthique du sport suisse;
 - d. prévenir les accidents et les blessures survenant dans la pratique du sport et de l’activité physique.
@@ -1033,7 +1054,7 @@ Les aides financières destinées à l’organisation faîtière des fédératio
 Au nombre des mesures efficaces visées à l’art. 72*c*figure l’édiction par l’organisation faîtière de prescriptions concernant:
 
 - a.
-  les obligations de comportement découlant de la Charte d’éthique du sport suisse 2015[^106] auxquelles sont soumis en particulier les entraîneurs, les athlètes, les membres du personnel d’encadrement, les responsables sportifs ainsi que les employés et les mandataires des organisations sportives, notamment des prescriptions visant à:
+  les obligations de comportement découlant de la Charte d’éthique du sport suisse 2015[^109] auxquelles sont soumis en particulier les entraîneurs, les athlètes, les membres du personnel d’encadrement, les responsables sportifs ainsi que les employés et les mandataires des organisations sportives, notamment des prescriptions visant à:
   - 1. lutter contre les discriminations,
   - 2. lutter contre la violence physique, l’exploitation et les abus sexuels,
   - 3. lutter contre le surmenage et les atteintes à l’intégrité psychique telles que les menaces, les humiliations, le harcèlement sexuel ou moral,
@@ -1136,7 +1157,7 @@ Si une organisation sportive transfère des aides financières de la Confédéra
 
 <sup>2</sup> Si les bénéficiaires visés à l’al. 1 manquent aux obligations liées à l’octroi de subventions, l’OFSPO exige de l’organisation sportive le remboursement des subventions versées.
 
-## Chapitre 1a Dopage[^107]
+## Chapitre 1a Dopage[^110]
 
 ###### Art. 73 Agence nationale de lutte contre le dopage
 
@@ -1229,7 +1250,7 @@ Les autorités judiciaires et les autorités de poursuite pénale ne peuvent tra
 - a. elles ne lèsent pas les droits de la personnalité de tiers;
 - b. elles ne compromettent pas l’instruction pénale.
 
-## Chapitre 2[^108] Manipulation de compétitions sportives
+## Chapitre 2[^111] Manipulation de compétitions sportives
 
 ###### Art. 78a
 
@@ -1248,25 +1269,25 @@ Il subordonne les aides financières aux organisations sportives à l’adoption
 - b. sensibiliser leurs membres au risque de manipulation des compétitions par la formation, le conseil, la mise à disposition de documents et l’information;
 - c. veiller à ce que les juges et les arbitres qui interviennent dans une compétition soient nommés le plus tardivement possible.
 
-<sup>4</sup> L’OFSPO peut supprimer ou réduire les aides financières octroyées aux organisations sportives qui violent leurs obligations d’informer au sens de l’art. 64, al. 2, de la loi du 29 septembre 2017 sur les jeux d’argent[^109].
+<sup>4</sup> L’OFSPO peut supprimer ou réduire les aides financières octroyées aux organisations sportives qui violent leurs obligations d’informer au sens de l’art. 64, al. 2, de la loi du 29 septembre 2017 sur les jeux d’argent[^112].
 
 # Titre 5 Exécution
 
 ###### Art. 79 Procédure pour le versement d’aides financières
 
-Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions[^110] sont applicables.
+Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions[^113] sont applicables.
 
 ###### Art. 80 Émoluments et prix pour les prestations de l’OFSPO
 
-<sup>1</sup> …[^111]
+<sup>1</sup> …[^114]
 
-<sup>2</sup> Pour fixer le prix des formations continues visées à l’art. 57, al. 2, l’OFSPO prend en compte les principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^112].[^113]
+<sup>2</sup> Pour fixer le prix des formations continues visées à l’art. 57, al. 2, l’OFSPO prend en compte les principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^115].[^116]
 
 <sup>3</sup> L’OFSPO publie une liste de prix pour les prestations commerciales courantes.
 
 <sup>4</sup> Il est habilité à ne pas fournir de nouvelles prestations en cas de retard de paiement des émoluments.
 
-###### Art. 80a[^114] Équipement des collaborateurs de l’OFSPO
+###### Art. 80a[^117] Équipement des collaborateurs de l’OFSPO
 
 <sup>1</sup> L’OFSPO peut remettre à ses collaborateurs des vêtements uniformes servant à leur identification, notamment lors d’activités de formation et d’autres activités impliquant un contact avec des tiers.
 
@@ -1278,34 +1299,34 @@ Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que 
 
 Sont abrogées:
 
-- 1. l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports[^115];
-- 2. l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des sports dans les écoles professionnelles[^116];
-- 3. l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation physique dans les universités[^117];
-- 4. l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter lors des contrôles antidopage[^118].
+- 1. l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports[^118];
+- 2. l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des sports dans les écoles professionnelles[^119];
+- 3. l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation physique dans les universités[^120];
+- 4. l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter lors des contrôles antidopage[^121].
 
 ###### Art. 82 Modification du droit en vigueur
 
-…[^119]
+…[^122]
 
 ###### Art. 83 Dispositions transitoires
 
 <sup>1</sup> Les offres J+S des GU 1 à 5 destinées aux enfants et aux jeunes ainsi que les offres de la formation des cadres J+S ayant déjà débuté lors de l’entrée en vigueur de la présente ordonnance sont menées à leur terme et décomptées en vertu de l’ancien droit.
 
-<sup>2</sup> Les offres J+S du GU 7 ayant déjà débuté lors de l’entrée en vigueur de la présente ordonnance sont réalisées en vertu des nouvelles dispositions. L’OFSPO peut conclure avec les organisateurs des conventions portant sur un soutien forfaitaire. Ces conventions sont valables au plus tard jusqu’au 30 septembre 2014[^120].
+<sup>2</sup> Les offres J+S du GU 7 ayant déjà débuté lors de l’entrée en vigueur de la présente ordonnance sont réalisées en vertu des nouvelles dispositions. L’OFSPO peut conclure avec les organisateurs des conventions portant sur un soutien forfaitaire. Ces conventions sont valables au plus tard jusqu’au 30 septembre 2014[^123].
 
 <sup>3</sup> Le plan d’études cadre au sens de l’art. 53 doit être établi dans les 2 ans suivant l’entrée en vigueur de la présente ordonnance. Les plans d’études pour le sport doivent être établis dans les 2 ans suivant l’entrée en vigueur du plan d’études cadre.
 
-###### Art. 83a[^121] Disposition transitoire relative à la modification du 20 août 2014
+###### Art. 83a[^124] Disposition transitoire relative à la modification du 20 août 2014
 
 Les conventions visées à l’art. 83, al. 2, sont valables au plus tard jusqu’au 31 décembre 2015.
 
-###### Art. 83b[^122] Disposition transitoire relative à la modification du 11 septembre 2015
+###### Art. 83b[^125] Disposition transitoire relative à la modification du 11 septembre 2015
 
 Les conventions visées à l’art. 83, al. 2, ont effet jusqu’au 31 décembre 2019 au plus tard.
 
-###### Art. 83c[^123]
+###### Art. 83c[^126]
 
-###### Art. 83d[^124] Dispositions transitoires relatives à la modification du 25 janvier 2023
+###### Art. 83d[^127] Dispositions transitoires relatives à la modification du 25 janvier 2023
 
 <sup>1</sup> Les bénéficiaires d’aides financières mettent en œuvre les prescriptions visées à l’art. 72*d,*al. 1, let. a, à partir du 1<sup>er</sup> janvier 2024 au plus tard.
 
@@ -1313,7 +1334,7 @@ Les conventions visées à l’art. 83, al. 2, ont effet jusqu’au 31 décembre
 
 <sup>3</sup> Le service de signalement et l’organe disciplinaire adaptent leurs dispositions d’organisation et de procédure aux exigences posées aux art. 72*f* à 72*h* d’ici au 31 décembre 2024.
 
-###### Art. 83e[^125] Disposition transitoire relative à la modification du 30 mars 2022
+###### Art. 83e[^128] Disposition transitoire relative à la modification du 30 mars 2022
 
 <sup>1</sup> Jusqu’au 30 novembre 2025, les offres J+S proposées par des organisateurs qui ont clôturé une offre J+S entre le 1<sup>er</sup> décembre 2019 et le 30 novembre 2022 bénéficient d’autorisations même si ceux-ci ne sont pas encore enregistrés selon les modalités prévues par l’art. 10*a*.
 
@@ -1503,29 +1524,32 @@ Les méthodes suivantes ayant la capacité potentielle d’améliorer la perform
 [^97]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
 [^98]: [RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651, 2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639. RO 2013 4425 art. 57 al. 1]. Voir actuellement la LF du 14 déc. 2012 (RS 420.1).
 [^99]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 810).
-[^101]: Introduit par le ch. I de l’O du 2 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 810).
-[^102]: Anciennement art. 72a. Introduit par le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
-[^103]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^104]: Introduit par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 57).
-[^105]: La Charte d’éthique peut être consultée à l’adresse suivante: www.swissolympic.ch > Association faîtière > Fédérations > Valeurs & Éthique > Neuf principes pour le sport suisse
-[^106]: La Charte d’éthique peut être consultée à l’adresse suivante: www.swissolympic.ch > Association faîtière > Fédérations > Valeurs & Éthique > Neuf principes pour le sport suisse
-[^107]: Anciennement chap. 1. Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^108]: Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^109]: RS 935.51
-[^110]: RS 616.1
-[^111]: Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du sport, avec effet au 1er janv. 2018 (RO 2017 6601).
-[^112]: RS 419.1
-[^113]: Nouvelle teneur selon le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
-[^114]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
-[^115]: [RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966, 2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3, 2011 5227 ch. I 4.2]
-[^116]: [RO 1976 1403, 1998 1822 art. 24 al. 1 let. e]
-[^117]: [RO 1987 1464, 1996 2243 ch I 22 3021]
-[^118]: [RO 2001 2971, 2007 1469 annexe 4 ch. 6]
-[^119]: Les mod. peuvent être consultées au RO 2012 3967
-[^120]: Voir aussi l’art. 83a.
-[^121]: Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2841).
-[^122]: Introduit par le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 3701).
-[^123]: Introduit par le ch. I de l’O du 3 avr. 2020 (RO 2020 1513). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 217).
-[^124]: Introduit par le ch. I de l’O du 20 mai 2020 (RO 2020 1757). Nouvelle teneur selon le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 57).
-[^125]: Introduit par le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 217).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 304).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 304).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 810).
+[^103]: Introduit par le ch. I de l’O du 2 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 810).
+[^104]: Introduit par le ch. I de l’O du 19 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 304).
+[^105]: Anciennement art. 72a. Introduit par le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
+[^106]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^107]: Introduit par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 57).
+[^108]: La Charte d’éthique peut être consultée à l’adresse suivante: www.swissolympic.ch > Association faîtière > Fédérations > Valeurs & Éthique > Neuf principes pour le sport suisse
+[^109]: La Charte d’éthique peut être consultée à l’adresse suivante: www.swissolympic.ch > Association faîtière > Fédérations > Valeurs & Éthique > Neuf principes pour le sport suisse
+[^110]: Anciennement chap. 1. Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^111]: Introduit par l’annexe 2 ch. II 1 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^112]: RS 935.51
+[^113]: RS 616.1
+[^114]: Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du sport, avec effet au 1er janv. 2018 (RO 2017 6601).
+[^115]: RS 419.1
+[^116]: Nouvelle teneur selon le ch. I de l’O du 11 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 498).
+[^117]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
+[^118]: [RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966, 2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3, 2011 5227 ch. I 4.2]
+[^119]: [RO 1976 1403, 1998 1822 art. 24 al. 1 let. e]
+[^120]: [RO 1987 1464, 1996 2243 ch I 22 3021]
+[^121]: [RO 2001 2971, 2007 1469 annexe 4 ch. 6]
+[^122]: Les mod. peuvent être consultées au RO 2012 3967
+[^123]: Voir aussi l’art. 83a.
+[^124]: Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2841).
+[^125]: Introduit par le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 3701).
+[^126]: Introduit par le ch. I de l’O du 3 avr. 2020 (RO 2020 1513). Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 217).
+[^127]: Introduit par le ch. I de l’O du 20 mai 2020 (RO 2020 1757). Nouvelle teneur selon le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 57).
+[^128]: Introduit par le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 217).
