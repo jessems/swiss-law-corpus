@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.411"
 title: "Studienordnung für die Bachelorstudiengänge Kommunikation und Medien, Mehrsprachige Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231408/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Zweitsprache an.
 – Mündliche Kommunikation & Sprachmittlung.
 §§ 4 und 5.9
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 1
 
@@ -78,8 +78,9 @@ die Studienbewerbenden über die für das Studium relevanten Sprachkompetenzen v
 C. Aufbau des Studiums11
 Gliederung
 
-§ 10.11 Die Studiengänge sind in eine Assessmentstufe und ein
-Hauptstudium gegliedert. Die Details zum Umfang der Assessmentstufe und des Hauptstudiums sind im Anhang zur Studienordnung geregelt.
+§ 10.20 Die Studiengänge Mehrsprachige Kommunikation und
+Sprachliche Integration sind in eine Assessmentstufe und ein Hauptstudium gegliedert. Die Details zum Umfang der Assessmentstufe und des
+Hauptstudiums sind im Anhang zur Studienordnung geregelt.
 
 Bestehen
 Assessmentstufe
@@ -104,15 +105,24 @@ Kommunikation/Medien, sprachliche Integration
 414.253.411
 
 D.11 Prüfungen und andere Leistungsnachweise
-§ 13. 1 Die Bachelorarbeit wird im dritten Studienjahr verfasst. Bachelorarbeit
-Mit der Bachelorarbeit kann begonnen werden, wenn die Vorausset- a. Beginn
-zungen gemäss Anhang erfüllt sind.
+§ 13. 1 Die Bachelorarbeit wird frühestens im dritten Studien- Bachelorarbeit
+jahr verfasst. Mit der Bachelorarbeit kann begonnen werden, wenn die a. Beginn
+Voraussetzungen gemäss Anhang erfüllt sind.20
 2 Die Studiengangleitung kann Ausnahmen bewilligen.
 § 14. 1 Bachelorarbeiten werden von einem oder einer Dozieren- b. Expertinnen
 den abgenommen. Es können Expertinnen oder Experten beigezogen und Experten
 werden. Über den Beizug entscheidet die Studiengangleitung.
 2 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der
 oder dem prüfenden Dozierenden zu.11
+§ 14 a.19 1 Für nicht bestandene Leistungsnachweise können Nach- Nachprüfungen
+und Nachbesseprüfungen und Nachbesserungen angeboten werden, wenn
+rungen
+a. es die Modulbeschreibung vorsieht und
+b. der Leistungsnachweis mit einer Note zwischen 3,50 und 3,99 oder
+dem Prädikat «nicht bestanden» bewertet wurde.
+2 Im Falle einer benoteten Nachbesserung kann höchstens die Note
+4,00 erreicht werden.
+3 Über Einzelheiten entscheidet die Studiengangleitung.
 § 15.5 Wer ein Modul nicht besteht, muss die Leistungsnachweise Wiederholung
 des Moduls nach Massgabe des Anhangs wiederholen.
 
@@ -130,20 +140,23 @@ sammen.16
 § 17 a.7 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gel- b. Credits aus
 Wahlpflichtten die überzähligen Wahlpflichtmodule als Wahlmodule.
 modulen
-2 Der Anhang regelt:16
-a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-b. wie die Studierenden bei der Wahl der Module bestimmen, welche
-Wahlpflichtmodule überzählig sind.
-3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 3
 
 414.253.411
-Titel
 
 Kommunikation/Medien, sprachliche Integration
+
+2
+
+Der Anhang regelt:16
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+Titel
 
 § 18. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:15
 a.18 Bachelor of Arts ZHAW in Kommunikation und Medien,
@@ -176,19 +189,16 @@ der Assessmentstufe
 die Assessmentstufe noch nicht bestanden haben, werden der vorliegenden Studienordnung unterstellt.
 3 Die Studiengangleitung legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
-Studierende im
-Hauptstudium
-
-§ 22. 1 Studierende, die im Herbstsemester 2009/2010 das Hauptstudium beginnen oder bereits einen Teil des Hauptstudiums abgelegt
-haben, setzen das Studium nach der Studien- und Prüfungsordnung
-der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
-
 4
 
 Kommunikation/Medien, sprachliche Integration
 
 414.253.411
 
+§ 22. 1 Studierende, die im Herbstsemester 2009/2010 das Haupt- Studierende im
+studium beginnen oder bereits einen Teil des Hauptstudiums abgelegt Hauptstudium
+haben, setzen das Studium nach der Studien- und Prüfungsordnung
+der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
 2 Vollzeitstudierende, die bis Ende Frühlingssemester 2012, und
 Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium
 nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.3
@@ -218,12 +228,8 @@ dem Studium im Studiengang Kommunikation begonnen haben, unter- Studiengang
 stehen bis und mit dem Frühlingssemester 2026 der Regelung nach der Kommunikation
 Änderung vom 7. Juli 2022 und schliessen mit dem Titel Bachelor of
 Arts ZHAW in Kommunikation mit Vertiefung in [gewählte Vertiefungsrichtung] ab.
-2 Studierende des Studiengangs Kommunikation, die bis Ende des
-Frühlingssemesters 2026 das Studium nicht abgeschlossen haben, werden
-für das weitere Studium in den Studiengang Kommunikation und Medien
-übergeführt und der vorliegenden Studienordnung unterstellt.
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 5
 
@@ -231,7 +237,63 @@ für das weitere Studium in den Studiengang Kommunikation und Medien
 
 Kommunikation/Medien, sprachliche Integration
 
+2 Studierende des Studiengangs Kommunikation, die bis Ende des
+Frühlingssemesters 2026 das Studium nicht abgeschlossen haben, werden
+für das weitere Studium in den Studiengang Kommunikation und Medien
+übergeführt und der vorliegenden Studienordnung unterstellt.
 3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
+Leistungen.
+
+K. Übergangsbestimmungen zur Änderung vom 14. Dezember 202319
+Altrechtlicher
+Studiengang
+Angewandte
+Sprachen
+
+§ 27.19 1 Vollzeitstudierende, die vor dem Herbstsemester 2023/2024
+mit dem Studium im Studiengang Angewandte Sprachen begonnen
+haben, unterstehen bis und mit Frühlingssemester 2025 der bisherigen
+Studienordnung und schliessen mit dem Titel Bachelor of Arts ZHAW
+in Angewandten Sprachen mit Vertiefung in [gewählte Vertiefungsrichtung] ab.
+2 Vollzeitstudierende des Studiengangs Angewandte Sprachen, die
+bis Ende des Frühlingssemesters 2025 das Studium nicht abschliessen,
+werden ab Herbstsemester 2024/2025 in den Studiengang Mehrsprachige
+Kommunikation überführt und der vorliegenden Studienordnung unterstellt.
+3 Teilzeitstudierende des Studiengangs Angewandte Sprachen, die
+im Herbstsemester 2022/2023 mit dem Studium begonnen haben, werden
+ab Herbstsemester 2024/2025 der vorliegenden Studienordnung unterstellt.
+4 Teilzeitstudierende des Studiengangs Angewandte Sprachen, die
+vor dem Herbstsemester 2022/2023 mit dem Studium begonnen haben,
+werden ab Herbstsemester 2025/2026 der vorliegenden Studienordnung
+unterstellt.
+5 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
+Leistungen.
+
+Altrechtlicher
+Studiengang
+Kommunikation
+
+§ 28.19 1 Vollzeitstudierende, die vor dem Herbstsemester 2024/2025
+mit dem Studium im Studiengang Kommunikation begonnen haben,
+unterstehen bis und mit Frühlingssemester 2026 der bisherigen Studienordnung und schliessen mit dem Titel Bachelor of Arts ZHAW in Kommunikation mit Vertiefung in [gewählte Vertiefungsrichtung] ab.
+2 Vollzeitstudierende des Studiengangs Kommunikation, die bis Ende
+des Frühlingssemesters 2026 das Studium nicht abgeschlossen haben,
+werden für das weitere Studium in den Studiengang Kommunikation
+und Medien überführt und der vorliegenden Studienordnung unterstellt.
+
+6
+
+Kommunikation/Medien, sprachliche Integration
+
+414.253.411
+
+3 Teilzeitstudierende des Studiengangs Kommunikation, die im
+Herbstsemester 2023/2024 mit dem Studium begonnen haben, werden
+ab Herbstsemester 2024/2025 der vorliegenden Studienordnung unterstellt.
+4 Teilzeitstudierende des Studiengangs Kommunikation, die im
+Herbstsemester 2022/2023 mit dem Studium begonnen haben, werden
+ab Herbstsemester 2025/2026 der vorliegenden Studienordnung unterstellt.
+5 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
 Leistungen.
 
 1
@@ -264,35 +326,52 @@ Kraft seit 1. April 2021.
 1. Januar 2023.
 15 Fassung gemäss B vom 7. Juli 2022 (OS 77, 564; ABl 2022-10-28). In Kraft seit
 1. Januar 2023.
-16 Fassung gemäss B vom 7. Juli 2022 (OS 77, 564; ABl 2022-10-28). In Kraft seit
+2
+
+1. 7. 24 - 125
+
+7
+
+414.253.411
+
+16
+
+Kommunikation/Medien, sprachliche Integration
+
+Fassung gemäss B vom 7. Juli 2022 (OS 77, 564; ABl 2022-10-28). In Kraft seit
 1. April 2023.
 17 Eingefügt durch B vom 2. März 2023 (OS 78, 257; ABl 2023-05-12). In Kraft
 seit 1. August 2023.
 18 Fassung gemäss B vom 2. März 2023 (OS 78, 257; ABl 2023-05-12). In Kraft
 seit 1. August 2023.
-2
+19 Eingefügt durch B vom 14. Dezember 2023 (OS 79, 168; ABl 2024-02-16). In
+Kraft seit 1. August 2024.
+20 Fassung gemäss B vom 14. Dezember 2023 (OS 79, 168; ABl 2024-02-16). In
+Kraft seit 1. August 2024.
 
-6
+8
 
 Kommunikation/Medien, sprachliche Integration
 
 414.253.411
 
-Anhang18
+Anhang20
 zur Studienordnung für die Bachelorstudiengänge
 Kommunikation und Medien, Mehrsprachige
-Kommunikation und Sprachliche Integration – Deutsch
-als Fremd- und Zweitsprache an der Zürcher Hochschule
-für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für die Bachelorstudiengänge Kommunikation und Medien, Mehrsprachige Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die
-Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Kommunikation und Sprachliche Integration –
+Deutsch als Fremd- und Zweitsprache an der Zürcher
+Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Kommunikation und Medien, Mehrsprachige Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher
+Hochschule für Angewandte Wissenschaften wird weder in die Offizielle
+Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS)
+aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter www.zhaw.ch eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
-7
+9
