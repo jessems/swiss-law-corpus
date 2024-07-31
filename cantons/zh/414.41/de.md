@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://zh.odat.ch/cc/414.41-122.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/414.41-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,13 +30,11 @@ beschliesst:
 
 <sup>3</sup> Die Aus- und Weiterbildung befähigt die Lehrkräfte, den Auszubildenden Wissen und Fertigkeiten zu vermitteln, sie als mündige und verantwortungsbewusste Persönlichkeiten zu fördern und auf ein lebenslanges Lernen vorzubereiten.
 
-###### § 2 Pädagogische Hochschule
+###### § 2[^4] Pädagogische Hochschule
 
 <sup>1</sup> Der Kanton führt für die Aus- und Weiterbildung der Lehrkräfte eine Pädagogische Hochschule.
 
-<sup>2</sup> Die Pädagogische Hochschule ist eine Hochschule der Zürcher Fachhochschule.[^4]
-
-<sup>3</sup> Enthält dieses Gesetz keine ausdrückliche Regelung, gilt das Fachhochschulgesetz[^5].
+<sup>2</sup> Enthält dieses Gesetz keine ausdrückliche Regelung, gilt das Fachhochschulgesetz[^5].
 
 ###### § 3 Auftrag
 
@@ -201,7 +199,7 @@ Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst oblig
 
 ###### § 17 c. für die Sekundarstufe I (Schuljahre 9 bis 11)
 
-<sup>1</sup> Die fachwissenschaftliche Ausbildung findet in der Regel an der Universität statt.[^4]
+<sup>1</sup> Die fachwissenschaftliche Ausbildung findet in der Regel an der Universität statt.[^16]
 
 <sup>2</sup> Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit als Stufenlehrkraft an der Sekundarstufe I erforderlich sind. Es berücksichtigt die verschiedenen Anforderungsstufen.
 
@@ -210,7 +208,7 @@ Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst oblig
 - a. für den integrierten Studiengang: vier Unterrichtsfächer,
 - b. für den konsekutiven Masterstudiengang: zwei oder drei Studienfächer.
 
-###### § 18[^16]
+###### § 18[^17]
 
 ###### § 19 d. für Sonderklassen
 
@@ -218,9 +216,9 @@ Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst oblig
 
 <sup>2</sup> Der Kanton kann mit anderen Kantonen oder Schulträgern Vereinbarungen über die gemeinsame Führung einer Heilpädagogischen Hochschule abschliessen.
 
-###### § 20[^17] e. für die Sekundarstufe II
+###### § 20[^18] e. für die Sekundarstufe II
 
-Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrpersonen der Maturitätsschulen nach § 2 a des Universitätsgesetzes vom 15. März 1998[^18].
+Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrpersonen der Maturitätsschulen nach § 2 a des Universitätsgesetzes vom 15. März 1998[^19].
 
 # 3. Teil: Weiterbildung
 
@@ -244,7 +242,7 @@ Die Pädagogische Hochschule kann Vorbereitungskurse für die Wiederaufnahme der
 
 ###### § 24 Übergangsbestimmung
 
-Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^19].
+Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^20].
 
 ###### § 25 Aufhebung bisherigen Rechts
 
@@ -259,7 +257,7 @@ Studierende, die den Ausbildungsgang Kindergartenstufe vor Inkrafttreten dieser 
 [^1]: OS 56, 99.
 [^2]: In Kraft seit 1. Juli 2002 (OS 57, 233). § 24 in Kraft seit 12. Juli 2000 (OS 56, 167).
 [^3]: ABl 1998, 1107.
-[^4]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+[^4]: Fassung gemäss FaHG vom 13. November 2023 (OS 79, 227; ABl 2021-09-24). In Kraft seit 1. August 2024.
 [^5]: LS 414.11.
 [^6]: Fassung gemäss G vom 22. September 2014 (OS 70, 146; ABl 2014-04-25). In Kraft seit 1. Juli 2015.
 [^7]: Fassung gemäss G vom 28. November 2022 (OS 78, 260; ABl 2022-03-04). In Kraft seit 1. August 2023.
@@ -271,9 +269,10 @@ Studierende, die den Ausbildungsgang Kindergartenstufe vor Inkrafttreten dieser 
 [^13]: Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. August 2015.
 [^14]: Aufgehoben durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 [^15]: Aufgehoben durch G vom 28. November 2022 (OS 78, 260; ABl 2022-03-04). In Kraft seit 1. August 2023.
-[^16]: Aufgehoben durch G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In Kraft seit 1. März 2016.
-[^17]: Fassung gemäss Universitätsgesetz vom 2. September 2019 (OS 75, 122; ABl 2018-06-15). In Kraft seit 1. April 2020.
-[^18]: LS 415.11.
-[^19]: LS 414.415.
-[^20]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^21]: Fassung gemäss G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In Kraft seit 1. Januar 2015.
+[^16]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+[^17]: Aufgehoben durch G vom 24. August 2015 (OS 71, 20; ABl 2015-01-30). In Kraft seit 1. März 2016.
+[^18]: Fassung gemäss Universitätsgesetz vom 2. September 2019 (OS 75, 122; ABl 2018-06-15). In Kraft seit 1. April 2020.
+[^19]: LS 415.11.
+[^20]: LS 414.415.
+[^21]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^22]: Fassung gemäss G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In Kraft seit 1. Januar 2015.
