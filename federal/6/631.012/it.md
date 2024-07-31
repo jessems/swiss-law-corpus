@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20240701-it-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20240801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° luglio 2024)
+del 4 aprile 2007 (Stato 1° agosto 2024)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -383,6 +383,8 @@ Allegato 1
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.50 |
 | 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 7.00 |
 | 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.50 |
+| 1101. 00 43 | Farina di spelta | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
+| 1101. 00 48 | Farina di frumento | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1102. 20 10 | Farina di granturco | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 51 | Farina di riso | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 61 | Farine di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
