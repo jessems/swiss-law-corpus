@@ -3,19 +3,20 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229756/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/245830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "pdf"
 ---
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
 
 Rahmenprüfungsordnung
 für Bachelor- und Masterstudiengänge an der Zürcher
 Hochschule für Angewandte Wissenschaften
+(RPO ZHAW)18
 (vom 29. Januar 2008)1
 Der Fachhochschulrat,
 gestützt auf § 10 Abs. 3 lit. c des Fachhochschulgesetzes vom 2. April
@@ -28,8 +29,8 @@ Bachelor- und Masterstudiengänge an der Zürcher Hochschule für
 Angewandte Wissenschaften (ZHAW). Sie gilt nicht für den Bereich
 der Weiterbildung.
 2 Spezielle Regelungen aus Vereinbarungen mit andern Hochschulen bleiben vorbehalten.
-§ 2. Die Hochschulleitung erlässt Studienordnungen über die An- Studienforderungen für die einzelnen Studiengänge und die Leistungsnach- ordnungen
-weise. Sie unterliegen der Genehmigung durch den Fachhochschulrat.
+§ 2.18 Die Hochschulleitung erlässt Studienordnungen über die An- Studienforderungen für die einzelnen Studiengänge und die Leistungsnach- ordnungen
+weise.
 § 3. 1 Ein Kurs ist eine Lehreinheit, die längstens ein Semester Begriffe
 dauert.
 a. Kurs
@@ -42,15 +43,17 @@ können für praxisbezogene Ausbildungseinheiten (z.B. Praxisausbildung, Praktik
 3 Jedes Modul ist mit einer Bewertung abzuschliessen.
 § 5. 1 Module können zu einer Modulgruppe zusammengefasst c. Modulgruppen
 werden.
-2 Für Modulgruppen wird auf Grund der in den Modulen erzielten
-Bewertungen die Modulgruppenbewertung errechnet.
-1. 4. 23 - 120
+
+1. 10. 24 - 126
 
 1
 
 414.252.3
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
+
+2 Für Modulgruppen wird auf Grund der in den Modulen erzielten
+Bewertungen die Modulgruppenbewertung errechnet.
 
 d. Modulkategorien
 
@@ -63,13 +66,12 @@ zuweisen.
 e. Modultypen
 
 § 7. 1 Es wird unterschieden zwischen Modulen, die
-von allen Studierenden eines Studiengangs im Laufe des Studiums
+a. von allen Studierenden eines Studiengangs im Laufe des Studiums
 belegt werden müssen (Pflichtmodule),
 b. aus einer vorgegebenen Liste in vorgegebenem Umfang auszuwählen sind (Wahlpflichtmodule),
 c.16 frei wählbar sind (Wahlmodule).
 2 Die Studienordnungen regeln die Zuordnung der Module zu
 einem Modultyp und ihre Belegung.
-a.
 
 Studiengangübergreifendes
 Modulangebot
@@ -101,14 +103,15 @@ und -beratung
 § 10. 1 Die Studierenden sind verantwortlich für
 a. ihre Studienplanung,
 b. die Kenntnisnahme der zur Verfügung gestellten Informationen.
-2 Die Studienleitung sorgt innerhalb des Studiengangs für eine
-angemessene Studienberatung.
 
 2
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
+
+2 Die Studienleitung sorgt innerhalb des Studiengangs für eine
+angemessene Studienberatung.
 
 § 11. Die Studienleistungen können nach Massgabe der Studien- Vollzeit- oder
 ordnungen im Voll- oder Teilzeitstudium erbracht werden. In beiden Teilzeitstudium
@@ -151,13 +154,13 @@ modulen
 andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen
 werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 3
 
 414.252.3
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 Anrechnung
 von Vorkenntnissen, Studienleistungen
@@ -212,7 +215,7 @@ Hochschulleitung schriftlich zu melden.
 
 4
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
 
@@ -249,13 +252,13 @@ endgültig abgewiesen wurden, kann die Zulassung zum Studium im gleichen Fachber
 Einzelheiten.
 4 Personen, die an der ZHAW in einem Studiengang endgültig abgewiesen wurden, werden nicht erneut zum Studium im gleichen Studiengang zugelassen.12
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 5
 
 414.252.3
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 b. Aufnahmeprüfungen
 
@@ -303,7 +306,7 @@ voraus.
 
 6
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
 
@@ -340,13 +343,13 @@ g. Standortgespräche,
 h. Bachelorarbeit,
 i. Masterarbeit.
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 7
 
 414.252.3
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 3 Leistungsnachweise können in elektronischer Form durchgeführt
 werden.12
@@ -396,7 +399,7 @@ Hilfsmittel
 
 8
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
 
@@ -437,13 +440,13 @@ Leistungsnachweise innerhalb eines Kurses.
 § 43. 1 Modulnoten werden aus dem Durchschnitt der Kursnoten c. Modulnoten
 eines Moduls und einer allfälligen Modulbewertung gebildet. Modulnoten werden auf zwei Stellen nach dem Komma gerundet.
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 9
 
 414.252.3
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 2 Die Modulbeschreibungen regeln die Gewichtung der Kursnoten
 innerhalb eines Moduls.
@@ -494,7 +497,7 @@ von Modulen
 
 10
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
 
@@ -530,13 +533,13 @@ mit der Bachelorarbeit begonnen werden kann.
 betreuende Lehrperson regelt die Einzelheiten.
 4 Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres eine neue Arbeit mit einem anderen Thema verfassen.13
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 11
 
 414.252.3
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 C. Masterstufe
 Bestehen
@@ -585,7 +588,7 @@ einmal Credits angerechnet.
 
 12
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
 
@@ -619,13 +622,13 @@ Departementsleiter und der Studienleitung unterzeichnet.
 § 62. Zu jedem Diplom wird ein Diplomzusatz (Diploma Supple- Diplomzusatz
 ment) ausgestellt, der Angaben in standardisierter Form über den Studiengang enthält.
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 13
 
 414.252.3
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 5. Abschnitt: Rechtsschutz und Übergangsbestimmungen
 Rechtsmitttel
@@ -668,7 +671,7 @@ Kraft seit 1. Juli 2019.
 
 14
 
-Bachelor- und Masterstudiengänge an der ZHAW
+RPO ZHAW
 
 414.252.3
 
@@ -684,6 +687,8 @@ Kraft seit 1. Juli 2019.
 1. April 2023.
 17 Aufgehoben durch B vom 12. Juli 2022 (OS 77, 488; ABl 2022-08-19). In Kraft
 seit 1. April 2023.
-1. 4. 23 - 120
+18 Fassung gemäss B vom 9. Juli 2024 (OS 79, 316; ABl 2024-07-26). In Kraft
+seit 1. August 2024.
+1. 10. 24 - 126
 
 15
