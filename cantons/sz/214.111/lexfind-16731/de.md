@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.111"
 title: "Verordnung zum kantonalen Geoinformationsgesetz"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238870/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16731"
 format: "pdf-layout"
 ---
@@ -415,8 +415,9 @@ Die Gemeinden und die Bezirke stellen sicher, dass die Geobasisdaten und andere 
 | Handlungsbedarf Fliessgewässer | SRSZ 451.100 §§ 42a, 43 | AfG |  |  | A | X | X | 85-SZ |
 | Velowegnetzpläne kantonal | SRSZ 444.100 § 5 | TBA |  |  | A | X | X | 86-SZ |
 | Velowegnetzpläne kommunal | SRSZ 444.100 § 6 | Gemeinden [TBA] |  |  | A | X | X | 87-SZ |
+| Autorisierte Reinigungsstellen für Schiffe | SRSZ 784.312 § 4 | Amt für Gewässer |  |  | A | X | X | 86-SZ |
 
-[^1]: GS 23-66 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7c), vom 9. November 2021 (GS 26 65) und vom 5. März 2024 (StraV, GS 27-29b).
+[^1]: GS 23-66 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7c), vom 9. November 2021 (GS 26 65), vom 5. März 2024 (StraV, GS 27-29b) und vom 18. Juni 2024 (VSMRP, GS 27-39a).
 [^2]: SRSZ 214.110.
 [^3]: Abs. 2 Einleitungssatz in der Fassung vom 9. November 2021
 [^4]: SR 510.620.
@@ -433,6 +434,6 @@ Die Gemeinden und die Bezirke stellen sicher, dass die Geobasisdaten und andere 
 [^15]: Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
 [^16]: Fassung vom 3. Juni 2020.
 [^17]: SRSZ 214.112.
-[^18]: Abl 2013 8; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 9. November 2021 am 1. Januar 2022 (Abl 2021 3028) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in Kraft getreten.
+[^18]: Abl 2013 8; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 9. November 2021 am 1. Januar 2022 (Abl 2021 3028), vom 5. März 2024 am 1. April 2024 (Abl 2024 680) und vom 18. Juni 2024 am 1. August 2024 (Abl 2024 1572) in Kraft getreten.
 [^19]: Fassung vom 5. März 2024.
-[^20]: Fassung vom 5. März 2024.
+[^20]: Fassung vom 18. Juni 2024.
