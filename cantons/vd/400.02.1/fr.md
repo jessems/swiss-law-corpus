@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.02.1"
 title: "RÈGLEMENT d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/88c6ae31-3603-4fb8-b5ea-5de838eff5b4/html"
+version: "2024-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/400.02.1?id=8e9502b1-5958-481c-91e9-f2a985e1c49c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24291"
 format: "portal-html"
 ---
@@ -392,6 +392,12 @@ arrête
 
 - a. du début et de la fin des vacances ;
 - b. des manifestations prévisibles qui justifient une mise en congé des élèves.
+- c. des épreuves cantonales de référence, ainsi que des épreuves écrites et orales de l'examen de certificat ;
+- d. du premier jour d'école de l'année scolaire suivante ;
+- e. des activités de promotion de la santé et de prévention en milieu scolaire, au sens du règlement du 31 août 2011 sur la promotion de la santé et la prévention en milieu scolaire (ci-après : RPSPS). L'alinéa 1bis est réservé ;
+- f. des activités scolaires collectives hors bâtiment scolaire au sens de l'article 75 LEO. L'alinéa 1bis est réservé.
+
+<sup>1bis</sup> Si elles ne sont pas connues en début d'année scolaire, les dates des activités mentionnées à l'alinéa 1, lettres e et f, sont annoncées aux parents au plus tôt.
 
 <sup>2</sup> Deux journées pédagogiques peuvent être organisées par les établissements au cours de l'année scolaire. Elles ont lieu en principe le mercredi. Les élèves sont mis en congé.
 
@@ -401,19 +407,39 @@ arrête
 
 <sup>5</sup> Les autorités communales et les réseaux d'accueil de jour sont informés au plus tôt de la mise en congé des élèves.
 
-###### Art. 54 Congés individuels des élèves (LEO art. 69 al. 3)[^65]
+###### Art. 54 Congés individuels des élèves (LEO art. 69 al.3)[^65] – a) Congés motivés
 
 <sup>1</sup> Sur demande écrite et motivée des parents, le directeur peut accorder jusqu'à dix-huit demi-journées de congé à un élève au cours d'une année scolaire. Il en examine le bien-fondé, dans l'intérêt de l'élève et de l'institution. En principe, il n'est pas accordé de congé immédiatement avant ou après les vacances.
 
-<sup>2</sup> Sauf cas d'urgence ou situation imprévisible, la demande doit être adressée au moins deux semaines à l'avance.
+<sup>2</sup> Sauf cas d'urgence ou situation imprévisible, la demande doit être adressée au moins deux semaines à l'avance au maître de classe. Le délai ne court pas durant les vacances scolaires.
 
-<sup>3</sup> Lorsque la demande des parents dépasse l'équivalent de dix-huit demi-journées de congé, elle est transmise au département pour décision. L'autorisation peut être assortie de conditions relatives à la poursuite de la formation scolaire de l'élève. Demeurent réservées les dispenses de cours accordées par le directeur à un élève qui suit un traitement médical ou pédago-thérapeutique, ou qui bénéficie d'un aménagement horaire consenti en vertu de l'article 5 du présent règlement.
+<sup>3</sup> Seule une demande de congé motivé peut entraîner un dépassement de l'équivalent de dix-huit demi-journées de congé au cours d'une année scolaire ; dans ce cas, elle est transmise au département pour décision. L'autorisation peut être assortie de conditions relatives à la poursuite de la formation scolaire de l'élève. Demeurent réservées les dispenses de cours accordées par le directeur à un élève qui suit un traitement médical ou pédago-thérapeutique, ou qui bénéficie d'un aménagement horaire consenti en vertu de l'article 5 du présent règlement.
 
 <sup>4</sup> En règle générale, un congé de longue durée n'est pas accordé au cours de deux années scolaires consécutives.
 
 <sup>5</sup> Une directive détermine les motifs pour lesquels un congé peut être accordé.
 
-###### Art. 55 Temps scolaire (LEO art. 70)[^66]
+###### Art. 54a b) Congés non motivés[^66]
+
+<sup>1</sup> Les parents peuvent annoncer jusqu'à six demi-journées de congés non motivés au cours d'une année scolaire. Sont exclus des congés non motivés :
+
+- a. le premier jour d'école de l'année scolaire ;
+- b. les dates des épreuves cantonales de référence, ainsi que des épreuves écrites et orales de l'examen de certificat ;
+- c. le jour précédant ou suivant directement un congé motivé accordé ; l'alinéa 2, lettre e, est applicable ;
+- d. les activités mentionnées à l'article 53, alinéa 1, lettre f, si elles sont annoncées aux parents en début d'année scolaire ou au moins deux mois à l'avance ;
+- e. les demandes qui impliquent un dépassement de la durée maximale de 18 demi-journées de congé pour toute l'année scolaire.
+
+<sup>2</sup> Les modalités suivantes sont applicables au congé non motivé :
+
+- a. il doit être annoncé au moins 48 heures à l'avance au maître de classe ;
+- b. au maximum deux demi-journées peuvent se cumuler ; la lettre e est applicable ;
+- c. il ne peut y être renoncé que jusqu'à 48 heures avant le congé. Au-delà, il est considéré comme utilisé même en cas de présence de l'élève en classe;
+- d. les congés non motivés qui ne sont pas utilisés durant une année scolaire ne peuvent pas être reportés l'année scolaire suivante ;
+- e. les jours précédant et suivant directement les week-ends, les vacances, les fériés et les congés collectifs sont réputés se succéder.
+
+<sup>3</sup> Pour un congé non motivé annoncé sur le jour d'une activité mentionnée à l'article 53, alinéa 1, lettre e, la procédure de demande d'une dispense reste applicable pour les activités où celle-ci est nécessaire.
+
+###### Art. 55 Temps scolaire (LEO art. 70)[^67]
 
 <sup>1</sup> Est considéré comme temps scolaire, pour chaque élève, le temps correspondant aux périodes prévues à son horaire, récréations, pauses et déplacements entre les cours inclus, conformément à l'article 70 de la loi[^1]. Il comprend également le temps inhérent aux activités mentionnées aux articles 74 et 75 de la loi.
 
@@ -421,7 +447,7 @@ arrête
 
 <sup>3</sup> Durant le temps scolaire indiqué à l'alinéa 1, les élèves sont placés sous la responsabilité de l'école.
 
-###### Art. 56 Horaire scolaire quotidien des élèves (LEO art. 70 al. 2)[^67]
+###### Art. 56 Horaire scolaire quotidien des élèves (LEO art. 70 al. 2)[^68]
 
 <sup>1</sup> A l'exception des années 7 et 8, les classes du degré primaire commencent au plus tôt à 8 h 15 et se terminent au plus tard à 16 h 30. Les élèves bénéficient d'une heure au moins pour la pause de midi.
 
@@ -433,19 +459,19 @@ arrête
 
 <sup>5</sup> Toute organisation différente est soumise à l'approbation préalable du département.
 
-###### Art. 57 Information et remplacement en cas de maladie ou d'accident (LEO art. 70)[^68]
+###### Art. 57 Information et remplacement en cas de maladie ou d'accident (LEO art. 70)[^69]
 
 <sup>1</sup> Le directeur informe dans les meilleurs délais les parents de toute modification apportée à l'horaire de leur enfant.
 
 <sup>2</sup> En cas d'absence d'un enseignant, il prend les mesures utiles à son remplacement et s'assure au minimum que les élèves sont placés sous la responsabilité d'un professionnel de l'établissement.
 
-###### Art. 58 Récréations (LEO art. 71)[^69]
+###### Art. 58 Récréations (LEO art. 71)[^70]
 
 <sup>1</sup> Le département fixe la durée minimale des récréations, ainsi que le principe de leur répartition.
 
 <sup>2</sup> Le conseil de direction est responsable de l'organisation de leur surveillance.
 
-###### Art. 59 Devoirs (LEO art. 73)[^70]
+###### Art. 59 Devoirs (LEO art. 73)[^71]
 
 <sup>1</sup> Les devoirs donnés par les enseignants respectent les critères suivants :
 
@@ -461,7 +487,7 @@ arrête
 
 <sup>4</sup> Il n'est donné aucun devoir pour le lundi et pendant les congés ou les vacances scolaires.
 
-###### Art. 60 Cours facultatifs (LEO art. 74 al. 3)[^71]
+###### Art. 60 Cours facultatifs (LEO art. 74 al. 3)[^72]
 
 <sup>1</sup> En règle générale, les cours facultatifs organisés par les établissements permettent d'approfondir ou d'élargir le champ des apprentissages. Le grec ancien et l'italien en font notamment partie. Ces deux disciplines font l'objet d'une évaluation communiquée aux élèves et aux parents, ainsi que d'une attestation de fréquentation des cours délivrée au terme de la scolarité.
 
@@ -471,7 +497,7 @@ arrête
 
 <sup>4</sup> A l'exception des cours de grec et d'italien, les cours facultatifs sont financés par l'enveloppe mentionnée à l'article 140 de la loi[^1]. Ils sont gratuits pour les élèves.
 
-<sup>5</sup> Le sport scolaire facultatif (SSF) est régi par la législation sur l'éducation physique et le sport[^72].
+<sup>5</sup> Le sport scolaire facultatif (SSF) est régi par la législation sur l'éducation physique et le sport[^73].
 
 ###### Art. 61 Effectif des classes (LEO art. 78)
 
@@ -487,9 +513,9 @@ arrête
 
 <sup>3</sup> Lorsqu'un ou plusieurs élèves au bénéfice de mesures renforcées de pédagogie spécialisée sont intégrés dans une classe régulière et que leur présence exige une attention importante de la part du ou des enseignants, le directeur prend, en collaboration avec le responsable de la pédagogie spécialisée concerné, des mesures adéquates d'encadrement, telles que la diminution de l'effectif de la classe ou un co-enseignement.
 
-# Chapitre VII Degré primaire[^73]
+# Chapitre VII Degré primaire[^74]
 
-###### Art. 62 Classes multiâges (LEO art. 80)[^74]
+###### Art. 62 Classes multiâges (LEO art. 80)[^75]
 
 <sup>1</sup> Le conseil de direction peut, après avoir entendu les enseignants concernés, regrouper dans des classes multiâges les élèves de 3ème et 4ème années du premier cycle primaire.
 
@@ -497,9 +523,9 @@ arrête
 
 <sup>3</sup> Dès la 5ème année, le regroupement en classes multiâges est subordonné à l'autorisation préalable du département.
 
-# Chapitre VIII Degré secondaire[^75]
+# Chapitre VIII Degré secondaire[^76]
 
-###### Art. 63 Temps d'enseignement au degré secondaire I (LEO art. 84)[^76]
+###### Art. 63 Temps d'enseignement au degré secondaire I (LEO art. 84)[^77]
 
 <sup>1</sup> Le Conseil d'Etat peut augmenter le temps d'enseignement des élèves au degré secondaire I lorsque deux des conditions suivantes au moins sont remplies :
 
@@ -509,19 +535,19 @@ arrête
 
 <sup>2</sup> L'augmentation porte sur une ou sur deux périodes hebdomadaires supplémentaires, pour une ou plusieurs années du degré secondaire.
 
-###### Art. 64 Enseignement consolidé sous la forme d'appuis individualisés ou en groupes (LEO art. 86 al. 3)[^77]
+###### Art. 64 Enseignement consolidé sous la forme d'appuis individualisés ou en groupes (LEO art. 86 al. 3)[^78]
 
 <sup>1</sup> Les élèves qui reçoivent un enseignement consolidé sous la forme d'appuis peuvent être dispensés de l'enseignement de certaines disciplines de la grille horaire, à l'exception du français et des mathématiques. Sauf situation exceptionnelle, ils ne peuvent pas non plus être dispensés de l'enseignement de l'allemand. Le conseil de direction veille à diversifier les disciplines dont les élèves sont exemptés. Il notifie sa décision aux parents.
 
 <sup>2</sup> Au besoin, ces élèves peuvent être mis au bénéfice d'un programme personnalisé, tel que prévu aux articles 91, alinéa 4 et 104 de la loi[^1].
 
-###### Art. 65 Enseignement consolidé sous la forme d'un enseignement spécifique (LEO art. 86 al. 3)[^78]
+###### Art. 65 Enseignement consolidé sous la forme d'un enseignement spécifique (LEO art. 86 al. 3)[^79]
 
 <sup>1</sup> Les élèves qui reçoivent un enseignement consolidé sous la forme d'un enseignement spécifique dans certaines disciplines de base (français, mathématiques et allemand) ont une grille horaire spécifique. Celle-ci accorde davantage de temps à ces disciplines.
 
 <sup>2</sup> Au besoin, ces élèves peuvent être mis au bénéfice d'un programme personnalisé, tel que prévu aux articles 91, alinéa 4 et 104 de la loi[^1].
 
-###### Art. 66 Procédure d'orientation dans les voies et les niveaux (LEO art. 88 et 89)[^79]
+###### Art. 66 Procédure d'orientation dans les voies et les niveaux (LEO art. 88 et 89)[^80]
 
 <sup>1</sup> A la fin du 1er semestre de la 8ème année, les enseignants rencontrent individuellement les parents pour une analyse de la situation scolaire de leur enfant.
 
@@ -535,15 +561,15 @@ arrête
 
 <sup>4</sup> Le conseil de direction communique cette décision aux parents, ainsi qu'au directeur de l'établissement secondaire qui accueillera l'élève en 9ème année.
 
-###### Art. 67 Passage d'un niveau ou d'une voie à l'autre (LEO art. 90)[^80]
+###### Art. 67 Passage d'un niveau ou d'une voie à l'autre (LEO art. 90)[^81]
 
 <sup>1</sup> Le conseil de direction entend l'élève et ses parents avant toute décision de passage d'un niveau ou d'une voie à l'autre. Il peut déléguer cette tâche à l'enseignant plus particulièrement concerné.
 
-###### Art. 68 Présentation des options (LEO art. 92)[^81]
+###### Art. 68 Présentation des options (LEO art. 92)[^82]
 
 <sup>1</sup> En fin de 8ème année, le directeur organise une présentation des options spécifiques (OS) et des options de compétences orientées métiers (OCOM) prévues par la loi[^1], à l'intention des élèves et de leurs parents.
 
-###### Art. 69 Options spécifiques (OS) (LEO art. 93)[^82]
+###### Art. 69 Options spécifiques (OS) (LEO art. 93)[^83]
 
 <sup>1</sup> Les parents des élèves orientés en voie prégymnasiale indiquent l'option qui sera suivie par leur enfant tout au long du degré secondaire.
 
@@ -551,7 +577,7 @@ arrête
 
 <sup>3</sup> L'option spécifique fait l'objet d'une évaluation. En cas de résultats manifestement insuffisants au terme du premier semestre de la 9ème année, les parents des élèves de la voie générale peuvent demander de remplacer l'option spécifique par des options de compétences orientées métiers. Si les résultats sont insuffisants durant deux semestres consécutifs en 9ème et 10ème années, les parents des élèves de la voie générale choisissent les options de compétences orientées métiers qui remplacent l'option spécifique.
 
-###### Art. 70 Options de compétences orientées métiers (OCOM) (LEO art. 94)[^83]
+###### Art. 70 Options de compétences orientées métiers (OCOM) (LEO art. 94)[^84]
 
 <sup>1</sup> Les options de compétences orientées métiers comportent deux groupes :
 
@@ -569,9 +595,9 @@ ces options visent à compléter la formation des élèves dans les disciplines 
 
 <sup>3</sup> Chaque groupe d'options comporte deux périodes et est organisé en général sur plusieurs années. Les élèves suivent un enseignement dans chacun des deux groupes.
 
-# Chapitre IX Pédagogie différenciée[^84]
+# Chapitre IX Pédagogie différenciée[^85]
 
-###### Art. 71 Appui pédagogique (LEO art. 99)[^85]
+###### Art. 71 Appui pédagogique (LEO art. 99)[^86]
 
 <sup>1</sup> Les élèves susceptibles de bénéficier de mesures d'appui pédagogique sont signalés au conseil de direction par les enseignants.
 
@@ -591,9 +617,9 @@ ces options visent à compléter la formation des élèves dans les disciplines 
 
 <sup>3</sup> Chaque établissement fixe les modalités de la collaboration entre les enseignants et les professionnels qui dispensent les mesures ordinaires à ses élèves.
 
-Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est suspendue jusqu'à l'entrée en vigueur de la loi cantonale relative à la pédagogie spécialisée[^86].
+Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est suspendue jusqu'à l'entrée en vigueur de la loi cantonale relative à la pédagogie spécialisée[^87].
 
-###### Art. 73 b) Mesures renforcées (LEO art. 101)[^87]
+###### Art. 73 b) Mesures renforcées (LEO art. 101)[^88]
 
 <sup>1</sup> La procédure d'octroi des mesures renforcées de pédagogie spécialisée est définie dans la législation spécifique.
 
@@ -615,7 +641,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>1</sup> Les établissements peuvent recourir à des interprètes pour leur communication avec les familles des élèves allophones, sans frais pour les parents.
 
-###### Art. 76 Modules d'activités temporaires (MATAS) (LEO art. 103)[^88]
+###### Art. 76 Modules d'activités temporaires (MATAS) (LEO art. 103)[^89]
 
 <sup>1</sup> Sur préavis du conseil de classe et après avoir entendu les parents, le directeur peut décider d'intégrer un élève dans un module d'activités temporaires et alternatives à la scolarité (MATAS). Une directive règle la procédure.
 
@@ -625,13 +651,13 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>4</sup> Une convention passée entre les services concernés fixe les modalités de financement de ces structures.
 
-# Chapitre X Evaluation[^89]
+# Chapitre X Evaluation[^90]
 
-###### Art. 77 Cadre général de l'évaluation (CGE) (LEO art. 107)[^90]
+###### Art. 77 Cadre général de l'évaluation (CGE) (LEO art. 107)[^91]
 
 <sup>1</sup> Le département édicte une directive intitulée Cadre Général de l'Evaluation (ci-après : CGE), qui fixe les procédures à suivre en matière d'évaluation, les conditions de promotion, d'orientation et de certification, et qui définit les résultats à atteindre, les cas limites et les circonstances particulières.
 
-###### Art. 78 Evaluation du travail des élèves (LEO art. 107)[^91]
+###### Art. 78 Evaluation du travail des élèves (LEO art. 107)[^92]
 
 <sup>1</sup> Chaque enseignant met en place les démarches pédagogiques nécessaires aux apprentissages des élèves dans le cadre du plan d'études et évalue régulièrement leur progression.
 
@@ -639,7 +665,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>3</sup> Avant toute décision, le conseil de direction sollicite le préavis du conseil de classe, ainsi que des parents dans les situations prévues dans la loi[^1] ou dans le présent règlement.
 
-###### Art. 79 Fondement des décisions (LEO art. 107)[^92]
+###### Art. 79 Fondement des décisions (LEO art. 107)[^93]
 
 <sup>1</sup> Les décisions concernant le déroulement de la scolarité de l'élève se fondent sur les résultats de son travail. Elles sont motivées et respectent notamment les principes de proportionnalité, d'égalité de traitement et de transparence.
 
@@ -657,7 +683,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>3</sup> L'élève qui n'est pas promu redouble dans l'année de programme qu'il vient d'effectuer.
 
-###### Art. 82 Fréquence des évaluations et communication des résultats (LEO art. 107)[^93]
+###### Art. 82 Fréquence des évaluations et communication des résultats (LEO art. 107)[^94]
 
 <sup>1</sup> Les résultats du travail des élèves sont évalués tout au long de l'année scolaire et communiqués aux parents par l'agenda chaque semaine, les deux premières années de scolarité étant réservées.
 
@@ -681,7 +707,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>5</sup> Les appréciations ou les notes sont réservées à l'évaluation du travail scolaire. Elles ne peuvent pas être utilisées pour sanctionner un comportement, au sens de l'article 104 du présent règlement.
 
-###### Art. 84 Moyennes de disciplines (LEO art. 109)[^94]
+###### Art. 84 Moyennes de disciplines (LEO art. 109)[^95]
 
 <sup>1</sup> La moyenne de chaque discipline se calcule tout au long de l'année, au demi-point, sur la base des notes obtenues aux épreuves significatives réalisées en classe. La dernière moyenne précédant la décision fait foi.
 
@@ -692,7 +718,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 - a. en fin de 8ème année, les résultats obtenus au sens de l'article 88, alinéa 1, lettre a) de la loi ;
 - b. en fin de 11ème ou de 12ème année, les résultats obtenus avant l'examen prévu à l'article 91, alinéa 2, de la loi.
 
-###### Art. 85 Modalités de prise en compte des résultats (LEO art. 109)[^95]
+###### Art. 85 Modalités de prise en compte des résultats (LEO art. 109)[^96]
 
 <sup>1</sup> Dès la 6ème année, les décisions concernant le parcours de l'élève se fondent sur les résultats obtenus, d'une part, dans l'ensemble constitué de toutes les disciplines de la grille horaire sujettes à évaluation et, d'autre part, dans un groupe restreint de disciplines.
 
@@ -725,7 +751,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>1</sup> Pour être promu de la 4ème à la 5ème année, de la 6ème à la 7ème année et chaque année dès la 8ème année, l'élève doit avoir atteint le seuil de suffisance déterminé par le CGE, sous réserve des cas limites et des circonstances particulières.
 
-###### Art. 87 Accès aux voies du degré secondaire (LEO art. 88)[^96]
+###### Art. 87 Accès aux voies du degré secondaire (LEO art. 88)[^97]
 
 <sup>1</sup> Pour accéder à la voie prégymnasiale, l'élève promu en 9ème année doit remplir les conditions fixées dans le CGE, d'une part, dans l'ensemble constitué de toutes les disciplines de la grille horaire sujettes à évaluation et, d'autre part, dans le groupe restreint de disciplines, figurant à l'article 85, alinéa 2.
 
@@ -733,7 +759,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>3</sup> Le nombre de points des disciplines qui seront enseignées à niveaux dès la 9ème année prend en compte les résultats obtenus aux ECR, conformément à l'article 88, alinéa 2 de la loi[^1].
 
-###### Art. 88 Accès aux niveaux en voie générale (LEO art. 89)[^97]
+###### Art. 88 Accès aux niveaux en voie générale (LEO art. 89)[^98]
 
 <sup>1</sup> Pour accéder au niveau 2 en français, en mathématiques ou en allemand, l'élève de la voie générale doit remplir les conditions fixées dans le CGE pour chacune de ces disciplines. Les résultats obtenus aux ECR sont pris en compte, conformément à l'article 89, alinéa 3 de la loi[^1].
 
@@ -765,7 +791,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 ###### Art. 92 Echec à l'issue de la voie prégymnasiale (LEO art. 91 al. 3)
 
-<sup>1</sup> Aux conditions indiquées dans le CGE et dans le Règlement du 13 août 2008 des gymnases (ci-après : RGY)[^98], l'élève de la voie prégymnasiale qui n'a pas obtenu le certificat au terme de la 11ème année peut :
+<sup>1</sup> Aux conditions indiquées dans le CGE et dans le Règlement du 13 août 2008 des gymnases (ci-après : RGY)[^99], l'élève de la voie prégymnasiale qui n'a pas obtenu le certificat au terme de la 11ème année peut :
 
 - a. accéder à l'Ecole de culture générale et de commerce (ci-après : ECGC) des gymnases ;
 - b. redoubler la 11ème année dans cette voie ;
@@ -777,7 +803,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>1</sup> Les conditions d'accès à l'Ecole de maturité et à l'Ecole de culture générale et de commerce des élèves porteurs d'un certificat de la voie générale sont fixées dans le RGY.
 
-###### Art. 94 Evaluation et décisions concernant les élèves relevant de l'art. 107, al. 3 LEO, y compris les élèves allophones[^99]
+###### Art. 94 Evaluation et décisions concernant les élèves relevant de l'art. 107, al. 3 LEO, y compris les élèves allophones[^100]
 
 <sup>1</sup> Des dispositions particulières sont adoptées pour l'évaluation du travail des élèves qui arrivent dans le canton en cours de scolarité et qui doivent apprendre le français.
 
@@ -797,7 +823,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>5</sup> Dès la 3ème année, les enseignants tiennent un registre des appréciations ou des notes, qui fait référence en cas de litige entre parties.
 
-<sup>6</sup> L'établissement garde copie du contenu du livret scolaire et des informations administratives, selon les règles fixées par les dispositions de la loi du 14 juin 2011 sur l'archivage[^100].
+<sup>6</sup> L'établissement garde copie du contenu du livret scolaire et des informations administratives, selon les règles fixées par les dispositions de la loi du 14 juin 2011 sur l'archivage[^101].
 
 ###### Art. 96 Epreuves cantonales de référence (LEO art. 113)
 
@@ -815,7 +841,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>2</sup> Il communique aux enseignants, sous une forme appropriée, les résultats des recherches utiles à leurs pratiques professionnelles.
 
-# Chapitre XI Devoirs et droits des élèves et des parents[^101]
+# Chapitre XI Devoirs et droits des élèves et des parents[^102]
 
 ###### Art. 98 Participation des élèves (LEO art. 117)
 
@@ -833,17 +859,17 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>4</sup> Les enseignants veillent à ce que l'élève dispose des informations et du matériel lui permettant de combler les lacunes dues à une absence de l'école.
 
-###### Art. 100 Attitude des élèves (LEO art. 115)[^102]
+###### Art. 100 Attitude des élèves (LEO art. 115)[^103]
 
 <sup>1</sup> Les élèves développent une attitude constructive et respectueuse d'autrui. Ils s'abstiennent de tout acte de violence physique, verbale, psychologique ou à caractère raciste, sexiste ou homophobe, de même que de tout propos méprisant se rapportant à l'apparence physique ou à l'appartenance sociale, religieuse ou ethnique des autres élèves, des adultes qui les entourent, ou de toute autre personne.
 
-###### Art. 101 Conséquences financières des déprédations commises (LEO art. 137)[^103]
+###### Art. 101 Conséquences financières des déprédations commises (LEO art. 137)[^104]
 
 <sup>1</sup> Les élèves prennent soin des locaux, du mobilier et du matériel mis à leur disposition. Ils sont responsables des dégâts qu'ils causent intentionnellement ou par négligence et peuvent être punis, conformément aux dispositions légales et règlementaires.
 
 <sup>2</sup> Les frais de réparation ou de remplacement peuvent être mis à la charge des parents.
 
-###### Art. 102 Alcool, tabac, drogue (LEO art. 115)[^104]
+###### Art. 102 Alcool, tabac, drogue (LEO art. 115)[^105]
 
 <sup>1</sup> Les élèves ont l'interdiction de consommer de l'alcool, des stupéfiants, des produits du tabac, ainsi que tout produit nicotinique. Les cigarettes électroniques, les produits à fumer à base de plantes ou tout autre produit comparable aux cigarettes par son contenu, son mode de consommation ou ses effets sont également interdits.
 
@@ -851,7 +877,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>2</sup> Le conseil de direction prend toute mesure utile pour que ces interdictions soient respectées par les élèves.
 
-###### Art. 103 Objets confisqués (LEO art. 119)[^105]
+###### Art. 103 Objets confisqués (LEO art. 119)[^106]
 
 <sup>1</sup> Les objets confisqués sont rendus :
 
@@ -862,7 +888,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>3</sup> Les dispositions du droit pénal sont réservées.
 
-###### Art. 104 Comportements justifiant une sanction (LEO art. 118)[^106]
+###### Art. 104 Comportements justifiant une sanction (LEO art. 118)[^107]
 
 <sup>1</sup> Des sanctions disciplinaires peuvent être infligées pour toute infraction aux règles en vigueur, notamment en cas de :
 
@@ -936,11 +962,11 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>2</sup> On entend par accompagnant, dans le cadre du présent règlement, toute personne qui seconde l'enseignant dans ses tâches.
 
-###### Art. 113 Modalités de financement des courses d'école, camps et voyages d'études (LEO art. 132 al. 1 lettre f)[^107]
+###### Art. 113 Modalités de financement des courses d'école, camps et voyages d'études (LEO art. 132 al. 1 lettre f)[^108]
 
 <sup>1</sup> Le montant maximum de la contribution qui peut être demandée aux parents est compris entre 10 et 16 francs par jour en fonction de l'âge de l'élève. Une directive fixe les modalités de financement des courses d'école, camps et voyages d'études.
 
-###### Art. 114 Frais relatifs aux fournitures et moyens d'enseignement à la charge des parents (LEO art. 137)[^108]
+###### Art. 114 Frais relatifs aux fournitures et moyens d'enseignement à la charge des parents (LEO art. 137)[^109]
 
 <sup>1</sup> Sont considérés comme équipements et effets personnels tous les objets ne faisant pas partie de la liste des fournitures établie chaque année par le département, conformément à l'article 136 de la loi[^1]. Cette liste est publiée par le département au moins quinze jours avant la rentrée scolaire.
 
@@ -964,7 +990,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>2</sup> Tant que l'enseignement de l'anglais n'a pas été introduit à la grille horaire des élèves de 7ème et 8ème années, cette discipline n'est pas prise en compte dans les conditions de promotion.
 
-###### Art. 117 Abrogation (LEO art. 149)[^109]
+###### Art. 117 Abrogation (LEO art. 149)[^110]
 
 <sup>1</sup> Les dispositions du règlement du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont abrogées, sous réserve de celles citées aux alinéas suivants.
 
@@ -972,7 +998,7 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 
 <sup>3</sup> Les articles 64, 64a, 65, 66, 66a, 66b, 67, 67a, 67b, 68, 68a, 68b, 68c, 68d et 69 du règlement du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont maintenus en vigueur jusqu'à l'entrée en vigueur de la loi cantonale relative à la pédagogie spécialisée.
 
-###### Art. 118 Mise en vigueur (LEO art. 150)[^110]
+###### Art. 118 Mise en vigueur (LEO art. 150)[^111]
 
 <sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er août 2013, sous réserve de l'article 66 qui entre en vigueur le 1er septembre 2012.
 
@@ -1041,51 +1067,52 @@ Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est 
 [^61]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
 [^62]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
 [^63]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^64]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 9 du 03.07.2024 (Introduction Al. 1, c-f; entrée en vigueur au 01.08.2024; Introduction Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 54a; entrée en vigueur au 01.08.2024)
-[^65]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 9 du 03.07.2024 (Introduction Art. 53, Al. 1, c-f; entrée en vigueur au 01.08.2024; Introduction Art. 53, Al. 1bis; entrée en vigueur au 01.08.2024; Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 54a; entrée en vigueur au 01.08.2024)
-[^66]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^67]: Historique: Modif. 3 du 28.08.2013 (Modification Al. t,2; entrée en vigueur au 03.08.2013)
-[^68]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^69]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^70]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
+[^64]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 9 du 03.07.2024 (Introduction Al. 1, c-f; entrée en vigueur au 01.08.2024; Introduction Al. 1bis; entrée en vigueur au 01.08.2024)
+[^65]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 9 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 2-3; entrée en vigueur au 01.08.2024)
+[^66]: Historique: Modif. 9 du 03.07.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-3; entrée en vigueur au 01.08.2024; Introduction Art. 54a; entrée en vigueur au 01.08.2024)
+[^67]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
+[^68]: Historique: Modif. 3 du 28.08.2013 (Modification Al. t,2; entrée en vigueur au 03.08.2013)
+[^69]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
+[^70]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
 [^71]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^72]: Loi du 18.12.2012 sur l'éducation physique et les sports (BLV 415.01)
-[^73]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^74]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^75]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^76]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^77]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019) / Modif. 5 du 22.03.2017 (Modification Al. 1; entrée en vigueur au 01.08.2017)
-[^78]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^79]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019) / Modif. 3 du 28.08.2013 (Modification Al. 3; entrée en vigueur au 03.08.2013) / Modif. 4 du 24.06.2015 (Modification Al. 2; entrée en vigueur au 01.08.2015)
-[^80]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-4; entrée en vigueur au 01.08.2019)
-[^81]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019) / Modif. 3 du 28.08.2013 (Modification Al. 1; entrée en vigueur au 03.08.2013)
-[^82]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^83]: Historique: Modif. 3 du 28.08.2013 (Modification Al. t; entrée en vigueur au 03.08.2013) / Modif. 5 du 22.03.2017 (Modification Al. 1,3; entrée en vigueur au 01.08.2017)
-[^84]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^85]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 2; entrée en vigueur au 01.08.2013)
-[^86]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
-[^87]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
+[^72]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
+[^73]: Loi du 18.12.2012 sur l'éducation physique et les sports (BLV 415.01)
+[^74]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
+[^75]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
+[^76]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
+[^77]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
+[^78]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019) / Modif. 5 du 22.03.2017 (Modification Al. 1; entrée en vigueur au 01.08.2017)
+[^79]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
+[^80]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019) / Modif. 3 du 28.08.2013 (Modification Al. 3; entrée en vigueur au 03.08.2013) / Modif. 4 du 24.06.2015 (Modification Al. 2; entrée en vigueur au 01.08.2015)
+[^81]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-4; entrée en vigueur au 01.08.2019)
+[^82]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019) / Modif. 3 du 28.08.2013 (Modification Al. 1; entrée en vigueur au 03.08.2013)
+[^83]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
+[^84]: Historique: Modif. 3 du 28.08.2013 (Modification Al. t; entrée en vigueur au 03.08.2013) / Modif. 5 du 22.03.2017 (Modification Al. 1,3; entrée en vigueur au 01.08.2017)
+[^85]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
+[^86]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 2; entrée en vigueur au 01.08.2013)
+[^87]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
 [^88]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^89]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^90]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^91]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 3 du 28.08.2013 (Modification Al. 2; entrée en vigueur au 03.08.2013)
-[^92]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
+[^89]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
+[^90]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
+[^91]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
+[^92]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 3 du 28.08.2013 (Modification Al. 2; entrée en vigueur au 03.08.2013)
 [^93]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^94]: Historique: Modif. 3 du 28.08.2013 (Modification Al. 2; entrée en vigueur au 03.08.2013; Introduction Al. 3; entrée en vigueur au 03.08.2013) / Modif. 7 du 26.05.2021 (Modification Al. 3; entrée en vigueur au 01.08.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.08.2021)
-[^95]: Historique: Modif. 3 du 28.08.2013 (Modification Al. 1; entrée en vigueur au 03.08.2013) / Modif. 7 du 26.05.2021 (Modification tArt; entrée en vigueur au 01.08.2021; Modification Al. 1; entrée en vigueur au 01.08.2021; Abrogation Al. 1, a-b; entrée en vigueur au 01.08.2021; Introduction Al. 1bis; entrée en vigueur au 01.08.2021; Modification Al. 2; entrée en vigueur au 01.08.2021; Modification Al. 2, a-b; entrée en vigueur au 01.08.2021; Abrogation Al. 2, c; entrée en vigueur au 01.08.2021; Modification Al. 3; entrée en vigueur au 01.08.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.08.2021; Abrogation Al. 4; entrée en vigueur au 01.08.2021; Modification Al. 5; entrée en vigueur au 01.08.2021)
-[^96]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 7 du 26.05.2021 (Modification Al. 1; entrée en vigueur au 01.08.2021)
-[^97]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^98]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
-[^99]: Historique: Modif. 5 du 22.03.2017 (Introduction Al. 1bis; entrée en vigueur au 01.08.2017; Modification Al. t; entrée en vigueur au 01.08.2017)
-[^100]: Loi du 14.06.2011 sur l'archivage (BLV 432.11)
-[^101]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^102]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^103]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^104]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013) / Modif. 8 du 21.12.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023)
-[^105]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^106]: Historique: Modif. 8 du 21.12.2022 (Modification Al. 1, h; entrée en vigueur au 01.01.2023)
-[^107]: Historique: Modif. 6 du 20.03.2019 (Modification tArt; entrée en vigueur au 01.08.2019; Modification Al. 1; entrée en vigueur au 01.08.2019)
-[^108]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 6 du 20.03.2019 (Modification tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 4; entrée en vigueur au 01.08.2019)
-[^109]: Historique: Modif. 2 du 21.08.2013 (Modification Al. 1; entrée en vigueur au 02.08.2013; Introduction Al. 3; entrée en vigueur au 02.08.2013)
-[^110]: Historique: Modif. 2 du 21.08.2013 (Introduction Al. 2; entrée en vigueur au 02.08.2013)
-[^111]: Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
+[^94]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
+[^95]: Historique: Modif. 3 du 28.08.2013 (Modification Al. 2; entrée en vigueur au 03.08.2013; Introduction Al. 3; entrée en vigueur au 03.08.2013) / Modif. 7 du 26.05.2021 (Modification Al. 3; entrée en vigueur au 01.08.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.08.2021)
+[^96]: Historique: Modif. 3 du 28.08.2013 (Modification Al. 1; entrée en vigueur au 03.08.2013) / Modif. 7 du 26.05.2021 (Modification tArt; entrée en vigueur au 01.08.2021; Modification Al. 1; entrée en vigueur au 01.08.2021; Abrogation Al. 1, a-b; entrée en vigueur au 01.08.2021; Introduction Al. 1bis; entrée en vigueur au 01.08.2021; Modification Al. 2; entrée en vigueur au 01.08.2021; Modification Al. 2, a-b; entrée en vigueur au 01.08.2021; Abrogation Al. 2, c; entrée en vigueur au 01.08.2021; Modification Al. 3; entrée en vigueur au 01.08.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.08.2021; Abrogation Al. 4; entrée en vigueur au 01.08.2021; Modification Al. 5; entrée en vigueur au 01.08.2021)
+[^97]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 7 du 26.05.2021 (Modification Al. 1; entrée en vigueur au 01.08.2021)
+[^98]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
+[^99]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+[^100]: Historique: Modif. 5 du 22.03.2017 (Introduction Al. 1bis; entrée en vigueur au 01.08.2017; Modification Al. t; entrée en vigueur au 01.08.2017)
+[^101]: Loi du 14.06.2011 sur l'archivage (BLV 432.11)
+[^102]: Historique: Modif. 1 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
+[^103]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
+[^104]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
+[^105]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013) / Modif. 8 du 21.12.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023)
+[^106]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
+[^107]: Historique: Modif. 8 du 21.12.2022 (Modification Al. 1, h; entrée en vigueur au 01.01.2023)
+[^108]: Historique: Modif. 6 du 20.03.2019 (Modification tArt; entrée en vigueur au 01.08.2019; Modification Al. 1; entrée en vigueur au 01.08.2019)
+[^109]: Historique: Modif. 1 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013) / Modif. 6 du 20.03.2019 (Modification tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 4; entrée en vigueur au 01.08.2019)
+[^110]: Historique: Modif. 2 du 21.08.2013 (Modification Al. 1; entrée en vigueur au 02.08.2013; Introduction Al. 3; entrée en vigueur au 02.08.2013)
+[^111]: Historique: Modif. 2 du 21.08.2013 (Introduction Al. 2; entrée en vigueur au 02.08.2013)
+[^112]: Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
