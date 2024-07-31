@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239670/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.06.2024)
+du 22.02.1995 (état au 01.08.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -184,7 +184,7 @@ telles que frais de personnel, de locaux, de matériel, des appareils et des mac
 Art. 11
 2 Services particuliers
 1
-Les services particuliers au sens de l'article 42, 2e alinéa de la loi sur les finances1) sont facturés en supplément. Cela concerne en particulier les avis de
+Les services particuliers au sens de l'article 42, 2e alinéa de la loi sur les finances3) sont facturés en supplément. Cela concerne en particulier les avis de
 droit et les recherches confiés à des tiers et analogues, ainsi que les dépenses
 spéciales en débours, matériel et appareils.
 Art. 12
@@ -222,7 +222,7 @@ Absence de dispositions tarifaires
 Dans les cas où ni la présente ordonnance, ni ses annexes, ni quelque autre
 texte législatif ne contiennent de dispositions tarifaires concernant une procédure administrative, les émoluments sont calculés en fonction du temps.
 
-1)
+3)
 
 Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
 
@@ -256,7 +256,7 @@ ou délicates, les communes et les régions d’aménagement concernées versent
 un émolument de 400 à 4000 points. *
 3
 
-L’examen préalable d’actes législatifs communaux au sens de l’article 55, alinéa 2 de la loi du 16 mars 1998 sur les communes (LCo) 1) est facturé en fonction du temps requis. *
+L’examen préalable d’actes législatifs communaux au sens de l’article 55, alinéa 2 de la loi du 16 mars 1998 sur les communes (LCo) 4) est facturé en fonction du temps requis. *
 Art. 18
 Etude d'impact sur l'environnement
 1
@@ -267,11 +267,11 @@ Procédure directrice au sens de la loi de coordination et permis de
 construire
 1
 L’autorité directrice au sens de la loi de coordination du 21 mars 1994
-(LCoord)2) et l’autorité d’octroi du permis de construire perçoivent, en sus de
+(LCoord)5) et l’autorité d’octroi du permis de construire perçoivent, en sus de
 l’émolument forfaitaire (art. 10), les émoluments qui lui sont facturés pour l’établissement de rapports officiels et de rapports techniques ainsi que pour
 d’autres décisions qui doivent être notifiées avec la décision globale ou le permis de construire.
-1)
-2)
+4)
+5)
 
 RSB 170.11
 RSB 724.1
@@ -349,7 +349,7 @@ Art. 24
 Imprimés en général
 1 Textes législatifs
 1
-Les tirés à part de textes législatifs sont fournis au tarif suivant:1)
+Les tirés à part de textes législatifs sont fournis au tarif suivant:6)
 Nombre de pages
 
 Points
@@ -412,7 +412,7 @@ plus de 308
 
 2
 
-1)
+6)
 
 Les frais effectifs de port et d'expédition sont facturés en supplément.
 
@@ -586,7 +586,7 @@ dans les cas concernant des subventions cantonales.
 Art. 30
 Accès aux informations *
 1
-La procédure au sens de l'article 30 de la loi du 2 novembre 1993 sur l'information et l'aide aux médias (LIAM)1) pour avoir accès à des informations est en
+La procédure au sens de l'article 30 de la loi du 2 novembre 1993 sur l'information et l'aide aux médias (LIAM)7) pour avoir accès à des informations est en
 principe gratuite. *
 2
 
@@ -606,20 +606,20 @@ Art. 32 *
 2 Conformément à l'article 21 de la loi sur la protection des données
 1
 La communication de renseignements et la consultation de données conformément à l’article 21 de la loi du 19 février 1986 sur la protection des données
-(LCPD)2) sont gratuites.
+(LCPD)8) sont gratuites.
 Art. 33
 
 3 Conformément aux articles 23 s. de la loi sur la protection des
 données
 1
 Les décisions positives prises conformément aux articles 23 et 24 de la loi sur
-la protection des données3) sont en principe gratuites.
+la protection des données9) sont en principe gratuites.
 2
 
 Un émolument de traitement de 30 à 200 points est exigé de la personne requérante qui a été à l'origine d'un traitement de données illicite.
-1)
-2)
-3)
+7)
+8)
+9)
 
 RSB 107.1
 RSB 152.04
@@ -673,13 +673,13 @@ Les textes suivants sont modifiés:
 2.
 3.
 
-1)
+10)
 
 Ordonnance du 3 mars 1982 sur l'admission de travailleurs étrangers
 (RSB 122.27):
 Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111):
 Ordonnance du 10 novembre 1993 concernant la surveillance des fondations et des institutions de prévoyance (Ordonnance sur les fondations;
-RSB 212.223.1)1):
+RSB 212.223.1)10):
 Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institutions de prévoyance (OSFI); RSB 212.223.1
 
 154.21
@@ -696,32 +696,23 @@ Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institu
 14.
 15.
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-6)
+11)
 
 12
 
 Ordonnance du 21 août 1985 concernant l'Ecole normale de pédagogie
 spécialisée pour la partie germanophone du canton de Berne (RSB
-430.210.511)1):
+430.210.511)11):
 Ordonnance du 28 mai 1986 sur les examens du brevet d'enseignement
 secondaire pour la partie de langue allemande du canton de Berne (RSB
-430.213.311)2):
+430.213.311)12):
 Ordonnance du 7 juillet 1982 sur la formation et les examens du brevet
 secondaire (RSB 430.213.321.1):
 Ordonnance du 22 novembre 1977 sur la formation, les examens et le
 brevet des maîtres de l'enseignement supérieur (OBES) (RSB
-430.214.11)3):
+430.214.11)13):
 Ordonnance du 16 septembre 1992 concernant la formation, les examens
-et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1)4):
+et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1)14):
 Ordonnance du 18 septembre 1974 sur la formation et les examens de
 maîtres et de spécialistes des sciences de l'éducation et de la formation
 (RSB 430.218.61):
@@ -730,20 +721,25 @@ conseillers en matière d'éducation – psychologues scolaires (RSB
 431.51):
 Ordonnance du 17 août 1988 concernant les examens ordinaires de maturité dans les gymnases du canton de Berne (RSB 433.351):
 Ordonnance du 15 août 1990 concernant les examens de diplôme dans
-les écoles cantonales du degré diplôme (RSB 433.520)5):
+les écoles cantonales du degré diplôme (RSB 433.520)15):
 Ordonnance du 14 décembre 1983 sur l'apprentissage (RSB 435.211):
 Ordonnance du 17 août 1988 concernant les examens extraordinaires de
 maturité dans le canton de Berne (RSB 436.722):
-Ordonnance du 23 avril 1986 sur la réclame extérieure et la réclame routière (RSB 722.51)6):
+Ordonnance du 23 avril 1986 sur la réclame extérieure et la réclame routière (RSB 722.51)16):
 
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
+12)
 Abrogée par la modification du 28. 6. 2006 de l'O sur la Haute école pédagogique germanophone (OHEP); RSB 436.911; ROB 06–77
+13)
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
+14)
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
+15)
 Abrogée, actuellement O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
+16)
 Abrogée au 31. 12. 2009, actuellement D concernant la procédure d'octroi du permis de
 construire (DPC); RSB 725.1
 
@@ -757,17 +753,17 @@ construire (DPC); RSB 725.1
 l'usage commun accru ou l'usage particulier des voies d'eau publiques
 (RSB 767.25):
 18. Ordonnance du 18 décembre 1985 sur les titres de médecin spécialiste
-(RSB 811.114)1):
+(RSB 811.114)17):
 19. Ordonnance du 10 août 1988 sur les techniciennes-dentistes et les techniciens-dentistes (RSB 811.132):
 20. Ordonnance du 5 septembre 1990 sur les chiropraticiens et les chiropraticiennes (RSB 811.21):
 21. Ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61):
 22. Ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
 811.67):
-23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre institution de soins aux malades (RSB 812.131.11)2):
+23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre institution de soins aux malades (RSB 812.131.11)18):
 24. Ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants
-(RSB 813.131)3):
+(RSB 813.131)19):
 25. Ordonnance d'introduction du 27 octobre 1993 de la loi fédérale sur le
-commerce des toxiques (RSB 813.151)4):
+commerce des toxiques (RSB 813.151)20):
 26. Ordonnance du 21 mars 1990 sur les pharmacies publiques et privées
 ainsi que les pharmacies d'hôpitaux (Ordonnance sur les pharmacies)
 (RSB 813.41):
@@ -779,19 +775,18 @@ sur les denrées alimentaires (OiLDA) (RSB 817.0):
 30. Ordonnance du 19 mai 1993 sur l'exploitation de distributeurs automatiques de marchandises et de prestations de services (Ordonnance sur
 les distributeurs automatiques; RSB 817.015):
 31. Ordonnance du 10 mars 1993 sur les emballages pour boissons (OCEB)
-(RSB 817.016)5):
-1)
-2)
-3)
-
-4)
+(RSB 817.016)21):
+17)
 
 Abrogée le 18. 9. 2002; ROB 02–62
 Abrogée, actuellement O du 23. 10. 2013 sur les soins hospitaliers (OSH); RSB 812.112
 Abrogée par O du 20. 6. 2012 portant introduction de la législation fédérale sur les stupéfiants
 (OiLStup); RSB 813.131
+20)
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
+18)
+19)
 
 154.21
 
@@ -799,13 +794,13 @@ Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les 
 
 32. Ordonnance du 1er décembre 1982 sur le commerce des vins (RSB
 817.421):
-33. Ordonnance du 16 mai 1990 relative à l'étude d'impact sur l'environnement (OCEIE) (RSB 820.111)1):
-34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121)2):
+33. Ordonnance du 16 mai 1990 relative à l'étude d'impact sur l'environnement (OCEIE) (RSB 820.111)22):
+34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121)23):
 35. Ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM; RSB 820.131):
 36. Ordonnance du 23 mai 1990 d'exécution de la loi sur la protection de l'air
 (OCPAIR) (RSB 823.111):
 37. Ordonnance du 16 mai 1990 sur la protection contre le bruit (OCPB) (RSB
-824.761)3):
+824.761)24):
 38. Ordonnance du 4 juillet 1990 sur la protection du sol (OPS) (RSB
 825.111):
 39. Ordonnance d'exécution du 22 décembre 1982 de l'ordonnance fédérale
@@ -818,30 +813,27 @@ sur les épizooties (RSB 916.51):
 42. ACE du 2 décembre 1960 concernant les taxes pour commerce de bétail
 (RSB 916.761):
 43. Ordonnance du 24 avril 1985 portant introduction de la législation fédérale
-sur la protection des animaux (RSB 916.812)4):
+sur la protection des animaux (RSB 916.812)25):
 44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
-et des oiseaux (RSB 922.111)5):
-45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)6):
+et des oiseaux (RSB 922.111)26):
+45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)27):
 
-5)
-
-1)
-
-2)
-
-3)
-4)
-5)
-6)
+21)
 
 Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB 02–75
+22)
 Abrogée par O du 14. 10. 2009 relative à l'étude d'impact sur l'environnement (OCEIE); RSB
 820.111
+23)
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
+24)
 Abrogée par O cantonale du 14. 10. 2009 sur la protection contre le bruit (OCPB); RSB 824.761
+25)
 Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+26)
 Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+27)
 Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 
 15
@@ -849,7 +841,7 @@ Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 154.21
 
 46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
-chasseurs (RSB 922.25)7) :
+chasseurs (RSB 922.25)28) :
 47. Ordonnance du 17 mai 1977 sur la pêche professionnelle (RSB 923.21):
 48. Ordonnance du 23 décembre 1981 concernant les guides de montagne
 (RSB 935.221):
@@ -859,7 +851,7 @@ chasseurs (RSB 922.25)7) :
 sur la projection des films (RSB 935.411):
 51. Ordonnance du 30 mai 1990 sur les appareils de jeu (RSB 935.551):
 52. Ordonnance du 19 décembre 1990 sur les opticiens et les opticiennes
-(RSB 935.981.1)6):
+(RSB 935.981.1)29):
 53. Ordonnance du 30 juillet 1968 concernat l'exercice du métier de nettoyeur
 d'onglons (RSB 935.991.1):
 54. Ordonnance du 19 mai 1993 sur l'industrie ambulante (RSB 935.993.4):
@@ -880,8 +872,8 @@ Les textes suivants sont abrogés:
 4.
 5.
 
-7)
-6)
+28)
+29)
 
 Ordonnance du 9 septembre 1992 fixant les émoluments de la Chancellerie d'Etat (RSB 154.210)
 Ordonnance du 17 juin 1992 fixant les émoluments de la Direction de
@@ -2566,8 +2558,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -3045,6 +3037,12 @@ Annexe 05A
 
 Annexe 05B
 
+19.06.2024
+
+01.08.2024
+
+Annexe 07
+
 introduit
 Contenu modifié
 Contenu modifié
@@ -3062,8 +3060,10 @@ Titre et contenu
 modifiés
 Titre et contenu
 modifiés
+Contenu modifié
 
 24-019
+24-034
 
 29
 
@@ -3748,9 +3748,9 @@ Annexe 02C
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2002
-01.01.2001
 01.08.2001
+01.01.2001
+01.01.2002
 01.09.2002
 01.01.2003
 01.01.2004
@@ -4873,7 +4873,7 @@ Entrée en vigueur
 
 Annexe 07
 Annexe 07
-Annexe 08
+Annexe 07
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4904,6 +4904,7 @@ Annexe 08
 
 24.11.2021
 20.03.2024
+19.06.2024
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4931,10 +4932,10 @@ Annexe 08
 29.10.2014
 05.11.2014
 21.10.2015
-11.11.2015
 
 01.01.2022
 01.04.2024
+01.08.2024
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4961,7 +4962,6 @@ Annexe 08
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2016
 01.01.2016
 
 Modification
@@ -5028,6 +5028,7 @@ Contenu modifié
 19-062
 21-116
 24-015
+24-034
 97-75
 98-7
 98-45
@@ -5055,7 +5056,6 @@ Contenu modifié
 14-101
 14-109
 15-82
-15-95
 
 154.21
 
@@ -5067,6 +5067,7 @@ Décision
 
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -5083,6 +5084,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+11.11.2015
 23.10.2019
 30.10.2019
 25.10.1995
@@ -5102,6 +5104,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.01.2016
 01.01.2020
 01.01.2020
 01.01.1996
@@ -5124,6 +5127,7 @@ Modification
 
 Référence ROB
 
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -5142,6 +5146,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+15-95
 19-062
 19-065
 95-101
@@ -10009,9 +10014,9 @@ selon le temps requis
 
 154.21-A7
 
-Annexe 7: Emoluments de la Direction de l'instruction publique et de la
+Annexe 7: Émoluments de la Direction de l'instruction publique et de la
 culture
-(état au 01.04.2024)
+(état au 01.08.2024)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
@@ -10073,7 +10078,7 @@ Ecoles moyennes, réprimande écrite
 Ecoles de maturité professionnelle pour les professionnels qualifiés
 Inscription
 …
-Duplicata de diplômes et de certificats
+Duplicata et délivrance de nouveaux diplômes et certificats
 Inscription à la procédure d’obtention du diplôme professionnel pour adultes
 Ecoles professionnelles, réprimande écrite
 Procédure d'admission à l'École d'Arts Visuels Berne et Bienne
@@ -10106,54 +10111,49 @@ de 600 à 2400
 2
 
 154.21-A7
-Points
+3.7.4 Classes professionnelles de médias et design
+Procédure d’admission pour les formations transitoires ; coûts pour le test
 3.7a
+linguistique selon le CECR 1
 3.8
-3.8.1
-3.8.2
+Filières de formation professionnelle supérieure
+3.8.1 Inscription
+3.8.2 Examen de diplôme
 3.9
-3.9.1
-3.9.2
+Passerelle maturité professionnelle – haute école universitaire
+3.9.1 Inscription
+3.9.2 Examen final
+Inscription aux cours préparatoires donnant accès aux filières de hautes
+écoles spécialisées dans les domaines de la technique et des technologies
 3.10
-
+de l'information, de l'architecture ainsi que de la construction et de la planification
+Orientation scolaire et professionnelle; centres d'orientation professionnelle,
 3.11
+rappels
 4.
+…
 5.
+Office de la culture
 5.1
+Cession de droits de reproduction à des fins non scientifiques, par photo
+Consultation du service de documentation à des fins non scientifiques (tarif
 5.2
+horaire)
 5.3
-5.4
-
+Sommations et rappels à partir de la 2e fois
+Traitement des demandes préalables, rapports techniques, rapports offi5.4
+ciels, autorisations dans les domaines de l’archéologie et de la conservation
+des monuments historiques
+Traitement des demandes préalables, rapports techniques, rapports officiels, autorisations dans les domaines de l’archéologie et de la conservation
 5.5
+des monuments historiques lorsqu’ils nécessitent un investissement important (plus d’une demi-journée de travail)
 
 1
 
-Procédure d’admission pour les formations transitoires ; coûts pour le test
-linguistique selon le CECR 1
-Filières de formation professionnelle supérieure
-Inscription
-Examen de diplôme
-Passerelle maturité professionnelle – haute école universitaire
-Inscription
-Examen final
-Inscription aux cours préparatoires donnant accès aux filières de hautes
-écoles spécialisées dans les domaines de la technique et des technologies
-de l'information, de l'architecture ainsi que de la construction et de la planification
-Orientation scolaire et professionnelle; centres d'orientation professionnelle,
-rappels
-…
-Office de la culture
-Cession de droits de reproduction à des fins non scientifiques, par photo
-Consultation du service de documentation à des fins non scientifiques (tarif
-horaire)
-Sommations et rappels à partir de la 2e fois
-Traitement des demandes préalables, rapports techniques, rapports officiels, autorisations dans les domaines de l’archéologie et de la conservation
-des monuments historiques
-Traitement des demandes préalables, rapports techniques, rapports officiels, autorisations dans les domaines de l’archéologie et de la conservation
-des monuments historiques lorsqu’ils nécessitent un investissement important (plus d’une demi-journée de travail)
-
 Cadre européen commun de référence pour les langues
 
+Points
+150
 Selon le montant facturé
 
 150

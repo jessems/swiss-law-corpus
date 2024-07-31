@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239670/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.06.2024)
+vom 22.02.1995 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -164,7 +164,7 @@ Post- und Telefongebühren.
 Art. 11
 2 Besondere Dienstleistungen
 1
-Besondere Dienstleistungen im Sinn von Artikel 42 Absatz 2 des Finanzhaushaltgesetzes1), die zusätzlich verrechnet werden, sind insbesondere Gutachten
+Besondere Dienstleistungen im Sinn von Artikel 42 Absatz 2 des Finanzhaushaltgesetzes3), die zusätzlich verrechnet werden, sind insbesondere Gutachten
 und Untersuchungen von Dritten und dergleichen sowie besondere Auslagen
 für Spesen, Material und Geräte.
 Art. 12
@@ -204,7 +204,7 @@ Enthalten diese Verordnung, ihre Anhänge oder die übrige Gesetzgebung für
 ein Verwaltungsverfahren keinen Tarif, so kommt die Gebühr nach Zeitaufwand
 zur Anwendung.
 
-1)
+3)
 
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0
@@ -239,20 +239,20 @@ Gutheissung zahlreicher und schwieriger Einsprachen, wird von den Gemeinden und 
 3
 
 Für die Vorprüfung von Gemeindeerlassen nach Artikel 55 Absatz 2 des
-Gemeindegesetzes vom 16. März 1998 (GG)1) wird eine Gebühr nach Zeitaufwand erhoben. *
+Gemeindegesetzes vom 16. März 1998 (GG)4) wird eine Gebühr nach Zeitaufwand erhoben. *
 Art. 18
 Umweltverträglichkeitsprüfung
 1
 Die Gebühr für die Mitwirkung kantonaler Behörden bei Umweltverträglichkeitsprüfungen berechnet sich nach Zeitaufwand.
 Art. 18a * Leitverfahren nach Koordinationsgesetz und Baubewilligungen
 1
-Die Leitbehörde nach Koordinationsgesetz vom 21. März 1994 (KoG) 2) und
+Die Leitbehörde nach Koordinationsgesetz vom 21. März 1994 (KoG) 5) und
 die Baubewilligungsbehörde erheben zusätzlich zur Pauschalgebühr (Art. 10)
 die ihr in Rechnung gestellten Gebühren für Amts- und Fachberichte sowie für
 weitere zusammen mit dem Gesamtentscheid bzw. der Baubewilligung zu eröffnende Verfügungen.
 
-1)
-2)
+4)
+5)
 
 BSG 170.11
 BSG 724.1
@@ -564,7 +564,7 @@ Art. 30
 Zugang zu Informationen *
 1
 Das Verfahren gemäss Artikel 30 des Gesetzes vom 2. November 1993 über
-die Information und die Medienförderung (IMG)1) um Zugang zu Informationen
+die Information und die Medienförderung (IMG)6) um Zugang zu Informationen
 ist grundsätzlich gebührenfrei. *
 2
 
@@ -584,18 +584,18 @@ Art. 32 *
 2 gemäss Art. 21 Datenschutzgesetz
 1
 Auskünfte und Dateneinsicht gemäss Artikel 21 des Datenschutzgesetzes
-vom 19. Februar 1986 (KDSG)2) sind gebührenfrei.
+vom 19. Februar 1986 (KDSG)7) sind gebührenfrei.
 Art. 33
 3 gemäss Art. 23 f. Datenschutzgesetz
 1
-Gutheissende Verfügungen gemäss Art. 23 und 24 Datenschutzgesetz3) sind
+Gutheissende Verfügungen gemäss Art. 23 und 24 Datenschutzgesetz8) sind
 grundsätzlich gebührenfrei.
 2
 
 Hat die ersuchende Person zur widerrechtlichen Bearbeitung Anlass gegeben, so wird eine Bearbeitungsgebühr von 30 bis 200 Taxpunkten erhoben.
-1)
-2)
-3)
+6)
+7)
+8)
 
 BSG 107.1
 BSG 152.04
@@ -647,9 +647,9 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-1)
+9)
 
-Verordnung vom 3. März 1982 über die Zulassung ausländischer Erwerbstätiger1):
+Verordnung vom 3. März 1982 über die Zulassung ausländischer Erwerbstätiger9):
 Gemeindeverordnung vom 30. November 1977 (BSG 170.111):
 
 Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
@@ -668,67 +668,61 @@ Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
 13.
 14.
 
-2)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-7)
-
-8)
+10)
 
 12
 
-Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung2)):
+Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung10)):
 Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar
-für den deutschsprachigen Teil des Kantons Bern2):
+für den deutschsprachigen Teil des Kantons Bern11):
 Verordnung vom 28. Mai 1986 über die Sekundarlehrer/innenprüfungen
-im deutschsprachigen Teil des Kantons Bern3):
+im deutschsprachigen Teil des Kantons Bern12):
 Verordnung vom 7. Juli 1982 über die Ausbildung und die Prüfungen von
 Sekundarlehrern im französischsprachigen Teil des Kantons Bern (BSG
 430.213.321.1):
 Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und
-Diplomierung von Kandidaten des Höheren Lehramtes (VHL)4):
+Diplomierung von Kandidaten des Höheren Lehramtes (VHL)13):
 Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
-Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 5):
+Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 14):
 Verordnung vom 18. September 1974 über die Ausbildung und Prüfung
-von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 6):
-Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen7):
+von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 15):
+Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen16):
 Verordnung vom 17. August 1988 über die ordentlichen Maturitätsprüfungen an den Gymnasien des Kantons Bern (BSG 433.351):
-Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen8):
+Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen17):
 Verordnung vom 14. Dezember 1983 über die Berufslehre (BSG
 435.211):
 Verordnung vom 17. August 1988 über die ausserordentlichen Maturitätsprüfungen des Kantons Bern (gültig bis 31. 12. 1998):
 
 Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BSG 212.223.1
+11)
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule;
 BSG 436.911
+12)
 Aufgehoben durch Änderung vom 28. 6. 2006 der V über die deutschsprachige Pädagogische
 Hochschule, BSG 436.911; BAG 06–77
+13)
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
 BSG 436.911
+14)
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
 BSG 436.911
+15)
 gültig bis 31. 12. 2003 BAG 00–52
+16)
 Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie, BSG 431.51
+17)
 Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
 
 13
 
 154.21
 
-15. Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 1):
+15. Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 18):
 16. Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
 17. Verordnung vom 24. Oktober 1990 über die Erhebung von Abgaben bei
 gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen
 Gewässern (BSG 767.25):
-18. Verordnung vom 18. Dezember 1985 über die Spezialarzttitel 2):
+18. Verordnung vom 18. Dezember 1985 über die Spezialarzttitel 19):
 19. Verordnung vom 10. August 1988 über die Zahntechnikerinnen und die
 Zahntechniker (BSG 811.132):
 20. Verordnung vom 5. September 1990 über die Chiropraktorinnen und die
@@ -737,9 +731,9 @@ Chiropraktoren (BSG 811.21):
 22. Verordnung vom 14. September 1988 über die Psychotherapeutinnen und
 die Psychotherapeuten (BSG 811.67):
 23. Verordnung vom 2. Oktober 1985 über die Bewilligung zur Führung eines
-Privatspitals oder einer anderen Krankenpflegeeinrichtung 3) :
-24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)4):
-25. Einführungsverordnung vom 27. Oktober 1993 zum eidgenössischen Giftgesetz (EV GiftG) 5):
+Privatspitals oder einer anderen Krankenpflegeeinrichtung 20) :
+24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)21):
+25. Einführungsverordnung vom 27. Oktober 1993 zum eidgenössischen Giftgesetz (EV GiftG) 22):
 26. Verordnung vom 21. März 1990 über die öffentlichen und die privaten
 Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 813.41):
@@ -748,26 +742,24 @@ Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 815.171):
 29. Einführungsverordnung vom 21. September 1994 zum eidgenössischen
 Lebensmittelgesetz (EV LMG) (BSG 817.0):
-30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten (Automatenverordnung)6):
-31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV)7):
-1)
-2)
-3)
-4)
-
-5)
-
-6)
-7)
+30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten (Automatenverordnung)23):
+31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV)24):
+18)
 
 Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
 Aufgehoben per 1. 12. 2002 durch BAG 02–62
+20)
 Aufgehoben, jetzt Spitalversorgungsverordnung vom 23. 10. 2013; BSG 812.112
+21)
 Aufgehoben durch EinführungsV vom 20. 6. 2012 zur eidgenössischen Betäubungsmittelgesetzgebung, BSG 813.131
+22)
 Aufgehoben durch EinführungsV vom 24. 5. 2006 zur eidgenössischen Chemikaliengesetzgebung, BSG 813.151
+23)
 Aufgehoben durch V vom 24. 1. 2007 über Handel und Gewerbe, BSG 930.11
+24)
 Aufgehoben durch Änderung vom 23. 10. 2002 der Organisationsverordnung GEF, BSG
 152.221.121, BAG 02–75
+19)
 
 154.21
 
@@ -776,12 +768,12 @@ Aufgehoben durch Änderung vom 23. 10. 2002 der Organisationsverordnung GEF, BSG
 32. Verordnung vom 1. Dezember 1982 über den Handel mit Wein (BSG
 817.421):
 33. Verordnung vom 16. Mai 1990 über die Umweltverträglichkeitsprüfung
-(KPUPV)1):
-34. Stoffverordnung vom 16. Mai 1990 2):
+(KPUPV)25):
+34. Stoffverordnung vom 16. Mai 1990 26):
 35. Einführungsverordnung vom 22. September 1993 zur eidgenössischen
 Störfallverordnung (EV StFV) (BSG 820.131):
 36. Verordnung vom 23. Mai 1990 über den Vollzug des Gesetzes zur Reinhaltung der Luft (LHV) (BSG 823.111):
-37. Lärmschutz-Verordnung (KLSV) vom 16. Mai 1990 3):
+37. Lärmschutz-Verordnung (KLSV) vom 16. Mai 1990 27):
 38. Bodenschutzverordnung (BSV) vom 4. Juli 1990 (BSG 825.111):
 39. Verordnung vom 22. Dezember 1982 über den Vollzug der eidgenössischen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen
 Motorfahrzeugführer (BSG 832.521):
@@ -789,42 +781,41 @@ Motorfahrzeugführer (BSG 832.521):
 von Betagten und Behinderten in Heimen und Familien (BSG 862.51):
 41. Verordnung vom 25. November 1981 über den Vollzug der Bundesgesetzgebung über die Tierseuchenbekämpfung (BSG 916.51):
 42. Beschluss vom 2. Dezember 1960 des Regierungsrates betreffend Viehhandelsgebühren (BSG 916.761):
-43. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung 4):
-44. Verordnung vom 25. März 1992 über Jagd-, Wild- und Vogelschutz 5)
-45. Verordnung vom 4. Juni 1975 über die Eignungsprüfung für Jäger 6):
-46. Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger 7):
+43. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung 28):
+44. Verordnung vom 25. März 1992 über Jagd-, Wild- und Vogelschutz 29)
+45. Verordnung vom 4. Juni 1975 über die Eignungsprüfung für Jäger 30):
+46. Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger 31):
 47. Berufsfischereiverordnung vom 17. Mai 1977 (BSG 923.21):
-48. Verordnung vom 23. Dezember 1981 über die Bergführer8):
+48. Verordnung vom 23. Dezember 1981 über die Bergführer32):
 49. Skilehrerverordnung vom 25. Juni 1986 (BSG 935.222):
 50. Vollziehungsverordnung vom 7. März 1967 zum Gesetz vom 17. April
-1966 über die Vorführung von Filmen 9)
+1966 über die Vorführung von Filmen 33)
 51. Spielapparateverordnung vom 30. Mai 1990 (BSG 935.551):
-1)
-2)
-
-3)
-4)
-5)
-6)
-7)
-8)
-9)
+25)
 
 Aufgehoben durch V vom 14. 10. 2009 über die Umweltverträglichkeitsprüfung, BSG 820.111
 Aufgehoben durch EinführungsV vom 24. 5. 2006 zur eidgenössischen Chemikaliengesetzgebung, BSG 813.151
+27)
 Aufgehoben durch Kantonale Lärmschutzverordnung vom 14. 10. 2009 , BSG 824.761
+28)
 Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
+29)
 Aufgehoben durch Jagdverordnung vom 26. 2. 2003; BSG 922.111
+30)
 Aufgehoben durch Jagdverordnung vom 26. 2. 2003; BSG 922.111
+31)
 Aufgehoben durch Jagdverordnung vom 26. 2. 2003; BSG 922.111
+32)
 Aufgehoben durch V vom 24. 1. 2007 über Handel und Gewerbe, BSG 930.11
+33)
 Aufgehoben durch BAG 03–121
+26)
 
 15
 
 154.21
 
-52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 7):
+52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 34):
 53. Verordnung vom 30. Juli 1968 über die Ausübung des KlauenpflegerGewerbes (BSG 935.991.1):
 54. Verordnung vom 19. Mai 1993 über das Wandergewerbe (BSG
 935.993.4):
@@ -832,7 +823,7 @@ Aufgehoben durch BAG 03–121
 56. Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen
 (BSG 941.11):
 57. Vollziehungsverordnung vom 28. Februar 1961 zum Konkordat über den
-Handel mit Waffen und Munition vom 20. Juli 19448):
+Handel mit Waffen und Munition vom 20. Juli 194435):
 Art. 38
 Aufhebung von Erlassen
 1
@@ -852,11 +843,10 @@ Verordnung vom 9. September 1992 über die Gebühren der Staatskanzlei
 der Baudirektion (BSG 154.219)
 10. Verordnung vom 13. März 1991 über die Gebühren der Direktion für Verkehr, Energie und Wasser (BSG 154.220)
 
-7)
-
-8)
+34)
 
 Aufgehoben durch Änderung vom 26. 10. 2005 der V über die beruflichen Tätigkeiten im Ge sundheitswesen, BSG 811.111; BAG 05–124
+35)
 Aufgehoben, jetzt V vom 15. 12. 2004 über den Vollzug des eidg. Waffenrechts; BSG 943.511.1
 
 154.21
@@ -2485,8 +2475,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2962,6 +2952,12 @@ Anhang 05A
 
 Anhang 05B
 
+19.06.2024
+
+01.08.2024
+
+Anhang 07
+
 Änderung
 Inhalt geändert
 Inhalt geändert
@@ -2985,6 +2981,7 @@ Name und Inhalt
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-040
@@ -3006,6 +3003,7 @@ BAG-Fundstelle
 24-015
 24-019
 24-019
+24-034
 
 154.21
 
@@ -3658,9 +3656,9 @@ Anhang 02B
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2002
-01.01.2001
 01.08.2001
+01.01.2001
+01.01.2002
 01.09.2002
 01.01.2003
 01.01.2004
@@ -4793,7 +4791,7 @@ Inkrafttreten
 
 Anhang 07
 Anhang 07
-Anhang 08
+Anhang 07
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4819,6 +4817,7 @@ Anhang 08
 
 24.11.2021
 20.03.2024
+19.06.2024
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4841,10 +4840,10 @@ Anhang 08
 25.01.2012
 17.10.2012
 04.09.2013
-18.09.2013
 
 01.01.2022
 01.04.2024
+01.08.2024
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4866,7 +4865,6 @@ Anhang 08
 01.01.2012
 01.04.2012
 01.01.2013
-01.01.2014
 01.01.2014
 
 Änderung
@@ -4938,6 +4936,7 @@ BAG-Fundstelle
 19-062
 21-116
 24-015
+24-034
 97-75
 98-7
 98-45
@@ -4960,10 +4959,10 @@ BAG-Fundstelle
 12-22
 12-86
 13-72
-13-80
 
 37
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4989,6 +4988,7 @@ Anhang 10
 
 154.21
 Beschluss
+18.09.2013
 29.10.2014
 29.10.2014
 05.11.2014
@@ -5013,6 +5013,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2014
 01.01.2015
 01.01.2015
 01.01.2015
@@ -5042,6 +5043,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -5061,6 +5063,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+13-80
 14-100
 14-101
 14-109
@@ -9424,7 +9427,7 @@ nach Zeitaufwand
 154.21-A7
 
 Anhang 7: Gebührentarif der Bildungs- und Kulturdirektion
-(Stand 01.04.2024)
+(Stand 01.08.2024)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -9459,6 +9462,7 @@ Taxpunkte
 3.7.1
 3.7.2
 3.7.3
+3.7.4
 
 Generalsekretariat
 Kirchlich-theologische Maturitätsprüfung
@@ -9484,13 +9488,14 @@ Mittelschulen, schriftlicher Verweis
 Berufsmaturitätsschulen für gelernte Berufsleute
 Einschreibung
 …
-Duplikate von Diplomen und Ausweisen
+Duplikate und Neuausstellungen von Diplomen und Ausweisen
 Einschreibung Verfahren Berufsabschluss für Erwachsene
 Berufsfachschulen, schriftlicher Verweis
 Aufnahmeverfahren Schule für Gestaltung Bern und Biel
 Vorbereitungskurse Gestalten
 Fachklassen Keramikdesign
 Fachklassen Grafik
+Fachklassen Médias et design
 
 200
 20
@@ -9510,6 +9515,7 @@ Fachklassen Grafik
 50 bis 100
 90
 50 bis 100
+150
 150
 150
 150
