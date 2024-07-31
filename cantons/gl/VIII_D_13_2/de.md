@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2402/show_as_json"
+version: "2024-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Erg
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.01.2023)
+Vom 27.11.2007 (Stand 01.08.2024)
 
 Der Regierungsrat,
 
@@ -271,10 +271,10 @@ verordnet:
 
 ###### Art. A1-1a \* Stationäre Unterbringung im Hospiz \*
 
-<sup>1</sup> Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des Alters- und Pflegeheims Salem sind:
+<sup>1</sup> Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des Alters- und Pflegeheims Salem für die Zeit vom 1. August bis Ende 2024 betragen: \*
 
-- a. Pension
-- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV)
+- a. \* Pension
+- b. \* Betreuung, nicht kassenpflichtige Leistungen (N-KLV)
 - c. KLV (Pflege)
   -  Stufe 1
   -  Stufe 2
@@ -477,6 +477,9 @@ SBE X/6 414
 | 03.01.2023 | 01.01.2023 | Titel A2. | aufgehoben | SBE 2023 02 |
 | 03.01.2023 | 01.01.2023 | Art. A2-1 | aufgehoben | SBE 2023 02 |
 | 03.01.2023 | 01.01.2023 | Art. A2-2 | aufgehoben | SBE 2023 02 |
+| 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1 | geändert | SBE 2024 16 |
+| 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, a. | geändert | SBE 2024 16 |
+| 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, b. | geändert | SBE 2024 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -625,6 +628,9 @@ SBE X/6 414
 | Art. A1-1 Abs. 2, 3. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-1a | 02.07.2020 | 01.08.2020 | eingefügt | SBE 2020 24 |
 | Art. A1-1a | 03.01.2023 | 01.01.2023 | Sachüberschrift geänd. | SBE 2023 02 |
+| Art. A1-1a Abs. 1 | 04.07.2024 | 01.08.2024 | geändert | SBE 2024 16 |
+| Art. A1-1a Abs. 1, a. | 04.07.2024 | 01.08.2024 | geändert | SBE 2024 16 |
+| Art. A1-1a Abs. 1, b. | 04.07.2024 | 01.08.2024 | geändert | SBE 2024 16 |
 | Art. A1-1a Abs. 1, c., 1. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-1a Abs. 1, c., 1. | 03.01.2023 | 01.01.2023 | geändert | SBE 2023 02 |
 | Art. A1-1a Abs. 1, c., 2. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
