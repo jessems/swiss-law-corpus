@@ -4,8 +4,8 @@ sr: "742.140.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/108"
 title: "Decreto federale del 21 giugno 2013 concernente la fase di ampliamento 2025 dell'infrastruttura ferroviaria"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/108/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-108-20160101-it-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/108/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2015-108-20240801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Decreto federale<br>concernente la fase di ampliamento 2025<br>dell’infrastruttura ferroviaria
 
-del 21 giugno 2013 (Stato 1° gennaio 2016)
+del 21 giugno 2013 (Stato 1° agosto 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -33,7 +33,7 @@ Tale fase comprende le seguenti misure:
 - b. nodo di Ginevra: potenziamento delle capacità;
 - c. Losanna–Berna: misure di accelerazione;
 - d. Ligerz–Twann: potenziamento delle capacità;
-- e. Basilea-Est (1<sup>a</sup> tappa), Ergolztal: potenziamento delle capacità; Pratteln: separazione dei flussi di traffico;
+- e.[^3] Basilea-Est (1<sup>a</sup> tappa), Ergolztal: potenziamento delle capacità; Pratteln: proseguimento della pianificazione della separazione dei flussi di traffico;
 - f. nodo di Berna: potenziamento delle capacità;
 - g. Gümligen–Münsigen: potenziamento delle capacità;
 - h. Berna–Lucerna: aumento delle prestazioni;
@@ -68,13 +68,14 @@ Le misure vanno realizzate entro il 31 dicembre 2025. Il Consiglio federale può
 
 <sup>1</sup> Il presente decreto sottostà a referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale pubblica il presente decreto nel Foglio federale contemporaneamente alla legge federale del 21 giugno 2013[^3] concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria.
+<sup>2</sup> Il Consiglio federale pubblica il presente decreto nel Foglio federale contemporaneamente alla legge federale del 21 giugno 2013[^4] concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria.
 
 <sup>3</sup> Il presente decreto entra in vigore contemporaneamente alla legge federale del 21 giugno 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^4]
+Data dell’entrata in vigore: 1° gennaio 2016[^5]
 
 [^1]: RU 2015 665 RS 742.101
 [^2]: FF 2012 1283
-[^3]: RU 2015 651
-[^4]: DCF del 2 giu. 2014 (FF 2014 3507).
+[^3]: Nuovo testo giusta il n. I 1 del DF del 15 mar. 2024, in vigore dal 1° ago. 2024 (RU 2024 338; FF 2023 2061).
+[^4]: RU 2015 651
+[^5]: DCF del 2 giu. 2014 (FF 2014 3507).

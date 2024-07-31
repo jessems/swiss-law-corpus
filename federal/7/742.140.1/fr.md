@@ -4,8 +4,8 @@ sr: "742.140.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/108"
 title: "Arrêté fédéral du 21 juin 2013 sur l'étape d'aménagement 2025 de l'infrastructure ferroviaire"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/108/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-108-20160101-fr-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/108/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-108-20240801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Arrêté fédéral<br>sur l’étape d’aménagement 2025<br>de l’infrastructure ferroviaire
 
-du 21 juin 2013 (Etat le 1<sup>er</sup> janvier 2016)
+du 21 juin 2013 (État le 1<sup>er</sup> août 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -33,7 +33,7 @@ Elle comprend les mesures suivantes:
 - b. nœud de Genève: extension de capacité;
 - c. Lausanne–Berne: mesures d’accélération;
 - d. Gléresse–Douanne: extension de capacité;
-- e. Bâle Est (1<sup>re</sup> étape), Ergolztal: extension de capacité; Pratteln: désenchevêtrement;
+- e.[^3] Basel Est (1<sup>re</sup> étape), Ergolztal: extension de capacité; Pratteln: poursuite de la planification du désenchevêtrement;
 - f. nœud de Berne: extension de capacité;
 - g. Gümligen–Münsingen: extension de capacité;
 - h. Berne–Lucerne: augmentation des prestations;
@@ -68,13 +68,14 @@ Les mesures prévues doivent être réalisées d’ici au 31 décembre 2025. Le 
 
 <sup>1</sup> Le présent arrêté est sujet au référendum.
 
-<sup>2</sup> Il est publié dans la Feuille fédérale en même temps que la loi fédérale du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire[^3].
+<sup>2</sup> Il est publié dans la Feuille fédérale en même temps que la loi fédérale du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire[^4].
 
 <sup>3</sup> Il entre en vigueur en même temps que la loi fédérale du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janv. 2016[^4]
+Date de l’entrée en vigueur: 1<sup>er</sup> janv. 2016[^5]
 
 [^1]: RS 742.101
 [^2]: FF 2012 1371
-[^3]: RO 2015 651
-[^4]: ACF du 2 juin 2014 (FF 2014 3953)
+[^3]: Nouvelle teneur selon le ch. I 1 de l’AF du 15 mars 2024, en vigueur depuis le 1er août 2024 (RO 2024 338; FF 2023 2061).
+[^4]: RO 2015 651
+[^5]: ACF du 2 juin 2014 (FF 2014 3953)
