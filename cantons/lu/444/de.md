@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/237051/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. August 2023)
+vom 2. Juli 2013 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -210,54 +210,55 @@ Grundbildung absolviert werden. *
 2 Aufnahmevoraussetzungen und -verfahren
 § 12
 
-Aufnahme in schulisch organisierte und in lehrbegleitende Angebote
-Die Aufnahme in ein schulisch organisiertes oder in ein lehrbegleitendes Angebot setzt
-ein bestandenes Aufnahmeverfahren voraus.
+Aufnahme in ein schulisch organisiertes Angebot *
+Die Aufnahme in ein schulisch organisiertes Angebot setzt ein bestandenes Aufnahmeverfahren voraus. *
 1
 
 1bis
 
-Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2bis–4bis, *
-a. * im getrennt geführten Sekundarschulmodell das Erzielen von mindestens drei
-Zeugnisnoten von mindestens 4,5 und maximal einer Zeugnisnote von mindestens
-4 in allen Niveaufächern im Niveau A und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
-b. * im kooperativen und im integriert geführten Sekundarschulmodell das Erzielen einer Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A, einer Zeugnisnote von mindesten 4,5 in einem Niveaufach im Niveau B
-und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen
-Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
-bbis. * das Erzielen mindestens je der Zeugnisnote 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzzeitgymnasiums im laufenden oder im
-vorangegangenen Schuljahr oder
-c.
-das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+Voraussetzung für die definitive Aufnahme in das erste Semester ist, unter Vorbehalt
+der Absätze 2bis–4bis, *
+a. * das Erzielen der Zeugnisnoten gemäss § 12b im zweiten Semester der 2. Klasse
+und im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+b. * das Erzielen der Zeugnisnoten gemäss § 12b im zweiten Semester der 2. Klasse
+und im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
+bbis. * das Erzielen der Zeugnisnoten gemäss § 12b im letzten Semester einer öffentlichen Sekundarschule vor Eintritt in ein Kurzzeitgymnasium und im ersten Semester der 1. Klasse eines Kurzzeitgymnasiums oder
+c. * das Bestehen der Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik und das Erzielen der Zeugnisnoten gemäss § 12b im ersten
+Semester der 3. Klasse einer öffentlichen Sekundarschule oder eines Langzeitgymnasiums oder in der 1. Klasse eines Kurzzeitgymnasiums.
 
 Nr. 444
 
 5
 
+1ter
+
+Die Aufnahme erfolgt provisorisch, wenn in den Fällen nach Absatz 1bisa–bbis die
+Zeugnisnoten jeweils nur im ersten von beiden Semestern erreicht werden oder im Fall
+nach Absatz 1bisc nach dem Bestehen der Aufnahmeprüfung die Zeugnisnoten im folgenden Semester nicht erreicht werden. Provisorisch aufgenommene Lernende müssen am
+Ende des ersten Semesters die Voraussetzungen von § 15 Absatz 1 erfüllen. Ansonsten
+werden sie vom Angebot ausgeschlossen. *
 2
 
-Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
+Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans
+der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung. *
 2bis
 
-In schulisch organisierte Angebote wird nur aufgenommen, wer zu Beginn des ersten
-Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
+Aufgenommen wird nur, wer zu Beginn des ersten Schuljahres das 18. Altersjahr
+noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
 3
 
-Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Die ersten zwei Semester nach
-Aufnahme in ein schulisch organisiertes Angebot gelten als Probezeit. Lernende werden
-definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von
-§ 17 erfüllt sind. *
+Die Aufnahme in die Fachklasse Grafik setzt zudem ein bestandenes gestalterisches
+Aufnahmeverfahren voraus. Die Aufnahme ist provisorisch. Die definitive Aufnahme
+hängt vom Bestehen einer Eignungsabklärung ab, welche gegen Ende des zweiten Semesters des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen der Eignungsabklärung erfolgt der Ausschluss vom Angebot. Über Ausnahmen entscheidet die Schulleitung. *
 4
 
 Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer
-Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von
-Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel definitiv promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise
-Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das
-dritte Ausbildungsjahr erforderlich. *
+Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Zusätzlich ist der
+Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich. *
 4bis
 
 Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über
-eine gleichwertige Vorbildung voraus. Das erste Semester nach der Aufnahme gilt als
-Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des ersten Semesters die Voraussetzungen von § 17a erfüllt sind. *
+eine gleichwertige Vorbildung voraus. *
 5
 
 Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet
@@ -265,9 +266,65 @@ Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entsche
 einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
 6
 
-Die Aufnahme in das lehrbegleitende Angebot mit vorgezogenem Berufsmaturitätsunterricht setzt das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im
-ersten Semester der 2. Klasse einer öffentlichen Sekundarschule im laufenden Schuljahr
-voraus. *
+…*
+
+§ 12a *
+
+Aufnahme in ein lehrbegleitendes Angebot
+Die Aufnahme in ein lehrbegleitendes Angebot setzt ein bestandenes Aufnahmeverfahren voraus.
+1
+
+2
+
+Voraussetzung für die Aufnahme ist,
+a.
+das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+b.
+das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
+c.
+das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 1. Klasse eines Kurzzeitgymnasiums oder
+
+6
+
+Nr. 444
+
+d.
+
+das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+3
+Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans
+der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung.
+4
+
+Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus.
+5
+
+Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet
+über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach
+einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
+6
+
+Die Aufnahme in das lehrbegleitende Angebot mit vorgezogenem Berufsmaturitätsunterricht setzt das Erzielen der Zeugnisnoten für den Übertritt in ein Kurzzeitgymnasium
+im ersten Semester der 2. Klasse einer öffentlichen Sekundarschule im laufenden Schuljahr voraus.
+
+§ 12b * Zeugnisnoten für die Aufnahme in schulisch organisierte und lehrbegleitende Angebote
+Im getrennt geführten Sekundarschulmodell sind für die Aufnahme mindestens drei
+Zeugnisnoten von mindestens 4,5 und maximal eine Zeugnisnote von mindestens 4 in
+den Niveaufächern im Niveau A Voraussetzung.
+1
+
+2
+
+Im kooperativen und im integriert geführten Sekundarschulmodell sind für die Aufnahme eine Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus
+A und eine Zeugnisnote von mindestens 4,5 in einem Niveaufach im Niveau B Voraussetzung.
+3
+
+In allen Sekundarschulmodellen ist für die Aufnahme die Zeugnisnote von mindestens
+4,5 im Anforderungsniveau A/B im Fach Natur und Technik Voraussetzung.
+4
+
+Im Langzeit- und im Kurzzeitgymnasium ist in den Fächern Deutsch, Französisch,
+Englisch und Mathematik eine Zeugnisnote von mindestens 4,5 Voraussetzung.
 
 § 13
 
@@ -286,11 +343,10 @@ aus den Noten der beruflichen Grundbildung bis zum Ende des ersten Semesters
 des letzten Schuljahres errechnet, oder
 a.
 
-6
-
 Nr. 444
-
 c.
+
+7
 
 das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 2
@@ -346,9 +402,9 @@ c.
 nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
 1
 
-Nr. 444
+8
 
-7
+Nr. 444
 
 1bis
 
@@ -363,8 +419,9 @@ weitere Fächer als Promotionsfächer bestimmen. *
 3
 
 Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach
-die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über
-den Umfang der Wiederholung entscheidet die Schulleitung. *
+die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Die
+Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen
+und den Umfang der Wiederholung entscheidet die Schulleitung. *
 3bis
 
 Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive
@@ -384,7 +441,7 @@ b. * die Differenz der ungenügenden Noten zur Note 4 gesamthaft den Wert 2,5 ni
 übersteigt und
 c. * nicht mehr als drei Noten ungenügend sind.
 2
-Die Wiederholung des ersten Schuljahres ist nur in begründeten Ausnahmefällen möglich. Die Schulleitung entscheidet über die Ausnahmen. Im Übrigen gilt § 15.
+…*
 1
 
 § 17
@@ -405,9 +462,9 @@ Im Übrigen gilt § 15.
 SR 412.103.1
 SR 412.103.1
 
-8
-
 Nr. 444
+
+9
 
 § 17a *
 
@@ -465,9 +522,9 @@ In schulisch organisierten Angeboten entscheidet die Schulleitung nach den Vorga
 der Dienststelle Berufs- und Weiterbildung über den Zeitpunkt der Wiederholung. Diese
 Vorgaben können vorsehen, dass das Praktikum nicht vor der Wiederholung der schulischen Abschlussprüfungen absolviert werden kann und dass in bestimmten Fällen sämtliche Fächer beziehungsweise Module wiederholt werden müssen. *
 
-Nr. 444
+10
 
-9
+Nr. 444
 
 § 20
 
@@ -534,12 +591,11 @@ aufgehoben.
 SRL Nr. 430
 G 2006 143 (SRL Nr. 444)
 
-10
-
 Nr. 444
 
 § 24
 
+11
 Änderung von Erlassen
 
 Folgende Erlasse werden gemäss Anhang6 geändert:
@@ -568,9 +624,9 @@ mit den Erlassänderungen verzichtet.
 SRL Nr. 438
 SRL Nr. 432
 
-Nr. 444
+12
 
-11
+Nr. 444
 
 Änderungstabelle - nach Paragraf
 Element
@@ -593,17 +649,33 @@ Erlass
 § 11 Abs. 1, Tabelle, "II"
 § 11 Abs. 1, Tabelle, "III"
 § 11 Abs. 2
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 1bis
 § 12 Abs. 1bis
 § 12 Abs. 1bis, a.
+§ 12 Abs. 1bis, a.
+§ 12 Abs. 1bis, b.
 § 12 Abs. 1bis, b.
 § 12 Abs. 1bis, bbis.
+§ 12 Abs. 1bis, bbis.
+§ 12 Abs. 1bis, c.
+§ 12 Abs. 1ter
+§ 12 Abs. 2
+§ 12 Abs. 2bis
 § 12 Abs. 2bis
 § 12 Abs. 3
 § 12 Abs. 3
+§ 12 Abs. 3
+§ 12 Abs. 4
 § 12 Abs. 4
 § 12 Abs. 4bis
 § 12 Abs. 4bis
+§ 12 Abs. 4bis
 § 12 Abs. 6
+§ 12 Abs. 6
+§ 12a
+§ 12b
 § 13 Abs. 1
 § 13 Abs. 1bis
 § 13 Abs. 2
@@ -616,21 +688,8 @@ Erlass
 § 15 Abs. 2
 § 15 Abs. 3
 § 15 Abs. 3
+§ 15 Abs. 3
 § 15 Abs. 3bis
-§ 16 Abs. 1
-§ 16 Abs. 1, a.
-§ 16 Abs. 1, b.
-§ 16 Abs. 1, c.
-§ 17 Abs. 1
-§ 17a
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 18a
-§ 19 Abs. 2
-§ 20 Abs. 2
-§ 20 Abs. 4
-§ 21
-§ 22a
 
 Beschlussdatum
 02.07.2013
@@ -652,17 +711,33 @@ Beschlussdatum
 13.06.2023
 13.06.2023
 14.02.2017
+19.09.2023
+19.09.2023
 12.11.2019
+19.09.2023
 13.06.2023
+19.09.2023
 13.06.2023
+19.09.2023
 13.06.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
 12.11.2019
+19.09.2023
 10.11.2015
 14.02.2017
+19.09.2023
 14.02.2017
+19.09.2023
 14.02.2017
 12.11.2019
+19.09.2023
 25.08.2020
+19.09.2023
+19.09.2023
+19.09.2023
 05.07.2022
 05.07.2022
 14.02.2017
@@ -675,21 +750,8 @@ Beschlussdatum
 10.11.2015
 10.11.2015
 14.02.2017
+19.09.2023
 10.11.2015
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-12.11.2019
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-12.11.2019
 
 Inkrafttreten
 01.08.2013
@@ -711,17 +773,33 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.08.2017
+01.08.2024
+01.08.2024
 01.01.2020
+01.08.2024
 01.08.2023
+01.08.2024
 01.08.2023
+01.08.2024
 01.08.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.01.2020
+01.08.2024
 01.01.2016
 01.08.2017
+01.08.2024
 01.08.2017
+01.08.2024
 01.03.2017
 01.01.2020
+01.08.2024
 01.01.2021
+01.08.2024
+01.08.2024
+01.08.2024
 01.09.2022
 01.09.2022
 01.08.2017
@@ -734,21 +812,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.08.2017
+01.08.2024
 01.01.2016
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2020
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2020
 
 Änderung
 Erstfassung
@@ -770,16 +835,32 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -793,20 +874,7 @@ eingefügt
 aufgehoben
 geändert
 geändert
-eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
 eingefügt
 
 Fundstelle G
@@ -829,17 +897,33 @@ G 2023-058
 G 2023-058
 G 2023-058
 G 2017-041
+G 2023-081
+G 2023-081
 G 2019-050
+G 2023-081
 G 2023-059
+G 2023-081
 G 2023-059
+G 2023-081
 G 2023-059
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
 G 2019-050
+G 2023-081
 G 2015 315
 G 2017-041
+G 2023-081
 G 2017-041
+G 2023-081
 G 2017-041
 G 2019-050
+G 2023-081
 G 2020-070
+G 2023-081
+G 2023-081
+G 2023-081
 G 2022-038
 G 2022-038
 G 2017-041
@@ -852,11 +936,85 @@ G 2017-041
 G 2015 315
 G 2015 315
 G 2017-041
+G 2023-081
 G 2015 315
+
+Nr. 444
+Element
+§ 16 Abs. 1
+§ 16 Abs. 1, a.
+§ 16 Abs. 1, b.
+§ 16 Abs. 1, c.
+§ 16 Abs. 2
+§ 17 Abs. 1
+§ 17a
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 18a
+§ 19 Abs. 2
+§ 20 Abs. 2
+§ 20 Abs. 4
+§ 21
+§ 22a
+
+13
+Beschlussdatum
+14.02.2017
+14.02.2017
+14.02.2017
+14.02.2017
+19.09.2023
+14.02.2017
+14.02.2017
+14.02.2017
+12.11.2019
+14.02.2017
+14.02.2017
+14.02.2017
+14.02.2017
+14.02.2017
+12.11.2019
+
+Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2024
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2020
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2020
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+Fundstelle G
 G 2017-041
 G 2017-041
 G 2017-041
 G 2017-041
+G 2023-081
 G 2017-041
 G 2017-041
 G 2017-041
@@ -868,7 +1026,7 @@ G 2017-041
 G 2017-041
 G 2019-050
 
-12
+14
 
 Nr. 444
 
@@ -931,6 +1089,9 @@ Beschlussdatum
 13.06.2023
 13.06.2023
 13.06.2023
+19.09.2023
+19.09.2023
+19.09.2023
 
 Inkrafttreten
 01.08.2013
@@ -990,6 +1151,9 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.08.2023
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 Erlass
@@ -1049,6 +1213,9 @@ Erlass
 § 12 Abs. 1bis, a.
 § 12 Abs. 1bis, b.
 § 12 Abs. 1bis, bbis.
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -1108,6 +1275,9 @@ aufgehoben
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
 
 Fundstelle G
 G 2013 296
@@ -1167,3 +1337,93 @@ G 2023-058
 G 2023-059
 G 2023-059
 G 2023-059
+G 2023-081
+G 2023-081
+G 2023-081
+
+Nr. 444
+Beschlussdatum
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+
+15
+Inkrafttreten
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Element
+§ 12 Abs. 1bis, a.
+§ 12 Abs. 1bis, b.
+§ 12 Abs. 1bis, bbis.
+§ 12 Abs. 1bis, c.
+§ 12 Abs. 1ter
+§ 12 Abs. 2
+§ 12 Abs. 2bis
+§ 12 Abs. 3
+§ 12 Abs. 4
+§ 12 Abs. 4bis
+§ 12 Abs. 6
+§ 12a
+§ 12b
+§ 15 Abs. 3
+§ 16 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+Fundstelle G
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
