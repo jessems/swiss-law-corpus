@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/237052/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10028"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 506
 Reglement
 für die Maturitätsprüfungen im Kanton Luzern
-vom 15. April 2008 (Stand 1. August 2021)
+vom 15. April 2008 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5 Absatz 1, 25 Unterabsatz a und 31 Absatz 2 des Gesetzes über die
@@ -407,7 +407,28 @@ des letzten Schuljahres wiederholen.
 
 Eine zweite Wiederholung ist nicht möglich.
 
-8 Schlussbestimmungen
+8 Verhinderung und Unredlichkeiten *
+§ 24a *
+
+Verhinderung
+Wer eine oder mehrere Maturitätsprüfungen aus wichtigen Gründen nicht antreten oder
+zu Ende führen kann, hat die Schulleitung zu informieren und ein Arztzeugnis oder
+andere Dokumente, welche die Verhinderung belegen, nachzureichen. Die Schulleitung
+kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+1
+
+2
+
+Ein wichtiger Grund liegt insbesondere vor, wenn mit einem Arztzeugnis nachgewiesen wird, dass die Prüfungen aus gesundheitlichen Gründen nicht angetreten oder zu Ende geführt werden konnten.
+3
+
+Ist die Verhinderung unentschuldigt oder liegen keine wichtigen Gründe vor, so gilt die
+Maturitätsprüfung als nicht bestanden.
+
+8
+
+Nr. 506
+
 § 25
 
 Unredlichkeiten
@@ -425,14 +446,6 @@ Bei Unredlichkeiten im Zusammenhang mit den Erfahrungsnoten können an den
 kantonalen Schulen nach § 48 der Verordnung zum Gesetz über die Gymnasialbildung
 vom 19. Juni 20013 und an den privaten Gymnasien nach deren Disziplinarordnung Disziplinarmassnahmen angeordnet werden. Wenn es die Schwere der Unredlichkeit rechtfertigt, kann die Maturitätskommission die Maturandin oder den Maturanden von der
 Maturitätsprüfung ausschliessen. In diesem Fall gilt die Prüfung als nicht bestanden. *
-3
-
-SRL Nr. 502
-
-8
-
-Nr. 506
-
 2
 
 Die Maturitätskommission entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. *
@@ -448,6 +461,7 @@ der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
 
 Die Maturandinnen und Maturanden sind rechtzeitig auf diese Bestimmungen aufmerksam zu machen. *
 
+9 Schlussbestimmungen *
 § 26
 
 Rechtsmittel
@@ -468,6 +482,18 @@ Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 19996
 wird aufgehoben.
 1
 
+3
+4
+5
+6
+
+SRL Nr. 502
+SRL Nr. 501
+SRL Nr. 40
+G 1999 158 (SRL Nr. 506)
+
+Nr. 506
+
 § 28
 
 Übergangsbestimmung
@@ -478,22 +504,18 @@ Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des R
 § 29
 1
 
-4
-5
-6
 7
 
 Inkrafttreten
 Das Reglement tritt am 1. August 2008 in Kraft. Es ist zu veröffentlichen.
 
-SRL Nr. 501
-SRL Nr. 40
 G 1999 158 (SRL Nr. 506)
-G 1999 158 (SRL Nr. 506)
-
-Nr. 506
 
 9
+
+10
+
+Nr. 506
 
 Änderungstabelle - nach Paragraf
 Element
@@ -501,30 +523,39 @@ Erlass
 § 3 Abs. 4
 § 23 Abs. 2, g.
 § 23 Abs. 2, g.
+Titel 8
+§ 24a
 § 25 Abs. 1
 § 25 Abs. 1bis
 § 25 Abs. 2
 § 25 Abs. 5
+Titel 9
 
 Beschlussdatum
 15.04.2008
 21.03.2017
 16.01.2018
 18.05.2021
+14.05.2024
+14.05.2024
 21.03.2017
 21.03.2017
 21.03.2017
 21.03.2017
+14.05.2024
 
 Inkrafttreten
 01.08.2008
 01.08.2017
 01.02.2018
 01.08.2021
+01.08.2024
+01.08.2024
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2024
 
 Änderung
 Erstfassung
@@ -535,20 +566,26 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2008 164
 G 2017-052
 G 2018-008
 G 2021-035
+G 2024-023
+G 2024-023
 G 2017-052
 G 2017-052
 G 2017-052
 G 2017-052
-
-10
+G 2024-023
 
 Nr. 506
+
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -560,6 +597,9 @@ Beschlussdatum
 21.03.2017
 16.01.2018
 18.05.2021
+14.05.2024
+14.05.2024
+14.05.2024
 
 Inkrafttreten
 01.08.2008
@@ -570,6 +610,9 @@ Inkrafttreten
 01.08.2017
 01.02.2018
 01.08.2021
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 Erlass
@@ -580,6 +623,9 @@ Erlass
 § 25 Abs. 5
 § 23 Abs. 2, g.
 § 23 Abs. 2, g.
+Titel 8
+§ 24a
+Titel 9
 
 Änderung
 Erstfassung
@@ -590,6 +636,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2008 164
@@ -600,3 +649,6 @@ G 2017-052
 G 2017-052
 G 2018-008
 G 2021-035
+G 2024-023
+G 2024-023
+G 2024-023
