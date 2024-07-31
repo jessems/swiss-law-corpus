@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233309/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/248310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Spezielle Förderung, die Sonderschulung und die
 heilpädagogische Früherziehung (Verordnung
 Sonderpädagogik, Vo SoPä)
-Vom 22. Juni 2021 (Stand 1. Januar 2024)
+Vom 22. Juni 2021 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 44 Abs. 3 des Bildungsgesetzes vom 6. Juni 20022),
@@ -350,9 +350,7 @@ im Schulprogramm zur Verfügung:
 1. * 4,3 Lektionen Spezielle Förderung, wenn zusätzlich Kleinklassen
 (KK) am Schulstandort geführt werden oder in der Regel KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen
 Schuljahr 2021/22);
-*
-2.
-6,1 Lektionen Spezielle Förderung, wenn keine Kleinklassen (KK)
+2. * 6,1 Lektionen Spezielle Förderung, wenn keine Kleinklassen (KK)
 am Schulstandort geführt werden und in der Regel keine KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen
 Schuljahr 2021/22).
 2
@@ -600,8 +598,9 @@ Bei indiziertem Förderbedarf an einer Privatschule oder in einem Spezialangebot
 Antrag der Erziehungsberechtigten, der Empfehlung der abklärenden Fachstelle und unter Berücksichtigung der Ergebnisse des Fachkonvents eine Spezielle
 Förderung an einer Privatschule oder in einem Spezialangebot bewilligen. Eine
 Bewilligung kann dann erteilt werden, wenn alle Möglichkeiten der Speziellen
-Förderung an der öffentlichen Schule ausgeschöpft sind und auf der Primarstufe nach vorgängiger Rücksprache mit dem zuständigen Schulrat und Vorliegen
-der Kostengutsprache der Gemeinde.
+Förderung an der öffentlichen Schule ausgeschöpft sind. Auf der Primarstufe
+bedarf es zudem der vorgängigen Rücksprache mit dem Schulrat und der
+Kostengutsprache der Gemeinde. Sofern die Gemeinde sich für ein Führungsmodell mit Gemeinderat entscheidet, ist mit diesem Rücksprache zu nehmen. *
 4
 Eine gleichzeitige Zuweisung zu einer Privatschule in Kombination mit einer
 Heimunterbringung ist nicht möglich. Bei bestehender Heimunterbringung ist
@@ -920,8 +919,7 @@ Erlaubt es die soziale Situation und ist eine Beschulung in der Regelschule
 mit ihrer Speziellen Förderung oder in der Integrativen Sonderschulung nicht
 ausgeschlossen, wird ein Fachkonvent analog zu § 36 Abs. 3 unter Beizug der
 Kindesschutzbehörde oder der betreffend die Unterbringung der Schülerin oder
-des Schülers indizierenden Stelle und der Schulleitung der vorgesehenen Regelschule durchgeführt. Die Erziehungsberechtigten haben die Möglichkeit,
-ihre Anliegen vorgängig schriftlich oder telefonisch einzubringen.
+des Schülers indizierenden Stelle und der Schulleitung der vorgesehenen Regelschule durchgeführt. Die Erziehungsberechtigten haben die Möglichkeit, ihre Anliegen vorgängig schriftlich oder telefonisch einzubringen.
 4
 Die abklärende Fachstelle begleitet die schulischen bzw. sonderschulischen
 Massnahmen.
@@ -1321,7 +1319,7 @@ es die Leistungen für eine bestimmte Gruppe von Kindern, Schülerinnen
 und Schülern im ganzen Kantonsgebiet oder in einem definierten Teil des
 Kantonsgebietes anbietet;
 b.
-es über ein Angebot und ein Therapieprogramm verfügt, die dem qualita tiven und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
+es über ein Angebot und ein Therapieprogramm verfügt, die dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
 c.
 es für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanung unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs- und Therapieziele festhält und deren Erreichung überprüft;
 d.
@@ -1606,7 +1604,7 @@ GS 2021.058
 
 01.08.2022
 
-§ 14 Abs. 1, lit. a., 1.
+§ 14 Abs. 1, Bst. a., 1.
 
 geändert
 
@@ -1616,7 +1614,7 @@ GS 2022.020
 
 01.08.2022
 
-§ 14 Abs. 1, lit. a., 2.
+§ 14 Abs. 1, Bst. a., 2.
 
 geändert
 
@@ -1626,7 +1624,7 @@ GS 2022.020
 
 01.08.2022
 
-§ 14 Abs. 1, lit. b., 1.
+§ 14 Abs. 1, Bst. b., 1.
 
 geändert
 
@@ -1636,7 +1634,7 @@ GS 2022.020
 
 01.08.2022
 
-§ 14 Abs. 1, lit. b., 2.
+§ 14 Abs. 1, Bst. b., 2.
 
 geändert
 
@@ -1742,6 +1740,16 @@ eingefügt
 
 GS 2023.095
 
+19.12.2023
+
+01.08.2024
+
+§ 22 Abs. 3
+
+geändert
+
+GS 2024.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.058
@@ -1811,7 +1819,7 @@ eingefügt
 
 GS 2023.095
 
-§ 14 Abs. 1, lit. a., 1.
+§ 14 Abs. 1, Bst. a., 1.
 
 25.01.2022
 
@@ -1821,7 +1829,7 @@ geändert
 
 GS 2022.020
 
-§ 14 Abs. 1, lit. a., 2.
+§ 14 Abs. 1, Bst. a., 2.
 
 25.01.2022
 
@@ -1831,7 +1839,7 @@ geändert
 
 GS 2022.020
 
-§ 14 Abs. 1, lit. b., 1.
+§ 14 Abs. 1, Bst. b., 1.
 
 25.01.2022
 
@@ -1841,7 +1849,7 @@ geändert
 
 GS 2022.020
 
-§ 14 Abs. 1, lit. b., 2.
+§ 14 Abs. 1, Bst. b., 2.
 
 25.01.2022
 
@@ -1880,6 +1888,16 @@ GS 2023.095
 eingefügt
 
 GS 2023.095
+
+§ 22 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 22 Abs. 9
 
