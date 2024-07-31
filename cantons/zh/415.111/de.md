@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/415.111-123.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/415.111-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -298,7 +298,7 @@ Die rechtliche Stellung der Studierenden richtet sich nach der Verordnung über 
 
 <sup>2</sup> Die Mitbestimmungsrechte können nur im Rahmen eines einzigen Standes ausgeübt werden.
 
-<sup>3</sup> Bei der Verleihung und beim Entzug bzw. der Aberkennung von akademischen Titeln und Graden sind die Delegierten der Stände nur dann stimmberechtigt, wenn sie den entsprechenden Titel oder Grad führen. Die Fakultäten können in ihren Organisationsreglementen Ausnahmen vorsehen.
+<sup>3</sup> Die Organisationsreglemente der Fakultäten können vorsehen, dass die Delegierten der Stände bei der Verleihung und dem Entzug von akademischen Titeln und Graden nur dann stimmberechtigt sind, wenn sie den entsprechenden Titel oder Grad führen.[^20]
 
 <sup>4</sup> Delegierte des Standes des administrativen und technischen Personals haben kein Einsitz- und Stimmrecht in Berufungs- und Beförderungskommissionen.
 
@@ -324,7 +324,7 @@ Die rechtliche Stellung der Studierenden richtet sich nach der Verordnung über 
 
 ###### § 26c[^7] Wahl der Delegierten der Stände
 
-Die Wahl der Delegierten mit Ausnahme jener des Standes der Studierenden richtet sich nach dem Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich (Wahlreglement)[^20].
+Die Wahl der Delegierten mit Ausnahme jener des Standes der Studierenden richtet sich nach dem Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich (Wahlreglement)[^21].
 
 ###### § 26d[^7] Standesorganisationen
 
@@ -363,7 +363,7 @@ Die Einrichtungen der Universität stehen den Angehörigen der Universität nach
 
 <sup>4</sup> Diese Einrichtungen können auch gemeinsam mit anderen Hochschulen geführt werden.
 
-<sup>5</sup> Die Universität kann Wohnangebote für Studierende fördern.[^21]
+<sup>5</sup> Die Universität kann Wohnangebote für Studierende fördern.[^22]
 
 ###### § 30 Akademischer Sportverband
 
@@ -407,7 +407,7 @@ Die Einrichtungen der Universität stehen den Angehörigen der Universität nach
 
 <sup>2</sup> In Veröffentlichungen müssen alle Personen, die wissenschaftlich mitgearbeitet haben, nach Massgabe des Urheberrechts aufgeführt werden.
 
-<sup>3</sup> Die Angehörigen der Universität sind verpflichtet, von jedem selbstständigen wissenschaftlichen Werk, das sie während ihrer Tätigkeit an der Universität veröffentlichen, der Zentralbibliothek und der Instituts- oder zuständigen Fachbibliothek je ein Exemplar abzugeben.[^1]
+<sup>3</sup> Die Angehörigen der Universität sind verpflichtet, von jedem selbstständigen wissenschaftlichen Werk, das sie während ihrer Tätigkeit an der Universität veröffentlichen, der Zentralbibliothek und der Universitätsbibliothek je ein Exemplar abzugeben.[^20]
 
 <sup>4</sup> Die Fakultäten bestimmen die Anzahl und die Form von Pflichtexemplaren, die von Dissertationen und Habilitationsschriften abzugeben sind.
 
@@ -439,7 +439,7 @@ Die Einrichtungen der Universität stehen den Angehörigen der Universität nach
 
 <sup>3</sup> Die Fakultät verleiht bei erfolgreicher Absolvierung des Masterstudiums den Mastergrad.
 
-###### § 36b[^21] Studium an der Vetsuisse-Fakultät
+###### § 36b[^22] Studium an der Vetsuisse-Fakultät
 
 Das Bachelor- und das Masterstudium an der Vetsuisse-Fakultät richtet sich nach dem «Reglement über das Studium in den Bachelor- und Masterstudiengängen an der Vetsuisse-Fakultät der Universitäten Bern und Zürich» des Vetsuisse-Rates\*.
 
@@ -453,7 +453,7 @@ Der Studiengang Lehrdiplom für Maturitätsschulen vermittelt eine pädagogisch-
 
 <sup>2</sup> Die Dissertation ist zu veröffentlichen oder öffentlich zugänglich zu machen.
 
-###### § 39[^13][^21] Besondere Programme
+###### § 39[^13][^22] Besondere Programme
 
 <sup>1</sup> Die Universität kann besondere Programme anbieten. Diese führen nicht zu einem universitären Abschluss.
 
@@ -499,17 +499,17 @@ Die Universität bietet Weiterbildungsprogramme in Form von Weiterbildungsstudie
 
 Die Universität bietet hochschuldidaktische Weiterbildungsangebote für die in der Lehre tätigen Angehörigen der Universität an.
 
-###### § 45d[^1][^22] Weiterbildung für Lehrpersonen der Maturitätsschulen
+###### § 45d[^1][^23] Weiterbildung für Lehrpersonen der Maturitätsschulen
 
 Die Universität bietet Weiterbildungsmöglichkeiten für Lehrpersonen der Maturitätsschulen an.
 
-###### § 45e[^21] Weitere Angebote des lebenslangen Lernens
+###### § 45e[^22] Weitere Angebote des lebenslangen Lernens
 
 Die Universität kann weitere Angebote des lebenslangen Lernens anbieten.
 
-## 4. Abschnitt: Qualitätssicherung[^21]
+## 4. Abschnitt: Qualitätssicherung[^22]
 
-###### § 45f[^21] Qualitätsmanagement Studium und Lehre
+###### § 45f[^22] Qualitätsmanagement Studium und Lehre
 
 <sup>1</sup> Die Universität sorgt für die Qualitätssicherung und -entwicklung von Lehre und Studium.
 
@@ -551,7 +551,7 @@ Die Universität gliedert sich in folgende Fakultäten:
 
 ###### § 48 Organisation
 
-Der Universitätsrat erlässt ein Organisationsreglement[^23].
+Der Universitätsrat erlässt ein Organisationsreglement[^24].
 
 ### B. Senat[^1]
 
@@ -591,7 +591,7 @@ Der Universitätsrat erlässt ein Organisationsreglement[^23].
 
 <sup>5</sup> Über die Verhandlungen des Senats führt das Generalsekretariat Protokoll.[^4]
 
-###### § 52a[^24] Durchführungsvorbehalt
+###### § 52a[^25] Durchführungsvorbehalt
 
 Für die Durchführung der Sitzungen des Senats auf schriftlichem Weg oder in elektronischer Form gilt § 82 b.
 
@@ -690,7 +690,7 @@ Während ihrer Amtsdauer werden die Prorektorinnen und Prorektoren sowie die Dir
 
 ###### § 57 Organisation
 
-<sup>1</sup> Die Universitätsleitung erlässt ein Organisationsreglement[^23]. Dieses regelt insbesondere die Führungs- und Bereichsverantwortung ihrer Mitglieder sowie die Aufgaben und die Organisation der Stäbe und Abteilungen auf gesamtuniversitärer Ebene.[^1]
+<sup>1</sup> Die Universitätsleitung erlässt ein Organisationsreglement[^24]. Dieses regelt insbesondere die Führungs- und Bereichsverantwortung ihrer Mitglieder sowie die Aufgaben und die Organisation der Stäbe und Abteilungen auf gesamtuniversitärer Ebene.[^1]
 
 <sup>2</sup> Sie kann Kommissionen einsetzen.
 
@@ -720,8 +720,8 @@ Während ihrer Amtsdauer werden die Prorektorinnen und Prorektoren sowie die Dir
 - 3. Genehmigung der Organisationsreglemente der Fakultäten,
 - 4. Genehmigung der Studienordnungen und der Habilitationsordnungen sowie der Verordnungen über die Titularprofessur[^14] und über die Weiterbildungsstudiengänge der Fakultäten,
 - 5. [^4] Erteilung und Entzug der Venia Legendi sowie Verleihung, Verlängerung und Entzug der Titularprofessur und weiterer vom Universitätsrat bezeichneter akademischer Titel,
-- 6. Bewilligung zur Weiterführung sowie Entzug des Professorentitels bei vorzeitigem Rücktritt,
-- 7. [^10] Delegation von Aufgaben an Kommissionen.
+- 6. Bewilligung zur Weiterführung sowie Entzug des Professorentitels bei vorzeitigem Rücktritt.
+- 7. [^26]
 
 ###### § 60 Organisation
 
@@ -737,7 +737,7 @@ Die Erweiterte Universitätsleitung erlässt ein Organisationsreglement.
 
 <sup>4</sup> Die Erweiterte Universitätsleitung kann bestimmte Geschäfte der Schweigepflicht unterstellen.
 
-###### § 61a[^24] Durchführungsvorbehalt
+###### § 61a[^25] Durchführungsvorbehalt
 
 Für die Durchführung der Sitzungen der Erweiterten Universitätsleitung auf schriftlichem Weg oder in elektronischer Form gilt § 82 b.
 
@@ -745,11 +745,11 @@ Für die Durchführung der Sitzungen der Erweiterten Universitätsleitung auf sc
 
 ###### § 62[^1] Aufgaben
 
-Die Aufgaben der Universitätsanwältin oder des Universitätsanwalts richten sich nach der Disziplinarverordnung[^25].
+Die Aufgaben der Universitätsanwältin oder des Universitätsanwalts richten sich nach der Disziplinarverordnung[^27].
 
 ### F. Kommissionen[^4]
 
-###### § 62a[^1] Zusammensetzung, Amtsdauer und Rechenschaftspflicht
+###### § 62a[^1] Ständige Kommissionen – a. Allgemeines
 
 <sup>1</sup> Die Universitätsleitung und die Erweiterte Universitätsleitung verfügen je über ständige Kommissionen. Die Kommissionen sind gegenüber dem jeweiligen Gremium rechenschaftspflichtig. Das Generalsekretariat publiziert die ständigen Kommissionen der Universitätsleitung und der Erweiterten Universitätsleitung.
 
@@ -757,91 +757,57 @@ Die Aufgaben der Universitätsanwältin oder des Universitätsanwalts richten si
 
 <sup>3</sup> Vertreterinnen und Vertreter der Stände sind gegenüber ihrem Stand rechenschaftspflichtig. Vertreterinnen und Vertreter der Fakultäten sind gegenüber ihrer Dekanin oder ihrem Dekan berichterstattungspflichtig.
 
-<sup>4</sup> Die Kommissionsmitglieder werden, sofern keine abweichende Regelung besteht, für eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist zulässig.
+<sup>4</sup> ...[^26]
 
-###### § 63[^1] Rekurskommission
+###### § 63[^26]
 
-Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen[^26].
+###### § 65[^20] b. Einsetzung
 
-###### § 64[^1] Evaluationsstelle
+<sup>1</sup> Die Universitätsleitung und die Erweiterte Universitätsleitung setzen die ständigen Kommissionen ein. Sie können diesen Aufgaben delegieren.
 
-<sup>1</sup> Die Evaluationsstelle unterstützt die Universitätsorgane bei der Sicherung der Qualität der Aufgabenerfüllung durch regelmässige Evaluationen von Forschung, Lehre und Dienstleistungen, der Nachwuchsförderung sowie der Leitungs- und Verwaltungstätigkeit. Die Evaluationsresultate sind bei der Entscheidungsfindung zu berücksichtigen.
+<sup>2</sup> Sie erlassen für die einzelnen Kommissionen jeweils eine Geschäftsordnung.
 
-<sup>2</sup> Die Leitung der Evaluationsstelle obliegt einer oder mehreren wissenschaftlich qualifizierten Personen.
+<sup>3</sup> Die Erweiterte Universitätsleitung setzt eine Gleichstellungskommission ein. Diese unterstützt die Universitäts-, Fakultäts- und Institutsorgane in ihren Bestrebungen zur Verwirklichung der Gleichstellung.
 
-<sup>3</sup> Zusammensetzung und Aufgaben der Evaluationsstelle richten sich nach dem Evaluationsreglement der Universität Zürich[^27].
-
-###### § 65 Gleichstellungskommission
-
-<sup>1</sup> Die Gleichstellungskommission unterstützt die Universitäts-, Fakultäts- und Institutsorgane in ihren Bestrebungen zur Verwirklichung der Gleichstellung der Geschlechter.
-
-<sup>2</sup> Sie arbeitet zu diesem Zweck mit den zuständigen Instanzen der Universität, der Fakultäten und Institute zusammen und erhält dazu die notwendigen Informationen.
-
-<sup>3</sup> Sie stellt zuhanden der Universitätsleitung Antrag auf Anstellung und Entlassung der Gleichstellungsbeauftragten oder des Gleichstellungsbeauftragten.
-
-<sup>4</sup> In der Gleichstellungskommission sind die Fakultäten und die Stände durch mindestens je ein Mitglied vertreten.[^1]
-
-<sup>5</sup> ...[^28]
-
-###### § 65a[^19] Kommission Studium und Behinderung
-
-<sup>1</sup> Die Kommission Studium und Behinderung unterstützt die Tätigkeit der Fachstelle Studium und Behinderung zur Realisierung der Gleichstellung der Universitätsangehörigen mit Behinderung.
-
-<sup>2</sup> Sie arbeitet zu diesem Zweck mit den für ihren Auftrag relevanten Organisationen zusammen und erhält dazu die notwendigen Informationen.
-
-<sup>3</sup> Die Kommission Studium und Behinderung setzt sich zusammen aus zehn Vertreterinnen und Vertretern der Universität sowie höchstens drei externen Mitgliedern.
-
-<sup>4</sup> Die Universitätsleitung erlässt eine Geschäftsordnung.
-
-###### § 66[^1] Ethikkommission
-
-<sup>1</sup> Die Ethikkommission unterstützt die Angehörigen der Universität bei der Wahrnehmung ethischer Verantwortung in Forschung, Lehre und Dienstleistung.
-
-<sup>2</sup> In der Ethikkommission sind die Fakultäten und die Stände durch mindestens je ein Mitglied vertreten.
-
-<sup>3</sup> ...[^28]
-
-###### § 67[^19] Forschungsförderungskommission
-
-<sup>1</sup> Die Forschungsförderungskommission entscheidet im Rahmen ihrer Zuständigkeit über Zusprachen aus Förderprogrammen des UFO.
-
-<sup>2</sup> Die zuständige Prorektorin oder der zuständige Prorektor bestimmt die Förderprogramme des UFO, die in die Zuständigkeit der Forschungsförderungskommission fallen.
-
-<sup>3</sup> Die Forschungsförderungskommission kann strategische Anliegen im Zusammenhang mit der Förderung des wissenschaftlichen Nachwuchses diskutieren. Die Universitätsleitung kann der Forschungsförderungskommission weitere Aufgaben im Bereich der Forschungsförderung zuweisen.
-
-<sup>4</sup> In der Forschungsförderungskommission sind die Fakultäten und die Stände durch je zwei Mitglieder vertreten. Ein Mitglied der Universitätsleitung hat den Vorsitz.
-
-###### § 68[^19] Kommission Lehre und Studium
-
-<sup>1</sup> Die Kommission Lehre und Studium behandelt Fragen im Zusammenhang mit der Lehre, der Zulassung zum Studium und der Studierendenadministration. Sie nimmt Stellung zu universitären Vorhaben im Bereich Lehre und Studium.
-
-<sup>2</sup> Sie befasst sich mit Fragen der Innovationsförderung in der Lehre und der Hochschuldidaktik und unterstützt die Universitätsleitung in der entsprechenden Zuteilung der Mittel.
-
-<sup>3</sup> Sie besteht aus höchstens fünfzehn Mitgliedern. Die Fakultäten und die Stände sind durch mindestens je ein Mitglied vertreten. Das für Lehre und Studium zuständige Mitglied des Fakultätsvorstands ist von Amtes wegen vertreten. Ein Mitglied der Universitätsleitung hat den Vorsitz.
-
-###### § 69[^19] Bibliotheksboard
-
-<sup>1</sup> Das Bibliotheksboard stellt die strategische und finanzielle Steuerung der bibliothekarischen Versorgung der Universität Zürich sicher, die durch die Universitätsbibliothek (UB) Zürich und die Zentralbibliothek Zürich gemeinsam gewährleistet wird.
-
-<sup>2</sup> Im Bibliotheksboard sind die Fakultäten und die Stände durch je ein stimmberechtigtes Mitglied vertreten. Das Mitglied der Universitätsleitung, zu dessen Geschäftsbereich die UB gehört, hat den Vorsitz.
+§§ 65 a–69.[^26]
 
 ###### § 70[^1] Personalkommission
 
 Wahl, Zusammensetzung und Aufgaben der Personalkommission werden in der Personalverordnung der Universität Zürich[^11] geregelt.
 
-###### § 71[^13]
+###### § 71[^13][^28] Disziplinarkommission
+
+Wahl, Zusammensetzung und Aufgaben der Disziplinarkommission werden in der Disziplinarverordnung[^27] geregelt.
 
 ### G. Universitätsverwaltung[^1]
 
 ###### § 72[^13]
 
-###### § 73 Aufgaben
+###### § 73 Allgemeines
 
 <sup>1</sup> Die Universitätsverwaltung erbringt im Auftrag der Universitätsleitung zentrale Dienstleistungen für die Gesamtuniversität sowie für die Fakultäten und Institute.
 
 <sup>2</sup> Sie stellt den Führungsinstanzen der Universität die Informationen, Instrumente und Dienstleistungen, die für die Führung und Entwicklung der Universität erforderlich sind, stufengerecht zur Verfügung.
 
 <sup>3</sup> Sie stellt das Instrumentarium für die Bewirtschaftung der Ressourcen zur Verfügung. Zu den wichtigsten Bereichen gehören das Rechnungswesen, das Personalwesen, die Informatik, die Entwicklungs- und Finanzplanung sowie die Planung, Erstellung und Bewirtschaftung der räumlichen Infrastruktur.[^1]
+
+###### § 73a[^28] Universitätsbibliothek
+
+<sup>1</sup> Die Universitätsbibliothek gewährleistet gemeinsam mit der Zentralbibliothek Zürich die bibliothekarische Versorgung der Universität.
+
+<sup>2</sup> Sie kann sich Bibliotheksverbünden anschliessen und in diesem Rahmen Daten, die sich auf ihre Benutzerinnen und Benutzer beziehen, anderen Bibliotheken bekannt geben oder gemeinsam mit anderen Bibliotheken in einer zentralen Benutzerdatenbank des Bibliotheksverbunds bearbeiten.
+
+<sup>3</sup> Die Universitätsleitung regelt die Einzelheiten in einem Benutzungsreglement.
+
+### H. Evaluationsstelle[^28]
+
+###### § 73b[^1][^29] Evaluationsstelle
+
+<sup>1</sup> Die Evaluationsstelle unterstützt die Universitätsorgane bei der Sicherung der Qualität der Aufgabenerfüllung durch regelmässige Evaluationen von Forschung, Lehre und Dienstleistungen, der Nachwuchsförderung sowie der Leitungs- und Verwaltungstätigkeit. Die Evaluationsresultate sind bei der Entscheidungsfindung zu berücksichtigen.
+
+<sup>2</sup> Die Leitung der Evaluationsstelle obliegt einer oder mehreren wissenschaftlich qualifizierten Personen.
+
+<sup>3</sup> Zusammensetzung und Aufgaben der Evaluationsstelle richten sich nach dem Evaluationsreglement der Universität Zürich[^30].
 
 ## 3. Abschnitt: Organisation und Aufgaben der Fakultäten und Institute
 
@@ -885,7 +851,7 @@ Wahl, Zusammensetzung und Aufgaben der Personalkommission werden in der Personal
 
 <sup>1</sup> Die Fakultäten können einen Fakultätsvorstand und einen Fakultätsausschuss einrichten und ihnen einzelne Befugnisse übertragen.
 
-<sup>1bis</sup> Mindestens ein Mitglied des Fakultätsvorstands ist zuständig für die Belange von Lehre und Studium. Die Fakultäten können Programmdirektionen einrichten.[^21]
+<sup>1bis</sup> Mindestens ein Mitglied des Fakultätsvorstands ist zuständig für die Belange von Lehre und Studium. Die Fakultäten können Programmdirektionen einrichten.[^22]
 
 <sup>2</sup> Im Fakultätsausschuss ist die Vertretung der Stände zu gewährleisten.
 
@@ -901,7 +867,7 @@ Wahl, Zusammensetzung und Aufgaben der Personalkommission werden in der Personal
 
 <sup>1</sup> Die Fakultäten erlassen ein Organisationsreglement, das der Genehmigung durch die Erweiterte Universitätsleitung unterliegt.
 
-<sup>2</sup> Das Organisationsreglement[^23] bestimmt, welche Aufgaben den Organen und weiteren Gremien der Fakultät obliegen.[^1]
+<sup>2</sup> Das Organisationsreglement[^24] bestimmt, welche Aufgaben den Organen und weiteren Gremien der Fakultät obliegen.[^1]
 
 <sup>3</sup> Im Organisationsreglement sind die Geschäfte zu bezeichnen, welche der Schweigepflicht unterstehen.
 
@@ -931,9 +897,8 @@ Wahl, Zusammensetzung und Aufgaben der Personalkommission werden in der Personal
 
 <sup>6</sup> Den Fakultäten obliegt unter Vorbehalt der Genehmigung durch die Universitätsleitung die Umbenennung von Instituten.
 
-<sup>7</sup> Den Fakultäten obliegen in abschliessender Kompetenz
+<sup>7</sup> Den Fakultäten obliegen in abschliessender Kompetenz 1. die Bewilligung von Gastprofessuren,
 
-- 1. die Bewilligung von Gastprofessuren,
 - 2. die Anstellung von externen Lehrpersonen,
 - 3. die Verteilung der Ressourcen auf die Institute und weitere Organisationseinheiten.
 
@@ -944,17 +909,17 @@ Wahl, Zusammensetzung und Aufgaben der Personalkommission werden in der Personal
 - 3. die Vorbereitung des Vorlesungsverzeichnisses für ihren Bereich,
 - 4. die Information nach innen und aussen über die Arbeit und Entwicklung in der Fakultät.
 
-###### § 80a[^29] Berufungs- und Beförderungskommissionen
+###### § 80a[^31] Berufungs- und Beförderungskommissionen
 
 Die Berufungs- und Beförderungskommissionen der Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Berufung und Beförderung von Professorinnen und Professoren.
 
-### B. Sonderregelungen für die Medizinische Fakultät[^30]
+### B. Sonderregelungen für die Medizinische Fakultät[^32]
 
-###### § 80b[^30] Grundsatz
+###### § 80b[^32] Grundsatz
 
-Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^31] sowie in den nachfolgenden Bestimmungen.
+Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^33] sowie in den nachfolgenden Bestimmungen.
 
-###### § 80c[^32] Direktorium
+###### § 80c[^34] Direktorium
 
 <sup>1</sup> Die Leitung der Medizinischen Fakultät obliegt dem Direktorium. Dieses verfügt über ein Weisungsrecht.
 
@@ -969,18 +934,18 @@ Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweic
 - 3. Vorbereitung der Entwicklungs- und Finanzplanung zuhanden des Fakultätsvorstands,
 - 4. Festsetzung des Budgets der Fakultät sowie Zuweisung der Ressourcen an die Institute und weiteren Organisationseinheiten der Fakultät.
 
-###### § 80d[^30] Direktorin oder Direktor Universitäre Medizin
+###### § 80d[^32] Direktorin oder Direktor Universitäre Medizin
 
-<sup>1</sup> Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks Universitäre Medizin Zürich nach Massgabe der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich[^31].
+<sup>1</sup> Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks Universitäre Medizin Zürich nach Massgabe der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich[^33].
 
-<sup>2</sup> Sie oder er ist ferner insbesondere zuständig für die[^32]
+<sup>2</sup> Sie oder er ist ferner insbesondere zuständig für die[^34]
 
 - 1. Vertretung der Medizinischen Fakultät sowie der die Medizinische Fakultät betreffenden Geschäfte der Universitätsleitung nach aussen,
 - 2. Koordination der Forschung und Lehre unter Berücksichtigung der Gesundheitsversorgung mit den Partnerinstitutionen,
 - 3. Verwaltung der finanziellen Mittel und Sicherstellung der Einhaltung des Budgets,
 - 4. Weiterleitung der Anträge zur Zusammensetzung der Berufungskommissionen sowie auf Ernennung, Beförderung und Entlassung von Professorinnen und Professoren an die Universitätsleitung.
 
-###### § 80e[^32] Fakultätsvorstand
+###### § 80e[^34] Fakultätsvorstand
 
 <sup>1</sup> Der Fakultätsvorstand setzt sich unter der Leitung der Direktorin oder des Direktors Universitäre Medizin zusammen aus:
 
@@ -1009,9 +974,9 @@ Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweic
 - 10. akademische Berichterstattung,
 - 11. Qualitätssicherung und Evaluation.
 
-###### § 80f[^32] Organisationsreglement
+###### § 80f[^34] Organisationsreglement
 
-Das Organisationsreglement der Medizinischen Fakultät der Universität Zürich[^33] regelt die Einzelheiten betreffend Zuständigkeiten und Aufgaben der fakultären Organe und Gremien sowie ihrer Mitglieder.
+Das Organisationsreglement der Medizinischen Fakultät der Universität Zürich[^35] regelt die Einzelheiten betreffend Zuständigkeiten und Aufgaben der fakultären Organe und Gremien sowie ihrer Mitglieder.
 
 ### C. Institute und weitere Organisationseinheiten[^1]
 
@@ -1041,7 +1006,7 @@ Das Organisationsreglement der Medizinischen Fakultät der Universität Zürich[
 - 2. die Verteilung der zugewiesenen Ressourcen innerhalb des Instituts,
 - 3. die Berichterstattung für ihren Bereich.
 
-###### § 82a[^34] Weitere Organisationseinheiten
+###### § 82a[^36] Weitere Organisationseinheiten
 
 <sup>1</sup> Die Fakultäten können weitere Organisationseinheiten bilden und ihnen Kompetenzen übertragen.
 
@@ -1049,9 +1014,9 @@ Das Organisationsreglement der Medizinischen Fakultät der Universität Zürich[
 
 <sup>3</sup> Für die weiteren Organisationseinheiten können analoge Organe wie für die Fakultäten geschaffen werden.
 
-## 4. Abschnitt: Durchführung von Versammlungen und Sitzungen[^24]
+## 4. Abschnitt: Durchführung von Versammlungen und Sitzungen31
 
-###### § 82b[^24] Auf schriftlichem Weg oder in elektronischer Form
+###### § 82b[^25] Auf schriftlichem Weg oder in elektronischer Form
 
 <sup>1</sup> Bei Versammlungen und Sitzungen von Organen und Gremien der Universität, der Fakultäten und der Institute kann die Leitung in begründeten Fällen anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte auf schriftlichem Weg oder in elektronischer Form ausüben.
 
@@ -1077,7 +1042,7 @@ Das Organisationsreglement der Medizinischen Fakultät der Universität Zürich[
 
 <sup>3</sup> Titularprofessorinnen und -professoren, die vor dem 1. August 2017 ernannt worden sind, haben das Recht, den Titel bis 31. Juli 2023 weiterzuführen. Vorbehalten bleibt der Entzug des Titels aus wichtigen Gründen. Lehrleistungen und Entschädigung richten sich nach Abs. 1.
 
-###### § 85[^35]
+###### § 85[^37]
 
 [^1]: Fassung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
 [^2]: OS 55, 12.
@@ -1098,22 +1063,26 @@ Das Organisationsreglement der Medizinischen Fakultät der Universität Zürich[
 [^17]: LS 415.31.
 [^18]: LS 415.34.
 [^19]: Fassung gemäss URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
-[^20]: LS 415.111.2.
-[^21]: Eingefügt durch URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
-[^22]: Nummerierung gemäss URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
-[^23]: LS 415.111.1.
-[^24]: Eingefügt durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
-[^25]: LS 415.33.
-[^26]: LS 415.111.7.
-[^27]: LS 415.115.
-[^28]: Aufgehoben durch URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
-[^29]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
-[^30]: Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In Kraft seit 1. August 2018.
-[^31]: LS 415.16.
-[^32]: Fassung gemäss URB vom 31. Mai 2021 (OS 76, 237; ABl 2021-06-04). In Kraft seit 1. August 2021.
-[^33]: LS 415.431.
-[^34]: Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
-[^35]: Aufgehoben durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
-[^36]: SR 220.
-[^37]: SR 818.101.24.
-[^38]: Eingefügt durch URB vom 16. April 2020 (OS 75, 247; ABl 2020-04-24). In Kraft seit 4. Mai 2020.
+[^20]: Fassung gemäss URB vom 25. März 2024 (OS 79, 201; ABl 2023-04-05). In Kraft seit 1. August 2024.
+[^21]: LS 415.111.2.
+[^22]: Eingefügt durch URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
+[^23]: Nummerierung gemäss URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
+[^24]: LS 415.111.1.
+[^25]: Eingefügt durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
+[^26]: Aufgehoben durch URB vom 25. März 2024 (OS 79, 201; ABl 2023-04-05). In Kraft seit 1. August 2024.
+[^27]: LS 415.33.
+[^28]: Eingefügt durch URB vom 25. März 2024 (OS 79, 201; ABl 2023-04-05). In Kraft seit 1. August 2024.
+[^29]: Nummerierung gemäss URB vom 25. März 2024 (OS 79, 201; ABl 2023-04-05). In Kraft seit 1. August 2024.
+[^30]: LS 415.115.
+[^31]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
+[^32]: Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In Kraft seit 1. August 2018.
+[^33]: LS 415.16.
+[^34]: Fassung gemäss URB vom 31. Mai 2021 (OS 76, 237; ABl 2021-06-04). In Kraft seit 1. August 2021.
+[^35]: LS 415.431.
+[^36]: Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
+[^37]: Aufgehoben durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
+[^38]: LS 415.111.7.
+[^39]: SR 220.
+[^40]: SR 818.101.24.
+[^41]: Eingefügt durch URB vom 16. April 2020 (OS 75, 247; ABl 2020-04-24). In Kraft seit 4. Mai 2020.
+[^42]: Aufgehoben durch URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
