@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231260/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Schulgesetz *
 (StKB SchG)
-vom 16. August 2005 (Stand 1. August 2023)
+vom 16. August 2005 (Stand 1. August 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -46,9 +46,8 @@ Besoldung
 Für die Lehrpersonen gilt die nach Kategorie und Stufen unterteilte Besoldungstabelle. Bei der Festlegung der Besoldungstabelle werden insbesondere das Ausbildungsniveau, die Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit sowie die Besoldungsverhältnisse in den benachbarten Kantonen berücksichtigt. *
 1
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
 1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 411.011
 
@@ -103,8 +102,7 @@ Art. 6 *
 
 Zulagen bei grossen Schülerzahlen
 
-Lehrpersonen, die vorübergehend Klassen mit Beständen über den Normen von Art. 12 SchV führen, erhalten für diese Zeit eine Zulage in der
-Höhe von Fr. 1'920.--.
+Lehrpersonen, die vorübergehend Klassen mit Beständen über den Normen von Art. 12 SchV führen, erhalten für diese Zeit eine Zulage in der Höhe von Fr. 1'920.--.
 1
 
 2
@@ -202,8 +200,7 @@ Lehrpersonen mit stufenentsprechender Ausbildung erhalten für Stellvertretungen
 Stufe inkl. 13. Monatsgehalt. *
 1
 
-Lehrpersonen ohne entsprechende Ausbildung erhalten für Stellvertretungen den Lohn entsprechend der ersten Stufe gemäss Besoldungstabelle
-ohne 13. Monatsge-halt; der Schulrat kann Ausnahmen vorsehen. *
+Lehrpersonen ohne entsprechende Ausbildung erhalten für Stellvertretungen den Lohn entsprechend der ersten Stufe gemäss Besoldungstabelle ohne 13. Monatsge-halt; der Schulrat kann Ausnahmen vorsehen. *
 2
 
 Art. 11
@@ -1891,6 +1888,26 @@ eingefügt
 
 2023-9
 
+18.06.2024
+
+01.08.2024
+
+Anhang 4
+
+aufgehoben
+
+2024-20
+
+18.06.2024
+
+01.08.2024
+
+Anhang 5
+
+eingefügt
+
+2024-20
+
 15
 
 411.011
@@ -3158,19 +3175,103 @@ eingefügt
 
 2023-11
 
+Anhang 4
+
+18.06.2024
+
+01.08.2024
+
+aufgehoben
+
+2024-20
+
+Anhang 5
+
+18.06.2024
+
+01.08.2024
+
+eingefügt
+
+2024-20
+
 19
 
-Kanton Appenzell Innerrhoden
+Besoldung der Lehrpersonen für das Schuljahr 2024/25
+Kindergarten /
+Primarstufe
 
-411.011-A1
+Sekundarstufe I und
+Schulische Heilpädagogik
 
-Anhang 1: Besoldung der Lehrpersonen für
-das Schuljahr 2023/2024
-(Stand 20. Juni 2023)
+Grundgehalt bei 31 Lektionen
 
-Besoldung der Lehrpersonen für das Schuljahr 2023/2024
-(Entscheid der Schulrätekonferenz vom 14. Juni 2023)
+Grundgehalt bei 29 Lektionen
+
+81’528
+81’528
+84’419
+87’311
+90’167
+93’337
+96’219
+98’958
+101’698
+104’452
+107’192
+110’892
+111’666
+113’384
+115’121
+116’858
+118’576
+120’314
+122’029
+123’767
+124’014
+124’014
+124’014
+124’014
+124’014
+124’014
+124’014
+125’611
+127’207
+129’186
+
+100’697
+100’697
+104’983
+109’252
+113’560
+118’187
+122’489
+125’797
+129’102
+132’374
+135’678
+138’966
+140’053
+141’154
+142’255
+143’340
+144’425
+145’509
+147’677
+147’677
+147’972
+147’972
+147’972
+147’972
+147’972
+147’972
+147’972
+148’829
+149’718
+151’023
+
 Stufe
+
 1
 2
 3
@@ -3202,91 +3303,18 @@ Stufe
 29
 30
 
-Kindergarten / Primarstufe
-Grundgehalt bei 31 Lektionen
-79'929
-79'929
-82'764
-85'599
-88'399
-91'507
-94'333
-97'017
-99'704
-102'403
-105'090
-108'717
-109'477
-111'161
-112'864
-114'566
-116'251
-117'954
-119'636
-121'341
-121'583
-121'583
-121'583
-121'583
-121'583
-121'583
-121'583
-123'148
-124'713
-126'653
-
-Sekundarstufe I und
-Schulische Heilpädagogik
-Grundgehalt bei 29 Lektionen
-98'722
-98'722
-102'924
-107'110
-111'334
-115'869
-120'087
-123'330
-126'570
-129'779
-133'018
-136'241
-137'307
-138'387
-139'466
-140'530
-141'593
-142'656
-144'781
-144'781
-145'070
-145'070
-145'070
-145'070
-145'070
-145'070
-145'070
-145'910
-146'782
-148'062
-
-1
-
-411.011-A1
-
-Kanton Appenzell Innerrhoden
-
 Stundenansatz für Hausaufgabenhilfe
 
-pro Stunde Fr. 34.– (inkl. Ferienentschädigung)
+Fr. 34.--/h (inkl. Ferienentschädigung)
 
-WAH/TTG: Primarstufe
-Sekundarstufe I
+WAH / TTG
 
 Gehalt wie Primarlehrpersonen
 Gehalt wie Sekundarlehrpersonen
 
+Primarstufe
+Sekundarstufe I
+
 Lehrpersonen für DaZ
 
 Gehalt wie Primarlehrpersonen
-
-2
