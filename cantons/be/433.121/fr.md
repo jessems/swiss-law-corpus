@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219855/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -15,24 +15,22 @@ format: "pdf"
 
 Ordonnance
 sur les écoles moyennes (OEM)
-du 07.11.2007 (état au 01.08.2022)
+du 07.11.2007 (état au 01.08.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) 1),
+vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM)1),
 sur proposition de la Direction de l’instruction publique,
 arrête:
 
 1 Dispositions générales
-Art. 1
-Champ d’application
+Art. 1 Champ d’application
 1
 La présente ordonnance s’applique aux formations cantonales.
 2
 
 Elle s’applique aux formations dispensées par des institutions privées pour
 autant que les dispositions ci-après le prévoient expressément.
-Art. 2 *
-Période de fonction des commissions
+Art. 2 * Période de fonction des commissions
 1
 La période de fonction des membres des commissions cantonales nommés
 en vertu de la présente ordonnance dure quatre ans. Elle commence
@@ -66,8 +64,7 @@ RSB 433.12
 
 2
 
-Art. 3
-Collaboration entre le degré secondaire II et le degré tertiaire *
+Art. 3 Collaboration entre le degré secondaire II et le degré tertiaire *
 1
 Les écoles moyennes cantonales d’une part, l’Université de Berne, la Haute
 école spécialisée bernoise et la Haute école pédagogique germanophone,
@@ -88,8 +85,7 @@ priorités pour le développement de la formation en école moyenne.
 
 2 Formations gymnasiales
 2.1 Dispositions générales
-Art. 4 *
-Formations
+Art. 4 * Formations
 1
 Le canton propose des formations gymnasiales pour les deux régions linguistiques du canton dans les options spécifiques suivantes:
 a
@@ -142,8 +138,7 @@ des talents particuliers. *
 
 Les formations gymnasiales qui sont spécifiquement axées sur les besoins
 des adultes durent sept semestres.
-Art. 5
-Mesures de soutien
+Art. 5 Mesures de soutien
 1
 Dans les formations gymnasiales, des cours de soutien peuvent être proposés pour l’intégration des élèves allophones et des mesures de compensation
 des désavantages pour les élèves en situation de handicap. *
@@ -161,16 +156,14 @@ canton. *
 
 La Direction de l’instruction publique et de la culture règle les mesures de
 soutien par voie d’ordonnance. *
-Art. 6
-Adoption des plans d’études
+Art. 6 Adoption des plans d’études
 1
 La Direction de l’instruction publique et de la culture édicte les plans d’études
 pour les formations gymnasiales. *
 2
 
 Les plans d’études s’appliquent aussi aux formations gymnasiales dispensées par des institutions privées délivrant un certificat de maturité reconnu.
-Art. 7
-Collaboration entre le secondaire I et le secondaire II
+Art. 7 Collaboration entre le secondaire I et le secondaire II
 1
 Les gymnases cantonaux veillent à partager leurs expériences avec les
 écoles du degré secondaire I, notamment en ce qui concerne *
@@ -182,15 +175,12 @@ c* …
 
 4
 
-Art. 8
-
-Première année de la formation gymnasiale dans la partie francophone du canton *
+Art. 8 Première année de la formation gymnasiale dans la partie francophone du canton *
 1
 Les communes de la partie francophone du canton dont les élèves suivent la
 première année d'une formation gymnasiale bilingue dans un gymnase cantonal concluent un contrat avec l’Office des écoles moyennes et de la formation
 professionnelle. *
-Art. 9
-Admission
+Art. 9 Admission
 1
 L’admission à une formation gymnasiale est subordonnée, dans la partie germanophone du canton, à une recommandation de l’école obligatoire, et dans la
 partie francophone du canton, à une évaluation de l’école obligatoire ou à un
@@ -202,8 +192,7 @@ Pour l’admission à des formations à vocation particulière, les aptitudes co
 
 La Direction de l’instruction publique et de la culture règle la procédure et la
 sélection en fonction des aptitudes par voie d’ordonnance. *
-Art. 10
-Limites d’âge
+Art. 10 Limites d’âge
 1
 Des limites d’âge sont fixées pour l’admission dans les filières gymnasiales. *
 2
@@ -214,8 +203,7 @@ voie d’ordonnance. *
 
 …*
 
-Art. 11
-Lieu de la formation
+Art. 11 Lieu de la formation
 1
 Les élèves fréquentent en principe le gymnase choisi à l’inscription.
 2
@@ -234,8 +222,7 @@ l’optimisation de l’organisation de l’école,
 les locaux disponibles dans l’école ou
 l’intérêt d’équilibrer les effectifs de classe.
 
-Art. 12
-Promotions
+Art. 12 Promotions
 1
 La Direction de l’instruction publique et de la culture règle les promotions par
 voie d’ordonnance. *
@@ -245,8 +232,7 @@ voie d’ordonnance. *
 433.121
 
 2.2 Commission cantonale de maturité (CCM)
-Art. 13
-Composition, organisation
+Art. 13 Composition, organisation
 1
 La CCM se compose
 a
@@ -265,8 +251,7 @@ prennent part aux séances de la CCM avec voix consultative. *
 4
 
 L’Office des écoles moyennes et de la formation professionnelle assure le secrétariat. *
-Art. 14
-Tâches
+Art. 14 Tâches
 1
 La CCM exerce les tâches et les attributions suivantes pour les formations
 gymnasiales cantonales et pour les formations gymnasiales dispensées par
@@ -307,13 +292,11 @@ Après avoir consulté la Conférence des directions de gymnase, la CCM
 Elle autorise les mesures de compensation des désavantages et les objectifs
 d’apprentissage individuels, pour autant qu'ils aient une incidence sur l’examen
 de maturité. *
-Art. 15
-Ecoles suisses à l’étranger
+Art. 15 Ecoles suisses à l’étranger
 1
 La CCM aide les écoles suisses à l’étranger patronnées par le canton de
 Berne à assurer la qualité des titres de fin d’études qu’elles délivrent.
-Art. 16
-Experts principaux et expertes principales
+Art. 16 Experts principaux et expertes principales
 1
 Les experts principaux et les expertes principales:
 a
@@ -353,7 +336,7 @@ adaptées par voie d’ordonnance. *
 3
 
 Les critères de réussite énoncés à l’article 16 de l’ordonnance du Conseil fédéral/du règlement de la CDIP du 16 janvier 1995 sur la reconnaissance des
-certificats de maturité gymnasiale (RRM)1) sont applicables. *
+certificats de maturité gymnasiale (RRM)2) sont applicables. *
 4
 
 La Direction de l’instruction publique et de la culture règle les examens de
@@ -364,12 +347,11 @@ Toutes les dispositions régissant les examens de maturité s’appliquent égal
 
 3 Formations en école de culture générale
 3.1 Dispositions générales
-Art. 18
-Formations
+Art. 18 Formations
 1
 Les formations en école de culture générale sont proposées dans les domaines de la santé, du travail social et de la pédagogie ou dans une combinaison des trois en conformité avec le règlement du 12 juin 2003 de la CDIP
 concernant la reconnaissance des certificats délivrés par les écoles de culture
-générale2). *
+générale3). *
 2
 
 Elles font suite à l’enseignement de l’école obligatoire et durent trois ans jusqu’au certificat d’école de culture générale. *
@@ -384,14 +366,13 @@ l’institution tertiaire dispensant cette formation. *
 
 La direction d’école peut prolonger, selon les cas, jusqu’à six ans la durée
 des formations en école de culture générale pour les élèves possédant des talents particuliers.
-Art. 19
-Mesures de soutien
+Art. 19 Mesures de soutien
 1
 Dans les formations en école de culture générale, des cours de soutien
 peuvent être proposés pour l’intégration des élèves allophones et des mesures
 de compensation des désavantages pour les élèves en situation de handicap. *
-1)
 2)
+3)
 
 RSB 439.181.1
 RSB 439.181.1
@@ -408,8 +389,7 @@ Des objectifs d’apprentissage individuels dérogeant au plan d’études peuve
 
 La Direction de l’instruction publique et de la culture règle les mesures de
 soutien par voie d’ordonnance. *
-Art. 20
-Adoption des plans d’études
+Art. 20 Adoption des plans d’études
 1
 La Direction de l’instruction publique et de la culture édicte les plans d’études
 pour les formations en école de culture générale. *
@@ -418,14 +398,13 @@ pour les formations en école de culture générale. *
 Les plans d’études s’appliquent également aux formations en école de culture
 générale dispensées par des institutions privées délivrant un titre de fin
 d’études reconnu.
-Art. 21
-Admission
+Art. 21 Admission
 1
 L’admission à une formation en école de culture générale sanctionnée par un
 certificat d’école de culture générale est subordonnée, dans la partie germanophone du canton, à une recommandation de l’école obligatoire, et dans la partie francophone du canton, à une évaluation de l’école obligatoire, ou à un examen, ou à une formation préalable reconnue. *
 2
 
-Si le Conseil-exécutif a décidé de limiter les admissions et que les élèves re commandés ne puissent pas tous être acceptés, un examen a lieu pour l’ensemble des candidats et candidates.
+Si le Conseil-exécutif a décidé de limiter les admissions et que les élèves recommandés ne puissent pas tous être acceptés, un examen a lieu pour l’ensemble des candidats et candidates.
 3
 
 L’admission à la filière de maturité spécialisée est subordonnée aux notes du
@@ -433,9 +412,8 @@ certificat d’école de culture générale. Si la filière de maturité spécia
 pouvoir justifier d’une place de stage. *
 4
 
-La Direction de l’instruction publique et de la culture règle les autres conditions, la procédure et la sélection en fonction des aptitudes par voie d’ordon nance. *
-Art. 22 *
-Limite d’âge
+La Direction de l’instruction publique et de la culture règle les autres conditions, la procédure et la sélection en fonction des aptitudes par voie d’ordonnance. *
+Art. 22 * Limite d’âge
 1
 Des limites d’âge sont fixées pour l’admission aux formations en école de
 culture générale.
@@ -448,8 +426,7 @@ voie d’ordonnance. *
 
 433.121
 
-Art. 23
-Lieu de la formation
+Art. 23 Lieu de la formation
 1
 Les élèves fréquentent en principe l’école de culture générale choisie à l’inscription.
 2
@@ -468,16 +445,14 @@ l’optimisation de l’organisation de l’école,
 les locaux disponibles dans l’école ou
 l’intérêt d’équilibrer les effectifs de classe.
 
-Art. 24
-Promotions
+Art. 24 Promotions
 1
 La Direction de l’instruction publique et de la culture règle les promotions par
 voie d’ordonnance. *
 
 3.2 Commission cantonale d’examen pour les écoles de culture
 générale (CCECG)
-Art. 25
-Composition, organisation
+Art. 25 Composition, organisation
 1
 La CCECG se compose *
 a * des experts principaux et des expertes principales et
@@ -502,8 +477,7 @@ L’Office des écoles moyennes et de la formation professionnelle assure le sec
 
 10
 
-Art. 26
-Tâches
+Art. 26 Tâches
 1
 La CCECG exerce les tâches et les attributions suivantes pour les formations
 en école de culture générale cantonales et pour les formations en école de
@@ -544,8 +518,7 @@ culture générale, la CCECG édicte des directives sur le déroulement et l’�
 
 Elle autorise les mesures de compensation des désavantages et les objectifs
 d’apprentissage individuels, pour autant qu'ils aient une incidence sur les examens finaux. *
-Art. 27
-Experts principaux et expertes principales
+Art. 27 Experts principaux et expertes principales
 1
 Les experts principaux et les expertes principales:
 a
@@ -587,7 +560,7 @@ réglementations par voie d’ordonnance. *
 
 Les critères de réussite énoncés aux articles 13 et 17 du règlement du 12 juin
 2003 de la CDIP concernant la reconnaissance des certificats délivrés par les
-écoles de culture générale1) sont applicables aux examens de certificat d’école
+écoles de culture générale4) sont applicables aux examens de certificat d’école
 de culture générale et aux examens de maturité spécialisée. *
 4
 
@@ -601,7 +574,7 @@ générale et les examens de maturité spécialisée s’appliquent également a
 formations dispensées par des institutions privées délivrant des titres de fin
 d’études d’école de culture générale reconnus. *
 
-1)
+4)
 
 RSB 439.181.1
 
@@ -613,10 +586,8 @@ RSB 439.181.1
 d’études reconnus d’enseignement général du degré secondaire II
 et formations spéciales préparant à l’entrée dans des filières de
 hautes écoles déterminées *
-Art. 29
-
-Passerelle maturité professionnelle et maturité spécialisée –
-hautes écoles universitaires *
+Art. 29 Passerelle maturité professionnelle et maturité spécialisée – hautes
+écoles universitaires *
 1
 La passerelle maturité professionnelle et maturité spécialisée – hautes écoles
 universitaires est proposée aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu à l'échelle suisse
@@ -637,9 +608,7 @@ Les formations dispensées par des institutions privées doivent se conformer
 au plan d’études pour la passerelle maturité professionnelle et maturité spécialisée – hautes écoles universitaires, aux dispositions régissant l’admission aux
 examens ainsi qu’à celles régissant l'examen complémentaire. Il incombe à
 l’autorité publique compétente de faire passer l'examen complémentaire. *
-Art. 30
-
-Préparation à des filières de hautes écoles déterminées
+Art. 30 Préparation à des filières de hautes écoles déterminées
 1 Cours proposés
 1
 Des cours préparatoires sont proposés pour l’entrée dans des filières de
@@ -660,8 +629,7 @@ cours proposés. *
 
 433.121
 
-Art. 31
-2 Compétences
+Art. 31 2 Compétences
 1
 La Direction de l’instruction publique et de la culture édicte les plans d’études
 pour les cours préparatoires. *
@@ -675,8 +643,7 @@ Dans la procédure d’admission, les aptitudes particulières peuvent être vé
 
 5 Ecoles moyennes cantonales
 5.1 Dispositions générales
-Art. 32
-Communes-sièges, organisation
+Art. 32 Communes-sièges, organisation
 1
 Le choix des communes-sièges obéit en premier lieu à des considérations relevant de la politique éducative et à des considérations économiques.
 2
@@ -691,13 +658,11 @@ et formations en école de culture générale qui y sont dispensées. *
 4
 
 Les écoles de culture générale sont gérées comme des sections de gymnases.
-Art. 33
-Enseignement
+Art. 33 Enseignement
 1
 La Direction de l’instruction publique et de la culture fixe par voie d’ordonnance les modalités de détail relatives à l’enseignement, en particulier au début de l’année scolaire, ainsi qu’à l’organisation de l’enseignement et des
 classes. *
-Art. 34
-Temps d’enseignement
+Art. 34 Temps d’enseignement
 1
 L’année scolaire dans les écoles moyennes comprend 39 semaines d’école.
 2
@@ -720,8 +685,7 @@ cadre. *
 Ce temps d’enseignement vaut également pour les formations dispensées
 par des institutions privées subventionnées délivrant des titres de fin d’études
 reconnus.
-Art. 35
-Règlement d’école
+Art. 35 Règlement d’école
 1
 Le règlement d’école règle en particulier
 a
@@ -736,8 +700,7 @@ les droits et obligations des élèves,
 …
 l’édiction d’autres règlements internes à l’école.
 
-Art. 36
-Conseil et surveillance
+Art. 36 Conseil et surveillance
 1
 La Section des écoles moyennes de l’Office des écoles moyennes et de la
 formation professionnelle conseille et surveille les écoles moyennes. *
@@ -751,9 +714,7 @@ En tant qu’autorité de surveillance, elle a en tout temps accès aux écoles
 moyennes et est habilitée à consulter les dossiers tenus par celles-ci.
 
 5.2 Direction d’école, conférences des directions d’école
-Art. 37
-
-Direction d’école
+Art. 37 Direction d’école
 1 Membres assumant la responsabilité générale
 1
 L’Office des écoles moyennes et de la formation professionnelle nomme les
@@ -768,12 +729,11 @@ l’extérieur.
 
 433.121
 
-Art. 38
-2 Tâches
+Art. 38 2 Tâches
 1
 La direction d’école est responsable de la direction de l’école conformément à
 l’article 89 de l’ordonnance du 28 mars 2007 sur le statut du corps enseignant
-(OSE)1). *
+(OSE)5). *
 2
 
 Elle assume en outre les tâches suivantes:
@@ -794,8 +754,7 @@ e
 3
 Elle assume les tâches imposées par la législation sur l’école obligatoire pour
 les classes de l’école obligatoire.
-Art. 39
-Administration d’école
+Art. 39 Administration d’école
 1
 La direction d’école définit les tâches spéciales conformément à l’article 90
 OSE en fonction des besoins de l’école. *
@@ -803,9 +762,7 @@ OSE en fonction des besoins de l’école. *
 
 Elle décrit ces tâches spéciales dans les descriptifs de postes. *
 
-Art. 40
-
-Conférence des directions de gymnase (CDG)
+Art. 40 Conférence des directions de gymnase (CDG)
 1 Composition, organisation
 1
 Les membres des directions des gymnases cantonaux qui en assument la
@@ -816,9 +773,9 @@ conférences des directions de gymnase régionales.
 2
 
 La Conférence des directions de gymnase se dote d’un règlement interne.
-Celui-ci est approuvé par l’Office des écoles moyennes et de la formation pro fessionnelle. *
+Celui-ci est approuvé par l’Office des écoles moyennes et de la formation professionnelle. *
 
-1)
+5)
 
 RSB 430.251.0
 
@@ -826,8 +783,7 @@ RSB 430.251.0
 
 16
 
-Art. 41
-2 Tâches
+Art. 41 2 Tâches
 1
 La Conférence des directions de gymnase conseille l’Office des écoles
 moyennes et de la formation professionnelle *
@@ -853,9 +809,7 @@ représentants du degré secondaire I et
 f * représente les intérêts des écoles envers la Direction de l’instruction publique et de la culture.
 3
 Elle peut faire des propositions à l’Office des écoles moyennes et de la formation professionnelle. *
-Art. 42
-
-Conférence des directions d’école de culture générale (CDECG)
+Art. 42 Conférence des directions d’école de culture générale (CDECG)
 1 Composition, organisation
 1
 Les membres des directions d’école responsables pour les formations cantonales en école de culture générale et les directions des écoles de culture générale privées délivrant un titre de fin d’études reconnu sur le plan cantonal
@@ -869,8 +823,7 @@ formation professionnelle. *
 
 433.121
 
-Art. 43
-2 Tâches
+Art. 43 2 Tâches
 1
 La Conférence des directions d’école de culture générale conseille l’Office
 des écoles moyennes et de la formation professionnelle *
@@ -898,9 +851,7 @@ soigne les relations avec la Commission cantonale d’examen pour les
 Elle peut faire des propositions sur les formations en école de culture générale à l’Office des écoles moyennes et de la formation professionnelle. *
 
 5.3 Commissions scolaires
-Art. 44
-
-Commissions scolaires
+Art. 44 Commissions scolaires
 1 Composition et organisation
 1
 La composition des commissions scolaires s’inspire, pour l’ensemble du canton, de la représentation proportionnelle au Grand Conseil et tient compte
@@ -934,8 +885,7 @@ définition du programme de formation et l’organisation de la vie scolaire
 dans la mesure où elles ne concernent personnellement ni des membres
 de la direction d’école ni des membres du corps enseignant ni des élèves.
 
-Art. 45
-2 Tâches et attributions
+Art. 45 2 Tâches et attributions
 1
 La commission scolaire soutient la direction d’école et le corps enseignant
 dans le développement de l’école.
@@ -968,8 +918,7 @@ prendre position.
 
 Le règlement d’école peut déléguer d’autres tâches à la commission scolaire.
 
-Art. 46
-Obligation de garder le secret
+Art. 46 Obligation de garder le secret
 1
 Les personnes qui participent à une séance de la commission scolaire ne
 doivent divulguer aucune information sur les dossiers considérés comme confidentiels de par leur nature ou en vertu d’une disposition spéciale. Cette obligation s’impose également aux personnes informées du contenu des délibérations par leur délégation ou par le procès-verbal.
@@ -979,8 +928,7 @@ doivent divulguer aucune information sur les dossiers considérés comme confide
 433.121
 
 5.4 Corps enseignant, conférences du corps enseignant
-Art. 47
-Tâches
+Art. 47 Tâches
 1
 Au sens du mandat qu’ils doivent assumer en vertu de la législation sur le statut du corps enseignant, les membres du corps enseignant doivent aussi accomplir en particulier les tâches suivantes:
 a
@@ -991,16 +939,14 @@ participer à la préparation de l’élève au choix d’études;
 encadrer des travaux personnels importants et
 assumer la collaboration au niveau cantonal.
 
-Art. 48
-Collèges cantonaux de discipline
+Art. 48 Collèges cantonaux de discipline
 1
 Les enseignants et enseignantes spécialisés dans une discipline et leurs homologues des institutions privées se réunissent en collège cantonal.
 2
 
 Le collège cantonal est subordonné à la Conférence des directions de gymnase. Il la conseille sur toutes les questions relatives à l’enseignement de la
 discipline considérée et contribue à la mise en œuvre des plans d’études cantonaux.
-Art. 49
-Fonction de maître ou de maîtresse de classe
+Art. 49 Fonction de maître ou de maîtresse de classe
 1
 La direction de l’école désigne pour chaque classe un maître ou une maîtresse de classe qui, en vertu de la mission pédagogique et éducative de
 l’école, accomplit en particulier les tâches suivantes:
@@ -1013,9 +959,7 @@ enseignantes en cas de difficultés ou d’irrégularités.
 2
 Pour les classes dans des formations spécifiquement axées sur les besoins
 des adultes, elle peut adopter d’autres solutions pour accomplir les tâches susmentionnées.
-Art. 50
-
-Conférence du corps enseignant
+Art. 50 Conférence du corps enseignant
 1 Organisation
 1
 La Conférence du corps enseignant est convoquée par la direction de l’école
@@ -1043,8 +987,7 @@ durée déterminée ou indéterminée disposent du droit de vote sans restrictio
 Une représentation appropriée des élèves, disposant du droit de vote sans
 restrictions, participe aux affaires concernant la définition du programme de formation et l’organisation de la vie scolaire. Elle ne participe pas aux affaires
 concernant personnellement des membres du corps enseignant ou des élèves.
-Art. 51
-2 Tâches
+Art. 51 2 Tâches
 1
 La Conférence du corps enseignant s’occupe de toutes les questions de principe, qu’elles se rapportent à l’école en général ou à des élèves en particulier.
 Elle voue une attention particulière à la qualité de l’enseignement et aux innovations scolaires.
@@ -1072,8 +1015,7 @@ Les autres tâches de la Conférence du corps enseignant sont fixées dans le
 règlement d’école.
 
 5.5 Elèves
-Art. 52
-Participation
+Art. 52 Participation
 1
 Les élèves ont un droit d’intervention approprié dans la définition du programme de formation et l’organisation de la vie scolaire.
 2
@@ -1086,18 +1028,14 @@ règlement de l’école.
 
 433.121
 
-Art. 53
-Participation à des manifestations scolaires
+Art. 53 Participation à des manifestations scolaires
 1
 La direction d’école peut déclarer obligatoire la participation à des manifestations scolaires en dehors de l’horaire des leçons.
-Art. 54
-
-Absences et dispenses dans les classes de la scolarité post-obligatoire *
+Art. 54 Absences et dispenses dans les classes de la scolarité post-obligatoire *
 1
 La Direction de l’instruction publique et de la culture règle les absences et les
 dispenses par voie d’ordonnance. *
-Art. 55
-Conseil en cas de difficultés scolaires
+Art. 55 Conseil en cas de difficultés scolaires
 1
 Les écoles moyennes veillent à assurer un conseil aux élèves en butte à des
 difficultés scolaires ou personnelles.
@@ -1109,8 +1047,7 @@ Les services psychologiques pour enfants et adolescents soutiennent les
 
 La direction d’école informe les élèves de cette possibilité.
 
-Art. 56
-Orientation scolaire et professionnelle
+Art. 56 Orientation scolaire et professionnelle
 1
 L’orientation scolaire et professionnelle soutient les écoles moyennes cantonales et les formations dispensées par des institutions privées délivrant des
 titres de fin d’études reconnus dans le domaine de la préparation au choix
@@ -1121,8 +1058,7 @@ Elle informe les élèves des programmes d’études et les conseille sur les ch
 d’études et les choix professionnels ainsi qu’en cas de difficultés dans leur parcours de formation ou leur parcours professionnel.
 
 5.6 Parents
-Art. 57
-Information
+Art. 57 Information
 1
 La direction d’école et le corps enseignant informent régulièrement les parents des élèves sur la formation, notamment sur le plan d’études, les manifestations scolaires, les promotions, les examens et les dispositions relatives aux
 titres de fin d’études.
@@ -1147,8 +1083,7 @@ ou la santé de l’élève paraissent menacés.
 
 6 Reconnaissance de titres de fin d’études délivrés par des
 institutions privées
-Art. 58
-Demandes de reconnaissance
+Art. 58 Demandes de reconnaissance
 1
 Les demandes de reconnaissance de titres de fin d’études délivrés par des
 institutions privées sont présentées à l’Office des écoles moyennes et de la formation professionnelle. *
@@ -1174,8 +1109,7 @@ d’autres documents. *
 
 Les demandes sont soumises à la commission responsable des titres de fin
 d’études.
-Art. 59
-Garantie de la qualité des titres de fin d’études
+Art. 59 Garantie de la qualité des titres de fin d’études
 1
 Afin de garantir la qualité des titres délivrés, l’Office des écoles moyennes et
 de la formation professionnelle peut édicter des directives sur *
@@ -1191,8 +1125,7 @@ les modalités et l’étendue de la collecte des données.
 
 433.121
 
-Art. 60
-Rapport annuel
+Art. 60 Rapport annuel
 1
 Les institutions privées délivrant des titres de fin d’études reconnus présentent un rapport annuel à l’Office des écoles moyennes et de la formation
 professionnelle. Celui-ci contient *
@@ -1207,8 +1140,7 @@ des informations sur les modifications du profil de qualification des
 membres du corps enseignant,
 des indications sur la gestion de la qualité.
 
-Art. 61
-Révocation de la reconnaissance
+Art. 61 Révocation de la reconnaissance
 1
 La reconnaissance est révoquée dans les cas suivants:
 a
@@ -1220,9 +1152,7 @@ si les conditions énoncées à l’article 48 LEM ne sont plus réunies ou
 si le résultat du contrôle de qualité est à plusieurs reprises insatisfaisant.
 
 7 Octroi de subventions
-Art. 62
-
-Formations sanctionnées par des titres de fin d’études reconnus
+Art. 62 Formations sanctionnées par des titres de fin d’études reconnus
 1 Principe
 1
 Les subventions sont versées sous forme de montant forfaitaire par élève
@@ -1241,8 +1171,7 @@ il le fixe par appréciation. *
 
 …*
 
-Art. 63 *
-2 Affectation et provisions autorisées *
+Art. 63 * 2 Affectation et provisions autorisées *
 1
 Les institutions privées effectuent un calcul des marges contributives distinguant entre les formations subventionnées et les formations non subventionnées, qu’elles soumettent au service compétent de la Direction de l’instruction
 publique et de la culture. *
@@ -1254,8 +1183,7 @@ publique et de la culture. *
 2
 
 L’école peut disposer librement des excédents éventuels réalisés dans la formation gymnasiale. Ceux-ci peuvent être pris en compte pour la prochaine période de subventionnement au moment de l’établissement du taux de subventionnement.
-Art. 64
-Autres subventions
+Art. 64 Autres subventions
 1
 Des subventions pour des formations spéciales d’institutions privées préparant à des filières de hautes écoles déterminées peuvent être versées aux
 conditions suivantes:
@@ -1290,15 +1218,12 @@ Les demandes doivent être adressées à l’Office des écoles moyennes et de
 la formation professionnelle. *
 
 8 Pilotage des formations
-Art. 65
-
-Conclusion de conventions de prestations et de contrats de prestations
+Art. 65 Conclusion de conventions de prestations et de contrats de prestations
 1
 L’Office des écoles moyennes et de la formation professionnelle conclut des
 conventions de prestations avec les prestataires cantonaux et des contrats de
 prestations avec les institutions privées au bénéfice de subventions. *
-Art. 66
-Contenu des conventions de prestations
+Art. 66 Contenu des conventions de prestations
 1
 Les conventions de prestations conclues avec des prestataires cantonaux
 contiennent les indications suivantes:
@@ -1332,8 +1257,7 @@ h
 i
 k
 
-Art. 67
-Contrats de prestations avec des institutions privées
+Art. 67 Contrats de prestations avec des institutions privées
 1
 Les contrats de prestations conclus avec des institutions privées contiennent
 les indications suivantes:
@@ -1360,8 +1284,7 @@ k
 les modalités et l’étendue de la collecte des données et
 l
 les dispositions réglant les responsabilités.
-Art. 68
-2 Résiliation du contrat de prestations
+Art. 68 2 Résiliation du contrat de prestations
 1
 L’Office des écoles moyennes et de la formation professionnelle peut résilier
 le contrat de prestations pour la fin d’une année scolaire ou civile moyennant
@@ -1387,11 +1310,10 @@ L’Office des écoles moyennes et de la formation professionnelle peut réclame
 
 Il prend des mesures d’accompagnement destinées à protéger les élèves et
 le corps enseignant.
-Art. 69
-Controlling
+Art. 69 Controlling
 1
 Dans le cadre d’un controlling régulier, la Section des écoles moyennes de
-l’Office des écoles moyennes et de la formation professionnelle contrôle la réalisation des objectifs des formations proposées, leur rentabilité et leur conformi té aux prescriptions. Elle se fonde pour ce faire sur les normes de qualité cantonales. *
+l’Office des écoles moyennes et de la formation professionnelle contrôle la réalisation des objectifs des formations proposées, leur rentabilité et leur conformité aux prescriptions. Elle se fonde pour ce faire sur les normes de qualité cantonales. *
 2
 
 Elle s’assure au surplus que les postes qui ne figurent pas à l’état des postes
@@ -1399,14 +1321,12 @@ cantonal entrent dans le cadre des ressources autorisées. *
 
 9 Financement des formations cantonales
 9.1 Dispositions générales
-Art. 70
-Prestataires cantonaux
+Art. 70 Prestataires cantonaux
 1
 Le canton assume les coûts de l’offre de prestations après déduction des
 subventions d’autres cantons, des taxes de scolarité et de cours ainsi que
 d’autres recettes.
-Art. 71
-Cantines et internats
+Art. 71 Cantines et internats
 1
 Le canton peut, pour de justes motifs, participer aux frais annuels de cantines
 et d’internats, pour autant que ces institutions ne puissent pas être gérées de
@@ -1428,8 +1348,7 @@ une ouverture nécessaire en soirée.
 Les prestations qui, pour des raisons pédagogiques ou liées à l’organisation
 de l’enseignement, vont au-delà des prestations nécessaires doivent couvrir
 les coûts et ne peuvent pas concurrencer les prestataires privés.
-Art. 72
-Pool de direction
+Art. 72 Pool de direction
 1
 Pour l’accomplissement des tâches de direction, chaque école a un pool de
 direction exprimé en pourcentage de degré d’occupation.
@@ -1455,8 +1374,7 @@ de collaborateurs et collaboratrices.
 
 Le pool de direction d’école ne peut pas être augmenté en transformant
 d’autres ressources.
-Art. 73 *
-Pool destiné aux tâches spéciales *
+Art. 73 * Pool destiné aux tâches spéciales *
 1
 Un pool exprimé en pourcentage de degré d’occupation est attribué à chaque
 école pour l’accomplissement de tâches spéciales.
@@ -1468,7 +1386,10 @@ La taille du pool destiné aux tâches spéciales dépend du pool de direction.
 
 Le pool destiné aux tâches spéciales est augmenté *
 
-a * pour rétribuer le maître ou la maîtresse de classe, du pourcentage de degré d’occupation équivalant à une leçon par classe;
+a * de cinq pour cent de degré d’occupation par classe pour rétribuer la fonction de maîtrise de classe, l'allocation prévue à l'article 36b OSE étant
+comptabilisée à part;
+a1 * pour rétribuer le soutien apporté aux membres du corps enseignant en
+début de carrière ou reprenant l'activité d'enseignement;
 b * pour rétribuer
 1. * des tâches liées à l'encadrement d'élèves en stage dans le cadre de
 la filière de maturité spécialisée,
@@ -1478,8 +1399,7 @@ en situation de handicap ou
 4. * des tâches qui concernent toute l'école.
 4
 …*
-Art. 74
-Emploi des ressources des pools *
+Art. 74 Emploi des ressources des pools *
 1
 Les ressources des pools sont employées en règle générale pour rémunérer
 des engagements régis par la législation sur le statut du corps enseignant. *
@@ -1494,16 +1414,12 @@ employées pour rémunérer des engagements régis par la législation sur
 le personnel ou
 transformées en ressources matérielles et utilisées comme telles.
 
-Art. 75 *
-
-…
-
 433.121
 
 28
 
-Art. 76
-Augmentation des pools *
+Art. 75 * …
+Art. 76 Augmentation des pools *
 1
 Pour les structures scolaires bilingues ou complexes, le pool de direction et le
 pool destiné aux tâches spéciales peuvent être augmentés de cinquante pour
@@ -1516,8 +1432,7 @@ spécial au sens de l’article 94 OSE, augmenter pour une durée déterminée l
 pool de direction et le pool destiné aux tâches spéciales. *
 
 9.2 Taxes
-Art. 77 *
-Taxes de scolarité et de cours
+Art. 77 * Taxes de scolarité et de cours
 1
 Les taxes afférentes aux formations gymnasiales qui soutiennent des talents
 particuliers s’élèvent à
@@ -1554,8 +1469,7 @@ santé.
 5
 Les taxes de scolarité et de cours sont exigibles au début du semestre. Dans
 des cas motivés, les taxes peuvent être remboursées.
-Art. 78
-Exemption de taxes
+Art. 78 Exemption de taxes
 1
 Dans des cas de rigueur, la direction d’école peut, sur demande, exempter
 partiellement ou totalement les personnes concernées des taxes dues pour la
@@ -1564,32 +1478,29 @@ fréquentation de formations payantes.
 
 Les élèves qui reçoivent des subsides de formation du canton ne sont pas
 exemptés des taxes.
-Art. 79
-Taxes d’examen
+Art. 79 Taxes d’examen
 1
 Les taxes pour l’examen de maturité ainsi que pour les examens finaux des
 formations en école de culture générale sont fixées dans l’ordonnance du 22
 février 1995 fixant les émoluments de l’administration cantonale (ordonnance
-sur les émoluments, OEmo)1).
+sur les émoluments, OEmo)6).
 2
 
 La taxe d’examen est remboursée si le candidat ou la candidate a retiré son
 inscription au moins deux semaines avant le début des épreuves écrites en
 présentant un certificat médical ou pour d’autres justes motifs.
-Art. 80
-Autres taxes
+Art. 80 Autres taxes
 1
 Les autres taxes sont régies par les dispositions cantonales sur les émoluments conformément à l’OEmo.
 
 9.3 Indemnités et frais
-Art. 81
-Commissions, experts et expertes
+Art. 81 Commissions, experts et expertes
 1
 La Direction de l’instruction publique et de la culture règle par voie d’ordonnance les indemnités et les frais *
 a
 b
 c
-1)
+6)
 
 du président ou de la présidente ainsi que des membres de la commission de maturité et de la commission d’examen pour les écoles de culture
 générale,
@@ -1610,10 +1521,8 @@ faire appel à un remplaçant ou une remplaçante, le canton assume les frais de
 remplacement.
 
 10 Collaboration intercantonale
-Art. 82
-
-Elèves dont le domicile légal en matière de subsides de formation
-est situé hors du canton
+Art. 82 Elèves dont le domicile légal en matière de subsides de formation est
+situé hors du canton
 1
 La direction d’école autorise les élèves dont le domicile légal en matière de
 subsides de formation est situé hors du canton à suivre une formation dans
@@ -1624,13 +1533,12 @@ aux frais. Cette garantie de participation peut également être donnée par les
 
 L’écolage est conforme aux tarifs fixés dans la Convention scolaire régionale
 du 23 novembre 2007 concernant l’accueil réciproque d’élèves et le versement
-de contributions (CSR 2009)1) si
+de contributions (CSR 2009)7) si
 a * aucune convention sur des contributions réciproques en matière d’écolage n’existe avec le canton concerné ou si
 b * l’écolage est pris en charge par les élèves, leurs parents ou des tiers.
 3
 Les dates déterminantes pour la facturation sont le 15 novembre pour la première moitié du montant et le 15 mai pour le solde.
-Art. 83
-Elèves invités
+Art. 83 Elèves invités
 1
 La direction d’école peut autoriser des élèves invités à fréquenter les cours
 dans les limites des places disponibles. *
@@ -1639,7 +1547,7 @@ dans les limites des places disponibles. *
 Les élèves qui fréquentent une école moyenne cantonale pendant douze
 mois au maximum dans le cadre d’échanges scolaires ne paient pas d’écolage.
 
-1)
+7)
 
 RSB 439.14
 
@@ -1647,8 +1555,7 @@ RSB 439.14
 
 433.121
 
-Art. 84
-Fréquentation scolaire extracantonale
+Art. 84 Fréquentation scolaire extracantonale
 1
 La Section des écoles moyennes de l’Office des écoles moyennes et de la
 formation professionnelle peut sur demande, pour des élèves ayant achevé la
@@ -1679,19 +1586,17 @@ Les dispositions de l’ordonnance sur les écolages sont applicables aux élèv
 faisant partie de la scolarité obligatoire.
 
 11 Protection des données
-Art. 85
-Collecte des données
+Art. 85 Collecte des données
 1
 L’Office des écoles moyennes et de la formation professionnelle détermine la
 nature et l’étendue des données personnelles saisies dans les écoles
 moyennes. *
-Art. 86
-Traitement des données personnelles
+Art. 86 Traitement des données personnelles
 1
 La direction d’école est responsable de l’observation des dispositions de la loi
-du 19 février 1986 sur la protection des données (LCPD) 1) lors du traitement
+du 19 février 1986 sur la protection des données (LCPD)8) lors du traitement
 des données personnelles à l’école.
-1)
+8)
 
 RSB 152.04
 
@@ -1699,8 +1604,7 @@ RSB 152.04
 
 32
 
-Art. 87
-Communication de données personnelles
+Art. 87 Communication de données personnelles
 1
 Les écoles peuvent imprimer un annuaire pour faciliter la communication interne.
 2
@@ -1730,8 +1634,7 @@ Les seules données pouvant être publiées dans la zone non sécurisée de l’
 attribuées par l’école.
 
 12 Exécution
-Art. 88
-Ordonnance de Direction
+Art. 88 Ordonnance de Direction
 1
 La Direction de l’instruction publique et de la culture règle par voie d’ordonnance *
 a
@@ -1763,33 +1666,30 @@ les mesures d’appui et de soutien,
 
 h
 i
-k
+k*
 
 les détails relatifs à l’enseignement,
 les absences et les dispenses,
 le financement de cantines et d’internats de même que les indicateurs
-correspondants ainsi que
-l
-les indemnités et les frais.
+correspondants,
+l * les indemnités et les frais, ainsi que
+m * les modalités de détail concernant la rétribution du soutien apporté aux
+membres du corps enseignant en début de carrière ou reprenant l’activité
+d’enseignement.
 2
 …*
 
 13 Dispositions transitoires et dispositions finales
-Art. 89
-Règlements d’école
+Art. 89 Règlements d’école
 1
 Les règlements d’école adoptés en vertu de l’ancien droit doivent être adaptés au nouveau droit jusqu’au 31 juillet 2010 au plus tard.
-Art. 90
-Subvention, conventions et contrats de prestations
+Art. 90 Subvention, conventions et contrats de prestations
 1
 Les décisions de subvention ainsi que les conventions et contrats de prestations régis par les anciennes dispositions seront adaptés à la nouvelle législation à leur expiration.
-Enseignement gymnasial de 9e année, contrats avec les communes
+Art. 91 Enseignement gymnasial de 9e année, contrats avec les communes
 1
 Les contrats conclus entre les communes et les gymnases sur la fréquentation de l’enseignement gymnasial de 9e année restent applicables.
-Art. 91
-
-Art. 92
-Validité limitée de l’ancien droit
+Art. 92 Validité limitée de l’ancien droit
 1
 La personne qui a commencé une formation gymnasiale régie par l’ancien
 droit la termine conformément à ce droit, examen de maturité et répétitions
@@ -1805,8 +1705,7 @@ La présente disposition s’applique aussi aux élèves fréquentant des format
 
 34
 
-Art. 93
-Modification d’actes législatifs
+Art. 93 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -1819,17 +1718,16 @@ Les actes législatifs suivants sont modifiés:
 
 Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la
 Direction de l’instruction publique (Ordonnance d’organisation INS, OO
-INS):1)
+INS):9)
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments; OEmo): 2)
-Ordonnance du 23 mai 2001 sur les écolages (OE):3)
-Ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE): 4)
-Ordonnance du 4 août 1993 sur l’école obligatoire (OEO): 5)
-Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP): 6)
-Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF): 7)
+cantonale (Ordonnance sur les émoluments; OEmo):10)
+Ordonnance du 23 mai 2001 sur les écolages (OE):11)
+Ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE):12)
+Ordonnance du 4 août 1993 sur l’école obligatoire (OEO):13)
+Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP):14)
+Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF):15)
 
-Art. 94
-Abrogation d’actes législatifs
+Art. 94 Abrogation d’actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -1842,8 +1740,7 @@ ordonnance du 5 avril 2005 sur les écoles cantonales de maturité spécialisée
 ordonnance du 23 juin 2004 réglant l’admission et la promotion dans les
 écoles cantonales de maturité spécialisée (OAPEMSp) (RSB 433.521).
 
-Art. 95
-Entrée en vigueur
+Art. 95 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er août 2008.
 
@@ -1853,21 +1750,21 @@ Art. T1-1 *
 La période de fonction des membres de la Commission cantonale de maturité
 et de la Commission cantonale d'examen pour les écoles de culture générale
 commencée le 1er août 2011 est prolongée jusqu'au 31 décembre 2015.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+9)
 
 RSB 152.221.181
 RSB 154.21
+11)
 Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.211.1
+12)
 RSB 430.251.0
+13)
 Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.211.1
+14)
 RSB 435.111
+15)
 RSB 438.312
+10)
 
 35
 
@@ -1886,7 +1783,7 @@ Les commissions scolaires du Seeland Gymnasium Biel, du Gymnase français de Bie
 
 Les commissions scolaires du Gymnasium Biel-Seeland, du Gymnase français de Bienne et du Gymnasium Thun sont nommées pour la première fois
 conformément à la présente modification au 1er août 2014. La durée du premier
-mandat est fixée à un an. Le renouvellement de ce mandat au 1 er août 2015
+mandat est fixée à un an. Le renouvellement de ce mandat au 1er août 2015
 n'est pas pris en compte dans le calcul du nombre maximal de mandats défini
 à l'article 2, alinéa 2. En revanche, les renouvellements de mandats exercés
 par les membres de cette commission dans les anciennes commissions scolaires (renouvellement du dernier mandat raccourci compris) sont pris en
@@ -1922,15 +1819,16 @@ La dernière volée de l'école de commerce du Gymnasium Thun entame sa
 formation à la rentrée scolaire 2018.
 2
 
-Les élèves qui commencent leur formation à l'école de commerce du Gymnasium Thun à la rentrée scolaire 2018 et qui, par la suite, doivent refaire une an née terminent leur formation à la Wirtschaftsmittelschule Bern.
+Les élèves qui commencent leur formation à l'école de commerce du Gymnasium Thun à la rentrée scolaire 2018 et qui, par la suite, doivent refaire une année terminent leur formation à la Wirtschaftsmittelschule Bern.
 
 T5 Disposition transitoire de la modification du 22.06.2022 *
 Art. T5-1 *
 1
-La modification de l'article 25 s'applique à partir du 1 er janvier 2023.
+La modification de l'article 25 s'applique à partir du 1er janvier 2023.
 
 A1 Annexe 1 aux articles 32, alinéa 3 et 44, alinéa 2 *
-Art. A1-1 * Ecoles moyennes cantonales, formations délivrées, communessièges (art. 32, al. 3)
+Art. A1-1 *
+Ecoles moyennes cantonales, formations délivrées, communes-sièges (art. 32, al. 3)
 1
 Les écoles moyennes cantonales et les formations proposées se répartissent
 comme suit dans le canton:
@@ -2048,7 +1946,8 @@ Interlaken
 
 Saanen
 
-Art. A1-2 Commissions scolaires (art. 44, al. 2)
+Art. A1-2
+Commissions scolaires (art. 44, al. 2)
 1
 Les commissions scolaires suivantes sont instituées pour les écoles
 moyennes cantonales:
@@ -2248,8 +2147,8 @@ modifié
 modifié
 abrogé
 abrogé
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2457,8 +2356,8 @@ modifié
 modifié
 introduit
 modifié
-modifié
 titre modifié
+modifié
 modifié
 abrogé
 titre modifié
@@ -3374,8 +3273,48 @@ modifié
 22-057
 
 45
+Décision
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 
 433.121
+Entrée en vigueur
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 73 al. 3, a
+Art. 73 al. 3, a1
+Art. 88 al. 1, k
+Art. 88 al. 1, l
+Art. 88 al. 1, m
+
+modifié
+introduit
+modifié
+modifié
+introduit
+
+23-088
+23-088
+23-088
+23-088
+23-088
+
+433.121
+
+46
 
 Tableau des modifications par disposition
 Elément
@@ -3597,9 +3536,9 @@ modifié
 14-52
 20-098
 
-433.121
+47
 
-46
+433.121
 
 Elément
 
@@ -3835,9 +3774,9 @@ modifié
 17-010
 17-010
 
-47
-
 433.121
+
+48
 
 Elément
 
@@ -4073,9 +4012,9 @@ modifié
 20-098
 20-098
 
-433.121
+49
 
-48
+433.121
 
 Elément
 
@@ -4102,6 +4041,8 @@ Art. 73
 Art. 73
 Art. 73 al. 3
 Art. 73 al. 3, a
+Art. 73 al. 3, a
+Art. 73 al. 3, a1
 Art. 73 al. 3, b
 Art. 73 al. 3, b
 Art. 73 al. 3, b, 1.
@@ -4123,8 +4064,6 @@ Art. 76 al. 1
 Art. 76 al. 2
 Art. 76 al. 2
 Art. 77
-Art. 77 al. 1, a
-Art. 77 al. 1, b
 
 16.09.2020
 16.09.2020
@@ -4147,6 +4086,8 @@ Art. 77 al. 1, b
 21.05.2014
 15.02.2017
 15.02.2017
+22.11.2023
+22.11.2023
 15.02.2017
 22.06.2022
 22.06.2022
@@ -4168,8 +4109,6 @@ Art. 77 al. 1, b
 05.07.2017
 16.09.2020
 21.05.2014
-15.02.2017
-15.02.2017
 
 Entrée en vigueur
 01.11.2020
@@ -4193,6 +4132,8 @@ Entrée en vigueur
 01.08.2015
 01.08.2017
 01.08.2017
+01.08.2024
+01.08.2024
 01.08.2017
 01.08.2022
 01.08.2022
@@ -4214,8 +4155,6 @@ Entrée en vigueur
 01.08.2017
 01.11.2020
 01.08.2014
-01.08.2017
-01.08.2017
 
 Modification
 
@@ -4225,8 +4164,8 @@ modifié
 modifié
 abrogé
 abrogé
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -4242,6 +4181,8 @@ modifié
 titre modifié
 modifié
 introduit
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -4261,8 +4202,6 @@ titre modifié
 modifié
 modifié
 introduit
-modifié
-modifié
 modifié
 modifié
 
@@ -4287,6 +4226,8 @@ modifié
 14-52
 17-010
 17-010
+23-088
+23-088
 17-010
 22-057
 22-057
@@ -4308,98 +4249,17 @@ modifié
 17-036
 20-098
 14-52
-17-010
-17-010
-
-49
 
 433.121
+
+50
 
 Elément
 
 Décision
 
-Modification
-
-Référence ROB
-
-15.02.2017
-15.02.2017
-07.05.2008
-15.02.2017
-15.02.2017
-17.06.2009
-21.09.2011
-21.09.2011
-16.09.2020
-16.09.2020
-21.05.2014
-21.05.2014
-21.05.2014
-21.09.2011
-16.09.2020
-21.09.2011
-15.02.2017
-16.09.2020
-16.09.2020
-16.09.2020
-16.09.2020
-15.02.2017
-06.05.2020
-06.05.2020
-21.09.2011
-21.09.2011
-21.05.2014
-21.05.2014
-15.02.2017
-15.02.2017
-22.08.2018
-22.08.2018
-22.06.2022
-22.06.2022
-15.02.2017
-21.05.2014
-15.02.2017
-
-Entrée en vigueur
-01.08.2017
-01.08.2017
-01.08.2008
-01.08.2017
-01.08.2017
-01.08.2009
-01.01.2012
-01.01.2012
-01.11.2020
-01.11.2020
-01.08.2014
-01.08.2014
-01.08.2014
-01.01.2012
-01.11.2020
-01.01.2012
-01.08.2017
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-01.08.2017
-07.05.2020
-01.08.2020
-01.01.2012
-01.01.2012
-01.08.2014
-01.08.2014
-01.08.2017
-01.08.2017
-01.10.2018
-01.10.2018
-01.08.2022
-01.08.2022
-01.08.2017
-01.08.2014
-01.08.2017
-
+Art. 77 al. 1, a
+Art. 77 al. 1, b
 Art. 77 al. 1, c
 Art. 77 al. 1, d
 Art. 77 al. 3
@@ -4422,6 +4282,9 @@ Art. 84 al. 3
 Art. 85 al. 1
 Art. 88 al. 1
 Art. 88 al. 1, f
+Art. 88 al. 1, k
+Art. 88 al. 1, l
+Art. 88 al. 1, m
 Art. 88 al. 2
 Art. 88 al. 2
 Titre T1
@@ -4436,11 +4299,98 @@ Titre T5
 Art. T5-1
 Titre A1
 Art. A1-1
-Art. A1-1 al. 1,
-Tableau, "BerneMittelland" / "Formations"
-Art. A1-1 al. 1,
-Tableau, "BerneMittelland" / "Formations"
 
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+07.05.2008
+15.02.2017
+15.02.2017
+17.06.2009
+21.09.2011
+21.09.2011
+16.09.2020
+16.09.2020
+21.05.2014
+21.05.2014
+21.05.2014
+21.09.2011
+16.09.2020
+21.09.2011
+15.02.2017
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+15.02.2017
+22.11.2023
+22.11.2023
+22.11.2023
+06.05.2020
+06.05.2020
+21.09.2011
+21.09.2011
+21.05.2014
+21.05.2014
+15.02.2017
+15.02.2017
+22.08.2018
+22.08.2018
+22.06.2022
+22.06.2022
+15.02.2017
+21.05.2014
+
+Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2008
+01.08.2017
+01.08.2017
+01.08.2009
+01.01.2012
+01.01.2012
+01.11.2020
+01.11.2020
+01.08.2014
+01.08.2014
+01.08.2014
+01.01.2012
+01.11.2020
+01.01.2012
+01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2020
+07.05.2020
+01.01.2012
+01.01.2012
+01.08.2014
+01.08.2014
+01.08.2017
+01.08.2017
+01.10.2018
+01.10.2018
+01.08.2022
+01.08.2022
+01.08.2017
+01.08.2014
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4463,6 +4413,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
@@ -4475,10 +4427,12 @@ introduit
 introduit
 introduit
 introduit
-modifié
+introduit
 modifié
 modifié
 
+17-010
+17-010
 17-010
 17-010
 08-57
@@ -4501,6 +4455,9 @@ modifié
 20-098
 20-098
 17-010
+23-088
+23-088
+23-088
 20-047
 20-047
 11-108
@@ -4515,19 +4472,10 @@ modifié
 22-057
 17-010
 14-52
-17-010
 
-15.02.2017
-
-01.08.2017
-
-modifié
-
-17-010
+51
 
 433.121
-
-50
 
 Elément
 
@@ -4542,6 +4490,10 @@ Référence ROB
 Entrée en vigueur
 01.08.2017
 
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
+Art. A1-1 al. 1,
+Tableau, "BerneMittelland" / "Formations"
 Art. A1-1 al. 1,
 Tableau, "BerneMittelland" /
 "Ecoles"
@@ -4565,12 +4517,22 @@ Tableau, "Oberland" / "Formations"
 Art. A1-1 al. 1,
 Tableau, "Oberland" / "Formations"
 Art. A1-2 al. 1, d
-Art. A1-2 al. 1, e
-Art. A1-2 al. 1, f
-Art. A1-2 al. 1, g
-Art. A1-2 al. 1, g
-Art. A1-2 al. 1, k
-Art. A1-2 al. 1, l
+
+modifié
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+modifié
+
+17-010
+
+15.02.2017
+
+01.08.2017
 
 modifié
 
@@ -4641,6 +4603,28 @@ modifié
 18-059
 
 15.02.2017
+
+01.08.2017
+
+modifié
+
+17-010
+
+433.121
+
+52
+
+Elément
+
+Décision
+
+Art. A1-2 al. 1, e
+Art. A1-2 al. 1, f
+Art. A1-2 al. 1, g
+Art. A1-2 al. 1, g
+Art. A1-2 al. 1, k
+Art. A1-2 al. 1, l
+
 21.05.2014
 21.05.2014
 21.05.2014
@@ -4648,7 +4632,7 @@ modifié
 21.05.2014
 21.05.2014
 
-01.08.2017
+Entrée en vigueur
 01.08.2014
 01.08.2014
 01.08.2014
@@ -4656,7 +4640,10 @@ modifié
 01.08.2014
 01.08.2014
 
-modifié
+Modification
+
+Référence ROB
+
 modifié
 abrogé
 modifié
@@ -4664,7 +4651,6 @@ modifié
 modifié
 abrogé
 
-17-010
 14-52
 14-52
 14-52
