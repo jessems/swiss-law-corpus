@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230395/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/247987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf"
 ---
@@ -13,45 +13,49 @@ format: "pdf"
 Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
 (PVL) 1
 (Vom 10. Dezember 2002)
+
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 54 Abs. 3 des Personal- und Besoldungsgesetzes für die Lehrpersonen an der Volksschule,2
+
 beschliesst:
+
 I. Arbeitszeit
 §1
 
 Unterrichtszeit
 a) im Allgemeinen
 
-1 Die wöchentliche Unterrichtszeit der Lehrpersonen an der Volksschule umfasst
+1
 
+Die wöchentliche Unterrichtszeit der Lehrpersonen an der Volksschule umfasst
 im Vollpensum 29 Lektionen zu 45 Minuten.
-die vorgegebene Unterrichtszeit auf Grund der Schülerunterrichtszeiten
+2
+Wird die vorgegebene Unterrichtszeit auf Grund der Schülerunterrichtszeiten
 nicht erreicht, können die Lehrpersonen Aufgaben aus dem Schulbetriebs- oder
 Schulentwicklungspool erfüllen. Für die Zuteilung der Aufgaben ist der Schulrat
 oder die Schulleitung verantwortlich.
-
-2 Wird
-
 § 1a 3
 
 b) Klassenlehrpersonen
 
-1 Die wöchentliche Unterrichtszeit der Klassenlehrpersonen auf der Primar- und
+1
 
+Die wöchentliche Unterrichtszeit der Klassenlehrpersonen auf der Primar- und
 Sekundarstufe I umfasst im Vollpensum 28 Lektionen zu 45 Minuten.
-2 Bei einer Pensenteilung oder im Fachlehrersystem ist eine Lehrperson als Klas-
-
-senlehrperson zu bezeichnen, für sie gilt das Pensum nach Abs. 1.
+2
+Bei einer Pensenteilung oder im Fachlehrersystem ist eine Lehrperson als
+Klassenlehrperson zu bezeichnen, für sie gilt das Pensum nach Abs. 1.
 § 1b 4
 
 c) Integrative Förderung, Therapie
 
-1 Die
+1
 
-wöchentliche Unterrichtszeit der Fachpersonen für integrative Förderung
+Die wöchentliche Unterrichtszeit der Fachpersonen für integrative Förderung
 und für Therapie (Psychomotorik) umfasst im Vollpensum 29 Lektionen zu 45
 Minuten.
-2 Bei einem Vollpensum sind eine, in besonderen Fällen zwei Lektionen für Besprechungsaufwand anzurechnen.
+2
+Bei einem Vollpensum sind eine, in besonderen Fällen zwei Lektionen für Besprechungsaufwand anzurechnen.
 §25
 
 d) Spezialfälle
@@ -59,8 +63,9 @@ d) Spezialfälle
 In den Unterrichtszeiten gemäss § 1 sind:
 a) bei Kindergartenlehrpersonen die für den Empfang und die Entlassung der
 Kinder,
-b) bei Lehrpersonen an den Heilpädagogischen Tagesschulen die für die besondere Betreuung der Kinder benötigten Zeiten eingeschlossen.
-SRSZ 1.2.2023
+b) bei Lehrpersonen an den Heilpädagogischen Tagesschulen die für die besondere Betreuung der Kinder
+benötigten Zeiten eingeschlossen.
+SRSZ 1.2.2025
 
 1
 
@@ -69,255 +74,305 @@ SRSZ 1.2.2023
 
 Weitere Arbeitszeit
 
-1 Neben der Unterrichtszeit haben die Lehrpersonen für die Erfüllung des um-
+1
 
-fassenden beruflichen Auftrages weitere Arbeitszeit aufzuwenden. Diese ist so zu
+Neben der Unterrichtszeit haben die Lehrpersonen für die Erfüllung des umfassenden beruflichen Auftrages weitere Arbeitszeit aufzuwenden. Diese ist so zu
 bemessen, dass der berufliche Auftrag fachgemäss erfüllt werden kann.
-2 Der Schulrat kann in Absprache mit der Schulleitung angemessene Präsenzzeiten für einzelne Aufgabenbereiche festlegen.
+2
+Der Schulrat kann in Absprache mit der Schulleitung angemessene Präsenzzeiten für einzelne Aufgabenbereiche festlegen.
+
 §46
 
 Schulbetriebspool
 
-1 Dem Schulträger steht für alle mit der Schule zusammenhängenden betriebli-
+1
 
-chen Aufgaben ein Schulbetriebspool zur Verfügung. Der Pool umfasst höchstens
-1.7 Lektionen pro Klasse und pro Schulträger einen Sockel von vier Lektionen.
-2 Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der Poolstunden für die Schule fest.
-3 Die Poolstunden werden durch den Schulrat oder die Schulleitung den Lehrpersonen, die am Schulort besondere Aufgaben erfüllen oder unter erschwerten
+Dem Schulträger steht für alle mit der Schule zusammenhängenden betrieblichen Aufgaben ein Schulbetriebspool zur Verfügung. Der Pool umfasst höchstens 1.7 Lektionen pro Klasse und pro Schulträger einen Sockel von vier Lektionen. Schulträger, welche sowohl Schulen auf Primar- als auch Sekundarstufe I
+führen, haben Anrecht auf je einen Sockel für jede Stufe.
+2
+Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der
+Poolstunden für die Schule fest.
+3
+Die Poolstunden werden durch den Schulrat oder die Schulleitung den Lehrpersonen, die am Schulort besondere Aufgaben erfüllen oder unter erschwerten
 Bedingungen unterrichten, zugeteilt.
-4 Aufgaben im Rahmen des Schulbetriebspools sind insbesondere:
+4
+Aufgaben im Rahmen des Schulbetriebspools sind insbesondere:
 a) Besprechungszeit der Klassenlehrpersonen für integrative Förderung
 b) Besprechungszeit der Fachpersonen für integrative Förderung
 c) Institutionalisierte Hausaufgabenhilfe
 d) Klassenassistenzen
 e) Förderstunden
 f) Betreuung Bibliothek, Mediothek, Schulmaterial, Spezialräume und ähnliches.
+
 §57
 
 Schulentwicklungspool
 
-1 Dem Schulträger steht für eigene und von den Erziehungsbehörden vorgegebene
+1
 
-Aufgaben im Zusammenhang mit Schulentwicklung ein Schulentwicklungspool
-zur Verfügung. Der Pool umfasst höchstens eine halbe Lektion pro Klasse.
-2 Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der Poolstunden für die Schule fest.
-3 Die Poolstunden werden durch den Schulrat oder die Schulleitung den Lehrpersonen, die Aufgaben im Rahmen der Schulentwicklung und Qualitätssicherung
-übernehmen, zugeteilt.
+Dem Schulträger steht für eigene und von den Erziehungsbehörden vorgegebene Aufgaben im Zusammenhang mit Schulentwicklung ein Schulentwicklungspool zur Verfügung. Der Pool umfasst höchstens eine halbe Lektion pro Klasse.
+2
+Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der
+Poolstunden für die Schule fest.
+3
+Die Poolstunden werden durch den Schulrat oder die Schulleitung den Lehrpersonen, die Aufgaben im Rahmen der Schulentwicklung und Qualitätssicherung übernehmen, zugeteilt.
+
 § 5a 8
+1
 
 Informatik und Mediamatik (ICT) Pool
 
-1 Dem Schulträger steht für alle Aufgaben der Schule im Zusammenhang mit dem
-
-Betrieb der ICT-Infrastruktur und der Unterstützung des Unterrichts im ICT-Bereich ein ICT-Pool zur Verfügung.
-2 Die Aufgaben im Rahmen des ICT-Pools und die Poolstunden werden wie folgt
-festgelegt:
-a) ICT-Leitung: 1 bis 4 Lektionen;
-b) Pädagogischer ICT-Support: für die ersten 100 Schüler und für Schulen mit
-weniger als 100 Schülern ein Sockel von 1.5 Lektionen, pro weiteren Schüler
-ein Minimum von 0.005 Lektionen bis ein Maximum von 0.008 Lektionen;
+Dem Schulträger steht für alle Aufgaben der Schule im Zusammenhang mit
+dem Betrieb der ICT-Infrastruktur und der Unterstützung des Unterrichts im ICTBereich ein ICT-Pool zur Verfügung.
 2
 
 612.111
-c) Technischer ICT-Support: ein Sockel von 0.3 Lektionen pro Schulträger, zusätzlich pro Schüler ein Minimum von 0.0015 Lektionen bis ein Maximum von
-0.003 Lektionen.
-3 Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der Poolstunden für die Schule fest.
-4 Die Poolstunden werden durch den Schulrat oder die Schulleitung den Lehrpersonen, die am Schulort ICT-Aufgaben übernehmen, zugeteilt.
+2
+
+Der ICT-Pool umfasst höchstens 0.016 Lektionen pro Schulkind und pro
+Schulträger einen maximalen Sockel von sechs Lektionen. Schulträger, welche
+sowohl Schulen auf Primar- als auch Sekundarstufe I führen, haben Anrecht auf
+je einen Sockel für jede Stufe. Für den pädagogischen Support sind mindestens
+0.005 Lektionen pro Schulkind und pro Schulträger ein Sockel von 1.5 Lektionen einzusetzen.
+3
+Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der
+Poolstunden für die Schule fest.
+4
+Die Poolstunden werden durch den Schulrat oder die Schulleitung den Lehrpersonen, die am Schulort ICT-Aufgaben übernehmen, zugeteilt.
+5
+Aufgaben im Rahmen des ICT-Pools sind:
+a) ICT-Leitung;
+b) Pädagogischer ICT-Support;
+c) Technischer First-Level-Support.
+Der Second- und Third-Level-Support ist in der alleinigen Verantwortung der
+Schulträger und wird ausserhalb des ICT-Pools abgerechnet.
 §6
 
 Teilzeitarbeit
 
-1 Lehrpersonen, mit denen vertraglich ein Teilpensum der wöchentlichen Unter-
+1
 
-richtszeit nach § 1 vereinbart wird, gelten als Teilzeitlehrpersonen.
-2 Die Führung einer Schulklasse durch zwei Lehrpersonen in Teilzeitarbeit (Pensenteilung) ist auf allen Stufen der Volksschule möglich. Der Erziehungsrat erlässt
-die entsprechenden Rahmenbedingungen.
+Lehrpersonen, mit denen vertraglich ein Teilpensum der wöchentlichen Unterrichtszeit nach § 1 vereinbart wird, gelten als Teilzeitlehrpersonen.
+2
+Die Führung einer Schulklasse durch zwei Lehrpersonen in Teilzeitarbeit (Pensenteilung) ist auf allen Stufen der Volksschule möglich. Der Erziehungsrat
+erlässt die entsprechenden Rahmenbedingungen.
 §7
 
 Altersentlastung
 
-1 Die
+1
 
-Unterrichtsverpflichtung für Lehrpersonen an den Volksschulen wird im
+Die Unterrichtsverpflichtung für Lehrpersonen an den Volksschulen wird im
 Sinne einer Entlastung reduziert, und zwar:
 a) um wöchentlich zwei Lektionen ab 55. Altersjahr;
 b) um wöchentlich drei Lektionen ab 60. Altersjahr.
-2 Die Altersentlastung gilt auch für Lehrpersonen, die im Teilpensum unterrichten,
-wobei die Unterrichtsverpflichtung anteilmässig reduziert wird.
-3 Dieser Entlastungsanspruch entsteht mit Beginn des Schuljahres, in welchem
+2
+Die Altersentlastung gilt auch für Lehrpersonen, die im Teilpensum unterrichten, wobei die Unterrichtsverpflichtung anteilmässig reduziert wird.
+3
+Dieser Entlastungsanspruch entsteht mit Beginn des Schuljahres, in welchem
 diese Altersgrenzen erreicht werden.
 §8
 
 Urlaub
 
-1 Über die Gewährung von besoldetem und unbesoldetem Urlaub entscheidet der
+1
 
+Über die Gewährung von besoldetem und unbesoldetem Urlaub entscheidet der
 Bezirks- oder Gemeinderat. Er kann die Kompetenz für die Urlaubsgewährung
 ganz oder teilweise dem Schulrat oder der Schulleitung übertragen.
-2 Der Bezirks- oder Gemeinderat legt fest, aus welchen Gründen und wie lange
+2
+Der Bezirks- oder Gemeinderat legt fest, aus welchen Gründen und wie lange
 einer Lehrperson besoldeter Kurzurlaub gewährt werden kann.
 § 8a 9
 
 Weiterbildung
 
-1 Eine Lehrperson hat bei einem Vollpensum durchschnittlich fünf Kurstage Wei-
+1
 
-terbildung pro Jahr zu besuchen.
-2 Im Rahmen der Weiterbildung richtet der Kanton pro Kurstag und teilnehmende
-Lehrperson einen Beitrag aus. Deckt dieser die Kurskosten nicht, hat die Lehrperson die Mehrkosten zu übernehmen.
-3 Die Kurskosten der vom Erziehungsrat obligatorisch erklärten Weiterbildungskurse trägt der Kanton. An die Kurskosten der Intensivweiterbildung werden im
-Rahmen des Voranschlages Beiträge ausgerichtet, die das Amt für Volksschulen
-und Sport festlegt.
-4 Die Kursspesen tragen die teilnehmenden Lehrpersonen.
-SRSZ 1.2.2023
+Eine Lehrperson hat bei einem Vollpensum durchschnittlich fünf Kurstage
+Weiterbildung pro Jahr zu besuchen.
+SRSZ 1.2.2025
 
 3
 
 612.111
+2
+
+Im Rahmen der Weiterbildung richtet der Kanton pro Kurstag und teilnehmende Lehrperson einen Beitrag aus. Deckt dieser die Kurskosten nicht, hat die
+Lehrperson die Mehrkosten zu übernehmen.
+3
+Die Kurskosten der vom Erziehungsrat obligatorisch erklärten Weiterbildungskurse trägt der Kanton. An die Kurskosten der Intensivweiterbildung werden im
+Rahmen des Voranschlages Beiträge ausgerichtet, die das Amt für Volksschulen
+und Sport festlegt.
+4
+Die Kursspesen tragen die teilnehmenden Lehrpersonen.
+
 § 8b 10
 
 Zusatzausbildung
 
-1 Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
+1
 
-gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens
-oder Konkordates, dem er beigetreten ist.
-2 An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem
-Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
+Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
+gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
+2
+An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines
+Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
 
 II. Nebenbeschäftigung
+
 §9
 
 Unerlaubte Nebenbeschäftigung
 
-1 Die Lehrperson darf keine Nebenbeschäftigung ausüben, die mit der Erfüllung
+1
 
+Die Lehrperson darf keine Nebenbeschäftigung ausüben, die mit der Erfüllung
 des schulischen Gesamtauftrages nicht vereinbart werden kann.
-2 Unvereinbar ist insbesondere eine Nebenbeschäftigung, welche die Vertrauens-
+2
+Unvereinbar ist insbesondere eine Nebenbeschäftigung, welche die Vertrauenswürdigkeit und Vorbildwirkung der Lehrperson in ihrer schulischen Tätigkeit
+beeinträchtigen kann.
 
-würdigkeit und Vorbildwirkung der Lehrperson in ihrer schulischen Tätigkeit beeinträchtigen kann.
 § 10
 
 Bewilligungspflichtige Nebenbeschäftigung
 
-1 Die Lehrperson darf ohne Bewilligung der Anstellungsbehörde keine Nebenbe-
+1
 
-schäftigung ausüben, die Unterrichtszeit oder Präsenzzeit beansprucht oder die
+Die Lehrperson darf ohne Bewilligung der Anstellungsbehörde keine Nebenbeschäftigung ausüben, die Unterrichtszeit oder Präsenzzeit beansprucht oder die
 ihre Arbeitsleistung beeinträchtigt.
-2 Die Nebenbeschäftigung kann bewilligt werden, wenn der ordentliche Schulbetrieb gewährleistet bleibt und keine öffentlichen Interessen entgegenstehen.
+2
+Die Nebenbeschäftigung kann bewilligt werden, wenn der ordentliche Schulbetrieb gewährleistet bleibt und keine öffentlichen Interessen entgegenstehen.
+
 § 11 11
 
 Öffentliches Amt
 
-Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes, kann
-die Lehrperson pro Schuljahr höchstens 10 Arbeitstage als besoldeten Urlaub beziehen. Bei einem öffentlichen Amt mit Volkswahl beträgt der Anspruch höchstens
-15 Arbeitstage. Der besoldete Urlaub bestimmt sich nach den für die Ausübung
-des Amtes tatsächlich aufgewendeten Tagen.
+Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes,
+kann die Lehrperson pro Schuljahr höchstens 10 Arbeitstage als besoldeten
+Urlaub beziehen. Bei einem öffentlichen Amt mit Volkswahl beträgt der Anspruch höchstens 15 Arbeitstage. Der besoldete Urlaub bestimmt sich nach den
+für die Ausübung des Amtes tatsächlich aufgewendeten Tagen.
+4
+
+612.111
 § 12
 
 Ablieferung von Entschädigungen
 
-1 Honorare und Besoldungsbeiträge, die von Dritten für dienstliche Tätigkeiten
+1
 
-und Nebenbeschäftigungen während der Unterrichtszeit ausgerichtet werden, hat
-die Lehrperson dem Schulträger abzugeben.
-2 Die Anstellungsbehörde entscheidet bei der Bewilligungserteilung, ob und inwieweit Entschädigungen für die Nebenbeschäftigung in öffentlichen Ämtern dem
-Schulträger abzugeben sind.
-
-4
-
-612.111
+Honorare und Besoldungsbeiträge, die von Dritten für dienstliche Tätigkeiten
+und Nebenbeschäftigungen während der Unterrichtszeit ausgerichtet werden,
+hat die Lehrperson dem Schulträger abzugeben.
+2
+Die Anstellungsbehörde entscheidet bei der Bewilligungserteilung, ob und
+inwieweit Entschädigungen für die Nebenbeschäftigung in öffentlichen Ämtern
+dem Schulträger abzugeben sind.
 III. Besoldung
 § 13 12
 
 Berechnung der Dienstjahre
 
-1 Für die Einreihung der Lehrpersonen in die Lohnstufen werden Dienstjahre wie
+1
 
+Für die Einreihung der Lehrpersonen in die Lohnstufen werden Dienstjahre wie
 folgt angerechnet:
 a) Unterrichtstätigkeit und Therapietätigkeit an einer öffentlichen oder privaten
-Schule während eines ganzen Schuljahres, nachdem ein Ausbildungsabschluss oder eine definitive Lehrbewilligung als Lehrperson erlangt worden ist,
-als volles Dienstjahr;
-b) Tätigkeiten in der Schulleitung, in der Schulaufsicht oder in anerkannten Kinderbetreuungsstätten während eines ganzen Kalenderjahres, nachdem ein
-Ausbildungsabschluss oder eine definitive Lehrbewilligung als Lehrperson erlangt worden ist, als volles Dienstjahr;
+Schule während eines ganzen Schuljahres, nachdem ein Ausbildungsabschluss oder eine definitive Lehrbewilligung als Lehrperson erlangt worden
+ist, als volles Dienstjahr;
+b) Tätigkeiten in der Schulleitung, in der Schulaufsicht oder in anerkannten
+Kinderbetreuungsstätten während eines ganzen Kalenderjahres, nachdem
+ein Ausbildungsabschluss oder eine definitive Lehrbewilligung als Lehrperson erlangt worden ist, als volles Dienstjahr;
 c) Unterrichtstätigkeit und Therapietätigkeit an einer öffentlichen oder privaten
-Schule während eines ganzen Schuljahres, nachdem eine Ausbildungsbestätigung (ToR, Transcripts of Records) einer Pädagogischen Hochschule erlangt
-worden ist, als halbes Dienstjahr;
-d) Tätigkeiten in der Schulleitung, in der Schulaufsicht oder in anerkannten Kinderbetreuungsstätten während eines ganzen Kalenderjahres, nachdem eine
-Ausbildungsbestätigung (ToR, Transcripts of Records) einer Pädagogischen
-Hochschule erlangt worden ist, als halbes Dienstjahr;
+Schule während eines ganzen Schuljahres, nachdem eine Ausbildungsbestätigung (ToR, Transcripts of Records) einer Pädagogischen Hochschule erlangt worden ist, als halbes Dienstjahr;
+d) Tätigkeiten in der Schulleitung, in der Schulaufsicht oder in anerkannten
+Kinderbetreuungsstätten während eines ganzen Kalenderjahres, nachdem
+eine Ausbildungsbestätigung (ToR, Transcripts of Records) einer Pädagogischen Hochschule erlangt worden ist, als halbes Dienstjahr;
 e) andere Tätigkeiten wie Kindererziehung, Weiterbildung, Erwerbstätigkeit in
 anderen Berufen während eines ganzen Kalenderjahres zu einem Drittel.
-2 Tätigkeiten im Sinne von Abs. 1 Bst. a und b werden als ganzes Dienstjahr und
+2
+Tätigkeiten im Sinne von Abs. 1 Bst. a und b werden als ganzes Dienstjahr und
 Tätigkeiten im Sinne von Abs. 1 Bst. c und d als halbes Dienstjahr angerechnet,
-wenn sie 18 oder mehr Unterrichtswochen im Kalenderjahr gedauert haben. Nach
-Erlangung des Ausbildungsabschlusses oder der definitiven Lehrbewilligung werden die Dienstjahre gemäss Abs. 1 Bst. c und d ganz angerechnet.
-3 Tätigkeiten im Sinne von Abs. 1 Bst. e werden angerechnet, soweit sie nach
-Vollendung des 23. Altersjahres ausgeübt worden sind. Die maximale Anrechnung
-beträgt zwölf Dienstjahre.
-4 Ergeben die anrechenbaren Dienstjahre zusammen keine ganze Zahl, wird auf
+wenn sie 18 oder mehr Unterrichtswochen im Kalenderjahr gedauert haben.
+Nach Erlangung des Ausbildungsabschlusses oder der definitiven Lehrbewilligung werden die Dienstjahre gemäss Abs. 1 Bst. c und d ganz angerechnet.
+3
+Tätigkeiten im Sinne von Abs. 1 Bst. e werden angerechnet, soweit sie nach
+Vollendung des 23. Altersjahres ausgeübt worden sind. Die maximale Anrechnung beträgt zwölf Dienstjahre.
+4
+Ergeben die anrechenbaren Dienstjahre zusammen keine ganze Zahl, wird auf
 die nächste ganze Zahl aufgerundet.
 § 14
 
 Einreihung der Lehrkräfte an der Sekundarstufe I
 
-1 Die Schulträger reihen die Lehrkräfte an der Sekundarstufe I bei der Anstellung
+1
 
-in eine Lohnklasse (§ 35 Abs. 1 des Gesetzes) ein. Massgebend für die Einreihung
-sind die Richtpositionen im Anhang dieses Erlasses.
-2 Bei einer dauerhaften Änderung der Funktion einer Lehrperson nimmt der Schulträger eine neue Einreihung vor.
+Die Schulträger reihen die Lehrkräfte an der Sekundarstufe I bei der Anstellung
+in eine Lohnklasse (§ 35 Abs. 1 des Gesetzes) ein. Massgebend für die Einreihung sind die Richtpositionen im Anhang dieses Erlasses.
+SRSZ 1.2.2025
+
+5
+
+612.111
+2
+
+Bei einer dauerhaften Änderung der Funktion einer Lehrperson nimmt der
+Schulträger eine neue Einreihung vor.
 § 15 13
 
 Besoldung der Stellvertretungen
 a) ohne anerkannten Ausbildungsabschluss
 
-1 Stellvertretende Lehrpersonen ohne anerkannten Ausbildungsabschluss bezie-
+1
 
-hen eine Besoldung, die nach einem Lektionenansatz berechnet wird.
-SRSZ 1.2.2023
-
-5
-
-612.111
-2 Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) des
-
+Stellvertretende Lehrpersonen ohne anerkannten Ausbildungsabschluss beziehen eine Besoldung, die nach einem Lektionenansatz berechnet wird.
+2
+Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) des
 Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen.
-3 Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche – insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
-4 Langzeitstellvertretungen von über sechs Monaten können im Monatslohn entschädigt werden. Der Monatslohn beträgt 1⁄12 des Lohnminimums der jeweiligen
-Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen. Alle finanziellen Ansprüche – insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
-5 Lehrpersonen ohne anerkannten Ausbildungsabschluss aber mit einer Ausbildungsbestätigung (ToR, Transcripts of Records) einer Pädagogischen Hochschule
-werden gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen mit Dienstjahranrechnung gemäss § 13 Abs. 1 Bst. c und d besoldet.
+3
+Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
+4
+Langzeitstellvertretungen von über sechs Monaten können im Monatslohn
+entschädigt werden. Der Monatslohn beträgt 1/12 des Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen. Alle
+finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie
+die Feiertagsentschädigungen - sind damit abgegolten.
+5
+Lehrpersonen ohne anerkannten Ausbildungsabschluss aber mit einer Ausbildungsbestätigung (ToR, Transcripts of Records) einer Pädagogischen Hochschule werden gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen mit Dienstjahranrechnung gemäss § 13 Abs. 1 Bst. c und d besoldet.
 § 16
 
 b) mit anerkanntem Ausbildungsabschluss
 
-1 Stellvertretende
+1
 
-Lehrpersonen, die einen anerkannten Ausbildungsabschluss
-oder eine definitive Lehrbewilligung besitzen, beziehen eine Besoldung, die nach
-einem Lektionenansatz berechnet wird.
-2 Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) gemäss
-Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes zuzüglich
-Sozialzulagen.
-3 Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche – insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
-4 Langzeitstellvertretungen von über sechs Monaten können im Monatslohn gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes
-entschädigt werden. Der Monatslohn beträgt in diesem Falle 1⁄12 des Jahreslohns
-zuzüglich Sozialzulagen. Alle finanziellen Ansprüche – insbesondere der Anspruch
-auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
+Stellvertretende Lehrpersonen, die einen anerkannten Ausbildungsabschluss
+oder eine definitive Lehrbewilligung besitzen, beziehen eine Besoldung, die
+nach einem Lektionenansatz berechnet wird.
+2
+Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes
+zuzüglich Sozialzulagen.
+3
+Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
+4
+Langzeitstellvertretungen von über sechs Monaten können im Monatslohn
+gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes
+entschädigt werden. Der Monatslohn beträgt in diesem Falle 1/12 des
+Jahreslohns zuzüglich Sozialzulagen. Alle finanziellen Ansprüche - insbesondere
+der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind
+damit abgegolten.
 § 17 14
+1
 
 c) Vertrag
 
-1 Die Schulträger haben mit den Stellvertretern einen öffentlich-rechtlichen Ver-
-
-trag abzuschliessen. Bei Langzeitstellvertretungen muss sich der Arbeitsvertrag
-darüber aussprechen, ob die Lehrperson im Monatslohn oder nach Lektionenansatz entschädigt wird. Fehlt hierzu eine Vereinbarung, so erfolgt die Entschädigung nach dem Lektionenansatz.
-2 Ein Vertragsexemplar ist dem Bildungsdepartement einzureichen. Werden die
-Personal- und Besoldungsvorschriften nicht eingehalten, können die Beitragsleistungen gekürzt oder verweigert werden.
-
+Die Schulträger haben mit den Stellvertretern einen öffentlich-rechtlichen
+Vertrag abzuschliessen. Bei Langzeitstellvertretungen muss sich der Arbeitsvertrag darüber aussprechen, ob die Lehrperson im Monatslohn oder nach Lektionenansatz entschädigt wird. Fehlt hierzu eine Vereinbarung, so erfolgt die Entschädigung nach dem Lektionenansatz.
 6
 
 612.111
+2
+
+Ein Vertragsexemplar ist dem Bildungsdepartement einzureichen. Werden die
+Personal- und Besoldungsvorschriften nicht eingehalten, können die Beitragsleistungen gekürzt oder verweigert werden.
 § 18
 
 Besoldung der Lehrpersonen, die nicht auf der ihrem Ausbildungsabschluss entsprechenden Schulart unterrichten
@@ -329,84 +384,104 @@ der Differenz zwischen den Besoldungen der beiden Schularten entspricht.
 
 Besoldung der Lehrpersonen mit Lehrbewilligung
 
-1 Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet,
+1
 
+Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet,
 sofern sie nicht ein gleichwertiges ausländisches Diplom vorweisen oder unter
 § 18 fallen. Nach Erteilung einer definitiven Lehrbewilligung erfolgt die Besoldung gemäss der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes.
-2 Die Besoldung von Lehrpersonen mit einer definitiven Lehrbewilligung aufgrund
-der Nachqualifikation im Bereich integrative Förderung und Kleinklasse entspricht
-dem Mittel zwischen Primarstufenbesoldung und Besoldung Sonderpädagogik gemäss § 35 Abs. 1 des Gesetzes.
+2
+Die Besoldung von Lehrpersonen mit einer definitiven Lehrbewilligung aufgrund der Nachqualifikation im Bereich integrative Förderung und Kleinklasse
+entspricht dem Mittel zwischen Primarstufenbesoldung und Besoldung Sonderpädagogik gemäss § 35 Abs. 1 des Gesetzes.
 § 20
 
 Unterricht an mehrklassigen Abteilungen
 
-1 Lehrpersonen, die an Abteilungen mit drei und mehr Klassen als Klassenlehr-
+1
 
-personen unterrichten, erhalten bei einem Vollpensum eine Zulage von 2 000
+Lehrpersonen, die an Abteilungen mit drei und mehr Klassen als Klassenlehrpersonen unterrichten, erhalten bei einem Vollpensum eine Zulage von 2 000
 Franken zuzüglich Teuerungszulagen.
-2 Klein- und Werkschulklassen fallen nicht unter mehrklassige Abteilungen nach
+2
+Klein- und Werkschulklassen fallen nicht unter mehrklassige Abteilungen nach
 Abs. 1.
-3 Der Ansatz der Zulage entspricht dem Landesindex der Konsumentenpreise von
+3
+Der Ansatz der Zulage entspricht dem Landesindex der Konsumentenpreise von
 148.9 Punkten (Basisindex Dezember 1982 = 100).
 § 21 16
 
 Schulleitung
 
-1 Der Bezirks- oder Gemeinderat kann nach Anhören des Schulrates eine Schul-
+1
 
-leitung einsetzen.
-2 Lehrpersonen, die Schulleitungsaufgaben übernehmen, erhalten für diese Funktion eine Entlastung von der Unterrichtsverpflichtung sowie auf ihrer Grundbesoldung eine Zulage von mindestens 3%, die sich auf dem Lohnmaximum der Sekundarstufe I berechnet.
-3 Die Zulage richtet sich nach der Ausbildung für die Funktion, der Grösse der
+Der Bezirks- oder Gemeinderat kann nach Anhören des Schulrates eine Schulleitung einsetzen.
+2
+Lehrpersonen, die Schulleitungsaufgaben übernehmen, erhalten für diese
+Funktion eine Entlastung von der Unterrichtsverpflichtung sowie auf ihrer
+Grundbesoldung eine Zulage von mindestens 3%, die sich auf dem Lohnmaximum der Sekundarstufe I berechnet.
+3
+Die Zulage richtet sich nach der Ausbildung für die Funktion, der Grösse der
 Schule, der Komplexität der Aufgabe und der damit verbundenen Verantwortung.
-4 Der Bezirks- oder Gemeinderat legt die Entlastung und die Zulage für diese
+4
+Der Bezirks- oder Gemeinderat legt die Entlastung und die Zulage für diese
 Funktion fest.
-5 Entlastungslektionen für Lehrpersonen mit Schulleitungsaufgaben werden subventioniert, aber nicht dem Schulbetriebspool belastet.
-§ 22
-
-Zusatzlektionen
-
-1 Die Entschädigung pro Zusatzlektion, die über das Vollpensum hinaus erteilt
-
-wird, entspricht der Besoldung für eine Lektion gemäss Jahresbesoldung nach
-§ 35 Abs. 1 des Gesetzes ohne Sozialzulagen.
-SRSZ 1.2.2023
+5
+Entlastungslektionen für Lehrpersonen mit Schulleitungsaufgaben werden
+subventioniert, aber nicht dem Schulbetriebspool belastet.
+SRSZ 1.2.2025
 
 7
 
 612.111
-2 Es kann eine Kompensation im nächsten Schuljahr erfolgen, sofern der Schul-
+§ 22
 
-betrieb es zulässt.
+Zusatzlektionen
+
+1
+
+Die Entschädigung pro Zusatzlektion, die über das Vollpensum hinaus erteilt
+wird, entspricht der Besoldung für eine Lektion gemäss Jahresbesoldung nach
+§ 35 Abs. 1 des Gesetzes ohne Sozialzulagen.
+2
+Es kann eine Kompensation im nächsten Schuljahr erfolgen, sofern der Schulbetrieb es zulässt.
+
 § 23 17
 
 Treueprämie
 
-1 Die Treueprämie wird auf der Grundlage der Besoldung im Erfüllungsmonat und
+1
 
-dem durchschnittlichen Pensum während der letzten fünf Jahre vor dem Erfüllungsmonat berechnet. Keine Berücksichtigung finden Sozialzulagen und andere
-Vergütungen, die in diesem Berechnungszeitraum ausgerichtet werden.
-2 Für die Treueprämie sind sämtliche Anstellungsjahre beim gleichen Schulträger
+Die Treueprämie wird auf der Grundlage der Besoldung im Erfüllungsmonat
+und dem durchschnittlichen Pensum während der letzten fünf Jahre vor dem
+Erfüllungsmonat berechnet. Keine Berücksichtigung finden Sozialzulagen und
+andere Vergütungen, die in diesem Berechnungszeitraum ausgerichtet werden.
+2
+Für die Treueprämie sind sämtliche Anstellungsjahre beim gleichen Schulträger
 massgebend. Unbesoldete Urlaubszeiten zählen nicht dazu.
+
 § 24 18
 
 Familienzulage
 a) Voraussetzungen
 
-1 Eine Lehrperson hat Anspruch auf eine Familienzulage, wenn sie mindestens ein
+1
 
-20 Prozent-Pensum während eines Semesters unterrichtet und eine der folgenden
-Voraussetzungen erfüllt:
+Eine Lehrperson hat Anspruch auf eine Familienzulage, wenn sie mindestens
+ein 20 Prozent-Pensum während eines Semesters unterrichtet und eine der
+folgenden Voraussetzungen erfüllt:
 a) für mindestens ein Kind besteht Anspruch auf Familienzulagen nach dem
 Bundesgesetz über die Familienzulagen und Finanzhilfen an Familienorganisationen vom 24. März 2006 (Familienzulagengesetz)19;
-b) für mindestens ein Kind wird die alleinige oder gemeinsame elterliche Sorge
-nach Art. 296 ff. ZGB ausgeübt oder wurde bis zur Mündigkeit ausgeübt;
+b) für mindestens ein Kind wird die alleinige oder gemeinsame elterliche
+Sorge nach Art. 296 ff. ZGB ausgeübt oder wurde bis zur Mündigkeit ausgeübt;
 c) für mindestens ein Kind sind Unterhaltsbeiträge geschuldet.
-2 Wer gestützt auf Abs. 1 Bst. b Anspruch auf eine Familienzulage hat, muss ab
+2
+Wer gestützt auf Abs. 1 Bst. b Anspruch auf eine Familienzulage hat, muss ab
 dem Folgemonat, in dem das Kind das 16. Altersjahr vollendet hat, zusätzlich
-nachweisen, dass für das Kind eine Ausbildungszulage nach dem Familienzulagengesetz entrichtet wird oder dass es eine Ausbildung im Sinn von Art. 49bis und
-49ter der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 194720 absolviert.
-3 Die Familienzulage wird längstens bis zum Ende des Monats gewährt, in dem
+nachweisen, dass für das Kind eine Ausbildungszulage nach dem Familienzulagengesetz entrichtet wird oder dass es eine Ausbildung im Sinn von Art. 49bis
+und 49ter der Verordnung über die Alters- und Hinterlassenenversicherung vom
+31. Oktober 194720 absolviert.
+3
+Die Familienzulage wird längstens bis zum Ende des Monats gewährt, in dem
 das Kind das 25. Altersjahr vollendet.
+
 § 25 21
 
 b) Höhe
@@ -415,379 +490,459 @@ Die Familienzulage beträgt:
 a) Fr. 200.-- pro Monat, wenn die Lehrperson mindestens ein halbes Pensum
 während eines Semesters unterrichtet;
 b) Fr. 100.-- pro Monat bei einem tieferen Pensum.
+8
+
+612.111
 § 26 22
 
 c) Anspruchskonkurrenz
 
-1 Bei mehrfachem Anspruch auf eine Familienzulage für das gleiche Kind steht
+1
 
+Bei mehrfachem Anspruch auf eine Familienzulage für das gleiche Kind steht
 der Anspruch der Lehrperson mit dem höheren Beschäftigungsgrad zu.
-2 Sind beide Anspruchsberechtigten regelmässig während weniger als der halben
-
-Normalarbeitszeit tätig, haben beide einen eigenständigen Anspruch auf eine Familienzulage.
-8
-
-612.111
-3 Unterrichtet
-
-eine Lehrperson bei verschiedenen Schulträgern gleichzeitig, ist
+2
+Sind beide Anspruchsberechtigten regelmässig während weniger als der halben
+Normalarbeitszeit tätig, haben beide einen eigenständigen Anspruch auf eine
+Familienzulage.
+3
+Unterrichtet eine Lehrperson bei verschiedenen Schulträgern gleichzeitig, ist
 das gesamte Pensum für den Anspruch auf die Familienzulage massgebend. Sie
 erhält jedoch maximal Fr. 200.-- pro Monat. Die Schulträger richten die Familienzulage anteilmässig nach dem bei ihnen erbrachten Pensum aus.
-4 Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die
+4
+Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die
 Familienzulagen.
 § 27 23
 
 Unfallversicherung
 
-1 Die Schulträger versichern die Lehrpersonen nach den Vorschriften des Bundes-
+1
 
-gesetzes über die Unfallversicherung (UVG) gegen Berufs- und Nichtberufsunfälle
-und gegen Berufskrankheiten.
-2 Die Prämien gehen zulasten der Schulträger. Die Prämien für die Versicherung
-von Nichtberufsunfällen können teilweise auf die Lehrpersonen überwälzt werden.
-Der Regierungsrat regelt die Einzelheiten.
+Die Schulträger versichern die Lehrpersonen nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten.
+2
+Die Prämien gehen zulasten der Schulträger. Die Prämien für die Versicherung
+von Nichtberufsunfällen können teilweise auf die Lehrpersonen überwälzt werden. Der Regierungsrat regelt die Einzelheiten.
 § 28
 
 Leistung im Todesfall
 
-Stirbt eine Lehrperson, wird die Besoldung mit den Zulagen für den Sterbemonat
-und die zwei nachfolgenden Monate ausgerichtet.
-
+Stirbt eine Lehrperson, wird die Besoldung mit den Zulagen für den Sterbemonat und die zwei nachfolgenden Monate ausgerichtet.
 IV. Arbeitsverhinderung
 § 29 24
 
 Meldung
 
-1 Ist eine Lehrperson wegen Krankheit oder Unfall arbeitsunfähig, hat sie ihre
+1
 
-Arbeitsverhinderung und die voraussichtliche Wiederaufnahme der Arbeit der vorgesetzten Stelle zu melden.
-2 Dauert die Arbeitsverhinderung länger als fünf Tage, hat die Lehrperson der vorgesetzten Stelle ein Arztzeugnis einzureichen. In begründeten Fällen kann die
-vorgesetzte Stelle ab dem ersten Tag der Arbeitsverhinderung ein Arztzeugnis verlangen.
-3 Dauert die Arbeitsverhinderung längere Zeit, darf die Anstellungsbehörde ein weiteres Arztzeugnis anfordern oder eine vertrauensärztliche Untersuchung verlangen.
+Ist eine Lehrperson wegen Krankheit oder Unfall arbeitsunfähig, hat sie ihre
+Arbeitsverhinderung und die voraussichtliche Wiederaufnahme der Arbeit der
+vorgesetzten Stelle zu melden.
+2
+Dauert die Arbeitsverhinderung länger als fünf Tage, hat die Lehrperson der
+vorgesetzten Stelle ein Arztzeugnis einzureichen. In begründeten Fällen kann die
+vorgesetzte Stelle ab dem ersten Tag der Arbeitsverhinderung ein Arztzeugnis
+verlangen.
+3
+Dauert die Arbeitsverhinderung längere Zeit, darf die Anstellungsbehörde ein
+weiteres Arztzeugnis anfordern oder eine vertrauensärztliche Untersuchung
+verlangen.
 § 30
 
 Krankheit oder Unfall während der Schulferien
 
 Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 als Ferientage geltend gemacht werden.
-§ 31 25
-
-Lohnfortzahlung bei Krankheit und Unfall
-
-1 Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang
-
-der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei
-Jahren. Die Lohnfortzahlung setzt voraus, dass die Lehrperson die Mitwirkungspflicht erfüllt. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100% und während des zweiten Jahres 80% der Besoldung.
-SRSZ 1.2.2023
+SRSZ 1.2.2025
 
 9
 
 612.111
-2 Ist die Arbeitsunfähigkeit längerfristig oder dauernd und wird das unbefristete
+§ 31 25
 
+Lohnfortzahlung bei Krankheit und Unfall
+
+1
+
+Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang
+der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei
+Jahren. Die Lohnfortzahlung setzt voraus, dass die Lehrperson die Mitwirkungspflicht erfüllt. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100% und während des zweiten Jahres 80% der Besoldung.
+2
+Ist die Arbeitsunfähigkeit längerfristig oder dauernd und wird das unbefristete
 Arbeitsverhältnis durch die Anstellungsbehörde gekündigt oder einvernehmlich
 aufgelöst, besteht der restliche Lohnfortzahlungsanspruch über das Ende des
 Arbeitsverhältnisses hinaus.
-3 Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der
-Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis zum
-Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100% der
-Besoldung.
-4 Allfällige Leistungen der Sozialversicherungen oder von haftpflichtigen Dritten
+3
+Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der
+Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines
+Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis
+zum Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100%
+der Besoldung.
+4
+Allfällige Leistungen der Sozialversicherungen oder von haftpflichtigen Dritten
 sowie Einkünfte aus einem Ersatzerwerb fallen im Rahmen der Lohnfortzahlung
 dem Schulträger zu. Dieser kann verlangen, dass ihm Leistungen der Sozialversicherungen direkt ausbezahlt werden.
-5 Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die
+5
+Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die
 Anstellungsbehörde den Anspruch kürzen.
 § 31a 26
 
 Teil- und volle Arbeitsleistungen
 
-1 Teilarbeitsleistungen verlängern die Anspruchsfrist nicht.
-2 Nach voller Arbeitsleistung während zwölf zusammenhängenden Monaten wird
+1
 
+Teilarbeitsleistungen verlängern die Anspruchsfrist nicht.
+Nach voller Arbeitsleistung während zwölf zusammenhängenden Monaten wird
 ein neuer Anspruch auf Lohnfortzahlung begründet. Bei einem kürzeren Arbeitseinsatz entsteht nur dann ein neuer Anspruch, wenn die erneute Arbeitsverhinderung eine andere Ursache hat.
-3 In Härtefällen kann die Anstellungsbehörde die Anspruchsfrist verlängern.
+3
+In Härtefällen kann die Anstellungsbehörde die Anspruchsfrist verlängern.
+2
+
 § 32 27
+1
 
 Mutterschaftsurlaub
 
-1 Die Lehrerin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub
-
+Die Lehrerin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub
 von 16 Wochen, wobei mindestens 14 Wochen nach der Niederkunft bezogen
 werden müssen. Sie hat während des Mutterschaftsurlaubs Anspruch auf 100%
 der Besoldung.
-2 Bei einem Spitalaufenthalt des Neugeborenen verlängert sich der Mutterschaftsurlaub um die Dauer der Hospitalisierung, höchstens aber um 56 Tage, wenn:
-a) das Neugeborene unmittelbar nach der Geburt ununterbrochen während mindestens zwei Wochen im Spital verweilt, und
-b) die Mutter nachweist, dass sie im Zeitpunkt der Niederkunft bereits beschlossen hat, nach Ende des Mutterschaftsurlaubs wieder eine Erwerbstätigkeit
-aufzunehmen.
-3 Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen
+2
+Bei einem Spitalaufenthalt des Neugeborenen verlängert sich der Mutterschaftsurlaub um die Dauer der Hospitalisierung, höchstens aber um 56 Tage,
+wenn:
+a) das Neugeborene unmittelbar nach der Geburt ununterbrochen während
+mindestens zwei Wochen im Spital verweilt, und
+b) die Mutter nachweist, dass sie im Zeitpunkt der Niederkunft bereits beschlossen hat, nach Ende des Mutterschaftsurlaubs wieder eine Erwerbstätigkeit aufzunehmen.
+3
+Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen
 werden.
-4 Der Erwerbsersatz fällt dem Schulträger zu. § 39 Abs. 1 Satz 2 und Abs. 2 der
+
+10
+
+612.111
+4
+
+Der Erwerbsersatz fällt dem Schulträger zu. § 39 Abs. 1 Satz 2 und Abs. 2 der
 Vollzugsverordnung zum Personalgesetz28 gelten sinngemäss.
 § 32a 29
 
 Urlaub bei Geburt oder Adoption eines Kindes
 
-1 Die Lehrperson hat nach der Geburt eines eigenen Kindes oder nach der Adop-
+1
 
-tion eines Minderjährigen Anspruch auf einen Urlaub von zwei Wochen.
-10
-
-612.111
-2 Der Urlaub muss innerhalb von sechs Monaten nach der Geburt oder der Adop-
-
-tion bezogen werden. Er kann wochen- oder tageweise bezogen werden.
-3 Der Besoldungsanspruch beträgt während des Urlaubes 100%.
+Die Lehrperson hat nach der Geburt eines eigenen Kindes oder nach der Adoption eines Minderjährigen Anspruch auf einen Urlaub von zwei Wochen.
+2
+Der Urlaub muss innerhalb von sechs Monaten nach der Geburt oder der Adoption bezogen werden. Er kann wochen- oder tageweise bezogen werden.
+3
+Der Besoldungsanspruch beträgt während des Urlaubes 100%.
 § 32b 30
 
 Urlaub zur Betreuung eines gesundheitlich beeinträchtigten Kindes
 
-1 Die Lehrpersonen haben Anspruch auf einen Betreuungsurlaub im Sinne von
+1
 
+Die Lehrpersonen haben Anspruch auf einen Betreuungsurlaub im Sinne von
 Art. 329i OR von höchstens 14 Wochen, sofern sie Eltern eines minderjährigen
 Kindes sind, das wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, und sie ihre Arbeitstätigkeit unterbrechen.
-2 Der Besoldungsanspruch beträgt während des Urlaubs 100%.
+2
+Der Besoldungsanspruch beträgt während des Urlaubs 100%.
 
 VI. Dienstabwesenheit
 § 33 31
 
 Begriffe
 
-1 Als Dienstabwesenheit werden anerkannt:
+1
 
-a)
-b)
-c)
-d)
-e)
-
-Militärdienst in der schweizerischen Armee;
-Zivildienst
-Instruktions- und Pflichtdienste im Zivilschutz
-Leiterkurse und Leitertätigkeit von «Jugend und Sport»;
-freiwillige Dienstleistungen, sofern dafür ein Anspruch auf Erwerbsersatz besteht;
+Als Dienstabwesenheit werden anerkannt:
+a) Militärdienst in der schweizerischen Armee;
+b) Zivildienst
+c) Instruktions- und Pflichtdienste im Zivilschutz
+d) Leiterkurse und Leitertätigkeit von «Jugend und Sport»;
+e) freiwillige Dienstleistungen, sofern dafür ein Anspruch auf Erwerbsersatz
+besteht;
 f) Kurse, Übungen und Rapporte im Rahmen der Gesamtverteidigung;
 g) Feuerwehrdienst.
 § 34
 
 Meldung
 
-1 Die Lehrperson hat dem Schulrat oder der Schulleitung Art, Dauer und Zeitpunkt
+1
 
-der Dienstabwesenheit zu melden, sobald sie bekannt sind.
-2 Kann die Lehrperson den Zeitpunkt der Dienstabwesenheit beeinflussen, legt sie
-
-sie im Einvernehmen mit dem Schulrat oder der Schulleitung fest.
+Die Lehrperson hat dem Schulrat oder der Schulleitung Art, Dauer und Zeitpunkt der Dienstabwesenheit zu melden, sobald sie bekannt sind.
+2
+Kann die Lehrperson den Zeitpunkt der Dienstabwesenheit beeinflussen, legt
+sie sie im Einvernehmen mit dem Schulrat oder der Schulleitung fest.
 § 35
 
 Besoldung
 
-1 Die Lehrperson hat während der Dienstabwesenheit Anspruch auf besoldeten
+1
 
+Die Lehrperson hat während der Dienstabwesenheit Anspruch auf besoldeten
 Urlaub.
-2 Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstabwesen-
-
-heiten, wenn:
-a) die Militärdienste oder der Zivildienst während der letzten vier Schuljahre zusammen länger als zwölf Monate gedauert haben;
-b) Instruktions- und Pflichtdienste im Zivilschutz während des Schuljahres zusammen länger als 15 Unterrichtstage gedauert hat;
-c) die übrigen Abwesenheiten nach § 33 Buchstabe d bis g während des Schuljahres zusammen länger als zehn Unterrichtstage gedauert haben.
-SRSZ 1.2.2023
+2
+Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstabwesenheiten, wenn:
+SRSZ 1.2.2025
 
 11
 
 612.111
-3 Der
-
-Lehrperson kann für zusätzliche Unterrichtsabwesenheiten unbesoldeter
+a) die Militärdienste oder der Zivildienst während der letzten vier Schuljahre
+zusammen länger als zwölf Monate gedauert haben;
+b) Instruktions- und Pflichtdienste im Zivilschutz während des Schuljahres
+zusammen länger als 15 Unterrichtstage gedauert hat;
+c) die übrigen Abwesenheiten nach § 33 Buchstabe d bis g während des Schuljahres zusammen länger als zehn Unterrichtstage gedauert haben.
+3
+Der Lehrperson kann für zusätzliche Unterrichtsabwesenheiten unbesoldeter
 Urlaub gewährt werden.
-4 Der Erwerbsersatz fällt an den Schulträger, auch wenn die Dienstleistung in die
-unterrichtsfreie Zeit fällt. Der Erwerbsersatz während eines unbesoldeten Urlaubs
-verbleibt der Lehrperson.
+4
+Der Erwerbsersatz fällt an den Schulträger, auch wenn die Dienstleistung in die
+unterrichtsfreie Zeit fällt. Der Erwerbsersatz während eines unbesoldeten Urlaubs verbleibt der Lehrperson.
+
 § 36
 
 Rückerstattung
 
-1 Leistet eine Lehrperson zusammenhängenden Militär- oder Zivildienst von über
+1
 
-zwei Monaten, wird ihr der besoldete Urlaub im Rahmen der Höchstdauer nach
-§ 35 Abs. 2 Buchstabe a unter der Bedingung gewährt, dass sie anschliessend
+Leistet eine Lehrperson zusammenhängenden Militär- oder Zivildienst von über
+zwei Monaten, wird ihr der besoldete Urlaub im Rahmen der Höchstdauer nach §
+35 Abs. 2 Buchstabe a unter der Bedingung gewährt, dass sie anschliessend
 mindestens zwei Jahre im Dienste des Schulträgers bleibt.
-2 Wird diese Bedingung nicht erfüllt, muss die Lehrperson die Differenz zwischen
-der ausgerichteten Besoldung und dem Erwerbsersatz anteilmässig zurückerstatten.
+2
+Wird diese Bedingung nicht erfüllt, muss die Lehrperson die Differenz zwischen der ausgerichteten Besoldung und dem Erwerbsersatz anteilmässig zurückerstatten.
 
 VII. Schlussbestimmungen
+
 § 37
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften
+1
 
-über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 196932 aufgehoben.
-2 Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die
+Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften
+über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom
+25. Februar 196932 aufgehoben.
+2
+Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die
 Volksschulen (Volksschul-Statut) vom 18. Februar 197433 wird wie folgt geändert:
+
 §3
 Administratives Schuljahr
 Das administrative Schuljahr beginnt am 1. August und endet am 31. Juli des
 folgenden Jahres.
 Abs. 1 und 2 werden aufgehoben.
 § 3b
-
 Weiterbildung (§ 50 Abs. 1 der Verordnung)
-
-1 An die obligatorische Weiterbildung und die Intensivweiterbildung richtet der
-
+1
+An die obligatorische Weiterbildung und die Intensivweiterbildung richtet der
 Kanton die Kurskosten aus, sofern er die Kurse nicht selber durchführt.
-
-2 Die Höhe der Beiträge an die freiwillige Weiterbildung wird vom Erziehungsrat
-
-nach Massgabe des Voranschlages festgelegt.
-§4
-
-d) Zusatzausbildung (§ 50 Abs. 2 der Verordnung)
-
-1 Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
-
-gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens
-oder Konkordates, dem er beigetreten ist.
-2 An Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, beteiligt sich der Kanton zu höchstens einem
-Drittel.
-3 Die Beiträge können davon abhängig gemacht werden, dass auch der Schulträger gleich hohe Beiträge leistet.
 12
 
 612.111
+2
+
+Die Höhe der Beiträge an die freiwillige Weiterbildung wird vom Erziehungsrat
+nach Massgabe des Voranschlages festgelegt.
+§4
+d) Zusatzausbildung (§ 50 Abs. 2 der Verordnung)
+1
+Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
+gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
+2
+An Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, beteiligt sich der Kanton zu höchstens
+einem Drittel.
+3
+Die Beiträge können davon abhängig gemacht werden, dass auch der Schulträger gleich hohe Beiträge leistet.
 § 38
 
 Inkrafttreten
 
-1 Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 bis 8) und von § 21
+1
 
+Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21
 am 1. Januar 2003 in Kraft. Die §§ 1 bis 8 und 21 treten auf das Schuljahr
 2003/2004 (1. August 2003) in Kraft.34
-2 Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+2
+Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
+aufgenommen.
 § 39 35
 
 Übergangsbestimmung zur Änderung vom 6. Dezember 2022
 
-1 Die neue Dienstjahrberechnung gemäss § 13 Abs. 1 und 2 gilt ab Inkrafttreten.
+1
 
+Die neue Dienstjahrberechnung gemäss § 13 Abs. 1 und 2 gilt ab Inkrafttreten.
 Die Lohneinreihung gemäss der neuen Dienstjahrberechnung erfolgt auf diesen
 Zeitpunkt. Es besteht kein Anspruch auf rückwirkende lohnmässige Anrechnung.
-2 Die Dienstjahrberechnung gemäss § 13 Abs. 3 gilt ab Inkrafttreten für Arbeitsverhältnisse, die ab Schuljahr 2022/23 eingegangen worden sind.
+2
+Die Dienstjahrberechnung gemäss § 13 Abs. 3 gilt ab Inkrafttreten für Arbeitsverhältnisse, die ab Schuljahr 2022/23 eingegangen worden sind.
 Anhang36: Umschreibung der Richtpositionen
 A. Richtpositionen zur Lohnklasse 1
+
 Funktion:
 Lehrpersonen an der Sekundarstufe I, die
-– als Fachlehrkraft in einem Fach
-– als Fachgruppenlehrkraft mit bestimmten Voraussetzungen (s. Ausbildung)
-– unterrichten.
+ als Fachlehrkraft in einem Fach
+ als Lehrkraft mit bestimmten Voraussetzungen (s. Ausbildung)
+unterrichten.
+
 Ausbildung:
-– Lehrpersonen mit einem Lehrdiplom für einen Fachbereich der Sekundarstufe
-I. Das Diplom kann an einer Universität, einer Fachhochschule oder einer
-anderen Ausbildungsstätte (z.B. ETS Magglingen, Konservatorium) im Vollzeitstudium oder berufsbegleitend erlangt werden
-– Lehrpersonen mit einem Lehrdiplom für Hauswirtschaft und/oder Technisches
-Gestalten
-– Lehrpersonen, die nicht über die erforderliche Ausbildung (Lehrdiplom für die
-Sekundarstufe I) verfügen, die aber vom Erziehungsrat (auf Grund bestimmter
-Umstände) eine definitive Lehrbewilligung erhalten haben.
-B. Richtpositionen zur Lohnklasse 2
-Funktion:
-– Lehrpersonen an der Sekundarstufe I, die
-– als Fachgruppenlehrkraft unterrichten.
-Ausbildung:
-Die Ausbildungsdauer beträgt mindestens drei Semester.
-– Lehrpersonen mit mindestens zwei Fachlehrdiplomen
-SRSZ 1.2.2023
+
+
+
+
+
+Lehrpersonen mit einem Lehrdiplom für die Sekundarstufe I in einem Fach.
+Das Diplom kann an einer Hochschule oder einer anderen Ausbildungsstätte
+(z.B. ESSM Magglingen, Konservatorium) im Vollzeitstudium oder berufsbegleitend erlangt werden
+Lehrpersonen mit einem Lehrdiplom für Hauswirtschaft und/oder Technisches Gestalten
+Lehrpersonen mit einem Ausbildungsabschluss für die Primarstufe
+
+SRSZ 1.2.2025
 
 13
 
 612.111
-–
-–
-–
+
 
-Lehrpersonen mit einem Lehrdiplom als Fachgruppenlehrkraft für die Sekundarstufe I
-Lehrpersonen mit Hochschulabschluss (z.B. Lizentiat) aber ohne Höheres
-Lehramt
-Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren
-Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in
-der Real- und/oder Werkschule vorweisen.
+Lehrpersonen, die nicht über die erforderliche Ausbildung (Lehrdiplom für
+die Sekundarstufe I) verfügen, die aber vom Erziehungsrat anerkannt sind
+oder (auf Grund bestimmter Umstände) eine definitive Lehrbewilligung erhalten haben.
 
-C. Richtpositionen zur Lohnklasse 3
+B. Richtpositionen zur Lohnklasse 2
+
 Funktion:
-– Lehrpersonen an der Sekundarstufe I, die
-– als Fachgruppenlehrkraft unterrichten.
+
+
+Lehrpersonen an der Sekundarstufe I.
+
 Ausbildung:
+Die Ausbildungsdauer beträgt mindestens drei Semester.
+ Lehrpersonen mit einem Lehrdiplom für die Sekundarstufe I
+ Lehrpersonen mit Universitätsabschluss (z. B. Lizentiat, Master) aber ohne
+Lehrdiplom für Maturitätsschulen (höheres Lehramt)
+ Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren
+Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit
+in der Real- und/oder Werkschule vorweisen.
+C. Richtpositionen zur Lohnklasse 3
+
+Funktion:
+
+
+Lehrpersonen an der Sekundarstufe I.
+
+Ausbildung:
+
+
+
 Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest
 vier Semester in Vollzeitausbildung zu absolvieren.
-– Lehrpersonen mit mindestens zwei Fachlehrdiplomen
-– Lehrpersonen mit einem Diplom als Fachgruppenlehrkraft für die Sekundarstufe I
-– Lehrpersonen mit einem Lehrdiplom für die Mittelschule (höheres Lehramt)
-– Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren
-Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in
-der Sekundarschule vorweisen.
+ Lehrpersonen mit einem Lehrdiplom für die Sekundarstufe I
+ Lehrpersonen mit einem Lehrdiplom für Maturitätsschulen (höheres Lehramt)
+ Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren
+Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit
+in der Sekundarschule vorweisen.
 
-1 GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004
+1
 
+GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004
 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom
 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007
-(GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März 2013
-(VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB Anpassung
-an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2014 (GS 24-17b), vom 1. Juli 2014
-(Pensenpool, GS 24-50b), vom 30. Juni 2015 (GS 24-40), vom 25. Juni 2019 (GS 25-55) und
-vom 6. Dezember 2022 (PV, GS 26-94a).
-2 SRSZ 612.110.
-3 Neu eingefügt am 26. Juni 2012.
-4 Neu eingefügt am 26. Juni 2012.
-5 Überschrift in der Fassung vom 26. Juni 2012.
-6 Abs. 1 und 4 in der Fassung vom 1. Juli 2014.
-7 Abs. 4 aufgehoben am 1. Juli 2014.
-8 Neu eingefügt am 25. Juni 2019.
-9 Neu eingefügt am 14. Juni 2006; Abs. 3 in der Fassung vom 30. Juni 2015.
-10 Neu eingefügt am 14. Juni 2006.
-11 Fassung vom 6. Dezember 2022.
-12 Abs. 1 Bst. b in der Fassung vom 25. November 2003; Abs. 1 Bst. c, Abs. 2 und 3 in der Fassung vom, Abs. 1 Bst. d und e neu eingefügt am 6. Dezember 2022.
-13 Abs. 5 neu eingefügt am 6. Dezember 2022.
-14 Abs. 2 in der Fassung vom 17. Juni 2008.
-15 Abs. 2 neu eingefügt am 26. Juni 2012.
-16 Abs. 2 in der Fassung vom 26. Juni 2012.
-17 Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
+(GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März
+2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2014 (GS 24-17b), vom 1.
+Juli 2014 (Pensenpool, GS 24-50b), vom 30. Juni 2015 (GS 24-40), vom 25. Juni 2019 (GS
+25-55), vom 6. Dezember 2022 (PV, GS 26-94a) und vom 4. Juli 2023 (GS 27-13).
+2
+SRSZ 612.110.
+3
+Neu eingefügt am 26. Juni 2012.
+4
+Neu eingefügt am 26. Juni 2012.
+5
+Überschrift in der Fassung vom 26. Juni 2012.
+6
+Abs. 4 in der Fassung vom 1. Juli 2014; Abs. 1 in der Fassung vom 4. Juli 2023.
+7
+Abs. 4 aufgehoben am 1. Juli 2014.
 14
 
 612.111
-18 Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 6. Dezember 2022.
-19 SR 836.2.
-20 SR 831.101.
-21 Abs. 2 aufgehoben am 4. Dezember 2007; Abs. 1 in der Fassung vom 6. Dezember 2022.
-22 Abs. 1 und 2 in der Fassung vom, Abs. 4 neu eingefügt am 4. Dezember 2007; Abs. 3 in der
+8
 
+Neu eingefügt am 25. Juni 2019; Abs. 2 in der Fassung vom und Abs. 5 neu eingefügt am 4.
+Juli 2023.
+9
+Neu eingefügt am 14. Juni 2006; Abs. 3 in der Fassung vom 30. Juni 2015.
+10
+Neu eingefügt am 14. Juni 2006.
+11
 Fassung vom 6. Dezember 2022.
-23 Abs. 2 in der Fassung vom 4. Dezember 2007.
-24 Abs. 2 in der Fassung vom 6. Dezember 2022.
-25 Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 21. Oktober 2014, bisherige Abs. 2,
-
-3 und 4 werden zu Abs. 3, 4 und 5; Abs. 1 in der Fassung vom 6. Dezember 2022.
-26 Neu eingefügt am 4. Dezember 2007.
-27 Abs. 4 in der Fassung vom 17. Dezember 2013; Abs. 1 und 2 in der Fassung vom 6. Dezember
-2022.
-28 SRSZ 145.111.
-29 Neu eingefügt am 6. Dezember 2022.
-30 Neu eingefügt am 6. Dezember 2022.
-31 Bst. g in der Fassung vom 26. März 2013.
-32 GS 15-591.
-33 SRSZ 611.211.
-34 Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003
+12
+Abs. 1 Bst. b in der Fassung vom 25. November 2003; Abs. 1 Bst. c, Abs. 2 und 3 in der
+Fassung vom, Abs. 1 Bst. d und e neu eingefügt am 6. Dezember 2022.
+13
+Abs. 5 neu eingefügt am 6. Dezember 2022.
+14
+Abs. 2 in der Fassung vom 17. Juni 2008.
+15
+Abs. 2 neu eingefügt am 26. Juni 2012.
+16
+Abs. 2 in der Fassung vom 26. Juni 2012.
+17
+Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
+18
+Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 6. Dezember 2022.
+19
+SR 836.2.
+20
+SR 831.101.
+21
+Abs. 2 aufgehoben am 4. Dezember 2007; Abs. 1 in der Fassung vom 6. Dezember 2022.
+22
+Abs. 1 und 2 in der Fassung vom, Abs. 4 neu eingefügt am 4. Dezember 2007; Abs. 3 in der
+Fassung vom 6. Dezember 2022.
+23
+Abs. 2 in der Fassung vom 4. Dezember 2007.
+24
+Abs. 2 in der Fassung vom 6. Dezember 2022.
+25
+Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 21. Oktober 2014, bisherige Abs.
+2, 3 und 4 werden zu Abs. 3, 4 und 5; Abs. 1 in der Fassung vom 6. Dezember 2022.
+26
+Neu eingefügt am 4. Dezember 2007.
+27
+Abs. 4 in der Fassung vom 17. Dezember 2013; Abs. 1 und 2 in der Fassung vom 6. Dezember 2022.
+28
+SRSZ 145.111.
+29
+Neu eingefügt am 6. Dezember 2022.
+30
+Neu eingefügt am 6. Dezember 2022.
+31
+Bst. g in der Fassung vom 26. März 2013.
+32
+GS 15-591.
+33
+SRSZ 611.211.
+34
+Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003
 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am
-12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom
-7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar
-2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom
-17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl
-2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember 2013 am
-1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2014 am 1. November 2014 (Abl 2014 2393),
-vom 1. Juli 2014 am 1. August 2015 (Abl 2014 1620), vom 30. Juni 2015 am 1. August 2015
-(Abl 2015 1634), vom 25. Juni 2019 am 1. August 2019 (Abl 2019 1571) und vom 6. Dezember
-2022 am 1. Januar 2023 (Abl 2022 3097) in Kraft getreten.
-35 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 6. Dezember 2022.
-36 Fassung vom 26. Juni 2012.
+12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064),
+vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1.
+Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368),
+vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013
+(Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2014 am 1. November 2014 (Abl
+2014 2393), vom 1. Juli 2014 am 1. August 2015 (Abl 2014 1620), vom 30. Juni 2015 am 1.
+August 2015 (Abl 2015 1634), vom 25. Juni 2019 am 1. August 2019 (Abl 2019 1571), vom
+6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) und vom 4. Juli 2023 am 1. August
+2024 (Abl 2023 1538) in Kraft getreten.
+35
+Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 6. Dezember 2022.
+36
+Fassung vom 26. Juni 2012.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2025
 
 15
