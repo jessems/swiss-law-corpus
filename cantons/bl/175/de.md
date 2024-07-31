@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175/versions/3905/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175/versions/3909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verwaltungsverfahrensgesetz Basel-Landschaft \*
 
 (VwVG BL)
 
-Vom 13.06.1988 (Stand 01.01.2024)
+Vom 13.06.1988 (Stand 01.08.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -343,7 +343,8 @@ zu schaffen oder zu erhalten.
 
 - a. erstinstanzliche Verfügungen;
 - b. Verfügungen letztinstanzlicher Gemeindebehörden;
-- c. \* Verfügungen der Schulräte des Kantons und der Einwohnergemeinden;
+- b<sup>bis</sup>. \* Verfügungen der Schulräte der kommunalen Schulen, sofern sich die Einwohnergemeinde für ein Führungsmodell mit Schulrat entschieden hat
+- c. \* Verfügungen letztinstanzlicher Schulbehörden der kantonalen Schulen;
 - d. \* ...
 
 <sup>2</sup> Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einspracheentscheid der Beschwerde.
@@ -373,13 +374,16 @@ zu schaffen oder zu erhalten.
 - c. Verfügungen kantonaler Kommissionen,
 - d. Verfügungen der Direktionen,
 - e. Verfügungen kantonaler Dienststellen und ihrer Ämter,
-- f. Verfügungen der übrigen Verwaltungsbehörden.
+- f. \* Verfügungen der übrigen Verwaltungsbehörden,
+- g. \* Verfügungen der Schulräte der kommunalen Schulen,
+- h. \* Verfügungen der Schulräte der kantonalen Schulen bei schülerinnen- und schülerbezogenen Entscheiden ausser Schulausschlüssen,
+- i. \* Verfügungen der Schulleitungen der kantonalen Schulen bei personalrechtlichen Entscheiden und Schulausschlüssen.
 
 <sup>2</sup> Unter Vorbehalt von Abs. 3 sind abweichende Vorschriften in anderen Erlassen, welche die Direktionen als Beschwerdeinstanz vorsehen, unbeachtlich.
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung seine Entscheidkompetenz für bestimmte Sachgebiete, in denen der Weiterzug an das Kantonsgericht möglich ist, an eine Direktion delegieren, sofern diese nicht erstinstanzlich verfügt hat. \*
 
-<sup>4</sup> Untere Beschwerdeinstanzen sind die Schulräte des Kantons und der Einwohnergemeinden. Ihre Verfügungen können an den Regierungsrat weitergezogen werden. \*
+<sup>4</sup> Untere Beschwerdeinstanzen sind die Schulräte der kommunalen Schulen, sofern sich die Einwohnergemeinde für ein Führungsmodell mit Schulrat entschieden hat, sowie die Schulräte bzw. die Schulleitungen der kantonalen Schulen. Verfügen sie als letztinstanzliche Schulbehörde, können ihre Verfügungen an den Regierungsrat weitergezogen werden. \*
 
 <sup>5</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen, die Rekurskommissionen oder Verwaltungsbehörden als besondere Beschwerdeinstanzen oder Gerichte als einzige Beschwerdeinstanz vorsehen. \*
 
@@ -695,7 +699,7 @@ GS 29.677
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20970)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20997)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -756,6 +760,17 @@ GS 29.677
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 4 | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.115 |
+| 15.09.2022 | 01.08.2024 | § 27 Abs. 1, Bst. c. | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. f. | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. g. | eingefügt | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. h. | eingefügt | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 1, Bst. i. | eingefügt | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 4 | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 27 Abs. 1, Bst. b<sup>bis</sup>. | eingefügt | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | § 27 Abs. 1, Bst. c. | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | § 29 Abs. 4 | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.018 |
 | 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. i. | geändert | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. j. | eingefügt | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
@@ -798,12 +813,21 @@ GS 29.677
 | § 23 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 24 Abs. 5 | 16.11.2006 | 01.08.2007 | geändert | GS 36.203 |
 | § 24 Abs. 6 | 16.11.2006 | 01.08.2007 | geändert | GS 36.203 |
+| § 27 Abs. 1, Bst. b<sup>bis</sup>. | 15.09.2022 | 01.08.2024 | eingefügt | GS 2023.018 |
 | § 27 Abs. 1, Bst. c. | 06.06.2002 | 01.08.2003 | geändert | GS 34.666 |
+| § 27 Abs. 1, Bst. c. | 15.09.2022 | 01.08.2024 | geändert | GS 2023.016 |
+| § 27 Abs. 1, Bst. c. | 15.09.2022 | 01.08.2024 | geändert | GS 2023.018 |
 | § 27 Abs. 1, Bst. d. | 16.12.1993 | 01.01.1995 | aufgehoben | GS 31.868 |
 | § 29 Abs. 1, Bst. a<sup>bis</sup>. | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1224 |
 | § 29 Abs. 1, Bst. a<sup>ter</sup>. | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1224 |
+| § 29 Abs. 1, Bst. f. | 15.09.2022 | 01.08.2024 | geändert | GS 2023.016 |
+| § 29 Abs. 1, Bst. g. | 15.09.2022 | 01.08.2024 | eingefügt | GS 2023.016 |
+| § 29 Abs. 1, Bst. h. | 15.09.2022 | 01.08.2024 | eingefügt | GS 2023.016 |
+| § 29 Abs. 1, Bst. i. | 15.09.2022 | 01.08.2024 | eingefügt | GS 2023.016 |
 | § 29 Abs. 3 | 22.02.2001 | 01.04.2002 | geändert | GS 34.186 |
 | § 29 Abs. 4 | 10.06.2004 | 01.01.2005 | geändert | GS 35.295 |
+| § 29 Abs. 4 | 15.09.2022 | 01.08.2024 | geändert | GS 2023.016 |
+| § 29 Abs. 4 | 15.09.2022 | 01.08.2024 | geändert | GS 2023.018 |
 | § 29 Abs. 5 | 07.02.2002 | 01.01.2003 | geändert | GS 34.511 |
 | § 30 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 32 Abs. 1 | 10.06.2004 | 01.01.2005 | geändert | GS 35.295 |
@@ -821,6 +845,8 @@ GS 29.677
 | § 47 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 51 | 08.01.1998 | 01.01.1999 | aufgehoben | GS 33.331 |
 | Anhang 1 | 10.09.2020 | 01.01.2022 | Name und Inhalt geändert | GS 2021.115 |
+| Anhang 1 | 15.09.2022 | 01.08.2024 | Inhalt geändert | GS 2023.016 |
+| Anhang 1 | 15.09.2022 | 01.08.2024 | Inhalt geändert | GS 2023.018 |
 | Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.088 |
 
 [^1]: SGS 100
