@@ -1,115 +1,78 @@
 ---
 jurisdiction: "BE"
 number: "433.121.41"
-title: "Direktionsverordnung über den Lehrplan Fachmittelschule 2021 für den deutschsprachigen Kantonsteil"
+title: "Direktionsverordnung über den Lehrplan 2021 für die Fachmittelschulbildungsgänge"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207852/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33557"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über den Lehrplan 2021 für die Fachmittelschulbildungsgänge \*
 
-433.121.41
-
-Direktionsverordnung
-über den Lehrplan Fachmittelschule 2021 für den deutschsprachigen
-Kantonsteil
-vom 21.06.2021 (Stand 01.08.2021)
+vom 21.06.2021 (Stand 01.08.2024)
 
 Die Bildungs- und Kulturdirektion des Kantons Bern,
-gestützt auf Artikel 25 des Mittelschulgesetzes vom 27. März 2007 (MiSG) 1)
-und Artikel 20 der Mittelschulverordnung vom 7. November 2007 (MiSV) 2),
+
+gestützt auf Artikel 25 des Mittelschulgesetzes vom 27. März 2007 (MiSG)[^1] und Artikel 20 der Mittelschulverordnung vom 7. November 2007 (MiSV)[^2],
+
 beschliesst:
-Art. 1
-Geltungsbereich
-1
-Der im Anhang 1 veröffentlichte Lehrplan Fachmittelschule 2021 regelt die
-Fachmittelschulbildungsgänge für den deutschsprachigen Kantonsteil an den
-kantonalen Fachmittelschulen und an den privaten Fachmittelschulen mit anerkannten Abschlüssen.
-Art. 2
-Inkrafttreten
-1
-Diese Direktionsverordnung tritt am 1. August 2021 in Kraft, unter Vorbehalt
-von Absatz 2.
-2
 
-a
-b
-c
+###### Art. 1 Geltungsbereich
 
-Der Lehrplan Fachmittelschule 2021 ist wie folgt anwendbar:
-für das erste Ausbildungsjahr: ab dem 1. August 2021,
-für das zweite Ausbildungsjahr: ab dem 1. August 2022,
-für das dritte Ausbildungsjahr: ab dem 1. August 2023.
+<sup>1</sup> Der im Anhang 1 veröffentlichte Lehrplan 2021 für die Fachmittelschulbildungsgänge regelt die Fachmittelschulbildungsgänge für den deutschsprachigen Kantonsteil an den kantonalen Fachmittelschulen und an den privaten Fachmittelschulen mit anerkannten Abschlüssen. \*
 
-A1 Anhang 1
-Art. A1-1 Erstfassung
-1
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom
-18. Januar 1993 (PuG)3) in der Bernischen Amtlichen Gesetzessammlung nur
-in der Form eines Verweises veröffentlicht.
-2
+###### Art. 2 Inkrafttreten
 
-1)
+<sup>1</sup> Diese Direktionsverordnung tritt am 1. August 2021 in Kraft, unter Vorbehalt von Absatz 2.
 
-Er ist auf Internet verfügbar unter:
+<sup>2</sup> Der Lehrplan Fachmittelschule 2021 ist wie folgt anwendbar:
 
-BSG 433.12
-BSG 433.121
-3)
-BSG 103.1
-* Änderungstabellen am Schluss des Erlasses
-21-052
-2)
+- a für das erste Ausbildungsjahr: ab dem 1. August 2021,
+- b für das zweite Ausbildungsjahr: ab dem 1. August 2022,
+- c für das dritte Ausbildungsjahr: ab dem 1. August 2023.
 
-433.121.41
+# A1 Anhang 1 Lehrplan 2021 für die Fachmittelschulbildungsgänge \*
 
-2
+###### Art. A1-1 Erstfassung
+
+<sup>1</sup> Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^3] in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+
+<sup>2</sup> Er ist auf Internet verfügbar unter:
 
 www.bkd.be.ch → Mittelschulen → Fachmittelschulen → Lehrplan Fachmittelschulen
 
-Bern, 21. Juni 2021
+###### Art. A1-2 \* Änderung vom 9. Mai 2023
 
-Die Bildungs- und Kulturdirektorin: Häsler
+<sup>1</sup> Die Änderung vom 9. Mai 2023 des Anhangs 1 Lehrplan 2021 für die Fachmittelschulbildungsgänge wird in Anwendung von Artikel 5 PuG in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
 
-3
+<sup>2</sup> Sie ist auf Internet verfügbar unter:
 
-433.121.41
+http://www.bkd.be.ch → Themen → Bildung → Mittelschulen → Fachmittelschule und Fachmaturität → Lehrplan FMS
+
+Bern, 21. Juni 2021 Die Bildungs- und Kulturdirektorin: Häsler
 
 Änderungstabelle - nach Beschluss
-Beschluss
-21.06.2021
 
-Inkrafttreten
-01.08.2021
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-21-052
-
-433.121.41
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 21.06.2021 | 01.08.2021 | Erlass | Erstfassung | 21-052 |
+| 09.05.2023 | 01.08.2024 | Erlasstitel | geändert | 23-028 |
+| 09.05.2023 | 01.08.2024 | Art. 1 Abs. 1 | geändert | 23-028 |
+| 09.05.2023 | 01.08.2024 | Titel A1 | geändert | 23-028 |
+| 09.05.2023 | 01.08.2024 | Art. A1-2 | eingefügt | 23-028 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-21.06.2021
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.06.2021 | 01.08.2021 | Erstfassung | 21-052 |
+| Erlasstitel | 09.05.2023 | 01.08.2024 | geändert | 23-028 |
+| Art. 1 Abs. 1 | 09.05.2023 | 01.08.2024 | geändert | 23-028 |
+| Titel A1 | 09.05.2023 | 01.08.2024 | geändert | 23-028 |
+| Art. A1-2 | 09.05.2023 | 01.08.2024 | eingefügt | 23-028 |
 
-Inkrafttreten
-01.08.2021
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-21-052
+[^1]: BSG 433.12
+[^2]: BSG 433.121
+[^3]: BSG 103.1
