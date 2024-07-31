@@ -3,410 +3,274 @@ jurisdiction: "VD"
 number: "419.01.5"
 title: "RÈGLEMENT sur les assistants des hautes écoles cantonales vaudoises de type HES"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/241738/fr"
+version: "2024-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.01.5?id=1e8fcce1-4338-4318-8b96-d51168534d80"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24316"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.09.2015 jusqu'au 31.07.2024 (Actuelle)
-Document généré le : 09.07.2024
-
 RÈGLEMENT
-419.01.5
-sur les assistants des hautes écoles cantonales vaudoises de
-type HES
+
+sur les assistants des hautes écoles cantonales vaudoises de type HES
+
 (RA-HEV)
+
 du 1 avril 2015
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu les articles 10, alinéa 4, 40 et 42, alinéa 3 de la loi du 11 juin 2013 sur les hautes écoles
-vaudoises de type HES (ci-après : LHEV)[A]
+
+vu les articles 10, alinéa 4, 40 et 42, alinéa 3 de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES (ci-après : LHEV)[^1]
+
 vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
-[A] Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
 
-Chapitre I
-Art. 1
+# Chapitre I Dispositions générales
 
-Dispositions générales
-But
+###### Art. 1 But[^2]
 
-1 Le présent règlement a pour but de fixer les conditions applicables aux rapports de travail entre les
+<sup>1</sup> Le présent règlement a pour but de fixer les conditions applicables aux rapports de travail entre les hautes écoles cantonales de type HES (ci-après : les hautes écoles cantonales), les assistants HES et les assistants étudiants.
 
-hautes écoles cantonales de type HES (ci-après : les hautes écoles cantonales) et les assistants HES
-(ci-après : les assistants).
-2 Les hautes écoles privées subventionnées veillent à harmoniser les conditions de travail des
+<sup>2</sup> Les hautes écoles privées subventionnées veillent à harmoniser les conditions de travail des assistants HES et des assistants étudiants avec celles des hautes écoles cantonales, notamment quant au temps de travail, au salaire, aux vacances et aux différents types de congé.
 
-assistants avec celles des hautes écoles cantonales, notamment quant au temps de travail, au salaire,
-aux vacances et aux différents types de congé.
+###### Art. 2 Champ d'application[^3]
 
-Art. 2
+<sup>1</sup> Le présent règlement s'applique aux :
 
-Champ d'application
+- a. assistants HES ;
+- b. assistants étudiants.
 
-1 Le présent règlement s'applique aux :
+<sup>2</sup> Les assistants HES comprennent :
 
-a.
+- a. les assistants académiques (assistants HES A) ;
+- b. les assistants de relève avec un projet de formation au niveau master (assistants HES B) ;
+- c. les assistants de relève avec un projet de formation au niveau doctorat (assistants HES C).
 
-assistants diplômés ;
+<sup>3</sup> Le présent règlement s'applique aux seules personnes auxquelles la haute école peut garantir le financement pendant la durée totale d'engagement prévue à l'article 42, alinéa 3 LHEV[^1] .
 
-b.
+###### Art. 3 Terminologie
 
-assistants étudiants.
+<sup>1</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
-2 Les assistants diplômés comprennent :
+# Chapitre II Titre et activités
 
-a.
+###### Art. 4 Assistant HES[^4]
 
-les assistants académiques (assistants A) ;
+<sup>1</sup> L'assistant HES A est titulaire soit d'un bachelor, soit d'un master d'une haute école.
 
-b.
+<sup>2</sup> L'assistant HES B est titulaire d'un bachelor d'une haute école.
 
-les assistants de relève avec un projet de formation au niveau master (assistants B) ;
+<sup>3</sup> L'assistant HES C est titulaire d'un master d'une haute école.
 
-c.
+<sup>4</sup> L'assistant HES B doit être inscrit en master au délai d'inscription le plus proche de son engagement en qualité d'assistant HES B.
 
-les assistants de relève avec un projet de formation au niveau doctorat (assistants C).
+<sup>5</sup> L'assistant HES C doit être inscrit en thèse dans une haute école habilitée à délivrer des doctorats (ci-après : haute école partenaire) au plus tard un an après son premier engagement en qualité d'assistant HES C. Il rédige celle-ci sous la direction ou supervision conjointe d'un membre du personnel d'enseignement et de recherche de la haute école, titulaire d'un doctorat (à l'exception d'un assistant HES) et d'un membre du corps enseignant d'une haute école partenaire.
 
-1
+###### Art. 5 Assistant étudiant
 
-3 Le présent règlement s'applique aux seules personnes auxquelles la haute école peut garantir le
+<sup>1</sup> L'assistant étudiant est immatriculé dans une haute école et inscrit dans un cursus de bachelor.
 
-financement pendant la durée totale d'engagement prévue à l'article 42, alinéa 3 LHEV[A] .
-[A] Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
+###### Art. 6 Activités[^5] – a) assistant HES
 
-Art. 3
+<sup>1</sup> Les assistants HES A, B et C participent à une ou plusieurs des activités suivantes :
 
-Terminologie
+- a. l'enseignement ;
+- b. la réalisation de travaux de recherche, autres que leur travail de master ou leur thèse de doctorat ;
+- c. l'exécution de tâches administratives, techniques ou artistiques dans la mesure où celles-ci ont un rapport avec les activités d'enseignement ou de recherche auxquelles il collabore.
 
-1 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
+<sup>2</sup> Ils peuvent aussi participer ponctuellement à la réalisation de prestations de service.
 
-Chapitre II
-Art. 4
+<sup>3</sup> La part du taux d'activité des assistants HES B et C réservée aux tâches énoncées à l'alinéa 1 et 2 ne peut excéder 50% du taux d'activité fixé par leur contrat.
 
-Titre et activités
+<sup>4</sup> ...
 
-Assistant diplômé
+###### Art. 7 b) assistant étudiant[^6]
 
-1 L'assistant A est titulaire soit d'un bachelor, soit d'un master d'une haute école.
-2 L'assistant B est titulaire d'un bachelor d'une haute école.
-3 L'assistant C est titulaire d'un master d'une haute école.
-4 L'assistant B doit être inscrit en master au délai d'inscription le plus proche de son engagement en
+<sup>1</sup> L'assistant étudiant apporte un soutien aux activités menées par la structure à laquelle il est rattaché.
 
-qualité d'assistant B.
+###### Art. 8 Cahier des charges[^7] – a) principes
 
-5 L'assistant C doit être inscrit en thèse dans une haute école habilitée à délivrer des doctorats (ci-
+<sup>1</sup> Le responsable du poste établit le cahier des charges des assistants HES A, B et C ainsi que des assistants étudiants, en tenant compte des besoins de la haute école.
 
-après : haute école partenaire) au plus tard un an après son premier engagement en qualité d'assistant
-C. Il rédige celle-ci sous la direction ou supervision conjointe d'un professeur de la haute école et d'un
-membre du corps enseignant d'une haute école partenaire.
+<sup>2</sup> Le cahier des charges des assistants HES A, B et C est établi conformément aux exigences de l'article 6 du présent règlement.
 
-Art. 5
+<sup>3</sup> Le cahier des charges de l'assistant étudiant est établi conformément à l'article 7 du présent règlement.
 
-Assistant étudiant
+<sup>4</sup> Le responsable du poste de l'assistant HES C informe le membre du corps enseignant de la haute école partenaire du contenu du cahier des charges.
 
-1 L'assistant étudiant est immatriculé dans une haute école et inscrit dans un cursus de bachelor.
+<sup>5</sup> L'assistant HES C est tenu d'informer le responsable du poste de tout changement concernant son projet de recherche et l'encadrement de ce dernier.
 
-Art. 6
+<sup>6</sup> Le responsable du poste d'un assistant HES A, B ou C ou d'un assistant étudiant soumet le cahier des charges à la direction pour approbation.
 
-Activités
+###### Art. 9 b) contenu[^8]
 
-a) assistant diplômé
+<sup>1</sup> Le cahier des charges contient les indications suivantes :
 
-1 Les assistants A, B et C participent à une ou plusieurs des activités suivantes :
+- a. le taux d'activité ;
+- b. la description des activités ;
+- c. pour l'assistant HES B, le master auquel il est inscrit ;
+- d. pour l'assistant HES C, la description du projet de thèse.
 
-a.
+# Chapitre III Rapports de travail
 
-l'enseignement ;
+## Section I Engagement
 
-b.
+###### Art. 10 Autorité d'engagement[^9]
 
-la réalisation de travaux de recherche, autres que son travail de master ou sa thèse de doctorat ;
+<sup>1</sup> La direction engage les assistants HES et les assistants étudiants.
 
-c.
+###### Art. 11 Engagement[^10]
 
-l'exécution de tâches administratives, techniques ou artistiques dans la mesure où celles-ci ont un
-rapport avec les activités d'enseignement ou de recherche auxquelles il collabore.
+<sup>1</sup> Les assistants HES et les assistants étudiants sont engagés par contrat de droit public.
 
-2 Ils peuvent aussi participer ponctuellement à la réalisation de prestations de service.
-3 La part du taux d'activité des assistants B et C réservée aux tâches énoncées à l'alinéa 1 et 2 ne peut
+<sup>2</sup> Les dispositions du Code des obligations sur le contrat de travail sont applicables à titre de droit cantonal public supplétif pour les questions non réglées par les dispositions du présent règlement et les articles de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers-VD) auquel il renvoie.
 
-excéder 50% du taux d'activité fixé par leur contrat.
+###### Art. 12 Taux d'engagement[^11]
 
-4 L'assistant de relève d'une haute école du domaine de la musique prépare une thèse de doctorat.
+<sup>1</sup> L'assistant HES A est engagé à un taux minimal de 60%.
 
-2
+<sup>2</sup> L'assistant HES B est engagé à un taux minimal de 80%.
 
-Art. 7
+<sup>3</sup> L'assistant HES C est engagé à un taux de 100%.
 
-b) assistant étudiant
+<sup>4</sup> D'entente entre l'assistant HES A, B ou C et la direction, cette dernière peut réduire le taux minimal d'engagement notamment en cas d'exercice d'une autre activité professionnelle, le cas échéant, en relation avec le domaine de recherche de l'assistant ou en raison de charges familiales.
 
-1 L'assistant étudiant apporte un soutien aux activités menées par l'unité d'enseignement et de
+<sup>5</sup> Durant les périodes de cours, le taux d'engagement maximal de l'assistant étudiant est de 40%.
 
-recherche à laquelle il est rattaché.
+###### Art. 13 Procédure d'engagement[^12]
 
-Art. 8
+<sup>1</sup> Les postes vacants et les conditions à remplir sont rendus publics au moins par voie d'annonce sur le site Internet de la haute école.
 
-Cahier des charges
+<sup>2</sup> La direction engage l'assistant HES et l'assistant étudiant sur proposition du responsable du poste.
 
-a) principes
+<sup>3</sup> Elle adresse le contrat d'engagement à l'intéressé, autant que possible un mois avant le début de l'activité.
 
-1 Le responsable du poste établit le cahier des charges des assistants étudiants, A, B et C, qui fait
+###### Art. 14 Durée de l'engagement de l'assistant HES[^13]
 
-partie intégrante du contrat, en tenant compte des besoins de la haute école.
+<sup>1</sup> L'engagement est conclu pour un an. Les trois premiers mois de travail de la première année d'engagement sont considérés comme temps d'essai.
 
-2 Le cahier des charges des assistants A, B et C est établi conformément aux exigences de l'article 6 du
+<sup>2</sup> Le contrat est renouvelable annuellement. La durée totale de l'engagement ne peut excéder cinq ans.
 
-présent règlement.
+<sup>3</sup> A l'issue de la première année, le contrat de l'assistant HES C peut être reconduit pour une période de deux ans, renouvelable une fois.
 
-3 Le cahier des charges de l'assistant étudiant est établi conformément à l'article 7 du présent
+<sup>3bis</sup> En cas d'engagement à temps partiel d'un assistant HES C en raison de charges familiales, la durée totale de l'engagement peut être prolongée ; elle ne peut toutefois excéder sept ans. La direction règle les modalités.
 
-règlement.
+<sup>4</sup> Le temps d'engagement en qualité d'assistant étudiant n'est pas pris en compte pour le calcul de la durée totale d'engagement de l'assistant HES A, B ou C.
 
-4 Le responsable du poste de l'assistant C informe le membre du corps enseignant de la haute école
+<sup>5</sup> En principe, les contrats sont conclus de manière consécutive.
 
-partenaire du contenu du cahier des charges.
+###### Art. 15 Prolongation[^14]
 
-5 L'assistant C est tenu d'informer le responsable du poste de tout changement concernant son projet
+<sup>1</sup> En cas d'absence ou de congé de quatre semaines consécutives au moins de l'assistant HES, la durée maximale de son engagement peut être prolongée d'une année.
 
-de recherche et l'encadrement de ce dernier.
+<sup>2</sup> Les absences prises en considération au sens de l'alinéa 1 sont celles donnant droit au paiement du salaire au sens de la LPers-VD.
 
-6 Le responsable du poste d'un assistant étudiant, A, B ou C soumet le cahier des charges à la direction
+<sup>3</sup> Les congés pris en considération au sens de l'alinéa 1 sont ceux mentionnés dans la LPers-VD, à l'exception du congé parental et des congés prolongés de l'article 84 du règlement d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : RLPers-VD).
 
-pour approbation.
+###### Art. 16 Comptabilisation des années d'assistanat[^15]
 
-Art. 9
+<sup>1</sup> L'assistant HES C qui a effectué et obtenu son master au sein d'une haute école cantonale après au maximum trois années en qualité d'assistant HES B a droit à la durée totale de cinq ans en qualité d'assistant HES C. Cette nouvelle période de cinq ans se décline selon les modalités de l'article 14.
 
-b) contenu
+## Section II Droits et devoirs des assistants
 
-1 Le cahier des charges contient les indications suivantes :
+###### Art. 17 Application de la LPers[^16]
 
-a.
+<sup>1</sup> Les articles 31, 32, 33, 35 et 48 de la LPers-VD s'appliquent par analogie aux assistants HES.
 
-le taux d'activité ;
+<sup>2</sup> Les articles 31, 32, 33 et 48 de la LPers-VD s'appliquent par analogie aux assistants étudiants.
 
-b.
+###### Art. 18 Salaire[^17]
 
-la description des activités ;
+<sup>1</sup> Les assistants HES ainsi que les étudiants étudiants sont rémunérés selon un barème spécifique adopté par le Conseil d'Etat.
 
-c.
+###### Art. 19 Prévoyance[^18]
 
-pour l'assistant B, le master auquel il est inscrit ;
+<sup>1</sup> Les assistants HES ainsi que les assistants étudiants ne sont pas assurés à la Caisse de pensions de l'Etat de Vaud (CPEV). Ils sont soumis aux dispositions de la loi du 12 septembre 1984 sur la prévoyance professionnelle de certaines catégories de personnel.
 
-d.
+###### Art. 20 Vacances[^19]
 
-pour l'assistant C, la description du projet de thèse.
+<sup>1</sup> Les assistants HES ont droit à cinq semaines de vacances payées par an, prorata temporis.
 
-Chapitre III
+<sup>2</sup> En cas d'absence due au service militaire, au service civil, à une maladie ou à un accident, les vacances payées sont réduites à hauteur d'un douzième par mois complet d'absence dès et y compris le deuxième mois d'absence.
 
-Rapports de travail
+<sup>3</sup> L'assistant étudiant a droit à des vacances payées, conformément aux dispositions du Code des obligations.
 
-Section I
+## Section III Fin des rapports de travail et litiges
 
-Engagement
+###### Art. 21 Résiliation pendant le temps d'essai[^20]
 
-Art. 10
+<sup>1</sup> Pendant le temps d'essai, l'autorité d'engagement et l'assistant HES peuvent résilier librement le contrat moyennant un préavis de sept jours.
 
-Autorité d'engagement
+###### Art. 22 Non renouvellement[^21]
 
-1 La direction engage les assistants.
+<sup>1</sup> Si le responsable du poste ou l'assistant HES ne veut pas renouveler l'engagement, il en informe l'autre partie ainsi que l'autorité d'engagement, par lettre motivée, deux mois au moins avant l'échéance du contrat ; à défaut, l'engagement est reconduit selon les articles 14 et 15.
 
-Art. 11
+<sup>2</sup> Le responsable du poste ou l'assistant HES peut saisir l'autorité d'engagement aux fins de médiation.
 
-Engagement
+<sup>3</sup> L'autorité d'engagement veille à ce que les assistants HES B et C puissent terminer leur formation.
 
-1 Les assistants sont engagés par contrat de droit public.
+###### Art. 22a Résiliation anticipée[^22]
 
-3
+<sup>1</sup> Si l'assistant HES entend cesser exceptionnellement son activité avant le terme de son engagement, il adresse sa démission, en respectant un préavis de deux mois pour la fin d'un mois, au responsable de la structure à laquelle il est rattaché, qui la transmet à la Direction. Il en informe le ou les professeurs avec lesquels il collabore.
 
-2 Les dispositions du Code des obligations[B] sur le contrat de travail sont applicables à titre de droit
+###### Art. 23 Certificat de travail[^23]
 
-cantonal public supplétif dans la mesure où leurs rapports de travail ne sont pas régis par le présent
-règlement.
-[B] Code des obligations du 30 mars 1911, RS 220
+<sup>1</sup> Les assistants HES et les assistants étudiants ont droit en tout temps à un certificat de travail élaboré sur la base de leurs activités.
 
-Art. 12
+###### Art. 24 Litiges[^24]
 
-Taux d'engagement
+<sup>1</sup> Le Tribunal de prud'hommes de l'Administration cantonale connaît de toute contestation relative à l'application du présent règlement.
 
-1 L'assistant A est engagé à un taux minimal de 60%.
-2 L'assistant B est engagé à un taux minimal de 80%.
-3 L'assistant C est engagé à un taux de 100%.
-4 D'entente entre l'assistant A, B ou C et la direction, cette dernière peut réduire le taux minimal
+# Chapitre IV Dispositions transitoires et finales
 
-d'engagement notamment en cas d'exercice d'une autre activité professionnelle, le cas échéant, en
-relation avec le domaine de recherche de l'assistant ou en raison de charges familiales.
-5 Durant les périodes de cours, le taux d'engagement maximal de l'assistant étudiant est de 40%.
+###### Art. 25 Assistant HEV
 
-Art. 13
+<sup>1</sup> L'assistant HEV en fonction au moment de l'entrée en vigueur du présent règlement reste soumis aux termes de son contrat en cours jusqu'à l'échéance de celui-ci.
 
-Procédure d'engagement
+<sup>2</sup> Le temps d'engagement en qualité d'assistant HEV n'est pas pris en compte pour le calcul de la durée totale d'engagement de l'assistant B ou C.
 
-1 Les postes vacants et les conditions à remplir sont rendus publics au moins par voie d'annonce sur le
+###### Art. 25a Dispositions transitoires de la modification du 3 juillet 2024[^25]
 
-site Internet de la haute école.
+<sup>1</sup> Dès l'entrée en vigueur de la modification du 3 juillet 2024, l'assistant diplômé est dénommé assistant HES.
 
-2 La direction engage l'assistant sur proposition du responsable du poste.
-3 Elle adresse le contrat d'engagement à l'intéressé, autant que possible un mois avant le début de
+<sup>2</sup> L'assistant HES engagé avant l'entrée en vigueur de la modification du 3 juillet 2024 reste soumis à l'article 15 du présent règlement dans sa version du 1er avril 2015, jusqu'à la fin de la durée maximale de son engagement.
 
-l'activité.
+###### Art. 26 Affiliation à la CPEV
 
-Art. 14
+<sup>1</sup> L'assistant HEV en fonction au moment de l'entrée en vigueur du présent règlement reste affilié à la CPEV jusqu'à la fin de son contrat.
 
-Durée de l'engagement de l'assistant diplômé (assistants A, B et C)
+###### Art. 27 Rapport
 
-1 L'engagement est conclu pour un an. Les trois premiers mois de travail de la première année
+<sup>1</sup> Trois ans après l'entrée en vigueur du présent règlement, un rapport sera fait par le Département de la formation, de la jeunesse et de la culture sur la typologie des assistants ainsi que leur taux d'engagement.
 
-d'engagement sont considérés comme temps d'essai.
+###### Art. 28 Entrée en vigueur
 
-2 Le contrat est renouvelable. La durée totale de l'engagement ne peut excéder cinq ans.
-3 Le contrat de l'assistant C peut être reconduit pour une période de deux ans, renouvelable une fois.
-4 Le temps d'engagement en qualité d'assistant étudiant n'est pas pris en compte pour le calcul de la
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er septembre 2015.
 
-durée totale d'engagement de l'assistant A, B ou C.
-
-5 En principe, les contrats sont conclus de manière consécutive.
-
-Art. 15
-
-Prolongation
-
-1 En cas de congé de maternité, de congé d'adoption, d'absence prolongée pour maladie, accident,
-
-service militaire, service civil ou en cas de force majeure, la durée maximale de l'engagement est
-prolongée d'une année.
-
-4
-
-Art. 16
-
-Comptabilisation des années d'assistanat
-
-1 L'assistant C qui a effectué et obtenu son master au sein d'une haute école cantonale après au
-
-maximum trois années en qualité d'assistant B a droit à la durée totale de cinq ans en qualité
-d'assistant C. Cette nouvelle période de cinq ans se décline selon les modalités de l'article 14.
-
-Section II
-Art. 17
-
-Droits et devoirs des assistants
-Application de la LPers
-
-1 Les articles 31, 32, 33, 35 et 48 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-
-
-après : LPers)[C] s'appliquent par analogie aux assistants A, B et C.
-
-[C] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 18
-
-Salaire
-
-1 Les assistants étudiants, A, B et C sont rémunérés selon un barème spécifique adopté par le Conseil
-
-d'Etat.
-
-Art. 19
-
-Prévoyance
-
-1 Les assistants étudiants, A, B et C ne sont pas assurés à la Caisse de pensions de l'Etat de Vaud
-
-(CPEV). Ils sont soumis au même régime de prévoyance que ceux de l'Université de Lausanne.
-
-Art. 20
-
-Vacances
-
-1 Les assistants A, B et C ont droit à cinq semaines de vacances payées par an, prorata temporis.
-2 En cas d'absence due au service militaire, au service civil, à une maladie ou à un accident, les
-
-vacances payées sont réduites à hauteur d'un douzième par mois complet d'absence dès et y compris
-le deuxième mois d'absence.
-3 L'assistant étudiant qui est engagé en dehors des périodes de cours a droit à des vacances payées,
-
-conformément aux dispositions du Code des obligations[B] .
-[B] Code des obligations du 30 mars 1911, RS 220
-
-Section III
-Art. 21
-
-Fin des rapports de travail et litiges
-Résiliation pendant le temps d'essai
-
-1 Pendant les trois premiers mois d'engagement, l'autorité d'engagement et l'assistant A, B et C peuvent
-
-résilier librement le contrat moyennant un préavis de sept jours.
-
-Art. 22
-
-Non renouvellement
-
-1 Si le responsable du poste ou l'assistant A, B ou C ne veut pas renouveler l'engagement, il en
-
-informe l'autre partie ainsi que l'autorité d'engagement, par lettre motivée, deux mois au moins avant
-l'échéance du contrat ; à défaut, l'engagement est reconduit selon les articles 14 et 15.
-5
-
-2 Le responsable du poste ou l'assistant A, B ou C peut saisir l'autorité d'engagement aux fins de
-
-médiation.
-
-3 L'autorité d'engagement veille à ce que les assistants B et C puissent terminer leur formation.
-
-Art. 23
-
-Certificat de travail
-
-1 Les assistants ont droit en tout temps à un certificat de travail élaboré sur la base de leurs activités.
-
-Art. 24
-
-Litiges
-
-1 Le Tribunal de prud'hommes de l'Administration cantonale connaît de toute contestation entre
-
-l'assistant et la haute école cantonale relative à l'application du présent règlement.
-
-Chapitre IV
-Art. 25
-
-Dispositions transitoires et finales
-
-Assistant HEV
-
-1 L'assistant HEV en fonction au moment de l'entrée en vigueur du présent règlement reste soumis aux
-
-termes de son contrat en cours jusqu'à l'échéance de celui-ci.
-
-2 Le temps d'engagement en qualité d'assistant HEV n'est pas pris en compte pour le calcul de la durée
-
-totale d'engagement de l'assistant B ou C.
-
-Art. 26
-
-Affiliation à la CPEV
-
-1 L'assistant HEV en fonction au moment de l'entrée en vigueur du présent règlement reste affilié à la
-
-CPEV jusqu'à la fin de son contrat.
-
-Art. 27
-
-Rapport
-
-1 Trois ans après l'entrée en vigueur du présent règlement, un rapport sera fait par le Département de la
-
-formation, de la jeunesse et de la culture sur la typologie des assistants ainsi que leur taux
-d'engagement.
-
-Art. 28
-
-Entrée en vigueur
-
-1 Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent
-
-règlement qui entre en vigueur le 1er septembre 2015.
-
-6
+[^1]: Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
+[^2]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1-2; entrée en vigueur au 01.08.2024)
+[^3]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1, a; entrée en vigueur au 01.08.2024; Modification Al. 2; entrée en vigueur au 01.08.2024; Modification Al. 2, a-c; entrée en vigueur au 01.08.2024)
+[^4]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1-5; entrée en vigueur au 01.08.2024)
+[^5]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Modification Al. 1, b; entrée en vigueur au 01.08.2024; Modification Al. 3; entrée en vigueur au 01.08.2024; Abrogation Al. 4; entrée en vigueur au 01.08.2024)
+[^6]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^7]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1,2,4,5,6; entrée en vigueur au 01.08.2024)
+[^8]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1, c-d; entrée en vigueur au 01.08.2024)
+[^9]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^10]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1-2; entrée en vigueur au 01.08.2024)
+[^11]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1-4; entrée en vigueur au 01.08.2024)
+[^12]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 2; entrée en vigueur au 01.08.2024)
+[^13]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Al. 3bis; entrée en vigueur au 01.08.2024; Modification Al. 4; entrée en vigueur au 01.08.2024)
+[^14]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2-3; entrée en vigueur au 01.08.2024)
+[^15]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^16]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2; entrée en vigueur au 01.08.2024)
+[^17]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^18]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^19]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1,3; entrée en vigueur au 01.08.2024)
+[^20]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^21]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1-3; entrée en vigueur au 01.08.2024)
+[^22]: Historique: Modif. 1 du 03.07.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 22a; entrée en vigueur au 01.08.2024)
+[^23]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^24]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^25]: Historique: Modif. 1 du 03.07.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-2; entrée en vigueur au 01.08.2024; Introduction Art. 25a; entrée en vigueur au 01.08.2024)
+[^26]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^27]: Code des obligations du 30 mars 1911, RS 220
