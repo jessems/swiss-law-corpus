@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224140/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -15,18 +15,17 @@ format: "pdf"
 
 Verordnung
 über die Universität (UniV)
-vom 12.09.2012 (Stand 01.01.2023)
+vom 12.09.2012 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 9 Absatz 4, 18 Absatz 2, 18a Absätze 1 und 2, 22 Ab satz 3, 25, 29 Absatz 5, 29f Absatz 2, 64a Absatz 2, 65 Absatz 5, 65a Absatz
+gestützt auf die Artikel 9 Absatz 4, 18 Absatz 2, 18a Absätze 1 und 2, 22 Absatz 3, 25, 29 Absatz 5, 29f Absatz 2, 64a Absatz 2, 65 Absatz 5, 65a Absatz
 3, 65b Absatz 3, 67 Absatz 4, 68 Absatz 3, 78a, 80 und 81 des Gesetzes vom
-5. September 1996 über die Universität (UniG) 1),
+5. September 1996 über die Universität (UniG)1),
 auf Antrag der Bildungs- und Kulturdirektion, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich, Gegenstand
+Art. 1 Geltungsbereich, Gegenstand
 1
 Diese Verordnung gilt für die Universität Bern.
 2
@@ -47,40 +46,38 @@ die Wahl oder Anstellung der Mitglieder der Universitätsleitung,
 die Planung, Steuerung und Finanzierung der Universität,
 die Rechtspflege.
 
-Art. 2
-Leitbild
+Art. 2 Leitbild
 1
 Das Leitbild der Universität beschreibt ihr Selbstverständnis und ihre Grundprinzipien. Es nimmt Bezug auf wissenschaftliche und gesellschaftliche Bedürfnisse.
 2
+
+1)
 
 Der Senat erlässt das Leitbild auf Antrag der Universitätsleitung.
 
 BSG 436.11
 * Änderungstabellen am Schluss des Erlasses
 12-75
-1)
 
 436.111.1
 
 2
 
-Art. 3
-Qualitätssicherung und -entwicklung
+Art. 3 Qualitätssicherung und -entwicklung
 1
 Die Universität überprüft, sichert und entwickelt anhand eines Qualitätssicherungssystems regelmässig die Qualität in allen Bereichen, namentlich in Führung, Lehre, Forschung und Dienstleistung. *
 2
 
 Bei der Qualitätssicherung und -entwicklung berücksichtigt sie die Anforderungen der institutionellen Akkreditierung. *
-Die Fakultäten oder weiteren Organisationseinheiten sind zuständig für die
-Qualitätssicherung und -entwicklung auf ihrer Ebene.
 3
 
+Die Fakultäten oder weiteren Organisationseinheiten sind zuständig für die
+Qualitätssicherung und -entwicklung auf ihrer Ebene.
 4
 
 Der Senat regelt das Nähere durch Reglement.
 
-Art. 4
-Soziale und kulturelle Einrichtungen, Universitätssport *
+Art. 4 Soziale und kulturelle Einrichtungen, Universitätssport *
 1
 Die Universität unterhält und unterstützt den Universitätssport sowie die folgenden sozialen und kulturellen Einrichtungen: *
 a
@@ -113,24 +110,22 @@ Das Herbstsemester dauert vom 1. August bis 31. Januar, das Frühjahrssemester v
 436.111.1
 
 2.2 Immatrikulation und Registrierung
-Art. 6
-Grundsatz
+Art. 6 Grundsatz
 1
 Studierende und Doktorierende müssen sich immatrikulieren.
 2
 
 Alle anderen Personen, die Leistungen der Universität beanspruchen, müssen sich registrieren.
-Wer nicht immatrikuliert oder registriert ist, darf keine Leistungen der Universität beanspruchen, namentlich weder Lehrveranstaltungen besuchen noch Leistungskontrollen ablegen.
 3
 
+Wer nicht immatrikuliert oder registriert ist, darf keine Leistungen der Universität beanspruchen, namentlich weder Lehrveranstaltungen besuchen noch Leistungskontrollen ablegen.
 4
 
 Die Universitätsleitung kann Doktorierende, die keine Leistungen der Universität beanspruchen, auf Gesuch hin von der Immatrikulationspflicht befreien.
-An einer anderen Hochschule Immatrikulierte, die aufgrund einer Vereinbarung Teile ihres Studiums in Bern absolvieren, sind von der Immatrikulationspflicht befreit.
 5
 
-Art. 7
-Gaststudium
+An einer anderen Hochschule Immatrikulierte, die aufgrund einer Vereinbarung Teile ihres Studiums in Bern absolvieren, sind von der Immatrikulationspflicht befreit.
+Art. 7 Gaststudium
 1
 Als Gaststudierende können Personen immatrikuliert werden, die bereits an
 einer anerkannten Universität eingeschrieben sind.
@@ -138,11 +133,10 @@ einer anerkannten Universität eingeschrieben sind.
 
 Die Dauer des Gaststudiums beträgt höchstens zwei Semester.
 
-Die Immatrikulation berechtigt zum Besuch von Veranstaltungen und zum Ablegen einzelner Leistungskontrollen. Davon ausgenommen sind Veranstaltungen und Leistungskontrollen der Studiengänge mit Zulassungsbeschränkung.
 3
 
-Art. 8
-Auskultantinnen und Auskultanten
+Die Immatrikulation berechtigt zum Besuch von Veranstaltungen und zum Ablegen einzelner Leistungskontrollen. Davon ausgenommen sind Veranstaltungen und Leistungskontrollen der Studiengänge mit Zulassungsbeschränkung.
+Art. 8 Auskultantinnen und Auskultanten
 1
 Wer als Auskultantin oder Auskultant registriert ist, kann an bis zu fünf Lehrveranstaltungen pro Semester teilnehmen.
 2
@@ -150,9 +144,9 @@ Wer als Auskultantin oder Auskultant registriert ist, kann an bis zu fünf Lehrv
 Auskultantinnen und Auskultanten dürfen weder Leistungskontrollen ablegen
 noch Punkte gemäss dem European Credit Transfer and Accumulation System
 (ECTS-Punkte) erwerben.
-Personen, die universitäre Lehrveranstaltungen im Hinblick auf ein ausseruniversitäres Examen besuchen, werden nicht als Auskultantinnen und Auskultanten zugelassen, sondern haben sich, bei Vorliegen der übrigen Voraussetzungen, als ordentliche Studierende zu immatrikulieren.
 3
 
+Personen, die universitäre Lehrveranstaltungen im Hinblick auf ein ausseruniversitäres Examen besuchen, werden nicht als Auskultantinnen und Auskultanten zugelassen, sondern haben sich, bei Vorliegen der übrigen Voraussetzungen, als ordentliche Studierende zu immatrikulieren.
 4
 
 Der Senat regelt das Nähere, namentlich die Zulassung, durch Reglement.
@@ -161,8 +155,7 @@ Der Senat regelt das Nähere, namentlich die Zulassung, durch Reglement.
 
 4
 
-Art. 9
-Weiterbildung
+Art. 9 Weiterbildung
 1
 Studierende in einem Studiengang der Stufe Master of Advanced Studies
 (MAS) müssen sich als Weiterbildungsstudierende immatrikulieren.
@@ -170,14 +163,12 @@ Studierende in einem Studiengang der Stufe Master of Advanced Studies
 
 Studierende in einem Studiengang der Stufe Diploma of Advanced Studies
 (DAS) oder Certificate of Advanced Studies (CAS) müssen sich als Weiterbildungsstudierende registrieren.
-Das Nähere regeln das Weiterbildungsreglement des Senats sowie die Reglemente der einzelnen Weiterbildungsstudiengänge.
 3
 
-2.3 Zulassung
-Art. 10
+Das Nähere regeln das Weiterbildungsreglement des Senats sowie die Reglemente der einzelnen Weiterbildungsstudiengänge.
 
-Zulassung aufgrund eines schweizerischen Vorbildungs- oder
-Studienausweises
+2.3 Zulassung
+Art. 10 Zulassung aufgrund eines schweizerischen Vorbildungs- oder Studienausweises
 1
 Als Studentin oder Student wird zu einem Bachelor- oder Masterstudiengang
 zugelassen, wer die Voraussetzungen von Artikel 29 UniG erfüllt.
@@ -185,9 +176,7 @@ zugelassen, wer die Voraussetzungen von Artikel 29 UniG erfüllt.
 
 …*
 
-Art. 11
-
-Zulassung aufgrund eines ausländischen Vorbildungs- oder Studienausweises
+Art. 11 Zulassung aufgrund eines ausländischen Vorbildungs- oder Studienausweises
 1
 Zur Zulassung zu allen Bachelorstudiengängen ohne Zulassungsbeschränkung sind unter Vorbehalt von Absatz 4 berechtigt:
 a
@@ -202,18 +191,17 @@ Personen mit einem Masterabschluss im Rahmen eines universitären Studiengangs e
 Die Universitätsleitung erlässt ein Reglement über die anerkannten und teilanerkannten ausländischen Vorbildungs- und Studienausweise und bezeichnet
 darin die anerkannten ausländischen Universitäten.
 3
+4
 
 …*
 
 Die Universität kann den Nachweis genügender Sprachkenntnisse in der Unterrichtssprache verlangen.
-4
 
 5
 
 436.111.1
 
-Art. 12
-Prüfungen bei Teilanerkennung
+Art. 12 Prüfungen bei Teilanerkennung
 1
 Bei teilanerkannten ausländischen Vorbildungs- und Studienausweisen ist für
 die Zulassung eine Prüfung zu bestehen.
@@ -221,17 +209,15 @@ die Zulassung eine Prüfung zu bestehen.
 
 Die Universitätsleitung legt den Umfang der Prüfung für die Zulassung fest
 und bestimmt die Prüfungsbehörde.
-Sie kann unter der Aufsicht der Rektorenkonferenz der schweizerischen
-Hochschulen (swissuniversities) durchgeführte Aufnahmeprüfungen anerkennen. *
 3
 
-Art. 13
-Anrechnung von Studienleistungen und Einstufung
+Sie kann unter der Aufsicht der Rektorenkonferenz der schweizerischen
+Hochschulen (swissuniversities) durchgeführte Aufnahmeprüfungen anerkennen. *
+Art. 13 Anrechnung von Studienleistungen und Einstufung
 1
 Die Fakultät oder eine mit der entsprechenden Befugnis ausgestattete Organisationseinheit entscheidet im Rahmen der Zulassung über die Anrechnung
 von bereits erbrachten Studienleistungen sowie über die Einstufung im Studium.
-Art. 14
-Nichtzulassung
+Art. 14 Nichtzulassung
 1
 Ein endgültiger Ausschluss in einem Studiengang infolge Nichtbestehens von
 Leistungskontrollen an einer Hochschule schliesst eine Zulassung zum Studium im gleichen Studiengang aus.
@@ -242,27 +228,23 @@ des Immatrikulationsgesuchs bekannt gegeben werden.
 
 2.4 Zulassungsbeschränkungen
 2.4.1 Allgemeines
-Art. 15
-Geltungsbereich
+Art. 15 Geltungsbereich
 1
 Die Zulassungsbeschränkungen gelten für das Studium der Human-, Zahnund Veterinärmedizin sowie der Sportwissenschaft an der Universität Bern.
-Die verschiedenen Studienprogramme der Sportwissenschaft gelten als Studiengänge im Sinne von Artikel 29c Absatz 1 UniG.
 2
 
+Die verschiedenen Studienprogramme der Sportwissenschaft gelten als Studiengänge im Sinne von Artikel 29c Absatz 1 UniG.
 3
 
 Werden Zulassungsbeschränkungen zum Studium der Sportwissenschaft
 angeordnet, so bestimmt der Regierungsrat, für welche Studienprogramme diese gelten.
-Art. 16 *
-
-…
+Art. 16 * …
 
 436.111.1
 
 6
 
-Art. 17
-Beschluss über die Zulassungsbeschränkung
+Art. 17 Beschluss über die Zulassungsbeschränkung
 1
 Der Regierungsrat legt für die Bachelorstudiengänge der Human-, Zahn-, und
 Veterinärmedizin sowie der Sportwissenschaft unter den Voraussetzungen von
@@ -274,40 +256,40 @@ Artikel 29c UniG jährlich die Aufnahmekapazität sowie den für den Eignungstes
 
 …*
 
-Art. 17a * Ausländische Studienanwärterinnen und Studienanwärter
+Art. 17a *
+Ausländische Studienanwärterinnen und Studienanwärter
 1
 Für die Zulassung ausländischer Studienanwärterinnen und Studienanwärter
 zu den Studiengängen der Medizin gilt zusätzlich Anhang 2.
-Art. 18
-Unterbruch des Studiums
+Art. 18 Unterbruch des Studiums
 1
 Wer das Studium im Bachelor- oder im Masterstudiengang mehr als fünf Jahre unterbrochen hat, muss den Eignungstest wiederholen.
 2
 
 Die Universitätsleitung kann auf Antrag der Fakultät eine Person mit ausreichender Qualifikation ausnahmsweise von der Wiederholung des Eignungstests entbinden.
-Wird die Person erneut zum Studium zugelassen, so entscheidet die Fakultät
-über die Anerkennung bereits erbrachter Studienleistungen.
 3
 
+Wird die Person erneut zum Studium zugelassen, so entscheidet die Fakultät
+über die Anerkennung bereits erbrachter Studienleistungen.
+
 2.4.2 Bachelorstudiengang
-Art. 19
-Eignungstest
+Art. 19 Eignungstest
 1
 Der Eignungstest dient der Abklärung der Eignung für den angestrebten Bachelorstudiengang.
 2
 
 Für medizinische Bachelorstudiengänge ist die im Rahmen der Schweizerischen Hochschulkonferenz bestimmte Stelle mit der Organisation und Durchführung der Eignungstests und dem anschliessenden Zuteilungsverfahren beauftragt. Die Koordination mit den anderen Kantonen, die einen Eignungstest
 durchführen, ist gewährleistet. *
+3
+
 Für sportwissenschaftliche Bachelorstudiengänge bezeichnet die Universitätsleitung die mit der Organisation und Durchführung der Eignungstests und
 dem anschliessenden Zuteilungsverfahren beauftragte Stelle.
-3
 
 7
 
 436.111.1
 
-Art. 20
-Beitrag an die Kosten
+Art. 20 Beitrag an die Kosten
 1
 Der Beitrag der Studienanwärterinnen und Studienanwärter an die Kosten der
 Durchführung des Eignungstests beträgt *
@@ -318,35 +300,32 @@ Dieser Beitrag ist spätestens 45 Tage vor dem Testtermin oder bis zum von
 der aufbietenden Stelle festgelegten späteren Termin an die zuständige Stelle
 zu entrichten. Wer den Beitrag nicht innert dieser Frist bezahlt, wird nicht zum
 Test zugelassen. Die entsprechende Anmeldung gilt als zurückgezogen.
-Wer lediglich das Testergebnis des Vorjahres gemäss Artikel 23 anrechnen
-lässt, hat keinen Beitrag an die Kosten zu entrichten.
 3
 
-Art. 21
-Zuteilung der Studienplätze
+Wer lediglich das Testergebnis des Vorjahres gemäss Artikel 23 anrechnen
+lässt, hat keinen Beitrag an die Kosten zu entrichten.
+Art. 21 Zuteilung der Studienplätze
 1
 Die Studienplätze werden gestützt auf die Testergebnisse zugeteilt.
 2
 
 Bei den medizinischen Studiengängen werden die Studienanwärterinnen und
 Studienanwärter auf diejenigen Universitäten verteilt, die auch einen Eignungstest durchführen. *
-Bei der Zuteilung zu den Studienorten gemäss Absatz 2 wird nach Möglichkeit den Wünschen der Studienanwärterinnen und Studienanwärter entsprochen. Es werden dabei das Testergebnis, der Wohnsitz und in Ausnahmefällen
-die persönlichen Verhältnisse berücksichtigt. *
 3
 
+Bei der Zuteilung zu den Studienorten gemäss Absatz 2 wird nach Möglichkeit den Wünschen der Studienanwärterinnen und Studienanwärter entsprochen. Es werden dabei das Testergebnis, der Wohnsitz und in Ausnahmefällen
+die persönlichen Verhältnisse berücksichtigt. *
 3a
 
 Nach der ersten Zuteilungsrunde werden freigebliebene Studienplätze in Koordination mit der von der Schweizerischen Hochschulkonferenz bestimmten
 Stelle vergeben. *
-Das Zuteilungsverfahren wird zehn Tage vor Vorlesungsbeginn abgeschlossen. *
 3b
 
+Das Zuteilungsverfahren wird zehn Tage vor Vorlesungsbeginn abgeschlossen. *
 4
 
 Die Vorschriften über die Immatrikulation an der Universität Bern bleiben vorbehalten.
-Art. 22
-
-Abgewiesene Studienanwärterinnen und Studienanwärter
+Art. 22 Abgewiesene Studienanwärterinnen und Studienanwärter
 1. Testwiederholung *
 1
 Studienanwärterinnen und Studienanwärter, die aufgrund des Testergebnisses keinen Studienplatz erhalten haben, können sich wieder für das Studium
@@ -356,12 +335,11 @@ anmelden und den Test wiederholen. *
 
 8
 
-Sie werden gleich behandelt wie erstmals angemeldete Studienanwärterinnen
-und Studienanwärter. Nur das letzterzielte Testergebnis zählt. *
 2
 
-Art. 23
-2. Ohne Testwiederholung
+Sie werden gleich behandelt wie erstmals angemeldete Studienanwärterinnen
+und Studienanwärter. Nur das letzterzielte Testergebnis zählt. *
+Art. 23 2. Ohne Testwiederholung
 1
 Studienanwärterinnen und Studienanwärter, die sich im Jahr, das ihrer
 Testabsolvierung folgt, erneut für das Studium anmelden, können auf eine
@@ -370,26 +348,24 @@ Testwiederholung verzichten. Das im Vorjahr erzielte Testergebnis wird angerechn
 
 Das im Vorjahr erzielte Testergebnis wird auf eine Skala umgerechnet, die jener des Tests des laufenden Jahres gleichwertig ist. Massgebend ist der auf
 diese Weise berechnete Wert.
-Art. 24
-Unregelmässigkeiten während des Tests
+Art. 24 Unregelmässigkeiten während des Tests
 1
 Wer den ordnungsgemässen Testablauf stört, kann durch die Aufsichtsperson
 von der weiteren Teilnahme am Test ausgeschlossen werden. Als Testergebnis der Studienanwärterin oder des Studienanwärters zählt das bis zum Ausschluss erzielte Testergebnis. *
-Wer das Testergebnis durch Unredlichkeiten zu beeinflussen versucht, kann
-durch die Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen werden. Unredlichkeiten sind namentlich das Verwenden unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnitts ausserhalb der dafür zugestandenen Zeit. *
 2
 
+Wer das Testergebnis durch Unredlichkeiten zu beeinflussen versucht, kann
+durch die Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen werden. Unredlichkeiten sind namentlich das Verwenden unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnitts ausserhalb der dafür zugestandenen Zeit. *
 3
 
 Wird eine Studienanwärterin oder ein Studienanwärter wegen Unredlichkeit
 von der weiteren Teilnahme am Test ausgeschlossen oder werden Unredlichkeiten nach Abschluss des Tests festgestellt, gilt ein Testergebnis von null
 Punkten.
-Diese Bestimmungen sind beim Eignungstest für medizinische Studiengänge
-unabhängig vom jeweiligen Testort auf alle Studienanwärterinnen und Studienanwärter anwendbar, die als Studienort erster Wahl die Universität Bern angegeben haben. *
 4
 
-Art. 25
-Zulassungsverfügung
+Diese Bestimmungen sind beim Eignungstest für medizinische Studiengänge
+unabhängig vom jeweiligen Testort auf alle Studienanwärterinnen und Studienanwärter anwendbar, die als Studienort erster Wahl die Universität Bern angegeben haben. *
+Art. 25 Zulassungsverfügung
 1
 Die Universitätsleitung entscheidet über die Zulassung durch Verfügung.
 2
@@ -402,8 +378,7 @@ oder denen an der Universität Bern ein Studienplatz zugeteilt wird.
 
 436.111.1
 
-Art. 26
-Bestätigung der Studienaufnahme
+Art. 26 Bestätigung der Studienaufnahme
 1
 Wer zugelassen ist, muss innerhalb der angesetzten Frist bestätigen, dass
 sie oder er das Studium auf den angegebenen Zeitpunkt hin aufnehmen wird.
@@ -411,30 +386,26 @@ sie oder er das Studium auf den angegebenen Zeitpunkt hin aufnehmen wird.
 
 Die Bestätigungsfrist beträgt mindestens zehn Tage.
 
-Bleibt die Bestätigung aus, gilt die Zulassungsverfügung als aufgehoben, und
-der Studienplatz ist frei verfügbar.
 3
 
+Bleibt die Bestätigung aus, gilt die Zulassungsverfügung als aufgehoben, und
+der Studienplatz ist frei verfügbar.
 4–5
 
 …*
 
-Art. 27
-
-Studienwechsel und Studienortwechsel bei medizinischen Bachelorstudiengängen *
+Art. 27 Studienwechsel und Studienortwechsel bei medizinischen Bachelorstudiengängen *
 1
 Der Wechsel von einem Bachelorstudiengang in Human-, Zahn- oder Veterinärmedizin in einen anderen Bachelorstudiengang in Human-, Zahn- oder Veterinärmedizin mit Zulassungsbeschränkung sowie der Wechsel von einer
 anderen Universität in einen Bachelorstudiengang in Human-, Zahn- oder Veterinärmedizin mit Zulassungsbeschränkung ist in der Regel nicht möglich. *
-Die Universitätsleitung kann auf Antrag der betroffenen Fakultät in begründeten Fällen Ausnahmen zulassen, sofern die Gesuchstellerin oder der Gesuchsteller die Zulassungsvoraussetzungen für den angestrebten Studiengang erfüllt und genügend Studienplätze vorhanden sind. *
 2
 
+Die Universitätsleitung kann auf Antrag der betroffenen Fakultät in begründeten Fällen Ausnahmen zulassen, sofern die Gesuchstellerin oder der Gesuchsteller die Zulassungsvoraussetzungen für den angestrebten Studiengang erfüllt und genügend Studienplätze vorhanden sind. *
 3
 
 Sie regelt die Einzelheiten durch Reglement. *
 
-Art. 28
-
-Studienwechsel bei Bachelorstudiengängen der Sportwissenschaft
+Art. 28 Studienwechsel bei Bachelorstudiengängen der Sportwissenschaft
 1
 Für Studierende, die in einen Bachelorstudiengang der Sportwissenschaft mit
 Zulassungsbeschränkungen aufgenommen werden möchten, gilt Folgendes:
@@ -463,49 +434,48 @@ Die Zulassungsbehörde kann den Studierenden den Eignungstest erlassen, wenn sie
 Art. 29
 1
 Erlässt der Regierungsrat Zulassungsbeschränkungen für medizinische Bachelorstudiengänge, so erlässt er die entsprechenden Zulassungsbeschränkungen auch für den darauffolgenden Masterstudiengang.
+2
+
 Anspruch auf einen Studienplatz im darauffolgenden Masterstudiengang mit
 Zulassungsbeschränkung hat, wer im vorangehenden Semester an der Universität Bern das entsprechende Bachelorstudium erfolgreich abgeschlossen hat
 oder aufgrund von Vereinbarungen mit anderen Hochschulen übernommen
 werden muss.
-2
-
 3
 
 Bei der Zuteilung der weiteren Studienplätze haben jene Personen Vorrang,
 die den Bachelorstudiengang an der Universität Bern absolviert haben.
-Studienplätze gemäss Absatz 2 sowie allfällige weitere Studienplätze werden
-gemäss Reglement der Universitätsleitung zugeteilt. *
 4
 
+Studienplätze gemäss Absatz 2 sowie allfällige weitere Studienplätze werden
+gemäss Reglement der Universitätsleitung zugeteilt. *
+
 2.5 Doktorat
-Art. 30
-Ziel und Aufgabe
+Art. 30 Ziel und Aufgabe
 1
 Das Doktorat dient der wissenschaftlichen Qualifizierung.
 2
 
 Doktorandinnen und Doktoranden verfassen eine Dissertation im Rahmen eines freien oder strukturierten Doktorats oder innerhalb einer Graduate School.
+3
+
 Sie können als Mitarbeiterinnen und Mitarbeiter eines Instituts oder einer
 anderen Organisationseinheit angestellt werden.
-3
 
 11
 
 436.111.1
 
-Art. 31
-Zulassung
+Art. 31 Zulassung
 1
 Die Zulassung als Doktorandin oder Doktorand setzt einen universitären Masterabschluss, einen gleichwertigen Studienabschluss oder ausgewiesene herausragende Qualifikationen voraus. *
 1a
 
 Die Universitätsleitung regelt das Nähere zur Gleichwertigkeit und zu den
 herausragenden Qualifikationen durch Reglement. *
-Einzelheiten zu den Zulassungsvoraussetzungen regeln die Promotionsreglemente.
 2
 
-Art. 32
-Mitsprache
+Einzelheiten zu den Zulassungsvoraussetzungen regeln die Promotionsreglemente.
+Art. 32 Mitsprache
 1
 In Bezug auf die Mitsprache und die Vertretung in den inneruniversitären Gremien gelten die Doktorandinnen und Doktoranden als Assistentinnen und
 Assistenten gemäss Artikel 50.
@@ -545,21 +515,19 @@ der Genehmigung der Bildungs- und Kulturdirektion. *
 12
 
 2.7 Studiendauer, Verlängerung und Beurlaubung
-Art. 34
-Studienzeit
+Art. 34 Studienzeit
 1
 Die Studienreglemente sehen in Bezug auf die einzelnen Studiengänge Regelstudienzeiten für Vollzeitstudierende vor.
 2
 
 Sie können vorsehen, dass die Regelstudienzeit pro Studiengang oder Studienabschnitt um eine bestimmte Anzahl Semester überschritten werden darf.
-Studierende, die dauernd einer Erwerbstätigkeit von über 25 Prozent nachgehen, und Studierende, die aufgrund einer Behinderung im Studium beeinträchtigt sind, dürfen die Regelstudienzeit um zwei Semester überschreiten. Für weitere Verlängerungen gilt Artikel 35.
 3
 
+Studierende, die dauernd einer Erwerbstätigkeit von über 25 Prozent nachgehen, und Studierende, die aufgrund einer Behinderung im Studium beeinträchtigt sind, dürfen die Regelstudienzeit um zwei Semester überschreiten. Für weitere Verlängerungen gilt Artikel 35.
 4
 
 Eine Überschreitung der Studiendauer gemäss Absatz 1 bis 3 führt zum Studienausschluss für den entsprechenden Studiengang.
-Art. 35
-Verlängerung der Studiendauer aus wichtigen Gründen
+Art. 35 Verlängerung der Studiendauer aus wichtigen Gründen
 1
 Aus wichtigen Gründen ist die Studienzeit angemessen zu verlängern. Als
 wichtige Gründe gelten namentlich Krankheit, Schwangerschaft, familiäre
@@ -570,8 +538,7 @@ Zivildienst, ehrenamtliches Engagement innerhalb der Universität und Erwerbstä
 
 Die Universitätsleitung regelt die Einzelheiten durch Reglement.
 
-Art. 36
-Beurlaubung
+Art. 36 Beurlaubung
 1
 Studierende können wegen Krankheit, Schwangerschaft, familiären Betreuungspflichten, studienbezogener Praktika ausserhalb der Studienpläne, auswärtiger Studienaufenthalte ausserhalb von Austauschprogrammen der Universität Bern, Militärdienst oder Zivildienst für das betroffene Semester beurlaubt
 werden. *
@@ -579,9 +546,9 @@ werden. *
 
 Innerhalb eines Studiengangs ist die Beurlaubungszeit auf höchstens zwei
 Semester beschränkt.
-Während der Beurlaubung dürfen keine Leistungen der Universität beansprucht, namentlich weder Lehrveranstaltungen besucht noch Leistungskontrollen abgelegt werden.
 3
 
+Während der Beurlaubung dürfen keine Leistungen der Universität beansprucht, namentlich weder Lehrveranstaltungen besucht noch Leistungskontrollen abgelegt werden.
 4
 
 Beurlaubungen werden nicht an die Studienzeit angerechnet.
@@ -590,8 +557,7 @@ Beurlaubungen werden nicht an die Studienzeit angerechnet.
 
 436.111.1
 
-Art. 37
-Zuständigkeiten
+Art. 37 Zuständigkeiten
 1
 Für die Bewilligungen gemäss Artikel 35 sowie für den Studienausschluss gemäss Artikel 34 Absatz 4 ist die Dekanin oder der Dekan der entsprechenden
 Fakultät zuständig, sofern das Fakultätsreglement kein anderes Organ bezeichnet.
@@ -600,38 +566,35 @@ Fakultät zuständig, sofern das Fakultätsreglement kein anderes Organ bezeichn
 Für Beurlaubungen gemäss Artikel 36 ist die Universitätsleitung zuständig.
 
 2.8 Gebühren
-Art. 38
-Anmelde- und, Einschreibegebühr
+Art. 38 Anmelde- und, Einschreibegebühr
 1
 Die Gebühr für die Anmeldung zum Studium beträgt 100 Franken.
-Die Gebühr für die Anmeldung zum Studium gemäss Artikel 29 Absatz 1
-Buchstabe f UniG beträgt 300 Franken.
 2
 
+Die Gebühr für die Anmeldung zum Studium gemäss Artikel 29 Absatz 1
+Buchstabe f UniG beträgt 300 Franken.
 3
 
 Die Einschreibegebühr beträgt 100 Franken.
 
-Ist die Anmeldegebühr bezahlt worden, wird bei der anschliessenden Immatrikulation keine Einschreibegebühr erhoben.
 4
 
-Art. 39
-Studiengebühr
+Ist die Anmeldegebühr bezahlt worden, wird bei der anschliessenden Immatrikulation keine Einschreibegebühr erhoben.
+Art. 39 Studiengebühr
 1
 Die Studiengebühr beträgt 750 Franken pro Semester.
 1a
 
 Ausländische Studierende bezahlen neben der Studiengebühr gemäss Absatz 1 eine zusätzliche Studiengebühr von 200 Franken pro Semester, wenn
 sie im Zeitpunkt des Erlangens des Zulassungsausweises zum Bachelorstudiengang ihren zivilrechtlichen Wohnsitz weder in der Schweiz noch im Fürstentum Liechtenstein hatten. *
-Wer länger als zwölf Semester ohne Erlangen eines Abschlusses studiert, bezahlt im ersten Semester der Überschreitung 1500 Franken. Die Gebühr verdoppelt sich für jedes weitere Semester.
 2
 
+Wer länger als zwölf Semester ohne Erlangen eines Abschlusses studiert, bezahlt im ersten Semester der Überschreitung 1500 Franken. Die Gebühr verdoppelt sich für jedes weitere Semester.
 3
 
 In Härtefällen kann die Universitätsleitung die Studiengebühr gemäss Absatz
 2 ganz oder teilweise erlassen.
-Art. 40
-Semestergebühr
+Art. 40 Semestergebühr
 1
 Die Studierenden bezahlen zudem eine Semestergebühr von insgesamt 34
 Franken.
@@ -651,60 +614,55 @@ c * soziale und kulturelle Einrichtungen: 14 Franken
 Die Universitätsleitung regelt die Einzelheiten durch Reglement. *
 3
 
-Studierende, die der Vereinigung der Studierenden (SUB) angehören, bezahlen zusätzlich 21 Franken.
-Art. 41
-Beurlaubungsgebühr
+Studierende, die der Vereinigung der Studierenden angehören, bezahlen zusätzlich 25 Franken. *
+Art. 41 Beurlaubungsgebühr
 1
 Die Beurlaubungsgebühr beträgt 100 Franken.
-Beurlaubte Studierende, die der SUB angehören, bezahlen zudem die Gebühr gemäss Artikel 40 Absatz 3.
 2
 
-Art. 42
-Verwaltungsgebühr
+Beurlaubte Studierende, die der Vereinigung der Studierenden angehören,
+bezahlen zudem die Gebühr gemäss Artikel 40 Absatz 3. *
+Art. 42 Verwaltungsgebühr
 1
 Für besondere Leistungen ausserhalb des ordentlichen Immatrikulationsoder Beurlaubungsverfahrens wird eine Gebühr von höchstens 100 Franken
 erhoben.
-Art. 43
-Prüfungsgebühren
+Art. 43 Prüfungsgebühren
 1
 Für alle Studiengänge mit Ausnahme der medizinischen betragen die Gebühren für das Ablegen sämtlicher Leistungskontrollen im Bachelor- und Masterstudium je 300 Franken.
 2
 
 Für die Studiengänge der Human- oder Zahnmedizin betragen die Gebühren
 für das Ablegen sämtlicher Leistungskontrollen im Bachelor- und im Masterstudium je 600 Franken.
-Für die Studiengänge der Veterinärmedizin betragen die Gebühren für das
-Ablegen sämtlicher Leistungskontrollen 200 Franken pro Studienjahr.
 3
 
+Für die Studiengänge der Veterinärmedizin betragen die Gebühren für das
+Ablegen sämtlicher Leistungskontrollen 200 Franken pro Studienjahr.
 4
 
 Bei Abbruch des Studiums werden in der Regel keine Gebühren zurückerstattet. Über Ausnahmen entscheidet die Dekanin oder der Dekan.
-Die Fakultäten und die entsprechenden weiteren Organisationseinheiten legen in ihren Studienreglementen die Erhebungs- und Rückzahlungsmodalitäten für die Prüfungsgebühren fest.
 5
 
-Art. 44
-Doktorandinnen und Doktoranden
+Die Fakultäten und die entsprechenden weiteren Organisationseinheiten legen in ihren Studienreglementen die Erhebungs- und Rückzahlungsmodalitäten für die Prüfungsgebühren fest.
+Art. 44 Doktorandinnen und Doktoranden
 1
 Die Einschreibegebühr für Doktorandinnen und Doktoranden beträgt 100
 Franken.
 2
+3
 
 Die Doktorandengebühr beträgt 200 Franken pro Semester.
 
 Die Bildungs- und Kulturdirektion legt die Gebühren für die Promotion und die
 Habilitation gemäss Artikel 65b UniG fest. *
-3
 
 15
 
 436.111.1
 
-Art. 45
-Auskultantinnen und Auskultanten
+Art. 45 Auskultantinnen und Auskultanten
 1
 Auskultantinnen und Auskultanten bezahlen eine einmalige Einschreibegebühr von 100 Franken sowie für den Besuch von Lehrveranstaltungen eine Gebühr von 150 Franken pro Semester.
-Art. 46
-Gebührenbefreiung
+Art. 46 Gebührenbefreiung
 1
 An einer anderen Hochschule immatrikulierte Studierende, die aufgrund einer
 Vereinbarung Teile ihres Studiums an der Universität Bern absolvieren, sind
@@ -720,19 +678,19 @@ Art. 47
 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen
 die Haus- oder Studienordnung oder während ihres Studiums gegen Verbote
 oder Gebote der Rechtsordnung verstossen.
-Ein Verstoss gegen die wissenschaftliche Integrität liegt vor, wenn Studierende gegen die im entsprechenden Reglement der Universität festgelegten Regeln der wissenschaftlichen Integrität und der guten wissenschaftlichen Praxis
-verstossen. *
 2
 
+Ein Verstoss gegen die wissenschaftliche Integrität liegt vor, wenn Studierende gegen die im entsprechenden Reglement der Universität festgelegten Regeln der wissenschaftlichen Integrität und der guten wissenschaftlichen Praxis
+verstossen. *
 3
 
 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen die
 wissenschaftliche Integrität kann die Dekanin oder der Dekan der zuständigen
 Fakultät der fehlbaren Person einen Verweis erteilen. *
-Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen die wissenschaftliche Integrität sind folgende Sanktionen
-möglich: *
 4
 
+Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen die wissenschaftliche Integrität sind folgende Sanktionen
+möglich: *
 a
 b
 
@@ -758,8 +716,7 @@ Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung o
 
 3 Mitarbeiterinnen und Mitarbeiter
 3.1 Kategorien
-Art. 48
-Übersicht
+Art. 48 Übersicht
 1
 Mitarbeiterinnen und Mitarbeiter sind
 a
@@ -771,8 +728,7 @@ d
 die weiteren Mitarbeiterinnen und Mitarbeiter.
 2
 Drittmittelangestellte gemäss Artikel 9 Absatz 3 UniG gehören ihrer Qualifikation und Stellung entsprechend einer der Kategorien gemäss Absatz 1 an. *
-Art. 49
-Dozentinnen und Dozenten
+Art. 49 Dozentinnen und Dozenten
 1
 Dozentinnen und Dozenten sind
 a
@@ -792,8 +748,7 @@ g
 die Gastdozentinnen und Gastdozenten,
 h
 die Oberärztinnen I und die Oberärzte I.
-Art. 50
-Assistentinnen und Assistenten
+Art. 50 Assistentinnen und Assistenten
 1
 Assistentinnen und Assistenten sind
 a * die Postdoktorandinnen und Postdoktoranden,
@@ -817,8 +772,7 @@ Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte
 Human-/Zahnmedizin fallen unter den Geltungsbereich dieser Verordnung, soweit sie nicht der Spitalgesetzgebung unterstehen. *
 
 3.2 Allgemeine Bestimmungen
-Art. 51
-Anstellung
+Art. 51 Anstellung
 1
 Die Universitätsleitung stellt die Mitarbeiterinnen und Mitarbeiter auf Antrag
 des zuständigen Instituts, der zuständigen Fakultät oder einer anderen zuständigen Organisationseinheit an.
@@ -834,9 +788,10 @@ a * regelt die Einzelheiten der Anstellung durch Reglement,
 b * kann die Anstellungsbefugnis durch Reglement an einzelne Universitätsleitungsmitglieder delegieren.
 4
 …*
-Art. 51a * Vertragsdauer *
+Art. 51a *
+Vertragsdauer *
 1
-Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (PG) 1)
+Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (PG) 2)
 gilt nicht für *
 a * Assistenzprofessorinnen und Assistenzprofessoren mit oder ohne Tenure
 Track,
@@ -847,7 +802,7 @@ e * Drittmittelangestellte.
 2–6
 …*
 
-1)
+2)
 
 BSG 153.01
 
@@ -855,8 +810,7 @@ BSG 153.01
 
 18
 
-Art. 52
-Anstellungsvertrag und Gehalt
+Art. 52 Anstellungsvertrag und Gehalt
 1
 Die Universitätsleitung legt bei der Anstellung das Anfangsgehalt der Mitarbeiterin oder des Mitarbeiters sowie die Aufgaben und Verantwortlichkeiten
 fest.
@@ -864,88 +818,81 @@ fest.
 
 Sie kann in begründeten Fällen anstelle des Anfangsgehalts eine einmalige
 Gehaltspauschale festlegen.
+3
+
 Der Anstellungsvertrag von Lehrbeauftragten sowie von Gastdozentinnen und
 Gastdozenten darf von der Personalgesetzgebung abweichende Regelungen
 treffen.
-3
-
 4
 
 …*
 
-Art. 52a * Durchführung des Mitarbeitergesprächs
+Art. 52a *
+Durchführung des Mitarbeitergesprächs
 1
-Die Vorgesetzten führen periodisch, aber mindestens jährlich, mit jeder Mitarbeiterin und jedem Mitarbeiter ein Mitarbeitergespräch im Sinne einer Standortbestimmung durch.
-Kernpunkte des Mitarbeitergesprächs sind die Zielvereinbarung, die Arbeitsbedingungen, das Arbeitsklima, die berufliche Entwicklung und die beruflichen
-Perspektiven sowie die Leistungs- und Verhaltensbeurteilung.
+Die Vorgesetzten führen periodisch, aber mindestens jährlich, mit jeder Mitarbeiterin oder jedem Mitarbeiter ein Mitarbeitergespräch im Sinne einer
+Standortbestimmung durch. *
 2
 
+Kernpunkte des Mitarbeitergesprächs sind die Zielvereinbarung, die Arbeitsbedingungen, das Arbeitsklima, die berufliche Entwicklung und die beruflichen
+Perspektiven sowie die Leistungs- und Verhaltensbeurteilung.
 3
 
 Die Leistungs- und Verhaltensbeurteilung beeinflusst das Gehalt der betroffenen Mitarbeiterin oder des betroffenen Mitarbeiters.
 4
 
+Ausgenommen von einem Mitarbeitergespräch sind
+
 a
 b
 c
-d
-e
-f
-g
-h
-i
+d*
 
-Ausgenommen von einem Mitarbeitergespräch sind
 die Rektorin oder der Rektor,
 die Vizerektorinnen und Vizerektoren,
 die Verwaltungsdirektorin oder der Verwaltungsdirektor,
-die ordentlichen und ausserordentlichen Professorinnen und Professoren,
-die Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track,
-die Assistenzprofessorinnen und Assistenzprofessoren,
-die Assistenzdozentinnen und Assistenzdozenten mit Tenure Track,
-die Lehrbeauftragten,
-die Gastdozentinnen und Gastdozenten.
-
-Art. 52b * Überprüfung des Mitarbeitergesprächs
+die Dozentinnen und Dozenten gemäss Artikel 49 Absatz 1 Buchstaben a
+bis g.
+e–i * …
+Art. 52b *
+Überprüfung des Mitarbeitergesprächs
 1
 Mitarbeiterinnen und Mitarbeiter, welche die Leistungs- und Verhaltensbeurteilung als unzutreffend oder unkorrekt erachten, können innert zehn Tagen
 nach Erhalt der schriftlich festgehaltenen Ergebnisse des Mitarbeitergesprächs
 eine Überprüfung der Beurteilung bei der oder beim nächsthöheren Vorgesetzten verlangen.
+2
+
+Die Überprüfung gemäss Absatz 1 erfolgt im Rahmen einer Aussprache, deren Ergebnis schriftlich festzuhalten ist.
 
 19
 
 436.111.1
 
-Die Überprüfung gemäss Absatz 1 erfolgt im Rahmen einer Aussprache, deren Ergebnis schriftlich festzuhalten ist.
-2
-
 3
 
 Ist die beurteilte Person mit dem Ergebnis der Überprüfung nicht einverstanden, kann sie zuhanden des Personaldossiers eine schriftliche Erklärung abgeben.
-Art. 52c * Finanzierung des Gehaltsaufstiegs
+Art. 52c *
+Finanzierung des Gehaltsaufstiegs
 1
 Der durch den Regierungsrat jährlich festgelegte Anteil der Gehaltssumme,
 der für den generellen und individuellen Gehaltsaufstieg zur Verfügung steht,
 gilt für die Universität analog.
 Art. 52d *
-
 Individueller Gehaltsaufstieg ohne Leistungs- und Verhaltensbeurteilung
 1
 Der Verwaltungsdirektorin oder dem Verwaltungsdirektor sowie den ordentlichen und ausserordentlichen Professorinnen und Professoren werden Gehaltsstufen ohne Leistungs- und Verhaltensbeurteilung angerechnet.
+2
+
 Die Universitätsleitung legt für die Mitarbeiterinnen und Mitarbeiter gemäss
 Absatz 1 die Anzahl Gehaltsstufen jährlich fest. Sie berücksichtigt dabei die
 Gehaltsentwicklung der Mitarbeiterinnen und Mitarbeiter mit Leistungs- und
 Verhaltensbeurteilung.
-2
-
 Art. 52e *
-
 Ausgestaltung Mitarbeitergespräch, Leistungs- und Verhaltensbeurteilung sowie individueller Gehaltsaufstieg
 1
 Im Übrigen regelt die Universitätsleitung das Mitarbeitergespräch, die Leistungs- und Verhaltensbeurteilung sowie den individuellen Gehaltsaufstieg
 durch Reglement.
-Art. 53
-Arbeitszeitmodell *
+Art. 53 Arbeitszeitmodell *
 1
 Die Universitätsleitung erlässt für Mitarbeiterinnen und Mitarbeiter bei Vorliegen hochschulspezifischer Verhältnisse für folgende Bereiche von der Personalgesetzgebung abweichende Bestimmungen durch Reglement: *
 a * finanzielle Abgeltung von Ferien- und Zeitguthaben,
@@ -955,24 +902,24 @@ Arbeit unter besonderen Verhältnissen,
 d * Arbeitszeiterfassung und Ferienbezug,
 e * Bezug von Kurzurlaub,
 f * Bezug der Treueprämie.
+2
+Die Universitätsleitung informiert die Personalverbände rechtzeitig über alle
+abweichenden Bestimmungen in den aufgeführten Bereichen. *
 
 436.111.1
 
 20
 
-Die Universitätsleitung informiert die Personalverbände rechtzeitig über alle
-abweichenden Bestimmungen in den aufgeführten Bereichen. *
-2
-
 3
 
 Sie hört die Personalverbände an, bevor sie wesentliche Abweichungen erlässt und führt mit diesen nach Bedarf Gespräche. *
 Art. 53a *
-
-Arbeitszeiterfassung, Ferien- und Zeitguthaben sowie Langzeitkonto von Dozentinnen und Dozenten
+Arbeitszeiterfassung, Ferien- und Zeitguthaben sowie
+Langzeitkonto von Dozentinnen und Dozenten
 1
 Dozentinnen und Dozenten sind von der Arbeitszeiterfassung sowie den Regelungen betreffend finanzielle Abgeltung von Ferien- und Zeitguthaben ausgenommen und führen kein Langzeitkonto.
-Art. 53b * Nacht- und Wochenendarbeit
+Art. 53b *
+Nacht- und Wochenendarbeit
 1
 Bei der Festlegung des zeitlichen Rahmens der Nacht- und Wochenendarbeit
 gilt folgender Minimalstandard:
@@ -983,56 +930,60 @@ Die Arbeit zwischen 23.00 Uhr und 06.00 Uhr gilt als Nachtarbeit.
 Die Arbeit am Sonntag und an öffentlichen Feiertagen zwischen 06.00
 Uhr und 23.00 Uhr gilt als Wochenendarbeit.
 
-Art. 53c * Arbeitszeiterfassung bei besonderen Funktionen
+Art. 53c *
+Arbeitszeiterfassung bei besonderen Funktionen
 1
 Die Verwaltungsdirektorin oder der Verwaltungsdirektor sowie die Generalsekretärin oder der Generalsekretär gelten betreffend Zeiterfassung als Personen
 mit vergleichbaren Funktionen gemäss Artikel 57a Absatz 1 PG.
-Art. 53d * Nebenbeschäftigungen
+Art. 53d *
+Nebenbeschäftigungen
 1
 Nebenbeschäftigungen sind zulässig, sofern sie die dienstliche Tätigkeit und
 den Universitätsbetrieb nicht beeinträchtigen. Eine Beeinträchtigung liegt insbesondere vor, wenn die Nebenbeschäftigung mit der dienstlichen Stellung unvereinbar ist, ein Interessenkonflikt besteht oder die Arbeitskraft dauernd und
 erheblich beansprucht wird.
-Die Universitätsleitung regelt die Einzelheiten, insbesondere zur Bewilligungs-, Deklarations-, und Publikationspflicht, sowie die Abgeltung durch Reglement. Dieses wird der Bildungs- und Kulturdirektion zur Kenntnis gebracht.
 2
 
+Die Universitätsleitung regelt die Einzelheiten, insbesondere zur Bewilligungs-, Deklarations-, und Publikationspflicht, sowie die Abgeltung durch Reglement. Dieses wird der Bildungs- und Kulturdirektion zur Kenntnis gebracht.
 3
 
 Bewilligungspflichtige Nebenbeschäftigungen der Mitglieder der Universitätsleitung werden von der Bildungs- und Kulturdirektion bewilligt.
+4
+
 Die Universitätsleitung prüft die jährliche Selbstdeklaration der Nebenbeschäftigungen der ordentlichen und ausserordentlichen Professorinnen und
 Professoren.
-4
 
 21
 
 436.111.1
 
+5
+
 Die Rektorin oder der Rektor erstellt jährlich einen Bericht über die Nebenbeschäftigungen der ordentlichen und ausserordentlichen Professorinnen und
 Professoren sowie über allfällige Massnahmen und bringt diesen dem Amt für
 Hochschulen zur Kenntnis.
-5
-
-Art. 53e * Publikation von Verwaltungsrats- und Stiftungsratsmandaten
+Art. 53e *
+Publikation von Verwaltungsrats- und Stiftungsratsmandaten
 1
 Verwaltungsrats- und Stiftungsratsmandate der Mitglieder der Universitätsleitung, der Generalsekretärin oder des Generalsekretärs sowie der ordentlichen
 und ausserordentlichen Professorinnen und Professoren werden jährlich auf
 der Internetseite der Universität publiziert.
-Art. 53f * Forschungs- und Bildungsurlaub von Dozentinnen und Dozenten
+Art. 53f *
+Forschungs- und Bildungsurlaub von Dozentinnen und Dozenten
 1
 Die Universitätsleitung kann Dozentinnen und Dozenten im Einvernehmen mit
 der zuständigen Fakultät einen Urlaub gewähren, damit sie frei von Lehrverpflichtungen wissenschaftlich arbeiten können.
 2
 
 Sie regelt die Einzelheiten zur Gewährung von Forschungs- und Bildungsurlauben sowie die damit zusammenhängenden Rechte und Pflichten durch Reglement.
-Art. 54
-Pensionskasse
+Art. 54 Pensionskasse
 1
 Die Mitarbeiterinnen und Mitarbeiter der Universität treten in der Regel in die
 Bernische Pensionskasse ein.
-Bei einer Befreiung richtet sich die berufliche Vorsorge nach dem durch das
-Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG)1) geforderten Minimum. Sie erfolgt in einer durch
-das BVG anerkannten Vorsorgeeinrichtung.
 2
 
+Bei einer Befreiung richtet sich die berufliche Vorsorge nach dem durch das
+Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG)3) geforderten Minimum. Sie erfolgt in einer durch
+das BVG anerkannten Vorsorgeeinrichtung.
 3
 
 Ärztinnen und Ärzte können sich beim Verband schweizerischer Assistenzund Oberärztinnen und -ärzte (VSAO) versichern lassen.
@@ -1049,7 +1000,7 @@ mit der Anstellung als Dozentin oder Dozent.
 
 Art. 55–56 *
 
-1)
+3)
 
 SR 831.40
 
@@ -1059,8 +1010,7 @@ SR 831.40
 
 22
 
-Art. 57
-Kündigungsfristen und -termine
+Art. 57 Kündigungsfristen und -termine
 1
 Die Kündigungsfrist beträgt für die Mitarbeiterinnen und Mitarbeiter der Universität, mit Ausnahme der Verwaltungsdirektorin oder des Verwaltungsdirektors, der ordentlichen und ausserordentlichen Professorinnen und Professoren
 sowie der Assistenzprofessorinnen und Assistenzprofessoren mit Tenure
@@ -1069,35 +1019,36 @@ Track, drei Monate. *
 
 Die Kündigung hat für alle Dozentinnen und Dozenten auf Ende eines Semesters und für die übrigen Mitarbeiterinnen und Mitarbeiter auf Ende eines
 Monats zu erfolgen.
-Aus wichtigen Gründen kann die vorgesetzte Person oder Stelle eine kürzere
-Kündigungsfrist gewähren oder einen anderen Rücktrittstermin genehmigen.
 3
 
+Aus wichtigen Gründen kann die vorgesetzte Person oder Stelle eine kürzere
+Kündigungsfrist gewähren oder einen anderen Rücktrittstermin genehmigen.
 4
 
 Die Kündigungsfristen und -termine während der Probezeit richten sich nach
 der Personalgesetzgebung. *
 Art. 57a *
-
 Freistellung von befristet angestellten Mitarbeiterinnen und Mitarbeitern
 1
 Die Universitätsleitung kann eine befristet angestellte Mitarbeiterin oder einen
 befristet angestellten Mitarbeiter bis zur Beendigung des Arbeitsverhältnisses
 freistellen, wenn es im öffentlichen Interesse liegt.
-Eine Freistellung kann längstens für die letzten drei Monate vor Beendigung
-des Arbeitsverhältnisses infolge Zeitablauf erfolgen.
 2
 
+Eine Freistellung kann längstens für die letzten drei Monate vor Beendigung
+des Arbeitsverhältnisses infolge Zeitablauf erfolgen.
 3
 
 Im Übrigen gelten die Bestimmungen der Personalgesetzgebung zur Freistellung analog.
-Art. 57b * Austrittsvereinbarung
+Art. 57b *
+Austrittsvereinbarung
 1
 Im Rahmen einer Austrittsvereinbarung (Art. 27a PG) kann die Kündigungsfrist von Mitarbeiterinnen und Mitarbeitern mit einer ordentlichen Kündigungsfrist von sechs Monaten um höchstens das Doppelte verlängert werden.
-Im Übrigen gelten die Bestimmungen der Personalgesetzgebung zur Austrittsvereinbarung.
 2
 
-Art. 57c * Folgen der Beendigung des Arbeitsverhältnisses
+Im Übrigen gelten die Bestimmungen der Personalgesetzgebung zur Austrittsvereinbarung.
+Art. 57c *
+Folgen der Beendigung des Arbeitsverhältnisses
 1
 Bei der Beendigung des Arbeitsverhältnisses entstehen keine Ansprüche gemäss Artikel 32 und 33 PG für
 a
@@ -1117,54 +1068,60 @@ Assistentinnen und Assistenten gemäss Artikel 50,
 Lehrbeauftragte,
 Drittmittelangestellte.
 
-Art. 58
-Geheimhaltungspflicht über Forschungsergebnisse
+Art. 58 Geheimhaltungspflicht über Forschungsergebnisse
 1
 Die Mitarbeiterinnen und Mitarbeiter haben Forschungsergebnisse bis zum
 Zeitpunkt, zu dem sie durch die Berechtigten der Öffentlichkeit zugänglich gemacht werden, vertraulich zu behandeln.
-Eine vorherige Einsichtnahme durch Dritte setzt die Zustimmung der betreffenden Forscherin oder des betreffenden Forschers sowie in der Regel der
-Universitätsleitung voraus.
 2
 
+Eine vorherige Einsichtnahme durch Dritte setzt die Zustimmung der betreffenden Forscherin oder des betreffenden Forschers sowie in der Regel der
+Universitätsleitung voraus.
 3
 
 Die Fakultäten und ihre Institute sowie die weiteren Organisationseinheiten
 sorgen dafür, dass Forschungsergebnisse der Öffentlichkeit zugänglich gemacht werden, soweit nicht überwiegende öffentliche oder private Interessen
 entgegenstehen.
-Art. 59
-Abgabepflicht der Mitarbeiterinnen und Mitarbeiter *
+Art. 59 Abgabepflicht der Mitarbeiterinnen und Mitarbeiter *
 1
 Die Mitarbeiterinnen und Mitarbeiter, mit Ausnahme der als Studierende immatrikulierten Hilfsassistentinnen und Hilfsassistenten, entrichten zur Unterstützung der sozialen und kulturellen Einrichtungen sowie des Universitätssports
 gemäss Artikel 4 jährlich eine Abgabe in der Höhe von einem Promille ihres
 Jahresgehalts (13 Monatsgehälter, ohne Familien- und Betreuungszulagen). *
-Art. 59a * Auslagenersatz
+Art. 59a *
+Auslagenersatz
 1
 Den Mitarbeiterinnen und Mitarbeitern werden Auslagen ersetzt, die bei der
 Aufgabenerfüllung entstanden sind.
-Die Universitätsleitung regelt die Einzelheiten durch Reglement. Dieses wird
-der Bildungs- und Kulturdirektion zur Kenntnis gebracht.
 2
 
-3.3 Aufgaben und besondere Vorschriften nach Kategorie
-3.3.1 Ordentliche und ausserordentliche Professorinnen und
-Professoren
-Art. 60
-Schaffung und Ausrichtung von Professuren
+Die Universitätsleitung regelt die Einzelheiten durch Reglement. Dieses wird
+der Bildungs- und Kulturdirektion zur Kenntnis gebracht.
+Art. 59b *
+Meldestelle Missstände
 1
-Die Schaffung, Veränderung, Aufhebung oder Besetzung von ordentlichen
-und ausserordentlichen Professuren dient der Erfüllung des Leistungsauftrags
-des Regierungsrates.
+Die Finanzkontrolle ist Meldestelle für die Mitarbeiterinnen und Mitarbeiter
+über Missstände an der Universität.
+2
+
+Das Melderecht bei Missständen und der Schutz von Mitarbeiterinnen und
+Mitarbeitern richtet sich nach Artikel 50a PG.
 
 436.111.1
 
 24
 
-Sie erfolgt nach Massgabe von strategischen Vorgaben der Universitätsleitung, im Rahmen der verfügbaren Mittel und unter Berücksichtigung der Leistungsvereinbarungen zwischen der Universitätsleitung und den Fakultäten und
-deren Professurenplanung.
+3.3 Aufgaben und besondere Vorschriften nach Kategorie
+3.3.1 Ordentliche und ausserordentliche Professorinnen und
+Professoren
+Art. 60 Schaffung und Ausrichtung von Professuren
+1
+Die Schaffung, Veränderung, Aufhebung oder Besetzung von ordentlichen
+und ausserordentlichen Professuren dient der Erfüllung des Leistungsauftrags
+des Regierungsrates.
 2
 
-Art. 61
-Grundsätze des Verfahrens
+Sie erfolgt nach Massgabe von strategischen Vorgaben der Universitätsleitung, im Rahmen der verfügbaren Mittel und unter Berücksichtigung der Leistungsvereinbarungen zwischen der Universitätsleitung und den Fakultäten und
+deren Professurenplanung.
+Art. 61 Grundsätze des Verfahrens
 1
 Der Universitätsleitung als Anstellungsbehörde obliegt die Verantwortung für
 das Verfahren.
@@ -1172,27 +1129,30 @@ das Verfahren.
 
 Als Grundlage für den Beschluss der Universitätsleitung über die Schaffung,
 Veränderung, Aufhebung oder Besetzung einer ordentlichen oder ausserordentlichen Professur erarbeitet die Fakultät in der Regel einen Strukturbericht.
+3
+
 Wird ausnahmsweise kein Strukturbericht erarbeitet, muss die Vereinigung
 der Studierenden sowie die Interessenvertretung der Dozentinnen und Dozenten und der Assistentinnen und Assistenten gemäss Artikel 26 und 28 UniG
 angehört werden. *
-3
-
 4
 
 Die Entscheidfindung der Universitätsleitung erfolgt in Abstimmung mit der
 Fakultät.
 5
+6
 
 Die Universitätsleitung regelt die Einzelheiten durch Reglement.
-
-6
 
 Die Zusammensetzung der für die Erarbeitung der entsprechenden Anträge
 zuständigen Kommissionen wird in den Fakultätsreglementen geregelt. Die
 Vertretung der Vereinigung der Studierenden sowie der Interessenvertretung
 der Dozentinnen und Dozenten und der Assistentinnen und Assistenten gemäss Artikel 26 und 28 UniG ist zu gewährleisten. *
-Art. 62
-Fachliche Voraussetzungen und Ausschreibung
+
+25
+
+436.111.1
+
+Art. 62 Fachliche Voraussetzungen und Ausschreibung
 1
 Die Anstellung als ordentliche oder ausserordentliche Professorin oder ordentlicher oder ausserordentlicher Professor setzt eine Habilitation oder eine
 gleichwertige wissenschaftliche Qualifikation sowie Lehr- und in der Regel Führungserfahrung voraus.
@@ -1207,23 +1167,17 @@ Eine Ausschreibung kann unterbleiben,
 a* …
 b * wenn eine Person intern auf eine ordentliche oder ausserordentliche Professur befördert werden soll oder
 c * wenn ein hohes Interesse an der Gewinnung einer ausserordentlich qualifizierten Person für die Professur besteht.
-
-25
-
-436.111.1
-
-Art. 63
-Anstellungsverfahren
+Art. 63 Anstellungsverfahren
 1
 Die Fakultät stellt einen Anstellungsantrag an die Universitätsleitung.
 2
 
 Dieser enthält in der Regel einen Vorschlag der drei für die Stelle am besten
 geeigneten Kandidatinnen und Kandidaten.
-Das Anstellungsgespräch wird von der Rektorin oder vom Rektor oder einer
-von ihr oder ihm bezeichneten Person geführt. *
 3
 
+Das Anstellungsgespräch wird von der Rektorin oder vom Rektor oder einer
+von ihr oder ihm bezeichneten Person geführt. *
 4
 
 Die Dekanin oder der Dekan der betroffenen Fakultät nimmt in der Regel am
@@ -1232,61 +1186,56 @@ Anstellungsgespräch teil. *
 
 Nach der Anstellung informiert die Rektorin oder der Rektor die Öffentlichkeit.
 
-Art. 64
-Professuren mit einem medizinischen Dienstleistungsauftrag
+Art. 64 Professuren mit einem medizinischen Dienstleistungsauftrag
 1
 Bei ordentlichen und ausserordentlichen Professuren mit einem medizinischen Dienstleistungsauftrag entscheidet die Universitätsleitung im Einvernehmen mit der Leitung des betroffenen Universitätsspitals.
 2
 
 In der zuständigen Kommission ist das betroffene Universitätsspital angemessen vertreten.
-Art. 65
-Aufgaben und Anstellungsvertrag
+Art. 65 Aufgaben und Anstellungsvertrag
 1
 Ordentliche und ausserordentliche Professorinnen und Professoren nehmen
 ihre Aufgaben in Lehre, Forschung und Nachwuchsförderung im Rahmen ihres
 Lehr- und Forschungsauftrags selbstständig und verantwortlich wahr und wirken an der Selbstverwaltung der Universität mit.
-Sie können Dienstleistungen erbringen, die in einem Zusammenhang mit Lehre und Forschung stehen. Eine Dienstleistungsverpflichtung besteht nur im
-Rahmen eines besonderen Dienstleistungsauftrags.
-2
-
-3
-
-Der Anstellungsvertrag legt namentlich den Lehr- und Forschungsauftrag sowie einen allfälligen ständigen Dienstleistungsauftrag fest.
-Art. 66
-
-Beitrag an die Umzugskosten und an den Einkauf in die Pensionskasse
-1
-Die Universitätsleitung kann ordentlichen und ausserordentlichen Professorinnen und Professoren bei der Anstellung ausnahmsweise einen Beitrag an die
-Umzugskosten und einen Beitrag für den Einkauf in die Bernische Pensionskasse gewähren.
-Der Beitrag an den Einkauf in die Bernische Pensionskasse wird als zinsloses
-Darlehen der Universität gewährt.
-2
 
 436.111.1
 
 26
 
-Austrittsleistungen früherer Vorsorgeeinrichtungen sind an die Bernische Pensionskasse zu überweisen.
+2
+
+Sie können Dienstleistungen erbringen, die in einem Zusammenhang mit Lehre und Forschung stehen. Eine Dienstleistungsverpflichtung besteht nur im
+Rahmen eines besonderen Dienstleistungsauftrags.
 3
 
+Der Anstellungsvertrag legt namentlich den Lehr- und Forschungsauftrag sowie einen allfälligen ständigen Dienstleistungsauftrag fest.
+Art. 66 Beitrag an die Umzugskosten und an den Einkauf in die Pensionskasse
+1
+Die Universitätsleitung kann ordentlichen und ausserordentlichen Professorinnen und Professoren bei der Anstellung ausnahmsweise einen Beitrag an die
+Umzugskosten und einen Beitrag für den Einkauf in die Bernische Pensionskasse gewähren.
+2
+
+Der Beitrag an den Einkauf in die Bernische Pensionskasse wird als zinsloses
+Darlehen der Universität gewährt.
+3
+
+Austrittsleistungen früherer Vorsorgeeinrichtungen sind an die Bernische Pensionskasse zu überweisen.
 4
 
 Das Darlehen ist bei Auflösung des Anstellungsverhältnisses während der
 ersten drei Jahre nach Anstellung vollständig zurückzuzahlen. Bei einer Auflösung des Anstellungsverhältnisses ab dem vierten Jahr vermindert sich die
 rückzahlungspflichtige Summe je vollendetes Dienstjahr seit Stellenantritt um
 fünf Prozent des gewährten Beitrags.
+5
+
 Bei Emeritierung weniger als drei Jahre vor Erreichen der Altersgrenze, bei
 Tod oder bei Invalidität der Darlehensnehmerin oder des Darlehensnehmers
 wird das Darlehen nicht zurückgefordert und abgeschrieben.
-5
-
-Art. 67
-Funktionszulage als Dekanin oder Dekan
+Art. 67 Funktionszulage als Dekanin oder Dekan
 1
 Nehmen ordentliche oder ausserordentliche Professorinnen und Professoren
 die Funktion der Dekanin oder des Dekans wahr, so erhalten sie während dieser Zeit zusätzlich zum Gehalt eine Funktionszulage von 8000 Franken jährlich.
-Art. 68
-Ende des Arbeitsverhältnisses und Kündigung
+Art. 68 Ende des Arbeitsverhältnisses und Kündigung
 1
 Für ordentliche und ausserordentliche Professorinnen und Professoren endet
 das Arbeitsverhältnis am Ende des Semesters, in dem sie das 65. Altersjahr
@@ -1294,8 +1243,14 @@ vollenden, oder mit dem Ablauf der vereinbarten Dauer.
 2
 
 Die Universitätsleitung kann den Rücktritt ausnahmsweise auf Ende des Monats bewilligen, in dem die betroffene Person das 65. Altersjahr vollendet.
-Wird das Arbeitsverhältnis durch Kündigung beendet, beträgt die Kündigungsfrist sechs Monate. *
+
+27
+
+436.111.1
+
 3
+
+Wird das Arbeitsverhältnis durch Kündigung beendet, beträgt die Kündigungsfrist sechs Monate. *
 
 3.3.2 Hauptamtliche Dozentinnen und Dozenten
 Art. 69
@@ -1317,40 +1272,39 @@ Die Ausschreibung erfolgt durch die Fakultät. *
 
 Die Universitätsleitung regelt die Einzelheiten durch Reglement. *
 
-27
-
-436.111.1
-
 3.3.3 Assistenzprofessorinnen und Assistenzprofessoren mit Tenure
 Track
-Art. 70
-Aufgaben
+Art. 70 Aufgaben
 1
 Die Assistenzprofessur mit Tenure Track bezweckt die wissenschaftliche
 Qualifikation im Hinblick auf die Übernahme einer bestehenden oder neu zu
 schaffenden ausserordentlichen oder im Ausnahmefall ordentlichen Professur.
+2
+
 Die Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track
 übernehmen innerhalb ihres Instituts oder einer anderen Organisationseinheit
 Aufgaben in Forschung und Lehre. Sie sind innerhalb ihres Forschungs- und
 Lehrauftrags und unter Berücksichtigung der Qualifikationskriterien selbstständig und verantwortlich.
-2
-
-Art. 70a * Beitrag an die Umzugskosten
+Art. 70a *
+Beitrag an die Umzugskosten
 1
 Die Universitätsleitung kann Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track ausnahmsweise einen Beitrag an die Umzugskosten
 gewähren.
-Art. 71
-Strukturelle Voraussetzungen
+Art. 71 Strukturelle Voraussetzungen
 1
 Eine Assistenzprofessur mit Tenure Track setzt in der Regel einen Strukturbericht der Fakultät mit Antrag an die Universitätsleitung hinsichtlich der Position einer ausserordentlichen oder ordentlichen Professur voraus.
+
+436.111.1
+
+28
+
 2
 
 Die Universitätsleitung regelt das Anstellungsverfahren. Die Mitwirkung der
 Vereinigung der Studierenden sowie der Interessenvertretung der Dozentinnen
 und Dozenten und der Assistentinnen und Assistenten gemäss Artikel 26 und
 28 UniG ist zu gewährleisten. *
-Art. 72
-Fachliche Voraussetzungen und Ausschreibung
+Art. 72 Fachliche Voraussetzungen und Ausschreibung
 1
 Die Anstellung als Assistenzprofessorin oder Assistenzprofessor mit Tenure
 Track setzt voraus
@@ -1369,12 +1323,7 @@ Die Rektorin oder der Rektor genehmigt den Ausschreibungstext. *
 
 Die Ausschreibung erfolgt durch die Fakultät. *
 
-436.111.1
-
-28
-
-Art. 73
-Evaluation
+Art. 73 Evaluation
 1
 Die Leistungen der Assistenzprofessorinnen und Assistenzprofessoren mit
 Tenure Track werden regelmässig überprüft. Grundlage dazu bilden vorgängig
@@ -1392,43 +1341,41 @@ durch Reglement. *
 Fällt die Evaluation einer Assistenzprofessorin oder eines Assistenzprofessors mit Tenure Track gestützt auf die Qualifikationskriterien negativ aus, so
 wandelt die Universitätsleitung die Professur auf Antrag des zuständigen Gremiums in eine solche ohne Tenure Track um oder die Anstellung endet mit
 dem vereinbarten Anstellungsende gemäss Arbeitsvertrag. *
-Art. 74
-Befristung und Umwandlung *
+Art. 74 Befristung und Umwandlung *
 1
 Die Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track werden zunächst für vier Jahre angestellt. *
-Die Anstellung kann um weitere zwei Jahre weitergeführt werden. Massgeblich ist eine positive Evaluation gestützt auf die Qualifikationskriterien. *
 2
+
+Die Anstellung kann um weitere zwei Jahre weitergeführt werden. Massgeblich ist eine positive Evaluation gestützt auf die Qualifikationskriterien. *
+
+29
+
+436.111.1
 
 3
 
 Die Umwandlung der Assistenzprofessur mit Tenure Track in eine ausserordentliche oder ordentliche Professur erfolgt bei Erfüllung der Qualifikationskriterien spätestens nach sechs Jahren. Diese Frist kann auf begründetes Gesuch
 um höchstens zwei Jahre verlängert werden, namentlich bei Krankheit, Unfall,
 Schwangerschaft, Militärdienst, Zivildienst oder familiären Betreuungspflichten. *
-Art. 74a * Kündigungsfrist
+Art. 74a *
+Kündigungsfrist
 1
 Die Kündigungsfrist für die Anstellung als Assistenzprofessorin oder
 Assistenzprofessor mit Tenure Track beträgt sechs Monate.
 
 3.3.4 Assistenzprofessorinnen und Assistenzprofessoren
-Art. 75
-Aufgaben
+Art. 75 Aufgaben
 1
 Assistenzprofessorinnen und Assistenzprofessoren übernehmen innerhalb ihres Instituts oder einer anderen Organisationseinheit Aufgaben in Forschung
 und Lehre im Hinblick auf ihre wissenschaftliche Qualifizierung für eine akademische Laufbahn.
-
-29
-
-436.111.1
-
-Sie sind innerhalb ihres Forschungs- und Lehrauftrags selbstständig und verantwortlich.
 2
 
+Sie sind innerhalb ihres Forschungs- und Lehrauftrags selbstständig und verantwortlich.
 3
 
 Sie sind berechtigt und verpflichtet, die Hälfte ihrer Arbeitszeit für die eigene
 Forschung zu verwenden.
-Art. 76
-Strukturelle Voraussetzungen
+Art. 76 Strukturelle Voraussetzungen
 1
 Eine Assistenzprofessur setzt eine Strukturentscheidung der Fakultät sowie
 einen begründeten Antrag der Fakultät an die Universitätsleitung voraus.
@@ -1436,8 +1383,7 @@ einen begründeten Antrag der Fakultät an die Universitätsleitung voraus.
 
 Die Universitätsleitung regelt das Anstellungsverfahren.
 
-Art. 77
-Fachliche Voraussetzungen und Ausschreibung
+Art. 77 Fachliche Voraussetzungen und Ausschreibung
 1
 Die Anstellung als Assistenzprofessorin oder Assistenzprofessor setzt voraus
 a
@@ -1449,37 +1395,40 @@ einen in der Regel einjährigen Aufenthalt an einer anderen, vorzugsweise
 ausländischen Universität oder eine mehrjährige hoch qualifizierte berufliche Tätigkeit.
 2
 Die Ausschreibung erfolgt durch die Fakultät.
-Art. 78
-Befristung und Gehalt
-1
-Die Dauer der Anstellung als Assistenzprofessorin oder Assistenzprofessor ist
-unabhängig vom Beschäftigungsgrad auf vier Jahre befristet.
-Sie kann nach einer Evaluation durch die Fakultät in begründeten Fällen um
-höchstens zwei weitere Jahre verlängert werden, namentlich bei Krankheit, Unfall, Schwangerschaft, Militärdienst, Zivildienst oder familiären Betreuungspflichten. *
-2
-
-3
-
-Unbezahlte Urlaube werden nicht an die Dienstjahre angerechnet.
-
-Bei Professuren zur Förderung der wissenschaftlichen Forschung, die durch
-den Schweizerischen Nationalfonds (SNF) finanziert werden, legt die Universitätsleitung die Gehaltsansätze gemäss den entsprechenden Vorgaben des
-SNF fest.
-4
 
 436.111.1
 
 30
 
-3.3.4a Assistenzdozentinnen und Assistenzdozenten mit Tenure
-Track *
-Art. 78a * Aufgaben
+Art. 78 Befristung und Gehalt
 1
-Die Assistenzdozentur mit Tenure Track bezweckt die wissenschaftliche Qualifikation im Hinblick auf die Übernahme einer bestehenden oder neu zu schaffenden hauptamtlichen Dozentur.
-Die Assistenzdozentinnen und Assistenzdozenten mit Tenure Track übernehmen innerhalb ihres Instituts oder einer anderen Organisationseinheit Aufgaben in Lehre, Forschung und Dienstleistung.
+Die Dauer der Anstellung als Assistenzprofessorin oder Assistenzprofessor ist
+unabhängig vom Beschäftigungsgrad auf vier Jahre befristet.
 2
 
-Art. 78b * Fachliche Voraussetzungen und Ausschreibung
+Sie kann nach einer Evaluation durch die Fakultät in begründeten Fällen um
+höchstens zwei weitere Jahre verlängert werden, namentlich bei Krankheit, Unfall, Schwangerschaft, Militärdienst, Zivildienst oder familiären Betreuungspflichten. *
+3
+
+Unbezahlte Urlaube werden nicht an die Dienstjahre angerechnet.
+
+4
+
+Bei Professuren zur Förderung der wissenschaftlichen Forschung, die durch
+den Schweizerischen Nationalfonds (SNF) finanziert werden, legt die Universitätsleitung die Gehaltsansätze gemäss den entsprechenden Vorgaben des
+SNF fest.
+
+3.3.4a Assistenzdozentinnen und Assistenzdozenten mit Tenure
+Track *
+Art. 78a *
+Aufgaben
+1
+Die Assistenzdozentur mit Tenure Track bezweckt die wissenschaftliche Qualifikation im Hinblick auf die Übernahme einer bestehenden oder neu zu schaffenden hauptamtlichen Dozentur.
+2
+
+Die Assistenzdozentinnen und Assistenzdozenten mit Tenure Track übernehmen innerhalb ihres Instituts oder einer anderen Organisationseinheit Aufgaben in Lehre, Forschung und Dienstleistung.
+Art. 78b *
+Fachliche Voraussetzungen und Ausschreibung
 1
 Die Anstellung setzt ein Doktorat voraus.
 2
@@ -1490,7 +1439,8 @@ Die Ausschreibung erfolgt durch die Fakultät.
 
 Die Universitätsleitung regelt die Einzelheiten durch Reglement.
 
-Art. 78c * Evaluation
+Art. 78c *
+Evaluation
 1
 Die Leistungen der Assistenzdozentinnen und Assistenzdozenten mit Tenure
 Track werden regelmässig überprüft. Grundlage dazu bilden vorgängig festgelegte Qualifikationskriterien, die im Hinblick auf die vorgesehene Dozentur zu
@@ -1499,26 +1449,27 @@ erfüllen sind.
 
 Die Einzelheiten des Evaluationsverfahrens regelt die Universitätsleitung
 durch Reglement.
-Art. 78d * Befristung und Umwandlung
-1
-Die Assistenzdozentinnen und Assistenzdozenten mit Tenure Track werden
-zunächst für drei Jahre angestellt.
-Die Anstellung kann um ein weiteres Jahr weitergeführt werden. Massgeblich
-ist eine positive Evaluation gestützt auf die Qualifikationskriterien.
-2
-
-3
-
-Die Umwandlung der Assistenzdozentur mit Tenure Track in eine hauptamtliche Dozentur erfolgt bei Erfüllung der Qualifikationskriterien spätestens nach
-vier Jahren. Diese Frist kann auf begründetes Gesuch um höchstens zwei Jahre verlängert werden, namentlich bei Krankheit, Unfall, Schwangerschaft, Militärdienst, Zivildienst oder familiären Betreuungspflichten.
 
 31
 
 436.111.1
 
+Art. 78d *
+Befristung und Umwandlung
+1
+Die Assistenzdozentinnen und Assistenzdozenten mit Tenure Track werden
+zunächst für drei Jahre angestellt.
+2
+
+Die Anstellung kann um ein weiteres Jahr weitergeführt werden. Massgeblich
+ist eine positive Evaluation gestützt auf die Qualifikationskriterien.
+3
+
+Die Umwandlung der Assistenzdozentur mit Tenure Track in eine hauptamtliche Dozentur erfolgt bei Erfüllung der Qualifikationskriterien spätestens nach
+vier Jahren. Diese Frist kann auf begründetes Gesuch um höchstens zwei Jahre verlängert werden, namentlich bei Krankheit, Unfall, Schwangerschaft, Militärdienst, Zivildienst oder familiären Betreuungspflichten.
+
 3.3.5 Oberärztinnen I und Oberärzte I sowie Lehrbeauftragte
-Art. 79
-Aufgaben
+Art. 79 Aufgaben
 1
 Oberärztinnen I und Oberärzte I nehmen ihre Aufgaben in Lehre, Forschung
 oder Dienstleistung innerhalb ihres Instituts oder einer anderen Organisationseinheit wahr.
@@ -1529,8 +1480,7 @@ Sie sind innerhalb ihres Lehr- und Forschungsauftrags selbstständig und verantw
 
 Die Anstellung setzt eine Habilitation oder ein Doktorat voraus.
 
-Art. 80
-Lehrauftrag
+Art. 80 Lehrauftrag
 1
 Lehrbeauftragte haben einen Lehrauftrag an der Universität.
 2
@@ -1551,91 +1501,90 @@ Art. 81
 Gastdozentinnen und Gastdozenten sind Dozentinnen und Dozenten von
 anderen, insbesondere ausländischen Hochschulen, die vorübergehend an der
 Universität Bern tätig sind.
-Für ihre Tätigkeit entschädigte Gastdozentinnen und Gastdozenten werden
-während der Dauer ihres Aufenthalts in eine Gehaltsklasse eingereiht oder erhalten einen bezahlten Lehrauftrag oder einen Pauschalbetrag.
 2
 
-3.3.7 Assistentinnen und Assistenten
-3.3.7.1 Gemeinsame Bestimmungen
-Art. 82
-Ziel
-1
-Die Assistenz dient dem Erwerb von Berufserfahrung in einem wissenschaftlichen Umfeld sowie der wissenschaftlichen Weiterqualifizierung.
-Art. 83
-Befristung und Ausnahmen
-1
-Die Befristung der Assistenz richtet sich nach den Artikeln 83b, 86, 87 Absatz
-2, 89 Absatz 2 und 90 Absatz 2. *
+Für ihre Tätigkeit entschädigte Gastdozentinnen und Gastdozenten werden
+während der Dauer ihres Aufenthalts in eine Gehaltsklasse eingereiht oder erhalten einen bezahlten Lehrauftrag oder einen Pauschalbetrag.
 
 436.111.1
 
 32
+
+3.3.7 Assistentinnen und Assistenten
+3.3.7.1 Gemeinsame Bestimmungen
+Art. 82 Ziel
+1
+Die Assistenz dient dem Erwerb von Berufserfahrung in einem wissenschaftlichen Umfeld sowie der wissenschaftlichen Weiterqualifizierung.
+Art. 83 Befristung und Ausnahmen
+1
+Die Befristung der Assistenz richtet sich nach den Artikeln 83b, 86, 87 Absatz
+2, 89 Absatz 2 und 90 Absatz 2. *
+2
 
 Die Universitätsleitung kann die Anstellungsdauer von Assistentinnen und
 Assistenten ausnahmsweise verlängern, namentlich bei Krankheit, Unfall,
 Schwangerschaft, Militärdienst, Zivildienst oder familiären Betreuungspflichten. Die Dauer der Verlängerung beträgt für die gesamte Assistenzzeit höchstens zwei Jahre. Vorbehalten bleiben Konstellationen, in denen diese Frist in
 Anbetracht der Umstände unbillig erscheint oder nicht im Einklang mit Vorgaben des Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen
 Forschung (SNF) oder anderer Förderagenturen stehen würde. *
-2
-
 3
 
 An die Assistenzzeit angerechnet werden alle Anstellungen in einer
 Assistenzkategorie mit Ausnahme der Anstellung als Hilfsassistentin oder Hilfsassistent. *
-Die Universitätsleitung regelt die Einzelheiten zur Verlängerung durch Reglement. *
 4
 
+Die Universitätsleitung regelt die Einzelheiten zur Verlängerung durch Reglement. *
+
 3.3.7.1a Postdoktorandinnen und Postdoktoranden *
-Art. 83a * Aufgaben und fachliche Voraussetzungen
+Art. 83a *
+Aufgaben und fachliche Voraussetzungen
 1
 Die Anstellung als Postdoktorandin oder Postdoktorand setzt ein Doktorat
 voraus.
 2
 
 Das Postdoktorat dient der wissenschaftlichen Weiterqualifizierung nach Abschluss des Doktorats. Die Universität regelt die Einzelheiten durch Reglement.
-Postdoktorandinnen und Postdoktoranden verwenden mindestens die Hälfte
-ihrer Arbeitszeit gerechnet auf ein Vollzeitpensum für die eigene wissenschaftliche Qualifikation. Ausnahmen insbesondere für die Anstellung von Postdoktorandinnen und Postdoktoranden mit Dienstleistungsaufgaben regelt die Universitätsleitung durch Reglement.
 3
 
-4
-
-Daneben arbeiten Postdoktorandinnen und Postdoktoranden in Lehre, Forschung und gegebenenfalls Dienstleistung ihres Instituts oder einer anderen
-Organisationseinheit mit.
-Die Anstellung als Postdoktorandin oder Postdoktorand kann mit keiner anderen Anstellung kombiniert werden.
-5
-
-Art. 83b * Befristung
-1
-Die Anstellungsdauer als Postdoktorandin oder Postdoktorand ist zunächst
-auf grundsätzlich drei Jahre befristet. Sie kann verlängert werden. Die maximale Anstellungsdauer beträgt sechs Jahre.
+Postdoktorandinnen und Postdoktoranden verwenden mindestens die Hälfte
+ihrer Arbeitszeit gerechnet auf ein Vollzeitpensum für die eigene wissenschaftliche Qualifikation. Ausnahmen insbesondere für die Anstellung von Postdoktorandinnen und Postdoktoranden mit Dienstleistungsaufgaben regelt die Universitätsleitung durch Reglement.
 
 33
 
 436.111.1
 
+4
+
+Daneben arbeiten Postdoktorandinnen und Postdoktoranden in Lehre, Forschung und gegebenenfalls Dienstleistung ihres Instituts oder einer anderen
+Organisationseinheit mit.
+5
+
+Die Anstellung als Postdoktorandin oder Postdoktorand kann mit keiner anderen Anstellung kombiniert werden.
+Art. 83b *
+Befristung
+1
+Die Anstellungsdauer als Postdoktorandin oder Postdoktorand ist zunächst
+auf grundsätzlich drei Jahre befristet. Sie kann verlängert werden. Die maximale Anstellungsdauer beträgt sechs Jahre.
+
 3.3.7.2 Oberärztinnen II und Oberärzte II, Assistenzärztinnen und
 Assistenzärzte Human-/Zahnmedizin sowie Assistenzärztinnen und
 Assistenzärzte Veterinärmedizin *
-Art. 84
+Art. 84 Voraussetzungen
 1
 …*
-
-Voraussetzungen
-
 2
 
 Die Anstellung als Oberärztin II oder Oberarzt II setzt ein Eidgenössisches
 Ärztediplom, einen Masterabschluss der Fakultät oder einen gleichwertigen
 Studienabschluss und in der Regel einen Abschluss als Fachärztin oder Facharzt voraus. *
-Die Anstellung als Assistenzärztin oder Assistenzarzt Human-/Zahnmedizin
-sowie Assistenzärztin oder Assistenzarzt Veterinärmedizin setzt ein Eidgenössisches Ärztediplom, einen Masterabschluss der Fakultät oder einen gleichwertigen Studienabschluss voraus. *
 3
 
-Art. 85
-Aufgaben
+Die Anstellung als Assistenzärztin oder Assistenzarzt Human-/Zahnmedizin
+sowie Assistenzärztin oder Assistenzarzt Veterinärmedizin setzt ein Eidgenössisches Ärztediplom, einen Masterabschluss der Fakultät oder einen gleichwertigen Studienabschluss voraus. *
+Art. 85 Aufgaben
 1
 Oberärztinnen II und Oberärzte II, Assistenzärztinnen und Assistenzärzte Human-/Zahnmedizin sowie Assistenzärztinnen und Assistenzärzte Veterinärmedizin arbeiten in Lehre, Forschung und gegebenenfalls Dienstleistung ihres Instituts oder einer anderen Organisationseinheit mit. *
 2
+3
 
 …*
 
@@ -1643,44 +1592,39 @@ Oberärztinnen II und Oberärzte II, Assistenzärztinnen und Assistenzärzte Hum
 der Gewährleistung des ordentlichen Betriebs berechtigt, die für die fachliche
 Qualifikation notwendige Aus- und Weiterbildung im Rahmen ihrer Arbeitszeit
 zu absolvieren. *
-3
-
-4
-
-Die Universität regelt die Einzelheiten über die fachliche Qualifikation während der Arbeitszeit durch Reglement. *
-Art. 86
-Befristung
-1
-Die Dauer der Anstellung als Oberärztin II oder Oberarzt II, Assistenzärztin
-oder Assistenzarzt Human-/Zahnmedizin sowie Assistenzärztin oder Assistenzarzt Veterinärmedizin ist, unabhängig vom Beschäftigungsgrad, auf höchstens
-sechs Jahre befristet. *
 
 436.111.1
 
 34
 
+4
+
+Die Universität regelt die Einzelheiten über die fachliche Qualifikation während der Arbeitszeit durch Reglement. *
+Art. 86 Befristung
+1
+Die Dauer der Anstellung als Oberärztin II oder Oberarzt II, Assistenzärztin
+oder Assistenzarzt Human-/Zahnmedizin sowie Assistenzärztin oder Assistenzarzt Veterinärmedizin ist, unabhängig vom Beschäftigungsgrad, auf höchstens
+sechs Jahre befristet. *
+2
+
 Die Gesamtdauer der Anstellung als Assistenzärztin Human-/Zahnmedizin,
 Assistenzärztin Veterinärmedizin und Oberärztin II oder Assistenzarzt
 Human-/Zahnmedizin, Assistenzarzt Veterinärmedizin und Oberarzt II beträgt
 zusammen höchstens zehn Jahre. *
-2
-
 3
 
 Oberärztinnen II und Oberärzte II können unbefristet angestellt werden, sofern sie hauptsächlich Dienstleistungsaufgaben erfüllen.
 
 3.3.7.3 Wissenschaftliche Assistentinnen und Assistenten
-Art. 87
-Voraussetzungen und Befristung
+Art. 87 Voraussetzungen und Befristung
 1
 Die Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher
 Assistent setzt einen universitären Masterabschluss oder gleichwertigen universitären Studienabschluss voraus.
-Die Dauer der Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent ist, unabhängig vom Beschäftigungsgrad, auf höchstens vier
-Jahre befristet.
 2
 
-Art. 88
-Aufgaben
+Die Dauer der Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent ist, unabhängig vom Beschäftigungsgrad, auf höchstens vier
+Jahre befristet.
+Art. 88 Aufgaben
 1
 Wissenschaftliche Assistentinnen und Assistenten arbeiten in Lehre, Forschung und gegebenenfalls Dienstleistung ihres Instituts oder einer anderen
 Organisationseinheit mit.
@@ -1689,25 +1633,26 @@ Organisationseinheit mit.
 Ausnahmsweise können sie eine Dissertation verfassen. Für diese Arbeit
 kann mindestens ein Drittel der Arbeitszeit verwendet werden. Die Universitätsleitung regelt die Einzelheiten durch Reglement.
 
+35
+
+436.111.1
+
 3.3.7.4 Angestellte Doktorandinnen und Doktoranden *
 Art. 89
 1
 Im Rahmen ihrer Anstellung dürfen Doktorandinnen und Doktoranden höchstens zu einem Beschäftigungsgrad von zehn Prozent in Lehre und Forschung
 ihres Instituts oder einer anderen Organisationseinheit mitarbeiten.
-Die Dauer der Anstellung als Doktorandin oder Doktorand ist auf höchstens
-vier Jahre befristet. *
 2
 
+Die Dauer der Anstellung als Doktorandin oder Doktorand ist auf höchstens
+vier Jahre befristet. *
 3
 
 Die Universitätsleitung legt die Gehaltsansätze gemäss Vorgaben des Nationalfonds zur Förderung der wissenschaftlichen Forschung (SNF) fest.
-Neben der Anstellung als Doktorandin oder Doktorand ist eine zusätzliche Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent zu
-höchstens 25 Prozent möglich.
 4
 
-35
-
-436.111.1
+Neben der Anstellung als Doktorandin oder Doktorand ist eine zusätzliche Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent zu
+höchstens 25 Prozent möglich.
 
 3.3.7.5 Hilfsassistentinnen und Hilfsassistenten
 Art. 90
@@ -1720,73 +1665,86 @@ der Universität Bern voraus.
 Die Dauer der Anstellung als Hilfsassistentin oder Hilfsassistent ist, unabhängig vom Beschäftigungsgrad, auf höchstens vier Jahre befristet.
 
 3.3.8 Drittmittelangestellte *
-Art. 90a * Krankentaggeldversicherung
+Art. 90a *
+Krankentaggeldversicherung
 1
 Die Universität kann für Drittmittelangestellte eine Krankentaggeldversicherung abschliessen.
-Drittmittelangestellte beteiligen sich an der Prämie zu gleichen Teilen wie die
-übrigen Mitarbeiterinnen und Mitarbeiter.
 2
 
-Art. 90b * Beendigung des Arbeitsverhältnisses
+Drittmittelangestellte beteiligen sich an der Prämie zu gleichen Teilen wie die
+übrigen Mitarbeiterinnen und Mitarbeiter.
+Art. 90b *
+Beendigung des Arbeitsverhältnisses
 1
 Die vorgesetzte Person hat eine Drittmittelangestellte oder einen Drittmittelangestellten mindestens drei Monate vor Ende der Vertragsdauer über das Ende
 der Anstellung zu informieren, wenn
 a
-b
 
 kein neuer Arbeitsvertrag begründet wird, und
-die oder der Drittmittelangestellte befristet angestellt und während über
-fünf Jahren ununterbrochen an der Universität angestellt gewesen ist.
-2
-Bei späterer Mitteilung endet das Arbeitsverhältnis am Ende des dritten Monats nach dieser Mitteilung, spätestens drei Monate nach dem ursprünglichen
-Vertragsende.
-Art. 90c * Ansprüche bei der Beendigung des Arbeitsverhältnisses
-1
-Ein Anspruch auf eine Abgangsentschädigung besteht für eine Drittmittelangestellte oder einen Drittmittelangestellten, wenn
-a
-b
-c
-
-das Arbeitsverhältnis gemäss der vertraglichen Befristung oder infolge
-Auslaufens der Drittmittel beendet wurde,
-sie oder er mindestens zehn Jahre ununterbrochen an der Universität
-angestellt gewesen ist, und
-keine zumutbare Stelle an der Universität angeboten werden kann.
 
 436.111.1
 
 36
 
-Die Berechnung der Abgangsentschädigung richtet sich nach Artikel 123 Absätze 2 bis 3 der Personalverordnung vom 18. Mai 2005 (PV) 1). Die Entschädigung darf den Betrag nicht übersteigen, der dem Gehalt der betroffenen Person für 18 Monate entspricht.
-2
+b
 
+die oder der Drittmittelangestellte befristet angestellt und während über
+fünf Jahren ununterbrochen an der Universität angestellt gewesen ist.
+2
+Bei späterer Mitteilung endet das Arbeitsverhältnis am Ende des dritten Monats nach dieser Mitteilung, spätestens drei Monate nach dem ursprünglichen
+Vertragsende.
+Art. 90c *
+Ansprüche bei der Beendigung des Arbeitsverhältnisses
+1
+Ein Anspruch auf eine Abgangsentschädigung besteht für eine Drittmittelangestellte oder einen Drittmittelangestellten, wenn
+a
+
+das Arbeitsverhältnis gemäss der vertraglichen Befristung oder infolge
+Auslaufens der Drittmittel beendet wurde,
+b
+sie oder er mindestens zehn Jahre ununterbrochen an der Universität
+angestellt gewesen ist, und
+c
+keine zumutbare Stelle an der Universität angeboten werden kann.
+2
+Die Berechnung der Abgangsentschädigung richtet sich nach Artikel 123 Absätze 2 bis 3 der Personalverordnung vom 18. Mai 2005 (PV)4). Die Entschädigung darf den Betrag nicht übersteigen, der dem Gehalt der betroffenen Person für 18 Monate entspricht.
 3
 
 Anstellungen gemäss Artikel 51a Absatz 1 Buchstaben a bis d werden für die
 Begründung des Anspruchs auf Abgangsentschädigung nicht angerechnet. Die
 entsprechenden Anstellungen gelten als Unterbruch der Anstellung.
-Art. 90d * Ausrichtung der Abgangsentschädigung
+Art. 90d *
+Ausrichtung der Abgangsentschädigung
 1
 Bei Anspruch auf eine Abgangsentschädigung wird diese in monatlichen Raten ausgerichtet. Eine Rate entspricht einem gemäss Artikel 90c Absatz 2 berechneten Monatsbruttolohn abzüglich Sozialversicherungsbeiträge.
-Die betroffene Person hat gegenüber der Universität jeweils am 10. des jeweiligen Monats schriftlich zu erklären, nicht anderswo zumutbar angestellt zu
-sein oder ein vergleichbares Ersatzeinkommen zu erzielen.
 2
 
+Die betroffene Person hat gegenüber der Universität jeweils am 10. des jeweiligen Monats schriftlich zu erklären, nicht anderswo zumutbar angestellt zu
+sein oder ein vergleichbares Ersatzeinkommen zu erzielen.
 3
 
 Tritt die betroffene Person innert 18 Monaten seit der Auflösung des Arbeitsverhältnisses eine zumutbare Stelle an der Universität oder bei einem anderen
 Arbeitgeber an oder erhält sie ein vergleichbares Ersatzeinkommen, wird die
 Abgangsentschädigung ganz oder teilweise gekürzt.
+
+4)
+
+BSG 153.011.1
+
+37
+
+436.111.1
+
+4
+
 Wird die neue zumutbare Anstellung in der Probezeit aufgelöst oder erweist
 sich die Anstellung bei der Universität oder bei einem anderen Arbeitgeber als
 nicht zumutbar, wird der Anspruch auf Abgangsentschädigung wieder fällig,
 wie wenn die ehemalige Mitarbeiterin oder der ehemalige Mitarbeiter noch keine neue zumutbare Anstellung gefunden hätte.
-4
-
 5
 
 Für die Beurteilung der Zumutbarkeit einer anderen Stelle sind Artikel 31 PG
-sowie die Bestimmungen der Stellenvermittlungsverordnung vom 16. September 2020 (StvV)2) massgeblich.
+sowie die Bestimmungen der Stellenvermittlungsverordnung vom 16. September 2020 (StvV)5) massgeblich.
 
 3.4 … *
 Art. 91–97 *
@@ -1794,23 +1752,10 @@ Art. 91–97 *
 …
 
 3.5 … *
-Art. 98–109 *
-
-1)
-2)
-
-BSG 153.011.1
-BSG 153.011.2
-
-…
-
-37
-
-436.111.1
+Art. 98–109 * …
 
 4 Ständige Dienstleistungen
-Art. 110
-Organisationseinheiten mit ständigen Dienstleistungen
+Art. 110 Organisationseinheiten mit ständigen Dienstleistungen
 1
 Folgende Organisationseinheiten erbringen ständige Dienstleistungen:
 a
@@ -1832,39 +1777,40 @@ i * Institut für Fisch- und Wildtiergesundheit.
 2
 Art und Umfang der Dienstleistungen werden durch die Universitätsleitung gestützt auf den Leistungsauftrag des Regierungsrates in der Leistungs- bzw.
 Zielvereinbarung mit der Organisationseinheit festgelegt. *
-Die Universität kann diese Dienstleistungen in Zusammenarbeit mit Dritten erbringen.
 3
 
-Art. 111
+Die Universität kann diese Dienstleistungen in Zusammenarbeit mit Dritten erbringen.
 
-Gebühren für ständige Dienstleistungen und Verwendung der Erträge
+5)
+
+BSG 153.011.2
+
+436.111.1
+
+38
+
+Art. 111 Gebühren für ständige Dienstleistungen und Verwendung der Erträge
 1
 Die Universitätsleitung legt die Gebühren für die ständigen Dienstleistungen
 der Universität durch Reglement fest und regelt die Verwendung der Erträge.
 2
 
 Sie kann Tarifvereinbarungen, die zwischen Tarifpartnern im Gesundheitswesen und in der Tiermedizin getroffen werden, für verbindlich erklären.
-Vom Grundsatz der Kostendeckung kann bei der Festlegung der Gebühren
-ausnahmsweise abgewichen werden, sofern für Lehre oder Forschung ein erhebliches Interesse an der Dienstleistung besteht und bei einem kostendeckenden Preis nachweislich nicht genügend Aufträge erzielt werden können.
 3
 
+Vom Grundsatz der Kostendeckung kann bei der Festlegung der Gebühren
+ausnahmsweise abgewichen werden, sofern für Lehre oder Forschung ein erhebliches Interesse an der Dienstleistung besteht und bei einem kostendeckenden Preis nachweislich nicht genügend Aufträge erzielt werden können.
 4
 
 Die Universitätsleitung erlässt die Bestimmungen über die Rechnungsführung, die Rechnungsstellung und die Zahlungsmodalitäten.
-Art. 112
-Verzicht auf Leistungsentgelte
+Art. 112 Verzicht auf Leistungsentgelte
 1
 Die Fakultät kann bestimmen, dass Organisationseinheiten mit ständigen
 Dienstleistungen keine Leistungsentgelte an ihre Mitarbeiterinnen und Mitarbeiter entrichten.
 
-436.111.1
-
-38
-
 5 Universitätsleitung
 5.1 Wahl, Anstellung
-Art. 113
-Verfahren
+Art. 113 Verfahren
 1
 Die Bildungs- und Kulturdirektion und der Senat stellen dem Regierungsrat
 gemeinsam Antrag auf Wahl oder Anstellung der Mitglieder der Universitätsleitung. *
@@ -1872,16 +1818,19 @@ gemeinsam Antrag auf Wahl oder Anstellung der Mitglieder der Universitätsleitun
 
 Kommt kein gemeinsamer Antrag zustande, so setzt der Regierungsrat bis zu
 einem definitiven Entscheid eine interimistische Universitätsleitung ein.
-Die Bildungs- und Kulturdirektion regelt das Verfahren für die Wahl oder Anstellung von Mitgliedern der Universitätsleitung durch Verordnung. *
 3
 
-Art. 114
-Amtsdauer
+Die Bildungs- und Kulturdirektion regelt das Verfahren für die Wahl oder Anstellung von Mitgliedern der Universitätsleitung durch Verordnung. *
+Art. 114 Amtsdauer
 1
 Die Amtsdauer der Rektorin oder des Rektors sowie der Vizerektorinnen und
 Vizerektoren beträgt vier Jahre. Erfolgt die Wahl eines Mitglieds der Universitätsleitung während der Amtsdauer, so gilt sie bis zu deren Ablauf.
-Art. 115
-Rektorin oder Rektor
+
+39
+
+436.111.1
+
+Art. 115 Rektorin oder Rektor
 1
 Ist die Person, die zur Rektorin oder zum Rektor gewählt wird, bereits an der
 Universität angestellt, so ist sie während der Amtsperiode vollumfänglich von
@@ -1890,13 +1839,12 @@ den Verpflichtungen aus dieser Anstellung entbunden.
 
 Die Rektorin oder der Rektor erhält während der Amtsperiode zusätzlich zum
 ordentlichen Gehalt aus der Anstellung eine Funktionszulage von 40'000 Franken pro Jahr. *
+3
+
 Ist die Person, die zur Rektorin oder zum Rektor gewählt wird, zum Zeitpunkt
 der Wahl nicht an der Universität angestellt, so beschliesst der Regierungsrat
 die Anstellungsbedingungen.
-3
-
-Art. 116
-Vizerektorinnen und Vizerektoren *
+Art. 116 Vizerektorinnen und Vizerektoren *
 1
 Ist die Person, die zur Vizerektorin oder zum Vizerektor gewählt wird, bereits
 an der Universität angestellt, so ist sie während der Amtsperiode zu 50 Prozent
@@ -1904,24 +1852,17 @@ von den Verpflichtungen aus dieser Anstellung entbunden.
 2
 
 Vizerektorinnen und Vizerektoren erhalten während der Amtsperiode eine
-Funktionszulage von 12'500 Franken pro Jahr. *
-
-39
-
-436.111.1
+Funktionszulage von 18'000 Franken pro Jahr. *
+3
 
 Aus wichtigen Gründen kann die Rektorin oder der Rektor einen anderen Umfang für die Tätigkeit in der Universitätsleitung festlegen. Die Funktionszulage
 gemäss Absatz 2 wird angepasst.
-3
 
 5.2 Kündigung, Nichtwiederwahl, Abberufung
-Art. 117
-
-Kündigungsfrist für Verwaltungsdirektorin oder Verwaltungsdirektor
+Art. 117 Kündigungsfrist für Verwaltungsdirektorin oder Verwaltungsdirektor
 1
 Die Kündigungsfrist für die Anstellung als Verwaltungsdirektorin oder Verwaltungsdirektor beträgt sechs Monate.
-Art. 118
-Verfahren
+Art. 118 Verfahren
 1
 Beabsichtigt die Bildungs- und Kulturdirektion gemeinsam mit dem Senat die
 Nichtwiederwahl eines Mitglieds der Universitätsleitung, seine Abberufung
@@ -1931,6 +1872,10 @@ gemeinsamer Antrag zu stellen. *
 2
 
 Bei Uneinigkeit entscheidet die Bildungs- und Kulturdirektion, ob dem Regierungsrat Antrag gestellt wird. *
+
+436.111.1
+
+40
 
 5.2a Forschungs- und Bildungsurlaub nach Beendigung der
 Amtstätigkeit *
@@ -1945,17 +1890,10 @@ Die mit dem Urlaub zusammenhängenden Rechte und Pflichten richten sich
 nach dem Reglement der Universitätsleitung gemäss Artikel 53f.
 
 5.3 Verträge
-Art. 119
-Verträge über die treuhänderische Verwaltung
+Art. 119 Verträge über die treuhänderische Verwaltung
 1
 Die Universitätsleitung kann Mittel, die einen Zusammenhang mit der Erfüllung universitärer Aufgaben haben, durch Vertrag zur treuhänderischen Verwaltung annehmen.
-
-436.111.1
-
-40
-
-Art. 120
-Verträge über immaterielle Arbeitsergebnisse
+Art. 120 Verträge über immaterielle Arbeitsergebnisse
 1
 Verträge mit Dritten über die Verwertung immaterieller Arbeitsergebnisse, die
 eine Mitarbeiterin oder ein Mitarbeiter in Erfüllung der dienstrechtlichen Verpflichtung oder in Ausübung der beruflichen Tätigkeit geschaffen hat, werden in
@@ -1964,11 +1902,10 @@ der Regel durch die Universitätsleitung abgeschlossen.
 
 Die Universitätsleitung regelt die Ausnahmen durch Reglement.
 
-Sie erlässt Weisungen zum Abschluss von Verträgen mit Dritten über die Verwertung immaterieller Arbeitsergebnisse.
 3
 
-Art. 121
-Verträge über Forschung, Entwicklung und Dienstleistung
+Sie erlässt Weisungen zum Abschluss von Verträgen mit Dritten über die Verwertung immaterieller Arbeitsergebnisse.
+Art. 121 Verträge über Forschung, Entwicklung und Dienstleistung
 1
 Verträge mit Dritten über Forschung, Entwicklung und Dienstleistung bedürfen bei einer Auftragssumme von über 50 000 Franken pro Jahr der Genehmigung der Universitätsleitung. Die Genehmigung trägt der Wissenschaftsfreiheit
 Rechnung.
@@ -1976,8 +1913,13 @@ Rechnung.
 
 Die übrigen Verträge mit Dritten sind der Universitätsleitung zur Kenntnis zu
 bringen.
-Das Finanzreglement regelt die Einzelheiten, namentlich die Abgaben zur Deckung der Verwaltungskosten.
 3
+
+Das Finanzreglement regelt die Einzelheiten, namentlich die Abgaben zur Deckung der Verwaltungskosten.
+
+41
+
+436.111.1
 
 6 Planung, Steuerung und Finanzierung
 6.1 Hochschulplanung
@@ -1990,13 +1932,10 @@ Kantons sowie die wissenschafts- und finanzpolitischen Zielsetzungen und Entwick
 Sie trägt zu einer koordinierten Hochschulpolitik des Kantons bei und bildet
 die Grundlage für die Mitwirkung des Kantons bei der Hochschulplanung des
 Bundes.
-Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen, die Universitätsleitung diejenige der betroffenen Organisationseinheiten
-sicher. *
 3
 
-41
-
-436.111.1
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen, die Universitätsleitung diejenige der betroffenen Organisationseinheiten
+sicher. *
 
 6.2 Leistungsauftrag
 Art. 123
@@ -2005,59 +1944,57 @@ Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum v
 2
 
 Die Bildungs- und Kulturdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit mit der Universität. *
-Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel
-129 Absatz 2 bestimmt.
 3
 
+Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel
+129 Absatz 2 bestimmt.
 4
 
 Zur Beurteilung der Zielerreichung werden im Leistungsauftrag Indikatoren
 und Sollwerte festgelegt.
+5
+
 Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen
 Finanzhaushalts Kürzungen vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
-5
 
 6.3 Berichterstattung
 6.3.1 Geschäftsbericht
-Art. 124
-Abgabe
+Art. 124 Abgabe
 1
 Die Universität legt der zuständigen Stelle der Bildungs- und Kulturdirektion
 jährlich ihren Geschäftsbericht mit den Tätigkeitsschwerpunkten und der
 Jahresrechnung vor. *
-2
-
-Die Bildungs- und Kulturdirektion bestimmt den Zeitpunkt der Abgabe unter
-Berücksichtigung der gesamtstaatlichen Prozesse. *
-Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
-3
-
-Art. 125
-Tätigkeitsschwerpunkte
-1
-Die Tätigkeitsschwerpunkte im Geschäftsbericht der Universität umfassen
-eine Übersicht über generelle Entwicklungen sowie über prägende Ereignisse
-im Berichtsjahr.
-Art. 126
-Jahresrechnung
-1
-Die Jahresrechnung der Universität besteht aus Bilanz, Erfolgsrechnung,
-Geldflussrechnung und einem Anhang.
 
 436.111.1
 
 42
 
-Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel 131 Absatz 2.
 2
 
+Die Bildungs- und Kulturdirektion bestimmt den Zeitpunkt der Abgabe unter
+Berücksichtigung der gesamtstaatlichen Prozesse. *
+3
+
+Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
+Art. 125 Tätigkeitsschwerpunkte
+1
+Die Tätigkeitsschwerpunkte im Geschäftsbericht der Universität umfassen eine Übersicht über generelle Entwicklungen sowie über prägende Ereignisse im
+Berichtsjahr.
+Art. 126 Jahresrechnung
+1
+Die Jahresrechnung der Universität besteht aus Bilanz, Erfolgsrechnung,
+Geldflussrechnung und einem Anhang.
+2
+
+Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel 131 Absatz 2.
 3
 
 Die Jahresrechnung ist durch die Finanzkontrolle des Kantons bis zu dem von
 der Bildungs- und Kulturdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen. *
+4
+
 Die Bildungs- und Kulturdirektion legt die Jahresrechnung dem Regierungsrat
 mit dem Bericht der Finanzkontrolle zur Genehmigung vor. *
-4
 
 6.3.2 Leistungsbericht und Zwischenberichte
 Art. 127
@@ -2072,32 +2009,32 @@ Art. 128
 1
 Zwischen der Bildungs- und Kulturdirektion und der Universität findet jährlich
 mindestens ein Controlling-Gespräch statt. *
-Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
 2
 
+Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
+
+43
 3
 
+436.111.1
+
 Grundlage des Gesprächs bildet die Berichterstattung der Universität.
+
+4
 
 Die Bildungs- und Kulturdirektion erstattet dem Regierungsrat im Rahmen der
 Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts
 jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung. *
-4
-
 5
 
 Der Regierungsrat führt mit der Universitätsleitung in der Regel jährlich ein
 Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
-Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen sicher. *
 6
 
-43
-
-436.111.1
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen sicher. *
 
 6.5 Finanzierung
-Art. 129
-Jährlicher Kantonsbeitrag
+Art. 129 Jährlicher Kantonsbeitrag
 1
 Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die Universität.
 2
@@ -2119,8 +2056,7 @@ Jahresrechnung der Universität.
 3
 Die Rückzahlung oder Erhöhung eines beschlossenen Kantonsbeitrags bei
 der Erzielung von Überschüssen oder Unterdeckungen ist ausgeschlossen.
-Art. 130
-Weitere finanzielle Mittel
+Art. 130 Weitere finanzielle Mittel
 1
 Die Universität finanziert sich über den jährlichen Kantonsbeitrag hinaus
 durch weitere Finanzierungsquellen, insbesondere durch Grund- und Investitionsbeiträge des Bundes, Beiträge für Studierende aus interkantonalen Vereinbarungen sowie durch Drittmittel.
@@ -2132,58 +2068,51 @@ Sämtliche Mittel sind Vermögen der Universität.
 
 Die Universität regelt die Bewirtschaftung ihrer Mittel.
 
-Art. 131
-Grundsätze der Rechnungslegung
+Art. 131 Grundsätze der Rechnungslegung
 1
 Die Universität führt eine eigene Rechnung. Diese beinhaltet eine Finanzbuchhaltung und eine Betriebsbuchhaltung.
-2
-
-Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS
-GAAP FER1) .
-Die Betriebsbuchhaltung entspricht dem Kostenrechnungsmodell für Universitäre Institutionen der Schweizerischen Hochschulkonferenz (SHK). *
-3
-
-4
-
-Stichtag des Abschlusses ist der 31. Dezember.
-
-Die Universität erarbeitet ein Handbuch zur Rechnungslegung, das von der
-Finanzkontrolle zu prüfen und von der Bildungs- und Kulturdirektion zu genehmigen ist. *
-5
-
-1)
-
-Fachempfehlung zur Rechnungslegung 2010/2011 SWISS GAAP FER
 
 436.111.1
 
 44
 
-Art. 132
-Liquiditätsmanagement
+2
+
+Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS
+GAAP FER6) .
+3
+
+Die Betriebsbuchhaltung entspricht dem Kostenrechnungsmodell für Universitäre Institutionen der Schweizerischen Hochschulkonferenz (SHK). *
+4
+
+Stichtag des Abschlusses ist der 31. Dezember.
+
+5
+
+Die Universität erarbeitet ein Handbuch zur Rechnungslegung, das von der
+Finanzkontrolle zu prüfen und von der Bildungs- und Kulturdirektion zu genehmigen ist. *
+Art. 132 Liquiditätsmanagement
 1
 Der Kanton stellt die Liquidität der Universität sicher.
 2
 
 Das Liquiditätsmanagement der Universität erfolgt durch die Zentrale Tresorerie des Kantons.
-Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
-sowie über ihre Rechte und Pflichten ab.
 3
 
-Art. 133
-Versicherungsmanagement
+Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
+sowie über ihre Rechte und Pflichten ab.
+Art. 133 Versicherungsmanagement
 1
 Der Kanton stellt die Versicherungen der Universität sicher.
 2
 
 Das Versicherungsmanagement der Universität erfolgt durch die Fachstelle
 Risiko- und Versicherungsmanagement der Finanzdirektion.
-Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
-sowie über ihre Rechte und Pflichten ab.
 3
 
-Art. 134
-Sozialversicherungen und Gehaltsadministration *
+Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
+sowie über ihre Rechte und Pflichten ab.
+Art. 134 Sozialversicherungen und Gehaltsadministration *
 1
 Der Kanton stellt die Gehaltsabrechnung und den Anschluss an die Sozialversicherungen der Universität sicher. *
 2
@@ -2198,37 +2127,41 @@ Die Gehaltsauszahlung erfolgt durch die Universität. *
 Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
 sowie über ihre Rechte und Pflichten ab.
 
-6.6 Liegenschaften
-Art. 135
-1
-Die Universität koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Bildungs- und Kulturdirektion. *
-Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkonsum mit nationalen Vergleichszahlen für die vergangene Periode ab.
-2
+6)
 
-3
-
-Das Amt für Hochschulen prüft die Entwicklungsplanung und beantragt dem
-Amt für Grundstücke und Gebäude die Bereitstellung der notwendigen räumlichen Infrastruktur.
+Fachempfehlung zur Rechnungslegung 2010/2011 SWISS GAAP FER
 
 45
 
 436.111.1
 
-Die Universität teilt dem Amt für Hochschulen sowie dem Amt für Grundstücke und Gebäude mit, welche Liegenschaften ihr durch Legate oder Schenkungen zu Eigentum übertragen worden sind.
+6.6 Liegenschaften
+Art. 135
+1
+Die Universität koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Bildungs- und Kulturdirektion. *
+2
+
+Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkonsum mit nationalen Vergleichszahlen für die vergangene Periode ab.
+3
+
+Das Amt für Hochschulen prüft die Entwicklungsplanung und beantragt dem
+Amt für Grundstücke und Gebäude die Bereitstellung der notwendigen räumlichen Infrastruktur.
 4
 
+Die Universität teilt dem Amt für Hochschulen sowie dem Amt für Grundstücke und Gebäude mit, welche Liegenschaften ihr durch Legate oder Schenkungen zu Eigentum übertragen worden sind.
 5
 
 Begründet die Universität für die Erfüllung von Aufträgen Dritter und zulasten
 der entsprechenden Mittel ein befristetes Mietverhältnis, so ist der entsprechende Mietvertrag der Bildungs- und Kulturdirektion sowie der Bau- und Verkehrsdirektion zur Kenntnis zu bringen. *
 
 7 Rekurskommission
-Art. 136 * Zusammensetzung
+Art. 136 *
+Zusammensetzung
 1
 Die Rekurskommission ist die interne Verwaltungsjustizbehörde der Universität.
-Sie besteht aus der Präsidentin oder dem Präsidenten und vier weiteren Mitgliedern.
 2
 
+Sie besteht aus der Präsidentin oder dem Präsidenten und vier weiteren Mitgliedern.
 3
 
 Als Präsidentin oder Präsident wird eine ordentliche oder ausserordentliche
@@ -2236,41 +2169,40 @@ Professorin oder ein ordentlicher oder ausserordentlicher Professor der
 Rechtswissenschaftlichen Fakultät der Universität Bern oder eine nicht der Universität Bern angehörige Person, die über eine juristische Ausbildung und genügende Erfahrung verfügt, gewählt.
 4
 
-Als weitere Mitglieder werden gewählt:
-
 a
+
+Als weitere Mitglieder werden gewählt:
 
 zwei ordentliche oder ausserordentliche Professorinnen und Professoren
 der Universität Bern,
 b * eine Dozentin oder ein Dozent gemäss Artikel 21 Absatz 1 Buchstaben c
 bis e UniG oder eine Assistentin oder ein Assistent gemäss Artikel 50 Absatz 1 Buchstaben a bis e3 und
+
+436.111.1
 c
+
+46
+
 eine Studentin oder ein Student der Universität Bern.
-Art. 137
-Wahl, Amtsdauer
+
+Art. 137 Wahl, Amtsdauer
 1
 Der Senat wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder der Rekurskommission. *
 2
 
 Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist möglich.
 
-Art. 138
-Reglement
+Art. 138 Reglement
 1
 Der Senat erlässt ein Reglement über die Rekurskommission, insbesondere
-über deren Arbeitsweise und das Sekretariat.
-
-436.111.1
-
-46
+über deren Arbeitsweise sowie die Entschädigung der Präsidentin oder des
+Präsidenten und der weiteren Mitglieder. *
 
 8 Übergangs- und Schlussbestimmungen
-Art. 139
-Beitrag an Einkauf in Pensionskasse
+Art. 139 Beitrag an Einkauf in Pensionskasse
 1
-Bei Darlehensverträgen, die gestützt auf Artikel 17 des Dekrets vom 10. Dezember 1991 über die Besoldung und Versicherung der Dozentinnen und Dozenten der Universität1) abgeschlossen worden sind, vermindert sich die rückzahlungspflichtige Summe weiterhin je vollendetes Dienstjahr um vier Prozent.
-Art. 140
-Aufhebung von Erlassen
+Bei Darlehensverträgen, die gestützt auf Artikel 17 des Dekrets vom 10. Dezember 1991 über die Besoldung und Versicherung der Dozentinnen und Dozenten der Universität7) abgeschlossen worden sind, vermindert sich die rückzahlungspflichtige Summe weiterhin je vollendetes Dienstjahr um vier Prozent.
+Art. 140 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -2282,13 +2214,20 @@ Verordnung vom 17. August 1988 über die Aufnahme- und Ergänzungsprüfungen der
 Verordnung vom 15. Oktober 2003 über die Besondere Rechnung der
 Universität (BSG 621.14).
 
-Art. 141
-Inkrafttreten
+Art. 141 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 2
 
+7)
+
 Artikel 39 Absatz 2 und 3 treten am 1. Februar 2015 in Kraft.
+
+Aufgehoben durch UniG vom 5.9.1996, BSG 436.11
+
+47
+
+436.111.1
 
 T1 Übergangsbestimmungen der Änderung vom 22.06.2016 *
 Art. T1-1 *
@@ -2302,15 +2241,6 @@ Art. T1-2 *
 Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track können
 das Arbeitsverhältnis bis zum 31. Dezember 2016 (Kündigungstermin), unter
 Einhaltung einer dreimonatigen Kündigungsfrist, auflösen.
-
-1)
-
-Aufgehoben durch UniG vom 5.9.1996, BSG 436.11
-
-47
-
-436.111.1
-
 Art. T1-3 *
 Art. T1-4 *
 1
@@ -2325,7 +2255,7 @@ Die zusätzliche Studiengebühr für ausländische Studierende gemäss Artikel
 39 Absatz 1a wird erstmals für das Herbstsemester des Studienjahrs
 2018/2019 erhoben.
 
-T3 Übergangsbestimmung der Änderung vom 19.12.20181) *
+T3 Übergangsbestimmung der Änderung vom 19.12.20188) *
 Art. T3-1 *
 1
 Für Personen, die vor Inkrafttreten dieser Änderung als Oberassistentin oder
@@ -2333,10 +2263,20 @@ Oberassistent oder als wissenschaftliche Assistentin oder wissenschaftlicher
 Assistent mit Dissertation angestellt sind, besteht die Anstellung gemäss den
 Vorgaben des bisherigen Rechts bis zur längst möglichen Anstellungsdauer
 der jeweiligen Funktion weiter.
+
+8)
+
+BAG 19-002
+
+436.111.1
+
+48
+
+2
+
 Die Gesamtdauer der Anstellung als Oberassistentin oder Oberassistent oder
 als wissenschaftliche Assistentin oder wissenschaftlicher Assistent mit Dissertation sowie als Postdoktorandin oder Postdoktorand beträgt zusammen
 höchstens zehn Jahre.
-2
 
 T4 Übergangsbestimmungen der Änderung vom 16.11.2022 *
 Art. T4-1 *
@@ -2345,15 +2285,6 @@ Die Geltendmachung eines im Vorjahr erteilten Studienplatzes in Sportwissenschaf
 Art. T4-2 *
 1
 Die geänderte Zusammensetzung der Semestergebühr gemäss Artikel 40 Absatz 2 gelangt erstmals für das Frühjahrssemester 2023 zur Anwendung.
-
-1)
-
-BAG 19-002
-
-436.111.1
-
-48
-
 Art. T4-3 *
 1
 Für Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis vor dem 1. Januar 2023 gekündigt oder nicht verlängert wurde und die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses die Voraussetzungen für einen Anspruch
@@ -2367,6 +2298,23 @@ Art. T4-5 *
 1
 Die Universitätsleitung regelt die erforderlichen Anpassungen der bestehenden Arbeitsverhältnisse an das neue Recht durch Reglement.
 
+T5 Übergangsbestimmungen der Änderung vom 22.05.2024 *
+Art. T5-1 *
+Gebühr für die Mitgliedschaft in der Vereinigung der Studierenden
+1
+Die Gebühr für die Mitgliedschaft in der Vereinigung der Studierenden wird
+erstmals für das Frühjahrssemester 2025 nach dem neuen Tarif erhoben.
+
+49
+
+436.111.1
+
+Art. T5-2 *
+Ausnahmen von einem Mitarbeitergespräch
+1
+Die Änderung von Artikel 52a Absatz 4 Buchstabe d ist rückwirkend auf den
+1. Januar 2024 anwendbar.
+
 A1 … *
 Art. A1-1–A1-2 *
 
@@ -2374,9 +2322,7 @@ Art. A1-1–A1-2 *
 
 A2 zu Artikel 17a *
 Art. A2-1
-
-Zugang ausländischer Studienanwärterinnen und Studienanwärter
-zum Medizinstudium *
+Zugang ausländischer Studienanwärterinnen und Studienanwärter zum Medizinstudium *
 1
 Beim Zugang zum Medizinstudium sind Schweizerinnen und Schweizern
 gleichgestellt: *
@@ -2391,19 +2337,18 @@ d * Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines 
 Fürstentums Liechtenstein oder des Königreichs Grossbritannien und
 Nordirland, die über eine Aufenthaltsbewilligung in der Schweiz mit dem
 Vermerk "Familiennachzug" verfügen,
-
-49
-
-436.111.1
-
 e * Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
 1. * die seit mindestens fünf Jahren ununterbrochen über eine Aufenthaltsbewilligung in der Schweiz mit dem Hauptaufenthaltszweck "Erwerbstätigkeit" verfügen,
 2. * die über einen schweizerischen oder kantonalen, schweizerisch anerkannten Maturitätsausweis verfügen,
 3. * die über ein eidgenössisches oder anerkanntes liechtensteinisches
 Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes
 Fachmaturitätszeugnis in Verbindung mit dem Ausweis über bestandene Ergänzungsprüfungen der Schweizerischen Maturitätskommission verfügen,
-4. * die mit einer Schweizerin oder einem Schweizer verheiratet oder
-eine eingetragene Partnerschaft eingegangen sind,
+
+436.111.1
+
+50
+
+4. * die mit einer Schweizerin oder einem Schweizer verheiratet oder eine eingetragene Partnerschaft eingegangen sind,
 5. * deren Ehegattin oder Ehegatte oder deren eingetragene Partnerin
 oder Partner in der Schweiz niedergelassen ist,
 6. * deren Ehegattin oder Ehegatte oder deren eingetragene Partnerin
@@ -2430,13 +2375,9 @@ b * Der Vorbildungsausweis gemäss Absatz 1 Buchstabe e Ziffern 2 und 3
 kann nachgereicht werden.
 3
 …*
-
-436.111.1
-
-50
+4
 
 Die allgemeinen Zulassungsbedingungen der Universität Bern bleiben vorbehalten.
-4
 
 Bern, 12. September 2012
 
@@ -4192,6 +4133,12 @@ Inkrafttreten
 
 01.01.2023
 
+22.05.2024
+22.05.2024
+
+01.08.2024
+01.08.2024
+
 Element
 Art. T4-3
 Art. T4-4
@@ -4237,6 +4184,8 @@ Art. A2-1 Abs. 2,
 a
 Art. A2-1 Abs. 2,
 b
+Art. 40 Abs. 3
+Art. 41 Abs. 2
 
 Änderung
 eingefügt
@@ -4328,9 +4277,92 @@ geändert
 
 22-100
 
+geändert
+geändert
+
+24-026
+24-026
+
 59
+Beschluss
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 
 436.111.1
+Inkrafttreten
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Element
+Art. 52a Abs. 1
+Art. 52a Abs. 4, d
+Art. 52a Abs. 4, e
+Art. 52a Abs. 4, f
+Art. 52a Abs. 4, g
+Art. 52a Abs. 4, h
+Art. 52a Abs. 4, i
+Art. 59b
+Art. 116 Abs. 2
+Art. 138 Abs. 1
+Titel T5
+Art. T5-1
+Art. T5-2
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+
+436.111.1
+
+60
 
 Änderungstabelle - nach Artikel
 Element
@@ -4553,7 +4585,7 @@ BAG-Fundstelle
 22-100
 16-045
 
-436.111.1
+61
 Element
 Art. 27 Abs. 1
 Art. 27 Abs. 1, a
@@ -4579,6 +4611,8 @@ Art. 40 Abs. 2, a
 Art. 40 Abs. 2, b
 Art. 40 Abs. 2, c
 Art. 40 Abs. 2a
+Art. 40 Abs. 3
+Art. 41 Abs. 2
 Art. 44 Abs. 3
 Art. 47 Abs. 2
 Art. 47 Abs. 2, a
@@ -4598,10 +4632,8 @@ Art. 50 Abs. 1, e2
 Art. 50 Abs. 1, e3
 Art. 50 Abs. 2
 Art. 51 Abs. 2
-Art. 51 Abs. 3
-Art. 51 Abs. 3
 
-60
+436.111.1
 Beschluss
 22.06.2016
 22.06.2016
@@ -4627,6 +4659,8 @@ Beschluss
 16.11.2022
 16.11.2022
 16.11.2022
+22.05.2024
+22.05.2024
 22.04.2020
 16.11.2022
 16.11.2022
@@ -4645,8 +4679,6 @@ Beschluss
 19.12.2018
 16.11.2022
 19.12.2018
-16.11.2022
-22.06.2016
 16.11.2022
 
 Inkrafttreten
@@ -4674,6 +4706,8 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.08.2024
+01.08.2024
 01.07.2020
 01.01.2023
 01.01.2023
@@ -4692,8 +4726,6 @@ Inkrafttreten
 01.02.2019
 01.01.2023
 01.02.2019
-01.01.2023
-01.09.2016
 01.01.2023
 
 Änderung
@@ -4723,6 +4755,8 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4740,8 +4774,6 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
 16-045
@@ -4768,6 +4800,8 @@ BAG-Fundstelle
 22-100
 22-100
 22-100
+24-026
+24-026
 20-038
 22-100
 22-100
@@ -4787,11 +4821,11 @@ BAG-Fundstelle
 22-100
 19-001
 22-100
-16-045
-22-100
 
-61
+436.111.1
 Element
+Art. 51 Abs. 3
+Art. 51 Abs. 3
 Art. 51 Abs. 3, a
 Art. 51 Abs. 3, b
 Art. 51 Abs. 4
@@ -4814,6 +4848,13 @@ Art. 51a Abs. 5
 Art. 51a Abs. 6
 Art. 52 Abs. 4
 Art. 52a
+Art. 52a Abs. 1
+Art. 52a Abs. 4, d
+Art. 52a Abs. 4, e
+Art. 52a Abs. 4, f
+Art. 52a Abs. 4, g
+Art. 52a Abs. 4, h
+Art. 52a Abs. 4, i
 Art. 52b
 Art. 52c
 Art. 52d
@@ -4828,18 +4869,11 @@ Art. 53 Abs. 1, e
 Art. 53 Abs. 1, f
 Art. 53 Abs. 2
 Art. 53 Abs. 3
-Art. 53a
-Art. 53b
-Art. 53c
-Art. 53d
-Art. 53e
-Art. 53f
-Art. 54 Abs. 4
-Art. 55
-Art. 56
 
-436.111.1
+62
 Beschluss
+22.06.2016
+16.11.2022
 16.11.2022
 16.11.2022
 16.11.2022
@@ -4862,6 +4896,13 @@ Beschluss
 16.11.2022
 22.06.2016
 16.11.2022
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 16.11.2022
 16.11.2022
 16.11.2022
@@ -4874,19 +4915,12 @@ Beschluss
 16.11.2022
 16.11.2022
 16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-19.12.2018
 16.11.2022
 16.11.2022
 
 Inkrafttreten
+01.09.2016
+01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -4909,6 +4943,13 @@ Inkrafttreten
 01.01.2023
 01.09.2016
 01.01.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.01.2023
 01.01.2023
 01.01.2023
@@ -4921,19 +4962,12 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.02.2019
 01.01.2023
 01.01.2023
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -4956,6 +4990,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -4970,17 +5011,10 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+16-045
+22-100
 22-100
 22-100
 22-100
@@ -5003,6 +5037,13 @@ BAG-Fundstelle
 22-100
 16-045
 22-100
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
+24-026
 22-100
 22-100
 22-100
@@ -5015,20 +5056,20 @@ BAG-Fundstelle
 22-100
 22-100
 22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-19-001
 22-100
 22-100
 
-436.111.1
+63
 Element
+Art. 53a
+Art. 53b
+Art. 53c
+Art. 53d
+Art. 53e
+Art. 53f
+Art. 54 Abs. 4
+Art. 55
+Art. 56
 Art. 56 Abs. 1
 Art. 57 Abs. 1
 Art. 57 Abs. 4
@@ -5038,6 +5079,7 @@ Art. 57c
 Art. 59
 Art. 59 Abs. 1
 Art. 59a
+Art. 59b
 Art. 61 Abs. 3
 Art. 61 Abs. 6
 Art. 62 Abs. 3, a
@@ -5064,6 +5106,198 @@ Art. 74 Abs. 2
 Art. 74 Abs. 3
 Art. 74a
 Art. 78 Abs. 2
+
+436.111.1
+Beschluss
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+19.12.2018
+16.11.2022
+16.11.2022
+22.06.2016
+22.06.2016
+19.12.2018
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+22.06.2016
+16.11.2022
+22.05.2024
+16.11.2022
+16.11.2022
+19.12.2018
+16.11.2022
+16.11.2022
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+16.11.2022
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+22.06.2016
+19.12.2018
+19.12.2018
+19.12.2018
+22.06.2016
+16.11.2022
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.02.2019
+01.01.2023
+01.01.2023
+01.09.2016
+01.09.2016
+01.02.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.09.2016
+01.01.2023
+01.08.2024
+01.01.2023
+01.01.2023
+01.02.2019
+01.01.2023
+01.01.2023
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.01.2023
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.09.2016
+01.02.2019
+01.02.2019
+01.02.2019
+01.09.2016
+01.01.2023
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+BAG-Fundstelle
+22-100
+22-100
+22-100
+22-100
+22-100
+22-100
+19-001
+22-100
+22-100
+16-045
+16-045
+19-001
+22-100
+22-100
+22-100
+22-100
+16-045
+22-100
+24-026
+22-100
+22-100
+19-001
+22-100
+22-100
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+22-100
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+16-045
+19-001
+19-001
+19-001
+16-045
+22-100
+
+436.111.1
+Element
 Titel 3.3.4a
 Art. 78a
 Art. 78b
@@ -5074,198 +5308,6 @@ Art. 83 Abs. 2
 Art. 83 Abs. 2
 Art. 83 Abs. 3
 Art. 83 Abs. 4
-
-62
-Beschluss
-22.06.2016
-22.06.2016
-19.12.2018
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-22.06.2016
-16.11.2022
-16.11.2022
-16.11.2022
-19.12.2018
-16.11.2022
-16.11.2022
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-16.11.2022
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-22.06.2016
-19.12.2018
-19.12.2018
-19.12.2018
-22.06.2016
-16.11.2022
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-16.11.2022
-19.12.2018
-19.12.2018
-
-Inkrafttreten
-01.09.2016
-01.09.2016
-01.02.2019
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.02.2019
-01.01.2023
-01.01.2023
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.01.2023
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.09.2016
-01.02.2019
-01.02.2019
-01.02.2019
-01.09.2016
-01.01.2023
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.08.2019
-01.02.2019
-01.01.2023
-01.02.2019
-01.02.2019
-
-Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-16-045
-16-045
-19-001
-22-100
-22-100
-22-100
-22-100
-16-045
-22-100
-22-100
-22-100
-19-001
-22-100
-22-100
-19-001
-19-001
-19-001
-19-001
-19-001
-19-001
-19-001
-22-100
-19-001
-19-001
-19-001
-19-001
-19-001
-19-001
-19-001
-16-045
-19-001
-19-001
-19-001
-16-045
-22-100
-19-001
-19-001
-19-001
-19-001
-19-001
-19-002
-19-001
-22-100
-19-001
-19-001
-
-63
-Element
 Titel 3.3.7.1a
 Art. 83a
 Art. 83b
@@ -5301,6 +5343,198 @@ Art. 94
 Art. 94 Abs. 3
 Art. 95
 Art. 95 Abs. 3
+
+64
+Beschluss
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+16.11.2022
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+16.11.2022
+19.12.2018
+16.11.2022
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+22.06.2016
+22.06.2016
+16.11.2022
+16.11.2022
+16.11.2022
+22.04.2020
+16.11.2022
+22.06.2016
+
+Inkrafttreten
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.08.2019
+01.02.2019
+01.01.2023
+01.02.2019
+01.02.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.02.2019
+01.08.2019
+01.08.2019
+01.01.2023
+01.02.2019
+01.01.2023
+01.02.2019
+01.08.2019
+01.08.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.08.2019
+01.02.2019
+01.08.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.09.2016
+01.09.2016
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.2020
+01.01.2023
+01.09.2016
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+19-001
+19-001
+19-001
+19-001
+19-001
+19-002
+19-001
+22-100
+19-001
+19-001
+19-002
+19-002
+19-002
+19-001
+19-002
+19-002
+22-100
+19-001
+22-100
+19-001
+19-002
+19-002
+19-001
+19-001
+19-001
+19-002
+19-001
+19-002
+22-100
+22-100
+22-100
+22-100
+22-100
+22-100
+22-100
+22-100
+22-100
+16-045
+16-045
+22-100
+22-100
+22-100
+20-038
+22-100
+16-045
+
+65
+Element
 Art. 96
 Art. 97
 Titel 3.5
@@ -5311,198 +5545,6 @@ Art. 100
 Art. 101
 Art. 102
 Art. 103
-
-436.111.1
-Beschluss
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-16.11.2022
-19.12.2018
-16.11.2022
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-22.06.2016
-22.06.2016
-16.11.2022
-16.11.2022
-16.11.2022
-22.04.2020
-16.11.2022
-22.06.2016
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-22.04.2020
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-
-Inkrafttreten
-01.08.2019
-01.08.2019
-01.08.2019
-01.02.2019
-01.08.2019
-01.08.2019
-01.01.2023
-01.02.2019
-01.01.2023
-01.02.2019
-01.08.2019
-01.08.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.08.2019
-01.02.2019
-01.08.2019
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.09.2016
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.07.2020
-01.01.2023
-01.09.2016
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.07.2020
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-BAG-Fundstelle
-19-002
-19-002
-19-002
-19-001
-19-002
-19-002
-22-100
-19-001
-22-100
-19-001
-19-002
-19-002
-19-001
-19-001
-19-001
-19-002
-19-001
-19-002
-22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-22-100
-16-045
-16-045
-22-100
-22-100
-22-100
-20-038
-22-100
-16-045
-22-100
-22-100
-22-100
-22-100
-22-100
-20-038
-22-100
-22-100
-22-100
-22-100
-
-436.111.1
-Element
 Art. 104
 Art. 105
 Art. 106
@@ -5517,6 +5559,7 @@ Art. 113 Abs. 1
 Art. 113 Abs. 3
 Art. 115 Abs. 2
 Art. 116
+Art. 116 Abs. 2
 Art. 116 Abs. 2
 Art. 118 Abs. 1
 Art. 118 Abs. 2
@@ -5537,20 +5580,19 @@ Art. 131 Abs. 5
 Art. 134
 Art. 134 Abs. 1
 Art. 134 Abs. 2
-Art. 134 Abs. 2a
-Art. 135 Abs. 1
-Art. 135 Abs. 5
-Art. 136
-Art. 136 Abs. 4, b
-Art. 137 Abs. 1
-Titel T1
-Art. T1-1
-Art. T1-2
-Art. T1-3
-Art. T1-3 Abs. 1
 
-64
+436.111.1
 Beschluss
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+22.04.2020
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
 16.11.2022
 16.11.2022
 16.11.2022
@@ -5566,6 +5608,7 @@ Beschluss
 16.11.2022
 16.11.2022
 16.11.2022
+22.05.2024
 22.04.2020
 22.04.2020
 16.11.2022
@@ -5584,20 +5627,19 @@ Beschluss
 22.04.2020
 16.11.2022
 16.11.2022
-16.11.2022
-16.11.2022
-22.04.2020
-22.04.2020
-22.04.2015
-16.11.2022
-22.04.2015
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
 16.11.2022
 
 Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -5613,6 +5655,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.08.2024
 01.07.2020
 01.07.2020
 01.01.2023
@@ -5631,17 +5674,6 @@ Inkrafttreten
 01.07.2020
 01.01.2023
 01.01.2023
-01.01.2023
-01.01.2023
-01.07.2020
-01.07.2020
-01.05.2015
-01.01.2023
-01.05.2015
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
 01.01.2023
 
 Änderung
@@ -5650,6 +5682,16 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -5662,6 +5704,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -5679,19 +5722,18 @@ geändert
 Titel geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
 
 BAG-Fundstelle
+22-100
+22-100
+22-100
+22-100
+22-100
+20-038
+22-100
+22-100
+22-100
+22-100
 22-100
 22-100
 22-100
@@ -5707,6 +5749,7 @@ BAG-Fundstelle
 22-100
 22-100
 22-100
+24-026
 20-038
 20-038
 22-100
@@ -5725,21 +5768,22 @@ BAG-Fundstelle
 20-038
 22-100
 22-100
-22-100
-22-100
-20-038
-20-038
-15-33
-22-100
-15-33
-16-045
-16-045
-16-045
-16-045
 22-100
 
-65
+436.111.1
 Element
+Art. 134 Abs. 2a
+Art. 135 Abs. 1
+Art. 135 Abs. 5
+Art. 136
+Art. 136 Abs. 4, b
+Art. 137 Abs. 1
+Art. 138 Abs. 1
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-3 Abs. 1
 Art. T1-4
 Titel T2
 Art. T2-1
@@ -5751,6 +5795,9 @@ Art. T4-2
 Art. T4-3
 Art. T4-4
 Art. T4-5
+Titel T5
+Art. T5-1
+Art. T5-2
 Titel A1
 Art. A1-1
 Art. A1-2
@@ -5771,23 +5818,21 @@ Art. A2-1 Abs. 1,
 c
 Art. A2-1 Abs. 1,
 c
-Art. A2-1 Abs. 1,
-d
-Art. A2-1 Abs. 1,
-d
-Art. A2-1 Abs. 1,
-e
-Art. A2-1 Abs. 1,
-e
-Art. A2-1 Abs. 1,
-e, 1.
-Art. A2-1 Abs. 1,
-e, 2.
-Art. A2-1 Abs. 1,
-e, 3.
 
-436.111.1
+66
 Beschluss
+16.11.2022
+22.04.2020
+22.04.2020
+22.04.2015
+16.11.2022
+22.04.2015
+22.05.2024
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+16.11.2022
 22.06.2016
 06.12.2017
 06.12.2017
@@ -5799,6 +5844,9 @@ Beschluss
 16.11.2022
 16.11.2022
 16.11.2022
+22.05.2024
+22.05.2024
+22.05.2024
 22.06.2016
 22.06.2016
 22.06.2016
@@ -5810,6 +5858,18 @@ Beschluss
 22.06.2016
 
 Inkrafttreten
+01.01.2023
+01.07.2020
+01.07.2020
+01.05.2015
+01.01.2023
+01.05.2015
+01.08.2024
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.01.2023
 01.09.2016
 01.02.2018
 01.02.2018
@@ -5821,6 +5881,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.08.2024
+01.08.2024
+01.08.2024
 01.09.2016
 01.09.2016
 01.09.2016
@@ -5832,6 +5895,21 @@ Inkrafttreten
 01.09.2016
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -5854,6 +5932,18 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+22-100
+20-038
+20-038
+15-33
+22-100
+15-33
+24-026
+16-045
+16-045
+16-045
+16-045
+22-100
 16-045
 18-005
 18-005
@@ -5865,6 +5955,9 @@ BAG-Fundstelle
 22-100
 22-100
 22-100
+24-026
+24-026
+24-026
 16-045
 16-045
 16-045
@@ -5915,64 +6008,22 @@ geändert
 
 22-100
 
-22.06.2016
-
-01.09.2016
-
-eingefügt
-
-16-045
-
-16.11.2022
-
-01.01.2023
-
-geändert
-
-22-100
-
-22.06.2016
-
-01.09.2016
-
-eingefügt
-
-16-045
-
-16.11.2022
-
-01.01.2023
-
-geändert
-
-22-100
-
-16.11.2022
-
-01.01.2023
-
-eingefügt
-
-22-100
-
-16.11.2022
-
-01.01.2023
-
-eingefügt
-
-22-100
-
-16.11.2022
-
-01.01.2023
-
-eingefügt
-
-22-100
-
-436.111.1
+67
 Element
+Art. A2-1 Abs. 1,
+d
+Art. A2-1 Abs. 1,
+d
+Art. A2-1 Abs. 1,
+e
+Art. A2-1 Abs. 1,
+e
+Art. A2-1 Abs. 1,
+e, 1.
+Art. A2-1 Abs. 1,
+e, 2.
+Art. A2-1 Abs. 1,
+e, 3.
 Art. A2-1 Abs. 1,
 e, 4.
 Art. A2-1 Abs. 1,
@@ -6005,6 +6056,198 @@ Art. A2-1 Abs. 1,
 3.
 Art. A2-1 Abs. 1,
 4.
+
+436.111.1
+Beschluss
+22.06.2016
+
+Inkrafttreten
+01.09.2016
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+16-045
+
+16.11.2022
+
+01.01.2023
+
+geändert
+
+22-100
+
+22.06.2016
+
+01.09.2016
+
+eingefügt
+
+16-045
+
+16.11.2022
+
+01.01.2023
+
+geändert
+
+22-100
+
+16.11.2022
+
+01.01.2023
+
+eingefügt
+
+22-100
+
+16.11.2022
+
+01.01.2023
+
+eingefügt
+
+22-100
+
+16.11.2022
+
+01.01.2023
+
+eingefügt
+
+22-100
+
+16.11.2022
+
+01.01.2023
+
+eingefügt
+
+22-100
+
+16.11.2022
+
+01.01.2023
+
+eingefügt
+
+22-100
+
+16.11.2022
+
+01.01.2023
+
+eingefügt
+
+22-100
+
+22.06.2016
+16.11.2022
+16.11.2022
+
+01.09.2016
+01.01.2023
+01.01.2023
+
+eingefügt
+geändert
+eingefügt
+
+16-045
+22-100
+22-100
+
+16.11.2022
+
+01.01.2023
+
+eingefügt
+
+22-100
+
+22.06.2016
+
+01.09.2016
+
+eingefügt
+
+16-045
+
+16.11.2022
+
+01.01.2023
+
+geändert
+
+22-100
+
+22.06.2016
+
+01.09.2016
+
+eingefügt
+
+16-045
+
+16.11.2022
+
+01.01.2023
+
+geändert
+
+22-100
+
+22.06.2016
+16.11.2022
+22.06.2016
+16.11.2022
+22.06.2016
+
+01.09.2016
+01.01.2023
+01.09.2016
+01.01.2023
+01.09.2016
+
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+
+16-045
+22-100
+16-045
+22-100
+16-045
+
+22.06.2016
+
+01.09.2016
+
+aufgehoben
+
+16-045
+
+22.06.2016
+
+01.09.2016
+
+aufgehoben
+
+16-045
+
+22.06.2016
+
+01.09.2016
+
+aufgehoben
+
+16-045
+
+436.111.1
+Element
 Art. A2-1 Abs. 1,
 5.
 Art. A2-1 Abs. 2
@@ -6019,145 +6262,17 @@ Art. A2-1 Abs. 2,
 b
 Art. A2-1 Abs. 3
 
-66
+68
 Beschluss
-16.11.2022
+22.06.2016
 
 Inkrafttreten
-01.01.2023
+01.09.2016
 
 Änderung
-eingefügt
+aufgehoben
 
 BAG-Fundstelle
-22-100
-
-16.11.2022
-
-01.01.2023
-
-eingefügt
-
-22-100
-
-16.11.2022
-
-01.01.2023
-
-eingefügt
-
-22-100
-
-22.06.2016
-16.11.2022
-16.11.2022
-
-01.09.2016
-01.01.2023
-01.01.2023
-
-eingefügt
-geändert
-eingefügt
-
-16-045
-22-100
-22-100
-
-16.11.2022
-
-01.01.2023
-
-eingefügt
-
-22-100
-
-22.06.2016
-
-01.09.2016
-
-eingefügt
-
-16-045
-
-16.11.2022
-
-01.01.2023
-
-geändert
-
-22-100
-
-22.06.2016
-
-01.09.2016
-
-eingefügt
-
-16-045
-
-16.11.2022
-
-01.01.2023
-
-geändert
-
-22-100
-
-22.06.2016
-16.11.2022
-22.06.2016
-16.11.2022
-22.06.2016
-
-01.09.2016
-01.01.2023
-01.09.2016
-01.01.2023
-01.09.2016
-
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-
-16-045
-22-100
-16-045
-22-100
-16-045
-
-22.06.2016
-
-01.09.2016
-
-aufgehoben
-
-16-045
-
-22.06.2016
-
-01.09.2016
-
-aufgehoben
-
-16-045
-
-22.06.2016
-
-01.09.2016
-
-aufgehoben
-
-16-045
-
-22.06.2016
-
-01.09.2016
-
-aufgehoben
-
 16-045
 
 22.06.2016
