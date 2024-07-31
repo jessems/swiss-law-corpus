@@ -1,577 +1,302 @@
 ---
 jurisdiction: "VS"
 number: "413.105"
-title: "Reglement über die Fachmaturität im Berufsfeld Pädagogik des Kantons Wallis"
+title: "Reglement des Kantons Wallis über die Fachmaturität im Berufsfeld Pädagogik"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/244653/de"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.105/versions/3399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19549"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.105
 
-Reglement
-über die Fachmaturität im Berufsfeld
-Pädagogik des Kantons Wallis
-vom 20.04.2011 (Stand 01.09.2013)
+Reglement<br>des Kantons Wallis über die Fachmaturität im Berufsfeld Pädagogik
+
+(RFMP)
+
+vom 20.11.2024 (Stand 01.08.2024)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
-1962;
-eingesehen das Reglement der EDK über die Anerkennung der Abschlüsse
-von Fachmittelschulen vom 12. Juni 2003;
-eingesehen das Reglement über die Fachmittelschulen vom 3. Juni 2008;
-eingesehen das Reglement der EDK über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni
-1999;
-eingesehen die Anerkennung von Seiten der EDK der Fachmittelschulen
-des Kantons Wallis vom 26. Juni 2009;
-auf Antrag des Departements für Erziehung, Kultur und Sport,
-beschliesst:
 
-1 Allgemeines
-Art. 1
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
 
-Geltungsbereich
+eingesehen das Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich vom 30. September 2011 (HFKG);
 
-Das vorliegende Reglement legt die Zulassungs- und Promotionsbestimmun-gen für die Fachmaturität im Berufsfeld Pädagogik (nachfolgend:
-FMBP) des Kantons Wallis fest.
-1
+eingesehen das Reglement der EDK über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018;
 
-Es enthält die Bestimmungen für die Organisation und den Ablauf des
-Jahres.
-2
+eingesehen die Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik, im Anhang zum Reglement der EDK über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018;
 
-Jede Bezeichnung der Person oder der Funktion gilt im vorliegenden Reglement unterschiedslos für Frau und Mann.
-3
+eingesehen das Reglement über die Fachmittelschulen vom 15. August 2021;
 
-* Änderungstabellen am Schluss des Erlasses
+eingesehen das Reglement der EDK über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019;
 
-1
+eingesehen die Verordnung über Aufnahme und Grundausbildung an der Pädagogischen Hochschule vom 14. August 2002 (VOPH);
 
-413.105
-Art. 2
+eingesehen die Anerkennung der EDK der Fachmittelschulen des Kantons Wallis vom 29. Juni 2021;
 
-Definitionen
+auf Antrag des für die Bildung zuständigen Departements,
 
-Das Jahr FMBP ist eine Studienrichtung des allgemeinen Mittelschulunterrichts.
-1
+verordnet[^1]:
 
-Art. 3
+# 1 Allgemeines
 
-Ziele
+###### Art. 1 Geltungsbereich
 
-Nach Abschluss des Jahres wird eine von der Erziehungsdirektorenkonferenz (EDK) anerkannte Fachmaturität ausgestellt.
-1
+<sup>1</sup> Das vorliegende Reglement legt die Zulassungs- und Promotionsbestimmungen für die Fachmaturität im Berufsfeld Pädagogik (nachfolgend: FMP) des Kantons Wallis fest.
 
-2
+<sup>2</sup> Es enthält die Bestimmungen für die Organisation und den Ablauf des Jahres.
 
-Lehrpläne, Programme und Arbeitsmethoden verfolgen drei Hauptziele:
+###### Art. 2 Definitionen
 
-a)
+<sup>1</sup> Das Jahr FMP ist eine Studienrichtung des allgemeinen Mittelschulunterrichts.
 
-b)
+###### Art. 3 Ziele
 
-c)
+<sup>1</sup> Das Jahr FMP ermöglicht den Erwerb eines Fachmaturitätszeugnisses im Berufsfeld Pädagogik, das von der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren (nachfolgend: EDK) anerkannt ist.
 
-sie ermöglichen den Schülern, zu den Aufnahmeverfahren einer
-Pädagogischen Hochschule (PH) in den Studienrichtungen Vorschulund Primarschulstufe zugelassen zu werden;
-sie vertiefen die Allgemeinbildung, befähigen zum Aufbau und zur Pflege zwischenmenschlicher Beziehungen und fördern Kreativität und
-Initiative;
-sie bereiten die Schüler durch Vertiefung der schulischen und beruflichen Kenntnisse auf die Ausbildung an einer PH vor.
+<sup>2</sup> Lehrpläne, Programme und Arbeitsmethoden verfolgen drei Hauptziele:
 
-Die FMBP lässt der Persönlichkeitsbildung besondere Aufmerksamkeit zukommen, indem sie die Selbst- und Sozialkompetenzen der Schüler stärkt.
-3
+- a) sie ermöglichen den Studierenden, zu den Aufnahmeverfahren einer Pädagogischen Hochschule (PH) in der Studienrichtung Primarschulstufe zugelassen zu werden;
+- b) sie vertiefen die Allgemeinbildung, befähigen zum Aufbau und zur Pflege zwischenmenschlicher Beziehungen und fördern Kreativität und Initiative;
+- c) sie bereiten die Studierenden durch Vertiefung der schulischen und beruflichen Kenntnisse auf die Ausbildung an einer PH vor.
 
-Art. 4
-1
+<sup>3</sup> Die FMP lässt der Persönlichkeitsbildung besondere Aufmerksamkeit zukommen, indem sie die Selbst- und Sozialkompetenzen der Studierenden stärkt.
 
-Der Staat Wallis erkennt die Fachmaturitäten FMBP folgender Schulen an:
+###### Art. 4 Anerkannte Schulen
 
-a)
-b)
-2
+<sup>1</sup> Der Staat Wallis erkennt die Fachmaturitätszeugnisse Pädagogik folgender Schulen an:
 
-Anerkannte Schulen
+- a) Oberwalliser Mittelschule St. Ursula, Brig-Glis;
+- b) Fach- und Handelsmittelschule Monthey.
 
-Oberwalliser Mittelschule St. Ursula, Brig-Glis;
-Fach- und Handelsmittelschule Monthey.
+<sup>2</sup> Diese Liste kann vom Staatsrat angepasst werden.
 
-Diese Liste kann vom Staatsrat angepasst werden.
+###### Art. 5 Unterrichtssprache
 
-2 Zulassung und Organisation der Ausbildung
-Art. 5
+<sup>1</sup> Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als Sprache I. Französisch bzw. Deutsch ist vorgeschriebene Sprache II.
 
-Zulassung
+###### Art. 6 Besuch des Unterrichts
 
-Die Zulassung zur FMBP ist den Inhabern eines Fachmittelschulausweises
-mit dem Schwerpunkt Pädagogik vorbehalten.
-1
+<sup>1</sup> Der Besuch des Unterrichts ist obligatorisch.
 
-2
+<sup>2</sup> Überschreiten die Absenzen eines Studierenden im Laufe des Jahres 20 Prozent der Unterrichtszeit in einem Fach oder der gesamten effektiven Stunden in allen Fächern, schlägt die Direktion nach Einholung der Meinung des Klassenrats der Dienststelle für Unterrichtswesen (nachstehend: Dienststelle) vor, dem Betroffenen kein Schulzeugnis auszustellen sowie die Promotion oder den Zugang zu den Abschlussprüfungen zu verweigern. Der endgültige Entscheid obliegt der Dienststelle.
 
-413.105
-Die Zulassung kann durch eine Aufnahmeprüfung eingeschränkt werden,
-falls die Anzahl Anmeldungen die verfügbaren Ausbildungsplätze übersteigt.
-Die Ausschreibung einer solchen Aufnahmeprüfung für Schüler der 3. FMS,
-die sich für die FMBP eingeschrieben haben, hat vor dem 31. März zu erfolgen. Die entsprechenden Bestimmungen werden in einer Weisung des Departements für Erziehung, Kultur und Sport (nachfolgend: Departement) festgehalten.
-2
+# 2 Organisation der Ausbildung
 
-Art. 6
+###### Art. 7 Organisation und Dauer der Ausbildung
 
-Organisation und Dauer der Ausbildung
+<sup>1</sup> Die FMP dauert ein Schuljahr und kann nach Erwerb eines FMS-Ausweises im Berufsfeld Pädagogik absolviert werden.
 
-Die FMBP dauert ein Schuljahr, unterteilt in zwei Semester und kann nach
-Erwerb eines FMS-Ausweises Schwerpunkt Pädagogik absolviert werden.
-1
+<sup>2</sup> Die FMP umfasst Kurse in 10 Fächern, die in Fächer mit Abschlussprüfung und Ergänzungsfächer unterteilt sind, sowie eine Fachmaturitätsarbeit.
 
-Art. 7
+###### Art. 8 Fächer mit Abschlussprüfung
 
-Unterrichtssprache
+<sup>1</sup> In folgenden Fächern werden Abschlussprüfungen abgelegt:
 
-Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als Sprache
-I. Französisch bzw. Deutsch ist vorgeschriebene Sprache II.
-1
+- a) Sprache I;
+- b) Sprache II;
+- c) Mathematik;
+- d) Naturwissenschaften (Biologie, Chemie, Physik);
+- e) Geistes- und Sozialwissenschaften (Geschichte, Geographie).
 
-Art. 8
+<sup>2</sup> Die Noten in den Fächern mit Abschlussprüfung werden auf ganze oder halbe Noten gerundet. Die Note 1 kann gegeben werden, wenn jegliche Antwort verweigert wird oder Betrug vorliegt.
 
-Fächer FMBP
+<sup>3</sup> In Fächern mit mündlicher und schriftlicher Prüfung zählt die schriftliche und mündliche Prüfung je zur Hälfte, mit Ausnahme der Naturwissenschaften, bei denen die Prüfungen zu je einem Drittel zählen.
 
-Sprache I; Sprache II; Mathematik; Naturwissenschaften (Biologie, Chemie, Physik); Geistes- und Sozialwissenschaften (Geschichte, Staatskunde,
-Geographie); Projektunterricht, Englisch; Bildnerisches Gestalten; Musik;
-Sport.
-1
+###### Art. 9 Ergänzungsfächer
 
-3 Fachmaturität
-Art. 9
+<sup>1</sup> Folgende Ergänzungsfächer werden während des gesamten Jahres FMP bewertet:
 
-Maturitätsprüfungen
+- a) Projektunterricht;
+- b) Englisch;
+- c) Bildnerisches Gestalten;
+- d) Musik;
+- e) Sport.
 
-Am Ende des Schuljahres werden für den Erwerb der FMBP Fachmaturitätsprüfungen durchgeführt.
-1
+<sup>2</sup> Die Noten in den Ergänzungsfächern werden für den Erwerb der FMP berücksichtigt.
 
-Art. 10
+<sup>3</sup> Das Resultat jeder schriftlichen und mündlichen Prüfung in den Ergänzungsfächern ist auf eine Dezimalstelle gerundet auszudrücken. Die Note 1 kann gegeben werden, wenn jegliche Antwort verweigert wird oder Betrug vorliegt.
 
-Tabelle
+<sup>4</sup> Die Jahresnote ist der nach dem üblichen System auf ganze oder halbe Noten gerundete Durchschnitt aller Noten des Jahres (z. B. von 4,75 bis 5,24 = 5,0; von 4,25 bis 4,74 = 4,5; von 3,75 bis 4,24 = 4,0).
 
-Das Resultat jeder schriftlichen und mündlichen Prüfung ist in folgenden
-Noten auszudrücken:
-1
+###### Art. 10 Fachmaturitätsarbeit
 
-a)
-b)
+<sup>1</sup> Die Fachmaturitätsarbeit wird im Berufsfeld Pädagogik gewählt. Sie wird als Bericht präsentiert und soll die Fähigkeiten des Studierenden unter Beweis stellen, grundlegende persönliche Überlegungen zu einem gewählten Thema zu formulieren. Die Arbeit muss schriftlich eingereicht und mündlich verteidigt werden.
 
-6; 5.5; 5; 4.5 und 4 für genügende Leistungen;
-3.5; 3, 2.5; 2; 1.5 und 1 für ungenügende Leistungen.
+<sup>2</sup> Die Fachmaturitätsarbeit wird in halben oder ganzen Noten bewertet.
 
-Die Note 1 kann gegeben werden, wenn jede Antwort verweigert wird, oder
-Betrug vorliegt.
-2
+<sup>3</sup> Die Durchführung und Bewertung der Fachmaturitätsarbeit ist Gegenstand einer Weisung des für die Bildung zuständigen Departements (nachfolgend: das Departement).
 
-3
+# 3 Zulassung
 
-413.105
-Art. 11
+###### Art. 11 Zulassung
 
-Durchschnitt
+<sup>1</sup> Die Zulassung zur FMP ist den Inhabern eines Fachmittelschulausweises (nachfolgend: FMS-Ausweis) im Berufsfeld Pädagogik vorbehalten.
 
-Die Jahresnotendurchschnitte werden auf den Hundertstel berechnet und
-anschliessend nach dem üblichen System auf Zehntel auf- oder abgerundet
-(z.B.: 5.29 = 5.3; 4.25 = 4.3; 3.54 = 3.5).
-1
+<sup>2</sup> Die Zulassung kann durch eine Aufnahmeprüfung eingeschränkt werden, falls die Anzahl Anmeldungen die verfügbaren Ausbildungsplätze übersteigt. Die Ausschreibung einer solchen Aufnahmeprüfung für Studierende des 3. Jahres der Fachmittelschule (nachfolgend: FMS), die sich für die FMP eingeschrieben haben, hat vor dem 31. März zu erfolgen.
 
-Zu den Jahresnotendurchschnitte der fünf folgenden Fächer: Sprache I,
-Sprache II, Mathematik, Naturwissenschaften und Geistes- und Sozialwissenschaften, welche gemäss Absatz 1 berechnet sind, werden die Noten der
-Abschlussprüfungen dazugerechnet. Für die Maturitätsnote wird der Durchschnitt auf die halbe oder ganze Note gerundet. *
-2
+<sup>3</sup> Die entsprechenden Bestimmungen werden in einer Weisung des für die Bildung zuständigen Departements festgehalten.
 
-Art. 12
+# 4 Fachmaturität
 
-Anforderungen
+###### Art. 12 Abschlussprüfungen
 
-Der Kandidat erhält die Fachmaturität FMBP, wenn er mindestens folgende
-Bedingungen erfüllt:
-1
+<sup>1</sup> Am Ende des Schuljahres werden für den Erwerb der FMP Abschlussprüfungen durchgeführt.
 
-a)
-b)
+###### Art. 13 Anforderungen
 
-ein Punktetotal das der Anzahl Fächer, wie sie in Artikel 8 aufgeführt
-sind, multipliziert mit vier entspricht, oder dieses Ergebnis übersteigt;
-ein Total von 24 Punkten in den folgenden Fächern: Sprache I, Sprache II, Mathematik, Naturwissenschaften, Geistes- und Sozialwissenschaften und Maturaarbeit, wobei in dieser Fächergruppe nicht mehr
-als zwei ungenügende Noten erzielt werden dürfen. Zusätzlich darf die
-Differenzsumme der Noten unter 4.0 nicht mehr als 1.0 betragen.
+<sup>1</sup> Der Studierende erhält die Fachmaturität FMP, wenn er mindestens folgende kumulativen Bedingungen erfüllt:
 
-Die Jahresnote und die Abschlussprüfungen in den Fächern, die eine Abschlussprüfung vorsehen, tragen für das Bestehen der FMBP im gleichen
-Verhältnis bei.
-2
+- a) ein Total von 24 Punkten in den unter Artikel 8 aufgeführten Fächern mit Abschlussprüfung und in der Fachmaturitätsarbeit;
+- b) nicht mehr als 2 ungenügende Noten in den Fächern mit Abschlussprüfung;
+- c) die Differenz der Noten unter 4,0 ist gesamthaft nicht grösser als einen Punkt;
+- d) die Note der Fachmaturitätsarbeit ist 4,0 oder höher;
+- e) eine Gesamtpunktzahl, die mindestens dem Vierfachen der Anzahl der in den Artikeln 8 und 9 genannten Fächer plus der Fachmaturitätsarbeit entspricht.
 
-Die Fachmaturität bleibt den Schülern verwehrt, wenn in irgendeinem Fach
-die Note 1 (1 bis 1.4) oder in zwei Fächern die Note 2 (1.5 bis 2.4) oder in einem Fach die Note 2 und in zwei Fächern die Note 3 (2.5 bis 3.4) oder in
-mehr als drei Fächern die Note 3 erzielt wird.
-3
+<sup>2</sup> Die Jahresnote und die Abschlussprüfungen in den Fächern, die eine Abschlussprüfung vorsehen, tragen zum Bestehen der FMP im gleichen Verhältnis bei.
 
-4 Fachmaturitätsprüfungen
-Art. 13
+# 5 Abschlussprüfungen
 
-Zulassungsbedingungen
+###### Art. 14 Zulassungsbedingungen
 
-Die Zulassung zur Prüfungssession der FMBP können einzig die Schüler
-beantragen, welche alle Kurse des Schuljahres besucht haben.
-1
+<sup>1</sup> Studierende der FMP müssen vor Beginn der Prüfungssession eine Fachmaturitätsarbeit, die mindestens mit der Note 4,0 bewertet wurde, eingereicht und verteidigt haben. Für die Fachmaturitätsarbeit gelten besondere Weisungen des Departements.
 
-Die Schüler der FMBP müssen zudem eine Fachmaturitätsarbeit eingereicht haben und mindestens die Note 4.0 erzielt haben. Die entsprechenden Bestimmungen werden in einer Weisung festgehalten.
-2
+###### Art. 15 Anmeldung
 
-4
+<sup>1</sup> Die Kandidaten müssen entsprechend den Weisungen des Departements bei ihrer Schulleitung hinterlegen:
 
-413.105
-Schüler, die ein vom Departement anerkanntes Sprachdiplom vorweisen
-können, welches mindestens dem Niveau B2 in der zweiten Sprache und/
-oder in Englisch entspricht, sind von den Sprachkursen und den entsprechenden Abschlussprüfungen befreit. Das erworbene Sprachdiplom wird gemäss den Weisungen des Departements in die Notenskala der Prüfungen
-umgerechnet.
-3
+- a) ein schriftliches Gesuch um Zulassung zur Prüfung gemäss dem offiziellen Anmeldeformular;
+- b) eine Bestätigung, dass sie die Einschreibegebühr bezahlt haben.
 
-Art. 14
+###### Art. 16 Aufsicht
 
-Abschlussprüfungen
+<sup>1</sup> Die Prüfungen finden grundsätzlich unter dem Vorsitz eines Vertreters der kantonalen Mittelschulkommission und unter Mitarbeit von Experten statt, die von den einzelnen Schulleitungen und vom Departement vorgeschlagen werden.
 
-Die Schlussnote für jedes Fach ergibt sich aus dem Durchschnitt der Prüfungsresultate und der Note des Schuljahres. In den Fächern, in denen
-schriftlich und mündlich geprüft wird, zählt die Jahresnote zur Hälfte und die
-schriftliche und mündliche Prüfung zu je einem Viertel.
-1
+<sup>2</sup> Das Departement legt in den Weisungen für die Abschlussprüfungen die Form und Art der Prüfungsarbeiten und die zulässigen Hilfsmittel fest.
 
-In den Fächern ohne Jahresprüfung zählt die Jahresnote als Maturitätsnote.
-2
+###### Art. 17 Organisation
 
-Es obliegt der Schuldirektion, die Kandidaten über die vorliegenden Bestimmungen schriftlich zu informieren.
-3
+<sup>1</sup> Die Durchführung und die Beaufsichtigung der Abschlussprüfungen obliegen der Direktion der entsprechenden Schule unter der Kontrolle des Departements.
 
-Art. 15
+<sup>2</sup> Die Abschlussprüfungen finden in der Regel am Ende des Schuljahres statt. Die Daten sind dem Departement zur Genehmigung zu unterbreiten.
 
-Anmeldung zur Prüfung
+<sup>3</sup> Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag der Schuldirektion ausserordentliche Prüfungen durchführen.
 
-Die Kandidaten müssen entsprechend den internen Weisungen des Departements bei ihrer Schulleitung hinterlegen:
-1
+###### Art. 18 Schriftliche und mündliche Prüfungen
 
-a)
-b)
+<sup>1</sup> Die in Artikel 8 Absatz 1 dieses Reglements vorgesehenen Abschlussprüfungen werden nach den folgenden Modalitäten bezüglich Dauer und Form organisiert:
 
-ein schriftliches Gesuch um Zulassung zur Prüfung gemäss dem offiziellen Anmeldeformular;
-eine Bestätigung, dass sie die Einschreibegebühr bezahlt haben.
+- a) Sprache I: eine schriftliche Prüfung von 180 Minuten und eine mündliche von 15 Minuten;
+- b) Sprache II: eine schriftliche Prüfung von 120 Minuten und eine mündliche von 15 Minuten;
+- c) Mathematik: eine schriftliche Prüfung von 120 Minuten und eine mündliche von 15 Minuten;
+- d) Naturwissenschaften:
+  -  Biologie: eine mündliche Prüfung von 15 Minuten,
+  -  Chemie: eine schriftliche Prüfung von 60 Minuten,
+  -  Physik: eine mündliche Prüfung von 15 Minuten;
+- e) Geistes- und Sozialwissenschaften:
+  -  Geschichte: eine mündliche Prüfung von 15 Minuten,
+  -  Geografie: eine schriftliche Prüfung von 60 Minuten.
 
-Art. 16
+###### Art. 19 Notengebung
 
-Prüfungsaufsicht
+<sup>1</sup> Die Noten der schriftlichen und mündlichen Prüfungen werden gemeinsam vom Examinator und dem Experten festgelegt.
 
-Die Prüfungen finden grundsätzlich unter dem Vorsitz eines Vertreters der
-kantonalen Mittelschulkommission und unter Mitarbeit von Experten statt,
-die von den einzelnen Schulleitungen vorgeschlagen werden und vom Departement genehmigt sind.
-1
+###### Art. 20 Anerkennung von Sprachdiplomen
 
-Die Prüfungen erfolgen in einer vom Departement festgelegten Form. Es
-gibt schriftliche und mündliche Examen.
-2
+<sup>1</sup> Studierende, die ein anerkanntes Sprachdiplom vorweisen können, das in der Sprache II mindestens dem Niveau B2 entspricht, sind von der Abschlussprüfung befreit.
 
-Das Departement soll sicherstellen, dass der Schwierigkeitsgrad und die
-Prüfungen der verschiedenen FMS; die eine FMBP anbieten, vergleichbar
-ist.
-3
+<sup>2</sup> Studierende, die ein anerkanntes Sprachdiplom vorweisen können, das in Englisch mindestens dem Niveau B2 entspricht, sind von den Kursen befreit.
 
-5
+<sup>3</sup> Die Beurteilung des Sprachdiploms wird gemäss den entsprechenden eidgenössischen Richtlinien, die eine Liste der anerkannten Diplome und eine Umrechnungstabelle bereitstellen, in die Notenskala der Prüfungen umgerechnet. Die erhaltene Note ersetzt die Note der Abschlussprüfung und/oder der Bewertungen, die während des Jahres FMP durchgeführt werden.
 
-413.105
-Art. 17
+###### Art. 21 Verzicht während der Prüfungen
 
-Durchführung der Prüfungen
+<sup>1</sup> Zieht sich ein Kandidat im Verlaufe der Prüfungen zurück, hat er nicht bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die das Departement entscheidet.
 
-Die Durchführung und die Beaufsichtigung der Prüfungen obliegen der Direktion der entsprechenden Schule unter der Kontrolle des Departements.
-1
+<sup>2</sup> Im Falle einer Krankheit oder eines Unfalls kann nur ein Arztzeugnis, das am selben Tag bei der zuständigen Schulleitung eingereicht wird, berücksichtigt werden.
 
-Die Fachmaturitätsprüfungen finden in der Regel am Ende des Schuljahres
-statt. Die Daten sind dem Departement zur Genehmigung zu unterbreiten.
-2
+###### Art. 22 Betrug
 
-Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag
-der Schuldirektion eine ausserordentliche Prüfungssession durchführen.
-3
+<sup>1</sup> Die Verwendung nicht bewilligter Hilfsmittel oder Betrug, welche das Einschreiten der Aufsichtsperson oder des Experten zur Folge haben, werden sanktioniert. Solange die Sanktion nicht verhängt ist, setzt der Kandidat die Prüfung fort.
 
-Art. 18 *
-1
+<sup>2</sup> In allen Fällen von Betrug hat die Aufsichtsperson oder der Experte einen schriftlichen Bericht an die Schulleitung zu richten. Diese leitet den Bericht, mit ihrem Strafantrag versehen, sofort an den Präsidenten der kantonalen Mittelschulkommission weiter. Diese legt die Strafe fest, die von der Note 1 bis zum Ausschluss von den Prüfungen oder dem Verlust des Anrechts auf das Zeugnis gehen kann.
 
-Schriftliche und mündliche Prüfungen
+<sup>3</sup> Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel werden den Kandidaten vor den Prüfungen ausdrücklich mitgeteilt.
 
-Die Prüfungen umfassen folgende Fächer:
+###### Art. 23 Anwesenheit von Drittpersonen
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Es sind nur folgende Personen berechtigt, den Prüfungen beizuwohnen: die Aufsichtspersonen, der Examinator, der Experte, der Schuldirektor, der Schulinspektor, die Vertreter des Departements und der EDK.
 
-e)
+###### Art. 24 Misserfolg
 
-Sprache I: eine schriftliche Prüfung von 180 Minuten und eine mündliche von 15 Minuten;
-Sprache II: eine schriftliche Prüfung von 120 Minuten und eine mündliche von 15 Minuten;
-Mathematik: eine schriftliche Prüfung von 120 Minuten und eine mündliche von 15 Minuten;
-Naturwissenschaften:
-1.
-Biologie: eine schriftliche Prüfung von 60 Minuten oder eine
-mündliche von 15 Minuten,
-2.
-Chemie: eine schriftliche Prüfung von 60 Minuten oder eine
-mündliche von 15 Minuten,
-3.
-Physik: eine schriftliche Prüfung von 60 Minuten oder eine mündliche von 15 Minuten;
-Geistes- und Sozialwissenschaften:
-1.
-Geschichte: eine schriftliche Prüfung von 60 Minuten oder eine
-mündliche von 15 Minuten,
-2.
-Geographie: eine schriftliche Prüfung von 60 Minuten oder eine
-mündliche von 15 Minuten.
+<sup>1</sup> Erfüllt ein Kandidat die Bedingungen nicht, kann er nur ein zweites Mal zu einer Prüfungssession zugelassen werden, die vor Beginn des akademischen Jahres der Pädagogischen Hochschule Wallis (nachfolgend: PH-VS) durchgeführt wird.
 
-Die Fachmittelschulen unterbreiten dem Departement einen Vorschlag für
-die Abschlussprüfungen in den Naturwissenschaften und den Geistes- und
-Sozialwissenschaften in einem ausgewogenen Verhältnis zwischen schriftlichen und mündlichen Prüfungen. Der Vorschlag muss vom Departement bewilligt werden.
-2
+<sup>2</sup> In den Fächern mit Abschlussprüfung, in denen er mindestens die Endnote 4,0 erzielt hat, wird er von der Wiederholung der Prüfung befreit. In diesem Fall werden die Noten übernommen und fliessen in die Berechnung der Punktzahl des zweiten Versuchs mit ein.
 
-Art. 19 *
+<sup>3</sup> Werden die Ergänzungsfächer nicht bestanden, muss der Kandidat in der zweiten Prüfungssession eine Prüfung in den nicht bestandenen Ergänzungsfächern ablegen. Er muss in der Prüfung mindestens die Note 4,0 erzielen.
 
-6
+<sup>4</sup> Eine Wiederholung des Jahres FMP ist nicht möglich.
 
-…
+###### Art. 25 Angaben auf dem Fachmaturitätsausweis
 
-413.105
-Art. 20
+<sup>1</sup> Die durch das Departement ausgehändigte Fachmaturität FMP beinhaltet folgende Angaben:
 
-Hilfsmittel
+- a) Name der Schule und des Kantons;
+- b) persönliche Angaben des Inhabers der Fachmaturität;
+- c) Angabe, welche die Fachmaturität in der ganzen Schweiz anerkennt;
+- d) Name des Berufsfeldes;
+- e) Validierung und Benotung der allgemeinbildenden Fächer;
+- f) Validierung und Benotung der berufsfeldbezogenen Fächer;
+- g) Validierung des Themas und Benotung der selbstständigen Arbeit;
+- h) Validierung und Benotung der Zusatzausbildung, die den Zugang zu den pädagogischen Hochschulen ermöglicht;
+- i) Thema und Benotung der Fachmaturitätsarbeit;
+- j) Unterschrift der Schuldirektion und des Departements;
+- k) Ort und Datum.
 
-Das Departement bestimmt die Hilfsmittel, die in den Prüfungen verwendet
-werden dürfen.
-1
+###### Art. 26 Auszug aus dem Notenprotokoll als Beilage zum Fachmaturitätszeugnis
 
-Art. 21
+<sup>1</sup> Der Auszug aus dem Notenprotokoll als Beilage zum Fachmaturitätszeugnis trägt den Namen des Studierenden und die Unterschrift des Schuldirektors. Es beinhaltet die erzielten Noten und Bewertungen.
 
-Verzicht während der Prüfungen
+# 6 Beschwerdeverfahren
 
-Zieht sich ein Kandidat im Verlaufe der Prüfungen zurück, hat er nicht bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die das Departement entscheidet.
-1
+###### Art. 27 Verfahren
 
-Arztzeugnisse werden nur dann in Betracht gezogen, wenn sie vor Beginn
-der Prüfungen abgegeben werden.
-2
+<sup>1</sup> Die bei der Anwendung dieses Reglements gefällten Entscheide sind den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom (VVRG) unterworfen.
 
-Art. 22
+###### Art. 28 Beschwerde
 
-Betrug
+<sup>1</sup> Gegen die Entscheide des Departements kann innert 30 Tagen nach deren Bekanntgabe oder, falls es sich um eine Zwischenverfügung handelt (Art. 41 Abs. 2 und 42 VVRG), innert 10 Tagen beim Staatsrat Beschwerde erhoben werden.
 
-Bei Benützung nicht bewilligter Hilfsmittel oder bei Betrug schreitet die Aufsichtsperson oder der Experte ein. Solange die Sanktion nicht verhängt ist,
-setzt der Kandidat die Prüfung fort.
-1
+<sup>2</sup> Gegenstand einer Beschwerde können vor allem Entscheide sein über:
 
-In allen Fällen von Betrug hat die Aufsichtsperson oder der Experte einen
-schriftlichen Bericht an die Schuldirektion zu richten. Diese leitet den Bericht,
-mit ihrem Strafantrag versehen, sofort an den Präsidenten der kantonalen
-Mittelschulkommission weiter. Diese legt die Strafe fest, die vom Ausschluss
-von den Prüfungen bis zum Verlust des Anrechts auf die Fachmaturität gehen kann.
-2
+- a) die Strafmassnahmen im Falle eines Betrugs;
+- b) die Verweigerung des Fachmaturitätsausweises (Misserfolg).
 
-Während der schriftlichen Prüfungen ist es den Kandidaten verboten, den
-Saal zu verlassen.
-3
+# 7 Schlussbestimmungen
 
-Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel
-werden vor den Prüfungen den Kandidaten ausdrücklich mitgeteilt.
-4
+###### Art. 29 Nicht vorgesehene Fälle
 
-Art. 23
+<sup>1</sup> Die Studierenden sind zusätzlich den Bestimmungen des allgemeinen Reglements über die Mittelschulen sowie den Weisungen des Departements unterworfen.
 
-Anwesenheit von Drittpersonen
+<sup>2</sup> Alle unvorhergesehenen Fälle fallen in die Zuständigkeit des Departements.
 
-Es sind nur folgende Personen berechtigt, den Prüfungen beizuwohnen:
-die Aufsichtspersonen, der Lehrer, der Experte, der Schuldirektor, der Schulinspektor, die Vertreter des Departements und der EDK.
-1
+###### Art. 30 Übergangsbestimmungen
 
-Art. 24
+<sup>1</sup> Studierende, die ihre Fachmaturität im Berufsfeld Pädagogik im Jahr 2023/2024 oder früher begonnen haben, bleiben dem Reglement über die Fachmaturität im Berufsfeld Pädagogik des Kantons Wallis vom 20. April 2011 unterstellt.
 
-Misserfolg
+CSW RO/AGS 2024-128
 
-Erfüllt ein Kandidat die Bedingungen nicht, kann er ein letztes Mal zur Prüfung zugelassen werden, nachdem er wiederum alle Kurse des Maturitätsjahrs besucht hat.
-1
+# Änderungstabelle - Nach Beschluss
 
-7
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 20.11.2024 | 01.08.2024 | Erlass | Erstfassung | RO/AGS 2024-128 |
 
-413.105
-Er wird vom Unterricht und den Prüfungen in jenen Fächern befreit, in denen er mindestens die Note 5 erhalten hat. In diesem Fall sind die Noten für
-die Berechnung der Punktzahl der zweiten Prüfung massgebend.
-2
+# Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 20.11.2024 | 01.08.2024 | Erstfassung | RO/AGS 2024-128 |
 
-Die Fachmaturitätsarbeit muss nicht wiederholt werden.
-
-4
-
-Bei der Wiederanmeldung zahlt der Kandidat die volle Einschreibegebühr.
-
-Art. 25
-
-Angaben auf dem Fachmaturitätsausweis
-
-Die durch das Departement ausgehändigte Fachmaturität FMBP beinhaltet
-folgende Angaben:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-Name der Schule und des Kantons, in dem die Schule ihren Standort
-hat;
-persönliche Angaben des Inhabers der Fachmaturität;
-Angabe, welche die Fachmaturität in der ganzen Schweiz anerkennt;
-Validierung und Benotung der allgemeinen Fächer und der berufsspezifischen Fächer, die beim Abschluss des FMS-Diploms erzielt wurde;
-Validierung des Themas und Benotung der persönlichen Arbeit;
-Validierung und Benotung der Zusatzausbildung, die den Zugang zu
-den pädagogischen Hochschulen ermöglicht;
-Thema und Benotung der Maturaarbeit;
-Unterschrift der Schuldirektion und der zuständigen kantonalen Behörde sowie;
-Ort und Datum.
-
-Art. 26
-
-Auszug aus dem Notenprotokoll als Beilage zum Fachmaturitätsausweis
-
-Der Auszug aus dem Notenprotokoll als Beilage zum Fachmaturitätsausweis trägt den Namen des Schülers und die Unterschrift des Schuldirektors.
-Es beinhaltet die Noten und Bewertungen, die gemäss Artikel 8 und 26 erzielt wurden.
-1
-
-8
-
-413.105
-5 Beschwerdeverfahren
-Art. 27
-
-Verfahren
-
-Die bei der Anwendung dieses Reglements gefällten Entscheide sind den
-Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG) unterworfen.
-1
-
-Art. 28
-
-Beschwerde
-
-Gegen die Entscheide des Departements kann innert 30 Tagen nach deren
-Bekanntgabe oder, falls es sich um eine Zwischenverfügung handelt (Art. 41
-Abs. 2 und Art. 42 VVRG), innert zehn Tagen beim Staatsrat Beschwerde
-erhoben werden.
-1
-
-2
-
-Gegenstand einer Beschwerde können vor allem Entscheide sein über:
-
-a)
-b)
-
-die Strafmassnahmen im Falle eines Betruges;
-die Verweigerung des Fachmaturitätsausweises (Misserfolg).
-
-6 Schlussbestimmungen
-Art. 29
-
-Nicht vorgesehene Fälle
-
-Die Schüler sind zusätzlich den Bestimmungen des allgemeinen Reglements über die Mittelschulen vom 17. Dezember 2003 sowie den Weisungen des Departements unterworfen.
-1
-
-2
-
-Alle unvorhersehbaren Fälle fallen in die Zuständigkeit des Departements.
-
-Art. 30
-
-Aufhebung und Inkrafttreten
-
-Das vorliegende Reglement hebt das Reglement über das Vorbereitungsjahr (Passerelle) für den Zugang zur Pädagogischen Hochschule Wallis vom
-17. Mai 2006 auf. Es tritt auf das Schuljahr 2011-2012 in Kraft.
-1
-
-9
-
-413.105
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-20.04.2011
-10.04.2013
-10.04.2013
-10.04.2013
-
-10
-
-Inkrafttreten
-01.09.2011
-01.09.2013
-01.09.2013
-01.09.2013
-
-Element
-Erlass
-Art. 11 Abs. 2
-Art. 18
-Art. 19
-
-Änderung
-Erstfassung
-eingefügt
-totalrevidiert
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 22/2011
-BO/Abl. 16/2013
-BO/Abl. 16/2013
-BO/Abl. 16/2013
-
-413.105
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 11 Abs. 2
-Art. 18
-Art. 19
-
-Beschluss
-20.04.2011
-10.04.2013
-10.04.2013
-10.04.2013
-
-Inkrafttreten
-01.09.2011
-01.09.2013
-01.09.2013
-01.09.2013
-
-Änderung
-Erstfassung
-eingefügt
-totalrevidiert
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 22/2011
-BO/Abl. 16/2013
-BO/Abl. 16/2013
-BO/Abl. 16/2013
-
-11
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
