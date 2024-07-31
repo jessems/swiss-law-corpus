@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230395/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/247987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf-layout"
 ---
@@ -44,7 +44,9 @@ beschliesst:
 In den Unterrichtszeiten gemäss § 1 sind:
 
 - a) bei Kindergartenlehrpersonen die für den Empfang und die Entlassung der Kinder,
-- b) bei Lehrpersonen an den Heilpädagogischen Tagesschulen die für die besondere Betreuung der Kinder benötigten Zeiten eingeschlossen.
+- b) bei Lehrpersonen an den Heilpädagogischen Tagesschulen die für die besondere Betreuung der Kinder
+
+benötigten Zeiten eingeschlossen.
 
 ###### § 3 Weitere Arbeitszeit
 
@@ -54,7 +56,7 @@ In den Unterrichtszeiten gemäss § 1 sind:
 
 ###### § 4[^6] Schulbetriebspool
 
-<sup>1</sup> Dem Schulträger steht für alle mit der Schule zusammenhängenden betrieblichen Aufgaben ein Schulbetriebspool zur Verfügung. Der Pool umfasst höchstens 1.7 Lektionen pro Klasse und pro Schulträger einen Sockel von vier Lektionen.
+<sup>1</sup> Dem Schulträger steht für alle mit der Schule zusammenhängenden betrieblichen Aufgaben ein Schulbetriebspool zur Verfügung. Der Pool umfasst höchstens 1.7 Lektionen pro Klasse und pro Schulträger einen Sockel von vier Lektionen. Schulträger, welche sowohl Schulen auf Primar- als auch Sekundarstufe I führen, haben Anrecht auf je einen Sockel für jede Stufe.
 
 <sup>2</sup> Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der Poolstunden für die Schule fest.
 
@@ -81,15 +83,19 @@ In den Unterrichtszeiten gemäss § 1 sind:
 
 <sup>1</sup> Dem Schulträger steht für alle Aufgaben der Schule im Zusammenhang mit dem Betrieb der ICT-Infrastruktur und der Unterstützung des Unterrichts im ICT-Bereich ein ICT-Pool zur Verfügung.
 
-<sup>2</sup> Die Aufgaben im Rahmen des ICT-Pools und die Poolstunden werden wie folgt festgelegt:
-
-- a) ICT-Leitung: 1 bis 4 Lektionen;
-- b) Pädagogischer ICT-Support: für die ersten 100 Schüler und für Schulen mit weniger als 100 Schülern ein Sockel von 1.5 Lektionen, pro weiteren Schüler ein Minimum von 0.005 Lektionen bis ein Maximum von 0.008 Lektionen;
-- c) Technischer ICT-Support: ein Sockel von 0.3 Lektionen pro Schulträger, zusätzlich pro Schüler ein Minimum von 0.0015 Lektionen bis ein Maximum von 0.003 Lektionen.
+<sup>2</sup> Der ICT-Pool umfasst höchstens 0.016 Lektionen pro Schulkind und pro Schulträger einen maximalen Sockel von sechs Lektionen. Schulträger, welche sowohl Schulen auf Primar- als auch Sekundarstufe I führen, haben Anrecht auf je einen Sockel für jede Stufe. Für den pädagogischen Support sind mindestens 0.005 Lektionen pro Schulkind und pro Schulträger ein Sockel von 1.5 Lektionen einzusetzen.
 
 <sup>3</sup> Der Bezirks- oder Gemeinderat legt auf Antrag des Schulrates die Zahl der Poolstunden für die Schule fest.
 
 <sup>4</sup> Die Poolstunden werden durch den Schulrat oder die Schulleitung den Lehrpersonen, die am Schulort ICT-Aufgaben übernehmen, zugeteilt.
+
+<sup>5</sup> Aufgaben im Rahmen des ICT-Pools sind:
+
+- a) ICT-Leitung;
+- b) Pädagogischer ICT-Support;
+- c) Technischer First-Level-Support.
+
+Der Second- und Third-Level-Support ist in der alleinigen Verantwortung der Schulträger und wird ausserhalb des ICT-Pools abgerechnet.
 
 ###### § 6 Teilzeitarbeit
 
@@ -184,9 +190,9 @@ Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes, kann
 
 <sup>2</sup> Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) des Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen.
 
-<sup>3</sup> Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche – insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
+<sup>3</sup> Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 
-<sup>4</sup> Langzeitstellvertretungen von über sechs Monaten können im Monatslohn entschädigt werden. Der Monatslohn beträgt[^1] ⁄[^12] des Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen. Alle finanziellen Ansprüche – insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
+<sup>4</sup> Langzeitstellvertretungen von über sechs Monaten können im Monatslohn entschädigt werden. Der Monatslohn beträgt 1/12 des Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 
 <sup>5</sup> Lehrpersonen ohne anerkannten Ausbildungsabschluss aber mit einer Ausbildungsbestätigung (ToR, Transcripts of Records) einer Pädagogischen Hochschule werden gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen mit Dienstjahranrechnung gemäss § 13 Abs. 1 Bst. c und d besoldet.
 
@@ -196,9 +202,9 @@ Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes, kann
 
 <sup>2</sup> Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen.
 
-<sup>3</sup> Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche – insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
+<sup>3</sup> Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 
-<sup>4</sup> Langzeitstellvertretungen von über sechs Monaten können im Monatslohn gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes entschädigt werden. Der Monatslohn beträgt in diesem Falle[^1] ⁄[^12] des Jahreslohns zuzüglich Sozialzulagen. Alle finanziellen Ansprüche – insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen – sind damit abgegolten.
+<sup>4</sup> Langzeitstellvertretungen von über sechs Monaten können im Monatslohn gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes entschädigt werden. Der Monatslohn beträgt in diesem Falle 1/12 des Jahreslohns zuzüglich Sozialzulagen. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 
 ###### § 17[^14] c) Vertrag
 
@@ -421,7 +427,7 @@ Abs. 1 und 2 werden aufgehoben.
 
 ###### § 38 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 bis 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 bis 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^34]
+<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 bis 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^34]
 
 <sup>2</sup> Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -437,58 +443,34 @@ Abs. 1 und 2 werden aufgehoben.
 
 Funktion:
 
-Lehrpersonen an der Sekundarstufe I, die
+Lehrpersonen an der Sekundarstufe I, die  als Fachlehrkraft in einem Fach  als Lehrkraft mit bestimmten Voraussetzungen (s. Ausbildung) unterrichten.
 
-- – als Fachlehrkraft in einem Fach
-- – als Fachgruppenlehrkraft mit bestimmten Voraussetzungen (s. Ausbildung)
-- – unterrichten.
-
-Ausbildung:
-
-- – Lehrpersonen mit einem Lehrdiplom für einen Fachbereich der Sekundarstufe I. Das Diplom kann an einer Universität, einer Fachhochschule oder einer anderen Ausbildungsstätte (z.B. ETS Magglingen, Konservatorium) im Vollzeitstudium oder berufsbegleitend erlangt werden
-- – Lehrpersonen mit einem Lehrdiplom für Hauswirtschaft und/oder Technisches Gestalten
-- – Lehrpersonen, die nicht über die erforderliche Ausbildung (Lehrdiplom für die Sekundarstufe I) verfügen, die aber vom Erziehungsrat (auf Grund bestimmter Umstände) eine definitive Lehrbewilligung erhalten haben.
+Ausbildung:  Lehrpersonen mit einem Lehrdiplom für die Sekundarstufe I in einem Fach. Das Diplom kann an einer Hochschule oder einer anderen Ausbildungsstätte (z.B. ESSM Magglingen, Konservatorium) im Vollzeitstudium oder berufsbegleitend erlangt werden  Lehrpersonen mit einem Lehrdiplom für Hauswirtschaft und/oder Technisches Gestalten  Lehrpersonen mit einem Ausbildungsabschluss für die Primarstufe  Lehrpersonen, die nicht über die erforderliche Ausbildung (Lehrdiplom für die Sekundarstufe I) verfügen, die aber vom Erziehungsrat anerkannt sind oder (auf Grund bestimmter Umstände) eine definitive Lehrbewilligung erhalten haben.
 
 # B. Richtpositionen zur Lohnklasse 2
 
-Funktion:
-
-- – Lehrpersonen an der Sekundarstufe I, die
-- – als Fachgruppenlehrkraft unterrichten.
+Funktion:  Lehrpersonen an der Sekundarstufe I.
 
 Ausbildung:
 
-Die Ausbildungsdauer beträgt mindestens drei Semester.
-
-- – Lehrpersonen mit mindestens zwei Fachlehrdiplomen
-- – Lehrpersonen mit einem Lehrdiplom als Fachgruppenlehrkraft für die Sekundarstufe I
-- – Lehrpersonen mit Hochschulabschluss (z.B. Lizentiat) aber ohne Höheres Lehramt
-- – Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Real- und/oder Werkschule vorweisen.
+Die Ausbildungsdauer beträgt mindestens drei Semester.  Lehrpersonen mit einem Lehrdiplom für die Sekundarstufe I  Lehrpersonen mit Universitätsabschluss (z. B. Lizentiat, Master) aber ohne Lehrdiplom für Maturitätsschulen (höheres Lehramt)  Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Real- und/oder Werkschule vorweisen.
 
 # C. Richtpositionen zur Lohnklasse 3
 
-Funktion:
-
-- – Lehrpersonen an der Sekundarstufe I, die
-- – als Fachgruppenlehrkraft unterrichten.
+Funktion:  Lehrpersonen an der Sekundarstufe I.
 
 Ausbildung:
 
-Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vier Semester in Vollzeitausbildung zu absolvieren.
+Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vier Semester in Vollzeitausbildung zu absolvieren.  Lehrpersonen mit einem Lehrdiplom für die Sekundarstufe I  Lehrpersonen mit einem Lehrdiplom für Maturitätsschulen (höheres Lehramt)  Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen. 
 
-- – Lehrpersonen mit mindestens zwei Fachlehrdiplomen
-- – Lehrpersonen mit einem Diplom als Fachgruppenlehrkraft für die Sekundarstufe I
-- – Lehrpersonen mit einem Lehrdiplom für die Mittelschule (höheres Lehramt)
-- – Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen.
-
-[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2014 (GS 24-17b), vom 1. Juli 2014 (Pensenpool, GS 24-50b), vom 30. Juni 2015 (GS 24-40), vom 25. Juni 2019 (GS 25-55) und vom 6. Dezember 2022 (PV, GS 26-94a).
+[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2014 (GS 24-17b), vom 1. Juli 2014 (Pensenpool, GS 24-50b), vom 30. Juni 2015 (GS 24-40), vom 25. Juni 2019 (GS 25-55), vom 6. Dezember 2022 (PV, GS 26-94a) und vom 4. Juli 2023 (GS 27-13).
 [^2]: SRSZ 612.110.
 [^3]: Neu eingefügt am 26. Juni 2012.
 [^4]: Neu eingefügt am 26. Juni 2012.
 [^5]: Überschrift in der Fassung vom 26. Juni 2012.
-[^6]: Abs. 1 und 4 in der Fassung vom 1. Juli 2014.
+[^6]: Abs. 4 in der Fassung vom 1. Juli 2014; Abs. 1 in der Fassung vom 4. Juli 2023.
 [^7]: Abs. 4 aufgehoben am 1. Juli 2014.
-[^8]: Neu eingefügt am 25. Juni 2019.
+[^8]: Neu eingefügt am 25. Juni 2019; Abs. 2 in der Fassung vom und Abs. 5 neu eingefügt am 4. Juli 2023.
 [^9]: Neu eingefügt am 14. Juni 2006; Abs. 3 in der Fassung vom 30. Juni 2015.
 [^10]: Neu eingefügt am 14. Juni 2006.
 [^11]: Fassung vom 6. Dezember 2022.
@@ -514,6 +496,6 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 [^31]: Bst. g in der Fassung vom 26. März 2013.
 [^32]: GS 15-591.
 [^33]: SRSZ 611.211.
-[^34]: Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2014 am 1. November 2014 (Abl 2014 2393), vom 1. Juli 2014 am 1. August 2015 (Abl 2014 1620), vom 30. Juni 2015 am 1. August 2015 (Abl 2015 1634), vom 25. Juni 2019 am 1. August 2019 (Abl 2019 1571) und vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) in Kraft getreten.
+[^34]: Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2014 am 1. November 2014 (Abl 2014 2393), vom 1. Juli 2014 am 1. August 2015 (Abl 2014 1620), vom 30. Juni 2015 am 1. August 2015 (Abl 2015 1634), vom 25. Juni 2019 am 1. August 2019 (Abl 2019 1571), vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) und vom 4. Juli 2023 am 1. August 2024 (Abl 2023 1538) in Kraft getreten.
 [^35]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 6. Dezember 2022.
 [^36]: Fassung vom 26. Juni 2012.
