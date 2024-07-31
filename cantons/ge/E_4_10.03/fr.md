@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.03"
 title: "Règlement fixant le tarif des frais en matière pénale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/219263/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/246937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31877"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 4 10.03: Règlement fixant le tarif des frais en matière pénale (RTFMP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2017
+Dernières modifications au 1er août 2024
 
 Règlement fixant le tarif des frais
 en matière pénale
@@ -98,11 +98,19 @@ citations, sauf-conduits
 j) demande de rapports ou de
 renseignements
 10 à 50 fr.
-k) délivrance d'une photo radar
-80 fr.(2)
-l) tableaux élaborés par les analystes
+k) tableaux élaborés par les analystes
+100 à 1 000 fr.(5)
 financiers
-100 à 1 000 fr.(2)
+l) détermination du taux d’alcool dans le
+cadre d’infractions à la circulation routière
+et lacustre ou fluviale au moyen d’un
+200 fr.(5)
+éthylomètre
+m) détermination du taux d’alcool dans le
+cadre d’infractions à la circulation routière
+et lacustre ou fluviale au moyen d’un
+100 fr.(5)
+éthylotest
 2 Pour les prestations recensées aux lettres a à e de l’alinéa 1, les autorités pénales peuvent exiger l'avance
 des frais, sauf envers les prévenus bénéficiant d'une défense d'office et les parties plaignantes bénéficiant de
 l'assistance judiciaire.
@@ -116,38 +124,37 @@ L'autorité pénale compétente en matière de contraventions peut prélever, ou
 a) prononcé d'une amende jusqu'à 39 fr.
 20 fr.
 b) prononcé d'une amende entre 40 fr. et
-40 fr.
 79 fr.
+40 fr.
 c) prononcé d'une amende entre 80 fr. et
-60 fr.
 149 fr.
+60 fr.
 d) prononcé d'une amende entre 150 fr. et
-299 fr.
 80 fr.
+299 fr.
 e) prononcé d'une amende entre 300 fr. et
-100 fr.
 499 fr.
-f) prononcé d'une amende à partir de
+100 fr.
+f) prononcé d'une amende à partir de 500 fr.
 150 fr.
-500 fr.
 g) rappel individuel ou global
 20 fr.
 h) administration des preuves et prononcé
 d'une décision postérieure à une
-100 fr.
 ordonnance pénale
+100 fr.
 i) ordonnance pénale de conversion
 100 fr.
 j) toute autre décision ou ordonnance, par
-page ou fraction de page
 10 fr.
+page ou fraction de page
 Art. 6
 Emoluments du Ministère public
 Le Ministère public peut prélever, outre les émoluments généraux, les émoluments suivants :
 a) irrecevabilité ou rejet d'une demande de
 récusation concernant un membre de la
-police
 100 à 1 000 fr.
+police
 b) ordonnance de classement
 100 à 2 000 fr.
 c) ordonnance pénale et décision
@@ -155,27 +162,30 @@ c) ordonnance pénale et décision
 postérieure à ordonnance pénale
 d) ordonnance de confiscation
 100 à 4 000 fr.
-e) toute autre ordonnance, rédaction d'une
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 4 10.03: Règlement fixant le tarif des frais en matière pénale (RTFMP)
+e)
+
+f)
+g)
+h)
+
+toute autre ordonnance, rédaction d'une
 commission rogatoire, d'un acte
 d'accusation ou d'une demande de
 mesures pour prévenu irresponsable,
 d'une demande au Tribunal des
 mesures de contrainte, d'actes et de
 mémoires de recours et d'appel, par
-10 fr.
 page ou fraction de page
-Source SILGENEVE PUBLIC, 2
-
-rsGE E 4 10.03: Règlement fixant le tarif des frais en matière pénale (RTFMP)
-f)
-g)
-h)
-
 acte d'accusation au Tribunal de police
 acte d'accusation au Tribunal
 correctionnel
 acte d'accusation au Tribunal criminel
 
+10 fr.
 100 à 500 fr.(2)
 500 à 2 500 fr.(2)
 1 000 à 5 000 fr.(2)
@@ -187,8 +197,8 @@ suivants :
 a) ordonnance en matière de détention
 50 à 500 fr.
 b) ordonnance concernant d'autres mesures
-50 à 2 000 fr.
 de contrainte
+50 à 2 000 fr.
 Art. 8
 Emoluments du Tribunal des mineurs
 Le Tribunal des mineurs peut prélever, outre les émoluments généraux, les émoluments suivants :
@@ -197,8 +207,8 @@ a) ordonnance indépendante
 b) décision indépendante
 80 à 800 fr.
 c) administration anticipée de preuves,
-50 à 2 000 fr.
 inspection
+50 à 2 000 fr.
 d) jugement
 100 à 1 000 fr.
 Art. 9
@@ -207,8 +217,8 @@ Emoluments du Tribunal de police
 a) ordonnance indépendante
 100 à 800 fr.
 b) administration anticipée de preuves,
-50 à 2 000 fr.
 inspection
+50 à 2 000 fr.
 c) jugement en procédure simplifiée
 100 à 2 000 fr.
 d) autre jugement
@@ -242,20 +252,25 @@ a) ordonnance indépendante
 100 à 800 fr.
 b) décision indépendante
 200 à 1 200 fr.
-c) administration anticipée de preuves,
-200 à 4 000 fr.
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 4 10.03: Règlement fixant le tarif des frais en matière pénale (RTFMP)
+c)
+d)
+
+administration anticipée de preuves,
 inspection
-d) jugement
+jugement
+
+200 à 4 000 fr.
 600 à 12 000 fr.
+
 Art. 12
 Emoluments du Tribunal d'application des peines et des mesures
 1 Le Tribunal d'application des peines et des mesures peut prélever, outre les émoluments généraux, les
 émoluments suivants :
 a) ordonnance indépendante
 50 à 2 000 fr.
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 4 10.03: Règlement fixant le tarif des frais en matière pénale (RTFMP)
 b) décision indépendante
 100 à 4 000 fr.
 c) jugement
@@ -271,8 +286,8 @@ b) irrecevabilité ou rejet d'une demande de
 récusation concernant un membre du
 Ministère public, de l'autorité pénale
 compétente en matière de contravention ou
-100 à 2 000 fr.
 du Tribunal pénal
+100 à 2 000 fr.
 c) décision sur recours
 100 à 20 000 fr.
 d) autre décision indépendante
@@ -289,8 +304,8 @@ a) ordonnance indépendante
 b) irrecevabilité ou rejet d'une demande de
 récusation concernant un membre de
 l'autorité de recours ou de la juridiction
-100 à 2 000 fr.
 d'appel
+100 à 2 000 fr.
 c) autre décision indépendante
 200 à 1 500 fr.
 d) administration anticipée de preuves,
@@ -317,6 +332,16 @@ d) laissez-passer pour transport d'un cadavre en
 Suisse
 e) exhumation de cadavre en vue de transfert
 en plus si constat de mise en bière
+
+500 fr.
+200 fr.
+200 fr.
+150 fr.
+300 fr.
+50 fr.
+Source SILGENEVE PUBLIC, 4
+
+rsGE E 4 10.03: Règlement fixant le tarif des frais en matière pénale (RTFMP)
 en plus si scellés
 en plus si laissez-passer
 f) apposition de scellés sur les urnes destinées à
@@ -325,12 +350,6 @@ g) autres constats, laissez-passer ou interventions
 
 Chapitre III
 
-500 fr.
-200 fr.
-200 fr.
-150 fr.
-300 fr.
-50 fr.
 50 fr.
 50 fr.
 
@@ -338,9 +357,6 @@ Chapitre III
 200 fr.
 
 Dispositions finales et transitoires
-Source SILGENEVE PUBLIC, 4
-
-rsGE E 4 10.03: Règlement fixant le tarif des frais en matière pénale (RTFMP)
 
 Art. 17
 Clause abrogatoire
@@ -369,6 +385,8 @@ n.t. : 5 phr. 1, 13/1
 constitutionnelle de la Cour de justice
 ACST/19/2015)
 4. n.t. : 5
+5. n. : 4/1l, 4/1m;
+a. : 4/1k (d. : 4/1l >> 4/1k)
 
 Date
 d'adoption
@@ -391,7 +409,9 @@ vigueur
 15.10.2015
 
 21.12.2016
+03.07.2024
 
 01.01.2017
+01.08.2024
 
 Source SILGENEVE PUBLIC, 5
