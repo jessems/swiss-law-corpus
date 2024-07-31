@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/802"
 title: "Ordonnance du DETEC du 24 novembre 2022 sur les aéronefs de catégories spéciales (OACS)"
 short: "OACS"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/802/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-802-20230101-fr-xml-4.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/802/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2022-802-20240801-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance du DETEC<br>sur les aéronefs de catégories spéciales
 
 (OACS)
 
-du 24 novembre 2022 (État le 1<sup>er</sup> janvier 2023)
+du 24 novembre 2022 (État le 1<sup>er</sup> août 2024)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
-vu les art. 4, al. 1, et 57, al. 1 et 2, de la loi du 21 décembre 1948 sur l’aviation (LA)[^1],<br>vu les art. 2*a*, al. 3, 21, 24, al. 1, et 125, al. 2, de l’ordonnance du 14 novembre 1973 sur l’aviation[^2],<br>en exécution du règlement (UE) 2018/1139[^3], du règlement d’exécution (UE) n<sup>o</sup> 923/2012[^4], du règlement délégué (UE) 2019/945[^5] et du règlement d’exécution (UE) 2019/947[^6],
+vu les art. 4, al. 1, et 57, al. 1 et 2, de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)[^1],<br>vu les art. 2*a*, al. 3, 21, 24, al. 1, et 125, al. 2, de l’ordonnance du 14 novembre 1973 sur l’aviation[^2],<br>en exécution du règlement (UE) 2018/1139[^3], du règlement d’exécution (UE) n<sup>o</sup> 923/2012[^4], du règlement délégué (UE) 2019/945[^5], du règlement d’exécution (UE) 2019/947[^6] et du règlement d’exécution (UE) 2021/664[^7],[^8]
 
 arrête:
 
@@ -58,7 +58,7 @@ Aucune autorisation de l’OFAC n’est requise pour des vols commerciaux effect
 
 ###### Art. 6 Renvoi aux règles SERA
 
-Les dispositions de l’annexe du règlement d’exécution (UE) n<sup>o</sup> 923/2012 auxquelles la présente ordonnance renvoie sont désignées par l’abréviation «SERA»[^7] suivie d’un chiffre.
+Les dispositions de l’annexe du règlement d’exécution (UE) n<sup>o</sup> 923/2012 auxquelles la présente ordonnance renvoie sont désignées par l’abréviation «SERA»[^9] suivie d’un chiffre.
 
 # Chapitre 2 Aéronefs avec occupants de catégories spéciales
 
@@ -89,10 +89,10 @@ On entend par planeurs de pente:
 
 Les personnes titulaires d’une licence étrangère permettant l’exercice d’une activité économique dans le pays de délivrance peuvent demander à l’organe désigné par l’OFAC de reconnaître leur licence pour pouvoir effectuer des vols d’instruction et des vols commerciaux avec passager en Suisse, lorsque l’un des accords suivants les y autorise:
 
-- a. l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (ALCP)[^8], annexe 3;
-- b. la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Echange (Convention AELE)[^9], annexe K.
+- a. l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (ALCP)[^10], annexe 3;
+- b. la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Echange (Convention AELE)[^11], annexe K.
 
-<sup>3</sup> Les prestataires de service détenant une licence émise au sein des pays parties à l’ALCP ou à la Convention AELE et permettant l’offre de l’activité économique «Instruction et vols commerciaux de planeurs de pente avec passager» s’annoncent à l’autorité compétente, conformément aux dispositions de la loi fédérale du 14 décembre 2012 portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications[^10].
+<sup>3</sup> Les prestataires de service détenant une licence émise au sein des pays parties à l’ALCP ou à la Convention AELE et permettant l’offre de l’activité économique «Instruction et vols commerciaux de planeurs de pente avec passager» s’annoncent à l’autorité compétente, conformément aux dispositions de la loi fédérale du 14 décembre 2012 portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications[^12].
 
 ###### Art. 10 Obligation de se munir de la licence
 
@@ -110,7 +110,7 @@ Lors de tout vol en planeur de pente, le titulaire doit se munir de sa licence.
 
 <sup>5</sup> Une autorisation de l’OFAC est requise pour le remorquage de planeurs de pente au moyen de treuils, de véhicules ou de bateaux à une hauteur de plus de 150 m au‑dessus du sol.
 
-<sup>6</sup> Pour le reste, les dispositions relatives aux planeurs qui figurent dans le règlement (UE) n<sup>o</sup> 923/2012 et l’ordonnance du DETEC du 20 mai 2015 concernant les règles de l’air applicables aux aéronefs[^11] sont applicables, sauf en ce qui concerne les prescriptions sur les hauteurs minimales de vol.
+<sup>6</sup> Pour le reste, les dispositions relatives aux planeurs qui figurent dans le règlement (UE) n<sup>o</sup> 923/2012 et l’ordonnance du DETEC du 20 mai 2015 concernant les règles de l’air applicables aux aéronefs[^13] sont applicables, sauf en ce qui concerne les prescriptions sur les hauteurs minimales de vol.
 
 ###### Art. 12 Restrictions de vol
 
@@ -141,7 +141,7 @@ Des exceptions à ces restrictions peuvent être autorisées dans la mesure où 
 
 ###### Art. 14 Dispositions spéciales pour les planeurs de pente à propulsion électrique
 
-<sup>1</sup> Les planeurs de pente à propulsion électrique doivent répondre aux exigences de navigabilité du 17 mars 2005 établies par l’autorité aéronautique allemande pour les avions ultra-légers dirigés par déplacement du centre de gravité de type ultra-léger à décollage au pas de course et ultra-léger pendulaire (Luftfahrtbundesamt, LBA: Lufttüchtigkeitsanforderungen für schwerkraftgesteuerte Ultraleichtflugzeuge der Bauart Fussstart-UL und Trike[^12]) ou à une version antérieure de ces exigences en vigueur au moment de la certification du type.
+<sup>1</sup> Les planeurs de pente à propulsion électrique doivent répondre aux exigences de navigabilité du 17 mars 2005 établies par l’autorité aéronautique allemande pour les avions ultra-légers dirigés par déplacement du centre de gravité de type ultra-léger à décollage au pas de course et ultra-léger pendulaire (Luftfahrtbundesamt, LBA: Lufttüchtigkeitsanforderungen für schwerkraftgesteuerte Ultraleichtflugzeuge der Bauart Fussstart-UL und Trike[^14]) ou à une version antérieure de ces exigences en vigueur au moment de la certification du type.
 
 <sup>2</sup> Ils ne sont autorisés à atterrir et à décoller que sur des champs d’aviation.
 
@@ -303,13 +303,42 @@ Des exceptions peuvent être autorisées aux restrictions suivantes:
   - 3. zone militaire: par le commandement des opérations, Centre de suivi de la situation de l’armée,
   - 4. postes de couplage (en surface) et des sous-stations du niveau de réseau 2 d’approvisionnement électrique: par les exploitants compétents,
   - 5. station de compression de Ruswil et station de mesures de Wallbach: par les exploitants compétents,
-  - 6. centrales nucléaires et dépôt intermédiaire de Würenlingen: par les détenteurs de l’autorisation de construire ou d’exploiter conformément à la loi du 21 mars 2003 sur l’énergie nucléaire[^13];
+  - 6. centrales nucléaires et dépôt intermédiaire de Würenlingen: par les détenteurs de l’autorisation de construire ou d’exploiter conformément à la loi du 21 mars 2003 sur l’énergie nucléaire[^15];
 - b.
   restrictions prévues à l’art. 28:
   - 1. à moins de 5 km ou à l’intérieur d’une zone géographique réduite d’un aérodrome: par le chef d’aérodrome pour les aérodromes sans services du contrôle de la circulation aérienne ou par l’organe du contrôle de la circulation aérienne, en accord avec le chef d’aérodrome, pour les aérodromes avec services du contrôle de la circulation aérienne,
   - 2. dans une CTR active: par l’organe du contrôle de la circulation aérienne;
 
 <sup>2</sup> Les exceptions aux restrictions prévues à l’art. 27, let. a, et à l’art. 28 ne peuvent être autorisées que lorsque la sécurité aérienne est assurée.
+
+## Section 3a[^16] Espaces aériens U-space
+
+###### Art. 29a Désignation des espaces aériens U-space
+
+Des espaces aériens U-space au sens du règlement d’exécution (UE) 2021/664 peuvent être désignés par l’OFAC par une procédure de modification de la structure de l’espace aérien.
+
+###### Art. 29b Conditions préalables aux activités
+
+L’OFAC autorise le prestataire de services U-space certifié à débuter ses activités s’il remplit les conditions suivantes:
+
+- a. il atteint les niveaux de performance de chaque espace aérien U-space spécifique dans lequel il opère;
+- b. il a la capacité d’échanger les données et informations pertinentes avec les autres prestataires de services U-space.
+
+###### Art. 29c Échange de données et interopérabilité des systèmes
+
+Tout prestataire de services U-space est tenu de contribuer à l’échange de données et à l’interopérabilité des systèmes.
+
+###### Art. 29d Accord entre prestataires de services U-space
+
+<sup>1</sup> Si plusieurs prestataires de services U-space exercent leurs activités dans un même espace aérien U-space, ils conviennent ensemble des modalités concernant les services U-space à fournir, dans le respect des prescriptions nationales et du règlement d’exécution (UE) 2021/664.
+
+<sup>2</sup> L’OFAC est invité à participer aux négociations. Si les prestataires de services U‑space ne parviennent pas à s’entendre dans un délai de trois mois, l’OFAC les conseille après les avoir entendus.
+
+###### Art. 29e Services d’informations communes
+
+<sup>1</sup> L’OFAC met à disposition les données énumérées à l’art. 5, par 1, du règlement d’exécution (UE) 2021/664 dans le cadre des services d’informations communes relatifs à chaque espace aérien U-space.
+
+<sup>2</sup> Skyguide met à disposition les données opérationnelles ainsi que les données relatives aux restrictions dynamiques de l’espace aérien U-space et fournit les services liés à l’espace aérien U-space énumérés à l’Annexe IV, ATS.OR.127, du règlement d’exécution (UE) 2017/373[^17].
 
 ## Section 4 Modèles réduits d’aéronefs
 
@@ -370,7 +399,11 @@ Des exceptions peuvent être autorisées aux règles d’exploitation suivantes:
 
 ###### Art. 34 Prescriptions cantonales
 
-Pour réduire les nuisances et le danger auquel les personnes et les biens sont exposés au sol, les cantons peuvent, en vertu de l’art. 51, al. 3, LA, édicter des prescriptions applicables aux aéronefs sans occupants d’un poids allant jusqu’à 25 kg.
+<sup>1</sup> Pour réduire les nuisances et le danger auquel les personnes et les biens sont exposés au sol, les cantons peuvent, en vertu de l’art. 51, al. 3, LA, édicter des prescriptions applicables aux aéronefs sans occupants d’un poids allant jusqu’à 25 kg.
+
+<sup>2</sup> Les cantons communiquent à l’OFAC les données relatives à ces prescriptions au format visé à l’art. 15, par. 3, du règlement d’exécution (UE) 2019/947.[^18]
+
+<sup>3</sup> L’OFAC publie les données.[^19]
 
 ###### Art. 35 Assurance responsabilité civile
 
@@ -386,9 +419,14 @@ La couverture de la responsabilité civile n’est pas nécessaire pour:
 
 <sup>3</sup> L’exploitant d’un aéronef de plus de 250 g doit se munir de l’attestation de l’assurance-responsabilité lors de l’utilisation de l’aéronef.
 
-###### Art. 36 Autorité compétente
+<sup>4</sup> La Confédération, les cantons et les communes ne sont pas tenus de conclure une assurance responsabilité civile.[^20]
 
-L’OFAC est responsable pour l’accomplissement des tâches prévues à l’art. 18 du règlement d’exécution (UE) 2019/947.
+###### Art. 36[^21] Autorité compétente
+
+L’OFAC est responsable de l’accomplissement des tâches prévues à:
+
+- a. l’art. 18 du règlement d’exécution (UE) 2019/947;
+- b. l’art. 18 du règlement d’exécution (UE) 2021/664.
 
 ###### Art. 37 Tâches des entités qualifiées
 
@@ -398,7 +436,8 @@ L’OFAC peut notamment déléguer les tâches suivantes aux entités qualifiée
 
 - a. examen des demandes tendant à l’obtention d’une autorisation d’exploitation conformément à l’art. 5 en relation avec l’art. 11 du règlement d’exécution (UE) 2019/947;
 - b. délivrance et modification des autorisations d’exploitation conformément à l’art. 12 du règlement d’exécution (UE) 2019/947;
-- c. exercice de la surveillance des exploitants conformément à l’art. 18, point h), i), du règlement d’exécution (UE) 2019/947.
+- c. exercice de la surveillance des exploitants conformément à l’art. 18, point h), i), du règlement d’exécution (UE) 2019/947;
+- d.[^22] organisation et offre de formations et d’examens pour le brevet d’aptitude de pilote à distance visé à l’annexe, partie A, point UAS.OPEN.030(2) du règlement d’exécution (UE) 2019/947 et pour le certificat d’aptitude théorique et l’attestation de réussite de la formation pratique visés à l’annexe, appendice 1, du règlement d’exécution (UE) 2019/947.
 
 <sup>2</sup> Les entités qualifiées sont placées sous la surveillance de l’OFAC.
 
@@ -414,16 +453,27 @@ Les documents suivants sont joints à la demande:
 - b. description des processus internes pertinents (gestion de la sécurité comprise);
 - c. extrait du registre du commerce.
 
+<sup>2bis</sup> L’entité qualifiée qui souhaite être active dans le domaine de la formation selon l’art. 37, al. 1, let. d, devra soumettre un programme de formation en plus des documents mentionnés à l’al. 2.[^23]
+
 <sup>3</sup> L’OFAC examine les documents remis; il accrédite l’entité qualifiée au cas par cas par voie de décision dans laquelle il inscrit les compétences de cette dernière et la durée de validité de l’accréditation.
 
-###### Art. 39 Conditions d’accréditation des entités qualifiées
+###### Art. 39[^24] Conditions d’accréditation des entités qualifiées
+
+<sup>1</sup>
 
 L’OFAC accrédite les entités qualifiées pour évaluer les autorisations d’exploitation en appliquant les critères suivants:
 
 - a. l’entité qualifiée doit posséder les compétences requises pour évaluer les demandes d’autorisation d’exploitation et employer du personnel dûment formé pour accomplir correctement les tâches;
 - b. conformément au premier point de l’annexe VI du règlement 2018/1139, l’entité qualifiée, son directeur et le personnel compétent doivent garantir que les demandes sont évaluées de manière impartiale et examinées en faisant preuve de la plus haute diligence;
-- c. l’entité qualifiée dispose d’un processus qui permet de suivre les évolutions sur le plan international des bases d’évaluation des demandes selon la méthode SORA[^14];
+- c. l’entité qualifiée dispose d’un processus qui permet de suivre les évolutions sur le plan international des bases d’évaluation des demandes selon la méthode SORA[^25];
 - d. l’entité qualifiée a conclu une assurance responsabilité civile destinée à couvrir d’éventuels sinistres.
+
+<sup>2</sup>
+
+Il accrédite les entités qualifiées pour dispenser des formations en appliquant les critères suivants:
+
+- a. l’entité qualifiée doit posséder du personnel dûment qualifié pour pouvoir proposer des formations aux pilotes à distance pour le type de formation concerné;
+- b. le programme de formation répond aux exigences du règlement d’exécution (UE) 2019/947.
 
 ###### Art. 40 Obligations de l’entité qualifiée
 
@@ -434,7 +484,8 @@ Suivant son domaine d’activité, l’entité qualifiée doit:
 - c. faire appel à l’AESA, aux autorités cantonales ou à d’autres services pertinents pour l’exploitation;
 - d. assurer la coordination avec l’OFAC;
 - e. traiter les informations et les données avec la diligence requise par les règles de protection des données et veiller à ce que les documents du requérant ne soient pas diffusés sans son assentiment;
-- f. traiter équitablement les requérants et offrir ses services de contrôle à des tarifs uniformes pour toute la Suisse.
+- f. traiter équitablement les requérants et offrir ses services de contrôle à des tarifs uniformes pour toute la Suisse;
+- g.[^26] établir les certificats et attestations, lorsqu’elle propose des formations.
 
 # Chapitre 4 Dispositions pénales
 
@@ -448,7 +499,7 @@ Suivant son domaine d’activité, l’entité qualifiée doit:
 
 ###### Art. 42 Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales[^15] est abrogée.
+L’ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales[^27] est abrogée.
 
 ###### Art. 43 Dispositions transitoires de la modification du 24 novembre 2022
 
@@ -495,16 +546,28 @@ Annexe
 
 [^1]: RS 748.0
 [^2]: RS 748.01
-[^3]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les R (UE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les R (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le R (CEE) no 3922/91 du Conseil, dans la version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999 (RS 0.748.127.192.68).
-[^4]: Règlement d’exécution (UE) no 923/2012 de la Commission du 26 septembre 2012 établissant les règles de l’air communes et des dispositions opérationnelles relatives aux services et procédures de navigation aérienne et modifiant le R d’ex (UE) no 1035/2011, ainsi que les R (CE) no 1265/2007, (CE) no 1794/2006, (CE) no 730/2006, (CE) no 1033/2006 et (UE) no 255/2010, dans la version qui lie la Suisse en vertu du ch. 5 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999 (RS 0.748.127.192.68).
+[^3]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, dans la version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999 (RS 0.748.127.192.68).
+[^4]: Règlement d’exécution (UE) no 923/2012 de la Commission du 26 septembre 2012 établissant les règles de l’air communes et des dispositions opérationnelles relatives aux services et procédures de navigation aérienne et modifiant le règlement d’exécution (UE) no 1035/2011, ainsi que les règlements (CE) no 1265/2007, (CE) no 1794/2006, (CE) no 730/2006, (CE) no 1033/2006 et (UE) no 255/2010, dans la version qui lie la Suisse en vertu du ch. 5 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999 (RS 0.748.127.192.68).
 [^5]: Règlement délégué (UE) 2019/945 de la Commission du 12 mars 2019 relatif aux systèmes d’aéronefs sans équipage à bord et aux exploitants, issus de pays tiers, de systèmes d’aéronefs sans équipage à bord, dans la version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999 (RS 0.748.127.192.68).
 [^6]: Règlement d’exécution (UE) 2019/947 de la Commission du 24 mai 2019 concernant les règles et procédures applicables à l’exploitation d’aéronefs sans équipage à bord, dans la version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999 (RS 0.748.127.192.68).
-[^7]: SERA = Standardised European Rules of the Air (règles de l’air européennes normalisées).
-[^8]: RS 0.142.112.681
-[^9]: RS 0.632.31
-[^10]: RS 935.01
-[^11]: RS 748.121.11
-[^12]: Les exigences de navigabilité peuvent être obtenues contre paiement auprès du Luftfahrt-Bundesamt (autorité allemande de l’aviation civile) ou auprès de l’éditeur mandaté par ce dernier via le site Internet www.lba.de > Gesetze und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
-[^13]: RS 732.1
-[^14]: Executive Director Decision 2019/021/R of 9 October 2019 issuing Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) No 2019/947, telle que modifiée en dernier lieu par l’Executive Director Decision 2020/022/R of 15 December 2020 issuing the following: Amendment 1 to the Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) 2019/947 and to the Annex (Part-UAS) thereto «AMC and GM to Commission Implementing Regulation (EU) 2019/947 – Issue 1, Amendment 1», «AMC and GM to Part‑UAS – Issue 1, Amendment 1» ED Decision 2020/022/R, en particulier l’AMC1 Article 11 Rules for conducting an operational risk assessment.
-[^15]: [RO 1994 3076; 2009 5399; 2011 1155 ch. I 8; 2014 2315; 2015 1643 annexe 2, 2193; 2016 2999; 2017 3737, 5067 ch III; 2018 3847 ch. II]
+[^7]: Règlement d’exécution (UE) 2021/664 de la Commission du 22 avril 2021 relatif à un cadre réglementaire pour l’U-space, dans la version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999 (RS 0.748.127.192.68).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^9]: SERA = Standardised European Rules of the Air (règles de l’air européennes normalisées).
+[^10]: RS 0.142.112.681
+[^11]: RS 0.632.31
+[^12]: RS 935.01
+[^13]: RS 748.121.11
+[^14]: Les exigences de navigabilité peuvent être obtenues contre paiement auprès du Luftfahrt-Bundesamt (autorité allemande de l’aviation civile) ou auprès de l’éditeur mandaté par ce dernier via le site Internet www.lba.de > Gesetze und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
+[^15]: RS 732.1
+[^16]: Introduite par le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^17]: Règlement d’exécution (UE) 2017/373 de la Commission du 1er mars 2017 établissant des exigences communes relatives aux prestataires de services de gestion du trafic aérien et de services de navigation aérienne ainsi que des autres fonctions de réseau de la gestion du trafic aérien, et à leur supervision, abrogeant le règlement (CE) no 482/2008, les règlements d’exécution (UE) no 1034/2011, (UE) no 1035/2011 et (UE) 2016/1377 et modifiant le règlement (UE) no 677/2011.
+[^18]: Introduit par le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^19]: Introduit par le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^20]: Introduit par le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^22]: Introduite par le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^23]: Introduit par le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^24]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^25]: Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) no 2019/947.
+[^26]: Introduite par le ch. I de l’O du DETEC du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 298).
+[^27]: [RO 1994 3076; 2009 5399; 2011 1155 ch. I 8; 2014 2315; 2015 1643 annexe 2, 2193; 2016 2999; 2017 3737, 5067 ch III; 2018 3847 ch. II]

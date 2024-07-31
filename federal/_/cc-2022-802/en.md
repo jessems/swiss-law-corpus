@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/802"
 title: "DETEC Ordinance of 24 November 2022 on Special Category Aircraft (OSCA)"
 short: "OSCA"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/802/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2022-802-20230101-en-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/802/20240801/en/xml/fedlex-data-admin-ch-eli-cc-2022-802-20240801-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,11 @@ DETEC Ordinance <br>on Special Category Aircraft
 
 (OSCA)
 
-of 24 November 2022 (Status as of 1 January 2023)
+of 24 November 2022 (Status as of 1 August 2024)
 
 Federal Department of the Environment, Transport, Energy and Communications (DETEC),
 
-on the basis of Articles 4 paragraph 1, 57 paragraphs 1 and 2 of the Federal Act of 21 December 1948[^1] on Aviation (AviA) and on Articles 2*a* paragraph 3, 21, 24 paragraph 1 and 125 paragraph 2 of the Ordinance of 14 November 1973[^2] on Aviation, and in implementation of Regulation (EU) 2018/1139[^3], Implementing Regulation (EU) No 923/2012[^4], Delegated Regulation (EU) 2019/945[^5] and Implementing Regulation (EU) 2019/947[^6],
+on the basis of Articles 4 paragraph 1, 57 paragraphs 1 and 2 of the Federal Act of 21 December 1948[^1] on Aviation (AviA) and on Articles 2*a* paragraph 3, 21, 24 paragraph 1 and 125 paragraph 2 of the Ordinance of 14 November 1973[^2] on Aviation (O-AviA), and in implementation of Regulation (EU) 2018/1139[^3], Implementing Regulation (EU) No 923/2012[^4], Delegated Regulation (EU) 2019/945[^5], Implementing Regulation (EU) 2019/947[^6], and Implementing Regulation (EU) 2021/664[^7],[^8]
 
 ordains:
 
@@ -60,7 +60,7 @@ No authorisation is required from the FOCA for commercial flights using aircraft
 
 ###### Art. 6 References to SERA
 
-The provisions of the Annex to Implementing Regulation (EU) No 923/2012 are referred to with the abbreviation «SERA»[^7] and the relevant number.
+The provisions of the Annex to Implementing Regulation (EU) No 923/2012 are referred to with the abbreviation «SERA»[^9] and the relevant number.
 
 # Chapter 2 Manned Special Category Aircraft
 
@@ -91,10 +91,10 @@ Hang gliders are:
 
 Holders of a foreign licence that entitles them to carry out an economic activity in the issuing State may apply to the agent designated by the FOCA to have the licence recognised in order that they may carry out training flights and commercial tandem flights in Switzerland, provided that one of the following treaties authorises them to do so:
 
-- a. the Agreement of 21 June 1999[^8] between the European Community and its member states, of the one part, and the Swiss Confederation, of the other, on the free movement of persons (AFMP), Annex 3;
-- b. the Convention of 4 January 1960[^9] on the establishment of the European Free Trade Association (EFTA Convention), Annex K.
+- a. the Agreement of 21 June 1999[^10] between the European Community and its member states, of the one part, and the Swiss Confederation, of the other, on the free movement of persons (AFMP), Annex 3;
+- b. the Convention of 4 January 1960[^11] on the establishment of the European Free Trade Association (EFTA Convention), Annex K.
 
-<sup>3</sup> Service providers with a licence giving them the right to pursue an economic activity in a Contracting State under the AFMP or the EFTA Convention (training and commercial hang glider flights with an accompanying person) shall notify the competent authority in accordance with the Federal Act of 14 December 2012[^10] on the Declaration Requirement and the Verification of Service Provider Qualifications in Regulated Professions.
+<sup>3</sup> Service providers with a licence giving them the right to pursue an economic activity in a Contracting State under the AFMP or the EFTA Convention (training and commercial hang glider flights with an accompanying person) shall notify the competent authority in accordance with the Federal Act of 14 December 2012[^12] on the Declaration Requirement and the Verification of Service Provider Qualifications in Regulated Professions.
 
 ###### Art. 10 Licence-carrying requirement
 
@@ -112,7 +112,7 @@ Pilots must carry their licence when flying a hang glider.
 
 <sup>5</sup> The towing of hang gliders using winches, vehicles or boats to an altitude exceeding 150 metres above the ground is subject to authorisation from the FOCA.
 
-<sup>6</sup> In addition, the regulations applicable to gliders in Regulation (EU) No 923/2012 and the DETEC Ordinance of 20 May 2015[^11] on Traffic Regulations for Aircraft apply, with the exception of the regulations on minimum altitude.
+<sup>6</sup> In addition, the regulations applicable to gliders in Regulation (EU) No 923/2012 and the DETEC Ordinance of 20 May 2015[^13] on Traffic Regulations for Aircraft apply, with the exception of the regulations on minimum altitude.
 
 ###### Art. 12 Flight restrictions
 
@@ -143,7 +143,7 @@ If safety is guaranteed, exceptions to these restrictions may be authorised:
 
 ###### Art. 14 Special provisions for hang gliders with electric motors
 
-<sup>1</sup> Hang gliders with electric motors must meet the airworthiness requirements of the German Federal Aviation Office (LBA) for gravity-controlled microlight aircraft of types foot-launch UL and trike in its version of 17 March 2005[^12] or an earlier version that was applicable at the time of type certification.
+<sup>1</sup> Hang gliders with electric motors must meet the airworthiness requirements of the German Federal Aviation Office (LBA) for gravity-controlled microlight aircraft of types foot-launch UL and trike in its version of 17 March 2005[^14] or an earlier version that was applicable at the time of type certification.
 
 <sup>2</sup> They may only take off from and land at aerodromes.
 
@@ -303,13 +303,42 @@ Exceptions to the following restrictions may be authorised:
   - 3. in military areas: by the Joint Operations Command, the situation monitoring unit of the armed forces,
   - 4. at (outdoor) switching stations or substations of grid level 2 of the power supply system: by the operators responsible,
   - 5. at the Ruswil compressor station and the Wallbach measuring station: by the operators responsible,
-  - 6. at the nuclear power plants and the Würenlingen interim storage facility: by the competent holders of construction or operating authorisation in accordance with the Nuclear Energy Act of 21 March 2003[^13];
+  - 6. at the nuclear power plants and the Würenlingen interim storage facility: by the competent holders of construction or operating authorisation in accordance with the Nuclear Energy Act of 21 March 2003[^15];
 - b.
   the requirements under Article 28:
   - 1. within a distance of 5km or a reduced geographical zone around an aerodrome: by the aerodrome manager at aerodromes without an air traffic control service, by the air traffic control unit in agreement with the aerodrome manager at aerodromes with an air traffic control service,
   - 2. in an active CTR: by the air traffic control unit.
 
 <sup>2</sup> Exceptions to the following restrictions under Article 27 letter a and Article 28 may only be authorised if flight safety is guaranteed.
+
+## Section 3a[^16] U-Space Airspaces
+
+###### Art. 29a Designation of U-space airspaces
+
+U-space airspaces as defined in Implementing Regulation (EU) 2021/664 may be designated by the FOCA through a procedure to amend the airspace structure.
+
+###### Art. 29b Conditions for beginning operations
+
+The FOCA will allow a certified U-space service provider to begin operations if it:
+
+- a. meets the level of performance required for each specific U-space airspace in which it will operate;
+- b. has the capability to exchange relevant data and information with other U-space service providers.
+
+###### Art. 29c Data exchange and system interoperability
+
+Every U-space service provider is required to contribute to data exchange and system interoperability.
+
+###### Art. 29d Agreement between U-space service providers
+
+<sup>1</sup> If two or more U-space service providers operate in the same U-space airspace, they shall jointly agree on the details of the U-space services to be provided, in accordance with national regulations and those of Implementing Regulation (EU) 2021/664.
+
+<sup>2</sup> The FOCA shall be involved in the negotiations. If the U-space service providers are unable to reach an agreement within three months, the FOCA shall advise them after a hearing.
+
+###### Art. 29e Common information services
+
+<sup>1</sup> The FOCA shall provide the data listed in Article 5 paragraph 1 of Implementing Regulation (EU) 2021/664 for each U‑space airspace as part of the common information services.
+
+<sup>2</sup> Skyguide shall provide the operational data and the data on the dynamic restrictions of the U-space airspace and shall provide the services related to the U-space airspace listed in point ATS.OR.127 of Annex IV of Implementing Regulation (EU) 2017/373[^17]*.*
 
 ## Section 4 Model Aircraft
 
@@ -370,7 +399,11 @@ Exceptions to the following operating regulations may be authorised:
 
 ###### Art. 34 Cantonal Regulations
 
-The cantons may issue regulations for unmanned aircraft weighing less than 25kg on the reduction of environmental pollution and on the risk to persons and property on the ground in accordance with Article 51 paragraph 3 AviA.
+<sup>1</sup> The cantons may issue regulations for unmanned aircraft weighing less than 25kg on the reduction of environmental pollution and on the risk to persons and property on the ground in accordance with Article 51 paragraph 3 AviA.
+
+<sup>2</sup> The cantons shall transmit the data relating to these regulations to the FOCA in the format specified in Article 15 paragraph 3 of Implementing Regulation (EU) 2019/947.[^18]
+
+<sup>3</sup> The FOCA shall publish the data.[^19]
 
 ###### Art. 35 Third-party liability insurance
 
@@ -386,9 +419,14 @@ Cover for third-party liability claims is not required for:
 
 <sup>3</sup> Keepers of aircraft weighing over 250g must carry evidence of third-party liability insurance when operating aircraft.
 
-###### Art. 36 Competent authority
+<sup>4</sup> The Confederation, cantons and communes are not required to take out liability insurance.[^20]
 
-The FOCA is responsible for compliance with the requirements set out in Article 18 of Implementing Regulation (EU) 2019/947.
+###### Art. 36[^21] Competent authority
+
+The FOCA is responsible for compliance with the requirements set out in:
+
+- a. Article 18 of Implementing Regulation (EU) 2019/947;
+- b. Article 18 of Implementing Regulation (EU) 2021/664.
 
 ###### Art. 37 Tasks of qualified entities
 
@@ -399,6 +437,7 @@ The FOCA may assign the following tasks to qualified entities in accordance with
 - a. evaluation of applications for operational authorisation in accordance with Article 5 in conjunction with Article 11 of Implementing Regulation (EU) 2019/947;
 - b. granting and amending of operational authorisation in accordance with Article 12 of Implementing Regulation (EU) 2019/947;
 - c. oversight of the operators in accordance with Article 18 letter h No 1 of Implementing Regulation (EU) 2019/947;
+- d.[^22] organising and providing training courses and examinations to obtain certificates of remote pilot competency in accordance with point UAS.OPEN.030(2) of Part A of the Annex to Implementing Regulation (EU) 2019/947 and certificates of theoretical knowledge and accreditations for completing the skill test in accordance with Appendix 1 to Implementing Regulation (EU) 2019/947.
 
 <sup>2</sup> The qualified entities are under the supervision of the FOCA.
 
@@ -414,16 +453,27 @@ The application must contain the following documents:
 - b. description of the relevant internal processes (including safety management);
 - c. commercial register extract.
 
+<sup>2bis</sup> The qualified entity that intends to operate in the field of training in accordance with Article 37 paragraph 1 letter d must in addition to the documents listed in paragraph 2 submit a training programme.[^23]
+
 <sup>3</sup> The FOCA shall assess the documents submitted; it shall accredit the qualified entity on a case-by-case basis by means of a ruling and define its competencies and the period of validity for the accreditation.
 
-###### Art. 39 Requirements for accreditation as a qualified entity
+###### Art. 39[^24] Requirements for accreditation as a qualified entity
+
+<sup>1</sup>
 
 The FOCA shall accredit qualified entities for the evaluation of operational authorisation based on the following criteria:
 
 - a. The qualified entity must possess the required competencies in the evaluation of applications for operational authorisation and have suitably trained staff to perform the tasks correctly.
 - b. The qualified entity, its management and the staff responsible must ensure independent evaluation of the applications in accordance with No 1 of Annex VI to Regulation 2018/1139 and evaluate the applications with the greatest possible care.
-- c. The qualified entity has a process for monitoring developments concerning the basis for evaluating applications based on the SORA method[^14] at international level.
+- c. The qualified entity has a process for monitoring developments concerning the basis for evaluating applications based on the SORA method[^25] at international level.
 - d. The qualified entity holds a third-party liability insurance policy to cover any claims that may arise.
+
+<sup>2</sup>
+
+It shall accredit qualified entities for the provision of training courses based on the following criteria:
+
+- a. The qualified entity must have personnel that are suitably qualified to provide remote pilots with the type of training in question.
+- b. The training programme must comply with the requirements of Implementing Regulation (EU) 2019/947.
 
 ###### Art. 40 Duties of the qualified entity
 
@@ -434,7 +484,8 @@ Depending on the tasks assigned, the qualified entity must:
 - c. consult with the EASA, cantonal authorities or other agencies that are relevant to operation;
 - d. ensure coordination with the FOCA;
 - e. treat information and processed data with the care required for data protection and ensure that the applicant’s documents are not passed on without their consent;
-- f. ensure the equal treatment of applicants and provide their evaluation activities throughout Switzerland at the same prices.
+- f. ensure the equal treatment of applicants and provide their evaluation activities throughout Switzerland at the same prices;
+- g.[^26] issue certificates and accreditations if it offers training courses.
 
 # Chapter 4 Criminal Provisions
 
@@ -448,7 +499,7 @@ Depending on the tasks assigned, the qualified entity must:
 
 ###### Art. 42 Repeal of other legislation
 
-The DETEC Ordinance of 24 November 1994[^15] on Special Category Aircraft is repealed.
+The DETEC Ordinance of 24 November 1994[^27] on Special Category Aircraft is repealed.
 
 ###### Art. 43 Transitional provisions to the amendment of 24 November 2022
 
@@ -495,16 +546,28 @@ Annex
 
 [^1]: SR 748.0
 [^2]: SR 748.01
-[^3]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 in the version currently binding on Switzerland in accordance with No 3 of the Annex to the Air Transport Agreement of 21 June 1999 (SR 0.748.127.192.68).
+[^3]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 in the version currently binding on Switzerland in accordance with No 3 of the Annex to the Agreement of 21 June 1999 between the Swiss Confederation and European Community on Air Transport (SR 0.748.127.192.68).
 [^4]: Commission Implementing Regulation (EU) No 923/2012 of 26 September 2012 laying down the common rules of the air and operational provisions regarding services and procedures in air navigation and amending Implementing Regulation (EU) No 1035/2011 and Regulations (EC) No 1265/2007, (EC) No 1794/2006, (EC) No 730/2006, (EC) No 1033/2006 and (EU) No 255/2010 in the version currently binding on Switzerland in accordance with No 5 of the Annex to the Air Transport Agreement of 21 June 1999 (SR 0.748.127.192.68).
 [^5]: Commission Delegated Regulation (EU) 2019/945 of 12 March 2019 on unmanned aircraft systems and on third-country operators of unmanned aircraft systems in the version currently binding on Switzerland in accordance with No 3 of the Annex to the Air Transport Agreement of 21 June 1999 (SR 0.748.127.192.68).
 [^6]: Commission Implementing Regulation (EU) 2019/947 of 24 May 2019 on the rules and procedures for the operation of unmanned aircraft in the version currently binding on Switzerland in accordance with No 3 of the Annex to the Air Transport Agreement of 21 June 1999 (SR 0.748.127.192.68).
-[^7]: SERA = Standardised European Rules of the Air.
-[^8]: SR 0.142.112.681
-[^9]: SR 0.632.31
-[^10]: SR 935.01
-[^11]: SR 748.121.11
-[^12]: The airworthiness requirements can be obtained for a fee from the German Federal Aviation Office or from the publisher acting on its behalf at www.lba.de > LBA/Aussenstellen > Gesetze und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
-[^13]: SR 732.1
-[^14]: Executive Director Decision 2019/021/R of 9 October 2019 issuing Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) No 2019/947, last amended by the Executive Director Decision 2020/022/R of 15 December 2020 issuing the following: Amendment 1 to the Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) 2019/947 and to the Annex (Part-UAS) thereto «AMC and GM to Commission Implementing Regulation (EU) 2019/947 – Issue 1, Amendment 1», «AMC and GM to Part-UAS – Issue 1, Amendment 1» ED Decision 2020/022/R, in particular AMC1 Article 11 Rules for conducting an operational risk assessment.
-[^15]: [AS 1994 3076; 2009 5399; 2011 1155 No I 8; 2014 2315; 2015 1643 Annexe 2, 2193; 2016 2999; 2017 5067 No III; 2018 3847 No II]
+[^7]: Commission Implementing Regulation (EU) 2021/664 of 22 April 2021 on a regulatory framework for the U-space, in the version currently binding on Switzerland in accordance with No 3 of the Annex to the Agreement of 21 June 1999 between the Swiss Confederation and European Community on Air Transport (SR 0.748.127.192.68).
+[^8]: Amended by No I of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^9]: SERA = Standardised European Rules of the Air.
+[^10]: SR 0.142.112.681
+[^11]: SR 0.632.31
+[^12]: SR 935.01
+[^13]: SR 748.121.11
+[^14]: The airworthiness requirements can be obtained for a fee from the German Federal Aviation Office or from the publisher acting on its behalf at www.lba.de > LBA/Aussenstellen > Gesetze und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
+[^15]: SR 732.1
+[^16]: Inserted by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^17]: Commission Implementing Regulation (EU) 2017/373 of 1 March 2017 laying down common requirements for providers of air traffic management/air navigation services and other air traffic management network functions and their oversight, repealing Regulation (EC) No 482/2008, Implementing Regulations (EU) No 1034/2011, (EU) No 1035/2011 and (EU) 2016/1377 and amending Regulation (EU) No 677/2011.
+[^18]: Inserted by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^19]: Inserted by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^20]: Inserted by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^21]: Amended by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^22]: Inserted by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^23]: Inserted by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^24]: Amended by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^25]: Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) No 2019/947.
+[^26]: Inserted by No 1 of the DETEC O of 14 June 2024, in force since 1 Aug. 2024 (AS 2024 298).
+[^27]: [AS 1994 3076; 2009 5399; 2011 1155 No I 8; 2014 2315; 2015 1643 Annex 2, 2193; 2016 2999; 2017 5067 No III; 2018 3847 No II]
