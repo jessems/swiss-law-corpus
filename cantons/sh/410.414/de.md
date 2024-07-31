@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.414"
 title: "Verordnung über die Weiterbildung der Lehrpersonen an der Kantonsschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.414/versions/1266/show_as_json"
+version: "2024-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.414/versions/1841/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14372"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Weiterbildung der Lehrpersonen an der Kantonsschule \*
 
-Vom 09.12.2003 (Stand 01.08.2020)
+Vom 09.12.2003 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Weiterbildung der Lehrpersonen der Kantonsschule. \*
 
-<sup>2</sup> Gestützt auf diese Verordnung wird für die Kantonsschule ein schulinternes Weiterbildungskonzept erstellt. \*
+<sup>2</sup> Gestützt auf diese Verordnung erlässt die Schulleitung für die Kantonsschule ein schulinternes Weiterbildungsreglement. \*
 
 <sup>3</sup> … \*
 
@@ -48,7 +48,7 @@ beschliesst:
 
 <sup>1</sup> Die Lehrpersonen sind zur Weiterbildung berechtigt und verpflichtet.
 
-<sup>2</sup> Die Weiterbildungspflicht ist im Weiterbildungskonzept festgehalten und soll bei einem Vollpensum in der Regel mindestens 12 Tage innerhalb von vier Jahren umfassen. Die Anrechenbarkeit verschiedener Weiterbildungsarten wird von der Schulleitung festgelegt.
+<sup>2</sup> Die Weiterbildungspflicht ist im Weiterbildungsreglement festgehalten und soll bei einem Vollpensum in der Regel mindestens 12 Tage innerhalb von vier Jahren umfassen. Die Anrechenbarkeit verschiedener Weiterbildungsarten wird von der Schulleitung festgelegt. \*
 
 <sup>3</sup> Die Lehrpersonen planen und dokumentieren ihre Weiterbildung im Team oder selbständig und sind der Schulleitung gegenüber verantwortlich.
 
@@ -72,10 +72,10 @@ beschliesst:
 
 - a) individuelle Weiterbildung
 - b) fachschaftsinterne Weiterbildung
-- c) schulinterne Vortragsreihe (SCHIVRE)
-- d) schulinterne Lehrerweiterbildung (SCHILW)
+- c) \* schulinterne Weiterbildung
+- d) \* …
 - e) kollegiale Unterrichtsbesuche (Tandem)
-- f) Weiterbildungsurlaub gemäss §§ 7 und 8
+- f) \* Weiterbildungsurlaub gemäss §§ 7 ff.
 
 # 4 Weiterbildungsurlaub
 
@@ -87,7 +87,7 @@ beschliesst:
 - b) Wissen über sich wandelnde Auffassungen im Bereich Lernen und Unterrichten
 - c) Erfahrungen in Wirtschaft, Arbeitswelt und Kultur
 - d) Persönlichkeitsbildung
-- e) Verhindern des Burnoutsyndroms
+- e) \* …
 
 ###### § 8 Antragstellung und Dauer
 
@@ -95,9 +95,13 @@ beschliesst:
 
 <sup>2</sup> Ausnahmsweise kann auf Antrag der Bezug des Urlaubs nach dem 20. Dienstjahr auf einmal (20 Schulwochen Dauer) bewilligt werden.
 
-<sup>3</sup> Die Schulleitung entscheidet über die Anträge im Rahmen des bewilligten Budgets. Insgesamt dürfen an der Kantonsschule höchstens drei bezahlte Weiterbildungsurlaube pro Jahr bewilligt werden. \*
+<sup>3</sup> Die Schulleitung entscheidet über die Anträge im Rahmen des bewilligten Budgets. \*
 
 <sup>4</sup> Allfällige Kurs-, Unterbringungs- und Reisekosten gehen zu Lasten der beurlaubten Lehrperson, sofern die Schulleitung nichts anderes beschliesst.
+
+###### § 8a \* Berichterstattung
+
+<sup>1</sup> Am Ende des Weiterbildungsurlaubs ist der Schulleitung ein schriftlicher Schlussbericht einzureichen.
 
 # 5 Finanzierung
 
@@ -124,6 +128,16 @@ beschliesst:
 <sup>3</sup> Die Entschädigung an den Besuch anderer Weiterbildungsveranstaltungen wird durch die Schulleitung geregelt.
 
 <sup>4</sup> Beim Besuch von nicht voll anrechenbaren Weiterbildungsveranstaltungen kann die Schulleitung die Kostenbeteiligung reduzieren.
+
+###### § 11a \* Bezahlter Urlaub
+
+<sup>1</sup> Für eine Weiterbildung kann ein bezahlter, lektionenweiser Urlaub im Umfang von einer Jahreslektion pro 15 ECTS und maximal sechs Jahreslektionen gewährt werden. Die Voraussetzungen dafür sind kumulativ:
+
+- a) eine unbefristete Anstellung als Lehrperson an der Kantonsschule
+- b) eine Lehrtätigkeit an der Kantonsschule seit mindestens zwei Jahren
+- c) ein konferenzpflichtiges Pensum während der gesamten Weiterbildung
+
+<sup>2</sup> Zwecks Gewährung von bezahltem Urlaub stehen insgesamt jährlich zwölf Jahreslektionen zur Verfügung. Die Zuteilung erfolgt auf Gesuch der Lehrperson durch die Schulleitung. Es besteht kein Rechtsanspruch auf bezahlten Urlaub.
 
 ###### § 12 \* …
 
@@ -154,6 +168,15 @@ Abl. 2003, S. 1765
 | 18.08.2020 | 01.08.2020 | § 1 Abs. 2 | geändert | Abl. 2020, S. 1371 |
 | 18.08.2020 | 01.08.2020 | § 1 Abs. 3 | aufgehoben | Abl. 2020, S. 1371 |
 | 18.08.2020 | 01.08.2020 | § 8 Abs. 3 | geändert | Abl. 2020, S. 1371 |
+| 04.06.2024 | 01.08.2024 | § 1 Abs. 2 | geändert | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 3 Abs. 2 | geändert | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 6 Abs. 1, c) | geändert | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 6 Abs. 1, d) | aufgehoben | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 6 Abs. 1, f) | geändert | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 7 Abs. 1, e) | aufgehoben | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 8 Abs. 3 | geändert | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 8a | eingefügt | Abl. 07.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 11a | eingefügt | Abl. 07.06.2024, S. 9 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -164,9 +187,18 @@ Abl. 2003, S. 1765
 | Ingress | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1448 |
 | § 1 Abs. 1 | 18.08.2020 | 01.08.2020 | geändert | Abl. 2020, S. 1371 |
 | § 1 Abs. 2 | 18.08.2020 | 01.08.2020 | geändert | Abl. 2020, S. 1371 |
+| § 1 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | Abl. 07.06.2024, S. 9 |
 | § 1 Abs. 3 | 18.08.2020 | 01.08.2020 | aufgehoben | Abl. 2020, S. 1371 |
+| § 3 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | Abl. 07.06.2024, S. 9 |
+| § 6 Abs. 1, c) | 04.06.2024 | 01.08.2024 | geändert | Abl. 07.06.2024, S. 9 |
+| § 6 Abs. 1, d) | 04.06.2024 | 01.08.2024 | aufgehoben | Abl. 07.06.2024, S. 9 |
+| § 6 Abs. 1, f) | 04.06.2024 | 01.08.2024 | geändert | Abl. 07.06.2024, S. 9 |
+| § 7 Abs. 1, e) | 04.06.2024 | 01.08.2024 | aufgehoben | Abl. 07.06.2024, S. 9 |
 | § 8 Abs. 1 | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1448 |
 | § 8 Abs. 3 | 18.08.2020 | 01.08.2020 | geändert | Abl. 2020, S. 1371 |
+| § 8 Abs. 3 | 04.06.2024 | 01.08.2024 | geändert | Abl. 07.06.2024, S. 9 |
+| § 8a | 04.06.2024 | 01.08.2024 | eingefügt | Abl. 07.06.2024, S. 9 |
+| § 11a | 04.06.2024 | 01.08.2024 | eingefügt | Abl. 07.06.2024, S. 9 |
 | § 12 | 25.10.2005 | 01.11.2005 | aufgehoben | Abl. 2005, S. 1448 |
 
 [^1]: Amtsblatt 2003, S. 1765.
