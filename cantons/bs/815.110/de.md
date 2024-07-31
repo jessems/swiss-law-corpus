@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien"
 lang: "de"
-version: "2023-12-07"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.110/versions/6075/show_as_json"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.110/versions/6118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamil
 
 (Kindertagesstätten- und Tagesfamilienverordnung, KTV)
 
-Vom 24. August 2021 (Stand 7. Dezember 2023)
+Vom 24. August 2021 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -44,7 +44,8 @@ beschliesst:
 <sup>1</sup> Die folgenden Begriffe werden im Rahmen dieser Verordnung gemäss den nachstehenden Definitionen verwendet:
 
 - a) «Leitungsperson» ist die verantwortliche Leiterin oder der verantwortliche Leiter einer Kindertagesstätte;
-- b) «Tagesmutter» oder «Tagesvater» ist die verantwortliche Betreuungsperson einer Tagesfamilie.
+- b) \* «Tagesmutter» oder «Tagesvater» ist die verantwortliche Betreuungsperson einer Tagesfamilie;
+- c) \* «Kindertagesstätten von Unternehmen» sind Kindertagesstätten, die ihre Betreuungsplätze vorrangig oder ausschliesslich für Kinder von Mitarbeitenden eines privaten oder öffentlichen Unternehmens bereitstellen.
 
 ###### § 4 Pflicht zur Zusammenarbeit
 
@@ -142,6 +143,8 @@ beschliesst:
 
 <sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen sind verpflichtet, Kinder, die von der zuständigen Beratungs- und Vermittlungsstelle vermittelt werden, innerhalb von drei Monaten aufzunehmen.
 
+<sup>2</sup> Kindertagesstätten von Unternehmen sind von der Aufnahmepflicht befreit. Werden sie nicht vom Unternehmen selber, sondern von einer externen Trägerschaft in dessen Auftrag geführt, müssen sie nachweisen können, dass der Bedarf an Betreuungsplätzen für Kinder von Mitarbeitenden einer Aufnahme entgegensteht. \*
+
 ###### § 17 Mindestöffnungszeiten
 
 <sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen bieten eine Betreuung an mindestens fünf Tagen pro Woche und während mindestens zwölf Stunden pro Tag an.
@@ -154,15 +157,11 @@ beschliesst:
 
 <sup>3</sup> Für Geschwister kann ein Rabatt gewährt werden.
 
-###### § 19 Praktika vor der Berufslehre
+###### § 19 \* …
 
-<sup>1</sup> Für Praktika vor der Berufslehre gelten folgende Voraussetzungen:
+###### § 19a \* Entlöhnung des Betreuungspersonals
 
-- a) das Praktikum dauert maximal 12 Monate;
-- b) es dürfen nur so viele Praktikumsstellen besetzt werden, wie Lehrstellen in der Einrichtung oder Trägerschaft vorhanden sind und
-- c) das Praktikum weist einen Ausbildungscharakter auf.
-
-<sup>2</sup> Sind diese Voraussetzungen erfüllt, wird die Stelle im Betreuungsschlüssel als Praktikumsstelle angerechnet.
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen entlöhnen das Betreuungspersonal in der Bandbreite der massgeblichen Lohnklassen und berücksichtigen dabei die Berufserfahrung.
 
 ###### § 20 Betreuung von Kindern mit besonderem Betreuungsbedarf
 
@@ -339,12 +338,22 @@ KB 28.08.2021
 | 24.08.2021 | 01.01.2022 | Erlass | Erstfassung | KB 28.08.2021 |
 | 28.11.2023 | 07.12.2023 | § 24a | eingefügt | KB 02.12.2023 |
 | 28.11.2023 | 07.12.2023 | § 38 | eingefügt | KB 02.12.2023 |
+| 16.01.2024 | 01.08.2024 | § 3 Abs. 1, lit. b) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 3 Abs. 1, lit. c) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 16 Abs. 2 | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 19 | aufgehoben | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 19a | eingefügt | KB 20.01.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.08.2021 | 01.01.2022 | Erstfassung | KB 28.08.2021 |
+| § 3 Abs. 1, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 3 Abs. 1, lit. c) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 16 Abs. 2 | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 19 | 16.01.2024 | 01.08.2024 | aufgehoben | KB 20.01.2024 |
+| § 19a | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
 | § 24a | 28.11.2023 | 07.12.2023 | eingefügt | KB 02.12.2023 |
 | § 38 | 28.11.2023 | 07.12.2023 | eingefügt | KB 02.12.2023 |
 
