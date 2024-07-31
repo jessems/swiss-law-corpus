@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend Tagesbetreuung von Kindern"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/6064/show_as_json"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/6142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend Tagesbetreuung von Kindern
 
 (Tagesbetreuungsgesetz, TBG)
 
-Vom 8. Mai 2019 (Stand 1. Januar 2023)
+Vom 8. Mai 2019 (Stand 1. August 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -39,7 +39,7 @@ beschliesst:
 <sup>1</sup> Die folgenden Begriffe werden im Rahmen dieses Gesetzes gemäss den nachstehenden Definitionen verwendet:
 
 - a) «Eltern» sind die Erziehungsberechtigten von Kindern;
-- b) «Betreuungsbeiträge» sind individuelle, aufgrund der Einkommens- und Vermögensverhältnisse der Eltern berechnete Beiträge des Kantons und der Gemeinden an die Tagesbetreuung in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen;
+- b) \* «Betreuungsbeiträge» sind Beiträge des Kantons und der Gemeinden an die Tagesbetreuung in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen;
 - c) «Kindertagesstätten» sind Einrichtungen, in denen Kinder regelmässig tagsüber durch qualifizierte Fachpersonen und in geeigneten Räumlichkeiten betreut werden;
 - d) «Tagesfamilien» sind Familien, in denen Kinder gegen Entgelt und regelmässig in geeigneten Räumlichkeiten betreut werden;
 - e) «Tagesfamilienorganisationen» sind Trägerschaften, die Tagesfamilien suchen, deren Eignung abklären, vermitteln, begleiten und für die Abwicklung der administrativen und finanziellen Belange sorgen;
@@ -99,7 +99,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat legt die Höhe der Betreuungsbeiträge fest.
 
-<sup>2</sup> Er sieht höhere Beiträge für Säuglinge, Kinder mit besonderem Betreuungsbedarf, Kinder mit Bedarf an früher Deutschförderung und Geschwister vor.
+<sup>1<sup>bis</sup></sup> Er sieht einen Mindestbeitrag vor, der allen Eltern von Kindern mit Wohnsitz im Kanton Basel-Stadt gewährt wird. \*
+
+<sup>2</sup> Er sieht höhere Beiträge für Säuglinge, Kinder mit besonderem Betreuungsbedarf, Kinder mit Bedarf an früher Deutschförderung und Geschwister vor. Ab dem dritten Kind entsprechen die Betreuungsbeiträge den Modellkosten. \*
 
 <sup>3</sup> Das zuständige Departement und die Gemeinden gewähren für spezielle Betreuungszeiten sowie befristet für Härtefälle zusätzliche Beiträge.
 
@@ -146,11 +148,13 @@ beschliesst:
 - c) eine Betreuung an fünf Tagen pro Woche bei maximal vier Wochen Betriebsferien pro Jahr anbieten;
 - d) in der Regel über mindestens zehn Betreuungsplätze verfügen;
 - e) im Rahmen ihrer Möglichkeiten Ausbildungsplätze anbieten;
-- f) ein angemessenes Verhältnis zwischen Praktikums- und Ausbildungsplätzen aufweisen;
-- g) die branchenüblichen Anstellungsbedingungen einhalten;
+- f) \* …
+- g) \* die branchenüblichen Anstellungsbedingungen einhalten, wobei sich die Entlöhnung des Betreuungspersonals nach den massgeblichen Lohnklassen für das Betreuungspersonal der Tagesstrukturen der Volksschulen zu richten hat;
 - h) \* Kinder mindestens während der Hälfte der anwesenden Zeit in deutscher Sprache betreuen;
 - i) \* ihren Betrieb langfristig finanzieren können und
 - j) \* einen nach § 18a gewährten Teuerungsausgleich ihren Mitarbeitenden weitergeben.
+
+<sup>1<sup>bis</sup></sup> Kindertagesstätten von Unternehmen können bei Bedarf die Aufnahme auf Kinder von Mitarbeitenden des Unternehmens beschränken. \*
 
 <sup>2</sup> Sie hat im Rahmen der Bewilligung in geeigneter Form nachzuweisen, dass sie diese Anforderungen erfüllt.
 
@@ -282,15 +286,27 @@ KB 11.05.2019
 | 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. i) | geändert | KB 23.09.2023 |
 | 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. j) | eingefügt | KB 23.09.2023 |
 | 20.09.2023 | 01.01.2023 | § 18a | eingefügt | KB 23.09.2023 |
+| 18.10.2023 | 01.08.2024 | § 2 Abs. 1, lit. b) | geändert | KB 11.11.2023 |
+| 18.10.2023 | 01.08.2024 | § 8 Abs. 1<sup>bis</sup> | eingefügt | KB 11.11.2023 |
+| 18.10.2023 | 01.08.2024 | § 8 Abs. 2 | geändert | KB 11.11.2023 |
+| 18.10.2023 | 01.08.2024 | § 13 Abs. 1, lit. f) | aufgehoben | KB 11.11.2023 |
+| 18.10.2023 | 01.08.2024 | § 13 Abs. 1, lit. g) | geändert | KB 11.11.2023 |
+| 18.10.2023 | 01.08.2024 | § 13 Abs. 1<sup>bis</sup> | eingefügt | KB 11.11.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.05.2019 | 01.01.2022 | Erstfassung | KB 11.05.2019 |
+| § 2 Abs. 1, lit. b) | 18.10.2023 | 01.08.2024 | geändert | KB 11.11.2023 |
+| § 8 Abs. 1<sup>bis</sup> | 18.10.2023 | 01.08.2024 | eingefügt | KB 11.11.2023 |
+| § 8 Abs. 2 | 18.10.2023 | 01.08.2024 | geändert | KB 11.11.2023 |
+| § 13 Abs. 1, lit. f) | 18.10.2023 | 01.08.2024 | aufgehoben | KB 11.11.2023 |
+| § 13 Abs. 1, lit. g) | 18.10.2023 | 01.08.2024 | geändert | KB 11.11.2023 |
 | § 13 Abs. 1, lit. h) | 20.09.2023 | 01.01.2023 | geändert | KB 23.09.2023 |
 | § 13 Abs. 1, lit. i) | 20.09.2023 | 01.01.2023 | geändert | KB 23.09.2023 |
 | § 13 Abs. 1, lit. j) | 20.09.2023 | 01.01.2023 | eingefügt | KB 23.09.2023 |
+| § 13 Abs. 1<sup>bis</sup> | 18.10.2023 | 01.08.2024 | eingefügt | KB 11.11.2023 |
 | § 18a | 20.09.2023 | 01.01.2023 | eingefügt | KB 23.09.2023 |
 
 [^1]: SG 111.100
