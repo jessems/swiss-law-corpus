@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/2354/show_as_json"
+version: "2024-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/2590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>zum Schulgesetz \*
 
 (Schulreglement; SchulR)
 
-Vom 10. Juni 1992 (Stand 1. August 2022)
+Vom 10. Juni 1992 (Stand 1. August 2024)
 
 Der Bildungsrat des Kantons Zug,
 
-gestützt auf § 65 Abs. 2 und Abs. 3a Bst. c und d des Schulgesetzes vom 27. September 1990[^1], \*
+gestützt auf § 65 Abs. 2, Abs. 3 und Abs. 3a des Schulgesetzes (SchulG) vom 27. September 1990[^1], \*
 
 beschliesst:
 
@@ -31,9 +31,7 @@ beschliesst:
 
 <sup>2</sup> In speziellen Erlassen geregelt sind die Bereiche Promotion an den öffentlichen Schulen und Übertrittsverfahren. \*
 
-###### § 2 Bezeichnungen und Begriffe
-
-<sup>1</sup> Wo dieser Erlass für Personen und Funktionsträger männliche oder weibliche Bezeichnungen verwendet, gelten diese für beide Geschlechter.
+###### § 2 \* …
 
 # 2. Lehrplan und Stundentafeln \*
 
@@ -45,39 +43,39 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>2a</sup> Die im Lehrplan definierten Grundansprüche auf der Sekundarstufe I sind die Mindestanforderungen für Realschüler. \*
+<sup>2a</sup> Die im Lehrplan definierten Grundansprüche sind Mindestanforderungen für alle Schülerinnen und Schüler. Ausnahmen von diesem Grundsatz beruhen auf Lernzielanpassungen. \*
 
-<sup>3</sup> Lehrpläne werden in der Regel vor ihrer Einführung erprobt und der Lehrerschaft und den Schulbehörden vorgestellt.
+<sup>3</sup> … \*
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Der Lehrplan für den Religionsunterricht ist dem Bildungsrat zur Abstimmung auf den Unterricht «Natur, Mensch, Gesellschaft» sowie «Ethik, Religionen, Gemeinschaft» vorzulegen. Zudem erstatten die Kirchen dem Bildungsrat jährlich Bericht über die Begleitung und Beaufsichtigung des Unterrichts, insbesondere über die Organisation und die Koordination mit den Fächern «Natur, Mensch, Gesellschaft» sowie «Ethik, Religionen, Gemeinschaft» und die Verwendung der Lehrmittel. \*
+<sup>5</sup> Der Lehrplan für den Religionsunterricht ist dem Bildungsrat zur Abstimmung auf den Unterricht «Natur, Mensch, Gesellschaft» sowie «Ethik, Religionen, Gemeinschaft» vorzulegen. Zudem erstatten die Kirchen dem Bildungsrat jährlich Bericht über die Begleitung und Beaufsichtigung des Unterrichts und die verwendeten Lehrmittel. \*
 
 ## 2.2. Stundentafeln \*
 
 ###### § 3a \* Allgemeines
 
-<sup>1</sup> Die Wochenstundentafeln sind Grundlage für die Verteilung der Lektionen auf die einzelnen Fächer und Fachbereiche. Fächerübergreifender Unterricht, Projekt- und Blockunterricht sind möglich.
+<sup>1</sup> Die Stundentafeln sind Grundlage für die Verteilung der Lektionen auf die einzelnen Fächer. Fächerübergreifender Unterricht, Projekt- und Blockunterricht sind möglich. \*
 
-###### § 3<sup>bis</sup> Andere Organisationsformen auf der Sekundarstufe I
-
-<sup>1</sup> Zur Bewilligung anderer Organisationsformen im Sinne von § 32 des Schulgesetzes hat der Gemeinderat der Direktion für Bildung und Kultur ein begründetes Gesuch einzureichen und das beantragte Modell zu beschreiben. \*
+###### § 3<sup>bis</sup> \* …
 
 ###### § 4 Unterrichts- und Blockzeiten \*
 
 <sup>1</sup> Die Ansetzung der Unterrichtszeiten und die Regelung der Pausendauer sind Sache der Gemeinden.
 
-<sup>2</sup> Die Stundenpläne der Primarstufe sind so zu gestalten, dass alle Schüler der Primarstufe einer Gemeinde an fünf Vormittagen während mindestens drei Stunden (vier Zeiteinheiten zu 45 Minuten exkl. Pausen) gleichzeitig den Unterricht besuchen oder sich in der Obhut der Schule befinden. \*
+<sup>1a</sup> Bei unvorhergesehener Abwesenheit einer Lehrperson darf die Klasse nicht nach Hause entlassen werden; sie ist in der Schule zu betreuen. \*
+
+<sup>2</sup> Die Stundenpläne der Primarstufe sind so zu gestalten, dass alle Schülerinnen und Schüler der Primarstufe einer Gemeinde an fünf Vormittagen während mindestens drei Stunden (exkl. Pausen) gleichzeitig den Unterricht besuchen oder sich in der Obhut der Schule befinden. \*
 
 <sup>3</sup> Im obligatorischen Kindergarten gilt an mindestens vier Vormittagen eine minimale Unterrichtsdauer von drei Stunden (exkl. Auffangzeit). \*
 
-<sup>4</sup> Bei unvorhergesehener Abwesenheit einer Lehrperson darf die Klasse nicht nach Hause entlassen werden; sie ist in der Schule zu betreuen. \*
+<sup>4</sup> … \*
 
 ### 2.2.1. Stundentafel Kindergartenstufe \*
 
 ###### § 4a \* Entwicklungsorientierte Zugänge
 
-<sup>1</sup> Der Unterricht im obligatorischen Kindergarten orientiert sich an folgenden fächerübergreifenden entwicklungsorientierten Zugängen:
+<sup>1</sup> Der Unterricht im obligatorischen Kindergarten orientiert sich an folgenden entwicklungsorientierten Zugängen: \*
 
 - a) Körper, Gesundheit und Motorik
 - b) Wahrnehmung
@@ -89,28 +87,17 @@ beschliesst:
 - h) Sprache und Kommunikation
 - i) Eigenständigkeit und soziales Handeln
 
+<sup>2</sup> Die Stundentafel für den Kindergarten umfasst 23 2/3 Lektionen. \*
+
 ### 2.2.2. Stundentafel Primarstufe \*
 
-###### § 4b \* Fachbereiche Primarstufe
+###### § 4b \* …
 
-<sup>1</sup> In den nachstehenden Fachbereichen ist Unterricht zu erteilen:
+###### § 4c \* Stundentafel \*
 
-- a) Deutsch
-- b) Englisch (ab 3. Klasse)
-- c) Französisch (ab 5. Klasse)
-- d) Mathematik
-- e) Natur, Mensch, Gesellschaft
-- f) Bildnerisches Gestalten
-- g) Textiles und Technisches Gestalten
-- h) Musik
-- i) Bewegung und Sport
-- j) Medien und Informatik
+<sup>1</sup> Die Anzahl Lektionen pro Fach und Woche wird gemäss folgender Stundentafel gegliedert (Angabe in Lektionen à 45 Minuten): \*
 
-###### § 4c \* Stundendotation
-
-<sup>1</sup> Die Anzahl Lektionen pro Fachbereich wird gemäss folgender Wochenstundentafel gegliedert (Angabe in Lektionen à 45 Minuten):
-
-| Fachbereich | 1. Zyklus: 1. Klasse | 1. Zyklus: 2. Klasse | 2. Zyklus: 3. Klasse | 2. Zyklus: 4. Klasse | 2. Zyklus: 5. Klasse | 2. Zyklus: 6. Klasse |
+| Fach | 1. Zyklus: 1. Klasse | 1. Zyklus: 2. Klasse | 2. Zyklus: 3. Klasse | 2. Zyklus: 4. Klasse | 2. Zyklus: 5. Klasse | 2. Zyklus: 6. Klasse |
 |---|---|---|---|---|---|---|
 | Deutsch | 6 | 6 | 5 | 5 | 5 | 5 |
 | Englisch | - | - | 3 | 3 | 2 | 2 |
@@ -121,58 +108,30 @@ beschliesst:
 | Textiles und Technisches Gestalten | 2 | 2 | 3 | 3 | 3 | 3 |
 | Musik | 1 | 1 | 1 | 1 | 1 | 1 |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 3 | 3 |
-| Medien und Informatik | integriert | integriert | integriert | integriert | 1 | 1 |
+| Medien und Informatik | integriert | integriert | integriert | integriert | 1 und integriert \* | 1 und integriert \* |
 | Unterrichtspflichtpensum | 25 | 25 | 28 | 28 | 30 | 30 |
 | Individuelle Förderung | 1 | 1 | 1 | 1 | 1 | 1 |
 | Total Lektionen mit «Individueller Förderung» | 26 | 26 | 29 | 29 | 31 | 31 |
 
-<sup>2</sup> «Medien und Informatik» ist in der 1. bis 4. Klasse integriert in folgende Fachbereiche zu unterrichten:
+<sup>2</sup> … \*
 
-- a) Deutsch
-- b) Englisch
-- c) Französisch
-- d) Mathematik
-- e) Natur, Mensch, Gesellschaft
-- f) Bildnerisches Gestalten
-- g) Textiles und Technisches Gestalten
-- h) Musik
+<sup>3</sup> Im Fach «Individuelle Förderung» unterstützt und fördert die Lehrperson Schülerinnen und Schüler gezielt gemäss ihrem schulischen Entwicklungsstand. Die Förderung umschliesst die fachlichen sowie die überfachlichen Kompetenzen der Schülerin oder des Schülers. Beim Fach «Individuelle Förderung» handelt es sich um ein Angebot der Schule, welches ausserhalb des Pflichtpensums der Schülerinnen und Schüler liegt. \*
 
-###### § 4d \* Individuelle Förderung
-
-<sup>1</sup> In der «Individuellen Förderung» unterstützt und fördert die Lehrperson Schüler gezielt gemäss ihrem schulischen Entwicklungsstand.
-
-<sup>2</sup> Die Förderung umschliesst die fachlichen sowie die überfachlichen Kompetenzen des Schülers.
+###### § 4d \* …
 
 ### 2.2.3. Stundentafel Sekundarstufe I \*
 
-###### § 4e \* Fachbereiche Sekundarstufe I
+###### § 4e \* …
 
-<sup>1</sup> In den nachstehenden Fachbereichen ist Unterricht zu erteilen:
-
-- a) Deutsch
-- b) Englisch
-- c) Französisch
-- d) Mathematik
-- e) Natur und Technik
-- f) Wirtschaft, Arbeit, Haushalt
-- g) Räume, Zeiten, Gesellschaften
-- h) Ethik, Religionen, Gemeinschaft
-- i) Bildnerisches Gestalten
-- j) Textiles und Technisches Gestalten
-- k) Musik
-- l) Bewegung und Sport
-- m) Medien und Informatik
-- n) Berufliche Orientierung
-
-###### § 4f \* Stundendotation
+###### § 4f \* Stundentafel \*
 
 <sup>1</sup> Die Stundentafel gilt für die Werkschule, die Realschule und die Sekundarschule.
 
-<sup>2</sup> Die Anzahl Lektionen pro Fachbereich wird gemäss folgender Wochenstundentafel gegliedert (Angabe in Lektionen à 45 Minuten):
+<sup>2</sup> Die Anzahl Lektionen pro Fach und Woche wird gemäss folgender Stundentafel gegliedert (Angabe in Lektionen à 45 Minuten): \*
 
-| Fachbereich | 3. Zyklus: 1. Klasse | 3. Zyklus: 2. Klasse | 3. Zyklus: 3. Klasse |
+| Fach | 3. Zyklus: 1. Klasse | 3. Zyklus: 2. Klasse | 3. Zyklus: 3. Klasse |
 |---|---|---|---|
-| Deutsch | 4 | 5 und Wahlfach | 5 |
+| Deutsch | 4 | 5 und kantonales Wahlfach \* | 5 |
 | Englisch | 3 | 3 | 3 |
 | Französisch | 3 | 3 | 3 |
 | Mathematik | 6 | 6 | 5 |
@@ -180,91 +139,72 @@ beschliesst:
 | Wirtschaft, Arbeit, Haushalt | 2 | 2 | 1 |
 | Räume, Zeiten, Gesellschaften | 3 | 3 | 3 |
 | Ethik, Religionen, Gemeinschaft | 1 | 1 | 1 |
-| Bildnerisches Gestalten | 2 | Wahlfach | Wahlfach |
-| Textiles und Technisches Gestalten | 2 | Wahlfach | Wahlfach |
-| Musik | 2 | Wahlfach | Wahlfach |
+| Bildnerisches Gestalten | 2 | kantonales Wahlfach \* | kantonales Wahlfach \* |
+| Textiles und Technisches Gestalten | 2 | kantonales Wahlfach \* | kantonales Wahlfach \* |
+| Musik | 2 | kantonales Wahlfach \* | kantonales Wahlfach \* |
 | Bewegung und Sport | 3 | 3 | 3 |
-| Medien und Informatik | 1 | 1 | integriert |
+| Medien und Informatik | 1 und integriert \* | 1 und integriert \* | integriert |
 | Berufliche Orientierung | integriert | 1 | integriert |
 | Projektunterricht | - | - | 2 |
 | Begleitetes Studium | 1 | - | - |
-| Begleitetes Studium Mathematik | - | - | Wahlfach |
-| Begleitetes Studium Sprachen | - | - | Wahlfach |
-| Geometrisches Zeichnen | - | - | Wahlfach |
-| Hauswirtschaft | - | - | Wahlfach |
-| Informatik | - | Wahlfach | Wahlfach |
-| Wahlfächer | - | 3 | 6 |
+| Begleitetes Studium Mathematik | - | - | kantonales Wahlfach \* |
+| Begleitetes Studium Sprachen | - | - | kantonales Wahlfach \* |
+| Geometrisches Zeichnen | - | - | kantonales Wahlfach \* |
+| Hauswirtschaft | - | - | kantonales Wahlfach \* |
+| Informatik | - | kantonales Wahlfach \* | kantonales Wahlfach \* |
+| MINT \* | - | - | kantonales Wahlfach |
+| kantonale Wahlfächer \* | - | 3 | 4 bis 6 \* |
 | Unterrichtspflichtpensum | 35 | 35 | 35 |
 
-<sup>3</sup> «Medien und Informatik» ist in der 3. Klasse der Sekundarstufe I integriert in folgende Fachbereiche zu unterrichten:
+<sup>3</sup> … \*
 
-- a) Deutsch
-- b) Englisch
-- c) Französisch
-- d) Mathematik
-- e) Natur und Technik
-- f) Wirtschaft, Arbeit, Haushalt
-- g) Räume, Zeiten, Gesellschaften
-- h) Ethik, Religionen, Gemeinschaft
-
-<sup>4</sup> «Berufliche Orientierung» ist in der 1. und 3. Klasse der Sekundarstufe I integriert in folgende Fachbereiche zu unterrichten:
+<sup>4</sup> Das Fach «Berufliche Orientierung» ist in der 1. und 3. Klasse der Sekundarstufe I integriert in folgende Fächer zu unterrichten: \*
 
 - a) Ethik, Religionen, Gemeinschaft
 - b) Wirtschaft, Arbeit, Haushalt
 - c) Deutsch
 
-<sup>5</sup> Im Projektunterricht erlernen Schüler das projektartige Arbeiten unter Einbezug der fachlichen und überfachlichen Kompetenzen.
+<sup>5</sup> Im Projektunterricht erlernen Schülerinnen und Schüler das projektartige Arbeiten unter Einbezug der fachlichen und überfachlichen Kompetenzen. \*
 
-###### § 4g \* Begleitetes Studium
+<sup>6</sup> Im Fach «Begleitetes Studium» unterstützen und fördern die Lehrpersonen Schülerinnen und Schüler gezielt gemäss ihrem schulischen Entwicklungsstand. Die Förderung umschliesst die fachlichen sowie die überfachlichen Kompetenzen der Schülerin oder des Schülers. In der 3. Klasse der Sekundarstufe I arbeiten Schülerinnen und Schüler im Fach «Begleitetes Studium» an ihren Zielen gemäss individueller Lernvereinbarung \*
 
-<sup>1</sup> Im «Begleiteten Studium» unterstützen und fördern die Lehrpersonen Schüler gezielt gemäss ihrem schulischen Entwicklungsstand.
-
-<sup>2</sup> Die Förderung umschliesst die fachlichen sowie die überfachlichen Kompetenzen des Schülers.
-
-<sup>3</sup> In der 3. Klasse der Sekundarstufe I arbeiten Schüler im «Begleiteten Studium Sprachen» und/oder im «Begleiteten Studium Mathematik» an ihren individuellen Zielen gemäss Lernvereinbarung.
+###### § 4g \* …
 
 ###### § 4h \* Abwahl einer Fremdsprache
 
-<sup>1</sup> Realschüler können ab der 2. Klasse der Sekundarstufe I eine Fremdsprache abwählen.
+<sup>1</sup> Realschülerinnen und -schüler können ab der 2. Klasse der Sekundarstufe I eine Fremdsprache abwählen. Anstelle der abgewählten Fremdsprache haben sie in der 2. Klasse der Sekundarstufe I «Begleitetes Studium» und in der 3. Klasse «Begleitetes Studium» oder Wahlfächer zu belegen. \*
 
-<sup>2</sup> Anstelle der abgewählten Fremdsprache haben Realschüler in der 2. Klasse der Sekundarstufe I «Begleitetes Studium» und in der 3. Klasse der Sekundarstufe I «Begleitetes Studium» oder Wahlfächer zu belegen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Werkschüler haben in der 1. Klasse der Sekundarstufe I anstelle der abgewählten Fremdsprache das Ersatzangebot, ab der 2. Klasse der Sekundarstufe I das Ersatzangebot oder «Begleitetes Studium» und in der 3. Klasse das Ersatzangebot, «Begleitetes Studium» oder Wahlfächer zu belegen.
+<sup>3</sup> Werkschülerinnen und -schüler können ab der 1. Klasse der Sekundarstufe I eine Fremdsprache abwählen. Anstelle der abgewählten Fremdsprache haben sie in der 1. Klasse der Sekundarstufe I das Ersatzangebot, in der 2. Klasse das Ersatzangebot oder «Begleitetes Studium» und in der 3. Klasse das Ersatzangebot, «Begleitetes Studium» oder Wahlfächer zu belegen. \*
 
-<sup>4</sup> Bei Realschülern entscheiden das Lehrpersonenteam des betreffenden Schülers und die Erziehungsberechtigten gemeinsam über die Abwahl einer Fremdsprache ab der 2. Klasse. Können sie sich nicht einigen, entscheidet der Rektor.
+<sup>4</sup> Über die Abwahl einer Fremdsprache gemäss Abs. 1 und 3 entscheiden das Lehrpersonenteam der betreffenden Schülerin oder des betreffenden Schülers und die Erziehungsberechtigten gemeinsam. Können sie sich nicht einigen, entscheidet die Rektorin oder der Rektor. \*
+
+###### § 4h1 \* Abwahl einer Fremdsprache bei grossen Sprachschwierigkeiten
+
+<sup>1</sup> Bei Realschülerinnen und -schülern mit grossen Sprachschwierigkeiten in Fremdsprachen entscheidet die Rektorin oder der Rektor über die Abwahl einer Fremdsprache ab der 1. Klasse der Sekundarstufe I nach Anhörung der Lehrpersonen, der Erziehungsberechtigten und bei Bedarf der Schülerin oder des Schülers und der Fachpersonen. Anstelle der abgewählten Fremdsprache haben sie in der 1. Klasse der Sekundarstufe I das Ersatzangebot, in der 2. und 3. Klasse ein Angebot gemäss § 4h Abs. 1 zu belegen.
+
+###### § 4h2 \* Ersatzangebot
+
+<sup>1</sup> Ersatzangebote sind individuelle auf die schulischen Bedürfnisse in der Regel von Werkschülerinnen und -schülern ausgerichtete Angebote. Sie werden von einem Schulischen Heilpädagogen oder einer Schulischen Heilpädagogin geführt.
+
+<sup>2</sup> Förderziele und Fördermassnahmen für das Ersatzangebot sind im Schulischen Standortgespräch zu definieren.
 
 ###### § 4i \* Wahlfächer
 
-<sup>1</sup> Wahlfächer sind Fachangebote, aus welchen Schüler gemäss ihren Fähigkeiten, Neigungen und Interessen wählen.
+<sup>1</sup> Wahlfächer sind Fachangebote, aus welchen Schülerinnen und Schüler gemäss ihren Fähigkeiten, Neigungen und Interessen wählen. \*
 
-<sup>2</sup> Wahlfächer sind in der 2. und 3. Klasse der Sekundarstufe I innerhalb des Unterrichtspflichtpensums anzubieten. In der 2. Klasse der Sekundarstufe I hat der Schüler drei Lektionen und in der 3. Klasse sechs Lektionen innerhalb des Unterrichtspflichtpensums mit Wahlfächern zu belegen.
+<sup>2</sup> Wahlfächer sind in der 2. und 3. Klasse der Sekundarstufe I innerhalb des Unterrichtspflichtpensums anzubieten. In der 2. Klasse der Sekundarstufe I hat die Schülerin oder der Schüler drei Lektionen und in der 3. Klasse sechs Lektionen innerhalb des Unterrichtspflichtpensums mit Wahlfächern zu belegen. \*
 
 <sup>3</sup> In der 2. Klasse der Sekundarstufe I sind innerhalb des Unterrichtspflichtpensums ausschliesslich kantonale Wahlfächer zu belegen. In der 3. Klasse der Sekundarstufe I sind mindestens vier Lektionen mit kantonalen Wahlfächern und maximal zwei Lektionen mit gemeindlichen Wahlfächern innerhalb des Unterrichtspflichtpensums zu belegen.
 
-<sup>4</sup> Für das kantonale Wahlfachangebot definiert der Kanton die Fachbereiche. Die zeitliche Ausgestaltung des einzelnen Wahlfachs ist durch die Gemeinde zu bestimmen.
+<sup>4</sup> Für das kantonale Wahlfachangebot definiert der Kanton die Fächer. Die zeitliche Ausgestaltung des einzelnen Wahlfachs ist durch die Gemeinde zu bestimmen. \*
 
-<sup>5</sup> Die Gemeinde hat alle kantonalen Wahlfächer anzubieten. Das einzelne kantonale Wahlfach ist ab acht Schülern durchzuführen.
+<sup>5</sup> Die Gemeinde hat alle kantonalen Wahlfächer innerhalb eines Schuljahres anzubieten. Diese Wahlfächer müssen nicht ein ganzes Schuljahr, sondern können auch nur ein Semester dauern. Sie werden in der Stundentafel gemäss § 4f Abs. 2 ausgewiesen. Das einzelne kantonale Wahlfach ist ab acht Schülerinnen und Schülern durchzuführen. \*
 
-<sup>6</sup> Es sind in der 2. Klasse der Sekundarstufe I die folgenden kantonalen Wahlfächer anzubieten:
+<sup>6</sup> … \*
 
-- a) Deutsch
-- b) Musik
-- c) Bildnerisches Gestalten
-- d) Textiles Gestalten
-- e) Technisches Gestalten
-- f) Informatik
-
-<sup>7</sup> Es sind in der 3. Klasse der Sekundarstufe I die folgenden kantonalen Wahlfächer anzubieten:
-
-- a) Begleitetes Studium Sprachen
-- b) Begleitetes Studium Mathematik
-- c) Geometrisches Zeichnen
-- d) Hauswirtschaft
-- e) Musik
-- f) Bildnerisches Gestalten
-- g) Textiles Gestalten
-- h) Technisches Gestalten
-- i) Informatik
+<sup>7</sup> … \*
 
 <sup>8</sup> Das «Begleitete Studium Sprachen» und das «Begleitete Studium Mathematik» können je nach Gruppengrösse auch kombiniert als «Begleitetes Studium» angeboten werden.
 
@@ -286,10 +226,10 @@ beschliesst:
 - b) \* …
 - c) \* …
 - d) \* als Folge besonderer Ereignisse;
-- e) \* bei Schülern mit ungenügenden Deutschkenntnissen;
-- f) \* bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
+- e) \* bei Schülerinnen und Schülern mit ungenügenden Deutschkenntnissen;
+- f) \* bei Schülerinnen und Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
 
-<sup>2a</sup> Bei Primarschülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, können gestützt auf eine Stellungnahme des Schulpsychologischen Dienstes vorübergehende Lernzielanpassungen in mehreren Fächern für maximal zwei Jahre angeordnet werden. \*
+<sup>2a</sup> Bei Primarschülerinnen und -schülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, können gestützt auf eine Stellungnahme des Schulpsychologischen Dienstes vorübergehende Lernzielanpassungen in mehreren Fächern für maximal zwei Jahre angeordnet werden. \*
 
 <sup>3</sup> Bei Teilleistungsstörungen (Lese-Rechtschreib-Störung und Dyskalkulie) können überdauernde Lernzielanpassungen in maximal zwei Fächern angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig der Fall sein wird. \*
 
@@ -299,23 +239,17 @@ beschliesst:
 
 <sup>4</sup> In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
 
-###### § 6aa \* Abwahl einer Fremdsprache bei grossen Sprachschwierigkeiten
+###### § 6aa \* …
 
-<sup>1</sup> Bei Werkschülern und Realschülern mit grossen Sprachschwierigkeiten in Fremdsprachen entscheidet der Rektor über die Abwahl einer Fremdsprache ab der 1. Klasse der Sekundarstufe I nach Anhörung des Lehrpersonenteams, der Erziehungsberechtigten und bei Bedarf des Schülers und der Fachpersonen.
-
-###### § 6ab \* Ersatzangebot
-
-<sup>1</sup> Ersatzangebote sind individuelle auf die schulischen Bedürfnisse in der Regel von Werkschülern ausgerichtete Angebote. Sie werden von einem Schulischen Heilpädagogen geführt.
-
-<sup>2</sup> Förderziele und Fördermassnahmen für das Ersatzangebot sind im Schulischen Standortgespräch zu definieren.
+###### § 6ab \* …
 
 ###### § 6b \* Laufbahnbestimmende Massnahmen
 
-<sup>1</sup> Als laufbahnbestimmende Massnahmen werden die überdauernden Lernzielanpassungen aufgrund einer Lernbehinderung bezeichnet, die dazu führen, dass der Schüler in Bezug auf seine schulischen und beruflichen Laufbahnmöglichkeiten eingeschränkt wird. \*
+<sup>1</sup> Als laufbahnbestimmende Massnahmen werden die überdauernden Lernzielanpassungen aufgrund einer Lernbehinderung bezeichnet, die dazu führen, dass die Schülerin oder der Schüler in Bezug auf seine schulischen und beruflichen Laufbahnmöglichkeiten eingeschränkt wird. \*
 
 ###### § 6c \* Schulisches Standortgespräch
 
-<sup>1</sup> Bei Schülern mit besonderer Förderung finden regelmässig schulische Standortgespräche mit allen Beteiligten statt.
+<sup>1</sup> Bei Schülerinnen und Schülern mit besonderer Förderung finden regelmässig schulische Standortgespräche mit allen Beteiligten statt. \*
 
 <sup>2</sup> Förderziele, Massnahmen, Zuständigkeiten sowie die Dauer bis zur Überprüfung werden protokolliert.
 
@@ -325,31 +259,31 @@ beschliesst:
 
 <sup>1</sup> Die Hausaufgaben dienen dazu,
 
-- a) die in der Schule erworbenen Kenntnisse zu festigen;
-- b) die Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
+- a) \* die in der Schule erworbenen Kenntnisse zu festigen und auf Leistungsbewertungen vorzubereiten;
+- b) \* die Schülerinnen und Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
 - c) \* den Erziehungsberechtigten einen Einblick in die schulische Arbeit der Kinder zu ermöglichen.
 
 ###### § 8 Umfang
 
-<sup>1</sup> Die Hausaufgaben sind so zu bemessen, dass den Schülern genügend Freizeit bleibt.
+<sup>1</sup> … \*
 
-<sup>2</sup> Als obere Grenze für die tägliche Hausaufgabenzeit gilt für jeden Schüler:
+<sup>2</sup> Als obere Grenze für die tägliche Hausaufgabenzeit gilt für alle Schülerinnen und Schüler: \*
 
-- a) 1./2. Klasse: 20 Minuten
-- b) 3./4. Klasse: 40 Minuten
-- c) 5./6. Klasse: 60 Minuten
-- d) Sekundarstufe I: 75 Minuten
+- a) \* 1./2. Klasse: 10 Minuten
+- b) \* 3./4. Klasse: 20 Minuten
+- c) \* 5./6. Klasse: 30 Minuten
+- d) \* Sekundarstufe I: 45 Minuten
 
-In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern unter Aufsicht des Klassenlehrers.
+In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrpersonen unter Aufsicht der Klassenlehrperson.
 
 <sup>3</sup> Nicht zulässig sind Hausaufgaben:
 
-- a) die von den Schülern nicht selbstständig erledigt werden können;
+- a) \* die von den Schülerinnen und Schülern nicht selbstständig erledigt werden können;
 - b) über die Mittagszeit;
 - c) \* vom Freitag auf den Montag;
 - d) vom Vortag eines Feiertages auf den nächsten Schultag;
-- e) während den Schulferien;
-- f) bis und mit 4. Primarklasse von Mittwoch auf den Donnerstag.
+- e) \* während den Schulferien.
+- f) \* …
 
 # 4a. Schulferien \*
 
@@ -372,7 +306,7 @@ In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern 
 
 <sup>1</sup> Die Verkehrsinstruktion wird von Fachleuten der Polizei während der ordentlichen Unterrichtszeit in Anwesenheit der Lehrperson erteilt.
 
-<sup>2</sup> Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe zweimal, in der Real- und Sekundarschule einmal zu erfolgen.
+<sup>2</sup> Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarschule zweimal, in der Werk-, Real- und Sekundarschule einmal zu erfolgen. \*
 
 ###### § 10 \* …
 
@@ -382,13 +316,13 @@ In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern 
 
 ###### § 12 \* …
 
-# 7. Planungs- und Kontrollaufgaben des Lehrers
+# 7. Planungs- und Kontrollaufgaben der Lehrpersonen \*
 
 ###### § 13
 
-<sup>1</sup> Die thematische Gestaltung des Unterrichts hat in einem Jahresplan bzw. in Trimester- oder Wochenplänen zu erfolgen.
+<sup>1</sup> Die thematische Gestaltung des Unterrichts hat in einem Jahresplan bzw. in Wochenplänen zu erfolgen. \*
 
-<sup>2</sup> Die tägliche Kurzvorbereitung ist im Unterrichtsheft festzuhalten. Jeder Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzenkontrolle, der Klassenlehrer zudem eine Schulchronik zu führen. Die Notentabellen sind von den Gemeinden zu archivieren.
+<sup>2</sup> Die tägliche Kurzvorbereitung ist festzuhalten. Alle Lehrpersonen haben Beobachtungsunterlagen sowie eine Absenzenkontrolle und ab der 2. Klasse der Primarstufe eine Notentabelle zu führen. Die Notentabellen sind von den Gemeinden zu archivieren. \*
 
 # 8. … \*
 
@@ -430,42 +364,37 @@ In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern 
 
 <sup>1</sup> Die Direktion für Bildung und Kultur anerkennt Privatschulen, die den Unterricht der obligatorischen Schulzeit anbieten, wenn sie folgende Voraussetzungen erfüllen:
 
-- a) Zielerreichung gemäss Lehrplänen der Bildungsdirektorenkonferenz Zentralschweiz;
-- b) periodische Durchführung einer internen Evaluation und Zulassung der externen Evaluation durch die Direktion für Bildung und Kultur;
+- a) \* Zielerreichung gemäss Lehrplänen des Kantons Zug;
+- b) \* periodische Durchführung einer internen und externen Evaluation;
 - c) Anstellung von Lehrpersonen mit einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und Kultur;
 - d) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig gemacht werden.
 
-###### § 25 Abgabe zugerische Zeugnisse \*
-
-<sup>1</sup> Der Bildungsrat kann Privatschulen die Abgabe der zugerischen Zeugnisse bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen den entsprechenden Schularten zugewiesen würden. \*
-
-<sup>2</sup> … \*
+###### § 25 \* … \*
 
 ###### § 25a \* Privatschulung
 
 <sup>1</sup> Die Direktion für Bildung und Kultur bewilligt Privatschulung während der obligatorischen Schulzeit, wenn folgende Voraussetzungen erfüllt sind:
 
 - a) der Besuch einer öffentlich-rechtlichen oder privaten Schule ist nicht möglich;
-- b) Zielerreichung gemäss Lehrplänen der Bildungsdirektorenkonferenz Zentralschweiz bzw. des Herkunftslandes;
+- b) \* Zielerreichung gemäss Lehrplänen des Kantons Zug;
 - c) Zustimmung zur jährlichen Prüfung durch die Schulaufsicht, ob die gemäss den Lehrplänen vorgeschriebenen Lernziele erreicht werden;
 - d) Unterrichtserteilung durch Lehrpersonen mit einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und Kultur;
-- e) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig gemacht werden;
+- e) \* Gewähr, dass die Schülerinnen und Schüler weder psychologisch noch religiös abhängig gemacht werden;
 - f) Nachweis über die Gewährleistung der sozialen Integration der Kinder.
 
-# 13. Schlussbestimmungen
+# 12a Abgabe zugerischer Zeugnisse an Privat- und Sonderschulen \*
 
-###### § 26 Aufgehobene Erlasse
+###### § 25b \* Abgabe zugerischer Zeugnisse
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Reglementes werden folgende Erlasse aufgehoben:
+<sup>1</sup> Der Bildungsrat kann Privat- und Sonderschulen die Abgabe der zugerischen Zeugnisse bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schülerinnen und Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen den entsprechenden Schularten zugewiesen würden.
 
-- a) Verordnung I zum Schulgesetz, Abgabe von Lehrmitteln vom 28. Januar 1970[^2];
-- b) Verordnung V zum Schulgesetz, Inspektion und Visitation der Volksschulen vom 23. November 1972[^3];
-- c) Verordnung VI zum Schulgesetz, Lehrerkonferenz vom 20. März 1978[^4];
-- d) Richtlinien über die Blockzeiten an den gemeindlichen Kindergärten und Primarschulen im Kanton Zug vom 27. Februar 1991[^5].
+# 13. … \*
+
+###### § 26 \* …
 
 ###### § 27 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 1992 in Kraft. \*
+<sup>1</sup> … \*
 
 GS 24, 71
 
@@ -581,6 +510,96 @@ GS 24, 71
 | 01.12.2021 | 01.08.2022 | § 6a Abs. 3 | geändert | GS 2022/041 |
 | 01.12.2021 | 01.08.2022 | § 6a Abs. 3a | aufgehoben | GS 2022/041 |
 | 01.12.2021 | 01.08.2022 | § 6a Abs. 3b | eingefügt | GS 2022/041 |
+| 26.06.2024 | 01.08.2024 | Ingress | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 2 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 3 Abs. 2a | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 3 Abs. 3 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 3 Abs. 5 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 3a Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 3<sup>bis</sup> | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4 Abs. 1a | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4 Abs. 2 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4 Abs. 4 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4a Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4a Abs. 2 | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4b | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4c | Titel geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4c Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4c Abs. 1, Tabelle, "Medien und Informatik" / "2. Zyklus: 5. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4c Abs. 1, Tabelle, "Medien und Informatik" / "2. Zyklus: 6. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4c Abs. 2 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4c Abs. 3 | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4d | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4e | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f | Titel geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Deutsch" / "3. Zyklus: 2. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Bildnerisches Gestalten" / "3. Zyklus: 2. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Bildnerisches Gestalten" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Textiles und Technisches Gestalten" / "3. Zyklus: 2. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Textiles und Technisches Gestalten" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Musik" / "3. Zyklus: 2. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Musik" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Medien und Informatik" / "3. Zyklus: 1. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Medien und Informatik" / "3. Zyklus: 2. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Begleitetes Studium Mathematik" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Begleitetes Studium Sprachen" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Geometrisches Zeichnen" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Hauswirtschaft" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Informatik" / "3. Zyklus: 2. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "Informatik" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "MINT" | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "kantonale Wahlfächer" | umbenannt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 2, Tabelle, "kantonale Wahlfächer" / "3. Zyklus: 3. Klasse" | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 3 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 4 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 5 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4f Abs. 6 | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4g | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4h Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4h Abs. 2 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4h Abs. 3 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4h Abs. 4 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4h1 | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4h2 | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4i Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4i Abs. 2 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4i Abs. 4 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4i Abs. 5 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4i Abs. 6 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 4i Abs. 7 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 6a Abs. 2, e) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 6a Abs. 2, f) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 6a Abs. 2a | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 6aa | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 6ab | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 6b Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 6c Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 7 Abs. 1, a) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 7 Abs. 1, b) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 1 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 2 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 2, a) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 2, b) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 2, c) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 2, d) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 3, a) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 3, e) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 8 Abs. 3, f) | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 9 Abs. 2 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | Titel 7. | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 13 Abs. 1 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 13 Abs. 2 | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 24 Abs. 1, a) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 24 Abs. 1, b) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 25 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 25a Abs. 1, b) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 25a Abs. 1, e) | geändert | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | Titel 12a | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 25b | eingefügt | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | Titel 13. | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 26 | aufgehoben | GS 2024/044 |
+| 26.06.2024 | 01.08.2024 | § 27 Abs. 1 | aufgehoben | GS 2024/044 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -593,40 +612,98 @@ GS 24, 71
 | Ingress | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | Ingress | 07.04.2021 | 01.08.2021 | geändert | GS 2021/041 |
 | Ingress | 01.12.2021 | 01.08.2022 | geändert | GS 2022/041 |
+| Ingress | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 1 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 1 Abs. 1 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 1 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 2 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | Titel 2. | 22.03.2017 | 01.08.2019 | geändert | GS 2017/020 |
 | Titel 2.1. | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 3 | 22.03.2017 | 01.08.2019 | Titel geändert | GS 2017/020 |
 | § 3 Abs. 1 | 22.03.2017 | 01.08.2019 | geändert | GS 2017/020 |
 | § 3 Abs. 2 | 22.03.2017 | 01.08.2019 | aufgehoben | GS 2017/020 |
 | § 3 Abs. 2a | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 3 Abs. 2a | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 3 Abs. 3 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 3 Abs. 4 | 27.03.1995 | 01.08.1995 | geändert | GS 25, 157 |
 | § 3 Abs. 4 | 22.03.2017 | 01.08.2019 | aufgehoben | GS 2017/020 |
 | § 3 Abs. 5 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 3 Abs. 5 | 22.03.2017 | 01.08.2019 | geändert | GS 2017/020 |
+| § 3 Abs. 5 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | Titel 2.2. | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 3a | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 3a Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 3<sup>bis</sup> | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 3<sup>bis</sup> Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 4 | 08.07.2013 | 01.08.2013 | Titel geändert | GS 2013/041 |
+| § 4 Abs. 1a | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
 | § 4 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 4 Abs. 2 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
+| § 4 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 4 Abs. 3 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 4 Abs. 3 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 4 Abs. 4 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 4 Abs. 4 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | Titel 2.2.1. | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 4a | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4a Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4a Abs. 2 | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
 | Titel 2.2.2. | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 4b | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4b | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 4c | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4c | 26.06.2024 | 01.08.2024 | Titel geändert | GS 2024/044 |
+| § 4c Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4c Abs. 1, Tabelle, "Medien und Informatik" / "2. Zyklus: 5. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4c Abs. 1, Tabelle, "Medien und Informatik" / "2. Zyklus: 6. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4c Abs. 2 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
+| § 4c Abs. 3 | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
 | § 4d | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4d | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | Titel 2.2.3. | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 4e | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4e | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 4f | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4f | 26.06.2024 | 01.08.2024 | Titel geändert | GS 2024/044 |
+| § 4f Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Deutsch" / "3. Zyklus: 2. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Bildnerisches Gestalten" / "3. Zyklus: 2. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Bildnerisches Gestalten" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Textiles und Technisches Gestalten" / "3. Zyklus: 2. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Textiles und Technisches Gestalten" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Musik" / "3. Zyklus: 2. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Musik" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Medien und Informatik" / "3. Zyklus: 1. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Medien und Informatik" / "3. Zyklus: 2. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Begleitetes Studium Mathematik" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Begleitetes Studium Sprachen" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Geometrisches Zeichnen" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Hauswirtschaft" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Informatik" / "3. Zyklus: 2. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "Informatik" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "MINT" | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "kantonale Wahlfächer" | 26.06.2024 | 01.08.2024 | umbenannt | GS 2024/044 |
+| § 4f Abs. 2, Tabelle, "kantonale Wahlfächer" / "3. Zyklus: 3. Klasse" | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 3 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
+| § 4f Abs. 4 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 5 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4f Abs. 6 | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
 | § 4g | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4g | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 4h | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4h Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4h Abs. 2 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
+| § 4h Abs. 3 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4h Abs. 4 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4h1 | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
+| § 4h2 | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
 | § 4i | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4i Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4i Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4i Abs. 4 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4i Abs. 5 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4i Abs. 6 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
+| § 4i Abs. 7 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | Titel 3. | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 5 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 6 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
@@ -645,25 +722,47 @@ GS 24, 71
 | § 6a Abs. 2, c) | 02.12.2015 | 01.08.2016 | aufgehoben | GS 2016/031 |
 | § 6a Abs. 2, d) | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
 | § 6a Abs. 2, e) | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
+| § 6a Abs. 2, e) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 6a Abs. 2, f) | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
+| § 6a Abs. 2, f) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 6a Abs. 2a | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
+| § 6a Abs. 2a | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 6a Abs. 3 | 01.12.2021 | 01.08.2022 | geändert | GS 2022/041 |
 | § 6a Abs. 3a | 02.12.2015 | 01.08.2016 | eingefügt | GS 2016/031 |
 | § 6a Abs. 3a | 01.12.2021 | 01.08.2022 | aufgehoben | GS 2022/041 |
 | § 6a Abs. 3b | 01.12.2021 | 01.08.2022 | eingefügt | GS 2022/041 |
 | § 6aa | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 6aa | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 6ab | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 6ab | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 6b | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
 | § 6b Abs. 1 | 02.12.2015 | 01.08.2016 | geändert | GS 2016/031 |
+| § 6b Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 6c | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 6c Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 7 Abs. 1, a) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 7 Abs. 1, b) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 7 Abs. 1, c) | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
+| § 8 Abs. 1 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
+| § 8 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 8 Abs. 2, a) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 8 Abs. 2, b) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 8 Abs. 2, c) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 8 Abs. 2, d) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 8 Abs. 3, a) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 8 Abs. 3, c) | 27.03.1995 | 01.08.1995 | geändert | GS 25, 157 |
+| § 8 Abs. 3, e) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 8 Abs. 3, f) | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | Titel 4a. | 07.04.2021 | 01.08.2021 | eingefügt | GS 2021/041 |
 | § 8a | 07.04.2021 | 01.08.2021 | eingefügt | GS 2021/041 |
+| § 9 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 10 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | Titel 6. | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 11 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 12 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
+| Titel 7. | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 13 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 13 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | Titel 8. | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | Titel 8. | 08.07.2013 | 01.08.2013 | aufgehoben | GS 2013/041 |
 | § 14 | 08.07.2013 | 01.08.2013 | aufgehoben | GS 2013/041 |
@@ -688,15 +787,21 @@ GS 24, 71
 | Titel 12. | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 24 | 09.07.2007 | 01.08.2007 | totalrevidiert | GS 29, 283 |
 | § 24 | 08.07.2013 | 01.08.2013 | Titel geändert | GS 2013/041 |
+| § 24 Abs. 1, a) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 24 Abs. 1, b) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 25 | 08.07.2013 | 01.08.2013 | Titel geändert | GS 2013/041 |
+| § 25 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 25 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 25 Abs. 1 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 25 Abs. 2 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 25a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 25a Abs. 1, b) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 25a Abs. 1, e) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| Titel 12a | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
+| § 25b | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
+| Titel 13. | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
+| § 26 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 27 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 27 Abs. 1 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 
 [^1]: BGS 412.11
-[^2]: GS 19, 721
-[^3]: GS 20, 233
-[^4]: GS 21, 119
-[^5]: nicht in GS
