@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "410.132"
-title: "Ausführungsbestimmungen über die Sonderpädagogik in den Bereichen Sonderschulung und Förderangebote"
+title: "Ausführungsbestimmungen über die Sonderpädagogik in den Bereichen Sonderschulung, Förderangebote und Nachteilsausgleich"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/236790/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13824"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 410.132
 Ausführungsbestimmungen
 über die Sonderpädagogik in den Bereichen
-Sonderschulung und Förderangebote
-vom 30. November 2010 (Stand 1. Januar 2011)
+Sonderschulung, Förderangebote und
+Nachteilsausgleich
+vom 23. Januar 2024 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung der interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 20071), der Artikel 9 bis 11 der Volksschulverordnung vom 16. März 20062) sowie des
-Sonderpädagogischen Konzepts für die Sonderschulung ab 2011 vom
-19. Januar 20103),
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19684),
-Artikel 77 des Bildungsgesetzes vom 16. März 2006 (BiG) 5), Artikel 10 Absatz 3 Buchstabe b der Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit
-einer Behinderung vom 28. Oktober 20106),
+in Ausführung von Artikel 5 des Behindertengleichstellungsgesetzes (BehiG) vom 13. Dezember 20021), der interkantonalen Vereinbarung über
+die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober
+20072), von Artikel 9 bis 11 der Volksschulverordnung (VSchV) vom 16.
+März 20063) sowie des Sonderpädagogischen Konzepts für die Sonderschulung vom 23. Januar 20244),
+gestützt auf Artikel 75 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai
+19685), Artikel 10 Absatz 3 Buchstabe b der Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung vom 28. Oktober 20106),
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -29,14 +30,13 @@ Zweck
 
 1
 
-Diese Ausführungsbestimmungen regeln Einzelheiten der Sonderpädagogik:
+Diese Ausführungsbestimmungen regeln Einzelheiten der Sonderpädagogik vor und während der Volksschule:
 a.
 im Bereich der Sonderschulung für Kinder und Jugendliche mit einer
 Behinderung;
 b.
 im Bereich der Förderangebote für Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, jedoch ohne Behinderung
-im Sinne von Buchstabe a.
-
+im Sinne von Buchstabe a;
 1)
 2)
 3)
@@ -44,550 +44,447 @@ im Sinne von Buchstabe a.
 5)
 6)
 
+SR 151.3
 GDB 410.9
 GDB 412.11
-www.schulen.ow.ch Suchstichwort: Sonderpädagogisches Konzept
+www.ow.ch Suchstichwort: Sonderpädagogisches Konzept
 GDB 101.0
-GDB 410.1
-GDB 410.13 (OGS 2010, 78)
+GDB 410.13
 
-OGS 2010, 83
+OGS 2024, 1
 
 410.132
+c.
+
+im Bereich des Nachteilsausgleichs.
+
 Art. 2
 
 Grundsatz
 
 1
 
-Sowohl für Kinder und Jugendliche mit besonderen pädagogischen Bedürfnissen wie auch mit einer Behinderung sind im Sinne von Art. 74
-Abs. 1 beziehungsweise Art. 76 Abs. 2 BiG integrative Lösungen in der
-Volksschule separativen Lösungen in einer Spezialklasse oder in einer
-Sonderschulinstitution soweit möglich vorzuziehen. Ein Rechtsanspruch
-auf integrative Lösungen besteht jedoch nicht.
+Für Kinder und Jugendliche mit besonderen pädagogischen Bedürfnissen (Art. 73 f. Bildungsgesetz [BiG]7)) oder mit einer Behinderung (Art. 76
+ff. BiG) sind integrative Lösungen separativen Lösungen ausserhalb der
+Regelklasse vorzuziehen.
+2
+
+Die Möglichkeiten und Grenzen der Integration werden im Einzelfall mit
+den Beteiligten erwogen. Dabei werden das Wohl des Kindes, seine persönliche Entwicklung sowie die Schul- und Familiensituation berücksichtigt. Ein Rechtsanspruch auf integrative oder auf separative Lösungen besteht nicht.
+3
+
+Die Regelschule soll mit ausreichenden Ressourcen ausgestattet werden, damit eine Integration gelingen kann.
+4
+
+Kanton und Einwohnergemeinden fördern im Rahmen ihrer Zuständigkeiten eine integrative Haltung und integratives Fachwissen des Schulpersonals.
 Art. 3
 
-Anspruchsberechtigung
+Umsetzungskonzept
 
 1
 
-Anspruchsberechtigung auf sonderpädagogische Massnahmen besteht:
-a.
-im Bereich der Sonderschulung für Kinder und Jugendliche mit folgenden Behinderungen:
-1.
-Geistige Behinderungen;
-2.
-Körperliche Behinderungen;
-3.
-Sinnesbehinderungen (Hör- und Sehbehinderungen);
-4.
-Sprachbehinderungen;
-5.
-Verhaltensbehinderungen einschliesslich Formen des Autismus.
-b.
-im Bereich der Förderangebote gemäss Art. 74 in Verbindung mit
-Art. 73 BiG für Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, jedoch ohne Behinderung im Sinne von Buchstabe a.
-2. Sonderpädagogik im Bereich der Sonderschulung
-2.1. Definitionen und Angebote
+Die öffentlichen Schulen sind verpflichtet, ein Umsetzungskonzept für
+die integrative Förderung und die integrative Sonderschulung sowie den
+Nachteilsausgleich zu verfassen.
+2
+
+Das Amt für Volks- und Mittelschulen bewilligt das Konzept und überprüft dessen Umsetzung im Rahmen der Schulaufsicht.
 Art. 4
 
-Definitionen und Angebote der Sonderschulung
-a. Allgemeines
+Arbeitsgruppe integrative Schulungsformen
 
 1
 
-Massnahmen der Sonderschulung im Sinne von Art. 1 Bst. a dieser Ausführungsbestimmungen werden gemäss Art. 5 der interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik auch
-als „verstärkte Massnahmen“ bezeichnet.
+Das Amt für Volks- und Mittelschulen führt eine Arbeitsgruppe integrative Schulungsformen zur Koordination, Qualitätssicherung und Weiterentwicklung der integrativen Schulungsformen.
 2
 
-Verstärkte Massnahmen können als integrative oder separative Sonderschulung durchgeführt werden.
+Jede Einwohnergemeinde entsendet eine verantwortliche Fachperson
+für integrative Schulungsformen in die Arbeitsgruppe.
+
+7)
 
 2
+
+GDB 410.1
+
+410.132
+2. Sonderpädagogik im Bereich der Sonderschulung
+2.1. Definitionen und Angebote
+Art. 5
+
+Allgemeines
+
+1
+
+Massnahmen der Sonderschulung im Sinne von Art. 1 Bst. a dieser Ausführungsbestimmungen werden auch als "verstärkte Massnahmen" bezeichnet.
+2
+
+Verstärkte Massnahmen können im Rahmen von integrativer oder separativer Sonderschulung durchgeführt werden.
+3
+
+Im Vorschulbereich gelten die heilpädagogische Früherziehung und die
+Logopädie als verstärkte Massnahmen.
+Art. 6
+
+Angebote der separativen Sonderschulung
+
+1
+
+Die separative Sonderschulung erfolgt in einer Sonderschule oder einer
+dafür geeigneten Privatschule im Regelschulbereich.
+2
+
+Separative Sonderschulung in einer Sonderschule wird bedarfsgerecht
+durchgeführt als:
+a.
+interne Sonderschulung (einschliesslich sozialpädagogische Betreuung mit Übernachtung);
+b.
+externe Sonderschulung (einschliesslich sozialpädagogische Tagesbetreuung, jedoch mit Übernachtung bei den Erziehungsberechtigten).
+Art. 7
+
+Angebote der integrativen Sonderschulung
+
+1
+
+Als integrative Sonderschulung gelten verstärkte Massnahmen, die in
+den Regelklassen der Gemeindeschulen durchgeführt werden. Die integrative Sonderschulung soll für die Schülerin oder den Schüler mit einer
+Beeinträchtigung eine angemessene Förderung gewährleisten.
+2
+
+Der Schulpsychologische Dienst klärt mit der Schule Art und Umfang der
+verstärkten Massnahmen sowie welches Personal sich im konkreten Fall
+eignet und zum Einsatz kommen soll.
+
+3
 
 410.132
 3
-
-Im Vorschulbereich gilt die heilpädagogische Früherziehung als Massnahme der Sonderschulung. Sie wird in der Regel integrativ durchgeführt;
-das behandelte Kind kann seinen Lebensmittelpunkt am Wohnort behalten.
-Art. 5
-
-b. Angebote der separativen Sonderschulung
-
-1
-
-Als separative Sonderschulung gelten verstärkte Massnahmen, welche
-die Einweisung in eine Sonderschulinstitution erfordern.
-2
-
-Separative Sonderschulung wird bedarfsgerecht durchgeführt als:
-a.
-interne Sonderschulung in der Sonderschulinstitution (Sonderschulung einschliesslich sozialpädagogischer Betreuung mit Übernachtung);
-b.
-externe Sonderschulung in der Sonderschulinstitution (Sonderschulung einschliesslich sozialpädagogischer Tagesbetreuung, jedoch
-mit Übernachtung bei den Erziehungsberechtigten).
-Art. 6
-
-c. Angebote der integrativen Sonderschulung
-
-1
-
-Als integrative Sonderschulung gelten verstärkte Massnahmen, welche
-am Wohnort des Kindes innerhalb der Volksschule durchgeführt werden.
-2
 
 Folgende verstärkte Massnahmen sind im Sinne von Höchstansätzen
 als integrative Sonderschulung vorzusehen:
 a.
-pro Schülerin oder Schüler mit einer geistigen Behinderung: Vier bis
-maximal zehn heilpädagogische Wochenlektionen einschliesslich
-Unterstützung und Beratung der Bezugspersonen;
+Liegt eine starke Beeinträchtigung der kognitiven Entwicklung vor,
+können bis zehn Wochenlektionen pro Schülerin oder Schüler verfügt werden; hinzu kommen je nach Bedarf Beratung und Unterstützung.
 b.
-pro Schülerin oder Schüler mit einer körperlichen Behinderung und/
-oder einer Sinnesbehinderung (Hör- und Sehbehinderungen): Unterstützung und Beratung der Bezugspersonen gemäss der mit der
-Durchführungsstelle vereinbarten Pauschale;
+Liegt eine starke Beeinträchtigung der sozial-emotionalen Entwicklung oder eine starke psychische Störung vor, können bis zwölf Wochenlektionen pro Schülerin oder Schüler verfügt werden, wovon eine Wochenlektion für die Systemberatung einzusetzen ist; hinzu
+kommen je nach Bedarf Beratung und Unterstützung.
 c.
-pro Schülerin oder Schüler mit einer Sprachbehinderung: Eine bis
-maximal drei Wochenlektionen Logopädie einschliesslich Unterstützung und Beratung der Bezugspersonen;
+Liegt eine starke Beeinträchtigung der Sprachentwicklung vor, können bis acht Wochenlektionen pro Schülerin oder Schüler verfügt
+werden, wovon ein Viertel einer Wochenlektion bis zwei Wochenlektionen für Logopädie inklusive Beratung und Unterstützung einzusetzen sind.
 d.
-pro Schülerin oder Schüler mit einer Verhaltensbehinderung: Durchschnittlich eine Wochenstunde systemische Beratung, welche bei
-Bedarf mit heilpädagogischen Wochenlektionen und/oder sozialpädagogischer Betreuung einschliesslich Unterstützung und Beratung
-der Bezugspersonen kombiniert werden kann. Der maximale finanzielle Gesamtaufwand darf höchstens zwölf heilpädagogischen Wochenlektionen entsprechen.
-
-3
-
-410.132
-3
-
-Bei Schülerinnen und Schülern, die eine körperliche Behinderung, eine
-Sinnesbehinderung oder eine Sprachbehinderung (Buchstaben b und c)
-haben, können zusätzlich maximal sechs heilpädagogische Wochenlektionen bewilligt werden, wenn erhebliche und umfassende Lernschwächen ursächlich auf die Behinderung zurückzuführen sind.
+Liegt eine starke Beeinträchtigung der auditiven oder visuellen Entwicklung vor, können bis acht Wochenlektionen pro Schülerin oder
+Schüler verfügt werden; hinzu kommen je nach Bedarf Beratung und
+Unterstützung.
+e.
+Liegt eine starke Beeinträchtigung der körperlichen Entwicklung
+oder eine stark einschränkende chronische Krankheit vor, können
+bis acht Wochenlektionen pro Schülerin oder Schüler verfügt werden; hinzu kommen je nach Bedarf Beratung und Unterstützung.
 4
 
-In begründeten Ausnahmefällen entscheidet das Bildungs- und Kulturdepartement über eine höhere Dotation der verstärkten Massnahmen gemäss den Absätzen 2 und 3.
-2.2. Ressourcen
-Art. 7
+Bei den definierten Höchstsätzen zählt eine Lektion persönliche
+Assistenz als halbe Lektion.
+5
 
-Personaleinsatz für die Sonderschulung
+In begründeten Ausnahmefällen entscheidet das Bildungs- und Kulturdepartement über eine höhere Dotation der verstärkten Massnahmen gemäss Absatz 3.
+Art. 8
+
+Personalressourcen
 a. Allgemeines
 
 1
 
-Die Aufgaben im Bereich der Sonderschulung werden grundsätzlich von
-behinderungsspezifisch ausgebildetem Fachpersonal (Fachpersonal) und
-nicht behinderungsspezifisch ausgebildetem Personal (zusätzliches Personal) gemeinsam wahrgenommen.
-Art. 8
+Die Aufgaben im Bereich der Sonderschulung werden von Lehrpersonen, behinderungsspezifisch ausgebildetem Fachpersonal (Fachpersonal)
+und nicht behinderungsspezifisch ausgebildetem Personal (zusätzliches
+Personal) gemeinsam wahrgenommen.
+2
+
+Als Fachpersonal gelten:
+a.
+schulische Heilpädagoginnen und Heilpädagogen;
+b.
+heilpädagogische Früherzieherinnen und Früherzieher;
+c.
+Logopädinnen und Logopäden;
+4
+
+410.132
+d.
+e.
+f.
+g.
+
+Audiopädagoginnen und Audiopädagogen;
+Visiopädagoginnen und Visiopädagogen;
+Sozialpädagoginnen und Sozialpädagogen;
+weitere ausgewiesene Fachpersonen, die sich für die Durchführung
+verstärkter Massnahmen eignen und behinderungsspezifisch ausgebildet sind.
+
+3
+
+Als zusätzliches Personal gelten:
+a.
+Klassenassistenzen mit pädagogischer Ausbildung;
+b.
+Klassenassistenzen ohne pädagogische Ausbildung;
+c.
+persönliche Assistenz ohne pädagogische Ausbildung.
+Art. 9
 
 b. bei separativer Sonderschulung
 
 1
 
 Bei separativer Sonderschulung fällt der Einsatz von Fachpersonal und
-zusätzlichem Personal in die Zuständigkeit der verantwortlichen Sonderschulinstitution.
-Art. 9
+zusätzlichem Personal in die Zuständigkeit der verantwortlichen Schule.
+Vorbehalten bleibt Spezialwissen, welches die vorgesehene Schule nicht
+abdeckt und wofür die Bewilligungsinstanz zusätzliche Fachpersonen verfügen kann.
+Art. 10
 
 c. bei integrativer Sonderschulung
 
 1
 
-Bei integrativer Sonderschulung wird für die Durchführung der verstärkten Massnahmen Fachpersonal eingesetzt.
+Bei integrativer Sonderschulung wird für die Durchführung der verstärkten Massnahmen je nach Bedarf Fachpersonal und bzw. oder eine persönliche Assistenz eingesetzt.
 2
 
-Ergänzend zum Fachpersonal muss zur Unterstützung der integrativen
-Sonderschulung zusätzliches Personal eingesetzt werden, wenn die Klassengrösse 16 bis 18 Schülerinnen und Schüler übersteigt oder wenn die
-Schülerin bzw. der Schüler mit einer Behinderung für die Teilnahme am
-Unterricht eine unterstützende bzw. beaufsichtigende Begleitung benötigt.
-3
-
-Als Fachpersonal gelten:
-a.
-Schulische Heilpädagoginnen und Heilpädagogen;
-b.
-heilpädagogische Früherzieherinnen und Früherzieher;
-c.
-Logopädinnen und Logopäden;
-d.
-Audiopädagoginnen und Audiopädagogen;
-
-4
-
-410.132
-e.
-
-weitere ausgewiesene Fachpersonen, die sich für die Durchführung
-verstärkter Massnahmen eignen – insbesondere systemisch ausgebildete Beraterinnen und Berater bei Verhaltensbehinderungen.
-
-4
-
-Als zusätzliches Personal gelten:
-a.
-Klassenassistenzen (Lehrpersonen ohne behinderungsspezifische
-Fachausbildung);
-b.
-Klassenhilfen (Personen ohne pädagogische Ausbildung).
-5
-
-Ebenfalls als zusätzliches Personal gilt das Personal der Schulleitung
-bzw. Schuladministration, welches während der Durchführung der integrativen Sonderschulmassnahme mit der Fallführung betraut wird.
-Art. 10
-1
-
-Finanzierung des Personals bei integrativer Sonderschulung
-
-Das Fachpersonal wird vom Kanton finanziert
-
-2
-
-Das zusätzliche Personal wird von der Einwohnergemeinde, welche die
-integrative Sonderschulung in ihrer Volksschule durchführt, finanziert.
-3
-
-Der Einwohnergemeinde obliegt auch die Finanzierung des Fachpersonals, wenn diesem Aufgaben des zusätzlichen Personals gemäss Art. 9
-Abs. 2 und 5 dieser Ausführungsbestimmungen zugewiesen werden.
+Ergänzend müssen bei integrativer Sonderschulung Klassenassistenzen
+eingesetzt werden, wenn die Klassensituation oder die Integration der
+Schülerin oder des Schülers mit einer Beeinträchtigung dies erfordert.
 Art. 11
 
-Verhältnismässigkeit der integrativen Sonderschulung
+Sonderschulbedingter Transport
 
 1
 
-Die integrative Sonderschulung gewährleistet für die Schülerin oder den
-Schüler mit einer Behinderung eine bedarfsgerechte Förderung und
-Betreuung. Im Einzelfall ist abzuwägen, ob die Chancen für eine positive
-persönliche Entwicklung und die erstmalige berufliche Eingliederung längerfristig besser mit integrativen oder separativen Massnahmen intakt
-bleiben.
+Bei Kindern im Vorschulalter und bei integrativer Sonderschulung organisieren in der Regel die Eltern den Schulweg sowie den Weg zu einer
+Therapie.
 2
 
-Grundsätzlich fördern Kanton und Einwohnergemeinden im Rahmen ihrer Zuständigkeiten eine integrative Haltung und integratives Fachwissen
-des Schulpersonals.
+Bei separativer Sonderschulung organisiert die Schule oder das Amt für
+Volks- und Mittelschulen den Schulweg sowie den Weg zu einer
+Therapie.
 3
 
-Die Möglichkeiten und Grenzen des integrierenden Umfeldes und der
-Schulorganisation sind jedoch zu berücksichtigen, das heisst: Eine integrative Sonderschulung von Kindern und Jugendlichen mit einer Behinderung kann nur durchgeführt werden, wenn:
-a.
-die Erziehungsberechtigten, die Schulleitung und die beteiligten
-Lehrpersonen ihr Einverständnis geben;
-b.
-das erforderliche Fachpersonal zur Verfügung steht;
-
+In der Regel werden die behinderungsbedingten Kosten der öffentlichen
+Transportmittel für Fahrten auf dem direkten Weg oder die Kosten für den
+Transport mit dem Privatauto vergütet. Ausnahmsweise werden die
+Kosten eines Taxidienstes vergütet.
 5
 
 410.132
-c.
-d.
-
-der Unterricht und der Schulbetrieb ohne längerfristige und schwere
-Beeinträchtigung durchgeführt werden kann;
-die integrative Sonderschulung in den vor Ort vorhandenen infrastrukturellen Gegebenheiten stattfinden kann.
-
-4
-
-Der Aufwand der Einwohnergemeinde für Klassenassistenzen und Klassenhilfen soll in der Regel einen Drittel des kantonalen Aufwandes für
-Fachpersonal nicht übersteigen.
-5
-
-Der Gesamtaufwand für integrative Sonderschulung darf den voraussichtlichen Gesamtaufwand für eine separative Sonderschulung weder für
-den Kanton noch für die Einwohnergemeinde übersteigen.
-2.3. Zuständigkeiten
+2.2. Verfahren
 Art. 12
 
-Abklärungsverfahren
-a. Allgemeines
+Abklärungs- und Bewilligungsverfahren
 
 1
 
-Der Bedarf für verstärkte Massnahmen wird von der Abklärungsstelle
+Der Bedarf an verstärkten Massnahmen wird von der Abklärungsstelle
 grundsätzlich mit Hilfe des standardisierten Abklärungsverfahrens der
-schweizerischen Erziehungsdirektorenkonferenz EDK festgestellt.
+Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren (EDK)
+festgestellt.
 2
 
-Eine verstärkte Massnahme wird dem Kind bzw. Jugendlichen mit einer
-Behinderung als individuell zugesprochene Massnahme bewilligt.
+Die Abklärungsstelle stellt der Bewilligungsinstanz Antrag für verstärkte
+Massnahmen.
 3
 
-Verstärkte Massnahmen werden im Vieraugenprinzip diagnostiziert, das
-heisst:
+Durchführungsstelle ist die von der Bewilligungsinstanz mit der Durchführung der verstärkten Massnahme betraute Institution, Schule oder
+Fachperson.
+4
+
+Eine verstärkte Massnahme wird dem Kind oder Jugendlichen mit einer
+Beeinträchtigung als individuell zugesprochene Massnahme bewilligt.
+5
+
+Die heilpädagogische Früherziehung und die Logopädie im Vorschulbereich sind verstärkte Massnahmen, welche in der Regel nicht individuell
+verfügt werden.
+Art. 13
+
+Mehraugenprinzip
+
+1
+
+Das Abklärungs- und Bewilligungsverfahren erfolgt nach dem Mehraugenprinzip, das heisst:
 a.
 Bewilligungsinstanz und Abklärungsstelle dürfen nicht identisch sein;
 b.
 Abklärungsstelle und Durchführungsstelle dürfen nicht identisch
 sein.
-4
+2
 
-Bewilligungsinstanz ist das Amt für Volks- und Mittelschulen.
-
-5
-
-Abklärungsstelle ist der Schulpsychologische Dienst bzw. bei somatischen Behinderungsarten (z.B. Hör- und Sehbehinderungen, Körperbehinderungen, Mehrfachbehinderungen) eine medizinische Fachstelle.
-6
-
-Durchführungsstelle ist die mit der Durchführung der verstärkten Massnahme betraute Institution oder Fachperson.
-Art. 13
-1
-
-b. Ausnahmen
-
-Das Vieraugenprinzip gilt nicht, wenn:
+Das Mehraugenprinzip gilt nicht, wenn:
 a.
 die Durchführungsstelle pauschal über einen Leistungsauftrag mit
-fester Pensengrösse finanziert wird (z.B. Heilpädagogische Früherziehung);
+fester Pensengrösse finanziert wird;
+b.
+die fachspezifische Abklärung nur durch die Durchführungsstelle
+gewährleistet werden kann; in diesem Fall muss nach Möglichkeit
+die Dienststellenleitung als Abklärungsstelle und eine andere Fachperson als Durchführungsstelle walten.
+
 6
 
 410.132
-b.
-
-die fachspezifische Abklärung nur durch die Durchführungsstelle
-gewährleistet werden kann (z.B. Logopädischer Dienst). In diesem
-Fall muss nach Möglichkeit die Dienststellenleitung als Abklärungsstelle und eine andere Fachperson als Durchführungsstelle walten.
-
-2
-
-Abklärung und Fallführung kann das Amt für Volks- und Mittelschulen in
-begründeten Ausnahmefällen an Dritte delegieren.
-3
-
-Durch private Fachpersonen ohne Bewilligung des Amts für Volks- und
-Mittelschulen durchgeführte Abklärungen werden nur anerkannt, wenn sie
-durch die zuständige kantonale Abklärungsstelle überprüft und bei Bedarf
-ergänzt worden sind.
-4
-
-Die Durchführung verstärkter Massnahmen durch private Fachpersonen
-wird vom Kanton nur in begründeten Fällen finanziert. Die Massnahme
-muss insbesondere vom Amt für Volks- und Mittelschulen auf Antrag der
-kantonalen Abklärungsstelle vor Behandlungsbeginn bewilligt sein.
+2.3. Zuständigkeiten und Aufgaben
 Art. 14
 
-c. Schulpsychologischer Dienst
+Allgemeines
 
 1
 
-Der Schulpsychologische Dienst übernimmt während der Abklärungsphase die Fallführung.
+Der Schulpsychologische Dienst ist kantonale Abklärungsstelle. Je nach
+Beeinträchtigung wirken weitere Fachstellen mit.
+2
+
+In begründeten Ausnahmefällen kann das Amt für Volks- und Mittelschulen die Abklärung an Dritte delegieren.
+3
+
+Eine Abklärung von Dritten ohne Bewilligung des Amts für Volks- und
+Mittelschulen wird nur anerkannt, wenn sie durch die zuständige kantonale Abklärungsstelle überprüft und bei Bedarf ergänzt worden ist.
+4
+
+Das Amt für Volks- und Mittelschulen ist kantonale Bewilligungsinstanz
+für verstärkte Massnahmen. Es beauftragt eine Durchführungsstelle mit
+der Umsetzung der verstärkten Massnahmen.
+5
+
+Bei Vorhandensein eines Angebots seitens des Kantons kann die
+Durchführung verstärkter Massnahmen durch Dritte nur in begründeten
+Ausnahmefällen und nur vor Behandlungsbeginn bewilligt werden.
+Art. 15
+
+Schulpsychologischer Dienst
+
+1
+
+Der Schulpsychologische Dienst übernimmt während der Abklärungsphase die Fallführung, es sei denn, die Fallführung sei ausnahmsweise
+mit der Delegation der Abklärung ebenfalls an Dritte delegiert worden.
 2
 
 Er sorgt als fallführende Instanz für die Evaluation einer angemessenen
-Sonderschulmassnahme und beantragt diese nach Anhörung aller Beteiligten, insbesondere der Erziehungsberechtigten, der Lehrpersonen und
-der Schulleitung in Vertretung der Einwohnergemeinde, dem Amt für
-Volks- und Mittelschulen.
-Art. 15
+Sonderschulmassnahme unter Anhörung aller Beteiligten, insbesondere
+der Erziehungsberechtigten bzw. Eltern, der Lehr- und Fachpersonen sowie der Schulleitung.
+3
+
+Der Schulpsychologische Dienst stellt dem Amt für Volks- und Mittelschulen Antrag für individuelle verstärkte Massnahmen.
+Art. 16
 
 Durchführungsstelle
 
 1
 
-Die Durchführungsstelle übernimmt nach der Abklärungsphase die Fallführung und führt die bewilligte verstärkte Massnahme durch.
+Die Durchführungsstelle übernimmt nach Rechtskraft der verfügten
+Massnahmen die Fallführung und führt die bewilligten verstärkten Massnahmen durch.
 2
 
-Sie sorgt unter Einbezug aller Beteiligten in angemessenen Abständen
-für eine Überprüfung der bewilligten Sonderschulmassnahme:
+Sie sorgt in angemessenen Abständen für eine Überprüfung der bewilligten verstärkten Massnahme:
 a.
 bei integrativer Sonderschulung in der Regel alle ein bis zwei Jahre;
 b.
-bei separativer Sonderschulung in der Regel alle zwei bis vier Jahre.
-Art. 16
+bei separativer Sonderschulung in der Regel alle zwei bis vier Jahre;
+7
+
+410.132
+c.
+
+bei Beratung und Unterstützung in der Regel jährlich.
+
+Art. 17
 
 Heilpädagogische Früherziehung
 
 1
 
-Bei Kindern mit Behinderungen, Entwicklungsverzögerungen, sowie Entwicklungseinschränkungen und -gefährdungen im Vorschulalter (0 bis 6
-Jahre) ist die heilpädagogische Früherziehung Abklärungs- und Durchführungsstelle und hat die Fallführung inne.
-7
-
-410.132
+Bei Kindern im Vorschulalter mit einer Behinderung, Entwicklungsverzögerung, Entwicklungseinschränkung oder Entwicklungsgefährdung ist die
+heilpädagogische Früherziehung Abklärungs- und Durchführungsstelle.
 2
 
-Ihre Zuständigkeit endet spätestens auf Ende Oktober des Schuljahres,
-in welchem das behandelte Kind in das erste Primarschuljahr eintritt.
+Die heilpädagogische Früherziehung hat die Fallführung inne.
+
 3
 
-Schlägt die heilpädagogische Früherziehung für die Einschulung verstärkte Massnahmen vor, übergibt sie die Fallführung im Sinne des
-Vieraugenprinzips an den Schulpsychologischen Dienst.
-Art. 17
+Die heilpädagogische Früherziehung wird in der Regel am Wohnort des
+Kindes durchgeführt.
+4
 
-Berufsberatung der Invalidenversicherung
+Schlägt die heilpädagogische Früherziehung für die Einschulung verstärkte Massnahmen vor, übergibt sie die Fallführung im Sinne des Mehraugenprinzips an den Schulpsychologischen Dienst. Wird im Kindergarten
+eine integrative Sonderschulung verfügt, endet die heilpädagogische Früherziehung nach einer kurzen Übergabezeit.
+5
 
-1
-
-Im Hinblick auf die erstmalige berufliche Eingliederung von Jugendlichen
-mit einer Behinderung übernimmt bei Bedarf die Berufsberatung der Invalidenversicherung spätestens nach Abschluss der obligatorischen Schulzeit bzw. des zwanzigsten Altersjahres die Fallführung.
-2
-
-Die Durchführungsstelle, der Schulpsychologische Dienst und die
-Berufs- und Weiterbildungsberatung des Kantons nehmen in enger Zusammenarbeit rechtzeitig den Kontakt mit den zuständigen Mitarbeiterinnen und Mitarbeitern der IV-Stelle auf.
+Die Zuständigkeit endet spätestens auf Ende Dezember des obligatorischen Kindergartens.
 Art. 18
 
-Kompetenzzentren für integrative Sonderschulung
+Beratung und Unterstützung
 
 1
 
-Folgende Sonderschulinstitutionen und Dienststellen gelten für den
-Kanton als Kompetenzzentren für integrative Sonderschulung:
-a.
-Sonderschule Rütimattli, Sachseln, für Kinder und Jugendliche mit
-geistiger Behinderung;
-b.
-Sonderschule Rodtegg, Luzern, für Kinder und Jugendliche mit körperlicher Behinderung;
-c.
-Sonderschule Hohenrain, Hohenrain, für Kinder und Jugendliche mit
-Hörbehinderung;
-d.
-Sonderschule Sonnenberg, Baar, für Kinder und Jugendliche mit
-Sehbehinderung;
-e.
-Logopädischer Dienst des Kantons für Kinder und Jugendliche mit
-Sprachbehinderung;
-f.
-Schulpsychologischer Dienst des Kantons für Kinder und Jugendliche mit Verhaltensbehinderung.
+Im Vorschulbereich wird Beratung und Unterstützung bei einer auditiven
+oder visuellen Beeinträchtigung verfügt.
+2
+
+Beratung und Unterstützung kann bei integrativer und separativer
+Sonderschulung verfügt werden.
+3
+
+Für die Beratung und Unterstützung beauftragt der Kanton bei Bedarf
+Kompetenzzentren. Die Kompetenzzentren erhalten mit der Verfügung
+des Amts für Volks- und Mittelschulen den individuellen Auftrag. Der verfügte Umfang ist als Maximum zu verstehen.
+4
+
+Die Kompetenzzentren beraten und unterstützen insbesondere die Lehrund Fachpersonen, die Erziehungsberechtigten bzw. Eltern und bei Bedarf das Kind oder den Jugendlichen.
 Art. 19
 1
 
-Zuständigkeiten
+Anstellung des Personals bei integrativer Sonderschulung
 
-Integrative Sonderschulungen gemäss Art. 18 Bst. a dieser Ausführungsbestimmungen werden als Verbundaufgabe durch die Schulleitung
-der Sonderschule Rütimattli, der Schulleitung der Volksschule und dem
-zuständigen Fachpersonal wahrgenommen.
+Das Fachpersonal sowie das zusätzliche Personal für integrative
+Sonderschulung werden durch den Schulträger angestellt und durch die
+Schulleitung geführt.
+
 8
 
 410.132
 2
 
-Das Fachpersonal für integrative Sonderschulungen gemäss Art. 18
-Bst. a dieser Ausführungsbestimmungen wird durch die Einwohnergemeinde angestellt, durch die Schulleitung der Einwohnergemeinde geführt, vom Kanton finanziert und von der Schulleitung der Sonderschule
-Rütimattli fachlich beraten, beaufsichtigt und in Zusammenarbeit mit der
-Lehrerinnen- und Lehrerweiterbildung weitergebildet.
-3
-
-Integrative Sonderschulungen gemäss Art. 18 Bst. b bis d dieser Ausführungsbestimmungen werden durch die Kompetenzzentren selbstständig durchgeführt und vom Kanton finanziert.
-4
-
-Bei integrativen Sonderschulungen gemäss Art. 18 Bst. e und f dieser
-Ausführungsbestimmungen müssen die Kompetenzen im Einzelfall durch
-das Amt für Volks- und Mittelschulen bewilligt und einer geeigneten Fachperson oder Institution übertragen werden.
-Art. 20
-
-Regelung der Anstellungsverhältnisse bei vorzeitiger Beendigung der integrativen Sonderschulung
-
-1
-
-Muss die integrative Sonderschulung beispielsweise infolge Wechsels
-von integrativer zu separativer Sonderschulung vor Ablauf des Arbeitsvertrags des zuständigen Fachpersonals vorzeitig beendet werden, bestehen
-folgende Möglichkeiten, das Anstellungsverhältnis zu regeln:
+Muss die integrative Sonderschulung vorzeitig beendet werden, werden
+folgende Möglichkeiten, das Anstellungsverhältnis mit dem dafür eingesetzten Personal im gegenseitigen Einverständnis zu regeln, geprüft:
 a.
-Anpassung des Arbeitspensums im gegenseitigen Einverständnis;
+Weiterführung des Anstellungsverhältnisses mit entsprechender Reduktion des Arbeitspensums;
 b.
-Weiterführung des Anstellungsverhältnisses mit neuem Auftrag für
-integrative Sonderschulung zulasten des Kantons, notfalls in einer
-anderen Gemeinde;
+Weiterführung oder neues Anstellungsverhältnis mit neuem Auftrag
+für integrative Sonderschulung zulasten des Kantons;
 c.
 Weiterführung des Anstellungsverhältnisses mit neuen Aufgaben im
 Auftrag und zulasten der Einwohnergemeinde.
-2
-
-Ist keine zumutbare Weiterbeschäftigung möglich, kann notfalls eine
-Kündigung des Arbeitsverhältnisses unter Einhaltung der gesetzlichen
-Fristen vorgenommen werden. In diesem Fall tragen Kanton und
-Einwohnergemeinde die Kosten bis zum Kündigungstermin je hälftig.
 3
 
-Ausgenommen von diesen Bestimmungen sind integrative Sonderschulungen gemäss Art. 19 Abs. 3 dieser Ausführungsbestimmungen.
-Art. 21
+Ist keine dieser Möglichkeiten zumutbar, kann eine Kündigung des
+Arbeitsverhältnisses unter Einhaltung der gesetzlichen Fristen vorgenommen werden. In diesem Fall tragen Kanton und Einwohnergemeinde die
+Kosten bis zum Kündigungstermin je hälftig.
+Art. 20
 
-Privatschulen anstelle von Sonderschulinstitutionen
+Finanzierung des Personals bei integrativer Sonderschulung
 
 1
 
-Das Amt für Volks- und Mittelschulen kann in Ausnahmefällen gemäss
-Art. 2 Abs. 1 Bst. c der Verordnung über die Leistungsangebote in den
-Bereichen Sozialpädagogik, Sonderschulung und Behindertenförderung
-eine Privatschule anstelle von Sonderschulinstitutionen mit der Durchführung von separativen Sonderschulmassnahmen beauftragen.
-9
-
-410.132
+Das bewilligte Fachpersonal, die bewilligte persönliche Assistenz sowie
+zusätzlich beauftragte Kompetenzzentren werden vom Kanton finanziert.
 2
 
-Dies gilt insbesondere für Schülerinnen und Schüler mit Verhaltensbehinderungen, wenn innerhalb nützlicher Frist keine geeigneten Sonderschulplätze zur Verfügung stehen.
-3
-
-Die Platzierung von Kindern und Jugendlichen mit geistigen Behinderungen in Privatschulen ist ausgeschlossen.
-4
-
-Das Amt für Volks- und Mittelschulen entscheidet, welche Privatschulen
-als Durchführungsstelle für separative Sonderschulung anstelle von
-Sonderschulinstitutionen in Frage kommen.
+Klassenassistenzen werden von der Einwohnergemeinde finanziert,
+auch wenn dafür Fachpersonal eingesetzt wird. Gleiches gilt für weiteres
+Personal, welches die Einwohnergemeinde einsetzt.
 3. Sonderpädagogik im Bereich der Förderangebote
-Art. 22
-
-Besondere pädagogische Bedürfnisse
-
-1
-
-Als Kinder mit besonderen pädagogischen Bedürfnissen gelten sowohl
-Kinder mit Lerndefiziten, wie auch Kinder, die zu weitergehenden Leistungen fähig sind (Begabtenförderung) und deren besonderer Schulungsbedarf nicht im 2. Abschnitt dieser Ausführungsbestimmungen Sonderpädagogik im Bereich der Sonderschulung geregelt ist.
-2
-
-Besondere pädagogische Bedürfnisse sind nach einem ganzheitlichen
-Förderverständnis in allen Bereichen (Sachkompetenz, Selbstkompetenz
-und Sozialkompetenz) zu fördern.
-3
-
-Die Förderung besonderer pädagogischer Bedürfnisse ist Sache der
-Einwohnergemeinde.
-Art. 23
-
-Organisation der Förderangebote
-
-1
-
-Es sind zwei Schulformen von integrativer Förderung zulässig:
-a.
-Integrative Förderung mit bedarfsgerechter Verteilung der
-heilpädagogischen Ressourcen auf alle Stufen und Klassen;
-b.
-Integrative Förderung in „Integrativen Mehrjahrgangsklassen“, welchen eine Heilpädagogin oder ein Heilpädagoge mit etwa fünfzig
-Stellenprozent zugeordnet ist. Die übrigen Klassen erhalten gemeinsam ein schwächer dotiertes heilpädagogisches Pensum.
-2
-
-Integrative Mehrjahrgangsklassen umfassen in der Regel maximal
-16 Schülerinnen und Schüler, wovon etwa vier besondere pädagogische
-Bedürfnisse aufweisen dürfen.
-3
-
-Beide Schulformen von integrativer Förderung verfügen insgesamt in etwa über den gleichen Pensenpool für integrative Förderung.
-
-10
-
-410.132
-4
-
-Das Amt für Volks- und Mittelschulen führt eine Arbeitsgruppe für integrative Schulungsformen zur Koordination, Qualitätssicherung und Weiterentwicklung der integrativen Schulungsformen. Die Einwohnergemeinde entsendet je eine verantwortliche Fachperson für integrative Schulungsformen in die Arbeitsgruppe.
-Art. 24
-
-Anspruchsberechtigung für Förderangebote
-
-1
-
-Die Einwohnergemeinde stellt gemäss Art. 73 und 74 BiG Förderangebote für folgende besonderen pädagogischen Bedürfnisse sicher:
-a.
-Lernbehinderungen;
-b.
-Lernstörungen;
-c.
-Entwicklungsverzögerungen;
-d.
-Verhaltensauffälligkeiten;
-e
-Begabtenförderung;
-f.
-Teilleistungsschwächen (Legasthenie/Dyskalkulie);
-g.
-Deutsch als Zweitsprache.
-Art. 25
+Art. 21
 
 Zuständigkeiten
 
 1
 
 Die Schulleitung trägt die Verantwortung für die Organisation, Evaluation
-und Weiterentwicklung der Förderangebote.
+und Weiterentwicklung der Förderangebote. Sie sorgt insbesondere für eine gute Verteilung der Schülerinnen und Schüler mit besonderen
+pädagogischen Bedürfnissen auf die Klassen und eine bedarfsgerechte
+Verteilung der Ressourcen.
 2
 
 Die Klassenlehrperson trägt die Gesamtverantwortung für die Schulung,
@@ -595,71 +492,102 @@ Förderung und Beratung der ihr zugeteilten Schülerinnen und Schüler mit
 besonderen pädagogischen Bedürfnissen.
 3
 
-Die Lehrperson für schulische Heilpädagogik bzw. für integrative Förderung ist verantwortlich für die Durchführung der Förderangebote einschliesslich Unterstützung und Beratung der Klassenlehrperson und der
-Erziehungsberechtigten.
-4
+Die Fachperson für integrative Förderung ist verantwortlich für die
+Durchführung der Förderangebote einschliesslich Beratung der Klassenlehrperson und der Erziehungsberechtigten bzw. Eltern.
 
-Die Erziehungsberechtigten und die Schülerin oder der Schüler mit besonderem Förderbedarf werden in den Entscheidungsprozess bezüglich
-Fördermassnahmen einbezogen und nehmen an den Standortgesprächen teil.
-
-11
+9
 
 410.132
-Art. 26
+4
 
-Verteilung der Ressourcen
+Die Erziehungsberechtigten bzw. Eltern und die Schülerin oder der
+Schüler mit besonderen pädagogischen Bedürfnissen werden in den Entscheidungsprozess bezüglich Fördermassnahmen einbezogen und nehmen an den Standortgesprächen teil.
+Art. 22
+
+Personalressourcen
 
 1
 
-Die Einwohnergemeinde stellt den Schulen pro 80 bis 110 Schülerinnen
-und Schüler beziehungsweise vier bis sechs Bezugsklassen ein Vollpensum einer schulischen Heilpädagogin oder eines schulischen Heilpädagogen für die Förderangebote gemäss Art. 24 Abs. a bis f dieser Ausführungsbestimmungen zur Verfügung.
+Die Einwohnergemeinde stellt den Schulen pro Schülerin oder Schüler
+mindestens 1,25 Prozent eines Vollpensums einer schulischen
+Heilpädagogin oder eines schulischen Heilpädagogen für die Förderangebote zur Verfügung.
 2
 
-Davon werden für die Begabtenförderung etwa sieben bis zehn Prozent
-bzw. zwei bis drei Lektionen eines 100-Prozent-Pensums für Förderangebote eingesetzt.
+Von einem Vollpensum werden für die Begabungs- und Begabtenförderung rund sieben bis zehn Prozent eingesetzt.
 3
 
-Die Indikation für die Behandlung von Teilleistungsschwächen, insbesondere von Legasthenien, wird vom Schulpsychologischen Dienst festgestellt. Für die Behandlung passt die Einwohnergemeinde das
-heilpädagogische Pensum für die Förderangebote bedarfsgerecht an.
+Eine Lese- und Rechtschreibstörung oder Rechenstörung wird vom
+Schulpsychologischen Dienst abgeklärt und festgestellt. Der Schulpsychologische Dienst kann eine Empfehlung für entsprechende Förderangebote abgeben.
 4
 
 Zusätzlich zum Pensum für schulische Heilpädagogik trägt die
-Einwohnergemeinde die Kosten für Deutsch als Zweitsprache (Art. 24
-Bst. g dieser Ausführungsbestimmungen).
+Einwohnergemeinde die Kosten für den Unterricht in Deutsch als Zweitsprache.
 5
 
-Die gemäss Anhang 1 Ziff. 2.5 und 2.7 der Lehrpersonenverordnung
-vom 25. April 2008 gewährte Reduktion der Unterrichtsverpflichtung bei
-Lehrpersonen für integrative Förderung ist für fachspezifische Besprechungen mit den Klassenlehrpersonen einzusetzen.
-4. Schluss- und Übergangsbestimmungen
-Art. 27
+Die Reduktion der Unterrichtsverpflichtung bei Lehrpersonen für integrative Förderung (Anhang 1 Ziff. 2.5 und 2.7 LPV 8)) ist für fachspezifische
+Besprechungen einzusetzen.
+4. Sonderpädagogik im Bereich des Nachteilsausgleichs
+Art. 23
 
-Vollzugsrichtlinien
-
-1
-
-Das Bildungs- und Kulturdepartement kann nach Bedarf Vollzugsrichtlinien zu weiteren Einzelheiten der Sonderpädagogik, insbesondere zu den
-Förderangeboten, erlassen.
-Art. 28
-
-Aufhebung bisheriger Erlasse
+Allgemeines
 
 1
 
-Das Reglement des Erziehungsrates für die Integration von Kindern und
-Jugendlichen mit geistigen Behinderungen in Kindergarten und Volksschule vom 29. Januar 20047) wird aufgehoben.
-Art. 29
+Der Nachteilsausgleich ist eine individuelle Massnahme, welche zum
+Ziel hat, Nachteile einer Schülerin oder eines Schülers mit einer Behinderung bei Leistungsnachweisen auszugleichen oder zu verringern.
+2
+
+Wenn angepasste Lernziele vereinbart sind, kann im gleichen Fach kein
+Nachteilsausgleich gewährt werden.
+3
+
+Der Nachteilsausgleich wird nicht im Zeugnis vermerkt.
+
+8)
+
+10
+
+GDB 410.12
+
+410.132
+Art. 24
+
+Zuständigkeiten
+
 1
 
-Inkrafttreten
+Der Schulpsychologische Dienst stellt den Anspruch auf Massnahmen
+des Nachteilsausgleichs fest. In einem Gutachten hält er die Diagnose
+und deren Auswirkungen fest und macht Massnahmenvorschläge.
+2
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
+Nach Anhörung der betroffenen Personen entscheidet die Schulleitung
+unter Berücksichtigung des Gutachtens über den Antrag auf Nachteilsausgleich und die zu treffenden Massnahmen.
+3
 
-7)
+Organisation und Durchführung des Nachteilsausgleichs gehören zum
+beruflichen Auftrag der Lehrpersonen.
+4
 
-12
+Die Finanzierung der Massnahmen, insbesondere der Beizug von weiteren Personen für die Umsetzung des Nachteilsausgleichs, ist Sache des
+Schulträgers.
+5. Schlussbestimmungen
+Art. 25
 
-Nicht veröffentlicht
+Vollzug
+
+1
+
+Das Bildungs- und Kulturdepartement überwacht den einheitlichen
+Vollzug dieser Ausführungsbestimmungen. Es kann Vollzugsrichtlinien erlassen.
+
+__
+
+Informationen zum Erlass:
+Ursprüngliche Fundstelle: OGS 2024, 1
+Ursprüngliches Inkrafttreten: 1. August 2024
+
+11
 
 410.132
 
@@ -674,17 +602,17 @@ Element
 
 Fundstelle
 
-30.11.2010
+23.01.2024
 
-01.01.2011
+01.08.2024
 
 Erlass
 
 Erstfassung
 
-OGS 2010, 83
+OGS 2024, 1
 
-13
+12
 
 410.132
 
@@ -701,12 +629,12 @@ Fundstelle
 
 Erlass
 
-30.11.2010
+23.01.2024
 
-01.01.2011
+01.08.2024
 
 Erstfassung
 
-OGS 2010, 83
+OGS 2024, 1
 
-14
+13
