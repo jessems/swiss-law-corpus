@@ -1,29 +1,31 @@
 ---
 jurisdiction: "VS"
 number: "921.100"
-title: "Verordnung über den Wald und die Naturgefahren"
+title: "Verordnung über den Wald"
 lang: "de"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/2429/show_as_json"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/3341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18725"
 format: "lexwork"
 ---
 
 921.100
 
-Verordnung<br>über den Wald und die Naturgefahren
+Verordnung<br>über den Wald \*
 
-vom 30.01.2013 (Stand 01.05.2018)
+(kWaV)
+
+vom 30.01.2013 (Stand 01.08.2024)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen Artikel 57 der Kantonsverfassung;
 
-eingesehen die Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
+eingesehen die Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 
-eingesehen das Gesetz über den Wald und die Naturgefahren vom 14. September 2011;
+eingesehen das Gesetz über den Wald vom 14. September 2011 (kWaG);
 
-auf Antrag des Departements für Verkehr, Bau und Umwelt,
+auf Antrag des für die Umwelt zuständigen Departements, \*
 
 verordnet:
 
@@ -299,61 +301,15 @@ verordnet:
 
 <sup>1</sup> Die für den Unterhalt von öffentlichen Strassen, Gewässern, Flugschneisen, Eisenbahnlinien oder anderen Werken, die regelmässige Waldeingriffe erfordern, verantwortlichen Organe, erstellen für diesen Unterhalt ein Mehrjahresprogramm, das sie der Dienststelle zur Genehmigung vorlegen.
 
-# 5 Schutz vor Naturgefahren
+# 5 … \*
 
-###### Art. 31 Anwendungsbereich
+###### Art. 31 \* …
 
-<sup>1</sup> Die Bestimmungen dieses Kapitels präzisieren die Aufgaben und Zuständigkeiten im Bereich der Abwehr von Naturgefahren zum Schutz von Menschen, Tieren und erheblichen Sachwerten im Falle von Lawinen, Bodeninstabilitäten und den Murgängen in Wasserläufen, welche durch das kantonale Inventar der öffentlichen Oberflächengewässer nicht erfasst sind.
+###### Art. 32 \* …
 
-###### Art. 32 Aufgaben und Rolle der Dienststelle
+###### Art. 33 \* …
 
-<sup>1</sup> Die Dienststelle ist die zuständige kantonale Fachstelle für die Vorsorge und den Schutz gegen die Naturgefahren, die in dieser Gesetzgebung geregelt sind.
-
-<sup>2</sup> Die Dienststelle gilt als direkter Ansprechpartner für die Einwohnergemeinden und Dritte bezüglich aller mit den Naturgefahren verbundenen, finanziell unterstützten Projekte. Sie gewährleistet die Koordination mit den anderen betroffenen Dienststellen und spezialisierten Organen.
-
-<sup>3</sup> Die Einwohnergemeinden und Dritte haben vor Inangriffnahme eines finanziell unterstützungsfähigen Projekts die Dienststelle zu kontaktieren. Das Vorhandensein einer vorgängigen positiven Vormeinung der Dienststelle zum Projekt gilt als unabdingbare Voraussetzung für die Einleitung der weiteren Schritte und der Gewährung von finanziellen Förderungsbeiträgen.
-
-<sup>4</sup> Gemäss Absatz 1 und in Zusammenarbeit mit den betroffenen Dienststellen und spezialisierten Organen kümmert sich die Dienststelle um folgende Punkte:
-
-- a) berät und unterstützt die Einwohnergemeinden sowie Dritte im integralen Naturgefahrenmanagement;
-- b) gewährleist den administrativen und finanziellen Ablauf sowie das Controlling der subventionierten Massnahmen;
-- c) koordiniert die Vormeinungen zu Bauvorhaben, welche im Zusammenhang mit Naturgefahren stehen;
-- d) verfasst Vormeinungen zu subventionsfähigen Gesuchen betreffend die künstliche Lawinenauslösung sowie die Felssanierung;
-- e) informiert die Bevölkerung und Behörden im Rahmen ihrer Kompetenzen;
-- f) schliesst mit den betroffenen Einwohnergemeinden und Dritten Verträge betreffend die Beobachtung der Naturgefahren ab und überwacht die Einhaltung dieser Bestimmungen;
-- g) berät die kommunalen und regionalen Beobachter und organisiert ihre Ausbildung;
-- h) plant, errichtet, betreibt und unterhält die kantonalen Mess- und Überwachungsnetze in Koordination mit denjenigen des Bundes sowie in Zusammenarbeit mit den Einwohnergemeinden, den Werkeigentümern und den Anlagebetreibern.
-
-<sup>5</sup> Zur Erfüllung dieser Aufgaben kann die Dienststelle Leistungsverträge mit anderen Organen abschliessen.
-
-###### Art. 33 Grundlagen
-
-<sup>1</sup> Die Dienststelle erstellt, in Zusammenarbeit mit den betroffenen Dienststellen und spezialisierten Organen, die gemäss der Gesetzgebung in ihrem Zuständigkeitsbereich liegenden Grundlagen sowie die entsprechenden Grundlagendaten und führt sie nach:
-
-- a) den Gefahrenkataster und das Ereignisinventar;
-- b) die Gefahren- und Intensitätskarten;
-- c) das Schutzbauteninventar mit den allfälligen Schwachstellen und das entsprechende Wiederinstandstellungsprogramm;
-- d) die Konzepte und die Schutzziele auf dem kantonalen Plan, pro Gefahrenart und pro Kategorie des zu schützenden Objekts;
-- e) das Inventar der Standorte der künstlichen Lawinenauslösungen.
-
-<sup>2</sup> Die Einwohnergemeinden, die kantonalen Dienststellen sowie Dritte, die durch Naturereignisse betroffen sind, übermitteln der Dienststelle alle notwendigen Informationen für die Erstellung des Ereignisinventars.
-
-###### Art. 34 Kantonale Naturgefahrenkommission
-
-<sup>1</sup> Zur Sicherstellung der administrativen und technischen Koordination zwischen den Dienststellen und Fachleuten, die sich mit Naturgefahren beschäftigen, welche entweder unter die vorliegende oder die Wasserbaugesetzgebung fallen, ernennt das Departement eine kantonale Naturgefahrenkommission.
-
-<sup>2</sup> Zu den Aufgaben der Kommission gehören namentlich:
-
-- a) der Vorschlag zur Festlegung einer gemeinsamen Strategie für die unterschiedlichen Kategorien von Naturgefahren, insbesondere um Schutzziele zu definieren, um Konzepte, Empfehlungen und Richtlinien auszuarbeiten, Methoden zu entwickeln sowie die Forschung, Kommunikation und Massnahmenfinanzierung;
-- b) die Sicherstellung des Informationsaustauschs über Inventare, Projekte und Studien, um die Koordination zu gewährleisten und Synergien zu entwickeln;
-- c) die Sicherstellung der territorialen Koordination in den Grundlagen, bei den Gefahrenkarten, bei Projekten, Studien und anderen Massnahmen;
-- d) die Koordination bei der Erstellung von Vormeinungen in wichtigen Dossiers;
-- e) die Koordination der Tätigkeiten der kommunalen und regionalen Beobachtungsbeauftragten und der Informationsströme aus den Messnetzen;
-- f) die Feststellung des Handlungsbedarfs bei der Prävention, der Beobachtung und beim Schutz vor Naturgefahren und der Vorschlag der entsprechenden Massnahmen;
-- g) der Auftritt als Ansprechpartner für die Bundesstellen, namentlich im Rahmen der Finanzplanung, der Ausarbeitung von Mehrjahresprogrammen und technischer Abklärungen;
-- h) die Förderung des Austauschs mit den Kantonen und Partnern aus dem Ausland.
-
-<sup>3</sup> Die Kommission setzt sich zusammen aus dem Chef der Dienststelle, dem Chef der für den Wasserbau zuständigen Dienststelle sowie den betreffenden Sektionschefs. Je nach Bedarf kann sie weitere Fachleute aus den Sektionen sowie ebenfalls Vertreter der für die juristischen Fragen zuständigen Dienststelle des Departements, der für die zivile Sicherheit zuständigen Dienststelle sowie der für die Raumentwicklung zuständigen Dienststelle beiziehen. Ihr Vorsitz wird von den beiden Dienstchefs jeweils für die Dauer eines Jahres alternierend wahrgenommen.
+###### Art. 34 \* …
 
 # 6 Förderungsmassnahmen
 
@@ -518,10 +474,24 @@ CSW BO/Abl. 7/2013
 |---|---|---|---|---|
 | 30.01.2013 | 01.01.2013 | Erlass | Erstfassung | BO/Abl. 7/2013 |
 | 11.04.2018 | 01.05.2018 | Art. 45 Abs. 1, e) | geändert | BO/Abl. 16/2018 |
+| 17.07.2024 | 01.08.2024 | Erlasstitel | geändert | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Ingress | geändert | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Titel 5 | aufgehoben | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 31 | aufgehoben | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 32 | aufgehoben | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 33 | aufgehoben | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 34 | aufgehoben | RO/AGS 2024-084 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 30.01.2013 | 01.01.2013 | Erstfassung | BO/Abl. 7/2013 |
+| Erlasstitel | 17.07.2024 | 01.08.2024 | geändert | RO/AGS 2024-084 |
+| Ingress | 17.07.2024 | 01.08.2024 | geändert | RO/AGS 2024-084 |
+| Titel 5 | 17.07.2024 | 01.08.2024 | aufgehoben | RO/AGS 2024-084 |
+| Art. 31 | 17.07.2024 | 01.08.2024 | aufgehoben | RO/AGS 2024-084 |
+| Art. 32 | 17.07.2024 | 01.08.2024 | aufgehoben | RO/AGS 2024-084 |
+| Art. 33 | 17.07.2024 | 01.08.2024 | aufgehoben | RO/AGS 2024-084 |
+| Art. 34 | 17.07.2024 | 01.08.2024 | aufgehoben | RO/AGS 2024-084 |
 | Art. 45 Abs. 1, e) | 11.04.2018 | 01.05.2018 | geändert | BO/Abl. 16/2018 |

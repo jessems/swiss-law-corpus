@@ -1,29 +1,31 @@
 ---
 jurisdiction: "VS"
 number: "921.100"
-title: "Verordnung über den Wald und die Naturgefahren"
+title: "Verordnung über den Wald"
 lang: "fr"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/2429/show_as_json"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/3341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18725"
 format: "lexwork"
 ---
 
 921.100
 
-Ordonnance<br>sur les forêts et les dangers naturels
+Ordonnance<br>sur les forêts \*
 
-du 30.01.2013 (état 01.05.2018)
+(OcFo)
 
-Le Conseil d'Etat du Canton du Valais
+du 30.01.2013 (état 01.08.2024)
+
+Le Conseil d'Etat du canton du Valais
 
 vu l'article 57 de la Constitution cantonale;
 
-vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-vu la loi sur les forêts et les dangers naturels du 14 septembre 2011;
+vu la loi sur les forêts du 14 septembre 2011 (LcFo);
 
-sur la proposition du Département des transports, de l’équipement et de l’environnement,
+sur la proposition du département en charge de l'environnement, \*
 
 ordonne:
 
@@ -299,61 +301,15 @@ ordonne:
 
 <sup>1</sup> Les instances en charge de l’entretien des forêts le long des routes publiques, des cours d’eau, de lignes aériennes, des voies ferrées ainsi que de tout ouvrage nécessitant des interventions forestières périodiques établissent des programmes d’entretien pluriannuels à soumettre au service pour approbation.
 
-# 5 Protection contre les dangers naturels
+# 5 … \*
 
-###### Art. 31 Domaine d'application
+###### Art. 31 \* …
 
-<sup>1</sup> Les dispositions du présent chapitre précisent les tâches et compétences dans le domaine de la protection des personnes, des animaux et des biens de valeur notable contre les dangers naturels, tels que les avalanches, les instabilités de terrain et les laves torrentielles de cours d’eau qui ne figurent pas à l'inventaire cantonal des eaux publiques superficielles.
+###### Art. 32 \* …
 
-###### Art. 32 Missions et rôles du service
+###### Art. 33 \* …
 
-<sup>1</sup> Le service est le service cantonal compétent pour la prévention et la protection contre les dangers naturels réglés par cette législation.
-
-<sup>2</sup> Le service est l’interlocuteur direct des communes municipales et des tiers pour tout projet lié aux dangers naturels qu’il soutient financièrement. Il assure la coordination avec les services concernés et organes spécialisés.
-
-<sup>3</sup> Les communes municipales et les tiers contactent le service au début de tout projet soutenu financièrement par ce dernier. Le préavis positif du service est une condition préalable indispensable à toute démarche ultérieure et à un soutien financier.
-
-<sup>4</sup> En application de l’alinéa 1 et en collaboration avec les services concernés et les organes spécialisés, le service:
-
-- a) conseille et assiste les communes municipales et les tiers dans la gestion intégrée des risques naturels;
-- b) assure la gestion administrative et financière ainsi que le controlling des mesures subventionnées;
-- c) coordonne les préavis sur des projets de constructions exposées aux dangers naturels;
-- d) préavise, dans la mesure où elles sont subventionnées, les demandes de déclenchement artificiel d'avalanches ainsi que d'assainissement de falaises;
-- e) informe la population et les autorités dans son domaine de compétence;
-- f) conclut, avec les communes municipales et les tiers concernés, des contrats pour l'observation des dangers naturels et veille à leur application;
-- g) conseille les chargés d'observation communaux et régionaux et organise leur formation;
-- h) planifie, réalise, gère et entretient les réseaux cantonaux de mesure et de surveillance en coordination avec ceux de la Confédération ainsi qu'en collaboration avec les communes municipales, les propriétaires d'ouvrages et les exploitants d'installations.
-
-<sup>5</sup> Pour accomplir ces missions, le service peut conclure des mandats de prestations avec d'autres instances.
-
-###### Art. 33 Etudes de base
-
-<sup>1</sup> En collaboration avec les services concernés et les organes spécialisés et pour les domaines de compétence qui relèvent de cette législation, le service réalise et tient à jour les études de base suivantes ainsi que les bases de données correspondantes:
-
-- a) le cadastre des dangers et le cadastre des événements;
-- b) les cartes de dangers et d'intensité;
-- c) l'inventaire des ouvrages de protection avec leurs éventuelles défaillances et un programme de remise en état;
-- d) les concepts et les objectifs de protection sur le plan cantonal, par type de danger et par catégorie d'objet à protéger;
-- e) l'inventaire des sites de déclenchement artificiel d'avalanches.
-
-<sup>2</sup> Les communes municipales, services cantonaux et tiers concernés par des événements naturels transmettent les données nécessaires au service pour l’établissement du cadastre des événements.
-
-###### Art. 34 Commission cantonale des dangers naturels
-
-<sup>1</sup> En vue d’assurer la coordination administrative et technique entre les services et spécialistes concernés en matière de dangers naturels relevant de la présente loi ainsi que de celle sur l’aménagement des cours d’eau, le Département nomme une commission cantonale des dangers naturels.
-
-<sup>2</sup> La commission a notamment pour missions de:
-
-- a) proposer une stratégie commune aux diverses catégories de dangers naturels, en particulier en matière de définition des objectifs de protection, d'élaboration de concepts, de recommandations et de directives, de développements méthodologiques ainsi que de recherche, de communication et de financement des mesures;
-- b) assurer l'échange des informations sur les inventaires, projets et études en vue de garantir la coordination et de développer les synergies;
-- c) assurer la coordination territoriale des études de base, des cartes de dangers, de projets, d'études et autres mesures;
-- d) coordonner l'élaboration de préavis pour les dossiers d'importance;
-- e) coordonner les activités des chargés d'observation communaux et régionaux et des flux d'informations issus des réseaux de mesures;
-- f) identifier les besoins en matière de prévention, d'observation et de protection contre les dangers naturels et proposer les mesures correspondantes;
-- g) servir d'interlocuteur aux instances fédérales notamment dans le cadre de la planification financière, de l'élaboration de programmes pluriannuels et de consultations techniques;
-- h) favoriser les échanges avec les cantons et partenaires internationaux.
-
-<sup>3</sup> La commission se compose du chef du service et du chef du service en charge des cours d’eau ainsi que des chefs des sections concernées. Elle peut s’adjoindre, au gré des besoins, les compétences d’autres spécialistes des sections de même que de représentants du service en charge des questions juridiques du département, du service en charge de la sécurité civile et du service en charge du développement territorial. Sa présidence est assurée alternativement, pour la durée d’une année, par les chefs de service.
+###### Art. 34 \* …
 
 # 6 Mesures d'encouragement
 
@@ -518,10 +474,24 @@ RCV BO/Abl. 7/2013
 |---|---|---|---|---|
 | 30.01.2013 | 01.01.2013 | Acte législatif | première version | BO/Abl. 7/2013 |
 | 11.04.2018 | 01.05.2018 | Art. 45 al. 1, e) | modifié | BO/Abl. 16/2018 |
+| 17.07.2024 | 01.08.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Préambule | modifié | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Titre 5 | abrogé | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 31 | abrogé | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 32 | abrogé | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 33 | abrogé | RO/AGS 2024-084 |
+| 17.07.2024 | 01.08.2024 | Art. 34 | abrogé | RO/AGS 2024-084 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 30.01.2013 | 01.01.2013 | première version | BO/Abl. 7/2013 |
+| Titre de l'acte législatif | 17.07.2024 | 01.08.2024 | modifié | RO/AGS 2024-084 |
+| Préambule | 17.07.2024 | 01.08.2024 | modifié | RO/AGS 2024-084 |
+| Titre 5 | 17.07.2024 | 01.08.2024 | abrogé | RO/AGS 2024-084 |
+| Art. 31 | 17.07.2024 | 01.08.2024 | abrogé | RO/AGS 2024-084 |
+| Art. 32 | 17.07.2024 | 01.08.2024 | abrogé | RO/AGS 2024-084 |
+| Art. 33 | 17.07.2024 | 01.08.2024 | abrogé | RO/AGS 2024-084 |
+| Art. 34 | 17.07.2024 | 01.08.2024 | abrogé | RO/AGS 2024-084 |
 | Art. 45 al. 1, e) | 11.04.2018 | 01.05.2018 | modifié | BO/Abl. 16/2018 |
