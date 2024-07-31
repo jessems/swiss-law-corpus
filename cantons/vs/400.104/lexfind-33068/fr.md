@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "400.104"
 title: "Reglement über die Anwendungsmodalitäten der Aktion Schneesports"
 lang: "fr"
-version: "2021-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.104/versions/3001/show_as_json"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.104/versions/3479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33068"
 format: "lexwork"
 ---
 
 400.104
 
-Règlement<br>concernant les modalités d'application de l'action sports de neige
+Règlement<br>concernant les modalités d'application de l'action sports de neige \*
 
-du 25.11.2020 (état 01.12.2021)
+(RASN)
+
+du 25.11.2020 (état 01.08.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -55,7 +57,7 @@ ordonne: [^1]
 
 <sup>3</sup> Les parents dont les enfants ne possèdent pas de matériel technique (skis/snowboard/skis de fond, bâtons, casque et chaussures) peuvent s’en procurer gratuitement dans les magasins de sport partenaires. Ces magasins se chargent de transmettre les factures des locations y relatives aux organisateurs. \*
 
-<sup>4</sup> Les organisateurs règlent les différentes factures (notamment les forfaits, le matériel technique, l'enseignement par une école de ski et les frais logistiques) et transmettent à la fondation les données des élèves ayant participé à l'action (notamment noms et prénoms, communes de domicile et communes de scolarisation) avec les justificatifs nécessaires (factures et preuves de paiement). \*
+<sup>4</sup> Les organisateurs règlent les différentes factures (notamment les forfaits, le matériel technique, l'enseignement par une école de ski et les frais logistiques) et valident, en principe pour le 30 avril de l'année scolaire en cours, les données des élèves ayant participé à l'action (notamment noms et prénoms, communes de domicile et communes de scolarisation) avec les justificatifs nécessaires (factures et preuves de paiement). \*
 
 <sup>5</sup> La fondation contrôle et traite de manière conforme à la loi sur l’information du public, la protection des données et l'archivage (LIPDA) les données transmises par les organisateurs et calcule sur cette base les montants des subventions cantonales. Le service en charge de la scolarité obligatoire les valide. \*
 
@@ -82,7 +84,8 @@ ordonne: [^1]
 <sup>1</sup> Le département verse aux communes de domicile des élèves les subventions cantonales suivantes: \*
 
 - a) \* un montant forfaitaire de 15 francs par sortie de sports de neige, mais au maximum 45 francs au total, octroyé pour l’année scolaire concernée, pour les frais de remontées mécaniques, de matériel technique et de logistique pour chaque élève ayant participé à l’action;
-- b) \* un montant forfaitaire d'au maximum 45 francs pour chaque élève ayant bénéficié de 12 heures d'enseignement de sports de neige dispensées par une école de ski partenaire.
+- b) \* un montant forfaitaire d'au maximum 45 francs pour chaque élève ayant bénéficié de 12 heures d'enseignement de sports de neige dispensées par une école de ski partenaire;
+- c) \* un montant forfaitaire d'au maximum 450 francs pour les élèves en situation de handicap nécessitant un encadrement individuel et ayant bénéficié de 12 heures d'enseignement de sports de neige.
 
 <sup>2</sup> La subvention cantonale prévue à l'alinéa 1 lettre b du présent article est versée au prorata temporis des heures d'enseignement de sport de neige effectuées. \*
 
@@ -152,12 +155,17 @@ RCV RO/AGS 2020-119
 | 22.12.2021 | 01.12.2021 | Art. 6 al. 1 | modifié | RO/AGS 2021-177 |
 | 22.12.2021 | 01.12.2021 | Art. 6 al. 2<sup>bis</sup> | introduit | RO/AGS 2021-177 |
 | 22.12.2021 | 01.12.2021 | Art. 6 al. 3 | modifié | RO/AGS 2021-177 |
+| 09.04.2025 | 01.08.2024 | Titre de l'acte législatif | modifié | RO/AGS 2025-040 |
+| 09.04.2025 | 01.08.2024 | Art. 3 al. 4 | modifié | RO/AGS 2025-040 |
+| 09.04.2025 | 01.08.2024 | Art. 5 al. 1, b) | modifié | RO/AGS 2025-040 |
+| 09.04.2025 | 01.08.2024 | Art. 5 al. 1, c) | introduit | RO/AGS 2025-040 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 25.11.2020 | 01.12.2020 | première version | RO/AGS 2020-119 |
+| Titre de l'acte législatif | 09.04.2025 | 01.08.2024 | modifié | RO/AGS 2025-040 |
 | Art. 1 al. 1 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 2 al. 1 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 2 al. 2 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
@@ -165,6 +173,7 @@ RCV RO/AGS 2020-119
 | Art. 3 al. 2 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 3 al. 3 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 3 al. 4 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
+| Art. 3 al. 4 | 09.04.2025 | 01.08.2024 | modifié | RO/AGS 2025-040 |
 | Art. 3 al. 5 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 3 al. 6 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Titre 3 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
@@ -179,6 +188,8 @@ RCV RO/AGS 2020-119
 | Art. 5 al. 1 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 5 al. 1, a) | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 5 al. 1, b) | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
+| Art. 5 al. 1, b) | 09.04.2025 | 01.08.2024 | modifié | RO/AGS 2025-040 |
+| Art. 5 al. 1, c) | 09.04.2025 | 01.08.2024 | introduit | RO/AGS 2025-040 |
 | Art. 5 al. 2 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 5 al. 3 | 22.12.2021 | 01.12.2021 | modifié | RO/AGS 2021-177 |
 | Art. 5 al. 5 | 22.12.2021 | 01.12.2021 | abrogé | RO/AGS 2021-177 |
