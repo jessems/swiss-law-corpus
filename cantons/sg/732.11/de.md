@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.11"
 title: "Strassenverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.11/versions/3241/show_as_json"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.11/versions/3647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14924"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassenverordnung
 
 (StrV)
 
-vom 22.11.1988 (Stand 01.10.2021)
+vom 22.11.1988 (Stand 01.08.2024)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -51,7 +51,9 @@ als Verordnung:[^2]
 
 ###### Art. 5\* Bewilligungen von Veranstaltungen
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement bewilligt politische Veranstaltungen auf öffentlichen Strassen, das Polizeikommando die übrigen Veranstaltungen wie Festumzüge und Radwanderungen. Sie hören vor der Bewilligung die zuständige Strassenaufsichtsbehörde an.
+<sup>1</sup> Das Polizeikommando bewilligt Veranstaltungen auf Kantonsstrassen. Es hört vor der Bewilligung die Strassenaufsichtsbehörde an.\*
+
+<sup>1<sup>bis</sup></sup> Die Gemeindebehörde bewilligt Veranstaltungen auf Gemeindestrassen.\*
 
 <sup>2</sup> Für die Bewilligung von Veranstaltungen auf dem Gebiet der Stadt St.Gallen sind die Gemeindebehörden zuständig.
 
@@ -146,6 +148,8 @@ nGS 23-82
 | Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 3 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 5 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 5, Abs. 1 | geändert | 2024-020 | 11.06.2024 | 01.08.2024 |
+| Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2024-020 | 11.06.2024 | 01.08.2024 |
 | Art. 9 | geändert | 43–39 | 30.10.2007 | *keine Angabe* |
 | Art. 10 | aufgehoben | 43–39 | 30.10.2007 | *keine Angabe* |
 | Art. 11 | geändert | 43–39 | 30.10.2007 | *keine Angabe* |
@@ -164,6 +168,8 @@ nGS 23-82
 | 30.10.2007 | *keine Angabe* | Art. 10 | aufgehoben | 43–39 |
 | 30.10.2007 | *keine Angabe* | Art. 11 | geändert | 43–39 |
 | 29.06.2021 | 01.10.2021 | Art. 11, Abs. 1 | geändert | 2021-066 |
+| 11.06.2024 | 01.08.2024 | Art. 5, Abs. 1 | geändert | 2024-020 |
+| 11.06.2024 | 01.08.2024 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2024-020 |
 
 [^1]: sGS 732.1.
 [^2]: Abgekürzt StrV. nGS 23–82. Im Amtsblatt veröffentlicht am 5. Dezember 1988, ABl 1988, 2739 ff.; in Vollzug ab 1. Januar 1989.
