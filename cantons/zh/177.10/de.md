@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Personalgesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://zh.odat.ch/cc/177.10-118.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/177.10-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -257,9 +257,9 @@ Der Kündigungsschutz bei Diskriminierung aufgrund des Geschlechts richtet sich 
 
 <sup>5</sup> Die Auflösung des Arbeitsverhältnisses in gegenseitigem Einvernehmen sowie die Nichtwiederwahl von Personen, die durch die Stimmberechtigten oder den Kantonsrat gewählt sind, werden unter den Voraussetzungen von Abs. 1 lit. b–e der Entlassung altershalber gleichgestellt.
 
-###### § 24c[^4] Erreichen der Altersgrenze
+###### § 24c Erreichen der Altersgrenze
 
-<sup>1</sup> Das Arbeitsverhältnis endet am Ende des Monats, in welchem Angestellte das 65. Altersjahr vollenden. Bei Professorinnen und Professoren der Universität, Dozierenden der Fachhochschule sowie Lehrpersonen der Mittelschulen und Berufsfachschulen endet das Arbeitsverhältnis am Ende des Semesters, bei Lehrpersonen der Volksschule am Ende des Schuljahres.
+<sup>1</sup> Das Arbeitsverhältnis endet am Ende des Monats, in welchem Angestellte das 65. Altersjahr vollenden. Bei Professorinnen und Professoren der Universität, Professorinnen und Professoren und dem Lehr- und Forschungspersonal der Fachhochschulen sowie Lehrpersonen der Mittelschulen und Berufsfachschulen endet das Arbeitsverhältnis am Ende des Semesters, bei Lehrpersonen der Volksschule am Ende des Schuljahres.[^10]
 
 <sup>2</sup> In Ausnahmefällen kann nach Erreichen der Altersgrenze eine befristete Wiederanstellung vereinbart werden.
 
@@ -336,7 +336,7 @@ Kommt es infolge von Stellenabbau zu Kündigungen, legen der Regierungsrat oder 
 
 ###### § 33 Weiterzug personalrechtlicher Entscheidungen
 
-Soweit dieses Gesetz nichts Abweichendes regelt, richtet sich der Weiterzug von personalrechtlichen Entscheidungen durch das Personal[^1] nach dem Verwaltungsrechtspflegegesetz[^10].
+Soweit dieses Gesetz nichts Abweichendes regelt, richtet sich der Weiterzug von personalrechtlichen Entscheidungen durch das Personal[^1] nach dem Verwaltungsrechtspflegegesetz[^11].
 
 ## G. Datenschutz und Datenbearbeitung[^5]
 
@@ -371,7 +371,7 @@ Soweit dieses Gesetz nichts Abweichendes regelt, richtet sich der Weiterzug von 
 - b. die Kategorien der gespeicherten Daten,
 - c. die Massnahmen der Datensicherheit.
 
-§§ 37 und 38.[^11]
+§§ 37 und 38.[^12]
 
 # III. Rechte und Pflichten der Angestellten
 
@@ -383,26 +383,26 @@ Soweit dieses Gesetz nichts Abweichendes regelt, richtet sich der Weiterzug von 
 
 <sup>2</sup> Er trifft die zum Schutz von Leben, Gesundheit und persönlicher Integrität seiner Angestellten erforderlichen Massnahmen.
 
-###### § 39a[^12] Case Management – 1. Grundsatz
+###### § 39a[^13] Case Management – 1. Grundsatz
 
 <sup>1</sup> Der Kanton kann gesundheitlich beeinträchtigten Angestellten im Rahmen seiner Fürsorgepflicht ein Case Management anbieten.
 
 <sup>2</sup> Ziele des Case Management sind die rasche Rückkehr an den bisherigen oder einen neuen Arbeitsplatz und die Verhinderung einer ganzen oder teilweisen Invalidität.
 
-###### § 39b[^12] 2. Voraussetzungen
+###### § 39b[^13] 2. Voraussetzungen
 
 Ein Case Management wird insbesondere dann geprüft, wenn die oder der Angestellte
 
 - a. voraussichtlich länger ganz oder teilweise arbeitsunfähig ist oder
 - b. wegen Krankheit oder Unfall voraussichtlich über längere Zeit vermindert leistungsfähig ist.
 
-###### § 39c[^12] 3. Teilnahme und Mitwirkung
+###### § 39c[^13] 3. Teilnahme und Mitwirkung
 
 <sup>1</sup> Im Rahmen der Treuepflicht sind die betroffenen Angestellten zur Teilnahme und Mitwirkung am Case Management verpflichtet.
 
 <sup>2</sup> Die unbegründete Verweigerung der Teilnahme oder Mitwirkung kann bei der Festsetzung der Lohnfortzahlung berücksichtigt werden.
 
-###### § 39d[^12] 4. Case Manager
+###### § 39d[^13] 4. Case Manager
 
 <sup>1</sup> Für das Case Management wird ein fachlich unabhängiger Case Manager eingesetzt.
 
@@ -429,7 +429,7 @@ Ein Case Management wird insbesondere dann geprüft, wenn die oder der Angestell
 
 <sup>1</sup> Der Regierungsrat regelt den Anspruch auf Teuerungszulagen. Diese werden in den Grundlohn eingebaut und versichert.
 
-<sup>2</sup> Die Angestellten haben Anspruch auf Familienzulagen. Der Regierungsrat regelt das Nähere.[^13]
+<sup>2</sup> Die Angestellten haben Anspruch auf Familienzulagen. Der Regierungsrat regelt das Nähere.[^14]
 
 ###### § 42 Dienstliche Auslagen, Sachschaden
 
@@ -479,7 +479,7 @@ Die Vereinsfreiheit der Angestellten ist im Rahmen des Verfassungsrechts gewähr
 
 <sup>3</sup> Die Vorgesetzten informieren die Angestellten unter Wahrung von persönlichen und betrieblichen Interessen möglichst frühzeitig über Tatsachen und Vorhaben, die für ihre Tätigkeit von Bedeutung sind.
 
-<sup>4</sup> Dem Personal der Gerichte und Notariate steht ein Mitspracherecht in den es betreffenden Geschäften der Justizverwaltung zu.[^14]
+<sup>4</sup> Dem Personal der Gerichte und Notariate steht ein Mitspracherecht in den es betreffenden Geschäften der Justizverwaltung zu.[^15]
 
 <sup>5</sup> Der Regierungsrat regelt das betriebliche Vorschlagswesen.
 
@@ -497,7 +497,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Rechte und Freiheiten
 
 ###### § 51 Amtsgeheimnis
 
-<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss § 23 des Gesetzes über die Information und den Datenschutz[^15] besteht oder wenn eine besondere Vorschrift dies vorsieht.[^16]
+<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss § 23 des Gesetzes über die Information und den Datenschutz[^16] besteht oder wenn eine besondere Vorschrift dies vorsieht.[^17]
 
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
@@ -532,13 +532,13 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Rechte und Freiheiten
 
 <sup>3</sup> Mit der Durchführung einer vertrauensärztlichen Untersuchung aus dienstrechtlichen Gründen kann die zuständige Vorsorgeeinrichtung oder eine andere Stelle schriftlich beauftragt werden.[^4]
 
-# IV. Administrativuntersuchung[^17]
+# IV. Administrativuntersuchung[^18]
 
-###### § 55a[^17] Mitwirkungspflicht
+###### § 55a[^18] Mitwirkungspflicht
 
 Die in eine Administrativuntersuchung einbezogenen Angestellten sind verpflichtet, an der Abklärung des Sachverhalts persönlich mitzuwirken. Die Mitwirkungspflicht entfällt, wenn sie sich dadurch strafrechtlich belasten würden.
 
-###### § 55b[^17] Mitteilungspflichten der Strafbehörden
+###### § 55b[^18] Mitteilungspflichten der Strafbehörden
 
 <sup>1</sup> Strafverfolgungsbehörden teilen den Behörden gemäss § 4 die Eröffnung einer Strafuntersuchung gegen Angestellte mit, wenn diese verdächtigt werden, ein Verbrechen oder Vergehen verübt zu haben,
 
@@ -548,11 +548,11 @@ Die in eine Administrativuntersuchung einbezogenen Angestellten sind verpflichte
 
 <sup>2</sup> Strafverfolgungsbehörden und Gerichte stellen den Behörden den rechtskräftigen Entscheid zu.
 
-# V.[^18] Schlussbestimmungen
+# V.[^19] Schlussbestimmungen
 
 ###### § 56 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, 17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.[^19]
+<sup>1</sup> Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, 17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.[^20]
 
 <sup>2</sup> Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
 
@@ -572,13 +572,13 @@ Die in eine Administrativuntersuchung einbezogenen Angestellten sind verpflichte
 
 ###### § 58 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^20]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^21]
 
 ###### § 59 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^21].
+<sup>2</sup> Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^22].
 
 [^1]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
 [^2]: OS 54, 752.
@@ -589,17 +589,18 @@ Die nachstehenden Gesetze werden wie folgt geändert: . . .[^20]
 [^7]: SR 220.
 [^8]: Fassung gemäss G vom 14. Dezember 2020 (OS 77, 393; ABl 2020-07-10). In Kraft seit 1. Oktober 2022.
 [^9]: SR 151.1.
-[^10]: LS 175.2.
-[^11]: Aufgehoben durch G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In Kraft seit 1. Mai 2015.
-[^12]: Eingefügt durch G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In Kraft seit 1. Mai 2015.
-[^13]: Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008, 1046). In Kraft seit 1. Juli 2009.
-[^14]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 302).
-[^15]: LS 170.4.
-[^16]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^17]: Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
-[^18]: Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
-[^19]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
-[^20]: Text siehe OS 54, 765.
-[^21]: In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^22]: LS 177.21.
-[^23]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
+[^10]: Fassung gemäss FaHG vom 13. November 2023 (OS 79, 227; ABl 2021-09-24). In Kraft seit 1. August 2024.
+[^11]: LS 175.2.
+[^12]: Aufgehoben durch G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In Kraft seit 1. Mai 2015.
+[^13]: Eingefügt durch G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In Kraft seit 1. Mai 2015.
+[^14]: Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008, 1046). In Kraft seit 1. Juli 2009.
+[^15]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 302).
+[^16]: LS 170.4.
+[^17]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^18]: Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^19]: Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^20]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
+[^21]: Text siehe OS 54, 765.
+[^22]: In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^23]: LS 177.21.
+[^24]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
