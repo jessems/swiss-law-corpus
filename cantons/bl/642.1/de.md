@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.1"
 title: "Dekret über die Sekundarschulkreise und Sekundarschulstandorte"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/227040/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3824"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Dekret
 über die Sekundarschulkreise und
 Sekundarschulstandorte
-Vom 28. Januar 2010 (Stand 1. August 2010)
+Vom 28. Januar 2010 (Stand 1. August 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf die § 29 und § 89 Bst. d des Bildungsgesetzes vom 6. Juni 20021),
 beschliesst:
@@ -33,7 +33,7 @@ Birsigtal: Therwil - Ettingen - Oberwil - Biel Benken - Allschwil - Schönenbuch
 d.
 Rheintal: Birsfelden - Muttenz - Pratteln - Augst - Giebenach;
 e.
-Ergolz 1: Frenkendorf - Füllinsdorf - Liestal - Arisdorf - Bubendorf -Hers berg - Lausen - Lupsingen - Ramlinsburg - Seltisberg;
+Ergolz 1: Frenkendorf - Füllinsdorf - Liestal - Arisdorf - Bubendorf -Hersberg - Lausen - Lupsingen - Ramlinsburg - Seltisberg;
 f.
 Ergolz 2: Sissach - Böckten - Buckten - Diegten - Diepflingen - Eptingen Häfelfingen - Itingen - Känerkinden - Läufelfingen - Nusshof - Rümligen Tenniken - Thürnen - Wintersingen - Wittinsburg - Zunzgen - Gelterkinden
 - Anwil - Buus - Hemmiken - Kilchberg - Maisprach - Oltingen - Ormalingen - Rickenbach- Rothenfluh - Rünenberg - Tecknau - Wenslingen Zeglingen;
@@ -89,10 +89,9 @@ Sissach
 Therwil
 
 § 3
-Leitung und Aufsicht
+Leitung *
 1
-Jeder Sekundarschulstandort wird durch eine Schulleitung geleitet und je ein
-Schulrat nimmt die Aufsichtspflicht wahr.
+Jeder Sekundarschulstandort wird durch eine Schulleitung geleitet. *
 § 4
 Inkrafttreten
 1
@@ -127,6 +126,36 @@ Erstfassung
 
 GS 37.0174
 
+15.09.2022
+
+01.08.2024
+
+§3
+
+Titel geändert
+
+GS 2023.018
+
+15.09.2022
+
+01.08.2024
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2023.018
+
+15.09.2022
+
+01.08.2024
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2023.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0174
@@ -135,7 +164,7 @@ GS 37.0174
 
 4
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -156,9 +185,41 @@ Erstfassung
 
 GS 37.0174
 
+§3
+
+15.09.2022
+
+01.08.2024
+
+Titel geändert
+
+GS 2023.018
+
+§ 3 Abs. 1
+
+15.09.2022
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+Anhang 1
+
+15.09.2022
+
+01.08.2024
+
+Name und Inhalt geändert
+
+GS 2023.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0174
+
+Vademecum SGS 642.1
 
 Erlasstitel:
 
@@ -172,21 +233,30 @@ GS-Nr.
 
 37.174
 
-Erlassdatum 28. Januar 2010 (LRV 2009-181)
+Erlassdatum
+
+28.01.2010 (2009/181, Grundsatzbeschlüsse zur Festlegung der Sekundarschulkreise und der Sekundarschulstandorte)
+
 In Kraft seit
 
-1. August 2010
+01.08.2010
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
-Bemerkungen
+15.09.2022 2023.017
+
+01.08.2024 2021/567, Klare Führungsstrukturen für die
+kantonalen Schulen, Stärkung von Qualität
+und Aufsicht im Bildungswesen BL
+
+1/1
