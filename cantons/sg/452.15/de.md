@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "452.15"
 title: "Verordnung zur eidgenössischen Waffengesetzgebung"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/452.15/versions/45/show_as_json"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/452.15/versions/3648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16082"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur eidgenössischen Waffengesetzgebung
 
-vom 02.02.1999 (Stand 13.06.2000)
+vom 11.06.2024 (Stand 01.08.2024)
 
 Die Regierung des Kantons St.Gallen
 
@@ -21,50 +21,33 @@ erlässt
 
 in Ausführung der eidgenössischen Waffengesetzgebung[^1]
 
-als Verordnung:
+als Verordnung:[^2]
 
-###### Art. 1\* Zuständigkeit
+###### Art. 1 Zuständigkeit
 
-<sup>1</sup> Das Polizeikommando vollzieht die eidgenössische Waffengesetzgebung.
+<sup>1</sup> Das Polizeikommando vollzieht die eidgenössische Waffengesetzgebung[^3].
 
-###### Art. 2\* …
+<sup>2</sup> Es führt ein elektronisches Informationssystem über den Erwerb und den Besitz von Feuerwaffen nach Art. 32a Abs. 2 des eidgenössischen Waffengesetzes vom 20. Juni 1997[^4].
 
-###### Art. 3\* Verfahren
+###### Art. 2 Einreichung von Bewilligungsgesuchen
 
-<sup>1</sup> Im Kanton wohnhafte Gesuchsteller reichen Bewilligungsgesuche der Polizeistation des Wohnsitzes, in der Stadt St.Gallen der Stadtpolizei, ein.
+<sup>1</sup> Im Kanton wohnhafte Gesuchstellende reichen Bewilligungsgesuche beim Polizeikommando ein.
 
-<sup>2</sup> Die Einreichungsstelle prüft das Gesuch auf Vollständigkeit und leitet es mit ihrer Stellungnahme dem Polizeikommando weiter.
-
-###### Art. 4 [^2]
-
-###### Art. 5 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Die Waffenverordnung vom 5. Februar 1991[^3] wird aufgehoben.
-
-###### Art. 6 Vollzugsbeginn
-
-<sup>1</sup> Diese Verordnung wird ab 1. März 1999 angewendet.
-
-nGS 34–34
+nGS 2024-021
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 34–34 | 02.02.1999 | 01.03.1999 |
-| Art. 1 | geändert | 35-43 | 13.06.2000 | *keine Angabe* |
-| Art. 2 | aufgehoben | 35-43 | 13.06.2000 | *keine Angabe* |
-| Art. 3 | geändert | 35-43 | 13.06.2000 | *keine Angabe* |
+| Erlass | Grunderlass | 2024-021 | 11.06.2024 | 01.08.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 02.02.1999 | 01.03.1999 | Erlass | Grunderlass | 34–34 |
-| 13.06.2000 | *keine Angabe* | Art. 1 | geändert | 35-43 |
-| 13.06.2000 | *keine Angabe* | Art. 2 | aufgehoben | 35-43 |
-| 13.06.2000 | *keine Angabe* | Art. 3 | geändert | 35-43 |
+| 11.06.2024 | 01.08.2024 | Erlass | Grunderlass | 2024-021 |
 
-[^1]: BG über Waffen, Waffenzubehör und Munition (Waffengesetz) vom 20. Juni 1997, SR 514.54; eidgV über Waffen, Waffenzubehör und Munition (Waffenverordnung) vom 21. September 1998, SR 514.541.
-[^2]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^3]: nGS 26–35 (sGS 452.15).
+[^1]: SR 514.54 und 514.541.
+[^2]: In Vollzug ab 1. August 2024.
+[^3]: SR 514.54 und 514.541.
+[^4]: SR 514.54.
