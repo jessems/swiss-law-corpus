@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237674/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 640
 
 Bildungsgesetz
-Vom 6. Juni 2002 (Stand 1. Januar 2024)
+Vom 6. Juni 2002 (Stand 1. August 2024)
 Der Landrat des Kantons Basel-Landschaft beschliesst:1)
 
 1 Grundlegende Bestimmungen
@@ -74,8 +74,9 @@ Schulbeteiligten untereinander. *
 § 3
 Begriffe
 1
-Öffentliche Schulen sind Schulen, die von den Einwohnergemeinden oder
-vom Kanton getragen oder im Auftrage des Kantons geführt werden.
+«Öffentliche Schulen» sind Schulen, die von den Einwohnergemeinden oder
+vom Kanton getragen oder im Auftrag des Kantons geführt werden. Die von
+den Einwohnergemeinden getragenen Schulen werden als «kommunale Schulen» und die vom Kanton getragen Schulen als «kantonale Schulen» bezeichnet. *
 2
 Die Volksschule umfasst den Kindergarten, die Primarschule und die Sekundarschule sowie die darin enthaltenen Angebote der Speziellen Förderung und
 der Sonderschulung. *
@@ -86,9 +87,7 @@ a. * Der Kindergarten und die Primarschule werden als Primarstufe bezeichnet.
 b. * Die Angebote, die im Anschluss an die Sekundarschule I den Übertritt in
 die berufliche Grundbildung erleichtern (Brückenangebote), die berufliche
 Grundbildung, die Fachmittelschule und das Gymnasium bilden die Sekundarstufe II.
-*
-c.
-Die Universität, die Fachhochschule, die Höhere Fachschule und die
+c. * Die Universität, die Fachhochschule, die Höhere Fachschule und die
 anderen Angebote der höheren Berufsbildung bilden zusammen die Tertiärstufe.
 d.
 Die Erwachsenenbildung wird als Quartärstufe bezeichnet.
@@ -103,9 +102,6 @@ wird oder wurde oder ernsthaft gefährdet ist. *
 Lehrbetriebe sind Betriebe, in denen Berufslernende parallel zur Ausbildung
 an der Berufsfachschule und in den Überbetrieblichen Kursen eine berufliche
 Grundbildung absolvieren. *
-5
-Privatschulen sind Schulen, die privatrechtlich getragen werden und gleichwertige Bildung wie an der öffentlichen Volksschule anbieten. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -114,9 +110,11 @@ GS 34.0637
 
 640
 
+Privatschulen sind Schulen, die privatrechtlich getragen werden und gleichwertige Bildung wie an der öffentlichen Volksschule anbieten. *
+6
 Weitere Leistungserbringende im Bildungsbereich sind Bildungsinstitutionen
 in privater oder öffentlicher Trägerschaft sowie Anbieter von individuellem Unterricht in speziellen Einzelsituationen. *
-6
+5
 
 § 4
 Bildungsanspruch
@@ -154,11 +152,7 @@ sind über die Datenweitergabe durch die Stelle, welche die Daten zur Erfüllung
 des gesetzlichen Auftrages der empfangenden Stelle weitergibt, zu informieren.
 5
 Das Nähere regelt die Verordnung.
-§ 4b *
-Spezielle Bestimmungen zur Datenweitergabe
-1
-Bei einem Wechsel der Klasse oder einem Schulstufenwechsel in der Volksschule haben die Mitglieder des Klassenkonvents der übernehmenden Klasse
-Zugang zu den für die Leistungsentwicklung und die Erreichung der Bildungsziele erforderlichen Daten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -167,6 +161,12 @@ GS 34.0637
 
 640
 
+§ 4b *
+Spezielle Bestimmungen zur Datenweitergabe
+1
+Bei einem Wechsel der Klasse oder einem Schulstufenwechsel in der Volksschule haben die Mitglieder des Klassenkonvents der übernehmenden Klasse
+Zugang zu den für die Leistungsentwicklung und die Erreichung der Bildungsziele erforderlichen Daten.
+2
 Die beteiligten Fachpersonen der Schulorganisation haben Zugang zu den für
 die Förderplanung erforderlichen Daten und sind berechtigt, ihre Datenerhebungen in die Förderplanung einfliessen zu lassen.
 3
@@ -174,8 +174,6 @@ Für die Planung von Massnahmen zur Unterstützung des Zugangs und des
 Durchlaufens der Sekundarstufe II ist die Weitergabe der notwendigen Daten
 von Schülerinnen und Schülern an die beteiligten Fachpersonen nur im Einverständnis mit den Erziehungsberechtigten oder den volljährigen Schülerinnen
 und Schülern möglich.
-2
-
 § 4c *
 Datenarchivierung und -löschung
 1
@@ -200,6 +198,26 @@ Schulleitung.
 3
 Kurse zur Vermittlung der heimatlichen Sprache und Kultur, welche in den
 Räumen der öffentlichen Schulen durchgeführt werden, bedürfen der Bewilligung der Bildungs-, Kultur- und Sportdirektion.
+3bis
+Der Kanton macht fremdsprachigen Jugendlichen zur Vorbereitung auf die
+Sekundarstufe II ein Integrationsangebot mit dem Fokus auf den Erwerb ausreichender Sprachkenntnisse in Deutsch. Das Angebot richtet sich an 16- und
+17-jährige Jugendliche, die: *
+a.
+aufgrund fehlender Deutschkenntnisse die grundlegenden Anforderungen
+für den Volksschulabschluss nicht erlangen können;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+5
+
+640
+
+b.
+
+aufgrund ihres Alters nicht mehr in die Volksschule eintreten dürfen und
+aufgrund fehlender Deutschkenntnisse keinen Zugang zu den regulären
+Angeboten der Sekundarstufe II haben.
 4
 Das Nähere regelt die Verordnung.
 § 5a *
@@ -211,20 +229,11 @@ Nachteilsausgleich
 1
 Schülerinnen und Schüler, die aufgrund einer Lernstörung, Sprachstörung
 oder Behinderung benachteiligt sind, haben Anspruch auf Nachteilsausgleich.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-5
-
-640
-
+2
 Die Lernstörung, Sprachstörung oder Behinderung muss durch eine vom
 Kanton bezeichnete Fachstelle festgestellt werden.
 3
 Das Nähere regelt die Verordnung.
-2
-
 § 6
 Bildungsangebot
 1
@@ -255,6 +264,15 @@ die Erwachsenenbildung.
 2
 Das Bildungsangebot wird ergänzt durch die Schuldienste und die
 heilpädagogische Früherziehung. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+6
+
+640
+
 § 7*
 Schulpflicht
 1
@@ -272,22 +290,12 @@ Der Volksschulabschluss beinhaltet mindestens die Erfüllung der grundlegenden A
 Er stellt die Anschlussfähigkeit der Schülerinnen und Schüler an eine weiterführende Ausbildung im Rahmen einer Berufsausbildung oder einer weiterführenden Schule sicher.
 3
 Der Volksschulabschluss wird zertifiziert.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-6
-
-640
-
+4
 Für Schülerinnen und Schüler, welche die grundlegenden Anforderungen für
 den Abschluss der Volksschule nicht erreichen, kann der Regierungsrat Ausnahmen zum Volksschulabschluss vorsehen.
 5
 Sieht der Regierungsrat Ausnahmen vor, sind alternative Angebote, die zur
 Anschlussfähigkeit oder einer anderweitigen sozialen oder beruflichen Integration der Schülerinnen und Schüler führen, vorzusehen.
-4
-
 § 7b *
 Stufenlehrpläne Volksschule
 1
@@ -310,9 +318,19 @@ Ausserkantonaler Schulbesuch
 1
 Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen
 steht grundsätzlich frei.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+7
+
+640
+
 Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen gemäss § 100 Abs. 2, damit verbunden, muss der ausserkantonale Schulbesuch
 durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
+2
+
 § 9
 Unentgeltlichkeit
 1
@@ -325,15 +343,7 @@ die Lehrmittel, Schulmaterialien und Unterrichtshilfen an der Volksschule.
 1bis
 Für Selbstzahlende an Privatschulen sind Massnahmen der Integrativen
 Sonderschulung, Logopädie und Psychomotorik unentgeltlich. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-7
-
-640
-
+2
 Für die im Kanton wohnhaften Schülerinnen und Schüler bzw. Erwachsenen
 sind folgende Schuldienste unentgeltlich: *
 a. * die schulpsychologischen und kinder- und jugendpsychiatrischen Abklärungen und Beratungen bis zur Beendigung der Sekundarstufe II;
@@ -347,8 +357,6 @@ ihren Erziehungsberechtigten.
 Für die im Kanton wohnenden Kinder sind die Leistungen der heilpädagogischen Früherziehung unentgeltlich. *
 4
 4 Das Nähere regelt die Verordnung. *
-2
-
 § 10
 Kostenbeiträge
 1
@@ -368,6 +376,14 @@ die Ausbildungen und Kursangebote in der Erwachsenenbildung.
 Die Kostenbeiträge für den Unterricht an den Musikschulen dürfen 1/3 der effektiven Kosten nicht überschreiten und sind so auszugestalten, dass der Musikunterricht für alle Schülerinnen und Schüler zugänglich ist.
 3
 Die Verordnung legt die in der Zuständigkeit des Kantons stehenden Kostenbeiträge fest.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+8
+
+640
+
 § 11
 Klassengrössen
 1
@@ -387,15 +403,9 @@ d.
 Kleinklassen / Einführungsklassen: Richtzahl 10, Höchstzahl 13;
 e.
 Berufsfachschule: Richtzahl 22;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-8
-
-640
-
-f. * Gymnasium und Fachmittelschule: Richtzahl 24.
+*
+f.
+Gymnasium und Fachmittelschule: Richtzahl 24.
 2
 Im Kindergarten sowie in der Primar- und Sekundarschule wird ab dem 6.
 fremdsprachigen Kind in einer Klasse dieses und jedes weitere fremdsprachige
@@ -429,9 +439,21 @@ Einwohnergemeinden
 Die Einwohnergemeinden sind Trägerinnen:
 a.
 des Kindergartens und seiner Speziellen Förderung;
-b. * der Primarschule und ihrer Speziellen Förderung;
-c. * der Musikschule;
-d. * des Schulsozialdienstes auf der Primarstufe.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+9
+b. *
+c. *
+d. *
+
+der Primarschule und ihrer Speziellen Förderung;
+der Musikschule;
+des Schulsozialdienstes auf der Primarstufe.
+
 § 14
 Kanton
 1
@@ -441,25 +463,13 @@ abis. * der Brückenangebote;
 ater. * der Berufsintegration;
 b. * der Berufsfachschule;
 c. * der Fachmittelschule;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-9
-d. *
+d. * des Gymnasiums;
 e.
-f.
-g. *
-h. *
-
-des Gymnasiums;
 der Sonderschulung;
+f.
 der Erwachsenenbildung, sofern der Kanton Aufgaben des Bundes ausführt oder selber Ausbildungen anbietet;
-der kantonalen Schuldienste;
-der heilpädagogischen Früherziehung.
-
+g. * der kantonalen Schuldienste;
+h. * der heilpädagogischen Früherziehung.
 § 15
 Aufgaben der Trägerschaft
 1
@@ -467,8 +477,8 @@ Die Einwohnergemeinden und der Kanton haben als Schulträgerinnen bzw.
 als Schulträger folgende Aufgaben:
 a.
 Sie legen das Einzugsgebiet ihrer Schulen und Schulhäuser fest.
-b.
-Sie regeln die Wahl der Schulräte.
+b. * Sie regeln die Wahl der Mitglieder der Schulräte der kantonalen Schulen
+sowie der Mitglieder der Schulräte oder Schulkommissionen der kommunalen Schulen, sofern die Einwohnergemeinden solche Gremien einsetzen.
 c.
 Sie errichten, unterhalten und finanzieren die Schulbauten und Schuleinrichtungen.
 d.
@@ -483,6 +493,15 @@ Sie bieten bei Bedarf eine Verpflegungsmöglichkeit über die Mittagszeit
 an. Sie haben diesbezüglich alle 3 Jahre eine Bedarfsabklärung durchzuführen. Das Nähere regelt die Verordnung.
 h.
 Sie stellen ihren Schülerinnen und Schülern Bibliotheken oder Mediotheken zur Verfügung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+10
+
+640
+
 § 16
 Zusammenlegung und Übertragung von Aufgaben
 1
@@ -496,15 +515,7 @@ der Berufsbildung zusammen mit anderen Kantonen führen. Er kann Teile seines Bi
 Bundesgesetzgebung erfüllen. *
 2a
 Der Kanton kann Beratungsangebote für Schülerinnen und Schülern mit einer Behinderung sowie für deren Erziehungsberechtige an Private übertragen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-10
-
-640
-
+2bis
 Die Einwohnergemeinden können ihre Schulsozialdienste anderen
 Einwohnergemeinden, dem Kanton oder Privaten übertragen, und der Kanton
 kann seine Schulsozialdienste Einwohnergemeinden oder Privaten übertragen. *
@@ -515,8 +526,6 @@ Für die Übertragung der vom Kanton getragenen Angebote ist die Bildungs-,
 Kultur- und Sportdirektion zuständig. *
 4
 Der Kanton koordiniert seine Aufgaben im Rahmen der Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule. *
-2bis
-
 § 17
 Öffentliche Schulen mit eigener Rechtspersönlichkeit
 1
@@ -533,12 +542,21 @@ Der praktische Teil der beruflichen Grundbildung in den Lehrbetrieben und
 Privatschulen, private Schulung
 1
 Die Führung von Privatschulen vom Kindergarten bis und mit der Sekundarstufe II sowie die private Schulung zu Hause während der Schulpflicht bedürfen einer Bewilligung der Bildungs-, Kultur- und Sportdirektion.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+11
+
+640
+
 Die Bewilligung wird erteilt, wenn die an die öffentlichen Schulen gestellten
 Anforderungen erfüllt sind.
 3
 Die Privatschulen und die private Schulung zu Hause unterstehen während
 der obligatorischen Schulzeit der Aufsicht der Bildungs-, Kultur- und Sportdirektion.
+2
+
 § 19a * Gefährdungsmeldungen
 1
 Personen, die in einem Anstellungs- oder Auftragsverhältnis an Privatschulen
@@ -548,14 +566,6 @@ die in ihrem Wohl gefährdet sind und für deren Schutz ein behördliches
 Einschreiten erforderlich erscheint.
 2
 Verstösse gegen die Meldepflicht gemäss Abs. 1 werden mit Busse bestraft.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-11
-
-640
-
 § 20
 Christlicher Religionsunterricht
 1
@@ -587,6 +597,15 @@ Kinder, die bis zum 31. Juli das 4. Altersjahr vollendet haben, treten auf Begin
 ... *
 4
 Der Kindergarten umfasst 2 Jahresstufen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+12
+
 § 23
 Schulort
 1
@@ -602,17 +621,6 @@ Vorbehalten bleiben Vereinbarungen zwischen den Gemeinden zu einem
 Kindergartenbesuch in einer andern als der Wohngemeinde. *
 3
 Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
-
-2) SGS 852
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-12
-
-640
-
 2.2 Primarschule
 § 24
 Ziel
@@ -639,7 +647,17 @@ Die Primarschule umfasst 6 Jahresstufen. *
 Schulort
 1
 Die Primarschule wird in der Regel in der Wohngemeinde besucht.
-2
+
+2) SGS 852
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+13
+
+640
+
 Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons
 betreut, hat es Anspruch auf den Besuch der Primarschule in dieser Gemeinde, sofern in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2
 des Gesetzes vom 21. Mai 20153) über die familienergänzende Kinderbetreuung zur Verfügung steht, seine Aufnahme nicht die Bildung einer zusätzlichen
@@ -650,16 +668,7 @@ Vorbehalten bleiben Vereinbarungen zwischen den Gemeinden zu einem
 Schulbesuch in einer andern als der Wohngemeinde. *
 3
 Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
-
-3) SGS 852
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-13
-
-640
+2
 
 2.3 Sekundarschule
 § 27
@@ -687,18 +696,7 @@ der Wahlpflichtkurse möglich, wenn der Unterricht gemäss den niveaudifferenzie
 Die Schülerinnen und Schüler erhalten am Ende der Sekundarschule ein Abschlusszertifikat, welches über die erreichten Leistungen in den einzelnen Anforderungsniveaus Auskunft gibt. Das Nähere regelt die Verordnung. *
 3
 Die Sekundarschule umfasst 3 Jahresstufen. *
-4
-An den Sekundarschulen werden die Fächer Geschichte, Geographie, Physik, Biologie, Chemie, Hauswirtschaft und Wirtschaft als Einzelfächer unterrichtet und benotet. *
-§ 29 *
-Schulkreise
-1
-Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der
-Sekundarschule fest.4)
-§ 30
-Schulort
-1
-Die Sekundarschule wird in der Regel im Schulkreis der Wohngemeinde besucht.
-4) SGS 642.1
+3) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -708,10 +706,21 @@ GS 34.0637
 
 640
 
+An den Sekundarschulen werden die Fächer Geschichte, Geographie, Physik, Biologie, Chemie, Hauswirtschaft und Wirtschaft als Einzelfächer unterrichtet und benotet. *
+4
+
+§ 29 *
+Schulkreise
+1
+Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der
+Sekundarschule fest.4)
+§ 30
+Schulort
+1
+Die Sekundarschule wird in der Regel im Schulkreis der Wohngemeinde besucht.
+2
 Die Bildungs-, Kultur- und Sportdirektion kann einzelnen Schülerinnen und
 Schülern den Schulbesuch in einem anderen Schulkreis bewilligen oder einzelne Schülerinnen und Schüler einem benachbarten Schulkreis zuweisen.
-2
-
 2.3a Brückenangebote *
 § 30a * Ziel
 1
@@ -731,6 +740,17 @@ Fällen kann ein 2. Brückenangebot bewilligt werden.
 Über die Aufnahme und die Verlängerung entscheidet die Bildungs-, Kulturund Sportdirektion gegebenenfalls unter Beizug einer kantonalen Fachstelle.
 5
 Das Nähere regelt die Verordnung.
+
+4) SGS 642.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+15
+
+640
+
 2.3b Berufsintegration *
 § 30c * Ziel
 1
@@ -747,15 +767,7 @@ von Mehrfachproblematiken gefährdet ist.
 1
 Die Angebote der Berufsintegration umfassen Anlauf- und Aufnahmestelle,
 Abklärung, berufsintegrative Beratung und Begleitung, Mentoring, Case Management Berufsbildung und Schulung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-15
-
-640
-
+2
 Die Angebote der Berufsintegration sind unterjährig zugänglich und dauern
 entsprechend dem individuellen Bedarf, jedoch bis maximal zur Vollendung
 des 25. Altersjahrs.
@@ -768,8 +780,6 @@ Der Zugang zur Anlauf- und Aufnahmestelle ist jederzeit möglich.
 Bildungs-, Kultur- und Sportdirektion gegebenenfalls unter Beizug einer kantonalen Fachstelle.
 6
 Das Nähere regelt die Verordnung.
-2
-
 2.4 Berufliche Grundbildung
 § 31 *
 Ziel
@@ -785,10 +795,20 @@ von Abschlüssen einer beruflichen Grundbildung.
 4
 Berufsfachschule, Lehrbetriebe und Überbetriebliche Kurse stimmen ihre
 Ausbildungsaktivitäten aufeinander ab.
-5
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+16
+
+640
+
 Die Bildungs-, Kultur- und Sportdirektion gewährleistet den regelmässigen
 Austausch der an der Grundbildung beteiligten Bildungspartner in Berufen mit
 Schulort im Kanton.
+5
+
 2.4.1 Berufsfachschule
 § 32
 Aufgaben und Angebot
@@ -806,17 +826,7 @@ c.
 Teilzeitprogramme, die zur Berufsmaturität führen;
 d.
 berufliche Grundschulen und Lehrwerkstätten;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-16
-
-640
-
-e. *
-
-berufsvorbereitende Angebote, die den Übertritt von der Sekundarschule
+e. * berufsvorbereitende Angebote, die den Übertritt von der Sekundarschule
 in die berufliche Grundbildung erleichtern;
 f. * Kurse/Lehrgänge der Nachholbildung und der höheren Berufsbildung;
 f.bis * berufsorientierte Weiterbildungsangebote im Auftrag des Kantons;
@@ -838,6 +848,15 @@ Aufgabe
 1
 Die Lehrbetriebe vermitteln den Berufslernenden die für die Ausübung eines
 Berufes notwendigen praktischen Fertigkeiten und Kenntnisse und unterstützen sie im Erreichen ihrer Ausbildungsziele.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+17
+
+640
+
 § 35
 Betriebliche Voraussetzungen
 1
@@ -855,21 +874,11 @@ Lehrvertrag
 Vor Beginn der beruflichen Grundbildung schliessen die Berufslernenden
 bzw. ihre Erziehungsberechtigten und der Lehrbetrieb einen Lehrvertrag ab,
 welcher von der zuständigen Stelle des Kantons zu genehmigen ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-17
-
-640
-
+2
 Die Vertragspartnerinnen bzw. die Vertragspartner können für Berufslernende
 mit einer besonderen musischen oder sportlichen Leistungsfähigkeit die vom
 Bund vorgegebene Ausbildungszeit im Lehrbetrieb und an der Berufsfachschule im gegenseitigen Einvernehmen und mit Zustimmung der zuständigen Stelle
 des Kantons verlängern.
-2
-
 2.4.3 Ausbildung in Überbetrieblichen Kursen *
 § 36a * Aufgabe
 1
@@ -885,6 +894,15 @@ Sie fördert durch besonders geeignete Unterrichtsformen die Kreativität sowie
 die Sozial- und Methodenkompetenz ihrer Schülerinnen und Schüler.
 2
 …*
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+18
+
+640
+
 § 38 *
 Angebot und Dauer
 1
@@ -908,14 +926,6 @@ Der Regierungsrat legt auf Antrag des Bildungsrats fest, welche Ausbildungsprofi
 Wird ein Lehrgang innerhalb des Kantons an verschiedenen Schulorten
 angeboten, so werden die Schülerinnen und Schüler in der Regel derjenigen
 Fachmittelschule zugeteilt, die ihrem Wohnort am nächsten liegt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-18
-
-640
-
 2.6 Gymnasium
 § 40
 Ziel
@@ -941,8 +951,17 @@ Schulort
 Der Landrat legt die Schulorte des Gymnasiums fest.
 2
 Die Schülerinnen und Schüler werden in der Regel jenem Gymnasium zugewiesen, das ihrem Wohnort am nächsten liegt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+19
 3
+
+640
+
 Das Nähere regelt die Verordnung.
+
 2.7 Spezielle Förderung
 2.7.1 Volksschule *
 § 43
@@ -957,16 +976,7 @@ Angebot an der Volksschule *
 Die Spezielle Förderung umfasst an der Volksschule:
 a. * die Integrative Spezielle Förderung (ISF) mit oder ohne individuelle Lernziele für Schülerinnen und Schüler:
 1. * mit speziellen schulischen sozialen und emotionalen Lernbedürfnissen,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-19
-2. *
-
-mit besonderen Bedürfnissen im schriftsprachlichen und mathematischen Bereich;
+2. * mit besonderen Bedürfnissen im schriftsprachlichen und mathematischen Bereich;
 3. * mit einer besonderen kognitiven, musischen oder sportlichen Leistungsfähigkeit;
 abis. * die 2-jährige Einführungsklasse, die anstelle der 1. Primarschulklasse mit
 ISF für Kinder mit Entwicklungsverzögerungen angeboten werden kann;
@@ -987,6 +997,15 @@ Die Logopädie kann im Sinne einer Früherfassung von Beeinträchtigungen
 bereits vor dem Eintritt in den Kindergarten einsetzen. *
 3
 Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+20
+
+640
+
 § 45
 Inanspruchnahme und Zuweisung *
 1
@@ -1004,15 +1023,7 @@ Abklärung sowie in die Einführungsklasse erfolgt mittels Verfügung. *
 3ter
 Beschwerden gegen Verfügungen gemäss den Abs. 2 und 3bis haben keine
 aufschiebende Wirkung. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-20
-
-640
-
+4
 Die Verordnung legt für die Angebote der Speziellen Förderung LektionenPools und Platzzahlen im Verhältnis zur Anzahl Schülerinnen und Schüler in
 Anlehnung an kantonale Referenzrahmen fest. Diese werden regelmässig
 überprüft. *
@@ -1021,8 +1032,6 @@ Die Gemeinden sind im Rahmen der Lektionen-Pools und einer bedarfsgerechten Vers
 Speziellen Förderung. *
 5
 Das Nähere regelt die Verordnung.
-4
-
 § 46
 
 Spezielle Förderung an Privatschulen und in Spezialangeboten *
@@ -1036,8 +1045,17 @@ Vorgängig der Erteilung einer Bewilligung zugunsten einer Schülerin oder eines
 Kultur- und Sportdirektion Rücksprache mit dem zuständigen Schulrat.
 4
 Zur Förderung von besonders sportbegabten Jugendlichen können Sportklassen geführt werden. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+21
 5
+
 Das Angebot und die Aufnahmebedingungen regelt die Verordnung. *
+
 2.7.2 Sekundarstufe II *
 § 46a * Angebot
 1
@@ -1052,17 +1070,6 @@ c.
 Förderangebot Französisch für Schülerinnen, Schüler und Lernende, die
 infolge Wohnsitzwechsel nicht über ausreichende Französischkenntnisse
 verfügen;
-5) SR 412.10
-6) SR 412.101
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-21
-
-640
-
 d.
 Logopädie;
 e.
@@ -1089,20 +1096,15 @@ Für Leistungen der Invalidenversicherung gilt der Kriterien- und Bewilligungska
 Die Aufnahme einer individuellen Unterstützungsmassnahme gemäss
 § 46a Abs. 3 setzt eine vorherige Abklärung durch eine vom Kanton bestimmte
 Fachstelle voraus.
-5
-Die Abklärung erfolgt im Einverständnis mit den Erziehungsberechtigten oder
-den volljährigen Schülerinnen, Schülern oder Lernenden.
-6
-Über die Aufnahme der Unterstützungsmassnahme entscheidet die Bildungs-, Kultur- und Sportdirektion auf Antrag der Fachstelle. Vorrang haben
-Massnahmen der Invalidenversicherung.
-§ 46c * Spezialangebote
-1
-Zur Förderung von besonders sportbegabten Jugendlichen können Sportklassen geführt werden.
-2
-Die Verordnung regelt das Angebot und die Aufnahmebedingungen.
+5)
+6)
+7)
+8)
 
-7) SR 831.20
-8) SR 831.201
+SR 412.10
+SR 412.101
+SR 831.20
+SR 831.201
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1112,6 +1114,18 @@ GS 34.0637
 
 640
 
+Die Abklärung erfolgt im Einverständnis mit den Erziehungsberechtigten oder
+den volljährigen Schülerinnen, Schülern oder Lernenden.
+6
+Über die Aufnahme der Unterstützungsmassnahme entscheidet die Bildungs-, Kultur- und Sportdirektion auf Antrag der Fachstelle. Vorrang haben
+Massnahmen der Invalidenversicherung.
+5
+
+§ 46c * Spezialangebote
+1
+Zur Förderung von besonders sportbegabten Jugendlichen können Sportklassen geführt werden.
+2
+Die Verordnung regelt das Angebot und die Aufnahmebedingungen.
 2.8 Sonderschulung
 § 47 *
 Ziel
@@ -1128,13 +1142,13 @@ Das Angebot der Sonderschulung umfasst insbesondere:
 a. * den Unterricht an Sonderschulen;
 b.
 den Unterricht in teil- oder ganzstationären Einrichtungen;
-*
-c.
-Massnahmen der Integrativen Sonderschulung;
+c. * Massnahmen der Integrativen Sonderschulung;
 d. * Therapien der Sonderschulung, insbesondere die Psychomotorik;
 e.
 die ausserschulische Betreuung und Verpflegung in Tageseinrichtungen;
-f. * den notwendigen Transport für Schülerinnen und Schüler, die aufgrund
+*
+f.
+den notwendigen Transport für Schülerinnen und Schüler, die aufgrund
 ihrer Behinderung den Weg zwischen Wohnort und Schule bzw. Therapie
 nicht selbständig bewältigen können.
 1bis
@@ -1144,6 +1158,15 @@ Beeinträchtigungen bereits vor dem Eintritt in den Kindergarten einsetzen. *
 Der Kanton kann weitere Angebote einrichten und Ausbildungen für Schülerinnen und Schüler mit einer Behinderung finanziell unterstützen.
 3
 Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+23
+
+640
+
 § 49
 Inanspruchnahme und Zuweisung *
 1
@@ -1155,15 +1178,7 @@ kann die Bildungs-, Kultur- und Sportdirektion auf Antrag der Schulleitung eine
 Abklärung anordnen. *
 1ter
 Die Bildungs-, Kultur- und Sportdirektion prüft die empfohlene Sonderschulung auf die Möglichkeit der integrativen Umsetzung. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-23
-
-640
-
+2
 Sie entscheidet über die Aufnahme der Sonderschulung unter Berücksichtigung der Empfehlung der abklärenden Fachstelle, der Stellungnahme der Erziehungsberechtigten und der Stellungnahme der Schulleitung am zuständigen
 Schulort bei einer möglichen Integrativen Sonderschulung. *
 2bis
@@ -1183,12 +1198,19 @@ bei den Therapien Lektionen-Pools im Verhältnis zur Anzahl Schülerinnen und
 Schüler in Anlehnung an kantonale Referenzrahmen fest. *
 4
 Das Nähere regelt die Verordnung.
-2
-
 2.8a Heilpädagogische Früherziehung *
 § 49a * Ziel
 1
 Heilpädagogische Früherziehung unterstützt Kinder ab Geburt bis zum Schuleintritt, wenn festgestellt wird, dass ihre Entwicklung eingeschränkt oder gefährdet ist, oder sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht werden folgen können.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+24
+
+640
+
 § 49b * Angebot
 1
 Die heilpädagogische Früherziehung umfasst:
@@ -1205,14 +1227,7 @@ Das Nähere regelt die Verordnung.
 § 49c * Inanspruchnahme und Zuweisung
 1
 Die Inanspruchnahme einer Förderung sowie des Transports setzt eine fachspezifische Abklärung voraus.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-24
-
-640
-
+2
 Die Bildungs-, Kultur- und Sportdirektion entscheidet über die Aufnahme der
 Förderung und des Transports auf Antrag der Erziehungsberechtigten.
 3
@@ -1221,8 +1236,6 @@ einen Ressourcen-Pool im Verhältnis zur Anzahl Kinder im Alter von 0 bis
 4 Jahren mit Wohnsitz im Kanton Basel-Landschaft fest.
 4
 Das Nähere regelt die Verordnung.
-2
-
 2.9 Musikschule
 § 50
 Ziel
@@ -1245,18 +1258,7 @@ Das Nähere regelt die Verordnung.
 Ziel
 1
 Die Universität pflegt in Lehre und Forschung die Gesamtheit der Wissenschaften.
-2
-Die Fachhochschule, die Höhere Fachschule und andere Angebote der Höheren Berufsbildung vermitteln eine praxisbezogene und wissenschaftlich abgestützte, erweiterte Berufsausbildung. Die Fachhochschule betreibt ausserdem angewandte Forschung und Entwicklung.
-3
-Die Tertiärstufe fördert im Rahmen dieser Aufgaben das kreative und fachübergreifende Denken.
-§ 53
-Aufgaben des Kantons
-1
-Der Kanton hat auf der Tertiärstufe folgende Aufgaben: *
-a. * Er sichert den Studierenden den Zugang zur tertiären Ausbildung.
-a.bis * Er kann Höhere Fachschulen und andere Angebote der höheren Berufsbildung führen oder Dritte mit deren Führung beauftragen.
-a.ter * Er kann Kostenbeiträge an Ausbildungsgänge leisten, die zu anerkannten
-Abschlüssen führen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -1265,8 +1267,20 @@ GS 34.0637
 
 640
 
-b.
+Die Fachhochschule, die Höhere Fachschule und andere Angebote der Höheren Berufsbildung vermitteln eine praxisbezogene und wissenschaftlich abgestützte, erweiterte Berufsausbildung. Die Fachhochschule betreibt ausserdem angewandte Forschung und Entwicklung.
+3
+Die Tertiärstufe fördert im Rahmen dieser Aufgaben das kreative und fachübergreifende Denken.
+2
 
+§ 53
+Aufgaben des Kantons
+1
+Der Kanton hat auf der Tertiärstufe folgende Aufgaben: *
+a. * Er sichert den Studierenden den Zugang zur tertiären Ausbildung.
+a.bis * Er kann Höhere Fachschulen und andere Angebote der höheren Berufsbildung führen oder Dritte mit deren Führung beauftragen.
+a.ter * Er kann Kostenbeiträge an Ausbildungsgänge leisten, die zu anerkannten
+Abschlüssen führen.
+b.
 Er führt auf der Grundlage eines Vertrages mit den Kantonen Aargau, Basel-Stadt und Solothurn die Fachhochschule Nordwestschweiz.
 c. * Er führt auf der Grundlage eines Vertrages mit dem Kanton Basel-Stadt
 die Universität Basel in gemeinsamer Trägerschaft.
@@ -1293,11 +1307,23 @@ c.
 Technikum,
 d.
 Fakultät.
-3
+
+9) SR 414.20
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+26
+
+640
+
 Die Bezeichnung Akademie wird ohne Akkreditierung zugelassen, wenn aus
 einer Ergänzung klar hervorgeht, dass es sich bei der so bezeichneten Institution eindeutig nicht um eine Einrichtung handelt, an der akademische Grade erworben werden können.
 4
 Die Titel der Absolventinnen und Absolventen von Institutionen des Hochschulbereichs gemäss Abs. 2 sind geschützt.
+3
+
 § 53b * Strafbestimmungen
 1
 Wer ohne Akkreditierung gemäss § 53a Abs. 1 als Bildungsanbieter für eine
@@ -1310,19 +1336,8 @@ mit Busse bis zu CHF 100‘000.– bei Fahrlässigkeit.
 Wer ohne Akkreditierung gemäss § 53a Abs. 1 als Bildungsanbieter einen
 Bachelor, einen Master, einen Doktor- oder Professorentitel verleiht, wird mit
 Busse bis zu CHF 100‘000.– bestraft.
-9) SR 414.20
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-26
-
-640
-
-Nicht bestraft gemäss Abs. 1 und 2 wird, wer bis spätestens 1 Jahr nach Inkrafttreten dieses Paragrafen ein Akkreditierungsgesuch gemäss Bundesgesetzgebung gestellt hat und solange dieses nicht rechtskräftig abgelehnt worden ist.
 3
-
+Nicht bestraft gemäss Abs. 1 und 2 wird, wer bis spätestens 1 Jahr nach Inkrafttreten dieses Paragrafen ein Akkreditierungsgesuch gemäss Bundesgesetzgebung gestellt hat und solange dieses nicht rechtskräftig abgelehnt worden ist.
 2.11 Erwachsenenbildung
 § 54
 Ziel
@@ -1341,6 +1356,15 @@ Der Kanton Basel-Landschaft beteiligt sich an Institutionen auf dem Gebiet
 der Erwachsenenbildung.
 4
 Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+27
+
+640
+
 2.12 Schuldienste
 § 56
 Ziel
@@ -1364,15 +1388,7 @@ e.
 die Beratung von Schülerinnen und Schülern mit einer Behinderung sowie ihrer Erziehungsberechtigten.
 1bis
 Die Einwohnergemeinden können auf der Primarstufe einen Schulsozialdienst führen. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-27
 2
-
-640
-
 Das Nähere regelt die Verordnung.
 
 3 Schulen des Kantons und der Einwohnergemeinden
@@ -1392,32 +1408,7 @@ Das Nähere regelt die Verordnung.
 Schulprogramm
 1
 Die Schulen legen im Schulprogramm periodisch fest, wie sie ihren Bildungsauftrag erfüllen wollen.
-2
-Das Schulprogramm gibt insbesondere Auskunft über:
-a.
-das pädagogische und organisatorische Konzept der Schule;
-b. * die Massnahmen zur Umsetzung der Förderung bei besonderem Bildungsbedarf;
-c.
-die interne Evaluation;
-d.
-den Einsatz der im Rahmen des Budgets zugesprochenen Mittel;
-e.
-die Form der Mitsprache der Schülerinnen und Schüler;
-*
-f.
-die Form der Zusammenarbeit mit den Erziehungsberechtigen und in der
-Berufsbildung mit allen beteiligten Bildungspartnern.
-3
-Das Schulprogramm wird auf Antrag der Schulleitung durch den Schulrat genehmigt.
-4
-Das Nähere regelt die Verordnung.
-3.1bis Schuladministrationslösung *
-§ 59a * Umfang und Ziel
-1
-Die Bildungs-, Kultur- und Sportdirektion betreibt zur Planung und Verwaltung
-der unterrichtsbezogenen Organisation der einzelnen Schulen im Rahmen der
-kantonalen Vorgaben für die öffentlichen Schulen des Kantons Basel-Landschaft die auf Informationstechnologie gestützte Schuladministrationslösung
-(SAL).
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -1426,14 +1417,38 @@ GS 34.0637
 
 640
 
+Das Schulprogramm gibt insbesondere Auskunft über:
+a.
+das pädagogische und organisatorische Konzept der Schule;
+b. * die Massnahmen zur Umsetzung der Förderung bei besonderem Bildungsbedarf;
+c. * die Qualitätsentwicklung und -sicherung;
+cbis. * die Schulentwicklungsplanung;
+d.
+den Einsatz der im Rahmen des Budgets zugesprochenen Mittel;
+e.
+die Form der Mitsprache der Schülerinnen und Schüler;
+f. * die Form der Zusammenarbeit mit den Erziehungsberechtigen und in der
+Berufsbildung mit allen beteiligten Bildungspartnern.
+3
+Das Schulprogramm wird auf Antrag der Schulleitung durch den Schulrat genehmigt und der Öffentlichkeit zugänglich gemacht. *
+4
+Das Nähere regelt die Verordnung.
+2
+
+3.1bis Schuladministrationslösung *
+§ 59a * Umfang und Ziel
+1
+Die Bildungs-, Kultur- und Sportdirektion betreibt zur Planung und Verwaltung
+der unterrichtsbezogenen Organisation der einzelnen Schulen im Rahmen der
+kantonalen Vorgaben für die öffentlichen Schulen des Kantons Basel-Landschaft die auf Informationstechnologie gestützte Schuladministrationslösung
+(SAL).
+2
 Die SAL bezieht Stammdaten aus dem kantonalen Personenregister sowie
 aus dem Personalinformationssystem gemäss § 10b des Personalgesetzes
 vom 25. September 199710), die der eindeutigen Identifikation einer Person dienen.
 3
 Der Anschluss der Schulen in kantonaler Trägerschaft an die SAL erfolgt auf
 der Grundlage von Weisungen der Bildungs-, Kultur- und Sportdirektion gegenüber den Schulen.
-2
-
 § 59b * Aufgabe
 1
 Aufgaben der SAL sind:
@@ -1444,9 +1459,20 @@ die terminliche, räumliche, personelle Schulorganisation und die Unterstützung
 c.
 die Administration von Leistungserhebungen und Leistungsbeurteilungen
 von Schülerinnen und Schülern;
+10) SGS 150
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+29
+
+640
+
 d.
-die gruppenspezifische Kommunikation;
 e.
+
+die gruppenspezifische Kommunikation;
 die Ablage von für die Administration von Einzelpersonen notwendigen
 Dokumenten;
 f.
@@ -1462,19 +1488,6 @@ Unter Einhaltung der Vorgaben des Informations- und Datenschutzgesetzes 12)
 sowie der Fachweisungen und der jeweiligen Zugriffsberechtigungen können
 von der bearbeitenden Stelle abrufbare Daten zur Erfüllung des Berufsauftrags
 auch ausserhalb der SAL auf Medien abgespeichert werden, die durch entsprechende kantonale Benutzungsreglemente freigegeben sind.
-
-10) SGS 150
-11) SR 831.10
-12) SGS 162
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-29
-
-640
-
 § 59d * Bearbeitung
 1
 Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder
@@ -1484,8 +1497,7 @@ vom 10. Februar 201113) erfüllt sind. *
 Als berechtigte Stellen gelten:
 a.
 die Mitarbeiterinnen und Mitarbeiter der kantonalen Schulen und der kommunalen Schulen;
-b.
-die Mitglieder von Schulräten der kantonalen und der kommunalen Schulen;
+b. * die Schulräte bzw. bei den kommunalen Schulen die Gemeinderäte, sofern diese für die Schulführung eingesetzt werden;
 c.
 die Mitarbeiterinnen und Mitarbeiter von Bildungseinrichtungen, die durch
 den Kanton oder die Gemeinden mit unterrichtsbezogenen Aufgaben an
@@ -1503,7 +1515,18 @@ Grundbildung;
 h.
 die Religionslehrpersonen.
 Das Weitere regelt die Verordnung.
-3
+11) SR 831.10
+12) SGS 162
+13) SGS 162
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+30
+
 Berechtigte Personen ohne Anstellung an den kantonalen oder kommunalen
 Schulen unterstehen in Bezug auf die Nutzung der SAL den Weisungen der jeweiligen Schulleitung. *
 4
@@ -1519,67 +1542,31 @@ minderjährigen Schülerinnen und Schülern bzw. Berufslernenden steht der Zugri
 7
 In den kommunalen Schulen entscheiden die Schulleitungen über den elektronischen Zugriff auf die in der SAL für die Schülerinnen und Schüler freigegebenen eigenen Daten. Den Erziehungsberechtigten von Schülerinnen und
 Schülern steht der Zugriff über deren Login zur Verfügung. *
-
-13) SGS 162
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-30
-
-640
-
-3.2 Qualitätssicherung
-§ 60
-Durchführung und Zuständigkeiten
-1
-Die öffentlichen Schulen unterziehen sich regelmässig sowohl einer internen
-als auch einer externen Evaluation. Für alle Schülerinnen und Schüler bestimmter Schuljahre werden Leistungsmessungen durchgeführt. *
-1bis
-Die im Rahmen der Qualitätssicherung bearbeiteten Informationen sind
-nicht öffentlich zugänglich. *
-2
-Der Schulrat ist für die Durchführung der internen Evaluation verantwortlich
-und gewährleistet die Umsetzung der daraus resultierenden Massnahmen.
 3
-Die Bildungs-, Kultur- und Sportdirektion ist zuständig für die Durchführung
-der externen Evaluation der öffentlichen Schulen und der Privatschulen, welche der Aufsicht des Kantons unterstellt sind oder im Auftrag der Trägerschaft
-Schülerinnen und Schüler aufnehmen. Sie zieht aussenstehende Expertinnen
-und Experten bei und kann Evaluationsaufträge an Dritte erteilen.
+
+3.2 Qualität, Aufsicht und Monitoring *
+3.2.1 Qualitätsentwicklung und -sicherung *
+§ 60 *
+
+…
+
+§ 60a * Grundlagen
+1
+Die Qualitätsentwicklung und -sicherung sind systematische, kontinuierliche
+und geleitete Prozesse, mit dem Ziel, die Qualität der Schule zu fördern.
+2
+Die im Rahmen der Qualitätsentwicklung und -sicherung bearbeiteten Informationen sind nicht öffentlich zugänglich.
+3
+Die Bildungs-, Kultur- und Sportdirektion stellt den Schulen Instrumente zur
+Verfügung, die die Erwartungen an die Qualität der Arbeit an den Schulen verdeutlichen.
 4
-Die Umsetzung der aus der externen Evaluation resultierenden Massnahmen
-wird für das kantonale Bildungswesen durch die Bildungs-, Kultur- und Sportdirektion gewährleistet, für die einzelne Schule durch deren Schulrat.
-4bis
-Die Bildungs-, Kultur- und Sportdirektion ist zuständig für die Durchführung
-der Leistungsmessungen. *
-4ter
-Die Bildungs-, Kultur- und Sportdirektion stellt mit einer aussagekräftigen
-Berichterstattung zu den Massnahmen der Qualitätssicherung die Information
-der politischen Instanzen, Behörden und Öffentlichkeit im Hinblick auf die Qualitätsentwicklung des Bildungswesens sicher. *
-5
-Das Nähere regelt die Verordnung.
-§ 61
-Interne Evaluation
+Die Aufsicht, deren Audits und vertiefte Analysen des Kantons orientieren
+sich an diesen Instrumenten.
+§ 60b * Entwicklung der Schule als Organisation
 1
-Die Schulen sind frei in der Wahl der Evaluationsmethode. Sie legen im
-Schulprogramm die Kriterien fest, nach denen sie ihre Arbeit selber evaluieren.
-2
-Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
-Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
-3
-Das Nähere regelt die Verordnung.
-§ 62
-Externe Evaluation
-1
-Die externe Evaluation vermittelt der Bildungs-, Kultur- und Sportdirektion
-Steuerungswissen. Den Schulen gibt sie Aufschluss darüber:
-a.
-wie ihre Arbeit in pädagogisch-fachlicher, personeller, organisatorischer
-und anderer Hinsicht beurteilt wird;
-b.
-wo im Vergleich zu anderen Schulen innerhalb und ausserhalb des
-Kantons ihre Stärken und Schwächen liegen;
+Die Schulleitung sorgt für eine kontinuierliche Qualitätsentwicklung der Schule als Organisation sowie für die Aus- und Weiterbildung von Mitarbeitenden im
+Bereich des Qualitäts- und Projektmanagements.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -1588,33 +1575,137 @@ GS 34.0637
 
 640
 
-c.
-
-durch welche Massnahmen die Qualität ihrer Arbeit gezielt verbessert
-werden kann;
-d.
-ob die vorgegebenen Lernziele erreicht werden.
-2
-Der Bericht über die externe Evaluation richtet sich an den Schulrat und an
-die Bildungs-, Kultur- und Sportdirektion.
+Hierzu stellt die Bildungs-, Kultur- und Sportdirektion den Schulen bedarfsweise Begleit- und Weiterbildungsangebote zur Verfügung. Die Kosten gehen zulasten der Trägerschaft.
 3
 Das Nähere regelt die Verordnung.
+2
+
+§ 60c * Schulentwicklungsplanung
+1
+Die Schulentwicklungsplanung bildet die mittel- und langfristige Umsetzungsplanung der Entwicklungsvorhaben zur Sicherstellung einer wirksamen und
+leistungsfähigen Bildungsversorgung der Schule ab.
+2
+Die Schulentwicklungsplanung erfolgt in den kommunalen Schulen im Rahmen der kantonalen Vorgaben und derjenigen der Trägerschaft. An den kantonalen Schulen erfolgt sie in Übereinstimmung mit der kantonalen Mehrjahresplanung.
+3
+Die Schulleitung setzt die Entwicklungsvorhaben aus der Schulentwicklungsplanung um.
+§ 60d * Interne Evaluation
+1
+Die öffentlichen Schulen führen regelmässig interne Evaluationen in Bezug
+auf die Schule als Organisation und den Unterricht durch. Diese werden durch
+die Schulleitung verantwortet.
+2
+Die Schulen sind frei in der Wahl der Verfahren und Instrumente. Sie legen
+diese im Schulprogramm fest.
+3
+Das Nähere regelt die Verordnung.
+§ 60e * Massnahmen aus der internen Evaluation
+1
+Die Schulleitung wertet die Resultate der internen Evaluation auf Ebene der
+Schule als Organisation aus.
+2
+Die Schulleitung erarbeitet unter Mitwirkung des Schulrats die Massnahmen
+und unterbreitet sie diesem zur Genehmigung. Diese fliessen in die Schulentwicklungsplanung ein und werden der Bildungs-, Kultur- und Sportdirektion zur
+Kenntnis gebracht.
+3
+Die Schulleitung berichtet dem Schulrat sowie der Bildungs-, Kultur- und
+Sportdirektion über die Umsetzung der Massnahmen.
+4
+Die Lehrerinnen und Lehrer reflektieren ihren Unterricht regelmässig und passen ihn entsprechend an.
+5
+Das Nähere regelt die Verordnung.
+§ 60f *
+Leistungsmessungen
+1
+Für alle Schülerinnen und Schüler bestimmter Schuljahre werden Leistungsmessungen durchgeführt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+32
+
+Die Bildungs-, Kultur- und Sportdirektion ist zuständig für deren Durchführung. Sie kann diese Aufgabe ganz oder teilweise an Dritte übertragen.
+3
+Die Leistungsmessungen liefern Informationen über den jeweiligen Leistungsstand der Schülerinnen und Schüler. Die Ergebnisse werden im Hinblick auf
+die individuelle Förderung der Schülerinnen und Schüler und auf die Weiterentwicklung des Unterrichts, der Schule und des gesamten Schulsystems ausgewertet und verwendet.
+4
+Das Nähere regelt die Verordnung.
+2
+
+§ 61 *
+
+…
+
+3.2.2 Aufsicht *
+§ 61a * Geltungsbereich
+1
+Die Bildungs-, Kultur- und Sportdirektion sichert mit der Aufsicht die Bildungsqualität der kommunalen und kantonalen Schulen, inklusive der Lehrbetriebe
+und überbetrieblichen Kurse in der Berufsbildung, der Privatschulen und weiteren Leistungserbringenden, die Bildungsangebote für den Kanton erbringen,
+sowie der von ihr bewilligten Privatschulen.
+2
+Die Bildungs-, Kultur- und Sportdirektion führt im Rahmen der Aufsicht insbesondere regelmässige Befragungen der Schulen durch, untersucht den Vollzug
+der für den Bildungsauftrag relevanten Vorgaben von Bund und Kanton und
+gibt periodisch Audits in Auftrag.
+3
+Die Bildungs-, Kultur- und Sportdirektion kann vertiefte Analysen in Auftrag
+geben, wenn das Funktionieren der Schule in Gefahr ist.
+4
+Die Bildungs-, Kultur- und Sportdirektion kann Audits und vertieften Analysen
+an Dritte übertragen.
+5
+Das Nähere regelt die Verordnung.
+§ 61b *
+
+Massnahmen aufgrund der Erkenntnisse der Aufsichtsprozesse
+1
+Die Schulleitung entwickelt unter Mitwirkung des Schulrats geeignete Massnahmen zur Umsetzung der Erkenntnisse aus den Aufsichtsprozessen.
+2
+In den kommunalen Schulen beschliesst der Schulrat über Massnahmen und
+gewährleistet deren Umsetzung.
+3
+In den kantonalen Schulen beschliesst die Bildungs-, Kultur- und Sportdirektion über Massnahmen. Diese fliessen in die Schulentwicklungsplanung ein.
+4
+Die Schulleitung kann bei der Trägerschaft eine Prozessberatung beantragen.
+5
+Die Bildungs-, Kultur- und Sportdirektion begleitet den Massnahmenvollzug in
+allen Fällen und interveniert bei Bedarf.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+33
+6
+
+Das Nähere regelt die Verordnung.
+
+§ 62 *
+
+…
+
+3.2.3 Bildungsmonitoring und Berichterstattung *
 § 62a * Bildungsmonitoring
 1
-Die Entwicklungen und Leistungen der obligatorischen Schule werden regelmässig im Rahmen eines Bildungsmonitoring über das gesamte schweizerische Bildungssystem gemäss Art. 10 der Interkantonalen Vereinbarung über
-die Harmonisierung der obligatorischen Schule evaluiert.
-§ 62b * Leistungsmessungen
-1
-Die Leistungsmessungen liefern Informationen über den jeweiligen Leistungsstand der Schülerinnen und Schüler. Sie werden zur Leistungsbeurteilung verwendet.
+Die Entwicklungen und Leistungen des gesamten Bildungswesens werden
+kontinuierlich mit einem Bildungsmonitoring datengestützt beobachtet, analysiert und die Ergebnisse der Öffentlichkeit vermittelt. *
 2
-Die Ergebnisse der Leistungsmessungen vermitteln:
-a.
-der Bildungs-, Kultur- und Sportdirektion Wissen über die Wirksamkeit
-des Bildungssystems;
-b.
-den Schulen Angaben für die interne und externe Evaluation.
+Das Bildungsmonitoring beinhaltet namentlich auch die Auswertung und Analyse der Laufbahndaten der Schülerinnen und Schüler vom Kindergarten bis
+zum Abschluss der Sekundarstufe II und der Tertiärstufe sowie die Leistungsmessungen über das Erreichen von Bildungszielen. *
 3
-Das Nähere regelt die Verordnung.
+Das Nähere regelt die Verordnung. *
+§ 62abis * Berichterstattung
+1
+Die Bildungs-, Kultur- und Sportdirektion stellt mit einer Berichterstattung zu
+den Ergebnissen des Bildungsmonitorings, zu den Massnahmen der Qualitätsentwicklung und -sicherung, sowie der Erkenntnisse aus der Aufsicht die Information der politischen Instanzen, Behörden und Öffentlichkeit im Hinblick
+auf die Qualitätsentwicklung des Bildungswesens sicher.
+2
+Der Regierungsrat unterbreitet dem Landrat alle 4 Jahre einen Bildungsbericht über die Qualität des Bildungswesens zur Stellungnahme.
+§ 62b *
+
+…
+
 3.3 Schulbeteiligte
 3.3.1 Schülerinnen und Schüler
 § 63
@@ -1629,34 +1720,36 @@ haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Fähigkeiten und
 ihrer geschlechtlichen Identität;
 c.
 erhalten von ihren Lehrerinnen und Lehrern und der Schulleitung Auskunft über sie betreffende Fragen;
-d.
-nehmen an Evaluationen über die Qualität ihrer Schulen und Ausbildungen teil.
-2
-In der Volksschule kann den Schülerinnen und Schülern in Sach- und Organisationsfragen ein Mitspracherecht eingeräumt werden. Ab der Sekundarstufe II
-besitzen sie in diesen Fragen ein Mitspracherecht.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-32
+34
 
 640
 
-Die Schülerinnen und Schüler auf der Sekundarstufe II haben über ihre Vertretung im Schulrat ein Mitwirkungsrecht bei der Anstellung von Mitgliedern der
-Schulleitung. *
+d.
+
+nehmen an Evaluationen über die Qualität ihrer Schulen und Ausbildungen teil.
+2
+In der Volksschule kann den Schülerinnen und Schülern in Sach- und Organisationsfragen ein Mitspracherecht eingeräumt werden. Ab der Sekundarstufe II
+besitzen sie in diesen Fragen ein Mitspracherecht.
+2bis
+Die Schülerinnen und Schüler auf der Sekundarstufe II haben über eine
+Vertretung ein Mitbestimmungsrecht bei der Anstellung von Schulleitungsmitgliedern. *
+2ter
+Das Wahlverfahren für die Vertretung der Schülerinnen und Schüler der Sekundarstufe II im Anstellungsverfahren von Schulleitungsmitgliedern wird durch
+die Anstellungsbehörde definiert. *
 3
 Das Nähere regelt die Verordnung.
-2bis
-
 § 64
 Pflichten
 1
 Die Schülerinnen und Schüler:
 a.
 sind ihrem Alter und ihrer Schulstufe entsprechend für ihren Bildungsprozess mitverantwortlich;
-*
-b.
-tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassenund Schulgemeinschaft bei und achten dabei die Werte einer freiheitlichen, gleichberechtigten und solidarischen Gesellschaft;
+b. * tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassenund Schulgemeinschaft bei und achten dabei die Werte einer freiheitlichen, gleichberechtigten und solidarischen Gesellschaft;
 c.
 besuchen den Unterricht und die Schulveranstaltungen lückenlos und begründen allfällige Abwesenheiten;
 d.
@@ -1672,6 +1765,45 @@ Bildungsprozess beraten und ihre Leistungen werden regelmässig beurteilt.
 Die Beratung und Beurteilung unterstützt ihre Lern- und Persönlichkeitsentwicklung und dient als Entscheidungsgrundlage für den Übertritt in nachfolgende Ausbildungsgänge.
 3
 Das Nähere regelt die Verordnung.
+§ 65a * Ordnungswidriges Verhalten von Schülerinnen und Schülern
+1
+Versäumen Schülerinnen und Schüler unentschuldigt den Unterricht oder verstossen sie vorsätzlich oder fahrlässig gegen Ordnung und Disziplin, ergreifen
+die Lehrerinnen und Lehrer, bei schweren Verstössen die Schulleitung, Massnahmen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+35
+
+640
+
+Bei den kommunalen Schulen kann der Schulrat auf Antrag der Schulleitung
+Schülerinnen und Schüler, die in schwerer Weise gegen Ordnung und Disziplin
+verstossen haben, aus der Schule ausschliessen.
+3
+Bei den kantonalen Schulen kann die Schulleitung in Absprache mit der Bildungs-, Kultur- und Sportdirektion Schülerinnen und Schüler, die in schwerer
+Weise gegen Ordnung und Disziplin verstossen haben, aus der Schule ausschliessen.
+4
+Bei den kommunalen Schulen hört der Schulrat bzw. bei den kantonalen
+Schulen die Schulleitung die Erziehungsberechtigten an, wenn er oder sie den
+Ausschluss von Schülerinnen und Schülern erwägt. Während der obligatorischen Schulpflicht müssen zudem die Bildungs-, Kultur- und Sportdirektion sowie vor einem unbefristeten Ausschluss die Kindes- und Erwachsenenschutzbehörde angehört werden. Der Ausschluss hebt die Schulpflicht nicht auf. *
+5
+Das Nähere regelt die Verordnung.
+2
+
+§ 65b * Versetzung von Schülerinnen und Schülern
+1
+Bei den kommunalen Schulen kann der Schulrat auf Antrag der Schulleitung
+bzw. bei kantonalen Schulen die Schulleitung Schülerinnen und Schüler im
+Einverständnis mit der Schulleitung der aufnehmenden Schule an eine andere
+Schule versetzen, wenn schwerwiegende Gründe vorliegen, die eine weitere
+Beschulung an der bisherigen Schule unzumutbar machen.
+2
+Bei den kommunalen Schulen hört der Schulrat bzw. bei den kantonalen
+Schulen die Schulleitung die Erziehungsberechtigten oder die volljährige Schülerin oder den volljährigen Schüler an.
+3
+Auf der Primarstufe ist bei Versetzung in eine andere Gemeinde vorgängig eine Kostengutsprache beim Gemeinderat der Wohngemeinde einzuholen.
 3.3.2 Erziehungsberechtigte
 § 66
 Definition
@@ -1688,11 +1820,12 @@ b.
 Schulen regelmässig informiert;
 c.
 in die Evaluation der Schulen und des kantonalen Bildungswesens einbezogen;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-33
+36
 
 640
 
@@ -1707,8 +1840,9 @@ Mitsprache
 1
 Die Erziehungsberechtigten können von den Klassenlehrerinnen und Klassenlehrern ihrer Kinder die Durchführung von Elternabenden verlangen.
 2
-Sie haben das Recht, von der Schulleitung und vom Schulrat ihrer Kinder
-angehört zu werden und an diese Gremien Anträge zu stellen.
+Sie haben das Recht, an kommunalen Schulen von der Schulleitung und vom
+Schulrat bzw. an kantonalen Schulen von der Schulleitung ihrer Kinder angehört zu werden und an diesen bzw. diese Anträge zu stellen. Wird die Schule
+vom Gemeinderat geführt, besteht kein Antragsrecht an diesen. *
 3
 Organisationen der Erziehungsberechtigten können zu wichtigen Fragen und
 Erlassen im Bildungswesen zuhanden der zuständigen Behörde Stellung nehmen.
@@ -1725,14 +1859,26 @@ unterstützen und fördern den Bildungsprozess ihrer Kinder;
 c.
 arbeiten mit den Lehrerinnen und Lehrern sowie der Schule ihrer Kinder
 zusammen und suchen bei hängigen Fragen den direkten Kontakt mit ihnen;
-*
-d.
-halten ihre Kinder an, die Regeln und Weisungen der Schule unter Berücksichtigung der Werte einer freiheitlichen, gleichberechtigten und solidarischen Gesellschaft einzuhalten und den Unterricht sowie die Schulveranstaltungen lückenlos zu besuchen.
+d. * halten ihre Kinder an, die Regeln und Weisungen der Schule unter Berücksichtigung der Werte einer freiheitlichen, gleichberechtigten und solidarischen Gesellschaft einzuhalten und den Unterricht sowie die Schulveranstaltungen lückenlos zu besuchen.
 2
-Erziehungsberechtigte, die ihren Pflichten der Schule gegenüber nicht nachkommen, können vom Schulrat ermahnt oder mit Busse bis zu CHF 5'000.–
-bestraft werden.
+Erziehungsberechtigte, die ihren Pflichten der Schule gegenüber nicht nachkommen, können: *
+a. * an kommunalen Schulen vom Schulrat ermahnt oder mit Busse bis zu
+CHF 5'000.– bestraft werden;
+*
+b.
+an kantonalen Schulen von der Schulleitung ermahnt oder auf deren Antrag von der Bildungs-, Kultur- und Sportdirektion mit Busse bis zu CHF
+5'000.– bestraft werden.
 3
 Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+37
+
+640
+
 3.3.3 Lehrerinnen und Lehrer
 § 70
 Rechte
@@ -1744,20 +1890,9 @@ Schulprogramms frei;
 b.
 haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Privatsphäre und
 ihrer beruflichen Fähigkeiten;
-c.
-werden von der Schulleitung und dem Schulrat in ihrer Arbeit unterstützt
-und auf ihr Verlangen angehört;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-34
-
-640
-
-d. *
-
-erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung;
+c. * werden von der Schulleitung in ihrer Arbeit unterstützt und auf ihr Verlangen angehört;
+cbis. * …
+d. * erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung;
 e. * bestimmen unter Einhaltung der finanziellen Vorgaben selbst, welche unterrichtsleitenden bzw. empfohlenen fakultativen Lehrmittel aus der kantonalen Lehrmittelliste sie im Unterricht einsetzen.
 2
 Das Nähere regelt die Verordnung.
@@ -1791,6 +1926,14 @@ Die Lehrerinnen und Lehrer, deren berufliche Eignung in Zweifel gezogen
 wird, können die Vorwürfe durch eine kantonale Fachstelle abklären lassen.
 3
 Das Nähere regelt die Verordnung.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+38
+
+640
+
 § 73
 Anstellungsvoraussetzungen
 1
@@ -1803,14 +1946,7 @@ Konvente
 1
 Die Lehrerinnen und Lehrer eines Schulhauses, einer Schule oder eines
 Schulkreises, die in der gleichen Schulart unterrichten oder der gleichen Schulorganisation angehören, bilden einen Lehrerinnen- und Lehrerkonvent.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-35
-
-640
-
+2
 Der Lehrerinnen- und Lehrerkonvent hat folgende Aufgaben und Rechte:
 a.
 Er berät und unterstützt die Schulleitung in pädagogischen und organisatorischen Fragen.
@@ -1820,17 +1956,14 @@ c.
 Er nimmt zu wichtigen Fragen der Schule und des Bildungswesens Stellung.
 d.
 Er kann der Schulleitung Anträge stellen.
-*
-e.
-Er hat über seine Vertretung im Schulrat ein Mitwirkungsrecht bei der Anstellung von Mitgliedern der Schulleitung.
+e. * Er hat über eine Vertretung bei den kommunalen Schulen ein Mitwirkungsrecht und bei den kantonalen Schulen ein Mitbestimmungsrecht bei
+der Anstellung von Schulleitungsmitgliedern.
 3
 Die Lehrerinnen und Lehrer, die eine Klasse oder einzelne Schülerinnen und
 Schüler derselben unterrichten, bilden einen Klassenkonvent, in welchem über
 die Leistungsbeurteilung und Beförderungen sowie über Fragen der Klassengemeinschaft beraten und entschieden wird. Weitere unterstützende Fachpersonen können beigezogen werden. *
 4
 Das Nähere regelt die Verordnung.
-2
-
 § 75
 Konferenzen, Kantonalkonferenz
 1
@@ -1843,16 +1976,33 @@ Kantonalkonferenz vertreten, welcher die Arbeit der Konferenzen koordiniert
 und zu allen kantonalen Erlassen im Bildungswesen Stellung nimmt.
 3
 Das Nähere regelt die Verordnung.
-3.4 Leitung und Aufsicht
-3.4.1 Schulleitung
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+39
+
+640
+
+3.4 Leitung *
+3.4.1 Leitung kommunaler Schulen *
+3.4.1.1 Schulleitung *
 § 76
 Anstellung, Zusammensetzung
 1
 Die Mitglieder der Schulleitung werden durch den Schulrat angestellt.
 2
-Besteht die Schulleitung aus mehreren Mitgliedern, sollen in ihr nach Möglichkeit beide Geschlechter vertreten sein. Das Nähere regelt die Verordnung.
+In der Schulleitung sollen nach Möglichkeit beide Geschlechter vertreten
+sein. *
 3
 Mindestens 1 Mitglied der Schulleitung besitzt die für eine unbefristete Anstellung an der Schule erforderliche Ausbildung.
+4
+Der Schulrat entscheidet nach Anhörung der Schulleitung, ob diese in einem
+Leitungsmodell mit 1 Rektorin oder Rektor sowie Konrektorinnen und Konrektoren organisiert wird oder ob keine Hierarchisierung der Schulleitung erfolgen
+soll. *
+5
+Das Nähere regelt die Verordnung. *
 § 77
 Aufgaben
 1
@@ -1860,76 +2010,142 @@ Die Schulleitung nimmt insbesondere folgende Aufgaben wahr:
 a.
 Sie führt die Schule in pädagogischer, personeller, organisatorischer und
 administrativer Hinsicht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-36
-
-640
-
 b.
-c.
-
 Sie sorgt für die Verbindung von Schule und Öffentlichkeit.
-Sie berät und beaufsichtigt die Lehrerinnen und Lehrer und beurteilt ihre
-Leistungen.
-d.
-Sie nimmt die befristete Anstellung von Lehrerinnen und Lehrern vor und
-beantragt dem Schulrat die unbefristete Anstellung von Lehrerinnen und
-Lehrern.
-e.
-Sie gewährleistet die schulinterne Fortbildung der Lehrerinnen und Lehrer.
+*
+c.
+Sie ist Anstellungsbehörde von Lehrerinnen und Lehrern sowie weiteren
+Mitarbeitenden im pädagogischen, administrativen und ergänzenden Bereich und berät, beaufsichtigt und beurteilt diese.
+d. * Sie nimmt vor der Auflösung von unbefristeten Anstellungsverhältnissen
+durch die Arbeitgeberin Rücksprache mit der Bildungs-, Kultur- und Sportdirektion.
+e. * Sie gewährleistet die schulinterne Fortbildung der Lehrerinnen und Lehrer
+und gegebenenfalls weiterer unterstützender Fachpersonen.
 f.
 Sie ist Beschwerdeinstanz bei Entscheiden der Lehrerinnen und Lehrer
 sowie von Klassenkonventen.
-g.
-Sie erarbeitet das Schulprogramm.
-h. * Sie sorgt für die Umsetzung der Ergebnisse der internen und externen
-Evaluation sowie – im Falle der Berufsfachschulen – der Massnahmen im
-Zusammenhang mit der lernortübergreifenden Qualitätssicherung und entwicklung.
-*
-i.
-Sie trifft Entscheide innerhalb der Budgetvorgaben.
-j. * Sie wirkt bei der Anstellung neuer Schulleitungsmitglieder mit.
-1bis
-Die Schulleitung übernimmt Aufgaben im Bereich der familienergänzenden
-Kinderbetreuung, sofern die Gemeinde diese Aufgaben ganz oder teilweise an
-die Schule delegiert. Die Gemeinde muss dabei die zusätzlichen Aufgaben der
-Schulleitung, die Ressourcierung sowie die Unterstellung derselben regeln. *
-2
-Das Nähere regelt die Verordnung.
-§ 78
-Beratung und Beurteilung
-1
-Die Schulleitung wird durch den Schulrat beraten. Die Leistungen der Schulleitungsmitglieder werden durch den Schulrat regelmässig im Rahmen von Mitarbeiterinnen- und Mitarbeitergesprächen beurteilt.
-2
-Zur Beurteilung des Unterrichts von Schulleitungsmitgliedern zieht er Fachpersonen bei.
-3.4.2 Schulrat
-§ 79
-Wahl
-1
-Die Wahl der Schulräte der Volksschule (ohne Werkjahr) und der Musikschule richtet sich nach den Bestimmungen des Gemeindegesetzes.
-2
-Die Einwohnergemeinden bestimmen, ob für ihre Schulen je ein eigener
-Schulrat oder für mehrere Schulen ein gemeinsamer Schulrat gewählt wird.
-Führen mehrere Einwohnergemeinden eine Schule gemeinsam, bilden sie
-einen Kreisschulrat.
-3
-Die Wahl der Schulräte des Werkjahres und der Schulen der Sekundarstufe II
-erfolgt durch den Regierungsrat.
+g. * Sie erarbeitet das Schulprogramm unter Mitwirkung des Lehrerinnen- und
+Lehrerkonvents und des Schulrats.
+h. * Sie verantwortet die interne Evaluation der Schule als Organisation, erarbeitet unter Mitwirkung des Schulrats die Massnahmen und unterbreitet
+sie diesem zur Genehmigung. Die Massnahmen werden in die Schulentwicklungsplanung aufgenommen und der Bildungs-, Kultur- und Sportdirektion zur Kenntnis gebracht.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-37
+40
 
 640
 
+hbis. * Sie entwickelt unter Mitwirkung des Schulrats geeignete Massnahmen zur
+Umsetzung der Erkenntnisse aus den Aufsichtsprozessen zuhanden des
+Schulrats.
+ter *
+h . Sie sorgt im Rahmen der Schulentwicklungsplanung für die Umsetzung
+der aus Evaluation und Aufsicht resultierenden und beschlossenen Massnahmen.
+i. * Sie erstellt das Budget und den Jahresabschluss zuhanden des Schulrats
+und trifft Entscheide innerhalb der Budgetvorgaben.
+j. * Sie wirkt bei der Anstellung neuer Schulleitungsmitglieder mit.
+k. * Sie kann eine Anzahl von Tagen festlegen, an denen Schülerinnen und
+Schüler ohne Angabe von Gründen dem Unterricht fernbleiben können.
+*
+l.
+Sie legt nach Anhörung des Lehrerinnen- und Lehrerkonvents die Schulleitungsorganisation fest und unterbreitet diese dem Schulrat zur Genehmigung.
+1bis
+Die Schulleitung übernimmt weitere Aufgaben in den Bereichen Bildung und
+familienergänzende Kinderbetreuung, sofern die Einwohnergemeinde diese
+Aufgaben ganz oder teilweise an die Schule delegiert. Die Einwohnergemeinde
+muss dabei die zusätzlichen Aufgaben der Schulleitung, die Bereitstellung der
+Mittel sowie die Unterstellung derselben regeln. *
+1ter
+Entscheidet sich der Schulrat für ein Leitungsmodell mit Rektorin oder Rektor, so hat diese oder dieser zudem insbesondere folgende Aufgaben: *
+a.
+Sie oder er trägt die Gesamtverantwortung für die Leitung und zeitgemässe Weiterentwicklung der Schule.
+b.
+Sie oder er vertritt die Schule nach aussen.
+c.
+Sie oder er führt, berät und beaufsichtigt die Konrektorinnen und Konrektoren der Schule.
+d.
+Sie oder er legt unter Mitwirkung der Konrektorinnen und Konrektoren
+und nach Anhörung des Lehrerinnen- und Lehrerkonvents die Schulleitungsorganisation fest und unterbreitet diese dem Schulrat zur Genehmigung.
+2
+Das Nähere regelt die Verordnung.
+§ 78
+Beratung *
+1
+Die Schulleitung wird durch den Schulrat beraten. *
+2
+…*
+§ 78a * Beurteilung
+1
+Die Leistungen der Schulleitungsmitglieder werden durch den Schulrat regelmässig im Rahmen von Mitarbeitendengesprächen beurteilt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+41
+
+640
+
+Entscheidet sich der Schulrat für ein Leitungsmodell mit Rektorin oder Rektor,
+wird diese oder dieser vom Schulrat und die Konrektorinnen und Konrektoren
+von der Rektorin oder dem Rektor beurteilt.
+3
+Zur Beurteilung des Unterrichts von Schulleitungsmitgliedern zieht er Fachpersonen bei.
+2
+
+3.4.1.1a Schulleitungskonferenz *
+§ 78b * Zusammensetzung und Aufgaben
+1
+Die Schulleitungen der Primarstufe und der Musikschulen bilden je 1 Schulleitungskonferenz.
+2
+Die Schulleitungskonferenzen haben insbesondere folgende Aufgaben und
+Rechte:
+a.
+Sie beraten und unterstützen die zuständigen Stellen der Bildungs-, Kultur- und Sportdirektion in allen zentralen Fragen der jeweiligen Schulart
+und des Bildungswesens und bringen die Anliegen ihrer Schulart ein.
+b.
+Sie koordinieren alle schulübergreifenden Geschäfte im Zuständigkeitsbereich der Schulleitungen.
+c.
+Sie dienen der gegenseitigen Orientierung der Schulleitungen über geplante und laufende Aktivitäten der jeweiligen Schulart.
+d.
+Sie werden bei bevorstehenden bildungspolitischen Entscheiden rechtzeitig konsultiert.
+e.
+Sie nehmen zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen
+die jeweilige Schulart betreffenden Erlassen Stellung.
+f.
+Die Schulleitungskonferenz der Primarstufe pflegt den Kontakt zu den
+aufnehmenden Schulen und bezieht deren Anliegen ein.
+3
+Die Schulleitungskonferenzen werden von einem Vorstand geleitet und von
+der Bildungs-, Kultur- und Sportdirektion fachlich unterstützt. Diese ist im Vorstand mit beratender Stimme vertreten.
+4
+Die Vorstände werden hälftig von der Trägerschaft und der Bildungs-, Kulturund Sportdirektion ressourciert. Die übrigen Kosten der Schulleitungskonferenzen gehen zulasten des Kantons.
+5
+Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+42
+
+640
+
+3.4.2 … *
+3.4.1.2 Schulrat *
+§ 79
+Wahl
+1
+Sieht die Gemeindeordnung einen Schulrat vor, so richtet sich die Wahl der
+Mitglieder der Schulräte der Primarstufe bzw. der Musikschule nach den Bestimmungen des Gemeindegesetzes. *
+2
+Führen mehrere Einwohnergemeinden eine Schule gemeinsam, bilden sie
+einen Kreisschulrat. *
+3
+…*
+4
 Lehrerinnen und Lehrer können nicht in den Schulrat der Schule, an der sie
 unterrichten, gewählt werden.
-4
-
 § 80
 Mitgliederzahl, Konstituierung
 1
@@ -1939,10 +2155,9 @@ Mitgliederzahl der Schulräte fest.
 In die Schulräte des Kindergartens und der Primarschule delegiert der
 Gemeinderat der Trägergemeinde ein Mitglied aus seiner Mitte.
 3
-Der Regierungsrat legt die Mitgliederzahl der Schulräte der Sekundarschule
-(ohne Werkjahr) vor jeder Neuwahl für jeden Schulkreis fest, wobei die einzelnen Gemeinden nach ihrer Einwohnerzahl berücksichtigt werden. Dem Schulort steht ein Vorwegmandat zu.
+…*
 4
-Die Mitgliederzahl der Schulräte des Werkjahres und der Schulen der Sekundarstufe II legt die Verordnung fest.
+…*
 5
 Die Schulräte konstituieren sich selbst.
 § 81
@@ -1953,46 +2168,354 @@ a.
 die Schulleitung;
 b.
 eine Vertretung des Lehrerinnen und Lehrerkonvents;
-c.
-ab der Sekundarstufe II eine Vertretung der Schülerinnen und Schüler.
+c. * …
 2
-Das Wahlverfahren für die Vertretung der Schülerinnen und Schüler der Sekundarstufe II bestimmt der Schulrat.
+…*
 3
 Das Nähere regelt die Verordnung.
 § 82
 Aufgaben
 1
 Der Schulrat hat folgende Aufgaben:
-a.
-Er bringt die Anliegen der Erziehungsberechtigten und der Trägerschaft in
-die Schule ein und vermittelt die Anliegen der Schule gegenüber der Trägerschaft und der Öffentlichkeit.
+a. * Er ist dafür besorgt, dass die Anliegen der Erziehungsberechtigten und
+der Öffentlichkeit eingebracht werden können.
 b.
 Er ist Anstellungsbehörde der Schulleitung.
-c.
-Er nimmt auf Antrag der Schulleitung die unbefristete Anstellung von Lehrerinnen und Lehrern vor.
-d.
-Er genehmigt das Schulprogramm.
-e.
-Er gewährleistet die Umsetzung der Evaluationsergebnisse.
-f.
-Er kann eine Anzahl von Tagen festlegen, an denen Schülerinnen und
-Schüler ohne Angabe von Gründen dem Unterricht fernbleiben können.
-g.
-Er ist Beschwerdeinstanz bei Entscheiden der Schulleitung.
+c. * Er wirkt bei der Erarbeitung des Schulprogramms mit und genehmigt dieses unter Einhaltung der Vorgaben des Bundes und des Kantons.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-38
+43
 
 640
 
+d. *
+
+Er wirkt bei der Erarbeitung von Massnahmen zu den Erkenntnissen aus
+der internen Evaluation und der Aufsicht mit, beschliesst diese und
+gewährleistet deren Umsetzung.
+*
+e.
+Er kann eine vermittelnde Rolle für Anliegen aller Schulbeteiligten einnehmen und hierfür zu Gesprächen aufbieten.
+*
+f.
+Er ist Beschwerdeinstanz bei Entscheiden der Schulleitung.
+g. * Er beschliesst das Leitungsmodell der Schulleitung.
+h. * Er genehmigt die Organisation der Schulleitung.
+i. * Er unterstützt die Schulleitung bei der Erfüllung ihrer Arbeit.
+j. * Er ist gegenüber den Schulleitungen weisungsbefugt unter Sicherung der
+eigenverantwortlichen Gestaltungsspielräume der Schulen.
+*
+k.
+Er gewährleistet die Einhaltung der Vorgaben des Kantons, des Bundes
+und der Einwohnergemeinde.
+*
+l.
+Er lässt zeitlich befristet operative Eingriffe in die Schulführung vornehmen, wenn wichtige rechtliche Vorgaben nicht eingehalten werden, das
+Funktionieren der Schule gefährdet ist oder eine Krisensituation besteht.
+m. * Er verabschiedet das Budget und die Rechnung zuhanden des Gemeinderats. Sofern die Einwohnergemeinde an Stelle des Schulrats den
+Gemeinderat als Führungsgremium der Schule einsetzt, genehmigt dieser das Budget und die Rechnung.
+2
+Das Nähere regelt die Verordnung. *
+3.4.1.3 Führungsmodelle *
+§ 82bis * Wahl des Führungsmodells
+1
+Die Einwohnergemeinde kann die in diesem Gesetz vorgesehenen Aufgaben
+des Schulrats gemäss § 82 gesamthaft an den Gemeinderat übertragen. Bei
+einer Aufgabenübertragung kann sie zudem nach Massgabe ihrer Gemeindeordnung eine ständige Kommission zur Beratung des Gemeinderats einsetzen.
+2
+Bilden mehrere Einwohnergemeinden eine Kreisschule oder führen sie eine
+Musikschule, können sie die Aufgaben nicht an den Gemeinderat übertragen.
+§ 82ter * Rahmenbedingungen bei Aufgabenübertragung
+1
+Entscheidet sich die Einwohnergemeinde für die Schulführung durch den
+Gemeinderat, stellt dieser sicher, dass in wichtigen schulischen Belangen je eine Vertretung der Schulleitung und des Lehrerinnen- und Lehrerkonvents vorgängig zu Entscheiden beratend beigezogen werden.
+2
+Entscheidet sich die Einwohnergemeinde für ein Führungsmodell mit
+Gemeinderat, hat die Schulleitung ein Antragsrecht an den Gemeinderat und
+vertritt ihre Anträge bei Bedarf in den Gemeinderatssitzungen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+44
+
+640
+
+Entscheidet sich die Einwohnergemeinde für ein Führungsmodell mit beratender Kommission, stellt sie sicher, dass je eine Vertretung der Schulleitung und
+des Lehrerinnen- und Lehrerkonvents Einsitz haben.
+4
+Die Zuständigkeit für Budget und Rechnung kann bei Kreisschulen an eine
+gemeinderätliche Finanzkommission übertragen werden.
+3
+
+3.4.3 Leitung kantonaler Schulen *
+3.4.3.1 Schulleitung *
+§ 82a * Zusammensetzung, Anstellung
+1
+Die Schulleitung besteht aus 1 Rektorin oder Rektor sowie Konrektorinnen
+und Konrektoren.
+2
+Co-Rektorate sind möglich.
+3
+In der Schulleitung sollen nach Möglichkeit beide Geschlechter vertreten sein.
+4
+Mindestens 1 Mitglied der Schulleitung besitzt die für eine unbefristete Anstellung an der Schule erforderliche Ausbildung.
+5
+Für den Anstellungsprozess der Rektorinnen und Rektoren sowie der Konrektorinnen und Konrektoren beruft die Bildungs-, Kultur- und Sportdirektion ein
+Wahlgremium ein. Diesem gehören nebst der Vertretung der Bildungs-, Kulturund Sportdirektion eine Vertretung des Schulrats, eine Vertretung der Schulleitung, eine Vertretung des Lehrerinnen- und Lehrerkonvents sowie auf der Sekundarstufe II eine Vertretung der Schülerinnen und Schüler an.
+6
+Die Schulleitungsmitglieder werden auf der Basis des Entscheids des Wahlgremiums durch die Bildungs-, Kultur- und Sportdirektion angestellt. Jede Vertretung hat beim Wahlentscheid 1 Stimme. Bei Stimmengleichheit hat die Bildungs-, Kultur- und Sportdirektion den Stichentscheid.
+7
+Das Nähere regelt die Verordnung.
+§ 82b * Aufgaben
+1
+Die Schulleitung nimmt insbesondere folgende Aufgaben wahr:
+a.
+Sie führt die Schule in pädagogischer, personeller, organisatorischer und
+administrativer Hinsicht.
+b.
+Sie sorgt für die Verbindung von Schule und Öffentlichkeit.
+c.
+Sie ist Anstellungsbehörde von Lehrerinnen und Lehrern sowie weiteren
+Mitarbeitenden im pädagogischen, administrativen und ergänzenden Bereich und berät, beaufsichtigt und beurteilt diese.
+d.
+Sie nimmt vor der Auflösung von unbefristeten Anstellungsverhältnissen
+durch die Arbeitgeberin Rücksprache mit der Bildungs-, Kultur- und Sportdirektion.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+45
+
+640
+
+e.
+
+Sie gewährleistet die schulinterne Fortbildung der Lehrerinnen und Lehrer
+und gegebenenfalls weiterer unterstützender Fachpersonen.
+f.
+Sie ist Beschwerdeinstanz bei Entscheiden der Lehrerinnen und Lehrer
+sowie von Klassenkonventen.
+g.
+Sie erarbeitet das Schulprogramm unter Mitwirkung des Lehrerinnen- und
+Lehrerkonvents und des Schulrats.
+h.
+Sie verantwortet die interne Evaluation der Schule als Organisation, erarbeitet unter Mitwirkung des Schulrats die Massnahmen und unterbreitet
+sie diesem zur Genehmigung. Die Massnahmen werden in die Schulentwicklungsplanung aufgenommen und der Bildungs-, Kultur- und Sportdirektion zur Kenntnis gebracht.
+i.
+Sie erarbeitet und berät mit dem Schulrat die aus den Rückmeldungen
+der Aufsicht resultierenden Massnahmen zuhanden der Bildungs-, Kulturund Sportdirektion.
+j.
+Sie sorgt im Rahmen der Schulentwicklungsplanung für die Umsetzung
+der aus Evaluation und Aufsicht resultierenden und beschlossenen Massnahmen sowie – im Falle der Berufsfachschulen – der Massnahmen im
+Zusammenhang mit der lernortübergreifenden Qualitätssicherung und entwicklung.
+k.
+Sie erstellt das Budget und den Jahresabschluss zuhanden der Bildungs-, Kultur- und Sportdirektion und trifft Entscheide innerhalb der Budgetvorgaben.
+l.
+Sie bringt dem Schulrat die Verteilung der finanziellen Spielräume innerhalb des Jahresbudgets und des kantonalen Rahmens zur Kenntnis.
+m. Sie übt ein Mitbestimmungsrecht bei der Anstellung neuer Schulleitungsmitglieder durch eine Vertretung im Wahlgremium aus.
+n.
+Sie kann eine Anzahl von Tagen festlegen, an denen Schülerinnen und
+Schüler ohne Angabe von Gründen dem Unterricht fernbleiben können.
+2
+Die Rektorin oder der Rektor hat zudem insbesondere folgende Aufgaben:
+a.
+Sie oder er trägt die Gesamtverantwortung für die Leitung und zeitgemässe Weiterentwicklung der Schule.
+b.
+Sie oder er vertritt die Schule nach aussen.
+c.
+Sie oder er führt, berät und beaufsichtigt die Konrektorinnen und Konrektoren an allen kantonalen Schulen.
+d.
+Sie oder er legt unter Mitwirkung der Konrektorinnen und Konrektoren
+und nach Anhörung des Lehrerinnen- und Lehrerkonvents die Schulleitungsorganisation fest und unterbreitet diese der vorgesetzten Stelle der
+Bildungs-, Kultur- und Sportdirektion zur Genehmigung.
+3
+Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+46
+
+640
+
+§ 82c * Beratung
+1
+Die Schulleitung wird durch den Schulrat und die Bildungs-, Kultur- und Sportdirektion beraten.
+§ 82d * Beurteilung
+1
+Die Leistungen der Rektorin oder des Rektors werden gemeinsam durch die
+Präsidentin oder den Präsidenten des Schulrats und die vorgesetzte Stelle der
+Bildungs-, Kultur- und Sportdirektion regelmässig im Rahmen von Mitarbeitendengesprächen beurteilt.
+2
+Die Leistungen der Konrektorinnen oder Konrektoren werden durch die Rektorin oder den Rektor regelmässig im Rahmen von Mitarbeitendengesprächen
+beurteilt.
+3
+Zur Beurteilung des Unterrichts können Fachpersonen beigezogen werden.
+3.4.3.2 Schulleitungskonferenz *
+§ 82e * Zusammensetzung und Aufgaben
+1
+Die Rektorinnen und Rektoren der Sekundarschulen, der Berufsfachschulen
+und der Gymnasien bilden je 1 Schulleitungskonferenz. Die Konrektorinnen
+und Konrektoren werden mit Stimmrecht zu erweiterten Schulleitungskonferenzen eingeladen.
+2
+Die Schulleitungskonferenzen haben insbesondere folgende Aufgaben und
+Rechte:
+a.
+Sie beraten und unterstützen die Bildungs-, Kultur- und Sportdirektion in
+allen zentralen Fragen der jeweiligen Schulart und des Bildungswesens
+und bringen die Anliegen ihrer Schulart ein.
+b.
+Sie koordinieren alle schulübergreifenden Geschäfte im Zuständigkeitsbereich der Schulleitungen.
+c.
+Sie dienen der gegenseitigen Orientierung der Schulleitungen über geplante und laufende Aktivitäten der jeweiligen Schulart.
+d.
+Sie werden bei bevorstehenden bildungspolitischen Entscheiden rechtzeitig konsultiert.
+e.
+Sie nehmen zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen
+die jeweilige Schulart betreffenden Erlassen Stellung.
+f.
+Sie pflegen den Kontakt zu den abgebenden und aufnehmenden Schulen
+bzw. Bildungsinstitutionen und beziehen ihre Anliegen ein.
+3
+Die Schulleitungskonferenzen unterstehen der Bildungs-, Kultur- und Sportdirektion.
+4
+Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+47
+
+640
+
+3.4.3.3 Schulrat *
+§ 82f *
+Schulrat
+1
+Die Wahl der Mitglieder der Schulräte der Schulen der Sekundarstufe I richtet
+sich nach den Bestimmungen des Gemeindegesetzes.
+2
+Die Wahl der Mitglieder der Schulräte der Sonderschulen und der Schulen
+der Sekundarstufe II erfolgt durch den Regierungsrat.
+3
+Lehrerinnen und Lehrer können nicht in den Schulrat der Schule, an der sie
+unterrichten, gewählt werden.
+§ 82g * Mitgliederzahl, Konstituierung
+1
+Der Regierungsrat legt die Mitgliederzahl der Schulräte der Schulen der Sekundarstufe I vor jeder Neuwahl für jeden Schulkreis fest, wobei die einzelnen
+Gemeinden nach ihrer Einwohnerzahl berücksichtigt werden. Dem Schulort
+steht ein Vorwegmandat zu.
+2
+Die Mitgliederzahl der Schulräte der Sonderschulen und der Schulen der Sekundarstufe II legt die Verordnung fest.
+3
+Die Schulräte konstituieren sich selbst.
+4
+Sie unterstehen der Aufsicht der Bildungs-, Kultur- und Sportdirektion.
+§ 82h * Vertretungen mit beratender Stimme
+1
+Dem Schulrat gehören mit beratender Stimme an:
+a.
+eine Vertretung der Schulleitung;
+b.
+eine Vertretung des Lehrerinnen- und Lehrerkonvents;
+c.
+auf der Sekundarstufe II eine Vertretung der Schülerinnen und Schüler.
+2
+Die Bildungs-, Kultur- und Sportdirektion kann mit einer Vertretung mit beratender Stimme an den Sitzungen des Schulrats teilnehmen.
+3
+Das Wahlverfahren für die Vertretung der Schülerinnen und Schüler der Sekundarstufe II wird im Schulprogramm festgelegt.
+4
+Das Nähere regelt die Verordnung.
+§ 82i *
+Aufgaben
+1
+Der Schulrat hat folgende Aufgaben:
+a.
+Er bringt Anliegen der Öffentlichkeit und der Erziehungsberechtigten sowie in der Berufsbildung Anliegen der Arbeitswelt in die Schule ein und
+vermittelt die Anliegen der Schule den Anspruchsgruppen.
+b.
+Er nimmt eine vermittelnde Rolle für Anliegen aller Schulbeteiligten ein
+und kann diese hierfür zu Gesprächen aufbieten
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+48
+
+640
+
+c.
+
+Er ist Beschwerdeinstanz bei Entscheiden der Schulleitung in schülerinnen- und schülerbezogenen Angelegenheiten, ausser bei Schulausschlüssen.
+d.
+Er übt ein Mitbestimmungsrecht bei der Anstellung neuer Schulleitungsmitglieder durch eine Vertretung im Wahlgremium aus.
+e.
+Er beurteilt, vertreten durch die Präsidentin oder den Präsidenten,
+gemeinsam mit der vorgesetzten Stelle der Bildungs-, Kultur- und Sportdirektion die Rektorin oder den Rektor.
+f.
+Er wirkt bei der Erarbeitung des Schulprogramms mit und genehmigt dieses unter Einhaltung der Vorgaben des Bundes und des Kantons.
+g.
+Er nimmt das Budget hinsichtlich der Übereinstimmung mit den Vorgaben
+des Schulprogramms zur Kenntnis.
+h.
+Er berät die Evaluationsergebnisse und die Erkenntnisse aus den Aufsichtsprozessen, erarbeitet gemeinsam mit der Schulleitung die daraus
+abgeleiteten Massnahmen und genehmigt die Massnahmen aus der internen Evaluation.
+2
+Der Schulrat kann zur Erfüllung seiner Aufgaben in Absprache mit der Schulleitung und den Lehrpersonen Unterrichtsbesuche machen.
+3.4.3.4 Bildungs-, Kultur- und Sportdirektion *
+§ 82j *
+Führungsaufgaben
+1
+Die Bildungs-, Kultur- und Sportdirektion hat in der Führung der ihr zugeordneten kantonalen Schulen insbesondere folgende Aufgaben:
+a.
+Sie stellt Rektorinnen und Rektoren sowie Konrektorinnen und Konrektoren aller kantonalen Schulen aufgrund des Beschlusses des Wahlgremiums an und beurteilt gemeinsam mit der Präsidentin oder dem Präsidenten des Schulrats die Leistungen der Rektorinnen und Rektoren im Mitarbeitendengespräch.
+b.
+Sie genehmigt die Organisation der Schulleitung.
+c.
+Sie unterstützt die Schulleitung und den Schulrat in der Erfüllung ihrer
+Aufgaben.
+d.
+Sie ist gegenüber den Schulleitungen weisungsbefugt unter Sicherung
+der eigenverantwortlichen Gestaltungsspielräume der Schulen im Rahmen des Schulprogramms.
+e.
+Sie gewährleistet die Einhaltung der Vorgaben von Bund und Kanton.
+f.
+Sie kann zeitlich befristet operative Eingriffe in die Schulführung vornehmen, wenn wichtige rechtliche Vorgaben nicht eingehalten werden, das
+Funktionieren der Schule gefährdet ist oder eine Krisensituation besteht.
+g.
+Sie genehmigt das Budget und die Rechnung hinsichtlich der Übereinstimmung mit den kantonalen Vorgaben.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+49
+h.
+i.
+
+Sie führt mit der Schulleitung jeder Schule jährliche Betriebsgespräche.
+Sie beschliesst Massnahmen zur Umsetzung der Evaluationsergebnisse
+und der Erkenntnisse aus den Aufsichtsprozessen.
+2
+Das Nähere regelt die Verordnung.
+3.4.4 Konferenz der Schulratspräsidien bzw. der für die Bildung
+zuständigen Gemeinderäte *
 § 83
 Präsidentinnen- und Präsidentenkonferenz
 1
 Die Präsidentinnen und Präsidenten der Schulräte der öffentlichen Schulen
 des Kantons und der Einwohnergemeinden bilden eine Konferenz.
+1bis
+Sieht die Gemeindeordnung für die Führung der Primarstufe die Zuständigkeit beim Gemeinderat vor, so vertreten die für die Bildung zuständigen
+Gemeinderätinnen und -räte die Schule an der Konferenz. *
 2
 Die Konferenz nimmt gegenüber der Bildungs-, Kultur- und Sportdirektion zu
 wichtigen Erlassen und Anliegen im Bildungswesen Stellung.
@@ -2020,34 +2543,35 @@ Der Bildungsrat hat im Bereich der Volksschule und der Sekundarstufe II folgende
 a.
 Er nimmt zuhanden des Regierungsrats oder der Bildungs-, Kultur- und
 Sportdirektion zu allen wichtigen Fragen im Bildungswesen Stellung.
-b.
-Er beschliesst die Stufenlehrpläne und die Stundentafeln der einzelnen
-Schularten und kann Ausnahmen hiervon bewilligen.
-c.
-Er beschliesst die obligatorischen Lehrmittel der Volksschule.
-d.
-Er beantragt dem Regierungsrat die Durchführung von Schulversuchen.
-e.
-Er beantragt dem Regierungsrat die Durchführung von externen Evaluationen im Bildungswesen.
-f.
-Er fördert und koordiniert das Berufsbildungswesen.
-g.
-Er beantragt dem Regierungsrat die Einrichtung von beruflichen Grundschulen und Lehrwerkstätten.
-h.
-Er wählt 9–11 Mitglieder in die Kommission für Qualifikationsverfahren
-der beruflichen Grundbildung.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-39
+50
 
 640
 
-j. *
+b.
 
+Er beschliesst die Stufenlehrpläne und die Stundentafeln der einzelnen
+Schularten und kann Ausnahmen hiervon bewilligen.
+Er beschliesst die obligatorischen Lehrmittel der Volksschule.
+Er beantragt dem Regierungsrat die Durchführung von Schulversuchen.
+…
+Er fördert und koordiniert das Berufsbildungswesen.
+Er beantragt dem Regierungsrat die Einrichtung von beruflichen Grundschulen und Lehrwerkstätten.
+Er wählt 9–11 Mitglieder in die Kommission für Qualifikationsverfahren
+der beruflichen Grundbildung.
 Er ist für die kantonalen Aufgaben im Rahmen der Festlegung der Bildungsstandards und der Lehrpläne, Lehrmittel und Evaluationsinstrumente zuständig.
+
+c.
+d.
+e. *
+f.
+g.
+h.
+j. *
 
 § 86 *
 
@@ -2084,6 +2608,16 @@ Schularten obligatorisch erklären.
 f.
 Sie ist zuständig für alle gesetzlich nicht zugeordneten Aufgaben im
 kantonalen Bildungswesen.
+2
+Das Nähere regelt die Verordnung. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+51
+
+640
+
 § 88
 Regierungsrat
 1
@@ -2098,26 +2632,22 @@ Er ist im Bildungswesen zum endgültigen Abschluss von Staatsverträgen
 ohne verfassungsändernden oder gesetzeswesentlichen Inhalt ermächtigt.
 d.
 Er schliesst Verwaltungsvereinbarungen ab.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-40
-
-640
-
 e.
-
 Er kann Ausbildungsverhältnisse, die nicht dem Bundesgesetz über die
 Berufsbildung unterstellt sind, ganz oder teilweise den Bestimmungen
 dieses Gesetzes unterstellen.
+f.
 Er erlässt die Verordnungen über die einzelnen Schularten und über die
 Beurteilung, die Beförderung und die Übertritte der Schülerinnen und
 Schüler.
-
-f.
-
+g. * Er ist Beschwerdeinstanz bei Entscheiden:
+1. * der Schulräte der kommunalen Schulen bzw. der Gemeinderäte, sofern die Einwohnergemeinde die Aufgaben des Schulrats an den
+Gemeinderat delegiert hat;
+2.
+der Schulräte der kantonalen Schulen für schülerinnen- und schülerbezogene Entscheide ausser Schulausschlüssen;
+3.
+der Schulleitungen der kantonalen Schulen für personalrechtliche
+Entscheide und Schulausschlüsse.
 § 89
 Landrat
 1
@@ -2128,52 +2658,76 @@ und Gliederung des kantonalen Bildungssystems oder den bisherigen Bildungsauftra
 b.
 Er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine
 definitive Regelung überführt werden.
+*
 c.
-Er nimmt aufgrund eines diesbezüglichen Berichts des Regierungsrats alle 4 Jahre zur Qualität der öffentlichen Schulen im Kanton Stellung.
+Er nimmt zum ihm gemäss § 62abis Abs. 2 alle 4 Jahre vom Regierungsrat
+unterbreiteten Bildungsbericht über die Qualität des Bildungswesens im
+Kanton Stellung.
 d. * Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.14)
 e. * Er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest.
 
-5 Disziplinar- und Beschwerdewesen
-§ 90
-Ordnungswidriges Verhalten von Schülerinnen und Schülern
-1
-Versäumen Schülerinnen und Schüler unentschuldigt den Unterricht oder verstossen sie vorsätzlich oder fahrlässig gegen Ordnung und Disziplin, ergreifen
-die Lehrerinnen und Lehrer, bei schweren Verstössen die Schulleitung, Massnahmen.
-2
-Der Schulrat kann auf Antrag der Schulleitung Schülerinnen und Schüler, die
-in schwerer Weise gegen Ordnung und Disziplin verstossen haben, aus der
-Schule ausschliessen.
-3
-Der Schulrat hört die Erziehungsberechtigten und die Kindes- und Erwachsenenschutzbehörde an, wenn er den Ausschluss von Schülerinnen und Schülern erwägt. Der Ausschluss hebt die Schulpflicht nicht auf. *
-4
-Das Nähere regelt die Verordnung.
-§ 91
-Beschwerden
-1
-Gegen Verfügungen von Lehrerinnen und Lehrern sowie Klassenkonventen
-kann innert 10 Tagen seit ihrer Eröffnung bei der Schulleitung Beschwerde erhoben werden.
 14) SGS 642.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-41
-
 640
 
-Gegen Verfügungen der Schulleitung kann innert 10 Tagen seit ihrer Eröffnung beim Schulrat Beschwerde erhoben werden.
+52
+5 Beschwerdewesen *
+§ 90 *
+
+…
+
+§ 91
+Beschwerden
+1
+Gegen Verfügungen von Lehrerinnen und Lehrern sowie Klassenkonventen
+kann innert 10 Tagen seit ihrer Eröffnung bei der Schulleitung Beschwerde erhoben werden.
+2
+Gegen Verfügungen der Schulleitungen der kommunalen Schulen kann innert
+10 Tagen seit ihrer Eröffnung beim Schulrat oder dem Gemeinderat, sofern die
+Einwohnergemeinde die Aufgaben des Schulrats an diesen delegiert hat, Beschwerde erhoben werden. *
 3
-Gegen Verfügungen und Entscheide der Bildungs-, Kultur- und Sportdirektion
-und des Schulrats kann innert 10 Tagen seit ihrer Eröffnung beim Regierungsrat Beschwerde erhoben werden.
+Gegen Verfügungen und Entscheide folgender Behörden kann innert 10 Tagen seit ihrer Eröffnung beim Regierungsrat Beschwerde erhoben werden: *
+a. * der Bildungs-, Kultur- und Sportdirektion;
+b. * bei den kommunalen Schulen der Schulräte bzw. der Gemeinderäte, sofern die Einwohnergemeinde die Aufgaben des Schulrats an den Gemeinderat delegiert hat;
+c. * bei den kantonalen Schulen der Schulräte für schülerinnen- und schülerbezogene Entscheide ausser Schulausschlüssen;
+d. * bei den kantonalen Schulen der Schulleitungen für personalrechtliche
+Entscheide und Schulausschlüsse.
 4
 Wird eine Disziplinarmassnahme gegen eine Schülerin oder einen Schüler
 verfügt, so haben weder der Lauf der Beschwerdefrist noch die Einreichung einer Beschwerde aufschiebende Wirkung, es sei denn, die Beschwerdeinstanz
 ordne diese Wirkung aus wichtigen Gründen ausdrücklich an. *
-2
+§ 91a * Entscheide ohne Beschwerdemöglichkeit
+1
+Gegen Entscheide von Lehrerinnen und Lehrern, Klassenkonventen, der
+Schulleitungen und bei den kommunalen Schulen der Schulräte bzw. der
+Gemeinderäte, sofern die Einwohnergemeinde die Aufgaben des Schulrats an
+den Gemeinderat delegiert hat, ist keine Beschwerdemöglichkeit gegeben, sofern sie folgende Sachverhalte betreffen: *
+a.
+Zuweisung in eine Klasse oder Wechsel einer Klasse innerhalb des
+Schulstandorts;
+b.
+Disziplinarmassnahmen im Zuständigkeitsbereich der Lehrerinnen und
+Lehrer;
+c.
+Ergebnis einer Beurteilung, darunter auch die Benotung mit der tiefsten
+Note, und Absenzeinträge, sofern diese keinen Einfluss auf das weitere
+schulische oder berufliche Fortkommen haben;
+d.
+Ermahnungen gegenüber Erziehungsberechtigten.
+* Änderungstabellen am Schluss des Erlasses
 
+GS 34.0637
+
+640
+
+53
 6 Schullasten
 6.1 Kostentragung
+
 § 92
 Löhne des Schulpersonals
 1
@@ -2202,31 +2756,33 @@ Sonderschulung
 1
 Der Kanton trägt die Kosten der Sonderschulung, soweit diese nicht durch
 Beiträge der Sozialversicherungen gedeckt sind.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-42
-
-640
-
+2
 Die Übernahme der Aufenthalts- und Betreuungskosten in Heimen richtet sich
 nach den Bestimmungen des Sozialhilfegesetzes.
-2
-
 § 96
 Übrige Kosten
 1
 Die übrigen Schulkosten gehen zulasten der Trägerschaft.
 6.2 Beiträge des Kantons
 § 97
-Beiträge an Einwohnergemeinden
 1
 ... *
 2
 ... *
-3
+
+Beiträge an Einwohnergemeinden
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+54
+
+640
+
 Der Kanton kann ausserordentliche Beiträge an Schulversuche leisten, welche in Schulen von Einwohnergemeinden durchgeführt werden.
+3
+
 § 97a * Beiträge zur Erfüllung des Bildungsauftrags
 1
 Der Kanton und die Gemeinden können Beiträge an Dritte zur Erfüllung und
@@ -2252,6 +2808,16 @@ b.
 an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
 c.
 an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung der Ausbildung dienen.
+3
+Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen ausrichten für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen, an Fort- und Weiterbildungsveranstaltungen, an Massnahmen zur Lehrstellenförderung und zur
+Steigerung der Attraktivität der Berufsbildung sowie an interkantonale Einrichtungen und Veranstaltungen. *
+4
+Das Nähere regelt die Verordnung.
+§ 99
+Beiträge an Sonderschulbauten
+1
+Der Kanton kann Beiträge an die Schulbaukosten von nichtstaatlichen
+Sonderschulen leisten.
 
 15) SGS 681.22
 
@@ -2259,21 +2825,10 @@ an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung der 
 
 GS 34.0637
 
-43
+55
 
 640
 
-Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen ausrichten für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen, an Fort- und Weiterbildungsveranstaltungen, an Massnahmen zur Lehrstellenförderung und zur
-Steigerung der Attraktivität der Berufsbildung sowie an interkantonale Einrichtungen und Veranstaltungen. *
-4
-Das Nähere regelt die Verordnung.
-3
-
-§ 99
-Beiträge an Sonderschulbauten
-1
-Der Kanton kann Beiträge an die Schulbaukosten von nichtstaatlichen
-Sonderschulen leisten.
 § 100
 Beiträge zum Besuch von Privatschulen
 1
@@ -2306,14 +2861,6 @@ gegenseitig ab und stellen einander freien Schulraum gegen angemessenes
 Entgelt zur Verfügung.
 3
 Das Nähere regelt die Verordnung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-44
-
-640
-
 § 102 * Miete von Schulanlagen
 1
 Benötigen der Kanton oder die Gemeinden zusätzlichen Schulraum, können
@@ -2322,6 +2869,15 @@ sie freien Schulraum des jeweilig anderen Schulträgers mieten.
 Die Mietverhältnisse sind in der Regel unbefristet und werden schriftlich abgeschlossen.
 3
 Das Nähere regelt die Verordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+56
+
+640
+
 § 102a * Mietzins
 1
 Für die Berechnung des Mietzinses von Schulraum sind folgende Faktoren
@@ -2354,20 +2910,19 @@ Umgebung, Betriebseinrichtung und Betriebsinventar.
 Beim Erwerb von Schulbauten zu Eigentum sowie bei der Entflechtung der
 Eigentumsverhältnisse gehen Land, Gebäude und Umgebung in das Eigentum
 einer Hand über.
+3
+Hat der Kanton von einer Gemeinde oder eine Gemeinde vom Kanton eine
+Schulbaute erworben und wird diese nicht mehr für öffentliche Zwecke benötigt, besteht gegenseitig ein zeitlich unbefristetes Rückkaufsrecht. Der Erwerbspreis richtet sich nach § 102e.
+4
+Das Nähere regelt die Verordnung.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-45
+57
 
 640
-
-Hat der Kanton von einer Gemeinde oder eine Gemeinde vom Kanton eine
-Schulbaute erworben und wird diese nicht mehr für öffentliche Zwecke benötigt, besteht gegenseitig ein zeitlich unbefristetes Rückkaufsrecht. Der Erwerbspreis richtet sich nach § 102e.
-4
-Das Nähere regelt die Verordnung.
-3
 
 § 102e * Berechnungsgrundlagen für den Erwerbspreis
 1
@@ -2398,24 +2953,26 @@ des Kantons (Personalgesetz) vom 25. September 1997 16) wird wie folgt geändert
 Änderung des Verwaltungsverfahrensgesetzes
 1
 Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 18) wird wie folgt geändert: ...19)
-16) SGS 150
-17) GS 34.666
-18) SGS 175
-19) GS 34.666
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-46
-
-640
-
 § 105
 Änderung des Gemeindegesetzes
 1
 Das Gesetz über die Organisation und die Verwaltung der Gemeinden
 (Gemeindegesetz) vom 28. Mai 197020) wird wie folgt geändert: ...21)
+16) SGS 150
+17) GS 34.666
+18) SGS 175
+19) GS 34.666
+20) SGS 180
+21) GS 34.666
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+58
+
+640
+
 7.2 Aufhebung bisherigen Rechts
 § 106
 Aufhebung von Gesetzen
@@ -2446,8 +3003,7 @@ Die Einführung des 6. Primarschuljahres setzt mit dem Schuljahr 2015/16 ein.
 § 107c * Einführung der 3-jährigen Sekundarschule
 1
 Die Einführung der 3-jährigen Sekundarschule setzt mit dem Schuljahr 2016/17 ein.
-20) SGS 180
-21) GS 34.666
+
 22) GS 27.169
 23) GS 29.124
 24) GS 26.112
@@ -2459,7 +3015,7 @@ GS 34.0637
 
 640
 
-47
+59
 
 § 108
 Klassengrössen
@@ -2501,36 +3057,74 @@ Die Einführung der 4-jährigen Gymnasialausbildung setzt mit dem Schuljahr
 § 111
 Schulräte
 1
-Die bisherigen Schulpflegen und Aufsichtskommissionen werden mit Inkrafttreten des Bildungsgesetzes zu Schulräten.
-
+Die bisherigen Schulräte der kantonalen Schulen sind mit Inkrafttreten der
+Änderung des Bildungsgesetzes vom 15. September 2022 zuständig für die Erfüllung der Aufgaben gemäss § 82i. *
 26) GS 27.169
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-48
+60
 
 640
 
+Bei zum Zeitpunkt des Inkrafttretens der Änderungen des Bildungsgesetzes
+gemäss Abs. 1 hängigen Beschwerdeverfahren bei den Schulräten der kantonalen Schulen oder gegen deren Entscheide bleiben diese in Abweichung zu
+Abs. 1 bis zu deren rechtskräftigem Abschluss zuständig. *
+2
 Die nächste 4-jährige Amtsperiode der Schulräte der kantonalen Schulen und
 der kommunalen Schulen beginnt am 1. August 2024. Sofern sich die
 Einwohnergemeinde für ein Führungsmodell ohne Schulrat entscheidet, endet
 die Amtsperiode der Schulräte mit Inkrafttreten des neuen Führungsmodells. *
 3
-Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen
-neu gebildeten Sekundarschulen zuständig.
+…*
 4
-Die gemäss Schulgesetz vom 26. April 1979 27) ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes
-aufgelöst.
-2
+…*
+1bis
 
+§ 111a * Umsetzung der Führungsstrukturen gemäss Änderung des Bildungsgesetzes vom 15. September 2022 für die kantonalen
+Schulen
+1
+Die Arbeitsverhältnisse mit vom Schulrat angestellten Mitarbeitenden werden
+mit Inkrafttreten der neuen Führungsstrukturen grundsätzlich von der neuen
+Anstellungsbehörde weitergeführt. Vorbehalten bleiben reguläre Austritte.
+2
+Die Schulleitungsmitglieder der Sekundarstufe I werden mit Inkrafttreten der
+neuen Führungsstrukturen von der Bildungs-, Kultur- und Sportdirektion angestellt. Dies beinhaltet auch den Entscheid über den Zeitpunkt der Hierarchisierung.
 § 111b * Schulführung der kommunalen Schulen gemäss Änderung des
 Bildungsgesetzes vom 15. September 2022 [LRV 2021/568]
 1
 Die Einwohnergemeinden müssen den Entscheid der Gemeindeversammlung
 über das künftige Führungsmodell der Primarstufe gemäss § 185b Gemeindegesetz bis spätestens am 31. Juli 2025 mit den gegebenenfalls notwendigen
 Erlassanpassungen umsetzen.
+2
+Bis zum Inkrafttreten des neuen Führungsmodells gelten die Bestimmungen
+des Bildungsgesetzes in der Fassung vom 15. September 2022 (GS 2023.016
+[LRV 2021/567]). *
+3
+Für Einwohnergemeinden mit einem bestehenden Kreisschulvertrag sowie für
+die Musikschulen gelten die Bestimmungen des neuen Führungsmodells ab Inkrafttreten dieser Änderung des Bildungsgesetzes. *
+4
+Entscheidet sich die Gemeindeversammlung gemäss § 185b Gemeindegesetz für ihre Primarstufe für das Führungsmodell Gemeinderat oder das Führungsmodell mit beratender Kommission, verlängert sich die Amtsdauer der
+Schulräte bis zum Inkrafttreten des neuen Führungsmodells, längstens bis zum
+31. Juli 2025. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+61
+
+640
+
+Entscheidet sich die Einwohnergemeinde für ein Führungsmodell ohne Schulrat, tritt der Gemeinderat bei hängigen Beschwerden an oder gegen den Schulrat ab dem Zeitpunkt des Inkrafttretens des neuen Führungsmodells an dessen
+Stelle. *
+6
+Die Arbeitsverhältnisse mit vom Schulrat angestellten Mitarbeitenden werden
+mit Inkrafttreten des neuen Führungsmodells grundsätzlich von der neuen Anstellungsbehörde weitergeführt. Vorbehalten bleiben reguläre Austritte. *
+5
+
 § 112
 Bildungsrat
 1
@@ -2562,16 +3156,6 @@ h.
 Laufen, Schulanlage Brislachstrasse;
 i.
 Liestal, Schulanlagen Burg und Frenkenbündten;
-27) GS 27.169
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-49
-
-640
-
 j.
 Münchenstein, Schulanlage Lärchen;
 k.
@@ -2591,7 +3175,14 @@ r.
 Therwil, Schulanlagen Känelmatt I und II;
 s.
 Zwingen, Schulanlage Friedhofstrasse.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+62
+
 Die Einzelheiten der Übernahme werden vom Regierungsrat nach Durchführung von Verhandlungen mit den Standortgemeinden per Verfügung festgelegt.
 3
 Besteht eine Einigung zwischen Kanton und Standortgemeinde, erlässt der
@@ -2599,6 +3190,8 @@ Regierungsrat die Verfügungen bis am 31. August 2011.
 4
 Kann nicht oder nicht rechtzeitig vor dem 31. August 2011 eine Einigung erreicht werden, erlässt der Regierungsrat die Verfügung bis spätestens am 15.
 Dezember 2011.
+2
+
 § 112b * Verfügung
 1
 Die Verfügung regelt insbesondere den Gegenstand und den Erwerbspreis.
@@ -2616,16 +3209,7 @@ Bei Eigentumsentflechtungen von Schulbauten, für welche der Kanton in der
 Vergangenheit Annuitäten entrichtet hat, werden bei der Wertermittlung einerseits Unterhaltsrückstände durch eine ausserordentliche Altersentwertung,
 andererseits Unterhaltsvorsprünge durch entsprechende Gutschrift in angemessener Höhe berücksichtigt.
 § 112d * …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-50
 7.3.3 Annuität *
-
 § 112e * Auszahlung
 1
 Die Auszahlung der Annuitäten erfolgt letztmals am 31. Juli 2011 für 7 Monate.
@@ -2636,6 +3220,14 @@ Die Auszahlung der Annuitäten erfolgt letztmals am 31. Juli 2011 für 7 Monate.
 
 § 112g * …
 § 112h * …
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+63
+
 § 112i * Auszahlung
 1
 Die Auszahlung der bisherigen Unterhaltsbeiträge erfolgt letztmals am 31. Juli
@@ -2656,15 +3248,6 @@ für 7 Monate.
 § 112p * Rückerstattung der Einwohnergemeinden
 1
 Die bisherige Rückerstattung wird letztmals am 31. Juli 2011 für 7 Monate fällig.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-51
-
-640
-
 § 112q * …
 7.3.7 Beiträge des Kantons *
 § 112r * Beiträge zum Besuch von Privatschulen
@@ -2676,5278 +3259,22 @@ Privatschule.
 2
 Der Beitrag in der Höhe von CHF 2‘500.– wird auf Gesuch gewährt, sofern
 die Privatschule über eine Betriebsbewilligung verfügt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+64
+
+640
+
 7.4 Inkrafttreten *
 § 113
 Inkrafttreten
 1
-Das Gesetz tritt mit Beginn des Schuljahres 2003/0428) in Kraft.
+Das Gesetz tritt mit Beginn des Schuljahres 2003/0427) in Kraft.
 
-28) 1. August 2003.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-52
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-06.06.2002
-
-01.08.2003
-
-Erlass
-
-Erstfassung
-
-GS 34.0637
-
-21.04.2005
-
-01.01.2005
-
-§ 53 Abs. 1
-
-geändert
-
-GS 35.852
-
-14.12.2005
-
-01.08.2003
-
-Titel 7.3.1
-
-eingefügt
-
-GS 35.901
-
-14.12.2005
-
-01.08.2003
-
-Titel 7.3.3
-
-eingefügt
-
-GS 35.901
-
-14.12.2005
-
-01.08.2003
-
-Titel 7.3.4
-
-eingefügt
-
-GS 35.901
-
-14.12.2005
-
-01.08.2003
-
-Titel 7.3.5
-
-eingefügt
-
-GS 35.901
-
-14.12.2005
-
-01.08.2003
-
-Titel 7.3.6
-
-eingefügt
-
-GS 35.901
-
-14.12.2005
-
-01.08.2003
-
-Titel 7.4
-
-eingefügt
-
-GS 35.901
-
-13.12.2006
-
-01.01.2007
-
-§ 53 Abs. 1, lit. c.
-
-geändert
-
-GS 36.88
-
-21.06.2007
-
-01.01.2010
-
-§ 28 Abs. 1bis
-
-eingefügt
-
-GS 37.7
-
-21.06.2007
-
-01.01.2010
-
-§ 110
-
-aufgehoben
-
-GS 37.7
-
-10.01.2008
-
-01.01.2008
-
-§ 91 Abs. 4
-
-eingefügt
-
-GS 36.555
-
-21.02.2008
-
-01.08.2008
-
-§ 28 Abs. 1, lit. b.
-
-geändert
-
-GS 36.729
-
-21.02.2008
-
-01.08.2008
-
-§ 37
-
-totalrevidiert
-
-GS 36.729
-
-21.02.2008
-
-01.08.2008
-
-§ 38
-
-totalrevidiert
-
-GS 36.729
-
-21.02.2008
-
-01.08.2008
-
-§ 39
-
-totalrevidiert
-
-GS 36.729
-
-11.09.2008
-
-01.01.2008
-
-§ 2 Abs. 2
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 2 Abs. 2
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 2 Abs. 3
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 3 Abs. 3, lit. c.
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 3 Abs. 4
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 6 Abs. 1
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 18
-
-totalrevidiert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 28 Abs. 1, lit. a.
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 31
-
-totalrevidiert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 32 Abs. 1
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 32 Abs. 2, lit. e.
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 32 Abs. 2, lit. f.
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 32 Abs. 2, lit. f.bis
-
-eingefügt
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 33 Abs. 2
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 34
-
-totalrevidiert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 35 Abs. 1
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 35 Abs. 2
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 35 Abs. 3
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 36
-
-totalrevidiert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-Titel 2.4.3
-
-eingefügt
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 36a
-
-eingefügt
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 52
-
-totalrevidiert
-
-GS 36.848
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-53
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-11.09.2008
-
-01.01.2008
-
-§ 53 Abs. 1, lit. a.
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 53 Abs. 1, lit. a.bis
-
-eingefügt
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 53 Abs. 1, lit. a.ter
-
-eingefügt
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 59 Abs. 2, lit. f.
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 77 Abs. 1, lit. h.
-
-geändert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 85
-
-totalrevidiert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 86
-
-totalrevidiert
-
-GS 36.848
-
-11.09.2008
-
-01.01.2008
-
-§ 98
-
-totalrevidiert
-
-GS 36.848
-
-11.09.2008
-
-01.08.2009
-
-§ 100 Abs. 2
-
-geändert
-
-GS 36.873
-
-09.12.2009
-
-01.08.2010
-
-§ 3 Abs. 3, lit. b.
-
-geändert
-
-GS 37.52
-
-09.12.2009
-
-01.08.2010
-
-§ 6 Abs. 1, lit. e.
-
-geändert
-
-GS 37.52
-
-09.12.2009
-
-01.08.2010
-
-§ 14 Abs. 1, lit. c.
-
-geändert
-
-GS 37.52
-
-09.12.2009
-
-01.08.2010
-
-Titel 2.5
-
-geändert
-
-GS 37.52
-
-09.12.2009
-
-01.08.2010
-
-§ 37 Abs. 2
-
-geändert
-
-GS 37.52
-
-09.12.2009
-
-01.08.2010
-
-§ 38 Abs. 2
-
-geändert
-
-GS 37.52
-
-09.12.2009
-
-01.08.2010
-
-§ 39 Abs. 1
-
-geändert
-
-GS 37.52
-
-28.01.2010
-
-01.08.2010
-
-§ 29
-
-totalrevidiert
-
-GS 37.173
-
-28.01.2010
-
-01.08.2010
-
-§ 89 Abs. 1, lit. d.
-
-geändert
-
-GS 37.173
-
-17.06.2010
-
-01.08.2014
-
-§ 41 Abs. 3
-
-geändert
-
-GS 2014.068
-
-17.06.2010
-
-01.08.2014
-
-§ 110a
-
-eingefügt
-
-GS 2014.068
-
-17.06.2010
-
-01.08.2014
-
-§ 7a
-
-eingefügt
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 12 Abs. 1
-
-geändert
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 12 Abs. 3
-
-aufgehoben
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 16 Abs. 4
-
-eingefügt
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 25 Abs. 4
-
-geändert
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 28 Abs. 2
-
-geändert
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 28 Abs. 3
-
-geändert
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 44 Abs. 1, lit. b.
-
-geändert
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 44 Abs. 1, lit. f.
-
-eingefügt
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 62a
-
-eingefügt
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 85 Abs. 1, lit. j.
-
-eingefügt
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 107b
-
-eingefügt
-
-GS 2014.069
-
-17.06.2010
-
-01.08.2014
-
-§ 107c
-
-eingefügt
-
-GS 2014.069
-
-17.06.2010
-
-01.01.2011
-
-§ 5a
-
-totalrevidiert
-
-GS 37.297
-
-17.06.2010
-
-01.01.2011
-
-§ 47
-
-totalrevidiert
-
-GS 37.297
-
-17.06.2010
-
-01.01.2011
-
-§ 48 Abs. 1, lit. a.
-
-geändert
-
-GS 37.297
-
-17.06.2010
-
-01.01.2011
-
-§ 48 Abs. 1, lit. c.
-
-geändert
-
-GS 37.297
-
-17.06.2010
-
-01.01.2012
-
-§ 3 Abs. 2
-
-geändert
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 3 Abs. 3
-
-geändert
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 3 Abs. 3, lit. a.
-
-geändert
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§7
-
-totalrevidiert
-
-GS 37.628
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-54
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-17.06.2010
-
-01.01.2012
-
-§ 22 Abs. 1
-
-geändert
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 22 Abs. 2
-
-aufgehoben
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 22 Abs. 3
-
-aufgehoben
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 25
-
-Titel geändert
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 25 Abs. 1
-
-aufgehoben
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 107
-
-totalrevidiert
-
-GS 37.628
-
-17.06.2010
-
-01.01.2012
-
-§ 107a
-
-eingefügt
-
-GS 37.628
-
-17.06.2010
-
-01.01.2013
-
-§ 60 Abs. 1
-
-geändert
-
-GS 38.31
-
-17.06.2010
-
-01.01.2013
-
-§ 60 Abs. 1bis
-
-eingefügt
-
-GS 38.31
-
-17.06.2010
-
-01.01.2013
-
-§ 60 Abs. 4bis
-
-geändert
-
-GS 38.31
-
-17.06.2010
-
-01.01.2013
-
-§ 60 Abs. 4ter
-
-eingefügt
-
-GS 38.31
-
-17.06.2010
-
-01.01.2013
-
-§ 62b
-
-eingefügt
-
-GS 38.31
-
-10.02.2011
-
-01.08.2011
-
-§ 102
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 102a
-
-eingefügt
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 102b
-
-eingefügt
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 102c
-
-eingefügt
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 102d
-
-eingefügt
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 102e
-
-eingefügt
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-Titel 7.3.2
-
-geändert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112a
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112b
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112c
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112d
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112e
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112f
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112g
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112h
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112i
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112k
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112l
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112m
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112n
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112o
-
-aufgehoben
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112p
-
-totalrevidiert
-
-GS 37.505
-
-10.02.2011
-
-01.08.2011
-
-§ 112q
-
-aufgehoben
-
-GS 37.505
-
-22.09.2011
-
-01.01.2012
-
-§ 97 Abs. 1
-
-aufgehoben
-
-GS 37.759
-
-22.09.2011
-
-01.01.2012
-
-§ 97 Abs. 2
-
-aufgehoben
-
-GS 37.759
-
-08.03.2012
-
-01.01.2013
-
-§ 19a
-
-eingefügt
-
-wg. GS 37.893
-
-08.03.2012
-
-01.01.2013
-
-§ 45 Abs. 2
-
-geändert
-
-wg. GS 37.893
-
-08.03.2012
-
-01.01.2013
-
-§ 90 Abs. 3
-
-geändert
-
-wg. GS 37.893
-
-20.09.2012
-
-01.08.2013
-
-§ 11 Abs. 1
-
-geändert
-
-GS 38.33
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-55
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-20.09.2012
-
-01.08.2013
-
-§ 11 Abs. 4bis
-
-eingefügt
-
-GS 38.34
-
-21.05.2015
-
-01.01.2017
-
-§ 23 Abs. 2
-
-geändert
-
-GS 2016.076
-
-21.05.2015
-
-01.01.2017
-
-§ 23 Abs. 2bis
-
-eingefügt
-
-GS 2016.076
-
-21.05.2015
-
-01.01.2017
-
-§ 26 Abs. 2
-
-geändert
-
-GS 2016.076
-
-21.05.2015
-
-01.01.2017
-
-§ 26 Abs. 2bis
-
-eingefügt
-
-GS 2016.076
-
-21.05.2015
-
-01.01.2017
-
-§ 77 Abs. 1bis
-
-eingefügt
-
-GS 2016.076
-
-21.05.2015
-
-01.01.2017
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2016.076
-
-25.06.2015
-
-01.08.2015
-
-§ 98 Abs. 1, lit. c.
-
-geändert
-
-GS 2015.056
-
-25.06.2015
-
-01.08.2015
-
-§ 98 Abs. 1, lit. d.
-
-aufgehoben
-
-GS 2015.056
-
-25.06.2015
-
-01.08.2015
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2015.056
-
-24.09.2015
-
-01.08.2016
-
-§ 28 Abs. 4
-
-eingefügt
-
-GS 2016.044
-
-24.09.2015
-
-01.08.2016
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2016.044
-
-05.11.2015
-
-01.08.2016
-
-§ 63 Abs. 2bis
-
-eingefügt
-
-GS 2015.064
-
-05.11.2015
-
-01.08.2016
-
-§ 74 Abs. 2, lit. e.
-
-geändert
-
-GS 2015.064
-
-05.11.2015
-
-01.08.2016
-
-§ 77 Abs. 1, lit. i.
-
-geändert
-
-GS 2015.064
-
-05.11.2015
-
-01.08.2016
-
-§ 77 Abs. 1, lit. j.
-
-eingefügt
-
-GS 2015.064
-
-05.11.2015
-
-01.08.2016
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2015.064
-
-28.01.2016
-
-01.08.2016
-
-§ 3 Abs. 3bis
-
-eingefügt
-
-GS 2016.002
-
-28.01.2016
-
-01.08.2016
-
-§ 6 Abs. 1, lit. c.bis
-
-geändert
-
-GS 2016.002
-
-28.01.2016
-
-01.08.2016
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2016.002
-
-30.06.2016
-
-01.08.2016
-
-§ 4a
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-§ 4b
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-§ 4c
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-Titel 3.1bis
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-§ 59a
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-§ 59b
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-§ 59c
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-§ 59d
-
-eingefügt
-
-GS 2016.049
-
-30.06.2016
-
-01.08.2016
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2016.049
-
-06.04.2017
-
-01.08.2017
-
-§ 100 Abs. 2
-
-geändert
-
-GS 2017.066
-
-06.04.2017
-
-01.08.2017
-
-Titel 7.3.7
-
-eingefügt
-
-GS 2017.066
-
-06.04.2017
-
-01.08.2017
-
-§ 112r
-
-eingefügt
-
-GS 2017.066
-
-06.04.2017
-
-01.08.2017
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2017.066
-
-13.12.2017
-
-01.08.2018
-
-§ 7b
-
-eingefügt
-
-GS 2018.054
-
-13.12.2017
-
-01.08.2018
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2018.054
-
-19.04.2018
-
-01.08.2018
-
-§ 9 Abs. 2, lit. c.
-
-geändert
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-§ 13 Abs. 1, lit. b.
-
-geändert
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-§ 13 Abs. 1, lit. c.
-
-geändert
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-§ 13 Abs. 1, lit. d.
-
-eingefügt
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-§ 14 Abs. 1, lit. g.
-
-geändert
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-§ 16 Abs. 1
-
-geändert
-
-GS 2018.053
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-56
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-19.04.2018
-
-01.08.2018
-
-§ 16 Abs. 2bis
-
-eingefügt
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-§ 16 Abs. 3
-
-geändert
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-§ 57 Abs. 1bis
-
-eingefügt
-
-GS 2018.053
-
-19.04.2018
-
-01.08.2018
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2018.053
-
-17.05.2018
-
-01.08.2018
-
-§ 2 Abs. 7
-
-eingefügt
-
-GS 2018.055
-
-17.05.2018
-
-01.08.2018
-
-§ 5 Abs. 1bis
-
-eingefügt
-
-GS 2018.055
-
-17.05.2018
-
-01.08.2018
-
-§ 10 Abs. 1, lit. abis.
-
-eingefügt
-
-GS 2018.055
-
-17.05.2018
-
-01.08.2018
-
-§ 64 Abs. 1, lit. b.
-
-geändert
-
-GS 2018.055
-
-17.05.2018
-
-01.08.2018
-
-§ 69 Abs. 1, lit. d.
-
-geändert
-
-GS 2018.055
-
-17.05.2018
-
-01.08.2018
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2018.055
-
-13.12.2018
-
-01.10.2019
-
-§ 98 Abs. 3
-
-geändert
-
-GS 2019.015
-
-13.12.2018
-
-01.10.2019
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2019.015
-
-31.01.2019
-
-01.08.2020
-
-§ 3 Abs. 3ter
-
-eingefügt
-
-GS 2019.032
-
-31.01.2019
-
-01.08.2020
-
-§ 6 Abs. 1, lit. cter.
-
-eingefügt
-
-GS 2019.032
-
-31.01.2019
-
-01.08.2020
-
-§ 14 Abs. 1, lit. ater.
-
-eingefügt
-
-GS 2019.032
-
-31.01.2019
-
-01.08.2020
-
-Titel 2.3b
-
-eingefügt
-
-GS 2019.032
-
-31.01.2019
-
-01.08.2020
-
-§ 30c
-
-eingefügt
-
-GS 2019.032
-
-31.01.2019
-
-01.08.2020
-
-§ 30d
-
-eingefügt
-
-GS 2019.032
-
-31.01.2019
-
-01.08.2020
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2019.032
-
-28.02.2019
-
-01.01.2021
-
-§ 28 Abs. 1ter
-
-eingefügt
-
-GS 2020.114
-
-28.02.2019
-
-01.01.2021
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2020.114
-
-21.03.2019
-
-01.08.2020
-
-§ 3 Abs. 3bis
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 6 Abs. 1, lit. e.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 6 Abs. 1, lit. g.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 9 Abs. 1
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 9 Abs. 1, lit. a.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 9 Abs. 2
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 9 Abs. 2, lit. a.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 11 Abs. 1, lit. f.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 14 Abs. 1, lit. abis.
-
-eingefügt
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 14 Abs. 1, lit. b.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 14 Abs. 1, lit. c.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 14 Abs. 1, lit. d.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-Titel 2.3a
-
-eingefügt
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 30a
-
-eingefügt
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 30b
-
-eingefügt
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-Titel 2.5
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 37 Abs. 2
-
-aufgehoben
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 38 Abs. 2
-
-aufgehoben
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 39 Abs. 1
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-§ 59 Abs. 2, lit. b.
-
-geändert
-
-GS 2019.034
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-57
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-21.03.2019
-
-01.08.2020
-
-§ 89 Abs. 1, lit. e.
-
-geändert
-
-GS 2019.034
-
-21.03.2019
-
-01.08.2020
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2019.034
-
-27.06.2019
-
-01.05.2020
-
-§ 7b Abs. 3
-
-eingefügt
-
-GS 2020.035
-
-27.06.2019
-
-01.05.2020
-
-§ 7c
-
-eingefügt
-
-GS 2020.035
-
-27.06.2019
-
-01.05.2020
-
-§ 70 Abs. 1, lit. d.
-
-geändert
-
-GS 2020.035
-
-27.06.2019
-
-01.05.2020
-
-§ 70 Abs. 1, lit. e.
-
-eingefügt
-
-GS 2020.035
-
-27.06.2019
-
-01.05.2020
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2020.035
-
-31.10.2019
-
-01.02.2020
-
-§ 53a
-
-eingefügt
-
-GS 2020.002
-
-31.10.2019
-
-01.02.2020
-
-§ 53b
-
-eingefügt
-
-GS 2020.002
-
-31.10.2019
-
-01.02.2020
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2020.002
-
-11.06.2020
-
-01.12.2020
-
-§ 97a
-
-eingefügt
-
-GS 2020.086
-
-11.06.2020
-
-01.12.2020
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2020.086
-
-11.06.2020
-
-01.08.2021
-
-§ 3 Abs. 5
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 3 Abs. 6
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 5a Abs. 1
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 5b
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 6 Abs. 2
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 9 Abs. 1bis
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 9 Abs. 3
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 9 Abs. 4
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 14 Abs. 1, lit. a.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 14 Abs. 1, lit. g.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 14 Abs. 1, lit. h.
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 16 Abs. 2
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 16 Abs. 2ter
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 25 Abs. 2
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 25 Abs. 3
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 28 Abs. 1, lit. a.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 43 Abs. 1
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44
-
-Titel geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. a.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. a., 1.
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. a., 2.
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. a., 3.
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. abis.
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. b.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. c.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. d.
-
-aufgehoben
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. e.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 1, lit. f.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 44 Abs. 2
-
-geändert
-
-GS 2021.057
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-58
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-11.06.2020
-
-01.08.2021
-
-§ 45
-
-Titel geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 45 Abs. 1
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 45 Abs. 2
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 45 Abs. 3
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 45 Abs. 3bis
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 45 Abs. 3ter
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 45 Abs. 4
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 45 Abs. 4bis
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 46
-
-Titel geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 46 Abs. 1
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 46 Abs. 2
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 46 Abs. 4
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 46 Abs. 5
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 47 Abs. 1
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 47 Abs. 2
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 48 Abs. 1, lit. c.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 48 Abs. 1, lit. d.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 48 Abs. 1, lit. f.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 48 Abs. 1bis
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49
-
-Titel geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 1
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 1bis
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 1ter
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 2
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 2bis
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 2ter
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 2quater
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 3
-
-aufgehoben
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49 Abs. 3bis
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-Titel 2.8a
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49a
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49b
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 49c
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 59 Abs. 2, lit. b.
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 74 Abs. 3
-
-geändert
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-§ 109a
-
-eingefügt
-
-GS 2021.057
-
-11.06.2020
-
-01.08.2021
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2021.057
-
-15.09.2022
-
-01.04.2023
-
-§ 111 Abs. 2
-
-geändert
-
-GS 2023.018
-
-15.09.2022
-
-01.04.2023
-
-§ 111b
-
-eingefügt
-
-GS 2023.018
-
-15.09.2022
-
-01.04.2023
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2023.018
-
-26.01.2023
-
-01.01.2024
-
-§ 6 Abs. 1, lit. g.
-
-geändert
-
-GS 2023.088
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-59
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-26.01.2023
-
-01.01.2024
-
-§ 16 Abs. 2
-
-geändert
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-§ 16 Abs. 2a
-
-eingefügt
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-Titel 2.7.1
-
-eingefügt
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-Titel 2.7.2
-
-eingefügt
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-§ 46a
-
-eingefügt
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-§ 46b
-
-eingefügt
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-§ 46c
-
-eingefügt
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-§ 59 Abs. 2, lit. b.
-
-geändert
-
-GS 2023.088
-
-26.01.2023
-
-01.01.2024
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2023.088
-
-14.09.2023
-
-01.10.2023
-
-§ 59b Abs. 1, lit. a.
-
-geändert
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-§ 59d Abs. 1
-
-geändert
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-§ 59d Abs. 2
-
-totalrevidiert
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-§ 59d Abs. 3
-
-geändert
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-§ 59d Abs. 4
-
-geändert
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-§ 59d Abs. 5
-
-eingefügt
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-§ 59d Abs. 6
-
-eingefügt
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-§ 59d Abs. 7
-
-eingefügt
-
-GS 2023.080
-
-14.09.2023
-
-01.10.2023
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2023.080
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-60
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-06.06.2002
-
-01.08.2003
-
-Erstfassung
-
-GS 34.0637
-
-§ 2 Abs. 2
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 2 Abs. 2
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 2 Abs. 3
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 2 Abs. 7
-
-17.05.2018
-
-01.08.2018
-
-eingefügt
-
-GS 2018.055
-
-§ 3 Abs. 2
-
-17.06.2010
-
-01.01.2012
-
-geändert
-
-GS 37.628
-
-§ 3 Abs. 3
-
-17.06.2010
-
-01.01.2012
-
-geändert
-
-GS 37.628
-
-§ 3 Abs. 3, lit. a.
-
-17.06.2010
-
-01.01.2012
-
-geändert
-
-GS 37.628
-
-§ 3 Abs. 3, lit. b.
-
-09.12.2009
-
-01.08.2010
-
-geändert
-
-GS 37.52
-
-§ 3 Abs. 3, lit. c.
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 3 Abs. 3bis
-
-28.01.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.002
-
-§ 3 Abs. 3bis
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 3 Abs. 3ter
-
-31.01.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.032
-
-§ 3 Abs. 4
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 3 Abs. 5
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 3 Abs. 6
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 4a
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 4b
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 4c
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 5 Abs. 1bis
-
-17.05.2018
-
-01.08.2018
-
-eingefügt
-
-GS 2018.055
-
-§ 5a
-
-17.06.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.297
-
-§ 5a Abs. 1
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 5b
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 6 Abs. 1
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 6 Abs. 1, lit. c.bis
-
-28.01.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.002
-
-§ 6 Abs. 1, lit. cter.
-
-31.01.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.032
-
-§ 6 Abs. 1, lit. e.
-
-09.12.2009
-
-01.08.2010
-
-geändert
-
-GS 37.52
-
-§ 6 Abs. 1, lit. e.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 6 Abs. 1, lit. g.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 6 Abs. 1, lit. g.
-
-26.01.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.088
-
-§ 6 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§7
-
-17.06.2010
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.628
-
-§ 7a
-
-17.06.2010
-
-01.08.2014
-
-eingefügt
-
-GS 2014.069
-
-§ 7b
-
-13.12.2017
-
-01.08.2018
-
-eingefügt
-
-GS 2018.054
-
-§ 7b Abs. 3
-
-27.06.2019
-
-01.05.2020
-
-eingefügt
-
-GS 2020.035
-
-§ 7c
-
-27.06.2019
-
-01.05.2020
-
-eingefügt
-
-GS 2020.035
-
-§ 9 Abs. 1
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 9 Abs. 1, lit. a.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-61
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 9 Abs. 1bis
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 9 Abs. 2
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 9 Abs. 2, lit. a.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 9 Abs. 2, lit. c.
-
-19.04.2018
-
-01.08.2018
-
-geändert
-
-GS 2018.053
-
-§ 9 Abs. 3
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 9 Abs. 4
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 10 Abs. 1, lit. abis.
-
-17.05.2018
-
-01.08.2018
-
-eingefügt
-
-GS 2018.055
-
-§ 11 Abs. 1
-
-20.09.2012
-
-01.08.2013
-
-geändert
-
-GS 38.33
-
-§ 11 Abs. 1, lit. f.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 11 Abs. 4bis
-
-20.09.2012
-
-01.08.2013
-
-eingefügt
-
-GS 38.34
-
-§ 12 Abs. 1
-
-17.06.2010
-
-01.08.2014
-
-geändert
-
-GS 2014.069
-
-§ 12 Abs. 3
-
-17.06.2010
-
-01.08.2014
-
-aufgehoben
-
-GS 2014.069
-
-§ 13 Abs. 1, lit. b.
-
-19.04.2018
-
-01.08.2018
-
-geändert
-
-GS 2018.053
-
-§ 13 Abs. 1, lit. c.
-
-19.04.2018
-
-01.08.2018
-
-geändert
-
-GS 2018.053
-
-§ 13 Abs. 1, lit. d.
-
-19.04.2018
-
-01.08.2018
-
-eingefügt
-
-GS 2018.053
-
-§ 14 Abs. 1, lit. a.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 14 Abs. 1, lit. abis.
-
-21.03.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.034
-
-§ 14 Abs. 1, lit. ater.
-
-31.01.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.032
-
-§ 14 Abs. 1, lit. b.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 14 Abs. 1, lit. c.
-
-09.12.2009
-
-01.08.2010
-
-geändert
-
-GS 37.52
-
-§ 14 Abs. 1, lit. c.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 14 Abs. 1, lit. d.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 14 Abs. 1, lit. g.
-
-19.04.2018
-
-01.08.2018
-
-geändert
-
-GS 2018.053
-
-§ 14 Abs. 1, lit. g.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 14 Abs. 1, lit. h.
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 16 Abs. 1
-
-19.04.2018
-
-01.08.2018
-
-geändert
-
-GS 2018.053
-
-§ 16 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 16 Abs. 2
-
-26.01.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.088
-
-§ 16 Abs. 2a
-
-26.01.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.088
-
-§ 16 Abs. 2bis
-
-19.04.2018
-
-01.08.2018
-
-eingefügt
-
-GS 2018.053
-
-§ 16 Abs. 2ter
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 16 Abs. 3
-
-19.04.2018
-
-01.08.2018
-
-geändert
-
-GS 2018.053
-
-§ 16 Abs. 4
-
-17.06.2010
-
-01.08.2014
-
-eingefügt
-
-GS 2014.069
-
-§ 18
-
-11.09.2008
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.848
-
-§ 19a
-
-08.03.2012
-
-01.01.2013
-
-eingefügt
-
-wg. GS 37.893
-
-§ 22 Abs. 1
-
-17.06.2010
-
-01.01.2012
-
-geändert
-
-GS 37.628
-
-§ 22 Abs. 2
-
-17.06.2010
-
-01.01.2012
-
-aufgehoben
-
-GS 37.628
-
-§ 22 Abs. 3
-
-17.06.2010
-
-01.01.2012
-
-aufgehoben
-
-GS 37.628
-
-§ 23 Abs. 2
-
-21.05.2015
-
-01.01.2017
-
-geändert
-
-GS 2016.076
-
-§ 23 Abs. 2bis
-
-21.05.2015
-
-01.01.2017
-
-eingefügt
-
-GS 2016.076
-
-§ 25
-
-17.06.2010
-
-01.01.2012
-
-Titel geändert
-
-GS 37.628
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-62
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 25 Abs. 1
-
-17.06.2010
-
-01.01.2012
-
-aufgehoben
-
-GS 37.628
-
-§ 25 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 25 Abs. 3
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 25 Abs. 4
-
-17.06.2010
-
-01.08.2014
-
-geändert
-
-GS 2014.069
-
-§ 26 Abs. 2
-
-21.05.2015
-
-01.01.2017
-
-geändert
-
-GS 2016.076
-
-§ 26 Abs. 2bis
-
-21.05.2015
-
-01.01.2017
-
-eingefügt
-
-GS 2016.076
-
-§ 28 Abs. 1, lit. a.
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 28 Abs. 1, lit. a.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 28 Abs. 1, lit. b.
-
-21.02.2008
-
-01.08.2008
-
-geändert
-
-GS 36.729
-
-§ 28 Abs. 1bis
-
-21.06.2007
-
-01.01.2010
-
-eingefügt
-
-GS 37.7
-
-§ 28 Abs. 1ter
-
-28.02.2019
-
-01.01.2021
-
-eingefügt
-
-GS 2020.114
-
-§ 28 Abs. 2
-
-17.06.2010
-
-01.08.2014
-
-geändert
-
-GS 2014.069
-
-§ 28 Abs. 3
-
-17.06.2010
-
-01.08.2014
-
-geändert
-
-GS 2014.069
-
-§ 28 Abs. 4
-
-24.09.2015
-
-01.08.2016
-
-eingefügt
-
-GS 2016.044
-
-§ 29
-
-28.01.2010
-
-01.08.2010
-
-totalrevidiert
-
-GS 37.173
-
-Titel 2.3a
-
-21.03.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.034
-
-§ 30a
-
-21.03.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.034
-
-§ 30b
-
-21.03.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.034
-
-Titel 2.3b
-
-31.01.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.032
-
-§ 30c
-
-31.01.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.032
-
-§ 30d
-
-31.01.2019
-
-01.08.2020
-
-eingefügt
-
-GS 2019.032
-
-§ 31
-
-11.09.2008
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.848
-
-§ 32 Abs. 1
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 32 Abs. 2, lit. e.
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 32 Abs. 2, lit. f.
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 32 Abs. 2, lit. f.bis
-
-11.09.2008
-
-01.01.2008
-
-eingefügt
-
-GS 36.848
-
-§ 33 Abs. 2
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 34
-
-11.09.2008
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.848
-
-§ 35 Abs. 1
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 35 Abs. 2
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 35 Abs. 3
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 36
-
-11.09.2008
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.848
-
-Titel 2.4.3
-
-11.09.2008
-
-01.01.2008
-
-eingefügt
-
-GS 36.848
-
-§ 36a
-
-11.09.2008
-
-01.01.2008
-
-eingefügt
-
-GS 36.848
-
-Titel 2.5
-
-09.12.2009
-
-01.08.2010
-
-geändert
-
-GS 37.52
-
-Titel 2.5
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 37
-
-21.02.2008
-
-01.08.2008
-
-totalrevidiert
-
-GS 36.729
-
-§ 37 Abs. 2
-
-09.12.2009
-
-01.08.2010
-
-geändert
-
-GS 37.52
-
-§ 37 Abs. 2
-
-21.03.2019
-
-01.08.2020
-
-aufgehoben
-
-GS 2019.034
-
-§ 38
-
-21.02.2008
-
-01.08.2008
-
-totalrevidiert
-
-GS 36.729
-
-§ 38 Abs. 2
-
-09.12.2009
-
-01.08.2010
-
-geändert
-
-GS 37.52
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-63
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 38 Abs. 2
-
-21.03.2019
-
-01.08.2020
-
-aufgehoben
-
-GS 2019.034
-
-§ 39
-
-21.02.2008
-
-01.08.2008
-
-totalrevidiert
-
-GS 36.729
-
-§ 39 Abs. 1
-
-09.12.2009
-
-01.08.2010
-
-geändert
-
-GS 37.52
-
-§ 39 Abs. 1
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 41 Abs. 3
-
-17.06.2010
-
-01.08.2014
-
-geändert
-
-GS 2014.068
-
-Titel 2.7.1
-
-26.01.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.088
-
-§ 43 Abs. 1
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 44
-
-11.06.2020
-
-01.08.2021
-
-Titel geändert
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. a.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. a., 1.
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. a., 2.
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. a., 3.
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. abis.
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. b.
-
-17.06.2010
-
-01.08.2014
-
-geändert
-
-GS 2014.069
-
-§ 44 Abs. 1, lit. b.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. c.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. d.
-
-11.06.2020
-
-01.08.2021
-
-aufgehoben
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. e.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 44 Abs. 1, lit. f.
-
-17.06.2010
-
-01.08.2014
-
-eingefügt
-
-GS 2014.069
-
-§ 44 Abs. 1, lit. f.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 44 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 45
-
-11.06.2020
-
-01.08.2021
-
-Titel geändert
-
-GS 2021.057
-
-§ 45 Abs. 1
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 45 Abs. 2
-
-08.03.2012
-
-01.01.2013
-
-geändert
-
-wg. GS 37.893
-
-§ 45 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 45 Abs. 3
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 45 Abs. 3bis
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 45 Abs. 3ter
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 45 Abs. 4
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 45 Abs. 4bis
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 46
-
-11.06.2020
-
-01.08.2021
-
-Titel geändert
-
-GS 2021.057
-
-§ 46 Abs. 1
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 46 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 46 Abs. 4
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 46 Abs. 5
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-Titel 2.7.2
-
-26.01.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.088
-
-§ 46a
-
-26.01.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.088
-
-§ 46b
-
-26.01.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.088
-
-§ 46c
-
-26.01.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.088
-
-§ 47
-
-17.06.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.297
-
-§ 47 Abs. 1
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-64
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 47 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 48 Abs. 1, lit. a.
-
-17.06.2010
-
-01.01.2011
-
-geändert
-
-GS 37.297
-
-§ 48 Abs. 1, lit. c.
-
-17.06.2010
-
-01.01.2011
-
-geändert
-
-GS 37.297
-
-§ 48 Abs. 1, lit. c.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 48 Abs. 1, lit. d.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 48 Abs. 1, lit. f.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 48 Abs. 1bis
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49
-
-11.06.2020
-
-01.08.2021
-
-Titel geändert
-
-GS 2021.057
-
-§ 49 Abs. 1
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 49 Abs. 1bis
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49 Abs. 1ter
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49 Abs. 2
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 49 Abs. 2bis
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49 Abs. 2ter
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49 Abs. 2quater
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49 Abs. 3
-
-11.06.2020
-
-01.08.2021
-
-aufgehoben
-
-GS 2021.057
-
-§ 49 Abs. 3bis
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-Titel 2.8a
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49a
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49b
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 49c
-
-11.06.2020
-
-01.08.2021
-
-eingefügt
-
-GS 2021.057
-
-§ 52
-
-11.09.2008
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.848
-
-§ 53 Abs. 1
-
-21.04.2005
-
-01.01.2005
-
-geändert
-
-GS 35.852
-
-§ 53 Abs. 1, lit. a.
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-§ 53 Abs. 1, lit. a.bis
-
-11.09.2008
-
-01.01.2008
-
-eingefügt
-
-GS 36.848
-
-§ 53 Abs. 1, lit. a.ter
-
-11.09.2008
-
-01.01.2008
-
-eingefügt
-
-GS 36.848
-
-§ 53 Abs. 1, lit. c.
-
-13.12.2006
-
-01.01.2007
-
-geändert
-
-GS 36.88
-
-§ 53a
-
-31.10.2019
-
-01.02.2020
-
-eingefügt
-
-GS 2020.002
-
-§ 53b
-
-31.10.2019
-
-01.02.2020
-
-eingefügt
-
-GS 2020.002
-
-§ 57 Abs. 1bis
-
-19.04.2018
-
-01.08.2018
-
-eingefügt
-
-GS 2018.053
-
-§ 59 Abs. 2, lit. b.
-
-21.03.2019
-
-01.08.2020
-
-geändert
-
-GS 2019.034
-
-§ 59 Abs. 2, lit. b.
-
-11.06.2020
-
-01.08.2021
-
-geändert
-
-GS 2021.057
-
-§ 59 Abs. 2, lit. b.
-
-26.01.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.088
-
-§ 59 Abs. 2, lit. f.
-
-11.09.2008
-
-01.01.2008
-
-geändert
-
-GS 36.848
-
-Titel 3.1bis
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 59a
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 59b
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 59b Abs. 1, lit. a.
-
-14.09.2023
-
-01.10.2023
-
-geändert
-
-GS 2023.080
-
-§ 59c
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 59d
-
-30.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.049
-
-§ 59d Abs. 1
-
-14.09.2023
-
-01.10.2023
-
-geändert
-
-GS 2023.080
+27) 1. August 2003.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -7956,15 +3283,6801 @@ GS 34.0637
 640
 
 65
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+06.06.2002
+
+01.08.2003
+
+Erlass
+
+Erstfassung
+
+GS 34.0637
+
+21.04.2005
+
+01.01.2005
+
+§ 53 Abs. 1
+
+geändert
+
+GS 35.852
+
+14.12.2005
+
+01.08.2003
+
+Titel 7.3.1
+
+eingefügt
+
+GS 35.901
+
+14.12.2005
+
+01.08.2003
+
+Titel 7.3.3
+
+eingefügt
+
+GS 35.901
+
+14.12.2005
+
+01.08.2003
+
+Titel 7.3.4
+
+eingefügt
+
+GS 35.901
+
+14.12.2005
+
+01.08.2003
+
+Titel 7.3.5
+
+eingefügt
+
+GS 35.901
+
+14.12.2005
+
+01.08.2003
+
+Titel 7.3.6
+
+eingefügt
+
+GS 35.901
+
+14.12.2005
+
+01.08.2003
+
+Titel 7.4
+
+eingefügt
+
+GS 35.901
+
+13.12.2006
+
+01.01.2007
+
+§ 53 Abs. 1, Bst. c.
+
+geändert
+
+GS 36.88
+
+21.06.2007
+
+01.01.2010
+
+§ 28 Abs. 1bis
+
+eingefügt
+
+GS 37.7
+
+21.06.2007
+
+01.01.2010
+
+§ 110
+
+aufgehoben
+
+GS 37.7
+
+10.01.2008
+
+01.01.2008
+
+§ 91 Abs. 4
+
+eingefügt
+
+GS 36.555
+
+21.02.2008
+
+01.08.2008
+
+§ 28 Abs. 1, Bst. b.
+
+geändert
+
+GS 36.729
+
+21.02.2008
+
+01.08.2008
+
+§ 37
+
+totalrevidiert
+
+GS 36.729
+
+21.02.2008
+
+01.08.2008
+
+§ 38
+
+totalrevidiert
+
+GS 36.729
+
+21.02.2008
+
+01.08.2008
+
+§ 39
+
+totalrevidiert
+
+GS 36.729
+
+11.09.2008
+
+01.01.2008
+
+§ 2 Abs. 2
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 2 Abs. 2
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 2 Abs. 3
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 3 Abs. 3, Bst. c.
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 3 Abs. 4
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 6 Abs. 1
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 18
+
+totalrevidiert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 28 Abs. 1, Bst. a.
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 31
+
+totalrevidiert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 32 Abs. 1
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 32 Abs. 2, Bst. e.
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 32 Abs. 2, Bst. f.
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 32 Abs. 2, Bst. f.bis
+
+eingefügt
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 33 Abs. 2
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 34
+
+totalrevidiert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 35 Abs. 1
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 35 Abs. 2
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 35 Abs. 3
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 36
+
+totalrevidiert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+Titel 2.4.3
+
+eingefügt
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 36a
+
+eingefügt
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 52
+
+totalrevidiert
+
+GS 36.848
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+66
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+11.09.2008
+
+01.01.2008
+
+§ 53 Abs. 1, Bst. a.
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 53 Abs. 1, Bst. a.bis
+
+eingefügt
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 53 Abs. 1, Bst. a.ter
+
+eingefügt
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 59 Abs. 2, Bst. f.
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 77 Abs. 1, Bst. h.
+
+geändert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 85
+
+totalrevidiert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 86
+
+totalrevidiert
+
+GS 36.848
+
+11.09.2008
+
+01.01.2008
+
+§ 98
+
+totalrevidiert
+
+GS 36.848
+
+11.09.2008
+
+01.08.2009
+
+§ 100 Abs. 2
+
+geändert
+
+GS 36.873
+
+09.12.2009
+
+01.08.2010
+
+§ 3 Abs. 3, Bst. b.
+
+geändert
+
+GS 37.52
+
+09.12.2009
+
+01.08.2010
+
+§ 6 Abs. 1, Bst. e.
+
+geändert
+
+GS 37.52
+
+09.12.2009
+
+01.08.2010
+
+§ 14 Abs. 1, Bst. c.
+
+geändert
+
+GS 37.52
+
+09.12.2009
+
+01.08.2010
+
+Titel 2.5
+
+geändert
+
+GS 37.52
+
+09.12.2009
+
+01.08.2010
+
+§ 37 Abs. 2
+
+geändert
+
+GS 37.52
+
+09.12.2009
+
+01.08.2010
+
+§ 38 Abs. 2
+
+geändert
+
+GS 37.52
+
+09.12.2009
+
+01.08.2010
+
+§ 39 Abs. 1
+
+geändert
+
+GS 37.52
+
+28.01.2010
+
+01.08.2010
+
+§ 29
+
+totalrevidiert
+
+GS 37.173
+
+28.01.2010
+
+01.08.2010
+
+§ 89 Abs. 1, Bst. d.
+
+geändert
+
+GS 37.173
+
+17.06.2010
+
+01.08.2014
+
+§ 41 Abs. 3
+
+geändert
+
+GS 2014.068
+
+17.06.2010
+
+01.08.2014
+
+§ 110a
+
+eingefügt
+
+GS 2014.068
+
+17.06.2010
+
+01.08.2014
+
+§ 7a
+
+eingefügt
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 12 Abs. 1
+
+geändert
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 12 Abs. 3
+
+aufgehoben
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 16 Abs. 4
+
+eingefügt
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 25 Abs. 4
+
+geändert
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 28 Abs. 2
+
+geändert
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 28 Abs. 3
+
+geändert
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 44 Abs. 1, Bst. b.
+
+geändert
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 44 Abs. 1, Bst. f.
+
+eingefügt
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 62a
+
+eingefügt
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 85 Abs. 1, Bst. j.
+
+eingefügt
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 107b
+
+eingefügt
+
+GS 2014.069
+
+17.06.2010
+
+01.08.2014
+
+§ 107c
+
+eingefügt
+
+GS 2014.069
+
+17.06.2010
+
+01.01.2011
+
+§ 5a
+
+totalrevidiert
+
+GS 37.297
+
+17.06.2010
+
+01.01.2011
+
+§ 47
+
+totalrevidiert
+
+GS 37.297
+
+17.06.2010
+
+01.01.2011
+
+§ 48 Abs. 1, Bst. a.
+
+geändert
+
+GS 37.297
+
+17.06.2010
+
+01.01.2011
+
+§ 48 Abs. 1, Bst. c.
+
+geändert
+
+GS 37.297
+
+17.06.2010
+
+01.01.2012
+
+§ 3 Abs. 2
+
+geändert
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 3 Abs. 3
+
+geändert
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 3 Abs. 3, Bst. a.
+
+geändert
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§7
+
+totalrevidiert
+
+GS 37.628
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+67
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+17.06.2010
+
+01.01.2012
+
+§ 22 Abs. 1
+
+geändert
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 22 Abs. 2
+
+aufgehoben
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 22 Abs. 3
+
+aufgehoben
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 25
+
+Titel geändert
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 25 Abs. 1
+
+aufgehoben
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 107
+
+totalrevidiert
+
+GS 37.628
+
+17.06.2010
+
+01.01.2012
+
+§ 107a
+
+eingefügt
+
+GS 37.628
+
+17.06.2010
+
+01.01.2013
+
+§ 60 Abs. 1
+
+geändert
+
+GS 38.31
+
+17.06.2010
+
+01.01.2013
+
+§ 60 Abs. 1bis
+
+eingefügt
+
+GS 38.31
+
+17.06.2010
+
+01.01.2013
+
+§ 60 Abs. 4bis
+
+geändert
+
+GS 38.31
+
+17.06.2010
+
+01.01.2013
+
+§ 60 Abs. 4ter
+
+eingefügt
+
+GS 38.31
+
+17.06.2010
+
+01.01.2013
+
+§ 62b
+
+eingefügt
+
+GS 38.31
+
+10.02.2011
+
+01.08.2011
+
+§ 102
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 102a
+
+eingefügt
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 102b
+
+eingefügt
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 102c
+
+eingefügt
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 102d
+
+eingefügt
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 102e
+
+eingefügt
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+Titel 7.3.2
+
+geändert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112a
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112b
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112c
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112d
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112e
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112f
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112g
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112h
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112i
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112k
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112l
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112m
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112n
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112o
+
+aufgehoben
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112p
+
+totalrevidiert
+
+GS 37.505
+
+10.02.2011
+
+01.08.2011
+
+§ 112q
+
+aufgehoben
+
+GS 37.505
+
+22.09.2011
+
+01.01.2012
+
+§ 97 Abs. 1
+
+aufgehoben
+
+GS 37.759
+
+22.09.2011
+
+01.01.2012
+
+§ 97 Abs. 2
+
+aufgehoben
+
+GS 37.759
+
+08.03.2012
+
+01.01.2013
+
+§ 19a
+
+eingefügt
+
+wg. GS 37.893
+
+08.03.2012
+
+01.01.2013
+
+§ 45 Abs. 2
+
+geändert
+
+wg. GS 37.893
+
+08.03.2012
+
+01.01.2013
+
+§ 90 Abs. 3
+
+geändert
+
+wg. GS 37.893
+
+20.09.2012
+
+01.08.2013
+
+§ 11 Abs. 1
+
+geändert
+
+GS 38.33
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+68
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+20.09.2012
+
+01.08.2013
+
+§ 11 Abs. 4bis
+
+eingefügt
+
+GS 38.34
+
+21.05.2015
+
+01.01.2017
+
+§ 23 Abs. 2
+
+geändert
+
+GS 2016.076
+
+21.05.2015
+
+01.01.2017
+
+§ 23 Abs. 2bis
+
+eingefügt
+
+GS 2016.076
+
+21.05.2015
+
+01.01.2017
+
+§ 26 Abs. 2
+
+geändert
+
+GS 2016.076
+
+21.05.2015
+
+01.01.2017
+
+§ 26 Abs. 2bis
+
+eingefügt
+
+GS 2016.076
+
+21.05.2015
+
+01.01.2017
+
+§ 77 Abs. 1bis
+
+eingefügt
+
+GS 2016.076
+
+21.05.2015
+
+01.01.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.076
+
+25.06.2015
+
+01.08.2015
+
+§ 98 Abs. 1, Bst. c.
+
+geändert
+
+GS 2015.056
+
+25.06.2015
+
+01.08.2015
+
+§ 98 Abs. 1, Bst. d.
+
+aufgehoben
+
+GS 2015.056
+
+25.06.2015
+
+01.08.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.056
+
+24.09.2015
+
+01.08.2016
+
+§ 28 Abs. 4
+
+eingefügt
+
+GS 2016.044
+
+24.09.2015
+
+01.08.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.044
+
+05.11.2015
+
+01.08.2016
+
+§ 63 Abs. 2bis
+
+eingefügt
+
+GS 2015.064
+
+05.11.2015
+
+01.08.2016
+
+§ 74 Abs. 2, Bst. e.
+
+geändert
+
+GS 2015.064
+
+05.11.2015
+
+01.08.2016
+
+§ 77 Abs. 1, Bst. i.
+
+geändert
+
+GS 2015.064
+
+05.11.2015
+
+01.08.2016
+
+§ 77 Abs. 1, Bst. j.
+
+eingefügt
+
+GS 2015.064
+
+05.11.2015
+
+01.08.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.064
+
+28.01.2016
+
+01.08.2016
+
+§ 3 Abs. 3bis
+
+eingefügt
+
+GS 2016.002
+
+28.01.2016
+
+01.08.2016
+
+§ 6 Abs. 1, Bst. c.bis
+
+geändert
+
+GS 2016.002
+
+28.01.2016
+
+01.08.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.002
+
+30.06.2016
+
+01.08.2016
+
+§ 4a
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+§ 4b
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+§ 4c
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+Titel 3.1bis
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+§ 59a
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+§ 59b
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+§ 59c
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+§ 59d
+
+eingefügt
+
+GS 2016.049
+
+30.06.2016
+
+01.08.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.049
+
+06.04.2017
+
+01.08.2017
+
+§ 100 Abs. 2
+
+geändert
+
+GS 2017.066
+
+06.04.2017
+
+01.08.2017
+
+Titel 7.3.7
+
+eingefügt
+
+GS 2017.066
+
+06.04.2017
+
+01.08.2017
+
+§ 112r
+
+eingefügt
+
+GS 2017.066
+
+06.04.2017
+
+01.08.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.066
+
+13.12.2017
+
+01.08.2018
+
+§ 7b
+
+eingefügt
+
+GS 2018.054
+
+13.12.2017
+
+01.08.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.054
+
+19.04.2018
+
+01.08.2018
+
+§ 9 Abs. 2, Bst. c.
+
+geändert
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+§ 13 Abs. 1, Bst. b.
+
+geändert
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+§ 13 Abs. 1, Bst. c.
+
+geändert
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+§ 13 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+§ 14 Abs. 1, Bst. g.
+
+geändert
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2018.053
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+69
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.04.2018
+
+01.08.2018
+
+§ 16 Abs. 2bis
+
+eingefügt
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+§ 16 Abs. 3
+
+geändert
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+§ 57 Abs. 1bis
+
+eingefügt
+
+GS 2018.053
+
+19.04.2018
+
+01.08.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.053
+
+17.05.2018
+
+01.08.2018
+
+§ 2 Abs. 7
+
+eingefügt
+
+GS 2018.055
+
+17.05.2018
+
+01.08.2018
+
+§ 5 Abs. 1bis
+
+eingefügt
+
+GS 2018.055
+
+17.05.2018
+
+01.08.2018
+
+§ 10 Abs. 1, Bst. abis.
+
+eingefügt
+
+GS 2018.055
+
+17.05.2018
+
+01.08.2018
+
+§ 64 Abs. 1, Bst. b.
+
+geändert
+
+GS 2018.055
+
+17.05.2018
+
+01.08.2018
+
+§ 69 Abs. 1, Bst. d.
+
+geändert
+
+GS 2018.055
+
+17.05.2018
+
+01.08.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.055
+
+13.12.2018
+
+01.10.2019
+
+§ 98 Abs. 3
+
+geändert
+
+GS 2019.015
+
+13.12.2018
+
+01.10.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.015
+
+31.01.2019
+
+01.08.2020
+
+§ 3 Abs. 3ter
+
+eingefügt
+
+GS 2019.032
+
+31.01.2019
+
+01.08.2020
+
+§ 6 Abs. 1, Bst. cter.
+
+eingefügt
+
+GS 2019.032
+
+31.01.2019
+
+01.08.2020
+
+§ 14 Abs. 1, Bst. ater.
+
+eingefügt
+
+GS 2019.032
+
+31.01.2019
+
+01.08.2020
+
+Titel 2.3b
+
+eingefügt
+
+GS 2019.032
+
+31.01.2019
+
+01.08.2020
+
+§ 30c
+
+eingefügt
+
+GS 2019.032
+
+31.01.2019
+
+01.08.2020
+
+§ 30d
+
+eingefügt
+
+GS 2019.032
+
+31.01.2019
+
+01.08.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.032
+
+28.02.2019
+
+01.01.2021
+
+§ 28 Abs. 1ter
+
+eingefügt
+
+GS 2020.114
+
+28.02.2019
+
+01.01.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.114
+
+21.03.2019
+
+01.08.2020
+
+§ 3 Abs. 3bis
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 6 Abs. 1, Bst. e.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 6 Abs. 1, Bst. g.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 9 Abs. 1, Bst. a.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 9 Abs. 2, Bst. a.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 11 Abs. 1, Bst. f.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 14 Abs. 1, Bst. abis.
+
+eingefügt
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 14 Abs. 1, Bst. b.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 14 Abs. 1, Bst. c.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 14 Abs. 1, Bst. d.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+Titel 2.3a
+
+eingefügt
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 30a
+
+eingefügt
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 30b
+
+eingefügt
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+Titel 2.5
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 37 Abs. 2
+
+aufgehoben
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 38 Abs. 2
+
+aufgehoben
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+§ 59 Abs. 2, Bst. b.
+
+geändert
+
+GS 2019.034
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+70
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+21.03.2019
+
+01.08.2020
+
+§ 89 Abs. 1, Bst. e.
+
+geändert
+
+GS 2019.034
+
+21.03.2019
+
+01.08.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.034
+
+27.06.2019
+
+01.05.2020
+
+§ 7b Abs. 3
+
+eingefügt
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+§ 7c
+
+eingefügt
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+§ 70 Abs. 1, Bst. d.
+
+geändert
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+§ 70 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.035
+
+31.10.2019
+
+01.02.2020
+
+§ 53a
+
+eingefügt
+
+GS 2020.002
+
+31.10.2019
+
+01.02.2020
+
+§ 53b
+
+eingefügt
+
+GS 2020.002
+
+31.10.2019
+
+01.02.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.002
+
+11.06.2020
+
+01.12.2020
+
+§ 97a
+
+eingefügt
+
+GS 2020.086
+
+11.06.2020
+
+01.12.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.086
+
+11.06.2020
+
+01.08.2021
+
+§ 3 Abs. 5
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 3 Abs. 6
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 5a Abs. 1
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 5b
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 9 Abs. 1bis
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 9 Abs. 3
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 9 Abs. 4
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 14 Abs. 1, Bst. a.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 14 Abs. 1, Bst. g.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 14 Abs. 1, Bst. h.
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 16 Abs. 2ter
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 25 Abs. 2
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 25 Abs. 3
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 28 Abs. 1, Bst. a.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 43 Abs. 1
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44
+
+Titel geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. a.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. a., 1.
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. a., 2.
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. a., 3.
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. abis.
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. b.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. c.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. d.
+
+aufgehoben
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. e.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 1, Bst. f.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 44 Abs. 2
+
+geändert
+
+GS 2021.057
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+71
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+11.06.2020
+
+01.08.2021
+
+§ 45
+
+Titel geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 45 Abs. 1
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 45 Abs. 2
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 45 Abs. 3
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 45 Abs. 3bis
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 45 Abs. 3ter
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 45 Abs. 4
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 45 Abs. 4bis
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 46
+
+Titel geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 46 Abs. 1
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 46 Abs. 2
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 46 Abs. 4
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 46 Abs. 5
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 47 Abs. 1
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 47 Abs. 2
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 48 Abs. 1, Bst. c.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 48 Abs. 1, Bst. d.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 48 Abs. 1, Bst. f.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 48 Abs. 1bis
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49
+
+Titel geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 1
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 1bis
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 1ter
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 2
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 2bis
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 2ter
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 2quater
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 3
+
+aufgehoben
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49 Abs. 3bis
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+Titel 2.8a
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49a
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49b
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 49c
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 59 Abs. 2, Bst. b.
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 74 Abs. 3
+
+geändert
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+§ 109a
+
+eingefügt
+
+GS 2021.057
+
+11.06.2020
+
+01.08.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.057
+
+15.09.2022
+
+01.04.2023
+
+§ 111 Abs. 2
+
+geändert
+
+GS 2023.018
+
+15.09.2022
+
+01.04.2023
+
+§ 111b
+
+eingefügt
+
+GS 2023.018
+
+15.09.2022
+
+01.04.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2023.016
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+72
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.01.2023
+
+01.08.2024
+
+§ 59 Abs. 2, Bst. c.
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 59 Abs. 2, Bst. cbis.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 59 Abs. 3
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.2
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.2.1
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 60
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 60a
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 60b
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 60c
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 60d
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 60e
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 60f
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 61
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.2.2
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 61a
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 61b
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 62
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.2.3
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 62a Abs. 1
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 62a Abs. 2
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 62a Abs. 3
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 62abis
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 62b
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 63 Abs. 2bis
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 63 Abs. 2ter
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 65a
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 65b
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 68 Abs. 2
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 69 Abs. 2
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 69 Abs. 2, Bst. a.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 69 Abs. 2, Bst. b.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 70 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 70 Abs. 1, Bst. cbis.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 74 Abs. 2, Bst. e.
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.1
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.1.1
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. h.
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. hbis.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. hter.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.2
+
+aufgehoben
+
+GS 2023.016
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+73
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.1.2
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 79 Abs. 1
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 79 Abs. 2
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 79 Abs. 3
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 80 Abs. 3
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 80 Abs. 4
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 81 Abs. 1, Bst. c.
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 81 Abs. 2
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. e.
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.3
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.3.1
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82a
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82b
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82c
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82d
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.3.2
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82e
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.3.3
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82f
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82g
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82h
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82i
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.3.4
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 82j
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.4
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 85 Abs. 1, Bst. e.
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 87 Abs. 2
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 88 Abs. 1, Bst. g.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 89 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Titel 5
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 90
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 2
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 3
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 3, Bst. a.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 3, Bst. b.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 3, Bst. c.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 3, Bst. d.
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 91a
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 111 Abs. 1
+
+geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 111 Abs. 1bis
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 111 Abs. 3
+
+aufgehoben
+
+GS 2023.016
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+74
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.01.2023
+
+01.08.2024
+
+§ 111 Abs. 4
+
+aufgehoben
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 111a
+
+eingefügt
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.016
+
+26.01.2023
+
+01.08.2024
+
+§ 15 Abs. 1, Bst. b.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 59d Abs. 2, Bst. b.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 65a Abs. 4
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 68 Abs. 2
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 70 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 70 Abs. 1, Bst. cbis.
+
+aufgehoben
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 76 Abs. 2
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 76 Abs. 4
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 76 Abs. 5
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. d.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. e.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. g.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. i.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. k.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1, Bst. l.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1bis
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 77 Abs. 1ter
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 78
+
+Titel geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 78 Abs. 1
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 78 Abs. 2
+
+aufgehoben
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 78a
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.1.1a
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 78b
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 79 Abs. 1
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. d.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. e.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. f.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. g.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. h.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. i.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. j.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. k.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. l.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 1, Bst. m.
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82 Abs. 2
+
+eingefügt
+
+GS 2023.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+75
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.1.3
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82bis
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 82ter
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+Titel 3.4.4
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 83 Abs. 1bis
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 88 Abs. 1, Bst. g., 1.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 2
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 91 Abs. 3, Bst. b.
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 91a Abs. 1
+
+geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 111b Abs. 2
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 111b Abs. 3
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 111b Abs. 4
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 111b Abs. 5
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+§ 111b Abs. 6
+
+eingefügt
+
+GS 2023.018
+
+26.01.2023
+
+01.08.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.018
+
+26.01.2023
+
+01.01.2024
+
+§ 6 Abs. 1, Bst. g.
+
+geändert
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 16 Abs. 2a
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+Titel 2.7.1
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+Titel 2.7.2
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 46a
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 46b
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 46c
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 59 Abs. 2, Bst. b.
+
+geändert
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.088
+
+14.09.2023
+
+01.10.2023
+
+§ 59b Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+§ 59d Abs. 1
+
+geändert
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+§ 59d Abs. 2
+
+totalrevidiert
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+§ 59d Abs. 3
+
+geändert
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+§ 59d Abs. 4
+
+geändert
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+§ 59d Abs. 5
+
+eingefügt
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+§ 59d Abs. 6
+
+eingefügt
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+§ 59d Abs. 7
+
+eingefügt
+
+GS 2023.080
+
+14.09.2023
+
+01.10.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.080
+
+16.11.2023
+
+01.08.2024
+
+§ 5 Abs. 3bis
+
+eingefügt
+
+GS 2024.008
+
+16.11.2023
+
+01.08.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.008
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+76
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+Erlass
+
+06.06.2002
+
+01.08.2003
+
+Erstfassung
+
+GS 34.0637
+
+§ 2 Abs. 2
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 2 Abs. 2
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 2 Abs. 3
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 2 Abs. 7
+
+17.05.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.055
+
+§ 3 Abs. 1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 3 Abs. 2
+
+17.06.2010
+
+01.01.2012
+
+geändert
+
+GS 37.628
+
+§ 3 Abs. 3
+
+17.06.2010
+
+01.01.2012
+
+geändert
+
+GS 37.628
+
+§ 3 Abs. 3, Bst. a.
+
+17.06.2010
+
+01.01.2012
+
+geändert
+
+GS 37.628
+
+§ 3 Abs. 3, Bst. b.
+
+09.12.2009
+
+01.08.2010
+
+geändert
+
+GS 37.52
+
+§ 3 Abs. 3, Bst. c.
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 3 Abs. 3bis
+
+28.01.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.002
+
+§ 3 Abs. 3bis
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 3 Abs. 3ter
+
+31.01.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.032
+
+§ 3 Abs. 4
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 3 Abs. 5
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 3 Abs. 6
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 4a
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+§ 4b
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+§ 4c
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+§ 5 Abs. 1bis
+
+17.05.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.055
+
+§ 5 Abs. 3bis
+
+16.11.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.008
+
+§ 5a
+
+17.06.2010
+
+01.01.2011
+
+totalrevidiert
+
+GS 37.297
+
+§ 5a Abs. 1
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 5b
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 6 Abs. 1
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 6 Abs. 1, Bst. c.bis
+
+28.01.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.002
+
+§ 6 Abs. 1, Bst. cter.
+
+31.01.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.032
+
+§ 6 Abs. 1, Bst. e.
+
+09.12.2009
+
+01.08.2010
+
+geändert
+
+GS 37.52
+
+§ 6 Abs. 1, Bst. e.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 6 Abs. 1, Bst. g.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 6 Abs. 1, Bst. g.
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.088
+
+§ 6 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§7
+
+17.06.2010
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.628
+
+§ 7a
+
+17.06.2010
+
+01.08.2014
+
+eingefügt
+
+GS 2014.069
+
+§ 7b
+
+13.12.2017
+
+01.08.2018
+
+eingefügt
+
+GS 2018.054
+
+§ 7b Abs. 3
+
+27.06.2019
+
+01.05.2020
+
+eingefügt
+
+GS 2020.035
+
+§ 7c
+
+27.06.2019
+
+01.05.2020
+
+eingefügt
+
+GS 2020.035
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+77
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 9 Abs. 1
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 9 Abs. 1, Bst. a.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 9 Abs. 1bis
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 9 Abs. 2
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 9 Abs. 2, Bst. a.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 9 Abs. 2, Bst. c.
+
+19.04.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.053
+
+§ 9 Abs. 3
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 9 Abs. 4
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 10 Abs. 1, Bst. abis.
+
+17.05.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.055
+
+§ 11 Abs. 1
+
+20.09.2012
+
+01.08.2013
+
+geändert
+
+GS 38.33
+
+§ 11 Abs. 1, Bst. f.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 11 Abs. 4bis
+
+20.09.2012
+
+01.08.2013
+
+eingefügt
+
+GS 38.34
+
+§ 12 Abs. 1
+
+17.06.2010
+
+01.08.2014
+
+geändert
+
+GS 2014.069
+
+§ 12 Abs. 3
+
+17.06.2010
+
+01.08.2014
+
+aufgehoben
+
+GS 2014.069
+
+§ 13 Abs. 1, Bst. b.
+
+19.04.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.053
+
+§ 13 Abs. 1, Bst. c.
+
+19.04.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.053
+
+§ 13 Abs. 1, Bst. d.
+
+19.04.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.053
+
+§ 14 Abs. 1, Bst. a.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 14 Abs. 1, Bst. abis.
+
+21.03.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.034
+
+§ 14 Abs. 1, Bst. ater.
+
+31.01.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.032
+
+§ 14 Abs. 1, Bst. b.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 14 Abs. 1, Bst. c.
+
+09.12.2009
+
+01.08.2010
+
+geändert
+
+GS 37.52
+
+§ 14 Abs. 1, Bst. c.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 14 Abs. 1, Bst. d.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 14 Abs. 1, Bst. g.
+
+19.04.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.053
+
+§ 14 Abs. 1, Bst. g.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 14 Abs. 1, Bst. h.
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 15 Abs. 1, Bst. b.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 16 Abs. 1
+
+19.04.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.053
+
+§ 16 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 16 Abs. 2
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.088
+
+§ 16 Abs. 2a
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
+§ 16 Abs. 2bis
+
+19.04.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.053
+
+§ 16 Abs. 2ter
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 16 Abs. 3
+
+19.04.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.053
+
+§ 16 Abs. 4
+
+17.06.2010
+
+01.08.2014
+
+eingefügt
+
+GS 2014.069
+
+§ 18
+
+11.09.2008
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.848
+
+§ 19a
+
+08.03.2012
+
+01.01.2013
+
+eingefügt
+
+wg. GS 37.893
+
+§ 22 Abs. 1
+
+17.06.2010
+
+01.01.2012
+
+geändert
+
+GS 37.628
+
+§ 22 Abs. 2
+
+17.06.2010
+
+01.01.2012
+
+aufgehoben
+
+GS 37.628
+
+§ 22 Abs. 3
+
+17.06.2010
+
+01.01.2012
+
+aufgehoben
+
+GS 37.628
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+78
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 23 Abs. 2
+
+21.05.2015
+
+01.01.2017
+
+geändert
+
+GS 2016.076
+
+§ 23 Abs. 2bis
+
+21.05.2015
+
+01.01.2017
+
+eingefügt
+
+GS 2016.076
+
+§ 25
+
+17.06.2010
+
+01.01.2012
+
+Titel geändert
+
+GS 37.628
+
+§ 25 Abs. 1
+
+17.06.2010
+
+01.01.2012
+
+aufgehoben
+
+GS 37.628
+
+§ 25 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 25 Abs. 3
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 25 Abs. 4
+
+17.06.2010
+
+01.08.2014
+
+geändert
+
+GS 2014.069
+
+§ 26 Abs. 2
+
+21.05.2015
+
+01.01.2017
+
+geändert
+
+GS 2016.076
+
+§ 26 Abs. 2bis
+
+21.05.2015
+
+01.01.2017
+
+eingefügt
+
+GS 2016.076
+
+§ 28 Abs. 1, Bst. a.
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 28 Abs. 1, Bst. a.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 28 Abs. 1, Bst. b.
+
+21.02.2008
+
+01.08.2008
+
+geändert
+
+GS 36.729
+
+§ 28 Abs. 1bis
+
+21.06.2007
+
+01.01.2010
+
+eingefügt
+
+GS 37.7
+
+§ 28 Abs. 1ter
+
+28.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2020.114
+
+§ 28 Abs. 2
+
+17.06.2010
+
+01.08.2014
+
+geändert
+
+GS 2014.069
+
+§ 28 Abs. 3
+
+17.06.2010
+
+01.08.2014
+
+geändert
+
+GS 2014.069
+
+§ 28 Abs. 4
+
+24.09.2015
+
+01.08.2016
+
+eingefügt
+
+GS 2016.044
+
+§ 29
+
+28.01.2010
+
+01.08.2010
+
+totalrevidiert
+
+GS 37.173
+
+Titel 2.3a
+
+21.03.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.034
+
+§ 30a
+
+21.03.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.034
+
+§ 30b
+
+21.03.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.034
+
+Titel 2.3b
+
+31.01.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.032
+
+§ 30c
+
+31.01.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.032
+
+§ 30d
+
+31.01.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.032
+
+§ 31
+
+11.09.2008
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.848
+
+§ 32 Abs. 1
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 32 Abs. 2, Bst. e.
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 32 Abs. 2, Bst. f.
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 32 Abs. 2, Bst. f.bis
+
+11.09.2008
+
+01.01.2008
+
+eingefügt
+
+GS 36.848
+
+§ 33 Abs. 2
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 34
+
+11.09.2008
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.848
+
+§ 35 Abs. 1
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 35 Abs. 2
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 35 Abs. 3
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 36
+
+11.09.2008
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.848
+
+Titel 2.4.3
+
+11.09.2008
+
+01.01.2008
+
+eingefügt
+
+GS 36.848
+
+§ 36a
+
+11.09.2008
+
+01.01.2008
+
+eingefügt
+
+GS 36.848
+
+Titel 2.5
+
+09.12.2009
+
+01.08.2010
+
+geändert
+
+GS 37.52
+
+Titel 2.5
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 37
+
+21.02.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.729
+
+§ 37 Abs. 2
+
+09.12.2009
+
+01.08.2010
+
+geändert
+
+GS 37.52
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+79
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 37 Abs. 2
+
+21.03.2019
+
+01.08.2020
+
+aufgehoben
+
+GS 2019.034
+
+§ 38
+
+21.02.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.729
+
+§ 38 Abs. 2
+
+09.12.2009
+
+01.08.2010
+
+geändert
+
+GS 37.52
+
+§ 38 Abs. 2
+
+21.03.2019
+
+01.08.2020
+
+aufgehoben
+
+GS 2019.034
+
+§ 39
+
+21.02.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.729
+
+§ 39 Abs. 1
+
+09.12.2009
+
+01.08.2010
+
+geändert
+
+GS 37.52
+
+§ 39 Abs. 1
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 41 Abs. 3
+
+17.06.2010
+
+01.08.2014
+
+geändert
+
+GS 2014.068
+
+Titel 2.7.1
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
+§ 43 Abs. 1
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 44
+
+11.06.2020
+
+01.08.2021
+
+Titel geändert
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. a.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. a., 1.
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. a., 2.
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. a., 3.
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. abis.
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. b.
+
+17.06.2010
+
+01.08.2014
+
+geändert
+
+GS 2014.069
+
+§ 44 Abs. 1, Bst. b.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. c.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. d.
+
+11.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. e.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 44 Abs. 1, Bst. f.
+
+17.06.2010
+
+01.08.2014
+
+eingefügt
+
+GS 2014.069
+
+§ 44 Abs. 1, Bst. f.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 44 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 45
+
+11.06.2020
+
+01.08.2021
+
+Titel geändert
+
+GS 2021.057
+
+§ 45 Abs. 1
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 45 Abs. 2
+
+08.03.2012
+
+01.01.2013
+
+geändert
+
+wg. GS 37.893
+
+§ 45 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 45 Abs. 3
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 45 Abs. 3bis
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 45 Abs. 3ter
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 45 Abs. 4
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 45 Abs. 4bis
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 46
+
+11.06.2020
+
+01.08.2021
+
+Titel geändert
+
+GS 2021.057
+
+§ 46 Abs. 1
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 46 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 46 Abs. 4
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 46 Abs. 5
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+Titel 2.7.2
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
+§ 46a
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
+§ 46b
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+80
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 46c
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
+§ 47
+
+17.06.2010
+
+01.01.2011
+
+totalrevidiert
+
+GS 37.297
+
+§ 47 Abs. 1
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 47 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 48 Abs. 1, Bst. a.
+
+17.06.2010
+
+01.01.2011
+
+geändert
+
+GS 37.297
+
+§ 48 Abs. 1, Bst. c.
+
+17.06.2010
+
+01.01.2011
+
+geändert
+
+GS 37.297
+
+§ 48 Abs. 1, Bst. c.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 48 Abs. 1, Bst. d.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 48 Abs. 1, Bst. f.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 48 Abs. 1bis
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49
+
+11.06.2020
+
+01.08.2021
+
+Titel geändert
+
+GS 2021.057
+
+§ 49 Abs. 1
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 49 Abs. 1bis
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49 Abs. 1ter
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49 Abs. 2
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 49 Abs. 2bis
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49 Abs. 2ter
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49 Abs. 2quater
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49 Abs. 3
+
+11.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.057
+
+§ 49 Abs. 3bis
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+Titel 2.8a
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49a
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49b
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 49c
+
+11.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2021.057
+
+§ 52
+
+11.09.2008
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.848
+
+§ 53 Abs. 1
+
+21.04.2005
+
+01.01.2005
+
+geändert
+
+GS 35.852
+
+§ 53 Abs. 1, Bst. a.
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 53 Abs. 1, Bst. a.bis
+
+11.09.2008
+
+01.01.2008
+
+eingefügt
+
+GS 36.848
+
+§ 53 Abs. 1, Bst. a.ter
+
+11.09.2008
+
+01.01.2008
+
+eingefügt
+
+GS 36.848
+
+§ 53 Abs. 1, Bst. c.
+
+13.12.2006
+
+01.01.2007
+
+geändert
+
+GS 36.88
+
+§ 53a
+
+31.10.2019
+
+01.02.2020
+
+eingefügt
+
+GS 2020.002
+
+§ 53b
+
+31.10.2019
+
+01.02.2020
+
+eingefügt
+
+GS 2020.002
+
+§ 57 Abs. 1bis
+
+19.04.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.053
+
+§ 59 Abs. 2, Bst. b.
+
+21.03.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.034
+
+§ 59 Abs. 2, Bst. b.
+
+11.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2021.057
+
+§ 59 Abs. 2, Bst. b.
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.088
+
+§ 59 Abs. 2, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 59 Abs. 2, Bst. cbis.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 59 Abs. 2, Bst. f.
+
+11.09.2008
+
+01.01.2008
+
+geändert
+
+GS 36.848
+
+§ 59 Abs. 3
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+Titel 3.1bis
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+81
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 59a
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+§ 59b
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+§ 59b Abs. 1, Bst. a.
+
+14.09.2023
+
+01.10.2023
+
+geändert
+
+GS 2023.080
+
+§ 59c
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+§ 59d
+
+30.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.049
+
+§ 59d Abs. 1
+
+14.09.2023
+
+01.10.2023
+
+geändert
+
+GS 2023.080
 
 § 59d Abs. 2
 
@@ -7975,6 +10088,16 @@ Publiziert mit
 totalrevidiert
 
 GS 2023.080
+
+§ 59d Abs. 2, Bst. b.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
 
 § 59d Abs. 3
 
@@ -8026,6 +10149,36 @@ eingefügt
 
 GS 2023.080
 
+Titel 3.2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+Titel 3.2.1
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 60
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
 § 60 Abs. 1
 
 17.06.2010
@@ -8066,6 +10219,126 @@ eingefügt
 
 GS 38.31
 
+§ 60a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 60b
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 60c
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 60d
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 60e
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 60f
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 61
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+Titel 3.2.2
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 61a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 61b
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 62
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+Titel 3.2.3
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
 § 62a
 
 17.06.2010
@@ -8075,6 +10348,46 @@ GS 38.31
 eingefügt
 
 GS 2014.069
+
+§ 62a Abs. 1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 62a Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 62a Abs. 3
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 62abis
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
 
 § 62b
 
@@ -8086,6 +10399,16 @@ eingefügt
 
 GS 38.31
 
+§ 62b
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
 § 63 Abs. 2bis
 
 05.11.2015
@@ -8096,7 +10419,44 @@ eingefügt
 
 GS 2015.064
 
-§ 64 Abs. 1, lit. b.
+§ 63 Abs. 2bis
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+82
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 63 Abs. 2ter
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 64 Abs. 1, Bst. b.
 
 17.05.2018
 
@@ -8106,7 +10466,57 @@ geändert
 
 GS 2018.055
 
-§ 69 Abs. 1, lit. d.
+§ 65a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 65a Abs. 4
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 65b
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 68 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 68 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 69 Abs. 1, Bst. d.
 
 17.05.2018
 
@@ -8116,7 +10526,77 @@ geändert
 
 GS 2018.055
 
-§ 70 Abs. 1, lit. d.
+§ 69 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 69 Abs. 2, Bst. a.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 69 Abs. 2, Bst. b.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 70 Abs. 1, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 70 Abs. 1, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 70 Abs. 1, Bst. cbis.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 70 Abs. 1, Bst. cbis.
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.018
+
+§ 70 Abs. 1, Bst. d.
 
 27.06.2019
 
@@ -8126,7 +10606,7 @@ geändert
 
 GS 2020.035
 
-§ 70 Abs. 1, lit. e.
+§ 70 Abs. 1, Bst. e.
 
 27.06.2019
 
@@ -8136,7 +10616,7 @@ eingefügt
 
 GS 2020.035
 
-§ 74 Abs. 2, lit. e.
+§ 74 Abs. 2, Bst. e.
 
 05.11.2015
 
@@ -8145,6 +10625,16 @@ GS 2020.035
 geändert
 
 GS 2015.064
+
+§ 74 Abs. 2, Bst. e.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
 
 § 74 Abs. 3
 
@@ -8156,7 +10646,107 @@ geändert
 
 GS 2021.057
 
-§ 77 Abs. 1, lit. h.
+Titel 3.4
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+Titel 3.4.1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+Titel 3.4.1.1
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 76 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 76 Abs. 4
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 76 Abs. 5
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 77 Abs. 1, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 77 Abs. 1, Bst. d.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 77 Abs. 1, Bst. e.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 77 Abs. 1, Bst. g.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 77 Abs. 1, Bst. h.
 
 11.09.2008
 
@@ -8166,7 +10756,37 @@ geändert
 
 GS 36.848
 
-§ 77 Abs. 1, lit. i.
+§ 77 Abs. 1, Bst. h.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 77 Abs. 1, Bst. hbis.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 77 Abs. 1, Bst. hter.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 77 Abs. 1, Bst. i.
 
 05.11.2015
 
@@ -8176,7 +10796,17 @@ geändert
 
 GS 2015.064
 
-§ 77 Abs. 1, lit. j.
+§ 77 Abs. 1, Bst. i.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 77 Abs. 1, Bst. j.
 
 05.11.2015
 
@@ -8185,6 +10815,26 @@ GS 2015.064
 eingefügt
 
 GS 2015.064
+
+§ 77 Abs. 1, Bst. k.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 77 Abs. 1, Bst. l.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
 
 § 77 Abs. 1bis
 
@@ -8196,6 +10846,570 @@ eingefügt
 
 GS 2016.076
 
+§ 77 Abs. 1bis
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+83
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 77 Abs. 1ter
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 78
+
+26.01.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2023.018
+
+§ 78 Abs. 1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 78 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.018
+
+§ 78a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+Titel 3.4.1.1a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 78b
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+Titel 3.4.2
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+Titel 3.4.1.2
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 79 Abs. 1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 79 Abs. 1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 79 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 79 Abs. 3
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 80 Abs. 3
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 80 Abs. 4
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 81 Abs. 1, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 81 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 82 Abs. 1, Bst. a.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. d.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. e.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 82 Abs. 1, Bst. e.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. f.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. g.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. h.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. i.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. j.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. k.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. l.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82 Abs. 1, Bst. m.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+Titel 3.4.1.3
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82bis
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 82ter
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+Titel 3.4.3
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+Titel 3.4.3.1
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82b
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82c
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82d
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+Titel 3.4.3.2
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+84
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 82e
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+Titel 3.4.3.3
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82f
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82g
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82h
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82i
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+Titel 3.4.3.4
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 82j
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+Titel 3.4.4
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+Titel 3.4.4
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 83 Abs. 1bis
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
 § 85
 
 11.09.2008
@@ -8206,7 +11420,17 @@ totalrevidiert
 
 GS 36.848
 
-§ 85 Abs. 1, lit. j.
+§ 85 Abs. 1, Bst. e.
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 85 Abs. 1, Bst. j.
 
 17.06.2010
 
@@ -8226,7 +11450,47 @@ totalrevidiert
 
 GS 36.848
 
-§ 89 Abs. 1, lit. d.
+§ 87 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 88 Abs. 1, Bst. g.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 88 Abs. 1, Bst. g., 1.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 89 Abs. 1, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 89 Abs. 1, Bst. d.
 
 28.01.2010
 
@@ -8236,7 +11500,7 @@ geändert
 
 GS 37.173
 
-§ 89 Abs. 1, lit. e.
+§ 89 Abs. 1, Bst. e.
 
 21.03.2019
 
@@ -8245,6 +11509,26 @@ GS 37.173
 geändert
 
 GS 2019.034
+
+Titel 5
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 90
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
 
 § 90 Abs. 3
 
@@ -8256,6 +11540,86 @@ geändert
 
 wg. GS 37.893
 
+§ 91 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 91 Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 91 Abs. 3
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 91 Abs. 3, Bst. a.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 91 Abs. 3, Bst. b.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 91 Abs. 3, Bst. b.
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 91 Abs. 3, Bst. c.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 91 Abs. 3, Bst. d.
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
 § 91 Abs. 4
 
 10.01.2008
@@ -8265,6 +11629,26 @@ wg. GS 37.893
 eingefügt
 
 GS 36.555
+
+§ 91a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
+§ 91a Abs. 1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.018
 
 § 97 Abs. 1
 
@@ -8306,7 +11690,7 @@ totalrevidiert
 
 GS 36.848
 
-§ 98 Abs. 1, lit. c.
+§ 98 Abs. 1, Bst. c.
 
 25.06.2015
 
@@ -8316,7 +11700,7 @@ geändert
 
 GS 2015.056
 
-§ 98 Abs. 1, lit. d.
+§ 98 Abs. 1, Bst. d.
 
 25.06.2015
 
@@ -8325,6 +11709,23 @@ GS 2015.056
 aufgehoben
 
 GS 2015.056
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+85
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 98 Abs. 3
 
@@ -8375,23 +11776,6 @@ GS 37.505
 eingefügt
 
 GS 37.505
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-66
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 102b
 
@@ -8513,6 +11897,26 @@ eingefügt
 
 GS 2014.068
 
+§ 111 Abs. 1
+
+26.01.2023
+
+01.08.2024
+
+geändert
+
+GS 2023.016
+
+§ 111 Abs. 1bis
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
 § 111 Abs. 2
 
 15.09.2022
@@ -8523,11 +11927,91 @@ geändert
 
 GS 2023.018
 
+§ 111 Abs. 3
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 111 Abs. 4
+
+26.01.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2023.016
+
+§ 111a
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.016
+
 § 111b
 
 15.09.2022
 
 01.04.2023
+
+eingefügt
+
+GS 2023.018
+
+§ 111b Abs. 2
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 111b Abs. 3
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 111b Abs. 4
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 111b Abs. 5
+
+26.01.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+§ 111b Abs. 6
+
+26.01.2023
+
+01.08.2024
 
 eingefügt
 
@@ -8652,6 +12136,23 @@ GS 37.505
 totalrevidiert
 
 GS 37.505
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+86
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 112k
 
@@ -8802,23 +12303,6 @@ Anhang 1
 Inhalt geändert
 
 GS 2016.044
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-67
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Anhang 1
 
@@ -8984,6 +12468,26 @@ Anhang 1
 
 26.01.2023
 
+01.08.2024
+
+Inhalt geändert
+
+GS 2023.016
+
+Anhang 1
+
+26.01.2023
+
+01.08.2024
+
+Inhalt geändert
+
+GS 2023.018
+
+Anhang 1
+
+26.01.2023
+
 01.01.2024
 
 Inhalt geändert
@@ -8999,6 +12503,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.080
+
+Anhang 1
+
+16.11.2023
+
+01.08.2024
+
+Inhalt geändert
+
+GS 2024.008
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -9033,7 +12547,7 @@ Hinweise:
 - Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
 weiteren Informationen (z. B. Abstimmungsresultate).
 - Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
-Weitere Informationen zu den Gesetzessammlungen finden sich unter
+- Weitere Informationen zu den Gesetzessammlungen finden sich unter
 «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
@@ -9041,6 +12555,12 @@ Datum
 GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+16.11.2023
+
+2024.008
+
+01.08.2024 2023/409, Integrationsangebot zur Vorbereitung auf die Sekundarstufe II (IAV Sek II)
 
 26.01.2023
 
@@ -9066,6 +12586,10 @@ kommunalen Schulen
 01.04.2023 §§ 111 Abs. 2/111b Abs. 1 SGS 640, § 185b
 SGS 180
 
+1/3
+
+Vademecum SGS 640
+
 15.09.2022
 
 2023.016
@@ -9074,10 +12598,6 @@ SGS 180
 kantonalen Schulen, Stärkung von Qualität
 und Aufsicht im Bildungswesen BL, § 59d Abs.
 2 Bst. e und f gem. GS 2023.080
-
-1/3
-
-Vademecum SGS 640
 
 11.06.2020
 
@@ -9179,6 +12699,10 @@ für schulisch Schwächere» - Brückenangebote im Bildungsgesetz
 
 01.08.2016 2015/246 , Parl. Initiative 2014/161
 
+2/3
+
+Vademecum SGS 640
+
 25.06.2015
 
 2015.056
@@ -9196,9 +12720,6 @@ für schulisch Schwächere» - Brückenangebote im Bildungsgesetz
 38.34
 
 01.08.2013 2012/203, Motion 2010/338
-2/3
-
-Vademecum SGS 640
 
 20.09.2012
 
