@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/236340/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die deutschsprachige Pädagogische Hochschule (PHV)
-vom 16.11.2022 (Stand 01.01.2023)
+vom 16.11.2022 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 4, 19 Absatz 2, 19a Absätze 1 und 2, 20 Absatz 6,
@@ -27,8 +27,7 @@ auf Antrag der Bildungs- und Kulturdirektion,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung regelt
 a
@@ -49,9 +48,7 @@ die Rekurskommission,
 die Planung, Steuerung und Finanzierung,
 das Disziplinarrecht.
 
-Art. 2
-
-Anwendbare Bestimmungen für die Lehrerinnen- und Lehrerbildungsinstitution des Vereins NMS Bern
+Art. 2 Anwendbare Bestimmungen für die Lehrerinnen- und Lehrerbildungsinstitution des Vereins NMS Bern
 1
 Für die Lehrerinnen- und Lehrerbildungsinstitution des Vereins NMS Bern
 a
@@ -71,8 +68,7 @@ BSG 436.91
 
 2 Grundausbildungen und Vorbereitungskurs für
 Grundausbildungen
-Art. 3
-Studiengänge der Grundausbildungen
+Art. 3 Studiengänge der Grundausbildungen
 1
 Die Pädagogische Hochschule bietet folgende Studiengänge der Grundausbildungen an:
 a
@@ -87,15 +83,13 @@ Schulische Heilpädagogik.
 2
 Die zu erreichenden Ziele der Studiengänge der Grundausbildungen werden
 in den Zielen und Vorgaben des Regierungsrates festgelegt.
-Art. 4
-Vorbereitungskurs für Grundausbildungen
+Art. 4 Vorbereitungskurs für Grundausbildungen
 1
 Die Pädagogische Hochschule bietet einen Kurs zur Vorbereitung auf Ergänzungsprüfungen im Rahmen von Zulassungsverfahren an.
 
 3 Anstellung von Mitarbeiterinnen und Mitarbeiter
 3.1 Gemeinsame Bestimmungen
-Art. 5
-Kategorien
+Art. 5 Kategorien
 1
 Es werden folgende Kategorien von Mitarbeiterinnen und Mitarbeitern unterschieden:
 a
@@ -109,8 +103,7 @@ Praxislehrkräfte mit Grundauftrag oder mit erweitertem Auftrag,
 Weitere Mitarbeiterinnen und Mitarbeiter.
 2
 Drittmittelangestellte gemäss Artikel 11 Absatz 3 PHG gehören ihrer Qualifikation und Stellung entsprechend einer der Kategorien gemäss Absatz 1 an.
-Art. 6
-Stellenbewirtschaftung und Personalcontrolling
+Art. 6 Stellenbewirtschaftung und Personalcontrolling
 1
 Die Rektorin oder der Rektor trägt die Gesamtverantwortung für die Stellenbewirtschaftung sowie das Personalcontrolling der Pädagogischen Hochschule.
 
@@ -118,8 +111,7 @@ Die Rektorin oder der Rektor trägt die Gesamtverantwortung für die Stellenbewi
 
 436.911
 
-Art. 7
-Zuständigkeiten für die Anstellung
+Art. 7 Zuständigkeiten für die Anstellung
 1
 Zuständig sind
 a
@@ -131,18 +123,16 @@ die Rektorin oder der Rektor für die Anstellung der weiteren Mitarbeiterinnen u
 2
 Die Zuständigkeit der Rektorin oder des Rektors kann im Statut an die ihr
 oder ihm direkt unterstellten Organisationseinheiten übertragen werden.
-Art. 8
-Zuständigkeiten für die Gehaltseinstufung
+Art. 8 Zuständigkeiten für die Gehaltseinstufung
 1
 Der Schulrat legt das Anfangsgehalt der Rektorin oder des Rektors sowie der
 stimmberechtigten Mitglieder der Schulleitung im Rahmen der Personalgesetzgebung fest.
 2
 
 Die jeweilige Anstellungsbehörde legt das Anfangsgehalt der übrigen Mitarbeiterinnen und Mitarbeiter im Rahmen der Personalgesetzgebung fest.
-Art. 9
-Vertragsdauer
+Art. 9 Vertragsdauer
 1
-Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (PG) 1)
+Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (PG) 2)
 gilt nicht für
 a
 b
@@ -152,9 +142,7 @@ Assistentinnen und Assistenten,
 Praxislehrkräfte mit erweitertem Auftrag,
 Drittmittelangestellte.
 
-Art. 10
-
-Freistellung von befristet angestellten Mitarbeiterinnen und Mitarbeitern
+Art. 10 Freistellung von befristet angestellten Mitarbeiterinnen und Mitarbeitern
 1
 Die Anstellungsbehörde kann eine befristet angestellte Mitarbeiterin oder
 einen befristet angestellten Mitarbeiter bis zur Beendigung des Arbeitsverhältnisses freistellen, wenn es im öffentlichen Interesse liegt.
@@ -166,7 +154,7 @@ des Arbeitsverhältnisses infolge Zeitablauf erfolgen.
 
 Im Übrigen gelten die Bestimmungen der Personalgesetzgebung zur Freistellung analog.
 
-1)
+2)
 
 BSG 153.01
 
@@ -174,8 +162,7 @@ BSG 153.01
 
 4
 
-Art. 11
-Folgen der Beendigung des Arbeitsverhältnisses
+Art. 11 Folgen der Beendigung des Arbeitsverhältnisses
 1
 Bei der Beendigung des Arbeitsverhältnisses entstehen keine Ansprüche gemäss Artikel 32 und 33 PG für
 a
@@ -186,16 +173,14 @@ Assistentinnen und Assistenten,
 Praxislehrkräfte mit erweitertem Auftrag,
 Drittmittelangestellte.
 
-Art. 12
-Beschäftigungsgrad
+Art. 12 Beschäftigungsgrad
 1
 Der Beschäftigungsgrad von Mitarbeiterinnen und Mitarbeiter kann als feste
 Zahl oder Bandbreite festgelegt werden.
 2
 
 Wird der Beschäftigungsgrad als Bandbreite festgelegt, darf die Differenz zwischen dem oberen und dem unteren Wert der Bandbreite höchstens 20 Beschäftigungsgradprozente betragen.
-Art. 13
-Durchführung des Mitarbeitergesprächs
+Art. 13 Durchführung des Mitarbeitergesprächs
 1
 Die Vorgesetzten führen periodisch mit jeder Mitarbeiterin und jedem Mitarbeiter ein Mitarbeitergespräch im Sinne einer Standortbestimmung durch.
 2
@@ -206,8 +191,7 @@ Perspektiven sowie die Leistungs- und Verhaltensbeurteilung.
 
 Das Mitarbeitergespräch wird jährlich durchgeführt, wenn die Leistungs- und
 Verhaltensbeurteilung das Gehalt der betroffenen Mitarbeiterin oder des betroffenen Mitarbeiters beeinflusst.
-Art. 14
-Überprüfung des Mitarbeitergesprächs
+Art. 14 Überprüfung des Mitarbeitergesprächs
 1
 Mitarbeiterinnen und Mitarbeiter, welche die Leistungs- und Verhaltensbeurteilung als unzutreffend oder unkorrekt erachten, können innert zehn Tagen
 nach Erhalt der schriftlich festgehaltenen Ergebnisse des Mitarbeitergesprächs
@@ -223,20 +207,16 @@ Ist die beurteilte Person mit dem Ergebnis der Überprüfung nicht einverstanden
 
 436.911
 
-Art. 15
-Finanzierung des Gehaltsaufstiegs
+Art. 15 Finanzierung des Gehaltsaufstiegs
 1
 Der durch den Regierungsrat jährlich festgelegte Anteil der Gehaltssumme,
 der für den generellen und individuellen Gehaltsaufstieg zur Verfügung steht,
 gilt für die Pädagogische Hochschule analog.
-Art. 16
-
-Ausgestaltung Mitarbeitergespräch, Leistungs- und Verhaltensbeurteilung sowie individueller Gehaltsaufstieg
+Art. 16 Ausgestaltung Mitarbeitergespräch, Leistungs- und Verhaltensbeurteilung sowie individueller Gehaltsaufstieg
 1
 Im Übrigen regelt der Schulrat das Mitarbeitergespräch, die Leistungs- und
 Verhaltensbeurteilung sowie den individuellen Gehaltsaufstieg durch Reglement.
-Art. 17
-Arbeitszeitmodell
+Art. 17 Arbeitszeitmodell
 1
 Der Schulrat erlässt für Mitarbeiterinnen und Mitarbeiter bei Vorliegen hochschulspezifischer Verhältnisse für folgende Bereiche von der Personalgesetzgebung abweichende Bestimmungen durch Reglement:
 a
@@ -261,10 +241,8 @@ Der Schulrat informiert die Personalverbände rechtzeitig über alle abweichende
 
 Er hört die Personalverbände an, bevor er wesentliche Abweichungen erlässt
 und führt mit diesen nach Bedarf Gespräche.
-Art. 18
-
-Arbeitszeiterfassung, Ferien- und Zeitguthaben, Langzeitkonto
-von stimmberechtigten Mitglieder der Schulleitung sowie von Dozentinnen und Dozenten
+Art. 18 Arbeitszeiterfassung, Ferien- und Zeitguthaben, Langzeitkonto von
+stimmberechtigten Mitglieder der Schulleitung sowie von Dozentinnen und Dozenten
 1
 Die stimmberechtigten Mitglieder der Schulleitung sowie die Dozentinnen und
 Dozenten sind von der Arbeitszeiterfassung sowie den Regelungen betreffend
@@ -275,8 +253,7 @@ kein Langzeitkonto.
 
 6
 
-Art. 19
-Nacht- und Wochenendarbeit
+Art. 19 Nacht- und Wochenendarbeit
 1
 Bei der Festlegung des zeitlichen Rahmens der Nacht- und Wochenendarbeit
 gilt folgender Minimalstandard:
@@ -287,9 +264,7 @@ Die Arbeit zwischen 23.00 Uhr und 06.00 Uhr gilt als Nachtarbeit.
 Die Arbeit am Sonntag und an öffentlichen Feiertagen zwischen 06.00
 Uhr und 23.00 Uhr gilt als Wochenendarbeit.
 
-Art. 20
-
-Übertrag, Kompensation und Ausgleich des jährlichen Arbeitszeitsaldos
+Art. 20 Übertrag, Kompensation und Ausgleich des jährlichen Arbeitszeitsaldos
 1
 Der Schulrat regelt bei Vorliegen hochschulspezifischer Verhältnisse den
 Übertrag, die Kompensation und den Ausgleich des Arbeitszeitsaldos am Ende
@@ -298,16 +273,14 @@ einer einjährigen Abrechnungsperiode durch Reglement.
 
 Ein Höchstsaldo von 200 Plus- bzw. Minusstunden pro Abrechnungsperiode
 darf nicht überschritten werden. In begründeten Ausnahmefällen kann mit Bewilligung der Rektorin oder des Rektors ein höherer Übertrag des Zeitguthabens auf das Folgejahr erfolgen.
-Art. 21
-Auslagenersatz
+Art. 21 Auslagenersatz
 1
 Den Mitarbeiterinnen und Mitarbeitern werden Auslagen ersetzt, die bei der
 Aufgabenerfüllung entstanden sind.
 2
 
 Der Schulrat regelt die Einzelheiten durch Reglement. Dieses wird der Bildungs- und Kulturdirektion zur Kenntnis gebracht.
-Art. 22
-Nebenbeschäftigungen
+Art. 22 Nebenbeschäftigungen
 1
 Nebenbeschäftigungen sind zulässig, sofern sie die dienstliche Tätigkeit und
 den Betrieb der Pädagogischen Hochschule nicht beeinträchtigen. Eine Beeinträchtigung liegt insbesondere vor, wenn die Nebenbeschäftigung mit der
@@ -335,14 +308,12 @@ erstellt jährlich einen Bericht über die Nebenbeschäftigungen sowie über
 allfällige Massnahmen und bringt diesen dem Amt für Hochschulen zur
 Kenntnis.
 
-Art. 23
-Publikation von Verwaltungsrats- und Stiftungsratsmandaten
+Art. 23 Publikation von Verwaltungsrats- und Stiftungsratsmandaten
 1
 Verwaltungsrats- und Stiftungsratsmandate der Mitglieder der Schulleitung
 sowie der Dozentinnen und Dozenten mit hohem Beschäftigungsgrad werden
 jährlich auf der Internetseite der Pädagogischen Hochschule publiziert.
-Art. 24
-Funktionsbezeichnung Professorin oder Professor
+Art. 24 Funktionsbezeichnung Professorin oder Professor
 1
 Der Schulrat regelt durch Reglement die Voraussetzungen, welche die Mitarbeiterinnen und Mitarbeiter der Pädagogischen Hochschule erfüllen müssen,
 um die Funktionsbezeichnung Professorin oder Professor führen zu dürfen.
@@ -351,26 +322,38 @@ Das Reglement wird der Bildungs- und Kulturdirektion zur Kenntnis gebracht.
 
 Das Recht, die Funktionsbezeichnung Professorin oder Professor zu führen,
 erlischt bei Aufgabe der Tätigkeit an der Pädagogischen Hochschule.
+Art. 24a *
+Meldestelle Missstände
+1
+Die Finanzkontrolle ist Meldestelle für die Mitarbeiterinnen und Mitarbeiter
+über Missstände an der Pädagogischen Hochschule.
+2
+
+Das Melderecht bei Missständen und der Schutz von Mitarbeiterinnen und
+Mitarbeitern richtet sich nach Artikel 50a PG.
 
 3.2 Dozentinnen und Dozenten
-Art. 25
-Auftrag
+Art. 25 Auftrag
 1
 Dozentinnen und Dozenten sind in der Lehre und in der Regel in anwendungsorientierten Forschungs- und Entwicklungsprojekten oder im Bereich
 Dienstleistung tätig.
 2
 
-Sie sind verpflichtet
-
 a
+
+Sie sind verpflichtet
 
 in Organisation und Betrieb der Pädagogischen Hochschule zusammenzuarbeiten und mitzuwirken,
 b
 sich in ihrem Tätigkeitsbereich stetig weiterzubilden.
 3
 In der jeweiligen Stellenbeschreibung wird der Umfang der einzelnen Tätigkeitsbereiche festgelegt. Sie wird jährlich überprüft und bei Bedarf angepasst.
-Art. 26
-Arbeitszeit
+
+436.911
+
+8
+
+Art. 26 Arbeitszeit
 1
 Die Jahresarbeitszeit der Dozentinnen und Dozenten entspricht grundsätzlich
 derjenigen des Personals der bernischen Kantonsverwaltung.
@@ -380,13 +363,7 @@ Ein Lehrauftrag von 16 Wochenstunden entspricht grundsätzlich einem Beschäftig
 3
 
 Der Schulrat regelt durch Reglement die im Lehrauftrag enthaltenen Leistungen sowie die vom Grundsatz in Absatz 2 abweichende Anzahl Wochenstunden für besondere Unterrichtsformen.
-
-436.911
-
-8
-
-Art. 27
-Entlastung vom Lehrauftrag
+Art. 27 Entlastung vom Lehrauftrag
 1
 Dozentinnen und Dozenten mit einem Beschäftigungsgrad von 100 Prozent
 werden von Teilen ihres Lehrauftrags entlastet, wenn sie in Forschungs- und
@@ -397,8 +374,7 @@ entspricht dem Umfang der Projektstelle oder dem Beschäftigungsgrad im Bereich 
 Dozentinnen und Dozenten mit einem Beschäftigungsgrad von weniger als
 100 Prozent können von Teilen ihres Lehrauftrags entlastet oder zusätzlich zu
 ihrem Lehrauftrag angestellt werden, wenn sie in Forschungs- und Entwicklungsprojekten oder im Bereich Dienstleistung tätig sind.
-Art. 28
-Anforderungen
+Art. 28 Anforderungen
 1
 Dozentinnen und Dozenten für die Grundausbildung der Primarstufe sowie für
 die Weiterbildung, welche die Voraussetzungen gemäss Artikel 21 Absatz 1
@@ -409,10 +385,14 @@ b
 an Stelle einer abgeschlossenen Ausbildung auf Hochschulstufe im zu unterrichtenden Fachgebiet den Nachweis der fachlichen Eignung auf andere Art erbringen können,
 an Stelle eines Lehrdiploms bei der Lehrtätigkeit in berufsbezogenen Fächern den Nachweis einer mehrjährigen Unterrichtserfahrung im entsprechenden oder in einem vergleichbaren Tätigkeitsbereich erbringen können.
 
-Art. 29
-Einreihung
+Art. 29 Einreihung
 1
 Dozentinnen und Dozenten werden nach den Bestimmungen der Personalgesetzgebung eingereiht.
+
+9
+
+436.911
+
 2
 
 Dozentinnen und Dozenten, die über einen bestimmten, für ein Semester
@@ -424,13 +404,7 @@ Der Ansatz pro Einzellektion gemäss Absatz 2 beträgt je nach Erfüllung der
 fachlichen und methodisch-didaktischen Anforderungen zwischen 85 und 260
 Franken pro Lektion. Familien- und Betreuungszulagen und 13. Monatsgehalt
 werden nicht ausgerichtet.
-
-9
-
-436.911
-
-Art. 30
-Gewährung von Funktionszulagen
+Art. 30 Gewährung von Funktionszulagen
 1
 Dozentinnen und Dozenten, die als Leiterinnen und Leiter in Lehre, Forschung und Entwicklung, Dienstleistung oder Weiterbildung eingesetzt sind,
 können von Teilen ihres Auftrags entlastet werden und erhalten eine jährliche
@@ -439,16 +413,14 @@ Funktionszulage zwischen 2000 und 12'000 Franken.
 
 Der Schulrat regelt durch Reglement den Umfang der Entlastung und die Höhe der Funktionszulage. Das Reglement wird der Bildungs- und Kulturdirektion
 zur Kenntnis gebracht.
-Art. 31
-Beendigung des Arbeitsverhältnisses
+Art. 31 Beendigung des Arbeitsverhältnisses
 1
 Die Anstellungsbehörde sowie die Dozentinnen und Dozenten können das
 Arbeitsverhältnis schriftlich und unter Wahrung einer Frist von drei Monaten jeweils auf das Ende eines Semesters beenden.
 2
 
 Im gegenseitigen Einvernehmen kann von Termin und Frist abgewichen werden.
-Art. 32
-Zeitpunkt des Rücktritts
+Art. 32 Zeitpunkt des Rücktritts
 1
 Die Dozentinnen und Dozenten treten in der Regel spätestens auf Ende des
 Semesters zurück, in dem sie ihr 65. Altersjahr vollenden.
@@ -457,11 +429,15 @@ Semesters zurück, in dem sie ihr 65. Altersjahr vollenden.
 Die Anstellungsbehörde kann in begründeten Fällen den Rücktritt auf Ende
 des Monats bewilligen, in dem die Dozentin oder der Dozent das 65. Altersjahr
 vollendet.
-Art. 33
-Forschungs- und Bildungsurlaube
+Art. 33 Forschungs- und Bildungsurlaube
 1
 Forschungs- und Bildungsurlaube werden gewährt, damit die Dozentinnen
 und Dozenten frei von ihren auftragsbedingten Verpflichtungen wissenschaftlich arbeiten und sich in ihrem Fachgebiet weiterbilden können.
+
+436.911
+
+10
+
 2
 
 Die durch den Forschungs- und Bildungsurlaub angestrebte Erweiterung oder
@@ -472,13 +448,8 @@ der Pädagogischen Hochschule liegen.
 Der Schulrat regelt die Einzelheiten zur Gewährung von Forschungs- und Bildungsurlauben sowie der damit zusammenhängenden Rechte und Pflichten
 durch Reglement.
 
-436.911
-
-10
-
 3.3 Assistentinnen und Assistenten
-Art. 34
-Kategorien
+Art. 34 Kategorien
 1
 Assistentinnen und Assistenten sind
 a
@@ -489,8 +460,7 @@ die Oberassistentinnen und Oberassistenten,
 die wissenschaftlichen Assistentinnen und Assistenten,
 die Hilfsassistentinnen und Hilfsassistenten.
 
-Art. 35
-Anforderungen
+Art. 35 Anforderungen
 1
 Die Anstellung als Oberassistentin oder als Oberassistent setzt ein Doktorat
 voraus.
@@ -501,11 +471,7 @@ Assistent setzt einen Master, einen gleichwertigen Abschluss einer universitäre
 3
 
 Die Anstellung als Hilfsassistentin oder als Hilfsassistent setzt die Immatrikulation als Studentin oder Student an einer Hochschule voraus.
-Art. 36
-
-Auftrag der Oberassistentinnen und Oberassistenten sowie der
-wissenschaftlichen Assistentinnen und wissenschaftlichen
-Assistenten
+Art. 36 Auftrag der Oberassistentinnen und Oberassistenten sowie der wissenschaftlichen Assistentinnen und wissenschaftlichen Assistenten
 1
 Die Oberassistentinnen und Oberassistenten sowie die wissenschaftlichen
 Assistentinnen und wissenschaftlichen Assistenten können insbesondere eingesetzt werden für
@@ -522,17 +488,16 @@ Aufträge im Bereich Dienstleistung.
 2
 Sie verfolgen in der Regel zugleich ihre eigenen wissenschaftlichen Arbeiten,
 namentlich Dissertation oder Habilitation.
-3
-
-Sie sind berechtigt, einen Drittel ihrer Arbeitszeit für eigene wissenschaftliche
-Arbeiten zu verwenden.
 
 11
 
 436.911
 
-Art. 37
-Auftrag der Hilfsassistentinnen und Hilfsassistenten
+3
+
+Sie sind berechtigt, einen Drittel ihrer Arbeitszeit für eigene wissenschaftliche
+Arbeiten zu verwenden.
+Art. 37 Auftrag der Hilfsassistentinnen und Hilfsassistenten
 1
 Hilfsassistentinnen und Hilfsassistenten werden gemäss ihren Fähigkeiten
 und ihrem Ausbildungsstand eingesetzt und können insbesondere eingesetzt
@@ -546,8 +511,7 @@ von Lehrveranstaltungen,
 die Mitarbeit in Forschungs- und Entwicklungsprojekten,
 Aufträge im Bereich Dienstleistung.
 
-Art. 38
-Dauer der Anstellung
+Art. 38 Dauer der Anstellung
 1
 Die Dauer der Anstellung als Oberassistentin oder Oberassistent sowie als
 wissenschaftliche Assistentin oder wissenschaftlicher Assistent ist auf jeweils
@@ -562,8 +526,7 @@ eine Verlängerung um höchstens zwei Jahre bewilligen.
 
 Die Dauer der Anstellung als Hilfsassistentin oder Hilfsassistent beträgt
 höchstens fünf Jahre.
-Art. 39
-Beendigung des Arbeitsverhältnisses
+Art. 39 Beendigung des Arbeitsverhältnisses
 1
 Das Arbeitsverhältnis kann vor Ablauf der befristeten Anstellung beidseitig unter Einhaltung der folgenden Fristen jeweils auf Ende eines Monats aufgelöst
 werden:
@@ -574,8 +537,7 @@ bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
 bei einer Anstellungsdauer von mehr als einem Jahr: zwei Monate.
 
 3.4 Praxislehrkräfte
-Art. 40
-Kategorien und Auftrag
+Art. 40 Kategorien und Auftrag
 1
 Praxislehrkräfte sind
 a
@@ -594,8 +556,7 @@ der Praktika der Studierenden.
 3
 
 Der erweiterte Auftrag umfasst die Mitarbeit bei der Planung der berufspraktischen Ausbildung, die Mitarbeit in Ausbildungsteilen, die auf die Praktika vorbereiten bzw. diese auswerten, sowie weitere Aufgaben, die sich aus der Zusammenarbeit mit den Dozentinnen und Dozenten ergeben.
-Art. 41
-Einreihung
+Art. 41 Einreihung
 1
 Praxislehrkräften mit Grundauftrag wird für die vollzeitliche Betreuung einer
 oder eines Studierenden eine Entschädigung von 350 Franken pro Praktikumswoche ausgerichtet.
@@ -614,8 +575,7 @@ Praxislehrkräfte mit erweitertem Auftrag werden nach den Bestimmungen der
 Personalgesetzgebung eingereiht.
 
 3.5 Drittmittelangestellte
-Art. 42
-Krankentaggeldversicherung
+Art. 42 Krankentaggeldversicherung
 1
 Die Pädagogische Hochschule kann für Drittmittelangestellte eine Krankentaggeldversicherung abschliessen.
 2
@@ -626,8 +586,7 @@ das jeweilige Drittmittelkonto zu finanzieren.
 
 Drittmittelangestellte beteiligen sich an der Prämie zu gleichen Teilen wie
 durch Staatsmittel finanzierte Angestellte.
-Art. 43
-Beendigung des Arbeitsverhältnisses
+Art. 43 Beendigung des Arbeitsverhältnisses
 1
 Die vorgesetzte Person hat eine Drittmittelangestellte oder einen Drittmittelangestellten mindestens drei Monate vor Ende der Vertragsdauer über das Ende
 der Anstellung zu informieren, wenn
@@ -647,8 +606,7 @@ gewesen ist.
 
 Bei späterer Mitteilung endet das Arbeitsverhältnis am Ende des dritten Monats nach dieser Mitteilung, spätestens drei Monate nach dem ursprünglichen
 Vertragsende.
-Art. 44
-Ansprüche bei der Beendigung des Arbeitsverhältnisses
+Art. 44 Ansprüche bei der Beendigung des Arbeitsverhältnisses
 1
 Ein Anspruch auf eine Abgangsentschädigung besteht für eine Drittmittelangestellte oder einen Drittmittelangestellten, wenn
 a
@@ -661,14 +619,13 @@ c
 keine zumutbare Stelle an der Pädagogischen Hochschule angeboten
 werden kann.
 2
-Die Berechnung der Abgangsentschädigung richtet sich nach Artikel 123 Absätze 2 bis 3 der Personalverordnung vom 18. Mai 2005 (PV) 1). Die Entschädigung darf den Betrag nicht übersteigen, der dem Gehalt der betroffenen Person für 18 Monate entspricht.
+Die Berechnung der Abgangsentschädigung richtet sich nach Artikel 123 Absätze 2 bis 3 der Personalverordnung vom 18. Mai 2005 (PV) 3). Die Entschädigung darf den Betrag nicht übersteigen, der dem Gehalt der betroffenen Person für 18 Monate entspricht.
 3
 
 Anstellungen gemäss Artikel 9 Absatz 1 Buchstaben a und b werden für die
 Begründung des Anspruchs auf Abgangsentschädigung nicht angerechnet. Die
 entsprechenden Anstellungen gelten als Unterbruch der Anstellung.
-Art. 45
-Ausrichtung der Abgangsentschädigung
+Art. 45 Ausrichtung der Abgangsentschädigung
 1
 Bei Anspruch auf eine Abgangsentschädigung wird diese in monatlichen Raten ausgerichtet. Eine Rate entspricht einem gemäss Artikel 44 Absatz 2 berechneten Monatsbruttolohn abzüglich Sozialversicherungsbeiträge.
 2
@@ -683,7 +640,7 @@ bei einer anderen Arbeitgeberin oder einem anderen Arbeitgeber an oder erhält
 sie ein vergleichbares Ersatzeinkommen, wird die Abgangsentschädigung ganz
 oder teilweise gekürzt.
 
-1)
+3)
 
 BSG 153.011.1
 
@@ -700,22 +657,19 @@ gefunden hätte.
 5
 
 Für die Beurteilung der Zumutbarkeit einer anderen Stelle sind Artikel 31 PG
-sowie die Bestimmungen der Stellenvermittlungsverordnung vom 16. September 2020 (StvV)1) massgeblich.
+sowie die Bestimmungen der Stellenvermittlungsverordnung vom 16. September 2020 (StvV)4) massgeblich.
 
 4 Zulassung zu den Grundausbildungen
 4.1 Zulassungsvoraussetzungen
-Art. 46
-Grundsatz
+Art. 46 Grundsatz
 1
 Wer an der Pädagogischen Hochschule studieren und Prüfungen ablegen
 will, muss die Zulassungsvoraussetzungen gemäss PHG erfüllen und immatrikuliert sein.
-Art. 47
-Ergänzungsprüfungen
+Art. 47 Ergänzungsprüfungen
 1
 Reglemente über Ergänzungsprüfungen im Rahmen von Zulassungsverfahren werden durch den Schulrat erlassen. Sie bedürfen der Genehmigung der
 Bildungs- und Kulturdirektion.
-Art. 48
-Zulassung nach endgültigem Ausschluss
+Art. 48 Zulassung nach endgültigem Ausschluss
 1
 Wer gemäss Artikel 27a Absatz 1 PHG vom Studium ausgeschlossen wurde,
 kann nach Ablauf einer Karenzfrist von zwei Jahren zum gleichen Studiengang
@@ -727,7 +681,7 @@ Eine sofortige Zulassung ist möglich, wenn der Ausschluss aufgrund eines
 nicht bestandenen Moduls oder Fachs erfolgte, das nicht Teil des entsprechenden Studiengangs der Pädagogischen Hochschule ist.
 3
 
-1)
+4)
 
 Die Erfüllung der übrigen Zulassungsvoraussetzungen bleibt vorbehalten.
 
@@ -737,8 +691,7 @@ BSG 153.011.2
 
 436.911
 
-Art. 49
-Nichtzulassung und Ausschluss
+Art. 49 Nichtzulassung und Ausschluss
 1
 Der Schulrat regelt durch Reglement das Verfahren für die Nichtzulassung
 von Personen bzw. den Ausschluss von Studierenden, welche die persönlichen
@@ -755,7 +708,7 @@ Die persönlichen Voraussetzungen sind insbesondere nicht gegeben, wenn
 a
 
 eine Verurteilung wegen der Begehung einer der in Artikel 67 Absatz 3
-des Schweizerischen Strafgesetzbuchs (StGB)1) aufgeführten Straftaten
+des Schweizerischen Strafgesetzbuchs (StGB)5) aufgeführten Straftaten
 vorliegt oder
 b
 schwere psychische oder körperliche Beeinträchtigungen ärztlich attestiert
@@ -765,8 +718,7 @@ Liegt lediglich eine geringe Einschränkung der persönlichen Voraussetzungen
 für den Lehrberuf vor, insbesondere aufgrund einer körperlichen Beeinträchtigung, so ist diese auf dem entsprechenden Lehrdiplom transparent auszuweisen.
 
 4.2 Zulassungsbeschränkungen
-Art. 50
-Grundsatz
+Art. 50 Grundsatz
 1
 Droht in einem Studiengang eine Zulassungsbeschränkung, sind alle Möglichkeiten auszuschöpfen, die finanziell tragbar und für die Gewährleistung der
 Ausbildungsqualität verantwortbar sind, um den Studienanwärterinnen und Studienanwärtern den Zugang zum entsprechenden Studiengang zu ermöglichen.
@@ -776,13 +728,12 @@ Der Regierungsrat kann auf Antrag des Schulrats unter den Voraussetzungen
 von Absatz 1 sowie Artikel 30 Absatz 2 PHG die Anzahl Studienplätze für den
 entsprechenden Studiengang festlegen und beschliessen, dass Studienanwärterinnen und Studienanwärter für die Zulassung zu jenem Studiengang eine
 Eignungsabklärung absolvieren müssen.
-Art. 51
-Eignungsabklärung
+Art. 51 Eignungsabklärung
 1
 Der Schulrat erlässt auf Antrag der Schulleitung ein Reglement, das Inhalt
 und Verfahren der Eignungsabklärung regelt. Das Reglement bedarf der Genehmigung der Bildungs- und Kulturdirektion.
 
-1)
+5)
 
 SR 311.0
 
@@ -811,7 +762,7 @@ Die Taggelder und Entschädigungen werden aus den ordentlichen Mitteln der
 Pädagogischen Hochschule entrichtet.
 4
 
-Im Übrigen gilt die Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
+Im Übrigen gilt die Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen6).
 
 6 Verwaltung der Pädagogischen Hochschule
 Art. 53
@@ -823,8 +774,7 @@ oder der Verwaltungsleiter vor.
 Das Nähere über die Verwaltung, insbesondere über deren Aufgaben und Organisation, regelt die Pädagogische Hochschule im Statut.
 
 7 Rekurskommission
-Art. 54
-Zusammensetzung
+Art. 54 Zusammensetzung
 1
 Die Rekurskommission setzt sich zusammen aus
 a
@@ -835,12 +785,11 @@ drei Dozentinnen oder Dozenten,
 einer weiteren Mitarbeiterin oder einem weiteren Mitarbeiter,
 einer Studentin oder einem Studenten.
 
-Art. 55
-Beschlussfähigkeit und Beschlussfassung
+Art. 55 Beschlussfähigkeit und Beschlussfassung
 1
 Die Rekurskommission ist beschlussfähig, wenn mindestens drei Mitglieder
 anwesend sind.
-1)
+6)
 
 BSG 152.256
 
@@ -854,8 +803,7 @@ Sie entscheidet mit der Mehrheit der Stimmen der Anwesenden.
 3
 
 Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
-Art. 56
-Reglement
+Art. 56 Reglement
 1
 Der Schulrat erlässt ein Reglement über die Rekurskommission, das durch
 die Bildungs- und Kulturdirektion zu genehmigen ist. Dieses regelt insbesondere die Arbeitsweise der Rekurskommission und die Entschädigung der Präsidentin oder des Präsidenten sowie der weiteren Mitglieder.
@@ -877,15 +825,13 @@ Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktio
 
 8.2 Leistungsauftrag
 8.2.1 Leistungsauftrag des Regierungsrates
-Art. 58
-Zuständigkeiten
+Art. 58 Zuständigkeiten
 1
 Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum von vier Jahren beschlossen.
 2
 
 Die Bildungs- und Kulturdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit mit der Pädagogischen Hochschule.
-Art. 59
-Finanzielles
+Art. 59 Finanzielles
 1
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 68
 Absätze 2 und 3 bestimmt.
@@ -904,8 +850,7 @@ Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen
 Finanzhaushalts Kürzungen vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
 
 8.2.2 Leistungsauftrag der Bildungs- und Kulturdirektion
-Art. 60
-Zuständigkeiten
+Art. 60 Zuständigkeiten
 1
 Die Bildungs- und Kulturdirektion erlässt in den Bereichen Weiterbildung sowie Dienstleistungen für Lehrpersonen sowie Schulleiterinnen und Schulleiter
 einen konkretisierenden Leistungsauftrag.
@@ -913,8 +858,7 @@ einen konkretisierenden Leistungsauftrag.
 
 Dieser wird in der Regel für einen Zeitraum von vier Jahren beschlossen,
 kann jedoch jährlich den aktuellen Bedürfnissen angepasst werden.
-Art. 61
-Finanzielles
+Art. 61 Finanzielles
 1
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 68
 Absatz 2 Buchstabe b und Absatz 3 bestimmt.
@@ -925,8 +869,7 @@ und 3 sind sinngemäss anwendbar.
 
 8.3 Berichterstattung
 8.3.1 Geschäftsbericht
-Art. 62
-Abgabe
+Art. 62 Abgabe
 1
 Die Pädagogische Hochschule legt dem Amt für Hochschulen jährlich ihren
 Geschäftsbericht mit den Tätigkeitsschwerpunkten und der Jahresrechnung
@@ -938,8 +881,7 @@ Berücksichtigung der gesamtstaatlichen Prozesse.
 3
 
 Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
-Art. 63
-Tätigkeitsschwerpunkte
+Art. 63 Tätigkeitsschwerpunkte
 1
 Die Tätigkeitsschwerpunkte im Geschäftsbericht umfassen eine Übersicht
 über generelle Entwicklungen sowie über prägende Ereignisse im Berichtsjahr.
@@ -948,8 +890,7 @@ Die Tätigkeitsschwerpunkte im Geschäftsbericht umfassen eine Übersicht
 
 436.911
 
-Art. 64
-Jahresrechnung
+Art. 64 Jahresrechnung
 1
 Die Jahresrechnung besteht aus Bilanz, Erfolgsrechnung, Geldflussrechnung
 und einem Anhang.
@@ -977,8 +918,7 @@ Leistungsauftrags vor.
 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
 
 8.4 Controllingverfahren
-Art. 66
-Controllinggespräch
+Art. 66 Controllinggespräch
 1
 Zwischen der Bildungs- und Kulturdirektion und der Pädagogischen Hochschule findet jährlich mindestens ein Controlling-Gespräch statt.
 2
@@ -988,8 +928,7 @@ Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung d
 
 Grundlage des Gesprächs bildet die Berichterstattung der Pädagogischen
 Hochschule.
-Art. 67
-Controlling durch den Regierungsrat
+Art. 67 Controlling durch den Regierungsrat
 1
 Die Bildungs- und Kulturdirektion erstattet dem Regierungsrat im Rahmen der
 Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts
@@ -1008,8 +947,7 @@ Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
 Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
 
 8.5 Finanzierung
-Art. 68
-Jährlicher Kantonsbeitrag
+Art. 68 Jährlicher Kantonsbeitrag
 1
 Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die
 Pädagogische Hochschule.
@@ -1038,8 +976,7 @@ Jahresrechnung der Pädagogischen Hochschule.
 4
 Die Rückzahlung oder Erhöhung eines beschlossenen Kantonsbeitrags bei
 der Erzielung von Überschüssen oder Unterdeckungen ist ausgeschlossen.
-Art. 69
-Weitere finanzielle Mittel
+Art. 69 Weitere finanzielle Mittel
 1
 Die Pädagogische Hochschule finanziert sich über den jährlichen Kantonsbeitrag hinaus durch weitere Finanzierungsquellen, insbesondere durch Beiträge
 für Studierende aus interkantonalen Vereinbarungen sowie durch Drittmittel.
@@ -1055,24 +992,22 @@ Die Pädagogische Hochschule regelt die Bewirtschaftung ihrer Mittel.
 
 436.911
 
-Art. 70
-Grundsätze der Rechnungslegung
+Art. 70 Grundsätze der Rechnungslegung
 1
 Die Pädagogische Hochschule führt eine eigene Rechnung, bestehend aus
 a
 
 einer Finanzbuchhaltung nach dem Rechnungslegungsstandard SWISS
-GAAP FER1),
+GAAP FER7),
 b
 einer Betriebsbuchhaltung nach dem Leitfaden der Schweizerischen Konferenz der Rektorinnen und Rektoren der Pädagogischen Hochschulen
-zur Erstellung der Kostenrechnung für Pädagogische Hochschulen2).
+zur Erstellung der Kostenrechnung für Pädagogische Hochschulen8).
 2
 Stichtag des Abschlusses ist der 31. Dezember.
 3
 
 Die Pädagogische Hochschule erarbeitet ein Handbuch zur Rechnungslegung, das von der Finanzkontrolle zu prüfen und von der Bildungs- und Kulturdirektion zu genehmigen ist.
-Art. 71
-Liquiditätsmanagement
+Art. 71 Liquiditätsmanagement
 1
 Der Kanton stellt die Liquidität der Pädagogischen Hochschule sicher.
 2
@@ -1083,8 +1018,7 @@ zentrale Tresorerie des Kantons.
 
 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über
 die zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
-Art. 72
-Versicherungsmanagement
+Art. 72 Versicherungsmanagement
 1
 Der Kanton stellt die Versicherungen der Pädagogischen Hochschule sicher.
 2
@@ -1095,8 +1029,7 @@ die Fachstelle Risiko- und Versicherungsmanagement der Finanzdirektion.
 
 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über
 die zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
-Art. 73
-Gehaltsadministration
+Art. 73 Gehaltsadministration
 1
 Für die Gehaltsadministration, die Gehaltsabrechnung und die Gehaltsauszahlung kann die Pädagogische Hochschule das Personal- und Informationssystem des Kantons einsetzen.
 2
@@ -1104,8 +1037,8 @@ Für die Gehaltsadministration, die Gehaltsabrechnung und die Gehaltsauszahlung 
 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über
 die zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
 
-1)
-2)
+7)
+8)
 
 Fachempfehlungen zur Rechnungslegung SWISS GAAP FER.
 https://www.swissuniversities.ch/de/publikationen/
@@ -1140,8 +1073,7 @@ Eigentum übertragen worden sind.
 8.7 Gebühren und Abgaben
 8.7.1 Gebühren für Vorbereitungskurs, Aufnahmeverfahren und
 Eignungsabklärung
-Art. 75
-Vorbereitungskurs für Grundausbildungen
+Art. 75 Vorbereitungskurs für Grundausbildungen
 1
 Die Gebühr für die Anmeldung zum Vorbereitungskurs beträgt 100 Franken.
 2
@@ -1151,8 +1083,7 @@ Franken pro Semester.
 3
 
 Für Personen mit ausserkantonalem oder ausländischem stipendienrechtlichen Wohnsitz beträgt die Gebühr für den Vorbereitungskurs für Grundausbildungen 3500 Franken pro Semester.
-Art. 76
-Aufnahmeverfahren
+Art. 76 Aufnahmeverfahren
 1
 Die Gebühr für Ergänzungsprüfungen im Rahmen von Zulassungsverfahren
 beträgt höchstens 300 Franken.
@@ -1175,15 +1106,13 @@ Die Gebühr für das Aufnahmeverfahren sur dossier gemäss Artikel 4 Absatz 3
 Buchstabe b des Reglements der Schweizerischen Konferenz der kantonalen
 Erziehungsdirektoren (EDK) vom 28. März 2019 über die Anerkennung von
 Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und
-an Maturitätsschulen1) beträgt 600 Franken.
-Art. 77
-Eignungsabklärung
+an Maturitätsschulen9) beträgt 600 Franken.
+Art. 77 Eignungsabklärung
 1
 Die Gebühr für die Eignungsabklärung beträgt 200 Franken.
 
 8.7.2 Anmelde-, Immatrikulations- und Studiengebühren
-Art. 78
-Anmelde- und Immatrikulationsgebühr für Grundausbildungen
+Art. 78 Anmelde- und Immatrikulationsgebühr für Grundausbildungen
 1
 Die Gebühr für die Anmeldung zum Studium beträgt 100 Franken.
 2
@@ -1193,24 +1122,25 @@ Die Immatrikulationsgebühr beträgt 100 Franken.
 3
 
 Führt die Anmeldung zur Immatrikulation, wird die Anmeldegebühr als Immatrikulationsgebühr angerechnet.
-Art. 79
-Studiengebühr für Grundausbildungen
+Art. 79 Studiengebühr für Grundausbildungen
 1
 Die Studiengebühr beträgt 750 Franken pro Semester.
+1a
+
+Ausserkantonale Studierende, deren Wohnsitzkanton keine Studiengebühren
+gemäss der Interkantonalen Fachhochschulvereinbarung ab 2005 (FHV) vom
+12. Juni 200310) übernimmt, bezahlen eine kostendeckende Studiengebühr. *
 2
 
 Ausländische Studierende ohne Niederlassungsbewilligung zum Zeitpunkt der
-Aufnahme des Studiums bezahlen eine kostendeckende Studiengebühr, die
-sich nach dem Tarif der Interkantonalen Fachhochschulvereinbarung ab 2005
-(FHV) vom 12. Juni 20032) richtet; vorbehalten bleibt Absatz 3. Sobald eine
-Niederlassungsbewilligung vorliegt, wird ab dem darauffolgenden Semester die
-Gebühr gemäss Absatz 1 erhoben.
+Aufnahme des Studiums bezahlen eine kostendeckende Studiengebühr; vorbehalten bleibt Absatz 3. Sobald eine Niederlassungsbewilligung vorliegt, wird ab
+dem darauffolgenden Semester die Gebühr gemäss Absatz 1 erhoben. *
 3
 
 Ausländische Studierende, die einen Studiengang belegen, dessen Abschluss ausschliesslich zum Unterrichten an Schulen in der Schweiz berechtigt, bezahlen die Gebühr gemäss Absatz 1.
 
-1)
-2)
+9)
+10)
 
 Rechtssammlung der EDK, Ziffer 4.2.2.10
 BSG 439.21-1
@@ -1220,8 +1150,7 @@ BSG 439.21-1
 24
 
 8.7.3 Prüfungs- und Weiterbildungsgebühren
-Art. 80
-Prüfungsgebühren für Grundausbildungen
+Art. 80 Prüfungsgebühren für Grundausbildungen
 1
 Die Prüfungsgebühren dürfen den Gesamtbetrag von 500 Franken pro Studiengang nicht übersteigen.
 2
@@ -1237,23 +1166,20 @@ Institutsleiterin oder der Institutsleiter.
 
 Die erhobenen Prüfungsgebühren gelten nicht als Drittmittel.
 
-Art. 81
-Weiterbildung der Lehrkräfte
+Art. 81 Weiterbildung der Lehrkräfte
 1
 Der Schulrat regelt durch Reglement die Gebühren für die Weiterbildung der
 Lehrkräfte. Das Reglement bedarf der Genehmigung der Bildungs- und Kulturdirektion.
 
 8.7.4 Beurlaubungsgebühr und Gebührenbefreiung
-Art. 82
-Beurlaubungsgebühr
+Art. 82 Beurlaubungsgebühr
 1
 Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
 2
 
 Beurlaubte Studierende, die der Vereinigung der Studierenden der Pädagogischen Hochschule angehören, bezahlen zudem die Gebühr gemäss Artikel 33
 Absatz 3 PHG.
-Art. 83
-Gebührenbefreiung
+Art. 83 Gebührenbefreiung
 1
 Die Pädagogische Hochschule kann Studierende, die gleichzeitig an der
 Pädagogischen Hochschule und an einer anderen Hochschule studieren, im
@@ -1273,8 +1199,7 @@ Die Rektorin oder der Rektor legt die Gebühr in einem Reglement fest.
 436.911
 
 8.7.6 Weitere Gebühren und Abgaben
-Art. 85
-Auskultantinnen und Auskultanten
+Art. 85 Auskultantinnen und Auskultanten
 1
 Auskultantinnen und Auskultanten sind interessierte Personen, die einzelne
 Veranstaltungen unter Ausschluss von solchen der Weiterbildung besuchen.
@@ -1283,19 +1208,16 @@ Veranstaltungen unter Ausschluss von solchen der Weiterbildung besuchen.
 Sie entrichten eine einmalige Einschreibegebühr von höchstens 100 Franken
 sowie eine Besuchsgebühr, die vom Umfang der besuchten Veranstaltungen
 abhängig ist, jedoch 750 Franken pro Semester nicht überschreitet. Der Schulrat regelt durch Reglement die Höhe der Besuchsgebühr.
-Art. 86
-Dienstleistungen und Weiterbildungsangebote für Dritte
+Art. 86 Dienstleistungen und Weiterbildungsangebote für Dritte
 1
 Der Schulrat regelt durch Reglement die Gebühren für die Dienstleistungen
 für Dritte und für die Weiterbildungsangebote für Dritte.
-Art. 87
-Dienstleistungen im Bereich Bildungsmedien
+Art. 87 Dienstleistungen im Bereich Bildungsmedien
 1
 Der Schulrat regelt durch Reglement die Gebühren für die Inanspruchnahme
 von Dienstleistungen im Bereich Bildungsmedien. Das Reglement bedarf der
 Genehmigung der Bildungs- und Kulturdirektion.
-Art. 88
-Abgabe für soziale und kulturelle Einrichtungen
+Art. 88 Abgabe für soziale und kulturelle Einrichtungen
 1
 Mit Ausnahme der als Studierende immatrikulierten Hilfsassistentinnen und
 Hilfsassistenten entrichten die Mitarbeiterinnen und Mitarbeiter der Pädagogischen Hochschule jährlich eine Abgabe von einem Promille ihres Jahresgehalts (13 Monatsgehälter, ohne Familien- und Betreuungszulagen) zur Unterstützung der im Statut bezeichneten sozialen, kulturellen und sportlichen Einrichtungen.
@@ -1305,8 +1227,7 @@ Die Studierenden entrichten pro Semester eine Abgabe von 24 Franken für
 die im Statut bezeichneten sozialen, kulturellen und sportlichen Einrichtungen.
 
 9 Disziplinarrecht
-Art. 89
-Verstoss gegen die Disziplinarordnung
+Art. 89 Verstoss gegen die Disziplinarordnung
 1
 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen
 die Hausordnungen, die Studienreglemente oder während ihres Studiums gegen Verbote oder Gebote der Rechtsordnung sowie gegen Anordnungen der
@@ -1317,13 +1238,11 @@ der Institutsleiter und der Dozentinnen oder Dozenten verstossen.
 
 26
 
-Art. 90
-Verstoss gegen die wissenschaftliche Integrität
+Art. 90 Verstoss gegen die wissenschaftliche Integrität
 1
 Ein Verstoss gegen die wissenschaftliche Integrität liegt vor, wenn Studierende gegen die im entsprechenden Reglement der Pädagogischen Hochschule
 festgelegten Regeln der wissenschaftlichen Integrität und der guten wissenschaftlichen Praxis verstossen.
-Art. 91
-Schwerer Verstoss
+Art. 91 Schwerer Verstoss
 1
 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen die wissenschaftliche Integrität kann die Rektorin oder der
 Rektor
@@ -1337,13 +1256,11 @@ den Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzel
 den vorübergehenden oder dauerhaften Ausschluss vom Studium an der
 Pädagogischen Hochschule verfügen.
 
-Art. 92
-Leichter Verstoss
+Art. 92 Leichter Verstoss
 1
 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen die
 wissenschaftliche Integrität kann die zuständige Institutsleiterin oder der zuständige Institutsleiter der fehlbaren Person einen Verweis erteilen.
-Art. 93
-Weitere Massnahmen
+Art. 93 Weitere Massnahmen
 1
 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in Artikel 91 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären Hochschulbetriebs liegende
 administrative oder organisatorische Massnahmen treffen.
@@ -1352,9 +1269,7 @@ administrative oder organisatorische Massnahmen treffen.
 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von Titeln, bleiben vorbehalten.
 
 10 Übergangs- und Schlussbestimmungen
-Art. 94
-
-Anwendbare Bestimmungen für die Lehrerinnen- und Lehrerbildungsinstitution des Vereins NMS Bern
+Art. 94 Anwendbare Bestimmungen für die Lehrerinnen- und Lehrerbildungsinstitution des Vereins NMS Bern
 1
 Artikel 2 ist ab dem 1. Februar 2023 anwendbar.
 
@@ -1362,82 +1277,134 @@ Artikel 2 ist ab dem 1. Februar 2023 anwendbar.
 
 436.911
 
-Art. 95
-Anspruch auf besondere Rente
+Art. 95 Anspruch auf besondere Rente
 1
 Für Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis vor dem 1. Januar 2023 gekündigt oder nicht verlängert wurde und die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses die Voraussetzungen für einen Anspruch
 auf besondere Renten nach bisherigem Recht (Art. 15b Abs. 2 bis 4 PHV) erfüllen, besteht dieser Anspruch auch nach Inkrafttreten dieser Änderung.
-Art. 96
-Anrechnung an Anstellungsdauer
+Art. 96 Anrechnung an Anstellungsdauer
 1
 Die Dauer der nach bisherigem Recht abgeschlossenen Arbeitsverhältnisse
 ist an die Anstellungsdauer gemäss Artikel 44 Absatz 1 Buchstabe b anrechenbar.
-Art. 97
-Studiengebühr für ausländische Studierende
+Art. 97 Studiengebühr für ausländische Studierende
 1
 Die Studiengebühr gemäss Artikel 79 Absatz 2 wird erstmals für das Herbstsemester 2023 erhoben.
-Art. 98
-
-Anpassung bestehender Arbeitsverhältnisse der Pädagogischen
+Art. 98 Anpassung bestehender Arbeitsverhältnisse der Pädagogischen
 Hochschule
 1
 Der Schulrat regelt die erforderlichen Anpassungen der bestehenden Arbeitsverhältnisse der Pädagogischen Hochschule an das neue Recht durch Reglement.
-Art. 99
-Aufhebung
+Art. 99 Aufhebung
 1
 Die Verordnung vom 13. April 2005 über die deutschsprachige Pädagogische
-Hochschule (PHV)1) wird aufgehoben.
-Art. 100
-Inkrafttreten
+Hochschule (PHV)11) wird aufgehoben.
+Art. 100 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2023 in Kraft.
 
-Bern, 16. November 2022
+T1 Übergangsbestimmung der Änderung vom 22.05.2024 *
+Art. T1-1 *
+Studiengebühren für ausserkantonale Studierende
+1
+Von ausserkantonalen Studierenden, die ihr Studium vor dem Inkrafttreten
+dieser Änderung aufgenommen haben und deren Wohnsitzkanton keine Studiengebühren gemäss FHV übernimmt, wird die Studiengebühr nach bisherigem Recht erhoben.
 
-1)
+11)
 
 BSG 436.911
 
+436.911
+Bern, 16. November 2022
+
+28
 Im Namen des Regierungsrates
 Die Präsidentin: Häsler
 Der Staatsschreiber: Auer
-
-436.911
-
-28
-
-Änderungstabelle - nach Beschluss
-Beschluss
-16.11.2022
-
-Inkrafttreten
-01.01.2023
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-22-102
 
 29
 
 436.911
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 16.11.2022
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 
 Inkrafttreten
 01.01.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Element
+Erlass
+Art. 24a
+Art. 79 Abs. 1a
+Art. 79 Abs. 2
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 22-102
+24-026
+24-026
+24-026
+24-026
+24-026
+
+436.911
+
+30
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 24a
+Art. 79 Abs. 1a
+Art. 79 Abs. 2
+Titel T1
+Art. T1-1
+
+Beschluss
+16.11.2022
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+
+Inkrafttreten
+01.01.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+22-102
+24-026
+24-026
+24-026
+24-026
+24-026
