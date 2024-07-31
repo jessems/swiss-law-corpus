@@ -1,387 +1,330 @@
 ---
 jurisdiction: "VS"
 number: "413.111"
-title: "Reglement über die Fachmaturität im Berufsfeld \"Soziales\" des Kantons Wallis"
+title: "Reglement über die Fachmaturität im Berufsfeld \"Soziale Arbeit\" des Kantons Wallis"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/99708/fr"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.111/versions/3331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19492"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.111
 
-Règlement
-de la maturité spécialisée option "social" du
-canton du Valais
-du 28.09.2011 (état 01.09.2010)
+Règlement<br>de la maturité spécialisée domaine "travail social" du canton du Valais \*
+
+(RMSSo)
+
+du 28.09.2011 (état 01.08.2024)
 
 Le Conseil d'Etat du canton du Valais
-vu la loi sur l'instruction publique du 4 juillet 1962;
-vu le règlement de la CDIP relatif à la reconnaissance des certificats délivrés par les ecoles de culture générale du 12 juin 2003;
-vu le règlement de l’école de culture générale du 3 juin 2008;
-vu la loi fédérale sur les Hautes écoles spécialisées du 6 octobre 1995, en
-particulier son article 5 dans la teneur du 17 décembre 2004;
-vu les directives d’admission dans le domaine du travail social HES-SO,
-version du 16 octobre 2008;
-vu la reconnaissance par la CDIP des écoles de culture générale du Valais
-du 26 juin 2009;
-sur la proposition du Département de l’éducation, de la culture et du sport
-(ci-après: Département),
-arrête:
 
-1 Généralités
-Art. 1
+vu la loi sur l'instruction publique du 4 juillet 1962 (LIP);
 
-Champ d'application
+vu la loi fédérale sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles du 30 septembre 2011 (LEHE);
 
-Le présent règlement définit les conditions d'admission et de promotion
-dans l’année de maturité spécialisée orientation sociale (ci-après: MS So)
-du canton du Valais.
-1
+vu le règlement de la CDIP concernant la reconnaissance des certificats délivrés par les écoles de culture générale du 25 octobre 2018;
 
-2
+vu le règlement de l’école de culture générale du 15 août 2021;
 
-Il fixe les modalités de l'organisation et du déroulement de l'année.
+vu le règlement d'admission en Bachelor HES-SO du 26 mai 2011;
 
-Dans le présent règlement, toute désignation de personnes, de statut ou
-de fonction s’entend indifféremment au féminin et au masculin.
-3
+vu le règlement d'admission en Bachelor of Arts HES-SO en Travail social du 23 novembre 2021;
 
-* Tableaux des modifications à la fin du document
+vu la reconnaissance par la CDIP des écoles de culture générale du Valais du 29 juin 2021;
 
-1
+sur la proposition du département en charge de la formation, \*
 
-413.111
-Art. 2
+ordonne:[^1]
 
-Définition
+# 1 Généralités
 
-L'année de MS So est une filière de l'enseignement secondaire du
-deuxième degré général.
-1
+###### Art. 1 Champ d'application
 
-Art. 3
+<sup>1</sup> Le présent règlement définit les conditions d'admission et de promotion dans l’année de maturité spécialisée domaine "travail social" (ci-après: MS So) du canton du Valais. \*
 
-Objectifs
+<sup>2</sup> Il fixe les modalités de l'organisation et du déroulement de l'année.
 
-Elle délivre un certificat de maturité spécialisée reconnu par la Conférence
-suisse des directeurs cantonaux de l'instruction publique (CDIP).
-1
+<sup>3</sup> … \*
 
-L’organisation de la MS So repose sur les objectifs fondamentaux suivants:
-2
+###### Art. 2 Définition
 
-a)
-b)
+<sup>1</sup> L'année de MS So est une filière de l'enseignement secondaire du deuxième degré général. \*
 
-permettre aux étudiants d'avoir un accès direct à la HES SO Travail
-social;
-attester des connaissances, des savoir-faire et une aptitude générale
-à accéder à une formation de niveau HES en travail social.
+###### Art. 3 Objectifs
 
-La MS So favorise le développement de la personnalité de l’élève en renforçant ses compétences personnelles et sociales.
-3
+<sup>1</sup> Elle délivre un certificat de maturité spécialisée reconnu par la Conférence suisse des directeurs cantonaux de l'instruction publique (ci-après: CDIP). \*
 
-Art. 4
-1
+<sup>2</sup> L’organisation de la MS So repose sur les objectifs fondamentaux suivants: \*
 
-L'Etat du Valais reconnaît le certificat de MS So relevant:
+- a) \* permettre aux étudiants d'avoir un accès direct à la HES-SO Travail social;
+- b) \* attester des connaissances, des savoir-faire et d'une aptitude générale à accéder à une formation de niveau HES en travail social.
 
-a)
-b)
-c)
-d)
-e)
-2
+<sup>3</sup> La MS So favorise le développement de la personnalité de l’élève en renforçant ses compétences personnelles et sociales. \*
 
-Etablissements reconnus
+###### Art. 4 Etablissements reconnus
 
-de l'Oberwalliser Mittelschule St-Ursula à Brig-Glis;
-de l'Ecole de commerce et de culture générale de Sierre;
-de l'Ecole de commerce et de culture générale de Sion;
-de l'Ecole de commerce et de culture générale de Martigny;
-de l'Ecole de commerce et de culture générale de Monthey.
+<sup>1</sup> L'Etat du Valais reconnaît le certificat de MS So relevant: \*
 
-Cette liste peut être modifiée par le Conseil d'Etat.
+- a) de l'Oberwalliser Mittelschule St-Ursula à Brig-Glis;
+- b) de l'Ecole de commerce et de culture générale de Sierre;
+- c) de l'Ecole de commerce et de culture générale de Sion;
+- d) de l'Ecole de commerce et de culture générale de Martigny;
+- e) de l'Ecole de commerce et de culture générale de Monthey.
 
-2 Admission et organisation de la formation
-Art. 5
-1
+<sup>2</sup> Cette liste peut être modifiée par le Conseil d'Etat.
 
-L’admission à la MS So est conditionnée par:
+# 2 Admission et organisation de la formation
 
-a)
-b)
+###### Art. 5 Admission
 
-2
+<sup>1</sup> L’admission à la MS So est conditionnée par: \*
 
-Admission
+- a) \* l'obtention du certificat de culture générale domaine "travail social";
+- b) \* la validation par l'ECG de 8 semaines de stages pratiques préalables;
+- c) \* l'obtention d'un contrat de stage de 24 semaines au moins dans le domaine social.
 
-l'obtention du certificat de culture générale en option "social";
-la validation par l'ECG de douze semaines de stages pratiques préalables;
+###### Art. 6 Contenu de la formation
 
-413.111
-c)
+<sup>1</sup> La MS So comprend: \*
 
-l'obtention d'un contrat de stage de 20 semaines au moins dans le
-domaine social.
+- a) \* le certificat ECG, domaine "travail social";
+- b) des stages pratiques;
+- c) \* un travail de maturité spécialisée en lien avec le domaine social.
 
-Art. 6
-1
+###### Art. 7 Organisation de la formation
 
-Contenu de la formation
+<sup>1</sup> Les stages pratiques comprennent 40 semaines de stage dont au minimum:
 
-La MS So comprend:
+- a) \* 8 semaines de stages spécifiques ou non préalables à l'inscription en MS So dont 6 semaines, en principe consécutives, après l'obtention du certificat de culture générale;
+- b) \* 24 semaines de stage dans le champ social placées sous la responsabilité de l'ECG;
+- c) \* 8 semaines d'expériences professionnelles spécifiques ou non, réalisées avant ou après l'entrée en MS So et attestées par l'employeur.
 
-a)
-b)
-c)
+<sup>2</sup> Le travail de maturité spécialisée est réalisé dans le domaine social. Il est présenté sous la forme d’un rapport attestant de la capacité du candidat à mener une réflexion personnelle approfondie sur le stage spécifique effectué. Il doit consister en un document écrit et être défendu oralement. \*
 
-le certificat ECG, option "social";
-des stages pratiques;
-un travail de maturité en lien avec le domaine social.
+<sup>3</sup> Les modalités d’organisation des stages et du travail de maturité sont précisées dans les directives du département en charge de la formation (ci-après: le Département) relatives à l’organisation de la MS So. \*
 
-Art. 7
+###### Art. 7a \* Mention bilingue
 
-Organisation de la formation
+<sup>1</sup> L’admission à la filière bilingue de la MS So est soumise à l'une des conditions non-cumulatives suivantes:
 
-Les stages pratiques comprennent 40 semaines de stage dont au minimum:
-1
+- a) l’obtention d’un certificat ECG bilingue français-allemand ou allemand-français domaine "travail social";
+- b) l’obtention d’un certificat ECG bilingue français-anglais domaine "travail social", ou
+- c) l’obtention d’un certificat de langue reconnu de niveau B2 dans la langue d’immersion.
 
-a)
+<sup>2</sup> Pour obtenir une MS So mention bilingue, l’étudiant doit attester au moins de 200 heures d’activités dans la langue d’immersion.
 
-b)
-c)
+<sup>3</sup> Peuvent entrer dans le calcul des 200 heures prévues à l'alinéa 2 du présent article:
 
-douze semaines de stages spécifiques ou non préalables à l'inscription en MS So dont six, en principe consécutives, après l'obtention du
-certificat de culture générale;
-20 semaines de stage dans le champ social placées sous la responsabilité de l'ECG;
-huit semaines d'expériences professionnelles spécifiques ou non, réalisées avant ou après l'entrée en MS So et attestées par l'employeur.
+- a) le travail de maturité spécialisée compte pour 100 heures d’activité dans la langue d’immersion à condition d’être rédigé et défendu oralement dans cette langue ou pour 20 heures s'il est rédigé dans la langue première, mais présenté oralement dans la langue d’immersion;
+- b) la réalisation du stage spécifique lié au domaine professionnel dans la langue d'immersion (24 semaines). Le temps effectif de travail dans la langue d’immersion peut être comptabilisé;
+- c) la réalisation d’une expérience professionnelle spécifique ou non dans la langue d’immersion. Le temps effectif de travail, attesté par l’employeur, dans la langue d’immersion peut être comptabilisé.
 
-Le travail de maturité est réalisé dans le domaine social. Il est présenté
-sous la forme d’un rapport attestant de la capacité du candidat à mener
-une réflexion personnelle approfondie sur le stage spécifique effectué. Il
-doit consister en un document écrit et être défendu oralement.
-2
+<sup>4</sup> Dans les activités concernées par l'enseignement par immersion, le niveau des objectifs et du contenu de la formation ainsi que celui des critères d'évaluation est maintenu.
 
-Les modalités d’organisation des stages et du travail de maturité sont précisées dans les directives relatives à l’organisation de la MS So.
-3
+# 3 Certification
 
-3 Certification
-Art. 8
+###### Art. 8 Validation de la formation
 
-Validation de la formation
+<sup>1</sup> Les stages pratiques spécifiques de 24 semaines ou plus sont validés par l’ECG, en collaboration avec la HES filière travail social et l’établissement où a lieu le stage. \*
 
-Les stages pratiques spécifiques de 20 semaines ou plus sont validés par
-l’ECG, en collaboration avec la HES filière travail social et l’établissement
-où a lieu le stage.
-1
+<sup>2</sup> Le travail de maturité spécialisée est validé par l’ECG, en collaboration avec la HES filière travail social. \*
 
-Le travail de maturité est validé par l’ECG, en collaboration avec la HES
-filière travail social.
-2
+<sup>3</sup> Les modalités de validation des stages pratiques et du travail de maturité sont précisées dans les directives du département relatives à l’organisation de la MS So. \*
 
-3
+###### Art. 9 Obtention du titre
 
-413.111
-Les modalités de validation des stages pratiques et du travail de maturité
-sont précisées dans les directives relatives à l’organisation de la MS So.
-3
+<sup>1</sup> La MS So est obtenue si le stage spécifique a été validé et si le travail de maturité spécialisée exécuté, rendu dans les délais et défendu oralement, a obtenu au moins la mention "suffisant". \*
 
-Art. 9
+###### Art. 10 Inscription à la soutenance du travail de maturité spécialisée \*
 
-Obtention du titre
+<sup>1</sup> Les candidats doivent déposer auprès de la direction de leur école, conformément aux directives du département:
 
-La MS So est obtenue si le stage spécifique a été validé et si le travail de
-maturité spécialisée exécuté, rendu dans les délais et défendu oralement, a
-obtenu au moins la mention "suffisant".
-1
+- a) \* une demande écrite d'admission selon le formulaire d'inscription officielle;
+- b) \* une attestation du paiement de la finance d'inscription.
 
-Art. 10
+###### Art. 11 Fraude ou plagiat dans le cadre du travail de maturité spécialisée
 
-Inscription à la soutenance du travail de maturité
+<sup>1</sup> Toute fraude ou plagiat est passible d’une sanction qui va de l’échec à la session de MS So à la perte de tout droit à la maturité spécialisée. \*
 
-Les candidats doivent déposer auprès de la direction de leur école,
-conformément aux directives du département:
-1
+###### Art. 12 Présence de tiers
 
-a)
-b)
+<sup>1</sup> Seuls sont admis à assister à la soutenance du travail de maturité, le répondant ECG, l'expert, le répondant de l’établissement de stage, le directeur de l'établissement, l'inspecteur, les délégués du département et de la CDIP.
 
-une demande écrite d'admission selon formulaire d'inscription officielle;
-une attestation de paiement de la finance d'inscription.
+###### Art. 13 Cas d'échec
 
-Art. 11
+<sup>1</sup> En cas de non validation du stage spécifique, celui-ci doit être refait.
 
-Fraude ou plagiat dans le cadre du travail de maturité spécialisée
+<sup>2</sup> En cas d’échec au travail de maturité spécialisée, celui-ci doit être refait dans le cadre d’un nouveau stage de 24 semaines effectives au minimum. \*
 
-Toute fraude est passible d’une sanction qui va de l’échec à la session de
-MS So à la perte de tout droit à la maturité spécialisée.
-1
+<sup>3</sup> Dans les deux cas ci-dessus, un deuxième échec est un échec définitif à la MS So. \*
 
-Art. 12
+###### Art. 14 Indications figurant sur le certificat
 
-Présence de tiers
+<sup>1</sup> Le certificat de MS So, délivré par le département, porte les indications suivantes: \*
 
-Seuls sont admis à assister à la soutenance du travail de maturité, le répondant ECG, l'expert, le répondant de l’établissement de stage, le directeur de l'établissement, l'inspecteur, les délégués du département et de la
-CDIP.
-1
+- a) \* la dénomination de l'école et du canton;
+- b) la mention de l'option choisie;
+- c) les données personnelles du titulaire du certificat;
+- d) \* la mention indiquant que le certificat de maturité spécialisée est reconnu à l'échelon national;
+- d<sup>bis</sup>) \* le nom du domaine professionnel choisi;
+- e) \* la validation et l'appréciation des disciplines de formation générale;
+- e<sup>bis</sup>) \* la validation et l'appréciation des disciplines en relation avec le domaine professionnel;
+- f) \* la validation du sujet et l'appréciation du travail personnel;
+- g) \* le sujet et l'appréciation du travail de maturité spécialisée;
+- h) la validation des stages pratiques;
+- h<sup>bis</sup>) \* la validation et l'appréciation des prestations complémentaires;
+- i) \* la signature de la direction de l'école et du département;
+- j) le lieu et la date.
 
-Art. 13
-1
+# 4 Procédure de recours
 
-Cas d'échec
+###### Art. 15 Procédure
 
-En cas de non validation du stage spécifique, celui-ci doit être refait.
+<sup>1</sup> Les décisions prises en application du présent règlement sont soumises aux dispositions de la loi sur la procédure et la juridiction administratives (LPJA). \*
 
-En cas d’échec au travail de maturité, celui-ci doit être refait dans le cadre
-d’un nouveau stage de 20 semaines effectives au minimum.
-2
+###### Art. 16 Recours
 
-Dans les deux cas ci-dessus, un deuxième échec est un échec définitif à
-la MS So.
-3
+<sup>1</sup> Les décisions du département sont susceptibles de recours au Conseil d'Etat dans les 30 jours ou, s’il s’agit d’une décision incidente (art. 41 al. 2 et 42 LPJA), dans les 10 jours dès sa notification. \*
 
-4
+<sup>2</sup> Peuvent notamment faire l'objet de recours les décisions concernant:
 
-413.111
-Art. 14
-
-Indications figurant sur le certificat
-
-Le certificat de MS So, délivré par le Département, porte les indications
-suivantes:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-la dénomination de l'école et du canton où l'école a son siège;
-la mention de l'option choisie;
-les données personnelles du titulaire du certificat;
-la mention de la reconnaissance à l'échelon national du certificat de
-MS So;
-les notes obtenues dans les branches du certificat ECG;
-le sujet et l'appréciation du travail personnel;
-le sujet et l'appréciation du travail de maturité;
-la validation des stages pratiques;
-la signature de la direction de l'école et de l'instance cantonale compétente;
-le lieu et la date.
-
-4 Procédure de recours
-Art. 15
-
-Procédure
-
-Les décisions prises en application du présent règlement sont soumises
-aux dispositions de la loi sur la procédure et la juridiction administratives du
-6 octobre 1976 (LPJA).
-1
-
-Art. 16
-
-Recours
-
-Les décisions du Département sont susceptibles de recours au Conseil
-d'Etat dans les 30 jours ou, s’il s’agit d’une décision incidente (art. 41 al. 2
-et 42 LPJA), dans les dix jours dès sa notification.
-1
-
-2
-
-Peuvent notamment faire l'objet de recours les décisions concernant:
-
-a)
-b)
-c)
-
-les sanctions en cas de fraude;
-le refus de délivrer la maturité (échec);
-la non validation du stage spécifique.
-
-5
-
-413.111
-5 Dispositions finales
-Art. 17
-
-Cas non prévus
-
-Au surplus, les élèves sont soumis aux dispositions du règlement général
-concernant les établissements de l'enseignement secondaire du deuxième
-degré du 17 décembre 2003 ainsi qu'aux dispositions du Département.
-1
-
-2
-
-Tous les cas non prévus sont du ressort du Département.
-
-Art. 18
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur avec effet rétroactif au début de
-l'année scolaire 2010-2011.
-1
-
-6
-
-413.111
-
-Tableau des modifications par date de décision
-Décision
-28.09.2011
-
-Entrée en
-vigueur
-01.09.2010
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 46/2011
-
-7
-
-413.111
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-28.09.2011
-
-8
-
-Entrée en
-vigueur
-01.09.2010
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 46/2011
+- a) \* les sanctions en cas de fraude;
+- b) le refus de délivrer la maturité (échec);
+- c) la non validation du stage spécifique.
+
+# 5 Dispositions finales
+
+###### Art. 17 Cas non prévus
+
+<sup>1</sup> Au surplus, les élèves sont soumis aux dispositions du règlement général concernant les établissements de l'enseignement secondaire du deuxième degré ainsi qu'aux dispositions du département. \*
+
+<sup>2</sup> Tous les cas non prévus sont du ressort du département. \*
+
+###### Art. 18 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur avec effet rétroactif au début de l'année scolaire 2010-2011.
+
+# T1 Disposition transitoire de la modification du 19 juin 2024 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les élèves ayant commencé leurs études avant l'année scolaire 2024/2025 et ayant redoublé leur année de maturité spécialisée sont soumis au présent règlement dans sa teneur au 1<sup>er</sup> août 2024 pour la suite de leur cursus.
+
+RCV BO/Abl. 46/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 28.09.2011 | 01.09.2010 | Acte législatif | première version | BO/Abl. 46/2011 |
+| 19.06.2024 | 01.08.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Préambule | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 1 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 1 al. 3 | abrogé | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 2 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 al. 2 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 al. 2, a) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 al. 2, b) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 al. 3 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 4 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 al. 1, a) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 al. 1, b) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 al. 1, c) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 6 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 6 al. 1, a) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 6 al. 1, c) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 al. 1, a) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 al. 1, b) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 al. 1, c) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 al. 2 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 al. 3 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7a | introduit | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 8 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 8 al. 2 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 8 al. 3 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 9 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 10 | titre modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 10 al. 1, a) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 10 al. 1, b) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 11 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 13 al. 2 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 13 al. 3 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, a) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, d) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, d<sup>bis</sup>) | introduit | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, e) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, e<sup>bis</sup>) | introduit | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, f) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, g) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, h<sup>bis</sup>) | introduit | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 al. 1, i) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 15 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 16 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 16 al. 2, a) | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 17 al. 1 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 17 al. 2 | modifié | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Titre T1 | introduit | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. T1-1 | introduit | RO/AGS 2024-072 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 28.09.2011 | 01.09.2010 | première version | BO/Abl. 46/2011 |
+| Titre de l'acte législatif | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Préambule | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 1 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 1 al. 3 | 19.06.2024 | 01.08.2024 | abrogé | RO/AGS 2024-072 |
+| Art. 2 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 3 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 3 al. 2 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 3 al. 2, a) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 3 al. 2, b) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 3 al. 3 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 4 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 5 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 5 al. 1, a) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 5 al. 1, b) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 5 al. 1, c) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 6 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 6 al. 1, a) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 6 al. 1, c) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 7 al. 1, a) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 7 al. 1, b) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 7 al. 1, c) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 7 al. 2 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 7 al. 3 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 7a | 19.06.2024 | 01.08.2024 | introduit | RO/AGS 2024-072 |
+| Art. 8 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 8 al. 2 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 8 al. 3 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 9 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 10 | 19.06.2024 | 01.08.2024 | titre modifié | RO/AGS 2024-072 |
+| Art. 10 al. 1, a) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 10 al. 1, b) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 11 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 13 al. 2 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 13 al. 3 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 14 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 14 al. 1, a) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 14 al. 1, d) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 14 al. 1, d<sup>bis</sup>) | 19.06.2024 | 01.08.2024 | introduit | RO/AGS 2024-072 |
+| Art. 14 al. 1, e) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 14 al. 1, e<sup>bis</sup>) | 19.06.2024 | 01.08.2024 | introduit | RO/AGS 2024-072 |
+| Art. 14 al. 1, f) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 14 al. 1, g) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 14 al. 1, h<sup>bis</sup>) | 19.06.2024 | 01.08.2024 | introduit | RO/AGS 2024-072 |
+| Art. 14 al. 1, i) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 15 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 16 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 16 al. 2, a) | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 17 al. 1 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Art. 17 al. 2 | 19.06.2024 | 01.08.2024 | modifié | RO/AGS 2024-072 |
+| Titre T1 | 19.06.2024 | 01.08.2024 | introduit | RO/AGS 2024-072 |
+| Art. T1-1 | 19.06.2024 | 01.08.2024 | introduit | RO/AGS 2024-072 |
+
+[^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

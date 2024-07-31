@@ -1,375 +1,328 @@
 ---
 jurisdiction: "VS"
 number: "413.111"
-title: "Reglement über die Fachmaturität im Berufsfeld \"Soziales\" des Kantons Wallis"
+title: "Reglement über die Fachmaturität im Berufsfeld \"Soziale Arbeit\" des Kantons Wallis"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/99708/de"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.111/versions/3331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19492"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.111
 
-Reglement
-über die Fachmaturität im Berufsfeld
-"Soziales" des Kantons Wallis
-vom 28.09.2011 (Stand 01.09.2010)
+Reglement<br>über die Fachmaturität im Berufsfeld "Soziale Arbeit" des Kantons Wallis \*
+
+(RFMSA)
+
+vom 28.09.2011 (Stand 01.08.2024)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
-1962;
-eingesehen das Reglement der EDK über die Anerkennung der Abschlüsse
-von Fachmittelschulen vom 12. Juni 2003;
-eingesehen das Reglement über die Fachmittelschulen vom 3. Juni 2008;
-eingesehen das Bundesgesetz über die Fachhochschulen vom 6. Oktober
-1995, insbesondere Artikel 5 in seinem Wortlaut vom 17. Dezember 2004;
-eingesehen die Zulassungsweisungen im Bereich Sozialer Arbeit an der
-HES-SO in der Version vom 16. Oktober 2008;
-eingesehen die Anerkennung von Seiten der EDK der Fachmittelschulen
-des Kantons Wallis vom 26. Juni 2009;
-auf Antrag des Departements für Erziehung, Kultur und Sport (nachfolgend:
-Departement),
-beschliesst:
 
-1 Allgemeines
-Art. 1
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
 
-Geltungsbereich
+eingesehen das Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich vom 30. September 2011 (HFKG);
 
-Das vorliegende Reglement legt die Zulassungs- und Promotionsbestimmungen für die Fachmaturität im Berufsfeld Soziales (nachfolgend: FM So)
-des Kantons Wallis fest.
-1
+eingesehen das Reglement der EDK über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018;
 
-Es enthält die Bestimmungen für die Organisation und den Ablauf des
-Jahres.
-2
+eingesehen das Reglement über die Zulassung zu den Bachelorstudiengängen der HES-SO vom 26. Mai 2011;
 
-Jede Bezeichnung der Person oder der Funktion gilt im vorliegenden Reglement unterschiedslos für Mann und Frau.
-3
+eingesehen das Reglement für den Studiengang Bachelor of Arts HES-SO in Sozialer Arbeit vom 23. November 2021;
 
-* Änderungstabellen am Schluss des Erlasses
+eingesehen die Anerkennung von Seiten der EDK der Fachmittelschulen des Kantons Wallis vom 29. Juni 2021;
 
-1
+auf Antrag des für die Bildung zuständigen Departements, \*
 
-413.111
-Art. 2
+verordnet: [^1]:
 
-Definitionen
+# 1 Allgemeines
 
-Das Jahr FM So ist eine Studienrichtung des allgemeinen Mittelschulunterrichts.
-1
+###### Art. 1 Geltungsbereich
 
-Art. 3
+<sup>1</sup> Das vorliegende Reglement legt die Zulassungs- und Promotionsbestimmungen für die Fachmaturität im Berufsfeld "Soziale Arbeit" (nachfolgend: FM SA) des Kantons Wallis fest. \*
 
-Ziele
+<sup>2</sup> Es enthält die Bestimmungen für die Organisation und den Ablauf des Jahres.
 
-Nach Abschluss des Jahres wird eine von der Erziehungsdirektorenkonferenz (EDK) anerkannte Fachmaturität ausgestellt.
-1
+<sup>3</sup> … \*
 
-2
+###### Art. 2 Definitionen
 
-Die Organisation der FM So stützt sich auf folgende grundlegenden Ziele:
+<sup>1</sup> Das Jahr FM SA ist eine Studienrichtung des allgemeinen Mittelschulunterrichts. \*
 
-a)
-b)
+###### Art. 3 Ziele
 
-den Studierenden soll der direkte Zugang zum Studiengang Soziale
-Arbeit an der HES SO ermöglicht werden;
-die Kenntnisse, das Know-how und die nötige Allgemeinbildung für
-den Zugang zu einem Fachhochschulstudium in Sozialer Arbeit sollen
-so attestiert werden.
+<sup>1</sup> Nach Abschluss des Jahres wird eine von der Erziehungsdirektorenkonferenz (nachfolgend: EDK) anerkannte Fachmaturität ausgestellt. \*
 
-Die FM So lässt der Persönlichkeitsbildung besondere Aufmerksamkeit
-zukommen, indem sie die Selbst- und Sozialkompetenzen der Schüler
-stärkt.
-3
+<sup>2</sup> Die Organisation der FM SA stützt sich auf folgende grundlegenden Ziele: \*
 
-Art. 4
+- a) \* den Schülern soll der direkte Zugang zum Studiengang Soziale Arbeit an der HES-SO ermöglicht werden;
+- b) \* die Kenntnisse, die Fertigkeiten und die nötige Allgemeinbildung für den Zugang zu einem Fachhochschulstudium in Sozialer Arbeit sollen attestiert werden.
 
-Anerkannte Schulen
+<sup>3</sup> Die FM SA lässt der Persönlichkeitsbildung besondere Aufmerksamkeit zukommen, indem sie die Selbst- und Sozialkompetenzen der Schüler stärkt. \*
 
-Der Staat Wallis erkennt die Fachmaturitäten FM So folgender Schulen
-an:
-1
+###### Art. 4 Anerkannte Schulen
 
-a)
-b)
-c)
-d)
-e)
-2
+<sup>1</sup> Der Staat Wallis erkennt die Fachmaturitäten FM SA folgender Schulen an: \*
 
-Oberwalliser Mittelschule St. Ursula, Brig-Glis;
-Fach- und Handelsmittelschule Siders;
-Fach- und Handelsmittelschule Sitten;
-Fach- und Handelsmittelschule Martinach;
-Fach- und Handelsmittelschule Monthey.
+- a) Oberwalliser Mittelschule St. Ursula, Brig-Glis;
+- b) Fach- und Handelsmittelschule Siders;
+- c) Fach- und Handelsmittelschule Sitten;
+- d) Fach- und Handelsmittelschule Martinach;
+- e) Fach- und Handelsmittelschule Monthey.
 
-Dieses Verzeichnis kann durch den Staatsrat abgeändert werden.
+<sup>2</sup> Dieses Verzeichnis kann durch den Staatsrat abgeändert werden.
 
-2 Zulassung und Organisation der Ausbildung
-Art. 5
-1
+# 2 Zulassung und Organisation der Ausbildung
 
-Die Zulassung zur FM So ist geknüpft an:
+###### Art. 5 Zulassung
 
-a)
+<sup>1</sup> Die Zulassung zur FM SA ist geknüpft an: \*
 
-2
+- a) \* den Erwerb des Fachmittelschulausweises im Berufsfeld "Soziale Arbeit";
+- b) \* die Validierung eines abgeschlossenen achtwöchigen Praktikums durch die FMS;
+- c) \* den Erwerb eines Vertrags für ein Praktikum von mindestens 24 Wochen im sozialen Bereich.
 
-Zulassung
+###### Art. 6 Inhalt der Ausbildung
 
-den Erwerb des Fachmittelschulausweises mit dem Schwerpunkt "Soziales";
+<sup>1</sup> Die FM SA beinhaltet: \*
 
-413.111
-b)
-c)
+- a) \* Fachmaturitätsausweis im Berufsfeld "Soziale Arbeit";
+- b) Praktika;
+- c) \* Fachmaturitätsarbeit mit Bezug zum sozialen Bereich.
 
-die Validierung eines abgeschlossenen zwölfwöchigen Praktikums
-durch die FMS;
-den Erwerb eines Vertrags für ein Praktikum von mindestens 20 Wochen im sozialen Bereich.
+###### Art. 7 Organisation der Ausbildung
 
-Art. 6
-1
+<sup>1</sup> Die praktische Ausbildung umfasst 40 Wochen Praktika, davon mindestens:
 
-Inhalt der Ausbildung
+- a) \* 8 Wochen berufsspezifisches oder unspezifisches Praktikum, das nach Erwerb des Fachmittelschulausweises und vor der Anmeldung zur FM SA absolviert werden muss, davon grundsätzlich sechs 6 Wochen aufeinanderfolgend;
+- b) \* 24 Wochen Praktikum in einem sozialen Bereich, welches unter der Leitung der FMS vermittelt wird;
+- c) \* 8 Wochen berufsspezifisches oder unspezifische Praktikum, das vor oder nach Beginn der FM SA absolviert und vom Arbeitgeber bestätigt werden muss.
 
-Die FM So beinhaltet:
+<sup>2</sup> Die Fachmaturitätsarbeit wird im Bereich Soziales gewählt. Die Arbeit wird als Bericht präsentiert und soll die Fähigkeiten des Kandidaten unter Beweis stellen, grundlegende persönliche Überlegungen zum absolvierten spezifischen Praktikum zu formulieren. Die Arbeit muss schriftlich eingereicht und mündlich verteidigt werden. \*
 
-a)
-b)
-c)
+<sup>3</sup> Die Bestimmungen über die Organisation der Praktika und der Fachmaturitätsarbeit werden in den Weisungen des für die Bildung zuständigen Departements (nachfolgend: Departement) über die Organisation der FM SA detailliert festgehalten. \*
 
-Fachmaturitätsausweis, Berufsfeld "Soziales";
-Praktika;
-Fachmaturitätsarbeit mit Bezug zum sozialen Bereich.
+###### Art. 7a \* Zweisprachige Ausbildung
 
-Art. 7
+<sup>1</sup> Die Zulassung zum zweisprachigen Bildungsgang der FM SA untersteht einer der folgenden nicht kumulativen Bedingungen:
 
-Organisation der Ausbildung
+- a) Erwerb eines zweisprachigen Fachmaturitätsausweises Französisch-Deutsch oder Deutsch-Französisch im Berufsfeld "Soziale Arbeit";
+- b) Erwerb eines zweisprachigen Fachmaturitätsausweises Französisch-Englisch im Berufsfeld "Soziale Arbeit", oder
+- c) Erwerb eines anerkannten Sprachzertifikats auf Niveau B2 in der Immersionssprache.
 
-Die praktische Ausbildung umfasst 40 Wochen Praktika, davon mindestens:
-1
+<sup>2</sup> Um eine zweisprachige FM SA zu erlangen, muss der Schüler mindestens 200 Stunden Aktivitäten in der Immersionssprache nachweisen können.
 
-a)
+<sup>3</sup> In die Berechnung der in Absatz 2 dieses Artikels vorgesehenen 200 Stunden können einfliessen:
 
-b)
-c)
+- a) für die Fachmaturitätsarbeit werden 100 Stunden in der Immersionssprache angerechnet, falls diese in der Immersionssprache verfasst und mündlich in dieser Sprache verteidigt wird oder 20 Stunden, falls sie in der Erstsprache verfasst, aber mündlich in der Immersionssprache präsentiert wird;
+- b) das berufsspezifische Praktikum in der Immersionssprache (24 Wochen). Angerechnet werden kann die effektive Arbeitszeit in der Immersionssprache;
+- c) eine spezifische oder nicht spezifische Berufserfahrung in der Immersionssprache. Angerechnet werden kann die vom Arbeitgeber bestätigte effektive Arbeitszeit in der Immersionssprache.
 
-zwölf Wochen berufsspezifisches oder unspezifisches Praktikum, das
-nach Erwerb des Fachmittelschulausweises und vor der Anmeldung
-zur FM So absolviert werden muss, davon grundsätzlich sechs Wochen aufeinanderfolgend;
-20 Wochen Praktikum in einem sozialen Bereich, welches unter der
-Leitung der FMS vermittelt wird;
-acht Wochen berufsspezifisches oder unspezifische Praktikum, das
-vor oder nach Beginn der FM So absolviert und vom Arbeitgeber bestätigt werden muss.
+<sup>4</sup> Bei den vom Immersionsunterricht betroffenen Aktivitäten wird das Niveau der Ziele und des Inhalts der Ausbildung sowie jenes der Bewertungskriterien beibehalten.
 
-Die Fachmaturitätsarbeit wird im Bereich Soziales gewählt. Die Arbeit wird
-als Bericht präsentiert und soll die Fähigkeiten des Kandidaten unter Beweis stellen, grundlegende persönliche Überlegungen zum absolvierten
-spezifischen Praktikum zu formulieren. Die Arbeit muss schriftlich eingereicht und mündlich verteidigt werden.
-2
+# 3 Fachmaturität
 
-Die Bestimmungen über die Organisation der Praktika und der Fachmaturitätsarbeit werden in den Weisungen über die Organisation der FM So detailliert festgehalten.
-3
+###### Art. 8 Validierung der Ausbildung
 
-3
+<sup>1</sup> Die berufsspezifischen Praktika von 24 Wochen oder mehr werden von der FMS, in Zusammenarbeit mit der Fachhochschule (FH) Studiengang Soziale Arbeit und der Einrichtung, die das Praktikum anbietet, validiert. \*
 
-413.111
-3 Fachmaturität
-Art. 8
+<sup>2</sup> Die Fachmaturitätsarbeit wird von der FMS, in Zusammenarbeit mit der FH Studiengang Soziale Arbeit, validiert. \*
 
-Validierung der Ausbildung
+<sup>3</sup> Die Bestimmungen für die Bestätigung und Beurteilung der Praktika und der Fachmaturitätsarbeit werden in den Weisungen des Departements über die Organisation der FM SA detailliert festgehalten. \*
 
-Die berufsspezifischen Praktika von 20 Wochen oder mehr werden von
-der FMS, in Zusammenarbeit mit der Fachhochschule (FH) Studiengang
-Soziale Arbeit und der Einrichtung, die das Praktikum anbietet, validiert.
-1
+###### Art. 9 Erhalt des Ausweises
 
-Die Fachmaturitätsarbeit wird von der FMS, in Zusammenarbeit mit der
-FH Studiengang Soziale Arbeit, validiert.
-2
+<sup>1</sup> Die FM SA wird erteilt, wenn das berufsspezifische Praktikum validiert und die Fachmaturitätsarbeit verfasst, fristgerecht eingereicht und mündlich verteidigt wurde und dabei mindestens die Beurteilung "genügend" erzielt wurde. \*
 
-Die Bestimmungen für die Validierung der Praktika und der Fachmaturitätsarbeit werden in den Weisungen über die Organisation der FM So detailliert festgehalten.
-3
+###### Art. 10 Anmeldung für die Verteidigung der Fachmaturitätsarbeit \*
 
-Art. 9
+<sup>1</sup> Die Kandidaten müssen entsprechend den internen Weisungen des Departements bei ihrer Schulleitung hinterlegen:
 
-Erhalt des Ausweises
+- a) \* ein schriftliches Gesuch um Zulassung gemäss offiziellem Anmeldeformular;
+- b) \* eine Bestätigung, dass die Einschreibegebühr bezahlt wurde.
 
-Die FM So wird erteilt, wenn das berufsspezifische Praktikum validiert und
-die Fachmaturitätsarbeit verfasst, fristgerecht eingereicht und mündlich verteidigt wurde und dabei mindestens die Beurteilung "genügend" erzielt wurde.
-1
+###### Art. 11 Betrug oder Plagiat bei der Fachmaturitätsarbeit
 
-Art. 10
+<sup>1</sup> Jeglicher Betrug bzw. jegliches Plagiat wird sanktioniert und kann das Nichtbestehen der FM SA oder gar den Verlust des Anspruchs auf den Erwerb einer Fachmaturität zur Folge haben. \*
 
-Anmeldung für die Verteidigung der Fachmaturitätsarbeit
+###### Art. 12 Anwesenheit von Drittpersonen
 
-Die Kandidaten müssen entsprechend den internen Weisungen des Departements bei ihrer Schulleitung hinterlegen:
-1
+<sup>1</sup> Bei der Verteidigung der Fachmaturitätsarbeit dürfen anwesend sein: Betreuer der FMS, Experte, Betreuer des Praktikumsplatzes, Schuldirektor, Inspektor, Vertreter des Departements und der EDK.
 
-a)
-b)
+###### Art. 13 Misserfolg
 
-ein schriftliches Gesuch um Zulassung gemäss dem offiziellen Anmeldeformular;
-eine Bestätigung, dass die Einschreibegebühr bezahlt wurde.
+<sup>1</sup> Wird das berufsspezifische Praktikum nicht validiert, muss es wiederholt werden.
 
-Art. 11
+<sup>2</sup> Besteht der Kandidat die Fachmaturitätsarbeit nicht, muss diese im Rahmen eines weiteren Praktikums von mindestens 24 Wochen neu verfasst werden. \*
 
-Betrug oder Plagiat bei der Fachmaturitätsarbeit
+<sup>3</sup> Bei beiden oben genannten Fällen führt ein zweiter Misserfolg zum definitiven Nichtbestehen der FM SA. \*
 
-Jeglicher Betrug wird sanktioniert und kann das Nichtbestehen der FM So
-oder gar den Verlust des Anspruchs auf den Erwerb einer Fachmaturität zur
-Konsequenz haben.
-1
+###### Art. 14 Angaben auf dem Fachmaturitätsausweis
 
-Art. 12
+<sup>1</sup> Die durch das Departement ausgehändigte Fachmaturität SA beinhaltet folgende Angaben: \*
 
-Anwesenheit von Drittpersonen
+- a) \* Name der Schule und des Kantons;
+- b) gewähltes Berufsfeld;
+- c) persönliche Angaben des Inhabers des Fachmaturitätsausweises;
+- d) \* Angabe, gemäss welcher der Fachmaturitätsabschluss in der ganzen Schweiz anerkannt ist;
+- d<sup>bis</sup>) \* Name des Berufsfeldes;
+- e) \* Bestätigung und Bewertung der allgemeinbildenden Fächer;
+- e<sup>bis</sup>) \* Bestätigung und Bewertung der berufsfeldbezogenen Fächer;
+- f) \* Bestätigung des Themas und Bewertung der persönlichen Arbeit;
+- g) \* das Thema und die Bewertung der Fachmaturitätsarbeit;
+- h) Validierung der Praktika;
+- h<sup>bis</sup>) \* Bestätigung und Beurteilung der Zusatzleistungen;
+- i) \* Unterschrift der Schuldirektion und des Departements;
+- j) Ort und Datum.
 
-Bei der Verteidigung der Fachmaturitätsarbeit dürfen anwesend sein:
-Betreuer der FMS, Experte, Betreuer des Praktikumsplatzes, Schuldirektor,
-Inspektor, Vertreter des Departements und der EDK.
-1
+# 4 Beschwerdeverfahren
 
-4
+###### Art. 15 Verfahren
 
-413.111
-Art. 13
+<sup>1</sup> Die bei der Anwendung dieses Reglements gefällten Entscheide sind den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) unterworfen. \*
 
-Misserfolg
+###### Art. 16 Beschwerde
 
-Wird das berufsspezifische Praktikum nicht validiert, muss es wiederholt
-werden.
-1
+<sup>1</sup> Gegen die Entscheide des Departements kann innert 30 Tagen nach deren Bekanntgabe oder, falls es sich um eine Zwischenverfügung handelt (Art. 41 Abs. 2 und 42 VVRG), innert 10 Tagen beim Staatsrat Beschwerde erhoben werden. \*
 
-Besteht der Kandidat die Fachmaturitätsarbeit nicht, muss diese im Rahmen eines weiteren Praktikums von mindestens 20 Wochen neu verfasst
-werden.
-2
+<sup>2</sup> Gegenstand einer Beschwerde können vor allem Entscheide sein über:
 
-Bei beiden oben genannten Fällen führt ein zweiter Misserfolg zum definitiven Nichtbestehen der FM So.
-3
-
-Art. 14
-
-Angaben auf dem Fachmaturitätsausweis
-
-Die durch das Departement ausgehändigte Fachmaturität FM So beinhaltet folgende Angaben:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-Name der Schule und des Kantons, in dem die Schule ihren Standort
-hat;
-gewähltes Berufsfeld;
-persönliche Angaben des Inhabers des Fachmaturitätsausweises;
-Angabe, gemäss welcher die Fachmaturität FM So in der ganzen
-Schweiz anerkannt ist;
-Noten der FMS-Fächer,
-Thema und Bewertung der persönlichen Arbeit;
-Thema und Bewertung der Fachmaturitätsarbeit;
-Validierung der Praktika;
-Unterschrift der Schuldirektion und der zuständigen kantonalen Behörde;
-Ort und Datum.
-
-4 Beschwerdeverfahren
-Art. 15
-
-Verfahren
-
-Die bei der Anwendung dieses Reglements gefällten Entscheide sind den
-Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG) unterworfen.
-1
-
-5
-
-413.111
-Art. 16
-
-Beschwerde
-
-Gegen die Entscheide des Departements kann innert 30 Tagen nach deren Bekanntgabe oder, falls es sich um eine Zwischenverfügung handelt
-(Art. 41 Abs. 2 und Art. 42 VVRG), innert zehn Tagen beim Staatsrat Be schwerde erhoben werden.
-1
-
-2
-
-Gegenstand einer Beschwerde können vor allem Entscheide sein über:
-
-a)
-b)
-c)
-
-die Strafmassnahmen im Falle eines Betruges;
-die Verweigerung des Fachmaturitätsausweises (Misserfolg);
-die Nichtvalidierung des berufsspezifischen Praktikums.
-
-5 Schlussbestimmungen
-Art. 17
-
-Nicht vorgesehene Fälle
-
-Die Schüler sind zusätzlich den Bestimmungen des allgemeinen Reglements über die Mittelschulen vom 17. Dezember 2003 sowie den Weisungen des Departements unterworfen.
-1
-
-Alle nicht vorgesehenen Fälle fallen in der Zuständigkeit des Departements.
-2
-
-Art. 18
-
-Inkrafttreten
-
-Das vorliegende Reglement tritt rückwirkend auf das Schuljahr 2010-2011
-in Kraft.
-1
-
-6
-
-413.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-28.09.2011
-
-Inkrafttreten
-01.09.2010
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 46/2011
-
-7
-
-413.111
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-8
-
-Beschluss
-28.09.2011
-
-Inkrafttreten
-01.09.2010
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 46/2011
+- a) \* die Sanktionen im Falle eines Betruges;
+- b) die Verweigerung des Fachmaturitätsausweises (Misserfolg);
+- c) die Nichtvalidierung des berufsspezifischen Praktikums.
+
+# 5 Schlussbestimmungen
+
+###### Art. 17 Nicht vorgesehene Fälle
+
+<sup>1</sup> Die Schüler sind zusätzlich den Bestimmungen des allgemeinen Reglements über die Mittelschulen sowie den Weisungen des Departements unterworfen. \*
+
+<sup>2</sup> Alle nicht vorgesehenen Fälle fallen in der Zuständigkeit des Departements. \*
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Das vorliegende Reglement tritt rückwirkend auf das Schuljahr 2010-2011 in Kraft.
+
+# T1 Übergangsbestimmung zur Änderung vom 19. Juni 2024 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Für Schüler, die ihre Ausbildung vor dem Schuljahr 2024/2025 begonnen und ihr Fachmaturitätsjahr wiederholt haben, gilt für den weiteren Verlauf ihrer Ausbildung das Reglement in seiner Fassung vom 1. August 2024.
+
+CSW BO/Abl. 46/2011
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 28.09.2011 | 01.09.2010 | Erlass | Erstfassung | BO/Abl. 46/2011 |
+| 19.06.2024 | 01.08.2024 | Erlasstitel | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Ingress | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 1 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 1 Abs. 3 | aufgehoben | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 2 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 Abs. 2 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 Abs. 2, a) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 Abs. 2, b) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 3 Abs. 3 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 4 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 Abs. 1, b) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 6 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 6 Abs. 1, a) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 6 Abs. 1, c) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 Abs. 1, a) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 Abs. 1, b) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 Abs. 1, c) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 Abs. 2 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7 Abs. 3 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 7a | eingefügt | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 8 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 8 Abs. 2 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 8 Abs. 3 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 9 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 10 | Titel geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 10 Abs. 1, a) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 10 Abs. 1, b) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 11 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 13 Abs. 2 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 13 Abs. 3 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, a) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, d) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, d<sup>bis</sup>) | eingefügt | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, e) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, e<sup>bis</sup>) | eingefügt | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, f) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, g) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, h<sup>bis</sup>) | eingefügt | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 14 Abs. 1, i) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 15 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 16 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 16 Abs. 2, a) | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 17 Abs. 1 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. 17 Abs. 2 | geändert | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Titel T1 | eingefügt | RO/AGS 2024-072 |
+| 19.06.2024 | 01.08.2024 | Art. T1-1 | eingefügt | RO/AGS 2024-072 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 28.09.2011 | 01.09.2010 | Erstfassung | BO/Abl. 46/2011 |
+| Erlasstitel | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Ingress | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 1 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 1 Abs. 3 | 19.06.2024 | 01.08.2024 | aufgehoben | RO/AGS 2024-072 |
+| Art. 2 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 3 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 3 Abs. 2 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 3 Abs. 2, a) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 3 Abs. 2, b) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 3 Abs. 3 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 4 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 5 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 5 Abs. 1, a) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 5 Abs. 1, b) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 5 Abs. 1, c) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 6 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 6 Abs. 1, a) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 6 Abs. 1, c) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 7 Abs. 1, a) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 7 Abs. 1, b) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 7 Abs. 1, c) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 7 Abs. 2 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 7 Abs. 3 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 7a | 19.06.2024 | 01.08.2024 | eingefügt | RO/AGS 2024-072 |
+| Art. 8 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 8 Abs. 2 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 8 Abs. 3 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 9 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 10 | 19.06.2024 | 01.08.2024 | Titel geändert | RO/AGS 2024-072 |
+| Art. 10 Abs. 1, a) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 10 Abs. 1, b) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 11 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 13 Abs. 2 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 13 Abs. 3 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 14 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, a) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, d) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, d<sup>bis</sup>) | 19.06.2024 | 01.08.2024 | eingefügt | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, e) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, e<sup>bis</sup>) | 19.06.2024 | 01.08.2024 | eingefügt | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, f) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, g) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, h<sup>bis</sup>) | 19.06.2024 | 01.08.2024 | eingefügt | RO/AGS 2024-072 |
+| Art. 14 Abs. 1, i) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 15 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 16 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 16 Abs. 2, a) | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 17 Abs. 1 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Art. 17 Abs. 2 | 19.06.2024 | 01.08.2024 | geändert | RO/AGS 2024-072 |
+| Titel T1 | 19.06.2024 | 01.08.2024 | eingefügt | RO/AGS 2024-072 |
+| Art. T1-1 | 19.06.2024 | 01.08.2024 | eingefügt | RO/AGS 2024-072 |
+
+[^1]: In diesem Reglement gilt jede Bezeichnung der Person oder des Status in gleicher Weise für Mann oder Frau.
