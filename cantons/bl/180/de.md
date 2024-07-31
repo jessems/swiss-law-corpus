@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237686/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation und die Verwaltung der
 Gemeinden * (Gemeindegesetz, GemG)
-Vom 28. Mai 1970 (Stand 1. Januar 2024)
+Vom 28. Mai 1970 (Stand 1. August 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 45 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -1695,6 +1695,10 @@ Der Erlass von Verfügungen über Gebühren kann an Dritte übertragen werden, s
 Aufsichtsinstanz
 1
 Aufsichtsinstanz über den Gemeinderat ist der Regierungsrat.
+2
+Sofern sich die Einwohnergemeinde für ein Führungsmodell mit Gemeinderat
+entschieden hat, ist die Bildungs-, Kultur- und Sportdirektion Aufsichtsinstanz
+über den Gemeinderat in Bezug auf alle Fragen des Bildungswesens. *
 § 81
 Strafverfahren vor dem Gemeinderat
 1
@@ -1723,9 +1727,6 @@ auch für Jugendliche die Vorschriften betreffend das Übertretungsstrafverfahre
 § 81a * Bussenanerkennungsverfahren
 1
 Durch Reglement kann das Bussenanerkennungsverfahren vorgesehen werden.
-2
-Der Gemeinderat oder der Ausschuss gemäss § 70b Absatz 2 erlässt gegenüber einer Person, die eine strafbare Verletzung eines Gemeindereglements
-begangen hat, eine provisorische Bussenverfügung. *
 
 18) SR 312.0
 
@@ -1737,13 +1738,16 @@ GS 24.293
 
 180
 
+Der Gemeinderat oder der Ausschuss gemäss § 70b Absatz 2 erlässt gegenüber einer Person, die eine strafbare Verletzung eines Gemeindereglements
+begangen hat, eine provisorische Bussenverfügung. *
+3
 Wird die Busse samt den Urteilsgebühren innert der gesetzten Frist bezahlt,
 findet keine Anhörung statt, und die Bussenverfügung wird definitiv und
 rechtskräftig.
 4
 Wird die Busse samt den Urteilsgebühren nicht oder nicht vollständig innert
 der gesetzten Frist bezahlt oder wird sie bestritten, fällt die provisorische Bussenverfügung dahin, und es ist das Verfahren gemäss § 81 durchzuführen.
-3
+2
 
 § 81b * Vollzug der Gemeindestrafen
 1
@@ -1778,7 +1782,6 @@ im Rahmen ihres Zuständigkeitsbereichs.
 4
 Die nach Absatz 3 ermächtigten Personen müssen nicht uniformiert sein, haben sich aber gegenüber der fehlbaren Person mit einem amtlichen Ausweis
 zu legitimieren. Die Gemeinden sorgen für die notwendige Ausbildung.
-
 19) GS 35.1092, SGS 261
 20) SR 741.03
 21) SR 741.031
@@ -1931,20 +1934,16 @@ Aufsichtsinstanz
 1
 Aufsichtsinstanz über die Gemeindekommission ist die Gemeindeversammlung.
 3.3.1.5 Die übrigen Gemeindebehörden
+§ 90a * Führungsmodell der kommunalen Schulen
+1
+Sofern die Gemeindeversammlung die Aufgaben des Schulrats gemäss Bildungsgesetz vom 6. Juni 2002 an den Gemeinderat delegiert, legt die Gemeinde in der Gemeindeordnung das für die Primarstufe geltende Führungsmodell
+fest.
 § 91 *
 Schulräte
 1
 Die Gemeinde legt in der Gemeindeordnung fest:
-a.
-die Anzahl ihrer Schulräte für Kindergarten, Primarschule und Musikschule;
-b.
-die Zahl der Mitglieder sowie das Wahlorgan für die Schulräte gemäss
-Buchstabe a;
-c.
-das Wahlorgan für die Mitglieder des Schulrates für die Sekundarschule.
-2
-Aufsichtsinstanz über die Schulräte ist die Bildungs-, Kultur- und Sportdirektion.
-
+a. * die Anzahl ihrer Schulräte für die Primarstufe, sofern sich die Einwohnergemeinde nicht für ein Führungsmodell mit Gemeinderat entschieden hat;
+abis. * die Anzahl ihrer Schulräte für die Musikschule;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -1952,7 +1951,14 @@ GS 24.293
 180
 
 37
+b.
 
+die Zahl der Mitglieder sowie das Wahlorgan für die Schulräte gemäss
+Buchstabe a;
+c.
+das Wahlorgan für die Mitglieder des Schulrates für die Sekundarschule.
+2
+Aufsichtsinstanz über die Schulräte ist die Bildungs-, Kultur- und Sportdirektion.
 § 92 *
 Sozialhilfebehörde
 1
@@ -1996,14 +2002,6 @@ Wahlorgan unzulässig. *
 3
 Die Mitglieder des Gemeinderats sowie der Behörden gemäss den §§ 91 bis
 95 dürfen der Rechnungsprüfungskommission nicht angehören. *
-4
-Aufsichtsinstanz über die Rechnungsprüfungskommission ist der Regierungsrat. *
-§ 99
-Aufgaben
-1
-Die Rechnungsprüfungskommission: *
-a.
-prüft die Rechnungslegung der Einwohnergemeinde;
 
 23) GS 34.0143, SGS 850
 
@@ -2011,12 +2009,20 @@ prüft die Rechnungslegung der Einwohnergemeinde;
 
 GS 24.293
 
-38
-
 180
 
-b.
+38
 
+Aufsichtsinstanz über die Rechnungsprüfungskommission ist der Regierungsrat. *
+4
+
+§ 99
+Aufgaben
+1
+Die Rechnungsprüfungskommission: *
+a.
+prüft die Rechnungslegung der Einwohnergemeinde;
+b.
 prüft die Rechnungslegung der interkommunalen Amtsstellen, Kommissionen und Behörden, an denen die Gemeinde beteiligt ist;
 bbis. * kann das Rechnungswesen der Kindes- und Erwachsenenschutzbehörde
 prüfen, an der die Gemeinde beteiligt ist;
@@ -2051,13 +2057,6 @@ Regierungsrat.
 Organ
 1
 Die Einwohnergemeinde bestellt eine Geschäftsprüfungskommission. *
-2
-Die Gemeindeordnung bestimmt die Zahl der Mitglieder sowie das Wahlorgan. Der Gemeinderat sowie die Behörden gemäss den §§ 91 bis 95 sind als
-Wahlorgan unzulässig. *
-3
-Die Mitglieder des Gemeinderats sowie der Behörden gemäss den §§ 91 bis
-95 dürfen der Geschäftsprüfungskommission nicht angehören. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -2066,8 +2065,14 @@ GS 24.293
 
 180
 
-Aufsichtsinstanz über die Geschäftsprüfungskommission ist der Regierungsrat. *
+Die Gemeindeordnung bestimmt die Zahl der Mitglieder sowie das Wahlorgan. Der Gemeinderat sowie die Behörden gemäss den §§ 91 bis 95 sind als
+Wahlorgan unzulässig. *
+3
+Die Mitglieder des Gemeinderats sowie der Behörden gemäss den §§ 91 bis
+95 dürfen der Geschäftsprüfungskommission nicht angehören. *
 4
+Aufsichtsinstanz über die Geschäftsprüfungskommission ist der Regierungsrat. *
+2
 
 § 102 * Aufgaben
 1
@@ -2105,10 +2110,6 @@ der Herausgabe von Amtsakten einen besonderen Bericht erstatten.
 1bis
 Die Geschäftsprüfungskommission kann für komplexe Sachverhalte und
 Fragen aussenstehende Fachpersonen zuziehen. *
-2
-Die Mitglieder der Organe und der Verwaltungsstellen sind verpflichtet, der
-Geschäftsprüfungskommission Auskunft zu erteilen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -2116,6 +2117,10 @@ GS 24.293
 40
 
 180
+
+Die Mitglieder der Organe und der Verwaltungsstellen sind verpflichtet, der
+Geschäftsprüfungskommission Auskunft zu erteilen.
+2
 
 3.3.1.6.3 Zusammengelegte Kontrollorgane *
 § 103a * Zusammenlegung
@@ -2151,12 +2156,7 @@ bestimmter Gemeindebauten Baukommissionen bestellen und diesen die Befugnis einr
 bestimmen, denen die Bauaufträge zu vergeben sind.
 2
 Mit Bezug auf die Aufsichtsinstanz gilt § 104 Absatz 3.
-§ 106
-Wahlbüros
-1
-Für die Wahlbüros gelten die Bestimmungen des Gesetzes über die politischen Rechte. *
-2
-... *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -2164,12 +2164,17 @@ GS 24.293
 180
 
 41
-3
-4
 
+§ 106
+Wahlbüros
+1
+Für die Wahlbüros gelten die Bestimmungen des Gesetzes über die politischen Rechte. *
+2
 ... *
+3
+... *
+4
 Aufsichtsinstanz über die Wahlbüros sind die Gemeindepräsidien. *
-
 3.3.1.7.2 die Amtsstellen und das Personal der Einwohnergemeinde
 § 107
 Verwaltungsorganisation
@@ -2205,14 +2210,6 @@ anvertrauten Barschaften und Wertpapiere verantwortlich. *
 2
 Der Gemeindekassier bzw. die Gemeindekassierin ist Rechnungsführer bzw.
 Rechnungsführerin der Einwohnergemeinde. *
-3
-Durch Vereinbarung mit der Bürgergemeinde und mit den Kirchgemeinden
-kann der Gemeindekassier bzw. die Gemeindekassiererin mit der Kassen- und
-Rechnungsführung dieser Körperschaften und ihrer Anstalten betraut werden. *
-§ 110 *
-
-…
-
 24) Instruktion vom 10. Dezember 1884 (SGS 180.10).
 
 * Änderungstabellen am Schluss des Erlasses
@@ -2222,6 +2219,16 @@ GS 24.293
 180
 
 42
+
+Durch Vereinbarung mit der Bürgergemeinde und mit den Kirchgemeinden
+kann der Gemeindekassier bzw. die Gemeindekassiererin mit der Kassen- und
+Rechnungsführung dieser Körperschaften und ihrer Anstalten betraut werden. *
+3
+
+§ 110 *
+
+…
+
 § 111 *
 
 …
@@ -2263,13 +2270,6 @@ Wahlen vorsehen. *
 
 …
 
-§ 120
-Obligatorisches Referendum
-1
-Beschlüsse des Einwohnerrates unterliegen nach Massgabe von § 48 der Urnenabstimmung. *
-2
-Die Gemeindeordnung kann weitere Beschlüsse des Einwohnerrates dem obligatorischen Referendum unterstellen. Ausgenommen sind diejenigen gemäss
-§ 121 Absatz 4. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -2278,6 +2278,13 @@ GS 24.293
 
 180
 
+§ 120
+Obligatorisches Referendum
+1
+Beschlüsse des Einwohnerrates unterliegen nach Massgabe von § 48 der Urnenabstimmung. *
+2
+Die Gemeindeordnung kann weitere Beschlüsse des Einwohnerrates dem obligatorischen Referendum unterstellen. Ausgenommen sind diejenigen gemäss
+§ 121 Absatz 4. *
 § 121 * Fakultatives Referendum
 1
 Ein Beschluss des Einwohnerrates wird der Urnenabstimmung unterstellt,
@@ -2318,16 +2325,6 @@ dgl.).
 a.
 das formulierte oder nichtformulierte Begehren auf Erlass, Änderung oder
 Aufhebung von Gemeindeordnungs- oder von Gemeindereglementsbestimmungen stellen;
-b.
-das nichtformulierte Begehren auf einen Beschluss des Einwohnerrates
-stellen, sofern der Gegenstand in dessen Zuständigkeit fällt und referendumsfähig ist.
-2
-Bei mehr als 5'000 Stimmberechtigten genügen 500 Unterschriften.
-2bis
-Die Gemeinden können durch die Gemeindeordnung den Prozentsatz gemäss Absatz 1 bis auf 3% herabsetzen. *
-3
-Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Dieser
-unterliegt in Form und Inhalt unverändert der Beschlussfassung.
 25) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
@@ -2338,10 +2335,20 @@ GS 24.293
 
 180
 
+b.
+
+das nichtformulierte Begehren auf einen Beschluss des Einwohnerrates
+stellen, sofern der Gegenstand in dessen Zuständigkeit fällt und referendumsfähig ist.
+2
+Bei mehr als 5'000 Stimmberechtigten genügen 500 Unterschriften.
+2bis
+Die Gemeinden können durch die Gemeindeordnung den Prozentsatz gemäss Absatz 1 bis auf 3% herabsetzen. *
+3
+Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Dieser
+unterliegt in Form und Inhalt unverändert der Beschlussfassung.
+4
 Mit dem nichtformulierten Begehren wird dem Einwohnerrat beantragt, im
 Sinne des Begehrens zu beschliessen.
-4
-
 § 123 * Behandlung der Initiative
 1
 Formulierte und nichtformulierte Begehren unterliegen der Urnenabstimmung
@@ -2372,14 +2379,6 @@ Rechnungsprüfungskommission und eine Geschäftsprüfungskommission.
 Gemeindeangestellte mit Ausnahme der Lehrkräfte sind nicht wählbar. *
 1bis
 Die Mitglieder der Behörden gemäss den §§ 91 - 95 dürfen der Rechnungsprüfungskommission oder der Geschäftsprüfungskommission nicht angehören. *
-2
-Mit Bezug auf die Aufgaben und die Befugnisse der Rechnungsprüfungskommission und der Geschäftsprüfungskommission gelten sinngemäss die Bestimmungen über die Kontrollorgane bei der ordentlichen Gemeindeorganisation.
-§ 126
-Weitere Kommissionen
-1
-Der Einwohnerrat kann für die Vorbereitung einzelner Geschäfte weitere
-Kommissionen bilden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -2388,6 +2387,14 @@ GS 24.293
 
 180
 
+Mit Bezug auf die Aufgaben und die Befugnisse der Rechnungsprüfungskommission und der Geschäftsprüfungskommission gelten sinngemäss die Bestimmungen über die Kontrollorgane bei der ordentlichen Gemeindeorganisation.
+2
+
+§ 126
+Weitere Kommissionen
+1
+Der Einwohnerrat kann für die Vorbereitung einzelner Geschäfte weitere
+Kommissionen bilden.
 § 127
 Teilnahme von anderen Behörden
 1
@@ -2416,6 +2423,15 @@ die Vorbereitung von Geschäften beziehen, auszuführen und Fragen aus der
 Mitte des Rates über die Amtstätigkeit zu beantworten.
 3
 Als Gesamtbehörde steht einzig dem Gemeinderat das Recht zu, dem Einwohnerrat unmittelbar Anträge zu stellen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+46
+
+180
+
 § 130
 Disziplinarrecht
 1
@@ -2429,18 +2445,9 @@ Gemeindepräsidentin werden durch die Gesamtheit der Stimmberechtigten
 gewählt. *
 2
 Bei allen übrigen Wahlen bestimmt die Gemeindeordnung die Zuständigkeit.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-46
-
-180
-
+3
 Für das Wahlverfahren gelten die §§ 51 und 52. Der Einwohnerrat wird immer
 nach dem Grundsatz der Verhältniswahl gewählt.
-3
-
 § 132
 
 Anwendbarkeit der Bestimmungen über die ordentliche
@@ -2473,6 +2480,14 @@ Vereinigt sich eine Bürgergemeinde mit der Einwohnergemeinde, so ist die
 Bürgergemeinde auf den Zeitpunkt der Vereinigung hin aufgelöst und ihr Vermögen sowie ihre übrigen Rechte und Pflichten gehen auf die Einwohnergemeinde über.
 2
 Die Vereinigung bedarf der Genehmigung des Regierungsrates.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+47
+
+180
+
 § 134a * Zusammenschluss
 1
 2 oder mehrere Bürgergemeinden können sich durch Vertrag zu einer neuen
@@ -2481,15 +2496,7 @@ Bürgergemeinde zusammenschliessen, sofern die Einwohnergemeinden, denen sie zug
 Auf den Zeitpunkt des Zusammenschlusses hin:
 a.
 enden die Amtsperioden der bisherigen Behörden und beginnen diejenigen der neuen Behörden für den Rest der laufenden Amtsperioden;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-47
 b.
-
 sind die Rechte und Pflichten aus bisherigem Zusammenwirken gemäss
 § 34 Absatz 1 aufgehoben;
 c.
@@ -2519,6 +2526,15 @@ Im Falle der Auflösung einer Burgergemeinde geht ihr Eigentum in das Vermögen 
 Eigentum in das Vermögen der Einwohnergemeinde über. *
 4
 Die Bestimmungen über die Bürgergemeinden gelten sinngemäss.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+48
+
+180
+
 § 135b * Burgerkorporationen
 1
 Im Verwaltungsbezirk Laufen können in den Gemeinden ohne Burgergemeinden die bestehenden Burgerschaften Burgerkorporationen bilden. Burgerkorporationen sind Körperschaften des öffentlichen Rechts.
@@ -2529,16 +2545,7 @@ Aufgaben
 Der Bürgergemeinde kommen insbesondere die folgenden Aufgaben zu:
 1.
 Sie erteilt das Gemeindebürgerrecht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-48
-
-180
-
 2.
-
 Sie fördert die Heimatverbundenheit und unterstützt kulturelle Bestrebungen.
 3.
 Sie bewirtschaftet ihren Wald nach fachmännischen Grundsätzen.
@@ -2568,6 +2575,15 @@ Die Reglemente der Bürgergemeinde können Übertretungen ihrer Vorschriften unt
 Die Ahndung der Übertretungen obliegt dem Gemeinderat derjenigen
 Einwohnergemeinde, in deren Gebiet die Tat begangen worden ist. Hierbei
 sind die §§ 81 bis 83 anwendbar.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+49
+
+180
+
 4.3 Die Organisation der Bürgergemeinde
 4.3.1 Bürgergemeindeversammlung und Urnenabstimmung
 § 139
@@ -2581,14 +2597,7 @@ In bezug auf die Befugnisse der Bürgergemeindeversammlung gilt § 47 sinngemäs
 § 141 * Urnenabstimmung
 1
 Für die Urnenabstimmung gelten die §§ 48 und 49 sinngemäss.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-49
-
-180
-
+2
 In den Fällen von § 49 Absatz 1 und § 54 Absatz 2 ist zur Berechnung der
 notwendigen Unterschriften die Anzahl der in der Heimatgemeinde wohnenden
 Stimmberechtigten massgebend. *
@@ -2596,8 +2605,6 @@ Stimmberechtigten massgebend. *
 Einbürgerungsbeschlüsse sind vom Referendum ausgenommen.
 4
 Die Einführung des Initiativrechts ist unzulässig. *
-2
-
 § 142
 Wahlen der Bürgergemeinde
 1
@@ -2614,6 +2621,15 @@ Durchführung der Bürgergemeindeversammlung
 1
 Für die Durchführung der Bürgergemeindeversammlung gelten sinngemäss
 die §§ 53 bis 69.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+50
+
+180
+
 4.3.2 Behörden, Kontroll- und Hilfsorgane der Bürgergemeinde
 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw.
 Bürgergemeindepräsidentin *
@@ -2636,15 +2652,6 @@ nicht Abweichungen vorsieht. *
 ... *
 3
 Der Bürgerrat ist befugt, Bussen im Sinne der §§ 20 und 58 auszusprechen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-50
-
-180
-
 § 146
 Bürgergemeindepräsident bzw. Bürgergemeindepräsidentin *
 1
@@ -2663,6 +2670,15 @@ Bürgerkommission
 Die Bürgergemeinden können eine Bürgerkommission bestellen. Für diese
 gelten sinngemäss die §§ 88 bis 90. Die Bürgerkommission kann sich auch
 aus den Gemeindebürgern und Gemeindebürgerinnen, die der Gemeindekommission angehören, zusammensetzen. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+51
+
+180
+
 § 148
 Kontrollorgane *
 1
@@ -2686,17 +2702,9 @@ beschliesst.
 Amtsstellen
 1
 Die Bürgergemeinde hat, soweit ihre Verwaltung nicht von den entsprechenden Amtsstellen der Einwohnergemeinde geführt wird, eigene Amtsstellen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-51
-
-180
-
+2
 Mit Bezug auf den Aufgabenbereich, die Verantwortlichkeit und die Unvereinbarkeit mit anderen Ämtern gelten sinngemäss die Bestimmungen über die
 Einwohnergemeinde (§§ 107 bis 110).
-2
 
 5 Gemeindehaushalt und Rechnungswesen
 § 150a * Haushaltsführung
@@ -2709,6 +2717,16 @@ eine genaue und zuverlässige Buchführung zu gewährleisten und die Einhaltung 
 Gemeindesteuern
 1
 Die Gemeinden können Steuern nach Massgabe der einschlägigen gesetzlichen Vorschriften26) erheben.
+26) Steuer- und Finanzgesetz vom 7. Februar 1974 (GS 25.427, SGS 331); in Kraft seit 1. Januar 1975.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+52
+
+180
+
 § 152 * Gebühren und weitere Abgaben
 1
 Die Gemeinden können Gebühren und weitere Abgaben erheben.
@@ -2730,24 +2748,13 @@ Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen aufgrund der
 Finanzausgleich und Staatsbeiträge
 1
 Gemeinden erhalten Finanzausgleichsmittel nach Massgabe der Gesetzgebung. *
-26) Steuer- und Finanzgesetz vom 7. Februar 1974 (GS 25.427, SGS 331); in Kraft seit 1. Januar 1975.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-52
-
-180
-
+2
 Die Beiträge des Kantons an besondere Aufgaben der Gemeinden nach
 Massgabe der Gesetzgebung bleiben vorbehalten.
 3
 Die Gemeinden haben für ihre im übertragenen Wirkungskreis gemachten
 Aufwendungen nur einen besonderen Entschädigungsanspruch, wenn dies
 ausdrücklich in dem die Aufgabe übertragenden Erlass vorgesehen ist.
-2
-
 § 156
 Fremde Mittel
 1
@@ -2761,10 +2768,20 @@ Gemeindeaufgaben *
 Die Mittel der Gemeinde sind in Betrachtung ihrer Zweckbestimmung für die
 Erfüllung der Gemeindeaufgaben zu verwenden. Vorbehalten bleiben Beiträge
 für wohltätige und gemeinnützige Zwecke und dergleichen.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+53
+
+180
+
 Die Gemeinden dürfen weder Bürgschaften eingehen noch Darlehen an Private gewähren. Ausgenommen sind solche für den sozialen Wohnungsbau, für
 Altersheime und für andere gemeinnützige Zwecke. Der Regierungsrat kann
 weitere Ausnahmen bewilligen.
+2
+
 § 157a * Ausgaben
 1
 Ausgaben sind gebunden oder ungebunden.
@@ -2792,17 +2809,8 @@ b.
 Sondervorlagen,
 c.
 Finanzkompetenzen,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-53
 d.
-
 Nachtragskredite.
-
 § 157c * Aufgaben- und Finanzplan
 1
 Die Einwohnergemeinde gibt sich jährlich einen Aufgaben- und Finanzplan.
@@ -2816,6 +2824,15 @@ zeigt die Massnahmen zur Beibehaltung oder Erreichung eines auf die
 Dauer ausgeglichenen Finanzhaushalts auf.
 3
 Er ist zusammen mit dem Budget der Gemeindeversammlung oder dem Einwohnerrat zur Kenntnisnahme vorzulegen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+54
+
+180
+
 5.3 ... *
 § 158
 Budget *
@@ -2844,15 +2861,6 @@ Höhe nach Ausgabenarten abstufen. *
 3
 Der Gemeinderat kann ausnahmsweise ungebundene Ausgaben unterhalb
 der Höhe gemäss Absatz 2 als Sondervorlage gemäss Absatz 1 vorlegen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-54
-
-180
-
 § 160
 Finanzkompetenzen *
 1
@@ -2866,13 +2874,22 @@ c. * Errichtung oder Aufhebung von Baurechten zugunsten oder zulasten der
 Gemeinde (gesamter jährlicher Höchstbetrag der Kapitalwerte oder der
 Baurechtszinsen).
 2
-*
-...
-3
+... *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+55
+
 Von der Finanzkompetenz darf dann nicht Gebrauch gemacht werden, wenn
 die Stimmberechtigten oder ihre Vertretung gegenteilig entschieden haben.
 4
 ... *
+3
+
 § 161 * Ausgabenzuständigkeit
 1
 Soweit das Budget die Verwendung der Mittel nicht im einzelnen festlegt, entscheidet darüber unter Vorbehalt abweichender gesetzlicher Bestimmungen
@@ -2899,14 +2916,6 @@ Nachtragskredite, die in die Finanzkompetenz der Gemeindekommission fallen, dür
 4
 Nachtragskredite gemäss Absatz 1 Buchstabe b gelten mit der Genehmigung
 der Jahresrechnung als beschlossen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-55
 5. 4 *
 § 163 *
 
@@ -2918,9 +2927,19 @@ Jahresrechnung
 Nach Ablauf des Rechnungsjahres ist die Jahresrechnung vom Rechnungsführer oder von der Rechnungsführerin ohne Verzug abzuschliessen. *
 2
 In der Folge ist sie vom Gemeinderat und der Rechnungsprüfungskommission zu prüfen und mit allfälligen Bemerkungen zu versehen. *
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+56
+
+180
+
 Die Jahresrechnung ist innerhalb von 6 Monaten nach Ablauf des Rechnungsjahres dem für die Genehmigung zuständigen Gemeindeorgan vorzulegen. Sie ist in gleicher Weise wie das Budget mit Erläuterungen zu versehen
 und den Stimmberechtigten zur Kenntnis zu bringen. *
+3
+
 § 165 * Rechnungslegung
 1
 Die Gemeinden führen über den Haushalt und das Vermögen Rechnung.
@@ -2941,20 +2960,13 @@ Nichtgenehmigung bzw. Aufhebung von Beschlüssen und Verfügungen;
 Erteilung verbindlicher Weisungen;
 3.
 Beschränkung oder Aufhebung der Selbstverwaltung gemäss den gesetzlichen Bestimmungen;
-4 * Kürzung oder Verweigerung des Finanzausgleichs.
+*
+4
+Kürzung oder Verweigerung des Finanzausgleichs.
 Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporationen.
 2
 In dem nicht in den Autonomiebereich fallenden Teil des übertragenen Wirkungskreises steht den zuständigen Organen des Kantons das allgemeine
 Weisungsrecht zu. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-56
-
-180
-
 § 167
 Aufsichtsorgane
 1
@@ -2962,6 +2974,15 @@ Der Kanton übt die Aufsicht über die Gemeinden, soweit nicht aus der Gesetzgeb
 2
 Der Regierungsrat kann seine Aufsichtsbefugnis, mit Ausnahme der Beschränkung und Aufhebung der Selbstverwaltung und der Genehmigung der
 Gemeindeordnung, im Rahmen der Delegationsbestimmungen des Organisationsgesetzes übertragen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+57
+
+180
+
 § 168 * Rechtsetzungsaufsicht
 1
 Dem Aufsichtsorgan sind zur Genehmigung vorzulegen:
@@ -3003,23 +3024,21 @@ Die zuständige Direktion kann den Körperschaften Bericht über die Kenntnisnah
 Der Regierungsrat:
 a.
 eröffnet der Körperschaft einen Bericht über deren Finanzlage, wenn diese zu Besorgnis Anlass gibt;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-57
-
-180
-
 b.
-
 ist zu Aufsichtsmassnahmen gemäss § 166 befugt, wenn ein Bilanzfehlbetrag droht oder besteht.
-
 § 169
 Akteneinsicht
 1
 Den mit der Aufsicht über die Gemeinden betrauten Mitarbeitenden des
 Kantons ist Einsicht in die Akten zu gewähren. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+58
 § 170 *
 
 …
@@ -3057,6 +3076,11 @@ für die innerkommunale Anfechtung von Verfügungen: § 27 Absatz 1 Buchstabe a 
 sowie §§ 33 bis 38;
 c.
 für besondere innerkommunale Verwaltungsverfahren: §§ 39 bis 44.
+2
+Die vom Regierungsrat gestützt auf § 14 Absatz 3 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 erlassenen Vorschriften über das Akteneinsichtsrecht und die Herausgabe von Akten gelten sinngemäss auch in den
+Gemeinden.
+§ 171b * …
+
 27) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
@@ -3065,13 +3089,7 @@ GS 24.293
 
 180
 
-58
-
-Die vom Regierungsrat gestützt auf § 14 Absatz 3 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 erlassenen Vorschriften über das Akteneinsichtsrecht und die Herausgabe von Akten gelten sinngemäss auch in den
-Gemeinden.
-2
-
-§ 171b * …
+59
 § 171c * …
 § 171d * …
 § 171e * …
@@ -3106,26 +3124,24 @@ Verfahrenkosten können bis CHF 5'000 erhoben werden. Der Gemeinderat
 erlässt einen Gebührentarif.
 5
 Die Gebührenhöhe bemisst sich grundsätzlich nach dem Verwaltungsaufwand, der nach dem Grundsatz der Gesamtkostendeckung zu berechnen ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-59
-
+6
 Die nach dem Kostendeckungsprinzip berechnete Gebührenhöhe kann innerhalb des Gebührenrahmens, unter Berücksichtigung des privaten sowie des öffentlichen Interesses an der Verwaltungshandlung, erhöht oder ermässigt werden. In ausserordentlichen Fällen kann eine Gebühr erhoben werden, die den
 Gebührenrahmen um höchstens die Hälfte überschreitet.
 7
 Gebühren und Auslagen können ganz oder teilweise erlassen werden, wenn
 ein Härtefall vorliegt, wenn gemeinnützige Zwecke verfolgt werden oder wenn
 die Gebühr unter Würdigung der gesamten Umstände als zu hoch erscheint.
-6
-
 § 171l *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+60
+
+180
 
 § 171m * …
 § 171n * …
@@ -3153,28 +3169,28 @@ der Organe der Gemeinden, der Zweckverbände und der Burgerkorporationen
 können durch Beschwerde angefochten werden. *
 2
 Im weiteren ist die Beschwerde zulässig, wenn die Rechte der Stimmberechtigten in irgend einer Weise missachtet werden.
-28) GS 29.677, SGS 175
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-60
-
-180
-
+3
 Ebenso kann gegen Verfügungen und Entscheide der kantonalen Aufsichtsorgane Beschwerde erhoben werden;
 4
 Ist eine Verfügung innerkommunal anfechtbar, unterliegt erst der kommunal
 letztinstanzliche Entscheid der Beschwerde. *
-3
-
 § 172a * Kosten der Beschwerdeverfahren
 1
 Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 198829) kostenlos bei:
 a.
 Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung
 oder des Einwohnerrates,
+28) GS 29.677, SGS 175
+29) GS 29.677, SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+61
+
+180
+
 b.
 Beschwerden gemäss § 172 Absatz 2.
 2
@@ -3209,18 +3225,6 @@ bei den übrigen Beschwerden die Aufsichtsinstanz (§ 15), sofern die Gesetzgebu
 Wo der Regierungsrat Aufsichtsinstanz ist, kann er die Beschwerdebeurteilung der Direktion des Innern30) oder der sachlich zuständigen Direktion übertragen.
 3
 Ist die Gemeindeversammlung Aufsichtsinstanz, so entscheidet der Regierungsrat oder die von ihm beauftragte Direktion über die Beschwerde.
-
-29) GS 29.677, SGS 175
-30) Heute: Volkswirtschafts- und Gesundheitsdirektion.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-61
-
 § 175 * Beschwerdefristen
 1
 Die Beschwerde gemäss § 172 Absatz 1 ist wie folgt einzureichen:
@@ -3234,12 +3238,25 @@ Die Beschwerde gemäss § 172 Absatz 2 ist wie folgt einzureichen:
 a.
 wegen mangelhafter Vorbereitung der Gemeindeversammlung innert 3
 Tagen seit der Entdeckung des Beschwerdegrundes,
+30) Heute: Volkswirtschafts- und Gesundheitsdirektion.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+62
+
+180
+
 b.
+
 wegen mangelhafter Durchführung der Gemeindeversammlung innert 10
 Tagen seit der Beschlussfassung,
-c.
 wegen übriger Missachtung der Rechte der Stimmberechtigten innert 10
 Tagen seit der Entdeckung des Beschwerdegrundes.
+
+c.
+
 § 175a * …
 § 176 *
 
@@ -3268,23 +3285,25 @@ ausserordentlichen Gemeindeorganisation bis zum 30. Juni 1971 zu erlassen.
 Andernfalls setzt der Regierungsrat eine vorläufige Gemeindeordnung in Kraft.
 2
 Die vorläufige Gemeindeordnung bleibt bis zum Ablauf derjenigen Amtsperiode des Gemeinderates in Kraft, in welcher die Gemeinde ihre Gemeindeordnung bis zum 30. Juni des letzten Jahres der Amtsperiode erlassen hat.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-62
-
-180
-
+3
 Beim Erlass der vorläufigen Gemeindeordnung trägt der Regierungsrat der
 Grösse der Gemeinde, den bisherigen Gemeindeeinrichtungen und allfälligen
 grundsätzlichen Gemeindebeschlüssen über die neue Organisation angemessene Rechnung.
-3
-
 § 179
 Änderung des EG zum ZGB
 1
 Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. Mai 191131) wird wie folgt geändert: ...32)
+31) SGS 211: §§ 19, 20 und 133
+32) SGS 211: §§ 19, 20 und 133
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+63
+
+180
+
 § 180
 Änderung des EG zum StGB
 1
@@ -3307,9 +3326,14 @@ folgt geändert: ...38)
 Das Gesetz vom 6. Juni 1983 39) über die Organisation des Regierungsrates
 und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie
 folgt geändert: ...40)
+§ 182c * Änderung des Verwaltungsverfahrensgesetzes
+1
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 41) wird wie folgt geändert: ...42)
+§ 182d * Änderung des EG ZGB
+1
+Das Gesetz vom 30. Mai 191143) über die Einführung des Zivilgesetzbuches
+(EG ZGB) wird wie folgt geändert: ...44)
 
-31) SGS 211: §§ 19, 20 und 133
-32) SGS 211: §§ 19, 20 und 133
 33) SGS 241
 34) GS 24.337, aufgehoben (GS 28.444) mit Wirkung ab 1. Januar 1984.
 35) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
@@ -3318,6 +3342,10 @@ folgt geändert: ...40)
 38) GS 32.285
 39) GS 28.436, SGS 140
 40) GS 32.285
+41) GS 29.677, SGS 175
+42) GS 32.285
+43) SGS 211, GS 16.104
+44) GS 32.285
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3325,18 +3353,11 @@ GS 24.293
 
 180
 
-63
-
-§ 182c * Änderung des Verwaltungsverfahrensgesetzes
-1
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 41) wird wie folgt geändert: ...42)
-§ 182d * Änderung des EG ZGB
-1
-Das Gesetz vom 30. Mai 191143) über die Einführung des Zivilgesetzbuches
-(EG ZGB) wird wie folgt geändert: ...44)
+64
 § 182e * Änderung des Schulgesetzes
 1
 Das Schulgesetz vom 26. April 197945) wird wie folgt geändert: ...46)
+
 § 182f * Änderung des Feuerschutzgesetzes
 1
 Das Gesetz vom 12. Januar 198147) über den Feuerschutz wird wie folgt geändert: ...48)
@@ -3354,11 +3375,16 @@ Stimm- und Wahlrecht der Frauen
 1
 § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26.
 November 195955) erhält folgenden 2. Absatz: ...56)
+2
+§ 3 des Gesetzes über die Wählbarkeit in Behörden und Beamtungen vom 4.
+April 196857) wird aufgehoben.
+§ 184
+Gemeindesteuerrecht
+1
+Bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über die Gemeindesteuern können die Gemeinden in bisheriger Weise aufgrund ihrer Steuerreglemente Gemeindesteuern erheben.
+2
+Die Bestimmungen des Gesetzes über die kantonalen Steuern bleiben vorbehalten.
 
-41) GS 29.677, SGS 175
-42) GS 32.285
-43) SGS 211, GS 16.104
-44) GS 32.285
 45) SGS 640, GS 27.169
 46) GS 32.286
 47) GS 27.704, SGS 761
@@ -3371,25 +3397,16 @@ November 195955) erhält folgenden 2. Absatz: ...56)
 54) GS 32.287
 55) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
 56) GS 24.338
+57) GS 23.701, aufgehoben (27.840) mit Wirkung ab 1. Juli 1982.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
 
-64
+65
 
 180
 
-§ 3 des Gesetzes über die Wählbarkeit in Behörden und Beamtungen vom 4.
-April 196857) wird aufgehoben.
-2
-
-§ 184
-Gemeindesteuerrecht
-1
-Bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über die Gemeindesteuern können die Gemeinden in bisheriger Weise aufgrund ihrer Steuerreglemente Gemeindesteuern erheben.
-2
-Die Bestimmungen des Gesetzes über die kantonalen Steuern bleiben vorbehalten.
 § 185
 Besondere Übergangsverhältnisse im Gemeindebestand
 1
@@ -3413,19 +3430,6 @@ betroffen sind, erst mit Ablauf deren Amtsperiode.
 Die Gemeindeversammlung beschliesst bis zum 31. Dezember 2023 über
 das jeweilige Führungsmodell der Primarstufe, sofern ihre Schulen nicht als
 Kreisschule geführt werden.
-
-57) GS 23.701, aufgehoben (27.840) mit Wirkung ab 1. Juli 1982.
-58) Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit
-Wirkung ab 1. Januar 1972.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-65
-
-180
-
 § 186
 Aufhebung bisherigen Rechts
 1
@@ -3439,7 +3443,23 @@ Schweizerischen Strafgesetzbuches vom 30. Oktober 194161)
 3.
 § 82 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und
 der Bezirke vom 28. April 195862)
+58) Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit
+Wirkung ab 1. Januar 1972.
+59) GS 11.535
+60) Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
+61) GS 18.592; SGS 241
+62) GS 21.303
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+66
+
+180
+
 4.
+
 §§ 7, 21 und 44 Absatz 1 des Gesetzes über die Wahlen und Abstimmungen vom 26. November 195963)
 5.
 der Regierungsratsbeschluss betreffend die Verwaltung der Bürgergemeinde Olsberg vom 17. Februar 188364).
@@ -3453,10 +3473,6 @@ Inkrafttreten
 Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des
 Landrates in Kraft.65)
 
-59) GS 11.535
-60) Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
-61) GS 18.592; SGS 241
-62) GS 21.303
 63) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
 64) GS 12.296
 65) Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimmrechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die
@@ -3468,10 +3484,10 @@ GS 24.293
 
 180
 
-66
+67
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -3825,7 +3841,7 @@ GS 32.266
 
 01.01.1996
 
-§ 15 Abs. 4, lit. 2.
+§ 15 Abs. 4, Bst. 2.
 
 geändert
 
@@ -3867,8 +3883,8 @@ GS 24.293
 
 180
 
-67
-Beschluss
+68
+Beschlussdatum
 
 Inkraft seit
 
@@ -4072,7 +4088,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 2.
+§ 47 Abs. 1, Bst. 2.
 
 geändert
 
@@ -4082,7 +4098,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 3.
+§ 47 Abs. 1, Bst. 3.
 
 geändert
 
@@ -4092,7 +4108,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 4.
+§ 47 Abs. 1, Bst. 4.
 
 geändert
 
@@ -4102,7 +4118,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 7.
+§ 47 Abs. 1, Bst. 7.
 
 geändert
 
@@ -4112,7 +4128,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 9.
+§ 47 Abs. 1, Bst. 9.
 
 aufgehoben
 
@@ -4122,7 +4138,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 10.
+§ 47 Abs. 1, Bst. 10.
 
 geändert
 
@@ -4132,7 +4148,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 12.
+§ 47 Abs. 1, Bst. 12.
 
 aufgehoben
 
@@ -4142,7 +4158,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 17.
+§ 47 Abs. 1, Bst. 17.
 
 geändert
 
@@ -4152,7 +4168,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 19.
+§ 47 Abs. 1, Bst. 19.
 
 eingefügt
 
@@ -4162,7 +4178,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 20.
+§ 47 Abs. 1, Bst. 20.
 
 eingefügt
 
@@ -4172,7 +4188,7 @@ GS 32.266
 
 01.01.1996
 
-§ 47 Abs. 1, lit. 21.
+§ 47 Abs. 1, Bst. 21.
 
 eingefügt
 
@@ -4294,8 +4310,8 @@ GS 24.293
 
 180
 
-68
-Beschluss
+69
+Beschlussdatum
 
 Inkraft seit
 
@@ -4721,8 +4737,8 @@ GS 24.293
 
 180
 
-69
-Beschluss
+70
+Beschlussdatum
 
 Inkraft seit
 
@@ -5137,433 +5153,6 @@ GS 32.266
 01.01.1996
 
 § 124
-
-totalrevidiert
-
-GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-70
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.06.1995
-
-01.01.1996
-
-§ 127 Abs. 2
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 131 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 135 Abs. 2
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 135a Abs. 2
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 135a Abs. 3
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 138 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 141
-
-totalrevidiert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 142 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw.
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 144 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 145 Abs. 2
-
-aufgehoben
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 146
-
-Titel geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 146 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 146 Abs. 2
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 146 Abs. 3
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 147 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 147 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 148
-
-Titel geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 148 Abs. 2
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 148 Abs. 3
-
-eingefügt
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-Titel 5.1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 156 Abs. 2
-
-aufgehoben
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-Titel 5.2
-
-eingefügt
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 157
-
-Titel geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 157b
-
-eingefügt
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-Titel 5.3
-
-aufgehoben
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 158 Abs. 4
-
-aufgehoben
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 160
-
-Titel geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 160 Abs. 2
-
-aufgehoben
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 161
-
-totalrevidiert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 162
-
-totalrevidiert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 164 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 164 Abs. 2
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 168
-
-totalrevidiert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 169 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 169 Abs. 1
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 170
-
-aufgehoben
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 171 Abs. 2
-
-geändert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 171p Abs. 2
-
-eingefügt
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 182a
-
-totalrevidiert
-
-GS 32.266
-
-12.06.1995
-
-01.01.1996
-
-§ 182b
 
 totalrevidiert
 
@@ -5576,7 +5165,7 @@ GS 24.293
 180
 
 71
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5585,6 +5174,434 @@ Element
 Wirkung
 
 Publiziert mit
+
+12.06.1995
+
+01.01.1996
+
+§ 127 Abs. 2
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 131 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 135 Abs. 2
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 135a Abs. 2
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 135a Abs. 3
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 138 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 141
+
+totalrevidiert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 142 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident
+
+geändert
+
+GS 32.266
+
+bzw.
+12.06.1995
+
+01.01.1996
+
+§ 144 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 145 Abs. 2
+
+aufgehoben
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 146
+
+Titel geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 146 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 146 Abs. 2
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 146 Abs. 3
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 147 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 147 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 148
+
+Titel geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 148 Abs. 2
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 148 Abs. 3
+
+eingefügt
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+Titel 5.1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 156 Abs. 2
+
+aufgehoben
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+Titel 5.2
+
+eingefügt
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 157
+
+Titel geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 157b
+
+eingefügt
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+Titel 5.3
+
+aufgehoben
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 158 Abs. 4
+
+aufgehoben
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 160
+
+Titel geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 160 Abs. 2
+
+aufgehoben
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 161
+
+totalrevidiert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 162
+
+totalrevidiert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 164 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 164 Abs. 2
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 168
+
+totalrevidiert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 169 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 169 Abs. 1
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 170
+
+aufgehoben
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 171 Abs. 2
+
+geändert
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 171p Abs. 2
+
+eingefügt
+
+GS 32.266
+
+12.06.1995
+
+01.01.1996
+
+§ 182a
+
+totalrevidiert
+
+GS 32.266
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+72
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.06.1995
+
+01.01.1996
+
+§ 182b
+
+totalrevidiert
+
+GS 32.266
 
 12.06.1995
 
@@ -5680,7 +5697,7 @@ GS 32.266
 
 01.01.1998
 
-§ 40 Abs. 1, lit. 2.
+§ 40 Abs. 1, Bst. 2.
 
 geändert
 
@@ -5710,7 +5727,7 @@ GS 32.793
 
 01.01.1998
 
-§ 42 Abs. 1, lit. 6.
+§ 42 Abs. 1, Bst. 6.
 
 eingefügt
 
@@ -5750,7 +5767,7 @@ GS 32.793
 
 01.01.1998
 
-§ 72 Abs. 1, lit. 2.
+§ 72 Abs. 1, Bst. 2.
 
 geändert
 
@@ -5790,7 +5807,7 @@ GS 32.793
 
 01.01.1999
 
-§ 47 Abs. 1, lit. 7.bis
+§ 47 Abs. 1, Bst. 7.bis
 
 geändert
 
@@ -5860,7 +5877,7 @@ GS 34.666
 
 01.08.2003
 
-§ 166 Abs. 1, lit. 4
+§ 166 Abs. 1, Bst. 4
 
 geändert
 
@@ -5986,6 +6003,23 @@ eingefügt
 
 GS 34.1211
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+73
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 19.06.2003
 
 01.01.2004
@@ -5995,23 +6029,6 @@ GS 34.1211
 totalrevidiert
 
 GS 34.1211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-72
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 19.06.2003
 
@@ -6207,7 +6224,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 47 Abs. 1, lit. 13.
+§ 47 Abs. 1, Bst. 13.
 
 geändert
 
@@ -6217,7 +6234,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 47 Abs. 1, lit. 14bis.
+§ 47 Abs. 1, Bst. 14bis.
 
 eingefügt
 
@@ -6227,7 +6244,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 47 Abs. 1, lit. 14quater.
+§ 47 Abs. 1, Bst. 14quater.
 
 eingefügt
 
@@ -6237,7 +6254,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 47 Abs. 1, lit. 15.
+§ 47 Abs. 1, Bst. 15.
 
 geändert
 
@@ -6247,7 +6264,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 47 Abs. 1, lit. 16.
+§ 47 Abs. 1, Bst. 16.
 
 geändert
 
@@ -6257,7 +6274,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 48 Abs. 1, lit. abis.
+§ 48 Abs. 1, Bst. abis.
 
 eingefügt
 
@@ -6413,6 +6430,23 @@ geändert
 
 GS 34.1211
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+74
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 19.06.2003
 
 01.01.2004
@@ -6422,23 +6456,6 @@ GS 34.1211
 geändert
 
 GS 34.1211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-73
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 19.06.2003
 
@@ -6554,7 +6571,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 168 Abs. 1, lit. c.
+§ 168 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -6564,7 +6581,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 168 Abs. 1, lit. d.
+§ 168 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -6574,7 +6591,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 168 Abs. 1, lit. e.
+§ 168 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -6584,7 +6601,7 @@ GS 34.1211
 
 01.01.2004
 
-§ 168 Abs. 1, lit. f.
+§ 168 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -6840,6 +6857,23 @@ totalrevidiert
 
 GS 36.737
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+75
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 24.04.2008
 
 01.09.2008
@@ -6849,23 +6883,6 @@ GS 36.737
 geändert
 
 GS 36.737
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-74
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 12.03.2009
 
@@ -6981,7 +6998,7 @@ GS 37.749
 
 01.01.2012
 
-§ 40 Abs. 1, lit. 4.
+§ 40 Abs. 1, Bst. 4.
 
 geändert
 
@@ -6991,7 +7008,7 @@ GS 37.749
 
 01.01.2012
 
-§ 47 Abs. 1, lit. 4bis.
+§ 47 Abs. 1, Bst. 4bis.
 
 geändert
 
@@ -7001,7 +7018,7 @@ GS 37.749
 
 01.01.2012
 
-§ 47 Abs. 1, lit. 5.
+§ 47 Abs. 1, Bst. 5.
 
 geändert
 
@@ -7011,7 +7028,7 @@ GS 37.749
 
 01.01.2012
 
-§ 47 Abs. 1, lit. 11.
+§ 47 Abs. 1, Bst. 11.
 
 geändert
 
@@ -7021,7 +7038,7 @@ GS 37.749
 
 01.01.2012
 
-§ 47 Abs. 1, lit. 14.
+§ 47 Abs. 1, Bst. 14.
 
 aufgehoben
 
@@ -7031,7 +7048,7 @@ GS 37.749
 
 01.01.2012
 
-§ 47 Abs. 1, lit. 17bis.
+§ 47 Abs. 1, Bst. 17bis.
 
 eingefügt
 
@@ -7041,7 +7058,7 @@ GS 37.749
 
 01.01.2012
 
-§ 47 Abs. 1, lit. 18.
+§ 47 Abs. 1, Bst. 18.
 
 geändert
 
@@ -7051,7 +7068,7 @@ GS 37.749
 
 01.01.2012
 
-§ 48 Abs. 1, lit. b.
+§ 48 Abs. 1, Bst. b.
 
 geändert
 
@@ -7061,7 +7078,7 @@ GS 37.749
 
 01.01.2012
 
-§ 49 Abs. 3, lit. a.
+§ 49 Abs. 3, Bst. a.
 
 geändert
 
@@ -7267,6 +7284,23 @@ geändert
 
 GS 37.749
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+76
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 22.09.2011
 
 01.01.2012
@@ -7276,23 +7310,6 @@ Titel 3.3.1.6.3
 eingefügt
 
 GS 37.749
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-75
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 22.09.2011
 
@@ -7468,7 +7485,7 @@ GS 37.749
 
 01.01.2012
 
-§ 160 Abs. 1, lit. a.
+§ 160 Abs. 1, Bst. a.
 
 geändert
 
@@ -7598,7 +7615,7 @@ GS 37.749
 
 01.01.2012
 
-§ 171 Abs. 1, lit. 1.
+§ 171 Abs. 1, Bst. 1.
 
 geändert
 
@@ -7688,17 +7705,7 @@ wg. GS 37.893
 
 01.01.2013
 
-§ 47 Abs. 1, lit. 14ter.
-
-geändert
-
-wg. GS 37.893
-
-08.03.2012
-
-01.01.2013
-
-§ 49b Abs. 1
+§ 47 Abs. 1, Bst. 14ter.
 
 geändert
 
@@ -7710,8 +7717,8 @@ GS 24.293
 
 180
 
-76
-Beschluss
+77
+Beschlussdatum
 
 Inkraft seit
 
@@ -7720,6 +7727,16 @@ Element
 Wirkung
 
 Publiziert mit
+
+08.03.2012
+
+01.01.2013
+
+§ 49b Abs. 1
+
+geändert
+
+wg. GS 37.893
 
 08.03.2012
 
@@ -7735,7 +7752,7 @@ wg. GS 37.893
 
 01.01.2013
 
-§ 99 Abs. 1, lit. bbis.
+§ 99 Abs. 1, Bst. bbis.
 
 eingefügt
 
@@ -7745,7 +7762,7 @@ wg. GS 37.893
 
 01.01.2013
 
-§ 102 Abs. 2, lit. bbis.
+§ 102 Abs. 2, Bst. bbis.
 
 eingefügt
 
@@ -7755,7 +7772,7 @@ wg. GS 37.893
 
 01.01.2013
 
-§ 168 Abs. 1, lit. abis.
+§ 168 Abs. 1, Bst. abis.
 
 aufgehoben
 
@@ -7765,7 +7782,7 @@ wg. GS 37.893
 
 01.01.2013
 
-§ 168 Abs. 1, lit. cbis.
+§ 168 Abs. 1, Bst. cbis.
 
 eingefügt
 
@@ -7775,7 +7792,7 @@ wg. GS 37.893
 
 01.01.2013
 
-§ 168 Abs. 1, lit. cter.
+§ 168 Abs. 1, Bst. cter.
 
 eingefügt
 
@@ -7805,7 +7822,7 @@ GS 37.1081
 
 01.01.2015
 
-§ 40 Abs. 1, lit. 2.
+§ 40 Abs. 1, Bst. 2.
 
 geändert
 
@@ -7835,7 +7852,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 42 Abs. 1, lit. 1.
+§ 42 Abs. 1, Bst. 1.
 
 aufgehoben
 
@@ -7845,7 +7862,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 42 Abs. 1, lit. 2.
+§ 42 Abs. 1, Bst. 2.
 
 aufgehoben
 
@@ -7855,7 +7872,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 42 Abs. 1, lit. 3.
+§ 42 Abs. 1, Bst. 3.
 
 aufgehoben
 
@@ -7865,7 +7882,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 42 Abs. 1, lit. 4.
+§ 42 Abs. 1, Bst. 4.
 
 aufgehoben
 
@@ -7875,7 +7892,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 42 Abs. 1, lit. 5.
+§ 42 Abs. 1, Bst. 5.
 
 aufgehoben
 
@@ -7885,7 +7902,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 42 Abs. 1, lit. 6.
+§ 42 Abs. 1, Bst. 6.
 
 aufgehoben
 
@@ -7945,7 +7962,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 1, lit. 1.
+§ 44 Abs. 1, Bst. 1.
 
 aufgehoben
 
@@ -7955,7 +7972,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 1, lit. 2.
+§ 44 Abs. 1, Bst. 2.
 
 aufgehoben
 
@@ -7965,7 +7982,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 1, lit. 3.
+§ 44 Abs. 1, Bst. 3.
 
 aufgehoben
 
@@ -7975,7 +7992,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 1, lit. 4.
+§ 44 Abs. 1, Bst. 4.
 
 aufgehoben
 
@@ -7995,7 +8012,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 2, lit. a.
+§ 44 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -8005,7 +8022,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 2, lit. b.
+§ 44 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -8025,7 +8042,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 3, lit. a.
+§ 44 Abs. 3, Bst. a.
 
 eingefügt
 
@@ -8035,7 +8052,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 3, lit. b.
+§ 44 Abs. 3, Bst. b.
 
 eingefügt
 
@@ -8045,7 +8062,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 3, lit. c.
+§ 44 Abs. 3, Bst. c.
 
 eingefügt
 
@@ -8055,7 +8072,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 3, lit. d.
+§ 44 Abs. 3, Bst. d.
 
 eingefügt
 
@@ -8065,7 +8082,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 3, lit. e.
+§ 44 Abs. 3, Bst. e.
 
 eingefügt
 
@@ -8075,7 +8092,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 44 Abs. 3, lit. f.
+§ 44 Abs. 3, Bst. f.
 
 eingefügt
 
@@ -8121,24 +8138,14 @@ Titel geändert
 
 GS 2014.045
 
-16.01.2014
-
-01.01.2015
-
-§ 46a Abs. 1
-
-geändert
-
-GS 2014.045
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
 
 180
 
-77
-Beschluss
+78
+Beschlussdatum
 
 Inkraft seit
 
@@ -8152,7 +8159,7 @@ Publiziert mit
 
 01.01.2015
 
-§ 46a Abs. 1, lit. a.
+§ 46a Abs. 1
 
 geändert
 
@@ -8162,7 +8169,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 46a Abs. 1, lit. b.
+§ 46a Abs. 1, Bst. a.
 
 geändert
 
@@ -8172,7 +8179,17 @@ GS 2014.045
 
 01.01.2015
 
-§ 46a Abs. 1, lit. c.
+§ 46a Abs. 1, Bst. b.
+
+geändert
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+§ 46a Abs. 1, Bst. c.
 
 eingefügt
 
@@ -8192,7 +8209,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 46a Abs. 2, lit. a.
+§ 46a Abs. 2, Bst. a.
 
 eingefügt
 
@@ -8202,7 +8219,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 46a Abs. 2, lit. b.
+§ 46a Abs. 2, Bst. b.
 
 eingefügt
 
@@ -8232,7 +8249,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 72 Abs. 1, lit. 2.
+§ 72 Abs. 1, Bst. 2.
 
 geändert
 
@@ -8332,7 +8349,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 82 Abs. 1, lit. a.
+§ 82 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -8342,7 +8359,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 82 Abs. 1, lit. b.
+§ 82 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -8352,7 +8369,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 82 Abs. 1, lit. c.
+§ 82 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -8422,7 +8439,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 83 Abs. 2, lit. a.
+§ 83 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -8432,7 +8449,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 83 Abs. 2, lit. b.
+§ 83 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -8442,7 +8459,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 83 Abs. 2, lit. c.
+§ 83 Abs. 2, Bst. c.
 
 eingefügt
 
@@ -8474,10 +8491,11 @@ GS 2014.045
 
 Anhang 1
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.045
 
+dert
 23.10.2014
 
 01.07.2015
@@ -8538,6 +8556,23 @@ geändert
 
 GS 2015.038
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+79
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 23.10.2014
 
 01.07.2015
@@ -8557,23 +8592,6 @@ GS 2015.038
 geändert
 
 GS 2015.038
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-78
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 23.10.2014
 
@@ -8679,7 +8697,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 12a Abs. 1, lit. a.
+§ 12a Abs. 1, Bst. a.
 
 geändert
 
@@ -8709,7 +8727,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 34bbis Abs. 4, lit. c.
+§ 34bbis Abs. 4, Bst. c.
 
 geändert
 
@@ -8749,7 +8767,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 46b Abs. 1, lit. a.
+§ 46b Abs. 1, Bst. a.
 
 eingefügt
 
@@ -8759,7 +8777,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 46b Abs. 1, lit. b.
+§ 46b Abs. 1, Bst. b.
 
 eingefügt
 
@@ -8769,7 +8787,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 46b Abs. 1, lit. c.
+§ 46b Abs. 1, Bst. c.
 
 eingefügt
 
@@ -8789,7 +8807,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 46b Abs. 2, lit. a.
+§ 46b Abs. 2, Bst. a.
 
 eingefügt
 
@@ -8799,7 +8817,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 46b Abs. 2, lit. b.
+§ 46b Abs. 2, Bst. b.
 
 eingefügt
 
@@ -8819,7 +8837,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 49 Abs. 3, lit. a.
+§ 49 Abs. 3, Bst. a.
 
 geändert
 
@@ -8849,7 +8867,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 49a Abs. 1, lit. a.
+§ 49a Abs. 1, Bst. a.
 
 eingefügt
 
@@ -8859,7 +8877,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 49a Abs. 1, lit. b.
+§ 49a Abs. 1, Bst. b.
 
 eingefügt
 
@@ -8965,6 +8983,23 @@ eingefügt
 
 GS 2017.041
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+80
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 01.06.2017
 
 01.01.2018
@@ -8984,23 +9019,6 @@ GS 2017.041
 eingefügt
 
 GS 2017.041
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-79
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 01.06.2017
 
@@ -9206,7 +9224,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 121 Abs. 4, lit. a.
+§ 121 Abs. 4, Bst. a.
 
 geändert
 
@@ -9246,7 +9264,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 157b Abs. 2, lit. c.
+§ 157b Abs. 2, Bst. c.
 
 geändert
 
@@ -9286,7 +9304,7 @@ GS 2017.041
 
 01.01.2018
 
-§ 160 Abs. 1, lit. c.
+§ 160 Abs. 1, Bst. c.
 
 geändert
 
@@ -9392,6 +9410,23 @@ geändert
 
 GS 2021.043
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+81
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 28.01.2021
 
 01.07.2021
@@ -9406,34 +9441,17 @@ GS 2021.043
 
 01.07.2021
 
-§ 44 Abs. 1, lit. a.
+§ 44 Abs. 1, Bst. a.
 
 eingefügt
 
 GS 2021.043
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-80
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 28.01.2021
 
 01.07.2021
 
-§ 44 Abs. 1, lit. b.
+§ 44 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -9491,6 +9509,46 @@ GS 2022.088
 
 15.09.2022
 
+01.08.2024
+
+§ 80 Abs. 2
+
+eingefügt
+
+GS 2023.018
+
+15.09.2022
+
+01.08.2024
+
+§ 90a
+
+eingefügt
+
+GS 2023.018
+
+15.09.2022
+
+01.08.2024
+
+§ 91 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.018
+
+15.09.2022
+
+01.08.2024
+
+§ 91 Abs. 1, Bst. abis.
+
+eingefügt
+
+GS 2023.018
+
+15.09.2022
+
 01.04.2023
 
 § 185b
@@ -9502,6 +9560,16 @@ GS 2023.018
 15.09.2022
 
 01.04.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.018
+
+15.09.2022
+
+01.08.2024
 
 Anhang 1
 
@@ -9553,7 +9621,7 @@ GS 2023.032
 
 01.07.2023
 
-§ 49 Abs. 3, lit. d.
+§ 49 Abs. 3, Bst. d.
 
 aufgehoben
 
@@ -9593,7 +9661,7 @@ GS 2023.032
 
 01.01.2024
 
-§ 34bbis Abs. 2, lit. e.
+§ 34bbis Abs. 2, Bst. e.
 
 aufgehoben
 
@@ -9615,12 +9683,12 @@ GS 24.293
 
 180
 
-81
+82
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -9868,7 +9936,7 @@ eingefügt
 
 GS 34.1211
 
-§ 12a Abs. 1, lit. a.
+§ 12a Abs. 1, Bst. a.
 
 01.06.2017
 
@@ -9928,7 +9996,7 @@ aufgehoben
 
 wg. GS 37.893
 
-§ 15 Abs. 4, lit. 2.
+§ 15 Abs. 4, Bst. 2.
 
 12.06.1995
 
@@ -10014,10 +10082,10 @@ GS 24.293
 
 180
 
-82
+83
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -10355,7 +10423,7 @@ eingefügt
 
 wg. GS 37.893
 
-§ 34bbis Abs. 2, lit. e.
+§ 34bbis Abs. 2, Bst. e.
 
 14.09.2023
 
@@ -10365,7 +10433,7 @@ aufgehoben
 
 GS 2023.082
 
-§ 34bbis Abs. 4, lit. c.
+§ 34bbis Abs. 4, Bst. c.
 
 01.06.2017
 
@@ -10441,10 +10509,10 @@ GS 24.293
 
 180
 
-83
+84
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -10582,7 +10650,7 @@ totalrevidiert
 
 GS 37.749
 
-§ 40 Abs. 1, lit. 2.
+§ 40 Abs. 1, Bst. 2.
 
 28.11.1996
 
@@ -10592,7 +10660,7 @@ geändert
 
 GS 32.793
 
-§ 40 Abs. 1, lit. 2.
+§ 40 Abs. 1, Bst. 2.
 
 16.01.2014
 
@@ -10602,7 +10670,7 @@ geändert
 
 GS 2014.045
 
-§ 40 Abs. 1, lit. 4.
+§ 40 Abs. 1, Bst. 4.
 
 22.09.2011
 
@@ -10652,7 +10720,7 @@ geändert
 
 GS 2014.045
 
-§ 42 Abs. 1, lit. 1.
+§ 42 Abs. 1, Bst. 1.
 
 16.01.2014
 
@@ -10662,7 +10730,7 @@ aufgehoben
 
 GS 2014.045
 
-§ 42 Abs. 1, lit. 2.
+§ 42 Abs. 1, Bst. 2.
 
 16.01.2014
 
@@ -10672,7 +10740,7 @@ aufgehoben
 
 GS 2014.045
 
-§ 42 Abs. 1, lit. 3.
+§ 42 Abs. 1, Bst. 3.
 
 16.01.2014
 
@@ -10682,7 +10750,7 @@ aufgehoben
 
 GS 2014.045
 
-§ 42 Abs. 1, lit. 4.
+§ 42 Abs. 1, Bst. 4.
 
 16.01.2014
 
@@ -10692,7 +10760,7 @@ aufgehoben
 
 GS 2014.045
 
-§ 42 Abs. 1, lit. 5.
+§ 42 Abs. 1, Bst. 5.
 
 16.01.2014
 
@@ -10702,7 +10770,7 @@ aufgehoben
 
 GS 2014.045
 
-§ 42 Abs. 1, lit. 6.
+§ 42 Abs. 1, Bst. 6.
 
 28.11.1996
 
@@ -10712,7 +10780,7 @@ eingefügt
 
 GS 32.793
 
-§ 42 Abs. 1, lit. 6.
+§ 42 Abs. 1, Bst. 6.
 
 16.01.2014
 
@@ -10822,7 +10890,7 @@ geändert
 
 GS 2021.043
 
-§ 44 Abs. 1, lit. a.
+§ 44 Abs. 1, Bst. a.
 
 28.01.2021
 
@@ -10832,7 +10900,7 @@ eingefügt
 
 GS 2021.043
 
-§ 44 Abs. 1, lit. b.
+§ 44 Abs. 1, Bst. b.
 
 28.01.2021
 
@@ -10842,7 +10910,7 @@ eingefügt
 
 GS 2021.043
 
-§ 44 Abs. 1, lit. 1.
+§ 44 Abs. 1, Bst. 1.
 
 16.01.2014
 
@@ -10852,7 +10920,7 @@ aufgehoben
 
 GS 2014.045
 
-§ 44 Abs. 1, lit. 2.
+§ 44 Abs. 1, Bst. 2.
 
 16.01.2014
 
@@ -10868,10 +10936,10 @@ GS 24.293
 
 180
 
-84
+85
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -10879,7 +10947,7 @@ Wirkung
 
 Publiziert mit
 
-§ 44 Abs. 1, lit. 3.
+§ 44 Abs. 1, Bst. 3.
 
 16.01.2014
 
@@ -10889,7 +10957,7 @@ aufgehoben
 
 GS 2014.045
 
-§ 44 Abs. 1, lit. 4.
+§ 44 Abs. 1, Bst. 4.
 
 16.01.2014
 
@@ -10909,7 +10977,7 @@ geändert
 
 GS 2014.045
 
-§ 44 Abs. 2, lit. a.
+§ 44 Abs. 2, Bst. a.
 
 16.01.2014
 
@@ -10919,7 +10987,7 @@ eingefügt
 
 GS 2014.045
 
-§ 44 Abs. 2, lit. b.
+§ 44 Abs. 2, Bst. b.
 
 16.01.2014
 
@@ -10939,7 +11007,7 @@ geändert
 
 GS 2014.045
 
-§ 44 Abs. 3, lit. a.
+§ 44 Abs. 3, Bst. a.
 
 16.01.2014
 
@@ -10949,7 +11017,7 @@ eingefügt
 
 GS 2014.045
 
-§ 44 Abs. 3, lit. b.
+§ 44 Abs. 3, Bst. b.
 
 16.01.2014
 
@@ -10959,7 +11027,7 @@ eingefügt
 
 GS 2014.045
 
-§ 44 Abs. 3, lit. c.
+§ 44 Abs. 3, Bst. c.
 
 16.01.2014
 
@@ -10969,7 +11037,7 @@ eingefügt
 
 GS 2014.045
 
-§ 44 Abs. 3, lit. d.
+§ 44 Abs. 3, Bst. d.
 
 16.01.2014
 
@@ -10979,7 +11047,7 @@ eingefügt
 
 GS 2014.045
 
-§ 44 Abs. 3, lit. e.
+§ 44 Abs. 3, Bst. e.
 
 16.01.2014
 
@@ -10989,7 +11057,7 @@ eingefügt
 
 GS 2014.045
 
-§ 44 Abs. 3, lit. f.
+§ 44 Abs. 3, Bst. f.
 
 16.01.2014
 
@@ -11119,7 +11187,7 @@ geändert
 
 GS 2014.045
 
-§ 46a Abs. 1, lit. a.
+§ 46a Abs. 1, Bst. a.
 
 16.01.2014
 
@@ -11129,7 +11197,7 @@ geändert
 
 GS 2014.045
 
-§ 46a Abs. 1, lit. b.
+§ 46a Abs. 1, Bst. b.
 
 16.01.2014
 
@@ -11139,7 +11207,7 @@ geändert
 
 GS 2014.045
 
-§ 46a Abs. 1, lit. c.
+§ 46a Abs. 1, Bst. c.
 
 16.01.2014
 
@@ -11159,7 +11227,7 @@ geändert
 
 GS 2014.045
 
-§ 46a Abs. 2, lit. a.
+§ 46a Abs. 2, Bst. a.
 
 16.01.2014
 
@@ -11169,7 +11237,7 @@ eingefügt
 
 GS 2014.045
 
-§ 46a Abs. 2, lit. b.
+§ 46a Abs. 2, Bst. b.
 
 16.01.2014
 
@@ -11259,7 +11327,7 @@ geändert
 
 GS 2022.088
 
-§ 46b Abs. 1, lit. a.
+§ 46b Abs. 1, Bst. a.
 
 01.06.2017
 
@@ -11269,7 +11337,7 @@ eingefügt
 
 GS 2017.041
 
-§ 46b Abs. 1, lit. b.
+§ 46b Abs. 1, Bst. b.
 
 01.06.2017
 
@@ -11279,7 +11347,7 @@ eingefügt
 
 GS 2017.041
 
-§ 46b Abs. 1, lit. c.
+§ 46b Abs. 1, Bst. c.
 
 01.06.2017
 
@@ -11295,10 +11363,10 @@ GS 24.293
 
 180
 
-85
+86
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -11316,7 +11384,7 @@ geändert
 
 GS 2017.041
 
-§ 46b Abs. 2, lit. a.
+§ 46b Abs. 2, Bst. a.
 
 01.06.2017
 
@@ -11326,7 +11394,7 @@ eingefügt
 
 GS 2017.041
 
-§ 46b Abs. 2, lit. b.
+§ 46b Abs. 2, Bst. b.
 
 01.06.2017
 
@@ -11366,7 +11434,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 2.
+§ 47 Abs. 1, Bst. 2.
 
 12.06.1995
 
@@ -11376,7 +11444,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 3.
+§ 47 Abs. 1, Bst. 3.
 
 12.06.1995
 
@@ -11386,7 +11454,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 4.
+§ 47 Abs. 1, Bst. 4.
 
 12.06.1995
 
@@ -11396,7 +11464,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 4bis.
+§ 47 Abs. 1, Bst. 4bis.
 
 22.09.2011
 
@@ -11406,7 +11474,7 @@ geändert
 
 GS 37.749
 
-§ 47 Abs. 1, lit. 5.
+§ 47 Abs. 1, Bst. 5.
 
 22.09.2011
 
@@ -11416,7 +11484,7 @@ geändert
 
 GS 37.749
 
-§ 47 Abs. 1, lit. 7.
+§ 47 Abs. 1, Bst. 7.
 
 12.06.1995
 
@@ -11426,7 +11494,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 7.bis
+§ 47 Abs. 1, Bst. 7.bis
 
 08.01.1998
 
@@ -11436,7 +11504,7 @@ geändert
 
 GS 33.336
 
-§ 47 Abs. 1, lit. 9.
+§ 47 Abs. 1, Bst. 9.
 
 12.06.1995
 
@@ -11446,7 +11514,7 @@ aufgehoben
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 10.
+§ 47 Abs. 1, Bst. 10.
 
 12.06.1995
 
@@ -11456,7 +11524,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 11.
+§ 47 Abs. 1, Bst. 11.
 
 22.09.2011
 
@@ -11466,7 +11534,7 @@ geändert
 
 GS 37.749
 
-§ 47 Abs. 1, lit. 12.
+§ 47 Abs. 1, Bst. 12.
 
 12.06.1995
 
@@ -11476,7 +11544,7 @@ aufgehoben
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 13.
+§ 47 Abs. 1, Bst. 13.
 
 19.06.2003
 
@@ -11486,7 +11554,7 @@ geändert
 
 GS 34.1211
 
-§ 47 Abs. 1, lit. 14.
+§ 47 Abs. 1, Bst. 14.
 
 22.09.2011
 
@@ -11496,7 +11564,7 @@ aufgehoben
 
 GS 37.749
 
-§ 47 Abs. 1, lit. 14bis.
+§ 47 Abs. 1, Bst. 14bis.
 
 19.06.2003
 
@@ -11506,7 +11574,7 @@ eingefügt
 
 GS 34.1211
 
-§ 47 Abs. 1, lit. 14ter.
+§ 47 Abs. 1, Bst. 14ter.
 
 08.03.2012
 
@@ -11516,7 +11584,7 @@ geändert
 
 wg. GS 37.893
 
-§ 47 Abs. 1, lit. 14quater.
+§ 47 Abs. 1, Bst. 14quater.
 
 19.06.2003
 
@@ -11526,7 +11594,7 @@ eingefügt
 
 GS 34.1211
 
-§ 47 Abs. 1, lit. 15.
+§ 47 Abs. 1, Bst. 15.
 
 19.06.2003
 
@@ -11536,7 +11604,7 @@ geändert
 
 GS 34.1211
 
-§ 47 Abs. 1, lit. 16.
+§ 47 Abs. 1, Bst. 16.
 
 19.06.2003
 
@@ -11546,7 +11614,7 @@ geändert
 
 GS 34.1211
 
-§ 47 Abs. 1, lit. 17.
+§ 47 Abs. 1, Bst. 17.
 
 12.06.1995
 
@@ -11556,7 +11624,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 17bis.
+§ 47 Abs. 1, Bst. 17bis.
 
 22.09.2011
 
@@ -11566,7 +11634,7 @@ eingefügt
 
 GS 37.749
 
-§ 47 Abs. 1, lit. 18.
+§ 47 Abs. 1, Bst. 18.
 
 22.09.2011
 
@@ -11576,7 +11644,7 @@ geändert
 
 GS 37.749
 
-§ 47 Abs. 1, lit. 19.
+§ 47 Abs. 1, Bst. 19.
 
 12.06.1995
 
@@ -11586,7 +11654,7 @@ eingefügt
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 20.
+§ 47 Abs. 1, Bst. 20.
 
 12.06.1995
 
@@ -11596,7 +11664,7 @@ eingefügt
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 21.
+§ 47 Abs. 1, Bst. 21.
 
 12.06.1995
 
@@ -11636,7 +11704,7 @@ totalrevidiert
 
 GS 32.266
 
-§ 48 Abs. 1, lit. abis.
+§ 48 Abs. 1, Bst. abis.
 
 19.06.2003
 
@@ -11646,7 +11714,7 @@ eingefügt
 
 GS 34.1211
 
-§ 48 Abs. 1, lit. b.
+§ 48 Abs. 1, Bst. b.
 
 22.09.2011
 
@@ -11686,7 +11754,7 @@ eingefügt
 
 GS 2023.032
 
-§ 49 Abs. 3, lit. a.
+§ 49 Abs. 3, Bst. a.
 
 22.09.2011
 
@@ -11696,7 +11764,7 @@ geändert
 
 GS 37.749
 
-§ 49 Abs. 3, lit. a.
+§ 49 Abs. 3, Bst. a.
 
 01.06.2017
 
@@ -11706,7 +11774,7 @@ geändert
 
 GS 2017.041
 
-§ 49 Abs. 3, lit. d.
+§ 49 Abs. 3, Bst. d.
 
 09.02.2023
 
@@ -11722,10 +11790,10 @@ GS 24.293
 
 180
 
-86
+87
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -11763,7 +11831,7 @@ geändert
 
 GS 2017.041
 
-§ 49a Abs. 1, lit. a.
+§ 49a Abs. 1, Bst. a.
 
 01.06.2017
 
@@ -11773,7 +11841,7 @@ eingefügt
 
 GS 2017.041
 
-§ 49a Abs. 1, lit. b.
+§ 49a Abs. 1, Bst. b.
 
 01.06.2017
 
@@ -12149,10 +12217,10 @@ GS 24.293
 
 180
 
-87
+88
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -12576,10 +12644,10 @@ GS 24.293
 
 180
 
-88
+89
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -12687,7 +12755,7 @@ aufgehoben
 
 GS 34.1211
 
-§ 72 Abs. 1, lit. 2.
+§ 72 Abs. 1, Bst. 2.
 
 28.11.1996
 
@@ -12697,7 +12765,7 @@ geändert
 
 GS 32.793
 
-§ 72 Abs. 1, lit. 2.
+§ 72 Abs. 1, Bst. 2.
 
 16.01.2014
 
@@ -12836,6 +12904,16 @@ GS 32.266
 aufgehoben
 
 GS 32.266
+
+§ 80 Abs. 2
+
+15.09.2022
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
 
 § 81 Abs. 1
 
@@ -12987,6 +13065,23 @@ eingefügt
 
 GS 37.749
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+90
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 81a Abs. 2
 
 23.10.2014
@@ -12996,23 +13091,6 @@ GS 37.749
 geändert
 
 GS 2015.038
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-89
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 81b
 
@@ -13064,7 +13142,7 @@ geändert
 
 GS 2014.045
 
-§ 82 Abs. 1, lit. a.
+§ 82 Abs. 1, Bst. a.
 
 16.01.2014
 
@@ -13074,7 +13152,7 @@ eingefügt
 
 GS 2014.045
 
-§ 82 Abs. 1, lit. b.
+§ 82 Abs. 1, Bst. b.
 
 16.01.2014
 
@@ -13084,7 +13162,7 @@ eingefügt
 
 GS 2014.045
 
-§ 82 Abs. 1, lit. c.
+§ 82 Abs. 1, Bst. c.
 
 16.01.2014
 
@@ -13184,7 +13262,7 @@ geändert
 
 GS 2014.045
 
-§ 83 Abs. 2, lit. a.
+§ 83 Abs. 2, Bst. a.
 
 16.01.2014
 
@@ -13194,7 +13272,7 @@ eingefügt
 
 GS 2014.045
 
-§ 83 Abs. 2, lit. b.
+§ 83 Abs. 2, Bst. b.
 
 16.01.2014
 
@@ -13204,7 +13282,7 @@ eingefügt
 
 GS 2014.045
 
-§ 83 Abs. 2, lit. c.
+§ 83 Abs. 2, Bst. c.
 
 16.01.2014
 
@@ -13374,6 +13452,16 @@ geändert
 
 GS 32.266
 
+§ 90a
+
+15.09.2022
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
 § 91
 
 19.06.2003
@@ -13383,6 +13471,43 @@ GS 32.266
 totalrevidiert
 
 GS 34.1211
+
+§ 91 Abs. 1, Bst. a.
+
+15.09.2022
+
+01.08.2024
+
+geändert
+
+GS 2023.018
+
+§ 91 Abs. 1, Bst. abis.
+
+15.09.2022
+
+01.08.2024
+
+eingefügt
+
+GS 2023.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+91
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 92
 
@@ -13423,23 +13548,6 @@ GS 32.266
 geändert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-90
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 95 Abs. 2
 
@@ -13521,7 +13629,7 @@ geändert
 
 GS 37.749
 
-§ 99 Abs. 1, lit. bbis.
+§ 99 Abs. 1, Bst. bbis.
 
 08.03.2012
 
@@ -13631,7 +13739,7 @@ totalrevidiert
 
 GS 34.1211
 
-§ 102 Abs. 2, lit. bbis.
+§ 102 Abs. 2, Bst. bbis.
 
 08.03.2012
 
@@ -13811,6 +13919,23 @@ Titel geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+92
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 108 Abs. 1
 
 12.06.1995
@@ -13850,23 +13975,6 @@ GS 32.266
 geändert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-91
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 109 Abs. 2
 
@@ -14078,7 +14186,7 @@ geändert
 
 GS 2017.041
 
-§ 121 Abs. 4, lit. a.
+§ 121 Abs. 4, Bst. a.
 
 01.06.2017
 
@@ -14238,6 +14346,23 @@ geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+93
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 135a
 
 06.06.1983
@@ -14277,23 +14402,6 @@ GS 32.266
 eingefügt
 
 GS 31.470
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-92
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 137 Abs. 2
 
@@ -14355,7 +14463,7 @@ geändert
 
 GS 32.266
 
-Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw.
+Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident
 
 12.06.1995
 
@@ -14615,7 +14723,7 @@ geändert
 
 GS 37.749
 
-§ 157b Abs. 2, lit. c.
+§ 157b Abs. 2, Bst. c.
 
 01.06.2017
 
@@ -14654,6 +14762,25 @@ Titel 5.3
 aufgehoben
 
 GS 32.266
+
+bzw.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+94
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 158
 
@@ -14705,23 +14832,6 @@ totalrevidiert
 
 GS 37.749
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-93
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 159 Abs. 1
 
 01.06.2017
@@ -14772,7 +14882,7 @@ geändert
 
 GS 37.749
 
-§ 160 Abs. 1, lit. a.
+§ 160 Abs. 1, Bst. a.
 
 22.09.2011
 
@@ -14782,7 +14892,7 @@ geändert
 
 GS 37.749
 
-§ 160 Abs. 1, lit. c.
+§ 160 Abs. 1, Bst. c.
 
 01.06.2017
 
@@ -14982,7 +15092,7 @@ geändert
 
 GS 28.153
 
-§ 166 Abs. 1, lit. 4
+§ 166 Abs. 1, Bst. 4
 
 05.06.2003
 
@@ -15012,7 +15122,7 @@ totalrevidiert
 
 GS 32.266
 
-§ 168 Abs. 1, lit. abis.
+§ 168 Abs. 1, Bst. abis.
 
 08.03.2012
 
@@ -15022,7 +15132,7 @@ aufgehoben
 
 wg. GS 37.893
 
-§ 168 Abs. 1, lit. c.
+§ 168 Abs. 1, Bst. c.
 
 19.06.2003
 
@@ -15032,7 +15142,7 @@ eingefügt
 
 GS 34.1211
 
-§ 168 Abs. 1, lit. cbis.
+§ 168 Abs. 1, Bst. cbis.
 
 08.03.2012
 
@@ -15042,7 +15152,7 @@ eingefügt
 
 wg. GS 37.893
 
-§ 168 Abs. 1, lit. cter.
+§ 168 Abs. 1, Bst. cter.
 
 08.03.2012
 
@@ -15052,7 +15162,7 @@ eingefügt
 
 wg. GS 37.893
 
-§ 168 Abs. 1, lit. d.
+§ 168 Abs. 1, Bst. d.
 
 19.06.2003
 
@@ -15062,7 +15172,7 @@ eingefügt
 
 GS 34.1211
 
-§ 168 Abs. 1, lit. e.
+§ 168 Abs. 1, Bst. e.
 
 19.06.2003
 
@@ -15072,7 +15182,7 @@ eingefügt
 
 GS 34.1211
 
-§ 168 Abs. 1, lit. f.
+§ 168 Abs. 1, Bst. f.
 
 19.06.2003
 
@@ -15081,6 +15191,23 @@ GS 34.1211
 eingefügt
 
 GS 34.1211
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+95
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 168 Abs. 2
 
@@ -15132,23 +15259,6 @@ geändert
 
 GS 2017.041
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-94
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 170
 
 12.06.1995
@@ -15169,7 +15279,7 @@ geändert
 
 GS 37.749
 
-§ 171 Abs. 1, lit. 1.
+§ 171 Abs. 1, Bst. 1.
 
 22.09.2011
 
@@ -15509,6 +15619,23 @@ eingefügt
 
 GS 37.749
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+96
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 177
 
 13.06.1988
@@ -15558,23 +15685,6 @@ GS 32.266
 totalrevidiert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-95
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 182e
 
@@ -15672,10 +15782,11 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.045
 
+dert
 Anhang 1
 
 23.10.2014
@@ -15731,6 +15842,16 @@ Anhang 1
 15.09.2022
 
 01.04.2023
+
+Inhalt geändert
+
+GS 2023.018
+
+Anhang 1
+
+15.09.2022
+
+01.08.2024
 
 Inhalt geändert
 
