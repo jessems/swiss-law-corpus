@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3834/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-Vom 13.05.2003 (Stand 01.01.2024)
+Vom 13.05.2003 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -52,24 +52,20 @@ beschliesst:
 
 <sup>1</sup> Für die Bewilligung von Schuleinstellungen an einzelnen Tagen sind zuständig:
 
-- a. die Schulleitung bei ungewöhnlichen Witterungsverhältnissen im Einzugsgebiet der Schule;
-- b. der Schulrat bei Anlässen im Einzugsgebiet der Schule;
+- a. \* die Schulleitung bei ungewöhnlichen Witterungsverhältnissen sowie bei Anlässen im Einzugsgebiet der Schule;
+- b. \* …
 - c. die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und überkantonaler Bedeutung;
 - d. der kantonale Krisenstab in Katastrophensituationen.
 
-###### § 4a \* Schuleinstellungen für die Umsetzung der Bildungsharmonisierung
+<sup>2</sup> Die Schulleitung meldet der Hauptabteilung Berufs- und Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) beabsichtigte Schuleinstellungen bei Anlässen im Einzugsgebiet der Schule. \*
 
-<sup>1</sup> Für die Umsetzung der Bildungsharmonisierung stehen den Schulen bis und mit Schuljahr 2016/17 Schuleinstellungen von maximal 4 Unterrichtshalbtagen pro Schuljahr zur Verfügung.
-
-<sup>2</sup> Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprache mit der Schulleitungskonferenz in zeitlicher und inhaltlicher Hinsicht festlegen.
-
-<sup>3</sup> Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung zuständig.
+###### § 4a \* …
 
 ###### § 5 Unterrichtszeiten
 
 <sup>1</sup> Eine Lektion dauert 45 Minuten. \*
 
-<sup>2</sup> Eine Schulwoche dauert von Montag bis Freitag. Der Schulrat des einzelnen Gymnasiums kann generell oder für einzelne Anlässe eine abweichende Regelung beschliessen, wenn organisatorische oder räumliche Gründe dies erfordern. \*
+<sup>2</sup> Eine Schulwoche dauert von Montag bis Freitag. Die Schulleitung des einzelnen Gymnasiums kann generell oder für einzelne Anlässe eine abweichende Regelung beschliessen, wenn organisatorische oder räumliche Gründe dies erfordern. \*
 
 <sup>3</sup> Ausfallende Unterrichtszeit ist so weit als möglich vor- oder nachzuholen.
 
@@ -128,7 +124,7 @@ beschliesst:
 
 ###### § 9 Klassenbildung
 
-<sup>1</sup> Die Hauptabteilung Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) koordiniert die Klassenbildung der Gymnasien und genehmigt deren Klassenbildungspläne. \*
+<sup>1</sup> Die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH koordiniert die Klassenbildung der Gymnasien und genehmigt deren Klassenbildungspläne. \*
 
 <sup>2</sup> Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 2008[^3], des Vertrags über das Regionale Gymnasium Laufental-Thierstein vom 27. November 2001[^4] und des Vertrags über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien vom 2. Juni 1998[^5]. \*
 
@@ -143,11 +139,11 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basellandschaftlichen Gymnasium (Maturitätsschule oder Fachmittelschule). \*
 
-<sup>2</sup> Sie haben unter Vorbehalt von § 8 Abs. 2 Anspruch auf Zuteilung zu einem gewünschten Maturitätsprofil (Maturitätsschule) bzw. Berufsfeld (Fachmittelschule). \*
+<sup>2</sup> Sie haben unter Vorbehalt von § 8 Abs. 2 Anspruch auf Zuteilung zu einem gewünschten Maturitätsprofil (Maturitätsschule) bzw. unter Vorbehalt von § 12a Abs. 3 zum gewünschten Berufsfeld (Fachmittelschule). \*
 
-<sup>3</sup> Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Hauptabteilung Mittelschulen der Dienststelle BMH teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung schriftlich mit. \*
+<sup>4</sup> Die Schulleitung der aufnehmenden Schule teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern den Zuteilungsentscheid der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH schriftlich und auf deren Begehren mittels Verfügung mit. \*
 
 ###### § 11 Kurse der Maturitätsschule \*
 
@@ -227,85 +223,126 @@ beschliesst:
 
 <sup>1</sup> Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
 
-<sup>2</sup> Das Schulprogramm enthält insbesondere:
+<sup>2</sup> Das Schulprogramm gibt neben den in den §§ 59, 60d und 82h des Bildungsgesetzes vom 6. Juni 2002[^6] vorgesehenen Bereichen insbesondere Auskunft über: \*
 
-- a. das pädagogische Konzept der Schule;
-- b. die Organisation der Schule;
-- c. die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den Erziehungsberechtigten, den Behörden und anderen Schulen;
-- d. die Form der Mitsprache der Schülerinnen und Schüler;
+- a. \* …
+- b. \* …
+- c. \* die Klärung der Rollen, Kompetenzen und Zuständigkeiten in der Schule sowie die Form der Zusammenarbeit mit den Behörden und anderen Schulen;
+- d. \* …
 - e. die Massnahmen bezüglich Prävention und Gesundheitsförderung;
 - f. die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
-- g. die Bereiche und die Durchführung der internen Evaluation;
+- g. \* die Bereiche der internen Evaluation;
 - h. die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
 - i. das Vorgehen in Konfliktfällen;
-- j. den Einsatz der finanziellen Mittel;
+- j. \* …
 - k. \* die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter;
-- l. \* das Medienkonzept;
+- l. \* das Medien-/ICT-Konzept;
 - m. \* das Konzept zur Begabungs- und Begabtenförderung.
 
-## 3.2 Interne Evaluation
+## 3.2 Qualität und Aufsicht \*
 
-###### § 15 Zielsetzung
+### 3.2.1. Qualitätsentwicklung und -sicherung \*
 
-<sup>1</sup> Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
+###### § 15 Auftrag und Umsetzung \*
 
-###### § 16 Inhalt
+<sup>1</sup> Die Qualitätsentwicklung und -sicherung richtet sich nach § 60a ff. des Bildungsgesetzes vom 6. Juni 2002[^7]. \*
 
-<sup>1</sup> Die interne Evaluation nimmt insbesondere Bezug auf:
+###### § 16 Inhalt der internen Evaluation \*
+
+<sup>1</sup> Die interne Evaluation auf der Ebene der Schule als Organisation hat zum Ziel, Grundlagen zur Verbesserung der Abläufe, der Strukturen und der Schulkultur zu erhalten und Rechenschaft zu geben. Sie umfasst insbesondere: \*
 
 - a. die Überprüfung des Schulprogramms und dessen Realisierung;
-- b. den Unterricht der Lehrerinnen und Lehrer;
+- b. \* …
 - c. die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 - d. die Arbeit der Schulleitung.
 
-###### § 17 Durchführung
+<sup>2</sup> Die interne Evaluation auf der Ebene des Unterrichts hat zum Ziel, Grundlagen zur Sicherung und Steigerung der Unterrichtsqualität der einzelnen Lehrerinnen und Lehrer zu erhalten. \*
 
-<sup>1</sup> Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
+###### § 17 Durchführung und Massnahmen \*
 
-<sup>2</sup> Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
+<sup>1</sup> Die Schülerinnen und Schüler, die Lehrerinnen und Lehrer, die weiteren Mitarbeitenden im pädagogischen, administrativen und ergänzenden Bereich sowie die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen. \*
 
-<sup>3</sup> Das System der internen Evaluation wird im Rahmen des Schulprogramms durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
+<sup>2</sup> … \*
 
-<sup>4</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
+<sup>3</sup> … \*
 
-## 3.3 Externe Evaluation
+<sup>4</sup> Die Schulleitung wertet die Resultate auf Ebene der Schule als Organisation aus. Sie erarbeitet unter Mitwirkung des Schulrats die Massnahmen und unterbreitet sie diesem zur Genehmigung. Diese fliessen in die Schulentwicklungsplanung ein und werden der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH zur Kenntnis gebracht. \*
 
-###### § 18 Zielsetzung
+<sup>5</sup> Die Lehrerinnen und Lehrer reflektieren ihren Unterricht regelmässig unter Einbezug der Ergebnisse der internen Evaluation auf Ebene des Unterrichts und passen ihren Unterricht aufgrund der gewonnenen Erkenntnisse an. \*
 
-<sup>1</sup> Die externe Evaluation ergänzt die interne Evaluation und wird auf diese abgestimmt.
+### 3.2.2. Aufsicht \*
 
-<sup>2</sup> Die externe Evaluation bezweckt insbesondere:
+###### § 17a \* Auftrag und Umsetzung
 
-- a. die Überprüfung und Bewertung des Verfahrens der internen Evaluation;
-- b. die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
-- c. die Vermittlung von Steuerungswissen für die Weiterentwicklung der Schule;
-- d. die Beschaffung von Steuerungswissen für die Weiterentwicklung des kantonalen Bildungssystems.
+<sup>1</sup> Die Aufsicht richtet sich nach den §§ 61a und 61b des Bildungsgesetzes vom 6. Juni 2002[^8].
 
-###### § 19 Inhalt
+<sup>2</sup> Die Dienststelle BMH hat im Rahmen der Aufsicht insbesondere folgende Aufgaben:
 
-<sup>1</sup> Die externe Evaluation nimmt insbesondere Bezug auf:
+- a. Sie befragt die Schulen regelmässig zu massgeblichen, den kantonalen Bildungsauftrag betreffenden Bereichen.
+- b. Sie wertet die Ergebnisse der Befragungen zusammen mit vorliegenden Kennzahlen aus.
+- c. Sie kann zusätzlich die Einhaltung der Vorgaben des Bundes und des Kantons untersuchen, die mit der Erfüllung des Bildungsauftrags im Zusammenhang stehen.
+- d. Sie gibt periodisch Audits in Auftrag, die unter Einbezug der Beteiligten vor Ort ein Bild der Qualität der Arbeit an der Schule vermitteln. Sie zieht hierfür aussenstehende Expertinnen und Experten bei und kann Aufträge an Dritte erteilen.
+- e. Sie kann eine vertiefte Analyse in Auftrag geben, wenn die Funktion der Schule in einem oder mehreren Bereichen nicht gegeben oder gefährdet ist oder aber gefährdet sein könnte.
 
-- a. die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
-- b. die Unterrichtsqualität;
-- c. die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
-- d. die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und Schüler;
-- e. die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
-- f. die Verwendung der finanziellen Mittel;
-- g. die Integration der Genderthematik als Querschnittsaufgabe.
+###### § 17b \* Massnahmen
 
-###### § 20 Durchführung
+<sup>1</sup> Die Schulleitung wertet die Ergebnisse der Aufsichtsprozesse aus. Sie erarbeitet unter Mitwirkung des Schulrats und unter Einbezug der Mitarbeitenden und gegebenenfalls nach Rücksprache mit der Hauptabteilung Berufs- und Mittelschule der Dienststelle BMH geeignete Massnahmen, um die Erkenntnisse und Anforderungen aus den Aufsichtsprozessen angemessen umzusetzen und unterbreitet sie der Dienststelle BMH.
 
-<sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
+<sup>2</sup> Die von der Dienststelle BMH beschlossenen Massnahmen fliessen in die Schulentwicklungsplanung ein und werden bei Bedarf von dieser begleitet.
 
-<sup>2</sup> Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationsteams durchgeführt, die vom Amt für Volksschulen eingesetzt werden.
+###### § 17c \* Inhalte der Befragungen im Rahmen der Aufsicht
 
-<sup>3</sup> Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der externen Evaluation fest.
+<sup>1</sup> Die Dienststelle BMH führt die Befragungen im Rahmen der Aufsicht insbesondere zu folgenden Bereichen durch:
 
-<sup>4</sup> Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und der Evaluationsstelle einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Evaluationsstelle und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
+- a. zu Schul- und Personalführung;
+- b. zum Schulprogramm, inklusive Schulentwicklungsplanung;
+- c. zur Qualitätsentwicklung und -sicherung.
 
-###### § 21 \* Evaluationsstelle
+<sup>2</sup> Sie gibt den Schulen eine schriftliche Rückmeldung gegebenenfalls verbunden mit Handlungsempfehlungen.
 
-<sup>1</sup> Für die Koordination der externen Evaluationen ist das Generalsekretariat der Bildungs-, Kultur- und Sportdirektion verantwortlich.
+## 3.3 … \*
+
+###### § 18 \* …
+
+###### § 19 \* …
+
+###### § 20 \* …
+
+###### § 21 \* …
+
+# 3a Schulpool \*
+
+###### § 21a \* Zweck
+
+<sup>1</sup> Der Schulpool dient der Ressourcierung von kantonalen und schuleigenen Spezialfunktionen und -aufgaben, die von Lehrpersonen im erweiterten Berufsauftrag erbracht werden oder von Dritten übernommen werden.
+
+###### § 21b \* Umfang
+
+<sup>1</sup> Der Schulpool der Gymnasien wird durch die Trägerschaft wie folgt ressourciert:
+
+- a. Sockel CHF 5000.– und pro Klasse CHF 1'650.–;
+- b. Gesundheitsförderung: Sockel CHF 2'000.– und pro Klasse CHF 300.–;
+- c. Gesamtstundenplanlegung (wobei für die Berechnung die Klassen der beiden Semester zusammengezählt werden)
+  -  für 1–9 Klassen 1 Lektion;
+  -  für 10–29 Klassen 2 Lektionen;
+  -  für 30–49 Klassen 3 Lektionen;
+  -  für 50–69 Klassen 4 Lektionen;
+  -  für 70–89 Klassen 5 Lektionen;
+  -  für 90 und mehr Klassen 6 Lektionen.
+
+<sup>2</sup> Bis und mit Schuljahr 2027/28 stehen den Gymnasien für den pädagogischen ICT-Support (PICTS) folgende maximalen Vergütungen zur Verfügung:
+
+- a. PICTS-Initialisierung: 1/12 Lektion pro Klasse;
+- b. PICTS-Beratung: ¼ Lektion pro Klasse;
+- c. PICTS-Multiplikatorin bzw. PICTS-Multiplikator: ¼ Lektion pro PICTS-Multiplikatorin oder PICTS-Multiplikator, wobei je 10 Lehrpersonen 1 PICTS-Multiplikatorin oder PICTS-Multiplikator eingesetzt wird.
+
+<sup>3</sup> Vergütungen in Franken können in Lektionen umgerechnet werden. Dabei gilt für 1 Jahreslektion der Gegenwert von CHF 5'900.–.
+
+###### § 21c \* Verteilung und Rechenschaft
+
+<sup>1</sup> Die Schulleitung nimmt die Verteilung des Schulpools vor. Der Konvent ist vorgängig anzuhören.
+
+<sup>2</sup> Die Schulleitung legt gegenüber der Dienststelle Berufsbildung, Mittelschulen und Hochschulen und dem Schulrat jährlich Rechenschaft über die Verwendung der Mittel ab.
 
 # 4 Schulbeteiligte
 
@@ -315,9 +352,9 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler können befristet vom Schulbesuch beurlaubt werden, wenn besondere Gründe vorliegen.
 
-<sup>2</sup> Die Schulleitung entscheidet darüber aufgrund eines schriftlichen Gesuchs der Erziehungsberechtigten bzw. der volljährigen Schülerinnen oder Schüler. Beurlaubungen von mehr als 2 Wochen bringt sie dem Schulrat zur Kenntnis.
+<sup>2</sup> Die Schulleitung entscheidet darüber aufgrund eines schriftlichen Gesuchs der Erziehungsberechtigten bzw. der volljährigen Schülerinnen oder Schüler. \*
 
-<sup>3</sup> Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Praxis innerhalb der Schule.
+<sup>3</sup> Die Schulleitung sorgt für eine einheitliche Praxis innerhalb der Schule. \*
 
 ###### § 23 Dispensation vom Unterricht
 
@@ -360,12 +397,14 @@ beschliesst:
 
 ###### § 29 Aufgaben des Lehrerinnen- und Lehrerkonvents
 
-<sup>1</sup> Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
+<sup>1</sup> Die Aufgaben des Lehrerinnen- und Lehrerkonvents richten sich nach § 74 Abs. 2 des Bildungsgesetzes vom 6. Juni 2002[^9]. Zudem hat er folgende Aufgaben: \*
 
-- a. Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
-- b. Er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus und überarbeitet diese regelmässig.
-- c. Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
-- d. Er nimmt zu wichtigen Fragen der Schule Stellung.
+- a. \* Er nimmt zuhanden der Rektorin oder des Rektors Stellung zur Organisation der Schulleitung.
+- b. \* Er nimmt zu schulinternen Erlassen Stellung.
+- c. \* Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat und seine Vertretung bei der Anstellung von Schulleitungsmitgliedern.
+- d. \* Er wählt seine Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
+
+<sup>2</sup> Er bespricht seine Aufgabenerfüllung und die Beteiligung der Schulleitung an den Konventen vorgängig mit dieser. \*
 
 ###### § 30 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 
@@ -376,67 +415,37 @@ beschliesst:
 - a. die Teilnahme und das Stimm- und Wahlrecht seiner Mitglieder;
 - b. weitere Rechte und Pflichten der Mitglieder;
 - c. die Leitung und das Protokoll;
-- d. den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
-- e. die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
+- d. \* den allfälligen Beizug weiterer Personen, insbesondere des nicht unterrichtenden Schulpersonals;
+- e. \* die Wahl seiner Vertretung im Schulrat sowie im Anstellungsverfahren der Schulleitungsmitglieder; die Vertretung besteht aus höchstens 2 Personen;
+- f. \* die Wahl seiner Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
 
 ###### § 31 Fachkonvente
 
 <sup>1</sup> Die Lehrerinnen und Lehrer der Gymnasien koordinieren ihre Aufgaben in Fachkonventen.
 
-# 5 Leitung und Aufsicht
+# 5 Leitung \*
 
 ## 5.1 Schulleitung
 
-###### § 32 Amtsauftrag
+###### § 32 \* Amtsauftrag
 
-<sup>1</sup> Die Schulleitungen haben folgenden Auftrag:
+<sup>1</sup> Der Auftrag der Schulleitungen richtet sich nach den Bestimmungen des Bildungsgesetzes vom 6. Juni 2002[^10] sowie nach § 2 der Verordnung für die Schulleitungen und die Schulsekretariate vom 13. Mai 2003[^11].
 
-- a. Sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig.
-- b. Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
-- c. Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
-- d. Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen.
-- e. Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden zusammen.
-
-<sup>2</sup> Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem nichtunterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
+<sup>2</sup> Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem nicht unterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
 
 <sup>3</sup> Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 
-###### § 33 Organisation, Zusammensetzung, Konstituierung
+###### § 33 \* …
 
-<sup>1</sup> Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den Schulrat festgelegt. Sie ist vorgängig dem Lehrerinnen- und Lehrerkonvent zur Stellungnahme vorzulegen.
+###### § 34 \* Pflichtenheft
 
-<sup>2</sup> Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz (Rektor/Rektorin). Co-Vorsitzende sind möglich.
+<sup>1</sup> Das Pflichtenheft der Schulleitungen richtet sich grundsätzlich nach den Bestimmungen des Bildungsgesetzes vom 6. Juni 2002[^12] sowie nach § 20 der Verordnung für die Schulleitungen und die Schulsekretariate vom 13. Mai 2003[^13].
 
-<sup>3</sup> … \*
+<sup>2</sup> Die Schulleitung hat zudem folgende Aufgaben:
 
-<sup>4</sup> Im Übrigen konstituiert sich die Schulleitung selbst.
+- a. Sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit für obligatorisch erklären.
 
-###### § 34 Pflichtenheft
-
-<sup>1</sup> Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
-
-- a. Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu.
-- b. Sie genehmigt die Stundenpläne.
-- c. Sie besucht die Lehrerinnen und Lehrer im Unterricht.
-- d. Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten.
-- e. Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
-- f. Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
-- g. Sie führt im Auftrag des Schulrats die interne Evaluation der Schule durch.
-- h. Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Evaluation um.
-- i. Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei.
-- j. Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
-- k. Sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit für obligatorisch erklären.
-- l. Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in Schulfragen.
-- m. Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
-- n. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und Anlässen beurlauben.
-- o. Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
-- p. Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern.
-- q. \* Sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Maturitätsschule und die Fachmittelschule.
-- r. Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
-- s. Sie leitet das Sekretariat der Schule.
-- t. Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
-
-<sup>2</sup> Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
+<sup>3</sup> Der Aufgabenkatalog kann ergänzt werden und wird dem Bedarf entsprechend ressourciert.
 
 ###### § 35 \* …
 
@@ -444,36 +453,35 @@ beschliesst:
 
 ###### § 35a \* Schulleitungskonferenz Gymnasien
 
-<sup>1</sup> Die Mitglieder der Schulleitungen der Gymnasien bilden die Schulleitungskonferenz der Gymnasien.
+<sup>1</sup> Gemäss § 82e Abs. 1 des Bildungsgesetzes vom 6. Juni 2002[^14] bilden die Rektorinnen und Rektoren der Gymnasien eine Schulleitungskonferenz. Bei Co-Rektoraten vertritt 1 Rektorin oder Rektor die Schule.
 
-<sup>2</sup> Die Schulleitungskonferenz berät und unterstützt die Hauptabteilungsleitung Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen.
+<sup>2</sup> Die Schulleitungskonferenz untersteht der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH.
 
-<sup>3</sup> Zu ihren Aufgaben gehören insbesondere:
+<sup>3</sup> Ihre Aufgaben richten sich nach § 82e Abs. 2 Bildungsgesetz[^15].
 
-- a. die Behandlung der schulübergreifenden Geschäfte, insbesondere die Weiterentwicklung der Gymnasien in pädagogischen Belangen;
+<sup>4</sup> Ihr obliegen zudem insbesondere folgende Aufgaben:
+
+- a. die Weiterentwicklung der Gymnasien in pädagogischen und betrieblichen Belangen;
 - b. die Koordination der Klassen- und Kursbildung;
-- c. die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden Schülerinnen und Schüler in Absprache mit dem Amt für Volksschulen;
-- d. die Absprache über die Aufnahme von Schülerinnen und Schülern in Spezialfällen;
-- e. die Koordination der Lehrpläne und des Unterrichtsbetriebs;
-- f. die Koordination der Beurlaubungspraxis für die Schülerinnen und Schüler und die Lehrerinnen und Lehrer;
-- g. die Festlegung der Termine der Abschlussprüfungen und Abschlussfeiern;
-- h. die Koordination der Abschlussprüfungen, insbesondere der Erlass von inhaltlichen und formalen Rahmenbedingungen zur Sicherstellung der Vergleichbarkeit und Qualität derselben;
-- i. die Konzeption der externen Evaluation der Gymnasien;
-- j. die Umsetzung der Anstellungspolitik im Bereich der Lehrkräfte und Schuldienstangestellten im Rahmen der kantonalen Vorgaben;
-- k. die Planung des Bedarfs und der Nutzung des Schulraums;
-- l. die regelmässige Konsultation der Interessenvertreter und Organe der Gymnasiallehrerinnen- und Gymnasiallehrer über ihre das Bildungsangebot betreffenden Absichten;
-- m. die Sicherstellung der Information der Öffentlichkeit über die Ausbildungen an den Gymnasien (Maturitätsschule und Fachmittelschule);
-- n. die Vertretung der Gymnasien in sie betreffenden Fragen auf regionaler und schweizerischer Ebene sowie gegenüber Zubringer- und Abnehmerschulen;
-- o. \* die Koordination der Bildungsgänge mit den Abteilungen P und E der Sekundarschulen;
-- p. \* die Festlegung des Kostendachs für Kostenbeiträge der Erziehungsberechtigten für Unterrichtsmittel, Schulveranstaltungen und Dienstleistungen.
+- c. die Koordination der Lehrpläne und des Unterrichtsbetriebs;
+- d. die Koordination der Beurlaubungspraxis für die Schülerinnen und Schüler und die Lehrerinnen und Lehrer;
+- e. die Festlegung der Termine sowie die Koordination und Durchführung der Abschlussprüfungen;
+- f. die Sicherstellung der Information der Öffentlichkeit über die Ausbildungen an den Gymnasien (Maturitätsschule und Fachmittelschule);
+- g. der Erlass verbindlicher Weisungen;
+- h. der Erlass einer Geschäftsordnung;
+- i. die Delegation in verschiedene Gremien und Arbeitsgruppen im Bildungsbereich.
+
+<sup>5</sup> Sie kann bei Bedarf Fachgruppen einsetzen.
+
+<sup>6</sup> Sie kann für pädagogische und betriebliche Koordinationsfragen Sitzungen ohne die Beteiligung der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH abhalten.
 
 ###### § 35b \* Leitungskonferenz der Fachmittelschulen
 
 <sup>1</sup> Die Leiterinnen oder Leiter der Fachmittelschulen bilden die Leitungskonferenz der Fachmittelschulen.
 
-<sup>2</sup> Die Leitung der Konferenz wird in 2-jährigem Turnus von einer Leiterin oder einem Leiter einer Fachmittelschule wahrgenommen.
+<sup>2</sup> Die Leitung der Konferenz wird in 4-jährigem Turnus von einer Leiterin oder einem Leiter einer Fachmittelschule wahrgenommen. \*
 
-<sup>3</sup> Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Mittelschulen der Dienstelle Berufsbildung, Mittelschulen und Hochschulen.
+<sup>3</sup> Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Berufs- und Mittelschulen der Dienstelle BMH. \*
 
 <sup>4</sup> Ihre Tätigkeiten richten sich nach den in § 35a vorgesehenen Aufgaben in Bezug auf die Fachmittelschulen, soweit diese nicht der Schulleitungskonferenz Gymnasien zugeordnet sind.
 
@@ -485,21 +493,13 @@ beschliesst:
 
 ###### § 37 Aufgaben
 
-<sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
+<sup>1</sup> Die Aufgaben des Schulrats richten sich nach § 82i des Bildungsgesetzes vom 6. Juni 2002[^16].
 
-- a. \* Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die Budgetanträge zuhanden der Hauptabteilung Mittelschulen der Dienststelle BMH.
-- b. Er legt auf Antrag der Schulleitung deren Organisation fest.
-- c. Er unterstützt die Lehrkräfte in ihrem Auftrag.
-
-<sup>2</sup> Die Schulräte der Gymnasien können sich zur Koordination ihrer Aufgaben zu gemeinsamen Sitzungen treffen, die von der Präsidentin oder dem Präsidenten des Schulrats desjenigen Gymnasiums geleitet werden, das den Vorsitz der Schulleitungskonferenz innehat.
+<sup>2</sup> … \*
 
 ###### § 38 \* …
 
-###### § 39 Unterrichtsbesuche
-
-<sup>1</sup> Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
-
-<sup>2</sup> Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer Lehrerinnen und Lehrer.
+###### § 39 \* …
 
 ###### § 40 Lehrerinnen- und Lehrervertretung
 
@@ -508,6 +508,22 @@ beschliesst:
 ###### § 41 Schülerinnen- und Schülervertretung
 
 <sup>1</sup> Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist möglich.
+
+## 5.3. Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) \*
+
+###### § 41a \* Aufgaben
+
+<sup>1</sup> Die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH hat in der Führung der Gymnasien die in § 82j des Bildungsgesetzes vom 2. Juni 2002[^17] der Bildungs-, Kultur- und Sportdirektion zugeordneten Aufgaben.
+
+<sup>2</sup> Sie hat zudem insbesondere folgende Aufgaben:
+
+- a. die Steuerung der Gymnasien, insbesondere die Budgetierung in Zusammenarbeit mit dem Generalsekretariat der BKSD;
+- b. die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen;
+- c. die Kontrolle der Einhaltung kantonaler Regelungen;
+- d. die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden Schülerinnen und Schüler in Absprache mit dem Amt für Volksschulen;
+- e. den Erlass von Reglementen für die Gymnasien.
+
+<sup>3</sup> Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet die Dienststelle BMH auf Antrag der Schulleitung.
 
 # 6 Disziplinarwesen
 
@@ -536,13 +552,12 @@ beschliesst:
 - a. \* Zusatzarbeit innerhalb oder, nach Absprache mit der Schülerin oder dem Schüler und bei Minderjährigen mit deren Erziehungsberechtigten, ausserhalb der Unterrichtszeit;
 - a<sup>bis</sup>. \* schriftliche Verwarnung zuhanden der Erziehungsberechtigten bzw. der volljährigen Schülerinnen oder Schüler;
 - b. befristeter Ausschluss von einzelnen Schulfächern;
-- c. Schulausschluss bis zu 10 Schultagen;
+- c. \* befristeter Schulausschluss bis zu 8 Wochen;
 - d. \* Versetzung in eine Parallelklasse oder in eine andere Schule;
-- e. \* Androhung des Antrags an den Schulrat auf definitiven Schulausschluss.
+- e. \* Androhung des unbefristeten Schulausschlusses;
+- f. \* unbefristeter Schulausschluss in Absprache mit der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH.
 
-###### § 43a \* Massnahmen des Schulrats
-
-<sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung einen definitiven Schulausschluss anordnen.
+###### § 43a \* …
 
 ###### § 43b \* Verhältnismässigkeit
 
@@ -552,9 +567,9 @@ beschliesst:
 
 ###### § 43c \* Rechtliches Gehör
 
-<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 42 Abs. 1 Bst. d–i, § 43 und § 43a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 42 Abs. 1 Bst. d–i und § 43 vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich. \*
 
-<sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und den Schulrat gemäss § 43 Bst. b–e und § 43a sind bei minderjährigen Schülerinnen und Schülern auch die Erziehungsberechtigten anzuhören. Bei volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen oder Inhaber eines vormundschaftlichen Mandats, das die persönliche Fürsorge umfasst, informiert.
+<sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung gemäss § 43 Bst. b–f sind bei minderjährigen Schülerinnen und Schülern auch die Erziehungsberechtigten anzuhören. Bei volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen oder Inhaber einer Beistandschaft, die die persönliche Fürsorge umfasst, informiert. \*
 
 # 7 Schlussbestimmungen
 
@@ -562,13 +577,13 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Schulordnung für die Gymnasien vom 19. März 1985[^6];
-- b. Reglement über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien) vom 20. August 2002[^7];
-- c. Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 1988[^8].
+- a. Schulordnung für die Gymnasien vom 19. März 1985[^18];
+- b. Reglement über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien) vom 20. August 2002[^19];
+- c. Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 1988[^20].
 
 ###### § 44a \* Übergangsbestimmung zur Änderung vom 17. Mai 2010
 
-<sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 2004[^9].
+<sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 2004[^21].
 
 ###### § 44b \* Übergangsbestimmungen zur Änderung vom 29. Juni 2021
 
@@ -598,7 +613,6 @@ GS 34.0985
 | 16.09.2008 | 01.11.2008 | § 43 | totalrevidiert | GS 36.769 |
 | 16.09.2008 | 01.11.2008 | § 43b | eingefügt | GS 36.769 |
 | 27.04.2010 | 01.08.2010 | § 35 | aufgehoben | GS 37.69 |
-| 27.04.2010 | 01.08.2010 | § 37 Abs. 1, Bst. a. | geändert | GS 37.69 |
 | 27.04.2010 | 01.08.2010 | § 38 | aufgehoben | GS 37.69 |
 | 17.05.2011 | 01.08.2011 | Erlasstitel | geändert | GS 37.530 |
 | 17.05.2011 | 01.08.2011 | § 1 Abs. 1, Bst. a. | geändert | GS 37.530 |
@@ -611,7 +625,6 @@ GS 34.0985
 | 17.05.2011 | 01.08.2011 | § 12a Abs. 3, Bst. d., 7. | eingefügt | GS 37.530 |
 | 17.05.2011 | 01.08.2011 | § 12a Abs. 3, Bst. f. | geändert | GS 37.530 |
 | 17.05.2011 | 01.08.2011 | § 12a Abs. 4 | geändert | GS 37.530 |
-| 17.05.2011 | 01.08.2011 | § 34 Abs. 1, Bst. q. | geändert | GS 37.530 |
 | 17.05.2011 | 01.08.2011 | § 42 Abs. 1, Bst. d. | geändert | GS 37.530 |
 | 17.05.2011 | 01.08.2011 | § 43 Abs. 1, Bst. a. | geändert | GS 37.530 |
 | 17.05.2011 | 01.08.2011 | § 43 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 37.530 |
@@ -660,11 +673,8 @@ GS 34.0985
 | 22.12.2015 | 01.01.2016 | § 9 Abs. 1 | geändert | GS 2015.098 |
 | 23.08.2016 | 01.08.2016 | § 33 Abs. 3 | aufgehoben | GS 2016.036 |
 | 10.04.2018 | 01.07.2018 | Titel 5.1a | eingefügt | GS 2018.026 |
-| 10.04.2018 | 01.07.2018 | § 35a | eingefügt | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 35b | eingefügt | GS 2018.026 |
 | 18.06.2019 | 01.08.2019 | § 27a | eingefügt | GS 2019.030 |
-| 18.06.2019 | 01.08.2019 | § 35a Abs. 3, Bst. o. | geändert | GS 2019.030 |
-| 18.06.2019 | 01.08.2019 | § 35a Abs. 3, Bst. p. | eingefügt | GS 2019.030 |
 | 15.09.2020 | 01.08.2020 | § 8a Abs. 1 | geändert | GS 2020.072 |
 | 15.09.2020 | 01.08.2020 | § 8a Abs. 2 | geändert | GS 2020.072 |
 | 15.09.2020 | 01.08.2020 | § 8a Abs. 2<sup>bis</sup> | eingefügt | GS 2020.072 |
@@ -701,10 +711,82 @@ GS 34.0985
 | 29.06.2021 | 01.08.2021 | § 44b | eingefügt | GS 2021.064 |
 | 14.12.2021 | 01.01.2022 | § 9 Abs. 1 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 10 Abs. 4 | geändert | GS 2021.118 |
-| 14.12.2021 | 01.01.2022 | § 37 Abs. 1, Bst. a. | geändert | GS 2021.118 |
 | 05.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023.096 |
 | 05.12.2023 | 01.01.2024 | § 14 Abs. 2, Bst. l. | geändert | GS 2023.096 |
 | 05.12.2023 | 01.01.2024 | § 14 Abs. 2, Bst. m. | eingefügt | GS 2023.096 |
+| 19.12.2023 | 01.08.2024 | § 4 Abs. 1, Bst. a. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 4 Abs. 1, Bst. b. | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 4 Abs. 2 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 4a | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 5 Abs. 2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 9 Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 10 Abs. 2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 10 Abs. 3 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 10 Abs. 4 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2, Bst. a. | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2, Bst. b. | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2, Bst. c. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2, Bst. d. | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2, Bst. g. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2, Bst. j. | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2, Bst. l. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | Titel 3.2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | Titel 3.2.1. | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 15 | Titel geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 15 Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 16 | Titel geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 16 Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 16 Abs. 1, Bst. b. | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 16 Abs. 2 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17 | Titel geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17 Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17 Abs. 2 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17 Abs. 3 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17 Abs. 4 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17 Abs. 5 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | Titel 3.2.2. | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17a | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17b | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 17c | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | Titel 3.3 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 18 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 19 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 20 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 21 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 22 Abs. 2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 22 Abs. 3 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 29 Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 29 Abs. 1, Bst. a. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 29 Abs. 1, Bst. b. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 29 Abs. 1, Bst. c. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 29 Abs. 1, Bst. d. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 29 Abs. 2 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 30 Abs. 2, Bst. d. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 30 Abs. 2, Bst. e. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 30 Abs. 2, Bst. f. | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | Titel 5 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 32 | totalrevidiert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 33 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 34 | totalrevidiert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 35a | totalrevidiert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 35b Abs. 2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 35b Abs. 3 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 37 Abs. 1 | totalrevidiert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 37 Abs. 2 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 39 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | Titel 5.3. | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 41a | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 43 Abs. 1, Bst. c. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 43 Abs. 1, Bst. e. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 43 Abs. 1, Bst. f. | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 43a | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 43c Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 43c Abs. 2 | geändert | GS 2024.003 |
+| 06.02.2024 | 01.08.2024 | Titel 3a | eingefügt | GS 2024.011 |
+| 06.02.2024 | 01.08.2024 | § 21a | eingefügt | GS 2024.011 |
+| 06.02.2024 | 01.08.2024 | § 21b | eingefügt | GS 2024.011 |
+| 06.02.2024 | 01.08.2024 | § 21c | eingefügt | GS 2024.011 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -715,9 +797,14 @@ GS 34.0985
 | Ingress | 05.12.2023 | 01.01.2024 | geändert | GS 2023.096 |
 | § 1 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
 | § 1 Abs. 1, Bst. a. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 4 Abs. 1, Bst. a. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 4 Abs. 1, Bst. b. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 4 Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 4a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.859 |
+| § 4a | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 5 Abs. 1 | 11.05.2004 | 01.08.2004 | geändert | GS 35.145 |
 | § 5 Abs. 2 | 30.03.2004 | 01.08.2004 | geändert | GS 35.73 |
+| § 5 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 8 | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
 | § 8 | 28.01.2014 | 01.01.2015 | Titel geändert | GS 2014.010 |
 | § 8 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
@@ -748,6 +835,7 @@ GS 34.0985
 | § 9 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
 | § 9 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | GS 2015.098 |
 | § 9 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 9 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 9 Abs. 2 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
 | § 9 Abs. 2, Bst. a. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
 | § 9 Abs. 2, Bst. b. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
@@ -761,9 +849,12 @@ GS 34.0985
 | § 10 Abs. 1 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
 | § 10 Abs. 2 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 10 Abs. 2 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
+| § 10 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 10 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 10 Abs. 3 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 10 Abs. 4 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 10 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 10 Abs. 4 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 11 | 11.05.2004 | 01.08.2004 | Titel geändert | GS 35.145 |
 | § 11 Abs. 1 | 11.05.2004 | 01.08.2004 | geändert | GS 35.145 |
 | § 12 | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.530 |
@@ -799,34 +890,92 @@ GS 34.0985
 | § 12a Abs. 4 | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 12a Abs. 4<sup>bis</sup> | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 12a Abs. 5 | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 14 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 14 Abs. 2, Bst. a. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 14 Abs. 2, Bst. b. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 14 Abs. 2, Bst. c. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 14 Abs. 2, Bst. d. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 14 Abs. 2, Bst. g. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 14 Abs. 2, Bst. j. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 14 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.095 |
 | § 14 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.095 |
 | § 14 Abs. 2, Bst. l. | 05.12.2023 | 01.01.2024 | geändert | GS 2023.096 |
+| § 14 Abs. 2, Bst. l. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 14 Abs. 2, Bst. m. | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.096 |
+| Titel 3.2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| Titel 3.2.1. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 15 | 19.12.2023 | 01.08.2024 | Titel geändert | GS 2024.003 |
+| § 15 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 16 | 19.12.2023 | 01.08.2024 | Titel geändert | GS 2024.003 |
+| § 16 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 16 Abs. 1, Bst. b. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 16 Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 17 | 19.12.2023 | 01.08.2024 | Titel geändert | GS 2024.003 |
+| § 17 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 17 Abs. 2 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 17 Abs. 3 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 17 Abs. 4 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 17 Abs. 5 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| Titel 3.2.2. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 17a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 17b | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 17c | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| Titel 3.3 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 18 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 19 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 20 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 21 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
+| § 21 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| Titel 3a | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
+| § 21a | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
+| § 21b | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
+| § 21c | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
+| § 22 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 22 Abs. 3 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 27a | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.030 |
+| § 29 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 29 Abs. 1, Bst. a. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 29 Abs. 1, Bst. b. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 29 Abs. 1, Bst. c. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 29 Abs. 1, Bst. d. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 29 Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 30 Abs. 2, Bst. d. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 30 Abs. 2, Bst. e. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 30 Abs. 2, Bst. f. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| Titel 5 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 32 | 19.12.2023 | 01.08.2024 | totalrevidiert | GS 2024.003 |
+| § 33 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 33 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
-| § 34 Abs. 1, Bst. q. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 34 | 19.12.2023 | 01.08.2024 | totalrevidiert | GS 2024.003 |
 | § 35 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
 | Titel 5.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
-| § 35a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
-| § 35a Abs. 3, Bst. o. | 18.06.2019 | 01.08.2019 | geändert | GS 2019.030 |
-| § 35a Abs. 3, Bst. p. | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.030 |
+| § 35a | 19.12.2023 | 01.08.2024 | totalrevidiert | GS 2024.003 |
 | § 35b | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
-| § 37 Abs. 1, Bst. a. | 27.04.2010 | 01.08.2010 | geändert | GS 37.69 |
-| § 37 Abs. 1, Bst. a. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 35b Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 35b Abs. 3 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 37 Abs. 1 | 19.12.2023 | 01.08.2024 | totalrevidiert | GS 2024.003 |
+| § 37 Abs. 2 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 38 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
+| § 39 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| Titel 5.3. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 41a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 42 | 16.09.2008 | 01.11.2008 | totalrevidiert | GS 36.769 |
 | § 42 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 42 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
 | § 43 | 16.09.2008 | 01.11.2008 | totalrevidiert | GS 36.769 |
 | § 43 Abs. 1, Bst. a. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 43 Abs. 1, Bst. a<sup>bis</sup>. | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
+| § 43 Abs. 1, Bst. c. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 43 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 43 Abs. 1, Bst. e. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 43 Abs. 1, Bst. e. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 43 Abs. 1, Bst. f. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 43a | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
+| § 43a | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 43b | 16.09.2008 | 01.11.2008 | eingefügt | GS 36.769 |
 | § 43c | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
+| § 43c Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 43c Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 44a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
 | § 44b | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 
@@ -835,7 +984,19 @@ GS 34.0985
 [^3]: SGS 649.2
 [^4]: SGS 643.12
 [^5]: SGS 649.212
-[^6]: GS 29.29
-[^7]: GS 34.617
-[^8]: GS 29.567
-[^9]: GS 35.145
+[^6]: SGS 640
+[^7]: SGS 640
+[^8]: SGS 640
+[^9]: SGS 640
+[^10]: SGS 640
+[^11]: SGS 647.12
+[^12]: SGS 640
+[^13]: SGS 647.12
+[^14]: SGS 640
+[^15]: SGS 640
+[^16]: SGS 640
+[^17]: SGS 640
+[^18]: GS 29.29
+[^19]: GS 34.617
+[^20]: GS 29.567
+[^21]: GS 35.145
