@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.103"
 title: "Standeskommissionsbeschluss über die Steinwildjagd"
 lang: "de"
-version: "2022-02-08"
-source: "https://www.lexfind.ch/tolv/213727/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33844"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Steinwildjagd
 (StKB Steinwild)
-vom 1. Februar 2022 (Stand 8. Februar 2022)
+vom 1. Februar 2022 (Stand 1. August 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 1 Abs. 1 der Verordnung zum Jagdgesetz vom 13. Juni
 1989,
@@ -46,6 +46,8 @@ b)
 c)
 d)
 
+3
+
 Lösen von mindestens fünf Hochjagdpatenten;
 Abschluss der vorgeschriebenen Haftpflichtversicherung für Jägerinnen und Jäger;
 Teilnahme an einer durch die Jagdverwaltung organisierten Feldbegehung im Alpstein im betreffenden Jagdjahr;
@@ -53,9 +55,7 @@ Keine Ausübung einer Steinwildjagd in den vorangehenden sechs
 Jahren im Kanton Appenzell I.Rh. Davon ausgenommen sind
 Bockabschüsse nach Art. 3 dieses Beschlusses.
 
-Jagdberechtigte Jägerinnen und Jäger, die zur Steinwildjagd zugelassen
-werden, müssen im betreffenden Jahr kein zusätzliches Hoch- oder Niederwildjagdpatent lösen.
-3
+…*
 
 1
 * vgl. Änderungstabelle am Schluss des Erlasses
@@ -261,6 +261,16 @@ Erstfassung
 
 2022-1
 
+18.06.2024
+
+01.08.2024
+
+Art. 2 Abs. 3
+
+aufgehoben
+
+2024-18
+
 5
 
 922.103
@@ -287,5 +297,15 @@ Erlass
 Erstfassung
 
 2022-1
+
+Art. 2 Abs. 3
+
+18.06.2024
+
+01.08.2024
+
+aufgehoben
+
+2024-18
 
 6
