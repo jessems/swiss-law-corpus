@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.811"
 title: "Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-04-01"
-source: "https://zh.odat.ch/cc/414.253.811-120.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/414.253.811-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,11 +38,12 @@ Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Vertiefungen
 
 - a. Banking and Finance,
 - b. [^5] Behavioral Design,
-- c. Economics and Politics,
-- d. Financial Management,
-- e. General Management,
+- c. Financial Management,
+- d. General Management,
+- e. Human Centered Organization,
 - f. Marketing,
-- g. Risk and Insurance.
+- g. Politics and Management,
+- h. Risk and Insurance.
 
 <sup>3</sup> Der Studiengang Wirtschaftsinformatik kann in den folgenden Vertiefungen durchgeführt werden:
 
@@ -191,7 +192,7 @@ Die Abschlussnote setzt sich aus den Modulnoten der Pflicht- und der gemäss Anh
 
 <sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
-###### § 23[^4] Titel
+###### § 23[^16] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
@@ -231,35 +232,35 @@ Studierende, die ihr Studium vor dem Herbstsemester 2009/ 2010 aufgenommen haben
 
 <sup>3</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# I. Übergangsbestimmungen zur Änderung vom 12. Juli 2011[^16]
+# I. Übergangsbestimmungen zur Änderung vom 12. Juli 2011[^17]
 
-###### § 28[^16] Allgemein
+###### § 28[^17] Allgemein
 
 Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in Business Information Technology begonnen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 29[^16] Studierende im Assessment
+###### § 29[^17] Studierende im Assessment
 
 <sup>1</sup> Studierende, die das Assessment im Studiengang Betriebsökonomie mit Vertiefung in Business Information Technology nicht bestanden haben, wiederholen das Assessment im Studiengang Wirtschaftsinformatik.
 
 <sup>2</sup> Bereits erbrachte Leistungen werden vollumfänglich angerechnet.
 
-###### § 30[^16] Studierende im Hauptstudium
+###### § 30[^17] Studierende im Hauptstudium
 
 Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in Business Information Technology schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in Business Information Technology» ab.
 
-# J. Übergangsbestimmungen zur Änderung vom 3. November 2016[^17]
+# J. Übergangsbestimmungen zur Änderung vom 3. November 2016[^18]
 
-###### § 31[^17] Allgemein
+###### § 31[^18] Allgemein
 
 Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in International Management begonnen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 32[^17] Studierende im Assessment
+###### § 32[^18] Studierende im Assessment
 
 <sup>1</sup> Studierende, die das Assessment im Studiengang Betriebsökonomie mit Vertiefung in International Management nicht bestanden haben, wiederholen das Assessment im Studiengang International Management.
 
 <sup>2</sup> Bereits erbrachte Leistungen werden vollumfänglich angerechnet.
 
-###### § 33[^17] Studierende im Hauptstudium
+###### § 33[^18] Studierende im Hauptstudium
 
 Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in International Management schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in International Management» ab.
 
@@ -277,7 +278,7 @@ Studierende, die ihr Studium im Studiengang Wirtschaftsinformatik begonnen haben
 
 <sup>3</sup> Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
-###### § 36[^4] Studierende im Hauptstudium
+###### § 36[^16] Studierende im Hauptstudium
 
 <sup>1</sup> Studierende, die ab dem Frühlingssemester 2022 mit dem Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen. Sie schliessen mit dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
 
@@ -293,7 +294,17 @@ Studierende, die ihr Studium im Studiengang Wirtschaftsinformatik begonnen haben
 
 <sup>3</sup> Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
-# Anhang[^11] zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften
+# M. Übergangsbestimmungen zur Änderung vom 1. Juni 2023[^19]
+
+###### § 38[^19] Studierende im Studiengang Betriebsökonomie, Vertiefung Economics and Politics
+
+<sup>1</sup> Studierende im Studiengang Betriebsökonomie, Vertiefung Economics and Politics, die das Studium bis Ende Frühlingssemester 2027 erfolgreich beendet haben, schliessen mit dem Titel «Bachelor of Science ZHAW in Betriebsökonomie mit Vertiefung in Economics and Politics» ab.
+
+<sup>2</sup> Alle anderen Studierenden schliessen mit dem Titel «Bachelor of Science ZHAW in Betriebsökonomie mit Vertiefung in Politics and Management» ab.
+
+<sup>3</sup> Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
+
+# Anhang[^4] zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -312,7 +323,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: Fassung gemäss B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft seit 1. November 2021.
 [^2]: OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
 [^3]: LS 414.252.3.
-[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 514; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^4]: Fassung gemäss B vom 1. Juni 2023 (OS 78, 314; ABl 2023-07-21). In Kraft seit 1. August 2024.
 [^5]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 14; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^6]: Fassung gemäss B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^7]: Fassung gemäss B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
@@ -324,8 +335,10 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^13]: Aufgehoben durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^14]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 514; ABl 2022-08-19). In Kraft seit 1. April 2023.
 [^15]: Eingefügt durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^16]: Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
-[^17]: Eingefügt durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^18]: Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
-[^19]: Aufgehoben durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^20]: Eingefügt durch B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft seit 1. November 2021.
+[^16]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 514; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^17]: Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
+[^18]: Eingefügt durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^19]: Eingefügt durch B vom 1. Juni 2023 (OS 78, 314; ABl 2023-07-21). In Kraft seit 1. August 2024.
+[^20]: Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
+[^21]: Aufgehoben durch B vom 3. November 2016 (OS 72, 111; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^22]: Eingefügt durch B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft seit 1. November 2021.
