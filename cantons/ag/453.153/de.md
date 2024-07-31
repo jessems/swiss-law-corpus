@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.153"
 title: "Verordnung über die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241591/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/243951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1289"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Passerelle Berufsmaturität/Fachmaturität –
 universitäre Hochschulen * (Passerellenverordnung)
-Vom 2. Mai 2007 (Stand 1. Juli 2024)
+Vom 2. Mai 2007 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 34
@@ -60,7 +60,7 @@ ob zusätzlich auch Französisch angeboten wird.
 § 4
 Unterrichtsinhalte
 1
-Die Unterrichtsinhalte in den einzelnen Fächern orientieren sich an den Bildungszielen in den jeweils aktuellen Richtlinien zur Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen der Schweizerischen Maturitätskommission 1). *
+Die Unterrichtsinhalte in den einzelnen Fächern orientieren sich an den Bildungszielen in den jeweils aktuellen Richtlinien zur Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen der Schweizerischen Maturitätskommission 3). *
 § 5
 Aufnahme und Absolvierung *
 1
@@ -88,10 +88,10 @@ Bezüglich Prüfungsfächer, Ziele und Inhalte der Prüfungen, Art und Dauer der
 Notengewichtung, Bestehensnormen sowie Wiederholung der Prüfung gelten die
 Bestimmungen des Reglements über die Ergänzungsprüfung für die Zulassung von
 Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder
-eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) 2) und die darauf gestützten Richtlinien der Schweizerischen Maturitätskommission. *
-1)
+eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) 4) und die darauf gestützten Richtlinien der Schweizerischen Maturitätskommission. *
+3)
 
-2)
+4)
 
 2
 
@@ -101,15 +101,31 @@ Rechtssammlung EDK 4.2.1.3.
 453.153
 1bis
 
-Bezüglich Sanktionen, Prüfungsentscheid, Zeugnis sowie Ausnahmeregelung, namentlich zugunsten von Menschen mit Behinderungen, gelten sinngemäss die Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 3). *
+Bezüglich Sanktionen, Prüfungsentscheid, Zeugnis sowie Ausnahmeregelung, namentlich zugunsten von Menschen mit Behinderungen, gelten sinngemäss die Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 5). *
 2
 Die Prüfung findet am Ende des Kurses als Gesamtprüfung statt.
 § 8
-Zuständigkeiten betreffend Durchführung der Prüfungen *
+
+Zuständigkeiten betreffend Organisation und Durchführung der Prüfungen *
 1
-Die Durchführung der Prüfung obliegt der Schulleitung.
+Die Schulleitung ist insbesondere zuständig für die *
+a) * Erstellung des Prüfungsprogramms,
+b) * Auswahl und den Einsatz der Expertinnen und Experten,
+c) * Überwachung des Prüfungsablaufs,
+d) * Ernennung der Redaktorinnen und Redaktoren der schriftlichen Prüfungsaufgaben.
 2
-Sie bezeichnet die Examinatorinnen und Examinatoren, die Expertinnen und Experten sowie die Redaktorinnen und Redaktoren der schriftlichen Prüfungsaufgaben.
+…*
+2bis
+Die Ressortleiterinnen und Ressortleiter der Maturitätsprüfungskommission gemäss § 18 der Maturitätsverordnung sind in ihrem Ressort insbesondere zuständig
+für die *
+a)
+Sicherstellung der Einhaltung der Bestimmungen gemäss § 7 Abs. 1 im Zusammenhang mit den schriftlichen Prüfungen,
+b)
+Genehmigung der Aufgaben für die schriftlichen Prüfungen,
+c)
+Berichterstattung über den Verlauf der Prüfungen zuhanden der Maturitätsprüfungskommission.
+3
+Die Maturitätsprüfungskommission ist insbesondere zuständig für die Genehmigung der von der Schulleitung vorgeschlagenen Expertinnen und Experten. *
 § 9*
 
 …
@@ -117,16 +133,26 @@ Sie bezeichnet die Examinatorinnen und Examinatoren, die Expertinnen und Experte
 § 10
 Passerellenkonferenz *
 1
-Die Schulleitung legt anlässlich der Passerellenkonferenz die Prüfungsnoten fest
-und stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen bezie hungsweise Nichtbestehen der Prüfung. *
+Die Passerellenkonferenz erarbeitet die Grundlagen für die Bestehensentscheide
+zuhanden des Departements Bildung, Kultur und Sport. *
 2
-Die Examinatorinnen und Examinatoren sowie die Expertinnen und Experten nehmen nach Bedarf an der Passerellenkonferenz mit beratender Stimme teil. *
+An den Sitzungen der Passerellenkonferenz nehmen die Expertinnen und Experten
+sowie die Lehrpersonen, welche die Prüfungen abgenommen haben, nach Bedarf mit
+beratender Stimme teil. *
 3
 …*
+3bis
+Die Passerellenkonferenz setzt sich jeweils aus zwei Mitgliedern der Maturitätsprüfungskommission und einem Mitglied der Schulleitung zusammen. *
 § 11 *
+5)
 
 …
 
+SAR 423.152
+
+3
+
+453.153
 § 12 *
 
 …
@@ -143,16 +169,13 @@ Die Examinatorinnen und Examinatoren sowie die Expertinnen und Experten nehmen n
 5. … *
 § 15 *
 
-3)
-
 …
 
-SAR 423.152
-
-3
-
-453.153
-6. Schlussbestimmung
+6. Übergangs- und Schlussbestimmungen *
+§ 15a * Übergangsbestimmung
+1
+Für Studierende, die den Lehrgang vor dem Schuljahr 2024/25 begonnen haben,
+gelten die Bestimmungen des bisherigen Rechts.
 § 16
 Publikation und Inkrafttreten
 1
@@ -207,6 +230,20 @@ Beschluss
 04.05.2022
 04.05.2022
 04.05.2022
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
 13.03.2024
 13.03.2024
 13.03.2024
@@ -247,6 +284,20 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.07.2024
 01.07.2024
 01.07.2024
@@ -287,6 +338,20 @@ Ingress
 § 14 Abs. 3
 Titel 5.
 § 15
+§8
+§ 8 Abs. 1
+§ 8 Abs. 1, lit. a)
+§ 8 Abs. 1, lit. b)
+§ 8 Abs. 1, lit. c)
+§ 8 Abs. 1, lit. d)
+§ 8 Abs. 2
+§ 8 Abs. 2bis
+§ 8 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3bis
+Titel 6.
+§ 15a
 Titel 4.
 § 13
 § 14
@@ -327,6 +392,20 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -367,6 +446,20 @@ AGS Fundstelle
 2022/12-06
 2022/12-06
 2022/12-06
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
 2024/04-03
 2024/04-03
 2024/04-03
@@ -394,12 +487,24 @@ Ingress
 § 7 Abs. 1
 § 7 Abs. 1bis
 §8
+§8
+§ 8 Abs. 1
+§ 8 Abs. 1, lit. a)
+§ 8 Abs. 1, lit. b)
+§ 8 Abs. 1, lit. c)
+§ 8 Abs. 1, lit. d)
+§ 8 Abs. 2
+§ 8 Abs. 2bis
+§ 8 Abs. 3
 §9
 § 10
 § 10
 § 10 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 2
 § 10 Abs. 2
 § 10 Abs. 3
+§ 10 Abs. 3bis
 § 11
 § 12
 Titel 4.
@@ -415,6 +520,8 @@ Titel 4.
 Titel 5.
 § 15
 § 15 Abs. 1
+Titel 6.
+§ 15a
 
 6
 
@@ -436,12 +543,24 @@ Beschluss
 03.05.2017
 25.09.2013
 25.09.2013
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
 25.09.2013
 25.09.2013
 04.05.2022
 04.05.2022
+06.12.2023
 04.05.2022
+06.12.2023
 28.10.2015
+06.12.2023
 25.09.2013
 25.09.2013
 13.03.2024
@@ -457,6 +576,8 @@ Beschluss
 04.05.2022
 04.05.2022
 25.09.2013
+06.12.2023
+06.12.2023
 
 Inkrafttreten
 01.08.2007
@@ -476,12 +597,24 @@ Inkrafttreten
 01.08.2017
 01.01.2014
 01.01.2014
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.01.2014
 01.01.2014
 01.08.2022
 01.08.2022
+01.08.2024
 01.08.2022
+01.08.2024
 01.08.2016
+01.08.2024
 01.01.2014
 01.01.2014
 01.07.2024
@@ -497,6 +630,8 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.01.2014
+01.08.2024
+01.08.2024
 
 Änderung
 Erstfassung
@@ -516,12 +651,24 @@ geändert
 geändert
 eingefügt
 Titel geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 Titel geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -537,6 +684,8 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2007 S. 75
@@ -556,12 +705,24 @@ AGS Fundstelle
 2017/5-24
 2013/7-16
 2013/7-16
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
+2024/01-04
 2013/7-16
 2013/7-16
 2022/12-06
 2022/12-06
+2024/01-04
 2022/12-06
+2024/01-04
 2016/3-03
+2024/01-04
 2013/7-16
 2013/7-16
 2024/04-03
@@ -577,6 +738,8 @@ AGS Fundstelle
 2022/12-06
 2022/12-06
 2013/7-16
+2024/01-04
+2024/01-04
 
 453.153
 
