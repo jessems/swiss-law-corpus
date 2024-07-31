@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/6319/show_as_json"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/6372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. Juli 2024)
+Vom 21. September 2011 (Stand 1. August 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -647,6 +647,37 @@ eine Betriebsbewilligung.
 
 <sup>3</sup> Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und in eine Bekanntgabe ausdrücklich eingewilligt hat. \*
 
+## VII.10<sup>bis</sup>. Ausbildung im Bereich der Pflege \*
+
+###### § 60a \* Förderung der Ausbildung[^4]
+
+<sup>1</sup> Der Kanton fördert die Ausbildung im Bereich der Pflege.
+
+<sup>2</sup> Er sorgt in Zusammenarbeit mit den Akteuren im Bereich der praktischen Ausbildung von Pflegefachpersonen (Organisationen, die Pflegefachpersonen beschäftigen, Spitäler und Pflegeheime) für die Bereitstellung von genügend Plätzen für die praktische Ausbildung zur Pflegefachfrau oder zum Pflegefachmann HF und zur Pflegefachfrau oder zum Pflegefachmann FH sowie zur Fachfrau oder zum Fachmann Gesundheit EFZ.
+
+<sup>3</sup> Er bestimmt für die Akteure im Bereich der praktischen Ausbildung von Pflegefachpersonen die anrechenbaren Leistungen. Er berücksichtigt dabei das Ergebnis der Berechnung der Ausbildungskapazitäten der Akteure im Bereich der praktischen Ausbildung von Pflegefachpersonen und das von ihnen erstellte Ausbildungskonzept.
+
+<sup>4</sup> Er gewährt den Akteuren im Bereich der praktischen Ausbildung von Pflegefachpersonen Beiträge für ihre Leistungen in der praktischen Ausbildung.
+
+<sup>5</sup> Er fördert eine bedarfsgerechte Erhöhung der Anzahl Ausbildungsabschlüsse in der Pflege an der höheren Fachschule. Zu diesem Zweck gewährt er der höheren Fachschule Beiträge.
+
+<sup>6</sup> Er gewährt Personen mit Wohnsitz im oder Anknüpfungspunkt an den Kanton zur Sicherung ihres Lebensunterhalts Ausbildungsbeiträge für die Ausbildung in Pflege HF oder in Pflege FH.
+
+<sup>7</sup> Er kann weitere Ausbildungen im Bereich der Pflege fördern, sofern hierfür ein ausgewiesener Bedarf besteht.
+
+<sup>8</sup> Der Regierungsrat regelt die Einzelheiten. Er erlässt insbesondere Vorschriften über die Zuständigkeiten, die Voraussetzungen und den Umfang der Beiträge sowie das Verfahren für deren Vergabe.
+
+###### § 60b \* Ausbildungspflicht[^5]
+
+<sup>1</sup> Die Akteure im Bereich der praktischen Ausbildung von Pflegefachpersonen sind verpflichtet, entsprechend ihren betrieblichen Möglichkeiten Plätze für die praktische Ausbildung zur Pflegefachfrau oder zum Pflegefachmann HF und zur Pflegefachfrau oder zum Pflegefachmann FH sowie zur Fachfrau oder zum Fachmann Gesundheit EFZ anzubieten.
+
+<sup>2</sup> Liegt die erbrachte Ausbildungsleistung der Akteure im Bereich der praktischen Ausbildung von Pflegefachpersonen unter der festgelegten Ausbildungsleistung, haben diese eine Ausgleichszahlung zu leisten. Die Höhe der Ausgleichszahlung bestimmt sich nach Massgabe der nicht erbrachten Ausbildungsleistung und entspricht höchstens dem dreifachen Betrag der Beiträge für praktische Ausbildungsleistungen gemäss § 60a Abs. 4, welche der Kanton bei der Erfüllung der Ausbildungspflicht leisten würde.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten. Er erlässt insbesondere Vorschriften über:
+
+- a) Umfang und Modalitäten der Ausbildungspflicht sowie deren Ausnahmen;
+- b) Bemessung und Verwendung der Ausgleichszahlungen sowie Ausnahmen von der Pflicht zur Leistung einer Ausgleichszahlung.
+
 ## VII.11. Auflagen und Bedingungen
 
 ###### § 61
@@ -784,7 +815,7 @@ eine Betriebsbewilligung.
 - f) Gesetz betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexgesetz) vom 5. Juni 1991;
 - g) Spitalgesetz vom 26. März 1981.
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^4]
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^6]
 
 KB 24.09.2011
 
@@ -873,6 +904,9 @@ KB 24.09.2011
 | 10.04.2024 | 01.07.2024 | Titel VI<sup>bis</sup>. | eingefügt | KB 13.04.2024 |
 | 10.04.2024 | 01.07.2024 | § 49a | eingefügt | KB 13.04.2024 |
 | 10.04.2024 | 01.07.2024 | § 49b | eingefügt | KB 13.04.2024 |
+| 05.06.2024 | 01.08.2024 | Titel VII.10<sup>bis</sup>. | eingefügt | KB 08.06.2024 |
+| 05.06.2024 | 01.08.2024 | § 60a | eingefügt | KB 08.06.2024 |
+| 05.06.2024 | 01.08.2024 | § 60b | eingefügt | KB 08.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -949,6 +983,9 @@ KB 24.09.2011
 | § 52 Abs. 2 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 60 Abs. 2 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 60 Abs. 3 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| Titel VII.10<sup>bis</sup>. | 05.06.2024 | 01.08.2024 | eingefügt | KB 08.06.2024 |
+| § 60a | 05.06.2024 | 01.08.2024 | eingefügt | KB 08.06.2024 |
+| § 60b | 05.06.2024 | 01.08.2024 | eingefügt | KB 08.06.2024 |
 | § 63 Abs. 1, lit. c) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 63 Abs. 5 | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 64a | 11.12.2019 | 01.07.2020 | eingefügt | KB 14.12.2019 |
@@ -963,4 +1000,6 @@ KB 24.09.2011
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 [^3]: § 14 Abs. 2: Siehe hiezu Vertrag (Leistungsvereinbarung) zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28./22. 1. 2013 und Leistungsvereinbarung (Vertrag) zwischen AAA Dent AG und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28. 1. 2013, einzusehen bei den Gemeindeverwaltungen Bettingen und Riehen oder unter http://www.riehen.ch, Stichwort "Schulzahnpflege".
-[^4]: Wirksam seit 1. 1. 2012.
+[^4]: §§ 60a und 60b gelten befristet bis 30. Juni 2032 (KB 08.06.2024)
+[^5]: §§ 60a und 60b gelten befristet bis zum 30. Juni 2032 (KB 08.06.2024)
+[^6]: Wirksam seit 1. 1. 2012.
