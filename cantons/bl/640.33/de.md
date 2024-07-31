@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.33"
 title: "Verordnung über den Betrieb der Schuladministrationslösung SAL"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/231098/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/248882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33507"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ format: "pdf"
 Verordnung
 über den Betrieb der Schuladministrationslösung SAL (Vo
 SAL)
-Vom 1. Juni 2021 (Stand 1. Juli 2021)
+Vom 1. Juni 2021 (Stand 1. August 2024)
 Der Regierungsrat,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) sowie § 59b und § 59d des Bildungsgesetzes vom
-6. Juni 20022),
+17. Mai 19841) sowie § 59b und § 59d des Bildungsgesetzes vom 6. Juni 20022),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 § 1
 Geltungsbereich
@@ -71,7 +71,7 @@ Die Authentisierung für die beiden Applikationen «schulNetz» und «InfoCockpi
 Kantons.
 5
 Die Autorisierung für die Applikationen «schulNetz» erfolgt rollenbasiert gemäss den in Anhang 1 festgelegten Rollen sowie Berechtigungen für folgende
-Stellen (jeweils für Volksschulen, Gymnasien und Berufsfachschulen):
+Stellen (jeweils für Volksschulen, Gymnasien und Berufsfachschulen): *
 a.
 Schülerinnen und Schüler sowie Erziehungsberechtigte über den Account
 ihrer minderjährigen Kinder;
@@ -87,8 +87,8 @@ f.
 Amt für Daten und Statistik;
 g.
 Dienststellen der Bildungs-, Kultur- und Sportdirektion gemäss § 59d Bildungsgesetz vom 6. Juni 20023);
-h.
-Schulräte.
+h. * Schulräte der kantonalen und kommunalen Schulen;
+i. * Gemeinderäte der kommunalen Schulen, sofern diese für die Schulführung eingesetzt werden.
 6
 Die Zugriffsberechtigungen werden durch folgende Personen vergeben, verwaltet und kontrolliert:
 a.
@@ -102,7 +102,6 @@ SAL für das «InfoCockpit» («Vertragsworkflow»).
 7
 Für die Aktualisierung von vergebenen Berechtigungen ist die zuständige
 Stelle gemäss Abs. 6 verantwortlich.
-
 3) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
@@ -286,6 +285,46 @@ Erstfassung
 
 GS 2021.049
 
+19.12.2023
+
+01.08.2024
+
+§ 3 Abs. 5
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3 Abs. 5, Bst. h.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3 Abs. 5, Bst. i.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.049
@@ -315,6 +354,46 @@ Erstfassung
 
 GS 2021.049
 
+§ 3 Abs. 5
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 3 Abs. 5, Bst. h.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 3 Abs. 5, Bst. i.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Anhang 1
+
+19.12.2023
+
+01.08.2024
+
+Inhalt geändert
+
+GS 2024.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.049
@@ -325,7 +404,9 @@ BKSD
 
 STAT
 
-Amt für Daten und Statistik
+V SL
+
+Statistisches Amt
 
 SL
 
@@ -365,6 +446,10 @@ deren Erziehungsberechtigte
 Personenbezogene Daten
 
 Stand:
+Vorgesetzte von Schulleitungen
+(Berechtigte von Schulrat, Gemeinderat, BMH, AVS)
+
+Vo SAL: Anhang 1, Daten und Bearbeitungsrechte
 
 L4/5
 
@@ -574,8 +659,6 @@ Tagesbetreuung
 
 Angebote der Speziellen Förderung
 
-Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 1/3
-
 Angaben zur Wohnadresse bzw. zur
 postalischen Zustelladresse (z.B. Strasse,
 PLZ, Ort)
@@ -587,7 +670,10 @@ L2
 
 L
 
+L
 Für die Bildung von Religionskursen und für Betreuungsaufgaben
+
+L1
 
 L2
 
@@ -712,6 +798,10 @@ V
 
 V
 
+SGS 640.33, Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 1/3
+
+V2
+
 L2
 
 L0
@@ -754,31 +844,19 @@ Daten
 5 - Nur für die Schülerinnen und Schüler der eigenen Klasse (aus Sicht der SuS), inkl. eigene
 Daten
 6 - Nur für die Lehrpersonen der eigenen Kurse (aus Sicht der SuS)
-7 - Nur für die einem zugewiesenen Adressen bzw. Berufsbildner (aus Sicht der SuS)
+7 - Nur für die "Lehrpersonen", die Schulleitungsfunktionen haben
 Zu Dienststsellen: nur Generalsekretariat und nur für die ausserkantonalen Schülerinnen und
 Schüer (SuS), die für die Rechnungstellung relevant sind.
 
 L
 
-L1
+L0
 
-V2
+L0
 
 Legende
 L: Lesender Zugriff
 V: Verändernder Zugriff
-
-L
-
-L0
-
-L0
-
-SR
-
-Schulräte
-
-Vo SAL: Anhang 1, Daten und Bearbeitungsrechte
 
 L
 
@@ -793,7 +871,7 @@ L
 Die Klassenlehrperson / der Coach sollen nur das Verhalten und Lernberichte erfassen können,
 für Noten der Fachlehrpersonen gilt nur "L"
 
-01.07.2021
+01.08.2024
 
 Schülerinnen- und
 Schülerdaten
@@ -936,8 +1014,6 @@ Fachbezogene Beobachtungen
 Indikationen
 Bemerkungsfelder
 
-Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 2/3
-
 Angaben zur Wohnadresse bzw. zur
 postalischen Zustelladresse (z.B. Strasse,
 PLZ, Ort)
@@ -1017,10 +1093,9 @@ PLZ, Ort)
 Angaben zur Kontaktaufnahme (z.B.
 Telefon, Mobiltelefon, E-Mailadresse)
 
-L
-L7
+SGS 640.33, Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 2/3
 
-L7
+L
 
 L
 
@@ -1028,7 +1103,7 @@ Beobachtungen, die die Fachlehrpersonen auf Kursebene verfassen, können von ihn
 kategorisiert werden, dass sie nur von ihnen sebst eingesehen werden können. Hingegen
 Inhalte zu den Lernberichten müssen von der Schulleitung oder dem Sekretariat verändert
 werden können.
-Amt für Daten und Statistik: nur Setzung von Zielen, keine Zielformulierungen
+Statistisches Amt: nur Setzung von Zielen, keine Zielformulierungen
 
 L
 L0
@@ -1072,9 +1147,9 @@ V
 V
 V
 
-L
-L
-L
+L7
+L7
+L7
 
 L0
 L0
@@ -1094,7 +1169,7 @@ V
 V
 V
 
-L
+L7
 
 L
 L0
@@ -1114,7 +1189,7 @@ V
 V
 V
 
-L
+L7
 
 V
 
@@ -1243,14 +1318,14 @@ L
 L
 L
 
-L
-L
+L7
+L7
 
 Zwecks Statistik des Schulpersonals
 Die Schulleitungen gewähren den Schulräten fallbezogen Einsicht in die speziellen
 Datenfelder
 
-L
+L7
 
 Der Schüler/die Schülerin darf sehen, welche Adresse mit ihm/ihr verknüpft ist
 
@@ -1264,14 +1339,14 @@ Externe, inkl. Experten
 
 Kontoinformationen
 
-Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 3/3
-
 Datenfelder, deren Inhalte nicht
 vorgegeben sind (z.B. Bemerkungsfelder,
 Dossierinhalte)
 Informationen für die Auszahlung an
 Prüfungsexperten (z.B. Bankverbindung,
 Kontonummer)
+
+SGS 640.33, Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 3/3
 
 V
 
