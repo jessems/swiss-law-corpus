@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.101"
 title: "Standeskommissionsbeschluss über die Jagdprüfung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/922.101/versions/1719/show_as_json"
+version: "2024-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/922.101/versions/2292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1227"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Jagdprüfung
 
-vom 09.09.1997 (Stand 01.01.2020)
+vom 09.09.1997 (Stand 01.08.2024)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -106,9 +106,9 @@ beschliesst:
 
 <sup>1</sup> Die praktische Prüfung erfolgt vor der theoretischen Prüfung. Zur theoretischen Prüfung wird nur zugelassen, wer die praktische Prüfung bestanden hat.
 
-<sup>2</sup> Im praktischen Prüfungsteil können die Schiessprüfungen und das Distanzenschätzen im gleichen Jahr einmal wiederholt werden.
+<sup>2</sup> Im praktischen Prüfungsteil können die Schiessprüfungen und das Distanzenschätzen innert 48 Stunden einmal wiederholt werden. \*
 
-<sup>3</sup> Wer das Prüfungsfach Waffenhandhabung nicht erfüllt, kann die ganze Prüfung erst nach drei Jahren wiederholen. \*
+<sup>3</sup> Wer das Prüfungsfach Waffenhandhabung und den praktischen Prüfungsteil nicht erfüllt, kann die ganze Prüfung erst nach drei Jahren wiederholen. \*
 
 <sup>4</sup> Wer in höchstens zwei mündlichen oder schriftlichen Teilprüfungen die Bewertung ungenügend hat, kann diese noch vor Jagdbeginn einmal wiederholen. Wer in mehr als zwei Teilprüfungen ungenügend ist, kann die ganze Prüfung erst nach drei Jahren wiederholen. \*
 
@@ -213,8 +213,8 @@ beschliesst:
 
 <sup>3</sup> Das Kugelprogramm umfasst: \*
 
-- a) vier Schüsse auf Gamsscheibe DJV-4, stehender Gamsbock in 130 m Entfernung, Stellung liegend, ohne Zeitbeschränkung. Die Trefferaufnahme erfolgt nach der Abgabe des zweiten Schusses.
-- b) drei Schüsse auf Gamsscheibe DJV-4, stehender Gamsbock in 130 m Entfernung, Stellung sitzend oder kniend angestrichen, ohne Zeitbeschränkung. Die Trefferaufnahme erfolgt nach der Abgabe des dritten Schusses.
+- a) \* vier Schüsse auf Gamsscheibe DJV-4, stehender Gamsbock links in 120m-150m Entfernung, Stellung liegend, ohne Zeitbeschränkung. Die Trefferaufnahme erfolgt nach der Abgabe des zweiten Schusses.
+- b) \* drei Schüsse auf Gamsscheibe DJV-4, stehender Gamsbock links in 120m-150m Entfernung, Stellung sitzend oder kniend angestrichen, ohne Zeitbeschränkung. Die Teffernaufnahme erfolgt nach der Abgabe des dritten Schusses.
 
 Das Programm ist mit 6 Treffern (8, 9 oder 10 auf der Gamsscheibe DJV-4) bestanden.
 
@@ -222,13 +222,13 @@ Das Programm ist mit 6 Treffern (8, 9 oder 10 auf der Gamsscheibe DJV-4) bestand
 
 - a) die Schrotpatronen mit Schrot 3.5 mm Korngrösse sind auf dem Stand zu beziehen;
 - b) bei mehrläufigen Waffen darf nur ein Lauf geladen werden;
-- c) der Hase ist vom Schützen abzurufen;
+- c) \* der Hase ist vom Schützen auszulösen;
 - d) der Hase erscheint in der Standardeinstellung auf der Laufbahn von 6 m in 30 bis 35 m Entfernung während zwei bis drei Sekunden;
 - e) die Waffe darf erst nach Abrufen des Hasen in Anschlag genommen werden.
 
 Das Programm ist mit sieben Treffern bestanden. Als Treffer gilt, wenn das mittlere oder das vordere Kippfeld umklappen.
 
-<sup>5</sup> Bei den Schiessprogrammen dürfen nur Jagdwaffen und Kugelpatronen verwendet werden, die nach den Jagdvorschriften erlaubt sind. Nicht erlaubt sind:
+<sup>5</sup> Bei den Schiessprogrammen dürfen nur Jagdwaffen ab Kaliber 6.5 mm (Kugel) und Schrotflinten verwendet werden, die nach den Jagdvorschriften erlaubt sind. Nicht erlaubt sind: \*
 
 - a) Match-Waffen;
 - b) Probeschüsse;
@@ -324,6 +324,12 @@ cGS -
 | 22.05.2018 | 01.06.2018 | Art. A1-3 Abs. 2 | geändert | - |
 | 22.05.2018 | 01.06.2018 | Art. A1-3 Abs. 3 | geändert | - |
 | 17.09.2019 | 01.01.2020 | Art. 11 | aufgehoben | 2019-24 |
+| 18.06.2024 | 01.08.2024 | Art. 8 Abs. 2 | geändert | 2024-19 |
+| 18.06.2024 | 01.08.2024 | Art. 8 Abs. 3 | geändert | 2024-19 |
+| 18.06.2024 | 01.08.2024 | Art. A1-2 Abs. 3, a) | geändert | 2024-19 |
+| 18.06.2024 | 01.08.2024 | Art. A1-2 Abs. 3, b) | geändert | 2024-19 |
+| 18.06.2024 | 01.08.2024 | Art. A1-2 Abs. 4, c) | geändert | 2024-19 |
+| 18.06.2024 | 01.08.2024 | Art. A1-2 Abs. 5 | geändert | 2024-19 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -337,7 +343,9 @@ cGS -
 | Art. 3 Abs. 2 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 4 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 5 | 13.05.2008 | 01.06.2008 | geändert | - |
+| Art. 8 Abs. 2 | 18.06.2024 | 01.08.2024 | geändert | 2024-19 |
 | Art. 8 Abs. 3 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 8 Abs. 3 | 18.06.2024 | 01.08.2024 | geändert | 2024-19 |
 | Art. 8 Abs. 4 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 8 Abs. 5 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 11 | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-24 |
@@ -346,7 +354,11 @@ cGS -
 | Art. 13 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. A1-2 | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. A1-2 Abs. 3 | 22.05.2018 | 01.06.2018 | geändert | - |
+| Art. A1-2 Abs. 3, a) | 18.06.2024 | 01.08.2024 | geändert | 2024-19 |
+| Art. A1-2 Abs. 3, b) | 18.06.2024 | 01.08.2024 | geändert | 2024-19 |
 | Art. A1-2 Abs. 4 | 22.05.2018 | 01.06.2018 | geändert | - |
+| Art. A1-2 Abs. 4, c) | 18.06.2024 | 01.08.2024 | geändert | 2024-19 |
+| Art. A1-2 Abs. 5 | 18.06.2024 | 01.08.2024 | geändert | 2024-19 |
 | Art. A1-3 | 13.05.2008 | 01.06.2008 | eingefügt | - |
 | Art. A1-3 Abs. 1 | 22.05.2018 | 01.06.2018 | geändert | - |
 | Art. A1-3 Abs. 2 | 22.05.2018 | 01.06.2018 | geändert | - |
