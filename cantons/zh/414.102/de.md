@@ -1,30 +1,30 @@
 ---
 jurisdiction: "ZH"
 number: "414.102"
-title: "Finanzverordnung der Zürcher Fachhochschule"
+title: "Finanzverordnung der Zürcher Fachhochschulen"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/414.102-076.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/414.102-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23871"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Finanzverordnung der Zürcher Fachhochschule
+Finanzverordnung der Zürcher Fachhochschulen (FVF)[^1]
 
-(vom 13. Dezember 2011)[^1][^2]
+(vom 13. Dezember 2011)[^2][^3]
 
 Der Regierungsrat,
 
-gestützt auf §§ 6, 29 und 33 des Fachhochschulgesetzes vom 2. April 2007 (FaHG)[^3],
+gestützt auf §§ 6, 29 und 33 des Fachhochschulgesetzes vom 2. April 2007 (FaHG)[^4],
 
 beschliesst:
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1[^1] Geltungsbereich
 
-Diese Verordnung gilt für die staatlichen Hochschulen im Sinne von § 3 FaHG[^3].
+Diese Verordnung gilt für die staatlichen Hochschulen gemäss § 3 Abs. 1 lit. a–c FaHG[^4].
 
 ###### § 2 Delegation von Zuständigkeiten
 
@@ -66,15 +66,7 @@ Die Verwaltungsdirektorin oder der Verwaltungsdirektor legt die Umlage von Koste
 
 ## C. Revision
 
-###### § 10 Interne Revision
-
-<sup>1</sup> Die Bildungsdirektion regelt in Absprache mit dem Fachhochschulrat die interne Revision.
-
-<sup>2</sup> Die interne Revision überprüft insbesondere
-
-- a. die Einhaltung der Reglemente und Weisungen,
-- b. die Angemessenheit und Wirksamkeit der internen Kontrollen,
-- c. die Angemessenheit von Vermögensschutz und Sicherheit.
+###### § 10[^5]
 
 # 3. Abschnitt: Einnahmen
 
@@ -98,22 +90,18 @@ Die Einnahmen der Hochschule setzen sich insbesondere zusammen aus
 
 ###### § 13 Genehmigungs- und Meldepflicht
 
-<sup>1</sup> Rechtsgeschäfte, die Einnahmen von mehr als Fr. 1000 000 zur Folge haben oder besondere Bestimmungen und Auflagen enthalten, bedürfen der Genehmigung des Fachhochschulrates.
+<sup>1</sup> Rechtsgeschäfte, die Einnahmen von mehr als Fr. 1 000 000 zur Folge haben oder besondere Bestimmungen und Auflagen enthalten, bedürfen der Genehmigung des Fachhochschulrates.
 
 <sup>2</sup> Die übrigen Rechtsgeschäfte, die Einnahmen gemäss § 11 lit. e und f zur Folge haben, bedürfen der Genehmigung der Rektorin oder des Rektors.
 
-<sup>3</sup> Forschungsbeiträge anerkannter Institutionen der Forschungsförderung, die keine Rechte an den Forschungsergebnissen erhalten, bedürfen keiner Genehmigung. Sie sind bei Einnahmen von mehr als Fr. 1000 000 dem Fachhochschulrat zur Kenntnis zu bringen.
+<sup>3</sup> Forschungsbeiträge anerkannter Institutionen der Forschungsförderung, die keine Rechte an den Forschungsergebnissen erhalten, bedürfen keiner Genehmigung. Sie sind bei Einnahmen von mehr als Fr. 1 000 000 dem Fachhochschulrat zur Kenntnis zu bringen.
 
-###### § 14 Kalkulation
+###### § 14[^1] Kalkulation
 
-<sup>1</sup> Erbringt eine Hochschule Dienstleistungen zugunsten Dritter oder bietet sie Weiterbildung an, verlangt sie marktkonforme und mindestens kostendeckende Entschädigungen. Dabei sind insbesondere zu berücksichtigen:
+<sup>1</sup> Erbringt eine Hochschule Dienstleistungen zugunsten Dritter oder bietet sie Weiterbildung an, verlangt sie marktkonforme und mindestens kostendeckende Entschädigungen. Dabei sind einzurechnen:
 
-- a. Lohn- und Sozialversicherungskosten des beteiligten Personals,
-- b. Kosten für projektbedingte Sachanschaffungen,
-- c. Kosten für Verbrauchsmaterial, Dienstreisen, Publikationen und Administration,
-- d. Abgeltung besonderer Risiken,
-- e. Kosten der benutzten Infrastruktur,
-- f. Gemeinkosten.
+- a. die Kosten, die sich direkt aus der Erbringung der Dienstleistung oder Weiterbildung ergeben,
+- b. Beiträge an die Gemeinkosten gemäss der Kostenrechnung.
 
 <sup>2</sup> Sofern die Interessen von Forschung und Lehre dies erfordern, kann die Rektorin oder der Rektor Abweichungen genehmigen.
 
@@ -121,7 +109,7 @@ Die Einnahmen der Hochschule setzen sich insbesondere zusammen aus
 
 <sup>1</sup> Güter, die durch Einnahmen gemäss § 11 finanziert werden, sind Eigentum der Hochschule, soweit gesetzlich oder vertraglich nichts anderes vorgesehen ist.
 
-<sup>2</sup> Für Erfindungen und urheberrechtlich geschützte Werke gelten die Bestimmungen der Personalverordnung der Zürcher Fachhochschule vom 16. Juli 2008[^4].
+<sup>2</sup> ...[^6]
 
 # 4. Abschnitt: Ausgaben
 
@@ -133,7 +121,7 @@ Die Einnahmen der Hochschule setzen sich insbesondere zusammen aus
 
 ###### § 17 Beteiligungen
 
-Beteiligungen gemäss § 6 FaHG[^3] können unmittelbar am Eigenkapital oder mittelbar über Optionsrechte auf Anteile am Eigenkapital erfolgen.
+Beteiligungen gemäss § 6 FaHG[^4] können unmittelbar am Eigenkapital oder mittelbar über Optionsrechte auf Anteile am Eigenkapital erfolgen.
 
 ###### § 18 Versicherung
 
@@ -145,18 +133,19 @@ Beteiligungen gemäss § 6 FaHG[^3] können unmittelbar am Eigenkapital oder mit
 
 ###### § 19 Gewinnverwendung und Verlustdeckung
 
-<sup>1</sup> Der Antrag zur Verwendung eines Gewinns oder zur Deckung der Verluste zuhanden des Kantonsrates gemäss § 50 Abs. 3 der Finanzcontrollingverordnung vom 5. März 2008[^5] wird von der Rektorin oder vom Rektor verfasst.
+<sup>1</sup> Der Antrag zur Verwendung eines Gewinns oder zur Deckung der Verluste zuhanden des Kantonsrates gemäss § 50 Abs. 3 der Finanzcontrollingverordnung vom 5. März 2008[^7] wird von der Rektorin oder vom Rektor verfasst.
 
 <sup>2</sup> Der Gewinn oder der Verlust beeinflusst die allgemeinen Reserven, die Forschungsreserve und die Reserve für die strategische Hochschulentwicklung.
 
 <sup>3</sup> Bei einem negativen Rechnungssaldo sind die allgemeinen Reserven aufzulösen.
 
-###### § 20 Reserven im Eigenkapital
+###### § 20[^6]
 
-Die Rektorin oder der Rektor entscheidet über die Verwendung der Reserven im Eigenkapital.
-
-[^1]: OS 67, 29; Begründung siehe ABl 2011, 3832.
-[^2]: Inkrafttreten: 1. Januar 2012.
-[^3]: LS 414.10.
-[^4]: LS 414.112.
-[^5]: LS 611.2.
+[^1]: Fassung gemäss RRB vom 15. Mai 2024 (OS 79, 236; ABl 2023-05-31). In Kraft seit 1. August 2024.
+[^2]: OS 67, 29; Begründung siehe ABl 2011, 3832.
+[^3]: Inkrafttreten: 1. Januar 2012.
+[^4]: LS 414.10.
+[^5]: Aufgehoben durch RRB vom 15. Mai 2024 (OS 79, 236; ABl 2023-05-31). In Kraft seit 1. August 2024.
+[^6]: Aufgehoben durch RRB vom 22. Juni 2022 (OS 77, 487; ABl 2022-07-08). In Kraft seit 1. August 2024.
+[^7]: LS 611.2.
+[^8]: Obsolet.
