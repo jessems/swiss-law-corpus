@@ -3,142 +3,176 @@ jurisdiction: "ZH"
 number: "415.111.7"
 title: "Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/415.111.7-100.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/415.111.7-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22967"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen[^1]
+Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen (VoRK)
 
-(vom 19. Oktober 1998)[^2][^3]
+(vom 25. März 2024)[^1][^2]
 
-# 1. Teil: Organisation
+Der Universitätsrat,
 
-###### § 1 Zusammensetzung, Amtsdauer
+gestützt auf § 46 Abs. 3 des Universitätsgesetzes vom 15. März 1998 (UniG)[^3],
+
+beschliesst:
+
+# 1. Teil: Gegenstand
+
+###### § 1
+
+Diese Verordnung regelt die Organisation der Rekurskommission der Zürcher Hochschulen, die Organisation des Sekretariats und das Verfahren vor der Kommission.
+
+# 2. Teil: Organisation
+
+## 1. Abschnitt: Rekurskommission
+
+###### § 2 Zusammensetzung
 
 <sup>1</sup> Die Rekurskommission besteht aus sieben nebenamtlichen Mitgliedern.
 
-<sup>2</sup> Der Universitätsrat wählt die Mitglieder sowie die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.[^4]
+<sup>2</sup> Sie setzt sich zusammen aus:
 
-<sup>3</sup> Die Mitglieder der Rekurskommission dürfen nicht in anderer Stellung für die Zürcher Hochschulen tätig sein.[^1]
+- a. der Präsidentin oder dem Präsidenten,
+- b. der Vizepräsidentin oder dem Vizepräsidenten,
+- c. fünf weiteren Mitgliedern.
 
-<sup>4</sup> Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident müssen über eine abgeschlossene juristische Ausbildung und über praktische juristische Erfahrung verfügen.
+###### § 3 Wahl, Amtsdauer, Entschädigung
 
-###### § 2 Unabhängigkeit
+<sup>1</sup> Der Universitätsrat wählt die Mitglieder sowie die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
 
-<sup>1</sup> Die Rekurskommission ist in ihrer rechtsprechenden Tätigkeit unabhängig und nur an das Gesetz gebunden.
+<sup>2</sup> Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident verfügen über eine abgeschlossene juristische Ausbildung und über praktische juristische Erfahrung.
 
-<sup>2</sup> Der Universitätsrat übt die administrative Aufsicht über die Geschäftsführung der Rekurskommission aus. Diese erstattet ihm und dem Fachhochschulrat alljährlich Bericht über ihre Geschäftsführung.[^1]
-
-###### § 3 Sekretariat
-
-<sup>1</sup> Der Universitätsrat bestimmt das Sekretariat der Rekurskommission und deren Leiterin oder Leiter.
-
-<sup>2</sup> Das Sekretariat kann der Bildungsdirektion übertragen werden.
+<sup>3</sup> Der Universitätsrat legt die Entschädigung der Mitglieder der Rekurskommission im Wahlbeschluss fest.
 
 ###### § 4 Sitz
 
 Der Sitz der Rekurskommission befindet sich beim Universitätsrat.
 
-# 2. Teil: Verfahren
+###### § 5 Unvereinbarkeit, Unabhängigkeit
 
-## I. Grundsatz
+<sup>1</sup> Die Mitglieder der Rekurskommission dürfen nicht in anderer Stellung für die Zürcher Hochschulen tätig sein.
 
-###### § 5[^1] Grundsatz
+<sup>2</sup> Die Rekurskommission ist in ihrer rechtsprechenden Tätigkeit unabhängig und nur an das Gesetz gebunden.
 
-<sup>1</sup> Das Verfahren der Rekurskommission richtet sich nach den Vorschriften des 2. Abschnitts des Verwaltungsrechtspflegegesetzes[^5].
+###### § 6 Aufsicht, Berichterstattung
 
-<sup>2</sup> Angefochtene Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
+<sup>1</sup> Der Universitätsrat übt die administrative Aufsicht über die Geschäftsführung der Rekurskommission aus.
 
-## II. Zuständigkeit[^1]
+<sup>2</sup> Die Rekurskommission erstattet dem Universitätsrat und dem Fachhochschulrat jährlich Bericht über die Geschäftsführung.
 
-###### § 6[^1] Zuständigkeit im Universitätsbereich
+## 2. Abschnitt: Sekretariat
 
-Die Rekurskommission der Zürcher Hochschulen entscheidet über Rekurse gegen Entscheide der Organe der Universität, mit Ausnahme des Universitätsrates.
+###### § 7
 
-###### § 7[^1] Zuständigkeit im Fachhochschulbereich
+Der Universitätsrat bestimmt die organisatorische Angliederung des Sekretariats der Rekurskommission.
 
-Die Rekurskommission der Zürcher Hochschulen entscheidet über Rekurse gegen Entscheide der Organe staatlicher Hochschulen der Zürcher Fachhochschule sowie gegen letztinstanzliche Entscheide über Diplomprüfungen nichtstaatlicher Schulen aus dem Fachhochschulbereich und letztinstanzliche Entscheide über Prüfungen am Institut Unterstrass an der Pädagogischen Hochschule Zürich.
+# 3. Teil: Verfahren
 
-###### § 7a[^6] Zuständigkeit ausserhalb des Fachhochschulbereichs
+## 1. Abschnitt: Grundsatz
 
-Die Rekurskommission der Zürcher Hochschulen entscheidet ausserhalb des Fachhochschulbereichs über Rekurse gegen Entscheide der Organe der Zürcher Hochschule der Künste (ZHdK) in den Bereichen Tanz und gestalterisches Propädeutikum.
+###### § 8
 
-## III. Besetzung und Entscheidfindung[^1]
+<sup>1</sup> Das Verfahren vor der Rekurskommission richtet sich nach den Vorschriften des 2. Abschnitts des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^4].
 
-###### § 8[^1] Besetzung
+<sup>2</sup> Angefochtene Anordnungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>1</sup> Die Rekurskommission entscheidet in der Besetzung von drei Mitgliedern.
+## 2. Abschnitt: Zuständigkeit
 
-<sup>2</sup> Nach Eingang des Rekurses bestimmt die Präsidentin oder der Präsident die Referentin oder den Referenten und das weitere Mitglied. Dabei ist der fachlichen Eignung und der Geschäftslast der Mitglieder Rechnung zu tragen.
+###### § 9 Universität
 
-<sup>3</sup> Den Vorsitz übt die Präsidentin oder der Präsident aus. Sie oder er kann den Vorsitz für einzelne Rekursverfahren auf die Vizepräsidentin oder den Vizepräsidenten übertragen.
+Die Rekurskommission entscheidet über Rekurse gegen Entscheide der Organe der Universität, mit Ausnahme des Universitätsrates.
 
-<sup>4</sup> Die Präsidentin oder der Präsident bezeichnet für den Rekurs, in Absprache mit der Leiterin oder dem Leiter des Sekretariats, die verantwortliche juristische Sekretärin oder den verantwortlichen juristischen Sekretär.
+###### § 10 Fachhochschulen
 
-###### § 9[^1] Präsidialbefugnisse
+Die Rekurskommission entscheidet über Rekurse gegen Entscheide der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW), der Zürcher Hochschule der Künste (ZHdK) und der Pädagogischen Hochschule Zürich (PHZH).
 
-<sup>1</sup> Die oder der Vorsitzende trifft die erforderlichen Entscheide betreffend vorsorgliche Massnahmen, aufschiebende Wirkung eines Rekurses und Bewilligung der unentgeltlichen Rechtspflege.
+###### § 11 Künstlerische Vorbildung
 
-<sup>2</sup> Die oder der Vorsitzende ist für die Erledigung eines Rekurses infolge offensichtlicher Unzulässigkeit, Rückzugs oder Gegenstandslosigkeit zuständig.
+Die Rekurskommission entscheidet im Bereich der Vorbildung für Gestaltung und Musik sowie für Tanz in der Berufsbildung über Rekurse gegen Entscheide der ZHdK.
 
-###### § 10[^1] Referentin oder Referent
+## 3. Abschnitt: Besetzung und Befugnisse
 
-Die Referentin oder der Referent stellt der Kommission Antrag über die Entscheide, die nicht der oder dem Vorsitzenden zustehen.
+###### § 12 Besetzung, Spruchkörper
 
-###### § 11[^1] Juristische Sekretärin oder juristischer Sekretär
+<sup>1</sup> Die Rekurskommission entscheidet in der Besetzung von drei Mitgliedern, die den Spruchkörper bilden.
 
-<sup>1</sup> Die juristische Sekretärin oder der juristische Sekretär leitet namens der Referentin oder des Referenten den Schriftenwechsel und kann Amtsberichte sowie schriftliche Auskünfte einholen.
+<sup>2</sup> Den Vorsitz im Spruchkörper übt die Präsidentin oder der Präsident oder die Vizepräsidentin oder der Vizepräsident aus. Eine Referentin oder ein Referent sowie ein weiteres Mitglied vervollständigen den Spruchkörper.
 
-<sup>2</sup> Sie oder er arbeitet die schriftlichen Anträge zuhanden der Referentin oder des Referenten und die Entscheidbegründungen aus.
+###### § 13 Präsidialbefugnisse
 
-###### § 12[^1] Entscheidfindung
+<sup>1</sup> Die oder der Vorsitzende entscheidet über:
 
-<sup>1</sup> Die Rekurskommission entscheidet an Sitzungen oder auf dem Zirkulationsweg. Die Mitglieder sind zur Stimmabgabe verpflichtet.
+- a. vorsorgliche Massnahmen,
+- b. aufschiebende Wirkung,
+- c. unentgeltliche Rechtspflege,
+- d. Sistierung,
+- e. Fristwiederherstellungsgesuch.
 
-<sup>2</sup> Wird bei der Zirkulation eines schriftlichen Antrags von einem Mitglied eine abweichende Meinung vertreten oder Beratung verlangt, muss eine Sitzung einberufen werden.
+<sup>2</sup> Die oder der Vorsitzende ist zuständig für die Erledigung eines Rekurses bei:
+
+- a. offensichtlicher Unzulässigkeit,
+- b. Rückzug,
+- c. Gegenstandslosigkeit.
+
+###### § 14 Referentin oder Referent
+
+Die Referentin oder der Referent stellt den Mitgliedern des Spruchkörpers Antrag über die Entscheide, die nicht der oder dem Vorsitzenden zustehen.
+
+###### § 15 Leiterin oder Leiter Sekretariat
+
+Die Leiterin oder der Leiter des Sekretariats bestimmt für den Rekurs:
+
+- a. den Spruchkörper,
+- b. die zuständige juristische Sekretärin oder den zuständigen juristischen Sekretär.
+
+###### § 16 Juristische Sekretärin oder juristischer Sekretär
+
+<sup>1</sup> Die juristische Sekretärin oder der juristische Sekretär leitet den Schriftenwechsel. Soweit erforderlich holt sie oder er schriftliche Berichte ein.
+
+<sup>2</sup> Sie oder er arbeitet zuhanden der Referentin oder des Referenten die schriftlichen Anträge und die Entscheidbegründungen aus.
+
+###### § 17 Unterschriftenregelung
+
+Die oder der Vorsitzende sowie die juristische Sekretärin oder der juristische Sekretär unterzeichnen den Entscheid.
+
+## 4. Abschnitt: Verfahrensablauf
+
+###### § 18 Schriftenwechsel
+
+<sup>1</sup> Kann auf den Rekurs eingetreten werden und erweist er sich nicht als offensichtlich unbegründet, werden von der Vorinstanz die Akten beigezogen.
+
+<sup>2</sup> Unter Benachrichtigung der Rekurrentin oder des Rekurrenten wird den am Verfahren Beteiligten Gelegenheit zur schriftlichen Vernehmlassung gegeben. Die Vorinstanz kann hierzu verpflichtet werden.
+
+<sup>3</sup> Das Sekretariat kann einen weiteren Schriftenwechsel anordnen.
+
+###### § 19 Entscheidfindung
+
+<sup>1</sup> Die Rekurskommission entscheidet an Sitzungen oder im Zirkularverfahren. Die Mitglieder sind zur Stimmabgabe verpflichtet.
+
+<sup>2</sup> Wird im Zirkularverfahren bei einem schriftlichen Antrag von einem Mitglied eine abweichende Meinung vertreten oder Beratung verlangt, muss eine Sitzung einberufen werden.
 
 <sup>3</sup> Die Verhandlungen und Beratungen der Rekurskommission sowie die Eröffnung von Entscheiden sind nicht öffentlich.
 
-## IV. Verfahrensablauf[^1]
+<sup>4</sup> Die Sitzungen können in virtueller Form stattfinden.
 
-###### § 13[^1] Schriftenwechsel
+###### § 20 Mitteilungen
 
-<sup>1</sup> Kann auf den Rekurs eingetreten werden und erweist er sich nicht als offensichtlich unbegründet, so werden von der Vorinstanz die Akten beigezogen. Gleichzeitig wird unter Benachrichtigung der Rekurrentin oder des Rekurrenten den am Verfahren Beteiligten Gelegenheit zur schriftlichen Vernehmlassung gegeben. Die Vorinstanz kann hierzu verpflichtet werden.
+Entscheide und sonstige Mitteilungen sind den Verfahrensbeteiligten schriftlich mitzuteilen.
 
-<sup>2</sup> Bei der Anordnung des Schriftenwechsels wird den Verfahrensbeteiligten die Besetzung mitgeteilt.
+###### § 21 Verfahrenskosten
 
-<sup>3</sup> Ein zweiter Schriftenwechsel findet nur statt, wenn der Anspruch auf rechtliches Gehör es erfordert oder die Feststellung des richtigen Rechts dadurch wesentlich erleichtert wird.
-
-###### § 14[^1] Mitteilungen an Verfahrensbeteiligte
-
-<sup>1</sup> Entscheide und sonstige Mitteilungen sind den Beteiligten rechtzeitig schriftlich mitzuteilen.
-
-<sup>2</sup> Vor-, Zwischen- und Endentscheide werden gegen Rückschein zugestellt; in den übrigen Fällen genügt ein eingeschriebener Brief.
-
-###### § 15[^1] Verfahrenskosten
-
-<sup>1</sup> Zu den Verfahrenskosten gehören die Spruchgebühr sowie die Schreibgebühren, Barauslagen und Zustellungskosten gemäss § 7 der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^7].
+<sup>1</sup> Zu den Verfahrenskosten gehören die Spruchgebühr sowie die Schreibgebühren, Barauslagen und Zustellungskosten gemäss § 7 der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^5].
 
 <sup>2</sup> Die Spruchgebühr beträgt je nach dem Zeitaufwand sowie der finanziellen und rechtlichen Tragweite, die dem Entscheid im Einzelfall zukommt, Fr. 200 bis Fr. 1000.
 
 <sup>3</sup> In besonders aufwendigen Verfahren kann die Spruchgebühr unter Angabe der Gründe bis auf das Doppelte des in Abs. 2 vorgesehenen Höchstansatzes erhöht werden.
 
-## V. Übergangsbestimmungen[^8]
-
-###### § 16[^8] Übergangsbestimmung
-
-<sup>1</sup> Der Rechtsmittelweg richtet sich nach neuem Recht. Rekurse aus dem Fachhochschulbereich, welche am 31. Dezember 2003 bei den Schulräten oder der Schulrekurskommission hängig sind, werden von der Rekurskommission der Zürcher Hochschulen erledigt.
-
-<sup>2</sup> Am 31. Juli 2007 an der Hochschule Musik und Theater Zürich und der Hochschule für Gestaltung und Kunst Zürich hängige Rekurse in den Bereichen Tanz und gestalterisches Propädeutikum des Personals gegen Anordnungen der designierten Hochschulleitung ZHdK sowie der Studierenden sind der Rekurskommission der Zürcher Hochschulen zu überweisen.[^6]
-
-[^1]: Fassung gemäss URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit 1. Januar 2004.
-[^2]: OS 54, 742.
-[^3]: Vom Universitätsrat erlassen.
-[^4]: Fassung gemäss URB vom 6. November 2017 (OS 73, 60; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
-[^5]: LS 175.2.
-[^6]: Eingefügt durch URB vom 20. August 2007 (OS 62, 322). In Kraft seit 1. August 2007.
-[^7]: LS 682.
-[^8]: Eingefügt durch URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit 1. Januar 2004.
+[^1]: OS 79, 205; Begründung siehe ABl 2023-04-05.
+[^2]: Inkrafttreten: 1. August 2024.
+[^3]: LS 415.11.
+[^4]: LS 175.2.
+[^5]: LS 682.
