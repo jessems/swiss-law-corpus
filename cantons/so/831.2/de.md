@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2023-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5398/show_as_json"
+version: "2024-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.10.2023)
+Vom 29.10.2007 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -45,9 +45,14 @@ beschliesst:
 
 <sup>2</sup> Wesentliche Änderungen sind dem Departement zu melden.
 
-###### § 3<sup>bis</sup>\* Aus- und Weiterbildung, § 22<sup>bis</sup> SG
+###### § 3<sup>bis</sup>\* Aus- und Weiterbildung sowie Ausgleichszahlung, § 22<sup>bis</sup> und § 168<sup>bis</sup> SG\*
 
-<sup>1</sup> Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem anderen Betrieb im Kanton Solothurn erfolgen.
+<sup>1</sup> Die Pflicht zur Erbringung von Ausbildungsleistungen:\*
+
+- a)\* beginnt bei der Aufnahme der Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung in der ersten Jahreshälfte ab dem auf die Tätigkeitsaufnahme folgenden Kalenderjahr und bei der Aufnahme der betreffenden Tätigkeit in der zweiten Jahreshälfte ab dem übernächsten Kalenderjahr;
+- b)\* endet mit der Aufgabe der Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
+
+<sup>1<sup>bis</sup></sup> Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem anderen Betrieb im Kanton Solothurn erfolgen.\*
 
 <sup>2</sup> Bei der Festlegung des Bedarfs können die Empfehlungen der Berufsverbände berücksichtigt werden.
 
@@ -55,23 +60,30 @@ beschliesst:
 
 <sup>4</sup> Als Betriebe, die gemäss § 22<sup>bis</sup> Absatz 4 SG aufgrund ihrer Grösse nicht in der Lage sind, Ausbildungsplätze anzubieten, gelten solche mit weniger als 400 Stellenprozenten im Bereich der nicht-universitären Gesundheitsberufe.
 
+<sup>5</sup> Die Höhe der Ausgleichszahlung entspricht dem Betrag, der sich aus der Multiplikation folgender Faktoren ergibt:\*
+
+- a) Normansätze für die festgelegten Aus- und Weiterbildungsleistungen;
+- b) zweifache prozentuale Differenz zwischen festgelegter und im Kalenderjahr erbrachter Aus- und Weiterbildungsleistung.
+
+<sup>6</sup> Die Pflicht zur Leistung einer Ausgleichszahlung entfällt, wenn die Differenz gemäss Absatz 5 einen Toleranzwert von 10 Prozent nicht überschreitet.\*
+
 ###### § 3<sup>ter</sup>\* Vollzug der Aus- und Weiterbildung, § 22<sup>ter</sup> SG
 
 <sup>1</sup> Der Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung werden an die Stiftung OdA Gesundheit und Soziales im Kanton Solothurn (SOdAS) delegiert.
 
-<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 5. September 2019 für verbindlich erklärt.\*
+<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 23. April 2024 für verbindlich erklärt.\*
 
 ###### § 3<sup>quater</sup>\* Mitwirkungspflicht und Datenbearbeitung bei der Aus- und Weiterbildung
 
-<sup>1</sup> Die Wohnheime und Tagesstätten gemäss § 141 SG, die ambulanten und teilstationären Dienste gemäss § 142 SG und die Pflegeheime gemäss § 142 SG, die über eine Betriebsbewilligung gemäss § 21 SG verfügen, sind verpflichtet, der SOdAS die zum Vollzug der Aus- und Weiterbildungsverpflichtung notwendigen Daten unentgeltlich zur Verfügung zu stellen. Sie haben dieser insbesondere die Vollzeitstellen bzw. die jährliche Anzahl Stunden gemäss Artikel 7a Absatz 1 Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^2] pro Beruf sowie die Anzahl geleisteter Ausbildungswochen pro Beruf zu melden.
+<sup>1</sup> Die Wohnheime und Tagesstätten gemäss § 141 SG, die ambulanten und teilstationären Dienste gemäss § 142 SG und die Pflegeheime gemäss § 142 SG, die ihren Sitz im Kanton Solothurn haben und Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen, sind verpflichtet, der SOdAS die zum Vollzug der Aus- und Weiterbildungsverpflichtung notwendigen Daten unentgeltlich in elektronischer Form zur Verfügung zu stellen. Sie haben dieser insbesondere die Vollzeitäquivalente und die Anzahl Betten bzw. die jährliche Anzahl Stunden gemäss Artikel 7*a* Absatz 1 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^2] pro Beruf sowie die Anzahl geleisteter Ausbildungswochen pro Beruf zu melden.\*
 
-<sup>2</sup> Bei Nichterfüllen der Mitwirkungspflicht trotz Mahnung wird eine Berechnung nach pflichtgemässem Ermessen vorgenommen.
+<sup>2</sup> Bei Nichterfüllen der Mitwirkungspflicht trotz Mahnung wird eine Berechnung nach pflichtgemässem Ermessen vorgenommen. In diesem Rahmen können Erfahrungswerte und die Entwicklungen in den Vorjahren berücksichtigt werden.\*
 
-<sup>3</sup> Die SOdAS und das Departement können zur Überprüfung der Angaben der Betriebe insbesondere folgende Daten unentgeltlich beziehen:
+<sup>3</sup> Die SOdAS und das Departement können zur Überprüfung der Angaben der Betriebe insbesondere folgende Daten unentgeltlich in elektronischer Form beziehen:\*
 
 - a) von den stationären Pflegeeinrichtungen und den Spitexorganisationen die Stellenpläne inklusive Ausbildungsstellen bzw. -wochen und die anonymisierten Belege über Praktikumszuteilungen von Lernenden bzw. Studierenden ausserkantonaler Bildungsinstitutionen;
-- b) vom Berufsbildungszentrum pro Betrieb die Anzahl Lernender der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe;
-- c)\* vom Amt die Erhebung der KLV-Stunden und die Daten aus den Qualitätsreportings.
+- b)\* von den Berufsbildungszentren pro Betrieb die Anzahl Lernender der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe;
+- c)\* vom Gesundheitsamt die Erhebung der KLV-Stunden und die Daten aus den Qualitätsreportings.
 
 ## 1.3. Organisation
 
@@ -683,6 +695,70 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ## 4.1. Familie, Kinder, Jugend und Alter
 
+###### § 79<sup>bis</sup>\* Sprachstanderhebung, § 106<sup>bis</sup><sup>bis</sup> SG
+
+<sup>1</sup> Die Einwohnergemeinden erheben im Hinblick auf eine mögliche Inanspruchnahme eines Angebots der frühen Sprachförderung jährlich in standardisierter Form die Deutschkenntnisse aller in der jeweiligen Einwohnergemeinde wohnhaften Kinder im betreffenden Alter. Die Sprachstanderhebung hat 18 Monate vor deren Einschulung mittels eines durch den Kanton zur Verfügung gestellten Fragebogens zu erfolgen.
+
+<sup>2</sup> Bei den während oder nach der regulären Durchführung der Sprachstanderhebung neu zugezogenen Kindern können die Einwohnergemeinden ebenfalls eine Sprachstanderhebung gemäss Absatz 1 durchführen, sofern die Kinder nicht älter als 48 Monate sind und die für die Nacherfassung festgelegte Frist nicht abgelaufen ist.
+
+<sup>3</sup> Die durch den Kanton mit der Auswertung der Fragebögen beauftragte externe Stelle stellt den Einwohnergemeinden die auszufüllenden Fragebögen zur Verfügung. Sie werden den Erziehungsberechtigten durch die Einwohnergemeinden zum Ausfüllen übermittelt. Die ausgefüllten Fragebögen werden der externen Stelle durch die Erziehungsberechtigten oder die Einwohnergemeinden zur Auswertung in pseudonymisierter Form zugestellt. Die Ergebnisse werden den Einwohnergemeinden übermittelt.
+
+<sup>4</sup> Ergibt die Auswertung einen Bedarf an Sprachförderung, empfehlen oder, sofern das selektive Obligatorium eingeführt worden ist, verfügen die Einwohnergemeinden den Besuch eines Angebots der frühen Sprachförderung. Der für die Beurteilung des Sprachförderbedarfs massgebende Wert wird durch den Kanton gestützt auf die fachliche Empfehlung der mit der Auswertung beauftragten Stelle vorgegeben.
+
+<sup>5</sup> Die Einwohnergemeinden bezeichnen eine kommunale Stelle, die für die Abwicklung der Sprachstanderhebungen und die damit verbundenen Aufgaben zuständig ist. In Fällen, in denen der Besuch eines Angebots der frühen Sprachförderung durch Verfügung angeordnet worden ist, überprüft sie zudem deren Einhaltung.
+
+<sup>6</sup> Die Kosten für den Fragebogen sowie dessen Auswertung werden vollumfänglich durch den Kanton getragen, sofern die Kinder nicht älter als 48 Monate sind und die für die Nacherfassung festgelegte Frist nicht abgelaufen ist.
+
+###### § 79<sup>ter</sup>\* Zugriffsberechtigung und Aufbewahrung, § 106<sup>bis</sup><sup>bis</sup> SG
+
+<sup>1</sup> Der Zugriff auf die im Rahmen der Sprachstanderhebung bearbeiteten Daten ist auf die durch die Einwohnergemeinde gemäss § 79<sup>bis</sup> Absatz 5 bezeichnete Stelle zu begrenzen.
+
+<sup>2</sup> Die im Rahmen der Sprachstanderhebung bearbeiteten Daten dürfen ausschliesslich zu folgenden Zwecken verwendet werden:
+
+- a) Abklärung des Sprachförderbedarfs;
+- b) Überprüfung der Einhaltung eines verfügten Angebotsbesuchs;
+- c) Evaluation durch den Kanton.
+
+<sup>3</sup> Sämtliche im Zusammenhang mit der Sprachstanderhebung bearbeiteten Daten sind nach drei Jahren seit deren Auswertung zu vernichten.
+
+###### § 79<sup>quater</sup>\* Evaluation, § 106<sup>bis</sup><sup>bis</sup> SG
+
+<sup>1</sup> Die Evaluation bezieht sich namentlich auf die Wirksamkeit des eingeführten Modells der frühen Sprachförderung. Evaluiert werden insbesondere die spezifischen kantonalen und kommunalen Rahmenbedingungen, die Aufgabenteilung und die konkrete Umsetzung der frühen Sprachförderung.
+
+<sup>2</sup> Die Einwohnergemeinden haben dem Kanton die für die Evaluation notwendigen Daten rechtzeitig zu übermitteln und an dieser bei Bedarf mitzuwirken.
+
+<sup>3</sup> Der Regierungsrat kann Dritte mit der Durchführung der Evaluation sowie der Erstellung des Evaluationsberichts beauftragen und das Departement zum Abschluss der entsprechenden Leistungsvereinbarung ermächtigen. Der Evaluationsbericht ist zu veröffentlichen.
+
+###### § 79<sup>quinquies</sup>\* Beteiligung an den Qualitätsentwicklungskosten, § 106<sup>ter</sup> SG
+
+<sup>1</sup> Für die Qualitätsentwicklung stellt der Kanton pro Einwohner oder Einwohnerin jährlich mindestens 50 Rappen der vom Bund gewährten Mittel zur Verfügung. Diese sollen wie folgt aufgeteilt werden:
+
+- a) maximal 90 Prozent der zur Verfügung stehenden Mittel für Massnahmen und Projekte, die zur Erhöhung der Qualität der Angebote der frühen Sprachförderung beitragen sowie für solche, welche deren Bedarfsgerechtigkeit und Zugänglichkeit optimieren sollen;
+- b) maximal 30 Prozent der zur Verfügung stehenden Mittel für Massnahmen und Projekte zur Optimierung der Durchführung der Sprachstanderhebung sowie für solche, die der Vernetzung und Förderung des Austauschs zentraler Akteure im Bereich der frühen Sprachförderung dienen sollen.
+
+<sup>2</sup> Eine Kostenbeteiligung erfolgt für Massnahmen und Projekte, welche die Voraussetzungen gemäss Absatz 3 erfüllen und massgeblich dazu beitragen:
+
+- a) die Durchführung der Sprachstanderhebung zu optimieren,
+- b) die Bedarfsgerechtigkeit und Zugänglichkeit der Angebote der frühen Sprachförderung zu verbessern,
+- c) die Struktur-, Prozess- und Orientierungsqualität der Angebote der frühen Sprachföderung zu erhöhen oder
+- d) die Vernetzung und den Austausch mit zentralen Akteuren der frühen Sprachförderung zu fördern.
+
+<sup>3</sup> Im Bereich der frühen Sprachförderung gewährt der Kanton Einwohnergemeinden, Anbietenden von Sprachförderangeboten und anderen in diesem Bereich tätigen Akteuren auf Gesuch hin Beiträge an die Qualitätsentwicklungskosten, sofern die nachfolgenden Voraussetzungen erfüllt sind:
+
+- a) Die pro Zielbereich jeweils zur Verfügung stehenden finanziellen Mittel sind nicht ausgeschöpft.
+- b) Die Massnahme oder das Projekt:
+  -  trägt mindestens zu einem der Ziele nach Absatz 2 bei;
+  -  ist politisch und konfessionell neutral sowie nichtdiskriminierend ausgestaltet;
+  -  wirkt sich direkt oder indirekt für die im Kanton Solothurn wohnhaften Kinder im Vorschulalter aus.
+- c) Die durchführende Institution darf mit der Massnahme oder dem Projekt keine kommerziellen Absichten verfolgen.
+- d) Es werden die übrigen Anforderungen gemäss kantonaler Richtlinie erfüllt.
+
+<sup>4</sup> Die Gewährung von Beiträgen an Einwohnergemeinden setzt überdies voraus, dass diese eine angemessene Eigenbeteiligung nachweisen.
+
+<sup>5</sup> In begründeten Ausnahmefällen können auch Beiträge an Massnahmen und Projekte ausgerichtet werden, wenn die Voraussetzungen gemäss Absatz 3 nur teilweise erfüllt sind.
+
+<sup>6</sup> Das Departement regelt sowohl die Kriterien für die Festlegung der Höhe der Beteiligung als auch die Einzelheiten zur Gesuchsabwicklung, insbesondere das Verfahren zur Gesuchseinreichung und die einzureichenden Unterlagen, in einer Richtlinie. Es besteht kein Rechtsanspruch auf eine bestimmte Höhe der gewährten Beiträge. Sie werden in der Regel nur einmal pro Kalenderjahr gewährt und für maximal ein Jahr zugesprochen.
+
 ###### § 80 Pflegekinder, § 110 SG
 
 <sup>1</sup> Die Aufnahme verwandter Kinder ist im Bereich der Tagespflege von der Bewilligungspflicht ausgenommen.
@@ -794,17 +870,18 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ## 4.6. Pflege\*
 
-###### § 91<sup>ter</sup>\* Daten zur Abrechnung ambulanter Pflegeleistungen
+###### § 91<sup>ter</sup>\* Daten zur Abrechnung ambulanter und stationärer Pflegeleistungen\*
 
-<sup>1</sup> Die ambulanten Dienstleister stellen beim Einreichen der Abrechnungen über erbrachte Pflegeleistungen folgende Daten über die gepflegten Personen zu:
+<sup>1</sup> Ambulante Dienstleister und Heime stellen beim Einreichen der Abrechnungen über erbrachte Pflegeleistungen folgende Daten über die gepflegten Personen zu:\*
 
 - a) Name und Vorname;
 - a<sup>bis</sup>)\* Geburtsdatum;
+- a<sup>ter</sup>)\* Geschlecht;
 - b) Adresse am zivilrechtlichen Wohnsitz;
 - c) AHV-Nummer;
-- d) Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^22].
+- d)\* die Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^22] bei ambulanten Pflegeleistungen und die Anzahl Pflegetage unter Angabe der Pflegebedarfsstufe gemäss KLV bei stationären Pflegeleistungen.
 
-<sup>2</sup> Wurden für verrechnete Leistungen gemäss KLV vonseiten der Krankenversicherer keine Beiträge ausgerichtet, sind diese in der nächstmöglichen Abrechnung gegenüber dem Departement zu deklarieren. Dieses kann Kontrollen durchführen.
+<sup>2</sup> Wurden für verrechnete Leistungen gemäss KLV vonseiten der Krankenversicherer keine Beiträge ausgerichtet, sind diese spätestens in der nächstmöglichen Abrechnung gegenüber dem Departement zu deklarieren, damit dieses die bereits bezahlten Beiträge zurückverlangen oder mit künftigen Beiträgen verrechnen kann. Das Departement kann entsprechende Kontrollen durchführen.\*
 
 ###### § 91<sup>quater</sup>\* Meldung von Aufenthalten ausserhalb des zivilrechtlichen Wohnsitzes
 
@@ -812,8 +889,10 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 - a) Name und Vorname;
 - a<sup>bis</sup>)\* Geburtsdatum;
+- a<sup>ter</sup>)\* Geschlecht;
 - b) Adresse am zivilrechtlichen Wohnsitz;
 - c) Adresse am Aufenthaltsort;
+- c<sup>bis</sup>)\* AHV-Nummer;
 - d) Zeitraum und voraussichtliche Dauer des Aufenthaltes;
 - e) ambulanter Dienstleister am Aufenthaltsort.
 
@@ -1059,6 +1138,30 @@ GS 102, 237
 | 23.08.2022 | 01.10.2022 | § 36 Abs. 2 | geändert | GS 2022, 27 |
 | 06.06.2023 | 01.10.2023 | § 91<sup>ter</sup> Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2023, 20 |
 | 06.06.2023 | 01.10.2023 | § 91<sup>quater</sup> Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2023, 20 |
+| 11.06.2024 | 01.08.2024 | § 79<sup>bis</sup> | eingefügt | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 79<sup>ter</sup> | eingefügt | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 79<sup>quater</sup> | eingefügt | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 79<sup>quinquies</sup> | eingefügt | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 91<sup>ter</sup> | Sachüberschrift geändert | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 91<sup>ter</sup> Abs. 1 | geändert | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 91<sup>ter</sup> Abs. 1, a<sup>ter</sup>) | eingefügt | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 91<sup>ter</sup> Abs. 1, d) | geändert | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 91<sup>ter</sup> Abs. 2 | geändert | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 91<sup>quater</sup> Abs. 1, a<sup>ter</sup>) | eingefügt | GS 2024, 14 |
+| 11.06.2024 | 01.08.2024 | § 91<sup>quater</sup> Abs. 1, c<sup>bis</sup>) | eingefügt | GS 2024, 14 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>bis</sup> | Sachüberschrift geändert | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>bis</sup> Abs. 1 | geändert | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>bis</sup> Abs. 1, a) | eingefügt | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>bis</sup> Abs. 1, b) | eingefügt | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>bis</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>bis</sup> Abs. 5 | eingefügt | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>bis</sup> Abs. 6 | eingefügt | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>ter</sup> Abs. 2 | geändert | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 1 | geändert | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 2 | geändert | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 3 | geändert | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 3, b) | geändert | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 3, c) | geändert | GS 2024, 15 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1066,10 +1169,23 @@ GS 102, 237
 |---|---|---|---|---|
 | Erlass | 29.10.2007 | 01.01.2008 | Erstfassung | GS 102, 237 |
 | § 3<sup>bis</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 3<sup>bis</sup> | 18.06.2024 | 01.07.2024 | Sachüberschrift geändert | GS 2024, 15 |
+| § 3<sup>bis</sup> Abs. 1 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
+| § 3<sup>bis</sup> Abs. 1, a) | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
+| § 3<sup>bis</sup> Abs. 1, b) | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
+| § 3<sup>bis</sup> Abs. 1<sup>bis</sup> | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
+| § 3<sup>bis</sup> Abs. 5 | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
+| § 3<sup>bis</sup> Abs. 6 | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
 | § 3<sup>ter</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
 | § 3<sup>ter</sup> Abs. 2 | 24.09.2019 | 01.01.2020 | geändert | GS 2019, 36 |
+| § 3<sup>ter</sup> Abs. 2 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
 | § 3<sup>quater</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 3<sup>quater</sup> Abs. 1 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
+| § 3<sup>quater</sup> Abs. 2 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
+| § 3<sup>quater</sup> Abs. 3 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
+| § 3<sup>quater</sup> Abs. 3, b) | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
 | § 3<sup>quater</sup> Abs. 3, c) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 3<sup>quater</sup> Abs. 3, c) | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
 | § 6 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
 | § 6 Abs. 1 | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
 | § 6 Abs. 1, a) | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
@@ -1148,14 +1264,25 @@ GS 102, 237
 | § 77 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 78 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 79 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 79<sup>bis</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
+| § 79<sup>ter</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
+| § 79<sup>quater</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
+| § 79<sup>quinquies</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
 | § 88 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | Titel 4.5. | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | Titel 4.6. | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
 | § 91<sup>ter</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
+| § 91<sup>ter</sup> | 11.06.2024 | 01.08.2024 | Sachüberschrift geändert | GS 2024, 14 |
+| § 91<sup>ter</sup> Abs. 1 | 11.06.2024 | 01.08.2024 | geändert | GS 2024, 14 |
 | § 91<sup>ter</sup> Abs. 1, a<sup>bis</sup>) | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
+| § 91<sup>ter</sup> Abs. 1, a<sup>ter</sup>) | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
+| § 91<sup>ter</sup> Abs. 1, d) | 11.06.2024 | 01.08.2024 | geändert | GS 2024, 14 |
+| § 91<sup>ter</sup> Abs. 2 | 11.06.2024 | 01.08.2024 | geändert | GS 2024, 14 |
 | § 91<sup>quater</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
 | § 91<sup>quater</sup> Abs. 1, a<sup>bis</sup>) | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
+| § 91<sup>quater</sup> Abs. 1, a<sup>ter</sup>) | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
+| § 91<sup>quater</sup> Abs. 1, c<sup>bis</sup>) | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
 | § 92 | 25.10.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 47 |
 | § 92 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 92 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
