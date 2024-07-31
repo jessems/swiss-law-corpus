@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/238289/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/263543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14623"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 610.11
 
 Landwirtschaftsverordnung
-vom 17. September 2002 (Stand 1. Januar 2022)
+vom 17. September 2002 (Stand 1. August 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -748,8 +748,9 @@ Art. 34*
 
 Grundsatz
 
-Wein trägt die Bezeichnung «Kontrollierte Ursprungsbezeichnung St.Gallen»
-oder «AOC St.Gallen», wenn die Voraussetzungen für AOC-Wein erfüllt sind.
+Wein, Schaumwein, Perlwein und Likörwein tragen die Bezeichnung
+«Kontrollierte Ursprungsbezeichnung St.Gallen» oder «AOC St.Gallen», wenn die
+Voraussetzungen für AOC-Wein erfüllt sind.*
 1
 
 Art. 35*
@@ -811,9 +812,9 @@ Art. 39*
 
 e) zulässiges Verfahren der Weinherstellung63
 
-AOC-Wein wird in einem zulässigen önologischen Verfahren nach Anhang 2 der
-Verordnung des EDI über alkoholische Getränke vom 29. November 201364 und
-Anhang Bbis zu diesem Erlass hergestellt.*
+AOC-Wein wird in einem zulässigen önologischen Verfahren nach Anhang 9 der
+Verordnung des EDI über Getränke vom 16. Dezember 201664 und Anhang Bbis zu
+diesem Erlass hergestellt.*
 1
 
 Art. 40*
@@ -840,7 +841,9 @@ Art. 41*
 
 2. Weisungen
 
-Der Kantonschemiker66 erlässt die für die analytische und organoleptische Prüfung des verkaufsfertigen Weins notwendigen Weisungen.
+Die Kantonschemikerin oder der Kantonschemiker66 kann die für die analytische
+und organoleptische Prüfung des verkaufsfertigen Weins notwendigen Weisungen
+erlassen.*
 1
 
 Art. 41a*
@@ -850,8 +853,6 @@ Geografische Bezeichnung
 AOC-Wein kann neben der Bezeichnung «Kontrollierte Ursprungsbezeichnung
 St.Gallen» oder «AOC St.Gallen» folgende geografischen Bezeichnungen tragen:
 a) des Produktionsgebiets, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu 100 Prozent aus dem Produktionsgebiet stammt:
-b) der politischen Gemeinde, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu wenigstens 60 Prozent aus der politischen Gemeinde
-und der Rest vollständig aus dem Produktionsgebiet stammt;
 1
 
 62
@@ -862,17 +863,17 @@ und der Rest vollständig aus dem Produktionsgebiet stammt;
 
 Art. 21 Abs. 2 Bst. d und e der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 21 Abs. 2 Bst. f der eidg Weinverordnung vom 14. November 2007, SR 916.140.
-SR 817.022.110.
+SR 817.022.12.
 Art. 21 Abs. 2 Bst. g der eidg Weinverordnung vom 14. November 2007, SR 916.140.
-Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
-Art. 4 Bst. a LaV, sGS 610.11.
+Art. 62a der Verordnung des EDI über Getränke vom 16. Dezember 2016, SR 817.022.12,
+und Art. 4 Bst. a LaV, sGS 610.11.
 
 13
 
 610.11
-c)
-
-des mit einem eigenen Namen bezeichneten Ortsteils einer politischen
+b) der politischen Gemeinde, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu wenigstens 60 Prozent aus der politischen Gemeinde
+und der Rest vollständig aus dem Produktionsgebiet stammt;
+c) des mit einem eigenen Namen bezeichneten Ortsteils einer politischen
 Gemeinde, wenn der Ortsteil wenigstens zwei Drittel der Rebfläche der politischen Gemeinde umfasst und der nach Art. 35 dieses Erlasses vorgeschriebene
 Traubenanteil zu wenigstens 60 Prozent aus dem Ortsteil und der Rest vollständig aus dem Produktionsgebiet stammt;
 d) der Lage, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu 100 Prozent aus der Lage stammt.
@@ -903,8 +904,15 @@ Anhang B zu diesem Erlass.
 
 Art. 42*
 
+67
+
+14
+
 …
 
+SR 916.140.
+
+610.11
 Art. 42a*
 
 AOC-Degustationskommission
@@ -913,17 +921,9 @@ a) Bestand
 Der AOC-Degustationskommission gehören an:
 a) die Leiterin oder der Leiter der Fachstelle für Weinbau als Vorsitzende oder
 Vorsitzender;
+b)* vier weitere Mitglieder, die von der Kantonschemikerin oder vom Kantonschemiker68 auf eine Amtsdauer von vier Jahren ernannt werden.
 1
 
-67
-
-14
-
-SR 916.140.
-
-610.11
-b) vier weitere Mitglieder, die vom Kantonschemiker68 auf eine Amtsdauer von
-vier Jahren ernannt werden.
 Art. 42b*
 
 b) Aufgaben
@@ -932,9 +932,9 @@ Die AOC-Degustationskommission führt die Prüfung nach Art. 40 Abs. 3 dieses
 Erlasses durch.
 1
 
+Sie erstattet der Kantonschemikerin oder dem Kantonschemiker69 Bericht über
+das Prüfungsergebnis.*
 2
-
-Sie erstattet dem Kantonschemiker69 Bericht über das Prüfungsergebnis.
 
 Art. 42c*
 
@@ -968,6 +968,19 @@ Statuten der Landwirtschaftlichen Kreditgenossenschaft des Kantons St.Gallen
 und Wahl der Geschäftsführerin oder des Geschäftsführers bedürfen der Genehmigung der Regierung.
 2
 
+68
+69
+70
+
+Art. 62a der Verordnung des EDI über Getränke vom 16. Dezember 2016, SR 817.022.12,
+und Art. 4 Bst. a LaV, sGS 610.11.
+Art. 62a der Verordnung des EDI über Getränke vom 16. Dezember 2016, SR 817.022.12,
+und Art. 4 Bst. a LaV, sGS 610.11.
+Art. 31 Bst. c LaG, sGS 610.1.
+
+15
+
+610.11
 Art. 44*
 
 Haftung und Verantwortlichkeit71
@@ -977,23 +990,6 @@ St.Gallen und die Verantwortlichkeit ihrer Organe und Angestellten richten sich
 im Bereich der übertragenen hoheitlichen Aufgaben nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.72
 1
 
-68
-69
-70
-71
-72
-
-Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
-Art. 4 Bst. a LaV, sGS 610.11.
-Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
-Art. 4 Bst. a LaV, sGS 610.11.
-Art. 31 Bst. c LaG, sGS 610.1.
-Art. 31 Bst. c LaG, sGS 610.1.
-sGS 161.1.
-
-15
-
-610.11
 2. Ausserordentliche Strukturverbesserungsbeiträge
 Art. 45
 
@@ -1020,11 +1016,29 @@ Art. 47*
 
 …
 
+71
+72
+73
+74
+75
+76
+
+16
+
+(5.)
+
+Art. 31 Bst. c LaG, sGS 610.1.
+sGS 161.1.
+Art. 13 LaG, sGS 610.1.
+SR 455 und SR 814.2.
+Art. 89 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1; eidg Strukturverbesserungsverordnung vom 7. Dezember 1998, SR 913.1.
+Art. 89 Abs. 1 Bst. a des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+610.11
+
 VI. Entschädigung für kantonale Dienstleistungen im privaten
 Interesse77*
 Art. 48
-
-(5.)
 
 (6.)
 
@@ -1036,23 +1050,6 @@ Die Höhe der Entschädigung für Beratung und andere kantonale Dienstleistungen
 Der Ansatz für die Entschädigung des Zeitaufwandes entspricht dem durchschnittlichen Besoldungsaufwand zuzüglich einem Gemeinkostenzuschlag von einem Drittel.
 2
 
-73
-74
-75
-76
-77
-78
-
-16
-
-Art. 13 LaG, sGS 610.1.
-SR 455 und SR 814.2.
-Art. 89 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1; eidg Strukturverbesserungsverordnung vom 7. Dezember 1998, SR 913.1.
-Art. 89 Abs. 1 Bst. a des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 28 LaG, sGS 610.1.
-Art. 31 Bst. d LaG, sGS 610.1.
-
-610.11
 Art. 49
 
 Ausnahmen von der Entschädigungspflicht79
@@ -1089,6 +1086,27 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a) die Verordnung zur Bundesgesetzgebung über wirtschaftliche Massnahmen
 zugunsten der Landwirtschaft vom 19. April 1983;83
+1
+
+77
+78
+79
+80
+81
+82
+83
+
+Art. 28 LaG, sGS 610.1.
+Art. 31 Bst. d LaG, sGS 610.1.
+Art. 31 Bst. d LaG, sGS 610.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+sGS 611.73.
+
+17
+
+610.11
 b) die Vollzugsverordnung zu den Vorschriften über Investitionskredite und
 Betriebshilfe in der Landwirtschaft vom 15. Januar 1963;84
 c) die Verordnung zum Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht vom 1. März 1994;85
@@ -1096,33 +1114,6 @@ d) die Vollzugsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht
 vom 1. Juli 1986;86
 e) die Weinbauverordnung vom 15. Dezember 1958;87
 f) der Beschluss über das Rebsortenverzeichnis vom 9. Juli 1992.88
-1
-
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
-
-Art. 31 Bst. d LaG, sGS 610.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-sGS 611.73.
-sGS 611.78.
-sGS 613.11.
-sGS 613.21.
-sGS 631.31.
-sGS 631.311.
-
-17
-
-610.11
 Art. 54
 1
 
@@ -1130,7 +1121,19 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Oktober 2002 angewendet.
 
+84
+85
+86
+87
+88
+
 18
+
+sGS 611.78.
+sGS 613.11.
+sGS 613.21.
+sGS 631.31.
+sGS 631.311.
 
 610.11
 
@@ -1167,14 +1170,14 @@ Art. 31b
 Art. 32
 Art. 33
 Art. 34
+Art. 34, Abs. 1
 Art. 35
 Art. 36
 Art. 37
 Art. 38
 Art. 39
 Art. 39, Abs. 1
-Art. 40
-Art. 41
+Art. 39, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1274,14 +1277,14 @@ keine Angabe
 45–94
 45–94
 45–94
+2024-023
 45–94
 45–94
 45–94
 45–94
 45–94
 2016-013
-45–94
-45–94
+2024-023
 
 09.12.2014
 16.05.2017
@@ -1304,14 +1307,14 @@ keine Angabe
 17.08.2010
 17.08.2010
 17.08.2010
+02.07.2024
 17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
 10.11.2015
-17.08.2010
-17.08.2010
+02.07.2024
 
 01.01.2015
 01.07.2017
@@ -1334,24 +1337,29 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2024
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 01.01.2016
-keine Angabe
-keine Angabe
+01.08.2024
 
 19
 
 610.11
 Bestimmung
+Art. 40
+Art. 41
+Art. 41, Abs. 1
 Art. 41a
 Art. 41b
 Art. 42
 Art. 42a
+Art. 42a, Abs. 1, b)
 Art. 42b
+Art. 42b, Abs. 2
 Art. 42c
 Gliederungstitel 4.1.
 Art. 43
@@ -1368,15 +1376,21 @@ Art. 48, Abs. 1
 Anhang A
 Anhang B
 Anhang Bbis
+Anhang Bbis
 Anhang C
 Anhang C
 
 Änderungstyp
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1393,15 +1407,21 @@ geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Inhalt geändert
 eingefügt
 Inhalt geändert
 
 nGS-Fundstelle
 45–94
 45–94
+2024-023
 45–94
 45–94
 45–94
+45–94
+2024-023
+45–94
+2024-023
 45–94
 45–94
 45–94
@@ -1418,15 +1438,21 @@ nGS-Fundstelle
 2020-056
 2016-013
 2016-013
+2024-023
 2015-041
 2021-075
 
 Erlassdatum
 17.08.2010
 17.08.2010
+02.07.2024
 17.08.2010
 17.08.2010
 17.08.2010
+17.08.2010
+02.07.2024
+17.08.2010
+02.07.2024
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1443,15 +1469,21 @@ Erlassdatum
 23.06.2020
 10.11.2015
 10.11.2015
+02.07.2024
 09.12.2014
 19.10.2021
 
 Vollzugsbeginn
 keine Angabe
 keine Angabe
+01.08.2024
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+01.08.2024
+keine Angabe
+01.08.2024
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1468,6 +1500,7 @@ keine Angabe
 01.06.2020
 01.01.2016
 01.01.2016
+01.08.2024
 01.01.2015
 01.01.2022
 
@@ -1482,22 +1515,10 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 37–92
 44–84
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
 45–94
 45–94
 45–94
@@ -1511,12 +1532,6 @@ nGS-Fundstelle
 Erlassdatum
 17.09.2002
 16.06.2009
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1539,12 +1554,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1557,15 +1566,15 @@ Art. 31a
 Art. 31b
 Art. 32
 Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
 
 610.11
 Erlassdatum
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1603,10 +1612,6 @@ Erlassdatum
 09.12.2014
 09.12.2014
 09.12.2014
-10.11.2015
-10.11.2015
-10.11.2015
-16.05.2017
 
 Vollzugsbeginn
 keine Angabe
@@ -1621,6 +1626,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1646,12 +1657,14 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.07.2017
 
 Bestimmung
+Art. 34
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
 Art. 40
 Art. 41
 Art. 41a
@@ -1689,23 +1702,16 @@ Art. 47, Abs. 1, c)
 Gliederungstitel 6.
 Art. 48, Abs. 1
 Anhang C
-Art. 39, Abs. 1
-Anhang B
-Anhang Bbis
-Art. 4a
-
-16.05.2017
-20.11.2018
-
-01.07.2017
-01.01.2019
-
-Art. 4a, Abs. 1
-Art. 46
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1741,14 +1747,14 @@ aufgehoben
 geändert
 geändert
 eingefügt
-geändert
-Inhalt geändert
-eingefügt
-Artikeltitel geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
 45–94
 45–94
 45–94
@@ -1786,42 +1792,99 @@ nGS-Fundstelle
 2015-041
 2015-041
 2015-041
-2016-013
-2016-013
-2016-013
-2017-043
-2017-043
-2019-013
 
 21
 
 610.11
 Erlassdatum
+10.11.2015
+10.11.2015
+10.11.2015
+16.05.2017
+
+Vollzugsbeginn
+01.01.2016
+01.01.2016
+01.01.2016
+01.07.2017
+
+Bestimmung
+Art. 39, Abs. 1
+Anhang B
+Anhang Bbis
+Art. 4a
+
+16.05.2017
+20.11.2018
 20.11.2018
 23.06.2020
 19.10.2021
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
 
-22
-
-Vollzugsbeginn
+01.07.2017
+01.01.2019
 01.01.2019
 01.06.2020
 01.01.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
-Bestimmung
+Art. 4a, Abs. 1
+Art. 46
 Art. 47
 Anhang A
 Anhang C
+Art. 34, Abs. 1
+Art. 39, Abs. 1
+Art. 41, Abs. 1
+Art. 42a, Abs. 1, b)
+Art. 42b, Abs. 2
+Anhang Bbis
+
+22
 
 Änderungstyp
+geändert
+Inhalt geändert
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2016-013
+2016-013
+2016-013
+2017-043
+2017-043
+2019-013
 2019-013
 2020-056
 2021-075
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
 
 610.11
 Anhang A1, 2
@@ -1970,11 +2033,11 @@ Geändert durch V. Nachtrag vom 10. November 2015, nGS 2016-013.
 SR 916.140.
 
 610.11
-Anhang Bbis1
+Anhang Bbis 1
 
-Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen
-und Bedingungen2
-In Ergänzung zur Verordnung des EDI über alkoholische Getränke vom 29. November 20133 gelten folgende Regelungen für AOC-Wein:
+Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen und Bedingungen2
+In Ergänzung zur Verordnung des EDI über Getränke vom 16. Dezember 20163
+gelten folgende Regelungen für AOC-Wein:
 1.
 
 Roséwein4
@@ -1982,31 +2045,28 @@ Roséwein4
 Roséwein darf insgesamt bis höchstens 10 Prozent mit Weisswein verschnitten werden.
 2.
 
-Gehalt an flüchtiger Säure5
+Gehalt an flüchtiger Säure
 
 Der Gehalt an flüchtiger Säure darf folgende Werte nicht überschreiten:
 a) 30 Milliäquivalent je Liter bei Süsswein;
-b 35 Milliäquivalent je Liter bei Eiswein.
+b) 35 Milliäquivalent je Liter bei Eiswein.
 1 Milliäquivalent entspricht 0,06 g/l flüchtiger Säure.
 3.
 
-Anreicherung6
+Anreicherung5
 
-Wein darf höchstens um 2,5 Volumenprozent auf höchstens 15 Volumenprozent
+Wein darf höchstens um 1,5 Volumenprozent auf höchstens 15 Volumenprozent
 Gesamtalkoholgehalt angereichert werden.
 
 1
-Eingefügt durch V. Nachtrag vom 10. November 2015, nGS 2016-013.
-2	Verordnung des EDI über alkoholische Getränke vom 29. November 2013, SR 817.022.110,
-und Art. 39 dieses Erlasses. 
-3
-SR 817.022.110.
-4	Vgl. Art. 8 Abs. 5 der Verordnung des EDI über alkoholische Getränke vom 29. November
-2013, SR 817.022.110.
-5	Vgl. Anlage 10 von Anhang 2 zur Verordnung des EDI über alkoholische Getränke vom 29. No­
-vember 2013, SR 817.022.110.
-6	Vgl. Anlage 14 von Anhang 2 zur Verordnung des EDI über alkoholische Getränke vom 29. No­
-vember 2013, SR 817.022.110.
+Geändert durch IX. Nachtrag vom 2. Juli 2024, nGS 2024-023.
+2	Verordnung des EDI über Getränke vom 16. Dezember 2016, SR 817.022.12, und Art. 39
+dieses Erlasses.
+3	SR 817.022.12.
+4	Vgl. Art. 27d Abs. 6 der eidg Weinverordnung vom 14. November 2007, SR 916.140.
+5	Vgl. Art. 27f der eidg Weinverordnung vom 14. November 2007, SR 916.140, Art. 72 und
+Anhang 9 der Verordnung des EDI über Getränke vom 16. Dezember 2016, SR 817.022.12,
+sowie Anhang VIII Teil I Kapitel A Nr. 2 Bst. c der Verordnung (EU) 1308/2013 vom 17. Dezember 2013.
 
 610.11
 Anhang C1
