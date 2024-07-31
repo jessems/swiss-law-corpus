@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/310"
 title: "Verordnung des SBFI vom 7. Juni 2023 über die berufliche Grundbildung Kosmetikerin/Kosmetiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240401-de-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Kosmetikerin/Kosmetiker<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 7. Juni 2023 (Stand am 1. April 2024)
+vom 7. Juni 2023 (Stand am 1. August 2024)
 
 | 82113 | Kosmetikerin EFZ / Kosmetiker EFZ<br>Esthéticienne CFC / Esthéticien CFC<br>Estetista AFC |
 |---|---|
@@ -384,9 +384,9 @@ Die Verordnung des SBFI vom 12. Dezember 2006[^9] über die berufliche Grundbild
 
 <sup>2</sup> Lernende, die ihre Bildung als Kosmetikerin oder Kosmetiker EFZ vor dem Inkrafttreten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2028 erfolgt.
 
-<sup>3</sup> Lernende, die eine verkürzte Ausbildung absolvieren, absolvieren sie nach bisherigem Recht und schliessen sie gemäss diesem ab, sofern der Abschluss vor dem 31. Dezember 2028 erfolgt.
+<sup>3</sup> Lernende, die nach dem Inkrafttreten dieser Verordnung eine verkürzte Ausbildung beginnen, die vor der erstmaligen Anwendung der Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Abs. 1) endet, absolvieren sie nach bisherigem Recht und schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2028 erfolgt.[^10]
 
-<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung Kosmetikerin oder Kosmetiker EFZ bis zum 31. Dezember 2028 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Kosmetikerin oder Kosmetiker EFZ gemäss bisherigem Recht absolviert haben und dieses bis zum 31. Dezember 2028 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.[^11]
 
 ###### Art. 26 Inkrafttreten
 
@@ -401,3 +401,5 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^7]: Der Bildungsplan vom 7. Juni 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bzv.admin.ch > Berufe A–Z.
 [^8]: SR 412.101.241
 [^9]: [AS 2007 353; 2016 3647]
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 3. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 276).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 3. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 276).
