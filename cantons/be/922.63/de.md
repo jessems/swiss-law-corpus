@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.63"
 title: "Verordnung über den Wildtierschutz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226438/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19570"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Wildtierschutz (WTSchV)
-vom 26.02.2003 (Stand 01.03.2023)
+vom 26.02.2003 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 2 und Artikel 34 des Gesetzes vom 25. März
@@ -36,9 +36,10 @@ zu bewahren.
 Das Jagdinspektorat informiert die Bevölkerung über die Lebensweise der
 Wildtiere, ihre Bedürfnisse und ihre Ansprüche an die Umwelt sowie über die
 Auswirkungen von störenden Einflüssen.
+3
+
 Es nimmt als kantonale Fachstelle im Rahmen von Bewilligungs- und Mitberichtsverfahren zu Vorhaben Stellung, welche die Wildtiere betreffen, und berät
 Behörden und Private.
-3
 
 1.2 Wildschutzgebiete
 Art. 2
@@ -46,18 +47,19 @@ Begriff und Errichtung
 1
 Wildschutzgebiete sind ausreichend bemessene Lebensräume von besonderer wildtierökologischer Bedeutung zum Schutz der Wildtiere vor Störung.
 
+1)
+
 BSG 922.11
 * Änderungstabellen am Schluss des Erlasses
 03-30
-1)
 
 922.63
 
 2
 
-Unter den Begriff Wildschutzgebiet von entsprechender Bedeutung fallen unter Vorbehalt besonderer Bestimmungen
 2
 
+Unter den Begriff Wildschutzgebiet von entsprechender Bedeutung fallen unter Vorbehalt besonderer Bestimmungen
 a–b *
 …
 c * kantonale Vogelschutzgebiete,
@@ -102,10 +104,10 @@ bereits aus dem übergeordneten Recht des Bundes oder aus Schutzbeschlüssen des
 
 Jagdverbote kann nur der Kanton aussprechen. *
 
-Die Massnahmen zum Schutz der Wildtiere vor Störung sind anzupassen,
-wenn sie infolge veränderter Verhältnisse nicht mehr sinnvoll erscheinen.
 4
 
+Die Massnahmen zum Schutz der Wildtiere vor Störung sind anzupassen,
+wenn sie infolge veränderter Verhältnisse nicht mehr sinnvoll erscheinen.
 5
 
 Im Gelände sichtbare Vorkehrungen der Betreiberinnen und Betreiber von
@@ -131,10 +133,10 @@ Wildschäden erforderlich sind.
 2
 
 Zu Abschüssen berechtigt sind die Wildhüterinnen und Wildhüter sowie Personen mit entsprechender Spezialbewilligung.
-Für das Tragen von Waffen in Wildschutzgebieten mit Jagdverbot für alle
-Wildtiere gelten die Vorschriften des Bundes für die eidgenössischen Jagdbanngebiete sinngemäss.
 3
 
+Für das Tragen von Waffen in Wildschutzgebieten mit Jagdverbot für alle
+Wildtiere gelten die Vorschriften des Bundes für die eidgenössischen Jagdbanngebiete sinngemäss.
 Art. 6
 Veranstaltungen und Anlässe
 1
@@ -167,10 +169,10 @@ Das unbeaufsichtigte Laufenlassen von Hunden ist verboten.
 
 4
 
-Hunde dürfen abseits von Häusern, im Feld oder im Wald nur dann frei laufen
-gelassen werden, wenn
 2
 
+Hunde dürfen abseits von Häusern, im Feld oder im Wald nur dann frei laufen
+gelassen werden, wenn
 a
 b
 
@@ -198,10 +200,10 @@ müssen.
 2
 Die Bewilligung kann verweigert werden, wenn Pflanzen beeinträchtigt oder
 Wildtiere erheblich gestört werden oder das Gebiet durch andere Veranstaltungen bereits stark beansprucht ist.
-Während der Brut- und Aufzuchtzeit sind Veranstaltungen ohne Bewilligung
-gestattet, wenn sie im Siedlungsraum oder entlang von Strassen und befahrbaren Wegen stattfinden oder wenn die Hunde an der Leine geführt werden.
 3
 
+Während der Brut- und Aufzuchtzeit sind Veranstaltungen ohne Bewilligung
+gestattet, wenn sie im Siedlungsraum oder entlang von Strassen und befahrbaren Wegen stattfinden oder wenn die Hunde an der Leine geführt werden.
 Art. 9
 Erlegen von Hunden und verwilderten Hauskatzen
 1
@@ -214,9 +216,10 @@ beim Jagen angetroffen werden,
 trotz Verwarnung oder Anzeige der Besitzerin oder des Besitzers wiederholt abseits von Häusern und ohne Begleitperson angetroffen werden.
 2
 Der Abschuss von gestatteten Jagdhunden ist nur ausserhalb der Jagdzeit erlaubt.
+3
+
 Die Wildhüterinnen und Wildhüter sind berechtigt, verwilderte Hauskatzen im
 Walde und abseits von bewohnten Gebäuden zu erlegen.
-3
 
 5
 
@@ -267,9 +270,10 @@ Sicherung des Zwecks von Wildquerungen
 Der Kanton oder die Gemeinden sorgen im Zugangsbereich von Bauwerken
 für die Wildquerung mit geeigneten kommunalen oder kantonalen Festlegungen dafür, dass die Funktion der Bauwerke durch spätere Bauten, Anlagen,
 Einrichtungen oder Bewirtschaftungsweisen nicht beeinträchtigt wird.
+2
+
 Als Zugangsbereich gilt auf beiden Seiten des Bauwerkes ein Halbkreis mit
 einem Radius, der mindestens der vierfachen Breite der Wildquerung entspricht und in keinem Fall kleiner ist als 100 Meter.
-2
 
 922.63
 
@@ -279,8 +283,8 @@ einem Radius, der mindestens der vierfachen Breite der Wildquerung entspricht un
 Art. 12
 1
 Soweit es sich um einheimische oder wild vorkommende Wildtiere handelt,
-entscheidet der kantonale Veterinärdienst auf Antrag des Jagdinspektorates
-über die Bewilligung von privaten und gewerbsmässigen Wildtierhaltungen.
+entscheidet das Amt für Veterinärwesen auf Antrag des Jagdinspektorats über
+die Bewilligung von privaten und gewerbsmässigen Wildtierhaltungen. *
 
 4 Bewilligungsverfahren
 Art. 13
@@ -300,13 +304,13 @@ Art. 14
 Das Amt für Landwirtschaft und Natur kann Wildschutzgebiete bezeichnen, in
 denen Veranstaltungen und Anlässe gemäss Artikel 6 bis auf weiteres ohne
 Bewilligung zulässig sind. *
-Spätestens bei der nächsten Revision der Schutzbestimmungen eines Gebietes ist über die Aufhebung der Bewilligungspflicht definitiv zu entscheiden.
 2
 
+Spätestens bei der nächsten Revision der Schutzbestimmungen eines Gebietes ist über die Aufhebung der Bewilligungspflicht definitiv zu entscheiden.
 Art. 15
 Änderung eines Erlasses
 1
-Die Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV 1)) wird wie folgt
+Die Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV 2)) wird wie folgt
 geändert:
 Art. 16
 Aufhebung eines Erlasses
@@ -318,7 +322,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2003 in Kraft.
 
-1)
+2)
 
 BSG 921.111
 
@@ -368,6 +372,9 @@ Beschluss
 07.09.2022
 07.09.2022
 07.09.2022
+13.12.2023
+13.12.2023
+13.12.2023
 
 Inkrafttreten
 01.05.2003
@@ -400,6 +407,9 @@ Inkrafttreten
 01.03.2023
 01.03.2023
 01.03.2023
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 Erlass
@@ -432,6 +442,9 @@ Anhang 2
 Titel 1.4
 Art. 9a
 Art. 9b
+Art. 12 Abs. 1
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -464,6 +477,9 @@ Inhalt geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 03-30
@@ -496,6 +512,9 @@ BAG-Fundstelle
 22-091
 22-091
 22-091
+24-013
+24-013
+24-013
 
 9
 
@@ -524,11 +543,14 @@ Art. 8 Abs. 1
 Titel 1.4
 Art. 9a
 Art. 9b
+Art. 12 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 14 Abs. 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -556,15 +578,18 @@ Beschluss
 07.09.2022
 07.09.2022
 07.09.2022
+13.12.2023
 22.10.2003
 22.10.2003
 22.10.2003
 22.11.2017
 18.03.2020
+13.12.2023
 08.04.2009
 11.11.2009
 22.11.2017
 18.03.2020
+13.12.2023
 
 Inkrafttreten
 01.05.2003
@@ -588,15 +613,18 @@ Inkrafttreten
 01.03.2023
 01.03.2023
 01.03.2023
+01.08.2024
 01.01.2004
 01.01.2004
 01.01.2004
 01.04.2018
 01.08.2020
+01.08.2024
 01.08.2009
 01.01.2010
 01.04.2018
 01.08.2020
+01.08.2024
 
 Änderung
 Erstfassung
@@ -623,6 +651,9 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -652,620 +683,409 @@ BAG-Fundstelle
 22-091
 22-091
 22-091
+24-013
 03-97
 03-97
 03-97
 18-011
 20-037
+24-013
 09-51
 09-142
 18-011
 20-037
+24-013
 
 1
 
 922.63-A1
 
 Anhang 1 zu Artikel 2
-(Stand 01.08.2020)
+(Stand 01.08.2024)
 
 Übersicht: kantonale Wild- und Vogelschutzgebiete
-Massnahme Kategorie
-Vogelschutzgebiet
-Art. 3
-
-Name und Nummer des Gebietes
+Name und Nummer des Gebiets
 
 Im Wildraum Nr.
 
 Bäder (Nr. 2)
-
-12
-
-C
-
 Ballenberg (Nr. 3)
-
-17
-
-C
-
 Bödeli (Nr. 4)
-
-17
-
-A
-
 Breithorn (Nr. 5)
-
-16
-
-C/E/F
-
 Brienzersee (Nr. 6)
-
-16,17
-
-A
-
 Dürrenwald (Nr. 7)
-
-13
-
-C/D/E/F
-
 Engelalp (Nr. 8)
-
-15
-
-C
-
 Erlenbach (Nr. 9)
-
-12,14
-
-B
-
 Fildrich (Nr. 10)
-
-14
-
-C
-
 Gehrihorn (Nr. 11)
-
-15
-
-C
-
 Giferhorn (Nr. 12)
-
-13
-
-C/D/E/F
-
 Grimsel (Nr. 13)
-
-16,18
-
-A
-
 Grindelwald (Nr. 14)
-
-16
-
-B
-
 Grosser Lohner (Nr. 15)
-
-14
-
-C
-
 Heimberg, Baggersee (Nr. 17)
-
-10
-
-A
-
 Hohgant (Nr. 18)
-
-11
-
-C
-
-Innertkirchen (Nr. 19)
-
-16,18
-
-B
-
 Jägglisglunte (Nr. 20)
-
-17
-
-A
-
 Junzlen (Nr. 21)
-
-17
-
-B
-
 Justistal (Nr. 22)
-
-11
-
-A/C/D/E/F
-
 Kandersteg (Nr. 23)
-
-14,15
-
-B
-
 Kleiner Rugen (Nr. 25)
-
-15
-
-C
-
 Kunzentännlen-Hinterstock (Nr. 26)
-
-18
-
-C
-
 Längenberg (Nr. 27)
-
-12
-
-C
-
 Latrejenalp (Nr. 28)
-
-15
-
-C
-
-kant.
-
-kant.
-
-kant.
-
-kant.
-
-kant.
-
-kant.
-
-kant.
-
 Lauenen (Nr. 29)
-
-13
-
-B
-
-kant.
-
 Lenk (Nr. 30)
-
-13,14
-
-B
-
-kant.
-
 Scheibe (Nr. 31)
+Spiezberg (Nr. 33)
+Spiezer Stauweiher (Nr. 34)
+Thunersee (Nr. 35)
+Tschärzis-Wispile (Nr. 36)
+Aareufer-Kleinhöchstetten-Jaberg (Nr. 37)
+Bleienbachermoos und Sängeli (Nr. 39)
+Bremgartenwald (Weiher) (Nr. 40)
+Brüggwald bei Biel (Nr. 41)
+Burgäschisee-Chlepfibeerimoos (Nr. 42)
+Eichholz-Selhofen (Nr. 43)
 
 12
+17
+17
+16
+16,17
+13
+15
+12,14
+14
+15
+13
+16,18
+16
+14
+10
+11
+17
+17
+11
+14,15
+15
+18
+12
+15
+13
+13,14
+12
+15
+15
+9,11,15
+13
+6,9
+4
+7
+3
+4
+7,9
 
+Massnahme Kategorie
+Vogelschutzgebiet
+Art. 3
+C/D/E/F
 C
+A
+C/E/F
+kant.
+A
+C/D/E/F
+C/D/E/F
+B
+kant.
+C/D/E/F
+C/E/F
+C/D/E/F
+A/E/F
+B
+kant.
+A/D/E/F
+A
+kant.
+C/D/E/F
+A/F
+B/F
+kant.
+A/C/D/E/F
+B/D/E/F
+kant.
+C
+C/E/F
+C/D/E/F
+C/D/E/F
+B
+kant.
+B
+kant.
+C/D/E/F
+A/E/F
+A/D/E/F
+kant.
+A/F
+kant.
+C/D/E/F
+A/E/F
+A/D/E/F
+B
+kant.
+A
+A/D/E/F
+A/D/E/F
 
 2
 
 922.63-A1
-Massnahme Kategorie
-Vogelschutzgebiet
-Art. 3
 
-Name und Nummer des Gebietes
+Name und Nummer des Gebiets
 
 Im Wildraum Nr.
-
-Spiezberg (Nr. 33)
-
-15
-
-A
-
-Spiezer Stauweiher (Nr. 34)
-
-15
-
-A
-
-kant.
-
-Thunersee (Nr. 35)
-
-9,11,15
-
-A
-
-kant.
-
-Tschärzis-Wispile (Nr. 36)
-
-13
-
-C/D/E/F
-
-Aareufer Kleinhöchstetten- Jaberg (Nr. 37) 6,9
-
-A
-
-Bleienbachermoos und Sängeli (Nr. 39)
-
-4
-
-B/C
-
-Bremgartenwald (Weiher) (Nr. 40)
-
-7
-
-B
-
-Brüggwald bei Biel (Nr. 41)
-
-3
-
-A
-
-Burgäschisee-Chlepfibeerimoos (Nr. 42)
-
-4
-
-B/C
-
-kant.
-
-Eichholz-Seelhofen (Nr. 43)
-
-7,9
-
-A
 
 Elfenau (Nr. 44)
-
-6
-
-A
-
 Enggisteinmoos (Nr. 45)
-
-6
-
-A
-
 Erlimoos (Nr. 46)
-
-4
-
-A
-
 Fencherengiessen (Nr. 48)
-
-3
-
-B/C
-
 Gerlafingen (Nr. 50)
-
-4
-
-A
-
 Gondiswil (Weiher) (Nr. 51)
-
-4
-
-A
-
-kant.
-
 Gürbe bei Toffen (Nr. 52)
-
-7,9
-
-A
-
-kant.
-
 Gurten (Nr. 53)
-
-7
-
-C
-
 Hurst (Nr. 56)
-
-6
-
-A
-
 Inser Torfstich (Nr. 57)
-
-3
-
-C
-
-Kleiner Moossee (Nr. 59)
-
-3
-
-A
-
+Moossee (Nr. 59)
 Könizberg (Nr. 60)
-
-7
-
-C/E
-
 Lindental (Nr. 62)
-
-6
-
-C/D
-
 Meienriedloch (Nr. 64)
-
-3
-
-A/D/E
-
 Mörigenbucht (Nr. 65)
-
-3
-
-A/D/E
-
 Nidau (Nr. 66)
-
-3
-
-A
-
-kant.
-
 Niederwangen (Weiher) (Nr. 67)
-
-7
-
-A
-
-kant.
-
 Schüpfenfluh (Nr. 69)
-
-8
-
-C/D/E/F
-
 Stockgiesse (Nr. 70)
+Sumiswald (Weiher) (Nr. 72)
+Vogelraupfi (Nr. 73)
+Widi bei Grächwil (Nr. 74)
+Zihl bei Château de Thielle (Nr. 76)
+Zihl bei St. Johannsen (Nr. 77)
+Bévilard (Nr. 78)
+Chasseral (Nr. 79)
+Chaufours (Nr. 80)
+Courtelary (Weiher) (Nr. 82)
+Etang de la Ronde (Nr. 83)
+La Heutte (Nr. 84)
+Burgseeli (Nr. 88)
+Fräschelsweiher (Nr. 89)
+Wengimoos (Nr. 90)
+Täuffelenweiher (Nr. 92)
+Chesselau (Nr. 94)
+Stude / Ritzele (Nr. 95)
+Etang de la Noz (Nr. 97)
+Les Boveresses (Nr. 98)
+Mont Sujet (Nr. 100)
+Amsoldinger- und Uebeschisee / Schmittmoos (Nr. 101)
+Niesen (Nr. 102)
+Chorb-Turnen (Nr. 103)
+Arblihore-Sitewald (Nr. 104)
 
 6
-
-A
-
-Sumiswald (Weiher) (Nr. 72)
-
-5
-
-B/C
-
-Vogelraupfi (Nr. 73)
-
+6
 4
-
-C
-
-Widi bei Grächwil (Nr. 74)
-
 3
-
-A
-
-Zihl bei Château de Thielle (Nr. 76)
-
+4
+4
+7,9
+7
+6
 3
-
-A
-
-kant.
-
-kant.
-
-kant.
-
-kant.
-
 3
-
-922.63-A1
-
-Name und Nummer des Gebietes
-
-Im Wildraum Nr.
+7
+6
+3
+3
+3
+7
+8
+6
+5
+4
+3
+3
+3
+2
+1
+2
+1
+1
+1,2
+17
+3
+3
+3
+6
+6
+2
+1,2
+1
 
 Massnahme Kategorie
 Vogelschutzgebiet
 Art. 3
-
-Zihl bei St. Johannsen (Nr. 77)
-
-3
-
 A
-
-Bévilard (Nr. 78)
-
-2
-
+A
+A/D/E/F
 B/C
-
-Chasseral (Nr. 79)
-
-1
-
-C/E/F
-
-Chaufours (Nr. 80)
-
-2
-
-A
-
-Courtelary (Weiher) (Nr. 82)
-
-1
-
-B/D/E
-
 kant.
-
-Etang de la Ronde (Nr. 83)
-
-1
-
-B/D/E
-
-kant.
-
-La Heutte (Nr. 84)
-
-1,2
-
-B/C
-
-kant.
-
-Burgseeli (Nr. 88)
-
-17
-
 A
-
-Fräschelsweiher (Nr. 89)
-
-3
-
 A
-
-Wengimoos (Nr. 90)
-
-3
-
+kant.
+A
+kant.
+A
+A
 C
-
-Täuffelenweiher (Nr. 92)
-
-3
-
+A/D/E/F
+C/E
+C/D
+A/D/E
+A/D/E
+A
+kant.
+A
+kant.
+C/D/E/F
+A
+kant.
+B/C
+A/D/E/F
+kant.
+A
+A
+kant.
+A
+kant.
+B/C
+C/E/F
+A
+B/D/E
+kant.
+B/D/E
+kant.
+B/C
+kant.
+A
+A
+A/D/E/F
 B
-
-Chesselau (Nr. 94)
-
-6
-
 A/D/E
-
-Stude / Ritzele (Nr. 95)
-
-6
-
 A/D/E
-
-Etang de la Noz (Nr. 97)
-
-2
-
 B/C/D/E/F
-
-Les Boveresses (Nr. 98)
-
-1,2
-
 C/E
-
-Mont Sujet (Nr. 100)
-
-1
-
 C/E
-
-Amsoldinger- und Uebeschisee Schmittmoos (Nr. 101)
 
 9
 
 A/D/E/F
 
-kant.
+14
+14
+14
+
+C/E/F
+C/D/E/F
+C/D/E/F
+
+3
+Name und Nummer des Gebiets
+
+922.63-A1
+Im Wildraum Nr.
+
+Höllersberg (Nr. 105)
+14
+Blattewald (Nr. 106)
+14
+Nessli (Nr. 107)
+14
+Gridwald-Fürsteiniwald-Senggiwald (Nr. 108) 14
+Aarestau Wynau (Nr. 109)
+4
+Golfplatz Limpach (Nr. 111)
+4
+Heustrich (Nr. 112)
+14
+
+Massnahme Kategorie
+Vogelschutzgebiet
+Art. 3
+C/D/E/F
+C/D/E/F
+C/D/E/F
+C/D/E/F
+A/F
+A/E
+C/D/E/F
 
 1
 
 922.63-A2
 
 Anhang 2 zu Artikel 3 und 4
-(Stand 01.08.2020)
-
+(Stand 01.08.2024)
 Alle Gebiets- und Massnahmenbeschreibungen in den kantonalen
 Wildschutzgebieten
-2. Bäder
-LK 1:25 000, Blätter: 1226 Boltigen, 1246 Zweisimmen
-
-Grenzen:
-Boltigen Pt. 817; der Simme aufwärts bis Garstattbrücke Pt. 858, von hier westwärts dem Ruerensträsschen folgend über Littisbach Pt. 920-Ried Pt. 1002Ruere Pt. 1269-Hinteri Weid-Waldweidhütten Pt. 1427. Von hier dem Weg entlang bis in den Ruersgraben, weiter dem westlichen Grabenarm entlang über
-Läuber zum Hundsrügg Pt. 2046.7. Nun südwestwärts über den Grat zu Pt. 1840,
-weiter südwestwärts dem Weg entlang zur Gruebehütte Pt. 1724, von hier nordwärts in den Örtergraben, diesem folgend zur Einmündung in den Jaunbach.
-Dem Jäunli entlang abwärts zur Kantonsgrenze BE-FR (südlich Pt. 1172.3). Nun
-ostwärts dieser folgend über Zaagisboden Pt. 1363.4-Susischwand-ZitbodenMittlerer Münchenberg Pt. 1518 nordwärts auf den Schafberg Pt. 2234.9. Von
-hier über Rotenchasten Pt. 2005.8-Hintere Walop (Steinmauer) über Pt. 1866Stierengrat Pt. 2148-Pt. 2106-Widdergalm Pt. 2174.1-Trimmlegable-Falkenflue
-Pt. 1861.0-Schafarnisch Pt. 2107 zum Chänelpass Pt. 1791. Von hier dem Weg
-abwärts folgend über Vorder-Richisalp Pt. 1732-Purboden Pt. 1582 zur Seilbahn
-Pt. 1169. Weiter in den Wüstenbach; dem Wüstenbach entlang zur Einmündung
-in die Simme Pt. 795 (Steini), dann der Simme aufwärts folgend bis Boltigen Pt.
-817.
-
-Schutzmassnahmen:
-Kategorie C: Die Jagd ist nur vom 10. September bis zum 28. Februar
-gestattet.
-Am Nordhang der Stockhornkette ist die Jagd auf Murmeltiere verboten.
 
 2
+2. Bäder
 
 922.63-A2
 
-3. Ballenberg
-LK 1:25 000, Blatt: 1209 Brienz
-
-Grenzen:
-Hofstetten Westeingang Freilichtmuseum (Tafel); der neuen Strasse entlang zur
-Verbindungsstrasse Hofstetten-Brienzwiler. Dieser bis zur Abzweigung nach
-dem Schiessstand Hofstetten (Tafel) folgend. Von dieser Abzweigung südostwärts über das Schiessstandgelände zum Waldweg (Tafel). Demselben ostwärts
-entlang zur Strassenabzweigung zum Museum (Tafel). Von hier südostwärts
-dem Strässchen durch den Toggelerwald folgend über Schloss zur Staatsstrasse
-bei Brienzwiler. Derselben entlang über Balmhof zur Abzweigung Hältli (Tafel).
-Von da dem Waldweglein entlang bis Sitzfluh (Tafel). Von hier dem Waldsträsschen folgend zur Säge Amacher und zum Westeingang Freilichtmuseum Hofstetten.
-
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 1. November bis zum 28. Februar gestattet.
-
 3
 
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1a, 1b, 1c):
+Kategorie C: Die Jagd auf Hirsche ist gemäss den Angaben der Wirtschafts-,
+Energie- und Umweltdirektion in den jährlichen Festlegungen für
+die Jagdperiode gestattet und kann zonenweise geregelt werden.
+Die übrige Jagd ist nur vom 10. September bis zum 28. Februar
+gestattet. Ab dem 1. Dezember ist die Jagd mit Hunden verboten.
+
+4
+
+922.63-A2
+
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
+Leine zu führen.
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+In Kernzone 1b und 1c zusätzlich:
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. Juli nur auf den
+bestehenden und bezeichneten Wegen und Strassen betreten und
+befahren werden. Davon ausgenommen sind Fischereiberechtigte
+für die Begehung des Ufers entlang des Weissenbachgrabens und
+des Ruersbachs (Zone 1c)
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+In Kernzone 1b zusätzlich:
+Kategorie C: Ab dem 1. Dezember ist die Jagd verboten.
+Die Jagd auf Murmeltiere und männliche Gämsen ist verboten.
+
+5
+3. Ballenberg
+
+922.63-A2
+
+6
+
+922.63-A2
+
+Schutzmassnahme:
+Kategorie C: Die Jagd ist nur vom 16. November bis zum 28. Februar gestattet.
+
+7
 4. Bödeli
 
 Schutzmassnahme:
@@ -1273,7 +1093,7 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-4
+8
 
 922.63-A2
 
@@ -1285,8 +1105,7 @@ Kategorie E: Hunde sind an der Leine zu führen.
 Kategorie F: Motorfahrzeugverkehr ist verboten, mit Ausnahme von Land- und
 Forstwirtschaft.
 
-5
-
+9
 6. Brienzersee
 
 Schutzmassnahme:
@@ -1294,62 +1113,8 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-6
-
-7. Dürrenwald
-
-922.63-A2
-
-7
-
-922.63-A2
-
-8
-
-922.63-A2
-
-Schutzmassnahmen:
-Alle Zonen (1, 2, 3, 4):
-Kategorie C: Die Jagd auf Hirsche ist nur vom 10. September bis zum 30. November gestattet. Das Gebiet kann zonenweise ganz oder teilweise bereits ab 1. September für die Hirschjagd gemäss den jährlichen Festlegungen der Direktion für Wirtschaft, Energie und Umwelt für die Jagdperiode geöffnet werden.
-Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
-Leine zu führen.
-Zone1:
-Kategorie C: Die Jagd auf männliche Gämsen ist verboten.
-Zonen 2,3,4:
-Kategorie C: Die Jagd auf Gämsen ist nur vom 10. September bis zum 30. September gemäss den jährlichen Festlegungen der Direktion für Wirtschaft, Energie und Umwelt für die Jagdperiode gestattet.
-in allen Kernzonen (1b, 2b, 2c, 4b, 4c) zusätzlich:
-Kategorie C: Die Jagd ist vom 1. Dezember bis 31. Juli verboten.
-Kategorie F: Wintersport und Winterwandern sind verboten.
-in der Kernzone 4b zusätzlich:
-Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. August nur auf dem
-offiziellen Wanderweg begangen werden.
-Kategorie E: Hunde sind vom 1. Dezember bis zum 31. August an der Leine zu
-führen.
-
-9
-
-922.63-A2
-
-8. Engelalp
-LK 1:25 000, Blätter: 1227 Niesen, 1228 Lauterbrunnen
-
-Grenzen:
-Mülenen; der Suld bei der Einmündung in die Kander, aufwärts zur Brücke Pt.
-1080, von hier der Latrejestrasse über Pt. 1220 bis Undere Obersuld folgend,
-nun dem markierten Weg südwestwärts über Witbode zur Schatthütte am Renggpass, von hier dem Weg entlang bis zum tiefsten Einschnitt auf dem Rengggrat.
-Weiter in südwestlicher Richtung dem Graben folgend bis zum Erlibach. Dem
-Erlibach folgend bis zur Einmündung in die Chiene. Der Chiene abwärts folgend
-bis zur Einmündung in die Kander, dieser folgend bis zur Einmündung der Suld.
-
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 10. September bis zum 28. Februar gestattet.
-
 10
-
-9. Erlenbach
-
-Schutzmassnahme:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
+7. Dürrenwald
 
 922.63-A2
 
@@ -1357,50 +1122,31 @@ Kategorie B: Die Jagd auf Wasservögel ist verboten.
 
 922.63-A2
 
-10. Fildrich
-LK 1:25 000, Blätter: 1227 Niesen, 1247 Adelboden
-
-Grenzen:
-Zwischenflüh, Boden Pt. 1056; von der Einmündung Narrenbach in den Fildrichbach, diesem aufwärts entlang bis Einmündung Gurbsbach, diesem aufwärts folgend bis auf die Höhe, wo das Gurbssträsschen in den Wald mündet (Tafel). Von
-da nordostwärts dem Gräbli entlang auf dem Gurbsgrat Pt. 2114 (Tafel), weiter
-südostwärts über Pt. 2237.6-Pt. 2275-Pt. 2398 auf das Cheibehorn Pt. 2459.7.
-Nun über Bütschisattel Pt. 2243.5-Männliflue Pt. 2652.3-Winterhore-Erbithore
-zum Otterepass Pt. 2278, nun dem Otterepassweg nordwärts, dann westwärts
-über Pt. 2168, Pt. 2041 zu den Oberberghütten Pt. 1926. Von da der Strasse
-entlang zur zweiten Kehre (Überqueren Fildrichbach), weiter den Fildrichbach
-hinunter zur Einmündung des Senggibachs südlich von Pt. 1163. Von hier südwärts dem Senggibach entlang zur Einmündung des Muggenbachs (ca. 50 m).
-Diesem folgend zur Einmündung Weeribach (südlich Pt. 1293), weiter nordwärts
-dem Weeribach entlang auf den Grat Pt. 1848 (Tafel). Diesem nordostwärts folgend über Pt. 1929, dann weiter über den Meniggrat zu Pt. 1930.2, weiter nordwestwärts zum Spätberglistall Pt. 1868 (Tafel), dann zu Pt. 1688.3 (Tafel). Von
-hier nordostwärts in den Gründlisgraben (Tafel beim Waldrand), diesem entlang
-zur Einmündung Narenbach. Diesem folgend zur Einmündung in den Fildrichbach im Boden Pt. 1056.
-
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 1. Oktober bis zum 28. Februar gestattet.
+Schutzmassnahmen:
+Alle Zonen (1, 2, 3, 4):
+Kategorie C: Die Jagd auf Hirsche ist nur vom 10. September bis zum 30. November gestattet. Das Gebiet kann zonenweise ganz oder teilweise bereits ab 1. September für die Hirschjagd gemäss den jährlichen Festlegungen der Direktion für Wirtschaft, Energie und Umwelt für die Jagdperiode geöffnet werden.
 
 12
 
 922.63-A2
 
-11. Gehrihorn
-LK 1:25 000, Blätter: 1227 Niesen, 1247 Adelboden, 1248 Mürren
-
-Grenzen:
-Kanderbrück Pt. 772; der Kander entlang zur Einmündung der Kiene in Kien. Der
-Kiene folgend zur Kienbrücke bei der Sägerei Bettschen, von da der Arisstrasse
-entlang zur zweiten Kehre, weiter dem Fussweg zu Pt. 862, dann der Strasse
-entlang über Im Guet bis Aris-Allmi. Nun dem Weg folgend über Pt. 1058.1Brand-Hubelweidli (Strassenkehre) weiter der Strasse entlang zur übernächsten
-Kehre. Von hier südwärts über Pt. 1451.1, Pt. 1674 zum Höri Pt. 1734. Von da
-dem Fussweg entlang ostwärts zum Rüederigshorn, dann über Pt. 1947Gehrihorn-Rüederigsgrat-Giesigrat zu Pt. 2306 östlich vom Sattelhorn, weiter
-über Ärmigknubel Pt. 2411.7-Ärmighorn Pt. 2742.4 - Salzhorn Pt. 2570.2 zum
-Dündenhorn Pt. 2861.8. Von hier westwärts in direkter Linie zum Entsprung der
-Quelle des Stägebachs, diesem folgend zur Einmündung in die Kander bei Mitholz, der Kander entlang bis Kanderbrück Pt. 772.
-
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 10. September bis zum 28. Februar gestattet.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
+Leine zu führen.
+Zone1:
+Kategorie C: Die Jagd auf männliche Gämsen ist verboten.
+Zonen 2,3,4:
+Kategorie C: Die Jagd auf Gämsen ist nur vom 10. September bis zum 30. September gemäss den jährlichen Festlegungen der Direktion für Wirtschaft, Energie und Umwelt für die Jagdperiode gestattet.
+In allen Kernzonen (1b, 2b, 2c, 4b, 4c) zusätzlich:
+Kategorie C: Die Jagd ist vom 1. Dezember bis 31. Juli verboten.
+Kategorie F: Wintersport und Winterwandern sind verboten.
+In der Kernzone 4b zusätzlich:
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. August nur auf dem
+offiziellen Wanderweg begangen werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. August an der Leine zu
+führen.
 
 13
-
-12. Giferhorn
+8. Engelalp
 
 922.63-A2
 
@@ -1408,79 +1154,177 @@ Kategorie C: Die Jagd ist nur vom 10. September bis zum 28. Februar gestattet.
 
 922.63-A2
 
+Schutzmassnahmen:
+Kategorie C: Die Jagd ist vom 1. September bis zum 28. Februar gemäss den
+Angaben der Wirtschafts-, Energie- und Umweltdirektion in den
+jährlichen Festlegungen für die Jagdperiode gestattet.
+Ab dem 1. Dezember ist die Jagd mit Hunden verboten.
+
 15
+
+922.63-A2
+
+Kategorie D: Das Gebiet darf vom 1. März bis zum 31. Juli nur auf den bestehenden Wegen und Strassen betreten und befahren werden. Davon ausgenommen sind Fischereiberechtigte für die Begehung
+des Ufers entlang des Dorfbachs Reichenbach und der Suld.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli an der Leine zu
+führen.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+16
+9. Erlenbach
+
+Schutzmassnahme:
+Kategorie B: Die Jagd auf Wasservögel ist verboten.
+
+922.63-A2
+
+17
+10. Fildrich
+
+922.63-A2
+
+18
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1a, 1b, 1c):
+Kategorie C: Die Jagd auf Gämsen ist verboten.
+Die Jagd auf Hirsche ist gemäss den Angaben der Wirtschafts-,
+Energie- und Umweltdirektion in den jährlichen Festlegungen für
+die Jagdperiode gestattet und kann zonenweise geregelt werden.
+
+19
+
+922.63-A2
+
+In Kernzonen 1b und 1c zusätzlich:
+Kategorie C: Ab dem 1. Dezember darf nur noch die Ansitzjagd ausgeübt
+werden.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. März nur auf den
+bestehenden und bezeichneten Wegen und Strassen betreten und
+befahren werden. Davon ausgenommen sind Fischereiberechtigte
+für die Begehung des Ufers entlang des Fildrich-Oberlaufs und des
+Gurbsbachs.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. März an der Leine zu
+führen.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+20
+11. Gehrihorn
+
+922.63-A2
+
+21
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1, 2, 3):
+Kategorie C: Die Jagd ist vom 1. September bis zum 28. Februar gemäss den
+Angaben der Wirtschafts-, Energie- und Umweltdirektion in den
+jährlichen Festlegungen für die Jagdperiode gestattet.
+Kategorie E: Hunde sind vom 1. März bis zum 31. Juli an der Leine zu führen.
+
+22
+
+922.63-A2
+
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Von den bezeichneten Routen aus ist der Zugang zum Eisklettergebiet Breitwangflue erlaubt.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+23
+12. Giferhorn
+
+922.63-A2
+
+24
 
 922.63-A2
 
 Schutzmassnahmen:
 Alle Zonen (1, 2, 3):
 Kategorie C: Die Jagd auf Hirsche ist nur vom 10. September bis zum 30. November gestattet. Das Gebiet kann zonenweise ganz oder teilweise bereits ab 1. September für die Hirschjagd gemäss den jährlichen Festlegungen der Direktion für Wirtschaft, Energie und Umwelt für die Jagdperiode geöffnet werden.
+
+25
+
+922.63-A2
+
 Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
 Leine zu führen.
 Zonen 1 und 2:
 Kategorie C: Die Jagd auf Gämsen ist nur vom 10. September bis zum 30. September gestattet.
 Zone 3:
 Kategorie C: Die Jagd auf männliche Gämsen ist verboten.
-in allen Kernzonen (1b, 1c, 1d, 2b, 3b) zusätzlich:
+In allen Kernzonen (1b, 1c, 1d, 2b, 3b) zusätzlich:
 Kategorie C: Die Jagd ist vom 1. Dezember bis 31. Juli verboten.
 Kategorie D: Das Gebiet darf vom 1. April bis zum 31. Juli nur auf den bestehenden Wegen und Strassen betreten und befahren werden.
 Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
 Routen verboten.
 
-16
-
-922.63-A2
-
+26
 13. Grimsel
-LK 1:25 000, Blätter: 1229 Grindelwald, 1230 Guttannen, 1249 Finsteraarhorn,
-1250 Ulrichen
-
-Grenzen:
-Grimselpass Pt. 2165; westwärts über Pt. 2222 der Kantonsgrenze BE-VS entlang über Sidelhorn Pt. 2764.3-Triebtenseelicke Pt. 2639-Gr. Sidelhorn Pt.
-2872.0-Löffelhorn Pt. 3095.2-Oberaarrothorn Pt. 3477.0-Oberaarhorn Pt. 3637Studerhorn Pt. 3638-Oberes Studerjoch-Finsteraarhorn Pt. 4273.9 zum Agassizhorn Pt. 3953. Von hier nordostwärts der Amtsgrenze Interlaken-Oberhasli folgend über Finsteraarjoch Pt. 3293-Nasse Strahlegg-Alte Strahlegg - Strahlegghorn Pt. 3461.2 - Lauteraarhorn Pt. 4042 - Schreckhorn Pt. 4078 - Nässihorn
-Pt. 3733-Lauteraarsattel Pt. 3154 über Pt. 3250 zum Bärglistock Pt. 3630. Weiter
-zum Ankenbälli Pt. 3605-Ewigschneehorn Pt. 3329.4-Hubelhorn Pt. 3244.1 zum
-Hienderstock Pt. 3307. Weiter über Bächlistock Pt. 3247, von hier in Durchschneidung der Gemeinde Guttannen über Brandlammhörner Pte. 3108, 3089
-dem Grat entlang zum Juchlistock Pt. 2590.1, südostwärts über Pt. 2298 zu
-Punkt 2100, von da ostwärts zur Bergstation der Militärstandseilbahn, dem Geleise folgend zur Talstation, der Militärstrasse entlang zur Strassengabel der alten und neuen Grimselstrasse. Ostwärts der neuen Grimselstrasse entlang zum
-Summerloch (Tafel), dem Bach nordostwärts folgend über Pt. 2484 auf den Gärstengrat (südlich Pt. 3020). Von da südwärts der Kantonsgrenze BE-VS über Pt.
-2753-Nägelisgrätli-Pt. 2539-Pt. 2472.2-Pt. 2395 auf den Grimselpass Pt. 2165.
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-17
 
 922.63-A2
 
-14. Grindelwald
-LK 1:25 000, Blätter: 1208 Beatenberg, 1209 Brienz, 1189 Sörenberg
+27
 
-Grenzen:
-Die Schwarze Lütschine von ihrem Ursprung an abwärts bis zum Stauwehr Burglauenen sowie innerhalb eines 100 m breiten Streifens von deren Ufer weg.
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
+
+28
+14. Grindelwald
+
+922.63-A2
+
+29
 
 Schutzmassnahme:
 Kategorie B: Die Jagd auf Wasservögel ist verboten.
 
+922.63-A2
+
+30
 15. Grosser Lohner
-LK 1:25 000, Blätter: 1247 Adelboden, 1267 Gemmi
 
-Grenzen:
-Bunderchrinde Pt. 2385; von da südostwärts in direkter Linie (Tafel) zu Pt. 2094,
-dann entlang dem Fussweg Alpschele südwestwärts zu den Felsen Uf de
-Säume, dem oberen Fluhrand über Pt. 2208-Pt. 2304-Pt. 2470 bis Schedels (Tafel). Weiter über den tiefsten Punkt am Schedelsgrätli, von hier nordwestwärts
-über Pt. 2260 der tiefsten Einsattelung dem Bach entlang zum Hinterengstligenfahrweg, diesem abwärts folgend über Pt. 1874 zum Waldeingang. Nun nordwärts auf gleicher Höhe zum Schattstall Unterwald Pt. 1690.6, dann auf gleicher
-Höhe zum Laueli-Chalet Pt. 1660. Von hier ost-nordostwärts über Pt. 1983 den
-drei Tafeln entlang bis südlich von Pt. 1861.7 (Fläckli). Von da ostwärts zu den
-Lohner-Wasserfällen (zwei Tafeln), dann nordostwärts dem unteren Fluhrand
-entlang zum unteren Lohnerhüttenweg. Weiter ostwärts dem unteren Fluhrand
-folgend zum Lohnersatz (Tafel), dann ostwärts in direkter Linie zur Bunderchrinde Pt. 2385.
+922.63-A2
 
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
+31
 
-18
+922.63-A2
 
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten. Ausgenommen sind Hegeabschüsse von
+Steinwild.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. Juli nur auf den
+bestehenden und bezeichneten Wegen und Strassen betreten und
+befahren werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli an der Leine zu
+führen.
+
+32
+
+922.63-A2
+
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
+
+33
 17. Heimberg, Baggersee
 
 Schutzmassnahme:
@@ -1488,66 +1332,74 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-19
-
-922.63-A2
-
+34
 18. Hohgant
-LK 1:25 000, Blätter: 1188 Eggiwil, 1189 Sörenberg, 1208 Beatenberg, 1209 Brienz
-
-Grenzen:
-Kemmeriboden Bad Pt. 976; der Emme aufwärts folgend zur Küblisbrücke, von
-hier auf der Strasse zum Hinteren Hübeli. Nun dem Wanderweg folgend südwestwärts über Schärpfenberg Pt. 1270, Pt. 1302 nach Steini Pt. 1350. Von hier
-dem Stöckweg entlang über Pt. 1599 zur Einmündung in die Ällgäulistrasse, dieser folgend bis Stand Pt. 1692, dann nordwestwärts dem Fussweg entlang über
-Pt. 1740 zu den Haglätschhütten Pt. 1732, weiter südwestwärts dem Rahfluhwägeli folgend zu den Traubachhütten Pt. 1351. Nun dem Bergweg (Spycherwägli)
-entlang über Trogenmoos Pt. 1489.6 zur Einmündung in die Grünenbergstrasse,
-dieser folgend über die Passhöhe Pt. 1555 an die Amtsgrenze. Von hier westwärts dieser Grenze entlang nach Tropfloch Pt. 1812, weiter zur tiefsten Einkämmung vom Ersten Hengst, von hier nordostwärts über den Grat (Gemeindegrenze)-Pt. 1827.7-Grätli-Fulflue abwärts zum Fallbach (nördlich Pt. 1223), diesem abwärts folgend zum Restaurant Säge bei der Einmündung des Dräckgrabens Pt. 1040, diesem nordostwärts folgend zur Brücke Rotmoos (Naturschutzgebietstafel, Pt. 1190), der Rotmoosstrasse entlang nordwärts bis Spicher, dann
-nordostwärts dem Schwarzbach folgend zur Einmündung in die Emme Pt. 869.
-Der Emme aufwärts entlang bis Kemmeriboden Bad Pt. 976.
-
-Schutzmassnahme:
-Kategorie C: Jagdlich keine Einschränkungen
-
-20
 
 922.63-A2
 
-19. Innertkirchen
-LK 1:25 000, Blatt: 1210 Innertkirchen
+35
 
-Grenzen:
-Der ganze Talboden von Innertkirchen.
+922.63-A2
 
-Schutzmassnahme:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
+Schutzmassnahmen:
+Alle Zonen (1a, 1b):
+Kategorie C: Die Jagd ist gemäss den Angaben der Wirtschafts-, Energie- und
+Umweltdirektion in den jährlichen Festlegungen für die Jagdperiode gestattet. Ab dem 1. Dezember ist die Jagd verboten.
 
+36
+
+922.63-A2
+
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 7. August nur auf den
+bestehenden und bezeichneten Wegen und Strassen betreten und
+befahren werden. Davon ausgenommen sind Fischereiberechtigte
+für die Begehung des Ufers des Fallbach-Oberlaufs.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 7. August an der Leine zu
+führen.
+Kategorie F: Von den bestehenden und bezeichneten Wegen und Strassen aus
+ist der Zugang zu den Kletterrouten im Gebiet Geisskirche erlaubt.
+Die Störung des Brutgeschäfts ist verboten.
+Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sowie das Lärmen und
+die Verwendung von lärmerzeugenden Geräten sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen.
+In Kernzone 1b zusätzlich:
+Kategorie D: Das Gebiet darf nur auf den bezeichneten Wegen und Strassen
+betreten und befahren werden.
+
+37
 20. Jägglisglunte
-LK 1:25 000, Blatt: 1209 Brienz
 
-Grenzen:
-Das mit Tafeln markierte Naturschutzgebiet Jägglisglunte in der Gemeinde Brienz (Wychelmatten).
+922.63-A2
+
+38
+
+922.63-A2
 
 Schutzmassnahme:
 Kategorie A: Die Jagd ist verboten.
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
 
-21. Junzelen
-LK 1:25 000, Blatt: 1209 Brienz
+39
+21. Junzlen
 
-Grenzen:
-Der Kiesweiher Junzlen westlich von Meiringen samt einer 100 m breiten Uferzone.
+922.63-A2
+
+40
+
+922.63-A2
 
 Schutzmassnahme:
 Kategorie B: Die Jagd auf Wasservögel ist verboten.
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
 
-21
+41
+
+922.63-A2
 
 22. Justistal
-
-922.63-A2
-
-22
-
-922.63-A2
 
 Schutzmassnahmen:
 Zone 1a (Hanglage):
@@ -1556,6 +1408,11 @@ Kategorie D: Das Gebiet darf vom 1. September bis zum 30. November nur auf
 den bezeichneten Wegen betreten und befahren werden.
 Kategorie E: Hunde sind an der Leine zu führen.
 Kategorie F: Das freie Campieren ist vom 1. September bis zum 30. November verboten.
+
+42
+
+922.63-A2
+
 Zone 1b (Talboden):
 Kategorie A: Die Jagd ist verboten.
 Kategorie E: Hunde sind an der Leine zu führen.
@@ -1564,17 +1421,36 @@ Kategorie C: Die Jagd ist nur vom 1. September bis zum 30. November gemäss
 den Angaben der Direktion für Wirtschaft, Energie und Umwelt in
 den jährlichen Festlegungen für die Jagdperiode gestattet.
 
+43
 23. Kandersteg
-LK 1:25 000, Blatt: 1247 Adelboden
 
-Grenzen:
-Der Talboden vom Austritt der Kander aus der Chluse bis zur Eisenbahnbrücke
-über die Kander nördlich von Kandersteg.
+922.63-A2
 
-Schutzmassnahme:
+44
+
+922.63-A2
+
+Schutzmassnahmen:
+Zone 1a:
+Kategorie B: Die Jagd auf Wasservögel ist verboten (inklusive gesamte Wasserfläche der Kander).
+Kategorie E: Hunde sind vom 1. März bis zum 31. Juli entlang der Gewässer an
+der Leine zu führen.
+
+45
+
+922.63-A2
+
+Zone 1b:
 Kategorie B: Die Jagd auf Wasservögel ist verboten.
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen und Strassen
+betreten und befahren werden. Davon ausgenommen sind Fischereiberechtigte für die Begehung des Ufers entlang des Filfallebachs und der kantonalen Fischzucht.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen und der bestehenden Langlaufloipen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
 
-23
+46
 
 922.63-A2
 
@@ -1583,322 +1459,8 @@ Kategorie B: Die Jagd auf Wasservögel ist verboten.
 Schutzmassnahme:
 Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
 
-24
-
-922.63-A2
-
-26. Kunzentännlen-Hinterstock
-LK 1:25 000, Blatt: 1230 Guttannen
-
-Grenzen:
-Handegg, östlich Pt. 1378; dem Trassee der Standseilbahn KWO (Gelmerbahn)
-folgend zur Bergstation Gelmer, dann ostwärts zum Gelmersee, dem Ufer südwestwärts entlang über die Staumauer zu Pt. 1859.9. Dem Wandfuss südostwärts über Pt. 1796 folgend zur Grimselstrasse an der Untern Gärstenegg (Tafel). Der Strasse entlang abwärts zum 'Gemsi' (in Stein gehauene Gemse). Von
-hier westwärts zur Aarebrücke (grosser Bogen). Von der Brücke in gleicher Richtung weiter bis zum Felsband. Diesem aufwärts folgend auf die Krete (östlich Pt.
-1947.7); von da nordostwärts über Pt. 1761 zum Mast der Seilbahn KWO, dann
-über Rippe abwärts über die Aare zur Grimselstrasse. Dieser nordwestwärts folgend zur Aarebrücke Pt. 1421, weiter der Aare entlang zur Talstation der Gelmerbahn (östlich Pt. 1378, Handegg).
-
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 1. Oktober bis zum 28. Februar gestattet.
-
-27. Längenberg
-K 1:25 000, Blätter: 1207 Thun, 1226 Boltigen, 1227 Niesen
-Grenzen:
-Weissenburg Pt. 742, Einmündung Buschenbach in die Simme; den Buschenbach aufwärts zur Einmündung des Walalpbaches Pt. 1110, von hier diesem aufwärts folgend zu Pt. 1699.4. Von hier dem Weg folgend ostwärts über Oberi Walalp Pt. 1714 zur Baachegg Pt. 1804. Nun westwärts zur obersten Quelle des
-Feissibachs (unter dem Stockhornsignal). Dem Feissibach entlang abwärts über
-Pt. 1542-Unter Baach zur Staatsstrasse Niederstocken. Der Staatsstrasse folgend über Reutigen-Port Pt. 630-Erlenbach bis Weissenburg Pt. 742.
-
-Schutzmassnahmen:
-Kategorie C: Die Jagd ist nur vom 10. September bis zum 28. Februar
-gestattet.
-Am Nordhang der Stockhornkette ist die Jagd auf Murmeltiere
-verboten.
-
-25
-
-922.63-A2
-
-28. Latrejenalp
-LK 1:25 000, Blatt: 1228 Lauterbrunnen
-
-Grenzen:
-Suld Pt. 1080; der Suld entlang aufwärts über Pochtefall-Latrejebach bis LattrejeMittelberg Pt. 1520. Von hier der Strasse ostwärts folgend bis Mittelberg, dann
-dem Fussweg nordostwärts entlang bis Rengglipass Pt. 1879, von da südostwärts über Rengghorn Pt. 2103.7, dem Grat (Amtsgrenze) entlang bis Schwalmere Pt. 2777. Weiter über den Grat südwestwärts bis Britterehöreli Pt. 2371.8.
-Von hier nordwestwärts über Latrejefeld Pt. 1993 zum Latrejespitz Pt. 2421.3,
-dann westwärts zum Dreispitz Pt. 2520. Von hier nordwestwärts über Höchstschafberg zu Pt. 1946, von da dem Fussweg entlang zur Schatthütte am Renggpass. Von hier dem markierten Weg nordostwärts folgend über Witbode zum
-Undere Obersuld Pt. 1264 und der Latrejestrasse entlang über Pt. 1220 zur Suldbrücke Pt. 1080.
-
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 10. September bis zum 28. Februar
-gestattet.
-
-26
-
-29. Lauenen
-
-922.63-A2
-
-27
-
-Schutzmassnahme:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
-
-922.63-A2
-
-28
-
-30. Lenk
-
-Schutzmassnahme:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
-
-922.63-A2
-
-29
-
-922.63-A2
-
-31. Scheibe
-LK 1:25 000, Blätter: 1206 Guggisberg, 1207 Thun, 1226 Boltigen, 1227 Niesen
-
-Grenzen:
-Oberwil-Steini Pt. 795; von der Staatsstrasse bei der Bäckerei Mann dem Wüstenbach aufwärts folgend zur Wegabzweigung nach Richisalp (Seilbahn) Pt.
-1169, dem Weg nordwestwärts entlang über Purboden nach Vordere Richisalp
-Pt. 1732, von hier dem Weg folgend westwärts zum Chänelpass Pt. 1791. Nun
-nordwärts der Kantonsgrenze BE-FR entlang über den Grat zur Märe Pt. 2086.6,
-von hier der Amtsgrenze (Niedersimmental-Schwarzenburg) ostwärts über Hahnen-Schibe Pt. 2150.6-Galite-Pt. 1999.0-Widdersgrind Pt. 2026-Alpiglemären Pt.
-2083-Pt. 2114.5, südlich vom Ochsen über den Gemsgrat Pt. 2154 zum Bürglen
-Pt. 2165, von da über Morgetegrat-Schibenspitz Pt. 2060.1 über den Gantrisch
-Pt. 2175.4-Nünenenfluh Pt. 2101.3-Pt. 2042 - Chrummenfadenfluh Pt. 2074.4Stubenfluh Pt. 2003.8-Hohmad Pt. 2075.6-Möntschelespitz Pt. 2020.7-Walalpgrat Pt. 1908.0. Von hier südwärts zur Baachegg Pt. 1804 (Amts-, dann Gemeindegrenze), weiter westwärts dem Weg entlang über Pt. 1714 zum Walalpbach
-Pt. 1699.4, diesem folgend zur Einmündung in den Buuschenbach Pt. 1110. Dem
-Buuschenbach entlang zur Staatsstrasse bei Weissenburg Pt. 742. Der Staatsstrasse folgend bis Oberwil-Steini Pt. 795.
-
-Schutzmassnahmen:
-Kategorie C: Die Jagd ist nur vom 10. September bis zum 28. Februar
-gestattet.
-Am Nordhang der Stockhornkette ist die Jagd auf Murmeltiere
-verboten.
-
-30
-
-922.63-A2
-
-33. Spiezberg
-LK 1:25 000, Blatt: 1207 Thun
-
-Grenzen:
-Spiez, Bucht; vom Bootshaus Dr. Salathé dem Strandweg folgend bis Bootsbauerei Müller, der Weinhandlung Regez, dem Gässli entlang bis Schlossscheune,
-der Spiezbergstrasse folgend zum Sekundarschulhaus Spiez-Asylstrasse bis
-Spiezmoos. Weiter der Staatsstrasse zur Einmündung Gehiweg, dem Weg entlang zum Gehöft Neuhaus, südwestlich davon bei den Eichen in gerader Linie
-zum Bootshaus Barken. Dann dem Seeufer entlang zur Spiezer Bucht (Bootshaus Dr. Salathé).
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-34. Spiezer Stauweiher
-LK 1:25 000, Blatt: 1207 Thun
-
-Grenzen:
-Spiezmoos Pt. 624; die Stauweiher mit den Uferzonen.
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-31
-
-922.63-A2
-
-35. Thunersee
-LK 1:25 000, Blätter: 1207 Thun, 1208 Beatenberg, 1228 Lauterbrunnen
-
-Grenzen:
-Der untere Thunersee, nordwestlich der Seelinie Strandbad Faulensee-Bahnstation Beatenbucht.
-
-Schutzmassnahmen:
-Kategorie A: Gemäss Verordnung vom 21. Januar 1991 über die Wasser- und
-Zugvogelreservate von internationaler und nationaler Bedeutung
-(WZVV)1
-Auch ausserhalb des WZVV-Perimeters ist die Jagd verboten.
-
-1
-
-SR 922.32
-
-32
-
-36. Tschärzis-Wispile
-
-922.63-A2
-
-33
-
-922.63-A2
-
-34
-
-922.63-A2
-
-Schutzmassnahmen:
-Alle Zonen (1, 2, 3):
-Kategorie C: Die Jagd auf Hirsche ist nur vom 10. September bis zum 30. November gestattet. Das Gebiet kann zonenweise ganz oder teilweise bereits ab 1. September für die Hirschjagd gemäss den jährlichen Festlegungen der Direktion für Wirtschaft, Energie und Umwelt für die Jagdperiode geöffnet werden.
-Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
-Leine zu führen.
-Zone 1:
-Kategorie C: Die Jagd auf Gämsen ist nur vom 10. September bis zum 30. September gestattet.
-Zonen 2 und 3:
-Kategorie C: Die Jagd auf männliche Gämsen ist gemäss den Angaben der Direktion für Wirtschaft, Energie und Umwelt in den jährlichen Festlegungen für die Jagdperiode entweder in der Zone 2 oder in der
-Zone 3 gestattet.
-in allen Kernzonen (1b, 1c, 1d, 1e, 1f, 1g, 2b, 3b) zusätzlich:
-Kategorie C: Die Jagd ist vom 1. Dezember bis zum 31. Juli verboten.
-Kategorie D: Das Gebiet darf vom 1. April bis zum 31. Juli nur auf den bestehenden Wegen und Strassen betreten und befahren werden.
-Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
-Routen verboten.
-
-35
-
-922.63-A2
-
-37. Aareufer Kleinhöchstettenau-Jaberg
-LK 1:25 000, Blätter: 1167 Worb, 1187 Münsingen
-
-Grenzen:
-Rechtes Aareufer zwischen der Strasse Kiesen-Jaberg und der Starkstromleitung Belp-Giessensteg-Südostrand Raintalwald am unteren Ende der Kleinhöchstettenau. Seitlich begrenzt durch die Autobahn und den Uferweg der Aare.
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-39. Bleichenbachermoos und Sängeli
-LK 1:25 000, Blatt: 1128 Langenthal
-
-Grenzen:
-Das Naturschutzgebiet Bleienbacher Torfsee und Sängeli-Weiher, im Westen erweitert bis zu folgender Linie: von der Jagdbanntafel an der Strasse BleienbachLangenthal nordwestwärts geradlinig zur Jagdbanntafel am Waldrand (Sängeliwald) und dem Waldrand entlang zurück zur Grenze des Naturschutzgebietes.
-
-Schutzmassnahmen:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
-Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
-
-36
-
-40. Bremgartenwald (Weiher)
-
-Schutzmassnahme:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
-
-922.63-A2
-
-37
-
-41. Brüggwald bei Biel
-
-922.63-A2
-
-38
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-922.63-A2
-
-39
-
-922.63-A2
-
-42. Burgäschisee und Chlepfibeerimoos
-LK 1:25 000, Blatt: 1127 Solothurn
-
-Grenzen
-a): Burgäschisee, bernischer Teil des Sees einschliesslich Uferzone und Erlenwald. Von der Weggabelung östlich Pt. 434 (Burgäschisee) dem Kiesgrubenweg
-südwestwärts folgend zum Waldrand. Diesem westwärts entlang zur Kanalbrücke. Dem südlichen Kanalufer folgend zur Waldecke nördlich Pt. 470. Nordwärts
-zur Kantonsgrenze. Dieser ostwärts folgend zur Weggabelung.
-b): Burgmoos (Chlepfibeerimoos); soweit die Grenze dieses Teils nicht mit der
-Kantonsgrenze zusammenfällt, ist sie mit roten Eisenpfählen markiert.
-
-Schutzmassnahmen:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
-Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
-
-43. Eichholz-Selhofen
-LK 1:25 000, Blätter: 1166 Bern, 1167 Worb
-
-Grenzen:
-Kehrsatz Pt. 570; nordwestwärts via Seftigenstrasse-Sandrainstrasse zur
-Schönaubrücke (b. Tierpark Dählhölzli). Ostwärts dem linken Aareufer entlang
-(Wasserlinie) zum Steg über die Aaregiesse. Südwärts dem Weg folgend zur
-Gürbebrücke Pt. 510. Entlang der Flugplatzstrasse über Pt. 520 nach Kehrsatz
-Pt. 570.
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-40
-
-44. Elfenau
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-922.63-A2
-
-41
-
-45. Enggisteinmoos
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-922.63-A2
-
-42
-
-922.63-A2
-
-46. Erlimoos
-LK 1:25 000, Blatt: 1107 Balsthal
-
-Grenzen:
-Das mit Tafeln markierte Naturschutzgebiet Erlimoos in der Gemeinde Oberbipp.
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-43
-
-48. Fencherengiessen
-
-922.63-A2
-
-44
-
-922.63-A2
-
-Perimeter: 100 m-Zone von Uferlinie.
-Schutzmassnahmen:
-Kategorie B: Die Jagd auf Wasservögel ist verboten.
-Kategorie C: Die Jagd ist nur vom 1. Oktober bis zum 28. Februar gestattet.
-
-45
-
-50. Gerlafingen
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-922.63-A2
-
-46
-
-51. Gondiswil (Weiher)
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
-
-922.63-A2
-
 47
-
-52. Gürbe bei Toffen
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
+26. Kunzentännlen-Hinterstock
 
 922.63-A2
 
@@ -1906,22 +1468,14 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-53. Gurten
-LK 1:25 000, Blatt: 1166 Bern
-
-Grenzen:
-Köniz, Kirche; nordwärts der Schwarzenburgstrasse folgend via Weissensteinstrasse - Seftigenstrasse - Bernstrasse entlang nach Kehrsatz Pt. 570. Über
-Pt. 602 entlang der Gurtentälistrasse zur Kirche Köniz.
-
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
+Schutzmassnahmen:
+Kategorie C: Das Gebiet kann für die Hirschjagd gemäss den Angaben der Wirtschafts-, Energie- und Umweltdirektion in den jährlichen Festlegungen für die Jagdperiode geöffnet werden.
+Die übrige Jagd ist verboten.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
 
 49
-
-56. Hurst
-
-Schutzmassnahme:
-Kategorie A: Die Jagd ist verboten.
+27. Längenberg
 
 922.63-A2
 
@@ -1929,30 +1483,446 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-57. Inser Torfstich
-
 Schutzmassnahmen:
-Kategorie C: Die Jagd ist ohne Hunde vom 1. Dezember bis zum 28. Februar
-gestattet.
-Die Jagd auf Vögel ist verboten.
+Alle Zonen (1a, 1b, 1c, 1d, 1e, 1f):
+Kategorie C: Die Jagd auf Hirsche ist gemäss den Angaben der Wirtschafts-,
+Energie- und Umweltdirektion in den jährlichen Festlegungen für
+die Jagdperiode gestattet und kann zonenweise geregelt werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
+Leine zu führen.
 
 51
 
 922.63-A2
 
-59. Kleiner Moossee
-LK 1:25 000, Blätter: 1146 Lyss, 1147 Burgdorf
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+In Kernzone 1a zusätzlich:
 
-Grenzen:
-Moosseedorf Pt. 532; westwärts nach Hofwil Pt. 561. In gleicher Richtung der
-Strasse folgend zur Kreuzung. Über Pt. 548 nordostwärts bis Moospinte Pt. 525.
-Ostwärts der Strasse folgend bis Pt. 525. Südwärts der Strasse entlang nach
-Moosseedorf zu Pt. 532.
+Kategorie C: Die übrige Jagd ist nur vom 10. September bis zum 28. Februar
+gestattet. Ab dem 1. Dezember ist die Jagd mit Hunden verboten.
+In Kernzone 1b, 1c, 1d, 1e und 1f zusätzlich:
+
+Kategorie C: Die übrige Jagd ist nur vom 10. September bis zum 30. November
+gestattet. Ab dem 1. Dezember darf in den Kernzonen 1e und 1f
+nur noch die Ansitzjagd ausgeübt werden. In den Kernzonen 1b,
+1c und 1d ist die Jagd ab dem 1. Dezember verboten.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. Juli nur auf den
+bestehenden und bezeichneten Wegen und Strassen betreten und
+befahren werden.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+In Kernzone 1b zusätzlich:
+
+Kategorie C: Die Jagd auf Murmeltiere und männliche Gämsen ist verboten.
+In Kernzone 1c zusätzlich:
+
+Kategorie F: Das Klettern ist verboten.
+
+52
+28. Latrejenalp
+
+922.63-A2
+
+53
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1a, 1b):
+Kategorie C: Die Jagd ist vom 1. September bis zum 28. Februar gemäss den
+Angaben der Wirtschafts-, Energie- und Umweltdirektion in den
+jährlichen Festlegungen für die Jagdperiode gestattet und kann
+zonenweise geregelt werden. Ab dem 1. Dezember ist die Jagd
+mit Hunden verboten.
+
+54
+
+922.63-A2
+
+Kategorie D: Das Gebiet darf vom 1. März bis zum 31. Juli nur auf den bestehenden Wegen und Strassen betreten und befahren werden. Davon ausgenommen sind Fischereiberechtigte für die Begehung
+des Ufers entlang des Suld-Oberlaufs und Latrejebachs.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli an der Leine zu
+führen.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+55
+29. Lauenen
+
+922.63-A2
+
+56
+
+Schutzmassnahme:
+Kategorie B: Die Jagd auf Wasservögel ist verboten.
+
+922.63-A2
+
+57
+30. Lenk
+
+Schutzmassnahme:
+Kategorie B: Die Jagd auf Wasservögel ist verboten.
+
+922.63-A2
+
+58
+31. Scheibe
+
+922.63-A2
+
+59
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1a, 1b):
+Kategorie C: Die Jagd auf Hirsche ist gemäss den Angaben der Wirtschafts-,
+Energie- und Umweltdirektion in den jährlichen Festlegungen für
+die Jagdperiode gestattet und kann zonenweise geregelt werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
+Leine zu führen.
+
+60
+
+922.63-A2
+
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+In Zone 1a zusätzlich:
+Kategorie C: Die übrige Jagd ist nur vom 10. September bis zum 28. Februar
+gestattet. Ab dem 1. Dezember ist die Jagd mit Hunden verboten.
+In Kernzone 1b zusätzlich:
+Kategorie C: Die übrige Jagd ist nur vom 10. September bis zum 30. November
+gestattet. Ab dem 1. Dezember ist die Jagd verboten.
+Die Jagd auf Murmeltiere und männliche Gämsen ist verboten.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. Juli nur auf den
+bestehenden und bezeichneten Wegen und Strassen betreten und
+befahren werden. Davon ausgenommen sind Fischereiberechtigte
+für die Begehung des Ufers entlang des Morgetenbach
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+
+61
+33. Spiezberg
+
+922.63-A2
+
+62
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1a, 1b):
+Kategorie A: Die Jagd ist verboten.
+In Kernzone 1b zusätzlich:
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+
+63
+
+922.63-A2
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
+
+64
+34. Spiezer Stauweiher
+
+922.63-A2
+
+65
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen und Strassen
+betreten und befahren werden. Davon ausgenommen sind Fischereiberechtigte für die Begehung des Ufers entlang des Stauweihers.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+
+66
+
+922.63-A2
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
+Baden, Wassersport und Boote aller Art sind verboten.
+
+67
+35. Thunersee
+
+922.63-A2
+
+68
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie F: Das Starten und Anlegen mit Drachensegelbrettern und ähnlichen
+Geräten ist im Bereich des Kanderdeltas verboten.
+
+69
+36. Tschärzis-Wispile
+
+922.63-A2
+
+70
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1, 2, 3):
+Kategorie C: Die Jagd auf Hirsche ist nur vom 10. September bis zum 30. November gestattet. Das Gebiet kann zonenweise ganz oder teilweise bereits ab 1. September für die Hirschjagd gemäss den jährlichen Festlegungen der Direktion für Wirtschaft, Energie und Umwelt für die Jagdperiode geöffnet werden.
+
+71
+
+922.63-A2
+
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli im Wald an der
+Leine zu führen.
+Zone 1:
+Kategorie C: Die Jagd auf Gämsen ist nur vom 10. September bis zum 30. September gestattet.
+Zonen 2 und 3:
+Kategorie C: Die Jagd auf männliche Gämsen ist gemäss den Angaben der Direktion für Wirtschaft, Energie und Umwelt in den jährlichen Festlegungen für die Jagdperiode entweder in der Zone 2 oder in der
+Zone 3 gestattet.
+In allen Kernzonen (1b, 1c, 1d, 1e, 1f, 1g, 2b, 3b) zusätzlich:
+Kategorie C: Die Jagd ist vom 1. Dezember bis zum 31. Juli verboten.
+Kategorie D: Das Gebiet darf vom 1. April bis zum 31. Juli nur auf den bestehenden Wegen und Strassen betreten und befahren werden.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+
+72
+37. Aareufer-Kleinhöchstetten-Jaberg
+
+922.63-A2
+
+73
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sowie das Lärmen und
+die Verwendung von lärmerzeugenden Geräten sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
+
+74
+39. Bleichenbachermoos und Sängeli
+
+922.63-A2
+
+75
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen betreten werden. Davon ausgenommen sind Fischereiberechtigte für die Begehung des Ufers entlang der Gewässer.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+
+76
+
+922.63-A2
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+77
+40. Bremgartenwald (Weiher)
+
+Schutzmassnahme:
+Kategorie B: Die Jagd auf Wasservögel ist verboten.
+
+922.63-A2
+
+78
+41. Brüggwald bei Biel
+
+922.63-A2
+
+79
 
 Schutzmassnahme:
 Kategorie A: Die Jagd ist verboten.
 
-52
+922.63-A2
+
+80
+42. Burgäschisee-Chlepfibeerimoos
+
+922.63-A2
+
+81
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen betreten werden.
+Davon ausgenommen ist der Hornusserplatz inklusive Zugang.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+82
+43. Eichholz-Selhofen
+
+922.63-A2
+
+83
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1a, 1b):
+Kategorie A: Die Jagd ist verboten.
+In Kernzone 1b zusätzlich:
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen betreten werden.
+Kategorie E: Hunde sind an der Leine zu führen.
+
+84
+
+922.63-A2
+
+Kategorie F: Freies/wildes Campieren und Biwakieren sowie das Lärmen und
+die Verwendung von lärmerzeugenden Geräten sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
+
+85
+44. Elfenau
+
+Schutzmassnahme:
+Kategorie A: Die Jagd ist verboten.
+
+922.63-A2
+
+86
+45. Enggisteinmoos
+
+Schutzmassnahme:
+Kategorie A: Die Jagd ist verboten.
+
+922.63-A2
+
+87
+46. Erlimoos
+
+922.63-A2
+
+88
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen und Strassen
+betreten und befahren werden. Der Zugang zum Bänkli und Abfallbehälter ist erlaubt.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+
+89
+
+922.63-A2
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+90
+48. Fencherengiessen
+
+922.63-A2
+
+91
+
+922.63-A2
+
+Perimeter: 100m Zone von Uferlinie.
+Schutzmassnahmen:
+Kategorie B: Die Jagd auf Wasservögel ist verboten.
+Kategorie C: Die Jagd ist nur vom 1. Oktober bis zum 28. Februar gestattet.
+
+92
+50. Gerlafingen
+
+Schutzmassnahme:
+Kategorie A: Die Jagd ist verboten.
+
+922.63-A2
+
+93
+51. Gondiswil (Weiher)
+
+Schutzmassnahme:
+Kategorie A: Die Jagd ist verboten.
+
+922.63-A2
+
+94
+52. Gürbe bei Toffen
+
+Schutzmassnahme:
+Kategorie A: Die Jagd ist verboten.
+
+922.63-A2
+
+95
+53. Gurten
+
+922.63-A2
+
+96
+
+Schutzmassnahme:
+Kategorie A: Die Jagd ist verboten.
+
+922.63-A2
+
+97
+56. Hurst
+
+Schutzmassnahme:
+Kategorie A: Die Jagd ist verboten.
+
+922.63-A2
+
+98
+
+922.63-A2
+
+57. Inser Torfstich
+
+Schutzmassnahme:
+Kategorie C: Die Jagd ist ohne Hunde vom 1. Dezember bis zum 28. Februar
+gestattet.
+Die Jagd auf Vögel ist verboten.
+
+99
+59. Moossee
+
+922.63-A2
+
+100
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1a, 1b, 1c):
+Kategorie A: Die Jagd ist verboten.
+In Kernzone 1b und 1c zusätzlich:
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+
+101
+
+922.63-A2
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+In Kernzone 1b zusätzlich:
+Kategorie D: Das Gebiet darf nur auf den bezeichneten Wegen betreten werden.
+
+102
 
 922.63-A2
 
@@ -1962,13 +1932,12 @@ Schutzmassnahmen:
 Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
 Kategorie E: Hunde sind vom 1. April bis zum 31. Juli an der Leine zu führen.
 
-53
-
+103
 62. Lindental
 
 922.63-A2
 
-54
+104
 
 922.63-A2
 
@@ -1976,13 +1945,12 @@ Schutzmassnahmen:
 Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
 Kategorie D: Das Gebiet darf vom 1. Februar bis zum 30. Juni nur auf den bezeichneten Wegen und Strassen betreten und befahren werden.
 
-55
-
+105
 64. Meienriedloch
 
 922.63-A2
 
-56
+106
 
 922.63-A2
 
@@ -1992,34 +1960,31 @@ Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen und Strassen
 betreten und befahren werden.
 Kategorie E: Hunde sind an der Leine zu führen.
 
-57
-
+107
 65. Mörigenbucht
 
 922.63-A2
 
-58
-
-Perimeter: 150 m-Zone von Uferlinie.
+108
 
 922.63-A2
 
-59
-
-922.63-A2
-
+Perimeter: 150m Zone von Uferlinie.
 Schutzmassnahmen:
 Zone 1a:
 Kategorie A: Die Jagd ist verboten.
 Kategorie D: Das Gebiet darf nur auf den bezeichneten Wegen und Strassen
 betreten und befahren werden.
 Kategorie E: Hunde sind an der Leine zu führen.
+
+109
 Zone 1b:
 Kategorie A: Die Jagd ist verboten.
 Kategorie E: Hunde sind an der Leine zu führen.
 
-60
+922.63-A2
 
+110
 66. Nidau
 
 Schutzmassnahme:
@@ -2027,8 +1992,7 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-61
-
+111
 67. Niederwangen (Weiher)
 
 Schutzmassnahme:
@@ -2036,17 +2000,12 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-62
-
+112
 69. Schüpfenfluh
 
 922.63-A2
 
-63
-
-922.63-A2
-
-64
+113
 
 922.63-A2
 
@@ -2055,6 +2014,11 @@ Zonen 1a (Schüpfenfluh West) und 1b (Schüpfenfluh Ost):
 Kategorie C: Die Jagd ist gemäss den jährlichen Festlegungen der Direktion für
 Wirtschaft, Energie und Umwelt für die Jagdperiode gestattet. Soweit die Jagd gestattet ist, darf ab dem 16. November nur noch die
 Ansitzjagd ausgeübt werden.
+
+114
+
+922.63-A2
+
 Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. März nur auf den
 bezeichneten Wegen und Strassen betreten und befahren werden.
 Das Gebiet darf vom 1. April bis zum 30. Juni nur auf den bestehenden Wegen und Strassen betreten und befahren werden.
@@ -2071,8 +2035,7 @@ betreten und befahren werden.
 Kategorie E: Hunde sind an der Leine zu führen.
 Kategorie F: Wintersport und Winterwandern sind verboten.
 
-65
-
+115
 70. Stockgiesse
 
 Schutzmassnahme:
@@ -2080,7 +2043,7 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-66
+116
 
 922.63-A2
 
@@ -2090,22 +2053,27 @@ Schutzmassnahmen:
 Kategorie B: Die Jagd auf Wasservögel ist verboten
 Kategorie C: Die Jagd ist nur vom 1. Oktober bis zum 28. Februar gestattet.
 
-67
+117
+73. Vogelraupfi
 
 922.63-A2
 
-73. Vogelraupfi
-LK 1:25 000, Blatt: 1108 Murgenthal
+118
 
-Grenzen:
-Der gesamte Aarelauf zwischen der Brücke bei Berken und dem Stauwehr Bannwil, einschliesslich dem Naturschutzgebiet mit seiner Insel und dem nördlich anschliessenden Ufergelände.
+922.63-A2
 
-Schutzmassnahme:
-Kategorie C: Die Jagd ist nur vom 1. September bis zum 31. Oktober und nur
-ausserhalb des gleichnamigen Naturschutzgebiets gestattet.
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen betreten werden. Davon ausgenommen sind Fischereiberechtigte für die Begehung des Ufers entlang der Aare.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
 
-68
+119
 
+922.63-A2
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+120
 74. Widi bei Grächwil
 
 Schutzmassnahme:
@@ -2113,8 +2081,7 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-69
-
+121
 76. Zihl bei Château de Thielle
 
 Schutzmassnahme:
@@ -2122,8 +2089,7 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-70
-
+122
 77. Zihl bei St. Johannsen
 
 Schutzmassnahme:
@@ -2131,28 +2097,26 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-71
-
+123
 78. Bévilard
 
 922.63-A2
 
-72
+124
 
 922.63-A2
 
-Perimeter: 100 m-Zone beidseitig der Wasserfläche.
+Perimeter: 100m Zone beidseitig der Wasserfläche.
 Schutzmassnahmen:
 Kategorie B: Die Jagd auf Wasservögel ist verboten.
 Kategorie C: Die Jagd ist nur vom 1. Oktober bis zum 28. Februar gestattet.
 
-73
-
+125
 79. Chasseral
 
 922.63-A2
 
-74
+126
 
 922.63-A2
 
@@ -2163,8 +2127,7 @@ Kategorie E: Hunde sind vom 1. Februar bis zum 30. Juni an der Leine zu führen.
 Kategorie F: Wintersport und Winterwandern ausserhalb der bezeichneten
 Routen sind verboten.
 
-75
-
+127
 80. Chaufours
 
 Schutzmassnahme:
@@ -2173,13 +2136,12 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-76
-
+128
 82. Courtelary (Weiher)
 
 922.63-A2
 
-77
+129
 
 922.63-A2
 
@@ -2190,41 +2152,43 @@ bezeichneten Wegen und Strassen betreten und befahren werden.
 Kategorie E: Hunde sind vom 1. Dezember bis zum 30. Juni an der Leine zu
 führen.
 
-78
-
+130
 83. Etang de la Ronde
 
 922.63-A2
 
-79
+131
 
 922.63-A2
 
-Perimeter: 100 m-Zone um die Wasserfläche.
+Perimeter: 100m Zone um die Wasserfläche.
 Schutzmassnahmen:
 Kategorie B: Die Jagd auf Wasservögel ist verboten.
 Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 30. Juni nur auf den
 bezeichneten Wegen und Strassen betreten und befahren werden.
+
+132
+
+922.63-A2
+
 Kategorie E: Hunde sind vom 1. Dezember bis zum 30. Juni an der Leine zu
 führen.
 
-80
-
+133
 84. La Heutte
 
 922.63-A2
 
-81
+134
 
 922.63-A2
 
-Perimeter: 100 m-Zone beidseitig der Wasserfläche.
+Perimeter: 100m Zone beidseitig der Wasserfläche.
 Schutzmassnahmen:
 Kategorie B: Die Jagd auf Wasservögel ist verboten.
 Kategorie C: Die Jagd ist nur vom 1. Oktober bis zum 28. Februar gestattet.
 
-82
-
+135
 88. Burgseeli
 
 Schutzmassnahme:
@@ -2232,54 +2196,53 @@ Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-83
-
+136
 89. Fräschelsweiher
 
 922.63-A2
 
-84
+137
 
 Schutzmassnahme:
 Kategorie A: Die Jagd ist verboten.
 
 922.63-A2
 
-85
+138
+90. Wengimoos
 
 922.63-A2
 
-90. Wengimoos
-LK 1:25 000, Blatt: 1146 Lyss
+139
 
-Grenzen:
-Das mit Tafeln markierte, gleichnamige Naturschutzgebiet in der Gemeinde
-Wengi.
+922.63-A2
 
 Schutzmassnahmen:
-Kategorie C: Die Jagd ist nur vom 1. Dezember bis zum 28. Februar gestattet.
-Die Jagd auf Vögel ist verboten.
+Kategorie A: Die Jagd ist verboten.
+Kategorie D: Das Gebiet darf nur auf den bestehenden Wegen und Strassen
+betreten und befahren werden.
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
 
-86
-
+140
 92. Täuffelenweiher
 
 922.63-A2
 
-87
+141
 
 Schutzmassnahme:
 Kategorie B: Die Jagd auf Wasservögel ist verboten.
 
 922.63-A2
 
-88
-
+142
 94. Chesselau
 
 922.63-A2
 
-89
+143
 
 922.63-A2
 
@@ -2289,13 +2252,12 @@ Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 30. Juni nur auf den
 bezeichneten Wegen und Strassen betreten und befahren werden.
 Kategorie E: Hunde sind an der Leine zu führen.
 
-90
-
+144
 95. Stude / Ritzele
 
 922.63-A2
 
-91
+145
 
 922.63-A2
 
@@ -2305,17 +2267,12 @@ Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 30. Juni nur auf den
 bezeichneten Wegen und Strassen betreten und befahren werden.
 Kategorie E: Hunde sind vom 1. Februar bis zum 30. Juni an der Leine zu führen.
 
-92
-
+146
 97. Etang de la Noz
 
 922.63-A2
 
-93
-
-922.63-A2
-
-94
+147
 
 922.63-A2
 
@@ -2326,15 +2283,18 @@ geschlossener Schneedecke die Jagd mit Hunden verboten.
 Kategorie D: Das Gebiet darf nur auf den bezeichneten Wegen und Strassen
 betreten und befahren werden.
 Kategorie E: Hunde sind vom 1. Februar bis zum 30. Juni an der Leine zu führen.
+
+148
 Kategorie F: Baden, Wassersport und Boote aller Art sind verboten.
 
-95
+922.63-A2
 
+149
 98. Les Boveresses
 
 922.63-A2
 
-96
+150
 
 922.63-A2
 
@@ -2343,13 +2303,12 @@ Kategorie C: Die Jagd ist gestattet. Vom 1. Dezember bis zum 31. Januar ist bei
 geschlossener Schneedecke die Jagd mit Hunden verboten.
 Kategorie E: Hunde sind vom 1. Februar bis zum 30. Juni an der Leine zu führen.
 
-97
-
+151
 100. Mont Sujet
 
 922.63-A2
 
-98
+152
 
 922.63-A2
 
@@ -2358,17 +2317,12 @@ Kategorie C: Die Jagd ist gestattet. Vom 1. Dezember bis zum 31. Januar ist bei
 geschlossener Schneedecke die Jagd mit Hunden verboten.
 Kategorie E: Hunde sind vom 1. Februar bis zum 30. Juni an der Leine zu führen.
 
-99
-
-101. Amsoldinger- und Uebeschisee Schmittmoos
-
-922.63-A2
-
-100
+153
+101. Amsoldinger- und Uebeschisee / Schmittmoos
 
 922.63-A2
 
-101
+154
 
 922.63-A2
 
@@ -2378,6 +2332,11 @@ Kategorie A: Die Jagd ist verboten.
 Kategorie D: Das Gebiet darf von Zivilpersonen nur auf den Wegen und Strassen gemäss Benutzerordnung des Waffenplatzes Thun betreten
 und befahren werden.
 Kategorie E: Hunde sind an der Leine zu führen.
+
+155
+
+922.63-A2
+
 Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
 Zone 1b:
 Kategorie A: Die Jagd ist verboten.
@@ -2385,3 +2344,237 @@ Kategorie D: Das Gebiet darf nur auf den bezeichneten Wegen und Strassen
 betreten und befahren werden.
 Kategorie E: Hunde sind an der Leine zu führen.
 Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (Modellflugzeuge, Drohnen) ist verboten.
+
+156
+102. Niesen
+
+922.63-A2
+
+157
+
+922.63-A2
+
+Schutzmassnahmen:
+Alle Zonen (1, 2, 3):
+Kategorie C: Die Jagd ist gemäss den Angaben der Wirtschafts-, Energie- und
+Umweltdirektion in den jährlichen Festlegungen für die Jagdperiode gestattet und kann zonenweise geregelt werden. Ab dem 1.
+Dezember ist die Jagd mit Hunden verboten.
+
+158
+
+922.63-A2
+
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli an der Leine zu
+führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+159
+103. Chorb-Turnen
+
+922.63-A2
+
+160
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie C: Die Jagd ist vom 1. Dezember bis zum 28. Februar verboten.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. Juli nur auf den
+bestehenden Wegen und Strassen betreten und befahren werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. Juli an der Leine zu
+führen.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+
+161
+
+922.63-A2
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+162
+104. Arblihore-Sitewald
+
+922.63-A2
+
+163
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie C: Ab dem 1. Dezember darf nur noch die Ansitzjagd ausgeübt werden.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. März nur auf den
+bestehenden Wegen und Strassen betreten und befahren werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. März an der Leine zu
+führen.
+
+164
+
+922.63-A2
+
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+165
+105. Höllersberg
+
+922.63-A2
+
+166
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie C: Ab dem 1. Dezember darf nur noch die Ansitzjagd ausgeübt werden.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. März nur auf den
+bestehenden Wegen und Strassen betreten und befahren werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. März an der Leine zu
+führen.
+
+167
+
+922.63-A2
+
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+168
+106. Blattewald
+
+922.63-A2
+
+169
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie C: Ab dem 1. Dezember darf nur noch die Ansitzjagd ausgeübt werden.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. März nur auf den
+bestehenden Wegen und Strassen betreten und befahren werden.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. März an der Leine zu
+führen.
+
+170
+
+922.63-A2
+
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+171
+107. Nessli
+
+922.63-A2
+
+172
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie C: Ab dem 1. Dezember darf nur noch die Ansitzjagd ausgeübt werden.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. März nur auf den
+bestehenden Wegen und Strassen betreten und befahren werden.
+Davon ausgenommen sind Fischereiberechtigte für die Begehung
+des Ufers des Narrenbachs (Menigbachs).
+
+173
+
+922.63-A2
+
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. März an der Leine zu
+führen.
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+174
+108. Gridwald-Fürsteiniwald-Senggiwald
+
+922.63-A2
+
+175
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie C: Die Jagd ist vom 1. Dezember bis zum 28. Februar verboten.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. März nur auf den
+bestehenden Wegen und Strassen betreten und befahren werden.
+Davon ausgenommen sind Fischereiberechtigte für die Begehung
+des Ufers der Simme und des Goldbachs.
+Kategorie E: Hunde sind vom 1. Dezember bis zum 31. März an der Leine zu
+führen.
+
+176
+
+922.63-A2
+
+Kategorie F: Wintersport und Winterwandern sind ausserhalb der bezeichneten
+Routen verboten.
+Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
+
+177
+109. Aarestau Wynau
+
+922.63-A2
+
+178
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie F: Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten.
+
+179
+111. Golfplatz Limpach
+
+922.63-A2
+
+180
+
+Schutzmassnahmen:
+Kategorie A: Die Jagd ist verboten.
+Kategorie E: Hunde sind an der Leine zu führen.
+
+922.63-A2
+
+181
+112. Heustrich
+
+922.63-A2
+
+182
+
+922.63-A2
+
+Schutzmassnahmen:
+Kategorie C: Die Jagd ist ohne Hunde gemäss den Angaben der Wirtschafts-,
+Energie- und Umweltdirektion in den jährlichen Festlegungen für
+die Jagdperiode gestattet. Ab dem 1. Dezember ist die Jagd verboten.
+Kategorie D: Das Gebiet darf vom 1. Dezember bis zum 31. Juli nur auf den
+bestehenden und bezeichneten Wegen und Strassen betreten und
+befahren werden.
+
+183
+
+922.63-A2
+
+Kategorie E: Hunde sind an der Leine zu führen.
+Kategorie F: Freies/wildes Campieren und Biwakieren sind verboten.
+Der Betrieb von zivilen, unbemannten Luftfahrzeugen (z.B. Drohnen, Modellflugzeuge) ist verboten. Ausgenommen davon sind
+Modellluftfahrzeuge ohne Kamera auf den vorhandenen Modellflugplätzen sowie unmotorisierte Modellflugzeuge.
