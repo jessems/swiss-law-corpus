@@ -1,16 +1,16 @@
 ---
 jurisdiction: "VD"
 number: "419.01.2"
-title: "RÈGLEMENT d'application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES"
+title: "RÈGLEMENT d’application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/241737/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24315"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2014 jusqu'au 31.07.2024 (Actuelle)
-Document généré le : 09.07.2024
+Entrée en vigueur dès le 01.08.2024 (Actuelle)
+Document généré le : 01.08.2024
 
 RÈGLEMENT
 419.01.2
@@ -100,15 +100,15 @@ département et du Conseil d'Etat.
 
 Art. 5
 
-Plan de développement
+Plan de développement 1
 
 1 Chaque haute école élabore un plan de développement quadriennal, qu'elle transmet au département.
 2 Le plan de développement définit :
 
 a.
 
-les objectifs que la haute école se propose d'atteindre durant la période considérée et leurs
-conséquences financières ;
+les objectifs que la haute école propose d'atteindre durant la période considérée et leurs
+conséquences, notamment financières ;
 
 b.
 
@@ -138,6 +138,10 @@ département.
 
 4 La direction tient à jour une liste complète des accords de collaboration signés.
 
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
 2
 
 Art. 7
@@ -159,17 +163,18 @@ gouvernemental et du rectorat de la HES-SO.
 
 Art. 8
 
-Communauté de la haute école
+Communauté de la haute école 1
 
-1 Sont aussi considérés comme membres de la communauté de la haute école :
+1 Les intervenants extérieurs sont aussi considérés comme membres de la communauté de la haute
 
+école.
 a.
 
-les professeurs HES invités ;
+...
 
 b.
 
-les intervenants extérieurs.
+...
 
 Art. 9
 
@@ -197,7 +202,7 @@ mesure des disponibilités. L'autorisation émane de la direction. Elle est limi
 
 Chapitre II
 
-Structure et organes des hautes écoles
+Organes des hautes écoles 1
 
 Section I
 
@@ -217,12 +222,16 @@ a) Commission de sélection
 
 directeur ainsi que de lui donner son avis.
 
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
+3
+
 2 La commission est composée de neuf membres au plus, dont un délégué du conseil représentatif de
 
 la haute école concernée. Elle peut également comprendre des représentants des milieux
 professionnels concernés.
-
-3
 
 Art. 11
 
@@ -232,16 +241,16 @@ b) Désignation du directeur
 
 Art. 12
 
-Evaluation du directeur
+Evaluation du directeur 1
 
-1 Une évaluation de l'activité du directeur par le département a lieu une année avant la fin de son
+1 L'évaluation de l'activité du directeur par le département a lieu une année avant la fin de son mandat.
 
-mandat.
+Les modalités sont fixées dans une directive du département.
 
 Art. 13
 
 Délai d'annonce en cas de renouvellement, de non renouvellement ou de
-démission du directeur
+démission du directeur 1
 
 1 Le directeur informe le Conseil d'Etat, par l'intermédiaire du département, de sa volonté de renouveler
 
@@ -255,20 +264,23 @@ motivant son refus et en l'invitant à lui présenter une nouvelle proposition.
 
 contrat. Dans ce cas, ils passent une convention qui fixe les modalités.
 
-4 Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi[A] porte sur l'engagement du
+4 Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi porte sur l'engagement du
 
-directeur. Il n'est pas exigé pour le renouvellement de l'engagement.
-
-[A] Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
+directeur. Il n'est pas exigé pour un renouvellement de l'engagement ou pour un non renouvellement.
 
 Art. 14
 
 Engagement et renouvellement de l'engagement des autres membres de la
-direction
+direction 1
 
-1 Le directeur propose les autres membres de sa direction au département. Ce dernier formule une
+1 Le directeur propose l'engagement, le renouvellement ou le non renouvellement des autres membres
 
-proposition au Conseil d'Etat.
+de la direction, selon des modalités fixées par le département sous forme de directive. Ce dernier
+formule une proposition au Conseil d'Etat.
+
+1bis Pour les cas de renouvellement ou de non renouvellement, la proposition est soumise au Conseil
+
+d'Etat au plus tard huit mois avant la fin du mandat du titulaire.
 
 2 Si le Conseil d'Etat entend refuser la proposition, il invite le département à lui en présenter une
 
@@ -287,6 +299,9 @@ informe ce dernier au moins six mois avant la fin de son engagement.
 
 avant l'échéance du contrat. Dans ce cas, ils passent une convention qui fixe les modalités. Le
 directeur en est préalablement informé.
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
 
 4
 
@@ -295,8 +310,8 @@ Art. 16
 
 Direction des hautes écoles privées subventionnées
 
-Engagement et renouvellement de l'engagement des directeurs et des autres
-membres de la direction
+Engagement et renouvellement de l'engagement du directeur et des autres
+membres de la direction 1
 
 1 Le premier engagement et le renouvellement de l'engagement du directeur et des autres membres de
 
@@ -306,15 +321,13 @@ la direction se déroulent conformément aux dispositions statutaires de la fond
 
 préalable du département.
 
-3 Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi[A] , porte sur l'engagement du
-
-directeur. Il n'est pas exigé pour le renouvellement de l'engagement.
+Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi, porte sur l'engagement du
+directeur. Il n'est pas exigé pour un renouvellement de l'engagement ou pour un non renouvellement.
+3
 
 4 En cas de démission du directeur en cours de mandat, l'autorité d'engagement en informe le
 
 département.
-
-[A] Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
 
 Sous-section III
 Art. 17
@@ -354,17 +367,21 @@ direction.
 
 Art. 20
 
-Activités accessoires
+Activités accessoires 1
 
-1 Les activités accessoires sont exercées pour un tiers, pour le propre compte et sous la propre
+1 Les activités accessoires du directeur et des autres membres de la direction sont exercées sous leur
 
-responsabilité du directeur et des autres membres de la direction.
+propre responsabilité.
+
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
 
 5
 
 2 L'autorité d'engagement peut interdire au directeur et aux autres membres de la direction l'exercice
 
-d'une activité accessoire notamment si elle est incompatible avec leur fonction.
+d'une activité accessoire si elle est incompatible avec leur fonction.
 
 Art. 21
 
@@ -382,16 +399,16 @@ Section II
 Art. 22
 
 Conseil représentatif de la haute école
-Composition
+Composition 1
 
 1 Les sièges du conseil représentatif, dont le nombre est fixé par le règlement interne de chaque haute
 
-école, sont répartis de la manière suivante :
+école, sont répartis, entre les trois corps désignés aux lettres a à c, de la manière suivante :
 a.
 
-membres du personnel d'enseignement et de recherche : 50%, en veillant à ce que chaque fonction
-présente dans la haute école et éligible selon l'article 27, alinéa 1 LHEV[A] soit équitablement
-représentée ;
+membres du personnel d'enseignement et de recherche : 50 %, en veillant, dans la mesure du
+possible, à ce que chaque fonction présente dans la haute école et éligible selon l'article 27, alinéa 1
+de la loi soit équitablement représentée ;
 
 b.
 
@@ -400,7 +417,6 @@ membres du personnel administratif et technique : 20% ;
 c.
 
 étudiants : 30%.
-[A] Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
 
 Art. 23
 
@@ -410,20 +426,18 @@ Circonscription électorale
 
 Art. 24
 
-Election séparée au sein de chaque groupe
+Élections 1
 
-1 Chacun des groupes admis à disposer de représentants au sein du conseil représentatif forme un
-
-collège électoral distinct.
+1 Chacun des corps mentionnés à l'article 22 forme un collège électoral distinct.
 
 Art. 25
 
-Mode de scrutin
+Mode de scrutin 1
 
-1 Les élections ont lieu selon le système de la majorité simple au sein de chaque groupe, en un tour. En
+1 Les élections ont lieu selon le système de la majorité simple au sein de chaque corps, en un tour. En
 
-cas d'égalité, il est procédé par tirage au sort. Lorsque les candidats sont en nombre égal aux sièges,
-ils peuvent être élus tacitement.
+cas d'égalité, il est procédé au tirage au sort. Lorsque les candidats sont en nombre inférieur ou égal
+aux sièges, ils peuvent être élus tacitement.
 
 Art. 26
 
@@ -433,16 +447,21 @@ Organisation des élections
 
 clôture du scrutin.
 
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
 6
 
 Art. 27
 
-Entrée en fonction
+Entrée en fonction 1
 
 1 Le conseil représentatif se réunit en séance constitutive au plus tard trente jours après la publication
 
 du résultat des élections, sous la présidence du doyen d'âge de ses membres. Il élit son président en
-son sein à la majorité absolue des membres présents.
+son sein à la majorité absolue des membres présents au premier tour et, si un second tour est
+nécessaire, à la majorité relative.
 
 Chapitre III
 Art. 28
@@ -477,7 +496,7 @@ Dispositions générales
 
 Art. 30
 
-Principes
+Principes 1
 
 a) Hautes écoles cantonales
 
@@ -487,26 +506,24 @@ collaboration avec le service en charge du personnel de l'Etat.
 
 2 Une convention conclue entre chaque haute école cantonale et l'Etat, représenté par le service en
 
-charge du personnel et le service en charge des hautes écoles[B] , précise la délégation et la répartition
+charge du personnel et le service en charge des hautes écoles, précise la délégation et la répartition
 des tâches en matière de gestion du personnel dans le but d'assurer le respect de la loi
-du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[C] et ses règlements et
-directives d'application[C] .
-[B] Direction générale de l'enseignement supérieur
-[C] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
-
-(BLV 172.31.1)
+du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers-VD), ses règlements et ses
+directives d'application.
 
 Art. 31
 
-b) Hautes écoles privées subventionnées
+b) Hautes écoles privées subventionnées 1
 
 1 Chaque haute école privée subventionnée gère l'ensemble de son personnel de manière autonome.
-
-7
-
 2 Elle veille à harmoniser les conditions de travail avec celles des hautes écoles cantonales,
 
-notamment quant au temps de travail, au salaire, aux vacances et aux différents types de congé.
+notamment quant au temps de travail, au salaire, aux vacances et aux différents types de congés.
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
+7
 
 Art. 32
 
@@ -549,93 +566,132 @@ Engagement
 
 Art. 35
 
-Principe
+Principe 1
 
-1 Les titres que la loi[A] requiert pour l'engagement en qualité de professeur HES ordinaire, professeur
+1 Les titres que la loi requiert pour l'engagement en qualité de professeur HES ordinaire, professeur HES
 
-HES associé, maître d'enseignement et adjoint scientifique ou artistique sont des conditions
+associé, professeur HES assistant, maître d'enseignement HES, chargé de cours HES, adjoint
+scientifique ou artistique HES et collaborateur scientifique ou artistique HES sont des conditions
 nécessaires mais non suffisantes.
-[A] Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
 
 Art. 36
 
-Expérience professionnelle
+... 1
 
-1 Le maître d'enseignement doit pouvoir attester de deux ans au moins d'expérience professionnelle
+1 ...
 
-dans le domaine enseigné.
+Art. 36a
 
-Art. 37
+Salaire initial 1
 
-Professeur HES invité
+1 Les expériences professionnelles qui peuvent être prises en compte au sens de l'article 44, alinéa 4 de
 
-1 Peut être engagé comme professeur HES invité le professeur d'une autre haute école, appelé à
+la loi sont :
 
-assurer une suppléance dans la haute école ou à y enseigner temporairement.
+1
 
-2 Le contrat d'engagement désigne la prestation à fournir et précise la durée de l'engagement.
+a.
+
+les activités de recherche et de développement, ainsi que les mandats et les prestations de service,
+lorsqu'ils sont en lien avec le terrain professionnel ;
+
+b.
+
+les activités d'enseignement de disciplines académiques.
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
 
 8
 
-3 La direction détermine les conditions d'engagement. Les conditions de résiliation sont celles prévues
+Art. 36b
 
-par la LPers[D] .
+Chargé de cours HES 1
 
-[D] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+1 Les activités d'enseignement des disciplines académiques exercées par le chargé de cours HES
+
+peuvent être comptabilisées comme expérience professionnelle ou artistique.
+
+2 Le maintien de l'activité professionnelle ou artistique en lien avec le domaine d'enseignement est une
+
+condition de la continuation des rapports de travail. En cas de perte d'emploi, le chargé de cours HES
+dispose de deux ans pour retrouver une activité dans le domaine professionnel ou artistique.
+
+Art. 37
+
+Professeur HES invité 1
+
+1 ...
+2 Le contrat d'engagement désigne la prestation à fournir et précise la durée de l'engagement.
+3 La direction détermine les conditions d'engagement.
 
 Art. 38
 
-Intervenants extérieurs
+Intervenants extérieurs 1
 
-1 L'intervenant extérieur est appelée, en raison de ses compétences professionnelles particulières, à
+1 L'intervenant extérieur est appelé, en raison de ses compétences professionnelles particulières, à
 
 fournir une prestation d'enseignement ou de service de manière ponctuelle ou régulière.
 
 2 Le contrat d'engagement désigne la prestation à fournir ainsi que la durée de l'engagement.
 3 La direction détermine les conditions d'engagement. Les conditions de résiliation sont celles prévues
 
-par le Code des obligations[E] .
+par le Code des obligations[B] .
 
-[E] Code des obligations du 30 mars 1911, RS 220
+[B] Code des obligations du 30 mars 1911, RS 220
 
 Art. 39
 
-Taux d'activité
+Taux d'activité 1
 
 a) Principe
 
-1 Le professeur HES ordinaire accomplit en principe l'entier de son activité au sein de la haute école.
+1 Le taux d'activité du professeur HES ordinaire est en principe d'au moins 75%. Les exceptions sont
 
-Des exceptions sont possibles si la personne exerce en parallèle une fonction académique dans une
-institution partenaire.
-2 Le taux d'activité du professeur HES associé est en principe d'au moins 50%.
-3 Le taux d'activité du maître d'enseignement et de l'adjoint scientifique ou artistique est d'au
+réglées à l'article 40 du présent règlement.
 
-moins 20%.
+2 Le taux d'activité du professeur HES associé est d'au moins 50%.
+3 Le taux d'activité du maître d'enseignement HES est d'au moins 20%.
+4 Le taux d'activité minimum du professeur HES assistant correspond à celui prévu pour la fonction
+
+visée.
+
+5 Le taux d'activité du chargé de cours HES est au maximum de 50 %.
 
 Art. 40
 
-b) Réduction temporaire
+b) Exceptions 1
 
-1 Lorsque les besoins de la haute école le permettent, la direction peut accorder une réduction
+1 Lorsque les besoins de la haute école le permettent, la direction peut, notamment pour tenir compte
 
-temporaire du taux d'activité d'un professeur HES ordinaire en dessous de 80%, notamment pour
-pouvoir concilier vie familiale et vie professionnelle. La réduction est soumise aux conditions
-suivantes :
+de la conciliation entre vie familiale et professionnelle :
+
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
+9
+
 a.
 
-la réduction du taux d'activité ne peut conduire à un taux d'activité inférieur à 50% ;
+engager un professeur HES ordinaire à un taux inférieur à 75% ;
 
 b.
 
-la durée de la réduction du taux d'activité ne peut en principe excéder six ans.
+accorder une réduction temporaire ou permanente du taux d'activité du professeur HES ordinaire en
+dessous de 75%.
+
+2 Dans les deux cas prévus à l'alinéa 1, le taux ne peut être inférieur à 50%.
+3 La direction peut également accorder à un professeur HES ordinaire une exception au taux d'activité
+
+fixé à l'article 39, alinéa 1 lorsque celui-ci exerce en parallèle une fonction académique dans une
+institution partenaire.
 
 Sous-section II
 Art. 41
 
 Rétribution et revenus d'activités accessoires
 
-Indemnités
+Indemnités du professeur HES invité et de l'intervenant extérieur 1
 
 1 Le professeur HES invité ainsi que l'intervenant extérieur engagés par une haute école cantonale sont
 
@@ -645,7 +701,13 @@ rétribués sous la forme d'une indemnité selon des barèmes arrêtés par le C
 
 l'intervenant extérieur engagés par une haute école privée subventionnée.
 
-9
+Art. 41a
+
+Indemnités pour charge particulière 1
+
+1 La direction transmet annuellement au département la liste des indemnités pour charge particulière
+
+octroyées selon l'article 51 de la loi.
 
 Art. 42
 
@@ -658,26 +720,37 @@ modalités fixées par la direction, approuvées par le département.
 
 2 Les revenus d'activités accessoires des membres du personnel d'enseignement et de recherche des
 
-hautes écoles privées subventionnées sont soumis aux dispositions du Code des obligations[E] sur le
+hautes écoles privées subventionnées sont soumis aux dispositions du Code des obligations[B] sur le
 contrat de travail.
-[E] Code des obligations du 30 mars 1911, RS 220
+[B] Code des obligations du 30 mars 1911, RS 220
 
 Sous-section III
 Art. 43
 
 Evaluation
 
-Période probatoire
+Période probatoire 1
 
 1 Neuf mois avant le terme de la période probatoire, le professeur HES ordinaire, le professeur HES
 
-associé, le maître d'enseignement ainsi que l'adjoint scientifique ou artistique sont avisés par la
-direction qu'ils doivent lui remettre dans un délai de deux mois, un rapport portant sur leurs activités
-telles que décrites dans le cahier des charges.
+associé, le professeur HES assistant, le maître d'enseignement HES, le chargé de cours HES ainsi que
+l'adjoint scientifique ou artistique HES sont avisés par la direction qu'ils doivent lui remettre dans un
+délai de deux mois, un rapport portant sur leurs activités telles que décrites dans le cahier des charges.
+
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
+10
+
 2 Ce rapport sert à l'évaluation par la direction, laquelle peut déléguer cette tâche au responsable
 
 hiérarchique de la personne concernée. Suite à cette évaluation, la direction peut confirmer
 l'engagement ou y mettre fin.
+
+2bis Pour le professeur HES assistant, l'évaluation au terme de la période probatoire peut être assimilée
+
+à l'évaluation au sens de l'article 44a et conduire à la titularisation dans le poste visé.
 
 3 Les critères précis de l'évaluation sont déterminés par l'autorité d'engagement et communiqués à
 
@@ -705,6 +778,26 @@ l'invite à se déterminer à ce sujet.
 
 l'avance au professeur concerné.
 
+Art. 44a
+
+Évaluation du professeur HES assistant en prétitularisation conditionnelle 1
+
+1 Au terme du neuvième semestre d'enseignement au plus tard, le professeur HES assistant est soumis
+
+à une procédure d'évaluation analogue à celle décrite à l'article 43 du présent règlement.
+
+2 La direction peut conclure à la titularisation ou à la non-titularisation. Si la non-titularisation est
+
+envisagée, la direction en informe la personne concernée et l'invite à se déterminer à ce sujet.
+
+3 En cas de non-titularisation, l'engagement est résilié, moyennant un préavis donné six mois à l'avance
+
+pour la fin de l'année académique.
+
+4 Les critères précis de l'évaluation sont déterminés par l'autorité d'engagement et communiqués à
+
+l'avance à la personne concernée.
+
 Art. 45
 
 Congé scientifique
@@ -713,12 +806,15 @@ Congé scientifique
 
 d'une durée maximale de six mois avec versement intégral de leur traitement, après chaque période
 d'enseignement de six ans.
-
-10
-
 2 Le congé doit faire l'objet d'une demande motivée adressée à l'autorité d'engagement indiquant les
 
 activités prévues pendant le congé.
+
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
+11
 
 3 L'autorité d'engagement tient compte, pour fixer la durée du congé, de la pertinence et de l'ampleur du
 
@@ -739,12 +835,12 @@ Admission
 
 Art. 47
 
-Immatriculation
+Immatriculation 1
 
 1 L'immatriculation d'un étudiant à la HES-SO fait l'objet d'une décision de la haute école dans laquelle il
 
 souhaite suivre sa formation. Elle intervient au terme de la procédure d'admission et est effective au
-jour de la rentrée académique
+jour de la rentrée académique.
 
 Art. 48
 
@@ -767,11 +863,33 @@ Credit and Accumulation Transfer System).
 
 Art. 50
 
-Sanctions disciplinaires
+Procédure disciplinaire 1
 
-1 Les sanctions disciplinaires prises à l'encontre des étudiants, des auditeurs et des participants à la
+1 La direction peut, d'office ou sur dénonciation, ouvrir une enquête disciplinaire à l'encontre d'un
 
-formation continue sont notifiées par écrit avec indication des motifs, de la voie et du délai de recours.
+étudiant, pour tout agissement passible de sanctions disciplinaires au sens de l'article 60 de la loi.
+2 La direction instruit l'enquête disciplinaire ou en charge une entité externe.
+3 L'étudiant est entendu sur les faits qui lui sont reprochés.
+4 La sanction disciplinaire prononcée par la direction est notifiée par écrit avec indication des motifs,
+
+de la voie et du délai de réclamation.
+
+5 Lorsque la bonne marche de la haute école l'exige, la direction peut, après avoir entendu l'étudiant,
+
+prononcer des mesures provisionnelles pouvant aller jusqu'à l'exclusion temporaire durant la durée de
+la procédure disciplinaire.
+6 En cas de péril en la demeure, des mesures provisionnelles urgentes peuvent être ordonnées sans
+
+audition préalable de l'étudiant.
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
+12
+
+7 Cette procédure s'applique par analogie aux auditeurs et aux participants à la formation continue
+
+ainsi qu'aux étudiants des cours préparatoires aux études HES.
 
 Art. 51
 
@@ -790,8 +908,6 @@ Cours suivis par les auditeurs
 école. Ils ne sont pas soumis aux procédures d'évaluation et n'obtiennent pas de crédits ECTS.
 2 Les auditeurs sont soumis aux taxes prévues par les hautes écoles.
 
-11
-
 Chapitre VI
 Art. 53
 
@@ -803,6 +919,27 @@ Disposition transitoire
 
 LHEV, les articles 43, 44, alinéa 2, 45 à 55 et 57 du règlement du 4 décembre 2003 sur la Haute école
 vaudoise restent applicables.
+
+Art. 53a
+
+Dispositions transitoires de la modification du 3 juillet 2024 1
+
+1 Les membres du personnel des hautes écoles engagés avant l'entrée en vigueur des modifications du
+
+3 juillet 2024 restent soumis aux anciennes exigences requises à l'engagement.
+
+2 Les taux d'activité minimum prévus à l'article 39 s'appliquent aux engagements et renouvellements
+
+postérieurs à l'entrée en vigueur des modifications du 3 juillet 2024.
+
+3 Un professeur HES ordinaire engagé sur la base du taux minimal de 80% avant l'entrée en vigueur des
+
+modifications du 3 juillet 2024 peut demander une réduction de son taux à 75%.
+
+4 Les procédures disciplinaires en cours devant les directions des hautes écoles lors de l'entrée en
+
+vigueur des modifications du 3 juillet 2024 se poursuivent selon le nouveau droit. Les actes de
+procédure ordonnés ou accomplis avant cette entrée en vigueur conservent leur validité.
 
 Art. 54
 
@@ -821,4 +958,8 @@ Mise en vigueur
 règlement qui entre en vigueur le 1er janvier 2014, à l'exception des articles 30 à 45, dont l'entrée en
 vigueur sera fixée ultérieurement.
 
-12
+1
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 01.08.2024
+
+13
