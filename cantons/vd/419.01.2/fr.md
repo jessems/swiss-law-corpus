@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VD"
 number: "419.01.2"
-title: "RÈGLEMENT d'application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES"
+title: "RÈGLEMENT d’application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e5c812af-c95b-4bb9-b1b0-b001e35bd21b/html"
+version: "2024-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ce45a8b9-1edc-44bc-b753-a262bc92d2d9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24315"
 format: "portal-html"
 ---
@@ -65,7 +65,7 @@ arrête
 
 <sup>2</sup> Le plan de développement définit :
 
-- a. les objectifs que la haute école se propose d'atteindre durant la période considérée et leurs conséquences financières ;
+- a. les objectifs que la haute école propose d'atteindre durant la période considérée et leurs conséquences, notamment financières ;
 - b. les indicateurs d'atteinte de ces objectifs ;
 
 <sup>3</sup> Le conseil professionnel se prononce sur le projet de plan de développement.
@@ -94,10 +94,10 @@ arrête
 
 ###### Art. 8 Communauté de la haute école[^3]
 
-<sup>1</sup> Sont aussi considérés comme membres de la communauté de la haute école :
+<sup>1</sup> Les intervenants extérieurs sont aussi considérés comme membres de la communauté de la haute école.
 
-- a. les professeurs HES invités ;
-- b. les intervenants extérieurs.
+- a. ...
+- b. ...
 
 ###### Art. 9 Associations
 
@@ -109,7 +109,7 @@ arrête
 
 <sup>2</sup> Les associations ont la possibilité de tenir des assemblées dans les locaux de la haute école dans la mesure des disponibilités. L'autorisation émane de la direction. Elle est limitée dans le temps et peut être renouvelée.
 
-# Chapitre II Structure et organes des hautes écoles[^4]
+# Chapitre II Organes des hautes écoles[^4]
 
 ## Section I Direction
 
@@ -127,7 +127,7 @@ arrête
 
 ###### Art. 12 Evaluation du directeur[^5]
 
-<sup>1</sup> Une évaluation de l'activité du directeur par le département a lieu une année avant la fin de son mandat.
+<sup>1</sup> L'évaluation de l'activité du directeur par le département a lieu une année avant la fin de son mandat. Les modalités sont fixées dans une directive du département.
 
 ###### Art. 13 Délai d'annonce en cas de renouvellement, de non renouvellement ou de démission du directeur[^6]
 
@@ -137,11 +137,13 @@ arrête
 
 <sup>3</sup> Le Conseil d'Etat et le directeur peuvent convenir d'une fin des rapports de travail avant l'échéance du contrat. Dans ce cas, ils passent une convention qui fixe les modalités.
 
-<sup>4</sup> Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi[^1] porte sur l'engagement du directeur. Il n'est pas exigé pour le renouvellement de l'engagement.
+<sup>4</sup> Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi porte sur l'engagement du directeur. Il n'est pas exigé pour un renouvellement de l'engagement ou pour un non renouvellement.
 
 ###### Art. 14 Engagement et renouvellement de l'engagement des autres membres de la direction[^7]
 
-<sup>1</sup> Le directeur propose les autres membres de sa direction au département. Ce dernier formule une proposition au Conseil d'Etat.
+<sup>1</sup> Le directeur propose l'engagement, le renouvellement ou le non renouvellement des autres membres de la direction, selon des modalités fixées par le département sous forme de directive. Ce dernier formule une proposition au Conseil d'Etat.
+
+<sup>1bis</sup> Pour les cas de renouvellement ou de non renouvellement, la proposition est soumise au Conseil d'Etat au plus tard huit mois avant la fin du mandat du titulaire.
 
 <sup>2</sup> Si le Conseil d'Etat entend refuser la proposition, il invite le département à lui en présenter une nouvelle.
 
@@ -153,13 +155,13 @@ arrête
 
 ### Sous-section II Direction des hautes écoles privées subventionnées
 
-###### Art. 16 Engagement et renouvellement de l'engagement des directeurs et des autres membres de la direction[^8]
+###### Art. 16 Engagement et renouvellement de l'engagement du directeur et des autres membres de la direction[^8]
 
 <sup>1</sup> Le premier engagement et le renouvellement de l'engagement du directeur et des autres membres de la direction se déroulent conformément aux dispositions statutaires de la fondation.
 
 <sup>2</sup> Le premier engagement et le renouvellement de l'engagement du directeur sont soumis à l'accord préalable du département.
 
-<sup>3</sup> Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi[^1] , porte sur l'engagement du directeur. Il n'est pas exigé pour le renouvellement de l'engagement.
+<sup>3</sup> Le préavis de la HES-SO, mentionné à l'article 22, alinéa 3 de la loi, porte sur l'engagement du directeur. Il n'est pas exigé pour un renouvellement de l'engagement ou pour un non renouvellement.
 
 <sup>4</sup> En cas de démission du directeur en cours de mandat, l'autorité d'engagement en informe le département.
 
@@ -185,9 +187,9 @@ arrête
 
 ###### Art. 20 Activités accessoires[^9]
 
-<sup>1</sup> Les activités accessoires sont exercées pour un tiers, pour le propre compte et sous la propre responsabilité du directeur et des autres membres de la direction.
+<sup>1</sup> Les activités accessoires du directeur et des autres membres de la direction sont exercées sous leur propre responsabilité.
 
-<sup>2</sup> L'autorité d'engagement peut interdire au directeur et aux autres membres de la direction l'exercice d'une activité accessoire notamment si elle est incompatible avec leur fonction.
+<sup>2</sup> L'autorité d'engagement peut interdire au directeur et aux autres membres de la direction l'exercice d'une activité accessoire si elle est incompatible avec leur fonction.
 
 ###### Art. 21 Modalités de rétrocession
 
@@ -199,9 +201,9 @@ arrête
 
 ###### Art. 22 Composition[^10]
 
-<sup>1</sup> Les sièges du conseil représentatif, dont le nombre est fixé par le règlement interne de chaque haute école, sont répartis de la manière suivante :
+<sup>1</sup> Les sièges du conseil représentatif, dont le nombre est fixé par le règlement interne de chaque haute école, sont répartis, entre les trois corps désignés aux lettres a à c, de la manière suivante :
 
-- a. membres du personnel d'enseignement et de recherche : 50%, en veillant à ce que chaque fonction présente dans la haute école et éligible selon l'article 27, alinéa 1 LHEV[^1] soit équitablement représentée ;
+- a. membres du personnel d'enseignement et de recherche : 50 %, en veillant, dans la mesure du possible, à ce que chaque fonction présente dans la haute école et éligible selon l'article 27, alinéa 1 de la loi soit équitablement représentée ;
 - b. membres du personnel administratif et technique : 20% ;
 - c. étudiants : 30%.
 
@@ -209,13 +211,13 @@ arrête
 
 <sup>1</sup> Chaque haute école forme une circonscription électorale.
 
-###### Art. 24 Election séparée au sein de chaque groupe[^11]
+###### Art. 24 Élections[^11]
 
-<sup>1</sup> Chacun des groupes admis à disposer de représentants au sein du conseil représentatif forme un collège électoral distinct.
+<sup>1</sup> Chacun des corps mentionnés à l'article 22 forme un collège électoral distinct.
 
 ###### Art. 25 Mode de scrutin[^12]
 
-<sup>1</sup> Les élections ont lieu selon le système de la majorité simple au sein de chaque groupe, en un tour. En cas d'égalité, il est procédé par tirage au sort. Lorsque les candidats sont en nombre égal aux sièges, ils peuvent être élus tacitement.
+<sup>1</sup> Les élections ont lieu selon le système de la majorité simple au sein de chaque corps, en un tour. En cas d'égalité, il est procédé au tirage au sort. Lorsque les candidats sont en nombre inférieur ou égal aux sièges, ils peuvent être élus tacitement.
 
 ###### Art. 26 Organisation des élections
 
@@ -223,7 +225,7 @@ arrête
 
 ###### Art. 27 Entrée en fonction[^13]
 
-<sup>1</sup> Le conseil représentatif se réunit en séance constitutive au plus tard trente jours après la publication du résultat des élections, sous la présidence du doyen d'âge de ses membres. Il élit son président en son sein à la majorité absolue des membres présents.
+<sup>1</sup> Le conseil représentatif se réunit en séance constitutive au plus tard trente jours après la publication du résultat des élections, sous la présidence du doyen d'âge de ses membres. Il élit son président en son sein à la majorité absolue des membres présents au premier tour et, si un second tour est nécessaire, à la majorité relative.
 
 # Chapitre III Conseil professionnel
 
@@ -251,13 +253,13 @@ arrête
 
 <sup>1</sup> Chaque haute école cantonale gère de manière autonome l'ensemble de son personnel en collaboration avec le service en charge du personnel de l'Etat.
 
-<sup>2</sup> Une convention conclue entre chaque haute école cantonale et l'Etat, représenté par le service en charge du personnel et le service en charge des hautes écoles[^15] , précise la délégation et la répartition des tâches en matière de gestion du personnel dans le but d'assurer le respect de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^16] et ses règlements et directives d'application[^16] .
+<sup>2</sup> Une convention conclue entre chaque haute école cantonale et l'Etat, représenté par le service en charge du personnel et le service en charge des hautes écoles, précise la délégation et la répartition des tâches en matière de gestion du personnel dans le but d'assurer le respect de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers-VD), ses règlements et ses directives d'application.
 
-###### Art. 31 b) Hautes écoles privées subventionnées[^17]
+###### Art. 31 b) Hautes écoles privées subventionnées[^15]
 
 <sup>1</sup> Chaque haute école privée subventionnée gère l'ensemble de son personnel de manière autonome.
 
-<sup>2</sup> Elle veille à harmoniser les conditions de travail avec celles des hautes écoles cantonales, notamment quant au temps de travail, au salaire, aux vacances et aux différents types de congé.
+<sup>2</sup> Elle veille à harmoniser les conditions de travail avec celles des hautes écoles cantonales, notamment quant au temps de travail, au salaire, aux vacances et aux différents types de congés.
 
 ###### Art. 32 Cahier des charges
 
@@ -281,66 +283,93 @@ arrête
 
 ### Sous-section I Engagement
 
-###### Art. 35 Principe[^18]
+###### Art. 35 Principe[^16]
 
-<sup>1</sup> Les titres que la loi[^1] requiert pour l'engagement en qualité de professeur HES ordinaire, professeur HES associé, maître d'enseignement et adjoint scientifique ou artistique sont des conditions nécessaires mais non suffisantes.
+<sup>1</sup> Les titres que la loi requiert pour l'engagement en qualité de professeur HES ordinaire, professeur HES associé, professeur HES assistant, maître d'enseignement HES, chargé de cours HES, adjoint scientifique ou artistique HES et collaborateur scientifique ou artistique HES sont des conditions nécessaires mais non suffisantes.
 
-###### Art. 36 Expérience professionnelle[^19]
+###### Art. 36 ...[^17]
 
-<sup>1</sup> Le maître d'enseignement doit pouvoir attester de deux ans au moins d'expérience professionnelle dans le domaine enseigné.
+<sup>1</sup> ...
+
+###### Art. 36a Salaire initial[^18]
+
+<sup>1</sup> Les expériences professionnelles qui peuvent être prises en compte au sens de l'article 44, alinéa 4 de la loi sont :
+
+- a. les activités de recherche et de développement, ainsi que les mandats et les prestations de service, lorsqu'ils sont en lien avec le terrain professionnel ;
+- b. les activités d'enseignement de disciplines académiques.
+
+###### Art. 36b Chargé de cours HES[^19]
+
+<sup>1</sup> Les activités d'enseignement des disciplines académiques exercées par le chargé de cours HES peuvent être comptabilisées comme expérience professionnelle ou artistique.
+
+<sup>2</sup> Le maintien de l'activité professionnelle ou artistique en lien avec le domaine d'enseignement est une condition de la continuation des rapports de travail. En cas de perte d'emploi, le chargé de cours HES dispose de deux ans pour retrouver une activité dans le domaine professionnel ou artistique.
 
 ###### Art. 37 Professeur HES invité[^20]
 
-<sup>1</sup> Peut être engagé comme professeur HES invité le professeur d'une autre haute école, appelé à assurer une suppléance dans la haute école ou à y enseigner temporairement.
+<sup>1</sup> ...
 
 <sup>2</sup> Le contrat d'engagement désigne la prestation à fournir et précise la durée de l'engagement.
 
-<sup>3</sup> La direction détermine les conditions d'engagement. Les conditions de résiliation sont celles prévues par la LPers[^21] .
+<sup>3</sup> La direction détermine les conditions d'engagement.
 
-###### Art. 38 Intervenants extérieurs[^22]
+###### Art. 38 Intervenants extérieurs[^21]
 
-<sup>1</sup> L'intervenant extérieur est appelée, en raison de ses compétences professionnelles particulières, à fournir une prestation d'enseignement ou de service de manière ponctuelle ou régulière.
+<sup>1</sup> L'intervenant extérieur est appelé, en raison de ses compétences professionnelles particulières, à fournir une prestation d'enseignement ou de service de manière ponctuelle ou régulière.
 
 <sup>2</sup> Le contrat d'engagement désigne la prestation à fournir ainsi que la durée de l'engagement.
 
-<sup>3</sup> La direction détermine les conditions d'engagement. Les conditions de résiliation sont celles prévues par le Code des obligations[^23] .
+<sup>3</sup> La direction détermine les conditions d'engagement. Les conditions de résiliation sont celles prévues par le Code des obligations[^22] .
 
-###### Art. 39 Taux d'activité[^24] – a) Principe
+###### Art. 39 Taux d'activité[^23] – a) Principe
 
-<sup>1</sup> Le professeur HES ordinaire accomplit en principe l'entier de son activité au sein de la haute école. Des exceptions sont possibles si la personne exerce en parallèle une fonction académique dans une institution partenaire.
+<sup>1</sup> Le taux d'activité du professeur HES ordinaire est en principe d'au moins 75%. Les exceptions sont réglées à l'article 40 du présent règlement.
 
-<sup>2</sup> Le taux d'activité du professeur HES associé est en principe d'au moins 50%.
+<sup>2</sup> Le taux d'activité du professeur HES associé est d'au moins 50%.
 
-<sup>3</sup> Le taux d'activité du maître d'enseignement et de l'adjoint scientifique ou artistique est d'au moins 20%.
+<sup>3</sup> Le taux d'activité du maître d'enseignement HES est d'au moins 20%.
 
-###### Art. 40 b) Réduction temporaire[^25]
+<sup>4</sup> Le taux d'activité minimum du professeur HES assistant correspond à celui prévu pour la fonction visée.
 
-<sup>1</sup> Lorsque les besoins de la haute école le permettent, la direction peut accorder une réduction temporaire du taux d'activité d'un professeur HES ordinaire en dessous de 80%, notamment pour pouvoir concilier vie familiale et vie professionnelle. La réduction est soumise aux conditions suivantes :
+<sup>5</sup> Le taux d'activité du chargé de cours HES est au maximum de 50 %.
 
-- a. la réduction du taux d'activité ne peut conduire à un taux d'activité inférieur à 50% ;
-- b. la durée de la réduction du taux d'activité ne peut en principe excéder six ans.
+###### Art. 40 b) Exceptions[^24]
+
+<sup>1</sup> Lorsque les besoins de la haute école le permettent, la direction peut, notamment pour tenir compte de la conciliation entre vie familiale et professionnelle :
+
+- a. engager un professeur HES ordinaire à un taux inférieur à 75% ;
+- b. accorder une réduction temporaire ou permanente du taux d'activité du professeur HES ordinaire en dessous de 75%.
+
+<sup>2</sup> Dans les deux cas prévus à l'alinéa 1, le taux ne peut être inférieur à 50%.
+
+<sup>3</sup> La direction peut également accorder à un professeur HES ordinaire une exception au taux d'activité fixé à l'article 39, alinéa 1 lorsque celui-ci exerce en parallèle une fonction académique dans une institution partenaire.
 
 ### Sous-section II Rétribution et revenus d'activités accessoires
 
-###### Art. 41 Indemnités[^26]
+###### Art. 41 Indemnités du professeur HES invité et de l'intervenant extérieur[^25]
 
 <sup>1</sup> Le professeur HES invité ainsi que l'intervenant extérieur engagés par une haute école cantonale sont rétribués sous la forme d'une indemnité selon des barèmes arrêtés par le Conseil d'Etat.
 
 <sup>2</sup> Ces barèmes s'appliquent par analogie aux indemnités versées au professeur HES invité ainsi qu'à l'intervenant extérieur engagés par une haute école privée subventionnée.
 
+###### Art. 41a Indemnités pour charge particulière[^26]
+
+<sup>1</sup> La direction transmet annuellement au département la liste des indemnités pour charge particulière octroyées selon l'article 51 de la loi.
+
 ###### Art. 42 Modalités de rétrocession des revenus d'activités accessoires
 
 <sup>1</sup> Au sein des hautes écoles cantonales, les revenus d'activités accessoires autorisées qui présentent un lien avec l'activité principale exercée pour la haute école sont soumis à rétrocession, selon des modalités fixées par la direction, approuvées par le département.
 
-<sup>2</sup> Les revenus d'activités accessoires des membres du personnel d'enseignement et de recherche des hautes écoles privées subventionnées sont soumis aux dispositions du Code des obligations[^23] sur le contrat de travail.
+<sup>2</sup> Les revenus d'activités accessoires des membres du personnel d'enseignement et de recherche des hautes écoles privées subventionnées sont soumis aux dispositions du Code des obligations[^22] sur le contrat de travail.
 
 ### Sous-section III Evaluation
 
 ###### Art. 43 Période probatoire[^27]
 
-<sup>1</sup> Neuf mois avant le terme de la période probatoire, le professeur HES ordinaire, le professeur HES associé, le maître d'enseignement ainsi que l'adjoint scientifique ou artistique sont avisés par la direction qu'ils doivent lui remettre dans un délai de deux mois, un rapport portant sur leurs activités telles que décrites dans le cahier des charges.
+<sup>1</sup> Neuf mois avant le terme de la période probatoire, le professeur HES ordinaire, le professeur HES associé, le professeur HES assistant, le maître d'enseignement HES, le chargé de cours HES ainsi que l'adjoint scientifique ou artistique HES sont avisés par la direction qu'ils doivent lui remettre dans un délai de deux mois, un rapport portant sur leurs activités telles que décrites dans le cahier des charges.
 
 <sup>2</sup> Ce rapport sert à l'évaluation par la direction, laquelle peut déléguer cette tâche au responsable hiérarchique de la personne concernée. Suite à cette évaluation, la direction peut confirmer l'engagement ou y mettre fin.
+
+<sup>2bis</sup> Pour le professeur HES assistant, l'évaluation au terme de la période probatoire peut être assimilée à l'évaluation au sens de l'article 44a et conduire à la titularisation dans le poste visé.
 
 <sup>3</sup> Les critères précis de l'évaluation sont déterminés par l'autorité d'engagement et communiqués à l'avance à la personne concernée.
 
@@ -355,6 +384,16 @@ arrête
 <sup>3</sup> Si elle envisage de ne pas renouveler l'engagement, la direction en informe la personne concernée et l'invite à se déterminer à ce sujet.
 
 <sup>4</sup> Les critères précis de l'évaluation sont déterminés par l'autorité d'engagement et communiqués à l'avance au professeur concerné.
+
+###### Art. 44a Évaluation du professeur HES assistant en prétitularisation conditionnelle[^28]
+
+<sup>1</sup> Au terme du neuvième semestre d'enseignement au plus tard, le professeur HES assistant est soumis à une procédure d'évaluation analogue à celle décrite à l'article 43 du présent règlement.
+
+<sup>2</sup> La direction peut conclure à la titularisation ou à la non-titularisation. Si la non-titularisation est envisagée, la direction en informe la personne concernée et l'invite à se déterminer à ce sujet.
+
+<sup>3</sup> En cas de non-titularisation, l'engagement est résilié, moyennant un préavis donné six mois à l'avance pour la fin de l'année académique.
+
+<sup>4</sup> Les critères précis de l'évaluation sont déterminés par l'autorité d'engagement et communiqués à l'avance à la personne concernée.
 
 ###### Art. 45 Congé scientifique
 
@@ -372,9 +411,9 @@ arrête
 
 <sup>1</sup> L'admission d'un étudiant dans une filière d'études fait l'objet d'une décision de la haute école.
 
-###### Art. 47 Immatriculation[^28]
+###### Art. 47 Immatriculation[^29]
 
-<sup>1</sup> L'immatriculation d'un étudiant à la HES-SO fait l'objet d'une décision de la haute école dans laquelle il souhaite suivre sa formation. Elle intervient au terme de la procédure d'admission et est effective au jour de la rentrée académique
+<sup>1</sup> L'immatriculation d'un étudiant à la HES-SO fait l'objet d'une décision de la haute école dans laquelle il souhaite suivre sa formation. Elle intervient au terme de la procédure d'admission et est effective au jour de la rentrée académique.
 
 ###### Art. 48 Année académique
 
@@ -386,9 +425,21 @@ arrête
 
 <sup>2</sup> Les études sont organisées selon un système modulaire avec attribution de crédits ECTS (European Credit and Accumulation Transfer System).
 
-###### Art. 50 Sanctions disciplinaires[^29]
+###### Art. 50 Procédure disciplinaire[^30]
 
-<sup>1</sup> Les sanctions disciplinaires prises à l'encontre des étudiants, des auditeurs et des participants à la formation continue sont notifiées par écrit avec indication des motifs, de la voie et du délai de recours.
+<sup>1</sup> La direction peut, d'office ou sur dénonciation, ouvrir une enquête disciplinaire à l'encontre d'un étudiant, pour tout agissement passible de sanctions disciplinaires au sens de l'article 60 de la loi.
+
+<sup>2</sup> La direction instruit l'enquête disciplinaire ou en charge une entité externe.
+
+<sup>3</sup> L'étudiant est entendu sur les faits qui lui sont reprochés.
+
+<sup>4</sup> La sanction disciplinaire prononcée par la direction est notifiée par écrit avec indication des motifs, de la voie et du délai de réclamation.
+
+<sup>5</sup> Lorsque la bonne marche de la haute école l'exige, la direction peut, après avoir entendu l'étudiant, prononcer des mesures provisionnelles pouvant aller jusqu'à l'exclusion temporaire durant la durée de la procédure disciplinaire.
+
+<sup>6</sup> En cas de péril en la demeure, des mesures provisionnelles urgentes peuvent être ordonnées sans audition préalable de l'étudiant.
+
+<sup>7</sup> Cette procédure s'applique par analogie aux auditeurs et aux participants à la formation continue ainsi qu'aux étudiants des cours préparatoires aux études HES.
 
 ###### Art. 51 Taxes
 
@@ -406,6 +457,16 @@ arrête
 
 <sup>1</sup> Jusqu'à la mise en place des nouvelles fonctions d'enseignement et de recherche définies par la LHEV, les articles 43, 44, alinéa 2, 45 à 55 et 57 du règlement du 4 décembre 2003 sur la Haute école vaudoise restent applicables.
 
+###### Art. 53a Dispositions transitoires de la modification du 3 juillet 2024[^31]
+
+<sup>1</sup> Les membres du personnel des hautes écoles engagés avant l'entrée en vigueur des modifications du 3 juillet 2024 restent soumis aux anciennes exigences requises à l'engagement.
+
+<sup>2</sup> Les taux d'activité minimum prévus à l'article 39 s'appliquent aux engagements et renouvellements postérieurs à l'entrée en vigueur des modifications du 3 juillet 2024.
+
+<sup>3</sup> Un professeur HES ordinaire engagé sur la base du taux minimal de 80% avant l'entrée en vigueur des modifications du 3 juillet 2024 peut demander une réduction de son taux à 75%.
+
+<sup>4</sup> Les procédures disciplinaires en cours devant les directions des hautes écoles lors de l'entrée en vigueur des modifications du 3 juillet 2024 se poursuivent selon le nouveau droit. Les actes de procédure ordonnés ou accomplis avant cette entrée en vigueur conservent leur validité.
+
 ###### Art. 54 Abrogation
 
 <sup>1</sup> Le règlement du 4 décembre 2003 sur la Haute école vaudoise est abrogé, sous réserve de l'article 53 du présent règlement.
@@ -415,31 +476,36 @@ arrête
 <sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2014, à l'exception des articles 30 à 45, dont l'entrée en vigueur sera fixée ultérieurement.
 
 [^1]: Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
-[^2]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 2, a; entrée en vigueur au 01.08.2024; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^3]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Abrogation Al. 1, a-b; entrée en vigueur au 01.08.2024; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
+[^2]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 2, a; entrée en vigueur au 01.08.2024)
+[^3]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Abrogation Al. 1, a-b; entrée en vigueur au 01.08.2024)
 [^4]: Historique: Modif. 1 du 03.07.2024 (Modification ; entrée en vigueur au 01.08.2024)
-[^5]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^6]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 4; entrée en vigueur au 01.08.2024; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^7]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^8]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 3; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^9]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 1-2; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^10]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Modification Al. 1, a; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^11]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^12]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^13]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^14]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 2; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^15]: Direction générale de l'enseignement supérieur
-[^16]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^17]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 2; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^18]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^19]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Abrogation tArt; entrée en vigueur au 01.08.2024; Abrogation Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^20]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Abrogation Al. 1; entrée en vigueur au 01.08.2024; Modification Al. 3; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^21]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^22]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^23]: Code des obligations du 30 mars 1911, RS 220
-[^24]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Modification Al. 1-3; entrée en vigueur au 01.08.2024; Introduction Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^25]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Modification Al. 1, a-b; entrée en vigueur au 01.08.2024; Introduction Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^26]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Modification tArt; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^27]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^28]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Art. 50, Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^29]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.08.2024; Introduction Art. 36a; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024; Introduction Art. 39, Al. 4-5; entrée en vigueur au 01.08.2024; Introduction Art. 40, Al. 2-3; entrée en vigueur au 01.08.2024; Introduction Art. 41a; entrée en vigueur au 01.08.2024; Introduction Art. 43, Al. 2bis; entrée en vigueur au 01.08.2024; Introduction Art. 44a; entrée en vigueur au 01.08.2024; Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2-7; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
+[^5]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^6]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 4; entrée en vigueur au 01.08.2024)
+[^7]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 1bis; entrée en vigueur au 01.08.2024)
+[^8]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 3; entrée en vigueur au 01.08.2024)
+[^9]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1-2; entrée en vigueur au 01.08.2024)
+[^10]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Modification Al. 1, a; entrée en vigueur au 01.08.2024)
+[^11]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^12]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^13]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^14]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 2; entrée en vigueur au 01.08.2024)
+[^15]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 2; entrée en vigueur au 01.08.2024)
+[^16]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^17]: Historique: Modif. 1 du 03.07.2024 (Abrogation tArt; entrée en vigueur au 01.08.2024; Abrogation Al. 1; entrée en vigueur au 01.08.2024)
+[^18]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 36a; entrée en vigueur au 01.08.2024)
+[^19]: Historique: Modif. 1 du 03.07.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-2; entrée en vigueur au 01.08.2024; Introduction Art. 36b; entrée en vigueur au 01.08.2024)
+[^20]: Historique: Modif. 1 du 03.07.2024 (Abrogation Al. 1; entrée en vigueur au 01.08.2024; Modification Al. 3; entrée en vigueur au 01.08.2024)
+[^21]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^22]: Code des obligations du 30 mars 1911, RS 220
+[^23]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1-3; entrée en vigueur au 01.08.2024; Introduction Al. 4-5; entrée en vigueur au 01.08.2024)
+[^24]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Modification Al. 1, a-b; entrée en vigueur au 01.08.2024; Introduction Al. 2-3; entrée en vigueur au 01.08.2024)
+[^25]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024)
+[^26]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 41a; entrée en vigueur au 01.08.2024)
+[^27]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2bis; entrée en vigueur au 01.08.2024)
+[^28]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 44a; entrée en vigueur au 01.08.2024)
+[^29]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^30]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2-7; entrée en vigueur au 01.08.2024)
+[^31]: Historique: Modif. 1 du 03.07.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-4; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
+[^32]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^33]: Direction générale de l'enseignement supérieur
+[^34]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
