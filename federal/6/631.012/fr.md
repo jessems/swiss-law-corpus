@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20240701-fr-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20240801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> juillet 2024)
+du 4 avril 2007 (État le 1<sup>er</sup> août 2024)
 
 Le Département fédéral des finances (DFF),
 
@@ -383,6 +383,8 @@ Annexe 1
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 6.50 |
 | 1008. 60 39 | Triticale | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 7.00 |
 | 1008. 90 27 | Autres céréales | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 6.50 |
+| 1101. 00 43 | Farine d’épeautre | pour la fabrication industrielle d’amidon, de gluten et de glucose | —.75 |
+| 1101. 00 48 | Farine de froment | pour la fabrication industrielle d’amidon, de gluten et de glucose | —.75 |
 | 1102. 20 10 | Farine de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 51 | Farine de riz | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 61 | Farines d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
