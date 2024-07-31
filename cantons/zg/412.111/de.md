@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/2578/show_as_json"
+version: "2024-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/2579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Schulgesetz \*
 
 (Schulverordnung; SchulV)
 
-Vom 7. Juli 1992 (Stand 1. Januar 2024)
+Vom 7. Juli 1992 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,9 +35,9 @@ beschliesst:
 
 ###### § 2 Bezeichnungen und Begriffe
 
-<sup>1</sup> Soweit in diesem Erlass nur weibliche oder männliche Bezeichnungen gebraucht werden, gelten sie auch für das andere Geschlecht.
+<sup>1</sup> … \*
 
-<sup>2</sup> Unter dem Begriff Erziehungsberechtigte sind die oder der Inhaber der elterlichen Sorge oder auch Pflegeeltern zu verstehen, soweit die Vertretung der Erziehungsberechtigten zur Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen vorliegen (Art. 300 ZGB). \*
+<sup>2</sup> Unter dem Begriff Erziehungsberechtigte sind die Inhaber, die Inhaberin oder der Inhaber der elterlichen Sorge oder auch Pflegeeltern zu verstehen, soweit die Vertretung der Erziehungsberechtigten zur Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen vorliegen Art. 300 ZGB[^2]. \*
 
 <sup>3</sup> Unter dem Begriff Schule sind die Kindergarten-, Primar- und Sekundarstufe I zu verstehen, sofern nicht ausdrücklich eine Stufe oder eine Schulart ausgenommen ist. \*
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 3 Einschreibung / Anmeldung
 
-<sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, ihre schulpflichtigen Kinder beim Rektor zum Schulbesuch anzumelden oder den Besuch einer anerkannten Privatschule bzw. eine bewilligte Privatschulung mitzuteilen. \*
+<sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, ihre schulpflichtigen Kinder bei der Rektorin oder beim Rektor zum Schulbesuch anzumelden oder den Besuch einer anerkannten Privatschule bzw. eine bewilligte Privatschulung mitzuteilen. \*
 
 <sup>2</sup> Die gemeindliche Einwohnerkontrolle meldet dem Rektorat die Personalien jener Kinder, die im laufenden Jahr schulpflichtig werden, sowie der neuzugezogenen schulpflichtigen Kinder.
 
@@ -73,9 +73,9 @@ beschliesst:
 
 ###### § 5 Schulaustritt
 
-<sup>1</sup> Die Erziehungsberechtigten jener Kinder, die während eines Jahres den Kindergarten und während neun Jahren den Unterricht der Primar- und der Sekundarstufe I besuchen, nicht aber zehn Schulklassen absolviert haben, sind verpflichtet, dem Rektor einen allfälligen Schulaustritt mitzuteilen. \*
+<sup>1</sup> Die Erziehungsberechtigten jener Kinder, die während eines Jahres den Kindergarten und während neun Jahren den Unterricht der Primar- und der Sekundarstufe I besuchen, nicht aber zehn Schulklassen absolviert haben, sind verpflichtet, der Rektorin oder dem Rektor einen allfälligen Schulaustritt mitzuteilen. \*
 
-<sup>2</sup> Ein Austritt vor Erfüllung der Schulpflicht bedarf eines schriftlich begründeten Gesuchs der Erziehungsberechtigten. Der Rektor bewilligt die vorzeitige Entlassung aus der Schulpflicht, wenn besondere Gründe vorliegen. \*
+<sup>2</sup> Ein Austritt vor Erfüllung der Schulpflicht bedarf eines schriftlich begründeten Gesuchs der Erziehungsberechtigten. Die Rektorin oder der Rektor bewilligt die vorzeitige Entlassung aus der Schulpflicht, wenn besondere Gründe vorliegen. \*
 
 <sup>3</sup> Der Schulaustritt nach Erfüllung der Schulpflicht hat in der Regel auf Ende eines Schuljahres zu erfolgen; eine vorzeitige Entlassung aus der Schulpflicht kann nur auf Ende eines Schuljahres bewilligt werden.
 
@@ -150,9 +150,9 @@ beschliesst:
 
 ###### § 8<sup>ter</sup> \* Externe Schulevaluation
 
-<sup>1</sup> Die externe Schulevaluation prüft an den gemeindlichen Schulen, an den Sonderschulen sowie an den Privatschulen alle drei bis fünf Jahre systematisch die Qualität der Schulen. Sie beurteilt \*
+<sup>1</sup> Die externe Schulevaluation prüft an den gemeindlichen Schulen alle drei bis fünf Jahre systematisch die Qualität der Schulen. Sie beurteilt \*
 
-- a) die Erfüllung des Bildungs- und Erziehungsauftrages;
+- a) \* die Erfüllung des Bildungs- und Erziehungsauftrags;
 - b) das interne Qualitätsmanagement;
 - c) die Organisation der Schule;
 - d) die Wirkung der Schule als pädagogische Einheit;
@@ -162,9 +162,9 @@ beschliesst:
 
 <sup>2</sup> Die externe Schulevaluation führt die Evaluation zeitlich und inhaltlich in Absprache mit der Schulleitung durch. Die Evaluationsthemen und Qualitätskriterien werden mit ihr schriftlich vereinbart. Die Schulleitung stellt die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen.
 
-<sup>3</sup> Die externe Schulevaluation verfasst für die Schule, die Schulleitung und die Schulkommission bzw. bei den Sonderschulen und Privatschulen für die Trägerschaft der Schule einen Bericht mit den Ergebnissen und entsprechenden Entwicklungshinweisen. Sie erstellt jährlich zuhanden des Bildungsrates einen zusammenfassenden Bericht. \*
+<sup>3</sup> Die externe Schulevaluation verfasst für die Schule, die Schulleitung und die Schulkommission einen Bericht mit den Ergebnissen und entsprechenden Entwicklungshinweisen. Sie erstellt jährlich zuhanden des Bildungsrats einen zusammenfassenden Bericht. \*
 
-<sup>4</sup> Die Schule erstellt aufgrund des Evaluationsberichtes innert drei Monaten zuhanden des Amtes für gemeindliche Schulen einen Massnahmenplan.
+<sup>4</sup> Die Schule erstellt aufgrund des Evaluationsberichts innert drei Monaten zuhanden des Amts für gemeindliche Schulen einen Massnahmenplan. Die Frist kann bei Bedarf in Rücksprache mit dem Amt für gemeindliche Schulen verlängert werden. \*
 
 ###### § 9 Lehrmittel
 
@@ -191,7 +191,9 @@ beschliesst:
 
 ###### § 10a \* Administrative Daten
 
-<sup>1</sup> Administrative Daten von Schülern sind deren Name und Vorname, Geburtsdatum, Adresse, Telefonnummer, bisherige Klasse, bisherige Lehrperson, Staatszugehörigkeit, Muttersprache, Konfession, Inhaberin oder Inhaber der elterlichen Sorge sowie allenfalls Vorname, Name, Adresse und Telefonnummer einer allfälligen Tagesbetreuung.
+<sup>1</sup> Administrative Daten von Schülerinnen und Schülern sind deren Name und Vorname, Geburtsdatum, bisherige Klasse, bisherige Lehrperson, Staatszugehörigkeit, Muttersprache, Konfession und Erziehungsberechtigte. Weiter zählen dazu die E-Mail-Adresse, Adresse und Telefonnummer der Erziehungsberechtigten sowie allenfalls der Vorname und Name sowie die Adresse, E-Mail-Adresse und Telefonnummer einer Betreuungsperson. \*
+
+<sup>2</sup> Die Schülerinnen und Schüler können eine pseudonymisierte E-Mail-Adresse der Schule beantragen. \*
 
 ###### § 10b \* Kantonale Leistungstests
 
@@ -228,13 +230,13 @@ beschliesst:
 
 <sup>1</sup> Die Kantons- und Gemeindebeiträge werden in Form von Pauschalen gewährt. Die Höhe der Pauschalen und der Zahlungsmodus werden in den Leistungsvereinbarungen geregelt. Die Pauschale wird erstmalig vom Regierungsrat festgelegt. Die Direktion für Bildung und Kultur stellt den Gemeinden deren Anteil in Rechnung.
 
-<sup>2</sup> Die Erziehungsberechtigten haben pro Kalenderjahr an das Kostgeld einen Beitrag von Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch sowie anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der Regel quartalsweise direkt den Erziehungsberechtigten in Rechnung gestellt. Bei Ein- oder Austritten während des Schuljahres reduziert sich der Kostgeldbeitrag anteilsmässig. \*
+<sup>2</sup> Die Erziehungsberechtigten haben pro Kalenderjahr an das Kostgeld einen Beitrag von Fr. 2700.– bei internem bzw. Fr. 1000.– bei externem Schulbesuch sowie anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der Regel quartalsweise direkt den Erziehungsberechtigten in Rechnung gestellt. Bei Ein- oder Austritten während des Schuljahrs reduziert sich der Kostgeldbeitrag anteilsmässig. \*
 
 <sup>3</sup> Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigten, jedoch ohne Entscheid durch die Gemeinde und ohne kantonalen Mitfinanzierungsentscheid, entfällt der Kantonsbeitrag. \*
 
 ###### § 11<sup>ter</sup> \* Zuständige Instanzen
 
-<sup>1</sup> Die Direktion für Bildung und Kultur bezeichnet jene Sonderschulen, für die aufgrund von Art. 31 ff. der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE[^2] Kostenübernahmegarantien beantragt und Vergütungen beansprucht werden können. Die Aufnahme einer Schule in eine entsprechende Liste setzt voraus, dass die Schulen einen pädagogisch, therapeutisch und wirtschaftlich einwandfreien Betrieb gewährleisten.
+<sup>1</sup> Die Direktion für Bildung und Kultur bezeichnet jene Sonderschulen, für die aufgrund von Art. 31 ff. der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE[^3] Kostenübernahmegarantien beantragt und Vergütungen beansprucht werden können. Die Aufnahme einer Schule in eine entsprechende Liste setzt voraus, dass die Schulen einen pädagogisch, therapeutisch und wirtschaftlich einwandfreien Betrieb gewährleisten.
 
 <sup>2</sup> … \*
 
@@ -245,55 +247,55 @@ beschliesst:
 
 # 3. Gemeindliche Schuldienste
 
-## 3.1. Schularzt-Dienst
+## 3.1. Schulärztlicher Dienst \*
 
 ###### § 12 Organisation
 
-<sup>1</sup> Für jede Gemeinde ist vom Gemeinderat und für jede Privatschule ist von deren Trägerschaft unter Mitteilung an die Direktion für Bildung und Kultur ein Schularzt zu bezeichnen, der die freiwilligen Kindergärten und die Schulen im Bereich der obligatorischen Schulzeit ärztlich zu betreuen hat. \*
+<sup>1</sup> Für jede Gemeinde ist vom Gemeinderat und für jede Privatschule ist von deren Trägerschaft unter Mitteilung an die Direktion für Bildung und Kultur eine Schulärztin oder ein Schularzt zu bezeichnen, die bzw. der die freiwilligen Kindergärten und die Schulen im Bereich der obligatorischen Schulzeit ärztlich zu betreuen hat. \*
 
-<sup>2</sup> Der Schularzt koordiniert seine Tätigkeit mit dem Rektorat bzw. mit der Schulleitung der Privatschule. \*
+<sup>2</sup> Die Schulärztin oder der Schularzt koordiniert seine Tätigkeit mit dem Rektorat bzw. mit der Schulleitung der Privatschule. \*
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Als Schulärzte sind nur Ärzte wählbar, die im Besitze der Berufsausübungsbewilligung der Gesundheitsdirektion sind.
+<sup>4</sup> Als Schulärztinnen und Schulärzte sind nur Ärztinnen und Ärzte wählbar, die im Besitze der Berufsausübungsbewilligung der Gesundheitsdirektion sind. \*
 
-<sup>5</sup> Die Direktion für Bildung und Kultur teilt der Gesundheitsdirektion die Namen der Schulärzte der gemeindlichen und privaten Schulen mit. \*
+<sup>5</sup> Die Direktion für Bildung und Kultur teilt der Gesundheitsdirektion die Namen der Schulärztinnen und Schulärzte der gemeindlichen und privaten Schulen mit. \*
 
 ###### § 12a \* Fachtechnische Aufsicht
 
-<sup>1</sup> Fachtechnischer Vorgesetzter der Schulärzte ist der Kantonsarzt.
+<sup>1</sup> Fachtechnische Vorgesetzte oder fachtechnischer Vorgesetzter der Schulärztinnen und Schulärzte ist die Kantonsärztin oder der Kantonsarzt. \*
 
-<sup>2</sup> Der Schularzt erstattet dem Kantonsarzt jährlich einen Tätigkeitsbericht. Die Gesundheitsdirektion ist für die Eingangskontrolle und Auswertung der Tätigkeitsberichte zuständig.
+<sup>2</sup> Die Schulärztin oder der Schularzt erstattet der Kantonsärztin oder dem Kantonsarzt jährlich einen Tätigkeitsbericht. Die Gesundheitsdirektion ist für die Eingangskontrolle und Auswertung der Tätigkeitsberichte zuständig. \*
 
 ###### § 13 Aufgaben
 
-<sup>1</sup> Der Schularzt: \*
+<sup>1</sup> Die Schulärztin oder der Schularzt: \*
 
-- a) \* berät Schulbehörden, Trägerschaften von Privatschulen, die Lehrerschaft, die Erziehungsberechtigten sowie die Schülerinnen und Schüler in allen die Schule belangenden Fragen der Gesundheitspflege sowie der Sozial- und Präventivmedizin;
-- b) \* überwacht den Gesundheitszustand aller Schüler. Zu diesem Zweck finden gemäss den Weisungen der Gesundheitsdirektion Untersuchungen zu geeigneten Zeitpunkten statt. Das Untersuchungsergebnis ist in die ärztliche Schülerkarte einzutragen. Die Gemeinden und Privatschulen regeln deren Aufbewahrung. Beim Schulaustritt ist die Karte auf Verlangen den Erziehungsberechtigten zuzustellen oder zu vernichten;
+- a) \* berät Schulbehörden, Trägerschaften von Privatschulen, die Schulleitung, die Lehrpersonen, die Erziehungsberechtigten sowie die Schülerinnen und Schüler in allen die Schule belangenden Fragen der Gesundheitspflege sowie der Sozial- und Präventivmedizin;
+- b) \* überwacht den Gesundheitszustand aller Schülerinnen und Schüler. Zu diesem Zweck finden gemäss den Weisungen der Gesundheitsdirektion Untersuchungen zu geeigneten Zeitpunkten statt. Das Untersuchungsergebnis ist in die ärztliche Karte der Schülerin oder des Schülers einzutragen. Die Gemeinden und Privatschulen regeln deren Aufbewahrung. Beim Schulaustritt ist die Karte auf Verlangen den Erziehungsberechtigten zuzustellen oder zu vernichten;
 - c) \* orientiert die Erziehungsberechtigten sowie die Schülerinnen und Schüler über Krankheiten, die eine ärztliche Behandlung, Überwachung oder weitere Abklärung als notwendig erscheinen lassen;
 - d) \* wirkt bei epidemiologischen Abklärungen und Massnahmen des Kantonsärztlichen Dienstes in den Schulen mit oder führt diese in dessen Auftrag durch.
 - e) \* …
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Der Schularzt untersteht dem Amts- und Berufsgeheimnis. \*
+<sup>3</sup> Die Schulärztin oder der Schularzt untersteht dem Amts- und Berufsgeheimnis. \*
 
 ###### § 14 \* …
 
 ###### § 14a \* Privatschulung
 
-<sup>1</sup> Die Erziehungsberechtigten haben einen Arzt gemäss § 12a Abs. 2 mit den Aufgaben gemäss § 13 Abs. 1 zu beauftragen. \*
+<sup>1</sup> Die Erziehungsberechtigten haben eine Ärztin oder einen Arzt gemäss § 12a Abs. 2 mit den Aufgaben gemäss § 13 Abs. 1 zu beauftragen. \*
 
-<sup>2</sup> Sie teilen der Direktion für Bildung und Kultur mit, welcher Arzt beauftragt ist. \*
+<sup>2</sup> Sie teilen der Direktion für Bildung und Kultur mit, welche Ärztin oder welcher Arzt beauftragt ist. \*
 
-<sup>3</sup> Der Arzt erstattet dem Kantonsarzt jährlich einen Tätigkeitsbericht. \*
+<sup>3</sup> Die Ärztin oder der Arzt erstattet der Kantonsärztin oder dem Kantonsarzt jährlich einen Tätigkeitsbericht. \*
 
-## 3.2. Schulzahnarzt-Dienst
+## 3.2. Schulzahnärztlicher Dienst \*
 
 ###### § 15 \* Organisation
 
-<sup>1</sup> Jede Gemeinde organisiert für die Kinder im Bereich des freiwilligen Kindergartens und der obligatorischen Schulzeit, deren Erziehungsberechtigte in der Gemeinde Wohnsitz haben, einen Schulzahnarzt-Dienst. \*
+<sup>1</sup> Jede Gemeinde organisiert für die Kinder im Bereich des freiwilligen Kindergartens und der obligatorischen Schulzeit, deren Erziehungsberechtigte in der Gemeinde Wohnsitz haben, einen schulzahnärztlichen Dienst. \*
 
 <sup>2</sup> Dieser umfasst: \*
 
@@ -301,7 +303,9 @@ beschliesst:
 - b) die konservierende Behandlung
 - c) die Behandlung beitragsberechtigter kieferorthopädischer Fälle.
 
-<sup>3</sup> Die Direktion für Bildung und Kultur sowie die Gesundheitsdirektion erlassen Bestimmungen über die Beitragsberechtigung von kieferorthopädischen Fällen. Sie beauftragen auf Vorschlag der Zahnärztegesellschaft einen Kieferorthopäden SSO als Begutachter, der über die Beitragsberechtigung jener Fälle entscheidet, die von einem Allgemeinpraktiker zur Behandlung vorgeschlagen werden.
+<sup>3</sup> Die Direktion für Bildung und Kultur sowie die Gesundheitsdirektion erlassen Bestimmungen über die Beitragsberechtigung von kieferorthopädischen Fällen. Sie beauftragen auf Vorschlag der Zahnärztegesellschaft einen Kieferorthopäden SSO als Begutachter, der über die Beitragsberechtigung jener Fälle entscheidet, die von einer Allgemeinpraktikerin oder einem Allgemeinpraktiker zur Behandlung vorgeschlagen werden. \*
+
+<sup>4</sup> Die Berechtigung für den Zugriff auf die Steuerdaten, die für die Berechnung des Gemeindebeitrags an die Kosten der zahnärztlichen Behandlung heranzuziehen sind, ist auf die zuständigen Personen zu beschränken. Der Zugriff ist auf die Steuerzahlen der betroffenen Personen zu begrenzen. \*
 
 ###### § 16 \* Finanzielles
 
@@ -311,9 +315,9 @@ beschliesst:
 
 ###### § 17a \* Organisation
 
-<sup>1</sup> Die Gemeinde teilt die Namen der Schulzahnärzte der Direktion für Bildung und Kultur mit. Diese leitet jene Namen der Gesundheitsdirektion weiter.
+<sup>1</sup> Die Gemeinde teilt die Namen der Schulzahnärztinnen und Schulzahnärzte der Direktion für Bildung und Kultur mit. Diese leitet jene Namen der Gesundheitsdirektion weiter. \*
 
-<sup>2</sup> Die fachtechnische Aufsicht über den Schulzahnarzt-Dienst liegt bei der Gesundheitsdirektion.
+<sup>2</sup> Die fachtechnische Aufsicht über den schulzahnärztlichen Dienst liegt bei der Gesundheitsdirektion. \*
 
 # 4. Kantonale Schuldienste
 
@@ -321,28 +325,28 @@ beschliesst:
 
 <sup>1</sup> Der Schulpsychologische Dienst hat folgende Aufgaben:
 
-- a) \* Abklärung von schulischen Fragestellungen und erzieherischen Fragestellungen im Zusammenhang mit der schulischen Situation bei Zuger Schülern während der obligatorischen Schulzeit;
-- b) \* Abklärung von Lern- und Leistungsproblemen bei Schülern bzw. Lernenden, welche eine Zuger Mittelschule oder ein Brückenangebot besuchen oder über einen vom Amt für Berufsbildung genehmigten Lehrvertrag verfügen sowie bei Jugendlichen und jungen Erwachsenen ohne abgeschlossene Erstausbildung mit Wohnort im Kanton Zug;
-- c) \* Beratung und Begleitung der Erziehungsberechtigten, des Schülers, der Lehr- und Fachpersonen sowie der Schulbehörden während der obligatorischen Schulzeit;
+- a) \* Abklärung von schulischen Fragestellungen und erzieherischen Fragestellungen im Zusammenhang mit der schulischen Situation bei Zuger Schülerinnen und Schülern während der obligatorischen Schulzeit;
+- b) \* Abklärung von Lern- und Leistungsproblemen bei Schülerinnen und Schülern bzw. Lernenden, welche eine Zuger Mittelschule oder ein Brückenangebot besuchen oder über einen vom Amt für Berufsbildung genehmigten Lehrvertrag verfügen sowie bei Jugendlichen und jungen Erwachsenen ohne abgeschlossene Erstausbildung mit Wohnort im Kanton Zug;
+- c) \* Beratung und Begleitung der Erziehungsberechtigten, der Schülerin oder des Schülers, der Lehr- und Fachpersonen sowie der Schulbehörden während der obligatorischen Schulzeit;
 - d) \* Information von Erziehungsberechtigten, Lehr- und Fachpersonen, Fachstellen und Schulbehörden.
 - e) \* …
 - f) \* …
 
 <sup>2</sup> Die Anmeldung beim Schulpsychologischen Dienst erfolgt: \*
 
-- a) \* bei schulischen Fragestellungen während der obligatorischen Schulzeit durch den zuständigen Rektor auf Antrag der Lehrperson nach Rücksprache mit den Erziehungsberechtigten;
-- b) \* bei schulischen Fragestellungen auf der Sekundarstufe II durch den zuständigen Rektor oder Schulleiter auf Antrag der Lehrperson, den Ausbildungs- oder Berufsberater, den Geschäftsführer oder den Case Manager des Bildungsnetzes Zug jeweils nach Rücksprache mit den Erziehungsberechtigten bzw. dem mündigen Schüler oder Lernenden.
+- a) \* bei schulischen Fragestellungen während der obligatorischen Schulzeit durch die Rektorin oder den Rektor auf Antrag der Lehrperson nach Rücksprache mit den Erziehungsberechtigten;
+- b) \* bei schulischen Fragestellungen auf der Sekundarstufe II durch die Rektorin bzw. den Rektor oder die Schulleiterin bzw. den Schulleiter auf Antrag der Lehrperson, die Berufsbildnerin oder den Berufsbildner, die Ausbildungs- oder Berufsberaterin bzw. den -berater, die Geschäftsführerin bzw. den Geschäftsführer oder die Case Managerin bzw. den Case Manager des Bildungsnetzes Zug jeweils nach Rücksprache mit den Erziehungsberechtigten bzw. der mündigen Schülerin oder dem mündigen Schüler oder der bzw. dem mündigen Lernenden oder durch die mündige Schülerin bzw. den mündigen Schüler oder die mündige Lernende bzw. den mündigen Lernenden selbst.
 - c) \* bei erzieherischen Fragestellungen im Zusammenhang mit der schulischen Situation durch die Erziehungsberechtigten.
 
 <sup>3</sup> … \*
 
 ###### § 19 Amt für Berufsberatung
 
-<sup>1</sup> Das Amt für Berufsberatung ist zuständig für die Information und die persönliche Beratung aller Schüler der Sekundarstufe I, der Fachmittelschule, der Wirtschaftsmittelschule und der Brückenangebote in Hinsicht auf die Wahl des Berufs und der Ausbildung. \*
+<sup>1</sup> Das Amt für Berufsberatung ist zuständig für die Information und die persönliche Beratung aller Schülerinnen und Schüler der Sekundarstufe I, der Fachmittelschule, der Wirtschaftsmittelschule und der Brückenangebote in Hinsicht auf die Wahl des Berufs und der Ausbildung. \*
 
 <sup>2</sup> Es unterstützt und koordiniert zudem die Aktivitäten bei der Berufswahlvorbereitung durch Zusammenarbeit mit den Erziehungsberechtigten, der Schule und der Wirtschaft. \*
 
-<sup>3</sup> Das Amt für Berufsberatung ist zudem zuständig für die Studienberatung der Schüler des Gymnasiums der Kantonsschule Zug und der Kantonsschule Menzingen. \*
+<sup>3</sup> Das Amt für Berufsberatung ist zudem zuständig für die Studienberatung der Schülerinnen und Schüler des Gymnasiums der Kantonsschule Zug und der Kantonsschule Menzingen. \*
 
 <sup>4</sup> … \*
 
@@ -358,7 +362,7 @@ beschliesst:
 
 <sup>1</sup> Das Didaktische Zentrum ist die kantonale Dokumentations- und Verleihstelle für schulische Medien.
 
-<sup>2</sup> Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kantonalen Schulbehörden, den zugerischen und den an der Pädagogischen Hochschule Zug Studierenden sowie im Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung. \*
+<sup>2</sup> Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kantonalen Schulbehörden, den zugerischen und den an der Pädagogischen Hochschule Zug Studierenden sowie im Rahmen des bestehenden Angebotes auch den Kursleiterinnen und Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung. \*
 
 ## 4a Lehrpersonen \*
 
@@ -402,19 +406,19 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Direktion für Bildung und Kultur gibt nach Rechtskraft ihres Entscheides im Sinne von Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^3] dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende Personendaten bekannt: \*
+<sup>2</sup> Die Direktion für Bildung und Kultur gibt nach Rechtskraft ihres Entscheids im Sinne von Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^4] dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende Personendaten bekannt: \*
 
 - a) Name der Lehrperson
 - b) Datum des Lehrdiploms
-- c) Daten des Entzugsentscheides
+- c) \* Daten des Entzugsentscheids
 - d) Entzugsbehörde
 - e) Dauer des Entzugs.
 
 # 5. … \*
 
-###### § 24 \* Lehrerberatung
+###### § 24 \* Beratung der Lehrpersonen \*
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass Lehrpersonen während den ersten zwei Jahren ihrer Lehrtätigkeit sowie bei einem Stufenwechsel durch erfahrene Kollegen in pädagogischer, didaktischer und administrativer Hinsicht beraten und begleitet werden. Der Rektor ist für die Organisation verantwortlich. \*
+<sup>1</sup> Die Gemeinden sorgen dafür, dass Lehrpersonen während den ersten zwei Jahren ihrer Lehrtätigkeit sowie bei einem Stufenwechsel durch erfahrene Kolleginnen und Kollegen in pädagogischer, didaktischer und administrativer Hinsicht beraten und begleitet werden. Die Rektorin oder der Rektor ist für die Organisation verantwortlich. \*
 
 <sup>2</sup> … \*
 
@@ -422,7 +426,7 @@ beschliesst:
 
 ###### § 26 \* Intensivweiterbildung
 
-<sup>1</sup> Die Intensivweiterbildung dient den Lehrern dazu, sich im Rahmen einer maximal 12 Wochen dauernden besoldeten Freistellung vom Unterricht mit den zentralen Fragen des Berufes vertieft auseinanderzusetzen. Dabei geht es insbesondere darum,
+<sup>1</sup> Die Intensivweiterbildung dient den Lehrpersonen dazu, sich im Rahmen einer maximal 12 Wochen dauernden besoldeten Freistellung mit den zentralen Fragen des Berufs vertieft auseinanderzusetzen. Dabei geht es insbesondere darum, \*
 
 - a) eine gründliche berufliche Standort-Bestimmung vorzunehmen;
 - b) neue Gedanken und Ideen kennen zu lernen und deren Tauglichkeit für die eigene Berufsarbeit zu überprüfen;
@@ -430,7 +434,7 @@ beschliesst:
 
 <sup>2</sup> Die Intensivweiterbildung wird in erster Linie als institutionalisierter Kurs mit Mitgestaltungsmöglichkeit der Teilnehmer angeboten. In zweiter Linie kann sie auch für ein individuell zusammengestelltes Programm gewährt werden.
 
-<sup>3</sup> Die Einzelheiten sind in einem separaten Reglement[^4] festgelegt.
+<sup>3</sup> Die Einzelheiten sind in einem separaten Reglement[^5] festgelegt.
 
 # 6. Kommissionen und Beauftragte
 
@@ -438,9 +442,9 @@ beschliesst:
 
 <sup>1</sup> Die Schulkommission erlässt eine Schulordnung. Diese regelt \*
 
-- 1. \* die Zusammenarbeit von Schülern und Lehrern,
-- 2. \* die Zusammenarbeit von Erziehungsberechtigten und Lehrern,
-- 3. \* die Rechte und Pflichten der Schüler, insbesondere bezüglich der Mitgestaltung des Unterrichts sowie
+- 1. \* die Zusammenarbeit von Schülerinnen oder Schülern und Lehrpersonen,
+- 2. \* die Zusammenarbeit von Erziehungsberechtigten und Lehrpersonen,
+- 3. \* die Rechte und Pflichten der Schülerin und des Schülers, insbesondere bezüglich der Mitgestaltung des Unterrichts sowie
 - 4. \* die Rechte und Pflichten der Erziehungsberechtigten.
 
 <sup>2</sup> Die Schulkommission hat eine Disziplinarordnung zu erlassen, worin die möglichen Verstösse, die zuständigen Disziplinarorgane, die Disziplinarmassnahmen, das Disziplinarverfahren sowie die Beschwerdemöglichkeiten abschliessend bestimmt sind.
@@ -449,11 +453,11 @@ beschliesst:
 
 ###### § 28 Fachkommissionen
 
-<sup>1</sup> Die Direktion für Bildung und Kultur kann im Rahmen des Voranschlagskredites und nach Rücksprache mit den gemeindlichen Schulbehörden einzelne Mitglieder von Fachkommissionen teilweise vom Unterricht entlasten.
+<sup>1</sup> Die Direktion für Bildung und Kultur kann im Rahmen des Budgetkredits und nach Rücksprache mit den gemeindlichen Schulbehörden einzelne Mitglieder von Fachkommissionen teilweise vom Unterricht entlasten. \*
 
 ###### § 29 Projektleiter und Fachbeauftragte
 
-<sup>1</sup> Die Direktion für Bildung und Kultur kann im Rahmen des Voranschlagskredites für befristete Aufgaben Projektleiter und Fachbeauftragte einsetzen.
+<sup>1</sup> Die Direktion für Bildung und Kultur kann im Rahmen des Budgetkredits für befristete Aufgaben Projektleiter und Fachbeauftragte einsetzen. \*
 
 <sup>2</sup> Der Tätigkeitsbereich, die Entschädigung und eine allfällige Unterrichtsentlastung sowie der zeitliche Rahmen dieser Aufträge sind vertraglich zu regeln.
 
@@ -488,7 +492,7 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Direktion für Bildung und Kultur zahlt den zugerischen Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 des Schulgesetzes (SchulG) vom 27. September 1990[^5] anbegehren, per 1. Februar die Beiträge aufgrund einer von den betreffenden Schulen auf amtlichem Formular eingereichten Namensliste der Zuger Schülerinnen und Schüler (Stichtag 15. November des Vorjahres). Die Auswirkung des Kantonsbeitrags auf das Schulgeld der Zuger Schülerinnen und Schüler ist nachzuweisen, wobei zu beachten ist, dass mindestens 50 % des Kantonsbeitrags den Zuger Schülerinnen und Schülern zugute kommen muss. \*
+<sup>2</sup> Die Direktion für Bildung und Kultur zahlt den zugerischen Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 des Schulgesetzes (SchulG) vom 27. September 1990[^6] anbegehren, per 1. April die Beiträge aufgrund einer von den betreffenden Schulen auf amtlichem Formular eingereichten Namensliste der Zuger Schülerinnen und Schüler (Stichtag 15. November des Vorjahrs). Die Auswirkung des Kantonsbeitrags auf das Schulgeld der Zuger Schülerinnen und Schüler ist nachzuweisen, wobei zu beachten ist, dass mindestens 50 % des Kantonsbeitrags den Zuger Schülerinnen und Schülern zugute kommen muss. \*
 
 <sup>3</sup> … \*
 
@@ -498,16 +502,16 @@ beschliesst:
 
 <sup>1</sup> Der Kanton schafft die Rahmenbedingungen für ein vielfältiges, qualitativ hochstehendes Angebot für alle Bevölkerungsschichten auf kantonaler Ebene, indem er Jahresbeiträge und Projektbeiträge sowie Beiträge an Dienstleistungen und an Massnahmen zur Verbesserung der Rahmenbedingungen gewährt. \*
 
-<sup>2</sup> Voraussetzung für die Gewährung von Jahresbeiträgen ist, dass die Antrag stellende Organisation
+<sup>2</sup> Voraussetzung für die Gewährung von Kantonsbeiträgen ist, dass die Antrag stellende Organisation \*
 
 - a) \* auf kantonaler Ebene im Bereich der Allgemeinen Weiterbildung tätig ist;
 - b) nicht gewinnorientiert ist;
 - c) Veranstaltungen anbietet, die öffentlich zugänglich sind;
 - d) zur Zusammenarbeit und zur Koordination mit anderen Anbietern bereit ist;
-- e) der Kommission Kostenbudgets und -abrechnungen offenlegt;
+- e) \* dem Amt für Mittelschulen und Pädagogische Hochschule Kostenbudgets und -abrechnungen offenlegt;
 - f) eine angemessene Eigenleistung erbringt;
 - g) in der Regel privatrechtlich organisiert ist;
-- h) \* EduQua zertifiziert ist oder über ein geprüftes Qualitätssicherungsprogramm verfügt.
+- h) \* EduQua zertifiziert ist oder über ein gleichwertiges Qualitätssicherungsprogramm verfügt.
 
 <sup>3</sup> Nicht unterstützt werden Organisationen,
 
@@ -515,23 +519,24 @@ beschliesst:
 - b) die von dritter Seite finanziell massgeblich unterstützt werden;
 - c) die Veranstaltungen durchführen, die zu ideellen und/oder finanziellen Abhängigkeiten führen können.
 
-###### § 37 Kommission
+###### § 37 Amt für Mittelschulen und Pädagogische Hochschule \*
 
-<sup>1</sup> Die Kommission Allgemeine Weiterbildung wird von der Direktion für Bildung und Kultur für die Dauer von vier Jahren ernannt. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Sie hat folgende Aufgaben:
+<sup>2</sup> Die Führung des Bereichs Allgemeine Weiterbildung beinhaltet folgende Aufgaben: \*
 
-- a) sie berät den Regierungsrat und die Gemeinden;
-- b) \* sie fördert im Sinne ihres Leitbildes Qualität und Stellenwert der Allgemeinen Weiterbildung;
-- c) sie fördert Koordination und Zusammenarbeit in der Weiterbildung;
-- d) sie fördert die Information über die Weiterbildung;
-- e) sie erarbeitet Kriterien für die Gewährung von Beiträgen;
-- e1) \* sie prüft das Qualitätssicherungsprogramm von Antrag stellenden Organisationen;
-- f) sie beantragt der Direktion für Bildung und Kultur die Gewährung von Beiträgen.
+- a) \* …
+- b) \* Förderung der Qualität und des Stellenwerts der Allgemeinen Weiterbildung;
+- c) \* Förderung der Koordination und Zusammenarbeit in der Weiterbildung;
+- d) \* Förderung der Information über die Weiterbildung;
+- e) \* Erarbeitung von Kriterien für die Gewährung von Beiträgen;
+- e1) \* Prüfung des Qualitätssicherungsprogramms von Antrag stellenden Organisationen;
+- f) \* Beantragung der Gewährung von Beiträgen bei der Direktion für Bildung und Kultur;
+- g) \* Führung der Koordinationsstelle Elternbildung.
 
 ###### § 38 \* Kompetenz
 
-<sup>1</sup> Die Direktion für Bildung und Kultur entscheidet über die Gewährung von Kantonsbeiträgen im Rahmen des vom Kantonsrat beschlossenen Budgetkredites.
+<sup>1</sup> Die Direktion für Bildung und Kultur entscheidet über die Gewährung von Kantonsbeiträgen im Rahmen des vom Kantonsrat beschlossenen Budgetkredits. \*
 
 # 11. Übergangs- und Schlussbestimmungen
 
@@ -539,17 +544,17 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende Erlasse aufgehoben:
 
-- a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar) vom 28. April 1970[^6];
-- b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August 1979[^7];
-- c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton Zug vom 29. März 1966[^8];
-- d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 1986[^9];
-- e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 1978[^10].
+- a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar) vom 28. April 1970[^7];
+- b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August 1979[^8];
+- c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton Zug vom 29. März 1966[^9];
+- d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 1986[^10];
+- e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 1978[^11].
 
 ###### § 40 Übergangsbestimmungen
 
-<sup>1</sup> Die Gemeinden haben bis spätestens zu Beginn des Schuljahres 1994/95 Schul- und Disziplinarordnungen zu erlassen bzw. bereits bestehende den obigen Anforderungen anzupassen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Einführung des Niveaufachs Englisch auf der Sekundarstufe I im Schuljahr 2016/17 erfolgt gestaffelt ab dem 7. Schuljahr. \*
+<sup>2</sup> … \*
 
 ###### § 41 Inkrafttreten
 
@@ -749,7 +754,75 @@ GS 24, 55
 | 21.09.2021 | 01.10.2021 | § 16 Abs. 1 | geändert | GS 2021/047 |
 | 21.09.2021 | 01.10.2021 | § 17a | eingefügt | GS 2021/047 |
 | 04.06.2024 | 01.01.2024 | Ingress | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 2 Abs. 1 | aufgehoben | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 2 Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 3 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 5 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 5 Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 8<sup>ter</sup> Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 8<sup>ter</sup> Abs. 1, a) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 8<sup>ter</sup> Abs. 3 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 8<sup>ter</sup> Abs. 4 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 10a Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 10a Abs. 2 | eingefügt | GS 2024/037 |
 | 04.06.2024 | 01.01.2024 | § 10b | eingefügt | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 11<sup>bis</sup> Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | Titel 3.1. | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 12 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 12 Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 12 Abs. 4 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 12 Abs. 5 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 12a Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 12a Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 13 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 13 Abs. 1, a) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 13 Abs. 1, b) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 13 Abs. 3 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 14a Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 14a Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 14a Abs. 3 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | Titel 3.2. | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 15 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 15 Abs. 3 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 15 Abs. 4 | eingefügt | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 17a Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 17a Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 18 Abs. 1, a) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 18 Abs. 1, b) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 18 Abs. 1, c) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 18 Abs. 2, a) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 18 Abs. 2, b) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 19 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 19 Abs. 3 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 22 Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 23<sup>bis</sup> Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 23<sup>bis</sup> Abs. 2, c) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 24 | Titel geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 24 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 26 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 27 Abs. 1, 1. | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 27 Abs. 1, 2. | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 27 Abs. 1, 3. | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 28 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 29 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 35 Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 36 Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 36 Abs. 2, e) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 36 Abs. 2, h) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 | Titel geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 1 | aufgehoben | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, a) | aufgehoben | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, b) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, c) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, d) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, e) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, e1) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, f) | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 37 Abs. 2, g) | eingefügt | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 38 Abs. 1 | geändert | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 40 Abs. 1 | aufgehoben | GS 2024/037 |
+| 04.06.2024 | 01.08.2024 | § 40 Abs. 2 | aufgehoben | GS 2024/037 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -761,11 +834,14 @@ GS 24, 55
 | Ingress | 04.06.2024 | 01.01.2024 | geändert | GS 2024/037 |
 | § 1 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 1 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 2 Abs. 1 | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
 | § 2 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 2 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 2 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 2 Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 2 Abs. 3a | 12.07.2016 | 01.08.2016 | eingefügt | GS 2016/026 |
 | § 3 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 3 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 3 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 3 Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 3 Abs. 4 | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
@@ -780,8 +856,10 @@ GS 24, 55
 | § 4a | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 5 Abs. 1 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 5 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 5 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 5 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 5 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 5 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 6 | 09.07.2013 | 01.08.2013 | Titel geändert | GS 2013/038 |
 | § 6 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 6 Abs. 1, a) | 11.07.1995 | 01.08.1995 | geändert | GS 25, 147 |
@@ -820,7 +898,11 @@ GS 24, 55
 | § 8<sup>bis</sup> Abs. 3 | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 8<sup>ter</sup> | 08.07.2008 | 01.08.2008 | eingefügt | GS 29, 849 |
 | § 8<sup>ter</sup> Abs. 1 | 12.07.2016 | 01.08.2016 | geändert | GS 2016/026 |
+| § 8<sup>ter</sup> Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 8<sup>ter</sup> Abs. 1, a) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 8<sup>ter</sup> Abs. 3 | 12.07.2016 | 01.08.2016 | geändert | GS 2016/026 |
+| § 8<sup>ter</sup> Abs. 3 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 8<sup>ter</sup> Abs. 4 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 9 Abs. 1 | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
 | § 9 Abs. 2 | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
 | § 9 Abs. 3 | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
@@ -829,23 +911,36 @@ GS 24, 55
 | § 10 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 10 Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 10a | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
+| § 10a Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 10a Abs. 2 | 04.06.2024 | 01.08.2024 | eingefügt | GS 2024/037 |
 | § 10b | 04.06.2024 | 01.01.2024 | eingefügt | GS 2024/037 |
 | Titel 2<sup>bis</sup>. | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 11 | 15.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 623 |
 | § 11<sup>bis</sup> | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 11<sup>bis</sup> Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 11<sup>bis</sup> Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 11<sup>bis</sup> Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 11<sup>ter</sup> | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 11<sup>ter</sup> Abs. 2 | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
+| Titel 3.1. | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 12 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 12 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 12 Abs. 2 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 12 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 12 Abs. 3 | 21.09.2021 | 01.10.2021 | aufgehoben | GS 2021/047 |
+| § 12 Abs. 4 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 12 Abs. 5 | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 12 Abs. 5 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 12a | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 12a Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 12a Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 13 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 13 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 13 Abs. 1, a) | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 13 Abs. 1, a) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 13 Abs. 1, b) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 13 Abs. 1, b) | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 13 Abs. 1, b) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 13 Abs. 1, c) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 13 Abs. 1, c) | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 13 Abs. 1, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
@@ -854,40 +949,57 @@ GS 24, 55
 | § 13 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 13 Abs. 2 | 21.09.2021 | 01.10.2021 | aufgehoben | GS 2021/047 |
 | § 13 Abs. 3 | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 13 Abs. 3 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 14 | 21.09.2021 | 01.10.2021 | aufgehoben | GS 2021/047 |
 | § 14 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 14a | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 14a Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 14a Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 14a Abs. 2 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 14a Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 14a Abs. 3 | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 14a Abs. 3 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| Titel 3.2. | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 15 | 18.09.2001 | 22.09.2001 | totalrevidiert | GS 27, 201 |
 | § 15 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 15 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 15 Abs. 2 | 19.12.2006 | 23.12.2006 | geändert | GS 28, 949 |
+| § 15 Abs. 3 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 15 Abs. 4 | 04.06.2024 | 01.08.2024 | eingefügt | GS 2024/037 |
 | § 16 | 19.12.2006 | 23.12.2006 | totalrevidiert | GS 28, 949 |
 | § 16 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 17 | 19.12.2006 | 23.12.2006 | aufgehoben | GS 28, 949 |
 | § 17a | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 17a Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 17a Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 18 Abs. 1, a) | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
 | § 18 Abs. 1, a) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 18 Abs. 1, a) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 18 Abs. 1, b) | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
+| § 18 Abs. 1, b) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 18 Abs. 1, c) | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
+| § 18 Abs. 1, c) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 18 Abs. 1, d) | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
 | § 18 Abs. 1, e) | 12.07.2011 | 01.08.2011 | aufgehoben | GS 31, 197 |
 | § 18 Abs. 1, f) | 12.07.2011 | 01.08.2011 | aufgehoben | GS 31, 197 |
 | § 18 Abs. 2 | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
 | § 18 Abs. 2, a) | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 197 |
+| § 18 Abs. 2, a) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 18 Abs. 2, b) | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 197 |
 | § 18 Abs. 2, b) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 18 Abs. 2, b) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 18 Abs. 2, b) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 18 Abs. 2, c) | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 197 |
 | § 18 Abs. 2, c) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 18 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 18 Abs. 3 | 12.07.2011 | 01.08.2011 | aufgehoben | GS 31, 197 |
 | § 19 Abs. 1 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
+| § 19 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 19 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 19 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 19 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 19 Abs. 3 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/031 |
+| § 19 Abs. 3 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 19 Abs. 4 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 19 Abs. 4 | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 20 | 21.08.2007 | 01.08.2007 | aufgehoben | GS 29, 309 |
@@ -895,6 +1007,7 @@ GS 24, 55
 | § 21 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 22 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 22 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 22 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | Titel 4a | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 22<sup>bis</sup> | 15.01.2008 | 01.01.2008 | aufgehoben | GS 29, 623 |
 | § 23 | 15.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 623 |
@@ -907,21 +1020,31 @@ GS 24, 55
 | § 23<sup>bis</sup> | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 23<sup>bis</sup> Abs. 1 | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 23<sup>bis</sup> Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 23<sup>bis</sup> Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 23<sup>bis</sup> Abs. 2, c) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | Titel 5. | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 24 | 15.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 623 |
+| § 24 | 04.06.2024 | 01.08.2024 | Titel geändert | GS 2024/037 |
 | § 24 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 24 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 24 Abs. 2 | 27.03.2018 | 01.01.2018 | aufgehoben | GS 2018/013 |
 | § 25 | 21.08.2007 | 01.08.2007 | aufgehoben | GS 29, 309 |
 | § 25 | 15.01.2008 | 01.01.2008 | wieder in Kraft | GS 29, 623 |
 | § 25 | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 26 | 15.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 623 |
+| § 26 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 27 Abs. 1 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 27 Abs. 1, 1. | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
+| § 27 Abs. 1, 1. | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 27 Abs. 1, 2. | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
+| § 27 Abs. 1, 2. | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 27 Abs. 1, 3. | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
+| § 27 Abs. 1, 3. | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 27 Abs. 1, 4. | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 27 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 27 Abs. 3 | 28.01.2014 | 08.02.2014 | aufgehoben | GS 2014/005 |
+| § 28 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 29 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | Titel 7. | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 30 | 15.01.2008 | 01.01.2008 | aufgehoben | GS 29, 623 |
 | § 31 | 09.07.2002 | 20.07.2002 | totalrevidiert | GS 27, 439 |
@@ -932,26 +1055,45 @@ GS 24, 55
 | § 33 Abs. 2, b) | 15.05.2007 | 26.05.2007 | eingefügt | GS 29, 199 |
 | § 35 Abs. 1 | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 35 Abs. 2 | 27.03.2018 | 01.01.2018 | geändert | GS 2018/013 |
+| § 35 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 35 Abs. 3 | 27.03.2018 | 01.01.2018 | aufgehoben | GS 2018/013 |
 | Titel 10. | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
 | § 36 Abs. 1 | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
+| § 36 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 36 Abs. 2, a) | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
+| § 36 Abs. 2, e) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 36 Abs. 2, h) | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
 | § 36 Abs. 2, h) | 09.12.2008 | 01.12.2008 | geändert | GS 29, 1033 |
 | § 36 Abs. 2, h) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 36 Abs. 2, h) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 37 | 04.06.2024 | 01.08.2024 | Titel geändert | GS 2024/037 |
 | § 37 Abs. 1 | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
+| § 37 Abs. 1 | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
+| § 37 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 37 Abs. 2, a) | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
 | § 37 Abs. 2, b) | 15.01.2008 | 01.01.2008 | geändert | GS 29, 623 |
+| § 37 Abs. 2, b) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 37 Abs. 2, c) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 37 Abs. 2, d) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 37 Abs. 2, e) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 37 Abs. 2, e1) | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
+| § 37 Abs. 2, e1) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 37 Abs. 2, f) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 37 Abs. 2, g) | 04.06.2024 | 01.08.2024 | eingefügt | GS 2024/037 |
 | § 38 | 08.04.1997 | 01.01.1998 | totalrevidiert | GS 25, 563 |
+| § 38 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| § 40 Abs. 1 | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
 | § 40 Abs. 2 | 12.07.2016 | 01.08.2016 | eingefügt | GS 2016/027 |
+| § 40 Abs. 2 | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
 
 [^1]: GS 412.11
-[^2]: BGS 861.52
-[^3]: BGS 411.2
-[^4]: BGS 412.35
-[^5]: BGS 412.11
-[^6]: GS 19, 739
-[^7]: GS 21, 315
-[^8]: GS 19, 145
-[^9]: GS 22, 773
-[^10]: GS 21, 151
+[^2]: SR 210
+[^3]: BGS 861.52
+[^4]: BGS 411.2
+[^5]: BGS 412.35
+[^6]: BGS 412.11
+[^7]: GS 19, 739
+[^8]: GS 21, 315
+[^9]: GS 19, 145
+[^10]: GS 22, 773
+[^11]: GS 21, 151
