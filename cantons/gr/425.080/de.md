@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.080"
 title: "Verordnung über Beitragszahlungen und Gebühren im Mittelschulwesen des Kantons Graubünden"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/237604/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/245615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9897"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über Beitragszahlungen und Gebühren im
 Mittelschulwesen des Kantons Graubünden (MSBGV)
-Vom 2. Juli 2019 (Stand 1. August 2019)
+Vom 2. Juli 2019 (Stand 1. August 2024)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 2. Juli 2019
@@ -82,32 +82,31 @@ die für das auslaufende Schuljahr erforderlichen Angaben zur Ermittlung der ver
 3
 Das Departement erlässt Bestimmungen für die Berechnung der kantonalen Beitragszahlungen pro rata temporis.
 Art. 7
-Qualitätssicherung
+Qualitätsentwicklung und Qualitätssicherung *
 1
-Die Mittelschulen sind verpflichtet, ein von der Regierung bestimmtes externes
-Qualitätszertifikat zu erwerben.
+Die Mittelschulen betreiben ein System der Qualitätsentwicklung und Qualitätssicherung nach den Vorgaben der Regierung und lassen dieses in regelmässigen Abständen durch eine von der Regierung bezeichnete externe Fachstelle evaluieren. *
 2
-Die Regierung kann einen Beitrag an die Kosten für die Zertifizierung der Mittelschulen leisten.
+Der Kanton kann die Kosten für die externen Evaluationen übernehmen. *
 3
-Die Mittelschulen gewähren dem Amt Einsicht in die Berichte der Evaluationsund der Zertifizierungsstelle.
-
-2
-
-425.080
+Das Amt erlässt Vorgaben zur Durchführung der externen Evaluationen. *
 Art. 8
 Kosten für den Schulbesuch
 1
 Die mit dem Besuch einer Mittelschule verbundenen Kosten gehen zu Lasten der
 Schülerinnen und Schüler beziehungsweise der Personen, welche die elterliche Sorge innehaben. Insbesondere sind dies die Kosten für Unterrichtsmaterialien, Exkursionen, Schulreisen, externe Sprach- und Informatikzertifikatsprüfungen und ergänzende Angebote.
 2
+
+425.080
+2
+
 Die Kosten für Sprachzertifikatsprüfungen gemäss Artikel 14 Absatz 2 der Verordnung über das Gymnasium gehen für beitragsberechtigte Schülerinnen und Schüler
 zu Lasten des Kantons. Die privaten Mittelschulen melden dem Amt die entsprechenden Kosten bis 15. Juli.
 Art. 9
 Schulgeld
 1
 Beitragsberechtigte Schülerinnen und Schüler, welche das erste bis vierte Ausbildungsjahr des vierjährigen Gymnasiums sowie das erste bis dritte Ausbildungsjahr
-der Handels- oder der Fachmittelschule besuchen, haben jährlich ein Schulgeld von
-640 Franken zu entrichten.
+der Handels-, der Informatik- oder der Fachmittelschule besuchen, haben jährlich
+ein Schulgeld von 640 Franken zu entrichten. *
 2
 Für Schülerinnen und Schüler der privaten Mittelschulen, für die keine kantonalen
 Beitragszahlungen ausgerichtet werden, gelten die schuleigenen Ansätze.
@@ -133,20 +132,21 @@ Franken zu entrichten.
 Für die Erlangung der Fachmaturität im Anschluss an den erfolgreichen Abschluss
 der Fachmittelschule ist eine Gebühr von 460 Franken zu entrichten.
 3
-An der Handelsmittelschule ist im vierten Ausbildungsjahr, in dem das Langzeitpraktikum absolviert wird, eine Gebühr von 460 Franken zu entrichten.
+An der Handels- und der Informatikmittelschule ist im vierten Ausbildungsjahr, in
+dem das Langzeitpraktikum absolviert wird, eine Gebühr von 460 Franken zu entrichten. *
+4
+Beitragsberechtigte Schülerinnen und Schüler, welche nach einer nicht bestandenen Abschlussprüfung ohne Wiederholung der Abschlussklasse nochmals zur Prüfung antreten, entrichten eine Prüfungsgebühr von 200 Franken.
 
 3
 
 425.080
-4
-
-Beitragsberechtigte Schülerinnen und Schüler, welche nach einer nicht bestandenen Abschlussprüfung ohne Wiederholung der Abschlussklasse nochmals zur Prüfung antreten, entrichten eine Prüfungsgebühr von 200 Franken.
 Art. 13
 Zahlungstermine und Zuständigkeit
 1
 Die Zahlung des Schulgelds hat bis 31. Januar zu erfolgen. Die Rechnungsstellung
 erfolgt durch die Mittelschulen. Die Gebühr für die Erlangung der Fachmaturität, für
-das Langzeitpraktikum der Handelsmittelschule sowie für die Prüfung bei der Wiederholung der Abschlussprüfung ohne nochmalige Absolvierung der Abschlussklasse ist nach Rechnungsstellung der Mittelschulen zahlbar.
+das Langzeitpraktikum der Handels- und der Informatikmittelschule sowie für die
+Prüfung bei der Wiederholung der Abschlussprüfung ohne nochmalige Absolvierung der Abschlussklasse ist nach Rechnungsstellung der Mittelschulen zahlbar. *
 2
 Die Gebühr für die Absolvierung der kantonalen Aufnahmeprüfung wird nach der
 Anmeldung durch das Amt in Rechnung gestellt.
@@ -182,14 +182,14 @@ c)
 aktuelle Qualitätszertifikate und tabellarische Übersicht über die Qualifikationen der Lehrpersonen der Schule;
 d)
 Handelsregisterauszug;
+e)
+Journal des Kontos "zweckgebundene Reserven Notlage" gemäss Artikel 27
+dieser Verordnung sowie Auszug des entsprechenden Bankkontos in den Aktiven oder eine gleichwertige schriftliche Garantie der Standortgemeinde beziehungsweise -region.
 4
 
 425.080
-e)
-
-Journal des Kontos "zweckgebundene Reserven Notlage" gemäss Artikel 27
-dieser Verordnung sowie Auszug des entsprechenden Bankkontos in den Aktiven oder eine gleichwertige schriftliche Garantie der Standortgemeinde beziehungsweise -region.
 2
+
 Der Bedarfsnachweis für neu zu errichtende Mittelschulen gemäss Artikel 12 Absatz 2 des Mittelschulgesetzes umfasst:
 a)
 Antrag der Standortregion inklusive Beurteilung des Bedarfs für eine Mittelschule und der prognostizierten Anzahl beitragsberechtigter Schülerinnen und
@@ -199,7 +199,7 @@ Beschreibung des Ausbildungs- und Sprachkonzepts;
 c)
 Wertschöpfungsprognose.
 3
-Die Berichterstattung an das Amt erfolgt jährlich bis 31. Oktober gemäss den Vorgaben des für die entsprechende Abrechnungsperiode erteilten Leistungsauftrags.
+Die Berichterstattung an das Amt erfolgt gemäss den Vorgaben des für die entsprechende Abrechnungsperiode erteilten Leistungsauftrags. *
 Art. 16
 2. Inhalt
 1
@@ -237,14 +237,12 @@ f)
 Erhöhung um einen Zehntel des Aufwandes für Mobiliar- und EDV-Anschaffungen, welche während der Sanierung der Bündner Kantonsschule Halde und
 Plessur angefallen sind, erstmals für das Schuljahr 2015/16 und letztmals für
 das Schuljahr 2024/25;
+g)
+Erhöhung um einen Fünftel des Aufwandes für Mobiliar- und EDV-Anschaffungen, welche für den Neubau Mensa/Mediothek anfallen, erstmals in demjenigen Schuljahr, welches auf die Genehmigung der Schlussabrechnung folgt.
 
 5
 
 425.080
-g)
-
-Erhöhung um einen Fünftel des Aufwandes für Mobiliar- und EDV-Anschaffungen, welche für den Neubau Mensa/Mediothek anfallen, erstmals in demjenigen Schuljahr, welches auf die Genehmigung der Schlussabrechnung folgt.
-
 Art. 18
 Verwaltungskostenpauschale
 1
@@ -275,10 +273,6 @@ Art. 20
 Zusatzpauschale
 1
 Die Zusatzpauschale wird als ein von den verrechenbaren Schülereinheiten abhängiger Zuschlag auf der Betriebs- und der Investitionspauschale berechnet.
-
-6
-
-425.080
 Art. 21
 
 Talentförderung
@@ -288,7 +282,12 @@ Gesuche zur Durchführung von Förderprogrammen sind der Regierung nach Vorgaben
 enthalten die Beschreibung des Förderprogramms, die Kriterien zur Aufnahme ins
 Förderprogramm, Angaben zur jährlichen Leistungsüberprüfung und zum Einhalten
 von Qualitätsstandards, Bedingungen für das Ausscheiden aus dem Förderprogramm, Angaben zur Qualifikation des Personals für das Förderprogramm und Angaben über die zur Durchführung des Förderprogramms notwendige Infrastruktur.
+
+6
+
+425.080
 2
+
 Es sind Förderprogramme in den Bereichen Sport, Musik, Bildnerisches Gestalten,
 Mathematik und Naturwissenschaften möglich.
 3
@@ -324,25 +323,24 @@ c)
 25 Prozent des voraussichtlichen Gesamtbeitrages mit Valutadatum 20. April;
 d)
 individuelle Auszahlung mit Valutadatum 20. Juli;
-7
-
-425.080
 e)
-
 Schlusszahlung mit Valutadatum 20. September.
-
 Art. 25
 Schlusszahlung
 1
 Die Schlusszahlung des Ende Juli abgeschlossenen Schuljahres basiert auf den verrechenbaren Schülereinheiten sowie der neu berechneten Betriebs-, Verwaltungsund Investitionspauschale ergänzt mit der schulspezifischen Zusatzpauschale sowie
 der Sprach- und der Talentpauschale.
+
+7
+
+425.080
 Art. 26
 
 Finanzielle Notlage
 1. Definition
 1
-Als finanzielle Notlage gilt für eine Aktiengesellschaft der Tatbestand des Kapitalverlusts gemäss Artikel 725 Absatz 1 des Bundesgesetzes betreffend die Ergänzung
-des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht).
+Als finanzielle Notlage gilt für eine Aktiengesellschaft der Tatbestand des Kapitalverlusts gemäss Artikel 725a Absatz 1 des Bundesgesetzes betreffend die Ergänzung
+des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht). *
 2
 Als finanzielle Notlage gilt für eine Stiftung der Tatbestand der Feststellung einer
 Überschuldung durch die Revisionsstelle gemäss Artikel 84a Absatz 2 des Schweizerischen Zivilgesetzbuches.
@@ -366,10 +364,6 @@ Art. 28
 Betreuung Fachmaturitätsarbeit
 1
 Die Betreuung der Fachmaturitätsarbeiten durch die Lehrpersonen der Fachmaturitätsschulen wird pro Arbeit abgegolten.
-
-8
-
-425.080
 Art. 29
 Fachexpertinnen und -experten Fachmaturität
 1
@@ -381,7 +375,11 @@ Fachmaturität Gesundheit
 1
 Der Einführungs- und Vertiefungskurs am Bildungszentrum Gesundheit und Soziales ist obligatorischer Bestandteil der Fachmaturität Gesundheit und wird vom
 Kanton finanziert.
+8
+
+425.080
 2
+
 Die Koordinationsarbeiten des Bildungszentrums Surselva zur Erlangung der Fachmaturität Gesundheit werden pro beitragsberechtigte Schülerin beziehungsweise beitragsberechtigten Schüler mit einer Pauschale von 200 Franken abgegolten.
 
 5. Schlussbestimmungen
@@ -397,37 +395,127 @@ Der Vollzug obliegt dem Amt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 02.07.2019
+29.04.2024
+29.04.2024
+29.04.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
 
 10
 
 Inkrafttreten
 01.08.2019
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 Erlass
+Art. 9 Abs. 1
+Art. 12 Abs. 3
+Art. 13 Abs. 1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 15 Abs. 3
+Art. 26 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2019-013
+2024-009
+2024-009
+2024-009
+2024-025
+2024-025
+2024-025
+2024-025
+2024-025
+2024-025
 
 425.080
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 9 Abs. 1
+Art. 12 Abs. 3
+Art. 13 Abs. 1
+Art. 15 Abs. 3
+Art. 26 Abs. 1
 
 Beschluss
 02.07.2019
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+29.04.2024
+29.04.2024
+29.04.2024
+03.09.2024
+03.09.2024
 
 Inkrafttreten
 01.08.2019
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2019-013
+2024-025
+2024-025
+2024-025
+2024-025
+2024-009
+2024-009
+2024-009
+2024-025
+2024-025
 
 11
