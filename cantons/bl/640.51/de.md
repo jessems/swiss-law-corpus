@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.51"
 title: "Verordnung über die spezielle Förderung von sportbegabten Jugendlichen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.51/versions/3734/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.51/versions/3863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2064"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die spezielle Förderung von sportbegabten Jugendlichen
 
-Vom 31.08.2004 (Stand 01.01.2022)
+Vom 31.08.2004 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -89,11 +89,11 @@ beschliesst:
 
 <sup>2</sup> Sie werden gemäss Personalgesetzgebung auf der Basis von 42 Wochenstunden angestellt.
 
-<sup>3</sup> Anstellungsbehörde ist die Kommission.
+<sup>3</sup> Anstellungsbehörde ist die Schulleitung. \*
 
 ###### § 6 Klassenlehrerinnen und -lehrer
 
-<sup>1</sup> Die Kommission bestimmt die Klassenlehrerin oder den Klassenlehrer für die Sportklasse auf der Sekundarstufe I.
+<sup>1</sup> Die Schulleitung bestimmt die Klassenlehrerin oder den Klassenlehrer für die Sportklasse auf der Sekundarstufe I. \*
 
 <sup>2</sup> Für die Sportklassen der Sekundarstufe II bezeichnen die Schulleitungen der entsprechenden Schulen die Klassenlehrer und -lehrerinnen, welche je mit 1 zusätzlichen Jahreslektion für die Koordinationstätigkeiten entlastet werden. \*
 
@@ -123,7 +123,7 @@ beschliesst:
 
 - a. \* …
 - b. des Sportamts;
-- c. \* der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
+- c. \* der Hauptabteilung Berufs- und Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
 - d. des Amts für Volksschulen;
 - e. der Schulleitungen der Schulen, an denen Sportklassen geführt werden;
 - f. \* …
@@ -201,6 +201,8 @@ beschliesst:
 - c. schriftliche Verwarnung zuhanden der Erziehungsberechtigten, der Sportverantwortlichen und der Schulbeteiligten;
 - d. Ausschluss aus der Leistungssportförderung, was einen Übertritt in eine Regelschulklasse zur Folge hat.
 
+<sup>2</sup> Gegen Entscheide gemäss Abs. 1 Bst. d kann Beschwerde beim Regierungsrat erhoben werden. \*
+
 ###### § 10d \* Verhältnismässigkeit
 
 <sup>1</sup> Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein. Art und Dauer der Massnahme werden nach dem Verschulden des Schülers oder der Schülerin, nach den Umständen des Falls und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
@@ -211,7 +213,7 @@ beschliesst:
 
 <sup>1</sup> Die Kommission Leistungssportförderung sorgt in Absprache mit den Schulen, an welchen Sportklassen geführt werden, für eine einheitliche Disziplinarpraxis gegenüber Schülern und Schülerinnen der Leistungssportförderung Baselland.
 
-<sup>2</sup> Bei Disziplinarverstössen von Schülerinnen und Schülern mit einer Individuallösung sind die Lehrerinnen und Lehrer, die Schulleitung sowie der Schulrat der entsprechenden Schule für die Ergreifung von Massnahmen zuständig.
+<sup>2</sup> Bei Disziplinarverstössen von Schülerinnen und Schülern mit einer Individuallösung sind die Lehrerinnen und Lehrer, die Schulleitung sowie bei kommunalen Schulen der Schulrat oder, sofern sich die Gemeinde für die Schulführung durch den Gemeinderat entscheidet, der Gemeinderat der entsprechenden Schule für die Ergreifung von Massnahmen zuständig. \*
 
 ###### § 10f \* Rechtliches Gehör
 
@@ -288,6 +290,11 @@ GS 35.0233
 | 21.03.2017 | 01.03.2017 | § 10d Abs. 2 | geändert | GS 2017.020 |
 | 27.02.2018 | 01.03.2018 | § 3 Abs. 7 | eingefügt | GS 2018.008 |
 | 14.12.2021 | 01.01.2022 | § 8 Abs. 1, Bst. c. | geändert | GS 2021.118 |
+| 19.12.2023 | 01.08.2024 | § 5 Abs. 3 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 6 Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 8 Abs. 1, Bst. c. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 10c Abs. 2 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 10e Abs. 2 | geändert | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -317,12 +324,15 @@ GS 35.0233
 | § 5 Abs. 1 | 24.04.2007 | 01.08.2007 | geändert | GS 36.103 |
 | § 5 Abs. 1 | 28.04.2015 | 01.05.2015 | geändert | GS 2015.028 |
 | § 5 Abs. 1<sup>bis</sup> | 28.04.2015 | 01.05.2015 | eingefügt | GS 2015.028 |
+| § 5 Abs. 3 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 6 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 6 Abs. 2 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 6 Abs. 4 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 7 Abs. 3 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 7 Abs. 4 | 21.03.2017 | 01.03.2017 | aufgehoben | GS 2017.020 |
 | § 8 Abs. 1, Bst. a. | 28.04.2015 | 01.05.2015 | aufgehoben | GS 2015.028 |
 | § 8 Abs. 1, Bst. c. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 8 Abs. 1, Bst. c. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 8 Abs. 1, Bst. f. | 28.04.2015 | 01.05.2015 | aufgehoben | GS 2015.028 |
 | § 8 Abs. 2 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 8 Abs. 3 | 21.03.2017 | 01.03.2017 | aufgehoben | GS 2017.020 |
@@ -338,9 +348,11 @@ GS 35.0233
 | § 10a | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
 | § 10b | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
 | § 10c | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
+| § 10c Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 10d | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
 | § 10d Abs. 2 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 10e | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
+| § 10e Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 10f | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
 
 [^1]: SGS 100
