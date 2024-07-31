@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Verordnung vom 28. September 2007 über die Gebühren des Bundesamtes für Zivilluftfahrt (GebV-BAZL)"
 short: "GebV-BAZL"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2007-720-20210301-de-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2007-720-20240801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes<br>für Zivilluftfahrt
 
 (GebV-BAZL)
 
-vom 28. September 2007 (Stand am 1. März 2021)
+vom 28. September 2007 (Stand am 1. August 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -85,7 +85,7 @@ Ist der Landesindex der Konsumentenpreise seit Inkrafttreten oder seit der letzt
 
 Als Auslagen gelten über die Kosten nach Artikel 6 AllgGebV[^8] hinaus:
 
-- a.[^9] ...
+- a.[^9] …
 - b. Kosten, die durch Beweiserhebung, besondere Prüfungen, wissenschaftliche Untersuchungen oder die Beschaffung von Unterlagen oder Material verursacht werden;
 - c. Kosten, die durch Evaluationen und Stellungnahmen von Gemeinde-, Kantons- oder Bundesinstanzen beim Vollzug des Luftfahrtrechts entstehen;
 - d. ausserordentliche Kosten für die Ausbildung von Inspektorinnen und Inspektoren des BAZL, namentlich für die Aufnahme besonderer Flugzeugmuster ins Luftfahrzeugregister;
@@ -641,13 +641,28 @@ Für die Bearbeitung eines Gesuchs um Erteilung, Erneuerung oder Änderung einer
 
 <sup>3</sup> Für Sondergenehmigungen, Zusatz- und Ausnahmebewilligungen sowie alle anderen Genehmigungen, Prüfungen oder Bewilligungen sowie deren Änderung, Einschränkung oder Entzug wird eine Gebühr ohne Gebührenrahmen nach Zeitaufwand erhoben.
 
-# 7. Abschnitt: ...
+# 6a. Abschnitt:[^66] Zertifizierung, Überwachung und Registrierung von Dienstanbietern im Bereich U-Space
 
-###### Art. 45<sup>[^66]</sup>
+###### Art. 44a
+
+<sup>1</sup> Für die Zertifizierung eines Anbieters von U-Space-Diensten und von Anbietern gemeinsamer Informationsdienste werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
+
+|  | Minimalgebühr<br>Fr. | Maximalgebühr<br>Fr. |
+|---|---|---|
+| a. für die Erteilung | 10 000.– | 170 000.– |
+| b. für die Änderung, Einschränkung, Suspendierung oder den Entzug | 100.– | 50 000.– |
+| c. für die laufende Aufsicht (pro Dienstleistung) | 500.– | 50 000.– |
+| d. für ausserordentliche Inspektionen | 500.– | 50 000.– |
+
+<sup>2</sup> Für die Registrierung von Anbietern von U-Space-Diensten und von einzigen Anbietern gemeinsamer Informationsdienste wird eine Gebühr von 50 Franken erhoben.
+
+# 7. Abschnitt: …
+
+###### Art. 45<sup>[^67]</sup>
 
 # 8. Abschnitt: Ausbildungseinrichtungen
 
-###### Art. 46[^67] Für Flugpersonal
+###### Art. 46[^68] Für Flugpersonal
 
 <sup>1</sup> Für die Zertifizierung oder Bewilligung von Ausbildungsbetrieben oder synthetischen Ausbildungsgeräten oder -systemen für Flugpersonal werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
 
@@ -657,23 +672,23 @@ Für die Bearbeitung eines Gesuchs um Erteilung, Erneuerung oder Änderung einer
 | b. für die Genehmigung jeder Änderung, die Einschränkung oder den Entzug | 200.– | 250 000.– |
 | c. für die laufende Aufsicht (pro Dienstleistung) | 300.– | 20 000.– |
 
-<sup>1bis</sup> Für wiederkehrende Überprüfungen im Bereich Aufsicht über Flug- und Navigationsverfahrens-Übungsgeräte (FNPT) wird eine Gebühr von 1500 Franken pro Überprüfung erhoben.[^68]
+<sup>1bis</sup> Für wiederkehrende Überprüfungen im Bereich Aufsicht über Flug- und Navigationsverfahrens-Übungsgeräte (FNPT) wird eine Gebühr von 1500 Franken pro Überprüfung erhoben.[^69]
 
 <sup>2</sup> Für Sondergenehmigungen, Zusatz- und Ausnahmebewilligungen sowie alle anderen Genehmigungen, Prüfungen oder Bewilligungen sowie deren Änderung, Einschränkung oder Entzug wird eine Gebühr ohne Gebührenrahmen nach Zeitaufwand erhoben.
 
-<sup>3</sup> Für übermässigen Aufwand bei wiederkehrenden Überprüfungen im Bereich Aufsicht über FNPT wird eine Gebühr ohne Gebührenrahmen nach Zeitaufwand erhoben.[^69]
+<sup>3</sup> Für übermässigen Aufwand bei wiederkehrenden Überprüfungen im Bereich Aufsicht über FNPT wird eine Gebühr ohne Gebührenrahmen nach Zeitaufwand erhoben.[^70]
 
 ###### Art. 47 Für Instandhaltungspersonal
 
-<sup>1</sup> Für die Genehmigung einer Ausbildungseinrichtung für Instandhaltungspersonal einschliesslich des Gesuchs um Genehmigung der Einrichtung, des Ausbildungsprogramms und des Schulreglements werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:[^70]
+<sup>1</sup> Für die Genehmigung einer Ausbildungseinrichtung für Instandhaltungspersonal einschliesslich des Gesuchs um Genehmigung der Einrichtung, des Ausbildungsprogramms und des Schulreglements werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:[^71]
 
 |  | Minimalgebühr<br>Fr. | Maximalgebühr<br>Fr. |
 |---|---|---|
 | a. für die Erteilung | 1000.– | 100 000.– |
-| b.[^71] für die Erweiterung oder Änderung | 200.– | 100 000.– |
+| b.[^72] für die Erweiterung oder Änderung | 200.– | 100 000.– |
 | [tab] |  |  |
-| c.[^72] für die laufende Aufsicht (pro Dienstleistung) | 200.– | 50 000.– |
-| d.[^73] für ausserordentliche Inspektionen | 200.– | 50 000.– |
+| c.[^73] für die laufende Aufsicht (pro Dienstleistung) | 200.– | 50 000.– |
+| d.[^74] für ausserordentliche Inspektionen | 200.– | 50 000.– |
 
 <sup>2</sup> Die Bearbeitung des Gesuchs um Genehmigung des Betriebshandbuchs und die Betriebsprüfung sind in der Gebühr inbegriffen.
 
@@ -693,7 +708,7 @@ Zur Infrastruktur der Luftfahrt im Sinne dieser Verordnung gehören folgende Anl
 - a. Flughäfen;
 - b. Flugfelder;
 - c. Hubschrauber-Flugfelder;
-- d. Militärflugplätze, soweit diese für eine zivile Mitbenützung im Sinne von Artikel 30 der Verordnung vom 23. November 1994[^74] über die Infrastruktur der Luftfahrt (VIL) offen stehen;
+- d. Militärflugplätze, soweit diese für eine zivile Mitbenützung im Sinne von Artikel 30 der Verordnung vom 23. November 1994[^75] über die Infrastruktur der Luftfahrt (VIL) offen stehen;
 - e. Flugsicherungsanlagen.
 
 ###### Art. 49 Gebühren für die Anlagen
@@ -709,7 +724,7 @@ Zur Infrastruktur der Luftfahrt im Sinne dieser Verordnung gehören folgende Anl
 | e. für die Erstellung eines Lärmbelastungskatasters | 250.– | 150 000.– |
 | f. für die Festlegung von Projektierungszonen und Baulinien | 200.– | 50 000.– |
 | g. für die Pläne der Sicherheitszone | 200.– | 50 000.– |
-| h. für Bauten, die nicht dem Plangenehmigungsverfahren im Sinne von Artikel 28 VIL[^75] unterstehen | 200.– | 10 000.– |
+| h. für Bauten, die nicht dem Plangenehmigungsverfahren im Sinne von Artikel 28 VIL[^76] unterstehen | 200.– | 10 000.– |
 
 <sup>2</sup> Für die Bearbeitung eines Gesuchs um eine Projektgenehmigung nach flugtechnischen Kriterien im Sinne von Artikel 29 VIL wird eine Gebühr nach Zeitaufwand innerhalb eines Gebührenrahmens von 150 bis 10 000 Franken bemessen.
 
@@ -727,13 +742,13 @@ Für alle anderen Verfügungen und Dienstleistungen im Zusammenhang mit der Aufs
 
 ###### Art. 52 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. September 1989[^76] über die Gebühren des Bundesamtes für Zivilluftfahrt wird aufgehoben.
+Die Verordnung vom 25. September 1989[^77] über die Gebühren des Bundesamtes für Zivilluftfahrt wird aufgehoben.
 
 ###### Art. 53 Übergangsbestimmung
 
 Die Gebühren für Verwaltungshandlungen, die beim Inkrafttreten dieser Verordnung angefangen, aber noch nicht abgeschlossen sind, richten sich nach bisherigem Recht.
 
-###### Art. 53a[^77] Übergangsbestimmung zur Änderung vom 28. Oktober 2015
+###### Art. 53a[^78] Übergangsbestimmung zur Änderung vom 28. Oktober 2015
 
 Die Gebühren für Verwaltungshandlungen, die beim Inkrafttreten der Änderung vom 28. Oktober 2015 angefangen, aber noch nicht abgeschlossen sind, richten sich nach bisherigem Recht.
 
@@ -806,15 +821,16 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^63]: SR 748.132.3
 [^64]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. März 2021 (AS 2021 83).
 [^65]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. März 2021 (AS 2021 83).
-[^66]: Aufgehoben durch Ziff. I der V vom 3. Febr. 2021, mit Wirkung seit 1. März 2021 (AS 2021 83).
-[^67]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4411).
-[^68]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. März 2021 (AS 2021 83).
+[^66]: Eingefügt durch Ziff. III der V vom 14. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 297).
+[^67]: Aufgehoben durch Ziff. I der V vom 3. Febr. 2021, mit Wirkung seit 1. März 2021 (AS 2021 83).
+[^68]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4411).
 [^69]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. März 2021 (AS 2021 83).
-[^70]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4411).
+[^70]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. März 2021 (AS 2021 83).
 [^71]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4411).
-[^72]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5413).
+[^72]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4411).
 [^73]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5413).
-[^74]: SR 748.131.1
+[^74]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5413).
 [^75]: SR 748.131.1
-[^76]: [AS 1989 2216, 1993 2749, 1995 5219, 1997 2779 Ziff. II 53, 2003 1195, 2005 2695 Ziff. II 5]
-[^77]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4411).
+[^76]: SR 748.131.1
+[^77]: [AS 1989 2216; 1993 2749; 1995 5219; 1997 2779 Ziff. II 53; 2003 1195; 2005 2695 Ziff. II 5]
+[^78]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4411).
