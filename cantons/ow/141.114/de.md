@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.114"
 title: "Ausführungsbestimmungen über die Spesenentschädigungen und Zulagen im Staatsdienst"
 lang: "de"
-version: "2013-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.114/versions/765/show_as_json"
+version: "2024-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.114/versions/1877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12655"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Spesenentschädigungen und Zulagen im Staatsdienst
 
-vom 14.03.2000 (Stand 01.06.2013)
+vom 14.03.2000 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -129,9 +129,9 @@ beschliesst:
 
 ###### Art. 10b \* Zulagen für Führungs- und Zusatzaufgaben
 
-<sup>1</sup> Prorektoren und Prorektorinnen an der Kantonsschule und am Berufs- und Weiterbildungszentrum sowie Gruppenleiter und Gruppenleiterinnen bei der Kantonspolizei erhalten für ihre Führungsaufgabe (mit Verbleib in der angestammten Funktionsstufe) eine Zulage von Fr. 500.– monatlich.
+<sup>1</sup> Prorektoren und Prorektorinnen an der Kantonsschule und am Berufs- und Weiterbildungszentrum erhalten für ihre Führungsaufgabe (mit Verbleib in der angestammten Funktionsstufe) eine Zulage von Fr. 500.– monatlich. \*
 
-<sup>2</sup> Stellvertreter und Stellvertreterinnen der Gruppenleitung bei der Kriminal- sowie bei der Verkehrs- und Sicherheitspolizei erhalten (mit Verbleib in der angestammten Funktionsstufe) eine Zulage von Fr. 200.– monatlich.
+<sup>2</sup> Bei der Kantonspolizei erhalten (mit Verbleib in der angestammten Funktionsstufe) die Fachverantwortlichen in den Abteilungen, die Stellvertretungen der Gruppenleitungen und die Stellvertretung der Abteilungsleitung in der Kommandoabteilung eine Zulage von Fr. 200.– monatlich. \*
 
 <sup>3</sup> Bei Vakanzen in Führungspositionen oder Arbeitsausfall von Mitarbeitenden infolge Krankheit oder Unfall von mehr als einem Monat kann einem Mitarbeiter oder einer Mitarbeiterin durch den Departementsvorsteher oder die Departementsvorsteherin unter Einbezug des Personalamts eine befristete Zulage abgestuft bis höchstens Fr. 500.– pro Monat bewilligt werden.
 
@@ -178,8 +178,9 @@ geändert durch
 - Nachtrag vom 19. Oktober 2004, in Kraft seit 1. November 2004 (OGS 2004, 65),
 - Nachtrag vom 11. Juli 2006, in Kraft rückwirkend seit 1. Juli 2006 (OGS 2006, 56),
 - die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86 Ziff. 3),
-- Nachtrag vom 28. Juni 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 41)
-- Nachtrag vom 30. April 2013, in Kraft seit 1. Juni 2013 (OGS 2013, 25 und 26)
+- Nachtrag vom 28. Juni 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 41),
+- Nachtrag vom 30. April 2013, in Kraft seit 1. Juni 2013 (OGS 2013, 25 und 26),
+- Nachtrag vom 30. April 2024, in Kraft seit 1. August 2024 (OGS 2024, 6)
 
 OGS 2000, 26
 
@@ -204,6 +205,8 @@ OGS 2000, 26
 | 30.04.2013 | 01.06.2013 | Art. 10 Abs. 3, a., 3. | eingefügt | OGS 2013, 25 und 26 |
 | 30.04.2013 | 01.06.2013 | Art. 10b | eingefügt | OGS 2013, 25 und 26 |
 | 30.04.2013 | 01.06.2013 | Art. 11 Abs. 1, 3. | eingefügt | OGS 2013, 25 und 26 |
+| 30.04.2024 | 01.08.2024 | Art. 10b Abs. 1 | geändert | OGS 2024, 6 |
+| 30.04.2024 | 01.08.2024 | Art. 10b Abs. 2 | geändert | OGS 2024, 6 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -224,6 +227,8 @@ OGS 2000, 26
 | Art. 10 Abs. 4 | 09.12.2003 | 01.01.2004 | eingefügt | OGS 2003, 56 |
 | Art. 10a | 28.06.2011 | 01.01.2012 | eingefügt | OGS 2011, 41 |
 | Art. 10b | 30.04.2013 | 01.06.2013 | eingefügt | OGS 2013, 25 und 26 |
+| Art. 10b Abs. 1 | 30.04.2024 | 01.08.2024 | geändert | OGS 2024, 6 |
+| Art. 10b Abs. 2 | 30.04.2024 | 01.08.2024 | geändert | OGS 2024, 6 |
 | Art. 11 Abs. 1, 1., c. | 09.12.2003 | 01.01.2004 | geändert | OGS 2003, 56 |
 | Art. 11 Abs. 1, 3. | 30.04.2013 | 01.06.2013 | eingefügt | OGS 2013, 25 und 26 |
 
