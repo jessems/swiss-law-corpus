@@ -1,1576 +1,471 @@
 ---
 jurisdiction: "VS"
 number: "721.100"
-title: "Verordnung über den Wasserbau"
+title: "Verordnung über die Naturgefahren und den Wasserbau"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/98989/fr"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.100/versions/3340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19375"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.100
 
-Ordonnance
-sur l'aménagement des cours d'eau
-du 05.12.2007 (état 01.07.2011)
+Ordonnance<br>sur les dangers naturels et l'aménagement des cours d'eau
+
+(ODNACE)
+
+du 17.07.2024 (état 01.08.2024)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 alinéa 2 de la Constitution cantonale;
-vu l'article 2 alinéa 3 et l'article 61 de la loi sur l'aménagement des cours
-d'eau du 15 mars 2007;
-sur la proposition du Département des transports, de l'équipement et de
-l'environnement,
+
+vu l'article 65 alinéa 2 de la loi les dangers naturels et l'aménagement des cours d'eau du 10 juin 2022 (LDNACE);
+
+sur la proposition du département en charge de l'environnement,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-Objet
+###### Art. 1 But et champ d'application
 
-L'ordonnance sur l'aménagement des cours d'eau (ci-après: ordonnance)
-contient les dispositions d'exécution de la loi sur l'aménagement des cours
-d'eau (ci-après: loi), dans la mesure où elles ne sont pas contenues dans
-des lois spéciales.
-1
+<sup>1</sup> L’ordonnance sur les dangers naturels et l’aménagement des cours d’eau (ci-après: l'ordonnance) contient les dispositions d’exécution de la loi sur les dangers naturels et l’aménagement des cours d’eau (ci-après: la loi) dans la mesure où elles ne sont pas contenues dans des lois spéciales.
 
-Art. 2
+# 2 Répartition des compétences
 
-Inventaire des eaux publiques superficielles
+###### Art. 2 Entités administratives en charge des différents types de dangers naturels
 
-Les eaux publiques superficielles soumises à la loi et à la présente ordonnance sont dressées dans un inventaire et représentées sur un plan.
-1
+<sup>1</sup> Pour les dangers naturels, les services et organismes suivants sont référents:
 
-Les écoulements d'eau temporaires de moindre importance situés dans
-l'aire forestière et qui ne sont pas intégrés dans l'inventaire relèvent du droit
-forestier.
-2
+- a) service en charge des dangers naturels, des cours d'eau et lacs (ci-après: le service): dangers hydrologiques, dangers géologiques gravitaires, dangers d'avalanche, dangers glaciaires (ci-après: dangers gravitaires);
+- b) service en charge de la sécurité civile avec l'appui du service en charge des dangers naturels: dangers tectoniques (tremblements de terre);
+- c) service en charge des forêts avec l'appui du service en charge de la sécurité civile : danger d'incendie de forêt;
+- d) service en charge de l'agriculture avec l’appui du service en charge de la sécurité civile et du service en charge de l'environnement : danger de sécheresse;
+- e) service en charge de la santé publique: effets de vague de chaleur ou de froid sur la santé de la population;
+- f) service en charge des eaux souterraines: danger de remontée de nappe phréatique;
+- g) service en charge de la mobilité avec l'appui du service en charge des dangers naturels: tous les dangers naturels qui concernent les voies publiques cantonales au sens de la loi sur les routes;
+- h) organismes fédéraux et cantonaux compétents avec l'appui de la police cantonale: diffusion des avis de dangers météorologiques.
 
-L'inventaire et le plan y relatif sont mis à l'enquête publique par le département en charge des cours d'eau pendant 30 jours, les communes concernées entendues. La publication a lieu par insertion dans le Bulletin officiel et
-dans la commune de situation selon l'usage local. Les oppositions dûment
-motivées doivent être adressées par écrit au département.
-3
+<sup>2</sup> Dans le cadre de la planification et de l’élaboration de tout projet lié à la gestion intégrée des risques liés aux dangers gravitaires que le canton soutient financièrement, le service est l’interlocuteur direct des communes, des propriétaires d’infrastructures et des propriétaires privés. Il assure la coordination avec les services concernés et organismes spécialisés.
 
-* Tableaux des modifications à la fin du document
+<sup>3</sup> Lorsque des dangers naturels menacent des domaines entrant dans la compétence de différentes collectivités publiques ou de propriétaires d’infrastructures, ces derniers doivent se coordonner. En cas de nécessité ou de demande de leur part cette coordination peut être assurée par les services compétents.
 
-1
+<sup>4</sup> Si des tiers, notamment des propriétaires d’infrastructures, souhaitent mettre à l’étude eux-mêmes certains aménagements de cours d'eau, ils doivent demander aux communes concernées une délégation de compétence au sens de l'article 5 alinéa 3 de la loi.
 
-721.100
-Le département transmet l'inventaire et le plan, et le cas échéant, le dossier d'opposition accompagné d'un rapport explicatif au Conseil d'Etat pour
-approbation.
-4
+###### Art. 3 Délégation de tâches cantonales
 
-L'inventaire et le plan lient les autorités et les particuliers dès l'entrée en
-force de la décision d'approbation du Conseil d'Etat publiée au Bulletin officiel.
-5
+<sup>1</sup> La délégation des tâches du canton aux communes ou à des tiers fait l'objet d'un contrat de prestations.
 
-Art. 3
+<sup>2</sup> Le service compétent assure la supervision des tâches déléguées.
 
-Lac Léman
+<sup>3</sup> Pour les tâches qui leur sont déléguées les communes et les tiers informent immédiatement le canton en cas de constat d'anomalie importante.
 
-Le canton est responsable des mesures d'entretien et d'aménagement
-concernant le lac Léman sur son territoire.
-1
+###### Art. 4 Délégation de tâches communales
 
-Il coordonne ses activités avec celles des autorités françaises, vaudoises
-et genevoises et prend en considération autant que possible les intérêts
-des communes riveraines.
-2
+<sup>1</sup> Les communes qui délèguent des tâches à des tiers doivent en assumer la supervision.
 
-Art. 4
+<sup>2</sup> Pour les cas dépassant les tâches simples et régulières et si une aide financière est attendue, le service compétent doit en être informé et donner son accord à la délégation.
 
-Rhône
+###### Art. 5 Relations avec les cantons et pays voisins pour les aménagements des cours d'eau et lacs
 
-Le canton est responsable de l'aménagement du Rhône et de son entretien.
-1
+<sup>1</sup> Lors de l'exécution des tâches d'entretien et d'aménagement du Rhône, du Léman et des cours d'eau et lacs communaux, l'autorité compétente prend en considération les intérêts des communes, des cantons et des pays riverains.
 
-Lors de l'exécution de ses tâches, il prend en considération les intérêts
-des communes riveraines.
-2
+<sup>2</sup> Le canton coordonne ses activités avec les autorités vaudoises pour le tronçon commun du Rhône.
 
-Il coordonne ses activités avec les autorités vaudoises pour le tronçon
-commun du Rhône.
-3
+<sup>3</sup> Le canton coordonne ses activités avec les autorités vaudoises, genevoises et françaises pour le Léman.
 
-Art. 5
+###### Art. 6 Compétences pour l'inventaire cantonal des cours d'eau et lacs
 
-Notions spécifiques
+<sup>1</sup> Les cours d'eau et lacs soumis à la loi ainsi qu'à la présente ordonnance sont répertoriés dans l'inventaire cantonal et les plans tenus à jour par le service.
 
-Les notions spécifiques sont définies dans un glossaire annexé à la présente ordonnance.
-1
+<sup>2</sup> Les principes décrivant les cours d'eau et lacs retenus dans cet inventaire font l'objet d'une directive du département en charge des cours d’eaux et lacs et des dangers naturels (ci-après: le département).
 
-Elles concernent notamment l'entretien des cours d'eau, les système de
-prévision et d'alerte, l'objectif de protection, le mode de gestion des risques
-résiduels, les espaces d'inondation potentielle, les surfaces d'écrêtement
-des crues, les mesures de renaturation, l'emprise et l'espace du cours
-d'eau, les lits majeur et mineur, les mesures de protection active, les mesures de protection passive, les mesures organisationnelles, les travaux
-d'urgence et les dégâts supplémentaires provoqués par des mesures
-d'aménagement.
-2
+# 3 Gestion intégrée des risques
 
-2
+###### Art. 7 Gestion intégrée des risques, besoin d'agir
 
-721.100
-Art. 6
+<sup>1</sup> La gestion intégrée des risques comprend l'analyse des risques et la planification intégrée des mesures.
 
-Fonctions des cours d'eau
+<sup>2</sup> L'analyse des risques est une procédure par laquelle les risques sont identifiés et quantifiés en fonction du danger et de l'ampleur des dommages.
 
-Tout aménagement de cours d'eau vise le maintien, l'amélioration ou la
-restauration des fonctions suivantes:
-1
+<sup>3</sup> La planification intégrée des mesures consiste à combiner de manière optimale les mesures de prévention, de conduite, d'intervention et de construction afin de réduire les risques à un niveau acceptable et économiquement supportable.
 
-a)
-b)
+<sup>4</sup> Le besoin d'agir est déterminé sur la base de l'analyse des risques et des objectifs de protection.
 
-c)
+<sup>5</sup> En cas de danger avéré, les communes sur leur territoire doivent appliquer la gestion intégrée des risques. Au minimum le devoir d'information doit être respecté.
 
-fonction sécuritaire: assurer la protection des personnes, animaux et
-biens matériels importants de manière différenciée et durable;
-fonction environnementale: maintenir, améliorer ou restaurer les biotopes pour la faune et la flore aquatiques et riveraines, la mise en réseau des espaces naturels, la qualité des eaux et la qualité du paysage;
-fonction socio-économique: permettre ou intégrer le développement
-d'activités de tourisme et de loisir ainsi que l'exploitation des ressources naturelles liées au cours d'eau.
+###### Art. 8 Compétences communales hors zones à bâtir
 
-Art. 7
+<sup>1</sup> En dehors des zones à bâtir, pour les biens à protéger tels que définis dans leurs objectifs de protection, les communes procèdent à une pesée d'intérêts pour évaluer le besoin d'agir.
 
-Projets de peu d'importance
+###### Art. 9 Objectifs de protection
 
-Sont considérés comme des projets de peu d'importance les travaux qui
-concernent des réfections ponctuelles effectuées soit sur un ouvrage, soit
-dans un cours d'eau. Ces travaux portent notamment sur la remise en état
-de niches d'arrachement, la réparation de dégâts (remplacement d'enrochements ou de rampes en enrochement, réfection de seuils, remise en
-état de berges), la reprise en sous-oeuvre, les mesures de protection de
-bâtiments existants, les stabilisations locales de talus.
-1
+<sup>1</sup> Pour les objets dont la protection est de compétence cantonale ainsi que pour les domaines dont la protection fait l'objet de subventions cantonales, le département fixe des objectifs de protection en fonction de la nature de l’objet et de son exposition au danger.
 
-Les travaux qui modifient la situation antérieure du cours d'eau ou de l'ouvrage en influençant notablement les conditions d'écoulement ou environnementales sont considérés comme des aménagements de cours d'eau et
-sont soumis à la procédure d'approbation des plans.
-2
+###### Art. 10 Cadastre des ouvrages de protection
 
-Les travaux créant ou aggravant des déficits sécuritaires, écologiques ou
-paysagers dans l'espace cours d'eau sont considérés comme des travaux
-d'aménagement et sont soumis à la procédure d'approbation des plans.
-3
+<sup>1</sup> Le service établit et tient à jour le cadastre des ouvrages de protection qu'il a contribué à financer.
 
-Art. 8
+<sup>2</sup> Pour les autres ouvrages, le service décide en fonction de leur importance s'ils doivent être introduits dans le cadastre et en informe le propriétaire cas échéant.
 
-Modifications de projets
+###### Art. 11 Contenu du dossier de carte de danger
 
-Des modifications peuvent survenir tant sur un projet approuvé qu'au
-cours des travaux; elles doivent être justifiées soit par des contraintes techniques nouvelles, soit par une optimisation supplémentaire de la fonction
-sécuritaire, environnementale ou socio-économique.
-1
+<sup>1</sup> Le dossier de carte de danger inclut en annexe les documents nécessaires à la mise à l'enquête publique des zones de danger
 
-Les modifications importantes d'un projet approuvé nécessitent une nouvelle procédure d'approbation des plans.
-2
+<sup>2</sup> Les documents nécessaires à la mise à l'enquête publique des zones de danger sont les prescriptions et les plans de zones de danger.
 
-3
+<sup>3</sup> Le rapport descriptif des cartes de danger inclut un chapitre décrivant les zones à bâtir et infrastructures importantes affectées par les périmètres de danger.
 
-721.100
-Les modifications mineures d'un projet approuvé font l'objet d'un avis personnel aux personnes physiques ou morales directement touchées par les
-modifications.
-3
+<sup>4</sup> Les plans des zones de danger sont en principe dressés à l'échelle 1:5'000 ou 1:10'000 hors de la zone à bâtir, respectivement 1:2'000 dans la zone à bâtir
 
-4
+###### Art. 12 Plans d’alarme et d'intervention
 
-Une modification est considérée comme mineure si:
+<sup>1</sup> Les documents constitutifs des plans d’alarme et d'intervention sont décrits dans les recommandations cantonales et fédérales ad hoc.
 
-a)
-b)
+<sup>2</sup> Le plans d’alarme et d'intervention permet de limiter les dommages. Sa priorité est la protection des personnes, vient ensuite la protection des biens de valeur notable et de l'environnement.
 
-aucun intérêt important des riverains concernés n'est touché;
-les caractéristiques principales du projet demeurent inchangées, à savoir notamment le concept général, l'implantation de l'ouvrage ou le
-tracé projeté. Des écarts peuvent être tolérés.
+<sup>3</sup> Le plans d’alarme et d'intervention s'adresse à toutes les organisations partenaires chargées de la protection de la population. Outre son élaboration, son appropriation et sa mise en oeuvre par les organisations partenaires doivent être assurées.
 
-2 Organisation
-Art. 9
+<sup>4</sup> Le plans d’alarme et d'intervention est établi en priorité pour tous les processus de danger ayant une certaine prévisibilité par les autorités compétentes en conformité avec les directives fédérales.
 
-Compétences
+<sup>5</sup> Pour les dangers naturels soudains, pour lesquels le temps de réaction est insuffisant, notamment pour les chutes de pierres et les orages, il est recommandé d'avoir un plans d’alarme et d'intervention simplifié.
 
-Le Conseil d'Etat, sous réserve de ses compétences financières, conclut
-les conventions-programmes avec la Confédération.
-1
+###### Art. 13 Espace réservé aux cours d’eau et lacs
 
-2
+<sup>1</sup> Le dossier de mise à l’enquête publique comporte des plans, des prescriptions et un rapport qui synthétise les éléments techniques développés pour l’établissement de l’espace réservé aux cours d’eau et lacs.
 
-Le département est compétent:
+<sup>2</sup> Les plans composant le dossier sont en principe dressés à l'échelle 1:5'000 ou 1:10'000 hors de la zone à bâtir, respectivement 1:2'000 dans la zone à bâtir.
 
-a)
-b)
-3
+<sup>3</sup> Les exigences du dossier d’enquête publique sont définies dans une directive du département laquelle est contraignante pour les autorités.
 
-Le service des routes et des cours d'eau est chargé:
+<sup>4</sup> Les dossiers de mise à l'enquête publique qui concernent les constructions dans l'espace réservé aux cours d'eau et lacs doivent contenir la justification du projet selon les conditions décrites dans l'ordonnance fédérale sur la protection des eaux (art. 41c OEaux).
 
-a)
-b)
+###### Art. 14 Revitalisation des cours d'eau et lacs
 
-c)
+<sup>1</sup> Les propriétaires des cours d'eaux et lacs doivent développer, avec l'appui du service, les projets de revitalisation retenus dans la planification cantonale ou identifiés à l'échelle régionale.
 
-4
+<sup>2</sup> Le service assure auprès des propriétaires des cours d'eau et lacs un suivi de la mise en oeuvre des projets de revitalisation prévus notamment dans la planification cantonale.
 
-pour l'approbation des planifications quadriennales et annuelles de
-l'entretien des cours d'eau communaux;
-pour la négociation des conventions-programmes.
-de l'élaboration du plan sectoriel des cours d'eau et des plans d'aménagement du Rhône et du lac Léman;
-du conseil aux communes et leur soutien dans l'élaboration des plans
-d'aménagement des cours d'eau et des projets d'exécution communaux; il veille en particulier au respect des bases légales et des
-normes en la matière;
-l'élaboration des bases nécessaires à la protection contre les crues et
-à la renaturation des cours d'eau, notamment:
-1.
-la planification des bases de dangers et des priorités d'aménagement, les communes entendues,
-2.
-les propositions de conventions-programmes,
-3.
-le controlling des conventions-programmes, d'entente avec la
-Confédération,
+<sup>3</sup> Il définit avec les propriétaires des cours d'eau et lacs, ainsi qu'avec les services concernés, les conditions cadres permettant d'élaborer les projets.
 
-721.100
-4.
+###### Art. 15 Plans d'aménagement des cours d'eau et lacs
 
-d)
+<sup>1</sup> Lorsque les autorités compétentes ont décidé d'élaborer un plan d'aménagement, selon l’article 16 alinéa 3 de la loi, il sert de base pour les projets de mise à l'enquête publique.
 
-les projets de base notamment dans les domaines des prévisions de crues, des systèmes d'alerte, des réseaux de mesures,
-des systèmes d'informations à référence spatiale, ainsi que les
-études de base de dangers en collaboration avec la Confédération et les instituts de recherche;
-de la collaboration avec le service des forêts et du paysage pour la
-définition des mesures concernant les boisements et la végétation riveraine situés dans l'espace cours d'eau.
+<sup>2</sup> Les plans d'aménagement des cours d'eau et lacs prennent en compte de manière équilibrée les intérêts sécuritaires, environnementaux et socio-économiques dans les bassins versants concernés.
 
-Le service de l'aménagement du territoire est chargé de la procédure
-d'approbation du plan sectoriel des cours d'eau.
-4
+<sup>3</sup> Ils contiennent principalement:
 
-Le service administratif et juridique du département dont relève les cours
-d'eau est chargé de la procédure d'approbation des plans d'aménagement
-des cours d'eau et des projets d'exécution cantonaux et communaux.
-5
+- a) un rapport technique intersectoriel sur les eaux et leur gestion dans le bassin versant;
+- b) un dossier de plans indiquant notamment l'espace réservé aux eaux et les variantes d'étude;
+- c) la nécessité des mesures projetées et la justification de la variante retenue;
+- d) l'aperçu des dangers naturels existants avant et après aménagement;
+- e) une analyse des impacts du projet sur l'environnement et sur les domaines touchés par la variante retenue;
+- f) si nécessaire, les besoins en terrain, les propositions de compensation des surfaces agricoles utiles et d'assolement, de modification des espaces réservés aux eaux approuvés et du plan d'affectation des zones et des règlementations y relatives.
 
-Art. 10
+<sup>4</sup> Pour les embouchures, le canton veille à la coordination des aménagements des cours d'eau latéraux et du Rhône.
 
-Autorité communale - Association de communes
+<sup>5</sup> Les plans d’aménagement sont établis en principe à l'échelle 1:10'000, si nécessaire à l'échelle 1:5'000.
 
-L'autorité communale au sens de la loi et de l'ordonnance est le conseil
-municipal. Il est compétent pour:
-1
+<sup>6</sup> Le niveau de détail des études à effectuer est précisé par les services concernés, de cas en cas, afin de prendre en considération les différentes problématiques à analyser.
 
-a)
-b)
+###### Art. 16 Contrôle et entretien des ouvrages de protection, des cours d'eau et lacs
 
-c)
+<sup>1</sup> L'autorité compétente ou les tiers au sens des articles 4 et 5 de la loi établissent une planification du contrôle et de l'entretien des ouvrages de protection, des cours d'eau et lacs. Ces plans doivent être adaptés aux prescriptions des législations spéciales en vigueur.
 
-l'établissement des plans d'aménagement et des projets d'exécution
-des cours d'eau communaux situés sur son territoire;
-l'entretien des cours d'eau communaux sis sur son territoire ainsi que
-la planification quadriennale et annuelle de l'entretien; cette planification est soumise au département pour approbation;
-la prise de mesures d'urgence lors d'intempéries.
+<sup>2</sup> Le canton établit une planification pluriannuelle pour l'entretien des cours d'eau et lacs cantonaux.
 
-Pour l'accomplissement de leurs tâches, les communes peuvent collaborer conformément aux dispositions de la loi sur les communes.
-2
+<sup>3</sup> Les communes établissent une planification pluriannuelle pour l'entretien des cours d'eau et lacs. Cette planification est renouvelée tous les ans.
 
-Si le Conseil d'Etat doit ordonner la création d'une association de communes, le service des affaires intérieures est chargé de la procédure y relative.
-3
+<sup>4</sup> Le service établit des recommandations qui décrivent par domaine spécifique les tâches attendues pour l'entretien des ouvrages de protection, des cours d'eau et lacs. L'autorité compétente ou les tiers au sens des articles 4 et 5 de la loi doivent en tenir compte.
 
-Art. 11
+###### Art. 17 Mesures préventives et indemnisations pour les installations hydroélectriques
 
-Délégation de l'entretien des cours d'eau cantonaux
+<sup>1</sup> En cas de prévision de crue pouvant potentiellement mettre en danger la population ou causer des dégâts significatifs, le Conseil d'Etat, ou l'Organe cantonal de conduite (OCC) par délégation, en collaboration avec les exploitants des aménagements hydroélectriques, prend les décisions nécessaires dans le but de diminuer les débits dans les principaux cours d'eau, notamment en assurant les transferts d'eau nécessaires à la libération préventive de volumes de rétention des crues ou à la rétention lors de la pointe de crue dans les principaux barrages.
 
-Le canton peut déléguer aux communes ou confier à des tiers les tâches
-suivantes relatives à l'entretien des cours d'eau cantonaux:
-1
+<sup>2</sup> Le Conseil d'Etat, ou l'OCC par délégation, peut exiger des exploitants des aménagements hydroélectriques de lui fournir la planification des opérations programmées. Si nécessaire, une exploitation différente peut être imposée.
 
-a)
-b)
-c)
+<sup>3</sup> L'imposition de mesures d'exploitation différentes de celles prévues se fait par ordre de police.
 
-la vérification de l'état des berges et des digues;
-la réalisation des travaux d'entretien courant (soins à la végétation,
-enlèvement des limons, remise en place de blocs, etc.);
-la prise de mesures d'urgence en cas d'intempéries.
-5
+<sup>4</sup> Le calcul du montant des dommages se fait par comparaison entre le programme prévu et le programme réalisé suite aux ordres de police. Les différences entre ces programmes ainsi que leurs conséquences, notamment le niveau final de la retenue et le volume déversé, sont étudiées en détail pour calculer les pertes effectives de volume ayant un impact sur la production d'électricité. Ces pertes seront dédommagées sur la base du prix de revient de la production d’électricité de l’aménagement.
 
-721.100
-2
+<sup>5</sup> En cas d'imposition de mesures, un éventuel dédommagement est envisageable dès lors que le préjudice économique dépasse le 2 pour cent de la moyenne des 3 dernières années des charges annuelles liées à la production d’électricité de l’exploitant de l’aménagement hydroélectrique. Le dédommagement concerne uniquement le dépassement de ce seuil de 2 pour cent.
 
-Les communes chargées de tâches déléguées informent le canton:
+<sup>6</sup> Aucun dédommagement lié à la perte de flexibilité, aux pénalités facturées par des partenaires des sociétés de production ou aux pénalités facturées par la société nationale responsable du réseau de transport de l'électricité n’est accordé.
 
-a)
-b)
+<sup>7</sup> Les pertes effectives de volume sont considérées comme un débit non utilisable au sens de l’article 22 alinéa 1 du règlement concernant l'exécution de la loi sur l'utilisation des forces hydrauliques (RELcFH).
 
-de l'état des berges et des digues;
-des travaux prévus annuellement et pour quatre ans.
+<sup>8</sup> Les montants des dommages sont prélevés sur le fonds des dommages non assurables selon l'article 69 de la loi sur l'utilisation de forces hydrauliques (LcFH).
 
-En cas de constat d'anomalie importante, la commune informe immédiatement le canton.
-3
+<sup>9</sup> Afin de pouvoir appréhender les conséquences d’un ordre de police par le Conseil d'État ou l’OCC, des négociations préalables à une convention sont organisées en présence des services concernés, notamment le service en charge de l'énergie, le service en charge de la sécurité civile, le service en charge des dangers naturels, et des représentants des exploitants des aménagements hydroélectriques pour définir la procédure de l'ordre de police ainsi que la méthode et les paramètres du dédommagement.
 
-La délégation des tâches d'entretien aux communes fait l'objet d'une indemnisation correspondante, précisée dans un mandat de prestations.
-4
+###### Art. 18 Mesures organisationnelles
 
-Les modalités sont réglées dans une décision du Conseil d'Etat ou du département dans les limites de leurs compétences financières. Le département assure la supervision des tâches déléguées.
-5
+<sup>1</sup> Les mesures organisationnelles comprennent principalement les systèmes de prévision et d'alerte, l'établissement des plans d'alarme et d'intervention ainsi que leur exécution.
 
-Art. 12
+<sup>2</sup> En cas de danger important, direct et imminent, et en application de l'article 11 alinéa 2 de la loi, la mise en sécurité des personnes, se fait sur ordre de l'autorité compétente.
 
-Délégation de l'entretien communal
+<sup>3</sup> Pour le Rhône et le Léman, le canton, par le service, élabore les fiches d'intervention par secteurs concernés à l'attention du service en charge de la sécurité civile qui a la tâche de les transmettre aux états-majors de conduite communal (EMC) ou régional (EMCR) des communes auxquelles l'intervention en cas de crue du Rhône a été déléguée.
 
-Les communes peuvent confier à des tiers l'exécution des travaux d'entretien courant des cours d'eau communaux (soins à la végétation, enlèvement des limons, remise en place de blocs, etc.).
-1
+<sup>4</sup> La coordination entre les entités concernées en cas d'intervention est décrite dans les plans de coordination appropriés.
 
-2
+<sup>5</sup> Les communes, auxquelles l'intervention a été déléguée par le canton effectuent par leur EMC ou leur EMCR le suivi lors des crues du Rhône et la prise de décision d'engagement des moyens nécessaires à la réduction du risque.
 
-Les communes surveillent régulièrement les travaux d'entretien délégués.
+###### Art. 19 Mesures urgentes et remise en état
 
-Art. 13
+<sup>1</sup> Les mesures urgentes comprennent les travaux et études de sécurisation prises pendant ou immédiatement après un événement dans le but de limiter les dommages. De telles mesures d'urgence peuvent également être prises en cas d’événement prévisible et imminent. Les autorités compétentes les annoncent le plus tôt possible à l'entité compétente pour instruire la procédure d'octroi de subvention.
 
-Directives et ordre de priorité pour les travaux d'entretien
+<sup>2</sup> Les mesures de remise en état selon l'article 30 alinéas 3 et 4 de la loi sont réalisées dans la mesure du possible sur la base de plans d’exécution. Si les exigences sécuritaires, le volume des travaux ou la situation géographique ou météorologique ne le permettent pas, elles peuvent être réalisées sans plan d'exécution. Dans tous les cas un dossier des travaux de remise en état exécutés est établi et son contenu est adapté à l’importance des travaux.
 
-Le canton établit, d'entente avec les communes, l'ordre de priorité des travaux d'entretien.
-1
+<sup>3</sup> En cas de danger naturel avéré et pour la réalisation des mesures urgentes ainsi que la remise en état, l’autorité compétente pour la gestion intégrée des risques au sens de l'article 4 de la loi peut se procurer, par voie de réquisition, tous les biens exigés par les circonstances.
 
-Le département peut édicter des directives concernant les travaux d'entretien.
-2
+<sup>4</sup> La réquisition a pour effet de conférer à l’autorité, contre indemnité, la libre disposition d’un bien mobilier ou immobilier. La décision de réquisition est définitive et immédiatement exécutoire.
 
-3 Zones de danger
-Art. 14
+<sup>5</sup> Une indemnité équitable est accordée pour l’usage, la moins-value et la perte de la propriété. La procédure de réquisition et les règles d'indemnisation sont fixées par analogie selon les articles 37 à 44 de l’ordonnance sur la protection de la population et la gestion des situations particulières et extraordinaires (OPPEx).
 
-Définitions
+<sup>6</sup> Pour les mesures urgentes et de remise en état dont les effets dépassent le rétablissement de l’état antérieur et qui sont soumises à l’approbation du Conseil d’Etat au sens de l’article 30 alinéa 5 de la loi, le dossier contient notamment:
 
-Les zones de danger font l'objet de plans et de prescriptions fixant les
-restrictions du droit de propriété et les exigences en matière de construction.
-1
+- a) un bref rapport technique accompagné d’une documentation photographique;
+- b) le périmètre du projet;
+- c) un plan de situation des mesures réalisées;
+- d) les profils normaux, longitudinaux ou caractéristiques avec indications des valeurs de dimensionnement;
+- e) les fonds expropriés ou réquisitionnés;
+- f) les coûts des mesures;
+- g) une analyse des impacts du projet sur l'environnement.
 
-Les cartes de danger sont des documents techniques destinés à servir de
-base pour la délimitation des zones de danger. Elles sont intégrées dans
-les plans d'aménagement de cours d'eau au sens de l'article 14 de la loi.
-2
+# 4 Conditions pour construire dans les secteurs exposés au danger
 
-6
+###### Art. 20 Directive relative au processus de danger
 
-721.100
-Art. 15
-1
+<sup>1</sup> Le département édicte une directive décrivant les mesures à prendre par processus de danger gravitaire et par degré de danger.
 
-Contenu et forme des plans
+###### Art. 21 Définitions spécifiques aux dangers hydrologiques
 
-Les plans de zones de danger indiquent notamment:
+<sup>1</sup> Parmi les dangers hydrologiques, on distingue le danger d'inondation, le danger de lave torrentielle et le danger de ruissellement.
 
-a)
-b)
+<sup>2</sup> En cas de danger élevé d'inondation, le processus d’inondation détermine les conditions permettant de déroger à l’interdiction de construire dans un secteur exposé au danger qui sont définis à l’article 12 alinéa 2 de la loi:
 
-c)
+- a) l’inondation statique lorsque le produit entre la vitesse du flux et la profondeur est inférieur à 2 m² /s et la vitesse inférieure à 1 m/s;
+- b) l'inondation dynamique dans tous les autres cas.
 
-le type de danger hydrologique (inondations, laves torrentielles, érosions, alluvionnements);
-les degrés de danger élevé, moyen, faible ou résiduel, établis en
-fonction de l'intensité et de la probabilité d'occurrence. Le degré de
-danger peut être modifié en prenant en compte le temps de propagation et d'évacuation;
-les principaux objets à protéger, en particulier les zones d'habitation,
-industrielles et artisanales, les infrastructures et objets sensibles (installations vitales), les autres zones d'activité humaine à protéger en
-fonction de leur superposition avec les zones de danger mentionnées
-ci-dessus.
+<sup>3</sup> Le danger de lave torrentielle est assimilable au scénario d'inondation dynamique.
 
-Les plans des zones de danger sont en principe dressés à l'échelle
-1:5'000 ou 1:10'000 hors de la zone à bâtir, respectivement 1:2'000 dans la
-zone à bâtir.
-2
+<sup>4</sup> Le danger de ruissellement doit être considéré dans tout projet de construction, transformation, rénovation ou changement d'affectation sur la base des cartes de l'aléa ruissellement élaborées par la Confédération. Il appartient à l'analyse locale de déterminer les scénarios appropriés.
 
-Art. 16
+###### Art. 22 Conditions dérogatoires à l'interdiction de nouvelle construction ou installation dans un secteur exposé au danger élevé
 
-Prescriptions
+<sup>1</sup> Dans les secteurs exposés au danger élevé, une dérogation à l’interdiction de nouvelles constructions ou installations peut être accordée si les conditions suivantes sont cumulativement remplies:
 
-Les prescriptions fixent les exigences nécessaires pour assurer la sécurité
-des personnes, des animaux et des biens importants.
-1
+- a) une expertise de l’ensemble du périmètre menacé, établie par un bureau spécialisé:
+  -  prouve que l’emplacement est imposé par sa destination, à l’exception des cas exposés au danger élevé d’inondation statique,
+  -  prouve que le projet de construction ne conduit pas à une augmentation significative du risque pour les personnes et les biens de valeur notable ou que, sauf pour les secteurs exposés au danger élevé d’inondation statique, il se limite à une présence humaine occasionnelle,
+  -  définit les mesures constructives et organisationnelles nécessaires pour assurer la résistance du bâtiment et limiter les dégâts matériels;
+- b) la commune ou le requérant disposent d’un plan d’alarme et d’intervention établi selon les connaissances et normes les plus récentes en la matière;
+- c) le délai d’avertissement est suffisant pour permettre une sécurisation en temps utile (notamment évacuation);
+- d) aucun autre danger naturel de degré élevé ne menace le secteur.
 
-Aucune construction n'est autorisée dans les zones de danger élevé. Exceptionnellement, sur la base d'une expertise portant sur l'ensemble du périmètre concerné, le service cantonal compétent en matière de cours d'eau
-dans son préavis les possibilités et conditions de construction dans ce périmètre.
-2
+<sup>2</sup> En zone de danger d’inondation élevé, le sous-sol de la construction ou de l’installation est inhabitable.
 
-Dans les zones de danger moyen, une expertise établie par un bureau
-spécialisé est exigée pour toute nouvelle construction, transformation de
-l'existant visant à agrandir la surface habitable ou changement d'affectation. Cette expertise, qui sert de base à l'établissement du préavis du ser vice cantonal compétent en matière de cours d'eau, propose des exigences
-constructives correspondant aux risques hydrologiques possibles.
-3
+<sup>3</sup> L'expertise requise par le service doit faire partie du dossier préavisé selon l'article 12 alinéa 1 de la loi.
 
-Dans les zones de danger faible et résiduel, des mesures de protection
-peuvent être exigées au cas par cas (renforcement des constructions, restriction de circulation, etc.).
-4
+<sup>4</sup> Les cas de transformations, rénovations et changements d'affectation sont réglés dans l'article 12 alinéa 2 lettre b de la loi.
 
-7
+###### Art. 23 Conditions pour la construction dans les secteurs exposés au danger moyen
 
-721.100
-Art. 16a * Spécificités du danger d'inondation du Rhône
-Aucun projet de construction ou installation (nouvelle, transformée partiellement ou totalement, avec changement d’affectation partiel ou total) n’est
-autorisé dans les zones de danger élevé. Exceptionnellement, le service
-cantonal compétent en matière de cours d’eau peut rendre un préavis favorable, si toutes les conditions suivantes sont remplies:
-1
+<sup>1</sup> Dans les secteurs exposés au danger moyen, quel que soit le processus de danger, les projets de construction, transformation, rénovation ou changement d'affectation de classe d'ouvrage III (CO III selon la norme SIA 261), l’article 22 de la présente ordonnance est applicable par analogie.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>2</sup> Les mesures à prendre pour les autres projets sont traitées selon les dispositions de l'article 20.
 
-j)
+<sup>3</sup> Si le service considère qu'une expertise s'avère nécessaire, cette expertise, établie par un bureau spécialisé:
 
-la zone est déjà affectée à la construction;
-la zone à bâtir est largement bâtie;
-les projets de construction ou d'installation ne conduisent pas à une
-augmentation significative du risque;
-le danger naturel est de type inondation statique;
-des mesures constructives assurent la résistance du bâtiment, sur la
-base d'une expertise;
-le sous-sol est inhabitable;
-une ou plusieurs mesures de limitation des dégâts matériels sont prévues;
-la commune dispose d'un plan d'alarme et d'évacuation d'urgence validé par l'organisme cantonal compétent;
-les zones à bâtir ne se trouveront plus en zone de danger élevé après
-la réalisation de la 3 e correction du Rhône (selon la planification du
-plan d'aménagement);
-aucun autre danger naturel ne menace le secteur de manière forte.
+- a) évalue la faisabilité du projet;
+- b) définit les mesures constructives et organisationnelles à prendre en fonction des scénarios d’événement de sorte que le risque soit diminué.
 
-Dans les zones de danger moyen, le service cantonal compétent en matière de cours d’eau peut rendre un préavis favorable pour toute nouvelle
-construction, transformation de l’existant visant à agrandir la surface habitable ou changement d’affectation, si toutes les conditions suivantes sont
-remplies:
-2
+<sup>4</sup> Dans les secteurs exposés au danger moyen d'inondation ou de lave torrentielle, le sous-sol de la construction est inhabitable. À la demande du requérant, le service peut exceptionnellement autoriser cet usage sur la base d'une expertise qui prouve que le risque est acceptable.
 
-a)
-b)
-c)
+<sup>5</sup> L'expertise requise par le service doit faire partie du dossier préavisé selon l'article 12 alinéa 1 de la loi.
 
-des mesures constructives assurent la résistance du bâtiment, sur la
-base d'une expertise;
-le sous-sol est inhabitable;
-une ou plusieurs mesures de limitation des dégâts matériels sont prévues.
+###### Art. 24 Conditions pour la construction dans les secteurs exposés au danger faible ou résiduel
 
-Dans les zones de danger faible et résiduel, le service cantonal compétent en matière de cours d’eau recommande de prévoir une ou plusieurs
-mesures de limitation des dégâts matériels. En zone de danger faible, le
-sous-sol reste inhabitable.
-3
+<sup>1</sup> Dans les secteurs exposés au danger faible ou résiduel, les projets de construction, transformation, rénovation ou changement d'affectation de classe d'ouvrage III (CO III selon la norme SIA 261) peuvent être autorisés au cas par cas, en fonction du processus de danger, sur la base de règles définies dans une directive du département et sur la base d'une expertise établie par un bureau spécialisé
 
-8
+<sup>2</sup> Pour tous les autres projets, en fonction du processus de danger, le service compétent peut exiger une expertise par un bureau spécialisé ou formuler des conditions en vue de limiter les dégâts matériels.
 
-721.100
-Demeurent réservées les dispositions de la loi sur l’organisation en cas de
-catastrophes et de situations extraordinaires.
-4
+<sup>3</sup> Pour tous les projets, les mesures à prendre sont traitées selon les dispositions de l'article 20.
 
-Art. 17
+<sup>4</sup> Dans les secteurs exposés au danger d'inondation ou de lave torrentielle faibles ou résiduels, le sous-sol de la construction est inhabitable. À la demande du requérant, le service peut exceptionnellement autoriser cet usage sur la base d'une expertise qui prouve que le risque est acceptable.
 
-Elaboration des projets et procédure
+<sup>5</sup> L'expertise requise par le service doit faire partie du dossier préavisé selon l'article 12 alinéa 1 de la loi.
 
-L'autorité compétente élabore les projets de zones de danger du Rhône et
-des cours d'eau communaux, selon les directives du département. Les
-communes concernées par le Rhône sont consultées.
-1
+# 5 Procédure
 
-La mise à l'enquête publique peut être supprimée lorsqu'il s'agit de projets
-de zones de danger de peu d'importance ou de modifications de faible ampleur, si les propriétaires intéressés ont donné leur accord par écrit ou si
-l'occasion leur a été donnée de faire opposition.
-2
+###### Art. 25 Consultation préalable
 
-Les zones de danger font l'objet des adaptations nécessaires lors de toute
-modification des circonstances pouvant avoir un effet sur le droit de propriété.
-3
+<sup>1</sup> La consultation préalable est effectuée avant la mise à l’enquête publique des dossiers concernés par la loi.
 
-Art. 18
+<sup>2</sup> L’organe d’instruction apprécie si une consultation préalable doit être à nouveau effectuée lorsque la mise à l’enquête publique du projet intervient après le délai fixé par la loi.
 
-Période transitoire
+<sup>3</sup> L’organe d’instruction apprécie si la mise à l’enquête publique doit être renouvelée en cas de non-respect de la procédure de consultation préalable.
 
-Sur la base des seules cartes de danger, l'autorité compétente en matière
-d'autorisation de construire peut déroger cas par cas aux prescriptions des
-règlements communaux des constructions et des zones. Elle s'appuie sur
-le préavis du service cantonal compétent en matière de cours d'eau. Demeurent réservées les règles de gestion territoriale et prescriptions relatives aux constructions prévues dans le périmètre de danger Rhône contenues dans la directive du département.
-1
+###### Art. 26 Légitimation
 
-Une dérogation générale nécessite la délimitation d'une zone réservée selon l'article 15 de la loi.
-2
+<sup>1</sup> Ont qualité pour faire opposition:
 
-Durant la procédure d'adoption des zones de danger, l'autorité compétente peut suspendre le traitement des demandes de construction selon
-l'article 20 de la loi jusqu'à l'entrée en force des plans et prescriptions.
-3
+- a) les personnes qui se trouvent directement lésées dans leurs propres intérêts dignes de protection par le projet déposé;
+- b) toute autre personne physique ou morale que la loi autorise à recourir.
 
-Demeure réservée la possibilité de délimiter des zones réservées selon la
-législation sur l'aménagement du territoire pour garantir toute modification
-nécessaire du plan communal d'affectation des zones.
-4
+# 6 Spécificités des projets d'aménagement des cours d'eau et lacs ainsi que des ouvrages de protection
 
-9
+###### Art. 27 Contenu du projet de mise à l'enquête publique
 
-721.100
-4 Aménagement des cours d'eau
-Art. 19
+<sup>1</sup> Le projet mis à l'enquête publique contient notamment les pièces suivantes:
 
-Mesures de protection passive
+- a) un rapport technique présentant en particulier:
+  -  le contexte du projet et les hypothèses sur lesquelles sont basées les mesures prévues,
+  -  les dommages potentiels et les risques,
+  -  les valeurs de dimensionnement,
+  -  la planification des mesures,
+  -  le type de mesures retenues et les incidences du point de vue de la situation de danger et des risques,
+  -  l’analyse des cas de surcharge ou des risques résiduels,
+  -  une analyse des impacts du projet sur l'environnement, selon le règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement et les recommandations du service en charge de la protection de l'environnement. Si un rapport ou une notice d'impact spécifique doit être établi, il fera l'objet d'un document séparé du rapport technique,
+  -  un chapitre traitant des prestations supplémentaires,
+  -  l’organisation de l’entretien et le plan de maintenance;
+- b) un dossier de plans: périmètre du projet, situation des mesures planifiées, profils normaux, longitudinaux ou caractéristiques avec indications des valeurs de dimensionnement;
+- c) un devis du projet et une description de l'organisation du financement;
+- d) si nécessaire à la réalisation des mesures, les plans d'expropriation et les documents nécessaires selon la loi cantonale sur les expropriations ainsi que les dossiers concernant d'autres procédures coordonnées.
 
-Les mesures de protection passive relèvent du droit sur l'aménagement
-du territoire et concernent en particulier:
-1
+<sup>2</sup> Pour une description complète des exigences concernant les différents documents, les guides et recommandations fédérales doivent être consultés.
 
-a)
+<sup>3</sup> Les constructions en lien étroit avec les mesures d'aménagement et d'entretien des cours d'eau et lacs et des ouvrages de protection tels que les aménagements paysagers et les accès font partie du projet mis à l'enquête publique conformément à la loi.
 
-b)
+###### Art. 28 Modifications de projet
 
-l'adaptation des plans d'affectation de zones en tenant compte du
-plan sectoriel cantonal des cours d'eau respectivement du plan
-d'aménagement des cours d'eau;
-la fixation des prescriptions correspondantes dans les règlements des
-constructions et des zones.
+<sup>1</sup> Des modifications peuvent survenir tant sur un projet en cours d’instruction que sur un projet approuvé; elles doivent être justifiées soit par des contraintes techniques nouvelles, soit par une optimisation du projet.
 
-Art. 20
+<sup>2</sup> Les modifications mineures font l'objet d'un avis personnel aux personnes physiques ou morales directement touchées par les modifications.
 
-Mesures organisationnelles
+<sup>3</sup> Une modification est considérée comme mineure si:
 
-Les mesures organisationnelles comprennent principalement les systèmes de prévision et d'alerte de crues ainsi que l'établissement des plans
-d'intervention d'urgence et leur exécution.
-1
+- a) aucun intérêt important des riverains concernés n'est touché;
+- b) la modification n'a que des effets minimes sur l'aménagement du territoire et sur l'environnement, et
+- c) le concept et les caractéristiques principales du projet demeurent inchangées. Des écarts dans l’implantation et le tracé d’un ouvrage ou d’un aménagement sont tolérés.
 
-Le canton met en place une cellule scientifique de crise qui a pour tâches
-de:
-2
+<sup>4</sup> Les modifications concernant les installations temporaires propres à l’exécution des travaux, notamment les pistes d’accès et l’installation de chantier, sont assimilées à des modifications mineures.
 
-a)
-b)
-c)
+###### Art. 29 Projets de peu d'importance
 
-d)
+<sup>1</sup> Sont considérés comme des projets de peu d'importance les travaux qui n’influencent pas notablement les conditions techniques, environnementales et paysagères d’un cours d’eau ou d’un site. Ces travaux concernent notamment les réfections effectuées sur un ouvrage de protection ou un cours d'eau, la remise en état d’ouvrage de protection usé par le temps, les remplacements d’ouvrage de protection, les stabilisations locales de talus (notamment les enrochements, caissons, clous et treillis de renforcement) et les mesures temporaires (tels que les trépieds et afforestations).
 
-veiller à l'élaboration des bases nécessaires à la prévention et à la
-gestion des situations de crise en relation avec des dangers de crue;
-assurer le suivi scientifique et technique de la crise;
-donner aux instances appelées à réagir à l'événement (centrale d'engagement de la police cantonale, cellule catastrophe du canton, communes) des préavis d'alerte, d'alarme ou d'évacuation; cas échéant et
-lors d'événement majeur, cette cellule sera associée à l'organe de
-conduite cantonal et y assurera un rôle de conseil;
-gérer, en collaboration avec les exploitants, les aménagements hydroélectriques dans le but de diminuer les débits dans les principaux
-cours d'eau, notamment en assurant les transferts d'eau nécessaires
-à la libération de volumes de rétention des crues dans les principaux
-barrages.
+# 7 Financement
 
-Les tâches suivantes sont définies pour les mesures organisationnelles
-relatives au Rhône et au lac Léman:
-3
+###### Art. 30 Compétences
 
-a)
-b)
+<sup>1</sup> Le service est compétent pour instruire la procédure d’octroi de subventions en matière de dangers gravitaires et d’aménagement de cours d’eau, à l'exception du Rhône et du Léman.
 
-10
+<sup>2</sup> Il est soumis pour les engagements financiers à la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF).
 
-le canton définit le périmètre de danger, décrit les situations de danger, assure le suivi général de la crise;
-les communes établissent leurs plans d'intervention d'urgence, effectuent le suivi lors des crues, décident d'engager les moyens et
-conduisent les travaux de crise;
+###### Art. 31 Principes
 
-721.100
-c)
+<sup>1</sup> Le canton applique, sauf cas exceptionnel, les mêmes principes et règles que la Confédération concernant les mesures des processus pouvant faire l’objet de subventions.
 
-le canton appuie les communes dans leur tâche en établissant un
-plan cantonal d'intervention d'urgence et en constituant une cellule
-d'intervention d'urgence Rhône (CIR) responsable, principalement, de
-centraliser les informations, de coordonner les mesures concernant
-plusieurs communes à leur demande et d'ordonner aux communes de
-réaliser des mesures spécifiques.
+<sup>2</sup> Les subventions pour les travaux d’entretien ne sont versées que si les recommandations cantonales en la matière sont respectées.
 
-Les communes établissent le plan d'intervention d'urgence pour les cours
-d'eau sis sur leur territoire.
-4
+<sup>3</sup> Lors de la requête pour un subventionnement de mesures de protection, le requérant s’engage par écrit à assurer le bon fonctionnement des ouvrages par un entretien régulier.
 
-5
+<sup>4</sup> Le canton entreprend les démarches nécessaires à l’obtention des contributions fédérales:
 
-Le plan communal d'intervention d'urgence contient notamment:
+- a) pour le Rhône et le Léman le service définit les projets et mesures devant faire l’objet de requêtes auprès de la Confédération, les communes concernées sont préalablement entendues;
+- b) pour les projets et mesures de la gestion intégrée des risques et de revitalisation des cours d’eau et lacs de compétences communales ou de tiers, les demandes sont adressées au service qui les analyse et décide, sur la base des règles fédérales, de leur inclusion dans la planification cantonale.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>5</sup> Les travaux au bénéfice de subventionnement doivent faire l’objet d’une décision cantonale préalable à l'exception des mesures urgentes et de remise en état.
 
-la situation de danger;
-la liste et le plan de situation des points faibles;
-la liste et le plan de situation des points d'intervention et de gestion;
-le catalogue des mesures de gestion et d'intervention;
-les périmètres d'évacuation;
-la liste des personnes responsables et de leurs remplaçants;
-la liste des machines et engins disponibles.
+###### Art. 32 Bénéficiaires du subventionnement
 
-Art. 21
+<sup>1</sup> Les subventions sont accordées conformément à la législation cantonale ainsi qu’aux règles et directives de la Confédération.
 
-Plan sectoriel cantonal des cours d'eau
+<sup>2</sup> En matière de gestion intégrée des risques, les subventions sont destinées en premier lieu pour les zones à bâtir ainsi que pour les infrastructures de transport public. Elles peuvent également être versées pour la protection de biens de valeur notable.
 
-Le Conseil d'Etat élabore le projet de plan sectoriel cantonal des cours
-d'eau, en prenant en considération la planification cantonale. Le projet de
-plan sectoriel fait l'objet d'un dépôt public pendant 30 jours dans chaque
-commune concernée moyennant un avis à faire paraître dans le Bulletin officiel; la procédure de consultation dure 90 jours dès la parution de l'avis du
-dépôt. Durant le délai imparti, chacun peut faire valoir ses observations par
-écrit auprès de la commune concernée.
-1
+<sup>3</sup> Pour la gestion intégrée des risques, les principaux bénéficiaires sont, notamment:
 
-Après la consultation publique, le Conseil d'Etat évalue les observations
-recueillies, porte à connaissance des autorités concernées sa détermination sur les prises de position, adapte, au besoin, le plan sectoriel et
-l'adopte. Une fois entré en force, ledit plan est déposé dans chaque commune concernée.
-2
+- a) les communes;
+- b) les entreprises de transports publics possédant un mandat de transport public de l’Office fédéral des transports (OFT) pour leurs installations;
+- c) le service en charge de la mobilité, considéré comme un tiers pouvant bénéficier des subventions, pour les voies publiques cantonales au sens de la loi sur les routes;
+- d) les entreprises de production d’énergie pour les installations de production;
+- e) le canton par ses services concernés pour le Rhône et le Léman. Demeurent réservées les dispositions relatives à la loi sur le financement de la 3<sup>e</sup> correction du Rhône (LFinR3);
+- f) le canton par ses services concernés pour les infrastructures et installations dont il est propriétaire.
 
-La procédure pour l'élaboration du plan sectoriel des cours d'eau s'applique également à ses modifications. Pour des modifications mineures, le
-Conseil d'Etat peut, avec l'accord des communes concernées, restreindre
-la procédure de consultation publique et réduire le délai à 30 jours.
-3
+<sup>4</sup> Pour les mesures de revitalisation, les principaux bénéficiaires sont, notamment:
 
-Les principes définis dans le plan sectoriel doivent être respectés lors de
-l'élaboration de plans d'aménagement ou de projets d'exécution des différents cours d'eau.
-4
+- a) les communes pour les cours d’eau et lacs de compétence communale;
+- b) le canton pour le Rhône et le Léman;
+- c) les tiers sur délégation du canton ou des communes, au sens de l’article 5 alinéas 2 et 3 de la loi.
 
-11
+###### Art. 33 Limites du subventionnement
 
-721.100
-Art. 22
+<sup>1</sup> Aucune subvention n'est versée pour les mesures destinées à protéger:
 
-Plan d'aménagement des cours d'eau
+- a) des bâtiments, des infrastructures et des installations qui ont été construits ou dont la construction est prévue:
+  -  dans des zones alors déjà définies comme dangereuses ou réputées dangereuses, et
+  -  sans être alors liés impérativement à cet emplacement;
+- b) des bâtiments et installations à usage principalement touristique tels que téléphériques, remontées mécaniques, chemins de fer, pistes de ski, sentiers pédestres ou campings qui se trouvent en dehors des zones habitées.
 
-Le plan d'aménagement des cours d'eau concrétise les principes fixés par
-le plan sectoriel des cours d'eau en prenant en compte de manière équilibrée les intérêts sécuritaires, environnementaux et socio-économiques le
-long du cours d'eau, ainsi que les éléments de la gestion des eaux dans le
-bassin versant concerné.
-1
+<sup>2</sup> La protection des biens qui appartiennent à la Confédération ne font pas l’objet d’un subventionnement cantonal (notamment les installations militaires et les routes nationales).
 
-Il prend en compte les cartes de danger et sert de base à l'élaboration
-des projets d'exécution.
-2
+###### Art. 34 Taux de subventionnement
 
-3
+<sup>1</sup> Le département définit la méthode pour fixer les taux de la subvention.
 
-Il est établi à l'échelle 1:10'000, si nécessaire à l'échelle 1:5'000.
+<sup>2</sup> Le taux de subvention est fixé par projet par l’autorité compétente en fonction des compétences financières selon les dispositions de l’ordonnance concernant la délégation de compétences financières du Conseil d'État aux départements et aux services, sur proposition du service.
 
-Il contient, outre les exigences de l'article 14 alinéa 2 de la loi, les éléments suivants:
-4
+<sup>3</sup> Le taux de subvention peut être réduit d’au maximum 20 pour cent si:
 
-a)
-b)
+- a) la construction a été réalisée avant l’établissement de la carte de danger, et
+- b) il était possible de présupposer un danger manifeste.
 
-c)
+<sup>4</sup> Le taux de subvention pour les projets d'entretien périodique est fixé à 70 pour cent.
 
-d)
-e)
+<sup>5</sup> Le taux de subvention pour les mesures urgentes et de remise en état est fixé à 85 pour cent.
 
-l'emprise du projet et la délimitation précise de l'espace du cours
-d'eau;
-le relevé environnemental et une évaluation du secteur touché par
-l'aménagement, ainsi que les concepts régionaux de protection de la
-nature et les réseaux biologiques;
-les composantes de la gestion des eaux du bassin versant, notamment les captages, l'extraction des matériaux, les purges et vidanges,
-les restitutions;
-une comparaison des variantes d'aménagement envisageables sur la
-base des objectifs du projet;
-pour la variante choisie, une notice, le cas échéant un rapport d'impact sur l'environnement.
+###### Art. 35 Particularités du montant de la subvention
 
-Art. 23
+<sup>1</sup> Pour définir le montant de la subvention, l’autorité compétente en la matière n’est pas tenue par les accords écrits établis entre le requérant du projet et le propriétaire concerné, conformément à la loi cantonale sur les expropriations, notamment pour les terrains de faible valeur tels que les terrains forestiers ou agricoles.
 
-Contenu du projet d'exécution
+<sup>2</sup> Si des prestations d’assurance pour des dommages aux biens immobiliers sont versées, elles doivent être déduites du montant subventionnable.
 
-Le rapport technique décrit les éléments essentiels du plan d'aménagement en les précisant. Il contient notamment les indications (descriptions,
-cartes et plans) concernant:
-1
+# 8 Dispositions finales
 
-a)
-b)
-c)
-d)
-e)
-f)
-12
+###### Art. 36
 
-les buts, le mandat et ses bases;
-l'état actuel;
-la situation de danger actuelle et l'état environnemental du cours
-d'eau;
-les objectifs de protection contre les crues, les objectifs écologiques
-et socio-économiques;
-les mesures prévues;
-les cas de surcharge et le mode de gestion des risques résiduels;
+<sup>1</sup> Le département établit les directives concernant:
 
-721.100
-g)
-h)
-i)
+- a) l’inventaire cantonal des cours d’eau et lacs;
+- b) la détermination de l’espace réservé aux cours d’eau et lacs;
+- c) les conditions spécifiques pour construire dans les secteurs exposés au danger;
+- d) les principes de répartition des coûts entre les intéressés aux projets et les modes de calcul pour:
+  -  les critères déterminant les coûts reconnus au subventionnement, et
+  -  les critères visant à établir la priorité des projets et leur taux de subventionnement;
+- e) les modalités de la répartition des participations communales et des contributions des bénéficiaires dans le cadre des aménagements du Léman et de l’entretien du Rhône et du Léman.
 
-la planification d'urgence;
-le devis estimatif;
-un résumé.
+# T1 Disposition transitoire
 
-Le rapport d'impact ou la notice d'impact sur l'environnement est établi
-conformément aux directives du service de la protection de l'environnement
-sur la base du règlement d'application de l'ordonnance fédérale relative à
-l'étude de l'impact sur l'environnement.
-2
+###### Art. T1-1
 
-3
+<sup>1</sup> La présente ordonnance s’applique dès son entrée en vigueur. Toute décision prise après son entrée en vigueur doit appliquer la présente ordonnance.
 
-Le dossier de plans contient au minimum:
+<sup>2</sup> Toutes les demandes de subvention pendantes n'ayant pas encore fait l'objet d'une décision de la part de l'autorité compétente au moment de l'entrée en vigueur de la présente ordonnance sont soumises au nouveau droit.
 
-a)
-b)
-c)
-d)
+RCV RO/AGS 2024-084
 
-une vue générale à l'échelle 1:10'000 ou 1:50'000;
-les plans de situation des mesures prévues à l'échelle 1:1'000 ou
-1:2'000;
-la délimitation des zones d'inondation potentielle;
-les profils longitudinaux et transversaux avec les hauteurs d'eau caractéristiques.
+# Tableau des modifications par date de décision
 
-Le dossier doit être si nécessaire complété avec le plan des conduites et
-tout autre plan nécessaire à la compréhension et à l'exécution du projet.
-Art. 24
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 17.07.2024 | 01.08.2024 | Acte législatif | première version | RO/AGS 2024-084 |
 
-Plan d'expropriation
+# Tableau des modifications par disposition
 
-Le plan d'expropriation contient toutes les indications sur les parcelles touchées par le projet d'exécution.
-1
-
-Les parcelles touchées par le projet, leurs propriétaires, leurs surfaces
-avant l'expropriation, l'étendue des surfaces à exproprier doivent figurer sur
-une liste d'expropriation.
-2
-
-L'acquisition des droits nécessaires à la réalisation du projet est réglée
-par la législation sur les expropriations.
-3
-
-Art. 25
-
-Documents spéciaux
-
-Pour des projets de constructions importants ou particulièrement complexes ou pour des projets exposés à d'autres dangers naturels, l'autorité
-compétente peut exiger d'autres documents ou renseignements, notamment des exemplaires supplémentaires, des indications concernant le programme des travaux, les mesures de sécurité et les garanties, des montages photographiques, des maquettes, des relevés topographiques et
-toute autre information utile.
-1
-
-13
-
-721.100
-5 Cas particuliers
-Art. 26
-1
-
-Procédure simplifiée - Contenu du dossier
-
-Pour la procédure simplifiée, le dossier contient notamment:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-le descriptif succinct sur les causes et sur les mesures prises;
-l'estimation des coûts;
-la description des dangers naturels actuels, des dommages possibles
-et des niveaux de protection visés;
-les résultats des études sur la nécessité des mesures de construction
-et sur leurs effets;
-la notice d'impact sur l'environnement;
-une carte synoptique;
-un plan de situation comprenant des indications précises sur le périmètre concerné;
-des esquisses de base et des plans types;
-toute autre information utile.
-
-Art. 27
-
-Travaux d'intervention d'urgence et de remise en état
-
-Les travaux d'intervention d'urgence, de remise en état et d'évacuation
-des bois flottants et des matériaux charriés pendant et suivant un épisode
-de crue concernent les secteurs de cours d'eau sur lesquels des dégâts
-prétéritant la sécurité ont été observés.
-1
-
-L'intervention d'urgence comprend les mesures organisationnelles et les
-travaux d'urgence entrepris au cours des événements mettant en danger
-des personnes, des animaux ou des biens.
-2
-
-Lors de travaux de remise en état, la répartition des tâches, le type de
-mesures et le rôle des services compétents sont identiques à ceux applicables à l'entretien.
-3
-
-Les dossiers de remises en état, interventions d'urgence mises à part,
-sont établis selon les directives et recommandations en la matière et sont
-mis en consultation auprès des services concernés.
-4
-
-Pour les mesures urgentes, dont les effets dépassent le rétablissement de
-l'état antérieur et qui sont soumises à l'approbation du Conseil d'Etat, le
-dossier contient notamment:
-5
-
-a)
-14
-
-un bref rapport technique accompagné d'une documentation photographique;
-
-721.100
-b)
-c)
-d)
-e)
-f)
-g)
-
-une vue générale au 1:10'000 ou 1:50'000;
-les plans de situation des mesures réalisées au 1:1'000 ou 1:2'000;
-des profils transversaux;
-le cas échéant, les droits à exproprier;
-les coûts des mesures;
-une évaluation environnementale.
-
-6 Financement
-Art. 28
-
-Contributions fédérales et réalisation
-
-Les communes participent aux démarches entreprises par le canton pour
-l'obtention des contributions fédérales aux études et mesures de protection
-contre les crues et de renaturation de la manière suivante:
-1
-
-a)
-
-b)
-
-pour les cours d'eau cantonaux, le canton définit les projets et mesures devant faire l'objet de requêtes auprès de la Confédération, les
-communes concernées préalablement entendues;
-pour les cours d'eau communaux, les communes adressent leurs demandes au canton qui, sur la base d'une appréciation globale et
-après avoir entendu les communes, décide des projets et mesures
-devant être inclus dans la planification cantonale faisant l'objet de requêtes adressées à la Confédération.
-
-Le canton établit avec les communes concernées un programme de réalisation des projets et mesures convenus entre le canton et la Confédération.
-2
-
-Les communes et le canton collaborent pour la mise en oeuvre des objectifs et priorités convenus avec la Confédération.
-3
-
-15
-
-721.100
-Art. 29
-
-Etudes et travaux reconnus
-
-Les types d'études et de travaux de protection contre les crues et de renaturation des cours d'eau reconnus sont les suivants:
-1
-
-a)
-
-b)
-
-c)
-d)
-
-les bases cantonales ou communales destinées à la gestion des
-risques et à la renaturation des cours d'eau, à savoir notamment le
-plan sectoriel des cours d'eau, les cadastres des cours d'eau, des
-événements de crues et des ouvrages de protection, les cartes des
-dangers, l'évaluation des risques, la mise en place de stratégies de
-protection, les relevés environnementaux, les études des réseaux
-écologiques, les projets de recherche;
-les mesures, études et projets inclus dans les conventions-programmes (petits projets d'aménagement, remises en état après des
-intempéries, curage des dépotoirs, remplacement ou assainissement
-des ouvrages existants, mise en place, entretien et exploitation des
-stations de mesures et des services d'alerte cantonaux ou communaux, etc.);
-les projets d'aménagement individuels faisant l'objet de décisions spécifiques;
-les travaux d'entretien courant.
-
-Art. 30
-
-Conditions pour l'octroi d'un crédit ou d'une subvention cantonale
-
-Les mesures visant à diminuer les risques pour les personnes, les animaux et les biens matériels importants peuvent bénéficier de crédits ou de
-subventions. Ces mesures concernent notamment:
-1
-
-a)
-
-b)
-
-c)
-
-les immeubles destinés à l'habitat et au travail, les objets particulièrement sensibles tels que les écoles ou les hôpitaux, les infrastructures
-industrielles ou artisanales, les installations sportives, les terrains de
-camping et les infrastructures touristiques;
-les régions à risque limitrophes des voies de communication existantes (routes cantonales, autres routes ouvertes aux transports publics, chemins de fer, etc.) et des conduites existantes (gaz, eau,
-électricité, égouts, etc.). La protection des installations elles-mêmes
-incombe à leurs propriétaires;
-les surfaces d'écrêtement des crues.
-
-Les mesures visant la renaturation des cours d'eau peuvent également
-bénéficier de crédits ou de subventions.
-2
-
-16
-
-721.100
-Ne peuvent pas faire l'objet d'un crédit ou d'une subvention en application
-de la loi:
-3
-
-a)
-b)
-c)
-
-les mesures de protection uniquement destinées à la sécurisation de
-voies de communication et de conduites nouvelles;
-les mesures résultant de concessions ou d'autres autorisations à l'exception des chemins de fer publics;
-les mesures destinées à protéger des constructions situées dans des
-zones où le danger était connu avant la construction, sauf si l'implantation de telles constructions ou infrastructures est imposée par leur
-destination.
-
-Art. 31
-
-Participation financière du canton à l'aménagement des cours
-d'eau communaux
-
-Le canton participe financièrement à l'aménagement des cours d'eau
-communaux pour autant que les conditions obligatoires suivantes soient
-remplies:
-1
-
-a)
-
-b)
-
-c)
-d)
-e)
-
-f)
-
-les travaux prévus s'inscrivent dans le cadre de la planification cantonale, répondent aux exigences légales et respectent les principes de
-l'aménagement des cours d'eau et du plan directeur cantonal relatif
-aux dangers naturels;
-les mesures correspondent aux objectifs et aux priorités convenus
-entre la Confédération et le canton pour la période de réalisation correspondante;
-les bases de dangers sont établies;
-une gestion intégrale des risques est élaborée;
-le projet présente des systèmes de protection reconnus, satisfait aux
-normes techniques, présente une comparaison de variantes et l'analyse des points faibles, montre comment est réglementé l'entretien
-(courant et périodiqu, démontre son efficacité en cas de surcharge
-par la gestion des risques résiduels;
-le projet tient suffisamment compte des aspects environnementaux,
-paysagers et socio-économiques.
-
-17
-
-721.100
-Art. 32
-
-Etablissement de la priorité du projet
-
-La priorité du projet est établie principalement en fonction du potentiel de
-danger et de dommages, de la prise en compte complète des risques, de la
-réduction du risque pour les personnes, les animaux et les biens matériels
-importants et du degré d'efficacité du projet. L'efficacité est calculée par le
-rapport entre la diminution des dégâts potentiels et le coût des mesures.
-1
-
-2
-
-Les autres critères applicables sont notamment:
-
-a)
-b)
-c)
-d)
-
-l'ampleur et la qualité des mesures ainsi que leur planification;
-le degré de protection prévu;
-le niveau d'atteinte de la réalisation des objectifs convenus entre la
-Confédération et le canton;
-l'atteinte d'objectifs environnementaux et socio-économiques.
-
-Art. 33
-
-Taux de subvention pour les projets d'aménagement de cours
-d'eau
-
-Le canton soutient les projets d'aménagement de cours d'eau élaborés
-par des communes ou des associations de communes en octroyant une
-subvention de:
-1
-
-a)
-
-b)
-
-85 pour cent des coûts reconnus après déduction des contributions
-de tiers pour les projets de première priorité présentant une efficacité
-et une qualité particulières; la subvention cantonale comprend les
-contributions reçues de la Confédération;
-65 pour cent des coûts reconnus après déduction des contributions
-de tiers pour les projets de priorité inférieure; la subvention cantonale
-comprend les contributions reçues de la Confédération.
-
-Le canton peut octroyer des subventions supplémentaires cumulatives
-pour des projets de priorité inférieure dans les cas suivants:
-2
-
-a)
-
-18
-
-les mesures atteignant des objectifs écologiques particuliers peuvent
-bénéficier d'une subvention supplémentaire de dix pour cent au maximum. Le dossier contiendra, outre le relevé de l'état écologique actuel, la définition des objectifs attendus et la définition de mesures
-proportionnées:
-1.
-une analyse détaillée des déficits environnementaux;
-2.
-l'identification d'un état de référence;
-3.
-la mise en place d'une conception directrice;
-4.
-la définition et le relevé d'indicateurs pour le contrôle d'efficacité;
-
-721.100
-5.
-b)
-
-c)
-
-un cahier des charges pour le suivi environnemental de la réalisation;
-les mesures présentant une gestion coordonnée avec d'autres
-risques naturels peuvent bénéficier d'une subvention supplémentaire
-de 5 pour cent au maximum;
-les mesures qui ont suivi un processus de planification participatif
-peuvent bénéficier d'une subvention supplémentaire de 5 pour cent
-au maximum.
-
-Le canton peut octroyer aux communes une aide financière complémentaire extraordinaire de dix pour cent au maximum pour des travaux qu'elles
-ne pourraient exécuter sans compromettre leur situation financière.
-3
-
-4
-
-La subvention cantonale peut être octroyée sous forme forfaitaire.
-
-Le Conseil d'Etat est compétent pour la définition des dépenses imputables, des critères et du calcul des priorités ainsi que des conditions d'octroi des subventions et des aides complémentaires extraordinaires.
-5
-
-Art. 34
-
-Taux de subvention pour les projets d'entretien des cours d'eau
-
-Le canton participe à l'entretien des cours d'eau communaux pour autant
-que les conditions obligatoires suivantes soient remplies:
-1
-
-a)
-b)
-c)
-
-les travaux prévus s'inscrivent dans le cadre de la planification cantonale et répondent aux exigences légales;
-ils satisfont aux normes techniques;
-ils satisfont aux critères environnementaux.
-
-Les travaux d'entretien des cours d'eau communaux sont subventionnés à
-hauteur de 50 pour cent au maximum des coûts reconnus, après déduction
-des participations de tiers.
-2
-
-Pour le cas où le gain sécuritaire n'est pas démontré ou qu'il est de faible
-importance, le taux de subvention peut être réduit à 30 pour cent au minimum.
-3
-
-4
-
-La subvention cantonale peut être octroyée sous forme forfaitaire.
-
-Le Conseil d'Etat est compétent pour la définition des taux de subvention
-dans les limites fixées par la loi.
-5
-
-19
-
-721.100
-Art. 35
-
-Taux de subvention pour les bases de dangers, les stations de
-mesure et les services d'alerte communaux
-
-Le canton participe au financement des bases de dangers, des stations
-de mesures et des services d'alerte des communes ou des associations de
-communes à hauteur de 95 pour cent des coûts restants reconnus. La subvention cantonale comprend les contributions reçues de la Confédération.
-1
-
-Art. 36
-
-Taux de subvention en cas d'intempéries
-
-Les mesures de sécurisation immédiate et de déblaiement sont considérées comme des projets de première priorité.
-1
-
-Les autres mesures, notamment les remises en état et les projets consécutifs aux intempéries, sont évaluées selon les articles 29 et 30.
-2
-
-Art. 37
-
-Contribution de tiers
-
-Des tiers peuvent être appelés à contribuer au financement du projet sur
-la base des principes de bénéfice et de causalité. Ce sont notamment:
-1
-
-a)
-b)
-c)
-d)
-
-les communes du même bassin hydrographique;
-des ayants droit;
-des collectivités et personnes morales ou physiques bénéficiant du
-projet;
-les collectivités et les personnes morales ou physiques dont les infrastructures conduisent à l'établissement du projet, ou le rendent plus
-onéreux, ou l'empêchent d'atteindre entièrement les objectifs sécuritaires ou environnementaux.
-
-A l'exception des donations, les contributions des tiers supérieures ou
-égales à dix pour cent des coûts totaux reconnus sont déduites des dépenses avant calcul des subventions.
-2
-
-Dans les limites de leurs compétences financières respectives, le Grand
-Conseil ou le Conseil d'Etat détermine par voie de décision les tiers appelés
-à participer à l'oeuvre.
-3
-
-Le Conseil d'Etat, après avoir requis le préavis de la commission rhodanique, fixe la quote-part des intéressés en tenant compte du degré d'intérêt
-de chacun. Seule cette décision est susceptible de recours de droit administratif au tribunal cantonal.
-4
-
-20
-
-721.100
-7 Dispositions diverses
-Art. 38
-
-Constructions dans les zones réservées
-
-Toute demande d'autorisation de construire portant sur une construction
-ou une installation sise dans les zones réservées selon l'article 15 de la loi
-est soumise aux règles de gestion territoriale définies dans le plan sectoriel
-cantonal, respectivement dans le plan d'aménagement du cours d'eau. A
-l'intérieur de ces zones réservées, rien ne doit être entrepris qui puisse entraver la réalisation du projet ou mettre en danger les personnes, les animaux et d'autres biens importants.
-1
-
-Si le plan sectoriel n'est pas défini, toute demande d'autorisation de
-construire portant sur une construction ou une installation située à une distance inférieure à 50 m du cours d'eau doit faire l'objet d'un préavis motivé
-du service chargé des cours d'eau.
-2
-
-La distance au cours d'eau est comptée à partir du pied extérieur de la
-digue ou, à défaut, du sommet de berge.
-3
-
-Art. 39
-
-Extraction de graviers dans les cours d'eau
-
-Lorsque le domaine public est utilisé, une concession d'extraction est nécessaire pour des constructions ou des installations à caractère durable. La
-concession est accordée:
-1
-
-a)
-b)
-
-par le Conseil d'Etat pour l'utilisation du domaine public cantonal, la
-commune de situation entendue;
-par le conseil municipal pour l'utilisation du domaine public communal,
-avec approbation du Conseil d'Etat.
-
-Les extractions relatives à un entretien sécuritaire ou à une remise en état
-après une crue ne nécessitent pas de concession ; elles font l'objet d'une
-autorisation délivrée par le Conseil d'Etat, respectivement le conseil municipal.
-2
-
-Une zone adéquate est à délimiter dans le plan d'affectation de zones. Si
-nécessaire, un plan d'aménagement détaillé est élaboré, qui règle dans le
-détail l'affectation du sol et qui précise les mesures particulières d'aménagement ainsi que de gestion et d'exploitation des matériaux. Les principes
-et la marche à suivre sont définis dans le plan directeur cantonal.
-3
-
-21
-
-721.100
-L'autorisation de construire est délivrée si la demande est conforme à la
-zone selon l'article 22 LAT. A défaut d'une zone adéquate, l'exploitation peut
-exceptionnellement faire l'objet d'une autorisation au sens de l'article 24
-LAT. Dans tous les cas, l'autorisation de construire est délivrée par la Commission cantonale des constructions.
-4
-
-Les directives du Conseil d'Etat concernant la gestion des matériaux pierreux et terreux sont applicables.
-5
-
-Art. 40
-1
-
-Autorisation de police des eaux dans le périmètre d'influence
-des eaux
-
-Le département accorde l'autorisation de police des eaux à condition que:
-
-a)
-
-b)
-c)
-d)
-e)
-f)
-g)
-
-les eaux, les ouvrages de protection ou les installations aménagés
-contre les mouvements de terrain ne soient pas menacés ou ne subissent pas d'atteinte;
-l'accès nécessaire aux eaux ne soit pas entravé;
-l'écoulement des eaux dans leur lit ne soit pas sensiblement accéléré
-ou freiné;
-le débit des eaux ne soit pas considérablement modifié;
-l'afflux et l'écoulement des eaux souterraines ne soient pas entravés;
-les eaux ne soient pas mises sous terre ou sous voûtage;
-des étangs ou des lacs ne soient pas comblés.
-
-Une dérogation ne peut être octroyée que lorsque des motifs importants
-la justifient et qu'aucun intérêt prépondérant ne s'y oppose.
-2
-
-Si la réalisation de la construction mise au bénéfice de l'autorisation dérogatoire augmente les coûts futurs à charge du propriétaire du cours d'eau,
-le bénéficiaire ou celui qui en est la cause supporte les frais supplémentaires.
-3
-
-L'autorisation de police des eaux peut être assortie de conditions et
-charges ou être limitée dans le temps.
-4
-
-22
-
-721.100
-8 Dispositions finales
-Art. 41
-1
-
-Dispositions d'exécution
-
-Le département établit des directives concernant:
-
-a)
-
-b)
-c)
-d)
-e)
-f)
-
-g)
-
-les dispositions particulières relatives à l'inventaire et au plan des
-eaux publiques superficielles soumises à la loi et à la présente ordonnance;
-les modalités de la délégation des tâches cantonales;
-les travaux d'entretien;
-l'établissement des plans et prescriptions des zones de danger;
-les écarts admissibles en cas de modification de projets;
-le mode de collaboration entre le service des routes et des cours
-d'eau et le service des forêts et du paysage pour la définition des mesures concernant les boisements et la végétation riveraine situés
-dans l'espace cours d'eau;
-les exigences relatives au contenu et à la forme des plans.
-
-Art. 42
-
-Dispositions transitoires
-
-Les projets d'exécution pour lesquels l'enquête publique a eu lieu avant
-l'entrée en vigueur de la loi et de la présente ordonnance sont réalisés selon l'ancien droit.
-1
-
-Art. 43
-
-Entrée en vigueur
-
-La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur en même temps que la loi.
-1
-
-A1 Annexe 1 à l'article 5 alinéa 1
-Art. A1-1
-
-Glossaire
-
-1
-
-23
-
-721.100
-Terme
-
-Définition
-
-Bisse
-
-Ouvrage d'irrigation par gravité régi
-par la législation sur l'agriculture, et
-plus précisément l'ordonnance sur
-l'agriculture et le développement rural. Les bisses ont des fonctions
-agricoles, mais aussi paysagères,
-touristiques et de loisirs et détente.
-
-Carte des dangers
-
-Carte, établie sur la base de critères
-scientifiques à l'intérieur d'un périmètre bien défini, qui contient des
-indications détaillées portant sur le
-type de danger, les niveaux de danger et l'extension spatiale probable
-des processus dangereux.
-
-Carte indicative des dangers
-
-Carte synoptique établie selon des
-critères scientifiques et renseignant
-sur les dangers qui ont été identifiés, mais non analysés ou évalués
-en détail.
-
-Dégâts supplémentaires provoqués
-par des mesures d'aménagement
-
-Des mesures de protection contre
-les crues peuvent conduire à augmenter la fréquence, la hauteur ou
-la durée d’inondations dans un espace d’inondation potentielle, dans
-le but de sauvegarder des intérêts
-prépondérants dans une autre partie du territoire. L’augmentation des
-dommages dans de tels cas entraîne un dégât supplémentaire à indemniser.
-
-Emprise du cours d'eau
-
-Espace incluant le lit mineur et le lit
-majeur, les berges, les digues.
-
-24
-
-721.100
-Terme
-
-Définition
-
-Entretien des cours d'eau
-
-Ensemble des mesures prises pour
-conserver la capacité d'écoulement
-d’un cours d’eau et maintenir l'efficacité des ouvrages de protection.
-Sont notamment compris le fauchage et faucardage, les soins à la
-végétation riveraine, l'enlèvement
-de bois flottant et de dépôts alluviaux, la réparation des petits dommages subis par les ouvrages de
-correction pour autant que l’état initial ne s’en trouve pas modifié, la vidange des dépotoirs. Dans la mesure du possible, les valeurs écologiques et les fonctions naturelles
-des cours d’eau seront respectées
-lors des travaux d'entretien.
-
-Espace cours d'eau
-
-Espace nécessaire pour assurer le
-maintien ou le rétablissement des
-fonctions du cours d'eau et pour la
-réalisation des mesures d'aménagement.
-
-Espaces d'inondation potentielle
-
-Portions du territoire pouvant être
-recouvertes par l'eau et/ou des matériaux solides qui sont sortis du lit
-du cours d'eau ou par l'effet de la
-montée inhabituelle d'un plan d'eau.
-Tout ou partie de tels espaces peut
-être réservé comme zones d’écrêtement des crues.
-
-Etat de référence
-
-Etat naturel idéal théorique du cours
-d’eau avant toute modification humaine, servant de modèle pour la
-définition des objectifs environnementaux.
-
-25
-
-721.100
-Terme
-
-Définition
-
-Lit majeur
-
-Lit maximal qu’occupe un cours
-d'eau, dans lequel l'écoulement ne
-s'effectue que temporairement lors
-du débordement des eaux hors du
-lit mineur en période de hautes
-eaux, en particulier lors de la plus
-grande crue historique. Il s'agit en
-principe du terrain peu incliné entre
-le lit mineur et la digue qui est submergé pendant les crues.
-
-Mesures de protection active
-
-Mesures de protection ayant principalement pour effet de s'opposer au
-développement de l'événement naturel en vue de réduire le danger ou
-d'en modifier la probabilité d'occurrence. Les mesures d'entretien de
-cours d’eau ainsi que de les mesures de construction et d'entretien
-d’ouvrages de protection, à
-l'exemple de digues contre les
-crues, de barrages ou de bassins
-de rétention, ainsi que les mesures
-extensives dans le bassin versant,
-comme les reboisements ou les
-drainages, font partie des mesures
-de protection active.
-
-Mesures de protection passive
-
-Principalement, mesures d'aménagement du territoire au sens de l'article 19.
-
-Mesures de renaturation
-
-Ensemble des mesures permettant
-de rétablir l'état et les fonctions naturelles d'un cours d'eau transformé
-par des interventions humaines. Le
-but de la renaturation est de protéger et de reconstituer les cours
-d'eau et leur paysage en favorisant
-la biodiversité dans la perspective
-du développement durable.
-
-26
-
-721.100
-Terme
-
-Définition
-
-Mesures organisationnelles
-
-Planification des interventions d’urgence à prévoir pour le sauvetage
-des personnes et la limitation des
-dommages. De telles mesures comprennent la surveillance des conditions météorologiques et hydrologiques, des plans de sauvetage et
-d'évacuation, la mise à disposition
-de machines et de matériel, des
-mesures de protection d'objets isolés (notamment parois mobiles, barrières de sacs de sables) ainsi que
-les moyens de communication en
-cas de crise.
-
-Mode de gestion des risques résiduels
-
-Ensemble des mesures organisationnelles et/ou structurales permettant de minimiser le risque subsistant après la réalisation des mesures de protection. Une telle gestion permet de limiter les dégâts en
-cas de surcharge du système de
-protection.
-
-Objectif de protection
-
-Niveau de sécurité dépendant de
-l'importance des valeurs à protéger,
-qui doit être atteint par les mesures
-de protection
-
-27
-
-721.100
-Terme
-
-Définition
-
-Surfaces d'écrêtement des crues
-
-Portions du territoire ne présentant
-pas d'objectif de protection important (aucune personne ou installation importante ne se trouve gravement menacée et la faible fréquence probable des inondations ne
-nuit pas exagérément à l'exploitation agricole) et conservées comme
-espace d'inondation potentielle afin
-d'éviter des dommages plus importants à l'aval ou sur l’autre rive. Ces
-surfaces permettent de réduire le
-débit de pointe en accumulant momentanément des volumes de
-crues.
-
-Système de prévision et d'alerte
-
-Ensemble des dispositifs qui permettent d’anticiper les actions à entreprendre en cas d'événement soudain ou de catastrophe imminente
-et de mettre en place les moyens
-permettant d'éviter les pertes en
-vies humaines et les dégâts importants. L'organisation des interventions aux échelons communal et
-cantonal, l'évacuation de la population et la mise en place de barrières
-mobiles font partie de tels dispositifs. Ceux-ci peuvent s’appuyer sur
-un réseau d'observateurs et d’instruments.
-
-Travaux d'urgence
-
-Travaux de sécurisation à effectuer
-immédiatement après un événement, comprenant notamment le
-déblaiement du lit des cours d'eau
-ou la remise en état des ouvrages
-de protection détruits ou endommagés.
-
-28
-
-721.100
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-05.12.2007
-
-Entrée en
-vigueur
-01.01.2008
-
-Acte législatif
-
-BO/Abl. 51/2007
-
-22.06.2011
-
-01.07.2011
-
-Art. 16a
-
-première
-version
-introduit
-
-BO/Abl. 26/2011
-
-29
-
-721.100
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-05.12.2007
-
-Entrée en
-vigueur
-01.01.2008
-
-Art. 16a
-
-22.06.2011
-
-01.07.2011
-
-30
-
-Modification
-
-Source publication
-
-première
-version
-introduit
-
-BO/Abl. 51/2007
-BO/Abl. 26/2011
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 17.07.2024 | 01.08.2024 | première version | RO/AGS 2024-084 |
