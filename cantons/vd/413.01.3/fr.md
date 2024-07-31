@@ -3,670 +3,278 @@ jurisdiction: "VD"
 number: "413.01.3"
 title: "RÈGLEMENT sur la formation d'employé(e) en économie familiale"
 lang: "fr"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/209267/fr"
+version: "2024-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2268696/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20352"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.07.2000 (Actuelle)
-Document généré le : 05.10.2021
-
 RÈGLEMENT
+
 sur la formation d'employé(e) en économie familiale
+
 (RFEEF)
 
-413.01.3
+du 20 novembre 2024
 
-du 29 mai 2000
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 12, alinéa 2, de la loi fédérale du 19 avril 1978 sur la formation professionnelle
-(LFPr) [A]
-vu les articles 47 à 50 de la loi vaudoise du 19 septembre 1990 sur la formation
-professionnelle (LVFPr) [B]
-vu le préavis du Département de la formation et de la jeunesse [C]
+
+vu l'article 12 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1]
+
+vu l'article 79 alinéa 1 de la loi vaudoise du 9 juin 2009 sur la formation professionnelle (ci-après : LVLFPr)[^2]
+
+vu le préavis du Département de l'enseignement et de la formation professionnelle (ci-après : le département)
+
 arrête
-[A] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[B] Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[C] Voir l'organigramme de l'Etat de Vaud
 
-Chapitre I
-Art. 1
+# Chapitre I Formation cantonale
 
-Formation
-Modalités et durée de la formation
+###### Art. 1 Objet et durée de la formation
 
-1 L'employé(e) en économie familiale s'acquitte seul(e) et de façon appropriée des tâches qui relèvent
+<sup>1</sup> Les personnes employées en économie familiale maîtrisent toutes les activités relevant de la tenue appropriée d'un ménage familial.
 
-d'un ménage familial.
+<sup>2</sup> La formation à la pratique professionnelle (ci-après : la formation) s'effectue au sein d'un ménage familial, qui a la qualité d'entreprise formatrice, pour toute la durée de la formation. Elle est complétée par des cours professionnels dispensés un jour par semaine.
 
-2 La formation dure une année. Son début coïncide avec celui de l'année scolaire.
-3 La formation est complétée par des cours professionnels dispensés un jour par semaine.
+<sup>3</sup> La formation dure une année. Elle débute avec l'année scolaire.
 
-Art. 2
+<sup>4</sup> Les dispositions de la LVLFPr[^2] et son règlement[^3] sont pour le surplus applicables.
 
-Exigences concernant le milieu de formation
+###### Art. 2 Exigences posées au prestataire de la formation à la pratique professionnelle
 
-1 Les personnes en formation ne peuvent être instruites que dans des ménages à même de dispenser
+<sup>1</sup> Les personnes employées en économie familiale suivent leur formation pratique auprès d'un ménage familial, qui est l'entreprise formatrice.
 
-une formation complète selon le programme fixé ci-après. Dès le début de la formation, les installations
-et équipements nécessaires doivent être mis à disposition.
+<sup>2</sup> L'entreprise formatrice doit être à même de dispenser une formation complète regroupant les domaines de compétences opérationnelles décrites à l'article 7 du présent règlement.
 
-Art. 3
+<sup>3</sup> L'entreprise formatrice doit disposer des installations et équipements nécessaires à la pratique professionnelle. Ce matériel doit être mis à la disposition des personnes en formation dès le début de leur formation.
 
-Autorisation de former
+###### Art. 3 Exigences minimales posées aux personnes responsables de la formation et nombre maximal de personnes en formation en entreprise formatrice[^4]
 
-1 Sont habilités à former :
+<sup>1</sup> Sont habilitées à former, les personnes majeures qui sont titulaires de :
 
--
+- a. une attestation cantonale d'employé(e) en économie familiale justifiant d'au moins deux années d'expérience professionnelle dans le domaine de la formation qu'elles dispensent ;
+- b. un certificat fédéral de capacité d'employé(e) de maison ;
+- c. un certificat fédéral de capacité de gestionnaire en intendance ;
+- d. une attestation fédérale de formation professionnelle d'employé(e) en intendance ;
+- e. une attestation fédérale de formation professionnelle d'employé(e) en hôtellerie ou d'un certificat fédéral de capacité de spécialiste en hôtellerie, avec une spécialisation en intendance ;
+- f. un certificat fédéral de capacité de gestionnaire en hôtellerie-intendance ;
+- g. une attestation fédérale de formation professionnelle d'employé(e) en hôtellerie-intendance ;
+- h. un brevet de paysanne ou du brevet de responsable de ménage agricole ;
+- i. un titre jugé équivalent.
 
-les titulaires d'un certificat fédéral de capacité d'employée de maison qui ont tenu un ménage de
-manière autonome durant quatre ans;
+<sup>2</sup> La personne responsable de la formation au sein de l'entreprise formatrice est autorisée à exercer une activité accessoire, pour autant qu'au moins 10 heures de formation hebdomadaire avec la personne en formation soient garanties.
 
-1
+<sup>3</sup> L'entreprise formatrice ne peut, en principe, former qu'une seule personne à la fois.
 
--
+###### Art. 4 Sécurité au travail, protection de la santé et protection de l'environnement
 
-les titulaires d'un certificat cantonal d'employé(e) en économie familiale qui ont tenu un ménage de
-manière autonome durant quatre ans;
+<sup>1</sup> Dès le début de la formation et tout au long de celle-ci, les prestataires de la formation sensibilisent, remettent et expliquent aux personnes en formation les directives et recommandations en matière de sécurité au travail, de protection de la santé et de protection de l'environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d'interdiction) et aux mesures de sécurité et d'hygiène dans ces trois domaines. Les personnes en formation sont particulièrement rendues attentives aux risques d'accidents et d'atteinte à la santé inhérents à la réalisation des divers travaux leur incombant.
 
--
+<sup>2</sup> Les directives et recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans la procédure de qualification.
 
-les titulaires d'un certificat fédéral de capacité de gestionnaire en économie familiale qui ont tenu un
-ménage de manière autonome durant deux ans;
+###### Art. 5 Plan de formation
 
--
+<sup>1</sup> Tous les lieux de formation contribuent à l'acquisition des compétences opérationnelles par les personnes en formation.
 
-les paysannes diplômées ou brevetées.
+<sup>2</sup> Afin de développer leur habileté professionnelle, les personnes en formation répètent à intervalles réguliers les mêmes travaux pratiques. Elles doivent être capables, au terme de leur formation, d'accomplir seules et en un temps raisonnable les travaux pratiques énoncés dans les domaines de compétences.
 
-2 Le maître d'apprentissage est autorisé à exercer une activité accessoire s'il n'en résulte aucun
+<sup>3</sup> Les personnes en formation peuvent occasionnellement être appelées à collaborer, sous la surveillance de la personne responsable de la formation, à des activités autres que celles énoncées aux articles 7 et 8 du présent règlement, pour autant que cela corresponde aux objectifs de formation.
 
-préjudice pour la personne en formation.
+###### Art. 6 Dossier de formation
 
-Art. 4
+<sup>1</sup> Pendant leur formation, les personnes tiennent un dossier de formation dans lequel elles consignent les travaux importants exécutés en vue d'acquérir les compétences opérationnelles requises.
 
-Risques d'accidents, hygiène, protection de l'environnement
+<sup>2</sup> La personne responsable de la formation contrôle et atteste, par sa signature, au moins une fois par trimestre que le dossier de formation est complété par la personne en formation.
 
-1 Les personnes en formation sont mises en garde contre les risques d'accidents et d'atteinte à la santé
+###### Art. 7 Objectifs généraux
 
-inhérents aux divers travaux. On attirera également leur attention sur les mesures d'hygiène et de
-protection de l'environnement à respecter.
+<sup>1</sup> La formation favorise le développement personnel ainsi que l'acquisition de l'autonomie et du sens des responsabilités.
 
-Art. 5
+<sup>2</sup> Les objectifs généraux de la formation sont les suivants :
 
-Modalités de formation
+- a. exécuter correctement des travaux de cuisine, d'entretien du ménage et du linge ;
+- b. reconnaître les risques d'accidents et appliquer les règles de sécurité au travail ;
+- c. choisir de manière adéquate le matériel, les machines et les appareils ménagers, les utiliser de manière conforme à leurs modes d'emploi ;
+- d. observer les prescriptions relatives à l'hygiène personnelle et professionnelle ;
+- e. considérer les aspects écologiques en lien avec les tâches ci-dessus.
 
-1 Afin de développer leur habileté professionnelle, les personnes en formation répètent à certains
+###### Art. 8 Compétences opérationnelles
 
-intervalles les mêmes travaux pratiques. Elles doivent être capables, au terme de leur formation, de
-s'acquitter seules et en un temps raisonnable, de tous les travaux pratiques énumérés dans le
-programme.
-2 En milieu rural, les personnes en formation peuvent être appelées à collaborer à l'entretien du jardin et
+<sup>1</sup> Les domaines de compétences opérationnelles sont les suivants :
 
-à acquérir des connaissances pratiques en économie rurale.
+- a. Présentation personnelle et communication (DCO A) :
+  - 1. développer des relations harmonieuses au sein de la famille ;
+  - 2. communiquer de façon respectueuse et valorisante ;
+  - 3. dresser et décorer des tables de façon adaptée aux situations ;
+  - 4. organiser et animer des activités au sein de la famille.
+- b. Composition, préparation et service des boissons et des mets (DCO B) :
+  - 1. composer des menus répondant aux critères d'une alimentation saine ;
+  - 2. préparer des mets selon les recettes et les dresser avec soin ;
+  - 3. conserver et mettre en valeur les restes des denrées alimentaires ;
+  - 4. stocker correctement les denrées alimentaires ;
+  - 5. planifier les repas de la famille ;
+  - 6. appliquer les règles d'hygiène ;
+  - 7. choisir les denrées alimentaires en considérant la qualité, le prix, la saison, la provenance et les offres spéciales ;
+  - 8. organiser la place de travail de manière fonctionnelle et hygiénique ;
+  - 9. utiliser et entretenir les appareils ménagers ;
+  - 10. connaître les recettes de base et les varier ;
+  - 11. préparer un menu sur la base d'un plan de travail ;
+  - 12. pratiquer différents modes de conservation ;
+  - 13. stocker et compléter les réserves de ménage et de l'économat.
+- c. Nettoyage et aménagement de l'habitat (DCO C) :
+  - 1. effectuer des nettoyages de façon adaptée aux matériaux du point de vue de l'hygiène, de l'efficience et de l'écologie ;
+  - 2. établir et appliquer des plans de travail ;
+  - 3. prendre des mesures afin d'éviter les accidents dans le ménage ;
+  - 4. trier, gérer et recycler les déchets ;
+  - 5. connaître et entretenir les matériaux les plus courants d'un ménage ;
+  - 6. utiliser et ranger judicieusement les produits de nettoyage et d'entretien en respectant l'environnement et les consignes de sécurité ;
+  - 7. connaître les symboles figurant sur les étiquettes et prendre les dispositions nécessaires en matière de sécurité ;
+  - 8. connaître les principes de l'antigaspillage, de la récupération ainsi que de la préservation de la valeur, et en faire bon usage ;
+  - 9. utiliser et entretenir correctement les appareils ménagers ;
+  - 10. entretenir les plantes d'appartement et les fleurs coupées.
+- d. Organisation du circuit du linge et création textile (DCO D) :
+  - 1. traiter le linge de la famille de façon hygiénique et écologique ;
+  - 2. nettoyer et entretenir les vêtements, les chaussures et autres articles ;
+  - 3. préparer rationnellement la place de travail ;
+  - 4. entreposer et préparer le linge en fonction du lavage ;
+  - 5. traiter les taches courantes ;
+  - 6. respecter les symboles d'entretien et l'étiquetage du linge ;
+  - 7. laver à la machine et à la main avec les produits adéquats ;
+  - 8. justifier le choix du programme de lavage ;
+  - 9. sécher le linge, trier le linge à plier ou à repasser ;
+  - 10. connaître et appliquer les techniques de repassage ;
+  - 11. ranger rationnellement le linge ;
+  - 12. savoir utiliser et entretenir les machines à laver et à repasser ;
+  - 13. utiliser et entretenir la machine à coudre ;
+  - 14. coudre et confectionner des objets simples ;
+  - 15. trier les objets à réparer et les remettre en état judicieusement ;
+  - 16. appliquer différentes techniques de raccommodage ;
+  - 17. connaître les propriétés des différents textiles.
+- e. Santé et sécurité au travail (DCO E) :
+  - 1. tenir compte de sa santé physique et psychique en signalant toute atteinte la concernant ainsi que de celle des autres membres de la famille ;
+  - 2. appliquer les mesures de sécurité au travail ;
+  - 3. agir de manière appropriée dans les situations d'urgence.
 
-Art. 6
+###### Art. 9 Formation à la pratique professionnelle
 
-Journal de travail
+<sup>1</sup> La formation à la pratique professionnelle s'étend, sur toute sa durée, à raison en moyenne de 4 jours par semaine.
 
-1 Les personnes en formation tiennent un journal de travail dans lequel elles notent les travaux
+###### Art. 10 Ecole professionnelle[^5]
 
-importants exécutés, les connaissances professionnelles acquises et leurs expériences personnelles.
-2 Le (la) responsable de la formation contrôle chaque mois le journal de travail.
+<sup>1</sup> L'enseignement obligatoire est dispensé par l'école professionnelle à raison d'un jour par semaine et comprend 360 périodes d'enseignement. Celles-ci sont réparties sur l'année scolaire selon le tableau suivant :
 
-Art. 7
+| Enseignement | Périodes |
+|---|---|
+| a. Connaissances professionnelles |  |
+| DCO A - Présentation personnelle et communication | 40 |
+| DCO B - Composition, préparation et service des boissons et des mets | 50 |
+| DCO B - Composition, préparation et service des boissons et des mets | 40 |
+| DCO D - Organisation du circuit du linge et création textile | 50 |
+| DCO E - Santé et sécurité au travail | 20 |
+| Total des connaissances professionnelles | 200 |
+| b. Culture générale | 120 |
+| c. Education physique | 40 |
+| Total des périodes d'enseignement | 360 |
 
-Objectifs de la formation
+# Chapitre II Procédure de qualification
 
-1 La formation favorise le développement personnel ainsi que l'acquisition de l'autonomie et du sens
+###### Art. 11 But, admission et organisation[^6]
 
-des responsabilités. Les objectifs généraux de la formation sont les suivants :
+<sup>1</sup> La procédure de qualification vise à démontrer que les objectifs et les compétences opérationnelles décrits aux articles 7 et 8 du présent règlement ont été acquis.
 
- exécuter correctement des travaux de cuisine, d'entretien du ménage et du linge
- reconnaître les risques d'accidents et appliquer les règles de sécurité au travail
- choisir le matériel, les machines et les appareils ménagers, les utiliser de manière adéquate
- appliquer des techniques de couture et de raccommodage
- observer les prescriptions relatives à l'hygiène personnelle et professionnelle
- considérer les aspects écologiques (utilisation et entreposage des produits de nettoyage, tri des
-déchets).
-Les objectifs particuliers sont les suivants: Alimentation/cuisine
-2
+<sup>2</sup> Sont admises à la procédure de qualification les personnes qui ont suivi la formation professionnelle initiale :
 
- établir des menus pour un jour et une semaine en tenant compte des règles de l'alimentation
- acheter en considérant la qualité, le prix, la saison et les offres spéciales
- choisir le mode de préparation approprié en considérant les règles de cuisson à appliquer
- connaître les règles d'une alimentation équilibrée et les appliquer
- conserver la valeur nutritive des aliments lors de l'épluchage et de leur préparation
- organiser la place de travail de manière fonctionnelle et hygiénique
- utiliser et entretenir les appareils ménagers
- évaluer les risques d'accidents et les prévenir
- connaître les recettes de base et les varier
- préparer des mets cuisinés ou précuisinés, les améliorer au besoin et les intégrer dans les
-menus
- préparer, sur la base d'un plan de travail, des repas de midi et du soir
- dresser et servir les repas avec soin
- conserver et mettre en valeur les restes
- pratiquer différents modes de conservation
- conserver, contrôler et compléter les réserves de ménage.
-Service de maison
- établir et appliquer des plans de travail
- connaître et entretenir les matériaux les plus courants d'un ménage
- entretenir ou nettoyer rationnellement, en respectant l'environnement, bois, sols, literie, textiles,
-verrerie, métaux, céramique, etc.
- utiliser et ranger judicieusement les produits de nettoyage et d'entretien en respectant
-l'environnement
- connaître les symboles figurant sur les étiquettes
- prendre des mesures afin d'éviter les accidents de ménage
- connaître les principes de l'antigaspillage et de la récupération, en faire bon usage
- utiliser et entretenir correctement les appareils ménagers
- mettre le couvert ordinaire et dresser une table de fête
- organiser des fêtes familiales
- soigner les plantes d'appartement et les fleurs coupées.
-3
+- a. conformément au présent règlement ;
+- b. dans une institution de formation accréditée par le canton ; ou,
+- c. dans un autre cadre que celui d'une filière de formation réglementée, pour autant qu'elles remplissent les conditions suivantes :
+  - 1. elles ont acquis l'expérience professionnelle nécessaire visée à l'article 32 OFPr ;
+  - 2. elles ont acquis 2 ans au minimum de cette expérience dans le domaine d'activité des personnes employées en économie familiale ;
+  - 3. elles démontrent qu'elles satisfont aux exigences de la procédure de qualification concernée.
 
-Entretien du linge
- Entretien des vêtements et articles de cuir
-o
+<sup>3</sup> Le département organise la procédure de qualification en collaboration avec la Commission de qualification compétente.
 
-respecter les symboles d'entretien et l'étiquetage
+<sup>4</sup> La procédure de qualification a lieu à l'école où les cours sont dispensés. Les personnes candidates disposent des installations et du matériel nécessaires.
 
-o
+<sup>5</sup> Le département nomme les expert(e)s et s'assure que la formation pour expert(e)s a été suivie avant la procédure de qualification.
 
-nettoyer et entretenir les vêtements, les chaussures et autres articles de cuir
+<sup>6</sup> Le collège des expert(e)s est composé de membres du corps enseignant, ainsi que de personnes du métier extérieures au milieu scolaire.
 
-o
+<sup>7</sup> Au moins une personne membre de ce collège surveille l'exécution de la procédure de qualification et consigne par écrit ses observations.
 
-préparer les vêtements et les textiles pour le nettoyage chimique
+<sup>8</sup> Deux membres du collège des expert(e)s au moins apprécient et évaluent chaque domaine de qualification.
 
-o
+###### Art. 12 Objet de la procédure de qualification[^7]
 
-ranger rationnellement les vêtements, chaussures et articles de cuir.
+<sup>1</sup> La procédure de qualification porte sur les compétences opérationnelles mentionnées à l'article 8 selon les modalités suivantes :
 
- Lessive et repassage
-o
+- a. Un « travail pratique » d'une durée de 5 heures, comportant un entretien professionnel et un examen sur le dossier de formation visant à évaluer les compétences opérationnelles décrites à l'article 8.
+- b. Un « travail écrit » d'une durée de 2 heures, portant sur les 3 épreuves suivantes :
+  - 1. « présentation personnelle et communication (DCO A) ainsi que nettoyage et aménagement de l'habitat (DCO C) » ;
+  - 2. « composition, préparation et service des boissons et des mets (DCO B) » ;
+  - 3. « organisation du circuit du linge et création textile (DCO D) ».
 
-préparer rationnellement la place de travail
+###### Art. 13 Appréciation des prestations et attribution des notes
 
-o
+<sup>1</sup> L'appréciation des prestations réalisées sont exprimées par des notes entières et des demi-notes, échelonnées de 1.0 (la plus mauvaise note) à 6.0 (la meilleure note).
 
-entreposer le linge sale
+<sup>2</sup> Les notes égales ou supérieures à 4.0 traduisent des résultats suffisants et celles qui sont inférieures à 4.0 sanctionnent des résultats insuffisants.
 
-o
+###### Art. 14 Conditions de réussite, calcul et pondération des notes
 
-trier le linge et le préparer en fonction du lavage
+<sup>1</sup> 1 La procédure de qualification est réussie si les conditions suivantes sont réunies :
 
-o
+- a. la note du domaine de qualification « travail pratique » est supérieure ou égale à 4, et
+- b. la note globale est supérieure ou égale à 4.
 
-respecter les symboles d'entretien et l'étiquetage
+<sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l'examen final et de la note de culture générale pondérée.
 
-o
+<sup>3</sup> Pour le calcul de la note globale, les notes sont pondérées de la manière suivante :
 
-laver à la machine et à la main avec les produits adéquats
+- a. travail pratique (50%) ;
+- b. connaissances professionnelles (25%) ;
+- c. culture générale (25%).
 
-o
+<sup>4</sup> La note du domaine de qualification « connaissances professionnelles » correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes obtenues aux épreuves dans les domaines de compétences opérationnelles de l'article 8 ainsi que de la note d'enseignement professionnel.
 
-justifier le choix du programme de lavage
+<sup>5</sup> La note d'enseignement professionnel correspond à la moyenne des notes obtenues durant l'année scolaire dans les domaines de compétences opérationnelles de l'article 8.
 
-o
+<sup>6</sup> La note de culture générale correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes obtenues durant l'année scolaire.
 
-tenir compte de la protection de l'environnement
+###### Art. 15 Répétition
 
-o
+<sup>1</sup> Les personnes qui ont échoué la procédure de qualification peuvent la répéter, lors de la qualification ordinaire suivante, deux fois au maximum. Les domaines de qualification réussis ne doivent pas être répétés.
 
-sécher le linge, trier le linge à plier ou à repasser
+<sup>2</sup> Si un domaine de qualification doit être répété, il doit l'être dans sa globalité.
 
-o
+###### Art. 16 Attestation cantonale
 
-savoir utiliser et entretenir les machines à laver et à repasser
+<sup>1</sup> Les personnes qui ont réussi la procédure de qualification reçoivent une attestation cantonale de formation professionnelle d'employé(e) en économie familiale.
 
-o
+<sup>2</sup> La délivrance de l'attestation cantonale de formation professionnelle est accompagnée du bulletin de notes attestant des résultats obtenus à la procédure de qualification.
 
-étirer, plier, repasser et ranger le linge.
+###### Art. 17 Voies de droit
 
- Travaux à l'aiguille
-o
+<sup>1</sup> Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours conformément aux articles 101 à 105 LVLFPr[^2].
 
-utiliser et entretenir la machine à coudre
+# Chapitre III Dispositions finales
 
-o
+###### Art. 18 Abrogation
 
-trier les objets à réparer et les remettre en état judicieusement
+<sup>1</sup> Le présent règlement abroge le règlement du 29 mai 2000 sur la formation d'employé(e) en économie familiale.
 
-o
+###### Art. 19 Dispositions transitoires
 
-confectionner des objets
+<sup>1</sup> Les personnes qui ont suivi leur formation avant l'entrée en vigueur du présent règlement et qui répètent la procédure de qualification jusqu'au 31 juillet 2026 voient leurs prestations appréciées selon l'ancien droit.
 
-o
+<sup>2</sup> Les dispositions relatives à la procédure de qualification et à l'attestation cantonale sont applicables au 1er janvier 2025.
 
-appliquer différentes techniques de raccommodage
+###### Art. 20 Entrée en vigueur
 
-o
+<sup>1</sup> Le département en charge de la formation est chargé de l'exécution du présent règlement qui entre en vigueur avec effet au 1er août 2024.
 
-connaître les critères d'achat du linge et de vêtements.
-
-Accueil
- développer des relations harmonieuses au sein de la famille et avec les tiers
-Santé
- décrire subjectivement des symptômes
- réagir correctement par rapport aux blessures les plus courantes
-4
-
-Chapitre II
-Art. 8
-
-Examen de fin de formation
-
-Organisation
-
-1 L'examen de fin de formation doit établir si la personne en formation a atteint les objectifs fixés dans
-
-le règlement de formation et dans le programme d'enseignement.
-
-2 Le Service de la formation professionnelle organise l'examen en collaboration avec la Commission de
-
-formation professionnelle compétente.
-
-3 L'examen a lieu à l'école où les cours sont dispensés. Les candidats disposent des installations et du
-
-matériel nécessaires.
-
-4 L'autorité cantonale nomme les experts. La préférence est donnée aux personnes qui ont suivi un
-
-cours pour experts.
-
-5 Le collège d'experts est composé d'enseignants, ainsi que de personnes extérieures au milieu
-
-scolaire.
-
-6 Un expert au moins surveille l'exécution des travaux d'examens et consigne par écrit ses
-
-observations. Deux experts au moins apprécient et évaluent les travaux d'examen.
-
-Art. 9
-
-Branches d'examen
-
-1 L'examen porte sur les branches suivantes :Travaux pratiques (env. 6 heures)
-
- cuisine
- service de maison
- entretien du linge
-Connaissances professionnelles (env. 1 heure)
- alimentation
- service de maison
- entretien du linge
-Culture générale (note d'enseignement professionnel).
-
-Art. 10
-
-Appréciation des travaux et détermination des notes
-
-1 La valeur des travaux exécutés s'exprime par des notes échelonnées de 1 à 6. Les notes égales ou
-
-supérieures à 4 traduisent des résultats suffisants, celles qui sont inférieures à 4 des résultats
-insuffisants. Excepté les demi-notes, les notes intermédiaires ne sont pas admises.
-
-Art. 11
-
-Résultats de l'examen
-
-1 Le résultat de l'examen se calcule d'après les notes de branches suivantes :
-
--
-
-travaux pratiques (compte double)
-
-5
-
--
-
-connaissances professionnelles (écrit + note d'enseignement professionnel)
-
--
-
-culture générale (note d'enseignement professionnel).
-
-2 La note d'enseignement professionnel correspond à la moyenne des notes obtenues au 2ème
-
-semestre dans les branches "cuisine, alimentation", "service de maison" et "entretien du linge".
-
-3 La note de la branche "connaissances professionnelles" correspond à la somme des notes de position
-
-"alimentation", "service de maison", "entretien du linge" et "enseignement professionnel", divisée par 4.
-4 La note globale correspond à la somme des notes de branches, divisée par 4. Chacune des notes est
-
-arrondie à une décimale.
-
-5 L'examen est réussi si la note de la branche "travaux pratiques" et la note globale sont égales ou
-
-supérieures à 4.
-
-Art. 12
-
-Certificat cantonal
-
-1 Le candidat qui a réussi l'examen de fin de formation reçoit un certificat cantonal de capacité d'
-
-"employé(e) en économie familiale" accompagné du bulletin de notes attestant du résultat de l'examen.
-
-Art. 13
-
-Reconnaissance du titre
-
-1 Les détenteurs du certificat cantonal de capacité d'employé(e) en économie familiale peuvent entrer
-
-directement en deuxième année d'apprentissage de gestionnaire en économie familiale, dans les cas
-où l'autorité vaudoise est compétente au sens de l'article 18, alinéa 2, LFPr [D] .
-2 Lorsque l'autorité compétente au sens de la disposition susmentionnée est celle d'un autre canton,
-
-les détenteurs du certificat vaudois sont soumis à la législation applicable et doivent, le cas échéant,
-adresser à l'autorité compétente une demande expresse pour entrer directement en deuxième année
-d'apprentissage de gestionnaire en économie familiale.
-[D] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
-Art. 14
-
-Voies de droit
-
-1 Les recours concernant l'examen de fin d'apprentissage sont régis par les articles 91 à 97 LVFPr [B] .
-
-[B] Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-
-Chapitre III
-Art. 15
-
-Dispositions finales
-
-Entrée en vigueur
-
-1 Les prescriptions relatives à la formation entrent en vigueur le 1er juillet 2000, celles qui concernent
-
-l'examen de fin de formation le 1er janvier 2001.
-
-Art. 16
-
-Exécution
-
-1 Le Département de la formation et de la jeunesse est chargé de l'exécution du présent règlement.
-
-6
-
-Annexes
-1. pdf-413.01.3.annexe
-
-7
-
-pdf-413.01.3.annexe
-
-Programme d’enseignement professionnel
-Objectifs
-généraux de
-formation
-
-Article premier. – L’école professionnelle dispense aux
-personnes en formation les connaissances professionnelles
-théoriques qui leur sont nécessaires pour exercer leur profession,
-des notions de culture générale ainsi que la gymnastique et le
-sport. Elle stimule les capacités qui dépassent le cadre de la
-profession et encourage le développement de la personnalité.
-
-Matières
-d’enseignement
-
-Art. 2. – Le programme d’enseignement professionnel est
-subdivisé en objectifs. Les objectifs généraux énoncés
-définissent dans leurs grandes lignes les connaissances et les
-aptitudes exigées au terme de la formation. Les objectifs
-particuliers précisent les objectifs généraux.
-
-Répartition des
-leçons
-
-Art. 3. –
-Branches
-
-Nombre de périodes
-
-1. Cuisine, alimentation
-
-60
-
-2. Service de maison
-
-40
-
-3. Entretien du linge
-
-60
-
-4. Accueil
-
-20
-
-5. Santé
-
-20
-
-6. Culture générale
-
-120
-
-7. Gymnastique et sport
-
-40
-______
-360
-
-Cuisine, alimentation
-Objectifs généraux
-–
-
-transmettre les bases de la composition et de la préparation
-de menus simples, de formes d’alimentation courantes
-
-–
-
-justifier le concept d’hygiène
-
-Objectifs particuliers
-–
-
-expliquer les besoins énergétiques et nutritionnels
-
-–
-
-expliquer la composition, l’importance et la fonction des
-différents nutriments et les rattacher aux groupes d’aliments
-
-–
-
-expliquer les principes de stockage des denrées alimentaires
-
-–
-
-planifier la préparation de mets
-
-–
-
-composer des rations journalières et des menus pour
-différents groupes d’âge et de professions
-
-–
-
-interpréter le mode de déclaration des denrées alimentaires
-
-–
-
-effectuer des comparaisons de prix
-
-Service de maison
-Objectifs généraux
-–
-
-organiser des travaux d’entretien
-
-–
-
-apprécier les travaux d’entretien
-
-Objectifs particuliers
-–
-
-expliquer les propriétés et les caractéristiques des matériaux
-usuels par rapport à leur utilisation et leur entretien
-
-–
-
-décrire les propriétés ainsi que les champs d’application des
-produits de nettoyage et les choisir en fonction de leurs
-aspects économiques et écologiques
-
-–
-
-décrire différents procédés de tri et de gestion des déchets
-
-–
-
-expliquer la manutention des machines, des appareils et des
-outils
-
-–
-
-décrire les défectuosités les plus courantes et les moyens de
-les signaler
-
-Entretien du linge
-Objectifs généraux
-–
-
-expliquer l’entretien des textiles en fonction des aspects
-économiques et écologiques
-
-–
-
-expliquer les bases de la couture
-2
-
-Objectifs particuliers
-–
-
-décrire les propriétés des textiles en relation avec leur
-utilisation et leur entretien
-
-–
-
-décrire les produits de lessive et les produits auxiliaires en
-tenant
-compte
-des
-aspects
-économiques
-ainsi
-qu’écologiques, et démontrer leur application
-
-–
-
-démontrer un entretien approprié des vêtements et du linge
-
-–
-
-expliquer l’étiquetage
-correspondant
-
-–
-
-expliquer la manutention des machines, appareils et outils
-
-–
-
-faire exécuter des travaux de couture à la main et à la
-machine (coudre des boutons et des ourlets, repriser, poser
-des fermetures éclair, confectionner des objets simples).
-
-des
-
-textiles
-
-et
-
-l’entretien
-
-Accueil
-Objectifs généraux
-–
-
-encourager un comportement correct envers des personnes
-différentes, connaître les bases du savoir-vivre
-
-–
-
-enseigner l’art de la table et les règles du service de table
-
-Objectifs particuliers
-–
-
-expliquer les règles du comportement et du savoir-vivre face
-à différentes personnes ou situations
-
-–
-
-expliquer les règles du service de table
-
-–
-
-enseigner et faire mettre en pratique les bases de la
-décoration florale
-
-–
-
-encourager la connaissance d’autres cultures et leurs
-habitudes, les comprendre
-
-–
-
-favoriser la communication avec des tiers dans une langue
-étrangère
-
-3
-
-Santé
-Objectifs généraux
-–
-
-expliquer les bases de l’hygiène
-
-–
-
-enseigner les notions de prévention des accidents
-
-–
-
-exercer les premiers secours.
-
-Culture générale
-La branche de culture générale comprend deux domaines
-d’enseignement : français et droit.
-Durant le 1er semestre, l’accent est porté sur le domaine
-"français" afin de fournir en priorité aux personnes en formation
-un outil de compréhension et de communication; le temps
-consacré au droit est d’environ 1/5 des heures disponibles au 1er
-semestre, soit une dizaine de périodes. Au deuxième semestre,
-chaque domaine occupe la moitié du temps à disposition.
-Une seule moyenne de culture générale est établie sur la base de
-5 notes de travaux écrits au moins par semestre. Dans la mesure
-du possible, on tient compte du temps consacré à chaque
-domaine dans la répartition des notes.
-L’objectif du programme de français doit permettre à la personne
-en formation d’acquérir un vocabulaire de base destiné à faciliter
-son intégration rapide dans la vie courante. Le programme de
-droit tient compte des intérêts et des préoccupations sociales de
-la personne dans le début de sa vie professionnelle.
-Gymnastique et sport
-Les programmes que l’OFFT a établis pour la gymnastique et le
-sport sont applicables.
-Entrée en vigueur
-
-Art. 4. – Le présent programme d’enseignement entre en vigueur
-le 1er juillet 2000.
-
-4
+[^1]: Loi fédérale du 13.12.2002 sur la formation professionnelle, RS 412.10
+[^2]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^3]: Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (BLV 413.01.1)
+[^4]: Historique: Modif. 1 du 25.06.2025 (Modification Al. 1, b-i; entrée en vigueur au 01.05.2025; Introduction Al. 1, j; entrée en vigueur au 01.05.2025; Introduction Art. 12, Al. 2; entrée en vigueur au 01.05.2025)
+[^5]: Historique: Modif. 1 du 25.06.2025 (Introduction Art. 3, Al. 1, j; entrée en vigueur au 01.05.2025; Modification Al. 1; entrée en vigueur au 01.05.2025; Introduction Art. 12, Al. 2; entrée en vigueur au 01.05.2025)
+[^6]: Historique: Modif. 1 du 25.06.2025 (Introduction Art. 3, Al. 1, j; entrée en vigueur au 01.05.2025; Modification Al. 2, b; entrée en vigueur au 01.05.2025; Introduction Art. 12, Al. 2; entrée en vigueur au 01.05.2025)
+[^7]: Historique: Modif. 1 du 25.06.2025 (Introduction Art. 3, Al. 1, j; entrée en vigueur au 01.05.2025; Modification Al. 1, a-b; entrée en vigueur au 01.05.2025; Introduction Al. 2; entrée en vigueur au 01.05.2025)
