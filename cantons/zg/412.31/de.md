@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.31"
 title: "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/2488/show_as_json"
+version: "2024-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/2547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20400"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Dienstverhältnis und die Besoldung der Lehrpersonen an den 
 
 (Lehrpersonalgesetz)
 
-Vom 21. Oktober 1976 (Stand 1. Januar 2024)
+Vom 21. Oktober 1976 (Stand 1. August 2024)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -58,11 +58,11 @@ beschliesst:
 
 ###### § 4 \*
 
-<sup>1</sup> Die Gesamtarbeitszeit umfasst die Unterrichtszeit gemäss § 6<sup>ter</sup> dieses Gesetzes sowie die vom Arbeitgeber festgelegte und die von der Lehrperson frei gestaltbare Arbeitszeit.
+<sup>1</sup> Die Gesamtarbeitszeit umfasst die Unterrichtszeit gemäss § 6<sup>ter</sup> dieses Gesetzes, die vom Arbeitgeber festgelegte und die von der Lehrperson frei gestaltbare Arbeitszeit. Inhaltlich richtet sie sich nach dem im Schulgesetz geregelten Auftrag der Lehrperson. \*
 
 <sup>2</sup> Die vom Arbeitgeber festgelegte Arbeitszeit beträgt maximal 150 Stunden pro Jahr; bei Teilpensen reduziert sie sich anteilsmässig.
 
-<sup>3</sup> Die Lehrpersonen sind verpflichtet, sich während der Sportwoche für Schullager oder Sporttage zur Verfügung zu stellen. Lehrpersonen, die im Verlaufe des Schuljahres das 50. Altersjahr erfüllt haben, sind dazu nicht mehr verpflichtet.
+<sup>3</sup> Die Lehrpersonen sind verpflichtet, sich während der Sportwoche für Schullager oder Sporttage und für die Ausführung der vom Arbeitgeber festgelegten Arbeiten zur Verfügung zu stellen. Lehrpersonen, die im Verlauf des Schuljahres das 50. Altersjahr erfüllt haben, sind dazu nicht mehr verpflichtet. \*
 
 ###### § 5 \* …
 
@@ -155,7 +155,7 @@ Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 - c) \* eine Lektion für Klassenlehrpersonen auf der Kindergarten-, Primar- und Sekundarstufe I für Arbeiten, die sich aus der integrativen Sonderschulung eines Kindes oder mehrerer Kinder in einer Klasse ergeben;
 - d) \* …
 
-<sup>5</sup> Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine Freistellung vom Unterricht von einer Lektion während eines Schuljahres sind 50 Jahresarbeitsstunden zu leisten. \*
+<sup>5</sup> Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine Freistellung vom Unterricht von einer Lektion während eines Schuljahres sind 58 Jahresarbeitsstunden zu leisten. \*
 
 ###### § 7 \*
 
@@ -262,9 +262,11 @@ Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 - b) \* Lehrpersonen, welche in einer drei- oder mehrklassigen Abteilung auf einer Schulstufe unterrichten, mit Ausnahme der Lehrpersonen der Grund- oder Basisstufe: Fr. 2 605.–
 - c) \* …
 
+<sup>2</sup> Lehrpersonen, die von der Gemeinde innerhalb des Berufsauftrags vorgegebene Spezial- oder Zusatzfunktionen ausführen, können von dieser mit einer Zulage zum Jahresgehalt entschädigt werden. \*
+
 ###### § 18 \*
 
-<sup>1</sup> Der Regierungsrat erlässt Richtlinien über die subventionsberechtigten Tätigkeiten von Lehrpersonen für Schulleitungsaufgaben.
+<sup>1</sup> … \*
 
 ###### § 19 \* …
 
@@ -431,6 +433,12 @@ GS 20, 739
 | 27.10.2022 | 01.01.2024 | § 17 Abs. 1, a) | geändert | GS 2023/058 |
 | 27.10.2022 | 01.01.2024 | § 17 Abs. 1, c) | aufgehoben | GS 2023/058 |
 | 27.10.2022 | 01.01.2024 | § 21<sup>bis</sup> Abs. 1 | geändert | GS 2023/058 |
+| 25.01.2024 | 01.08.2024 | Ingress | geändert | GS 2024/026 |
+| 25.01.2024 | 01.08.2024 | § 4 Abs. 1 | geändert | GS 2024/026 |
+| 25.01.2024 | 01.08.2024 | § 4 Abs. 3 | geändert | GS 2024/026 |
+| 25.01.2024 | 01.08.2024 | § 6<sup>ter</sup> Abs. 5 | geändert | GS 2024/026 |
+| 25.01.2024 | 01.08.2024 | § 17 Abs. 2 | eingefügt | GS 2024/026 |
+| 25.01.2024 | 01.08.2024 | § 18 Abs. 1 | aufgehoben | GS 2024/026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -441,6 +449,7 @@ GS 20, 739
 | Ingress | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
 | Ingress | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | Ingress | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| Ingress | 25.01.2024 | 01.08.2024 | geändert | GS 2024/026 |
 | § 1 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 1 Abs. 2 | 31.01.2008 | 01.01.2008 | aufgehoben | GS 29, 693 |
 | § 2 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
@@ -449,6 +458,8 @@ GS 20, 739
 | § 3 Abs. 4, a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 4 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 4 | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
+| § 4 Abs. 1 | 25.01.2024 | 01.08.2024 | geändert | GS 2024/026 |
+| § 4 Abs. 3 | 25.01.2024 | 01.08.2024 | geändert | GS 2024/026 |
 | § 5 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 5<sup>bis</sup> | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 5<sup>ter</sup> | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
@@ -508,6 +519,7 @@ GS 20, 739
 | § 6<sup>ter</sup> Abs. 4, d) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 4, d) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 5 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 5 | 25.01.2024 | 01.08.2024 | geändert | GS 2024/026 |
 | § 7 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 7 Abs. 1, a) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 7 Abs. 1, b) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
@@ -566,7 +578,9 @@ GS 20, 739
 | § 17 Abs. 1, b) | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
 | § 17 Abs. 1, c) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
 | § 17 Abs. 1, c) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 17 Abs. 2 | 25.01.2024 | 01.08.2024 | eingefügt | GS 2024/026 |
 | § 18 | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
+| § 18 Abs. 1 | 25.01.2024 | 01.08.2024 | aufgehoben | GS 2024/026 |
 | § 19 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 20 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 21<sup>bis</sup> | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
