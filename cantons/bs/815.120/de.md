@@ -3,455 +3,306 @@ jurisdiction: "BS"
 number: "815.120"
 title: "Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern"
 lang: "de"
-version: "2022-11-03"
-source: "https://www.lexfind.ch/tolv/241097/de"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.120/versions/6117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33690"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.120
 
-Kinderbetreuung
+Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern
 
-Verordnung über die Betreuungsbeiträge in Kindertagesstätten und
-Tagesfamilien und die Leistungen an Eltern
 (Tagesbetreuungsbeitragsverordnung, TBV)
-Vom 24. August 2021 (Stand 3. November 2022)
+
+Vom 24. August 2021 (Stand 1. August 2024)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG)
-vom 8. Mai 2019 1), das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche
-(Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014 2) sowie das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 3), unter Verweis auf seine Erläuterungen Nr. P211104,
+
+gestützt auf das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG) vom 8. Mai 2019[^1], das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014[^2] sowie das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008[^3], unter Verweis auf seine Erläuterungen Nr. P211104,
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
+# 1. Allgemeine Bestimmungen
 
-Gegenstand
+###### § 1 Gegenstand
 
-Diese Verordnung regelt die Beiträge des Kantons oder der Gemeinden an die Betreuung von Kin dern in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen, die Information und Beratung
-der Eltern sowie die Vermittlung von Betreuungsplätzen.
-1
+<sup>1</sup> Diese Verordnung regelt die Beiträge des Kantons oder der Gemeinden an die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen, die Information und Beratung der Eltern sowie die Vermittlung von Betreuungsplätzen.
 
-§ 2
+###### § 2 Zuständigkeiten
 
-Zuständigkeiten
+<sup>1</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden sind für den Vollzug der Aufgaben dieser Verordnung zuständig.
 
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden sind für den Vollzug der
-Aufgaben dieser Verordnung zuständig.
-2
-Das Erziehungsdepartement und die zuständigen Stellen der Gemeinden führen Beratungs- und Vermittlungsstellen.
-3
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können die Erfüllung einzelner Aufgaben nach dieser Verordnung durch Vertrag Dritten übertragen.
-1
+<sup>2</sup> Das Erziehungsdepartement und die zuständigen Stellen der Gemeinden führen Beratungs- und Vermittlungsstellen.
 
-2. Anspruchsberechtigung
-§ 3
+<sup>3</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können die Erfüllung einzelner Aufgaben nach dieser Verordnung durch Vertrag Dritten übertragen.
 
-Anerkannte Aus-, Fort- oder Weiterbildung
+# 2. Anspruchsberechtigung
 
-Anerkannt werden länger dauernde qualifizierende Aus-, Fort- und Weiterbildungen sowie entspre chende Kurse.
-2
-Die Anspruchsberechtigung bemisst sich nach Dauer und Umfang der Aus-, Fort- und Weiterbildung.
-1
+###### § 3 Anerkannte Aus-, Fort- oder Weiterbildung
 
-§ 4
+<sup>1</sup> Anerkannt werden länger dauernde qualifizierende Aus-, Fort- und Weiterbildungen sowie entsprechende Kurse.
 
-Aufgaben im öffentlichen und sozialen Bereich
+<sup>2</sup> Die Anspruchsberechtigung bemisst sich nach Dauer und Umfang der Aus-, Fort- und Weiterbildung.
 
-Die Anspruchsberechtigung bei der Wahrnehmung von Aufgaben im öffentlichen und sozialen Bereich bemisst sich nach Dauer und Umfang der Tätigkeit.
-1
+###### § 4 Aufgaben im öffentlichen und sozialen Bereich
 
-§ 5
+<sup>1</sup> Die Anspruchsberechtigung bei der Wahrnehmung von Aufgaben im öffentlichen und sozialen Bereich bemisst sich nach Dauer und Umfang der Tätigkeit.
 
-Anordnung oder Bewilligung durch eine Fachstelle
+###### § 5 Anordnung oder Bewilligung durch eine Fachstelle
 
-Eine Anspruchsberechtigung besteht, wenn eine der folgenden Fachstellen die Betreuung als ergänzende Hilfe zur Erziehung angeordnet oder bewilligt hat:
-a)
-Kindes- und Erwachsenenschutzbehörde (KESB);
-1
+<sup>1</sup> Eine Anspruchsberechtigung besteht, wenn eine der folgenden Fachstellen die Betreuung als ergänzende Hilfe zur Erziehung angeordnet oder bewilligt hat:
 
-1)
-2)
-3)
+- a) Kindes- und Erwachsenenschutzbehörde (KESB);
+- b) Kinder- und Jugenddienst (KJD);
+- c) Fachstelle Tagesbetreuung.
 
-SG 815.100
-SG 415.100
-SG 890.700
+###### § 6 Mindestumfang der Betreuung
 
-1
+<sup>1</sup> In Kindertagesstätten bedarf es für die Gewährung von Betreuungsbeiträgen einer Mindestbelegung von:
 
-815.120
+- a) 40 % pro Woche bei Vorschulkindern;
+- b) 30 % pro Woche bei Schulkindern.
 
-Kinderbetreuung
+<sup>2</sup> In Tagesfamilien bedarf es für die Gewährung von Betreuungsbeiträgen einer Mindestbelegung von:
 
-b)
-c)
+- a) 9 Stunden pro Woche bei Vorschulkindern;
+- b) 6 Stunden pro Woche bei Schulkindern.
 
-Kinder- und Jugenddienst (KJD);
-Fachstelle Tagesbetreuung.
+<sup>3</sup> Bei einer Betreuung, die als ergänzende Hilfe zur Erziehung angeordnet oder bewilligt worden ist, kann von der Mindestbelegung abgewichen werden.
 
-§ 6
+# 3. Berechnung und Höhe der Betreuungsbeiträge
 
-Mindestumfang der Betreuung
+## 3.1 Kindertagesstätten mit Betreuungsbeiträgen
 
-In Kindertagesstätten bedarf es für die Gewährung von Betreuungsbeiträgen einer Mindestbelegung
-von:
-a)
-40 % pro Woche bei Vorschulkindern;
-b)
-30 % pro Woche bei Schulkindern.
-1
+###### § 7 Berechnung der Belegung
 
-2
+<sup>1</sup> Die Belegung in Kindertagesstätten mit Betreuungsbeiträgen wird wie folgt berechnet:
 
-In Tagesfamilien bedarf es für die Gewährung von Betreuungsbeiträgen einer Mindestbelegung von:
-a)
-9 Stunden pro Woche bei Vorschulkindern;
-b)
-6 Stunden pro Woche bei Schulkindern.
+- a) ganzer Tag: 20 %;
+- b) halber Tag (Vormittag oder Nachmittag) inklusive Mittagsbetreuung: 14 %;
+- c) halber Tag (Vormittag oder Nachmittag) ohne Mittagsbetreuung: 10 %;
+- d) Mittagsbetreuung: 4 %;
+- e) Frühmorgensbetreuung für Kindergarten- und Schulkinder: 2 %.
 
-Bei einer Betreuung, die als ergänzende Hilfe zur Erziehung angeordnet oder bewilligt worden ist,
-kann von der Mindestbelegung abgewichen werden.
-3
+<sup>2</sup> Der Belegungsumfang pro Woche wird berechnet, indem die Belegungen an den einzelnen Wochentagen addiert werden.
 
-3. Berechnung und Höhe der Betreuungsbeiträge
-3.1 Kindertagesstätten mit Betreuungsbeiträgen
-§ 7
-1
+###### § 8 Modellkosten und maximaler Betreuungsbeitrag
 
-Berechnung der Belegung
+<sup>1</sup> Die Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen betragen Fr. 2'934 pro Vollzeitplatz und Monat. \*
 
-Die Belegung in Kindertagesstätten mit Betreuungsbeiträgen wird wie folgt berechnet:
-a)
-ganzer Tag: 20 %;
-b)
-halber Tag (Vormittag oder Nachmittag) inklusive Mittagsbetreuung: 14 %;
-c)
-halber Tag (Vormittag oder Nachmittag) ohne Mittagsbetreuung: 10 %;
-d)
-Mittagsbetreuung: 4 %;
-e)
-Frühmorgensbetreuung für Kindergarten- und Schulkinder: 2 %.
-
-Der Belegungsumfang pro Woche wird berechnet, indem die Belegungen an den einzelnen Wochentagen addiert werden.
-2
-
-§ 8
-
-Modellkosten und maximaler Betreuungsbeitrag
-
-Die Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen betragen Fr. 2'499 pro Vollzeitplatz und Monat.
-2
-Der maximale Betreuungsbeitrag beträgt Fr. 2'199 pro Vollzeitplatz und Monat. Übersteigt der
-Betreuungsbeitrag den Preis des Betreuungsplatzes, wird er im entsprechenden Umfang gekürzt.
-1
-
-§ 9
-
-Berechnung der Betreuungsbeiträge
-
-Das massgebliche Einkommen nach § 6 Abs. 2 lit. e SoHaG für einen Drei- und Mehrpersonenhaushalt reduziert sich im Rahmen dieser Verordnung analog § 11 Abs. 2 der Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008 ausgehend von einem Zweipersonenhaushalt für eine dritte Person um Fr. 10'000, für eine
-vierte Person um Fr. 8'000, für eine fünfte Person um Fr. 6'000 und für jede weitere Person um
-Fr. 4'000.
-2
-Bis zu einem nach Abs. 1 berechneten Einkommen von Fr. 60'000 pro Jahr berechnen sich die
-Betreuungsbeiträge für die Vollzeitbetreuung pro Kind und Jahr aufgrund folgender Formel:
-a)
-bei einem Kind in Tagesbetreuung: Modellkosten – 0.08 * Einkommen gemäss Abs. 1;
-b)
-bei zwei Kindern in Tagesbetreuung: Modellkosten – 0.08 * Einkommen gemäss
-Abs. 1 * 0.8;
-c)
-bei drei und mehr Kindern in Tagesbetreuung: Modellkosten – 0.08 * Einkommen gemäss Abs. 1 * 0.7.
-1
+<sup>2</sup> Der maximale Betreuungsbeitrag pro Vollzeitplatz und Monat berechnet sich aufgrund folgender Formel: \*
 
-2
+- a) \* bei einem Kind in Tagesbetreuung: Modellkosten – 150;
+- b) \* bei zwei Kindern in Tagesbetreuung: Modellkosten – 150 \* 0.8;
+- c) \* bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
 
-815.120
+###### § 8a \* Mindestbeitrag
 
-Kinderbetreuung
+<sup>1</sup> Der Mindestbeitrag pro Vollzeitplatz und Monat berechnet sich aufgrund folgender Formel:
 
-Bei einem nach Abs. 1 berechneten Einkommen über Fr. 60'000 pro Jahr berechnen sich die Betreuungsbeiträge für die Vollzeitbetreuung pro Kind und Jahr aufgrund folgender Formel:
-a)
-bei einem Kind in Tagesbetreuung: Modellkosten + 100 – (Einkommen gemäss
-Abs. 1 : 1'000 + 10)²;
-b)
-bei zwei Kindern in Tagesbetreuung: Modellkosten + 80 – (Einkommen gemäss
-Abs. 1 : 1'000 + 10)² * 0.8;
-c)
-bei drei und mehr Kindern in Tagesbetreuung: Modellkosten + 70 – (Einkommen gemäss
-Abs. 1 : 1'000 + 10)² * 0.7.
-3
+- a) bei einem Kind in Tagesbetreuung: Modellkosten – 1'500;
+- b) bei zwei Kindern in Tagesbetreuung: Modellkosten – 1'500 \* 0.8;
+- c) bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
 
-Bei Teilzeitbetreuung reduzieren sich die Betreuungsbeiträge prozentual entsprechend dem Belegungsumfang.
-4
+###### § 9 Berechnung der Betreuungsbeiträge
 
-3.2 Tagesfamilien mit Betreuungsbeiträgen
-§ 10
-1
+<sup>1</sup> Das massgebliche Einkommen nach § 6 Abs. 2 lit. e SoHaG für einen Drei- und Mehrpersonenhaushalt reduziert sich im Rahmen dieser Verordnung analog § 11 Abs. 2 der Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008 ausgehend von einem Zweipersonenhaushalt für eine dritte Person um Fr. 10'000, für eine vierte Person um Fr. 8'000, für eine fünfte Person um Fr. 6'000 und für jede weitere Person um Fr. 4'000.
 
-Berechnung der Belegung
+<sup>2</sup> Bis zu einem nach Abs. 1 berechneten Einkommen von Fr. 60'000 pro Jahr berechnen sich die Betreuungsbeiträge für die Vollzeitbetreuung pro Kind und Jahr aufgrund folgender Formel:
 
-Die Belegung in Tagesfamilien mit Betreuungsbeiträgen wird in Wochenstunden berechnet.
+- a) \* bei einem Kind in Tagesbetreuung: Modellkosten – 0.04 \* Einkommen gemäss Abs. 1;
+- b) \* bei zwei Kindern in Tagesbetreuung: Modellkosten – 0.04 \* Einkommen gemäss Abs. 1 \* 0.8;
+- c) \* bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
 
-§ 11
+<sup>3</sup> Bei einem nach Abs. 1 berechneten Einkommen über Fr. 60'000 pro Jahr berechnen sich die Betreuungsbeiträge für die Vollzeitbetreuung pro Kind und Jahr aufgrund folgender Formel:
 
-Höhe des Beitrags der Eltern
+- a) \* bei einem Kind in Tagesbetreuung: Modellkosten + 100 – (Einkommen gemäss Abs. 1 : 1'000 – 10)²;
+- b) \* bei zwei Kindern in Tagesbetreuung: Modellkosten + 80 – (Einkommen gemäss Abs. 1 : 1'000 – 10)² \* 0.8;
+- c) \* bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
 
-Der Beitrag der Eltern pro Betreuungsstunde entspricht der Differenz aus den Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen nach § 8 und den berechneten Betreuungsbeiträgen nach § 9
-dividiert durch 2'147.
-2
-Der Beitrag der Eltern beträgt maximal Fr. 11 pro Betreuungsstunde.
-1
+<sup>4</sup> Bei Teilzeitbetreuung reduzieren sich die Betreuungsbeiträge prozentual entsprechend dem Belegungsumfang.
 
-3.3 Härtefälle und Betreuung ausserhalb des Kantons
-§ 12
+<sup>5</sup> Übersteigt der Betreuungsbeitrag den Preis des Betreuungsplatzes, wird er im entsprechenden Umfang gekürzt. \*
 
-Beiträge in Härtefällen
+## 3.2 Tagesfamilien mit Betreuungsbeiträgen
 
-In Härtefällen gewährt die Fachstelle Tagesbetreuung auf Gesuch befristet zusätzliche Beiträge.
-Das Erziehungsdepartement legt die Kriterien und Modalitäten der Beitragsgewährung und -bemessung in Richtlinien fest.
-1
-2
+###### § 10 Berechnung der Belegung
 
-§ 13
+<sup>1</sup> Die Belegung in Tagesfamilien mit Betreuungsbeiträgen wird in Wochenstunden berechnet.
 
-Beiträge für einen Betreuungsplatz ausserhalb des Kantons
+###### § 11 Höhe des Beitrags der Eltern
 
-Für einen Betreuungsplatz ausserhalb des Kantons Basel-Stadt können in begründeten Einzelfällen
-und auf Gesuch Betreuungsbeiträge gewährt werden.
-2
-Das Erziehungsdepartement legt die Kriterien und Modalitäten der Beitragsgewährung und -bemessung in Richtlinien fest.
-1
+<sup>1</sup> Der Beitrag der Eltern pro Betreuungsstunde entspricht der Differenz aus den Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen nach § 8 und den berechneten Betreuungsbeiträgen nach § 9 dividiert durch 2'147.
 
-4. Zuschläge
-§ 14
-1
+<sup>2</sup> Bei der Festlegung des Beitrags der Eltern nach Abs. 1 sind der maximale Betreuungsbeitrag nach § 8 Abs. 2 und der Mindestbeitrag nach § 8a sinngemäss anwendbar. \*
 
-Zuschläge für zusätzlichen Betreuungsbedarf und spezielle Betreuungszeiten in Kindertagesstätten
+## 3.3 Härtefälle und Betreuung ausserhalb des Kantons
 
-Ein Zuschlag wird einer Kindertagesstätte mit Betreuungsbeiträgen gewährt für:
-a)
-die Betreuung eines Kindes unter 18 Monaten in der Höhe von Fr. 800 pro Vollzeitplatz
-und Monat;
-b)
-die Betreuung eines Kindes mit besonderem Betreuungsbedarf in der Höhe von Fr. 800
-pro Vollzeitplatz und Monat;
-c)
-die Betreuung eines Kindes mit obligatorischer Deutschförderung während des Jahres vor
-dem Eintritt in den Kindergarten in der Höhe von Fr. 150 pro Monat.
+###### § 12 Beiträge in Härtefällen
 
-Ein Zuschlag wird einer Kindertagesstätte mit Betreuungsbeiträgen gewährt für spezielle Betreuungszeiten.
-2
+<sup>1</sup> In Härtefällen gewährt die Fachstelle Tagesbetreuung auf Gesuch befristet zusätzliche Beiträge.
 
-3
+<sup>2</sup> Das Erziehungsdepartement legt die Kriterien und Modalitäten der Beitragsgewährung und ‑bemessung in Richtlinien fest.
 
-815.120
+###### § 13 Beiträge für einen Betreuungsplatz ausserhalb des Kantons
 
-Kinderbetreuung
+<sup>1</sup> Für einen Betreuungsplatz ausserhalb des Kantons Basel-Stadt können in begründeten Einzelfällen und auf Gesuch Betreuungsbeiträge gewährt werden.
 
-Das Erziehungsdepartement legt die Kriterien und Modalitäten der Gewährung und Bemessung der
-Zuschläge in Richtlinien fest.
-3
+<sup>2</sup> Das Erziehungsdepartement legt die Kriterien und Modalitäten der Beitragsgewährung und ‑bemessung in Richtlinien fest.
 
-§ 15
+# 4. Zuschläge
 
-Zuschläge für zusätzlichen Betreuungsbedarf und spezielle Betreuungszeiten in Tagesfamilien
+###### § 14 Zuschläge für zusätzlichen Betreuungsbedarf und spezielle Betreuungszeiten in Kindertagesstätten
 
-Zuschläge nach § 14 Abs. 1 und 2 werden auch Tagesfamilien ausgerichtet.
-Die Höhe der Zuschläge wird mit den Tagesfamilienorganisationen in der Leistungsvereinbarung
-festgelegt.
-1
-2
+<sup>1</sup> Ein Zuschlag wird einer Kindertagesstätte mit Betreuungsbeiträgen gewährt für:
 
-5. Verfahren
-§ 16
+- a) \* die Betreuung eines Kindes unter 18 Monaten in der Höhe von Fr. 950 pro Vollzeitplatz und Monat;
+- b) \* die Betreuung eines Kindes mit besonderem Betreuungsbedarf in der Höhe von Fr. 950 pro Vollzeitplatz und Monat;
+- c) die Betreuung eines Kindes mit obligatorischer Deutschförderung während des Jahres vor dem Eintritt in den Kindergarten in der Höhe von Fr. 150 pro Monat.
 
-Gesuch um Betreuungsbeiträge
+<sup>2</sup> Ein Zuschlag wird einer Kindertagesstätte mit Betreuungsbeiträgen gewährt für spezielle Betreuungszeiten.
 
-Die Eltern reichen vor Beginn des Betreuungsverhältnisses ein Gesuch um Betreuungsbeiträge bei
-der Fachstelle Tagesbetreuung ein.
-1
+<sup>3</sup> Das Erziehungsdepartement legt die Kriterien und Modalitäten der Gewährung und Bemessung der Zuschläge in Richtlinien fest.
 
-§ 17
+###### § 15 Zuschläge für zusätzlichen Betreuungsbedarf und spezielle Betreuungszeiten in Tagesfamilien
 
-Gewährung und Auszahlung der Betreuungsbeiträge sowie Zuschläge
+<sup>1</sup> Zuschläge nach § 14 Abs. 1 und 2 werden auch Tagesfamilien ausgerichtet.
 
-Betreuungsbeiträge und Zuschläge werden frühestens ab Anfang oder Mitte des Folgemonats
-gewährt, in dem ein vollständiges Gesuch mit allen notwendigen Unterlagen eingereicht worden ist.
-2
-Nach Kündigung des Betreuungsverhältnisses werden Betreuungsbeiträge und Zuschläge maximal
-bis zum Ende der zweimonatigen Kündigungsfrist gewährt.
-3
-Die Betreuungsbeiträge und Zuschläge werden monatlich den Kindertagesstätten mit Betreuungsbeiträgen und der Tagesfamilienorganisation, der Tagesfamilien angeschlossen sind, ausbezahlt. Sie werden als Vorauszahlung geleistet.
-1
+<sup>2</sup> Die Höhe der Zuschläge wird mit den Tagesfamilienorganisationen in der Leistungsvereinbarung festgelegt.
 
-§ 18
+# 5. Verfahren
 
-Belegungsänderung
+###### § 16 Gesuch um Betreuungsbeiträge
 
-Wünschen die Eltern eine Änderung der Belegung, so ist dies frühzeitig mit der Kindertagesstätte
-oder Tagesfamilienorganisation zu vereinbaren sowie der Fachstelle Tagesbetreuung mitzuteilen.
-2
-Die Anpassung der Betreuungsbeiträge erfolgt frühestens auf Anfang des Folgemonats, in welchem
-die Änderung mitgeteilt wird.
-1
+<sup>1</sup> Die Eltern reichen vor Beginn des Betreuungsverhältnisses ein Gesuch um Betreuungsbeiträge bei der Fachstelle Tagesbetreuung ein.
 
-§ 19
+###### § 17 Gewährung und Auszahlung der Betreuungsbeiträge sowie Zuschläge
 
-Berechnungsperiodizität und Neuberechnung
+<sup>1</sup> Betreuungsbeiträge und Zuschläge werden frühestens ab Anfang oder Mitte des Folgemonats gewährt, in dem ein vollständiges Gesuch mit allen notwendigen Unterlagen eingereicht worden ist.
 
-Die Berechnungsperiodizität und die Neuberechnung des Anspruchs auf Betreuungsbeiträge bei veränderten Verhältnissen richten sich nach §§ 14 und 15 SoHaV.
-1
+<sup>2</sup> Nach Kündigung des Betreuungsverhältnisses werden Betreuungsbeiträge und Zuschläge maximal bis zum Ende der zweimonatigen Kündigungsfrist gewährt.
 
-6. Information, Beratung und Vermittlung
-§ 20
+<sup>3</sup> Die Betreuungsbeiträge und Zuschläge werden monatlich den Kindertagesstätten mit Betreuungsbeiträgen und der Tagesfamilienorganisation, der Tagesfamilien angeschlossen sind, ausbezahlt. Sie werden als Vorauszahlung geleistet.
 
-Zusammenarbeit der Beratungs- und Vermittlungsstellen
+###### § 18 Belegungsänderung
 
-Die Beratungs- und Vermittlungsstellen des Erziehungsdepartements und der Gemeinden arbeiten
-zur Erfüllung ihrer Aufgaben zusammen.
-1
+<sup>1</sup> Wünschen die Eltern eine Änderung der Belegung, so ist dies frühzeitig mit der Kindertagesstätte oder Tagesfamilienorganisation zu vereinbaren sowie der Fachstelle Tagesbetreuung mitzuteilen.
 
-§ 21
+<sup>2</sup> Die Anpassung der Betreuungsbeiträge erfolgt frühestens auf Anfang des Folgemonats, in welchem die Änderung mitgeteilt wird.
 
-Unterstützung bei der Suche eines Betreuungsplatzes
+###### § 19 Berechnungsperiodizität und Neuberechnung
 
-Die Beratungs- und Vermittlungsstellen unterstützen Eltern, die in der von ihnen gewünschten Kindertagesstätte oder über das vom Erziehungsdepartement betriebene Informationssystem keinen
-Betreuungsplatz finden können, bei der Suche und vermitteln ihnen einen Betreuungsplatz in einer
-Kindertagesstätte mit Betreuungsbeiträgen.
-2
-Die Vermittlung eines Betreuungsplatzes innert dreier Monate oder auf einen späteren gewünschten
-Eintrittstermin setzt eine vollständige Anmeldung mit allen notwendigen Unterlagen voraus.
-3
-Bei der Vermittlung eines Betreuungsplatzes berücksichtigen die Beratungs- und Vermittlungsstellen
-in erster Linie den Wohn- oder Arbeitsort der Eltern sowie einen allfälligen besonderen Betreuungsoder Förderbedarf des Kindes.
-1
+<sup>1</sup> Die Berechnungsperiodizität und die Neuberechnung des Anspruchs auf Betreuungsbeiträge bei veränderten Verhältnissen richten sich nach §§ 14 und 15 SoHaV.
 
-4
+# 6. Information, Beratung und Vermittlung
 
-815.120
+###### § 20 Zusammenarbeit der Beratungs- und Vermittlungsstellen
 
-Kinderbetreuung
+<sup>1</sup> Die Beratungs- und Vermittlungsstellen des Erziehungsdepartements und der Gemeinden arbeiten zur Erfüllung ihrer Aufgaben zusammen.
 
-7. Weitere Bestimmungen
-§ 22
+###### § 21 Unterstützung bei der Suche eines Betreuungsplatzes
 
-Datenschutz und Bekanntgabe von Daten für nicht personenbezogene Zwecke
+<sup>1</sup> Die Beratungs- und Vermittlungsstellen unterstützen Eltern, die in der von ihnen gewünschten Kindertagesstätte oder über das vom Erziehungsdepartement betriebene Informationssystem keinen Betreuungsplatz finden können, bei der Suche und vermitteln ihnen einen Betreuungsplatz in einer Kindertagesstätte mit Betreuungsbeiträgen.
 
-Der Datenschutz und die Bekanntgabe von Daten für nicht personenbezogene Zwecke richten sich
-nach §§ 20 bis 25 SoHaG.
-1
+<sup>2</sup> Die Vermittlung eines Betreuungsplatzes innert dreier Monate oder auf einen späteren gewünschten Eintrittstermin setzt eine vollständige Anmeldung mit allen notwendigen Unterlagen voraus.
 
-§ 23
+<sup>3</sup> Bei der Vermittlung eines Betreuungsplatzes berücksichtigen die Beratungs- und Vermittlungsstellen in erster Linie den Wohn- oder Arbeitsort der Eltern sowie einen allfälligen besonderen Betreuungs- oder Förderbedarf des Kindes.
 
-Rückerstattung unrechtmässig bezogener Betreuungsbeiträge
+# 7. Weitere Bestimmungen
 
-Die Rückerstattung von unrechtmässig bezogenen Betreuungsbeiträgen richtet sich nach § 17 SoHaG.
-1
+###### § 22 Datenschutz und Bekanntgabe von Daten für nicht personenbezogene Zwecke
 
-§ 24
+<sup>1</sup> Der Datenschutz und die Bekanntgabe von Daten für nicht personenbezogene Zwecke richten sich nach §§ 20 bis 25 SoHaG.
 
-Rechtsmittel
+###### § 23 Rückerstattung unrechtmässig bezogener Betreuungsbeiträge
 
-Gestützt auf diese Verordnung erlassene Verfügungen können nach den Bestimmungen des Gesetzes
-betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher angefochten werden, in den Gemeinden nach den Bestimmungen der
-Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
-1
+<sup>1</sup> Die Rückerstattung von unrechtmässig bezogenen Betreuungsbeiträgen richtet sich nach § 17 SoHaG.
 
-8. Übergangs- und Schlussbestimmungen
-§ 25
+###### § 24 Rechtsmittel
 
-Übergangsbestimmungen
+<sup>1</sup> Gestützt auf diese Verordnung erlassene Verfügungen können nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher angefochten werden, in den Gemeinden nach den Bestimmungen der Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
 
-Betreuungsbeiträge, Zuschläge und Beiträge in Härtefallen, die nach altem Recht gewährt worden
-sind, werden innert drei Monaten seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt. Änderungen der Beitragshöhe zugunsten der Eltern werden rückwirkend auf den Zeitpunkt des Inkrafttretens der Verordnung gewährt.
-2
-Bei Inkrafttreten dieser Verordnung hängige Gesuche um Betreuungsbeiträge werden nach neuem
-Recht beurteilt.
-3
-Nach altem Recht gewährte Beiträge für Kinder, welche die Altersbeschränkung nach § 6 TBG überschreiten, werden bis maximal zum Beginn des Schuljahres 2023/2024 gewährt. *
-4
-Nach altem Recht gewährte Beiträge für Kinder, die den Mindestumfang der Betreuung nach
-§ 6 Abs. 1 unterschreiten, werden spätestens nach zwei Jahren seit Inkrafttreten dieser Verordnung
-nach neuem Recht beurteilt.
-1
+# 8. Übergangs- und Schlussbestimmungen
 
-Schlussbestimmung
+###### § 25 Übergangsbestimmungen
+
+<sup>1</sup> Betreuungsbeiträge, Zuschläge und Beiträge in Härtefallen, die nach altem Recht gewährt worden sind, werden innert drei Monaten seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt. Änderungen der Beitragshöhe zugunsten der Eltern werden rückwirkend auf den Zeitpunkt des Inkrafttretens der Verordnung gewährt.
+
+<sup>2</sup> Bei Inkrafttreten dieser Verordnung hängige Gesuche um Betreuungsbeiträge werden nach neuem Recht beurteilt.
+
+<sup>3</sup> Nach altem Recht gewährte Beiträge für Kinder, welche die Altersbeschränkung nach § 6 TBG überschreiten, werden bis maximal zum Beginn des Schuljahres 2023/2024 gewährt. \*
+
+<sup>4</sup> Nach altem Recht gewährte Beiträge für Kinder, die den Mindestumfang der Betreuung nach § 6 Abs. 1 unterschreiten, werden spätestens nach zwei Jahren seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt.
+
+*Schlussbestimmung*
+
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2022 in Kraft.
 
-5
-
-815.120
-
-Kinderbetreuung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-24.08.2021
-
-01.01.2022
-
-Erlass
-
-Erstfassung
-
 KB 28.08.2021
 
-25.10.2022
+# Änderungstabelle - Nach Beschluss
 
-03.11.2022
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.08.2021 | 01.01.2022 | Erlass | Erstfassung | KB 28.08.2021 |
+| 25.10.2022 | 03.11.2022 | § 25 Abs. 3 | geändert | KB 29.10.2022 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 1 | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2 | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2, lit. a) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2, lit. b) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2, lit. c) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8a | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. a) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. b) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. c) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. c), 1. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. c), 2. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. a) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. b) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. c) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. c), 1. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. c), 2. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 5 | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 11 Abs. 2 | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 14 Abs. 1, lit. a) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 14 Abs. 1, lit. b) | geändert | KB 20.01.2024 |
 
-§ 25 Abs. 3
+# Änderungstabelle - Nach Artikel
 
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.08.2021 | 01.01.2022 | Erstfassung | KB 28.08.2021 |
+| § 8 Abs. 1 | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 8 Abs. 2 | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 8 Abs. 2, lit. a) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 8 Abs. 2, lit. b) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 8 Abs. 2, lit. c) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 8a | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 2, lit. a) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 2, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 2, lit. c) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 2, lit. c), 1. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 2, lit. c), 2. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 3, lit. a) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 3, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 3, lit. c) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 3, lit. c), 1. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 3, lit. c), 2. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 5 | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 11 Abs. 2 | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 14 Abs. 1, lit. a) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 14 Abs. 1, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 25 Abs. 3 | 25.10.2022 | 03.11.2022 | geändert | KB 29.10.2022 |
 
-KB 29.10.2022
-
-6
-
-815.120
-
-Kinderbetreuung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-24.08.2021
-
-01.01.2022
-
-Erstfassung
-
-KB 28.08.2021
-
-§ 25 Abs. 3
-
-25.10.2022
-
-03.11.2022
-
-geändert
-
-KB 29.10.2022
-
-7
+[^1]: SG 815.100
+[^2]: SG 415.100
+[^3]: SG 890.700
