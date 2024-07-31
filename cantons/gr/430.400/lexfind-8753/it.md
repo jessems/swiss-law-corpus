@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.400"
 title: "Kantonale Berufsmaturitätsverordnung"
 lang: "it"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/238449/it"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241927/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8753"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza cantonale sulla maturità professionale
 (OCMPr)
-del 17 febbraio 2015 (stato 1 marzo 2015)
+del 17 febbraio 2015 (stato 1 agosto 2024)
 
 emanata dal Governo il 17 febbraio 2015
 visto l'art. 45 della Costituzione cantonale1)
@@ -60,9 +60,9 @@ All'esame di ammissione possono presentarsi allievi della terza classe del grado
 Non deve sostenere un esame di ammissione chi:
 a)
 è stato promosso alla quarta classe del liceo;
-b)
-nell'anno di entrata o nell'anno civile precedente ha superato l'esame di ammissione a una scuola specializzata, a una scuola media di commercio o a una
-scuola media professionale commerciale e ha concluso la terza classe del grado superiore;
+b) * nell'anno di entrata o nell'anno civile precedente ha superato l'esame di ammissione a una scuola specializzata, a una scuola media di commercio, a una
+scuola media di informatica o a una scuola media professionale commerciale e
+ha concluso la terza classe del grado secondario I;
 c)
 viene ammesso dalla scuola di maturità professionale sulla base di presupposti
 equivalenti.
@@ -265,18 +265,23 @@ Per i candidati che hanno iniziato la loro formazione di maturità professionale
 Tabella modifiche - Secondo decisione
 Decisione
 17.02.2015
+29.04.2024
 
 Entrata in vigore
 01.03.2015
+01.08.2024
 
 Elemento
 atto normativo
+Art. 4 cpv. 2, b)
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
 2015-011
+2024-009
 
 7
 
@@ -285,17 +290,22 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 4 cpv. 2, b)
 
 8
 
 Decisione
 17.02.2015
+29.04.2024
 
 Entrata in vigore
 01.03.2015
+01.08.2024
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
 2015-011
+2024-009
