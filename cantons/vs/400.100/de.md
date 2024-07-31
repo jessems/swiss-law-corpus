@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.100"
 title: "Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/2951/show_as_json"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/3385/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18849"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen
 
-vom 13.01.1988 (Stand 01.08.2021)
+vom 13.01.1988 (Stand 01.08.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ###### Art. 6 Weisungen und Richtlinien
 
-<sup>1</sup> Die Einhaltung der sachbezüglichen Weisungen und Richtlinien des Departementes sind jeweils Voraussetzung zur Erlangung eines Kantonsbeitrages.
+<sup>1</sup> Die Einhaltung des Reglements über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen oder der sachbezüglichen Weisungen und Richtlinien des Departementes sind jeweils Voraussetzung zur Erlangung eines Kantonsbeitrages. \*
 
 # 2 Für den Unterricht notwendige Lehrbücher, Apparate, Instrumente und allgemeines Unterrichtsmaterial \*
 
@@ -276,6 +276,7 @@ CSW RO/AGS 1988 f 209 | d 213
 | 16.03.2016 | 01.08.2015 | Art. 10 Abs. 1 | geändert | BO/Abl. 13/2016, 8/2015 |
 | 01.09.2021 | 01.08.2021 | Ingress | geändert | RO/AGS 2021-113 |
 | 01.09.2021 | 01.08.2021 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-113 |
+| 16.10.2024 | 01.08.2024 | Art. 6 Abs. 1 | geändert | RO/AGS 2024-113 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -287,6 +288,7 @@ CSW RO/AGS 1988 f 209 | d 213
 | Art. 2 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
 | Art. 3 Abs. 1 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
 | Art. 5 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| Art. 6 Abs. 1 | 16.10.2024 | 01.08.2024 | geändert | RO/AGS 2024-113 |
 | Titel 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012, 52/2011 |
 | Art. 7 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
 | Art. 10 Abs. 1 | 16.03.2016 | 01.08.2015 | geändert | BO/Abl. 13/2016, 8/2015 |
