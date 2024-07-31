@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.400"
 title: "Kantonale Berufsmaturitätsverordnung"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/238449/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8753"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 430.400
 
 Kantonale Berufsmaturitätsverordnung (kBMV)
-Vom 17. Februar 2015 (Stand 1. März 2015)
+Vom 17. Februar 2015 (Stand 1. August 2024)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 17. Februar 2015
@@ -59,9 +59,7 @@ Grundsätzlich ist für die Aufnahme in einen lehrbegleitenden Berufsmaturitäts
 Keine Aufnahmeprüfung abzulegen hat, wer:
 a)
 für die vierte Gymnasialklasse promoviert ist;
-b)
-im Jahr des Eintritts oder im vorangehenden Kalenderjahr die Aufnahmeprüfung einer Fach-, Handels- oder Wirtschaftsmittelschule bestanden und die
-dritte Klasse der Oberstufe absolviert hat;
+b) * im Jahr des Eintritts oder im vorangehenden Kalenderjahr die Aufnahmeprüfung in eine Fach-, Informatik-, Handels- oder Wirtschaftsmittelschule bestanden und die dritte Klasse der Sekundarstufe I absolviert hat;
 c)
 von der Berufsmaturitätsschule aufgrund gleichwertiger Voraussetzungen aufgenommen wird.
 3
@@ -252,18 +250,23 @@ Für Kandidatinnen und Kandidaten, die ihre Berufsmaturitätsausbildung vor dem
 Änderungstabelle - Nach Beschluss
 Beschluss
 17.02.2015
+29.04.2024
 
 Inkrafttreten
 01.03.2015
+01.08.2024
 
 Element
 Erlass
+Art. 4 Abs. 2, b)
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2015-011
+2024-009
 
 7
 
@@ -272,17 +275,22 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 2, b)
 
 8
 
 Beschluss
 17.02.2015
+29.04.2024
 
 Inkrafttreten
 01.03.2015
+01.08.2024
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2015-011
+2024-009

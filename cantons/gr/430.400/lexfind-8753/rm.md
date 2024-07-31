@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.400"
 title: "Kantonale Berufsmaturitätsverordnung"
 lang: "rm"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/238449/rm"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241927/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8753"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart la maturitad professiunala
 (OcMPr)
-dals 17-02-2015 (versiun dals 01-03-2015)
+dals 17-02-2015 (versiun dals 01-08-2024)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 17 da favrer 2015
@@ -70,11 +70,10 @@ scola.
 Nagin examen d'admissiun na sto far tgi che:
 a)
 è vegnì promovì per la 4. classa gimnasiala;
-b)
-ha fatg cun success l'onn da l'entrada u l'onn chalendar precedent l'examen
-d'admissiun en ina scola media spezialisada, en ina scola media commerziala
-ubain en ina scola media d'economia ed ha absolvì la 3. classa dal stgalim
-superiur;
+b) * ha fatg cun success l'onn da l'entrada u l'onn chalendar precedent l'examen
+d'admissiun ad ina scola media spezialisada, ad ina scola media d'informatica,
+ad ina scola media commerziala ubain ad ina scola media d'economia ed ha
+absolvì la 3. classa dal stgalim secundar I;
 c)
 vegn acceptà da la scola da maturitad professiunala pervia da premissas
 equivalentas.
@@ -306,18 +305,23 @@ professiunala avant il 1. da schaner 2015 vala il dretg vertent.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 17-02-2015
+29-04-2024
 
 Entrada en vigur
 01-03-2015
+01-08-2024
 
 Element
 relasch
+Art. 4 al. 2, b)
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
 2015-011
+2024-009
 
 7
 
@@ -326,17 +330,22 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 4 al. 2, b)
 
 8
 
 Conclus
 17-02-2015
+29-04-2024
 
 Entrada en vigur
 01-03-2015
+01-08-2024
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
 2015-011
+2024-009
