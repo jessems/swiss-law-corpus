@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.2"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/239703/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1953"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 19. August 2008 (Stand 1. August 2023)
+Vom 19. August 2008 (Stand 1. August 2024)
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
 
@@ -318,8 +318,8 @@ GS 37.0189
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -348,6 +348,16 @@ Anhang II
 Inhalt geändert
 
 GS 2024.024
+
+09.04.2024
+
+01.08.2024
+
+Anhang II
+
+Inhalt geändert
+
+GS 2024.029
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -357,10 +367,10 @@ GS 37.0189
 
 9
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -387,6 +397,16 @@ Anhang II
 Inhalt geändert
 
 GS 2024.024
+
+Anhang II
+
+09.04.2024
+
+01.08.2024
+
+Inhalt geändert
+
+GS 2024.029
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -411,5 +431,5 @@ Anhang II: Listen der beitragsberechtigten Schulen und
 Ausbildungslehrgänge der Kantone Aargau, BaselLandschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern,
 Solothurn, Wallis und Zürich RSA 2009
 
-Die Listen der für das Schuljahr 2023/2024 beitragsberechtigten Schulen und
-Ausbildungslehrgänge in den Abkommenskantonen können auf der entsprechenden Webseite der NW EDK http://www.nwedk.ch/regionales-schulabkommen unter den dort am linken Rand aufgeführten RSA-Listen SJ 23/24 eingesehen werden.
+Die Listen der für das Schuljahr 2024/2025 beitragsberechtigten Schulen und
+Ausbildungslehrgänge in den Abkommenskantonen können auf der entsprechenden Webseite der NW EDK http://www.nwedk.ch/regionales-schulabkommen unter den dort am linken Rand aufgeführten RSA-Listen SJ 24/25 eingesehen werden.
