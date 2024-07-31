@@ -1,176 +1,151 @@
 ---
 jurisdiction: "ZH"
 number: "414.102"
-title: "Finanzverordnung der Zürcher Fachhochschule"
+title: "Finanzverordnung der Zürcher Fachhochschulen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133775/de"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/414.102-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23871"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Finanzverordnung der Zürcher Fachhochschule
+Finanzverordnung der Zürcher Fachhochschulen (FVF)[^1]
 
-414.102
+(vom 13. Dezember 2011)[^2][^3]
 
-Finanzverordnung
-der Zürcher Fachhochschule
-(vom 13. Dezember 2011)1, 2
 Der Regierungsrat,
-gestützt auf §§ 6, 29 und 33 des Fachhochschulgesetzes vom 2. April
-2007 (FaHG)3,
+
+gestützt auf §§ 6, 29 und 33 des Fachhochschulgesetzes vom 2. April 2007 (FaHG)[^4],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-§ 1. Diese Verordnung gilt für die staatlichen Hochschulen im Geltungsbereich
-Sinne von § 3 FaHG3.
-§ 2. Die Rektorin oder der Rektor kann im Rahmen des Gesetzes Delegation von
-ihre bzw. seine Zuständigkeiten ganz oder teilweise an nachgeordnete Zuständigkeiten
-Stellen delegieren.
-§ 3. Die Rektorenkonferenz sorgt für die Koordination, wo gemein- Koordination
-same Regelungen getroffen werden können.
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-2. Abschnitt: Rechnungswesen
-A. Allgemeines
-§ 4. Die Verwaltungsdirektorin oder der Verwaltungsdirektor führt Zuständigkeit
-im Auftrag der Rektorin oder des Rektors das Rechnungswesen und
-das interne Kontrollsystem.
-§ 5. Die Hochschulen können einen eigenen Kontenplan bewirt- Buchführung
-schaften, sofern er in den kantonalen Kontenplan überführbar ist.
-§ 6. Die Verwaltungsdirektorin oder der Verwaltungsdirektor ent- Kontoeröffnung
-scheidet in Absprache mit der Finanzverwaltung der Finanzdirektion
-über die Eröffnung von Konti der Hochschulen.
-§ 7. Die Aktivierungsgrenze bei immateriellen Gütern beträgt Immaterielle
-Güter
-Fr. 50 000.
+###### § 1[^1] Geltungsbereich
 
-1. 4. 12 - 76
+Diese Verordnung gilt für die staatlichen Hochschulen gemäss § 3 Abs. 1 lit. a–c FaHG[^4].
 
-1
+###### § 2 Delegation von Zuständigkeiten
 
-414.102
+Die Rektorin oder der Rektor kann im Rahmen des Gesetzes ihre bzw. seine Zuständigkeiten ganz oder teilweise an nachgeordnete Stellen delegieren.
 
-Finanzverordnung der Zürcher Fachhochschule
+###### § 3 Koordination
 
-B. Kostenrechnung und Kostenumlage
-Kostenrechnung
+Die Rektorenkonferenz sorgt für die Koordination, wo gemeinsame Regelungen getroffen werden können.
 
-§ 8. Die Verwaltungsdirektorin oder der Verwaltungsdirektor
-regelt die Kostenrechnung und orientiert sich dabei an den schweizerischen Richtlinien für Kostenrechnungen an Fachhochschulen.
+# 2. Abschnitt: Rechnungswesen
 
-Kostenumlage
+## A. Allgemeines
 
-§ 9. Die Verwaltungsdirektorin oder der Verwaltungsdirektor legt
-die Umlage von Kosten und Erlösen sowie die Verrechnung von Leistungen innerhalb der Hochschule fest.
+###### § 4 Zuständigkeit
 
-C. Revision
-Interne
-Revision
+Die Verwaltungsdirektorin oder der Verwaltungsdirektor führt im Auftrag der Rektorin oder des Rektors das Rechnungswesen und das interne Kontrollsystem.
 
-§ 10. 1 Die Bildungsdirektion regelt in Absprache mit dem Fachhochschulrat die interne Revision.
-2 Die interne Revision überprüft insbesondere
-a. die Einhaltung der Reglemente und Weisungen,
-b. die Angemessenheit und Wirksamkeit der internen Kontrollen,
-c. die Angemessenheit von Vermögensschutz und Sicherheit.
+###### § 5 Buchführung
 
-3. Abschnitt: Einnahmen
-Im Allgemeinen
+Die Hochschulen können einen eigenen Kontenplan bewirtschaften, sofern er in den kantonalen Kontenplan überführbar ist.
 
-§ 11. Die Einnahmen der Hochschule setzen sich insbesondere
-zusammen aus
-a. dem Kostenbeitrag des Kantons Zürich,
-b. den Beiträgen des Bundes und der übrigen Kantone,
-c. den Einschreibe-, Aufnahmeverfahrens- und Semestergebühren,
-d. den Benutzungsgebühren und Gebühren für freiwillige Angebote
-sowie den Einnahmen aus Dienstleistungen und Weiterbildungsveranstaltungen,
-e. den Einnahmen aus Beteiligungen, Lizenzen und Verkäufen,
-f. den Forschungsbeiträgen,
-g. den Zuwendungen und Erbschaften.
+###### § 6 Kontoeröffnung
 
-Zuwendungen
-und Erbschaften
+Die Verwaltungsdirektorin oder der Verwaltungsdirektor entscheidet in Absprache mit der Finanzverwaltung der Finanzdirektion über die Eröffnung von Konti der Hochschulen.
 
-§ 12. 1 Die Rektorin oder der Rektor entscheidet über die Annahme von Zuwendungen und Erbschaften.
-2 Betrifft die Zuwendung oder Erbschaft eine Liegenschaft, holt
-die Hochschule eine Stellungnahme der Finanzdirektion ein.
+###### § 7 Immaterielle Güter
 
-2
+Die Aktivierungsgrenze bei immateriellen Gütern beträgt Fr. 50 000.
 
-Finanzverordnung der Zürcher Fachhochschule
+## B. Kostenrechnung und Kostenumlage
 
-414.102
+###### § 8 Kostenrechnung
 
-§ 13. 1 Rechtsgeschäfte, die Einnahmen von mehr als Fr. 1 000 000 Genehmigungszur Folge haben oder besondere Bestimmungen und Auflagen enthal- und Meldepflicht
-ten, bedürfen der Genehmigung des Fachhochschulrates.
-2 Die übrigen Rechtsgeschäfte, die Einnahmen gemäss § 11 lit. e
-und f zur Folge haben, bedürfen der Genehmigung der Rektorin oder
-des Rektors.
-3 Forschungsbeiträge anerkannter Institutionen der Forschungsförderung, die keine Rechte an den Forschungsergebnissen erhalten,
-bedürfen keiner Genehmigung. Sie sind bei Einnahmen von mehr als
-Fr. 1 000 000 dem Fachhochschulrat zur Kenntnis zu bringen.
-§ 14. 1 Erbringt eine Hochschule Dienstleistungen zugunsten Drit- Kalkulation
-ter oder bietet sie Weiterbildung an, verlangt sie marktkonforme und
-mindestens kostendeckende Entschädigungen. Dabei sind insbesondere zu berücksichtigen:
-a. Lohn- und Sozialversicherungskosten des beteiligten Personals,
-b. Kosten für projektbedingte Sachanschaffungen,
-c. Kosten für Verbrauchsmaterial, Dienstreisen, Publikationen und
-Administration,
-d. Abgeltung besonderer Risiken,
-e. Kosten der benutzten Infrastruktur,
-f. Gemeinkosten.
-2 Sofern die Interessen von Forschung und Lehre dies erfordern,
-kann die Rektorin oder der Rektor Abweichungen genehmigen.
-§ 15. 1 Güter, die durch Einnahmen gemäss § 11 finanziert wer- Eigentumsden, sind Eigentum der Hochschule, soweit gesetzlich oder vertraglich verhältnisse
-nichts anderes vorgesehen ist.
-2 Für Erfindungen und urheberrechtlich geschützte Werke gelten die
-Bestimmungen der Personalverordnung der Zürcher Fachhochschule
-vom 16. Juli 20084.
+Die Verwaltungsdirektorin oder der Verwaltungsdirektor regelt die Kostenrechnung und orientiert sich dabei an den schweizerischen Richtlinien für Kostenrechnungen an Fachhochschulen.
 
-4. Abschnitt: Ausgaben
-§ 16. 1 Die Ausgabenkompetenz der Rektorin oder des Rektors Ausgabenkompetenzen
-entspricht jener einer Direktion des Regierungsrates.
-2 Die Rektorin oder der Rektor regelt die Ausgabenkompetenzen
-innerhalb der Hochschule.
+###### § 9 Kostenumlage
 
-1. 4. 12 - 76
+Die Verwaltungsdirektorin oder der Verwaltungsdirektor legt die Umlage von Kosten und Erlösen sowie die Verrechnung von Leistungen innerhalb der Hochschule fest.
 
-3
+## C. Revision
 
-414.102
+###### § 10[^5]
 
-Finanzverordnung der Zürcher Fachhochschule
+# 3. Abschnitt: Einnahmen
 
-Beteiligungen
+###### § 11 Im Allgemeinen
 
-§ 17. Beteiligungen gemäss § 6 FaHG3 können unmittelbar am
-Eigenkapital oder mittelbar über Optionsrechte auf Anteile am Eigenkapital erfolgen.
+Die Einnahmen der Hochschule setzen sich insbesondere zusammen aus
 
-Versicherung
+- a. dem Kostenbeitrag des Kantons Zürich,
+- b. den Beiträgen des Bundes und der übrigen Kantone,
+- c. den Einschreibe-, Aufnahmeverfahrens- und Semestergebühren,
+- d. den Benutzungsgebühren und Gebühren für freiwillige Angebote sowie den Einnahmen aus Dienstleistungen und Weiterbildungsveranstaltungen,
+- e. den Einnahmen aus Beteiligungen, Lizenzen und Verkäufen,
+- f. den Forschungsbeiträgen,
+- g. den Zuwendungen und Erbschaften.
 
-§ 18. 1 Besondere Projektrisiken sind zulasten der entsprechenden Projekte separat zu versichern.
-2 Die Hochschulleitung regelt die Einzelheiten.
+###### § 12 Zuwendungen und Erbschaften
 
-5. Abschnitt: Gewinnverwendung und Verlustdeckung
-Gewinnverwendung
-und Verlustdeckung
+<sup>1</sup> Die Rektorin oder der Rektor entscheidet über die Annahme von Zuwendungen und Erbschaften.
 
-§ 19. 1 Der Antrag zur Verwendung eines Gewinns oder zur Deckung der Verluste zuhanden des Kantonsrates gemäss § 50 Abs. 3 der
-Finanzcontrollingverordnung vom 5. März 20085 wird von der Rektorin oder vom Rektor verfasst.
-2 Der Gewinn oder der Verlust beeinflusst die allgemeinen Reserven, die Forschungsreserve und die Reserve für die strategische Hochschulentwicklung.
-3 Bei einem negativen Rechnungssaldo sind die allgemeinen Reserven aufzulösen.
+<sup>2</sup> Betrifft die Zuwendung oder Erbschaft eine Liegenschaft, holt die Hochschule eine Stellungnahme der Finanzdirektion ein.
 
-Reserven im
-Eigenkapital
+###### § 13 Genehmigungs- und Meldepflicht
 
-§ 20. Die Rektorin oder der Rektor entscheidet über die Verwendung der Reserven im Eigenkapital.
+<sup>1</sup> Rechtsgeschäfte, die Einnahmen von mehr als Fr. 1 000 000 zur Folge haben oder besondere Bestimmungen und Auflagen enthalten, bedürfen der Genehmigung des Fachhochschulrates.
 
-1
+<sup>2</sup> Die übrigen Rechtsgeschäfte, die Einnahmen gemäss § 11 lit. e und f zur Folge haben, bedürfen der Genehmigung der Rektorin oder des Rektors.
 
-OS 67, 29; Begründung siehe ABl 2011, 3832.
-Inkrafttreten: 1. Januar 2012.
-3 LS 414.10.
-4 LS 414.112.
-5 LS 611.2.
-2
+<sup>3</sup> Forschungsbeiträge anerkannter Institutionen der Forschungsförderung, die keine Rechte an den Forschungsergebnissen erhalten, bedürfen keiner Genehmigung. Sie sind bei Einnahmen von mehr als Fr. 1 000 000 dem Fachhochschulrat zur Kenntnis zu bringen.
 
-4
+###### § 14[^1] Kalkulation
+
+<sup>1</sup> Erbringt eine Hochschule Dienstleistungen zugunsten Dritter oder bietet sie Weiterbildung an, verlangt sie marktkonforme und mindestens kostendeckende Entschädigungen. Dabei sind einzurechnen:
+
+- a. die Kosten, die sich direkt aus der Erbringung der Dienstleistung oder Weiterbildung ergeben,
+- b. Beiträge an die Gemeinkosten gemäss der Kostenrechnung.
+
+<sup>2</sup> Sofern die Interessen von Forschung und Lehre dies erfordern, kann die Rektorin oder der Rektor Abweichungen genehmigen.
+
+###### § 15 Eigentumsverhältnisse
+
+<sup>1</sup> Güter, die durch Einnahmen gemäss § 11 finanziert werden, sind Eigentum der Hochschule, soweit gesetzlich oder vertraglich nichts anderes vorgesehen ist.
+
+<sup>2</sup> ...[^6]
+
+# 4. Abschnitt: Ausgaben
+
+###### § 16 Ausgabenkompetenzen
+
+<sup>1</sup> Die Ausgabenkompetenz der Rektorin oder des Rektors entspricht jener einer Direktion des Regierungsrates.
+
+<sup>2</sup> Die Rektorin oder der Rektor regelt die Ausgabenkompetenzen innerhalb der Hochschule.
+
+###### § 17 Beteiligungen
+
+Beteiligungen gemäss § 6 FaHG[^4] können unmittelbar am Eigenkapital oder mittelbar über Optionsrechte auf Anteile am Eigenkapital erfolgen.
+
+###### § 18 Versicherung
+
+<sup>1</sup> Besondere Projektrisiken sind zulasten der entsprechenden Projekte separat zu versichern.
+
+<sup>2</sup> Die Hochschulleitung regelt die Einzelheiten.
+
+# 5. Abschnitt: Gewinnverwendung und Verlustdeckung
+
+###### § 19 Gewinnverwendung und Verlustdeckung
+
+<sup>1</sup> Der Antrag zur Verwendung eines Gewinns oder zur Deckung der Verluste zuhanden des Kantonsrates gemäss § 50 Abs. 3 der Finanzcontrollingverordnung vom 5. März 2008[^7] wird von der Rektorin oder vom Rektor verfasst.
+
+<sup>2</sup> Der Gewinn oder der Verlust beeinflusst die allgemeinen Reserven, die Forschungsreserve und die Reserve für die strategische Hochschulentwicklung.
+
+<sup>3</sup> Bei einem negativen Rechnungssaldo sind die allgemeinen Reserven aufzulösen.
+
+###### § 20[^6]
+
+[^1]: Fassung gemäss RRB vom 15. Mai 2024 (OS 79, 236; ABl 2023-05-31). In Kraft seit 1. August 2024.
+[^2]: OS 67, 29; Begründung siehe ABl 2011, 3832.
+[^3]: Inkrafttreten: 1. Januar 2012.
+[^4]: LS 414.10.
+[^5]: Aufgehoben durch RRB vom 15. Mai 2024 (OS 79, 236; ABl 2023-05-31). In Kraft seit 1. August 2024.
+[^6]: Aufgehoben durch RRB vom 22. Juni 2022 (OS 77, 487; ABl 2022-07-08). In Kraft seit 1. August 2024.
+[^7]: LS 611.2.
+[^8]: Obsolet.
