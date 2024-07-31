@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219954/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -31,21 +31,8 @@ générale d'exécution de la loi scolaire.
 
 aux écoles moyennes, sous réserve de dispositions contraires de la loi du 9
 novembre 1978 sur les écoles moyennes2).
-Intégration des
-handicapés
-(art. 4 LS)
-
-Art. 2 1 Dans la mesure du possible, l'enfant handicapé est intégré dans une
-classe ordinaire si cela sert ses intérêts et si ses parents ou son représentant
-légal le souhaitent.
-2
-
-Le Service de l'enseignement prend les mesures d'ordre pédagogique
-adéquates à cet effet, en collaboration avec les enseignants, les directions et
-les commissions d'école concernés. Il peut notamment accorder une
-dérogation aux normes relatives à l'effectif des élèves (art. 96 à 98), un appui
-à l'enseignant ou un soutien ambulatoire à l'élève.
-Art. 2bis32)51)
+Art. 281)
+Art. 2bis32) 51)
 Insertion des
 migrants (art. 5
 LS)
@@ -60,10 +47,6 @@ antérieure.
 2 Il a droit à un enseignement d'appui de français lorsqu'il est de langue
 
 maternelle étrangère.
-
-1
-
-410.111
 3
 
 Durant une année scolaire pleine, exceptionnellement deux, les règles
@@ -74,6 +57,10 @@ culture d'origine
 Art. 4 1 Le Service de l'enseignement collabore avec les autorités scolaires
 étrangères qui organisent des cours de langue et de culture pour leurs
 ressortissants résidant dans le Canton.
+
+1
+
+410.111
 2 Il prend les mesures propres à favoriser la meilleure intégration possible de
 
 ces cours dans l'horaire scolaire des élèves concernés.
@@ -97,16 +84,7 @@ de l'enfant qui séjourne sur le territoire d'une commune jurassienne. L'accès
 
 exiger de l'administration scolaire des informations susceptibles de nuire à la
 scolarisation de l'enfant.
-Mesures
-expérimentales
-d'intégration
-(art. 4 et 5 LS)
-
-Art. 7 1 Afin d'améliorer l'intégration des enfants handicapés et d'assurer
-l'insertion réelle des enfants étrangers, le Département peut expérimenter
-des modalités et des structures dérogeant à la présente ordonnance.
-2 L'expérimentation ne peut s'étendre, comme telle, sur plus de six années.
-
+Art. 781)
 Passage de
 l'école publique à
 l'enseignement
@@ -117,10 +95,6 @@ enseignement privé, conformément à la législation sur l'enseignement privé,
 communiquent leur décision par écrit au directeur ou, à défaut, à la
 commission d'école, à l'intention du conseiller pédagogique.
 Art. 9 et 1051)
-
-2
-
-410.111
 
 Début de la
 scolarité
@@ -141,6 +115,10 @@ obligatoire de leur enfant.
 
 anticipation de l'entrée en scolarité lorsque le changement de système
 scolaire aurait pour conséquence la répétition d'une classe.
+
+2
+
+410.111
 c) Procédure
 
 4 Ils adressent à cet effet une demande écrite au Service de l'enseignement
@@ -172,16 +150,11 @@ scolaire.3)
 enfants peuvent bénéficier d'une indemnité équivalente au montant de
 l'abonnement annuel des transports publics par car postal pour une distance
 similaire.3)
-5 Le Service de l'enseignement désigne la commission d'école compétente
+5 Le Service de l'enseignement désigne la commission du cercle scolaire
 
-pour organiser les transports scolaires des élèves bénéficiant de mesures de
-pédagogie compensatoire ou fréquentant l'école d'un autre cercle scolaire
-que celui de leur résidence.3)
-
-3
-
-410.111
-
+compétente pour organiser les transports scolaires des élèves bénéficiant de
+mesures de pédagogie spécialisée ou fréquentant l'école d'un autre cercle
+scolaire que celui de leur résidence.82)
 2. Procédure de
 reconnaissance
 
@@ -198,6 +171,9 @@ Art. 15 1 La reconnaissance ne peut intervenir que pour les transports
 justifiés par la longueur ou le caractère particulièrement dangereux du trajet
 ou en raison d'autres circonstances.
 
+3
+
+410.111
 a) Longueur du
 trajet
 
@@ -249,10 +225,6 @@ appartiennent.4)
 scolaire ou d'une région desservie par un équipement scolaire spécifique; les
 élèves sont transportés de l'arrêt de transport public officiel le plus proche de
 leur domicile à l'arrêt le plus proche de l'école.
-
-4
-
-410.111
 3
 
 Un transport d'élèves de l'école enfantine ou primaire reconnu peut
@@ -262,6 +234,11 @@ Un transport d'élèves de l'école enfantine ou primaire reconnu peut
 Le Service de l'enseignement détermine les lieux à partir desquels les
 transports scolaires sont reconnus. Il peut délimiter le nombre des courses
 hebdomadaires admises.3)
+
+4
+
+410.111
+
 6. Indemnités de
 repas
 
@@ -311,11 +288,6 @@ concernée.
 
 complet accompagné des factures originales au Service financier de
 l'enseignement.
-
-5
-
-410.111
-
 Gratuité des
 moyens
 d'enseignement
@@ -339,6 +311,9 @@ Art. 23 1 Sans qu'il y ait entorse au principe de la gratuité, les communes ou
 circonstances suivantes :
 1. pour les frais de déplacement, de repas et d'hébergement lors des
 courses d'école, camps ou voyages d'étude;
+5
+
+410.111
 2. pour la participation à des spectacles, conférences et concerts organisés
 dans le cadre scolaire;
 3. pour des frais de denrées servant à la confection des repas dans
@@ -378,10 +353,6 @@ Art. 2543) 1 Le Service de l'enseignement peut autoriser ou contraindre un
 habituelle, si cette mesure est de nature à favoriser notablement ses chances
 scolaires, à réduire sensiblement le chemin à parcourir ou si cela est justifié
 par des motifs importants d'ordre familial pour l'élève.
-
-6
-
-410.111
 2 Le Service de l'enseignement statue sur requête du représentant légal de
 
 l'enfant, du directeur de l'école ou de l'Autorité de protection de l'enfant et de
@@ -397,6 +368,10 @@ est décidé par le Service de l'enseignement, après consultation des parents
 et des autorités scolaires locales concernées et sur préavis du conseiller
 pédagogique et du psychologue scolaire.
 5 Le cercle d'accueil est lié par la décision du Service de l'enseignement.
+
+6
+
+410.111
 
 TITRE DEUXIEME : Structure de l'école
 CHAPITRE PREMIER : Degré primaire52)
@@ -428,10 +403,6 @@ facultatifs destinée à l'ensemble des élèves du degré primaire et permettan
 notamment de compléter les apprentissages scolaires et de développer des
 compétences dans les domaines culturels, sportifs, artistiques ainsi que des
 aptitudes manuelles.52)
-
-7
-
-410.111
 2 Le cercle scolaire dispose à cet effet d'un crédit maximal équivalant à une
 
 leçon hebdomadaire par classe du cercle, mais au minimum quatre leçons.
@@ -452,6 +423,10 @@ Art. 2952) La commission d'école attribue l'enseignement des classes au
 degré primaire entre les enseignants après avoir consulté ces derniers. Elle
 assure une certaine mobilité dans l'attribution des années et, le cas échéant,
 des disciplines d'enseignement (enseignement partagé).
+
+7
+
+410.111
 
 Principe,
 enseignement
@@ -495,10 +470,6 @@ Art. 33 1 Le partage de l'enseignement porte sur le temps de travail et sur
 les disciplines fixées dans le plan d'études du degré primaire.52)
 2 L'article 29 s'applique par analogie.
 
-8
-
-410.111
-
 d) Difficultés
 dans
 l'enseignement
@@ -524,6 +495,10 @@ est offerte en priorité et sans mise au concours à l'enseignant restant.
 Si l'enseignant restant le souhaite, la commission d'école s'efforce de
 maintenir l'enseignement partagé, conformément aux articles 31 à 33. Une
 nouvelle décision du Service de l'enseignement est nécessaire.
+
+8
+
+410.111
 3
 
 Si l'enseignement partagé ne peut être maintenu ou n'obtient pas
@@ -558,11 +533,6 @@ b) Modalités
 
 Art. 37 1 Les épreuves communes sont standardisées et corrigées selon un
 barème cantonal.
-
-9
-
-410.111
-
 2
 
 Pour l'orientation vers les cours à niveaux, les résultats obtenus aux
@@ -583,6 +553,11 @@ année.52)
 
 Les écoles et les parents peuvent solliciter la collaboration du Centre
 d'orientation scolaire et professionnelle et de psychologie scolaire.
+
+9
+
+410.111
+
 CHAPITRE II : Degré secondaire52)
 Classe et
 module,
@@ -611,11 +586,6 @@ d'option.
 L'enseignement des sciences naturelles et humaines (histoire et
 géographie) est dispensé en cours communs au degré sept et dans le cadre
 des options aux degrés huit et neuf.
-
-10
-
-410.111
-
 Cours séparés
 (art. 22 LS)
 1. Cours à
@@ -645,21 +615,26 @@ sixième année primaire, selon les proportions générales suivantes pour
 l'ensemble du Canton : 40 % au niveau A, 35 % au niveau B et 25 % au
 niveau C.
 
+d) Constitution
+des groupes
+pour
+l'enseignement à
+niveaux
+(art. 24 LS)
+
+Art. 44 1 Les élèves d'un module sont en principe répartis en trois groupes
+pour les enseignements à niveaux.
+
 2 L'élève accède aux cours à niveaux pour lesquels il a les aptitudes et les
 
 connaissances nécessaires.
 
-d) Constitution
-Art. 44 1 Les élèves d'un module sont en principe répartis en trois groupes
-des groupes
-pour les enseignements à niveaux.
-pour
-l'enseignement à
-2 Lorsque l'on peut prévoir que l'effectif des élèves d'un module sera inférieur
-niveaux
-(art. 24 LS)
-à trente pour les trois ans de la durée du cycle secondaire, les élèves sont
+10
 
+410.111
+2 Lorsque l'on peut prévoir que l'effectif des élèves d'un module sera inférieur
+
+à trente pour les trois ans de la durée du cycle secondaire, les élèves sont
 répartis en deux groupes pour les enseignements à niveaux.
 2. Cours à option
 (art. 22, al. 3, LS)
@@ -674,7 +649,9 @@ l'option 2 caractérisée principalement par un enseignement renforcé
 des disciplines scientifiques;
 c)
 l'option 3 caractérisée par des langues modernes;
-d)63)68) l'option 4 caractérisée par l'enseignement d'activités créatrices et
+63)68)
+d)
+l'option 4 caractérisée par l'enseignement d'activités créatrices et
 techniques.
 2 L'enseignement d'une deuxième langue étrangère fait partie du programme
 
@@ -684,11 +661,6 @@ des options 1, 2 et 3.
 de quatre groupes d'options, l'enseignement des branches non spécifiques
 de l'option est donné en réunissant les élèves des options 1 et 2, d'une part,
 et 3 et 4, d'autre part.63)68)
-
-11
-
-410.111
-
 3. Cours
 facultatifs
 (art. 23 LS)
@@ -718,6 +690,11 @@ dehors des options.
 2 Le Service de l'enseignement organise la collaboration entre les écoles afin
 
 d'assurer cette offre.
+
+11
+
+410.111
+
 Orientation
 continue
 a) Information
@@ -737,11 +714,6 @@ terme d'un semestre.77)
 3 Les conditions et modalités d'organisation des cours d'appui sont définies
 
 par le Département. Le directeur est chargé de leur organisation.
-
-12
-
-410.111
-
 CHAPITRE III : Prolongation de la scolarité
 10ème année
 dans le cadre du
@@ -774,6 +746,11 @@ une classe du degré 9 dans une école d'un autre canton.
 2 Le Département règle les conditions et les modalités relatives à l'admission
 
 dans une dixième année linguistique.
+
+12
+
+410.111
+
 Classe d'accueil
 et de transition
 pour allophones
@@ -790,11 +767,6 @@ culturelles, manuelles et d'éducation physique. Elle vise à permettre aux
 Le Département arrête les conditions et les modalités relatives à
 l'admission, ainsi que le programme de la classe d'accueil et de transition
 pour allophones.
-
-13
-
-410.111
-
 Mesures de
 préparation à
 la formation
@@ -813,22 +785,14 @@ professionnelle.
 
 Ces mesures sont soumises à la législation sur l'enseignement et la
 formation des niveaux secondaire II et tertiaire.
-CHAPITRE IV : Mesures de pédagogie compensatoire
+CHAPITRE IV : Mesures d'aides régulières82)
 SECTION 1 : Définitions et règles générales
-Classe de
-transition (art. 30
-LS)
-
-Art. 52 1 La classe de transition est tenue sous forme d'une classe à un ou
-deux degrés.
-2 Les élèves qui, pour des raisons majeures, telle une distance excessive, ne
-
-peuvent se rendre dans une classe de transition reçoivent l'enseignement
-dans une classe ordinaire; dans ce cas, le programme de la première année
-est réparti sur deux ans.
+Art. 5281)
 Enseignement
-d'appui (art. 31
-LS)
+d'appui (art. 36b
+de la loi sur
+l'école
+obligatoire)82)
 
 Art. 53 1 Un enseignement d'appui ambulatoire est proposé à l'élève qui :
 a) a des difficultés à acquérir des connaissances scolaires dans une ou
@@ -839,377 +803,46 @@ c) a été empêché de fréquenter l'école durant plusieurs semaines en raison
 de maladie ou d'hospitalisation.
 2 En règle générale, cet enseignement ne doit pas dépasser trois mois.
 
+13
+
+410.111
+
 Enseignement
 d'appui intégré
-(art. 31, al. 3, LS)
+(art. 36b, al. 3,
+de la loi sur
+l'école
+obligatoire)82)
 
 Art. 54 Dans les quatre premiers degrés de l'école primaire, un espace est
 réservé dans la grille horaire des classes pour la dispensation d'un appui
 léger aux élèves qui en ont besoin. Cet enseignement est dispensé par le
 maître titulaire de la classe.
 
-14
-
-410.111
-
 Enfants malades
-(art. 34 LS)
+(art. 36c de la loi
+sur l'école
+obligatoire)82)
 
 Art. 55 A la demande des parents, le Service de l'enseignement organise,
 en collaboration avec les instances médicales concernées, l'enseignement
 de l'enfant hospitalisé ou en convalescence pour une longue période. Il prend
 les mesures adaptées aux circonstances.
-
-Soutien
-pédagogique
-ambulatoire
-(art. 32 LS)
-
-Art. 56 1 Un soutien pédagogique ambulatoire est proposé à l'élève qui
-présente un retard général dans les apprentissages scolaires de base ou est
-atteint de handicaps sensoriels ou mentaux légers ou de troubles du
-comportement nécessitant une éducation spéciale en complément de
-mesures spécifiques de rééducation.
-2
-
-S'il s'avère nécessaire de compléter le soutien pédagogique par des
-mesures médico-éducatives légères, le Service de l'enseignement s'assure
-la collaboration du Centre médico-psychologique; il peut également requérir
-la collaboration de praticiens privés (logopédistes, psychomotriciens, etc.).
-Classe de
-soutien (art. 33
-et 36, al. 2, LS)
-
-Art. 57 1 Les classes de soutien accueillent les élèves qui ne sont pas en
-mesure de suivre l'enseignement d'une classe ordinaire primaire ou
-secondaire en dépit d'autres mesures de pédagogie compensatoire ou pour
-lesquels de telles mesures paraissent d'emblée manifestement insuffisantes.
-2
-
-La classe de soutien du degré secondaire est intégrée à une école
-secondaire. Elle peut être constituée en classe atelier et une importance
-particulière est attachée aux activités favorisant l'insertion sociale et
-professionnelle des élèves.
-Réintégration en
-classe ordinaire
-(art. 4 et 33 LS)
-
-Art. 58 1 L'élève placé en classe de transition réintègre en principe la classe
-de deuxième année ordinaire primaire.
-2 L'enfant placé en classe de soutien est, dans la mesure de ses possibilités,
-
-associé aux activités de la classe ordinaire de l'école primaire ou de l'école
-secondaire; il réintègre la classe ordinaire dès qu'il peut en suivre
-l'enseignement, moyennant éventuellement une autre mesure de pédagogie
-compensatoire.
-Non-cumul des
-mesures
-compensatoires
-
-Art. 59 Sauf cas particulier, les mesures de pédagogie compensatoire ne
-sont pas cumulatives.
-
-15
-
-410.111
-
-SECTION 2 : Fonctionnement
-Répartition du
-temps et durée
-des mesures
-compensatoires
-(art. 36, al. 1 et
-2, LS)
-
-Art. 60 1 Dans les classes de transition et de soutien, le nombre de leçons
-hebdomadaires est équivalent à celui des classes primaires et secondaires
-des degrés correspondants.
-2 L'enseignement d'appui est dispensé à raison de leçons de quarante-cinq
-
-minutes; les leçons peuvent être scindées en demi-leçons de vingt-cinq
-minutes.
-3
-
-La durée et la répartition du temps de l'enseignement de soutien
-ambulatoire sont déterminées selon les besoins des élèves concernés.
-4
-
-L'enseignement d'appui et le soutien pédagogique ambulatoire sont en
-principe donnés sur le temps réservé à l'enseignement ordinaire; leur durée
-est déterminée lors de la décision d'octroi de la mesure.
-Plan d'études et
-bulletin scolaire
-(art. 36, al. 1 et
-2, LS)
-
-Art. 61 1 Dans la classe de transition, l'enseignement est donné selon le
-programme de la première année scolaire du plan d'études de l'école
-primaire, réparti sur deux ans.
-2
-
-Pour les classes de soutien, le Département arrête un plan d'études
-spécifique.
-3 Le bulletin scolaire officiel est également délivré aux élèves qui fréquentent
-
-une classe de transition ou de soutien.
-4 Pour
-
-les élèves des classes de soutien, on indiquera l'année scolaire
-d'après l'âge et le programme suivi. L'évaluation du travail des élèves est
-exprimée par des appréciations en termes de compétences et d'objectifs
-atteints.
-5 Les prescriptions relatives au passage d'une classe à l'autre selon l'article
-
-81 de la loi scolaire ne sont pas applicables aux élèves des classes de
-soutien.
-SECTION 3 : Dépistage, examen des cas, décision
-Dépistage
-
-Art. 62 1 Un dépistage précoce des déficiences et troubles particuliers est
-réalisé dans les classes enfantines par l'enseignant, le psychologue ou le
-médecin scolaire.
-
-16
-
-410.111
-2 Le dépistage des insuffisances de développement et des troubles divers est
-
-poursuivi régulièrement durant la scolarité obligatoire.
-3
-
-Les élèves susceptibles de bénéficier de mesures de pédagogie
-compensatoire sont signalés au conseiller pédagogique du secteur par les
-parents ou le représentant légal, l'enseignant, le médecin scolaire, le
-psychologue scolaire ou le Centre médico-psychologique.
-4 Les parents sont associés à l'observation de leur enfant et informés des
-
-constatations faites.
-Troubles
-particuliers
-(art. 32, al. 3, et
-36, al. 4, LS)
-
-Art. 63 1 S'il existe des indices de troubles particuliers chez un enfant,
-l'équipe de coordination invite son représentant légal à le présenter soit au
-Centre médico-psychologique, soit à d'autres praticiens ou institutions
-privées.
-2 Le représentant légal de l'enfant peut demander de sa propre initiative un
-
-examen de ce dernier par l'une des institutions mentionnées à l'alinéa 1.
-3 Si une action médico-pédagogique légère est nécessaire au rétablissement
-
-de la situation scolaire de l'enfant, en complément à un appui ou au soutien
-ambulatoire, l'institution qui a examiné l'enfant établit un rapport à l'intention
-de l'équipe de coordination.
-Examen des cas
-(art. 35 LS)
-a) Equipe de
-coordination
-
-Art. 64 1 Une équipe de coordination, dirigée par le conseiller pédagogique
-spécialisé et composée d'un psychologue scolaire du Centre d'orientation
-scolaire et professionnelle et de psychologie scolaire et d'un enseignant de
-soutien, procède à l'examen de la situation de l'enfant. Elle requiert la
-collaboration du maître de classe et du psychologue qui a examiné l'enfant.
-2 Sur la base de l'évaluation des aptitudes de l'enfant, l'équipe de coordination
-
-établit les objectifs pédagogiques et éducatifs de la mesure compensatoire
-proposée (appui, soutien ambulatoire, placement en classe de soutien). Elle
-peut demander l'avis du médecin scolaire, du pédopsychiatre ou d'un autre
-spécialiste (psychomotricien ou logopédiste).
-3 Le représentant légal est associé à la proposition.
-
-b) Décision
-
-Art. 65 1 Le Service de l'enseignement, sous réserve de recours au
-Gouvernement, décide de l'octroi des mesures de pédagogie compensatoire.
-Il peut déléguer cette compétence au directeur de l'école en ce qui concerne
-l'enseignement d'appui.5)
-
-17
-
-410.111
-2 Les décisions prises en vertu de la présente disposition ont force obligatoire
-
-pour les commissions scolaires.
-3 Les décisions concernant les cas relevant de l'assurance-invalidité fédérale
-
-sont réservées.
-SECTION 4 : Qualification et statut du personnel
-Titre requis
-(art. 36, al. 1, LS)
-
-Art. 66 1 L'enseignant chargé de mesures d'appui pédagogique est titulaire
-du certificat d'aptitudes pédagogiques jurassien ou d'une reconnaissance
-d'équivalence; il justifie de l'expérience de l'enseignement dans une classe
-ordinaire et a reçu une formation complémentaire définie par le Département.
-2 L'enseignant chargé de mesures de soutien pédagogique ambulatoire et le
-
-titulaire d'une classe de transition ou de soutien doivent posséder, en plus du
-certificat d'aptitudes pédagogiques jurassien, un titre justifiant d'une
-formation en pédagogie curative reconnu par le Département ou un titre jugé
-équivalent.
-3 Le spécialiste appelé à dispenser des mesures spécifiques de rééducation
-
-est titulaire d'un diplôme professionnel délivré par une école suisse ou d'un
-titre jugé équivalent et au bénéfice d'une autorisation d'exercer dans le
-Canton.
-Nomination et
-engagement
-(art. 87, al. 2, LS)
-
-Art. 67 1 Les enseignants des classes de transition et de soutien sont
-nommés par le Département.
-2 Les enseignants chargés des autres mesures de pédagogie compensatoire
-
-sont nommés par le Département à temps complet ou à temps partiel pour
-une charge hebdomadaire moyenne ou engagés sur la base d'un contrat de
-droit administratif. Les besoins et les circonstances déterminent le choix.
+Art. 56 à 5981)
+SECTION 2 : …81)
+Art. 60 et 6181)
+SECTION 3 : …81)
+Art. 62 à 6581)
+SECTION 4 : …81)
+Art. 66 et 6781)
 Art. 6857)
-CHAPITRE V : Institutions spécialisées
-Définition
-(art. 37 LS)
+CHAPITRE V : …81)
+Art. 69 à 8181)
 
-Art. 69 1 Sont réputées institutions spécialisées au sens de la loi scolaire et
-de la présente ordonnance les institutions qui accueillent en internat ou en
-externat des élèves souffrant de handicaps physiques ou mentaux,
-d'atteintes psychopathologiques graves ou de graves troubles du
-comportement.33)
-18
-
-410.111
-2 Le Département établit la liste des institutions reconnues.
-
-Institutions hors
-Canton
-(art. 37, al. 2, LS)
-
-Art. 70 Les enfants handicapés physiques et mentaux qui nécessitent des
-soins et des mesures éducatives lourdes et ne peuvent bénéficier
-valablement d'une intégration dans les structures scolaires ordinaires sont
-placés dans des institutions spécialisées hors Canton soumises à la
-Convention relative aux institutions8).
-
-Placement
-
-Art. 71 1 Lorsqu'il apparaît qu'un enfant devrait fréquenter une institution
-spécialisée, la commission d'école en informe les parents et demande au
-Service de l'enseignement d'examiner le cas.
-2 Un représentant du Service de l'enseignement s'entretient avec les parents,
-
-l'enseignant et les services auxiliaires concernés en vue d'arrêter une
-solution concertée.33)
-3 En cas de désaccord, le Service de l'enseignement décide, sous réserve de
-
-recours au Gouvernement. Le placement en internat requiert toutefois
-l'accord des parents.5)33)
-4 Les dispositions du Code civil suisse relatives à l'autorité parentale, au
-
-placement à des fins d'assistance et à la tutelle demeurent réservées.54)
-Qualification du
-personnel des
-institutions
-(art. 39, al. 2, LS)
-
-Art. 72 Les institutions sont tenues au respect des directives de l'Office
-fédéral des assurances sociales relatives à l'ordonnance sur la
-reconnaissance d'écoles spéciales dans l'assurance-invalidité9).
-
-Création de
-nouveaux
-emplois
-
-Art. 73 La création de nouveaux emplois requiert l'autorisation préalable du
-Département si la dépense peut être couverte par le budget, du
-Gouvernement si la dépense n'a pas été prévue au budget.
-
-Traitements
-
-Art. 74 1 La rétribution du personnel des institutions s'effectue conformément
-à une échelle de traitements sanctionnée par le Gouvernement.
-2 Les dépenses de personnel des institutions ne sont admises à la répartition
-
-des charges que dans cette mesure et pour autant qu'elles correspondent à
-la liste du personnel approuvée par le Département.
-Budget
-(art. 40 LS)
-a) Elaboration
-
-Art. 75 1 Les travaux d'entretien et de réparation des immeubles font l'objet
-d'une demande préalable détaillée.
-
-19
+14
 
 410.111
 
-2
-
-Les demandes d'achat de matériel font l'objet d'une présentation
-comportant des devis précis pour toute dépense supérieure à 3 000 francs et
-un devis global pour les dépenses inférieures à ce montant. Le caractère de
-remplacement ou de nouveauté du matériel est précisé.
-b) Approbation
-par le
-Département
-
-Art. 76 1 Les institutions placées sous la surveillance du Département
-soumettent chaque année au Service financier de l'enseignement, au plus
-tard jusqu'au 15 juin, leur budget pour l'année civile suivante.
-2 Le budget est établi selon la structure du compte d'exploitation arrêtée par
-
-le Service financier.
-3 Le Département se prononce sur le budget jusqu'au 20 décembre au plus
-
-tard.
-c) Insuffisances
-budgétaires
-
-Art. 77 1 Les dépenses nécessaires et urgentes non prévues au budget sont
-signalées sans délai au Service financier de l'enseignement.
-2 Les autres dépenses non ou insuffisamment prévues au budget doivent
-
-obtenir l'autorisation préalable de ce service.
-Gestion
-comptable et
-financière
-
-Art. 78 Les institutions appliquent dans leur gestion financière et comptable
-les principes généraux de la loi sur les finances de la République et Canton
-du Jura et des communes10), dans la mesure où ils sont compatibles avec la
-nature de l'institution.
-
-Présentation des
-comptes
-
-Art. 79 Les institutions transmettent leur compte d'exploitation et la
-statistique administrative au Service financier de l'enseignement jusqu'au 31
-mai de l'année suivante au plus tard.
-
-Financement et
-répartition des
-charges
-(art. 40 LS)
-
-Art. 80 1 Les dépenses d'exploitation et les dépenses générales telles que
-définies par l'article 152, chiffres 2 et 3, de la loi scolaire sont financées et
-réparties conformément aux articles 153 et 154 de ladite loi, après déduction
-des contributions fédérales.
-2 La contribution cantonale aux charges d'exploitation des institutions hors
-
-Canton accueillant des enfants soumis à la loi scolaire est répartie de la
-même manière.
-Gestion des
-subventions
-
-Art. 81 1 Le Service financier de l'enseignement gère les subventions.
-
-20
-
-410.111
-
-2 Il peut verser des avances allant jusqu'à 80 % de la subvention en cours
-
-d'exercice, le solde étant versé après le bouclement des comptes.
 TITRE TROISIEME : Fonctionnement général de l'école
 CHAPITRE PREMIER : Locaux et installations scolaires
 Accès aux
@@ -1257,15 +890,15 @@ Département, le nombre global de leçons pour les degrés primaire et
 secondaire.
 Art. 87 et 8845)
 
-21
-
-410.111
-
 Durée des
 leçons
 (art. 48 LS)
 
 Art. 89 La durée d'une leçon est de quarante-cinq minutes.
+
+15
+
+410.111
 
 Autre découpage
 du temps
@@ -1319,7 +952,7 @@ congé ne peut excéder un jour à la fois.
 jour, ainsi que l'octroi d'un congé à plusieurs écoles ou à l'ensemble des
 écoles du Canton, relève du Département.
 
-22
+16
 
 410.111
 
@@ -1370,14 +1003,14 @@ a) Généralités
 Art. 95 1 Le nombre de classes du cercle scolaire est déterminé par l'effectif
 probable des élèves des quatre années à venir.41)
 2 …42)
-
-23
-
-410.111
 3 Lorsque l'effectif probable comprend un nombre d'élèves pouvant donner
 
 lieu à un nombre variable de classes selon les articles ci-après, les
 dispositions sur l'ouverture et la fermeture de classes s'appliquent.
+
+17
+
+410.111
 4 Les dimensions minimales des cercles scolaires sont définies aux articles
 
 217 à 219.
@@ -1454,9 +1087,7 @@ jusqu'à 51
 103 à 153
 
 3
-24
 
-410.111
 154 à 204
 
 4
@@ -1468,7 +1099,9 @@ jusqu'à 51
 plus de 255
 
 6
+18
 
+410.111
 2 En principe, l'effectif d'un module de deux classes comprend au maximum
 
 quarante-six élèves et celui d'un module de trois classes cinquante et un
@@ -1484,23 +1117,7 @@ Sous réserve de fluctuations importantes dans l'effectif des élèves,
 l'organisation de l'enseignement par modules arrêtée dans le cercle scolaire
 au début du septième degré est valable pour les trois années du cycle
 secondaire.
-d) Classe de
-transition et de
-soutien
-
-Art. 99 1 Les effectifs des classes de transition et de soutien sont fixés de
-cas en cas.
-2 En principe, l'effectif d'une classe de transition ne sera pas durablement
-
-inférieur à huit élèves, ni supérieur à treize élèves.
-3 En
-
-principe, l'effectif d'une classe de soutien ne sera pas durablement
-inférieur à cinq élèves, ni supérieur à dix élèves.
-4 Une classe de transition ou une classe de soutien peut être maintenue
-
-malgré un effectif insuffisant lorsque sa fermeture imposerait un transport
-d'élèves trop long ou trop coûteux.
+Art. 9981)
 SECTION 2 : Ouverture et fermeture de classes
 Procédure
 (art. 49 LS)
@@ -1513,10 +1130,6 @@ possible de ces mesures. Les cas exceptionnels demeurent réservés.
 
 classes sont étayées par une analyse des effectifs de l'école et des
 perspectives d'admission à moyen terme (quatre années).41)
-
-25
-
-410.111
 3
 
 Avant toute demande et toute décision d'ouverture et de fermeture de
@@ -1539,6 +1152,10 @@ d'absorber des surcroîts d'effectifs momentanés ou lorsque la répartition des
 élèves par classes d'un ou de deux degrés n'est pas possible. L'engagement
 de l'enseignant s'effectue alors sur la base d'un contrat de droit
 administratif.41)
+
+19
+
+410.111
 4 Lorsque, pour des raisons impérieuses, l'ouverture d'une nouvelle classe
 
 n'est pas possible (manque de locaux, pénurie d'enseignants), le Service de
@@ -1567,11 +1184,6 @@ compte d'une situation difficile pour un enseignant dont l'emploi serait
 supprimé, le Département peut surseoir à la fermeture d'une classe pour une
 durée maximale de deux ans à partir du moment où la fermeture devrait
 normalement être ordonnée.42)
-
-26
-
-410.111
-
 Ouverture et
 Art. 103 1 Lorsqu'une commune ou une autorité scolaire n'a pas donné suite
 fermeture de
@@ -1597,6 +1209,11 @@ des cours facultatifs.
 2 L'enseignement est organisé conformément aux dispositions de la présente
 
 section.
+
+20
+
+410.111
+
 Principe
 
 Art. 105 L'enseignement est dispensé pour l'essentiel dans le cadre de la
@@ -1627,20 +1244,16 @@ enfantine
 
 Art. 107 1 Dans les classes comprenant des élèves de deuxième enfantine
 (enfants de cinq ans) et dont l'effectif est de quatorze au moins, deux demijournées sont dispensées par sections de classe.
-
-27
-
-410.111
-
 2 Le Service de l'enseignement précise les modalités d'application de cette
 
 disposition.
-c) A l'école
-primaire
-
 Art. 108 1 L'enseignement du français, de la mathématique et de l'allemand
 peut être dispensé partiellement par sections de classe selon les modalités
 suivantes :
+
+c) A l'école
+primaire
+
 a) pour les classes ne comptant que des élèves du même degré, à raison
 de deux leçons de français et de deux leçons de mathématique en
 première primaire, et d'une leçon de français et d'une leçon de
@@ -1656,6 +1269,10 @@ primaire réunissant des élèves de deux de ces degrés.
 
 Le Service de l'enseignement précise les modalités d'application de la
 présente disposition.
+21
+
+410.111
+
 Enseignement à
 niveaux
 
@@ -1683,10 +1300,6 @@ Publication
 Art. 111 1 Le Département arrête la répartition du temps scolaire entre les
 disciplines du plan d'études (grilles horaires).
 2 Les plans d'études sont publiés.
-
-28
-
-410.111
 3
 
 Les plans publiés définissent les objectifs généraux et les principaux
@@ -1713,6 +1326,10 @@ leur entraînement ou de leur formation.
 3 Dans des cas exceptionnels, des élèves de moins de douze ans peuvent
 
 bénéficier de mesures limitées.
+22
+
+410.111
+
 Art. 114 et 11545)
 b) Renvoi
 
@@ -1737,10 +1354,6 @@ compétentes
 
 Art. 118 Les cours facultatifs relèvent du Service de l'enseignement; les
 manifestations et les compétitions sportives de l'Office des sports.
-
-29
-
-410.111
 
 c) Forme
 
@@ -1777,6 +1390,9 @@ Art. 122 1 Le cours d'éducation sexuelle comprend :
 a) une information aux parents des élèves des classes enfantines;
 b) une intervention auprès des élèves de quatrième année scolaire,
 précédée d'une information complète aux parents;
+23
+
+410.111
 c) une intervention auprès des élèves de sixième et huitième années
 scolaires.
 2
@@ -1794,11 +1410,6 @@ immédiatement informé.
 
 reste sous la surveillance de l'école durant cet enseignement (salle d'étude,
 placement dans une autre classe, etc.).
-
-30
-
-410.111
-
 c) Animateurs
 
 Art. 12467) Le cours d'éducation sexuelle est dispensé, hors de la présence
@@ -1838,6 +1449,9 @@ scolaire, des stages d'orientation professionnelle d'une durée maximale de
 cinq jours par année scolaire. Ces stages sont conçus pour l'information et
 sont gérés par le Centre d'orientation scolaire et professionnelle et de
 psychologie scolaire.
+24
+
+410.111
 3bis En dérogation à l'alinéa 3, les élèves de l'option 4 peuvent effectuer,
 
 durant le temps scolaire, des stages d'orientation professionnelle d'une durée
@@ -1847,11 +1461,6 @@ maximale de vingt jours par année scolaire.64)
 Les associations professionnelles, les entreprises, les écoles
 professionnelles et supérieures qui entendent informer les élèves s'adressent
 au Centre précité.
-
-31
-
-410.111
-
 CHAPITRE V : Activités culturelles et sociales de l'école
 Activités
 culturelles
@@ -1895,7 +1504,7 @@ CHAPITRE VI : Participation à la formation et au perfectionnement des
 enseignants
 Art. 13045)
 
-32
+25
 
 410.111
 
@@ -1939,9 +1548,9 @@ médical ou dentaire de l'élève, de même que celles dues à la maladie grave
 ou au décès d'un proche.
 2 Les absences dues aux séances et stages d'orientation professionnelle, aux
 
-mesures de pédagogie compensatoire, à la fréquentation des cours de
-langue et de culture reconnus et organisés par les autorités des pays
-d'émigration comptent comme temps scolaire.
+mesures de pédagogie spécialisée, à la fréquentation des cours de langue et
+de culture reconnus et organisés par les autorités des pays d'émigration
+comptent comme temps scolaire.82)
 Violation des
 obligations
 scolaires
@@ -1952,7 +1561,7 @@ Art. 134 1 En cas d'absences prolongées ou répétées non justifiées d'un
 d'envoyer leur enfant à l'école, le directeur les dénonce à la commission
 d'école.
 
-33
+26
 
 410.111
 2 Après enquête, la commission peut prononcer une amende. L'amende est
@@ -2012,11 +1621,11 @@ Art. 138 1 Les filles et les garçons reçoivent un enseignement identique,
 organisé selon un programme unique et dispensé dans des classes mixtes.
 A l'école secondaire toutefois, l'enseignement de l'éducation physique peut
 être dispensé partiellement en classes séparées.
+2 Le Département précise les modalités.
 
-34
+27
 
 410.111
-2 Le Département précise les modalités.
 
 Aide aux élèves
 en difficulté
@@ -2026,9 +1635,10 @@ Art. 139 1 Chaque élève fait l'objet d'une attention particulière de la part 
 l'enseignant. Celui-ci apporte à chacun de ses élèves, individuellement ou en
 petits groupes, les encouragements et l'aide dont ils ont besoin pour la
 participation normale aux activités de la classe.
-2 Au besoin, l'enseignant sollicite les mesures de pédagogie compensatoire
+2
 
-appropriées.
+Au besoin, l'enseignant sollicite les mesures de pédagogie spécialisée
+appropriées.82)
 3 Les enseignants et la commission d'école collaborent avec les organes et
 
 institutions chargés de la prévention et des services sociaux de la jeunesse.
@@ -2064,7 +1674,7 @@ ses prestations à titre principal s'il n'existe pas d'assurance personnelle au
 jour de l'accident ou si la couverture de cette dernière est suspendue en
 raison du non-paiement des primes.
 
-35
+28
 
 410.111
 
@@ -2119,7 +1729,7 @@ n'ont accès qu'aux données qui les concernent, sur la base de listes établies
 préalablement par le Département. Pour les utilisateurs, les données sont
 rendues anonymes chaque fois que cela est possible.
 
-36
+29
 
 410.111
 
@@ -2180,7 +1790,7 @@ Art. 150 1 Durant la scolarité obligatoire, le travail scolaire des élèves es
 
 à tout élève durant la scolarité obligatoire.
 
-37
+30
 
 410.111
 3
@@ -2238,7 +1848,7 @@ facultatifs;
 c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
 semestre de la cinquième année et pour les cours facultatifs.55)
 
-38
+31
 
 410.111
 3 Au degré secondaire, les disciplines qui déterminent l'orientation des élèves
@@ -2291,7 +1901,7 @@ cinquième en sixième année et de septième en huitième année, à la
 demande des parents de l'élève ou moyennant leur accord; le consentement
 du conseiller pédagogique est nécessaire.
 
-39
+32
 
 410.111
 
@@ -2355,7 +1965,7 @@ degré secondaire 2 L'élève qui par suite de redoublements a accompli dix ann�
 
 primaire est admis au degré secondaire.
 
-40
+33
 
 410.111
 
@@ -2413,7 +2023,7 @@ promotion.58)
 
 cantonales.
 
-41
+34
 
 410.111
 
@@ -2473,7 +2083,7 @@ l'école secondaire.79)
 Les transitions ascendantes peuvent avoir lieu au terme de chaque
 semestre. Elles sont facultatives; les parents de l'élève décident.
 
-42
+35
 
 410.111
 3 Les transitions descendantes ont lieu au terme du degré neuf ainsi qu'au
@@ -2533,7 +2143,7 @@ prend à son égard les mesures éducatives appropriées. Il peut notamment
 rappeler l'élève à l'ordre, l'amener à expliquer, à comprendre les mobiles de
 son attitude et à en mesurer l'incidence.
 
-43
+36
 
 410.111
 2 Il peut également assigner à l'élève une tâche légère assumée partiellement
@@ -2596,14 +2206,13 @@ menace
 Art. 177 1 La commission d'école et le Département peuvent également
 infliger des sanctions moins graves que celles pour lesquelles ils sont
 compétents.
-
-44
-
-410.111
-
 2 La menace d'une sanction relève de l'autorité compétente pour prononcer
 
 la sanction elle-même.
+37
+
+410.111
+
 Procédure
 (art. 83 LS)
 
@@ -2642,11 +2251,6 @@ sont pas indemnisés.
 
 peut exceptionnellement recevoir l'indemnité de déplacement s'il s'agit
 d'assurer l'enseignement dans une école isolée.
-
-45
-
-410.111
-
 c) Limitation et
 versement de
 l'indemnité
@@ -2657,6 +2261,10 @@ l'enseignant.
 2 Le décompte est établi en règle générale à la fin du semestre scolaire, en
 
 février et en juillet.
+38
+
+410.111
+
 Art. 19947)
 CHAPITRE III : Devoirs de l'enseignant
 Tâches
@@ -2699,11 +2307,6 @@ Art. 202 1 L'enseignant collabore avec ses collègues et les autorités
 scolaires locales pour l'organisation et l'animation des activités parascolaires
 telles que camps de sport, voyages d'étude, courses scolaires, semaines
 hors cadre, activités culturelles et sociales.
-
-46
-
-410.111
-
 2 Toute activité parascolaire fait l'objet d'une approbation de la commission
 
 d'école et d'une information aux parents.
@@ -2714,6 +2317,10 @@ directeur.
 
 les prescriptions de sécurité, les exigences éducatives et l'organisation
 générale de ces manifestations.
+39
+
+410.111
+
 Attitude à l'égard
 de l'élève
 
@@ -2749,11 +2356,6 @@ classes dont il a la charge.
 5 Le Service de l'enseignement émet les directives nécessaires.
 
 Art. 20647)
-
-47
-
-410.111
-
 CHAPITRE IV : Droits des enseignants
 Appui aux jeunes
 enseignants
@@ -2765,6 +2367,11 @@ assumé par le conseiller pédagogique.
 
 conseiller pédagogique peut toutefois imposer ce dernier en cas de
 nécessité.
+
+40
+
+410.111
+
 Associations
 professionnelles
 (art. 100 LS)
@@ -2799,18 +2406,18 @@ collège des enseignants (art. 241).
 3 Le corps enseignant est représenté à la commission d'école, conformément
 
 à l'article 234.
-4 La loi instituant le Conseil scolaire16) règle la participation des enseignants
+4 La loi instituant le Conseil scolaire 16) règle la participation des enseignants
 
 à ce conseil.
-
-48
-
-410.111
-
 CHAPITRE V : Résiliation des rapports de service
 Art. 210 à 21247)
 CHAPITRE VI : Congés
 Art. 21347)
+
+41
+
+410.111
+
 TITRE SIXIEME : Organisation de l'école
 CHAPITRE PREMIER : Dispositions générales
 Cercle scolaire
@@ -2854,10 +2461,6 @@ a) Ecole primaire
 
 Art. 21841)71) 1 Le cercle scolaire d'école primaire comporte au minimum
 quatre classes, soit une classe par demi-cycle.
-
-49
-
-410.111
 2
 
 Le Département autorise des dérogations pour de justes motifs, en
@@ -2870,28 +2473,11 @@ secondaire
 
 Art. 219 Le cercle d'école secondaire comporte au minimum deux classes
 par degré.
+Art. 22081)
+42
 
-Création et
-gestion de
-classes de
-transition et de
-soutien
-(art. 30, 33, 49,
-87, al. 2, et
-108 LS)
+410.111
 
-Art. 220 1 A la demande des cercles scolaires, le Département ouvre des
-classes de transition et de soutien de manière à répondre aux besoins. Il
-veille à une équitable répartition de ces classes sur le territoire cantonal.
-2 Le Département nomme les enseignants après avoir entendu la commission
-
-du cercle scolaire du siège de la classe.
-3 La gestion de la classe relève des autorités du cercle de son siège.
-4 Les dépenses de la commune siège relatives à ces classes, au sens de
-
-l'article 152, chiffres 1 et 2, de la loi scolaire, sont réparties entre les
-communes de résidence des élèves. En cas de litige, le Département
-tranche.
 Création et
 gestion de
 classes
@@ -2921,11 +2507,6 @@ Art. 222 1 Sous réserve de dispositions contraires dans la réglementation
 communale, la commission d'école décide de l'utilisation des locaux de
 l'école à des fins non scolaires. Elle précise les restrictions à l'utilisation de
 ces locaux dans l'intérêt de l'école.
-
-50
-
-410.111
-
 2 L'autorité communale compétente ne peut autoriser l'occupation de locaux
 
 scolaires par la troupe qu'avec l'accord de la commission d'école. Si l'armée
@@ -2956,6 +2537,10 @@ Art. 224 La commission d'école contrôle les conditions d'hygiène des locaux
 scolaires. Elle peut solliciter la collaboration du médecin scolaire. Le
 nettoyage des locaux scolaires doit être effectué régulièrement.
 
+43
+
+410.111
+
 Tâches du cercle Art. 225 1 L'autorité compétente du cercle scolaire édicte le règlement
 scolaire,
 scolaire local, sur proposition de la commission d'école.
@@ -2978,10 +2563,6 @@ principe
 Art. 226 Dans tous les cas, la commission d'école comprend un nombre
 impair de membres.
 Art. 22735)
-
-51
-
-410.111
 
 Désignation des
 membres
@@ -3015,6 +2596,10 @@ d'école désignent elles-mêmes leurs président et vice-président.
 Le directeur du cercle scolaire assure le secrétariat général de la
 commission; il s'occupe en particulier de la documentation, de l'information,
 de l'exécution et du suivi des décisions de la commission.
+
+44
+
+410.111
 3
 
 Le directeur communique la composition de la commission d'école au
@@ -3037,10 +2622,6 @@ b) les propositions de règlement scolaire local et de modifications de ce
 dernier;
 c) les sanctions disciplinaires relevant de la compétence de la commission
 d'école.
-
-52
-
-410.111
 3 Un représentant des enseignants et un représentant des parents assistent
 
 aux travaux des sous-commissions.
@@ -3073,6 +2654,10 @@ pédagogique de l'enseignant, relève cependant du Service de
 l'enseignement par l'intermédiaire du conseiller pédagogique; la commission
 d'école se limite à faire part de ses observations, le cas échéant.
 
+45
+
+410.111
+
 Conciliation
 (art. 119 LS)
 
@@ -3100,10 +2685,6 @@ commission d'école lorsque le cercle scolaire compte moins de cinq classes,
 à deux représentants lorsqu'il en compte de cinq à dix et à trois représentants
 ou un représentant par bâtiment scolaire lorsque le cercle comprend plus de
 dix classes.
-
-53
-
-410.111
 2
 
 Le collège des enseignants du cercle scolaire ou, le cas échéant, de
@@ -3137,6 +2718,10 @@ par le Département et dont les statuts permettent l'adhésion des parents de
 tout le cercle scolaire concerné, la commission d'école peut confier à
 l'association en question le soin de procéder à la désignation des
 représentants.
+
+46
+
+410.111
 3 Dans les autres cas, la commission d'école organise la désignation des
 
 représentants selon l'une des modalités suivantes :
@@ -3156,10 +2741,6 @@ d'école
 
 Art. 238 Le Département organise, selon les besoins, des séances
 d'information à l'intention des membres des commissions d'école.
-
-54
-
-410.111
 
 Secret de
 fonction
@@ -3197,6 +2778,10 @@ enseignants.
 Lorsque le cercle comprend plusieurs établissements indépendants ou
 plusieurs bâtiments d'une certaine importance, il peut être créé un collège
 par établissement ou bâtiment.
+
+47
+
+410.111
 3 Font partie du collège tous les enseignants du cercle ou, le cas échéant, de
 
 l'établissement ou du bâtiment, engagés pour une durée indéterminée ou
@@ -3216,16 +2801,13 @@ a) il traite des objets relatifs à des questions d'éducation, de coordination 
 l'enseignement, d'animation de la vie scolaire et d'activités parascolaires
 que lui soumet la commission d'école ou le directeur, ainsi que de ceux
 dont il se saisit lui-même, dans les limites de ses attributions;
-
-55
-
-410.111
 b) il est consulté sur toutes les questions importantes ayant trait à
 l'organisation et à la mission de l'établissement;
 c) il émet des préavis et des propositions en matière de répartition des
 classes, d'organisation de cours facultatifs et de devoirs surveillés.
 Art. 244 à 25061)
 CHAPITRE IV : Médiateur et autres fonctions
+
 Médiateur
 (art. 124 LS)
 
@@ -3245,6 +2827,10 @@ psychologie scolaires ainsi qu'avec les services sociaux.
 4 …75)
 5 …75)
 
+48
+
+410.111
+
 Art. 252 à 25575)
 CHAPITRE V : Formation et perfectionnement
 titulaires de fonctions
@@ -3262,10 +2848,6 @@ et de psychologie scolaire
 Art. 257 Les activités et le fonctionnement du Centre d'orientation scolaire
 et professionnelle et de psychologie scolaire font l'objet d'une ordonnance
 particulière.
-56
-
-410.111
-
 CHAPITRE II : Service de santé scolaire et service dentaire scolaire 19)
 Renvoi
 
@@ -3288,6 +2870,10 @@ Ils contribuent à développer chez l'élève le sens de l'effort et de
 l'organisation. Ils lui permettent de faire l'apprentissage du travail bien fait et
 de la responsabilité individuelle. Ils donnent progressivement à l'élève les
 moyens de prendre en charge sa propre formation.
+
+49
+
+410.111
 3 Il n'est pas autorisé de donner aux élèves des devoirs le matin pour l'après-
 
 midi, ainsi que pour le lundi, le lendemain d'un jour férié et durant les
@@ -3309,10 +2895,6 @@ devoirs surveillés comprend au moins huit élèves.
 
 en leçons hebdomadaires annuelles. Une leçon hebdomadaire annuelle
 équivaut à trente-neuf leçons effectives.
-
-57
-
-410.111
 4 Les écoles ont la faculté d'utiliser les leçons qui leur sont allouées de la
 
 manière qui leur paraît la plus judicieuse, en regroupant notamment des
@@ -3347,6 +2929,9 @@ Art. 263 1 La classe de devoirs surveillés est animée par un enseignant dont
 la tâche consiste à s'assurer que les élèves effectuent leurs devoirs
 correctement et dans des conditions propices au travail scolaire; l'enseignant
 fournit aux élèves un appui ponctuel.
+50
+
+410.111
 2
 
 En l'absence d'une personne qualifiée pour assurer la surveillance et
@@ -3365,11 +2950,6 @@ permanences.
 3 L'organisation des permanences est soumise à la ratification du Service de
 
 l'enseignement.
-
-58
-
-410.111
-
 CHAPITRE IV : Economat scolaire
 Collaboration
 entre le Service
@@ -3409,6 +2989,10 @@ Financement
 
 Art. 266 1 Les frais de recherche et de conception générale d'un moyen
 d'enseignement sont imputés au budget du Service de l'enseignement.
+
+51
+
+410.111
 2
 
 Les frais d'auteurs, plus généralement d'élaboration du manuscrit et
@@ -3437,10 +3021,6 @@ du Département
 Art. 268 L'Economat cantonal réalise et distribue les documents et formules
 officiels élaborés par le Département ou le Service de l'enseignement et
 nécessaires à la gestion des affaires scolaires.
-
-59
-
-410.111
 
 TITRE HUITIEME : Voies de droit
 Dénonciations
@@ -3476,6 +3056,9 @@ concernés.
 
 Le Département statue par écrit sur la dénonciation; la décision est
 brièvement motivée.
+52
+
+410.111
 3 La décision du Département est sujette à opposition puis à recours auprès
 
 du Gouvernement.
@@ -3489,13 +3072,9 @@ Exécution
 Art. 272 Le Département de l'Education est chargé de l'exécution de la
 présente ordonnance; il peut édicter des directives ou des instructions
 particulières.
-
-60
-
-410.111
-
 CHAPITRE II : Modification et abrogation du droit en vigueur
 SECTION 1 : Modification du droit en vigueur
+
 Modification de
 l'ordonnance
 concernant le
@@ -3539,6 +3118,9 @@ Article premier
 …23)
 Article 6, alinéa 3
 Abrogé.
+53
+
+410.111
 CHAPITRE II/Section 1
 SECTION 1 : Les enseignants de l'Institut pédagogique
 Article 8a
@@ -3547,10 +3129,6 @@ SECTION 1 bis (anciennement section 1)
 SECTION 1 bis : Les enseignants des écoles moyennes
 Articles 9 et 9a
 …23)
-
-61
-
-410.111
 SECTION 2 : Les enseignants des écoles secondaires
 Article 11
 …23)
@@ -3571,6 +3149,11 @@ Article 17
 …23)
 CHAPITRE III (art. 18 et 19)
 Abrogé(s)
+
+54
+
+410.111
+
 Modification de
 l'ordonnance
 concernant
@@ -3595,10 +3178,6 @@ PREAMBULE
 …23)
 Articles 1er et 2
 …23)
-
-62
-
-410.111
 
 Modification de
 l'ordonnance
@@ -3632,6 +3211,10 @@ Art. 278 Le règlement des écoles moyennes du 6 décembre 1978 25) est
 modifié comme il suit :
 Articles 1er et 2
 …26)
+
+55
+
+410.111
 TITRE TROISIEME : Ecole supérieure de commerce et Ecole de
 culture générale
 Article 15
@@ -3644,10 +3227,6 @@ Article 42, alinéa 2
 …26)
 Article 43
 …26)
-
-63
-
-410.111
 Article 44
 Abrogé
 Article 46
@@ -3677,6 +3256,9 @@ Article 9
 …23)
 Article 10, alinéa 1
 …23)
+56
+
+410.111
 Article 11
 …23)
 Article 14, alinéa 2
@@ -3687,11 +3269,6 @@ Articles 21 et 22
 Abrogés
 Article 24, alinéa 2
 …23)
-
-64
-
-410.111
-
 Modification de
 l'ordonnance sur
 les bourses et
@@ -3730,6 +3307,9 @@ promotions dans les écoles primaires;
 des manifestations;
 10. le règlement du 6 décembre 1978 concernant les attributions des
 commissions d'écoles primaires (règlement des écoles primaires);
+57
+
+410.111
 11. le règlement du 6 décembre 1978 concernant les écoles d'ouvrages;
 12. l'ordonnance du 19 juin 1990 concernant les classes spéciales, l'appui et
 le soutien pédagogiques (mesures de pédagogie compensatoire);
@@ -3738,11 +3318,6 @@ le soutien pédagogiques (mesures de pédagogie compensatoire);
 physique;
 15. l'ordonnance du 6 décembre 1978 concernant la contribution cantonale
 pour enfants handicapés.
-
-65
-
-410.111
-
 CHAPITRE III : Dispositions transitoires
 Directives et
 mises au
@@ -3795,15 +3370,14 @@ Art. 285a70) 1 La discipline "projets", qui se caractérise par le regroupement
 de plusieurs disciplines et la conduite de projets, est mise en œuvre de
 manière expérimentale en onzième année de l'option 4 jusqu’au 31 juillet
 2023.74)
+58
+
+410.111
 2 Pour permettre la mise en œuvre de la discipline "projets", il est dérogé aux
 
 dispositions de la présente ordonnance de la manière suivante :
 a) les options 3 et 4 sont séparées en onzième année pour permettre la
 conduite de projets en option 4 (art. 45, al. 3);
-
-66
-
-410.111
 b) en onzième année et pour le durée de l'année scolaire, il est possible de
 procéder à un découpage de l'horaire scolaire en blocs de leçons pour
 permettre la conduite de projets. Une directive du Département en précise
@@ -3846,7 +3420,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le chancelier : Sigismond Jacquod
 
-67
+59
 
 410.111
 
@@ -3858,7 +3432,7 @@ pour l'ensemble du cycle secondaire dès l'année scolaire 2008-2009.
 Disposition finale et transitoire de la modification du 21 juin 2016
 …69)
 
-68
+60
 
 410.111
 
@@ -3965,7 +3539,7 @@ du cercle71)
 
 35
 
-69
+61
 
 410.111
 
@@ -4072,7 +3646,7 @@ du cercle71)
 Remarque : Dès 60 classes, le nombre de classes du tableau figurant cidessus progresse d’une unité par tranche entamée ou entière
 de dix-neuf élèves.
 
-70
+62
 
 410.111
 
@@ -4112,9 +3686,9 @@ service de santé scolaire, en vigueur depuis le 1er janvier 2001 (RSJU 410.71)
 26) Texte inséré dans ledit règlement
 27) RSJU 415.41
 28) RSJU 416.311
-29) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er
+29) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
 janvier 1999
-30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er janvier
+30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er janvier
 1999
 31) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
 32) Introduit par le ch. l de l'ordonnance du 7 juin 2005, en vigueur depuis le 1 er août 2005
@@ -4134,7 +3708,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 1er août 2009
 2)
 
-71
+63
 
 410.111
 
@@ -4148,7 +3722,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 
 1er août 2010
 44) Introduit par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
-45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1er août 2010
+45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
 46) Abrogé
 
 par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
@@ -4160,7 +3734,7 @@ de l'Etat, en vigueur depuis le 1er janvier 2012 (RSJU 173.111)
 49) RSJU 173.461.111
 50) Nouvelle teneur selon le ch. III de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
-51) Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1er août 2012
+51) Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1 er août 2012
 52) Nouvelle teneur selon le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le
 1er août 2012
 53) Introduit par le ch. l de l'ordonnance du 2 octobre 2012, en vigueur depuis le 1 er janvier
@@ -4187,7 +3761,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 64) Introduit par le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le 1er août 2016
 65) Nouvelle teneur selon le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le
 1er septembre 2017
-66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1 er septembre
+66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1er septembre
 2017
 67) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
 15 juillet 2019
@@ -4195,11 +3769,11 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 1er août 2019
 69) Abrogé(e) par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août
 2019
-70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1er août 2019
+70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août 2019
 71) Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2019, en vigueur depuis le
 1er août 2019
 
-72
+64
 
 410.111
 
@@ -4221,9 +3795,13 @@ programme accordés aux enseignants de la scolarité obligatoire, en vigueur dep
 79) Introduit par le ch. I de l'ordonnance du 31 août 2021
 80) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2022, en vigueur depuis le
 1er août 2022
+81) Abrogé(e)(s) par l'article 74 de l'ordonnance du 30 avril 2024 concernant la pédagogie
+spécialisée, en vigueur depuis le 1er août 2024 (RSJU 410.114)
+82) Nouvelle teneur selon l'article 74 de l'ordonnance du 30 avril 2024 concernant la
+pédagogie spécialisée, en vigueur depuis le 1er août 2024 (RSJU 410.114)
 
-73
+65
 
 410.111
 
-74
+66
