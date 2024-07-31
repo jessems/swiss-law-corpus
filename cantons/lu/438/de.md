@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/4110/show_as_json"
+version: "2024-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/4217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2023)
+vom 14.12.2004 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -168,17 +168,28 @@ beschliesst:
 
 <sup>2</sup> Die Notenkonferenz entscheidet unter Würdigung der Gesamtleistungen über das Bestehen der Abschlüsse mit Fachmittelschulausweis und legt die Fachnoten der Fachmaturität fest. \*
 
-# 4 Aufnahme und Promotion
+# 4 Aufnahme \*
 
 ###### § 16 \* Aufnahme
 
-<sup>1</sup> Voraussetzungen für die Aufnahme in eine Fachmittelschule sind neben dem Abschluss der obligatorischen Schulzeit im laufenden Schuljahr \*
+<sup>1</sup> Voraussetzungen für die definitive Aufnahme in das erste Semester einer Fachmittelschule sind neben dem Abschluss der obligatorischen Schulzeit im laufenden Schuljahr \*
 
-- a. \* im getrennt geführten Sekundarschulmodell das Erzielen von mindestens drei Zeugnisnoten von mindestens 4,5 und maximal einer Zeugnisnote von mindestens 4 in allen Niveaufächern im Niveau A und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
-- a<sup>bis</sup>. \* im kooperativen und im integriert geführten Sekundarschulmodell das Erzielen einer Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A, einer Zeugnisnote von mindestens 4,5 in einem Niveaufach im Niveau B und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr
-- a<sup>ter</sup>. \* das Erzielen mindestens je der Zeugnisnote 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eine Kurzzeitgymnasiums oder
+- a. \* das Erzielen der Zeugnisnoten gemäss Absatz 1<sup>quater</sup> im zweiten Semester der 2. Klasse und im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+- a<sup>bis</sup>. \* das Erzielen der Zeugnisnoten gemäss Absatz 1<sup>quater</sup> im zweiten Semester der 2. Klasse und im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
+- a<sup>ter</sup>. \* das Erzielen der Zeugnisnoten gemäss Absatz 1<sup>quater</sup> im letzten Semester einer öffentlichen Sekundarschule vor Eintritt in ein Kurzzeitgymnasium und im ersten Semester der 1. Klasse eines Kurzzeitgymnasiums oder
 - b. \* …
-- c. \* das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+- c. \* das Bestehen der Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik und das Erzielen der Zeugnisnoten gemäss Absatz 1<sup>quater</sup> im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule oder eines Langzeitgymnasiums oder in der 1. Klasse eines Kurzzeitgymnasiums.
+
+<sup>1<sup>bis</sup></sup> Die Aufnahme erfolgt provisorisch, wenn in den Fällen nach Absatz 1a–a<sup>ter</sup> die Zeugnisnoten jeweils nur im ersten von beiden Semestern erreicht werden oder im Fall nach Absatz 1c nach dem Bestehen der Aufnahmeprüfung die Zeugnisnoten im folgenden Semester nicht erreicht werden. Provisorisch aufgenommene Lernende müssen am Ende des ersten Semesters die Voraussetzungen von § 18 erfüllen. Ansonsten werden sie vom Angebot ausgeschlossen. \*
+
+<sup>1<sup>ter</sup></sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung. \*
+
+<sup>1<sup>quater</sup></sup> Für die Aufnahme gelten die folgenden Zeugnisnoten: \*
+
+- a. Im getrennt geführten Sekundarschulmodell sind für die Aufnahme mindestens drei Zeugnisnoten von mindestens 4,5 und maximal eine Zeugnisnote von mindestens 4 in den Niveaufächern im Niveau A Voraussetzung.
+- b. Im kooperativen und im integriert geführten Sekundarschulmodell sind für die Aufnahme eine Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A und eine Zeugnisnote von mindestens 4,5 in einem Niveaufach im Niveau B Voraussetzung.
+- c. In allen Sekundarschulmodellen ist für die Aufnahme die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B im Fach Natur und Technik Voraussetzung.
+- d. Im Langzeit- und im Kurzzeitgymnasium ist in den Fächern Deutsch, Französisch, Englisch und Mathematik eine Zeugnisnote von mindestens 4,5 Voraussetzung.
 
 <sup>2</sup> ... \*
 
@@ -202,6 +213,8 @@ beschliesst:
 <sup>2</sup> In der Regel wird nur aufgenommen, wer zu Beginn des ersten Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. \*
 
 <sup>3</sup> Die Schulleitung kann die probeweise Aufnahme verfügen. Sie entscheidet in diesen Fällen nach einem Semester über die definitive Aufnahme. \*
+
+## 4a Promotion \*
 
 ###### § 17 Zeugnis und Promotion
 
@@ -463,16 +476,25 @@ G 2004 612
 | § 15 | 01.07.2008 | 01.08.2008 | geändert | G 2008 324 |
 | § 15 Abs. 1 | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
 | § 15 Abs. 2 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
+| Titel 4 | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
 | § 16 | 07.06.2005 | 01.08.2005 | geändert | G 2005 129 |
 | § 16 Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 16 Abs. 1 | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
 | § 16 Abs. 1, a. | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 16 Abs. 1, a. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
+| § 16 Abs. 1, a. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
 | § 16 Abs. 1, a<sup>bis</sup>. | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
 | § 16 Abs. 1, a<sup>bis</sup>. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
+| § 16 Abs. 1, a<sup>bis</sup>. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
 | § 16 Abs. 1, a<sup>ter</sup>. | 13.06.2023 | 01.08.2023 | eingefügt | G 2023-059 |
+| § 16 Abs. 1, a<sup>ter</sup>. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
 | § 16 Abs. 1, b. | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
 | § 16 Abs. 1, b. | 12.11.2019 | 01.01.2020 | aufgehoben | G 2019-050 |
 | § 16 Abs. 1, c. | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 16 Abs. 1, c. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 16 Abs. 1<sup>bis</sup> | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
+| § 16 Abs. 1<sup>ter</sup> | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
+| § 16 Abs. 1<sup>quater</sup> | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
 | § 16 Abs. 2 | 13.11.2012 | 01.08.2010 | aufgehoben | G 2012 272 |
 | § 16 Abs. 4 | 12.11.2019 | 01.01.2020 | aufgehoben | G 2019-050 |
 | § 16a | 07.06.2005 | 01.08.2005 | eingefügt | G 2005 129 |
@@ -481,6 +503,7 @@ G 2004 612
 | § 16b Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 16b Abs. 2 | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
 | § 16b Abs. 3 | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| Titel 4a | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
 | § 19 Abs. 2 | 03.07.2007 | 01.08.2007 | geändert | G 2007 221 |
 | § 20 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 20a | 05.06.2018 | 01.08.2018 | eingefügt | G 2018-037 |
@@ -662,6 +685,16 @@ G 2004 612
 | 13.06.2023 | 01.08.2023 | § 16 Abs. 1, a. | geändert | G 2023-059 |
 | 13.06.2023 | 01.08.2023 | § 16 Abs. 1, a<sup>bis</sup>. | geändert | G 2023-059 |
 | 13.06.2023 | 01.08.2023 | § 16 Abs. 1, a<sup>ter</sup>. | eingefügt | G 2023-059 |
+| 19.09.2023 | 01.08.2024 | Titel 4 | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1 | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1, a. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1, a<sup>bis</sup>. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1, a<sup>ter</sup>. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1, c. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>bis</sup> | eingefügt | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>ter</sup> | eingefügt | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>quater</sup> | eingefügt | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | Titel 4a | eingefügt | G 2023-081 |
 
 [^1]: SRL Nr. 430
 [^2]: vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
