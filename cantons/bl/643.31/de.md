@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/232767/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Abschlussprüfungen der Fachmittelschule an
 den Gymnasien *
-Vom 18. Dezember 2007 (Stand 1. August 2022)
+Vom 18. Dezember 2007 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Bildungsgesetz vom 6. Juni 20022),
@@ -54,34 +54,29 @@ Prüfungen und Leistungen erbracht worden, kann die Schulleitung die Zulassung z
 
 GS 36.0457
 
-2
-
 643.31
+
+2
 
 § 4*
 Koordination der Prüfungen
 1
 Die Schulleitungskonferenz der Gymnasien (SLK) legt die Prüfungstermine
 der Fachmittelschule fest.
-§ 5
-Aufsicht über die Prüfungen
-1
-Der Schulrat des jeweiligen Gymnasiums beaufsichtigt die Prüfungen.
 2
-Der Schulrat kann auf Antrag der Schulleitung die Rahmenbedingungen dieser Verordnung in angemessenem Umfang anpassen, um die Durchführung
-von Prüfungen mit internationalen Standards (Diplôme d'Etudes en Langue
-Française DELF, First Certificate etc.) zu ermöglichen.
+Sie kann auf Antrag einer Schulleitung die Rahmenbedingungen dieser Verordnung in angemessenem Umfang anpassen, um die Durchführung von Prüfungen mit internationalen Standards (Diplôme d'Etudes en Langue Française
+DELF, First Certificate etc.) zu ermöglichen. *
 3
-Die SLK stellt sicher, dass:
+Sie stellt sicher, dass: *
 a.
-an den einzelnen Gymnasien für die Prüfungen gemäss Abs. 2 gleichwertige Bedingungen herrschen;
-*
+an den einzelnen Gymnasien für die Prüfungen gemäss Absatz 2 gleichwertige Bedingungen herrschen;
 b.
 der Prüfungsinhalt den Lehrplänen der vorangegangenen Ausbildung an
-der Fachmittelschule entspricht;
-*
-c.
+der Fachmittelschule entspricht.
+§ 5*
+
 …
+
 § 5a *
 Ressortgruppen und Ressortleitung
 1
@@ -108,6 +103,9 @@ Die Prüfungsleitung obliegt der Schulleitung.
 Die Prüfungsleitung erteilt den Auftrag für die Erstellung der schriftlichen
 Abschlussprüfungen im Sinne der Harmonisierten Abschlussprüfungen an die
 beteiligten Fachschaften und entscheidet in Konfliktfällen. *
+2
+Die Examinatoren und Examinatorinnen der Prüfungen sind die Lehrer und
+Lehrerinnen, die den abschliessenden Unterricht erteilt haben.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -116,11 +114,8 @@ GS 36.0457
 
 643.31
 
-Die Examinatoren und Examinatorinnen der Prüfungen sind die Lehrer und
-Lehrerinnen, die den abschliessenden Unterricht erteilt haben.
-3
 Die Prüfungsleitung bestimmt für jede mündliche oder praktische Fachprüfung eine aussenstehende Fachperson mit Hochschulabschluss im betreffenden Fach als Experten oder Expertin. *
-2
+3
 
 § 7
 Obligatorische Fächer und Noten
@@ -161,6 +156,8 @@ zusätzlich im Berufsfeld Pädagogik:
 3. * Physik;
 4. * Musik;
 5. * Berufsfeld-Plus-Kurs;
+e. * zusätzlich im Berufsfeld Gestaltung und Kunst:
+1. * Bildnerisches Gestalten (aus dem berufsfeldbezogenen Unterricht);
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -168,7 +165,6 @@ GS 36.0457
 643.31
 
 4
-e. *
 
 f. *
 
@@ -179,8 +175,6 @@ j. *
 k. *
 l. *
 
-zusätzlich im Berufsfeld Gestaltung und Kunst:
-1. * Bildnerisches Gestalten (aus dem berufsfeldbezogenen Unterricht);
 2. * Musik (aus dem 2. Schuljahr);
 3. * Kunstbetrachtung (aus dem 2. Schuljahr);
 4. * Kunstprojekt;
@@ -212,7 +206,9 @@ Französisch
 c.
 Mathematik
 3 Std. schriftlich und 15 Min. mündlich;
-d. * …
+*
+d.
+…
 e. * …
 f. * …
 g. * …
@@ -226,10 +222,14 @@ a. * Englisch
 15 Min. mündlich;
 b. * Biologie
 15 Min. mündlich;
-*
-c.
-Geschichte
+c. * Geschichte
 15 Min. mündlich;
+d. * Geografie
+15 Min. mündlich;
+*
+e.
+Sport
+30 Min. praktisch.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -238,13 +238,7 @@ GS 36.0457
 
 643.31
 
-d. * Geografie
-15 Min. mündlich;
-e. * Sport
-30 Min. praktisch.
-3
 …*
-4
 Im Berufsfeld Gesundheit/Naturwissenschaften kann die 4. Prüfung nicht im
 Fach Biologie abgelegt werden. *
 a. * …
@@ -257,12 +251,12 @@ a. * im Berufsfeld Pädagogik:
 Gestalten) oder 30 Min. praktisch (Musik);
 2. * Chemie oder Physik
 15 Min. mündlich;
-*
-b.
-im Berufsfeld Gesundheit/Naturwissenschaften
+b. * im Berufsfeld Gesundheit/Naturwissenschaften
 1. * 2 Fächer aus Humanbiologie, Chemie oder Physik 15 Min. mündlich;
 2. * …
-c. * im Berufsfeld Gestaltung und Kunst:
+*
+c.
+im Berufsfeld Gestaltung und Kunst:
 1.
 Bildnerisches Gestalten
 4 Std. praktisch;
@@ -270,12 +264,12 @@ Bildnerisches Gestalten
 Schuljahres statt);
 3. * …
 4. * …
-d. * im Berufsfeld Soziale Arbeit
+*
+d.
+im Berufsfeld Soziale Arbeit
 1. * 2 Fächer aus Wirtschaft und Recht, Psychologie/Pädagogik oder Soziologie
 15 Min. mündlich;
-*
-2.
-…
+2. * …
 e. * im Berufsfeld Musik
 1.
 Musik
@@ -284,17 +278,21 @@ Musik
 Instrument
 15 Min. praktisch.
 6
-*
-…
+…*
 7
 Falls das Freifach Instrument besucht wurde, kann das Instrument in die Prüfung im Fach Musik gemäss Abs. 5 Bst. a Ziff. 1 integriert werden. Über die Integration entscheidet die Kandidatin oder der Kandidat. *
+3
+4
+
 § 8a *
 Selbständige Arbeit
 1
 Im Rahmen der Selbständigen Arbeit sollen die Schülerinnen und Schüler
 nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus
 dem berufsfeldbezogenen Bereich selbständig zu lösen und zu präsentieren.
-
+2
+Das Verfassen der Selbständigen Arbeit und die Präsentation erfolgen innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren
+Lehrpersonen begleitet.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -303,11 +301,8 @@ GS 36.0457
 
 6
 
-Das Verfassen der Selbständigen Arbeit und die Präsentation erfolgen innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren
-Lehrpersonen begleitet.
-3
 Eine verspätete Abgabe kann zu einer Reduktion der erreichten Note der
-schriftlichen Arbeit von bis zu 3 Notenpunkten führen. Schülerinnen und Schü ler, die ihre Selbständige Arbeit wegen Krankheit, Unfall oder anderen zwingenden Gründen nicht fristgerecht einreichen können, melden dies unverzüglich der Prüfungsleitung. Diese entscheidet über begründete Ausnahmen und
+schriftlichen Arbeit von bis zu 3 Notenpunkten führen. Schülerinnen und Schüler, die ihre Selbständige Arbeit wegen Krankheit, Unfall oder anderen zwingenden Gründen nicht fristgerecht einreichen können, melden dies unverzüglich der Prüfungsleitung. Diese entscheidet über begründete Ausnahmen und
 legt den Termin einer späteren Abgabe fest.
 3bis
 Die Nichtabgabe der Selbstständigen Arbeit oder das Nichterscheinen an
@@ -315,7 +310,7 @@ der mündlichen Präsentation führen zur Remotion am Ende des 2. Schuljahres. *
 4
 Die Schulleitungskonferenz erlässt die Ausführungsbestimmungen zu den
 Selbständigen Arbeiten.
-2
+3
 
 § 9
 Prüfungsinhalte
@@ -345,6 +340,11 @@ Die Fachschaftsdelegierten reichen den Entwurf ihrer Fachschaft mit Lösungen bz
 1
 Die Ressortgruppen stellen für die schriftlichen Prüfungen ein einheitliches
 Prüfungsniveau und -verfahren gemäss den kantonalen Vorgaben sicher.
+2
+Sie prüfen insbesondere, ob:
+a.
+die Prüfungsentwürfe mit den Vorgaben des kantonalen Lehrplans und
+den Rahmenvorgaben für die schriftlichen Abschlussprüfungen übereinstimmen;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -354,11 +354,8 @@ GS 36.0457
 
 643.31
 
-Sie prüfen insbesondere, ob:
-a.
-die Prüfungsentwürfe mit den Vorgaben des kantonalen Lehrplans und
-den Rahmenvorgaben für die schriftlichen Abschlussprüfungen übereinstimmen;
 b.
+
 sich der Schwierigkeitsgrad der verschiedenen Prüfungen in einem vergleichbaren Rahmen bewegt;
 c.
 angemessene Lösungen bzw. Bewertungskriterien formuliert wurden.
@@ -367,8 +364,6 @@ Die Ressortleitenden genehmigen die Prüfungen oder weisen sie zur Überarbeitun
 4
 Sie informieren die Prüfungsleitung direkt über die Validierung und stellen ihr
 die definitiven Prüfungsaufgaben zu.
-2
-
 § 12
 
 Hilfsmittel, Information an den schriftlichen und gestalterischen Prüfungen
@@ -403,6 +398,12 @@ Mündliche Prüfungen
 1
 Die mündlichen Prüfungen finden in Gruppen von höchstens 4 Kandidaten
 und Kandidatinnen oder einzeln statt.
+2
+Die Wahl der Prüfungsinhalte ist der Examinatorin oder dem Examinator freigestellt. *
+3
+Der Experte oder die Expertin führt ein Protokoll.
+4
+Die erbrachten Leistungen werden nach jeder Prüfungsgruppe beurteilt.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -411,17 +412,11 @@ GS 36.0457
 
 643.31
 
-Die Wahl der Prüfungsinhalte ist dem Examinator oder der Examinatorin unter Beachtung von § 10 freigestellt.
-3
-Der Experte oder die Expertin führt ein Protokoll.
-4
-Die erbrachten Leistungen werden nach jeder Prüfungsgruppe beurteilt.
-5
 Der Examinator oder die Examinatorin beurteilt zusammen mit dem Experten
 oder der Expertin die Prüfung und macht den Vorschlag für die gemeinsam
 festzusetzende Prüfungsnote. Bei Meinungsverschiedenheiten entscheidet die
 Prüfungsleitung.
-2
+5
 
 § 15
 Prüfungsnoten
@@ -437,12 +432,8 @@ Berechnung der Abschlussnoten
 In jedem der in § 8 erwähnten Fächer wird ein arithmetischer Mittelwert berechnet. Dabei werden folgende Noten berücksichtigt:
 a. * …
 b. * in Fächern mit nur 1 Prüfung die Note im letzten Zeugnis sowie die Prüfungsnote;
-*
-c.
-in Fächern mit 2 Prüfungen die doppelt gewichtete Note im letzten Zeugnis sowie die beiden Prüfungsnoten;
-*
-d.
-...
+c. * in Fächern mit 2 Prüfungen die doppelt gewichtete Note im letzten Zeugnis sowie die beiden Prüfungsnoten;
+d. * ...
 1bis
 In nicht geprüften Fächern zählt die Note des letzten Zeugnisses. *
 2
@@ -460,7 +451,12 @@ Die Summe aller Abweichungen der Fachmittelschul-Ausweisnoten von der
 Note 4 nach oben und nach unten sowie die Anzahl ungenügender Noten werden festgestellt. *
 3
 Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 20 der Fachmittelschul-Ausweis erteilt werden darf oder ob er verweigert werden muss. *
-
+§ 18
+Schweigepflicht
+1
+Die Noten der Prüfungen dürfen den Kandidaten und Kandidatinnen erst nach
+der Erwahrung der Prüfungsergebnisse durch die Prüfungsleitung mitgeteilt
+werden. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -469,16 +465,11 @@ GS 36.0457
 
 9
 
-§ 18
-Schweigepflicht
-1
-Die Noten der Prüfungen dürfen den Kandidaten und Kandidatinnen erst nach
-der Erwahrung der Prüfungsergebnisse durch die Prüfungsleitung mitgeteilt
-werden. *
-2
 Über die Aufgabenstellung darf vor den Prüfungen und über die Bewertung
 der einzelnen Prüfungen darf vor der Erwahrung der Prüfungsergebnisse durch
 die Prüfungsleitung keine Auskunft erteilt werden. *
+2
+
 § 19 *
 
 …
@@ -512,15 +503,6 @@ Nicht massgebliche Fächer
 In den bis zum Ende des Unterrichts besuchten Freifächern wird die Erfahrungsnote oder der Vermerk «besucht» im Abschlusszeugnis eingetragen.
 2
 …*
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-10
-
-643.31
-
 § 24
 Fachmittelschul-Ausweis
 1
@@ -530,12 +512,25 @@ die Hauptaufschrift: Kanton Basel-Landschaft; als Untertitel «Fachmittelschul-A
 Fachmittelschul-Ausweis»;
 b.
 die Bezeichnung der Schule, die ihn ausstellt;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+10
+
+643.31
+
 c.
+
 den Namen, Vornamen, Bürgerort (für Ausländer und Ausländerinnen:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
-d. * die Angabe der Zeit, während welcher die Fachmittelschule regelmässig
+*
+d.
+die Angabe der Zeit, während welcher die Fachmittelschule regelmässig
 besucht wurde, mit Datum des Ein- und Austritts;
-dbis. * die Bezeichnung des Berufsfelds;
+bis *
+d . die Bezeichnung des Berufsfelds;
 e.
 die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
 f.
@@ -546,6 +541,13 @@ h.
 die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
 der Bildungs-, Kultur- und Sportdirektion sowie
 i. * den Ort der Fachmittelschule und das Datum.
+§ 24a * Rechtsmittel
+1
+Gegen einzelne Prüfungsresultate, die Beurteilung der selbständigen Arbeit
+oder gegen das Nichtbestehen der Abschlussprüfung der Fachmittelschule
+kann innert 10 Tagen seit Eröffnung des Entscheids über das Bestehen der
+Abschlussprüfung der Fachmittelschule beim Schulrat schriftlich und begründet
+Beschwerde erhoben werden.
 
 2 Fachmaturitätszeugnis
 
@@ -553,7 +555,7 @@ i. * den Ort der Fachmittelschule und das Datum.
 § 25
 Zweck
 1
-Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Gestaltung und Kunst sowie Musik über die Reife aus, die der Besuch einer dem Berufsfeld entspre chenden Fachhochschule erfordert. Die Schülerinnen und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich
+Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Gestaltung und Kunst sowie Musik über die Reife aus, die der Besuch einer dem Berufsfeld entsprechenden Fachhochschule erfordert. Die Schülerinnen und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich
 über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus. *
 
 * Änderungstabellen am Schluss des Erlasses
@@ -604,6 +606,12 @@ i.
 die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
 der Bildungs-, Kultur- und Sportdirektion sowie
 k. * den Ort der Fachmittelschule und das Datum.
+§ 27a * Rechtsmittel
+1
+Gegen einzelne Prüfungsresultate, die Beurteilung der Fachmaturitätsarbeit,
+sofern diese nicht ein Zulassungskriterium zu den Fachmaturitätsprüfungen ist,
+oder gegen das Nichtbestehen der Fachmaturität kann innert 10 Tagen seit Eröffnung des Entscheids über das Bestehen der Fachmaturität beim Schulrat
+schriftlich und begründet Beschwerde erhoben werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -666,8 +674,8 @@ a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
 die Fachmaturitätsarbeit in einer von der SLK festgelegten Frist. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden;
 b. * Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur
 Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen
-die Fachmaturitätsarbeit und besuchen die Fachmaturitätsprüfungen im
-folgenden Schuljahr.
+die Fachmaturitätsarbeit und das dazugehörige Praktikum im folgenden
+Schuljahr.
 6
 Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
 7
@@ -738,7 +746,7 @@ Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
 7
 Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
 § 35
-Prüfungsleitung und -aufsicht
+Prüfungsleitung *
 1
 Die Prüfungsleitung obliegt der Schulleitung der durchführenden Schule.
 2
@@ -746,6 +754,8 @@ Die Examinatorinnen und Examinatoren der Prüfungen sind die Lehrerinnen
 und Lehrer, welche den abschliessenden Unterricht erteilt haben.
 3
 Die Prüfungsleitung bestimmt für alle Prüfungsfächer Expertinnen und Experten.
+4
+…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -753,9 +763,6 @@ GS 36.0457
 15
 
 643.31
-
-Der Schulrat der jeweiligen Schule, die einen Fachmaturitätskurs führt, beaufsichtigt die Prüfungen.
-4
 
 § 36
 Zulassung zur Prüfung
@@ -812,6 +819,7 @@ Geistes- und Sozialwissenschaften, bestehend aus den Fächern Geschichte und Geo
 3
 Schülerinnen und Schüler, welche in Französisch ein internationales Sprachzertifikat auf der Stufe B2 nach GER (Gemeinsamer Europäischer Referenzrahmen) erworben haben, können sich dieses anrechnen lassen. Die Umrechnung basiert auf dem Schlüssel des Staatssekretariats für Bildung, Forschung
 und Innovation (SBFI) für die Berufsmatur. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -966,7 +974,7 @@ oder des Schülers verzichtet werden.
 § 50 *
 Nichterteilung des Fachmaturitätszeugnisses
 1
-Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis schriftlich mit.
+Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis schriftlich mittels Verfügung mit. *
 
 3 Schlussbestimmungen
 § 51
@@ -976,7 +984,7 @@ Die Verordnung vom 11. Mai 20043) über die Abschlussprüfungen der Fachmaturit�
 § 51a * Übergangsbestimmung zur Änderung vom 17. Mai 2011
 1
 Für die Abschlussprüfungen des Schuljahres 2011/2012 gelten die
-§§ 7, 8, 10, 16, 20 und 24 in der Fassung vom 18. Dezember 2007 4).
+§§ 7, 8, 10, 16, 20 und 24 in der Fassung vom 18. Dezember 20074).
 2
 Für Schülerinnen und Schüler, welche die Abschlussprüfung am Ende des
 Schuljahres 2011/2012 nicht bestehen, gelten die Bestimmungen dieser Verordnung gemäss der Änderung vom 17. Mai 20115).
@@ -1013,8 +1021,8 @@ GS 36.0457
 
 20
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1058,7 +1066,7 @@ GS 37.533
 
 01.08.2011
 
-§ 5 Abs. 3, lit. b.
+§ 5 Abs. 3, Bst. b.
 
 geändert
 
@@ -1068,7 +1076,7 @@ GS 37.533
 
 01.08.2011
 
-§ 7 Abs. 1, lit. g.
+§ 7 Abs. 1, Bst. g.
 
 geändert
 
@@ -1078,7 +1086,7 @@ GS 37.533
 
 01.08.2011
 
-§ 7 Abs. 1, lit. h.
+§ 7 Abs. 1, Bst. h.
 
 geändert
 
@@ -1088,7 +1096,7 @@ GS 37.533
 
 01.08.2011
 
-§ 7 Abs. 1, lit. i.
+§ 7 Abs. 1, Bst. i.
 
 geändert
 
@@ -1098,7 +1106,7 @@ GS 37.533
 
 01.08.2011
 
-§ 7 Abs. 1, lit. j.
+§ 7 Abs. 1, Bst. j.
 
 geändert
 
@@ -1108,7 +1116,7 @@ GS 37.533
 
 01.08.2011
 
-§ 7 Abs. 1, lit. k.
+§ 7 Abs. 1, Bst. k.
 
 geändert
 
@@ -1118,7 +1126,7 @@ GS 37.533
 
 01.08.2011
 
-§ 7 Abs. 1, lit. l.
+§ 7 Abs. 1, Bst. l.
 
 eingefügt
 
@@ -1138,7 +1146,7 @@ GS 37.533
 
 01.08.2011
 
-§ 8 Abs. 1, lit. h.
+§ 8 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -1148,7 +1156,7 @@ GS 37.533
 
 01.08.2011
 
-§ 8 Abs. 1, lit. i.
+§ 8 Abs. 1, Bst. i.
 
 aufgehoben
 
@@ -1158,7 +1166,7 @@ GS 37.533
 
 01.08.2011
 
-§ 8 Abs. 1, lit. k.
+§ 8 Abs. 1, Bst. k.
 
 aufgehoben
 
@@ -1228,7 +1236,7 @@ GS 37.533
 
 01.08.2011
 
-§ 16 Abs. 1, lit. d.
+§ 16 Abs. 1, Bst. d.
 
 aufgehoben
 
@@ -1258,7 +1266,7 @@ GS 37.533
 
 01.08.2011
 
-§ 24 Abs. 1, lit. d.
+§ 24 Abs. 1, Bst. d.
 
 geändert
 
@@ -1268,7 +1276,7 @@ GS 37.533
 
 01.08.2011
 
-§ 24 Abs. 1, lit. i.
+§ 24 Abs. 1, Bst. i.
 
 geändert
 
@@ -1278,7 +1286,7 @@ GS 37.533
 
 01.08.2011
 
-§ 27 Abs. 1, lit. k.
+§ 27 Abs. 1, Bst. k.
 
 geändert
 
@@ -1328,7 +1336,7 @@ GS 38.304
 
 01.08.2013
 
-§ 39 Abs. 1, lit. b.
+§ 39 Abs. 1, Bst. b.
 
 geändert
 
@@ -1338,7 +1346,7 @@ GS 38.304
 
 01.08.2013
 
-§ 39 Abs. 1, lit. c.
+§ 39 Abs. 1, Bst. c.
 
 geändert
 
@@ -1348,7 +1356,7 @@ GS 38.304
 
 01.08.2013
 
-§ 39 Abs. 1, lit. d.
+§ 39 Abs. 1, Bst. d.
 
 geändert
 
@@ -1411,7 +1419,7 @@ GS 36.0457
 643.31
 
 21
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1435,7 +1443,7 @@ GS 2017.018
 
 01.08.2017
 
-§ 5 Abs. 3, lit. c.
+§ 5 Abs. 3, Bst. c.
 
 aufgehoben
 
@@ -1475,7 +1483,7 @@ GS 2017.018
 
 01.08.2017
 
-§ 8 Abs. 6, lit. b.
+§ 8 Abs. 6, Bst. b.
 
 aufgehoben
 
@@ -1575,7 +1583,7 @@ GS 2017.018
 
 01.01.2017
 
-§ 16 Abs. 1, lit. a.
+§ 16 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -1585,7 +1593,7 @@ GS 2017.018
 
 01.01.2017
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 geändert
 
@@ -1595,7 +1603,7 @@ GS 2017.018
 
 01.01.2017
 
-§ 16 Abs. 1, lit. c.
+§ 16 Abs. 1, Bst. c.
 
 geändert
 
@@ -1715,7 +1723,7 @@ GS 2017.018
 
 01.08.2017
 
-§ 29 Abs. 5, lit. a.
+§ 29 Abs. 5, Bst. a.
 
 eingefügt
 
@@ -1725,7 +1733,7 @@ GS 2017.018
 
 01.08.2017
 
-§ 29 Abs. 5, lit. b.
+§ 29 Abs. 5, Bst. b.
 
 eingefügt
 
@@ -1785,7 +1793,7 @@ GS 2017.018
 
 01.08.2017
 
-§ 34 Abs. 5, lit. a.
+§ 34 Abs. 5, Bst. a.
 
 eingefügt
 
@@ -1795,7 +1803,7 @@ GS 2017.018
 
 01.08.2017
 
-§ 34 Abs. 5, lit. b.
+§ 34 Abs. 5, Bst. b.
 
 eingefügt
 
@@ -1825,7 +1833,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 geändert
 
@@ -1838,7 +1846,7 @@ GS 36.0457
 643.31
 
 22
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1852,7 +1860,7 @@ Publiziert mit
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 1.
+§ 7 Abs. 1, Bst. a., 1.
 
 eingefügt
 
@@ -1862,7 +1870,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 2.
+§ 7 Abs. 1, Bst. a., 2.
 
 eingefügt
 
@@ -1872,7 +1880,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 3.
+§ 7 Abs. 1, Bst. a., 3.
 
 eingefügt
 
@@ -1882,7 +1890,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 4.
+§ 7 Abs. 1, Bst. a., 4.
 
 eingefügt
 
@@ -1892,7 +1900,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 5.
+§ 7 Abs. 1, Bst. a., 5.
 
 eingefügt
 
@@ -1902,7 +1910,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 6.
+§ 7 Abs. 1, Bst. a., 6.
 
 eingefügt
 
@@ -1912,7 +1920,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 7.
+§ 7 Abs. 1, Bst. a., 7.
 
 eingefügt
 
@@ -1922,7 +1930,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 8.
+§ 7 Abs. 1, Bst. a., 8.
 
 eingefügt
 
@@ -1932,7 +1940,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. a., 9.
+§ 7 Abs. 1, Bst. a., 9.
 
 eingefügt
 
@@ -1942,7 +1950,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 geändert
 
@@ -1952,7 +1960,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. b., 1.
+§ 7 Abs. 1, Bst. b., 1.
 
 eingefügt
 
@@ -1962,7 +1970,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. b., 2.
+§ 7 Abs. 1, Bst. b., 2.
 
 eingefügt
 
@@ -1972,7 +1980,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. b., 3.
+§ 7 Abs. 1, Bst. b., 3.
 
 eingefügt
 
@@ -1982,7 +1990,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. b., 4.
+§ 7 Abs. 1, Bst. b., 4.
 
 eingefügt
 
@@ -1992,7 +2000,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. b., 5.
+§ 7 Abs. 1, Bst. b., 5.
 
 eingefügt
 
@@ -2002,7 +2010,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. c.
+§ 7 Abs. 1, Bst. c.
 
 geändert
 
@@ -2012,7 +2020,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. c., 1.
+§ 7 Abs. 1, Bst. c., 1.
 
 eingefügt
 
@@ -2022,7 +2030,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. c., 2.
+§ 7 Abs. 1, Bst. c., 2.
 
 eingefügt
 
@@ -2032,7 +2040,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. c., 3.
+§ 7 Abs. 1, Bst. c., 3.
 
 eingefügt
 
@@ -2042,7 +2050,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. c., 4.
+§ 7 Abs. 1, Bst. c., 4.
 
 eingefügt
 
@@ -2052,7 +2060,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. c., 5.
+§ 7 Abs. 1, Bst. c., 5.
 
 eingefügt
 
@@ -2062,7 +2070,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. d.
+§ 7 Abs. 1, Bst. d.
 
 geändert
 
@@ -2072,7 +2080,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. d., 1.
+§ 7 Abs. 1, Bst. d., 1.
 
 eingefügt
 
@@ -2082,7 +2090,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. d., 2.
+§ 7 Abs. 1, Bst. d., 2.
 
 eingefügt
 
@@ -2092,7 +2100,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. d., 3.
+§ 7 Abs. 1, Bst. d., 3.
 
 eingefügt
 
@@ -2102,7 +2110,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. d., 4.
+§ 7 Abs. 1, Bst. d., 4.
 
 eingefügt
 
@@ -2112,7 +2120,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. d., 5.
+§ 7 Abs. 1, Bst. d., 5.
 
 eingefügt
 
@@ -2122,7 +2130,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. e.
+§ 7 Abs. 1, Bst. e.
 
 geändert
 
@@ -2132,7 +2140,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. e., 1.
+§ 7 Abs. 1, Bst. e., 1.
 
 eingefügt
 
@@ -2142,7 +2150,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. e., 2.
+§ 7 Abs. 1, Bst. e., 2.
 
 eingefügt
 
@@ -2152,7 +2160,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. e., 3.
+§ 7 Abs. 1, Bst. e., 3.
 
 eingefügt
 
@@ -2162,7 +2170,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. e., 4.
+§ 7 Abs. 1, Bst. e., 4.
 
 eingefügt
 
@@ -2172,7 +2180,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. e., 5.
+§ 7 Abs. 1, Bst. e., 5.
 
 eingefügt
 
@@ -2182,7 +2190,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. f.
+§ 7 Abs. 1, Bst. f.
 
 geändert
 
@@ -2192,7 +2200,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. f., 1.
+§ 7 Abs. 1, Bst. f., 1.
 
 eingefügt
 
@@ -2202,7 +2210,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. f., 2.
+§ 7 Abs. 1, Bst. f., 2.
 
 eingefügt
 
@@ -2212,7 +2220,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. f., 3.
+§ 7 Abs. 1, Bst. f., 3.
 
 eingefügt
 
@@ -2222,7 +2230,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. f., 4.
+§ 7 Abs. 1, Bst. f., 4.
 
 eingefügt
 
@@ -2232,7 +2240,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. f., 5.
+§ 7 Abs. 1, Bst. f., 5.
 
 eingefügt
 
@@ -2242,7 +2250,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. g.
+§ 7 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -2252,7 +2260,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. h.
+§ 7 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -2265,7 +2273,7 @@ GS 36.0457
 643.31
 
 23
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2279,7 +2287,7 @@ Publiziert mit
 
 01.08.2021
 
-§ 7 Abs. 1, lit. i.
+§ 7 Abs. 1, Bst. i.
 
 aufgehoben
 
@@ -2289,7 +2297,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. j.
+§ 7 Abs. 1, Bst. j.
 
 aufgehoben
 
@@ -2299,7 +2307,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. k.
+§ 7 Abs. 1, Bst. k.
 
 aufgehoben
 
@@ -2309,7 +2317,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 7 Abs. 1, lit. l.
+§ 7 Abs. 1, Bst. l.
 
 aufgehoben
 
@@ -2329,7 +2337,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. d.
+§ 8 Abs. 1, Bst. d.
 
 aufgehoben
 
@@ -2339,7 +2347,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. e.
+§ 8 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -2349,7 +2357,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. f.
+§ 8 Abs. 1, Bst. f.
 
 aufgehoben
 
@@ -2359,7 +2367,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. g.
+§ 8 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -2369,7 +2377,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. h.
+§ 8 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -2379,7 +2387,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. i.
+§ 8 Abs. 1, Bst. i.
 
 aufgehoben
 
@@ -2389,7 +2397,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. j.
+§ 8 Abs. 1, Bst. j.
 
 aufgehoben
 
@@ -2399,7 +2407,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 1, lit. k.
+§ 8 Abs. 1, Bst. k.
 
 aufgehoben
 
@@ -2419,7 +2427,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 2, lit. a.
+§ 8 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -2429,7 +2437,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 2, lit. b.
+§ 8 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -2439,7 +2447,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 2, lit. c.
+§ 8 Abs. 2, Bst. c.
 
 eingefügt
 
@@ -2449,7 +2457,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 2, lit. d.
+§ 8 Abs. 2, Bst. d.
 
 eingefügt
 
@@ -2459,7 +2467,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 2, lit. e.
+§ 8 Abs. 2, Bst. e.
 
 eingefügt
 
@@ -2489,7 +2497,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 4, lit. a.
+§ 8 Abs. 4, Bst. a.
 
 aufgehoben
 
@@ -2499,7 +2507,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 4, lit. b.
+§ 8 Abs. 4, Bst. b.
 
 aufgehoben
 
@@ -2519,7 +2527,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. a.
+§ 8 Abs. 5, Bst. a.
 
 geändert
 
@@ -2529,7 +2537,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. a., 1.
+§ 8 Abs. 5, Bst. a., 1.
 
 geändert
 
@@ -2539,7 +2547,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. a., 2.
+§ 8 Abs. 5, Bst. a., 2.
 
 geändert
 
@@ -2549,7 +2557,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. b.
+§ 8 Abs. 5, Bst. b.
 
 geändert
 
@@ -2559,7 +2567,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. b., 1.
+§ 8 Abs. 5, Bst. b., 1.
 
 geändert
 
@@ -2569,7 +2577,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. b., 2.
+§ 8 Abs. 5, Bst. b., 2.
 
 aufgehoben
 
@@ -2579,7 +2587,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. c.
+§ 8 Abs. 5, Bst. c.
 
 geändert
 
@@ -2589,7 +2597,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. c., 2.
+§ 8 Abs. 5, Bst. c., 2.
 
 geändert
 
@@ -2599,7 +2607,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. c., 3.
+§ 8 Abs. 5, Bst. c., 3.
 
 aufgehoben
 
@@ -2609,7 +2617,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. c., 4.
+§ 8 Abs. 5, Bst. c., 4.
 
 aufgehoben
 
@@ -2619,7 +2627,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. d.
+§ 8 Abs. 5, Bst. d.
 
 geändert
 
@@ -2629,7 +2637,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. d., 1.
+§ 8 Abs. 5, Bst. d., 1.
 
 geändert
 
@@ -2639,7 +2647,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. d., 2.
+§ 8 Abs. 5, Bst. d., 2.
 
 aufgehoben
 
@@ -2649,7 +2657,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 8 Abs. 5, lit. e.
+§ 8 Abs. 5, Bst. e.
 
 eingefügt
 
@@ -2692,7 +2700,7 @@ GS 36.0457
 643.31
 
 24
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2716,7 +2724,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 geändert
 
@@ -2726,7 +2734,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 20 Abs. 1, lit. b.
+§ 20 Abs. 1, Bst. b.
 
 geändert
 
@@ -2736,7 +2744,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 20 Abs. 1, lit. c.
+§ 20 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -2746,7 +2754,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 24 Abs. 1, lit. dbis.
+§ 24 Abs. 1, Bst. dbis.
 
 eingefügt
 
@@ -2786,7 +2794,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 27 Abs. 1, lit. cbis.
+§ 27 Abs. 1, Bst. cbis.
 
 eingefügt
 
@@ -2796,7 +2804,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 27 Abs. 1, lit. g.
+§ 27 Abs. 1, Bst. g.
 
 geändert
 
@@ -2836,7 +2844,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 28 Abs. 1, lit. a.
+§ 28 Abs. 1, Bst. a.
 
 geändert
 
@@ -2846,7 +2854,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 28 Abs. 1, lit. b.
+§ 28 Abs. 1, Bst. b.
 
 geändert
 
@@ -2856,7 +2864,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 28 Abs. 1, lit. c.
+§ 28 Abs. 1, Bst. c.
 
 geändert
 
@@ -2866,7 +2874,7 @@ GS 2021.064
 
 01.08.2021
 
-§ 28 Abs. 1, lit. d.
+§ 28 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -2952,6 +2960,106 @@ eingefügt
 
 GS 2022.069
 
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 3
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§5
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 14 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 24a
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 27a
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29 Abs. 5, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 35
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 35 Abs. 4
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 50 Abs. 1
+
+geändert
+
+GS 2024.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -2960,10 +3068,10 @@ GS 36.0457
 
 25
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3021,7 +3129,37 @@ totalrevidiert
 
 GS 37.533
 
-§ 5 Abs. 3, lit. b.
+§ 4 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 4 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§5
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 5 Abs. 3, Bst. b.
 
 17.05.2011
 
@@ -3031,7 +3169,7 @@ geändert
 
 GS 37.533
 
-§ 5 Abs. 3, lit. c.
+§ 5 Abs. 3, Bst. c.
 
 14.03.2017
 
@@ -3081,7 +3219,7 @@ geändert
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 29.06.2021
 
@@ -3091,7 +3229,7 @@ geändert
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 1.
+§ 7 Abs. 1, Bst. a., 1.
 
 29.06.2021
 
@@ -3101,7 +3239,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 2.
+§ 7 Abs. 1, Bst. a., 2.
 
 29.06.2021
 
@@ -3111,7 +3249,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 3.
+§ 7 Abs. 1, Bst. a., 3.
 
 29.06.2021
 
@@ -3121,7 +3259,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 4.
+§ 7 Abs. 1, Bst. a., 4.
 
 29.06.2021
 
@@ -3131,7 +3269,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 5.
+§ 7 Abs. 1, Bst. a., 5.
 
 29.06.2021
 
@@ -3141,7 +3279,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 6.
+§ 7 Abs. 1, Bst. a., 6.
 
 29.06.2021
 
@@ -3151,7 +3289,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 7.
+§ 7 Abs. 1, Bst. a., 7.
 
 29.06.2021
 
@@ -3161,7 +3299,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 8.
+§ 7 Abs. 1, Bst. a., 8.
 
 29.06.2021
 
@@ -3171,7 +3309,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. a., 9.
+§ 7 Abs. 1, Bst. a., 9.
 
 29.06.2021
 
@@ -3181,7 +3319,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 29.06.2021
 
@@ -3191,7 +3329,7 @@ geändert
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. b., 1.
+§ 7 Abs. 1, Bst. b., 1.
 
 29.06.2021
 
@@ -3201,7 +3339,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. b., 2.
+§ 7 Abs. 1, Bst. b., 2.
 
 29.06.2021
 
@@ -3211,7 +3349,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. b., 3.
+§ 7 Abs. 1, Bst. b., 3.
 
 29.06.2021
 
@@ -3221,7 +3359,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. b., 4.
+§ 7 Abs. 1, Bst. b., 4.
 
 29.06.2021
 
@@ -3231,7 +3369,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. b., 5.
+§ 7 Abs. 1, Bst. b., 5.
 
 29.06.2021
 
@@ -3241,7 +3379,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. c.
+§ 7 Abs. 1, Bst. c.
 
 29.06.2021
 
@@ -3251,7 +3389,7 @@ geändert
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. c., 1.
+§ 7 Abs. 1, Bst. c., 1.
 
 29.06.2021
 
@@ -3261,7 +3399,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. c., 2.
+§ 7 Abs. 1, Bst. c., 2.
 
 29.06.2021
 
@@ -3271,7 +3409,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. c., 3.
+§ 7 Abs. 1, Bst. c., 3.
 
 29.06.2021
 
@@ -3281,7 +3419,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. c., 4.
+§ 7 Abs. 1, Bst. c., 4.
 
 29.06.2021
 
@@ -3291,7 +3429,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. c., 5.
+§ 7 Abs. 1, Bst. c., 5.
 
 29.06.2021
 
@@ -3301,7 +3439,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. d.
+§ 7 Abs. 1, Bst. d.
 
 29.06.2021
 
@@ -3311,37 +3449,7 @@ geändert
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. d., 1.
-
-29.06.2021
-
-01.08.2021
-
-eingefügt
-
-GS 2021.064
-
-§ 7 Abs. 1, lit. d., 2.
-
-29.06.2021
-
-01.08.2021
-
-eingefügt
-
-GS 2021.064
-
-§ 7 Abs. 1, lit. d., 3.
-
-29.06.2021
-
-01.08.2021
-
-eingefügt
-
-GS 2021.064
-
-§ 7 Abs. 1, lit. d., 4.
+§ 7 Abs. 1, Bst. d., 1.
 
 29.06.2021
 
@@ -3360,7 +3468,7 @@ GS 36.0457
 26
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3368,7 +3476,7 @@ Wirkung
 
 Publiziert mit
 
-§ 7 Abs. 1, lit. d., 5.
+§ 7 Abs. 1, Bst. d., 2.
 
 29.06.2021
 
@@ -3378,7 +3486,37 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. e.
+§ 7 Abs. 1, Bst. d., 3.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, Bst. d., 4.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, Bst. d., 5.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, Bst. e.
 
 29.06.2021
 
@@ -3388,7 +3526,7 @@ geändert
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. e., 1.
+§ 7 Abs. 1, Bst. e., 1.
 
 29.06.2021
 
@@ -3398,7 +3536,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. e., 2.
+§ 7 Abs. 1, Bst. e., 2.
 
 29.06.2021
 
@@ -3408,7 +3546,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. e., 3.
+§ 7 Abs. 1, Bst. e., 3.
 
 29.06.2021
 
@@ -3418,7 +3556,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. e., 4.
+§ 7 Abs. 1, Bst. e., 4.
 
 29.06.2021
 
@@ -3428,7 +3566,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. e., 5.
+§ 7 Abs. 1, Bst. e., 5.
 
 29.06.2021
 
@@ -3438,7 +3576,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. f.
+§ 7 Abs. 1, Bst. f.
 
 29.06.2021
 
@@ -3448,7 +3586,7 @@ geändert
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. f., 1.
+§ 7 Abs. 1, Bst. f., 1.
 
 29.06.2021
 
@@ -3458,7 +3596,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. f., 2.
+§ 7 Abs. 1, Bst. f., 2.
 
 29.06.2021
 
@@ -3468,7 +3606,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. f., 3.
+§ 7 Abs. 1, Bst. f., 3.
 
 29.06.2021
 
@@ -3478,7 +3616,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. f., 4.
+§ 7 Abs. 1, Bst. f., 4.
 
 29.06.2021
 
@@ -3488,7 +3626,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. f., 5.
+§ 7 Abs. 1, Bst. f., 5.
 
 29.06.2021
 
@@ -3498,7 +3636,7 @@ eingefügt
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. g.
+§ 7 Abs. 1, Bst. g.
 
 17.05.2011
 
@@ -3508,7 +3646,7 @@ geändert
 
 GS 37.533
 
-§ 7 Abs. 1, lit. g.
+§ 7 Abs. 1, Bst. g.
 
 29.06.2021
 
@@ -3518,7 +3656,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. h.
+§ 7 Abs. 1, Bst. h.
 
 17.05.2011
 
@@ -3528,7 +3666,7 @@ geändert
 
 GS 37.533
 
-§ 7 Abs. 1, lit. h.
+§ 7 Abs. 1, Bst. h.
 
 29.06.2021
 
@@ -3538,7 +3676,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. i.
+§ 7 Abs. 1, Bst. i.
 
 17.05.2011
 
@@ -3548,7 +3686,7 @@ geändert
 
 GS 37.533
 
-§ 7 Abs. 1, lit. i.
+§ 7 Abs. 1, Bst. i.
 
 29.06.2021
 
@@ -3558,7 +3696,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. j.
+§ 7 Abs. 1, Bst. j.
 
 17.05.2011
 
@@ -3568,7 +3706,7 @@ geändert
 
 GS 37.533
 
-§ 7 Abs. 1, lit. j.
+§ 7 Abs. 1, Bst. j.
 
 29.06.2021
 
@@ -3578,7 +3716,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. k.
+§ 7 Abs. 1, Bst. k.
 
 17.05.2011
 
@@ -3588,7 +3726,7 @@ geändert
 
 GS 37.533
 
-§ 7 Abs. 1, lit. k.
+§ 7 Abs. 1, Bst. k.
 
 29.06.2021
 
@@ -3598,7 +3736,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 7 Abs. 1, lit. l.
+§ 7 Abs. 1, Bst. l.
 
 17.05.2011
 
@@ -3608,7 +3746,7 @@ eingefügt
 
 GS 37.533
 
-§ 7 Abs. 1, lit. l.
+§ 7 Abs. 1, Bst. l.
 
 29.06.2021
 
@@ -3638,7 +3776,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. d.
+§ 8 Abs. 1, Bst. d.
 
 29.06.2021
 
@@ -3648,7 +3786,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. e.
+§ 8 Abs. 1, Bst. e.
 
 29.06.2021
 
@@ -3658,7 +3796,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. f.
+§ 8 Abs. 1, Bst. f.
 
 29.06.2021
 
@@ -3668,7 +3806,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. g.
+§ 8 Abs. 1, Bst. g.
 
 29.06.2021
 
@@ -3678,7 +3816,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. h.
+§ 8 Abs. 1, Bst. h.
 
 17.05.2011
 
@@ -3688,7 +3826,7 @@ aufgehoben
 
 GS 37.533
 
-§ 8 Abs. 1, lit. h.
+§ 8 Abs. 1, Bst. h.
 
 29.06.2021
 
@@ -3698,7 +3836,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. i.
+§ 8 Abs. 1, Bst. i.
 
 17.05.2011
 
@@ -3708,7 +3846,7 @@ aufgehoben
 
 GS 37.533
 
-§ 8 Abs. 1, lit. i.
+§ 8 Abs. 1, Bst. i.
 
 29.06.2021
 
@@ -3718,7 +3856,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. j.
+§ 8 Abs. 1, Bst. j.
 
 29.06.2021
 
@@ -3728,7 +3866,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 1, lit. k.
+§ 8 Abs. 1, Bst. k.
 
 17.05.2011
 
@@ -3738,43 +3876,13 @@ aufgehoben
 
 GS 37.533
 
-§ 8 Abs. 1, lit. k.
+§ 8 Abs. 1, Bst. k.
 
 29.06.2021
 
 01.08.2021
 
 aufgehoben
-
-GS 2021.064
-
-§ 8 Abs. 2
-
-17.05.2011
-
-01.08.2011
-
-geändert
-
-GS 37.533
-
-§ 8 Abs. 2
-
-29.06.2021
-
-01.08.2021
-
-geändert
-
-GS 2021.064
-
-§ 8 Abs. 2, lit. a.
-
-29.06.2021
-
-01.08.2021
-
-eingefügt
 
 GS 2021.064
 
@@ -3787,7 +3895,7 @@ GS 36.0457
 27
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3795,7 +3903,27 @@ Wirkung
 
 Publiziert mit
 
-§ 8 Abs. 2, lit. b.
+§ 8 Abs. 2
+
+17.05.2011
+
+01.08.2011
+
+geändert
+
+GS 37.533
+
+§ 8 Abs. 2
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 2, Bst. a.
 
 29.06.2021
 
@@ -3805,7 +3933,7 @@ eingefügt
 
 GS 2021.064
 
-§ 8 Abs. 2, lit. c.
+§ 8 Abs. 2, Bst. b.
 
 29.06.2021
 
@@ -3815,7 +3943,7 @@ eingefügt
 
 GS 2021.064
 
-§ 8 Abs. 2, lit. d.
+§ 8 Abs. 2, Bst. c.
 
 29.06.2021
 
@@ -3825,7 +3953,17 @@ eingefügt
 
 GS 2021.064
 
-§ 8 Abs. 2, lit. e.
+§ 8 Abs. 2, Bst. d.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 8 Abs. 2, Bst. e.
 
 29.06.2021
 
@@ -3865,7 +4003,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 4, lit. a.
+§ 8 Abs. 4, Bst. a.
 
 29.06.2021
 
@@ -3875,7 +4013,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 4, lit. b.
+§ 8 Abs. 4, Bst. b.
 
 29.06.2021
 
@@ -3905,7 +4043,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. a.
+§ 8 Abs. 5, Bst. a.
 
 29.06.2021
 
@@ -3915,7 +4053,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. a., 1.
+§ 8 Abs. 5, Bst. a., 1.
 
 29.06.2021
 
@@ -3925,7 +4063,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. a., 2.
+§ 8 Abs. 5, Bst. a., 2.
 
 29.06.2021
 
@@ -3935,7 +4073,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. b.
+§ 8 Abs. 5, Bst. b.
 
 29.06.2021
 
@@ -3945,7 +4083,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. b., 1.
+§ 8 Abs. 5, Bst. b., 1.
 
 29.06.2021
 
@@ -3955,7 +4093,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. b., 2.
+§ 8 Abs. 5, Bst. b., 2.
 
 29.06.2021
 
@@ -3965,7 +4103,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. c.
+§ 8 Abs. 5, Bst. c.
 
 29.06.2021
 
@@ -3975,7 +4113,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. c., 2.
+§ 8 Abs. 5, Bst. c., 2.
 
 29.06.2021
 
@@ -3985,7 +4123,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. c., 3.
+§ 8 Abs. 5, Bst. c., 3.
 
 29.06.2021
 
@@ -3995,7 +4133,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. c., 4.
+§ 8 Abs. 5, Bst. c., 4.
 
 29.06.2021
 
@@ -4005,7 +4143,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. d.
+§ 8 Abs. 5, Bst. d.
 
 29.06.2021
 
@@ -4015,7 +4153,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. d., 1.
+§ 8 Abs. 5, Bst. d., 1.
 
 29.06.2021
 
@@ -4025,7 +4163,7 @@ geändert
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. d., 2.
+§ 8 Abs. 5, Bst. d., 2.
 
 29.06.2021
 
@@ -4035,7 +4173,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 5, lit. e.
+§ 8 Abs. 5, Bst. e.
 
 29.06.2021
 
@@ -4065,7 +4203,7 @@ aufgehoben
 
 GS 2021.064
 
-§ 8 Abs. 6, lit. b.
+§ 8 Abs. 6, Bst. b.
 
 14.03.2017
 
@@ -4175,6 +4313,23 @@ eingefügt
 
 GS 2017.018
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+28
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12 Abs. 3
 
 14.03.2017
@@ -4205,23 +4360,6 @@ eingefügt
 
 GS 2017.018
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-28
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 13 Abs. 4
 
 14.03.2017
@@ -4232,7 +4370,17 @@ eingefügt
 
 GS 2017.018
 
-§ 16 Abs. 1, lit. a.
+§ 14 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 16 Abs. 1, Bst. a.
 
 14.03.2017
 
@@ -4242,7 +4390,7 @@ aufgehoben
 
 GS 2017.018
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 14.03.2017
 
@@ -4252,7 +4400,7 @@ geändert
 
 GS 2017.018
 
-§ 16 Abs. 1, lit. c.
+§ 16 Abs. 1, Bst. c.
 
 14.03.2017
 
@@ -4262,7 +4410,7 @@ geändert
 
 GS 2017.018
 
-§ 16 Abs. 1, lit. d.
+§ 16 Abs. 1, Bst. d.
 
 17.05.2011
 
@@ -4362,7 +4510,7 @@ geändert
 
 GS 2021.064
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 29.06.2021
 
@@ -4372,7 +4520,7 @@ geändert
 
 GS 2021.064
 
-§ 20 Abs. 1, lit. b.
+§ 20 Abs. 1, Bst. b.
 
 29.06.2021
 
@@ -4382,7 +4530,7 @@ geändert
 
 GS 2021.064
 
-§ 20 Abs. 1, lit. c.
+§ 20 Abs. 1, Bst. c.
 
 29.06.2021
 
@@ -4432,7 +4580,7 @@ aufgehoben
 
 GS 2017.018
 
-§ 24 Abs. 1, lit. d.
+§ 24 Abs. 1, Bst. d.
 
 17.05.2011
 
@@ -4442,7 +4590,7 @@ geändert
 
 GS 37.533
 
-§ 24 Abs. 1, lit. dbis.
+§ 24 Abs. 1, Bst. dbis.
 
 29.06.2021
 
@@ -4452,7 +4600,7 @@ eingefügt
 
 GS 2021.064
 
-§ 24 Abs. 1, lit. i.
+§ 24 Abs. 1, Bst. i.
 
 17.05.2011
 
@@ -4461,6 +4609,16 @@ GS 2021.064
 geändert
 
 GS 37.533
+
+§ 24a
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 25 Abs. 1
 
@@ -4502,7 +4660,7 @@ aufgehoben
 
 GS 38.304
 
-§ 27 Abs. 1, lit. cbis.
+§ 27 Abs. 1, Bst. cbis.
 
 29.06.2021
 
@@ -4512,7 +4670,7 @@ eingefügt
 
 GS 2021.064
 
-§ 27 Abs. 1, lit. g.
+§ 27 Abs. 1, Bst. g.
 
 29.06.2021
 
@@ -4522,7 +4680,7 @@ geändert
 
 GS 2021.064
 
-§ 27 Abs. 1, lit. k.
+§ 27 Abs. 1, Bst. k.
 
 17.05.2011
 
@@ -4531,6 +4689,16 @@ GS 2021.064
 geändert
 
 GS 37.533
+
+§ 27a
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 Titel 2.2
 
@@ -4562,7 +4730,7 @@ geändert
 
 GS 2021.064
 
-§ 28 Abs. 1, lit. a.
+§ 28 Abs. 1, Bst. a.
 
 29.06.2021
 
@@ -4572,7 +4740,24 @@ geändert
 
 GS 2021.064
 
-§ 28 Abs. 1, lit. b.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+29
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 28 Abs. 1, Bst. b.
 
 29.06.2021
 
@@ -4582,7 +4767,7 @@ geändert
 
 GS 2021.064
 
-§ 28 Abs. 1, lit. c.
+§ 28 Abs. 1, Bst. c.
 
 29.06.2021
 
@@ -4592,7 +4777,7 @@ geändert
 
 GS 2021.064
 
-§ 28 Abs. 1, lit. d.
+§ 28 Abs. 1, Bst. d.
 
 29.06.2021
 
@@ -4632,23 +4817,6 @@ geändert
 
 GS 37.533
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-29
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 28 Abs. 4
 
 29.06.2021
@@ -4679,7 +4847,7 @@ geändert
 
 GS 2017.018
 
-§ 29 Abs. 5, lit. a.
+§ 29 Abs. 5, Bst. a.
 
 14.03.2017
 
@@ -4689,7 +4857,7 @@ eingefügt
 
 GS 2017.018
 
-§ 29 Abs. 5, lit. b.
+§ 29 Abs. 5, Bst. b.
 
 14.03.2017
 
@@ -4698,6 +4866,16 @@ GS 2017.018
 eingefügt
 
 GS 2017.018
+
+§ 29 Abs. 5, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 30
 
@@ -4779,7 +4957,7 @@ geändert
 
 GS 2017.018
 
-§ 34 Abs. 5, lit. a.
+§ 34 Abs. 5, Bst. a.
 
 14.03.2017
 
@@ -4789,7 +4967,7 @@ eingefügt
 
 GS 2017.018
 
-§ 34 Abs. 5, lit. b.
+§ 34 Abs. 5, Bst. b.
 
 14.03.2017
 
@@ -4798,6 +4976,26 @@ GS 2017.018
 eingefügt
 
 GS 2017.018
+
+§ 35
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 35 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 38 Abs. 3
 
@@ -4809,7 +5007,7 @@ geändert
 
 GS 38.304
 
-§ 39 Abs. 1, lit. b.
+§ 39 Abs. 1, Bst. b.
 
 19.11.2013
 
@@ -4819,7 +5017,7 @@ geändert
 
 GS 38.304
 
-§ 39 Abs. 1, lit. c.
+§ 39 Abs. 1, Bst. c.
 
 19.11.2013
 
@@ -4829,7 +5027,7 @@ geändert
 
 GS 38.304
 
-§ 39 Abs. 1, lit. d.
+§ 39 Abs. 1, Bst. d.
 
 19.11.2013
 
@@ -4878,6 +5076,16 @@ GS 38.304
 totalrevidiert
 
 GS 38.304
+
+§ 50 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 51a
 
