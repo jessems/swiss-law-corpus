@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/235544/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/243333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über den Vollzug des Einführungsgesetzes
 zum Bundesgesetz über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung *
 (Kantonale Ergänzungsleistungsverordnung, KELV)
-Vom 27. November 2007 (Stand 1. Januar 2023)
+Vom 27. November 2007 (Stand 1. August 2024)
 
 Der Regierungsrat,
 gestützt auf die Artikel 2, 4, 6 und 7 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1), *
@@ -25,19 +25,17 @@ Art. 1 *
 
 Begrenzung der Kosten stationärer Betreuung *
 
-1
-
 Bei Aufenthalt in einem Alters- und Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. *
 2
 Bei Aufenthalt von Kindern und Jugendlichen in Pflegefamilien oder Pflegeplätzen gelangen inner- sowie ausserkantonal höchstens die Tagestaxen
 gemäss Anhang 1 zur Anrechnung. *
 3
 Über Taxerhöhungen entscheidet jeweils das Departement. *
+1
+
 Art. 2
 
 Persönliche Auslagen für Heimbewohner
-
-1
 
 Bei Aufenthalt in einem Alters- und Pflegeheim oder in einer Einrichtung für
 Menschen mit Behinderung werden als Beiträge pro Jahr für persönliche
@@ -45,6 +43,7 @@ Auslagen 5448 Franken anerkannt. *
 2
 Für Kinder und Jugendliche werden die persönlichen Auslagen gemäss Anhang 1 bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt
 (Nebenkostenbudget). *
+1
 
 2. Krankheits- und Behinderungskosten
 2.1. Allgemeine Bestimmungen
@@ -52,9 +51,9 @@ Art. 3
 
 Zeitlich massgebende Kosten
 
+Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
 1
 
-Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
 1)
 
 GS VIII D/13/1
@@ -78,19 +77,17 @@ Art. 4
 
 Einreichung der Originalbelege
 
-1
-
 Für die Rückvergütung der Krankheits-, Behinderungs- und Hilfsmittelkosten kann die Ausgleichskasse die Originalbelege einverlangen. *
 2
 Die Rückvergütung erfolgt mit gesonderter Auszahlung.
+1
+
 Art. 5
 
 Verhältnis zu Leistungen anderer Leistungsträger *
 
-1
-
 Anspruch auf Vergütung der Kosten nach Artikel 14 des Bundesgesetzes
-über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)1) besteht nur, soweit nicht andere bundesrechtliche oder
+über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2) besteht nur, soweit nicht andere bundesrechtliche oder
 kantonalrechtliche Leistungsträger für die Kosten aufkommen und höchstens bis zu den Beträgen gemäss Absatz 3–5. Der Bezug folgender Leistungen wird nicht berücksichtigt: *
 a.
 Hilflosenentschädigung der AHV, der IV, der Unfall- oder der Militärversicherung;
@@ -99,16 +96,17 @@ Assistenzbeitrag der IV.
 2
 Erhöht sich die Kostenvergütung nach Artikel 14 Absatz 4 und 5 ELG oder
 nach Artikel 19b der Verordnung über die Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELV) 2), so wird die Hilflosenentschädigung der IV und der Unfallversicherung sowie der Assistenzbeitrag
+Hinterlassenen- und Invalidenversicherung (ELV)3), so wird die Hilflosenentschädigung der IV und der Unfallversicherung sowie der Assistenzbeitrag
 von den ausgewiesenen Pflege- und Betreuungskosten nach den Artikeln 13–16 abgezogen. *
 3
 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung oder den Assistenzbeitrag der IV angerechnet, so werden diese
 im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen. *
 4
 …*
+1
 
-1)
 2)
+3)
 
 2
 
@@ -120,16 +118,14 @@ Art. 6
 
 Vergütung nach dem Tod des Versicherten
 
-1
-
 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel
 vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach ihrem
 Tod verlangen.
+1
+
 Art. 7
 
 Im Ausland entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten
-
-1
 
 In der Schweiz entstandene Krankheits- und Behinderungskosten werden
 vergütet.
@@ -144,6 +140,7 @@ nicht vergütet. *
 Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft,
 so ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er
 offensichtlich niedriger ist.
+1
 
 2.2. Ärztliche und zahnärztliche Kosten, Kosten für Arznei, Pflege und
 Betreuung
@@ -151,17 +148,15 @@ Art. 8
 
 Kostenbeteiligungen nach KVG
 
+Die Beteiligung nach Artikel 64 des Bundesgesetzes über die Krankenversicherung (KVG)4) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet. *
+2
+Wird eine Versicherung mit höherer Franchise nach Artikel 93 der Verordnung über die Krankenversicherung (KVV)5) gewählt, so wird höchstens die
+Summe der Franchise und des Selbstbehalts gemäss Artikel 103 Absatz 1 und 2 KVV vergütet. *
 1
 
-Die Beteiligung nach Artikel 64 des Bundesgesetzes über die Krankenversicherung (KVG)1) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet. *
-2
-Wird eine Versicherung mit höherer Franchise nach Artikel 93 der Verordnung über die Krankenversicherung (KVV)2) gewählt, so wird höchstens die
-Summe der Franchise und des Selbstbehalts gemäss Artikel 103 Absatz 1 und 2 KVV vergütet. *
 Art. 9
 
 Zahnbehandlungskosten
-
-1
 
 Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen
 werden vergütet.
@@ -169,8 +164,10 @@ werden vergütet.
 Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif
 (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der
 UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
-1)
-2)
+1
+
+4)
+5)
 
 SR 832.10
 SR 832.102
@@ -199,12 +196,12 @@ Art. 10
 
 Diätkosten
 
-1
-
 Bei ärztlich verordneten lebensnotwendigen Diäten für Personen, die nicht
 in einem Heim oder Spital leben, gelten die ausgewiesenen Mehrkosten als
 Krankheitskosten. Es kann ein jährlicher Pauschalbetrag von maximal
 2100 Franken vergütet werden. *
+1
+
 Art. 11 *
 
 …
@@ -212,8 +209,6 @@ Art. 11 *
 Art. 12
 
 Kosten von Erholungs- und Badekuren
-
-1
 
 Kosten für ärztlich verordnete Erholungskuren und ärztlich verordnete Badekuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder Spital durchgeführt
 wurde; bei Badekuren, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle stand.
@@ -227,6 +222,7 @@ richten sich in der Regel nach den Naturallohnansätzen bei der AHV
 4
 Es werden ausschliesslich in der Schweiz entstandene Kosten für Erholungs- und Badekuren übernommen, wobei der Aufenthalt auf maximal drei
 Wochen pro Kalenderjahr begrenzt wird. *
+1
 
 4
 
@@ -235,11 +231,9 @@ Art. 13 *
 
 Kosten für Hilfe, Pflege und Betreuung zu Hause
 
-1
-
 Kosten für Hilfe zu Hause, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist, werden subsidiär und in der Höhe des für den Anspruchsberechtigten verbleibenden Selbstbehalts vergütet: *
 a. *
-nach Massgabe von Artikel 31 der Pflege- und Betreuungsverordnung (PBV)1), sofern es sich um Pflegeleistungen handelt;
+nach Massgabe von Artikel 31 der Pflege- und Betreuungsverordnung (PBV)6), sofern es sich um Pflegeleistungen handelt;
 b. *
 nach Massgabe von Artikel 32 PBV, sofern es sich um Betreuungs- und hauswirtschaftliche Leistungen handelt, welche von
 Leistungserbringern mit einer Leistungsvereinbarung mit dem
@@ -256,14 +250,14 @@ monatlich nach Erbringungsdatum.
 6
 Ein Anspruch auf einen Assistenzbeitrag der IV geht diesen Ansprüchen
 vor. *
+1
+
 Art. 14–15 *
 Art. 16
 
 …*
 
 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesstrukturen
-
-1
 
 Kosten für Hilfe, Pflege und Betreuung von Personen mit Behinderung in
 Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn: *
@@ -284,8 +278,9 @@ bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2
 ELG.
 4
 Ein Anspruch auf einen Assistenzbeitrag oder auf eine Hilflosenentschädigung der IV geht diesen Ansprüchen vor. *
+1
 
-1)
+6)
 
 GS VIII A/1/6
 
@@ -295,8 +290,6 @@ VIII D/13/2
 Art. 17
 
 Transportkosten
-
-1
 
 Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz
 durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden sind.
@@ -313,19 +306,20 @@ den entsprechenden Stellen bestätigen zu lassen. *
 4
 Tagesstrukturen nach Artikel 16 sind den medizinischen Behandlungsorten
 im Sinne von Absatz 2 gleichgestellt. *
+1
 
 2.3. Hilfsmittel und Hilfsgeräte
 Art. 18 *
 
 Anspruch
 
-1
-
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben im Rahmen
 von Artikel 14 Absatz 1 Buchstabe f ELG Anspruch auf die Vergütung der
 Anschaffungskosten oder auf die leihweise Abgabe folgender Hilfsmittel und
 -geräte, wobei die mit ** gekennzeichneten nur leihweise nach Massgabe
-der Verordnung des EDI über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)1) abgegeben werden: *
+der Verordnung des EDI über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)7) abgegeben werden: *
+1
+
 Hilfsmittelziffer Bezeichnung
 2.03 HVI *
 Rumpforthesen
@@ -351,7 +345,7 @@ Seitenwendegeräte **
 15.05 HVI *
 Umweltkontrollgeräte ** inkl. die für die Abgabe notwendigen
 Dienstleistungen gemäss HVI
-1)
+7)
 
 6
 
@@ -362,13 +356,12 @@ Hilfsmittelziffer Bezeichnung
 *
 Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal
 30 Franken und wird auf besonderes Gesuch hin ausgerichtet.
-2
 
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der
 AHV bei Hilfsmitteln:
 a. *
 die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln
-durch die Altersversicherung (HVA)2) aufgeführt sind; und
+durch die Altersversicherung (HVA)8) aufgeführt sind; und
 b.
 an welche die AHV einen Kostenbeitrag geleistet hat.
 3
@@ -378,11 +371,11 @@ nicht aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abg
 Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des Hilfsmittels einfach und zweckmässig ist.
 5
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+2
+
 Art. 19
 
 Abklärung
-
-1
 
 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig
 oder dessen Ausführung einfach und zweckmässig ist, hat die versicherte
@@ -392,18 +385,19 @@ für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes durch von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannte Expertinnen oder Experten bescheinigt sein. *
 3
 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14 Absatz 1 Buchstabe f ELG.
+1
+
 Art. 20
 
 Abgabe aus IV-Depots und Rücknahme
-
-1
 
 Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät in einem IV-Depot
 vorhanden, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
 2
 Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung massgebend.
+1
 
-2)
+8)
 
 SR 831.135.1
 
@@ -412,12 +406,10 @@ SR 831.135.1
 VIII D/13/2
 3. Organisation und Verfahren
 Art. 21
-1
-
 Die Ausgleichskasse Glarus erlässt die erforderlichen administrativen Weisungen. *
-Art. 21a * Bekanntgabe von Daten und Amtshilfe
 1
 
+Art. 21a * Bekanntgabe von Daten und Amtshilfe
 Die Einwohnerkontrollen der Gemeinden des Kantons Glarus teilen der
 Ausgleichskasse Glarus zur Erfüllung ihrer Aufgaben die notwendigen Mutationen von Personendaten mit. Die Mitteilungen erfolgen kostenlos, wöchentlich und in Listenform. *
 2
@@ -426,15 +418,16 @@ Anfrage hin jeweils kostenlos eine Abschrift der EL-Verfügungen von Personen mi
 3
 Die Fachstelle Pflege und Betreuung teilt der Ausgleichskasse Glarus auf
 schriftliche Anfrage hin die zur Erfüllung ihrer Aufgaben notwendigen Informationen und Entscheide mit. *
+1
 
 4. Schluss- und Übergangsbestimmungen *
 Art. 22
 
 Aufhebung bisherigen Rechts
 
+Die Vollziehungsverordnung vom 19. Oktober 1966 zum Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie die Ausführungsbestimmung vom 20. Oktober 1966 zu Artikel 9 des Gesetzes über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung werden aufgehoben.
 1
 
-Die Vollziehungsverordnung vom 19. Oktober 1966 zum Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie die Ausführungsbestimmung vom 20. Oktober 1966 zu Artikel 9 des Gesetzes über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung werden aufgehoben.
 Art. 23
 1
 
@@ -443,21 +436,19 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 Art. 24 *
-1
 
 Übergangsrecht zur Änderung vom 1. Januar 2023
 
 Leistungen, welche vor dem 1. Januar 2023 gestützt auf Artikel 13 Absatz 1
 nach geltendem Recht erbracht wurden, werden im bisherigen Rahmen
 während einer Übergangszeit von zwei Jahren seit Inkrafttreten der Änderung vom 1. Januar 2023 auch ohne Leistungsvereinbarung weiterhin übernommen.
+1
 
 8
 
 VIII D/13/2
 A1. Anhang 1: Maximale EL-Beiträge *
 Art. A1-1 * Stationäre Unterbringung in Alters- und Pflegeheimen *
-1
-
 Die maximalen täglichen EL-Beiträge sind:
 a. *
 APG
@@ -506,41 +497,40 @@ Oktober jeweils auf den 1. Januar des Folgejahres.
 3. *
 Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken
 und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
+1
+
 Art. A1-1a *
 
 Stationäre Unterbringung im Hospiz *
 
-1
-
 Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des
-Alters- und Pflegeheims Salem sind:
-a.
+Alters- und Pflegeheims Salem für die Zeit vom 1. August bis Ende 2024 betragen: *
+a. *
 Pension
-130 Franken;
-b.
+157.85 Franken;
+b. *
 Betreuung, nicht kassenpflichtige Leistungen (NKLV)
-60 Franken;
+64.80 Franken;
 c.
 KLV (Pflege)
 1. *
 Stufe 1
 4.75 Franken;
-2. *
-Stufe 2
-22.60 Franken;
+1
+
 9
 
 VIII D/13/2
+2. *
+Stufe 2
+22.60 Franken;
 3. *
 ab Stufe 3
 23.00 Franken.
-Beiträge an die berechtigten Pflegekosten gemäss Artikel A1-1 Absatz 2
-Ziffer 3 werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflege kostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). *
 2
-
+Beiträge an die berechtigten Pflegekosten gemäss Artikel A1-1 Absatz 2
+Ziffer 3 werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). *
 Art. A1-2 * Betreuung von Kindern und Jugendlichen
-1
-
 Die maximalen täglichen EL-Beiträge sind:
 a.
 bei Pflegefamilien
@@ -571,6 +561,7 @@ max. 454 Franken.
 Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an
 fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege
 werden pauschal 30 Tage vergütet.
+1
 
 A2. … *
 Art. A2-1–A2-2 *
@@ -2284,6 +2275,36 @@ aufgehoben
 
 SBE 2023 02
 
+04.07.2024
+
+01.08.2024
+
+Art. A1-1a Abs. 1
+
+geändert
+
+SBE 2024 16
+
+04.07.2024
+
+01.08.2024
+
+Art. A1-1a Abs. 1, a.
+
+geändert
+
+SBE 2024 16
+
+04.07.2024
+
+01.08.2024
+
+Art. A1-1a Abs. 1, b.
+
+geändert
+
+SBE 2024 16
+
 15
 
 VIII D/13/2
@@ -3758,6 +3779,36 @@ Sachüberschrift geänd.
 
 SBE 2023 02
 
+Art. A1-1a Abs. 1
+
+04.07.2024
+
+01.08.2024
+
+geändert
+
+SBE 2024 16
+
+Art. A1-1a Abs. 1, a.
+
+04.07.2024
+
+01.08.2024
+
+geändert
+
+SBE 2024 16
+
+Art. A1-1a Abs. 1, b.
+
+04.07.2024
+
+01.08.2024
+
+geändert
+
+SBE 2024 16
+
 Art. A1-1a Abs. 1, c., 1.
 
 15.12.2020
@@ -3908,6 +3959,19 @@ geändert
 
 SBE 2020 42
 
+19
+
+VIII D/13/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-1 Abs. 1, 11, 11.03
 
 15.12.2020
@@ -3937,19 +4001,6 @@ Art. A2-1 Abs. 1, 15
 eingefügt
 
 SBE 2020 42
-
-19
-
-VIII D/13/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-1 Abs. 1, 16
 
