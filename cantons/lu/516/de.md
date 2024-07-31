@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516"
 title: "Statut der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/184721/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10004"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ Nr. 516
 Statut
 der Pädagogischen Hochschule Luzern
 (PH-Statut)
-vom 20. September 2013 (Stand 1. August 2018)
+vom 20. September 2013 (Stand 1. August 2024)
 
 Der Rat der Pädagogischen Hochschule Luzern,
 gestützt auf § 14 Absatz 1a des Gesetzes über die Lehrerinnen- und Lehrerbildung und
-die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012 1,
+die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 20121,
 beschliesst:
 
 1 Aufgaben der PH Luzern
@@ -92,8 +92,7 @@ ihrer fachlichen, didaktischen und sozialen Kompetenzen. Sie bietet Weiter- und 
 an.
 3
 
-Die Weiter- und Zusatzausbildungen berücksichtigen den jeweiligen Stand des Wissens
-und richten ihre Angebote auf die Bedürfnisse der Praxis aus.
+Die Weiter- und Zusatzausbildungen berücksichtigen den jeweiligen Stand des Wissens und richten ihre Angebote auf die Bedürfnisse der Praxis aus.
 4
 
 Näheres zu Weiter- und Zusatzausbildungen wird in einem Reglement festgelegt.
@@ -106,8 +105,8 @@ Die PH Luzern fördert und betreibt national und international vernetzte berufsf
 
 2
 
-Die Forschung und Entwicklung greift wesentliche Fragestellungen unserer Gesellschaft auf und berücksichtigt die Bedürfnisse der Ausbildung und der Weiterbildung. Sie
-sichert den Wissenstransfer ins Berufsfeld durch innovative Entwicklungsprojekte.
+Die Forschung und Entwicklung greift wesentliche Fragestellungen unserer Gesellschaft auf und berücksichtigt die Bedürfnisse der Ausbildung und der Weiterbildung.
+Sie sichert den Wissenstransfer ins Berufsfeld durch innovative Entwicklungsprojekte.
 3
 
 Die PH Luzern führt zur gezielten Wahrnehmung eines bestimmten Wissenschaftsbereichs Institute für Forschung und Entwicklung und kann sich an Instituten beteiligen.
@@ -177,10 +176,10 @@ g.
 h.
 
 erlässt einheitliche Rahmenvorgaben zur Organisation,
-regelt die Voraussetzungen für die Verleihung von Titeln einer Professorin oder eines Professors an Dozierende und verleiht diese Titel auf Antrag der Hochschulleitung durch Beschluss,
+regelt die Voraussetzungen für die Verleihung von Titeln einer Professorin oder
+eines Professors an Dozierende und verleiht diese Titel auf Antrag der Hochschulleitung durch Beschluss,
 i.
-schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenz Vereinbarungen
-mit Dritten ab,
+schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenz Vereinbarungen mit Dritten ab,
 j.
 wählt die Rektorin oder den Rektor und genehmigt auf deren Antrag die Wahl der
 Mitglieder der Hochschulleitung.
@@ -211,11 +210,15 @@ die Beschlüsse des PH-Rates umzusetzen,
 f.
 die Geschäftsstelle des PH-Rates zu führen,
 g.
-auf Antrag der Hochschulleitung Angehörige der PH Luzern in wissenschafts- und
-hochschulpolitische Gremien und Kommissionen zu wählen,
+auf Antrag der Hochschulleitung Angehörige der PH Luzern in wissenschaftsund hochschulpolitische Gremien und Kommissionen zu wählen,
 h.
 die Reglemente der PH Luzern und die dazugehörenden Ausführungsbestimmungen zu erlassen. Die Rektorin oder der Rektor kann die Zuständigkeit für den Erlass auf ein anderes Organ übertragen.
+2bis
+Die Rektorin oder der Rektor wird bei ihren Aufgaben durch die Stabsdienste des
+Rektorats unterstützt. Das Rektorat erbringt überdies zentrale Dienstleistungen für die
+PH Luzern, welche keinem anderen Organ übertragen sind. Die Rektorin oder der Rektor führt das Rektorat. *
 3
+
 Die Rektorin oder der Rektor verfügt über unbeschränkte Ausgabenkompetenzen im
 operativen Bereich, soweit er diese Kompetenzen nicht auf ein anderes Organ übertragen hat.
 4
@@ -224,6 +227,10 @@ Die Rektorin oder der Rektor kann in Absprache mit der Hochschulleitung zur Wahr
 einsetzen. Sie oder er kann für einzelne Aufgaben ständige Kommissionen schaffen. Die
 Kommissionen sind für ihre Tätigkeit der Rektorin oder dem Rektor verantwortlich.
 
+Nr. 516
+
+5
+
 Art. 10
 
 Hochschulleitung
@@ -231,15 +238,10 @@ Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, den Leitenden 
 Leistungsbereiche und der Leiterin oder dem Leiter Verwaltung zusammen. *
 1
 
-Nr. 516
-
-5
-
 2
 
-Die Bereichsleiterinnen oder Bereichsleiter der Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen sind Prorektorinnen oder
-Prorektoren der PH Luzern. Die Bereichsleiterin oder der Bereichsleiter der Verwaltung
-ist Verwaltungsdirektorin oder Verwaltungsdirektor der PH Luzern.
+Die Bereichsleiterinnen oder Bereichsleiter der Leistungsbereiche Ausbildung, Weiterbildung und Dienstleistungen sowie Forschung und Entwicklung sind Prorektorinnen
+oder Prorektoren der PH Luzern. Die Bereichsleiterin oder der Bereichsleiter der Verwaltung ist Verwaltungsdirektorin oder Verwaltungsdirektor der PH Luzern. *
 3
 
 Die Hochschulleitung unterstützt die Rektorin oder den Rektor bei der Führung der PH
@@ -264,7 +266,8 @@ Die Hochschulleitung regelt ihre Organisation und Geschäftstätigkeit.
 Art. 11
 
 Bereichsleiterin oder Bereichsleiter
-Die PH Luzern gliedert sich in die Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung, Dienstleistungen sowie Verwaltung.
+Die PH Luzern gliedert sich in die Leistungsbereiche Ausbildung, Weiterbildung und
+Dienstleistungen, Forschung und Entwicklung sowie den Bereich Verwaltung. *
 1
 
 2
@@ -292,17 +295,19 @@ bezeichnen.
 Die Rektorin oder der Rektor kann der Bereichsleiterin oder dem Bereichsleiter weitere
 Aufgaben zur selbständigen Erledigung übertragen.
 
+6
+
+Nr. 516
+
 Art. 12
 
 Verwaltungsdirektorin oder Verwaltungsdirektor
 Die Verwaltungsdirektorin oder der Verwaltungsdirektor stellt den administrativen und
 technischen Betrieb der PH Luzern sicher. Sie oder er unterstützt die PH Luzern in der
-Wahrnehmung ihrer Aufgaben, indem sie oder er zentrale Dienstleistungen in den Bereichen Personal, Finanzen und Controlling, Informatik (ICT), Infrastruktur, Gebäudemanagement sowie Recht erbringt.
+Wahrnehmung ihrer Aufgaben, indem sie oder er zentrale Dienstleistungen namentlich
+in den Bereichen Personal, Finanzen und Controlling, Informatik (ICT), Infrastruktur,
+Gebäudemanagement sowie Recht erbringt. *
 1
-
-6
-
-Nr. 516
 
 3 Angehörige der PH Luzern
 3.1 Hochschulpersonal
@@ -346,10 +351,15 @@ in der Ausbildung und in der Weiterbildung.
 
 Sie können nach Massgabe ihrer Qualifikation Lehraufträge wahrnehmen.
 
+Nr. 516
+
+7
+
 Art. 17
 
 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
-Wissenschaftliche Mitarbeiterinnen und Mitarbeiter erfüllen in den verschiedenen Leistungsbereichen Aufgaben, welche eine wissenschaftliche Qualifikation erfordern.
+Wissenschaftliche Mitarbeiterinnen und Mitarbeiter erfüllen Aufgaben, welche eine
+wissenschaftliche Qualifikation erfordern. *
 1
 
 2
@@ -357,14 +367,12 @@ Wissenschaftliche Mitarbeiterinnen und Mitarbeiter erfüllen in den verschiedene
 Sie können nach Massgabe ihrer Qualifikation Lehraufträge in eigener Verantwortung
 wahrnehmen und Führungs- und Projektleitungsaufgaben übernehmen.
 
-Nr. 516
-
-7
-
 Art. 18
 
 Wissenschaftliche Assistentinnen und Assistenten
-Wissenschaftliche Assistentinnen und Assistenten wirken in den verschiedenen Leistungsbereichen bei Aufgaben und Projekten mit, welche eine wissenschaftliche Qualifikation erfordern. Das Anstellungsverhältnis ist befristet.
+Wissenschaftliche Assistentinnen und Assistenten wirken bei Aufgaben und Projekten
+mit, welche eine wissenschaftliche Qualifikation erfordern. Das Anstellungsverhältnis
+ist befristet. *
 1
 
 Art. 19
@@ -403,6 +411,10 @@ Studierende werden an die PH Luzern aufgenommen, wenn sie die in den entsprechen
 
 Aufgenommene Studierende werden durch die Rektorin oder den Rektor immatrikuliert.
 
+8
+
+Nr. 516
+
 Art. 22
 
 Ausschluss und Exmatrikulation
@@ -413,11 +425,6 @@ Studierende werden vom Studium an der PH Luzern ausgeschlossen, wenn sie die Bed
 
 Sie können aus der PH Luzern ausgeschlossen werden, wenn sie in schwerwiegender
 Weise gegen die Ordnung der PH Luzern verstossen.
-
-8
-
-Nr. 516
-
 3
 
 Ausgeschlossene Studierende werden durch die Rektorin oder den Rektor exmatrikuliert.
@@ -441,8 +448,8 @@ Sie unterstützt die Vereinbarkeit von Studium, Beruf und Familie.
 4
 
 Die Rektorin oder der Rektor ernennt eine Beauftragte oder einen Beauftragen für
-Chancengleichheit. Sie oder er berät und unterstützt die Angehörigen und die Organe der
-PH Luzern in Fragen der Chancengleichheit.
+Chancengleichheit. Sie oder er berät und unterstützt die Angehörigen und die Organe
+der PH Luzern in Fragen der Chancengleichheit.
 5
 
 Die Hochschulleitung legt Grundsätze für die Chancengleichheit fest.
@@ -460,13 +467,18 @@ Sie wirken in den Organen und den Gremien der PH Luzern mit, denen sie angehöre
 oder in die sie gewählt wurden.
 3
 
-Beim Erlass und beim Vollzug von Regelungen ist dem Recht auf Information und Mitwirkung Rechnung zu tragen.
+Beim Erlass und beim Vollzug von Regelungen ist dem Recht auf Information und
+Mitwirkung Rechnung zu tragen.
 
 Art. 25
 
 Soziale, kulturelle und sportliche Einrichtungen
 Die PH Luzern führt für ihre Angehörigen kulturelle, sportliche sowie soziale Einrichtungen, namentlich eine psychologische Beratungsstelle, oder kann entsprechende Leistungen bei Dritten beziehen.
 1
+
+Nr. 516
+
+9
 
 Art. 26
 
@@ -478,8 +490,6 @@ Die Hochschulangehörigen haben nach Massgabe der jeweiligen Benutzungsordnungen
 
 Die PH Luzern kann von den Studierenden für die Einrichtungen eine Abgabe erheben.
 Dazu regelt sie das Nähere durch Reglement oder Beschluss.
-
-Nr. 516
 
 Art. 27
 1
@@ -494,8 +504,6 @@ Art. 28
 Inkrafttreten
 Das Statut tritt rückwirkend auf den 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
-9
-
 10
 
 Nr. 516
@@ -503,28 +511,58 @@ Nr. 516
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 9 Abs. 2bis
 Art. 10 Abs. 1
+Art. 10 Abs. 2
 Art. 10 Abs. 5
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
 
 Beschlussdatum
 20.09.2013
+26.06.2024
 11.06.2018
+26.06.2024
 11.06.2018
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
 
 Inkrafttreten
 01.08.2013
+01.08.2024
 01.08.2018
+01.08.2024
 01.08.2018
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 Fundstelle G
 G 2013 443
+G 2024-031
 G 2018-044
+G 2024-031
 G 2018-044
+G 2024-031
+G 2024-031
+G 2024-031
+G 2024-031
 
 Nr. 516
 
@@ -535,19 +573,43 @@ Beschlussdatum
 20.09.2013
 11.06.2018
 11.06.2018
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
 
 Inkrafttreten
 01.08.2013
 01.08.2018
 01.08.2018
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 Erlass
 Art. 10 Abs. 1
 Art. 10 Abs. 5
+Art. 9 Abs. 2bis
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -555,3 +617,9 @@ Fundstelle G
 G 2013 443
 G 2018-044
 G 2018-044
+G 2024-031
+G 2024-031
+G 2024-031
+G 2024-031
+G 2024-031
+G 2024-031
