@@ -3,28 +3,33 @@ jurisdiction: "ZH"
 number: "414.101"
 title: "Verordnung zum Fachhochschulgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/414.101-065.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/414.101-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23656"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zum Fachhochschulgesetz
+Verordnung zum Fachhochschulgesetz (VFaHG)[^1]
 
-(vom 8. April 2009)[^1]
+(vom 8. April 2009)[^2]
 
 Der Regierungsrat,
 
-gestützt auf §§ 9, 20 und 22 des Fachhochschulgesetzes vom 2. April 2007[^2],
+gestützt auf §§ 9 Abs. 4, 16 a Abs. 2, 20 Abs. 1 und 22 Abs. 1 des Fachhochschulgesetzes vom 2. April 2007 (FaHG)[^3][^4]
 
 beschliesst:
 
 # 1. Abschnitt: Gegenstand
 
-###### § 1
+###### § 1[^1]
 
-Diese Verordnung regelt die Stellung der Studierenden, Auditorinnen und Auditoren an den Hochschulen der Zürcher Fachhochschule (ZFH), die Vertretungen der Hochschulangehörigen und das Verfahren vor dem Fachhochschulrat sowie die Aufgaben der Bildungsdirektion.
+Diese Verordnung regelt
+
+- a. die Stellung der Studierenden sowie der Auditorinnen und Auditoren an den staatlichen Hochschulen gemäss § 3 Abs. 1 lit. a–c FaHG[^3],
+- b. die Vertretungen der Hochschulangehörigen,
+- c. das Verfahren vor dem Fachhochschulrat,
+- d. die Aufgaben der Bildungsdirektion.
 
 # 2. Abschnitt: Studierende
 
@@ -56,17 +61,20 @@ Diese Verordnung regelt die Stellung der Studierenden, Auditorinnen und Auditore
 
 Die Studierenden sind berechtigt, bei den von der Hochschulleitung bezeichneten Stellen schriftlich oder mündlich Vorschläge vorzubringen.
 
-###### § 6 Immaterialgüterrechte – a. Gewinnbeteiligung
+###### § 6[^4] Rechte an Immaterialgütern – a. Gewinnbeteiligung
 
-<sup>1</sup> Schaffen Studierende Immaterialgüter, legt die Hochschulleitung deren Gewinnbeteiligung fest.
+<sup>1</sup> Die Hochschulleitung legt die Beteiligung der Studierenden am Gewinn aus der Verwertung von Rechten an Immaterialgütern gemäss § 22 Abs. 2 in Verbindung mit § 16 a FaHG fest.
 
-<sup>2</sup> Sie berücksichtigt bei der Festlegung des Gewinnanteils die Beanspruchung der Infrastruktur der Hochschule sowie weitere Kosten im Zusammenhang mit der Entstehung, dem Schutz und der Verwertung der Immaterialgüter.
+<sup>2</sup> Sie berücksichtigt dabei die Beanspruchung von Personal und Infrastruktur der Hochschule sowie weitere Kosten.
 
-###### § 7 b. Rechtsübertragung
+###### § 7[^4] b. Übertragung und Abgabe
 
-<sup>1</sup> Studierende, denen die Hochschule das Nutzungsrecht an den von ihnen geschaffenen Immaterialgütern überträgt, leisten eine angemessene Abgabe.
+<sup>1</sup> Die Hochschulleitung kann eine Abgabe verlangen, wenn
 
-<sup>2</sup> Die Hochschulleitung legt die Abgabe fest. Sie berücksichtigt dabei die Beanspruchung der Infrastruktur der Hochschule sowie weitere Kosten im Zusammenhang mit der Entstehung des übertragenen Nutzungsrechts.
+- a. die Hochschule Studierenden Rechte an Immaterialgütern überträgt und
+- b. die Studierenden diese verwerten.
+
+<sup>2</sup> Die Hochschulleitung berücksichtigt dabei die Beanspruchung von Personal und Infrastruktur der Hochschule sowie weitere Kosten.
 
 ## C. Disziplinarordnung
 
@@ -141,23 +149,16 @@ Auditorinnen und Auditoren sind Personen, die von der Hochschule zur Teilnahme a
 
 ## A. Vertretungen der Hochschulangehörigen
 
-###### § 17 Vertretungen
+###### § 17[^5]
 
-An den Sitzungen des Fachhochschulrates nimmt je eine Vertreterin oder ein Vertreter folgender Gruppen der Hochschulangehörigen mit beratender Stimme teil:
+###### § 18[^4] Wahlausschüsse
 
-- a. der Studierenden,
-- b. der Dozierenden und Lehrbeauftragten,
-- c. der Assistierenden und wissenschaftlichen Mitarbeitenden sowie des administrativen und technischen Personals.
-
-###### § 18 Wahlausschüsse
-
-<sup>1</sup> Jede Gruppe der Hochschulangehörigen bildet für die Wahl der Vertretung im Fachhochschulrat einen Wahlausschuss.
+<sup>1</sup> Jede Gruppe der Hochschulangehörigen gemäss § 9 Abs. 3 lit. b FaHG bildet für die Wahl ihrer Vertretung im Fachhochschulrat einen Wahlausschuss.
 
 <sup>2</sup> Jede Hochschule entsendet in die einzelnen Wahlausschüsse gleich viele Delegierte. Diese werden wie folgt bestimmt:
 
-- a. vom Studierendenrat die Delegierten in den Wahlausschuss gemäss § 17 lit. a,
-- b. von den der Hochschulversammlung angehörenden Dozierenden und Lehrbeauftragten die Delegierten in den Wahlausschuss gemäss § 17 lit. b und
-- c. von dem der Hochschulversammlung angehörenden übrigen Personal die Delegierten in den Wahlausschuss gemäss § 17 lit. c.
+- a. für die einzelnen Gruppen von Hochschulangehörigen gemäss § 9 Abs. 3 lit. b Ziff. 1–4 FaHG: von den der Hochschulversammlung angehörenden Personen der jeweiligen Gruppe,
+- b. für die Studierenden: vom Studierendenrat.
 
 <sup>3</sup> Die Wahlausschüsse wählen die Vertreterin oder den Vertreter ihrer Gruppe im Fachhochschulrat sowie eine Stellvertreterin oder einen Stellvertreter.
 
@@ -193,9 +194,9 @@ Die Verhandlungen des Fachhochschulrates sind nicht öffentlich.
 
 # 5. Abschnitt: Aufgaben der Bildungsdirektion
 
-###### § 25 Aufgaben
+###### § 25
 
-<sup>1</sup> Die Bildungsdirektion koordiniert in Absprache mit der Rektorenkonferenz der ZFH operative Belange zwischen den Hochschulen und erfüllt Aufgaben im Verkehr mit Bund und Kantonen, insbesondere im finanziellen und administrativen Bereich.
+<sup>1</sup> Die Bildungsdirektion koordiniert in Absprache mit der Rektorenkonferenz der staatlichen Hochschulen gemäss § 3 Abs. 1 lit. a–c FaHG operative Belange zwischen den Hochschulen und erfüllt Aufgaben im Verkehr mit Bund und Kantonen, insbesondere im finanziellen und administrativen Bereich.[^1]
 
 <sup>2</sup> Das Hochschulamt führt die Geschäftsstelle des Fachhochschulrates.
 
@@ -209,5 +210,8 @@ Disziplinarverstösse, die vor Inkrafttreten dieser Verordnung begangen wurden, 
 
 Diese Verordnung tritt am 1. August 2009 in Kraft.
 
-[^1]: OS 64, 162; Begründung siehe ABl 2009, 562.
-[^2]: LS 414.10.
+[^1]: Fassung gemäss RRB vom 15. Mai 2024 (OS 79, 234; ABl 2023-05-31). In Kraft seit 1. August 2024.
+[^2]: OS 64, 162; Begründung siehe ABl 2009, 562.
+[^3]: LS 414.10.
+[^4]: Fassung gemäss RRB vom 22. Juni 2022 (OS 77, 485; ABl 2022-07-08). In Kraft seit 1. August 2024.
+[^5]: Aufgehoben durch RRB vom 22. Juni 2022 (OS 77, 485; ABl 2022-07-08). In Kraft seit 1. August 2024.
