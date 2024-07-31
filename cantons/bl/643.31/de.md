@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2022-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/3747/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/3870/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Abschlussprüfungen der Fachmittelschule an den Gymnasien \*
 
-Vom 18.12.2007 (Stand 01.08.2022)
+Vom 18.12.2007 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -45,17 +45,14 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungskonferenz der Gymnasien (SLK) legt die Prüfungstermine der Fachmittelschule fest.
 
-###### § 5 Aufsicht über die Prüfungen
+<sup>2</sup> Sie kann auf Antrag einer Schulleitung die Rahmenbedingungen dieser Verordnung in angemessenem Umfang anpassen, um die Durchführung von Prüfungen mit internationalen Standards (Diplôme d'Etudes en Langue Française DELF, First Certificate etc.) zu ermöglichen. \*
 
-<sup>1</sup> Der Schulrat des jeweiligen Gymnasiums beaufsichtigt die Prüfungen.
+<sup>3</sup> Sie stellt sicher, dass: \*
 
-<sup>2</sup> Der Schulrat kann auf Antrag der Schulleitung die Rahmenbedingungen dieser Verordnung in angemessenem Umfang anpassen, um die Durchführung von Prüfungen mit internationalen Standards (Diplôme d'Etudes en Langue Française DELF, First Certificate etc.) zu ermöglichen.
+- a. an den einzelnen Gymnasien für die Prüfungen gemäss Absatz 2 gleichwertige Bedingungen herrschen;
+- b. der Prüfungsinhalt den Lehrplänen der vorangegangenen Ausbildung an der Fachmittelschule entspricht.
 
-<sup>3</sup> Die SLK stellt sicher, dass:
-
-- a. an den einzelnen Gymnasien für die Prüfungen gemäss Abs. 2 gleichwertige Bedingungen herrschen;
-- b. \* der Prüfungsinhalt den Lehrplänen der vorangegangenen Ausbildung an der Fachmittelschule entspricht;
-- c. \* …
+###### § 5 \* …
 
 ###### § 5a \* Ressortgruppen und Ressortleitung
 
@@ -255,7 +252,7 @@ beschliesst:
 
 <sup>1</sup> Die mündlichen Prüfungen finden in Gruppen von höchstens 4 Kandidaten und Kandidatinnen oder einzeln statt.
 
-<sup>2</sup> Die Wahl der Prüfungsinhalte ist dem Examinator oder der Examinatorin unter Beachtung von § 10 freigestellt.
+<sup>2</sup> Die Wahl der Prüfungsinhalte ist der Examinatorin oder dem Examinator freigestellt. \*
 
 <sup>3</sup> Der Experte oder die Expertin führt ein Protokoll.
 
@@ -343,6 +340,10 @@ beschliesst:
 - h. die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers der Bildungs-, Kultur- und Sportdirektion sowie
 - i. \* den Ort der Fachmittelschule und das Datum.
 
+###### § 24a \* Rechtsmittel
+
+<sup>1</sup> Gegen einzelne Prüfungsresultate, die Beurteilung der selbständigen Arbeit oder gegen das Nichtbestehen der Abschlussprüfung der Fachmittelschule kann innert 10 Tagen seit Eröffnung des Entscheids über das Bestehen der Abschlussprüfung der Fachmittelschule beim Schulrat schriftlich und begründet Beschwerde erhoben werden.
+
 # 2 Fachmaturitätszeugnis
 
 # 2.1 Allgemeine Bestimmungen
@@ -377,6 +378,10 @@ beschliesst:
 - i. die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers der Bildungs-, Kultur- und Sportdirektion sowie
 - k. \* den Ort der Fachmittelschule und das Datum.
 
+###### § 27a \* Rechtsmittel
+
+<sup>1</sup> Gegen einzelne Prüfungsresultate, die Beurteilung der Fachmaturitätsarbeit, sofern diese nicht ein Zulassungskriterium zu den Fachmaturitätsprüfungen ist, oder gegen das Nichtbestehen der Fachmaturität kann innert 10 Tagen seit Eröffnung des Entscheids über das Bestehen der Fachmaturität beim Schulrat schriftlich und begründet Beschwerde erhoben werden.
+
 # 2.2 Fachmaturität für die Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Gestaltung und Kunst sowie Musik \*
 
 ###### § 28 Zusätzliche Leistungen \*
@@ -407,7 +412,7 @@ beschliesst:
 <sup>5</sup> Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittext ungenügend sind, gilt: \*
 
 - a. \* Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern die Fachmaturitätsarbeit in einer von der SLK festgelegten Frist. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden;
-- b. \* Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen die Fachmaturitätsarbeit und besuchen die Fachmaturitätsprüfungen im folgenden Schuljahr.
+- b. \* Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen die Fachmaturitätsarbeit und das dazugehörige Praktikum im folgenden Schuljahr.
 
 <sup>6</sup> Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
 
@@ -458,7 +463,7 @@ beschliesst:
 
 <sup>7</sup> Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
 
-###### § 35 Prüfungsleitung und -aufsicht
+###### § 35 Prüfungsleitung \*
 
 <sup>1</sup> Die Prüfungsleitung obliegt der Schulleitung der durchführenden Schule.
 
@@ -466,7 +471,7 @@ beschliesst:
 
 <sup>3</sup> Die Prüfungsleitung bestimmt für alle Prüfungsfächer Expertinnen und Experten.
 
-<sup>4</sup> Der Schulrat der jeweiligen Schule, die einen Fachmaturitätskurs führt, beaufsichtigt die Prüfungen.
+<sup>4</sup> … \*
 
 ###### § 36 Zulassung zur Prüfung
 
@@ -590,7 +595,7 @@ beschliesst:
 
 ###### § 50 \* Nichterteilung des Fachmaturitätszeugnisses
 
-<sup>1</sup> Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis schriftlich mit.
+<sup>1</sup> Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis schriftlich mittels Verfügung mit. \*
 
 # 3 Schlussbestimmungen
 
@@ -806,6 +811,16 @@ GS 36.0457
 | 29.06.2021 | 01.08.2021 | § 51b | eingefügt | GS 2021.064 |
 | 28.06.2022 | 01.08.2022 | § 8a Abs. 3<sup>bis</sup> | eingefügt | GS 2022.069 |
 | 28.06.2022 | 01.08.2022 | § 22 Abs. 3 | eingefügt | GS 2022.069 |
+| 19.12.2023 | 01.08.2024 | § 4 Abs. 2 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 4 Abs. 3 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 5 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 14 Abs. 2 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 24a | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 27a | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 29 Abs. 5, Bst. b. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 35 | Titel geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 35 Abs. 4 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 50 Abs. 1 | geändert | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -816,6 +831,9 @@ GS 36.0457
 | § 2 Abs. 2 | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 3 Abs. 3 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.018 |
 | § 4 | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.533 |
+| § 4 Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 4 Abs. 3 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 5 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 5 Abs. 3, Bst. b. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 5 Abs. 3, Bst. c. | 14.03.2017 | 01.08.2017 | aufgehoben | GS 2017.018 |
 | § 5a | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
@@ -932,6 +950,7 @@ GS 36.0457
 | § 13 Abs. 2 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 13 Abs. 3 | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 13 Abs. 4 | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
+| § 14 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 16 Abs. 1, Bst. a. | 14.03.2017 | 01.01.2017 | aufgehoben | GS 2017.018 |
 | § 16 Abs. 1, Bst. b. | 14.03.2017 | 01.01.2017 | geändert | GS 2017.018 |
 | § 16 Abs. 1, Bst. c. | 14.03.2017 | 01.01.2017 | geändert | GS 2017.018 |
@@ -955,6 +974,7 @@ GS 36.0457
 | § 24 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 24 Abs. 1, Bst. d<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 24 Abs. 1, Bst. i. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 24a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 25 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 26 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 26 Abs. 1<sup>bis</sup> | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
@@ -962,6 +982,7 @@ GS 36.0457
 | § 27 Abs. 1, Bst. c<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 27 Abs. 1, Bst. g. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 27 Abs. 1, Bst. k. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 27a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | Titel 2.2 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 28 | 29.06.2021 | 01.08.2021 | Titel geändert | GS 2021.064 |
 | § 28 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
@@ -977,6 +998,7 @@ GS 36.0457
 | § 29 Abs. 5 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 29 Abs. 5, Bst. a. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 29 Abs. 5, Bst. b. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
+| § 29 Abs. 5, Bst. b. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 30 | 15.05.2018 | 01.08.2018 | aufgehoben | GS 2018.033 |
 | § 30 Abs. 2 | 14.03.2017 | 01.08.2017 | aufgehoben | GS 2017.018 |
 | § 30a | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
@@ -987,6 +1009,8 @@ GS 36.0457
 | § 34 Abs. 5 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 34 Abs. 5, Bst. a. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 34 Abs. 5, Bst. b. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
+| § 35 | 19.12.2023 | 01.08.2024 | Titel geändert | GS 2024.003 |
+| § 35 Abs. 4 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 38 Abs. 3 | 19.11.2013 | 01.08.2013 | geändert | GS 38.304 |
 | § 39 Abs. 1, Bst. b. | 19.11.2013 | 01.08.2013 | geändert | GS 38.304 |
 | § 39 Abs. 1, Bst. c. | 19.11.2013 | 01.08.2013 | geändert | GS 38.304 |
@@ -995,6 +1019,7 @@ GS 36.0457
 | § 46 | 19.11.2013 | 01.08.2013 | totalrevidiert | GS 38.304 |
 | § 47 | 19.11.2013 | 01.08.2013 | aufgehoben | GS 38.304 |
 | § 50 | 19.11.2013 | 01.08.2013 | totalrevidiert | GS 38.304 |
+| § 50 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 51a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.533 |
 | § 51b | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 
