@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516b"
 title: "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2021-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516b/versions/3768/show_as_json"
+version: "2024-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516b/versions/4219/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11846"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement<br>über die Weiterbildung der Pädagogischen Hochschule Luzern
 
 (PH-Weiterbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2021)
+vom 20.09.2013 (Stand 01.08.2024)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -160,13 +160,15 @@ beschliesst:
 
 ###### Art. 17 Titel
 
-<sup>1</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement[^4] der EDK.
+<sup>1</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement[^4] der EDK, sofern diese im Folgenden nicht ergänzt werden. \*
 
 <sup>2</sup> Die verliehenen Titel lauten
 
 - a. für ein MAS: «Master of Advanced Studies Pädagogische Hochschule Luzern in (Bezeichnung der Richtung)» (Abkürzung: MAS PH Luzern)
 - b. für ein DAS: «Diploma of Advanced Studies Pädagogische Hochschule Luzern in (Bezeichnung der Richtung)» (Abkürzung: DAS PH Luzern)
 - c. für ein CAS: «Certificate of Advanced Studies Pädagogische Hochschule Luzern in (Bezeichnung der Richtung)» (Abkürzung: CAS PH Luzern)
+
+<sup>3</sup> Sind an einem Weiterbildungsstudiengang, der nicht von der EDK anerkannt werden muss, andere anerkannte Hochschulen beteiligt und soll ein gemeinsamer Titel verliehen werden, können diese im Titel gemäss Absatz 2 zusätzlich zur PH Luzern genannt werden. \*
 
 # 3 Weiterbildungskurse
 
@@ -290,6 +292,8 @@ G 2013 468
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.09.2013 | 01.08.2013 | Erstfassung | G 2013 468 |
+| Art. 17 Abs. 1 | 28.02.2024 | 01.08.2024 | geändert | G 2024-005 |
+| Art. 17 Abs. 3 | 28.02.2024 | 01.08.2024 | eingefügt | G 2024-005 |
 | Art. 28 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-050 |
 | Art. 28 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-050 |
 
@@ -300,10 +304,12 @@ G 2013 468
 | 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 468 |
 | 01.06.2021 | 01.08.2021 | Art. 28 Abs. 1 | geändert | G 2021-050 |
 | 01.06.2021 | 01.08.2021 | Art. 28 Abs. 2 | geändert | G 2021-050 |
+| 28.02.2024 | 01.08.2024 | Art. 17 Abs. 1 | geändert | G 2024-005 |
+| 28.02.2024 | 01.08.2024 | Art. 17 Abs. 3 | eingefügt | G 2024-005 |
 
 [^1]: SRL Nr. 515
 [^2]: SRL Nr. 516
 [^3]: Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004 (Ziff. 4.2.2.7. Erlasssammlung der EDK); Profil für die Zusatzausbildungen für Ausbildende im Bereich Medienpädagogik/ICT vom 10. Dezember 2004 (Ziff. 4.2.2.7.1. Erlasssammlung der EDK); Profil für die Zusatzausbildung «Fachlehrerin/Fachlehrer Berufswahlunterricht» vom 25. Oktober 2007 (Ziff. 4.2.2.7.2. Erlasssammlung der EDK); Profil für Zusatzausbildungen Schulleitung vom 29. Oktober 2009 (Ziff. 4.2.2.7.3. Erlasssammlung der EDK); Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung vom 15. Dezember 2005 (Ziff. 4.2.2.8. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
-[^4]: Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Erlasssammlung der EDK Ziff. 4.2.2.6.).
+[^4]: Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Erlasssammlung der EDK Ziff. 4.2.2.6. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.).
 [^5]: SRL Nr. 40
 [^6]: Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
