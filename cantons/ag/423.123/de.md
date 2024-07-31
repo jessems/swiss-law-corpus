@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/235263/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 1. August 2023)
+Vom 3. Juni 2015 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom
@@ -40,6 +40,12 @@ e)
 Kantonsschule Wohlen,
 f)
 Kantonsschule Zofingen.
+2 Die Mittelschulen führen folgende Schultypen:
+a)
+das Gymnasium an sämtlichen Kantonsschulen,
+b)
+die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau
+und der Kantonsschule Baden,
 
 1)
 2)
@@ -55,14 +61,6 @@ SR 412.103.1
 1
 
 423.123
-2 Die Mittelschulen führen folgende Schultypen:
-
-a)
-b)
-
-das Gymnasium an sämtlichen Kantonsschulen,
-die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau
-und der Kantonsschule Baden,
 c) * die Fachmittelschule mit den Berufsfeldern Pädagogik, Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information, Gestaltung und
 Kunst sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information sowie Gestaltung und Kunst an der Neuen Kantonsschule Aarau und an der Kantonsschule
 Wettingen. An den Fachmittelschulen Stein, Wohlen und Zofingen werden die
@@ -93,12 +91,12 @@ b)
 Teilnahme an anspruchsvollen, individuellen Projekten,
 c)
 Teilnahme an Veranstaltungen der universitären Hochschulen.
+2 Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
+einer Klasse gestattet werden.
+
 2
 
 423.123
-2 Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
-
-einer Klasse gestattet werden.
 § 4b * Teilnahmevoraussetzungen und Entscheid
 1 An den Angeboten der Begabtenförderung können Schülerinnen und Schüler teilnehmen,
 a)
@@ -110,8 +108,7 @@ welche die von der Schule festgelegten Anforderungskriterien zum Besuch des
 gewünschten Angebots erfüllen und
 d)
 die über eine Empfehlung einer ihrer Lehrpersonen verfügen.
-2
-Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
+2 Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
 Überspringen einer Klasse und eröffnet den Entscheid.
 § 5
 Dispensation vom Unterricht
@@ -136,7 +133,11 @@ a)
 während des Unterrichts durch die betreffenden Lehrpersonen,
 b)
 im Übrigen durch die Abteilungslehrperson und die Schulleitung.
-
+§ 9
+Freiwilliger Austritt
+1 Der freiwillige Austritt einer Schülerin oder eines Schülers aus der Mittelschule im
+Lauf der Schulzeit ist der Schulleitung schriftlich mitzuteilen.
+2 Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 1)
 
 SAR 421.313
@@ -144,11 +145,6 @@ SAR 421.313
 3
 
 423.123
-§ 9
-Freiwilliger Austritt
-1 Der freiwillige Austritt einer Schülerin oder eines Schülers aus der Mittelschule im
-Lauf der Schulzeit ist der Schulleitung schriftlich mitzuteilen.
-2 Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 § 10
 Schülerorganisation
 1 Die Schülerinnen und Schüler können eine Schülerorganisation bilden. Die Statuten
@@ -171,18 +167,22 @@ eine 1. Klasse einer Mittelschule aufgenommen. *
 § 13
 Anmeldung
 1 Schülerinnen und Schüler der Abschlussklassen der Bezirks- und Sekundarschulen können sich mit Zustimmung der Eltern bis zum 28. Februar über die Anmeldeplattform des BKS für die gewünschte Mittelschule anmelden.
+1bis Ausgenommen von Absatz 1 sind in den Schuljahren 2025/26 bis und mit 2028/29
+die Schülerinnen und Schüler aus den Bezirksschulkreisen Frick, Möhlintal, Regio
+Laufenburg und Unteres Fricktal. Diese müssen sich jeweils an dem vom BKS jährlich festgelegten Datum anmelden. *
 2 Die Bezirks- und Sekundarschulen übermitteln den Mittelschulen jeweils bis zum
 20. Juni die Abschlussnoten der angemeldeten Schülerinnen und Schüler.
-
-4
-
-423.123
 § 14
 Aufnahme in die 1. Klasse des Gymnasiums
 1 Wer am Ende der 3. Klasse der Bezirksschule in den Fächern und nach Berechnung
 gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse des Gymnasiums
 aufgenommen. *
+
+4
+
+423.123
 2 Wer am Ende des 1. Semesters der 3. Klasse der Bezirksschule in den Fächern und
+
 nach Berechnung gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen Notendurchschnitt am Ende der 3. Klasse der Bezirksschule nicht erreicht, wird provisorisch in
 die 1. Klasse des Gymnasiums aufgenommen. *
 § 15
@@ -207,15 +207,17 @@ von der entsprechenden Stufe anderer gleichwertiger Schulen vermittelt wird. *
 2 Zur Aufnahmeprüfung an die Handels-, Informatik- und Fachmittelschulen wird zugelassen, wer im Vorjahr die 3. Klasse der Bezirks- oder Sekundarschule absolviert
 hat oder über eine Vorbildung verfügt, wie sie von der entsprechenden Stufe anderer
 gleichwertiger Schulen vermittelt wird. *
-
-5
-
-423.123
 § 18
 Leitung, Anmeldetermin und -verfahren
 1 Die Aufnahmeprüfungen stehen unter der Leitung der jeweils zuständigen Mittelschule. Das BKS legt in Absprache mit der Rektorenkonferenz jährlich fest, welche
 Mittelschulen die Leitung der Aufnahmeprüfungen innehaben.
-2 Die Schülerinnen und Schüler melden sich jeweils bis zum 28. Februar über die Anmeldeplattform des BKS für die Aufnahmeprüfung an das Gymnasium oder an die
+
+5
+
+423.123
+2 Die Schülerinnen und Schüler melden sich jeweils bis zum 28. Februar über die An-
+
+meldeplattform des BKS für die Aufnahmeprüfung an das Gymnasium oder an die
 Handels-, Informatik- und Fachmittelschule an.
 § 19
 Prüfungstermine und -orte
@@ -229,8 +231,7 @@ dem BKS zur Genehmigung.
 3 Die Handels-, Informatik- und Fachmittelschulen verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese dem BKS zur Genehmigung.
 § 21
 Prüfungsfächer
-1
-An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch und
+1 An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch und
 Mathematik schriftlich geprüft.
 § 22
 Bestehensnorm
@@ -247,12 +248,11 @@ auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezi
 Aufnahme und Wiederholung der Aufnahmeprüfung
 1 In die 1. Klasse einer Mittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung in den jeweiligen Schultyp besteht.
 2 Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
+3 Die Aufnahmeprüfung kann einmal wiederholt werden.
 
 6
 
 423.123
-3 Die Aufnahmeprüfung kann einmal wiederholt werden.
-
 § 24
 Gültigkeit
 1 Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in einen Mittelschullehrgang auf Beginn eines der beiden auf die Prüfung folgenden Schuljahre. *
@@ -269,8 +269,7 @@ es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehande
 Aufnahme in die 1. Klasse aller Schultypen
 1 Wer die 3. Klasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
 1. Klasse einer Mittelschule aufgenommen werden. *
-2
-Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
+2 Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
 an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
 a)
 ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der Mittelschule zu enthalten hat und
@@ -281,16 +280,14 @@ begründen.
 4 Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
 § 27
 Vorzeitige Aufnahme in die 1. Klasse des Gymnasiums
-1 Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
+1
+Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
 2 Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
+3 Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
 
 7
 
 423.123
-3 Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule an-
-
-melden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
-
 3.5. Aufnahme in Speziallehrgänge am Gymnasium
 § 28
 Aufnahme in zweisprachige Lehrgänge
@@ -323,13 +320,14 @@ im Rahmen der verfügbaren Plätze den Lehrgang für Leistungssportlerinnen und
 Hospitantinnen und Hospitanten
 1 Hospitantinnen und Hospitanten besuchen den Unterricht gemäss den vereinbarten
 Bedingungen für eine im Voraus festgelegte Zeitspanne. Anders als in höheren Klassen können als Hospitantinnen und Hospitanten in eine 1. Klasse nur Personen aufgenommen werden, welche die Sekundarstufe I nicht oder nicht regulär durchlaufen haben.
+2 Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schülerinnen und Schüler definitiv aufgenommen werden und eine der ordentlichen Ausbildungen an den Mittelschulen absolvieren.
+
 8
 
 423.123
-2 Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schüle-
+3 Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Ent-
 
-rinnen und Schüler definitiv aufgenommen werden und eine der ordentlichen Ausbildungen an den Mittelschulen absolvieren.
-3 Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Entscheid.
+scheid.
 
 3.7. Aufnahme und Übertritt im Laufe des Lehrgangs
 § 32
@@ -556,7 +554,8 @@ die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
 § 56
 1…*
 2…*
-3…*
+3
+…*
 4…*
 5…*
 6…*
@@ -1317,6 +1316,9 @@ Anhang 03b
 17.05.2023
 17.05.2023
 17.05.2023
+13.12.2023
+13.12.2023
+22.05.2024
 
 01.08.2022
 01.08.2022
@@ -1335,6 +1337,9 @@ Anhang 03b
 01.08.2023
 01.08.2023
 01.08.2023
+01.08.2024
+01.08.2024
+01.08.2024
 
 Anhang 03c
 Anhang 05
@@ -1353,6 +1358,9 @@ Anhang 12b
 Anhang 12c
 Anhang 13b
 Anhang 16a
+§ 13 Abs. 1bis
+Anhang 01b
+Anhang 12c
 
 Änderung
 Titel geändert
@@ -1374,6 +1382,9 @@ geändert
 eingefügt
 Inhalt geändert
 eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
@@ -1403,6 +1414,9 @@ AGS Fundstelle
 2023/05-05
 2023/05-05
 2023/05-05
+2024/03-07
+2024/03-07
+2024/05-06
 
 19
 
@@ -1417,6 +1431,7 @@ Element
 § 4b
 § 6 Abs. 1
 § 12 Abs. 1
+§ 13 Abs. 1bis
 § 14 Abs. 1
 § 14 Abs. 2
 § 15 Abs. 1
@@ -1472,7 +1487,6 @@ Anhang 01a
 Anhang 01a
 Anhang 01a
 Anhang 01b
-Anhang 01b
 
 20
 
@@ -1485,6 +1499,7 @@ Beschluss
 28.02.2018
 04.05.2022
 13.05.2020
+13.12.2023
 13.05.2020
 13.05.2020
 13.05.2020
@@ -1540,7 +1555,6 @@ Beschluss
 03.05.2017
 15.05.2019
 28.10.2015
-03.05.2017
 
 Inkrafttreten
 01.08.2023
@@ -1551,6 +1565,7 @@ Inkrafttreten
 01.08.2018
 01.08.2022
 01.08.2020
+01.08.2024
 01.08.2022
 01.08.2022
 01.08.2022
@@ -1606,7 +1621,6 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2016
-01.08.2017
 
 Änderung
 eingefügt
@@ -1617,6 +1631,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1672,7 +1687,6 @@ Inhalt geändert
 Inhalt geändert
 aufgehoben
 eingefügt
-Inhalt geändert
 
 AGS Fundstelle
 2022/18-08
@@ -1683,6 +1697,7 @@ AGS Fundstelle
 2018/4-13
 2022/12-06
 2020/9-08
+2024/03-07
 2020/9-08
 2020/9-08
 2020/9-08
@@ -1738,10 +1753,11 @@ AGS Fundstelle
 2017/5-21
 2019/3-14
 2016/3-03
-2017/5-21
 
 423.123
 Element
+Anhang 01b
+Anhang 01b
 Anhang 02
 Anhang 02
 Anhang 02a
@@ -1752,6 +1768,8 @@ Anhang 03b
 Anhang 03b
 
 Beschluss
+03.05.2017
+13.12.2023
 28.10.2015
 15.05.2019
 28.10.2015
@@ -1762,6 +1780,8 @@ Beschluss
 04.05.2022
 
 Inkrafttreten
+01.08.2017
+01.08.2024
 01.08.2016
 01.08.2019
 01.08.2016
@@ -1806,6 +1826,7 @@ Anhang 12b
 Anhang 12b
 Anhang 12b
 Anhang 12c
+Anhang 12c
 Anhang 13
 Anhang 13
 Anhang 13a
@@ -1826,9 +1847,6 @@ Anhang 15a
 Anhang 15a
 Anhang 15a
 Anhang 15b
-Anhang 15b
-Anhang 15b
-Anhang 15c
 
 04.05.2022
 28.10.2015
@@ -1865,6 +1883,7 @@ Anhang 15c
 15.05.2019
 17.05.2023
 17.05.2023
+22.05.2024
 09.12.2015
 15.05.2019
 09.12.2015
@@ -1885,9 +1904,6 @@ Anhang 15c
 25.09.2019
 27.10.2021
 15.05.2019
-25.09.2019
-27.10.2021
-27.10.2021
 
 01.08.2022
 01.08.2016
@@ -1924,6 +1940,7 @@ Anhang 15c
 01.08.2019
 01.08.2023
 01.08.2023
+01.08.2024
 01.08.2016
 01.08.2019
 01.08.2016
@@ -1944,11 +1961,10 @@ Anhang 15c
 01.08.2020
 01.08.2022
 01.08.2019
-01.08.2020
-01.08.2022
-01.08.2022
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 aufgehoben
 eingefügt
@@ -1993,30 +2009,30 @@ Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-eingefügt
 Inhalt geändert
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 eingefügt
 Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
 
 AGS Fundstelle
+2017/5-21
+2024/03-07
 2016/3-03
 2019/3-14
 2016/3-03
@@ -2060,6 +2076,7 @@ AGS Fundstelle
 2019/3-14
 2023/05-05
 2023/05-05
+2024/05-06
 2016/3-12
 2019/3-14
 2016/3-12
@@ -2080,14 +2097,14 @@ AGS Fundstelle
 2020/9-03
 2022/10-04
 2019/3-15
-2020/9-03
-2022/10-04
-2022/10-04
 
 21
 
 423.123
 Element
+Anhang 15b
+Anhang 15b
+Anhang 15c
 Anhang 16
 Anhang 16
 Anhang 16a
@@ -2099,6 +2116,9 @@ Anhang 18
 Anhang 19
 
 Beschluss
+25.09.2019
+27.10.2021
+27.10.2021
 13.05.2020
 27.10.2021
 27.10.2021
@@ -2110,6 +2130,9 @@ Beschluss
 27.10.2021
 
 Inkrafttreten
+01.08.2020
+01.08.2022
+01.08.2022
 01.08.2020
 01.08.2022
 01.08.2022
@@ -2173,6 +2196,9 @@ Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2191,6 +2217,9 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2020/9-03
+2022/10-04
+2022/10-04
 2020/9-08
 2022/10-04
 2022/10-04
@@ -2215,7 +2244,7 @@ AGS Fundstelle
 
 423.123
 
-Anhang 1b * (Stand 1. August 2017)
+Anhang 1b * (Stand 1. August 2024)
 1.
 
 Stundentafel Maturitätslehrgänge
@@ -2242,10 +2271,6 @@ Informatik
 Projektunterricht
 Sport
 Total Wochenlektionen 1)
-B. Freifächer
-Griechisch
-Latein
-Italienisch
 
 Klasse
 1.
@@ -2331,8 +2356,12 @@ Klasse
 3
 3
 
-Klasse
+B. Freifächer
+Griechisch
+Latein
+Italienisch
 
+Klasse
 3.
 4
 3 2)
@@ -2350,13 +2379,12 @@ Zwei Lektionen nach dem Besuch des Akzentfachs Alte Sprachen.
 
 *
 
-Anhang 1b zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni
-2015 (SAR 423.123)
+Anhang 1b zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015
+(SAR 423.123)
 
 1
 
 423.123
-
 2.
 
 Fächerangebot
@@ -2382,10 +2410,12 @@ Welche der ausgeschriebenen Akzentfachkurse durchgeführt werden, entscheidet di
 Rektorin beziehungsweise der Rektor.
 2.3. Schwerpunktfächer
 Ausschreibung:
-Latein, Französisch, Italienisch, Spanisch, Physik und Anwendungen der
-Mathematik, Biologie und Chemie, Wirtschaft und Recht, Philosophie/Pädagogik/
-Psychologie, Bildnerisches Gestalten sowie Musik (mit Instrumentalunterricht)
-werden an allen KS ausgeschrieben.
+Latein, Französisch, Italienisch, Spanisch, Physik und Anwendungen der Mathematik,
+Biologie und Chemie, Wirtschaft und Recht, Philosophie/Pädagogik/ Psychologie,
+Bildnerisches Gestalten sowie Musik (mit Instrumentalunterricht) werden an allen KS
+ausgeschrieben. Davon ausgenommen ist die Kantonsschule Stein, an der die
+Schwerpunktfächer Latein, Italienisch, Bildnerisches Gestalten sowie Musik
+(mit Instrumentalunterricht) nicht ausgeschrieben werden.
 Durchführung:
 Welche der ausgeschriebenen Schwerpunktfachkurse
 entscheidet die Rektorin beziehungsweise der Rektor.
@@ -2400,18 +2430,12 @@ Physik, Chemie, Biologie, Anwendungen der Mathematik, Informatik, Geschichte,
 Geografie, Philosophie, Religionslehre, Wirtschaft und Recht, Pädagogik/
 Psychologie, Bildnerisches Gestalten, Musik (mit Instrumentalunterricht) und Sport
 werden an allen KS ausgeschrieben.
-
 2
 
 423.123
 Durchführung:
-Welche der ausgeschriebenen Ergänzungsfachkurse
-entscheidet die Rektorin beziehungsweise der Rektor.
-
-durchgeführt
-
-werden,
-
+Welche der ausgeschriebenen Ergänzungsfachkurse durchgeführt werden, entscheidet
+die Rektorin beziehungsweise der Rektor.
 2.5. Freifächer
 Ausschreibung:
 Latein und Italienisch werden an allen KS ausgeschrieben. Griechisch wird an
@@ -2428,11 +2452,9 @@ Wahlvoraussetzungen und Unvereinbarkeiten
 
 3.1. Grundlagenfach
 Wahlvoraussetzung für Italienisch beziehungsweise Griechisch als Grundlagenfach
-ab der 3. Klasse ist der Besuch des entsprechenden Freifachs in der 1. und.
-2. Klasse.
+ab der 3. Klasse ist der Besuch des entsprechenden Freifachs in der 1. und. 2. Klasse.
 3.2. Unvereinbarkeiten
-Die gleichzeitige Wahl von Französisch beziehungsweise Italienisch als
-Grundlagen- und Schwerpunktfach ist ausgeschlossen.
+Die gleichzeitige Wahl von Französisch beziehungsweise Italienisch als Grundlagenund Schwerpunktfach ist ausgeschlossen.
 Die gleichzeitige Wahl eines Fachs als Schwerpunkt- und Ergänzungsfach ist
 ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als
 Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport
@@ -172440,44 +172462,37 @@ halbe oder ganze Note gerundet.
 
 Seite 297
 
-Anhang 12c
-
 423.123
 
 LEHRPLAN
 WIRTSCHAFTSMITTELSCHULE
 (HANDELSMITTELSCHULE)
 Lehrgang ab Eintritt Schuljahr 2023/24
-August 2023
+August 2024
+
+Anhang 12c zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123)
 
 Inhalt
-
-Grundlagenfächer
-Deutsch ...............................................................................................................................................3
-Französisch .......................................................................................................................................14
-Englisch .............................................................................................................................................45
-Mathematik ........................................................................................................................................75
-Schwerpunktfächer
-Wirtschaft und Recht..........................................................................................................................86
-Finanz- und Rechnungswesen .........................................................................................................104
-Ergänzungsfächer
-Geschichte und Politik .....................................................................................................................122
-Technik und Umwelt ........................................................................................................................133
-EFZ-Fächer
-Technologie und Kommunikation .....................................................................................................139
-Projektmanagement und Kommunikation .........................................................................................152
-Projekte und Prozesse .....................................................................................................................153
-Übrige Fächer
-Italienisch .........................................................................................................................................154
-Spanisch ..........................................................................................................................................184
-Wirtschaftsgeografie ........................................................................................................................194
-Naturwissenschaften........................................................................................................................201
-Wirtschaftspsychologie ....................................................................................................................211
-Physik ..............................................................................................................................................217
-Sport ................................................................................................................................................221
-IDAF / IDPA .....................................................................................................................................236
-
-Lehrplan Wirtschaftsmittelschule 2023
+Fach Deutsch.......................................................................................................................................1
+Fach Französisch...............................................................................................................................13
+Fach Englisch ....................................................................................................................................44
+Fach Mathematik ...............................................................................................................................74
+Fach Wirtschaft und Recht .................................................................................................................87
+Fach Finanz- und Rechnungswesen ................................................................................................105
+Fach Geschichte und Politik .............................................................................................................123
+Fach Technik und Umwelt................................................................................................................135
+Fach Technologie und Kommunikation (TEK) ..................................................................................141
+Fach Projektmanagement und Kommunikation (PRK) .....................................................................154
+Fach Projekte und Prozesse (PRP) .................................................................................................159
+Fach Italienisch ................................................................................................................................169
+Fach Spanisch .................................................................................................................................199
+Fach Wirtschaftsgeografie ...............................................................................................................209
+Fach Naturwissenschaften ...............................................................................................................216
+Fach Wirtschaftspsychologie............................................................................................................226
+Fach Physik .....................................................................................................................................232
+Fach Sport .......................................................................................................................................236
+Fach IDAF / IDPA ............................................................................................................................251
+Anhang zum Lehrplan: in den Berufsmaturitätsfächern vermittelte Handlungskompetenzen............ 254
 
 Fach Deutsch
 1. Allgemeines
@@ -172546,9 +172561,7 @@ Bibliotheken als Quelle für die Recherche nutzen; individuelle Arbeiten und Gru
 Interessen: Interesse an Zeitfragen, an Kunst und Kultur sowie kulturelle Offenheit entwickeln
 Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): elektronische Hilfsmittel bei der Recherche, Dokumentation und
 Präsentation von Fachinhalten einsetzen
-Seite 3
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 1
 
 4. Lerngebiete und fachliche Kompetenzen
 
@@ -172579,8 +172592,7 @@ Die Lernenden können
 1.2 Vorträge,
 Gesprächsbeiträge und
 weitere strukturierte
-Kommunikationssituatione
-n
+Kommunikationssituationen
 
 •
 
@@ -172647,7 +172659,7 @@ IDAF / POU / Hinweise /
 Empfehlungen
 
 Wirksames Präsentieren
-(V&V, IDPA)
+(IDPA)
 Kommunikationskompetenz
 Schulung der Wahrnehmung
 
@@ -172665,7 +172677,7 @@ Unterrichtsinhalte /
 Konkretisierungen
 
 Präsentationswerkzeuge
-(IKA)
+(TEK)
 Auftritts- und
 Präsentationskompetenz
 
@@ -172681,9 +172693,8 @@ literarischen Texten unterscheiden
 sich in einer Auswahl von schriftlichen Textsorten
 angemessen und korrekt ausdrücken
 
-Seite 4
+Seite 2
 
-Lehrplan Wirtschaftsmittelschule 2023
 1.
 
 25
@@ -172750,9 +172761,7 @@ Epochen / Orten (z.B. mit
 Fach Geschichte /
 Geografie)
 
-Seite 5
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 3
 
 Sem.
 
@@ -172848,7 +172857,7 @@ IDAF / POU / Hinweise /
 Empfehlungen
 
 Wirksames Präsentieren
-(V&V, SA)
+(SA)
 
 in ausgewählten Situationen frei sprechen
 verbale und nonverbale Kommunikation bewusst
@@ -172866,7 +172875,7 @@ Kommunikationssituationen
 Unterrichtsinhalte /
 Konkretisierungen
 
-Recherche (V&V, SA, IDPA)
+Recherche (SA, IDPA)
 
 •
 
@@ -172889,9 +172898,8 @@ grundlegende literarische Fachbegriffe für die
 Analyse von lyrischen und dramatischen Texten
 verwenden
 
-Seite 6
+Seite 4
 
-Lehrplan Wirtschaftsmittelschule 2023
 3
 
 3.2 Methoden der Analyse
@@ -172928,9 +172936,7 @@ Sprache, politische Tendenz
 gewisser journalistischer
 Textsorten erkennen
 
-Seite 7
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 5
 
 Sem.
 
@@ -172964,8 +172970,7 @@ Die Lernenden können
 z.B. Debatten
 
 Wirksames Präsentieren
-(V&V, IDPA, Handbuch
-Projekte)
+(IDPA, Handbuch Projekte)
 Interdisziplinäre Debatte
 
 rhetorische Mittel der Rede beschreiben und
@@ -173034,18 +173039,8 @@ Literaturgeschichte
 mindestens eine literarische Epoche in ihrer
 literaturgeschichtlichen Dimension erfassen
 
-3.4 Medien
-
-•
-
-traditionelle und neue Medien in ihren
-Besonderheiten unterscheiden und deren Wirkung
-und Gebrauch reflektieren
-
 30
 12
-
-3
 
 Handbuch Projekte
 (Informationen beurteilen
@@ -173102,9 +173097,19 @@ Porträts von Autoren /
 Epochen / Orten (z.B. mit
 Fach Geschichte / Geo
 
-Seite 8
+Seite 6
 
-Lehrplan Wirtschaftsmittelschule 2023
+3
+
+3.4 Medien
+
+•
+
+traditionelle und neue Medien in ihren
+Besonderheiten unterscheiden und deren Wirkung
+und Gebrauch reflektieren
+
+Seite 7
 
 Sem.
 
@@ -173229,7 +173234,7 @@ IDAF / POU / Hinweise /
 Empfehlungen
 
 Wirksames Präsentieren
-(V&V, SA)
+(SA)
 •
 
 z.B. Gruppenarbeit, Interview,
@@ -173263,9 +173268,8 @@ erfahren
 ein begründetes Werturteil über einen literarischen
 Text abgeben
 
-Seite 9
+Seite 8
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.4 Medien
 
 2
@@ -173284,9 +173288,7 @@ Mediengewohnheiten
 („liken“, Datenschutz,
 „alternative Fakten“, …)
 
-Seite 10
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 9
 
 Sem.
 
@@ -173417,8 +173419,7 @@ Empfehlungen
 Interdisziplinäre
 Vortragsreihe
 
-Verfassen von SA V&V,
-IDPA)
+Verfassen von SA, IDPA
 
 Texte im gesellschaftlichen Umfeld verorten,
 beschreiben und verstehen
@@ -173431,9 +173432,8 @@ Dialog, Vers und Reim, Akt
 und Szene, Erzählperspektive,
 Sprachebene, Ironie
 
-Seite 11
+Seite 10
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.3 Kultur- und
 Literaturgeschichte
 
@@ -173476,9 +173476,7 @@ Mediengewohnheiten
 („liken“, Datenschutz,
 „alternative Fakten“, …)
 
-Seite 12
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 11
 
 Sem.
 
@@ -173624,9 +173622,7 @@ Gestaltung, Kunst, Kultur),
 Literatur der Fremdsprachen
 (Englisch, Französisch)
 
-Seite 13
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 12
 
 Fach Französisch
 1. Allgemeines
@@ -173689,9 +173685,8 @@ Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden
 Wirtschaft und Dienstleistungen nimmt die Beschäftigung mit literarischen und anderen künstlerischen Ausdrucksformen entsprechend der höheren
 Lektionenzahl einen breiteren Raum ein.
 
-Seite 14
+Seite 13
 
-Lehrplan Wirtschaftsmittelschule 2023
 Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
 Referenzrahmen für Sprachen (GER). Das jeweils zu erreichende Niveau nach GER wird im Teil «Lerngebiete und fachliche Kompetenzen» in
 zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich beim Erarbeiten der Fachlehrpläne ebenfalls auf die Deskriptoren des GER und
@@ -173721,9 +173716,7 @@ nutzen; webbasierte Plattformen zur Kommunikation und Publikation im persönlich
 
 4. Lerngebiete und fachliche Kompetenzen
 
-Seite 15
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 14
 
 Sem.
 
@@ -173834,9 +173827,8 @@ persönlichen
 Erfahrungsbereichen (z.B.
 Selbstporträts)
 
-Seite 16
+Seite 15
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -173955,9 +173947,7 @@ Korrespondenz; siehe auch
 Nachfragen per Mail
 Briefwechsel
 
-Seite 17
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 16
 
 3
 
@@ -173972,12 +173962,6 @@ eigenen oder der
 Zielsprache
 
 •
-
-die wichtigsten Inhalte vertrauter mündlicher und
-schriftlicher Texte, je nach Situation, in der
-gemeinsamen oder in der eigenen Sprache mit
-einfachen Formulierungen oder mithilfe eines
-Wörterbuches für andere Personen notieren
 
 4. Sprachreflexion und
 Strategien
@@ -174006,6 +173990,12 @@ Die Lernenden können
 •
 
 2
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
 
 Sprachenlernen mittels Checklisten (und allenfalls
 Einträgen im Dossier in ihrem Sprachenportfolio
@@ -174056,24 +174046,6 @@ umgehen)
 •
 •
 
-4.4. Interaktionsstrategien
-2
-
-•
-•
-•
-•
-
-einfache Gespräche über vertraute oder persönlich
-interessierende Themen führen
-Teile von Gesagtem wiederholen
-andere bitten, das Gesagte zu erklären
-paralinguistische Strategien wie Mimik, Gestik und
-Körpersprache bewusst anwenden
-
-•
-•
-
 Synonymie, Antonymie,
 Definition von Wörtern,
 Paraphrasen
@@ -174084,15 +174056,17 @@ kleinere persönliche Texte
 oder mündliche Beiträge
 Gedichte
 Sprachspiele
-Rollenspiele über Hobbies,
-Ferien, zu Lektüren
-Rollenspiele zu geschäftlichen
-Situationen 
-Telefongespräche, etc.
 
-Seite 18
+Seite 17
 
-Lehrplan Wirtschaftsmittelschule 2023
+4.4. Interaktionsstrategien
+
+•
+•
+•
+
+2
+
 1.
 
 5
@@ -174111,14 +174085,12 @@ Höflichkeitskonventionen
 
 3
 
-Die Lernenden können
 •
 
 •
+•
 
-6. Kultur und
-interkulturelle
-Verständigung
+•
 
 die wichtigsten soziokulturellen Unterschiede (Sitten,
 Denkweisen, Verhalten) zwischen der fremden und
@@ -174129,6 +174101,14 @@ die wichtigsten Höflichkeitskonventionen anwenden
 •
 •
 •
+
+z.B. Jugendsprache
+Gesprächspartner in der
+korrekten Form ansprechen
+formale Anredeformen und
+Grussformeln in Mails und
+Briefen, korrekte
+Dankesformeln
 
 Die Lernenden können
 
@@ -174184,13 +174164,26 @@ der Schweiz
 Gesellschaft
 2
 
-z.B. Jugendsprache
-Gesprächspartner in der
-korrekten Form ansprechen
-formale Anredeformen und
-Grussformeln in Mails und
-Briefen, korrekte
-Dankesformeln
+Rollenspiele über Hobbies,
+Ferien, zu Lektüren
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Die Lernenden können
+
+•
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
 
 •
 
@@ -174213,9 +174206,8 @@ Dienstleistungsbetriebe
 Vergleich welsche und
 italienische Schweiz
 
-Seite 19
+Seite 18
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.6. Literatur und andere
 Künste
 
@@ -174254,9 +174246,8 @@ etc.)
 Zusammenfassungen
 themenbezogene Lieder
 
-Seite 20
+Seite 19
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
 
 10
@@ -174314,9 +174305,8 @@ Prozentsätze
 • vereinfachte literarische Texte
 • Bilder lesen: Bildbeschreibung
 
-Seite 21
+Seite 20
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
 
 15
@@ -174433,9 +174423,7 @@ Spiel auf Französisch
 nachspielen
 Poetryslamprojekt
 
-Seite 22
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 21
 
 3
 
@@ -174462,9 +174450,8 @@ Zusammenfassungen und
 Vereinfachungen von
 Informationen
 
-Seite 23
+Seite 22
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
 
 13
@@ -174592,9 +174579,8 @@ siehe auch 2.1.
 Bewerbung auf Französisch
 verfassen
 
-Seite 24
+Seite 23
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.2. Rezeptionsstrategien
 
 2
@@ -174693,9 +174679,7 @@ angemessen handeln
 die wichtigsten Höflichkeitskonventionen anwenden
 (z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
 
-Seite 25
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 24
 
 2.
 
@@ -174816,9 +174800,8 @@ themenbezogene Lieder
 
 siehe 1. Semester, 2.1.
 
-Seite 26
+Seite 25
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.
 
 10
@@ -174928,9 +174911,8 @@ Erfolgsprodukt)
 •
 •
 
-Seite 27
+Seite 26
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -175073,9 +175055,7 @@ Briefwechsel
 SMS-Sprache
 Teilnahme in Internetforen
 
-Seite 28
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 27
 
 3
 
@@ -175215,9 +175195,8 @@ Rollenspiele zu geschäftlichen
 Situationen 
 Telefongespräche, etc.
 
-Seite 29
+Seite 28
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.
 
 3
@@ -175341,9 +175320,8 @@ Diskussion von aktuellen
 politischen Themen in
 Frankreich
 
-Seite 30
+Seite 29
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.6. Literatur und andere
 Künste
 
@@ -175396,9 +175374,8 @@ z.B. mithilfe des Europäischen Sprachenportfolios
 (ESP) interkulturelle Erfahrungen persönlicher oder
 beruflicher Natur dokumentieren
 
-Seite 31
+Seite 30
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.
 
 7
@@ -175498,9 +175475,8 @@ Vorstellen der
 Praktikumsfirma mit
 Erfahrungsbericht
 
-Seite 32
+Seite 31
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -175638,9 +175614,7 @@ Briefwechsel
 SMS-Sprache
 Teilnahme in Internetforen
 
-Seite 33
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 32
 
 2
 
@@ -175775,9 +175749,8 @@ Rollenspiele zu geschäftlichen
 Situationen 
 Telefongespräche, etc.
 
-Seite 34
+Seite 33
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.
 
 2
@@ -175892,9 +175865,8 @@ Aktuelle politische
 Themen in Frankreich
 diskutieren
 
-Seite 35
+Seite 34
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.6. Literatur und andere
 Künste
 
@@ -175969,9 +175941,8 @@ z.B. mithilfe des Europäischen Sprachenportfolios
 (ESP) interkulturelle Erfahrungen persönlicher oder
 beruflicher Natur dokumentieren
 
-Seite 36
+Seite 35
 
-Lehrplan Wirtschaftsmittelschule 2023
 5.
 
 10
@@ -176077,9 +176048,8 @@ Globalisierung: Vom
 Rohstoff zum
 Endprodukt
 
-Seite 37
+Seite 36
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -176186,9 +176156,8 @@ offizielle Briefe, in denen
 Anliegen vertreten werden,
 kurze Artikel
 
-Seite 38
+Seite 37
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.2. Schriftliche Interaktion
 
 •
@@ -176312,9 +176281,8 @@ oder mündliche Beiträge
 Gedichte
 Sprachspiele
 
-Seite 39
+Seite 38
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.4. Interaktionsstrategien
 
 •
@@ -176450,9 +176418,8 @@ Rechtswesens der Schweiz mit ähnlichen
 Erscheinungen in Ländern der Zielsprache
 vergleichen
 
-Seite 40
+Seite 39
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.5. Wissenschaft, Umwelt
 und Kultur
 
@@ -176556,9 +176523,8 @@ z.B. mithilfe des Europäischen Sprachenportfolios
 (ESP) interkulturelle Erfahrungen persönlicher oder
 beruflicher Natur dokumentieren
 
-Seite 41
+Seite 40
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.
 
 8
@@ -176658,9 +176624,8 @@ Mind-Maps
 
 siehe auch 6.6.
 
-Seite 42
+Seite 41
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -176775,9 +176740,7 @@ Geschäftssprache
 
 Die Lernenden können
 
-Seite 43
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 42
 
 1
 
@@ -176920,9 +176883,7 @@ Gruppenlektüre
 siehe auch 4. und 5.
 Semester 6.6.
 
-Seite 44
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 43
 
 Fach Englisch
 1. Allgemeines
@@ -176987,12 +176948,12 @@ vorgegebene Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Aus
 Lernstrategien eingeübt.
 Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
 Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden.
+
+Seite 44
+
 Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
 Referenzrahmen für Sprachen (GER). Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im Bereich des Niveaus B2,
 was durch erfolgreiches Bestehen des Cambridge First Certificate in English oder einer vergleichbaren schulinternen Schlussprüfung bestätigt wird.
-Seite 45
-
-Lehrplan Wirtschaftsmittelschule 2023
 Konkret bedeutet dies, dass der Studierende / die Studierende „[…] die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen [kann]; [er
 oder sie] versteht im eigenen Spezialgebiet auch Fachdiskussionen. Kann sich so spontan und fliessend verständigen, dass ein normales Gespräch mit
 Muttersprachlern ohne grössere Anstrengung auf beiden Seiten gut möglich ist. Kann sich zu einem breiten Themenspektrum klar und detailliert ausdrücken,
@@ -177026,9 +176987,7 @@ gegeben ist. Die Sprachaufenthalte finden vor den Zertifikatsprüfungen statt un
 
 4. Lerngebiete und fachliche Kompetenzen
 
-Seite 46
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 45
 
 Sem.
 
@@ -177186,10 +177145,9 @@ Die Lernenden können:
 
 4
 
-2.3. Sprachmittlung/
-Mediation (Begriff
-gemäss GER):
-mündlich aus der
+2.3. Sprachmittlung /
+Mediation (Begriff gemäss
+GER): mündlich aus der
 eigenen oder der
 Zielsprache
 
@@ -177226,10 +177184,10 @@ Konkretisierungen
 
 Die Lernenden können:
 
-Seite 47
+Seite 46
 
-Lehrplan Wirtschaftsmittelschule 2023
-3.1. Schriftliche Produktion
+3.1. Schriftliche
+Produktion
 
 •
 •
@@ -177269,9 +177227,8 @@ und Handlungen zu begründen
 •
 
 3.3. Sprachmittlung/
-Mediation (Begriff
-gemäss GER):
-schriftlich aus der
+Mediation (Begriff gemäss
+GER): schriftlich aus der
 eigenen oder der
 Zielsprache
 
@@ -177279,9 +177236,15 @@ Zielsprache
 
 1
 
-1
+Fähigkeit zur schriftlichen
+Verständigung
+(Bezug zu Deutsch,
+Französisch)
 
-2
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte mit einfachen Formulierungen
+oder mithilfe eines Wörterbuches für andere
+Personen notieren
 
 •
 
@@ -177297,15 +177260,6 @@ von Kernpunkten eines
 Textes
 (Bezug zu Deutsch,
 Französisch)
-
-Sprachenlernen mittels Checklisten und Einträgen im
-Dossier in ihrem Sprachenportfolio evaluieren
-mit Hilfe des Sprachenportfolios und mit
-Unterstützung der Lehrperson Ziele zu ihren
-sprachlichen Kompetenzen formulieren und
-Lernschritte planen
-über das Erlernen von verschiedenen Sprachen
-nachdenken
 
 •
 
@@ -177324,49 +177278,9 @@ formulieren
 (Bezug zu allen anderen
 Fächern)
 
-einfache Verstehensstrategien einsetzen (z.B. beim
-Hören und Lesen Schlüsselwörter erkennen oder
-Wörter aus dem Kontext erschliessen)
-erste Lesestrategien wie überfliegendes Lesen,
-selektives Lesen, Querlesen gezielt einsetzen
-Wörterbücher und elektronische Medien als
-Lernhilfen adäquat anwenden
-
-•
-
-Verständigungsprobleme
-erkennen; Verwendung von
-zweisprachigen und von
-Online Wörterbüchern
-Lesetechniken, Methoden des
-scanning / skimming
-
-Verständnis von
-Kernpunkten eines Textes
-Kritisch-forschendes Denken
-Umgang mit Komplexität
-(Bezug zu Deutsch,
-Französisch)
-
-•
-
-4.2. Rezeptionsstrategien
-
-•
-•
-•
-
-Fähigkeit zur schriftlichen
-Verständigung
-(Bezug zu Deutsch,
-Französisch)
-
-die wichtigsten Inhalte vertrauter mündlicher und
-schriftlicher Texte mit einfachen Formulierungen
-oder mithilfe eines Wörterbuches für andere
-Personen notieren
-
 4.1. Selbstevaluation
+
+•
 
 •
 
@@ -177413,15 +177327,30 @@ adressatengerechtes
 Schreiben (effect on target
 reader) üben
 
-•
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
 
 •
 
 •
 
-Seite 48
+Seite 47
 
-Lehrplan Wirtschaftsmittelschule 2023
+4.2. Rezeptionsstrategien
+1
+
+2
+
+•
+•
+•
+
 4.3. Produktionsstrategien
 1
 
@@ -177451,15 +177380,7 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 1
 
-1
-
-1
-
 3
-
-1
-
-1
 
 1
 
@@ -177473,18 +177394,25 @@ Lehrplan Wirtschaftsmittelschule 2023
 Merkmale
 5.1. Soziokulturelle
 Unterschiede und
-Höflichkeitskonventio
-nen
+Höflichkeitskonventionen
+
 6. Kultur und
 interkulturelle
 Verständigung
 
-mit dem vorhandenen Sprachmaterial umgehen, um
-neue Ausdrucksweisen zu erschliessen
-den Schreibprozess planen (d.h. mit
-Textproduktionsstrategien wie Brainstorming,
-Gliederung der Ideen, Entwerfen und Überarbeiten
-umgehen)
+Verständigungsprobleme
+erkennen; Verwendung von
+zweisprachigen und von
+Online Wörterbüchern
+Lesetechniken, Methoden des
+scanning / skimming
+
+Verständnis von
+Kernpunkten eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch,
+Französisch)
 
 •
 
@@ -177496,11 +177424,6 @@ verschiedene schriftliche
 Sprachebenen (register)
 (Bezug zu Deutsch,
 Französisch)
-
-einfache Gespräche über vertraute oder
-interessierende Themen führen
-Teile von Gesagtem wiederholen
-andere bitten, das Gesagte zu erklären
 
 •
 •
@@ -177529,6 +177452,29 @@ Sozialkompetenzen,
 Umgangsformen
 (Bezug zu allen anderen
 Fächern)
+
+einfache Verstehensstrategien einsetzen (z.B. beim
+Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+erste Lesestrategien wie überfliegendes Lesen,
+selektives Lesen, Querlesen gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+
+•
+
+mit dem vorhandenen Sprachmaterial umgehen, um
+neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+einfache Gespräche über vertraute oder
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+
+•
 
 •
 
@@ -177575,8 +177521,23 @@ vergleichen
 
 Medienbildung
 Informations- und
-Kommunikationstechnologie
-n (IKT- Kompetenzen)
+Kommunikationstechnologien (IKT- Kompetenzen)
+
+Seite 48
+
+1
+
+1
+
+1
+
+1
+
+1
+
+3
+
+1
 
 6.3. Wirtschaft und
 Gesellschaft
@@ -177615,16 +177576,6 @@ englischsprachiger Länder
 sowie deren
 Bildungssysteme und
 Rechtsformen kennenlernen
-
-Seite 49
-
-Lehrplan Wirtschaftsmittelschule 2023
-
-1
-
-1
-
-3
 
 6.5. Wissenschaft, Umwelt
 und Kultur
@@ -177695,20 +177646,15 @@ Fächer
 2
 
 •
-
-1
-
-1
-
 6.7 Dokumentation
-interkultureller
-Erfahrung
+interkultureller Erfahrung
+1
+
+1
 
 •
 
-Seite 50
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 49
 
 Sem.
 
@@ -177856,7 +177802,6 @@ Die Lernenden können:
 
 10
 
-2.3.
 4
 
 Kurze Mitteilungen (private
@@ -177876,10 +177821,10 @@ und Interaktion
 
 6
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
+2.3.Sprachmittlung /
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
 Zielsprache
 
 •
@@ -177908,9 +177853,7 @@ Konkretisierungen
 
 •
 
-Seite 51
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 50
 
 2
 
@@ -177934,6 +177877,8 @@ Die Lernenden können:
 
 8
 
+2
+
 5
 
 2
@@ -177943,12 +177888,6 @@ Die Lernenden können:
 2
 
 3
-
-•
-•
-
-3.3.
-2
 
 •
 
@@ -177966,11 +177905,13 @@ kurze Berichte in einem üblichen Standardformat
 schreiben, um Sachinformationen weiterzugeben
 und Handlungen zu begründen
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): schriftlich aus
-der eigenen oder der
-Zielsprache
+•
+•
+
+3.3.Sprachmittlung/Mediati
+on (Begriff gemäss GER):
+schriftlich aus der eigenen
+oder der Zielsprache
 
 •
 
@@ -178075,9 +178016,8 @@ Lernhilfen adäquat anwenden
 
 •
 
-Seite 52
+Seite 51
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.3. Produktionsstrategien
 2
 
@@ -178129,8 +178069,8 @@ Lehrplan Wirtschaftsmittelschule 2023
 Merkmale
 5.1. Soziokulturelle
 Unterschiede und
-Höflichkeitskonventio
-nen
+Höflichkeitskonventionen
+
 6. Kultur und
 interkulturelle
 Verständigung
@@ -178232,8 +178172,7 @@ vergleichen
 
 Medienbildung
 Informations- und
-Kommunikationstechnologie
-n (IKT- Kompetenzen)
+Kommunikationstechnologien (IKT- Kompetenzen)
 
 6.3. Wirtschaft und
 Gesellschaft
@@ -178273,9 +178212,7 @@ sowie deren
 Bildungssysteme und
 Rechtsformen kennenlernen
 
-Seite 53
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 52
 
 2
 
@@ -178357,14 +178294,11 @@ Fächer
 1
 
 6.7 Dokumentation
-interkultureller
-Erfahrung
+interkultureller Erfahrung
 
 •
 
-Seite 54
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 53
 
 Sem.
 
@@ -178489,9 +178423,8 @@ und Nachfragen beantworten
 •
 •
 
-Seite 55
+Seite 54
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -178507,8 +178440,6 @@ Lehrplan Wirtschaftsmittelschule 2023
 •
 •
 
-2.3.
-
 3
 
 3
@@ -178517,10 +178448,10 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 17
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
+2.3.Sprachmittlung /
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
 Zielsprache
 
 •
@@ -178533,9 +178464,8 @@ oder technische Anweisungen) mit einfachen
 Formulierungen oder mithilfe von Umschreibungen
 weitergeben
 
-3. Schriftliche
-Produktion und
-Interaktion
+3. Schriftliche Produktion
+und Interaktion
 
 Die Lernenden können:
 
@@ -178648,9 +178578,8 @@ Französisch)
 
 •
 
-Seite 56
+Seite 55
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.2. Schriftliche Interaktion
 3
 
@@ -178775,7 +178704,7 @@ Notizen schreiben
 •
 
 •
-3.3.
+
 3
 
 4
@@ -178786,10 +178715,10 @@ Notizen schreiben
 
 3
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): schriftlich aus
-der eigenen oder der
+3.3. Sprachmittlung /
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
 Zielsprache
 
 •
@@ -178839,12 +178768,17 @@ Wörterbuches für andere Personen notieren
 •
 •
 
-Seite 57
+Seite 56
 
-Lehrplan Wirtschaftsmittelschule 2023
 3
 
 1
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
 
 3
 
@@ -178860,21 +178794,14 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 1
 
-5. Soziokulturelle
-Merkmale
-5.1. Soziokulturelle
-Unterschiede und
-Höflichkeitskonventio
-nen
-
-6. Kultur und
-interkulturelle
-Verständigung
-
 Die Lernenden können:
 •
 
 •
+
+6. Kultur und
+interkulturelle
+Verständigung
 
 3
 
@@ -179037,9 +178964,8 @@ Grussformeln)
 
 •
 
-Seite 58
+Seite 57
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.6. Literatur und andere
 Künste
 3
@@ -179050,13 +178976,11 @@ Künste
 2
 •
 
+6.7 Dokumentation
+interkultureller Erfahrung
 3
 
 1
-
-6.7 Dokumentation
-interkultureller
-Erfahrung
 
 •
 
@@ -179114,9 +179038,7 @@ Textinterpretation
 (Bezug zu Deutsch,
 Französisch)
 
-Seite 59
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 58
 
 Sem.
 
@@ -179248,9 +179170,8 @@ und Nachfragen beantworten
 
 •
 
-Seite 60
+Seite 59
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -179266,8 +179187,6 @@ Lehrplan Wirtschaftsmittelschule 2023
 •
 •
 
-2.3.
-
 4
 
 3
@@ -179280,10 +179199,10 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 7
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
+2.3. Sprachmittlung /
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
 Zielsprache
 
 •
@@ -179401,18 +179320,9 @@ Französisch)
 •
 •
 
-Seite 61
+Seite 60
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.2. Schriftliche Interaktion
-4
-
-•
-•
-
-6
-
-3.3.
 4
 
 4
@@ -179424,11 +179334,18 @@ Lehrplan Wirtschaftsmittelschule 2023
 4
 
 •
+•
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): schriftlich aus
-der eigenen oder der
+6
+
+4
+
+•
+
+3.3. Sprachmittlung /
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
 Zielsprache
 
 •
@@ -179600,12 +179517,17 @@ Anforderungen in schriftlicher Form
 •
 •
 
-Seite 62
+Seite 61
 
-Lehrplan Wirtschaftsmittelschule 2023
 4
 
 1
+
+5. Soziokulturelle
+Merkmale
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
 
 4
 
@@ -179621,21 +179543,14 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 1
 
-5. Soziokulturelle
-Merkmale
-5.1. Soziokulturelle
-Unterschiede und
-Höflichkeitskonventio
-nen
-
-6. Kultur und
-interkulturelle
-Verständigung
-
 Die Lernenden können:
 •
 
 •
+
+6. Kultur und
+interkulturelle
+Verständigung
 
 4
 
@@ -179686,8 +179601,7 @@ diskutieren
 
 Medienbildung
 Informations- und
-Kommunikationstechnologie
-n (IKT- Kompetenzen)
+Kommunikationstechnologien (IKT- Kompetenzen)
 
 aus dem eigenen Erfahrungsbereich vertraute
 Organisationsformen in Wirtschaft und Gesellschaft
@@ -179793,9 +179707,8 @@ Grussformeln)
 
 •
 
-Seite 63
+Seite 62
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.6. Literatur und andere
 Künste
 
@@ -179808,13 +179721,11 @@ Künste
 •
 •
 
+6.7 Dokumentation
+interkultureller Erfahrung
 4
 
 2
-
-6.7 Dokumentation
-interkultureller
-Erfahrung
 
 •
 
@@ -179865,9 +179776,7 @@ interkulturellen Arbeitsumfeld
 entwickeln
 Bezug zu allen Fächern
 
-Seite 64
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 63
 
 Sem.
 
@@ -179992,9 +179901,8 @@ und Nachfragen beantworten
 
 •
 
-Seite 65
+Seite 64
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -180007,8 +179915,6 @@ Lehrplan Wirtschaftsmittelschule 2023
 •
 •
 
-2.3.
-
 5
 
 4/2
@@ -180017,11 +179923,11 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 24/18
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
-Zielsprache
+2.3.
+Sprachmittlung/Mediation
+(Begriff gemäss GER):
+mündlich aus der eigenen
+oder der Zielsprache
 
 •
 
@@ -180125,9 +180031,8 @@ das Vertreten der eigenen
 Meinung ausdrücklich
 erwünscht ist)
 
-3. Schriftliche
-Produktion und
-Interaktion
+3. Schriftliche Produktion
+und Interaktion
 
 •
 5
@@ -180173,9 +180078,8 @@ bewältigen
 
 •
 
-Seite 66
+Seite 65
 
-Lehrplan Wirtschaftsmittelschule 2023
 5
 
 5
@@ -180217,20 +180121,11 @@ Die Lernenden können:
 
 1
 
-5
-
 1
 
 5
 
 8
-
-Lesestrategien anwenden,
-Querverweise visualisieren
-Sensibilität für die
-verschiedenen Leseziele
-mithilfe von Alltagstexten und
-–situationen fördern
 
 Verständnis von
 Kernpunkten eines Textes
@@ -180290,16 +180185,6 @@ anderen Kultur
 (Bezug zu allen anderen
 Fächern)
 
-eine Vielfalt von Verstehensstrategien einsetzen
-(z.B. beim Hören und Lesen Schlüsselwörter
-erkennen oder Wörter aus dem Kontext
-erschliessen)
-Lesestrategien wie überfliegendes Lesen, selektives
-Lesen, Querlesen, Vermutungen über den weiteren
-Textverlauf oder intelligentes Raten gezielt einsetzen
-Wörterbücher und elektronische Medien adäquat
-anwenden
-
 •
 
 mit dem vorhandenen Sprachmaterial kreativ
@@ -180323,8 +180208,26 @@ Körpersprache bewusst anwenden
 Merkmale
 5.1. Soziokulturelle
 Unterschiede und
-Höflichkeitskonventio
-nen
+Höflichkeitskonventionen
+
+5
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die
+verschiedenen Leseziele
+mithilfe von Alltagstexten und
+–situationen fördern
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
 
 6. Kultur und
 interkulturelle
@@ -180342,9 +180245,7 @@ angemessen handeln
 
 Die Lernenden können:
 
-Seite 67
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 66
 
 5
 
@@ -180535,12 +180436,10 @@ Textinterpretation
 Bezug zu Deutsch,
 Französisch)
 
-Seite 68
+Seite 67
 
-Lehrplan Wirtschaftsmittelschule 2023
 6.7 Dokumentation
-interkultureller
-Erfahrung
+interkultureller Erfahrung
 
 5
 
@@ -180585,9 +180484,7 @@ Bezug zu vielen
 geisteswissenschaftlichen
 Fächern
 
-Seite 69
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 68
 
 Sem.
 
@@ -180611,6 +180508,8 @@ Die Lernenden können:
 
 1.1. Hörverstehen und
 Seh-/ Hörverstehen
+
+•
 
 Unterrichtsinhalte /
 Konkretisierungen
@@ -180688,8 +180587,6 @@ Argumentationsfähigkeit
 Einordnen von spezifischen
 Aspekten ins grosse Ganze
 
-•
-
 5/6
 
 6
@@ -180717,9 +180614,8 @@ Themen aus ihren Interessen- bzw. beruflichen
 Spezialgebieten zusammenhängend präsentieren
 und Nachfragen beantworten
 
-Seite 70
+Seite 69
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.2. Mündliche Interaktion
 
 •
@@ -180732,7 +180628,6 @@ Lehrplan Wirtschaftsmittelschule 2023
 •
 •
 
-2.3.
 6
 
 2/3
@@ -180741,17 +180636,41 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 6/16
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
-Zielsprache
-
-•
+6
 
 6
 
-3
+2.3. Sprachmittlung /
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+3. Schriftliche
+Produktion und
+Interaktion
+
+•
+
+Vertreten der eigenen
+Meinung und der eigenen
+Interessen
+Problemlösungsstrategien
+und Reaktionen auf
+Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+Treffen gemeinsamer
+Entscheidungen
+Teamfähigkeit
+Mitverantwortung für die
+anderen
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+•
 
 Mediation von einer Sprache
 zur anderen Sprache,
@@ -180807,13 +180726,6 @@ Eigenverantwortung
 (Bezug zu Deutsch und
 Französisch)
 
-3.1. Schriftliche Produktion
-
-•
-
-3.2. Schriftliche Interaktion
-3/8
-
 •
 
 wichtige Aussagen zu Themen von persönlichem
@@ -180821,39 +180733,25 @@ oder aktuellem Interesse (z.B. den Wetterbericht
 oder technische Anweisungen) anderen Personen
 erklärend weitergeben
 
+•
+•
+
 Die Lernenden können:
+
+3.1. Schriftliche
+Produktion
+
+•
+
+3.2. Schriftliche Interaktion
+
+•
+
+•
 
 3/8
 
-6
-
-Vertreten der eigenen
-Meinung und der eigenen
-Interessen
-Problemlösungsstrategien
-und Reaktionen auf
-Veränderungen
-Gesprächsführung und
-adäquate Reaktion auf das
-Gegenüber
-Treffen gemeinsamer
-Entscheidungen
-Teamfähigkeit
-Mitverantwortung für die
-anderen
-(Bezug zu Fächern, in denen
-das Vertreten der eigenen
-Meinung ausdrücklich
-erwünscht ist)
-
-•
-
-3. Schriftliche
-Produktion und
-Interaktion
-
-•
-6
+3/8
 
 In Partnerarbeit Informationen
 erfragen
@@ -180881,28 +180779,27 @@ auch weniger routinemässige Situationen mündlich
 bewältigen
 
 •
+
 •
+
+Seite 70
+
+6
+
+6
+
+3
 
 4. Sprachreflexion und
 Strategien
 
-•
-•
-
-•
-
 Die Lernenden können:
 
-Seite 71
-
-Lehrplan Wirtschaftsmittelschule 2023
 4.2. Rezeptionsstrategien
 
-6
+•
 
 1
-
-•
 
 •
 •
@@ -180928,24 +180825,11 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 1
 
-6
-
 1
 
 6
 
 12
-
-6
-
-1
-
-Lesestrategien anwenden,
-Querverweise visualisieren
-Sensibilität für die
-verschiedenen Leseziele
-mithilfe von Alltagstexten und
-–situationen fördern
 
 Verständnis von
 Kernpunkten eines Textes
@@ -180991,8 +180875,6 @@ Perspektivenwechsel
 (Bezug Deutsch,
 Französisch)
 
-•
-
 Anhand von Originaltexten,
 Filmen, Nachrichten kulturelle
 Unterschiede verdeutlichen
@@ -181006,26 +180888,6 @@ Neugier gegenüber einer
 anderen Kultur
 Bezug zu allen anderen
 Fächern)
-
-•
-
-Medien, Bildgeschichten,
-Rollenspiele einsetzen
-
-Selbstbewusstsein,
-Selbstmotivation,
-Lernstrategien,
-Umgangsformen
-
-eine Vielfalt von Verstehensstrategien einsetzen
-(z.B. beim Hören und Lesen Schlüsselwörter
-erkennen oder Wörter aus dem Kontext
-erschliessen)
-Lesestrategien wie überfliegendes Lesen, selektives
-Lesen, Querlesen, Vermutungen über den weiteren
-Textverlauf oder intelligentes Raten gezielt einsetzen
-Wörterbücher und elektronische Medien adäquat
-anwenden
 
 •
 
@@ -181050,14 +180912,30 @@ Körpersprache bewusst anwenden
 Merkmale
 5.1. Soziokulturelle
 Unterschiede und
-Höflichkeitskonventio
-nen
+Höflichkeitskonventionen
+
+6
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die
+verschiedenen Leseziele
+mithilfe von Alltagstexten und
+–situationen fördern
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
 
 6. Kultur und
 interkulturelle
 Verständigung
-6.1. Persönliches und
-berufliches Umfeld
 
 Die Lernenden können:
 •
@@ -181067,21 +180945,79 @@ Denkweisen, Verhalten) zwischen der fremden und
 der eigenen Sprachgemeinschaft erkennen und
 angemessen handeln
 
+•
+
 Die Lernenden können:
+
+Seite 71
+
+6
+
+6
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
 •
 
 Erfahrungen aus ihrem gewohnten Umfeld mit
 Berichten über ähnliche Ereignisse oder Situationen
 aus fremden Kulturen vergleichen
 
-Seite 72
+•
 
-Lehrplan Wirtschaftsmittelschule 2023
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
 6.2. Zeitgeschehen und
 Medien
-6
 
 •
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+•
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologie
+n (IKT- Kompetenzen)
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+mit entsprechenden Erscheinungen im Bereich der
+Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+•
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+Bezug zu vbr
 
 1
 •
@@ -181100,25 +181036,7 @@ Gesellschaft
 
 •
 
-•
-
-Unternehmen, Produkt oder
-Dienstleistungen präsentieren
-
-Kommunikationsfähigkeit
-Arbeiten mit Statistiken
-Bezug zu vbr
-
-aus dem eigenen Erfahrungsbereich vertraute
-Organisationsformen in Wirtschaft und Gesellschaft
-mit entsprechenden Erscheinungen im Bereich der
-Zielsprache vergleichen
-Aspekte der Schweiz als vielsprachiges Land mit
-unterschiedlichen kulturellen und wirtschaftlichen
-Eigenheiten in Grundzügen Aussenstehenden
-vorstellen
-
-•
+6.4. Staat und Recht
 
 •
 
@@ -181157,6 +181075,37 @@ Kulturanlässe einbeziehen
 Bewusstsein für kulturelle
 Unterschiede
 
+1
+
+1
+
+•
+
+•
+
+Seite 72
+
+6.6. Literatur und andere
+Künste
+
+•
+
+•
+6
+
+5
+•
+•
+
+6.7 Dokumentation
+interkultureller Erfahrung
+
+6
+
+2
+
+•
+
 literarische Texte (Kurzgeschichten, Gedichte,
 Theaterstücke, Romane) von unterschiedlicher
 Komplexität, vorzugsweise aus der Literatur des
@@ -181171,6 +181120,15 @@ Künsten beschreiben, einordnen und diskutieren
 eigene Beobachtungen zu kulturellen Werken und
 Phänomenen vorlegen und Interpretationsansätze
 entwickeln
+
+•
+
+Kritische Auseinandersetzung mit literarischem
+Kanon sowie zeitgenössischer Literatur aus allen mit
+den englischsprachigen Sprachräumen assoziierten
+Ländern (vgl. 6.6)
+
+•
 
 •
 
@@ -181189,72 +181147,6 @@ Handlungsort, Sprache
 Methodenkompetenzen,
 Lesetechnik, Kreativität
 Neugierde, Selbstmotivation
-
-6.6. Literatur und andere
-Künste
-
-•
-
-•
-6
-
-Medienbildung
-Informations- und
-Kommunikationstechnologie
-n (IKT- Kompetenzen)
-
-•
-
-6.4. Staat und Recht
-1
-
-1
-
-Nachrichtensendungen aus
-verschiedenen Medien
-vergleichen, diskutieren
-Reden analysieren und
-diskutieren
-
-Merkmale der Berichterstattung über Fragen des
-Zeitgeschehens in den Medien der Zielsprache
-erfassen und mit der Wahrnehmung der
-Sachverhalte in der eigenen Kultur vergleichen
-die Medienlandschaft in der Zielsprache in ihren
-Grundzügen verstehen
-
-5
-•
-•
-
-•
-
-•
-
-Präsentation
-Textinterpretation
-(Bezug Deutsch,
-Französisch)
-
-Seite 73
-
-Lehrplan Wirtschaftsmittelschule 2023
-6.7 Dokumentation
-interkultureller
-Erfahrung
-
-6
-
-2
-
-•
-
-Kritische Auseinandersetzung mit literarischem
-Kanon sowie zeitgenössischer Literatur aus allen mit
-den englischsprachigen Sprachräumen assoziierten
-Ländern (vgl. 6.6)
-
-•
 
 Lektüre und Dokumentation
 der kritischen
@@ -181278,9 +181170,12 @@ Französisch aufgrund
 vergleichbarer kolonialer
 Erfahrungen
 
-Seite 74
+Präsentation
+Textinterpretation
+(Bezug Deutsch,
+Französisch)
 
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 73
 
 Fach Mathematik
 1. Allgemeines
@@ -181347,9 +181242,7 @@ sprachlich gewandt und verständlich ausdrücken
 Arbeits-und Lernverhalten: Beharrlichkeit, Sorgfalt, Konzentrationsfähigkeit, Exaktheit und Problemlöseverhalten durch mathematische Strenge
 weiterentwickeln und sich neues Wissen mit Neugier und Leistungsbereitschaft aneignen
 
-Seite 75
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 74
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -181486,9 +181379,10 @@ Pascal‘sches Dreieck
 Stellenwertsysteme
 (Dezimal-, Dualsystem)
 
+Seite 75
+
 Seite 76
 
-Lehrplan Wirtschaftsmittelschule 2023
 1.
 
 20
@@ -181592,7 +181486,6 @@ Formvariablen
 
 Seite 77
 
-Lehrplan Wirtschaftsmittelschule 2023
 1.
 
 20
@@ -181743,7 +181636,6 @@ Normale einer Gerade
 
 Seite 78
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
 
 9
@@ -181867,7 +181759,6 @@ lineare Gleichungssysteme
 
 Seite 79
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
 
 21
@@ -181955,7 +181846,6 @@ Statistik: Lineare Regression
 
 Seite 80
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.
 
 18
@@ -182086,7 +181976,6 @@ Korrelationskoeffizient
 
 Seite 81
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.
 
 6
@@ -182211,7 +182100,6 @@ Rechnungswesen
 
 Seite 82
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.
 
 18
@@ -182353,7 +182241,6 @@ Ungleichungen
 
 Seite 83
 
-Lehrplan Wirtschaftsmittelschule 2023
 5.
 
 15
@@ -182383,6 +182270,10 @@ lösen
 5.
 
 21
+
+9
+
+•
 
 Tangentenproblem
 
@@ -182436,31 +182327,12 @@ Renten anwenden
 
 Endwert- und Barwert
 
-•
-
-lineare Optimierungsprobleme mit zwei Variablen
-grafisch veranschaulichen und lösen
-
-•
-
-Lineare Optimierung:
-
 13. Finanz- und
 Wirtschaftsmathematik
 
 Die Lernenden können
 
 13.1. Finanzmathematik
-
-•
-
-9
-
-13.2.
-Wirtschaftsmathematik:
-Lineare Optimierung
-
-12
 
 •
 
@@ -182473,6 +182345,21 @@ Barwertmodelle
 Renditeberechnungen für
 Finanzanlagen
 
+Seite 84
+
+13.2.
+Wirtschaftsmathematik:
+Lineare Optimierung
+
+•
+
+lineare Optimierungsprobleme mit zwei Variablen
+grafisch veranschaulichen und lösen
+
+•
+
+Lineare Optimierung:
+
 Logistik-Probleme
 
 - Formulierung und
@@ -182482,6 +182369,9 @@ Ungleichungen
 (Planungspolygon)
 - Formulierung und
 Darstellung der Zielfunktion
+
+12
+
 - Optimierung algebraisch
 (Geradenschnittpunkte in
 die Zielfunktion einsetzen)
@@ -182490,10 +182380,6 @@ und graphisch
 Zielfunktion)
 - Anwendung in
 wirtschaftlichem Kontext
-
-Seite 84
-
-Lehrplan Wirtschaftsmittelschule 2023
 5.-6.
 
 0-29
@@ -182519,6 +182405,20 @@ von zufälligen Vorgängen in der realen Welt erklären
 die Grundbegriffe aus der Theorie der diskreten
 Zufallsexperimente erklären
 
+0-11
+
+0-18
+
+6.
+
+22
+
+14.2. Mehrstufige
+Zufallsexperimente
+
+13. Finanz- und
+Wirtschaftsmathematik
+
 •
 
 Verteilungen der Ergebnisse von einstufigen
@@ -182531,26 +182431,6 @@ Verteilungen der Ergebnisse von mehrstufigen,
 diskreten Zufallsexperimenten durch
 Baumdiagramme visualisieren sowie für
 Wahrscheinlichkeitsberechnungen nutzen
-
-0-11
-
-0-18
-
-6.
-
-22
-
-22
-
-14.2. Mehrstufige
-Zufallsexperimente
-
-13. Finanz- und
-Wirtschaftsmathematik
-13.3.
-Wirtschaftsmathematik:
-Preisbildung bei
-Monopolen
 
 •
 
@@ -182572,6 +182452,30 @@ Zufallsexperimente
 
 Pfadregeln (Baumdiagramm)
 
+Lebensversicherung,
+Sterbetafel,
+Lebenserwartung
+(Glücks-) Spiele
+Bezug zur Statistik
+Gesetz der grossen Zahlen
+
+Die Lernenden können
+
+Seite 85
+
+22
+
+13.3.
+Wirtschaftsmathematik:
+Preisbildung bei
+Monopolen
+
+•
+
+die Preisbildung bei Monopolen erklären sowie mit
+einfachen Modellen den optimalen Preis und die
+Gewinnzone ermitteln
+
 •
 
 Preisbildungsprobleme:
@@ -182581,26 +182485,10 @@ Grenzkostenfunktionen,
 Optimierung (mittels
 Differentialrechnung)
 
-Lebensversicherung,
-Sterbetafel,
-Lebenserwartung
-(Glücks-) Spiele
-Bezug zur Statistik
-Gesetz der grossen Zahlen
-
-Die Lernenden können
-•
-
-die Preisbildung bei Monopolen erklären sowie mit
-einfachen Modellen den optimalen Preis und die
-Gewinnzone ermitteln
-
 Synergie zum Fach
 Wirtschaft (BWL)
 
-Seite 85
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 86
 
 Fach Wirtschaft und Recht
 1. Allgemeines
@@ -182661,9 +182549,7 @@ Gesellschaftsordnung. Damit verbunden erlangen sie eine juristische Mithörkompe
 von Fällen) sowie die Fähigkeit, bei rechtlichen Wertkonflikten sowohl gegenüber dem Rechtsstaat als auch gegenüber anderen Rechtssubjekten
 Entscheidungen treffen zu können. Die Lernenden gelangen zur Einsicht, dass die – evolutiv veränderbaren – Gesetze die Beziehungen zwischen den
 Mitgliedern einer Gesellschaft strukturieren und organisieren, zur Konfliktlösung beitragen und dass eine Gesellschaft ohne Gesetze nicht funktionsfähig ist.
-Seite 86
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 87
 
 3. Überfachliche Kompetenzen
 Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
@@ -182676,9 +182562,7 @@ skizzieren, welche helfen, sich, seinen Mitmenschen und der Umwelt Sorge zu trag
 • Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): wirtschaftliche und rechtliche Problemstellungen mit Hilfe von Medien
 allein und im Team analysieren; Lösungsvarianten entwickeln, bewerten und einer Entscheidung zuführen
 
-Seite 87
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 88
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -182861,9 +182745,8 @@ Vernetzung:
 Bewerbung Praktikum,
 Einführung Prozesseinheit
 
-Seite 88
+Seite 89
 
-Lehrplan Wirtschaftsmittelschule 2023
 1
 
 24
@@ -182980,9 +182863,7 @@ die Regeln zum Übergang von Eigentum erklären
 ZGB 641, ZGB 655ff, ZGB
 713ff, ZGB 933ff
 
-Seite 89
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 90
 
 Sem.
 
@@ -183072,9 +182953,8 @@ Produkt-, evtl. Preisdefinition
 und Marktabklärung für
 Miniunternehmen
 
-Seite 90
+Seite 91
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
 
 32
@@ -183160,9 +183040,8 @@ des Familienoberhauptes,
 Gefährdungshaftung), Folgen
 der Haftung
 
-Seite 91
+Seite 92
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.5 OR: Kaufvertrag
 
 •
@@ -183218,9 +183097,7 @@ tionen: Vertreter einladen
 Iconomix-Lehrmaterial:
 Leasing
 
-Seite 92
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 93
 
 Sem.
 
@@ -183361,9 +183238,8 @@ Aktien und Obligationen,
 Anlagefonds
 Verbindung FRW
 
-Seite 93
+Seite 94
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.
 
 25
@@ -183520,9 +183396,7 @@ Erbschaftssteuer
 Besuch bei einem Notar oder
 beim Erbschaftsamt
 
-Seite 94
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 95
 
 3.
 
@@ -183624,9 +183498,7 @@ und Nachhaltigkeit
 bearbeiten
 Iconomix-Lehrmaterial
 
-Seite 95
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 96
 
 Sem.
 
@@ -183721,9 +183593,7 @@ zum FRW
 Vernetzung
 Bankkonto Miniunternehmen
 
-Seite 96
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 97
 
 4.
 
@@ -183782,9 +183652,7 @@ Verbindung
 zur VWL (Wohnungs-,
 Mietmarkt)
 
-Seite 97
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 98
 
 4.
 
@@ -183906,9 +183774,7 @@ Konjunkturdaten, eigene
 Prognosen erstellen
 Iconomix-Lehrmaterial
 
-Seite 98
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 99
 
 Sem.
 
@@ -184010,9 +183876,7 @@ usw.) bearbeiten
 Verbindung
 zur VWL (externe Effekte)
 
-Seite 99
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 100
 
 5.
 
@@ -184121,9 +183985,7 @@ Besuch eines Vertreters der
 Schuldenberatung
 Aargau/Solothurn
 
-Seite 100
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 101
 
 5.
 
@@ -184226,9 +184088,7 @@ Verbindung
 zur BWL (Personalpolitik)
 zum Recht (Arbeitsvertrag)
 
-Seite 101
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 102
 
 Sem.
 
@@ -184292,9 +184152,7 @@ zur VWL (Staatsfinanzen)
 zum FRW (Mehrwerts-,
 Verrechnungssteuer)
 
-Seite 102
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 103
 
 6.
 
@@ -184433,9 +184291,7 @@ Arbeitsteilung und Handel,
 Parallelimporte, Europäische
 Währungsunion
 
-Seite 103
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 104
 
 Fach Finanz- und Rechnungswesen
 1. Allgemeines
@@ -184485,9 +184341,7 @@ verschiedenen Interessengruppen an die Unternehmung gestellt werden.
 Zudem zeigt der Unterricht die fächerübergreifenden Zusammenhänge zur Volkswirtschaftslehre, zur Betriebswirtschaftslehre, zum Wirtschaftsrecht und zu
 quantitativen Methoden. (Quelle: Rahmenlehrplan, 2012)
 
-Seite 104
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 105
 
 3. Überfachliche Kompetenzen
 Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
@@ -184499,9 +184353,7 @@ numerischen Fähigkeiten stärken
 • Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Daten mithilfe von Tabellenkalkulation und Grafik erfassen und
 aufbereiten sowie Umgang mit Software üben (Quelle: Rahmenlehrplan 2012)
 
-Seite 105
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 106
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -184515,16 +184367,21 @@ Lektionen
 
 Lerngebiete und
 Teilgebiete
-1.
-
-Grundlagen der
-Finanzbuchhaltung
-
-1.1. Doppelte Buchhaltung
 
 Fachliche Kompetenzen
 
+1.
+Grundlagen der
+Finanzbuchhaltung
+
+Die Lernenden können
+
+1.1. Doppelte Buchhaltung
+
 •
+
+•
+1
 
 20
 
@@ -184534,17 +184391,6 @@ Fachliche Kompetenzen
 
 15
 
-IDAF / POU / Hinweise /
-Empfehlungen
-
-Die Lernenden können
-
-•
-1
-
-Unterrichtsinhalte /
-Konkretisierungen
-
 Bilanzen von kleinen und mittleren Unternehmen
 korrekt mithilfe der Gruppen Umlaufvermögen,
 Anlagevermögen, Fremdkapital und Eigenkapital
@@ -184553,6 +184399,9 @@ Kapitalbeschaffung, Kapitalrückzahlung,
 Vermögensbeschaffung und Vermögensabbau
 beschreiben und deren Auswirkungen auf die Bilanz
 zeigen
+
+Unterrichtsinhalte /
+Konkretisierungen
 
 •
 •
@@ -184601,6 +184450,9 @@ Systematik des
 Kontenrahmens KMU
 verstehen
 
+IDAF / POU / Hinweise /
+Empfehlungen
+
 POU:
 •
 Einstieg mit Fallstudie
@@ -184645,19 +184497,17 @@ mit geeignetem
 Buchhaltungsprogramm
 (Semester 4).
 
-Seite 106
+Seite 107
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
+Warenverkehr
+und Kalkulation
 
 1
 
 1
 
 10
-
-Warenverkehr und
-Kalkulation
 
 2.1. Konten des
 Warenhandels (exkl.
@@ -184669,34 +184519,14 @@ Die Lernenden können:
 
 •
 
-3.
-
 1
 1
 
 5
 
-3.1. Skonto, Rabatt
-2.
-
-1
-
-Geld- und
-Kreditverkehr
-
-Warenverkehr und
-Kalkulation
-
-2.2. Mehrwertsteuer
-(MWST)
 1
 
 10
-
-Einkaufs- und Verkaufsgeschäftsfälle (inkl.
-Aufwands- und Ertragsminderungen, exkl. endgültige
-Debitorenverluste) über die Konten für den
-Warenhandel verbuchen und die Konten abschliessen
 
 •
 •
@@ -184713,39 +184543,33 @@ zentrale Grössen wie Einstand der eingekauften und
 verkauften Waren, Bruttoerlös, Nettoerlös und
 Bruttogewinn ermitteln
 
-WIR:
-•
-Beschaffungsprozesse
-und Lagerprogramme
-•
-Transportkosten gemäss
-Art. 189 Abs. 1 OR
-•
-Lagerhaltungskosten
+3.
+Geld- und
+Kreditverkehr
 
 Die Lernenden können
+
+3.1. Skonto, Rabatt
+
 •
+
+2.
+Warenverkehr
+und Kalkulation
+
+Die Lernenden können:
+
+2.2. Mehrwertsteuer
+(MWST)
+1
+
+Einkaufs- und Verkaufsgeschäftsfälle (inkl.
+Aufwands- und Ertragsminderungen, exkl. endgültige
+Debitorenverluste) über die Konten für den
+Warenhandel verbuchen und die Konten abschliessen
 
 Skonto, Rabatt berechnen
 
-•
-
-Verbuchen, sowie Storno
-vornehmen können
-
-•
-
-Besteuerung des Mehrwerts
-bei Unternehmen
-Abrechnung der
-Mehrwertsteuer nach
-vereinbartem Entgelt
-Vorsteuer und Umsatzsteuer
-berechnen
-Unterscheidung der Vorsteuer
-in Konto 1170 und 1171
-
-Die Lernenden können:
 •
 
 Grundzüge und Zweck der MWST-Systematik
@@ -184765,8 +184589,35 @@ Netto- und Saldosteuersatzmethode anwenden
 eine MWST-Abrechnung erstellen
 
 •
+
+Verbuchen, sowie Storno
+vornehmen können
+
+•
+
+Besteuerung des Mehrwerts
+bei Unternehmen
+Abrechnung der
+Mehrwertsteuer nach
+vereinbartem Entgelt
+Vorsteuer und Umsatzsteuer
+berechnen
+Unterscheidung der Vorsteuer
+in Konto 1170 und 1171
+
 •
 •
+•
+
+WIR:
+•
+Beschaffungsprozesse
+und Lagerprogramme
+•
+Transportkosten gemäss
+Art. 189 Abs. 1 OR
+•
+Lagerhaltungskosten
 
 WIR:
 •
@@ -184780,9 +184631,7 @@ Hinweis auf Abrechnung
 nach vereinnahmtem
 Entgelt
 
-Seite 107
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 108
 
 Sem.
 
@@ -184925,9 +184774,8 @@ POU:
 •
 Mahnbrief
 
-Seite 108
+Seite 109
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.
 
 2
@@ -184936,18 +184784,21 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 6
 
-4.1. Delkredere
-
-3.
-
 2
 
 Abschlussarbeiten
 und besondere
 Geschäftsfälle
 
+4.1. Delkredere
+
+•
+
+3.
 Geld- und
 Kreditverkehr
+
+Die Lernenden können
 
 3.2. Geschäftsfälle mit
 Fremdwährungen
@@ -184955,23 +184806,25 @@ Fremdwährungen
 
 10
 
-4.
-
 2
-
-Abschlussarbeiten
-und besondere
-Geschäftsfälle
-
-4.2. Abschreibungen
 
 2
 
 Die Lernenden können:
-•
-
 die mutmasslichen Debitorenverluste festlegen und
 auf die richtigen Konten verbuchen
+
+•
+
+Fremdwährungen unter Anwendung von Kursen
+(Noten-/ Devisenkurse, Geld-/Briefkurse) umrechnen
+
+•
+
+Geschäftsfälle in fremder Währung inkl. Ausgleich
+der Kursdifferenz bei Zahlung und bei Bilanzierung
+(Tages-, Buch- und Bilanzkurs) erfassen und
+verbuchen
 
 •
 
@@ -185014,22 +184867,17 @@ ze (Bundessteuer):
 Tabelle vom Eidg.
 Finanzdepartement
 
-Die Lernenden können
 •
 
-Fremdwährungen unter Anwendung von Kursen
-(Noten-/ Devisenkurse, Geld-/Briefkurse) umrechnen
-
-•
-
-Geschäftsfälle in fremder Währung inkl. Ausgleich
-der Kursdifferenz bei Zahlung und bei Bilanzierung
-(Tages-, Buch- und Bilanzkurs) erfassen und
-verbuchen
-
-•
+4.
+Abschlussarbeit
+en und besondere
+Geschäftsfälle
 
 Die Lernenden können:
+
+4.2. Abschreibungen
+
 •
 
 den Zweck der Abschreibungen erklären und
@@ -185055,9 +184903,7 @@ Berechnungen) buchhalterisch durchführen
 10
 •
 
-Seite 109
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 110
 
 Sem.
 
@@ -185090,6 +184936,8 @@ Die Lernenden können:
 20
 
 3.
+Geld- und
+Kreditverkehr
 
 3
 
@@ -185099,9 +184947,6 @@ Die Lernenden können:
 Break-Even
 
 4
-
-Geld- und
-Kreditverkehr
 
 3.3. Zinsen
 
@@ -185165,9 +185010,8 @@ die allgemeine Zinsformel nach Deutscher Usanz
 
 •
 
-Seite 110
+Seite 111
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.
 
 3
@@ -185211,8 +185055,7 @@ unterscheiden
 11
 
 6.1. Lohnabrechnungen
-und
-Arbeitgeberbeiträge
+und Arbeitgeberbeiträge
 
 WIR:
 •
@@ -185286,9 +185129,8 @@ FRW:
 Lohnabrechnung für
 Mitarbeiter
 
-Seite 111
+Seite 112
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.
 
 3
@@ -185343,9 +185185,7 @@ Abschluss
 Kollektivgesellschaft gemäss
 Fachschaftsrichtlinie
 
-Seite 112
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 113
 
 Sem.
 
@@ -185371,8 +185211,7 @@ Geschäftsfälle
 4.5. Besondere
 Geschäftsfälle und
 Abschluss bei
-Aktiengesellschaften
-(inkl.
+Aktiengesellschaften (inkl.
 Gewinnverteilung)
 
 Fachliche Kompetenzen
@@ -185460,9 +185299,8 @@ Nachtragungsbuchungen
 und Gewinnverteilung
 mit dem Computer
 
-Seite 113
+Seite 114
 
-Lehrplan Wirtschaftsmittelschule 2023
 7.
 
 4
@@ -185558,11 +185396,10 @@ Analyse von
 Geschäftsberichten
 
 1.
-
-4
-
 Grundlagen der
 Finanzbuchhaltung
+
+4
 
 1.3. Rechtliche
 Rahmenbedingungen
@@ -185598,9 +185435,8 @@ Kontenplan ist vorgegeben
 
 Die Lernenden können:
 
-Seite 114
+Seite 115
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.6. Konzernrechnung und
 internationale
 Rechnungslegung
@@ -185693,9 +185529,7 @@ Maximale
 Abschreibungssätze
 (Steuerrecht)
 
-Seite 115
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 116
 
 Sem.
 
@@ -185721,6 +185555,7 @@ Konkretisierungen
 Die Lernenden können
 •
 
+•
 5
 
 2
@@ -185732,15 +185567,11 @@ Kreditverkehrs
 
 die Konten des Geld- und Kreditverkehrs inkl.
 Ausweis erklären und führen
-
-•
-
-•
-
 Geschäftsfälle nach dem System der
 Offenpostenbuchhaltung verbuchen und
 abschliessen
 
+•
 •
 
 •
@@ -185750,8 +185581,7 @@ abschliessen
 6
 
 3.5. Bank-Kontokorrent
-(inkl.
-Verrechnungssteuer)
+(inkl. Verrechnungssteuer)
 
 IDAF / POU / Hinweise /
 Empfehlungen
@@ -185799,9 +185629,8 @@ WIR:
 • Steuerrecht
 • Finanzierung
 
-Seite 116
+Seite 117
 
-Lehrplan Wirtschaftsmittelschule 2023
 8.
 
 5
@@ -185816,9 +185645,8 @@ mobile Sachanlagen
 
 8.1. Konten im
 Zusammenhang mit
-Wertschriften,
-Immobilien und
-mobilen Sachanlagen
+Wertschriften, Immobilien
+und mobilen Sachanlagen
 
 Die Lernenden können:
 
@@ -185912,9 +185740,7 @@ Anlagenkäufe und -verkäufe
 Anlagevermögen OR-konform
 verbuchen
 
-Seite 117
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 118
 
 •
 5
@@ -185922,6 +185748,8 @@ Lehrplan Wirtschaftsmittelschule 2023
 5
 
 5.
+Kosten- und
+Leistungsrechnung
 
 5
 
@@ -185936,9 +185764,6 @@ Immobilien
 5
 
 5
-
-Kosten- und
-Leistungsrechnung
 
 •
 
@@ -185959,7 +185784,7 @@ berechnen und interpretieren
 Die Lernenden können:
 
 5.2. Konten im
-Produktionsunternehmen
+Produktions-unternehmen
 
 •
 
@@ -185992,9 +185817,6 @@ Rendite berechnen
 mit anderen
 Anlageformen
 
-.
-•
-
 Unterscheidung zum
 Handelsbetrieb und
 Dienstleistungsunternehmen
@@ -186005,6 +185827,10 @@ POU:
 verschiedenen
 Geschäftsberichten
 interpretieren
+
+.
+•
+
 POU:
 • Bilanzen und
 Erfolgsrechnungen mit
@@ -186012,14 +185838,12 @@ französischer und
 englischer Terminologie
 verstehen
 
-Seite 118
+Seite 119
 
-Lehrplan Wirtschaftsmittelschule 2023
 5.4. Betriebsabrechnung
 mit Ausweis von
-Kostenarten,
-Kostenstellen und
-Kostenträgern
+Kostenarten, Kostenstellen
+und Kostenträgern
 
 5
 
@@ -186124,14 +185948,13 @@ auswendig kennen.
 • Keine aktivierte
 Eigenleistungen
 
-Seite 119
+Seite 120
 
-Lehrplan Wirtschaftsmittelschule 2023
 5.5. Gesamt- und
-Einzelkalkulation
-sowie
-Kalkulationsgrössen
-im Produktionsbetrieb
+Einzelkalkulation sowie
+Kalkulationsgrössen im
+Produktionsbetrieb
+
 5
 
 4
@@ -186166,9 +185989,7 @@ Informatik:
 • Excel für Kalkulationen
 einsetzen
 
-Seite 120
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 121
 
 Sem.
 
@@ -186297,9 +186118,7 @@ berechnet wurde)
 Planungsrechnung
 besprechen
 
-Seite 121
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 122
 
 Fach Geschichte und Politik
 1. Allgemeines
@@ -186362,10 +186181,9 @@ Vergangenheit, weil sie erkennen, dass alle Informationen ihre eigene Entstehung
 Diese historische Orientierungskompetenz kann dazu beitragen, die eigene Lebenswelt und aktuelle wie zukünftige Probleme und Entwicklungen besser zu
 verstehen. Damit verbunden ist die Fähigkeit und Bereitschaft, die im Umgang mit Geschichte erworbenen Erkenntnisse und Einsichten auf die eigene Person
 und Lebenspraxis zu beziehen. Das bedeutet auch, die Fähigkeit und die Bereitschaft auszubilden, erworbenes Wissen, eigene Vorstellungen und Haltungen zu
-überprüfen, zu erweitern und gegebenenfalls zu revidieren. Und nicht zuletzt erkennen die Schülerinnen und Schüler durch den Unterricht in Geschichte und
-Seite 122
+Seite 123
 
-Lehrplan Wirtschaftsmittelschule 2023
+überprüfen, zu erweitern und gegebenenfalls zu revidieren. Und nicht zuletzt erkennen die Schülerinnen und Schüler durch den Unterricht in Geschichte und
 Politik, dass Friede, Demokratie, Rechtsstaatlichkeit, Menschenrechte und Wohlstand nicht selbstverständlich sind und von jeder Generation neu aufgebaut,
 gefestigt und erhalten werden müssen.
 
@@ -186395,9 +186213,7 @@ Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): einen
 Sachverhalte problemorientiert und adressatengerecht multimedial zu präsentieren; ein grundlegendes konzeptionelle Verständnis haben über die
 Funktionsweise des Internets / Computer / Datenbanken; Chancen und Risiken der neuen Technologien kennen; eigenverantwortliches Handeln im Netz.
 
-Seite 123
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 124
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -186502,9 +186318,7 @@ Ideen auf den einzelnen
 Menschen und die
 Gesellschaft darlegen
 
-Seite 124
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 125
 
 Sem.
 
@@ -186595,9 +186409,8 @@ und wirtschaftlichen
 Entwicklung für politische
 Umbrüche erörtern
 
-Seite 125
+Seite 126
 
-Lehrplan Wirtschaftsmittelschule 2023
 2. Werden und
 Entwicklung der
 Modernen Schweiz
@@ -186677,9 +186490,8 @@ Stärken und Schwächen
 des politischen Systems der
 Schweiz analysieren
 
-Seite 126
+Seite 127
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.3 Migration, nationale
 Identität und
 soziokultureller Wandel (mit
@@ -186726,9 +186538,8 @@ Einwanderungs- und
 Auswanderungsland
 thematisieren
 
-Seite 127
+Seite 128
 
-Lehrplan Wirtschaftsmittelschule 2023
 3. Politik und Demokratie
 (Staatskunde)
 3.1. Zivilgesellschaft,
@@ -186890,9 +186701,8 @@ darstellen
 Lösungsansätze für globale
 Probleme entwerfen
 
-Seite 128
+Seite 129
 
-Lehrplan Wirtschaftsmittelschule 2023
 4. Gesellschaftliche
 Bewegungen, nationale
 Ambitionen und
@@ -186916,6 +186726,11 @@ Revolution darlegen
 
 3
 
+15
+
+Die Digitalisierung als nächste industrielle Revolution
+diskutieren
+
 •
 
 Industrialisierung und
@@ -186923,9 +186738,6 @@ Wirtschaftsentwicklung von
 1750 bis heute: Triebkräfte,
 Ablauf, Phasen,
 Auswirkungen
-
-Die Digitalisierung als nächste industrielle Revolution
-diskutieren
 
 Die industrielle Revolution
 mit der Situation in
@@ -186937,9 +186749,6 @@ Die Auswirkungen der
 digitalen Revolution auf die
 Arbeits- und Lebenswelt der
 Menschen untersuchen
-
-15
-
 Werbestrategien im Zeitalter
 der Massenproduktion
 analysieren
@@ -186947,12 +186756,20 @@ Die ökologischen
 Folgeprobleme der
 industriellen Revolution
 untersuchen
+
+Seite 130
+
 4.2 Imperialistische
 Expansion und Konflikte
 
 3
 
 10
+
+4.3 Nationale Forderungen
+und Probleme der
+Identitätsfindung
+3
 
 •
 
@@ -186990,6 +186807,27 @@ Dekolonisierungsvorgänge beschreiben und beurteilen
 
 •
 
+einige wesentliche Bedingungen für die Entstehung
+und Verbreitung von Nationalismen erkennen
+
+•
+
+den Nationalismus als wichtige Ursache für
+Spannungen und Kriege begreifen
+
+•
+
+Ursachen für die zunehmende Identitätsproblematik
+kennen
+
+•
+
+Vor- und Nachteile des Nationalismus kennen
+
+15
+
+•
+
 Zeitalter des Imperialismus:
 Triebkräfte,
 Erscheinungsformen,
@@ -187015,41 +186853,36 @@ Wahrnehmung anderer
 Kulturen anhand von Bildern
 oder Werbung analysieren
 
-Seite 129
-
-Lehrplan Wirtschaftsmittelschule 2023
-4.3 Nationale Forderungen
-und Probleme der
-Identitätsfindung
-3
-
-einige wesentliche Bedingungen für die Entstehung
-und Verbreitung von Nationalismen erkennen
+•
 
 •
 
-den Nationalismus als wichtige Ursache für
-Spannungen und Kriege begreifen
+Nationalismus und
+Nationalstaatenbildung als
+Hintergrund des Ersten
+Weltkriegs
+Erster Weltkrieg: Ursachen,
+Ablauf, Wesenszüge und
+Folgen.
 
-•
+Möglichkeiten und Grenzen
+des Nationalstaates kennen
+Das Spannungsfeld
+zwischen Nationalstaaten
+und internationalem Handel
+ausloten
+Nationalistische
+Strömungen und Symbole in
+der Politik analysieren
 
-Ursachen für die zunehmende Identitätsproblematik
-kennen
-
-15
+Seite 131
 
 4.4 Aufkommen von
 totalitären Systemen
 
 4
 
-•
-
 30
-
-•
-
-Vor- und Nachteile des Nationalismus kennen
 
 •
 
@@ -187065,18 +186898,6 @@ Systemen erklären
 
 verschiedene totalitäre Ideologien vergleichen und
 ihre Folgen beurteilen
-
-•
-
-•
-
-Nationalismus und
-Nationalstaatenbildung als
-Hintergrund des Ersten
-Weltkriegs
-Erster Weltkrieg: Ursachen,
-Ablauf, Wesenszüge und
-Folgen.
 
 •
 
@@ -187099,15 +186920,6 @@ Zweiter Weltkrieg
 
 Holocaust
 
-Möglichkeiten und Grenzen
-des Nationalstaates kennen
-Das Spannungsfeld
-zwischen Nationalstaaten
-und internationalem Handel
-ausloten
-Nationalistische
-Strömungen und Symbole in
-der Politik analysieren
 Totalitäre Systeme in der
 Literatur und im Film
 analysieren
@@ -187120,9 +186932,8 @@ vergleichen
 Konformitätsdruck in
 Gesellschaften diskutieren
 
-Seite 130
+Seite 132
 
-Lehrplan Wirtschaftsmittelschule 2023
 4.5 Neue soziale
 Bewegungen
 
@@ -187263,9 +187074,8 @@ Folge der digitalen Welt?
 Ein Blick in die Zukunft
 werfen: Szenarien bilden
 
-Seite 131
+Seite 133
 
-Lehrplan Wirtschaftsmittelschule 2023
 5.2 Rezeption von
 Geschichte
 
@@ -187314,9 +187124,7 @@ modernen Medien (bspw.
 YouTube, Wikipedia,
 Facebook, Twitter)
 
-Seite 132
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 134
 
 Fach Technik und Umwelt
 1. Allgemeines
@@ -187379,9 +187187,7 @@ Arbeits- und Lernverhalten: zielgerichtet recherchieren; Quellen korrekt zitiere
 Interessen: für Neues offen sein; andere Sichtweisen und Kulturen verstehen
 
 4. Lerngebiete und fachliche Kompetenzen
-Seite 133
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 135
 
 Sem.
 
@@ -187457,9 +187263,8 @@ Empfehlungen
 Arbeit mit Modellen,
 Datenreihen, Feldarbeit
 
-Seite 134
+Seite 136
 
-Lehrplan Wirtschaftsmittelschule 2023
 1.2. Vernetzte Systeme
 
 •
@@ -187532,9 +187337,8 @@ Kehrichtsverbrennungsanlage (oder
 Gewässerrevitalisierung)
 Regionale Fallstudien
 
-Seite 135
+Seite 137
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.
 
 55
@@ -187691,9 +187495,8 @@ Berücksichtigung von
 Gerechtigkeitsaspekten
 („Zukunftstauglichkeit“)
 
-Seite 136
+Seite 138
 
-Lehrplan Wirtschaftsmittelschule 2023
 2.4. Umwelteinwirkungen
 
 •
@@ -187806,9 +187609,8 @@ Umwelteinwirkungen mit geeigneten Methoden wie
 
 •
 
-Seite 137
+Seite 139
 
-Lehrplan Wirtschaftsmittelschule 2023
 3.2. Lösungsansätze
 
 •
@@ -187878,11 +187680,9 @@ Anwendungen, Chancen,
 Gefahren und Risiken
 analysieren und beurteilen
 
-Seite 138
+Seite 140
 
-Lehrplan Wirtschaftsmittelschule 2023
-
-Fach Technologie und Kommunikation
+Fach Technologie und Kommunikation (TEK)
 1. Allgemeines
 Grundlagen
 
@@ -187936,14 +187736,12 @@ Verhandlungstechniken, ein hohes Bewusstsein im Umgang mit unterschiedlichen Hal
 Sprachkenntnisse in der Standardsprache des Schulortes sowie in mindestens einer Fremdsprache sowie ein hohes Mass an Flexibilität und Offenheit im
 Umgang mit Veränderungen. Kauffrauen und Kaufmänner fügen sich proaktiv und konstruktiv in Teams ein und setzen betriebliche Vorgaben sowie die Vorgaben
 im Bereich Arbeits- und Gesundheitsschutz verantwortungsbewusst um.
-Seite 139
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 141
 
 4. Lehrmethodisches Vorgehen
 
 Das Aneignen von Handlungskompetenzen setzt ein verändertes methodisches Vorgehen im Unterricht voraus. Weg von der Fachorientierung (Bezug zu den
-Fachwissenschaften  zielt auf Inhalte und Strukturen der Fächer ab) hin zur interdisziplinären Situationsdidaktik welche vom Projektgedanke ausgeht: Der
+Fachwissenschaften  zielt auf Inhalte und Strukturen der Fächer ab) hin zur interdisziplinären Situationsdidaktik welche vom Projektgedanken ausgeht: Der
 Zusammenhang von Denken und Handeln steht im Fokus und zielt auf die Bearbeitung realer gesellschaftlicher Herausforderungen ab, womit erst erfahrungsund handlungsorientiertes Lernen ermöglicht wird.
 Im Vordergrund steht das Selbstorganisierte Lernen und die Selbstorganisation der Lernenden, mit dem Ziel:
 − Stärkung der Selbstständigkeit
@@ -187979,16 +187777,13 @@ Handlungsanweisungen, Musterbeispiele und Hilfsmittel für die Praxis.
 
 Beide WMS-Schulstandorte bieten die Möglichkeit, in der Wirtschaft gefragte und anerkannte Zertifikate zu erwerben (AKSA: ECDL, KSBA: SIZ). Beide
 Lehrgänge sind modular aufgebaut und bei den Kosten in der gleichen Grössenordnung. Beide Zertifikate haben sich in den Schulen bewährt und sind fester
-Bestandteil in deren Leistungsbeurteilung. ECDL besteht aus mehreren, fein gegliederten Modulen mit verschiedenen Levels. Bei SIZ sind es vier umfangreiche
-Seite 140
+Seite 142
 
-Lehrplan Wirtschaftsmittelschule 2023
+Bestandteil in deren Leistungsbeurteilung. ECDL besteht aus mehreren, fein gegliederten Modulen mit verschiedenen Levels. Bei SIZ sind es vier umfangreiche
 (Komplett-) Module. Es ist nicht möglich, die Zertifikats-Module im Lehrplan aufzuführen, da die Häufigkeit sowie der Zeitpunkt der Modulprüfungen zu
 unterschiedlich sind. Diese müssen schulintern individuell auf den Lehrplan abgestimmt werden.
 
-Seite 141
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 143
 
 6. Handlungskompetenzbereiche
 1. Schuljahr
@@ -188104,9 +187899,7 @@ Sie nutzen gängige digitale Hilfsmittel und
 Anwendungsprogramme zur Verarbeitung von
 Zahlen und Daten. (K3)
 
-Seite 142
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 144
 
 Sem.
 
@@ -188149,6 +187942,10 @@ e2
 
 e2.bs1a
 
+1./2.
+
+2
+
 2
 
 FRW
@@ -188183,16 +187980,6 @@ wirtschaftlichen und kaufmännischen Bereich. (K3)
 
 e2.bs1a
 
-1./2.
-
-2
-
-e2.bs2a
-
-1./2.
-
-3
-
 e2.bs2a
 
 Methodische Hinweise
@@ -188221,7 +188008,6 @@ HKB-Ziel
 
 Sie wenden sicherheitsrelevante Massnahmen bei
 Recherchen im Internet an. (K3)
-Sie beschreiben die aktuellen Gefahren im Internet.
 
 Office Grundlagen
 Fehlermeldungen und Problemen
@@ -188247,14 +188033,10 @@ Sicherheit bei Recherchen im Internet
 Verschlüsselte Übertragung mittels TLS/SSL
 Sicherheit bei Recherchen
 Verifizierungskriterien
-Sie kennen die Bedrohungen durch Abofalle,
-betrügerische Gewinnspiele und Supportanrufe,
 
 DEU, ETEU, WIR
 
-Seite 143
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 145
 
 Sem.
 
@@ -188265,21 +188047,16 @@ HKB-Nr.
 
 HKB-Ziel
 
-Unterrichtsinhalte / Konkretisierung
-
-Methodische Hinweise
-Verbindungen zu anderen
-Fächern
-
-E-Banking Schadsoftware, Fake Sextortion,
-Investmentbetrug, Paketabofalle, Phishing und
-Vorschussbetrug.
+Sie beschreiben die aktuellen Gefahren im Internet.
+1./2.
 
 1./2.
 
 1./2.
 
 1./2.
+
+3
 
 3
 
@@ -188291,9 +188068,23 @@ Vorschussbetrug.
 
 e2.bs2a
 
+e2.bs2a
+
 e2.bs3b
 
 e2.bs3c
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+Sie kennen die Bedrohungen durch Abofalle,
+betrügerische Gewinnspiele und Supportanrufe,
+E-Banking Schadsoftware, Fake Sextortion,
+Investmentbetrug, Paketabofalle, Phishing und
+Vorschussbetrug.
 
 Sie schützen sich bei Recherchen mit verschiedenen
 Massnahmen (Browserkonfiguration, Cookie- und
@@ -188324,9 +188115,8 @@ DEU, WIR, ETEU
 
 DEU, WIR, ETEU
 
-Seite 144
+Seite 146
 
-Lehrplan Wirtschaftsmittelschule 2023
 2. Schuljahr
 
 Sem.
@@ -188370,15 +188160,19 @@ e1.bs3b
 
 3./4.
 
-3./4.
-
-3./4.
-
 e1.bs5a
+
+3./4.
 
 3
 
+e1.bs5a
+
+3./4.
+
 2
+
+e1.bs5a
 
 HKB-Ziel
 
@@ -188401,10 +188195,6 @@ Programme, Software und Geräte im
 kaufmännischen Bereich. (K3)
 Sie erklären verständlich die Funktionsweise und die
 Sicherheitsprobleme des Internets.
-
-e1.bs5a
-
-e1.bs5a
 
 Sie erläutern die wichtigsten Grundlagen zu ComputerHardware, Datenspeicherung und Software.
 
@@ -188441,11 +188231,8 @@ Dateien/E-Mails auf Viren
 EVA-Prinzip, wichtige Ein-, Ausgabegeräte
 Einteilung Computerarten und deren
 Einsatzgebiete
-analoge und digitale Daten
 
-Seite 145
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 147
 
 Sem.
 
@@ -188476,6 +188263,7 @@ b4.bs2a
 
 Unterrichtsinhalte / Konkretisierung
 
+analoge und digitale Daten
 Verarbeitungsgeräte/Zentraleinheit (Prozessor,
 interne Speicher)
 Messgrössen für Geräte (Speicher, Prozessor,
@@ -188514,8 +188302,6 @@ Ordnern, Vorlagen und Dateien organisieren;
 Standorte der Schriftgutverwaltung und
 Archivierung digitaler Daten; Datenschutz;
 Beispiel von Handlungsschritte zur Erstellung von
-einer digitalen Arbeitsumgebung sowie
-Dokumentationsstruktur.
 
 Methodische Hinweise
 Verbindungen zu anderen
@@ -188523,23 +188309,31 @@ Fächern
 
 WIR (YES)
 
-Seite 146
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 148
 
 Sem.
 
-3./4.
-
 Richtwerte
 Lektionen
+
+HKB-Nr.
+
+HKB-Ziel
+
+Unterrichtsinhalte / Konkretisierung
+
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+
+einer digitalen Arbeitsumgebung sowie
+Dokumentationsstruktur.
+3./4.
 
 3
 
 3./4.
 3./4.
-
-HKB-Nr.
 
 b4.bs4a
 c2.bs4a
@@ -188573,8 +188367,6 @@ e1.bs7a
 3./4.
 
 e3
-
-HKB-Ziel
 
 Sie definieren für einfache Projekte Instrumente für
 die Überwachung des Projektverlaufs. (K3)
@@ -188617,21 +188409,6 @@ e4.bs1a
 Sie beurteilen an konkreten Beispielen die Wirksamkeit
 von Farben und Farbtönen.
 
-3./4.
-
-9
-
-e4.bs1a
-
-Sie erstellen mit einer geeigneten Software eine
-übersichtliche Präsentation.
-
-Unterrichtsinhalte / Konkretisierung
-
-Methodische Hinweise
-Verbindungen zu anderen
-Fächern
-
 Projektorganisation
 Projektvorbereitung
 Projektdurchführung und -überwachung
@@ -188668,18 +188445,9 @@ Farbsymbolik
 
 GSC, Sprachen, WIR
 
-Vertiefung von: Regeln der Gestaltung einer
-Präsentation mit PowerPoint, Gestaltung von
-Präsentationsfolien, Folientypen, Schrift, Text,
-Grafiken, Bilder, Fotos, Zahlen und Diagramme,
-
-DEU, WIR, GSC usw.
-
 PSY
 
-Seite 147
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 149
 
 Sem.
 
@@ -188687,6 +188455,16 @@ Richtwerte
 Lektionen
 
 HKB-Nr.
+
+HKB-Ziel
+
+Sie erstellen mit einer geeigneten Software eine
+übersichtliche Präsentation.
+3./4.
+
+9
+
+e4.bs1a
 
 3./4.
 
@@ -188738,8 +188516,6 @@ e4.bs1d
 
 96
 
-HKB-Ziel
-
 Sie bearbeiten und optimieren Bilder selbständig.
 Sie erstellen und optimieren Tonaufzeichnungen
 zielgruppengerecht.
@@ -188748,10 +188524,10 @@ und schneiden diese zu einem kurzen Film.
 
 Unterrichtsinhalte / Konkretisierung
 
-Methodische Hinweise
-Verbindungen zu anderen
-Fächern
-
+Vertiefung von: Regeln der Gestaltung einer
+Präsentation mit PowerPoint, Gestaltung von
+Präsentationsfolien, Folientypen, Schrift, Text,
+Grafiken, Bilder, Fotos, Zahlen und Diagramme,
 Animation, Ablauf einer Präsentation,
 benutzerdefinierte Präsentationen
 Bildbearbeitung mit App, Bild zuschneiden,
@@ -188790,11 +188566,15 @@ PowerPoint und Co.
 Blog, Website usw.).
 Total Anzahl Lektionen 2. Schuljahr
 
+Methodische Hinweise
+Verbindungen zu anderen
+Fächern
+DEU, WIR, GSC usw.
+
 WIR (YES)
 
-Seite 148
+Seite 150
 
-Lehrplan Wirtschaftsmittelschule 2023
 3. Schuljahr
 
 Sem.
@@ -188949,9 +188729,7 @@ DEU, WIR, ETEU
 DEU, WIR, ETEU
 MAT
 
-Seite 149
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 151
 
 Sem.
 
@@ -189134,9 +188912,7 @@ In der digitalen und analogen Welt die
 Kommunikationsmöglichkeiten kennen und
 anwenden, Blog erstellen
 
-Seite 150
-
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 152
 
 Sem.
 
@@ -189174,23 +188950,1711 @@ Total Anzahl Lektionen 3. Schuljahr
 
 WIR (YES)
 
-Seite 151
-
-Lehrplan Wirtschaftsmittelschule 2023
-
-Fach Projektmanagement und Kommunikation
-Dieser Lehrplan wird auf Schuljahr 2024-25 hin aktualisiert und in Kraft gesetzt.
-
-Seite 152
-
-Lehrplan Wirtschaftsmittelschule 2023
-
-Fach Projekte und Prozesse
-Dieser Lehrplan wird auf Schuljahr 2024-25 hin aktualisiert und in Kraft gesetzt.
-
 Seite 153
 
-Lehrplan Wirtschaftsmittelschule 2023
+Fach Projektmanagement und Kommunikation (PRK)
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung 8. Semester
+EFZ
+
+Bildungsplan Kauffrau / Kaufmann EFZ für die schulisch organisierte Grundbildung vom 16. August 2021
+(BiPla Kauffrau / Kaufmann SOG)
+Ausführungsbestimmungen SKKAB
+1.
+
+Sem.
+0
+
+2.
+
+Sem.
+0
+
+3.
+
+Sem.
+2
+
+4.
+
+Sem.
+2
+
+5.
+
+Sem.
+0
+
+6.
+
+Sem.
+0
+
+Schriftliche und mündliche Prüfungen, Einbezug in Abschlusszertifikat EFZ
+
+Dieser Lernplan basiert auf den Anforderungen spezifiziert je in: Nationaler Lehrplan Berufsfachschule Kauffrau/Kaufmann EFZ, Fokus SOG EFZ mit Berufsmaturität, 1. Schuljahr,
+2. Schuljahr und 3. Schuljahr sowie in: Nationaler Lehrplan Berufsfachschule, Kauffrau/Kaufmann EFZ, 1. Lehrjahr, 2. Lehrjahr und 3. Lehrjahr.
+2. Allgemeine Bildungsziele
+Das Fach befähigt die Lernenden, Teile der Handlungskompetenzen aus dem Bereich B (Interagieren in einem vernetzten Arbeitsumfeld) sowie aus dem Bereich C (Koordinieren
+von unternehmerischen Arbeitsprozessen) zu erlernen und zu üben.
+3. Umsetzung
+Die Lernenden sind in der Lage, ein Thema selbstständig zu untersuchen oder zu gestalten sowie die Ergebnisse in geeigneter Form zu präsentieren. Sie erweitern und relativieren
+ihr disziplinäres Wissen und Können und wenden es in einem neuen Kontext an. Sie lernen weiter, in Zusammenhängen und Systemen zu denken, wissenschaftlich zu recherchieren
+und zu dokumentieren sowie im Team zu arbeiten. Begleitend zu ihrem Erarbeitungsprozess üben sich die Lernenden in der Kommunikation und kritischen Reflexion. Die erlernten
+Handlungskompetenzen werden in interdisziplinären Projekten geübt und gefestigt. Diese Projekte werden im Rahmen der IDAF bewertet.
+
+Seite 154
+
+Richtwerte
+Lektionen
+
+Semester
+
+4. Handlungskompetenzbereiche
+
+HKB-Nr.
+
+HKB-Ziel
+
+b
+
+Handlungskompetenzbereich b: interagieren in
+einem vernetzten Arbeitsumfeld
+
+b1
+
+Handlungskompetenz b1: in unterschiedlichen
+Teams zur Bearbeitung kaufmännischer Aufträge
+zusammenarbeiten und kommunizieren
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+3
+
+1
+
+b1.bs1a
+
+Sie erläutern wichtige interkulturelle Unterschiede, die
+in der Kommunikation und der Zusammenarbeit im
+Team eine Rolle spielen.
+
+Interkulturalität im weiteren Sinne,
+Respekt und Interesse verbinden,
+andere Kulturen – andere Sitten
+und Gebräuche
+
+DEU, PRP, IDAF 2
+
+3
+
+1
+
+b1.bs3a
+
+Sie wenden in kaufmännischen Team-Situationen
+Gesprächstechniken adressatengerecht an. (K3)
+
+4-Ohren-Modell, Feedback geben
+und empfangen, Sitzungskultur
+
+DEU, PRP, IDAF 1
+
+3
+
+1
+
+b1.bs3b
+
+Sie interagieren in kaufmännischen
+Kommunikationssituationen mit interkulturellen
+Unterschieden im Team adressatengerecht. (K3)
+
+neues Projekt im interkulturellen
+Team: Begrüssung,
+Gesprächsführung,
+Verabschiedung
+
+DEU, PRP, IDAF 2
+
+3
+
+1
+
+b1.bs5a
+
+Sie analysieren eigene soziale, kulturelle und
+generationenbedingte Werte, die ihre Handlungen
+beeinflussen. (K4)
+
+interkulturelle Unterschiede,
+Respekt und Interesse verbinden,
+andere Kulturen, andere Sitten
+und Gebräuche, Werte
+analysieren und reflektieren die
+Handlungen beeinflussen
+
+DEU, PRP, IDAF 1
+
+3
+
+2
+
+b1.bs6a
+
+Sie identifizieren für kaufmännische Auftragssituationen
+Konsequenzen bei Abweichungen von Terminen und
+leiten geeignete Massnahmen ab. (K4)
+
+Fallstudie mit Anwendung des 4Ohren-Modells, des
+Eisbergmodells und der
+Abschätzung von Konsequenzen
+von Terminabweichungen
+aufzeigen; Theorie zu KonfliktReflexion und Feedback-Regeln
+
+DEU, PRP, IDAF 1
+
+Seite 155
+
+Richtwerte
+Lektionen
+
+Semester
+
+HKB-Nr.
+
+HKB-Ziel
+
+b4
+
+Handlungskompetenz b4: kaufmännische
+Projektmanagementaufgaben ausführen und
+Teilprojekte bearbeiten
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+3
+
+1
+
+b4.bs1a
+
+Sie erläutern die Grundlagen zur Planung,
+Organisation, Durchführung und Kontrolle von
+Projekten. (K2)
+
+Aufgaben planen und priorisieren
+
+PRP, IDAF 2
+
+3
+
+1
+
+b4.bs3a
+
+Sie erstellen für einfache Projekte oder Teilprojekte
+Terminpläne. (K3)
+
+einfache Terminpläne erstellen
+
+PRP, IDAF 2
+
+3
+
+1
+
+b4.bs4b
+
+Sie kontrollieren den Projektverlauf anhand der
+projektspezifischen Vorgaben. (K3)
+
+kaufmännische
+Auftragssituationen,
+Konsequenzen und Massnahmen
+
+PRP, IDAF 2
+
+c
+
+Handlungskompetenzbereich c: koordinieren von
+unternehmerischen Arbeitsprozessen
+
+c1
+
+Handlungskompetenz c1: Aufgaben und
+Ressourcen im kaufmännischen Arbeitsbereich
+planen, koordinieren und optimieren
+
+c1.bs7b
+
+Sie überprüfen ihr Zeitmanagement sowie ihre
+Planungs- und Arbeitstechniken und leiten geeignete
+Massnahmen ab. (K4)
+
+c2
+
+Handlungskompetenz c2: kaufmännische
+Unterstützungsprozesse koordinieren und
+umsetzen
+
+c2.bs1a
+
+Sie beschreiben die grundlegenden Merkmale von
+betrieblichen Identitätskonzepten (Corporate Identity
+und Corporate Design) anschaulich. (K2)
+
+3
+
+3
+
+1
+
+4
+
+IDAF 1 und 2
+
+Scrum-Methode zur Planung
+eines Anlasses, Kanban-Methode
+für kleinen Anlass,
+Zeitmanagement mit agilen
+Methoden
+
+PRP, IDAF 2
+
+Style Guide bestehend aus
+Markenstory, Logo, Farbpalette,
+Typographie, Bilder und Stimme
+entwickeln; die Markenstory
+bestehend aus Produktidee,
+USP/UAP, Markenidentität
+(Vision, Mission, Zielgruppe,
+
+PRP, IDAF 1
+
+Seite 156
+
+Richtwerte
+Lektionen
+
+Semester
+
+HKB-Nr.
+
+HKB-Ziel
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+Markenpersönlichkeit und Werte
+des Unternehmens) erstellen
+
+3
+
+1
+
+c3
+
+Handlungskompetenz c3: betriebliche Prozesse
+dokumentieren, koordinieren und umsetzen
+
+c3.bs3a
+
+Sie erstellen Terminpläne für Arbeitsprozesse. (K3)
+
+c4
+
+Handlungskompetenz c4: Marketing- und
+Kommunikationsaktivitäten umsetzen
+
+Termine koordinieren, Terminund Ressourcenpläne erstellen
+
+PRP, IDAF 2
+
+3
+
+2
+
+c4.bs1a
+
+Sie beschreiben die grundlegenden Merkmale von
+betrieblichen Informations- und
+Kommunikationskonzepten. (K2)
+
+Analyse durchführen, Strategie
+und Umsetzung von Informationsund Kommunikationskonzepten in
+Print und/oder elektronischen
+Medien entwickeln
+
+PRP, SWIR, IDAF 2
+
+3
+
+1
+
+c4.bs1b
+
+Sie stellen die Wesensmerkmale der gängigen
+Kommunikationskanäle dar. (K2)
+
+Unterschiede der
+Kommunikationskanäle
+beschreiben
+
+PRP, IDAF 2
+
+3
+
+1
+
+c4.bs1c
+
+Sie planen passende Vorgehensweisen und
+Kommunikationsformen in der mündlichen, schriftlichen
+und digitalen Kommunikation mit betriebsinternen und
+externen Ansprechsgruppen. (K3)
+
+situationsspezifisch für den
+passenden Kanal entscheiden
+und entsprechendes Konzept
+erarbeiten
+
+PRP, SWIR, IDAF 2
+
+3/4
+
+1
+
+c4.bs3a
+
+Sie analysieren ihre zielgruppengerechte
+Kommunikation und leiten Verbesserungsmassnahmen
+ab. (K4)
+
+Analyse von Schriften (Emails,
+Briefe, Social-Media-Kanälen)
+bzgl. Zielgruppen und Entwicklung
+von Verbesserungsmassnahmen
+
+SWIR, DEU, IDAF 2/4
+
+3
+
+20
+
+Style-Guide
+Social-Media-Konzept
+
+IDAF 1 und 2
+
+Seite 157
+
+4
+
+4
+
+Richtwerte
+Lektionen
+
+Semester
+3/4
+
+1
+
+1
+
+2
+
+4
+
+2
+
+4
+
+24
+
+HKB-Nr.
+
+HKB-Ziel
+
+b3
+
+In wirtschaftlichen Fachdiskussionen
+mitdiskutieren
+
+b3.bs2a
+
+Sie recherchieren Informationen zu aktuellen und
+grundlegenden wirtschaftlichen Fachthemen kritisch.
+(K3)
+
+c4
+
+Marketing- und Kommunikationsaktivitäten
+umsetzen
+
+c4.bs4a
+
+Sie recherchieren Entwicklungen im
+Kommunikationsbereich. (K3)
+
+b1
+
+In unterschiedlichen Teams zur Bearbeitung
+kaufmännischer Aufträge zusammenarbeiten und
+kommunizieren
+
+b1.bs4a
+
+Sie wenden Konfliktlösungsstrategien im Team an. (K3)
+
+c2
+
+Kaufmännische Unterstützungsprozesse
+koordinieren und umsetzen
+
+c2.bs5e
+
+Sie überprüfen die sachliche und die sprachlich formale
+Richtigkeit von Dokumenten. (K3)
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+Recherche in verschiedenen
+Quellen, Beurteilung von Quellen
+mit folgenden vier Kriterien:
+Aktualität, Glaubwürdigkeit,
+Urheber und Zweck der
+Information
+
+IDAF 3
+
+Einordung von Mitteilungen auf
+verschiedenen Kanälen aus
+unterschiedlichen Zeiten und
+Situationen
+
+DEU, IDAF 3
+
+3 Phasen der Konfliktbearbeitung,
+Eisbergmodell, gewaltfreie
+Kommunikation
+
+DEU, PRP, IDAF 3
+
+Überprüfung auf sachliche
+Korrektheit, Einsatz von KI für
+sprachlich formale Richtigkeit
+
+DEU, PRP, SWIR, IDAF 4
+
+schriftliche Projektarbeiten zu
+aktuellen Themen
+Präsentationen
+
+IDAF 3 und 4
+
+Seite 158
+
+Fach Projekte und Prozesse (PRP)
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+
+Bildungsplan Kauffrau / Kaufmann EFZ für die schulisch organisierte Grundbildung vom 16. August 2021
+(BiPla Kauffrau / Kaufmann SOG)
+Ausführungsbestimmungen SKKAB
+
+1. Sem.
+0
+
+2. Sem.
+0
+
+3. Sem.
+4
+
+4. Sem.
+4
+
+5. Sem.
+0
+
+6. Sem.
+0
+
+Schlussprüfung 8. Semester
+Schriftliche und mündliche Prüfungen, Einbezug in Abschlusszertifikat EFZ
+EFZ
+Dieser Lernplan basiert auf den Anforderungen spezifiziert je in: Nationaler Lehrplan Berufsfachschule Kauffrau/Kaufmann EFZ, Fokus SOG EFZ mit Berufsmaturität, 1.
+Schuljahr, 2. Schuljahr und 3. Schuljahr sowie in: Nationaler Lehrplan Berufsfachschule, Kauffrau/Kaufmann EFZ, 1. Lehrjahr, 2. Lehrjahr und 3. Lehrjahr.
+
+2. Allgemeine Bildungsziele
+Das Fach befähigt die Lernenden, Teile der Handlungskompetenzen aus dem Bereich B (Interagieren in einem vernetzten Arbeitsumfeld), aus dem Bereich C (Koordinieren von
+unternehmerischen Arbeitsprozessen) sowie aus dem Bereich D (Gestalten von Kunden- oder Lieferantenbeziehungen) zu erlernen und zu üben.
+3. Umsetzung
+Im Rahmen der Gründung und Führung eines Miniunternehmens und mit einem 5-wöchigen Praktikum mit Praktikumsbericht wird der Bildungsplan wie folgt umgesetzt:
+b2: Schnittstellen in betrieblichen Prozessen koordinieren.
+b4: Kaufmännische Projektmanagementaufgaben ausführen und Teilprojekte bearbeiten.
+c1: Aufgaben und Ressourcen im kaufmännischen Arbeitsbereich planen, koordinieren und optimieren.
+c3: Betriebliche Prozesse dokumentieren, koordinieren und umsetzen.
+c4: Marketing- und Kommunikationsaktivitäten umsetzen.
+c5: Finanzielle Vorgänge betreuen und kontrollieren.
+c6: Aufgaben im finanziellen Rechnungswesen bearbeiten (Option “Finanzen”)
+d1: Anliegen von Kunden und Lieferanten entgegennehmen.
+d2: Information- und Beratungsgespräche mit Kunden oder Lieferanten führen.
+d3: Verkaufs- und Verhandlungsgespräche mit Kunden oder Lieferanten führen.
+d4: Beziehungen mit Kunden oder Lieferanten pflegen
+
+Seite 159
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+3
+
+Handlungskompetenzbereiche
+Richtwerte
+Lektionen
+
+Semester
+
+4.
+
+4
+
+HKB-Nr.
+
+HKB-Ziel
+
+d
+
+Gestalten von Kunden- oder
+Lieferantenbeziehungen
+
+d1
+
+Anliegen von Kunden oder Lieferanten
+entgegennehmen
+
+d1.bs6a
+
+Sie wenden gängige Fragetechniken im Rahmen der
+Bedürfnisabklärung an.
+
+Unterrichtsinhalte / Konkretisierungen
+
+•
+
+•
+•
+•
+•
+•
+
+3
+
+4
+
+d2
+
+Informations- und Beratungsgespräch mit Kunden
+oder Lieferanten führen
+
+d2.bs1a
+
+Sie erläutern die Erfolgsfaktoren von
+Gesprächssituationen über die gängigen Kanäle.
+
+•
+
+•
+•
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+Sales Management:
+Kundenbedürfnisse mit offenen und
+geschlossenen Fragen erfragen und
+zusammenfassen.
+Die verschiedenen Fragetechniken
+unterscheiden und situativ anwenden
+können.
+Für Verkaufs- oder Beratungsgespräch
+geeignete Fragen formulieren können.
+Die Bedeutung der Fragetechniken zur
+Ermittlung der Kundenwünsche
+verstehen.
+Die Auswirkungen schlecht gestellter
+Fragen beurteilen können.
+Die Arten von Verkaufsgesprächen und
+Argumenten unterscheiden und
+anwenden können.
+
+HKB D LF2
+
+Kunden- und Lieferantenbeziehungen
+gestalten: Die gängigen
+Kommunikationsinstrumente wie
+Telefon, E-Mail und Videocall für
+Gespräche richtig nutzen.
+Vor- und Nachteile der Instrumente
+erkennen.
+Die unterschiedlichen
+Gesprächssituationen erkennen und
+das für die jeweilige Anspruchsperson
+geeignete Kommunikationsinstrument
+verwenden.
+
+HKB D LF1
+CASE: LAB HKB D
+
+Bedürfnis und Bedarf
+unterscheiden können, Arten
+von Bedürfnissen
+unterscheiden können.
+Bedürfnisabklärung mit
+offenen, geschlossenen,
+Alternativ-, Suggestiv- und
+rhetorischen Fragen
+durchführen.
+
+Betreffend Verwendung von
+Kommunikationsinstrumenten auf Sicherheit,
+Formalität und Verfügbarkeit
+achten.
+
+Seite 160
+
+3
+
+Richtwerte
+Lektionen
+
+Semester
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+3
+
+HKB-Nr.
+
+d2.bs1b
+
+HKB-Ziel
+
+Sie setzen die Schritte von Informationsgesprächen
+um.
+
+Unterrichtsinhalte / Konkretisierungen
+
+•
+
+Einen Leitfaden für die
+Kommunikationskanäle erstellen.
+
+•
+
+Informations- und Beratungsgespräche
+führen: Kompetent informieren
+Informationsgespräche von
+Kundenberatungen unterscheiden
+können.
+Das Dreiecks-Modell zur Vorbereitung
+von Informationsgesprächen erstellen
+erklären und anwenden, können.
+Die 7 Schritte des Ablaufs eines
+Informationsgesprächs erklären und
+anwenden können.
+Die Wichtigkeit des ersten Eindrucks
+erklären können.
+Die 3 Schritte: Den ersten Eindruck
+gestalten, den ersten Eindruck
+bestätigen und den ersten Eindruck
+besiegeln, erklären und anwenden
+können.
+Informations- und Beratungsgespräche
+führen: Kompetent beraten
+Small Talk erklären und
+kundenorientiert gestalten und geführte
+Talks reflektieren können.
+Das Phasenmodell von
+Beratungsgesprächen erklären und
+anwenden können.
+Kritische Erfolgsfaktoren von
+Beratungsgesprächen erkennen,
+reflektieren und anwenden können.
+
+•
+•
+•
+•
+•
+
+3
+
+2
+
+d2.bs1c
+
+Sie setzen die Schritte von Beratungsgesprächen um.
+
+•
+•
+•
+•
+
+3
+
+4
+
+d2.bs2c
+
+d3
+3
+
+2
+
+d3.bs4a
+
+Sie führen eine umfassende Bedarfsanalyse durch.
+
+Verkaufs- und Verhandlungsgespräche mit Kunden
+oder Lieferanten führen
+Sie erstellen eine kundenorientierte Offerte.
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+HKB D LF3
+Rollenspiele durchführen
+Wertschätzend
+kommunizieren
+Mündlich argumentieren und
+überzeugen
+Schriftlich argumentieren und
+überzeugen.
+
+HKB D LF3
+Rollenspiele durchführen.
+Wertschätzend
+kommunizieren
+Mündlich argumentieren und
+überzeugen
+Schriftlich argumentieren und
+überzeugen.
+
+•
+
+Methode im Verkaufsgespräch kennen, HKB B LF3
+um Kundenbedürfnisse zu ermitteln.
+Plan erstellen, welche Inhalte müssen
+erfragt werden, damit Bedarf des
+Kunden ermittelt werden kann.
+
+•
+
+Inhalt einer Offerte erklären.
+
+•
+
+HKB D LF4
+
+Seite 161
+
+3
+
+Richtwerte
+Lektionen
+
+Semester
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+5
+
+HKB-Nr.
+
+HKB-Ziel
+
+d4
+
+Beziehungen mit Kunden oder Lieferanten pflegen
+
+d4.bs1a
+
+Sie erläutern die relevanten Faktoren für die Pflege von
+Kunden- und Lieferantenbeziehungen.
+
+Unterrichtsinhalte / Konkretisierungen
+
+•
+•
+
+Aufbau einer Offerte erklären.
+Offerte selbständig erstellen können.
+
+•
+
+HKB D LF2
+Kunden und Lieferantenbeziehungen
+HKB D LF1
+führen: Die gängigen
+Kommunikationskanäle für Gespräche
+richtig nutzen. Gespräche vorbereiten,
+führen und nachbereiten.
+Gespräche zielführend und
+verständlich führen können.
+Zu einer guten Gesprächsvorbereitung
+sollten Sie sich unter anderem die
+folgenden Fragen stellen:
+Wer genau ist mein Gegenüber?
+Was sind die Anliegen und Bedürfnisse
+meines Gegenübers?
+Was möchte ich mit dem Gespräch
+erreichen?
+Was kann ich dem Gegenüber
+anbieten?
+Welchen Kommunikationskanal will ich
+nutzen, und warum passt gerade er am
+besten?
+Was muss ich zum Einrichten des
+Kommunikationskanals tun? (Bei
+Sitzungen vor Ort: Sitzungszimmer
+reservieren, Wasser und Kaffee
+organisieren. Bei virtuellen Treffen:
+Link zum Betritt des Online-Mediums
+bereitstellen, Mikrofon und Kamera
+überprüfen usw.)
+Welche Kleidung ist für das Gespräch
+angemessen? (Braucht es z. B. einen
+Anzug, evtl. sogar mit Krawatte?)
+Protokolle erstellen können.
+HKB D LF2
+Beschreiben von Funktionsweise und
+Wirkung von verschiedenen
+Kundenbindungs- und
+Loyalitätsmassnahmen.
+
+•
+•
+•
+•
+•
+•
+•
+•
+
+•
+
+3
+
+5
+
+d4.bs2a
+
+Sie entwickeln Kundenbindungs- und
+Loyalitätsmassnahmen.
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+•
+•
+
+Seite 162
+
+Semester
+
+Richtwerte
+Lektionen
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+HKB-Nr.
+
+3
+
+3
+
+b4.bs4c
+
+3
+
+3
+
+4
+
+2
+
+Unterrichtsinhalte / Konkretisierungen
+
+Sie erstellen Protokolle und weitere projektbezogene
+Dokumente.
+
+•
+
+Telefonnotizen, Sitzungsprotokolle,
+Gesprächsnotizen etc. erstellen.
+
+HKB D LF4
+
+c
+
+Koordinieren von unternehmerischen
+Arbeitsprozessen
+
+c1
+
+Aufgaben und Ressourcen im kaufmännischen
+Arbeitsbereich planen, koordinieren und
+optimieren.
+Sie entwickeln für Aufträge im kaufmännischen Bereich
+systematisch Terminpläne und
+Ressourceneinsatzpläne.
+
+•
+
+Arbeitsorganisation planen und
+optimieren: Termin- und
+Ressourcenpläne entwickeln
+Aufgaben planen (mit geeigneten Tools
+wie Sticky Notes, Outlook, Onenote)
+Ablauforganisation erstellen?
+Arbeitsorganisation planen und
+optimieren: Aufgaben planen und
+priorisieren
+Eisenhower- und ALPEN-Methode
+erklären.
+Aufgaben gem. Eisenhower- oder
+ALPEN-Methode priorisieren.
+Termin- und Ressourcenpläne
+entwickeln.
+Bei internen und externen Anlässen
+mitwirken
+Verschiedene Arbeitsschritte zur
+Planung eines vorgegebenen Anlasses
+erläutern und anwenden.
+Anwendung der gelernten Methoden
+auf einen konkreten Anlass.
+
+HKB C LF1
+
+Gesprächsprotokoll erstellen
+Aufbau des Gesprächsprotokolls
+erklären und anwenden
+
+HKB C LF2
+
+c1.bs1c
+
+c1.bs1d
+
+Sie begründen ihre Prioritätensetzung betreffend
+Terminpläne und Ressourceneinsatz.
+
+•
+•
+•
+•
+•
+•
+
+3
+
+5
+
+c1.bs4a
+
+Sie planen einen kleinen Anlass.
+
+•
+•
+•
+
+3
+
+3
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+HKB-Ziel
+
+c4
+
+Marketing- und Kommunikationsaktivitäten
+umsetzen
+
+c4.bs2a
+
+Sie legen Anliegen adressatengerecht in geeigneter
+Form schriftlich und mündlich dar.
+
+•
+•
+
+HKB C LF1
+Projektplanung MiniUnternehmen z.B. beim
+Erstellen von Businessplan
+
+HKB C LF2 und 4
+Eröffnungsveranstaltung und
+Schlussveranstaltung
+organisieren. IDAF 5
+Verkaufsanlässe
+organisieren.
+
+Offerten
+
+Seite 163
+
+Semester
+
+Richtwerte
+Lektionen
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+HKB-Nr.
+
+3
+
+4
+
+c4.bs6b
+
+3
+
+3
+
+HKB-Ziel
+
+Unterrichtsinhalte / Konkretisierungen
+
+Sie erstellen gängige analoge und digitale
+Kommunikations- und Marketingdokumente.
+
+•
+
+c5
+
+Finanzielle Vorgänge betreuen und kontrollieren
+
+c5.bs5a
+
+Sie überprüfen Zahlungsprozesse und leiten
+Optimierungsmassnahmen ab.
+
+•
+•
+•
+
+•
+•
+•
+
+3
+
+4
+
+d
+
+Gestalten von Kunden- oder
+Lieferantenbeziehungen
+
+d1
+
+Anliegen von Kunden oder Lieferanten
+entgegennehmen
+
+d1.bs1a
+
+Sie setzen die wichtigsten Faktoren für eine gute
+Dienstleistungsqualität um.
+
+•
+
+•
+4
+
+5
+
+d1.bs1b
+
+Sie zeigen die zentralen Faktoren für die Gestaltung
+einer Kunden- oder Lieferantenbeziehung auf.
+
+•
+•
+•
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+Serienbriefe erstellen (Einladungen für
+Infoveranstaltung).
+Marketingkonzept erstellen.
+Posts auf Social Media erstellen.
+Werbeflyer, -film etc. erstellen.
+
+HKB C LF6
+
+Gängige Buchhaltungsprogramme
+verwenden.
+Zahlungen und Einzahlungen
+überprüfen.
+Analyse und Reflexion der eigenen
+Buchhaltung,
+Optimierungen/Anpassungen
+vorschlagen und umsetzen.
+
+HKB C LF5
+
+Kunden- und Lieferantenbeziehungen
+gestalten: Erfolgsfaktoren als auch
+Dienstleistungsqualität und
+Vertrauensaufbau
+Verhaltenskodex für Vertrauensaufbau
+erstellen.
+Kunden- und Lieferantenbeziehungen
+gestalten: Erfolgsfaktoren
+Gespräche (persönlich, telefonisch,
+online) führen können.
+Zentrale Faktoren (gute
+Umgangsformen, Authentizität,
+Ehrlichkeit, aktives Zuhören,
+Vertrauensaufbau) für die Gestaltung
+einer Kunden- oder
+Lieferantenbeziehung aufzeigen und
+Bedeutung verdeutlichen.
+
+HKB D LF1
+
+In Geschäftsbericht Finanzen
+überprüfen, analysieren,
+reflektieren und die Methode
+der Überprüfung schriftlich
+festhalten.
+
+CASE: LAB HKB D
+IDAF 6
+HKB D LF1
+IDAF 6
+
+Seite 164
+
+Semester
+
+Richtwerte
+Lektionen
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+HKB-Nr.
+
+4
+
+4
+
+d1.bs2a
+
+HKB-Ziel
+
+Unterrichtsinhalte / Konkretisierungen
+
+Sie nehmen Kunden- oder Lieferantenanliegen
+systematisch entgegen und stellen die erforderliche
+Weiterbearbeitung sicher.
+
+•
+•
+•
+•
+
+•
+4
+
+4
+
+d1.bs2b
+
+Sie geben eine umfassende Erstauskunft und wenden
+dabei gängige
+Kommunikationstechniken an.
+
+•
+•
+
+•
+•
+•
+
+•
+
+4
+
+2
+
+d2
+
+Informations- und Beratungsgespräche mit Kunden
+oder Lieferanten führen
+
+d2.bs5a
+
+Sie setzen verschiedene Präsentationstechniken im
+Kundengespräch ein.
+
+d3
+
+Verkaufs- und Verhandlungsgespräche mit Kunden
+oder Lieferanten führen
+
+•
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+Kundenbedürfnisse erfassen:
+Kundenanliegen entgegennehmen
+Vorgehensweisen, wie Kunden- oder
+Lieferantenanliegen weiterbearbeitet
+werden können, beschreiben.
+Anfragen vollständig aufnehmen,
+richtige Informationen notieren, korrekt
+antworten können.
+4-Punkte-Plan (Begrüssung, Anliegen
+aufnehmen, Anfrage beantworten,
+Verabschiedung) und Checkliste
+erklären und anwenden.
+Menschen im Hotel (Rollenspiel):
+Willkommen im Hotel Seeblick!
+Kundenbedürfnisse erfassen:
+Kommunikationstechniken
+Verschiedene
+Kommunikationstechniken (Aktives
+Zuhören, Sender und Empfänger,
+Todsünden der Kommunikation)
+anhand von Beispielen beschreiben.
+Anhand eines Fallbeispiels aufzeigen
+können, wie Sie aktives Zuhören
+umsetzen.
+Erklären, wie und weshalb es zu
+Missverständnissen kommen kann.
+Missverständnisse vermeiden, indem
+Nachricht zureichend übermittelt oder
+auf der Empfängerseite richtig
+aufgenommen oder korrekt
+entschlüsselt wird.
+11 Todsünden erklären und
+Vermeidungsmöglichkeiten aufzeigen.
+
+HKB D LF2
+CASE: LAB HKB D
+
+Sie beschreiben und beurteilen
+verschiedene Präsentationstechniken
+im Kundengespräch.
+
+HKB D LF1
+
+Rollenspiel Wandfarben
+durchführen.
+Rollenspiel das perfekte
+Cover durchführen.
+(IDAF 6)
+
+HKB D LF2
+
+IDAF 5
+
+Seite 165
+
+Semester
+
+Richtwerte
+Lektionen
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+HKB-Nr.
+
+4
+
+2
+
+d3.bs1a
+
+HKB-Ziel
+
+Unterrichtsinhalte / Konkretisierungen
+
+Sie setzen die Schritte von Verkaufsgesprächen um.
+
+•
+•
+
+4
+
+2
+
+d3.bs1b
+
+Sie setzen die Schritte von Verhandlungsgesprächen
+um.
+
+•
+•
+
+4
+
+2
+
+d3.bs1c
+
+Sie setzen gängige Gesprächs- und Verkaufstechniken
+ein.
+
+•
+
+4
+
+2
+
+d3.bs1d
+
+Sie wählen für ein Verkaufs- oder
+Verhandlungsgespräch mit Kund/innen oder
+Lieferant/innen eine zielführende
+Kommunikationstechnik und setzen sie um.
+
+•
+
+4
+
+2
+
+d3.bs7a
+
+d4
+4
+
+3
+
+d4.bs3a
+
+•
+
+4
+
+d4.bs4a
+
+Lieferengpass mit Folgen (Rollenspiel):
+Schritte des Verhandlungsgesprächs
+erklären und umsetzen.
+Rollenspiel: Lieferengpass mit Folgen
+(Cola ist nicht gleich Cola)
+Gängige Gesprächs- und
+Verkaufstechniken erklären und
+anwenden.
+Kommunikationstechniken in einem
+Verkaufs- oder Verhandlungsgespräch
+konkret anwenden und umsetzen.
+Analyse der verwendeten
+Kommunikationstechnik und
+Verbesserungsvorschläge für künftige
+Gespräche erarbeiten.
+
+Sie wenden die Vorgehensmethodik bei einem Einwand Kompetent auf Einwände eingehen:
+des Gegenübers an.
+• Was ist ein Einwand
+• Schritte zur wertschätzenden
+Einwandbehandlung
+• Einwand oder Vorwand?
+Beziehungen mit Kunden oder Lieferanten pflegen
+Sie zeigen die Aspekte für die Erreichung von
+Kundenzufriedenheit auf.
+
+•
+
+•
+4
+
+Die Phasen des Verkaufsgesprächs
+erklären und umsetzen.
+Elevator-Pitch
+
+Sie analysieren die Wirkung gängiger
+Kommunikationskanäle auf die Kund/innen.
+
+•
+•
+
+Kennen der psychologischen,
+technologischen, organisatorischen,
+ökonomischen und rechtlichen
+Kundenbindungsmassnahmen.
+Erarbeiten von Massnahmen, um
+Kunden zufrieden zu stellen
+Analyse und Reflexion von
+Kommunikationskanälen.
+Verwendung von aktuelle, auf Kunden
+zugeschnittenen
+Kommunikationskanälen.
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+HKB D LF1
+CASE: LAB HKB D
+IDAF 5
+HKB D LF1
+CASE: LAB HKB D
+HKB D LF1
+IDAF 6
+HKB D LF1
+Rollenspiele zur Übung;
+Umsetzung anlässlich
+Verkaufsaktivitäten als
+Miniunternehmen.
+IDAF 6
+HKB D LF3
+Rollenspiel Kritische Kunden
+IDAF 6
+
+HKB D LF4
+
+HKB D LF4
+Businessplan: Marketing,
+Kommunikationskanäle.
+
+Seite 166
+
+4
+
+4
+
+Richtwerte
+Lektionen
+
+Semester
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+3
+
+3
+
+HKB-Nr.
+
+HKB-Ziel
+
+c1
+
+Aufgaben und Ressourcen im kaufmännischen
+Arbeitsbereich planen, koordinieren und optimieren
+
+c1.bs7a
+
+Sie ermitteln und definieren Möglichkeiten, Zeit und
+Ressourcen bei ihrer Organisation und Planung
+einzusparen.
+
+Unterrichtsinhalte / Konkretisierungen
+
+•
+•
+
+c3
+
+Betriebliche Prozesse dokumentieren, koordinieren
+und umsetzen
+
+c3.bs6a
+
+Sie analysieren Prozessabläufe, identifizieren Probleme •
+und erarbeiten Optimierungsmassnahmen.
+•
+
+4
+
+3
+
+c3.bs1b
+
+Sie zeigen die grundlegenden Elemente und
+Schnittstellen eines betrieblichen Prozesses auf.
+
+•
+
+4
+
+3
+
+c3.bs1c
+
+• Sie identifizieren Schnittstellen, Abhängigkeiten und
+Verbesserungsmöglichkeiten in einem betrieblichen
+Prozess.
+• Sie erläutern die Grundlagen des
+Prozessmanagements.
+
+•
+
+• Sie geben Informationen und Instruktionen zu
+Arbeitsprozessen adressatengerecht weiter.
+
+•
+
+• Sie zeigen die Bedeutung von Arbeitssicherheit,
+Gesundheitsschutz sowie Nachhaltigkeit in
+betrieblichen Prozessen stufengerecht auf.
+
+•
+
+4
+
+4
+
+3
+
+2
+
+c3.bs4a
+
+c3.bs5a
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+HKB C LF7
+Werkzeug «Reflexionsbogen»,
+Zeitmanagement führen
+Sie können Methoden (Scrum- und
+Kanban-Methoden und
+Zeitmanagement mit agilen Methoden),
+für die Eventplanung erklären und
+anwenden.
+
+Ablauforganisationsprozesse und
+betriebliche Prozesse (z.B.
+Produktionsprozesse) analysieren,
+Probleme identifizieren und optimieren.
+Prozessoptimierung:
+Verbesserungspotenziale erkennen?
+
+HKB C LF6
+
+Bei internen und externen Anlässen
+mitwirken: Methoden für die
+Eventplanung
+Alles im Fluss: Flowcharts (Betriebliche
+Prozesse dokumentieren, koordinieren
+und umsetzen)
+
+HKB C LF1 und 2
+Praktikum mit Reflexion
+(Praktikumsbericht)
+
+Erstellen eines Kommentars als
+Ergänzung zum Flowcharts
+Erkennen und adressatengerechte
+Erklärung der Aspekte der
+gesundheitlichen, nachhaltigen
+betrieblichen Prozesse sowie der
+Arbeitssicherheit.
+
+Anwendung im
+Geschäftsbericht
+
+HKB C LF1
+CASE: LAP HKB C
+Alles im Fluss
+Praktikum mit Reflexion
+(Praktikumsbericht)
+HKB C LF4
+Praktikum mit Reflexion
+(Praktikumsbericht)
+HKB C LF5
+Praktikum mit Reflexion
+(Praktikumsbericht)
+
+Seite 167
+
+4
+
+Richtwerte
+Lektionen
+
+Semester
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+3
+
+HKB-Nr.
+
+HKB-Ziel
+
+c6
+
+Aufgaben im finanziellen Rechnungswesen
+bearbeiten
+
+c6.bs4a
+
+Sie ermitteln Abweichungen der Budget- von den
+effektiven Zahlen und interpretieren diese.
+
+Unterrichtsinhalte / Konkretisierungen
+
+Methodische Hinweise,
+Verbindungen zu anderen
+Fächern
+
+Analyse und Reflexion der eigenen
+HKB C LF4
+Buchhaltung, Optimierungen/Anpassungen
+Anwendung im
+vorschlagen und umsetzen.
+Geschäftsbericht
+
+Seite 168
+
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach Italienisch
 1. Allgemeines
@@ -189247,9 +190711,9 @@ zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich bei
 des Europäischen Sprachenportfolios (ESP) abzustützen. Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im
 Bereich des Niveaus B1 (Lerngebiete und fachliche Kompetenzen).
 
-Seite 154
+Seite 169
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 3. Überfachliche Kompetenzen
 Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
@@ -189271,9 +190735,9 @@ Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT z
 bewusst einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen
 nutzen; webbasierte Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
 
-Seite 155
+Seite 170
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -189397,9 +190861,9 @@ Schlüsselbegriffe finden
 
 •
 
-Seite 156
+Seite 171
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 1
 
 15
@@ -189546,9 +191010,9 @@ Einfache Audio- oder
 Textdatei hören/lesen und
 den Inhalt weitergeben
 
-Seite 157
+Seite 172
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 1
 
@@ -189727,9 +191191,9 @@ studieren und eines
 selber schriftlich
 erstellen
 
-Seite 158
+Seite 173
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 4.2. Rezeptionsstrategien
 
 1
@@ -189938,9 +191402,9 @@ Videosequenzen
 (Werbespots verstehen
 und analysieren)
 
-Seite 159
+Seite 174
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 1
 
@@ -190011,9 +191475,9 @@ sprachlichem Inhalt
 
 •
 
-Seite 160
+Seite 175
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -190139,9 +191603,9 @@ und Interaktion
 
 Die Lernenden können:
 
-Seite 161
+Seite 176
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 2.1. Mündliche Produktion
 
 •
@@ -190299,9 +191763,9 @@ Stellung nehmen
 
 Die Lernenden können:
 
-Seite 162
+Seite 177
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 3.1. Schriftliche Produktion
 
 •
@@ -190497,9 +191961,9 @@ Hörverständnisse
 Textinhalt aus dem
 Kontext herauslesen
 
-Seite 163
+Seite 178
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 4.3. Produktionsstrategien
 2
 
@@ -190661,9 +192125,9 @@ darüber äussern anhand
 von Podcasts, Texte
 oder Bilder
 
-Seite 164
+Seite 179
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.6. Literatur und andere
 Künste
 2
@@ -190815,9 +192279,9 @@ vertiefen
 
 Die Lernenden können:
 
-Seite 165
+Seite 180
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 2.1. Mündliche Produktion
 
 •
@@ -190843,20 +192307,20 @@ Lehrplan Wirtschaftsmittelschule 2023
 •
 •
 
-2.3.
 3
 
 2
 
+2.3. Sprachmittlung /
+Mediation (Begriff
+gemäss GER):
+mündlich aus der
+eigenen oder der
+Zielsprache
+
 3
 
 11
-
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
-Zielsprache
 
 3. Schriftliche
 Produktion und
@@ -190964,9 +192428,9 @@ szenisch umsetzen
 
 Die Lernenden können:
 
-Seite 166
+Seite 181
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 3.1. Schriftliche Produktion
 
 •
@@ -190976,16 +192440,7 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 3
 
-•
-
-6
-
 4
-
-3.2. Schriftliche Interaktion
-
-•
-3.3.
 
 3
 
@@ -190999,10 +192454,18 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 •
 
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): schriftlich aus
-der eigenen oder der
+6
+
+3.2. Schriftliche Interaktion
+
+•
+•
+
+3.3. Sprachmittlung /
+Mediation (Begriff
+gemäss GER):
+schriftlich aus der
+eigenen oder der
 Zielsprache
 
 •
@@ -191157,9 +192620,9 @@ Vergleich mit anderen
 Sprachen (Französisch,
 Spanisch)
 
-Seite 167
+Seite 182
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 4.4. Interaktionsstrategien
 3
 
@@ -191363,9 +192826,9 @@ Arbeiten mit Statistiken
 kurze Stellenanzeigen
 lesen und verstehen
 
-Seite 168
+Seite 183
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.6. Literatur und andere
 Künste
 
@@ -191417,9 +192880,9 @@ hnitt verstehen,
 analysieren und
 interpretieren
 
-Seite 169
+Seite 184
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -191536,9 +192999,9 @@ Empfehlungen
 Radio-und Fernsehclips
 online recherchieren,
 
-Seite 170
+Seite 185
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 2.2. Mündliche Interaktion
 
 •
@@ -191552,18 +193015,18 @@ Lehrplan Wirtschaftsmittelschule 2023
 •
 •
 
-2.3.
+2.3. Sprachmittlung /
+Mediation (Begriff
+gemäss GER):
+mündlich aus der
+eigenen oder der
+Zielsprache
+
 4
 
 4
 
 8
-
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
-Zielsprache
 
 3. Schriftliche
 Produktion und
@@ -191644,9 +193107,9 @@ Muttersprache
 
 Die Lernenden können:
 
-Seite 171
+Seite 186
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 3.1. Schriftliche Produktion
 
 •
@@ -191785,9 +193248,9 @@ Checklisten/Mind-Maps als
 Vorbereitung von schriftlichen
 oder mündlichen Beiträgen
 
-Seite 172
+Seite 187
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 4.4. Interaktionsstrategien
 4
 
@@ -191983,9 +193446,9 @@ und Kultur
 
 •
 
-Seite 173
+Seite 188
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.6. Literatur und andere
 Künste
 
@@ -192028,9 +193491,9 @@ Fellini)
 Musica leggera (Festival di
 Sanremo)
 
-Seite 174
+Seite 189
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -192158,9 +193621,9 @@ und Nachfragen beantworten
 
 •
 
-Seite 175
+Seite 190
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 2.2. Mündliche Interaktion
 
 •
@@ -192174,18 +193637,18 @@ Lehrplan Wirtschaftsmittelschule 2023
 •
 •
 
-2.3.
+2.3. Sprachmittlung /
+Mediation (Begriff
+gemäss GER):
+mündlich aus der
+eigenen oder der
+Zielsprache
+
 5
 
 5
 
 10
-
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
-Zielsprache
 
 •
 
@@ -192284,9 +193747,9 @@ Gesprächen
 Erzählübungen
 Verschiedene Textsorten
 
-Seite 176
+Seite 191
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 3.2. Schriftliche Interaktion
 
 •
@@ -192448,9 +193911,9 @@ im Grossraumbüro
 
 s. 4.2.
 
-Seite 177
+Seite 192
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 5
 
 6
@@ -192643,9 +194106,9 @@ Unterschiede
 
 •
 
-Seite 178
+Seite 193
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.6. Literatur und andere
 Künste
 
@@ -192683,9 +194146,9 @@ Sorrentino)
 Basale Element der
 Filmanalyse
 
-Seite 179
+Seite 194
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -192805,9 +194268,9 @@ Recherche im Internet;
 Auswahl von geeigneten
 Texten
 
-Seite 180
+Seite 195
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 2.2. Mündliche Interaktion
 
 •
@@ -192822,51 +194285,6 @@ Lehrplan Wirtschaftsmittelschule 2023
 
 •
 •
-
-2.3.
-6
-
-1
-
-6
-
-6
-
-Sprachmittlung/Medi
-ation (Begriff gemäss
-GER): mündlich aus
-der eigenen oder der
-Zielsprache
-
-•
-
-wichtige Aussagen zu Themen von persönlichem
-oder aktuellem Interesse (z.B. den Wetterbericht
-oder technische Anweisungen) anderen Personen, je
-nach Situation, in der eigenen oder der Zielsprache
-mit einfachen Formulierungen oder mithilfe von
-Umschreibungen, erklärend weitergeben
-
-•
-
-Die Lernenden können:
-
-3.1. Schriftliche Produktion
-
-•
-
-•
-4
-
-•
-
-3. Schriftliche
-Produktion und
-Interaktion
-
-•
-
-6
 
 ein breites Spektrum einfacher sprachlicher Mittel
 (Wortschatz, Redewendungen, Strukturen) so
@@ -192887,6 +194305,50 @@ zusammenfassen
 auch weniger routinemässige Situationen mündlich
 bewältigen (z.B. erklären, wenn etwas problematisch
 ist, oder sich beschweren)
+
+•
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+•
+
+6
+
+1
+
+2.3. Sprachmittlung /
+Mediation (Begriff
+gemäss GER):
+mündlich aus der
+eigenen oder der
+Zielsprache
+
+6
+
+6
+
+3. Schriftliche
+Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+•
+
+•
+
+•
+•
+6
+
+4
 
 die Regeln der Rechtschreibung und Textgestaltung
 so anwenden, dass die Texte verständlich sind
@@ -192940,9 +194402,9 @@ Gesprächen
 Erzählübungen
 Verschiedene Textsorten
 
-Seite 181
+Seite 196
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 6
 
@@ -193102,9 +194564,9 @@ Telefongespräch/-konferenz,
 
 Die Lernenden können:
 
-Seite 182
+Seite 197
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 6
 
@@ -193174,9 +194636,9 @@ Musica
 Die Kaufleute haben die Möglichkeit, ihre Italienischkenntnisse in speziellen Diplomvorbereitungskursen zu vertiefen und ein international anerkanntes
 Sprachdiplom auf Niveau B1/B2 (letzteres vor allem für Kaufleute mit muttersprachlichem Hintergrund) zu erwerben (PLIDA/CELI).
 
-Seite 183
+Seite 198
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach Spanisch
 1. Allgemeines
@@ -193233,9 +194695,9 @@ Strategien: Wirksame Techniken des Spracherwerbs und der Kommunikation entwickel
 Interessen: Tagesaktualitäten und ihre kulturellen, wirtschaftlichen, ökologischen und politischen Zusammenhänge mit Aufmerksamkeit verfolgen und
 reflektieren
 
-Seite 184
+Seite 199
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -193334,9 +194796,9 @@ Die Lernenden können
 einfachste grammatikalische Strukturen erkennen
 und anwenden.
 
-Seite 185
+Seite 200
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6. Wortschatz
 
 Die Lernenden können
@@ -193371,9 +194833,9 @@ Die Lernenden können
 ausgewählte Aspekte der spanischsprachigen Welt
 mit anderen Kulturen vergleichen.
 
-Seite 186
+Seite 201
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -193504,9 +194966,9 @@ Konkretisierungen
 IDAF / POU / Hinweise /
 Empfehlungen
 
-Seite 187
+Seite 202
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 3
 
 60
@@ -193617,9 +195079,9 @@ Landeskunde (Regionen,
 Länder, Städte, soziale
 Realitäten)
 
-Seite 188
+Seite 203
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -193752,9 +195214,9 @@ Verschiedene Musik- und
 Tanzstile erkennen und
 vergleichen
 
-Seite 189
+Seite 204
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -193862,9 +195324,9 @@ anspruchsvollere Strukturen korrekt anwenden.
 Vergleiche Französisch,
 Englisch
 
-Seite 190
+Seite 205
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6. Wortschatz
 
 Die Lernenden können
@@ -193896,9 +195358,9 @@ Die Lernenden können
 sich zu verschiedenen kulturellen Themen auf
 differenzierterem Niveau äussern.
 
-Seite 191
+Seite 206
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -194006,9 +195468,9 @@ Textsorten produzieren.
 Vergleiche Französisch,
 Deutsch
 
-Seite 192
+Seite 207
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 5. Grammatik
 
 Die Lernenden können
@@ -194056,9 +195518,9 @@ Parallelen zu Geschichte,
 Bildnerisches Gestalten,
 politische Bildung, Wirtschaft
 
-Seite 193
+Seite 208
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach Wirtschaftsgeografie
 1. Allgemeines
@@ -194122,15 +195584,15 @@ daraus Einsichten zugunsten einer verallgemeinerbaren Entwicklung gewinnen.
 Aspekte der Sozial- und Medienkompetenz: überlegter Umgang mit Informationsquellen und verschiedensten Darstellungsformen; höflich-taktvoller
 Umgang mit Gesprächspartnern und gewinnend-souveränes Auftreten vor einem Publikum.
 
-Seite 194
+Seite 209
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 4. Lerngebiete und fachliche Kompetenzen
 
-Seite 195
+Seite 210
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -194259,9 +195721,9 @@ In Frage stellen von
 Stereotypen und Vorurteilen;
 Filme.
 
-Seite 196
+Seite 211
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 3.
 
@@ -194302,9 +195764,9 @@ Diskussion
 Exkursionen, Arbeit mit
 Modellen.
 
-Seite 197
+Seite 212
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 4.
 
 20
@@ -194408,9 +195870,9 @@ Lenkungsabgaben erkennen.
 
 •
 
-Seite 198
+Seite 213
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 5.
 
 20
@@ -194490,9 +195952,9 @@ reflektieren
 Filme, Interviews,
 Diskussionen, Rollenspiele.
 
-Seite 199
+Seite 214
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.
 
 20
@@ -194578,9 +196040,9 @@ Analyse von Berichten und
 Artikeln, Rollenspiel,
 Argumentationsweisen.
 
-Seite 200
+Seite 215
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach Naturwissenschaften
 1. Allgemeines
@@ -194649,9 +196111,9 @@ gesellschaftlich bedeutsame Debatten eingeführt.
 Generell stehen die Naturwissenschaften im Zentrum technologischer Entwicklungen und ihrer Realisierung (Produktion, Nutzung, Entsorgung). Sie bieten eine
 vorzügliche Gelegenheit, auf interdisziplinäre Weise an Fragen der nachhaltigen Entwicklung heranzutreten.
 
-Seite 201
+Seite 216
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 3. Überfachliche Kompetenzen
 Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
@@ -194715,9 +196177,9 @@ Experimente selbstständig durchführen, auswerten und in einem Bericht darstell
 
 Technische Geräte mit Bezug zu den Unterrichtsfächern benutzen.
 
-Seite 202
+Seite 217
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -194897,9 +196359,9 @@ Genexpression
 Replikation
 Mutationen
 
-Seite 203
+Seite 218
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -194991,9 +196453,9 @@ Konkretisierungen
 •
 •
 
-Seite 204
+Seite 219
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -195132,9 +196594,9 @@ Herzsektion
 •
 •
 
-Seite 205
+Seite 220
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -195255,9 +196717,9 @@ Brausetablette (Funktion
 der Bestandteile)
 Feuerlöscher
 
-Seite 206
+Seite 221
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -195380,9 +196842,9 @@ Frühgeburten
 Abtreibung (gesetzliche
 Regelung)
 
-Seite 207
+Seite 222
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -195506,9 +196968,9 @@ alternative
 Energieformen zu
 Batterien
 
-Seite 208
+Seite 223
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -195687,9 +197149,9 @@ o Leber
 o Niere
 o Gehirn
 
-Seite 209
+Seite 224
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -195831,9 +197293,9 @@ Enzyme
 
 •
 
-Seite 210
+Seite 225
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach Wirtschaftspsychologie
 1. Allgemeines
@@ -195899,9 +197361,9 @@ Interessen: sich für die Vielfalt an möglichen menschlichen Lebens- und Erlebe
 Erklärungsansätzen hinterfragen
 Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): verantwortungsvoll und kritisch mit Informations- und KommunikationsTechnologien umgehen
 
-Seite 211
+Seite 226
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -196007,9 +197469,9 @@ Eigene Erfahrungen oder
 solche aus dem näheren
 sozialen Umfeld einbeziehen
 
-Seite 212
+Seite 227
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 5.
 
 28
@@ -196112,9 +197574,9 @@ Die Effekte mit eigenen
 Experimenten und
 Versuchen erfahrbar machen
 
-Seite 213
+Seite 228
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 2.2. Verhalten in Gruppen
 
 10
@@ -196247,9 +197709,9 @@ sinnvoll im Alltag (bspw.
 Schule, Praktikum, Beruf)
 einzusetzen
 
-Seite 214
+Seite 229
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.
 
 18
@@ -196367,9 +197829,9 @@ Region bekannt machen
 Eigene Lebenserfahrungen
 einbeziehen
 
-Seite 215
+Seite 230
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 6.
 
@@ -196473,9 +197935,9 @@ Befragen von
 Personalverantwortlichen,
 Durchführung von Tests
 
-Seite 216
+Seite 231
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach Physik
 1. Allgemeines
@@ -196530,9 +197992,9 @@ Resultate auf Plausibilität prüfen
 Sprachkompetenz: Sachverhalte verständlich formulieren und erklären; Gesetze und Diagramme als Kommunikationsmittel sinnvoll einsetzen; sich
 präzise in der Fachsprache ausdrücken
 
-Seite 217
+Seite 232
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 4. Lerngebiete und fachliche Kompetenzen
 Sem.
@@ -196615,9 +198077,9 @@ freier Fall
 Systeme im Gleichgewicht
 beschleunigte Systeme
 
-Seite 218
+Seite 233
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 5.
 
 18
@@ -196678,9 +198140,9 @@ den Wirkungsgrad einer Maschine ermitteln.
 
 •
 
-Seite 219
+Seite 234
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.
 
 6.
@@ -196828,9 +198290,9 @@ formulieren.
 
 Bei den Themengebieten 5*, 6.* und 7.* soll eine Wahl getroffen werden
 
-Seite 220
+Seite 235
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach Sport 1
 1. Allgemeines
@@ -196890,9 +198352,9 @@ Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gef�
 
 Dieser Lehrplan wurde aufgrund der Reduktion der Dotation auf Beginn des SJ 2019/20 aktualisiert.
 
-Seite 221
+Seite 236
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 •
 
@@ -196934,9 +198396,9 @@ Der Sportunterricht besteht aus den folgenden 6 Lerngebieten:
 - Schwimmen und ergänzende Schwimmsportarten
 Jeweils im ersten Semester pro Schuljahr werden daraus mindestens zwei Lerngebiete behandelt, im darauffolgenden Semester mindestens zwei weitere.
 
-Seite 222
+Seite 237
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -197109,9 +198571,9 @@ Literatur: HEGNER, Jost, 5.,
 Training fundiert erklärt:
 Handbuch der Trainingslehre
 
-Seite 223
+Seite 238
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 1.
 
 2
@@ -197214,9 +198676,9 @@ Wasserball,
 Wassergymnastik,
 Rettungsschwimmen
 
-Seite 224
+Seite 239
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -197334,6 +198796,8 @@ Schwingen
 
 2.
 
+2.
+
 5
 
 4. Fitness
@@ -197364,8 +198828,6 @@ verstehen und praktisch anwenden.
 Vermittlung der
 Trainingsgrundsätze
 
-•
-
 Kraft und Beweglichkeit mittels angepassten
 Übungs- und Trainingsformen weiterentwickeln.
 
@@ -197379,6 +198841,15 @@ von Kraft und Beweglichkeit
 
 4.2 Kraft und Beweglichkeit
 
+•
+
+2
+
+5. Bewegung gestalten
+und Rhythmisieren
+
+Die Lernenden können
+
 IDAF / POU / Hinweise /
 Empfehlungen
 
@@ -197391,27 +198862,22 @@ Literatur: HEGNER, Jost, 5.,
 Training fundiert erklärt:
 Handbuch der Trainingslehre
 
-Seite 225
+Seite 240
 
-Lehrplan Wirtschaftsmittelschule 2023
-2.
+Lehrplan Wirtschaftsmittelschule 2024
 
-2
 2
 
 2.
 
 5
 
-5. Bewegung gestalten
-und Rhythmisieren
 5.1 Rhythmische
 Bewegungsabfolge
 6. Schwimmen und
 ergänzende
 Schwimmsportarten
 
-Die Lernenden können
 •
 
 Rhythmus erkennen, diesen übernehmen und halten.
@@ -197491,9 +198957,9 @@ Leistungsprüfung
 
 Ganzheitliche Lernmethode
 
-Seite 226
+Seite 241
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -197672,9 +199138,9 @@ Handbuch der Trainingslehre
 
 Die Lernenden können
 
-Seite 227
+Seite 242
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 2
 
@@ -197773,9 +199239,9 @@ Wasserball,
 Wassergymnastik,
 Rettungsschwimmen
 
-Seite 228
+Seite 243
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -197889,7 +199355,6 @@ Bewegungsabfolge vorzeigen.
 
 Umgang mit digitalen Medien
 zur Bewegungsanalyse
-
 •
 
 Mögliche Bereiche:
@@ -197900,9 +199365,9 @@ Technikprüfung
 Umgang mit digitalen Medien
 zur Bewegungsanalyse
 
-Seite 229
+Seite 244
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 4.
 
 4.
@@ -198061,9 +199526,9 @@ Technikprüfung
 
 Ganzheitliche Lernmethode
 
-Seite 230
+Seite 245
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -198187,9 +199652,9 @@ zur Bewegungsanalyse
 
 5
 
-Seite 231
+Seite 246
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 5.
 
 5.
@@ -198270,9 +199735,9 @@ Gymnastik oder Tanz
 AVU-Methode (Aufnehmen –
 Verarbeiten – Umsetzen)
 
-Seite 232
+Seite 247
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 5.
 
@@ -198361,9 +199826,10 @@ Der Sportunterricht im 6. Semester an der Kanti Baden:
 • Pro Kurs werden parallel mehrere Themen angeboten.
 • Die Lernenden wählen aus vorgegeben Inhalten nach ihren Interessen bestimmte Sportarten aus.
 Aus den 6 Lerngebieten werden 2 Lerngebiete ausgewählt:
-Seite 233
 
-Lehrplan Wirtschaftsmittelschule 2023
+Seite 248
+
+Lehrplan Wirtschaftsmittelschule 2024
 
 Sem.
 
@@ -198513,9 +199979,9 @@ Einführung Sportklettern
 Umgang mit digitalen Medien
 zur Bewegungsanalyse
 
-Seite 234
+Seite 249
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 6.
 
 10
@@ -198669,9 +200135,9 @@ Rettungsschwimmen
 Umgang mit digitalen Medien
 zur Bewegungsanalyse
 
-Seite 235
+Seite 250
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 Fach IDAF / IDPA
 1. Allgemeines
@@ -198686,7 +200152,8 @@ entsprechenden Lektionen und Lernstunden verteilen sich wie folgt auf die Ausric
 
 3. Sem.
 2 IDAF Deutsch /+?
-1 IDAF VBR/FRW
+1 IDAF
+SWIR/SFRW
 
 Lektionenverteilung
 
@@ -198700,10 +200167,11 @@ keine
 
 5. Sem.
 
-2 IDAF IKA / + ?
-1 IDAF VBR/FRW
+2 IDAF TEK / + ?
+1 IDAF
+SWIR/SFRF
 
-Einbezug in Abschlusszertifikate
+Einbezug in Abschlusszertifikat
 
 6. Sem.
 1 L. IDPA
@@ -198733,9 +200201,9 @@ sowie mit Widerständen und Konflikten umgehen; mit den Betreuungspersonen konst
 Unterstützung bei ihnen holen, wenn sie nötig ist
 • Informationssuche: verschiedenartige Informationsquellen nutzen und bewerten; Gewährspersonen befragen; das Ergebnis von Recherchen im
 geeigneten Medium festhalten; korrekt zitieren
-Seite 236
+Seite 251
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 •
 •
 •
@@ -198762,16 +200230,16 @@ IDAF Modul 6
 
 Deutsch und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
 Deutsch und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
-IKA und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
-IKA und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
-VBR und FRW (Fach Projekte & Prozesse)
-VBR und FRW (Fach Projekte & Prozesse)
+TEK und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
+TEK und zusätzliches BM-Fach (Fach Projektmanagement & Kommunikation)
+SWIR und SFRW (Fach Projekte & Prozesse)
+SWIR und SFRW (Fach Projekte & Prozesse)
 
 Die Details sind im Papier „Reglement IDAF“ geregelt.
 
-Seite 237
+Seite 252
 
-Lehrplan Wirtschaftsmittelschule 2023
+Lehrplan Wirtschaftsmittelschule 2024
 
 5. IDPA
 Die Einzelheiten zur IDPA werden in einem besonderen Reglement „Reglement interdisziplinäre Projektarbeit WIMS, ab Schuljahr 2019-20“ festgelegt.
@@ -198781,7 +200249,252 @@ Die Note für das interdisziplinäre Arbeiten ergibt sich je zur Hälfte aus der
 Abs. 5). Die Erfahrungsnote IDAF wird aus dem Durschnitt der 6 Arbeiten auf eine halbe oder ganze Note gerundet. Die Note der IDPA wird ebenfalls auf eine
 halbe oder ganze Note gerundet.
 
-Seite 238
+Seite 253
+
+Lehrplan Wirtschaftsmittelschule 2024
+
+Anhang zum Lehrplan: in den Berufsmaturitätsfächern vermittelte Handlungskompetenzen
+Grundlagen
+
+Bildungsplan Kauffrau / Kaufmann EFZ für die schulisch organisierte Grundbildung vom 16. August 2021
+(BiPla Kauffrau / Kaufmann SOG)
+Ausführungsbestimmungen SKKAB
+
+Schlussprüfung 8. Semester EFZ
+
+Schriftliche und mündliche Prüfungen, Einbezug in Abschlusszertifikat EFZ
+
+Die Handlungskompetenzen für das EFZ werden in den Fächern Technologie und Kommunikation, Projekte und Prozesse sowie Projektmanagement und Kommunikation
+unterrichtet. Ausgenommen sind die folgenden Handlungskompetenzen für das EFZ, die in den folgenden Berufsmaturitätsfächern unterrichtet werden:
+HKB-Nr. und HKB-Ziel
+
+Fach der Berufsmaturität
+
+b1.bs2a: Sie kommunizieren in der regionalen Landessprache und in einer Fremdsprache
+(Niveau B1). (K3)
+
+Grundlagenfächer Deutsch, Französisch, Englisch
+
+b2.bs2a Sie erläutern die Anliegen der verschiedenen Anspruchsgruppen in einem
+betrieblichen Prozess. (K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+b2.bs2b Sie identifizieren Schnittstellen, Abhängigkeiten und
+Verbesserungsmöglichkeiten in einem betrieblichen Prozess. (K4)
+
+Schwerpunktfach Wirtschaft und Recht
+
+b2.bs2c Sie leiten aus Bedürfnissen von Anspruchsgruppen im kaufmännischen Bereich
+zweckmässige Aufgaben ab. (K4)
+
+Schwerpunktfach Wirtschaft und Recht
+
+b2.bs4a Sie kommunizieren anspruchsvolle technische und fachliche Inhalte in
+Informationen für verschiedene Anspruchsgruppen zielgruppengerecht, auch in einer
+Fremdsprache (Niveau B1). (K3)
+b2.bs5a Sie erläutern die Rolle von normativen und strategischen Zielen für eine
+Unternehmung. (K2)
+
+Grundlagenfächer Deutsch, Französisch, Englisch
+
+b3.bs1a Sie beschreiben grundlegende gesamtwirtschaftliche Zusammenhänge und
+Entwicklungen (volkswirtschaftliche Zusammenhänge, marktwirtschaftliche Prinzipien,
+konjunkturelle Entwicklung, Wirtschafts-, Geld- und Finanzpolitik, Sozial- und
+Arbeitsmarktpolitik). (K2)
+b3.bs1b Sie identifizieren in aktuellen wirtschaftlichen Fachthemen Aspekte und Themen
+der Ethik, Moral, Technologie, Ökologie, Nachhaltigkeit sowie des Rechts und bringen
+diese in wirtschaftliche Fachdiskussionen ein. (K3)
+b3.bs4a Sie beurteilen die Auswirkungen wirtschaftlicher und wirtschaftspolitischer
+Entwicklungen auf ein Unternehmen. (K4)
+
+Schwerpunktfach Wirtschaft und Recht
+
+Schwerpunktfach Wirtschaft und Recht
+
+Schwerpunktfach Wirtschaft und Recht
+Schwerpunktfach Wirtschaft und Recht
+
+Seite 254
+
+Lehrplan Wirtschaftsmittelschule 2024
+HKB-Nr. und HKB-Ziel
+
+Fach der Berufsmaturität
+
+b5.bs1a Sie erläutern grundlegende Ursachen, Merkmale und Auswirkungen von
+unternehmensbezogenen Veränderungsprozessen. (K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+b5.bs2a Sie recherchieren aktuelle Entwicklungen im wirtschaftlichen und
+gesellschaftlichen Bereich und reflektieren Auswirkungen auf Betrieb und Arbeitsbereich.
+(K4)
+b5.bs2b Sie erläutern organisatorische Veränderungsmöglichkeiten im betrieblichen
+Bereich kritisch. (K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+b5.bs2c Sie leiten von unternehmens- und betriebsbezogenen Veränderungsprozessen
+Auswirkungen auf kaufmännische Tätigkeiten ab. (K4)
+
+Schwerpunktfach Wirtschaft und Recht
+
+b5.bs4a Sie reflektieren charakteristische Vorgehensweisen im persönlichen Umgang mit
+Veränderungen in einem Betrieb. (K4)
+
+Grundlagenfach Deutsch
+
+c1.bs1a: Sie stellen die Grundlagen der Arbeitsorganisation dar. (K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c1.bs1e: Sie erstellen zweckmässige Aufbauorganisationen mit gängigen
+Anwendungsprogrammen. (K3)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c1.bs5a Sie analysieren die Umweltbelastung einer Veranstaltung und leiten geeignete
+Massnahmen zur Reduktion der Belastung ab. (K4)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c2.bs5a Sie erklären die Elemente des Lehrvertrags sowie die Rechte und die Pflichten
+der Vertragsparteien. (K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c2.bs5b Sie erläutern die zentralen Elemente von anderen gängigen Verträgen
+(Einzelarbeitsvertrag, Fahrniskauf, Einfacher Auftrag, Mietvertrag, Darlehensvertrag,
+Einfache Gesellschaft, Werkvertrag und Leasing) und weiteren rechtlichen Grundlagen.
+(K2)
+c2.bs5c Sie erläutern den Aufbau und die Sprache von personalbezogenen Dokumenten.
+(K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c2.bs5d Sie definieren für gängige administrative und personalbezogene Dokumente die
+wesentlichen Inhalte. (K3)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c3.bs1a Sie beschreiben die typischen Leistungserstellungsprozesse eines
+Unternehmens. (K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c4.bs2b Sie kommunizieren mündlich und schriftlich in der regionalen Landessprache
+sowie in einer Fremdsprache mit betriebsinternen und externen Anspruchs-gruppen
+(Niveau B1). (K3)
+
+Grundlagenfächer Deutsch, Französisch, Englisch
+
+Schwerpunktfach Wirtschaft und Recht
+
+Schwerpunktfach Wirtschaft und Recht
+
+Seite 255
+
+Lehrplan Wirtschaftsmittelschule 2024
+HKB-Nr. und HKB-Ziel
+
+Fach der Berufsmaturität
+
+c4.bs6a Sie beschreiben die wichtigsten Merkmale von Marketingstrategien und aktivitäten. (K2)
+
+Schwerpunktfach Wirtschaft und Recht
+
+c5.bs1a Sie erläutern die grundlegenden Funktionen des finanziellen und des
+betrieblichen Rechnungswesens. (K2)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+c5.bs1b Sie zeigen den Aufbau einer Erfolgsrechnung und einer Bilanz auf. (K2)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+c5.bs1c Sie erläutern Funktion und Ablauf von Zwischen- und Jahresabschluss. (K2)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+c5.bs1d Sie erstellen Budgets, Abrechnungen, Aufstellungen und Kalkulationen über
+Aufwand und Ertrag und leiten Handlungsempfehlungen ab. (K4)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+c6.bs1a Sie erläutern die grundlegenden Elemente und Zusammenhänge im
+Rechnungswesen (Erfolgsrechnung, Bilanz, Ertrag und Aufwand, Hilfsbücher (Kreditoren,
+Debitoren), Anlagewesen, Liquidität, Deckungsbeitragsrechnung,
+Betriebsabrechnungsbogen) unter Berücksichtigung der relevanten rechtlichen Vorgaben.
+(K2)
+c6.bs1b Sie wenden die grundlegenden Elemente des Rechnungswesens
+(Erfolgsrechnung, Bilanz, Ertrag, Aufwand, Hilfsbücher, Deckungsbeitragsrechnung) an.
+(K3)
+c6.bs1c Sie verbuchen Geschäftsfälle entsprechend den relevanten rechtlichen
+Vorgaben. (K3)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+c6.bs2a Sie beschreiben die zentralen Merkmale einer Lohnbuchhaltung inklusive der
+Sozialabgaben korrekt. (K2)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+c6.bs2b Sie erklären den Aufbau einer Lohnabrechnung und einer Lohndeklaration. (K2)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+c6.bs3a Sie erläutern die grundlegenden Prinzipien beim Jahresabschluss im finanziellen
+Rechnungswesen. (K2)
+
+Schwerpunktfach Finanz- und Rechnungswesen
+
+d1.bs5a Sie deuten nonverbale Signale. (K3)
+
+Grundlagenfach Deutsch
+
+d1.bs8a Sie kommunizieren in der regionalen Landessprache und in einer Fremdsprache
+(Niveau B1). (K3)
+
+Grundlagenfächer Deutsch, Französisch, Englisch
+
+d2.bs2a Sie leiten Gespräche mithilfe gängiger Fragetechniken. (K3)
+
+Grundlagenfach Deutsch
+
+Schwerpunktfach Finanz- und Rechnungswesen
+Schwerpunktfach Finanz- und Rechnungswesen
+
+Seite 256
+
+Lehrplan Wirtschaftsmittelschule 2024
+HKB-Nr. und HKB-Ziel
+
+Fach der Berufsmaturität
+
+d2.bs2b Sie hören aktiv zu. (K3)
+
+Grundlagenfach Deutsch
+
+d2.bs3a Sie setzen die zentralen Elemente einer wertschätzenden Kommunikation um.
+(K3)
+
+Grundlagenfach Deutsch
+
+d2.bs3b Sie setzen wichtige Faktoren für den Vertrauensaufbau um. (K3)
+
+Grundlagenfach Deutsch
+
+d2.bs6a Sie setzen Argumentationstechniken ein. (K3)
+
+Grundlagenfach Deutsch
+
+d2.bs7a Sie kommunizieren in der regionalen Landessprache und in einer Fremdsprache
+(Niveau B1). (K3)
+
+Grundlagenfächer Deutsch, Französisch, Englisch
+
+Seite 257
 
 423.123
 Anhang 13a * (Stand 1. August 2019)
