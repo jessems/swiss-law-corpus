@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231322/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/244947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,15 +16,15 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2023)
+vom 3. März 2015 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 19931, auf die
 §§ 7 und 60 des Gesetzes über die Volksschulbildung vom 22. März 1999 (VBG)2, auf
 die §§ 48 und 49 des Gesetzes über die Berufsbildung und die Weiterbildung vom
 12. September 20053, auf die §§ 34 und 35 des Gesetzes über die Gymnasialbildung
 vom 12. Februar 20014, auf § 30 Absatz 4 des Universitätsgesetzes vom 17. Januar
-20005 sowie auf § 31 Absatz 4 des PH-Gesetzes vom 10. Dezember 2012 6,
+20005 sowie auf § 31 Absatz 4 des PH-Gesetzes vom 10. Dezember 20126,
 auf Antrag des Bildungs- und Kulturdepartementes,
 beschliesst:
 
@@ -89,13 +89,14 @@ Die übrigen Studierenden bzw. Doktorierenden haben eine zusätzliche Studiengeb
 3
 Es werden folgende Studiengebühren für Kooperationsstudiengänge mit anderen Hochschulen erhoben: Diese Gebühren entsprechen den ordentlichen Studiengebühren gemäss Absatz 2. Zur Angleichung der Studiengebühren an jene der Kooperationspartner
 kann der Regierungsrat abweichende Gebühren festlegen.
+4
+
 Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150
 Franken erhoben (max. Fr. 800.– pro Semester).
-4
+5
 
 Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang vom
 Rektorat im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
-5
 
 § 2
 
@@ -154,7 +155,7 @@ Fr. 900.–
 3.
 freiwilliger Instrumental- oder Gesangsunterricht im Gruppenunterricht
 Fr. 450.–
-c.bis * Freiwilliger Sprachkurs Niveau B2
+c.bis * Freiwillige Sprachkurse Niveau B2 und Niveau C2
 Fr. 200.–
 d.
 Gebühren für Diplomerweiterungsstudien:
@@ -168,21 +169,22 @@ der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag
 der Vereinbarungskantone entspricht.
 3bis
 Bei Abbruch des Studiums oder des Vorbereitungskurses bis vier Wochen nach Semesterbeginn wird maximal die Hälfte der regulären Schul- und Studiengelder erhoben. *
+3ter
+
 Die Gebühren für Angebote zur Kompensation des obligatorischen Sprachaufenthaltes betragen maximal 450 Franken pro Woche und werden von der Prorektorin oder vom
 Prorektor Ausbildung festgelegt. *
-3ter
+4
 
 Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150
 Franken erhoben.
-4
+5
 
 Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der
 Prorektorin oder vom Prorektor Weiterbildung im Rahmen von 50 bis 60 000 Franken
 festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
-5
+6
 
 Bei Kooperationsstudiengängen können je nach anwendbarem Recht auch die Studiengebühren sowie weitere Abgaben der Kooperationspartner zur Anwendung kommen.
-6
 
 § 3
 
@@ -295,6 +297,8 @@ Berufsbildungszentrum Natur und Ernährung
 
 …*
 
+2
+
 Es werden pro Woche folgende Gebühren für Unterkunft und Verpflegung erhoben:
 a. * intern
 Fr. 185.–
@@ -302,7 +306,6 @@ b. * extern für Lernende (Mittagessen)
 Fr. 55.–
 c. * extern für Berufsleute (Mittagessen)
 Fr. 80.–
-2
 
 § 6
 
@@ -412,21 +415,19 @@ der Schulleitung im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehe
 Kostendeckung zu erreichen ist.
 1
 
+2
+
 Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener
 kann die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz
 1 abweichen. *
-2
 
 § 9
 
 Brückenangebote
 Das Schulgeld für Lernende in Brückenangeboten beträgt pro Schuljahr:
-a.
-bei Vollzeitunterricht
-b.
-bei einem Unterrichtsanteil von 50 Prozent und mehr
-c.
-bei einem Unterrichtsanteil von weniger als 50 Prozent
+a. * ab 8 Schulhalbtagen pro Woche
+b. * bei 4 bis 7 Schulhalbtagen pro Woche
+c. * bei 1 bis 3 Schulhalbtagen pro Woche
 1
 
 Fr. 465.–
@@ -472,7 +473,8 @@ Aufnahmeprüfung
 Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
 2. * Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I
 Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
-3. * übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung
+3. * übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung, Abschlussprüfungen
+Berufsbildung
 Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 1
 
@@ -676,9 +678,10 @@ Erlass
 § 2 Abs. 1, a.
 § 2 Abs. 3, a.
 § 2 Abs. 3, a.
-§ 2 Abs. 3, a. bis
-§ 2 Abs. 3, c. bis
-§ 2 Abs. 3, c. bis
+§ 2 Abs. 3, a.bis
+§ 2 Abs. 3, c.bis
+§ 2 Abs. 3, c.bis
+§ 2 Abs. 3, c.bis
 § 2 Abs. 3bis
 § 2 Abs. 3ter
 § 3 Abs. 1, b., 3.
@@ -731,7 +734,6 @@ Erlass
 § 6 Abs. 2, b., 2.2.
 § 6 Abs. 2, c.
 § 6 Abs. 2, d.
-§ 6 Abs. 3
 
 Beschlussdatum
 03.03.2015
@@ -741,6 +743,7 @@ Beschlussdatum
 12.05.2015
 31.05.2016
 29.03.2022
+03.05.2024
 13.03.2018
 22.01.2021
 10.03.2020
@@ -793,7 +796,6 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
-31.05.2016
 
 Inkrafttreten
 01.07.2015
@@ -803,6 +805,7 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2022
+01.08.2024
 01.08.2018
 01.02.2021
 01.08.2020
@@ -855,7 +858,6 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
 
 Änderung
 Erstfassung
@@ -864,6 +866,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -917,7 +920,6 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-geändert
 
 Fundstelle G
 G 2015 94
@@ -927,6 +929,7 @@ G 2022-019
 G 2015 204
 G 2016 90
 G 2022-019
+G 2024-021
 G 2018-021
 G 2021-011
 G 2020-017
@@ -979,10 +982,10 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
-G 2016 90
 
 Nr. 544
 Element
+§ 6 Abs. 3
 § 6 Abs. 3, a.
 § 6 Abs. 3, b.
 § 6 Abs. 4
@@ -995,8 +998,12 @@ Element
 § 7 Abs. 1, b., 1.
 § 7 Abs. 1, b., 2.
 § 8 Abs. 2
+§ 9 Abs. 1, a.
+§ 9 Abs. 1, b.
+§ 9 Abs. 1, c.
 § 10 Abs. 1, a., 3.bis
 § 10 Abs. 1, b., 2.
+§ 10 Abs. 1, b., 3.
 § 10 Abs. 1, b., 3.
 § 10 Abs. 1, c.bis
 § 10 Abs. 1, d.
@@ -1019,6 +1026,7 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
+31.05.2016
 07.04.2020
 07.04.2020
 07.04.2020
@@ -1026,9 +1034,13 @@ Beschlussdatum
 07.04.2020
 07.04.2020
 25.08.2020
+03.05.2024
+03.05.2024
+03.05.2024
 07.04.2020
 16.05.2023
 16.05.2023
+03.05.2024
 13.03.2018
 16.05.2023
 13.03.2018
@@ -1049,6 +1061,7 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2016
 01.08.2021
 01.08.2021
 01.08.2021
@@ -1056,9 +1069,13 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.09.2020
+01.08.2024
+01.08.2024
+01.08.2024
 01.08.2020
 01.08.2023
 01.08.2023
+01.08.2024
 01.08.2018
 01.08.2023
 01.08.2018
@@ -1074,6 +1091,7 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1086,7 +1104,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -1109,6 +1131,7 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
+G 2016 90
 G 2020-030
 G 2020-030
 G 2020-030
@@ -1116,9 +1139,13 @@ G 2020-030
 G 2020-030
 G 2020-030
 G 2020-069
+G 2024-021
+G 2024-021
+G 2024-021
 G 2020-030
 G 2023-050
 G 2023-050
+G 2024-021
 G 2018-021
 G 2023-050
 G 2018-021
@@ -1264,8 +1291,8 @@ Inkrafttreten
 
 Element
 Erlass
-§ 2 Abs. 3, a. bis
-§ 2 Abs. 3, c. bis
+§ 2 Abs. 3, a.bis
+§ 2 Abs. 3, c.bis
 § 4 Abs. 2
 § 5 Abs. 1
 § 6 Abs. 1
@@ -1478,6 +1505,11 @@ Beschlussdatum
 16.05.2023
 16.05.2023
 16.05.2023
+03.05.2024
+03.05.2024
+03.05.2024
+03.05.2024
+03.05.2024
 
 15
 Inkrafttreten
@@ -1509,6 +1541,11 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.08.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 § 3 Abs. 1, b., 4.
@@ -1535,10 +1572,15 @@ Element
 § 6 Abs. 1, b., 4.
 § 22a
 § 2 Abs. 3, a.
-§ 2 Abs. 3, c. bis
+§ 2 Abs. 3, c.bis
 § 10 Abs. 1, b., 2.
 § 10 Abs. 1, b., 3.
 § 10 Abs. 1, d.
+§ 2 Abs. 3, c.bis
+§ 9 Abs. 1, a.
+§ 9 Abs. 1, b.
+§ 9 Abs. 1, c.
+§ 10 Abs. 1, b., 3.
 
 Änderung
 aufgehoben
@@ -1569,6 +1611,11 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2020-017
@@ -1599,3 +1646,8 @@ G 2022-019
 G 2023-050
 G 2023-050
 G 2023-050
+G 2024-021
+G 2024-021
+G 2024-021
+G 2024-021
+G 2024-021
