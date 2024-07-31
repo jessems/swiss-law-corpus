@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.4"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239339/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Mittelschul-Lehrpersonen
-vom 15. Juni 2004 (Stand 1. Januar 2024)
+vom 15. Juni 2004 (Stand 1. August 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -96,7 +96,8 @@ Art. 6
 b) Zuständigkeit
 
 Das Amt für Mittelschulen reiht auf Antrag der Rektorin oder des Rektors die
-Lehrpersonen nach dem Anhang zu diesem Erlass ein.
+Lehrpersonen nach dem Anhang zu diesem Erlass ein. Es kann Lehrpersonen mit
+langjähriger Berufserfahrung in eine andere Laufbahn einreihen.*
 1
 
 Wer vor Abschluss der Ausbildung an einer nicht-st.gallischen staatlichen oder
@@ -109,20 +110,20 @@ Art. 7
 c) Laufbahnjahre
 1. Tätigkeiten
 
-Voll als Laufbahnjahr gemäss Anhang zu dieser Verordnung wird Unterricht an
-einer staatlichen oder staatlich anerkannten Schule der Sekundarstufe II nach abgeschlossener Ausbildung angerechnet.
+Voll als Laufbahnjahr gemäss Anhang zu dieser Verordnung wird angerechnet:*
+a)* Unterricht an einer staatlichen oder staatlich anerkannten Schule nach abgeschlossener Ausbildung;
+b)* andere Berufstätigkeit nach entsprechender abgeschlossener Ausbildung mit
+einem Beschäftigungsumfang von wenigstens 50 Prozent und mit Bezug zum
+Berufsauftrag.
 1
 
 Zur Hälfte als Laufbahnjahr wird angerechnet:
-a) der übrige Unterricht auf einer anderen Schulstufe nach entsprechender abgeschlossener Ausbildung;
-b) andere Berufstätigkeit nach entsprechender abgeschlossener Ausbildung mit
-einem Beschäftigungsumfang von wenigstens 50 Prozent und mit Bezug zum
+a)* …
+b)* andere Berufstätigkeit nach entsprechender abgeschlossener Ausbildung mit
+einem Beschäftigungsumfang von wenigstens 50 Prozent ohne Bezug zum
 Berufsauftrag;
 c) Erziehungsarbeit.
 2
-
-Zu einem Viertel als Laufbahnjahr wird eine andere Berufstätigkeit nach entsprechender abgeschlossener Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent ohne Bezug zum Berufsauftrag angerechnet.
-3
 
 4
 
@@ -131,6 +132,10 @@ Zu einem Viertel als Laufbahnjahr wird eine andere Berufstätigkeit nach entspre
 sGS 143.11.
 
 143.4
+3
+
+…*
+
 Art. 8
 
 2. Anrechnung
@@ -184,20 +189,16 @@ Art. 12
 b) fehlende Voraussetzungen*
 
 Wer die Voraussetzungen von Art. 49 des Mittelschulgesetzes vom 12. Juni 19807
-nicht erfüllt, kann innerhalb einer Lohnklasse höchstens drei Mal befördert werden.
+nicht erfüllt, kann innerhalb einer Laufbahn höchstens drei Mal befördert werden.*
 1
 
 2
 
-Der Wechsel der Lohnklasse ist ausgeschlossen.
-
-Bei Erfüllung der Voraussetzungen erfolgt die Einreihung in den nächsthöheren
-Lohn der neuen Laufbahn.
-3
-
 5
 6
 7
+
+…*
 
 sGS 143.1.
 sGS 143.11.
@@ -206,6 +207,11 @@ sGS 215.1.
 3
 
 143.4
+Bei Erfüllung der Voraussetzungen erfolgt die Einreihung in den nächsthöheren
+Lohn der neuen Laufbahn. Ist die Lehrperson bereits in der Laufbahn 145 oder 143
+gemäss Anhang zu diesem Erlass eingereiht, erfolgt keine Lohnerhöhung.*
+3
+
 Art. 12bis*
 
 …
@@ -281,6 +287,15 @@ Bei einem Beschäftigungsgrad von 100 Prozent beträgt der erweiterte Auftrag
 erweiterten Auftrags anteilmässig angepasst.
 1
 
+Bei neu angestellten Lehrpersonen ohne Berufserfahrung an einer Mittelschule
+wird der Umfang des erweiterten Auftrags in den ersten beiden Anstellungsjahren
+verdoppelt.*
+2
+
+Das Amt für Mittelschulen kann in begründeten Fällen auf Antrag der Rektorin
+oder des Rektors den Umfang des erweiterten Auftrags anpassen.*
+3
+
 Art. 14d*
 
 d) besondere Aufträge
@@ -291,6 +306,10 @@ a)* je Schule: 80 Stellenprozente, der Kantonsschule am Burggraben St.Gallen 150
 Stellenprozente;
 abis)* je Klasse: 4 Stellenprozente;
 b)* je Schülerin und Schüler der obersten Klassen: 0,9 Stellenprozente;
+c)* je neu angestellte Lehrperson ohne Unterrichtserfahrung während des ersten
+Anstellungsjahres: 0,8 Stellenprozente;
+d)* je neu angestellte Lehrperson mit Unterrichtserfahrung während des ersten
+Anstellungsjahres: 0,4 Stellenprozente.
 1
 
 Der Rektorin oder dem Rektor stehen für die Ausübung von Leitungsfunktionen
@@ -316,6 +335,9 @@ Die Rektorin oder der Rektor reicht dem Amt für Mittelschulen eine Aufstellung
 der besonderen Aufträge nach Abs. 1 und 2 dieser Bestimmung ein.
 4
 
+5
+
+143.4
 Das Amt für Mittelschulen kann auf Gesuch der Rektorin oder des Rektors Funktionszulagen in Stellenprozente umrechnen und diese im Lehrauftrag anrechnen.
 5
 
@@ -329,9 +351,6 @@ Jahresdurchschnitt den vertraglich vereinbarten Beschäftigungsgrad um höchsten
 Art. 14b dieses Erlasses.*
 1
 
-5
-
-143.4
 Abweichungen vom Beschäftigungsgrad werden auf den Lehrauftrag des Folgejahres übertragen.*
 2
 
@@ -365,19 +384,7 @@ g) Altersentlastung*
 
 Die Lehrperson mit einem Beschäftigungsgrad von 100 Prozent wird für längstens fünf Jahre im Lehrauftrag um 12,3 Stellenprozente entlastet, wenn sie zu Beginn des Schuljahres:*
 a) das 60. Altersjahr erfüllt hat;
-b)* das 59. oder 58. Altersjahr erfüllt hat und schriftlich zusichert, dass sie auf das
-Ende des Schuljahres nach erfülltem 64. oder 63. Altersjahr:
-1.* den Beschäftigungsgrad um 12,3 Stellenprozent reduziert oder
-2.* in den Ruhestand übertritt.
 1
-
-2
-
-…*
-
-Bei einem geringeren Beschäftigungsgrad wird die Altersentlastung anteilmässig
-gewährt.*
-3
 
 8
 
@@ -386,6 +393,18 @@ gewährt.*
 Art. 57 der Personalverordnung, sGS 143.11.
 
 143.4
+b)* das 59. oder 58. Altersjahr erfüllt hat und schriftlich zusichert, dass sie auf das
+Ende des Schuljahres nach erfülltem 64. oder 63. Altersjahr:
+1.* den Beschäftigungsgrad um 12,3 Stellenprozent reduziert oder
+2.* in den Ruhestand übertritt.
+2
+
+…*
+
+Bei einem geringeren Beschäftigungsgrad wird die Altersentlastung anteilmässig
+gewährt.*
+3
+
 Rektorinnen und Rektoren beziehen keine Altersentlastung nach Abs. 1 dieser
 Bestimmung. Für sie gilt hingegen Art. 61 der Personalverordnung vom 13. Dezember 20119.*
 4
@@ -405,7 +424,7 @@ Art. 19
 b) Amtspool*
 
 Dem Amt für Mittelschulen steht für gesamtkantonale Aufträge oder besondere
-Fälle ein Amtspool im Umfang von 175 Stellenprozenten zur Verfügung.*
+Fälle ein Amtspool zur Verfügung.*
 1
 
 III. Rektorin oder Rektor
@@ -429,6 +448,15 @@ Fr. 38 128.30;
 Beschlüsse der Regierung zur Änderung der Löhne nach Art. 37 des Personalgesetzes vom 25. Januar 201110 werden auf die Funktionszulage angewendet.*
 3
 
+9
+10
+
+sGS 143.11.
+sGS 143.1.
+
+7
+
+143.4
 Art. 21
 
 Unterrichtsverpflichtung
@@ -440,20 +468,21 @@ im Umfang von rund 25 Prozent des Beschäftigungsgrads.*
 Die Wahlbehörde setzt die Unterrichtsverpflichtung im Einzelfall fest. Zusätzlicher Unterricht wird nicht entschädigt.*
 2
 
-9
-10
-
-sGS 143.11.
-sGS 143.1.
-
-7
-
-143.4
 Die Differenz zwischen dem Beschäftigungsgrad und den für die Unterrichtsverpflichtung eingesetzten Stellenprozenten wird auf die für die Ausübung von Schulleitungsfunktionen zur Verfügung stehende Summe der Stellenprozente nach
 Art. 14d Abs. 2 dieses Erlasses angerechnet.*
 3
 
 IV. Schlussbestimmungen
+Art. 21a*
+
+(4.)
+
+Übergangsbestimmung des VII. Nachtrags vom 28. Mai 2024
+
+Die Änderungen von Art. 7 nach dem VII. Nachtrag zu diesem Erlass werden
+angewendet auf Arbeitsverhältnisse, die ab 1. August 2024 oder später beginnen.
+1
+
 Art. 22*
 
 …
@@ -469,8 +498,6 @@ Art. 24*
 Art. 25
 
 Aufhebung bisherigen Rechts
-
-(4.)
 
 Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Lehrer der staatlichen Mittelschulen vom 2. März 198211 wird aufgehoben.
 1
@@ -500,6 +527,13 @@ Art. 4
 Art. 4a
 Art. 4a, Abs. 1
 Art. 5
+Art. 6, Abs. 1
+Art. 7, Abs. 1
+Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, b)
+Art. 7, Abs. 2, a)
+Art. 7, Abs. 2, b)
+Art. 7, Abs. 3
 Art. 9
 Art. 10
 Art. 10, Abs. 1
@@ -507,6 +541,9 @@ Art. 10, Abs. 1
 Art. 10, Abs. 1bis
 Art. 11
 Art. 12
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
 Art. 12bis
 Art. 12bis
 Gliederungstitel 2.
@@ -519,16 +556,6 @@ Art. 14, Abs. 1
 Art. 14, Abs. 2
 Art. 14, Abs. 3
 Art. 14, Abs. 4
-Art. 14a
-Art. 14b
-Art. 14b, Abs. 1, b)
-Art. 14b, Abs. 1, c)
-Art. 14c
-Art. 14d
-Art. 14d, Abs. 1, a)
-Art. 14d, Abs. 1, abis)
-Art. 14d, Abs. 1, b)
-Art. 14d, Abs. 2, 1.
 
 Änderungstyp
 Grunderlass
@@ -539,6 +566,13 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -546,6 +580,9 @@ geändert
 eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -558,16 +595,6 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 39–66
@@ -578,6 +605,13 @@ nGS-Fundstelle
 47–62
 2015-046
 47–62
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
 2015-046
 47–62
 2015-046
@@ -594,6 +628,13 @@ Erlassdatum
 27.03.2012
 24.03.2015
 27.03.2012
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
 24.03.2015
 27.03.2012
 24.03.2015
@@ -610,6 +651,13 @@ keine Angabe
 keine Angabe
 01.08.2015
 keine Angabe
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.08.2015
 keine Angabe
 01.08.2015
@@ -623,6 +671,9 @@ keine Angabe
 
 keine Angabe
 
+2024-018
+2024-018
+2024-018
 47–32
 2015-046
 2015-046
@@ -632,6 +683,9 @@ keine Angabe
 47–62
 2015-046
 
+28.05.2024
+28.05.2024
+28.05.2024
 13.12.2011
 24.03.2015
 24.03.2015
@@ -641,6 +695,9 @@ keine Angabe
 27.03.2012
 24.03.2015
 
+01.08.2024
+01.08.2024
+01.08.2024
 keine Angabe
 01.08.2015
 01.08.2015
@@ -654,51 +711,35 @@ keine Angabe
 2015-046
 2015-046
 2015-046
-2015-046
-2015-046
-2022-040
-2022-040
-2015-046
-2015-046
-2024-012
-2024-012
-2024-012
-2024-012
 
 24.03.2015
 24.03.2015
 24.03.2015
 24.03.2015
-24.03.2015
-24.03.2015
-28.06.2022
-28.06.2022
-24.03.2015
-24.03.2015
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
 
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2022
-01.08.2022
-01.08.2015
-01.08.2015
-01.08.2023
-01.08.2023
-01.01.2024
-01.01.2024
 
 9
 
 143.4
 Bestimmung
+Art. 14a
+Art. 14b
+Art. 14b, Abs. 1, b)
+Art. 14b, Abs. 1, c)
+Art. 14c
+Art. 14c, Abs. 2
+Art. 14c, Abs. 3
+Art. 14d
+Art. 14d, Abs. 1, a)
+Art. 14d, Abs. 1, abis)
+Art. 14d, Abs. 1, b)
+Art. 14d, Abs. 1, c)
+Art. 14d, Abs. 1, d)
+Art. 14d, Abs. 2, 1.
 Art. 14d, Abs. 2, 4.
 Art. 14d, Abs. 3, 4.
 Art. 14d, Abs. 3, 5.
@@ -725,24 +766,24 @@ Art. 18, Abs. 2
 Art. 18, Abs. 3
 Art. 18, Abs. 4
 Art. 18a
-Art. 18a
-Art. 18a, Abs. 1
-Art. 18a, Abs. 1, a)
-Art. 18a, Abs. 1, b)
-Art. 19
-Art. 19, Abs. 1
-Art. 20
-Art. 20, Abs. 2
-Art. 20, Abs. 2, 1.
-Art. 20, Abs. 2, 2.
-Art. 20, Abs. 3
-Art. 21, Abs. 1
-Art. 21, Abs. 2
-Art. 21, Abs. 3
 
 10
 
 Änderungstyp
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -769,22 +810,22 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2015-046
+2015-046
+2022-040
+2022-040
+2015-046
+2024-018
+2024-018
+2015-046
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
 2024-012
 2024-012
 2017-024
@@ -794,6 +835,20 @@ nGS-Fundstelle
 2015-046
 
 Erlassdatum
+24.03.2015
+24.03.2015
+28.06.2022
+28.06.2022
+24.03.2015
+28.05.2024
+28.05.2024
+24.03.2015
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
 09.04.2024
 09.04.2024
 25.10.2016
@@ -803,6 +858,20 @@ Erlassdatum
 24.03.2015
 
 Vollzugsbeginn
+01.08.2015
+01.08.2015
+01.08.2022
+01.08.2022
+01.08.2015
+01.08.2024
+01.08.2024
+01.08.2015
+01.08.2023
+01.08.2023
+01.01.2024
+01.08.2024
+01.08.2024
+01.01.2024
 01.01.2024
 01.01.2024
 01.08.2017
@@ -858,7 +927,6 @@ keine Angabe
 2015-046
 2016-060
 48–78
-2015-046
 
 24.03.2015
 24.03.2015
@@ -868,7 +936,6 @@ keine Angabe
 24.03.2015
 03.05.2016
 05.02.2013
-24.03.2015
 
 01.08.2015
 01.08.2015
@@ -878,6 +945,61 @@ keine Angabe
 01.08.2015
 01.08.2016
 01.01.2013
+
+143.4
+Bestimmung
+Art. 18a
+Art. 18a, Abs. 1
+Art. 18a, Abs. 1, a)
+Art. 18a, Abs. 1, b)
+Art. 19
+Art. 19, Abs. 1
+Art. 19, Abs. 1
+Art. 20
+Art. 20, Abs. 2
+Art. 20, Abs. 2, 1.
+Art. 20, Abs. 2, 2.
+Art. 20, Abs. 3
+Art. 21, Abs. 1
+Art. 21, Abs. 2
+Art. 21, Abs. 3
+Art. 21a
+Art. 22
+Art. 23
+Art. 24
+Art. 24
+Anhang 1
+Anhang 1
+
+Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2015-046
+
+Erlassdatum Vollzugsbeginn
+24.03.2015
 01.08.2015
 
 2015-046
@@ -896,6 +1018,7 @@ keine Angabe
 01.08.2015
 
 2015-046
+2024-012
 47–62
 2024-012
 2024-012
@@ -904,8 +1027,13 @@ keine Angabe
 2015-046
 2015-046
 2015-046
+2024-018
+2015-046
+2015-046
+47–32
 
 24.03.2015
+09.04.2024
 27.03.2012
 09.04.2024
 09.04.2024
@@ -914,56 +1042,37 @@ keine Angabe
 24.03.2015
 24.03.2015
 24.03.2015
-
-01.08.2015
-keine Angabe
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.08.2015
-01.08.2015
-01.08.2015
-
-143.4
-Bestimmung
-Art. 22
-Art. 23
-Art. 24
-
-Änderungstyp
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-aufgehoben
-Inhalt geändert
-
-Art. 24
-Anhang 1
-
-nGS-Fundstelle
-2015-046
-2015-046
-47–32
-
-Erlassdatum
+28.05.2024
 24.03.2015
 24.03.2015
 13.12.2011
 
-Vollzugsbeginn
+01.08.2015
+01.08.2024
+keine Angabe
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2024
 01.08.2015
 01.08.2015
 keine Angabe
 
 2015-046
 2015-046
+2024-018
 
 24.03.2015
 24.03.2015
+28.05.2024
 
 01.08.2015
 01.08.2015
+01.08.2024
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
@@ -997,6 +1106,53 @@ Art. 24
 27.03.2012
 27.03.2012
 27.03.2012
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 4a
+Art. 5
+
+Änderungstyp
+Grunderlass
+Artikeltitel geändert
+Artikeltitel geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+
+nGS-Fundstelle
+39–66
+47–32
+47–32
+47–32
+47–32
+47–32
+47–62
+47–62
+47–62
+47–62
+47–62
+47–62
+
+11
+
+143.4
+Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
@@ -1013,12 +1169,7 @@ Art. 24
 24.03.2015
 24.03.2015
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1035,12 +1186,7 @@ keine Angabe
 01.08.2015
 01.08.2015
 
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 4a
-Art. 5
+Bestimmung
 Art. 10
 Art. 13
 Art. 14
@@ -1060,7 +1206,19 @@ Art. 14
 24.03.2015
 24.03.2015
 24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
 
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1068,91 +1226,6 @@ Art. 14
 Art. 14, Abs. 1
 Art. 14, Abs. 2
 Art. 14, Abs. 3
-
-Änderungstyp
-Grunderlass
-Artikeltitel geändert
-Artikeltitel geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-Artikeltitel geändert
-aufgehoben
-aufgehoben
-eingefügt
-
-nGS-Fundstelle
-39–66
-47–32
-47–32
-47–32
-47–32
-47–32
-47–62
-47–62
-47–62
-47–62
-47–62
-47–62
-47–62
-47–62
-47–62
-47–62
-47–62
-47–62
-48–78
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-
-11
-
-143.4
-Erlassdatum
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-
-Vollzugsbeginn
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Bestimmung
 Art. 14, Abs. 4
 Art. 14a
 Art. 14b
@@ -1217,16 +1290,106 @@ Art. 18, Abs. 2
 Art. 18, Abs. 3
 Art. 18a
 
+12
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+eingefügt
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Artikeltitel geändert
+
+nGS-Fundstelle
+47–62
+47–62
+47–62
+47–62
+47–62
+47–62
+48–78
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+
+143.4
+Erlassdatum
 24.03.2015
 24.03.2015
 24.03.2015
 24.03.2015
 
+Vollzugsbeginn
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 
+Bestimmung
 Art. 18a, Abs. 1
 Art. 18a, Abs. 1, a)
 Art. 18a, Abs. 1, b)
@@ -1246,6 +1409,31 @@ Art. 19
 28.06.2022
 28.06.2022
 09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
 
 01.08.2015
 01.08.2015
@@ -1261,6 +1449,31 @@ Art. 19
 01.08.2022
 01.08.2022
 01.01.2024
+01.01.2024
+01.08.2023
+01.08.2023
+01.01.2024
+01.08.2024
+01.08.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.08.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Art. 19, Abs. 1
 Art. 21, Abs. 1
@@ -1276,32 +1489,33 @@ Art. 14d, Abs. 3, 6.
 Art. 14b, Abs. 1, b)
 Art. 14b, Abs. 1, c)
 Art. 10, Abs. 1
-
-12
+Art. 10, Abs. 1bis
+Art. 14d, Abs. 1, a)
+Art. 14d, Abs. 1, abis)
+Art. 14d, Abs. 1, b)
+Art. 14d, Abs. 1, c)
+Art. 14d, Abs. 1, d)
+Art. 14d, Abs. 2, 1.
+Art. 14d, Abs. 2, 4.
+Art. 14d, Abs. 3, 4.
+Art. 14d, Abs. 3, 5.
+Art. 19, Abs. 1
+Art. 20, Abs. 2
+Art. 20, Abs. 2, 1.
+Art. 20, Abs. 2, 2.
+Art. 20, Abs. 3
+Art. 6, Abs. 1
+Art. 7, Abs. 1
+Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, b)
+Art. 7, Abs. 2, a)
+Art. 7, Abs. 2, b)
+Art. 7, Abs. 3
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
 
 Änderungstyp
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-eingefügt
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -1320,30 +1534,33 @@ eingefügt
 geändert
 aufgehoben
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 
 nGS-Fundstelle
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
 2015-046
 2015-046
 2015-046
@@ -1362,89 +1579,74 @@ nGS-Fundstelle
 2022-040
 2022-040
 2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+2024-018
+
+13
 
 143.4
 Erlassdatum
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
-09.04.2024
+28.05.2024
+28.05.2024
+28.05.2024
+28.05.2024
+
+14
 
 Vollzugsbeginn
-01.01.2024
-01.08.2023
-01.08.2023
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Bestimmung
-Art. 10, Abs. 1bis
-Art. 14d, Abs. 1, a)
-Art. 14d, Abs. 1, abis)
-Art. 14d, Abs. 1, b)
-Art. 14d, Abs. 2, 1.
-Art. 14d, Abs. 2, 4.
-Art. 14d, Abs. 3, 4.
-Art. 14d, Abs. 3, 5.
-Art. 20, Abs. 2
-Art. 20, Abs. 2, 1.
-Art. 20, Abs. 2, 2.
-Art. 20, Abs. 3
+Art. 14c, Abs. 2
+Art. 14c, Abs. 3
+Art. 21a
+Anhang 1
 
 Änderungstyp
 eingefügt
-geändert
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-2024-012
-
-13
+2024-018
+2024-018
+2024-018
+2024-018
 
 143.4
 Anhang 1
 Lohn nach Art. 6 der Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen vom 15. Juni 20042
-Laufbahn 145: Klassen A 22–A 29
-–	Lehrpersonen mit Hochschulabschluss, in wissenschaftlichen Fächern unterrichtend;
-– Turnlehrpersonen II mit Hochschulabschluss;
-–	Gesangs-, Musik- und Instrumentallehrpersonen mit einer mit einem Hochschulstudium vergleichbaren Konservatoriumsausbildung;
-–	Zeichenlehrpersonen mit einer, nach dem Lehrpatent oder der ­Matura absolvierten, mit einer mit einem Hochschulstudium vergleichbaren Ausbildung;
-–	Methodik- und Fachdidaktiklehrpersonen der Lehrerbildungs­anstalten, mit Hochschulabschluss bzw. mit einer mit einem Hochschulstudium vergleichbaren Ausbildung.
+Laufbahn 145: Klassen A 23–A 29
+–	Lehrpersonen mit universitärem Masterabschluss und mit Lehrdiplom;
+–	Lehrpersonen für Gestalten, Sportlehrpersonen, Gesangs-, Musik- und Instrumentallehrpersonen mit Hochschulabschluss oder mit einer mit einem Hochschul­
+studium vergleichbaren Ausbildung.
 Laufbahnjahre
 
 Klasse /
@@ -1469,9 +1671,9 @@ Stufe
 12.
 13.
 
-22 / 1
-22 / 2
-22 / 3
+23 / 1
+23 / 2
+23 / 3
 24 / 3
 24 / 4
 24 / 5
@@ -1509,12 +1711,12 @@ Stufe
 28 / 8
 29 / 8
 
-1	Geändert durch III. Nachtrag vom 24. März 2015, nGS 2015-046.
+1	Geändert durch VII. Nachtrag vom 28. Mai 2024, nGS 2024-018.
 2
 sGS 143.4.
 
 143.4
-Laufbahn 143: Klassen A 22–A 27
+Laufbahn 143: Klassen A 23–A 27
 Berufskundliche Fächer
 Laufbahnjahre
 
@@ -1538,9 +1740,9 @@ Stufe
 10.
 11.
 
-22 / 1
-22 / 2
-22 / 3
+23 / 1
+23 / 2
+23 / 3
 24 / 3
 24 / 4
 24 / 5
@@ -1574,8 +1776,8 @@ Stufe
 27 / 7
 27 / 8
 
-Laufbahn 144: Klassen A 22–A 27
-Lehrpersonen ohne Hochschulabschluss; nicht in wissenschaftlichen Fächern unterrichtend, namentlich Turnlehrpersonen I, Übungsschullehrpersonen der Lehrerbildungsanstalten.
+Laufbahn 144: Klassen A 23–A 27
+Lehrpersonen ohne Hochschulabschluss; nicht in wissenschaftlichen Fächern unterrichtend.
 Laufbahnjahre
 
 Klasse /
@@ -1598,9 +1800,9 @@ Stufe
 10.
 11.
 
-22 / 1
-22 / 2
-22 / 3
+23 / 1
+23 / 2
+23 / 3
 24 / 3
 24 / 4
 24 / 5
