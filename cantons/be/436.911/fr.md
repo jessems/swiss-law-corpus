@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/236340/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école pédagogique germanophone (OHEP)
-du 16.11.2022 (état au 01.01.2023)
+du 16.11.2022 (état au 01.08.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 5, alinéa 4, 19, alinéa 2, 19a, alinéas 1 et 2, 20, alinéa 6, 21, alinéa 2, 22, alinéa 4, 23, alinéa 4, 24, alinéa 2, 25, alinéa 2, 26, alinéa 2, 27, alinéa 2, 30, alinéa 4, 31, alinéa 4, 31a, alinéa 2, 41, alinéa 3, 42, alinéa 4, 50,
@@ -25,8 +25,7 @@ sur proposition de la Direction de l'instruction publique et de la culture,
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance régit
 a
@@ -47,9 +46,7 @@ la commission de recours,
 le plan de développement, le pilotage et le financement,
 le droit disciplinaire.
 
-Art. 2
-
-Dispositions applicables à l'institution de formation du corps enseignant de l'association NMS Bern
+Art. 2 Dispositions applicables à l'institution de formation du corps enseignant de l'association NMS Bern
 1
 Concernant l'institution de formation du corps enseignant de l'association
 NMS Bern,
@@ -70,8 +67,7 @@ RSB 436.91
 
 2 Formations de base et cours préparatoire aux formations de
 base
-Art. 3
-Filières d'études des formations de base
+Art. 3 Filières d'études des formations de base
 1
 La Haute école pédagogique propose les filières d'études suivantes pour les
 formations de base:
@@ -87,15 +83,13 @@ enseignement spécialisé.
 2
 Les objectifs à atteindre dans les filières d'études des formations de base
 sont fixés dans les objectifs et les directives du Conseil-exécutif.
-Art. 4
-Cours préparatoire aux formations de base
+Art. 4 Cours préparatoire aux formations de base
 1
 La Haute école pédagogique propose un cours préparant aux examens complémentaires nécessaires dans le cadre des procédures d'admission.
 
 3 Statut des collaboratrices et des collaborateurs
 3.1 Dispositions communes
-Art. 5
-Catégories
+Art. 5 Catégories
 1
 Il convient de distinguer les catégories suivantes de collaboratrices et de collaborateurs:
 a
@@ -111,8 +105,7 @@ autres collaboratrices et collaborateurs.
 Le personnel financé par des fonds de tiers au sens de l'article 11, alinéa 3
 LHEP fait partie, selon ses qualifications et son statut, de l'une des catégories
 visées à l'alinéa 1.
-Art. 6
-Gestion des postes et controlling du personnel
+Art. 6 Gestion des postes et controlling du personnel
 1
 La rectrice ou le recteur assume la responsabilité générale de la gestion des
 postes et du controlling du personnel au sein de la Haute école pédagogique.
@@ -121,8 +114,7 @@ postes et du controlling du personnel au sein de la Haute école pédagogique.
 
 436.911
 
-Art. 7
-Compétences en matière d'engagement
+Art. 7 Compétences en matière d'engagement
 1
 Sont compétents
 a
@@ -134,8 +126,7 @@ la rectrice ou le recteur pour l'engagement des autres collaboratrices et
 collaborateurs.
 2
 Dans les statuts, la compétence de la rectrice ou du recteur peut être déléguée aux unités administratives qui lui sont directement subordonnées.
-Art. 8
-Compétences en matière de fixation des traitements
+Art. 8 Compétences en matière de fixation des traitements
 1
 Le conseil de l'école fixe, conformément à la législation sur le personnel, le
 traitement initial de la rectrice ou du recteur et des membres de la direction de
@@ -143,11 +134,10 @@ l'école habilités à voter.
 2
 
 L'autorité d'engagement compétente fixe le traitement initial des autres collaboratrices et collaborateurs conformément à la législation sur le personnel.
-Art. 9
-Durée du contrat
+Art. 9 Durée du contrat
 1
 L'article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
-(LPers)1) ne s'applique pas
+(LPers)2) ne s'applique pas
 a
 b
 c
@@ -156,10 +146,7 @@ aux assistantes et aux assistants,
 aux formatrices et aux formateurs en établissement avec mandat élargi,
 au personnel financé par des fonds de tiers.
 
-Art. 10
-
-Libération des fonctions d'une collaboratrice ou d'un collaborateur
-engagé pour une durée déterminée
+Art. 10 Libération des fonctions d'une collaboratrice ou d'un collaborateur engagé pour une durée déterminée
 1
 L'autorité d'engagement peut libérer de ses fonctions, avant la fin de ses rapports de travail, une collaboratrice ou un collaborateur engagé pour une durée
 déterminée lorsque cette libération est dans l’intérêt public.
@@ -171,7 +158,7 @@ plus tôt trois mois avant la fin des rapports de travail par expiration du cont
 
 Au surplus, les dispositions de la législation sur le personnel concernant la libération des fonctions s'appliquent par analogie.
 
-1)
+2)
 
 RSB 153.01
 
@@ -179,8 +166,7 @@ RSB 153.01
 
 4
 
-Art. 11
-Conséquences de la fin des rapports de travail
+Art. 11 Conséquences de la fin des rapports de travail
 1
 À la fin des rapports de travail, les personnes suivantes n'ont pas droit aux indemnités et rentes prévues aux articles 32 et 33 LPers:
 a
@@ -191,16 +177,14 @@ les assistantes et les assistants,
 les formatrices et les formateurs en établissement avec mandat élargi,
 le personnel financé par des fonds de tiers.
 
-Art. 12
-Degré d'occupation
+Art. 12 Degré d'occupation
 1
 Le degré d'occupation des collaboratrices et des collaborateurs peut être défini par un pourcentage ou par une fourchette.
 2
 
 Si le degré d'occupation est défini par une fourchette, la différence entre la
 valeur supérieure et la valeur inférieure de cette fourchette ne peut pas dépasser 20 pour cent.
-Art. 13
-Entretien d'évaluation périodique
+Art. 13 Entretien d'évaluation périodique
 1
 Les supérieures et les supérieurs ont à intervalles réguliers avec chacune de
 leurs collaboratrices et chacun de leurs collaborateurs un entretien d'évaluation
@@ -214,9 +198,7 @@ et du comportement de la collaboratrice ou du collaborateur concerné.
 3
 
 Il est mené une fois par an, si le traitement de la collaboratrice ou du collaborateur concerné dépend de l'évaluation des performances et du comportement.
-Art. 14
-
-Révision de l'appréciation résultant de l'entretien d'évaluation périodique
+Art. 14 Révision de l'appréciation résultant de l'entretien d'évaluation périodique
 1
 Si elle ou il estime que l'appréciation de ses performances et de son comportement est incorrecte ou contraire à la réalité, une collaboratrice ou un collaborateur peut s'adresser à la supérieure ou au supérieur de sa supérieure ou de
 son supérieur hiérarchique dans un délai de dix jours suivant la réception des
@@ -235,21 +217,18 @@ le résultat est consigné par écrit.
 Si elle ou il n'est pas d'accord avec le résultat de la révision, la collaboratrice
 ou le collaborateur peut remettre une déclaration écrite en ce sens pour son
 dossier personnel.
-Art. 15
-Financement de la progression du traitement
+Art. 15 Financement de la progression du traitement
 1
 La part de la masse salariale que le Conseil-exécutif alloue chaque année à
 la progression générale et à la progression individuelle des traitements s'applique par analogie à la Haute école pédagogique.
-Art. 16
-
-Organisation de l’entretien d’évaluation périodique, de l’évaluation
-des performances et du comportement ainsi que de la progression individuelle du traitement
+Art. 16 Organisation de l’entretien d’évaluation périodique, de l’évaluation
+des performances et du comportement ainsi que de la progression individuelle
+du traitement
 1
 Au surplus, le conseil de l'école définit, par voie de règlement, les modalités
 relatives à l'entretien d'évaluation périodique, à l'évaluation des performances
 et du comportement ainsi qu'à la progression individuelle du traitement.
-Art. 17
-Modèle de temps de travail
+Art. 17 Modèle de temps de travail
 1
 Le conseil de l'école édicte, par voie de règlement, les dispositions dérogeant
 à la législation sur le personnel dans les domaines suivants pour les collaboratrices et les collaborateurs concernés par des rapports de travail spécifiques à
@@ -281,16 +260,13 @@ Il consulte les associations de personnel avant d’édicter des dérogations im
 
 6
 
-Art. 18
-
-Saisie du temps de travail, solde de vacances et solde horaire,
-compte épargne-temps des membres de la direction habilités à
-voter ainsi que des enseignantes et des enseignants
+Art. 18 Saisie du temps de travail, solde de vacances et solde horaire,
+compte épargne-temps des membres de la direction habilités à voter ainsi que
+des enseignantes et des enseignants
 1
 Les membres de la direction de l’école habilités à voter ainsi que les enseignantes et les enseignants ne sont ni concernés par la saisie du temps de travail, ni par la réglementation relative à l’indemnisation financière du solde de
 vacances et du solde horaire et n’ont pas de compte épargne-temps.
-Art. 19
-Travail de nuit et de fin de semaine
+Art. 19 Travail de nuit et de fin de semaine
 1
 Pour fixer le cadre de l'horaire de travail de nuit et de fin de semaine, les
 normes minimales suivantes s'appliquent:
@@ -301,8 +277,7 @@ Est considéré comme travail de nuit le travail accompli entre 23 heures et
 6 heures.
 Est considéré comme travail de fin de semaine le travail accompli le dimanche et les jours fériés officiels entre 6 heures et 23 heures.
 
-Art. 20
-Report et compensation du solde annuel d'heures de travail
+Art. 20 Report et compensation du solde annuel d'heures de travail
 1
 Le conseil de l'école fixe, par voie de règlement, le report et la compensation
 du solde annuel d'heures de travail à la fin de la période annuelle de décompte
@@ -311,8 +286,7 @@ pour les collaboratrices et les collaborateurs concernés par des rapports de tr
 
 Un solde maximal de 200 heures en plus ou en moins ne peut pas être dépassé par période de décompte. Dans des cas exceptionnels motivés, le report
 d'un solde horaire supérieur sur l'année suivante est possible avec l'autorisation de la rectrice ou du recteur.
-Art. 21
-Remboursement des frais
+Art. 21 Remboursement des frais
 1
 Les frais occasionnés aux collaboratrices et aux collaborateurs par l'accomplissement de leurs tâches leur sont remboursés.
 2
@@ -324,8 +298,7 @@ culture.
 
 436.911
 
-Art. 22
-Activités annexes
+Art. 22 Activités annexes
 1
 Les activités annexes sont autorisées pour autant qu'elles n'entravent ni l'accomplissement des tâches des collaboratrices et des collaborateurs, ni le fonctionnement de la Haute école pédagogique. Il y a entrave en particulier lorsque
 l'activité annexe est incompatible avec la fonction, qu'il y a un conflit d'intérêts
@@ -348,15 +321,12 @@ rédige chaque année un rapport sur les activités annexes ainsi que sur
 les éventuelles mesures prises et le porte à la connaissance de l'Office de
 l'enseignement supérieur.
 
-Art. 23
-
-Publication des mandats exercés dans des conseils de fondation
-ou dans des conseils d'administration
+Art. 23 Publication des mandats exercés dans des conseils de fondation ou
+dans des conseils d'administration
 1
 Les mandats exercés dans des conseils de fondation ou des conseils d'administration par des membres de la direction de l'école ou par des enseignantes
 ou des enseignants ayant un degré d'occupation élevé sont publiés chaque année sur le site Internet de la Haute école pédagogique.
-Art. 24
-Désignation de la fonction de professeure ou de professeur
+Art. 24 Désignation de la fonction de professeure ou de professeur
 1
 Le conseil de l'école fixe, par voie de règlement, les conditions que les collaboratrices et les collaborateurs de la Haute école pédagogique doivent remplir
 pour avoir le droit d'être appelés professeure ou professeur. Le règlement est
@@ -365,14 +335,22 @@ porté à la connaissance de la Direction de l'instruction publique et de la cul
 
 Le droit d'être appelée professeure ou professeur s'éteint à la cessation de
 l'activité dans la Haute école pédagogique.
+Art. 24a *
+Enregistrement d'irrégularités
+1
+Le Contrôle des finances enregistre les irrégularités qui lui sont signalées par
+les collaboratrices et les collaborateurs de la Haute école pédagogique.
+2
+
+Le droit de signaler les irrégularités et la protection des collaboratrices et des
+collaborateurs sont régis par l'article 50a LPers.
 
 436.911
 
 8
 
 3.2 Enseignantes et enseignants
-Art. 25
-Mandat
+Art. 25 Mandat
 1
 Les enseignantes et les enseignants exercent une activité dans l'enseignement et en règle générale dans des projets de recherche appliquée et de développement ou dans le domaine des prestations de service.
 2
@@ -388,8 +366,7 @@ de se perfectionner en permanence dans leur domaine d'activité.
 3
 Le volume de chaque domaine d'activité est fixé dans chaque description de
 poste. Celle-ci est revue tous les ans et adaptée selon les besoins.
-Art. 26
-Temps de travail
+Art. 26 Temps de travail
 1
 Le temps de travail annuel des enseignantes et des enseignants correspond
 en principe à celui du personnel de l'administration cantonale bernoise.
@@ -402,8 +379,7 @@ Le conseil de l'école fixe, par voie de règlement, les prestations contenues
 dans le mandat d'enseignante ou d'enseignant ainsi que le nombre d'heures
 hebdomadaires dérogeant au principe énoncé à l'alinéa 2 et consacré à des
 formes d'enseignement particulières.
-Art. 27
-Décharge du mandat
+Art. 27 Décharge du mandat
 1
 Les enseignantes et les enseignants ayant un degré d'occupation de
 100 pour cent sont déchargés de certaines parties de leur mandat d'enseignement s'ils travaillent à des projets de recherche et développement ou dans le
@@ -422,8 +398,7 @@ service.
 
 436.911
 
-Art. 28
-Exigences
+Art. 28 Exigences
 1
 Les enseignantes et les enseignants de la formation de base pour le degré
 primaire et de la formation continue qui ne remplissent pas les conditions énoncées à l’article 21, alinéa 1 LHEP peuvent être engagés à titre exceptionnel
@@ -436,8 +411,7 @@ peuvent fournir autrement que par un diplôme d’enseignement la preuve
 d'une expérience de l'enseignement de plusieurs années dans le domaine
 d'activité correspondant ou dans un domaine d'activité comparable.
 
-Art. 29
-Classement
+Art. 29 Classement
 1
 Le classement des enseignantes et des enseignants est fixé conformément
 aux dispositions de la législation sur le personnel.
@@ -450,8 +424,7 @@ peuvent percevoir une rémunération forfaitaire ou être rétribués à la leç
 
 Le tarif par leçon visé à l'alinéa 2 est de 85 à 260 francs selon la satisfaction
 des exigences techniques, méthodologiques et didactiques. Ni allocation familiale, ni allocation d'entretien, ni 13e mois ne sont versés.
-Art. 30
-Octroi d'indemnités de fonction
+Art. 30 Octroi d'indemnités de fonction
 1
 Les enseignantes et les enseignants qui assument des fonctions de direction
 dans l'enseignement, la recherche et développement, les services ou la formation continue peuvent être déchargés de certaines parties de leur mandat et
@@ -461,8 +434,7 @@ perçoivent une indemnité de fonction annuelle de 2000 à 12'000 francs.
 Le conseil de l'école fixe l'ampleur de l'allégement et le montant de l'indemnité
 de fonction par voie de règlement. Celui-ci est porté à la connaissance de la
 Direction de l’instruction publique et de la culture.
-Art. 31
-Résiliation des rapports de travail
+Art. 31 Résiliation des rapports de travail
 1
 L'autorité d'engagement ainsi que les enseignantes et les enseignants
 peuvent résilier les rapports de travail par écrit pour la fin d’un semestre,
@@ -476,8 +448,7 @@ délai de préavis.
 
 10
 
-Art. 32
-Départ à la retraite
+Art. 32 Départ à la retraite
 1
 Les enseignantes et les enseignants prennent en règle générale leur retraite
 au plus tard à la fin du semestre au cours duquel ils atteignent l'âge de 65 ans.
@@ -485,8 +456,7 @@ au plus tard à la fin du semestre au cours duquel ils atteignent l'âge de 65 a
 
 Dans des cas motivés, l'autorité d'engagement peut autoriser une enseignante ou un enseignant à prendre sa retraite à la fin du mois au cours duquel
 elle ou il atteint l'âge de 65 ans.
-Art. 33
-Congés de recherche ou de formation
+Art. 33 Congés de recherche ou de formation
 1
 Un congé de recherche ou de formation permet à une enseignante ou à un
 enseignant de se consacrer à des travaux scientifiques ou à une formation
@@ -503,8 +473,7 @@ concernant l'octroi et la durée du congé de recherche ou de formation ainsi qu
 les droits et les obligations qui y sont liés.
 
 3.3 Assistantes et assistants
-Art. 34
-Catégories
+Art. 34 Catégories
 1
 Les assistantes et les assistants se répartissent en
 a
@@ -515,8 +484,7 @@ maîtres assistantes et maîtres assistants,
 assistantes et assistants scientifiques,
 assistantes et assistants auxiliaires.
 
-Art. 35
-Exigences
+Art. 35 Exigences
 1
 L'engagement comme maître assistante ou maître assistant requiert un doctorat.
 2
@@ -532,10 +500,8 @@ L'engagement comme assistante ou assistant auxiliaire requiert l'immatriculation
 
 436.911
 
-Art. 36
-
-Mandat des maîtres assistantes et des maîtres assistants ainsi
-que des assistantes et des assistants scientifiques
+Art. 36 Mandat des maîtres assistantes et des maîtres assistants ainsi que
+des assistantes et des assistants scientifiques
 1
 Les maîtres assistantes et maîtres assistants ainsi que les assistantes et les
 assistants scientifiques peuvent en particulier
@@ -554,8 +520,7 @@ En règle générale, ils poursuivent simultanément leurs propres travaux scien
 
 Ils ont le droit de consacrer un tiers de leur temps de travail à leurs propres
 travaux scientifiques.
-Art. 37
-Mandat des assistantes et des assistants auxiliaires
+Art. 37 Mandat des assistantes et des assistants auxiliaires
 1
 Les assistantes et les assistants auxiliaires sont employés en fonction de
 leurs compétences et de leur niveau de formation, en particulier pour
@@ -567,8 +532,7 @@ participer à la préparation, à la tenue et à l’évaluation de cours;
 collaborer à des projets de recherche et développement;
 accomplir des mandats dans le domaine des prestations de service.
 
-Art. 38
-Durée de l'engagement
+Art. 38 Durée de l'engagement
 1
 La durée d'engagement des maîtres assistantes et des maîtres assistants
 ainsi que des assistantes et des assistants scientifiques est limitée à six ans.
@@ -580,8 +544,7 @@ de l'engagement de deux ans au maximum.
 
 La durée de l'engagement en tant qu'assistante ou assistant auxiliaire est de
 cinq ans au maximum.
-Art. 39
-Résiliation des rapports de travail
+Art. 39 Résiliation des rapports de travail
 1
 Chacune des parties peut, avant l'échéance de l'engagement à durée déterminée, résilier celui-ci pour la fin d'un mois moyennant les délais de préavis
 suivants:
@@ -596,8 +559,7 @@ deux mois à partir de la deuxième année de service.
 12
 
 3.4 Formatrices et formateurs en établissement
-Art. 40
-Catégories et mandat
+Art. 40 Catégories et mandat
 1
 Les formatrices et les formateurs en établissement se répartissent en
 a
@@ -613,8 +575,7 @@ stages des étudiantes et des étudiants.
 Le mandat élargi comprend la collaboration à la planification de la formation
 professionnelle pratique, la collaboration à des unités de formation qui préparent aux stages et dans le cadre desquelles ceux-ci sont évalués et d'autres
 tâches qui découlent de la collaboration avec les enseignantes et les enseignants.
-Art. 41
-Classement
+Art. 41 Classement
 1
 Une indemnité de 350 francs par semaine de stage est versée aux formatrices et aux formateurs en établissement avec mandat de base qui s'occupent
 totalement de l'encadrement d'une étudiante ou d'un étudiant pendant son
@@ -633,8 +594,7 @@ connaissance de la Direction de l’instruction publique et de la culture.
 Le classement des formatrices et des formateurs en établissement avec mandat élargi est fixé conformément aux dispositions de la législation sur le personnel.
 
 3.5 Personnel financé par des fonds de tiers
-Art. 42
-Assurance d'indemnités journalières en cas de maladie
+Art. 42 Assurance d'indemnités journalières en cas de maladie
 1
 La Haute école pédagogique peut conclure une assurance d'indemnités journalières en cas de maladie pour le personnel financé par des fonds de tiers.
 
@@ -651,8 +611,7 @@ tiers correspondant.
 
 La participation à la prime est la même pour le personnel financé par des
 fonds de tiers que pour le personnel financé par des fonds publics.
-Art. 43
-Fin des rapports de travail
+Art. 43 Fin des rapports de travail
 1
 La supérieure ou le supérieur hiérarchique doit informer la collaboratrice ou le
 collaborateur financé par des fonds de tiers de la fin de l’engagement au moins
@@ -667,8 +626,7 @@ la Haute école pédagogique.
 Si la fin de l'engagement est communiquée plus tard, les rapports de travail
 s'achèvent à la fin du troisième mois suivant cette annonce, mais au plus tard
 trois mois après la date de fin d'engagement convenue initialement.
-Art. 44
-Droits en cas de fin des rapports de travail
+Art. 44 Droits en cas de fin des rapports de travail
 1
 Une collaboratrice ou un collaborateur financé par des fonds de tiers a droit à
 une indemnité de départ si
@@ -683,14 +641,14 @@ c
 la Haute école pédagogique ne peut lui proposer aucun poste acceptable.
 2
 Le calcul de l'indemnité de départ est régi par l'article 123, alinéas 2 et 3 de
-l'ordonnance du 18 mai 2005 sur le personnel (OPers)1). L'indemnité ne doit
+l'ordonnance du 18 mai 2005 sur le personnel (OPers)3). L'indemnité ne doit
 pas dépasser le montant correspondant à 18 mois de traitement de la personne concernée.
 3
 
 La durée d'exercice d'une fonction selon l'article 9, alinéa 1, lettres a et b n'est
 pas prise en compte pour l'octroi du droit à une indemnité de départ. Cette durée est considérée comme une interruption de l'engagement.
 
-1)
+3)
 
 RSB 153.011.1
 
@@ -698,8 +656,7 @@ RSB 153.011.1
 
 14
 
-Art. 45
-Versement de l'indemnité de départ
+Art. 45 Versement de l'indemnité de départ
 1
 En cas d'octroi d'une indemnité de départ, celle-ci est versée en mensualités.
 Une mensualité correspond au traitement mensuel brut calculé selon l'article 44, alinéa 2, déduction faite des cotisations aux assurances sociales.
@@ -722,22 +679,20 @@ ou il n’avait pas encore trouvé de nouveau poste acceptable.
 5
 
 L'article 31 LPers ainsi que les dispositions de l'ordonnance du 16 septembre
-2020 sur le placement de personnel (OPlac)2) sont déterminants pour juger de
+2020 sur le placement de personnel (OPlac)4) sont déterminants pour juger de
 l'acceptabilité d'un autre poste.
 
 4 Admission aux formations de base
 4.1 Conditions d'admission
-Art. 46
-Principe
+Art. 46 Principe
 1
 Quiconque désire étudier et passer des examens à la Haute école pédagogique doit satisfaire aux conditions d'admission fixées dans la LHEP et être immatriculé.
-Art. 47
-Examens complémentaires
+Art. 47 Examens complémentaires
 1
 Les règlements relatifs aux examens complémentaires nécessaires dans le
 cadre des procédures d'admission sont édictés par le conseil de l'école. Ils requièrent l'approbation de la Direction de l'instruction publique et de la culture.
 
-2)
+4)
 
 RSB 153.011.2
 
@@ -745,8 +700,7 @@ RSB 153.011.2
 
 436.911
 
-Art. 48
-Admission après une exclusion définitive
+Art. 48 Admission après une exclusion définitive
 1
 Après une exclusion définitive telle que prévue à l'article 27a, alinéa 1 LHEP,
 toute personne peut être admise dans la même filière d'études à l'expiration
@@ -759,8 +713,7 @@ Une admission immédiate est possible si l'exclusion a été prononcée en raiso
 
 Les autres conditions d'admission sont réservées.
 
-Art. 49
-Non-admission et exclusion
+Art. 49 Non-admission et exclusion
 1
 Le conseil de l'école fixe, par voie de règlement, la procédure de non-admission ou d'exclusion des personnes qui ne remplissent pas les conditions personnelles requises pour exercer la profession d'enseignante ou d'enseignant
 en respectant l'intégrité des élèves qui leur sont confiés.
@@ -776,7 +729,7 @@ a
 
 si les étudiantes ou les étudiants ont été condamnés pour avoir commis
 une des infractions énumérées à l'article 67, alinéa 3 du Code pénal
-suisse du 21 décembre 1937 (CP)1) ou
+suisse du 21 décembre 1937 (CP)5) ou
 b
 s'il existe des handicaps psychiques ou physiques graves, attestés par un
 certificat médical, qui rendent impossible l'exercice de la profession visée.
@@ -786,15 +739,14 @@ en raison d'un handicap physique, le diplôme d’enseignement doit en faire
 mention de manière transparente.
 
 4.2 Restrictions d'admission
-Art. 50
-Principe
+Art. 50 Principe
 1
 Si une filière d'études est menacée de restrictions d'admission, tous les
 moyens permettant aux candidates et aux candidats d'accéder aux études
 doivent être mis en œuvre, pour autant que le financement puisse être assuré
 et que la qualité de l'enseignement reste acceptable.
 
-1)
+5)
 
 RS 311.0
 
@@ -807,8 +759,7 @@ RS 311.0
 Le Conseil-exécutif peut, sur proposition du conseil de l'école et aux conditions de l'alinéa 1 et de l'article 30, alinéa 2 LHEP, fixer le nombre de places
 pour la filière d'études concernée et décider que les candidates et les candidats à cette filière doivent se soumettre à un examen permettant de déterminer
 leurs aptitudes à y être admis.
-Art. 51
-Examen d'aptitude
+Art. 51 Examen d'aptitude
 1
 Sur proposition de la direction de l'école, le conseil de l'école édicte un règlement qui fixe le contenu et les modalités de l'examen d'aptitude. Ce règlement
 requiert l'approbation de la Direction de l'instruction publique et de la culture.
@@ -836,7 +787,7 @@ le représentant des étudiantes et des étudiants.
 Les indemnités journalières et annuelles sont imputées aux ressources financières ordinaires de la Haute école pédagogique.
 4
 
-Au surplus, l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des membres des commissions cantonales1) est applicable.
+Au surplus, l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des membres des commissions cantonales6) est applicable.
 
 6 Administration de la Haute école pédagogique
 Art. 53
@@ -846,7 +797,7 @@ La ou le responsable de l'administration dirige l'administration de la Haute
 2
 
 La Haute école pédagogique fixe les modalités de détail concernant l'administration, en particulier ses tâches et son organisation, dans les statuts.
-1)
+6)
 
 RSB 152.256
 
@@ -855,8 +806,7 @@ RSB 152.256
 436.911
 
 7 Commission de recours
-Art. 54
-Composition
+Art. 54 Composition
 1
 La commission de recours est composée
 a
@@ -867,8 +817,7 @@ de trois enseignantes et enseignants,
 d'une autre collaboratrice ou d'un autre collaborateur,
 d'une étudiante ou d'un étudiant.
 
-Art. 55
-Quorum et prise de décision
+Art. 55 Quorum et prise de décision
 1
 Le quorum de la commission de recours est de trois membres.
 2
@@ -879,8 +828,7 @@ présents.
 
 La présidente ou le président participe au vote. En cas d'égalité des voix, sa
 voix est prépondérante.
-Art. 56
-Règlement
+Art. 56 Règlement
 1
 Le conseil de l'école édicte un règlement concernant la commission de recours, lequel est soumis à l'approbation de la Direction de l'instruction publique
 et de la culture. Celui-ci fixe en particulier le mode de travail de la commission
@@ -911,8 +859,7 @@ des unités administratives concernées.
 
 8.2 Mandat de prestations
 8.2.1 Mandat de prestations du Conseil-exécutif
-Art. 58
-Compétences
+Art. 58 Compétences
 1
 Le mandat de prestations du Conseil-exécutif est en règle générale conclu
 pour une période de quatre ans.
@@ -920,8 +867,7 @@ pour une période de quatre ans.
 
 La Direction de l'instruction publique et de la culture élabore le mandat de
 prestations en collaboration avec la Haute école pédagogique.
-Art. 59
-Aspects financiers
+Art. 59 Aspects financiers
 1
 Les valeurs financières de référence liées à la fourniture des prestations sont
 définies conformément à l'article 68, alinéas 2 et 3.
@@ -937,8 +883,7 @@ conséquence.
 
 8.2.2 Mandat de prestations de la Direction de l'instruction publique et
 de la culture
-Art. 60
-Compétences
+Art. 60 Compétences
 1
 La Direction de l'instruction publique et de la culture édicte un mandat de
 prestations détaillé dans les domaines de la formation continue et des prestations de service pour le corps enseignant et les directrices et les directeurs
@@ -947,8 +892,7 @@ d'école.
 
 Le mandat de prestations est en règle générale conclu pour une période de
 quatre ans, mais peut être actualisé chaque année en fonction des besoins.
-Art. 61
-Aspects financiers
+Art. 61 Aspects financiers
 1
 Les valeurs financières de référence liées à la fourniture des prestations sont
 fixées conformément à l'article 68, alinéa 2, lettre b et alinéa 3.
@@ -963,8 +907,7 @@ analogie.
 
 8.3 Rapports
 8.3.1 Rapport de gestion
-Art. 62
-Remise
+Art. 62 Remise
 1
 La Haute école pédagogique présente chaque année à l'Office de l’enseignement supérieur son rapport de gestion comportant les priorités de l'exercice et
 les comptes annuels.
@@ -977,14 +920,12 @@ remise du rapport de gestion en tenant compte des processus cantonaux.
 Le rapport de gestion est porté à la connaissance du Grand Conseil en même
 temps que le rapport de révision des comptes annuels élaboré par le Contrôle
 des finances et l'arrêté d'approbation du Conseil-exécutif.
-Art. 63
-Priorités de l'exercice
+Art. 63 Priorités de l'exercice
 1
 Les priorités de l'exercice présentées dans le rapport de gestion comprennent
 un tour d'horizon des évolutions générales et des évènements qui ont marqué
 l'année sous revue.
-Art. 64
-Comptes annuels
+Art. 64 Comptes annuels
 1
 Les comptes annuels se composent du bilan, du compte de résultats, du tableau des flux de trésorerie et d'une annexe.
 2
@@ -1019,8 +960,7 @@ En règle générale, il n'est pas nécessaire de réaliser un rapport interméd
 durant l'année de parution du rapport sur l'exécution des prestations.
 
 8.4 Procédure de controlling
-Art. 66
-Entretien de controlling
+Art. 66 Entretien de controlling
 1
 Au moins un entretien de controlling est organisé chaque année entre la Direction de l'instruction publique et de la culture et la Haute école pédagogique.
 2
@@ -1030,8 +970,7 @@ L'entretien de controlling permet d’évaluer le niveau de réalisation des obj
 
 Les rapports présentés par la Haute école pédagogique constituent la base
 de l'entretien.
-Art. 67
-Controlling par le Conseil-exécutif
+Art. 67 Controlling par le Conseil-exécutif
 1
 Chaque année, dans le cadre de l'approbation des comptes annuels et de la
 lecture du rapport de gestion, la Direction de l'instruction publique et de la
@@ -1046,8 +985,7 @@ La Direction de l'instruction publique et de la culture assure la participation
 des Directions concernées.
 
 8.5 Financement
-Art. 68
-Subvention cantonale annuelle
+Art. 68 Subvention cantonale annuelle
 1
 Le Conseil-exécutif arrête le montant de la subvention cantonale annuelle accordée à la Haute école pédagogique.
 
@@ -1079,8 +1017,7 @@ les comptes annuels de la Haute école pédagogique.
 4
 Le remboursement ou l'augmentation d'une subvention cantonale arrêtée
 sont exclus en cas d'excédents ou de découverts.
-Art. 69
-Autres moyens financiers
+Art. 69 Autres moyens financiers
 1
 Le financement de la Haute école pédagogique est assuré par la subvention
 cantonale annuelle ainsi que par d’autres sources de financement telles que
@@ -1094,21 +1031,20 @@ pédagogique.
 
 La Haute école pédagogique réglemente la gestion de ses moyens.
 
-Art. 70
-Principes de présentation des comptes
+Art. 70 Principes de présentation des comptes
 1
 La Haute école pédagogique établit sa propre comptabilité. Celle-ci comprend
 a
 
 une comptabilité financière établie selon les normes de présentation des
-comptes SWISS GAAP RPC1),
+comptes SWISS GAAP RPC7),
 b
 une comptabilité analytique d’exploitation fondée sur le manuel de la
-Conférence suisse des rectrices et recteurs des hautes écoles pédagogiques sur le calcul des coûts dans les hautes écoles pédagogiques2).
+Conférence suisse des rectrices et recteurs des hautes écoles pédagogiques sur le calcul des coûts dans les hautes écoles pédagogiques8).
 2
 Les comptes sont clos au 31 décembre.
-1)
-2)
+7)
+8)
 
 Recommandations relatives à la présentation des comptes (Swiss GAAP RPC)
 https://www.swissuniversities.ch/fr/organisation/documentation
@@ -1121,8 +1057,7 @@ https://www.swissuniversities.ch/fr/organisation/documentation
 
 La Haute école pédagogique élabore un manuel relatif à la présentation des
 comptes, qui doit être vérifié par le Contrôle des finances et approuvé par la Direction de l'instruction publique et de la culture.
-Art. 71
-Gestion des liquidités
+Art. 71 Gestion des liquidités
 1
 Le canton garantit des liquidités suffisantes à la Haute école pédagogique.
 2
@@ -1133,8 +1068,7 @@ centrale du canton.
 
 Le canton et la Haute école pédagogique concluent un contrat stipulant les
 prestations à fournir ainsi que leurs droits et obligations.
-Art. 72
-Gestion des assurances
+Art. 72 Gestion des assurances
 1
 Le canton assure la gestion des assurances de la Haute école pédagogique.
 2
@@ -1145,8 +1079,7 @@ le service spécialisé en gestion des assurances rattaché à la Direction des 
 
 Le canton et la Haute école pédagogique concluent un contrat stipulant les
 prestations à fournir ainsi que leurs droits et obligations.
-Art. 73
-Administration des traitements
+Art. 73 Administration des traitements
 1
 Pour l'administration, le décompte et le versement des traitements, la Haute
 école pédagogique peut utiliser le système d'information du personnel du canton.
@@ -1187,8 +1120,7 @@ transférée par legs ou donation.
 8.7 Taxes et redevances
 8.7.1 Taxes pour le cours préparatoire, la procédure d'admission et
 l'examen d'aptitude
-Art. 75
-Cours préparatoire aux formations de base
+Art. 75 Cours préparatoire aux formations de base
 1
 La taxe d'inscription au cours préparatoire s'élève à 100 francs.
 2
@@ -1200,8 +1132,7 @@ La taxe perçue pour le cours préparatoire s'élève à 750 francs par semestre
 La taxe perçue pour le cours préparatoire s'élève à 3500 francs par semestre
 pour les personnes dont le domicile légal en matière de subsides de formation
 se situe dans un autre canton ou un autre pays.
-Art. 76
-Procédure d'admission
+Art. 76 Procédure d'admission
 1
 La taxe maximale perçue pour les examens complémentaires nécessaires
 dans le cadre des procédures d'admission s'élève à 300 francs.
@@ -1218,9 +1149,9 @@ peut prévoir une réduction de taxe pour les participantes et les participants 
 La taxe perçue pour la procédure d'admission sur dossier selon l'article 4, alinéa 3, lettre b du règlement de la Conférence suisse des directeurs cantonaux
 de l'instruction publique (CDIP) du 28 mars 2019 concernant la reconnaissance
 des diplômes d'enseignement du degré primaire, du degré secondaire I et pour
-les écoles de maturité1) s'élève à 600 francs.
+les écoles de maturité9) s'élève à 600 francs.
 
-1)
+9)
 
 Recueil des bases légales de la CDIP, ch. 4.2.2.10
 
@@ -1228,15 +1159,12 @@ Recueil des bases légales de la CDIP, ch. 4.2.2.10
 
 24
 
-Art. 77
-Examen d'aptitude
+Art. 77 Examen d'aptitude
 1
 La taxe perçue pour l'examen d'aptitude s'élève à 200 francs.
 
 8.7.2 Taxe d'inscription, taxe d'immatriculation et taxe d'études
-Art. 78
-
-Taxe d'inscription et taxe d'immatriculation pour les formations de
+Art. 78 Taxe d'inscription et taxe d'immatriculation pour les formations de
 base
 1
 La taxe d'inscription aux études s'élève à 100 francs.
@@ -1248,17 +1176,21 @@ La taxe d'immatriculation s'élève à 100 francs.
 
 Si l'inscription aboutit à l'immatriculation, la taxe d'inscription tient lieu de taxe
 d'immatriculation.
-Art. 79
-Taxe d'études pour les formations de base
+Art. 79 Taxe d'études pour les formations de base
 1
 La taxe d'études s'élève à 750 francs par semestre.
+1a
+
+Les étudiantes et les étudiants extra-cantonaux dont le canton de domicile ne
+prend pas en charge les taxes d'études en vertu de l'accord intercantonal du
+12 juin 2003 sur les hautes écoles spécialisées à partir de 2005 (AHES) 10) s'acquittent d'une taxe d'études couvrant les coûts. *
 2
 
 Les étudiantes étrangères et les étudiants étrangers non titulaires d'un permis
 d’établissement au moment de l'admission aux études s'acquittent d'une taxe
-couvrant les coûts au tarif de l'accord intercantonal du 12 juin 2003 sur les
-hautes écoles spécialisées à partir de 2005 (AHES)1); l'alinéa 3 est réservé.
-Une fois en possession d'un permis d'établissement, ces personnes s'acquittent de la taxe d'études prévue à l'alinéa 1 à partir du semestre qui suit l'obtention du permis.
+d'études couvrant les coûts; l'alinéa 3 est réservé. Une fois en possession d'un
+permis d'établissement, elles et ils s'acquittent de la taxe d'études prévue à
+l'alinéa 1 à partir du semestre qui suit l'obtention du permis. *
 3
 
 Les étudiantes étrangères et les étudiants étrangers inscrits dans une filière
@@ -1266,8 +1198,7 @@ d'études dont le diplôme leur permet d'enseigner uniquement dans les écoles
 en Suisse s'acquittent de la taxe prévue à l'alinéa 1.
 
 8.7.3 Taxes d'examen et taxes pour la formation continue
-Art. 80
-Taxes d'examen pour les formations de base
+Art. 80 Taxes d'examen pour les formations de base
 1
 Les taxes d'examen perçues pour une filière d'études ne doivent pas excéder
 un total de 500 francs.
@@ -1280,11 +1211,7 @@ Les taxes d'examens sont fixées dans les règlements d'études.
 Si une candidate ou un candidat ne se présente pas à l'examen, la taxe
 d'examen ne lui est en règle générale pas remboursée. La ou le responsable
 d'institut statue sur les exceptions pour de justes motifs.
-4
-
-Les taxes d'examen perçues ne sont pas considérées comme des fonds de
-tiers.
-1)
+10)
 
 RSB 439.21-1
 
@@ -1292,23 +1219,24 @@ RSB 439.21-1
 
 436.911
 
-Art. 81
-Formation continue du corps enseignant
+4
+
+Les taxes d'examen perçues ne sont pas considérées comme des fonds de
+tiers.
+Art. 81 Formation continue du corps enseignant
 1
 Le conseil de l'école fixe les taxes pour la formation continue du corps enseignant par voie de règlement. Celui-ci requiert l'approbation de la Direction de
 l'instruction publique et de la culture.
 
 8.7.4 Taxe de mise en congé et exemption de taxes
-Art. 82
-Taxe de mise en congé
+Art. 82 Taxe de mise en congé
 1
 La taxe de mise en congé s'élève à 100 francs par semestre.
 2
 
 Les étudiantes et les étudiants qui bénéficient d'une mise en congé et qui font
 partie de l'Association des étudiants et des étudiantes de la Haute école pédagogique s'acquittent de surcroît de la taxe visée à l'article 33, alinéa 3 LHEP.
-Art. 83
-Exemption de taxes
+Art. 83 Exemption de taxes
 1
 La Haute école pédagogique peut exempter, en vertu d'une convention, totalement ou partiellement des taxes d’inscription et d’immatriculation, de la taxe
 d'études, des taxes d'examen et de la redevance pour les institutions sociales
@@ -1325,37 +1253,30 @@ réalisation de traductions.
 La rectrice ou le recteur fixe la taxe par voie de règlement.
 
 8.7.6 Autres taxes et redevances
-Art. 85
-Auditrices et auditeurs
+Art. 85 Auditrices et auditeurs
 1
 Les auditrices et les auditeurs sont des personnes qui fréquentent certains
 cours pour lesquels elles manifestent un intérêt, à l'exclusion des cours de formation continue.
+
+436.911
+
+26
+
 2
 
 Ils versent une taxe d'inscription unique d'un montant maximal de 100 francs
 ainsi qu'une taxe de cours calculée selon le nombre de cours suivis, mais au
 maximum de 750 francs par semestre. Le conseil de l'école fixe le montant de
 la taxe de cours par voie de règlement.
-
-436.911
-
-26
-
-Art. 86
-
-Prestations de service et cours de formation continue pour des
-tiers
+Art. 86 Prestations de service et cours de formation continue pour des tiers
 1
 Le conseil de l'école fixe, par voie de règlement, les taxes pour les prestations
 de service fournies à des tiers et pour les cours de formation continue dispensés à des tiers.
-Art. 87
-
-Prestations de service fournies dans le domaine des médias didactiques
+Art. 87 Prestations de service fournies dans le domaine des médias didactiques
 1
 Le conseil de l'école fixe les taxes pour l'utilisation des prestations de service
 dans le domaine des médias didactiques par voie de règlement. Celui-ci requiert l'approbation de la Direction de l'instruction publique et de la culture.
-Art. 88
-Redevance pour les institutions sociales et culturelles
+Art. 88 Redevance pour les institutions sociales et culturelles
 1
 À l'exception des assistantes et des assistants auxiliaires immatriculés
 comme étudiantes et étudiants, les collaboratrices et les collaborateurs de la
@@ -1369,25 +1290,22 @@ Les étudiantes et les étudiants versent une redevance de 24 francs par semestr
 statuts de l'école.
 
 9 Droit disciplinaire
-Art. 89
-Infraction au règlement disciplinaire
+Art. 89 Infraction au règlement disciplinaire
 1
 Il y a infraction au règlement disciplinaire lorsque des étudiantes ou des étudiants contreviennent aux règlements internes ou aux règlements d'études ou
 enfreignent, pendant leurs études, les interdictions ou prescriptions légales ainsi que les consignes données par la rectrice ou le recteur, la direction de
 l'école, les responsables d'instituts ou les enseignantes et les enseignants.
-Art. 90
-Infraction à l'intégrité scientifique
-1
-Il y a infraction à l'intégrité scientifique lorsque des étudiantes ou des étudiants contreviennent aux règles relatives à l'intégrité scientifique et aux
-bonnes pratiques scientifiques fixées dans le règlement correspondant de la
-Haute école pédagogique.
 
 27
 
 436.911
 
-Art. 91
-Infraction grave
+Art. 90 Infraction à l'intégrité scientifique
+1
+Il y a infraction à l'intégrité scientifique lorsque des étudiantes ou des étudiants contreviennent aux règles relatives à l'intégrité scientifique et aux
+bonnes pratiques scientifiques fixées dans le règlement correspondant de la
+Haute école pédagogique.
+Art. 91 Infraction grave
 1
 En cas d'infraction grave ou répétée au règlement disciplinaire ou aux règles
 relatives à l’intégrité scientifique, la rectrice ou le recteur peut
@@ -1401,14 +1319,12 @@ de plusieurs semestres, ces deux sanctions pouvant être cumulées;
 exclure temporairement ou définitivement la personne fautive de la Haute
 école pédagogique.
 
-Art. 92
-Infraction mineure
+Art. 92 Infraction mineure
 1
 En cas d'infraction mineure au règlement disciplinaire ou aux règles relatives
 à l'intégrité scientifique, la ou le responsable d'institut compétent peut donner
 un avertissement à la personne fautive.
-Art. 93
-Autres mesures
+Art. 93 Autres mesures
 1
 Si les circonstances l'exigent, la rectrice ou le recteur peut décider, en complément ou en remplacement de la sanction prévue à l'article 91, de prendre
 d'autres mesures administratives ou organisationnelles propres à maintenir la
@@ -1419,69 +1335,77 @@ D'autres mesures juridiques comme l'engagement d'une poursuite pénale ou
 le retrait de titres sont réservées.
 
 10 Dispositions transitoires et dispositions finales
-Art. 94
-
-Dispositions applicables à l'institution de formation du corps enseignant de l'association NMS Bern
+Art. 94 Dispositions applicables à l'institution de formation du corps enseignant de l'association NMS Bern
 1
 L'article 2 s'applique à partir du 1er février 2023.
-Art. 95
-Droit aux rentes particulières
-1
-Les collaboratrices et les collaborateurs dont les rapports de travail ont été résiliés ou non prolongés avant le 1er janvier 2023 et qui, au moment de la résiliation des rapports de travail, remplissent les conditions requises pour avoir droit
-aux rentes particulières selon l'ancien droit (art. 15b, al. 2 à 4 OHEP)
-conservent ce droit après l'entrée en vigueur de la présente modification.
-Art. 96
-Calcul de la durée d'engagement
-1
-La durée des engagements conclus selon l’ancien droit est imputable au calcul de la durée d’engagement visée à l’article 44, alinéa 1, lettre b.
 
 436.911
 
 28
 
-Art. 97
-
-Taxe d'études pour les étudiantes étrangères et les étudiants
-étrangers
+Art. 95 Droit aux rentes particulières
+1
+Les collaboratrices et les collaborateurs dont les rapports de travail ont été résiliés ou non prolongés avant le 1er janvier 2023 et qui, au moment de la résiliation des rapports de travail, remplissent les conditions requises pour avoir droit
+aux rentes particulières selon l'ancien droit (art. 15b, al. 2 à 4 OHEP)
+conservent ce droit après l'entrée en vigueur de la présente modification.
+Art. 96 Calcul de la durée d'engagement
+1
+La durée des engagements conclus selon l’ancien droit est imputable au calcul de la durée d’engagement visée à l’article 44, alinéa 1, lettre b.
+Art. 97 Taxe d'études pour les étudiantes étrangères et les étudiants étrangers
 1
 La taxe d'études visée à l'article 79, alinéa 2 est prélevée pour la première
 fois au semestre d'automne 2023.
-Art. 98
-
-Adaptation des rapports de travail existants de la Haute école pédagogique
+Art. 98 Adaptation des rapports de travail existants de la Haute école pédagogique
 1
 Le conseil de l'école fixe, par voie de règlement, les adaptations nécessaires
 des rapports de travail existants de la Haute école pédagogique au nouveau
 droit.
-Art. 99
-Abrogation
+Art. 99 Abrogation
 1
-L'ordonnance du 13 avril 2005 sur la Haute école pédagogique germanophone (OHEP)1) est abrogée.
-Art. 100
-Entrée en vigueur
+L'ordonnance du 13 avril 2005 sur la Haute école pédagogique germanophone (OHEP)11) est abrogée.
+Art. 100 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2023.
 
-Berne, le 16 novembre 2022
-
-1)
+T1 Disposition transitoire de la modification du 22.05.2024 *
+Art. T1-1 *
+Taxes d'études perçues auprès des étudiantes et des étudiants extra-cantonaux
+1
+Sont prélevées selon l'ancien droit les taxes d'études perçues auprès des étudiantes et des étudiants extra-cantonaux qui ont commencé leurs études avant
+l'entrée en vigueur de la présente modification et dont le canton de domicile ne
+prend pas en charge les taxes d'études en vertu de l'AHES.
+11)
 
 RSB 436.911
 
+29
+Berne, le 16 novembre 2022
+
+436.911
 Au nom du Conseil-exécutif,
 la présidente: Häsler
 le chancelier: Auer
 
-29
-
 436.911
+
+30
 
 Tableau des modifications par date de décision
 Décision
 16.11.2022
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 
 Entrée en vigueur
 01.01.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Elément
 
@@ -1490,14 +1414,29 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 24a
+Art. 79 al. 1a
+Art. 79 al. 2
+Titre T1
+Art. T1-1
 
 première version
+introduit
+introduit
+modifié
+introduit
+introduit
 
 22-102
+24-026
+24-026
+24-026
+24-026
+24-026
+
+31
 
 436.911
-
-30
 
 Tableau des modifications par disposition
 Elément
@@ -1505,16 +1444,41 @@ Elément
 Décision
 
 Texte législatif
+Art. 24a
+Art. 79 al. 1a
+Art. 79 al. 2
+Titre T1
+Art. T1-1
 
 16.11.2022
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 
 Entrée en vigueur
 01.01.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+introduit
+modifié
+introduit
+introduit
 
 22-102
+24-026
+24-026
+24-026
+24-026
+24-026
