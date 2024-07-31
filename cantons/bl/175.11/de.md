@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.11"
 title: "Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/237627/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2972"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Verwaltungsverfahrensgesetz Basel-Landschaft
 (Vo VwVG BL)
-Vom 30. November 2004 (Stand 1. Januar 2018)
+Vom 30. November 2004 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -287,9 +287,17 @@ Bildungs-, Kultur- und Sportdirektion
 Der Bildungs-, Kultur- und Sportdirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
 a.
 Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Bildungs-, Kultur- und Sportdirektion betreffen;
+*
 b.
-Verfügungen der Schulräte, der Prüfungskonferenzen und der Prüfungskommissionen für die Lehrabschlussprüfungen, die gestützt auf die
-Berufsbildungsgesetzgebung oder die Personalgesetzgebung ergehen.
+Verfügungen der Schulräte der kommunalen Schulen;
+c. * Verfügungen der Schulleitungen der kantonalen Schulen in personalrechtlichen Angelegenheiten und bei Schulausschlüssen;
+d. * Verfügungen der Schulräte der kantonalen Schulen bei schülerinnen- und
+schülerbezogenen bzw. lernendenbezogenen Angelegenheiten ausser
+bei Schulausschlüssen;
+*
+e.
+Verfügungen der Prüfungskommissionen für die Lehrabschlussprüfungen,
+die gestützt auf die Berufsbildungsgesetzgebung oder die Personalgesetzgebung ergehen.
 § 21
 Landeskanzlei
 1
@@ -307,6 +315,14 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Beschwerdeinstru
 Generalsekretariat oder eine andere Dienststelle der Direktion delegieren. *
 3
 Die Vorsteherin oder der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion kann die lnstruktion von Beschwerden gegen Verfügungen von Dienststellen der Sicherheitsdirektion an den Rechtsdienst des Regierungsrats delegieren. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0327
+
+175.11
+
+7
 § 23 *
 
 …
@@ -315,18 +331,9 @@ Die Vorsteherin oder der Vorsteher der Volkswirtschafts- und Gesundheitsdirektio
 Kommissionspräsidium
 1
 Wo Kommissionen Beschwerdeinstanzen sind (§ 29 Abs. 4 und 5 Verwaltungsverfahrensgesetz), obliegt die Verfahrensleitung dem Kommissionspräsidium.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0327
-
-7
-
-175.11
-
+2
 Das Kommissionspräsidium kann die Beschwerdeinstruktion an das Aktuariat
 delegieren.
-2
-
 § 25
 Vernehmlassung
 1
@@ -356,13 +363,6 @@ die Beschwerde damals instruiert hatte.
 3
 Nach Absprache kann diejenige Instanz, welche die Beschwerde im verwaltungsinternen Verfahren instruiert hatte, die Vertretung vor oberen Instanzen
 von der sachlich zuständigen Direktion übernehmen.
-§ 28
-Verkehr mit oberen Beschwerdeinstanzen
-1
-Übernimmt die Instanz, welche die Beschwerde im Verfahren vor oberen Beschwerdeinstanzen vertritt, den Beschluss des Regierungsratsentscheids, so
-verkehrt sie direkt mit den oberen Beschwerdeinstanzen. Vertritt sie einen abweichenden Antrag, hat der Verkehr über den Regierungsrat zu erfolgen.
-2
-Beschwerde- und Klageanerkennung sowie Vergleiche bedürfen der Zustimmung des Regierungsrats.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -372,10 +372,16 @@ GS 35.0327
 
 175.11
 
+§ 28
+Verkehr mit oberen Beschwerdeinstanzen
+1
+Übernimmt die Instanz, welche die Beschwerde im Verfahren vor oberen Beschwerdeinstanzen vertritt, den Beschluss des Regierungsratsentscheids, so
+verkehrt sie direkt mit den oberen Beschwerdeinstanzen. Vertritt sie einen abweichenden Antrag, hat der Verkehr über den Regierungsrat zu erfolgen.
+2
+Beschwerde- und Klageanerkennung sowie Vergleiche bedürfen der Zustimmung des Regierungsrats.
+3
 Für mündliche Verhandlungen, Augenscheine usw. ist ohne besondere Vollmacht die sachbearbeitende Person der instruierenden Instanz oder der betreffenden Direktion zuständig, falls der Regierungsrat nicht einen besonderen
 Vertreter bezeichnet.
-3
-
 § 29
 Auflage der Entscheide der oberen Beschwerdeinstanzen
 1
@@ -407,11 +413,6 @@ bescheinigen ist.
 Vollzugsandrohung durch die Direktion
 1
 Die sachlich zuständige Direktion stellt fest, ob die zugrunde liegende Verfügung vollziehbar im Sinne von § 45 Abs. 1 Verwaltungsverfahrensgesetz ist.
-2
-Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrunde liegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches den zwangsweisen Vollzug an.
-3
-Nach ergebnislosem Fristablauf übermittelt die sachlich zuständige Direktion
-der Sicherheitsdirektion die Akten mit dem Vollzugsbegehren. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0327
@@ -419,6 +420,12 @@ GS 35.0327
 9
 
 175.11
+
+Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrunde liegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches den zwangsweisen Vollzug an.
+3
+Nach ergebnislosem Fristablauf übermittelt die sachlich zuständige Direktion
+der Sicherheitsdirektion die Akten mit dem Vollzugsbegehren. *
+2
 
 § 32 *
 Vorladung durch die Sicherheitsdirektion
@@ -458,9 +465,6 @@ Vollzugskosten
 1
 Die sachlich zuständige Direktion setzt gegenüber der pflichtigen Person die
 Vollzugskosten fest und fordert sie ein.
-2
-Soweit die Vollzugskosten nicht einbringlich sind, trägt sie die sachlich zuständige Direktion.
-
 4) SR 311.0
 5) SR 311.0
 
@@ -471,6 +475,9 @@ GS 35.0327
 10
 
 175.11
+
+Soweit die Vollzugskosten nicht einbringlich sind, trägt sie die sachlich zuständige Direktion.
+2
 
 7 Schlussbestimmungen
 § 36
@@ -512,8 +519,8 @@ GS 35.0327
 
 11
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -597,7 +604,7 @@ GS 36.497
 
 01.01.2008
 
-§ 15 Abs. 1, lit. a.
+§ 15 Abs. 1, Bst. a.
 
 geändert
 
@@ -707,7 +714,7 @@ wg. GS 38.12
 
 01.03.2013
 
-§ 17 Abs. 1, lit. b.
+§ 17 Abs. 1, Bst. b.
 
 geändert
 
@@ -717,7 +724,7 @@ wg. GS 38.12
 
 01.03.2013
 
-§ 17 Abs. 1, lit. c.
+§ 17 Abs. 1, Bst. c.
 
 geändert
 
@@ -757,7 +764,7 @@ wg. GS 38.12
 
 01.03.2013
 
-§ 19 Abs. 1, lit. b.
+§ 19 Abs. 1, Bst. b.
 
 geändert
 
@@ -767,7 +774,7 @@ wg. GS 38.12
 
 01.03.2013
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. c.
 
 geändert
 
@@ -847,7 +854,7 @@ wg. GS 38.12
 
 01.01.2018
 
-§ 15 Abs. 1, lit. a.
+§ 15 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -857,7 +864,7 @@ GS 2017.086
 
 01.01.2018
 
-§ 15 Abs. 1, lit. c.
+§ 15 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -867,7 +874,7 @@ GS 2017.086
 
 01.01.2018
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 geändert
 
@@ -910,11 +917,68 @@ GS 35.0327
 175.11
 
 12
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. c.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0327
+
+175.11
+
+13
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -1042,7 +1106,7 @@ geändert
 
 wg. GS 38.12
 
-§ 15 Abs. 1, lit. a.
+§ 15 Abs. 1, Bst. a.
 
 18.12.2007
 
@@ -1052,7 +1116,7 @@ geändert
 
 GS 36.497
 
-§ 15 Abs. 1, lit. a.
+§ 15 Abs. 1, Bst. a.
 
 19.12.2017
 
@@ -1062,7 +1126,7 @@ aufgehoben
 
 GS 2017.086
 
-§ 15 Abs. 1, lit. c.
+§ 15 Abs. 1, Bst. c.
 
 19.12.2017
 
@@ -1102,7 +1166,7 @@ geändert
 
 wg. GS 38.12
 
-§ 17 Abs. 1, lit. b.
+§ 17 Abs. 1, Bst. b.
 
 15.01.2013
 
@@ -1112,7 +1176,7 @@ geändert
 
 wg. GS 38.12
 
-§ 17 Abs. 1, lit. c.
+§ 17 Abs. 1, Bst. c.
 
 15.01.2013
 
@@ -1152,7 +1216,7 @@ geändert
 
 wg. GS 38.12
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 19.12.2017
 
@@ -1162,7 +1226,7 @@ geändert
 
 GS 2017.086
 
-§ 19 Abs. 1, lit. b.
+§ 19 Abs. 1, Bst. b.
 
 15.01.2013
 
@@ -1172,7 +1236,7 @@ geändert
 
 wg. GS 38.12
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. c.
 
 15.01.2013
 
@@ -1181,6 +1245,46 @@ wg. GS 38.12
 geändert
 
 wg. GS 38.12
+
+§ 20 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. e.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 22 Abs. 1bis
 
@@ -1262,6 +1366,23 @@ geändert
 
 GS 35.957
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0327
+
+175.11
+
+14
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 31 Abs. 3
 
 15.01.2013
@@ -1303,13 +1424,5 @@ totalrevidiert
 wg. GS 38.12
 
 * Änderungstabellen am Schluss des Erlasses
-
-GS 35.0327
-
-13
-
-* Änderungstabellen am Schluss des Erlasses
-
-175.11
 
 GS 35.0327
