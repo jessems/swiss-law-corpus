@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.103"
 title: "Standeskommissionsbeschluss über die Steinwildjagd"
 lang: "de"
-version: "2022-02-08"
-source: "https://ai.clex.ch/api/de/texts_of_law/922.103/versions/2021/show_as_json"
+version: "2024-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/922.103/versions/2291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33844"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Steinwildjagd
 
 (StKB Steinwild)
 
-vom 01.02.2022 (Stand 08.02.2022)
+vom 01.02.2022 (Stand 01.08.2024)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -40,7 +40,7 @@ beschliesst:
 - c) Teilnahme an einer durch die Jagdverwaltung organisierten Feldbegehung im Alpstein im betreffenden Jagdjahr;
 - d) Keine Ausübung einer Steinwildjagd in den vorangehenden sechs Jahren im Kanton Appenzell I.Rh. Davon ausgenommen sind Bockabschüsse nach Art. 3 dieses Beschlusses.
 
-<sup>3</sup> Jagdberechtigte Jägerinnen und Jäger, die zur Steinwildjagd zugelassen werden, müssen im betreffenden Jahr kein zusätzliches Hoch- oder Niederwildjagdpatent lösen.
+<sup>3</sup> … \*
 
 ###### Art. 3 Auslosung
 
@@ -134,9 +134,11 @@ cGS 2022-1
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 01.02.2022 | 08.02.2022 | Erlass | Erstfassung | 2022-1 |
+| 18.06.2024 | 01.08.2024 | Art. 2 Abs. 3 | aufgehoben | 2024-18 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 01.02.2022 | 08.02.2022 | Erstfassung | 2022-1 |
+| Art. 2 Abs. 3 | 18.06.2024 | 01.08.2024 | aufgehoben | 2024-18 |
