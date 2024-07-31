@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/4117/show_as_json"
+version: "2024-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/4241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2023)
+vom 03.03.2015 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -73,7 +73,7 @@ beschliesst:
   -  obligatorischer Instrumental- oder Gesangsunterricht
   -  freiwilliger Instrumental- oder Gesangsunterricht im Einzelunterricht (in begründeten Ausnahmefällen)
   -  freiwilliger Instrumental- oder Gesangsunterricht im Gruppenunterricht
-- c.<sup>bis</sup> \* Freiwilliger Sprachkurs Niveau B2
+- c.<sup>bis</sup> \* Freiwillige Sprachkurse Niveau B2 und Niveau C2
 - d. Gebühren für Diplomerweiterungsstudien:
   -  Studierende der Primar- oder der Sekundarstufe mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
   -  Den übrigen Studierenden der Primar- oder der Sekundarstufe wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
@@ -218,9 +218,9 @@ beschliesst:
 
 <sup>1</sup> Das Schulgeld für Lernende in Brückenangeboten beträgt pro Schuljahr:
 
-- a. bei Vollzeitunterricht
-- b. bei einem Unterrichtsanteil von 50 Prozent und mehr
-- c. bei einem Unterrichtsanteil von weniger als 50 Prozent
+- a. \* ab 8 Schulhalbtagen pro Woche
+- b. \* bei 4 bis 7 Schulhalbtagen pro Woche
+- c. \* bei 1 bis 3 Schulhalbtagen pro Woche
 
 # 2 Prüfungs-, Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
 
@@ -240,7 +240,7 @@ beschliesst:
 - b. Pädagogische Hochschule Luzern:
   -  Aufnahmeprüfung
   -  Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I
-  -  übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung
+  -  übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung, Abschlussprüfungen Berufsbildung
 - c. Gymnasien und Maturitätsschule für Erwachsene:
   -  Maturitätsprüfung
   -  Diplomprüfung
@@ -337,6 +337,7 @@ G 2015 94
 | § 2 Abs. 3, a.<sup>bis</sup> | 12.05.2015 | 01.08.2015 | eingefügt | G 2015 204 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 29.03.2022 | 01.08.2022 | geändert | G 2022-019 |
+| § 2 Abs. 3, c.<sup>bis</sup> | 03.05.2024 | 01.08.2024 | geändert | G 2024-021 |
 | § 2 Abs. 3<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
 | § 2 Abs. 3<sup>ter</sup> | 22.01.2021 | 01.02.2021 | eingefügt | G 2021-011 |
 | § 3 Abs. 1, b., 3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
@@ -402,9 +403,13 @@ G 2015 94
 | § 7 Abs. 1, b., 1. | 07.04.2020 | 01.08.2021 | eingefügt | G 2020-030 |
 | § 7 Abs. 1, b., 2. | 07.04.2020 | 01.08.2021 | eingefügt | G 2020-030 |
 | § 8 Abs. 2 | 25.08.2020 | 01.09.2020 | eingefügt | G 2020-069 |
+| § 9 Abs. 1, a. | 03.05.2024 | 01.08.2024 | geändert | G 2024-021 |
+| § 9 Abs. 1, b. | 03.05.2024 | 01.08.2024 | geändert | G 2024-021 |
+| § 9 Abs. 1, c. | 03.05.2024 | 01.08.2024 | geändert | G 2024-021 |
 | § 10 Abs. 1, a., 3.<sup>bis</sup> | 07.04.2020 | 01.08.2020 | eingefügt | G 2020-030 |
 | § 10 Abs. 1, b., 2. | 16.05.2023 | 01.08.2023 | geändert | G 2023-050 |
 | § 10 Abs. 1, b., 3. | 16.05.2023 | 01.08.2023 | geändert | G 2023-050 |
+| § 10 Abs. 1, b., 3. | 03.05.2024 | 01.08.2024 | geändert | G 2024-021 |
 | § 10 Abs. 1, c.<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
 | § 10 Abs. 1, d. | 16.05.2023 | 01.08.2023 | aufgehoben | G 2023-050 |
 | § 11 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
@@ -511,6 +516,11 @@ G 2015 94
 | 16.05.2023 | 01.08.2023 | § 10 Abs. 1, b., 2. | geändert | G 2023-050 |
 | 16.05.2023 | 01.08.2023 | § 10 Abs. 1, b., 3. | geändert | G 2023-050 |
 | 16.05.2023 | 01.08.2023 | § 10 Abs. 1, d. | aufgehoben | G 2023-050 |
+| 03.05.2024 | 01.08.2024 | § 2 Abs. 3, c.<sup>bis</sup> | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 9 Abs. 1, a. | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 9 Abs. 1, b. | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 9 Abs. 1, c. | geändert | G 2024-021 |
+| 03.05.2024 | 01.08.2024 | § 10 Abs. 1, b., 3. | geändert | G 2024-021 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
