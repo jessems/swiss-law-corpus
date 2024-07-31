@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111.3"
 title: "Organisationsreglement der Erweiterten Universitätsleitung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/239876/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/245375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33989"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ tors.
 2 Bei Abwesenheit der Rektorin oder des Rektors wird die Sitzung
 von der Vize-Rektorin oder dem Vize-Rektor geleitet. Bei Abwesenheit beider leitet eine Prorektorin oder ein Prorektor oder die Direktorin oder der Direktor Universitäre Medizin die Sitzung.
 
-1. 10. 22 - 118
+1. 10. 24 - 126
 
 1
 
@@ -104,18 +104,7 @@ genommen und im Anschluss für eine Sitzung der EUL traktandiert.
 3 Die Anträge sind ausreichend frühzeitig einzureichen, damit sie
 von der Universitätsleitung vorberaten oder zur Kenntnis genommen
 werden können, sofern dies noch nicht erfolgt ist, und die ordnungsgemässe Traktandierung gewährleistet ist.
-§ 9. 1 Die Delegierten der Stände und die Verwaltungsdirektorin- Stimmberechnen und -direktoren sind bei der Beschlussfassung über Erteilung und tigung bei
-zu
-Entzug der Venia Legendi sowie über Verleihung, Verlängerung und Geschäften
-akademischen
-Entzug der Titularprofessur und der weiteren vom Universitätsrat be- Titeln und
-Graden
-zeichneten akademischen Titel nur dann stimmberechtigt, wenn sie
-a. den Titel einer Professorin oder eines Professors oder einer Titularprofessorin oder eines Titularprofessors führen,
-b. einen der vom Universitätsrat bezeichneten Titel führen,
-c. oder über die Venia Legendi verfügen.
-2 Bei der Beschlussfassung über die Bewilligung zur Weiterführung
-und zum Entzug des Professorinnen- oder Professorentitels bei vorzeitigem Rücktritt sind die Delegierten der Stände und die Verwaltungsdirektorinnen und -direktoren stimmberechtigt.
+§ 9.7
 § 10. Die EUL ist beschlussfähig, wenn mindestens die Hälfte der Beschlussfähigkeit
 stimmberechtigten Mitglieder anwesend ist.
 § 11. 1 Die EUL fasst ihre Beschlüsse mit dem einfachen Mehr der Beschlussabgegebenen Stimmen. Bei Stimmengleichheit hat die Leiterin oder fassung
@@ -124,24 +113,21 @@ der Leiter der Sitzung den Stichentscheid.
 3 Die Bestimmungen der Verordnung über die Verleihung der
 Würde eines Ehrendoktorats durch die Erweiterte Universitätsleitung
 vom 2. Oktober 20176 bleiben vorbehalten.
-
-1. 10. 22 - 118
-
-3
-
-415.111.3
-
-OrgR EUL
-
-Zirkularverfahren
-
-§ 12. 1 Die Rektorin oder der Rektor kann der EUL Beschlüsse
+§ 12. 1 Die Rektorin oder der Rektor kann der EUL Beschlüsse Zirkularverfahren
 im Zirkularverfahren unterbreiten. Dieses wird per E-Mail geführt.
 2 Die Beschlussfassung über die Erteilung der Venia Legendi sowie
 über Verleihung und Verlängerung der Titularprofessur und der weiteren vom Universitätsrat bezeichneten akademischen Titel erfolgt in der
 Regel im Zirkularverfahren.
 3 Der Beschluss kommt zustande, wenn keines der stimmberechtigten Mitglieder innerhalb der von der Rektorin oder dem Rektor angesetzten Frist mitteilt, dass es die Beratung des Geschäfts an einer Sitzung verlangt.
 4 Die Frist nach Abs. 3 beträgt mindestens fünf Arbeitstage.
+
+1. 10. 24 - 126
+
+3
+
+415.111.3
+
+OrgR EUL
 
 Ausstand
 
@@ -164,18 +150,18 @@ c. Geschäfte, die von der Rektorin oder dem Rektor oder von der
 EUL der Schweigepflicht unterstellt werden.
 2 Die Bindung an die Schweigepflicht besteht auch nach dem Ausscheiden aus der EUL bzw. nach der Beendigung des Arbeitsverhältnisses mit der Universität fort.
 
-4
-
-415.111.3
-
-OrgR EUL
-
 D. Aktuariat
 § 16. 1 Die Aktuarin oder der Aktuar trifft die organisatorischen
 und administrativen Massnahmen zur Vorbereitung und Erledigung
 der Geschäfte der EUL.
 2 Die Rektorin oder der Rektor bestimmt die Aktuarin oder den
 Aktuar.
+
+4
+
+415.111.3
+
+OrgR EUL
 
 E. Inkrafttreten
 § 17.
@@ -191,8 +177,10 @@ LS 175.2.
 4 LS 415.111.
 5 LS 415.111.2.
 6 LS 415.114.
+7 Aufgehoben durch die Erweiterte Universitätsleitung mit Beschluss vom 25. Juni
+2024 (OS 79, 287; ABl 2024-07-05). In Kraft seit 1. August 2024.
 2
 
-1. 10. 22 - 118
+1. 10. 24 - 126
 
 5
