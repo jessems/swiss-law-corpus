@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 lang: "de"
-version: "2021-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/506/versions/3781/show_as_json"
+version: "2024-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/506/versions/4224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2021)
+vom 15.04.2008 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -227,7 +227,15 @@ beschliesst:
 
 <sup>2</sup> Eine zweite Wiederholung ist nicht möglich.
 
-# 8 Schlussbestimmungen
+# 8 Verhinderung und Unredlichkeiten \*
+
+###### § 24a \* Verhinderung
+
+<sup>1</sup> Wer eine oder mehrere Maturitätsprüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung zu informieren und ein Arztzeugnis oder andere Dokumente, welche die Verhinderung belegen, nachzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+
+<sup>2</sup> Ein wichtiger Grund liegt insbesondere vor, wenn mit einem Arztzeugnis nachgewiesen wird, dass die Prüfungen aus gesundheitlichen Gründen nicht angetreten oder zu Ende geführt werden konnten.
+
+<sup>3</sup> Ist die Verhinderung unentschuldigt oder liegen keine wichtigen Gründe vor, so gilt die Maturitätsprüfung als nicht bestanden.
 
 ###### § 25 Unredlichkeiten
 
@@ -242,6 +250,8 @@ beschliesst:
 <sup>4</sup> Über jeden Vorfall ist ein Protokoll aufzunehmen.
 
 <sup>5</sup> Die Maturandinnen und Maturanden sind rechtzeitig auf diese Bestimmungen aufmerksam zu machen. \*
+
+# 9 Schlussbestimmungen \*
 
 ###### § 26 Rechtsmittel
 
@@ -271,10 +281,13 @@ G 2008 164
 | § 3 Abs. 4 | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
 | § 23 Abs. 2, g. | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 23 Abs. 2, g. | 18.05.2021 | 01.08.2021 | geändert | G 2021-035 |
+| Titel 8 | 14.05.2024 | 01.08.2024 | geändert | G 2024-023 |
+| § 24a | 14.05.2024 | 01.08.2024 | eingefügt | G 2024-023 |
 | § 25 Abs. 1 | 21.03.2017 | 01.08.2017 | geändert | G 2017-052 |
 | § 25 Abs. 1<sup>bis</sup> | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
 | § 25 Abs. 2 | 21.03.2017 | 01.08.2017 | geändert | G 2017-052 |
 | § 25 Abs. 5 | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
+| Titel 9 | 14.05.2024 | 01.08.2024 | eingefügt | G 2024-023 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -288,6 +301,9 @@ G 2008 164
 | 21.03.2017 | 01.08.2017 | § 25 Abs. 5 | eingefügt | G 2017-052 |
 | 16.01.2018 | 01.02.2018 | § 23 Abs. 2, g. | geändert | G 2018-008 |
 | 18.05.2021 | 01.08.2021 | § 23 Abs. 2, g. | geändert | G 2021-035 |
+| 14.05.2024 | 01.08.2024 | Titel 8 | geändert | G 2024-023 |
+| 14.05.2024 | 01.08.2024 | § 24a | eingefügt | G 2024-023 |
+| 14.05.2024 | 01.08.2024 | Titel 9 | eingefügt | G 2024-023 |
 
 [^1]: SRL Nr. 501
 [^2]: Nr. 4.3.1.1. in der Sammlung der Rechtsgrundlagen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (vgl. www.edk.ch). Dieser Erlass entspricht der eidgenössischen Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR 413.11).
