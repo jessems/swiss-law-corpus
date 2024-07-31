@@ -3,677 +3,360 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien"
 lang: "de"
-version: "2023-12-07"
-source: "https://www.lexfind.ch/tolv/240599/de"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.110/versions/6118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.110
 
-Kinderbetreuung
+Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien
 
-Verordnung über die Betreuung von Kindern in Kindertagesstätten und
-Tagesfamilien
 (Kindertagesstätten- und Tagesfamilienverordnung, KTV)
-Vom 24. August 2021 (Stand 7. Dezember 2023)
+
+Vom 24. August 2021 (Stand 1. August 2024)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf die Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 1), das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG) vom 8. Mai 2019 2) sowie auf das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014 3), unter Verweis auf
-seine Erläuterungen Nr. P211103,
+
+gestützt auf die Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^1], das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG) vom 8. Mai 2019[^2] sowie auf das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014[^3], unter Verweis auf seine Erläuterungen Nr. P211103,
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
+# 1. Allgemeine Bestimmungen
 
-Gegenstand
+###### § 1 Gegenstand
 
-Für die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien regelt diese Verordnung die
-Bewilligungspflicht, die Aufsicht, die Anforderungen für Plätze mit Betreuungsbeiträgen sowie die
-Förderung von Angebot und Qualität.
-1
+<sup>1</sup> Für die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien regelt diese Verordnung die Bewilligungspflicht, die Aufsicht, die Anforderungen für Plätze mit Betreuungsbeiträgen sowie die Förderung von Angebot und Qualität.
 
-§ 2
+###### § 2 Zuständigkeiten
 
-Zuständigkeiten
+<sup>1</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden sind für den Vollzug der Aufgaben dieser Verordnung zuständig.
 
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden sind für den Vollzug der
-Aufgaben dieser Verordnung zuständig.
-2
-Die Fachstelle Tagesbetreuung ist die zuständige kantonale Bewilligungs- und Aufsichtsbehörde.
-3
-Das Erziehungsdepartement kann die Erfüllung einzelner Aufgaben nach dieser Verordnung durch
-Vertrag Dritten übertragen.
-4
-Es kann Aufgaben der Aufsicht über Tagesfamilien, insbesondere die Abklärung von Tagesfamilien
-und die jährlichen Aufsichtsbesuche, mittels Leistungsvereinbarung an geeignete Tagesfamilienorganisationen übertragen.
-1
+<sup>2</sup> Die Fachstelle Tagesbetreuung ist die zuständige kantonale Bewilligungs- und Aufsichtsbehörde.
 
-§ 3
+<sup>3</sup> Das Erziehungsdepartement kann die Erfüllung einzelner Aufgaben nach dieser Verordnung durch Vertrag Dritten übertragen.
 
-Begriffe
+<sup>4</sup> Es kann Aufgaben der Aufsicht über Tagesfamilien, insbesondere die Abklärung von Tagesfamilien und die jährlichen Aufsichtsbesuche, mittels Leistungsvereinbarung an geeignete Tagesfamilienorganisationen übertragen.
 
-Die folgenden Begriffe werden im Rahmen dieser Verordnung gemäss den nachstehenden Definitionen verwendet:
-a)
-«Leitungsperson» ist die verantwortliche Leiterin oder der verantwortliche Leiter einer
-Kindertagesstätte;
-b)
-«Tagesmutter» oder «Tagesvater» ist die verantwortliche Betreuungsperson einer Tagesfamilie.
-1
+###### § 3 Begriffe
 
-§ 4
+<sup>1</sup> Die folgenden Begriffe werden im Rahmen dieser Verordnung gemäss den nachstehenden Definitionen verwendet:
 
-Pflicht zur Zusammenarbeit
-
-Behörden und Private, die Aufgaben im Bereich der Tagesbetreuung von Kindern wahrnehmen,
-arbeiten im Interesse des Kindeswohls zusammen. Vorbehalten bleiben die Bestimmungen über die
-Schweigepflichten und den Datenschutz.
-1
-
-1)
-2)
-3)
+- a) «Leitungsperson» ist die verantwortliche Leiterin oder der verantwortliche Leiter einer Kindertagesstätte;
+- b) \* «Tagesmutter» oder «Tagesvater» ist die verantwortliche Betreuungsperson einer Tagesfamilie;
+- c) \* «Kindertagesstätten von Unternehmen» sind Kindertagesstätten, die ihre Betreuungsplätze vorrangig oder ausschliesslich für Kinder von Mitarbeitenden eines privaten oder öffentlichen Unternehmens bereitstellen.
 
-SR 211.222.338
-SG 815.100
-SG 415.100
+###### § 4 Pflicht zur Zusammenarbeit
 
-1
+<sup>1</sup> Behörden und Private, die Aufgaben im Bereich der Tagesbetreuung von Kindern wahrnehmen, arbeiten im Interesse des Kindeswohls zusammen. Vorbehalten bleiben die Bestimmungen über die Schweigepflichten und den Datenschutz.
 
-815.110
+###### § 5 Pflicht zur Meldung von Kindeswohlgefährdungen
 
-Kinderbetreuung
+<sup>1</sup> Mitarbeitende in Kindertagesstätten sowie die Tagesmutter und der Tagesvater sind verpflichtet, der Kindes- und Erwachsenenschutzbehörde (KESB) Meldung zu erstatten, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet ist, und sie der Gefährdung nicht im Rahmen ihrer Tätigkeit Abhilfe schaffen können.
 
-§ 5
+<sup>2</sup> Die Meldepflicht erfüllt auch, wer die Meldung an die vorgesetzte Person richtet.
 
-Pflicht zur Meldung von Kindeswohlgefährdungen
+###### § 6 Pflicht zur Mitwirkung bei der Datenerhebung
 
-Mitarbeitende in Kindertagesstätten sowie die Tagesmutter und der Tagesvater sind verpflichtet, der
-Kindes- und Erwachsenenschutzbehörde (KESB) Meldung zu erstatten, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet ist, und
-sie der Gefährdung nicht im Rahmen ihrer Tätigkeit Abhilfe schaffen können.
-2
-Die Meldepflicht erfüllt auch, wer die Meldung an die vorgesetzte Person richtet.
-1
+<sup>1</sup> Kindertagesstätten und Tagesfamilienorganisationen melden der Fachstelle Tagesbetreuung auf Aufforderung die für die Planung und Berichterstattung notwendigen Daten, einschliesslich Personendaten zu den betreuten Kindern und zum Personal.
 
-§ 6
+###### § 7 Amtshilfe und Einholung von Auskünften
 
-Pflicht zur Mitwirkung bei der Datenerhebung
+<sup>1</sup> Die Fachstelle Tagesbetreuung ist berechtigt, bei kantonalen Behörden, Ämtern und Diensten sowie öffentlichen Spitälern die für die Bewilligung und Aufsicht erforderlichen Auskünfte einzuholen über:
 
-Kindertagesstätten und Tagesfamilienorganisationen melden der Fachstelle Tagesbetreuung auf Aufforderung die für die Planung und Berichterstattung notwendigen Daten, einschliesslich Personendaten
-zu den betreuten Kindern und zum Personal.
-1
+- a) Leitungspersonen und Mitarbeitende von Kindertagesstätten;
+- b) Tagesmütter und Tagesväter sowie über weitere im gleichen Haushalt lebende Personen.
 
-§ 7
+# 2. Bewilligung von Kindertagesstätten und Tagesfamilien
 
-Amtshilfe und Einholung von Auskünften
+###### § 8 Bewilligungspflicht und Bewilligungsinhaberin oder -inhaber
 
-Die Fachstelle Tagesbetreuung ist berechtigt, bei kantonalen Behörden, Ämtern und Diensten sowie
-öffentlichen Spitälern die für die Bewilligung und Aufsicht erforderlichen Auskünfte einzuholen über:
-a)
-Leitungspersonen und Mitarbeitende von Kindertagesstätten;
-b)
-Tagesmütter und Tagesväter sowie über weitere im gleichen Haushalt lebende Personen.
-1
+<sup>1</sup> Eine Bewilligung benötigt, wer ein Kind oder mehrere Kinder unter zwölf Jahren:
 
-2. Bewilligung von Kindertagesstätten und Tagesfamilien
-§ 8
-1
+- a) während mehr als 16 Stunden pro Woche in einer Kindertagesstätte oder einer Tagesfamilie betreut;
+- b) unabhängig von der Dauer der Betreuung, wenn hierfür Betreuungsbeiträge ausgerichtet werden.
 
-Bewilligungspflicht und Bewilligungsinhaberin oder -inhaber
+<sup>2</sup> Die Bewilligung wird der Leitungsperson der Einrichtung und bei Tagesfamilien der Tagesmutter oder dem Tagesvater erteilt.
 
-Eine Bewilligung benötigt, wer ein Kind oder mehrere Kinder unter zwölf Jahren:
-a)
-während mehr als 16 Stunden pro Woche in einer Kindertagesstätte oder einer Tagesfamilie betreut;
-b)
-unabhängig von der Dauer der Betreuung, wenn hierfür Betreuungsbeiträge ausgerichtet
-werden.
+###### § 9 Ausnahmen von der Bewilligungspflicht
 
-Die Bewilligung wird der Leitungsperson der Einrichtung und bei Tagesfamilien der Tagesmutter
-oder dem Tagesvater erteilt.
-2
+<sup>1</sup> Nicht bewilligungspflichtig sind:
 
-§ 9
-1
+- a) die Grosseltern und die Geschwister der Kinder;
+- b) die Geschwister der Eltern;
+- c) im gleichen Haushalt lebende Lebenspartnerinnen oder Lebenspartner;
+- d) im gleichen Haushalt lebende oder im Haushalt der Eltern angestellte Personen.
 
-Nicht bewilligungspflichtig sind:
-a)
-die Grosseltern und die Geschwister der Kinder;
-b)
-die Geschwister der Eltern;
-c)
-im gleichen Haushalt lebende Lebenspartnerinnen oder Lebenspartner;
-d)
-im gleichen Haushalt lebende oder im Haushalt der Eltern angestellte Personen.
+###### § 10 Bewilligungsvoraussetzungen für Kindertagesstätten
 
-§ 10
-1
+<sup>1</sup> Die Bewilligung wird erteilt, wenn ergänzend zu den Voraussetzungen von Art. 15 PAVO:
 
-Ausnahmen von der Bewilligungspflicht
+- a) die Kindertagesstätte über ein pädagogisches Konzept und ein Betriebskonzept verfügt;
+- b) die Leitungsperson und das pädagogische Personal ausreichend qualifiziert sind;
+- c) die Mitarbeitenden für ihre Aufgabe geeignet sind;
+- d) der Betreuungsschlüssel eingehalten wird;
+- e) die Kindertagesstätte über eine Finanzplanung und falls erforderlich einen Finanzierungsnachweis sowie über die notwendigen Registereinträge und Versicherungen für Personal und Betrieb verfügt und
+- f) die Räumlichkeiten den Anforderungen entsprechen und zur Betreuung von Kindern geeignet sind sowie die Bewilligung der zuständigen Behörden für die Nutzung der Räumlichkeiten als Kindertagesstätte vorliegt.
 
-Bewilligungsvoraussetzungen für Kindertagesstätten
+###### § 11 Bewilligungsvoraussetzungen für Tagesfamilien
 
-Die Bewilligung wird erteilt, wenn ergänzend zu den Voraussetzungen von Art. 15 PAVO:
-a)
-die Kindertagesstätte über ein pädagogisches Konzept und ein Betriebskonzept verfügt;
-b)
-die Leitungsperson und das pädagogische Personal ausreichend qualifiziert sind;
-c)
-die Mitarbeitenden für ihre Aufgabe geeignet sind;
-d)
-der Betreuungsschlüssel eingehalten wird;
-e)
-die Kindertagesstätte über eine Finanzplanung und falls erforderlich einen Finanzierungsnachweis sowie über die notwendigen Registereinträge und Versicherungen für Personal
-und Betrieb verfügt und
-f)
-die Räumlichkeiten den Anforderungen entsprechen und zur Betreuung von Kindern geeignet sind sowie die Bewilligung der zuständigen Behörden für die Nutzung der Räumlichkeiten als Kindertagesstätte vorliegt.
-2
+<sup>1</sup> Die Bewilligung wird erteilt, wenn ergänzend zu den Voraussetzungen von Art. 5 PAVO:
 
-815.110
+- a) die Tagesmutter oder der Tagesvater sowie die weiteren im Haushalt der Tagesfamilie lebenden Personen für ihre Aufgabe geeignet sind und
+- b) die Räumlichkeiten zur Betreuung von Kindern geeignet sind.
 
-Kinderbetreuung
+###### § 12 Bewilligungsgesuch
 
-§ 11
-1
+<sup>1</sup> Das Bewilligungsgesuch für Kindertagesstätten und Tagesfamilien hat alle Angaben, die zur Prüfung der Bewilligungsvoraussetzungen notwendig sind, zu enthalten. Die Fachstelle Tagesbetreuung stellt entsprechende Formulare zur Verfügung.
 
-Bewilligungsvoraussetzungen für Tagesfamilien
+<sup>2</sup> Das Bewilligungsgesuch ist mindestens drei Monate vor der geplanten Eröffnung der Kindertagesstätte bzw. der Aufnahme eines Kindes in einer Tagesfamilie einzureichen.
 
-Die Bewilligung wird erteilt, wenn ergänzend zu den Voraussetzungen von Art. 5 PAVO:
-a)
-die Tagesmutter oder der Tagesvater sowie die weiteren im Haushalt der Tagesfamilie
-lebenden Personen für ihre Aufgabe geeignet sind und
-b)
-die Räumlichkeiten zur Betreuung von Kindern geeignet sind.
+###### § 13 Bewilligungserteilung für Kindertagesstätten
 
-§ 12
+<sup>1</sup> Die Bewilligung wird in der Regel unbefristet erteilt. Sie kann befristet erteilt werden:
 
-Bewilligungsgesuch
+- a) im ersten Jahr nach Betriebsgründung;
+- b) bei einem Wechsel der Leitungsperson;
+- c) wenn sie mit Auflagen und Bedingungen verbunden wird.
 
-Das Bewilligungsgesuch für Kindertagesstätten und Tagesfamilien hat alle Angaben, die zur Prüfung
-der Bewilligungsvoraussetzungen notwendig sind, zu enthalten. Die Fachstelle Tagesbetreuung stellt
-entsprechende Formulare zur Verfügung.
-2
-Das Bewilligungsgesuch ist mindestens drei Monate vor der geplanten Eröffnung der Kindertagesstätte bzw. der Aufnahme eines Kindes in einer Tagesfamilie einzureichen.
-1
+<sup>2</sup> Sie legt die maximale Anzahl Betreuungsplätze und die Altersspanne der Kinder fest.
 
-§ 13
+###### § 14 Bewilligungserteilung für Tagesfamilien
 
-Bewilligungserteilung für Kindertagesstätten
+<sup>1</sup> Die Bewilligung wird in der Regel auf drei Jahre befristet erteilt. Sie kann auf eine kürzere Zeit befristet erteilt werden:
 
-1
+- a) bei einer für eine Tagesmutter oder einen Tagesvater erstmaligen Bewilligung;
+- b) wenn sie mit Auflagen und Bedingungen verbunden wird.
 
-Die Bewilligung wird in der Regel unbefristet erteilt. Sie kann befristet erteilt werden:
-a)
-im ersten Jahr nach Betriebsgründung;
-b)
-bei einem Wechsel der Leitungsperson;
-c)
-wenn sie mit Auflagen und Bedingungen verbunden wird.
+<sup>2</sup> Sie legt die maximale Anzahl der betreuten Kinder und die Altersspanne der Kinder fest.
 
-2
+###### § 15 Meldung bei Änderung der Verhältnisse
 
-Sie legt die maximale Anzahl Betreuungsplätze und die Altersspanne der Kinder fest.
+<sup>1</sup> Die Leitungsperson der Kindertagesstätte und die Tagesfamilienorganisation melden der Fachstelle Tagesbetreuung Änderungen der Verhältnisse, welche die Bewilligungsvoraussetzungen berühren, unverzüglich. Die Tagesmutter oder der Tagesvater meldet die Änderungen der Tagesfamilienorganisation.
 
-§ 14
+<sup>2</sup> Wechselt die Bewilligungsinhaberin oder der Bewilligungsinhaber oder bei sonstigen wesentlichen Änderungen, ist eine neue Bewilligung einzuholen.
 
-Bewilligungserteilung für Tagesfamilien
+# 3. Kindertagesstätten mit Betreuungsbeiträgen
 
-Die Bewilligung wird in der Regel auf drei Jahre befristet erteilt. Sie kann auf eine kürzere Zeit befristet erteilt werden:
-a)
-bei einer für eine Tagesmutter oder einen Tagesvater erstmaligen Bewilligung;
-b)
-wenn sie mit Auflagen und Bedingungen verbunden wird.
-1
+###### § 16 Aufnahme von Kindern
 
-2
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen sind verpflichtet, Kinder, die von der zuständigen Beratungs- und Vermittlungsstelle vermittelt werden, innerhalb von drei Monaten aufzunehmen.
 
-Sie legt die maximale Anzahl der betreuten Kinder und die Altersspanne der Kinder fest.
+<sup>2</sup> Kindertagesstätten von Unternehmen sind von der Aufnahmepflicht befreit. Werden sie nicht vom Unternehmen selber, sondern von einer externen Trägerschaft in dessen Auftrag geführt, müssen sie nachweisen können, dass der Bedarf an Betreuungsplätzen für Kinder von Mitarbeitenden einer Aufnahme entgegensteht. \*
 
-§ 15
+###### § 17 Mindestöffnungszeiten
 
-Meldung bei Änderung der Verhältnisse
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen bieten eine Betreuung an mindestens fünf Tagen pro Woche und während mindestens zwölf Stunden pro Tag an.
 
-Die Leitungsperson der Kindertagesstätte und die Tagesfamilienorganisation melden der Fachstelle
-Tagesbetreuung Änderungen der Verhältnisse, welche die Bewilligungsvoraussetzungen berühren, unverzüglich. Die Tagesmutter oder der Tagesvater meldet die Änderungen der Tagesfamilienorganisati on.
-2
-Wechselt die Bewilligungsinhaberin oder der Bewilligungsinhaber oder bei sonstigen wesentlichen
-Änderungen, ist eine neue Bewilligung einzuholen.
-1
+###### § 18 Maximal- und Minimalpreis
 
-3. Kindertagesstätten mit Betreuungsbeiträgen
-§ 16
-
-Aufnahme von Kindern
+<sup>1</sup> Der Maximalpreis pro Vollzeitplatz und Monat liegt maximal Fr. 100 über, der Minimalpreis maximal Fr. 300 unter den Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen nach § 8 Abs. 1 der Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern (Tagesbetreuungsbeitragsverordnung, TBV) vom 24. August 2021.
 
-Kindertagesstätten mit Betreuungsbeiträgen sind verpflichtet, Kinder, die von der zuständigen Beratungs- und Vermittlungsstelle vermittelt werden, innerhalb von drei Monaten aufzunehmen.
-1
+<sup>2</sup> Für Kinder unter 18 Monaten kann ein Zuschlag erhoben werden. Der Zuschlag entspricht maximal dem Zuschlag nach § 14 Abs. 1 lit. a TBV.
 
-§ 17
+<sup>3</sup> Für Geschwister kann ein Rabatt gewährt werden.
 
-Mindestöffnungszeiten
+###### § 19 \* …
 
-Kindertagesstätten mit Betreuungsbeiträgen bieten eine Betreuung an mindestens fünf Tagen pro
-Woche und während mindestens zwölf Stunden pro Tag an.
-1
+###### § 19a \* Entlöhnung des Betreuungspersonals
 
-3
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen entlöhnen das Betreuungspersonal in der Bandbreite der massgeblichen Lohnklassen und berücksichtigen dabei die Berufserfahrung.
 
-815.110
+###### § 20 Betreuung von Kindern mit besonderem Betreuungsbedarf
 
-Kinderbetreuung
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen definieren die Grundsätze und Vorgaben zur Förderung und Integration im pädagogischen Konzept und sorgen für eine entsprechende Schulung und Weiterbildung des Betreuungspersonals.
 
-§ 18
+###### § 21 Betreuung von Kindern mit Bedarf an früher Deutschförderung
 
-Maximal- und Minimalpreis
+<sup>1</sup> Die Betreuung von Kindern mit Bedarf an früher Deutschförderung findet vorrangig in deutschsprachigen Kindertagesstätten mit Betreuungsbeiträgen statt.
 
-Der Maximalpreis pro Vollzeitplatz und Monat liegt maximal Fr. 100 über, der Minimalpreis maximal Fr. 300 unter den Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen nach § 8 Abs. 1
-der Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern (Tagesbetreuungsbeitragsverordnung, TBV) vom 24. August 2021.
-2
-Für Kinder unter 18 Monaten kann ein Zuschlag erhoben werden. Der Zuschlag entspricht maximal
-dem Zuschlag nach § 14 Abs. 1 lit. a TBV.
-3
-Für Geschwister kann ein Rabatt gewährt werden.
-1
+<sup>2</sup> Zweisprachige Kindertagesstätten können Kinder mit Bedarf an früher Deutschförderung betreuen, sofern die Einrichtung über ein Konzept für die frühe Deutschförderung verfügt und Personal mit genügenden Deutschkenntnissen beschäftigt.
 
-§ 19
-1
+<sup>3</sup> Für die Betreuung von Kindern mit obligatorischer Deutschförderung gelten folgende Voraussetzungen:
 
-Praktika vor der Berufslehre
+- a) die Betreuung findet in deutschsprachigen Kindertagesstätten mit Betreuungsbeiträgen statt;
+- b) die Kindertagesstätte verfügt über ein Konzept zur Umsetzung der obligatorischen Deutschförderung und
+- c) mindestens eine Betreuungsperson hat eine qualifizierte Weiterbildung absolviert.
 
-Für Praktika vor der Berufslehre gelten folgende Voraussetzungen:
-a)
-das Praktikum dauert maximal 12 Monate;
-b)
-es dürfen nur so viele Praktikumsstellen besetzt werden, wie Lehrstellen in der Einrichtung oder Trägerschaft vorhanden sind und
-c)
-das Praktikum weist einen Ausbildungscharakter auf.
+###### § 22 Übermittlung von Angaben für das Informationssystem
 
-Sind diese Voraussetzungen erfüllt, wird die Stelle im Betreuungsschlüssel als Praktikumsstelle
-angerechnet.
-2
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen melden die Angaben für das vom Erziehungsdepartement betriebene Informationssystem. Diese umfassen insbesondere:
 
-§ 20
+- a) Preis für die Betreuung;
+- b) freie Plätze;
+- c) Öffnungszeiten;
+- d) Betriebsferien;
+- e) Altersspanne der Kinder;
+- f) Kontaktangaben;
+- g) Sprachen (bei zweisprachigen Einrichtungen);
+- h) weitere Qualifikationen.
 
-Betreuung von Kindern mit besonderem Betreuungsbedarf
+<sup>2</sup> Sie melden der Fachstelle Tagesbetreuung Änderungen dieser Angaben sofort.
 
-Kindertagesstätten mit Betreuungsbeiträgen definieren die Grundsätze und Vorgaben zur Förderung
-und Integration im pädagogischen Konzept und sorgen für eine entsprechende Schulung und Weiter bildung des Betreuungspersonals.
-1
+###### § 23 Übermittlung von finanziellen Angaben
 
-§ 21
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen stellen der Fachstelle Tagesbetreuung auf Aufforderung die für die Überprüfung der langfristigen Finanzierung und der Modellkosten notwendigen finanziellen Angaben zur Verfügung.
 
-Betreuung von Kindern mit Bedarf an früher Deutschförderung
+###### § 24 Investitionsbeiträge, Beiträge an die Liegenschaftskosten und Anschubfinanzierung
 
-Die Betreuung von Kindern mit Bedarf an früher Deutschförderung findet vorrangig in deutschsprachigen Kindertagesstätten mit Betreuungsbeiträgen statt.
-2
-Zweisprachige Kindertagesstätten können Kinder mit Bedarf an früher Deutschförderung betreuen,
-sofern die Einrichtung über ein Konzept für die frühe Deutschförderung verfügt und Personal mit genügenden Deutschkenntnissen beschäftigt.
-3
-Für die Betreuung von Kindern mit obligatorischer Deutschförderung gelten folgende Voraussetzungen:
-a)
-die Betreuung findet in deutschsprachigen Kindertagesstätten mit Betreuungsbeiträgen
-statt;
-b)
-die Kindertagesstätte verfügt über ein Konzept zur Umsetzung der obligatorischen
-Deutschförderung und
-c)
-mindestens eine Betreuungsperson hat eine qualifizierte Weiterbildung absolviert.
-1
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen können Beiträge gewährt werden:
 
-§ 22
+- a) für Investitionen, im Rahmen des Budgets, insbesondere wenn eine anhaltende Nachfrage im entsprechenden Quartier besteht;
+- b) an die Liegenschaftskosten, sofern diese nachgewiesen und begründet überdurchschnittlich hoch sind;
+- c) zur Anschubfinanzierung, im Rahmen des Budgets, sofern der Bund keine Finanzhilfen mehr leistet.
 
-Übermittlung von Angaben für das Informationssystem
+<sup>2</sup> Beiträge werden ausschliesslich auf Gesuch hin gewährt.
 
-Kindertagesstätten mit Betreuungsbeiträgen melden die Angaben für das vom Erziehungsdepartement betriebene Informationssystem. Diese umfassen insbesondere:
-a)
-Preis für die Betreuung;
-b)
-freie Plätze;
-c)
-Öffnungszeiten;
-d)
-Betriebsferien;
-e)
-Altersspanne der Kinder;
-f)
-Kontaktangaben;
-g)
-Sprachen (bei zweisprachigen Einrichtungen);
-h)
-weitere Qualifikationen.
-1
+<sup>3</sup> Das Erziehungsdepartement erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der Beitragsgewährung und -bemessung.
 
-2
+###### § 24a \* Teuerungsausgleich
 
-Sie melden der Fachstelle Tagesbetreuung Änderungen dieser Angaben sofort.
-4
+<sup>1</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden gewähren den Kindertagesstätten mit Betreuungsbeiträgen einen Teuerungsausgleich auf die in den Modellkosten hinterlegten Lohnkosten.
 
-815.110
+<sup>2</sup> Den Kindertagesstätten mit Betreuungsbeiträgen wird zu Jahresbeginn mitgeteilt, ob ein Teuerungsausgleich gewährt wird.
 
-Kinderbetreuung
+<sup>3</sup> Der Teuerungsausgleich wird monatlich gemäss effektiver Belegung der Kindertagestätte mit Betreuungsbeiträgen zusammen mit den Betreuungsbeiträgen ausbezahlt.
 
-§ 23
+# 4. Tagesfamilien mit Betreuungsbeiträgen und Tagesfamilienorganisationen mit Leistungsvereinbarung
 
-Übermittlung von finanziellen Angaben
+###### § 25 Anforderungen an Tagesfamilien mit Betreuungsbeiträgen
 
-Kindertagesstätten mit Betreuungsbeiträgen stellen der Fachstelle Tagesbetreuung auf Aufforderung
-die für die Überprüfung der langfristigen Finanzierung und der Modellkosten notwendigen finanziellen Angaben zur Verfügung.
-1
+<sup>1</sup> Die Anforderungen an Tagesfamilien mit Betreuungsbeiträgen werden in einer Leistungsvereinbarung zwischen dem Erziehungsdepartement oder der zuständigen Stelle der Gemeinden mit einer Tagesfamilienorganisation geregelt.
 
-§ 24
-1
+###### § 26 Anforderungen an Tagesfamilienorganisationen mit Leistungsvereinbarung
 
-Investitionsbeiträge, Beiträge an die Liegenschaftskosten und Anschubfinanzierung
+<sup>1</sup> Tagesfamilienorganisationen mit Leistungsvereinbarung erbringen folgende Leistungen:
 
-Kindertagesstätten mit Betreuungsbeiträgen können Beiträge gewährt werden:
-a)
-für Investitionen, im Rahmen des Budgets, insbesondere wenn eine anhaltende Nachfrage
-im entsprechenden Quartier besteht;
-b)
-an die Liegenschaftskosten, sofern diese nachgewiesen und begründet überdurchschnittlich hoch sind;
-c)
-zur Anschubfinanzierung, im Rahmen des Budgets, sofern der Bund keine Finanzhilfen
-mehr leistet.
+- a) Auswahl und Begleitung von geeigneten Tagesfamilien;
+- b) Information und Beratung von Eltern sowie die Vermittlung von Betreuungsverhältnissen;
+- c) Administration und Finanzen für Tagesfamilien;
+- d) Durchführung oder Organisation von Aus- und Weiterbildungen für Tagesfamilien.
 
-Beiträge werden ausschliesslich auf Gesuch hin gewährt.
-Das Erziehungsdepartement erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der
-Beitragsgewährung und -bemessung.
-2
-3
+<sup>2</sup> Sie arbeiten mit den zuständigen Beratungs- und Vermittlungsstellen zusammen.
 
-§ 24a *
+# 5. Aufsicht
 
-Teuerungsausgleich
+###### § 27 Verzeichnis der Minderjährigen
 
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden gewähren den Kindertagesstätten mit Betreuungsbeiträgen einen Teuerungsausgleich auf die in den Modellkosten hinterlegten
-Lohnkosten.
-2
-Den Kindertagesstätten mit Betreuungsbeiträgen wird zu Jahresbeginn mitgeteilt, ob ein Teuerungsausgleich gewährt wird.
-3
-Der Teuerungsausgleich wird monatlich gemäss effektiver Belegung der Kindertagestätte mit Betreuungsbeiträgen zusammen mit den Betreuungsbeiträgen ausbezahlt.
-1
+<sup>1</sup> Kindertagesstätten und Tagesfamilienorganisationen führen das nach Art. 17 PAVO verlangte Verzeichnis der Minderjährigen.
 
-4. Tagesfamilien mit Betreuungsbeiträgen und Tagesfamilienorganisationen mit
-Leistungsvereinbarung
-§ 25
+###### § 28 Aufsichtsbesuche
 
-Anforderungen an Tagesfamilien mit Betreuungsbeiträgen
+<sup>1</sup> Die Fachstelle Tagesbetreuung führt in Kindertagesstätten mindestens alle zwei Jahre, in Tagesfamilien mindestens einmal jährlich, einen Aufsichtsbesuch durch oder stellt sicher, dass in Tagesfamilien mindestens einmal jährlich ein Aufsichtsbesuch durchgeführt wird.
 
-Die Anforderungen an Tagesfamilien mit Betreuungsbeiträgen werden in einer Leistungsvereinbarung zwischen dem Erziehungsdepartement oder der zuständigen Stelle der Gemeinden mit einer Ta gesfamilienorganisation geregelt.
-1
+<sup>2</sup> Der Fachstelle Tagesbetreuung sind auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren, die erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
 
-§ 26
+###### § 29 Überprüfung der Bewilligung
 
-Anforderungen an Tagesfamilienorganisationen mit Leistungsvereinbarung
+<sup>1</sup> Eine unbefristete Bewilligung für Kindertagesstätten wird von der Fachstelle Tagesbetreuung nach spätestens vier Jahren überprüft. Eine auf drei Jahre befristete Bewilligung für Tagesfamilien wird nach spätestens drei Jahren überprüft und erneuert.
 
-1
+###### § 30 Behebung von Mängeln und Entzug der Bewilligung
 
-Tagesfamilienorganisationen mit Leistungsvereinbarung erbringen folgende Leistungen:
-a)
-Auswahl und Begleitung von geeigneten Tagesfamilien;
-b)
-Information und Beratung von Eltern sowie die Vermittlung von Betreuungsverhältnissen;
-c)
-Administration und Finanzen für Tagesfamilien;
-d)
-Durchführung oder Organisation von Aus- und Weiterbildungen für Tagesfamilien.
+<sup>1</sup> Werden Mängel festgestellt, welche die Voraussetzungen der Bewilligung und allfällige Auflagen und Bedingungen berühren, fordert die Fachstelle Tagesbetreuung die Bewilligungsinhaberin oder den Bewilligungsinhaber auf, unverzüglich die zur Behebung der Mängel nötigen Massnahmen zu treffen.
 
-2
+<sup>2</sup> Die Fachstelle Tagesbetreuung kann gegenüber einer Bewilligungsinhaberin oder einem Bewilligungsinhaber ausserordentliche Kontroll- oder sonstige Aufsichtsmassnahmen anordnen.
 
-Sie arbeiten mit den zuständigen Beratungs- und Vermittlungsstellen zusammen.
+<sup>3</sup> Sie entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber die Voraussetzungen nicht mehr erfüllt oder aufsichtsrechtliche Pflichten schwer verletzt.
 
-5. Aufsicht
-§ 27
+# 6. Förderung des Angebots und der Qualität
 
-Verzeichnis der Minderjährigen
+###### § 31 Förderung der Qualität
 
-Kindertagesstätten und Tagesfamilienorganisationen führen das nach Art. 17 PAVO verlangte Verzeichnis der Minderjährigen.
-1
+<sup>1</sup> Kindertagesstätten und Tagesfamilienorganisationen überprüfen und dokumentieren laufend die Qualität ihrer Arbeit.
 
-5
+<sup>2</sup> Sie stellen die regelmässige Fort- oder Weiterbildung der Betreuungspersonen in angemessenem Umfang sicher.
 
-815.110
+<sup>3</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können Beiträge an Projekte der Qualitätsentwicklung gewähren.
 
-Kinderbetreuung
+<sup>4</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können Fachveranstaltungen sowie Fort- und Weiterbildungen organisieren oder Beiträge gewähren.
 
-§ 28
+###### § 32 Förderung Berufsnachwuchs
 
-Aufsichtsbesuche
+<sup>1</sup> Das Erziehungsdepartement kann Beiträge zur Gewinnung von Berufsnachwuchs und zum erfolgreichen Berufsbildungsabschluss gewähren.
 
-Die Fachstelle Tagesbetreuung führt in Kindertagesstätten mindestens alle zwei Jahre, in Tagesfamilien mindestens einmal jährlich, einen Aufsichtsbesuch durch oder stellt sicher, dass in Tagesfamilien
-mindestens einmal jährlich ein Aufsichtsbesuch durchgeführt wird.
-2
-Der Fachstelle Tagesbetreuung sind auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren, die
-erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
-1
+<sup>2</sup> Es kann Beiträge an Projekte zum Erhalt des Berufsnachwuchses gewähren.
 
-§ 29
+<sup>3</sup> Es erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der Beitragsgewährung und ‑bemessung.
 
-Überprüfung der Bewilligung
+# 7. Gebühren und Sanktionen
 
-Eine unbefristete Bewilligung für Kindertagesstätten wird von der Fachstelle Tagesbetreuung nach
-spätestens vier Jahren überprüft. Eine auf drei Jahre befristete Bewilligung für Tagesfamilien wird
-nach spätestens drei Jahren überprüft und erneuert.
-1
+###### § 33 Gebührenerhebung
 
-§ 30
+<sup>1</sup> Gibt eine Kindertagesstätte zu schwerwiegenden Beanstandungen Anlass und sind deswegen wiederholt ausserordentliche Kontrollen vorzunehmen, kann pro durchgeführter Kontrolle für den entstandenen Aufwand eine Gebühr bis zu Fr. 1'000 erhoben werden.
 
-Behebung von Mängeln und Entzug der Bewilligung
+<sup>2</sup> Für nicht rechtzeitig bezahlte Gebühren und Auslagen können Mahngebühren erhoben werden. Allfällige Mahngebühren richten sich nach § 14b der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
 
-Werden Mängel festgestellt, welche die Voraussetzungen der Bewilligung und allfällige Auflagen
-und Bedingungen berühren, fordert die Fachstelle Tagesbetreuung die Bewilligungsinhaberin oder den
-Bewilligungsinhaber auf, unverzüglich die zur Behebung der Mängel nötigen Massnahmen zu treffen.
-2
-Die Fachstelle Tagesbetreuung kann gegenüber einer Bewilligungsinhaberin oder einem Bewilligungsinhaber ausserordentliche Kontroll- oder sonstige Aufsichtsmassnahmen anordnen.
-3
-Sie entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber die Voraussetzungen nicht mehr erfüllt oder aufsichtsrechtliche Pflichten schwer verletzt.
-1
+###### § 34 Sanktionen
 
-6. Förderung des Angebots und der Qualität
-§ 31
+<sup>1</sup> Wer Pflichten, die sich aus dieser Verordnung und aus darauf gestützten behördlichen Anordnungen ergeben, verletzt, wird vom Erziehungsdepartement mit einer Busse bis Fr. 1'000 belegt.
 
-Förderung der Qualität
+# 8. Rechtsmittel
 
-Kindertagesstätten und Tagesfamilienorganisationen überprüfen und dokumentieren laufend die Qualität ihrer Arbeit.
-2
-Sie stellen die regelmässige Fort- oder Weiterbildung der Betreuungspersonen in angemessenem
-Umfang sicher.
-3
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können Beiträge an
-Projekte der Qualitätsentwicklung gewähren.
-4
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können Fachveranstaltungen sowie Fort- und Weiterbildungen organisieren oder Beiträge gewähren.
-1
+###### § 35 Rechtsmittel
 
-§ 32
+<sup>1</sup> Gestützt auf diese Verordnung erlassene Verfügungen können nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher angefochten werden, in den Gemeinden nach den Bestimmungen der Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
 
-Förderung Berufsnachwuchs
+# 9. Übergangs- und Schlussbestimmungen
 
-Das Erziehungsdepartement kann Beiträge zur Gewinnung von Berufsnachwuchs und zum erfolgreichen Berufsbildungsabschluss gewähren.
-2
-Es kann Beiträge an Projekte zum Erhalt des Berufsnachwuchses gewähren.
-3
-Es erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der Beitragsgewährung und
--bemessung.
-1
+###### § 36 Bestehende Bewilligungen und hängige Gesuche
 
-7. Gebühren und Sanktionen
-§ 33
+<sup>1</sup> Nach altem Recht befristete Bewilligungen für Kindertagesstätten gelten ab Inkrafttreten dieser Verordnung als unbefristete Bewilligungen. Sie werden innerhalb von vier Jahren seit Inkrafttreten dieser Verordnung überprüft und nach neuem Recht beurteilt. Bestehende Bewilligungen, die wegen eines in § 13 Abs. 1 lit. a bis c genannten Grundes befristet erteilt wurden, bleiben befristet.
 
-Gebührenerhebung
+<sup>2</sup> Bei Inkrafttreten dieser Verordnung bestehende Bewilligungen für Tagesfamilien werden innerhalb von drei Jahren seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt und neu ausgestellt.
 
-Gibt eine Kindertagesstätte zu schwerwiegenden Beanstandungen Anlass und sind deswegen wiederholt ausserordentliche Kontrollen vorzunehmen, kann pro durchgeführter Kontrolle für den entstandenen Aufwand eine Gebühr bis zu Fr. 1'000 erhoben werden.
-2
-Für nicht rechtzeitig bezahlte Gebühren und Auslagen können Mahngebühren erhoben werden. Allfällige Mahngebühren richten sich nach § 14b der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
-1
+<sup>3</sup> Bei Inkrafttreten dieser Verordnung hängige Bewilligungsgesuche werden nach neuem Recht beurteilt.
 
-6
+###### § 37 Verwendung von Rücklagen
 
-815.110
+<sup>1</sup> Rücklagen sind Gewinne, die aus Betriebsbeiträgen auf der Grundlage von Leistungsvereinbarungen im Rahmen der familienergänzenden Tagesbetreuung bis 31. Dezember 2021 entstanden sind.
 
-Kinderbetreuung
+<sup>2</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden legen die Höhe der anrechenbaren Rücklagen fest.
 
-§ 34
+<sup>3</sup> Die anrechenbaren Rücklagen sind zweckgebunden und können während einer Übergangszeit, die im Regelfall fünf, in Ausnahmefällen und in Absprache mit dem Erziehungsdepartement oder den zuständigen Stellen der Gemeinden bis maximal zehn Jahre beträgt, für Leistungen der familienergänzenden Tagesbetreuung nach dem Tagesbetreuungsgesetz verwendet werden.
 
-Sanktionen
+<sup>4</sup> Bei Ablauf der Übergangszeit gemäss Abs. 3 noch vorhandene anrechenbare Rücklagen sind aufzulösen und an den Kanton oder die Gemeinden zurückzuerstatten.
 
-Wer Pflichten, die sich aus dieser Verordnung und aus darauf gestützten behördlichen Anordnungen
-ergeben, verletzt, wird vom Erziehungsdepartement mit einer Busse bis Fr. 1'000 belegt.
-1
+<sup>5</sup> Werden Rücklagen ihrem Zweck entfremdet oder stellt die Trägerschaft den familienergänzenden Tagesbetreuungsbetrieb in der Übergangszeit gemäss Abs. 3 ein, können die Rücklagen ganz oder teilweise zurückgefordert werden.
 
-8. Rechtsmittel
-§ 35
+<sup>6</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden regeln die Rückzahlungsmodalitäten.
 
-Rechtsmittel
+###### § 38 \* Rückwirkende Auszahlung des Teuerungsausgleichs
 
-Gestützt auf diese Verordnung erlassene Verfügungen können nach den Bestimmungen des Gesetzes
-betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher angefochten werden, in den Gemeinden nach den Bestimmungen der
-Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
-1
+<sup>1</sup> Der Teuerungsausgleich nach § 24a für das Jahr 2023 wird den Kindertagesstätten mit Betreuungsbeiträgen rückwirkend ausbezahlt.
 
-9. Übergangs- und Schlussbestimmungen
-§ 36
+*Schlussbestimmung*
 
-Bestehende Bewilligungen und hängige Gesuche
-
-Nach altem Recht befristete Bewilligungen für Kindertagesstätten gelten ab Inkrafttreten dieser Verordnung als unbefristete Bewilligungen. Sie werden innerhalb von vier Jahren seit Inkrafttreten dieser
-Verordnung überprüft und nach neuem Recht beurteilt. Bestehende Bewilligungen, die wegen eines in
-§ 13 Abs. 1 lit. a bis c genannten Grundes befristet erteilt wurden, bleiben befristet.
-2
-Bei Inkrafttreten dieser Verordnung bestehende Bewilligungen für Tagesfamilien werden innerhalb
-von drei Jahren seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt und neu ausgestellt.
-3
-Bei Inkrafttreten dieser Verordnung hängige Bewilligungsgesuche werden nach neuem Recht beurteilt.
-1
-
-§ 37
-
-Verwendung von Rücklagen
-
-Rücklagen sind Gewinne, die aus Betriebsbeiträgen auf der Grundlage von Leistungsvereinbarungen
-im Rahmen der familienergänzenden Tagesbetreuung bis 31. Dezember 2021 entstanden sind.
-2
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden legen die Höhe der anrechenbaren Rücklagen fest.
-3
-Die anrechenbaren Rücklagen sind zweckgebunden und können während einer Übergangszeit, die im
-Regelfall fünf, in Ausnahmefällen und in Absprache mit dem Erziehungsdepartement oder den zuständigen Stellen der Gemeinden bis maximal zehn Jahre beträgt, für Leistungen der familienergänzenden
-Tagesbetreuung nach dem Tagesbetreuungsgesetz verwendet werden.
-4
-Bei Ablauf der Übergangszeit gemäss Abs. 3 noch vorhandene anrechenbare Rücklagen sind aufzulösen und an den Kanton oder die Gemeinden zurückzuerstatten.
-5
-Werden Rücklagen ihrem Zweck entfremdet oder stellt die Trägerschaft den familienergänzenden
-Tagesbetreuungsbetrieb in der Übergangszeit gemäss Abs. 3 ein, können die Rücklagen ganz oder teilweise zurückgefordert werden.
-6
-Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden regeln die Rückzahlungsmodalitäten.
-1
-
-§ 38 *
-
-Rückwirkende Auszahlung des Teuerungsausgleichs
-
-Der Teuerungsausgleich nach § 24a für das Jahr 2023 wird den Kindertagesstätten mit Betreuungs beiträgen rückwirkend ausbezahlt.
-1
-
-7
-
-Kinderbetreuung
-
-815.110
-
-Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2022 in Kraft. Auf den gleichen Zeitpunkt
-wird die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008 aufgehoben.
-
-8
-
-815.110
-
-Kinderbetreuung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-24.08.2021
-
-01.01.2022
-
-Erlass
-
-Erstfassung
+Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2022 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008 aufgehoben.
 
 KB 28.08.2021
 
-28.11.2023
+# Änderungstabelle - Nach Beschluss
 
-07.12.2023
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.08.2021 | 01.01.2022 | Erlass | Erstfassung | KB 28.08.2021 |
+| 28.11.2023 | 07.12.2023 | § 24a | eingefügt | KB 02.12.2023 |
+| 28.11.2023 | 07.12.2023 | § 38 | eingefügt | KB 02.12.2023 |
+| 16.01.2024 | 01.08.2024 | § 3 Abs. 1, lit. b) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 3 Abs. 1, lit. c) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 16 Abs. 2 | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 19 | aufgehoben | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 19a | eingefügt | KB 20.01.2024 |
 
-§ 24a
+# Änderungstabelle - Nach Artikel
 
-eingefügt
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.08.2021 | 01.01.2022 | Erstfassung | KB 28.08.2021 |
+| § 3 Abs. 1, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 3 Abs. 1, lit. c) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 16 Abs. 2 | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 19 | 16.01.2024 | 01.08.2024 | aufgehoben | KB 20.01.2024 |
+| § 19a | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 24a | 28.11.2023 | 07.12.2023 | eingefügt | KB 02.12.2023 |
+| § 38 | 28.11.2023 | 07.12.2023 | eingefügt | KB 02.12.2023 |
 
-KB 02.12.2023
-
-28.11.2023
-
-07.12.2023
-
-§ 38
-
-eingefügt
-
-KB 02.12.2023
-
-9
-
-815.110
-
-Kinderbetreuung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-24.08.2021
-
-01.01.2022
-
-Erstfassung
-
-KB 28.08.2021
-
-§ 24a
-
-28.11.2023
-
-07.12.2023
-
-eingefügt
-
-KB 02.12.2023
-
-§ 38
-
-28.11.2023
-
-07.12.2023
-
-eingefügt
-
-KB 02.12.2023
-
-10
+[^1]: SR 211.222.338
+[^2]: SG 815.100
+[^3]: SG 415.100
