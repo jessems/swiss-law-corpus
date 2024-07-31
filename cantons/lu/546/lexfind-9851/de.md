@@ -3,1726 +3,218 @@ jurisdiction: "LU"
 number: "546"
 title: "Reglement der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/225605/de"
+version: "2024-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/546/versions/4228/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9851"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 546
-Reglement
-der Fakultät für Gesundheitswissenschaften und
-Medizin der Universität Luzern *
-(Fakultätsreglement)
-vom 13. März 2019 (Stand 1. Februar 2023)
+546
 
-Das Departement für Gesundheitswissenschaften und Medizin der Universität Luzern,
-gestützt auf § 19a Absatz 2 des Statuts der Universität Luzern vom 12. Dezember 20011,
+Reglement<br>der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern
+
+(Fakultätsreglement GMF)
+
+vom 26.06.2024 (Stand 01.08.2024)
+
+Der Universitätsrat der Universität Luzern,
+
+gestützt auf § 12 Absatz 2c des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^1]),
+
+auf Antrag des Senats,
+
 beschliesst:
 
-1 Allgemeines
-§ 1
+# 1 Allgemeines
 
-Zweck und Gegenstand
-Dieses Reglement ordnet Aufgaben und Organisation der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern (nachfolgend Fakultät). *
-1
+###### § 1 Zweck und Gegenstand
 
-Es ist im Lichte des Universitätsgesetzes2, des Statuts der Universität Luzern3, des
-Leitbilds der Universität sowie des Leitbilds der Fakultät zu interpretieren. *
-2
+<sup>1</sup> Dieses Reglement ordnet Aufgaben und Organisation der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern (nachfolgend Fakultät).
 
-§ 2
+<sup>2</sup> Es ist im Lichte des Universitätsgesetzes[^2], des Universitätsstatuts[^3] und des Leitbilds der Universität zu interpretieren.
 
-Aufgaben der Fakultät *
-Die Fakultät erfüllt Aufgaben in Forschung, Lehre und Dienstleistung im Bereich der
-Gesundheitswissenschaften und Medizin und ist hierin verantwortlich für die Sicherstellung und Weiterentwicklung der Qualität. *
-1
+###### § 2 Aufgaben der Fakultät
 
-2
+<sup>1</sup> Die Fakultät erfüllt im Bereich der Gesundheitswissenschaften und Medizin die Aufgaben in Forschung, Lehre, Weiterbildung, Nachwuchsförderung und Dienstleistung gemäss § 20 des Universitätsstatuts[^4] und ist hierin verantwortlich für die Sicherstellung und Weiterentwicklung der Qualität.
 
-Sie bietet Studiengänge und Weiterbildungen an. *
+# 2 Organisation der Fakultät
 
-3
+###### § 3 Gliederung
 
-Sie fördert und unterstützt den wissenschaftlichen Nachwuchs. *
+<sup>1</sup> Die Fakultät kann sich zur Erfüllung ihrer Aufgaben in Fachbereiche, Zentren, Institute, Akademien und weitere Organisationseinheiten gliedern; diese können in besonderen Reglementen geordnet werden.
 
-1
-2
-3
+###### § 4 Schweigepflicht
 
-*
+<sup>1</sup> Die Sitzungen der Fakultätsorgane sind nicht öffentlich.
 
-SRL Nr. 539c
-SRL Nr. 539
-SRL Nr. 539c
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>2</sup> Die Teilnehmerinnen und Teilnehmer unterliegen der Schweigepflicht.
 
-G 2019-016
+<sup>3</sup> Von vorstehenden Bestimmungen bleibt unberührt, dass die Fakultätsleitung die Universitätsleitung oder einzelne Mitglieder der Organe die durch sie vertretene Gruppierung über Beschlüsse oder den Stand der Beratungen, nicht aber über die Beratungen selbst, unterrichtet, es sei denn, dies wird ausdrücklich ausgeschlossen.
 
-2
-4
-
-Nr. 546
-Sie gewährleistet Gleichstellung und Chancengleichheit. *
-
-Sie arbeitet zusammen mit allen Fakultäten der Universität, mit anderen Hochschulen
-sowie weiteren Institutionen und Organisationen im In- und Ausland. *
-5
-
-2 Organisation der Fakultät *
-§ 3
-
-Gliederung
-Die Fakultät kann sich zur Erfüllung ihrer Aufgaben in Lehre, Forschung und Dienstleistung in Fachbereiche, Zentren, Institute und andere Organisationseinheiten gliedern;
-diese können in besonderen Reglementen geordnet werden. *
-1
+###### § 5 Schlichtung
 
-§ 4*
-
-…
-
-§ 5
-
-Gruppierungen
-Im Hinblick auf Wahlen und Vertretungen in den Organen der Fakultät und der Universität gliedert sich die Fakultät in folgende Gruppierungen: *
-a. * ordentliche und ausserordentliche Professorinnen und Professoren,
-b. * Assistenzprofessorinnen und Assistenzprofessoren,
-bbis. * …
-c. * Professorinnen und Professoren für medizinische Wissenschaften, Titularprofessorinnen und -professoren, ständige Gastprofessorinnen und -professoren, Privatdozentinnen und -dozenten sowie Lehr- und Forschungsbeauftragte,
-d.
-wissenschaftliche Mitarbeiterinnen und Mitarbeiter,
-e. * Studierende,
-f. * administratives und technisches Personal.
-2
-Eine Doppelmitgliedschaft in den genannten Gruppierungen ist ausgeschlossen.
-1
-
-§ 6
-
-Organe
-Die Organe der Fakultät sind: *
-a. * die Fakultätsversammlung,
-b. * die Fakultätsleitung,
-bbis * die Dekanin oder der Dekan,
-c. * die Fachbereiche,
-d.
-ständige und nichtständige Kommissionen,
-e.
-Zentren, Institute sowie gegebenenfalls weitere Organisationseinheiten.
-1
-
-§ 7
-1
-
-Schweigepflicht
-Die Sitzungen der Fakultätsorgane sind nicht öffentlich. *
-
-Nr. 546
-
-3
-
-Die Teilnehmerinnen und Teilnehmer an den Sitzungen der Fakultätsorgane unterliegen der Schweigepflicht. *
-2
-
-Von vorstehenden Bestimmungen bleibt unberührt, dass die Fakultätsleitung die Universitätsleitung oder einzelne Mitglieder die durch sie vertretene Gruppierung über Beschlüsse oder den Stand der Beratungen, nicht aber über die Beratungen selbst, unterrichten, es sei denn, dies wird ausdrücklich ausgeschlossen. *
-3
-
-§ 8
-
-Schlichtung
-Bei Unstimmigkeiten unter Mitgliedern der Fakultät kann die Dekanin oder der Dekan
-schlichtend tätig werden. In diesen Fällen kann sie oder er sich von Dritten unterstützen
-lassen. *
-1
-
-Mit Beschwerden über die Amtsführung der Dekanin oder des Dekans kann sich jedes
-Fakultätsmitglied an die Fakultätsversammlung wenden. Übergeordnete Beschwerdeinstanz ist in diesen Fällen die Rektorin oder der Rektor. *
-2
-
-3 Fakultätsversammlung *
-§ 9
-1
-
-Aufgaben und Zuständigkeiten
-Die Fakultätsversammlung ist das oberste Organ für fakultäre Aufgaben. *
-
-Der Fakultätsversammlung obliegt die Antragstellung zuhanden der Universitätsleitung, des Senats bzw. des Universitätsrates insbesondere in folgenden Bereichen: *
-a. * Entwicklungs- und Finanzplanung der Fakultät unter Berücksichtigung vertraglich
-gebundener Mittel,
-b.
-Schaffung, Umwandlung, Aufhebung und Umbenennung von Zentren, Instituten
-und anderen Organisationseinheiten,
-c.
-Berufung, Beförderung, Verstetigung und Entlassung von Professorinnen und
-Professoren,
-d.
-Erteilung und Entzug der Lehrbefugnis (Venia Legendi),
-e.
-Änderung dieses Reglements,
-f. * Erlass und Änderung von Studien- und Prüfungsordnungen sowie von Promotionsordnungen,
-g. * Regelung der universitären Weiterbildungsangebote der Fakultät,
-h. * Verleihung und Entzug von Professuren für medizinische Wissenschaften,
-Honorar- und Titularprofessuren sowie ständigen Gast- und Seniorprofessuren.
-3
-Die Fakultätsversammlung ist abschliessend, unter Einhaltung allfälliger Mitwirkungsrechte übergeordneter Organe, zuständig für *
-a. * Formulierung und Anpassung des Leitbilds der Fakultät,
-b. * Genehmigung des von der Dekanin oder dem Dekan erstellten Budgets,
-2
-
-4
-
-Nr. 546
-
-c. *
-
-Formulierung und Anpassung der Wegleitungen zu den Studien- und Prüfungsordnungen, den Promotionsordnungen, der Habilitationsordnung und zu weiteren
-universitären Reglementen, soweit diese Wegleitungen der Fakultäten vorsehen,
-d.
-Reglemente ihrer Organisationseinheiten,
-e.
-Einsetzung von ständigen oder nichtständigen Kommissionen sowie Wahl ihrer
-Mitglieder und Festlegung ihrer Aufgaben,
-f. * …
-g. * Wahl oder Wahlvorschläge für Fakultätsvertretungen in universitären Kommissionen,
-h.
-Durchführung von Promotions- und Habilitationsverfahren,
-i.
-Verleihung von Ehrendoktoraten,
-ibis * Verleihung und Entzug von nicht ständigen Gast- und Seniorprofessuren,
-j. * Abschluss von Drittmittelverträgen über mehr als 100 000 Franken, ausgenommen sind Mittel des Schweizerischen Nationalfonds (SNF) und der Europäischen
-Kommission (EU-Kommission),
-k.
-Abschluss von Drittmittelverträgen mit realem Matching von Ressourcen,
-l. * Abschluss von Verträgen über eine mehrjährige Zusammenarbeit mit anderen Institutionen oder Organisationen im In- und Ausland.
+<sup>1</sup> Bei Unstimmigkeiten unter Mitgliedern der Fakultät kann die Dekanin oder der Dekan schlichtend tätig werden. In diesen Fällen kann sie oder er sich von Dritten unterstützen lassen.
 
-§ 10
+<sup>2</sup> Mit Beschwerden über die Amtsführung der Dekanin oder des Dekans kann sich jedes Fakultätsmitglied an die Fakultätsversammlung wenden. Übergeordnete Beschwerdeinstanz ist in diesen Fällen die Rektorin oder der Rektor.
 
-Sitzungen
-Die Fakultätsversammlung führt Sitzungen nach Bedarf durch, jedoch mindestens dreimal im Semester. *
-1
+# 3 Leitungsorgane der Fakultät
 
-2
+###### § 6 Fakultätsversammlung
 
-Die Dekanin oder der Dekan beruft die Sitzungen ein und leitet sie. *
+<sup>1</sup> Die Fakultätsversammlung nimmt als oberstes Organ der Fakultät die in § 21 Absatz 4 des Universitätsstatuts[^5] festgelegten Aufgaben wahr. Der Fakultätsversammlung werden darüber hinaus folgende Aufgaben übertragen:
 
-Die Sitzungen werden protokolliert. Die Protokolle werden den Mitgliedern der Fakultätsversammlung zugesandt. *
-3
+- a. Genehmigung von Weisungen und Richtlinien der Dekanin oder des Dekans oder von Kommissionen der Fakultät,
+- b. Entscheid über die Errichtung und Aufhebung von ständigen Kommissionen der Fakultät sowie Umschreibung der Aufgaben und Wahl ihrer Mitglieder,
+- c. Genehmigung von Wegleitungen zu universitären Reglementen, sofern diese solche für die Fakultäten vorsehen,
+- d. Genehmigung von Reglementen ihrer Organisationseinheiten vorbehaltlich der in gesamtuniversitären Reglementen festgelegten Zuständigkeiten,
+- e. Nomination der Fakultätsvertretungen in universitären Kommissionen auf Antrag der Dekanin oder des Dekans,
+- f. Bestätigung der von der Dekanin oder vom Dekan ernannten Delegierten,
+- g. Bestätigung der von den Instituten, Zentren oder Akademien der Fakultät ernannten Direktorinnen und Direktoren und Mitgliedern der Leitungsorgane,
+- h. Entscheid über die Verleihung von Ehrendoktoraten,
+- i. Entscheid über Gesuche zur Eröffnung von Habilitationsverfahren,
+- j. Verleihung und Entzug von nichtständigen Gastprofessuren,
+- k. Entscheid über den Abschluss von Drittmittelverträgen über mehr als 100 000 Franken mit Ausnahme von Mitteln des Schweizerischen Nationalfonds und der Europäischen Kommission,
+- l. Entscheid über den Abschluss von Verträgen über eine mehrjährige Zusammenarbeit mit anderen Organisationen im In- und Ausland, unter Vorbehalt der Zuständigkeit des Rektors gemäss § 22 Absatz 4 des Universitätsstatuts[^6].
 
-§ 11
+<sup>2</sup> Die Fakultätsversammlung setzt sich aus den folgenden Personen zusammen:
 
-Zusammensetzung
-Die Fakultätsversammlung setzt sich aus allen Inhaberinnen und Inhabern von Professuren der Fakultät gemäss § 5 Absatz 1a und b sowie aus von den Gruppierungen gemäss § 5 Absatz 1c bis f gewählten Vertreterinnen und Vertretern zusammen. *
-1
+- a. Professorinnen und Professoren aufgrund einer Berufung,
+- b. zwei Vertreterinnen oder Vertreter der Professorinnen und Professoren für medizinische Wissenschaften,
+- c. einer Vertreterin oder einem Vertreter der weiteren Professorinnen und Professoren aufgrund der Verleihung eines Titels,
+- d. einer Vertreterin oder einem Vertreter je Fachbereich der Privatdozentinnen und Privatdozenten, der Lehr- und Forschungsbeauftragten sowie der wissenschaftlichen Mitarbeiterinnen und wissenschaftlichen Mitarbeiter,
+- e. zwei Vertreterinnen oder Vertreter der Studierenden,
+- f. einer Vertreterin oder einem Vertreter des administrativen, technischen und weiteren Personals.
 
-§ 12
+<sup>3</sup> Alle Mitglieder der Fakultätsversammlung gemäss Absatz 2 sind stimmberechtigt. Das Stimmrecht kann nur durch persönliche Teilnahme ausgeübt werden.
 
-Stimmrechte und Einsitz
-In der Fakultätsversammlung sind die folgenden Gruppierungen und Vertretungen
-stimmberechtigt: *
-a. * alle ordentlichen und ausserordentlichen Professorinnen und Professoren,
-b. * alle Assistenzprofessorinnen und Assistenzprofessoren,
-1
+<sup>4</sup> Die Fakultätsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist. Die Beschlussfassung richtet sich nach § 21 Absatz 3 des Universitätsstatuts[^7]. Abstimmungen und Wahlen erfolgen offen, es sei denn, mindestens ein Mitglied der Fakultätsversammlung verlangt geheime Abstimmung. Bei Stimmengleichheit hat die Dekanin oder der Dekan den Stichentscheid.
 
-Nr. 546
+<sup>5</sup> Die Fakultätsversammlung kann in dringlichen Fällen Zirkulationsbeschlüsse fassen.
 
-5
+<sup>6</sup> Die Fakultätsmanagerin oder der Fakultätsmanager und die Leiterin oder der Leiter des Studiendekanats nehmen an den Sitzungen der Fakultätsversammlung jeweils mit beratender Stimme teil.
 
-c. *
+###### § 7 Dekanin oder Dekan
 
-insgesamt fünf Vertreterinnen oder Vertreter der Personen gemäss § 5 Absatz 1c,
-davon drei Vertreterinnen oder Vertreter des Fachbereichs Medizin und Medizinische Wissenschaften, eine Vertreterin oder ein Vertreter des Fachbereichs Gesundheitswissenschaften und Gesundheitspolitik sowie eine Vertreterin oder ein
-Vertreter des Fachbereichs Rehabilitations- und Funktionsfähigkeitswissenschaften,
-d.
-eine Vertreterin oder ein Vertreter der wissenschaftlichen Mitarbeiterinnen und
-Mitarbeiter,
-e. * zwei Vertreterinnen oder Vertreter der Studierenden der Fakultät,
-f. * eine Vertreterin oder ein Vertreter des administrativen und technischen Personals.
-2
-Die Stimmen der in § 5 Absatz 1c bis f genannten Gruppierungen dürfen die Stimmen
-der in § 5 Absatz 1a und b genannten Gruppierungen nicht übersteigen. *
-Die Gruppierungen organisieren sich selbst und führen die Wahlen in die Fakultätsversammlung durch. Die Wahlperiode beginnt jeweils zu Beginn des Herbstsemesters und
-dauert ein Jahr. Wiederwahl ist möglich. *
-3
-
-Das Stimmrecht kann nur durch persönliche Teilnahme an der Abstimmung ausgeübt
-werden und ist nicht delegierbar.
-4
-
-5
-
-…*
-
-Die Fakultätsmanagerin oder der Fakultätsmanager und die Leiterin oder der Leiter des
-Studiendekanats nehmen jeweils mit beratender Stimme teil. *
-6
+<sup>1</sup> Die Fakultätsversammlung wählt eine Dekanin oder einen Dekan aus der Gruppe der ordentlichen oder ausserordentlichen Professorinnen und Professoren in der Regel für eine Amtszeit von zwei Jahren. Die Wiederwahl ist möglich.
 
-Die Fakultätsversammlung kann weitere Personen zu den Sitzungen oder zu einzelnen
-Traktanden beiziehen. *
-7
+<sup>2</sup> Die Dekanin oder der Dekan hat die strategische und operative Leitung der Fakultät inne, nimmt die in § 22 Absatz 2 des Universitätsstatuts[^8] festgelegten Aufgaben und Kompetenzen wahr und verantwortet die Umsetzung der Leistungsvereinbarung.
 
-§ 13
-
-Beschlussfassung
-Die Fakultätsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder an der Sitzung anwesend ist. § 12 Absatz 2 gilt analog. *
-1
-
-Die Fakultätsversammlung beschliesst mit einfacher Mehrheit der abgegebenen Stimmen. Enthaltungen werden nicht mitgezählt. *
-1bis
+<sup>3</sup> Sie oder er entscheidet letztinstanzlich in allen Geschäften im Zuständigkeitsbereich der Fakultät, die nicht einem übergeordneten Organ zugewiesen sind.
 
-2
-
-Die Fakultätsversammlung kann in dringlichen Fällen Zirkularbeschlüsse fassen. *
-
-Für Anträge auf Berufung, Beförderung und Verstetigung von Professorinnen und Professoren bedarf es zusätzlich zur Mehrheit aller abgegebenen Stimmen der Mehrheit der
-Stimmen aller ordentlichen und ausserordentlichen Professorinnen und Professoren. *
-3
-
-Bei Abstimmungen über Promotionen und Habilitationen dürfen nur diejenigen
-Stimmberechtigten mitwirken, die den entsprechenden akademischen Grad (oder Äquivalenz) erreicht haben.
-4
-
-Abstimmungen erfolgen durch Handerheben, es sei denn, mindestens ein Mitglied verlangt geheime Abstimmung.
-5
-
-6
-
-Bei Stimmengleichheit hat die Dekanin oder der Dekan den Stichentscheid. *
-
-6
-
-Nr. 546
-
-§ 14
-
-Wahlen
-Eine Wahl bedarf in den ersten beiden Wahlgängen einer Zweidrittelmehrheit der abgegebenen Stimmen. Ab dem dritten Wahlgang genügt die einfache Mehrheit der abgegebenen Stimmen, wobei Enthaltungen nicht mitgezählt werden.
-1
-
-Wahlen erfolgen durch Handerheben, es sei denn, mindestens ein Mitglied verlangt geheime Wahl.
-2
-
-Die Wahl der Dekanin oder des Dekans sowie der Prodekaninnen oder Prodekane erfolgt geheim. *
-3
-
-4 Fakultätsleitung *
-§ 15
-
-Zusammensetzung
-Die Dekanin oder der Dekan, die Prodekaninnen oder Prodekane, die Fakultätsmanagerin oder der Fakultätsmanager sowie die Leiterin oder der Leiter des Studiendekanats
-bilden die Fakultätsleitung. *
-1
-
-§ 16
-
-Dekanin oder Dekan *
-Die Dekanin oder der Dekan führt die Geschäfte der Fakultät und vertritt sie nach aussen. Sie oder er ist der Fakultätsversammlung rechenschaftspflichtig. *
-1
-
-Die Dekanin oder der Dekan wird von der Fakultätsversammlung aus der Gruppe der
-Personen gemäss § 5 Absatz 1a in der Regel für eine Amtsperiode von zwei Jahren
-gewählt. Wiederwahl ist möglich; die gesamte Amtszeit der Dekanin oder des Dekans
-darf die Dauer von sechs Jahren nicht überschreiten. *
-2
-
-In den Aufgaben- und Zuständigkeitsbereich der Dekanin oder des Dekans fallen insbesondere: *
-a. * Vorbereitung, Einberufung und Leitung von Sitzungen der Fakultätsversammlung,
-b. * Anträge an die Fakultätsversammlung,
-c. * Durchführung der Beschlüsse der Fakultätsversammlung,
-d. * Ernennung von Delegierten und Beauftragten der Fakultät,
-e.
-Evaluation und Berichterstattung zuhanden universitärer und nichtuniversitärer
-Gremien und Organisationen,
-f.
-Nachwuchsförderung,
-g.
-Verhandlungsführung mit dem Rektorat und anderen universitären Gremien,
-h. * Erlass von Richtlinien und Weisungen zur Entwicklung und Umsetzung des Leitbilds sowie der Reglemente und Ordnungen der Fakultät sowie Übertragung dieser Rechte an Delegierte unter Vorbehalt des Selbsteintrittsrechts,
-i. * Erledigung aller Geschäfte der Fakultät, soweit sie keinem anderen Organ zugewiesen sind.
-3
-
-Nr. 546
-4
-
-7
-
-…*
-
-Die Dekanin oder der Dekan ist von der Lehrverpflichtung bis maximal zur Hälfte entlastet. *
-5
-
-§ 17 *
-
-…
-
-§ 18
-
-Prodekaninnen und Prodekane *
-Die Fakultätsversammlung wählt auf Vorschlag der Dekanin oder des Dekans aus der
-Gruppe der Personen gemäss § 5 Absatz 1a und b jeweils eine Prodekanin oder einen
-Prodekan für jeden Fachbereich. Die Amtsperiode beträgt in der Regel zwei Jahre. Wiederwahl ist möglich. *
-1
-
-Die Prodekaninnen oder Prodekane können die Dekanin oder den Dekan im Falle einer
-Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten. Sie
-bringen die Interessen ihrer Fachbereiche in die Fakultätsleitung ein und sind gegenüber
-der Dekanin oder dem Dekan rechenschaftspflichtig. *
-2
-
-In den Aufgaben- und Zuständigkeitsbereich der Prodekaninnen und Prodekane fallen
-insbesondere: *
-a. * …
-b. * Koordination der Tätigkeiten in Forschung, Lehre und Dienstleistung innerhalb
-des jeweiligen Fachbereichs,
-c. * Entwicklung von Strukturplänen und Konzepten zur Profilbildung des jeweiligen
-Fachbereichs zuhanden der Dekanin oder des Dekans,
-d. * Förderung von Kooperationen des jeweiligen Fachbereichs mit den anderen Fachbereichen der Fakultät sowie weiteren inner- und ausseruniversitären Institutionen
-und Organisationen,
-e. * weitere von der Dekanin oder dem Dekan zugewiesene Aufgaben und Zuständigkeiten.
-3
-
-§ 19
-
-Fakultätsmanagerin oder Fakultätsmanager *
-Die Fakultätsmanagerin oder der Fakultätsmanager berät und unterstützt die Dekanin
-oder den Dekan in allen organisatorischen, finanziellen, personellen, strategischen und
-operativen Angelegenheiten. Sie oder er ist der Dekanin oder dem Dekan direkt unterstellt. *
-1
-
-Der Fakultätsmanagerin oder dem Fakultätsmanager obliegen insbesondere: *
-a. * die Leitung der technischen und administrativen Dienste der Fakultät,
-b. * die Vorbereitung der Sitzungen der Fakultätsleitung und der Fakultätsversammlung,
-c. * die Vorbereitung des Budgets der Fakultät,
-d. * die Mitwirkung beim Qualitätsmanagement der Fakultät,
-e. * weitere von der Dekanin oder dem Dekan übertragene Aufgaben.
-2
-
-8
-
-Nr. 546
-
-§ 20
-
-Leiterin oder Leiter Studiendekanat *
-Die Leiterin oder der Leiter des Studiendekanats stellt die Koordination und die
-Administration der Lehre der Fakultät sicher. Sie oder er ist der Dekanin oder dem
-Dekan direkt unterstellt. *
-1
-
-Der Leiterin oder dem Leiter des Studiendekanats obliegen insbesondere: *
-a.
-die Planung des Angebots der Lehrveranstaltungen sowie der Prüfungssessionen
-auf der Basis der relevanten Studien- und Prüfungsordnungen und weiterer Reglemente,
-b.
-die Leitung der Studien- und Prüfungsadministration,
-c. * …
-d. * die Mitwirkung beim Qualitätsmanagement der Fakultät,
-e. * weitere von der Dekanin oder dem Dekan übertragene Aufgaben.
-2
-
-5 Fachbereiche
-§ 21
-
-Organisation und Aufgaben
-Zur Erfüllung ihrer Aufgaben in Lehre, Forschung und Dienstleistung gliedert sich die
-Fakultät in drei Fachbereiche: *
-a. * Gesundheitswissenschaften und Gesundheitspolitik,
-b. * Medizin und Medizinische Wissenschaften,
-c. * Rehabilitation und Funktionsfähigkeitswissenschaften.
-2
-Jeder Fachbereich wird von einer Prodekanin oder einem Prodekan geleitet. *
-1
-
-3
-
-…*
-
-4
-
-…*
-
-Die Aufgaben und Tätigkeiten der Fachbereiche werden in gesonderten Reglementen
-festgelegt, die der Genehmigung durch die Fakultätsversammlung bedürfen. *
-5
-
-6 Kommissionen
-§ 22 *
-
-…
-
-§ 23 *
-
-…
-
-Nr. 546
-
-9
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Erlasstitel
-§ 1 Abs. 1
-§ 1 Abs. 2
-§2
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 2 Abs. 4
-§ 2 Abs. 5
-Titel 2
-§ 3 Abs. 1
-§4
-§ 4 Abs. 1, abis.
-§ 4 Abs. 1, ater.
-§ 5 Abs. 1
-§ 5 Abs. 1, a.
-§ 5 Abs. 1, b.
-§ 5 Abs. 1, bbis.
-§ 5 Abs. 1, bbis.
-§ 5 Abs. 1, c.
-§ 5 Abs. 1, c.
-§ 5 Abs. 1, e.
-§ 5 Abs. 1, f.
-§ 6 Abs. 1
-§ 6 Abs. 1, a.
-§ 6 Abs. 1, b.
-§ 6 Abs. 1, bbis
-§ 6 Abs. 1, c.
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 8 Abs. 1
-§ 8 Abs. 2
-Titel 3
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 2, a.
-§ 9 Abs. 2, f.
-§ 9 Abs. 2, g.
-§ 9 Abs. 2, h.
-§ 9 Abs. 2, h.
-§ 9 Abs. 3
-§ 9 Abs. 3, a.
-§ 9 Abs. 3, b.
-§ 9 Abs. 3, c.
-§ 9 Abs. 3, f.
-§ 9 Abs. 3, g.
-§ 9 Abs. 3, ibis
-§ 9 Abs. 3, j.
-§ 9 Abs. 3, l.
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 11 Abs. 1
-§ 12 Abs. 1
-§ 12 Abs. 1, a.
-§ 12 Abs. 1, b.
-§ 12 Abs. 1, c.
-§ 12 Abs. 1, c.
-
-Beschlussdatum
-13.03.2019
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-30.06.2022
-30.06.2022
-31.10.2022
-31.10.2022
-31.10.2022
-30.06.2022
-31.10.2022
-30.06.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-30.06.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-30.06.2022
-31.10.2022
-
-Inkrafttreten
-01.08.2019
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.08.2022
-01.08.2022
-01.02.2023
-01.02.2023
-01.02.2023
-01.08.2022
-01.02.2023
-01.08.2022
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.08.2022
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.08.2022
-01.02.2023
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
-G 2019-016
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2022-042
-G 2022-042
-G 2023-011
-G 2023-011
-G 2023-011
-G 2022-042
-G 2023-011
-G 2022-042
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2022-042
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2022-042
-G 2023-011
-
-10
-Element
-§ 12 Abs. 1, e.
-§ 12 Abs. 1, e.
-§ 12 Abs. 1, f.
-§ 12 Abs. 2
-§ 12 Abs. 3
-§ 12 Abs. 5
-§ 12 Abs. 6
-§ 12 Abs. 7
-§ 13 Abs. 1
-§ 13 Abs. 1bis
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 6
-§ 14 Abs. 3
-Titel 4
-§ 15 Abs. 1
-§ 16
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 16 Abs. 3
-§ 16 Abs. 3, a.
-§ 16 Abs. 3, b.
-§ 16 Abs. 3, c.
-§ 16 Abs. 3, d.
-§ 16 Abs. 3, h.
-§ 16 Abs. 3, i.
-§ 16 Abs. 4
-§ 16 Abs. 5
-§ 17
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 18 Abs. 3, a.
-§ 18 Abs. 3, b.
-§ 18 Abs. 3, c.
-§ 18 Abs. 3, d.
-§ 18 Abs. 3, e.
-§ 19
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 2, a.
-§ 19 Abs. 2, b.
-§ 19 Abs. 2, c.
-§ 19 Abs. 2, d.
-§ 19 Abs. 2, e.
-§ 20
-§ 20 Abs. 1
-§ 20 Abs. 2
-§ 20 Abs. 2, c.
-§ 20 Abs. 2, d.
-§ 20 Abs. 2, e.
-§ 21 Abs. 1
-§ 21 Abs. 1, a.
-§ 21 Abs. 1, b.
-§ 21 Abs. 1, c.
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 21 Abs. 4
-§ 21 Abs. 5
-§ 22
-§ 23
-
-Nr. 546
-Beschlussdatum
-30.06.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-
-Inkrafttreten
-01.08.2022
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-
-Fundstelle G
-G 2022-042
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-
-Nr. 546
-
-11
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-13.03.2019
-30.06.2022
-30.06.2022
-30.06.2022
-30.06.2022
-30.06.2022
-30.06.2022
-30.06.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-
-Inkrafttreten
-01.08.2019
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-
-Element
-Erlass
-§ 4 Abs. 1, abis.
-§ 4 Abs. 1, ater.
-§ 5 Abs. 1, bbis.
-§ 5 Abs. 1, c.
-§ 9 Abs. 2, h.
-§ 12 Abs. 1, c.
-§ 12 Abs. 1, e.
-Erlasstitel
-§ 1 Abs. 1
-§ 1 Abs. 2
-§2
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 2 Abs. 4
-§ 2 Abs. 5
-Titel 2
-§ 3 Abs. 1
-§4
-§ 5 Abs. 1
-§ 5 Abs. 1, a.
-§ 5 Abs. 1, b.
-§ 5 Abs. 1, bbis.
-§ 5 Abs. 1, c.
-§ 5 Abs. 1, e.
-§ 5 Abs. 1, f.
-§ 6 Abs. 1
-§ 6 Abs. 1, a.
-§ 6 Abs. 1, b.
-§ 6 Abs. 1, bbis
-§ 6 Abs. 1, c.
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 8 Abs. 1
-§ 8 Abs. 2
-Titel 3
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 2, a.
-§ 9 Abs. 2, f.
-§ 9 Abs. 2, g.
-§ 9 Abs. 2, h.
-§ 9 Abs. 3
-§ 9 Abs. 3, a.
-§ 9 Abs. 3, b.
-§ 9 Abs. 3, c.
-§ 9 Abs. 3, f.
-§ 9 Abs. 3, g.
-§ 9 Abs. 3, ibis
-§ 9 Abs. 3, j.
-§ 9 Abs. 3, l.
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 11 Abs. 1
-§ 12 Abs. 1
-§ 12 Abs. 1, a.
-§ 12 Abs. 1, b.
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
-G 2019-016
-G 2022-042
-G 2022-042
-G 2022-042
-G 2022-042
-G 2022-042
-G 2022-042
-G 2022-042
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-
-12
-Beschlussdatum
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-31.10.2022
-
-Nr. 546
-Inkrafttreten
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-
-Element
-§ 12 Abs. 1, c.
-§ 12 Abs. 1, e.
-§ 12 Abs. 1, f.
-§ 12 Abs. 2
-§ 12 Abs. 3
-§ 12 Abs. 5
-§ 12 Abs. 6
-§ 12 Abs. 7
-§ 13 Abs. 1
-§ 13 Abs. 1bis
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 6
-§ 14 Abs. 3
-Titel 4
-§ 15 Abs. 1
-§ 16
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 16 Abs. 3
-§ 16 Abs. 3, a.
-§ 16 Abs. 3, b.
-§ 16 Abs. 3, c.
-§ 16 Abs. 3, d.
-§ 16 Abs. 3, h.
-§ 16 Abs. 3, i.
-§ 16 Abs. 4
-§ 16 Abs. 5
-§ 17
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 18 Abs. 3, a.
-§ 18 Abs. 3, b.
-§ 18 Abs. 3, c.
-§ 18 Abs. 3, d.
-§ 18 Abs. 3, e.
-§ 19
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 2, a.
-§ 19 Abs. 2, b.
-§ 19 Abs. 2, c.
-§ 19 Abs. 2, d.
-§ 19 Abs. 2, e.
-§ 20
-§ 20 Abs. 1
-§ 20 Abs. 2
-§ 20 Abs. 2, c.
-§ 20 Abs. 2, d.
-§ 20 Abs. 2, e.
-§ 21 Abs. 1
-§ 21 Abs. 1, a.
-§ 21 Abs. 1, b.
-§ 21 Abs. 1, c.
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 21 Abs. 4
-§ 21 Abs. 5
-§ 22
-§ 23
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-
-Fundstelle G
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
-G 2023-011
+<sup>4</sup> Die Dekanin oder der Dekan ist von der Lehre zur Hälfte entlastet.
+
+###### § 8 Prodekaninnen und Prodekane
+
+<sup>1</sup> Die Fakultätsversammlung wählt auf Vorschlag der Dekanin oder des Dekans aus der Gruppe der Professorinnen und Professoren aufgrund einer Berufung jeweils eine Prodekanin oder einen Prodekan für jeden Fachbereich in der Regel für eine Amtszeit von zwei Jahren. Die Wiederwahl ist möglich.
+
+<sup>2</sup> Die Prodekaninnen und Prodekane können die Dekanin oder den Dekan im Falle einer Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten.
+
+<sup>3</sup> Den Prodekaninnen und Prodekanen obliegen insbesondere:
+
+- a. die Koordination der Tätigkeiten in Forschung, Lehre und Dienstleistung innerhalb des jeweiligen Fachbereichs,
+- b. die Entwicklung von Strukturplänen und Konzepten zur Profilbildung des jeweiligen Fachbereichs zuhanden der Dekanin oder des Dekans,
+- c. die Förderung von Kooperationen des jeweiligen Fachbereichs mit den anderen Fachbereichen der Fakultät sowie weiteren inner- und ausseruniversitären Institutionen und Organisationen,
+- d. weitere von der Dekanin oder dem Dekan zugewiesene Aufgaben.
+
+###### § 9 Fakultätsmanagerin oder Fakultätsmanager
+
+<sup>1</sup> Die Fakultätsmanagerin oder der Fakultätsmanager berät und unterstützt die Dekanin oder den Dekan in allen operativen und strategischen Angelegenheiten. Sie oder er ist der Dekanin oder dem Dekan direkt unterstellt.
+
+<sup>2</sup> Der Fakultätsmanagerin oder dem Fakultätsmanager obliegen insbesondere:
+
+- a. die Leitung der technischen und administrativen Dienste der Fakultät,
+- b. die Vorbereitung der Sitzungen der Fakultätsleitung und der Fakultätsversammlung,
+- c. die Vorbereitung des Budgets, der Jahresrechnung und der Leistungsvereinbarung sowie die fakultäre Bedarfsplanung zuhanden der Dekanin oder des Dekans,
+- d. die Mitwirkung beim Qualitätsmanagement der Fakultät,
+- e. weitere von der Dekanin oder dem Dekan übertragene Aufgaben.
+
+###### § 10 Leiterin oder Leiter des Studiendekanats
+
+<sup>1</sup> Die Leiterin oder der Leiter des Studiendekanats stellt die Koordination und die Administration der Lehre der Fakultät sicher. Sie oder er ist der Dekanin oder dem Dekan direkt unterstellt.
+
+<sup>2</sup> Der Leiterin oder dem Leiter des Studiendekanats obliegen insbesondere:
+
+- a. die Planung des Angebots der Lehrveranstaltungen sowie der Prüfungssessionen auf der Basis der relevanten Studien- und Prüfungsordnungen und weiterer Reglemente,
+- b. die Leitung der Studien- und Prüfungsadministration,
+- c. die Mitwirkung beim Qualitätsmanagement der Fakultät,
+- d. weitere von der Dekanin oder dem Dekan übertragene Aufgaben.
+
+###### § 11 Fakultätsleitung
+
+<sup>1</sup> Die Fakultätsleitung setzt sich gemäss § 23 des Universitätsstatuts[^9] aus den folgenden Leitungspersonen zusammen:
+
+- a.. der Dekanin oder dem Dekan,
+- b. den Prodekaninnen und Prodekanen
+- c. der Fakultätsmanagerin oder dem Fakultätsmanager,
+- d. der Leiterin oder dem Leiter des Studiendekanats.
+
+<sup>2</sup> Die Fakultätsleitung:
+
+- a. unterstützt die Dekanin oder den Dekan in der strategischen Planung und operativen Leitung der Fakultät,
+- b. erarbeitet Entscheidungsgrundlagen zuhanden der Dekanin oder des Dekans,
+- c. unterstützt und berät den Dekan bei der Vorbereitung der Geschäfte der Fakultätsversammlung,
+- d. erfüllt weitere Aufgaben.
+
+<sup>3</sup> Die Dekanin oder der Dekan kann zu den Sitzungen der Fakultätsleitung Delegierte und weitere Personen in beratender Funktion beiziehen.
+
+# 4 Weitere Organe der Fakultät
+
+###### § 12 Delegierte
+
+<sup>1</sup> Die Fakultätsleitung und das Dekanat werden bei der Erfüllung ihrer Aufgaben und der Weiterentwicklung der Fakultätsstrategie von Delegierten unterstützt.
+
+<sup>2</sup> Die Dekanin oder der Dekan ernennt die Delegierten und bezeichnet deren Aufgaben. Die Amtszeit der Delegierten beträgt in der Regel vier Jahre.
+
+<sup>3</sup> Die Delegierten arbeiten in ihren Aufgabenbereichen mit der Dekanatsverwaltung zusammen. Bei Meinungsverschiedenheiten entscheidet die Dekanin oder der Dekan.
+
+###### § 13 Kommissionen
+
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben kann die Fakultät ständige oder nichtständige Kommissionen errichten.
+
+<sup>2</sup> Die Mitglieder der Kommissionen werden durch die Fakultätsversammlung gewählt. Die Amtszeit der Mitglieder von ständigen Kommissionen der Fakultät beträgt in der Regel vier Jahre. Die Wiederwahl ist möglich.
+
+<sup>3</sup> Die Kommissionen organisieren sich selbst und können in ihren Aufgabenbereichen Richtlinien erlassen.
+
+###### § 14 Fachbereiche
+
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben gliedert sich die Fakultät in drei Fachbereiche:
+
+- a. Gesundheitswissenschaften und Gesundheitspolitik,
+- b. Medizin und Medizinische Wissenschaften,
+- c. Rehabilitations- und Funktionsfähigkeitswissenschaften.
+
+<sup>2</sup> Die Fachbereiche setzen sich aus den Professuren und weiteren Personen der entsprechenden Gebiete zusammen. Eine Zuordnung zu mehreren Fachbereichen ist möglich. Die Fachbereiche organisieren sich selbst und werden durch die jeweilige Prodekanin oder den jeweiligen Prodekan geleitet.
+
+###### § 15 Institute, Zentren, Akademien und weitere Organisationseinheiten
+
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben kann die Fakultät Institute, Zentren, Akademien oder weitere Organisationseinheiten errichten.
+
+# 5 Schlussbestimmungen
+
+###### § 16 Wegleitungen
+
+<sup>1</sup> Die Fakultätsversammlung kann zur Ausführung dieses Reglements eine Wegleitung erlassen.
+
+G 2024-035
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 26.06.2024 | 01.08.2024 | Erstfassung | G 2024-035 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 26.06.2024 | 01.08.2024 | Erlass | Erstfassung | G 2024-035 |
+
+[^1]: SRL Nr. 539c
+[^2]: SRL Nr. 539
+[^3]: SRL Nr. 539c
+[^4]: SRL Nr. 539c
+[^5]: SRL Nr. 539c
+[^6]: SRL Nr. 539c
+[^7]: SRL Nr. 539c
+[^8]: SRL Nr. 539c
+[^9]: SRL Nr. 539c
