@@ -4,8 +4,8 @@ sr: "742.140.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/108"
 title: "Bundesbeschluss vom 21. Juni 2013 über den Ausbauschritt 2025 der Eisenbahninfrastruktur"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/108/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2015-108-20160101-de-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/108/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2015-108-20240801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Bundesbeschluss<br>über den Ausbauschritt 2025<br>der Eisenbahninfrastruktur
 
-vom 21. Juni 2013 (Stand am 1. Januar 2016)
+vom 21. Juni 2013 (Stand am 1. August 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 48*c* Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 18. Januar 2012[^2],
+gestützt auf Artikel 48*c* Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 18. Januar 2012[^2],
 
 beschliesst:
 
@@ -33,7 +33,7 @@ Dieser umfasst folgende Massnahmen:
 - b. Knoten Genf: Kapazitätsausbau;
 - c. Lausanne-Bern: Beschleunigungsmassnahmen;
 - d. Ligerz–Twann: Kapazitätsausbau;
-- e. Basel Ost (1. Etappe), Ergolztal: Kapazitätsausbau; Pratteln: Entflechtung;
+- e.[^3] Basel Ost (1. Etappe), Ergolztal: Kapazitätsausbau; Pratteln: Fortsetzung der Planung für die Entflechtung;
 - f. Knoten Bern: Kapazitätsausbau;
 - g. Gümligen-Münsingen: Kapazitätsausbau;
 - h. Bern–Luzern: Leistungssteigerung;
@@ -68,13 +68,14 @@ Die Massnahmen sind bis 31. Dezember 2025 abzuschliessen. Der Bundesrat kann den
 
 <sup>1</sup> Dieser Beschluss untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Dieser Beschluss wird gleichzeitig mit dem Bundesgesetz vom 21. Juni 2013[^3] über die Finanzierung und den Ausbau der Eisenbahninfrastruktur im Bundesblatt veröffentlicht.
+<sup>2</sup> Dieser Beschluss wird gleichzeitig mit dem Bundesgesetz vom 21. Juni 2013[^4] über die Finanzierung und den Ausbau der Eisenbahninfrastruktur im Bundesblatt veröffentlicht.
 
 <sup>3</sup> Dieser Beschluss tritt gleichzeitig mit dem Bundesgesetz vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur in Kraft.
 
-Datum des Inkrafttretens: 1. Januar 2016 in Kraft.[^4]
+Datum des Inkrafttretens: 1. Januar 2016 in Kraft.[^5]
 
 [^1]: SR 742.101
 [^2]: BBl 2012 1577
-[^3]: AS 2015 651
-[^4]: BRB vom 2. Juni 2014 (BBl 2014 4113)
+[^3]: Fassung gemäss Ziff. I 1 des BB vom 15. März 2024, in Kraft seit 1. Aug. 2024 (AS 2024 338; BBl 2023 2061).
+[^4]: AS 2015 651
+[^5]: BRB vom 2. Juni 2014 (BBl 2014 4113)
