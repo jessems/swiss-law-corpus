@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241397/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/245474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "pdf"
 ---
 
 Nr. 800a
 Spitalgesetz
-vom 11. September 2006 (Stand 1. Juli 2024)
+vom 11. September 2006 (Stand 1. August 2024)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 27. September 20051,
@@ -382,7 +382,7 @@ gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher. *
 
 2
 
-Die Luzerner Kantonsspital AG bietet Leistungen der Akut- und der Rehabilitationsmedizin mit Spitalbetrieben in Luzern, Montana, Sursee und Wolhusen an, die Luzerner
+Die Luzerner Kantonsspital AG bietet Leistungen der Akut- und der Rehabilitationsmedizin mit Spitalbetrieben in Luzern, Sursee und Wolhusen an, die Luzerner
 Psychiatrie AG Leistungen der Psychiatrie mit Spitalbetrieben in Luzern, Kriens und
 St. Urban (Gemeinde Pfaffnau). *
 3
@@ -873,6 +873,7 @@ Titel 2.3
 §8
 § 8 Abs. 1
 § 8 Abs. 2
+§ 8 Abs. 2
 § 8 Abs. 3
 § 8a
 §9
@@ -895,7 +896,6 @@ Titel 3.2.1
 § 13 Abs. 1, h.
 § 13 Abs. 1, i.
 § 13 Abs. 1, j.
-§ 13 Abs. 1, k.
 § 13 Abs. 1, k.
 
 Beschlussdatum
@@ -935,6 +935,7 @@ Beschlussdatum
 27.01.2020
 27.01.2020
 27.01.2020
+06.05.2024
 27.01.2020
 27.01.2020
 12.09.2011
@@ -958,7 +959,6 @@ Beschlussdatum
 27.01.2020
 12.09.2011
 12.09.2011
-27.01.2020
 
 Inkrafttreten
 01.07.2007
@@ -997,6 +997,7 @@ Inkrafttreten
 01.06.2020
 01.06.2020
 01.06.2020
+01.08.2024
 01.06.2020
 01.06.2020
 01.01.2012
@@ -1020,7 +1021,6 @@ Inkrafttreten
 01.06.2020
 01.01.2012
 01.01.2012
-01.06.2020
 
 Änderung
 Erstfassung
@@ -1059,6 +1059,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1082,7 +1083,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-geändert
 
 Fundstelle G
 K 2006 2129 | G 2007 95
@@ -1121,6 +1121,7 @@ G 2011 290
 G 2020-032
 G 2020-032
 G 2020-032
+G 2024-051
 G 2020-032
 G 2020-032
 G 2011 290
@@ -1144,10 +1145,10 @@ G 2020-032
 G 2020-032
 G 2011 290
 G 2011 290
-G 2020-032
 
 16
 Element
+§ 13 Abs. 1, k.
 § 14
 § 14 Abs. 3
 § 15
@@ -1211,6 +1212,7 @@ Titel 3.8
 
 Nr. 800a
 Beschlussdatum
+27.01.2020
 12.09.2011
 27.01.2020
 27.01.2020
@@ -1273,6 +1275,7 @@ Beschlussdatum
 27.01.2020
 
 Inkrafttreten
+01.06.2020
 01.01.2012
 01.06.2020
 01.06.2020
@@ -1336,6 +1339,7 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1397,6 +1401,7 @@ aufgehoben
 geändert
 
 Fundstelle G
+G 2020-032
 G 2011 290
 G 2020-032
 G 2020-032
@@ -1835,6 +1840,7 @@ Beschlussdatum
 27.01.2020
 10.05.2021
 18.03.2024
+06.05.2024
 
 Nr. 800a
 Inkrafttreten
@@ -1898,6 +1904,7 @@ Inkrafttreten
 01.06.2020
 01.09.2021
 01.07.2024
+01.08.2024
 
 Element
 § 7 Abs. 4
@@ -1960,6 +1967,7 @@ Titel 3.8
 § 39 Abs. 1
 § 6g Abs. 1
 § 4a Abs. 2bis
+§ 8 Abs. 2
 
 Änderung
 aufgehoben
@@ -2022,6 +2030,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2020-032
@@ -2084,3 +2093,4 @@ G 2020-032
 G 2020-032
 G 2021-054
 G 2024-026
+G 2024-051
