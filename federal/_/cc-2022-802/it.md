@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/802"
 title: "Ordinanza del DATEC del 24 novembre 2022 sulle categorie speciali di aeromobili (OACS)"
 short: "OACS"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/802/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-802-20230101-it-xml-4.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/802/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2022-802-20240801-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza del DATEC<br>sulle categorie speciali di aeromobili
 
 (OACS)
 
-del 24 novembre 2022 (Stato 1° gennaio 2023)
+del 24 novembre 2022 (Stato 1° agosto 2024)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
-visti gli articoli 4 capoverso 1 e 57 capoversi 1 e 2 della legge federale del 21 dicembre 1948[^1] sulla navigazione aerea (LNA);<br>visti gli articoli 2*a* capoverso 3, 21, 24 capoverso 1 e 125 capoverso 2 dell’ordinanza del 14 novembre 1973[^2] sulla navigazione aerea;<br>in esecuzione del regolamento (UE) 2018/1139[^3], del regolamento di esecuzione (UE) n. 923/2012[^4], del regolamento delegato (UE) 2019/945[^5] e del regolamento di esecuzione (UE) 2019/947[^6],
+c visti gli articoli 4 capoverso 1 e 57 capoversi 1 e 2 della legge federale del 21 dicembre 1948[^1] sulla navigazione aerea (LNA);<br>visti gli articoli 2*a* capoverso 3, 21, 24 capoverso 1 e 125 capoverso 2 dell’ordinanza del 14 novembre 1973[^2] sulla navigazione aerea;<br>in esecuzione del regolamento (UE) 2018/1139[^3], del regolamento di esecuzione (UE) n. 923/2012[^4], del regolamento delegato (UE) 2019/945[^5], del regolamento di esecuzione (UE) 2019/947[^6] e del regolamento di esecuzione (UE) 2021/664[^7],[^8]
 
 ordina:
 
@@ -58,7 +58,7 @@ I voli commerciali con aeromobili menzionati all’articolo 1 non necessitano de
 
 ###### Art. 6 Rinvio alle norme SERA
 
-Alle disposizioni dell’allegato al regolamento di esecuzione (UE) n. 923/2012 si farà riferimento con la sigla «SERA»[^7] e il numero corrispondente.
+Alle disposizioni dell’allegato al regolamento di esecuzione (UE) n. 923/2012 si farà riferimento con la sigla «SERA»[^9] e il numero corrispondente.
 
 # Capitolo 2: Aeromobili con occupanti di categorie speciali di aeromobili
 
@@ -89,10 +89,10 @@ Sono considerati alianti da pendio:
 
 Il titolare di una licenza estera per l’esercizio a fini commerciali nel proprio Stato di rilascio può chiedere all’organo designato dall’UFAC il riconoscimento della propria licenza per lo svolgimento di voli d’istruzione e di voli biposto commerciali in Svizzera, a condizione che siano ammessi dai seguenti accordi:
 
-- a. Accordo del 21 giugno 1999[^8] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC), allegato 3;
-- b. Convenzione del 4 gennaio 1960[^9] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS), allegato K.
+- a. Accordo del 21 giugno 1999[^10] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC), allegato 3;
+- b. Convenzione del 4 gennaio 1960[^11] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS), allegato K.
 
-<sup>3</sup> I prestatori di servizi con licenza di uno Stato contraente secondo l’ALC o la Convenzione AELS per lo svolgimento dell’attività commerciale «istruzione e svolgimento di voli commerciali con alianti da pendio con passeggero» si annunciano presso l’autorità competente secondo la legge federale del 14 dicembre 2012[^10] sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate.
+<sup>3</sup> I prestatori di servizi con licenza di uno Stato contraente secondo l’ALC o la Convenzione AELS per lo svolgimento dell’attività commerciale «istruzione e svolgimento di voli commerciali con alianti da pendio con passeggero» si annunciano presso l’autorità competente secondo la legge federale del 14 dicembre 2012[^12] sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate.
 
 ###### Art. 10 Obbligo di recare con sé la licenza
 
@@ -110,7 +110,7 @@ Durante i voli con alianti da pendio i titolari devono recare con sé la licenza
 
 <sup>5</sup> Per rimorchiare alianti da pendio per mezzo di verricelli, veicoli o battelli a un’altezza di oltre 150 m sopra il suolo occorre un’autorizzazione dell’UFAC.
 
-<sup>6</sup> Per il resto sono applicabili le disposizioni relative agli alianti che figurano nel regolamento (UE) n. 923/2012 e nell’ordinanza del DATEC del 20 maggio 2015[^11] concernente le norme di circolazione per aeromobili; fanno eccezione le disposizioni che stabiliscono le quote minime di volo.
+<sup>6</sup> Per il resto sono applicabili le disposizioni relative agli alianti che figurano nel regolamento (UE) n. 923/2012 e nell’ordinanza del DATEC del 20 maggio 2015[^13] concernente le norme di circolazione per aeromobili; fanno eccezione le disposizioni che stabiliscono le quote minime di volo.
 
 ###### Art. 12 Restrizioni di volo
 
@@ -141,7 +141,7 @@ Se la sicurezza è garantita, possono essere autorizzate eccezioni alle restrizi
 
 ###### Art. 14 Disposizioni speciali per alianti da pendio a propulsione elettrica
 
-<sup>1</sup> Gli alianti da pendio a propulsione elettrica devono soddisfare le esigenze di navigabilità del Luftfahrt-Bundesamt tedesco (LBA) per velivoli ultraleggeri pilotati mediante lo spostamento del centro di gravità che si prestano al decollo a piedi o trike, nella versione del 17 marzo 2005[^12] o in una versione precedente in vigore al momento dell’omologazione.
+<sup>1</sup> Gli alianti da pendio a propulsione elettrica devono soddisfare le esigenze di navigabilità del Luftfahrt-Bundesamt tedesco (LBA) per velivoli ultraleggeri pilotati mediante lo spostamento del centro di gravità che si prestano al decollo a piedi o trike, nella versione del 17 marzo 2005[^14] o in una versione precedente in vigore al momento dell’omologazione.
 
 <sup>2</sup> Gli alianti da pendio a propulsione elettrica possono decollare o atterrare soltanto su un campo d’aviazione.
 
@@ -297,14 +297,42 @@ La direzione dell’aerodromo può definire una zona geografica ridotta, adattat
   - 3. nel caso delle zone militari: il Comando Operazioni, Centro di monitoraggio della situazione dell’esercito,
   - 4. nel caso degli impianti di distribuzione (all’aperto) e delle sottostazioni del livello di rete 2 di approvvigionamento elettrico: i gestori competenti,
   - 5. nel caso della stazione di compressione di Ruswil e della stazione di misurazione di Wallbach: i gestori competenti,
-  - 6. nel caso delle centrali nucleari e del deposito intermedio di Würenlingen: i titolari della licenza di costruzione o d’esercizio secondo la legge federale del 21 marzo 2003[^13] sull’energia nucleare;
-
+  - 6. nel caso delle centrali nucleari e del deposito intermedio di Würenlingen: i titolari della licenza di costruzione o d’esercizio secondo la legge federale del 21 marzo 2003[^15] sull’energia nucleare;
 - b.
   alle restrizioni previste all’articolo 28:
   - 1. a una distanza inferiore a 5 km o in una zona geografica ridotta attorno a un aerodromo: la direzione dell’aerodromo negli aerodromi senza servizi di controllo del traffico aereo; l’organo di controllo del traffico aereo, d’intesa con la direzione dell’aerodromo, negli aerodromi con servizi di controllo del traffico aereo,
   - 2. in una CTR attiva: l’organo di controllo del traffico aereo.
 
 <sup>2</sup> Le eccezioni alle restrizioni previste agli articoli 27 lettera a e 28 possono essere autorizzate solamente se la sicurezza aerea è garantita.
+
+## Sezione 3a:[^16] Spazi aerei U-space
+
+###### Art. 29a Designazione degli spazi aerei U-space
+
+L’UFAC può designare spazi aerei U-space ai sensi del regolamento di esecuzione (UE) 2021/664 mediante una procedura di modifica della struttura dello spazio aereo.
+
+###### Art. 29b Condizioni preliminari per le attività
+
+L’UFAC autorizza il fornitore di servizi U-space certificato ad avviare le proprie attività se soddisfa le condizioni seguenti:
+
+- a. raggiunge i livelli di prestazioni di ogni spazio aereo U-space specifico in cui opera;
+- b. è in grado di scambiare i dati e le informazioni pertinenti con gli altri fornitori di servizi U‑space.
+
+###### Art. 29c Scambio di dati e interoperabilità dei sistemi
+
+Ogni fornitore di servizi U-space è tenuto a contribuire allo scambio di dati e all’interoperabilità dei sistemi.
+
+###### Art. 29d Accordo tra fornitori di servizi U-space
+
+<sup>1</sup> Se più fornitori di servizi U-space operano nello stesso spazio aereo U-space, essi si accordano in merito alle modalità riguardanti i servizi U‑space da fornire, nel rispetto delle prescrizioni nazionali e del regolamento di esecuzione (UE) 2021/664.
+
+<sup>2</sup> L’UFAC è invitato a partecipare alle trattative. Se i fornitori di servizi U-space non trovano un’intesa entro tre mesi, dopo averli consultati l’UFAC offre loro consulenza.
+
+###### Art. 29e Servizi comuni di informazione
+
+<sup>1</sup> L’UFAC mette a disposizione i dati di cui all’articolo 5 paragrafo 1 del regolamento di esecuzione (UE) 2021/664 nell’ambito dei servizi comuni di informazione relativi a ogni spazio aereo U‑space.
+
+<sup>2</sup> Skyguide mette a disposizione i dati operativi e i dati relativi alle restrizioni dinamiche dello spazio aereo U‑space e fornisce i servizi legati allo spazio aereo U‑space elencati al punto ATS.OR.127 dell’allegato IV al regolamento di esecuzione (UE) 2017/373[^17].
 
 ## Sezione 4: Aeromodelli
 
@@ -365,7 +393,11 @@ Possono autorizzare eccezioni:
 
 ###### Art. 34 Diritto cantonale
 
-In vista di ridurre l’impatto ambientale e i rischi cui sono esposti persone e beni a terra, i Cantoni possono emanare, in virtù dell’articolo 51 capoverso 3 LNA, prescrizioni applicabili agli aeromobili senza occupanti, di peso inferiore a 25 kg.
+<sup>1</sup> In vista di ridurre l’impatto ambientale e i rischi cui sono esposti persone e beni a terra, i Cantoni possono emanare, in virtù dell’articolo 51 capoverso 3 LNA, prescrizioni applicabili agli aeromobili senza occupanti, di peso inferiore a 25 kg.
+
+<sup>2</sup> I Cantoni comunicano all’UFAC i dati relativi a dette prescrizioni nel formato di cui all’articolo 15 paragrafo 3 del regolamento di esecuzione (UE) 2019/947.[^18]
+
+<sup>3</sup> L’UFAC pubblica i dati.[^19]
 
 ###### Art. 35 Assicurazione responsabilità civile
 
@@ -381,9 +413,14 @@ Tale copertura assicurativa non è necessaria per:
 
 <sup>3</sup> Nell’utilizzare tali apparecchi, l’esercente di aeromobili deve recare con sé l’attestato dell’assicurazione responsabilità civile.
 
-###### Art. 36 Autorità competente
+<sup>4</sup> La Confederazione, i Cantoni e i Comuni non sono tenuti a sottoscrivere un’assicurazione responsabilità civile.[^20]
 
-L’UFAC è competente per l’adempimento dei compiti secondo l’articolo 18 del regolamento di esecuzione (UE) 2019/947.
+###### Art. 36[^21] Autorità competente
+
+L’UFAC è competente per l’adempimento dei compiti secondo:
+
+- a. l’articolo 18 del regolamento di esecuzione (UE) 2019/947;
+- b. l’articolo 18 del regolamento di esecuzione (UE) 2021/664.
 
 ###### Art. 37 Compiti di soggetti qualificati
 
@@ -394,6 +431,7 @@ L’UFAC può delegare in particolare i seguenti compiti ai soggetti qualificati
 - a. esame delle richieste per l’ottenimento di un’autorizzazione operativa conformemente all’articolo 5 in combinato disposto con l’articolo 11 del regolamento di esecuzione (UE) 2019/947;
 - b. rilascio e modifica delle autorizzazioni operative conformemente all’articolo 12 del regolamento di esecuzione (UE) 2019/947;
 - c. esercizio della sorveglianza sugli operatori conformemente all’articolo 18 lettera h punto i del regolamento di esecuzione (UE) 2019/947;
+- d.[^22] organizzazione e offerta di addestramenti ed esami per il certificato di competenza di pilota remoto conformemente alla parte A, punto UAS.OPEN.030(2) dell’allegato al regolamento di esecuzione (UE) 2019/947 e per il certificato di conoscenza teorica e l’accreditamento che attesti il completamento dell’addestramento pratico conformemente all’appendice 1 dell’allegato al regolamento di esecuzione (UE) 2019/947.
 
 <sup>2</sup> I soggetti qualificati sottostanno alla vigilanza dell’UFAC.
 
@@ -409,16 +447,27 @@ La domanda comprende i seguenti documenti:
 - b. descrizione dei processi interni rilevanti (compresa la gestione della sicurezza);
 - c. estratto del registro di commercio.
 
+<sup>2bis</sup> Il soggetto qualificato che intende operare nel settore dell’addestramento conformemente all’articolo 37 capoverso 1 lettera d deve presentare, oltre ai documenti di cui al capoverso 2, un programma di addestramento.[^23]
+
 <sup>3</sup> L’UFAC esamina i documenti presentati; accredita il soggetto qualificato caso per caso mediante decisione, in cui specifica le relative competenze e la durata di validità dell’accreditamento.
 
-###### Art. 39 Condizioni per l’accreditamento di un soggetto qualificato
+###### Art. 39[^24] Condizioni per l’accreditamento di un soggetto qualificato
+
+<sup>1</sup>
 
 L’UFAC accredita i soggetti qualificati per la valutazione delle autorizzazioni operative sulla base dei seguenti criteri:
 
 - a. il soggetto qualificato deve possedere le competenze necessarie per valutare le domande di autorizzazione operativa e deve disporre di personale adeguatamente formato per adempiere correttamente i compiti;
-- b. il soggetto qualificato, il suo direttore e il personale responsabile devono garantire una valutazione indipendente conformemente al punto 1 dell’allegato VI del regolamento (UE) 2018/1139 ed esaminare le domande con la massima diligenza possibile;
-- c. il soggetto qualificato dispone di un processo che permette di seguire gli sviluppi sul piano internazionale delle basi di valutazione delle domande secondo la metodologia SORA[^14];
+- b. il soggetto qualificato, il suo direttore e il personale responsabile devono garantire una valutazione indipendente conformemente al punto 1 dell’allegato VI al regolamento (UE) 2018/1139 ed esaminare le domande con la massima diligenza possibile;
+- c. il soggetto qualificato dispone di un processo che permette di seguire gli sviluppi sul piano internazionale delle basi di valutazione delle domande secondo la metodologia SORA[^25];
 - d. il soggetto qualificato ha sottoscritto un’assicurazione responsabilità civile destinata a coprire eventuali sinistri.
+
+<sup>2</sup>
+
+L’UFAC accredita i soggetti qualificati per l’offerta di addestramenti sulla base dei seguenti criteri:
+
+- a. il soggetto qualificato deve disporre di personale debitamente qualificato per poter proporre addestramenti ai piloti remoti per il tipo di addestramento in questione;
+- b. il programma di addestramento soddisfa i requisiti di cui al regolamento di esecuzione (UE) 2019/947.
 
 ###### Art. 40 Obblighi del soggetto qualificato
 
@@ -429,7 +478,8 @@ A seconda del settore di compiti, il soggetto qualificato deve:
 - c. coinvolgere l’AESA, le autorità cantonali o altri servizi rilevanti per l’esercizio;
 - d. garantire il coordinamento con l’UFAC;
 - e. trattare le informazioni e i dati elaborati con la diligenza richiesta dalla protezione dei dati e garantire che i documenti del richiedente non siano divulgati senza il suo consenso;
-- f. garantire la parità di trattamento dei richiedenti e offrire la propria attività di esame in tutta la Svizzera a tariffe unitarie.
+- f. garantire la parità di trattamento dei richiedenti e offrire la propria attività di esame in tutta la Svizzera a tariffe unitarie;
+- g.[^26] rilasciare i certificati e gli accreditamenti quando propone addestramenti.
 
 # Capitolo 4: Disposizioni penali
 
@@ -443,7 +493,7 @@ A seconda del settore di compiti, il soggetto qualificato deve:
 
 ###### Art. 42 Abrogazione di un altro atto normativo
 
-L’ordinanza del DATEC del 24 novembre 1994[^15] sulle categorie speciali di aeromobili è abrogata.
+L’ordinanza del DATEC del 24 novembre 1994[^27] sulle categorie speciali di aeromobili è abrogata.
 
 ###### Art. 43 Disposizioni transitorie della modifica del 24 novembre 2022
 
@@ -491,15 +541,27 @@ Allegato
 [^1]: RS 748.0
 [^2]: RS 748.01
 [^3]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
-[^4]: Regolamento di esecuzione (UE) n. 923/2012 della Commissione, del 26 settembre 2012, che stabilisce regole dell’aria comuni e disposizioni operative concernenti servizi e procedure della navigazione aerea e che modifica il regolamento di esecuzione (UE) n. 1035/2011 e i regolamenti (CE) n. 1265/2007, (CE) n. 1794/2006, (CE) n. 730/2006, (CE) n. 1033/2006 e (UE) n. 255/2010, nella versione vincolante per la Svizzera conformemente al numero 5 dell’allegato all’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
-[^5]: Regolamento delegato (UE) 2019/945 della Commissione, del 12 marzo 2019, relativo ai sistemi aeromobili senza equipaggio e agli operatori di paesi terzi di sistemi aeromobili senza equipaggio, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
-[^6]: Regolamento di esecuzione (UE) 2019/947 della Commissione, del 24 maggio 2019, relativo a norme e procedure per l’esercizio di aeromobili senza equipaggio, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
-[^7]: SERA = Standardised European Rules of the Air (norme europee standardizzate sullo spazio aereo).
-[^8]: RS 0.142.112.681
-[^9]: RS 0.632.31
-[^10]: RS 935.01
-[^11]: RS 748.121.11
-[^12]: Le esigenze di navigabilità sono ottenibili, contro pagamento, presso il Luftfahrt-Bundesamt tedesco o l’editore da esso incaricato, sul sito www.lba.de > LBA/Aussenstellen > Gesetze und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
-[^13]: RS 732.1
-[^14]: Executive Director Decision 2019/021/R of 9 October 2019 issuing Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) No 2019/947, modificata da ultimo da Executive Director Decision 2020/022/R of 15 December 2020 issuing the following: Amendment 1 to the Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) 2019/947 and to the Annex (Part-UAS) thereto «AMC and GM to Commission Implementing Regulation (EU) 2019/947 – Issue 1, Amendment 1», «AMC and GM to Part‑UAS – Issue 1, Amendment 1» ED Decision 2020/022/R, in particolare AMC1 Article 11 Rules for conducting an operational risk assessment.
-[^15]: [RU 1994 3076; 2009 5399; 2011 1155 n. I 8; 2014 2315; 2015 1643 all. 2, 2193; 2016 2999; 2017 3737, 5067 n. III; 2018 3847 n. II]
+[^4]: Regolamento di esecuzione (UE) n. 923/2012 della Commissione, del 26 settembre 2012, che stabilisce regole dell’aria comuni e disposizioni operative concernenti servizi e procedure della navigazione aerea e che modifica il regolamento di esecuzione (UE) n. 1035/2011 e i regolamenti (CE) n. 1265/2007, (CE) n. 1794/2006, (CE) n. 730/2006, (CE) n. 1033/2006 e (UE) n. 255/2010, nella versione vincolante per la Svizzera conformemente al numero 5 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^5]: Regolamento delegato (UE) 2019/945 della Commissione, del 12 marzo 2019, relativo ai sistemi aeromobili senza equipaggio e agli operatori di paesi terzi di sistemi aeromobili senza equipaggio, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^6]: Regolamento di esecuzione (UE) 2019/947 della Commissione, del 24 maggio 2019, relativo a norme e procedure per l’esercizio di aeromobili senza equipaggio, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^7]: Regolamento di esecuzione (UE) 2021/664 della Commissione, del 22 aprile 2021, relativo a un quadro normativo per lo U‑space, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^8]: Nuovo testo giusta il n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^9]: SERA = Standardised European Rules of the Air (norme europee standardizzate sullo spazio aereo).
+[^10]: RS 0.142.112.681
+[^11]: RS 0.632.31
+[^12]: RS 935.01
+[^13]: RS 748.121.11
+[^14]: Le esigenze di navigabilità sono ottenibili, contro pagamento, presso il Luftfahrt-Bundesamt tedesco o l’editore da esso incaricato, sul sito www.lba.de > LBA/Aussenstellen > Gesetze und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
+[^15]: RS 732.1
+[^16]: Introdotta dal n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^17]: Regolamento di esecuzione (UE) 2017/373 della Commissione, del 1° marzo 2017, che stabilisce i requisiti comuni per i fornitori di servizi di gestione del traffico aereo e di navigazione aerea e di altre funzioni della rete di gestione del traffico aereo e per la loro sorveglianza, che abroga il regolamento (CE) n. 482/2008 e i regolamenti di esecuzione (UE) n. 1034/2011, (UE) n. 1035/2011 e (UE) 2016/1377 e che modifica il regolamento (UE) n. 677/2011.
+[^18]: Introdotto dal n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^19]: Introdotto dal n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^20]: Introdotto dal n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^21]: Nuovo testo giusta il n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^22]: Introdotta dal n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^23]: Introdotto dal n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^24]: Nuovo testo giusta il n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^25]: Acceptable Means of Compliance and Guidance Material to Commission Implementing Regulation (EU) No 2019/947.
+[^26]: Introdotta dal n. I dell’O del DATEC del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 298).
+[^27]: [RU 1994 3076; 2009 5399; 2011 1155 n. I 8; 2014 2315; 2015 1643 all. 2, 2193; 2016 2999; 2017 3737, 5067 n. III; 2018 3847 n. II]
