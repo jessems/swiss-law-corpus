@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645.31"
 title: "Verordnung über den Schulsozialdienst auf der Sekundarstufe I und II"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/645.31/versions/3748/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/645.31/versions/3871/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1983"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Schulsozialdienst auf der Sekundarstufe I und II
 
-Vom 16.03.2004 (Stand 01.01.2022)
+Vom 16.03.2004 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -36,7 +36,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Der Schulsozialdienst kann von Kindern und Jugendlichen auch ohne Voranmeldung in Anspruch genommen werden.
 
-<sup>2</sup> Der Schulrat, die Schulleitung und die Lehrer und Lehrerinnen können minderjährige Schüler und Schülerinnen zu einem Erstgespräch zuweisen. \*
+<sup>2</sup> Die Schulleitung und die Lehrer und Lehrerinnen können minderjährige Schüler und Schülerinnen zu einem Erstgespräch zuweisen. \*
 
 <sup>3</sup> Eine weiterführende Beratung bedarf der Zustimmung der Schülerin oder des Schülers.
 
@@ -215,6 +215,7 @@ GS 35.0051
 | 08.05.2018 | 01.08.2018 | § 7b Abs. 1, Bst. d. | geändert | GS 2018.032 |
 | 08.05.2018 | 01.08.2018 | § 8a | aufgehoben | GS 2018.032 |
 | 14.12.2021 | 01.01.2022 | § 5 Abs. 6 | geändert | GS 2021.118 |
+| 19.12.2023 | 01.08.2024 | § 2 Abs. 2 | geändert | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -222,6 +223,7 @@ GS 35.0051
 |---|---|---|---|---|
 | Erlass | 16.03.2004 | 01.04.2004 | Erstfassung | GS 35.0051 |
 | § 2 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
+| § 2 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 3 Abs. 3 | 05.05.2015 | 01.08.2015 | geändert | GS 2015.032 |
 | § 3 Abs. 3<sup>bis</sup> | 05.05.2015 | 01.08.2015 | eingefügt | GS 2015.032 |
 | § 3 Abs. 4 | 18.10.2011 | 01.01.2012 | geändert | GS 37.647 |
