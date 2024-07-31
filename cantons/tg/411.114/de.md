@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237283/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Rechtsstellung der Lehrpersonen an
 den Volksschulen * (RSV VS)
-vom 25. Januar 2005 (Stand 1. Januar 2024)
+vom 25. Januar 2005 (Stand 1. August 2024)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -673,10 +673,8 @@ demselben ausserkantonalen Arbeitgeber werden analog eines unbefristeten Anstell
 4 Personen nach Abs. 2 und Abs. 2bis mit befristeten Anstellungen erhalten die volle
 Anrechnung pro 400 erteilte Lektionen, Personen nach Abs. 3 die hälftige Anrechnung pro 600 Arbeitsstunden. *
 5 Verschiedene Berufserfahrungen nach Abs. 2 bis Abs. 4 können nicht kumuliert
-werden, es gilt jeweils die höhere Anrechnung. Tätigkeiten während einer Erstausbildung werden nicht angerechnet. *
-§ 43a * Verfahren
-1 Einreihung und Einstufung erfolgen auf Anstellungsbeginn auf Grundlage der von
-der Schulgemeinde eingereichten Unterlagen.
+werden, es gilt jeweils die höhere Anrechnung. Tätigkeiten während einer Erstausbildung werden nicht angerechnet. Besondere Fälle regelt das Departement durch
+Richtlinie. *
 
 16
 
@@ -684,12 +682,13 @@ RSV VS
 
 411.114
 
-Bei Erwerb eines Abschlusses erfolgt eine mögliche Anpassung der Einreihung
+§ 43a * Verfahren
+1 Einreihung und Einstufung erfolgen auf Anstellungsbeginn auf Grundlage der von
+der Schulgemeinde eingereichten Unterlagen.
+2 Bei Erwerb eines Abschlusses erfolgt eine mögliche Anpassung der Einreihung
 und Einstufung im Folgemonat der Ausstellung des Diploms.
 3 Nachträglich eingereichte Unterlagen berechtigen zu einer neuen Einreihung und
 Einstufung ab dem Folgemonat der Einreichung.
-2
-
 § 44
 Bedeutung der Grundbesoldung
 1 Die Grundbesoldung deckt die Unterrichtstätigkeit im Rahmen des Pflichtpensums
@@ -1730,6 +1729,7 @@ ABl. 48/2021
 411.114
 Element
 § 43 Abs. 5
+§ 43 Abs. 5
 § 43a
 § 45
 § 45
@@ -1774,7 +1774,6 @@ Titel 6.
 § 52 Abs. 1, 4.
 § 52 Abs. 2
 § 53 Abs. 1
-§ 54
 
 28
 
@@ -1782,6 +1781,7 @@ RSV VS
 
 Beschluss
 16.09.2014
+07.05.2024
 16.09.2014
 15.12.2009
 01.11.2011
@@ -1826,10 +1826,10 @@ Beschluss
 29.05.2007
 17.11.2009
 01.11.2011
-16.09.2014
 
 Inkrafttreten
 01.01.2015
+01.08.2024
 01.01.2015
 01.01.2010
 01.01.2012
@@ -1874,10 +1874,10 @@ Inkrafttreten
 02.06.2007
 21.11.2009
 01.01.2012
-01.01.2015
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1922,10 +1922,10 @@ aufgehoben
 geändert
 geändert
 geändert
-Titel geändert
 
 Amtsblatt
 38/2014
+20/2024
 38/2014
 51/2009
 44/2011
@@ -1970,13 +1970,13 @@ ABl. 48/2021
 22/2007
 47/2009
 44/2011
-38/2014
 
 411.114
 
 RSV VS
 
 Element
+§ 54
 § 54 Abs. 1
 § 54 Abs. 2
 § 54 Abs. 3
@@ -2022,9 +2022,9 @@ Element
 § 66a
 § 66b
 § 66b
-§ 66b
 
 Beschluss
+16.09.2014
 17.11.2009
 17.11.2009
 16.09.2014
@@ -2070,9 +2070,9 @@ Beschluss
 03.10.2017
 29.05.2007
 01.11.2011
-16.09.2014
 
 Inkrafttreten
+01.01.2015
 21.11.2009
 21.11.2009
 01.01.2015
@@ -2118,9 +2118,9 @@ Inkrafttreten
 01.01.2018
 02.06.2007
 01.01.2012
-01.01.2015
 
 Änderung
+Titel geändert
 geändert
 geändert
 geändert
@@ -2166,9 +2166,9 @@ geändert
 aufgehoben
 eingefügt
 geändert
-aufgehoben
 
 Amtsblatt
+38/2014
 47/2009
 47/2009
 38/2014
@@ -2214,7 +2214,6 @@ Amtsblatt
 40/2017
 22/2007
 44/2011
-38/2014
 
 29
 
@@ -2223,12 +2222,15 @@ Amtsblatt
 RSV VS
 
 Element
+§ 66b
 Anhang 1
 
 Beschluss
+16.09.2014
 28.05.2013
 
 Inkrafttreten
+01.01.2015
 01.01.2014
 
 Anhang 1
@@ -2249,6 +2251,7 @@ Anhang 1
 30
 
 Änderung
+aufgehoben
 Name und Inhalt
 geändert
 Name und Inhalt
@@ -2257,6 +2260,7 @@ Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
+38/2014
 22/2013
 38/2014
 33/2016
