@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Ordonnance du 28 septembre 2007 sur les émoluments de l'Office fédéral de l'aviation civile (OEmol-OFAC)"
 short: "OEmol-OFAC"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-720-20210301-fr-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-720-20240801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Office fédéral de l’aviation civile
 
 (OEmol-OFAC)
 
-du 28 septembre 2007 (Etat le 1<sup>er</sup> mars 2021)
+du 28 septembre 2007 (État le 1<sup>er</sup> août 2024)
 
 Le Conseil fédéral suisse,
 
@@ -625,7 +625,7 @@ Les émoluments relatifs au traitement d’une demande d’octroi, de renouvelle
 
 <sup>2</sup> Un émolument calculé en fonction du temps consacré et compris dans un cadre tarifaire allant de 100 à 20 000 francs est perçu pour la surveillance courante et pour les inspections extraordinaires.
 
-## <sup>3</sup> Un émolument calculé en fonction du temps consacré est perçu sans cadre tarifaire pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
+<sup>3</sup> Un émolument calculé en fonction du temps consacré est perçu sans cadre tarifaire pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
 
 ###### Art. 44 Exploitations spécialisées (SPO)
 
@@ -640,13 +640,28 @@ Les émoluments relatifs au traitement d’une demande d’octroi, de renouvelle
 
 <sup>3</sup> Un émolument calculé en fonction du temps consacré est perçu sans cadre tarifaire pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
 
+# Section 6a[^66] Certification, surveillance et enregistrement des prestataires de services concernant l’U-space
+
+###### Art. 44a
+
+<sup>1</sup> Les émoluments relatifs à la certification d’un prestataire de services U-space et des prestataires de services d’informations communes, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
+
+|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|---|---|---|
+| a. pour l’octroi | 10 000.– | 170 000.– |
+| b. pour la modification, la limitation, la suspension ou le retrait | 100.– | 50 000.– |
+| c. pour la surveillance courante (par prestation) | 500.– | 50 000.– |
+| d. pour les inspections extraordinaires | 500.– | 50 000.– |
+
+<sup>2</sup> Un émolument de 50 francs est perçu pour l’enregistrement des prestataires de services U-space et des prestataires uniques de services d’informations communes.
+
 # Section 7 ...
 
-###### Art. 45[^66]
+###### Art. 45[^67]
 
 # Section 8 Organismes de formation
 
-###### Art. 46[^67] Organisme de formation du personnel navigant
+###### Art. 46[^68] Organisme de formation du personnel navigant
 
 <sup>1</sup> Les émoluments relatifs à une certification ou à une autorisation d’un organisme de formation du personnel navigant ou d’un équipement ou système de simulation de vol, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
 
@@ -656,22 +671,22 @@ Les émoluments relatifs au traitement d’une demande d’octroi, de renouvelle
 | b. pour l’approbation de chaque modification, la limitation ou le retrait | 200.– | 250 000.– |
 | c. pour la surveillance courante (par prestation) | 300.– | 20 000.– |
 
-<sup>1bis</sup> Un émolument de 1500 francs est perçu pour chacun des contrôles récurrents exécutés dans le cadre de la surveillance des systèmes d’entraînement aux procédures de vol et de navigation (FNPT).[^68]
+<sup>1bis</sup> Un émolument de 1500 francs est perçu pour chacun des contrôles récurrents exécutés dans le cadre de la surveillance des systèmes d’entraînement aux procédures de vol et de navigation (FNPT).[^69]
 
 <sup>2</sup> Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
 
-<sup>3</sup> Lorsque les contrôles récurrents exécutés dans le cadre de la surveillance de FNPT occasionnent une charge de travail excessive, l’émolument est calculé sans cadre tarifaire, en fonction du temps consacré.[^69]
+<sup>3</sup> Lorsque les contrôles récurrents exécutés dans le cadre de la surveillance de FNPT occasionnent une charge de travail excessive, l’émolument est calculé sans cadre tarifaire, en fonction du temps consacré.[^70]
 
 ###### Art. 47 Organisme de formation de maintenance
 
-<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de formation de maintenance, y compris la demande d’approbation de l’organisme, du programme de formation et du règlement d’école, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^70]
+<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de formation de maintenance, y compris la demande d’approbation de l’organisme, du programme de formation et du règlement d’école, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^71]
 
 |  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. pour l’octroi | 1000.– | 100 000.– |
-| b.[^71] pour l’extension ou la modification | 200.– | 100 000.– |
-| c.[^72] pour la surveillance courante (par prestation) | 200.– | 50 000.– |
-| d.[^73] pour les inspections extraordinaires | 200.– | 50 000.– |
+| b.[^72] pour l’extension ou la modification | 200.– | 100 000.– |
+| c.[^73] pour la surveillance courante (par prestation) | 200.– | 50 000.– |
+| d.[^74] pour les inspections extraordinaires | 200.– | 50 000.– |
 
 <sup>2</sup> Le traitement de la demande d’approbation du manuel d’exploitation et l’examen de l’organisme sont compris dans l’émolument.
 
@@ -691,7 +706,7 @@ Sont considérées comme relevant de l’infrastructure aéronautique au sens de
 - a. les aéroports;
 - b. les champs d’aviation;
 - c. les héliports;
-- d. les aérodromes militaires, pour autant qu’ils soient ouverts à une co-utilisation civile au sens de l’art. 30 de l’ordonnance du 23 novembre 1994 sur l’infrastructure aéronautique (OSIA)[^74];
+- d. les aérodromes militaires, pour autant qu’ils soient ouverts à une co-utilisation civile au sens de l’art. 30 de l’ordonnance du 23 novembre 1994 sur l’infrastructure aéronautique (OSIA)[^75];
 - e. les installations de navigation aérienne.
 
 ###### Art. 49 Émoluments pour les installations
@@ -707,7 +722,7 @@ Sont considérées comme relevant de l’infrastructure aéronautique au sens de
 | e. pour l’établissement d’un cadastre de bruit | 250.– | 150 000.– |
 | f. pour l’établissement des zones réservées et la fixation des alignements | 200.– | 50 000.– |
 | g. pour les plans de zone de sécurité | 200.– | 50 000.– |
-| h. pour les constructions non soumises à la procédure d’approbation des plans au sens de l’art. 28 OSIA[^75] | 200.– | 10 000.– |
+| h. pour les constructions non soumises à la procédure d’approbation des plans au sens de l’art. 28 OSIA[^76] | 200.– | 10 000.– |
 
 - [tab] <sup>2</sup> L’émolument relatif au traitement d’une demande d’approbation du projet sous l’aspect de la technique aéronautique au sens de l’art. 29 OSIA, calculé en fonction du temps consacré, est compris entre 150 et 10 000 francs.
 
@@ -725,13 +740,13 @@ Les émoluments relatifs aux autres décisions et prestations relevant de la sur
 
 ###### Art. 52 Abrogation du droit en vigueur
 
-L’ordonnance du 25 septembre 1989 sur les taxes perçues par l’Office fédéral de l’aviation civile[^76] est abrogée.
+L’ordonnance du 25 septembre 1989 sur les taxes perçues par l’Office fédéral de l’aviation civile[^77] est abrogée.
 
 ###### Art. 53 Disposition transitoire
 
 Les émoluments relatifs aux actes administratifs engagés, mais pas encore achevés au moment de l’entrée en vigueur de la présente ordonnance, sont calculés d’après l’ancien droit.
 
-###### Art. 53a[^77] Dispositions transitoires du 28 octobre 2015
+###### Art. 53a[^78] Dispositions transitoires du 28 octobre 2015
 
 Les émoluments relatifs aux actes administratifs engagés, mais pas encore achevés au moment de l’entrée en vigueur de la modification du 28 octobre 2015, sont calculés d’après l’ancien droit.
 
@@ -804,15 +819,16 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 [^63]: RS 748.132.3
 [^64]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
 [^65]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
-[^66]: Abrogé par le ch. I de l’O du 3 fév. 2021, avec effet au 1er mars 2021 (RO 2021 83).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^68]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^66]: Introduite par le ch. III de l’O du 14 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 297).
+[^67]: Abrogé par le ch. I de l’O du 3 fév. 2021, avec effet au 1er mars 2021 (RO 2021 83).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^69]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^70]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^73]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^74]: RS 748.131.1
+[^74]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
 [^75]: RS 748.131.1
-[^76]: [RO 1989 2216, 1993 2749, 1995 5219, 1997 2779 ch. II 53, 2003 1195, 2005 2695 ch. II 5].
-[^77]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^76]: RS 748.131.1
+[^77]: [RO 1989 2216, 1993 2749, 1995 5219, 1997 2779 ch. II 53, 2003 1195, 2005 2695 ch. II 5].
+[^78]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
