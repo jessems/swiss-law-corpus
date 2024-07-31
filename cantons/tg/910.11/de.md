@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2023-09-09"
-source: "https://www.lexfind.ch/tolv/237413/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 910.11
 
 Landwirtschaftsverordnung * (LwV)
-vom 10. April 2001 (Stand 9. September 2023)
+vom 10. April 2001 (Stand 1. August 2024)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -423,7 +423,7 @@ verwenden, hat er sich bei der Fachstelle abzumelden. *
 § 36c *
 Anbaumethoden, Weinbereitung
 1 Als Anbaumethoden sind Stickelbau, Drahtbau und Terrassenanlagen zugelassen.
-2 Weine mit kontrollierter Ursprungsbezeichnung dürfen maximal um 2.5 Volumenprozent auf maximal 15 Volumenprozent angereichert werden. *
+2 Weine mit kontrollierter Ursprungsbezeichnung dürfen maximal um 1.5 Volumenprozent auf maximal 15 Volumenprozent angereichert werden. *
 3 Der Gehalt an flüchtiger Essigsäure darf folgende Werte nicht überschreiten, wobei
 1 Milliäquivalent 0.06 Gramm pro Liter flüchtiger Säure entspricht: *
 1.
@@ -438,13 +438,16 @@ Weisswein und Roséwein
 4 Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung sind die Verfahren erlaubt, die im Anhang 9 der Verordnung des EDI über Getränke aufgelistet
 und in dessen Anlagen 1 bis 16 geregelt sind. *
 5 Die Süssung von Weinen mit kontrollierter Ursprungsbezeichnung ist zugelassen,
-wenn die Bedingungen nach Anlage 11 zu Anhang 9 der Verordnung des EDI über
-Getränke erfüllt sind. *
+wenn die Bedingungen nach Anhang 9 der Verordnung des EDI über Getränke 1) erfüllt sind. *
 § 36d * Mischverhältnis
 1 Weine mit kontrollierter Ursprungsbezeichnung Thurgau müssen aus dem Kanton
 Thurgau stammen. *
 
+1)
+
 10
+
+SR 817.022.12
 
 LwV
 
@@ -1071,9 +1074,11 @@ Element
 § 36c
 § 36c
 § 36c Abs. 2
+§ 36c Abs. 2
 § 36c Abs. 3
 § 36c Abs. 4
 § 36c Abs. 4
+§ 36c Abs. 5
 § 36c Abs. 5
 § 36d
 § 36d
@@ -1106,7 +1111,6 @@ Element
 § 43a
 § 44
 § 44 Abs. 1
-§ 44a
 
 Beschluss
 25.06.2019
@@ -1127,10 +1131,12 @@ ABl. 26/2019
 11.12.2007
 22.06.2010
 23.09.2014
+11.06.2024
 23.09.2014
 23.09.2014
 25.06.2019
 25.06.2019
+11.06.2024
 11.12.2007
 22.06.2010
 23.09.2014
@@ -1162,7 +1168,6 @@ ABl. 26/2019
 05.09.2023
 22.06.2010
 23.09.2014
-08.12.2020
 
 01.01.2008
 01.07.2010
@@ -1171,10 +1176,12 @@ ABl. 26/2019
 01.01.2008
 01.07.2010
 01.10.2014
+01.08.2024
 01.10.2014
 01.10.2014
 01.07.2019
 01.07.2019
+01.08.2024
 01.01.2008
 01.07.2010
 01.10.2014
@@ -1206,7 +1213,6 @@ ABl. 26/2019
 09.09.2023
 01.07.2010
 01.10.2014
-12.12.2020
 
 eingefügt
 geändert
@@ -1215,31 +1221,13 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1250,7 +1238,26 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 ABl. 50/2007
 ABl. 25/2010
@@ -1259,10 +1266,12 @@ ABl. 39/2014
 ABl. 50/2007
 ABl. 25/2010
 ABl. 39/2014
+ABl. 24/2024
 ABl. 39/2014
 ABl. 39/2014
 ABl. 26/2019
 ABl. 26/2019
+ABl. 24/2024
 ABl. 50/2007
 ABl. 25/2010
 ABl. 39/2014
@@ -1294,7 +1303,6 @@ ABl. 50/2003
 ABl. 36/2023
 ABl. 25/2010
 ABl. 39/2014
-ABl. 50/2020
 
 17
 
@@ -1303,12 +1311,15 @@ ABl. 50/2020
 LwV
 
 Element
+§ 44a
 Anhang 1
 
 Beschluss
+08.12.2020
 23.09.2014
 
 Inkrafttreten
+12.12.2020
 01.10.2014
 
 Anhang 1
@@ -1353,6 +1364,7 @@ Anhang 5
 18
 
 Änderung
+eingefügt
 Name und Inhalt
 geändert
 aufgehoben
@@ -1370,6 +1382,7 @@ Name und Inhalt
 geändert
 
 Amtsblatt
+ABl. 50/2020
 ABl. 39/2014
 ABl. 26/2019
 ABl. 39/2014
