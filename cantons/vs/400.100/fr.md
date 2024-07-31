@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.100"
 title: "Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/2951/show_as_json"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/3385/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18849"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique
 
-du 13.01.1988 (état 01.08.2021)
+du 13.01.1988 (état 01.08.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -55,7 +55,7 @@ arrête:
 
 ###### Art. 6 Directives
 
-<sup>1</sup> Le versement de la subvention cantonale est subordonné au respect des directives en la matière émises par le Département.
+<sup>1</sup> Le versement de la subvention cantonale est subordonné au respect du règlement concernant la prise en charge des frais pour les ressources pédagogiques relatives à la scolarité obligatoire ou des directives en la matière émises par le Département. \*
 
 # 2 Livres, appareils, instruments nécessaires à l’enseignement et matériel général d'enseignement \*
 
@@ -276,6 +276,7 @@ RCV RO/AGS 1988 f 209 | d 213
 | 16.03.2016 | 01.08.2015 | Art. 10 al. 1 | modifié | BO/Abl. 13/2016, 8/2015 |
 | 01.09.2021 | 01.08.2021 | Préambule | modifié | RO/AGS 2021-113 |
 | 01.09.2021 | 01.08.2021 | Art. 3 al. 1 | modifié | RO/AGS 2021-113 |
+| 16.10.2024 | 01.08.2024 | Art. 6 al. 1 | modifié | RO/AGS 2024-113 |
 
 # Tableau des modifications par disposition
 
@@ -287,6 +288,7 @@ RCV RO/AGS 1988 f 209 | d 213
 | Art. 2 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 1/2012, 52/2011 |
 | Art. 3 al. 1 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
 | Art. 5 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 1/2012, 52/2011 |
+| Art. 6 al. 1 | 16.10.2024 | 01.08.2024 | modifié | RO/AGS 2024-113 |
 | Titre 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012, 52/2011 |
 | Art. 7 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 1/2012, 52/2011 |
 | Art. 10 al. 1 | 16.03.2016 | 01.08.2015 | modifié | BO/Abl. 13/2016, 8/2015 |
