@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Ordonnance du 26 mai 2021 sur les systèmes d’information gérés par l’organe de compensation de l’assurance-chômage (Ordonnance sur les systèmes d’information AC, OSI-AC)"
 short: "OSI-AC"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2021-337-20230901-fr-xml-3.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-337-20240801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur les systèmes d’information gérés par l’organe <br>de co
 
 (Ordonnance sur les systèmes d’information AC, OSI-AC)
 
-du 26 mai 2021 (État le 1<sup>er</sup> septembre 2023)
+du 26 mai 2021 (État le 1<sup>er</sup> août 2024)
 
 Le Conseil fédéral suisse,
 
-vu les art. 96*c*, al. 3, et 109 de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^1],<br>vu les art. 35, al. 5, et 41, al. 1, de la loi fédérale du 6 octobre 1989 <br>sur le service de l’emploi et la location de services (LSE)[^2],<br>vu l’art. 25, al. 1, de la loi du 9 octobre 1992 sur la statistique fédérale[^3],
+vu les art. 96c, al. 3, et 109 de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^1],<br>vu les art. 35, al. 5, et 41, al. 1, de la loi fédérale du 6 octobre 1989<br>sur le service de l’emploi et la location de services (LSE)[^2],<br>vu l’art. 25, al. 1, de la loi du 9 octobre 1992 sur la statistique fédérale[^3],<br>vu l’art 21*a*, al. 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^4],[^5]
 
 arrête:
 
@@ -33,7 +33,7 @@ La présente ordonnance règle l’exploitation et l’utilisation des systèmes
 
 <sup>1</sup> L’organe de compensation de l’assurance-chômage gère l’organisation, le développement et l’exploitation des systèmes d’information mentionnés à l’art. 83, al. 1<sup>bis</sup>*,* LACI.
 
-<sup>2</sup> Il veille au respect des prescriptions de la loi fédérale du 25 septembre 2020 sur la protection des données[^4] et peut effectuer ou faire effectuer régulièrement des contrôles à cette fin.[^5]
+<sup>2</sup> Il veille au respect des prescriptions de la loi fédérale du 25 septembre 2020 sur la protection des données[^6] et peut effectuer ou faire effectuer régulièrement des contrôles à cette fin.[^7]
 
 <sup>3</sup> Les responsables des organes mentionnés aux art. 96*c* LACI et 35 LSE veillent à n’octroyer aux utilisateurs que les droits dont ils ont besoin.
 
@@ -47,9 +47,9 @@ La présente ordonnance règle l’exploitation et l’utilisation des systèmes
 
 ###### Art. 4 Conservation et archivage des données personnelles
 
-<sup>1</sup> La conservation des données est régie par l’art. 125 de l’ordonnance du 31 août 1983 sur l’assurance-chômage[^6].
+<sup>1</sup> La conservation des données est régie par l’art. 125 de l’ordonnance du 31 août 1983 sur l’assurance-chômage[^8].
 
-<sup>2</sup> Le versement des documents numériques aux Archives fédérales est régi par la loi fédérale du 26 juin 1998 sur l’archivage[^7].
+<sup>2</sup> Le versement des documents numériques aux Archives fédérales est régi par la loi fédérale du 26 juin 1998 sur l’archivage[^9].
 
 ###### Art. 5 Exportation de données vers les systèmes d’information <br>des organes d’exécution
 
@@ -108,7 +108,7 @@ Le système d’information servant au placement public au sens de l’art. 83, 
 - b. la collaboration des organes de l’assurance-chômage et du service public de l’emploi avec les placeurs privés et les employeurs;
 - c. la collaboration des organes de l’assurance-chômage et du service public de l’emploi avec la Direction consulaire du Département fédéral des affaires étrangères pour l’accomplissement des tâches prévues à l’art. 25, al. 1 et 2, LSE;
 - d. la coordination et la collaboration interinstitutionnelle des organes de l’assurance-chômage et du service public de l’emploi avec les organes des assurances sociales et de l’aide sociale;
-- e. la collaboration des organes de l’assurance-chômage et du service de l’emploi avec les autorités chargées de contrôler le respect de l’obligation d’annoncer les postes vacants au sens de l’art. 35, al. 3, let. k, LSE;
+- e.[^10] la collaboration des organes du service de l’emploi avec les autorités chargées de contrôler le respect de l’obligation de communiquer les postes vacants au sens de l’art. 21*a* LEI;
 - f. l’observation du marché du travail et la statistique du marché du travail.
 
 ###### Art. 11 Données et droits d’accès
@@ -121,7 +121,7 @@ Les données contenues dans le système et les droits d’accès correspondants 
 
 Le système d’information servant à l’analyse des données du marché du travail au sens de l’art. 83, al. 1<sup>bis</sup>, let. c, LACI poursuit les buts suivants:
 
-- a. tenir une statistique actualisée en vue d’observer le marché du travail conformément à l’art. 36 LSE et aux ch. 17 et 150 de l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^8];
+- a. tenir une statistique actualisée en vue d’observer le marché du travail conformément à l’art. 36 LSE et aux ch. 17 et 150 de l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^11];
 - b. assurer la recherche en matière de marché du travail au sens de l’art. 73 LACI;
 - c. fournir des indicateurs de performance et de conduite aux organes participant aux systèmes.
 
@@ -214,9 +214,9 @@ Les opérations que permet la plateforme et les droits d’accès correspondants
 
 Sont abrogées:
 
-- 1. l’ordonnance du 26 octobre 2016 sur le système d’information pour le paiement de prestations de l’assurance-chômage[^9];
-- 2. l’ordonnance du 1<sup>er</sup> novembre 2006 sur le système d’information en matière de placement et de statistique du marché du travail[^10];
-- 3. l’ordonnance du 25 octobre 2017 sur le système d’information pour l’analyse des données du marché du travail[^11].
+- 1. l’ordonnance du 26 octobre 2016 sur le système d’information pour le paiement de prestations de l’assurance-chômage[^12];
+- 2. l’ordonnance du 1<sup>er</sup> novembre 2006 sur le système d’information en matière de placement et de statistique du marché du travail[^13];
+- 3. l’ordonnance du 25 octobre 2017 sur le système d’information pour l’analyse des données du marché du travail[^14].
 
 ###### Art. 27 Entrée en vigueur
 
@@ -377,15 +377,16 @@ Légendes:
 |  | ACt | AS dans le cadre <br>de la CII | AI dans le cadre <br>de CII | DC | AC |
 |---|---|---|---|---|---|
 | Entreprises |  |  |  |  |  |
-| Nom, adresse, téléphone, télécopie, courriel, adresse Internet, branche, statut de la société, no de référence | T | P | T | T | T |
-| Données REE (numéro, adresse, téléphone, forme juridique, <br>taille de l’entreprise, statut économique, langue de travail), données du registre du commerce | T | P | T | T | – |
-| Interlocuteur (fonction, position, langue, adresse, téléphone, <br>fax, courriel) | T | P | T | T | T |
-| Accord de collaboration, activité commerciale, heures <br>auxquelles l’entreprise est atteignable | T | P | T | T | – |
-| Groupe de professions employées | T | P | T | T | T |
-| Marche des affaires (période, postes, postes repourvus <br>via l’ORP, indemnités en cas de RHT et INTEMP, nombre <br>de demandeurs d’emploi occupés, subventions) | T | P | T | T | – |
-| Postes mis au concours, assignations, annonce et retrait de <br>postes (motif, date), description des postes, conditions de travail (date d’entrée, taux d’activité, salaire, lieu de travail), activité, <br>exigences des postes (qualifications, expérience, niveau <br>de formation, diplôme), connaissances linguistiques requises, <br>interlocuteur | T | P | T | T | T |
+| Nom, adresse, téléphone, télécopie, courriel, adresse Internet, branche, statut de la société, no de référence | T | P | T | T | – |
+| Données REE (numéro, adresse, téléphone, forme juridique, taille de l’entreprise, statut économique, langue de travail), données du registre du commerce | T | P | T | T | – |
+| Interlocuteur (fonction, position, langue, adresse, téléphone, fax, courriel) | T | P | T | T | – |
+| Accord de collaboration, activité commerciale, heures auxquelles l’entreprise est atteignable | T | P | T | T | – |
+| Groupe de professions employées | T | P | T | T | – |
+| Marche des affaires (période, postes, postes repourvus via l’ORP, indemnités en cas de RHT et INTEMP, nombre de demandeurs d’emploi occupés, subventions) | T | P | T | T | – |
+| Postes mis au concours, assignations, annonce et retrait de postes (motif, date), description des postes, conditions de travail (date d’entrée, durée, taux d’activité, salaire, lieu de travail), activité, <br>exigences des postes (qualifications, expérience, niveau de formation, diplôme), connaissances linguistiques requises, interlocuteur | T | P | T | T | – |
+| Confirmation de réception visée à l’art. 53*b*, al. 4, de l’ordonnance du 16 janvier 1991 sur le service de l’emploi[^15] (nom et adresse de l’entreprise) | – | – | – | – | T |
 | Résultats des mises en relation | T | – | T | T | – |
-| Début, durée et montant du droit aux prestations d’assurance, <br>autorités et personnes compétentes, secteur d’exploitation, nombre de travailleurs concernés | T | – | – | – | – |
+| Début, durée et montant du droit aux prestations d’assurance, autorités et personnes compétentes, secteur d’exploitation, nombre de travailleurs concernés | T | – | – | – | – |
 
 Annexe 3
 
@@ -443,11 +444,15 @@ Légendes:
 [^1]: RS 837.0
 [^2]: RS 823.11
 [^3]: RS 431.01
-[^4]: RS 235.1
-[^5]: Nouvelle teneur selon l’annexe 2 ch. II 123 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^6]: RS 837.02
-[^7]: RS 152.1
-[^8]: RS 431.012.1
-[^9]: [RO 2016 4073]
-[^10]: [RO 2006 4547; 2011 533 annexe ch. 7; 2017 177; 2020 399, 815 annexe]
-[^11]: [RO 2017 5853]
+[^4]: RS 142.20
+[^5]: Nouvelle teneur selon l’annexe de l’O du 26 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 333).
+[^6]: RS 235.1
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 123 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: RS 837.02
+[^9]: RS 152.1
+[^10]: Nouvelle teneur selon l’annexe de l’O du 26 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 333).
+[^11]: RS 431.012.1
+[^12]: [RO 2016 4073]
+[^13]: [RO 2006 4547; 2011 533 annexe ch. 7; 2017 177; 2020 399, 815 annexe]
+[^14]: [RO 2017 5853]
+[^15]: RS 823.111

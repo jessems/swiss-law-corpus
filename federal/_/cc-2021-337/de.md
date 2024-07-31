@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Verordnung vom 26. Mai 2021 für die von der Ausgleichsstelle der Arbeitslosenversicherung betriebenen Informationssysteme (ALV-Informationssystemeverordnung, ALV-IsV)"
 short: "ALV-IsV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-337-20230901-de-xml-3.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2021-337-20240801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>für die von der Ausgleichsstelle der Arbeitslosenversicherung bet
 
 (ALV-Informationssystemeverordnung, ALV-IsV)
 
-vom 26. Mai 2021 (Stand am 1. September 2023)
+vom 26. Mai 2021 (Stand am 1. August 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 96c Absatz 3 und 109 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^1] (AVIG), <br>auf die Artikel 35 Absatz 5 und 41 Absatz 1 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^2] (AVG) <br>und auf Artikel 25 Absatz 1 des Bundesstatistikgesetzes vom 9. Oktober 1992[^3],
+gestützt auf die Artikel 96c Absatz 3 und 109 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^1] (AVIG), <br>auf die Artikel 35 Absatz 5 und 41 Absatz 1 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^2] (AVG), <br>auf Artikel 25 Absatz 1 des Bundesstatistikgesetzes vom 9. Oktober 1992[^3] *<br>*und auf Artikel 21*a* Absatz 1 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^4] (AIG),[^5]
 
 verordnet:
 
@@ -33,7 +33,7 @@ Diese Verordnung regelt den Betrieb und die Benützung der Informationssysteme n
 
 <sup>1</sup> Die Ausgleichsstelle der Arbeitslosenversicherung ist verantwortlich für die Organisation, die Entwicklung und den Betrieb der Informationssysteme nach Artikel 83 Absatz 1<sup>bis</sup> AVIG.
 
-<sup>2</sup> Sie überwacht die Einhaltung der Vorgaben nach dem Datenschutzgesetz vom 25. September 2020[^4] und kann dazu regelmässige Kontrollen durchführen oder durchführen lassen.[^5]
+<sup>2</sup> Sie überwacht die Einhaltung der Vorgaben nach dem Datenschutzgesetz vom 25. September 2020[^6] und kann dazu regelmässige Kontrollen durchführen oder durchführen lassen.[^7]
 
 <sup>3</sup> Die Verantwortlichen der Stellen und Organe nach Artikel 96*c* AVIG und Artikel 35 AVG stellen sicher, dass den Anwenderinnen und Anwendern der Informationssysteme nur die Berechtigungen gewährt werden, die sie benötigen.
 
@@ -47,9 +47,9 @@ Diese Verordnung regelt den Betrieb und die Benützung der Informationssysteme n
 
 ###### Art. 4 Aufbewahrung und Archivierung der Personendaten
 
-<sup>1</sup> Die Aufbewahrung der Daten richtet sich nach Artikel 125 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^6].
+<sup>1</sup> Die Aufbewahrung der Daten richtet sich nach Artikel 125 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^8].
 
-<sup>2</sup> Die Ablieferung von digitalen Unterlagen an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^7].
+<sup>2</sup> Die Ablieferung von digitalen Unterlagen an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^9].
 
 ###### Art. 5 Datenexport in die Informationssysteme der Durchführungsstellen
 
@@ -108,7 +108,7 @@ Das Informationssystem für die öffentliche Arbeitsvermittlung nach Artikel 83 
 - b. der Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit den privaten Arbeitsvermittlern und den Arbeitgebern;
 - c. der Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit der Konsularischen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten für die Erfüllung der in Artikel 25 Absätze 1 und 2 AVG vorgesehenen Aufgaben;
 - d. der Koordination und der interinstitutionellen Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit den Organen der Sozialversicherungen und Sozialhilfe;
-- e. der Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit den nach Artikel 35 Absatz 3 Buchstabe k AVG eingesetzten Behörden zur Kontrolle der Einhaltung der Stellenmeldepflicht;
+- e.[^10] der Zusammenarbeit der Organe der öffentlichen Arbeitsvermittlung mit den nach Artikel 21*a* AIG eingesetzten Behörden zur Kontrolle der Einhaltung der Stellenmeldepflicht;
 - f. der Arbeitsmarktbeobachtung und der Arbeitsmarktstatistik.
 
 ###### Art. 11 Daten und Zugriffsrechte
@@ -121,7 +121,7 @@ Die im Informationssystem enthaltenen Daten sowie die entsprechenden Zugriffsrec
 
 Das Informationssystem für die Analyse von Arbeitsmarktdaten nach Artikel 83 Absatz 1<sup>bis</sup> Buchstabe c AVIG dient:
 
-- a. der Führung einer aktuellen Statistik für die Arbeitsmarktbeobachtung nach Artikel 36 AVG und den Ziffern 17 und 150 des Anhangs der Statistikerhebungsverordnung vom 30. Juni 1993[^8];
+- a. der Führung einer aktuellen Statistik für die Arbeitsmarktbeobachtung nach Artikel 36 AVG und den Ziffern 17 und 150 des Anhangs der Statistikerhebungsverordnung vom 30. Juni 1993[^11];
 - b. der Arbeitsmarktforschung nach Artikel 73 AVIG;
 - c. der Bereitstellung von Leistungs- und Führungskennzahlen für die beteiligten Stellen.
 
@@ -212,9 +212,9 @@ Die Funktionen der Plattform sowie die entsprechenden Zugriffsrechte sind in Anh
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 26. Oktober 2016[^9] über das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung;
-- 2. die Verordnung vom 1. November 2006[^10] über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik;
-- 3. die Verordnung vom 25. Oktober 2017[^11] über das Informationssystem für die Analyse von Arbeitsmarktdaten.
+- 1. die Verordnung vom 26. Oktober 2016[^12] über das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung;
+- 2. die Verordnung vom 1. November 2006[^13] über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik;
+- 3. die Verordnung vom 25. Oktober 2017[^14] über das Informationssystem für die Analyse von Arbeitsmarktdaten.
 
 ###### Art. 27 Inkrafttreten
 
@@ -322,7 +322,7 @@ Anhang 2
 
 (Art. 11)
 
-# Informationssystem für die öffentliche Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG): <br>Daten und Zugriffsrechte
+# Informationssystem für die öffentliche Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG): Daten und Zugangsrechte
 
 ## 1 Abkürzungen
 
@@ -377,17 +377,20 @@ Legende:
 |  | KAST | SH im Rahmen der IIZ | IV im Rahmen der IIZ | KD | KB |
 |---|---|---|---|---|---|
 | Unternehmen |  |  |  |  |  |
-| Name, Adresse, Telefonnummer, Fax, E-Mail-Adresse, Webadresse, Branche, Unternehmensstatus, Verweiser-Nummer | A | F | A | A | A |
+| Name, Adresse, Telefonnummer, Fax, E-Mail-Adresse, Webadresse, Branche, Unternehmensstatus, Verweiser-Nummer | A | F | A | A | – |
 | BUR-Daten (BUR-Nummer, Adresse, Telefonnummer, Rechtsform, Betriebsgrösse, Wirtschaftsstatus, Arbeitssprache), Handelsregisterdaten | A | F | A | A | – |
-| Kontaktpersonen (Funktion, Stellung, Sprache, Adresse, Telefonnummer, Fax, <br>E-Mail-Adresse) | A | F | A | A | A |
+| Kontaktpersonen (Funktion, Stellung, Sprache, Adresse, Telefonnummer, Fax, E-Mail-Adresse) | A | F | A | A | – |
 | Vereinbarung zur Zusammenarbeit, Geschäftstätigkeit, Erreichbarkeit | A | F | A | A | – |
-| Beschäftigte Berufsgruppen | A | F | A | A | A |
-| Geschäftsgang (Zeitraum, Stellen, durch RAV besetzte Stellen, KAE, SWE, Anzahl beschäftigte Stellensuchende, Zuschüsse) | A | F | A | A | - |
-| Ausgeschriebene Stellen, Zuweisungen, Stellenmeldung, Stellenabmeldung (Grund, Datum), Stellenbezeichnung, Arbeitsbedingungen (Antritt, Dauer, Beschäftigungsgrad, Lohn, Örtlichkeit), Tätigkeit, Stellenanforderungen <br>(Qualifikation, Erfahrung, Ausbildungsniveau, Abschluss), erforderliche Sprachkenntnisse, Kontaktperson, Zuweisungen | A | F | A | A | A |
+| Beschäftigte Berufsgruppen | A | F | A | A | – |
+| Geschäftsgang (Zeitraum, Stellen, durch RAV besetzte Stellen, KAE, SWE, Anzahl beschäftigte Stellensuchende, Zuschüsse) | A | F | A | A | – |
+| Ausgeschriebene Stellen, Zuweisungen, Stellenmeldung, Stellenabmeldung (Grund, Datum), Stellenbezeichnung, Arbeitsbedingungen (Antritt, Dauer, Beschäftigungsgrad, Lohn, Örtlichkeit), Tätigkeit, Stellenanforderungen (Qualifikation, Erfahrung, Ausbildungsniveau, Abschluss), erforderliche Sprachkenntnisse, Kontaktperson | A | F | A | A | – |
+| Bestätigung des Eingangs der Meldungen nach Art. 53*b* Abs. 4 der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^15] (Name und Adresse des Unternehmens) | – | – | – | – | A |
 | Matchingresultate | A | – | A | A | – |
 | Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, zuständige Amtsstellen und -personen, Betriebsabteilung, Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer | A | – | – | – | – |
 
-*Anhang 3**<br>*(Art. 20 und 25)
+Anhang 3
+
+(Art. 20 und 25)
 
 # Zugangsplattform für elektronische Dienstleistungen und Plattform der öffentlichen Arbeitsvermittlung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. d und e AVIG): Funktionen und Zugriffsrechte
 
@@ -441,11 +444,15 @@ Legende:
 [^1]: SR 837.0
 [^2]: SR 823.11
 [^3]: SR 431.01
-[^4]: SR 235.1
-[^5]: Fassung gemäss Anhang 2 Ziff. II 123 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^6]: SR 837.02
-[^7]: SR 152.1
-[^8]: SR 431.012.1
-[^9]: [AS 2016 4073]
-[^10]: [AS 2006 4547; 2011 533 Anhang Ziff. 7; 2017 177; 2020 815 Anhang]
-[^11]: [AS 2017 5853]
+[^4]: SR 142.20
+[^5]: Fassung gemäss Anhang der V vom 26. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 333).
+[^6]: SR 235.1
+[^7]: Fassung gemäss Anhang 2 Ziff. II 123 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: SR 837.02
+[^9]: SR 152.1
+[^10]: Fassung gemäss Anhang der V vom 26. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 333).
+[^11]: SR 431.012.1
+[^12]: [AS 2016 4073]
+[^13]: [AS 2006 4547; 2011 533 Anhang Ziff. 7; 2017 177; 2020 815 Anhang]
+[^14]: [AS 2017 5853]
+[^15]: SR 823.111
