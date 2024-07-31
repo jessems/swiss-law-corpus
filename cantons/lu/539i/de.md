@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539i"
 title: "Rahmenreglement für die Weiterbildung an der Universität Luzern"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219784/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11603"
 format: "pdf"
 ---
@@ -12,11 +12,12 @@ format: "pdf"
 Nr. 539i
 Rahmenreglement
 für die Weiterbildung an der Universität Luzern
-vom 30. Juni 2022 (Stand 1. August 2022)
+vom 30. Juni 2022 (Stand 1. August 2024)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
-auf Antrag des Senats,
+gestützt auf § 12 Absatz 2f des Statuts der Universität Luzern vom 13. Dezember 2023
+(Universitätsstatut1),
+auf Antrag des Senats, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -24,31 +25,30 @@ beschliesst:
 
 Gegenstand und Geltungsbereich
 Dieses Rahmenreglement enthält allgemeine Bestimmungen für das Weiterbildungsangebot an der Universität Luzern und stellt Mindestvorschriften für die inhaltliche und
-formale Gestaltung der einzelnen Weiterbildungsreglemente im Sinn von § 5 des Universitätsstatuts2 auf.
+formale Gestaltung der einzelnen Weiterbildungsreglemente im Sinn von § 2 des Universitätsstatuts2 auf. *
 1
 
 2
 
-Für Weiterbildungsangebote, die zusammen mit anderen Hochschulen erbracht werden, findet dieses Rahmenreglement so weit Anwendung, als es die Zusammenarbeit zulässt. An die Stelle eines Reglements3 kann eine Vereinbarung mit den Partnern treten,
-die der Genehmigung durch den Universitätsrat bedarf.
+Für Weiterbildungsangebote, die zusammen mit anderen Hochschulen erbracht werden, findet dieses Rahmenreglement so weit Anwendung, als es die Zusammenarbeit zulässt. *
 
 § 2
 
-Arten und Bereiche der Weiterbildung
+Weiterbildungsangebote *
 Als Weiterbildungsangebote im Sinne dieses Reglements gelten:
-a.
-Weiterbildungskurse,
+a. * Weiterbildungskurse und Weiterbildungstagungen,
+b.
+strukturierte Lehrgänge: Zertifikatslehrgänge (Certificate of Advanced Studies,
+CAS), Diplomlehrgänge (Diploma of Advanced Studies, DAS) und Weiterbildungsmaster-Lehrgänge (Master of Advanced Studies, MAS).
 1
 
 1
 2
-3
 
 *
 
-SRL Nr. 539
 SRL Nr. 539c
-§ 26 Abs. 1 dieses Reglements
+SRL Nr. 539c
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2022-043
@@ -57,13 +57,9 @@ G 2022-043
 
 Nr. 539i
 
-b.
-
-strukturierte Lehrgänge: Zertifikatslehrgänge (Certificate of Advanced Studies,
-CAS), Diplomlehrgänge (Diploma of Advanced Studies, DAS) und Weiterbildungsmaster-Lehrgänge (Master of Advanced Studies, MAS).
 2
-Die Universität Luzern engagiert sich in universitären Weiterbildungsangeboten nur in
-Bereichen ihres Studienangebotes auf allen universitären Stufen.
+
+Die Universität Luzern engagiert sich in universitären Weiterbildungsangeboten insbesondere in Bereichen ihres Studienangebotes auf allen universitären Stufen. *
 
 § 3
 
@@ -83,21 +79,18 @@ den Leitungen der einzelnen Weiterbildungsangebote.
 
 Trägerschaft von Weiterbildungsangeboten
 Die folgenden Organisationseinheiten können Träger von Weiterbildungen sein:
-a.
-Fakultäten und Departemente der Universität Luzern,
-b.
-Institute und Zentren der Universität Luzern,
-c.
-die Weiterbildungsakademie der Universität Luzern,
-d.
-externe Institutionen, Vereine und Verbände in Kooperation mit einer Trägerschaft der Universität Luzern.
+a. * Fakultäten der Universität Luzern,
+b. * Institute, Zentren und Akademien der Fakultäten sowie universitäre Forschungszentren,
+c. * die Weiterbildungsakademie, das Grants Office, die Graduate Academy sowie das
+Zentrum Lehre der Universität,
+d. * externe Institutionen, Vereine und Verbände in Kooperation mit einer Trägerschaft der Universität.
 1
 
 § 5
 
 Weiterbildungskommission
 Die Weiterbildungskommission ist eine ständige Kommission auf Universitätsebene
-gemäss § 24a des Universitätsstatuts.4
+gemäss § 34 des Universitätsstatuts3. *
 1
 
 2
@@ -122,9 +115,10 @@ die Weiterbildung.
 2
 
 Ihre Organisation wird im Organisationsreglement für die Weiterbildungsakademie an
-der Universität Luzern5 festgehalten.
+der Universität Luzern4 festgehalten.
+
+3
 4
-5
 
 SRL Nr. 539c
 SRL Nr. 539m
@@ -136,15 +130,11 @@ Nr. 539i
 3
 
 Sie hat insbesondere die folgenden Aufgaben:
-a.
-Unterstützung und Beratung der übrigen Trägerschaften und Leitungen der Weiterbildungsprogramme bei der Planung, Vorbereitung, Durchführung und Weiterentwicklung ihres Angebots,
-b.
-Öffentlichkeitsarbeit, insbesondere die Zusammenstellung und Publikation aller
-Weiterbildungsprogramme der Universität,
-c.
-betriebliche und personelle Dienstleistungen zugunsten einzelner Programme,
-d.
-Vertretung der Universität Luzern in regionalen und nationalen Gremien der Weiterbildung,
+a. * Unterstützung und Beratung der übrigen Trägerschaften und Leitungen der Weiterbildungsangebote bei der Planung, Vorbereitung, Durchführung und Weiterentwicklung ihres Angebots,
+b. * Öffentlichkeitsarbeit, insbesondere die Zusammenstellung und Publikation aller
+Weiterbildungsangebote der Universität,
+c. * betriebliche und personelle Dienstleistungen zugunsten einzelner Weiterbildungen,
+d. * Vertretung der Universität in regionalen und nationalen Gremien der Weiterbildung,
 e.
 Verfolgung der Entwicklungen in der nationalen und internationalen Weiterbildung sowie Pflege des Austausches mit anderen Universitäten,
 f.
@@ -154,18 +144,15 @@ zugewiesenen Weiterbildungsangeboten.
 § 7
 
 Leitung von Weiterbildungsangeboten
-Jedes Weiterbildungsprogramm hat eine wissenschaftliche Leitung (Studienleitung)
-und eine operative Leitung (Programmleitung).
+Jeder Weiterbildungslehrgang nach § 2 Absatz 1b hat eine wissenschaftliche Leitung
+(Studienleitung) und eine operative Leitung (Programmleitung). *
 1
 
 2
 
 Die Studienleitung
-a.
-obliegt einer Inhaberin oder einem Inhaber einer Professur einer Fakultät oder eines Departements der Universität Luzern,
-b.
-kann weitere Angehörige der Universität Luzern mit Promotion, in begründeten
-Ausnahmefällen auch ohne, umfassen sowie Angehörige allfälliger Kooperationspartner,
+a. * obliegt einer Inhaberin oder einem Inhaber einer Professur einer Fakultät der Universität Luzern,
+b. * kann weitere Angehörige der Universität mit Promotion, in begründeten Ausnahmefällen auch ohne, umfassen sowie Angehörige allfälliger Kooperationspartner,
 c.
 ist für die wissenschaftliche Qualitätssicherung und weitere Aufgaben gemäss jeweiligem Weiterbildungsreglement verantwortlich.
 3
@@ -174,19 +161,15 @@ a.
 obliegt einer oder einem Angehörigen der Trägerschaft,
 b.
 ist für die Organisation, für die betriebliche Qualitätssicherung und weitere Aufgaben gemäss jeweiligem Weiterbildungsreglement verantwortlich,
-c.
-kann zur betrieblichen Entlastung der Trägerschaft der Weiterbildungsakademie
-zugewiesen werden (zugewiesene Programme).
+c. * kann zur betrieblichen Entlastung der Trägerschaft der Weiterbildungsakademie
+zugewiesen werden (zugewiesene Weiterbildungsangebote).
 4
-Bei zugewiesenen Programmen gilt:
+Bei zugewiesenen Weiterbildungsangeboten gilt: *
 a.
 Die operative Verantwortung liegt betrieblich und personell bei der Weiterbildungsakademie.
 b.
 Die finanzielle Verantwortung verbleibt bei der jeweiligen Trägerschaft.
-c.
-Die weitere Aufteilung von Verantwortungen, Aufgaben und Kompetenzen wird
-in einer schriftlichen Vereinbarung zwischen der jeweiligen Trägerschaft und der
-Weiterbildungsakademie festgehalten.
+c. * Die weitere Aufteilung von Verantwortungen, Aufgaben und Kompetenzen werden schriftlich festgehalten.
 d.
 Über eine Zuweisung entscheidet die jeweilige Trägerschaft in Absprache mit der
 Weiterbildungsakademie.
@@ -201,8 +184,7 @@ Nr. 539i
 § 8
 
 Zulassung zu Weiterbildungsangeboten
-Für Weiterbildungskurse kann eine offene Zulassung vorgesehen werden; es ist kein
-Hochschulabschluss erforderlich.
+Für Weiterbildungen kann eine offene Zulassung vorgesehen werden; es ist kein Hochschulabschluss erforderlich. *
 1
 
 2
@@ -228,7 +210,7 @@ immatrikuliert.
 
 Entscheid über die Zulassung zu Weiterbildungsangeboten
 Bei Weiterbildungsangeboten entscheidet die Studien- oder Programmleitung über die
-Aufnahme. Die Zuständigkeit wird im jeweiligen Weiterbildungsreglement geregelt.
+Aufnahme. Die Zuständigkeit und die Voraussetzungen für die Zulassung werden im jeweiligen Weiterbildungsreglement geregelt. *
 1
 
 2
@@ -244,7 +226,7 @@ Beendigung sind der Programmleitung schriftlich mitzuteilen.
 
 2
 
-Wird die Anmeldung zum Weiterbildungsangebot nach Erhalt der Aufnahmebestätigung zurückgezogen, ist eine Aufwandentschädigung zu entrichten.
+Wird die Anmeldung zum Weiterbildungsangebot nach Erhalt der Aufnahmebestätigung zurückgezogen, kann eine Aufwandsentschädigung eingefordert werden. *
 3
 
 Wer eine Weiterbildung vorzeitig abbricht oder die Anmeldung innerhalb der zwei
@@ -255,15 +237,13 @@ Erlass bei Vorliegen triftiger Gründe.
 § 11
 
 Kreditpunktesystem in der Weiterbildung
-Weiterbildungslehrgänge nach § 2 Absatz 1b dieses Reglements wenden grundsätzlich
-das ECTS-Kreditpunktesystem (European Credit Transfer and Accumulation System)
-an. Der Abschluss richtet sich nach dem Umfang des Lehrgangs:
+Weiterbildungslehrgänge nach § 2 Absatz 1b wenden grundsätzlich das ECTS-Punktesystem (European Credit Transfer and Accumulation System) an. Der Abschluss richtet
+sich nach dem Umfang des Lehrgangs: *
 a.
 Zertifikatslehrgänge (CAS) umfassen mindestens 10 ECTS-Punkte,
 b.
 Diplomlehrgänge (DAS) umfassen mindestens 30 ECTS-Punkte,
-c.
-Weiterbildungsmasterlehrgänge (MAS) umfassen mindestens 60 ECTS- Punkte.
+c. * Weiterbildungsmaster-Lehrgänge (MAS) umfassen mindestens 60 ECTS- Punkte.
 1
 
 Nr. 539i
@@ -272,36 +252,36 @@ Nr. 539i
 
 2
 
-Jeder Lern- und Bewertungseinheit wird im Voraus eine Anzahl ECTS-Kreditpunkte
-zugeordnet.
+Jeder Lern- und Bewertungseinheit wird im Voraus eine Anzahl ECTS-Punkte zugeordnet. *
 3
 
 Der Erwerb von Kreditpunkten bedingt einen bestandenen Leistungsnachweis.
 
 4
 
-Ein ECTS-Kreditpunkt entspricht einem Studienaufwand von 25 bis 30 Stunden.
+Ein ECTS-Punkt entspricht einem Studienaufwand von 25 bis 30 Stunden. *
 
 5
 
-Für Weiterbildungskurse nach § 2 Absatz 1a dieses Reglements können bei Vorliegen
-triftiger Gründe ECTS-Kreditpunkte vergeben werden.
+Für Weiterbildungskurse und Weiterbildungstagungen nach § 2 Absatz 1a können bei
+Vorliegen triftiger Gründe ECTS-Punkte vergeben werden. *
 
 § 12
 
 Anrechnung von Kreditpunkten
-Die Studienleitung entscheidet über die Äquivalenz von Kompetenzen und die Anrechnung von Kreditpunkten, welche Studierende in anderen (Weiterbildungs-)Lehrgängen
-und Programmen erworben haben.
+Die Studienleitung entscheidet über die Äquivalenz von Kompetenzen und die Anrechnung von ECTS-Punkten, welche Studierende in anderen Lehrgängen und Weiterbildungsangeboten erworben haben. *
 1
 
+1bis
+
+Die Studien- oder Programmleitung kann extern durchgeführte Kurse, Module oder
+CAS-Lehrgänge aus einem verwandten Fachgebiet einer anderen Fakultät oder Hochschule/Universität als Teil der Weiterbildung anerkennen. Einzelheiten sind im Weiterbildungsreglement oder in einer Wegleitung zu regeln. Über die Anrechenbarkeit entscheidet die Studienleitung. Die Anrechenbarkeit wird nach einheitlichen und transparenten Kriterien geprüft, die von der Studienleitung festgelegt werden. *
 2
 
-Werden von einer Trägerschaft verschiedene Weiterbildungslehrgänge und -programme angeboten, die sich inhaltlich stark überschneiden (beispielsweise ein CAS und ein
-MAS), ist die Anerkennung der Kreditpunkte für Studierende, welche beide Weiterbildungsprogramme konsekutiv absolvieren, im Weiterbildungsreglement zu regeln.
+Werden von einer Trägerschaft verschiedene Weiterbildungen angeboten, die sich inhaltlich stark überschneiden (beispielsweise ein CAS und ein MAS), ist die Anerkennung der Kreditpunkte für Studierende, welche beide Weiterbildungsangebote konsekutiv absolvieren, im Weiterbildungsreglement zu regeln. *
 3
 
-ECTS-Punkte von Abschlussarbeiten aus anderen (Weiterbildungs-)Lehrgängen und
-Programmen können grundsätzlich nicht angerechnet werden.
+ECTS-Punkte von Abschlussarbeiten aus anderen Lehrgängen und Weiterbildungsangeboten können grundsätzlich nicht angerechnet werden. *
 
 § 13
 
@@ -312,7 +292,7 @@ Kompetenzen.
 
 2
 
-Es können die folgenden Leistungsnachweise gehandhabt werden:
+Es können die folgenden Leistungsnachweise durchgeführt werden: *
 a.
 schriftliche oder mündliche Prüfungen,
 b.
@@ -329,6 +309,10 @@ der Studienleitung zulässig.
 Weiterbildungsmaster-Lehrgänge umfassen eine schriftliche Abschlussarbeit. Für Zertifikats- und Diplomlehrgänge kann das Reglement eine schriftliche Abschlussarbeit
 vorsehen.
 
+6
+
+Nr. 539i
+
 § 14
 
 Leistungsbewertungen
@@ -339,12 +323,6 @@ b.
 5,5.......................sehr gut / B................very good
 c.
 5..................................gut / C........................good
-1
-
-6
-
-Nr. 539i
-
 d.
 4,5................befriedigend / D..............satisfactory
 e.
@@ -353,10 +331,12 @@ f.
 3,5–1.............ungenügend / F...........................fail
 2
 Für Studienleistungen kann statt einer Note die Wertung «bestanden» (pass) beziehungsweise «nicht bestanden» (fail) erteilt werden.
+1
+
 3
 
-Bei international ausgerichteten Weiterbildungsprogrammen soll neben der nationalen
-Notenskala zusätzlich die ECTS-Notenskala (in Klammern) angewendet werden.
+Bei international ausgerichteten Weiterbildungsangeboten soll neben der nationalen
+Notenskala zusätzlich die ECTS-Notenskala (in Klammern) angewendet werden. *
 
 § 15
 
@@ -364,13 +344,14 @@ Unkorrektheiten bei Prüfungen
 Es ist unzulässig, während einer Prüfung
 a.
 andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
-b.
-mit anderen Personen Informationen auszutauschen,
+b. * mit anderen Personen Informationen auszutauschen oder sie bei der Abfassung
+der Prüfung zu unterstützen,
 c.
 die Ruhe im Raum absichtlich zu stören.
 2
 Im Falle von Unkorrektheiten kann auf «nicht bestanden» (fail) beziehungsweise die
-Note 1 in der betreffenden Prüfung erkannt werden. Die Studienleitung trifft den Entscheid nach Anhören der fehlbaren Person.
+Note 1 in der betreffenden Prüfung erkannt werden. Die Studienleitung entscheidet nach
+Anhören der fehlbaren Person. Vorbehalten bleiben Sanktionen und Massnahmen gemäss § 48 und § 57 des Universitätsstatuts5. *
 1
 
 § 16
@@ -382,55 +363,57 @@ die fachliche Mithilfe von Drittpersonen in Anspruch zu nehmen,
 b.
 aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate); es gelten die universitären und fakultären Bestimmungen zu Plagiaten und unredlichem Verhalten
 in der Wissenschaft.
+1bis
+Schriftliche Arbeiten von Studierenden können zum Zweck der Überprüfung auf Plagiat mit entsprechender Software analysiert werden. Dazu können sie in einer Datenbank
+gespeichert und zur Überprüfung von Arbeiten Dritter verwendet werden. *
+1
+
 2
+
 Im Fall von Unkorrektheiten kann auf «nicht bestanden» (fail) beziehungsweise die
 Note 1 in der betreffenden Arbeit oder Präsentation erkannt werden. Die Studienleitung
-entscheidet nach Anhören der fehlbaren Person.
-1
+entscheidet nach Anhören der fehlbaren Person. Vorbehalten bleiben Sanktionen und
+Massnahmen gemäss § 48 und § 57 des Universitätsstatuts6. *
+5
+6
+
+SRL Nr. 539c
+SRL Nr. 539c
+
+Nr. 539i
+
+7
 
 3
 
-Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Präsentationen richtet sich nach § 19 des Statuts der Universität Luzern 6.
+Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Präsentationen richtet sich nach § 72 Absatz 3 des Universitätsstatuts. *
 
 § 17
 
 Nichtbestehen und Wiederholen von Leistungsnachweisen
 Das Weiterbildungsreglement regelt die Folgen beim Nichtbestehen sowie das Wiederholen von Leistungsnachweisen. Dafür sind die folgenden Prinzipien zu beachten:
-a.
-Der Weiterbildungslehrgang oder das Weiterbildungsprogramm ist bestanden,
-wenn 1) die notwendige Anzahl ECTS-Punkte erreicht ist und 2) alle im Weiterbildungsreglement definierten obligatorischen Leistungsnachweise bestanden
-sind.
+a. * Die Weiterbildung ist bestanden, wenn 1) die notwendige Anzahl ECTS-Punkte
+erreicht ist und 2) alle im Weiterbildungsreglement definierten obligatorischen
+Leistungsnachweise bestanden sind.
 b.
 Wer einen ungenügenden Leistungsnachweis erzielt hat, kann den Leistungsnachweis einmal wiederholen.
-1
-
-6
-
-SRL Nr. 539c
-
-Nr. 539i
 c.
-
-7
-
 Die Studienleitung kann zusätzliche Leistungsnachweise (z. B. schriftliche Arbeiten) für Studierende anbieten, welche die erforderliche Anzahl ECTS-Punkte nicht
 erreichen.
+d.
 Teilnehmerinnen und Teilnehmer, deren Leistungsnachweise als ungenügend bewertet werden, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
+e.
 Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden,
 kann sie oder er innert einer Frist von dreissig Tagen nach Erhalt der Bewertung
 eine anfechtbare Verfügung verlangen.
-
-d.
-e.
+1
 
 § 18
 
 Abschlüsse
-Die für Weiterbildungslehrgänge und -programme verliehenen Abschlüsse lauten wie
-folgt:
-a.
-für einen Weiterbildungsmasterlehrgang: «Master of Advanced Studies (MAS) in
-[Thematik] der Universität Luzern»,
+Die für Weiterbildungen verliehenen Abschlüsse lauten wie folgt: *
+a. * für einen Weiterbildungsmaster-Lehrgang: «Master of Advanced Studies (MAS)
+in [Thematik] der Universität Luzern»,
 b.
 für einen Diplomlehrgang «Diploma of Advanced Studies (DAS) in [Thematik]
 der Universität Luzern»,
@@ -456,13 +439,16 @@ Neben der Abschlussurkunde wird ein Diploma Supplement und/oder Zeugnis ausgeste
 
 2
 
-Bei gemeinsamen Weiterbildungslehrgängen und -programmen (Joint Degrees) werden
-alle teilnehmenden Institutionen aufgelistet.
+Bei gemeinsamen Weiterbildungen (Joint Degrees) werden alle teilnehmenden Institutionen aufgelistet. *
+
+8
+
+Nr. 539i
+
 3
 
-Wer den Weiterbildungslehrgang oder das Weiterbildungsprogramm endgültig nicht
-besteht, erhält auf Wunsch einen Ausweis über die bestandenen Leistungsnachweise
-(Academic Record).
+Wer die Weiterbildung endgültig nicht besteht, erhält auf Wunsch einen Ausweis über
+die bestandenen Leistungsnachweise (Academic Record). *
 
 § 20
 
@@ -471,14 +457,8 @@ Gegen Entscheide kann nach den Vorschriften des Gesetzes über die Verwaltungsre
 werden.
 1
 
-7
-
-SRL Nr. 40
-
-8
 2
 
-Nr. 539i
 Die Beschwerdefrist beträgt 30 Tage.
 
 § 21
@@ -504,14 +484,32 @@ Weiterbildungsangebote können auch durch Drittmittel finanziert werden.
 2
 
 Die Studiengebühren werden durch die Trägerschaft des jeweiligen Weiterbildungsangebotes im Rahmen der finanziellen Vorgaben der Schulgeldverordnung vom 3. März
-201511 festgelegt.
+201511 festgelegt. *
 3
 
 Alle Angebote kommen für die verursachten direkten Kosten wie Personalkosten, Dozierendenhonorare, externe Marketingkosten und externe Raum- und Infrastrukturkosten
 auf.
 4
 
-Alle Angebote leisten eine Strukturkostenpauschale von 6 Prozent auf die eingenommenen Studiengebühren. Damit werden sämtliche indirekten, zentralen Kosten der Universität Luzern wie die internen Raum-, Infrastruktur-, Marketing- und Administrationskosten gedeckt.
+Alle Angebote leisten eine Strukturkostenpauschale von 6 Prozent auf den eingenommenen Studiengebühren. Damit werden sämtliche indirekten zentralen Kosten der Universität wie die internen Raum-, Infrastruktur-, Marketing- und Administrationskosten
+gedeckt. *
+
+7
+8
+9
+10
+11
+
+SRL Nr. 40
+SRL Nr. 51, SRL Nr. 52
+SRL Nr. 539a
+Beschluss des Universitätsrates vom 17. Dezember 2021
+SRL Nr. 544
+
+Nr. 539i
+
+9
+
 5
 
 Fehlende Inanspruchnahme zentraler universitärer Leistungen berechtigt nicht zu einer
@@ -528,25 +526,10 @@ b.
 zur Reinvestition in bestehende und künftige Weiterbildungsangebote,
 c.
 für Forschungsprojekte im Zusammenhang mit der Weiterbildung.
+2
+Der restliche Ertragsüberschuss wird in der Rechnung der jeweiligen Trägerschaft ausgewiesen.
 1
 
-8
-9
-10
-11
-
-SRL Nr. 51, SRL Nr. 52
-SRL Nr. 539a
-Beschluss des Universitätsrates vom 17. Dezember 2021
-SRL Nr. 544 § 1 Ziff. 5
-
-Nr. 539i
-
-9
-
-2
-
-Der restliche Ertragsüberschuss wird in der Rechnung der jeweiligen Trägerschaft ausgewiesen.
 3
 
 Ein Defizit verbleibt nach Auflösung allfällig verfügbarer Rücklagen in der Rechnung
@@ -558,24 +541,25 @@ werden.
 
 § 24
 
-Einführung neuer Weiterbildungsangebote
-
-Zur Einführung eines neuen strukturierten Lehrgangs12 ist ein Antrag mit folgendem
-Inhalt vorzubereiten:
-a.
-neues Weiterbildungsreglement im Sinne von § 26 Ziffer 1 dieses Reglements,
+Einführung und Änderung von Weiterbildungsangeboten *
+Zur Einführung und Änderung eines strukturierten Lehrgangs ist ein Antrag mit folgendem Inhalt vorzubereiten: *
+a. * neues Weiterbildungsreglement im Sinne von § 26 Ziffer 1,
 b.
 operative Beurteilung durch die Trägerschaft (Business-Plan mit Budget, Zeitplan
 und Markteinschätzung),
 c.
 wissenschaftliche Beurteilung durch die designierte Studienleitung (Curriculum).
-2
-Bei den eigenen Angeboten der Weiterbildungsakademie ist der Antrag an die Weiterbildungskommission zu richten.
+1bis
+Eine Änderung eines strukturierten Lehrgangs ist ohne erneute Antragstellung möglich, wenn die Änderung nicht der Einführung eines neuen Lehrgangs gleichkommt. §
+26 bleibt vorbehalten. *
 1
 
+2
+
+Bei den eigenen Angeboten der Weiterbildungsakademie ist der Antrag an die Weiterbildungskommission zu richten.
 3
 
-Bei allen übrigen Angeboten ist der Antrag an die entsprechende Fakultäts- beziehungsweise Departementsversammlung zu richten.
+Bei allen übrigen Angeboten ist der Antrag an die entsprechende Fakultätsversammlung zu richten. *
 4
 
 Unterstützte Anträge werden der Erweiterten Universitätsleitung, dem Senat und dem
@@ -585,33 +569,27 @@ Universitätsrat zur Genehmigung vorgelegt.
 Die Trägerschaften können im Rahmen ihrer Budgetverantwortung eine Vorfinanzierung vorsehen. Darüber hinaus gehende Risikogarantien sind dem Senat zu beantragen.
 Der Business-Plan hat in jedem Fall die angestrebte mittelfristige Deckung der Vorfinanzierung auszuweisen.
 
+10
+
+Nr. 539i
+
 § 25
 
 Corporate Design
-Die Vorgaben des Corporate Design der Universität Luzern gelten auch für die Weiterbildung. Der Auftritt erfolgt unter dem Logo der Universität Luzern. Details sind mit der
-Universitätskommunikation abzusprechen.
+Die Vorgaben des Corporate Design der Universität Luzern gelten auch für die Weiterbildung. Der Auftritt erfolgt unter dem Logo der Universität. Details sind mit der Universitätskommunikation abzusprechen. *
 1
 
 2
 
-Die Weiterbildungsangebote sind grundsätzlich in die Webseiten der Universität Luzern integriert. Bei Kooperationen können abweichende Regelungen vereinbart werden.
-Die Verwendung eigener Internetadressen ist zulässig.
-
-12
-
-SRL Nr. 539i § 2 Ziff. 1 lit. b
-
-10
-
-Nr. 539i
+Die Weiterbildungsangebote sind grundsätzlich in die Webseiten der Universität integriert. Bei Kooperationen können abweichende Regelungen vereinbart werden. Die Verwendung eigener Internetadressen ist zulässig. *
 
 2 Weiterbildungsreglemente
 § 26
 
 Erlass und Revision von Weiterbildungsreglementen
 Strukturierte Lehrgänge bedürfen eines Weiterbildungsreglements. Dieses wird auf
-Antrag einer Fakultät, eines Departements oder der Weiterbildungskommission im Senat
-behandelt und dem Universitätsrat zum Erlass beantragt. 13
+Antrag einer Fakultät oder der Weiterbildungskommission im Senat behandelt und dem
+Universitätsrat zum Erlass beantragt. *
 1
 
 2
@@ -628,11 +606,9 @@ b.
 die Ernennung der Programmleitung sowie deren Verantwortlichkeiten,
 c.
 das Verfahren der Zulassung zur Weiterbildung,
-d.
-die Lernziele des Lehrgangs respektive des Programms,
-e.
-die Lehrveranstaltungen beziehungsweise Module sowie die zu erbringenden
-Leistungsnachweise,
+d. * die Lernziele,
+e. * die Lehrveranstaltungen beziehungsweise Module (§ 12 Abs. 1bis) sowie die zu
+erbringenden Leistungsnachweise,
 f.
 die Ausstellung und Verleihung von Abschlussurkunden,
 g.
@@ -640,8 +616,16 @@ die Massnahmen der Qualitätssicherung, einschliesslich der Evaluation der Lehre
 h.
 die Entschädigung der Dozierenden, der Prüfenden und gegebenenfalls weiterer
 Funktionsträgerinnen und Funktionsträger in Weiterbildungen unter Beachtung
-der Richtlinien für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern. 14
+der Richtlinien für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern.12
 1
+
+12
+
+Beschluss des Universitätsrates vom 17. Dezember 2021
+
+Nr. 539i
+
+11
 
 3 Übergangsbestimmungen
 § 28
@@ -649,48 +633,612 @@ der Richtlinien für Honorare im Bereich der Weiterbildung und bei wissenschaftl
 
 Die bestehenden Weiterbildungsreglemente sind bis 31. Juli 2025 auf dieses Rahmenreglement anzupassen.
 
-13
-14
-
-SRL Nr. 539 § 16 Ziff. 1 lit. g
-Beschluss des Universitätsrates vom 17. Dezember 2021
-
-Nr. 539i
-
-11
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-30.06.2022
-
-Inkrafttreten
-01.08.2022
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2022-043
-
 12
 
 Nr. 539i
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 2
+§2
+§ 2 Abs. 1, a.
+§ 2 Abs. 2
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 1, c.
+§ 4 Abs. 1, d.
+§ 5 Abs. 1
+§ 6 Abs. 3, a.
+§ 6 Abs. 3, b.
+§ 6 Abs. 3, c.
+§ 6 Abs. 3, d.
+§ 7 Abs. 1
+§ 7 Abs. 2, a.
+§ 7 Abs. 2, b.
+§ 7 Abs. 3, c.
+§ 7 Abs. 4
+§ 7 Abs. 4, c.
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 10 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 1, c.
+§ 11 Abs. 2
+§ 11 Abs. 4
+§ 11 Abs. 5
+§ 12 Abs. 1
+§ 12 Abs. 1bis
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 13 Abs. 2
+§ 14 Abs. 3
+§ 15 Abs. 1, b.
+§ 15 Abs. 2
+§ 16 Abs. 1bis
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 1, a.
+§ 18 Abs. 1
+§ 18 Abs. 1, a.
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 22 Abs. 2
+§ 22 Abs. 4
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 1, a.
+§ 24 Abs. 1bis
+§ 24 Abs. 3
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 26 Abs. 1
+§ 27 Abs. 1, d.
+§ 27 Abs. 1, e.
+
 Beschlussdatum
 30.06.2022
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
 
 Inkrafttreten
 01.08.2022
-
-Element
-Erlass
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2022-043
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+
+Nr. 539i
+
+13
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+30.06.2022
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+26.06.2024
+
+Inkrafttreten
+01.08.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Element
+Erlass
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 2
+§2
+§ 2 Abs. 1, a.
+§ 2 Abs. 2
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 1, c.
+§ 4 Abs. 1, d.
+§ 5 Abs. 1
+§ 6 Abs. 3, a.
+§ 6 Abs. 3, b.
+§ 6 Abs. 3, c.
+§ 6 Abs. 3, d.
+§ 7 Abs. 1
+§ 7 Abs. 2, a.
+§ 7 Abs. 2, b.
+§ 7 Abs. 3, c.
+§ 7 Abs. 4
+§ 7 Abs. 4, c.
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 10 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 1, c.
+§ 11 Abs. 2
+§ 11 Abs. 4
+§ 11 Abs. 5
+§ 12 Abs. 1
+§ 12 Abs. 1bis
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 13 Abs. 2
+§ 14 Abs. 3
+§ 15 Abs. 1, b.
+§ 15 Abs. 2
+§ 16 Abs. 1bis
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 1, a.
+§ 18 Abs. 1
+§ 18 Abs. 1, a.
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 22 Abs. 2
+§ 22 Abs. 4
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 1, a.
+§ 24 Abs. 1bis
+§ 24 Abs. 3
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 26 Abs. 1
+§ 27 Abs. 1, d.
+§ 27 Abs. 1, e.
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2022-043
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
+G 2024-042
