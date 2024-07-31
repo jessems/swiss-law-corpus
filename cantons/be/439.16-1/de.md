@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231270/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten
 in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)
-vom 22.06.2006 (Stand 01.08.2023)
+vom 22.06.2006 (Stand 01.08.2024)
 
 1 Allgemeine Bestimmungen
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Die Vereinbarung regelt die Abgeltung der Vereinbarungskantone an die
 Kosten des beruflichen Unterrichts sowie an die Kosten der beruflichen Vollzeitausbildungen.
@@ -31,8 +30,7 @@ Zuständigkeit.
 
 Sie trägt damit zu einer koordinierten Berufsbildungspolitik bei.
 
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Die Vereinbarung gilt für den Bereich der beruflichen Grundbildung gemäss
 Artikel 12 bis 25 des Bundesgesetzes vom 13. Dezember 2002 über die
@@ -46,8 +44,7 @@ Bundesgesetz über die Berufsbildung unterstellten Ausbildungsgänge.
 
 Zwei oder mehrere Kantone können von dieser Vereinbarung abweichende
 Regelungen treffen.
-Art. 3
-Grundsätze
+Art. 3 Grundsätze
 1
 Die Vereinbarungskantone entrichten für Lernende an ausserkantonalen Ausbildungsstätten für den beruflichen Unterricht sowie für berufliche Vollzeitausbildungen je einheitliche Beiträge.
 2
@@ -72,8 +69,7 @@ SR 412.10
 
 Die Vereinbarungskantone sorgen dafür, dass die Bestimmungen dieser Vereinbarung sinngemäss angewendet werden, wenn Lernende der Vereinbarungskantone Schulen besuchen, die von Gemeinden, Gemeindeverbänden,
 Berufsverbänden, Betrieben oder gemeinnützigen Organisationen geführt werden.
-Art. 4
-Zahlungspflichtiger Kanton
+Art. 4 Zahlungspflichtiger Kanton
 1
 Für den beruflichen Unterricht an Berufsfachschulen ist der Lehrortskanton
 zahlungspflichtig. Dieser entscheidet im Einvernehmen mit dem Schulortskanton über eine Zuweisung zu einer ausserkantonalen Berufsfachschule. Die Anmeldung erfolgt gemäss Praxis des Schulortskantons.
@@ -107,8 +103,7 @@ in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz d
 Vormundschaftsbehörde.
 
 2 Beiträge
-Art. 5
-Festsetzung der Beiträge
+Art. 5 Festsetzung der Beiträge
 1
 Für die Abgeltung gelten Pauschalbeiträge, abgestuft nach dem Ausbildungsmodell (Vollzeit/Teilzeit/Einzellektion).
 
@@ -138,8 +133,7 @@ Der Beitrag ist jeweils für ein volles Schuljahr geschuldet. Das Stichdatum fü
 die Ermittlung der Schülerzahl wird im Anhang festgelegt.
 
 3 Abgeltung weiterer Leistungen
-Art. 6
-Verfahren für weitere Leistungen
+Art. 6 Verfahren für weitere Leistungen
 1
 Die schweizerische Berufsbildungsämter-Konferenz (SBBK) ist als Fachkonferenz der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 (EDK) zuständig für die Antragstellung an die Konferenz der Vereinbarungskantone bezüglich weiterer Leistungen gemäss Absatz 2.
@@ -171,8 +165,7 @@ Abs. 2 auf die im eigenen Kanton geltenden Grundsätze beschränken.
 4
 
 4 Vollzug
-Art. 7
-Konferenz der Vereinbarungskantone
+Art. 7 Konferenz der Vereinbarungskantone
 1
 Die Konferenz der Vereinbarungskantone setzt sich aus je einer Vertretung
 der Kantone zusammen, die der Vereinbarung beigetreten sind. Der Bund kann
@@ -194,8 +187,7 @@ Dritteln der Konferenzmitglieder.
 
 Die Vorbereitung der Geschäfte für die Konferenz der Vereinbarungskantone
 obliegt dem Vorstand der EDK.
-Art. 8
-Geschäftsstelle
+Art. 8 Geschäftsstelle
 1
 Die Geschäftsstelle wird vom Generalsekretariat der EDK geführt.
 2
@@ -222,8 +214,7 @@ Arbeitsgruppe ein.
 
 Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung sind
 durch die Vereinbarungskantone nach Massgabe der Bevölkerungszahl zu tragen. Sie werden ihnen jährlich in Rechnung gestellt.
-Art. 9
-Schiedsinstanz
+Art. 9 Schiedsinstanz
 1
 Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung
 ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein
@@ -246,28 +237,24 @@ März 1969 finden Anwendung.
 Das Schiedsgericht entscheidet endgültig.
 
 5 Übergangs- und Schlussbestimmungen
-Art. 10
-In Krafttreten
+Art. 10 In Krafttreten
 1
 Die Vereinbarung tritt in Kraft, wenn ihr 15 Kantone beigetreten sind, frühestens aber auf den Beginn des Schuljahres 2007/2008.
-Art. 11
-
-Ausserkraftsetzung der Interkantonalen Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung vom 30. August 2001
+Art. 11 Ausserkraftsetzung der Interkantonalen Vereinbarung über Beiträge
+der Kantone an Schul- und Ausbildungskosten in der Berufsbildung vom 30.
+August 2001
 1
 Die Konferenz der Vereinbarungskantone der Interkantonalen Vereinbarung
 über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung vom 30. August 2001 entscheidet über den Zeitpunkt der Ausserkraftsetzung dieser genannten Vereinbarung.
-Art. 12
-Kündigung
+Art. 12 Kündigung
 1
 Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils
 auf den 30. September durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitrittsjahren.
-Art. 13
-Weiterdauer der Verpflichtungen
+Art. 13 Weiterdauer der Verpflichtungen
 1
 Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus dieser Vereinbarung für die zum Zeitpunkt des Austritts in Ausbildung befindlichen
 Personen bestehen.
-Art. 14
-Fürstentum Liechtenstein
+Art. 14 Fürstentum Liechtenstein
 1
 Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage
 seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten
@@ -348,17 +335,29 @@ Mittelschul- und Berufsbildungsamt
 Kasernenstrasse 27
 3000 Bern 22
 Sie ist auch auf Internet verfügbar unter: http://www.edk.ch > Themen > Bildungsfinanzierung > Berufsfachschulen
+Art. A1-7 *
+1
+Die Änderung vom 28. Oktober 2022 des Anhangs zur BFSV wird nur in Form
+eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter: http://www.edk.ch > Themen > Bildungsfinanzierung > Berufsfachschulen
 
+9
 Bern, 22. Juni 2006
 
+439.16-1
 Im Namen der Schweizerischen Konferenz
 der kantonalen Erziehungsdirektoren
 Der Präsident: Hans Ulrich Stöckling
 Der Generalsekretär: Hans Ambühl
 
-9
-
 439.16-1
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -370,6 +369,7 @@ Beschluss
 25.10.2019
 30.10.2020
 21.10.2021
+28.10.2022
 
 Inkrafttreten
 01.08.2007
@@ -380,6 +380,7 @@ Inkrafttreten
 01.08.2021
 01.08.2022
 01.08.2023
+01.08.2024
 
 Element
 Erlass
@@ -390,11 +391,13 @@ Art. A1-3
 Art. A1-4
 Art. A1-5
 Art. A1-6
+Art. A1-7
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -410,10 +413,11 @@ BAG-Fundstelle
 21-024
 21-086
 22-017
+24-005
+
+11
 
 439.16-1
-
-10
 
 Änderungstabelle - nach Artikel
 Element
@@ -425,6 +429,7 @@ Art. A1-3
 Art. A1-4
 Art. A1-5
 Art. A1-6
+Art. A1-7
 
 Beschluss
 22.06.2006
@@ -435,6 +440,7 @@ Beschluss
 25.10.2019
 30.10.2020
 21.10.2021
+28.10.2022
 
 Inkrafttreten
 01.08.2007
@@ -445,11 +451,13 @@ Inkrafttreten
 01.08.2021
 01.08.2022
 01.08.2023
+01.08.2024
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -465,3 +473,4 @@ BAG-Fundstelle
 21-024
 21-086
 22-017
+24-005
