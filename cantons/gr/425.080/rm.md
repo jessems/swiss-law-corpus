@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.080"
 title: "Verordnung über Beitragszahlungen und Gebühren im Mittelschulwesen des Kantons Graubünden"
 lang: "rm"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/237604/rm"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/245615/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9897"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart pajaments da contribuziuns e taxas en
 ils fatgs da scola media dal chantun Grischun (OCTSM)
-dals 02-07-2019 (versiun dals 01-08-2019)
+dals 02-07-2019 (versiun dals 01-08-2024)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 2 da fanadur 2019
@@ -78,7 +78,7 @@ d'examen.
 2
 Las contribuziuns chantunalas sa basan sin 38 emnas d'instrucziun.
 L'indemnisaziun da l'emna d'examen è cuntegnida en la pauschala da basa tenor
-l'artitgel 25 da la lescha davart las scolas medias3).
+l'artitgel 25 da la lescha davart las scolas medias4).
 3
 Las scolas medias ston annunziar a l'uffizi entaifer 10 dis – tenor sias directivas –
 entradas, midadas, sortidas, absenzas pervia da malsogna u pervia d'accident sco er
@@ -98,17 +98,17 @@ imputablas per l'onn da scola scadent.
 Il departament relascha las disposiziuns per calcular las contribuziuns chantunalas
 pro rata temporis.
 Art. 7
-Garanzia da la qualitad
+Svilup da la qualitad e garanzia da la qualitad *
 1
-Las scolas medias èn obligadas d'acquistar in certificat da qualitad extern
-determinà da la regenza.
+Las scolas medias han in sistem per il svilup da la qualitad e per la garanzia da la
+qualitad tenor las prescripziuns da la Regenza e laschan evaluar quel en intervals
+regulars tras in post spezialisà extern designà da la Regenza. *
 2
-La regenza po pajar ina contribuziun als custs per la certificaziun da las scolas
-medias.
+Il chantun po surpigliar ils custs per l'evaluaziun externa. *
 3
-Las scolas medias concedan a l'uffizi invista dals rapports dal post d'evaluaziun e
-da certificaziun.
-3)
+L'uffizi relascha prescripziuns per realisar las evaluaziuns externas. *
+
+4)
 
 2
 
@@ -125,7 +125,7 @@ scola, per examens externs da certificats da lingua e d'informatica e per pursch
 cumplementaras.
 2
 Ils custs per examens da certificats da lingua tenor l'artitgel 14 alinea 2 da
-l'ordinaziun davart il gimnasi2) van a quint dal chantun per scolaras e scolars cun
+l'ordinaziun davart il gimnasi5) van a quint dal chantun per scolaras e scolars cun
 dretg da survegnir contribuziuns. Las scolas medias privatas annunzian a l'uffizi ils
 custs correspundents fin ils 15 da fanadur.
 Art. 9
@@ -133,8 +133,8 @@ Daners da scola
 1
 Scolaras e scolars cun dretg da survegnir contribuziuns, che frequentan l'emprim
 fin il quart onn da scolaziun dal gimnasi da 4 onns sco er l'emprim fin il terz onn da
-scolaziun da la scola media commerziala u spezialisada, ston pajar 640 francs per
-onn sco daners da scola.
+scolaziun da la scola media commerziala, da la scola media d'informatica u da la
+scola media spezialisada, ston pajar 640 francs per onn sco daners da scola. *
 2
 Per scolaras e scolars da las scolas medias privatas, per las qualas ed ils quals na
 vegnan pajadas naginas contribuziuns chantunalas, valan las tariffas da la scola
@@ -166,7 +166,7 @@ Per absolver l'examen d'admissiun chantunal sto vegnir pajada ina taxa da
 2
 Per far la maturitad spezialisada suenter avair terminà la scola media spezialisada
 cun success, sto vegnir pajada ina taxa da 460 francs.
-2)
+5)
 
 DG 425.050
 
@@ -175,8 +175,9 @@ DG 425.050
 425.080
 3
 
-En il quart onn da scolaziun da la scola media commerziala, en il qual vegn fatg il
-praticum lung, sto vegnir pajada ina taxa da 460 francs.
+Il quart onn da scolaziun da la scola media commerziala e da la scola media
+d'informatica, en il qual vegn fatg il praticum lung, sto vegnir pajada ina taxa da
+460 francs. *
 4
 Scolaras e scolars cun dretg da survegnir contribuziuns, che n'han betg reussì
 l'examen final e che cumparan anc ina giada a l'examen senza avair repetì la classa
@@ -186,9 +187,9 @@ Termins da pajament e cumpetenza
 1
 Ils daners da scola ston vegnir pajads fin ils 31 da schaner. Il quint vegn tramess da
 las scolas medias. La taxa per far la maturitad spezialisada, per far il praticum lung
-da la scola media commerziala sco er per repeter in examen final betg reussì senza
-avair repetì anc ina giada la classa finala, sto vegnir pajada, suenter ch'ella è vegnida
-messa a quint da las scolas medias.
+da la scola media commerziala e da la scola media d'informatica sco er per repeter in
+examen final betg reussì senza avair repetì anc ina giada la classa finala, sto vegnir
+pajada, suenter ch'ella è vegnida messa a quint da las scolas medias. *
 2
 La taxa per absolver l'examen d'admissiun chantunal vegn messa a quint da l'uffizi
 suenter che l'annunzia è vegnida inoltrada.
@@ -226,7 +227,7 @@ Per constituir u per prolungar ina incarica da prestaziun inoltreschan las scola
 medias che na vegnan betg purtadas dal chantun, a l'uffizi – fin ils 31 da fanadur da
 l'onn precedent – ina dumonda en scrit che cuntegna las cumprovas davart
 l'adempliment da las premissas tenor l'artitgel 12 da la lescha davart las scolas
-medias1) e che consista dals suandants documents:
+medias6) e che consista dals suandants documents:
 a)
 quint annual, preventiv, plan da finanzas sur 4 onns sco er indicaturs da
 finanzas;
@@ -255,13 +256,12 @@ descripziun dal concept da scolaziun e dal concept linguistic;
 c)
 prognosa da la valurisaziun.
 3
-Il rapport sto vegnir tramess a l'uffizi mintga onn fin ils 31 d'october tenor las
-prescripziuns da l'incarica da prestaziun ch'è vegnida concedida per la perioda da
-rendaquint correspundenta.
+Il rapport sto vegnir tramess a l'uffizi tenor las prescripziuns da l'incarica da
+prestaziun ch'è vegnida concedida per la perioda da rendaquint correspundenta. *
 Art. 16
 2. cuntegn
 1
-Cumplementarmain a l'artitgel 11 da la lescha davart las scolas medias 2) cuntegna
+Cumplementarmain a l'artitgel 11 da la lescha davart las scolas medias 7) cuntegna
 l'incarica da prestaziun:
 a)
 l'indicaziun da las partidas da contract e da la perioda da contract;
@@ -271,8 +271,9 @@ c)
 en cas da scolas medias che na vegnan betg purtadas dal chantun: la
 suttascripziun da l'organ strategic suprem e d'ina commembra u d'in
 commember da la regenza;
-1)
-2)
+
+6)
+7)
 
 DG 425.100
 DG 425.100
@@ -350,7 +351,7 @@ professiunala cun pedagogia sco champ da professiun; l'instrucziun sto vegnir da
 da persunas d'instrucziun che han rumantsch respectivamain talian sco emprima
 lingua.
 3
-La pauschala da lingua tenor la lescha davart las scolas medias 1) resta la medema,
+La pauschala da lingua tenor la lescha davart las scolas medias 8) resta la medema,
 independentamain dal dumber da roms che vegnan instruids en moda immersiva.
 4
 Las scolas medias privatas communitgeschan a l'uffizi fin ils 15 da fanadur las
@@ -385,7 +386,7 @@ partenadi cun in institut da scola auta en il sectur spezial sport, per ils sect
 ed art figurativ il partenadi cun ina scola auta d'art e per ils secturs matematica e
 scienzas natiralas il partenadi cun in'universitad u cun ina scola politecnica federala.
 
-1)
+8)
 
 DG 425.100
 
@@ -448,12 +449,12 @@ Situaziun finanziala d'urgenza
 1. definiziun
 1
 Sco situaziun finanziala d'urgenza vala per ina societad anonima il causal da la
-perdita da chapital tenor l'artitgel 725 alinea 1 da la lescha federala davart la
-cumplettaziun dal cudesch civil svizzer (tschintgavla part: dretg d'obligaziuns)1).
+perdita da chapital tenor l'artitgel 725a alinea 1 da la Lescha federala davart la
+cumplettaziun dal Cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns) 9). *
 2
 Sco situaziun finanziala d'urgenza vala per ina fundaziun il causal da la
 constataziun d'ina surdebitaziun tras il post da revisiun tenor l'artitgel 84a alinea 2
-dal cudesch civil svizzer2).
+dal cudesch civil svizzer10).
 3
 Per scolas cun autras furmas giuridicas vegn fixada la definiziun da la situaziun
 finanziala d'urgenza en la cunvegna da prestaziun.
@@ -462,7 +463,7 @@ Art. 27
 1
 Per cuvrir ils custs currents en cas d'ina situaziun finanziala d'urgenza mainan las
 scolas medias privatas il conto "reservas liadas a l'intent, situaziun d'urgenza" en la
-dimensiun tenor la lescha davart las scolas medias 3). La cuntravalur dal conto da
+dimensiun tenor la lescha davart las scolas medias 11). La cuntravalur dal conto da
 reserva sto vegnir cuvrida en las activas tras in conto da banca separà. Il saldo dal
 conto da banca sto vegnir cumprovà mintga onn e vegnir armonisà cun il saldo dal
 conto da reserva.
@@ -483,13 +484,13 @@ Assistenza per las lavurs da maturitad spezialisada
 L'assistenza per las lavurs da maturitad spezialisada tras las persunas d'instrucziun
 da las scolas da maturitad spezialisada vegn indemnisada per lavur.
 
-1)
-2)
-3)
+9)
 
 CS 220
 CS 210
+11)
 DG 425.100
+10)
 
 9
 
@@ -502,7 +503,7 @@ lavurs da maturitad spezialisada en ils champs da professiun "sanadad" e "lavur
 sociala" sco er per prender giu ils examens da maturitad spezialisada en il champ da
 professiun "pedagogia" vegnan indemnisads tenor las disposiziuns da l'ordinaziun
 davart las collavuraturas ed ils collavuraturs en uffizi accessoric dal chantun
-Grischun1).
+Grischun12).
 Art. 30
 Maturitad spezialisada "sanadad"
 1
@@ -520,7 +521,7 @@ Execuziun
 1
 L'execuziun è chaussa da l'uffizi.
 
-1)
+12)
 
 10
 
@@ -531,18 +532,63 @@ DG 170.420
 Tabella da las modificaziuns - tenor conclus
 Conclus
 02-07-2019
+29-04-2024
+29-04-2024
+29-04-2024
+03-09-2024
+03-09-2024
+03-09-2024
+03-09-2024
+03-09-2024
+03-09-2024
 
 Entrada en vigur
 01-08-2019
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
 
 Element
 relasch
+Art. 9 al. 1
+Art. 12 al. 3
+Art. 13 al. 1
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 15 al. 3
+Art. 26 al. 1
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2019-013
+2024-009
+2024-009
+2024-009
+2024-025
+2024-025
+2024-025
+2024-025
+2024-025
+2024-025
 
 11
 
@@ -551,17 +597,62 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 9 al. 1
+Art. 12 al. 3
+Art. 13 al. 1
+Art. 15 al. 3
+Art. 26 al. 1
 
 12
 
 Conclus
 02-07-2019
+03-09-2024
+03-09-2024
+03-09-2024
+03-09-2024
+29-04-2024
+29-04-2024
+29-04-2024
+03-09-2024
+03-09-2024
 
 Entrada en vigur
 01-08-2019
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
+01-08-2024
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2019-013
+2024-025
+2024-025
+2024-025
+2024-025
+2024-009
+2024-009
+2024-009
+2024-025
+2024-025

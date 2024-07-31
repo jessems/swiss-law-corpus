@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.080"
 title: "Verordnung über Beitragszahlungen und Gebühren im Mittelschulwesen des Kantons Graubünden"
 lang: "it"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/237604/it"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/245615/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9897"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza concernente il pagamento di contributi e gli
 emolumenti nel settore delle scuole medie superiori del
 Cantone dei Grigioni (OCESMS)
-del 2 luglio 2019 (stato 1 agosto 2019)
+del 2 luglio 2019 (stato 1 agosto 2024)
 
 emanata dal Governo il 2 luglio 2019
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -84,20 +84,13 @@ computabili relative all'anno scolastico che volge al termine.
 Il Dipartimento emana disposizioni per il calcolo dei contributi cantonali pro rata
 temporis.
 Art. 7
-Garanzia della qualità
+Sviluppo della qualità e garanzia della qualità *
 1
-Le scuole medie superiori sono tenute a conseguire un certificato di qualità esterno
-stabilito dal Governo.
+Le scuole medie superiori gestiscono un sistema di sviluppo della qualità e garanzia della qualità secondo le direttive del Governo e lo fanno valutare a cadenza regolare da un servizio specializzato esterno definito dal Governo. *
 2
-Il Governo può concedere un contributo per i costi di certificazione delle scuole
-medie superiori.
+Il Cantone può farsi carico dei costi per le valutazioni esterne. *
 3
-Le scuole medie superiori permettono all'Ufficio di prendere visione dei rapporti
-dell'organo di valutazione e di quello di certificazione.
-
-2
-
-425.080
+L'Ufficio emana direttive relative allo svolgimento delle valutazioni esterne. *
 Art. 8
 Costi per frequentare la scuola
 1
@@ -105,6 +98,10 @@ I costi associati alla frequenza di una scuola media superiore sono a carico
 dell'allievo o dei titolari dell'autorità parentale. Si tratta in particolare dei costi per il
 materiale didattico, le escursioni, le gite scolastiche, gli esami esterni per il conseguimento di certificati linguistici e di informatica nonché per le offerte complementari.
 2
+
+425.080
+2
+
 Per gli allievi aventi diritto a contributi, i costi per gli esami per l'ottenimento di un
 certificato linguistico conformemente all'articolo 14 capoverso 2 dell'ordinanza sul
 liceo sono a carico del Cantone. Le scuole medie superiori private notificano i costi
@@ -113,8 +110,7 @@ Art. 9
 Tassa scolastica
 1
 Gli allievi aventi diritto a contributi che frequentano dal primo al quarto anno di
-formazione del liceo quadriennale nonché dal primo al terzo anno di formazione della scuola media di commercio o della scuola specializzata devono corrispondere
-ogni anno una tassa scolastica di 640 franchi.
+formazione del liceo quadriennale nonché dal primo al terzo anno di formazione della scuola media di commercio, della scuola media di informatica o della scuola specializzata devono corrispondere ogni anno una tassa scolastica di 640 franchi. *
 2
 Per allievi delle scuole medie superiori private per i quali non vengono pagati contributi fanno stato le aliquote specifiche della scuola.
 Art. 10
@@ -138,24 +134,23 @@ Emolumenti
 Per sostenere l'esame d'ammissione cantonale deve essere corrisposto un emolumento di 100 franchi.
 2
 Per il conseguimento della maturità specializzata in seguito alla conclusione positiva della scuola specializzata deve essere corrisposto un emolumento di 460 franchi.
+3
+Nel quarto anno della scuola media di commercio e della scuola media di informatica, durante il quale viene svolto il periodo di pratica di lunga durata, deve essere
+corrisposto un emolumento di 460 franchi. *
+4
+Gli allievi aventi diritto a contributi i quali dopo un esame finale non superato si ripresentano all'esame senza aver ripetuto la classe finale devono corrispondere per
+l'esame un emolumento di 200 franchi.
 
 3
 
 425.080
-3
-
-Nel quarto anno della scuola media di commercio, durante il quale viene svolto il
-periodo di pratica di lunga durata, deve essere corrisposto un emolumento di
-460 franchi.
-4
-Gli allievi aventi diritto a contributi i quali dopo un esame finale non superato si ripresentano all'esame senza aver ripetuto la classe finale devono corrispondere per
-l'esame un emolumento di 200 franchi.
 Art. 13
 Termini di pagamento e competenza
 1
 La tassa scolastica deve essere pagata entro il 31 gennaio. La fatturazione viene effettuata da parte delle scuole medie superiori. L'emolumento per il conseguimento
-della maturità specializzata, per il periodo di pratica di lunga durata della scuola me dia di commercio nonché per l'esame in caso di ripetizione dell'esame finale senza
-ripetizione della classe finale è dovuto dopo la fatturazione da parte delle scuole medie superiori.
+della maturità specializzata, per il periodo di pratica di lunga durata della scuola me dia di commercio e della scuola media di informatica nonché per l'esame in caso di
+ripetizione dell'esame finale senza ripetizione della classe finale è dovuto dopo la
+fatturazione da parte delle scuole medie superiori. *
 2
 L'emolumento per sostenere l'esame d'ammissione cantonale viene fatturato
 dall'Ufficio dopo l'iscrizione.
@@ -173,9 +168,6 @@ contributo comunale per unità allievo computabile.
 Entro il 15 ottobre le scuole medie superiori informano i comuni di domicilio dei
 genitori degli allievi aventi diritto a contributi che frequentano il liceo inferiore presso la scuola media superiore. Al termine del primo semestre fatturano a questi comuni di domicilio un acconto dell'ammontare di 7000 franchi per allievo.
 
-4
-
-425.080
 3. Mandati di prestazioni e forfetarie per scuole medie superiori
 private
 Art. 15
@@ -197,7 +189,12 @@ certificati di qualità attuali e tabella concernente le qualifiche degli insegn
 della scuola;
 d)
 estratto del registro di commercio;
+
+4
+
+425.080
 e)
+
 giornale del conto "Riserve vincolate per situazioni di difficoltà" conformemente all'articolo 27 della presente ordinanza nonché estratto del corrispondente conto bancario negli attivi oppure una garanzia scritta equivalente del
 comune o della regione di ubicazione.
 2
@@ -210,7 +207,7 @@ descrizione della strategia formativa e sulle lingue;
 c)
 previsione relativa al valore aggiunto.
 3
-Il rapporto all'Ufficio deve essere presentato ogni anno entro il 31 ottobre conformemente alle direttive contenute nel mandato di prestazioni conferito per il corrispondente periodo di conteggio.
+Il rapporto all'Ufficio deve essere presentato conformemente alle direttive contenute nel mandato di prestazioni conferito per il corrispondente periodo di conteggio. *
 Art. 16
 2. Contenuto
 1
@@ -226,9 +223,6 @@ d)
 in caso di scuole medie superiori cantonali la firma del rettore e del capoufficio.
 2
 L'Ufficio può stabilire ulteriori contenuti.
-5
-
-425.080
 Art. 17
 Forfetaria d'esercizio
 1
@@ -245,14 +239,21 @@ aumento pari ai contributi corrisposti dai comuni per gli allievi del liceo infe
 e)
 aumento pari ai costi per la manutenzione degli immobili e per l'acquisto del
 mobilio;
+
+5
+
+425.080
 f)
+
+g)
+
 aumento pari a un decimo della spesa per l'acquisto di mobilio e materiale informatico risultata nel corso del risanamento della Scuola cantonale grigione
 Halde e Plessur, la prima volta per l'anno scolastico 2015/16 e l'ultima volta
 per l'anno scolastico 2024/25;
-g)
 aumento pari a un quinto della spesa per l'acquisto di mobilio e materiale informatico risultante nel corso della nuova costruzione della mensa/mediateca,
 la prima volta per l'anno scolastico successivo all'approvazione del conteggio
 finale.
+
 Art. 18
 Forfetaria per costi amministrativi
 1
@@ -272,12 +273,7 @@ materie biologia, storia o geografia. Le lezioni si tengono durante almeno quatt
 due anni consecutivi di scuola specializzata nel campo professionale della pedagogia
 e vanno impartite da insegnanti la cui prima lingua è il romancio rispettivamente
 l'italiano.
-
-6
-
-425.080
 3
-
 La forfetaria per le lingue secondo la legge sulle scuole medie superiori rimane invariata a prescindere dal numero di materie insegnate in modo immersivo.
 4
 Entro il 15 luglio le scuole medie superiori private comunicano all'Ufficio i dati necessari per calcolare le forfetarie per le lingue computabili per l'anno scolastico che
@@ -287,6 +283,10 @@ Forfetaria supplementare
 1
 La forfetaria supplementare viene calcolata quale supplemento alla forfetaria
 d'esercizio e d'investimento dipendente dalle unità allievo computabili.
+
+6
+
+425.080
 Art. 21
 
 Promozione dei talenti
@@ -316,10 +316,6 @@ Art. 23
 Comunicazione della forfetaria d'esercizio approssimativa
 1
 La forfetaria d'esercizio approssimativa per l'anno scolastico in corso viene comunicata a settembre e si basa su una proiezione dei costi netti della scuola media superiore cantonale con sede a Coira per l'anno contabile in corso.
-
-7
-
-425.080
 Art. 24
 Termini di pagamento
 1
@@ -337,6 +333,9 @@ d)
 pagamento individuale con valuta 20 luglio;
 e)
 pagamento a saldo con valuta 20 settembre.
+7
+
+425.080
 Art. 25
 Pagamento a saldo
 1
@@ -347,8 +346,9 @@ Art. 26
 Situazione di difficoltà finanziaria
 1. Definizione
 1
-Per una società anonima è considerata situazione di difficoltà finanziaria la fattispecie della perdita di capitale conformemente all'articolo 725 capoverso 1 della legge federale di complemento del Codice civile svizzero (Libro quinto: Diritto delle
-obbligazioni).
+Per una società anonima è considerata situazione di difficoltà finanziaria la fattispecie della perdita di capitale conformemente all'articolo 725a capoverso 1 della
+legge federale di complemento del Codice civile svizzero (Libro quinto: Diritto delle
+obbligazioni). *
 2
 Per una fondazione è considerata situazione di difficoltà finanziaria la fattispecie
 della constatazione di un'eccedenza di debiti da parte dell'ufficio di revisione conformemente all'articolo 84a capoverso 2 del Codice civile svizzero.
@@ -365,12 +365,7 @@ Il saldo del conto "Riserve vincolate per situazioni di difficoltà" è a dispos
 della direzione strategica di una scuola media superiore privata dopo la notifica al
 Dipartimento riguardo a una situazione di difficoltà finanziaria conformemente
 all'articolo 26.
-
-8
-
-425.080
 3
-
 Qualora la scuola media superiore privata sia in grado di presentare una garanzia
 scritta del comune o della regione di ubicazione nella misura prevista dalla legge
 sulle scuole medie superiori, tale garanzia sostituisce la tenuta del conto di riserva e
@@ -381,6 +376,10 @@ Art. 28
 Accompagnamento durante il lavoro di maturità specializzata
 1
 L'accompagnamento durante il lavoro di maturità specializzata da parte di insegnanti delle scuole di maturità specializzata viene indennizzato per ciascun lavoro.
+
+8
+
+425.080
 Art. 29
 Esperti di materia per la maturità specializzata
 1
@@ -410,37 +409,127 @@ L'esecuzione compete all'Ufficio.
 Tabella modifiche - Secondo decisione
 Decisione
 02.07.2019
+29.04.2024
+29.04.2024
+29.04.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
 
 10
 
 Entrata in vigore
 01.08.2019
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Elemento
 atto normativo
+Art. 9 cpv. 1
+Art. 12 cpv. 3
+Art. 13 cpv. 1
+Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 2
+Art. 7 cpv. 3
+Art. 15 cpv. 3
+Art. 26 cpv. 1
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2019-013
+2024-009
+2024-009
+2024-009
+2024-025
+2024-025
+2024-025
+2024-025
+2024-025
+2024-025
 
 425.080
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 2
+Art. 7 cpv. 3
+Art. 9 cpv. 1
+Art. 12 cpv. 3
+Art. 13 cpv. 1
+Art. 15 cpv. 3
+Art. 26 cpv. 1
 
 Decisione
 02.07.2019
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+29.04.2024
+29.04.2024
+29.04.2024
+03.09.2024
+03.09.2024
 
 Entrata in vigore
 01.08.2019
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2019-013
+2024-025
+2024-025
+2024-025
+2024-025
+2024-009
+2024-009
+2024-009
+2024-025
+2024-025
 
 11
