@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231315/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über die Aufnahme, die Promotion und die
 Abschlussprüfungen an den Fachmittelschulen
 des Kantons Luzern
-vom 14. Dezember 2004 (Stand 1. August 2023)
+vom 14. Dezember 2004 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die
@@ -39,12 +39,12 @@ Soziale Arbeit angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusät
 mit der Fachmaturität (Studiengänge Pädagogik und Musik) abgeschlossen. *
 1
 
+3
+
 Der Abschluss an einer Fachmittelschule öffnet
 a.
 mit dem Fachmittelschulausweis den Zugang zu den entsprechenden höheren
 Fachschulen,
-3
-
 1
 
 *
@@ -72,7 +72,7 @@ Der Kanton Luzern führt Fachmittelschulen in Baldegg, Luzern und Sursee.
 
 Rechtsverweis
 Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des
-Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren 2
+Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren2
 (EDK-Reglement). *
 1
 
@@ -83,10 +83,10 @@ Ausbildungsdauer
 Die Ausbildung an Fachmittelschulen schliesst in der Regel an die 3. Klasse der Sekundarschule an und dauert bis zum Erwerb des Fachmittelschulausweises drei Jahre.
 1
 
-In den Studiengängen Pädagogik und Musik erwerben die Lernenden in einem vierten
-Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche ihnen den Zugang zu einer pädagogischen Hochschule oder zu einer Fachhochschule für Musik ermöglicht. *
 2
 
+In den Studiengängen Pädagogik und Musik erwerben die Lernenden in einem vierten
+Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche ihnen den Zugang zu einer pädagogischen Hochschule oder zu einer Fachhochschule für Musik ermöglicht. *
 3
 
 ... *
@@ -97,8 +97,9 @@ Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität,
 Wechsel des Berufsfeldes
 Ein Wechsel des gewählten Berufsfeldes während der Ausbildung ist möglich.
 
-Fehlen für die Ausbildung im neuen Berufsfeld vorausgesetzte Kompetenzen, sind diese zu erwerben. Die Schulleitung entscheidet über die Art und den Umfang der zu erbringenden ergänzenden Leistungen.
 2
+
+Fehlen für die Ausbildung im neuen Berufsfeld vorausgesetzte Kompetenzen, sind diese zu erwerben. Die Schulleitung entscheidet über die Art und den Umfang der zu erbringenden ergänzenden Leistungen.
 
 § 5
 
@@ -123,15 +124,15 @@ und Freifächer
 Allgemeinbildende Fächer sind Deutsch, Französisch, Englisch, Mathematik, Biologie,
 Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik, Religion/
 Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte Fächer. *
-Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Berufsfeld. *
 2
+
+Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Berufsfeld. *
+3
 
 Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet
 werden, in einem Ensemble der Schule mitzuwirken. Der Unterricht wird in der Regel
 an der kommunalen Musikschule am Standort der Schule belegt. Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt 1030 Franken pro
 Schuljahr. *
-3
-
 4
 
 …*
@@ -142,9 +143,10 @@ Schuljahr. *
 Klassenbestände
 Die Klassenbestände betragen mindestens 14 und höchstens 24 Lernende.
 
+2
+
 Die Dienststelle Gymnasialbildung kann in Absprache mit der Dienststelle Berufs- und
 Weiterbildung Ausnahmen bewilligen. *
-2
 
 § 8
 
@@ -193,11 +195,12 @@ ungenügend
 
 Nr. 438
 
+2
+
 Am Schulstandort Luzern werden das Arbeitsverhalten und das Verhalten in der
 Gemeinschaft je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und
 «nicht erreicht» beurteilt. Im Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und
 «respektvoll mit anderen umgehen» beurteilt. *
-2
 
 3 Organe
 § 10 *
@@ -207,9 +210,11 @@ Die Dienststelle Gymnasialbildung organisiert und koordiniert die pädagogischen
 fachlichen Belange der kantonalen Fachmittelschulen. *
 1
 
+2
+
 Sie trifft alle diesbezüglichen Entscheide im Fachmittelschulbereich, die nicht einer
 anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. *
-2
+3
 
 Sie hat namentlich folgende Aufgaben: Sie
 a. * ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahme- und Abschlussprüfungen an Fachmittelschulen,
@@ -221,7 +226,6 @@ Fachmaturitätsarbeit.
 4
 In personellen und betrieblichen Belangen ist für die Schulstandorte Baldegg und Sursee die Dienststelle Gymnasialbildung und für den Schulstandort Luzern die Dienststelle
 Berufs- und Weiterbildung zuständig. *
-3
 
 § 10a *
 1
@@ -238,13 +242,14 @@ administrative Führung der Fachmittelschule sowie für die Schulentwicklung vor
 Sie kann Befugnisse und Aufgaben delegieren. *
 1
 
+2
+
 Die Schulleitung entscheidet nach den Vorgaben der zuständigen Dienststelle *
 a. * …
 b. * über die Aufnahme der Lernenden,
 c. * über die Zulassung der Lernenden zu den Abschlussprüfungen und über die Dispensationsgesuche in einzelnen Fächern,
 d. * über alle übrigen Fragen des Angebots, der Organisation und des Betriebs, soweit
 dieses Reglement keine anderen Zuständigkeiten vorsieht.
-2
 
 Nr. 438
 
@@ -261,9 +266,10 @@ der Klassenlehrperson geleitet.
 
 Sie entscheidet über die Promotion der Lernenden.
 
+3
+
 In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der
 Klassenkonferenz teil.
-3
 
 § 13
 
@@ -296,39 +302,72 @@ Notenkonferenz
 Die Notenkonferenz setzt sich aus der Schulleitung und den examinierenden Fachlehrpersonen einer Klasse zusammen. Die Schulleitung leitet die Konferenz. *
 1
 
-Die Notenkonferenz entscheidet unter Würdigung der Gesamtleistungen über das Bestehen der Abschlüsse mit Fachmittelschulausweis und legt die Fachnoten der Fachmaturität fest. *
 2
+
+Die Notenkonferenz entscheidet unter Würdigung der Gesamtleistungen über das Bestehen der Abschlüsse mit Fachmittelschulausweis und legt die Fachnoten der Fachmaturität fest. *
+
+4 Aufnahme *
+§ 16 *
+
+Aufnahme
+Voraussetzungen für die definitive Aufnahme in das erste Semester einer Fachmittelschule sind neben dem Abschluss der obligatorischen Schulzeit im laufenden Schuljahr *
+a. * das Erzielen der Zeugnisnoten gemäss Absatz 1quater im zweiten Semester der 2.
+Klasse und im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im
+laufenden oder im vorangegangenen Schuljahr,
+1
 
 6
 
 Nr. 438
 
-4 Aufnahme und Promotion
-§ 16 *
-
-Aufnahme
-Voraussetzungen für die Aufnahme in eine Fachmittelschule sind neben dem Abschluss der obligatorischen Schulzeit im laufenden Schuljahr *
-a. * im getrennt geführten Sekundarschulmodell das Erzielen von mindestens drei
-Zeugnisnoten von mindestens 4,5 und maximal einer Zeugnisnote von mindestens
-4 in allen Niveaufächern im Niveau A und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
-abis. * im kooperativen und im integriert geführten Sekundarschulmodell das Erzielen einer Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A, einer Zeugnisnote von mindestens 4,5 in einem Niveaufach im Niveau B
-und im Fach Natur und Technik die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B, und zwar im ersten Semester der 3. Klasse einer öffentlichen
-Sekundarschule im laufenden oder im vorangegangenen Schuljahr
-ater. * das Erzielen mindestens je der Zeugnisnote 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eine Kurzzeitgymnasiums oder
+abis. * das Erzielen der Zeugnisnoten gemäss Absatz 1quater im zweiten Semester der 2.
+Klasse und im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
+ater. * das Erzielen der Zeugnisnoten gemäss Absatz 1quater im letzten Semester einer öffentlichen Sekundarschule vor Eintritt in ein Kurzzeitgymnasium und im ersten
+Semester der 1. Klasse eines Kurzzeitgymnasiums oder
 b. * …
-c. * das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+c. * das Bestehen der Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik und das Erzielen der Zeugnisnoten gemäss Absatz 1quater im
+ersten Semester der 3. Klasse einer öffentlichen Sekundarschule oder eines
+Langzeitgymnasiums oder in der 1. Klasse eines Kurzzeitgymnasiums.
+1bis
+Die Aufnahme erfolgt provisorisch, wenn in den Fällen nach Absatz 1a–ater die Zeugnisnoten jeweils nur im ersten von beiden Semestern erreicht werden oder im Fall nach
+Absatz 1c nach dem Bestehen der Aufnahmeprüfung die Zeugnisnoten im folgenden Semester nicht erreicht werden. Provisorisch aufgenommene Lernende müssen am Ende
+des ersten Semesters die Voraussetzungen von § 18 erfüllen. Ansonsten werden sie vom
+Angebot ausgeschlossen. *
+1ter
+
+Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans
+der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung. *
+1quater
+
+Für die Aufnahme gelten die folgenden Zeugnisnoten: *
+Im getrennt geführten Sekundarschulmodell sind für die Aufnahme mindestens
+drei Zeugnisnoten von mindestens 4,5 und maximal eine Zeugnisnote von mindestens 4 in den Niveaufächern im Niveau A Voraussetzung.
+b.
+Im kooperativen und im integriert geführten Sekundarschulmodell sind für die
+Aufnahme eine Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern
+des Niveaus A und eine Zeugnisnote von mindestens 4,5 in einem Niveaufach im
+Niveau B Voraussetzung.
+c.
+In allen Sekundarschulmodellen ist für die Aufnahme die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B im Fach Natur und Technik Voraussetzung.
+d.
+Im Langzeit- und im Kurzzeitgymnasium ist in den Fächern Deutsch, Französisch,
+Englisch und Mathematik eine Zeugnisnote von mindestens 4,5 Voraussetzung.
 2
 ... *
-1
+a.
+
+3
 
 Die Aufnahme in den Studiengang Musik ist provisorisch. Die definitive Aufnahme
 hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten Semester des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen dieser Eignungsabklärung ist ein Wechsel in einen anderen Studiengang möglich. Die Eignungsabklärung
 kann nicht wiederholt werden.
-3
-
 4
 
 …*
+
+Nr. 438
+
+7
 
 § 16a *
 
@@ -342,23 +381,21 @@ Rangierung in der Aufnahmeprüfung.
 …*
 1
 
-Nr. 438
-
-7
-
 § 16b * Ausserordentliche Aufnahme
+1
+
 Die Aufnahme von weiteren Lernenden, insbesondere aus anderen Mittelschulen,
 Berufsfachschulen und ausserkantonalen Fachmittelschulen, ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse.
 Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. *
-1
+2
 
 In der Regel wird nur aufgenommen, wer zu Beginn des ersten Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
-2
+3
 
 Die Schulleitung kann die probeweise Aufnahme verfügen. Sie entscheidet in diesen
 Fällen nach einem Semester über die definitive Aufnahme. *
-3
 
+4a Promotion *
 § 17
 
 Zeugnis und Promotion
@@ -366,18 +403,19 @@ Am Ende jedes Semesters entscheidet die Klassenkonferenz gestützt auf die Fachn
 über die Promotion der Lernenden in das nächste Semester.
 1
 
+2
+
 Die Fachnoten der Semesterzeugnisse ergeben sich aus schriftlichen und mündlichen
 Arbeiten, die sich über das ganze Semester angemessen verteilen. Fachnoten werden in
 ganzen und in den dazwischenliegenden halben Noten ausgedrückt.
-2
+3
 
 Pro Semester und Fach sind in der Regel mindestens drei Arbeiten durchzuführen. Davon sind mindestens zwei schriftliche oder praktische Arbeiten zu benoten. Bei Fächern
 mit einer oder zwei Wochenstunden genügen zwei Bewertungen.
-3
+4
 
 Der Notendurchschnitt errechnet sich aus allen in der betreffenden Klasse gemäss
 Lehrplan unterrichteten Fächern und wird auf eine Dezimalstelle gerundet.
-4
 
 § 18
 
@@ -391,6 +429,10 @@ c.
 nicht mehr als zwei Mangelpunkte aufweist.
 1
 
+8
+
+Nr. 438
+
 § 19
 
 Provisorische Promotion
@@ -398,17 +440,14 @@ Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird provi
 promoviert.
 1
 
+2
+
 Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen für
 die definitive Promotion erfüllen. Andernfalls müssen die beiden vorausgegangenen Semester wiederholt werden, wobei das erste Semester nach der Rückversetzung als Probezeit gilt. § 20 bleibt vorbehalten. *
-2
+3
 
 Aus wichtigen Gründen kann die Klassenkonferenz das Provisorium um längstens ein
 Semester verlängern.
-3
-
-8
-
-Nr. 438
 
 § 20
 1
@@ -416,8 +455,9 @@ Nr. 438
 Wiederholung
 Lernende dürfen nur einmal ein Schuljahr wiederholen.
 
-Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen entscheidet die Schulleitung. *
 2
+
+Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen entscheidet die Schulleitung. *
 
 § 20a *
 
@@ -435,9 +475,10 @@ Zulassung
 Zu den Abschlussprüfungen für den Fachmittelschulausweis werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen. *
 1
 
+2
+
 Die Zulassung zu den Abschlussprüfungen für die Fachmaturität richtet sich nach § 30
 Absatz 2bis. *
-2
 
 § 22
 
@@ -450,18 +491,24 @@ Studienjahres statt. *
 
 …*
 
+Nr. 438
+
+9
+
+3
+
 In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre
 geprüft.
-3
+4
 
 Die Abschlussprüfungen für die Fachmaturität finden am Ende des Studienganges
 statt. *
-4
 
 § 23 *
-§ 23a *
 
 …
+
+§ 23a *
 
 Verhinderung
 Wer eine Abschlussprüfung aus wichtigen Gründen nicht antreten oder zu Ende führen
@@ -470,13 +517,10 @@ einzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfu
 anordnen.
 1
 
-Nr. 438
-
-9
+2
 
 Bleibt jemand einer Prüfung unentschuldigt fern, gilt die gesamte Abschlussprüfung
 als abgelegt und nicht bestanden.
-2
 
 § 24 *
 
@@ -513,7 +557,14 @@ e. * den vier Lernbereichen
 1. * Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie
 und Physik),
 2. * Geistes- und Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie sowie Wirtschaft und Recht),
-3. * Musische Fächer (Durchschnitt der Einzelnoten in Musik und Bildnerischem Gestalten/Technischem Gestalten) sowie
+1
+
+10
+
+Nr. 438
+3. *
+
+Musische Fächer (Durchschnitt der Einzelnoten in Musik und Bildnerischem Gestalten/Technischem Gestalten) sowie
 4. * Sport,
 f. * einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht
 identisch ist mit den Fächern gemäss Absatz 1a–e,
@@ -521,7 +572,7 @@ g.
 einer selbständigen Arbeit.
 1bis
 Die Berechnung der Fachnoten richtet sich nach Artikel 19 EDK-Reglement. *
-1
+2
 
 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
 a.
@@ -531,11 +582,6 @@ höchstens drei Fachnoten ungenügend sind und
 c.
 die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte
 beträgt.
-2
-
-10
-
-Nr. 438
 
 § 27
 
@@ -545,9 +591,10 @@ anspruchsvolle Aufgabenstellung aus dem Bereich der Allgemeinbildung oder des
 Berufsfeldes selbständig zu lösen und zu präsentieren.
 1
 
+2
+
 Die selbständige Arbeit muss innert einer von der Schulleitung bestimmten Frist verfasst und präsentiert werden. Die Lernenden werden dabei von einer oder mehreren
 Lehrpersonen begleitet. *
-2
 
 § 28
 
@@ -571,9 +618,10 @@ Naturwissenschaften,
 Von den Fächern gemäss Absatz 1d sind eines oder zwei Fächer berufsfeldbezogen. *
 1
 
+3
+
 Die Prüfung wird in Deutsch und der gewählten Fremdsprache schriftlich und mündlich, in Mathematik schriftlich, in den übrigen Fächern schriftlich oder mündlich oder
 praktisch durchgeführt.
-3
 
 § 29
 
@@ -581,6 +629,12 @@ Fachmittelschulausweis
 Der Fachmittelschulausweis wird von der Dienststelle Gymnasialbildung ausgestellt
 und von der Schulleitung mitunterzeichnet. *
 1
+
+Nr. 438
+
+11
+
+2
 
 Der Fachmittelschulausweis enthält
 a.
@@ -592,7 +646,6 @@ c.
 die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 d.
 das Thema und die Bewertung der selbständigen Arbeit.
-2
 
 § 29a *
 
@@ -601,13 +654,10 @@ Wer die Voraussetzungen für den Abschluss mit Fachmittelschulausweis nicht erf�
 kann die ungenügende selbständige Arbeit oder die Abschlussprüfungen je einmal wiederholen.
 1
 
-Nr. 438
-
-11
+2
 
 Wer den Abschluss aufgrund ungenügender Abschlussprüfungen nicht besteht, muss in
 der Regel das letzte Schuljahr wiederholen. Über Ausnahmen entscheidet die Schulleitung.
-2
 
 5.3 Fachmaturität
 § 30
@@ -625,24 +675,31 @@ Arbeit aus dem Bereich der praktischen Leistungen beziehungsweise der ergänzend
 …*
 1
 
+2bis
+
 Die praktischen Leistungen beziehungsweise die ergänzende Allgemeinbildung wird
 mit einer Abschlussprüfung abgeschlossen, die sich aus verschiedenen Teilprüfungen
 zusammensetzt. Für die Zulassung zur Abschlussprüfung muss die Fachmaturitätsarbeit
 mindestens mit genügend bewertet sein. *
-2bis
-
 3
 
 …*
 
+3bis
+
 Die Abschlussprüfung für die Fachmaturität im Berufsfeld Musik setzt sich zusammen aus einer Prüfung im Hauptinstrument, mehreren Teilprüfungen in Musiktheorie
 und im Nebenfach Klavier, einer bewerteten öffentlichen Aufführung sowie der Note
 aus dem Sprachzertifikat im Fach Englisch. Die Dienststelle Gymnasialbildung legt Inhalt und Gewichtung der einzelnen Bestandteile der Abschlussprüfung fest. *
-3bis
+
+12
+
+Nr. 438
+
+3ter
 
 Die Abschlussprüfung im Berufsfeld Pädagogik richtet sich nach den Richtlinien über
 die zusätzlichen Leistungen für die Fachmaturität gemäss dem Anhang des EDK-Reglementes. *
-3ter
+4
 
 Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und *
 a. * die Abschlussprüfung sowie die Fachmaturitätsarbeit mindestens mit genügend
@@ -654,11 +711,6 @@ beträgt.
 Wer die Abschlussprüfung gemäss Absatz 2bis nicht besteht, kann die Prüfung einmal
 wiederholen. Die Wiederholung der Fachmaturitätsarbeit richtet sich nach § 31 Absatz
 3. *
-4
-
-12
-
-Nr. 438
 
 § 31
 
@@ -668,13 +720,14 @@ Form eines Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem 
 abzulegen und mündlich zu verteidigen.
 1
 
+2
+
 Sie wird von der betreuenden Lehrperson und von einer weiteren, von der Schulleitung
 bestimmten Fachlehrperson beurteilt und bewertet.
-2
+3
 
 Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb einer von der Schulleitung
 festgelegten Frist eine neue Arbeit vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen. *
-3
 
 § 32
 
@@ -682,6 +735,8 @@ Fachmaturitätszeugnis
 Das Fachmaturitätszeugnis wird von der Dienststelle Gymnasialbildung ausgestellt und
 von der Schulleitung mitunterzeichnet. *
 1
+
+2
 
 Das Fachmaturitätszeugnis enthält
 a.
@@ -696,7 +751,10 @@ das Thema und die Bewertung der selbständigen Arbeit,
 e. * die Beurteilung der praktischen Leistungen beziehungsweise der ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
 f.
 das Thema und die Bewertung der Fachmaturitätsarbeit.
-2
+
+Nr. 438
+
+13
 
 5.4 … *
 § 33 *
@@ -709,14 +767,6 @@ das Thema und die Bewertung der Fachmaturitätsarbeit.
 Kosten
 Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern3.
 1
-
-3
-
-SRL Nr. 544
-
-Nr. 438
-
-13
 
 § 35
 
@@ -743,8 +793,10 @@ Inkraftsetzung
 Das Reglement tritt rückwirkend auf den 1. August 2004 in Kraft. Es ist zu veröffentlichen.
 1
 
+3
 4
 
+SRL Nr. 544
 SRL Nr. 430
 
 14
@@ -791,28 +843,28 @@ Ingress
 § 15
 § 15 Abs. 1
 § 15 Abs. 2
+Titel 4
 § 16
+§ 16 Abs. 1
 § 16 Abs. 1
 § 16 Abs. 1, a.
 § 16 Abs. 1, a.
+§ 16 Abs. 1, a.
 § 16 Abs. 1, abis.
 § 16 Abs. 1, abis.
+§ 16 Abs. 1, abis.
+§ 16 Abs. 1, ater.
 § 16 Abs. 1, ater.
 § 16 Abs. 1, b.
 § 16 Abs. 1, b.
 § 16 Abs. 1, c.
+§ 16 Abs. 1, c.
+§ 16 Abs. 1bis
+§ 16 Abs. 1ter
+§ 16 Abs. 1quater
 § 16 Abs. 2
 § 16 Abs. 4
 § 16a
-§ 16a Abs. 2
-§ 16b
-§ 16b Abs. 1
-§ 16b Abs. 2
-§ 16b Abs. 3
-§ 19 Abs. 2
-§ 20 Abs. 2
-§ 20a
-§ 21 Abs. 1
 
 Beschlussdatum
 14.12.2004
@@ -853,28 +905,28 @@ Beschlussdatum
 01.07.2008
 02.07.2013
 13.11.2012
+19.09.2023
 07.06.2005
 12.11.2019
+19.09.2023
 12.11.2019
 13.06.2023
+19.09.2023
 12.11.2019
 13.06.2023
+19.09.2023
 13.06.2023
+19.09.2023
 02.07.2013
 12.11.2019
 12.11.2019
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
 13.11.2012
 12.11.2019
 07.06.2005
-27.06.2017
-13.06.2006
-12.11.2019
-12.11.2019
-12.11.2019
-03.07.2007
-05.06.2018
-05.06.2018
-12.11.2019
 
 Inkrafttreten
 01.08.2004
@@ -915,28 +967,28 @@ Inkrafttreten
 01.08.2008
 01.08.2013
 01.08.2010
+01.08.2024
 01.08.2005
 01.01.2020
+01.08.2024
 01.01.2020
 01.08.2023
+01.08.2024
 01.01.2020
 01.08.2023
+01.08.2024
 01.08.2023
+01.08.2024
 01.08.2013
 01.01.2020
 01.01.2020
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.08.2010
 01.01.2020
 01.08.2005
-01.08.2017
-01.08.2006
-01.01.2020
-01.01.2020
-01.01.2020
-01.08.2007
-01.08.2018
-01.08.2018
-01.01.2020
 
 Änderung
 Erstfassung
@@ -981,24 +1033,24 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
+geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
 
 Fundstelle G
 G 2004 612
@@ -1039,31 +1091,41 @@ G 2018-037
 G 2008 324
 G 2013 296
 G 2012 272
+G 2023-081
 G 2005 129
 G 2019-050
+G 2023-081
 G 2019-050
 G 2023-059
+G 2023-081
 G 2019-050
 G 2023-059
+G 2023-081
 G 2023-059
+G 2023-081
 G 2013 296
 G 2019-050
 G 2019-050
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
 G 2012 272
 G 2019-050
 G 2005 129
-G 2017-072
-G 2006 141
-G 2019-050
-G 2019-050
-G 2019-050
-G 2007 221
-G 2018-037
-G 2018-037
-G 2019-050
 
 Nr. 438
 Element
+§ 16a Abs. 2
+§ 16b
+§ 16b Abs. 1
+§ 16b Abs. 2
+§ 16b Abs. 3
+Titel 4a
+§ 19 Abs. 2
+§ 20 Abs. 2
+§ 20a
+§ 21 Abs. 1
 § 21 Abs. 2
 § 22 Abs. 1
 § 22 Abs. 1
@@ -1119,10 +1181,19 @@ Element
 Titel 5.4
 § 33
 § 35 Abs. 1
-§ 35a
 
 15
 Beschlussdatum
+27.06.2017
+13.06.2006
+12.11.2019
+12.11.2019
+12.11.2019
+19.09.2023
+03.07.2007
+05.06.2018
+05.06.2018
+12.11.2019
 12.11.2019
 13.11.2012
 12.11.2019
@@ -1178,9 +1249,18 @@ Beschlussdatum
 13.11.2012
 13.11.2012
 03.07.2007
-12.11.2019
 
 Inkrafttreten
+01.08.2017
+01.08.2006
+01.01.2020
+01.01.2020
+01.01.2020
+01.08.2024
+01.08.2007
+01.08.2018
+01.08.2018
+01.01.2020
 01.01.2020
 01.08.2010
 01.01.2020
@@ -1236,9 +1316,18 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2007
-01.01.2020
 
 Änderung
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1294,9 +1383,18 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-eingefügt
 
 Fundstelle G
+G 2017-072
+G 2006 141
+G 2019-050
+G 2019-050
+G 2019-050
+G 2023-081
+G 2007 221
+G 2018-037
+G 2018-037
+G 2019-050
 G 2019-050
 G 2012 272
 G 2019-050
@@ -1352,11 +1450,27 @@ G 2018-037
 G 2012 272
 G 2012 272
 G 2007 221
-G 2019-050
 
 16
+Element
+§ 35a
 
 Nr. 438
+Beschlussdatum
+12.11.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+eingefügt
+
+Fundstelle G
+G 2019-050
+
+Nr. 438
+
+17
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1669,7 +1783,7 @@ G 2018-037
 G 2018-037
 G 2018-037
 
-Nr. 438
+18
 Beschlussdatum
 05.06.2018
 05.06.2018
@@ -1727,8 +1841,17 @@ Beschlussdatum
 13.06.2023
 13.06.2023
 13.06.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
 
-17
+Nr. 438
 Inkrafttreten
 01.08.2018
 01.08.2018
@@ -1786,6 +1909,15 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.08.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 § 30 Abs. 2bis
@@ -1844,6 +1976,15 @@ Element
 § 16 Abs. 1, a.
 § 16 Abs. 1, abis.
 § 16 Abs. 1, ater.
+Titel 4
+§ 16 Abs. 1
+§ 16 Abs. 1, a.
+§ 16 Abs. 1, abis.
+§ 16 Abs. 1, ater.
+§ 16 Abs. 1, c.
+§ 16 Abs. 1bis
+§ 16 Abs. 1ter
+§ 16 Abs. 1quater
 
 Änderung
 eingefügt
@@ -1901,6 +2042,15 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -1960,3 +2110,29 @@ G 2023-058
 G 2023-059
 G 2023-059
 G 2023-059
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+G 2023-081
+
+Nr. 438
+Beschlussdatum
+19.09.2023
+
+19
+Inkrafttreten
+01.08.2024
+
+Element
+Titel 4a
+
+Änderung
+eingefügt
+
+Fundstelle G
+G 2023-081
