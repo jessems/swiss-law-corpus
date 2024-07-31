@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.15"
 title: "Verordnung über den Mittagstisch an der Sekundarschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/642.15/versions/3745/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/642.15/versions/3867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Mittagstisch an der Sekundarschule
 
-Vom 01.07.2008 (Stand 01.08.2020)
+Vom 01.07.2008 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -47,13 +47,13 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die BKSD regelt das Controlling und die Berichterstattung. \*
+<sup>3</sup> Sie regelt das Controlling und die Berichterstattung. \*
 
 ###### § 5 \* …
 
 ###### § 6 Aufgaben des Schulrats
 
-<sup>1</sup> Der Schulrat genehmigt das von der Schulleitung erarbeitete Konzept für den Mittagstisch.
+<sup>1</sup> Die Schule regelt das Konzept für den Mittagstisch im Schulprogramm. \*
 
 <sup>2</sup> … \*
 
@@ -156,6 +156,8 @@ GS 36.0718
 | 13.06.2017 | 01.08.2017 | § 16 | aufgehoben | GS 2017.034 |
 | 15.09.2020 | 01.08.2020 | § 7 Abs. 1, Bst. f. | eingefügt | GS 2020.070 |
 | 15.09.2020 | 01.08.2020 | § 14 Abs. 3<sup>bis</sup> | eingefügt | GS 2020.070 |
+| 19.12.2023 | 01.08.2024 | § 4 Abs. 3 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 6 Abs. 1 | geändert | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -167,8 +169,10 @@ GS 36.0718
 | § 4 Abs. 1 | 13.06.2017 | 01.08.2017 | geändert | GS 2017.034 |
 | § 4 Abs. 2 | 13.06.2017 | 01.08.2017 | aufgehoben | GS 2017.034 |
 | § 4 Abs. 3 | 13.06.2017 | 01.08.2017 | geändert | GS 2017.034 |
+| § 4 Abs. 3 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 5 | 18.10.2011 | 01.01.2012 | totalrevidiert | GS 37.655 |
 | § 5 | 13.06.2017 | 01.08.2017 | aufgehoben | GS 2017.034 |
+| § 6 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 6 Abs. 2 | 13.06.2017 | 01.08.2017 | aufgehoben | GS 2017.034 |
 | § 7 Abs. 1, Bst. c. | 13.06.2017 | 01.08.2017 | geändert | GS 2017.034 |
 | § 7 Abs. 1, Bst. f. | 15.09.2020 | 01.08.2020 | eingefügt | GS 2020.070 |
