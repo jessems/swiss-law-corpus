@@ -3,241 +3,215 @@ jurisdiction: "ZH"
 number: "414.101"
 title: "Verordnung zum Fachhochschulgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132796/de"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/414.101-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23656"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zum Fachhochschulgesetz
+Verordnung zum Fachhochschulgesetz (VFaHG)[^1]
 
-414.101
+(vom 8. April 2009)[^2]
 
-Verordnung
-zum Fachhochschulgesetz
-(vom 8. April 2009)1
 Der Regierungsrat,
-gestützt auf §§ 9, 20 und 22 des Fachhochschulgesetzes vom 2. April
-20072,
+
+gestützt auf §§ 9 Abs. 4, 16 a Abs. 2, 20 Abs. 1 und 22 Abs. 1 des Fachhochschulgesetzes vom 2. April 2007 (FaHG)[^3][^4]
+
 beschliesst:
 
-1. Abschnitt: Gegenstand
-§ 1. Diese Verordnung regelt die Stellung der Studierenden,
-Auditorinnen und Auditoren an den Hochschulen der Zürcher Fachhochschule (ZFH), die Vertretungen der Hochschulangehörigen und
-das Verfahren vor dem Fachhochschulrat sowie die Aufgaben der
-Bildungsdirektion.
+# 1. Abschnitt: Gegenstand
 
-2. Abschnitt: Studierende
-A. Immatrikulation
-§ 2. 1 Die Immatrikulation ist die Einschreibung in die Liste der
-Studierenden.
-2 Die Hochschulleitung regelt das Verfahren für die Immatrikulation.
+###### § 1[^1]
 
-B. Rechtsstellung
-§ 3. 1 Ordentliche Studierende sind Personen, die für einen Bache- Studierende
-lor- oder Masterstudiengang immatrikuliert sind.
-2 Studierende in der Weiterbildung sind Personen, die für ein Weiterbildungsstudium mit dem Abschluss Master of Advanced Studies
-immatrikuliert sind.
+Diese Verordnung regelt
 
-1. 7. 09 - 65
+- a. die Stellung der Studierenden sowie der Auditorinnen und Auditoren an den staatlichen Hochschulen gemäss § 3 Abs. 1 lit. a–c FaHG[^3],
+- b. die Vertretungen der Hochschulangehörigen,
+- c. das Verfahren vor dem Fachhochschulrat,
+- d. die Aufgaben der Bildungsdirektion.
 
-1
+# 2. Abschnitt: Studierende
 
-414.101
+## A. Immatrikulation
 
-Verordnung zum Fachhochschulgesetz
+###### § 2
 
-Benützung der
-Einrichtungen
-und Beratungsangebote
+<sup>1</sup> Die Immatrikulation ist die Einschreibung in die Liste der Studierenden.
 
-§ 4. 1 Die ordentlichen Studierenden sind berechtigt, die allgemeinen und die studiengangsspezifischen Einrichtungen sowie das
-Beratungs- und Betreuungsangebot der Hochschule zu benützen.
-2 Die Studierenden in der Weiterbildung sind dazu berechtigt,
-soweit es für ihr Studium erforderlich ist.
-3 Die Hochschulleitung regelt die Einzelheiten.
+<sup>2</sup> Die Hochschulleitung regelt das Verfahren für die Immatrikulation.
 
-Vorschlagsrecht
+## B. Rechtsstellung
 
-§ 5. Die Studierenden sind berechtigt, bei den von der Hochschulleitung bezeichneten Stellen schriftlich oder mündlich Vorschläge
-vorzubringen.
+###### § 3 Studierende
 
-Immaterialgüterrechte
-a. Gewinnbeteiligung
+<sup>1</sup> Ordentliche Studierende sind Personen, die für einen Bachelor- oder Masterstudiengang immatrikuliert sind.
 
-§ 6. 1 Schaffen Studierende Immaterialgüter, legt die Hochschulleitung deren Gewinnbeteiligung fest.
-2 Sie berücksichtigt bei der Festlegung des Gewinnanteils die Beanspruchung der Infrastruktur der Hochschule sowie weitere Kosten im
-Zusammenhang mit der Entstehung, dem Schutz und der Verwertung
-der Immaterialgüter.
+<sup>2</sup> Studierende in der Weiterbildung sind Personen, die für ein Weiterbildungsstudium mit dem Abschluss Master of Advanced Studies immatrikuliert sind.
 
-b. Rechtsübertragung
+###### § 4 Benützung der Einrichtungen und Beratungsangebote
 
-§ 7. 1 Studierende, denen die Hochschule das Nutzungsrecht an
-den von ihnen geschaffenen Immaterialgütern überträgt, leisten eine
-angemessene Abgabe.
-2 Die Hochschulleitung legt die Abgabe fest. Sie berücksichtigt
-dabei die Beanspruchung der Infrastruktur der Hochschule sowie
-weitere Kosten im Zusammenhang mit der Entstehung des übertragenen Nutzungsrechts.
+<sup>1</sup> Die ordentlichen Studierenden sind berechtigt, die allgemeinen und die studiengangsspezifischen Einrichtungen sowie das Beratungs- und Betreuungsangebot der Hochschule zu benützen.
 
-C. Disziplinarordnung
-Disziplinarverstösse
+<sup>2</sup> Die Studierenden in der Weiterbildung sind dazu berechtigt, soweit es für ihr Studium erforderlich ist.
 
-§ 8. Disziplinarverstösse sind:
-a. unredliches Verhalten bei Leistungskontrollen,
-b. unredliche Verwendung fremder Arbeitsergebnisse,
-c. Störung von Veranstaltungen und anderweitige Beeinträchtigungen des Betriebs der Hochschule,
-d. Belästigung oder Bedrohung von Angehörigen, Besucherinnen
-oder Besuchern der Hochschule,
-e. Missbrauch von Ausweisschriften oder Vergünstigungen,
-f. strafrechtlich erhebliches Verhalten, das die Interessen der Hochschule beeinträchtigt.
+<sup>3</sup> Die Hochschulleitung regelt die Einzelheiten.
 
-2
+###### § 5 Vorschlagsrecht
 
-Verordnung zum Fachhochschulgesetz
+Die Studierenden sind berechtigt, bei den von der Hochschulleitung bezeichneten Stellen schriftlich oder mündlich Vorschläge vorzubringen.
 
-414.101
+###### § 6[^4] Rechte an Immaterialgütern – a. Gewinnbeteiligung
 
-§ 9. Disziplinarmassnahmen sind:
-Disziplinarmassnahmen
-a. schriftlicher Verweis,
-b. Ausschluss von Lehrveranstaltungen oder von der Benützung von
-Einrichtungen der Hochschule für die Dauer von mindestens
-einem Semester, wobei diese Massnahmen miteinander verbunden
-werden können,
-c. Ausschluss vom Studium und von Prüfungen für die Dauer von
-mindestens einem Semester,
-d. definitiver Ausschluss vom Studium.
-§ 10. Bei schweren oder wiederholten Verfehlungen kann die Vorsorgliche
-Rektorin oder der Rektor bis zur Anordnung einer Disziplinarmass- Massnahmen
-nahme vorsorgliche Massnahmen treffen. Sie oder er kann insbesondere die Teilnahme an Veranstaltungen und Prüfungen oder das
-Betreten des Hochschulareals verbieten.
-§ 11. 1 Disziplinarverstösse verjähren drei Monate nach ihrer Verjährung
-Entdeckung, spätestens jedoch drei Jahre nach ihrer Begehung.
-2 Die Frist von drei Monaten beginnt mit jeder Untersuchungshandlung neu zu laufen.
-§ 12. 1 Die Rektorin oder der Rektor entscheidet über die Ein- Verfahren
-leitung eines Disziplinarverfahrens und bezeichnet die mit der Unter- a. Einleitung
-suchung zu betrauende Person. In schwerwiegenden Fällen kann sie
-oder er aussenstehende Fachpersonen beiziehen.
-2 Sie oder er teilt die Einleitung einer Untersuchung der beschuldigten Person mit.
-§ 13. 1 Aufgrund der Untersuchungsergebnisse verfügt die Rek- b. Entscheid
-torin oder der Rektor
-a. die Einstellung des Verfahrens,
-b. eine Disziplinarmassnahme.
-2 Sie oder er erklärt unredlich erworbene Leistungsnachweise als
-ungültig.
+<sup>1</sup> Die Hochschulleitung legt die Beteiligung der Studierenden am Gewinn aus der Verwertung von Rechten an Immaterialgütern gemäss § 22 Abs. 2 in Verbindung mit § 16 a FaHG fest.
 
-D. Exmatrikulation
-§ 14. 1 Durch die Streichung aus der Liste der Studierenden
-(Exmatrikulation) erlöschen alle mit der Immatrikulation erworbenen
-Rechte.
-2 Die Hochschulleitung regelt das Verfahren der Exmatrikulation.
+<sup>2</sup> Sie berücksichtigt dabei die Beanspruchung von Personal und Infrastruktur der Hochschule sowie weitere Kosten.
 
-1. 7. 09 - 65
+###### § 7[^4] b. Übertragung und Abgabe
 
-3
+<sup>1</sup> Die Hochschulleitung kann eine Abgabe verlangen, wenn
 
-414.101
+- a. die Hochschule Studierenden Rechte an Immaterialgütern überträgt und
+- b. die Studierenden diese verwerten.
 
-Verordnung zum Fachhochschulgesetz
+<sup>2</sup> Die Hochschulleitung berücksichtigt dabei die Beanspruchung von Personal und Infrastruktur der Hochschule sowie weitere Kosten.
 
-3. Abschnitt: Auditorinnen und Auditoren
-Begriff
+## C. Disziplinarordnung
 
-§ 15. Auditorinnen und Auditoren sind Personen, die von der
-Hochschule zur Teilnahme an einzelnen Lehrveranstaltungen der
-Bachelor- und Masterstudiengänge zugelassen sind.
+###### § 8 Disziplinarverstösse
 
-Rechtsstellung
+Disziplinarverstösse sind:
 
-§ 16. 1 Die Hochschulleitung regelt die Zulassung von Auditorinnen und Auditoren und ihre Berechtigung zur Benützung der Einrichtungen.
-2 Auditorinnen und Auditoren sind nicht immatrikuliert und können keine ECTS-Punkte erwerben.
-3 Die Disziplinarordnung (§§ 8–13) gilt für Auditorinnen und Auditoren sinngemäss.
+- a. unredliches Verhalten bei Leistungskontrollen,
+- b. unredliche Verwendung fremder Arbeitsergebnisse,
+- c. Störung von Veranstaltungen und anderweitige Beeinträchtigungen des Betriebs der Hochschule,
+- d. Belästigung oder Bedrohung von Angehörigen, Besucherinnen oder Besuchern der Hochschule,
+- e. Missbrauch von Ausweisschriften oder Vergünstigungen,
+- f. strafrechtlich erhebliches Verhalten, das die Interessen der Hochschule beeinträchtigt.
 
-4. Abschnitt: Fachhochschulrat
-A. Vertretungen der Hochschulangehörigen
-Vertretungen
+###### § 9 Disziplinarmassnahmen
 
-§ 17. An den Sitzungen des Fachhochschulrates nimmt je eine
-Vertreterin oder ein Vertreter folgender Gruppen der Hochschulangehörigen mit beratender Stimme teil:
-a. der Studierenden,
-b. der Dozierenden und Lehrbeauftragten,
-c. der Assistierenden und wissenschaftlichen Mitarbeitenden sowie
-des administrativen und technischen Personals.
+Disziplinarmassnahmen sind:
 
-Wahlausschüsse
+- a. schriftlicher Verweis,
+- b. Ausschluss von Lehrveranstaltungen oder von der Benützung von Einrichtungen der Hochschule für die Dauer von mindestens einem Semester, wobei diese Massnahmen miteinander verbunden werden können,
+- c. Ausschluss vom Studium und von Prüfungen für die Dauer von mindestens einem Semester,
+- d. definitiver Ausschluss vom Studium.
 
-§ 18. 1 Jede Gruppe der Hochschulangehörigen bildet für die
-Wahl der Vertretung im Fachhochschulrat einen Wahlausschuss.
-2 Jede Hochschule entsendet in die einzelnen Wahlausschüsse gleich
-viele Delegierte. Diese werden wie folgt bestimmt:
-a. vom Studierendenrat die Delegierten in den Wahlausschuss gemäss
-§ 17 lit. a,
-b. von den der Hochschulversammlung angehörenden Dozierenden
-und Lehrbeauftragten die Delegierten in den Wahlausschuss gemäss
-§ 17 lit. b und
-c. von dem der Hochschulversammlung angehörenden übrigen Personal die Delegierten in den Wahlausschuss gemäss § 17 lit. c.
-3 Die Wahlausschüsse wählen die Vertreterin oder den Vertreter
-ihrer Gruppe im Fachhochschulrat sowie eine Stellvertreterin oder
-einen Stellvertreter.
+###### § 10 Vorsorgliche Massnahmen
 
-4
+Bei schweren oder wiederholten Verfehlungen kann die Rektorin oder der Rektor bis zur Anordnung einer Disziplinarmassnahme vorsorgliche Massnahmen treffen. Sie oder er kann insbesondere die Teilnahme an Veranstaltungen und Prüfungen oder das Betreten des Hochschulareals verbieten.
 
-Verordnung zum Fachhochschulgesetz
+###### § 11 Verjährung
 
-414.101
+<sup>1</sup> Disziplinarverstösse verjähren drei Monate nach ihrer Entdeckung, spätestens jedoch drei Jahre nach ihrer Begehung.
 
-§ 19. 1 Die Wahlausschüsse konstituieren sich selbst. Sie bestim- Verfahren
-men eine Vorsitzende oder einen Vorsitzenden.
-2 Die Delegierten sind zur Stimmabgabe verpflichtet. Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid.
-§ 20. Der Fachhochschulrat kann in Abweichung vom Wahlver- Wahl durch
-fahren gemäss §§ 18 und 19 den Verband der jeweiligen Gruppe Hoch- Verbände
-schulangehöriger mit der Wahl der Vertreterin oder des Vertreters
-sowie einer Stellvertreterin oder eines Stellvertreters beauftragen,
-sofern ein ordnungsgemässes Verfahren gewährleistet wird.
-§ 21. Kann eine Vertreterin oder ein Vertreter aus wichtigen Stellvertretung
-Gründen an einer Sitzung des Fachhochschulrates nicht mitwirken,
-nimmt die Stellvertreterin oder der Stellvertreter daran teil.
-§ 22. 1 Eine Vertreterin oder ein Vertreter wird für eine Dauer Dauer der
-von zwei Jahren in den Fachhochschulrat abgeordnet. Wiederwahl ist Vertretung
-zweimal möglich.
-2 Scheidet eine Vertreterin oder ein Vertreter aus der betreffenden
-Gruppe der Hochschulangehörigen oder aus der Hochschule aus,
-endet die Vertretungsbefugnis.
+<sup>2</sup> Die Frist von drei Monaten beginnt mit jeder Untersuchungshandlung neu zu laufen.
 
-B. Besondere Geschäfte und Ausschluss der Öffentlichkeit
-§ 23. Der Fachhochschulrat kann bei der Behandlung einzelner Besondere
-Geschäfte aus wichtigen Gründen, insbesondere aus Gründen des Per- Geschäfte
-sönlichkeitsschutzes, Teilnehmerinnen und Teilnehmer mit beratender
-Stimme ausschliessen.
-§ 24. Die Verhandlungen des Fachhochschulrates sind nicht öffent- Ausschluss der
-Öffentlichkeit
-lich.
+###### § 12 Verfahren – a. Einleitung
 
-5. Abschnitt: Aufgaben der Bildungsdirektion
-§ 25. 1 Die Bildungsdirektion koordiniert in Absprache mit der Aufgaben
-Rektorenkonferenz der ZFH operative Belange zwischen den Hochschulen und erfüllt Aufgaben im Verkehr mit Bund und Kantonen, insbesondere im finanziellen und administrativen Bereich.
-2 Das Hochschulamt führt die Geschäftsstelle des Fachhochschulrates.
+<sup>1</sup> Die Rektorin oder der Rektor entscheidet über die Einleitung eines Disziplinarverfahrens und bezeichnet die mit der Untersuchung zu betrauende Person. In schwerwiegenden Fällen kann sie oder er aussenstehende Fachpersonen beiziehen.
 
-1. 7. 09 - 65
+<sup>2</sup> Sie oder er teilt die Einleitung einer Untersuchung der beschuldigten Person mit.
 
-5
+###### § 13 b. Entscheid
 
-414.101
+<sup>1</sup> Aufgrund der Untersuchungsergebnisse verfügt die Rektorin oder der Rektor
 
-Verordnung zum Fachhochschulgesetz
+- a. die Einstellung des Verfahrens,
+- b. eine Disziplinarmassnahme.
 
-6. Abschnitt: Schluss- und Übergangsbestimmungen
-Disziplinarordnung
+<sup>2</sup> Sie oder er erklärt unredlich erworbene Leistungsnachweise als ungültig.
 
-§ 26. Disziplinarverstösse, die vor Inkrafttreten dieser Verordnung begangen wurden, werden nach bisherigem Recht geahndet.
-§ 27. Diese Verordnung tritt am 1. August 2009 in Kraft.
+## D. Exmatrikulation
 
-Inkrafttreten
+###### § 14
 
-1
-2
+<sup>1</sup> Durch die Streichung aus der Liste der Studierenden (Exmatrikulation) erlöschen alle mit der Immatrikulation erworbenen Rechte.
 
-6
+<sup>2</sup> Die Hochschulleitung regelt das Verfahren der Exmatrikulation.
 
-OS 64, 162; Begründung siehe ABl 2009, 562.
-LS 414.10.
+# 3. Abschnitt: Auditorinnen und Auditoren
+
+###### § 15 Begriff
+
+Auditorinnen und Auditoren sind Personen, die von der Hochschule zur Teilnahme an einzelnen Lehrveranstaltungen der Bachelor- und Masterstudiengänge zugelassen sind.
+
+###### § 16 Rechtsstellung
+
+<sup>1</sup> Die Hochschulleitung regelt die Zulassung von Auditorinnen und Auditoren und ihre Berechtigung zur Benützung der Einrichtungen.
+
+<sup>2</sup> Auditorinnen und Auditoren sind nicht immatrikuliert und können keine ECTS-Punkte erwerben.
+
+<sup>3</sup> Die Disziplinarordnung (§§ 8–13) gilt für Auditorinnen und Auditoren sinngemäss.
+
+# 4. Abschnitt: Fachhochschulrat
+
+## A. Vertretungen der Hochschulangehörigen
+
+###### § 17[^5]
+
+###### § 18[^4] Wahlausschüsse
+
+<sup>1</sup> Jede Gruppe der Hochschulangehörigen gemäss § 9 Abs. 3 lit. b FaHG bildet für die Wahl ihrer Vertretung im Fachhochschulrat einen Wahlausschuss.
+
+<sup>2</sup> Jede Hochschule entsendet in die einzelnen Wahlausschüsse gleich viele Delegierte. Diese werden wie folgt bestimmt:
+
+- a. für die einzelnen Gruppen von Hochschulangehörigen gemäss § 9 Abs. 3 lit. b Ziff. 1–4 FaHG: von den der Hochschulversammlung angehörenden Personen der jeweiligen Gruppe,
+- b. für die Studierenden: vom Studierendenrat.
+
+<sup>3</sup> Die Wahlausschüsse wählen die Vertreterin oder den Vertreter ihrer Gruppe im Fachhochschulrat sowie eine Stellvertreterin oder einen Stellvertreter.
+
+###### § 19 Verfahren
+
+<sup>1</sup> Die Wahlausschüsse konstituieren sich selbst. Sie bestimmen eine Vorsitzende oder einen Vorsitzenden.
+
+<sup>2</sup> Die Delegierten sind zur Stimmabgabe verpflichtet. Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid.
+
+###### § 20 Wahl durch Verbände
+
+Der Fachhochschulrat kann in Abweichung vom Wahlverfahren gemäss §§ 18 und 19 den Verband der jeweiligen Gruppe Hochschulangehöriger mit der Wahl der Vertreterin oder des Vertreters sowie einer Stellvertreterin oder eines Stellvertreters beauftragen, sofern ein ordnungsgemässes Verfahren gewährleistet wird.
+
+###### § 21 Stellvertretung
+
+Kann eine Vertreterin oder ein Vertreter aus wichtigen Gründen an einer Sitzung des Fachhochschulrates nicht mitwirken, nimmt die Stellvertreterin oder der Stellvertreter daran teil.
+
+###### § 22 Dauer der Vertretung
+
+<sup>1</sup> Eine Vertreterin oder ein Vertreter wird für eine Dauer von zwei Jahren in den Fachhochschulrat abgeordnet. Wiederwahl ist zweimal möglich.
+
+<sup>2</sup> Scheidet eine Vertreterin oder ein Vertreter aus der betreffenden Gruppe der Hochschulangehörigen oder aus der Hochschule aus, endet die Vertretungsbefugnis.
+
+## B. Besondere Geschäfte und Ausschluss der Öffentlichkeit
+
+###### § 23 Besondere Geschäfte
+
+Der Fachhochschulrat kann bei der Behandlung einzelner Geschäfte aus wichtigen Gründen, insbesondere aus Gründen des Persönlichkeitsschutzes, Teilnehmerinnen und Teilnehmer mit beratender Stimme ausschliessen.
+
+###### § 24 Ausschluss der Öffentlichkeit
+
+Die Verhandlungen des Fachhochschulrates sind nicht öffentlich.
+
+# 5. Abschnitt: Aufgaben der Bildungsdirektion
+
+###### § 25
+
+<sup>1</sup> Die Bildungsdirektion koordiniert in Absprache mit der Rektorenkonferenz der staatlichen Hochschulen gemäss § 3 Abs. 1 lit. a–c FaHG operative Belange zwischen den Hochschulen und erfüllt Aufgaben im Verkehr mit Bund und Kantonen, insbesondere im finanziellen und administrativen Bereich.[^1]
+
+<sup>2</sup> Das Hochschulamt führt die Geschäftsstelle des Fachhochschulrates.
+
+# 6. Abschnitt: Schluss- und Übergangsbestimmungen
+
+###### § 26 Disziplinarordnung
+
+Disziplinarverstösse, die vor Inkrafttreten dieser Verordnung begangen wurden, werden nach bisherigem Recht geahndet.
+
+###### § 27 Inkrafttreten
+
+Diese Verordnung tritt am 1. August 2009 in Kraft.
+
+[^1]: Fassung gemäss RRB vom 15. Mai 2024 (OS 79, 234; ABl 2023-05-31). In Kraft seit 1. August 2024.
+[^2]: OS 64, 162; Begründung siehe ABl 2009, 562.
+[^3]: LS 414.10.
+[^4]: Fassung gemäss RRB vom 22. Juni 2022 (OS 77, 485; ABl 2022-07-08). In Kraft seit 1. August 2024.
+[^5]: Aufgehoben durch RRB vom 22. Juni 2022 (OS 77, 485; ABl 2022-07-08). In Kraft seit 1. August 2024.
