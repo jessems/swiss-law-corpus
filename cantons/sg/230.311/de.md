@@ -1,680 +1,369 @@
 ---
 jurisdiction: "SG"
 number: "230.311"
-title: "Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen"
+title: "Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsreglement)"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/238197/de"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/230.311/versions/3760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16831"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 230.311
 
-Reglement
-der EDK über die Anerkennung von gymnasialen
-Maturitätsausweisen
-vom 16. Januar 1995 (Stand 1. August 2007)
+Reglement<br>der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsreglement)
 
-Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren,
-gestützt auf Art. 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination, gestützt auf Art. 3, 4 und 6 der Interkantonalen Vereinbarung vom
-18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen,
-im Hinblick auf die Verwaltungsvereinbarung vom 16. Januar / 15. Februar 1995
-zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren,
-12
+(MAR)
 
-beschliesst:3
+vom 22.06.2023 (Stand 01.08.2024)
 
-I. Allgemeine Bestimmungen
-Art. 1
+Die Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren (EDK),
 
-(1.)
+gestützt auf Art. 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination,
 
-Gegenstand
+gestützt auf Art. 3, 4 und 6 der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen,
 
-Dieses Reglement regelt die schweizerische Anerkennung von kantonalen und
-kantonal anerkannten gymnasialen Maturitätsausweisen.
-1
+beschliesst:[^1]
 
-Art. 2
+# (1.) I. Allgemeine Bestimmungen
 
-Wirkung der Anerkennung
+###### Art. 1 Gegenstand
 
-Mit der Anerkennung wird festgestellt, dass die Maturitätsausweise gleichwertig
-sind und den Mindestanforderungen entsprechen.
-1
+<sup>1</sup> Dieses Reglement legt die Mindestanforderungen an die gymnasialen Maturitätslehrgänge und die Vorgaben bezüglich der kantonalen Massnahmen fest, die erfüllt sein müssen, damit ein kantonales oder kantonal anerkanntes gymnasiales Maturitätszeugnis schweizerisch anerkannt wird.
 
-Die anerkannten Maturitätsausweise gelten als Ausweise für die allgemeine
-Hochschulreife.
-2
+###### Art. 2 Wirkung der Anerkennung
 
-1
-2
-3
+<sup>1</sup> Mit der Anerkennung wird festgestellt, dass:
 
-ABl 1994, 120 (in der Gesetzessammlung nicht veröffentlicht).
-Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar
-1995, SR 413.11.
-Abgekürzt MAR. nGS 30–95; nGS 43–116. Von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren erlassen am 16. Januar 1995; in Vollzug ab 1. August 1995.
+- a) die schweizerisch anerkannten Maturitätszeugnisse untereinander gleichwertig sind;
+- b) die jeweiligen Maturitätslehrgänge den Mindestanforderungen entsprechen und
+- c) die Vorgaben bezüglich der kantonalen Massnahmen erfüllt sind.
 
-nGS 30–95
+<sup>2</sup> Die schweizerisch anerkannten Maturitätszeugnisse bestätigen, dass ihre Inhaberinnen und Inhaber über die Kenntnisse und Fähigkeiten verfügen, die notwendig sind, um:
 
-230.311
-Sie berechtigen insbesondere zur:
-a) Zulassung an die Eidgenössischen Technischen Hochschulen nach Art. 16 des
-ETH-Gesetzes vom 4. Oktober 1991;
-b) Zulassung zu den eidgenössischen Medizinalprüfungen nach der Allgemeinen
-Medizinalprüfungsverordnung4 und zu den eidgenössischen Prüfungen für
-Lebensmittelchemikerinnen und -chemiker nach dem Lebensmittelgesetz5oder
-c) Zulassung an die kantonalen Universitäten gemäss den entsprechenden
-kantonalen und interkantonalen Regelungen.6
-3
+- a) an einer universitären oder pädagogischen Hochschule zu studieren;
+- b) zu den eidgenössischen Prüfungen zum Abschluss einer universitären Ausbildung nach dem Medizinalberufegesetz vom 23. Juni 2006 zugelassen zu werden.
 
-II. Anerkennungsbedingungen
-Art. 3
+###### Art. 3 Grundlagen für die Prüfung der Gleichwertigkeit
 
-(2.)
+<sup>1</sup> Die Grundlagen für die Prüfung der Gleichwertigkeit der Maturitätszeugnisse im Hinblick auf die Anerkennung bilden die Mindestanforderungen an die gymnasialen Maturitätslehrgänge des vorliegenden Reglements sowie die von der EDK in einem Rahmenlehrplan festgelegten Mindestanforderungen.
 
-Grundsatz
+<sup>2</sup> Insbesondere werden die Mindestanforderungen des Rahmenlehrplans herangezogen betreffend:
 
-Kantonale sowie von einem Kanton anerkannte Maturitätsausweise werden im
-Sinne dieses Reglementes schweizerisch anerkannt, wenn die Anerkennungsbedingungen dieses Abschnitts erfüllt sind.
-1
+- a) die Lerngebiete und die fachlichen Kompetenzen in den Grundlagenfächern;
+- b) die Richtlinien für die Auswahl der Lerngebiete und für die fachlichen Kompetenzen in den Fächern des Wahlpflichtbereichs;
+- c) die basalen fachlichen Kompetenzen für allgemeine Studierfähigkeit;
+- d) die Berücksichtigung von transversalen Unterrichtsbereichen, insbesondere der überfachlichen Kompetenzen und der Interdisziplinarität;
+- e) die Maturitätsarbeit.
 
-Art. 4
+###### Art. 4 Voraussetzungen für die Anerkennung
 
-Maturitätsschulen
+<sup>1</sup> Ein kantonales oder kantonal anerkanntes gymnasiales Maturitätszeugnis wird schweizerisch anerkannt, wenn:
 
-Maturitätszeugnisse werden nur anerkannt, wenn sie an einer allgemeinbildenden Vollzeitschule der Sekundarstufe II oder an einer allgemeinbildenden Vollzeit- oder Teilzeitschule für Erwachsene erworben worden sind.
-1
+- a) der betreffende gymnasiale Maturitätslehrgang die Mindestanforderungen nach den Art. 5 bis 29 erfüllt und
+- b) die kantonalen Massnahmen nach den Art. 31 und 32 umgesetzt worden sind.
 
-Art. 5
+# (2.) II. Mindestanforderungen an die gymnasialen Maturitätslehrgänge
 
-Bildungsziel
+###### Art. 5 Maturitätsschulen
 
-Ziel der Maturitätsschulen ist es, Schülerinnen und Schülern im Hinblick auf ein
-lebenslanges Lernen grundlegende Kenntnisse zu vermitteln sowie ihre geistige
-Offenheit und die Fähigkeit zum selbständigen Urteilen zu fördern. Die Schulen
-streben eine breit gefächerte, ausgewogene und kohärente Bildung an, nicht aber
-eine fachspezifische oder berufliche Ausbildung. Die Schülerinnen und Schüler gelangen zu jener persönlichen Reife, die Voraussetzung für ein Hochschulstudium
-ist und die sie auf anspruchsvolle Aufgaben in der Gesellschaft vorbereitet. Die
-Schulen fördern gleichzeitig die Intelligenz, die Willenskraft, die Sensibilität in
-ethischen und musischen Belangen sowie die physischen Fähigkeiten ihrer Schülerinnen und Schüler.
-1
+<sup>1</sup> Der gymnasiale Maturitätslehrgang erfolgt an einer allgemeinbildenden Vollzeitschule der Sekundarstufe II oder an einer allgemeinbildenden Vollzeit- oder Teilzeitschule für Erwachsene.
 
-4
-5
-6
+###### Art. 6 Bildungsziele
 
-2
+<sup>1</sup> Ziel des Maturitätslehrgangs ist es, dass die Maturandinnen und Maturanden über jene persönliche Reife verfügen, die Voraussetzung für ein Hochschulstudium ist und die sie auf anspruchsvolle Aufgaben in der Gesellschaft vorbereitet. Zu diesem Zweck werden:
 
-SR 811.112.1.
-SR 817.0.
-Interkantonale Regelungen: Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993, Interkantonale Universitätsvereinbarung vom
-20. Februar 1997
-
-230.311
-Maturandinnen und Maturanden sind fähig, sich den Zugang zu neuem Wissen
-zu erschliessen, ihre Neugier, ihre Vorstellungskraft und ihre Kommunikationsfähigkeit zu entfalten sowie allein und in Gruppen zu arbeiten. Sie sind nicht nur
-gewohnt, logisch zu denken und zu abstrahieren, sondern haben auch Übung im
-intuitiven, analogen und vernetzten Denken. Sie haben somit Einsicht in die Methodik wissenschaftlicher Arbeit.
-2
-
-Maturandinnen und Maturanden beherrschen eine Landessprache und erwerben
-sich grundlegende Kenntnisse in anderen nationalen und fremden Sprachen. Sie
-sind fähig, sich klar, treffend und einfühlsam zu äussern, und lernen, Reichtum
-und Besonderheit der mit einer Sprache verbundenen Kultur zu erkennen.
-3
-
-Maturandinnen und Maturanden finden sich in ihrer natürlichen, technischen,
-gesellschaftlichen und kulturellen Umwelt zurecht, und dies in Bezug auf die Gegenwart und die Vergangenheit, auf schweizerischer und internationaler Ebene.
-Sie sind bereit, Verantwortung gegenüber sich selbst, den Mitmenschen, der Gesellschaft und der Natur wahrzunehmen.
-4
-
-Art. 6
-
-Dauer
-
-Die Ausbildung bis zur Maturität muss insgesamt mindestens zwölf Jahre dauern.
-1
-
-Mindestens die letzten vier Jahre sind nach einem eigens für die Vorbereitung
-auf die Maturität ausgerichteten Lehrgang zu gestalten. Ein dreijähriger Lehrgang
-ist möglich, wenn auf der Sekundarstufe I eine gymnasiale Vorbildung erfolgt ist.
-2
-
-An Maturitätsschulen für Erwachsene muss der eigens auf die Maturität ausgerichtete Lehrgang mindestens drei Jahre dauern. Ein angemessener Teil dieses
-Lehrgangs muss im Direktunterricht absolviert werden.
-3
-
-Werden Schülerinnen und Schüler aus andern Schultypen in den gymnasialen
-Lehrgang aufgenommen, so haben sie in der Regel den Unterricht der beiden letzten Jahre vor der Maturität zu besuchen.
-4
-
-Art. 7*
-
-Lehrkräfte
-
-Im Maturitätslehrgang (Art. 6 Abs. 2 und 3) ist der Unterricht von Lehrkräften
-zu erteilen, die das Lehrdiplom für Maturitätsschulen erworben oder eine andere
-fachliche und pädagogische Ausbildung mit gleichem Niveau abgeschlossen haben. Für Fächer, in denen die wissenschaftliche Ausbildung an einer Universität
-möglich ist, ist als Abschluss ein universitärer Master verlangt.
-1
-
-Progymnasialer Unterricht auf der Sekundarstufe I kann auch von Lehrkräften
-dieser Stufe erteilt werden, sofern sie über die entsprechende fachliche Qualifikation verfügen.
-2
-
-3
-
-230.311
-Art. 8
-
-Lehrpläne
-
-Die Maturitätsschulen unterrichten nach Lehrplänen, die vom Kanton erlassen
-oder genehmigt sind und sich auf den gesamtschweizerischen Rahmenlehrplan der
-Schweizerischen Konferenz der kantonalen Erziehungsdirektoren abstützen.
-1
-
-Art. 9*
-
-Maturitätsfächer
-
-Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturaarbeit bilden die Maturitätsfächer.
-1
-
-Die Grundlagenfächer sind:
-a) die Erstsprache;
-b) eine zweite Landessprache;
-c) eine dritte Sprache (eine dritte Landessprache, Englisch oder eine alte Sprache);
-d) Mathematik;
-e) Biologie;
-f) Chemie;
-g) Physik;
-h) Geschichte;
-i) Geografie;
-j) Bildnerisches Gestalten und/oder Musik.
-2
-
-3
-
-Es steht den Kantonen frei, Philosophie als weiteres Grundlagenfach anzubieten.
-
-Das Schwerpunktfach ist aus den folgenden Fächern oder Fächergruppen auszuwählen:
-a) alte Sprachen (Latein und/oder Griechisch);
-b) eine moderne Sprache (eine dritte Landessprache, Englisch, Spanisch oder
-Russisch);
-c) Physik und Anwendungen der Mathematik;
-d) Biologie und Chemie;
-e) Wirtschaft und Recht;
-f) Philosophie/Pädagogik/Psychologie;
-g) Bildnerisches Gestalten und
-h) Musik.
-4
-
-Das Ergänzungsfach ist aus den folgenden Fächern auszuwählen:
-a) Physik;
-b) Chemie;
-c) Biologie;
-d) Anwendungen der Mathematik;
-dbis) Informatik;
-e) Geschichte;
-f) Geografie;
-5
-
-4
-
-230.311
-g) Philosophie;
-h) Religionslehre;
-i) Wirtschaft und Recht;
-k) Pädagogik/Psychologie;
-l) Bildnerisches Gestalten;
-m) Musik und
-n) Sport.
-Eine Sprache, die als Grundlagenfach belegt wird, kann nicht gleichzeitig als
-Schwerpunktfach gewählt werden. Ebenso ist die gleichzeitige Wahl eines Faches
-als Schwerpunkt- und Ergänzungsfach ausgeschlossen. Die Wahl von Musik oder
-Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus.
-6
-
-Als weiteres obligatorisches Fach belegen alle Schülerinnen und Schüler eine Einführung in Wirtschaft und Recht.
-7
-
-Für die Ausbildungsangebote der Maturitätsschulen in den Grundlagen-,
-Schwerpunkt- und Ergänzungsfächern sind die Bestimmungen der Kantone
-massgebend.
-8
+- a) den Schülerinnen und Schülern die im Hinblick auf ein lebenslanges Lernen notwendigen grundlegenden Kompetenzen vermittelt;
+- b) die geistige Offenheit und die Fähigkeit zum kritischen Denken und selbstständigen Urteilen der Schülerinnen und Schüler gefördert;
+- c) eine breit gefächerte, ausgewogene und kohärente Bildung, nicht aber eine fachspezifische oder berufliche Ausbildung angeboten;
+- d) die Intelligenz, die Willenskraft, die Sensibilität in ethischen und künstlerischen Belangen sowie die physischen Fähigkeiten der Schülerinnen und Schüler gefördert.
 
-Im Grundlagenfach «Zweite Landessprache» müssen mindestens zwei Sprachen
-angeboten werden. In mehrsprachigen Kantonen kann eine zweite Kantonssprache als «zweite Landessprache» bestimmt werden.
-9
+<sup>2</sup> Maturandinnen und Maturanden sind fähig:
 
-Art. 10
+- a) sich den Zugang zu neuem fachspezifischem und fachübergreifendem Wissen und Können zu erschliessen;
+- b) ihre Neugier, ihre Vorstellungskraft und ihre Kommunikationsfähigkeit zu entfalten;
+- c) allein und in Gruppen zu arbeiten;
+- d) logisch zu denken und zu abstrahieren;
+- e) intuitiv, analog und vernetzt zu denken;
+- f) wissenschaftliche Denk- und Arbeitsweisen nachzuvollziehen und auf propädeutischem Niveau anzuwenden und
+- g) sich mit den Möglichkeiten und Grenzen des wissenschaftlichen Erkenntnisgewinns auseinanderzusetzen.
 
-Maturaarbeit
+<sup>3</sup> Sie beherrschen die Unterrichtssprache und verfügen über Kompetenzen zur selbstständigen Sprachverwendung in weiteren Sprachen, insbesondere in mindestens einer weiteren Landessprache. Sie sind fähig, sich klar, treffend und einfühlsam zu äussern sowie Reichtum und Besonderheit der mit einer Sprache verbundenen Kultur zu erkennen.
 
-Schülerinnen und Schüler müssen allein oder in einer Gruppe eine grössere
-eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und
-mündlich präsentieren.
-1
+<sup>4</sup> Sie finden sich in ihrer natürlichen, technischen, ökonomischen, gesellschaftlichen und kulturellen Umwelt zurecht, in Bezug auf die Gegenwart, die Vergangenheit und die Zukunft und auf schweizerischer und internationaler Ebene. Sie sind bereit, Verantwortung gegenüber sich selbst, den Mitmenschen, der Gesellschaft und der natürlichen Umwelt wahrzunehmen.
 
-Art. 11*
+###### Art. 7 Dauer
 
-Anteile der verschiedenen Lern- und Wahlbereiche
+<sup>1</sup> Der gymnasiale Maturitätslehrgang dauert mindestens vier Jahre.
 
-Die gesamte Unterrichtszeit für die in Art. 9 aufgeführten Fächer muss folgende
-Anteile umfassen:
-a) Grundlagenfächer und obligatorische Fächer:
-1. Sprachen (Erstsprache, zweite und dritte Sprache): 30 bis 40 Prozent
-2. Mathematik und Naturwissenschaften (Biologie, Chemie und Physik): 25
-bis 35 Prozent
-3. Geistes- und Sozialwissenschaften (Geschichte, Geografie, Einführung in
-Wirtschaft und Recht sowie allenfalls Philosophie): 10 bis 20 Prozent
-4. Kunst (Bildnerisches Gestalten und/oder Musik): 5 bis 10 Prozent
-1
+<sup>2</sup> An Maturitätsschulen für Erwachsene dauert der auf die Maturität ausgerichtete Lehrgang mindestens drei Jahre. Ein angemessener Teil dieses Lehrgangs findet im Präsenzunterricht statt.
 
-5
+<sup>3</sup> Für Schülerinnen und Schüler, die aus anderen Schultypen der Sekundarstufe II in den gymnasialen Maturitätslehrgang aufgenommen werden, umfasst der Lehrgang in der Regel mindestens den Unterricht in den zwei letzten Jahren vor der Maturität.
 
-230.311
-b) für den Wahlbereich:7
-1. Schwerpunkt- und Ergänzungsfach sowie Maturaarbeit: 15 bis 25 Prozent
-Art. 11bis*
+###### Art. 8 Lehrpersonen
 
-Interdisziplinarität
+<sup>1</sup> Der Unterricht in den Fächern nach den Art. 11 bis 13 wird von Lehrpersonen erteilt, die das Lehrdiplom für Maturitätsschulen erworben oder eine gleichwertige Ausbildung abgeschlossen haben. Wenn für diese Fächer die wissenschaftliche Ausbildung an einer universitären Hochschule möglich ist, wird als Abschluss ein universitärer Master verlangt.
 
-Jede Schule stellt sicher, dass die Schülerinnen und Schüler mit fächerübergreifenden Arbeitsweisen vertraut sind.
-1
+<sup>2</sup> Die regelmässige Weiterbildung der Lehrpersonen wird sichergestellt.
 
-Art. 12
+###### Art. 9 Lehrplan
 
-Dritte Landessprache
+<sup>1</sup> Der Unterricht richtet sich nach einem kantonalen oder vom Kanton genehmigten Lehrplan.
 
-Neben dem Angebot der Landessprachen im Bereich der Grundlagen- und
-Schwerpunktfächer muss auch eine dritte Landessprache als Freifach angeboten
-werden. Die Kenntnis und das Verständnis der regionalen und kulturellen Besonderheiten des Landes sind durch geeignete Massnahmen zu fördern.
-1
+<sup>2</sup> Der Lehrplan stützt sich auf den Rahmenlehrplan der EDK.
 
-Art. 13
+<sup>3</sup> Er ist auf einen kohärenten und mindestens vierjährigen Lehrgang ausgerichtet.
 
-Rätoromanisch
+###### Art. 10 Fächerangebot
 
-Im Kanton Graubünden kann die rätoromanische Sprache zusammen mit der
-Unterrichtssprache als Erstsprache (Art. 9 Abs. 2 Bst. a) bezeichnet werden.
-1
+<sup>1</sup> Das Angebot der Fächer besteht mindestens aus:
 
-Art. 14
+- a) einem Grundlagenbereich;
+- b) einem Wahlpflichtbereich;
+- c) dem Fach Sport.
 
-Prüfungsfächer
+<sup>2</sup> Der Grundlagenbereich besteht aus den Grundlagenfächern.
 
-Eine Maturitätsprüfung findet in mindestens fünf Maturitätsfächern statt. Die
-Prüfungen sind schriftlich; es kann zusätzlich mündlich geprüft werden.
-1
+<sup>3</sup> Der Wahlpflichtbereich besteht aus einem Schwerpunktfach, einem Ergänzungsfach und der Maturitätsarbeit.
 
-Prüfungsfächer sind:
-a) die Erstsprache;
-b) eine zweite Landessprache oder eine zweite Kantonssprache im Sinn von
-Art. 9 Abs. 7;
-c) Mathematik;
-d) das Schwerpunktfach und
-e) ein weiteres Fach, für dessen Wahl die Bedingungen des Kantons massgebend
-sind.
-2
+<sup>4</sup> In Maturitätslehrgängen für Erwachsene ist das Fach Sport nicht Bestandteil des obligatorischen Fächerangebots.
 
-Art. 15*
+###### Art. 11 Grundlagenfächer
 
-Maturitätsnoten und Bewertung der Maturaarbeit
+<sup>1</sup> Mit den Grundlagenfächern werden die Mindestkompetenzen für die allgemeine Studierfähigkeit vermittelt und wird ein Beitrag zur Vermittlung jener Kompetenzen geleistet, die dazu befähigen, anspruchsvolle Aufgaben in der Gesellschaft zu übernehmen.
 
-Die Maturitätsnoten werden gesetzt:
-a) in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr und der Leistungen an der
-Maturitätsprüfung;
-b) in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr,
-in dem das Fach unterrichtet worden ist;
-1
+<sup>2</sup> Die Grundlagenfächer sind:
 
-7
+- a) die Landessprache, die an der Schule als Unterrichtssprache verwendet wird (Unterrichtssprache);
+- b) eine zweite Landessprache;
+- c) eine dritte Landessprache, Englisch, Latein oder Griechisch (dritte Sprache);
+- d) Mathematik;
+- e) Informatik;
+- f) Biologie;
+- g) Chemie;
+- h) Physik;
+- i) Geografie;
+- j) Geschichte;
+- k) Wirtschaft und Recht;
+- l) bildende Kunst oder Musik oder bildende Kunst und Musik.
 
-6
+<sup>3</sup> Es wird sichergestellt, dass die Schülerinnen und Schüler als zweite Landessprache aus mindestens zwei Sprachen auswählen können. In den Kantonen Bern, Freiburg und Wallis ist die zweite Landessprache die zweite Amtssprache des Kantons.
 
-Im ursprünglichen Erlasstext war das folgende Aufzählungselement nicht mit Ziff. 1 nummeriert. Die Ziffer wurde im September 2013 aus technischen Gründen hinzugefügt.
+<sup>4</sup> Im Kanton Graubünden kann die rätoromanische oder italienische Sprache zusammen mit Deutsch als Unterrichtssprache bezeichnet werden.
 
-230.311
-c)
+<sup>5</sup> Philosophie kann als weiteres Grundlagenfach angeboten werden.
 
-in der Maturaarbeit aufgrund des Arbeitsprozesses, der schriftlichen Arbeit
-und ihrer Präsentation.
+###### Art. 12 Schwerpunktfach
 
-Bei der Bewertung der Maturaarbeit werden die erbrachten schriftlichen und
-mündlichen Leistungen berücksichtigt.
-2
+<sup>1</sup> Das Schwerpunktfach dient der disziplinären oder interdisziplinären Vertiefung oder Erweiterung. Es ist in wesentlichen Teilen wissenschaftspropädeutisch ausgerichtet.
 
-Art. 16*
+<sup>2</sup> Es ist ein Fach nach den Art. 11 oder 14 oder eine Kombination davon.
 
-Bestehensnormen
+###### Art. 13 Ergänzungsfach
 
-Die Leistungen in den Maturitätsfächern werden in ganzen und halben Noten
-ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
-1
+<sup>1</sup> Das Ergänzungsfach dient einer weiteren disziplinären oder interdisziplinären Vertiefung oder Erweiterung.
 
-Die Maturität ist bestanden, wenn in den Maturitätsfächern nach Art. 9 Abs. 1:
-a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
-ist als die Summe aller Notenabweichungen von 4 nach oben;
-b) nicht mehr als vier Noten unter 4 erteilt wurden.
-2
+<sup>2</sup> Es ist ein Fach nach den Art. 11 oder 14 oder eine Kombination davon.
 
-3
+###### Art. 14 Weitere Fächer
 
-Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig.
+<sup>1</sup> Es können weitere Fächer angeboten werden.
 
-Art. 17
+###### Art. 15 Ausgeschlossene Fächerkombinationen
 
-Grundkurs in Englisch
+<sup>1</sup> Folgende Fächerkombinationen sind ausgeschlossen:
 
-Für Schülerinnen und Schüler, die Englisch nicht als Maturitätsfach gewählt haben, muss ein Grundkurs in Englisch angeboten werden.
-1
+- a) die Wahl der gleichen Sprache als Grundlagenfach und als Schwerpunktfach;
+- b) die Wahl des gleichen Fachs als Schwerpunktfach und als Ergänzungsfach.
 
-III. Besondere Bestimmungen
-Art. 18
+###### Art. 16 Ausbildungsangebote
 
-(3.)
+<sup>1</sup> Für die Ausbildungsangebote der Maturitätsschulen in den Grundlagen-, Schwerpunkt- und Ergänzungsfächern sind die Bestimmungen der Kantone massgebend.
 
-Zweisprachige Maturität
+###### Art. 17 Maturitätsarbeit
 
-Die von einem Kanton nach eigenen Vorschriften erteilte zweisprachige Maturität kann ebenfalls anerkannt werden.
-1
+<sup>1</sup> Die Maturitätsarbeit fördert die Selbstständigkeit und die Aneignung wissenschaftspropädeutischen Arbeitens.
 
-Art. 19*
+<sup>2</sup> Sie ist eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit mit einem wissenschaftspropädeutischen Anteil. Sie wird allein oder in einer Gruppe erstellt und mündlich präsentiert.
 
-Schulversuche
+###### Art. 18 Anteil der Fächer an der Unterrichtszeit
 
-Abweichungen von Bestimmungen dieses Reglementes für die Durchführung
-von Schulversuchen und für Schweizerschulen im Ausland können bewilligt werden.
-1
+<sup>1</sup> Der Anteil der folgenden Fächer an der gesamten Unterrichtszeit beträgt:
 
-Abweichungen für Schulversuche sind von der Schweizerischen Maturitätskommission, solche für Schweizer Schulen im Ausland vom Eidgenössischen Departement des Innern und vom Vorstand der EDK, zu bewilligen.
-2
+- a) Grundlagenfächer:
+  -  Sprachfächer: Unterrichtssprache, zweite Landessprache und dritte Sprache: mind. 27 Prozent;
+  -  Mathematik, Informatik sowie die naturwissenschaftlichen Fächer: Biologie, Chemie und Physik: mind. 27 Prozent;
+  -  geistes- und sozialwissenschaftliche Fächer: Geschichte, Geografie sowie Wirtschaft und Recht: mind. 12 Prozent;
+  -  künstlerische Fächer: bildende Kunst oder Musik oder bildende Kunst und Musik: mind. 6 Prozent;
+- b) Schwerpunktfach, Ergänzungsfach und Maturitätsarbeit: mind. 15 Prozent.
 
-Art. 20*
+###### Art. 19 Basale Kompetenzen
 
-Formerfordernisse an den Ausweis
+<sup>1</sup> Es wird sichergestellt, dass die Schülerinnen und Schüler die basalen fachlichen und überfachlichen Kompetenzen für die allgemeine Studierfähigkeit erwerben.
 
-Der Maturitätsausweis enthält:
-a) die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Kantonsbezeichnung;
-1
+<sup>2</sup> Es werden zudem Voraussetzungen geschaffen, die es erlauben, dass die Schülerinnen und Schüler die basalen fachlichen Kompetenzen in der Unterrichtssprache und in Mathematik erwerben, bevor sie die Maturitätsprüfungen ablegen.
 
-7
+###### Art. 20 Transversale Unterrichtsbereiche
 
-230.311
-b) den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»;8
-c) den Namen der Schule, die ihn ausstellt;
-d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
-Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin
-oder des Inhabers;
-e) die Angaben der Zeit, während der die Inhaberin oder der Inhaber die Schule
-besucht hat;
-f) die Noten der Maturitätsfächer nach Art. 9 Abs. 1;
-g) das Thema der Maturaarbeit;
-h) gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache und
-i) die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder
-des Rektors der Schule.
-Die Noten für kantonal vorgeschriebene oder andere belegte Fächer können im
-Maturitätsausweis ebenfalls aufgeführt werden.
-2
+<sup>1</sup> In den Fächern und in den übrigen Angeboten der Schule werden transversale Themen behandelt und überfachliche Kompetenzen vermittelt.
 
-IV. Schweizerische Maturitätskommission
-Art. 21
+<sup>2</sup> Interdisziplinäres Arbeiten macht mindestens drei Prozent der gesamten Unterrichtszeit aus.
 
-(4.)
+###### Art. 21 Sprachen und Verständigung
 
-Aufgaben und Zusammensetzung
+<sup>1</sup> Die Kenntnisse über sowie das Verständnis für die regionalen und kulturellen Besonderheiten der Schweiz werden durch geeignete Massnahmen gefördert.
 
-Aufgaben und Zusammensetzung der Schweizerischen Maturitätskommission
-richten sich nach der Verwaltungsvereinbarung vom 16. Januar/15. Februar 1995
-zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren.9
-1
+<sup>2</sup> Es wird sichergestellt, dass die Schülerinnen und Schüler die Möglichkeit haben, einen Kurs in folgenden Sprachen zu besuchen:
 
-V. Verfahren
-Art. 22
-1
+- a) dritte Landessprache;
+- b) Englisch.
 
-(5.)
+###### Art. 22 Austausch und Mobilität
 
-Zuständigkeit
+<sup>1</sup> Es wird sichergestellt, dass die Schülerinnen und Schüler ihre interkulturellen, gesellschaftlichen und persönlichen Kompetenzen weiterentwickeln.
 
-Der Kanton richtet sein Gesuch an die Schweizerische Maturitätskommission.
+<sup>2</sup> Es werden zudem Voraussetzungen geschaffen, die es erlauben, dass jede Schülerin und jeder Schüler an Austausch- und Mobilitätsaktivitäten in einer anderen Sprachregion der Schweiz oder des Auslands teilnimmt.
 
-Über Gesuche entscheiden das Eidgenössische Departement des Innern und der
-Vorstand der EDK10 auf Antrag der Schweizerischen Maturitätskommission.
-2
+###### Art. 23 Einsatz für das Gemeinwohl
 
-Art. 23
-1
+<sup>1</sup> Es werden Voraussetzungen geschaffen, die es erlauben, dass sich die Schülerinnen und Schüler für das Gemeinwohl einsetzen.
 
-a) auf Bundesebene
+###### Art. 24 Maturitätsprüfung
 
-8
-9
-10
+<sup>1</sup> Die Maturitätsprüfung findet mindestens in den folgenden Fächern statt:
 
-8
+- a) Unterrichtssprache;
+- b) zweite Landessprache;
+- c) Mathematik;
+- d) Schwerpunktfach;
+- e) ein weiteres Fach, für dessen Wahl die Bedingungen des Kantons massgebend sind.
 
-Rechtsschutz
+<sup>2</sup> Die Prüfungen erfolgen schriftlich; mindestens in der Unterrichtssprache und in den modernen Fremdsprachen erfolgen sie zusätzlich mündlich.
 
-SR 413.11.
-Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar
-1995, SR 413.11.
-Schweizerische Konferenz der kantonalen Erziehungsdirektoren.
+<sup>3</sup> Höchstens zwei Fächer dürfen mehr als ein Jahr, frühestens jedoch zwei Jahre vor der Maturität geprüft werden.
 
-230.311
-Gegen Verfügungen des Eidgenössischen Departementes des Innern kann der gesuchstellende Kanton Beschwerde führen. Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
-2
+###### Art. 25 Maturitätsnoten und Bewertung der Maturitätsarbeit
 
-b) auf interkantonaler Ebene
+<sup>1</sup> Die Maturitätsnoten sind die Noten der Grundlagenfächer, des Schwerpunktfachs, des Ergänzungsfachs und der Maturitätsarbeit.
 
-Lehnt der Vorstand ein Anerkennungsgesuch ab, können der gesuchstellende
-Kanton und der betroffene Träger der Schule innert sechzig Tagen den Entscheid
-bei der Plenarversammlung der EDK anfechten.
-Gegen Entscheide der Plenarversammlung kann ein Kanton gestützt auf Art. 120
-des Bundesgerichtsgesetzes (BGG)11 beim Bundesgericht Klage einreichen. Für die
-betroffenen Schulträger steht die Beschwerde nach Art. 82 BGG zur Verfügung.
-3
+<sup>2</sup> Die Maturitätsnoten werden wie folgt gesetzt:
 
-VI. Schlussbestimmungen
-Art. 24
+- a) in den Fächern, in denen eine Maturitätsprüfung stattfindet: je zur Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet worden ist, und der Leistungen an der Maturitätsprüfung;
+- b) in den Fächern, in denen keine Maturitätsprüfung stattfindet: aufgrund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet worden ist;
+- c) in der Maturitätsarbeit: aufgrund der schriftlichen Arbeit und der mündlichen Präsentation; die Beurteilung des Arbeitsprozesses fliesst in die Beurteilung der schriftlichen Arbeit oder der mündlichen Präsentation ein.
 
-Aufhebungen bisherigen Rechts werden nicht aufgeführt
+###### Art. 26 Bestehensnormen
 
-Art. 25
+<sup>1</sup> Die Leistungen in den Grundlagenfächern, im Schwerpunktfach, im Ergänzungsfach und in der Maturitätsarbeit werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-Übergangsbestimmungen
+<sup>2</sup> Die Maturität ist bestanden, wenn in den Grundlagenfächern, im Schwerpunktfach, im Ergänzungsfach und in der Maturitätsarbeit:
 
-1
+- a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
+- b) nicht mehr als vier Maturitätsnoten unter 4 erteilt wurden.
 
-(6.)
+<sup>3</sup> Für die Erlangung des Maturitätszeugnisses werden zwei Versuche zugelassen.
 
-a) auf Bundesebene
+###### Art. 27 Maturitätszeugnis
 
-Nach bisherigem Recht erteilte Anerkennungen sind noch acht Jahre ab Inkrafttreten dieser Verordnung gültig.
-2
+<sup>1</sup> Das Maturitätszeugnis enthält:
 
-b) auf interkantonaler Ebene
+- a) die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Kantonsbezeichnung;
+- b) den Vermerk «Maturitätszeugnis, ausgestellt nach den Erlassen des Bundesrates vom 28. Juni 2023 und der Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren vom 22. Juni 2023 über die Anerkennung von gymnasialen Maturitätszeugnissen»;
+- c) den Namen der Schule, die es ausstellt;
+- d) den Namen, den Vornamen und das Geburtsdatum der Inhaberin oder des Inhabers; bei Schweizerinnen und Schweizern enthält das Maturitätszeugnis zusätzlich den Heimatort, bei Ausländerinnen und Ausländern zusätzlich die Staatsangehörigkeit und den Geburtsort;
+- e) Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat;
+- f) die Maturitätsnoten;
+- g) das Thema der Maturitätsarbeit;
+- h) die Unterschrift der zuständigen kantonalen Behörde und eines Mitglieds der Schulleitung.
 
-Der Kanton hat bis spätestens acht Jahre nach Inkrafttreten dieses Reglementes
-den Nachweis zu erbringen, dass seine Maturitätszeugnisse oder die von ihm anerkannten Maturitätszeugnisse den Bestimmungen dieses Reglementes entsprechen.
-Art. 25bis*
+<sup>2</sup> Im Maturitätszeugnis können ebenfalls aufgeführt werden:
 
-Übergangsbestimmungen für die Änderung vom 14. Juni 2007
+- a) die Noten für das Fach Sport und für allfällige weitere Fächer nach Art. 14;
+- b) der Vermerk «mehrsprachige Maturität», wenn der Kanton einen mehrsprachigen Maturitätslehrgang vorsieht, der die Richtlinien der Schweizerischen Maturitätskommission (SMK) erfüllt.
 
-Anerkennungsgesuche, die gemäss bisherigem Recht eingereicht wurden, werden
-gestützt auf bisheriges Recht beurteilt.
-1
+###### Art. 28 Qualitätsentwicklung und -sicherung
 
-Anerkennungsgesuche, die nach dem Inkrafttreten der Änderungen vom 14. Juni
-2007 eingereicht werden, werden nach neuem Recht beurteilt.
-2
+<sup>1</sup> Die Schulen verfügen über ein System der Qualitätsentwicklung und -sicherung.
 
-Ausbildungen, deren Abschlüsse (Maturitätsausweise) gemäss bisherigem Recht
-anerkannt worden sind, sind innert einem Jahr nach Inkrafttreten der Änderungen vom 14. Juni 2007 an das neue Recht anzupassen. Die vorgenommenen Änderungen sind der Schweizerischen Maturitätskommission zur Überprüfung einzureichen.
-3
+###### Art. 29 Berichtswesen
 
-11
+<sup>1</sup> Die Schulen verfügen über ein Berichtswesen, das es erlaubt, zuhanden der SMK die Erfüllung der Mindestanforderungen nachzuweisen.
 
-Bundesgesetz über das Bundesgericht vom 17. Juni 2005, SR 173.110.
+# (3.) III. Abweichungen von den Mindestanforderungen
 
-9
+###### Art. 30
 
-230.311
-Art. 26
+<sup>1</sup> Auf Antrag der SMK können Abweichungen von den Mindestanforderungen nach den Art. 5 bis 29 bewilligt werden für:
 
-Inkrafttreten
+- a) die Durchführung von befristeten Schulversuchen;
+- b) Schweizerschulen im Ausland;
+- c) Maturitätsschulen für Erwachsene.
 
-1
+# (4.) IV. Kantonale Massnahmen
 
-Dieses Reglement tritt am 1. August 1995 in Kraft.
+###### Art. 31 Berufs-, Studien- und Laufbahnberatung
 
-2
+<sup>1</sup> Den Schülerinnen und Schülern steht ein kostenloses Angebot der Berufs-, Studien- und Laufbahnberatung zur Förderung der Laufbahngestaltungskompetenzen zur Verfügung.
 
-Die Änderungen vom 14. Juni 2007 treten am 1. August 2007 in Kraft.*
+###### Art. 32 Chancengerechtigkeit
 
-10
-
-230.311
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 7
-Art. 9
-Art. 11
-Art. 11bis
-Art. 15
-Art. 16
-Art. 19
-Art. 20
-Art. 25bis
-Art. 26, Abs. 2
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-nGS-Fundstelle
-30–95
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-
-Erlassdatum
-16.01.1995
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-
-Vollzugsbeginn
-01.08.1995
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-nGS-Fundstelle
-30–95
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-43–116
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-16.01.1995
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-14.06.2007
-
-Vollzugsbeginn
-01.08.1995
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-
-Bestimmung
-Erlass
-Art. 7
-Art. 9
-Art. 11
-Art. 11bis
-Art. 15
-Art. 16
-Art. 19
-Art. 20
-Art. 25bis
-Art. 26, Abs. 2
-
-11
+<sup>1</sup> Es bestehen geeignete Massnahmen zur Förderung der Chancengerechtigkeit, insbesondere beim Übertritt von der Volksschule an die Maturitätsschulen und während des Maturitätslehrgangs.
+
+<sup>2</sup> Erwachsenen wird ermöglicht, eine gymnasiale Maturität zu erlangen.
+
+<sup>3</sup> Es besteht ein kontinuierlicher Dialog zwischen der Volksschule und den Maturitätsschulen sowie zwischen den Maturitätsschulen und den Hochschulen.
+
+# (5.) V. Gesuchseinreichung und Anerkennung
+
+###### Art. 33 Gesuchseinreichung
+
+<sup>1</sup> Kantonale und kantonal anerkannte gymnasiale Maturitätszeugnisse werden auf Gesuch hin schweizerisch anerkannt.
+
+<sup>2</sup> Bewilligungen für Abweichungen von den Mindestanforderungen nach Art. 30 werden auf Gesuch hin erteilt.
+
+<sup>3</sup> Die Gesuche sind vom zuständigen Kanton an die SMK zu richten.
+
+###### Art. 34 Anerkennung von Maturitätszeugnissen und Bewilligung von Abweichungen
+
+<sup>1</sup> Ein kantonales oder kantonal anerkanntes gymnasiales Maturitätszeugnis ist schweizerisch anerkannt, wenn das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) und die EDK das entsprechende Gesuch um Anerkennung je genehmigt haben.
+
+<sup>2</sup> Abweichungen von den Mindestanforderungen (Art. 30) gelten als bewilligt, wenn das WBF und die EDK das entsprechende Gesuch je genehmigt haben.
+
+# (6.) VI. Schlussbestimmungen
+
+###### Art. 35 [^2]
+
+###### Art. 36 Übergangsbestimmungen[^3]
+
+<sup>1</sup> Anerkennungen von gymnasialen Maturitätszeugnissen werden nach bisherigem Recht erteilt, wenn das Gesuch um Anerkennung zum Zeitpunkt des Inkrafttretens dieses Reglements hängig ist.
+
+<sup>2</sup> Anerkennungen von gymnasialen Maturitätszeugnissen werden auf Ersuchen des betreffenden Kantons nach bisherigem Recht erteilt innerhalb von:
+
+- a) acht Jahren nach Inkrafttreten dieses Reglements;
+- b) vierzehn Jahren nach Inkrafttreten dieses Reglements, sofern die Mindestdauer der gymnasialen Maturitätslehrgänge im betreffenden Kanton nicht derjenigen nach Art. 7 entspricht.
+
+<sup>3</sup> Die nach bisherigem Recht erteilten Anerkennungen von gymnasialen Maturitätszeugnissen sind gültig noch während:
+
+- a) acht Jahren ab Inkrafttreten dieses Reglements;
+- b) vierzehn Jahren ab Inkrafttreten dieses Reglements, sofern die Mindestdauer der gymnasialen Maturitätslehrgänge nicht derjenigen nach Art. 7 entspricht.
+
+###### Art. 37 [^4]
+
+nGS 2025-008
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2025-008 | 22.06.2023 | 01.08.2024 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 22.06.2023 | 01.08.2024 | Erlass | Grunderlass | 2025-008 |
+
+[^1]: Abgekürzt MAR. In Vollzug ab 1. August 2024.
+[^2]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^3]: Änderung vom 20. Juni 2024.
+[^4]: Der Vollzugsbeginn wird nicht aufgeführt.
