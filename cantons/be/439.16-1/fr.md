@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231270/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -16,11 +16,10 @@ format: "pdf"
 Accord intercantonal sur les contributions dans le domaine de la
 formation professionnelle initiale (accord sur les écoles professionnelles,
 AEPr)
-du 22.06.2006 (état au 01.08.2023)
+du 22.06.2006 (état au 01.08.2024)
 
 1 Dispositions générales
-Art. 1
-Objectifs
+Art. 1 Objectifs
 1
 L’accord règle la contribution des cantons signataires aux frais de l’enseignement professionnel ainsi qu’aux frais des formations professionnelles à plein
 temps.
@@ -30,9 +29,8 @@ Il précise les domaines qui font l’objet d’une procédure séparée et dist
 les compétences.
 3
 
-Il contribue ainsi à la coordination de la politique en matière de formation pro fessionnelle.
-Art. 2
-Champ d’application
+Il contribue ainsi à la coordination de la politique en matière de formation professionnelle.
+Art. 2 Champ d’application
 1
 L’accord est valable pour la formation professionnelle initiale conformément
 aux art. 12 à 25 de la loi fédérale sur la formation professionnelle du 13 décembre 2002 (LFPr)1).
@@ -44,8 +42,7 @@ professionnelle.
 3
 
 Deux cantons signataires ou plus peuvent adopter des dispositions qui divergent de celles du présent accord.
-Art. 3
-Principes fondamentaux
+Art. 3 Principes fondamentaux
 1
 Pour les apprenantes et apprenants fréquentant un établissement de formation d’un autre canton, les cantons signataires versent des contributions
 uniques, aussi bien pour l’enseignement professionnel que pour les formations
@@ -73,8 +70,7 @@ Les cantons où les écoles ont leur siège accordent aux apprenantes et apprena
 Les cantons signataires veillent à ce que les dispositions du présent accord
 soient appliquées par analogie lorsque les apprenantes et apprenants des cantons signataires fréquentent des écoles gérées par des communes, des associations de communes, des associations professionnelles, des entreprises ou
 des organisations d’utilité publique.
-Art. 4
-Canton débiteur
+Art. 4 Canton débiteur
 1
 S’agissant de l’enseignement professionnel dans le cadre des écoles professionnelles, le canton débiteur est le canton dans lequel s’effectue l’apprentissage. Celui-ci décide de l’affectation d’un apprenant ou d’une apprenante dans
 une école professionnelle sise en dehors des frontières cantonales en accord
@@ -126,8 +122,7 @@ lieu.
 e
 
 2 Contributions
-Art. 5
-Détermination du montant des contributions
+Art. 5 Détermination du montant des contributions
 1
 Les contributions sont versées sous forme de montants forfaitaires, échelonnés en fonction du type de formation (formation à plein temps/formation à
 temps partiel/cours isolés).
@@ -161,8 +156,7 @@ compte est fixée dans l’annexe.
 4
 
 3 Contributions versées pour les autres prestations
-Art. 6
-Procédure à suivre pour d’autres prestations
+Art. 6 Procédure à suivre pour d’autres prestations
 1
 Il incombe à la Conférence suisse des offices de la formation professionnelle
 (CSFP), en tant que conférence spécialisée de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP), de faire des propositions à la
@@ -189,8 +183,7 @@ La Conférence des cantons signataires définit la forme et la teneur des régle
 Les cantons signataires peuvent limiter leur indemnisation des prestations citées à l’al. 2 au volume fixé à cet effet dans leur législation cantonale.
 
 4 Exécution
-Art. 7
-Conférence des cantons signataires
+Art. 7 Conférence des cantons signataires
 1
 La Conférence des cantons signataires se compose d’un représentant ou
 d’une représentante de chaque canton ayant adhéré à l’accord. La Confédération peut se faire représenter avec voix consultative.
@@ -211,8 +204,7 @@ membres de la Conférence est exigée.
 
 Le Comité de la CDIP est chargé de préparer les dossiers pour la Conférence
 des cantons signataires.
-Art. 8
-Secrétariat
+Art. 8 Secrétariat
 1
 Le secrétariat est assuré par le Secrétariat général de la CDIP.
 
@@ -242,8 +234,7 @@ cantons signataires.
 Les frais de secrétariat occasionnés par l’exécution du présent accord sont à
 la charge des cantons signataires et répartis au prorata du nombre d’habitants.
 Ils leur sont facturés annuellement.
-Art. 9
-Instance d’arbitrage
+Art. 9 Instance d’arbitrage
 1
 Une commission arbitrale est mise en place pour régler les litiges qui pourraient survenir entre les cantons signataires lors de l’interprétation et de l’application de l’accord.
 2
@@ -253,19 +244,18 @@ parties concernées. Si ces dernières ne peuvent s’entendre sur le choix des
 membres, la commission arbitrale est nommée par le Comité de la CDIP.
 3
 
-Les dispositions du concordat sur l’arbitrage du 27 mars 1969 1) sont applicables.
+Les dispositions du concordat sur l’arbitrage du 27 mars 1969 2) sont applicables.
 4
 
 Les décisions de la commission arbitrale sont sans appel.
 
 5 Dispositions transitoires et finales
-Art. 10
-Entrée en vigueur
+Art. 10 Entrée en vigueur
 1
 Le présent accord entre en vigueur dès qu’il a reçu l’adhésion de 15 cantons,
 mais au plus tôt au début de l’année scolaire 2007/2008.
 
-1)
+2)
 
 RS 279
 
@@ -273,28 +263,22 @@ RS 279
 
 6
 
-Art. 11
-
-Abrogation de l’accord intercantonal du 30 août 2001 sur les
-contributions des cantons aux frais de scolarité et de formation
-dans le domaine de la formation professionnelle
+Art. 11 Abrogation de l’accord intercantonal du 30 août 2001 sur les contributions des cantons aux frais de scolarité et de formation dans le domaine de
+la formation professionnelle
 1
 La Conférence des cantons signataires de l’accord intercantonal sur les
 contributions des cantons aux frais de scolarité et de formation dans le domaine de la formation professionnelle du 30 août 2001 décide de la date
 d’abrogation dudit accord.
-Art. 12
-Dénonciation
+Art. 12 Dénonciation
 1
 L’accord peut être dénoncé au 30 septembre de chaque année, par simple
 déclaration écrite adressée au secrétariat et moyennant un préavis de deux
 ans. La dénonciation ne peut intervenir qu’après cinq ans d’adhésion.
-Art. 13
-Maintien des obligations
+Art. 13 Maintien des obligations
 1
 Lorsqu’un canton dénonce le présent accord, les obligations qu’il avait
 contractées demeurent inchangées à l’égard des personnes se trouvant en formation au moment de la dénonciation de l’accord.
-Art. 14
-Principauté du Liechtenstein
+Art. 14 Principauté du Liechtenstein
 1
 La principauté du Liechtenstein peut adhérer au présent accord sur la base
 de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations
@@ -313,10 +297,21 @@ Sulgeneckstrasse 70
 
 7
 
+Elle est également disponible
+http://www.edk.ch/dyn/14409.php
+
 439.16-1
 
-Elle est également disponible sur internet à l'adresse suivante: http://
-www.edk.ch/dyn/14409.php
+sur
+
+internet
+
+à
+
+l'adresse
+
+suivante:
+
 Art. A1-2 *
 1
 La modification du 30 octobre 2014 de l’annexe à l’AEPr est publiée uniquement sous la forme d’un renvoi.
@@ -416,6 +411,16 @@ Kasernenstrasse 27
 3000 Berne 22
 Elle est également disponible sur Internet à l'adresse suivante:
 http://www.edk.ch > Thèmes > Financement > Ecoles professionnelles
+Art. A1-7 *
+1
+La modification du 28 octobre 2022 de l'annexe à l'AEPr est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+3000 Berne 22
+Elle est également disponible sur Internet à l'adresse suivante:
+http://www.edk.ch > Thèmes > Financement > Ecoles professionnelles
 
 Berne, le 22 juin 2006
 
@@ -438,6 +443,7 @@ Décision
 25.10.2019
 30.10.2020
 21.10.2021
+28.10.2022
 
 Entrée en vigueur
 01.08.2007
@@ -448,6 +454,7 @@ Entrée en vigueur
 01.08.2021
 01.08.2022
 01.08.2023
+01.08.2024
 
 Elément
 
@@ -463,10 +470,12 @@ Art. A1-3
 Art. A1-4
 Art. A1-5
 Art. A1-6
+Art. A1-7
 
 première version
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -481,6 +490,7 @@ introduit
 21-024
 21-086
 22-017
+24-005
 
 11
 
@@ -499,6 +509,7 @@ Art. A1-3
 Art. A1-4
 Art. A1-5
 Art. A1-6
+Art. A1-7
 
 22.06.2006
 25.10.2013
@@ -508,6 +519,7 @@ Art. A1-6
 25.10.2019
 30.10.2020
 21.10.2021
+28.10.2022
 
 Entrée en vigueur
 01.08.2007
@@ -518,6 +530,7 @@ Entrée en vigueur
 01.08.2021
 01.08.2022
 01.08.2023
+01.08.2024
 
 Modification
 
@@ -526,6 +539,7 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -540,3 +554,4 @@ introduit
 21-024
 21-086
 22-017
+24-005
