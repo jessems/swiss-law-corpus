@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111.3"
 title: "Organisationsreglement der Erweiterten Universitätsleitung"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/415.111.3-118.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/415.111.3-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33989"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -91,17 +91,9 @@ beschliesst:
 
 <sup>2</sup> Die Anträge sind dem Generalsekretariat einzureichen. Sie werden in der Regel von der Universitätsleitung vorberaten oder zur Kenntnis genommen und im Anschluss für eine Sitzung der EUL traktandiert.
 
-<sup>3</sup> Die Anträge sind ausreichend frühzeitig einzureichen, damit sie von der Universitätsleitung vorberaten oder zur Kenntnis genommen werden können, sofern dies noch nicht erfolgt und die ordnungsgemässe Traktandierung gewährleistet ist.
+<sup>3</sup> Die Anträge sind ausreichend frühzeitig einzureichen, damit sie von der Universitätsleitung vorberaten oder zur Kenntnis genommen werden können, sofern dies noch nicht erfolgt ist, und die ordnungsgemässe Traktandierung gewährleistet ist.
 
-###### § 9 Stimmberechtigung bei Geschäften zu akademischen Titeln und Graden
-
-<sup>1</sup> Die Delegierten der Stände und die Verwaltungsdirektorinnen und -direktoren sind bei der Beschlussfassung über Erteilung und Entzug der Venia Legendi sowie über Verleihung, Verlängerung und Entzug der Titularprofessur und der weiteren vom Universitätsrat bezeichneten akademischen Titel nur dann stimmberechtigt, wenn sie
-
-- a. den Titel einer Professorin oder eines Professors oder einer Titularprofessorin oder eines Titularprofessors führen,
-- b. einen der vom Universitätsrat bezeichneten Titel führen,
-- c. oder über die Venia Legendi verfügen.
-
-<sup>2</sup> Bei der Beschlussfassung über die Bewilligung zur Weiterführung und zum Entzug des Professorinnen- oder Professorentitels bei vorzeitigem Rücktritt sind die Delegierten der Stände und die Verwaltungsdirektorinnen und -direktoren stimmberechtigt.
+###### § 9[^5]
 
 ###### § 10 Beschlussfähigkeit
 
@@ -113,7 +105,7 @@ Die EUL ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten M
 
 <sup>2</sup> Die Abstimmungen erfolgen in der Regel offen. Sie werden geheim durchgeführt, wenn ein Viertel der anwesenden stimmberechtigten Mitglieder dies verlangt.
 
-<sup>3</sup> Die Bestimmungen der Verordnung über die Verleihung der Würde eines Ehrendoktorats durch die Erweiterte Universitätsleitung vom 2. Oktober 2017[^5] bleiben vorbehalten.
+<sup>3</sup> Die Bestimmungen der Verordnung über die Verleihung der Würde eines Ehrendoktorats durch die Erweiterte Universitätsleitung vom 2. Oktober 2017[^6] bleiben vorbehalten.
 
 ###### § 12 Zirkularverfahren
 
@@ -127,7 +119,7 @@ Die EUL ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten M
 
 ###### § 13 Ausstand
 
-Die Mitglieder der EUL treten in den Ausstand, wenn sie in der Sache persönlich befangen erscheinen. Es gilt § 5 a des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^6].
+Die Mitglieder der EUL treten in den Ausstand, wenn sie in der Sache persönlich befangen erscheinen. Es gilt § 5 a des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^7].
 
 ###### § 14 Informationsrecht
 
@@ -163,5 +155,6 @@ Dieses Organisationsreglement tritt am 1. August 2022 in Kraft.
 [^2]: LS 415.111.
 [^3]: LS 415.11.
 [^4]: LS 415.111.2.
-[^5]: LS 415.114.
-[^6]: LS 175.2.
+[^5]: Aufgehoben durch die Erweiterte Universitätsleitung mit Beschluss vom 25. Juni 2024 (OS 79, 287; ABl 2024-07-05). In Kraft seit 1. August 2024.
+[^6]: LS 415.114.
+[^7]: LS 175.2.
