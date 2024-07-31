@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/236296/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP)
-du 09.11.2005 (état au 01.02.2023)
+du 09.11.2005 (état au 01.08.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP)1),
@@ -24,13 +24,11 @@ sur proposition de la Direction de l’instruction publique,
 arrête:
 
 1 Dispositions générales
-Art. 1
-Champ d’application
+Art. 1 Champ d’application
 1
 La présente ordonnance s’applique à l’éventail de prestations proposées
 dans le cadre de la formation initiale, de la formation professionnelle supérieure, de la formation continue et de l’orientation professionnelle et personnelle conformément à la LFOP.
-Art. 2
-Organisations du monde du travail
+Art. 2 Organisations du monde du travail
 1
 Le canton a en règle générale pour interlocutrice une organisation du monde
 du travail par domaine professionnel. Les partenaires sociaux et les associations professionnelles sont représentés de manière appropriée. Dans des cas
@@ -53,8 +51,7 @@ RSB 435.11
 
 2
 
-Art. 3
-Période de fonction
+Art. 3 Période de fonction
 1
 La période de fonction de l’ensemble des membres du conseil pour la formation professionnelle, des conseils d’experts, des conseils d’école et des commissions est de quatre ans. Elle commence le 1 er janvier de l’année suivant
 l’élection du Conseil-exécutif.
@@ -62,9 +59,7 @@ l’élection du Conseil-exécutif.
 
 Les mandats sont renouvelables deux fois.
 
-Art. 4
-
-Conseil pour la formation professionnelle
+Art. 4 Conseil pour la formation professionnelle
 1. Composition *
 1
 La Direction de l'instruction publique et de la culture nomme les membres du
@@ -104,8 +99,7 @@ La représentation des hommes et des femmes au sein du Conseil pour la formation
 
 Des collaborateurs et des collaboratrices de la Direction de l’instruction publique et de la culture, de la Direction de l’économie, de l’énergie et de l’environnement et de la Direction de la santé, des affaires sociales et de l’intégration ainsi qu’un représentant ou une représentante des associations d’enseignants et d’enseignantes ainsi qu’un représentant ou une représentante de la
 «Vereinigung der Fachpersonen der Berner Berufs-, Studien- und Laufbahnberatung» peuvent siéger avec voix consultative au Conseil pour la formation professionnelle. *
-Art. 5
-2. Organisation
+Art. 5 2. Organisation
 1
 Le Conseil pour la formation professionnelle se constitue lui-même. Il désigne
 un président ou une présidente et un vice-président ou une vice-présidente.
@@ -116,8 +110,7 @@ L’Office des écoles moyennes et de la formation professionnelle assure le sec
 
 Le Conseil pour la formation professionnelle édicte un règlement interne.
 
-Art. 6
-3. Tâches
+Art. 6 3. Tâches
 1
 Le Conseil pour la formation professionnelle assume notamment les tâches
 suivantes:
@@ -135,8 +128,7 @@ d
 il prend position sur le financement de projets pilotes;
 e * il peut faire des propositions à la Direction de l’instruction publique et de la
 culture.
-Art. 7
-Conseils d’experts
+Art. 7 Conseils d’experts
 1
 Le Conseil pour la formation professionnelle peut proposer à l’Office des
 écoles moyennes et de la formation professionnelle la constitution de conseils
@@ -158,63 +150,58 @@ professionnelle assurent les secrétariats des conseils d’experts. *
 
 Le Conseil pour la formation professionnelle édicte un règlement interne pour
 les conseils d’experts.
-Art. 8
-Expériences pilotes
+Art. 8 Expériences pilotes
 1
 La Direction de l’instruction publique et de la culture autorise et suit des expériences pilotes. Elle est responsable de leur évaluation. *
 2
 
 …*
 
-Art. 9 *
-Biel/Bienne
+Art. 9 * Biel/Bienne
 1
 Lorsque les activités énumérées ci-dessous ont lieu à Biel/Bienne, il convient
 de proposer une offre adéquate en français.
 
 2 Formation initiale
 2.1 Dispositions générales
-Art. 10
-Compétence pour la partie francophone du canton
+Art. 10 Compétence pour la partie francophone du canton
 1
-Pour autant que les Sections de la formation en entreprise et des écoles professionnelles soient déclarées compétentes ci-après, la Section francophone
-est compétente pour le Jura bernois.
+Ci-après, pour autant que la Section de la formation en entreprise ou la Section de la formation professionnelle en école et de la formation continue soient
+déclarées compétentes dans le domaine de la formation professionnelle initiale, la Section francophone de l’Office des écoles moyennes et de la formation professionnelle est compétente pour le Jura bernois. *
 2
 
 La Section francophone assume ses tâches, en tout ou en partie, de manière
 décentralisée.
-Art. 11
-Mesures
+Art. 11 Mesures
 1
 Afin de maintenir et de créer des places de formation à la pratique professionnelle et de promouvoir l’égalité entre hommes et femmes, le Conseil-exécutif
 peut prendre des mesures telles que
 a
 b
-c
-d
 
 l’amélioration du passage de l’école obligatoire à la formation professionnelle,
 l’information sur les places d’apprentissage,
-le soutien et l’accompagnement des personnes à la recherche d’une
-place d’apprentissage,
-l’accompagnement et le conseil des entreprises formatrices,
 
 5
 
 435.111
 
-e
-f
-g
+c
 
+le soutien et l’accompagnement des personnes à la recherche d’une
+place d’apprentissage,
+d
+l’accompagnement et le conseil des entreprises formatrices,
+e
 l’information et la communication,
+f
 la promotion des places d’apprentissage et
+g
 la création et la promotion de réseaux d’entreprises formatrices.
 2
 Les compétences financières de la Direction de l’instruction publique et de la
 culture sont réservées. *
 Art. 11a *
-
 Communication de données concernant les entreprises formatrices
 1
 A des fins d’information sur les places d’apprentissage, l’Office des écoles
@@ -233,8 +220,7 @@ adresse électronique.
 Si l’entreprise formatrice concernée ne souhaite pas que ces données soient
 communiquées, elle en informe par écrit l’Office des écoles moyennes et de la
 formation professionnelle. *
-Art. 12
-Droit de participation
+Art. 12 Droit de participation
 1
 Les prestataires de la formation à la pratique professionnelle et de la formation scolaire octroient aux personnes en formation un droit de participation. *
 2
@@ -243,35 +229,32 @@ Les modalités de détail sont fixées dans l’autorisation de formation et dan
 règlement de l’école.
 
 2.2 Formations transitoires
-Art. 13 *
-
-Dispositions générales
+Art. 13 * Dispositions générales
 1. Planification et organisation
 1
 La Direction de l'instruction publique et de la culture établit les besoins en matière de formations transitoires et d'autres offres de préparation à une formation
 professionnelle initiale pour les élèves ayant terminé l'école obligatoire et les
 jeunes adultes et elle coordonne l'offre entre les Directions concernées dans le
 cadre de la collaboration interinstitutionnelle (CII). *
-2
-
-Ce faisant, elle tient compte en particulier du nombre d'élèves ayant terminé
-l'école obligatoire, du nombre de jeunes allophones, du contexte économique
-et de l'offre globale de places de formation au degré secondaire II.
 
 435.111
 
 6
 
+2
+
+Ce faisant, elle tient compte en particulier du nombre d'élèves ayant terminé
+l'école obligatoire, du nombre de jeunes allophones, du contexte économique
+et de l'offre globale de places de formation au degré secondaire II.
 3
 
 Elle fixe le nombre de classes et de prestataires de formations transitoires
 dans la limite des moyens disponibles.
 4
 
-La Section des écoles professionnelles de l'Office des écoles moyennes et de
-la formation professionnelle fixe les zones de recrutement des formations transitoires. *
-Art. 14 *
-2. Lieu scolaire
+La Section de la formation professionnelle en école et de la formation continue de l’Office des écoles moyennes et de la formation professionnelle fixe les
+zones de recrutement des formations transitoires. *
+Art. 14 * 2. Lieu scolaire
 1
 Le lieu scolaire ordinaire des personnes en formation est en principe *
 a * le lieu attribué à leur domicile où l’année scolaire de préparation professionnelle appropriée est proposée ou
@@ -290,24 +273,24 @@ de la formation professionnelle lorsque le lieu scolaire extraordinaire se
 trouve dans une autre école professionnelle ou
 b * la direction d’école compétente, si le lieu scolaire extraordinaire se trouve
 sur un autre site de la même école professionnelle.
-Art. 15
-3. Droit subsidiaire
+Art. 15 3. Droit subsidiaire
 1
 Les dispositions régissant les écoles professionnelles s’appliquent par analogie.
-Art. 16 *
-4. Type, admission et évaluation
+Art. 16 * 4. Type, admission et évaluation
 1
 La Direction de l'instruction publique et de la culture règle par voie d'ordonnance les types de formations transitoires ainsi que les modalités d'admission
 et d'évaluation. *
-Art. 17–18 *
-
-…
 
 7
 
 435.111
 
-Art. 18a * Encadrement et surveillance des préapprentissages *
+Art. 17–18 *
+
+…
+
+Art. 18a *
+Encadrement et surveillance des préapprentissages *
 1
 La Section de la formation en entreprise de l’Office des écoles moyennes et
 de la formation professionnelle *
@@ -322,19 +305,14 @@ qui n’ont pas d’autorisation de formation au sens de l’article 21, alinéa
 lettre d, dans la mesure où l’encadrement adéquat des personnes en formation est assuré et
 approuve les contrats de préapprentissage.
 
-Art. 19 *
-
-…
-
-Art. 20
-Autres formations transitoires
+Art. 19 * …
+Art. 20 Autres formations transitoires
 1
 En cas de pénurie de places d’apprentissage, la Direction de l’instruction publique et de la culture peut proposer d’autres formations transitoires pour une
 durée limitée, dans la limite des moyens disponibles. *
 
 2.3 Formation à la pratique professionnelle
-Art. 21
-Encadrement et surveillance
+Art. 21 Encadrement et surveillance
 1
 La Section de la formation en entreprise de l'Office des écoles moyennes et
 de la formation professionnelle encadre et surveille la formation à la pratique
@@ -359,35 +337,33 @@ pratique professionnelle;
 i
 statuer sur la fréquentation de cours facultatifs et de cours d’appui en cas
 de désaccord entre les parties;
-k
-statuer sur l’exclusion de cours facultatifs en cas de désaccord entre les
-parties impliquées;
 
 435.111
 
 8
 
-l
+k
 
+statuer sur l’exclusion de cours facultatifs en cas de désaccord entre les
+parties impliquées;
+l
 prendre des mesures en cas de fermeture d’entreprises formatrices, de
 manquements dans l’entreprise ou si la réussite de la formation est remise en question;
 m statuer sur un changement de profil ou de profession en cas de désaccord entre les parties au contrat d’apprentissage et
 n * statuer sur un encadrement individuel spécialisé dans la formation initiale
 de deux ans (art. 10, al. 4 de l’ordonnance fédérale du 19 novembre 2003
-sur la formation professionnelle [OFPr]1)).
+sur la formation professionnelle [OFPr]2)).
 2
 Elle accomplit ces tâches en collaboration avec les organisations du monde
 du travail et les écoles professionnelles.
-Art. 22
-Délégation aux organisations du monde du travail
+Art. 22 Délégation aux organisations du monde du travail
 1
 La Section de la formation en entreprise de l’Office des écoles moyennes et
 de la formation professionnelle peut déléguer notamment les tâches visées à
 l’article 21, alinéa 1, lettres b, c et h aux organisations du monde du travail
 dans le cadre d’un contrat de prestations. Dans les autres cas, celles-ci en font
 la demande à ladite section. *
-Art. 23
-Spécialistes de la pratique professionnelle
+Art. 23 Spécialistes de la pratique professionnelle
 1
 La Section de la formation en entreprise de l’Office des écoles moyennes et
 de la formation professionnelle fait appel à des spécialistes de la pratique professionnelle pour l’accomplissement de ses tâches. *
@@ -401,28 +377,28 @@ Les organisations du monde du travail qui assument les tâches visées à l’ar
 4
 
 L’accomplissement de ces tâches est une charge publique au sens de la législation sur le personnel.
-Art. 24
-Accès
+Art. 24 Accès
 1
 L’autorité de surveillance et les spécialistes doivent avoir accès à l’entreprise
 formatrice et à tous les dossiers pour autant qu’ils aient un rapport avec l’apprentissage.
-Art. 25
-Contrat d’apprentissage ou de stage
-1
-Le contrat d’apprentissage ou de stage est approuvé si les conditions fixées
-par le droit fédéral sont remplies.
-1)
+
+2)
 
 RS 412.101
 
 9
-2
 
 435.111
+
+Art. 25 Contrat d’apprentissage ou de stage
+1
+Le contrat d’apprentissage ou de stage est approuvé si les conditions fixées
+par le droit fédéral sont remplies.
+2
+
 L’approbation peut être révoquée si des dispositions légales sont enfreintes.
 
-Art. 26
-Autorisations de formation
+Art. 26 Autorisations de formation
 1
 L’autorisation de formation est délivrée si l’entreprise formatrice dispose de
 responsables de la formation professionnelle titulaires d’un certificat de cours
@@ -453,30 +429,22 @@ domaine concerné.
 L’autorisation de formation peut être révoquée si des obligations légales sont
 enfreintes, si la formation est insuffisante et qu’ainsi les conditions liées à l’autorisation de formation ne sont pas respectées ou les conditions préalables ne
 sont plus remplies.
-Art. 27
-
-Durée de la formation, dépassement du nombre maximal autorisé
-de contrats d’apprentissage
-1
-Le raccourcissement ou la prolongation de la durée de la formation sont régis
-par l’article 18, alinéa 1 et l’article 24, alinéa 4, lettre a de la loi fédérale du 13
-décembre 2003 sur la formation professionnelle (LFPr) 1) et par les recommandations intercantonales.
-
-1)
-
-RS 412.1
 
 435.111
 
 10
 
+Art. 27 Durée de la formation, dépassement du nombre maximal autorisé de
+contrats d’apprentissage
+1
+Le raccourcissement ou la prolongation de la durée de la formation sont régis
+par l’article 18, alinéa 1 et l’article 24, alinéa 4, lettre a de la loi fédérale du 13
+décembre 2003 sur la formation professionnelle (LFPr) 3) et par les recommandations intercantonales.
 2
 
 Le nombre maximal de contrats d’apprentissage autorisé par entreprise formatrice dans une profession par les dispositions de l’ordonnance sur la formation y afférente peut être relevé dans des cas motivés après que l’organisation
 du monde du travail compétente a été entendue.
-Art. 28
-
-Encadrement individuel spécialisé des personnes suivant la formation professionnelle initiale en deux ans
+Art. 28 Encadrement individuel spécialisé des personnes suivant la formation professionnelle initiale en deux ans
 1
 Si la réussite de la formation professionnelle initiale en deux ans d’une personne est compromise, la Section de la formation en entreprise de l’Office des
 écoles moyennes et de la formation professionnelle décide, sur proposition
@@ -485,9 +453,8 @@ d’une partie au contrat d’apprentissage, d’un encadrement par un ou une sp
 
 L’encadrement par un ou une spécialiste présuppose l’accord de la personne
 en formation. Il prend en compte l’ensemble des aspects pertinents pour la formation de la personne en question.
-Art. 29
-
-Responsables de la formation professionnelle dans les entreprises formatrices
+Art. 29 Responsables de la formation professionnelle dans les entreprises
+formatrices
 1. Formations proposées
 1
 Les responsables de la formation professionnelle sont formés par les écoles
@@ -501,21 +468,22 @@ coordonne les formations proposées. *
 
 Elle reconnaît les filières de formation de tiers subventionnés et non subventionnés ainsi que les attestations de cours correspondantes, à l’exception des
 filières de formation reconnues en Suisse.
-Art. 30
-2. Dispense
-1
-La Section de la formation en entreprise de l’Office des écoles moyennes et
-de la formation professionnelle peut dispenser partiellement ou totalement les
-responsables de la formation professionnelle de la fréquentation de filières de
-formation, s’ils ont acquis les compétences nécessaires par d’autres voies. *
+
+3)
+
+RS 412.1
 
 11
 
 435.111
 
-Art. 31
-
-Cours interentreprises
+Art. 30 2. Dispense
+1
+La Section de la formation en entreprise de l’Office des écoles moyennes et
+de la formation professionnelle peut dispenser partiellement ou totalement les
+responsables de la formation professionnelle de la fréquentation de filières de
+formation, s’ils ont acquis les compétences nécessaires par d’autres voies. *
+Art. 31 Cours interentreprises
 1. Commission des cours
 1
 Si, dans une profession, les organisations du monde du travail ne peuvent
@@ -531,8 +499,7 @@ formatrices.
 
 Dans des situations particulières, notamment si le nombre de places d’apprentissage est faible dans une profession, l’Office des écoles moyennes et de
 la formation professionnelle peut prendre d’autres mesures adéquates. *
-Art. 32
-2. Coordination
+Art. 32 2. Coordination
 1
 L’Office des écoles moyennes et de la formation professionnelle soutient les
 mesures permettant de coordonner dans le temps les cours interentreprises
@@ -540,17 +507,20 @@ avec l’enseignement dans les écoles professionnelles, afin de ne pas entraver
 celui-ci. *
 2
 
-L’infrastructure de l’école professionnelle doit si possible être utilisée pour dispenser les cours interentreprises.
-Art. 33
-3. Dispense
+…*
+
+Art. 33 3. Dispense
 1
 A la demande d’une entreprise formatrice, la Section de la formation en entreprise peut dispenser des personnes en formation de suivre un cours interentreprises si elles suivent un enseignement équivalent dans le centre de formation
 d’une entreprise ou dans une école de métiers.
 
+435.111
+
+12
+
 2.4 Ecoles professionnelles
 2.4.1 Dispositions générales
-Art. 34
-Lieux d'implantation
+Art. 34 Lieux d'implantation
 1
 Le choix du lieu d’implantation des écoles professionnelles obéit à des considérations relevant de la politique éducative et à des considérations économiques.
 2
@@ -558,17 +528,16 @@ Le choix du lieu d’implantation des écoles professionnelles obéit à des con
 Les communes-sièges et les organisations du monde du travail concernées
 sont entendues avant toute décision sur la création ou la suppression d’écoles
 professionnelles.
-
-435.111
-
-12
-
 3
 
 La Direction de l’instruction publique et de la culture définit les lieux d’implantation pour les différentes professions, après avoir entendu les organisations
 du monde du travail. *
-Art. 35
-Plans d’études
+4
+
+L’ouverture et la fermeture de sites annexes localisés à un autre endroit que
+le lieu d’implantation principal requièrent l’autorisation de l’Office des écoles
+moyennes et de la formation professionnelle. *
+Art. 35 Plans d’études
 1
 Les écoles professionnelles dispensent l’enseignement professionnel et l’enseignement général prévus par les dispositions fédérales sur la formation.
 2
@@ -581,45 +550,42 @@ sont pas régies par la Confédération. *
 Elle édicte des plans d’études cantonaux ou peut émettre des consignes à
 leur sujet, si la législation fédérale prévoit l’édiction de plans d’études par les
 écoles.
-Art. 36 *
-Enseignement
+Art. 36 * Enseignement
 1
-La Direction de l'instruction publique et de la culture règle par voie d'ordonnance les modalités de détail concernant l'enseignement dans les écoles professionnelles, en particulier le début de l'année scolaire, l'organisation de l'enseignement et des classes, ainsi que les cours facultatifs, les cours d'appui et
-les cours de culture générale étendue (cours CGE). *
-Art. 37
-Informations données par les organisations du monde du travail
+La Direction de l’instruction publique et de la culture règle par voie d’ordonnance les modalités de détail concernant l’enseignement dans les écoles professionnelles, en particulier le début de l’année scolaire, l’organisation de l’enseignement et des classes, les effectifs des classes, ainsi que les cours facultatifs, les cours d’appui et les cours de culture générale étendue (cours CGE). *
+
+13
+
+435.111
+
+Art. 37 Informations données par les organisations du monde du travail
 1
 Les organisations du monde du travail compétentes doivent avoir la possibilité de présenter leurs activités de façon appropriée dans les écoles professionnelles.
-Art. 38
-Règlement de l’école
+Art. 38 Règlement de l’école
 1
 La direction d’école édicte un règlement de l’école qui règle en particulier *
 a
 b
 c
 d
-e
-f
-g
 
 la structure organisationnelle,
 la constitution d’organes consultatifs
 les tâches, les compétences et la composition du conseil d’école,
 les tâches, les compétences et la composition de la direction d’école et
 des directions de section, dans le cadre des dispositions cantonales,
+e
 les tâches et les compétences du corps enseignant et du personnel administratif et technique,
+f
 l’organisation du corps enseignant,
+g
 le droit de participation du corps enseignant et des personnes en formation,
-
-13
-
-435.111
-
 h* …
 i * l’édiction d’autres règlements.
 2
 Il est approuvé par la Direction de l’instruction publique et de la culture. *
-Art. 38a * Ecoles professionnelles privées subventionnées par le canton
+Art. 38a *
+Ecoles professionnelles privées subventionnées par le canton
 1
 Les écoles professionnelles privées subventionnées par le canton peuvent,
 dans le règlement de l’école, s’écarter des dispositions de la présente ordonnance et des dispositions d’exécution de celle-ci en ce qui concerne
@@ -632,43 +598,40 @@ la constitution d’organes consultatifs ou d’un conseil d’école,
 l’attribution de tâches et de compétences aux organes, dans la mesure où
 aucune compétence décisionnelle n’est touchée.
 
-Art. 39
-Conseil et surveillance
+Art. 39 Conseil et surveillance
 1
-L’inspecteur des écoles professionnelles compétent ou l’inspectrice des
-écoles professionnelles compétente de l’Office des écoles moyennes et de la
-formation professionnelle conseille et surveille les écoles professionnelles. *
+Le service compétent de l’Office des écoles moyennes et de la formation professionnelle conseille et surveille les écoles professionnelles. *
 2
 
-Il ou elle prépare la conclusion de conventions de prestations et des contrats
-de prestations avec les écoles et les institutions de la formation professionnelle
-et est responsable de la vérification périodique des objectifs. *
+Il prépare la conclusion de conventions de prestations et des contrats de
+prestations avec les écoles et les institutions de la formation professionnelle et
+est responsable de la vérification périodique des objectifs. *
+
+435.111
+
+14
+
 3
 
-A titre d’autorité de surveillance, il ou elle a accès en tout temps aux écoles
-professionnelles et aux institutions et il ou elle est habilitée à consulter les dossiers tenus par les écoles professionnelles et les institutions. *
-Art. 40 *
-
-Conseil d’école
-1. Nomination, composition et organisation
+A titre d’autorité de surveillance, il a accès en tout temps aux écoles professionnelles et aux institutions et est habilité à consulter les dossiers tenus par
+les écoles professionnelles et les institutions. *
+Art. 40 * Conseil d’école
+1. Constitution, nomination, composition et organisation *
 1
-La Direction de l’instruction publique et de la culture peut nommer un conseil
-d’école. La direction et le conseil d’école disposent d’un droit de proposition.
-L’institution d’un conseil d’école procède des critères suivants: *
+Le règlement de l’école peut prévoir un conseil d’école. L’institution d’un
+conseil d’école procède des critères suivants: *
 a
 
 intérêt d’un conseil d’école pour l’ancrage souhaité dans le monde du travail et
 b
 intérêt d’un conseil d’école pour l’ancrage souhaité dans la région.
 2
-Le conseil d’école se compose de cinq à neuf membres nommés par la Direction de l’instruction publique et de la culture. En règle générale, ces membres
-représentent en majorité les organisations du monde du travail et la région. La
-représentation des hommes et des femmes doit être équilibrée. Les organisations du monde du travail et les communes-sièges disposent d’un droit de proposition. *
-
-435.111
-
-14
-
+Le conseil d’école se compose de cinq à neuf membres nommés par l'Office
+des écoles moyennes et de la formation professionnelle. En règle générale,
+ces membres représentent en majorité les organisations du monde du travail et
+la région. La représentation des hommes et des femmes doit être équilibrée.
+Les organisations du monde du travail et les communes-sièges disposent d’un
+droit de proposition. *
 2a
 
 Le Conseil du Jura bernois a le droit de proposer en priorité un membre s'il
@@ -687,48 +650,40 @@ formation ou d’autres représentations. *
 5
 
 Les membres avec voix consultative peuvent être exclus des séances lorsqu’elles portent sur des affaires relatives au personnel. *
-Art. 41
-2. Tâches
+Art. 41 2. Tâches
 1
 Le conseil d’école
-a
+a * conseille la direction d’école pour l’orientation stratégique de l’école;
+b * siège avec un représentant ou une représentante au sein de l’organe
+chargé de nommer le directeur ou la directrice assumant la responsabilité
+générale d'une école professionnelle cantonale;
+c–d *
+…
 
-conseille la direction d’école pour l’orientation stratégique de l’école et dispose d’un droit de proposition;
-b * propose, pour les écoles cantonales, à l’Office des écoles moyennes et
-de la formation professionnelle l’engagement du directeur ou de la directrice de l’école;
-c
-conseille la direction d’école pour les questions de personnel et le traitement de cas disciplinaires ou d’autres problèmes;
-d
-assume les tâches prévues par la législation sur le statut du personnel enseignant;
+15
+
+435.111
+
 e
+
 encourage et soutient les contacts entre l’école professionnelle et son environnement et
 f
 soutient la direction d’école dans le recrutement d’entreprises de stage
 pour autant qu’elle en soit responsable
 2
 Le règlement de l’école peut déléguer d’autres tâches au conseil d’école.
-Art. 42
-3. Commissions spécialisées
+Art. 42 Commissions spécialisées *
 1
-Dans les écoles professionnelles de grande dimension dotées de structures
-complexes, le règlement d’école peut prévoir des commissions spécialisées.
+Dans les écoles professionnelles dotées de structures complexes, le règlement d’école peut prévoir des commissions spécialisées. *
 2
 
-Les dispositions régissant la composition et l’organisation des conseils
-d’école s’appliquent par analogie.
+Les dispositions régissant la nomination, la composition et l’organisation des
+conseils d’école s’appliquent par analogie. *
 3
 
 Le règlement d’école définit les compétences et les tâches des commissions
 spécialisées.
-
-15
-
-435.111
-
-Art. 43
-
-Conseil d’école des écoles d’agriculture et d’économie familiale
-rurale
+Art. 43 Conseil d’école des écoles d’agriculture et d’économie familiale rurale
 1
 L’Office de l’agriculture et de la nature (OAN) nomme un conseil d’école pour
 l’école d’agriculture et d’économie familiale rurale. *
@@ -753,12 +708,13 @@ Le conseil de l’école d’agriculture et d’économie familiale rurale plac�
 la responsabilité du canton conseille la Direction de l’économie, de l’énergie et
 de l’environnement et l’OAN pour toute question fondamentale concernant la
 formation en agriculture et en économie familiale rurale et la vulgarisation agricole. *
-Art. 44 *
+Art. 44 * …
 
-…
+435.111
 
-Art. 45
-Direction d'école
+16
+
+Art. 45 Direction d'école
 1
 La direction d’école est l’organe dirigeant de l’école professionnelle. Elle assure la direction pédagogique, la direction du personnel ainsi que la gestion de
 l’école professionnelle. *
@@ -776,18 +732,11 @@ tâches et compétences de la direction d’école par voie d’ordonnance. Elle
 prévoir dans le règlement de l’école la possibilité de déléguer à la direction de
 section les tâches et compétences qu’elle attribue à la direction d’école ou qui
 sont attribuées à celle-ci conformément à la présente ordonnance. *
-
-435.111
-
-16
-
-Art. 46 *
-Administration d’école *
+Art. 46 * Administration d’école *
 1
 La direction de l’école définit les tâches spécifiques de l’administration d’école
-selon l’article 90 de l’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE)1) en fonction des besoins de l’école. Elle décrit ces tâches spécifiques dans les descriptifs de poste. *
-Art. 47
-Pool de direction au degré secondaire II *
+selon l’article 90 de l’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE)4) en fonction des besoins de l’école. Elle décrit ces tâches spécifiques dans les descriptifs de poste. *
+Art. 47 Pool de direction au degré secondaire II *
 1
 Un pool de direction exprimé en pourcentages de degré d’occupation est mis
 à la disposition des écoles pour l’accomplissement des tâches de direction au
@@ -807,12 +756,23 @@ du nombre de collaborateurs et de collaboratrices de l’école.
 3
 La ou les personnes assumant la responsabilité générale de l’établissement
 répartissent entre les différents membres de la direction d’école les pourcentages de degré d’occupation mis à disposition. *
-Art. 47a * Structures complexes
+
+4)
+
+RSB 430.251.0
+
+17
+
+435.111
+
+Art. 47a *
+Structures complexes
 1
 Dans le cas de structures complexes (p. ex. écoles bilingues), l’Office des
 écoles moyennes et de la formation professionnelle peut augmenter le volume
 du pool de direction en appliquant au maximum un facteur de 1,1. *
-Art. 47b * Pool destiné aux tâches spéciales au degré secondaire II
+Art. 47b *
+Pool destiné aux tâches spéciales au degré secondaire II
 1
 Un pool destiné aux tâches spéciales exprimé en pourcentages de degré
 d’occupation est mis à la disposition des directions d’école pour l’accomplissement au degré secondaire II de tâches spéciales au sens de l’article 90 OSE. *
@@ -822,43 +782,29 @@ Son volume correspond aux trois quarts de celui du pool de direction. *
 
 3
 
-Il est augmenté: *
+Il est augmenté *
 
-a * d’un pourcentage de degré d’occupation équivalant à une demi-leçon par
-classe pour rétribuer la fonction de maîtrise de classe dans le cadre des
-formations professionnelles initiales duales,
-b * d’un pourcentage de degré d’occupation équivalant à une leçon entière
-par classe pour rétribuer la fonction de maîtrise de classe dans le cadre
-des formations à plein temps, et
-1)
-
-RSB 430.251.0
-
-17
-c*
-
-435.111
-pour rétribuer l’accomplissement de tâches qui concernent toute l'école.
-
-Art. 47c * Emploi des ressources des pools au degré secondaire II
+a * de cinq pour cent de degré d’occupation par classe pour rétribuer la fonction de maîtrise de classe, l'allocation prévue à l'article 36b OSE étant
+comptabilisée à part,
+b* …
+b1 * pour rétribuer le soutien apporté aux membres du corps enseignant en
+début de carrière ou reprenant l'activité d'enseignement et
+c * pour rétribuer l’accomplissement de tâches qui concernent toute l'école.
+Art. 47c *
+Emploi des ressources des pools au degré secondaire II
 1
 Les ressources des pools sont employées en règle générale pour rémunérer
 des engagements régis par la législation sur le statut du corps enseignant.
 2
 
-Avec l’accord de la Section des écoles professionnelles de l’Office des écoles
-moyennes et de la formation professionnelle, elles peuvent être *
-a
-b
-
-employées pour rémunérer des engagements régis par la législation sur
+Avec l’accord préalable de la Section de la formation professionnelle en école
+et de la formation continue de l’Office des écoles moyennes et de la formation
+professionnelle, elles peuvent être *
+a * employées pour rémunérer des engagements régis par la législation sur
 le personnel ou
+b
 transformées en ressources matérielles et utilisées comme telles.
-
-Art. 48 *
-
-Conférence des écoles professionnelles du canton de Berne,
-CEPB
+Art. 48 * Conférence des écoles professionnelles du canton de Berne, CEPB
 1
 La Conférence des écoles professionnelles du canton de Berne défend les intérêts des écoles et est un organe consultatif de l'Office des écoles moyennes
 et de la formation professionnelle. *
@@ -867,17 +813,19 @@ et de la formation professionnelle. *
 Elle est composée des directions des écoles suivantes:
 
 a
-b
-c
-d
-
 les écoles professionnelles cantonales,
+b
 les écoles professionnelles subventionnées,
-les écoles supérieures cantonales et
-les écoles supérieures subventionnées avec lesquelles le canton a conclu
-un contrat de délégation.
+c–d *
+…
+
+435.111
 3
+
+18
+
 Elle peut constituer des sous-conférences.
+
 4
 
 Elle se dote d'un règlement interne. Celui-ci est approuvé par l'Office des
@@ -885,8 +833,7 @@ Elle se dote d'un règlement interne. Celui-ci est approuvé par l'Office des
 5
 
 Une représentation de l'Office des écoles moyennes et de la formation professionnelle participe aux séances. *
-Art. 49
-Conférence des enseignants et des enseignantes
+Art. 49 Conférence des enseignants et des enseignantes
 1
 Tous les enseignants et enseignantes qui enseignent dans une école professionnelle constituent la conférence des enseignants et des enseignantes. Ils
 traitent des questions relatives au développement de l’école, disposent d’un
@@ -895,11 +842,6 @@ et peuvent formuler des propositions à l’intention de la direction d’école
 2
 
 L’organisation, les tâches et les compétences de la conférence des enseignants et des enseignantes sont fixées dans le règlement d’école.
-
-435.111
-
-18
-
 3
 
 La participation aux séances de la conférence des enseignants et des enseignantes est obligatoire. Les enseignants et les enseignantes, en particulier
@@ -908,9 +850,7 @@ ceux qui dispensent un petit nombre de leçons, peuvent en être dispensés.
 
 D’autres conférences sont réglées dans le règlement d’école.
 
-Art. 50
-
-Personnes en formation
+Art. 50 Personnes en formation
 1. Lieu scolaire
 1
 Le lieu scolaire ordinaire des personnes en formation est en principe l’école
@@ -931,10 +871,15 @@ de la formation professionnelle lorsque le lieu scolaire extraordinaire se
 trouve dans une autre école professionnelle ou
 b * la direction d’école compétente, si le lieu scolaire extraordinaire se trouve
 sur un autre site de la même école professionnelle.
+
+19
 4
+
+435.111
+
 …*
-Art. 51
-2. Absences
+
+Art. 51 2. Absences
 1
 Les personnes en formation suivent l’enseignement selon la grille horaire. La
 direction d’école peut déclarer obligatoire la participation à des manifestations
@@ -949,16 +894,10 @@ deux semaines après la reprise des cours.
 4
 
 Les absences non excusées peuvent donner lieu à des mesures disciplinaires.
-
-19
-
-435.111
-
 5
 
 Le nombre d’absences excusées et non excusées est indiqué dans le bulletin. *
-Art. 52
-3. Dispenses
+Art. 52 3. Dispenses
 1
 La direction d’école peut dispenser des personnes en formation de certaines
 leçons pour de justes motifs.
@@ -967,8 +906,7 @@ leçons pour de justes motifs.
 Elle peut, pour de justes motifs, dispenser définitivement ou temporairement
 des personnes en formation de certaines branches ou de tout l'enseignement,
 pour autant que la réussite de la procédure de qualification n’en soit pas compromise. *
-Art. 53
-4. Résultats
+Art. 53 4. Résultats
 1
 Le corps enseignant évalue les résultats des personnes en formation dans
 des bulletins généralement semestriels.
@@ -978,8 +916,12 @@ Si la réussite de la formation est compromise, l’école établit les contacts
 3
 
 Dans des cas graves, la direction d’école peut proposer de révoquer l’approbation du contrat d’apprentissage.
-Art. 54
-5. Discipline, mesures
+
+435.111
+
+20
+
+Art. 54 5. Discipline, mesures
 1
 Afin de maintenir le bon fonctionnement de l’école, la direction et le corps enseignant prennent en premier lieu des mesures pédagogiques. Ils informent
 l’entreprise formatrice, la Section de la formation en entreprise de l’Office des
@@ -997,11 +939,6 @@ En cas de perturbation sérieuse du fonctionnement de l’enseignement, la direc
 douze semaines au plus. Durant ce temps-là, la personne concernée travaille
 dans l’entreprise formatrice. Dans les écoles à plein temps, la direction d’école
 doit rechercher pour elle une autre occupation adéquate.
-
-435.111
-
-20
-
 4
 
 Dans des cas graves, et même s’il n’y a pas eu d’exclusion provisoire, la direction d’école peut décider d’exclure la personne en formation de l’école ou
@@ -1010,37 +947,19 @@ proposer à l’autorité compétente de retirer l’approbation du contrat de p
 
 Les parties doivent être entendues au préalable. Les éventuels recours n’ont
 pas d’effet suspensif, sauf si l’autorité d’instruction l’ordonne.
-Art. 55
-6. Emoluments
+Art. 55 6. Emoluments
 1
-La délivrance d’une réprimande écrite donne lieu au prélèvement d’un émolument. Les dispositions de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (Ordonnance sur les émoluments, OEmo) 1)
+La délivrance d’une réprimande écrite donne lieu au prélèvement d’un émolument. Les dispositions de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (Ordonnance sur les émoluments, OEmo) 5)
 s’appliquent.
 2
 
 Aucun émolument n’est prélevé auprès des personnes suivant une formation
 transitoire.
-Art. 56
-7. Service médical scolaire et service social
+Art. 56 7. Service médical scolaire et service social
 1
 Les personnes qui, pendant leur formation, souhaitent subir un examen médical gratuit ou obtenir un avis médical mettant l’accent sur la médecine du travail peuvent bénéficier de ces prestations au service médical scolaire aux frais
 de l’école professionnelle.
-2
-
-Les personnes en formation ont accès aux prestations des services psychologiques pour enfants et du Service pédopsychiatrique.
-3
-
-La direction d’école informe les personnes en formation sur ces prestations.
-
-Art. 57
-8. Personnes en formation extracantonales
-1
-La Section des écoles professionnelles de l’Office des écoles moyennes et de
-la formation professionnelle autorise des personnes qui disposent d’un contrat
-d’apprentissage conclu dans un autre canton ou dont le domicile légal en matière de bourses est situé hors du canton de Berne à fréquenter une école cantonale si leur canton de domicile donne une garantie de participation aux frais
-ou que le financement prévu à l’alinéa 3 est assuré d’une autre manière par la
-personne en formation. Les dispositions divergentes prévues par les conventions intercantonales sont réservées. *
-
-1)
+5)
 
 RSB 154.21
 
@@ -1048,6 +967,20 @@ RSB 154.21
 
 435.111
 
+2
+
+Les personnes en formation ont accès aux prestations des services psychologiques pour enfants et du Service pédopsychiatrique.
+3
+
+La direction d’école informe les personnes en formation sur ces prestations.
+
+Art. 57 8. Personnes en formation extracantonales
+1
+La Section de la formation professionnelle en école et de la formation continue de l’Office des écoles moyennes et de la formation professionnelle autorise des personnes qui disposent d’un contrat d’apprentissage conclu dans un
+autre canton ou dont le domicile légal en matière de bourses est situé hors du
+canton de Berne à fréquenter une école cantonale si leur canton de domicile
+donne une garantie de participation aux frais ou que le financement prévu à
+l’alinéa 3 est assuré d’une autre manière par la personne en formation. Les dispositions divergentes prévues par les conventions intercantonales sont réservées. *
 2
 
 Les personnes en formation ayant conclu un contrat d’apprentissage bernois
@@ -1058,56 +991,50 @@ ou 64.
 
 Les personnes en formation issues de cantons avec lesquels aucune convention n’a été conclue en matière de contributions réciproques aux écolages
 versent une taxe de scolarité conforme au tarif fixé dans les conventions intercantonales en vigueur sur les écolages, plus d’éventuels émoluments de formation et de cours.
-Art. 58
-9. Fréquentation d’une école extracantonale
+Art. 58 9. Fréquentation d’une école extracantonale
 1
-La Section des écoles professionnelles de l’Office des écoles moyennes et de
-la formation professionnelle statue d'office ou sur demande sur la fréquentation
-d'une école située en dehors du canton si *
+La Section de la formation professionnelle en école et de la formation continue de l’Office des écoles moyennes et de la formation professionnelle statue
+d’office ou sur demande sur la fréquentation d’une école située en dehors du
+canton si *
 a * la profession d’apprentissage souhaitée n’est pas enseignée dans le canton de Berne;
 b * le surplus de personnes en formation nécessiterait l’ouverture d’une
 classe en sous-effectif ou
 c * la personne en formation fait valoir des motifs personnels importants.
+
+435.111
+
+22
+
 2
+
 Les personnes en formation ayant leur domicile légal en matière de subsides
 de formation dans le canton de Berne qui, pour des motifs personnels importants, souhaitent fréquenter une formation à plein temps dans un autre canton
 conformément aux articles 63 ou 64 doivent avoir réussi la procédure de qualification de l'offre correspondante dans le canton de Berne. *
-Art. 59
-10. Délégation
+Art. 59 10. Délégation
 1
 La Direction de l’instruction publique et de la culture règle les modalités de
 détail concernant l’organisation scolaire, les absences, les dispenses, l’évaluation des résultats et la fréquentation d’une école extracantonale par voie d’ordonnance. *
 
 2.4.2 Ecoles à plein temps et écoles de métiers
-Art. 60
-Besoins
+Art. 60 Besoins
 1
 Des formations à plein temps peuvent être nécessaires en particulier
 a
+b
 
 en cas de pénurie de places d’apprentissages dans certaines professions
 et dans la mesure où les organisations du monde du travail concernées
 constatent un besoin ou
-
-435.111
-b
-
-22
-
 en cas de pénurie de places d’apprentissages pour les personnes ayant
 des difficultés à s’insérer dans le marché.
 
-Art. 61
-Organisation
+Art. 61 Organisation
 1
 La Direction de l’instruction publique et de la culture détermine l’offre cantonale dans la limite des moyens disponibles ainsi que les écoles qui en sont responsables. *
-Art. 62
-Droit applicable
+Art. 62 Droit applicable
 1
 Les dispositions relatives aux écoles professionnelles s’appliquent par analogie aux formations à plein temps.
-Art. 63
-
-Formations et admissions
+Art. 63 Formations et admissions
 1. Ecoles supérieures de commerce
 1
 Les écoles supérieures de commerce dispensent en collaboration avec les
@@ -1115,10 +1042,14 @@ milieux économiques la formation à la pratique professionnelle, la formation
 scolaire et les contenus de formation des cours interentreprises.
 2
 
-L’admission peut se fonder sur une recommandation absolue d’un établissement de la scolarité obligatoire ou sur un examen permettant de vérifier que le
-candidat ou la candidate possède les connaissances scolaires requises.
-Art. 64
-2. Ecoles de métiers
+L’admission peut se fonder sur une évaluation d’un établissement de la scolarité obligatoire ou sur un examen permettant de vérifier que le candidat ou la
+candidate possède les connaissances scolaires requises. *
+
+23
+
+435.111
+
+Art. 64 2. Ecoles de métiers
 1
 Les écoles de métiers dispensent en collaboration avec le monde du travail la
 formation à la pratique professionnelle et les contenus de formation des cours
@@ -1137,24 +1068,17 @@ l’admission peut être réservée aux personnes en formation qui n’ont pas e
 Lors de la procédure d’admission, les candidats et les candidates doivent
 prouver qu’ils possèdent les aptitudes spécifiques nécessaires pour cette filière
 et éventuellement les connaissances scolaires requises.
-Art. 65
-3. Procédure d’admission, promotion et examen final
+Art. 65 3. Procédure d’admission, promotion et examen final
 1
 La direction d’école règle les détails concernant l’admission, la promotion et
 l’examen final par voie de règlement. *
-
-23
-
-435.111
-
 2
 
 Ce règlement est approuvé par la Direction de l’instruction publique et de la
 culture. *
 
 2.4.3 Maturité professionnelle
-Art. 66
-Formations
+Art. 66 Formations
 1
 L’Office des écoles moyennes et de la formation professionnelle désigne les
 écoles professionnelles qui proposent l’enseignement de maturité professionnelle. *
@@ -1163,10 +1087,14 @@ L’Office des écoles moyennes et de la formation professionnelle désigne les
 La préparation à la maturité professionnelle est suivie dans le cadre des dispositions du droit fédéral
 a * au cours d'une formation professionnelle initiale reconnue (MP 1) ou
 b * après l'obtention d'un certificat fédéral de capacité dans le cadre d'un enseignement à plein temps ou à temps partiel (MP 2).
-Art. 67
-Reconnaissance fédérale
+Art. 67 Reconnaissance fédérale
 1
 Les filières de maturité professionnelle requièrent une reconnaissance fédérale. *
+
+435.111
+
+24
+
 2
 
 Les demandes en ce sens doivent être présentées à l’Office des écoles
@@ -1176,35 +1104,30 @@ de la filière de référence. *
 
 La demande doit respecter les prescriptions formelles émises par l’Office des
 écoles moyennes et de la formation professionnelle. *
-Art. 68 *
-Admission, promotion et examen de maturité professionnelle
+Art. 68 * Admission, promotion et examen de maturité professionnelle
 1
-Est admis en MP 1 quiconque dispose d'une recommandation absolue d'un
-établissement de la scolarité obligatoire ou a réussi un examen permettant de
-vérifier que le candidat ou la candidate possède les connaissances scolaires
-requises.
+L’admission en MP 1 est subordonnée à une évaluation d’un établissement
+de la scolarité obligatoire, à une admission définitive à une filière gymnasiale
+ou à une filière d’ECG, à la fréquentation du niveau scolaire demandé au degré
+secondaire I ou à la réussite d’un examen permettant de vérifier que le candidat ou la candidate possède les connaissances scolaires requises. *
 2
 
-Est admis en MP 2 quiconque a suivi avec succès un cours CGE ou a réussi
-un examen d'admission.
+L’admission en MP 2 est subordonnée à la fréquentation réussie d’un cours
+CGE, à une évaluation à l’issue de la formation initiale ou à un examen d’admission. *
 3
 
 La Direction de l'instruction publique et de la culture règle les détails concernant la procédure d'admission, la promotion, les dispenses et l'examen de maturité professionnelle par voie d'ordonnance. *
-Art. 68a * Lieu scolaire
+Art. 68a *
+Lieu scolaire
 1
-Le lieu scolaire pour suivre l'MP 2 peut être choisi librement. L’alinéa 2 est réservé. *
-
-435.111
-
-24
-
+Le lieu scolaire pour suivre la MP 2 peut être choisi librement. L’alinéa 2 est
+réservé. *
 2
 
-La Section des écoles professionnelles de l’Office des écoles moyennes et de
-la formation professionnelle peut, pour de justes motifs, affecter les personnes
-en formation à un autre lieu scolaire. L’article 50, alinéa 2, lettres a et b sont
-applicables par analogie. *
-Art. 68b * Ecoles privées *
+La Section de la formation professionnelle en école et de la formation continue de l’Office des écoles moyennes et de la formation professionnelle peut,
+pour de justes motifs, affecter les personnes en formation à un autre lieu scolaire. L’article 50, alinéa 2, lettres a et b s’applique par analogie. *
+Art. 68b *
+Ecoles privées *
 1
 Les dispositions relatives à l'enseignement de maturité professionnelle et aux
 examens de maturité professionnelle s'appliquent également aux prestataires
@@ -1213,9 +1136,12 @@ privés qui préparent à une maturité professionnelle cantonale. *
 
 L’Office des écoles moyennes et de la formation professionnelle conclut un
 contrat de prestations avec ces prestataires privés. Ce contrat règle en particulier le transfert d'attributions relevant de la puissance publique. *
-Art. 69
 
-Commission cantonale de maturité professionnelle (CCMP)
+25
+
+435.111
+
+Art. 69 Commission cantonale de maturité professionnelle (CCMP)
 1. Composition
 1
 La Commission cantonale de maturité professionnelle est constituée de treize
@@ -1246,27 +1172,24 @@ avec voix consultative. *
 
 A la CCMP, les deux sexes sont représentés de façon équilibrée.
 
-25
-
-435.111
-
-Art. 70
-2. Organisation
+Art. 70 2. Organisation
 1
 La CCMP se constitue elle-même.
 2
 
-La Section des écoles professionnelles de l’Office des écoles moyennes et de
-la formation professionnelle assure le secrétariat et prépare les dossiers de la
-CCMP. *
+Le service compétent de l’Office des écoles moyennes et de la formation professionnelle assure la direction du secrétariat et la préparation des dossiers. *
 3
 
 La CCMP édicte un règlement interne.
 
-Art. 71
-3. Tâches
+Art. 71 3. Tâches
 1
 La CCMP surveille et coordonne les examens de maturité professionnelle. *
+
+435.111
+
+26
+
 2
 
 En collaboration avec l'Office des écoles moyennes et de la formation professionnelle, elle vérifie régulièrement le niveau d'exigence et la qualité des examens de maturité professionnelle et édicte des directives concernant la procédure d'examen et les examens dans chacune des branches. Les membres de
@@ -1280,16 +1203,15 @@ relatives à la maturité professionnelle. *
 
 Elle statue sur le résultat des examens de maturité professionnelle, sur proposition de la direction d’école. Celle-ci notifie le résultat d’examen au nom de
 la CCMP.
-Art. 72 *
-4. Experts principaux et expertes principales
+Art. 72 * 4. Experts principaux et expertes principales
 1
 La CCMP nomme pour chaque branche d'examen un expert principal ou une
 experte principale issue du milieu des hautes écoles.
 2
 
-a
-
 Les experts principaux et les expertes principales
+
+a
 
 sont responsables de l'assurance-qualité et de la comparabilité du niveau
 des examens de maturité professionnelle dans leur branche;
@@ -1305,28 +1227,28 @@ de maturité professionnelle.
 3
 Ils ont accès aux examens.
 
-435.111
-
-26
-
 2.5 Ecoles professionnelles privées non subventionnées
-Art. 73
-Autorisation de formation
+Art. 73 Autorisation de formation
 1
 Les demandes d’autorisation de formation sont présentées à l’Office des
 écoles moyennes et de la formation professionnelle. *
 2
 
-La demande est assortie:
-
 a
 b
 c
-d
 
+La demande est assortie:
 de l’organisation de l’école professionnelle privée,
 du projet d’établissement,
 des plans de formation,
+
+27
+
+435.111
+
+d
+
 de la qualification du directeur ou de la directrice de l’école et des responsables de la formation,
 e
 de l’accord de collaboration avec les entreprises de stage et
@@ -1335,8 +1257,7 @@ d’informations sur le système de gestion de la qualité.
 3
 L’autorisation est retirée si des obligations légales sont enfreintes, si la formation est insuffisante ou si les conditions prévues à l’article 23 LFOP ne sont
 plus remplies.
-Art. 74
-Rapport annuel
+Art. 74 Rapport annuel
 1
 Les titulaires d’une autorisation présentent un rapport annuel à l’Office des
 écoles moyennes et de la formation professionnelle. Celui-ci contient: *
@@ -1358,39 +1279,33 @@ Art. 75
 L’Office des écoles moyennes et de la formation professionnelle peut autoriser des institutions sociales ainsi que des institutions d’exécution des peines et
 mesures à dispenser l’enseignement des écoles professionnelles si *
 a
-
-l’organisation de l’enseignement est assurée et
-
-27
-
-435.111
-
 b
 
+l’organisation de l’enseignement est assurée et
 les responsables de la formation ont des qualifications conformes aux dispositions fédérales.
 2
 Il peut être dérogé à la condition fixée à l’alinéa 1, lettre b pour de justes motifs.
 3
+4
 
 L’autorisation peut être révoquée si les conditions ne sont plus remplies.
-
-4
 
 Les institutions sociales et les institutions d'exécution des peines et mesures
 présentent un rapport annuel à l'Office des écoles moyennes et de la formation
 professionnelle. Son contenu est régi par l'article 74. *
 
+435.111
+
+28
+
 2.7 Procédure de qualification et certificats
-Art. 76
-Achèvement de la formation initiale
+Art. 76 Achèvement de la formation initiale
 1
 L’Office des écoles moyennes et de la formation professionnelle délivre l’attestation fédérale de formation professionnelle et le certificat fédéral de capacité. *
 2
 
 Il encourage la coordination intercantonale des contenus d’examen et de l’organisation des examens.
-Art. 77
-
-Procédure de qualification
+Art. 77 Procédure de qualification
 1. Organisation et compétences *
 1
 Le ou la responsable des examens de la Section de la formation en entreprise de l’Office des écoles moyennes et de la formation professionnelle est
@@ -1415,15 +1330,10 @@ d’examen. La commission d’examen peut délivrer d’autres autorisations d�
 
 …*
 
-435.111
-
-28
-
 4
 
 Les demandes de mesures visant à compenser les inégalités doivent être déposées en même temps que l’inscription à la procédure de qualification. *
-Art. 78
-2. Commissions cantonales d’examen *
+Art. 78 2. Commissions cantonales d’examen *
 1
 L’Office des écoles moyennes et de la formation professionnelle constitue
 une ou plusieurs commissions cantonales d’examen et définit leur compétence.
@@ -1432,10 +1342,16 @@ a
 
 de six représentants ou représentantes des organisations du monde du
 travail et
+
+29
 b
-d’un représentant ou d’une représentante des écoles professionnelles.
 2
+
+435.111
+
+d’un représentant ou d’une représentante des écoles professionnelles.
 Les commissions cantonales d’examen *
+
 a
 b
 c
@@ -1451,8 +1367,7 @@ au contenu des examens et
 f * ordonnent des mesures conformément à l’article 83, alinéa 3.
 3
 Elles se constituent elles-mêmes.
-Art. 79
-3. Commissions d’examen non cantonales
+Art. 79 3. Commissions d’examen non cantonales
 1
 L'Office des écoles moyennes et de la formation professionnelle peut confier
 l'organisation des procédures de qualification à des organisations du monde du
@@ -1466,33 +1381,28 @@ des procédures de qualification dans un règlement. *
 
 L'Office des écoles moyennes et de la formation professionnelle approuve le
 règlement et surveille les procédures de qualification. Il nomme une représentation cantonale qui siège à la commission d’examen. *
-Art. 80
-4. Experts et expertes en chef
+Art. 80 4. Experts et expertes en chef
 1
 Les experts et les expertes en chef sont responsables de la nomination, de la
 formation, de la formation continue, de l’emploi et de la surveillance des experts et des expertes d’examen. *
-
-29
 2
-
-435.111
 
 Ils sont responsables du déroulement de la procédure de qualification. *
 
-Art. 81
-5. Experts et expertes d’examen
+Art. 81 5. Experts et expertes d’examen
 1
 Les experts et les expertes d’examen disposent de qualifications correspondant à leur tâche.
 2
 
 Des enseignants et des enseignantes sont appelés, dans le cadre de leur
 mandat d’enseignement, à jouer le rôle d’experts ou d’expertes pour des examens organisés par l’école professionnelle.
-Art. 82 *
 
-…
+435.111
 
-Art. 83
-7. Absence à l’examen, irrégularités
+30
+
+Art. 82 * …
+Art. 83 7. Absence à l’examen, irrégularités
 1
 Les candidats et les candidates qui sont absents à l’examen sans juste motif
 se voient attribuer la note 1 pour les branches ou les positions concernées.
@@ -1520,32 +1430,26 @@ un avertissement.
 
 La répétition de l’examen dans son ensemble a valeur de deuxième examen
 au sens de l’article 33 OFPr.
-Art. 84
-8. Consultation
+Art. 84 8. Consultation
 1
 Les enseignants et les enseignantes peuvent consulter les travaux d’examen
 et leur notation si la personne concernée a suivi leurs cours dans la branche
 concernée.
-
-435.111
-
-30
-
 2
 
 Les candidats et les candidates doivent avoir accès à leurs travaux d’examen,
 à l’évaluation de ceux-ci ainsi qu’à leur dossier d’examen pendant le délai de
 recours. Ils peuvent en faire des copies contre émoluments. *
-Art. 85 *
-9. Conservation des dossiers de la procédure de qualification
+Art. 85 * 9. Conservation des dossiers de la procédure de qualification
 1
 Les résultats de la procédure de qualification sont conservés jusqu’à l’expiration du délai de recours ou jusqu’à l’entrée en force de la décision s’il y a eu recours, mais au moins pendant une année.
-Art. 86 *
+Art. 86 * …
 
-…
+31
 
-Art. 87
-Délégation
+435.111
+
+Art. 87 Délégation
 1
 La Direction de l’instruction publique et de la culture règle par voie d’ordonnance les modalités de détail concernant l’organisation des examens, les dispenses, la répétition et les allégements ainsi que la procédure de qualification
 en cas de formation acquise par des voies informelles. Elle définit en particulier
@@ -1560,19 +1464,14 @@ Art. 88–90 *
 
 3.2 Cours préparatoires aux examens professionnels fédéraux et aux
 examens professionnels fédéraux supérieurs *
-Art. 91 *
-Organisation
+Art. 91 * Organisation
 1
 Les cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (cours préparatoires) peuvent être
 proposés par des écoles professionnelles cantonales ou subventionnées ou
 par d'autres institutions appropriées et revêtir la forme de formations à plein
 temps, en cours d'emploi ou modulaires. *
-
-31
-
-435.111
-
-Art. 91a * Encouragement *
+Art. 91a *
+Encouragement *
 1
 Les cours préparatoires ne sont en règle générale pas subventionnés. *
 2
@@ -1581,37 +1480,12 @@ Le canton peut verser, en complément de la subvention fédérale, une subventio
 a * le prestataire prouve que le cours ne peut pas être proposé à des conditions économiquement viables et que
 b * ce cours conduise à un diplôme professionnel dans un domaine considéré
 comme présentant un intérêt public majeur au sens de l’accord intercantonal du 3 septembre 2014 sur les contributions dans le domaine des
-écoles supérieures (AES)1) ou que
+écoles supérieures (AES)6) ou que
 c * des motifs liés à la région linguistique rendent nécessaire un encouragement supplémentaire.
 3
 La subvention peut être versée pour la fréquentation d’un cours préparatoire
 dispensé dans le canton de Berne ou dans un autre canton. *
-4
-
-L’Office des écoles moyennes et de la formation professionnelle statue sur
-l'octroi d’une subvention cantonale sur la base d’une demande de l’organisation du monde du travail compétente ou d’un prestataire de cours, et de l’approbation du service cantonal compétent. *
-Art. 91b–91c *
-
-…
-
-Art. 91d * Montant de la subvention *
-1
-Le montant de la subvention versée aux personnes qui suivent un cours préparatoire est calculé sur la base de l’article 130a. *
-
-3.3 Filières de formation en école supérieure
-Art. 92 *
-Droit applicable
-1
-Les dispositions des articles 37 à 42, 45, 48, 49 et 54 à 58, valables pour les
-écoles professionnelles, s'appliquent par analogie aux écoles supérieures cantonales.
-Art. 93
-Formation
-1
-Les écoles supérieures proposent des filières de formation orientées vers la
-pratique, qui développent en particulier la capacité de réflexion méthodologique
-et systémique, l’analyse des tâches liées à la profession et la mise en pratique
-des connaissances acquises.
-1)
+6)
 
 RSB 439.175-1
 
@@ -1619,13 +1493,55 @@ RSB 439.175-1
 
 32
 
+4
+
+L’Office des écoles moyennes et de la formation professionnelle statue sur
+l'octroi d’une subvention cantonale sur la base d’une demande de l’organisation du monde du travail compétente ou d’un prestataire de cours, et de l’approbation du service cantonal compétent. *
+Art. 91b–91c * …
+Art. 91d *
+Montant de la subvention *
+1
+Le montant de la subvention versée aux personnes qui suivent un cours préparatoire est calculé sur la base de l’article 130a. *
+
+3.3 Filières de formation en école supérieure
+Art. 92 * Droit applicable
+1
+Les dispositions des articles 37 à 42, 45, 49 et 54 à 58, valables pour les
+écoles professionnelles, s’appliquent par analogie aux écoles supérieures cantonales. *
+Art. 92a *
+Conférence des écoles supérieures
+1
+La Conférence des écoles supérieures du canton de Berne défend les intérêts des écoles et est l’organe consultatif de l’Office des écoles moyennes et
+de la formation professionnelle.
+2
+
+Elle est composée des directions des écoles suivantes :
+
+a
+b
+
+les écoles supérieures cantonales et
+les écoles supérieures subventionnées avec lesquelles le canton a conclu
+un contrat de délégation.
+3
+Au surplus, l’article 48 est applicable par analogie.
+Art. 93 Formation
+1
+Les écoles supérieures proposent des filières de formation orientées vers la
+pratique, qui développent en particulier la capacité de réflexion méthodologique
+et systémique, l’analyse des tâches liées à la profession et la mise en pratique
+des connaissances acquises.
 2
 
 Les filières de formation en école supérieure sont proposées par des écoles
 professionnelles cantonales ou subventionnées, ou par d’autres institutions appropriées. Elles peuvent revêtir la forme de formations à plein temps, en cours
 d’emploi ou modulaires.
-Art. 94
-Reconnaissance fédérale
+
+33
+
+435.111
+
+Art. 94 Reconnaissance fédérale
 1
 Les filières de formation en école supérieure requièrent une reconnaissance
 fédérale. Les demandes dans ce sens sont présentées à l’Office des écoles
@@ -1645,17 +1561,15 @@ c * Technicien/ne dipl. ES Technique du bois (ES Bois Bienne) et
 d
 Technicien/ne dipl. ES en génie mécanique/en systèmes industriels (Höhere Fachschule für Technik Mittelland).
 2
-Le canton couvre les coûts restants des filières préparant aux professions
-mentionnées en annexe à l'ordonnance du 23 octobre 2013 sur les soins hospitaliers (OSH)1). *
-Art. 94b * Financement
+Le canton couvre les coûts restants des filières préparant aux professions de
+la santé non universitaires conformément à l’article 32 de l’ordonnance du 23
+octobre 2013 sur les soins hospitaliers (OSH)7). *
+Art. 94b *
+Financement
 1
 Le financement des filières est régi par l'article 130b.
-Art. 95 *
-
-…*
-
-Art. 96
-Commission de la formation, de la branche et des examens
+Art. 95 * … *
+Art. 96 Commission de la formation, de la branche et des examens
 1
 Pour les écoles cantonales, la Direction de l’instruction publique et de la
 culture peut, sur proposition de la direction d’école, nommer une Commission
@@ -1665,31 +1579,27 @@ de représentantes des organisations du monde du travail concernées. *
 
 La composition, les tâches et les compétences de la Commission de formation, de la branche ou des examens sont fixées dans le règlement d’école ou
 d’études. *
-1)
-
-RSB 812.112
-
-33
-
-435.111
-
-Art. 97
-Procédure d’admission en cas de demande trop importante
+Art. 97 Procédure d’admission en cas de demande trop importante
 1
 Si la demande de places de formation est plus importante que l’offre, les candidats et les candidates sont admis en fonction de leurs aptitudes.
 2
 
+7)
+
 Le règlement d’études règle les modalités de détail.
+RSB 812.112
+
+435.111
+
+34
 
 3.4 Filières d’études postgrades
-Art. 98
-Formations
+Art. 98 Formations
 1
 Les écoles supérieures peuvent proposer des filières d’études postgrades.
 Les dispositions régissant les filières de formation des écoles supérieures s’appliquent par analogie, pour autant que la présente ordonnance n’en dispose
 pas autrement dans les dispositions ci-après.
-Art. 99
-Encouragement
+Art. 99 Encouragement
 1
 Les coûts des formations proposées sont en principe à la charge des personnes qui les suivent.
 2
@@ -1699,8 +1609,7 @@ droit fédéral et préparent aux professions mentionnées en annexe à l'OSH. *
 
 4 Formation continue
 4.1 Dispositions générales
-Art. 100
-Mesures de développement qualitatif de la formation continue
+Art. 100 Mesures de développement qualitatif de la formation continue
 1
 L’Office des écoles moyennes et de la formation professionnelle prend des
 mesures visant au développement qualitatif de la formation continue, en particulier *
@@ -1717,18 +1626,17 @@ l’information, la documentation, le conseil et la coordination, et
 le soutien d’évaluations et d’enquêtes conduites en règle générale
 conjointement avec d’autres acteurs.
 
-435.111
-
-34
-
-Art. 101
-Coordination avec les mesures relatives au marché du travail
+Art. 101 Coordination avec les mesures relatives au marché du travail
 1
 L’Office des écoles moyennes et de la formation professionnelle coordonne
 les formations encouragées avec les mesures financées par les autorités du
 marché du travail dans le domaine de la formation continue et d’autres procédures de qualification ainsi qu’avec les mesures financées par d’autres autorités et institutions dans ce même domaine (art. 29, al. 2 OFPr). *
-Art. 102
-Conseil de la formation continue
+
+35
+
+435.111
+
+Art. 102 Conseil de la formation continue
 1
 Le Conseil de la formation continue se compose de huit spécialistes de la formation continue au plus.
 2
@@ -1739,8 +1647,7 @@ francophones de l'arrondissement de Biel/Bienne. *
 3
 
 Des collaborateurs et des collaboratrices de la Direction de l’instruction publique et de la culture, de la Direction de l’économie, de l’énergie et de l’environnement et de la Direction de la santé, des affaires sociales et de l’intégration siègent au Conseil de la formation continue avec voix consultative. *
-Art. 103
-2. Tâches
+Art. 103 2. Tâches
 1
 Le Conseil de la formation continue élabore des bases et des propositions
 concernant la formation continue et conseille l’Office des écoles moyennes et
@@ -1759,18 +1666,12 @@ Art. 104
 1
 La Direction de l’instruction publique et de la culture encourage conformément à l’article 31 LFOP *
 a
-b
 
 les formations destinées aux groupes de population défavorisés du fait de
 leur situation,
+b
 les formations destinées à soutenir les personnes touchées par de profondes mutations économiques et technologiques,
-
-35
-
-435.111
-
 c
-
 les formations visant la qualification des personnes exerçant une activité
 dans la formation continue,
 d
@@ -1782,10 +1683,15 @@ f * les mesures d'accompagnement.
 2
 Elle publique règle les modalités de détail par voie d’ordonnance. *
 
+435.111
+
+36
+
 4.3 Prestataires *
 Art. 105
 1
-La Section de la formation continue et de la formation professionnelle supérieure de l’Office des écoles moyennes et de la formation professionnelle choisit les prestataires. *
+La Section de la formation professionnelle en école et de la formation continue de l’Office des écoles moyennes et de la formation professionnelle choisit
+les prestataires. *
 2
 
 Pour faire son choix, elle tient compte en particulier des critères suivants:
@@ -1805,8 +1711,7 @@ rentabilité de l’offre.
 …*
 
 5 Orientation professionnelle et personnelle *
-Art. 106
-Tâche
+Art. 106 Tâche
 1
 L’orientation professionnelle et personnelle *
 a
@@ -1824,20 +1729,19 @@ et la prise en compte des acquis (art. 4, al. 2 OFPr).
 2
 Les consultations ont un caractère confidentiel. Dans l’intérêt des personnes
 concernées et avec leur accord, certaines informations peuvent être communiquées à des tiers.
-
-435.111
-
-36
-
 3
 
 L'orientation professionnelle et personnelle veille à fournir des outils d’information. *
-Art. 107
-Collaboration
+Art. 107 Collaboration
 1
 L’orientation professionnelle et personnelle soutient le corps enseignant des
 degrés secondaires I et II dans la préparation des élèves au choix de leurs
 études et de leur profession. *
+
+37
+
+435.111
+
 2
 
 Elle collabore avec les entreprises formatrices, les organisations du monde
@@ -1848,16 +1752,13 @@ de la formation continue. *
 Elle coordonne l’offre de prestations avec les mesures prises par les autorités
 du marché du travail et avec celles qui sont financées par d’autres autorités et
 institutions dans le domaine de l’intégration professionnelle.
-Art. 108 * Organisation
+Art. 108 *
+Organisation
 1
 L’ensemble des prestations de base en matière d’orientation professionnelle
 et personnelle est proposé au niveau régional.
-Art. 109–110 *
-
-…
-
-Art. 111
-Offre de base
+Art. 109–110 * …
+Art. 111 Offre de base
 1
 Les prestations d’orientation professionnelle et personnelle relevant de l’offre
 de base sont notamment: *
@@ -1882,21 +1783,20 @@ particulières à s’insérer dans la vie professionnelle.
 2
 L’orientation professionnelle et personnelle peut être associée à la procédure
 d’admission en année scolaire de préparation professionnelle. *
-
-37
-
-435.111
-
 3
 
 La Direction de l’instruction publique et de la culture règle les modalités de
 détail par voie d’ordonnance. *
-Art. 112
-Offre élargie
+Art. 112 Offre élargie
 1
 L’offre élargie comprend en particulier des prestations dans le domaine du
 choix professionnel, de la gestion de carrière, de la validation des acquis et de
 la reconversion professionnelle, qui dépassent le cadre de l’offre de base.
+
+435.111
+
+38
+
 2
 
 Elle peut comprendre des prestations fournies dans l’intérêt public et encouragées par le canton ainsi que, selon les possibilités du marché, des prestations non subventionnées et destinées à des particuliers ou des institutions.
@@ -1916,8 +1816,7 @@ de la culture au sens de l’article 34 LFOP, des directives stratégiques conce
 La Direction de l’instruction publique et de la culture veille à assurer concrètement les prestations dans le cadre de ces directives. *
 
 6.1a Délégation à des prestataires privés *
-Art. 113
-Délégation *
+Art. 113 Délégation *
 1
 Le Conseil-exécutif statue, conformément à l'article 35, alinéa 2 LFOP et dans
 le cadre de ses directives stratégiques, sur la délégation des formations à des
@@ -1927,24 +1826,26 @@ et l'étendue de cette délégation ainsi que les compétences relevant de la pu
 
 L'Office des écoles moyennes et de la formation professionnelle délègue aux
 autres prestataires privés les autres offres ainsi que les éventuelles compétences relevant de la puissance publique au moyen d'un contrat de prestations. *
-
-435.111
 3
-
-38
-
-Toute délégation suppose
 
 a
 b
 c
+
+Toute délégation suppose
 
 que le prestataire privé dispose des compétences nécessaires;
 qu'il faille répondre à une nécessité régionale;
 que l'offre du prestataire privé réponde aux exigences en matière de qualité et de coûts.
 4
 …*
-Art. 113a * Procédure de sélection
+
+39
+
+435.111
+
+Art. 113a *
+Procédure de sélection
 1
 L'autorité compétente en vertu de l'article 113 opère une sélection parmi les
 prestataires ayant déposé une demande.
@@ -1964,8 +1865,7 @@ la mise en place d'un système de gestion de la qualité opérationnel et
 les coûts liés à la conduite de l'offre.
 
 6.2 Conventions de prestations et contrats de prestations
-Art. 114
-Conclusion
+Art. 114 Conclusion
 1
 L’Office des écoles moyennes et de la formation professionnelle conclut des
 conventions de prestations avec les prestataires cantonaux et des contrats de
@@ -1978,20 +1878,12 @@ conclus sous réserve de l’approbation du budget par le Grand Conseil. *
 
 L’Office des écoles moyennes et de la formation professionnelle peut renoncer à conclure un contrat de prestations avec des prestataires de la formation
 continue, si la subvention annuelle versée est inférieure à 50'000 francs. *
-Art. 115
-Contenu
+Art. 115 Contenu
 1
-Les conventions et les contrats de prestations contiennent au moins les indications suivantes:
+Les conventions de prestations et les contrats de prestations contiennent au
+moins les indications suivantes: *
 a
 b
-
-les parties à la convention,
-les bases légales,
-
-39
-
-435.111
-
 c
 d
 e
@@ -2000,6 +1892,8 @@ g
 h
 i
 
+les parties à la convention,
+les bases légales,
 la durée de validité et les modalités de résiliation,
 la nature et l’étendue de l’offre de prestations,
 les objectifs de prestation,
@@ -2008,16 +1902,20 @@ le financement,
 les ressources et les prestations propres,
 les dispositions concernant les degrés de couverture des coûts pour les
 prestataires cantonaux,
-les normes minimales en matière de qualité et d’évaluation,
-le contenu et l’étendue du reporting et du controlling et
-les modalités et l’étendue de la collecte de données.
+
+435.111
+
+40
 
 k
-l
-m
-
-Art. 116
-Contrats de prestations avec des prestataires privés
+les normes minimales en matière de qualité et d’évaluation,
+l * le contenu et l’étendue du reporting et du controlling,
+m * les modalités et l’étendue de la collecte de données,
+n * les modalités et l’étendue des prestations que la Direction de l’instruction
+publique et de la culture ou l’Office des écoles moyennes et de la formation professionnelle doivent fournir de manière centralisée,
+o * les modalités de la communication et
+p * les modalités concernant les conflits et les violations du contrat.
+Art. 116 Contrats de prestations avec des prestataires privés
 1
 Les contrats de prestations conclus avec des prestataires privés contiennent
 en outre les indications suivantes: *
@@ -2033,13 +1931,13 @@ des dispositions réglant les responsabilités et
 des indications relatives à l'effet horizontal des droits fondamentaux et à
 la législation sur les subventions cantonales.
 
-Art. 116a * Définition annuelle de l’offre et des subventions
+Art. 116a *
+Définition annuelle de l’offre et des subventions
 1
 L’Office des écoles moyennes et de la formation professionnelle définit
 chaque année l’offre et les subventions du canton aux prestataires privés en
 fonction des besoins. *
-Art. 117
-Résiliation de contrats de délégation et de contrats de prestations
+Art. 117 Résiliation de contrats de délégation et de contrats de prestations
 1
 Le Conseil-exécutif peut résilier le contrat de délégation et l’Office des écoles
 moyennes et de la formation professionnelle le contrat de prestations pour la
@@ -2054,20 +1952,19 @@ le résultat du contrôle de qualité s’avère à plusieurs reprises insatisfa
 2
 Dans les cas graves visés à l’alinéa 1, lettre b, le contrat de prestations peut
 être résilié sans délai.
-
-435.111
-
-40
-
 3
 
 L’Office des écoles moyennes et de la formation professionnelle peut réclamer le remboursement partiel ou total des subventions déjà versées, conformément aux dispositions de la législation sur les subventions cantonales. *
+
+41
+
+435.111
+
 4
 
 Il prend des mesures d’accompagnement destinées à protéger les personnes
 en formation et le corps enseignant.
-Art. 118
-Controlling
+Art. 118 Controlling
 1
 Dans le cadre d’un controlling régulier, la section compétente de l’Office des
 écoles moyennes et de la formation professionnelle contrôle la réalisation des
@@ -2084,14 +1981,12 @@ un rapport.
 
 7 Financement
 7.1 Dispositions générales
-Art. 119
-Utilisation de l’infrastructure
+Art. 119 Utilisation de l’infrastructure
 1
 Les écoles professionnelles facturent aux prestataires selon les articles 126 à
 131 les frais qu’ils engendrent lors de l’utilisation de l’infrastructure de l’école
 professionnelle. Ceux-ci correspondent au moins aux coûts directs.
-Art. 120
-Prestataires cantonaux *
+Art. 120 Prestataires cantonaux *
 1
 Le canton assume les coûts de l’offre de prestations après déduction des
 subventions d’autres cantons, des émoluments de formation et de cours et
@@ -2105,13 +2000,7 @@ conséquence s’applique aux prestataires cantonaux. *
 
 Des montants forfaitaires peuvent être convenus pour certaines offres.
 
-41
-
-435.111
-
-Art. 121
-
-Prestataires subventionnés bénéficiant du financement des coûts
+Art. 121 Prestataires subventionnés bénéficiant du financement des coûts
 restants
 1. Principe *
 1
@@ -2119,6 +2008,11 @@ Le canton assume les coûts de l'offre de prestations après déduction des
 contributions d'autres cantons, des émoluments de formation et de cours et
 d'autres recettes, sauf réglementation contraire dans les dispositions qui
 suivent. *
+
+435.111
+
+42
+
 2
 
 Sont reconnus comme coûts les frais de personnel, les frais de matériel (y
@@ -2127,8 +2021,7 @@ compris les frais occasionnés par les prestations de service et les frais d'uti
 
 Les consignes données par le canton aux prestataires cantonaux déterminent
 la limite supérieure pour la reconnaissance des coûts. *
-Art. 122
-2. Planification et décompte
+Art. 122 2. Planification et décompte
 1
 Les processus de planification et de clôture des comptes sont conduits sur la
 base de la structure des produits et selon les consignes de l’Office des écoles
@@ -2140,7 +2033,8 @@ versées sous forme de montants forfaitaires. *
 3
 
 Il contrôle les comptes annuels et approuve le décompte final l’année suivante. *
-Art. 123 * 3. Investissements
+Art. 123 *
+3. Investissements
 1
 Les investissements d'un montant inférieur ou égal à 200 000 francs sont financés dans le cadre de subventions d'exploitation.
 2
@@ -2150,16 +2044,10 @@ Les investissements uniques d'un montant supérieur à 200 000 francs sont finan
 
 Aucun coût d'amortissement n'est reconnu pour les investissements visés à
 l'alinéa 2.
-Art. 124
-4. Changement d’affectation
+Art. 124 4. Changement d’affectation
 1
 Le prestataire qui modifie l’affectation d’un objet ou qui l’aliène doit restituer
 les rétributions d’investissements qu’il a perçues.
-
-435.111
-
-42
-
 2
 
 Le montant à rembourser est diminué des amortissements annuels depuis
@@ -2170,8 +2058,12 @@ au remboursement.
 Il peut être renoncé partiellement ou entièrement au remboursement lorsque
 le changement d’affectation a été provoqué par une décision cantonale et qu’il
 constituerait une rigueur excessive.
-Art. 125
-5. Dépenses
+
+43
+
+435.111
+
+Art. 125 5. Dépenses
 1
 Si des dépenses dépassant les limites de la subvention cantonale autorisée
 sont absolument nécessaires, une demande doit être présentée au préalable à
@@ -2183,18 +2075,15 @@ Les revenus attendus et les engagements dus qui ne peuvent pas être décomptés
 
 7.2 Financement des différentes prestations des prestataires
 subventionnés
-Art. 126
-Formation de formateurs et de formatrices
+Art. 126 Formation de formateurs et de formatrices
 1
 Un montant forfaitaire est versé par heure de cours. Les contributions forfaitaires couvrent au plus 30 pour cent des coûts.
-Art. 127
-Surveillance des apprentissages par des tiers
+Art. 127 Surveillance des apprentissages par des tiers
 1
 Si des tâches relevant de la surveillance des apprentissages sont accomplies
 par des organisations du monde du travail, les subventions versées par le canton ne doivent pas être supérieures aux frais qui seraient occasionnés si le
 canton accomplissait les tâches en question.
-Art. 128
-Cours interentreprises
+Art. 128 Cours interentreprises
 1
 Des contributions forfaitaires sont versées en fonction du nombre de jours de
 cours prescrits. Les montants sont alignés sur les tarifs négociés au plan intercantonal. Ils couvrent au plus 50 pour cent des coûts. *
@@ -2206,13 +2095,7 @@ professionnel.
 
 L’Office des écoles moyennes et de la formation professionnelle peut pour de
 justes motifs, notamment pour les formations bilingues ou en cas de frais d’investissement élevés, autoriser des contributions forfaitaires plus élevées. *
-
-43
-
-435.111
-
-Art. 129
-Procédure de qualification
+Art. 129 Procédure de qualification
 1
 Les entreprises formatrices prennent à leur charge les coûts de l’utilisation de
 l’infrastructure, de l’outillage et du matériel nécessaire aux examens.
@@ -2220,6 +2103,11 @@ l’infrastructure, de l’outillage et du matériel nécessaire aux examens.
 
 Dans certains cas motivés, le canton peut prendre à sa charge la totalité ou
 une partie de ces coûts.
+
+435.111
+
+44
+
 3
 
 Pour les examens qui sont organisés par des tiers, une contribution forfaitaire
@@ -2228,45 +2116,44 @@ plus cher que si le canton fournissait lui-même la prestation.
 4
 
 Le matériel nécessaire et d’éventuels frais supplémentaires sont facturés en
-partie ou en totalité aux candidats et candidates qui ne sont pas détenteurs
-d’un contrat d’apprentissage. Le règlement de ces frais conditionne l’admission
-à l’examen.
-Art. 130
-
-Autre procédure de qualification conformément à l’article 32 OFPr *
+partie ou en totalité aux candidats et candidates qui ne sont pas détenteurs ou
+détentrices d’un contrat d’apprentissage. *
+Art. 130 Autres procédures de qualification conformément à l’article 31 OFPr8) *
 1
-Les autres procédure de qualification sanctionnées par un CFC au sens de
-l'article 32 OFPr sont gratuites pour les personnes qui n'ont pas de CFC ni de
-diplôme d'école moyenne et qui ont leur domicile civil dans le canton de Berne.
-Les frais de matériel sont facturés.1) *
+Les autres procédures de qualification sanctionnées par un certificat fédéral
+de capacité au sens de l’article 31 OFPr 9) sont gratuites pour les personnes qui
+ont leur domicile civil dans le canton de Berne. Les frais pour le matériel nécessaire et les frais supplémentaires éventuels sont entièrement ou partiellement
+facturés. *
 2
 
-Les autres candidats et candidates prennent à leur charge au plus 60 pour
-cent des frais.
+…*
+
 3
 
 Si les procédures de validation sont conduites par des tiers, une contribution
 forfaitaire aux frais est versée. Le montant de cette contribution est calculé de
 manière à ce qu’elle couvre les coûts et à ce que la procédure ne revienne pas
 plus cher que si le canton fournissait lui-même la prestation.
-Art. 130a * Cours préparatoires
+Art. 130a *
+Cours préparatoires
 1
 La subvention cantonale visée à l’article 91a, alinéa 2 est versée aux personnes qui suivent un cours préparatoire pour autant que celles-ci prouvent *
 a * qu’une subvention fédérale leur est versée et
 b * que leur domicile légal en matière de subsides de formation se trouve
 dans le canton de Berne au moment où elles se présentent à l'examen fédéral.
-1)
+2
+L’Office des écoles moyennes et de la formation professionnelle fixe le montant de la subvention de telle sorte que les émoluments ou les coûts exigés
+pour les cours préparatoires correspondent à ceux pratiqués pour des offres intracantonales ou extracantonales comparables quant au domaine professionnel visé et au nombre de leçons, à concurrence toutefois de la moitié du montant de la subvention fédérale. *
+8)
+9)
 
-Rectifié le 23.02.2022 par le ROB 22-016
+RS 412.101
+RS 412.101
+
+45
 
 435.111
 
-44
-
-2
-
-L’Office des écoles moyennes et de la formation professionnelle fixe le montant de la subvention de telle sorte que les émoluments ou les coûts exigés
-pour les cours préparatoires correspondent à ceux pratiqués pour des offres intracantonales ou extracantonales comparables quant au domaine professionnel visé et au nombre de leçons, à concurrence toutefois de la moitié du montant de la subvention fédérale. *
 3
 
 La subvention est versée après le passage de l’examen fédéral, indépendamment de la réussite ou de l’échec à l’examen. *
@@ -2276,8 +2163,10 @@ La subvention est versée après le passage de l’examen fédéral, indépendam
 
 3a
 
-La Section de la formation continue et de la formation professionnelle supérieure de l'Office des écoles moyennes et de la formation professionnelle statue sur demande. *
-Art. 130b * Ecoles supérieures
+La Section de la formation professionnelle en école et de la formation continue de l’Office des écoles moyennes et de la formation professionnelle statue
+sur demande. *
+Art. 130b *
+Ecoles supérieures
 1
 Des forfaits semestriels par étudiant ou étudiante ayant son domicile légal en
 matière de subsides de formation dans le canton de Berne sont versés aux
@@ -2291,28 +2180,20 @@ intercantonale.
 L'Office des écoles moyennes et de la formation professionnelle fixe le montant des forfaits supplémentaires par étudiant ou étudiante pour les filières de
 formation en école supérieure visées à l'article 94a, alinéa 1 de sorte que les
 émoluments demandés aux étudiants et étudiantes pour ces offres correspondent à ceux demandés pour des offres comparables soutenues conformément à l'alinéa 1. *
-Art. 131
-Formation continue
+Art. 131 Formation continue
 1
 Les contributions versées par le canton couvrent
 a
-b
-
-c
 
 40 pour cent au plus des frais pour les formations sur des thèmes spécifiques conformément à l’article 104, alinéa 1, lettre d,
+b
 80 pour cent au plus des frais pour les formations destinées à des
 groupes de population défavorisés de par leur situation et au soutien de
 personnes concernées par de profondes mutations économiques et technologiques, conformément à l’article 104, alinéa 1, lettres a et b,
+c
 60 pour cent au plus des frais pour les formations visant à qualifier des
 personnes exerçant une activité dans la formation continue, conformément à l’article 104, alinéa 1, lettre c, et
-
-45
-
-435.111
-
 d
-
 80 pour cent au plus des frais pour les mesures prévues à l’article 104,
 alinéa 1, lettres e et f.
 2
@@ -2320,8 +2201,12 @@ Le financement prend la forme de montants forfaitaires.
 3
 
 La Direction de l’instruction publique et de la culture fixe par voie d’ordonnance les différents montants forfaitaires. *
-Art. 132
-Cantines et internats
+
+435.111
+
+46
+
+Art. 132 Cantines et internats
 1
 Le canton verse des contributions aux frais d’infrastructure engagés pour des
 cantines et des internats lorsque des prestations comparables ne sont pas disponibles à une distance raisonnable.
@@ -2331,8 +2216,7 @@ Les cantines ne doivent pas concurrencer les prestataires privés en proposant d
 3
 
 La Direction de l’instruction publique et de la culture fixe par voie d’ordonnance les indices servant à déterminer si la gestion d’une cantine ou d’un internat peut couvrir ses coûts. *
-Art. 133
-Autres efforts en faveur de la formation
+Art. 133 Autres efforts en faveur de la formation
 1
 Le canton peut soutenir financièrement des projets-pilotes, des projets d’encouragement à la création de places d’apprentissage, etc. conformément à l’article 3, alinéa 2 et à l’article 8 LFOP si *
 a
@@ -2358,22 +2242,31 @@ sont autorisées sur proposition du Conseil pour la formation professionnelle.
 Les contributions au financement de projets dépassant 200 000 francs par an
 ne sont financées que si la Confédération participe aussi au financement.
 
-435.111
-
-46
-
 7.3 Emoluments
-Art. 134
-Emoluments de formation et de cours *
+Art. 134 Emoluments de formation et de cours *
 1
 Les émoluments prélevés pour la fréquentation *
-a
+a * d’une année scolaire de préparation professionnelle
+1 * se montent à 1000 francs par an pour une année scolaire à plein
+temps;
+2 * sont réduits au prorata du temps de formation pour une année scolaire à temps partiel;
 
-d'une année scolaire de préparation professionnelle se montent à 1000
-francs par an;
+47
+
+435.111
+
+a1 * d’une solution transitoire en vue de la préparation à des formations initiales spécifiques
+1
+se montent à 500 francs par semestre pour les formations à plein
+temps;
+2
+sont réduits au prorata du temps de formation pour les formations à
+temps partiel;
 b
 de cours d’écoles professionnelles destinés aux auditeurs et auditrices
 libres sont conformes au tarif des conventions intercantonales;
+b1 * de cours d’écoles professionnelles se montent à 300 francs par semestre
+pour les personnes en formation visées à l’article 32 OFPr qui ont un diplôme du degré secondaire II;
 c * d’un cours préparatoire ou d’une offre non encouragée proposés par un
 prestataire cantonal correspondent aux coûts complets;
 d * d'une filière d’une école supérieure cantonale ou d’une filière visée à l'article 94a, alinéa 1 correspondent aux coûts complets après déduction du
@@ -2389,39 +2282,38 @@ Dans des cas motivés, en particulier lorsque la personne concernée commence un
 
 Les personnes en formation prennent à leur charge les frais du matériel de
 formation et de cours personnel ainsi que ceux occasionnés par des manifestations particulières.
-Art. 134a * Cours interentreprises
+Art. 134a *
+Cours interentreprises
 1
 Comme le prévoient l'article 23, alinéa 4 LFPr et l'article 21, alinéa 3 OFPr,
 les prestataires de cours interentreprises avec lesquels l'Office des écoles
 moyennes et de la formation professionnelle a conclu un contrat de prestations
 prélèvent auprès des entreprises formatrices une contribution correspondant
 aux coûts des cours. *
-Art. 135
-Gratuité
+
+435.111
+
+48
+
+Art. 135 Gratuité
 1
 Pour les personnes qui répètent leur formation et qui ne sont pas détentrices
 d’un contrat d’apprentissage ainsi que les personnes visées à l’article 32 OFPr
 qui ne sont pas titulaires d’un diplôme du degré secondaire II ou qui désirent
 obtenir un certificat fédéral de capacité après avoir obtenu l’attestation fédérale
 de formation professionnelle, la fréquentation des cours des écoles professionnelles est gratuite. *
-
-47
 2
-
-435.111
 
 La fréquentation des préapprentissages est gratuite.
 
-Art. 136
-Exemption d’émoluments
+Art. 136 Exemption d’émoluments
 1
 Dans des cas de rigueur, la direction d’école peut exempter partiellement ou
 totalement les personnes qui le demandent des émoluments dus pour la fréquentation de formations payantes. *
 2
 
 Les personnes en formation qui perçoivent des subsides de formation cantonaux ne sont pas exemptées d’émoluments.
-Art. 137
-Orientation professionnelle et personnelle *
+Art. 137 Orientation professionnelle et personnelle *
 1
 Les émoluments prélevés pour les prestations de service relevant de l’offre
 élargie et encouragées par le canton couvrent en principe les coûts directs.
@@ -2452,17 +2344,16 @@ les experts et les expertes des EMP,
 les spécialistes de la pratique professionnelle et
 les présidents et les présidentes du Conseil de la formation professionnelle et des commissions.
 
-Art. 139
-Corps enseignant
+49
+
+435.111
+
+Art. 139 Corps enseignant
 1
 La collaboration des enseignants et des enseignantes en qualité d’examinateurs ou d’examinatrices fait partie de leur mandat.
 2
 
 S’ils ou elles interviennent en dehors de leur temps de travail annuel ordinaire, le temps de travail supplémentaire est pris en compte dans le relevé individuel des heures d’enseignement conformément aux dispositions de la législation sur le statut du corps enseignant, pour autant qu’un tel relevé soit tenu.
-
-435.111
-
-48
 
 7.5 Compétence en matière d’autorisation de dépenses *
 Art. 139a *
@@ -2486,21 +2377,26 @@ celles qui ont leur domicile légal en matière de subsides de formation en
 dehors du canton de Berne.
 
 9 Exécution
-Art. 141
-Ordonnance de Direction
+Art. 141 Ordonnance de Direction
 1
 La Direction de l’instruction publique et de la culture règle par voie d’ordonnance de Direction *
 a
 b
+c
+d
 
 la procédure d’admission et d’évaluation des formations transitoires,
 les modalités de détail concernant l’enseignement dans les écoles professionnelles
-c
 les tâches, les responsabilités et les compétences des directions d’école,
-d
 les modalités de détail concernant le lieu scolaire, les absences, les dispenses et l’évaluation des prestations dans les écoles professionnelles
 ainsi que la fréquentation d’établissements situés en dehors du canton,
+
+435.111
+
+50
+
 e* …
+e1 * l’admission et la promotion pour les écoles supérieures de commerce,
 f
 l’admission, la promotion, les dispenses et les examens finaux pour la
 maturité professionnelle,
@@ -2509,13 +2405,7 @@ que l’organisation et la conduite de ces dernières,
 h
 les modalités de détail concernant la procédure de qualification en cas de
 formation acquise par des voies informelles,
-
-49
-
-435.111
-
 i
-
 les critères de qualité pour la conduite de procédures de reconnaissance
 et de validation,
 k
@@ -2524,17 +2414,18 @@ conditions préalables au subventionnement et la procédure,
 l * les modalités de détail concernant l’offre de base et l’offre élargie de
 l’orientation professionnelle et personnelle,
 m* …
-n
-les degrés de couverture des coûts et les indices concernant les cantines
-et les internats ainsi que
+n * les degrés de couverture des coûts et les indices concernant les cantines
+et les internats,
 o * les indemnités des experts et des expertes, des spécialistes ainsi que des
-présidents et des présidentes et
+présidents et des présidentes,
+o1 * les modalités de détail concernant la rétribution du soutien apporté aux
+membres du corps enseignant en début de carrière ou reprenant l’activité
+d’enseignement et
 p * les modalités de détail relatives aux cours préparatoires bénéficiant d'un
 encouragement particulier.
 
 10 Dispositions transitoires
-Art. 142
-Règlements d’école
+Art. 142 Règlements d’école
 1
 Les règlements d’école édictés selon l’ancien droit doivent être adaptés au
 nouveau droit jusqu’au 31 décembre 2006.
@@ -2547,27 +2438,23 @@ Art. 143 *
 
 …
 
-Art. 144
-Formation professionnelle supérieure
+51
+
+435.111
+
+Art. 144 Formation professionnelle supérieure
 1
 Les prestataires de filières de formation professionnelle supérieure ne bénéficiant pas d'une reconnaissance fédérale ou équivalente et qui sont soutenus
 par le canton selon l'ancien droit doivent déposer une demande de reconnaissance jusqu'au 31 décembre 2016. *
-Art. 145
-Conventions de prestations
+Art. 145 Conventions de prestations
 1
 Les conventions de prestations conclues conformément à l’ancien droit
 doivent être adaptées jusqu’au 1er janvier 2007.
-Art. 146
-Financement
+Art. 146 Financement
 1
 Les offres de formation qui sont financées par la Confédération conformément à l’article 77 OFPr sont régies par les dispositions sur le financement du
 droit actuel jusqu’à la fin de 2007. Les nouvelles dispositions s’appliquent pour
 le subventionnement des formations continues.
-
-435.111
-
-50
-
 2
 
 Des contributions à des activités de formation continue générale visées à l’article 60, alinéa 3 LFOP sont versées
@@ -2578,65 +2465,51 @@ b
 et
 à la Praktikantinnenschule Spiez et à la hauswirtschaftliche Fortbildungsschule Burgdorf jusqu’à la fin de l’année scolaire 2005/ 2006.
 
-Art. 147
-Cours préparatoires aux professions de la santé
+Art. 147 Cours préparatoires aux professions de la santé
 1
 Le canton peut proposer des cours préparatoires à la formation aux professions de la santé selon l’ancien droit ou charger des tiers de les organiser.
 2
 
 Le financement de ces cours est régi par les dispositions sur le financement
 de formations transitoires.
-Art. 148
-Taxes d'études
+Art. 148 Taxes d'études
 1
 Des émoluments seront perçus seulement à partir de l’année de formation
 2009/2010 pour les filières des écoles supérieures de soins infirmiers et de formation aux professions médicothérapeutiques.
-Art. 149
-Décisions de subventionnement
+
+435.111
+
+52
+
+Art. 149 Décisions de subventionnement
 1
 Les décisions de subventionnement qui ont été rendues selon l’ancien droit
 pour des activités de formation continue générale qui donnent aussi droit à des
 subventions du même ordre selon le nouveau droit sont valables au plus tard
 jusqu’au 31 décembre 2006.
-Art. 150
-Utilisation de l’infrastructure
+Art. 150 Utilisation de l’infrastructure
 1
 Les frais d’utilisation de l’infrastructure des écoles professionnelles sont facturés au plus tôt à partir de l’exercice 2009.
-Art. 151
-Modification d’actes législatifs
+Art. 151 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
 2.
-
-1)
-2)
-
-Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la
-Direction de l’instruction publique (Ordonnance d’organisation, OO INS)1):
-Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments; OEmo)2):
-
-RSB 152.221.181
-RSB 154.21
-
-51
-
-435.111
-
 3.
-
-Ordonnance du 8 juin 1994 concernant le service médical scolaire
-(OSMS)3):
-Ordonnance du 5 novembre 1997 sur la formation professionnelle en agriculture et en économie familiale rurale et la vulgarisation agricole
-(OFPV)4):
-Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo)5):
-
 4.
 5.
 
-Art. 152
-Abrogation d’actes législatifs
+Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la
+Direction de l’instruction publique (Ordonnance d’organisation, OO INS)10):
+Ordonnance du 22 février 1995 fixant les émoluments de l’administration
+cantonale (Ordonnance sur les émoluments; OEmo)11):
+Ordonnance du 8 juin 1994 concernant le service médical scolaire
+(OSMS)12):
+Ordonnance du 5 novembre 1997 sur la formation professionnelle en agriculture et en économie familiale rurale et la vulgarisation agricole
+(OFPV)13):
+Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo)14):
+
+Art. 152 Abrogation d’actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -2646,10 +2519,25 @@ Ordonnance du 19 août 1992 sur l’aide à la formation des adultes (OFA;
 RSB 434.111),
 Ordonnance du 25 octobre 2000 sur la formation et l’orientation professionnelles (OFOP; RSB 435.111).
 
-Art. 153
-Entrée en vigueur
+Art. 153 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2006.
+
+10)
+
+RSB 152.221.181
+RSB 154.21
+12)
+RSB 430.41
+13)
+RSB 915.11
+14)
+RSB 921.111
+11)
+
+53
+
+435.111
 
 T1 Dispositions transitoires de la modification du 08.04.2009 *
 Art. T1-1 *
@@ -2666,18 +2554,6 @@ Art. T2-1 *
 1
 Les contrats de délégation en cours demeurent en vigueur jusqu'à leur
 échéance.
-
-3)
-4)
-5)
-
-RSB 430.41
-RSB 915.11
-RSB 921.111
-
-435.111
-
-52
 
 T3 Dispositions transitoires de la modification du 29.10.2014
 Art. T3-1
@@ -2699,10 +2575,15 @@ Art. T4-1 *
 1
 Les cours préparatoires subventionnés qui débutent avant le 31 juillet 2017
 sont subventionnés conformément à l’ancien droit.
+
+435.111
+
+54
+
 Art. T4-2 *
 1
 Le canton de Berne approuve l’abrogation de l’accord intercantonal du 27
-août 1998 sur les écoles supérieures spécialisées (AESS)1) au 31 décembre
+août 1998 sur les écoles supérieures spécialisées (AESS) 15) au 31 décembre
 2016.
 
 T5 Disposition transitoire de la modification du 24.11.2021 *
@@ -2717,7 +2598,7 @@ Art. A1-1–A1-4 *
 
 Berne, le 9 novembre 2005
 
-1)
+15)
 
 RSB 439.17-1
 
@@ -2725,7 +2606,7 @@ Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-53
+55
 
 435.111
 
@@ -2995,7 +2876,7 @@ Décision
 29.10.2014
 29.10.2014
 
-54
+56
 Entrée en vigueur
 01.07.2009
 01.07.2009
@@ -3183,7 +3064,7 @@ modifié
 14-104
 14-104
 
-55
+57
 Décision
 29.10.2014
 29.10.2014
@@ -3465,7 +3346,7 @@ Décision
 05.07.2017
 05.07.2017
 
-56
+58
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3653,7 +3534,7 @@ modifié
 17-036
 17-036
 
-57
+59
 Décision
 05.07.2017
 05.07.2017
@@ -3935,7 +3816,7 @@ Décision
 16.09.2020
 16.09.2020
 
-58
+60
 Entrée en vigueur
 01.07.2018
 01.07.2018
@@ -4123,7 +4004,7 @@ modifié
 20-098
 20-098
 
-59
+61
 Décision
 16.09.2020
 16.09.2020
@@ -4405,7 +4286,7 @@ Décision
 16.09.2020
 16.09.2020
 
-60
+62
 Entrée en vigueur
 01.11.2020
 01.11.2020
@@ -4593,7 +4474,7 @@ modifié
 20-098
 20-098
 
-61
+63
 Décision
 16.09.2020
 16.09.2020
@@ -4628,6 +4509,17 @@ Décision
 25.01.2023
 25.01.2023
 25.01.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
 
 435.111
 Entrée en vigueur
@@ -4664,6 +4556,17 @@ Entrée en vigueur
 01.02.2023
 01.02.2023
 01.02.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Elément
 
@@ -4704,6 +4607,17 @@ Art. 4 al. 1
 Art. 4 al. 1, a
 Art. 4 al. 1, a1
 Art. 4 al. 2
+Art. 47b al. 3
+Art. 47b al. 3, a
+Art. 47b al. 3, b
+Art. 47b al. 3, b1
+Art. 141 al. 1, n
+Art. 141 al. 1, o
+Art. 141 al. 1, o1
+Art. 10 al. 1
+Art. 13 al. 4
+Art. 32 al. 2
+Art. 34 al. 4
 
 modifié
 modifié
@@ -4738,6 +4652,17 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
 
 20-098
 20-098
@@ -4772,10 +4697,286 @@ modifié
 23-007
 23-007
 23-007
+23-088
+23-088
+23-088
+23-088
+23-088
+23-088
+23-088
+24-034
+24-034
+24-034
+24-034
+
+435.111
+Décision
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+
+64
+Entrée en vigueur
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 36 al. 1
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 41 al. 1, a
+Art. 41 al. 1, b
+Art. 41 al. 1, c
+Art. 41 al. 1, d
+Art. 42
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 47c al. 2
+Art. 47c al. 2, a
+Art. 48 al. 2, c
+Art. 48 al. 2, d
+Art. 57 al. 1
+Art. 58 al. 1
+Art. 63 al. 2
+Art. 68 al. 1
+Art. 68 al. 2
+Art. 68a al. 1
+Art. 68a al. 2
+Art. 70 al. 2
+Art. 92 al. 1
+Art. 92a
+Art. 94a al. 2
+Art. 105 al. 1
+Art. 115 al. 1
+Art. 115 al. 1, l
+Art. 115 al. 1, m
+Art. 115 al. 1, n
+Art. 115 al. 1, o
+Art. 115 al. 1, p
+Art. 129 al. 4
+Art. 130
+Art. 130 al. 1
+Art. 130 al. 2
+Art. 130a al. 3a
+Art. 134 al. 1, a
+Art. 134 al. 1, a, 1
+Art. 134 al. 1, a, 2
+
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+introduit
+
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
+
+65
+Décision
+19.06.2024
+19.06.2024
+19.06.2024
+
+435.111
+Entrée en vigueur
+01.08.2024
+01.08.2024
+01.08.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 134 al. 1, a1
+Art. 134 al. 1, b1
+Art. 141 al. 1, e1
+
+introduit
+introduit
+introduit
+
+24-034
+24-034
+24-034
 
 435.111
 
-62
+66
 
 Tableau des modifications par disposition
 Elément
@@ -4807,6 +5008,7 @@ Art. 8 al. 1
 Art. 8 al. 1
 Art. 8 al. 2
 Art. 9
+Art. 10 al. 1
 Art. 11 al. 2
 Art. 11a
 Art. 11a al. 1
@@ -4815,14 +5017,13 @@ Art. 12 al. 1
 Art. 13
 Art. 13 al. 1
 Art. 13 al. 4
+Art. 13 al. 4
 Art. 14
 Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 2
-Art. 14 al. 2, a
-Art. 14 al. 2, b
 
 09.11.2005
 25.01.2023
@@ -4849,6 +5050,7 @@ Art. 14 al. 2, b
 16.09.2020
 22.08.2018
 14.10.2009
+19.06.2024
 16.09.2020
 20.06.2012
 16.09.2020
@@ -4857,13 +5059,12 @@ Art. 14 al. 2, b
 29.10.2014
 16.09.2020
 16.09.2020
+19.06.2024
 08.04.2009
 22.08.2018
 22.08.2018
 22.08.2018
 24.11.2021
-22.08.2018
-22.08.2018
 22.08.2018
 
 Entrée en vigueur
@@ -4892,6 +5093,7 @@ Entrée en vigueur
 01.11.2020
 01.10.2018
 01.01.2010
+01.08.2024
 01.11.2020
 01.09.2012
 01.11.2020
@@ -4900,13 +5102,12 @@ Entrée en vigueur
 01.01.2015
 01.11.2020
 01.11.2020
+01.08.2024
 01.07.2009
 01.10.2018
 01.10.2018
 01.10.2018
 01.01.2022
-01.10.2018
-01.10.2018
 01.10.2018
 
 Modification
@@ -4939,21 +5140,21 @@ modifié
 abrogé
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 05-136
 23-007
@@ -4980,6 +5181,7 @@ introduit
 20-098
 18-059
 09-119
+24-034
 20-098
 12-56
 20-098
@@ -4988,16 +5190,15 @@ introduit
 14-104
 20-098
 20-098
+24-034
 09-46
 18-059
 18-059
 18-059
 21-116
 18-059
-18-059
-18-059
 
-63
+67
 
 435.111
 
@@ -5005,6 +5206,8 @@ Elément
 
 Décision
 
+Art. 14 al. 2, a
+Art. 14 al. 2, b
 Art. 14 al. 2, c
 Art. 14 al. 3
 Art. 14 al. 3, a
@@ -5033,9 +5236,12 @@ Art. 30 al. 1
 Art. 31 al. 1
 Art. 31 al. 3
 Art. 32 al. 1
+Art. 32 al. 2
 Art. 34 al. 3
+Art. 34 al. 4
 Art. 35 al. 2
 Art. 36
+Art. 36 al. 1
 Art. 36 al. 1
 Art. 38 al. 1
 Art. 38 al. 1, h
@@ -5044,15 +5250,12 @@ Art. 38 al. 2
 Art. 38a
 Art. 39 al. 1
 Art. 39 al. 1
-Art. 39 al. 2
-Art. 39 al. 3
-Art. 39 al. 3
-Art. 40
-Art. 40 al. 1
 
 22.08.2018
 22.08.2018
 22.08.2018
+22.08.2018
+22.08.2018
 16.09.2020
 22.08.2018
 29.10.2014
@@ -5078,27 +5281,27 @@ Art. 40 al. 1
 16.09.2020
 16.09.2020
 16.09.2020
+19.06.2024
 16.09.2020
+19.06.2024
 16.09.2020
 29.10.2014
 16.09.2020
+19.06.2024
 28.03.2007
 22.08.2018
 28.03.2007
 16.09.2020
 20.06.2012
 08.04.2009
-16.09.2020
-08.04.2009
-08.04.2009
-16.09.2020
-28.03.2007
 16.09.2020
 
 Entrée en vigueur
 01.10.2018
 01.10.2018
 01.10.2018
+01.10.2018
+01.10.2018
 01.11.2020
 01.10.2018
 01.01.2015
@@ -5124,27 +5327,27 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.08.2024
 01.11.2020
+01.08.2024
 01.11.2020
 01.01.2015
 01.11.2020
+01.08.2024
 01.08.2007
 01.10.2018
 01.08.2007
 01.11.2020
 01.09.2012
 01.07.2009
-01.11.2020
-01.07.2009
-01.07.2009
-01.11.2020
-01.08.2007
 01.11.2020
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
 introduit
 modifié
 introduit
@@ -5173,6 +5376,9 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -5184,15 +5390,12 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 18-059
 18-059
 18-059
+18-059
+18-059
 20-098
 18-059
 14-104
@@ -5218,39 +5421,55 @@ modifié
 20-098
 20-098
 20-098
+24-034
 20-098
+24-034
 20-098
 14-104
 20-098
+24-034
 07-57
 18-059
 07-57
 20-098
 12-56
 09-46
-20-098
-09-46
-09-46
-20-098
-07-57
 20-098
 
 435.111
 
-64
+68
 
 Elément
 
 Décision
 
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 39 al. 3
+Art. 39 al. 3
+Art. 40
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 1
+Art. 40 al. 2
 Art. 40 al. 2
 Art. 40 al. 2a
 Art. 40 al. 2a
 Art. 40 al. 3
 Art. 40 al. 4
 Art. 40 al. 5
+Art. 41 al. 1, a
 Art. 41 al. 1, b
 Art. 41 al. 1, b
+Art. 41 al. 1, b
+Art. 41 al. 1, c
+Art. 41 al. 1, d
+Art. 42
+Art. 42 al. 1
+Art. 42 al. 2
 Art. 43 al. 1
 Art. 43 al. 5
 Art. 44
@@ -5269,33 +5488,33 @@ Art. 47 al. 3
 Art. 47a
 Art. 47a al. 1
 Art. 47b
-Art. 47b al. 1
-Art. 47b al. 2
-Art. 47b al. 3
-Art. 47b al. 3, a
-Art. 47b al. 3, b
-Art. 47b al. 3, c
-Art. 47c
-Art. 47c al. 2
-Art. 48
-Art. 48 al. 1
-Art. 48 al. 4
-Art. 48 al. 5
-Art. 50 al. 1
-Art. 50 al. 2
-Art. 50 al. 2, a
-Art. 50 al. 2, b
-Art. 50 al. 2, c
-Art. 50 al. 3
 
+19.06.2024
+08.04.2009
+19.06.2024
+08.04.2009
 16.09.2020
+19.06.2024
+28.03.2007
+19.06.2024
+16.09.2020
+19.06.2024
+16.09.2020
+19.06.2024
 23.05.2018
 02.02.2022
 23.05.2018
 08.04.2009
 08.04.2009
+19.06.2024
 28.03.2007
 16.09.2020
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
 28.03.2007
 16.09.2020
 20.06.2012
@@ -5314,34 +5533,34 @@ Art. 50 al. 3
 29.10.2014
 16.09.2020
 29.10.2014
-05.07.2017
-05.07.2017
-22.06.2022
-22.06.2022
-22.06.2022
-22.06.2022
-05.07.2017
-16.09.2020
-29.10.2014
-16.09.2020
-16.09.2020
-16.09.2020
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-08.04.2009
 
 Entrée en vigueur
+01.08.2024
+01.07.2009
+01.08.2024
+01.07.2009
 01.11.2020
+01.08.2024
+01.08.2007
+01.08.2024
+01.11.2020
+01.08.2024
+01.11.2020
+01.08.2024
 01.07.2018
 01.03.2022
 01.07.2018
 01.07.2009
 01.07.2009
+01.08.2024
 01.08.2007
 01.11.2020
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.08.2007
 01.11.2020
 01.09.2012
@@ -5360,35 +5579,35 @@ Entrée en vigueur
 01.08.2015
 01.11.2020
 01.08.2015
-01.08.2017
-01.08.2017
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2017
-01.11.2020
-01.01.2015
-01.11.2020
-01.11.2020
-01.11.2020
-01.10.2018
-01.10.2018
-01.10.2018
-01.10.2018
-01.10.2018
-01.07.2009
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
 modifié
 modifié
 modifié
@@ -5409,33 +5628,33 @@ introduit
 introduit
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
+24-034
+09-46
+24-034
+09-46
 20-098
+24-034
+07-57
+24-034
+20-098
+24-034
+20-098
+24-034
 18-043
 22-010
 18-043
 09-46
 09-46
+24-034
 07-57
 20-098
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
 07-57
 20-098
 12-56
@@ -5454,26 +5673,8 @@ modifié
 14-104
 20-098
 14-104
-17-036
-17-036
-22-057
-22-057
-22-057
-22-057
-17-036
-20-098
-14-104
-20-098
-20-098
-20-098
-18-059
-18-059
-18-059
-18-059
-18-059
-09-46
 
-65
+69
 
 435.111
 
@@ -5481,6 +5682,32 @@ Elément
 
 Décision
 
+Art. 47b al. 1
+Art. 47b al. 2
+Art. 47b al. 3
+Art. 47b al. 3
+Art. 47b al. 3, a
+Art. 47b al. 3, a
+Art. 47b al. 3, b
+Art. 47b al. 3, b
+Art. 47b al. 3, b1
+Art. 47b al. 3, c
+Art. 47c
+Art. 47c al. 2
+Art. 47c al. 2
+Art. 47c al. 2, a
+Art. 48
+Art. 48 al. 1
+Art. 48 al. 2, c
+Art. 48 al. 2, d
+Art. 48 al. 4
+Art. 48 al. 5
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 2, a
+Art. 50 al. 2, b
+Art. 50 al. 2, c
+Art. 50 al. 3
 Art. 50 al. 3
 Art. 50 al. 3, a
 Art. 50 al. 3, a
@@ -5491,14 +5718,211 @@ Art. 52 al. 2
 Art. 54 al. 1
 Art. 54 al. 4
 Art. 57 al. 1
+Art. 57 al. 1
+Art. 58 al. 1
 Art. 58 al. 1
 Art. 58 al. 1
 Art. 58 al. 1, a
 Art. 58 al. 1, b
 Art. 58 al. 1, c
 Art. 58 al. 2
+
+05.07.2017
+05.07.2017
+22.06.2022
+22.11.2023
+22.06.2022
+22.11.2023
+22.06.2022
+22.11.2023
+22.11.2023
+22.06.2022
+05.07.2017
+16.09.2020
+19.06.2024
+19.06.2024
+29.10.2014
+16.09.2020
+19.06.2024
+19.06.2024
+16.09.2020
+16.09.2020
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+08.04.2009
+22.08.2018
+22.08.2018
+16.09.2020
+22.08.2018
+08.04.2009
+20.06.2012
+29.10.2014
+16.09.2020
+08.04.2009
+16.09.2020
+19.06.2024
+03.07.2019
+16.09.2020
+19.06.2024
+03.07.2019
+03.07.2019
+03.07.2019
+03.07.2019
+
+Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2022
+01.08.2024
+01.08.2022
+01.08.2024
+01.08.2022
+01.08.2024
+01.08.2024
+01.08.2022
+01.08.2017
+01.11.2020
+01.08.2024
+01.08.2024
+01.01.2015
+01.11.2020
+01.08.2024
+01.08.2024
+01.11.2020
+01.11.2020
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.07.2009
+01.10.2018
+01.10.2018
+01.11.2020
+01.10.2018
+01.07.2009
+01.09.2012
+01.01.2015
+01.11.2020
+01.07.2009
+01.11.2020
+01.08.2024
+01.08.2019
+01.11.2020
+01.08.2024
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+
+17-036
+17-036
+22-057
+23-088
+22-057
+23-088
+22-057
+23-088
+23-088
+22-057
+17-036
+20-098
+24-034
+24-034
+14-104
+20-098
+24-034
+24-034
+20-098
+20-098
+18-059
+18-059
+18-059
+18-059
+18-059
+09-46
+18-059
+18-059
+20-098
+18-059
+09-46
+12-56
+14-104
+20-098
+09-46
+20-098
+24-034
+19-044
+20-098
+24-034
+19-044
+19-044
+19-044
+19-044
+
+435.111
+
+70
+
+Elément
+
+Décision
+
 Art. 59 al. 1
 Art. 61 al. 1
+Art. 63 al. 2
 Art. 64 al. 2
 Art. 64 al. 2a
 Art. 65 al. 1
@@ -5513,9 +5937,13 @@ Art. 67 al. 2
 Art. 67 al. 3
 Art. 67 al. 3
 Art. 68
+Art. 68 al. 1
+Art. 68 al. 2
 Art. 68 al. 3
 Art. 68a
 Art. 68a al. 1
+Art. 68a al. 1
+Art. 68a al. 2
 Art. 68a al. 2
 Art. 68b
 Art. 68b
@@ -5525,25 +5953,21 @@ Art. 68b al. 2
 Art. 69 al. 1
 Art. 69 al. 1
 Art. 69 al. 1
+Art. 69 al. 2, a
+Art. 69 al. 2, b
+Art. 69 al. 2, c
+Art. 69 al. 2, d
+Art. 69 al. 3
+Art. 70 al. 2
+Art. 70 al. 2
+Art. 71 al. 1
+Art. 71 al. 2
+Art. 71 al. 2
+Art. 71 al. 3
 
-22.08.2018
-22.08.2018
-16.09.2020
-22.08.2018
-08.04.2009
-20.06.2012
-29.10.2014
-16.09.2020
-08.04.2009
-16.09.2020
-03.07.2019
-16.09.2020
-03.07.2019
-03.07.2019
-03.07.2019
-03.07.2019
 16.09.2020
 16.09.2020
+19.06.2024
 16.09.2020
 05.07.2017
 05.07.2017
@@ -5558,10 +5982,14 @@ Art. 69 al. 1
 05.07.2017
 16.09.2020
 29.10.2014
+19.06.2024
+19.06.2024
 16.09.2020
 20.06.2012
 29.10.2014
+19.06.2024
 16.09.2020
+19.06.2024
 29.10.2014
 05.07.2017
 16.09.2020
@@ -5570,26 +5998,22 @@ Art. 69 al. 1
 23.05.2018
 16.09.2020
 02.02.2022
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+16.09.2020
+16.09.2020
+19.06.2024
+29.10.2014
+29.10.2014
+16.09.2020
+16.09.2020
 
 Entrée en vigueur
-01.10.2018
-01.10.2018
-01.11.2020
-01.10.2018
-01.07.2009
-01.09.2012
-01.01.2015
-01.11.2020
-01.07.2009
-01.11.2020
-01.08.2019
-01.11.2020
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 01.11.2020
 01.11.2020
+01.08.2024
 01.11.2020
 01.08.2017
 01.08.2017
@@ -5604,10 +6028,14 @@ Entrée en vigueur
 01.08.2017
 01.11.2020
 01.01.2015
+01.08.2024
+01.08.2024
 01.11.2020
 01.09.2012
 01.01.2015
+01.08.2024
 01.11.2020
+01.08.2024
 01.01.2015
 01.08.2017
 01.11.2020
@@ -5616,27 +6044,23 @@ Entrée en vigueur
 01.07.2018
 01.11.2020
 01.03.2022
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.11.2020
+01.11.2020
+01.08.2024
+01.01.2015
+01.01.2015
+01.11.2020
+01.11.2020
 
 Modification
 
 Référence ROB
 
 modifié
-introduit
-modifié
-introduit
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
 modifié
 modifié
 modifié
@@ -5654,7 +6078,11 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -5665,25 +6093,21 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
-18-059
-18-059
-20-098
-18-059
-09-46
-12-56
-14-104
-20-098
-09-46
-20-098
-19-044
-20-098
-19-044
-19-044
-19-044
-19-044
 20-098
 20-098
+24-034
 20-098
 17-036
 17-036
@@ -5698,10 +6122,14 @@ modifié
 17-036
 20-098
 14-104
+24-034
+24-034
 20-098
 12-56
 14-104
+24-034
 20-098
+24-034
 14-104
 17-036
 20-098
@@ -5710,25 +6138,26 @@ modifié
 18-043
 20-098
 22-010
+18-043
+18-043
+18-043
+18-043
+20-098
+20-098
+24-034
+14-104
+14-104
+20-098
+20-098
+
+71
 
 435.111
-
-66
 
 Elément
 
 Décision
 
-Art. 69 al. 2, a
-Art. 69 al. 2, b
-Art. 69 al. 2, c
-Art. 69 al. 2, d
-Art. 69 al. 3
-Art. 70 al. 2
-Art. 71 al. 1
-Art. 71 al. 2
-Art. 71 al. 2
-Art. 71 al. 3
 Art. 72
 Art. 73 al. 1
 Art. 74 al. 1
@@ -5763,200 +6192,6 @@ Art. 83 al. 3, c
 Art. 84 al. 2
 Art. 85
 Art. 86
-
-23.05.2018
-23.05.2018
-23.05.2018
-23.05.2018
-16.09.2020
-16.09.2020
-29.10.2014
-29.10.2014
-16.09.2020
-16.09.2020
-29.10.2014
-16.09.2020
-16.09.2020
-16.09.2020
-29.10.2014
-16.09.2020
-16.09.2020
-20.06.2012
-20.06.2012
-05.07.2017
-16.09.2020
-05.07.2017
-08.04.2009
-20.06.2012
-05.07.2017
-08.04.2009
-08.04.2009
-16.09.2020
-08.04.2009
-08.04.2009
-29.10.2014
-16.09.2020
-29.10.2014
-29.10.2014
-16.09.2020
-08.04.2009
-20.06.2012
-29.10.2014
-20.06.2012
-20.06.2012
-16.09.2020
-20.06.2012
-20.06.2012
-20.06.2012
-
-Entrée en vigueur
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.11.2020
-01.11.2020
-01.01.2015
-01.01.2015
-01.11.2020
-01.11.2020
-01.01.2015
-01.11.2020
-01.11.2020
-01.11.2020
-01.01.2015
-01.11.2020
-01.11.2020
-01.09.2012
-01.09.2012
-01.08.2017
-01.11.2020
-01.08.2017
-01.07.2009
-01.09.2012
-01.08.2017
-01.07.2009
-01.07.2009
-01.11.2020
-01.07.2009
-01.07.2009
-01.01.2015
-01.11.2020
-01.01.2015
-01.01.2015
-01.11.2020
-01.07.2009
-01.09.2012
-01.01.2015
-01.09.2012
-01.09.2012
-01.11.2020
-01.09.2012
-01.09.2012
-01.09.2012
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-
-18-043
-18-043
-18-043
-18-043
-20-098
-20-098
-14-104
-14-104
-20-098
-20-098
-14-104
-20-098
-20-098
-20-098
-14-104
-20-098
-20-098
-12-56
-12-56
-17-036
-20-098
-17-036
-09-46
-12-56
-17-036
-09-46
-09-46
-20-098
-09-46
-09-46
-14-104
-20-098
-14-104
-14-104
-20-098
-09-46
-12-56
-14-104
-12-56
-12-56
-20-098
-12-56
-12-56
-12-56
-
-67
-
-435.111
-
-Elément
-
-Décision
-
 Art. 87 al. 1
 Titre 3.1
 Art. 88
@@ -5967,6 +6202,200 @@ Titre 3.2
 Art. 91
 Art. 91 al. 1
 Art. 91a
+
+29.10.2014
+16.09.2020
+16.09.2020
+16.09.2020
+29.10.2014
+16.09.2020
+16.09.2020
+20.06.2012
+20.06.2012
+05.07.2017
+16.09.2020
+05.07.2017
+08.04.2009
+20.06.2012
+05.07.2017
+08.04.2009
+08.04.2009
+16.09.2020
+08.04.2009
+08.04.2009
+29.10.2014
+16.09.2020
+29.10.2014
+29.10.2014
+16.09.2020
+08.04.2009
+20.06.2012
+29.10.2014
+20.06.2012
+20.06.2012
+16.09.2020
+20.06.2012
+20.06.2012
+20.06.2012
+16.09.2020
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+
+Entrée en vigueur
+01.01.2015
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2015
+01.11.2020
+01.11.2020
+01.09.2012
+01.09.2012
+01.08.2017
+01.11.2020
+01.08.2017
+01.07.2009
+01.09.2012
+01.08.2017
+01.07.2009
+01.07.2009
+01.11.2020
+01.07.2009
+01.07.2009
+01.01.2015
+01.11.2020
+01.01.2015
+01.01.2015
+01.11.2020
+01.07.2009
+01.09.2012
+01.01.2015
+01.09.2012
+01.09.2012
+01.11.2020
+01.09.2012
+01.09.2012
+01.09.2012
+01.11.2020
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+
+14-104
+20-098
+20-098
+20-098
+14-104
+20-098
+20-098
+12-56
+12-56
+17-036
+20-098
+17-036
+09-46
+12-56
+17-036
+09-46
+09-46
+20-098
+09-46
+09-46
+14-104
+20-098
+14-104
+14-104
+20-098
+09-46
+12-56
+14-104
+12-56
+12-56
+20-098
+12-56
+12-56
+12-56
+20-098
+17-036
+14-104
+17-036
+14-104
+14-104
+17-036
+14-104
+17-036
+14-104
+
+435.111
+
+72
+
+Elément
+
+Décision
+
 Art. 91a
 Art. 91a al. 1
 Art. 91a al. 1, a
@@ -5986,9 +6415,12 @@ Art. 91d
 Art. 91d
 Art. 91d al. 1
 Art. 92
+Art. 92 al. 1
+Art. 92a
 Art. 94 al. 1
 Art. 94a
 Art. 94a al. 1, c
+Art. 94a al. 2
 Art. 94a al. 2
 Art. 94b
 Art. 95
@@ -6001,17 +6433,14 @@ Art. 99 al. 2
 Art. 100 al. 1
 Art. 101 al. 1
 Art. 101 al. 1
+Art. 102 al. 2
+Art. 102 al. 2
+Art. 102 al. 3
+Art. 103 al. 1
+Art. 104 al. 1
+Art. 104 al. 1, f
+Art. 104 al. 2
 
-16.09.2020
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
 05.07.2017
 05.07.2017
 05.07.2017
@@ -6031,10 +6460,13 @@ Art. 101 al. 1
 05.07.2017
 05.07.2017
 29.10.2014
+19.06.2024
+19.06.2024
 16.09.2020
 29.10.2014
 22.08.2018
 05.07.2017
+19.06.2024
 29.10.2014
 20.06.2012
 22.08.2018
@@ -6046,18 +6478,15 @@ Art. 101 al. 1
 16.09.2020
 03.07.2019
 16.09.2020
+23.05.2018
+02.02.2022
+16.09.2020
+16.09.2020
+16.09.2020
+29.10.2014
+29.10.2014
 
 Entrée en vigueur
-01.11.2020
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
 01.08.2017
 01.08.2017
 01.08.2017
@@ -6077,10 +6506,13 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.01.2015
+01.08.2024
+01.08.2024
 01.11.2020
 01.01.2015
 01.10.2018
 01.08.2017
+01.08.2024
 01.01.2015
 01.09.2012
 01.10.2018
@@ -6092,21 +6524,18 @@ Entrée en vigueur
 01.11.2020
 01.08.2019
 01.11.2020
+01.07.2018
+01.03.2022
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2015
+01.01.2015
 
 Modification
 
 Référence ROB
 
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
 titre modifié
 modifié
 abrogé
@@ -6129,10 +6558,20 @@ modifié
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
 modifié
 introduit
 titre modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -6142,16 +6581,6 @@ modifié
 modifié
 modifié
 
-20-098
-17-036
-14-104
-17-036
-14-104
-14-104
-17-036
-14-104
-17-036
-14-104
 17-036
 17-036
 17-036
@@ -6171,10 +6600,13 @@ modifié
 17-036
 17-036
 14-104
+24-034
+24-034
 20-098
 14-104
 18-059
 17-036
+24-034
 14-104
 12-56
 18-059
@@ -6186,23 +6618,24 @@ modifié
 20-098
 19-044
 20-098
+18-043
+22-010
+20-098
+20-098
+20-098
+14-104
+14-104
+
+73
 
 435.111
-
-68
 
 Elément
 
 Décision
 
-Art. 102 al. 2
-Art. 102 al. 2
-Art. 102 al. 3
-Art. 103 al. 1
-Art. 104 al. 1
-Art. 104 al. 1, f
-Art. 104 al. 2
 Titre 4.3
+Art. 105 al. 1
 Art. 105 al. 1
 Art. 105 al. 1
 Art. 105 al. 3
@@ -6233,6 +6666,12 @@ Art. 113a
 Art. 114 al. 1
 Art. 114 al. 2
 Art. 114 al. 3
+Art. 115 al. 1
+Art. 115 al. 1, l
+Art. 115 al. 1, m
+Art. 115 al. 1, n
+Art. 115 al. 1, o
+Art. 115 al. 1, p
 Art. 116 al. 1
 Art. 116a
 Art. 116a al. 1
@@ -6240,16 +6679,10 @@ Art. 117 al. 1
 Art. 117 al. 3
 Art. 118 al. 1
 
-23.05.2018
-02.02.2022
-16.09.2020
-16.09.2020
-16.09.2020
-29.10.2014
-29.10.2014
 29.10.2014
 03.07.2019
 16.09.2020
+19.06.2024
 08.04.2009
 08.04.2009
 08.04.2009
@@ -6278,6 +6711,12 @@ Art. 118 al. 1
 16.09.2020
 16.11.2022
 16.09.2020
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
 29.10.2014
 20.01.2010
 16.09.2020
@@ -6286,16 +6725,10 @@ Art. 118 al. 1
 05.07.2017
 
 Entrée en vigueur
-01.07.2018
-01.03.2022
-01.11.2020
-01.11.2020
-01.11.2020
-01.01.2015
-01.01.2015
 01.01.2015
 01.08.2019
 01.11.2020
+01.08.2024
 01.07.2009
 01.07.2009
 01.07.2009
@@ -6324,6 +6757,12 @@ Entrée en vigueur
 01.11.2020
 01.01.2023
 01.11.2020
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.01.2015
 01.01.2010
 01.11.2020
@@ -6335,12 +6774,6 @@ Modification
 
 Référence ROB
 
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -6374,22 +6807,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 introduit
 modifié
 modifié
 modifié
 modifié
 
-18-043
-22-010
-20-098
-20-098
-20-098
-14-104
-14-104
 14-104
 19-044
 20-098
+24-034
 09-46
 09-46
 09-46
@@ -6418,6 +6851,12 @@ modifié
 20-098
 22-099
 20-098
+24-034
+24-034
+24-034
+24-034
+24-034
+24-034
 14-104
 10-20
 20-098
@@ -6425,9 +6864,9 @@ modifié
 20-098
 17-036
 
-69
-
 435.111
+
+74
 
 Elément
 
@@ -6449,10 +6888,14 @@ Art. 125 al. 1
 Art. 128 al. 1
 Art. 128 al. 3
 Art. 128 al. 3
+Art. 129 al. 4
+Art. 130
 Art. 130
 Art. 130 al. 1
 Art. 130 al. 1
 Art. 130 al. 1
+Art. 130 al. 1
+Art. 130 al. 2
 Art. 130a
 Art. 130a al. 1
 Art. 130a al. 1, a
@@ -6466,17 +6909,13 @@ Art. 130a al. 3, a
 Art. 130a al. 3, b
 Art. 130a al. 4
 Art. 130a al. 3a
+Art. 130a al. 3a
 Art. 130b
 Art. 130b al. 3
 Art. 131 al. 3
 Art. 132 al. 3
 Art. 133 al. 1
 Art. 134
-Art. 134 al. 1
-Art. 134 al. 1, c
-Art. 134 al. 1, c
-Art. 134 al. 1, d
-Art. 134 al. 1, e
 
 16.09.2020
 05.07.2017
@@ -6494,10 +6933,14 @@ Art. 134 al. 1, e
 08.04.2009
 08.04.2009
 16.09.2020
+19.06.2024
 20.06.2012
+19.06.2024
 20.06.2012
 29.10.2014
 24.11.2021
+19.06.2024
+19.06.2024
 29.10.2014
 05.07.2017
 05.07.2017
@@ -6511,17 +6954,13 @@ Art. 134 al. 1, e
 05.07.2017
 05.07.2017
 24.11.2021
+19.06.2024
 29.10.2014
 16.09.2020
 16.09.2020
 16.09.2020
 20.01.2010
 29.10.2014
-29.10.2014
-05.07.2017
-22.08.2018
-05.07.2017
-05.07.2017
 
 Entrée en vigueur
 01.11.2020
@@ -6540,10 +6979,14 @@ Entrée en vigueur
 01.07.2009
 01.07.2009
 01.11.2020
+01.08.2024
 01.09.2012
+01.08.2024
 01.09.2012
 01.01.2015
 01.01.2022
+01.08.2024
+01.08.2024
 01.01.2015
 01.08.2017
 01.08.2017
@@ -6557,17 +7000,13 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.01.2022
+01.08.2024
 01.01.2015
 01.11.2020
 01.11.2020
 01.11.2020
 01.01.2010
 01.01.2015
-01.01.2015
-01.08.2017
-01.10.2018
-01.08.2017
-01.08.2017
 
 Modification
 
@@ -6589,34 +7028,34 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
 titre modifié
 modifié
 modifié
 modifié
 modifié
+abrogé
+introduit
 modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
 
 20-098
 17-036
@@ -6634,10 +7073,14 @@ modifié
 09-46
 09-46
 20-098
+24-034
 12-56
+24-034
 12-56
 14-104
 21-116
+24-034
+24-034
 14-104
 17-036
 17-036
@@ -6651,26 +7094,32 @@ modifié
 17-036
 17-036
 21-116
+24-034
 14-104
 20-098
 20-098
 20-098
 10-20
 14-104
-14-104
-17-036
-18-059
-17-036
-17-036
+
+75
 
 435.111
-
-70
 
 Elément
 
 Décision
 
+Art. 134 al. 1
+Art. 134 al. 1, a
+Art. 134 al. 1, a, 1
+Art. 134 al. 1, a, 2
+Art. 134 al. 1, a1
+Art. 134 al. 1, b1
+Art. 134 al. 1, c
+Art. 134 al. 1, c
+Art. 134 al. 1, d
+Art. 134 al. 1, e
 Art. 134a
 Art. 134a al. 1
 Art. 135 al. 1
@@ -6682,10 +7131,14 @@ Art. 139a
 Art. 139a al. 1
 Art. 141 al. 1
 Art. 141 al. 1, e
+Art. 141 al. 1, e1
 Art. 141 al. 1, g
 Art. 141 al. 1, l
 Art. 141 al. 1, m
+Art. 141 al. 1, n
 Art. 141 al. 1, o
+Art. 141 al. 1, o
+Art. 141 al. 1, o1
 Art. 141 al. 1, p
 Art. 143
 Art. 144 al. 1
@@ -6701,10 +7154,17 @@ Art. T5-1
 Titre A1
 Art. A1-1
 Art. A1-1 al. 2, d
-Art. A1-2
-Art. A1-3
-Art. A1-4
 
+29.10.2014
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+05.07.2017
+22.08.2018
+05.07.2017
+05.07.2017
 29.10.2014
 16.09.2020
 10.01.2013
@@ -6716,10 +7176,14 @@ Art. A1-4
 16.09.2020
 16.09.2020
 05.07.2017
+19.06.2024
 05.07.2017
 08.04.2009
 29.10.2014
+22.11.2023
 29.10.2014
+22.11.2023
+22.11.2023
 29.10.2014
 29.10.2014
 29.10.2014
@@ -6735,11 +7199,18 @@ Art. A1-4
 29.10.2014
 29.10.2014
 08.04.2009
-29.10.2014
-29.10.2014
-29.10.2014
 
 Entrée en vigueur
+01.01.2015
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2017
+01.10.2018
+01.08.2017
+01.08.2017
 01.01.2015
 01.11.2020
 01.08.2013
@@ -6751,10 +7222,14 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.08.2017
+01.08.2024
 01.08.2017
 01.07.2009
 01.01.2015
+01.08.2024
 01.01.2015
+01.08.2024
+01.08.2024
 01.01.2015
 01.01.2015
 01.01.2014
@@ -6770,14 +7245,21 @@ Entrée en vigueur
 01.08.2015
 01.08.2015
 01.07.2009
-01.08.2015
-01.08.2015
-01.08.2015
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -6789,10 +7271,14 @@ introduit
 modifié
 modifié
 abrogé
+introduit
 modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+introduit
 introduit
 abrogé
 modifié
@@ -6805,13 +7291,20 @@ introduit
 introduit
 introduit
 introduit
-abrogé
-abrogé
-abrogé
 abrogé
 abrogé
 abrogé
 
+14-104
+24-034
+24-034
+24-034
+24-034
+24-034
+17-036
+18-059
+17-036
+17-036
 14-104
 20-098
 13-9
@@ -6823,10 +7316,14 @@ abrogé
 20-098
 20-098
 17-036
+24-034
 17-036
 09-46
 14-104
+23-088
 14-104
+23-088
+23-088
 14-104
 14-104
 14-104
@@ -6842,6 +7339,36 @@ abrogé
 14-104
 14-104
 09-46
+
+435.111
+
+76
+
+Elément
+
+Décision
+
+Art. A1-2
+Art. A1-3
+Art. A1-4
+
+29.10.2014
+29.10.2014
+29.10.2014
+
+Entrée en vigueur
+01.08.2015
+01.08.2015
+01.08.2015
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+abrogé
+
 14-104
 14-104
 14-104
