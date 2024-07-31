@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240101-fr-xml-4.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240801-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-chômage obligatoire et l’indemnité en cas d�
 
 (Ordonnance sur l’assurance-chômage, OACI)
 
-du 31 août 1983 (État le 1<sup>er</sup> janvier 2024)
+du 31 août 1983 (État le 1<sup>er</sup> août 2024)
 
 Le Conseil fédéral suisse,
 
@@ -184,7 +184,7 @@ Les montants affectés à la prévoyance professionnelle sont déduits des prest
 
 ###### Art. 10d[^34] Prestations volontaires mensuelles (art. 11a et 13 LACI)
 
-<sup>1</sup> Lorsque des prestations volontaires mensuelles ont été convenues pour une période déterminée, le montant maximum du gain annuel assuré visé à l’art. 3, al. 2, LACI est déduit de la somme de ces prestations mensuelles ’et le résultat est divisé par le nombre de mois convenu. Le montant qui en résulte est déduit de l’indemnité de chômage.
+<sup>1</sup> Lorsque des prestations volontaires mensuelles ont été convenues pour une période déterminée, le montant maximum du gain annuel assuré visé à l’art. 3, al. 2, LACI est déduit de la somme de ces prestations mensuelles et le résultat est divisé par le nombre de mois convenu. Le montant qui en résulte est déduit de l’indemnité de chômage.
 
 <sup>2</sup> Si aucune période n’a été fixée, le calcul visé à l’al. 1 est effectué sur la base du nombre de mois qui précèdent l’âge de référence fixé à l’art. 21, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^35].[^36]
 
@@ -779,7 +779,9 @@ Lorsque le salaire du dernier mois de cotisation s’écarte d’au moins 10 % d
 
 <sup>2</sup> L’horaire normal de travail de l’entreprise est déterminé conformément à l’art. 46.
 
-###### Art. 57b[^175]
+###### Art. 57b[^175] Durée maximum de l’indemnisation (art. 35, al. 2, LACI)
+
+La durée maximum de l’indemnisation en cas de réduction de l’horaire de travail est prolongée de six périodes de décompte.
 
 ###### Art. 58[^176] Délai de préavis (art. 36, al 1, LACI)
 
@@ -1956,7 +1958,7 @@ Annexe
 [^172]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
 [^173]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^174]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^175]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur du 1er sept. 2020 au 30 juin 2021 (RO 2020 2875; 2021 382).
+[^175]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 19 juin 2024, en vigueur du 1er août 2024 au 31 juil. 2025 (RO 2024 306).
 [^176]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^177]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^178]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
