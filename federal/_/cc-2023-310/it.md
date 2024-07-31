@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/310"
 title: "Ordinanza della SEFRI del 7 giugno 2023 sulla formazione professionale di base Estetista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240401-it-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Estetista <br>con attestato federale di capacità (AFC)
 
-del 7 giugno 2023 (Stato 1° aprile 2024)
+del 7 giugno 2023 (Stato 1° agosto 2024)
 
 | 82113 | Estetista AFC Kosmetikerin EFZ / Kosmetiker EFZ Esthéticienne CFC / Esthéticien CFC |
 |---|---|
@@ -384,9 +384,9 @@ L’ordinanza della SEFRI del 12 dicembre 2006<sup>[^10]</sup> sulla formazione 
 
 <sup>2</sup> Le persone che hanno iniziato la formazione di estetista prima dell’entrata in vigore della presente ordinanza la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2028.
 
-<sup>3</sup> Le persone che seguono una formazione abbreviata la svolgono e la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2028.
+<sup>3</sup> Le persone che, dopo l’entrata in vigore della presente ordinanza, iniziano una formazione abbreviata che si conclude anteriormente alla prima applicazione delle disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (cpv. 1) la svolgono e la portano a termine secondo il diritto anteriore, al massimo però entro il 31 dicembre 2028.[^11]
 
-<sup>4</sup> I candidati che ripetono la procedura di qualificazione con esame finale per Estetista AFC entro il 31 dicembre 2028 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per estetista AFC in base al diritto anteriore e che la ripetono entro il 31 dicembre 2028 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.[^12]
 
 ###### Art. 26 Entrata in vigore
 
@@ -399,6 +399,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^5]: La denominazione al femminile si applica a tutte le persone senza distinzione di genere.
 [^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^7]: RS 412.101.241
-[^8]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z
 [^9]: RS 412.101.241
 [^10]: [RU 2007 353; 2016 3647]
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 3 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 276).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 3 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 276).
