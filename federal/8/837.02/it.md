@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240101-it-xml-4.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240801/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240801-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione obbligatoria contro <br>la disoccupazione e l�
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI[^1])
 
-del 31 agosto 1983 (Stato 1° gennaio 2024)
+del 31 agosto 1983 (Stato 1° agosto 2024)
 
 Il Consiglio federale svizzero,
 
@@ -779,7 +779,9 @@ Se il salario dell’ultimo mese di contribuzione si scosta di almeno il 10 per 
 
 <sup>2</sup> L’orario normale di lavoro dell’azienda è definito nell’articolo 46.
 
-###### Art. 57b[^172]
+###### Art. 57b[^172] Durata massima dell’indennità per lavoro ridotto (art. 35 cpv. 2 LADI)
+
+La durata massima dell’indennità per lavoro ridotto è prolungata di sei periodi di conteggio.
 
 ###### Art. 58[^173] Termine di preannuncio (art. 36 cpv. 1 LADI)
 
@@ -1954,7 +1956,7 @@ Allegato
 [^169]: Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
 [^170]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^171]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^172]: Introdotto dal n. I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta il n. I dell’O del 1° lug. 2020, in vigore dal 1° set. 2020 al 30 giu. 2021 (RU 2020 2875, 2021 382).
+[^172]: Introdotto dal n. I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta il n. I dell’O del 19 giu. 2024, in vigore dal 1° ago. 2024 al 31 lug. 2025 (RU 2024 306).
 [^173]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^174]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^175]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
