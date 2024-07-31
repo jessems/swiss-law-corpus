@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/238960/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. August 2023)
+Vom 11. Juni 2013 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20021),
 beschliesst:
@@ -95,7 +95,10 @@ Schülerinnen und Schüler der Klasse, anderer Klassen oder des Schuljahrgangs.
 § 5
 Formen der Beurteilung
 1
-Die Leistungsbeurteilung beurteilt anhand der Bezugsnormen die Lernleistungen bzw. den Kompetenzstand der Schülerin oder des Schülers. In bezeichneten, schulischen Beurteilungssituationen bildet sie die Grundlage für das Zeugnis und den Beförderungsentscheid. *
+Die Leistungsbeurteilung misst anhand der Bezugsnormen die Lernleistungen
+bzw. den Kompetenzstand der Schülerin oder des Schülers. In bezeichneten,
+schulischen Beurteilungssituationen bildet sie die Grundlage für das Zeugnis
+und den Beförderungsentscheid. *
 2
 Die Gesamtbeurteilung umfasst eine Gesamtwertung unter Einbezug des
 Lern-, Arbeits- und Sozialverhaltens, der Persönlichkeitsentwicklung und der
@@ -330,10 +333,10 @@ GS 38.0147
 § 17
 Reglemente
 1
-Auf Antrag des Amts für Volksschulen, der Hauptabteilung Mittelschulen und
-der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen
-und Hochschulen (BMH) erlässt die Bildungs-, Kultur- und Sportdirektion Reglemente zur Leistungsbeurteilung, insbesondere über die Art, Durchführung
-und Gewichtung der Leistungserhebungen, je für die einzelnen Bereiche. *
+Auf Antrag des Amts für Volksschulen, der Hauptabteilung Berufs- und Mittelschulen und der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung,
+Mittelschulen und Hochschulen (BMH) erlässt die Bildungs-, Kultur- und Sportdirektion Reglemente zur Leistungsbeurteilung, insbesondere über die Art,
+Durchführung und Gewichtung der Leistungserhebungen, je für die einzelnen
+Bereiche. *
 
 1.3 Individuelle Beurteilung
 § 18
@@ -445,8 +448,11 @@ Grundlage des Berichts zum Sprachstand Deutsch als Zweitsprache, ob das
 Zeugnis aufgrund einer Gesamtbeurteilung oder mittels Prädikaten und Noten
 erfolgt. Bei der Gesamtbeurteilung erfolgt diese gemäss Abs. 1. *
 3
-Für den Übertritt an eine weiterführende Schule oder in die duale Berufsbildung gelten die allgemeinen Übertrittsbedingungen. Die Abs. 1 und 2 kommen
-nicht zur Anwendung.
+Für den Übertritt an eine weiterführende Schule oder in die duale Berufsbildung mit Berufsmaturität gelten die allgemeinen Übertrittsbedingungen. Die
+Abs. 1 und 2 kommen in der Regel nicht zur Anwendung. Die Hauptabteilung
+Berufs- und Mittelschulen der Dienststelle BMH kann auf Empfehlung der
+Schulleitung der Sekundarstufe I aus triftigen Gründen Ausnahmen bewilligen.
+Sie teilt die Ausnahmebewilligung der aufnehmenden Schule mit. *
 4
 Schülerinnen und Schüler am Gymnasium und an der Fachmittelschule, die
 gemäss dem Reglement über die Förderung zugezogener Schülerinnen und
@@ -461,7 +467,7 @@ Die Schulleitung kann auf Antrag des Klassenkonvents aufgrund von vorübergehend
 Fachstelle, von den Bestimmungen dieser Verordnung abweichen. Der Vermerk im Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 1».
 2
 Beim Übertritt von der Primarstufe in die Sekundarstufe I und von der Sekundarstufe I in die Sekundarstufe II sowie im letzten Unterrichtsjahr eines Fachs
-kommt Abs. 1 nicht zur Anwendung.
+kommt Abs. 1 in der Regel nicht zur Anwendung. Die Schulleitung der abgebenden Schule kann aus triftigen Gründen Ausnahmen bewilligen. Der Vermerk im Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 2». *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -500,16 +506,15 @@ Formen der Beurteilung in der Primarschule
 1
 In der Mitte jeden Schuljahres führt die Klassenlehrerin oder der Klassenlehrer ein Standortgespräch mit den Erziehungsberechtigten auf der Grundlage
 der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der Selbsteinschätzung durch.
+1bis
+Ist das Erreichen der Grundanforderungen in den Fächern Deutsch und Mathematik bis Ende der 2. Klasse ernsthaft gefährdet, führt die Klassenlehrerin
+oder der Klassenlehrer Ende der 1. Klasse ein zusätzliches Standortgespräch
+mit den Erziehungsberechtigten durch. *
 2
 In der 3. und in der 6. Klasse fliessen die Ergebnisse aus den Checks, in der
 5. und 6. Klasse zudem die Überlegungen zur beruflichen Orientierung der
 Schülerin oder des Schülers, in das Standortgespräch mit ein.
-3
-Über das Gespräch wird eine Aktennotiz erstellt. Diese enthält Aussagen zur
-schulischen Leistung sowie eine Beurteilung des Lern-, Arbeits- und Sozialverhaltens. Das Amt für Volksschulen legt die Beurteilungskriterien fest.
-4
-In der 1. und 2. Klasse wird die Leistung in allen Fächern gemäss Anhang mit
-Prädikaten bewertet.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -518,23 +523,31 @@ GS 38.0147
 
 640.21
 
+Über das Gespräch wird eine Aktennotiz erstellt. Diese enthält Aussagen zur
+schulischen Leistung sowie eine Beurteilung des Lern-, Arbeits- und Sozialverhaltens. Das Amt für Volksschulen legt die Beurteilungskriterien fest.
+3bis
+Am Ende der 1. Klasse erstellt die Klassenlehrerin oder der Klassenlehrer
+einen ressourcenorientierten Lernbericht auf der Grundlage der Leistungsbeurteilung, der Gesamtbeurteilung und der allgemeinen Lerndiagnostik. *
+4
+In der 2. Klasse wird die Leistung in allen Fächern gemäss Anhang mit Prädikaten bewertet. *
+5
 In der 3. bis 6. Klasse wird die Leistung gemäss Anhang wie folgt bewertet:
 a.
 mit Noten in den Fächern Deutsch, Mathematik sowie Natur, Mensch,
 Gesellschaft (NMG);
 b.
 mit Prädikaten in den übrigen Fächern.
-5
+3
 
 2.1.2 Beförderung
 § 29
 Zeugnis und Beförderungsentscheid
 1
-Im Kindergarten erfolgt kein Beförderungsentscheid.
+Im Kindergarten und in der 1. Klasse der Primarschule erfolgt kein Beförderungsentscheid. *
 2
 In der Primarschule erfolgt der Entscheid über die Beförderung oder Nichtbeförderung jährlich Ende Schuljahr mit dem Zeugnis.
 § 30
-Beförderung in der 1. und 2. Klasse der Primarschule
+Beförderung in der 2. Klasse der Primarschule *
 1
 Die Beförderung erfolgt, wenn die Schülerin oder der Schüler in den Fächern
 Deutsch und Mathematik die Grundanforderungen erfüllt hat.
@@ -557,15 +570,6 @@ oder dem Klassenlehrer ein Gespräch über die weitere schulische Förderung
 statt.
 3
 Eine einvernehmliche Lösung ist anzustreben.
-4
-Kommt das Gespräch trotz Einladung nicht zustande oder kann keine Einigkeit erzielt werden, entscheidet der Klassenkonvent über die Beförderung. *
-5
-In der 6. Klasse erfolgt kein Beförderungsentscheid.
-§ 32
-Wiederholung eines Schuljahres
-1
-Wird eine Schülerin oder ein Schüler nicht befördert, muss das Schuljahr wiederholt werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -574,6 +578,15 @@ GS 38.0147
 
 640.21
 
+Kommt das Gespräch trotz Einladung nicht zustande oder kann keine Einigkeit erzielt werden, entscheidet der Klassenkonvent über die Beförderung. *
+5
+In der 6. Klasse erfolgt kein Beförderungsentscheid.
+4
+
+§ 32
+Wiederholung eines Schuljahres
+1
+Wird eine Schülerin oder ein Schüler nicht befördert, muss das Schuljahr wiederholt werden.
 § 33
 Wiederholte Nichtbeförderung
 1
@@ -602,20 +615,11 @@ Die Klassenlehrerin oder der Klassenlehrer bespricht in der 6. Klasse der Primar
 Standortgesprächs den Übertritt und unterbreitet ihren oder seinen Vorschlag
 für die Zuweisung der Schülerin oder des Schülers zum Leistungszug A, E
 oder P der Sekundarstufe I aufgrund des Zwischenstands in der Leistungsbeurteilung in allen Fächern und der Gesamtbeurteilung.
-2
-Im Anschluss an das Gespräch händigt die Klassenlehrerin oder der Klassenlehrer den Erziehungsberechtigten den schriftlichen Zuweisungsvorschlag aus.
-3
-Sind die Erziehungsberechtigten mit dem Vorschlag einverstanden, erheben
-sie diesen mit ihrer Unterschrift zum Antrag an die Schulleitung der Primarstufe.
-4
-Sind die Erziehungsberechtigten mit dem Vorschlag nicht einverstanden, melden sie das Kind zur Übertrittsprüfung an.
-§ 36
-Durchführung der Übertrittsprüfung
-1
-Die Übertrittsprüfung wird vom Amt für Volksschulen im 3. Quartal der 6.
-Klasse durchgeführt.
-2
-Die Notenskala der Übertrittsprüfung wird anhand der Leistungen der Vergleichsgruppe gebildet.
+1bis
+Sie oder er kann bei laufenden Massnahmen der Integrativen Speziellen
+Förderung mit individuellen Lernzielen oder bei einer Beschulung in einer
+Kleinklasse nach Rücksprache mit der schulischen Heilpädagogin oder dem
+schulischen Heilpädagogen eine Empfehlung für die weitere Spezielle Förderung abgeben. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -624,13 +628,33 @@ GS 38.0147
 
 640.21
 
+Besteht zwischen der Leistungsbeurteilung und der Gesamtbeurteilung eine
+Diskrepanz, welche zu einer von der Leistungsbeurteilung abweichenden Zuweisungsempfehlung führt, unterbreitet die Klassenlehrerin oder der Klassenlehrer ihren bzw. seinen schriftlich begründeten Zuweisungsvorschlag vorgängig der Schulleitung zur Genehmigung. *
+2
+Im Anschluss an das Gespräch händigt die Klassenlehrerin oder der Klassenlehrer den Erziehungsberechtigten den schriftlichen Zuweisungsvorschlag inklusiv einer allfälligen Empfehlung zur Speziellen Förderung aus. *
+3
+Sind die Erziehungsberechtigten mit dem Zuweisungsvorschlag einverstanden, erheben sie diesen mit ihrer Unterschrift zum Antrag an die Schulleitung
+der Primarstufe. *
+4
+Sind die Erziehungsberechtigten mit dem Zuweisungsvorschlag nicht einverstanden, melden sie das Kind zur Übertrittprüfung an. *
+5
+Sind die Erziehungsberechtigten mit den empfohlenen Massnahmen der
+Speziellen Förderung auf der Sekundarstufe I einverstanden, erheben sie diese mit ihrer Unterschrift zum Antrag an die Schulleitung der Sekundarstufe I. *
+1ter
+
+§ 36
+Durchführung der Übertrittsprüfung
+1
+Die Übertrittsprüfung wird vom Amt für Volksschulen im 3. Quartal der 6.
+Klasse durchgeführt.
+2
+Die Notenskala der Übertrittsprüfung wird anhand der Leistungen der Vergleichsgruppe gebildet.
+3
 Die Übertrittsprüfung umfasst eine schriftliche Deutschprüfung und eine
 schriftliche Mathematikprüfung.
 4
 Für die Aufnahme in den Leistungszug P muss ein Durchschnitt von mindestens 5.25 und für die Aufnahme in den Leistungszug E ein Durchschnitt von
 mindestens 4.50 erreicht werden.
-3
-
 § 37
 Übertrittsentscheid
 1
@@ -644,7 +668,15 @@ weist das Amt für Volksschulen aufgrund des Prüfungsergebnisses gemäss
 Für Schülerinnen und Schüler, deren Prüfungsergebnis auf einen Leistungszug mit tieferen Anforderungen als der Vorschlag der Klassenlehrerin oder des
 Klassenlehrers hinweist, richtet sich der Entscheid des Amts für Volksschulen
 nach dem Vorschlag.
-4
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+14
+
+640.21
+
 Schülerinnen und Schüler, die nicht an der Übertrittsprüfung teilgenommen
 haben und für die keine Zuweisung durch die Schulleitung der Primarstufe zustande gekommen ist, weist das Amt für Volksschulen gemäss Vorschlag der
 Klassenlehrerin oder des Klassenlehrers dem Leistungszug A, E oder P der
@@ -652,6 +684,7 @@ Sekundarstufe I zu.
 5
 Beschwerden gegen Entscheide betreffend die Übertrittsprüfungen haben
 keine aufschiebende Wirkung.
+4
 
 2.3 Sekundarstufe I
 2.3.1 Inhalte und Formen der Beurteilung
@@ -667,14 +700,7 @@ In der Mitte jeden Schuljahres führt die Klassenlehrerin oder der Klassenlehrer
 der Leistungsbeurteilung, der Gesamtbeurteilung, der allgemeinen Lerndiagnostik und der Selbsteinschätzung durch.
 2
 In Absprache mit der Schulleitung kann die Klassenlehrerin oder der Klassenlehrer das Standortgespräch an eine Stellvertretung delegieren.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-14
-
-640.21
-
+3
 In den Standortgesprächen wird zudem die berufliche Orientierung thematisiert.
 4
 Über das Gespräch wird jeweils eine Aktennotiz erstellt. Diese enthält Aussagen zur schulischen Leistung sowie eine Beurteilung des Lern-, Arbeits- und
@@ -682,8 +708,6 @@ Sozialverhaltens. Das Amt für Volksschulen legt die Beurteilungskriterien fest.
 5
 Die Leistung in den promotionsrelevanten Fächern gemäss Anhang wird in
 Form von Noten beurteilt. Die Leistung in Freifächern wird nicht beurteilt.
-3
-
 2.3.2 Beförderung
 § 40
 Zeugnis und Beförderungsentscheid
@@ -692,8 +716,18 @@ Am Ende der 1. und der 2. Klasse wird ein Zeugnis mit Entscheid über die
 Beförderung oder Nichtbeförderung ausgestellt.
 2
 Am Ende des 1. Semesters der 3. Klasse wird ein Zeugnis ohne Beförderungsentscheid ausgestellt. *
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+15
+
+640.21
+
 Am Ende des 2. Semesters der 3. Klasse wird ein Zeugnis ohne Beförderungsentscheid ausgestellt. Dieses umfasst die bewerteten Leistungsbeurteilungen des ganzen Schuljahres. *
+3
+
 § 41
 Voraussetzungen der Beförderung
 1
@@ -715,22 +749,12 @@ und P sind in der Regel nicht möglich. Über Ausnahmen entscheidet die Schullei
 Erfüllt die Schülerin oder der Schüler am Ende der 2. Klasse die Beförderungsbedingungen nicht, wird grundsätzlich die 2. Klasse im gleichen Leistungszug wiederholt. Ein freiwilliger Wechsel aus dem Leistungszug P in die
 3. Klasse des Leistungszugs E bzw. aus dem Leistungszug E in die 3. Klasse
 des Leistungszugs A ist möglich. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-15
-
-640.21
-
+3
 Erfüllt die Schülerin oder der Schüler im Leistungszug A die Beförderungsbedingungen nicht, führt die Klassenlehrerin oder der Klassenlehrer mit den Erziehungsberechtigten ein Gespräch über Massnahmen der Speziellen Förderung oder der Sonderschulung durch. *
 4
 Eine einvernehmliche Lösung ist anzustreben. *
 5
 Kommt das Gespräch trotz Einladung nicht zustande oder kann keine Einigkeit erzielt werden, entscheidet der Klassenkonvent über die Beförderung. *
-3
-
 § 43
 Wiederholte Nichtbeförderung
 1
@@ -740,33 +764,6 @@ tieferen Anforderungen über.
 2
 Beim Leistungszug A entscheidet die Schulleitung nach entsprechender Abklärung durch die zuständige Fachstelle und im Einvernehmen mit den Erziehungsberechtigten über Massnahmen der Speziellen Förderung. Kommt kein
 Einvernehmen zustande, erfolgt eine 2. Wiederholung. *
-§ 44
-Freiwillige Wiederholung
-1
-Die freiwillige Wiederholung gilt als Nichtbeförderung.
-2
-Die freiwillige Wiederholung kann auf schriftliches Gesuch der Erziehungsberechtigten von der Schulleitung in der Regel auf Schuljahresbeginn bewilligt
-werden.
-3
-Die freiwillige Wiederholung der 3. Klasse ist nicht zulässig.
-§ 45
-Wechsel des Leistungszugs
-1
-Die Schülerin oder der Schüler kann ohne Wiederholung in den Leistungszug
-mit den nächsthöheren Anforderungen übertreten, wenn folgende 3 Bedingungen erfüllt sind: *
-a.
-Empfehlung des Klassenkonvents aufgrund der Gesamtbeurteilung;
-b.
-Durchschnitt aller promotionsrelevanten Fächer von mindestens 5.0;
-c. * in der 1. Klasse eine Punktesumme (Summe aller Zeugnisnoten) von
-mindestens 40 für die einfach zählenden Zeugnisnoten in den Fächern
-Französisch und Englisch sowie die doppelt zählenden Zeugnisnoten in
-den Fächern Deutsch, Mathematik und Biologie;
-d. * in der 2. Klasse eine Punktesumme (Summe aller Zeugnisnoten) von
-mindestens 40 für die einfach zählenden Zeugnisnoten in den Fächern
-Französisch, Englisch, Biologie und Chemie sowie die doppelt zählenden
-Zeugnisnoten in den Fächern Deutsch und Mathematik;
-e. * …
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -776,9 +773,40 @@ GS 38.0147
 
 640.21
 
+§ 44
+Freiwillige Wiederholung
+1
+Die freiwillige Wiederholung gilt als Nichtbeförderung.
+2
+Die freiwillige Wiederholung kann auf schriftliches Gesuch der Erziehungsberechtigten von der Schulleitung in der Regel auf Schuljahresbeginn bewilligt
+werden.
+3
+Die freiwillige Wiederholung der 3. Klasse ist nicht zulässig. Die Schulleitung
+kann Ausnahmen aufgrund von fehlenden sprachlichen Voraussetzungen im
+Sinne von § 23 Abs. 2 oder vorübergehenden Leistungsstörungen im Sinne
+von § 24 Abs. 1 bewilligen. *
+§ 45
+Wechsel des Leistungszugs
+1
+Die Schülerin oder der Schüler kann ohne Wiederholung in den Leistungszug
+mit den nächsthöheren Anforderungen übertreten, wenn folgende 3 Bedingungen erfüllt sind: *
+a. * Empfehlung des Klassenkonvents aufgrund der Gesamtbeurteilung gemäss § 5 Abs. 2;
+b.
+Durchschnitt aller promotionsrelevanten Fächer von mindestens 5.0;
+c. * in der 1. Klasse eine Punktesumme (Summe aller Zeugnisnoten) von
+mindestens 40 für die einfach zählenden Zeugnisnoten in den Fächern
+Französisch und Englisch sowie die doppelt zählenden Zeugnisnoten in
+den Fächern Deutsch, Mathematik und Biologie;
+*
+d.
+in der 2. Klasse eine Punktesumme (Summe aller Zeugnisnoten) von
+mindestens 40 für die einfach zählenden Zeugnisnoten in den Fächern
+Französisch, Englisch, Biologie und Chemie sowie die doppelt zählenden
+Zeugnisnoten in den Fächern Deutsch und Mathematik;
+e. * …
+2
 Die Schülerin oder der Schüler kann mit Wiederholung in den Leistungszug
-mit den nächsthöheren Anforderungen übertreten, wenn mindestens eine der
-Bedingungen gemäss Abs. 1 erfüllt ist.
+mit den nächsthöheren Anforderungen übertreten, wenn mindestens 2 Bedingungen gemäss Abs. 1 erfüllt sind. *
 3
 Der Wechsel des Leistungszugs erfolgt in der Regel jeweils auf Schuljahresbeginn.
 4
@@ -786,15 +814,20 @@ Die Schulleitung entscheidet auf Gesuch der Erziehungsberechtigten über
 den Wechsel des Leistungszugs.
 5
 Beim Wechsel eines Leistungszugs oder der Wahlpflicht werden die erforderlichen Kenntnisse vorausgesetzt.
-2
-
 2.3.3 Volksschulabschluss und Abschlusszertifikat
 § 46
 Volksschulabschluss
 1
 Das Zeugnis am Ende der 3. Klasse der Sekundarstufe I gibt Auskunft über
 die Erfüllung der Mindestanforderungen am Ende der Volksschule.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+17
+
+640.21
+
 In den Leistungszügen E und P gelten die grundlegenden Anforderungen
 nach Absolvierung der 3. Klasse als erfüllt.
 3
@@ -810,6 +843,8 @@ Brückenangebot vorliegt.
 6
 Über Ausnahmen zu Abs. 4 entscheidet das Amt für Volksschulen auf Antrag
 der Erziehungsberechtigten oder der volljährigen Schülerin oder des volljährigen Schülers.
+2
+
 § 47
 Abschlusszertifikat
 1
@@ -822,16 +857,7 @@ Fächern Deutsch, Mathematik, Französisch und Englisch sowie die
 Durchschnittsnote der Fächer Biologie und Physik;
 c
 das Ergebnis der Projektarbeit des 2. Semesters der 3. Klasse der Sekundarstufe I;
-*
-d.
-das Ergebnis des Checks S3 in der 3. Klasse der Sekundarstufe I.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-17
-
-640.21
+d. * das Ergebnis des Checks S3 in der 3. Klasse der Sekundarstufe I.
 
 2.4 Übertritt aus der Sekundarstufe I
 § 48
@@ -839,41 +865,14 @@ GS 38.0147
 1
 Der Übertritt in den schulischen Teil der beruflichen Grundbildung setzt das
 Durchlaufen der Sekundarstufe I und das Vorliegen eines von der Hauptabteilung Berufsbildung der Dienststelle BMH genehmigten Lehrvertrages voraus. *
-§ 48a * Ein- und Übertritt in ein Brückenangebot
+§ 48bis *
+
+Ein- und Übertritt in das Integrationsangebot zur Vorbereitung
+auf die Sekundarstufe II (IAV Sek II)
 1
-Jugendliche können in das schulische oder das kombinierte Brückenangebotsprofil aufgenommen werden, wenn:
+Jugendliche können in das IAV Sek II aufgenommen werden, wenn:
 a.
-sie die Sekundarschule im Leistungszug A oder E durchlaufen haben und
-bei Eintritt ins Brückenangebot noch nicht 20 Jahre alt sind;
-b.
-sie die Sekundarschule im letzten Schuljahr regelmässig besucht haben;
-c.
-sie belegen können, dass sie sich in mehreren ihrem schulischen Potenzial entsprechenden Berufen erfolglos um eine Lehrstelle bemüht haben.
-2
-Jugendliche können in das integrative Brückenangebotsprofil aufgenommen
-werden, wenn sie auf der Sekundarstufe I beschult worden sind und dort nicht
-mehr beschult werden können, aber nachweislich noch nicht über ausreichende Deutschkenntnisse verfügen. Weiter können sie aufgenommen werden,
-wenn:
-a.
-sie spät eingereist und bei Beginn des Brückenangebots noch nicht
-25 Jahre alt sind;
-b.
-sie über einen Sprachstand in Deutsch von mindestens A2 gemäss GER
-(Gemeinsamer europäischer Referenzrahmen für Sprachen) verfügen;
-c.
-sie über schulische Grundlagen, insbesondere in Mathematik, die den
-Einstieg in ein Brückenangebot oder in eine berufliche Grundbildung ermöglichen, verfügen;
-d.
-sie Lern- und Leistungsbereitschaft sowie Arbeitsmotivation mitbringen
-und
-e.
-sie nicht mehr in die Volksschule eintreten können.
-3
-In begründeten Fällen sind Ausnahmen möglich. Zur Klärung des Sachverhalts können der Schulpsychologische Dienst oder die Kinder- und Jugendpsychiatrie beigezogen werden.
-§ 48b * Zugangsverfahren
-1
-Die Anmeldung für den Besuch eines Brückenangebots im schulischen oder
-kombinierten Profil erfolgt schriftlich in Form einer Bewerbung an die Hauptabteilung Berufsbildung der Dienststelle BMH, Koordinationsstelle Brückenangebote, bis zum Anmeldedatum für das darauffolgende Schuljahr. *
+sie 16- oder 17-jährig (Stichdatum: 31. Juli) sind und
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -883,26 +882,77 @@ GS 38.0147
 
 640.21
 
-Die Anmeldung für den Besuch eines Brückenangebots im integrativen Profil
-ist jederzeit und schriftlich in Form einer Bewerbung an die Koordinationsstelle
-Brückenangebote möglich.
+b.
+
+sie fremdsprachig sind und noch nicht über einen Sprachstand in Deutsch
+von mindestens A2 gemäss GER (Gemeinsamer europäischer Referenzrahmen für Sprachen) verfügen und daher den Volksschulabschluss nicht
+erhalten.
+
+§ 48ter * Zugangsverfahren
+1
+Die Bewerbung für den Besuch des Integrationsangebots zur Vorbereitung
+auf die Sekundarstufe II erfolgt durch das Online-Tool der Hauptabteilung
+Berufsbildung der Dienststelle BMH, Koordinationsstelle Brückenangebote.
+2
+Die Koordinationsstelle Brückenangebote erlässt den Zulassungsentscheid.
+§ 48a * Ein- und Übertritt in ein Brückenangebot
+1
+Jugendliche können in das schulische oder das kombinierte Brückenangebotsprofil aufgenommen werden, wenn sie: *
+a. * die Sekundarschule im Leistungszug A oder E durchlaufen haben und bei
+Eintritt ins Brückenangebot noch nicht 20 Jahre alt sind;
+*
+b.
+die Sekundarschule im letzten Schuljahr regelmässig besucht haben;
+c. * belegen können, dass sie sich in mehreren ihrem schulischen Potenzial
+entsprechenden Berufen erfolglos um eine Lehrstelle bemüht haben.
+2
+Jugendliche können in das integrative Brückenangebotsprofil aufgenommen
+werden, wenn sie:
+a.
+auf der Sekundarstufe I beschult worden sind und nicht mehr beschult
+werden können oder im Integrationsangebot zur Vorbereitung auf die Sekundarstufe II (IAV Sek II) beschult worden sind und
+b.
+nachweislich über einen Sprachstand in Deutsch von mindestens A2 gemäss GER verfügen, aber noch nicht über ausreichende Deutschkenntnisse für eine duale Berufsbildung verfügen (B1 gemäss GER).
+2bis
+Weiter können sie aufgenommen werden, wenn sie: *
+a.
+spät eingereist und bei Beginn des Brückenangebots noch nicht 25 Jahre
+alt sind;
+b.
+über einen Sprachstand in Deutsch von mindestens A2 gemäss GER verfügen;
+c.
+über schulische Grundlagen, insbesondere in Mathematik, die den Einstieg in ein Brückenangebot oder in eine berufliche Grundbildung ermöglichen, verfügen;
+d.
+Lern- und Leistungsbereitschaft sowie Arbeitsmotivation mitbringen und
+sie nicht mehr in die Volksschule eintreten können.
 3
-Die Koordinationsstelle Brückenangebote bewilligt nach Rücksprache mit der
-Schulleitung der Brückenangebote die Aufnahme ins Brückenangebot.
+In begründeten Fällen sind Ausnahmen möglich. Zur Klärung des Sachverhalts können der Schulpsychologische Dienst oder die Kinder- und Jugendpsychiatrie beigezogen werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+19
+
+640.21
+
+§ 48b * Zugangsverfahren
+1
+Die Bewerbung für den Besuch eines Brückenangebots erfolgt durch das Online-Tool der Hauptabteilung Berufsbildung der Dienststelle BMH, Koordinationsstelle Brückenangebote, während dem Bewerbungszeitfenster für das darauffolgende Schuljahr. *
+2
+Die Bewerbung für den Besuch eines Brückenangebotes im integrativen Profil
+ist unterjährig möglich und erfolgt durch das Online-Tool der Koordinationsstelle Brückenangebote. *
+3
+Die Koordinationsstelle Brückenangebote prüft die Bewerbung individuell und
+erlässt den Zulassungsentscheid. *
 4
 Sie kann für die Entscheidungsfindung kantonale Beratungsstellen wie den
 Schulpsychologischen Dienst oder die Kinder- und Jugendpsychiatrie beiziehen.
 5
-Sie kann die Aufnahme in ein Brückenangebot an Bedingungen knüpfen.
+Sie kann die Zulassung in ein Brückenangebot an Bedingungen knüpfen. *
 6
-Die Zuteilung in die einzelnen Profile ist Sache der Schulleitung des Zentrums
-für Brückenangebote.
+Die Zuteilung in die einzelnen Brückenangebote ist Sache der Koordinationsstelle Brückenangebote und der Schulleitung des Zentrums für Brückenangebote. *
 7
-Bei den Brückenangeboten, die von Berufsfachschulen und Betrieben gemeinsam geführt werden, wird ein Vorlehrvertrag abgeschlossen. Die
-Bestimmungen für die 2- bis 4-jährigen beruflichen Grundbildungen gelten
-sinngemäss.
-2
-
+Bei den kombinierten Brückenangeboten, die gemeinsam mit Betrieben geführt werden, wird ein Brückenpraktikumsvertrag abgeschlossen. Die Bestimmungen für die 2- bis 4-jährigen beruflichen Grundbildungen gelten sinngemäss. *
 § 48c * Ein- und Übertritt in Angebote der Berufsintegration
 1
 Jugendliche und junge Erwachsene werden in ein Angebot der Berufsintegration aufgenommen, wenn sie:
@@ -924,9 +974,6 @@ die Weiterführung der beruflichen Grundbildung aufgrund einer Mehrfachproblemat
 Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH. *
 3
 Besteht ein Anspruch auf erstmalige berufliche Massnahmen der Invalidenversicherung, sind die Angebote der Berufsintegration subsidiär.
-§ 48d * Zugangsverfahren
-1
-Die Anmeldung für die Berufsintegration erfolgt bei der Anlauf- und Aufnahmestelle des Zentrums Berufsintegration.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -934,16 +981,18 @@ GS 38.0147
 
 640.21
 
-19
+20
 
+§ 48d * Zugangsverfahren
+1
+Die Anmeldung für die Berufsintegration erfolgt bei der Anlauf- und Aufnahmestelle des Zentrums Berufsintegration.
+2
 Die Anlauf- und Aufnahmestelle des Zentrums Berufsintegration weist zu seinen Angeboten zu oder empfiehlt der Hauptabteilung Berufsbildung der Dienststelle BMH, Abteilung Berufsintegration, die Zuweisung zu speziellen Programmen gemäss § 3b Abs. 2 der Verordnung für die Berufsbildung vom
 17. März 20093). *
 3
 Die Inanspruchnahme der einzelnen Angebote richtet sich nach dem individuellen Bedarf der Jugendlichen oder jungen Erwachsenen.
 4
 Der Zugang erfolgt subsidiär zu Leistungen der Invalidenversicherung.
-2
-
 § 48e *
 
 Spezielle Bestimmungen zur Erkennung des Bedarfs an unterstützenden Massnahmen
@@ -975,10 +1024,6 @@ Die Aufnahme in die Maturitätsabteilung des Gymnasiums setzt voraus:
 a.
 einen Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer
 von mindestens 5.0;
-*
-b.
-eine Punktesumme von mindestens 40 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie und Physik sowie den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und
-Mathematik.
 3) SGS 681.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -987,8 +1032,12 @@ GS 38.0147
 
 640.21
 
-20
+21
+b. *
 
+eine Punktesumme von mindestens 40 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie und Physik sowie den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und
+Mathematik.
+2
 Die Aufnahme in die Berufsmaturitätsschule, die Fachmittelschule und die
 Wirtschaftsmittelschule setzt voraus:
 a.
@@ -1003,13 +1052,11 @@ zudem das vorgängige Absolvieren einer von der Bildungs-, Kultur- und Sportdire
 …*
 4
 Werden die Bedingungen gemäss den Abs. 1 und 2 in beiden Zeugnissen der
-3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv; werden sie nur
-in einem der Zeugnisse erreicht, erfolgt die Aufnahme provisorisch. *
+3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv. Die Aufnahme
+erfolgt provisorisch, wenn am Ende des 1. Semesters im Zeugnis beide Bedingungen und am Ende des 2. Semesters eine Bedingung erreicht wird. *
 5
 Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
 erfolgt bei Erfüllung der Bedingungen gemäss Abs. 2 im 1. oder 2. Zeugnis definitiv. *
-2
-
 § 52 *
 
 …
@@ -1031,30 +1078,27 @@ Wirtschaftsmittelschule setzt voraus:
 a.
 einen Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer
 von mindestens 4.0;
-*
-b.
-eine Punktesumme von mindestens 32 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie und Physik sowie den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und
-Mathematik.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
 
 640.21
 
-21
+22
+b. *
 
+eine Punktesumme von mindestens 32 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie und Physik sowie den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und
+Mathematik.
+2bis
 Die Aufnahme in die Fachmittelschule und die Wirtschaftsmittelschule setzt
 zudem das vorgängige Absolvieren einer von der Bildungs-, Kultur- und Sportdirektion angebotenen, berufs- und schulwahlbezogenen Neigungs- und Eignungsabklärung voraus. *
 3
 Werden die Bedingungen gemäss den Abs. 1 und 2 in beiden Zeugnissen der
-3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv; werden sie nur
-in einem der Zeugnisse erreicht, erfolgt die Aufnahme provisorisch. *
+3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv. Die Aufnahme
+erfolgt provisorisch, wenn am Ende des 1. Semesters im Zeugnis beide Bedingungen und am Ende des 2. Semesters eine Bedingung erreicht wird. *
 4
 Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
 erfolgt bei Erfüllung der Bedingungen gemäss Abs. 2 im 1. oder 2. Zeugnis definitiv. *
-2bis
-
 § 54 *
 
 …
@@ -1070,29 +1114,27 @@ Der Übertritt in den schulischen Teil der beruflichen Grundbildung setzt das
 Durchlaufen der Sekundarstufe I und das Vorliegen eines von der Hauptabteilung Berufsbildung der Dienststelle BMH genehmigten Lehrvertrags voraus. *
 2
 Der Übertritt in die weiterführenden Schulen richtet sich nach den Übertrittsvoraussetzungen für den Übertritt aus der Sekundarstufe I, namentlich für Absolventinnen und Absolventen des Leistungszugs E nach § 51. Sind diese
-nicht erfüllt, kann auf Empfehlung des Klassenkonvents und für die Aufnahme
-in die Fachmittel- und Wirtschaftsmittelschule nach Absolvieren einer von der
-Bildungs-, Kultur- und Sportdirektion angebotenen, berufs- und schulwahlbezogenen Neigungs- und Eignungsabklärung eine Aufnahme im Einzelfall nach Ermessen durch die Schulleitung der aufnehmenden Schule erfolgen.
+nicht erfüllt, kann auf Empfehlung des Klassenkonvents und der Schulleitung
+des Zentrums für Brückenangebote, dem Absolvieren einer von der Bildungs-,
+Kultur- und Sportdirektion angebotenen, berufs- und schulwahlbezogenen Neigungs- und Eignungsabklärung sowie dem Bestehen einer kantonalen Leistungsabklärung ein Übertritt in die Fachmittel- bzw. Wirtschaftsmittelschule
+durch die Hauptabteilung Mittelschulen und Berufsschulen bewilligt werden. *
 3
-Lehnt die Schulleitung die Aufnahme in die weiterführende Schule gemäss
-Abs. 2 ab, kann sich die Schülerin oder der Schüler zur Übertrittsprüfung anmelden.
+…*
 4
-Der Übertritt in ein reguläres Bildungsangebot der Sekundarstufe II aus dem
-integrativen Profil erfolgt im Einzelfall nach Ermessen.
+…*
 5
 Die Lernenden der Brückenangebote erhalten am Ende des Brückenjahrs
 einen Leistungsnachweis über ihre fachlichen und überfachlichen Kompetenzen und allfällige weitere Kompetenznachweise.
-§ 56 *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
 
-22
-
 640.21
+
+23
+§ 56 *
+
+…
 
 2.6 Sekundarstufe II
 2.6.1 Inhalte und Formen der Beurteilung
@@ -1112,7 +1154,8 @@ Form von Noten beurteilt. Die Leistung in Freifächern kann beurteilt werden.
 2
 Die Klassenlehrerin oder der Klassenlehrer führt in der Mitte jeden Schuljahres ein Standortgespräch mit den Erziehungsberechtigten beziehungsweise
 der volljährigen Schülerin oder dem volljährigen Schüler auf der Grundlage der
-Leistungsbeurteilung in den einzelnen Fächern durch.
+Leistungsbeurteilung in den einzelnen Fächern durch. Im Standortgespräch
+wird zusätzlich die weitere Laufbahn thematisiert. *
 3
 In Absprache mit der Schulleitung kann die Klassenlehrerin oder der Klassenlehrer das Standortgespräch an eine Stellvertretung delegieren.
 4
@@ -1132,23 +1175,22 @@ Im letzten Schuljahr bzw. im letzten Semester erfolgt ein Zeugnis ohne Beförder
 4
 Die für den Beförderungsentscheid massgeblichen Fächer werden im Anhang
 ausgewiesen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+24
+
+640.21
+
 § 60
 Beförderung an der Maturitätsabteilung des Gymnasiums *
 1
 Die Beförderung erfolgt, wenn die beiden folgenden Bedingungen erfüllt sind:
 a.
 höchstens 3 Noten unter 4;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-23
-
-640.21
-
 b.
-
 mindestens doppelt so viele Pluspunkte (Summe der Abweichungen aller
 Noten über 4 von der Note 4) als Minuspunkte (Summe der Abweichungen aller Noten unter 4 von der Note 4).
 2
@@ -1178,13 +1220,11 @@ b. * in den Fächern der Berufsmaturität, dem Fach Information, Kommunikation, 
 1. * …
 2. * …
 3. * …
-c. * …
+*
+c.
+…
 d. * die Summe der Notenabweichungen von 4.0 nach unten beträgt nicht
 mehr als 2.0 Punkte.
-2
-Wer die Voraussetzungen nach Abs. 1 nicht erfüllt, wird provisorisch befördert.
-3
-…*
 
 4) SR 412.103.1
 
@@ -1192,9 +1232,14 @@ Wer die Voraussetzungen nach Abs. 1 nicht erfüllt, wird provisorisch befördert
 
 GS 38.0147
 
-24
+25
 
 640.21
+
+Wer die Voraussetzungen nach Abs. 1 nicht erfüllt, wird provisorisch befördert.
+3
+…*
+2
 
 § 62
 Beförderung an der Berufsmaturitätsschule
@@ -1233,12 +1278,6 @@ Art. 17 der Berufsmaturitätsverordnung7) nicht möglich. *
 Wiederholte Nichtbeförderung
 1
 Mit der 2. Nichtbeförderung erfolgt der Austritt aus der Schule.
-§ 65
-Nicht erbrachte Leistungen
-1
-Fehlt eine Leistung, die Voraussetzung für die Zulassung zur Abschlussprüfung ist, kann die Schulleitung eine Nichtbeförderung verfügen. Vorgängig gibt
-sie soweit möglich angemessen Gelegenheit, die versäumten Leistungen
-nachzuholen. *
 
 5) SR 412.103.1
 6) SR 412.103.1
@@ -1248,18 +1287,23 @@ nachzuholen. *
 
 GS 38.0147
 
-25
+26
 
 640.21
 
+§ 65
+Nicht erbrachte Leistungen
+1
+Fehlt eine Leistung, die Voraussetzung für die Zulassung zur Abschlussprüfung ist, kann die Schulleitung eine Nichtbeförderung verfügen. Vorgängig gibt
+sie soweit möglich angemessen Gelegenheit, die versäumten Leistungen
+nachzuholen. *
+2
 Wird die Leistung in der von der Schulleitung gesetzten Frist oder bis zum
 Abgabetermin der Zeugnisse nicht erbracht, wird ein Zeugnis mit dem Vermerk
 «Nichtbeförderung gemäss § 65 Abs. 2» ausgestellt.
 3
 Liegt die von der Schulleitung gesetzte Frist nach dem Abgabetermin der
 Zeugnisse, wird die Abgabe des Zeugnisses bis Fristende ausgestellt.
-2
-
 § 66
 Freiwillige Wiederholung
 1
@@ -1282,37 +1326,41 @@ Besondere Übertrittsregelungen
 1
 Die Schulleitungen der aufnehmenden Schulen entscheiden bei Übertritten,
 die weder durch diese Verordnung noch durch die Reglemente der Dienststellen bestimmt sind.
+1bis
+Beim Übertritt aus einer Privatschule in die öffentliche Sekundarschule erfolgt der Entscheid aufgrund einer durch das Amt für Volksschulen durchgeführten Leistungsabklärung. *
 2
 Ist voraussehbar, dass die Nachfrage nach Ausbildungsplätzen an der
 Wirtschaftsmittelschule das Angebot an Praktikumsplätzen im 4. Ausbildungsjahr übersteigen wird, kann die Bildungs-, Kultur- und Sportdirektion die Zulassung beschränken und vom Bestehen eines Eignungsverfahrens abhängig machen.
 3
-Die Hauptabteilungen Mittelschulen und Berufsbildung der Dienststelle BMH
-regeln je für ihren Bereich: *
+Die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH regelt für
+ihren Bereich: *
 a.
 das Eignungsverfahren für die Aufnahme an die Wirtschaftsmittelschule
 im Falle einer Zulassungsbeschränkung gemäss Abs. 2;
-b.
-die Übertritte aus ausserkantonalen Schulen;
-c.
-die Übertritte aus Privatschulen in öffentliche Schulen des Kantons;
-d.
-den Wechsel von und zu anderen Ausbildungsprofilen;
-e.
-den Übertritt aus der Maturitätsabteilung des Gymnasiums in die Fachmittelschule und umgekehrt;
-f.
-den Übertritt aus der Berufsmaturitätsschule in die Fachmittelschule und
-umgekehrt;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
 
 640.21
 
-26
-g.
+27
+b.
+c.
+d.
+e.
 
+die Übertritte aus ausserkantonalen Schulen;
+die Übertritte aus Privatschulen in öffentliche Schulen des Kantons;
+den Wechsel von und zu anderen Ausbildungsprofilen;
+den Übertritt aus der Maturitätsabteilung des Gymnasiums in die Fachmittelschule und umgekehrt;
+f.
+den Übertritt aus der Berufsmaturitätsschule in die Fachmittelschule und
+umgekehrt;
+g.
 den Übertritt aus der Maturitätsabteilung des Gymnasiums in die Berufsmaturitätsschule und Wirtschaftsmittelschule und umgekehrt;
-h. * …
+*
+h.
+…
 i.
 die Aufnahmebedingungen für die Berufsmaturität II.
 4
@@ -1342,16 +1390,6 @@ Die Verordnung vom 13. Mai 200313) über das Gymnasium (Maturitätsschule und Fa
 Die Verordnung vom 17. März 200915) für die Berufsbildung wird wie folgt
 geändert: ...16)
 
-§ 70
-Übergangsbestimmungen
-1
-Diese Verordnung gilt für Schülerinnen und Schüler bzw. für Lernende:
-a.
-die bei Inkrafttreten dieser Verordnung oder später den Kindergarten oder
-die Primarschule besuchen;
-b. * die auf das Schuljahr 2016/2017 oder später in die Sekundarstufe I eintreten, wobei für die Schülerinnen und Schüler, die in den Schuljahren
-2016/2017 und 2017/2018 in die Sekundarstufe I eingetreten sind, die
-§§ 47, 49, 51 und 53 sowie Anhang A2 in der Fassung vom 1.8.2017 gelten;
 8) GS 35.273
 9) SGS 641.11
 10) wg. GS 38.147
@@ -1366,15 +1404,23 @@ b. * die auf das Schuljahr 2016/2017 oder später in die Sekundarstufe I eintret
 
 GS 38.0147
 
-27
+28
 
 640.21
 
+§ 70
+Übergangsbestimmungen
+1
+Diese Verordnung gilt für Schülerinnen und Schüler bzw. für Lernende:
+a.
+die bei Inkrafttreten dieser Verordnung oder später den Kindergarten oder
+die Primarschule besuchen;
+b. * die auf das Schuljahr 2016/2017 oder später in die Sekundarstufe I eintreten, wobei für die Schülerinnen und Schüler, die in den Schuljahren
+2016/2017 und 2017/2018 in die Sekundarstufe I eingetreten sind, die
+§§ 47, 49, 51 und 53 sowie Anhang A2 in der Fassung vom 1.8.2017 gelten;
 c.
-d. *
-
 die auf das Schuljahr 2019/20 in ein Brückenangebot eintreten;
-die auf das Schuljahr 2014/2015 oder später in die Sekundarstufe II eintreten, wobei die Übertrittsbedingungen aus der Sekundarstufe I erst für
+d. * die auf das Schuljahr 2014/2015 oder später in die Sekundarstufe II eintreten, wobei die Übertrittsbedingungen aus der Sekundarstufe I erst für
 die Eintritte auf das Schuljahr 2019/2020 gelten und für die Promotion
 und die Nichtpromotion an der Wirtschaftsmittelschule für Schülerinnen
 und Schülerin, die im Schuljahr 2014/15 eingetreten sind, die §§ 61 und
@@ -1399,7 +1445,17 @@ FMS eingetreten sind, gilt § 60 in der am 1. Januar 2021 gültigen Fassung. *
 1sexies
 Für Schülerinnen und Schüler, die bis und mit dem Schuljahr 2022/2023
 in die WMS eingetreten sind, gelten § 61 sowie Anhang 5a in der am 1. August 2022 geltenden Fassung. *
-2
+
+17) GS 38.0147
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+29
+
+640.21
+
 Die Verordnung vom 9. November 200418) über Beurteilung, Beförderung,
 Zeugnis und Übertritt (VO BBZ) gilt für Schülerinnen und Schüler beziehungsweise Lernende, die: *
 a. * auf das Schuljahr 2014/2015 in die Sekundarstufe I eintreten oder früher
@@ -1411,19 +1467,9 @@ eingetreten sind (für die Sekundarstufe II);
 c. * auf die Schuljahre 2015/2016, 2016/2017, 2017/2018 und 2018/2019 in
 die Sekundarstufe II übertreten (für die Übertrittsbedingungen, unter Vorbehalt von § 70 Absatz 1ter), wobei die Aufnahme an die Wirtschaftsmittelschule bei Erfüllung der Bedingungen in den §§ 41, 42, 42a und 42b VO
 BBZ in einem der beiden Zeugnisse definitiv erfolgt.
-17) GS 38.0147
-18) GS 35.0273
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-28
-
-640.21
-
-Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
 3
+Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
+2
 
 § 70a *
 
@@ -1447,34 +1493,33 @@ d.
 Bei Nichterfüllung der Grundanforderungen bzw. Nichtbeförderung auf
 der Primarstufe gemäss den §§ 30 und 31 entscheidet der Klassenkonvent über die Beförderung unter Berücksichtigung der Gesamtbeurteilung
 gemäss § 5 Abs. 2 während dem gesamten Schuljahr.
-e.
-Bei Nichtbeförderungen auf der Sekundarstufe I gemäss § 42 und Anträgen auf Ausnahmen bezüglich der Übertritte bezieht der Klassenkonvent
-für seine Antragsstellung insbesondere die Gesamtbeurteilung gemäss
-§ 5 Abs. 2 während dem gesamten Schuljahr ein.
-f.
-In der 3. Klasse der Sekundarstufe I gelten die Leistungserhebungen für
-das Zeugnis des 1. Semesters sowie die Leistungserhebungen gemäss
-den Bst. a und b als Grundlage für die Berechnung der Noten im Zeugnis
-des 2. Semesters.
-g.
-Bei Schülerinnen und Schülern, die die Übertrittsbedingungen im 1. Semester nicht erreicht haben, entscheidet der Klassenkonvent, ob die
-Übertrittsbedingungen nach dem 2. Semester gegeben sind. Im Zeugnis
-wird ein Vermerk «Übertritt gemäss [[§ 70a Abs. 1 Bst. g».
-h.
-In den berufsbildenden Schulen gelten die Leistungserhebungen für das
-Zeugnis des 1. Semesters sowie die Leistungserhebungen gemäss den
-Bst. a und b als Grundlage für die Berechnung der Noten im Zeugnis des
-2. Semesters.
+
+18) GS 35.0273
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
 
-29
+30
 
 640.21
 
-i.
+e.
 
+Bei Nichtbeförderungen auf der Sekundarstufe I gemäss § 42 und Anträgen auf Ausnahmen bezüglich der Übertritte bezieht der Klassenkonvent
+für seine Antragsstellung insbesondere die Gesamtbeurteilung gemäss
+§ 5 Abs. 2 während dem gesamten Schuljahr ein.
+In der 3. Klasse der Sekundarstufe I gelten die Leistungserhebungen für
+das Zeugnis des 1. Semesters sowie die Leistungserhebungen gemäss
+den Bst. a und b als Grundlage für die Berechnung der Noten im Zeugnis
+des 2. Semesters.
+Bei Schülerinnen und Schülern, die die Übertrittsbedingungen im 1. Semester nicht erreicht haben, entscheidet der Klassenkonvent, ob die
+Übertrittsbedingungen nach dem 2. Semester gegeben sind. Im Zeugnis
+wird ein Vermerk «Übertritt gemäss [[§ 70a Abs. 1 Bst. g».
+In den berufsbildenden Schulen gelten die Leistungserhebungen für das
+Zeugnis des 1. Semesters sowie die Leistungserhebungen gemäss den
+Bst. a und b als Grundlage für die Berechnung der Noten im Zeugnis des
+2. Semesters.
 Bei Nichtbeförderungen auf der Sekundarstufe II gemäss §§ 63 und 64
 kann die Schulleitung auf Antrag des Klassenkonvents insbesondere unter Berücksichtigung der Gesamtbeurteilung gemäss § 5 Abs. 2 während
 dem gesamten Schuljahr Ausnahmen bewilligen.
@@ -1485,6 +1530,14 @@ die Durchführung der fehlenden Leistungserhebungen anordnen.
 Nicht absolvierte Leistungserhebungen, die einen Einfluss auf die Erfahrungsnoten oder den Abschluss der Maturität oder die Fachmittelschule
 haben, können nachgeholt werden, solange und soweit dies den Bundesvorgaben nicht widerspricht. Die Schulleitung entscheidet auf Antrag der
 Schülerin oder des Schülers.
+
+f.
+
+g.
+
+h.
+
+i.
 
 j.
 
@@ -1501,10 +1554,10 @@ GS 38.0147
 
 640.21
 
-30
+31
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1618,7 +1671,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 61 Abs. 1, lit. a.
+§ 61 Abs. 1, Bst. a.
 
 geändert
 
@@ -1628,7 +1681,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 geändert
 
@@ -1638,7 +1691,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 61 Abs. 1, lit. b., 1.
+§ 61 Abs. 1, Bst. b., 1.
 
 eingefügt
 
@@ -1648,7 +1701,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 61 Abs. 1, lit. b., 2.
+§ 61 Abs. 1, Bst. b., 2.
 
 eingefügt
 
@@ -1658,7 +1711,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 61 Abs. 1, lit. b., 3.
+§ 61 Abs. 1, Bst. b., 3.
 
 eingefügt
 
@@ -1668,7 +1721,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 61 Abs. 1, lit. c.
+§ 61 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -1698,7 +1751,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 62 Abs. 1, lit. a.
+§ 62 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -1708,7 +1761,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 62 Abs. 1, lit. b.
+§ 62 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -1718,7 +1771,7 @@ GS 2015.015
 
 01.08.2015
 
-§ 62 Abs. 1, lit. c.
+§ 62 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -1768,7 +1821,7 @@ GS 2015.015
 
 01.01.2015
 
-§ 70 Abs. 1, lit. d.
+§ 70 Abs. 1, Bst. d.
 
 geändert
 
@@ -1788,7 +1841,7 @@ GS 2015.015
 
 01.01.2015
 
-§ 70 Abs. 2, lit. c.
+§ 70 Abs. 2, Bst. c.
 
 geändert
 
@@ -1808,7 +1861,7 @@ GS 2015.033
 
 01.08.2015
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 geändert
 
@@ -1900,8 +1953,8 @@ GS 38.0147
 
 640.21
 
-31
-Beschluss
+32
+Beschlussdatum
 
 Inkraft seit
 
@@ -2045,7 +2098,7 @@ GS 2015.033
 
 01.08.2015
 
-§ 70 Abs. 1, lit. e.
+§ 70 Abs. 1, Bst. e.
 
 geändert
 
@@ -2065,7 +2118,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 45 Abs. 1, lit. c.
+§ 45 Abs. 1, Bst. c.
 
 geändert
 
@@ -2075,7 +2128,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 47 Abs. 2, lit. a.
+§ 47 Abs. 2, Bst. a.
 
 geändert
 
@@ -2085,7 +2138,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 47 Abs. 2, lit. b.
+§ 47 Abs. 2, Bst. b.
 
 geändert
 
@@ -2095,7 +2148,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 47 Abs. 2, lit. d.
+§ 47 Abs. 2, Bst. d.
 
 geändert
 
@@ -2105,7 +2158,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 49 Abs. 1, lit. a.
+§ 49 Abs. 1, Bst. a.
 
 geändert
 
@@ -2115,7 +2168,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 51 Abs. 1, lit. b.
+§ 51 Abs. 1, Bst. b.
 
 geändert
 
@@ -2125,7 +2178,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 51 Abs. 2, lit. b.
+§ 51 Abs. 2, Bst. b.
 
 geändert
 
@@ -2135,7 +2188,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 53 Abs. 1, lit. b.
+§ 53 Abs. 1, Bst. b.
 
 geändert
 
@@ -2145,7 +2198,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 53 Abs. 2, lit. b.
+§ 53 Abs. 2, Bst. b.
 
 geändert
 
@@ -2165,7 +2218,7 @@ GS 2016.016
 
 01.08.2016
 
-§ 70 Abs. 2, lit. a.
+§ 70 Abs. 2, Bst. a.
 
 geändert
 
@@ -2225,7 +2278,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 45 Abs. 1, lit. c.
+§ 45 Abs. 1, Bst. c.
 
 geändert
 
@@ -2235,7 +2288,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 45 Abs. 1, lit. d.
+§ 45 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -2245,7 +2298,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 45 Abs. 1, lit. e.
+§ 45 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -2255,7 +2308,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 49 Abs. 1, lit. a.
+§ 49 Abs. 1, Bst. a.
 
 geändert
 
@@ -2265,7 +2318,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 51 Abs. 1, lit. b.
+§ 51 Abs. 1, Bst. b.
 
 geändert
 
@@ -2275,7 +2328,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 51 Abs. 2, lit. b.
+§ 51 Abs. 2, Bst. b.
 
 geändert
 
@@ -2295,7 +2348,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 53 Abs. 1, lit. b.
+§ 53 Abs. 1, Bst. b.
 
 geändert
 
@@ -2305,7 +2358,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 53 Abs. 2, lit. b.
+§ 53 Abs. 2, Bst. b.
 
 geändert
 
@@ -2327,8 +2380,8 @@ GS 38.0147
 
 640.21
 
-32
-Beschluss
+33
+Beschlussdatum
 
 Inkraft seit
 
@@ -2372,7 +2425,7 @@ GS 2017.026
 
 01.08.2017
 
-§ 70 Abs. 2, lit. c.
+§ 70 Abs. 2, Bst. c.
 
 geändert
 
@@ -2392,7 +2445,7 @@ GS 2017.026
 
 01.08.2018
 
-§ 45 Abs. 1, lit. e.
+§ 45 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -2402,7 +2455,7 @@ GS 2018.045
 
 01.08.2018
 
-§ 47 Abs. 2, lit. b.
+§ 47 Abs. 2, Bst. b.
 
 geändert
 
@@ -2412,7 +2465,7 @@ GS 2018.045
 
 01.08.2018
 
-§ 49 Abs. 1, lit. a.
+§ 49 Abs. 1, Bst. a.
 
 geändert
 
@@ -2422,7 +2475,7 @@ GS 2018.045
 
 01.08.2018
 
-§ 51 Abs. 1, lit. b.
+§ 51 Abs. 1, Bst. b.
 
 geändert
 
@@ -2432,7 +2485,7 @@ GS 2018.045
 
 01.08.2018
 
-§ 51 Abs. 2, lit. b.
+§ 51 Abs. 2, Bst. b.
 
 geändert
 
@@ -2442,7 +2495,7 @@ GS 2018.045
 
 01.08.2018
 
-§ 53 Abs. 1, lit. b.
+§ 53 Abs. 1, Bst. b.
 
 geändert
 
@@ -2452,7 +2505,7 @@ GS 2018.045
 
 01.08.2018
 
-§ 53 Abs. 2, lit. b.
+§ 53 Abs. 2, Bst. b.
 
 geändert
 
@@ -2462,7 +2515,7 @@ GS 2018.045
 
 01.08.2018
 
-§ 70 Abs. 1, lit. b.
+§ 70 Abs. 1, Bst. b.
 
 geändert
 
@@ -2542,7 +2595,7 @@ GS 2019.033
 
 01.01.2020
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -2732,7 +2785,7 @@ GS 2019.035
 
 01.01.2020
 
-§ 67 Abs. 3, lit. h.
+§ 67 Abs. 3, Bst. h.
 
 aufgehoben
 
@@ -2754,8 +2807,8 @@ GS 38.0147
 
 640.21
 
-33
-Beschluss
+34
+Beschlussdatum
 
 Inkraft seit
 
@@ -2829,7 +2882,7 @@ GS 2020.071
 
 01.08.2020
 
-§ 47 Abs. 2, lit. b.
+§ 47 Abs. 2, Bst. b.
 
 geändert
 
@@ -2849,7 +2902,7 @@ GS 2020.120
 
 01.08.2021
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 geändert
 
@@ -3169,7 +3222,7 @@ GS 2022.070
 
 01.08.2023
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 geändert
 
@@ -3181,8 +3234,8 @@ GS 38.0147
 
 640.21
 
-34
-Beschluss
+35
+Beschlussdatum
 
 Inkraft seit
 
@@ -3196,7 +3249,7 @@ Publiziert mit
 
 01.08.2023
 
-§ 61 Abs. 1, lit. b., 1.
+§ 61 Abs. 1, Bst. b., 1.
 
 aufgehoben
 
@@ -3206,7 +3259,7 @@ GS 2023.048
 
 01.08.2023
 
-§ 61 Abs. 1, lit. b., 2.
+§ 61 Abs. 1, Bst. b., 2.
 
 aufgehoben
 
@@ -3216,7 +3269,7 @@ GS 2023.048
 
 01.08.2023
 
-§ 61 Abs. 1, lit. b., 3.
+§ 61 Abs. 1, Bst. b., 3.
 
 aufgehoben
 
@@ -3226,7 +3279,7 @@ GS 2023.048
 
 01.08.2023
 
-§ 61 Abs. 1, lit. d.
+§ 61 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -3252,18 +3305,445 @@ Inhalt geändert
 
 GS 2023.048
 
+21.05.2024
+
+01.08.2024
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 23 Abs. 3
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 24 Abs. 2
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 28 Abs. 1bis
+
+eingefügt
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 28 Abs. 3bis
+
+eingefügt
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 28 Abs. 4
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 30
+
+Titel geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 35 Abs. 1bis
+
+eingefügt
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 35 Abs. 1ter
+
+eingefügt
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 35 Abs. 2
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 35 Abs. 3
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 35 Abs. 4
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 35 Abs. 5
+
+eingefügt
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 44 Abs. 3
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 45 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 45 Abs. 2
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 51 Abs. 4
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 53 Abs. 3
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 55a Abs. 2
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 55a Abs. 3
+
+aufgehoben
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 55a Abs. 4
+
+aufgehoben
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 58 Abs. 2
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 67 Abs. 1bis
+
+eingefügt
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+§ 67 Abs. 3
+
+geändert
+
+GS 2024.022
+
+21.05.2024
+
+01.08.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.022
+
+25.06.2024
+
+01.08.2024
+
+§ 48bis
+
+eingefügt
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48ter
+
+eingefügt
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48a Abs. 1
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48a Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48a Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48a Abs. 1, Bst. c.
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48a Abs. 2
+
+totalrevidiert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48a Abs. 2bis
+
+eingefügt
+
+GS 2024.034
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
 
 640.21
 
-35
+36
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+25.06.2024
+
+01.08.2024
+
+§ 48b Abs. 1
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48b Abs. 2
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48b Abs. 3
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48b Abs. 5
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48b Abs. 6
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 48b Abs. 7
+
+geändert
+
+GS 2024.034
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+37
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -3281,7 +3761,7 @@ Erstfassung
 
 GS 38.0147
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 18.06.2019
 
@@ -3300,6 +3780,16 @@ GS 2019.035
 geändert
 
 GS 2015.033
+
+§ 5 Abs. 1
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
 
 § 6 Abs. 1bis
 
@@ -3361,7 +3851,7 @@ aufgehoben
 
 GS 2020.071
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 19.05.2015
 
@@ -3371,7 +3861,7 @@ geändert
 
 GS 2015.033
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 22.06.2021
 
@@ -3440,6 +3930,16 @@ GS 2015.033
 geändert
 
 GS 2021.118
+
+§ 17 Abs. 1
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
 
 § 18 Abs. 1
 
@@ -3621,6 +4121,43 @@ geändert
 
 GS 2015.033
 
+§ 23 Abs. 3
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+38
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 24 Abs. 2
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
 § 25 Abs. 1
 
 19.05.2015
@@ -3651,23 +4188,6 @@ geändert
 
 GS 2021.058
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-36
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 26 Abs. 3
 
 22.06.2021
@@ -3677,6 +4197,56 @@ Publiziert mit
 geändert
 
 GS 2021.058
+
+§ 28 Abs. 1bis
+
+21.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.022
+
+§ 28 Abs. 3bis
+
+21.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.022
+
+§ 28 Abs. 4
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 29 Abs. 1
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 30
+
+21.05.2024
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.022
 
 § 30 Abs. 4
 
@@ -3737,6 +4307,66 @@ GS 2015.033
 eingefügt
 
 GS 2021.058
+
+§ 35 Abs. 1bis
+
+21.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.022
+
+§ 35 Abs. 1ter
+
+21.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.022
+
+§ 35 Abs. 2
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 35 Abs. 3
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 35 Abs. 4
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 35 Abs. 5
+
+21.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.022
 
 § 40 Abs. 2
 
@@ -3818,6 +4448,16 @@ geändert
 
 GS 2015.033
 
+§ 44 Abs. 3
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
 § 45 Abs. 1
 
 31.05.2016
@@ -3828,7 +4468,17 @@ geändert
 
 GS 2016.016
 
-§ 45 Abs. 1, lit. c.
+§ 45 Abs. 1, Bst. a.
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 45 Abs. 1, Bst. c.
 
 31.05.2016
 
@@ -3838,7 +4488,7 @@ geändert
 
 GS 2016.016
 
-§ 45 Abs. 1, lit. c.
+§ 45 Abs. 1, Bst. c.
 
 25.04.2017
 
@@ -3848,7 +4498,7 @@ geändert
 
 GS 2017.026
 
-§ 45 Abs. 1, lit. d.
+§ 45 Abs. 1, Bst. d.
 
 25.04.2017
 
@@ -3858,7 +4508,7 @@ eingefügt
 
 GS 2017.026
 
-§ 45 Abs. 1, lit. e.
+§ 45 Abs. 1, Bst. e.
 
 25.04.2017
 
@@ -3868,7 +4518,7 @@ eingefügt
 
 GS 2017.026
 
-§ 45 Abs. 1, lit. e.
+§ 45 Abs. 1, Bst. e.
 
 19.06.2018
 
@@ -3878,7 +4528,17 @@ aufgehoben
 
 GS 2018.045
 
-§ 47 Abs. 2, lit. a.
+§ 45 Abs. 2
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 47 Abs. 2, Bst. a.
 
 31.05.2016
 
@@ -3888,7 +4548,7 @@ geändert
 
 GS 2016.016
 
-§ 47 Abs. 2, lit. b.
+§ 47 Abs. 2, Bst. b.
 
 31.05.2016
 
@@ -3898,7 +4558,24 @@ geändert
 
 GS 2016.016
 
-§ 47 Abs. 2, lit. b.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+39
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 47 Abs. 2, Bst. b.
 
 19.06.2018
 
@@ -3908,7 +4585,7 @@ geändert
 
 GS 2018.045
 
-§ 47 Abs. 2, lit. b.
+§ 47 Abs. 2, Bst. b.
 
 15.09.2020
 
@@ -3918,7 +4595,7 @@ geändert
 
 GS 2020.071
 
-§ 47 Abs. 2, lit. d.
+§ 47 Abs. 2, Bst. d.
 
 31.05.2016
 
@@ -3948,6 +4625,26 @@ geändert
 
 GS 2021.118
 
+§ 48bis
+
+25.06.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.034
+
+§ 48ter
+
+25.06.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.034
+
 § 48a
 
 18.06.2019
@@ -3957,6 +4654,66 @@ GS 2021.118
 eingefügt
 
 GS 2019.035
+
+§ 48a Abs. 1
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48a Abs. 1, Bst. a.
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48a Abs. 1, Bst. b.
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48a Abs. 1, Bst. c.
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48a Abs. 2
+
+25.06.2024
+
+01.08.2024
+
+totalrevidiert
+
+GS 2024.034
+
+§ 48a Abs. 2bis
+
+25.06.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.034
 
 § 48b
 
@@ -3977,6 +4734,66 @@ GS 2019.035
 geändert
 
 GS 2021.118
+
+§ 48b Abs. 1
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48b Abs. 2
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48b Abs. 3
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48b Abs. 5
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48b Abs. 6
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 48b Abs. 7
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
 
 § 48c
 
@@ -4038,7 +4855,7 @@ aufgehoben
 
 GS 2019.035
 
-§ 49 Abs. 1, lit. a.
+§ 49 Abs. 1, Bst. a.
 
 31.05.2016
 
@@ -4048,7 +4865,7 @@ geändert
 
 GS 2016.016
 
-§ 49 Abs. 1, lit. a.
+§ 49 Abs. 1, Bst. a.
 
 25.04.2017
 
@@ -4058,7 +4875,7 @@ geändert
 
 GS 2017.026
 
-§ 49 Abs. 1, lit. a.
+§ 49 Abs. 1, Bst. a.
 
 19.06.2018
 
@@ -4078,24 +4895,7 @@ aufgehoben
 
 GS 2019.035
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-37
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 51 Abs. 1, lit. b.
+§ 51 Abs. 1, Bst. b.
 
 31.05.2016
 
@@ -4105,7 +4905,7 @@ geändert
 
 GS 2016.016
 
-§ 51 Abs. 1, lit. b.
+§ 51 Abs. 1, Bst. b.
 
 25.04.2017
 
@@ -4115,7 +4915,7 @@ geändert
 
 GS 2017.026
 
-§ 51 Abs. 1, lit. b.
+§ 51 Abs. 1, Bst. b.
 
 19.06.2018
 
@@ -4125,7 +4925,7 @@ geändert
 
 GS 2018.045
 
-§ 51 Abs. 2, lit. b.
+§ 51 Abs. 2, Bst. b.
 
 31.05.2016
 
@@ -4135,7 +4935,7 @@ geändert
 
 GS 2016.016
 
-§ 51 Abs. 2, lit. b.
+§ 51 Abs. 2, Bst. b.
 
 25.04.2017
 
@@ -4145,7 +4945,7 @@ geändert
 
 GS 2017.026
 
-§ 51 Abs. 2, lit. b.
+§ 51 Abs. 2, Bst. b.
 
 19.06.2018
 
@@ -4185,6 +4985,23 @@ geändert
 
 GS 2015.015
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+40
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 51 Abs. 4
 
 18.06.2019
@@ -4194,6 +5011,16 @@ GS 2015.015
 geändert
 
 GS 2019.035
+
+§ 51 Abs. 4
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
 
 § 51 Abs. 5
 
@@ -4225,7 +5052,7 @@ Titel geändert
 
 GS 2019.035
 
-§ 53 Abs. 1, lit. b.
+§ 53 Abs. 1, Bst. b.
 
 31.05.2016
 
@@ -4235,7 +5062,7 @@ geändert
 
 GS 2016.016
 
-§ 53 Abs. 1, lit. b.
+§ 53 Abs. 1, Bst. b.
 
 25.04.2017
 
@@ -4245,7 +5072,7 @@ geändert
 
 GS 2017.026
 
-§ 53 Abs. 1, lit. b.
+§ 53 Abs. 1, Bst. b.
 
 19.06.2018
 
@@ -4255,7 +5082,7 @@ geändert
 
 GS 2018.045
 
-§ 53 Abs. 2, lit. b.
+§ 53 Abs. 2, Bst. b.
 
 31.05.2016
 
@@ -4265,7 +5092,7 @@ geändert
 
 GS 2016.016
 
-§ 53 Abs. 2, lit. b.
+§ 53 Abs. 2, Bst. b.
 
 25.04.2017
 
@@ -4275,7 +5102,7 @@ geändert
 
 GS 2017.026
 
-§ 53 Abs. 2, lit. b.
+§ 53 Abs. 2, Bst. b.
 
 19.06.2018
 
@@ -4304,6 +5131,16 @@ GS 2017.026
 geändert
 
 GS 2015.015
+
+§ 53 Abs. 3
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
 
 § 53 Abs. 4
 
@@ -4375,6 +5212,36 @@ geändert
 
 GS 2021.118
 
+§ 55a Abs. 2
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 55a Abs. 3
+
+21.05.2024
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.022
+
+§ 55a Abs. 4
+
+21.05.2024
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.022
+
 § 56
 
 18.06.2019
@@ -4414,6 +5281,16 @@ GS 2019.035
 Titel geändert
 
 GS 2019.035
+
+§ 58 Abs. 2
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
 
 § 59 Abs. 1
 
@@ -4485,7 +5362,7 @@ geändert
 
 GS 2015.015
 
-§ 61 Abs. 1, lit. a.
+§ 61 Abs. 1, Bst. a.
 
 10.03.2015
 
@@ -4495,7 +5372,7 @@ geändert
 
 GS 2015.015
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 10.03.2015
 
@@ -4504,6 +5381,36 @@ GS 2015.015
 geändert
 
 GS 2015.015
+
+§ 61 Abs. 1, Bst. b.
+
+20.06.2023
+
+01.08.2023
+
+geändert
+
+GS 2023.048
+
+§ 61 Abs. 1, Bst. b., 1.
+
+10.03.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.015
+
+§ 61 Abs. 1, Bst. b., 1.
+
+20.06.2023
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.048
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4511,10 +5418,10 @@ GS 38.0147
 
 640.21
 
-38
+41
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4522,17 +5429,7 @@ Wirkung
 
 Publiziert mit
 
-§ 61 Abs. 1, lit. b.
-
-20.06.2023
-
-01.08.2023
-
-geändert
-
-GS 2023.048
-
-§ 61 Abs. 1, lit. b., 1.
+§ 61 Abs. 1, Bst. b., 2.
 
 10.03.2015
 
@@ -4542,7 +5439,7 @@ eingefügt
 
 GS 2015.015
 
-§ 61 Abs. 1, lit. b., 1.
+§ 61 Abs. 1, Bst. b., 2.
 
 20.06.2023
 
@@ -4552,7 +5449,7 @@ aufgehoben
 
 GS 2023.048
 
-§ 61 Abs. 1, lit. b., 2.
+§ 61 Abs. 1, Bst. b., 3.
 
 10.03.2015
 
@@ -4562,7 +5459,7 @@ eingefügt
 
 GS 2015.015
 
-§ 61 Abs. 1, lit. b., 2.
+§ 61 Abs. 1, Bst. b., 3.
 
 20.06.2023
 
@@ -4572,27 +5469,7 @@ aufgehoben
 
 GS 2023.048
 
-§ 61 Abs. 1, lit. b., 3.
-
-10.03.2015
-
-01.08.2015
-
-eingefügt
-
-GS 2015.015
-
-§ 61 Abs. 1, lit. b., 3.
-
-20.06.2023
-
-01.08.2023
-
-aufgehoben
-
-GS 2023.048
-
-§ 61 Abs. 1, lit. c.
+§ 61 Abs. 1, Bst. c.
 
 10.03.2015
 
@@ -4602,7 +5479,7 @@ aufgehoben
 
 GS 2015.015
 
-§ 61 Abs. 1, lit. d.
+§ 61 Abs. 1, Bst. d.
 
 20.06.2023
 
@@ -4632,7 +5509,7 @@ geändert
 
 GS 2015.015
 
-§ 62 Abs. 1, lit. a.
+§ 62 Abs. 1, Bst. a.
 
 10.03.2015
 
@@ -4642,7 +5519,7 @@ aufgehoben
 
 GS 2015.015
 
-§ 62 Abs. 1, lit. b.
+§ 62 Abs. 1, Bst. b.
 
 10.03.2015
 
@@ -4652,7 +5529,7 @@ aufgehoben
 
 GS 2015.015
 
-§ 62 Abs. 1, lit. c.
+§ 62 Abs. 1, Bst. c.
 
 10.03.2015
 
@@ -4722,6 +5599,16 @@ geändert
 
 wg. GS 2014.063
 
+§ 67 Abs. 1bis
+
+21.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.022
+
 § 67 Abs. 3
 
 14.12.2021
@@ -4732,7 +5619,17 @@ geändert
 
 GS 2021.118
 
-§ 67 Abs. 3, lit. h.
+§ 67 Abs. 3
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 67 Abs. 3, Bst. h.
 
 18.06.2019
 
@@ -4742,7 +5639,7 @@ aufgehoben
 
 GS 2019.035
 
-§ 70 Abs. 1, lit. b.
+§ 70 Abs. 1, Bst. b.
 
 19.06.2018
 
@@ -4752,7 +5649,7 @@ geändert
 
 GS 2018.045
 
-§ 70 Abs. 1, lit. d.
+§ 70 Abs. 1, Bst. d.
 
 10.03.2015
 
@@ -4762,7 +5659,7 @@ geändert
 
 GS 2015.015
 
-§ 70 Abs. 1, lit. e.
+§ 70 Abs. 1, Bst. e.
 
 19.05.2015
 
@@ -4842,7 +5739,7 @@ geändert
 
 GS 2017.026
 
-§ 70 Abs. 2, lit. a.
+§ 70 Abs. 2, Bst. a.
 
 31.05.2016
 
@@ -4852,7 +5749,7 @@ geändert
 
 GS 2016.016
 
-§ 70 Abs. 2, lit. c.
+§ 70 Abs. 2, Bst. c.
 
 10.03.2015
 
@@ -4862,7 +5759,7 @@ geändert
 
 GS 2015.015
 
-§ 70 Abs. 2, lit. c.
+§ 70 Abs. 2, Bst. c.
 
 25.04.2017
 
@@ -4922,6 +5819,16 @@ Inhalt geändert
 
 GS 2022.070
 
+Anhang 1
+
+21.05.2024
+
+01.08.2024
+
+Inhalt geändert
+
+GS 2024.022
+
 Anhang 2
 
 04.06.2019
@@ -4938,10 +5845,10 @@ GS 38.0147
 
 640.21
 
-39
+42
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5021,7 +5928,6 @@ P = Bewertung mit Prädikaten
 N = Bewertung mit Noten
 
 P
-P
 N
 N
 N
@@ -5030,7 +5936,6 @@ N
 P
 P
 
-P
 P
 N
 N
@@ -5047,6 +5952,11 @@ P
 P
 P
 P
+
+P
+P
+P
+P
 P
 
 P
@@ -5054,16 +5964,7 @@ P
 P
 P
 P
-P
 
-P
-P
-P
-P
-P
-P
-
-P
 P
 P
 P
@@ -5083,7 +5984,6 @@ Bildnerisches Gestalten
 Natur, Mensch, Gesellschaft
 
 x
-x
 x P
 x P
 x P
@@ -5091,7 +5991,6 @@ x P
 
 Englisch
 
-x P
 x P
 x N
 x N
@@ -5126,7 +6025,6 @@ Schulstufe
 
 x = promotionsrelevant
 
-P
 P
 P
 P
