@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.4"
 title: "Prüfungsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2023-08-01"
-source: "https://zh.odat.ch/cc/413.252.4-121.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/413.252.4-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23473"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -211,7 +211,9 @@ Das Fachmaturitätszeugnis umfasst:
 
 ###### § 27[^3] Voraussetzung zur Erlangung der Fachmaturität im Berufsfeld Pädagogik
 
-Zur Erlangung der Fachmaturität im Berufsfeld Pädagogik müssen zusätzlich zu den Voraussetzungen gemäss § 18 Abs. 1 die Voraussetzungen in den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 25. Oktober 2018 der EDK unter Vorbehalt der nachfolgenden Bestimmungen erfüllt sein.
+<sup>1</sup> Zur Erlangung der Fachmaturität im Berufsfeld Pädagogik müssen zusätzlich zu den Voraussetzungen gemäss § 18 Abs. 1 die Voraussetzungen in den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 25. Oktober 2018 der EDK unter Vorbehalt der nachfolgenden Bestimmungen erfüllt sein.
+
+<sup>2</sup> Die Erlangung der Fachmaturität im Berufsfeld Pädagogik setzt den Nachweis eines Praktikums von mindestens sechs Wochen Dauer auf Kindergarten- oder Primarstufe voraus. Das Praktikum ist in der Regel an einer öffentlichen Schule zu absolvieren.[^10]
 
 ###### § 27a[^3] Dauer des Lehrgangs
 
@@ -259,8 +261,9 @@ Die Fachlehrpersonen legen im Einvernehmen mit der Schulleitung die Hilfsmittel 
 
 *Prüfungsfächer, -teile und -dauer*
 
-| § 27 i.<sup>[^7]</sup> Prüfungsfach | Unterrichtsfach | Prüfungsteile und Dauer |
+| § 27 i.<sup>[^7]</sup> |  |  |
 |---|---|---|
+| Prüfungsfach | Unterrichtsfach | Prüfungsteile und Dauer |
 | Deutsch | Deutsch | 1. 180 Minuten schriftlich 2. 15 Minuten mündlich |
 | Fremdsprachen | Französisch | 1. 120 Minuten schriftlich 2. 15 Minuten mündlich |
 | Englisch | 1. 120 Minuten schriftlich 2. 15 Minuten mündlich |  |
@@ -307,7 +310,7 @@ Der Entscheid über das Bestehen der Prüfung wird auf Antrag der Rektorin oder 
 
 ###### § 28 Rekurs
 
-Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^10].
+Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^11].
 
 # D. Schlussbestimmung[^2]
 
@@ -334,6 +337,7 @@ Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2023/2024 
 [^7]: Fassung gemäss Beschluss des Bildungsrates vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
 [^8]: Eingefügt durch Beschluss des Bildungsrates vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
 [^9]: Aufgehoben durch Beschluss des Bildungsrates vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
-[^10]: LS 413.21.
-[^11]: Fassung gemäss Beschluss des Bildungsrates vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
-[^12]: Erlasssammlung EDK, Ziff. 4.2.1.2.2.
+[^10]: Eingefügt durch Beschluss des Bildungsrates vom 6. März 2023 (OS 78, 151; ABl 2023-03-10). In Kraft seit 1. August 2024.
+[^11]: LS 413.21.
+[^12]: Fassung gemäss Beschluss des Bildungsrates vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
+[^13]: Erlasssammlung EDK, Ziff. 4.2.1.2.2.
