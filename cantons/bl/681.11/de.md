@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237616/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Berufsbildung
-Vom 17. März 2009 (Stand 1. Januar 2023)
+Vom 17. März 2009 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Bildungsgesetz vom 6. Juni 20022),
@@ -40,12 +40,11 @@ die Beziehungen zu den Berufsfachschulen von privatrechtlichen Organisationen mi
 Bundesgesetz über die Berufsbildung oder in speziellen Verträgen geregelt sind;
 *
 d.
-die Angebote, die auf die berufliche Grundbildung vorbereiten (Brückenangebote) und die nachhaltige Integration in die berufliche Grundbildung
-unterstützen (Berufsintegration);
+die Angebote, die auf die berufliche Grundbildung vorbereiten (Integrationsangebot zur Vorbereitung auf die Sekundarstufe II, Brückenangebote)
+und die nachhaltige Integration in die berufliche Grundbildung unterstützen (Berufsintegration);
 e.
 die Massnahmen für die Fort- und Weiterbildung in der Berufsbildung;
-f.
-die Qualifizierung von Gelernten, Angelernten und Ungelernten (Nachholbildung);
+f. * …
 g.
 die Aufgaben der Berufs- und Studienberatung.
 1)
@@ -64,9 +63,9 @@ SR 412.103.1
 
 GS 36.1022
 
-2
-
 681.11
+
+2
 
 Für die Berufsfachschulen von privatrechtlichen Trägerschaften sind die mit
 dem Kanton abgeschlossenen Verträge massgebend.
@@ -79,11 +78,32 @@ Der Kanton arbeitet in der Berufsbildung mit den Organisationen der Arbeitswelt 
 2
 Die Bildungs-, Kultur- und Sportdirektion und ihre Dienststellen sowie der Bildungsrat hören die Organisationen der Arbeitswelt vor wichtigen Entscheiden
 im Berufsbildungswesen des Kantons an.
-§ 3
-Lernortübergreifende Qualitätssicherung und -entwicklung
+§ 3*
+
+…
+
+1a Integrationsangebot zur Vorbereitung auf die Sekundarstufe II
+(IAV Sek II) *
+§ 3bis *
+Angebot
 1
-Die Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) entwickelt unter Einbezug von Vertretungen der Berufsfachschulen und der Organisationen der Arbeitswelt ein Konzept für die lernortübergreifende Qualitätssicherung und Qualitätsentwicklung
-für die berufliche Grundbildung und sorgt für dessen Umsetzung. *
+Das Angebot des IAV Sek II umfasst:
+a.
+Deutsch zum Erwerb eines Sprachstandes A2 GER (Gemeinsamer europäischer Referenzrahmen für Sprachen);
+b.
+Gesellschaftskunde zur kulturellen und sozialen Integration;
+c.
+Grundlagen der Mathematik;
+d.
+Sport;
+e.
+Klassenstunde;
+f.
+betreute Hausaufgaben.
+2
+Das Angebot des IAV Sek II wird als regulärer Kurs und als Kurs für Jugendliche mit Analphabetismus geführt.
+3
+Die Kurse werden nach dem individuellen Bedarf der Jugendlichen organisiert.
 
 1bis Ausbildung in Brückenangeboten *
 § 3a *
@@ -96,7 +116,14 @@ b.
 das kombinierte Profil mit einem Praxisanteil,
 c.
 das integrative Profil für späteingewanderte fremdsprachige Jugendliche.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+3
+
+681.11
+
 Als Arbeitsbereiche umfassen alle Angebotsprofile:
 a.
 die Realisierung des Berufsanschlusses,
@@ -109,14 +136,7 @@ das Praxislernen.
 3
 Die Arbeitsbereiche werden nach dem individuellen Bedarf der Jugendlichen
 organisiert.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-3
-
-681.11
+2
 
 1ter Berufsintegration *
 § 3b *
@@ -158,12 +178,6 @@ Berufsintegration getroffen wurden;
 e.
 schulische, arbeitsplatzbezogene, persönliche und soziale Umstände, die
 den Ausbildungserfolg beeinträchtigen oder den Anschluss an eine Ausbildung auf Sekundarstufe II verhindern.
-2
-Daten zu persönlichen und sozialen Umständen werden nur im Einverständnis mit der betroffenen Person erfasst.
-3
-Daten werden nur im Interesse und mit Einverständnis der betroffenen Person an externe Institutionen und amtliche Stellen weitergegeben. Daten von
-Minderjährigen werden nur mit Einverständnis der Erziehungsberechtigten weitergegeben.
-
 6) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
@@ -174,13 +188,21 @@ GS 36.1022
 
 681.11
 
+Daten zu persönlichen und sozialen Umständen werden nur im Einverständnis mit der betroffenen Person erfasst.
+3
+Daten werden nur im Interesse und mit Einverständnis der betroffenen Person an externe Institutionen und amtliche Stellen weitergegeben. Daten von
+Minderjährigen werden nur mit Einverständnis der Erziehungsberechtigten weitergegeben.
+2
+
 2 Ausbildung in Betrieben und Überbetrieblichen Kursen
 2.1 Lehrvertrag
 § 4
 Betriebliche Voraussetzungen
 1
 Betriebe, welche eine berufliche Grundbildung anbieten, erhalten von der
-Hauptabteilung Berufsbildung der Dienststelle BMH die dafür notwendige Bildungsbewilligung, wenn die bundesrechtlichen Voraussetzungen erfüllt sind. *
+Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und
+Hochschulen (Dienststelle BMH) die dafür notwendige Bildungsbewilligung,
+wenn die bundesrechtlichen Voraussetzungen erfüllt sind. *
 2
 Mehrere Betriebe können sich zu einem Lehrbetriebsverbund zusammenschliessen.
 3
@@ -206,17 +228,6 @@ erforderlichen Lehrvertragsdaten. Dazu gehören: *
 a.
 die Stammdaten der Lernenden und, sofern sie noch nicht volljährig sind,
 von deren Erziehungsberechtigten;
-b.
-die Angaben zum Lehrbetrieb;
-c.
-die Angaben der verantwortlichen Berufsbildnerin oder des verantwortlichen Berufsbildners;
-d.
-die Lehrvertragsart;
-e.
-die Berufsbezeichnung;
-f.
-die Bildungsdauer.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -224,6 +235,19 @@ GS 36.1022
 5
 
 681.11
+
+b.
+c.
+
+die Angaben zum Lehrbetrieb;
+die Angaben der verantwortlichen Berufsbildnerin oder des verantwortlichen Berufsbildners;
+die Lehrvertragsart;
+die Berufsbezeichnung;
+die Bildungsdauer.
+
+d.
+e.
+f.
 
 § 6
 Beginn der beruflichen Grundbildung
@@ -255,13 +279,7 @@ Duale berufsvorbereitende Angebote
 1
 Für duale Angebote, die auf die berufliche Grundbildung vorbereiten, gelten
 die Bestimmungen zum Lehrvertrag sinngemäss.
-2.2 Betriebliche Ausbildung der Wirtschaftsmittelschule *
-§ 10a * Praktikumsvertrag der Wirtschaftsmittelschule
-1
-In der Wirtschaftsmittelschule nach dem Modell 3+1 schliesst an die 3 schulischen Ausbildungsjahre ein 1-jähriges Betriebspraktikum an.
-2
-Die Verantwortung für die Qualität des Praktikums gegenüber der Bildungs-,
-Kultur- und Sportdirektion liegt bei den Anbietern der Wirtschaftsmittelschule.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -270,13 +288,18 @@ GS 36.1022
 
 681.11
 
+2.2 Betriebliche Ausbildung der Wirtschaftsmittelschule *
+§ 10a * Praktikumsvertrag der Wirtschaftsmittelschule
+1
+In der Wirtschaftsmittelschule nach dem Modell 3+1 schliesst an die 3 schulischen Ausbildungsjahre ein 1-jähriges Betriebspraktikum an.
+2
+Die Verantwortung für die Qualität des Praktikums gegenüber der Hauptabteilung Berufsbildung der Dienststelle BMH liegt bei den Anbietern der
+Wirtschaftsmittelschule. *
+3
 Der Anbieter der Wirtschaftsmittelschule schliesst mit dem Anbieter des Praktikums einen Vertrag ab, in dem sich dieser zur vorschriftsgemässen Vermittlung von Bildung in beruflicher Praxis und allfälligen Lohnzahlungen verpflichtet.
 4
-Der Anbieter des Praktikums schliesst vor Beginn des Praktikumsverhältnisses mit der lernenden Person der Wirtschaftsmittelschule einen Praktikumsvertrag ab. Dieser bedarf der Genehmigung durch die Bildungs-, Kultur- und
-Sportdirektion, sofern die Aufsicht über das Praktikum nicht privatrechtlichen
-Organisationen mit einem Bildungsauftrag des Kantons übertragen wurde.
-3
-
+Der Anbieter des Praktikums schliesst vor Beginn des Praktikumsverhältnisses mit der lernenden Person der Wirtschaftsmittelschule einen Praktikumsvertrag ab. Dieser bedarf der Genehmigung durch die Hauptabteilung Berufsbildung der Dienststelle BMH, sofern die Aufsicht über das Praktikum nicht privatrechtlichen Organisationen mit einem Bildungsauftrag des Kantons übertragen
+wurde. *
 § 10b *
 
 Beurteilung und Qualifikationsverfahren der betrieblichen Ausbildung der Wirtschaftsmittelschule
@@ -301,15 +324,6 @@ c.
 beim Fehlen einer Organisation der Arbeitswelt selber überbetriebliche
 Kurse durchführt oder Dritte damit beauftragt;
 d. * Kostenbeiträge an überbetriebliche Kurse leistet.
-§ 12
-Beiträge des Kantons
-1
-Der Kanton leistet Beiträge:
-a. * an die Kosten von überbetrieblichen Kursen durch um 100 % erhöhte
-Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung7) definierten Ansätzen.
-b. * …
-
-7) SGS 681.22
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -319,6 +333,16 @@ GS 36.1022
 
 681.11
 
+§ 12
+Beiträge des Kantons
+1
+Der Kanton leistet Beiträge:
+a. * an die Kosten von überbetrieblichen Kursen durch um 100 % erhöhte
+Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung7) definierten Ansätzen.
+*
+b.
+…
+2
 Der Kanton kann zudem Beiträge leisten:
 a. * an die Kosten für die Erstellung, den Erwerb und den Umbau von Kurszentren: maximal 20 % der anrechenbaren Aufwendungen gemäss Verordnung des WBF über die Bauinvestitions- und Baunutzungsbeiträge für
 Hochschulbauten vom 23. November 20168) in der jeweils geltenden Version;
@@ -327,8 +351,6 @@ für die Überbetrieblichen Kurse: maximal 40 % der durch schriftliche Abrechnun
 c. * an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung dienen: maximal 40 % der schriftlich belegten Kosten.
 3
 Anträge betreffend Kostenbeiträge nach Abs. 2 sind vorgängig an die Hauptabteilung Berufsbildung der Dienststelle BMH zu richten. *
-2
-
 2.4 Beurteilung und Qualifikationsverfahren
 § 13
 Begleitung und Beurteilung
@@ -347,17 +369,8 @@ Eine Standortbestimmung findet ausserdem statt, wenn:
 a.
 ein Betrieb erstmals oder unter veränderten Bedingungen eine berufliche
 Grundbildung anbietet;
-b.
-eine Lehrvertragspartei, die Schulleitung der Berufsfachschule oder die
-Kommission für Qualifikationsverfahren der beruflichen Grundbildung
-(Prüfungskommission) beim Amt für Berufsbildung und Berufsberatung
-eine solche beantragt.
-3
-Die Standortbestimmungen sind für die Lehrvertragsparteien kostenlos.
-4
-Die Festlegung der Form und des Umfangs sowie die Organisation und die
-Durchführung der Standortbestimmung obliegen der Hauptabteilung Berufsbildung der Dienststelle BMH. *
 
+7) SGS 681.22
 8) SR 414.201.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -367,7 +380,17 @@ GS 36.1022
 681.11
 
 8
+b.
 
+eine Lehrvertragspartei, die Schulleitung der Berufsfachschule oder die
+Kommission für Qualifikationsverfahren der beruflichen Grundbildung
+(Prüfungskommission) beim Amt für Berufsbildung und Berufsberatung
+eine solche beantragt.
+3
+Die Standortbestimmungen sind für die Lehrvertragsparteien kostenlos.
+4
+Die Festlegung der Form und des Umfangs sowie die Organisation und die
+Durchführung der Standortbestimmung obliegen der Hauptabteilung Berufsbildung der Dienststelle BMH. *
 § 15
 Übertragung von Qualifikationsverfahren
 1
@@ -397,11 +420,9 @@ Die Hauptabteilung Berufsbildung der Dienststelle BMH kann Dritte mit der
 Durchführung von Ausbildungskursen für Berufsbildnerinnen und Berufsbildner
 beauftragen. *
 4
-Das Amt für Berufsbildung und Berufsberatung kann ausserdem branchenund berufsbezogene Fortbildungskurse für Berufsbildnerinnen und Berufsbildner für obligatorisch erklären.
-5
-Die nach Abzug der Beiträge der Kursteilnehmenden und der Organisationen
-der Arbeitswelt verbleibenden Kosten für diese Kurse übernimmt der Kanton.
-Vorbehalten bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind.
+Die Hauptabteilung Berufsbildung der Dienststelle BMH kann ausserdem
+branchen- und berufsbezogene Fortbildungskurse für Berufsbildnerinnen und
+Berufsbildner für obligatorisch erklären. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -410,6 +431,11 @@ GS 36.1022
 9
 
 681.11
+
+Die nach Abzug der Beiträge der Kursteilnehmenden und der Organisationen
+der Arbeitswelt verbleibenden Kosten für diese Kurse übernimmt der Kanton.
+Vorbehalten bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind.
+5
 
 3 Ausbildung an den Berufsfachschulen
 3.1 Allgemeines
@@ -444,13 +470,6 @@ die Termine der Standortbestimmungen, der Teil- und der Lehrabschlussprüfungen.
 3
 Die Termine werden mindestens 18 Monate vor Beginn des Schuljahres allen
 Schulbeteiligten mitgeteilt und in den Medien veröffentlicht.
-§ 20
-Schulfreie Tage
-1
-Neben den öffentlichen Ruhetagen sind der 2. Januar sowie der 24. Dezember schulfrei.
-2
-An den Nachmittagen vor öffentlichen Ruhetagen wird in der Regel gemäss
-Stundenplan unterrichtet.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -459,39 +478,37 @@ GS 36.1022
 
 10
 
-Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Berufsfachschulen des Kantons für schulfrei erklären.
+§ 20
+Schulfreie Tage
+1
+Neben den öffentlichen Ruhetagen sind der 2. Januar sowie der 24. Dezember schulfrei.
+2
+An den Nachmittagen vor öffentlichen Ruhetagen wird in der Regel gemäss
+Stundenplan unterrichtet.
 3
-
+Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Berufsfachschulen des Kantons für schulfrei erklären.
 § 21
 Schuleinstellungen
 1
 Für die Bewilligung von Schuleinstellungen an einzelnen Tagen sind zuständig:
-a.
-der Schulrat bei Anlässen im Einzugsgebiet der Schule;
+a. * die Schulleitung bei Anlässen im Einzugsgebiet der Schule;
 b.
 die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und
 überkantonaler Bedeutung;
 c.
 der kantonale Krisenstab in Katastrophensituationen.
+2
+Die Schulleitung meldet der Hauptabteilung Berufs- und Mittelschulen der
+Dienststelle BMH beabsichtigte Schuleinstellungen bei Anlässen im Einzugsgebiet der Schule. *
 § 21a *
 
-Schuleinstellungen für die Umsetzung der Bildungsharmonisierung
-1
-Für die Umsetzung der Bildungsharmonisierung stehen den Schulen bis und
-mit Schuljahr 2016/17 Schuleinstellungen von maximal 4 Unterrichtshalbtagen
-pro Schuljahr zur Verfügung.
-2
-Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprache mit der Schulleitungskonferenz in zeitlicher und inhaltlicher Hinsicht
-festlegen.
-3
-Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
-festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung zuständig.
+…
+
 § 22 *
 Schulort
 1
 Die Lernenden besuchen während ihrer Lehrzeit bzw. Schulzeit die ihnen
-durch das Amt für Berufsbildung und Berufsberatung zugewiesene inner- oder
-ausserkantonale Berufsfachschule, sofern die Zuweisung nicht privatrechtlichen Organisationen mit einem Bildungsauftrag des Kantons übertragen wurde.
+durch die Hauptabteilung Berufsbildung der Dienststelle BMH zugewiesene inner- oder ausserkantonale Berufsfachschule, sofern die Zuweisung nicht privatrechtlichen Organisationen mit einem Bildungsauftrag des Kantons übertragen wurde. *
 § 23 *
 
 …
@@ -537,7 +554,14 @@ Stützkurse und Freikurse: 12;
 d. * Brückenangebote:
 1. * schulisches Profil: 14;
 2. * kombiniertes Profil: 14;
-3. * integratives Profil: 14.
+3. * integratives Profil: 14;
+*
+e.
+Integrationsangebot zur Vorbereitung auf die Sekundarstufe II:
+1.
+regulärer Kurs: 14;
+2.
+Kurs für Jugendliche mit Analphabetismus: 8.
 3
 Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH auf Antrag der Schulleitung. *
 4
@@ -550,22 +574,12 @@ Inhalt
 Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen
 und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
 2
-Das Schulprogramm enthält insbesondere:
-a.
-das pädagogische Konzept der Schule;
-b.
-die Organisation der Schule;
-c.
-die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
-Erziehungsberechtigten, den Lehrbetrieben, den Verantwortlichen der
-Überbetrieblichen Kurse, den Behörden und anderen Schulen;
-d.
-die Form der Mitsprache der Lernenden;
-e.
-die Massnahmen bezüglich Prävention und Gesundheitsförderung;
-f.
-die Integration der ausländischen sowie der fremdsprachigen Lernenden;
+Das Schulprogramm gibt neben den in den §§ 59, 60d und 82h des Bildungsgesetzes vom 6. Juni 200210) vorgesehenen Bereichen insbesondere Auskunft
+über: *
+a. * …
+b. * …
 9) Zahl = Richtzahl
+10) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -575,56 +589,64 @@ GS 36.1022
 
 681.11
 
-g.
-h.
-i.
-j.
-k. *
+c. *
 
-die Bereiche und die Durchführung der internen Evaluation;
+die Form der Zusammenarbeit innerhalb der Schule sowie mit den Erziehungsberechtigten, den Lehrbetrieben, den Verantwortlichen der Überbetrieblichen Kurse, mit den Behörden und anderen Schulen;
+…
+die Massnahmen bezüglich Prävention und Gesundheitsförderung;
+die Integration der ausländischen sowie der fremdsprachigen Lernenden;
+die Bereiche der internen Evaluation;
 die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
 das Vorgehen in Konfliktfällen;
-den Einsatz der finanziellen Mittel;
+…
 die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
 und der Gleichstellung der Geschlechter;
-das Medienkonzept;
-die Betreuung von Lernenden, deren berufliche Laufbahn gefährdet ist.
+das Medien-/ICT-Konzept;
+die Betreuung von Lernenden, deren berufliche Laufbahn gefährdet ist;
+die Klärung der Rollen, Kompetenzen und Zuständigkeiten in der Schule.
 
+d. *
+e.
+f.
+g. *
+h.
+i.
+j. *
+k. *
 l. *
 m. *
+n. *
 
-3.4 Interne Evaluation
-§ 27
-Zielsetzung
+3.3a Schulpool *
+§ 26a * Zweck
 1
-Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
-§ 28
-Inhalt
+Der Schulpool dient der Ressourcierung von kantonalen und schuleigenen
+Spezialfunktionen und -aufgaben, die von Lehrpersonen im erweiterten Berufsauftrag erbracht werden oder von Dritten übernommen werden.
+§ 26b * Umfang
 1
-Die interne Evaluation nimmt insbesondere Bezug auf:
+Der Schulpool der Berufsfachschulen wird durch die Trägerschaft wie folgt
+ressourciert:
 a.
-die Überprüfung des Schulprogramms und dessen Realisierung;
+Sockel für Vollzeitschulen CHF 5000.– und pro Klasse CHF 1'650.–;
 b.
-den Unterricht der Lehrerinnen und Lehrer;
+Sockel für duale Berufsfachschulen CHF 5000.– und pro Klasse
+CHF 1'150.–;
 c.
-die im Unterricht erzielten Schulleistungen der Lernenden;
+Gesundheitsförderung: Sockel CHF 2'000.– und pro Klasse CHF 300.–;
 d.
-die Arbeit der Schulleitung;
-e.
-die Integration der Genderthematik als Querschnittsaufgabe.
-§ 29
-Durchführung
-1
-Die Lernenden, Erziehungsberechtigten, Behörden, Organisationen der
-Arbeitswelt, Lehrbetriebe, das nicht unterrichtende Schulpersonal und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
-2
-Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
-3
-Das System der internen Evaluation wird im Rahmen des Schulprogramms
-durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
-4
-Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
-Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+Gesamtstundenplanlegung:
+1.
+für 1–9 Klassen 1 Lektion;
+2.
+für 10–29 Klassen 2 Lektionen;
+3.
+für 30–49 Klassen 3 Lektionen;
+4.
+für 50–69 Klassen 4 Lektionen;
+5.
+für 70–89 Klassen 5 Lektionen;
+6.
+für 90 und mehr Klassen 6 Lektionen;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -634,51 +656,165 @@ GS 36.1022
 
 681.11
 
-3.5 Externe Evaluation
-§ 30
-Zielsetzung
-1
-Die externe Evaluation ergänzt die interne Evaluation und wird auf diese abgestimmt.
-2
-Die externe Evaluation bezweckt insbesondere:
-a.
-die Überprüfung und Bewertung des Verfahrens der internen Evaluation;
-b.
-die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
-c.
-die Vermittlung von Steuerungswissen für die Weiterentwicklung der
-Schule;
-d.
-die Beschaffung von Steuerungswissen für die Weiterentwicklung des
-kantonalen Bildungssystems.
-§ 31
-Inhalt
-1
-Die externe Evaluation nimmt insbesondere Bezug auf:
-a.
-die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
-b.
-die Unterrichtsqualität;
-c.
-die im Unterricht erreichten Schulleistungen der Lernenden;
-d.
-die stufenspezifischen Aspekte der Ausbildung der Lernenden;
 e.
-die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
-f.
-die Verwendung der finanziellen Mittel;
-g.
-die Integration der Genderthematik als Querschnittsaufgabe.
-§ 32
-Durchführung
-1
-Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
+
+Beauftragte oder Beauftragter Berufswegbereitung (BWB): Sockel 1 Lektion, sofern die Schule im dualen Bereich tätig ist, sowie:
+1.
+1 Lektion ab 500 Lernenden;
+2.
+2 Lektionen ab 1'000 Lernenden;
+3.
+3 Lektionen ab 1'500 Lernenden;
+4.
+4 Lektionen ab 2'000 Lernenden.
 2
-Die Hauptabteilung Berufsbildung der Dienststelle BMH erteilt den Auftrag an
-die mit der externen Evaluation beauftragte Organisation. *
+Bis und mit Schuljahr 2027/28 stehen den Berufsfachschulen für den
+pädagogischen ICT-Support (PICTS) folgende maximalen Vergütungen zur
+Verfügung:
+a.
+PICTS-Initialisierung: 1/12 Lektion pro Klasse für Vollzeitschulen bzw.
+1/30 Lektion pro Klasse für duale Berufsfachschulen;
+b.
+PICTS-Beratung: ¼ Lektion pro Klasse für Vollzeitschulen bzw. 1/10 Lektion pro Klasse für duale Berufsfachschulen;
+c.
+PICTS-Multiplikatorin bzw. PICTS-Multiplikator: ¼ Lektion pro PICTSMultiplikatorin oder PICTS-Multiplikator, wobei je 10 Lehrpersonen
+1 PICTS-Multiplikatorin oder PICTS-Multiplikator eingesetzt wird.
 3
-Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
-externen Evaluation fest.
+Vergütungen in Franken können in Lektionen umgerechnet werden. Dabei gilt
+für 1 Jahreslektion der Gegenwert von CHF 5'900.–.
+§ 26c * Verteilung und Rechenschaft
+1
+Die Schulleitung nimmt die Verteilung des Schulpools vor. Der Konvent ist
+vorgängig anzuhören.
+2
+Die Schulleitung legt gegenüber der Dienststelle Berufsbildung, Mittelschulen
+und Hochschulen und dem Schulrat jährlich Rechenschaft über die Verwendung der Mittel ab.
+3.4 Qualität und Aufsicht *
+3.4.1. Qualitätsentwicklung und -sicherung *
+§ 27
+Auftrag und Umsetzung *
+1
+Die Qualitätsentwicklung und -sicherung richtet sich nach § 60a ff. des Bildungsgesetzes vom 6. Juni 200211). *
+§ 28
+Inhalt der internen Evaluation *
+1
+Die interne Evaluation auf der Ebene der Schule als Organisation hat zum
+Ziel, Grundlagen zur Verbesserung der Abläufe, der Strukturen und der Schulkultur zu erhalten und Rechenschaft zu geben. Sie umfasst insbesondere: *
+a.
+die Überprüfung des Schulprogramms und dessen Realisierung;
+11) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+14
+
+681.11
+
+b. * …
+c.
+die im Unterricht erzielten Schulleistungen der Lernenden;
+d.
+die Arbeit der Schulleitung;
+e.
+die Integration der Genderthematik als Querschnittsaufgabe.
+2
+Die interne Evaluation auf der Ebene des Unterrichts hat zum Ziel, Grundlagen zur Sicherung und Steigerung der Unterrichtsqualität der einzelnen Lehrerinnen und Lehrer zu erhalten. *
+§ 29
+Durchführung und Massnahmen *
+1
+Die Lernenden, die Lehrerinnen und Lehrer, die weiteren Mitarbeitenden im
+pädagogischen, administrativen und ergänzenden Bereich, die Organisationen
+der Arbeitswelt, die Lehrbetriebe sowie die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen. *
+2
+…*
+3
+…*
+4
+Die Schulleitung wertet die Resultate auf Ebene der Schule als Organisation
+aus. Sie erarbeitet unter Mitwirkung des Schulrats die Massnahmen und unterbreitet sie diesem zur Genehmigung. Diese fliessen in die Schulentwicklungsplanung ein und werden der Hauptabteilung Berufs- und Mittelschulen der
+Dienststelle BMH zur Kenntnis gebracht. *
+5
+Die Lehrerinnen und Lehrer reflektieren ihren Unterricht regelmässig unter
+Einbezug der Ergebnisse der internen Evaluation auf Ebene des Unterrichts
+und passen ihren Unterricht aufgrund der gewonnenen Erkenntnisse an. *
+3.4.2. Aufsicht *
+§ 29a * Auftrag und Umsetzung
+1
+Die Aufsicht richtet sich nach den §§ 61a und 61b des Bildungsgesetzes vom
+6. Juni 200212).
+2
+Die Dienststelle BMH hat im Rahmen der Aufsicht insbesondere folgende
+Aufgaben:
+a.
+Sie befragt die Schulen, die Lehrbetriebe und überbetrieblichen Kurse regelmässig zu massgeblichen, den Bildungsauftrag von Bund und Kanton
+betreffenden Bereichen.
+b.
+Sie wertet die Ergebnisse der Befragungen zusammen mit vorliegenden
+Kennzahlen aus.
+c.
+Sie kann zusätzlich die Einhaltung der Vorgaben des Bundes und des
+Kantons untersuchen, die mit der Erfüllung des Bildungsauftrags im Zusammenhang stehen.
+12) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+15
+
+681.11
+
+d.
+
+Sie gibt periodisch Audits in Auftrag, die unter Einbezug der Beteiligten
+vor Ort ein Bild der Qualität der Arbeit an der Schule vermitteln. Sie zieht
+hierfür aussenstehende Expertinnen und Experten bei und kann Aufträge
+an Dritte erteilen.
+Sie kann eine vertiefte Analyse in Auftrag geben, wenn die Funktion der
+Schule in einem oder mehreren Bereichen nicht gegeben oder gefährdet
+ist oder aber gefährdet sein könnte.
+
+e.
+
+§ 29b * Massnahmen
+1
+Die Schulleitung wertet die Ergebnisse der Aufsichtsprozesse aus. Sie erarbeitet unter Mitwirkung des Schulrats und unter Einbezug der Mitarbeitenden
+und gegebenenfalls nach Rücksprache mit der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH geeignete Massnahmen, um die Erkenntnisse
+und Anforderungen aus den Aufsichtsprozessen angemessen umzusetzen und
+unterbreitet sie der Dienststelle BMH.
+2
+Die von der Dienststelle BMH beschlossenen Massnahmen fliessen in die
+Schulentwicklungsplanung ein und werden bei Bedarf von dieser begleitet.
+§ 29c * Inhalte der Befragungen im Rahmen der Aufsicht
+1
+Die Dienststelle BMH führt die Befragungen im Rahmen der Aufsicht insbesondere zu folgenden Bereichen durch:
+a.
+zur Schul- und Personalführung;
+b.
+zum Schulprogramm, inklusive Schulentwicklungsplanung;
+c.
+zur Qualitätsentwicklung und -sicherung;
+d.
+zur Umsetzung der vorgegebenen Lern- und Ausbildungsziele der Lehrbetriebe und überbetrieblichen Kurse.
+2
+Sie gibt den Schulen, den Lehrbetrieben sowie den überbetrieblichen Kursen
+eine schriftliche Rückmeldung gegebenenfalls verbunden mit Handlungsempfehlungen.
+3.5 … *
+§ 30 *
+
+…
+
+§ 31
+1
+…*
+
+Inhalt
+
+§ 32 *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -686,20 +822,19 @@ GS 36.1022
 
 681.11
 
-14
-
-Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrates, der Schulleitung und der Hauptabteilung Berufsbildung der Dienststelle
-BMH einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Hauptabteilung Berufsbildung der
-Dienststelle BMH und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule. *
-4
-
+16
 3.6 Lernortübergreifende Qualitätssicherung und -entwicklung
+
 § 33
 Lernortübergreifende Qualitätssicherung und -entwicklung
 1
+…*
+2
+Die Hauptabteilung Berufsbildung der Dienststelle BMH entwickelt unter Einbezug von Vertretungen der Berufsfachschulen und der Organisationen der
+Arbeitswelt ein Konzept für die lernortübergreifende Qualitätssicherung und entwicklung für die berufliche Grundbildung und sorgt für dessen Umsetzung. *
+3
 Die Berufsfachschulen, die Verantwortlichen für die Überbetrieblichen Kurse
-und die Organisationen der Arbeitswelt arbeiten am Qualitätssicherungs- und
-entwicklungskonzept der Hauptabteilung Berufsbildung der Dienststelle BMH
+und die Organisationen der Arbeitswelt arbeiten am Qualitätssicherungs- und entwicklungskonzept der Hauptabteilung Berufsbildung der Dienststelle BMH
 aktiv mit. *
 3.7 Erweitertes Bildungsangebot
 § 34
@@ -728,11 +863,12 @@ Die Notwendigkeit des Besuchs von Stützkursen wird periodisch überprüft.
 Lernende in einer 2-jährigen beruflichen Grundbildung mit Attest haben bei
 Bedarf Anrecht auf eine fachkundige individuelle Begleitung durch eine von der
 Schulleitung bezeichnete Lehrperson, die in der entsprechenden Klasse unterrichtet.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
 
-15
+17
 
 681.11
 
@@ -760,14 +896,9 @@ Lernende können auf schriftliches Gesuch der Erziehungsberechtigten bzw.
 der volljährigen Lernenden und, ausser im Rahmen der Wirtschaftsmittelschule, im Einverständnis mit dem Lehrbetrieb befristet vom Schulbesuch beurlaubt
 werden, wenn besondere Gründe vorliegen. *
 2
-Für die Bewilligung von Beurlaubungen sind zuständig:
-a.
-die Schulleitung bis zu 2 Kalenderwochen;
-b.
-der Schulrat auf Antrag der Schulleitung bei mehr als 2 Kalenderwochen.
+Für die Bewilligung von Beurlaubungen ist die Schulleitung zuständig.
 3
-Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
-für eine einheitliche Praxis innerhalb der Schule.
+…*
 4
 Der Unterricht darf aus Gründen, die ausschliesslich im Interesse des Lehrbetriebes liegen, nicht versäumt werden.
 § 38
@@ -780,19 +911,18 @@ Wirtschaftsmittelschule, im Einverständnis mit dem Lehrbetrieb für einzelne F�
 3
 Die Hauptabteilung Berufsbildung der Dienststelle BMH kann Lernende auf
 schriftliches Gesuch der Erziehungsberechtigten bzw. der volljährigen Lernenden von Teilen der Qualifikationsverfahren dispensieren. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-16
-
-681.11
-
 § 39
 Informationspflicht
 1
 Die Lernenden sind verpflichtet, die zuständige Lehrperson frühzeitig über besondere Umstände zu informieren, die ihre schulische Leistungsfähigkeit beeinträchtigen können.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+18
+
+681.11
+
 3.9 Erziehungsberechtigte
 § 40
 Unterrichtsbesuche
@@ -823,34 +953,35 @@ Unterrichtsbesuche
 1
 Die Berufsbildnerinnen und Berufsbildner können – in der Regel nach vorheriger Absprache mit der Lehrerin oder dem Lehrer – den Schulunterricht ihrer
 Lernenden besuchen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-17
-
-681.11
-
 3.11 Lehrerinnen und Lehrer
 § 44
 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
 1
 Der Lehrerinnen- und Lehrerkonvent der kantonalen Berufsfachschulen setzt
 sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+19
+
+681.11
+
 § 45
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
-Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
-a.
-Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
-b.
-Er arbeitet unter der Federführung der Schulleitung das Schulprogramm
-und schulinterne Erlasse aus.
-c.
-Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
-d.
-Er nimmt zu wichtigen Fragen der Schule und der Berufsbildung Stellung.
+Die Aufgaben des Lehrerinnen- und Lehrerkonvents richten sich nach
+§ 74 Abs. 2 des Bildungsgesetzes vom 6. Juni 200213). Zudem hat er folgende
+Aufgaben: *
+a. * Er nimmt zuhanden der Rektorin oder des Rektors Stellung zur Organisation der Schulleitung.
+b. * Er nimmt zu schulinternen Erlassen Stellung.
+c. * Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat und seine
+Vertretung bei der Anstellung von Schulleitungsmitgliedern.
+d. * Er wählt seine Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
+2
+Er bespricht seine Aufgabenerfüllung und die Beteiligung der Schulleitung an
+den Konventen vorgängig mit dieser. *
 § 46
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 1
@@ -865,192 +996,69 @@ c.
 die Leitung und das Protokoll;
 d.
 den allfälligen Beizug weiterer Personen, insbesondere des nicht unterrichtenden Schulpersonals;
-e.
-die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
+e. * die Wahl seiner Vertretung im Schulrat sowie im Anstellungsverfahren der
+Schulleitungsmitglieder; die Vertretung besteht aus höchstens 2 Personen;
+*
+f.
+die Wahl seiner Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
 § 47
 Fachkonvente
 1
 Die Lehrerinnen und Lehrer der kantonalen Berufsfachschulen koordinieren
 ihre Aufgaben in Fachkonventen.
 
-4 Leitung und Aufsicht
-4.1 Schulleitung
-§ 48
-Amtsauftrag
-1
-Die Schulleitungen haben folgenden Auftrag:
-a.
-Sie sind für die pädagogischen, personellen, organisatorischen und
-administrativen Belange und die Unterrichtsqualität ihrer Schulen zuständig.
+13) SGS 640
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
-
-18
 
 681.11
-
-b.
-
-Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
-c.
-Sie sorgen für eine altersgemässe Mitwirkung der Lernenden an wichtigen Entscheidungsprozessen ihrer Schulen.
-d.
-Sie gewährleisten die Mitwirkung der Erziehungsberechtigten und der
-Lehrbetriebe am Entwicklungsprozess ihrer Schulen.
-e.
-Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
-zusammen.
-2
-Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
-nicht unterrichtenden Schulpersonal in personellen, organisatorischen und
-administrativen Fragen weisungsbefugt.
-3
-Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
-§ 49
-Organisation, Zusammensetzung, Konstituierung
-1
-Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
-Schulrat festgelegt. Sie ist vorgängig dem Lehrerinnen- und Lehrerkonvent zur
-Stellungnahme vorzulegen.
-2
-Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
-(Rektor/Rektorin). Co-Vorsitzende sind möglich.
-3
-…*
-4
-Im Übrigen konstituiert sich die Schulleitung selbst.
-§ 50
-Pflichtenheft
-1
-Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
-a.
-Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
-zu.
-b.
-Sie genehmigt die Stundenpläne.
-c.
-Sie besucht die Lehrerinnen und Lehrer im Unterricht und beurteilt diesen.
-d.
-Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
-die Personalakten.
-e.
-Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
-f.
-Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
-Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
-g.
-Sie führt im Auftrag des Schulrates die interne Evaluation der Schule
-durch.
-h.
-Sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-19
-
-681.11
-
-i.
-
-Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
-Mentoren bei.
-j.
-Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht nach Rücksprache mit dem Lehrbetrieb.
-k.
-Sie berät die Lernenden, die Erziehungsberechtigten und die Lehrbetriebe in Schulfragen.
-l.
-Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
-von Lernenden mit Beeinträchtigungen und Behinderungen.
-m. Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
-einheitliche Disziplinarpraxis gegenüber Lernenden.
-n.
-Sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Berufsmaturitätsschulen.
-o.
-Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
-p.
-Sie leitet das Sekretariat der Schule.
-q.
-Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
-Busse gegenüber den Erziehungsberechtigten.
-2
-Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
-§ 51
-Konferenz der Schulleitungen der berufsbildenden Schulen
-1
-Die Rektorinnen und Rektoren der kantonalen Berufsfachschulen und der
-Berufsfachschulen von privatrechtlichen Organisationen bilden zusammen mit
-einer Vertretung der Hauptabteilung Berufsbildung der Dienststelle BMH die
-Konferenz der Schulleitungen der berufsbildenden Schulen (Konferenz). *
-2
-Die Konferenz hat insbesondere folgende Aufgaben:
-a. * Sie berät die Hauptabteilung Berufsbildung der Dienststelle BMH in allen
-wichtigen Fragen.
-b.
-Sie koordiniert alle schulübergreifenden Geschäfte.
-c.
-Sie dient der gegenseitigen Orientierung der Schulleitungen über geplante und laufende Aktivitäten an den einzelnen Berufsfachschulen.
-3
-Die Konferenz gibt sich eine Geschäftsordnung.
-4
-Die Konferenz untersteht der Leiterin oder dem Leiter des Amts für Berufsbildung und Berufsberatung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
 
 20
+4 Leitung *
+4.1 Schulleitung
 
-681.11
-
-4.1a Schulleitungskonferenz *
-§ 51a *
-
-Schulleitungskonferenz der berufsbildenden Schulen des
-Kantons Basel-Landschaft
+§ 48 *
+Amtsauftrag
 1
-Die Schulleitungen der dem Bundesgesetz über die Berufsbildung vom
-13. Dezember 200210) unterstellten Berufsfachschulen und der Schulen des Bildungszentrums kvBL Muttenz sowie die Dienststellenleitung bilden zusammen
-die Schulleitungskonferenz der berufsbildenden Schulen (Schulleitungskonferenz).
+Der Auftrag der Schulleitungen richtet sich nach den Bestimmungen des Bildungsgesetzes vom 6. Juni 200214) sowie nach § 2 der Verordnung für die
+Schulleitungen und die Schulsekretariate vom 13. Mai 200315).
 2
-Die Schulleitungskonferenz wird von der Hauptabteilungsleitung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen geleitet.
-3
-Der Schulleitungskonferenz obliegen insbesondere folgende Aufgaben:
+Sie haben zudem folgenden Auftrag:
 a.
-die Koordination der schulischen Ausbildung und der Weiterbildung;
+Sie gewährleisten die Mitwirkung der Lehrbetriebe am Entwicklungsprozess ihrer Schulen.
 b.
-die Weiterentwicklung des Berufsfachschulwesens;
-c.
-die Bearbeitung von Schulentwicklungsprojekten;
-d.
-die Delegation in verschiedene Gremien der Berufsbildung;
-e.
-die Erarbeitung von Stellungnahmen zur Berufsbildung bei Vernehmlassungen;
-f.
-die Koordination und Durchführung der Berufsmaturitätsprüfungen.
-4.2 Schulrat
-§ 52
-Zusammensetzung
-1
-Der Schulrat besteht aus 5–12 stimmberechtigten Mitgliedern. Vorbehalten
-bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater
-Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt
-sind. *
-2
-Der Schulrat setzt sich in der Regel aus paritätischen Vertretungen der
-Arbeitgeber- und Arbeitnehmerschaft, einer Vertretung der Hauptabteilung
-Berufsbildung der Dienststelle BMH und einer Vertretung einer abnehmenden
-Schule zusammen. *
+Sie arbeiten mit den Organisationen der Arbeitswelt zusammen.
 3
-Die Berufsorganisationen der Arbeitgeber- und Arbeitnehmerschaft können
-dem Regierungsrat Vorschläge für ihre Vertretung unterbreiten.
-4
-Je 1 Vertretung der Schulleitung, der Lehrerinnen und Lehrer sowie der Lernenden gehören dem Schulrat mit beratender Stimme an.
-5
-Der Schulrat gibt sich ein Organisationsreglement, überprüft dieses periodisch und passt es gegebenenfalls an. *
+Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
+§ 49 *
 
-10) SR 412.10
+…
+
+§ 50 *
+Pflichtenheft
+1
+Das Pflichtenheft der Schulleitungen richtet sich grundsätzlich nach den Bestimmungen des Bildungsgesetzes vom 6. Juni 200216) sowie nach § 20 der
+Verordnung für die Schulleitungen und die Schulsekretariate vom
+13. Mai 200317).
+2
+Die Schulleitungen haben zudem folgende Aufgaben:
+a.
+Sie nehmen bei der Bewilligung von Reisen, Lagern, Schulverlegungen
+und weiterem Spezialunterricht Rücksprache mit dem Lehrbetrieb.
+b.
+Sie beraten die Lehrbetriebe in Schulfragen.
+3
+Der Aufgabenkatalog kann ergänzt werden und wird dem Bedarf entsprechend ressourciert.
+§ 51 *
+
+…
+
+14) SGS 640
+15) SGS 647.12
+16) SGS 640
+17) SGS 647.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1060,16 +1068,75 @@ GS 36.1022
 
 681.11
 
-§ 53
+4.1a Schulleitungskonferenz *
+§ 51a *
+
+Schulleitungskonferenz der berufsbildenden Schulen des
+Kantons Basel-Landschaft
+1
+Gemäss § 82e Abs. 1 des Bildungsgesetzes vom 6. Juni 200218) bilden die
+Rektorinnen und Rektoren der dem Bundesgesetz über die Berufsbildung vom
+13. Dezember 200219) unterstellten Berufsfachschulen sowie die vom Kanton
+beauftragten privaten Leistungsanbietenden eine Schulleitungskonferenz. Bei
+Co-Rektoraten vertritt 1 Rektorin oder Rektor die Schule. *
+2
+Die Schulleitungskonferenz untersteht der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH. *
+2bis
+Ihre Aufgaben richten sich nach § 82e Abs. 2 Bildungsgesetz20). *
+3
+Ihr obliegen zudem insbesondere folgende Aufgaben: *
+a.
+die Koordination der schulischen Ausbildung und der Weiterbildung;
+b.
+die Weiterentwicklung des Berufsfachschulwesens;
+c.
+die Bearbeitung von Schulentwicklungsprojekten;
+d. * die Delegation in verschiedene Gremien und Arbeitsgruppen im Bereich
+der Berufsbildung;
+e. * …
+f. * die Koordination und Durchführung der Berufsmaturitätsprüfungen;
+g. * die Sicherstellung der Information der Öffentlichkeit über den Lernort
+Berufsfachschule;
+h. * der Erlass verbindlicher Weisungen;
+i. * der Erlass einer Geschäftsordnung.
+4
+Sie kann bei Bedarf Fachgruppen einsetzen. *
+4.2 Schulrat
+§ 52
+Zusammensetzung
+1
+Der Schulrat besteht aus 5–12 stimmberechtigten Mitgliedern. Vorbehalten
+bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater
+Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt
+sind. *
+2
+Der Schulrat setzt sich in der Regel aus Vertretungen der Arbeitgeber- und
+Arbeitnehmerschaft und einer Vertretung einer abnehmenden Schule zusammen. *
+3
+Die Berufsorganisationen der Arbeitgeber- und Arbeitnehmerschaft können
+dem Regierungsrat Vorschläge für ihre Vertretung unterbreiten.
+18) SGS 640
+19) SR 412.10
+20) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+22
+
+…*
+Der Schulrat gibt sich ein Organisationsreglement, überprüft dieses periodisch und passt es gegebenenfalls an. *
+4
+5
+
+§ 53 *
 Aufgaben
 1
-Der Schulrat hat insbesondere folgende Aufgaben:
-a. * Er verabschiedet das Budget und die Abrechnung der Schule zuhanden
-der Hauptabteilung Berufsbildung der Dienststelle BMH.
-b.
-Er legt auf Antrag der Schulleitung deren Organisation fest.
-c.
-Er unterstützt die Lehrkräfte in ihrem Auftrag.
+Die Aufgaben des Schulrats richten sich nach § 82i des Bildungsgesetzes
+vom 6. Juni 200221).
 2
 Vorbehalten bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind.
 § 54
@@ -1083,58 +1150,69 @@ Vertretung der Lernenden
 Die Vertretung der Lernenden im Schulrat besteht aus 1–2 Personen, welche
 für eine Amtszeit von 2 Jahren gewählt wird. Eine Wiederwahl ist möglich.
 § 56
-Unterrichtsbesuche
 1
-Die Mitglieder des Schulrats können an ihrer Schule – in der Regel nach vorheriger Absprache -–Unterrichtsbesuche durchführen.
+…*
+
+Unterrichtsbesuche
+
 § 57
 Jährliche Finanzkompetenz
 1
 Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000.–
 zulasten des Kantons.
-4.3 Amt für Berufsbildung und Berufsberatung
+4.3 Dienststelle Berufsbildung, Mittelschulen und Hochschulen
+(Dienststelle BMH) *
 § 58
 Allgemeines
 1
-Die Hauptabteilung Berufsbildung der Dienststelle BMH leitet und koordiniert
-die Berufsbildung und Berufsberatung sowie die Ausrichtung von Ausbildungsbeiträgen des Kantons. *
-§ 59
-Aufgaben in der Berufsbildung
-1
-Die Hauptabteilung Berufsbildung der Dienststelle BMH hat in der Berufsbildung insbesondere folgende Aufgaben: *
-a. * Sie entwickelt Strategien und Konzepte zur nachhaltigen Sicherung des
-Lehrstellenangebots in Zusammenarbeit mit Organisationen der
-Wirtschaft.
+Die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH hat in der
+Führung der Berufsfachschulen die in § 82j des Bildungsgesetzes vom 2. Juni 200222) der Bildungs-, Kultur- und Sportdirektion zugeordneten Aufgaben. *
+2
+Sie hat zudem insbesondere folgende Aufgaben: *
+a.
+Sie unterstützt und beaufsichtigt die Berufsfachschulen und zieht dafür
+bei Bedarf Fachexpertinnen und -experten bei.
+b.
+Sie genehmigt die Klassenbildung.
+21) SGS 640
+22) SGS 640
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
 
-22
-
 681.11
 
-b. *
+23
 
-Sie unterstützt und beaufsichtigt die Berufsfachschulen und Lehrwerkstätten.
-Sie berät und beaufsichtigt die Lehrbetriebe und zieht dafür bei Bedarf
-Fachexpertinnen und Fachexperten bei.
-Sie ist verantwortlich für die Koordination zwischen den an der beruflichen Grundbildung Beteiligten und für die lernortübergreifende Qualitätssicherung und entwicklung.
-Sie sorgt für die Ausbildung der Berufsbildnerinnen und Berufsbildner und
-kann Weiterbildungskurse für diese anbieten.
-Sie arbeitet mit den Arbeitgeber- und Arbeitnehmerorganisationen zusammen.
+Die Hauptabteilung Berufsbildung der Dienststelle BMH hat in der Führung
+der Berufsbildung insbesondere folgende Aufgaben: *
+a.
+Sie entwickelt Strategien und Konzepte zur nachhaltigen Sicherung des
+Lehrstellenangebots in Zusammenarbeit mit Organisationen der
+Wirtschaft.
+b.
+Sie unterstützt und beaufsichtigt die Lehrwerkstätten, überbetriebliche
+Kurse sowie Lehrbetriebe und zieht dafür bei Bedarf Fachexpertinnen
+und -experten bei.
+c.
+Sie ist verantwortlich für die Koordination zwischen den an der beruflichen Grundbildung Beteiligten und für die lernortübergreifende Qualitätssicherung und -entwicklung.
+d.
+Sie ist verantwortlich für die Ausbildung der Berufsbildnerinnen und
+Berufsbildner und kann Weiterbildungskurse für sie anbieten oder Private
+mit diesen beauftragen.
+e.
+Sie arbeitet mit den Arbeitgeber- und Arbeitnehmerorganisationen und
+den Organisationen der Arbeitswelt zusammen.
+f.
 Sie organisiert und führt die Standortbestimmungen und Qualifikationsverfahren der beruflichen Grundbildung durch, soweit diese nicht kantonalen Berufsfachschulen oder privatrechtlichen Organisationen übertragen sind.
+g.
 Sie ist zuständig für die berufsvorbereitenden Angebote für Jugendliche.
-Sie ist zuständig für die Realisierung der fachkundigen individuellen Begleitung im Rahmen der Attestausbildung.
-Sie unterstützt alle Bestrebungen zur Gleichstellung der Geschlechter.
+3
 
-c. *
-d. *
-e. *
-f. *
-g. *
+§ 59 *
 
-h. *
-i. *
-j. *
+…
 
 § 60 *
 
@@ -1157,24 +1235,22 @@ c.
 kurze Wegweisung vom Unterricht;
 d.
 Nachsitzen in der schulfreien Zeit bis zu 2 Stunden;
-e.
-Aussprache mit den Erziehungsberechtigten oder den volljährigen Lernenden und der Berufsbildnerin oder dem Berufsbildner unter Beizug des
-zuständigen Ausbildungsberaters oder der zuständigen Ausbildungsberaterin;
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
 
-23
+24
 
 681.11
 
-f.
+e.
 
+Aussprache mit den Erziehungsberechtigten oder den volljährigen Lernenden und der Berufsbildnerin oder dem Berufsbildner unter Beizug des
+zuständigen Ausbildungsberaters oder der zuständigen Ausbildungsberaterin;
+f.
 schriftlicher Verweis zuhanden der Erziehungsberechtigten oder der volljährigen Lernenden mit Mitteilung an den Lehrbetrieb und an die zuständige Ausbildungsberaterin oder den Ausbildungsberater;
-*
-g.
-...
+g. * ...
 h.
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Lernenden gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als
@@ -1194,39 +1270,53 @@ Massnahmen der Schulleitung
 Die Schulleitung kann folgende Massnahmen ergreifen:
 a.
 zusätzliche Arbeit in der schulfreien Zeit;
+*
 b.
-befristeter Ausschluss von einzelnen Schulfächern oder Schulausschluss
+befristeter Ausschluss von einzelnen Schulfächern oder vom Unterricht
 bis zu 10 Schultagen mit Mitteilung an den Lehrbetrieb und die zuständige Ausbildungsberaterin oder den zuständigen Ausbildungsberater sowie
 bei nicht volljährigen Lernenden an die Erziehungsberechtigten;
-*
-c.
-Antrag an die Hauptabteilung Berufsbildung der Dienststelle BMH , die
-Lernende oder den Lernenden in eine andere Berufsfachschule zu versetzen, mit Mitteilung an den Lehrbetrieb sowie bei nicht volljährigen Auszubildenden an die Erziehungsberechtigten;
-d.
-Versetzung in eine andere Klasse oder die Freistellung zur Arbeit im
-Lehrbetrieb, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Ansicht gelangt, dass eine solche gerechtfertigt ist;
-e.
-Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
-Wochen;
-f. * Antrag an den Lehrbetrieb und die Hauptabteilung Berufsbildung der
-Dienststelle BMH auf Auflösung des Lehrvertrages mit Mitteilung an die
-Erziehungsberechtigten bei nicht volljährigen Lernenden.
-
+bbis. * Versetzung in eine andere Klasse oder die Freistellung zur Arbeit im
+Lehrbetrieb, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Ansicht gelangt, dass eine solche gerechtfertigt ist, mit Mitteilung an den Lehrbetrieb und die zuständige Ausbildungsberaterin oder
+den zuständigen Ausbildungsberater sowie bei nicht volljährigen Lernenden an die Erziehungsberechtigten;
+c. * nach Rücksprache mit dem Lehrbetrieb, der zuständigen Ausbildungsberaterin oder dem zuständigen Ausbildungsberater der Hauptabteilung
+Berufsbildung der Dienststelle BMH beantragen, die Lernende oder den
+Lernenden in eine andere Berufsfachschule zu versetzen, mit Mitteilung
+an den Lehrbetrieb sowie bei nicht volljährigen Lernenden an die Erziehungsberechtigten;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
 
+25
+
 681.11
 
-24
+d. *
+e. *
+f. *
+
+…
+…
+Antrag an den Lehrbetrieb und die Hauptabteilung Berufsbildung der
+Dienststelle BMH auf Auflösung des Lehrvertrages mit Mitteilung an die
+Erziehungsberechtigten bei nicht volljährigen Lernenden;
+unbefristeter Ausschluss vom Brückenangebot in Absprache mit der
+Hauptabteilung Berufsbildung der Dienststelle BMH mit Mitteilung an die
+Erziehungsberechtigten bei nicht volljährigen Schülerinnen und Schülern;
+unbefristeter Ausschluss vom Integrationsangebot zur Vorbereitung auf
+die Sekundarstufe II in Absprache mit der Hauptabteilung Berufsbildung
+der Dienststelle BMH mit Mitteilung an die Erziehungsberechtigten oder
+an die zuständige Beiständin oder den zuständigen Beistand bei nicht
+volljährigen Schülerinnen und Schülern.
+
+g. *
+h. *
 
 § 64
-Massnahmen des Schulrats
 1
-Der Schulrat kann auf Antrag der Schulleitung und nach Rücksprache mit
-dem Lehrbetrieb und der Hauptabteilung Berufsbildung der Dienststelle BMH
-zusätzlich einen befristeten Schulausschluss von bis zu 8 Wochen oder einen
-unbefristeten Schulausschluss anordnen. *
+…*
+
+Massnahmen des Schulrats
+
 § 65
 Verhältnismässigkeit
 1
@@ -1240,11 +1330,14 @@ Beeinträchtigung des Schulbetriebs.
 Rechtliches Gehör
 1
 Jede und jeder Lernende, gegen die oder den eine Massnahme gemäss
-§ 61 Abs. 1 Bst. d–h, § 62 und § 63 vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+§ 61 Abs. 1 Bst. d–h und § 63 vorgesehen ist, hat Anspruch darauf, vorher
+angehört zu werden. Die Anhörung erfolgt in der Regel mündlich. *
 2
 Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und
-den Schulrat gemäss §§ 62 und 63 sind auch die Erziehungsberechtigten und
-der Lehrbetrieb anzuhören.
+die Hauptabteilung Berufsbildung der Dienststelle BMH, sind der Lehrbetrieb
+und bei minderjährigen Lernenden die Erziehungsberechtigten anzuhören. Bei
+volljährigen Lernenden werden die Eltern oder Inhaberinnen oder Inhaber einer
+Beistandschaft, die die persönliche Fürsorge umfasst, informiert. *
 
 6 Spezielle Ausbildungsverhältnisse
 § 67 *
@@ -1255,11 +1348,19 @@ der Lehrbetrieb anzuhören.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+26
+
+681.11
+
 § 69
 Lernende mit Behinderungen
 1
 Bei Lernenden mit Behinderungen, die das vorgeschriebene Ausbildungsprogramm nicht vollständig erfüllen können, entscheidet die Hauptabteilung
-Berufsbildung die Dienststelle BMH, ob sie in eine berufliche Grundbildung eintreten können. *
+Berufsbildung der Dienststelle BMH, ob sie in eine berufliche Grundbildung eintreten können. *
 2
 Der Kanton kann entsprechende Ausbildungsverhältnisse und Stützmassnahmen finanziell unterstützen.
 § 70
@@ -1267,15 +1368,8 @@ Grundschulen und Lehrwerkstätten
 1
 Der Kanton kann Grundschulen und Lehrwerkstätten führen oder damit Dritte
 beauftragen.
-* Änderungstabellen am Schluss des Erlasses
 
-GS 36.1022
-
-681.11
-
-25
 7 Förderung der beruflichen Erwachsenenbildung
-
 § 71
 Grundsatz
 1
@@ -1302,17 +1396,25 @@ Kostenberechnung für Angebote des Kantons
 Die Angebote der Fort- und Weiterbildung der vom Kanton getragenen Schulen und Institutionen dürfen private Anbieter nicht in ungerechtfertigter Weise
 konkurrenzieren.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+27
 8 Schlussbestimmungen
+
 § 74
 Aufhebung bisherigen Rechts
 1
-Die Verordnung für die Berufsbildung vom 13. Mai 200311) wird aufgehoben.
+Die Verordnung für die Berufsbildung vom 13. Mai 200323) wird aufgehoben.
 § 75
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
 
-11) GS 34.999
+23) GS 34.999
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1320,10 +1422,10 @@ GS 36.1022
 
 681.11
 
-26
+28
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1457,7 +1559,7 @@ GS 37.858
 
 01.08.2014
 
-§ 62 Abs. 1, lit. g.
+§ 62 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -1477,7 +1579,7 @@ GS 2015.041
 
 01.08.2015
 
-§ 11 Abs. 2, lit. d.
+§ 11 Abs. 2, Bst. d.
 
 geändert
 
@@ -1487,7 +1589,7 @@ GS 2015.067
 
 01.08.2015
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 geändert
 
@@ -1497,7 +1599,7 @@ GS 2015.067
 
 01.08.2015
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -1507,7 +1609,7 @@ GS 2015.067
 
 01.01.2016
 
-§ 26 Abs. 2, lit. k.
+§ 26 Abs. 2, Bst. k.
 
 geändert
 
@@ -1517,7 +1619,7 @@ GS 2015.094
 
 01.01.2016
 
-§ 26 Abs. 2, lit. l.
+§ 26 Abs. 2, Bst. l.
 
 eingefügt
 
@@ -1567,7 +1669,7 @@ GS 2018.026
 
 01.01.2019
 
-§ 12 Abs. 2, lit. a.
+§ 12 Abs. 2, Bst. a.
 
 geändert
 
@@ -1577,7 +1679,7 @@ GS 2018.068
 
 01.01.2019
 
-§ 12 Abs. 2, lit. b.
+§ 12 Abs. 2, Bst. b.
 
 geändert
 
@@ -1587,7 +1689,7 @@ GS 2018.068
 
 01.01.2019
 
-§ 12 Abs. 2, lit. c.
+§ 12 Abs. 2, Bst. c.
 
 geändert
 
@@ -1617,7 +1719,7 @@ GS 2019.031
 
 01.01.2020
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 geändert
 
@@ -1657,7 +1759,7 @@ GS 2019.033
 
 01.01.2020
 
-§ 26 Abs. 2, lit. l.
+§ 26 Abs. 2, Bst. l.
 
 geändert
 
@@ -1667,7 +1769,7 @@ GS 2019.033
 
 01.01.2020
 
-§ 26 Abs. 2, lit. m.
+§ 26 Abs. 2, Bst. m.
 
 eingefügt
 
@@ -1707,7 +1809,7 @@ GS 2019.035
 
 01.01.2020
 
-§ 25 Abs. 2, lit. d.
+§ 25 Abs. 2, Bst. d.
 
 geändert
 
@@ -1719,8 +1821,8 @@ GS 36.1022
 
 681.11
 
-27
-Beschluss
+29
+Beschlussdatum
 
 Inkraft seit
 
@@ -1734,7 +1836,7 @@ Publiziert mit
 
 01.01.2020
 
-§ 25 Abs. 2, lit. d., 1.
+§ 25 Abs. 2, Bst. d., 1.
 
 geändert
 
@@ -1744,7 +1846,7 @@ GS 2019.035
 
 01.01.2020
 
-§ 25 Abs. 2, lit. d., 2.
+§ 25 Abs. 2, Bst. d., 2.
 
 geändert
 
@@ -1754,7 +1856,7 @@ GS 2019.035
 
 01.01.2020
 
-§ 25 Abs. 2, lit. d., 3.
+§ 25 Abs. 2, Bst. d., 3.
 
 geändert
 
@@ -2094,7 +2196,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 51 Abs. 2, lit. a.
+§ 51 Abs. 2, Bst. a.
 
 geändert
 
@@ -2105,16 +2207,6 @@ GS 2021.118
 01.01.2022
 
 § 52 Abs. 2
-
-geändert
-
-GS 2021.118
-
-14.12.2021
-
-01.01.2022
-
-§ 53 Abs. 1, lit. a.
 
 geändert
 
@@ -2140,14 +2232,24 @@ geändert
 
 GS 2021.118
 
+14.12.2021
+
+01.01.2022
+
+§ 59 Abs. 1, Bst. a.
+
+geändert
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
 
 681.11
 
-28
-Beschluss
+30
+Beschlussdatum
 
 Inkraft seit
 
@@ -2161,7 +2263,7 @@ Publiziert mit
 
 01.01.2022
 
-§ 59 Abs. 1, lit. a.
+§ 59 Abs. 1, Bst. b.
 
 geändert
 
@@ -2171,7 +2273,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. b.
+§ 59 Abs. 1, Bst. c.
 
 geändert
 
@@ -2181,7 +2283,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. c.
+§ 59 Abs. 1, Bst. d.
 
 geändert
 
@@ -2191,7 +2293,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. d.
+§ 59 Abs. 1, Bst. e.
 
 geändert
 
@@ -2201,7 +2303,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. e.
+§ 59 Abs. 1, Bst. f.
 
 geändert
 
@@ -2211,7 +2313,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. f.
+§ 59 Abs. 1, Bst. g.
 
 geändert
 
@@ -2221,7 +2323,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. g.
+§ 59 Abs. 1, Bst. h.
 
 geändert
 
@@ -2231,7 +2333,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. h.
+§ 59 Abs. 1, Bst. i.
 
 geändert
 
@@ -2241,7 +2343,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. i.
+§ 59 Abs. 1, Bst. j.
 
 geändert
 
@@ -2251,7 +2353,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 59 Abs. 1, lit. j.
+§ 63 Abs. 1, Bst. c.
 
 geändert
 
@@ -2261,17 +2363,7 @@ GS 2021.118
 
 01.01.2022
 
-§ 63 Abs. 1, lit. c.
-
-geändert
-
-GS 2021.118
-
-14.12.2021
-
-01.01.2022
-
-§ 63 Abs. 1, lit. f.
+§ 63 Abs. 1, Bst. f.
 
 geändert
 
@@ -2311,11 +2403,271 @@ GS 2021.118
 
 01.01.2023
 
-§ 25 Abs. 2, lit. d., 1.
+§ 25 Abs. 2, Bst. d., 1.
 
 geändert
 
 GS 2022.087
+
+19.12.2023
+
+01.08.2024
+
+§ 1 Abs. 1, Bst. f.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 10a Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 10a Abs. 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 17 Abs. 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 21 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 21 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 21a
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 22 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. a.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. b.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. d.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. g.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. j.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. l.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. m.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 26 Abs. 2, Bst. n.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 3.4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 3.4.1.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 27
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 27 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2024.003
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2323,12 +2675,806 @@ GS 36.1022
 
 681.11
 
-29
+31
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 1, Bst. b.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29 Abs. 2
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29 Abs. 3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29 Abs. 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29 Abs. 5
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 3.4.2.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29a
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29b
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29c
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 3.5
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 30
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 1
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 32
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 33 Abs. 1
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 33 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 33 Abs. 3
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 37 Abs. 2
+
+totalrevidiert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 37 Abs. 3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 45 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 45 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 45 Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 45 Abs. 1, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 45 Abs. 1, Bst. d.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 45 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 2, Bst. e.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 2, Bst. f.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 48
+
+totalrevidiert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 49
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 50
+
+totalrevidiert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 2bis
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 3
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 3, Bst. d.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 3, Bst. e.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 3, Bst. f.
+
+geändert
+
+GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+32
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 3, Bst. g.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 3, Bst. h.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 3, Bst. i.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51a Abs. 4
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 52 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 52 Abs. 4
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53
+
+totalrevidiert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 56 Abs. 1
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 4.3
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 58 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 58 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 58 Abs. 3
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 59
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. bbis.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. d.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. e.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. f.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. g.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 64 Abs. 1
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 66 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 66 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 69 Abs. 1
+
+geändert
+
+GS 2024.003
+
+06.02.2024
+
+01.08.2024
+
+Titel 3.3a
+
+eingefügt
+
+GS 2024.011
+
+06.02.2024
+
+01.08.2024
+
+§ 26a
+
+eingefügt
+
+GS 2024.011
+
+06.02.2024
+
+01.08.2024
+
+§ 26b
+
+eingefügt
+
+GS 2024.011
+
+06.02.2024
+
+01.08.2024
+
+§ 26c
+
+eingefügt
+
+GS 2024.011
+
+25.06.2024
+
+01.08.2024
+
+§ 1 Abs. 1, Bst. d.
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+Titel 1a
+
+eingefügt
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 3bis
+
+eingefügt
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 25 Abs. 2, Bst. d., 3.
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 25 Abs. 2, Bst. e.
+
+eingefügt
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. g.
+
+geändert
+
+GS 2024.034
+
+25.06.2024
+
+01.08.2024
+
+§ 63 Abs. 1, Bst. h.
+
+eingefügt
+
+GS 2024.034
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+33
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -2346,7 +3492,7 @@ Erstfassung
 
 GS 36.1022
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 18.06.2019
 
@@ -2355,6 +3501,36 @@ GS 36.1022
 geändert
 
 GS 2019.033
+
+§ 1 Abs. 1, Bst. d.
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 1 Abs. 1, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 3 Abs. 1
 
@@ -2365,6 +3541,26 @@ GS 2019.033
 geändert
 
 GS 2021.118
+
+Titel 1a
+
+25.06.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.034
+
+§ 3bis
+
+25.06.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.034
 
 Titel 1bis
 
@@ -2425,6 +3621,16 @@ GS 2019.033
 geändert
 
 GS 2021.118
+
+§ 4 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 4 Abs. 3
 
@@ -2516,6 +3722,26 @@ eingefügt
 
 GS 37.557
 
+§ 10a Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 10a Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 10b
 
 07.06.2011
@@ -2536,7 +3762,7 @@ geändert
 
 GS 2021.118
 
-§ 11 Abs. 2, lit. d.
+§ 11 Abs. 2, Bst. d.
 
 10.11.2015
 
@@ -2546,7 +3772,7 @@ geändert
 
 GS 2015.067
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 10.11.2015
 
@@ -2556,7 +3782,7 @@ geändert
 
 GS 2015.067
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 10.11.2015
 
@@ -2566,7 +3792,7 @@ aufgehoben
 
 GS 2015.067
 
-§ 12 Abs. 2, lit. a.
+§ 12 Abs. 2, Bst. a.
 
 23.10.2018
 
@@ -2576,7 +3802,7 @@ geändert
 
 GS 2018.068
 
-§ 12 Abs. 2, lit. b.
+§ 12 Abs. 2, Bst. b.
 
 23.10.2018
 
@@ -2586,7 +3812,7 @@ geändert
 
 GS 2018.068
 
-§ 12 Abs. 2, lit. c.
+§ 12 Abs. 2, Bst. c.
 
 23.10.2018
 
@@ -2635,6 +3861,23 @@ GS 2021.118
 geändert
 
 GS 2021.118
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+34
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 15 Abs. 1
 
@@ -2686,6 +3929,16 @@ geändert
 
 GS 2021.118
 
+§ 17 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 18 Abs. 1 bis
 
 07.06.2011
@@ -2716,23 +3969,6 @@ geändert
 
 GS 2021.118
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-681.11
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 19 Abs. 2
 
 14.12.2021
@@ -2742,6 +3978,26 @@ Publiziert mit
 geändert
 
 GS 2021.118
+
+§ 21 Abs. 1, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 21 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 21a
 
@@ -2753,6 +4009,16 @@ eingefügt
 
 GS 37.858
 
+§ 21a
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
 § 22
 
 07.06.2011
@@ -2762,6 +4028,16 @@ GS 37.858
 totalrevidiert
 
 GS 37.557
+
+§ 22 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 23
 
@@ -2783,7 +4059,7 @@ geändert
 
 GS 2019.035
 
-§ 25 Abs. 2, lit. d.
+§ 25 Abs. 2, Bst. d.
 
 18.06.2019
 
@@ -2793,7 +4069,7 @@ geändert
 
 GS 2019.035
 
-§ 25 Abs. 2, lit. d., 1.
+§ 25 Abs. 2, Bst. d., 1.
 
 18.06.2019
 
@@ -2803,7 +4079,7 @@ geändert
 
 GS 2019.035
 
-§ 25 Abs. 2, lit. d., 1.
+§ 25 Abs. 2, Bst. d., 1.
 
 15.11.2022
 
@@ -2813,7 +4089,7 @@ geändert
 
 GS 2022.087
 
-§ 25 Abs. 2, lit. d., 2.
+§ 25 Abs. 2, Bst. d., 2.
 
 18.06.2019
 
@@ -2823,7 +4099,7 @@ geändert
 
 GS 2019.035
 
-§ 25 Abs. 2, lit. d., 3.
+§ 25 Abs. 2, Bst. d., 3.
 
 18.06.2019
 
@@ -2832,6 +4108,26 @@ GS 2019.035
 geändert
 
 GS 2019.035
+
+§ 25 Abs. 2, Bst. d., 3.
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 25 Abs. 2, Bst. e.
+
+25.06.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.034
 
 § 25 Abs. 3
 
@@ -2843,7 +4139,77 @@ geändert
 
 GS 2021.118
 
-§ 26 Abs. 2, lit. k.
+§ 26 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. g.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. j.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. k.
 
 22.12.2015
 
@@ -2853,7 +4219,7 @@ geändert
 
 GS 2015.094
 
-§ 26 Abs. 2, lit. l.
+§ 26 Abs. 2, Bst. l.
 
 22.12.2015
 
@@ -2863,7 +4229,7 @@ eingefügt
 
 GS 2015.094
 
-§ 26 Abs. 2, lit. l.
+§ 26 Abs. 2, Bst. l.
 
 18.06.2019
 
@@ -2873,7 +4239,17 @@ geändert
 
 GS 2019.033
 
-§ 26 Abs. 2, lit. m.
+§ 26 Abs. 2, Bst. l.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. m.
 
 18.06.2019
 
@@ -2882,6 +4258,303 @@ GS 2019.033
 eingefügt
 
 GS 2019.033
+
+§ 26 Abs. 2, Bst. m.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 26 Abs. 2, Bst. n.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 3.3a
+
+06.02.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.011
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+35
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 26a
+
+06.02.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.011
+
+§ 26b
+
+06.02.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.011
+
+§ 26c
+
+06.02.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.011
+
+Titel 3.4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+Titel 3.4.1.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 27
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 27 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 28
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 28 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 28 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 28 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 29
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 29 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 29 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 29 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 29 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 29 Abs. 5
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 3.4.2.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 29a
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 29b
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 29c
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 3.5
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 30
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 31 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 32
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 32 Abs. 2
 
@@ -2912,6 +4585,36 @@ GS 2021.118
 geändert
 
 GS 2021.118
+
+§ 33 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 33 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 33 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 34 Abs. 4
 
@@ -2963,6 +4666,26 @@ geändert
 
 GS 37.557
 
+§ 37 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+totalrevidiert
+
+GS 2024.003
+
+§ 37 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
 § 38 Abs. 1
 
 07.06.2011
@@ -2993,6 +4716,133 @@ eingefügt
 
 GS 2019.031
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+36
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 45 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 45 Abs. 1, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 45 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 45 Abs. 1, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 45 Abs. 1, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 45 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 46 Abs. 2, Bst. e.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 2, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 48
+
+19.12.2023
+
+01.08.2024
+
+totalrevidiert
+
+GS 2024.003
+
+§ 49
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
 § 49 Abs. 3
 
 23.08.2016
@@ -3002,6 +4852,26 @@ GS 2019.031
 aufgehoben
 
 GS 2016.036
+
+§ 50
+
+19.12.2023
+
+01.08.2024
+
+totalrevidiert
+
+GS 2024.003
+
+§ 51
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 51 Abs. 1
 
@@ -3013,7 +4883,7 @@ geändert
 
 GS 2021.118
 
-§ 51 Abs. 2, lit. a.
+§ 51 Abs. 2, Bst. a.
 
 14.12.2021
 
@@ -3043,6 +4913,116 @@ eingefügt
 
 GS 2018.026
 
+§ 51a Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51a Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51a Abs. 2bis
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 51a Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51a Abs. 3, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51a Abs. 3, Bst. e.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 51a Abs. 3, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51a Abs. 3, Bst. g.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 51a Abs. 3, Bst. h.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 51a Abs. 3, Bst. i.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 51a Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
 § 52 Abs. 1
 
 03.12.2019
@@ -3063,6 +5043,26 @@ geändert
 
 GS 2021.118
 
+§ 52 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 52 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
 § 52 Abs. 5
 
 03.12.2019
@@ -3073,15 +5073,35 @@ eingefügt
 
 GS 2019.073
 
-§ 53 Abs. 1, lit. a.
+§ 53
 
-14.12.2021
+19.12.2023
 
-01.01.2022
+01.08.2024
+
+totalrevidiert
+
+GS 2024.003
+
+§ 56 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+Titel 4.3
+
+19.12.2023
+
+01.08.2024
 
 geändert
 
-GS 2021.118
+GS 2024.003
 
 § 58 Abs. 1
 
@@ -3093,6 +5113,63 @@ geändert
 
 GS 2021.118
 
+§ 58 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 58 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 58 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+37
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 59
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
 § 59 Abs. 1
 
 14.12.2021
@@ -3103,7 +5180,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. a.
+§ 59 Abs. 1, Bst. a.
 
 14.12.2021
 
@@ -3113,7 +5190,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. b.
+§ 59 Abs. 1, Bst. b.
 
 14.12.2021
 
@@ -3123,7 +5200,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. c.
+§ 59 Abs. 1, Bst. c.
 
 14.12.2021
 
@@ -3133,7 +5210,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. d.
+§ 59 Abs. 1, Bst. d.
 
 14.12.2021
 
@@ -3143,24 +5220,7 @@ geändert
 
 GS 2021.118
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-681.11
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 59 Abs. 1, lit. e.
+§ 59 Abs. 1, Bst. e.
 
 14.12.2021
 
@@ -3170,7 +5230,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. f.
+§ 59 Abs. 1, Bst. f.
 
 14.12.2021
 
@@ -3180,7 +5240,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. g.
+§ 59 Abs. 1, Bst. g.
 
 14.12.2021
 
@@ -3190,7 +5250,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. h.
+§ 59 Abs. 1, Bst. h.
 
 14.12.2021
 
@@ -3200,7 +5260,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. i.
+§ 59 Abs. 1, Bst. i.
 
 14.12.2021
 
@@ -3210,7 +5270,7 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. j.
+§ 59 Abs. 1, Bst. j.
 
 14.12.2021
 
@@ -3240,7 +5300,7 @@ aufgehoben
 
 GS 2021.065
 
-§ 62 Abs. 1, lit. g.
+§ 62 Abs. 1, Bst. g.
 
 11.06.2013
 
@@ -3250,7 +5310,27 @@ aufgehoben
 
 wg. GS 38.147
 
-§ 63 Abs. 1, lit. c.
+§ 63 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 63 Abs. 1, Bst. bbis.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 63 Abs. 1, Bst. c.
 
 14.12.2021
 
@@ -3260,7 +5340,87 @@ geändert
 
 GS 2021.118
 
-§ 63 Abs. 1, lit. f.
+§ 63 Abs. 1, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 63 Abs. 1, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 63 Abs. 1, Bst. e.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 63 Abs. 1, Bst. f.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 63 Abs. 1, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 63 Abs. 1, Bst. g.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 63 Abs. 1, Bst. g.
+
+25.06.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.034
+
+§ 63 Abs. 1, Bst. h.
+
+25.06.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.034
+
+§ 64 Abs. 1
 
 14.12.2021
 
@@ -3272,13 +5432,33 @@ GS 2021.118
 
 § 64 Abs. 1
 
-14.12.2021
+19.12.2023
 
-01.01.2022
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 66 Abs. 1
+
+19.12.2023
+
+01.08.2024
 
 geändert
 
-GS 2021.118
+GS 2024.003
+
+§ 66 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 67
 
@@ -3309,6 +5489,16 @@ GS 2019.035
 geändert
 
 GS 2021.118
+
+§ 69 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 72 Abs. 2
 
