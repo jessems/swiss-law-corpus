@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.11"
 title: "Strassenverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/238230/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14924"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 732.11
 
 Strassenverordnung
-vom 22. November 1988 (Stand 1. Oktober 2021)
+vom 22. November 1988 (Stand 1. August 2024)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -83,11 +83,13 @@ Art. 5*
 
 Bewilligungen von Veranstaltungen
 
-Das Sicherheits- und Justizdepartement bewilligt politische Veranstaltungen auf
-öffentlichen Strassen, das Polizeikommando die übrigen Veranstaltungen wie
-Festumzüge und Radwanderungen. Sie hören vor der Bewilligung die zuständige
-Strassenaufsichtsbehörde an.
+Das Polizeikommando bewilligt Veranstaltungen auf Kantonsstrassen. Es hört
+vor der Bewilligung die Strassenaufsichtsbehörde an.*
 1
+
+1bis
+
+Die Gemeindebehörde bewilligt Veranstaltungen auf Gemeindestrassen.*
 
 Für die Bewilligung von Veranstaltungen auf dem Gebiet der Stadt St.Gallen sind
 die Gemeindebehörden zuständig.
@@ -258,6 +260,8 @@ Art. 1
 Art. 2
 Art. 3
 Art. 5
+Art. 5, Abs. 1
+Art. 5, Abs. 1bis
 Art. 9
 Art. 10
 Art. 11
@@ -270,6 +274,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -280,6 +286,8 @@ nGS-Fundstelle
 42–101
 42–101
 42–101
+2024-020
+2024-020
 43–39
 43–39
 43–39
@@ -291,6 +299,8 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+11.06.2024
+11.06.2024
 30.10.2007
 30.10.2007
 30.10.2007
@@ -302,6 +312,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2024
+01.08.2024
 keine Angabe
 keine Angabe
 keine Angabe
@@ -317,6 +329,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 23-82
@@ -328,6 +342,8 @@ nGS-Fundstelle
 43–39
 43–39
 2021-066
+2024-020
+2024-020
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -340,6 +356,8 @@ Erlassdatum
 30.10.2007
 30.10.2007
 29.06.2021
+11.06.2024
+11.06.2024
 
 Vollzugsbeginn
 01.01.1989
@@ -351,6 +369,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.10.2021
+01.08.2024
+01.08.2024
 
 Bestimmung
 Erlass
@@ -362,5 +382,7 @@ Art. 9
 Art. 10
 Art. 11
 Art. 11, Abs. 1
+Art. 5, Abs. 1
+Art. 5, Abs. 1bis
 
 5
