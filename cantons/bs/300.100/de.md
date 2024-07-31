@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241402/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/245279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 Gesundheitsgesetz
 (GesG)
-Vom 21. September 2011 (Stand 1. Juli 2024)
+Vom 21. September 2011 (Stand 1. August 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den
 Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni 2011, *
@@ -994,6 +994,63 @@ Daten zur Erstbehandlung.
 Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und in eine Bekanntgabe ausdrücklich eingewilligt hat. *
 3
 
+VII.10bis. Ausbildung im Bereich der Pflege *
+§ 60a *
+
+Förderung der Ausbildung 4)
+
+Der Kanton fördert die Ausbildung im Bereich der Pflege.
+Er sorgt in Zusammenarbeit mit den Akteuren im Bereich der praktischen Ausbildung von Pflegefachpersonen (Organisationen, die Pflegefachpersonen beschäftigen, Spitäler und Pflegeheime) für die
+Bereitstellung von genügend Plätzen für die praktische Ausbildung zur Pflegefachfrau oder zum Pflegefachmann HF und zur Pflegefachfrau oder zum Pflegefachmann FH sowie zur Fachfrau oder zum
+Fachmann Gesundheit EFZ.
+3
+Er bestimmt für die Akteure im Bereich der praktischen Ausbildung von Pflegefachpersonen die anrechenbaren Leistungen. Er berücksichtigt dabei das Ergebnis der Berechnung der Ausbildungskapazitäten der Akteure im Bereich der praktischen Ausbildung von Pflegefachpersonen und das von ihnen
+erstellte Ausbildungskonzept.
+4
+Er gewährt den Akteuren im Bereich der praktischen Ausbildung von Pflegefachpersonen Beiträge
+für ihre Leistungen in der praktischen Ausbildung.
+5
+Er fördert eine bedarfsgerechte Erhöhung der Anzahl Ausbildungsabschlüsse in der Pflege an der hö heren Fachschule. Zu diesem Zweck gewährt er der höheren Fachschule Beiträge.
+6
+Er gewährt Personen mit Wohnsitz im oder Anknüpfungspunkt an den Kanton zur Sicherung ihres
+Lebensunterhalts Ausbildungsbeiträge für die Ausbildung in Pflege HF oder in Pflege FH.
+7
+Er kann weitere Ausbildungen im Bereich der Pflege fördern, sofern hierfür ein ausgewiesener Bedarf besteht.
+8
+Der Regierungsrat regelt die Einzelheiten. Er erlässt insbesondere Vorschriften über die Zuständigkeiten, die Voraussetzungen und den Umfang der Beiträge sowie das Verfahren für deren Vergabe.
+1
+2
+
+4)
+
+§§ 60a und 60b gelten befristet bis 30. Juni 2032 (KB 08.06.2024)
+
+15
+
+Gesundheitsgesetz
+
+§ 60b *
+
+300.100
+
+Ausbildungspflicht 5)
+
+Die Akteure im Bereich der praktischen Ausbildung von Pflegefachpersonen sind verpflichtet, entsprechend ihren betrieblichen Möglichkeiten Plätze für die praktische Ausbildung zur Pflegefachfrau
+oder zum Pflegefachmann HF und zur Pflegefachfrau oder zum Pflegefachmann FH sowie zur Fachfrau oder zum Fachmann Gesundheit EFZ anzubieten.
+2
+Liegt die erbrachte Ausbildungsleistung der Akteure im Bereich der praktischen Ausbildung von
+Pflegefachpersonen unter der festgelegten Ausbildungsleistung, haben diese eine Ausgleichszahlung
+zu leisten. Die Höhe der Ausgleichszahlung bestimmt sich nach Massgabe der nicht erbrachten Ausbildungsleistung und entspricht höchstens dem dreifachen Betrag der Beiträge für praktische Ausbildungsleistungen gemäss § 60a Abs. 4, welche der Kanton bei der Erfüllung der Ausbildungspflicht
+leisten würde.
+3
+Der Regierungsrat regelt die Einzelheiten. Er erlässt insbesondere Vorschriften über:
+a)
+Umfang und Modalitäten der Ausbildungspflicht sowie deren Ausnahmen;
+b)
+Bemessung und Verwendung der Ausgleichszahlungen sowie Ausnahmen von der Pflicht
+zur Leistung einer Ausgleichszahlung.
+1
+
 VII.11. Auflagen und Bedingungen
 § 61
 Der Regierungsrat kann Leistungsaufträge mit Auflagen und Bedingungen verbinden.
@@ -1019,12 +1076,6 @@ e)
 definitives Verbot der Berufsausübung für das ganze oder einen Teil des Tätigkeitsspektrums.
 1
 
-15
-
-Gesundheitsgesetz
-
-300.100
-
 Für die Verletzung von Berufspflichten zur Fortbildung können nur Disziplinarmassnahmen gemäss
 Abs. 1 Bst. a–c verhängt werden. Für die Verletzung der Schweigepflicht gemäss § 26 Abs. 1 können
 nur Disziplinarmassnahmen gemäss Abs. 1 Bst. a und b verhängt werden.
@@ -1038,6 +1089,16 @@ Bei Verdacht auf schwerwiegende Verletzungen der Berufspflichten ist das zustän
 berechtigt, von den zuständigen Berufsorganisationen sachdienliche Informationen einzuholen und
 diesen zu erteilen.
 2
+
+5)
+
+§§ 60a und 60b gelten befristet bis zum 30. Juni 2032 (KB 08.06.2024)
+
+16
+
+Gesundheitsgesetz
+
+300.100
 
 VIII.2. Strafbestimmungen
 § 63
@@ -1094,14 +1155,8 @@ Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlic
 Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder Liquidatoren angewendet.
 1
 
-16
-
-Gesundheitsgesetz
-
 § 64a *
 1
-
-300.100
 
 Verkaufsverbot von Tabakwaren an Minderjährige
 
@@ -1113,6 +1168,11 @@ kontrollieren;
 b)
 Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten über Automaten verkauft, es sei denn, die Betreiberin oder der Betreiber kann durch geeignete Kontrollen den
 Verkauf an Minderjährige verunmöglichen.
+17
+
+Gesundheitsgesetz
+
+300.100
 
 Für die vom zuständigen Departement durchzuführenden Kontrollen können Testkäufe durch Minderjährige vorgenommen werden.
 2
@@ -1153,17 +1213,17 @@ Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt 
 Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten. *
 1
 
-17
-
-Gesundheitsgesetz
-
-300.100
-
 XI. Übergangs- und Schlussbestimmungen
 XI.1. Bestehende Erlasse
 § 68
 Bestehende Erlasse bleiben in Wirksamkeit, soweit sie den Bestimmungen dieses Gesetzes nicht widersprechen. Dieser Erlass stellt ihre gesetzliche Grundlage dar.
 1
+
+18
+
+Gesundheitsgesetz
+
+300.100
 
 XI.2. Bestehende Bewilligungen
 § 69
@@ -1199,13 +1259,13 @@ g)
 Spitalgesetz vom 26. März 1981.
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der Regierungsrat bestimmt nach
-Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 4)
+Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 6)
 
-4)
+6)
 
 Wirksam seit 1. 1. 2012.
 
-18
+19
 
 300.100
 
@@ -1694,7 +1754,7 @@ KB 09.12.2017
 
 bis
 
-19
+20
 
 300.100
 
@@ -2051,13 +2111,43 @@ eingefügt
 
 KB 13.04.2024
 
-bis
+05.06.2024
+
+01.08.2024
+
+Titel VII.10bis.
+
+eingefügt
+
+KB 08.06.2024
+
+05.06.2024
+
+01.08.2024
+
+§ 60a
+
+eingefügt
+
+KB 08.06.2024
+
+05.06.2024
+
+01.08.2024
+
+§ 60b
+
+eingefügt
+
+KB 08.06.2024
 
 bis
 
 bis
 
-20
+bis
+
+21
 
 300.100
 
@@ -2552,7 +2642,7 @@ bis
 
 bis
 
-21
+22
 
 300.100
 
@@ -2809,6 +2899,36 @@ eingefügt
 
 KB 09.12.2017
 
+Titel VII.10bis.
+
+05.06.2024
+
+01.08.2024
+
+eingefügt
+
+KB 08.06.2024
+
+§ 60a
+
+05.06.2024
+
+01.08.2024
+
+eingefügt
+
+KB 08.06.2024
+
+§ 60b
+
+05.06.2024
+
+01.08.2024
+
+eingefügt
+
+KB 08.06.2024
+
 § 63 Abs. 1, lit. c)
 
 06.12.2017
@@ -2909,4 +3029,4 @@ eingefügt
 
 KB 14.12.2019
 
-22
+23
