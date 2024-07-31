@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.815"
-title: "Studienordnung für den Masterstudiengang Business Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public and Nonprofit Management sowie Unternehmungsentwicklung) an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für den Masterstudiengang Business Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public Management sowie Unternehmensentwicklung) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223721/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ Masterstudiengang Business Administration an der ZHAW
 Studienordnung
 für den Masterstudiengang Business Administration
 (Health Economics and Healthcare Management,
-Innovation and Entrepreneurship, Marketing,
-Public and Nonprofit Management sowie
-Unternehmungsentwicklung) an der Zürcher
-Hochschule für Angewandte Wissenschaften16
+Innovation and Entrepreneurship, Marketing, Public
+Management sowie Unternehmensentwicklung)
+an der Zürcher Hochschule für Angewandte
+Wissenschaften19
 (vom 4. Juni 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
@@ -40,10 +40,10 @@ durchgeführt werden:16
 a.5 Health Economics and Healthcare Management,
 b.11 Innovation and Entrepreneurship,
 c. Marketing,
-d. Public and Nonprofit Management,
-e. Unternehmungsentwicklung.
+d.19 Public Management,
+e.19 Unternehmensentwicklung.
 
-1. 1. 23 - 119
+1. 7. 24 - 125
 
 1
 
@@ -78,10 +78,13 @@ b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 EC
 nicht mindestens gute Leistungen aufweisen, müssen einen Zusatznachweis bestehen.
 4 Einzelheiten zum Zusatznachweis sind im Anhang geregelt.
 5 Falls Studierende mit Vertiefung «Marketing» bei Studienbeginn
-noch keine vertieften Kenntnisse im Themenbereich «Marketing» besitzen, können Nachqualifikationen von bis zu 12 ECTS-Credits verlangt werden. Für allgemeine betriebswirtschaftliche Grundlagenfächer
-kann eine Nachqualifikation von bis zu 30 ECTS-Credits verlangt werden.
+noch keine vertieften Kenntnisse im Themenbereich «Marketing» besitzen, können Nachqualifikationen von bis zu 12 ECTS-Credits verlangt
+werden. Für allgemeine betriebswirtschaftliche Grundlagenfächer kann
+eine Nachqualifikation von bis zu 30 ECTS-Credits verlangt werden.
 Falls Studierende mit Vertiefungen «Health Economics and Healthcare
-Management», «Innovation and Entrepreneurship», «Public and Nonprofit Management» oder «Unternehmungsentwicklung» bei Studienbeginn noch keine vertieften Kenntnisse in den betreffenden Themenbereichen besitzen, können Nachqualifikationen von bis zu 30 ECTSCredits verlangt werden.16
+Management», «Innovation and Entrepreneurship», «Public Management» oder «Unternehmensentwicklung» bei Studienbeginn noch keine
+vertieften Kenntnisse in den betreffenden Themenbereichen besitzen,
+können Nachqualifikationen von bis zu 30 ECTS-Credits verlangt werden.19
 
 b. Zusätzliche
 Zulassungsvoraussetzungen
@@ -139,7 +142,7 @@ eine Nachbesserung anbieten.
 2 Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.10
 3 Die Studienleitung entscheidet über Art, Umfang, Form und Zeitpunkt der Nachbesserung.
 
-1. 1. 23 - 119
+1. 7. 24 - 125
 
 3
 
@@ -195,14 +198,26 @@ Inkrafttreten
 § 20. Diese Studienordnung tritt nach der Genehmigung durch den
 Fachhochschulrat am 1. August 2009 in Kraft.
 
+Aufhebung bisherigen Rechts
+
+§ 21. Die Studienordnung für den Masterstudiengang Business Administration (Marketing) an der Zürcher Hochschule für Angewandte
+Wissenschaften vom 18. September 2008 wird aufgehoben.
+
 4
 
 Masterstudiengang Business Administration an der ZHAW
 
 414.253.815
 
-§ 21. Die Studienordnung für den Masterstudiengang Business Ad- Aufhebung bisministration (Marketing) an der Zürcher Hochschule für Angewandte herigen Rechts
-Wissenschaften vom 18. September 2008 wird aufgehoben.
+G. Übergangsbestimmungen18
+§ 22.18 1 Studierende im Studiengang Business Administration mit Vertiefung
+Vertiefung in Public and Nonprofit Management, die ihr Studium vor Public and
+dem Herbstsemester 2024/2025 begonnen haben, schliessen ihr Stu- Nonprofit
+Management
+dium mit dem Titel «Master of Science ZHAW in Business Administration mit Vertiefung in Public and Nonprofit Management» ab.
+2 Alle anderen Studierenden schliessen mit dem Titel «Master of
+Science ZHAW in Business Administration mit Vertiefung in Public
+Management» ab.
 
 1
 
@@ -232,37 +247,53 @@ seit 1. April 2020.
 seit 1. April 2020.
 14 Eingefügt durch B vom 8. Juli 2021 (OS 77, 15; ABl 2021-10-29). In Kraft seit
 1. Februar 2022.
-15 Fassung gemäss B vom 8. Juli 2021 (OS 77, 15; ABl 2021-10-29). In Kraft seit
-1. Februar 2022.
-16 Fassung gemäss B vom 23. September 2021 (OS 77, 17; ABl 2021-11-12. In
-Kraft seit 1. Februar 2022.
-17 Fassung gemäss B vom 2. Juni 2022 (OS 77, 517; ABl 2022-08-19). In Kraft seit
-1. Januar 2023.
 2
 
-1. 1. 23 - 119
+1. 7. 24 - 125
 
 5
 
 414.253.815
 
+15
+
 Masterstudiengang Business Administration an der ZHAW
 
-Anhang16
+Fassung gemäss B vom 8. Juli 2021 (OS 77, 15; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
+16 Fassung gemäss B vom 23. September 2021 (OS 77, 17; ABl 2021-11-12. In
+Kraft seit 1. Februar 2022.
+17 Fassung gemäss B vom 2. Juni 2022 (OS 77, 517; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+18 Eingefügt durch B vom 1. Juni 2023 (OS 78, 316; ABl 2023-07-21). In Kraft
+seit 1. August 2024.
+19 Fassung gemäss B vom 1. Juni 2023 (OS 78, 316; ABl 2023-07-21). In Kraft
+seit 1. August 2024.
+
+6
+
+Masterstudiengang Business Administration an der ZHAW
+
+414.253.815
+
+Anhang19
 zur Studienordnung für den Masterstudiengang Business
 Administration (Health Economics and Healthcare
-Management, Innovation and Entrepreneurship,
-Marketing, Public and Nonprofit Management sowie
-Unternehmungsentwicklung) an der Zürcher Hochschule
-für Angewandte Wissenschaften
+Management, Innovation and Entrepreneurship, Marketing,
+Public Management sowie Unternehmensentwicklung) an
+der Zürcher Hochschule für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang Business
-Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public and Nonprofit Management sowie Unternehmungsentwicklung) an der Zürcher Hochschule
-für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public Management sowie Unternehmensentwicklung) an der Zürcher Hochschule für Angewandte
+Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS)
+noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann
+bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
-6
+1. 7. 24 - 125
+
+7
