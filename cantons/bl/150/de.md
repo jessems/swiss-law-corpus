@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3800/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3805/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter de
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.01.2024)
+Vom 25.09.1997 (Stand 01.08.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -685,8 +685,8 @@ beschliesst:[^2]
 
 <sup>1</sup> Innert 10 Tagen kann Beschwerde erhoben werden: \*
 
-- a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Abs. 2;
-- a.<sup>bis</sup> \* beim Schulrat gegen Verfügungen der Schulleitung als Anstellungsbehörde;
+- a. \* beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde sowie der Schulleitungen der kantonalen Schulen als Anstellungsbehörde, unter Vorbehalt von Abs. 2;
+- a.<sup>bis</sup> \* beim Schulrat der kommunalen Schulen bzw. beim Gemeinderat, sofern sich die Einwohnergemeinde für ein Führungsmodell mit Schulrat entschieden hat, gegen Verfügungen der Schulleitung als Anstellungsbehörde;
 - b. \* beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle und der Ombudsperson.
 
 <sup>2</sup> Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)[^5].
@@ -750,7 +750,7 @@ GS 32.1008
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19404)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19486)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -830,6 +830,11 @@ GS 32.1008
 | 13.01.2022 | 01.04.2022 | § 38a Abs. 2 | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | § 71 Abs. 1, Bst. b. | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
+| 15.09.2022 | 01.08.2024 | § 71 Abs. 1, Bst. a. | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.016 |
+| 15.09.2022 | 01.08.2024 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.018 |
 | 26.01.2023 | 01.01.2024 | § 7 Abs. 1, Bst. j. | geändert | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | § 9a | eingefügt | GS 2023.088 |
 | 26.01.2023 | 01.01.2024 | § 28 Abs. 2 | eingefügt | GS 2023.088 |
@@ -906,7 +911,10 @@ GS 32.1008
 | § 67 Abs. 2 | 24.09.2009 | 24.09.2009 | aufgehoben | GS 36.1192 |
 | § 71 | 22.02.2001 | 01.04.2002 | totalrevidiert | GS 34.183 |
 | § 71 Abs. 1 | 09.02.2017 | 01.01.2018 | geändert | GS 2017.075 |
+| § 71 Abs. 1, Bst. a. | 15.09.2022 | 01.08.2024 | geändert | GS 2023.016 |
 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | 09.02.2017 | 01.01.2018 | eingefügt | GS 2017.075 |
+| § 71 Abs. 1, Bst. a.<sup>bis</sup> | 15.09.2022 | 01.08.2024 | geändert | GS 2023.016 |
+| § 71 Abs. 1, Bst. a.<sup>bis</sup> | 15.09.2022 | 01.08.2024 | geändert | GS 2023.018 |
 | § 71 Abs. 1, Bst. b. | 16.05.2013 | 01.07.2013 | geändert | GS 38.223 |
 | § 71 Abs. 1, Bst. b. | 09.02.2017 | 01.01.2018 | geändert | GS 2017.075 |
 | § 71 Abs. 1, Bst. b. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
@@ -920,6 +928,8 @@ GS 32.1008
 | Anhang 1 | 09.02.2017 | 01.01.2018 | Inhalt geändert | GS 2017.075 |
 | Anhang 1 | 27.06.2019 | 01.07.2022 | Inhalt geändert | GS 2022.064 |
 | Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
+| Anhang 1 | 15.09.2022 | 01.08.2024 | Inhalt geändert | GS 2023.016 |
+| Anhang 1 | 15.09.2022 | 01.08.2024 | Inhalt geändert | GS 2023.018 |
 | Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.088 |
 
 [^1]: SGS 100
