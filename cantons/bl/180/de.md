@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/3781/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/3783/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden \*
 
 (Gemeindegesetz, GemG)
 
-Vom 28.05.1970 (Stand 01.01.2024)
+Vom 28.05.1970 (Stand 01.08.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1084,6 +1084,8 @@ beschliesst:[^2]
 
 <sup>1</sup> Aufsichtsinstanz über den Gemeinderat ist der Regierungsrat.
 
+<sup>2</sup> Sofern sich die Einwohnergemeinde für ein Führungsmodell mit Gemeinderat entschieden hat, ist die Bildungs-, Kultur- und Sportdirektion Aufsichtsinstanz über den Gemeinderat in Bezug auf alle Fragen des Bildungswesens. \*
+
 ###### § 81 Strafverfahren vor dem Gemeinderat
 
 <sup>1</sup> Bevor eine Strafe gemäss § 46a ausgesprochen wird, ist der oder die Verzeigte anzuhören. Diese Bestimmung gilt nicht für Bussen nach den §§ 20 und 58 dieses Gesetzes. \*
@@ -1227,11 +1229,16 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 #### 3.3.1.5 Die übrigen Gemeindebehörden
 
+###### § 90a \* Führungsmodell der kommunalen Schulen
+
+<sup>1</sup> Sofern die Gemeindeversammlung die Aufgaben des Schulrats gemäss Bildungsgesetz vom 6. Juni 2002 an den Gemeinderat delegiert, legt die Gemeinde in der Gemeindeordnung das für die Primarstufe geltende Führungsmodell fest.
+
 ###### § 91 \* Schulräte
 
 <sup>1</sup> Die Gemeinde legt in der Gemeindeordnung fest:
 
-- a. die Anzahl ihrer Schulräte für Kindergarten, Primarschule und Musikschule;
+- a. \* die Anzahl ihrer Schulräte für die Primarstufe, sofern sich die Einwohnergemeinde nicht für ein Führungsmodell mit Gemeinderat entschieden hat;
+- a<sup>bis</sup>. \* die Anzahl ihrer Schulräte für die Musikschule;
 - b. die Zahl der Mitglieder sowie das Wahlorgan für die Schulräte gemäss Buchstabe a;
 - c. das Wahlorgan für die Mitglieder des Schulrates für die Sekundarschule.
 
@@ -2202,7 +2209,7 @@ GS 24.293
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18836)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18842)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -2785,8 +2792,13 @@ GS 24.293
 | 30.06.2022 | 01.01.2023 | § 46b Abs. 3 | eingefügt | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | § 46b Abs. 4 | eingefügt | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
+| 15.09.2022 | 01.08.2024 | § 80 Abs. 2 | eingefügt | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | § 90a | eingefügt | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | § 91 Abs. 1, Bst. a. | geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | § 91 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | § 185b | eingefügt | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
+| 15.09.2022 | 01.08.2024 | Anhang 1 | Inhalt geändert | GS 2023.018 |
 | 09.02.2023 | 01.07.2023 | Erlasstitel | geändert | GS 2023.032 |
 | 09.02.2023 | 01.07.2023 | § 9 Abs. 2 | geändert | GS 2023.032 |
 | 09.02.2023 | 01.07.2023 | § 49 Abs. 2 | geändert | GS 2023.032 |
@@ -3111,6 +3123,7 @@ GS 24.293
 | § 77a | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 78 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | § 79 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
+| § 80 Abs. 2 | 15.09.2022 | 01.08.2024 | eingefügt | GS 2023.018 |
 | § 81 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 81 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 81 Abs. 1 | 23.10.2014 | 01.07.2015 | geändert | GS 2015.038 |
@@ -3163,7 +3176,10 @@ GS 24.293
 | § 88 Abs. 3 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 88 Abs. 5 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | § 89 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 90a | 15.09.2022 | 01.08.2024 | eingefügt | GS 2023.018 |
 | § 91 | 19.06.2003 | 01.01.2004 | totalrevidiert | GS 34.1211 |
+| § 91 Abs. 1, Bst. a. | 15.09.2022 | 01.08.2024 | geändert | GS 2023.018 |
+| § 91 Abs. 1, Bst. a<sup>bis</sup>. | 15.09.2022 | 01.08.2024 | eingefügt | GS 2023.018 |
 | § 92 | 21.06.2001 | 01.01.2002 | totalrevidiert | GS 34.155 |
 | § 93 | 08.03.2012 | 01.01.2013 | aufgehoben | wg. GS 37.893 |
 | § 94 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
@@ -3389,6 +3405,7 @@ GS 24.293
 | Anhang 1 | 28.01.2021 | 01.07.2021 | Inhalt geändert | GS 2021.043 |
 | Anhang 1 | 30.06.2022 | 01.01.2023 | Inhalt geändert | GS 2022.088 |
 | Anhang 1 | 15.09.2022 | 01.04.2023 | Inhalt geändert | GS 2023.018 |
+| Anhang 1 | 15.09.2022 | 01.08.2024 | Inhalt geändert | GS 2023.018 |
 | Anhang 1 | 09.02.2023 | 01.07.2023 | Inhalt geändert | GS 2023.032 |
 | Anhang 1 | 14.09.2023 | 01.01.2024 | Inhalt geändert | GS 2023.082 |
 
