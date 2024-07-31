@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend Tagesbetreuung von Kindern"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/240596/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kinderbetreuung
 
 Gesetz betreffend Tagesbetreuung von Kindern
 (Tagesbetreuungsgesetz, TBG)
-Vom 8. Mai 2019 (Stand 1. Januar 2023)
+Vom 8. Mai 2019 (Stand 1. August 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 11 Abs. 2 lit. a und § 18 der Verfassung des Kantons Basel-Stadt vom 23. März
 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr 17.1460.01 vom 29. Mai 2018
@@ -48,8 +48,8 @@ Die folgenden Begriffe werden im Rahmen dieses Gesetzes gemäss den nachstehende
 verwendet:
 a)
 «Eltern» sind die Erziehungsberechtigten von Kindern;
-b)
-«Betreuungsbeiträge» sind individuelle, aufgrund der Einkommens- und Vermögensverhältnisse der Eltern berechnete Beiträge des Kantons und der Gemeinden an die Tagesbe treuung in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen;
+b) *
+«Betreuungsbeiträge» sind Beiträge des Kantons und der Gemeinden an die Tagesbetreuung in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen;
 c)
 «Kindertagesstätten» sind Einrichtungen, in denen Kinder regelmässig tagsüber durch
 qualifizierte Fachpersonen und in geeigneten Räumlichkeiten betreut werden;
@@ -67,8 +67,16 @@ Gemeinden, die über das Angebot der Tagesbetreuung informieren, Eltern beraten 
 bei Bedarf Betreuungsplätze in Kindertagesstätten mit Betreuungsbeiträgen vermitteln.
 1
 
+§ 3
+1
+
 1)
 
+Grundsätze
+
+Die familienergänzende Tagesbetreuung:
+a)
+orientiert sich vorrangig am Kindeswohl;
 SG 111.100
 
 1
@@ -77,30 +85,23 @@ SG 111.100
 
 Kinderbetreuung
 
-§ 3
-1
-
-Grundsätze
-
-Die familienergänzende Tagesbetreuung:
-a)
-orientiert sich vorrangig am Kindeswohl;
 b)
-leistet in Ergänzung zur Familie einen wichtigen Beitrag für die frühkindliche Bildung,
-Betreuung und Erziehung;
 c)
-fördert die Kinder gemäss ihren Fähigkeiten und Neigungen und unterstützt die Sprachentwicklung sowie das Deutschsprechen bei fremdsprachigen Kindern;
 d)
-trägt zur Chancengleichheit und Integration der Kinder bei;
 e)
-ermöglicht den Eltern Erwerbsarbeit, Ausbildung, den Erhalt und die Verbesserung der
-beruflichen Qualifikation sowie die Wahrnehmung von Aufgaben im öffentlichen und
-sozialen Bereich und
+
 f)
-unterstützt Arbeitgebende bei der Gewinnung und Erhaltung von Arbeitskräften mit Erziehungspflichten.
 
 § 4
 
+leistet in Ergänzung zur Familie einen wichtigen Beitrag für die frühkindliche Bildung,
+Betreuung und Erziehung;
+fördert die Kinder gemäss ihren Fähigkeiten und Neigungen und unterstützt die Sprachentwicklung sowie das Deutschsprechen bei fremdsprachigen Kindern;
+trägt zur Chancengleichheit und Integration der Kinder bei;
+ermöglicht den Eltern Erwerbsarbeit, Ausbildung, den Erhalt und die Verbesserung der
+beruflichen Qualifikation sowie die Wahrnehmung von Aufgaben im öffentlichen und
+sozialen Bereich und
+unterstützt Arbeitgebende bei der Gewinnung und Erhaltung von Arbeitskräften mit Erziehungspflichten.
 Leistungserbringende
 
 Die Tagesbetreuung wird in der Regel von privaten Leistungserbringenden angeboten.
@@ -152,15 +153,15 @@ b)
 des achten Schuljahres der Primarstufe bei Betreuung in einer Tagesfamilie mit Betreuungsbeiträgen.
 1
 
+Das zuständige Departement und die zuständigen Stellen der Gemeinden können Ausnahmen von der
+Altersbegrenzung bewilligen.
+2
+
 2
 
 815.100
 
 Kinderbetreuung
-
-Das zuständige Departement und die zuständigen Stellen der Gemeinden können Ausnahmen von der
-Altersbegrenzung bewilligen.
-2
 
 § 7
 
@@ -175,12 +176,15 @@ den zuständigen Stellen der Gemeinden.
 Höhe der Betreuungsbeiträge
 
 Der Regierungsrat legt die Höhe der Betreuungsbeiträge fest.
+Er sieht einen Mindestbeitrag vor, der allen Eltern von Kindern mit Wohnsitz im Kanton BaselStadt gewährt wird. *
+2
 Er sieht höhere Beiträge für Säuglinge, Kinder mit besonderem Betreuungsbedarf, Kinder mit Bedarf
-an früher Deutschförderung und Geschwister vor.
+an früher Deutschförderung und Geschwister vor. Ab dem dritten Kind entsprechen die Betreuungsbeiträge den Modellkosten. *
 3
 Das zuständige Departement und die Gemeinden gewähren für spezielle Betreuungszeiten sowie befristet für Härtefälle zusätzliche Beiträge.
 1
-2
+
+1bis
 
 § 9
 
@@ -255,10 +259,12 @@ d)
 in der Regel über mindestens zehn Betreuungsplätze verfügen;
 e)
 im Rahmen ihrer Möglichkeiten Ausbildungsplätze anbieten;
-f)
-ein angemessenes Verhältnis zwischen Praktikums- und Ausbildungsplätzen aufweisen;
-g)
-die branchenüblichen Anstellungsbedingungen einhalten;
+f) *
+…
+g) *
+die branchenüblichen Anstellungsbedingungen einhalten, wobei sich die Entlöhnung des
+Betreuungspersonals nach den massgeblichen Lohnklassen für das Betreuungspersonal
+der Tagesstrukturen der Volksschulen zu richten hat;
 h) *
 Kinder mindestens während der Hälfte der anwesenden Zeit in deutscher Sprache betreuen;
 i) *
@@ -266,9 +272,11 @@ ihren Betrieb langfristig finanzieren können und
 j) *
 einen nach § 18a gewährten Teuerungsausgleich ihren Mitarbeitenden weitergeben.
 
+Kindertagesstätten von Unternehmen können bei Bedarf die Aufnahme auf Kinder von Mitarbeitenden des Unternehmens beschränken. *
+2
 Sie hat im Rahmen der Bewilligung in geeigneter Form nachzuweisen, dass sie diese Anforderungen
 erfüllt.
-2
+1bis
 
 § 14
 
@@ -303,8 +311,6 @@ Das zuständige Departement kann Richtlinien zum Vertragsinhalt erlassen.
 Einhaltung der Bestimmungen über Kindertagesstätten mit Betreuungsbeiträgen
 
 Das zuständige Departement überprüft, ob die Kindertagesstätten mit Betreuungsbeiträgen die Anforderungen erfüllen und die vorstehenden Pflichten einhalten.
-2
-Werden die Anforderungen nicht mehr erfüllt oder die Pflichten nicht eingehalten, so fordert das zu ständige Departement die Kindertagesstätte auf, unverzüglich die nötigen Massnahmen zu treffen.
 1
 
 4
@@ -313,8 +319,10 @@ Werden die Anforderungen nicht mehr erfüllt oder die Pflichten nicht eingehalte
 
 Kinderbetreuung
 
-Sind die Massnahmen erfolglos geblieben oder erscheinen sie von vornherein ungenügend, so entzieht das zuständige Departement der Kindertagesstätte die Berechtigung, Plätze mit Betreuungsbeiträgen anzubieten.
+Werden die Anforderungen nicht mehr erfüllt oder die Pflichten nicht eingehalten, so fordert das zu ständige Departement die Kindertagesstätte auf, unverzüglich die nötigen Massnahmen zu treffen.
 3
+Sind die Massnahmen erfolglos geblieben oder erscheinen sie von vornherein ungenügend, so entzieht das zuständige Departement der Kindertagesstätte die Berechtigung, Plätze mit Betreuungsbeiträgen anzubieten.
+2
 
 § 18
 
@@ -377,10 +385,6 @@ Das zuständige Departement beziehungsweise die zuständigen Stellen der Gemeind
 entwickeln die Leistungen im Sinne dieses Gesetzes und stellen eine bedarfsgerechte Weiterentwicklung des Angebots sicher.
 2
 Sie beziehen die Leistungserbringenden und weitere betroffene Kreise ein.
-3
-Die Leistungserbringenden stellen dem zuständigen Departement die erforderlichen Informationen
-sowie die notwendigen Kennzahlen für statistische Erhebungen zum Angebot und zu den Leistungen
-zur Verfügung.
 1
 
 5
@@ -389,8 +393,12 @@ zur Verfügung.
 
 Kinderbetreuung
 
-Das zuständige Departement berichtet periodisch über die Entwicklung des Angebots und der Leis tungen.
+Die Leistungserbringenden stellen dem zuständigen Departement die erforderlichen Informationen
+sowie die notwendigen Kennzahlen für statistische Erhebungen zum Angebot und zu den Leistungen
+zur Verfügung.
 4
+Das zuständige Departement berichtet periodisch über die Entwicklung des Angebots und der Leis tungen.
+3
 
 § 23
 
@@ -451,9 +459,6 @@ VII. Übergangs- und Schlussbestimmungen
 Nach bisherigem Recht erteilte Bewilligungen bleiben gültig. Änderung, Entzug und Erlöschen richten sich nach neuem Recht.
 2
 Hängige Bewilligungsgesuche werden nach neuem Recht beurteilt.
-3
-Nach bisherigem Recht subventionierte oder mitfinanzierte Tagesheime gelten als Kindertagesstätten
-mit Betreuungsbeiträgen und werden vom zuständigen Departement im Informationssystem aufgenommen.
 1
 
 6
@@ -461,6 +466,10 @@ mit Betreuungsbeiträgen und werden vom zuständigen Departement im Informations
 Kinderbetreuung
 
 815.100
+
+Nach bisherigem Recht subventionierte oder mitfinanzierte Tagesheime gelten als Kindertagesstätten
+mit Betreuungsbeiträgen und werden vom zuständigen Departement im Informationssystem aufgenommen.
+3
 
 Schlussbestimmung
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den
@@ -537,6 +546,70 @@ eingefügt
 
 KB 23.09.2023
 
+18.10.2023
+
+01.08.2024
+
+§ 2 Abs. 1, lit. b)
+
+geändert
+
+KB 11.11.2023
+
+18.10.2023
+
+01.08.2024
+
+§ 8 Abs. 1
+
+eingefügt
+
+KB 11.11.2023
+
+18.10.2023
+
+01.08.2024
+
+§ 8 Abs. 2
+
+geändert
+
+KB 11.11.2023
+
+18.10.2023
+
+01.08.2024
+
+§ 13 Abs. 1, lit. f)
+
+aufgehoben
+
+KB 11.11.2023
+
+18.10.2023
+
+01.08.2024
+
+§ 13 Abs. 1, lit. g)
+
+geändert
+
+KB 11.11.2023
+
+18.10.2023
+
+01.08.2024
+
+§ 13 Abs. 1
+
+eingefügt
+
+KB 11.11.2023
+
+bis
+
+bis
+
 8
 
 815.100
@@ -563,6 +636,56 @@ Erlass
 Erstfassung
 
 KB 11.05.2019
+
+§ 2 Abs. 1, lit. b)
+
+18.10.2023
+
+01.08.2024
+
+geändert
+
+KB 11.11.2023
+
+§ 8 Abs. 1
+
+18.10.2023
+
+01.08.2024
+
+eingefügt
+
+KB 11.11.2023
+
+§ 8 Abs. 2
+
+18.10.2023
+
+01.08.2024
+
+geändert
+
+KB 11.11.2023
+
+§ 13 Abs. 1, lit. f)
+
+18.10.2023
+
+01.08.2024
+
+aufgehoben
+
+KB 11.11.2023
+
+§ 13 Abs. 1, lit. g)
+
+18.10.2023
+
+01.08.2024
+
+geändert
+
+KB 11.11.2023
 
 § 13 Abs. 1, lit. h)
 
@@ -594,6 +717,16 @@ eingefügt
 
 KB 23.09.2023
 
+§ 13 Abs. 1bis
+
+18.10.2023
+
+01.08.2024
+
+eingefügt
+
+KB 11.11.2023
+
 § 18a
 
 20.09.2023
@@ -603,5 +736,7 @@ KB 23.09.2023
 eingefügt
 
 KB 23.09.2023
+
+bis
 
 9
