@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Ordinanza del 26 maggio 2021 sui sistemi d’informazione gestiti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione (Ordinanza sui sistemi d’informazione AD, OSI-AC)"
 short: "OSI-AC"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2021-337-20230901-it-xml-3.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2021-337-20240801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>sui sistemi d’informazione <br>gestiti dall’ufficio di compensa
 
 (Ordinanza sui sistemi d’informazione AD, OSI-AD)
 
-del 26 maggio 202 (Stato 1° settembre 2023)
+del 26 maggio 202 (Stato 1° agosto 2024)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 96*c* capoverso 3 e 109 della legge del 25 giugno 1982[^1] sull’assicurazione contro la disoccupazione (LADI);<br>visti gli articoli 35 capoverso 5 e 41 capoverso 1 della legge del 6 ottobre 1989[^2] <br>sul collocamento (LC);<br>visto l’articolo 25 capoverso 1 della legge del 9 ottobre 1992[^3] <br>sulla statistica federale,
+visti gli articoli 96*c* capoverso 3 e 109 della legge del 25 giugno 1982[^1] <br>sull’assicurazione contro la disoccupazione (LADI);<br>visti gli articoli 35 capoverso 5 e 41 capoverso 1 della legge del 6 ottobre 1989[^2] sul collocamento (LC);*<br>*visto l’articolo 25 capoverso 1 della legge del 9 ottobre 1992[^3] sulla statistica federale;<br>visto l’articolo 21*a*capoverso 1 della legge federale del 16 dicembre 2005[^4] sugli stranieri e la loro integrazione (LStrI),[^5]
 
 ordina:
 
@@ -33,7 +33,7 @@ La presente ordinanza disciplina la gestione e l’utilizzo dei sistemi d’info
 
 <sup>1</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione è responsabile dell’organizzazione, dello sviluppo e della gestione dei sistemi d’informazione di cui all’articolo 83 capoverso 1<sup>bis</sup> LADI.
 
-<sup>2</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione vigila sull’osservanza delle prescrizioni della legge federale del 25 settembre 2020<sup>315</sup> sulla protezione dei dati e può effettuare o far effettuare regolarmente controlli a tal fine.[^4]
+<sup>2</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione vigila sull’osservanza delle prescrizioni della legge federale del 25 settembre 2020<sup>315</sup> sulla protezione dei dati e può effettuare o far effettuare regolarmente controlli a tal fine.[^6]
 
 <sup>3</sup> I responsabili degli uffici e degli organi di cui agli articoli 96*c* LADI e 35 LC provvedono affinché agli utenti dei sistemi d’informazione siano assegnati unicamente i diritti di cui hanno bisogno.
 
@@ -47,9 +47,9 @@ La presente ordinanza disciplina la gestione e l’utilizzo dei sistemi d’info
 
 ###### Art. 4 Conservazione e archiviazione dei dati personali
 
-<sup>1</sup> La conservazione dei dati è retta dall’articolo 125 dell’ordinanza del 31 agosto 1983[^5] sull’assicurazione contro la disoccupazione.
+<sup>1</sup> La conservazione dei dati è retta dall’articolo 125 dell’ordinanza del 31 agosto 1983[^7] sull’assicurazione contro la disoccupazione.
 
-<sup>2</sup> La fornitura all’Archivio federale di documenti digitali è retta dalla legge del 26 giugno 1998[^6] sull’archiviazione.
+<sup>2</sup> La fornitura all’Archivio federale di documenti digitali è retta dalla legge del 26 giugno 1998[^8] sull’archiviazione.
 
 ###### Art. 5 Esportazione di dati nei sistemi d’informazione degli organi esecutivi
 
@@ -108,7 +108,7 @@ Il sistema d’informazione per il collocamento pubblico di cui all’articolo 8
 - b. la collaborazione degli organi dell’assicurazione contro la disoccupazione e del servizio pubblico di collocamento con i collocatori privati e i datori di lavoro;
 - c. la collaborazione degli organi dell’assicurazione contro la disoccupazione e del servizio pubblico di collocamento con la Direzione consolare del Dipartimento federale degli affari esteri per l’adempimento dei compiti di cui all’articolo 25 capoversi 1 e 2 LC;
 - d. il coordinamento e la collaborazione interistituzionale degli organi dell’assicurazione contro la disoccupazione e del servizio pubblico di collocamento con gli organi delle assicurazioni sociali e dell’assistenza sociale;
-- e. la collaborazione degli organi dell’assicurazione contro la disoccupazione e del servizio pubblico di collocamento con le autorità incaricate di controllare l’adempimento dell’obbligo di annunciare i posti vacanti menzionate all’articolo 35 capoverso 3 lettera k LC;
+- e.[^9] la collaborazione degli organi del servizio pubblico di collocamento con le autorità incaricate di controllare l’adempimento dell’obbligo di annunciare i posti vacanti secondo l’articolo 21*a* LStrI;
 - f. l’osservazione del mercato del lavoro e la statistica del mercato del lavoro.
 
 ###### Art. 11 Contenuto e diritti di accesso
@@ -121,7 +121,7 @@ I dati contenuti nel sistema d’informazione e i corrispondenti diritti d’acc
 
 Il sistema d’informazione per l’analisi dei dati del mercato del lavoro di cui all’articolo 83 capoverso 1<sup>bis</sup> lettera c LADI serve a:
 
-- a. tenere una statistica aggiornata per l’osservazione del mercato del lavoro secondo l’articolo 36 LC e i numeri 17 e 150 dell’allegato all’ordinanza del 30 giugno 1993[^7] sulle rilevazioni statistiche;
+- a. tenere una statistica aggiornata per l’osservazione del mercato del lavoro secondo l’articolo 36 LC e i numeri 17 e 150 dell’allegato all’ordinanza del 30 giugno 1993[^10] sulle rilevazioni statistiche;
 - b. garantire la ricerca sul mercato del lavoro secondo l’articolo 73 LADI;
 - c. fornire ai servizi coinvolti indicatori relativi alle prestazioni e alla gestione.
 
@@ -212,9 +212,9 @@ Le funzioni della piattaforma e i corrispondenti diritti di accesso sono indicat
 
 Sono abrogate:
 
-- 1. l’ordinanza SIPAD del 26 ottobre 2016[^8];
-- 2. l’ordinanza O-COLSTA del 1° novembre 2006[^9];
-- 3. l’ordinanza LAMDA del 25 ottobre 2017[^10].
+- 1. l’ordinanza SIPAD del 26 ottobre 2016[^11];
+- 2. l’ordinanza O-COLSTA del 1° novembre 2006[^12];
+- 3. l’ordinanza LAMDA del 25 ottobre 2017[^13].
 
 ###### Art. 27 Entrata in vigore
 
@@ -373,15 +373,16 @@ Legenda:
 |  | SC | AS nel quadro della CII | AI nel quadro della CII | DC | AC |
 |---|---|---|---|---|---|
 | Imprese |  |  |  |  |  |
-| Nome, indirizzo, numero di telefono, numero di fax, indirizzo e-mail, sito Internet, settore, stato dell’impresa, numero di rimando | T | C | T | T | T |
-| Dati RIS (numero RIS, indirizzo, numero di telefono, forma giuridica, dimensione dell’impresa, situazione economica, lingua di lavoro), dati del registro di commercio | T | C | T | T | - |
-| Persone di contatto (funzione, posizione, lingua, indirizzo, numero di telefono, numero di fax, indirizzo e-mail) | T | C | T | T | T |
-| Accordo di collaborazione, attività, raggiungibilità | T | C | T | T | - |
-| Categorie professionali impiegate | T | C | T | T | T |
-| Andamento degli affari (periodo, posti, posti occupati dall’URC, ILR, IPI, numero di persone in cerca d’impiego occupate, assegni) | T | C | T | T | - |
-| Posti a concorso, assegnazioni, offerte d’impiego, ritiro delle offerte (motivo, data), descrizione dei posti, condizioni di lavoro (data di inizio, durata, tasso di occupazione, salario, luogo), attività, requisiti (qualifiche, esperienza, livello formativo, titolo di studio), conoscenze linguistiche richieste, persona di contatto, assegnazioni | T | C | T | T | T |
-| Risultati del *matching* | T | - | T | T | - |
-| Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), servizi e persone competenti, settore d’esercizio, numero di lavoratori interessati | T | - | - | - | - |
+| Nome, indirizzo, numero di telefono, numero di fax, indirizzo e-mail, sito Internet, settore, stato dell’impresa, numero di rimando | T | C | T | T | – |
+| Dati RIS (numero RIS, indirizzo, numero di telefono, forma giuridica, dimensione dell’impresa, situazione economica, lingua di lavoro), dati del registro di commercio | T | C | T | T | – |
+| Persone di contatto (funzione, posizione, lingua, indirizzo, numero di telefono, numero di fax, indirizzo e-mail) | T | C | T | T | – |
+| Accordo di collaborazione, attività, raggiungibilità | T | C | T | T | – |
+| Categorie professionali impiegate | T | C | T | T | – |
+| Andamento degli affari (periodo, posti, posti occupati dall’URC, ILR, IPI, numero di persone in cerca d’impiego occupate, assegni) | T | C | T | T | – |
+| Posti a concorso, assegnazioni, offerte d’impiego, ritiro delle offerte (motivo, data), descrizione dei posti, condizioni di lavoro (data di inizio, durata, tasso di occupazione, salario, luogo), attività, requisiti (qualifiche, esperienza, livello formativo, titolo di studio), conoscenze linguistiche richieste, persona di contatto | T | C | T | T | – |
+| Conferma di ricezione di cui all’articolo 53*b* capoverso 4 dell’ordinanza del 16 gennaio 1991[^14] sul collocamento (nome e indirizzo dell’impresa) | – | – | – | – | T |
+| Risultati del *matching* | T | – | T | T | – |
+| Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), servizie persone competenti, settore d’esercizio, numero di lavoratori interessati | T | – | – | – | – |
 
 Allegato 3
 
@@ -439,10 +440,14 @@ Legenda:
 [^1]: RS 837.0
 [^2]: RS 823.11
 [^3]: RS 431.01
-[^4]: Nuovo testo giusta l’all. 2 n. II 123 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^5]: RS 837.02
-[^6]: RS 152.1
-[^7]: RS 431.012.1
-[^8]: [RU 2016 4073]
-[^9]: [RU 2006 4547; 2011 533 all. n. 7; 2017 177; 2020 815 all.]
-[^10]: [RU 2017 5853]
+[^4]: RS 142.20
+[^5]: Nuovo testo giusta l’all. dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 333).
+[^6]: Nuovo testo giusta l’all. 2 n. II 123 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^7]: RS 837.02
+[^8]: RS 152.1
+[^9]: Nuovo testo giusta l’all. dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 333).
+[^10]: RS 431.012.1
+[^11]: [RU 2016 4073]
+[^12]: [RU 2006 4547; 2011 533 all. n. 7; 2017 177; 2020 815 all.]
+[^13]: [RU 2017 5853]
+[^14]: RS 823.111
