@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.325"
 title: "Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.325-119.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/414.253.325-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23821"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -56,13 +56,13 @@ Die Module werden in deutscher oder englischer Sprache durchgeführt.
 
 # B. Zulassung zum Studium
 
-###### § 7 Voraussetzungen
+###### § 7[^4] Voraussetzungen
 
-Zum Masterstudium wird zugelassen, wer über einen Bachelorabschluss von 180 ECTS-Credits oder über einen gleichwertigen Hochschulabschluss im Fachbereich Facility Management, Immobilienmanagement oder Betriebsökonomie oder in einem verwandten Gebiet verfügt sowie die Eignungsabklärung besteht.
+Zum Masterstudium wird zugelassen, wer über einen Bachelorabschluss von 180 ECTS-Credits oder über einen gleichwertigen Hochschulabschluss im Fachbereich Facility Management, Immobilienmanagement oder Betriebsökonomie oder in einem verwandten Gebiet verfügt und mindestens die Abschlussnote 4,75 gemäss Schweizer Notensystem (6–1) erreicht hat. Die Studiengangleitung entscheidet über die Gleichwertigkeit der Abschlussnote ausländischer Abschlüsse.
 
 ###### § 8 Eignungsabklärung – a. Allgemein
 
-<sup>1</sup> Die ZHAW führt für Bewerberinnen und Bewerber, welche die Zulassungsvoraussetzungen gemäss § 7 erfüllen, ein Verfahren zur Eignungsabklärung durch.
+<sup>1</sup> Bewerberinnen und Bewerber mit einem Bachelorabschluss oder einem gleichwertigen Hochschulabschluss in den Fachbereichen gemäss § 7, deren Abschlussnote weniger als 4,75 beträgt, müssen eine Eignungsabklärung absolvieren.[^4]
 
 <sup>2</sup> In der Eignungsabklärung werden folgende Fähigkeiten überprüft:
 
@@ -106,6 +106,15 @@ Für Bewerberinnen und Bewerber, welche die Zulassungsbedingungen nicht vollstä
 
 <sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,0 oder dem Prädikat «bestanden» bewertet.
 
+###### § 12a[^5] Nachprüfung
+
+<sup>1</sup> Für andere Formen von Leistungsnachweisen als schriftliche Arbeiten kann eine einmalige Nachprüfung angeboten werden, wenn
+
+- a. der Leistungsnachweis mit einer Note zwischen 3,5 und 3,9 oder mit dem Prädikat «nicht bestanden (Nachprüfung möglich)» bewertet wurde und
+- b. die Modulbeschreibung die Möglichkeit einer Nachprüfung vorsieht.
+
+<sup>2</sup> Eine erfolgreiche Nachprüfung wird mit der Note 4,0 oder dem Prädikat «bestanden» bewertet.
+
 ###### § 13 Wiederholung
 
 Wer ein Modul nicht besteht, muss alle Leistungsnachweise des Moduls wiederholen.
@@ -132,7 +141,7 @@ Wer ein Modul nicht besteht, muss alle Leistungsnachweise des Moduls wiederholen
 
 <sup>2</sup> Die Modulnoten werden nach der Anzahl der ECTS-Credits eines Moduls gewichtet.
 
-###### § 17[^4] Titel
+###### § 17[^6] Titel
 
 Der Masterstudiengang wird mit dem Titel «Master of Science ZHAW in Real Estate & Facility Management mit Vertiefung in [gewählten Vertiefungsrichtung]» abgeschlossen.
 
@@ -146,7 +155,7 @@ Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Facil
 
 Studierende, die ihr Studium unter der Studienordnung vom 24. März 2011 aufgenommen und dieses bis Ende Herbstsemester 2022/ 2023 nicht abgeschlossen haben, werden in die Studienordnung vom 5. Mai 2021 überführt.
 
-# Anhang zur Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^4] zur Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -165,4 +174,6 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 76, 379; Begründung siehe ABl 2021-07-23.
 [^2]: Inkrafttreten: 1. November 2021.
 [^3]: LS 414.252.3.
-[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 500; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^4]: Fassung gemäss B vom 7. September 2023 (OS 79, 23; ABl 2023-12-01). In Kraft seit 1. August 2024.
+[^5]: Eingefügt durch B vom 7. September 2023 (OS 79, 23; ABl 2023-12-01). In Kraft seit 1. August 2024.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 500; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
