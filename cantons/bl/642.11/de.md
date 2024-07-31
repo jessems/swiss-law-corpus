@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231284/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2023)
+Vom 13. Mai 2003 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841),
+17. Mai 19841) und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20022), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -43,45 +43,36 @@ An den Nachmittagen vor öffentlichen Ruhetagen wird in der Regel gemäss
 Stundenplan unterrichtet.
 3
 Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Schulen des Kantons für schulfrei erklären.
-§ 4
-Schuleinstellungen
-1
-Für die Bewilligung von Schuleinstellungen an einzelnen Tagen sind zuständig:
-a.
-die Schulleitung bei ungewöhnlichen Witterungsverhältnissen im Einzugsgebiet der Schule;
+
 1) SGS 100
+2) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
-2
-
 642.11
 
-b.
-c.
+2
 
-der Schulrat bei Anlässen im Einzugsgebiet der Schule;
+§ 4
+Schuleinstellungen
+1
+Für die Bewilligung von Schuleinstellungen an einzelnen Tagen sind zuständig:
+a. * die Schulleitung bei ungewöhnlichen Witterungsverhältnissen sowie bei
+Anlässen im Einzugsgebiet der Schule;
+b. * …
+c.
 die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und
 überkantonaler Bedeutung;
-der Kantonale Krisenstab in Katastrophensituationen.
-
 d.
-
+der Kantonale Krisenstab in Katastrophensituationen.
+2
+Die Schulleitung meldet dem Amt für Volksschulen beabsichtigte Schuleinstellungen bei Anlässen im Einzugsgebiet der Schule. *
 § 4a *
 
-Schuleinstellungen für die Umsetzung der Bildungsharmonisierung
-1
-Für die Umsetzung der Bildungsharmonisierung stehen den Schulen bis und
-mit Schuljahr 2016/17 Schuleinstellungen von maximal 4 Unterrichtshalbtagen
-pro Schuljahr zur Verfügung.
-2
-Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprache mit der Schulleitungskonferenz in zeitlicher und inhaltlicher Hinsicht
-festlegen.
-3
-Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
-festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung zuständig.
+…
+
 § 5
 Unterrichtszeiten, Stundenpläne
 1
@@ -184,7 +175,7 @@ kann die Schulleitung bei gleichbleibenden Lernzielen eine Pensenreduktion auf j
 Aus besonderen Gründen kann die Schulleitung in Absprache mit dem Amt
 für Volksschulen Ausnahmen bewilligen.
 4
-Der Unterricht in den Anforderungsniveaus A, E und P erfolgt in den Promoti onsfächern grundsätzlich in getrennten Leistungszügen. Davon ausgenommen
+Der Unterricht in den Anforderungsniveaus A, E und P erfolgt in den Promotionsfächern grundsätzlich in getrennten Leistungszügen. Davon ausgenommen
 ist das Promotionsfach Sport. Weitere Ausnahmen sind bei der Bildung der
 Wahlpflichtkurse möglich, wenn der Unterricht gemäss den niveaudifferenzierten Anforderungen des Stufenlehrplans gewährleistet ist. *
 5
@@ -253,13 +244,12 @@ Persönliche Gründe.
 § 13
 Verfahren, Zuständigkeiten *
 1
-Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschulen den Klassenbildungsplan des Sekundarschulkreises und die Klassenbildungspläne der einzelnen Schulstandorte zur Bewilligung und setzen ihre
-Schulräte darüber in Kenntnis.
+Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschulen den Klassenbildungsplan des Sekundarschulkreises und die Klassenbildungspläne der einzelnen Schulstandorte zur Bewilligung. *
 2
 Das Amt für Volksschulen bewilligt die Klassenbildung der Sekundarschulkreise und entscheidet in diesem Zusammenhang über die Zuweisung der
 Schüler und Schülerinnen zu den Sekundarschulstandorten innerhalb und ausserhalb des Sekundarschulkreises ihres Wohnorts (Klassenbildungsprozess). *
 2bis
-Mit der Bewilligung des Amts für Volksschulen ist die Klassenbildung abge schlossen. *
+Mit der Bewilligung des Amts für Volksschulen ist die Klassenbildung abgeschlossen. *
 3
 …*
 4
@@ -438,12 +428,7 @@ Inhalt
 1
 Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen
 und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
-2
-Das Schulprogramm enthält insbesondere:
-a.
-das pädagogische Konzept der Schule;
-b.
-die Organisation der Schule;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -452,59 +437,52 @@ GS 34.0968
 
 642.11
 
-c.
-
-die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
-Erziehungsberechtigten, den Behörden und anderen Schulen;
-die Form der Mitsprache der Schülerinnen und Schüler;
-die Massnahmen bezüglich Prävention und Gesundheitsförderung;
-die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
-die Bereiche und die Durchführung der internen Evaluation;
-die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
-das Vorgehen in Konfliktfällen;
-den Einsatz der finanziellen Mittel;
-die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter;
-das Medienkonzept;
-das Konzept über die Laufbahn inkl. der Betreuung von in der schulischen bzw. beruflichen Laufbahn gefährdeten Schülerinnen und Schüler.
-
-d.
+Das Schulprogramm gibt neben den in den §§ 59 und 60d des Bildungsgesetzes vom 6. Juni 20023) vorgesehenen Bereichen insbesondere Auskunft über: *
+a. * …
+b. * …
+c. * die Zusammenarbeit innerhalb der Schule, mit den Behörden und anderen Schulen;
+d. * …
 e.
+die Massnahmen bezüglich Prävention und Gesundheitsförderung;
 f.
-g.
+die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
+g. * die Bereiche der internen Evaluation;
 h.
+die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
 i.
+das Vorgehen in Konfliktfällen;
+*
 j.
-k. *
-l. *
-m. *
+…
+k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+und der Gleichstellung der Geschlechter;
+l. * das Medien-/ICT-Konzept;
+m. * das Konzept über die Laufbahn inkl. der Betreuung von in der schulischen bzw. beruflichen Laufbahn gefährdeten Schülerinnen und Schüler;
+n. * die Klärung der Rollen, Kompetenzen und Zuständigkeiten in der Schule.
+2
 
-4.2 Interne Evaluation
+4.2 Qualität und Aufsicht *
+4.2.1 Qualitätsentwicklung und -sicherung *
 § 29
-Zielsetzung
+Auftrag und Umsetzung *
 1
-Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
+Die Qualitätsentwicklung und -sicherung richtet sich nach § 60a ff. des Bildungsgesetzes vom 6. Juni 20024). *
 § 30
-Inhalt
+Inhalt der internen Evaluation *
 1
-Die interne Evaluation nimmt insbesondere Bezug auf:
+Die interne Evaluation auf der Ebene der Schule als Organisation hat zum
+Ziel, Grundlagen zur Verbesserung der Abläufe, der Strukturen und der Schulkultur zu erhalten und Rechenschaft zu geben. Sie umfasst insbesondere: *
 a.
 die Überprüfung des Schulprogramms und dessen Realisierung;
+*
 b.
-den Unterricht der Lehrerinnen und Lehrer;
-c.
-die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
+…
+c. * die Nutzung der Ergebnisse der Leistungsmessungen der Schülerinnen
+und Schüler;
 d.
 die Arbeit der Schulleitung.
-§ 31
-Durchführung
-1
-Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
-2
-Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
-3
-Das System der internen Evaluation wird im Rahmen des Schulprogramms
-durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
+3) SGS 640
+4) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -514,67 +492,170 @@ GS 34.0968
 
 642.11
 
-Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
-Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
-4
+Die interne Evaluation auf der Ebene des Unterrichts hat zum Ziel, Grundlagen zur Sicherung und Steigerung der Unterrichtsqualität der einzelnen Lehrerinnen und Lehrer zu erhalten. *
+2
 
-4.3 Externe Evaluation
-§ 32
-Zielsetzung
+§ 31
+Durchführung und Massnahmen *
 1
-Die externe Evaluation ergänzt die interne Evaluation und wird auf diese abgestimmt.
+Die Schülerinnen und Schüler, die Erziehungsberechtigten, die Lehrerinnen
+und Lehrer, die weiteren Mitarbeitenden im pädagogischen, administrativen
+und ergänzenden Bereich sowie die abnehmenden Schulen und Institutionen
+werden in angemessener Form in die interne Evaluation einbezogen. *
 2
-Die externe Evaluation bezweckt insbesondere:
-a.
-die Überprüfung und Bewertung des Verfahrens der internen Evaluation;
-b.
-die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
-c.
-die Vermittlung von Steuerungswissen für die Weiterentwicklung der
-Schule;
-d.
-die Beschaffung von Steuerungswissen für die Weiterentwicklung des
-kantonalen Bildungssystems.
-§ 33
-Inhalt
-1
-Die externe Evaluation nimmt insbesondere Bezug auf:
-a.
-die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
-b.
-die Unterrichtsqualität;
-c.
-die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
-d.
-die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und
-Schüler;
-e.
-die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
-f.
-die Verwendung der finanziellen Mittel;
-g.
-die Integration der Genderthematik als Querschnittsaufgabe.
-§ 34
-Durchführung
-1
-Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
-2
-Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationsteams durchgeführt, die vom Amt für Volksschulen eingesetzt werden.
+…*
 3
-Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
-externen Evaluation fest.
+…*
+4
+Die Schulleitung wertet die Resultate auf Ebene der Schule als Organisation
+aus. Sie erarbeitet unter Mitwirkung des Schulrats die Massnahmen und unterbreitet sie diesem zur Genehmigung. Diese fliessen in die Schulentwicklungsplanung ein und werden dem Amt für Volksschulen zur Kenntnis gebracht. *
+5
+Die Lehrerinnen und Lehrer reflektieren ihren Unterricht regelmässig unter
+Einbezug der Ergebnisse der internen Evaluation auf Ebene des Unterrichts
+und passen ihren Unterricht aufgrund der gewonnenen Erkenntnisse an. *
+4.2.2 Aufsicht *
+§ 31a * Auftrag und Umsetzung
+1
+Die Aufsicht richtet sich nach den §§ 61a und 61b des Bildungsgesetzes vom
+6. Juni 20025).
+2
+Das Amt für Volksschulen hat im Rahmen der Aufsicht insbesondere folgende
+Aufgaben:
+a.
+Es befragt die Schulen regelmässig zu massgeblichen, den kantonalen
+Bildungsauftrag betreffenden Bereichen.
+b.
+Es wertet die Ergebnisse der Befragungen zusammen mit vorliegenden
+Kennzahlen aus.
+c.
+Es kann zusätzlich die Einhaltung der Vorgaben des Bundes und des
+Kantons untersuchen, die mit der Erfüllung des Bildungsauftrags im Zusammenhang stehen.
+d.
+Es gibt periodisch Audits in Auftrag, die unter Einbezug der Beteiligten
+vor Ort ein Bild der Qualität der Arbeit an der Schule vermitteln. Sie zieht
+hierfür aussenstehende Expertinnen und Experten bei und kann Aufträge
+an Dritte erteilen.
+e.
+Es kann eine vertiefte Analyse in Auftrag geben, wenn die Funktion der
+Schule in einem oder mehreren Bereichen nicht gegeben oder gefährdet
+ist oder aber gefährdet sein könnte.
+5) SGS 640
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
+642.11
+
 11
+
+§ 31b * Massnahmen
+1
+Die Schulleitung wertet die Ergebnisse der Aufsichtsprozesse aus. Sie erarbeitet unter Mitwirkung des Schulrats und unter Einbezug der Mitarbeitenden
+und gegebenenfalls nach Rücksprache mit dem Amt für Volkschulen geeignete
+Massnahmen, um die Erkenntnisse und Anforderungen aus den Aufsichtsprozessen angemessen umzusetzen und unterbreitet sie dem Amt für Volksschulen.
+2
+Die vom Amt für Volksschulen beschlossenen Massnahmen fliessen in die
+Schulentwicklungsplanung ein und werden bei Bedarf von diesem begleitet.
+§ 31c * Inhalte der Befragungen im Rahmen der Aufsicht
+1
+Das Amt für Volksschulen führt die Befragungen im Rahmen der Aufsicht insbesondere zu folgenden Bereichen durch:
+a.
+zu Schul- und Personalführung;
+b.
+zum Schulprogramm, inklusive Schulentwicklungsplanung;
+c.
+zur Qualitätsentwicklung und -sicherung.
+2
+Es gibt den Schulen eine schriftliche Rückmeldung, gegebenenfalls verbunden mit Handlungsempfehlungen.
+4.3 … *
+§ 32 *
+
+…
+
+§ 33 *
+
+…
+
+§ 34 *
+
+…
+
+4a Schulpool *
+§ 34a * Zweck
+1
+Der Schulpool dient der Ressourcierung von kantonalen und schuleigenen
+Spezialfunktionen und -aufgaben, die von Lehrpersonen im erweiterten Berufsauftrag erbracht werden oder von Dritten übernommen werden.
+§ 34b * Umfang
+1
+Der Schulpool der Sekundarschulen wird durch die Trägerschaft je Sekundarschule wie folgt ressourciert:
+a.
+Sockel CHF 5000.– und pro Klasse CHF 1'400.–;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+12
 
 642.11
 
-Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amts für Volksschulen einen Bericht, der seine
-Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
-enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
-4
+b.
+
+Gesundheitsförderung (als integraler Bestandteil der Schülerpauschale):
+Sockel CHF 2'000.– und pro Klasse CHF 300.–;
+c.
+Gesamtstundenplanlegung:
+1.
+für 1–9 Klassen 1 Lektion;
+2.
+für 10–29 Klassen 2 Lektionen;
+3.
+für 30–49 Klassen 3 Lektionen;
+4.
+für 50–69 Klassen 4 Lektionen;
+d.
+Laufbahnverantwortliche oder Laufbahnverantwortlicher: 2 Lektionen;
+e.
+technischer ICT-Support: CHF 9'000.– pro Schulanlage;
+*
+f.
+Beauftragte oder Beauftragter Berufswegbereitung (BWB): 1 Lektion pro
+Schulanlage sowie zusätzliche Lektionen in Abhängigkeit der Klassen
+des Vorjahres gemäss Zuweisung durch das Amt für Volksschulen bis zu
+einem Maximum von insgesamt 300 Stellenprozenten für alle Sekundarschulen;
+g. * schulinterne Begleitung Unterrichtende ohne Lehrdiplom: 1 Lektion pro
+Begleitung;
+h. * schulinterne Begleitung Berufseinsteigende mit Lehrdiplom: 1/2 Lektion
+pro Begleitung.
+2
+Bis und mit Schuljahr 2027/28 stehen den Sekundarschulen für den
+pädagogischen ICT-Support (PICTS) folgende maximalen Vergütungen zur
+Verfügung:
+a.
+PICTS-Initialisierung: 1/12 Lektion pro Klasse;
+b.
+PICTS-Beratung: ¼ Lektion pro Klasse;
+c.
+PICTS-Multiplikatorin bzw. PICTS-Multiplikator: ¼ Lektion pro PICTSMultiplikatorin oder PICTS-Multiplikator, wobei je 10 Lehrpersonen
+1 PICTS-Multiplikatorin oder PICTS-Multiplikator eingesetzt wird.
+3
+Vergütungen in Franken können in Lektionen umgerechnet werden. Dabei gilt
+für 1 Jahreslektion der Gegenwert von CHF 4'500.–.
+§ 34c * Verteilung und Rechenschaft
+1
+Die Schulleitung nimmt die Verteilung des Schulpools vor. Der Konvent ist
+vorgängig anzuhören.
+2
+Die Schulleitung legt gegenüber dem Amt für Volkschulen und dem Schulrat
+jährlich Rechenschaft über die Verwendung der Mittel ab.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+13
+
+642.11
 
 5 Schulbeteiligte
 5.1 Schülerinnen und Schüler
@@ -587,11 +668,9 @@ Gründe vorliegen.
 Für die Bewilligung von Beurlaubungen sind zuständig:
 a.
 die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
-b.
-die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung
-von Wochenenden oder Ferien;
-c.
-der Schulrat auf Antrag der Schulleitung bei mehr als 2 Wochen.
+b. * die Schulleitung ab 1 Tag sowie bei der Verlängerung von Wochenenden
+oder Ferien;
+c. * …
 3
 Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
 für eine einheitliche Praxis innerhalb der Schule.
@@ -611,22 +690,23 @@ Elternabende
 1
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-12
-
-642.11
-
 § 39
 Informationspflicht
 1
 Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+14
+
+642.11
+
 § 39a * Kostenbeiträge der Erziehungsberechtigten
 1
-Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms als Beitrag an die Kosten von Schul veranstaltungen ausserhalb des Unterrichts sowie von Lagern die effektiven
+Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms als Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts sowie von Lagern die effektiven
 Kosten, jedoch maximal CHF 16.– pro Tag. *
 2
 …*
@@ -644,16 +724,19 @@ des Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
 § 41
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
-Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
-a.
-Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
-b.
-Er arbeitet unter der Federführung der Schulleitung das Schulprogramm
-und schulinterne Erlasse aus.
-c.
-Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
+Die Aufgaben des Lehrerinnen- und Lehrerkonvents richten sich nach
+§ 74 Abs. 2 des Bildungsgesetzes vom 6. Juni 20026). Zudem hat er folgende
+Aufgaben: *
+a. * Er nimmt zuhanden der Rektorin oder des Rektors Stellung zur Organisation der Schulleitung.
+b. * Er nimmt zu schulinternen Erlassen Stellung.
+c. * Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat und seine
+Vertretung bei der Anstellung von Schulleitungsmitgliedern.
+*
 d.
-Er nimmt zu wichtigen Fragen der Schule Stellung.
+Er wählt seine Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
+2
+Er bespricht seine Aufgabenerfüllung und die Beteiligung der Schulleitung an
+den Konventen vorgängig mit dieser. *
 § 42
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 1
@@ -666,124 +749,8 @@ b.
 weitere Rechte und Pflichten der Mitglieder;
 c.
 die Leitung und das Protokoll;
-d.
-den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
-* Änderungstabellen am Schluss des Erlasses
+6) SGS 640
 
-GS 34.0968
-
-642.11
-
-13
-e.
-
-die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
-
-6 Leitung und Aufsicht
-6.1 Schulleitung
-§ 43
-Amtsauftrag
-1
-Die Schulleitungen haben folgenden Auftrag:
-a.
-Sie sind für die pädagogischen, personellen, organisatorischen und
-administrativen Belange ihrer Schulen zuständig.
-b.
-Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
-c.
-Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
-Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
-d.
-Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen.
-e.
-Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
-zusammen.
-2
-Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
-nichtunterrichtenden Schulpersonal in personellen, organisatorischen und
-administrativen Fragen weisungsbefugt.
-3
-Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
-§ 44
-Organisation, Zusammensetzung, Konstituierung
-1
-Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
-Schulrat festgelegt. Sie ist vorgängig dem Lehrerinnen- und Lehrerkonvent zur
-Stellungnahme vorzulegen.
-2
-Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
-(Rektor/Rektorin). Co-Vorsitzende sind möglich.
-3
-…*
-4
-Im Übrigen konstituiert sich die Schulleitung selbst.
-§ 45
-Pflichtenheft
-1
-Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
-a.
-Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
-zu.
-b.
-Sie genehmigt die Stundenpläne.
-c.
-Sie besucht die Lehrerinnen und Lehrer im Unterricht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-14
-
-642.11
-
-d.
-
-Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
-die Personalakten.
-e.
-Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
-f.
-Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
-Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
-g.
-Sie führt im Auftrag des Schulrats die interne Evaluation der Schule
-durch.
-h.
-Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Evaluation um.
-i.
-Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
-Mentoren bei.
-ibis. * Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
-j.
-Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
-k.
-Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
-in Schulfragen.
-l.
-Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
-von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
-m. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
-und Anlässen beurlauben.
-n.
-Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
-einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb
-der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
-o.
-Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
-einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern.
-p.
-Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
-q.
-Sie leitet das Sekretariat der Schule.
-r. * Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
-Busse gegenüber den Erziehungsberechtigten.
-s. * Sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
-2
-Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
-§ 45a * Jährliche Finanzkompetenz
-1
-Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens
-CHF 1'000.– pro Schule zulasten des Kantons.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -792,56 +759,52 @@ GS 34.0968
 
 642.11
 
-§ 46 *
-Schulleitungskonferenz
+d.
+
+den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
+die Wahl seiner Vertretung im Schulrat sowie im Anstellungsverfahren der
+Schulleitungsmitglieder; die Vertretung besteht aus höchstens 2 Personen;
+die Wahl seiner Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
+
+e. *
+f. *
+
+6 Leitung *
+6.1 Schulleitung
+§ 43 *
+Amtsauftrag
 1
-Die Schulleitungen der Sekundarschulen bilden eine Schulleitungskonferenz.
+Der Auftrag der Schulleitungen richtet sich nach den Bestimmungen des Bildungsgesetzes vom 6. Juni 20027) sowie nach § 2 der Verordnung für die
+Schulleitungen und die Schulsekretariate vom 13. Mai 20038).
 2
-Die Schulleitungen der Sonderschulen und Einrichtungen der Sonderschulung geniessen ein permanentes Gastrecht.
+Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
+nicht unterrichtenden Schulpersonal in personellen, organisatorischen und
+administrativen Fragen weisungsbefugt.
 3
-Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben:
-a.
-Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
-Sekundarschule betreffenden Erlassen Stellung.
-b.
-Sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise.
-c.
-Sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
-der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird,
-wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
-4
-Eine Vertretung des Amts für Volksschulen nimmt an den Konferenzen teil.
-5
-Der Konferenzvorstand hat folgende Aufgaben:
-a.
-Er orientiert die Schulleitungen über geplante und laufende Aktivitäten
-und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei
-der operativen Unsetzung des Bildungsauftrags.
-b.
-Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
-c.
-Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zulasten des Kantons zu.
-6.2 Schulrat
-§ 47
-Aufgaben
+Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
+§ 44 *
+
+…
+
+§ 45 *
+Pflichtenheft
 1
-Der Schulrat hat insbesondere folgende Aufgaben:
+Das Pflichtenheft der Schulleitungen richtet sich grundsätzlich nach den Bestimmungen des Bildungsgesetzes vom 6. Juni 20029) sowie nach § 20 der
+Verordnung für die Schulleitungen und die Schulsekretariate vom
+13. Mai 200310).
+2
+Die Schulleitungen haben zudem folgende Aufgaben:
 a.
-Er verabschiedet das Budget und die Abrechnung der Schule zuhanden
-des Amts für Volksschulen.
+Sie sorgen in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der Schule und sprechen diese mit anderen Schulen im Einzugsgebiet ab.
 b.
-Er legt auf Antrag der Schulleitung deren Organisation fest.
+Sie sorgen für die Integration der Schulsozialarbeit am Schulstandort.
 c.
-Er unterstützt die Lehrkräfte in ihrem Auftrag.
-§ 48
-Vertretung der Lehrerinnen und Lehrer
-1
-Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist
-möglich.
-§ 49
-Unterrichtsbesuche
-1
-Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchführen.
+Sie bewilligen Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
+7) SGS 640
+8) SGS 647.12
+9) SGS 640
+10) SGS 647.12
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -850,9 +813,79 @@ GS 34.0968
 
 642.11
 
-Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
-Lehrerinnen und Lehrer.
+Der Aufgabenkatalog kann ergänzt werden und wird dem Bedarf entsprechend ressourciert.
+3
+
+§ 45a * Jährliche Finanzkompetenz
+1
+Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens
+CHF 1'000.– pro Schule zulasten des Kantons.
+6.1a Schulleitungskonferenz *
+§ 46 *
+Schulleitungskonferenz
+1
+Gemäss § 82e Abs. 1 des Bildungsgesetzes vom 6. Juni 200211) bilden die
+Rektorinnen und Rektoren der Sekundarschulen eine Schulleitungskonferenz.
+Bei Co-Rektoraten vertritt 1 Rektorin oder Rektor die Schule. *
 2
+Die Rektorinnen oder Rektoren der Sonderschulen und Einrichtungen der
+Sonderschulung geniessen ein permanentes Gastrecht. *
+2bis
+Die Konferenz untersteht dem Amt für Volksschulen und wird von diesem
+geleitet. *
+2ter
+Ihre Aufgaben richten sich nach § 82e Abs. 2 Bildungsgesetz12). *
+3
+Ihr obliegen zudem insbesondere folgende Aufgaben: *
+a. * …
+b. * Sie wählt einen Vorstand, der aus maximal 5 Mitgliedern besteht. Dabei
+beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise.
+c. * Sie erlässt in Absprache mit dem Amt für Volksschulen eine Geschäftsordnung.
+4
+…*
+5
+Der Vorstand hat folgende Aufgaben: *
+a. * Er orientiert die Schulleitungen über geplante und laufende Aktivitäten
+und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei
+der operativen Umsetzung des Bildungsauftrags.
+abis. * Er bereitet zusammen mit dem Amt für Volksschulen die Schulleitungskonferenz und die erweiterte Schulleitungskonferenz vor und lädt nach
+Rücksprache mit dem Amt für Volksschulen die Konrektorinnen und Konrektoren sowie die nicht vertretenen Co-Rektorinnen und Co-Rektoren zu
+den erweiterten Schulleitungskonferenzen ein und leitet diese.
+ater. * Er ist verantwortlich für Vernehmlassungen und Stellungnahmen gemäss
+§ 82e Abs. 2 Bst. e Bildungsgesetz13).
+b. * Er bestimmt ein Präsidium; Co-Präsidien sind möglich.
+11) SGS 640
+12) SGS 640
+13) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+17
+
+642.11
+
+c. *
+
+Er teilt seinen Mitgliedern in Absprache mit dem Amt für Volksschulen die
+ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen
+zulasten des Kantons zu.
+
+6.2 Schulrat
+§ 47
+Aufgaben
+1
+Die Aufgaben des Schulrats richten sich nach § 82i des Bildungsgesetzes
+vom 6. Juni 200214).
+§ 48
+Vertretung der Lehrerinnen und Lehrer
+1
+Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist
+möglich.
+§ 49 *
+
+…
 
 § 50
 Jährliche Finanzkompetenz
@@ -863,28 +896,33 @@ zulasten des Kantons.
 § 51
 Aufgaben
 1
-Das Amt für Volksschulen ist zuständig für alle Belange der Sekundarstufe I,
-die durch Gesetz und die Verordnung nicht anderen Organen übertragen
-sind. *
+Das Amt für Volksschulen hat in der Führung der Schulen der Sekundarstufe I die in § 82j des Bildungsgesetzes vom 2. Juni 200215) der Bildungs-, Kulturund Sportdirektion zugeordneten Aufgaben. *
 2
-Es hat insbesondere folgende Aufgaben: *
+Es hat zudem insbesondere folgende Aufgaben: *
 a.
 die Steuerung der Sekundarstufe I, insbesondere die Budgetierung in Zusammenarbeit mit dem Generalsekretariat der BKSD;
-b.
-die Beratung der Schulräte und Schulleitungen;
-c.
-die Genehmigung der Klassenbildung und die Genehmigung der Ausnahmen der Kursbildung der Sekundarstufe I;
+b. * …
+c. * die Genehmigung der Klassenbildung zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers sowie die Genehmigung von Ausnahmen der Kursbildung der Sekundarstufe I;
 d.
 die Bewilligung und Beaufsichtigung der Privatschulen und der privaten
 Schulung auf der Sekundarstufe I;
-e.
-die Beurteilung der Schulleitungen im Unterricht zuhanden des Schulrats;
-f.
-das Führen von jährlichen Betriebsgesprächen mit den Schulleitungen;
+e. * …
+f. * das Führen von regelmässigen Entwicklungsgesprächen;
+14) SGS 640
+15) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+18
+
+642.11
+
 g.
+
 die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals;
-h.
-die Antragsstellung zu Lehrmitteln und Lehrplänen zuhanden des Bildungsrats;
+h. * die Antragsstellung zu Lehrplänen zuhanden des Bildungsrats;
 i.
 die Koordination der Inhalte der Schulfächer, der fachübergreifenden
 Themen und der überfachlichen Kompetenzen;
@@ -898,28 +936,17 @@ die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von
 m. die Sicherstellung des Angebots BerufsWegBereitung (BWB) auf der Sekundarstufe I;
 n.
 die Einsetzung der Fachpersonen und Mentorinnen und Mentoren auf Antrag der Schulleitung sowie der Expertinnen und Experten für die Begleitung von Sachgeschäften;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-17
-
-642.11
-
-o.
-
-die Sicherstellung und Begleitung von Prozess-, Themen- und Betriebsevaluationen;
-p.
-die Kontrolle der Einhaltung von den kantonalen Regelungen;
-q.
-den Erlass von Reglementen für die Schulen nach Rücksprache mit dem
-Schulträger;
+o. * …
+p. * …
+q. * den Erlass von Reglementen für die Sekundarschulen.
 r. * …
-s. * die Festlegung der Leitungszeit der Schulleitungen und der Arbeitszeit
-der Schulsekretariate und deren Überprüfung.
+s. * …
 3
-Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
-das Amt für Volksschulen auf Antrag der Schulleitung, bzw. des Schulrats. *
+Es entscheidet auf Antrag der Schulleitung über Ausnahmen in Bezug auf
+Regelungen in dieser Verordnung. *
+4
+Es ist zuständig für alle Belange der Sekundarstufe I, die durch Gesetz und
+die Verordnung nicht anderen Organen übertragen sind. *
 
 7 Disziplinarwesen
 § 52 *
@@ -938,8 +965,18 @@ e.
 Aussprache mit den Erziehungsberechtigten;
 f.
 schriftlicher Verweis zuhanden der Erziehungsberechtigten;
-g. * ...
+*
+g.
+...
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+19
 h.
+
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 i.
@@ -953,14 +990,6 @@ dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände b
 Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
 des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren
 Schülers verlangen. Die Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass eine solche gerechtfertigt ist.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-18
-
-642.11
-
 § 53 *
 Massnahmen der Schulleitung
 1
@@ -969,33 +998,28 @@ a.
 zusätzliche Arbeit in der schulfreien Zeit;
 b.
 befristeter Ausschluss von einzelnen Schulfächern;
-c.
-Schulausschluss bis zu 10 Schultagen, wobei die Schulleitung für die
-Dauer des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt;
+c. * …
 d.
 Versetzung in eine andere Klasse;
-e. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
-Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
-§ 53a * Massnahmen des Schulrates
-1
-Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Zur Sicherstellung der angemessenen
-Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel
-der Wiedereingliederung hört der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an. *
-2
-Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Kindes- und Erwachsenenschutzbehörde fehlbare Schülerinnen und Schüler aus
-der Schule ausschliessen. *
+*
+e.
+Androhung des Schulausschlusses bis zu 8 Wochen;
+f. * Schulausschluss von bis zu 8 Wochen nach Anhörung des Amts für
+Volksschulen, wobei die Schulleitung für die Dauer des Ausschlusses
+angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt;
+*
+g.
+unbefristeter Schulausschluss in Absprache mit dem Amt für Volksschulen und nach vorgängiger Anhörung der Kindes- und Erwachsenenschutzbehörde.
+§ 53a *
+
+…
+
 § 53b * Verhältnismässigkeit
 1
 Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein.
 2
 Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
-§ 53c * Rechtliches Gehör
-1
-Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Abs. 1 Bst. d–h, § 53 und § 53a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
-2
-Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des
-Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1003,9 +1027,16 @@ GS 34.0968
 
 642.11
 
-19
-8 Übergangsbestimmungen
+20
 
+§ 53c * Rechtliches Gehör
+1
+Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Abs. 1 Bst. d–h und § 53 vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich. *
+2
+Vor der Verfügung von Disziplinarmassnahmen der Schulleitung gemäss § 53
+sind auch die Erziehungsberechtigten anzuhören. *
+
+8 Übergangsbestimmungen
 § 54
 Spezielle Förderung an der Sekundarschule
 1
@@ -1013,7 +1044,7 @@ Bis zur Einführung des 2-jährigen Werkjahres wird das Werkjahr im 9. Schuljahr
 2
 Bis zur Einführung des 2-jährigen Werkjahres werden die Schülerinnen und
 Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer
-Stelle mit Integrativer Schulung in Regelklassen gefördert. 2)
+Stelle mit Integrativer Schulung in Regelklassen gefördert.16)
 § 54a *
 
 …
@@ -1029,26 +1060,20 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Regierungsratsverordnung vom 16. April 1963 3) über die Aufsicht und das
-Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
+Regierungsratsverordnung vom 16. April 196317) über die Aufsicht und
+das Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
 b.
-Regierungsratsverordnung vom 4. Dezember 1984 4) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+Regierungsratsverordnung vom 4. Dezember 198418) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
 c.
-Verordnung vom 28. August 20015) über das Werkjahr.
+Verordnung vom 28. August 200119) über das Werkjahr.
 § 56
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
-
-2)
-3)
-4)
-5)
-
-Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-GS 22.426, SGS 647.22
-GS 28.773, SGS 642.13
-GS 34.250, SGS 642.53
+16) Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+17) GS 22.426, SGS 647.22
+18) GS 28.773, SGS 642.13
+19) GS 34.250, SGS 642.53
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1056,7 +1081,7 @@ GS 34.0968
 
 642.11
 
-20
+21
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -1123,7 +1148,7 @@ GS 35.292
 
 01.08.2006
 
-§ 14 Abs. 1, lit. d.
+§ 14 Abs. 1, Bst. d.
 
 aufgehoben
 
@@ -1303,7 +1328,7 @@ GS 37.861
 
 01.01.2013
 
-§ 53 Abs. 1, lit. e.
+§ 53 Abs. 1, Bst. e.
 
 geändert
 
@@ -1333,7 +1358,7 @@ wg. GS 37.1145
 
 01.08.2014
 
-§ 52 Abs. 1, lit. g.
+§ 52 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -1403,7 +1428,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11 Abs. 1, lit. 1.
+§ 11 Abs. 1, Bst. 1.
 
 aufgehoben
 
@@ -1413,7 +1438,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11 Abs. 1, lit. 2.
+§ 11 Abs. 1, Bst. 2.
 
 aufgehoben
 
@@ -1423,7 +1448,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1433,7 +1458,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1443,7 +1468,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1455,7 +1480,7 @@ GS 34.0968
 
 642.11
 
-21
+22
 Beschlussdatum
 
 Inkraft seit
@@ -1510,7 +1535,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11a Abs. 2, lit. a.
+§ 11a Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -1520,7 +1545,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11a Abs. 2, lit. b.
+§ 11a Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -1530,7 +1555,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11a Abs. 2, lit. c.
+§ 11a Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -1540,7 +1565,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11a Abs. 2, lit. d.
+§ 11a Abs. 2, Bst. d.
 
 aufgehoben
 
@@ -1550,7 +1575,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11a Abs. 2, lit. e.
+§ 11a Abs. 2, Bst. e.
 
 aufgehoben
 
@@ -1560,7 +1585,7 @@ GS 2014.017
 
 01.08.2016
 
-§ 11a Abs. 2, lit. f.
+§ 11a Abs. 2, Bst. f.
 
 aufgehoben
 
@@ -1610,7 +1635,7 @@ wg. GS 2014.073
 
 01.01.2016
 
-§ 28 Abs. 2, lit. k.
+§ 28 Abs. 2, Bst. k.
 
 geändert
 
@@ -1620,7 +1645,7 @@ GS 2015.097
 
 01.01.2016
 
-§ 28 Abs. 2, lit. l.
+§ 28 Abs. 2, Bst. l.
 
 eingefügt
 
@@ -1736,26 +1761,6 @@ eingefügt
 
 GS 2017.029
 
-08.05.2018
-
-01.08.2018
-
-§ 45 Abs. 1, lit. r.
-
-geändert
-
-GS 2018.032
-
-08.05.2018
-
-01.08.2018
-
-§ 45 Abs. 1, lit. s.
-
-eingefügt
-
-GS 2018.032
-
 16.10.2018
 
 01.08.2018
@@ -1780,7 +1785,7 @@ GS 2018.065
 
 01.01.2020
 
-§ 28 Abs. 2, lit. l.
+§ 28 Abs. 2, Bst. l.
 
 geändert
 
@@ -1790,7 +1795,7 @@ GS 2019.033
 
 01.01.2020
 
-§ 28 Abs. 2, lit. m.
+§ 28 Abs. 2, Bst. m.
 
 eingefügt
 
@@ -1840,7 +1845,7 @@ GS 2020.092
 
 01.01.2021
 
-§ 8 Abs. 1, lit. a.
+§ 8 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -1850,7 +1855,7 @@ GS 2020.092
 
 01.01.2021
 
-§ 8 Abs. 1, lit. b.
+§ 8 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -1860,7 +1865,7 @@ GS 2020.092
 
 01.01.2021
 
-§ 8 Abs. 1, lit. c.
+§ 8 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -1870,28 +1875,11 @@ GS 2020.092
 
 01.01.2021
 
-§ 8 Abs. 1, lit. d.
+§ 8 Abs. 1, Bst. d.
 
 aufgehoben
 
 GS 2020.092
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-22
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 15.12.2020
 
@@ -1912,6 +1900,23 @@ GS 2020.115
 eingefügt
 
 GS 2020.115
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+23
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 15.12.2020
 
@@ -2117,17 +2122,7 @@ GS 2021.058
 
 01.08.2021
 
-§ 45 Abs. 1, lit. ibis.
-
-eingefügt
-
-GS 2021.058
-
-22.06.2021
-
-01.08.2021
-
-§ 51 Abs. 2, lit. r.
+§ 51 Abs. 2, Bst. r.
 
 aufgehoben
 
@@ -2147,7 +2142,7 @@ GS 2021.076
 
 01.08.2022
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 geändert
 
@@ -2157,7 +2152,7 @@ GS 2021.111
 
 01.08.2022
 
-§ 11 Abs. 1, lit. d.
+§ 11 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -2167,7 +2162,7 @@ GS 2021.111
 
 01.08.2022
 
-§ 11b Abs. 1, lit. a.
+§ 11b Abs. 1, Bst. a.
 
 geändert
 
@@ -2177,7 +2172,7 @@ GS 2021.111
 
 01.08.2022
 
-§ 11b Abs. 1, lit. b.
+§ 11b Abs. 1, Bst. b.
 
 geändert
 
@@ -2187,7 +2182,7 @@ GS 2021.111
 
 01.08.2022
 
-§ 11b Abs. 1, lit. c.
+§ 11b Abs. 1, Bst. c.
 
 eingefügt
 
@@ -2207,11 +2202,131 @@ GS 2021.111
 
 01.08.2023
 
-§ 51 Abs. 2, lit. s.
+§ 51 Abs. 2, Bst. s.
 
 geändert
 
 GS 2023.006
+
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 1, Bst. b.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 4a
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. a.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. b.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. d.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. g.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. j.
+
+aufgehoben
+
+GS 2024.003
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2219,9 +2334,920 @@ GS 34.0968
 
 642.11
 
-23
+24
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. l.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. m.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 28 Abs. 2, Bst. n.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 4.2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 4.2.1
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 30
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 30 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 30 Abs. 1, Bst. b.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 30 Abs. 1, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 30 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 2
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 5
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 4.2.2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31a
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31b
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31c
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 4.3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 32
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 33
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 34
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 35 Abs. 2, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 35 Abs. 2, Bst. c.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 41 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 41 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 41 Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 41 Abs. 1, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 41 Abs. 1, Bst. d.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 41 Abs. 2
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 42 Abs. 2, Bst. e.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 42 Abs. 2, Bst. f.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 6
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 43
+
+totalrevidiert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 44
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 45
+
+totalrevidiert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 6.1a
+
+eingefügt
+
+GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+25
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 2bis
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 2ter
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 3
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 3, Bst. a.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 3, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 3, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 4
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 5
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 5, Bst. a.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 5, Bst. abis.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 5, Bst. ater.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 5, Bst. b.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 46 Abs. 5, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 47 Abs. 1
+
+totalrevidiert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 49
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. b.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. c.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. e.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. f.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. h.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. o.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. p.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. q.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 2, Bst. s.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 3
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 51 Abs. 4
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53 Abs. 1, Bst. c.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53 Abs. 1, Bst. e.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53 Abs. 1, Bst. f.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53 Abs. 1, Bst. g.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53a
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53c Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 53c Abs. 2
+
+geändert
+
+GS 2024.003
+
+06.02.2024
+
+01.08.2024
+
+Ingress
+
+geändert
+
+GS 2024.011
+
+06.02.2024
+
+01.08.2024
+
+Titel 4a
+
+eingefügt
+
+GS 2024.011
+
+06.02.2024
+
+01.08.2024
+
+§ 34a
+
+eingefügt
+
+GS 2024.011
+
+06.02.2024
+
+01.08.2024
+
+§ 34b
+
+eingefügt
+
+GS 2024.011
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+26
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+06.02.2024
+
+01.08.2024
+
+§ 34c
+
+eingefügt
+
+GS 2024.011
+
+28.05.2024
+
+01.08.2024
+
+§ 34b Abs. 1, Bst. f.
+
+geändert
+
+GS 2024.023
+
+28.05.2024
+
+01.08.2024
+
+§ 34b Abs. 1, Bst. g.
+
+eingefügt
+
+GS 2024.023
+
+28.05.2024
+
+01.08.2024
+
+§ 34b Abs. 1, Bst. h.
+
+eingefügt
+
+GS 2024.023
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+27
+
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -2242,6 +3268,46 @@ Erstfassung
 
 GS 34.0968
 
+Ingress
+
+06.02.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.011
+
+§ 4 Abs. 1, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 4 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 4 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
 § 4a
 
 13.03.2012
@@ -2251,6 +3317,16 @@ GS 34.0968
 eingefügt
 
 GS 37.861
+
+§ 4a
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 5a
 
@@ -2332,7 +3408,7 @@ geändert
 
 GS 2020.092
 
-§ 8 Abs. 1, lit. a.
+§ 8 Abs. 1, Bst. a.
 
 17.11.2020
 
@@ -2342,7 +3418,7 @@ aufgehoben
 
 GS 2020.092
 
-§ 8 Abs. 1, lit. b.
+§ 8 Abs. 1, Bst. b.
 
 17.11.2020
 
@@ -2352,7 +3428,7 @@ aufgehoben
 
 GS 2020.092
 
-§ 8 Abs. 1, lit. c.
+§ 8 Abs. 1, Bst. c.
 
 17.11.2020
 
@@ -2362,7 +3438,7 @@ aufgehoben
 
 GS 2020.092
 
-§ 8 Abs. 1, lit. d.
+§ 8 Abs. 1, Bst. d.
 
 17.11.2020
 
@@ -2392,7 +3468,7 @@ geändert
 
 GS 2014.017
 
-§ 11 Abs. 1, lit. 1.
+§ 11 Abs. 1, Bst. 1.
 
 18.02.2014
 
@@ -2402,7 +3478,7 @@ aufgehoben
 
 GS 2014.017
 
-§ 11 Abs. 1, lit. 2.
+§ 11 Abs. 1, Bst. 2.
 
 18.02.2014
 
@@ -2412,7 +3488,7 @@ aufgehoben
 
 GS 2014.017
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 18.02.2014
 
@@ -2422,7 +3498,7 @@ eingefügt
 
 GS 2014.017
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 18.02.2014
 
@@ -2432,7 +3508,7 @@ eingefügt
 
 GS 2014.017
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 18.02.2014
 
@@ -2442,7 +3518,7 @@ eingefügt
 
 GS 2014.017
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 07.12.2021
 
@@ -2452,7 +3528,7 @@ geändert
 
 GS 2021.111
 
-§ 11 Abs. 1, lit. d.
+§ 11 Abs. 1, Bst. d.
 
 07.12.2021
 
@@ -2562,63 +3638,13 @@ geändert
 
 GS 37.476
 
-§ 11a Abs. 2
-
-18.02.2014
-
-01.08.2016
-
-geändert
-
-GS 2014.017
-
-§ 11a Abs. 2, lit. a.
-
-18.02.2014
-
-01.08.2016
-
-aufgehoben
-
-GS 2014.017
-
-§ 11a Abs. 2, lit. b.
-
-18.02.2014
-
-01.08.2016
-
-aufgehoben
-
-GS 2014.017
-
-§ 11a Abs. 2, lit. c.
-
-18.02.2014
-
-01.08.2016
-
-aufgehoben
-
-GS 2014.017
-
-§ 11a Abs. 2, lit. d.
-
-18.02.2014
-
-01.08.2016
-
-aufgehoben
-
-GS 2014.017
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
 642.11
 
-24
+28
 Element
 
 Beschlussdatum
@@ -2629,7 +3655,17 @@ Wirkung
 
 Publiziert mit
 
-§ 11a Abs. 2, lit. e.
+§ 11a Abs. 2
+
+18.02.2014
+
+01.08.2016
+
+geändert
+
+GS 2014.017
+
+§ 11a Abs. 2, Bst. a.
 
 18.02.2014
 
@@ -2639,7 +3675,47 @@ aufgehoben
 
 GS 2014.017
 
-§ 11a Abs. 2, lit. f.
+§ 11a Abs. 2, Bst. b.
+
+18.02.2014
+
+01.08.2016
+
+aufgehoben
+
+GS 2014.017
+
+§ 11a Abs. 2, Bst. c.
+
+18.02.2014
+
+01.08.2016
+
+aufgehoben
+
+GS 2014.017
+
+§ 11a Abs. 2, Bst. d.
+
+18.02.2014
+
+01.08.2016
+
+aufgehoben
+
+GS 2014.017
+
+§ 11a Abs. 2, Bst. e.
+
+18.02.2014
+
+01.08.2016
+
+aufgehoben
+
+GS 2014.017
+
+§ 11a Abs. 2, Bst. f.
 
 18.02.2014
 
@@ -2659,7 +3735,7 @@ eingefügt
 
 GS 2017.029
 
-§ 11b Abs. 1, lit. a.
+§ 11b Abs. 1, Bst. a.
 
 07.12.2021
 
@@ -2669,7 +3745,7 @@ geändert
 
 GS 2021.111
 
-§ 11b Abs. 1, lit. b.
+§ 11b Abs. 1, Bst. b.
 
 07.12.2021
 
@@ -2679,7 +3755,7 @@ geändert
 
 GS 2021.111
 
-§ 11b Abs. 1, lit. c.
+§ 11b Abs. 1, Bst. c.
 
 07.12.2021
 
@@ -2718,6 +3794,16 @@ GS 37.414
 Titel geändert
 
 GS 37.414
+
+§ 13 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 13 Abs. 2
 
@@ -2829,7 +3915,7 @@ aufgehoben
 
 GS 2021.058
 
-§ 14 Abs. 1, lit. d.
+§ 14 Abs. 1, Bst. d.
 
 10.01.2006
 
@@ -2979,6 +4065,23 @@ aufgehoben
 
 GS 2021.058
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+29
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Titel 3.4
 
 22.06.2021
@@ -3039,13 +4142,363 @@ aufgehoben
 
 GS 35.290
 
+§ 28 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. g.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. j.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. k.
+
+22.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.097
+
+§ 28 Abs. 2, Bst. l.
+
+22.12.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.097
+
+§ 28 Abs. 2, Bst. l.
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.033
+
+§ 28 Abs. 2, Bst. l.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. m.
+
+18.06.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.033
+
+§ 28 Abs. 2, Bst. m.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 28 Abs. 2, Bst. n.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 4.2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+Titel 4.2.1
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 29
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 29 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 30
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 30 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 30 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 30 Abs. 1, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 30 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 31
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 31 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 31 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 31 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 31 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 31 Abs. 5
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 4.2.2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 31a
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 31b
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 31c
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 4.3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 32
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
 642.11
 
-25
+30
 Element
 
 Beschlussdatum
@@ -3056,45 +4509,115 @@ Wirkung
 
 Publiziert mit
 
-§ 28 Abs. 2, lit. k.
+§ 33
 
-22.12.2015
+19.12.2023
 
-01.01.2016
+01.08.2024
 
-geändert
+aufgehoben
 
-GS 2015.097
+GS 2024.003
 
-§ 28 Abs. 2, lit. l.
+§ 34
 
-22.12.2015
+19.12.2023
 
-01.01.2016
+01.08.2024
 
-eingefügt
+aufgehoben
 
-GS 2015.097
+GS 2024.003
 
-§ 28 Abs. 2, lit. l.
+Titel 4a
 
-18.06.2019
+06.02.2024
 
-01.01.2020
-
-geändert
-
-GS 2019.033
-
-§ 28 Abs. 2, lit. m.
-
-18.06.2019
-
-01.01.2020
+01.08.2024
 
 eingefügt
 
-GS 2019.033
+GS 2024.011
+
+§ 34a
+
+06.02.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.011
+
+§ 34b
+
+06.02.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.011
+
+§ 34b Abs. 1, Bst. f.
+
+28.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.023
+
+§ 34b Abs. 1, Bst. g.
+
+28.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.023
+
+§ 34b Abs. 1, Bst. h.
+
+28.05.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.023
+
+§ 34c
+
+06.02.2024
+
+01.08.2024
+
+eingefügt
+
+GS 2024.011
+
+§ 35 Abs. 2, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 35 Abs. 2, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 39a
 
@@ -3126,6 +4649,116 @@ aufgehoben
 
 GS 2018.065
 
+§ 41 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 41 Abs. 1, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 41 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 41 Abs. 1, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 41 Abs. 1, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 41 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 42 Abs. 2, Bst. e.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 42 Abs. 2, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+Titel 6
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 43
+
+19.12.2023
+
+01.08.2024
+
+totalrevidiert
+
+GS 2024.003
+
+§ 44
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
 § 44 Abs. 3
 
 23.08.2016
@@ -3136,35 +4769,15 @@ aufgehoben
 
 GS 2016.036
 
-§ 45 Abs. 1, lit. ibis.
+§ 45
 
-22.06.2021
+19.12.2023
 
-01.08.2021
+01.08.2024
 
-eingefügt
+totalrevidiert
 
-GS 2021.058
-
-§ 45 Abs. 1, lit. r.
-
-08.05.2018
-
-01.08.2018
-
-geändert
-
-GS 2018.032
-
-§ 45 Abs. 1, lit. s.
-
-08.05.2018
-
-01.08.2018
-
-eingefügt
-
-GS 2018.032
+GS 2024.003
 
 § 45a
 
@@ -3176,6 +4789,16 @@ eingefügt
 
 GS 35.863
 
+Titel 6.1a
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
 § 46
 
 08.07.2014
@@ -3185,6 +4808,193 @@ GS 35.863
 totalrevidiert
 
 wg. GS 2014.073
+
+§ 46 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 2bis
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 46 Abs. 2ter
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 46 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 3, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 46 Abs. 3, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 3, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 46 Abs. 5
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 5, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+31
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 46 Abs. 5, Bst. abis.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 46 Abs. 5, Bst. ater.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 46 Abs. 5, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 46 Abs. 5, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 47 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+totalrevidiert
+
+GS 2024.003
+
+§ 49
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 51 Abs. 1
 
@@ -3196,6 +5006,16 @@ geändert
 
 wg. GS 2014.073
 
+§ 51 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 51 Abs. 2
 
 08.07.2014
@@ -3206,7 +5026,97 @@ geändert
 
 wg. GS 2014.073
 
-§ 51 Abs. 2, lit. r.
+§ 51 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. b.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. e.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. h.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. o.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. p.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. q.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51 Abs. 2, Bst. r.
 
 22.06.2021
 
@@ -3216,7 +5126,7 @@ aufgehoben
 
 GS 2021.058
 
-§ 51 Abs. 2, lit. s.
+§ 51 Abs. 2, Bst. s.
 
 17.01.2023
 
@@ -3225,6 +5135,16 @@ GS 2021.058
 geändert
 
 GS 2023.006
+
+§ 51 Abs. 2, Bst. s.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 51 Abs. 3
 
@@ -3236,6 +5156,26 @@ eingefügt
 
 GS 35.863
 
+§ 51 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 51 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
 § 52
 
 16.09.2008
@@ -3246,7 +5186,7 @@ totalrevidiert
 
 GS 36.763
 
-§ 52 Abs. 1, lit. g.
+§ 52 Abs. 1, Bst. g.
 
 11.06.2013
 
@@ -3266,7 +5206,17 @@ totalrevidiert
 
 GS 36.763
 
-§ 53 Abs. 1, lit. e.
+§ 53 Abs. 1, Bst. c.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 53 Abs. 1, Bst. e.
 
 04.12.2012
 
@@ -3275,6 +5225,36 @@ GS 36.763
 geändert
 
 wg. GS 37.1145
+
+§ 53 Abs. 1, Bst. e.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 53 Abs. 1, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 53 Abs. 1, Bst. g.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 53a
 
@@ -3285,6 +5265,16 @@ wg. GS 37.1145
 eingefügt
 
 GS 36.763
+
+§ 53a
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 53a Abs. 1
 
@@ -3326,6 +5316,26 @@ eingefügt
 
 GS 36.763
 
+§ 53c Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 53c Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 54a
 
 18.02.2014
@@ -3335,6 +5345,23 @@ GS 36.763
 eingefügt
 
 GS 2014.017
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+32
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 54a
 
