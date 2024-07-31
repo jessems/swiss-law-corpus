@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.413"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2017-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.413/versions/1757/show_as_json"
+version: "2024-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.413/versions/1842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Weiterbildung der Lehrpersonen
 
-Vom 19.06.2001 (Stand 01.08.2017)
+Vom 19.06.2001 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -25,18 +25,11 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Weiterbildung der Lehrpersonen an den öffentlichen Schulen im Sinne des Schulgesetzes, deren Träger der Kanton oder die Gemeinden sind, ausgenommen die Pädagogische Hochschule und die Kantonsschule. \*
+<sup>1</sup> Diese Verordnung regelt die Weiterbildung der Lehrpersonen an den öffentlichen Schulen der Primar- und Sekundarstufe I und an den Schaffhauser Sonderschulen. \*
 
-<sup>2</sup> Sie gilt auch für nicht aktive diplomierte Lehrpersonen mit Wohnsitz im Kanton Schaffhausen, die den Einstieg in die Unterrichtstätigkeit an einer öffentlichen Schule im Kanton Schaffhausen vorbereiten.
+<sup>2</sup> … \*
 
-###### § 2 Zweck der Weiterbildung
-
-<sup>1</sup> Die Lehrerweiterbildung ist dazu bestimmt:
-
-- a) Berufs- und Fachkenntnisse zu erneuern und zu erweitern
-- b) Einblicke in andere praktische und theoretische Bereiche zu gewinnen
-
-<sup>2</sup> Schwerpunkte bilden die Entwicklung fachlicher, pädagogischer und persönlicher Kompetenzen der Lehrpersonen, die Unterstützung der Lehrerkollegien und die Teamentwicklung.
+###### § 2 \* …
 
 # 2 Rechte und Pflichten
 
@@ -48,9 +41,9 @@ beschliesst:
 
 ###### § 4 Angeordnete Weiterbildung
 
-<sup>1</sup> Der Erziehungsrat kann Weiterbildung für Lehrpersonen anordnen (Art. 65 Abs. 2 Schulgesetz).
+<sup>1</sup> … \*
 
-<sup>2</sup> Im Rahmen ihrer Weisungsbefugnis können auch Schulbehörden bzw. Schulleitungen resp. kann die Geschäftsleitung Weiterbildung für Lehrpersonen anordnen. \*
+<sup>2</sup> Im Rahmen ihrer Weisungsbefugnis können Schulbehörden bzw. Schulleitungen resp. kann die Geschäftsleitung Weiterbildungen für einzelne Lehrpersonen anordnen. \*
 
 ###### § 5 Weiterbildungspflicht im selbstgesteuerten Bereich
 
@@ -58,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> In diesem selbstgesteuerten Bereich besteht für alle Lehrpersonen eine Weiterbildungspflicht von mindestens 12 Tagen innerhalb von vier Jahren. Diese Pflicht kann im Rahmen der Kurse der kantonalen Weiterbildung absolviert werden, welche grundsätzlich kostenlos sind. Sie kann auch an anderen Kursen erfüllt werden, an die der Kanton Beiträge gemäss § 17 und 18 entrichtet.
 
-<sup>3</sup> Die Weiterbildung ist in der Regel in der unterrichtsfreien Zeit zu absolvieren.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der individuelle Besuch von Fachveranstaltungen, Vorträgen, die Mitarbeit an Schulentwicklungsprojekten und die Leitung von Kursen können auf Antrag hin vom Schulinspektorat an die Weiterbildungspflicht angerechnet werden.
 
@@ -144,9 +137,9 @@ beschliesst:
 
 ###### § 14 Angeordnete Weiterbildung
 
-<sup>1</sup> Die Kosten für angeordnete Weiterbildung werden vom Kanton getragen (Art. 88 Abs. 1 Schulgesetz).
+<sup>1</sup> Die Kosten für angeordnete Weiterbildungen werden vom Kanton getragen. \*
 
-<sup>2</sup> Für innerhalb des Kantons durchgeführte Kurse werden keine Spesenentschädigungen und Taggelder entrichtet.
+<sup>2</sup> Für innerhalb des Kantons durchgeführte Kurse werden keine Spesenentschädigungen entrichtet. \*
 
 ###### § 15 Kurse der kantonalen Lehrerweiterbildung
 
@@ -176,6 +169,8 @@ beschliesst:
 
 <sup>3</sup> Der Kursbesuch bedarf der Zustimmung der zuständigen Schulbehörde bzw. Schulleitung resp. der Geschäftsleitung und der Bewilligung des Prorektors bzw. der Prorektorin Weiterbildung der Pädagogischen Hochschule Schaffhausen. \*
 
+<sup>4</sup> Die Übernahme von Stellvertretungskosten bedarf der vorgängigen Zustimmung der zuständigen Schulbehörde bzw. Schulleitung und der Dienststelle Primar- und Sekundarstufe I des Erziehungsdepartements (Dienststelle) resp. der Geschäftsleitung. \*
+
 ###### § 18 Weitere Kurse
 
 <sup>1</sup> An Lehrpersonen an den Kindergärten, Primar- und Orientierungsschulen des Kantons Schaffhausen mit einem Pensum von mindestens 8 Wochenlektionen können beim Besuch anderer Kurse, die einen direkten Bezug zur Schularbeit und zur eigenen Schulstufe aufweisen, folgende Entschädigungen entrichtet werden: \*
@@ -191,6 +186,18 @@ beschliesst:
 <sup>3</sup> Das Erziehungsdepartement setzt den jeweiligen Gesamtbetrag fest.
 
 <sup>4</sup> Der Kursbesuch bedarf der Zustimmung der zuständigen Schulbehörde bzw. Schulleitung resp. der Geschäftsleitung und der Bewilligung des Prorektors bzw. der Prorektorin Weiterbildung der Pädagogischen Hochschule Schaffhausen. \*
+
+<sup>5</sup> Die Übernahme von Stellvertretungskosten bedarf der vorgängigen Zustimmung der zuständigen Schulbehörde bzw. Schulleitung und der Dienststelle resp. der Geschäftsleitung. \*
+
+###### § 18a \* Bezahlter Urlaub
+
+<sup>1</sup> Für Kurse gemäss den §§ 17 f. dieser Verordnung kann ein bezahlter, lektionenweise bezogener Urlaub im Umfang von einer Jahreslektion pro 15 ECTS und maximal sechs Jahreslektionen gewährt werden. Die Voraussetzungen dafür sind kumulativ:
+
+- a) eine unbefristete Anstellung als Lehrperson im Kanton Schaffhausen
+- b) eine Lehrtätigkeit im Kanton Schaffhausen seit mindestens zwei Jahren
+- c) ein konferenzpflichtiges Pensum während der gesamten Kurszeit
+
+<sup>2</sup> Zwecks Gewährung von bezahltem Urlaub stehen der Primar- und Sekundarstufe I insgesamt jährlich 60 Jahreslektionen und den Schaffhausen Sonderschulen insgesamt jährlich sechs Jahreslektionen zur Verfügung. Die Zuteilung erfolgt auf Gesuch der Schulbehörde bzw. Schulleitung durch die Dienststelle resp. durch die Geschäftsleitung. Es besteht kein Rechtsanspruch auf bezahlten Urlaub.
 
 ###### § 19 \* …
 
@@ -226,6 +233,17 @@ Abl. 2001, S. 993
 | 20.06.2017 | 01.08.2017 | § 11 Abs. 2, d) | geändert | Abl. 2017, S. 1018 |
 | 20.06.2017 | 01.08.2017 | § 17 Abs. 3 | geändert | Abl. 2017, S. 1018 |
 | 20.06.2017 | 01.08.2017 | § 18 Abs. 4 | geändert | Abl. 2017, S. 1018 |
+| 04.06.2024 | 01.08.2024 | § 1 Abs. 1 | geändert | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 1 Abs. 2 | aufgehoben | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 2 | aufgehoben | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 4 Abs. 1 | aufgehoben | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 4 Abs. 2 | geändert | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 5 Abs. 3 | aufgehoben | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 14 Abs. 1 | geändert | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 14 Abs. 2 | geändert | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 17 Abs. 4 | eingefügt | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 18 Abs. 5 | eingefügt | Abl. 04.06.2024, S. 9 |
+| 04.06.2024 | 01.08.2024 | § 18a | eingefügt | Abl. 04.06.2024, S. 9 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -234,7 +252,13 @@ Abl. 2001, S. 993
 | Erlass | 19.06.2001 | 01.08.2001 | Erstfassung | Abl. 2001, S. 993 |
 | Ingress | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1449 |
 | § 1 Abs. 1 | 08.07.2003 | 01.08.2003 | geändert | Abl. 2003, S. 1028 |
+| § 1 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | Abl. 04.06.2024, S. 9 |
+| § 1 Abs. 2 | 04.06.2024 | 01.08.2024 | aufgehoben | Abl. 04.06.2024, S. 9 |
+| § 2 | 04.06.2024 | 01.08.2024 | aufgehoben | Abl. 04.06.2024, S. 9 |
+| § 4 Abs. 1 | 04.06.2024 | 01.08.2024 | aufgehoben | Abl. 04.06.2024, S. 9 |
 | § 4 Abs. 2 | 20.06.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1018 |
+| § 4 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | Abl. 04.06.2024, S. 9 |
+| § 5 Abs. 3 | 04.06.2024 | 01.08.2024 | aufgehoben | Abl. 04.06.2024, S. 9 |
 | § 6 Abs. 2 | 20.06.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1018 |
 | § 8 Abs. 1, b) | 08.07.2003 | 01.08.2003 | geändert | Abl. 2003, S. 1028 |
 | § 9 Abs. 1, a) | 08.07.2003 | 01.08.2003 | geändert | Abl. 2003, S. 1028 |
@@ -243,11 +267,16 @@ Abl. 2001, S. 993
 | § 11 Abs. 1 | 08.07.2003 | 01.08.2003 | geändert | Abl. 2003, S. 1028 |
 | § 11 Abs. 2, d) | 20.06.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1018 |
 | § 11 Abs. 2, f) | 08.07.2003 | 01.08.2003 | geändert | Abl. 2003, S. 1028 |
+| § 14 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | Abl. 04.06.2024, S. 9 |
+| § 14 Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | Abl. 04.06.2024, S. 9 |
 | § 17 Abs. 1 | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1449 |
 | § 17 Abs. 1, a) | 22.05.2012 | 01.08.2013 | geändert | Abl. 2012, S. 775 |
 | § 17 Abs. 3 | 20.06.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1018 |
+| § 17 Abs. 4 | 04.06.2024 | 01.08.2024 | eingefügt | Abl. 04.06.2024, S. 9 |
 | § 18 Abs. 1 | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1449 |
 | § 18 Abs. 4 | 20.06.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1018 |
+| § 18 Abs. 5 | 04.06.2024 | 01.08.2024 | eingefügt | Abl. 04.06.2024, S. 9 |
+| § 18a | 04.06.2024 | 01.08.2024 | eingefügt | Abl. 04.06.2024, S. 9 |
 | § 19 | 25.10.2005 | 01.11.2005 | aufgehoben | Abl. 2005, S. 1449 |
 
 [^1]: SHR 410.407.
