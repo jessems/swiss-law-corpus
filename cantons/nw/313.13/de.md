@@ -1,21 +1,21 @@
 ---
 jurisdiction: "NW"
 number: "313.13"
-title: "Vollzugsverordnung über die Berufsmaturität"
+title: "Verordnung über die Berufsmaturität"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/313.13/versions/1192/show_as_json"
+version: "2024-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/313.13/versions/1266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13613"
 format: "lexwork"
 ---
 
 313.13
 
-Vollzugsverordnung<br>über die Berufsmaturität
+Verordnung<br>über die Berufsmaturität \*
 
 (Kantonale Berufsmaturitätsverordnung, kBMV)
 
-vom 11.11.2014 (Stand 01.01.2024)
+vom 11.11.2014 (Stand 01.08.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -85,25 +85,23 @@ beschliesst:
 
 ###### § 7 Aufnahmeverfahren 1. Aufnahmeprüfung \*
 
-<sup>1</sup> Das Aufnahmeverfahren besteht in einer schriftlichen Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+<sup>1</sup> Das Aufnahmeverfahren mit einer Aufnahmeprüfung richtet sich nach den Bestimmungen des Standortkantons der aufnehmenden Schule. \*
 
-<sup>2</sup> Der Stoff der Aufnahmeprüfung entspricht dem Lehrstoff der Orientierungsschule Niveau A.
-
-<sup>3</sup> Das Prüfungsergebnis entspricht dem Durchschnitt der folgenden Positionsnoten:
-
-- 1. Prüfungsnote Deutsch;
-- 2. Prüfungsnote Mathematik (doppelt gewichtet);
-- 3. Durchschnitt aus den Prüfungsnoten Französisch und Englisch.
-
-<sup>4</sup> Die Aufnahmeprüfung ist bestanden, wenn ein Durchschnitt von mindestens 4.0 erreicht wird und nicht mehr als eine Positionsnote unter 4.0 liegt.
+<sup>2–4</sup> … \*
 
 <sup>4a</sup> Die Gültigkeit der Aufnahmeprüfung ist befristet auf das Prüfungsjahr und die zwei darauffolgenden Jahre. \*
 
-<sup>5</sup> Mit der Anmeldung zur Aufnahmeprüfung ist eine Prüfungsgebühr gemäss der Gebührengesetzgebung[^6] zu entrichten. \*
+<sup>5</sup> … \*
 
 ###### § 8 2. Prüfungsfreie Aufnahme \*
 
-<sup>1</sup> Die prüfungsfreie Aufnahme in lehrbegleitende Berufsmaturitätslehrgänge richtet sich nach der Aufnahmeverordnung Berufsmittelschulen[^7]. \*
+<sup>1</sup> Die prüfungsfreie Aufnahme in lehrbegleitende Berufsmaturitätslehrgänge erfolgt: \*
+
+- 1. \* für Lernende der Orientierungsschule, wenn
+  -  der Unterricht in den Fächern Deutsch, Englisch, Französisch und Mathematik im Niveau A besucht wurde; und
+  -  ein auf eine Dezimalstelle gerundetes Mittel von mindestens 5.0 aus den im ersten Semesterzeugnis der 3. Orientierungsschule erzielten Noten in den Promotionsbereichen Deutsch, Fremdsprachen (auf eine halbe Note gerundetes Mittel aus Englisch und Französisch) sowie Mathematik erzielt wird, wobei der Promotionsbereich Mathematik doppelt gezählt wird.
+- 2. \* für Lernende des Langzeitgymnasiums, wenn im ersten Semesterzeugnis der 3. Klasse die definitive Beförderung erreicht wurde.
+- 3. \* für Lernende mit Wohnsitz im Kanton, die den obligatorischen Schulunterricht teilweise oder ganz ausserhalb des Kantons besucht haben und für Lernende aus einem anderen Schultyp oder einer anderen Schulstufe, wenn das Amt die Voraussetzungen für eine prüfungsfreie Aufnahme als gegeben beurteilt. Es orientiert sich dabei an Ziff. 1 und 2.
 
 <sup>2</sup> Die prüfungsfreie Aufnahme in Berufsmaturitätslehrgänge für gelernte Berufsleute erfolgt: \*
 
@@ -139,11 +137,11 @@ beschliesst:
 
 ###### § 11 Übergangsbestimmung
 
-<sup>1</sup> Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht[^8].
+<sup>1</sup> Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht[^6].
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 19. November 2003 über die kaufmännische Berufsmaturität (Berufsmaturitätsreglement)[^9] wird aufgehoben.
+<sup>1</sup> Das Reglement vom 19. November 2003 über die kaufmännische Berufsmaturität (Berufsmaturitätsreglement)[^7] wird aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -173,12 +171,23 @@ A 2014, 2019
 | 26.09.2023 | 01.01.2024 | § 8 Abs. 2, 2. | eingefügt | 2023-037 |
 | 26.09.2023 | 01.01.2024 | § 8 Abs. 3 | eingefügt | 2023-037 |
 | 26.09.2023 | 01.01.2024 | § 8a | eingefügt | 2023-037 |
+| 12.03.2024 | 01.08.2024 | Erlasstitel | geändert | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 7 Abs. 1 | geändert | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 7 Abs. 2 | aufgehoben | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 7 Abs. 3 | aufgehoben | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 7 Abs. 4 | aufgehoben | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 7 Abs. 5 | aufgehoben | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 8 Abs. 1 | geändert | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 8 Abs. 1, 1. | eingefügt | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 8 Abs. 1, 2. | eingefügt | 2024-007 |
+| 12.03.2024 | 01.08.2024 | § 8 Abs. 1, 3. | eingefügt | 2024-007 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2014 | 01.01.2015 | Erstfassung | A 2014, 2019 |
+| Erlasstitel | 12.03.2024 | 01.08.2024 | geändert | 2024-007 |
 | § 1 Abs. 1 | 26.09.2023 | 01.01.2024 | geändert | 2023-037 |
 | § 1 Abs. 1, 1. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
 | § 1 Abs. 1, 2. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
@@ -187,10 +196,19 @@ A 2014, 2019
 | § 4 Abs. 1, 4. | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
 | § 5 | 03.11.2015 | 01.01.2016 | aufgehoben | A 2015, 1771 |
 | § 7 | 26.09.2023 | 01.01.2024 | Titel geändert | 2023-037 |
+| § 7 Abs. 1 | 12.03.2024 | 01.08.2024 | geändert | 2024-007 |
+| § 7 Abs. 2 | 12.03.2024 | 01.08.2024 | aufgehoben | 2024-007 |
+| § 7 Abs. 3 | 12.03.2024 | 01.08.2024 | aufgehoben | 2024-007 |
+| § 7 Abs. 4 | 12.03.2024 | 01.08.2024 | aufgehoben | 2024-007 |
 | § 7 Abs. 4a | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
 | § 7 Abs. 5 | 12.12.2017 | 01.03.2018 | geändert | A 2018, 16 |
+| § 7 Abs. 5 | 12.03.2024 | 01.08.2024 | aufgehoben | 2024-007 |
 | § 8 | 26.09.2023 | 01.01.2024 | Titel geändert | 2023-037 |
 | § 8 Abs. 1 | 26.09.2023 | 01.01.2024 | geändert | 2023-037 |
+| § 8 Abs. 1 | 12.03.2024 | 01.08.2024 | geändert | 2024-007 |
+| § 8 Abs. 1, 1. | 12.03.2024 | 01.08.2024 | eingefügt | 2024-007 |
+| § 8 Abs. 1, 2. | 12.03.2024 | 01.08.2024 | eingefügt | 2024-007 |
+| § 8 Abs. 1, 3. | 12.03.2024 | 01.08.2024 | eingefügt | 2024-007 |
 | § 8 Abs. 2 | 26.09.2023 | 01.01.2024 | geändert | 2023-037 |
 | § 8 Abs. 2, 1. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
 | § 8 Abs. 2, 2. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
@@ -202,7 +220,5 @@ A 2014, 2019
 [^3]: SR 412.103.1
 [^4]: SR 412.103.1
 [^5]: SR 412.103.1
-[^6]: NG 265.5
-[^7]: NG 313.113
-[^8]: A 2004, 66
-[^9]: A 2004, 66
+[^6]: A 2004, 66
+[^7]: A 2004, 66
