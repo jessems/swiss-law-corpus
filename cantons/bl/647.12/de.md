@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231285/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/252284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2023)
+Vom 13. Mai 2003 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -46,9 +46,8 @@ e.
 sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
 zusammen.
 2
-Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und den
-Mitarbeiterinnen und Mitarbeitern der Schulsekretariate in personellen,
-pädagogischen, organisatorischen und administrativen Fragen weisungsberechtigt. *
+Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und weiteren Mitarbeitenden der Schule im pädagogischen, administrativen und ergänzenden Bereich in personellen, pädagogischen, organisatorischen und
+administrativen Fragen weisungsberechtigt. *
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 1) SGS 100
@@ -57,10 +56,9 @@ Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheit
 
 GS 34.1027
 
-2
-
 647.12
 
+2
 § 3
 
 Organisation, Zusammensetzung, Konstituierung bei kommunalen Schulen *
@@ -68,9 +66,9 @@ Organisation, Zusammensetzung, Konstituierung bei kommunalen Schulen *
 Die kommunalen Schulen werden entweder in einem Schulleitungsmodell mit
 oder ohne Rektorat geführt. *
 1a
-Entscheidet sich der Schulrat für ein Schulleitungsmodell mit Rektorat, legt
-die Rektorin oder der Rektor die Organisation der Schulleitung fest und unter breitet sie dem Schulrat zur Genehmigung. Sie ist vorgängig den weiteren
-Schulleitungsmitgliedern und dem Lehrerinnen- und Lehrerkonvent zur Stellungnahme vorzulegen. Co-Rektorate sind möglich. *
+Entscheidet sich die Anstellungsbehörde für ein Schulleitungsmodell mit
+Rektorat, legt die Rektorin oder der Rektor die Organisation der Schulleitung
+fest und unterbreitet sie der Anstellungsbehörde zur Genehmigung. Sie ist vorgängig den weiteren Schulleitungsmitgliedern und dem Lehrerinnen- und Lehrerkonvent zur Stellungnahme vorzulegen. Co-Rektorate sind möglich. *
 1b
 Bei Schulleitungsmodellen ohne Rektorat legt die Schulleitung ihre Organisation gemeinsam fest. Im Übrigen gelten die Vorgaben gemäss Abs. 1a. *
 1bis
@@ -78,8 +76,7 @@ Die Organisationsform soll so gewählt werden, dass die Aufgaben einer
 Schulleitung optimal erledigt, die Stellvertretung ohne Ressourcenerweiterung
 sichergestellt und die fachlichen Anforderungen erfüllt werden können. *
 2
-Bei mehrköpfigen Schulleitungen ohne Rektorat bestimmt der Schulrat deren
-Vorsitz. *
+Bei mehrköpfigen Schulleitungen ohne Rektorat bestimmt die Anstellungsbehörde deren Vorsitz. *
 3
 …*
 4
@@ -87,29 +84,29 @@ Im Übrigen konstituiert sich die Schulleitung selbst.
 § 3a *
 
 Organisation, Zusammensetzung, Konstituierung bei kantonalen Schulen
-1
-Die kantonalen Schulen werden entweder in einem Schulleitungsmodell mit
-oder ohne Rektorat geführt.
-2
-Auf der Sekundarstufe II gilt das Schulleitungsmodell mit Rektorat.
+
+…*
+…*
 3
-Auf der Sekundarstufe I entscheidet sich der Schulrat in Rücksprache mit
-dem Amt für Volksschulen für ein Schulleitungsmodell mit oder ohne Rektorat.
+…*
 4
-Bei Schulleitungsmodellen mit Rektorat legt die Rektorin oder der Rektor die
-Organisation der Schulleitung fest und unterbreitet sie dem Schulrat zur Ge nehmigung. Sie ist vorgängig den weiteren Schulleitungsmitgliedern und dem
-Lehrerinnen- und Lehrerkonvent zur Stellungnahme vorzulegen. Co-Rektorate
-auf der Sekundarstufe I sind möglich.
+Die Organisation der Schulleitung wird durch die Rektorin oder den Rektor
+festgelegt. Sie oder er unterbreitet diese auf der Sekundarstufe I dem Amt für
+Volksschulen und auf der Sekundarstufe II der Hauptabteilung Berufs- und Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen
+(Dienststelle BMH) zur Genehmigung. Die Organisation ist vorgängig den weiteren Schulleitungsmitgliedern und dem Lehrerinnen- und Lehrerkonvent zur
+Stellungnahme vorzulegen. *
 5
-Bei Schulleitungsmodellen ohne Rektorat auf der Sekundarstufe I legt die
-Schulleitung ihre Organisation gemeinsam fest. Im Übrigen gelten die Vorgaben gemäss Abs. 4.
-6
-Die Organisation soll in jedem Fall so gewählt werden, dass die Aufgaben einer Schulleitung optimal erledigt, die Stellvertretung ohne Ressourcenerweiterung sichergestellt und die fachlichen Anforderungen erfüllt werden können.
-7
-Bei mehrköpfigen Schulleitungen ohne Rektorat bestimmt der Schulrat deren
-Vorsitz.
-8
-Im Übrigen konstituiert sich die Schulleitung selbst.
+Bei Co-Rektoraten legen die Co-Rektorinnen bzw. Co-Rektoren die Organisation der Schulleitung gemeinsam fest und bestimmen eine Ansprechperson für
+die zuständige Stelle der Bildungs-, Kultur- und Sportdirektion (BKSD). Im Übrigen gelten die Bestimmungen gemäss Abs. 4. *
+5bis
+Bei Schulleitungen mit zwei Schulleitungsmitgliedern kann die zuständige
+Dienststelle auf Antrag der Schulleitungsmitglieder entscheiden, dass keine
+Hierarchisierung erfolgt. Wird die Schulleitung nicht hierarchisiert, legen die
+beiden Schulleitungsmitglieder die Organisation der Schulleitung gemeinsam
+fest und bestimmen eine Ansprechperson für die zuständige Stelle der BKSD.
+Im Übrigen gelten die Bestimmungen gemäss Abs. 4. *
+1
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -119,23 +116,82 @@ GS 34.1027
 
 647.12
 
+Die Organisation soll in jedem Fall so gewählt werden, dass die Aufgaben einer Schulleitung optimal erledigt, die Stellvertretung ohne Ressourcenerweiterung sichergestellt und die fachlichen Anforderungen erfüllt werden können.
+7
+…*
+8
+Im Übrigen konstituiert sich die Schulleitung selbst.
+6
+
 2 Anstellung
 § 4
-Anstellungsverfahren
+Anstellungsverfahren kommunale Schulen *
 1
 Offene Schulleitungsstellen sind öffentlich auszuschreiben.
 2
-Der Schulrat legt unter Mitwirkung der Schulleitung sowie der Vertretung des
-Lehrerinnen- und Lehrerkonvents und der Vertretung der Schülerinnen und
-Schüler der Sekundarstufe II im Schulrat den Ablauf des Auswahlverfahrens
-fest. *
+Die Anstellungsbehörde legt unter Mitwirkung der Schulleitung sowie der Vertretung des Lehrerinnen- und Lehrerkonvents den Ablauf des Auswahlverfahrens fest. *
 3
-Die Schulleitung sowie die Vertretung des Lehrerinnen- und Lehrerkonvents
-und die Vertretung der Schülerinnen und Schüler der Sekundarstufe II im
-Schulrat können Empfehlungen zu den Anforderungskriterien und zu den Bewerberinnen und Bewerbern abgeben. *
+Die Mitwirkenden gemäss Abs. 2 können Empfehlungen zu den Anforderungskriterien und zu den Bewerberinnen und Bewerbern abgeben. *
 4
 Alle Beteiligten am Auswahlverfahren und der abschliessenden Wahl des
 Schulleitungsmitglieds unterstehen der Schweigepflicht. *
+§ 4a *
+Anstellungsverfahren kantonale Schulen
+1
+Ist eine Schulleitungsstelle neu zu besetzen, legt die Anstellungsbehörde den
+Ablauf des Auswahlverfahrens fest und beruft das Wahlgremium ein. Anstellungsbehörde für die Schulleitungsmitglieder ist:
+a.
+auf der Sekundarstufe I das Amt für Volksschulen, Hauptabteilung
+Betrieb;
+b.
+auf der Sekundarstufe II die Dienststelle BMH, Hauptabteilung Berufsund Mittelschulen.
+2
+Das Wahlgremium besteht aus maximal je 2 Vertretungen der Anstellungsbehörde, des Schulrats, der Lehrerinnen und Lehrer sowie auf der Sekundarstufe
+II der Schülerinnen und Schüler. Die Schulleitung bestimmt die Anzahl ihrer
+Vertreterinnen und Vertreter selbst.
+3
+Die Anstellungsbehörde entwirft, bei Anstellungsverfahren für Konrektorinnen
+und Konrektoren in Absprache mit der Rektorin oder dem Rektor, bei Anstellungsverfahren für Rektorinnen und Rektoren in Absprache mit dem Schulratspräsidium, das Anforderungsprofil und nimmt hierzu Empfehlungen der Vertretungen des Wahlgremiums entgegen. Das Wahlgremium genehmigt das Anforderungsprofil.
+4
+Offene Schulleitungsstellen sind öffentlich auszuschreiben.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+4
+
+647.12
+
+Die Anstellungsbehörde trifft bei Anstellungen von Konrektorinnen und Konrektoren zusammen mit der Rektorin oder dem Rektor, bei Anstellungen von
+Rektorinnen und Rektoren zusammen mit dem Schulratspräsidium und einer
+Vertretung der Schulleitung, eine Vorauswahl.
+6
+Das Wahlgremium führt unter der Leitung der Anstellungsbehörde die
+Erstrundengespräche durch. Es kann hierfür einen Ausschuss bilden. Im Ausschuss zwingend vertreten sind die an der Vorauswahl der Kandidatinnen und
+Kandidaten beteiligten Personen gemäss Abs. 5.
+7
+Das Wahlgremium bzw. der Ausschuss wertet die Erstrundengespräche aus
+und bestimmt, welche Kandidatinnen und Kandidaten im Verfahren verbleiben.
+8
+Die Anstellungsbehörde führt, bei Anstellungen von Konrektorinnen und Konrektoren zusammen mit der Rektorin oder dem Rektor, bei Anstellungen von
+Rektorinnen und Rektoren zusammen mit dem Schulratspräsidium und einer
+Vertretung der Schulleitung, die Zweitrundengespräche durch. Die Beteiligten
+legen gemeinsam fest, wer im Verfahren verbleibt.
+9
+Die Anstellungsbehörde holt über die verbleibenden Kandidatinnen und Kandidaten Referenzauskünfte ein und organisiert für die verbleibenden Kandidatinnen und Kandidaten Eignungsassessments.
+10
+Die Anstellungsbehörde wertet bei Anstellungen von Konrektorinnen und
+Konrektoren zusammen mit der Rektorin oder dem Rektor, bei Anstellungen
+von Rektorinnen und Rektoren zusammen mit dem Schulratspräsidium die Ergebnisse der Referenzen und der Eignungsassessments aus und unterbreitet
+dem Wahlgremium danach einen Wahlvorschlag. Die an den Zweitrundengesprächen Beteiligten können bei Bedarf zusätzliche Gespräche führen.
+11
+Die Anstellungsbehörde stellt nach Wahl durch das Wahlgremium das
+gewählte Schulleitungsmitglied an.
+12
+Alle Beteiligten am Auswahlverfahren unterstehen der Schweigepflicht.
+5
+
 § 5
 Ausbildungsvoraussetzungen
 1
@@ -146,23 +202,6 @@ a. * …
 b. * …
 2
 Die Schulleitungsausbildung kann auch unmittelbar nach der Anstellung erworben werden. *
-§ 6
-Unterrichtstätigkeit von Schulleitungsmitgliedern *
-1
-Die Schulleitungsmitglieder erhalten für eine allfällige Unterrichtstätigkeit und
-ihre Schulleitungstätigkeit je einen Anstellungsvertrag. *
-2
-…*
-3
-Schulleitungsmitglieder, die neben der Unterrichtstätigkeit zu mindestens
-50 % als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in das für die entsprechende Funktion der Schulleitung vorgesehene
-Lohnband eingereiht, sofern sie ihre Unterrichtstätigkeit an einer Schule wahrnehmen, an der sie auch in der Schulleitung sind. *
-4
-Bei Co-Rektoraten erfolgt die Lohneinreihung für die Unterrichtstätigkeit nach
-Abs. 3 gemäss dem Lohnband von Konrektorinnen und Konrektoren. *
-5
-Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
-Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als 1 Pensum. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -170,15 +209,34 @@ GS 34.1027
 
 647.12
 
-4
+5
 
+§ 6
+Unterrichtstätigkeit von Schulleitungsmitgliedern *
+1
+Die Schulleitungsmitglieder erhalten für eine allfällige Unterrichtstätigkeit und
+ihre Schulleitungstätigkeit je einen Anstellungsvertrag. Die Anstellung erfolgt
+bei den kommunalen Schulen durch die Anstellungsbehörde der Schulleitungsmitglieder, bei den kantonalen Schulen durch die zuständige Dienststelle. *
+2
+…*
+3
+Schulleitungsmitglieder, die neben der Unterrichtstätigkeit zu mindestens 50
+Stellenprozenten als Schulleitungsmitglied tätig sind, werden für das gesamte
+Arbeitspensum in das für die entsprechende Funktion der Schulleitung vorgesehene Lohnband eingereiht, sofern sie ihre Unterrichtstätigkeit an einer Schule wahrnehmen, an der sie auch in der Schulleitung sind. Vorbehalten bleibt ein
+Abzug aufgrund unvollständiger oder stufenfremder Ausbildungen. *
+4
+Bei Co-Rektoraten erfolgt die Lohneinreihung für die Unterrichtstätigkeit nach
+Abs. 3 gemäss dem Lohnband von Konrektorinnen und Konrektoren. Abzüge
+gemäss Abs. 3 bleiben vorbehalten. *
+5
+Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
+Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als 1 Pensum. *
+6
 Schulleitungsmitglieder, die neben der Unterrichtstätigkeit zu weniger als
 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum
 in das für die entsprechende Funktion der Schulleitung vorgesehene Lohnband
 und für das Unterrichtspensum in das ihrer Lehrerinnen- und Lehrerfunktion
 entsprechende Lohnband eingereiht. *
-6
-
 § 7
 Rückkehr in die Lehrtätigkeit
 1
@@ -190,8 +248,16 @@ Diese Regelung gilt nicht für die Musikschulen.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+6
 3 Arbeitszeit, Lohn *
 3.1 Primarstufe *
+
 § 9*
 Leitungszeit
 1
@@ -199,7 +265,9 @@ Die Leitungszeit auf der Primarstufe für die Schulleitungsaufgabe setzt sich
 zusammen: *
 a. * aus einem Minimalpensum von 30 %, welches anhand der Klassenzahlen
 gemäss Anhang 1 erhöht wird;
-b. * sowie aus einem allfälligen Mehraufwandpensum für mehrere Schulanlagen, wobei:
+*
+b.
+sowie aus einem allfälligen Mehraufwandpensum für mehrere Schulanlagen, wobei:
 1.
 die 2. Schulanlage mit 10 % berücksichtigt wird, ausser sie besteht
 nur aus 1 Klasse;
@@ -219,14 +287,7 @@ Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied
 kann sich in der Funktion als Lehrperson darüber hinaus Mehrlektionen weder
 anrechnen noch auszahlen lassen. Allfällig unterjährige Minder- oder Mehrlektionen müssen kompensiert werden. Mehrlektionen können nicht ausbezahlt
 werden. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-5
-
+2quater
 Bei einem Leitungsmodell mit Rektorat ist diese Funktion mit mindestens
 60 % und maximal 100 % zu besetzen. Vorbehalten bleiben Stellenkombinationen der Rektoratsfunktion mit der kommunalen Zuständigkeit für Bildung. Bei
 Co-Rektoraten können maximal 100 Stellenprozente auf die Funktion des CoRektorats aufgeteilt werden. Zusätzliche Anstellungsprozente als Konrektorin
@@ -237,17 +298,22 @@ beziehungsweise von Amtes wegen durch die Gemeinde überprüft und bei Bedarf an
 4
 Die Schulleitungsaufgaben werden spätestens alle 4 Jahre vom Amt für
 Volksschulen überprüft. *
-2quater
-
 § 10 *
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+7
+
 § 11 *
 Leitungszeitzuteilung
 1
-*
-…
+…*
 1 bis
 …*
 2
@@ -279,36 +345,36 @@ a. * Birsfelden und Reigoldswil
 je 135 %;
 b. * Aesch, Frenkendorf und Waldenburgertal
 je 170 %;
-*
-c.
-Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
+c. * Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
 je 200 %;
-d. * Laufen-Zwingen
+*
+d.
+Laufen-Zwingen
 210 %;
+e. * Allschwil, Binningen und Muttenz
+je 225 %;
+f. * Arlesheim-Münchenstein
+235 %;
+*
+g.
+Sissach
+255 %;
+h. * Liestal
+295 %.
+1bis
+Die Stelle der Rektorin oder des Rektors ist mit mindestens 60 % und maximal 100 % zu besetzen. Bei Co-Rektoraten können maximal 100 Stellenprozente auf die Funktion des Co-Rektorats aufgeteilt werden. Zusätzliche Anstellungsprozente als Konrektorin oder Konrektor im Rahmen der verfügbaren
+Stellenprozente für die Schulleitung sind möglich. *
+1ter
+Über Ausnahmen zum Mindestpensum von Rektorinnen und Rektoren entscheidet das Amt für Volksschulen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
 647.12
 
-6
+8
 
-e. * Allschwil, Binningen und Muttenz
-je 225 %;
-f. * Arlesheim-Münchenstein
-235 %;
-g. * Sissach
-255 %;
-*
-h.
-Liestal
-295 %.
-1bis
-Bei einem Leitungsmodell mit Rektorat ist diese Funktion mit mindestens
-60 % und maximal 100 % zu besetzen. Bei Co-Rektoraten können maximal
-100 Stellenprozente auf die Funktion des Co-Rektorats aufgeteilt werden. Zusätzliche Anstellungsprozente als Konrektorin oder Konrektor im Rahmen der
-verfügbaren Stellenprozente für die Schulleitung sind möglich. *
-2
 Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive allfälliger Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann
 sich in der Funktion als Lehrperson darüber hinaus Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig unterjährige Minder- oder Mehrlektionen müssen kompensiert werden. Mehrlektionen können nicht ausbezahlt werden. *
 3
@@ -320,16 +386,16 @@ Bedarf angepasst. *
 5
 Die Schulleitungsaufgaben werden spätestens alle 4 Jahre vom Amt für
 Volksschulen überprüft. *
+2
+
 § 13b *
 
 …
 
 3.2 Berufsfachschulen, Gymnasien
 § 14 *
-1
-…*
 
-Amtsauftrag
+…
 
 § 15 *
 
@@ -340,46 +406,49 @@ Stellenplan
 1
 Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
-a. * Berufsfachschulen für Gesundheit Münchenstein
+a. * Berufsfachschulen Gesundheit Baselland
 240 %;
-abis. * Berufsbildungszentrum Baselland
+bis *
+a . Berufsbildungszentrum Baselland
 480 %;
 b. * Berufsbildungszentrum Baselland für die Führung der Höheren Fachschule für Informations- und Kommunikationstechnologie (hf ict)
 30 %;
 c.
 Gymnasien Muttenz, Münchenstein, Oberwil
 je 295 %;
+d.
+Gymnasium Liestal
+365 %;
+e.
+Gymnasium Laufental-Thierstein
+225 %;
+f. * Hauptabteilung Berufs- und Mittelschulen der Dienststelle
+BMH für die besonderen Schulleitungsaufgaben
+100 %.
+1bis
+Die Stelle der Rektorin oder des Rektors ist mit mindestens 60 % und maximal 100 % zu besetzen. Bei Co-Rektoraten können maximal 100 Stellenprozente auf die Funktion des Co-Rektorats aufgeteilt werden. Zusätzliche Anstellungsprozente als Konrektorin oder Konrektor im Rahmen der verfügbaren
+Stellenprozente für die Schulleitung sind möglich. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
-7
+9
 
 647.12
 
-d.
-e.
-f. *
-
-Gymnasium Liestal
-365 %;
-Gymnasium Laufental-Thierstein
-225 %;
-Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) für die besonderen Schulleitungsaufgaben
-100 %.
-1bis
-Die Funktion der Rektorin oder des Rektors ist mit mindestens 60 % und
-maximal 100 % zu besetzen. *
-1ter
 Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive allfälliger
 Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied
 kann sich in der Funktion als Lehrperson darüber hinaus Mehrlektionen weder
 anrechnen noch auszahlen lassen. Allfällig unterjährige Minder- oder Mehrlektionen müssen kompensiert werden. Mehrlektionen können nicht ausbezahlt
 werden. *
 2
-Dem Gymnasium, dessen Rektorin oder Rektor die Hauptabteilung Mittelschulen der Dienststelle BMH leitet, stehen zusätzliche Personalressourcen im
-Umfang von maximal 70 % zur Verfügung. Diese können in der Schulleitung
-oder im administrativen Bereich eingesetzt werden. *
+Für die Schulleitungskonferenzen der Sekundarstufe II stehen insgesamt 50
+Stellenprozente zur Verfügung. Davon entfallen 30 Stellenprozente auf den
+Vorstand der Schulleitungskonferenz der Gymnasien und 20 Stellenprozente
+auf die Schulleitungskonferenz der Berufsfachschulen. *
+1ter
+
 § 17 *
 Lohneinreihung
 1
@@ -402,6 +471,11 @@ Kantons und 5 % zulasten der Trägerschaft.
 2
 Die Kosten im Vorjahr zulasten der Trägerschaft werden nach Massgabe der
 Einwohnerzahl auf die Gemeinden verteilt.
+§ 19 *
+Lohneinreihung
+1
+Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
+werden je nach Ausbildung in das Lohnband 10 oder 11 eingereiht. *
 
 2) SGS 150.11
 3) SGS 150.11
@@ -410,21 +484,15 @@ Einwohnerzahl auf die Gemeinden verteilt.
 
 GS 34.1027
 
-8
+10
 
 647.12
-
-§ 19 *
-Lohneinreihung
-1
-Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
-werden je nach Ausbildung in das Lohnband 10 oder 11 eingereiht. *
 
 4 Aufgaben
 § 20
 Pflichtenheft
 1
-Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
+Die Aufgaben der Schulleitung richten sich grundsätzlich nach den Bestimmungen des Bildungsgesetzes. Darüber hinaus umfasst das Pflichtenheft folgende Aufgaben: *
 a.
 Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
 zu;
@@ -432,19 +500,16 @@ b.
 sie genehmigt die Stundenpläne;
 c.
 sie besucht die Lehrerinnen und Lehrer im Unterricht;
-d.
-sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
-die Personalakten;
+d. * sie führt die Personalakten;
 e.
 sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
+*
 f.
-sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
-Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
+sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent schulinterne Erlasse aus und hat dabei die Federführung;
+*
 g.
-sie führt im Auftrag des Schulrates die interne Evaluation der Schule
-durch;
-h.
-sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
+…
+h. * …
 i.
 sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
 Mentoren bei;
@@ -465,27 +530,24 @@ der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
 o.
 sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
+p. * …
+q.
+sie leitet das Sekretariat der Schule;
+r. * …
+s. * sie bestimmt ihre Vertretung im Schulrat, auf der Primarstufe sofern ein
+solcher besteht, sowie im Wahlgremium auf der Sekundarstufe I und II.
+2
+Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen ergänzt werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
-9
-
 647.12
 
-p.
-
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Ab rechnung der Schule und führt die Budgetkontrolle;
-q.
-sie leitet das Sekretariat der Schule;
-r.
-sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
-Busse gegenüber den Erziehungsberechtigten.
-2
-Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen ergänzt werden.
-
+11
 5 Unterrichtsbesuche
+
 § 21
 Unterrichtsbesuche durch Schulleitungsmitglieder
 1
@@ -515,23 +577,9 @@ Die Eindrücke von den Unterrichtsbesuchen werden durch die Fachpersonen
 zuhanden der Schulleitung, der Lehrerinnen und Lehrer und deren Personalakten schriftlich festgehalten.
 4
 Die für die Schulart zuständige Dienststelle erlässt über den Unterrichtsbesuch von Fachpersonen Richtlinien und sorgt für deren Aus- und Weiterbildung.
+§ 23 *
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-10
-
-§ 23
-Unterrichtsbesuche durch Mitglieder des Schulrates
-1
-Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer
-Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
-2
-Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
-Lehrerinnen und Lehrer.
+…
 
 6 Mitarbeiterinnen- und Mitarbeitergespräch
 6.1 Durchführung *
@@ -539,14 +587,21 @@ Lehrerinnen und Lehrer.
 
 …*
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+12
+
 § 25 *
 Mitarbeiterinnen und Mitarbeiter der Schulsekretariate
 1
 Das Mitarbeiterinnen- und Mitarbeitergespräch mit den Mitarbeiterinnen und
 Mitarbeitern der Schulsekretariate wird gemäss der Personalgesetzgebung,
 welcher die betreffende Mitarbeiterin oder der betreffende Mitarbeiter unterstellt ist, durchgeführt.
-6.2 Mitarbeiterinnen- und Mitarbeitergespräch mit Lehrerinnen und
-Lehrern
+6.2 … *
 § 26 *
 
 …
@@ -568,12 +623,25 @@ Lehrern
 …
 
 § 31
-
-Mitarbeiterinnen- und Mitarbeitergespräch mit Mitgliedern der
-Schulleitung
+Mitglieder der Schulleitung *
 1
-Das Mitarbeiterinnen- und Mitarbeitergespräch mit den Mitgliedern der Schulleitung wird von der Präsidentin oder dem Präsidenten oder einer Delegation
-des Schulrates durchgeführt.
+An den kommunalen Schulen wird das Mitarbeitendengespräch mit der Rektorin oder dem Rektor bzw. den Co-Rektorinnen und Co-Rektoren bzw., wenn
+die Schulleitung nicht hierarchisiert ist, mit den Mitgliedern der Schulleitung von
+der Präsidentin oder dem Präsidenten des Schulrats oder, sofern die
+Einwohnergemeinde die Aufgabe des Schulrats an den Gemeinderat delegiert
+hat, vom zuständigen Mitglied des Gemeinderats oder von einer Delegation
+der Anstellungsbehörde durchgeführt. *
+1bis
+An den kantonalen Schulen wird das Mitarbeitendengespräch mit der Rektorin oder dem Rektor bzw. den Co-Rektorinnen und Co-Rektoren bzw., wenn
+die Schulleitung nicht hierarchisiert ist, mit den Mitgliedern der Schulleitung von
+der vorgesetzten Stelle der BKSD zusammen mit der Schulratspräsidentin oder
+dem Schulratspräsidenten durchgeführt. *
+2
+Beim Leitungsmodell mit Rektorat wird das Mitarbeitendengespräch mit den
+Konrektorinnen resp. den Konrektoren durch die Rektorin resp. den Rektor geführt. *
+3
+Dabei wird auf die Führungskompetenz der Schulleitungsmitglieder und bei
+gleichzeitiger Unterrichtstätigkeit auf die Beurteilung ihres Unterrichts eingegangen. Die Anstellungsbehörde kann für die Beurteilung der Unterrichtstätigkeit eine Fachperson beiziehen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -581,28 +649,21 @@ GS 34.1027
 
 647.12
 
-11
-
-Beim Leitungsmodell mit Rektorat wird das Mitarbeiterinnen- und Mitarbeitergespräch mit den Konrektorinnen resp. den Konrektoren durch die Rektorin
-resp. den Rektor geführt. *
-3
-Dabei wird auf die Führungskompetenz der Schulleitungsmitglieder und bei
-gleichzeitiger Unterrichtstätigkeit auf die Beurteilung ihres Unterrichts eingegangen. Der Schulrat, die Rektorin oder der Rektor ohne pädagogische Ausbildung können für die Beurteilung der Unterrichtstätigkeit eine Fachperson beiziehen. *
-2
-
-6.3 Konfliktfälle
+13
+6.3 … *
 § 32 *
 
 …
 
 7 Schulsekretariate *
-§ 32a * Primarstufe *
+§ 32a * Kommunale Schulen *
 1
-Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Primarstufe Sekretäre und Sekretärinnen ein. *
+Die Schulleitung stellt an den kommunalen Schulen die Mitarbeitenden des
+Schulsekretariats ein, sofern das Sekretariat nicht von der Gemeindeverwaltung angestellt wird. In diesem Fall bezieht die Gemeindeverwaltung die Schulleitung in den Anstellungsprozess ein. *
 2
 Die Lohnzahlung erfolgt durch die Gemeinde.
 3
-Das Sekretariat kann auf der Gemeindeverwaltung geführt werden.
+…*
 § 32b * Mindestressourcen Primarstufe *
 1
 Für die Berechnung der Arbeitszeit für das Schulsekretariat gelten folgende
@@ -621,22 +682,25 @@ c. * …
 …*
 4
 Der Umfang der anrechenbaren Arbeitszeit wird alle 2 Schuljahre durch das
-Amt für Volksschulen auf den 1. August überprüft und ist bei veränderten Ver hältnissen anzupassen.
+Amt für Volksschulen auf den 1. August überprüft und ist bei veränderten Verhältnissen anzupassen.
+§ 32c * Sekundarstufe I
+1
+Die Schulleitung setzt an den Schulen der Sekundarstufe I Sekretärinnen und
+Sekretäre ein. *
+2
+Die Lohnzahlung erfolgt durch den Kanton.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
-12
+14
 
 647.12
 
-§ 32c * Sekundarstufe I
-1
-Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Sekundarstufe I Sekretärinnen und Sekretäre ein.
-2
-Die Lohnzahlung erfolgt durch den Kanton.
-3
 Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in das Lohnband und die Zuweisung zu einer Position im Lohnband vor. *
+3
+
 § 32d * Stellenplan der Sekundarstufe I *
 1
 Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: *
@@ -644,19 +708,17 @@ a. * Birsfelden und Reigoldswil
 je 60 %;
 b. * Aesch, Frenkendorf und Waldenburgertal
 je 80 %;
-*
-c.
-Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
+c. * Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
 je 110 %;
 d. * Allschwil, Binningen, Laufen-Zwingen und Muttenz
 je 120 %;
-e. * Arlesheim-Münchenstein
+*
+e.
+Arlesheim-Münchenstein
 130 %;
 f. * Sissach
 140 %;
-*
-g.
-Liestal
+g. * Liestal
 160 %.
 2
 …*
@@ -673,16 +735,11 @@ Die Aufgaben der Schulsekretariate werden alle 4 Jahre zeitgleich mit der
 Überprüfung der Aufgaben der Schulleitungen vom Amt für Volksschulen überprüft. *
 § 32e * Befristete Umwandlung
 1
-Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung
-beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnbanddifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer befristet und bedarf einer schriftlichen Anzeige mit Begründung an die Personalabteilung der BKSD. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-13
-
-647.12
+Bei speziellem Bedarf kann auf der Primarstufe auf Antrag der Schulleitung
+bei der Anstellungsbehörde und auf den Sekundarstufen I und II auf Antrag der
+Schulleitung bei der zuständigen Dienststelle der BKSD die Schulleitungszeit in
+Sekretariatszeit umgewandelt werden. Der Umrechnungsfaktor erschliesst sich
+aus der Lohnbanddifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer befristet und bedarf einer schriftlichen Anzeige mit Begründung an die Abteilung Personal der BKSD. *
 
 8 Schlussbestimmungen *
 § 33
@@ -690,16 +747,27 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Verordnung vom 17. Juli 2001 4) über die zeitliche und finanzielle Abgeltung der Tätigkeit als Mitglied einer Schulleitung im Volksschulbereich;
+Verordnung vom 17. Juli 20014) über die zeitliche und finanzielle Abgeltung der Tätigkeit als Mitglied einer Schulleitung im Volksschulbereich;
+4) GS 34.232
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+15
+
+647.12
+
 b.
+
 Regierungsratsverordnung vom 2. Dezember 19805) über die Pflichten
 und Rechte der Schulleiter an den Volksschulen.
+
 § 34
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-4) GS 34.232
 5) GS 27.615
 
 * Änderungstabellen am Schluss des Erlasses
@@ -708,10 +776,10 @@ GS 34.1027
 
 647.12
 
-14
+16
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1107,8 +1175,8 @@ GS 34.1027
 
 647.12
 
-15
-Beschluss
+17
+Beschlussdatum
 
 Inkraft seit
 
@@ -1372,7 +1440,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -1382,7 +1450,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 geändert
 
@@ -1392,7 +1460,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -1512,7 +1580,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 32d Abs. 1, lit. a.
+§ 32d Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1522,7 +1590,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 32d Abs. 1, lit. b.
+§ 32d Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1534,8 +1602,8 @@ GS 34.1027
 
 647.12
 
-16
-Beschluss
+18
+Beschlussdatum
 
 Inkraft seit
 
@@ -1549,7 +1617,7 @@ Publiziert mit
 
 01.08.2017
 
-§ 32d Abs. 1, lit. c.
+§ 32d Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1559,7 +1627,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 32d Abs. 1, lit. d.
+§ 32d Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1569,7 +1637,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 32d Abs. 1, lit. e.
+§ 32d Abs. 1, Bst. e.
 
 eingefügt
 
@@ -1579,7 +1647,7 @@ GS 2017.025
 
 01.08.2017
 
-§ 32d Abs. 1, lit. f.
+§ 32d Abs. 1, Bst. f.
 
 eingefügt
 
@@ -1619,7 +1687,7 @@ GS 2017.025
 
 01.08.2020
 
-§ 16 Abs. 1, lit. a.
+§ 16 Abs. 1, Bst. a.
 
 geändert
 
@@ -1629,7 +1697,7 @@ GS 2019.073
 
 01.08.2020
 
-§ 16 Abs. 1, lit. abis.
+§ 16 Abs. 1, Bst. abis.
 
 eingefügt
 
@@ -1639,7 +1707,7 @@ GS 2019.073
 
 01.08.2020
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 geändert
 
@@ -1699,7 +1767,7 @@ GS 2020.062
 
 01.08.2021
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1709,7 +1777,7 @@ GS 2020.062
 
 01.08.2021
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1829,7 +1897,7 @@ GS 2020.062
 
 01.08.2021
 
-§ 32b Abs. 2, lit. a.
+§ 32b Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -1839,7 +1907,7 @@ GS 2020.062
 
 01.08.2021
 
-§ 32b Abs. 2, lit. b.
+§ 32b Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -1849,7 +1917,7 @@ GS 2020.062
 
 01.08.2021
 
-§ 32b Abs. 2, lit. c.
+§ 32b Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -1961,8 +2029,8 @@ GS 34.1027
 
 647.12
 
-17
-Beschluss
+19
+Beschlussdatum
 
 Inkraft seit
 
@@ -2146,7 +2214,7 @@ GS 2021.081
 
 01.01.2022
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -2156,7 +2224,7 @@ GS 2021.081
 
 01.01.2022
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -2388,8 +2456,8 @@ GS 34.1027
 
 647.12
 
-18
-Beschluss
+20
+Beschlussdatum
 
 Inkraft seit
 
@@ -2413,7 +2481,7 @@ GS 2021.081
 
 01.01.2022
 
-§ 16 Abs. 1, lit. f.
+§ 16 Abs. 1, Bst. f.
 
 geändert
 
@@ -2443,7 +2511,7 @@ GS 2021.118
 
 01.08.2022
 
-§ 13a Abs. 1, lit. a.
+§ 13a Abs. 1, Bst. a.
 
 geändert
 
@@ -2453,7 +2521,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 13a Abs. 1, lit. b.
+§ 13a Abs. 1, Bst. b.
 
 geändert
 
@@ -2463,7 +2531,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 13a Abs. 1, lit. c.
+§ 13a Abs. 1, Bst. c.
 
 geändert
 
@@ -2473,7 +2541,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 13a Abs. 1, lit. d.
+§ 13a Abs. 1, Bst. d.
 
 geändert
 
@@ -2483,7 +2551,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 13a Abs. 1, lit. e.
+§ 13a Abs. 1, Bst. e.
 
 geändert
 
@@ -2493,7 +2561,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 13a Abs. 1, lit. f.
+§ 13a Abs. 1, Bst. f.
 
 geändert
 
@@ -2503,7 +2571,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 13a Abs. 1, lit. g.
+§ 13a Abs. 1, Bst. g.
 
 eingefügt
 
@@ -2513,7 +2581,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 13a Abs. 1, lit. h.
+§ 13a Abs. 1, Bst. h.
 
 eingefügt
 
@@ -2543,7 +2611,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 32d Abs. 1, lit. a.
+§ 32d Abs. 1, Bst. a.
 
 geändert
 
@@ -2553,7 +2621,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 32d Abs. 1, lit. b.
+§ 32d Abs. 1, Bst. b.
 
 geändert
 
@@ -2563,7 +2631,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 32d Abs. 1, lit. c.
+§ 32d Abs. 1, Bst. c.
 
 geändert
 
@@ -2573,7 +2641,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 32d Abs. 1, lit. d.
+§ 32d Abs. 1, Bst. d.
 
 geändert
 
@@ -2583,7 +2651,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 32d Abs. 1, lit. e.
+§ 32d Abs. 1, Bst. e.
 
 geändert
 
@@ -2593,7 +2661,7 @@ GS 2022.015
 
 01.08.2022
 
-§ 32d Abs. 1, lit. f.
+§ 32d Abs. 1, Bst. f.
 
 geändert
 
@@ -2603,7 +2671,7 @@ GS 2022.015
 
 01.08.2023
 
-§ 32d Abs. 1, lit. a.
+§ 32d Abs. 1, Bst. a.
 
 geändert
 
@@ -2613,7 +2681,7 @@ GS 2023.006
 
 01.08.2023
 
-§ 32d Abs. 1, lit. b.
+§ 32d Abs. 1, Bst. b.
 
 geändert
 
@@ -2623,7 +2691,7 @@ GS 2023.006
 
 01.08.2023
 
-§ 32d Abs. 1, lit. c.
+§ 32d Abs. 1, Bst. c.
 
 geändert
 
@@ -2633,7 +2701,7 @@ GS 2023.006
 
 01.08.2023
 
-§ 32d Abs. 1, lit. d.
+§ 32d Abs. 1, Bst. d.
 
 geändert
 
@@ -2643,7 +2711,7 @@ GS 2023.006
 
 01.08.2023
 
-§ 32d Abs. 1, lit. e.
+§ 32d Abs. 1, Bst. e.
 
 geändert
 
@@ -2653,7 +2721,7 @@ GS 2023.006
 
 01.08.2023
 
-§ 32d Abs. 1, lit. f.
+§ 32d Abs. 1, Bst. f.
 
 geändert
 
@@ -2663,7 +2731,7 @@ GS 2023.006
 
 01.08.2023
 
-§ 32d Abs. 1, lit. g.
+§ 32d Abs. 1, Bst. g.
 
 eingefügt
 
@@ -2689,18 +2757,485 @@ eingefügt
 
 GS 2023.006
 
+19.12.2023
+
+01.08.2024
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3 Abs. 1a
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3a Abs. 1
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3a Abs. 2
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3a Abs. 3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3a Abs. 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3a Abs. 5
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3a Abs. 5bis
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 3a Abs. 7
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§4
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2024.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
 647.12
 
-19
+21
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+19.12.2023
+
+01.08.2024
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 4a
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 6 Abs. 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 13a Abs. 1bis
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 13a Abs. 1ter
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 14
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 16 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 16 Abs. 1, Bst. f.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 16 Abs. 1bis
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. d.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. f.
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. g.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. h.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. p.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. r.
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 20 Abs. 1, Bst. s.
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 23
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 6.2
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 1bis
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 2
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 31 Abs. 3
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+Titel 6.3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 32a
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 32a Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 32a Abs. 3
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 32c Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 32e Abs. 1
+
+geändert
+
+GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+22
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -2758,6 +3293,16 @@ geändert
 
 GS 37.21
 
+§ 2 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 §3
 
 21.09.2021
@@ -2787,6 +3332,16 @@ GS 2021.081
 eingefügt
 
 GS 2021.081
+
+§ 3 Abs. 1a
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 3 Abs. 1b
 
@@ -2818,6 +3373,16 @@ geändert
 
 GS 2021.081
 
+§ 3 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 3 Abs. 3
 
 23.08.2016
@@ -2838,6 +3403,86 @@ eingefügt
 
 GS 2021.081
 
+§ 3a Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 3a Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 3a Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 3a Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 3a Abs. 5
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 3a Abs. 5bis
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 3a Abs. 7
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§4
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
 § 4 Abs. 2
 
 23.08.2016
@@ -2847,6 +3492,16 @@ GS 2021.081
 geändert
 
 GS 2016.036
+
+§ 4 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 4 Abs. 3
 
@@ -2858,6 +3513,16 @@ geändert
 
 GS 2016.036
 
+§ 4 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 4 Abs. 4
 
 23.08.2016
@@ -2867,6 +3532,16 @@ GS 2016.036
 eingefügt
 
 GS 2016.036
+
+§ 4a
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 5 Abs. 1
 
@@ -2878,7 +3553,7 @@ geändert
 
 GS 2021.081
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 21.09.2021
 
@@ -2888,7 +3563,7 @@ aufgehoben
 
 GS 2021.081
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 21.09.2021
 
@@ -2928,6 +3603,16 @@ geändert
 
 GS 2021.081
 
+§ 6 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 6 Abs. 2
 
 21.09.2021
@@ -2937,6 +3622,23 @@ GS 2021.081
 aufgehoben
 
 GS 2021.081
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+23
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 6 Abs. 3
 
@@ -2948,6 +3650,16 @@ eingefügt
 
 GS 2021.081
 
+§ 6 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 6 Abs. 4
 
 21.09.2021
@@ -2957,6 +3669,16 @@ GS 2021.081
 eingefügt
 
 GS 2021.081
+
+§ 6 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 6 Abs. 5
 
@@ -3058,7 +3780,7 @@ geändert
 
 GS 2020.062
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 23.06.2020
 
@@ -3068,7 +3790,7 @@ eingefügt
 
 GS 2020.062
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 23.06.2020
 
@@ -3087,23 +3809,6 @@ GS 2020.062
 eingefügt
 
 GS 2020.062
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 9 Abs. 2
 
@@ -3345,6 +4050,23 @@ aufgehoben
 
 GS 2020.062
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+24
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 11 Abs. 4
 
 04.04.2017
@@ -3425,7 +4147,7 @@ geändert
 
 GS 2020.087
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 04.04.2017
 
@@ -3435,7 +4157,7 @@ aufgehoben
 
 GS 2017.025
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 04.04.2017
 
@@ -3445,7 +4167,7 @@ geändert
 
 GS 2017.025
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 04.04.2017
 
@@ -3514,23 +4236,6 @@ GS 37.1118
 geändert
 
 GS 2020.087
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 4 bis
 
@@ -3572,7 +4277,7 @@ eingefügt
 
 GS 2017.025
 
-§ 13a Abs. 1, lit. a.
+§ 13a Abs. 1, Bst. a.
 
 18.01.2022
 
@@ -3582,7 +4287,7 @@ geändert
 
 GS 2022.015
 
-§ 13a Abs. 1, lit. b.
+§ 13a Abs. 1, Bst. b.
 
 18.01.2022
 
@@ -3592,7 +4297,7 @@ geändert
 
 GS 2022.015
 
-§ 13a Abs. 1, lit. c.
+§ 13a Abs. 1, Bst. c.
 
 18.01.2022
 
@@ -3602,7 +4307,7 @@ geändert
 
 GS 2022.015
 
-§ 13a Abs. 1, lit. d.
+§ 13a Abs. 1, Bst. d.
 
 18.01.2022
 
@@ -3612,7 +4317,7 @@ geändert
 
 GS 2022.015
 
-§ 13a Abs. 1, lit. e.
+§ 13a Abs. 1, Bst. e.
 
 18.01.2022
 
@@ -3622,7 +4327,7 @@ geändert
 
 GS 2022.015
 
-§ 13a Abs. 1, lit. f.
+§ 13a Abs. 1, Bst. f.
 
 18.01.2022
 
@@ -3632,7 +4337,7 @@ geändert
 
 GS 2022.015
 
-§ 13a Abs. 1, lit. g.
+§ 13a Abs. 1, Bst. g.
 
 18.01.2022
 
@@ -3642,7 +4347,7 @@ eingefügt
 
 GS 2022.015
 
-§ 13a Abs. 1, lit. h.
+§ 13a Abs. 1, Bst. h.
 
 18.01.2022
 
@@ -3661,6 +4366,26 @@ GS 2022.015
 eingefügt
 
 GS 2021.081
+
+§ 13a Abs. 1bis
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 13a Abs. 1ter
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 13a Abs. 2
 
@@ -3752,6 +4477,23 @@ geändert
 
 GS 2020.087
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+25
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 14
 
 09.02.2010
@@ -3761,6 +4503,16 @@ GS 2020.087
 totalrevidiert
 
 GS 37.21
+
+§ 14
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 14 Abs. 1
 
@@ -3802,7 +4554,7 @@ totalrevidiert
 
 GS 37.71
 
-§ 16 Abs. 1, lit. a.
+§ 16 Abs. 1, Bst. a.
 
 03.12.2019
 
@@ -3812,7 +4564,17 @@ geändert
 
 GS 2019.073
 
-§ 16 Abs. 1, lit. abis.
+§ 16 Abs. 1, Bst. a.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 16 Abs. 1, Bst. abis.
 
 03.12.2019
 
@@ -3822,7 +4584,7 @@ eingefügt
 
 GS 2019.073
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 03.12.2019
 
@@ -3832,7 +4594,7 @@ geändert
 
 GS 2019.073
 
-§ 16 Abs. 1, lit. f.
+§ 16 Abs. 1, Bst. f.
 
 14.12.2021
 
@@ -3841,6 +4603,16 @@ GS 2019.073
 geändert
 
 GS 2021.118
+
+§ 16 Abs. 1, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 16 Abs. 1bis
 
@@ -3851,6 +4623,16 @@ GS 2021.118
 eingefügt
 
 GS 2021.081
+
+§ 16 Abs. 1bis
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 16 Abs. 1ter
 
@@ -3871,6 +4653,16 @@ GS 2021.081
 geändert
 
 GS 2021.118
+
+§ 16 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 17
 
@@ -3942,23 +4734,6 @@ eingefügt
 
 GS 2020.012
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-22
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 19
 
 09.02.2010
@@ -3978,6 +4753,96 @@ GS 37.21
 geändert
 
 GS 2020.087
+
+§ 20 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. d.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. f.
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. g.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. h.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. p.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. r.
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 20 Abs. 1, Bst. s.
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 23
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 Titel 6.1
 
@@ -4028,6 +4893,33 @@ GS 37.21
 totalrevidiert
 
 GS 37.21
+
+Titel 6.2
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+26
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 26
 
@@ -4129,6 +5021,36 @@ aufgehoben
 
 GS 38.200
 
+§ 31
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 31 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 31 Abs. 1bis
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
 § 31 Abs. 2
 
 09.02.2010
@@ -4148,6 +5070,16 @@ GS 37.21
 geändert
 
 GS 2021.081
+
+§ 31 Abs. 2
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 31 Abs. 3
 
@@ -4168,6 +5100,26 @@ GS 37.21
 geändert
 
 GS 2021.081
+
+§ 31 Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+Titel 6.3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 32
 
@@ -4209,6 +5161,16 @@ Titel geändert
 
 GS 2017.025
 
+§ 32a
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
 § 32a Abs. 1
 
 04.04.2017
@@ -4218,6 +5180,26 @@ GS 2017.025
 geändert
 
 GS 2017.025
+
+§ 32a Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 32a Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
 
 § 32b
 
@@ -4259,7 +5241,7 @@ geändert
 
 GS 2020.062
 
-§ 32b Abs. 2, lit. a.
+§ 32b Abs. 2, Bst. a.
 
 23.06.2020
 
@@ -4269,7 +5251,7 @@ aufgehoben
 
 GS 2020.062
 
-§ 32b Abs. 2, lit. b.
+§ 32b Abs. 2, Bst. b.
 
 23.06.2020
 
@@ -4279,7 +5261,7 @@ aufgehoben
 
 GS 2020.062
 
-§ 32b Abs. 2, lit. c.
+§ 32b Abs. 2, Bst. c.
 
 23.06.2020
 
@@ -4319,6 +5301,16 @@ eingefügt
 
 GS 37.21
 
+§ 32c Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
 § 32c Abs. 3
 
 10.11.2020
@@ -4338,6 +5330,23 @@ GS 2020.087
 eingefügt
 
 GS 37.21
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+27
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 32d
 
@@ -4369,24 +5378,7 @@ geändert
 
 GS 2017.025
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-23
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 32d Abs. 1, lit. a.
+§ 32d Abs. 1, Bst. a.
 
 04.04.2017
 
@@ -4396,7 +5388,7 @@ eingefügt
 
 GS 2017.025
 
-§ 32d Abs. 1, lit. a.
+§ 32d Abs. 1, Bst. a.
 
 18.01.2022
 
@@ -4406,7 +5398,7 @@ geändert
 
 GS 2022.015
 
-§ 32d Abs. 1, lit. a.
+§ 32d Abs. 1, Bst. a.
 
 17.01.2023
 
@@ -4416,7 +5408,7 @@ geändert
 
 GS 2023.006
 
-§ 32d Abs. 1, lit. b.
+§ 32d Abs. 1, Bst. b.
 
 04.04.2017
 
@@ -4426,7 +5418,7 @@ eingefügt
 
 GS 2017.025
 
-§ 32d Abs. 1, lit. b.
+§ 32d Abs. 1, Bst. b.
 
 18.01.2022
 
@@ -4436,7 +5428,7 @@ geändert
 
 GS 2022.015
 
-§ 32d Abs. 1, lit. b.
+§ 32d Abs. 1, Bst. b.
 
 17.01.2023
 
@@ -4446,7 +5438,7 @@ geändert
 
 GS 2023.006
 
-§ 32d Abs. 1, lit. c.
+§ 32d Abs. 1, Bst. c.
 
 04.04.2017
 
@@ -4456,7 +5448,7 @@ eingefügt
 
 GS 2017.025
 
-§ 32d Abs. 1, lit. c.
+§ 32d Abs. 1, Bst. c.
 
 18.01.2022
 
@@ -4466,7 +5458,7 @@ geändert
 
 GS 2022.015
 
-§ 32d Abs. 1, lit. c.
+§ 32d Abs. 1, Bst. c.
 
 17.01.2023
 
@@ -4476,7 +5468,7 @@ geändert
 
 GS 2023.006
 
-§ 32d Abs. 1, lit. d.
+§ 32d Abs. 1, Bst. d.
 
 04.04.2017
 
@@ -4486,7 +5478,7 @@ eingefügt
 
 GS 2017.025
 
-§ 32d Abs. 1, lit. d.
+§ 32d Abs. 1, Bst. d.
 
 18.01.2022
 
@@ -4496,7 +5488,7 @@ geändert
 
 GS 2022.015
 
-§ 32d Abs. 1, lit. d.
+§ 32d Abs. 1, Bst. d.
 
 17.01.2023
 
@@ -4506,7 +5498,7 @@ geändert
 
 GS 2023.006
 
-§ 32d Abs. 1, lit. e.
+§ 32d Abs. 1, Bst. e.
 
 04.04.2017
 
@@ -4516,7 +5508,7 @@ eingefügt
 
 GS 2017.025
 
-§ 32d Abs. 1, lit. e.
+§ 32d Abs. 1, Bst. e.
 
 18.01.2022
 
@@ -4526,7 +5518,7 @@ geändert
 
 GS 2022.015
 
-§ 32d Abs. 1, lit. e.
+§ 32d Abs. 1, Bst. e.
 
 17.01.2023
 
@@ -4536,7 +5528,7 @@ geändert
 
 GS 2023.006
 
-§ 32d Abs. 1, lit. f.
+§ 32d Abs. 1, Bst. f.
 
 04.04.2017
 
@@ -4546,7 +5538,7 @@ eingefügt
 
 GS 2017.025
 
-§ 32d Abs. 1, lit. f.
+§ 32d Abs. 1, Bst. f.
 
 18.01.2022
 
@@ -4556,7 +5548,7 @@ geändert
 
 GS 2022.015
 
-§ 32d Abs. 1, lit. f.
+§ 32d Abs. 1, Bst. f.
 
 17.01.2023
 
@@ -4566,7 +5558,7 @@ geändert
 
 GS 2023.006
 
-§ 32d Abs. 1, lit. g.
+§ 32d Abs. 1, Bst. g.
 
 17.01.2023
 
@@ -4655,6 +5647,16 @@ GS 2020.087
 geändert
 
 GS 2021.118
+
+§ 32e Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 Titel 8
 
