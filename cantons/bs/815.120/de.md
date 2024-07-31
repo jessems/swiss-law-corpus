@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.120"
 title: "Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern"
 lang: "de"
-version: "2022-11-03"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.120/versions/5668/show_as_json"
+version: "2024-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.120/versions/6117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33690"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilie
 
 (Tagesbetreuungsbeitragsverordnung, TBV)
 
-Vom 24. August 2021 (Stand 3. November 2022)
+Vom 24. August 2021 (Stand 1. August 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -89,9 +89,25 @@ beschliesst:
 
 ###### § 8 Modellkosten und maximaler Betreuungsbeitrag
 
-<sup>1</sup> Die Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen betragen Fr. 2'499 pro Vollzeitplatz und Monat.
+<sup>1</sup> Die Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen betragen Fr. 2'934 pro Vollzeitplatz und Monat. \*
 
-<sup>2</sup> Der maximale Betreuungsbeitrag beträgt Fr. 2'199 pro Vollzeitplatz und Monat. Übersteigt der Betreuungsbeitrag den Preis des Betreuungsplatzes, wird er im entsprechenden Umfang gekürzt.
+<sup>2</sup> Der maximale Betreuungsbeitrag pro Vollzeitplatz und Monat berechnet sich aufgrund folgender Formel: \*
+
+- a) \* bei einem Kind in Tagesbetreuung: Modellkosten – 150;
+- b) \* bei zwei Kindern in Tagesbetreuung: Modellkosten – 150 \* 0.8;
+- c) \* bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
+
+###### § 8a \* Mindestbeitrag
+
+<sup>1</sup> Der Mindestbeitrag pro Vollzeitplatz und Monat berechnet sich aufgrund folgender Formel:
+
+- a) bei einem Kind in Tagesbetreuung: Modellkosten – 1'500;
+- b) bei zwei Kindern in Tagesbetreuung: Modellkosten – 1'500 \* 0.8;
+- c) bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
 
 ###### § 9 Berechnung der Betreuungsbeiträge
 
@@ -99,17 +115,23 @@ beschliesst:
 
 <sup>2</sup> Bis zu einem nach Abs. 1 berechneten Einkommen von Fr. 60'000 pro Jahr berechnen sich die Betreuungsbeiträge für die Vollzeitbetreuung pro Kind und Jahr aufgrund folgender Formel:
 
-- a) bei einem Kind in Tagesbetreuung: Modellkosten – 0.08 \* Einkommen gemäss Abs. 1;
-- b) bei zwei Kindern in Tagesbetreuung: Modellkosten – 0.08 \* Einkommen gemäss Abs. 1 \* 0.8;
-- c) bei drei und mehr Kindern in Tagesbetreuung: Modellkosten – 0.08 \* Einkommen gemäss Abs. 1 \* 0.7.
+- a) \* bei einem Kind in Tagesbetreuung: Modellkosten – 0.04 \* Einkommen gemäss Abs. 1;
+- b) \* bei zwei Kindern in Tagesbetreuung: Modellkosten – 0.04 \* Einkommen gemäss Abs. 1 \* 0.8;
+- c) \* bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
 
 <sup>3</sup> Bei einem nach Abs. 1 berechneten Einkommen über Fr. 60'000 pro Jahr berechnen sich die Betreuungsbeiträge für die Vollzeitbetreuung pro Kind und Jahr aufgrund folgender Formel:
 
-- a) bei einem Kind in Tagesbetreuung: Modellkosten + 100 – (Einkommen gemäss Abs. 1 : 1'000 + 10)²;
-- b) bei zwei Kindern in Tagesbetreuung: Modellkosten + 80 – (Einkommen gemäss Abs. 1 : 1'000 + 10)² \* 0.8;
-- c) bei drei und mehr Kindern in Tagesbetreuung: Modellkosten + 70 – (Einkommen gemäss Abs. 1 : 1'000 + 10)² \* 0.7.
+- a) \* bei einem Kind in Tagesbetreuung: Modellkosten + 100 – (Einkommen gemäss Abs. 1 : 1'000 – 10)²;
+- b) \* bei zwei Kindern in Tagesbetreuung: Modellkosten + 80 – (Einkommen gemäss Abs. 1 : 1'000 – 10)² \* 0.8;
+- c) \* bei drei und mehr Kindern in Tagesbetreuung:
+  -  bei den zwei ältesten Kindern: entsprechend lit. b,
+  -  bei allen jüngeren Kindern: Modellkosten.
 
 <sup>4</sup> Bei Teilzeitbetreuung reduzieren sich die Betreuungsbeiträge prozentual entsprechend dem Belegungsumfang.
+
+<sup>5</sup> Übersteigt der Betreuungsbeitrag den Preis des Betreuungsplatzes, wird er im entsprechenden Umfang gekürzt. \*
 
 ## 3.2 Tagesfamilien mit Betreuungsbeiträgen
 
@@ -121,7 +143,7 @@ beschliesst:
 
 <sup>1</sup> Der Beitrag der Eltern pro Betreuungsstunde entspricht der Differenz aus den Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen nach § 8 und den berechneten Betreuungsbeiträgen nach § 9 dividiert durch 2'147.
 
-<sup>2</sup> Der Beitrag der Eltern beträgt maximal Fr. 11 pro Betreuungsstunde.
+<sup>2</sup> Bei der Festlegung des Beitrags der Eltern nach Abs. 1 sind der maximale Betreuungsbeitrag nach § 8 Abs. 2 und der Mindestbeitrag nach § 8a sinngemäss anwendbar. \*
 
 ## 3.3 Härtefälle und Betreuung ausserhalb des Kantons
 
@@ -143,8 +165,8 @@ beschliesst:
 
 <sup>1</sup> Ein Zuschlag wird einer Kindertagesstätte mit Betreuungsbeiträgen gewährt für:
 
-- a) die Betreuung eines Kindes unter 18 Monaten in der Höhe von Fr. 800 pro Vollzeitplatz und Monat;
-- b) die Betreuung eines Kindes mit besonderem Betreuungsbedarf in der Höhe von Fr. 800 pro Vollzeitplatz und Monat;
+- a) \* die Betreuung eines Kindes unter 18 Monaten in der Höhe von Fr. 950 pro Vollzeitplatz und Monat;
+- b) \* die Betreuung eines Kindes mit besonderem Betreuungsbedarf in der Höhe von Fr. 950 pro Vollzeitplatz und Monat;
 - c) die Betreuung eines Kindes mit obligatorischer Deutschförderung während des Jahres vor dem Eintritt in den Kindergarten in der Höhe von Fr. 150 pro Monat.
 
 <sup>2</sup> Ein Zuschlag wird einer Kindertagesstätte mit Betreuungsbeiträgen gewährt für spezielle Betreuungszeiten.
@@ -233,12 +255,52 @@ KB 28.08.2021
 |---|---|---|---|---|
 | 24.08.2021 | 01.01.2022 | Erlass | Erstfassung | KB 28.08.2021 |
 | 25.10.2022 | 03.11.2022 | § 25 Abs. 3 | geändert | KB 29.10.2022 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 1 | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2 | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2, lit. a) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2, lit. b) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8 Abs. 2, lit. c) | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 8a | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. a) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. b) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. c) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. c), 1. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 2, lit. c), 2. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. a) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. b) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. c) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. c), 1. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 3, lit. c), 2. | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 9 Abs. 5 | eingefügt | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 11 Abs. 2 | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 14 Abs. 1, lit. a) | geändert | KB 20.01.2024 |
+| 16.01.2024 | 01.08.2024 | § 14 Abs. 1, lit. b) | geändert | KB 20.01.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.08.2021 | 01.01.2022 | Erstfassung | KB 28.08.2021 |
+| § 8 Abs. 1 | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 8 Abs. 2 | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 8 Abs. 2, lit. a) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 8 Abs. 2, lit. b) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 8 Abs. 2, lit. c) | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 8a | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 2, lit. a) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 2, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 2, lit. c) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 2, lit. c), 1. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 2, lit. c), 2. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 3, lit. a) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 3, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 3, lit. c) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 9 Abs. 3, lit. c), 1. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 3, lit. c), 2. | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 9 Abs. 5 | 16.01.2024 | 01.08.2024 | eingefügt | KB 20.01.2024 |
+| § 11 Abs. 2 | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 14 Abs. 1, lit. a) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
+| § 14 Abs. 1, lit. b) | 16.01.2024 | 01.08.2024 | geändert | KB 20.01.2024 |
 | § 25 Abs. 3 | 25.10.2022 | 03.11.2022 | geändert | KB 29.10.2022 |
 
 [^1]: SG 815.100
