@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219786/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 542a
 Studien- und Prüfungsordnung
 für die Bachelor- und Masterstufe der Kulturund Sozialwissenschaftlichen Fakultät
 der Universität Luzern
-vom 29. Juni 2016 (Stand 1. August 2022)
+vom 29. Juni 2016 (Stand 1. August 2024)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 20001,
 auf Antrag des Senats,
 beschliesst:
 
@@ -37,7 +37,7 @@ b. * Masterstudiengänge, die in der Regel drei oder vier Semester dauern.
 
 Studierende
 Die Studierendenkategorien sowie die jeweiligen Rechte und Pflichten entsprechen den
-Vorgaben des Universitätsstatuts2 der Universität Luzern, §§ 33–36. *
+Vorgaben gemäss §§ 44ff. des Statuts der Universität Luzern (Universitätsstatut2). *
 1
 
 1
@@ -63,20 +63,21 @@ Zur Ergänzung von Bachelor- und Masterstudienprogrammen anderer Fakultäten kö
 
 2
 
-Ein Minor auf Bachelorstufe umfasst 60 Credits. Ein Minor auf Masterebene umfasst
-30 Credits. *
+Auf Bachelorebene kann ein Minor 30 oder 60 Credits umfassen, auf Masterebene 30
+Credits. *
 
 § 4
 
 Doppelstudium und Zweitstudium
 Besonders geeignete und motivierte Studierende können sich an der Fakultät parallel
 für zwei Studiengänge immatrikulieren (Doppelstudium). Es gelten die Bestimmungen
-der Richtlinien über das Doppelstudium sowie analog die Bestimmungen der universitären Richtlinien über die Doppelimmatrikulation an zwei verschiedenen Fakultäten.
+der Richtlinien über das Doppelstudium sowie analog die Bestimmungen der universitären Richtlinien über die Doppelimmatrikulation an zwei verschiedenen Fakultäten
+oder Universitäten. *
 1
 
 2
 
-Studierende, die bereits einen Bachelor- bzw. Masterabschluss vorweisen können, haben die Möglichkeit, ein zweites Bachelor- bzw. Masterstudium anzuhängen (Zweitstudium). Es gelten die Bestimmungen der Richtlinien über das Zweitstudium.
+Studierende, die bereits einen Bachelor- bzw. Masterabschluss vorweisen können, haben die Möglichkeit, ein zweites Bachelor- bzw. Masterstudium zu absolvieren (Zweitstudium). Es gelten die Bestimmungen der Richtlinien über das Zweitstudium. *
 
 § 5
 
@@ -105,9 +106,7 @@ Die Fakultät achtet darauf, dass
 a.
 die Dozentinnen und Dozenten Lehrformen einsetzen, welche dem jeweiligen
 Stand der Hochschuldidaktik und -pädagogik entsprechen,
-b.
-die Dozentinnen und Dozenten sich in der Hochschuldidaktik und -pädagogik auf
-hohem Niveau bewegen.
+b. * die Dozentinnen und Dozenten sich im Bereich der Hochschuldidaktik und -pädagogik auf hohem Niveau bewegen und regelmässig weiterbilden.
 1
 
 Nr. 542a
@@ -158,9 +157,9 @@ Für die Steuerung von Qualitätssicherungsmassnahmen ist die Lehr- und Evaluati
 § 11
 
 Bachelorstudium
-Zu einem Bachelorstudium wird nur zugelassen, wer die Bedingungen gemäss § 31
-Universitätsstatut3 erfüllt oder über einen anerkannten Hochschulabschluss anderer
-Fachrichtungen verfügt.
+Zu einem Bachelorstudium wird nur zugelassen, wer die Bedingungen gemäss § 44 des
+Universitätsstatuts3 erfüllt oder über einen anerkannten Hochschulabschluss anderer
+Fachrichtungen verfügt. *
 1
 
 3
@@ -230,7 +229,7 @@ Die Bachelorstudiengänge sind als Fächerstudiengänge, bestehend aus Major (Ha
 
 Fächerstudiengänge
 Der Aufbau und die spezifischen Studienanforderungen der Fächerstudiengänge sowie
-spezifische Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
+spezifische Sprach- und Prüfungsanforderungen sind in den Wegleitungen geregelt. *
 1
 
 Nr. 542a
@@ -255,22 +254,19 @@ Im Rahmen integrierter Studiengänge können fächerübergreifend organisierte S
 
 2
 
-Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen
-geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen
-Fakultät, welche die Lehrveranstaltung anbietet. *
+Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in den Wegleitungen geregelt. Bei interfakultären Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. *
 
 § 19
 
 Informationskompetenz und universitäres Engagement *
-Jeder Bachelorstudiengang beinhaltet den freiwilligen Bereich «universitäres Engagement», in dem bis zu 6 Credits im Rahmen der freien Studienleistungen erworben werden können. Interfakultäre Studiengänge können von dieser Regelung abweichen. Einzelheiten werden in den Wegleitungen geregelt. *
+Jeder Bachelorstudiengang beinhaltet den freiwilligen Bereich «universitäres Engagement», in dem bis zu 6 Credits im Rahmen der freien Studienleistungen erworben werden können. Integrierte Studiengänge können von dieser Regelung abweichen. Einzelheiten sind in den Wegleitungen geregelt. *
 1
 
 2
 
-Jeder Bachelorstudiengang beinhaltet zudem einen Bereich «Informationskompetenz»,
-der von den Seminarleitungen bzw. Studiengangleitungen in enger Zusammenarbeit mit
-der Zentral- und Hochschulbibliothek koordiniert wird. Die Durchführung geschieht in
-geeigneter Form.
+Jeder Bachelorstudiengang beinhaltet einen Bereich «Informationskompetenz», der
+von den Seminar- bzw. Studiengangleitungen in enger Zusammenarbeit mit der Zentralund Hochschulbibliothek koordiniert wird. Die Durchführung erfolgt in geeigneter
+Form. *
 
 5 Masterstudiengänge
 § 20
@@ -295,7 +291,7 @@ Nr. 542a
 
 Fächerstudiengänge
 Der Aufbau und die spezifischen Studienanforderungen der Fächerstudiengänge sowie
-spezifische Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
+spezifische Sprach- und Prüfungsanforderungen sind in den Wegleitungen geregelt. *
 1
 
 2
@@ -317,9 +313,7 @@ Studienprogramme belegt werden.
 
 2
 
-Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen
-geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen
-Fakultät, welche die Lehrveranstaltung anbietet. *
+Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in den Wegleitungen geregelt. Bei interfakultären Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. *
 
 § 24 *
 
@@ -332,11 +326,10 @@ Fakultät, welche die Lehrveranstaltung anbietet. *
 § 26
 
 Joint-Degree- und Double-Degree-Studiengänge
-
-1
-
 Die Fakultät kann mit anderen Fakultäten bzw. Universitäten Kooperationsvereinbarungen über Joint-Degree- und Double-Degree-Masterstudiengänge abschliessen und
 entsprechende Studiengänge anbieten.
+1
+
 2
 
 Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in jeweils eigenen
@@ -345,7 +338,7 @@ Verordnungen geregelt.
 § 27
 
 Universitäres Engagement *
-Jeder Masterstudiengang beinhaltet den freiwilligen Bereich «universitäres Engagement», in dem bis zu 6 Credits im Rahmen der freien Studienleistungen erworben werden können. Interfakultäre Studiengänge können von dieser Regelung abweichen. Einzelheiten werden in den Wegleitungen geregelt. *
+Jeder Masterstudiengang beinhaltet den freiwilligen Bereich «universitäres Engagement», in dem bis zu 6 Credits im Rahmen der freien Studienleistungen erworben werden können. Integrierte Studiengänge können von dieser Regelung abweichen. Einzelheiten sind in den Wegleitungen geregelt. *
 1
 
 Nr. 542a
@@ -357,7 +350,7 @@ Nr. 542a
 
 Berechnung der Studienleistungen in Credits
 Die Fakultät berechnet die Studienleistungen in Credits gemäss dem European Credit
-Transfer and Accumulation System.
+Transfer and Accumulation System (ECTS). *
 1
 
 2
@@ -406,14 +399,14 @@ Der Besuch von Fachtagungen und Vortragsreihen wird einer Vorlesung gleichgesetz
 eine Dozentin oder einen Dozenten erfolgt.
 g.
 Bachelorarbeit: 25 Credits
-h.
-Masterarbeit: 30 Credits
+h. * Masterarbeit, Masterarbeit mit Verteidigung: 30 Credits
 1
 
 8
 
 Nr. 542a
 
+hbis. * Verteidigung der Masterarbeit: 5 Credits
 i.
 Mündliche Bachelorprüfung: 5 Credits
 j.
@@ -423,7 +416,7 @@ Mündliche Masterprüfung: 10 Credits
 l.
 Schriftliche Masterprüfung: 5 Credits
 2
-Diese Zuteilung gilt für alle Studiengänge der Fakultät, sofern sie nicht in eigenen Verordnungen geregelt sind. Die Creditzuteilung kann bei einzelnen Studienleistungen
+Diese Zuteilung gilt für alle Studiengänge der Fakultät, sofern sie nicht in eigenen Verordnungen geregelt sind. Die Credit-Zuteilung kann bei einzelnen Studienleistungen
 (Lehrveranstaltungen, Prüfungen und Abschlussarbeiten) abweichen und ist in den Wegleitungen geregelt. *
 
 § 31
@@ -524,8 +517,7 @@ Eine Wiederholung einer nicht bestandenen Seminarveranstaltung ist möglich, sof
 diese zu einem späteren Zeitpunkt noch einmal angeboten wird. Falls sie nicht angeboten wird, kann sie durch eine äquivalente Seminarveranstaltung, d. h. im Sinne der jeweiligen Wegleitungen, ersetzt werden.
 4
 
-Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät,
-welche die Lehrveranstaltung anbietet. *
+Bei interfakultären Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. *
 
 § 35
 
@@ -550,7 +542,7 @@ Weitere Gründe für einen Studienausschluss sind in den §§ 38 und 42 geregelt
 
 3
 
-Bei interfakultären Studiengängen können abweichende Ausschlussregelungen in
+Bei interfakultären Studiengängen können abweichende Ausschlussregelungen in den
 Wegleitungen festgelegt werden. *
 
 § 36
@@ -563,10 +555,12 @@ b.
 fremde Hilfe anzunehmen,
 c.
 mit anderen Personen Informationen auszutauschen,
-d.
-die Ruhe im Raum zu stören.
+cbis. * jedwede andere Täuschungsversuche zu unternehmen,
+d. * die Ruhe im Raum absichtlich zu stören,
+e. * weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit erklärt worden ist.
 2
-Unkorrektheiten haben das Nichtbestehen der Prüfung mit der Note «1» zur Folge. *
+Unkorrektheiten haben das Nichtbestehen der Prüfung mit der Note «1» zur Folge.
+Vorbehalten bleiben Sanktionen der Universität gemäss § 48 des Universitätsstatuts4. *
 1
 
 § 37
@@ -578,8 +572,10 @@ Eine nicht bestandene schriftliche Arbeit kann innerhalb von sechs Monaten über
 § 38
 
 Plagiate und Ghostwriting
-Wird eine Studienleistung nicht in allen Teilen selbständig erbracht oder werden geistige Leistungen anderer Personen nicht oder nicht ausreichend kenntlich gemacht, wird
-sie als endgültig nicht bestanden mit der Note «1» gewertet. Auch anderweitige Täuschungen im Rahmen des Studiums können vom Prüfungsausschuss geahndet werden. *
+Wird eine Studienleistung nicht in allen Teilen selbständig erbracht oder werden verwendete kreative Leistungen Dritter oder die Verwendung anderer Werkzeuge nicht
+oder nicht ausreichend kenntlich gemacht, wird sie als endgültig nicht bestanden mit der
+Note «1» gewertet. Auch anderweitige Täuschungen im Rahmen des Studiums können
+vom Prüfungsausschuss geahndet werden. *
 1
 
 2
@@ -590,6 +586,19 @@ oder der Kandidat von der betreffenden Studienrichtung oder den betreffenden Stu
 
 Wird die Täuschung erst nach Beendigung des Studiums bekannt, kann der verliehene
 Grad entzogen werden.
+4
+
+4
+5
+
+Vorbehalten bleiben Sanktionen gemäss § 48 des Universitätsstatuts5. *
+
+SRL Nr. 539c
+SRL Nr. 539c
+
+Nr. 542a
+
+11
 
 § 39
 
@@ -602,15 +611,9 @@ Funktion: Das Orientierungsgespräch bildet den Abschluss der Assessmentstufe im
 Modalitäten:
 a.
 Das Orientierungsgespräch findet in den Fächerstudiengängen im Major statt.
-b.
-Die Modalitäten des Orientierungsgespräches für die integrierten Studiengänge
-sind in Wegleitungen geregelt.
-
-Nr. 542a
+b. * Die Modalitäten des Orientierungsgespräches für die integrierten Studiengänge
+sind in den Wegleitungen geregelt.
 c.
-
-11
-
 Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen
 Seminare bzw. Studiengangleitungen.
 
@@ -625,8 +628,8 @@ sind.
 
 2
 
-Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, der mündlichen Bachelorprüfung und der schriftlichen Bachelorprüfung. Die Prüfungsbestandteile für integrierte Studiengänge können in Wegleitungen abweichend geregelt werden. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten
-Prüfungsleistungen sind in Wegleitungen geregelt. *
+Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, der mündlichen Bachelorprüfung und der schriftlichen Bachelorprüfung. Die Prüfungsbestandteile für integrierte Studiengänge können in den Wegleitungen abweichend
+geregelt werden. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen sind in den Wegleitungen geregelt. *
 
 § 41
 
@@ -637,14 +640,17 @@ methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 
 2
 
-Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, Joint-Degree- und Double-DegreeStudiengänge werden in den Wegleitungen geregelt. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den Wegleitungen
-geregelt. *
+Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, Joint-Degree- und Double-DegreeStudiengänge sind in den Wegleitungen geregelt. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen sind in den Wegleitungen geregelt. *
 
 § 42
 
 Bestehen, Nichtbestehen und Wiederholung des Verfahrens
 Alle Bestandteile des Bachelor- und Masterverfahrens können jeweils höchstens einmal wiederholt werden. Abläufe und Fristen sind in den Wegleitungen geregelt.
 1
+
+12
+
+Nr. 542a
 
 2
 
@@ -659,10 +665,6 @@ die schriftliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist.
 Das Nichtbestehen des Abschlussverfahrens hat zur Folge, dass die Kandidatin oder
 der Kandidat in der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig ausgeschlossen wird. *
 
-12
-
-Nr. 542a
-
 § 43
 
 Prüferinnen und Prüfer
@@ -672,8 +674,9 @@ durch Dozentinnen und Dozenten der Fakultät mit Habilitation oder äquivalentem
 
 2
 
-Andere Dozentinnen und Dozenten, die mindestens promoviert sind, können auf begründeten Antrag generell durch die Fakultätsversammlung oder im Einzelfall durch den
-Prüfungsausschuss zur Abnahme von Masterprüfungen ermächtigt werden.
+Andere Dozentinnen und Dozenten mit Promotion oder höherer Qualifikation können
+auf begründeten Antrag generell durch die Fakultätsversammlung oder im Einzelfall
+durch den Prüfungsausschuss zur Abnahme von Masterprüfungen ermächtigt werden. *
 3
 
 Die Prüferinnen und Prüfer setzen die Prüfungsnoten fest. Bei mündlichen Prüfungen
@@ -682,8 +685,9 @@ sprechen sie sich mit den Beisitzerinnen oder Beisitzern ab.
 § 44
 
 Beisitzerinnen und Beisitzer
-Mündliche Prüfungen finden in Anwesenheit einer Beisitzerin oder eines Beisitzers
-statt, die oder der mindestens einen kultur- oder sozialwissenschaftlichen Master-, Lizenziats- oder einen vergleichbaren Studienabschluss besitzt.
+Mündliche Prüfungen finden in Anwesenheit einer Beisitzerin oder eines Beisitzers mit
+kultur- oder sozialwissenschaftlichem Studienabschluss oder höherer Qualifikation
+statt. *
 1
 
 2
@@ -711,6 +715,10 @@ Andere Dozentinnen und Dozenten können auf begründeten Antrag generell durch d
 Fakultätsversammlung oder im Einzelfall durch den Prüfungsausschuss zur Übernahme
 von Gutachten zu Abschlussarbeiten ermächtigt werden.
 
+Nr. 542a
+
+13
+
 8 Studienabschluss
 § 46
 
@@ -720,30 +728,19 @@ a. * Bei den Fächerstudiengängen sowie den integrierten Studiengängen Kulturw
 die Gesamtnote wie folgt:
 1.
 sechs benotete Seminararbeiten, jeweils einfach gewichtet: 6/20
-1
-
-Nr. 542a
 2.
-3.
-4. *
-
-13
-
 Bachelorarbeit, zehnfach gewichtet: 10/20
+3.
 mündliche Bachelorprüfung, zweifach gewichtet: 2/20
-schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet:
+4. * schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet:
 2/20
 abis. * Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich
 die Gesamtnote wie folgt:
-1.
-fünf benotete Seminararbeiten, jeweils einfach gewichtet: 5/19
-2.
-Bachelorarbeit, elffach gewichtet: 10/19
-3.
-mündliche Bachelorprüfung, zweifach gewichtet: 2/19
-4.
-schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet:
-2/19
+1. * fünf benotete Seminararbeiten, jeweils einfach gewichtet: 5/20
+2. * Bachelorarbeit, elffach gewichtet: 11/20
+3. * mündliche Bachelorprüfung, zweifach gewichtet: 2/20
+4. * schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet:
+2/20
 b.
 Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss
 die Zusammensetzung der Gesamtnote fest.
@@ -757,11 +754,14 @@ Bachelorarbeit, zehnfach gewichtet: 10/20
 mündliche Bachelorprüfung, zweifach gewichtet: 2/20
 4.
 Note externer Minor, vierfach gewichtet: 4/20
-bter. * Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+bter. * Wird nur der Minor im Umfang von 60 Credits an der Fakultät studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
 1.
 zwei benotete Seminararbeiten, jeweils einfach gewichtet: 2/4
 2.
 schriftliche Bachelorprüfung, zweifach gewichtet: 2/4
+bquater. *
+Wird nur der Minor im Umfang von 30 Credits an der Fakultät studiert, so errechnet sich die Note für das Abschlusszeugnis nach dem Durchschnitt der nach
+Credits gewichteten erbrachten benoteten Studienleistungen.
 2
 Masterabschluss:
 a.
@@ -776,7 +776,14 @@ Masterarbeit, zehnfach gewichtet: 10/21
 mündliche Masterprüfung im Major, vierfach gewichtet: 4/21
 5.
 schriftliche Masterprüfung im Minor, zweifach gewichtet: 2/21
-b. * Beim integrierten Studiengang Gesellschafts- und Kommunikationswissenschaften errechnet sich die Gesamtnote wie folgt:
+1
+
+14
+b. *
+
+Nr. 542a
+
+Beim integrierten Studiengang Gesellschafts- und Kommunikationswissenschaften errechnet sich die Gesamtnote wie folgt:
 1.
 zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
 2.
@@ -785,38 +792,7 @@ eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
 Masterarbeit, zehnfach gewichtet: 10/20
 4.
 mündliche Masterprüfung, vierfach gewichtet: 4/20
-bbis. * Beim integrierten Studiengang Weltgesellschaft und Weltpolitik errechnet sich die
-Gesamtnote wie folgt, je nach Schwerpunktfächern und den Angaben auf dem
-Anmeldeformular zum Masterabschlussverfahren:
-1.
-Beide Schwerpunktfächer sind Fächer der KSF:
-1.1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
-1.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
-1.3. Masterarbeit, zehnfach gewichtet: 10/20
-
-14
-
-Nr. 542a
-1.4.
-2.
-2.1.
-2.2.
-2.3.
-2.4.
-
-mündliche Masterprüfung, vierfach gewichtet: 4/20
-Masterarbeit im Schwerpunktfach Rechtswissenschaft:
-zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
-eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
-Masterarbeit, fünffach gewichtet: 5/20
-an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, fünffach gewichtet: 5/20
-2.5. mündliche Masterprüfung, vierfach gewichtet: 4/20
-3.
-Masterprüfung im Schwerpunktfach Rechtswissenschaft:
-3.1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
-3.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
-3.3. Masterarbeit, zehnfach gewichtet: 10/20
-3.4. an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
+bbis. * …
 bter. * Beim integrierten Studiengang Global Studies errechnet sich die Gesamtnote wie
 folgt, je nach Schwerpunktfächern und den Angaben auf dem Anmeldeformular
 zum Masterabschlussverfahren:
@@ -847,11 +823,6 @@ Masterarbeit, zehnfach gewichtet: 10/20
 3.
 mündliche Masterprüfung, vierfach gewichtet: 4/20
 d. * …
-
-Nr. 542a
-
-15
-
 dbis. * Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich
 die Gesamtnote, je nach Wahl der Fächerkombination im Vertiefungsmodul und
 des gesetzten Schwerpunktes, wie folgt:
@@ -862,6 +833,11 @@ des gesetzten Schwerpunktes, wie folgt:
 2. * Philosophie oder Politikwissenschaft als Schwerpunktfach und Ökonomie
 (Varianten 2 und 3 gemäss Wegleitung KSF)
 2.1. * zwei benotete Masterseminararbeiten, jeweils einfach gewichtet: 2/12
+
+Nr. 542a
+
+15
+
 2.2. * alle an der Wirtschaftswissenschaftlichen Fakultät erbrachten benoteten
 Studienleistungen, nach Credits gewichteter Durchschnitt, vierfach gewichtet: 4/12
 2.3. * Masterarbeit, fünffach gewichtet: 5/12
@@ -882,6 +858,18 @@ zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
 Masterarbeit, zehnfach gewichtet: 10/20
 3.
 mündliche Masterprüfung (Verteidigung), vierfach gewichtet: 4/20
+dquater. * Beim integrierten Studiengang Climate Politics, Economics, and Law errechnet
+sich die Gesamtnote nach dem Durchschnitt der nach Credits gewichteten erbrachten benoteten Studienleistungen der folgenden Teile, wobei die Berechnung
+des Notenschnitts exakt erfolgt. Das Ergebnis wird auf zwei Nachkommastellen
+gerundet:
+1.
+alle im Grundlagenteil erbrachten benoteten Studienleistungen
+2.
+alle im Vertiefungsteil erbrachten benoteten Studienleistungen
+3.
+Masterarbeit
+4.
+bei Vertiefung Politikwissenschaft Verteidigung der Masterarbeit
 e. * Bei Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung
 der Gesamtnote in den jeweiligen Verordnungen festgelegt.
 ebis. * Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt,
@@ -894,7 +882,8 @@ Masterarbeit, zehnfach gewichtet: 10/21
 mündliche Masterprüfung, vierfach gewichtet: 4/21
 4.
 Note externer Minor, dreifach gewichtet: 3/21
-eter. * Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+eter. * Wird der Minor im Umfang von 30 Credits an der Fakultät studiert, so errechnet
+sich die Note für das Abschlusszeugnis wie folgt:
 1.
 eine benotete Masterseminararbeit, einfach gewichtet: 1/3
 2.
@@ -960,10 +949,10 @@ Bei einem Durchschnitt von 4.00–4.24: rite.
 
 Gebühren
 Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate
-richten sich nach der Schulgeldverordnung4.
+richten sich nach der Schulgeldverordnung6.
 1
 
-4
+6
 
 SRL Nr. 544
 
@@ -975,7 +964,7 @@ Nr. 542a
 
 Rechtsmittel
 Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann
-nach den Bestimmungen des Universitätsgesetzes5 und des Gesetzes über die Verwaltungsrechtspflege6 beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
+nach den Bestimmungen des Universitätsgesetzes7 und des Gesetzes über die Verwaltungsrechtspflege8 beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
 1
 
 2
@@ -985,44 +974,32 @@ Die Beschwerdefrist beträgt 30 Tage.
 § 52
 
 Aufhebung bisherigen Rechts
-Die Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern vom 26. Januar 20117 wird aufgehoben.
+Die Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern vom 26. Januar 20119 wird aufgehoben.
 1
 
 § 53
 
 Übergangsbestimmungen
-Vor dem 1. Oktober 2006 begonnene Studien werden bis und mit Ende Frühjahrssemester 2024 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II
-für Geisteswissenschaften vom 9. April 2003 weitergeführt und beendet. Ab Herbstsemester 2024 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. Zwischen dem 1. Oktober 2006 und dem Frühjahrssemester 2011 begonnene Studien werden bis und mit Ende Frühjahrssemester 2024 unter den Bestimmungen
-der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften
-vom 29. April 2009 weitergeführt und beendet. Ab Herbstsemester 2024 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. *
+Diese Studien- und Prüfungsordnung gilt für alle Studierenden, die ihr Studium bis und
+mit Frühjahrssemester 2012 begonnen haben. *
 1
 
 2
 
-Zwischen dem Herbstsemester 2011 und dem Frühjahrssemester 2012 begonnene Studien werden bis und mit Ende Frühjahrssemester 2024 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom
-26. Januar 2011 weitergeführt und beendet. Ab Herbstsemester 2024 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. *
+…*
+
 3
 
-Zwischen dem Herbstsemester 2012 und dem Frühjahrssemester 2016 begonnene Studien werden bis und mit Ende Frühjahrssemester 2026 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom
-26. Januar 2011, inklusive Änderungen vom 25. April 2012, weitergeführt und beendet.
-Ab Herbstsemester 2026 erfolgt ein automatischer Übertritt in die dann aktuellste Studien- und Prüfungsordnung. *
+Zwischen dem Herbstsemester 2012 und dem Frühjahrssemester 2016 begonnene Studien werden bis und mit Ende Frühjahrssemester 2026 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät für Kultur- und Sozialwissenschaften vom 26.
+Januar 2011, inklusive Änderungen vom 25. April 2012, unter Vorbehalt von Absatz
+4quater, weitergeführt und beendet. Ab Herbstsemester 2026 erfolgt ein automatischer
+Übertritt in die dannzumal aktuellste Studien- und Prüfungsordnung. *
 4
 
-Zwischen dem Herbstsemester 2016 und dem Frühjahrssemester 2022 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät vom 29. Juni
-2016, inklusive Änderungen vom 27. März 2019 und 11. Mai 2020, weitergeführt und
-beendet. *
-5
-6
-7
-
-SRL Nr. 539
-SRL Nr. 40
-G 2011 113 (SRL Nr. 542a)
-
-18
-
-Nr. 542a
-
+Zwischen dem Herbstsemester 2016 und dem Frühjahrssemester 2024 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät in der Fassung
+vom 29. Juni 2016, inklusive Änderungen vom 28. Juni 2017, 25. April 2018, 27. März
+2019, 11. Mai 2020, 6. Juli 2020 und 30. Juni 2022, unter Vorbehalt von Absatz 4quater,
+weitergeführt und beendet. *
 4bis
 
 …*
@@ -1031,11 +1008,27 @@ Nr. 542a
 
 …*
 
+4quater
+
+§ 2, § 4, § 7, § 8, § 11, § 18, § 19, § 23, § 27, § 30, § 34, § 36, § 38 und § 46 Absatz
+1abis dieser Studien- und Prüfungsordnung gelten für sämtliche Studierenden, unabhängig vom Beginn der Studien. *
 5
+
+7
+8
+9
 
 Teilzeitstudierenden können Ausnahmen erlaubt werden. *
 
+SRL Nr. 539
+SRL Nr. 40
+G 2011 113 (SRL Nr. 542a)
+
+18
+
 § 54
+
+Nr. 542a
 
 Inkrafttreten
 Die Studien- und Prüfungsordnung tritt am 1. August 2016 in Kraft. Sie ist zu veröffentlichen.
@@ -1051,186 +1044,186 @@ Erlass
 § 1 Abs. 1, b.
 § 1 Abs. 2
 § 2 Abs. 1
+§ 2 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2
+§ 3 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 7 Abs. 1, b.
 § 10
 § 10 Abs. 1
 § 10 Abs. 4
 § 10 Abs. 5
+§ 11 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 2
 § 12 Abs. 3
 § 12 Abs. 4
 § 12 Abs. 5
 § 13 Abs. 1
+§ 17 Abs. 1
+§ 18 Abs. 2
 § 18 Abs. 2
 § 19
 § 19 Abs. 1
+§ 19 Abs. 1
+§ 19 Abs. 2
 § 21 Abs. 1
+§ 22 Abs. 1
+§ 23 Abs. 2
 § 23 Abs. 2
 § 24
 § 25
 § 27
 § 27 Abs. 1
 § 27 Abs. 1
+§ 27 Abs. 1
+§ 28 Abs. 1
 § 29 Abs. 2
 § 29 Abs. 3
 § 30 Abs. 1, a.
 § 30 Abs. 1, b.
 § 30 Abs. 1, c.
 § 30 Abs. 1, d.
+§ 30 Abs. 1, h.
+§ 30 Abs. 1, hbis.
+§ 30 Abs. 2
 § 30 Abs. 2
 § 30 Abs. 2
 § 33
 § 33 Abs. 3
 § 34 Abs. 2
 § 34 Abs. 4
+§ 34 Abs. 4
 § 35 Abs. 1
 § 35 Abs. 1bis
 § 35 Abs. 3
-§ 36 Abs. 2
-§ 37 Abs. 1
-§ 38 Abs. 1
-Titel 7
-§ 40 Abs. 2
-§ 40 Abs. 2
-§ 41 Abs. 2
-§ 41 Abs. 2
-§ 42 Abs. 3
-§ 45 Abs. 1
-§ 46 Abs. 1, a.
-§ 46 Abs. 1, a., 4.
-§ 46 Abs. 1, abis.
-§ 46 Abs. 1, bbis.
-§ 46 Abs. 1, bter.
-§ 46 Abs. 2, b.
-§ 46 Abs. 2, bbis.
-§ 46 Abs. 2, bter.
-§ 46 Abs. 2, c., 1.
+§ 35 Abs. 3
 
 Beschlussdatum
 29.06.2016
 30.06.2022
 30.06.2022
 30.06.2022
+27.03.2024
 30.06.2022
 30.06.2022
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
 30.06.2022
 30.06.2022
 11.05.2020
 30.06.2022
+27.03.2024
 30.06.2022
 30.06.2022
 30.06.2022
 30.06.2022
 30.06.2022
 30.06.2022
+27.03.2024
 06.07.2020
+27.03.2024
 30.06.2022
 30.06.2022
+27.03.2024
+27.03.2024
 30.06.2022
+27.03.2024
 06.07.2020
+27.03.2024
 30.06.2022
 30.06.2022
 30.06.2022
 28.06.2017
 30.06.2022
+27.03.2024
+27.03.2024
 30.06.2022
 30.06.2022
 28.06.2017
 28.06.2017
 28.06.2017
 28.06.2017
+27.03.2024
+27.03.2024
 28.06.2017
 30.06.2022
+27.03.2024
 25.04.2018
 25.04.2018
 28.06.2017
 06.07.2020
+27.03.2024
 30.06.2022
 30.06.2022
 06.07.2020
-30.06.2022
-30.06.2022
-30.06.2022
-30.06.2022
-28.06.2017
-30.06.2022
-28.06.2017
-30.06.2022
-30.06.2022
-30.06.2022
-30.06.2022
-28.06.2017
-30.06.2022
-27.03.2019
-27.03.2019
-28.06.2017
-28.06.2017
-30.06.2022
-28.06.2017
+27.03.2024
 
 Inkrafttreten
 01.08.2016
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2024
 01.08.2022
 01.08.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 01.08.2022
 01.08.2022
 15.05.2020
 01.08.2022
+01.08.2024
 01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2024
 01.08.2020
+01.08.2024
 01.08.2022
 01.08.2022
+01.08.2024
+01.08.2024
 01.08.2022
+01.08.2024
 01.08.2020
+01.08.2024
 01.08.2022
 01.08.2022
 01.08.2022
 01.08.2017
 01.08.2022
+01.08.2024
+01.08.2024
 01.08.2022
 01.08.2022
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2024
+01.08.2024
 01.08.2017
 01.08.2022
+01.08.2024
 01.05.2018
 01.05.2018
 01.08.2017
 01.08.2020
+01.08.2024
 01.08.2022
 01.08.2022
 01.08.2020
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2017
-01.08.2022
-01.08.2017
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2017
-01.08.2022
-01.08.2019
-01.08.2019
-01.08.2017
-01.08.2017
-01.08.2022
-01.08.2017
+01.08.2024
 
 Änderung
 Erstfassung
@@ -1238,32 +1231,49 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1272,23 +1282,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1299,65 +1292,102 @@ G 2016 127
 G 2022-041
 G 2022-041
 G 2022-041
+G 2024-019
 G 2022-041
 G 2022-041
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
 G 2022-041
 G 2022-041
 G 2020-036
 G 2022-041
+G 2024-019
 G 2022-041
 G 2022-041
 G 2022-041
 G 2022-041
 G 2022-041
 G 2022-041
+G 2024-019
 G 2020-064
+G 2024-019
 G 2022-041
 G 2022-041
+G 2024-019
+G 2024-019
 G 2022-041
+G 2024-019
 G 2020-064
+G 2024-019
 G 2022-041
 G 2022-041
 G 2022-041
 G 2017-077
 G 2022-041
+G 2024-019
+G 2024-019
 G 2022-041
 G 2022-041
 G 2017-077
 G 2017-077
 G 2017-077
 G 2017-077
+G 2024-019
+G 2024-019
 G 2017-077
 G 2022-041
+G 2024-019
 G 2018-031
 G 2018-031
 G 2017-077
 G 2020-064
+G 2024-019
 G 2022-041
 G 2022-041
 G 2020-064
-G 2022-041
-G 2022-041
-G 2022-041
-G 2022-041
-G 2017-077
-G 2022-041
-G 2017-077
-G 2022-041
-G 2022-041
-G 2022-041
-G 2022-041
-G 2017-077
-G 2022-041
-G 2019-014
-G 2019-014
-G 2017-077
-G 2017-077
-G 2022-041
-G 2017-077
+G 2024-019
 
 20
 Element
+§ 36 Abs. 1, cbis.
+§ 36 Abs. 1, d.
+§ 36 Abs. 1, e.
+§ 36 Abs. 2
+§ 36 Abs. 2
+§ 37 Abs. 1
+§ 38 Abs. 1
+§ 38 Abs. 1
+§ 38 Abs. 4
+§ 39 Abs. 2, b.
+Titel 7
+§ 40 Abs. 2
+§ 40 Abs. 2
+§ 40 Abs. 2
+§ 41 Abs. 2
+§ 41 Abs. 2
+§ 41 Abs. 2
+§ 42 Abs. 3
+§ 43 Abs. 2
+§ 44 Abs. 1
+§ 45 Abs. 1
+§ 46 Abs. 1, a.
+§ 46 Abs. 1, a., 4.
+§ 46 Abs. 1, abis.
+§ 46 Abs. 1, abis., 1.
+§ 46 Abs. 1, abis., 2.
+§ 46 Abs. 1, abis., 3.
+§ 46 Abs. 1, abis., 4.
+§ 46 Abs. 1, bbis.
+§ 46 Abs. 1, bter.
+§ 46 Abs. 1, bter.
+§ 46 Abs. 1, bquater.
+§ 46 Abs. 2, b.
+§ 46 Abs. 2, bbis.
+§ 46 Abs. 2, bbis.
+§ 46 Abs. 2, bter.
+§ 46 Abs. 2, c., 1.
 § 46 Abs. 2, d.
 § 46 Abs. 2, d., 2.
 § 46 Abs. 2, dbis.
@@ -1377,28 +1407,55 @@ Element
 § 46 Abs. 2, dbis., 3.3.
 § 46 Abs. 2, dbis., 4.
 § 46 Abs. 2, dter.
+§ 46 Abs. 2, dquater.
 § 46 Abs. 2, e.
 § 46 Abs. 2, ebis.
+§ 46 Abs. 2, eter.
 § 46 Abs. 2, eter.
 § 48
 § 49 Abs. 1, a.
 § 49 Abs. 1, b.
 § 49 Abs. 1, c.
-§ 49 Abs. 1, d.
-§ 49 Abs. 1, e.
-§ 53 Abs. 1
-§ 53 Abs. 2
-§ 53 Abs. 3
-§ 53 Abs. 4
-§ 53 Abs. 4
-§ 53 Abs. 4bis
-§ 53 Abs. 4bis
-§ 53 Abs. 4ter
-§ 53 Abs. 4ter
-§ 53 Abs. 5
 
 Nr. 542a
 Beschlussdatum
+27.03.2024
+27.03.2024
+27.03.2024
+30.06.2022
+27.03.2024
+30.06.2022
+30.06.2022
+27.03.2024
+27.03.2024
+27.03.2024
+30.06.2022
+28.06.2017
+30.06.2022
+27.03.2024
+28.06.2017
+30.06.2022
+27.03.2024
+30.06.2022
+27.03.2024
+27.03.2024
+30.06.2022
+30.06.2022
+28.06.2017
+30.06.2022
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2019
+27.03.2019
+27.03.2024
+27.03.2024
+28.06.2017
+28.06.2017
+27.03.2024
+30.06.2022
+28.06.2017
 30.06.2022
 28.06.2017
 28.06.2017
@@ -1418,27 +1475,54 @@ Beschlussdatum
 06.07.2020
 06.07.2020
 27.03.2019
+27.03.2024
 30.06.2022
 27.03.2019
 27.03.2019
+27.03.2024
 28.06.2017
 28.06.2017
 28.06.2017
-28.06.2017
-28.06.2017
-28.06.2017
-30.06.2022
-30.06.2022
-30.06.2022
-28.06.2017
-30.06.2022
-27.03.2019
-30.06.2022
-11.05.2020
-30.06.2022
 28.06.2017
 
 Inkrafttreten
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2022
+01.08.2024
+01.08.2022
+01.08.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2022
+01.08.2017
+01.08.2022
+01.08.2024
+01.08.2017
+01.08.2022
+01.08.2024
+01.08.2022
+01.08.2024
+01.08.2024
+01.08.2022
+01.08.2022
+01.08.2017
+01.08.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2019
+01.08.2019
+01.08.2024
+01.08.2024
+01.08.2017
+01.08.2017
+01.08.2024
+01.08.2022
+01.08.2017
 01.08.2022
 01.08.2017
 01.08.2017
@@ -1458,27 +1542,54 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2019
+01.08.2024
 01.08.2022
 01.08.2019
 01.08.2019
+01.08.2024
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2017
-01.08.2022
-01.08.2019
-01.08.2022
-15.05.2020
-01.08.2022
 01.08.2017
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1498,15 +1609,149 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
 geändert
 geändert
 geändert
+
+Fundstelle G
+G 2024-019
+G 2024-019
+G 2024-019
+G 2022-041
+G 2024-019
+G 2022-041
+G 2022-041
+G 2024-019
+G 2024-019
+G 2024-019
+G 2022-041
+G 2017-077
+G 2022-041
+G 2024-019
+G 2017-077
+G 2022-041
+G 2024-019
+G 2022-041
+G 2024-019
+G 2024-019
+G 2022-041
+G 2022-041
+G 2017-077
+G 2022-041
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2019-014
+G 2019-014
+G 2024-019
+G 2024-019
+G 2017-077
+G 2017-077
+G 2024-019
+G 2022-041
+G 2017-077
+G 2022-041
+G 2017-077
+G 2017-077
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2019-014
+G 2024-019
+G 2022-041
+G 2019-014
+G 2019-014
+G 2024-019
+G 2017-077
+G 2017-077
+G 2017-077
+G 2017-077
+
+Nr. 542a
+Element
+§ 49 Abs. 1, d.
+§ 49 Abs. 1, e.
+§ 53 Abs. 1
+§ 53 Abs. 1
+§ 53 Abs. 2
+§ 53 Abs. 2
+§ 53 Abs. 3
+§ 53 Abs. 3
+§ 53 Abs. 4
+§ 53 Abs. 4
+§ 53 Abs. 4
+§ 53 Abs. 4bis
+§ 53 Abs. 4bis
+§ 53 Abs. 4ter
+§ 53 Abs. 4ter
+§ 53 Abs. 4quater
+§ 53 Abs. 5
+
+21
+Beschlussdatum
+28.06.2017
+28.06.2017
+30.06.2022
+27.03.2024
+30.06.2022
+27.03.2024
+30.06.2022
+27.03.2024
+28.06.2017
+30.06.2022
+27.03.2024
+27.03.2019
+30.06.2022
+11.05.2020
+30.06.2022
+27.03.2024
+28.06.2017
+
+Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2022
+01.08.2024
+01.08.2022
+01.08.2024
+01.08.2022
+01.08.2024
+01.08.2017
+01.08.2022
+01.08.2024
+01.08.2019
+01.08.2022
+15.05.2020
+01.08.2022
+01.08.2024
+01.08.2017
+
+Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1516,51 +1761,31 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 
 Fundstelle G
-G 2022-041
-G 2017-077
-G 2017-077
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2020-064
-G 2019-014
-G 2022-041
-G 2019-014
-G 2019-014
-G 2017-077
-G 2017-077
-G 2017-077
-G 2017-077
 G 2017-077
 G 2017-077
 G 2022-041
+G 2024-019
 G 2022-041
+G 2024-019
 G 2022-041
+G 2024-019
 G 2017-077
 G 2022-041
+G 2024-019
 G 2019-014
 G 2022-041
 G 2020-036
 G 2022-041
+G 2024-019
 G 2017-077
 
-Nr. 542a
+22
 
-21
+Nr. 542a
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1873,7 +2098,7 @@ G 2022-041
 G 2022-041
 G 2022-041
 
-22
+Nr. 542a
 Beschlussdatum
 30.06.2022
 30.06.2022
@@ -1913,8 +2138,35 @@ Beschlussdatum
 30.06.2022
 30.06.2022
 30.06.2022
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
 
-Nr. 542a
+23
 Inkrafttreten
 01.08.2022
 01.08.2022
@@ -1954,6 +2206,33 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 § 10 Abs. 5
@@ -1994,6 +2273,33 @@ Titel 7
 § 53 Abs. 4
 § 53 Abs. 4bis
 § 53 Abs. 4ter
+§ 2 Abs. 1
+§ 3 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 7 Abs. 1, b.
+§ 11 Abs. 1
+§ 17 Abs. 1
+§ 18 Abs. 2
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 22 Abs. 1
+§ 23 Abs. 2
+§ 27 Abs. 1
+§ 28 Abs. 1
+§ 30 Abs. 1, h.
+§ 30 Abs. 1, hbis.
+§ 30 Abs. 2
+§ 34 Abs. 4
+§ 35 Abs. 3
+§ 36 Abs. 1, cbis.
+§ 36 Abs. 1, d.
+§ 36 Abs. 1, e.
+§ 36 Abs. 2
+§ 38 Abs. 1
+§ 38 Abs. 4
+§ 39 Abs. 2, b.
+§ 40 Abs. 2
 
 Änderung
 eingefügt
@@ -2034,6 +2340,33 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2022-041
@@ -2074,3 +2407,127 @@ G 2022-041
 G 2022-041
 G 2022-041
 G 2022-041
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+
+24
+Beschlussdatum
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+27.03.2024
+
+Nr. 542a
+Inkrafttreten
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+
+Element
+§ 41 Abs. 2
+§ 43 Abs. 2
+§ 44 Abs. 1
+§ 46 Abs. 1, abis., 1.
+§ 46 Abs. 1, abis., 2.
+§ 46 Abs. 1, abis., 3.
+§ 46 Abs. 1, abis., 4.
+§ 46 Abs. 1, bter.
+§ 46 Abs. 1, bquater.
+§ 46 Abs. 2, bbis.
+§ 46 Abs. 2, dquater.
+§ 46 Abs. 2, eter.
+§ 53 Abs. 1
+§ 53 Abs. 2
+§ 53 Abs. 3
+§ 53 Abs. 4
+§ 53 Abs. 4quater
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
+G 2024-019
