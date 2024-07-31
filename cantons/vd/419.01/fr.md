@@ -3,1450 +3,805 @@ jurisdiction: "VD"
 number: "419.01"
 title: "LOI sur les hautes écoles vaudoises de type HES"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/241877/fr"
+version: "2024-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.01?id=e030fc86-077d-48b6-af1f-1fa5ce78f014"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24307"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2015 jusqu'au 31.07.2024 (Actuelle)
-Document généré le : 29.07.2024
-
 LOI
+
 sur les hautes écoles vaudoises de type HES
+
 (LHEV)
 
-419.01
-
 du 11 juin 2013
+
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu la loi fédérale du 6 octobre 1995 sur les Hautes écoles spécialisées[A]
-vu la Convention intercantonale du 26 mai 2011 sur la Haute école spécialisée de Suisse
-occidentale (C-HES-SO)[B]
-vu le préavis du Département de la formation, de la jeunesse et de la culture (ci-après : le
-département)
+
+vu la loi fédérale du 6 octobre 1995 sur les Hautes écoles spécialisées[^1]
+
+vu la Convention intercantonale du 26 mai 2011 sur la Haute école spécialisée de Suisse occidentale (C-HES-SO)[^2]
+
+vu le préavis du Département de la formation, de la jeunesse et de la culture (ci-après : le département)
+
 décrète
-[A] Loi fédérale du 6 octobre 1995 sur les Hautes écoles spécialisées
-[B] Convention du 26.05.2011 intercantonale sur la Haute école spécialisée de Suisse occidentale
 
-(HES-SO) (BLV 419.95)
+# Chapitre I Dispositions générales
 
-Chapitre I
-Art. 1
+###### Art. 1 Champ d'application[^3]
 
-Dispositions générales
-Champ d'application
+<sup>1</sup> La présente loi s'applique aux hautes écoles suivantes :
 
-1 La présente loi s'applique aux hautes écoles suivantes :
+- a. la Haute école de Santé Vaud – HESAV ;
+- b. la Haute école d'art et de design de Lausanne – ECAL ;
+- c. la Haute école d'ingénierie et de gestion du canton de Vaud – HEIG-VD ;
+- d. la Haute école de la santé La Source – HEdS La Source ;
+- e. la Haute école de travail social et de la santé Lausanne – HETSL.
+- f. la Haute école de Musique Vaud Valais Fribourg – HEMU.
 
-a.
+###### Art. 2 Statut juridique et sièges des hautes écoles cantonales
 
-la Haute école de Santé Vaud – HESAV ;
+<sup>1</sup> La Haute école de Santé Vaud – HESAV, la Haute école d'art et de design de Lausanne – ECAL ainsi que la Haute école d'ingénierie et de gestion du canton de Vaud – HEIG-VD sont des établissements de droit public dotés de la personnalité morale.
 
-b.
+<sup>2</sup> La Haute école de Santé Vaud – HESAV a son siège à Lausanne.
 
-la Haute école d'art et de design de Lausanne – ECAL ;
+<sup>3</sup> La Haute école d'art et de design de Lausanne – ECAL a son siège à Renens.
 
-c.
+<sup>4</sup> La Haute école d'ingénierie et de gestion du canton de Vaud – HEIG-VD a son siège à Yverdon-les-Bains.
 
-la Haute école d'ingénierie et de gestion du canton de Vaud – HEIG-VD ;
+###### Art. 3 Statut juridique des hautes écoles privées subventionnées[^4]
 
-d.
+<sup>1</sup> La Haute école de la santé La Source – HEdS La Source, la Haute école de travail social et de la santé Lausanne – HETSL et la Haute école de Musique Vaud Valais Fribourg - HEMU sont organisées sous forme de fondations. Leurs statuts sont soumis à l'approbation du département.
 
-la Haute école de la santé La Source – HEdS La Source ;
+<sup>2</sup> Elles sont liées au département par une convention.
 
-e.
+###### Art. 4 Liberté d'enseignement et de recherche
 
-la Haute école de travail social et de la santé – EESP ;
+<sup>1</sup> La liberté d'enseignement et de recherche est garantie.
 
-f.
+<sup>2</sup> Elle s'exerce dans les limites des programmes d'enseignement et de recherche et selon les critères scientifiques, artistiques, éthiques et de qualité en vigueur.
 
-la Haute école de Musique Vaud Valais Fribourg – HEMU.
+###### Art. 5 Egalité des chances
 
-Art. 2
+<sup>1</sup> Les hautes écoles encouragent l'égalité des chances, notamment entre femmes et hommes, à tous les niveaux de leur organisation. Elles adoptent des mesures spécifiques à cet effet.
 
-Statut juridique et sièges des hautes écoles cantonales
+###### Art. 6 Terminologie
 
-1 La Haute école de Santé Vaud – HESAV, la Haute école d'art et de design de Lausanne – ECAL ainsi
+<sup>1</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
-que la Haute école d'ingénierie et de gestion du canton de Vaud – HEIG-VD sont des établissements de
-droit public dotés de la personnalité morale.
-1
+# Chapitre II Principes régissant les hautes écoles vaudoises de type HES
 
-2 La Haute école de Santé Vaud – HESAV a son siège à Lausanne.
-3 La Haute école d'art et de design de Lausanne – ECAL a son siège à Renens.
-4 La Haute école d'ingénierie et de gestion du canton de Vaud – HEIG-VD a son siège à Yverdon-les-
+###### Art. 7 Autonomie
 
-Bains.
+<sup>1</sup> Le cadre de l'autonomie des hautes écoles est fixé par la présente loi.
 
-Art. 3
+###### Art. 8 Droit intercantonal
 
-Statut juridique des hautes écoles privées subventionnées
+<sup>1</sup> Les hautes écoles sont soumises au droit conventionnel intercantonal régissant la Haute école spécialisée de Suisse occidentale[^2] (ci-après : HES-SO) , ainsi qu'à ses règlements, directives et dispositions d'application.
 
-1 La Haute école de la santé La Source – HEdS La Source, la Haute école de travail social et de la santé
+###### Art. 9 Surveillance de l'Etat
 
-– EESP et la Haute école de Musique Vaud Valais Fribourg - HEMU sont organisées sous forme de
-fondations. Leurs statuts sont soumis à l'approbation du département.
-2 Elles sont liées au département par une convention.
+<sup>1</sup> La gestion des hautes écoles est placée sous la surveillance de l'Etat, exercée par le département.
 
-Art. 4
+<sup>2</sup> Le département assure le contrôle et le suivi de l'activité des hautes écoles.
 
-Liberté d'enseignement et de recherche
+###### Art. 10 Rapports de travail
 
-1 La liberté d'enseignement et de recherche est garantie.
-2 Elle s'exerce dans les limites des programmes d'enseignement et de recherche et selon les critères
+<sup>1</sup> Le directeur et les membres de la direction ainsi que les membres du personnel de chaque haute école cantonale sont soumis à la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^5] (ci-après : LPers) , sous réserve des dispositions particulières de la présente loi et de son règlement d'application[^6].
 
-scientifiques, artistiques, éthiques et de qualité en vigueur.
+<sup>2</sup> Le directeur et les membres de la direction ainsi que les membres du personnel de chaque haute école privée subventionnée sont soumis aux dispositions du Code des obligations[^7] sur le contrat de travail.
 
-Art. 5
+<sup>3</sup> Les collaborateurs des hautes écoles cantonales engagés sur des fonds extérieurs à l'Etat sont soumis aux dispositions du Code des obligations sur le contrat de travail.
 
-Egalité des chances
+<sup>4</sup> Les assistants HES des hautes écoles cantonales sont soumis aux dispositions réglementaires du Conseil d'Etat. Les assistants HES des hautes écoles privées subventionnées sont soumis aux dispositions du Code des obligations sur le contrat de travail.
 
-1 Les hautes écoles encouragent l'égalité des chances, notamment entre femmes et hommes, à tous
+###### Art. 11 Développement des hautes écoles
 
-les niveaux de leur organisation. Elles adoptent des mesures spécifiques à cet effet.
+<sup>1</sup> Le département contribue au rayonnement et à la promotion des hautes écoles. Il favorise et coordonne leur développement.
 
-Art. 6
+<sup>2</sup> Il leur donne des impulsions stratégiques.
 
-Terminologie
+<sup>3</sup> Il encourage le développement des relations internationales de toutes les hautes écoles sises sur territoire vaudois.
 
-1 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
+<sup>4</sup> Il veille à la promotion des professions enseignées dans les hautes écoles, en collaboration avec ces dernières.
 
-Chapitre II
-Art. 7
+###### Art. 12 Missions
 
-Principes régissant les hautes écoles vaudoises de type
-HES
+<sup>1</sup> En leur qualité d'établissements de formation et de recherche de niveau tertiaire orientés vers la pratique, les hautes écoles poursuivent les missions suivantes :
 
-Autonomie
+- a. dispenser un enseignement orienté vers la pratique professionnelle, sanctionné par un bachelor ou un master ;
+- b. proposer des formations postgrades ou continues ;
+- c. effectuer des travaux de recherche appliquée et de développement et en valoriser les résultats par un transfert actif de connaissances et de technologies vers les milieux économiques, sanitaires, sociaux ou culturels ;
+- d. fournir des prestations de service à des tiers ;
+- e. collaborer avec des institutions de formation et de recherche en Suisse et à l'étranger ;
+- f. remplir toute autre mission particulière en lien avec la formation, la recherche appliquée ou le développement que leur confie le département.
 
-1 Le cadre de l'autonomie des hautes écoles est fixé par la présente loi.
+###### Art. 13 Collaborations
 
-Art. 8
+<sup>1</sup> Dans l'accomplissement de leurs missions, les hautes écoles collaborent entre elles et avec des tiers, en Suisse et à l'étranger. Ces tiers sont notamment :
 
-Droit intercantonal
+- a. d'autres hautes écoles ou institutions d'enseignement supérieur et de recherche ;
+- b. les entreprises ou institutions des milieux économiques, sanitaires, sociaux ou culturels.
 
-1 Les hautes écoles sont soumises au droit conventionnel intercantonal régissant la Haute école
+<sup>2</sup> A cet effet, elles peuvent passer des accords selon des modalités fixées par le département.
 
-spécialisée de Suisse occidentale[B] (ci-après : HES-SO) , ainsi qu'à ses règlements, directives et
-dispositions d'application.
+###### Art. 14 Plan d'intentions cantonal
 
-[B] Convention du 26.05.2011 intercantonale sur la Haute école spécialisée de Suisse occidentale
+<sup>1</sup> En vue de l'élaboration de la convention d'objectifs quadriennale qui lie les cantons partenaires de la HES-SO à celle-ci, le département établit un plan d'intentions cantonal, en se fondant notamment sur les propositions émanant de chaque haute école auxquelles s'ajoutent les orientations stratégiques du département et du Conseil d'Etat.
 
-(HES-SO) (BLV 419.95)
+<sup>2</sup> Le plan d'intentions cantonal est soumis au Grand Conseil pour adoption.
 
-Art. 9
+###### Art. 15 Missions particulières
 
-Surveillance de l'Etat
+<sup>1</sup> L'Etat peut confier à chaque haute école une ou plusieurs missions particulières relevant de la stratégie cantonale.
 
-1 La gestion des hautes écoles est placée sous la surveillance de l'Etat, exercée par le département.
+<sup>2</sup> Les missions particulières font l'objet de conventions spécifiques entre le département et chaque haute école.
 
-2
+###### Art. 16 Communauté de la haute école
 
-2 Le département assure le contrôle et le suivi de l'activité des hautes écoles.
+<sup>1</sup> La communauté de chaque haute école se compose du personnel d'enseignement et de recherche, du personnel administratif et technique, des collaborateurs engagés sur des fonds extérieurs à l'Etat ainsi que des étudiants.
 
-Art. 10
+###### Art. 17 Cours préparatoires
 
-Rapports de travail
+<sup>1</sup> Le département peut charger chaque haute école d'organiser des cours préparatoires aux études HES.
 
-1 Le directeur et les membres de la direction ainsi que les membres du personnel de chaque haute
+<sup>2</sup> Le Conseil d'Etat précise dans un règlement les conditions d'admission, les droits et devoirs des étudiants ainsi que le montant des taxes dues par les étudiants. Les modalités organisationnelles et pédagogiques font l'objet de directives du département.
 
-école cantonale sont soumis à la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[C] (ciaprès : LPers) , sous réserve des dispositions particulières de la présente loi et de son règlement
-d'application[D].
+###### Art. 18 Associations
 
-2 Le directeur et les membres de la direction ainsi que les membres du personnel de chaque haute
+<sup>1</sup> En vue d'animer la vie de chaque haute école, la direction peut soutenir des associations actives en leur sein et dont les buts et activités statutaires sont compatibles avec leurs missions.
 
-école privée subventionnée sont soumis aux dispositions du Code des obligations[E] sur le contrat de
-travail.
-3 Les collaborateurs des hautes écoles cantonales engagés sur des fonds extérieurs à l'Etat sont
+# Chapitre III Structure et organes des hautes écoles
 
-soumis aux dispositions du Code des obligations sur le contrat de travail.
+###### Art. 19 Structure[^8]
 
-4 Les assistants HES des hautes écoles cantonales sont soumis aux dispositions réglementaires du
+<sup>1</sup> Chaque haute école est structurée notamment en départements, en sections, en unités, en filières ou en instituts.
 
-Conseil d'Etat. Les assistants HES des hautes écoles privées subventionnées sont soumis aux
-dispositions du Code des obligations sur le contrat de travail.
-[C] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>2</sup> La structure de chaque haute école est précisée dans un règlement interne, lequel est soumis à l'approbation du département.
 
-[D] Règlement du 15.01.2014 d’application de la loi du 11 juin 2013 sur les hautes écoles vaudoises
+<sup>3</sup> Le département peut favoriser la création de structures communes à plusieurs hautes écoles.
 
-de type HES (BLV 419.01.2)
-[E] Code des obligations du 30 mars 1911, RS 220
+###### Art. 20 Organes
 
-Art. 11
+<sup>1</sup> Les organes des hautes écoles sont :
 
-Développement des hautes écoles
+- a. la direction ;
+- b. le conseil représentatif de la haute école.
 
-1 Le département contribue au rayonnement et à la promotion des hautes écoles. Il favorise et
+###### Art. 21 Direction – a) Composition
 
-coordonne leur développement.
+<sup>1</sup> La direction de chaque haute école est composée d'un directeur ainsi que de deux à sept membres qui lui sont subordonnés. Ces derniers sont responsables de secteurs particuliers.
 
-2 Il leur donne des impulsions stratégiques.
-3 Il encourage le développement des relations internationales de toutes les hautes écoles sises sur
+<sup>2</sup> En principe, le directeur et les autres membres de la direction en charge de secteurs académiques disposent d'une expérience confirmée d'enseignement dans une haute école, de compétences en matière de recherche appliquée et développement et d'une expérience professionnelle significative en dehors de la haute école.
 
-territoire vaudois.
+<sup>3</sup> Dans les domaines artistiques et du design, la renommée nationale ou internationale, la reconnaissance par le milieu, l'importance des expositions, concerts et autres manifestations artistiques ainsi que les publications peuvent remplacer les compétences en matière de recherche appliquée et de développement.
 
-4 Il veille à la promotion des professions enseignées dans les hautes écoles, en collaboration avec ces
+###### Art. 22 b) Engagement du directeur
 
-dernières.
+<sup>1</sup> Le Conseil d'Etat engage le directeur de chaque haute école cantonale.
 
-Art. 12
+<sup>2</sup> Les hautes écoles privées subventionnées engagent leurs directeurs conformément à leurs dispositions statutaires. Elles requièrent l'accord préalable du département.
 
-Missions
+<sup>3</sup> L'engagement des directeurs des hautes écoles cantonales et des hautes écoles privées subventionnées est soumis au préavis de la HES-SO.
 
-1 En leur qualité d'établissements de formation et de recherche de niveau tertiaire orientés vers la
+###### Art. 23 c) Engagement des autres membres de la direction
 
-pratique, les hautes écoles poursuivent les missions suivantes :
-a.
+<sup>1</sup> Les autres membres de la direction de chaque haute école cantonale sont engagés par le Conseil d'Etat, sur proposition du directeur.
 
-dispenser un enseignement orienté vers la pratique professionnelle, sanctionné par un bachelor ou
-un master ;
+<sup>2</sup> Les hautes écoles privées subventionnées engagent les autres membres de la direction conformément à leurs dispositions statutaires.
 
-b.
+###### Art. 24 d) Durée de l'engagement
 
-proposer des formations postgrades ou continues ;
+<sup>1</sup> Le directeur et les autres membres de la direction sont engagés pour une durée de cinq ans, renouvelable.
 
-c.
+<sup>2</sup> Le règlement précise la procédure.
 
-effectuer des travaux de recherche appliquée et de développement et en valoriser les résultats par
-un transfert actif de connaissances et de technologies vers les milieux économiques, sanitaires,
-sociaux ou culturels ;
+###### Art. 25 e) Activités accessoires
 
-3
+<sup>1</sup> Les activités accessoires du directeur et des autres membres de la direction de chaque haute école sont soumises à l'autorisation préalable de l'autorité d'engagement.
 
-d.
+<sup>2</sup> Les revenus d'activités accessoires autorisées sont soumis à rétrocession lorsque l'activité accessoire présente un lien avec l'activité principale exercée pour la haute école. L'autorité d'engagement en fixe les modalités.
 
-fournir des prestations de service à des tiers ;
+###### Art. 26 f) Compétences[^9]
 
-e.
+<sup>1</sup> La direction dirige la haute école sur les plans pédagogique, scientifique, artistique, administratif et financier. A cet effet, elle exerce notamment les compétences suivantes :
 
-collaborer avec des institutions de formation et de recherche en Suisse et à l'étranger ;
+- a. transmettre tous les quatre ans au département ses propositions en vue de l'établissement du plan d'intentions cantonal prévu à l'article 14 de la présente loi ;
+- b. assurer la réalisation des objectifs et de la mise en oeuvre du mandat de prestations qui lie la haute école à la HES-SO ainsi que les missions particulières qui lui sont confiées par le département ;
+- c. fixer les objectifs locaux en matière de formation et de recherche conformément au mandat de prestations qui lie la haute école à la HES-SO ;
+- d. assurer la gestion administrative du personnel ;
+- e. mettre en œuvre et appliquer les décisions des organes de la HES-SO, en particulier s'agissant de l'application du système de contrôle interne et de gestion par la qualité ;
+- f. établir la planification financière, le budget et les comptes à l'intention du département ;
+- g. gérer sur le plan administratif et financier les équipements et infrastructures placés sous sa responsabilité ;
+- h. proposer le règlement interne au conseil représentatif de la haute école pour adoption, puis le soumettre au département pour approbation ;
+- i. organiser l'enseignement conformément aux directives de la HES-SO, en lien avec les milieux économiques et professionnels concernés ;
+- j. soutenir et développer la recherche appliquée, la valorisation des résultats de recherche, le transfert de connaissances ou de technologies et les prestations de service, en lien avec les milieux économiques et professionnels concernés ;
+- k. représenter la haute école et en assurer la promotion ;
+- l. négocier et conclure des accords de collaboration avec des tiers au sens de l'article 13 de la présente loi ;
+- m. statuer notamment sur les admissions, les échecs et réussites de modules, les demandes de prolongation de la durée des études, l'octroi de titres HES et les exmatriculations ;
+- n. prononcer les sanctions disciplinaires ;
+- o. décider de l'ouverture et de la fermeture des formations continues non financées par la HES-SO et répondre de leur qualité ;
+- p. établir chaque année un rapport d'activité à l'intention du département ;
+- q. répondre aux propositions et interpellations du Conseil représentatif et, cas échéant, y donner les suites requises.
 
-f.
+<sup>2</sup> La direction peut déléguer à l'un de ses membres les compétences prévues aux lettres m et n de l'alinéa 1.
 
-remplir toute autre mission particulière en lien avec la formation, la recherche appliquée ou le
-développement que leur confie le département.
+###### Art. 27 Conseil représentatif de la haute école[^10]
 
-Art. 13
+<sup>1</sup> Le conseil représentatif de chaque haute école est composé de représentants des :
 
-Collaborations
+- a. professeurs HES ordinaires ;
+- b. professeurs HES associés ;
+- bbis. professeurs HES assistants ;
+- c. maître d'enseignement HES ;
+- cbis. chargés de cours HES ;
+- d. adjoints scientifiques ou artistiques HES ;
+- dbis. collaborateurs scientifiques ou artistiques HES ;
+- e. assistants HES ;
+- f. membres du personnel administratif et technique ;
+- g. étudiants.
 
-1 Dans l'accomplissement de leurs missions, les hautes écoles collaborent entre elles et avec des tiers,
+<sup>2</sup> Leur nombre est fixé par le règlement interne de chaque haute école.
 
-en Suisse et à l'étranger. Ces tiers sont notamment :
-a.
+<sup>3</sup> Le règlement du Conseil d'Etat prévoit une répartition des sièges équitable entre les représentants des groupes mentionnés à l'alinéa 1, afin de garantir une participation effective de ces derniers.
 
-d'autres hautes écoles ou institutions d'enseignement supérieur et de recherche ;
+<sup>4</sup> La direction peut assister aux séances. Elle y a voix consultative.
 
-b.
+<sup>5</sup> Le conseil de chaque haute école s'organise lui-même.
 
-les entreprises ou institutions des milieux économiques, sanitaires, sociaux ou culturels.
+###### Art. 28 b) Elections
 
-2 A cet effet, elles peuvent passer des accords selon des modalités fixées par le département.
+<sup>1</sup> Les modalités d'élection des membres du conseil représentatif de chaque haute école sont prévues dans un règlement du Conseil d'Etat .
 
-Art. 14
+<sup>2</sup> La durée du mandat est de trois ans, renouvelable une fois. Elle est de un an, renouvelable deux fois, pour les étudiants.
 
-Plan d'intentions cantonal
+###### Art. 29 c) Compétences
 
-1 En vue de l'élaboration de la convention d'objectifs quadriennale qui lie les cantons partenaires de la
+<sup>1</sup> Le conseil représentatif est l'organe délibérant de chaque haute école. Il exerce les compétences suivantes :
 
-HES-SO à celle-ci, le département établit un plan d'intentions cantonal, en se fondant notamment sur
-les propositions émanant de chaque haute école auxquelles s'ajoutent les orientations stratégiques du
-département et du Conseil d'Etat.
-2 Le plan d'intentions cantonal est soumis au Grand Conseil pour adoption.
+- a. préaviser les propositions soumises par la direction au département en vue de l'établissement du plan d'intentions cantonal et de l'assignation de missions particulières au sens de l'article 15 de la présente loi ;
+- b. se prononcer sur le rapport d'activité établi par la direction ;
+- c. préaviser le projet de budget de la haute école ;
+- d. adopter le règlement interne sur proposition de la direction ;
+- e. émettre des recommandations sur toute question relative à la haute école.
 
-Art. 15
+<sup>2</sup> Le conseil représentatif est associé à la procédure d'engagement du directeur, par un représentant qu'il désigne en son sein.
 
-Missions particulières
+<sup>3</sup> En outre, le conseil représentatif de chaque haute école a le droit de proposition et d'interpellation sur toute question relative à la haute école.
 
-1 L'Etat peut confier à chaque haute école une ou plusieurs missions particulières relevant de la
+###### Art. 30 Conseil professionnel
 
-stratégie cantonale.
+<sup>1</sup> Dans le but de favoriser les échanges avec ses partenaires et de veiller à l'adéquation des propositions de la haute école avec les besoins des milieux professionnels, chaque haute école constitue un conseil professionnel constitué de représentants des milieux professionnels, associatifs, politiques et économiques.
 
-2 Les missions particulières font l'objet de conventions spécifiques entre le département et chaque
+<sup>2</sup> Le conseil professionnel se prononce sur les propositions soumises par la direction au département en vue de l'établissement du plan d'intention cantonal.
 
-haute école.
+<sup>3</sup> Pour les hautes écoles privées subventionnées, le conseil de fondation peut jouer un rôle dévolu au conseil professionnel.
 
-Art. 16
+# Chapitre IV Personnel des hautes écoles
 
-Communauté de la haute école
+## Section I Dispositions générales
 
-1 La communauté de chaque haute école se compose du personnel d'enseignement et de recherche, du
+###### Art. 31 Composition
 
-personnel administratif et technique, des collaborateurs engagés sur des fonds extérieurs à l'Etat ainsi
-que des étudiants.
+<sup>1</sup> Le personnel des hautes écoles comprend :
 
-Art. 17
+- a. le personnel d'enseignement et de recherche ;
+- b. le personnel administratif et technique ;
+- c. les collaborateurs engagés sur des fonds extérieurs à l'Etat.
 
-Cours préparatoires
+###### Art. 32 Activités accessoires
 
-1 Le département peut charger chaque haute école d'organiser des cours préparatoires aux études
+<sup>1</sup> Les activités accessoires des membres du personnel des hautes écoles sont soumises à l'autorisation préalable de la direction. Celle-ci veille à ce que l'activité principale ne s'en trouve pas compromise.
 
-HES.
+<sup>2</sup> Les revenus d'activités accessoires autorisées sont soumis à rétrocession lorsque l'activité accessoire présente un lien avec l'activité principale exercée pour la haute école. La direction en fixe les modalités.
 
-2 Le Conseil d'Etat précise dans un règlement les conditions d'admission, les droits et devoirs des
+###### Art. 33 Autorité d'engagement
 
-étudiants ainsi que le montant des taxes dues par les étudiants. Les modalités organisationnelles et
-pédagogiques font l'objet de directives du département.
+<sup>1</sup> L'ensemble du personnel des hautes écoles cantonales est engagé par la direction.
 
-4
+<sup>2</sup> L'ensemble du personnel des hautes écoles privées subventionnées est engagé par l'organe statutaire prévu.
 
-Art. 18
+###### Art. 34 Commission du personnel
 
-Associations
+<sup>1</sup> Dans chaque haute école, les collaborateurs peuvent constituer une commission du personnel.
 
-1 En vue d'animer la vie de chaque haute école, la direction peut soutenir des associations actives en
+<sup>2</sup> Les membres de la direction ne peuvent être membres de la commission du personnel et ne participent pas à son élection.
 
-leur sein et dont les buts et activités statutaires sont compatibles avec leurs missions.
+## Section II Personnel d'enseignement et de recherche
 
-Chapitre III
-Art. 19
+### Sous-section I Définition des fonctions
 
-Structure et organes des hautes écoles
+###### Art. 35 Personnel d'enseignement et de recherche[^11]
 
-Structure
+<sup>1</sup> Le personnel d'enseignement et de recherche regroupe :
 
-1 Chaque haute école est structurée en départements, en sections, en unités, en filières ou en instituts.
-2 La structure de chaque haute école est précisée dans un règlement interne, lequel est soumis à
+- a. les professeurs HES ordinaires ;
+- b. les professeurs HES associés ;
+- bbis. les professeurs HES assistants ;
+- c. les maîtres d'enseignement HES ;
+- cbis. les chargés de cours HES ;
+- cter. les professeurs HES invités ;
+- d. les adjoints scientifiques ou artistiques HES ;
+- dbis. les collaborateurs scientifiques ou artistiques HES ;
+- e. les assistants HES.
 
-l'approbation du département.
+<sup>2</sup> Participent en outre à l'enseignement des intervenants extérieurs, dont le règlement définit la fonction et précise les conditions d'engagement et de résiliation.
 
-3 Le département peut favoriser la création de structures communes à plusieurs hautes écoles.
+<sup>2bis</sup> Les conditions d'engagement des professeurs HES invités sont définies dans le règlement.
 
-Art. 20
+<sup>3</sup> ...
 
-Organes
+###### Art. 36 Professeur HES ordinaire[^12]
 
-1 Les organes des hautes écoles sont :
+<sup>1</sup> Le professeur HES ordinaire dispense et supervise l'enseignement. Il conduit des activités de recherche appliquée et de développement ainsi que de prestations de service. Il assume les tâches d'organisation et de gestion liées aux missions de la haute école. Il peut se voir confier la direction d'une structure au sens de l'article 19.
 
-a.
+<sup>2</sup> Le professeur HES ordinaire est porteur d'un doctorat ou au bénéfice d'un master et d'une expérience de conduite de recherche significative jugée équivalente par l'autorité d'engagement.
 
-la direction ;
+<sup>3</sup> ...
 
-b.
+<sup>4</sup> ...
 
-le conseil représentatif de la haute école.
+<sup>5</sup> Il justifie d'une expérience professionnelle ou artistique d'au moins cinq ans en lien avec le domaine enseigné.
 
-Art. 21
+<sup>6</sup> Il fait preuve de compétences avérées en conduite de projets de recherche.
 
-Direction
+<sup>7</sup> Il bénéficie de qualifications didactiques attestées, qui peuvent être acquises dans un délai de trois ans dès l'engagement.
 
-a) Composition
+###### Art. 37 Professeur HES associé[^13]
 
-1 La direction de chaque haute école est composée d'un directeur ainsi que de deux à sept membres
+<sup>1</sup> Le professeur HES associé dispense un enseignement. Il réalise des activités de recherche appliquée et de développement, ainsi que de prestations de service. Il participe aux tâches d'organisation liées aux missions de la haute école. Il peut se voir confier la responsabilité d'une filière ou d'une structure analogue à une filière.
 
-qui lui sont subordonnés. Ces derniers sont responsables de secteurs particuliers.
+<sup>2</sup> Le professeur HES associé est porteur d'un master ou d'un titre jugé équivalent.
 
-2 En principe, le directeur et les autres membres de la direction en charge de secteurs académiques
+<sup>3</sup> Il justifie d'une expérience professionnelle ou artistique d'au moins cinq ans en lien avec le domaine enseigné.
 
-disposent d'une expérience confirmée d'enseignement dans une haute école, de compétences en
-matière de recherche appliquée et développement et d'une expérience professionnelle significative en
-dehors de la haute école.
-3 Dans les domaines artistiques et du design, la renommée nationale ou internationale, la
+<sup>4</sup> Il fait preuve de compétences avérées en matière de recherche, de développement ou de prestations de service.
 
-reconnaissance par le milieu, l'importance des expositions, concerts et autres manifestations
-artistiques ainsi que les publications peuvent remplacer les compétences en matière de recherche
-appliquée et de développement.
+<sup>5</sup> Il bénéficie de qualifications didactiques attestées, qui peuvent être acquises dans un délai de trois ans dès l'engagement.
 
-Art. 22
+###### Art. 37a Professeur HES assistant[^14]
 
-b) Engagement du directeur
+<sup>1</sup> Le professeur HES assistant dispense un enseignement, réalise des activités de recherche appliquée et de développement ainsi que de prestations de service. Il participe aux tâches d'organisation liées aux missions de la haute école.
 
-1 Le Conseil d'Etat engage le directeur de chaque haute école cantonale.
-2 Les hautes écoles privées subventionnées engagent leurs directeurs conformément à leurs
+<sup>2</sup> Le professeur HES assistant est porteur du titre exigé pour la fonction visée.
 
-dispositions statutaires. Elles requièrent l'accord préalable du département.
+<sup>3</sup> Il justifie d'une expérience professionnelle ou artistique d'au moins cinq ans en lien avec le domaine enseigné.
 
-3 L'engagement des directeurs des hautes écoles cantonales et des hautes écoles privées
+<sup>4</sup> Il dispose d'une première expérience en matière de recherche.
 
-subventionnées est soumis au préavis de la HES-SO.
+<sup>5</sup> Le professeur HES assistant bénéficie de qualifications didactiques attestées, qui peuvent être acquises dans un délai de trois ans dès l'engagement.
 
-5
+<sup>6</sup> La fonction de professeur HES assistant est exclusivement utilisée pour la prétitularisation conditionnelle. Un poste de professeur HES assistant est ouvert seulement si un poste de professeur HES ordinaire ou de professeur HES associé est disponible à l'issue de l'engagement.
 
-Art. 23
+<sup>7</sup> La procédure conduisant à la titularisation est définie dans le règlement.
 
-c) Engagement des autres membres de la direction
+###### Art. 38 Maître d'enseignement HES[^15]
 
-1 Les autres membres de la direction de chaque haute école cantonale sont engagés par le Conseil
+<sup>1</sup> Le maître d'enseignement HES dispense un enseignement et encadre les étudiants. Il peut participer à des activités de recherche appliquée et de développement ainsi que de prestations de service.
 
-d'Etat, sur proposition du directeur.
+<sup>2</sup> Le maître d'enseignement HES est porteur en principe d'un master ou d'un titre jugé équivalent.
 
-2 Les hautes écoles privées subventionnées engagent les autres membres de la direction
+<sup>3</sup> Il justifie d'une expérience professionnelle ou artistique d'au moins cinq ans.
 
-conformément à leurs dispositions statutaires.
+<sup>4</sup> Il bénéficie de qualifications didactiques attestées, qui peuvent être acquises dans un délai de trois ans dès l'engagement.
 
-Art. 24
+###### Art. 38a Chargé de cours HES[^16]
 
-d) Durée de l'engagement
+<sup>1</sup> Le chargé de cours HES dispense un enseignement dans un domaine en lien avec sa pratique professionnelle. Il peut assumer des tâches liées aux autres missions de la haute école.
 
-1 Le directeur et les autres membres de la direction sont engagés pour une durée de cinq ans,
+<sup>2</sup> Le chargé de cours HES est porteur d'un titre d'une haute école ou d'un titre jugé équivalent.
 
-renouvelable.
+<sup>3</sup> Il justifie d'une expérience professionnelle ou artistique d'au moins cinq ans dans son domaine de compétence. Cette expérience doit être acquise hors de l'enseignement, sous réserve de cas particuliers précisés dans le règlement.
 
-2 Le règlement précise la procédure.
+<sup>4</sup> Le chargé de cours HES poursuit son activité professionnelle ou artistique parallèlement à sa charge d'enseignement, sous réserve des dispositions particulières du règlement.
 
-Art. 25
+###### Art. 38b Professeur HES invité[^17]
 
-e) Activités accessoires
+<sup>1</sup> Le professeur HES invité dispense un enseignement ou réalise des activités de recherche appliquée et de développement ; ces deux missions peuvent être combinées.
 
-1 Les activités accessoires du directeur et des autres membres de la direction de chaque haute école
+<sup>2</sup> Le professeur HES invité exerce une fonction professorale dans une institution autre que la HES-SO, ou est une personnalité éminente dont l'apport pour l'enseignement ou la recherche appliquée et le développement est jugé significatif par l'autorité d'engagement.
 
-sont soumises à l'autorisation préalable de l'autorité d'engagement.
+###### Art. 39 Adjoint scientifique ou artistique HES[^18]
 
-2 Les revenus d'activités accessoires autorisées sont soumis à rétrocession lorsque l'activité
+<sup>1</sup> L'adjoint scientifique ou artistique HES participe ou réalise des activités de recherche appliquée et de développement ou de prestations de service. Il peut assumer des tâches liées à l'enseignement.
 
-accessoire présente un lien avec l'activité principale exercée pour la haute école. L'autorité
-d'engagement en fixe les modalités.
+<sup>2</sup> L'adjoint scientifique ou artistique HES est porteur d'un master ou d'un titre jugé équivalent.
 
-Art. 26
+<sup>3</sup> Il justifie d'une expérience professionnelle ou artistique d'au moins cinq ans et a participé ou conduit des projets de recherche ou des mandats.
 
-f) Compétences
+###### Art. 39a Collaborateur scientifique ou artistique HES[^19]
 
-1 La direction dirige la haute école sur les plans pédagogique, scientifique, artistique, administratif et
+<sup>1</sup> Le collaborateur scientifique ou artistique HES participe à un ou des projets spécifiques en matière de recherche appliquée et de développement ou de prestations de service. Il peut assumer des tâches liées à l'enseignement.
 
-financier. A cet effet, elle exerce notamment les compétences suivantes :
-a.
+<sup>2</sup> Le collaborateur scientifique ou artistique HES est porteur d'un titre d'une haute école ou d'un titre jugé équivalent.
 
-transmettre tous les quatre ans au département ses propositions en vue de l'établissement du plan
-d'intentions cantonal prévu à l'article 14 de la présente loi ;
+<sup>3</sup> Il justifie en principe d'une première expérience professionnelle ou artistique.
 
-b.
+###### Art. 40 Assistant HES[^20]
 
-assurer la réalisation des objectifs et de la mise en oeuvre du mandat de prestations qui lie la haute
-école à la HES-SO ainsi que les missions particulières qui lui sont confiées par le département ;
+<sup>1</sup> L'assistant HES participe aux activités d'enseignement, de recherche appliquée et de développement ou de prestations de service sous la responsabilité d'un professeur HES ordinaire, d'un professeur HES associé, d'un professeur HES assistant, d'un maître d'enseignement HES ou d'un adjoint scientifique ou artistique HES.
 
-c.
+<sup>2</sup> Il peut consacrer une partie de son temps d'engagement à compléter sa formation par un master ou un doctorat. Le règlement fixe les modalités.
 
-fixer les objectifs locaux en matière de formation et de recherche conformément au mandat de
-prestations qui lie la haute école à la HES-SO ;
+<sup>3</sup> L'assistant HES est titulaire d'un titre d'une haute école ou d'un titre jugé équivalent.
 
-d.
+###### Art. 41 Domaines artistiques et du design
 
-assurer la gestion administrative du personnel ;
+<sup>1</sup> Dans les domaines artistiques et du design, l'activité de création ou d'interprétation de haut niveau peut être considérée comme équivalente à l'activité de recherche appliquée et de développement.
 
-e.
+<sup>2</sup> Dans ces mêmes domaines, l'autorité d'engagement peut considérer que la renommée nationale ou internationale, la reconnaissance par le milieu, l'importance des expositions, concerts et autres manifestations artistiques et les publications sont équivalentes au titre exigé à l'engagement.
 
-mettre en œuvre et appliquer les décisions des organes de la HES-SO, en particulier s'agissant de
-l'application du système de contrôle interne et de gestion par la qualité ;
+<sup>3</sup> L'activité de création ou d'interprétation de haut niveau peut justifier, dans des cas exceptionnels, une dérogation aux règles instituées dans la présente loi en matière de taux d'activité.
 
-f.
+### Sous-section II Engagement, rémunération, renouvellement et cessation des rapports de travail
 
-établir la planification financière, le budget et les comptes à l'intention du département ;
+###### Art. 42 Durée de l'engagement[^21]
 
-g.
+<sup>1</sup> Le professeur HES ordinaire et le professeur HES associé sont engagés pour une période de six ans, renouvelable.
 
-gérer sur le plan administratif et financier les équipements et infrastructures placés sous sa
-responsabilité ;
+<sup>1bis</sup> Le professeur HES assistant est engagé pour une durée maximale de six ans, le contrat pouvant être en tout temps remplacé par un contrat de professeur HES ordinaire ou de professeur HES associé selon la fonction visée à l'engagement.
 
-h.
+<sup>2</sup> Le maître d'enseignement HES, le chargé de cours HES et l'adjoint scientifique ou artistique HES sont engagés pour une durée indéterminée.
 
-proposer le règlement interne au conseil représentatif de la haute école pour adoption, puis le
-soumettre au département pour approbation ;
+<sup>2bis</sup> Le professeur HES invité est engagé pour une durée maximale d'une année.
 
-i.
+<sup>2ter</sup> Le collaborateur scientifique ou artistique HES est engagé pour une durée déterminée qui correspond à la durée du ou des projets.
 
-organiser l'enseignement conformément aux directives de la HES-SO, en lien avec les milieux
-économiques et professionnels concernés ;
+<sup>3</sup> L'assistant HES est engagé pour une période d'une année, renouvelable. La durée totale de l'engagement ne peut excéder cinq ans.
 
-6
+###### Art. 42a Taux d'activité[^22]
 
-j.
+<sup>1</sup> Le règlement précise les taux d'activité du professeur HES ordinaire, du professeur HES associé, du professeur HES assistant, du maître d'enseignement HES et du chargé de cours HES.
 
-soutenir et développer la recherche appliquée, la valorisation des résultats de recherche, le transfert
-de connaissances ou de technologies et les prestations de service, en lien avec les milieux
-économiques et professionnels concernés ;
+<sup>2</sup> Le règlement sur les assistants des hautes écoles cantonales vaudoises de type HES (RA-HEV)[^23] régit le taux d'activité des assistants HES.
 
-k.
+###### Art. 43 Niveau de fonction et rémunération
 
-représenter la haute école et en assurer la promotion ;
+<sup>1</sup> Le Conseil d'Etat fixe dans un barème le niveau de fonction des différentes catégories du personnel d'enseignement et de recherche et la rémunération y afférente.
 
-l.
+###### Art. 44 Salaire initial[^24]
 
-négocier et conclure des accords de collaboration avec des tiers au sens de l'article 13 de la
-présente loi ;
+<sup>1</sup> La direction fixe le salaire initial du personnel d'enseignement et de recherche dans le respect du barème du Conseil d'Etat.
 
-m.
+<sup>2</sup> Lors de la fixation du salaire initial, l'expérience professionnelle ou artistique est comptabilisée à partir du premier titre professionnalisant du domaine concerné.
 
-statuer notamment sur les admissions, les échecs et réussites de modules, les demandes de
-prolongation de la durée des études, l'octroi de titres HES et les exmatriculations ;
+<sup>3</sup> Cette expérience doit en principe avoir été réalisée hors du milieu académique.
 
-n.
+<sup>4</sup> Les cas particuliers sont régis par le règlement.
 
-prononcer les sanctions disciplinaires ;
+###### Art. 45 Période probatoire[^25]
 
-o.
+<sup>1</sup> Les deux premières années qui suivent le premier engagement du professeur HES ordinaire et du professeur HES associé sont considérées comme période probatoire, durant laquelle l'engagement peut être résilié de part et d'autre, moyennant un préavis donné six mois à l'avance pour la fin de l'année académique.
 
-décider de l'ouverture et de la fermeture de filières de formation continue non financées par la HESSO et répondre de leur qualité ;
+<sup>2</sup> Les deux premières années qui suivent l'engagement du professeur HES assistant, du maître d'enseignement HES, du chargé de cours HES et de l'adjoint scientifique ou artistique HES sont considérées comme période probatoire, durant laquelle l'engagement peut être résilié de part et d'autre, moyennant un préavis donné six mois à l'avance pour la fin de l'année académique.
 
-p.
+<sup>3</sup> La période probatoire fait l'objet d'une évaluation dont les modalités sont fixées par le règlement.
 
-établir chaque année un rapport d'activité à l'intention du département ;
+###### Art. 46 Evaluation[^26]
 
-q.
+<sup>1</sup> Le renouvellement périodique des contrats d'engagement des professeurs HES ordinaires et des professeurs HES associés est précédé d'une évaluation de l'activité de ces derniers.
 
-répondre aux propositions et interpellations du Conseil représentatif et, cas échéant, y donner les
-suites requises.
+<sup>2</sup> La direction peut en tout temps demander une évaluation d'un professeur HES ordinaire, d'un professeur HES associé ou d'un professeur HES assistant.
 
-Art. 27
+<sup>3</sup> La procédure d'évaluation est définie par le règlement.
 
-Conseil représentatif de la haute école
+###### Art. 47 Renouvellement
 
-a) Composition et organisation
+<sup>1</sup> Sauf décision contraire communiquée à l'intéressé au moins six mois avant la fin de la période d'engagement par l'autorité compétente, l'engagement du professeur HES ordinaire et du professeur HES associé est automatiquement renouvelé pour une période de six ans.
 
-1 Le conseil représentatif de chaque haute école est composé de représentants des :
+###### Art. 48 Renouvellement pour une période limitée
 
-a.
+<sup>1</sup> Par décision communiquée à l'intéressé au moins six mois avant la fin de la période d'engagement, l'autorité compétente peut renouveler l'engagement pour une période inférieure à celle prévue à l'article 42 de la présente loi, lorsque les résultats de l'évaluation ont mis en évidence des performances ne répondant pas aux objectifs fixés, ou pour d'autres motifs justifiés.
 
-professeurs HES ordinaires ;
+<sup>2</sup> Un tel renouvellement ne peut pas intervenir deux fois consécutivement.
 
-b.
+###### Art. 49 Démission[^27]
 
-professeurs HES associés ;
+<sup>1</sup> Les professeurs HES ordinaires, les professeurs HES associés, les professeurs HES assistants, les maîtres d'enseignement HES et les chargés de cours HES donnent leur démission pour la fin d'une année académique, exceptionnellement pour la fin d'un semestre.
 
-c.
+<sup>2</sup> La lettre de démission est adressée à l'autorité d'engagement au moins six mois à l'avance.
 
-maîtres d'enseignement ;
+<sup>3</sup> Les professeurs HES ordinaires, les professeurs HES associés, les professeurs HES assistants, les maîtres d'enseignement HES et les chargés de cours HES sont tenus d'administrer les examens de la session qui suit la fin de leur enseignement. Aucune indemnité n'est due de ce chef.
 
-d.
+### Sous-section III Dispositions diverses
 
-adjoints scientifiques ou artistiques ;
+###### Art. 50 Congé scientifique
 
-e.
+<sup>1</sup> L'autorité d'engagement peut accorder un congé scientifique aux professeurs HES ordinaires et aux professeurs HES associés ainsi qu'aux membres académiques de la direction qui sortent de charge. Les modalités d'octroi, de financement ainsi que la durée sont fixées par le règlement.
 
-assistants HES ;
+###### Art. 51 Charge particulière[^28]
 
-f.
+<sup>1</sup> Le professeur HES ordinaire qui assume la direction d'une structure au sens de l'art. 19 et le professeur HES associé qui assume la responsabilité d'une filière ou d'une structure analogue à une filière, bénéficient d'une indemnité dont le montant est fixé par le Conseil d'Etat.
 
-membres du personnel administratif et technique ;
+###### Art. 51a Co-direction de thèse[^29]
 
-g.
+<sup>1</sup> Les membres du personnel d'enseignement et de recherche titulaires d'un doctorat, à l'exception des assistants HES, peuvent co-diriger des thèses en collaboration avec des institutions universitaires.
 
-étudiants.
+###### Art. 52 Mandats de recherche appliquée, de développement ou de prestations de service
 
-2 Leur nombre est fixé par le règlement interne de chaque haute école.
-3 Le règlement du Conseil d'Etat prévoit une répartition des sièges équitable entre les représentants des
+<sup>1</sup> L'acquisition et l'exécution de mandats de recherche appliquée, de développement ou de prestations de service, conclus entre la haute école et un tiers, font partie du cahier des charges des membres du personnel d'enseignement et de recherche.
 
-groupes mentionnés à l'alinéa 1, afin de garantir une participation effective de ces derniers.
-4 La direction peut assister aux séances. Elle y a voix consultative.
-5 Le conseil de chaque haute école s'organise lui-même.
+<sup>2</sup> Les revenus provenant de ces mandats sont acquis à la haute école et sont en premier lieu affectés à la couverture des dépenses liées à leur réalisation.
 
-Art. 28
+<sup>3</sup> L'acquisition et l'exécution de ces mandats s'effectuent sur du temps librement géré et ne donnent pas lieu à des heures supplémentaires.
 
-b) Elections
+###### Art. 53 Professeur HES honoraire[^30]
 
-1 Les modalités d'élection des membres du conseil représentatif de chaque haute école sont prévues
+<sup>1</sup> Le titre de professeur HES honoraire peut être conféré par l'autorité d'engagement à un professeur HES ordinaire ou à un professeur HES associé qui quitte ses fonctions après dix ans d'activité au moins.
 
-dans un règlement du Conseil d'Etat .
+<sup>2</sup> L'autorité d'engagement définit par voie de directive les droits et devoirs du professeur HES honoraire.
 
-7
+# Chapitre V Etudiants et études HES
 
-2 La durée du mandat est de trois ans, renouvelable une fois. Elle est de un an, renouvelable deux fois,
+###### Art. 54 Définition
 
-pour les étudiants.
+<sup>1</sup> Est considéré comme étudiant au sens de la présente loi celui qui est immatriculé à la HES-SO en vue de l'obtention d'un titre HES.
 
-Art. 29
+###### Art. 55 Admission et immatriculation
 
-c) Compétences
+<sup>1</sup> Les conditions d'admission sont fixées par la HES-SO.
 
-1 Le conseil représentatif est l'organe délibérant de chaque haute école. Il exerce les compétences
+<sup>2</sup> La procédure d'immatriculation est fixée par les règlements de filières ou d'études de chaque haute école.
 
-suivantes :
-a.
+###### Art. 56 Organisation des études HES
 
-préaviser les propositions soumises par la direction au département en vue de l'établissement du
-plan d'intentions cantonal et de l'assignation de missions particulières au sens de l'article 15 de la
-présente loi ;
+<sup>1</sup> Chaque haute école peut dispenser des formations à plein temps et à temps partiel, ainsi que des formations en cours d'emploi.
 
-b.
+<sup>2</sup> Les règlements de filières ou d'études définissent l'organisation des études, conformément aux dispositions de la HES-SO. Ils sont approuvés par le département.
 
-se prononcer sur le rapport d'activité établi par la direction ;
+###### Art. 57 Taxes
 
-c.
+<sup>1</sup> Chaque haute école perçoit une taxe d'inscription et une taxe d'études dont le montant est fixé par la HES-SO.
 
-préaviser le projet de budget de la haute école ;
+<sup>2</sup> Chaque haute école peut percevoir une taxe semestrielle pour contribution aux frais d'études dont le montant maximum est de 500 francs.
 
-d.
+###### Art. 58 Propriété intellectuelle des travaux de l'étudiant
 
-adopter le règlement interne sur proposition de la direction ;
+<sup>1</sup> La propriété intellectuelle relative aux travaux personnels effectués en cours d'études appartient à l'étudiant.
 
-e.
+<sup>2</sup> Lorsqu'un étudiant collabore à des travaux confiés à la haute école, les résultats de son travail appartiennent à celle-ci.
 
-émettre des recommandations sur toute question relative à la haute école.
+<sup>3</sup> La haute école peut redistribuer à l'étudiant tout ou partie des bénéfices générés par la valorisation des résultats.
 
-2 Le conseil représentatif est associé à la procédure d'engagement du directeur, par un représentant
+###### Art. 59 Auditeurs et participants à la formation continue
 
-qu'il désigne en son sein.
+<sup>1</sup> Chaque haute école peut accepter des auditeurs et des participants à la formation continue. Elle en fixe les conditions.
 
-3 En outre, le conseil représentatif de chaque haute école a le droit de proposition et d'interpellation sur
+###### Art. 60 Sanctions disciplinaires
 
-toute question relative à la haute école.
+<sup>1</sup> Les étudiants, les auditeurs et les participants à la formation continue qui enfreignent les règles de la haute école sont passibles des sanctions suivantes, compte tenu notamment de la gravité de l'infraction :
 
-Art. 30
+- a. l'avertissement ;
+- b. l'exclusion temporaire ;
+- c. l'exclusion de la filière, voire du domaine.
 
-Conseil professionnel
+<sup>2</sup> La sanction est prononcée par la direction, qui entend préalablement l'intéressé. Elle est communiquée par écrit.
 
-1 Dans le but de favoriser les échanges avec ses partenaires et de veiller à l'adéquation des
+# Chapitre VI Valorisation et propriété intellectuelle
 
-propositions de la haute école avec les besoins des milieux professionnels, chaque haute école
-constitue un conseil professionnel constitué de représentants des milieux professionnels, associatifs,
-politiques et économiques.
-2 Le conseil professionnel se prononce sur les propositions soumises par la direction au département
+###### Art. 61 Mise à disposition de connaissances ou de technologies
 
-en vue de l'établissement du plan d'intention cantonal.
+<sup>1</sup> Chaque haute école peut mettre à disposition de tiers, en particulier d'entreprises nouvellement créées, des connaissances ou des technologies dans le but de les valoriser.
 
-3 Pour les hautes écoles privées subventionnées, le conseil de fondation peut jouer un rôle dévolu au
+###### Art. 62 Propriété intellectuelle
 
-conseil professionnel.
+<sup>1</sup> A l'exception des droits d'auteur et des droits voisins, chaque haute école est titulaire des droits de propriété intellectuelle portant sur toute création intellectuelle technique ainsi que sur des résultats de recherche obtenus par les membres de son personnel dans l'exercice de leurs activités au service de la haute école. Sont réservés les accords comportant des clauses de cession ou de licence en faveur de tiers ayant financé partiellement ou totalement les recherches.
 
-Chapitre IV
+<sup>2</sup> La gestion et l'éventuelle cession des brevets sont assurées par chaque haute école.
 
-Personnel des hautes écoles
+<sup>3</sup> Les droits exclusifs d'utilisation des programmes informatiques créés par le personnel de chaque haute école dans l'exercice de ses activités au sein de la haute école reviennent à cette dernière.
 
-Section I
+<sup>4</sup> Chaque haute école peut convenir avec les ayants droit de se faire céder les droits d'auteur concernant les autres catégories d'œuvres.
 
-Dispositions générales
+<sup>5</sup> Dans la mesure où une obligation contractuelle ou le maintien du secret nécessaire à la protection d'un brevet ne s'y opposent pas, le personnel de chaque haute école reste libre d'utiliser et de communiquer les résultats de ses recherches à des fins scientifiques ou académiques, à l'exclusion d'une utilisation commerciale.
 
-Art. 31
+###### Art. 63 Participation aux bénéfices générés par la valorisation
 
-Composition
+<sup>1</sup> Les membres du personnel d'enseignement et de recherche participent aux bénéfices générés par la valorisation ou l'exploitation des résultats dont ils sont à l'origine.
 
-1 Le personnel des hautes écoles comprend :
+<sup>2</sup> A défaut de réglementation spéciale contraire, le tiers de ces bénéfices est rétrocédé aux personnes directement à l'origine de ces résultats, un autre tiers est rétrocédé à l'unité de la haute école dont ces personnes dépendent, le troisième tiers est acquis à la haute école.
 
-a.
+<sup>3</sup> Un règlement du Conseil d'Etat fixe les modalités.
 
-le personnel d'enseignement et de recherche ;
+# Chapitre VII Dispositions financières
 
-b.
+###### Art. 64 Financement
 
-le personnel administratif et technique ;
+<sup>1</sup> Le financement des hautes écoles est assuré par :
 
-c.
+- a. les sommes provenant de la HES-SO ;
+- b. les sommes perçues directement par les hautes écoles ;
+- c. la subvention cantonale.
 
-les collaborateurs engagés sur des fonds extérieurs à l'Etat.
+###### Art. 65 Elaboration du budget
 
-8
+<sup>1</sup> Chaque haute école établit son budget conformément aux directives de la HES-SO et du département sur la base du mandat de prestations qui la lie à la HES-SO (ci-après : le mandat de prestations) et des missions particulières qui lui sont confiées par le département.
 
-Art. 32
+<sup>2</sup> Le budget des hautes écoles cantonales est annexé au budget de l'Etat.
 
-Activités accessoires
+###### Art. 66 Suivi budgétaire
 
-1 Les activités accessoires des membres du personnel des hautes écoles sont soumises à
+<sup>1</sup> Chaque haute école produit un suivi budgétaire et un tableau de bord périodique comportant des indicateurs définis avec le département.
 
-l'autorisation préalable de la direction. Celle-ci veille à ce que l'activité principale ne s'en trouve pas
-compromise.
-2 Les revenus d'activités accessoires autorisées sont soumis à rétrocession lorsque l'activité
+<sup>2</sup> Le département effectue un contrôle de gestion périodique qui vise notamment à vérifier l'utilisation des ressources en regard du mandat de prestations et des missions particulières confiées par le département.
 
-accessoire présente un lien avec l'activité principale exercée pour la haute école. La direction en fixe
-les modalités.
+###### Art. 67 Comptabilité, bilan et trésorerie
 
-Art. 33
+<sup>1</sup> Chaque haute école établit sa propre comptabilité, comportant les comptes de fonctionnement, les comptes d'investissements, le bilan et ses annexes et un tableau de financement. Le contenu de ces documents est précisé par un règlement. Cette comptabilité unique englobe l'entier des fonds de la haute école, y compris les montants mis à disposition de collaborateurs de la haute école par des tiers.
 
-Autorité d'engagement
+<sup>2</sup> Chaque haute école est responsable de la gestion de sa trésorerie.
 
-1 L'ensemble du personnel des hautes écoles cantonales est engagé par la direction.
-2 L'ensemble du personnel des hautes écoles privées subventionnées est engagé par l'organe statutaire
+<sup>3</sup> Les comptes des hautes écoles cantonales sont approuvés par le Conseil d'Etat ; ils sont annexés aux comptes de l'Etat.
 
-prévu.
+<sup>4</sup> Le Conseil d'Etat adopte un règlement sur la gestion financière et les normes comptables des hautes écoles cantonales. Il désigne un organe de révision indépendant.
 
-Art. 34
+<sup>5</sup> Pour le surplus, les dispositions de la loi sur les finances de l'Etat s'appliquent aux hautes écoles cantonales.
 
-Commission du personnel
+###### Art. 68 Fonds de réserve et d'innovation
 
-1 Dans chaque haute école, les collaborateurs peuvent constituer une commission du personnel.
-2 Les membres de la direction ne peuvent être membres de la commission du personnel et ne
+<sup>1</sup> Chaque haute école crée un fonds de réserve et d'innovation destiné à soutenir des activités spécifiques et à compenser les dépassements et/ou la perte d'un exercice.
 
-participent pas à son élection.
+<sup>2</sup> L'alimentation du fonds de réserve et d'innovation est autorisée jusqu'à concurrence d'un plafond fixé par le Conseil d'Etat. Au-delà de ce plafond, le bénéfice éventuel est restitué au canton.
 
-Section II
+<sup>3</sup> Les fonds des hautes écoles cantonales sont régis par un règlement du Conseil d'Etat, ceux des hautes écoles privées subventionnées par la convention liant chacune d'elles au département.
 
-Personnel d'enseignement et de recherche
+<sup>4</sup> La création d'autres réserves ou provisions à caractère général n'est pas autorisée, la constitution de fonds de renouvellement est soumise à l'autorisation du département. Les fonds hors bilan ne sont pas autorisés.
 
-Sous-section I
+###### Art. 69 Immeubles
 
-Définition des fonctions
+<sup>1</sup> L'Etat met à disposition des hautes écoles cantonales les immeubles dont elles ont besoin. Le cas échéant, les frais de location sont à la charge des hautes écoles.
 
-Art. 35
+<sup>2</sup> Chaque haute école assure l'entretien courant.
 
-Personnel d'enseignement et de recherche
+<sup>3</sup> La construction des bâtiments ainsi que leur rénovation et transformation lourdes sont à la charge de l'Etat, de même que les amortissements liés.
 
-1 Le personnel d'enseignement et de recherche regroupe :
+###### Art. 70 Infrastructures et équipements
 
-a.
+<sup>1</sup> Les hautes écoles exploitent de manière efficiente les infrastructures immobilières, informatiques ainsi que les équipements dont elles disposent.
 
-les professeurs HES ordinaires ;
+# Chapitre VIII Subventions
 
-b.
+###### Art. 71 Principes
 
-les professeurs HES associés ;
+<sup>1</sup> Le département peut accorder des subventions aux hautes écoles dans le but d'accomplir les missions particulières mentionnées à l'article 15 de la présente loi. Les subventions sont des aides financières annuelles qui complètent les autres sources de financement. Leur montant tient compte de la capacité d'autofinancement des hautes écoles.
 
-c.
+<sup>2</sup> Les subventions sont portées au budget du département. Elles se basent notamment sur :
 
-les maîtres d'enseignement ;
+- a. le mandat de prestations ;
+- b. les missions particulières confiées à la haute école par le département ;
+- c. le budget présenté par la haute école ;
+- d. la politique salariale de l'Etat ;
+- e. l'évolution des effectifs d'étudiants ;
+- f. l'évolution des activités de recherche appliquée et développement ;
+- g. l'évolution du niveau des prix ;
+- h. l'évolution des montants perçus de la HES-SO.
 
-d.
+<sup>3</sup> Les subventions peuvent être adaptées d'année en année par le département.
 
-les adjoints scientifiques ou artistiques ;
+###### Art. 72 Formes de subventions
 
-e.
+<sup>1</sup> Les subventions peuvent être accordées sous forme de :
 
-les assistants HES.
+- a. prestation pécuniaire ;
+- b. garanties d'emprunt ;
+- c. mise à disposition d'infrastructures ou de personnel.
 
-2 Participent en outre à l'enseignement des professeurs HES invités et des intervenants extérieurs, dont
+###### Art. 73 Calcul et suivi des subventions
 
-le règlement définit les fonctions et précise les conditions d'engagement et de résiliation.
+<sup>1</sup> Le département détermine les modalités de calcul des subventions conformément aux dispositions fédérales et intercantonales ainsi qu'aux disponibilités financières de l'Etat.
 
-3 Les professeurs et les maîtres mentionnés à l'alinéa 1, lettres a, b et c ci-dessus disposent ou
+<sup>2</sup> Il assure le suivi périodique des subventions.
 
-acquièrent des qualifications didactiques.
+###### Art. 74 Conditions d'octroi
 
-9
+<sup>1</sup> L'octroi des subventions est soumis à la présentation préalable par la haute école d'un budget et d'une planification financière conformes au mandat de prestations, aux missions particulières confiées par le département, aux directives budgétaires du département ainsi qu'aux mesures de contrôle interne mises en place.
 
-Art. 36
+###### Art. 75 Obligation de renseigner
 
-Professeur HES ordinaire
+<sup>1</sup> Les hautes écoles fournissent au département :
 
-1 Le professeur HES ordinaire dispense et supervise l'enseignement. Il conduit des activités de
+- a. leurs comptes annuels, accompagnés du rapport des réviseurs des comptes et du rapport d'activité ;
+- b. tout autre document utile.
 
-recherche appliquée, de développement et de service. Il assume les tâches d'organisation et de gestion
-liées aux missions de la haute école. Il peut co-diriger des thèses de doctorat.
-2 Le professeur HES ordinaire est porteur d'un doctorat et justifie d'une expérience professionnelle d'au
+###### Art. 76 Contrôles
 
-moins cinq ans en lien avec le domaine enseigné.
+<sup>1</sup> Le département vérifie que la subvention reçue est affectée conformément au mandat de prestations, aux missions particulières confiées par le département et au budget.
 
-3 L'autorité d'engagement peut admettre qu'une expérience professionnelle comprenant une part de
+<sup>2</sup> Les hautes écoles mettent en place un système de contrôle interne coordonné avec celui de la HES-SO.
 
-recherche ou d'innovation significative répond à l'exigence du titre de docteur.
+###### Art. 77 Accès aux documents
 
-4 Le taux d'activité du professeur HES ordinaire est d'au moins 80 %. L'autorité d'engagement peut
+<sup>1</sup> Le département peut avoir accès en tout temps aux documents de gestion des hautes écoles, en particulier à leur comptabilité.
 
-autoriser temporairement un taux d'activité inférieur. Le règlement en fixe les modalités.
+###### Art. 78 Réduction ou révocation avec effet immédiat
 
-Art. 37
+<sup>1</sup> Le département peut supprimer ou réduire la subvention avec effet immédiat et exiger la restitution de la dernière subvention annuelle notamment :
 
-Professeur HES associé
+- a. lorsque la subvention a été accordée indûment, que ce soit sur la base de déclarations inexactes ou incomplètes ou en violation du droit ;
+- b. lorsque le bénéficiaire utilise la subvention à des fins différentes de celles convenues ;
+- c. lorsque la haute école ne respecte pas le mandat de prestations, les missions particulières confiées par le département ou le budget.
 
-1 Le professeur HES associé dispense un enseignement. Il réalise des activités de recherche appliquée,
+# Chapitre IX Voies de droit
 
-de développement et de service. Il participe aux tâches d'organisation liées aux missions de la haute
-école. Il peut se voir confier la supervision d'une filière.
-2 Le professeur HES associé est porteur d'un master et justifie d'une expérience professionnelle d'au
+###### Art. 79 Réclamation auprès de la haute école
 
-moins cinq ans en lien avec le domaine enseigné.
+<sup>1</sup> Les décisions concernant les candidats et les étudiants peuvent faire l'objet d'une réclamation auprès de la haute école.
 
-Art. 38
+<sup>2</sup> La réclamation s'exerce par écrit, dans les dix jours qui suivent la notification de la décision attaquée. Sauf décision contraire de la haute école, la réclamation n'a pas d'effet suspensif.
 
-Maître d'enseignement
+<sup>3</sup> Les hautes écoles statuent dans un délai de vingt jours dès le dépôt de la réclamation.
 
-1 Le maître d'enseignement dispense un enseignement et encadre les étudiants. Il peut participer à des
+<sup>4</sup> Pour le surplus, la loi du 28 octobre 2008 sur la procédure administrative[^31] (ci-après : LPA) est applicable.
 
-activités de recherche appliquée, de développement ou de service.
+<sup>5</sup> Les alinéas 1 à 4 ci-dessus s'appliquent par analogie aux décisions concernant les candidats et les étudiants des cours préparatoires aux études HES, ainsi qu'aux auditeurs et aux participants à la formation continue.
 
-2 Le maître d'enseignement est porteur d'un titre d'une haute école ou d'un titre jugé équivalent. Il
+###### Art. 80 Recours au département
 
-justifie d'une expérience professionnelle.
+<sup>1</sup> Les décisions rendues sur réclamation par les hautes écoles sont susceptibles de recours auprès du département.
 
-Art. 39
+<sup>2</sup> Le recours s'exerce par écrit, dans les dix jours qui suivent la notification de la décision attaquée. Sauf décision contraire du département, le recours n'a pas d'effet suspensif.
 
-Adjoint scientifique ou artistique
+<sup>3</sup> Pour le surplus, la LPA est applicable.
 
-1 L'adjoint scientifique ou artistique réalise des activités de recherche appliquée, de développement ou
+<sup>4</sup> Les alinéas 1 à 3 ci-dessus s'appliquent par analogie aux décisions concernant les candidats et les étudiants des cours préparatoires aux études HES, ainsi qu'aux auditeurs et aux participants à la formation continue.
 
-de service. Il peut participer à des tâches liées à l'enseignement.
+###### Art. 81 Pouvoir d'examen
 
-2 L'adjoint scientifique ou artistique est porteur d'un titre d'une haute école ou d'un titre jugé équivalent,
+<sup>1</sup> Le recours contre les décisions concernant le résultat des examens ne peut être formé que pour illégalité, l'appréciation des travaux de l'étudiant n'étant pas revue, sauf en cas d'arbitraire.
 
-et justifie généralement d'une expérience professionnelle d'au moins cinq ans dans un milieu
-professionnel différent de l'enseignement.
+###### Art. 82 Recours à l'autorité supérieure
 
-Art. 40
+<sup>1</sup> Les candidats et les étudiants HES-SO peuvent recourir contre les décisions rendues par le département auprès de la Commission de recours instituée par la Convention HES-SO[^2].
 
-Assistant HES
+<sup>2</sup> Pour le surplus, les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative sont applicables.
 
-1 L'assistant HES participe aux activités d'enseignement, de recherche appliquée, de développement ou
+# Chapitre X Dispositions transitoires et finales
 
-de service sous la responsabilité d'un professeur HES ordinaire, d'un professeur HES associé ou d'un
-adjoint scientifique ou artistique.
+###### Art. 83 Rapports de travail
 
-2 Il peut consacrer une partie de son temps d'engagement à compléter sa formation par un master ou
+<sup>1</sup> La direction et le personnel d'enseignement et de recherche engagés aux conditions définies par l'ancien droit sont soumis au nouveau droit au plus tard trois ans après l'entrée en vigueur de la présente loi.
 
-un doctorat. Le règlement fixe les modalités.
+<sup>2</sup> Les contrats de durée déterminée conclus avant l'entrée en vigueur de la présente loi perdurent jusqu'à leur échéance.
 
-10
+###### Art. 84 Compétences du personnel d'enseignement et de recherche
 
-Art. 41
+<sup>1</sup> Pendant une période transitoire de sept ans à compter de l'entrée en vigueur de la présente loi, le département favorise le développement des compétences du personnel d'enseignement et de recherche.
 
-Domaines artistiques et du design
+<sup>2</sup> L'autorité d'engagement peut admettre que tout ou partie des années travaillées au service d'une haute école répond à l'exigence de l'expérience professionnelle prévue aux articles 36 et 37 de la présente loi.
 
-1 Dans les domaines artistiques et du design, l'activité de création ou d'interprétation de haut niveau
+###### Art. 85 Mise en vigueur
 
-peut être considérée comme équivalente à l'activité de recherche appliquée et de développement.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-2 Dans ces mêmes domaines, l'autorité d'engagement peut considérer que la renommée nationale ou
-
-internationale, la reconnaissance par le milieu, l'importance des expositions, concerts et autres
-manifestations artistiques et les publications sont équivalentes au titre exigé à l'engagement.
-
-3 L'activité de création ou d'interprétation de haut niveau peut justifier, dans des cas exceptionnels, une
-
-dérogation aux règles instituées dans la présente loi en matière de taux d'activité.
-
-Sous-section II
-
-Art. 42
-
-Engagement, rémunération, renouvellement et cessation des
-rapports de travail
-
-Durée de l'engagement
-
-1 Le professeur HES ordinaire et le professeur HES associé sont engagés pour une période de six ans,
-
-renouvelable.
-
-2 Le maître d'enseignement et l'adjoint scientifique ou artistique sont engagés pour une durée
-
-indéterminée.
-
-3 L'assistant HES est engagé pour une période d'une année, renouvelable. La durée totale de
-
-l'engagement ne peut excéder cinq ans.
-
-Art. 43
-
-Niveau de fonction et rémunération
-
-1 Le Conseil d'Etat fixe dans un barème le niveau de fonction des différentes catégories du personnel
-
-d'enseignement et de recherche et la rémunération y afférente.
-
-Art. 44
-
-Salaire initial
-
-1 La direction fixe le salaire initial du personnel d'enseignement et de recherche dans le respect du
-
-barème du Conseil d'Etat.
-
-Art. 45
-
-Période probatoire
-
-1 Les deux premières années qui suivent le premier engagement du professeur HES ordinaire et du
-
-professeur HES associé sont considérées comme période probatoire, durant laquelle l'engagement
-peut être résilié de part et d'autre, moyennant un préavis donné six mois à l'avance pour la fin de
-l'année académique.
-2 Les deux premières années qui suivent l'engagement du maître d'enseignement et de l'adjoint
-
-scientifique ou artistique sont considérées comme période probatoire, durant laquelle l'engagement
-peut être résilié de part et d'autre, moyennant un préavis donné six mois à l'avance pour la fin de
-l'année académique.
-3 La période probatoire fait l'objet d'une évaluation dont les modalités sont fixées par le règlement.
-
-11
-
-Art. 46
-
-Evaluation
-
-1 Le renouvellement périodique des contrats d'engagement des professeurs HES ordinaires et des
-
-professeurs HES associés est précédé d'une évaluation de l'activité de ces derniers.
-
-2 La direction peut en tout temps demander une évaluation d'un professeur HES ordinaire ou d'un
-
-professeur HES associé.
-
-3 La procédure d'évaluation est définie par le règlement.
-
-Art. 47
-
-Renouvellement
-
-1 Sauf décision contraire communiquée à l'intéressé au moins six mois avant la fin de la période
-
-d'engagement par l'autorité compétente, l'engagement du professeur HES ordinaire et du professeur
-HES associé est automatiquement renouvelé pour une période de six ans.
-
-Art. 48
-
-Renouvellement pour une période limitée
-
-1 Par décision communiquée à l'intéressé au moins six mois avant la fin de la période d'engagement,
-
-l'autorité compétente peut renouveler l'engagement pour une période inférieure à celle prévue à
-l'article 42 de la présente loi, lorsque les résultats de l'évaluation ont mis en évidence des
-performances ne répondant pas aux objectifs fixés, ou pour d'autres motifs justifiés.
-2 Un tel renouvellement ne peut pas intervenir deux fois consécutivement.
-
-Art. 49
-
-Démission
-
-1 Les professeurs HES, les professeurs HES associés et les maîtres d'enseignement donnent leur
-
-démission pour la fin d'une année académique, exceptionnellement pour la fin d'un semestre.
-2 La lettre de démission est adressée à l'autorité d'engagement au moins six mois à l'avance.
-
-3 Les professeurs HES ordinaires, les professeurs HES associés et les maîtres d'enseignement sont
-
-tenus d'administrer les examens de la session qui suit la fin de leur enseignement. Aucune indemnité
-n'est due de ce chef.
-
-Sous-section III
-Art. 50
-
-Dispositions diverses
-
-Congé scientifique
-
-1 L'autorité d'engagement peut accorder un congé scientifique aux professeurs HES ordinaires et aux
-
-professeurs HES associés ainsi qu'aux membres académiques de la direction qui sortent de charge.
-Les modalités d'octroi, de financement ainsi que la durée sont fixées par le règlement.
-
-Art. 51
-
-Charge particulière
-
-1 Le professeur HES ordinaire qui assume la direction d'un département, d'une filière ou d'un institut et
-
-le professeur associé qui assume la supervision d'une filière peuvent bénéficier d'une indemnité dont le
-montant est fixé par le Conseil d'Etat.
-
-12
-
-Art. 52
-
-Mandats de recherche appliquée, de développement ou de prestations de service
-
-1 L'acquisition et l'exécution de mandats de recherche appliquée, de développement ou de prestations
-
-de service, conclus entre la haute école et un tiers, font partie du cahier des charges des membres du
-personnel d'enseignement et de recherche.
-
-2 Les revenus provenant de ces mandats sont acquis à la haute école et sont en premier lieu affectés à
-
-la couverture des dépenses liées à leur réalisation.
-
-3 L'acquisition et l'exécution de ces mandats s'effectuent sur du temps librement géré et ne donnent
-
-pas lieu à des heures supplémentaires.
-
-Art. 53
-
-Professeur HES honoraire
-
-1 Le titre de professeur HES honoraire peut être conféré par l'autorité d'engagement à un professeur
-
-HES ordinaire qui cesse son enseignement après dix ans d'activité au moins.
-
-Chapitre V
-Art. 54
-
-Etudiants et études HES
-
-Définition
-
-1 Est considéré comme étudiant au sens de la présente loi celui qui est immatriculé à la HES-SO en vue
-
-de l'obtention d'un titre HES.
-
-Art. 55
-
-Admission et immatriculation
-
-1 Les conditions d'admission sont fixées par la HES-SO.
-2 La procédure d'immatriculation est fixée par les règlements de filières ou d'études de chaque haute
-
-école.
-
-Art. 56
-
-Organisation des études HES
-
-1 Chaque haute école peut dispenser des formations à plein temps et à temps partiel, ainsi que des
-
-formations en cours d'emploi.
-
-2 Les règlements de filières ou d'études définissent l'organisation des études, conformément aux
-
-dispositions de la HES-SO. Ils sont approuvés par le département.
-
-Art. 57
-
-Taxes
-
-1 Chaque haute école perçoit une taxe d'inscription et une taxe d'études dont le montant est fixé par la
-
-HES-SO.
-
-2 Chaque haute école peut percevoir une taxe semestrielle pour contribution aux frais d'études dont le
-
-montant maximum est de 500 francs.
-
-Art. 58
-
-Propriété intellectuelle des travaux de l'étudiant
-
-1 La propriété intellectuelle relative aux travaux personnels effectués en cours d'études appartient à
-
-l'étudiant.
-
-13
-
-2 Lorsqu'un étudiant collabore à des travaux confiés à la haute école, les résultats de son travail
-
-appartiennent à celle-ci.
-
-3 La haute école peut redistribuer à l'étudiant tout ou partie des bénéfices générés par la valorisation
-
-des résultats.
-
-Art. 59
-
-Auditeurs et participants à la formation continue
-
-1 Chaque haute école peut accepter des auditeurs et des participants à la formation continue. Elle en
-
-fixe les conditions.
-
-Art. 60
-
-Sanctions disciplinaires
-
-1 Les étudiants, les auditeurs et les participants à la formation continue qui enfreignent les règles de la
-
-haute école sont passibles des sanctions suivantes, compte tenu notamment de la gravité de
-l'infraction :
-a.
-
-l'avertissement ;
-
-b.
-
-l'exclusion temporaire ;
-
-c.
-
-l'exclusion de la filière, voire du domaine.
-
-2 La sanction est prononcée par la direction, qui entend préalablement l'intéressé. Elle est
-
-communiquée par écrit.
-
-Chapitre VI
-Art. 61
-
-Valorisation et propriété intellectuelle
-
-Mise à disposition de connaissances ou de technologies
-
-1 Chaque haute école peut mettre à disposition de tiers, en particulier d'entreprises nouvellement
-
-créées, des connaissances ou des technologies dans le but de les valoriser.
-
-Art. 62
-
-Propriété intellectuelle
-
-1 A l'exception des droits d'auteur et des droits voisins, chaque haute école est titulaire des droits de
-
-propriété intellectuelle portant sur toute création intellectuelle technique ainsi que sur des résultats de
-recherche obtenus par les membres de son personnel dans l'exercice de leurs activités au service de la
-haute école. Sont réservés les accords comportant des clauses de cession ou de licence en faveur de
-tiers ayant financé partiellement ou totalement les recherches.
-2 La gestion et l'éventuelle cession des brevets sont assurées par chaque haute école.
-3 Les droits exclusifs d'utilisation des programmes informatiques créés par le personnel de chaque
-
-haute école dans l'exercice de ses activités au sein de la haute école reviennent à cette dernière.
-4 Chaque haute école peut convenir avec les ayants droit de se faire céder les droits d'auteur
-
-concernant les autres catégories d'œuvres.
-
-14
-
-5 Dans la mesure où une obligation contractuelle ou le maintien du secret nécessaire à la protection
-
-d'un brevet ne s'y opposent pas, le personnel de chaque haute école reste libre d'utiliser et de
-communiquer les résultats de ses recherches à des fins scientifiques ou académiques, à l'exclusion
-d'une utilisation commerciale.
-
-Art. 63
-
-Participation aux bénéfices générés par la valorisation
-
-1 Les membres du personnel d'enseignement et de recherche participent aux bénéfices générés par la
-
-valorisation ou l'exploitation des résultats dont ils sont à l'origine.
-
-2 A défaut de réglementation spéciale contraire, le tiers de ces bénéfices est rétrocédé aux personnes
-
-directement à l'origine de ces résultats, un autre tiers est rétrocédé à l'unité de la haute école dont ces
-personnes dépendent, le troisième tiers est acquis à la haute école.
-3 Un règlement du Conseil d'Etat fixe les modalités.
-
-Chapitre VII
-Art. 64
-
-Dispositions financières
-
-Financement
-
-1 Le financement des hautes écoles est assuré par :
-
-a.
-
-les sommes provenant de la HES-SO ;
-
-b.
-
-les sommes perçues directement par les hautes écoles ;
-
-c.
-
-la subvention cantonale.
-
-Art. 65
-
-Elaboration du budget
-
-1 Chaque haute école établit son budget conformément aux directives de la HES-SO et du département
-
-sur la base du mandat de prestations qui la lie à la HES-SO (ci-après : le mandat de prestations) et des
-missions particulières qui lui sont confiées par le département.
-2 Le budget des hautes écoles cantonales est annexé au budget de l'Etat.
-
-Art. 66
-
-Suivi budgétaire
-
-1 Chaque haute école produit un suivi budgétaire et un tableau de bord périodique comportant des
-
-indicateurs définis avec le département.
-
-2 Le département effectue un contrôle de gestion périodique qui vise notamment à vérifier l'utilisation
-
-des ressources en regard du mandat de prestations et des missions particulières confiées par le
-département.
-
-Art. 67
-
-Comptabilité, bilan et trésorerie
-
-1 Chaque haute école établit sa propre comptabilité, comportant les comptes de fonctionnement, les
-
-comptes d'investissements, le bilan et ses annexes et un tableau de financement. Le contenu de ces
-documents est précisé par un règlement. Cette comptabilité unique englobe l'entier des fonds de la
-haute école, y compris les montants mis à disposition de collaborateurs de la haute école par des tiers.
-15
-
-2 Chaque haute école est responsable de la gestion de sa trésorerie.
-3 Les comptes des hautes écoles cantonales sont approuvés par le Conseil d'Etat ; ils sont annexés aux
-
-comptes de l'Etat.
-
-4 Le Conseil d'Etat adopte un règlement sur la gestion financière et les normes comptables des hautes
-
-écoles cantonales. Il désigne un organe de révision indépendant.
-
-5 Pour le surplus, les dispositions de la loi sur les finances de l'Etat s'appliquent aux hautes écoles
-
-cantonales.
-
-Art. 68
-
-Fonds de réserve et d'innovation
-
-1 Chaque haute école crée un fonds de réserve et d'innovation destiné à soutenir des activités
-
-spécifiques et à compenser les dépassements et/ou la perte d'un exercice.
-
-2 L'alimentation du fonds de réserve et d'innovation est autorisée jusqu'à concurrence d'un plafond fixé
-
-par le Conseil d'Etat. Au-delà de ce plafond, le bénéfice éventuel est restitué au canton.
-
-3 Les fonds des hautes écoles cantonales sont régis par un règlement du Conseil d'Etat, ceux des
-
-hautes écoles privées subventionnées par la convention liant chacune d'elles au département.
-
-4 La création d'autres réserves ou provisions à caractère général n'est pas autorisée, la constitution de
-
-fonds de renouvellement est soumise à l'autorisation du département. Les fonds hors bilan ne sont pas
-autorisés.
-
-Art. 69
-
-Immeubles
-
-1 L'Etat met à disposition des hautes écoles cantonales les immeubles dont elles ont besoin. Le cas
-
-échéant, les frais de location sont à la charge des hautes écoles.
-2 Chaque haute école assure l'entretien courant.
-
-3 La construction des bâtiments ainsi que leur rénovation et transformation lourdes sont à la charge de
-
-l'Etat, de même que les amortissements liés.
-
-Art. 70
-
-Infrastructures et équipements
-
-1 Les hautes écoles exploitent de manière efficiente les infrastructures immobilières, informatiques
-
-ainsi que les équipements dont elles disposent.
-
-Chapitre VIII
-Art. 71
-
-Subventions
-
-Principes
-
-1 Le département peut accorder des subventions aux hautes écoles dans le but d'accomplir les
-
-missions particulières mentionnées à l'article 15 de la présente loi. Les subventions sont des aides
-financières annuelles qui complètent les autres sources de financement. Leur montant tient compte de
-la capacité d'autofinancement des hautes écoles.
-2 Les subventions sont portées au budget du département. Elles se basent notamment sur :
-
-16
-
-a.
-
-le mandat de prestations ;
-
-b.
-
-les missions particulières confiées à la haute école par le département ;
-
-c.
-
-le budget présenté par la haute école ;
-
-d.
-
-la politique salariale de l'Etat ;
-
-e.
-
-l'évolution des effectifs d'étudiants ;
-
-f.
-
-l'évolution des activités de recherche appliquée et développement ;
-
-g.
-
-l'évolution du niveau des prix ;
-
-h.
-
-l'évolution des montants perçus de la HES-SO.
-
-3 Les subventions peuvent être adaptées d'année en année par le département.
-
-Art. 72
-
-Formes de subventions
-
-1 Les subventions peuvent être accordées sous forme de :
-
-a.
-
-prestation pécuniaire ;
-
-b.
-
-garanties d'emprunt ;
-
-c.
-
-mise à disposition d'infrastructures ou de personnel.
-
-Art. 73
-
-Calcul et suivi des subventions
-
-1 Le département détermine les modalités de calcul des subventions conformément aux dispositions
-
-fédérales et intercantonales ainsi qu'aux disponibilités financières de l'Etat.
-2 Il assure le suivi périodique des subventions.
-
-Art. 74
-
-Conditions d'octroi
-
-1 L'octroi des subventions est soumis à la présentation préalable par la haute école d'un budget et
-
-d'une planification financière conformes au mandat de prestations, aux missions particulières confiées
-par le département, aux directives budgétaires du département ainsi qu'aux mesures de contrôle
-interne mises en place.
-
-Art. 75
-
-Obligation de renseigner
-
-1 Les hautes écoles fournissent au département :
-
-a.
-
-leurs comptes annuels, accompagnés du rapport des réviseurs des comptes et du rapport d'activité ;
-
-b.
-
-tout autre document utile.
-
-Art. 76
-
-Contrôles
-
-1 Le département vérifie que la subvention reçue est affectée conformément au mandat de prestations,
-
-aux missions particulières confiées par le département et au budget.
-
-17
-
-2 Les hautes écoles mettent en place un système de contrôle interne coordonné avec celui de la HES-
-
-SO.
-
-Art. 77
-
-Accès aux documents
-
-1 Le département peut avoir accès en tout temps aux documents de gestion des hautes écoles, en
-
-particulier à leur comptabilité.
-
-Art. 78
-
-Réduction ou révocation avec effet immédiat
-
-1 Le département peut supprimer ou réduire la subvention avec effet immédiat et exiger la restitution de
-
-la dernière subvention annuelle notamment :
-a.
-
-lorsque la subvention a été accordée indûment, que ce soit sur la base de déclarations inexactes ou
-incomplètes ou en violation du droit ;
-
-b.
-
-lorsque le bénéficiaire utilise la subvention à des fins différentes de celles convenues ;
-
-c.
-
-lorsque la haute école ne respecte pas le mandat de prestations, les missions particulières confiées
-par le département ou le budget.
-
-Chapitre IX
-Art. 79
-
-Voies de droit
-
-Réclamation auprès de la haute école
-
-1 Les décisions concernant les candidats et les étudiants peuvent faire l'objet d'une réclamation auprès
-
-de la haute école.
-
-2 La réclamation s'exerce par écrit, dans les dix jours qui suivent la notification de la décision attaquée.
-
-Sauf décision contraire de la haute école, la réclamation n'a pas d'effet suspensif.
-
-3 Les hautes écoles statuent dans un délai de vingt jours dès le dépôt de la réclamation.
-4 Pour le surplus, la loi du 28 octobre 2008 sur la procédure administrative[F] (ci-après : LPA) est
-
-applicable.
-
-5 Les alinéas 1 à 4 ci-dessus s'appliquent par analogie aux décisions concernant les candidats et les
-
-étudiants des cours préparatoires aux études HES, ainsi qu'aux auditeurs et aux participants à la
-formation continue.
-[F] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 80
-
-Recours au département
-
-1 Les décisions rendues sur réclamation par les hautes écoles sont susceptibles de recours auprès du
-
-département.
-
-2 Le recours s'exerce par écrit, dans les dix jours qui suivent la notification de la décision attaquée. Sauf
-
-décision contraire du département, le recours n'a pas d'effet suspensif.
-3 Pour le surplus, la LPA est applicable.
-
-18
-
-4 Les alinéas 1 à 3 ci-dessus s'appliquent par analogie aux décisions concernant les candidats et les
-
-étudiants des cours préparatoires aux études HES, ainsi qu'aux auditeurs et aux participants à la
-formation continue.
-
-Art. 81
-
-Pouvoir d'examen
-
-1 Le recours contre les décisions concernant le résultat des examens ne peut être formé que pour
-
-illégalité, l'appréciation des travaux de l'étudiant n'étant pas revue, sauf en cas d'arbitraire.
-
-Art. 82
-
-Recours à l'autorité supérieure
-
-1 Les candidats et les étudiants HES-SO peuvent recourir contre les décisions rendues par le
-
-département auprès de la Commission de recours instituée par la Convention HES-SO[B].
-
-2 Pour le surplus, les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure
-
-administrative sont applicables.
-
-[B] Convention du 26.05.2011 intercantonale sur la Haute école spécialisée de Suisse occidentale
-
-(HES-SO) (BLV 419.95)
-
-Chapitre X
-Art. 83
-
-Dispositions transitoires et finales
-
-Rapports de travail
-
-1 La direction et le personnel d'enseignement et de recherche engagés aux conditions définies par
-
-l'ancien droit sont soumis au nouveau droit au plus tard trois ans après l'entrée en vigueur de la
-présente loi.
-
-2 Les contrats de durée déterminée conclus avant l'entrée en vigueur de la présente loi perdurent
-
-jusqu'à leur échéance.
-
-Art. 84
-
-Compétences du personnel d'enseignement et de recherche
-
-1 Pendant une période transitoire de sept ans à compter de l'entrée en vigueur de la présente loi, le
-
-département favorise le développement des compétences du personnel d'enseignement et de
-recherche.
-
-2 L'autorité d'engagement peut admettre que tout ou partie des années travaillées au service d'une
-
-haute école répond à l'exigence de l'expérience professionnelle prévue aux articles 36 et 37 de la
-présente loi.
-
-Art. 85
-
-Mise en vigueur
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a) de la Constitution cantonale et fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-
-19
+[^1]: Loi fédérale du 6 octobre 1995 sur les Hautes écoles spécialisées
+[^2]: Convention du 26.05.2011 intercantonale sur la Haute école spécialisée de Suisse occidentale (HES-SO) (BLV 419.95)
+[^3]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1, e; entrée en vigueur au 01.08.2024)
+[^4]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^6]: Règlement du 15.01.2014 d’application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES (BLV 419.01.2)
+[^7]: Code des obligations du 30 mars 1911, RS 220
+[^8]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^9]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1, o; entrée en vigueur au 01.08.2024; Introduction Al. 2; entrée en vigueur au 01.08.2024)
+[^10]: Historique: Modif. 1 du 16.01.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1, bbis; entrée en vigueur au 01.08.2024; Modification Al. 1, c; entrée en vigueur au 01.08.2024; Introduction Al. 1, cbis; entrée en vigueur au 01.08.2024; Modification Al. 1, d; entrée en vigueur au 01.08.2024; Introduction Al. 1, dbis; entrée en vigueur au 01.08.2024)
+[^11]: Historique: Modif. 1 du 16.01.2024 (Introduction Al. 1, bbis; entrée en vigueur au 01.08.2024; Modification Al. 1, c; entrée en vigueur au 01.08.2024; Introduction Al. 1, cbis,cter; entrée en vigueur au 01.08.2024; Modification Al. 1, d; entrée en vigueur au 01.08.2024; Introduction Al. 1, dbis; entrée en vigueur au 01.08.2024; Modification Al. 2; entrée en vigueur au 01.08.2024; Introduction Al. 2bis; entrée en vigueur au 01.08.2024; Abrogation Al. 3; entrée en vigueur au 01.08.2024)
+[^12]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1-2; entrée en vigueur au 01.08.2024; Abrogation Al. 3-4; entrée en vigueur au 01.08.2024; Introduction Al. 5-7; entrée en vigueur au 01.08.2024)
+[^13]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1-2; entrée en vigueur au 01.08.2024; Introduction Al. 3-5; entrée en vigueur au 01.08.2024)
+[^14]: Historique: Modif. 1 du 16.01.2024 (Introduction Art. 37a; entrée en vigueur au 01.08.2024)
+[^15]: Historique: Modif. 1 du 16.01.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1-2; entrée en vigueur au 01.08.2024; Introduction Al. 3-4; entrée en vigueur au 01.08.2024)
+[^16]: Historique: Modif. 1 du 16.01.2024 (Introduction Art. 38a; entrée en vigueur au 01.08.2024)
+[^17]: Historique: Modif. 1 du 16.01.2024 (Introduction Art. 38b; entrée en vigueur au 01.08.2024)
+[^18]: Historique: Modif. 1 du 16.01.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1-2; entrée en vigueur au 01.08.2024; Introduction Al. 3; entrée en vigueur au 01.08.2024)
+[^19]: Historique: Modif. 1 du 16.01.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-3; entrée en vigueur au 01.08.2024; Introduction Art. 39a; entrée en vigueur au 01.08.2024)
+[^20]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 3; entrée en vigueur au 01.08.2024)
+[^21]: Historique: Modif. 1 du 16.01.2024 (Introduction Al. 1bis; entrée en vigueur au 01.08.2024; Modification Al. 2; entrée en vigueur au 01.08.2024; Introduction Al. 2bis,2ter; entrée en vigueur au 01.08.2024)
+[^22]: Historique: Modif. 1 du 16.01.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-2; entrée en vigueur au 01.08.2024; Introduction Art. 42a; entrée en vigueur au 01.08.2024)
+[^23]: Règlement du 01.04.2015 sur les assistants des hautes écoles cantonales vaudoises de type HES (BLV 419.01.5)
+[^24]: Historique: Modif. 1 du 16.01.2024 (Introduction Al. 2-4; entrée en vigueur au 01.08.2024)
+[^25]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 2; entrée en vigueur au 01.08.2024)
+[^26]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 2; entrée en vigueur au 01.08.2024)
+[^27]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1,3; entrée en vigueur au 01.08.2024)
+[^28]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^29]: Historique: Modif. 1 du 16.01.2024 (Introduction Art. 51a; entrée en vigueur au 01.08.2024)
+[^30]: Historique: Modif. 1 du 16.01.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2; entrée en vigueur au 01.08.2024)
+[^31]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
