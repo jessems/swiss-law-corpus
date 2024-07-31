@@ -3,17 +3,15 @@ jurisdiction: "VS"
 number: "400.200"
 title: "Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten der obligatorischen Schule"
 lang: "fr"
-version: "2020-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.200/versions/2961/show_as_json"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/248212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19234"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-400.200
+Règlement fixant les normes et directives concernant les constructions scolaires de la scolarité obligatoire \* (RCS)
 
-Règlement<br>fixant les normes et directives concernant les constructions scolaires de la scolarité obligatoire \*
-
-du 23.03.2005 (état 01.09.2020)
+du 23.03.2005 (état 01.08.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -45,7 +43,7 @@ arrête[^1]:
 
 <sup>2</sup> Il s'applique aux écoles communales, respectivement intercommunales, de même que, par analogie, à toutes les constructions scolaires subventionnées par l'Etat. \*
 
-###### Art. 2 \* …
+###### Art. 2 \*…
 
 # 1 Programme de construction
 
@@ -75,7 +73,9 @@ arrête[^1]:
 - a) \* situation géographique;
 - b) tranquillité;
 - c) ensoleillement;
-- c<sup>bis</sup>) \* bâti voisin (éventuellement plan de quartier);
+
+c<sup>bis</sup>) \* bâti voisin (éventuellement plan de quartier);
+
 - d) \* nuisances;
 - e) \* conditions géologiques, topographiques et morphologiques;
 - f) sécurité des accès piétons;
@@ -114,7 +114,7 @@ arrête[^1]:
 
 <sup>1</sup> L'équipement des communes et des régions en salles de gymnastique tient compte de l'ordre de priorité suivant: \*
 
-- a) \* …
+- a) \*…
 - b) communes ou régions encore totalement dépourvues de salle de gymnastique;
 - c) \* communes ou régions non encore équipées pour permettre à toutes les classes de disposer du nombre de périodes d'éducation physique prévu par les directives en la matière.
 
@@ -213,9 +213,9 @@ arrête[^1]:
 - c) \* longueur côté façade: au minimum de la largeur;
 - d) \* baie vitrée principale: à gauche par rapport à la position normale des élèves.
 
-###### Art. 18 \* …
+###### Art. 18 \*…
 
-###### Art. 19 \* …
+###### Art. 19 \*…
 
 ###### Art. 20 Techniques de construction
 
@@ -241,9 +241,49 @@ arrête[^1]:
 
 <sup>3</sup> Si les circonstances l'exigent, des locaux extrascolaires non subventionnés peuvent être inclus dans le programme de construction à condition qu'ils ne portent pas préjudice à l'école et à son environnement. On veillera en particulier à aménager des entrées distinctes afin d'établir clairement la séparation entre la partie scolaire et les locaux extrascolaires d'un même bâtiment. \*
 
+## 2.1a Infrastructure informatique et multimédia \*
+
+###### Art. 23a \* Dispositions générales
+
+<sup>1</sup> Chaque école doit disposer d'une infrastructure informatique et multimédia (ci-après: infrastructure) conforme aux standards requis pour atteindre les objectifs pédagogiques définis par les plans d'études.
+
+<sup>2</sup> L’infrastructure contient notamment un réseau informatique câblé, un réseau WiFi ainsi qu'une connexion internet sécurisée.
+
+<sup>3</sup> Le support technique de cette infrastructure doit être garanti par l'autorité compétente communale.
+
+###### Art. 23b \* Réseau cablé et WiFi
+
+<sup>1</sup> Chaque salle doit être équipée d'une connexion câblée au réseau de l'école avec en principe quatre prises. Ces connexions doivent permettre le raccordement d’ordinateurs et d’équipements de projection.
+
+<sup>2</sup> L'installation de connexions sans fil WiFi dans toutes les salles est obligatoire pour optimiser l'utilisation des appareils portables.
+
+<sup>3</sup> La mise en place du réseau Wi-Fi doit respecter des normes strictes, avec l'installation de bornes professionnelles adaptées aux conditions spécifiques de l'établissement.
+
+<sup>4</sup> L’optimisation des emplacements des antennes WiFi doit être faite sur la base d’un Site survey (analyse du bâtiment).
+
+###### Art. 23c \* Accès à Internet et filtrage
+
+<sup>1</sup> Toutes les salles de cours, salles des maîtres et locaux administratifs doivent disposer d'un accès Internet à très haut débit sécurisé.
+
+<sup>2</sup> L'école doit mettre en place un système de filtrage, d'authentification et de traçage des utilisateurs conforme à la législation en vigueur. Le réseau administratif doit protéger les données personnelles sensibles et celles liées au secret professionnel.
+
+<sup>3</sup> Une politique de filtrage est établie par le département.
+
+###### Art. 23d \* Fiabilité et mise à jour de l'infrastructure
+
+<sup>1</sup> L'infrastructure doit être fiable, robuste, et facilement utilisable.
+
+<sup>2</sup> Les équipements et logiciels doivent être régulièrement mis à jour pour répondre aux besoins pédagogiques et aux évolutions techniques.
+
+###### Art. 23e \* Filtrage et sécurité des données
+
+<sup>1</sup> L'école doit mettre en place un système de filtrage, d'authentification et de traçage des utilisateurs conforme à la législation en vigueur. Le réseau administratif doit protéger les données personnelles sensibles et celles liées au secret professionnel.
+
+<sup>2</sup> Une politique de filtrage est établie par le département.
+
 ## 2.2 Type de salles et aménagements \*
 
-###### Art. 24 \* …
+###### Art. 24 \*…
 
 ###### Art. 25 Salles de classes spéciales \*
 
@@ -252,7 +292,9 @@ arrête[^1]:
 <sup>2</sup> Les salles et locaux spéciaux pour l'enseignement primaire sont les suivants:
 
 - a) \* la salle d'activité créatrice manuelle et textile (AC&M) (72m²);
-- a<sup>bis</sup>) \* le local de dépôt matériel AC&M (36m²);
+
+a<sup>bis</sup>) \* le local de dépôt matériel AC&M (36m²);
+
 - b) \* le local des machines (imprimante, photocopieuse, bibliothèque des maîtres, plastifieuse, etc.) (36m²);
 - c) \* la bibliothèque (selon les recommandations de la Médiathèque Valais);
 - d) \* la salle des maîtres (36m² ou 72m²);
@@ -285,11 +327,13 @@ arrête[^1]:
 
 <sup>1</sup> Les installations fixes (subventionnées) comprennent:
 
-- a) \* tableau et/ou écran de projection;
+- a) \*…
 - b) \* lavabo (eau chaude dans les classes nécessitant un nettoyage de matériel);
 - c) armoires de rangement;
-- d) \* …
+- d) \*…
 - e) panneaux d'exposition.
+
+<sup>1bis</sup> Le règlement concernant la prise en charge des frais pour les ressources pédagogiques relatives à la scolarité obligatoire définit en particulier les outils numériques subventionnés. \*
 
 <sup>2</sup> Le mobilier (non subventionné) comprend:
 
@@ -336,7 +380,7 @@ arrête[^1]:
 - a) sol élastique non glissant;
 - b) parois lisses, sans embrasures ni parties saillantes;
 - c) \* éclairage naturel suffisant.
-- d) \* …
+- d) \*…
 
 ###### Art. 33 Equipement des salles
 
@@ -385,7 +429,7 @@ arrête[^1]:
 
 \*
 
-- a) requête auprès du département avec justification des besoins et présentation du programme des travaux;
+- a) \* requête auprès du département avec justification des besoins et présentation du programme des travaux, à l'exception des projets s'étalant sur plusieurs années et dont le montant de la subvention dépasse 200'0000 francs, qui font l'objet d'une décision de principe du Conseil d'Etat;
 - b) décision de principe du département;
 - c) \* élaboration du projet et du coût définitif sur la base des propositions d'adjudication;
 - d) présentation du dossier en deux exemplaires au département;
@@ -401,36 +445,38 @@ arrête[^1]:
 <sup>1</sup> Les cas dont le devis total représente une dépense supérieure à 1'000'000 francs font l'objet de la procédure administrative décrite ci-après: \*
 
 - a) \* requête: l'administration ou l'organe qui en tient lieu présente au département une requête avec justification du projet: nécessité, rationalité et exposé des motifs, accompagnée des pièces suivantes en deux exemplaires (toute requête ne répondant pas à ces exigences est retournée pour être complétée):
-  -  des propositions quant au choix de l'emplacement (uniquement pour les nouvelles constructions et les transformations importantes),
-  -  le plan de situation (uniquement pour les nouvelles constructions et les transformations importantes),
-  -  le programme des locaux,
-  -  pour les rénovations, l'indication de la date de construction ou de la dernière rénovation importante du bâtiment.
+  - 1. \* des propositions quant au choix de l'emplacement (uniquement pour les nouvelles constructions et les transformations importantes),
+  - 2. le plan de situation (uniquement pour les nouvelles constructions et les transformations importantes),
+  - 3. le programme des locaux,
+  - 4. \* pour les rénovations, l'indication de la date de construction ou de la dernière rénovation importante du bâtiment.
 - b) \* examen préalable et approbation du programme: le département procède à un examen préalable et approuve le choix de l'emplacement et le programme de construction;
 - c) \* attribution du mandat d'architecte et des mandats d'étude: (les concours doivent être organisés selon le règlement SIA 142, règlement des concours d'architecture et d'ingénierie, et les commandes d'avant-projets selon l'annexe relative aux mandats d'études parallèles du règlement SIA 143) l'attribution des mandats se fait sur la base des dispositions sur les marchés publics en vigueur. En principe:
-  -  pour les montants d'honoraires inférieurs à 150'000 francs, l'attribution se fera sur la base de la procédure de gré à gré (mandat direct),
-  -  pour les montants d'honoraires compris entre 150'000 et 250'000 francs, l'attribution se fera sur la base de la procédure sur invitation (concours d'architecture en procédure sur invitation),
-  -  pour les montants d'honoraires de plus de 250'000 francs, l'attribution se fera sur la base des procédures ouverte ou sélective (concours d'architecture SIA 142);
+  - 1. \* pour les montants d'honoraires inférieurs à 150'000 francs, l'attribution se fera sur la base de la procédure de gré à gré (mandat direct),
+  - 2. \* pour les montants d'honoraires compris entre 150'000 et 250'000 francs, l'attribution se fera sur la base de la procédure sur invitation (concours d'architecture en procédure sur invitation),
+  - 3. \* pour les montants d'honoraires de plus de 250'000 francs, l'attribution se fera sur la base des procédures ouverte ou sélective (concours d'architecture SIA 142);
 - d) \* avant-projet et estimation sommaire des coûts de construction (SIA 102/4.31 version 2003): le maître d'oeuvre adresse au département l'avant-projet et l'estimation sommaire du coût de construction selon le détail suivant:
-  -  un plan de situation, échelle 1:500 avec implantation de l'ouvrage projeté,
-  -  un jeu de plans, façades et coupes, échelle 1:200, comprenant:
-  -  la désignation des surfaces et locaux,
-  -  le dessin de l'ameublement,
-  -  le profil du terrain,
-  -  l'estimation sommaire du coût de construction (CFC à 2 chiffres);
+  - 1. \* un plan de situation, échelle 1:500 avec implantation de l'ouvrage projeté,
+  - 2. un jeu de plans, façades et coupes, échelle 1:200, comprenant:
+  - 2.1. la désignation des surfaces et locaux,
+  - 2.2. \* le dessin de l'ameublement,
+
+2.3 le profil du terrain,
+
+- 3. \* l'estimation sommaire du coût de construction (CFC à 2 chiffres);
 - e) \* approbation de l'avant-projet et de l'estimation sommaire du coût de construction: le département se prononce sur l'avant-projet et l'estimation sommaire des coûts de construction et détermine le montant approximatif admis au subventionnement;
 - f) \* projet de l'ouvrage et devis général (SIA 102/4.32 version 2003): le maître d'oeuvre adresse le projet de l'ouvrage et le devis général au département accompagnés des documents suivants en 2 exemplaires (les bâtiments de salles de classes, les salles de gymnastiques et les locaux extra-scolaires (abris publics, locaux communaux, etc.) doivent faire l'objet de devis séparés):
-  -  un plan de situation officiel à l'échelle 1:500 avec implantation de l'ouvrage et distances aux limites,
-  -  les plans - façades et coupes - à l'échelle 1:100 sur lesquels figurent particulièrement les indications suivantes:
-  -  les dimensions principales,
-  -  la désignation et la surface des locaux,
-  -  le dessin de l'ameublement,
-  -  le profil du terrain,
-  -  le devis général, établi selon le code des frais de construction (CFC à 3 chiffres), avec mention de l'indice suisse des prix à la construction, indice partiel "Bâtiment" valeur pour la Suisse entière, y c. TVA sur lequel il est fondé. Pour l'indice voir sous (http://www.bbl.admin.ch). Les bâtiments de salles de classe, les salles de gymnastique et les locaux extrascolaires (abris publics, locaux communaux, etc.) doivent faire l'objet de devis séparés,
-  -  le calcul du cube SIA selon la norme 416, accompagné d’un schéma de calculation contrôlable,
-  -  le calcul du prix au mètre cube selon les frais du CFC 2 + 3,
-  -  le descriptif de la construction et des matériaux prévus,
-  -  le cahier des exigences énergétiques et techniques signé par les mandataires (formulaire à demander au service des bâtiments, monuments et archéologie),
-  -  le plan de financement ainsi que les attestations prouvant que les crédits nécessaires ont été accordés et que leur consolidation est assurée;
+  - 1. \* un plan de situation officiel à l'échelle 1:500 avec implantation de l'ouvrage et distances aux limites,
+  - 2. \* les plans - façades et coupes - à l'échelle 1:100 sur lesquels figurent particulièrement les indications suivantes:
+  - 2.1. \* les dimensions principales,
+  - 2.2. \* la désignation et la surface des locaux,
+  - 2.3. le dessin de l'ameublement,
+  - 2.4. le profil du terrain,
+  - 3. \* le devis général, établi selon le code des frais de construction (CFC à 3 chiffres), avec mention de l'indice suisse des prix à la construction, indice partiel "Bâtiment" valeur pour la Suisse entière, y c. TVA sur lequel il est fondé. Pour l'indice voir sous (http://www.bbl.admin.ch). Les bâtiments de salles de classe, les salles de gymnastique et les locaux extrascolaires (abris publics, locaux communaux, etc.) doivent faire l'objet de devis séparés,
+  - 4. \* le calcul du cube SIA selon la norme 416, accompagné d’un schéma de calculation contrôlable,
+  - 5. \* le calcul du prix au mètre cube selon les frais du CFC 2 + 3,
+  - 6. le descriptif de la construction et des matériaux prévus,
+  - 7. \* le cahier des exigences énergétiques et techniques signé par les mandataires (formulaire à demander au service des bâtiments, monuments et archéologie),
+  - 8. \* le plan de financement ainsi que les attestations prouvant que les crédits nécessaires ont été accordés et que leur consolidation est assurée;
 - g) \* décision de subvention: la décision de subvention du Conseil d'Etat ou du Grand Conseil porte sur le projet de l'ouvrage et le devis général;
 - h) \* mise en soumission et adjudication: la mise en soumission de tous les travaux doit se faire selon les dispositions sur les marchés publics en vigueur;
 - i) \* exécution des travaux: en aucun cas, le chantier ne doit être ouvert avant l'approbation du projet de l'ouvrage, l'octroi de la subvention par le département, respectivement par le Conseil d'Etat et par le Grand Conseil;
@@ -455,7 +501,7 @@ arrête[^1]:
 
 ###### Art. 41 Approbation du décompte final
 
-<sup>1</sup> Le décompte final de la subvention est arrêté par le Conseil d'Etat ou le département après contrôle et reconnaissance des travaux par le Service en charge des bâtiments (ci-après: SBMA). \*
+<sup>1</sup> Le décompte final de la subvention est arrêté par le Conseil d'Etat ou le département après contrôle et reconnaissance des travaux par le service en charge de l'immobilier (ci-après: SIP). \*
 
 <sup>2</sup> Conformément à l'article 11 alinéa 3 de l'ordonnance sur les subventions du 14 février 1996, les variations de "l'indice suisse des prix à la construction" sont prises en considérationet de la manière suivante: \*
 
@@ -486,7 +532,7 @@ arrête[^1]:
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Les dépenses de rénovation sont admises au subventionnement. Le montant est calculé sur la base du forfait admis pour une construction neuve moins une réduction prorata temporis sur 40 ans. \*
+<sup>2bis</sup> Les dépenses de rénovation sont admises au subventionnement. Le montant est calculé sur la base du forfait admis pour une construction neuve moins une réduction prorata temporis sur 40 ans. \*
 
 <sup>3</sup> Sont également admises au subventionnement les dépenses de location selon les dispositions de l'article 46 du présent règlement. \*
 
@@ -505,7 +551,8 @@ arrête[^1]:
 - g) intérêts intercalaires (CFC 5);
 - h) \* frais administratifs: première pierre, bouquet, inauguration, assurances, taxes, à l'exception des frais de concours (CFC 5);
 - i) \* mobilier, selon dispositions de l'article 26 alinéa 2 du présent règlement (CFC 9);
-- j) \* …
+- j) \*…
+- k) \* éléments soumis au règlement concernant la prise en charge des frais pour les ressources pédagogiques relatives à la scolarité obligatoire.
 
 ###### Art. 45 Suppression ou diminution de la subvention
 
@@ -527,7 +574,7 @@ arrête[^1]:
 
 <sup>1</sup> Les dépenses faisant l'objet des articles 43 et 46 du présent règlement sont subventionnées à raison de 30 pour cent. \*
 
-###### Art. 48 \* …
+###### Art. 48 \*…
 
 ## 4.3 Mode de subventionnement \*
 
@@ -539,17 +586,17 @@ arrête[^1]:
 
 <sup>3</sup> L'unité comprend la surface de la salle d'enseignement de 72 mètres carrés et les surfaces annexes qui s'y réfèrent (circulation, vestiaires, sanitaires, etc.) d'environ 36 mètres carrés, soit au total 108 mètres carrés. \*
 
-<sup>3<sup>bis</sup></sup> Le montant forfaitaire à l'unité se monte à 400'000 francs, valeur au 1<sup>er</sup> avril 2018 pour les CFC 2 et 3. Ce montant est indexé deux fois par année suivant l'indice suisse des coûts à la construction. \*
+<sup>3bis</sup> Le montant forfaitaire à l'unité se monte à 400'000 francs, valeur au 1<sup>er</sup> avril 2018 pour les CFC 2 et 3. Ce montant est indexé deux fois par année suivant l'indice suisse des coûts à la construction. \*
 
 <sup>4</sup> Pour les locaux dont la surface est inférieure à 72 mètres carrés le montant forfaitaire à l'unité est réduit proportionnellement. \*
 
 <sup>5</sup> … \*
 
-<sup>6</sup> Le SBMA contrôle périodiquement (au moins tous les cinq ans, la première fois en 2010) la concordance du montant forfaitaire à l'unité avec le coût réel de construction en se basant sur les décomptes finaux de bâtiments récents. En cas de modification, sur proposition du département, le Conseil d'Etat décide des ajustements à apporter. \*
+<sup>6</sup> Le SIP contrôle périodiquement (au moins tous les 5 ans, la première fois en 2010) la concordance du montant forfaitaire à l'unité avec le coût réel de construction en se basant sur les décomptes finaux de bâtiments récents. En cas de modification, sur proposition du département, le Conseil d'Etat décide des ajustements à apporter. \*
 
 ###### Art. 50 Transformations et réfections
 
-<sup>1</sup> Les cas de transformation, de réfection ou de rénovation sont analysés par le SBMA sur la base de la durée de vie des éléments de construction selon le système en vigueur pour les bâtiments de l'Etat. Le montant maximal admis au subventionnement ne peut dépasser celui d'une construction neuve. \*
+<sup>1</sup> Les cas de transformation, de réfection ou de rénovation sont analysés par le SIP sur la base de la durée de vie des éléments de construction selon le système en vigueur pour les bâtiments de l'Etat. Le montant maximal admis au subventionnement ne peut dépasser celui d'une construction neuve. \*
 
 ###### Art. 51 Salles de gymnastiques et scène
 
@@ -576,28 +623,30 @@ arrête[^1]:
 - c) CFC 2 bâtiment: le subventionnement se base sur le coût de construction "d'une unité de 72m²";
 - d) CFC 3 équipement d'exploitation: compris dans le montant forfaitaire;
 - e) CFC 4 aménagements extérieurs: ils sont subventionnés de la manière suivante:
-  -  surface aménagée
-  -  surface en revêtement dur
-  -  surface en revêtement sportif synthétique
-  -  la surface maximale admise ne dépassera pas la surface de terrain recommandée selon article 4 alinéa 4 moins la surface d'emprise au sol des bâtiments;
+  - 1. \* surface aménagée Fr. 70/m²
+  - 2. \* surface en revêtement dur Fr. 100/m²
+  - 3. \* surface en revêtement sportif synthétique Fr. 250/m²
+  - 4. \* la surface maximale admise ne dépassera pas la surface de terrain recommandée selon article 4 alinéa 4 moins la surface d'emprise au sol des bâtiments;
 - f) CFC 5 frais secondaires: seuls les frais de concours ou de commande d'avant-projets sont subventionnés;
 - g) CFC 9 ameublement et décoration: ils sont subventionnés sur la base des montants forfaitaires suivants, par unité de 72 mètres carrés admise:
-  -  salle de classe normale
-  -  bibliothèque
-  -  salle d'informatique
-  -  atelier bois
-  -  atelier métal
-  -  travaux manuels / ACM/ACT
-  -  économie familiale
-  -  cuisine et salle à manger
-  -  sciences naturelles
-  -  dessin
-  -  chant et musique
-  -  salle des maîtres
-  -  salle de gymnastique
-  -  appui ou soutien
-  -  scène
-  -  décoration et oeuvre d'art
+  - 1. salle de classe normale Fr. 12'000
+  - 2. bibliothèque Fr. 50'000
+  - 3. salle d'informatique Fr. 12'000
+  - 4. atelier bois Fr. 25'000
+  - 5. atelier métal Fr. 25'000
+  - 6. travaux manuels / ACM/ACT Fr. 18'000
+  - 7. économie familiale Fr. 25'000
+  - 8. cuisine et salle à manger Fr. 37'000
+  - 9. sciences naturelles Fr. 25'000
+  - 10. dessin Fr. 12'000
+  - 11. chant et musique Fr. 12'000
+  - 12. salle des maîtres Fr. 2'000
+
+13 salle de gymnastique Fr. 12'000
+
+- 14. appui ou soutien Fr. 12'000
+- 15. scène Fr. 0
+- 16. \* décoration et oeuvre d'art selon article 22 et 43 alinéa 1 lettre d
 
 <sup>2</sup> Ces montants sont revus périodiquement au minimum tous les cinq ans.
 
@@ -639,442 +688,470 @@ arrête[^1]:
 
 <sup>1</sup> Tous les dossiers qui ont fait l'objet d'une décision de principe du département avant l'entrée en vigueur de la modification du 07.10.2020 sont traités sur la base des normes et directives en vigueur au 31 août 2020. \*
 
-RCV BO/Abl. 16/2005
+Tableau des modifications par date de décision
 
-# Tableau des modifications par date de décision
+| Adoption |  | Entrée en vigueur |  | Elément |  | Modification |  | Source publication |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 23.03.2005 |  | 01.03.2005 |  | Acte législatif |  | première version |  | BO/Abl. 16/2005 |  |
+| 15.02.2006 |  | 01.01.2006 |  | Art. 43 al. 4 |  | modifié |  | BO/Abl. 8/2006 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 1 al. 1 |  | modifié |  | BO/Abl. 1/2012 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 6 al. 1 |  | modifié |  | BO/Abl. 1/2012 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 43 al. 1 |  | modifié |  | BO/Abl. 1/2012 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 43 al. 2 |  | modifié |  | BO/Abl. 1/2012 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 46 al. 1 |  | modifié |  | BO/Abl. 1/2012 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 46 al. 2 |  | modifié |  | BO/Abl. 1/2012 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 47 al. 1 |  | modifié |  | BO/Abl. 1/2012 |  |
+| 21.12.2011 |  | 01.01.2012 |  | Art. 48 |  | abrogé |  | BO/Abl. 1/2012 |  |
+| 16.03.2016 |  | 01.08.2015 |  | Art. 11 al. 1 |  | modifié |  | BO/Abl. 13/2016, 8/2015 |  |
+| 16.03.2016 |  | 01.08.2015 |  | Art. 24 al. 2 |  | modifié |  | BO/Abl. 13/2016, 8/2015 |  |
+| 25.04.2018 |  | 04.05.2018 |  | Art. 37 al. 1, e) |  | modifié |  | BO/Abl. 18/2018 |  |
+| 25.04.2018 |  | 04.05.2018 |  | Titre T1 |  | introduit |  | BO/Abl. 18/2018 |  |
+| 25.04.2018 |  | 04.05.2018 |  | Art. T1-1 |  | introduit |  | BO/Abl. 18/2018 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre de l'acte législatif |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Préambule |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 1 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 2 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 3 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 3 al. 1, d) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 3 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 2, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 2, c<sup>bis</sup>) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 2, d) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 2, e) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 3, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 4 al. 4 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 5 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 5 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 5 al. 2 |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 5 al. 3 |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 6 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 6 al. 1, d) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 6 al. 1, e) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 7 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 7 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 7 al. 1, a) |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 7 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre 1.3 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 8 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 9 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 9 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 9 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 9 al. 1, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 9 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 10 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 10 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 10 al. 1, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 10 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 10 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 11 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 11 al. 1, d) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 12 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 12 al. 2 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 12 al. 3 |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 12 al. 4 |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 12<sup>bis</sup> |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 13 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 13 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 13 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 13 al. 1, d) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 13 al. 1, e) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 14 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 14 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 14 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 15 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 16 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 17 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 17 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 17 al. 1, a) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 17 al. 1, b) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 17 al. 1, c) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 17 al. 1, d) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 18 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 19 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 21 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 23 al. 2 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 23 al. 3 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre 2.2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 24 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, a<sup>bis</sup>) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, d) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, e) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, f) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 2, g) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, e) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, f) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, i) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, j) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, k) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, l) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, m) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, n) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, o) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 3, p) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 25 al. 4 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 26 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 26 al. 1, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 26 al. 1, d) |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 27 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 27 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 27 al. 2 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 29 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 32 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 32 al. 1, d) |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 34 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 34 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre 2.4a |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 34a |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 36 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 36 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 37 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 37 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 37 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 37 al. 1, e) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 37 al. 1, h) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, a), 1. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, a), 4. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, c), 1. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, c), 2. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, c), 3. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, d) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, d), 1. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, d), 2.2. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, d), 3. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, e) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 1. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 2. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 2.1. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 2.2. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 3. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 4. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 5. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 7. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, f), 8. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, g) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, h) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, i) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 38 al. 1, j) |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 39 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 40 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 40 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 40 al. 1, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 40 al. 1, c) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 40 al. 1, d) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 40 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 41 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 41 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 41 al. 2, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 41 al. 2, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 42 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 42 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre 4 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 1, f) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 1, g) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 2 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 2<sup>bis</sup> |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 3 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 43 al. 4 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1, a) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1, b) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1, e) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1, f) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1, h) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1, i) |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 44 al. 1, j) |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 46 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 46 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 46 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 46 al. 3 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre 4.2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 47 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 47 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre 4.3 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 49 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 49 al. 3 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 49 al. 3<sup>bis</sup> |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 49 al. 4 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 49 al. 5 |  | abrogé |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 49 al. 6 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 50 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 52 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 53 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 54 al. 1, e), 1. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 54 al. 1, e), 2. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 54 al. 1, e), 3. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 54 al. 1, e), 4. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 54 al. 1, g), 16. |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 55 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 55 al. 2 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 56 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. 57 al. 1 |  | modifié |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Titre T2 |  | introduit |  | RO/AGS 2020-076 |  |
+| 07.10.2020 |  | 01.09.2020 |  | Art. T2-1 |  | introduit |  | RO/AGS 2020-076 |  |
+| 29.09.2021 |  | 01.09.2020 |  | Art. T2-1 al. 1 |  | modifié |  | RO/AGS 2021-125 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Titre de l'acte législatif |  | modifié |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Titre 2.1a |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 23a |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 23b |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 23c |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 23d |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 23e |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 26 al. 1, a) |  | abrogé |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 26 al. 1<sup>bis</sup> |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 37 al. 1, a) |  | modifié |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 41 al. 1 |  | modifié |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 44 al. 1, i) |  | modifié |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 44 al. 1, k) |  | introduit |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 49 al. 6 |  | modifié |  | RO/AGS 2024-142 |  |
+| 18.12.2024 |  | 01.08.2024 |  | Art. 50 al. 1 |  | modifié |  | RO/AGS 2024-142 |  |
 
-| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
-|---|---|---|---|---|
-| 23.03.2005 | 01.03.2005 | Acte législatif | première version | BO/Abl. 16/2005 |
-| 15.02.2006 | 01.01.2006 | Art. 43 al. 4 | modifié | BO/Abl. 8/2006 |
-| 21.12.2011 | 01.01.2012 | Art. 1 al. 1 | modifié | BO/Abl. 1/2012 |
-| 21.12.2011 | 01.01.2012 | Art. 6 al. 1 | modifié | BO/Abl. 1/2012 |
-| 21.12.2011 | 01.01.2012 | Art. 43 al. 1 | modifié | BO/Abl. 1/2012 |
-| 21.12.2011 | 01.01.2012 | Art. 43 al. 2 | modifié | BO/Abl. 1/2012 |
-| 21.12.2011 | 01.01.2012 | Art. 46 al. 1 | modifié | BO/Abl. 1/2012 |
-| 21.12.2011 | 01.01.2012 | Art. 46 al. 2 | modifié | BO/Abl. 1/2012 |
-| 21.12.2011 | 01.01.2012 | Art. 47 al. 1 | modifié | BO/Abl. 1/2012 |
-| 21.12.2011 | 01.01.2012 | Art. 48 | abrogé | BO/Abl. 1/2012 |
-| 16.03.2016 | 01.08.2015 | Art. 11 al. 1 | modifié | BO/Abl. 13/2016, 8/2015 |
-| 16.03.2016 | 01.08.2015 | Art. 24 al. 2 | modifié | BO/Abl. 13/2016, 8/2015 |
-| 25.04.2018 | 04.05.2018 | Art. 37 al. 1, e) | modifié | BO/Abl. 18/2018 |
-| 25.04.2018 | 04.05.2018 | Titre T1 | introduit | BO/Abl. 18/2018 |
-| 25.04.2018 | 04.05.2018 | Art. T1-1 | introduit | BO/Abl. 18/2018 |
-| 07.10.2020 | 01.09.2020 | Titre de l'acte législatif | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Préambule | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 1 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 2 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 3 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 3 al. 1, d) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 3 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 2, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 2, c<sup>bis</sup>) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 2, d) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 2, e) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 3, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 4 al. 4 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 5 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 5 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 5 al. 2 | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 5 al. 3 | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 6 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 6 al. 1, d) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 6 al. 1, e) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 7 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 7 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 7 al. 1, a) | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 7 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Titre 1.3 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 8 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 9 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 9 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 9 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 9 al. 1, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 9 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 10 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 10 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 10 al. 1, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 10 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 10 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 11 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 11 al. 1, d) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 12 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 12 al. 2 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 12 al. 3 | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 12 al. 4 | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 12<sup>bis</sup> | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 13 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 13 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 13 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 13 al. 1, d) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 13 al. 1, e) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 14 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 14 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 14 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 15 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 16 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 17 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 17 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 17 al. 1, a) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 17 al. 1, b) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 17 al. 1, c) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 17 al. 1, d) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 18 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 19 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 21 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 23 al. 2 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 23 al. 3 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Titre 2.2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 24 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, a<sup>bis</sup>) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, d) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, e) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, f) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 2, g) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, e) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, f) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, i) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, j) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, k) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, l) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, m) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, n) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, o) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 3, p) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 25 al. 4 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 26 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 26 al. 1, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 26 al. 1, d) | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 27 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 27 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 27 al. 2 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 29 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 32 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 32 al. 1, d) | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 34 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 34 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Titre 2.4a | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 34a | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 36 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 36 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 37 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 37 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 37 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 37 al. 1, e) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 37 al. 1, h) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, a), 1. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, a), 4. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, c), 1. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, c), 2. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, c), 3. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, d) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, d), 1. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, d), 2.2. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, d), 3. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, e) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 1. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 2. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 2.1. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 2.2. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 3. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 4. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 5. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 7. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, f), 8. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, g) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, h) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, i) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 38 al. 1, j) | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 39 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 40 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 40 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 40 al. 1, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 40 al. 1, c) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 40 al. 1, d) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 40 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 41 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 41 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 41 al. 2, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 41 al. 2, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 42 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 42 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Titre 4 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 1, f) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 1, g) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 2 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 2<sup>bis</sup> | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 3 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 43 al. 4 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1, a) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1, b) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1, e) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1, f) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1, h) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1, i) | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 44 al. 1, j) | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 46 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 46 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 46 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 46 al. 3 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Titre 4.2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 47 | titre modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 47 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Titre 4.3 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 49 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 49 al. 3 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 49 al. 3<sup>bis</sup> | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 49 al. 4 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 49 al. 5 | abrogé | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 49 al. 6 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 50 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 52 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 53 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 54 al. 1, e), 1. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 54 al. 1, e), 2. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 54 al. 1, e), 3. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 54 al. 1, e), 4. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 54 al. 1, g), 16. | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 55 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 55 al. 2 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 56 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. 57 al. 1 | modifié | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Titre T2 | introduit | RO/AGS 2020-076 |
-| 07.10.2020 | 01.09.2020 | Art. T2-1 | introduit | RO/AGS 2020-076 |
-| 29.09.2021 | 01.09.2020 | Art. T2-1 al. 1 | modifié | RO/AGS 2021-125 |
+Tableau des modifications par disposition
 
-# Tableau des modifications par disposition
-
-| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
-|---|---|---|---|---|
-| Acte législatif | 23.03.2005 | 01.03.2005 | première version | BO/Abl. 16/2005 |
-| Titre de l'acte législatif | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Préambule | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 1 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
-| Art. 1 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 2 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 3 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 3 al. 1, d) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 3 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 4 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 4 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 4 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 4 al. 2, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 4 al. 2, c<sup>bis</sup>) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 4 al. 2, d) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 4 al. 2, e) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 4 al. 3, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 4 al. 4 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 5 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 5 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 5 al. 2 | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 5 al. 3 | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 6 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
-| Art. 6 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 6 al. 1, d) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 6 al. 1, e) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 7 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 7 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 7 al. 1, a) | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 7 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Titre 1.3 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 8 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 9 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 9 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 9 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 9 al. 1, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 9 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 10 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 10 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 10 al. 1, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 10 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 10 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 11 al. 1 | 16.03.2016 | 01.08.2015 | modifié | BO/Abl. 13/2016, 8/2015 |
-| Art. 11 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 11 al. 1, d) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 12 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 12 al. 2 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 12 al. 3 | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 12 al. 4 | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 12<sup>bis</sup> | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 13 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 13 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 13 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 13 al. 1, d) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 13 al. 1, e) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 14 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 14 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 14 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 15 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 16 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 17 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 17 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 17 al. 1, a) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 17 al. 1, b) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 17 al. 1, c) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 17 al. 1, d) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 18 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 19 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 21 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 23 al. 2 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 23 al. 3 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Titre 2.2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 24 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 24 al. 2 | 16.03.2016 | 01.08.2015 | modifié | BO/Abl. 13/2016, 8/2015 |
-| Art. 25 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 25 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 2, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 2, a<sup>bis</sup>) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 25 al. 2, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 2, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 2, d) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 2, e) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 2, f) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 2, g) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 25 al. 3, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, e) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, f) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, i) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, j) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, k) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, l) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, m) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, n) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 25 al. 3, o) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 25 al. 3, p) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 25 al. 4 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 26 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 26 al. 1, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 26 al. 1, d) | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 27 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 27 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 27 al. 2 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 29 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 32 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 32 al. 1, d) | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 34 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 34 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Titre 2.4a | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 34a | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 36 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 36 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 37 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 37 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 37 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 37 al. 1, e) | 25.04.2018 | 04.05.2018 | modifié | BO/Abl. 18/2018 |
-| Art. 37 al. 1, e) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 37 al. 1, h) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, a), 1. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, a), 4. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, c), 1. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, c), 2. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, c), 3. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, d) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, d), 1. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, d), 2.2. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, d), 3. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, e) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 1. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 2. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 2.1. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 2.2. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 3. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 4. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 5. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 7. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, f), 8. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, g) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, h) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, i) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 38 al. 1, j) | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 39 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 40 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 40 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 40 al. 1, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 40 al. 1, c) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 40 al. 1, d) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 40 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 41 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 41 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 41 al. 2, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 41 al. 2, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 42 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 42 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Titre 4 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 43 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
-| Art. 43 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 43 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 43 al. 1, f) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 43 al. 1, g) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 43 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
-| Art. 43 al. 2 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 43 al. 2<sup>bis</sup> | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 43 al. 3 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 43 al. 4 | 15.02.2006 | 01.01.2006 | modifié | BO/Abl. 8/2006 |
-| Art. 43 al. 4 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1, a) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1, b) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1, e) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1, f) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1, h) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1, i) | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 44 al. 1, j) | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 46 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 46 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
-| Art. 46 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 46 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
-| Art. 46 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 46 al. 3 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Titre 4.2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 47 | 07.10.2020 | 01.09.2020 | titre modifié | RO/AGS 2020-076 |
-| Art. 47 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
-| Art. 47 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 48 | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 1/2012 |
-| Titre 4.3 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 49 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 49 al. 3 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 49 al. 3<sup>bis</sup> | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. 49 al. 4 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 49 al. 5 | 07.10.2020 | 01.09.2020 | abrogé | RO/AGS 2020-076 |
-| Art. 49 al. 6 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 50 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 52 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 53 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 54 al. 1, e), 1. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 54 al. 1, e), 2. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 54 al. 1, e), 3. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 54 al. 1, e), 4. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 54 al. 1, g), 16. | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 55 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 55 al. 2 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 56 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Art. 57 al. 1 | 07.10.2020 | 01.09.2020 | modifié | RO/AGS 2020-076 |
-| Titre T1 | 25.04.2018 | 04.05.2018 | introduit | BO/Abl. 18/2018 |
-| Art. T1-1 | 25.04.2018 | 04.05.2018 | introduit | BO/Abl. 18/2018 |
-| Titre T2 | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. T2-1 | 07.10.2020 | 01.09.2020 | introduit | RO/AGS 2020-076 |
-| Art. T2-1 al. 1 | 29.09.2021 | 01.09.2020 | modifié | RO/AGS 2021-125 |
+| Elément |  | Adoption |  | Entrée en vigueur |  | Modification |  | Source publication |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Acte législatif |  | 23.03.2005 |  | 01.03.2005 |  | première version |  | BO/Abl. 16/2005 |  |
+| Titre de l'acte législatif |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Titre de l'acte législatif |  | 18.12.2024 |  | 01.08.2024 |  | modifié |  | RO/AGS 2024-142 |  |
+| Préambule |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 1 al. 1 |  | 21.12.2011 |  | 01.01.2012 |  | modifié |  | BO/Abl. 1/2012 |  |
+| Art. 1 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 2 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 3 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 3 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 3 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 2, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 2, c<sup>bis</sup>) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 2, d) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 2, e) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 3, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 4 al. 4 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 5 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 5 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 5 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 5 al. 3 |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 6 al. 1 |  | 21.12.2011 |  | 01.01.2012 |  | modifié |  | BO/Abl. 1/2012 |  |
+| Art. 6 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 6 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 6 al. 1, e) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 7 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 7 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 7 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 7 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Titre 1.3 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 8 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 9 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 9 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 9 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 9 al. 1, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 9 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 10 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 10 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 10 al. 1, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 10 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 10 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 11 al. 1 |  | 16.03.2016 |  | 01.08.2015 |  | modifié |  | BO/Abl. 13/2016, 8/2015 |  |
+| Art. 11 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 11 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 12 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 12 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 12 al. 3 |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 12 al. 4 |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 12<sup>bis</sup> |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 13 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 13 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 13 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 13 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 13 al. 1, e) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 14 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 14 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 14 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 15 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 16 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 17 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 17 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 17 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 17 al. 1, b) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 17 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 17 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 18 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 19 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 21 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 23 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 23 al. 3 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Titre 2.1a |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Art. 23a |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Art. 23b |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Art. 23c |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Art. 23d |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Art. 23e |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Titre 2.2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 24 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 24 al. 2 |  | 16.03.2016 |  | 01.08.2015 |  | modifié |  | BO/Abl. 13/2016, 8/2015 |  |
+| Art. 25 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, a<sup>bis</sup>) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, d) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, e) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, f) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 2, g) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, e) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, f) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, i) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, j) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, k) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, l) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, m) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, n) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, o) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 3, p) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 25 al. 4 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 26 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 26 al. 1, a) |  | 18.12.2024 |  | 01.08.2024 |  | abrogé |  | RO/AGS 2024-142 |  |
+| Art. 26 al. 1, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 26 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 26 al. 1<sup>bis</sup> |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Art. 27 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 27 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 27 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 29 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 32 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 32 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 34 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 34 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Titre 2.4a |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 34a |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 36 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 36 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 37 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 37 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 37 al. 1, a) |  | 18.12.2024 |  | 01.08.2024 |  | modifié |  | RO/AGS 2024-142 |  |
+| Art. 37 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 37 al. 1, e) |  | 25.04.2018 |  | 04.05.2018 |  | modifié |  | BO/Abl. 18/2018 |  |
+| Art. 37 al. 1, e) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 37 al. 1, h) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, a), 1. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, a), 4. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, c), 1. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, c), 2. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, c), 3. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, d), 1. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, d), 2.2. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, d), 3. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, e) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 1. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 2. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 2.1. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 2.2. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 3. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 4. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 5. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 7. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, f), 8. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, g) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, h) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, i) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 38 al. 1, j) |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 39 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 40 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 40 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 40 al. 1, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 40 al. 1, c) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 40 al. 1, d) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 40 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 41 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 41 al. 1 |  | 18.12.2024 |  | 01.08.2024 |  | modifié |  | RO/AGS 2024-142 |  |
+| Art. 41 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 41 al. 2, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 41 al. 2, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 42 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 42 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Titre 4 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 1 |  | 21.12.2011 |  | 01.01.2012 |  | modifié |  | BO/Abl. 1/2012 |  |
+| Art. 43 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 1, f) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 1, g) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 2 |  | 21.12.2011 |  | 01.01.2012 |  | modifié |  | BO/Abl. 1/2012 |  |
+| Art. 43 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 2<sup>bis</sup> |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 3 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 43 al. 4 |  | 15.02.2006 |  | 01.01.2006 |  | modifié |  | BO/Abl. 8/2006 |  |
+| Art. 43 al. 4 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, a) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, b) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, e) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, f) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, h) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, i) |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, i) |  | 18.12.2024 |  | 01.08.2024 |  | modifié |  | RO/AGS 2024-142 |  |
+| Art. 44 al. 1, j) |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 44 al. 1, k) |  | 18.12.2024 |  | 01.08.2024 |  | introduit |  | RO/AGS 2024-142 |  |
+| Art. 46 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 46 al. 1 |  | 21.12.2011 |  | 01.01.2012 |  | modifié |  | BO/Abl. 1/2012 |  |
+| Art. 46 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 46 al. 2 |  | 21.12.2011 |  | 01.01.2012 |  | modifié |  | BO/Abl. 1/2012 |  |
+| Art. 46 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 46 al. 3 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Titre 4.2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 47 |  | 07.10.2020 |  | 01.09.2020 |  | titre modifié |  | RO/AGS 2020-076 |  |
+| Art. 47 al. 1 |  | 21.12.2011 |  | 01.01.2012 |  | modifié |  | BO/Abl. 1/2012 |  |
+| Art. 47 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 48 |  | 21.12.2011 |  | 01.01.2012 |  | abrogé |  | BO/Abl. 1/2012 |  |
+| Titre 4.3 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 49 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 49 al. 3 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 49 al. 3<sup>bis</sup> |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. 49 al. 4 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 49 al. 5 |  | 07.10.2020 |  | 01.09.2020 |  | abrogé |  | RO/AGS 2020-076 |  |
+| Art. 49 al. 6 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 49 al. 6 |  | 18.12.2024 |  | 01.08.2024 |  | modifié |  | RO/AGS 2024-142 |  |
+| Art. 50 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 50 al. 1 |  | 18.12.2024 |  | 01.08.2024 |  | modifié |  | RO/AGS 2024-142 |  |
+| Art. 52 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 53 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 54 al. 1, e), 1. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 54 al. 1, e), 2. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 54 al. 1, e), 3. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 54 al. 1, e), 4. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 54 al. 1, g), 16. |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 55 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 55 al. 2 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 56 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Art. 57 al. 1 |  | 07.10.2020 |  | 01.09.2020 |  | modifié |  | RO/AGS 2020-076 |  |
+| Titre T1 |  | 25.04.2018 |  | 04.05.2018 |  | introduit |  | BO/Abl. 18/2018 |  |
+| Art. T1-1 |  | 25.04.2018 |  | 04.05.2018 |  | introduit |  | BO/Abl. 18/2018 |  |
+| Titre T2 |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. T2-1 |  | 07.10.2020 |  | 01.09.2020 |  | introduit |  | RO/AGS 2020-076 |  |
+| Art. T2-1 al. 1 |  | 29.09.2021 |  | 01.09.2020 |  | modifié |  | RO/AGS 2021-125 |  |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
