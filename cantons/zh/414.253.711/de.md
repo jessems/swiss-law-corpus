@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229764/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ Bachelorstudiengänge School of Engineering – ZHAW
 
 414.253.711
 
-Studienordnung 
+Studienordnung
 für die Bachelorstudiengänge des Departements
-Technik und Informatik (School of Engineering) 
+Technik und Informatik (School of Engineering)
 an der Zürcher Hochschule für Angewandte
 Wissenschaften
 (vom 25. März 2010)1
@@ -40,12 +40,12 @@ g.18 Medizininformatik
 h.13 Systemtechnik mit Vertiefung in
 – Robotik und Mechatronik
 – Medizintechnik
-i.9 Verkehrssysteme
+i.22 Mobility Science,
 j.11 Wirtschaftsingenieurwesen mit Vertiefung in
 – Wirtschaftsmathematik
 – Industrial Engineering
 – Data & Service Engineering
-1. 4. 23 - 120
+1. 7. 24 - 125
 
 1
 
@@ -65,14 +65,13 @@ als Teilzeitstudium geführt werden. Ein Wechsel vom Teilzeit- zum Vollzeitstudi
 an die Studiengangleitung möglich.
 
 Anrechnung
-von ECTS-
-Credits
+von ECTSCredits
 
 § 4. 1 An der ZHAW oder andernorts erworbene ECTS-Credits
 werden in der Regel während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
 2 Die Studiengangleitung entscheidet über Ausnahmen.
 
-Endgültige 
+Endgültige
 Abweisung an
 einer anderen
 Hochschule
@@ -107,7 +106,7 @@ Bachelorstudiengänge School of Engineering – ZHAW
 414.253.711
 
 D. Hauptstudium
-§ 8.11 Module des Hauptstudiums dürfen erst dann belegt werden, Besuch von 
+§ 8.11 Module des Hauptstudiums dürfen erst dann belegt werden, Besuch von
 wenn das Assessment bestanden ist. Ausgenommen sind die Module aus Modulen des
 der Modulkategorie «Kontextmodule» sowie für Teilzeitstudierende Hauptstudiums
 die im Anhang aufgeführten Module.
@@ -125,10 +124,10 @@ oder dem prüfenden Dozierenden zu.
 § 12. Mit der Bachelorarbeit kann frühestens nach erfolgreich Bachelorarbeit
 abgeschlossener Projektarbeit gemäss Anhang sowie Erreichen von
 mindestens 130 ECTS-Credits begonnen werden.
-Rundung 
-von Kursnoten
-
 § 13. Die Kursnoten werden auf halbe Noten gerundet.
+
+Rundung
+von Kursnoten
 
 F. Studienabschluss und Bachelordiplom
 § 14. Das Bachelorstudium ist bestanden, wenn
@@ -139,7 +138,7 @@ erworben wurden und
 c. mindestens 60 ECTS-Credits im Hauptstudium an der School of
 Engineering, im gewählten Studiengang, erreicht wurden.
 
-1. 4. 23 - 120
+1. 7. 24 - 125
 
 3
 
@@ -175,7 +174,7 @@ f.11 Maschinentechnik,
 g.18 Medizininformatik,
 h.13 Systemtechnik mit Vertiefung in [Robotik und Mechatronik oder
 Medizintechnik],
-i.9 Verkehrssysteme,
+i.22 Mobility Science,
 j.11 Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Data & Service Engineering].
 
 G. Übergangsbestimmungen
@@ -184,7 +183,7 @@ Allgemein
 § 17. Studierende, die ihr Studium vor dem Herbstsemester 2010/
 2011 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-Studierende
+Studierende
 im Assessment
 (Studien- und
 Prüfungsordnung 2006)
@@ -220,7 +219,7 @@ Bachelorstudienhaben, wiederholen das Assessment nach dieser Studienordnung.
 gangs Verkehrs2 Studierende im Teilzeitstudium Verkehrssysteme, die im Herbst- systeme (Stusemester 2009/2010 das Assessment begonnen haben, werden in diese dienordnung für
 den BachelorStudienordnung übergeführt.
 studiengang
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter Verkehrssysteme vom 
+3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter Verkehrssysteme vom
 Leistungen.
 4. Juni 2009)
 
@@ -238,13 +237,13 @@ Leistungen.
 
 H. Schlussbestimmungen
 § 22. Diese Studienordnung tritt nach der Genehmigung durch Genehmigung
-den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und 
+den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und
 und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hoch- Inkrafttreten
 schule Winterthur vom 8. Juni 2006 und die Studienordnung für den
 Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für
 Angewandte Wissenschaften vom 4. Juni 2009.
 
-1. 4. 23 - 120
+1. 7. 24 - 125
 
 5
 
@@ -263,7 +262,7 @@ in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr a
 mit den Vollzeitstudierenden.
 
 J. Übergangsbestimmungen zur Änderung vom 30. Oktober 20148
-Studiengang
+Studiengang
 Aviatik
 
 § 24.8 Studierende im Studiengang Aviatik, die im Herbstsemester 2014/2015 das Hauptstudium begonnen oder bereits einen Teil des
@@ -315,25 +314,33 @@ mit den Vertiefungen gemäss der nach der Änderung vom 22. August
 3 Im Übrigen gilt mit Ausnahme der in den §§ 23–26 festgelegten
 Regelungen zu den Vertiefungstiteln die Studienordnung gemäss Änderung vom 22. August 2019.
 
+1. 7. 24 - 125
+
+7
+
+414.253.711
+
+Bachelorstudiengänge School of Engineering – ZHAW
+
+M. Übergangsbestimmungen zur Änderung vom 11. Mai 202321
+Altrechtlicher
+Studiengang
+Verkehrssysteme
+
+§ 28.21 1 Studierende im Vollzeitstudium im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2024/2025 aufgenommen und bis Ende Frühlingssemester 2027 nicht abgeschlossen haben,
+werden der Regelung gemäss der Änderung vom 11. Mai 2023 unterstellt.
+2 Studierende im Teilzeitstudium im Studiengang Verkehrssysteme,
+die ihr Studium vor dem Herbstsemester 2024/2025 aufgenommen und
+bis Ende Frühlingssemester 2028 nicht abgeschlossen haben, werden
+der Regelung gemäss der Änderung vom 11. Mai 2023 unterstellt.
+
 1
 
 OS 65, 246. Vom Fachhochschulrat genehmigt am 20. April 2010.
 LS 414.252.3.
 3 Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit
 1. September 2012.
-2
-
-1. 4. 23 - 120
-
-7
-
-414.253.711
-
-4
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In
+4 Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In
 Kraft seit 1. September 2013.
 5 Fassung gemäss B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft
 seit 1. September 2013.
@@ -355,7 +362,17 @@ seit 1. Dezember 2019.
 seit 1. Dezember 2019.
 14 Eingefügt durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit
 1. Oktober 2020.
-15 Fassung gemäss B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit
+2
+
+8
+
+Bachelorstudiengänge School of Engineering – ZHAW
+
+414.253.711
+
+15
+
+Fassung gemäss B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit
 1. Oktober 2020.
 16 Aufgehoben durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft
 seit 1. Oktober 2020.
@@ -367,22 +384,26 @@ seit 1. Januar 2023.
 seit 1. Januar 2023.
 20 Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
 seit 1. April 2023.
+21 Eingefügt durch B vom 11. Mai 2023 (OS 78, 308; ABl 2023-06-16). In Kraft
+seit 1. August 2024.
+22 Fassung gemäss B vom 11. Mai 2023 (OS 78, 308; ABl 2023-06-16). In Kraft
+seit 1. August 2024.
+1. 7. 24 - 125
 
-8
-
-Bachelorstudiengänge School of Engineering – ZHAW
+9
 
 414.253.711
 
-Anhang19
-zur Studienordnung für die Bachelorstudiengänge
-des Departements Technik und Informatik
-(School of Engineering) an der Zürcher Hochschule
+Bachelorstudiengänge School of Engineering – ZHAW
+
+Anhang22
+zur Studienordnung für die Bachelorstudiengänge
+des Departements Technik und Informatik
+(School of Engineering) an der Zürcher Hochschule
 für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für die Bachelorstudiengänge des
-Departements Technik und Informatik (School of Engineering) an der
-Zürcher Hochschule für Angewandte Wissenschaften wird weder in die
-Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Der Anhang zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der
+Zürcher Hochschule für Angewandte Wissenschaften wird weder in
+die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Bildung
 Gertrudstrasse 15
@@ -390,6 +411,4 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 23 - 120
-
-9
+10
