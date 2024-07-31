@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "it"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/191813/it"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242176/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla procedura d'ammissione alle scuole medie
 superiori (Ordinanza sull'ammissione)
-del 2 settembre 2008 (stato 1 agosto 2019)
+del 2 settembre 2008 (stato 1 agosto 2024)
 
 emanata dal Governo il 2 settembre 2008
 visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie2)
@@ -22,10 +22,7 @@ visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scu
 Art. 1
 Principio
 1
-Per l'ammissione alla sezione liceale, di scuola media di commercio o di scuola
-specializzata di una scuola media superiore, sia gli allievi grigionesi, sia gli allievi
-provenienti da fuori Cantone devono seguire una procedura d'ammissione secondo le
-disposizioni della presente ordinanza. *
+Per l'ammissione alla sezione liceale, di scuola media di commercio, di scuola media di informatica o di scuola specializzata di una scuola media superiore, sia gli allievi grigionesi, sia gli allievi provenienti da fuori Cantone devono seguire una procedura d'ammissione secondo le disposizioni della presente ordinanza. *
 1bis
 Sono considerati come provenienti da fuori Cantone gli allievi che non soddisfano i presupposti di cui all'articolo 2 capoverso 3 della legge concernente le scuole
 medie superiori del Cantone dei Grigioni3). *
@@ -59,8 +56,7 @@ Art. 3
 Procedura d'ammissione con esame d'ammissione cantonale *
 1
 Per accedere alla prima o alla terza classe del liceo nonché alla prima classe della
-scuola media di commercio o della scuola specializzata, gli allievi grigionesi devono
-superare un esame d'ammissione cantonale. *
+scuola media di commercio, di scuola media di informatica o della scuola specializzata, gli allievi grigionesi devono superare un esame d'ammissione cantonale. *
 Art. 4
 Procedura d'ammissione senza esame *
 1
@@ -75,8 +71,8 @@ dello stato di promozione nella scuola d'origine;
 3. * in caso di ammissione, di norma immediata, alla sezione sulla base di una procedura d'ammissione cantonale o di una procedura d'ammissione equivalente
 riconosciuta dallo Stato superata in modo definitivo fuori Cantone, purché siano date conoscenze sufficienti della lingua cantonale che nella sezione viene
 utilizzata in prevalenza quale lingua di insegnamento;
-4. * in caso di ammissione alla quinta classe del liceo subito dopo il conseguimento del certificato di una scuola media di commercio con maturità professionale, di un certificato di scuola specializzata o di una maturità specializzata;
-l'opzione specifica va però scelta in base alla licenza.
+4. * in caso di ammissione alla quinta classe del liceo subito dopo il conseguimento del certificato di una scuola media di commercio o di scuola media di informatica con maturità professionale, di un certificato di scuola specializzata o di
+una maturità specializzata; l'opzione specifica va però scelta in base al certificato.
 2
 Un'ammissione secondo l'articolo 4 capoverso 1 è esclusa per allievi che nell'anno
 scolastico precedente non hanno superato l'esame d'ammissione cantonale alla sezione. *
@@ -92,7 +88,6 @@ Le scuole medie superiori private possono ammettere allievi provenienti da fuori
 Cantone per i quali i presupposti di cui all'articolo 4 non sono soddisfatti a una sezione di scuola media superiore secondo disposizioni interne se: *
 1. * la prima lingua di questi allievi è una lingua cantonale che nella scuola di destinazione viene utilizzata in prevalenza quale lingua di insegnamento oppure
 se essi dispongono di conoscenze di questa lingua cantonale pari almeno al livello B1 del quadro comune europeo di riferimento; e se
-
 2
 
 425.060
@@ -125,10 +120,7 @@ Art. 4b *
 La procedura d'ammissione secondo disposizioni interne alla scuola può essere
 svolta al più presto all'inizio del terzo semestre che precede l'accesso. *
 2
-Gli allievi che hanno superato questa procedura d'ammissione possono accedere
-alla scuola media superiore privata per l'inizio dell'anno scolastico e a partire dal
-momento dell'accesso sono assoggettati alle disposizioni di promozione cantonali in
-vigore. *
+Gli allievi che hanno superato questa procedura d'ammissione possono accedere alla scuola media superiore privata per l'inizio dell'anno scolastico e a partire dal momento dell'accesso sono assoggettati alle disposizioni di promozione cantonali in vigore. *
 3
 …*
 4
@@ -141,8 +133,7 @@ La procedura d'ammissione secondo disposizioni interne alla scuola deve essere
 conclusa e la prova relativa alle conoscenze linguistiche conformemente all'articolo 4a capoverso 1 numero 1 fornita al più tardi nel secondo semestre successivo
 all'accesso.
 2
-Gli allievi ammessi dopo la positiva conclusione della procedura d'ammissione
-sono assoggettati alle disposizioni di promozione cantonali in vigore.
+Gli allievi ammessi dopo la positiva conclusione della procedura d'ammissione sono assoggettati alle disposizioni di promozione cantonali in vigore.
 3
 Gli allievi che non superano la procedura d'ammissione devono lasciare la scuola
 media superiore entro dieci giorni.
@@ -176,7 +167,7 @@ aspira e la scuola alla quale si aspira. *
 Al momento dell'iscrizione all'esame, le persone che detengono l'autorità parentale
 definiscono insieme agli allievi una delle lingue cantonali quale loro lingua prima. *
 3
-La responsabilità per l'iscrizione entro i termini previsti è delle persone che deten gono l'autorità parentale. In caso di iscrizione tardiva, è esclusa una partecipazione
+La responsabilità per l'iscrizione entro i termini previsti è delle persone che detengono l'autorità parentale. In caso di iscrizione tardiva, è esclusa una partecipazione
 all'esame d'ammissione cantonale. *
 4
 Su domanda, l'Ufficio decide in merito alla concessione della compensazione degli
@@ -189,21 +180,20 @@ Art. 7 *
 Art. 7a *
 Accesso *
 1
-Possono accedere all'esame d'ammissione cantonale gli allievi grigionesi che si
-sono iscritti per tempo e che dimostrano quanto segue: *
+Possono accedere all'esame d'ammissione cantonale gli allievi grigionesi che si sono iscritti per tempo e che dimostrano quanto segue: *
 1.
 di frequentare la scuola elementare, di norma la sesta classe, in caso di esame
 d'ammissione alla prima classe del liceo della durata di sei anni;
 2. * di aver frequentato il grado secondario I, di norma la seconda o la terza classe,
 in caso di esame d'ammissione alla terza classe del liceo, nonché alla prima
-classe della scuola media di commercio o della scuola specializzata;
-3. * …
+classe della scuola media di commercio, di scuola media di informatica o della
+scuola specializzata.
 4
 
 425.060
+3. * …
 2
-
-In casi eccezionali, l'Ufficio può autorizzare l'accesso all'esame per casi che si scostano dal caso normale e stabilisce la procedura di iscrizione. *
+In casi eccezionali, l'Ufficio può autorizzare l'accesso all'esame per casi che si sco stano dal caso normale e stabilisce la procedura di iscrizione. *
 3
 Un accesso all'esame d'ammissione cantonale è possibile fino all'anno civile compreso nel quale il candidato diviene maggiorenne. *
 Art. 7b *
@@ -215,7 +205,7 @@ Gruppo direttivo e gruppi d'esame
 1
 L'Ufficio designa un gruppo direttivo, un gruppo d'esame per ciascuna materia esaminata per la prima classe del liceo e un altro gruppo d'esame per ciascuna materia
 esaminata per la terza classe del liceo nonché per la prima classe della scuola media
-di commercio e della scuola specializzata. Esso stabilisce la direzione del gruppo direttivo e dei gruppi d'esame. *
+di commercio, di scuola media di informatica e della scuola specializzata. Esso stabilisce la direzione del gruppo direttivo e dei gruppi d'esame. *
 2
 I membri del gruppo direttivo e dei gruppi d'esame che non fanno parte del corpo
 insegnante della scuola media superiore cantonale con sede a Coira vengono indennizzati secondo le disposizioni valide per i collaboratori a titolo accessorio del Cantone. *
@@ -237,13 +227,11 @@ Coira, da due insegnanti delle scuole medie superiori private e da due insegnant
 scuola elementare. *
 2
 Il gruppo d'esame per la terza classe del liceo, nonché per la prima classe della
-scuola media di commercio e della scuola specializzata, è composto di regola, per
-ogni materia esaminata, da due insegnanti della scuola media superiore cantonale
-con sede a Coira, da due insegnanti delle scuole medie superiori private e da due insegnanti di scuola secondaria. *
+scuola media di commercio, di scuola media di informatica e della scuola specializzata, è composto di regola, per ogni materia esaminata, da due insegnanti della scuola media superiore cantonale con sede a Coira, da due insegnanti delle scuole medie
+superiori private e da due insegnanti di scuola secondaria. *
 3
 I gruppi d'esame elaborano le definizioni dei compiti con soluzioni e istruzioni per
 la correzione vincolanti e stilano un rapporto a destinazione del gruppo direttivo. *
-
 5
 
 425.060
@@ -286,10 +274,8 @@ del liceo direttamente dalla sesta classe elementare di una scuola che rientra
 nel campo d'applicazione della legge per le scuole popolari del Cantone dei
 Grigioni;
 2. * in caso di partecipazione all'esame d'ammissione cantonale alla terza classe
-del liceo, rispettivamente alla prima classe della scuola media di commercio o
-della scuola specializzata direttamente dalla seconda classe secondaria di una
-scuola che rientra nel campo d'applicazione della legge per le scuole popolari
-del Cantone dei Grigioni.
+del liceo, rispettivamente alla prima classe della scuola media di commercio,
+della scuola media di informatica o della scuola specializzata direttamente dalla seconda classe secondaria di una scuola che rientra nel campo d'applicazione della legge per le scuole popolari del Cantone dei Grigioni.
 2
 Il gruppo direttivo decide in merito alle eccezioni. *
 
@@ -315,9 +301,7 @@ lingue cantonali utilizzate quali lingue di insegnamento. *
 Art. 17
 3. dalla seconda classe secondaria *
 1
-Il voto di passaggio alla terza classe del liceo, rispettivamente alla prima classe del la scuola media di commercio o della scuola specializzata si calcola sulla base della
-prima pagella semestrale della seconda classe secondaria quale media arrotondata al
-secondo decimale dei voti ottenuti in: *
+Il voto di passaggio alla terza classe del liceo, rispettivamente alla prima classe della scuola media di commercio, di scuola media di informatica o della scuola specializzata si calcola sulla base della prima pagella semestrale della seconda classe secondaria quale media arrotondata al secondo decimale dei voti ottenuti in: *
 1. * geografia;
 2. * storia;
 3. * natura e tecnica;
@@ -331,8 +315,9 @@ Materie d'esame
 1
 Si tengono esclusivamente per iscritto gli esami per l'ammissione: *
 1. * alla prima classe del liceo nella prima lingua definita al momento dell'iscrizione all'esame e in matematica;
-2. * alla terza classe del liceo, alla prima classe della scuola media di commercio o
-della scuola specializzata nella lingua prima definita al momento dell'iscrizione all'esame, in inglese, in aritmetica e in algebra, nonché in geometria.
+2. * alla terza classe del liceo, alla prima classe della scuola media di commercio,
+di scuola media di informatica o della scuola specializzata nella lingua prima
+definita al momento dell'iscrizione all'esame, in inglese, in aritmetica e in algebra, nonché in geometria.
 2
 …*
 3
@@ -344,7 +329,7 @@ della scuola specializzata nella lingua prima definita al momento dell'iscrizion
 Art. 19 *
 Voti delle materie d'esame
 1
-Le prestazioni nelle materie d'esame vengono valutate con quarti di voto. Fatta eccezione per il voto d'esame nella prima lingua in caso di esame d'ammissione cantonale per la prima classe del liceo, ogni materia d'esame dà un voto della materia
+Le prestazioni nelle materie d'esame vengono valutate con quarti di voto. Fatta ec cezione per il voto d'esame nella prima lingua in caso di esame d'ammissione cantonale per la prima classe del liceo, ogni materia d'esame dà un voto della materia
 d'esame. *
 2
 Il voto della materia d'esame per le lingue cantonali in caso di esame d'ammissione
@@ -371,8 +356,9 @@ di 0,75 punti verso il basso;
 2. * per la terza classe del liceo se la media dell'esame raggiunge il valore di 4,5 e
 se la differenza fra i voti delle materie d'esame e il voto 4 non ammonta a più
 di 1,5 punti verso il basso;
-3. * per la prima classe della scuola media di commercio e della scuola specializzata se la media dell'esame raggiunge il valore di 4 e se la differenza fra i voti
-delle materie d'esame e il voto 4 non ammonta a più di 1,5 punti verso il basso.
+3. * per la prima classe della scuola media di commercio, di scuola media di informatica e della scuola specializzata se la media dell'esame raggiunge il valore
+di 4 e se la differenza fra i voti delle materie d'esame e il voto 4 non ammonta
+a più di 1,5 punti verso il basso.
 2
 …*
 3
@@ -412,7 +398,7 @@ L'esecuzione compete all'Ufficio.
 Art. 27
 Abrogazione del diritto previgente
 1
-L'ordinanza sugli esami d'ammissione alle scuole medie dei Grigioni del 14 settembre 19991) è abrogata.
+L'ordinanza sugli esami d'ammissione alle scuole medie dei Grigioni del 14 settembre 19994) è abrogata.
 Art. 28 *
 
 …
@@ -426,7 +412,7 @@ Entrata in vigore
 1
 La presente ordinanza entra in vigore retroattivamente il 1° settembre 2008.
 
-1)
+4)
 
 AGS 1999, 4531 e modifiche secondo indice AGS
 
@@ -1112,6 +1098,16 @@ Decisione
 25.06.2019
 25.06.2019
 25.06.2019
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
 
 12
 
@@ -1148,6 +1144,16 @@ Entrata in vigore
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Elemento
 Art. 8 cpv. 2
@@ -1182,6 +1188,16 @@ Art. 22 cpv. 1, 3.
 Art. 23 cpv. 2
 Art. 25
 Art. 28a
+Art. 1 cpv. 1
+Art. 3 cpv. 1
+Art. 4 cpv. 1, 4.
+Art. 7a cpv. 1, 2.
+Art. 8 cpv. 1
+Art. 10 cpv. 2
+Art. 15 cpv. 1, 2.
+Art. 17 cpv. 1
+Art. 18 cpv. 1, 2.
+Art. 22 cpv. 1, 3.
 
 Cambiamento
 modifica
@@ -1216,6 +1232,16 @@ modifica
 modifica
 abrogazione
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2019-009
@@ -1250,6 +1276,16 @@ Rimando AGS
 2019-009
 2019-009
 2019-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
 
 425.060
 
@@ -1258,11 +1294,13 @@ Elemento
 atto normativo
 Art. 1 cpv. 1
 Art. 1 cpv. 1
+Art. 1 cpv. 1
 Art. 1 cpv. 1bis
 Art. 1 cpv. 1bis
 Art. 2 cpv. 2
 Art. 2 cpv. 2
 Art. 3
+Art. 3 cpv. 1
 Art. 3 cpv. 1
 Art. 3 cpv. 1
 Art. 3 cpv. 1
@@ -1275,6 +1313,7 @@ Art. 4 cpv. 1, 2.
 Art. 4 cpv. 1, 3.
 Art. 4 cpv. 1, 3.
 Art. 4 cpv. 1, 3.
+Art. 4 cpv. 1, 4.
 Art. 4 cpv. 1, 4.
 Art. 4 cpv. 2
 Art. 4 cpv. 2
@@ -1313,14 +1352,12 @@ Art. 6 cpv. 4
 Art. 7
 Art. 7
 Art. 7
-Art. 7 cpv. 1
-Art. 7 cpv. 1, 1.
-Art. 7 cpv. 1, 2.
 
 Decisione
 02.09.2008
 30.06.2015
 27.06.2017
+29.04.2024
 27.06.2017
 25.06.2019
 30.06.2015
@@ -1329,6 +1366,7 @@ Decisione
 30.06.2015
 27.06.2017
 25.06.2019
+29.04.2024
 30.06.2015
 21.06.2011
 30.06.2015
@@ -1339,6 +1377,7 @@ Decisione
 27.06.2017
 25.06.2019
 30.06.2015
+29.04.2024
 21.06.2011
 30.06.2015
 27.06.2017
@@ -1376,14 +1415,12 @@ Decisione
 21.06.2011
 30.06.2015
 27.06.2017
-30.06.2015
-30.06.2015
-30.06.2015
 
 Entrata in vigore
 01.09.2008
 01.08.2015
 01.08.2017
+01.08.2024
 01.08.2017
 01.08.2019
 01.08.2015
@@ -1392,6 +1429,7 @@ Entrata in vigore
 01.08.2015
 01.08.2017
 01.08.2019
+01.08.2024
 01.08.2015
 01.08.2011
 01.08.2015
@@ -1402,6 +1440,7 @@ Entrata in vigore
 01.08.2017
 01.08.2019
 01.08.2015
+01.08.2024
 01.08.2011
 01.08.2015
 01.08.2017
@@ -1439,12 +1478,10 @@ Entrata in vigore
 01.08.2011
 01.08.2015
 01.08.2017
-01.08.2015
-01.08.2015
-01.08.2015
 
 Cambiamento
 prima versione
+modifica
 modifica
 modifica
 introduzione
@@ -1455,12 +1492,14 @@ modifica titolo
 modifica
 modifica
 modifica
+modifica
 modifica titolo
 modifica
 modifica
 modifica
 modifica
 abrogazione
+modifica
 modifica
 modifica
 modifica
@@ -1502,13 +1541,11 @@ introduzione
 revisione totale
 modifica titolo
 abrogazione
-modifica
-abrogazione
-abrogazione
 
 Rimando AGS
 2015-029
 2017-027
+2024-009
 2017-027
 2019-009
 2015-029
@@ -1517,6 +1554,7 @@ Rimando AGS
 2015-029
 2017-027
 2019-009
+2024-009
 2015-029
 2015-029
 2015-029
@@ -1526,6 +1564,7 @@ Rimando AGS
 2017-027
 2019-009
 2015-029
+2024-009
 2015-029
 2017-027
 2015-029
@@ -1559,18 +1598,19 @@ Rimando AGS
 2019-009
 2015-029
 2017-027
-2015-029
-2015-029
-2015-029
 
 13
 
 425.060
 Elemento
+Art. 7 cpv. 1
+Art. 7 cpv. 1, 1.
+Art. 7 cpv. 1, 2.
 Art. 7 cpv. 2
 Art. 7a
 Art. 7a
 Art. 7a cpv. 1
+Art. 7a cpv. 1, 2.
 Art. 7a cpv. 1, 2.
 Art. 7a cpv. 1, 2.
 Art. 7a cpv. 1, 3.
@@ -1580,6 +1620,7 @@ Art. 7b
 Art. 7b
 Art. 8
 Art. 8 cpv. 1
+Art. 8 cpv. 1
 Art. 8 cpv. 2
 Art. 9 cpv. 1
 Art. 9 cpv. 2
@@ -1587,6 +1628,7 @@ Art. 9 cpv. 2
 Art. 9 cpv. 3
 Art. 9 cpv. 3
 Art. 10 cpv. 1
+Art. 10 cpv. 2
 Art. 10 cpv. 2
 Art. 10 cpv. 3
 Art. 10 cpv. 3
@@ -1603,6 +1645,7 @@ Art. 15
 Art. 15
 Art. 15 cpv. 1
 Art. 15 cpv. 1, 1.
+Art. 15 cpv. 1, 2.
 Art. 15 cpv. 1, 2.
 Art. 15 cpv. 2
 Art. 16
@@ -1624,56 +1667,56 @@ Art. 17
 Art. 17 cpv. 1
 Art. 17 cpv. 1
 Art. 17 cpv. 1
+Art. 17 cpv. 1
 Art. 17 cpv. 1, 1.
-Art. 17 cpv. 1, 2.
-Art. 17 cpv. 1, 3.
-Art. 17 cpv. 1, 4.
-Art. 17 cpv. 1, 5.
-Art. 17 cpv. 1, 6.
-Titolo 4.
-Art. 18 cpv. 1
-Art. 18 cpv. 1, 1.
 
 14
 
 Decisione
 30.06.2015
 30.06.2015
-27.06.2017
-27.06.2017
-27.06.2017
-25.06.2019
-25.06.2019
-27.06.2017
-27.06.2017
+30.06.2015
+30.06.2015
 30.06.2015
 27.06.2017
-21.06.2011
-30.06.2015
+27.06.2017
+27.06.2017
 25.06.2019
+29.04.2024
 25.06.2019
-21.06.2011
-30.06.2015
-30.06.2015
-25.06.2019
-25.06.2019
-25.06.2019
-21.06.2011
-30.06.2015
-21.06.2011
-30.06.2015
-30.06.2015
-25.06.2019
-21.06.2011
-30.06.2015
-30.06.2015
+27.06.2017
+27.06.2017
 30.06.2015
 27.06.2017
 21.06.2011
 30.06.2015
+29.04.2024
+25.06.2019
+25.06.2019
+21.06.2011
+30.06.2015
+30.06.2015
+25.06.2019
+25.06.2019
+25.06.2019
+29.04.2024
+21.06.2011
+30.06.2015
+21.06.2011
+30.06.2015
+30.06.2015
+25.06.2019
+21.06.2011
 30.06.2015
 30.06.2015
 30.06.2015
+27.06.2017
+21.06.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+29.04.2024
 25.06.2019
 30.06.2015
 23.09.2014
@@ -1694,54 +1737,54 @@ Decisione
 30.06.2015
 19.06.2018
 25.06.2019
+29.04.2024
 25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-27.06.2017
-30.06.2015
-12.05.2009
 
 Entrata in vigore
 01.08.2015
 01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2019
-01.08.2019
-01.08.2017
-01.08.2017
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2017
-01.08.2011
-01.08.2015
+01.08.2017
+01.08.2017
 01.08.2019
+01.08.2024
 01.08.2019
-01.08.2011
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2011
-01.08.2015
-01.08.2011
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2011
-01.08.2015
-01.08.2015
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2017
 01.08.2011
 01.08.2015
+01.08.2024
+01.08.2019
+01.08.2019
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2024
+01.08.2011
+01.08.2015
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2011
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2024
 01.08.2019
 01.08.2015
 01.10.2014
@@ -1762,20 +1805,17 @@ Entrata in vigore
 01.08.2015
 01.08.2018
 01.08.2019
+01.08.2024
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2017
-01.08.2015
-15.05.2009
 
 Cambiamento
+modifica
+abrogazione
+abrogazione
 abrogazione
 introduzione
 modifica titolo
+modifica
 modifica
 modifica
 modifica
@@ -1791,7 +1831,9 @@ modifica
 modifica
 modifica
 modifica
+modifica
 abrogazione
+modifica
 modifica
 modifica
 modifica
@@ -1810,6 +1852,7 @@ modifica titolo
 modifica
 modifica
 modifica
+modifica
 introduzione
 modifica titolo
 modifica
@@ -1830,48 +1873,48 @@ modifica titolo
 modifica
 modifica
 modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
 modifica
-modifica
-modifica
+introduzione
 
 Rimando AGS
 2015-029
 2015-029
-2017-027
-2017-027
-2017-027
-2019-009
-2019-009
-2017-027
-2017-027
-2015-029
-2017-027
-2015-029
-2019-009
-2019-009
-2015-029
-2015-029
-2019-009
-2019-009
-2019-009
-2015-029
-2015-029
-2015-029
-2019-009
 2015-029
 2015-029
 2015-029
 2017-027
+2017-027
+2017-027
+2019-009
+2024-009
+2019-009
+2017-027
+2017-027
+2015-029
+2017-027
+2015-029
+2024-009
+2019-009
+2019-009
+2015-029
+2015-029
+2019-009
+2019-009
+2019-009
+2024-009
+2015-029
+2015-029
+2015-029
+2019-009
+2015-029
+2015-029
+2015-029
+2017-027
 2015-029
 2015-029
 2015-029
 2015-029
+2024-009
 2019-009
 2015-029
 2015-029
@@ -1891,19 +1934,21 @@ Rimando AGS
 2015-029
 2018-008
 2019-009
+2024-009
 2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2017-027
-2015-029
--
 
 425.060
 Elemento
+Art. 17 cpv. 1, 2.
+Art. 17 cpv. 1, 3.
+Art. 17 cpv. 1, 4.
+Art. 17 cpv. 1, 5.
+Art. 17 cpv. 1, 6.
+Titolo 4.
+Art. 18 cpv. 1
 Art. 18 cpv. 1, 1.
+Art. 18 cpv. 1, 1.
+Art. 18 cpv. 1, 2.
 Art. 18 cpv. 1, 2.
 Art. 18 cpv. 2
 Art. 18 cpv. 3
@@ -1919,6 +1964,7 @@ Art. 22 cpv. 1, 1.
 Art. 22 cpv. 1, 1.
 Art. 22 cpv. 1, 2.
 Art. 22 cpv. 1, 2.
+Art. 22 cpv. 1, 3.
 Art. 22 cpv. 1, 3.
 Art. 22 cpv. 1, 3.
 Art. 22 cpv. 2
@@ -1937,8 +1983,17 @@ Art. 28a
 Art. 28a
 
 Decisione
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+27.06.2017
+30.06.2015
+12.05.2009
 30.06.2015
 30.06.2015
+29.04.2024
 30.06.2015
 30.06.2015
 25.06.2019
@@ -1955,6 +2010,7 @@ Decisione
 25.06.2019
 30.06.2015
 25.06.2019
+29.04.2024
 30.06.2015
 30.06.2015
 30.06.2015
@@ -1971,8 +2027,17 @@ Decisione
 25.06.2019
 
 Entrata in vigore
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2017
+01.08.2015
+15.05.2009
 01.08.2015
 01.08.2015
+01.08.2024
 01.08.2015
 01.08.2015
 01.08.2019
@@ -1989,6 +2054,7 @@ Entrata in vigore
 01.08.2019
 01.08.2015
 01.08.2019
+01.08.2024
 01.08.2015
 01.08.2015
 01.08.2015
@@ -2005,6 +2071,15 @@ Entrata in vigore
 01.08.2019
 
 Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 abrogazione
@@ -2023,6 +2098,7 @@ introduzione
 modifica
 introduzione
 modifica
+modifica
 abrogazione
 abrogazione
 modifica
@@ -2039,8 +2115,16 @@ introduzione
 abrogazione
 
 Rimando AGS
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2017-027
 2015-029
 2015-029
+2015-029
+2024-009
 2015-029
 2015-029
 2019-009
@@ -2055,6 +2139,7 @@ Rimando AGS
 2019-009
 2015-029
 2019-009
+2024-009
 2015-029
 2015-029
 2015-029

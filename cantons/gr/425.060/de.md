@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/191813/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über das Aufnahmeverfahren an den
 Mittelschulen (AufnahmeV)
-Vom 2. September 2008 (Stand 1. August 2019)
+Vom 2. September 2008 (Stand 1. August 2024)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) sowie Art. 19 des Mittelschulgesetzes2)
 von der Regierung erlassen am 2. September 2008
@@ -22,10 +22,9 @@ von der Regierung erlassen am 2. September 2008
 Art. 1
 Grundsatz
 1
-Für den Eintritt in die Abteilung Gymnasium, Handels- oder Fachmittelschule einer
-Mittelschule ist sowohl für Bündner als auch für ausserkantonale Schülerinnen und
-Schüler ein Aufnahmeverfahren nach den Bestimmungen dieser Verordnung zu
-durchlaufen. *
+Für den Eintritt in die Abteilung Gymnasium, Handels-, Informatik- oder Fachmittelschule einer Mittelschule ist sowohl für Bündner als auch für ausserkantonale
+Schülerinnen und Schüler ein Aufnahmeverfahren nach den Bestimmungen dieser
+Verordnung zu durchlaufen. *
 1bis
 Als ausserkantonal gelten Schülerinnen und Schüler, welche die Voraussetzungen
 gemäss Artikel 2 Absatz 3 des Gesetzes über die Mittelschulen im Kanton Graubünden3) nicht erfüllen. *
@@ -58,8 +57,8 @@ Art. 3
 Aufnahmeverfahren mit kantonaler Aufnahmeprüfung *
 1
 Für den Eintritt in die erste oder dritte Gymnasialklasse sowie in die erste Klasse
-der Handels- oder Fachmittelschule haben Bündner Schülerinnen und Schüler eine
-kantonale Aufnahmeprüfung zu bestehen. *
+der Handels-, Informatik- oder Fachmittelschule haben Bündner Schülerinnen und
+Schüler eine kantonale Aufnahmeprüfung zu bestehen. *
 Art. 4
 Aufnahmeverfahren ohne Aufnahmeprüfung *
 1
@@ -74,15 +73,15 @@ Einstufung zu berücksichtigen ist;
 3. * beim in der Regel unmittelbaren Eintritt gestützt auf ein ausserhalb des
 Kantons abschliessend bestandenes kantonal beziehungsweise staatlich anerkanntes gleichwertiges Aufnahmeverfahren in die Abteilung, sofern ausreichende Kenntnisse in derjenigen Kantonssprache vorhanden sind, welche in
 der Abteilung mehrheitlich als Unterrichtssprache verwendet wird;
-4. * beim Eintritt in die fünfte Gymnasialklasse unmittelbar nach Erlangen des Abschlusses an einer Handelsmittelschule mit Berufsmaturität, eines Abschlusses
-an einer Fachmittelschule oder einer Fachmaturität, wobei das Schwerpunktfach gemäss dem entsprechenden Abschluss zu wählen ist.
+4. * beim Eintritt in die fünfte Gymnasialklasse unmittelbar nach Erlangen des Abschlusses an einer Handels- oder Informatikmittelschule mit Berufsmaturität,
+eines Abschlusses an einer Fachmittelschule oder einer Fachmaturität, wobei
+das Schwerpunktfach gemäss dem entsprechenden Abschluss zu wählen ist.
 2
 Eine Aufnahme nach Artikel 4 Absatz 1 ist ausgeschlossen für Schülerinnen und
 Schüler, welche im vorangehenden Schuljahr die kantonale Aufnahmeprüfung in die
 Abteilung nicht bestanden haben. *
 3
-Das Amt entscheidet über unterjährige Aufnahmen sowie in weiteren Ausnahmefällen über Aufnahmen, Abteilungs- oder Schulwechsel. Es kann zusätzliche Auflagen
-verfügen. *
+Das Amt entscheidet über unterjährige Aufnahmen sowie in weiteren Ausnahmefällen über Aufnahmen, Abteilungs- oder Schulwechsel. Es kann zusätzliche Auflagen verfügen. *
 Art. 4a *
 
 Aufnahmeverfahren nach schuleigenen Bestimmungen
@@ -124,8 +123,7 @@ Art. 4b *
 1
 Das Aufnahmeverfahren nach schuleigenen Bestimmungen kann frühestens zu Beginn des dritten dem Eintritt vorangehenden Semesters durchgeführt werden. *
 2
-Die Schülerinnen und Schüler, welche dieses Aufnahmeverfahren bestanden haben,
-können auf Beginn des Schuljahres in die private Mittelschule eintreten und unterliegen ab Eintritt den geltenden kantonalen Promotionsbestimmungen. *
+Die Schülerinnen und Schüler, welche dieses Aufnahmeverfahren bestanden haben, können auf Beginn des Schuljahres in die private Mittelschule eintreten und unterliegen ab Eintritt den geltenden kantonalen Promotionsbestimmungen. *
 3
 …*
 4
@@ -138,7 +136,8 @@ Das Aufnahmeverfahren nach schuleigenen Bestimmungen muss spätestens im
 zweiten nach dem Eintritt folgenden Semester abgeschlossen und der Nachweis der
 Sprachkenntnisse gemäss Artikel 4a Absatz 1 Ziffer 1 erbracht sein.
 2
-Die nach erfolgreichem Abschluss des Aufnahmeverfahrens aufgenommenen Schülerinnen und Schüler unterliegen den geltenden kantonalen Promotionsbestimmungen.
+Die nach erfolgreichem Abschluss des Aufnahmeverfahrens aufgenommenen
+Schülerinnen und Schüler unterliegen den geltenden kantonalen Promotionsbestimmungen.
 3
 Schülerinnen und Schüler, welche das Aufnahmeverfahren nicht bestehen, haben
 die Mittelschule innert zehn Tagen zu verlassen.
@@ -190,7 +189,7 @@ den unmittelbaren Besuch der Primarschule, in der Regel der sechsten Klasse,
 bei einer Prüfung in die erste Klasse des sechsjährigen Gymnasiums;
 2. * den Besuch der Sekundarstufe I, in der Regel der zweiten oder dritten Klasse,
 bei Prüfungen in die dritte Klasse des Gymnasiums sowie in die erste Klasse
-der Handels- oder Fachmittelschule;
+der Handels-, Informatik- oder Fachmittelschule.
 3. * …
 4
 
@@ -208,9 +207,9 @@ Art. 7b *
 Art. 8 *
 Steuerungs- und Prüfungsgruppen
 1
-Das Amt bestimmt eine Steuerungsgruppe, eine Prüfungsgruppe pro geprüftes Fach
-für die erste Gymnasialklasse und eine weitere Prüfungsgruppe pro geprüftes Fach
-für die dritte Gymnasialklasse sowie für die erste Klasse der Handels- und Fachmittelschule. Es legt die Leitung der Steuerungsgruppe und der Prüfungsgruppen fest. *
+Das Amt bestimmt eine Steuerungsgruppe, eine Prüfungsgruppe pro geprüftes
+Fach für die erste Gymnasialklasse und eine weitere Prüfungsgruppe pro geprüftes
+Fach für die dritte Gymnasialklasse sowie für die erste Klasse der Handels-, Informatik- und Fachmittelschule. Es legt die Leitung der Steuerungsgruppe und der Prüfungsgruppen fest. *
 2
 Mitglieder der Steuerungsgruppe und der Prüfungsgruppen, welche nicht dem
 Lehrkörper der kantonalen Mittelschule am Standort Chur angehören, werden nach
@@ -218,8 +217,8 @@ den für nebenamtliche Mitarbeitende des Kantons geltenden Bestimmungen entschä
 Art. 9
 Steuerungsgruppe
 1
-Der Steuerungsgruppe gehören in der Regel eine Vertretung der Inspektorate und je
-zwei Vertretungen der privaten Mittelschulen und des Amtes an. *
+Der Steuerungsgruppe gehören in der Regel eine Vertretung der Inspektorate und
+je zwei Vertretungen der privaten Mittelschulen und des Amtes an. *
 2
 Die Steuerungsgruppe ist für die Vorbereitung, Durchführung und Evaluation der
 kantonalen Aufnahmeprüfungen verantwortlich. Sie regelt den Einsatz der Prüfungsgruppen, stellt die Übersetzung und die Verteilung der Prüfungsaufgaben sicher, bestimmt die Noten- und Punkteskala, organisiert die Korrektur sowie die Nachkorrektur und erstellt die Liste aller Kandidatinnen und Kandidaten. Sie verfügt über die
@@ -233,12 +232,15 @@ Die Prüfungsgruppe für die erste Gymnasialklasse setzt sich pro geprüftes Fac
 der Regel aus zwei Lehrpersonen der kantonalen Mittelschule am Standort Chur,
 zwei Lehrpersonen der privaten Mittelschulen und zwei Primarlehrpersonen zusammen. *
 2
-Die Prüfungsgruppe für die dritte Gymnasialklasse sowie die erste Klasse der Handels- und Fachmittelschule setzt sich pro geprüftes Fach in der Regel aus zwei Lehrpersonen der kantonalen Mittelschule am Standort Chur, zwei Lehrpersonen der privaten Mittelschulen und zwei Sekundarlehrpersonen zusammen. *
-3
-Die Prüfungsgruppen erarbeiten die Aufgabenstellungen mit verbindlichen Lösungen und Korrekturanweisungen und erstatten Bericht zuhanden der Steuerungsgruppe. *
+Die Prüfungsgruppe für die dritte Gymnasialklasse sowie die erste Klasse der Handels-, Informatik- und Fachmittelschule setzt sich pro geprüftes Fach in der Regel
+aus zwei Lehrpersonen der kantonalen Mittelschule am Standort Chur, zwei Lehrpersonen der privaten Mittelschulen und zwei Sekundarlehrpersonen zusammen. *
+
 5
 
 425.060
+3
+
+Die Prüfungsgruppen erarbeiten die Aufgabenstellungen mit verbindlichen Lösungen und Korrekturanweisungen und erstatten Bericht zuhanden der Steuerungsgruppe. *
 Art. 11 *
 Prüfungsleitung
 1
@@ -276,13 +278,17 @@ Berechnen der Übertrittsnote
 Die Steuerungsgruppe berechnet die Übertrittsnote für die zur Aufnahmeprüfung
 Angemeldeten: *
 1. * bei einer Teilnahme an der kantonalen Aufnahmeprüfung in die erste Gymnasialklasse unmittelbar aus der sechsten Primarklasse einer Schule im Geltungsbereich des Gesetzes für die Volksschulen des Kantons Graubünden;
-2. * bei einer Teilnahme an der kantonalen Aufnahmeprüfung in die dritte Gymnasialklasse beziehungsweise in die erste Klasse der Handels- oder Fachmittelschule unmittelbar aus der zweiten Sekundarklasse einer Schule im Geltungsbereich des Gesetzes für die Volksschulen des Kantons Graubünden.
-2
-Die Steuerungsgruppe entscheidet über Ausnahmen. *
 
 6
 
 425.060
+2. *
+
+bei einer Teilnahme an der kantonalen Aufnahmeprüfung in die dritte Gymnasialklasse beziehungsweise in die erste Klasse der Handels-, Informatik- oder
+Fachmittelschule unmittelbar aus der zweiten Sekundarklasse einer Schule im
+Geltungsbereich des Gesetzes für die Volksschulen des Kantons Graubünden.
+2
+Die Steuerungsgruppe entscheidet über Ausnahmen. *
 Art. 16
 2. aus der sechsten Primarklasse *
 1
@@ -302,8 +308,8 @@ Als Zweitsprache gilt für Schülerinnen und Schüler zweisprachig geführter Sc
 Art. 17
 3. aus der zweiten Sekundarklasse *
 1
-Die Übertrittsnote in die dritte Gymnasialklasse beziehungsweise in die erste Klasse der Handels- oder Fachmittelschule berechnet sich anhand des ersten Semesterzeugnisses der zweiten Sekundarklasse als auf zwei Dezimalstellen gerundeter
-Durchschnitt der Noten in: *
+Die Übertrittsnote in die dritte Gymnasialklasse beziehungsweise in die erste Klasse der Handels-, Informatik- oder Fachmittelschule berechnet sich anhand des ersten
+Semesterzeugnisses der zweiten Sekundarklasse als auf zwei Dezimalstellen gerundeter Durchschnitt der Noten in: *
 1. * Geografie;
 2. * Geschichte;
 3. * Natur und Technik;
@@ -311,6 +317,9 @@ Durchschnitt der Noten in: *
 5. * Musik;
 6. * Bewegung und Sport.
 
+7
+
+425.060
 4. Gegenstand der kantonalen Aufnahmeprüfungen und
 Bewertung *
 Art. 18
@@ -318,16 +327,12 @@ Prüfungsfächer
 1
 Es wird ausschliesslich schriftlich geprüft für die Zulassung in die: *
 1. * erste Gymnasialklasse in der bei der Prüfungsanmeldung bezeichneten Erstsprache und in Mathematik;
-2. * dritte Gymnasialklasse, die erste Klasse der Handels- oder Fachmittelschule in
-der bei der Prüfungsanmeldung bezeichneten Erstsprache, in Englisch, in
-Arithmetik und Algebra sowie in Geometrie.
+2. * dritte Gymnasialklasse, die erste Klasse der Handels-, Informatik- oder Fachmittelschule in der bei der Prüfungsanmeldung bezeichneten Erstsprache, in
+Englisch, in Arithmetik und Algebra sowie in Geometrie.
 2
 …*
 3
 …*
-7
-
-425.060
 Art. 19 *
 Prüfungsfachnoten
 1
@@ -354,10 +359,19 @@ nach unten nicht mehr als 0,75 Notenpunkte betragen;
 2. * in die dritte Gymnasialklasse, wenn der Prüfungsdurchschnitt den Wert von
 4,5 erreicht und die Abweichungen der Prüfungsfachnoten von der Note 4
 nach unten nicht mehr als 1,5 Notenpunkte betragen;
-3. * in die erste Klasse der Handels- und Fachmittelschule, wenn der Prüfungsdurchschnitt den Wert von 4 erreicht und die Abweichungen der Prüfungsfachnoten von der Note 4 nach unten nicht mehr als 1,5 Notenpunkte betragen.
+
+8
+
+425.060
+3. *
+
 2
-…*
 3
+
+in die erste Klasse der Handels-, Informatik- und Fachmittelschule, wenn der
+Prüfungsdurchschnitt den Wert von 4 erreicht und die Abweichungen der Prüfungsfachnoten von der Note 4 nach unten nicht mehr als 1,5 Notenpunkte betragen.
+
+…*
 …*
 
 5. Schulwahl und Abschluss des Aufnahmeverfahrens
@@ -366,12 +380,7 @@ Schulwahl
 1
 Die bestandene kantonale Aufnahmeprüfung berechtigt Bündner Schülerinnen und
 Schüler zum Eintritt in die Mittelschule ihrer Wahl und verpflichtet die Mittelschulen zur Aufnahme. *
-
-8
-
-425.060
 2
-
 In die kantonale Mittelschule am Standort Chur können nur Bündner Schülerinnen
 und Schüler eintreten. *
 Art. 24
@@ -394,7 +403,7 @@ Art. 27
 Aufhebung bisherigen Rechts
 1
 Die Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen vom
-14. September 19991) wird aufgehoben.
+14. September 19994) wird aufgehoben.
 Art. 28 *
 
 …
@@ -403,16 +412,19 @@ Art. 28a *
 
 …
 
+4)
+
+AGS 1999, 4531 und Änderungen gemäss Register zur AGS
+
+9
+
+425.060
 Art. 29
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. September 2008 in Kraft.
 
-1)
-
-AGS 1999, 4531 und Änderungen gemäss Register zur AGS
-
-9
+10
 
 425.060
 
@@ -480,8 +492,6 @@ Beschluss
 30.06.2015
 30.06.2015
 
-10
-
 Inkrafttreten
 01.09.2008
 15.05.2009
@@ -717,6 +727,8 @@ AGS Fundstelle
 2015-029
 2015-029
 
+11
+
 425.060
 Beschluss
 30.06.2015
@@ -766,315 +778,6 @@ Beschluss
 27.06.2017
 27.06.2017
 19.06.2018
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-
-Inkrafttreten
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-15.08.2016
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2018
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
-Element
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 20 Abs. 1
-Art. 21 Abs. 1
-Art. 22 Abs. 1
-Art. 22 Abs. 1, 1.
-Art. 22 Abs. 1, 2.
-Art. 22 Abs. 1, 3.
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 24 Abs. 2
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 16 Abs. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1bis
-Art. 2 Abs. 2
-Art. 3
-Art. 3 Abs. 1
-Art. 4 Abs. 1, 3.
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4a
-Art. 4a Abs. 1
-Art. 4a Abs. 1, 1.
-Art. 4a Abs. 1, 2.
-Art. 4a Abs. 2
-Art. 4a Abs. 3
-Art. 4a Abs. 4
-Art. 4b
-Titel 2.
-Art. 6 Abs. 3
-Art. 7
-Art. 7a
-Art. 7a Abs. 1
-Art. 7a Abs. 1, 2.
-Art. 7a Abs. 2
-Art. 7a Abs. 3
-Art. 7b
-Art. 14 Abs. 2
-Titel 4.
-Art. 24 Abs. 2
-Art. 25 Abs. 1
-Art. 28a
-Art. 17 Abs. 1
-Art. 1 Abs. 1bis
-Art. 3 Abs. 1
-Art. 4 Abs. 1, 1.
-Art. 4 Abs. 1, 3.
-Art. 4a Abs. 1, 1.
-Art. 4a Abs. 2
-Art. 4a Abs. 5
-Art. 4a Abs. 6
-Art. 4b
-Art. 4b Abs. 1
-Art. 4b Abs. 2
-Art. 4b Abs. 3
-Art. 4b Abs. 4
-Art. 4c
-Art. 4d
-Art. 4e
-Art. 6 Abs. 4
-Art. 7a Abs. 1, 2.
-Art. 7a Abs. 1, 3.
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-
-AGS Fundstelle
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2016-017
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2017-027
-2018-008
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-
-11
-
-425.060
-Beschluss
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
 25.06.2019
 25.06.2019
 25.06.2019
@@ -1098,6 +801,323 @@ Beschluss
 12
 
 Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+15.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Element
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 1, 1.
+Art. 22 Abs. 1, 2.
+Art. 22 Abs. 1, 3.
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 24 Abs. 2
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 16 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1bis
+Art. 2 Abs. 2
+Art. 3
+Art. 3 Abs. 1
+Art. 4 Abs. 1, 3.
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4a
+Art. 4a Abs. 1
+Art. 4a Abs. 1, 1.
+Art. 4a Abs. 1, 2.
+Art. 4a Abs. 2
+Art. 4a Abs. 3
+Art. 4a Abs. 4
+Art. 4b
+Titel 2.
+Art. 6 Abs. 3
+Art. 7
+Art. 7a
+Art. 7a Abs. 1
+Art. 7a Abs. 1, 2.
+Art. 7a Abs. 2
+Art. 7a Abs. 3
+Art. 7b
+Art. 14 Abs. 2
+Titel 4.
+Art. 24 Abs. 2
+Art. 25 Abs. 1
+Art. 28a
+Art. 17 Abs. 1
+Art. 1 Abs. 1bis
+Art. 3 Abs. 1
+Art. 4 Abs. 1, 1.
+Art. 4 Abs. 1, 3.
+Art. 4a Abs. 1, 1.
+Art. 4a Abs. 2
+Art. 4a Abs. 5
+Art. 4a Abs. 6
+Art. 4b
+Art. 4b Abs. 1
+Art. 4b Abs. 2
+Art. 4b Abs. 3
+Art. 4b Abs. 4
+Art. 4c
+Art. 4d
+Art. 4e
+Art. 6 Abs. 4
+Art. 7a Abs. 1, 2.
+Art. 7a Abs. 1, 3.
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+AGS Fundstelle
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2016-017
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2018-008
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+
+425.060
+Beschluss
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+29.04.2024
+
+Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1130,6 +1150,16 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 Art. 8 Abs. 2
@@ -1164,6 +1194,16 @@ Art. 22 Abs. 1, 3.
 Art. 23 Abs. 2
 Art. 25
 Art. 28a
+Art. 1 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1, 4.
+Art. 7a Abs. 1, 2.
+Art. 8 Abs. 1
+Art. 10 Abs. 2
+Art. 15 Abs. 1, 2.
+Art. 17 Abs. 1
+Art. 18 Abs. 1, 2.
+Art. 22 Abs. 1, 3.
 
 Änderung
 geändert
@@ -1198,6 +1238,16 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2019-009
@@ -1232,6 +1282,18 @@ AGS Fundstelle
 2019-009
 2019-009
 2019-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+2024-009
+
+13
 
 425.060
 
@@ -1240,11 +1302,13 @@ Element
 Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 Art. 1 Abs. 1bis
 Art. 1 Abs. 1bis
 Art. 2 Abs. 2
 Art. 2 Abs. 2
 Art. 3
+Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
@@ -1257,6 +1321,7 @@ Art. 4 Abs. 1, 2.
 Art. 4 Abs. 1, 3.
 Art. 4 Abs. 1, 3.
 Art. 4 Abs. 1, 3.
+Art. 4 Abs. 1, 4.
 Art. 4 Abs. 1, 4.
 Art. 4 Abs. 2
 Art. 4 Abs. 2
@@ -1295,14 +1360,14 @@ Art. 6 Abs. 4
 Art. 7
 Art. 7
 Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 1, 1.
-Art. 7 Abs. 1, 2.
+
+14
 
 Beschluss
 02.09.2008
 30.06.2015
 27.06.2017
+29.04.2024
 27.06.2017
 25.06.2019
 30.06.2015
@@ -1311,6 +1376,7 @@ Beschluss
 30.06.2015
 27.06.2017
 25.06.2019
+29.04.2024
 30.06.2015
 21.06.2011
 30.06.2015
@@ -1321,6 +1387,7 @@ Beschluss
 27.06.2017
 25.06.2019
 30.06.2015
+29.04.2024
 21.06.2011
 30.06.2015
 27.06.2017
@@ -1358,14 +1425,12 @@ Beschluss
 21.06.2011
 30.06.2015
 27.06.2017
-30.06.2015
-30.06.2015
-30.06.2015
 
 Inkrafttreten
 01.09.2008
 01.08.2015
 01.08.2017
+01.08.2024
 01.08.2017
 01.08.2019
 01.08.2015
@@ -1374,6 +1439,7 @@ Inkrafttreten
 01.08.2015
 01.08.2017
 01.08.2019
+01.08.2024
 01.08.2015
 01.08.2011
 01.08.2015
@@ -1384,6 +1450,7 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2015
+01.08.2024
 01.08.2011
 01.08.2015
 01.08.2017
@@ -1421,12 +1488,10 @@ Inkrafttreten
 01.08.2011
 01.08.2015
 01.08.2017
-01.08.2015
-01.08.2015
-01.08.2015
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -1437,12 +1502,14 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1484,13 +1551,11 @@ eingefügt
 totalrevidiert
 Titel geändert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
 
 AGS Fundstelle
 2015-029
 2017-027
+2024-009
 2017-027
 2019-009
 2015-029
@@ -1499,6 +1564,7 @@ AGS Fundstelle
 2015-029
 2017-027
 2019-009
+2024-009
 2015-029
 2015-029
 2015-029
@@ -1508,6 +1574,7 @@ AGS Fundstelle
 2017-027
 2019-009
 2015-029
+2024-009
 2015-029
 2017-027
 2015-029
@@ -1541,18 +1608,17 @@ AGS Fundstelle
 2019-009
 2015-029
 2017-027
-2015-029
-2015-029
-2015-029
-
-13
 
 425.060
 Element
+Art. 7 Abs. 1
+Art. 7 Abs. 1, 1.
+Art. 7 Abs. 1, 2.
 Art. 7 Abs. 2
 Art. 7a
 Art. 7a
 Art. 7a Abs. 1
+Art. 7a Abs. 1, 2.
 Art. 7a Abs. 1, 2.
 Art. 7a Abs. 1, 2.
 Art. 7a Abs. 1, 3.
@@ -1562,6 +1628,7 @@ Art. 7b
 Art. 7b
 Art. 8
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 9 Abs. 2
@@ -1569,6 +1636,7 @@ Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 9 Abs. 3
 Art. 10 Abs. 1
+Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 3
@@ -1585,6 +1653,7 @@ Art. 15
 Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 1, 1.
+Art. 15 Abs. 1, 2.
 Art. 15 Abs. 1, 2.
 Art. 15 Abs. 2
 Art. 16
@@ -1606,56 +1675,54 @@ Art. 17
 Art. 17 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 1
+Art. 17 Abs. 1
 Art. 17 Abs. 1, 1.
-Art. 17 Abs. 1, 2.
-Art. 17 Abs. 1, 3.
-Art. 17 Abs. 1, 4.
-Art. 17 Abs. 1, 5.
-Art. 17 Abs. 1, 6.
-Titel 4.
-Art. 18 Abs. 1
-Art. 18 Abs. 1, 1.
-
-14
 
 Beschluss
 30.06.2015
 30.06.2015
-27.06.2017
-27.06.2017
-27.06.2017
-25.06.2019
-25.06.2019
-27.06.2017
-27.06.2017
+30.06.2015
+30.06.2015
 30.06.2015
 27.06.2017
-21.06.2011
-30.06.2015
+27.06.2017
+27.06.2017
 25.06.2019
+29.04.2024
 25.06.2019
-21.06.2011
-30.06.2015
-30.06.2015
-25.06.2019
-25.06.2019
-25.06.2019
-21.06.2011
-30.06.2015
-21.06.2011
-30.06.2015
-30.06.2015
-25.06.2019
-21.06.2011
-30.06.2015
-30.06.2015
+27.06.2017
+27.06.2017
 30.06.2015
 27.06.2017
 21.06.2011
 30.06.2015
+29.04.2024
+25.06.2019
+25.06.2019
+21.06.2011
+30.06.2015
+30.06.2015
+25.06.2019
+25.06.2019
+25.06.2019
+29.04.2024
+21.06.2011
+30.06.2015
+21.06.2011
+30.06.2015
+30.06.2015
+25.06.2019
+21.06.2011
 30.06.2015
 30.06.2015
 30.06.2015
+27.06.2017
+21.06.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+29.04.2024
 25.06.2019
 30.06.2015
 23.09.2014
@@ -1676,54 +1743,54 @@ Beschluss
 30.06.2015
 19.06.2018
 25.06.2019
+29.04.2024
 25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-25.06.2019
-27.06.2017
-30.06.2015
-12.05.2009
 
 Inkrafttreten
 01.08.2015
 01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2019
-01.08.2019
-01.08.2017
-01.08.2017
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2017
-01.08.2011
-01.08.2015
+01.08.2017
+01.08.2017
 01.08.2019
+01.08.2024
 01.08.2019
-01.08.2011
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2011
-01.08.2015
-01.08.2011
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2011
-01.08.2015
-01.08.2015
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2017
 01.08.2011
 01.08.2015
+01.08.2024
+01.08.2019
+01.08.2019
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2024
+01.08.2011
+01.08.2015
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2011
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2024
 01.08.2019
 01.08.2015
 01.10.2014
@@ -1744,20 +1811,17 @@ Inkrafttreten
 01.08.2015
 01.08.2018
 01.08.2019
+01.08.2024
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2017
-01.08.2015
-15.05.2009
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1773,7 +1837,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1792,6 +1858,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1812,48 +1879,48 @@ Titel geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
-geändert
-geändert
+eingefügt
 
 AGS Fundstelle
 2015-029
 2015-029
-2017-027
-2017-027
-2017-027
-2019-009
-2019-009
-2017-027
-2017-027
-2015-029
-2017-027
-2015-029
-2019-009
-2019-009
-2015-029
-2015-029
-2019-009
-2019-009
-2019-009
-2015-029
-2015-029
-2015-029
-2019-009
 2015-029
 2015-029
 2015-029
 2017-027
+2017-027
+2017-027
+2019-009
+2024-009
+2019-009
+2017-027
+2017-027
+2015-029
+2017-027
+2015-029
+2024-009
+2019-009
+2019-009
+2015-029
+2015-029
+2019-009
+2019-009
+2019-009
+2024-009
+2015-029
+2015-029
+2015-029
+2019-009
+2015-029
+2015-029
+2015-029
+2017-027
 2015-029
 2015-029
 2015-029
 2015-029
+2024-009
 2019-009
 2015-029
 2015-029
@@ -1873,19 +1940,23 @@ AGS Fundstelle
 2015-029
 2018-008
 2019-009
+2024-009
 2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2017-027
-2015-029
--
+
+15
 
 425.060
 Element
+Art. 17 Abs. 1, 2.
+Art. 17 Abs. 1, 3.
+Art. 17 Abs. 1, 4.
+Art. 17 Abs. 1, 5.
+Art. 17 Abs. 1, 6.
+Titel 4.
+Art. 18 Abs. 1
 Art. 18 Abs. 1, 1.
+Art. 18 Abs. 1, 1.
+Art. 18 Abs. 1, 2.
 Art. 18 Abs. 1, 2.
 Art. 18 Abs. 2
 Art. 18 Abs. 3
@@ -1903,6 +1974,7 @@ Art. 22 Abs. 1, 2.
 Art. 22 Abs. 1, 2.
 Art. 22 Abs. 1, 3.
 Art. 22 Abs. 1, 3.
+Art. 22 Abs. 1, 3.
 Art. 22 Abs. 2
 Art. 22 Abs. 3
 Art. 23 Abs. 1
@@ -1918,9 +1990,20 @@ Art. 28
 Art. 28a
 Art. 28a
 
+16
+
 Beschluss
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+27.06.2017
+30.06.2015
+12.05.2009
 30.06.2015
 30.06.2015
+29.04.2024
 30.06.2015
 30.06.2015
 25.06.2019
@@ -1937,6 +2020,7 @@ Beschluss
 25.06.2019
 30.06.2015
 25.06.2019
+29.04.2024
 30.06.2015
 30.06.2015
 30.06.2015
@@ -1953,8 +2037,17 @@ Beschluss
 25.06.2019
 
 Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2017
+01.08.2015
+15.05.2009
 01.08.2015
 01.08.2015
+01.08.2024
 01.08.2015
 01.08.2015
 01.08.2019
@@ -1971,6 +2064,7 @@ Inkrafttreten
 01.08.2019
 01.08.2015
 01.08.2019
+01.08.2024
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1987,6 +2081,15 @@ Inkrafttreten
 01.08.2019
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2005,6 +2108,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -2021,8 +2125,16 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2017-027
 2015-029
 2015-029
+2015-029
+2024-009
 2015-029
 2015-029
 2019-009
@@ -2037,6 +2149,7 @@ AGS Fundstelle
 2019-009
 2015-029
 2019-009
+2024-009
 2015-029
 2015-029
 2015-029
@@ -2050,5 +2163,3 @@ AGS Fundstelle
 2015-029
 2017-027
 2019-009
-
-15
