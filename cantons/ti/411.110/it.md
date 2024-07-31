@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "411.110"
 title: "Regolamento delle scuole comunali"
 lang: "it"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231371/it"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242029/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20956"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.110
 Regolamento
 delle scuole comunali1
-del 3 luglio 1996 (stato 1° agosto 2023)
+del 3 luglio 1996 (stato 1° agosto 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sulla scuola dell’infanzia e sulla scuola elementare del 7 febbraio 1996,
@@ -59,7 +59,7 @@ mediante personale qualificato.
 Frequenza di allievi in scuole di altri comuni
 
 Titolo modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2003,
-372; BU 2003, 422.
+372 e 422.
 2 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 3 Lett. modificata dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 350.
 4 Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 350; precedenti modifiche: BU 2001,
@@ -380,8 +380,8 @@ Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precede
 35 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
 36 Titolo modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-37 Art. modificato dal R 10.3.2021; in vigore dal 1.8.2021 - BU 2021, 90; precendenti modifiche: BU 2015,
-279, 355, 453; BU 2017, 463.
+37 Art. modificato dal R 10.3.2021; in vigore dal 1.8.2021 - BU 2021, 90; precedenti modifiche: BU 2015,
+279, 355 e 453; BU 2017, 463.
 38 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
 367.
 34
@@ -424,19 +424,17 @@ sorveglianza della propria sezione durante la ricreazione.43
 altre persone, se non in casi di urgenza.
 4I docenti di scuola dell’infanzia con refezione, che lavorano per un giorno intero e che sono anche
 responsabili del momento educativo del pasto, devono poter usufruire di una pausa meridiana di 30
-minuti. Per la loro momentanea sostituzione, le direzioni d’istituto possono scegliere fra le seguenti
-possibilità:
-a) ricorso a un docente di appoggio;
-b) ricorso a un docente di scuola dell’infanzia a metà tempo attivo in un’altra sezione;
-c) ricorso a un docente supplente;
-d) se non è possibile far capo alle soluzioni di cui alle lettere a)-c), ricorso ad altre persone con
-adeguati requisiti d’idoneità (educatori, operatori socio assistenziali).44
+minuti, di regola tra le ore 11.00 e le ore 14.00. Per la loro momentanea sostituzione, se non è
+disponibile personale docente, le direzioni possono affidare la gestione ad altro personale in
+possesso di requisiti di idoneità secondo le direttive del Collegio degli ispettori che prevedono la
+partecipazione obbligatoria a una specifica formazione.44
 TITOLO VII
 Doppio docente
 Istituzione di sezioni affidate al doppio docente
 Art. 4045 1Il Municipio, sentito il direttore, ha la facoltà di affidare la conduzione di una sezione di
 scuola dell’infanzia o di scuola elementare a due docenti contitolari assunti a metà tempo.
 2La decisione avviene, di regola, entro il 15 maggio ed è comunicata all’ispettorato.
+Domanda di passare a un insegnamento a metà tempo
 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
 40 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
@@ -444,7 +442,8 @@ Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedent
 42 Cpv. abrogato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
 43 Cpv. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189; precedenti modifiche: BU 2012,
 277; BU 2015, 279.
-44 Cpv. introdotto dal R 10.3.2021; in vigore dal 1.8.2021 - BU 2021, 90.
+44 Cpv. modificato dal R 22.5.2024; in vigore dal 1.8.2024 - BU 2024, 135; precedente modifica: BU 2021,
+90.
 45 Art. modificato dal R 7.5.2013; in vigore dal 1.6.2013 - BU 2013, 223; precedente modifica: BU 2001,
 367.
 39
@@ -452,13 +451,13 @@ Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedent
 7
 
 411.110
-Domanda di passare a un insegnamento a metà tempo
 1I docenti già nominati a tempo pieno che intendono passare a un insegnamento a metà
 Art. 41
 tempo inoltrano la domanda al Municipio entro il 15 marzo.46
 2Qualora particolari situazioni occupazionali lo giustifichino, il Municipio può concedere una deroga
 al termine sopra indicato.
 3Prima di prendere una decisione, il Municipio consulta l’ispettorato.47
+
 Mantenimento della nomina a tempo pieno
 1L’autorità di nomina può concedere al docente già nominato a tempo pieno un congedo
 Art. 42
@@ -496,7 +495,10 @@ Art. 48
 …57
 
 Attività accessorie
-
+Art. 49
+Eventuali attività accessorie svolte dal docente a metà tempo non devono creare
+impedimento nella ripartizione dell’orario settimanale, né pregiudicare in alcun modo
+l’insegnamento.
 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 48 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
@@ -520,10 +522,7 @@ Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 8
 
 411.110
-Art. 49
-Eventuali attività accessorie svolte dal docente a metà tempo non devono creare
-impedimento nella ripartizione dell’orario settimanale, né pregiudicare in alcun modo
-l’insegnamento.
+
 Applicazione delle norme sul doppio docente
 Art. 50
 Le norme sul doppio docente sono applicate anche nei casi di supplenze a metà tempo.
@@ -569,6 +568,7 @@ qualità degli istituti scolastici comunali.
 ispettorati sentono le parti interessate, impartiscono le necessarie disposizioni e, se del caso,
 informano il Dipartimento e il Municipio.
 4Gli ispettorati hanno la facoltà di riunire i docenti secondo necessità.
+Collegio degli ispettori
 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU 2015,
 279.
@@ -583,8 +583,6 @@ Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precede
 9
 
 411.110
-
-Collegio degli ispettori
 Art. 5363 1Gli ispettori e gli ispettori aggiunti si riuniscono regolarmente in collegio sotto la
 presidenza del capo della Sezione delle scuole comunali.64
 2Nel rispetto delle leggi, dei regolamenti e delle disposizioni dipartimentali, il collegio degli ispettori:
@@ -628,7 +626,9 @@ Vigilanza durante le lezioni impartite da docenti di materie speciali
 Art. 56
 di materie speciali (gestione della classe); a tale scopo egli valuta la necessità di assistere o di
 partecipare attivamente a tali lezioni.72
-
+2L’assistenza e/o la partecipazione attiva del titolare alle lezioni impartite dai docenti di materie
+speciali può essere richiesta dall’ispettorato, dalla direzione di istituto o dal docente di materie
+speciali interessato; in tal caso il titolare è tenuto a darvi seguito.73
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU 2015,
 279.
 64 Cpv. modificato dal R 29.3.2023; in vigore dal 1.8.2023 - BU 2023, 124.
@@ -637,19 +637,17 @@ Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precede
 67 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 68 Art. abrogato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
 367.
-69 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precendenti modifiche: BU 2001,
+69 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2001,
 367; BU 2012, 277.
 70 Cpv. modificato dal R 29.3.2023; in vigore dal 1.8.2023 - BU 2023, 124.
 71 Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 72 Cpv. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
+73 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 63
 
 10
 
 411.110
-2L’assistenza e/o la partecipazione attiva del titolare alle lezioni impartite dai docenti di materie
-speciali può essere richiesta dall’ispettorato, dalla direzione di istituto o dal docente di materie
-speciali interessato; in tal caso il titolare è tenuto a darvi seguito.73
 3Il docente titolare che non assiste alle lezioni dei docenti di materie speciali rimane nell’istituto a
 disposizione della direzione, prioritariamente per compiti collegiali, subordinatamente per attività
 inerenti alla conduzione della propria sezione; egli deve essere reperibile dal docente al quale sono
@@ -695,22 +693,22 @@ Art. 63
 
 …80
 
-Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+Partecipazione dei docenti
+
 Cpv. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
-75 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 76 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 77 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 78 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 79 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 80 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU 2001,
 367.
-73
 74
+75
 
 11
 
 411.110
-Partecipazione dei docenti
 Art. 6481 1Su richiesta scritta dell’interessato, il Municipio può dispensare per motivi di forza
 maggiore il docente titolare dalla scuola fuori sede.
 2Per i docenti contitolari il compito di partecipare ai periodi di scuola fuori sede deve essere assolto
@@ -756,6 +754,7 @@ disposizione sia ossequiata.
 Capitolo III
 Refezioni scolastiche
 Funzionamento
+
 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189; precedente modifica: BU 2012,
 277.
 82 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
@@ -1021,7 +1020,7 @@ Art. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 67; precedent
 114 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2009,
 310; BU 2012, 277.
 115 Art. introdotto dal R 25.4.2018; in vigore dal 1.8.2018 - BU 2018, 171.
-116 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modificche: BU 2003,
+116 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2003,
 372; BU 2012, 277.
 107
 
