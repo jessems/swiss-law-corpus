@@ -3,194 +3,124 @@ jurisdiction: "JU"
 number: "853.211"
 title: "Ordonnance sur la politique de la jeunesse"
 lang: "fr"
-version: "2020-03-15"
-source: "https://www.lexfind.ch/tolv/184216/fr"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9602"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-853.211
+Ordonnance sur la politique de la jeunesse
 
-Ordonnance
-sur la politique de la jeunesse
 du 8 avril 2008
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 22, alinéa 7, et 24, alinéa 1, de la loi du 22 novembre 2006 sur
-la politique de la jeunesse1),5)
+
+vu les articles 22, alinéa 7, et 24, alinéa 1, de la loi du 22 novembre 2006 sur la politique de la jeunesse[^1],[^2]
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Champ
-d'application
+# SECTION 1 : Dispositions générales
 
-Article premier
-La présente ordonnance constitue la réglementation
-générale d'exécution de la loi sur la politique de la jeunesse.
+###### Article premier Champ d'application
 
-Terminologie
+La présente ordonnance constitue la réglementation générale d'exécution de la loi sur la politique de la jeunesse.
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s'appliquent indifféremment aux femmes et aux hommes.
-SECTION 2 : …6)
-Art. 3 à 256)
-SECTION 3 : Commission de coordination
+###### Art. 2 Terminologie
 
-Attributions
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 26 1 La commission de coordination a les attributions suivantes :
-a) encourager les initiatives dans le domaine de l'enfance et de la jeunesse;
-b) assurer une coordination entre l'ensemble des acteurs impliqués dans la
-promotion de l'enfance et de la jeunesse;
-c) …6)
-d) faire des propositions aux départements concernés et au Gouvernement
-pour renforcer l'action en faveur de la jeunesse.
-2 Elle examine tous les objets qui lui sont soumis par le Gouvernement ou le
+# SECTION 2 : …[^3]
 
-département auquel est rattaché le Service de l'action sociale (ci-après : "le
-Département").7)
+###### Art. 3 à 25[^3]
 
-1
+# SECTION 3 : Commission de coordination
 
-853.211
+###### Art. 26 Attributions
 
-Composition
+<sup>1</sup> La commission de coordination a les attributions suivantes :
 
-Art. 27 1 La commission de coordination se compose des seize membres
-suivants7) :
-a)
-b)
-c)
-d)
-e)
-f)7)
-g)
-h)
-i)5)
-j)5)
-k)
-l)
-m)
-n)5)
-o)8)
+- a) encourager les initiatives dans le domaine de l'enfance et de la jeunesse;
+- b) assurer une coordination entre l'ensemble des acteurs impliqués dans la promotion de l'enfance et de la jeunesse;
+- c) …[^3]
+- d) faire des propositions aux départements concernés et au Gouvernement pour renforcer l'action en faveur de la jeunesse;
 
-le chef du Service de l'action sociale;
-le délégué à la prévention et à la promotion de la santé;
-un représentant du Centre médico-psychologique;
-le délégué aux affaires culturelles;
-un représentant du Tribunal des mineurs;
-un représentant du Service de l'enseignement ou du Service de la
-formation postobligatoire;
-un représentant du Centre d'orientation scolaire et professionnelle et de
-psychologie scolaire;
-un représentant de l'Office des sports;
-un représentant des programmes d'insertion sociale du Service de
-l'action sociale;
-un représentant de la direction des Services sociaux régionaux;
-un représentant des communes jurassiennes;
-un animateur de jeunesse;
-un représentant d'une association active dans la protection de l'enfance;
-deux représentants d'associations de jeunes ou de centres de jeunesse;
-un représentant de l'autorité de protection de l'enfant et de l'adulte.
+e)[^4] encourager les jeunes à participer, en faisant notamment valoir leurs aspirations et leurs préoccupations.
 
-2 Elle est présidée par le chef du Service de l'action sociale.
-3 Les
+<sup>2</sup> Elle examine tous les objets qui lui sont soumis par le Gouvernement ou le département auquel est rattaché le Service de l'action sociale (ci-après : "le Département").[^5]
 
-membres de la commission sont nommés par le Gouvernement sur
-proposition du Service de l'action sociale.
-4
+###### Art. 27 Composition
 
-Les membres de la commission sont nommés pour une période
-correspondant à la législature cantonale.
-5 Le délégué à la jeunesse participe aux séances de la commission avec voix
+<sup>1</sup> La commission de coordination se compose des quinze membres suivants :
 
-consultative.
-Convocation
+- a) un représentant du Service de l’action sociale;
+- b) un représentant de l’Autorité de protection de l’enfant et de l’adulte;
+- c) un représentant du Service de l’enseignement;
+- d) un représentant du Service de la formation postobligatoire;
+- e) un représentant du Tribunal des mineurs;
+- f) un représentant du Centre médico-psychologique;
+- g) un représentant des Services sociaux régionaux;
+- h) un représentant des programmes d’insertion sociale du Service de l’action sociale;
+- i) un représentant de l’Office de la culture;
+- j) un représentant de l’Office des sports;
+- k) un représentant du domaine de la prévention et de la promotion santé;
+- l) un représentant du Centre d’orientation scolaire et professionnelle et de psychologie scolaire;
+- m) un représentant d’une institution active dans la protection de l’enfance;
+- n) un représentant des communes jurassiennes;
+- o) un représentant des centres de jeunesse.[^6]
 
-Art. 28 Le président convoque la commission chaque fois qu'il le juge
-nécessaire, mais au moins deux fois par an, ou lorsque huit membres de la
-commission en font la demande.
+<sup>2</sup> Elle est présidée par le représentant du Service de l'action sociale.[^6]
 
-Groupes de
-travail
+<sup>3</sup> Les membres de la commission sont nommés par le Gouvernement sur proposition du Service de l'action sociale.
 
-Art. 29 1 La commission peut constituer des groupes de travail pour l'étude
-de problèmes spécifiques.
-2 Avec l'accord du Gouvernement, elle peut requérir l'avis d'experts, selon un
+<sup>4</sup> Les membres de la commission sont nommés pour une période correspondant à la législature cantonale.
 
-mandat défini.
+<sup>5</sup> Le délégué à la jeunesse participe aux séances de la commission avec voix consultative.
 
-2
+###### Art. 28 Convocation
 
-853.211
-3
+Le président convoque la commission chaque fois qu'il le juge nécessaire, mais au moins deux fois par an, ou lorsque huit membres de la commission en font la demande.
 
-La commission peut déléguer certains de ses membres pour la représenter
-au sein d'autres institutions ou commissions.
-Prise de
-décisions
+###### Art. 29 Groupes de travail
 
-Art. 30 1 La commission ne peut délibérer et prendre des décisions que si au
-moins huit de ses membres sont présents.
-2
+<sup>1</sup> La commission peut constituer des groupes de travail pour l'étude de problèmes spécifiques.
 
-Les décisions sont prises par vote à main levée à la majorité simple des
-membres présents. En cas d'égalité, le président départage.
-Non publicité des
-séances
+<sup>2</sup> Avec l'accord du Gouvernement, elle peut requérir l'avis d'experts, selon un mandat défini.
 
-Art. 31 1 Les séances de la commission ne sont pas publiques.
-2 Les travaux et les décisions de la commission donnent lieu à une information
+<sup>3</sup> La commission peut déléguer certains de ses membres pour la représenter au sein d'autres institutions ou commissions.
 
-publique, selon les modalités que la commission définit.
-Procès-verbal
+###### Art. 30 Prise de décisions
 
-Art. 32 Les propositions présentées par les membres et les décisions prises
-par la commission sont consignées dans un procès-verbal.
-SECTION 4 : Disposition finale
+<sup>1</sup> La commission ne peut délibérer et prendre des décisions que si au moins huit de ses membres sont présents.
 
-Entrée en
-vigueur
+<sup>2</sup> Les décisions sont prises par vote à main levée à la majorité simple des membres présents. En cas d'égalité, le président départage.
 
-Art. 33 La présente ordonnance entre en vigueur le 1er juin 2008.
+###### Art. 31 Non publicité des séances
+
+<sup>1</sup> Les séances de la commission ne sont pas publiques.
+
+<sup>2</sup> Les travaux et les décisions de la commission donnent lieu à une information publique, selon les modalités que la commission définit.
+
+###### Art. 32 Procès-verbal
+
+Les propositions présentées par les membres et les décisions prises par la commission sont consignées dans un procès-verbal.
+
+# SECTION 4 : Disposition finale
+
+###### Art. 33 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juin 2008.
+
 Delémont, le 8 avril 2008
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Elisabeth Baume-Schneider Le chancelier : Sigismond Jacquod
 
-3
-
-853.211
-
-1)
-2)
-
-3)
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-RSJU 853.21
-Nouvelle teneur selon le ch. I de l'ordonnance du 5 mai 2009, en vigueur depuis le 1er juillet
-2009
-Introduite par le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le 1 er août 2010
-Nouvelle teneur selon le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le
-1er août 2010
-Nouvelle teneur selon le ch. I de l'ordonnance du 10 mars 2015, en vigueur depuis le
-1er avril 2015
-Abrogé(e)s par le ch. I de l'ordonnance du 10 mars 2015, en vigueur depuis le 1 er avril
-2015
-Nouvelle teneur selon le ch. I de l'ordonnance du 11 février 2020, en vigueur depuis le
-15 mars 2020
-Introduite par le ch. I de l'ordonnance du 11 février 2020, en vigueur depuis le 15 mars
-2020
-
-4
+[^1]: RSJU 853.21
+[^2]: Nouvelle teneur selon le ch. I de l'ordonnance du 10 mars 2015, en vigueur depuis le 1er avril 2015
+[^3]: Abrogé(e)s par le ch. I de l'ordonnance du 10 mars 2015, en vigueur depuis le 1er avril 2015
+[^4]: Introduite par le ch. I de l'ordonnance du 2 juillet 2024, en vigueur depuis le 1er août 2024
+[^5]: Nouvelle teneur selon le ch. I de l'ordonnance du 11 février 2020, en vigueur depuis le 15 mars 2020
+[^6]: Nouvelle teneur selon le ch. I de l'ordonnance du 2 juillet 2024, en vigueur depuis le 1er août 2024
+[^7]: Nouvelle teneur selon le ch. I de l'ordonnance du 5 mai 2009, en vigueur depuis le 1er juillet 2009
+[^8]: Introduite par le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le 1er août 2010
+[^9]: Nouvelle teneur selon le ch. I de l'ordonnance du 9 mars 2010, en vigueur depuis le 1er août 2010
+[^10]: Introduite par le ch. I de l'ordonnance du 11 février 2020, en vigueur depuis le 15 mars 2020
