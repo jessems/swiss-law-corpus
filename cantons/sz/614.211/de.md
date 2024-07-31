@@ -3,17 +3,14 @@ jurisdiction: "SZ"
 number: "614.211"
 title: "Verordnung über die kantonalen Spezialdienste der Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83233/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/251664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16850"
 format: "pdf"
 ---
 
 614.211
-Verordnung über die kantonalen Spezialdienste der Volksschule
-
-1
-
+Verordnung über die kantonalen Spezialdienste der Volksschule 1
 (Vom 14. Juni 2006)
 
 Der Regierungsrat des Kantons Schwyz,
@@ -60,15 +57,15 @@ Die Abteilung Schulpsychologie erfüllt in Zusammenhang mit Kindern und Jugendli
 a) Beratung von Schülerinnen und Schülern, Erziehungsberechtigten, Lehrpersonen, Schul- und Kindesschutzbehörden, sowie weiteren an Entwicklung
 und Förderung beteiligten Fachpersonen und Institutionen in schulpsychologischen und behinderungsspezifischen Fragen;
 b) Diagnostik, Begleitung und Koordination;
-SRSZ 1.1.2015
+SRSZ 1.2.2025
 
 1
 
 614.211
 c) schulpsychologische Abklärungen und schulische Standortbestimmungen;
 Abklärungen und Begutachtungen bei Kindern mit speziellem, behinderungsbedingtem Förderbedarf im Alter von vier bis zwanzig Jahren;
-d) Empfehlungen betreffend schulische, sonderschulische, sonderpädagogische, sozialpädagogische und therapeutische Massnahmen
-e) Einleitung und Begleitung von Sonderschulung;
+d) Empfehlungen betreffend schulische, verstärkte, sonderpädagogische, sozialpädagogische und therapeutische Massnahmen;
+e) Einleitung und Begleitung von verstärkten Massnahmen;
 f) Antragstellung an das Amt und an die Schulträger.
 §58
 §69
@@ -77,15 +74,18 @@ Logopädie
 
 Die Abteilung Logopädie erfüllt folgende Aufgaben:
 a) Durchführung der Abklärung, Diagnose-Stellung und Therapie bei Kindern
-mit Sprach- Sprech- und Stimmstörungen, sowie Störungen der Schriftsprache;
+mit Sprach-, Sprech- und Stimmstörungen, Schluck- und Essstörungen sowie Störungen des Lesens und Schreibens;
 b) Beratung von Erziehungsberechtigten, weiteren Bezugspersonen, Fachpersonen im Vorschul- und Schulbereich sowie Behörden und Institutionen bei
 Fragen zur Prävention und Rehabilitation der sprachlichen Kommunikationsfähigkeit;
-c) Durchführung von Reihenuntersuchungen in den Kindergärten und bei Bedarf in den unteren Klassen der Volksschule;
-d) Einleitung und Begleitung von Sonderschulungen in Sprachheilinstitutionen
-in Zusammenarbeit mit Erziehungsberechtigten und Schulbehörden;
+c) Durchführung von Reihenerfassungen in den Kindergärten;
+d) Einleitung und Begleitung von verstärkten Massnahmen in Sprachheilinstitutionen in Zusammenarbeit mit Erziehungsberechtigten und Schulbehörden;
 e) Antragstellung an das Amt.
 2
-Für die Durchführung der Therapie werden die Räumlichkeiten und das Mobiliar vom Standortschulträger unentgeltlich zur Verfügung gestellt. Die Beschaffung der Lehrmittel und des Therapiematerials ist Sache des Kantons.
+Die Dienste der Abteilung Logopäde werden für Kinder der Volksschule sowie
+bei Bedarf für Kinder im Vorschulalter erbracht.
+3
+Für die Durchführung der Therapie werden die Räumlichkeiten und das Mobiliar vom Standortschulträger unentgeltlich zur Verfügung gestellt. Für die Grösse
+des Logopädieraumes gilt der Richtwert von 30 m2. Die Beschaffung der Lehrmittel und des Therapiematerials ist Sache des Kantons.
 1
 
 §7
@@ -103,17 +103,18 @@ Im Speziellen gehören die schulärztlichen Untersuchungen nach Vorgaben des
 Kantonsärztlichen Dienstes zu seinem Auftrag.
 1
 
-§8
+§ 8 10
 
 Reihenuntersuchung
 
-Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig durchgeführt.
+Schulärztliche Reihenuntersuchungen werden regelmässig durchgeführt. Sie
+sind für die Schülerinnen und Schüler freiwillig.
 2
 
 614.211
 III. Personalrecht
 
-§ 9 10
+§ 9 11
 
 Grundsatz
 
@@ -124,7 +125,7 @@ Für die Angestellten der Abteilung Logopädie und das Therapiepersonal an den
 kantonalen Sonderschulen gilt das Personalrecht für die Lehrpersonen an der
 Volksschule, soweit diese Verordnung keine abweichenden Bestimmungen enthält.
 
-§ 10 11
+§ 10 12
 
 Arbeitsverhältnis
 a) Anstellungsbehörde
@@ -135,22 +136,22 @@ unbefristet.
 Das Amt für Volksschulen und Sport ist Anstellungsbehörde für die Angestellten der Abteilung Logopädie. Das Therapiepersonal an den kantonalen Sonderschulen wird von der Schulleitung angestellt.
 1
 
-§ 11 12
+§ 11 13
 
 b) Anforderungen
 
+1
 Die Anstellung als Logopädin oder Logopäde setzt einen von der EDK anerkannten Abschluss in Logopädie oder einen gleichwertigen Abschluss voraus.
 2
 Der Erziehungsrat entscheidet über die Anerkennung von Ausbildungsgängen
 und Diplomen; er berücksichtigt allfällige Richtlinien des Bundesamtes für
 Sozialversicherung.
-1
 
-§ 12 13
+§ 12 14
 
-§ 13 14
+§ 13 15
 
-§ 14 15
+§ 14 16
 
 Arbeitszeit
 
@@ -158,14 +159,20 @@ Arbeitszeit
 Die Arbeitszeit der voll beschäftigten Logopädinnen und Logopäden setzt sich
 zusammen aus:
 a) wöchentlich 21.75 Stunden Arbeit mit dem Kind bzw. therapeutische Tätigkeit während der vom Erziehungsrat festgelegten Schulwochen;
-2
-Bei einem Vollpensum ist eine Lektionen für Besprechungsaufwand anzurechnen.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2025
 
 3
 
 614.211
+b) der erforderlichen Zeit für Vor- und Nachbereitungen, Kontakte mit Eltern,
+Lehrpersonen und Behörden, den therapeutischen Einbezug der Eltern,
+interdisziplinäre Zusammenarbeit, Weiterbildung, Berichte und Gutachten,
+Administration sowie für alles, was der zweckmässigen Erfüllung der Aufgabe
+dient.
+2
+Bei einem Vollpensum ist eine Lektion für Besprechungsaufwand anzurechnen.
+
 § 15
 
 Altersentlastung
@@ -181,13 +188,13 @@ wobei die Arbeitszeit anteilmässig reduziert wird.
 Dieser Entlastungsanspruch entsteht mit Beginn des Schuljahres, in welchem
 diese Altersgrenzen erreicht werden.
 
-§ 16 16
+§ 16 17
 
 Einreihung
 
 Logopädinnen und Logopäden sowie das Therapiepersonal werden in die Lohnklasse Therapie (§ 35 Abs. 1 PGL) eingereiht.
 
-§ 17 17
+§ 17 18
 
 § 18
 
@@ -195,7 +202,7 @@ Arbeitsfreie Tage
 
 Arbeitsfrei sind die vom Kanton festgesetzten öffentlichen Ruhetage.
 
-§ 19 18
+§ 19 19
 
 Ferien
 
@@ -207,43 +214,47 @@ Logopädinnen und Logopäden sowie das Therapiepersonal können während
 eines Teils der Ferien zur Weiterbildung und zur Teilnahme an Konferenzen
 verpflichtet werden.
 
-§ 20 19
+§ 20 20
 
 Weiterbildung
 
 Logopädinnen und Logopäden haben bei einem Vollpensum durchschnittlich
 fünf Kurstage Weiterbildung pro Schuljahr zu besuchen.
-2
-Die Abteilungsleitung regelt die Einzelheiten der Kursbesuche. Sie kann Weiterbildung anordnen.
+
 1
 
-§ 21 20
+4
+
+614.211
+Die Abteilungsleitung regelt die Einzelheiten der Kursbesuche. Sie kann Weiterbildung anordnen.
+
+2
+
+§ 21 21
 
 Spesen
 
 Für die Angestellten der Abteilung Logopädie gilt die gleiche Spesenregelung
 wie für das Kantonspersonal.
-4
 
-614.211
 IV. Übergangs- und Schlussbestimmungen
-§ 22 21
-§ 23 22
+§ 22 22
+§ 23 23
 
 Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieses Erlasses wird das Reglement über die kantonalen
-Therapiedienste an den Volksschulen vom 10. Dezember 2002 23 aufgehoben.
-§ 24 24
+Therapiedienste an den Volksschulen vom 10. Dezember 2002 24 aufgehoben.
+§ 24 25
 
 Inkrafttreten
 
-Dieser Erlass tritt am 1. August 2006 in Kraft. 25
+Dieser Erlass tritt am 1. August 2006 in Kraft. 26
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
-Anhang: Umschreibung der Richtposition Therapie (§ 35 Abs. 1 PGL 26) 27
+Anhang: Umschreibung der Richtposition Therapie (§ 35 Abs. 1 PGL 27) 28
 
 Funktion:
 −
@@ -266,7 +277,14 @@ Diplom für Ergotherapie
 1
 
 GS 21-76 mit Änderungen vom 4. Dezember 2007 (VVzPBV; GS 21-155c), vom 17. Juni 2008
-(GS 22-14), vom 19. Juni 2012 (GS 23-40), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63h) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+(GS 22-14), vom 19. Juni 2012 (GS 23-40), vom 18. Dezember 2012 (VVzKindes- und Erwach-
+
+SRSZ 1.2.2025
+
+5
+
+614.211
+senenschutzrecht, GS 23-63h), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Juni 2024 (GS 27-40).
 2
 SRSZSRSZ 611.210.
 3
@@ -278,56 +296,54 @@ Abs. 1 in der Fassung vom 18. Dezember 2012.
 6
 Abs. 2 aufgehoben am 17. Juni 2008.
 7
-Überschrift, Einleitung, Bst. c, e und f (neu) in der Fassung vom 17. Juni 2008; Bst. a in der
-Fassung vom 18. Dezember 2012.
+Überschrift, Einleitung, Bst. c und f (neu) in der Fassung vom 17. Juni 2008; Bst. a in der
+Fassung vom 18. Dezember 2012; Bst. d und e in der Fassung vom 25. Juni 2024.
 8
 Aufgehoben am 17. Juni 2008.
 9
-Überschrift und Einleitung von Abs. 1 in der Fassung vom 17. Juni 2008.
+Überschrift und Einleitung von Abs. 1 in der Fassung vom 17. Juni 2008; Abs. 1 Bst. a, c, d
+und Abs. 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Juni 2024.
 10
-Abs. 1 in der Fassung vom 19. Juni 2012; Abs. 2 in der Fassung vom 17. Dezember 2013.
-SRSZ 1.1.2015
-
-5
-
-614.211
+Fassung vom 25. Juni 2024.
 11
-
+Abs. 1 in der Fassung vom 19. Juni 2012; Abs. 2 in der Fassung vom 17. Dezember 2013.
+12
 Fassung vom 19. Juni 2012.
-Abs. 1 in der Fassung vom 19. Juni 2012.
 13
-Aufgehoben am 19. Juni 2012.
+Abs. 1 in der Fassung vom 19. Juni 2012.
 14
 Aufgehoben am 19. Juni 2012.
 15
-Abs. 1 Bst. a in der Fassung vom und Abs. 2 neu eingefügt am 19. Juni 2012.
-16
-Fassung vom 17. Dezember 2013.
-17
 Aufgehoben am 19. Juni 2012.
+16
+Abs. 1 Bst. a in der Fassung vom und Abs. 2 neu eingefügt am 19. Juni 2012.
+17
+Fassung vom 17. Dezember 2013.
 18
-Fassung vom 19. Juni 2012.
+Aufgehoben am 19. Juni 2012.
 19
 Fassung vom 19. Juni 2012.
 20
 Fassung vom 19. Juni 2012.
 21
-Aufgehoben am 19. Juni 2012.
+Fassung vom 19. Juni 2012.
 22
-Fassung vom 17. Dezember 2013.
+Aufgehoben am 19. Juni 2012.
 23
-GS 20-348.
-24
 Fassung vom 17. Dezember 2013.
+24
+GS 20-348.
 25
+Fassung vom 17. Dezember 2013.
+26
 Abl 2006 1068; Änderungen vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2387),
 vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1327), vom 19. Juni 2012 am 1. August 2012
-(Abl 2012 1561), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) und vom 17.
-Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
-26
-SRSZ 612.110.
+(Abl 2012 1561), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Juni 2024 am 1. August
+2024 (Abl 2024 1655) in Kraft getreten.
 27
+SRSZ 612.110.
+28
 Fassung vom 17. Dezember 2013.
-12
 
 6
