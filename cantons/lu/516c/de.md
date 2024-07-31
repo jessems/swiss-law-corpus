@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516c"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern im Bereich der Berufsbildung"
 lang: "de"
-version: "2021-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516c/versions/3769/show_as_json"
+version: "2024-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516c/versions/4518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11875"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement<br>über die Ausbildung der Pädagogischen Hochschule Luzern im
 
 (PH-Berufsbildungsreglement)
 
-vom 14.02.2014 (Stand 01.08.2021)
+vom 14.02.2014 (Stand 01.08.2024)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -67,6 +67,10 @@ beschliesst:
 <sup>2</sup> Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Prorektorin oder der Prorektor Weiterbildung kann von den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen. \*
 
 <sup>3</sup> Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
+
+###### Art. 4b \* Sprachennachweis
+
+<sup>1</sup> Von Bewerberinnen und Bewerbern eines SBFI-anerkannten Studiengangs, deren Erstsprache nicht Deutsch ist, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des Gemeinsamen europäischen Referenzrahmens für Sprache, verlangt. Bewerberinnen und Bewerber, welche die für die Aufnahme anerkannten Vorbildungsausweise an einer Schule mit der Unterrichtssprache Deutsch erworben haben, können davon ausgenommen werden.
 
 ###### Art. 5 Anerkennung von Vorleistungen
 
@@ -133,7 +137,7 @@ beschliesst:
 
 <sup>2</sup> Die Diplom- oder Zertifikatsurkunde wird von der Rektorin oder vom Rektor unterzeichnet. Sind andere anerkannte Hochschulen oder Bildungsinstitutionen an der Organisation und Durchführung eines Studiengangs beteiligt, kann ein gemeinsames Diplom oder Zertifikat ausgestellt werden. Es wird von der Rektorin oder vom Rektor der PH Luzern sowie von den zuständigen Organen der beteiligten Hochschulen oder Bildungsinstitutionen unterzeichnet.
 
-<sup>3</sup> Der mit dem Diplom oder Zertifikat verliehene Titel richtet sich nach den massgebenden Vorgaben des Bundes.[^4]
+<sup>3</sup> Der mit dem Diplom oder Zertifikat verliehene Titel richtet sich nach den massgebenden Vorgaben des Bundes. \*
 
 <sup>4</sup> Zusätzlich zum Diplom oder Zertifikat werden folgende Dokumente ausgestellt:
 
@@ -221,7 +225,7 @@ beschliesst:
 
 ###### Art. 24 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^5] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^4] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
@@ -237,7 +241,7 @@ beschliesst:
 
 ###### Art. 26 Inkrafttreten
 
-<sup>1</sup> Das Berufsbildungsreglement tritt am 1. August 2014 in Kraft. Es ist durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen.[^6]
+<sup>1</sup> Das Berufsbildungsreglement tritt am 1. August 2014 in Kraft. Es ist durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen.[^5]
 
 <sup>2</sup> Das Berufsbildungsreglement ist zu veröffentlichen.
 
@@ -250,6 +254,8 @@ G 2014 168
 | Erlass | 14.02.2014 | 01.08.2014 | Erstfassung | G 2014 168 |
 | Art. 4a | 30.05.2018 | 01.08.2018 | eingefügt | G 2018-041 |
 | Art. 4a Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-051 |
+| Art. 4b | 26.04.2024 | 01.08.2024 | eingefügt | G 2024-025 |
+| Art. 13 Abs. 3 | 26.04.2024 | 01.08.2024 | geändert | G 2024-025 |
 | Art. 21 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-051 |
 | Art. 21 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-051 |
 | Art. 23 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-051 |
@@ -266,10 +272,11 @@ G 2014 168
 | 01.06.2021 | 01.08.2021 | Art. 21 Abs. 2 | geändert | G 2021-051 |
 | 01.06.2021 | 01.08.2021 | Art. 23 Abs. 1 | geändert | G 2021-051 |
 | 01.06.2021 | 01.08.2021 | Art. 23 Abs. 2 | geändert | G 2021-051 |
+| 26.04.2024 | 01.08.2024 | Art. 4b | eingefügt | G 2024-025 |
+| 26.04.2024 | 01.08.2024 | Art. 13 Abs. 3 | geändert | G 2024-025 |
 
 [^1]: SRL Nr. 516
 [^2]: Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 (SR 412.10); Verordnung über die Berufsbildung (Berufsbildungsverordnung, BBV) vom 19. November 2003 (SR 412.101); Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) vom 11. März 2005 (SR 412.101.61); Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 (SR 412.103.1). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
-[^3]: Rahmenlehrpläne für Berufsbildungsverantwortliche des Bundesamtes für Berufsbildung und Technologie (BBT) vom 1. Februar 2011 (neu: Staatssekretariat für Bildung, Forschung und Innovation, SBFI).
-[^4]: Merkblatt Diplome von anerkannten Bildungsgängen des Bundesamtes für Berufsbildung und Technologie (BBT)
-[^5]: SRL Nr. 40
-[^6]: Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 21. Februar 2014.
+[^3]: Rahmenlehrpläne für Berufsbildungsverantwortliche des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 1. März 2025.
+[^4]: SRL Nr. 40
+[^5]: Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 21. Februar 2014.
