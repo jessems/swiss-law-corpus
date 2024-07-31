@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Ordinanza del 28 settembre 2007 sugli emolumenti dell'Ufficio federale dell'aviazione civile (OEm-UFAC)"
 short: "OEm-UFAC"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2007-720-20210301-it-xml-2.xml"
+version: "2024-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2007-720-20240801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dell’aviazione civile
 
 (OEm-UFAC)
 
-del 28 settembre 2007 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
+del 28 settembre 2007 (Stato 1° agosto 2024)
 
 Il Consiglio federale svizzero,
 
@@ -639,13 +639,28 @@ Per il trattamento di una domanda per il rilascio, il rinnovo o la modifica di u
 
 - [tab] <sup>3</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
 
+# Sezione 6a:[^66] Certificazione, sorveglianza e registrazione dei fornitori di servizi concernenti lo U-space
+
+###### Art. 44a
+
+<sup>1</sup> Per la certificazione di un fornitore di servizi U-space e dei fornitori di servizi comuni di informazione, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+
+|  | Emolumento<br>minimo<br>Fr. | Emolumento<br>massimo<br>Fr. |
+|---|---|---|
+| a. per il rilascio | 10 000. – | 170 000. – |
+| b. per la modifica, la limitazione, la sospensione o la revoca | 100.– | 50 000. – |
+| c. per la vigilanza corrente (per prestazione) | 500.– | 50 000. – |
+| d. per le ispezioni straordinarie | 500.– | 50 000. – |
+
+<sup>2</sup> Per la registrazione dei fornitori di servizi U-space e dei fornitori unici di servizi comuni di informazione è riscosso un emolumento di 50 franchi.
+
 # Sezione 7: ...
 
-###### Art. 45[^66]
+###### Art. 45[^67]
 
 # Sezione 8: Organismi di formazione
 
-###### Art. 46[^67] Personale aeronavigante
+###### Art. 46[^68] Personale aeronavigante
 
 <sup>1</sup> Per la certificazione o l’autorizzazione di organismi di formazione o di dispositivi e sistemi di addestramento per il personale aeronavigante, gli emolumenti vengono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
 
@@ -655,22 +670,22 @@ Per il trattamento di una domanda per il rilascio, il rinnovo o la modifica di u
 | b. per l’approvazione di ogni modifica, limitazione o ritiro | 200.– | 250 000.– |
 | c. per la vigilanza corrente (per prestazione) | 300.– | 20 000.– |
 
-<sup>1bis</sup> Per ognuno dei controlli ricorrenti eseguiti nel quadro della vigilanza sui dispositivi di addestramento delle procedure di volo e navigazione (FNPT) è riscosso un emolumento di 1500 franchi.[^68]
+<sup>1bis</sup> Per ognuno dei controlli ricorrenti eseguiti nel quadro della vigilanza sui dispositivi di addestramento delle procedure di volo e navigazione (FNPT) è riscosso un emolumento di 1500 franchi.[^69]
 
 <sup>2</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
 
-<sup>3</sup> Se i controlli ricorrenti eseguiti nel quadro della vigilanza sugli FNPT causano un onere sproporzionato, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.[^69]
+<sup>3</sup> Se i controlli ricorrenti eseguiti nel quadro della vigilanza sugli FNPT causano un onere sproporzionato, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.[^70]
 
 ###### Art. 47 Personale di manutenzione
 
-<sup>1</sup> Per l’approvazione di un organismo di formazione per il personale di manutenzione, compresa la domanda per l’approvazione dell’organismo, del programma di formazione e del regolamento della scuola, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^70]
+<sup>1</sup> Per l’approvazione di un organismo di formazione per il personale di manutenzione, compresa la domanda per l’approvazione dell’organismo, del programma di formazione e del regolamento della scuola, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^71]
 
 |  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
 | a. per il rilascio | 1000.– | 100 000.– |
-| b.[^71] per l’estensione o la modifica | 200.– | 100 000.– |
-| c.[^72] per la vigilanza corrente (per prestazione) | 200.– | 50 000.– |
-| d.[^73] per le ispezioni straordinarie | 200.– | 50 000.– |
+| b.[^72] per l’estensione o la modifica | 200.– | 100 000.– |
+| c.[^73] per la vigilanza corrente (per prestazione) | 200.– | 50 000.– |
+| d.[^74] per le ispezioni straordinarie | 200.– | 50 000.– |
 
 <sup>2</sup> Il trattamento della domanda per l’approvazione del manuale di esercizio e l’esame di esercizio sono compresi nell’emolumento.
 
@@ -690,7 +705,7 @@ Gli impianti seguenti sono considerati infrastrutture aeronautiche ai sensi dell
 - a. gli aeroporti;
 - b. i campi di aviazione;
 - c. gli eliporti;
-- d. gli aerodromi militari, purché siano aperti a una coutenza a fini civili ai sensi dell’articolo 30 dell’ordinanza del 23 novembre 1994[^74] sull’infrastruttura aeronautica (OSIA);
+- d. gli aerodromi militari, purché siano aperti a una coutenza a fini civili ai sensi dell’articolo 30 dell’ordinanza del 23 novembre 1994[^75] sull’infrastruttura aeronautica (OSIA);
 - e. gli impianti della sicurezza aerea.
 
 ###### Art. 49 Emolumenti per gli impianti
@@ -706,7 +721,7 @@ Gli impianti seguenti sono considerati infrastrutture aeronautiche ai sensi dell
 | e. per l’allestimento di un catasto dei rumori | 250.– | 150 000.– |
 | f. per la delimitazione delle zone riservate e gli allineamenti | 200.– | 50 000.– |
 | g. per i piani delle zone di sicurezza | 200.– | 50 000.– |
-| h. per le costruzioni non sottoposte alla procedura di approvazione dei piani ai sensi dell’art. 28 OSIA[^75] | 200.– | 10 000.– |
+| h. per le costruzioni non sottoposte alla procedura di approvazione dei piani ai sensi dell’art. 28 OSIA[^76] | 200.– | 10 000.– |
 
 <sup>2</sup> Per il trattamento di una domanda per l’approvazione di progetti secondo i criteri della tecnica aeronautica ai sensi dell’articolo 29 OSIA, un emolumento è calcolato secondo il tempo impiegato nei limiti di un quadro tariffario da 150 a 10 000 franchi.
 
@@ -724,13 +739,13 @@ Per le decisioni e le prestazioni relative alla vigilanza degli impianti dell’
 
 ###### Art. 52 Diritto previgente: abrogazione
 
-L’ordinanza del 25 settembre 1989[^76] sulle tasse dell’Ufficio federale dell’aviazione civile è abrogata.
+L’ordinanza del 25 settembre 1989[^77] sulle tasse dell’Ufficio federale dell’aviazione civile è abrogata.
 
 ###### Art. 53 Disposizione transitoria
 
 Gli emolumenti per gli atti amministrativi avviati al momento dell’entrata in vigore della presente ordinanza, ma non ancora conclusi, sono retti dal diritto previgente.
 
-###### Art. 53a[^77] Disposizione transitoria della modifica del 28 ottobre 2015
+###### Art. 53a[^78] Disposizione transitoria della modifica del 28 ottobre 2015
 
 Gli emolumenti per gli atti amministrativi avviati al momento della modifica del 28 ottobre 2015, ma non ancora conclusi, sono retti dal diritto previgente.
 
@@ -803,15 +818,16 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 [^63]: RS 748.132.3
 [^64]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
 [^65]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
-[^66]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° mar. 2021 (RU 2021 83).
-[^67]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^68]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^66]: Introdotto dal n. III dell’O del 14 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 297).
+[^67]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° mar. 2021 (RU 2021 83).
+[^68]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^69]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
-[^70]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^70]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
 [^71]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^72]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^72]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^73]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^74]: RS 748.131.1
+[^74]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
 [^75]: RS 748.131.1
-[^76]: [RU 1989 2216, 1993 2749, 1995 5219, 1997 2779 n. II 53, 2003 1195 e 2005 2695 n. II 5]
-[^77]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^76]: RS 748.131.1
+[^77]: [RU 1989 2216, 1993 2749, 1995 5219, 1997 2779 n. II 53, 2003 1195 e 2005 2695 n. II 5]
+[^78]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
