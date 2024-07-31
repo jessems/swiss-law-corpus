@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/232539/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/241964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Vergütungen für die Inhaberinnen und Inhaber
 von Nebenämtern und für die Mitglieder von kantonalen
 Arbeitsgruppen
-Vom 23. März 2010 (Stand 1. Januar 2021)
+Vom 23. März 2010 (Stand 1. August 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 40 Abs. 1 und § 41 Abs. 1 des Dekrets zum Personalgesetz vom
 8. Juni 20001),
@@ -347,39 +347,38 @@ Die Festsetzung der Vergütung für die vorsitzende Person sowie deren Stellvert
 
 GS 37.0044
 
-7
-
 158.12
 
-§ 17
-Schulräte der Sekundarstufe I
-1
-Das Präsidium erhält für Plenarsitzungen CHF 70.– pro Stunde vergütet.
-2
-Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500.–
-sowie CHF 120.– pro Klasse vergütet.
-3
-Das protokollführende Mitglied erhält für die Protokollführung von Plenarsitzungen CHF 52.50 pro Stunde vergütet.
-4
-Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrats
-CHF 35.– pro Stunde vergütet.
-5
-Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden
-mit CHF 70.– pro Plenarsitzung vergütet.
+7
+§ 17 *
+
+…
+
 § 18
-Schulräte der Sekundarstufe II
+Schulräte der Sekundarstufen I und II *
 1
-Das Präsidium erhält für Plenarsitzungen CHF 70.– pro Stunde vergütet.
+Das Präsidium erhält für Plenarsitzungen sowie für die Mitwirkung an den Mitarbeitendengesprächen mit der Rektorin oder dem Rektor CHF 70.– pro Stunde vergütet. *
 2
 Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500.–
 vergütet.
 3
 Das Präsidium erhält für Subkommissionssitzungen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrats CHF 35.– pro Stunde vergütet.
 4
-Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Präsidiums CHF 35.– pro Stunde vergütet.
+Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Präsidiums CHF 35.– pro Stunde vergütet. Diese
+Entschädigung gilt für alle Mitglieder mit oder ohne Stimmrecht mit Ausnahme
+der Vertretung der zuständigen Dienststelle und der Vertretung der Schulleitung. *
 5
 Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden
 mit CHF 70.– pro Plenarsitzung vergütet.
+6
+Die Protokollführung durch ein Mitglied des Schulrats wird mit CHF 52.50 pro
+Stunde vergütet. *
+§ 18a *
+
+Vertretungen in Wahlgremien zur Anstellung von Schulleitungsmitgliedern auf den Sekundarstufen I und II
+1
+Die Vertretungen des Schulrats, des Lehrerinnen- und Lehrerkonvents sowie
+auf der Sekundarstufe II der Schülerinnen und Schüler in Wahlgremien zur Anstellung von Mitgliedern der Schulleitungen erhalten für ihre Tätigkeit im Wahlgremium CHF 35.– pro Stunde.
 § 19
 
 Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen
@@ -399,10 +398,6 @@ vergütet. *
 2
 Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden
 mit CHF 100.– pro Plenarsitzung vergütet. *
-3
-Die Vergütung der Arbeit des Präsidiums einer bildungsrätlichen Kommission
-im Auftrag des Bildungsrats, welches ein Mitglied des Bildungsrats übernimmt,
-wird mit dem Entscheid zum Projektauftrag der Bildungs-, Kultur- und Sportdirektion geregelt. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0044
@@ -410,6 +405,11 @@ GS 37.0044
 8
 
 158.12
+
+Die Vergütung der Arbeit des Präsidiums einer bildungsrätlichen Kommission
+im Auftrag des Bildungsrats, welches ein Mitglied des Bildungsrats übernimmt,
+wird mit dem Entscheid zum Projektauftrag der Bildungs-, Kultur- und Sportdirektion geregelt. *
+3
 
 § 21
 Tripartite Kommission Flankierende Massnahmen
@@ -456,9 +456,6 @@ Die Präsidentin oder der Präsident erhält einen Zuschlag von CHF 120.– pro
 Sitzung.
 3
 Die Übernahme des Referats wird mit einem durch das Präsidium festzusetzenden Zuschlag von CHF 50–200.– pro Referat vergütet.
-4
-In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Refe rat entsprechend der Beanspruchung angemessen erhöhen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0044
@@ -466,6 +463,9 @@ GS 37.0044
 158.12
 
 9
+
+In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Refe rat entsprechend der Beanspruchung angemessen erhöhen.
+4
 
 § 25 *
 Notariatskommission
@@ -524,7 +524,6 @@ Zentrale Aufsichtskommission für Familienzulagen
 Die Mitglieder erhalten für die Prüfung der Geschäfts- und Revisionsberichte
 der zugelassenen Familienausgleichskassen eine pauschale Jahresvergütung
 von CHF 430.–.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0044
@@ -857,6 +856,66 @@ geändert
 
 GS 2020.087
 
+19.12.2023
+
+01.08.2024
+
+§ 17
+
+aufgehoben
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 18
+
+Titel geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 18 Abs. 4
+
+geändert
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 18 Abs. 6
+
+eingefügt
+
+GS 2024.003
+
+19.12.2023
+
+01.08.2024
+
+§ 18a
+
+eingefügt
+
+GS 2024.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0044
@@ -1025,6 +1084,66 @@ GS 38.90
 aufgehoben
 
 wg. GS 37.1145
+
+§ 17
+
+19.12.2023
+
+01.08.2024
+
+aufgehoben
+
+GS 2024.003
+
+§ 18
+
+19.12.2023
+
+01.08.2024
+
+Titel geändert
+
+GS 2024.003
+
+§ 18 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 18 Abs. 4
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
+
+§ 18 Abs. 6
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
+
+§ 18a
+
+19.12.2023
+
+01.08.2024
+
+eingefügt
+
+GS 2024.003
 
 § 20 Abs. 1
 
