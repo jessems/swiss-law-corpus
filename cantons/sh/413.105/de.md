@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.105"
 title: "Verordnung des Erziehungsrates betreffend die Lehrerkonferenzen der Kantonsschule"
 lang: "de"
-version: "2022-10-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.105/versions/1684/show_as_json"
+version: "2024-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.105/versions/1840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14581"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Erziehungsrates betreffend die Lehrerkonferenzen der Kantonsschul
 
 (Konferenzreglement der Kantonsschule)
 
-Vom 24.10.2001 (Stand 01.10.2022)
+Vom 24.10.2001 (Stand 01.08.2024)
 
 Der Erziehungsrat des Kantons Schaffhausen,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 2 Kantonsschulkonferenz
 
-<sup>1</sup> Alle konferenzpflichtigen Lehrpersonen gemäss § 9 Abs. 1 bilden zusammen die Kantonsschulkonferenz. Sie wird vom Rektor bzw. von der Rektorin einberufen und geleitet.
+<sup>1</sup> Alle konferenzpflichtigen Lehrpersonen gemäss § 9 Abs. 1 bilden zusammen die Kantonsschulkonferenz. Sie wird vom Rektor bzw. von der Rektorin einberufen und vom Präsidenten bzw. von der Präsidentin des Konferenzvorstandes geleitet. \*
 
 <sup>2</sup> Der Konferenz sind Angelegenheiten zur Beratung und Stellungnahme zu unterbreiten, die für die Schule von erheblicher Bedeutung sind.
 
@@ -114,7 +114,7 @@ beschliesst:
 
 ###### § 9 Konferenzrecht und ‑pflicht
 
-<sup>1</sup> Zur Teilnahme an der Kantonsschul-, Maturitätsschul- und Fachmittelschulkonferenz sind alle Lehrpersonen, die acht oder mehr Wochenlektionen an der Kantonsschule bzw. in der entsprechenden Abteilung unterrichten, verpflichtet. Sie sind in den entsprechenden Konferenzen stimm- und wahlberechtigt. \*
+<sup>1</sup> Zur Teilnahme an der Kantonsschul-, Maturitätsschul- und Fachmittelschulkonferenz sind alle Lehrpersonen, die acht oder mehr Wochenlektionen an der Kantonsschule bzw. in der entsprechenden Abteilung unterrichten, verpflichtet. Sie sind in den entsprechenden Konferenzen stimm- und wahlberechtigt. Lehrpersonen mit einem kleineren Pensum können sich jeweils zu Beginn eines Schuljahres der Konferenzpflicht der Kantonsschulkonferenz unterstellen und haben damit die gleichen Rechte und Pflichten wie alle konferenzpflichtigen Lehrpersonen. \*
 
 <sup>2</sup> Zur Teilnahme an allen übrigen Konferenzen sind alle eingeladenen Lehrpersonen unabhängig vom Pensum verpflichtet. Sie sind in den entsprechenden Konferenzen stimm- und wahlberechtigt.
 
@@ -175,6 +175,8 @@ Abl. 2001, S. 1639
 | 26.07.2007 | 01.08.2007 | § 11 Abs. 1 | geändert | Abl. 2007, S. 1195 |
 | 26.07.2007 | 01.08.2007 | § 11 Abs. 3 | aufgehoben | Abl. 2007, S. 1195 |
 | 21.09.2022 | 01.10.2022 | § 2 Abs. 3, d) | aufgehoben | Abl. 2022, S. 1808 |
+| 26.06.2024 | 01.08.2024 | § 2 Abs. 1 | geändert | Abl. 05.07.2024, S. 13 |
+| 26.06.2024 | 01.08.2024 | § 9 Abs. 1 | geändert | Abl. 05.07.2024, S. 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,6 +184,7 @@ Abl. 2001, S. 1639
 |---|---|---|---|---|
 | Erlass | 24.10.2001 | 01.01.2002 | Erstfassung | Abl. 2001, S. 1639 |
 | § 1 | 26.07.2007 | 01.08.2007 | totalrevidiert | Abl. 2007, S. 1195 |
+| § 2 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | Abl. 05.07.2024, S. 13 |
 | § 2 Abs. 3, d) | 21.09.2022 | 01.10.2022 | aufgehoben | Abl. 2022, S. 1808 |
 | § 2 Abs. 3, e) | 26.07.2007 | 01.08.2007 | geändert | Abl. 2007, S. 1195 |
 | § 2 Abs. 3, f) | 26.07.2007 | 01.08.2007 | geändert | Abl. 2007, S. 1195 |
@@ -195,6 +198,7 @@ Abl. 2001, S. 1639
 | § 5 Abs. 2 | 26.07.2007 | 01.08.2007 | geändert | Abl. 2007, S. 1195 |
 | § 6 | 26.07.2007 | 01.08.2007 | totalrevidiert | Abl. 2007, S. 1195 |
 | § 9 Abs. 1 | 26.07.2007 | 01.08.2007 | geändert | Abl. 2007, S. 1195 |
+| § 9 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | Abl. 05.07.2024, S. 13 |
 | § 11 Abs. 1 | 26.07.2007 | 01.08.2007 | geändert | Abl. 2007, S. 1195 |
 | § 11 Abs. 3 | 26.07.2007 | 01.08.2007 | aufgehoben | Abl. 2007, S. 1195 |
 
