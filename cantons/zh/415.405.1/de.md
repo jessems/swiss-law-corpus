@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "415.405.1"
-title: "Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Zürich"
+title: "Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Theologischen und Religionswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/415.405.1-117.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/415.405.1-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23343"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Zürich (RVO ThF)
+Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Theologischen und Religionswissenschaftlichen Fakultät der Universität Zürich (RVO TRF)[^1]
 
-(vom 27. August 2018)[^1][^2]
+(vom 27. August 2018)[^2][^3]
 
 Der Universitätsrat beschliesst:
 
@@ -22,7 +22,7 @@ Der Universitätsrat beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Rahmenverordnung regelt das Bachelor- und Masterstudium an der Theologischen Fakultät der Universität Zürich (UZH).
+<sup>1</sup> Diese Rahmenverordnung regelt das Bachelor- und Masterstudium an der Theologischen und Religionswissenschaftlichen Fakultät der Universität Zürich (UZH).[^1]
 
 <sup>2</sup> Fakultätsübergreifende Studiengänge sowie hochschulübergreifende Double- und Joint-Degree-Studiengänge werden in separaten Rahmenverordnungen geregelt.
 
@@ -40,10 +40,11 @@ Einzelheiten werden in den Studienordnungen geregelt.
 
 ###### § 4 Studienangebot
 
-<sup>1</sup> Die Fakultät bietet folgende Bachelorstudiengänge im Umfang von 180 ECTS Credits an:
+<sup>1</sup> Die Fakultät bietet folgende Bachelorstudiengänge im Umfang von 180 ECTS Credits an:[^1]
 
 - Bachelor of Theology,
-- Bachelor of Arts in Religionswissenschaft.
+- Bachelor of Arts in Religionswissenschaft,
+- Bachelor of Arts in Religious Studies and Theology.
 
 <sup>2</sup> Die Fakultät bietet auf Bachelorstufe Minor-Studienprogramme im Umfang von 60 und 30 ECTS Credits für Studierende anderer Fakultäten an.
 
@@ -58,10 +59,11 @@ Einzelheiten werden in den Studienordnungen geregelt.
 
 ###### § 5 Bezeichnung der Abschlüsse
 
-<sup>1</sup> Die Fakultät verleiht für einen erfolgreich abgeschlossenen Bachelorstudiengang die Grade mit folgenden Bezeichnungen:
+<sup>1</sup> Die Fakultät verleiht für einen erfolgreich abgeschlossenen Bachelorstudiengang die Grade mit folgenden Bezeichnungen:[^1]
 
 - Bachelor of Theology UZH,
-- Bachelor of Arts UZH in Religionswissenschaft.
+- Bachelor of Arts UZH in Religionswissenschaft,
+- Bachelor of Arts UZH in Religious Studies and Theology.
 
 <sup>2</sup> Die Fakultät verleiht für einen erfolgreich abgeschlossenen Masterstudiengang die Grade mit folgenden Bezeichnungen:
 
@@ -72,12 +74,12 @@ Einzelheiten werden in den Studienordnungen geregelt.
 
 <sup>3</sup> Die Fakultät kann die wissenschaftlichen Ausrichtungen mit dem Zusatz «in» in der Bezeichnung des Grades präzisieren.
 
-| <sup>4</sup>Die Grade werden wie folgt abgekürzt: |  |
-|---|---|
-| – Bachelor of Theology UZH | BTh UZH |
-| – Bachelor of Arts UZH | BA UZH |
-| – Master of Theology UZH | MTh UZH |
-| – Master of Arts UZH | MA UZH |
+<sup>4</sup> Die Grade werden wie folgt abgekürzt:
+
+- Bachelor of Theology UZH BTh UZH
+- Bachelor of Arts UZH BA UZH
+- Master of Theology UZH MTh UZH
+- Master of Arts UZH MA UZH
 
 ## B. Allgemeines zum Studium
 
@@ -100,7 +102,7 @@ Einzelheiten werden in den Studienordnungen geregelt.
 
 ###### § 8 Zulassung
 
-Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 27. August 2018[^3] massgebend.
+Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 27. August 2018[^4] massgebend.
 
 ###### § 9 Studium und Behinderung
 
@@ -110,11 +112,11 @@ Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung 
 
 <sup>3</sup> Die Gewährung rückwirkender Massnahmen ist ausgeschlossen.
 
-###### § 10 Sprache
+###### § 10[^1] Sprache
 
-<sup>1</sup> Die Sprache der Lehrveranstaltungen auf Bachelorstufe ist grundsätzlich Deutsch. Einzelne Lehrveranstaltungen können auf Englisch oder Französisch erfolgen.
+<sup>1</sup> Die Sprache der Lehrveranstaltungen auf Bachelorstufe ist grundsätzlich Deutsch oder Englisch. Einzelne Lehrveranstaltungen können in anderen Sprachen erfolgen.
 
-<sup>2</sup> Die Sprache der Lehrveranstaltungen auf Masterstufe ist grundsätzlich Deutsch. Einzelne Veranstaltungen können auf Englisch oder Französisch erfolgen.
+<sup>2</sup> Die Sprache der Lehrveranstaltungen auf Masterstufe ist grundsätzlich Deutsch oder Englisch. Einzelne Veranstaltungen können in anderen Sprachen erfolgen.
 
 <sup>3</sup> Die Leistungsnachweise werden grundsätzlich in derjenigen Sprache durchgeführt und erbracht, in der die betreffenden Lehrveranstaltungen durchgeführt werden.
 
@@ -134,7 +136,7 @@ Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung 
 
 Studentische Arbeiten können zum Zweck der Überprüfung auf Plagiate unter Einsatz entsprechender Software bearbeitet werden. Zu diesem Zweck können geeignete Dienstleister im In- oder Ausland beauftragt werden.
 
-§§ 13 und 14.[^4]
+§§ 13 und 14.[^5]
 
 ###### § 15 Informationspflicht
 
@@ -190,9 +192,8 @@ Die Studiendekanin oder der Studiendekan bestimmt für sämtliche Module Modulve
 
 ###### § 22 Arten der Leistungsnachweise
 
-<sup>1</sup> Leistungsnachweise sind insbesondere:
+<sup>1</sup> Leistungsnachweise sind insbesondere: – mündliche, schriftliche oder praktische Prüfungen,
 
-- mündliche, schriftliche oder praktische Prüfungen,
 - schriftliche Arbeiten,
 - Referate,
 - dokumentierte aktive Teilnahme an den Lehrveranstaltungen,
@@ -314,7 +315,7 @@ Die Bachelorstudiengänge vermitteln den Studierenden Grundlagenwissen und die F
 
 <sup>2</sup> Die Bachelorarbeit ist in deutscher oder englischer Sprache zu verfassen. Die Studienordnungen können Ausnahmen vorsehen.
 
-<sup>3</sup> Die Wiederholung einer ungenügenden Bachelorarbeit richtet sich nach §§ 27ff.
+<sup>3</sup> Die Wiederholung einer ungenügenden Bachelorarbeit richtet sich nach §§ 27 ff.
 
 <sup>4</sup> Die Studienordnungen regeln die Einzelheiten, insbesondere die Ausarbeitungsmodalitäten, Betreuung und Begutachtung der Bachelorarbeit.
 
@@ -353,7 +354,7 @@ Die Masterstudiengänge vermitteln den Studierenden vertiefte fachliche Kenntnis
 
 <sup>2</sup> Die Masterarbeit ist in deutscher oder englischer Sprache zu verfassen. Die Studienordnungen können Ausnahmen vorsehen.
 
-<sup>3</sup> Die Wiederholung einer ungenügenden Masterarbeit richtet sich nach §§ 27ff.
+<sup>3</sup> Die Wiederholung einer ungenügenden Masterarbeit richtet sich nach §§ 27 ff.
 
 <sup>4</sup> Die Studienordnungen regeln die Einzelheiten, insbesondere die Ausarbeitungsmodalitäten, Betreuung und Begutachtung der Masterarbeit.
 
@@ -416,13 +417,13 @@ Gleiche oder inhaltlich ähnliche Module bzw. Studienleistungen können nicht me
 
 ###### § 49 Verleihung des Bachelorgrades
 
-<sup>1</sup> Der Bachelorgrad wird durch die Fakultät verliehen, wenn nach Massgabe der Rahmenverordnung und der Studienordnungen 180 ECTS Credits erworben worden sind. Davon muss mindestens die Hälfte der für das Major-Studienprogramm bzw. Mono-Studienprogramm erforderlichen Studienleistungen (in ECTS Credits) an der Theologischen Fakultät der UZH erbracht worden sein.
+<sup>1</sup> Der Bachelorgrad wird durch die Fakultät verliehen, wenn nach Massgabe der Rahmenverordnung und der Studienordnungen 180 ECTS Credits erworben worden sind. Davon muss mindestens die Hälfte der für das Major-Studienprogramm bzw. Mono-Studienprogramm erforderlichen Studienleistungen (in ECTS Credits) an der Theologischen und Religionswissenschaftlichen Fakultät der UZH erbracht worden sein.[^1]
 
 <sup>2</sup> Die Verleihung des Grades erfolgt durch die Aushändigung der unterzeichneten Diplomurkunde.
 
 ###### § 50 Verleihung des Mastergrades
 
-<sup>1</sup> Der Mastergrad wird durch die Fakultät verliehen, wenn nach Massgabe der Rahmenverordnung und der Studienordnungen 120 ECTS Credits erworben worden sind. Davon muss mindestens die Hälfte der für das Major-Studienprogramm bzw. Mono-Studienprogramm erforderlichen Studienleistungen (in ECTS Credits) an der Theologischen Fakultät der UZH erbracht worden sein.
+<sup>1</sup> Der Mastergrad wird durch die Fakultät verliehen, wenn nach Massgabe der Rahmenverordnung und der Studienordnungen 120 ECTS Credits erworben worden sind. Davon muss mindestens die Hälfte der für das Major-Studienprogramm bzw. Mono-Studienprogramm erforderlichen Studienleistungen (in ECTS Credits) an der Theologischen und Religionswissenschaftlichen Fakultät der UZH erbracht worden sein.[^1]
 
 <sup>2</sup> Die Verleihung des Grades erfolgt durch die Aushändigung der unterzeichneten Diplomurkunde.
 
@@ -485,7 +486,8 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlus
 
 <sup>3</sup> Die Bestimmungen in §§ 49 und 50 zu den mindestens an der UZH zu erbringenden ECTS Credits gelten für Studierende, die das Bachelor- bzw. Masterstudium mit Inkrafttreten dieser Rahmenverordnung aufgenommen haben.
 
-[^1]: OS 73, 487; Begründung siehe ABl 2018-09-14.
-[^2]: Inkrafttreten: 1. August 2019.
-[^3]: LS 415.31.
-[^4]: Aufgehoben durch URB vom 28. Februar 2022 (OS 77, 213; ABl 2022-03-18). In Kraft seit 1. August 2022.
+[^1]: Fassung gemäss URB vom 21. Mai 2024 (OS 79, 257; ABl 2024-06-07). In Kraft seit 1. August 2024.
+[^2]: OS 73, 487; Begründung siehe ABl 2018-09-14.
+[^3]: Inkrafttreten: 1. August 2019.
+[^4]: LS 415.31.
+[^5]: Aufgehoben durch URB vom 28. Februar 2022 (OS 77, 213; ABl 2022-03-18). In Kraft seit 1. August 2022.
