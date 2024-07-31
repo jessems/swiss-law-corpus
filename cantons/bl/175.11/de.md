@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.11"
 title: "Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.11/versions/3731/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.11/versions/3860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2972"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Verwaltungsverfahrensgesetz Basel-Landschaft
 
 (Vo VwVG BL)
 
-Vom 30.11.2004 (Stand 01.01.2018)
+Vom 30.11.2004 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -188,7 +188,10 @@ beschliesst:
 <sup>1</sup> Der Bildungs-, Kultur- und Sportdirektion obliegt die Verfahrensleitung bei Beschwerden gegen:
 
 - a. Verfügungen der Gemeindebehörden, die den sachlichen Zuständigkeitsbereich der Bildungs-, Kultur- und Sportdirektion betreffen;
-- b. Verfügungen der Schulräte, der Prüfungskonferenzen und der Prüfungskommissionen für die Lehrabschlussprüfungen, die gestützt auf die Berufsbildungsgesetzgebung oder die Personalgesetzgebung ergehen.
+- b. \* Verfügungen der Schulräte der kommunalen Schulen;
+- c. \* Verfügungen der Schulleitungen der kantonalen Schulen in personalrechtlichen Angelegenheiten und bei Schulausschlüssen;
+- d. \* Verfügungen der Schulräte der kantonalen Schulen bei schülerinnen- und schülerbezogenen bzw. lernendenbezogenen Angelegenheiten ausser bei Schulausschlüssen;
+- e. \* Verfügungen der Prüfungskommissionen für die Lehrabschlussprüfungen, die gestützt auf die Berufsbildungsgesetzgebung oder die Personalgesetzgebung ergehen.
 
 ###### § 21 Landeskanzlei
 
@@ -361,6 +364,10 @@ GS 35.0327
 | 19.12.2017 | 01.01.2018 | § 22 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.086 |
 | 19.12.2017 | 01.01.2018 | § 22 Abs. 2 | geändert | GS 2017.086 |
 | 19.12.2017 | 01.01.2018 | § 27 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.086 |
+| 19.12.2023 | 01.08.2024 | § 20 Abs. 1, Bst. b. | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 20 Abs. 1, Bst. c. | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 20 Abs. 1, Bst. d. | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 20 Abs. 1, Bst. e. | eingefügt | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -392,6 +399,10 @@ GS 35.0327
 | § 19 Abs. 1, Bst. a. | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 19 Abs. 1, Bst. b. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 19 Abs. 1, Bst. c. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 20 Abs. 1, Bst. b. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 20 Abs. 1, Bst. c. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 20 Abs. 1, Bst. d. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 20 Abs. 1, Bst. e. | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 22 Abs. 1<sup>bis</sup> | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.086 |
 | § 22 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 22 Abs. 3 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
