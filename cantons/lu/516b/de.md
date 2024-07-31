@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516b"
 title: "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207828/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/242003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11846"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Studienreglement
 über die Weiterbildung der Pädagogischen
 Hochschule Luzern
 (PH-Weiterbildungsreglement)
-vom 20. September 2013 (Stand 1. August 2021)
+vom 20. September 2013 (Stand 1. August 2024)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und
-die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012 1 sowie auf
+die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 20121 sowie auf
 Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PH-Statut) vom
 20. September 20132,
 beschliesst:
@@ -29,9 +29,8 @@ Art. 1
 Geltungsbereich
 Dieses Reglement regelt
 a.
-das Verfahren für die Aufnahme von Bewerberinnen und Bewerbern in einen Weiterbildungsstudiengang an der Pädagogischen Hochschule Luzern (im Folgenden:
-PH Luzern) sowie die Voraussetzungen für das Bestehen von Studienleistungen
-und für den Abschluss eines Studiengangs,
+das Verfahren für die Aufnahme von Bewerberinnen und Bewerbern in einen
+Weiterbildungsstudiengang an der Pädagogischen Hochschule Luzern (im Folgenden: PH Luzern) sowie die Voraussetzungen für das Bestehen von Studienleistungen und für den Abschluss eines Studiengangs,
 b.
 die Aufnahme in einen Weiterbildungskurs und dessen Abschluss,
 c.
@@ -165,9 +164,9 @@ FX = nicht bestanden
 3
 
 Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf vom
-17. Juni 2004 (Ziff. 4.2.2.7. Erlasssammlung der EDK); Profil für die Zusatzausbildungen für Ausbildende im Bereich Medienpädagogik/ICT vom 10. Dezember 2004 (Ziff. 4.2.2.7.1. Erlasssammlung
-der EDK); Profil für die Zusatzausbildung «Fachlehrerin/Fachlehrer Berufswahlunterricht» vom 25. Oktober 2007 (Ziff. 4.2.2.7.2. Erlasssammlung der EDK); Profil für Zusatzausbildungen Schulleitung
-vom 29. Oktober 2009 (Ziff. 4.2.2.7.3. Erlasssammlung der EDK); Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung vom 15. Dezember 2005 (Ziff. 4.2.2.8. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
+17. Juni 2004 (Ziff. 4.2.2.7. Erlasssammlung der EDK); Profil für die Zusatzausbildungen für Ausbildende im Bereich Medienpädagogik/ICT vom 10. Dezember 2004 (Ziff. 4.2.2.7.1. Erlasssammlung der EDK); Profil für die Zusatzausbildung «Fachlehrerin/Fachlehrer Berufswahlunterricht» vom
+25. Oktober 2007 (Ziff. 4.2.2.7.2. Erlasssammlung der EDK); Profil für Zusatzausbildungen Schulleitung vom 29. Oktober 2009 (Ziff. 4.2.2.7.3. Erlasssammlung der EDK); Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung vom 15. Dezember 2005 (Ziff. 4.2.2.8.
+Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
 
 4
 
@@ -217,7 +216,8 @@ Art. 11
 Grundsatz
 Der Abschluss von EDK-anerkannten Weiterbildungsstudiengängen richtet sich nach
 dem massgebenden Anerkennungsreglement sowie nach den massgebenden Richtlinien
-und Profilen der EDK, sofern diese in den Ausführungsbestimmungen nicht ergänzt werden.
+und Profilen der EDK, sofern diese in den Ausführungsbestimmungen nicht ergänzt
+werden.
 1
 
 Art. 12
@@ -300,7 +300,7 @@ Nr. 516b
 Art. 17
 
 Titel
-Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement4 der EDK.
+Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement4 der EDK, sofern diese im Folgenden nicht ergänzt werden. *
 1
 
 2
@@ -315,13 +315,17 @@ für ein DAS: «Diploma of Advanced Studies Pädagogische Hochschule Luzern in
 c.
 für ein CAS: «Certificate of Advanced Studies Pädagogische Hochschule Luzern
 in (Bezeichnung der Richtung)» (Abkürzung: CAS PH Luzern)
+3
+Sind an einem Weiterbildungsstudiengang, der nicht von der EDK anerkannt werden
+muss, andere anerkannte Hochschulen beteiligt und soll ein gemeinsamer Titel verliehen
+werden, können diese im Titel gemäss Absatz 2 zusätzlich zur PH Luzern genannt werden. *
 
 3 Weiterbildungskurse
 Art. 18
 
 Zulassung
-Die Voraussetzungen für die Zulassung zu den einzelnen Weiterbildungskursen werden
-in den Ausführungsbestimmungen geregelt. Die Zulassung kann voraussetzungslos erfolgen.
+Die Voraussetzungen für die Zulassung zu den einzelnen Weiterbildungskursen werden in den Ausführungsbestimmungen geregelt. Die Zulassung kann voraussetzungslos
+erfolgen.
 1
 
 Art. 19
@@ -338,6 +342,14 @@ Im Rahmen der operativen Leitung der PH Luzern trägt die Rektorin oder der Rekt
 die Gesamtverantwortung über die angebotene Weiterbildung.
 1
 
+4
+
+Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Erlasssammlung der EDK Ziff. 4.2.2.6. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.).
+
+Nr. 516b
+
+7
+
 Art. 21
 
 Prorektorin oder Prorektor Weiterbildung
@@ -345,15 +357,7 @@ Die Prorektorin oder der Prorektor Weiterbildung ist für sämtliche Belange zus
 welche die Weiterbildung als Ganzes betreffen.
 1
 
-4
-
-Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005
-(Erlasssammlung der EDK Ziff. 4.2.2.6.).
-
-Nr. 516b
 2
-
-7
 
 Sie oder er erlässt die Ausführungsbestimmungen zu diesem Reglement.
 
@@ -401,22 +405,21 @@ Das Nähere wird in den Ausführungsbestimmungen geregelt.
 5 Disziplinarwesen
 Art. 26
 1
+2
 
 Disziplinartatbestände
 Die Studierenden haben sich an die Hausordnung zu halten.
 
-2
-
 Studierende, die gegen Erlasse der PH Luzern oder gegen Anordnungen der zuständigen Organe oder der Dozentinnen und Dozenten verstossen oder die sich unredlich verhalten, insbesondere durch den Gebrauch unerlaubter Hilfsmittel bei Leistungsnachweisen und Abschlussarbeiten, können disziplinarisch bestraft werden.
-3
-
-Studierende, die Gegenstände der Hochschule entwenden oder mutwillig beschädigen,
-können disziplinarisch bestraft werden und haben für den entstandenen Schaden aufzukommen.
 
 8
 
 Nr. 516b
 
+3
+
+Studierende, die Gegenstände der Hochschule entwenden oder mutwillig beschädigen,
+können disziplinarisch bestraft werden und haben für den entstandenen Schaden aufzukommen.
 4
 
 Studierende können aus der PH Luzern ausgeschlossen werden, wenn sie ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind.
@@ -439,14 +442,13 @@ Androhung des Ausschlusses aus der PH Luzern,
 f.
 Ausschluss aus der PH Luzern.
 2
-Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme
-das rechtliche Gehör zu gewähren.
+Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren.
 1
 
 3
 
-Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden, den
-Beweggründen und dem bisherigen Verhalten der oder des Studierenden.
+Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden,
+den Beweggründen und dem bisherigen Verhalten der oder des Studierenden.
 
 Art. 28
 
@@ -468,6 +470,10 @@ Der Rückzug der Anmeldung zu einem Weiterbildungsangebot und dessen vorzeitige
 Beendigung sind der Studiengangsleiterin oder dem Studiengangsleiter schriftlich mitzuteilen.
 1
 
+Nr. 516b
+
+9
+
 2
 
 Wer die Anmeldung für einen Studiengang innerhalb von 30 Tagen vor Studienbeginn
@@ -478,10 +484,6 @@ gesamten Kosten zu zahlen.
 
 Wer eine Weiterbildung vorzeitig abbricht, hat die gesamten Kosten der Weiterbildung
 zu entrichten. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe.
-
-Nr. 516b
-
-9
 
 Art. 30
 
@@ -499,7 +501,7 @@ Ist die Verhinderung unentschuldigt oder liegen keine wichtigen Gründe für die
 Art. 31
 
 Rechtsmittel
-Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 5 beim Bildungsund Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19725 beim Bildungsund Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 1
 
 2
@@ -527,75 +529,98 @@ Art. 33
 
 Inkrafttreten
 Das Weiterbildungsreglement tritt rückwirkend auf den 1. August 2013 in Kraft. Es ist
-durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen. 6
+durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen.6
 1
-
-2
 
 5
 6
-
-Das Weiterbildungsreglement ist zu veröffentlichen.
 
 SRL Nr. 40
 Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
 
 10
+2
+
+Das Weiterbildungsreglement ist zu veröffentlichen.
 
 Nr. 516b
+
+Nr. 516b
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 17 Abs. 1
+Art. 17 Abs. 3
 Art. 28 Abs. 1
 Art. 28 Abs. 2
 
 Beschlussdatum
 20.09.2013
+28.02.2024
+28.02.2024
 01.06.2021
 01.06.2021
 
 Inkrafttreten
 01.08.2013
+01.08.2024
+01.08.2024
 01.08.2021
 01.08.2021
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+geändert
 geändert
 
 Fundstelle G
 G 2013 468
+G 2024-005
+G 2024-005
 G 2021-050
 G 2021-050
+
+12
 
 Nr. 516b
-
-11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 20.09.2013
 01.06.2021
 01.06.2021
+28.02.2024
+28.02.2024
 
 Inkrafttreten
 01.08.2013
 01.08.2021
 01.08.2021
+01.08.2024
+01.08.2024
 
 Element
 Erlass
 Art. 28 Abs. 1
 Art. 28 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 3
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 468
 G 2021-050
 G 2021-050
+G 2024-005
+G 2024-005
