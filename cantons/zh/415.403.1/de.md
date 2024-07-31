@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "415.403.1"
-title: "Verordnung über die Promotion an der Theologischen Fakultät der Universität Zürich"
+title: "Verordnung über die Promotion an der Theologischen und Religionswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-04-01"
-source: "https://zh.odat.ch/cc/415.403.1-069.html"
+version: "2024-08-01"
+source: "https://zh.odat.ch/cc/415.403.1-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22789"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Promotion an der Theologischen Fakultät der Universität Zürich (Promotionsverordnung)
+Verordnung über die Promotion an der Theologischen und Religionswissenschaftlichen Fakultät der Universität Zürich (Promotionsverordnung)[^1]
 
-(vom 8. März 2010)[^1]
+(vom 8. März 2010)[^2]
 
 Der Universitätsrat beschliesst:
 
@@ -42,17 +42,17 @@ Der Universitätsrat beschliesst:
 
 <sup>2</sup> Die Fakultät erlässt ebenso für jedes ihrer Doktoratsprogramme eine Doktoratsordnung. Darin werden insbesondere Fragen der Aufnahme in das jeweilige Doktoratsprogramm, der Programmgestaltung, der Vergabe von ECTS-Kreditpunkten und der Anrechnung von Studienleistungen geregelt.
 
-# II. Zweck und Titel
+# II. Zweck und Grad[^1]
 
 ###### § 4 Zweck der Promotion
 
 Die Promotion dient dem Nachweis der Fähigkeit der Kandidatin bzw. des Kandidaten, durch eine selbstständige wissenschaftliche Forschungsleistung Erkenntnisse zu gewinnen, die zur Entwicklung des Forschungsbereichs beitragen.
 
-###### § 5 Titel
+###### § 5[^1] Grad
 
-<sup>1</sup> Die Fakultät verleiht für das Doktorat in Theologie den Titel einer Doktorin bzw. eines Doktors der Theologie (Dr. theol.; englisch: PhD).
+<sup>1</sup> Die Fakultät verleiht für das Doktorat in Theologie den Grad einer Doktorin oder eines Doktors der Theologie (Dr. theol.; englisch: Doctor of Theology, PhD).
 
-<sup>2</sup> Die Fakultät verleiht für das Doktorat in Religionswissenschaft den Titel einer Doktorin bzw. eines Doktors der Religionswissenschaft (Dr. sc. rel.; englisch: PhD).
+<sup>2</sup> Die Fakultät verleiht für das Doktorat in Religionswissenschaft den Grad einer Doktorin oder eines Doktors der Philosophie (Dr. phil.; englisch: Doctor of Philosophy; PhD).
 
 # III. Zulassung zur Doktoratsstufe
 
@@ -87,13 +87,17 @@ Die Promotion dient dem Nachweis der Fähigkeit der Kandidatin bzw. des Kandidat
 
 <sup>2</sup> Umfang und Gegenstand der zu absolvierenden Module werden von den Fächern (Theologie, Religionswissenschaft) bzw. Disziplinen festgelegt und in der Doktoratsordnung geregelt.
 
-###### § 9 Dissertation
+###### § 9[^1] Dissertation
 
-<sup>1</sup> Eine Dissertation besteht in der Regel aus einer Monografie. Über andere Formen entscheidet die Fakultätsversammlung. Sie kann diese Aufgabe an die zuständige Studienkommission delegieren.
+<sup>1</sup> Eine Dissertation besteht in der Regel aus einer Monografie. An ihrer Stelle kann eine Sammlung veröffentlichter oder zur Veröffentlichung eingereichter Publikationen vorgelegt werden (kumulative Dissertation).
 
-<sup>2</sup> Die Dissertation kann in deutscher, französischer, italienischer oder englischer Sprache verfasst werden. Auf Antrag kann die Fakultät die Abfassung in einer anderen Sprache bewilligen.
+<sup>2</sup> Handelt es sich um eine kumulative Dissertation, ist zusätzlich eine nach thematischen Schwerpunkten gegliederte Übersicht (Synopse) einzureichen. Diese soll die Erkenntnisse der einzelnen Publikationen in einen grösseren Zusammenhang einordnen, ihre theoretische oder praktische Relevanz herausarbeiten und ihre Verortung innerhalb des Faches deutlich werden lassen.
 
-<sup>3</sup> Eine Arbeit, die bereits an einer Hochschule für die Erlangung eines akademischen Grades verwendet worden ist, kann nicht als Dissertation eingereicht werden.
+<sup>3</sup> Bei kumulativen Dissertationen sind Gemeinschaftspublikationen zulässig. In diesem Fall muss die erbrachte Eigenleistung erkenn- und nachweisbar sein. Falls diese nicht direkt aus den einzelnen Publikationen hervorgeht, muss dieser Nachweis in der einzureichenden Synopse erfolgen und von der hauptverantwortlichen Betreuungsperson bestätigt werden.
+
+<sup>4</sup> Die Dissertation kann in deutscher, französischer, italienischer oder englischer Sprache verfasst werden. Auf Antrag kann die Fakultät die Abfassung in einer anderen Sprache bewilligen.
+
+<sup>5</sup> Eine Arbeit, die bereits an einer Hochschule für die Erlangung eines akademischen Grades verwendet worden ist, kann nicht als Dissertation eingereicht werden.
 
 ###### § 10 Module (curriculare Anteile) und ECTS-Kreditpunkte
 
@@ -164,7 +168,7 @@ Bei Doktorierenden, die in einem Anstellungsverhältnis zur Universität Zürich
 - a. das Anmeldeformular mit Unterschrift der bzw. des Vorsitzenden der Promotionskommission,
 - b. die von der Doktorandin bzw. dem Doktoranden verfasste Dissertation (in je einem Exemplar pro Mitglied der Promotionskommission),
 - c. der Lebenslauf,
-- d. der Nachweis der Immatrikulation als Doktorierende oder Doktorierender an der Universität Zürich gemäss Verordnung über die Zulassung zum Studium an der Universität (VZS)[^2],
+- d. der Nachweis der Immatrikulation als Doktorierende oder Doktorierender an der Universität Zürich gemäss Verordnung über die Zulassung zum Studium an der Universität (VZS)[^3],
 - e. der Nachweis über die erfolgreich erworbenen ECTS-Kreditpunkte gemäss § 10,
 - f. der Nachweis, dass allfällige Auflagen erfüllt sind.
 
@@ -217,15 +221,15 @@ Bei Doktorierenden, die in einem Anstellungsverhältnis zur Universität Zürich
 
 <sup>2</sup> Die Fakultätsversammlung vollzieht die Promotion, indem sie zuerst über den Antrag abstimmt und dann in schriftlicher Abstimmung das definitive Prädikat der Promotion festlegt, das auf der Promotionsurkunde erscheint. Darüber hinaus kann sie Empfehlungen hinsichtlich der Publikation der Dissertation abgeben oder diese Aufgabe an die Promotionskommission delegieren.
 
-###### § 22 Publikation
+###### § 22[^1] Publikation
 
-<sup>1</sup> Die Promotion wird rechtsgültig, wenn innerhalb von zwei Jahren nach Promotionsbeschluss der Zentralbibliothek die Pflichtexemplare der genehmigten Dissertation abgeliefert werden. Einzelheiten bezüglich der Form und der Anzahl der Pflichtexemplare sind in der Doktoratsordnung geregelt.
+<sup>1</sup> Die Promotion wird rechtsgültig, wenn die Dissertation innerhalb von zwei Jahren nach Promotionsbeschluss in das von der Universität Zürich zur Verfügung gestellte Repositorium aufgenommen wurde. Einzelheiten sind in der Doktoratsordnung geregelt.
 
-<sup>2</sup> Die Dekanin bzw. der Dekan kann auf begründetes Gesuch die Abgabefrist der Pflichtexemplare einmalig um maximal zwei Jahre verlängern. Wird diese Frist überschritten, erlischt der Anspruch auf den zu erwerbenden Doktoratsabschluss.
+<sup>2</sup> Die Dekanin oder der Dekan kann auf begründetes Gesuch die Abgabefrist einmalig um längstens zwei Jahre verlängern. Wird diese Frist überschritten, erlischt der Anspruch auf den zu erwerbenden Doktoratsabschluss.
 
-<sup>3</sup> Für substanzielle nachträgliche Änderungen, Ergänzungen oder Streichungen in der genehmigten Dissertation vor der Abgabe der Pflichtexemplare ist die Zustimmung der hauptverantwortlichen Betreuungsperson und der Dekanin bzw. des Dekans einzuholen.
+<sup>3</sup> Für substanzielle nachträgliche Änderungen, Ergänzungen oder Streichungen in der genehmigten Dissertation vor der Abgabe ist die Zustimmung der hauptverantwortlichen Betreuungsperson und der Dekanin oder des Dekans einzuholen.
 
-<sup>4</sup> Bis zur fristgemässen Abgabe der Pflichtexemplare ist die Führung des Doktortitels untersagt; es kann jedoch der Titel «Dr. des.» verwendet werden.
+<sup>4</sup> Nach der Publikation verleiht die Fakultät den Doktoratsgrad. Die Verleihung des Grads erfolgt durch Aushändigung der Abschlussdokumente und berechtigt zur Führung des Doktortitels.
 
 # VII. Doktoratsprogramme
 
@@ -308,9 +312,19 @@ Den Promovierten steht nach Abschluss des Promotionsverfahrens das Akteneinsicht
 
 Diese Promotionsverordnung tritt am 1. April 2010 in Kraft. Sie ersetzt die Promotionsordnung der Theologischen Fakultät für das Doktorat in Theologie vom 30. August 2004 und die Promotionsordnung der Theologischen Fakultät für das Doktorat in Religionswissenschaft vom 30. August 2004.
 
-###### § 34 Übergangsbestimmungen
+###### § 34[^1] Übergangsbestimmungen
 
-Promovierende, die vor Inkrafttreten dieser Promotionsverordnung mit ihrem Doktorat gemäss der Promotionsordnung für das Doktorat in Theologie vom 30. August 2004 oder der Promotionsordnung der Theologischen Fakultät für das Doktorat in Religionswissenschaft vom 30. August 2004 begonnen haben, können bis spätestens sechs Jahre nach Inkrafttreten dieser Promotionsverordnung nach alter Ordnung promovieren. In begründeten Fällen kann das Dekanat eine Verlängerung dieser Frist gewähren.
+<sup>1</sup> Promovierende, die vor Inkrafttreten dieser Promotionsverordnung mit ihrem Doktorat gemäss der Promotionsordnung für das Doktorat in Theologie vom 30. August 2004 oder der Promotionsordnung der Theologischen Fakultät für das Doktorat in Religionswissenschaft vom 30. August 2004 begonnen haben, können bis spätestens sechs Jahre nach Inkrafttreten dieser Promotionsverordnung nach bisheriger Ordnung promovieren. In begründeten Fällen kann das Dekanat eine Verlängerung dieser Frist gewähren.
 
-[^1]: OS 65, 161.
-[^2]: LS 415.31.
+<sup>2</sup> Doktorierende, die vor Inkrafttreten der Änderung vom 26. Februar 2024 dieser Promotionsverordnung mit ihrem Doktorat in Theologie oder Religionswissenschaft begonnen haben, führen bis Ende des Frühjahrssemesters 2028 ihr Doktorat grundsätzlich unter den bisherigen Bestimmungen fort. Auf Anfang des Herbstsemesters 2028/2029 werden sie in das Doktorat nach der vorliegenden Promotionsverordnung übergeführt. Auf Antrag an das Dekanat kann der Übertritt bereits vorher erfolgen.
+
+<sup>3</sup> Doktorierende, die vor Inkrafttreten der Änderung vom 26. Februar 2024 dieser Promotionsverorndung mit ihrem Doktorat in Religionswissenschaft gemäss der Promotionsverordnung über die fakultätsübergreifende Promotion in Religionswissenschaft an der Theologischen Fakultät und der Philosophischen Fakultät der Universität Zürich vom 15. November 2010 begonnen haben, führen ihr Doktorat grundsätzlich unter den bisherigen Bestimmungen fort. Sie können jedoch auf begründeten Antrag an die Dekanate der beiden Fakultäten in das Doktorat nach der vorliegenden Promotionsverordnung übertreten. Vorbehalten bleiben Abs. 3 und 4.
+
+<sup>4</sup> Das Doktorat gemäss der Verordnung über die fakultätsübergreifende Promotion in Religionswissenschaft an der Theologischen Fakultät und der Philosophischen Fakultät der Universität Zürich vom 15. November 2010 wird auf Ende des Frühlingssemesters 2028 geschlossen. Kann das Doktorat bis zu diesem Zeitpunkt nicht abgeschlossen werden, erfolgt die Überführung in das Doktorat gemäss dieser Promotionsverordnung.
+
+<sup>5</sup> Die Modalitäten des Übertritts aus dem Doktorat gemäss der Verordnung über die fakultätsübergreifende Promotion in Religionswissenschaft an der Theologischen Fakultät und der Philosophischen Fakultät der Universität Zürich vom 15. November 2010[^4] in das Doktorat gemäss dieser Promotionsverordnung sind in einer Vereinbarung zu regeln.
+
+[^1]: Fassung gemäss URB vom 26. Februar 2024 (OS 79, 172; ABl 2024-03-01). In Kraft seit 1. August 2024.
+[^2]: OS 65, 161.
+[^3]: LS 415.31.
+[^4]: Aufgehoben durch OS 79, 175. In Kraft seit 1. August 2024.
