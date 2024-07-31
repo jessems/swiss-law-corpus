@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/3833/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/3864/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Spezielle Förderung, die Sonderschulung und die heilpä
 
 (Verordnung Sonderpädagogik, Vo SoPä)
 
-Vom 22.06.2021 (Stand 01.01.2024)
+Vom 22.06.2021 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -314,7 +314,7 @@ beschliesst:
 
 <sup>2</sup> Bei Logopädie auf den Sekundarstufen I und II und der Integrativen Sonderschulung nimmt die Schulleitung vorgängig zum Entscheid Rücksprache mit der zuständigen Dienststelle bezüglich der Kostengutsprache.
 
-<sup>3</sup> Bei indiziertem Förderbedarf an einer Privatschule oder in einem Spezialangebot kann das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, auf Antrag der Erziehungsberechtigten, der Empfehlung der abklärenden Fachstelle und unter Berücksichtigung der Ergebnisse des Fachkonvents eine Spezielle Förderung an einer Privatschule oder in einem Spezialangebot bewilligen. Eine Bewilligung kann dann erteilt werden, wenn alle Möglichkeiten der Speziellen Förderung an der öffentlichen Schule ausgeschöpft sind und auf der Primarstufe nach vorgängiger Rücksprache mit dem zuständigen Schulrat und Vorliegen der Kostengutsprache der Gemeinde.
+<sup>3</sup> Bei indiziertem Förderbedarf an einer Privatschule oder in einem Spezialangebot kann das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, auf Antrag der Erziehungsberechtigten, der Empfehlung der abklärenden Fachstelle und unter Berücksichtigung der Ergebnisse des Fachkonvents eine Spezielle Förderung an einer Privatschule oder in einem Spezialangebot bewilligen. Eine Bewilligung kann dann erteilt werden, wenn alle Möglichkeiten der Speziellen Förderung an der öffentlichen Schule ausgeschöpft sind. Auf der Primarstufe bedarf es zudem der vorgängigen Rücksprache mit dem Schulrat und der Kostengutsprache der Gemeinde. Sofern die Gemeinde sich für ein Führungsmodell mit Gemeinderat entscheidet, ist mit diesem Rücksprache zu nehmen. \*
 
 <sup>4</sup> Eine gleichzeitige Zuweisung zu einer Privatschule in Kombination mit einer Heimunterbringung ist nicht möglich. Bei bestehender Heimunterbringung ist die Bewilligung einer Speziellen Förderung an einer Privatschule oder in einem Spezialangebot entsprechend den Vorgaben von Abs. 3 möglich.
 
@@ -850,6 +850,7 @@ GS 2021.058
 | 05.12.2023 | 01.01.2024 | § 18a | eingefügt | GS 2023.095 |
 | 05.12.2023 | 01.01.2024 | § 20 Abs. 6 | eingefügt | GS 2023.095 |
 | 05.12.2023 | 01.01.2024 | § 22 Abs. 9 | eingefügt | GS 2023.095 |
+| 19.12.2023 | 01.08.2024 | § 22 Abs. 3 | geändert | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -867,6 +868,7 @@ GS 2021.058
 | § 16 Abs. 2 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 18a | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
 | § 20 Abs. 6 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
+| § 22 Abs. 3 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 22 Abs. 9 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
 | § 34 Abs. 6 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 35 Abs. 2 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
