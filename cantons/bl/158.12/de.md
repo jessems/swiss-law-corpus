@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/3728/show_as_json"
+version: "2024-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/3859/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen
 
-Vom 23.03.2010 (Stand 01.01.2021)
+Vom 23.03.2010 (Stand 01.08.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -207,29 +207,25 @@ beschliesst:
 
 ###### § 16 \* …
 
-###### § 17 Schulräte der Sekundarstufe I
+###### § 17 \* …
 
-<sup>1</sup> Das Präsidium erhält für Plenarsitzungen CHF 70.– pro Stunde vergütet.
+###### § 18 Schulräte der Sekundarstufen I und II \*
 
-<sup>2</sup> Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500.– sowie CHF 120.– pro Klasse vergütet.
-
-<sup>3</sup> Das protokollführende Mitglied erhält für die Protokollführung von Plenarsitzungen CHF 52.50 pro Stunde vergütet.
-
-<sup>4</sup> Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrats CHF 35.– pro Stunde vergütet.
-
-<sup>5</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 70.– pro Plenarsitzung vergütet.
-
-###### § 18 Schulräte der Sekundarstufe II
-
-<sup>1</sup> Das Präsidium erhält für Plenarsitzungen CHF 70.– pro Stunde vergütet.
+<sup>1</sup> Das Präsidium erhält für Plenarsitzungen sowie für die Mitwirkung an den Mitarbeitendengesprächen mit der Rektorin oder dem Rektor CHF 70.– pro Stunde vergütet. \*
 
 <sup>2</sup> Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500.– vergütet.
 
 <sup>3</sup> Das Präsidium erhält für Subkommissionssitzungen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrats CHF 35.– pro Stunde vergütet.
 
-<sup>4</sup> Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Präsidiums CHF 35.– pro Stunde vergütet.
+<sup>4</sup> Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Präsidiums CHF 35.– pro Stunde vergütet. Diese Entschädigung gilt für alle Mitglieder mit oder ohne Stimmrecht mit Ausnahme der Vertretung der zuständigen Dienststelle und der Vertretung der Schulleitung. \*
 
 <sup>5</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 70.– pro Plenarsitzung vergütet.
+
+<sup>6</sup> Die Protokollführung durch ein Mitglied des Schulrats wird mit CHF 52.50 pro Stunde vergütet. \*
+
+###### § 18a \* Vertretungen in Wahlgremien zur Anstellung von Schulleitungsmitgliedern auf den Sekundarstufen I und II
+
+<sup>1</sup> Die Vertretungen des Schulrats, des Lehrerinnen- und Lehrerkonvents sowie auf der Sekundarstufe II der Schülerinnen und Schüler in Wahlgremien zur Anstellung von Mitgliedern der Schulleitungen erhalten für ihre Tätigkeit im Wahlgremium CHF 35.– pro Stunde.
 
 ###### § 19 Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen und Schüler der Sekundarstufen I und II
 
@@ -383,6 +379,12 @@ GS 37.0044
 | 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. d. | geändert | GS 2020.087 |
 | 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. e. | geändert | GS 2020.087 |
 | 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. f. | geändert | GS 2020.087 |
+| 19.12.2023 | 01.08.2024 | § 17 | aufgehoben | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 18 | Titel geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 18 Abs. 1 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 18 Abs. 4 | geändert | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 18 Abs. 6 | eingefügt | GS 2024.003 |
+| 19.12.2023 | 01.08.2024 | § 18a | eingefügt | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -403,6 +405,12 @@ GS 37.0044
 | § 8e | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
 | § 8f | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
 | § 16 | 04.12.2012 | 01.01.2013 | aufgehoben | wg. GS 37.1145 |
+| § 17 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 18 | 19.12.2023 | 01.08.2024 | Titel geändert | GS 2024.003 |
+| § 18 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 18 Abs. 4 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
+| § 18 Abs. 6 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
+| § 18a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 20 Abs. 1 | 04.06.2019 | 01.08.2019 | geändert | GS 2019.025 |
 | § 20 Abs. 2 | 04.06.2019 | 01.08.2019 | geändert | GS 2019.025 |
 | § 20 Abs. 3 | 04.06.2019 | 01.08.2019 | eingefügt | GS 2019.025 |
