@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "400.104"
 title: "Reglement über die Anwendungsmodalitäten der Aktion Schneesports"
 lang: "de"
-version: "2021-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.104/versions/3001/show_as_json"
+version: "2024-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.104/versions/3479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33068"
 format: "lexwork"
 ---
 
 400.104
 
-Reglement<br>über die Anwendungsmodalitäten der Aktion Schneesports
+Reglement<br>über die Anwendungsmodalitäten der Aktion Schneesports \*
 
-vom 25.11.2020 (Stand 01.12.2021)
+(RASS)
+
+vom 25.11.2020 (Stand 01.08.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -55,7 +57,7 @@ verordnet:[^1]
 
 <sup>3</sup> Eltern, deren Kinder über kein technisches Material (Skis/Snowboard/Langlaufskis, Stöcke, Helm und Schuhe) verfügen, können dieses kostenlos in den Partnersportgeschäften beziehen. Diese Geschäfte leiten die Rechnungen für das entsprechende Mietmaterial direkt an die Organisatoren weiter. \*
 
-<sup>4</sup> Die Organisatoren begleichen die verschiedenen Rechnungen (insbesondere für Skipässe, technisches Material, Unterricht durch eine Skischule und logistische Kosten) und übermitteln der Stiftung die Daten der an der Aktion teilnehmenden Schüler (insbesondere Namen und Vornamen, Wohnsitz- und Schulgemeinden) zusammen mit den erforderlichen Belegen (Rechnungen und Zahlungsbelege). \*
+<sup>4</sup> Die Organisatoren begleichen die verschiedenen Rechnungen (insbesondere für Skipässe, technisches Material, Unterricht durch eine Skischule und logistische Kosten) und validieren grundsätzlich bis zum 30. April des laufenden Schuljahres die Daten der Schüler, die an der Aktion teilgenommen haben (insbesondere Namen und Vornamen, Wohn- und Schulgemeinden) zusammen mit den erforderlichen Belegen (Rechnungen und Zahlungsbelege). \*
 
 <sup>5</sup> Die Stiftung prüft und bearbeitet die von den Organisatoren eingereichten Daten gemäss dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) und berechnet auf dieser Grundlage die Höhe der kantonalen Subventionen. Diese werden von der für die obligatorische Schule zuständigen Dienststelle validiert. \*
 
@@ -82,7 +84,8 @@ verordnet:[^1]
 <sup>1</sup> Das Departement überweist den Wohngemeinden der Schüler folgende kantonale Subventionen: \*
 
 - a) \* einen Pauschalbetrag von 15 Franken pro Schneesportausflug, insgesamt aber maximal 45 Franken für das jeweilige Schuljahr für die Kosten im Zusammenhang mit Bergbahnen, technischem Material und Logistik pro Schüler, der an der Aktion teilgenommen hat;
-- b) \* einen Pauschalbetrag von maximal 45 Franken pro Schüler, der 12 Stunden Schneesportunterricht bei einer Partnerskischule erhalten hat.
+- b) \* einen Pauschalbetrag von maximal 45 Franken pro Schüler, der 12 Stunden Schneesportunterricht bei einer Partnerskischule erhalten hat;
+- c) \* einen Pauschalbetrag von maximal 450 Franken für Schüler mit Behinderung, die eine individuelle Betreuung benötigen und 12 Stunden Schneesportunterricht erhalten haben.
 
 <sup>2</sup> Die in Absatz 1 Buchstabe b dieses Artikels vorgesehene Subvention wird pro rata temporis für die besuchten Schneesportstunden überwiesen. \*
 
@@ -152,12 +155,17 @@ CSW RO/AGS 2020-119
 | 22.12.2021 | 01.12.2021 | Art. 6 Abs. 1 | geändert | RO/AGS 2021-177 |
 | 22.12.2021 | 01.12.2021 | Art. 6 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2021-177 |
 | 22.12.2021 | 01.12.2021 | Art. 6 Abs. 3 | geändert | RO/AGS 2021-177 |
+| 09.04.2025 | 01.08.2024 | Erlasstitel | geändert | RO/AGS 2025-040 |
+| 09.04.2025 | 01.08.2024 | Art. 3 Abs. 4 | geändert | RO/AGS 2025-040 |
+| 09.04.2025 | 01.08.2024 | Art. 5 Abs. 1, b) | geändert | RO/AGS 2025-040 |
+| 09.04.2025 | 01.08.2024 | Art. 5 Abs. 1, c) | eingefügt | RO/AGS 2025-040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 25.11.2020 | 01.12.2020 | Erstfassung | RO/AGS 2020-119 |
+| Erlasstitel | 09.04.2025 | 01.08.2024 | geändert | RO/AGS 2025-040 |
 | Art. 1 Abs. 1 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 2 Abs. 1 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 2 Abs. 2 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
@@ -165,6 +173,7 @@ CSW RO/AGS 2020-119
 | Art. 3 Abs. 2 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 3 Abs. 3 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 3 Abs. 4 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
+| Art. 3 Abs. 4 | 09.04.2025 | 01.08.2024 | geändert | RO/AGS 2025-040 |
 | Art. 3 Abs. 5 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 3 Abs. 6 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Titel 3 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
@@ -179,6 +188,8 @@ CSW RO/AGS 2020-119
 | Art. 5 Abs. 1 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 5 Abs. 1, a) | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 5 Abs. 1, b) | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
+| Art. 5 Abs. 1, b) | 09.04.2025 | 01.08.2024 | geändert | RO/AGS 2025-040 |
+| Art. 5 Abs. 1, c) | 09.04.2025 | 01.08.2024 | eingefügt | RO/AGS 2025-040 |
 | Art. 5 Abs. 2 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 5 Abs. 3 | 22.12.2021 | 01.12.2021 | geändert | RO/AGS 2021-177 |
 | Art. 5 Abs. 5 | 22.12.2021 | 01.12.2021 | aufgehoben | RO/AGS 2021-177 |
