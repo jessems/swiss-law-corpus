@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/236279/de"
+version: "2024-08-01"
+source: "https://www.lexfind.ch/tolv/253528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 811.01
 
 Gesundheitsgesetz * (GesG)
-vom 02.12.1984 (Stand 01.01.2023)
+vom 02.12.1984 (Stand 01.08.2024)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -22,8 +22,7 @@ beschliesst:
 
 1 Aufgaben von Staat und Gemeinden
 1.1 Allgemeine Bestimmungen
-Art. 1
-Grundsatz
+Art. 1 Grundsatz
 1
 Staat und Gemeinden schützen und fördern die Gesundheit der Bevölkerung
 unter Beachtung der Selbstverantwortung jedes Bürgers. Sie treffen die notwendigen Massnahmen im Bereiche des öffentlichen Gesundheitswesens. Dieses umfasst die öffentliche Gesundheitspflege und die Gesundheitspolizei.
@@ -36,9 +35,7 @@ Vorbehalten bleiben die besonderen Vorschriften des Bundesrechts sowie
 von interkantonalen Vereinbarungen und kantonalen Erlassen im Bereich des
 Gesundheits- und Fürsorgewesens, namentlich der Gesetzgebung über die
 Spitäler, über die Epidemien und über das Fürsorgewesen. *
-Art. 2
-
-Gesundheitspflege
+Art. 2 Gesundheitspflege
 1 Im allgemeinen
 1
 Die öffentliche Gesundheitspflege umfasst insbesondere Vorschriften und
@@ -60,9 +57,7 @@ Wiedereingliederung.
 
 2
 
-Art. 3
-
-2 Im besonderen
+Art. 3 2 Im besonderen
 2.1 Koordination, Prävention
 1
 Staat und Gemeinden fördern die Koordination zwischen ambulanter und stationärer Pflege.
@@ -72,8 +67,7 @@ Sie sorgen für eine angemessene Gesundheitsförderung und anerkannte Präventio
 3
 
 Sie können freiwillige medizinische Vorsorgeuntersuchungen und andere vorbeugende Massnahmen durchführen lassen oder durchführen.
-Art. 4 *
-2.2 Institutionen und Projekte
+Art. 4 * 2.2 Institutionen und Projekte
 1
 Der Kanton kann im Interesse der öffentlichen Gesundheitspflege Institutionen betreiben und Projekte durchführen oder Beiträge an Institutionen und für
 Projekte gewähren, insbesondere in folgenden Bereichen:
@@ -90,8 +84,7 @@ Aus-, Weiter- und Fortbildung,
 Erhebung und Auswertung von Grundlagen betreffend den Gesundheitszustand und die Versorgung der Bevölkerung.
 2
 Er kann mit Anbieterinnen und Anbietern von Leistungen nach Absatz 1 Leistungsverträge abschliessen. *
-Art. 4a *
-2.3 Übertragbare Krankheiten
+Art. 4a * 2.3 Übertragbare Krankheiten
 1
 Die Bekämpfung der übertragbaren Krankheiten des Menschen im Sinne der
 eidgenössischen Epidemiengesetzgebung wird durch Verordnung des Regierungsrates geregelt. *
@@ -99,8 +92,7 @@ eidgenössischen Epidemiengesetzgebung wird durch Verordnung des Regierungsrates
 
 Beiträge für die Bekämpfung der übertragbaren Krankheiten des Menschen
 werden nach den Bestimmungen der eidgenössischen und kantonalen Epidemiengesetzgebung ausgerichtet. *
-Art. 5
-Gesundheitspolizei
+Art. 5 Gesundheitspolizei
 1
 Zur Verhinderung oder Beseitigung von Gefahren für die Gesundheit werden
 gesundheitspolizeiliche Vorschriften erlassen und Massnahmen getroffen.
@@ -128,19 +120,15 @@ die Schwimmbäder und
 das Bestattungswesen.
 
 1.2 Die Organisation des öffentlichen Gesundheitswesens *
-Art. 6
-Grundsatz
+Art. 6 Grundsatz
 1
 Staat und Gemeinden vollziehen dieses Gesetz gemäss den nachstehenden
 Bestimmungen.
-Art. 7
-
-Aufgaben des Staates
+Art. 7 Aufgaben des Staates
 1 Regierungsrat
 1
 Der Regierungsrat führt die Oberaufsicht über das öffentliche Gesundheitswesen.
-Art. 8 *
-2 Gesundheits-, Sozial- und Integrationsdirektion *
+Art. 8 * 2 Gesundheits-, Sozial- und Integrationsdirektion *
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion vollzieht dieses Gesetz,
 soweit hierfür nicht andere Behörden oder Institutionen als zuständig bezeichnet sind. *
@@ -168,8 +156,7 @@ Der Regierungsrat ist ermächtigt, für besondere Fragen des Gesundheitswesens K
 
 Er regelt Aufgaben, Organisation und Geschäftsgang der Kommissionen
 durch Verordnung. *
-Art. 10
-4 Gesundheitsplanung und Auswertung
+Art. 10 4 Gesundheitsplanung und Auswertung
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion erstellt eine Gesundheitsplanung und wertet damit gemachte Erfahrungen aus. *
 1)
@@ -189,12 +176,8 @@ Grossen Rat.
 Die durch öffentliche Gelder unterstützten Institutionen des Gesundheitswesens haben der Gesundheits-, Sozial- und Integrationsdirektion unter Wahrung
 des Persönlichkeitsschutzes jene Angaben zur Verfügung zu stellen, welche
 zur Planung und Auswertung erforderlich sind. Liefern nicht unterstützte Institutionen entsprechende Unterlagen freiwillig, so kann ihnen der daraus entstehende Aufwand angemessen entschädigt werden. *
-Art. 11 *
-
-…
-
-Art. 12
-Aufgaben der Gemeinden
+Art. 11 * …
+Art. 12 Aufgaben der Gemeinden
 1
 Den Gemeinden obliegt die örtliche Gesundheitspflege und -polizei. Sie erfüllen zudem die Aufgaben, die ihnen die Gesetzgebungen über das Gesundheitswesen zuweist und vollziehen die Verfügungen der zuständigen Behörden
 und Organe.
@@ -210,8 +193,7 @@ Gesundheitswesens zusammenschliessen.
 In jeder Einwohner- und gemischten Gemeinde und in jedem Gemeindeverband, dem eine Aufgabe im Bereiche des öffentlichen Gesundheitswesens
 übertragen ist, bestehen eine oder mehrere Gesundheitsbehörden. Wenn das
 Organisationsreglement nichts anderes bestimmt, ist der Gemeinderat zuständig.
-Art. 13
-Öffentliche und private Institutionen
+Art. 13 Öffentliche und private Institutionen
 1
 Aufgaben des Staates und der Gemeinden können öffentlichen und privaten
 Institutionen übertragen werden.
@@ -229,8 +211,7 @@ Einzelheiten werden in den jeweiligen Beschlüssen geregelt.
 
 2 Tätigkeiten des Gesundheitswesens *
 2.1 Allgemeine Bestimmungen
-Art. 14 *
-Begriffe
+Art. 14 * Begriffe
 1
 Eine Tätigkeit des Gesundheitswesens übt aus, wer berufsmässig oder gegen
 Entgelt in eigener fachlicher Verantwortung oder unter fachlicher Aufsicht
@@ -246,9 +227,7 @@ Heilmittel herstellt, vertreibt, verschreibt, abgibt oder anwendet.
 2
 Eine Gesundheitsfachperson (Fachperson) ist eine Person, die eine Tätigkeit
 des Gesundheitswesens nach Artikel 15 ausübt.
-Art. 15 *
-
-Berufsausübungsbewilligung
+Art. 15 * Berufsausübungsbewilligung
 1 Grundsatz
 1
 Wer eine Tätigkeit des Gesundheitswesens ausübt, für die aus Gründen der
@@ -262,7 +241,8 @@ oder Berufe.
 3
 
 Vorbehalten bleibt die Bewilligungspflicht für die durch das Bundesrecht geregelten Gesundheits-, Psychologie- und universitären Medizinalberufe. *
-Art. 15a * 2 Ausnahmen
+Art. 15a *
+2 Ausnahmen
 1
 Von der Bewilligungspflicht nach Artikel 15 sind diejenigen Fachpersonen
 ausgenommen, die
@@ -281,7 +261,8 @@ nach internationaler Übereinkunft berufstätig sein dürfen.
 
 6
 
-Art. 15b * 3 Bewilligungsvoraussetzungen
+Art. 15b *
+3 Bewilligungsvoraussetzungen
 1
 Die Berufsausübungsbewilligung wird erteilt, wenn die Fachperson
 a
@@ -304,15 +285,13 @@ und räumlicher Art oder mit Auflagen verbunden werden. *
 4
 
 Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen
-zur Beurteilung des Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.1)
+zur Beurteilung des Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.2)
 5
 
 Der Regierungsrat bestimmt durch Verordnung unter Vorbehalt anders lautender staatsvertraglicher Bestimmungen, unter welchen Voraussetzungen
 ausländische Fähigkeitsausweise anerkannt werden können. Er kann die Anerkennung insbesondere davon abhängig machen, dass der ausländische Staat
-Gegenrecht hält.2)
-Art. 16 *
-
-Betriebsbewilligung
+Gegenrecht hält.3)
+Art. 16 * Betriebsbewilligung
 1 Grundsatz
 1
 Die Führung von Betrieben, in denen bewilligungspflichtige Tätigkeiten ausgeübt werden, setzt eine Betriebsbewilligung der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion voraus, sofern die Räumlichkeiten und
@@ -322,8 +301,8 @@ Einrichtungen oder die angebotenen Dienstleistungen zum Schutz der Gesundheit ei
 Der Regierungsrat bezeichnet die bewilligungspflichtigen Betriebe und regelt
 die Qualitätskontrollen.
 
-1)
 2)
+3)
 
 Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4
 Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4
@@ -332,11 +311,13 @@ Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4
 
 811.01
 
-Art. 16a * 2 Ausnahmen
+Art. 16a *
+2 Ausnahmen
 1
 Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer Betriebsbewilligung nach der Spitalversorgungsgesetzgebung, der Gesetzgebung über die sozialen Leistungsangebote oder nach
-anderen kantonalen oder eidgenössischen Spezialbestimmungen sind.3) *
-Art. 16b * 3 Bewilligungsvoraussetzungen
+anderen kantonalen oder eidgenössischen Spezialbestimmungen sind.4) *
+Art. 16b *
+3 Bewilligungsvoraussetzungen
 1
 Die Betriebsbewilligung wird erteilt, wenn
 a
@@ -358,17 +339,16 @@ Bedingungen erteilt werden, wenn die konkreten Umstände dies erfordern.
 
 Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen
 zur Beurteilung des Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.
-Art. 17 *
-
-Aufsichtsrechtliche Massnahmen
+Art. 17 * Aufsichtsrechtliche Massnahmen
 1 Entzug der Bewilligung *
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entzieht eine Berufsausübungs- oder eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt
 werden, auf Grund derer sie hätte verweigert werden müssen. *
-Art. 17a * 2 Disziplinarmassnahmen
+Art. 17a *
+2 Disziplinarmassnahmen
 1
 Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion die im jeweils anwendbaren Bundesgesetz vorgesehenen Disziplinarmassnahmen gegen die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen. *
-3)
+4)
 
 Durch die Redaktionskommission am 19.08.2022 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
 
@@ -379,13 +359,13 @@ Durch die Redaktionskommission am 19.08.2022 in Anwendung von Artikel 25 des Pub
 2
 
 Die im Bundesgesetz vom 30. September 2016 über die Gesundheitsberufe
-(Gesundheitsberufegesetz, GesBG)1) vorgesehenen Disziplinarmassnahmen
+(Gesundheitsberufegesetz, GesBG)5) vorgesehenen Disziplinarmassnahmen
 können sinngemäss auch gegen die Inhaberin oder den Inhaber einer gestützt
 auf das kantonale Recht erteilten Berufsausübungsbewilligung angeordnet
 werden, sofern diese oder dieser berufliche Pflichten oder andere gesundheitsrechtliche Vorschriften verletzt hat. *
 Art. 17b *
-
-3 Massnahmen gegen Inhaberinnen und Inhaber einer Betriebsbewilligung *
+3 Massnahmen gegen Inhaberinnen und Inhaber einer
+Betriebsbewilligung *
 1
 Bei Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher
 Vorschriften kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion folgende Massnahmen gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung anordnen: *
@@ -399,7 +379,8 @@ eine Busse bis zu 20'000 Franken.
 2
 Bei schwerer oder wiederholter Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann eine Betriebsbewilligung entzogen
 werden.
-Art. 17b1 * 3a Inspektionen und betriebliche Massnahmen
+Art. 17b1 *
+3a Inspektionen und betriebliche Massnahmen
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 kann bei konkreten Hinweisen auf eine Gefährdung der öffentlichen Gesundheit Inspektionen in ambulanten Gesundheitsbetrieben durchführen oder
@@ -413,7 +394,7 @@ a
 b
 c
 d
-1)
+5)
 
 der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 oder den von ihr beauftragten Personen unentgeltlich Auskünfte zu erteilen,
@@ -434,21 +415,19 @@ Sie können sich gegenüber der zuständigen Stelle der Gesundheits-, Sozialund 
 Bei Gefährdung der öffentlichen Gesundheit kann die zuständige Stelle der
 Gesundheits-, Sozial- und Integrationsdirektion die Benützung von Räumlichkeiten oder Einrichtungen oder die Ausübung bestimmter Tätigkeiten verbieten
 und in schwerwiegenden Fällen den Gesundheitsbetrieb schliessen.
-Art. 17c * 4 Meldepflicht
+Art. 17c *
+4 Meldepflicht
 1
 Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
 Gesundheits-, Sozial- und Integrationsdirektion unverzüglich Vorfälle, bei denen berufliche oder betriebliche Pflichten verletzt worden sein könnten. *
-Art. 18 *
-5 Verjährung *
+Art. 18 * 5 Verjährung *
 1
 Die Verfolgungsverjährung richtet sich nach dem jeweils anwendbaren Bundesgesetz. *
 2
 
 Für die Verfolgung von Widerhandlungen im Sinne von Artikel 17a Absatz 2
 und Artikel 17b finden die Verjährungsvorschriften des GesBG sinngemäss Anwendung. *
-Art. 19 *
-
-Freie Tätigkeiten
+Art. 19 * Freie Tätigkeiten
 1 Grundsatz und Einschränkungen
 1
 Tätigkeiten des Gesundheitswesens, die nach Artikel 15 nicht bewilligungspflichtig sind, können grundsätzlich frei ausgeübt werden.
@@ -475,7 +454,8 @@ fachlicher Aufsicht und Verantwortung einer Fachperson stehen.
 
 10
 
-Art. 19a * 2 Inspektionen und aufsichtsrechtliche Massnahmen *
+Art. 19a *
+2 Inspektionen und aufsichtsrechtliche Massnahmen *
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 kann bei konkreten Hinweisen Inspektionen vor Ort durchführen und eine bewilligungsfreie Tätigkeit einschränken oder verbieten, wenn diese die Gesundheit der behandelten Personen gefährdet oder schädigt. *
@@ -484,8 +464,7 @@ kann bei konkreten Hinweisen Inspektionen vor Ort durchführen und eine bewillig
 Bei begründetem Verdacht auf eine Gesundheitsgefährdung kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion den Nachweis
 der Gesundheitsverträglichkeit verlangen. Sie kann die Tätigkeit vorsorglich
 verbieten, wenn das zum Schutz der Betroffenen notwendig erscheint. *
-Art. 20 *
-Mitteilungen, Veröffentlichung
+Art. 20 * Mitteilungen, Veröffentlichung
 1
 Fachpersonen, die für ihre Tätigkeit einer Bewilligung bedürfen, haben der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion die folgenden Angaben zu melden und diese periodisch zu aktualisieren: *
 a * die Kontaktdaten,
@@ -503,9 +482,8 @@ Absatz 2 durch ein Abrufverfahren im Internet öffentlich zugänglich machen. *
 4
 
 Der Entzug einer Berufsausübungs- oder Betriebsbewilligung oder das Verbot
-einer Tätigkeit des Gesundheitswesens wird veröffentlicht, wenn dies im Interesse der Öffentlichkeit geboten erscheint.1)
-Art. 21 *
-Ausführungsbestimmungen, Vorbehalt übergeordneten Rechts
+einer Tätigkeit des Gesundheitswesens wird veröffentlicht, wenn dies im Interesse der Öffentlichkeit geboten erscheint.6)
+Art. 21 * Ausführungsbestimmungen, Vorbehalt übergeordneten Rechts
 1
 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
 über die Zulassung zu Tätigkeiten des Gesundheitswesens.
@@ -513,7 +491,7 @@ Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
 
 Vorbehalten bleiben abweichende Bestimmungen nach Staatsvertrags-, Bundes- und interkantonalem Recht.
 
-1)
+6)
 
 Entspricht dem bisherigen Absatz 3
 
@@ -522,8 +500,7 @@ Entspricht dem bisherigen Absatz 3
 811.01
 
 2.2 Rechte und Pflichten der Gesundheitsfachpersonen *
-Art. 22 *
-Berufspflichten
+Art. 22 * Berufspflichten
 1
 Die Berufspflichten richten sich nach dem für die Fachperson jeweils anwendbaren Bundesgesetz. *
 1a
@@ -532,8 +509,7 @@ Für Fachpersonen, die gestützt auf das kantonale Recht einer Berufsausübungsb
 2
 
 Vorbehalten bleiben die nachfolgenden Bestimmungen dieses Unterabschnitts sowie die Vorschriften über die Rechte der Patientinnen und Patienten. *
-Art. 23 *
-Weigerung aus Gewissensgründen
+Art. 23 * Weigerung aus Gewissensgründen
 1
 Die Fachperson kann die Mitwirkung an einer Behandlung verweigern, die ihren ethischen oder religiösen Überzeugungen widerspricht. Dies gilt nicht in
 Fällen, in denen die Behandlung erforderlich ist, um eine schwere und unmittelbare Gefahr für die Gesundheit der Patientin oder des Patienten abzuwenden.
@@ -541,12 +517,8 @@ Fällen, in denen die Behandlung erforderlich ist, um eine schwere und unmittelb
 
 Allfällige Gewissenskonflikte sind der Patientin oder dem Patienten vor Behandlungsbeginn bekannt zu geben. Die Fachperson muss ihre Haltung der
 Arbeitgeberin oder dem Arbeitgeber offenlegen und frühzeitig mögliche Vorbehalte anmelden.
-Art. 24 *
-
-…
-
-Art. 25 *
-Persönliche Ausübung, Stellvertretung
+Art. 24 * …
+Art. 25 * Persönliche Ausübung, Stellvertretung
 1
 Die Fachperson hat ihre bewilligte Tätigkeit persönlich auszuüben. Sie kann
 einzelne Verrichtungen an Personen unter ihrer fachlichen Aufsicht und Verantwortung übertragen, wenn diese dafür hinreichend qualifiziert sind und die allenfalls erforderlichen Fähigkeitsausweise besitzen.
@@ -564,8 +536,7 @@ fachlichen Voraussetzungen erfüllt, aber nicht Inhaberin einer Berufsausübungs
 
 12
 
-Art. 26 *
-Dokumentationspflicht
+Art. 26 * Dokumentationspflicht
 1
 Die Fachperson hat über die Behandlung einer Patientin oder eines Patienten
 fortlaufend Aufzeichnungen zu führen und den Behandlungsverlauf angemessen zu dokumentieren. Die Dokumentation muss insbesondere die Sachverhaltsfeststellungen, die Diagnose, die angeordneten Therapieformen sowie Ablauf und Gegenstand der Aufklärung enthalten.
@@ -590,16 +561,14 @@ Wenn die vorschriftsmässige Aufbewahrung der Behandlungsdokumentation
 durch die Fachperson nicht gewährleistet wird, kann die zuständige Stelle der
 Gesundheits-, Sozial- und Integrationsdirektion die Ersatzvornahme durch eine
 von ihr bezeichnete Stelle auf Kosten der Fachperson anordnen. *
-Art. 27 *
-Schweigepflicht
+Art. 27 * Schweigepflicht
 1
 Die Fachperson ist verpflichtet, über alles, was ihr Patientinnen und Patienten
 im Zusammenhang mit der Behandlung mitteilen und was sie dabei wahrnimmt, gegenüber Drittpersonen Stillschweigen zu bewahren.
 2
 
 Die Schweigepflicht entfällt, wenn die Patientin oder der Patient oder die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion zur Auskunftserteilung ermächtigt hat oder wenn auf Grund einer gesetzlichen Bestimmung eine Auskunftspflicht oder ein Auskunftsrecht besteht. *
-Art. 28 *
-Auskunftspflicht, Auskunftsrecht
+Art. 28 * Auskunftspflicht, Auskunftsrecht
 1
 Die Fachperson hat im Rahmen ihrer Berufsausübung festgestellte aussergewöhnliche Todesfälle unverzüglich den zuständigen Strafverfolgungsbehörden
 anzuzeigen.
@@ -611,10 +580,13 @@ anzuzeigen.
 2
 
 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt,
-den Strafverfolgungsbehörden Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder
-die sexuelle Integrität schliessen lassen.
+den Strafverfolgungsbehörden Wahrnehmungen zu melden, die Anhaltspunkte
+geben *
+a * auf eine konkrete Gefährdung für die physische, psychische oder sexuelle
+Integrität einer oder mehrerer Personen oder
+b * auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche
+Gesundheit oder die sexuelle Integrität einer oder mehrerer Personen.
 3
-
 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt,
 den zuständigen Behörden Wahrnehmungen zu melden, die bei einer im Rahmen des Justizvollzugs oder des Vollzugs der fürsorgerischen Unterbringung
 behandelten Person auf Gemeingefährlichkeit oder bei erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen. *
@@ -622,11 +594,11 @@ behandelten Person auf Gemeingefährlichkeit oder bei erkannter Gemeingefährlic
 
 Sie ist im Rahmen des Justizvollzugs zur Meldung gemäss Artikel 27 des
 Gesetzes vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz,
-JVG)1) verpflichtet. *
+JVG)7) verpflichtet. *
 4
 
-Sie ist von der Anzeigepflicht an die Staatsanwaltschaft für ein von Amtes wegen zu verfolgendes Verbrechen nach Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung
-und zur Jugendstrafprozessordnung (EG ZSJ)2) befreit. *
+Sie ist von der Anzeigepflicht an die Staatsanwaltschaft für ein von Amtes wegen zu verfolgendes Verbrechen gemäss Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung
+und zur Jugendstrafprozessordnung (EG ZSJ)8) befreit. *
 5
 
 Weitere spezialgesetzliche Auskunftspflichten und Auskunftsrechte bleiben
@@ -636,7 +608,6 @@ Art. 29–30 *
 …
 
 Art. 30a *
-
 Ambulanter Notfalldienst
 1 Notfalldienstpflicht *
 1
@@ -649,9 +620,8 @@ gewährleisten.
 
 Notfalldienstpflichtige Fachpersonen können auf Gesuch hin von der Notfalldienstleistung befreit oder ausgeschlossen werden, wenn ein wichtiger Grund
 vorliegt. *
-
-1)
-2)
+7)
+8)
 
 BSG 341.1
 BSG 271.1
@@ -660,7 +630,8 @@ BSG 271.1
 
 14
 
-Art. 30b * 2 Organisation *
+Art. 30b *
+2 Organisation *
 1
 Für die Organisation des ambulanten Notfalldienstes sind die Berufsverbände
 der Berufsgruppen nach Artikel 30a verantwortlich. *
@@ -675,7 +646,8 @@ Sie setzen die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdire
 Ist die Organisation des ambulanten Notfalldienstes nicht mehr gewährleistet,
 kann die Gesundheits-, Sozial- und Integrationsdirektion die erforderlichen
 Massnahmen einschliesslich der Erhebung und der Verwendung der Ersatzabgaben nach Artikel 30c Absatz 1 zur Sicherstellung der ambulanten Notfallversorgung der Bevölkerung anordnen. *
-Art. 30c * 3 Ersatzabgabe
+Art. 30c *
+3 Ersatzabgabe
 1
 Fachpersonen, die keinen ambulanten Notfalldienst leisten, haben eine
 Ersatzabgabe von höchstens 500 Franken pro Notfalldienst und höchstens
@@ -691,7 +663,8 @@ Die Organisatoren des ambulanten Notfalldienstes informieren die zuständige
 Stelle der Gesundheits-, Sozial- und Integrationsdirektion in einer jährlichen
 Zusammenstellung über die Höhe und die Verwendung der erhobenen Ersatzabgaben sowie über die Anzahl der von der Notfalldienstleistung befreiten oder
 ausgeschlossenen Fachpersonen einschliesslich der Gründe dafür.
-Art. 30d * 4 Streitigkeiten
+Art. 30d *
+4 Streitigkeiten
 1
 Bei Streitigkeiten aus der Notfalldienstpflicht können die betroffene Fachperson und der betroffene Berufsverband bei der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion in einer begründeten Eingabe um verbindliche Beilegung der Streitigkeit nachsuchen.
 2
@@ -705,10 +678,8 @@ Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erlä
 3
 
 Die betroffene Fachperson und der betroffene Berufsverband haben Parteistellung. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den
-Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
-Art. 31 *
-
-Heilmittelversorgung
+Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)9).
+Art. 31 * Heilmittelversorgung
 1 Grundsatz
 1
 Der Umgang mit Heilmitteln richtet sich nach der Heilmittelgesetzgebung des
@@ -721,8 +692,7 @@ in Notfällen, bei Hausbesuchen und bei Erstversorgung abgeben.
 3
 
 Der Regierungsrat regelt die Anwendung von Arzneimitteln durch Fachpersonen.
-Art. 32 *
-2 Privatapotheken
+Art. 32 * 2 Privatapotheken
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ermächtigt zur Führung einer Privatapotheke *
 a
@@ -737,16 +707,14 @@ einer Apothekerin oder einem Apotheker oder bei einer Ärztin oder einem
 Arzt mit Berufsausübungsbewilligung liegt.
 2
 Für die Erteilung der Bewilligung gelten im Übrigen sinngemäss die Vorschriften von Artikel 16b.
-Art. 33 *
-3 Heilmittelbestände
+Art. 33 * 3 Heilmittelbestände
 1
 Die Fachpersonen haben ihre Heilmittelbestände nach den Regeln der Fachkunde zu halten. Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion überprüft die Einhaltung dieser Vorschriften durch periodische,
 stichprobenartige Inspektionen. *
-Art. 34 *
-Forschung am Menschen
+Art. 34 * Forschung am Menschen
 1
 Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen Ethikkommission zulässig.
-1)
+9)
 
 BSG 155.21
 
@@ -773,8 +741,7 @@ b
 zum Schutz der Versuchspersonen,
 zu Wahl, Zusammensetzung, Aufgaben und Arbeitsweise der Ethikkommission.
 
-Art. 35 *
-Obduktion
+Art. 35 * Obduktion
 1
 Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person
 oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende
@@ -787,7 +754,8 @@ die berechtigten Personen nichts anderes verfügt haben.
 
 Vorbehalten bleiben die Vorschriften des Strafverfahrens sowie besondere
 Anordnungen der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion zur Sicherung der Diagnose. *
-Art. 35a * Organ- und Gewebeentnahme *
+Art. 35a *
+Organ- und Gewebeentnahme *
 1
 Die Entnahme von Organen und Gewebe zu Transplantationszwecken richtet
 sich nach der Transplantationsgesetzgebung des Bundes. *
@@ -809,17 +777,12 @@ nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewil
 Die Bevölkerung ist auf angemessene Weise über die Rechte und Pflichten
 bei der Organentnahme zu informieren.
 Art. 35b *
-Art. 36 *
-
-…
-
-Art. 37
-Todesfeststellung
+Art. 36 * …
+Art. 37 Todesfeststellung
 1
 Die Todesfeststellung richtet sich nach der Transplantationsgesetzgebung
 des Bundes. *
-Art. 38 *
-Ausführungsbestimmungen
+Art. 38 * Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
 über die Rechte und Pflichten der Fachpersonen. Er kann den Erlass und den
@@ -830,8 +793,7 @@ Gesundheits-, Sozial- und Integrationsdirektion delegieren. *
 2.3 … *
 3 Rechte und Pflichten der Patientinnen und Patienten *
 3.1 Allgemeine Bestimmungen *
-Art. 39 *
-Aufklärung
+Art. 39 * Aufklärung
 1
 Die Fachperson hat die Patientin oder den Patienten im Rahmen ihrer Zuständigkeit vollständig, angemessen und verständlich aufzuklären.
 2
@@ -854,7 +816,8 @@ den Krankheitsverlauf ungünstig beeinflusst. Sie kann ausnahmsweise unterbleibe
 
 18
 
-Art. 39a * Einsicht, Herausgabe
+Art. 39a *
+Einsicht, Herausgabe
 1
 Die Fachperson hat den Patientinnen und Patienten auf Verlangen Einsicht in
 alle sie betreffenden Behandlungsunterlagen zu gewähren und diese zu erläutern. Die Patientinnen und Patienten können die Herausgabe der Behandlungsunterlagen verlangen.
@@ -873,9 +836,7 @@ für persönliche Aufzeichnungen der Fachperson, die nicht Bestandteil der
 eigentlichen Behandlungsdokumentation sind oder
 für Daten betreffend Drittpersonen, wenn deren schützenswerte Interessen vorgehen.
 
-Art. 40 *
-
-Einwilligung
+Art. 40 * Einwilligung
 1 Grundsatz
 1
 Die Fachperson darf eine Massnahme nur durchführen, wenn die Patientin
@@ -886,58 +847,44 @@ In Notfällen wird die Zustimmung vermutet, wenn die Massnahme dringlich
 und unerlässlich ist, um eine unmittelbare und schwere Gefährdung des
 Lebens oder der Gesundheit der Patientin oder des Patienten abzuwenden,
 und wenn keine entgegenstehende Meinungsäusserung bekannt ist. Die Aufklärung ist nachzuholen, sobald die Umstände es erlauben.
-Art. 40a–40b *
-
-…
-
-Art. 40c * Ausführungsbestimmungen
+Art. 40a–40b * …
+Art. 40c *
+Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
 über die Rechte und Pflichten der Patientinnen und Patienten.
 
 3.2 … *
-Art. 41–41e *
-
-…
+Art. 41–41e * …
 
 4 Finanzielles *
-Art. 42
-Kosten für Gesundheitspolizei und Verwaltung
+Art. 42 Kosten für Gesundheitspolizei und Verwaltung
 1
 Der Staat und die Gemeinden tragen die ihnen aus dem Vollzug dieses Gesetzes entstehenden Kosten für die Gesundheitspolizei und die Verwaltung.
-Art. 43–43a *
-
-…
+Art. 43–43a * …
 
 19
 
 811.01
 
-Art. 44
-Vorbehalt
+Art. 44 Vorbehalt
 1
 Soweit Spezialgesetzgebungen Finanzierungen vorsehen, gelangen jene Vorschriften zur Anwendung.
-Art. 45
-Gebühren
+Art. 45 Gebühren
 1
 Die Erhebung von Gebühren richtet sich nach den Vorschriften des Gesetzes
-über den Finanzhaushalt des Staates Bern1).
-Art. 45a–45d *
-
-…
+über den Finanzhaushalt des Staates Bern10).
+Art. 45a–45d * …
 
 5 Rechtspflege, Strafbestimmungen und Einführung des
 Gesetzes *
 5.1 Rechtspflege und Strafbestimmungen
-Art. 46 *
-Rechtspflege
+Art. 46 * Rechtspflege
 1
 Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Kanton und
 Gemeinden gelten die Vorschriften des VRPG und des Gemeindegesetzes
-vom 16. März 1998 (GG)2). *
-Art. 47 *
-
-Strafbestimmungen
+vom 16. März 1998 (GG)11). *
+Art. 47 * Strafbestimmungen
 1 Verstoss gegen Vorschriften
 1
 Mit Busse bis zu 50'000 Franken wird bestraft, *
@@ -947,9 +894,7 @@ b
 c
 d
 
-1)
-
-2)
+10)
 
 wer eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen
 bewilligungspflichtigen Betrieb ohne Bewilligung oder auf Grund einer
@@ -962,19 +907,18 @@ wer eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder v
 
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0
+11)
 BSG 170.11
 
 811.01
 
 20
 
-Art. 48 *
-2 Andere Widerhandlungen
+Art. 48 * 2 Andere Widerhandlungen
 1
 Wer anderen Vorschriften dieses Gesetzes oder der auf ihm beruhenden Erlasse zuwiderhandelt, wird mit Busse bestraft. In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann auf Busse bis zu 50'000 Franken erkannt
 werden.
-Art. 49
-3 Widerhandlungen in Geschäftsbetrieben durch Beauftragte
+Art. 49 3 Widerhandlungen in Geschäftsbetrieben durch Beauftragte
 1
 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen anderen begangen, so sind die
 Strafbestimmungen auf diejenigen natürlichen Personen anwendbar, welche
@@ -989,12 +933,12 @@ entsprechend handelnden Täter gelten.
 Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird Absatz 2 auf die schuldigen
 Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich
 leitenden Personen oder Liquidatoren angewendet.
-Art. 49a * 4 Information
+Art. 49a *
+4 Information
 1
 Die Gerichte teilen rechtskräftige Urteile betreffend Pflichtverletzungen von
 Fachpersonen der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion mit. *
-Art. 50
-Einziehung; Verfall unrechtmässig erworbener Vermögensvorteile
+Art. 50 Einziehung; Verfall unrechtmässig erworbener Vermögensvorteile
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ist
 zur administrativen Einziehung von Einrichtungen und Gegenständen befugt,
@@ -1014,14 +958,12 @@ Besitzt jemand Vermögenswerte, durch die er einen unrechtmässigen Vorteil
 erlangt hat, nicht mehr, so steht dem Staate ihm gegenüber eine Ersatzforderung in der Höhe des unrechtmässigen Vorteils zu.
 
 5.2 Einführungs- und Übergangsbestimmungen
-Art. 51
-Bewilligungen
+Art. 51 Bewilligungen
 1
 Bei Inkrafttreten dieses Gesetzes bestehende Bewilligungen behalten ihre
 Gültigkeit für die vorgesehene Dauer. Ein Widerruf oder Entzug richtet sich
 nach den Vorschriften dieses Gesetzes.
-Art. 52
-Privatapotheken
+Art. 52 Privatapotheken
 1
 Ärzte, welche beim Inkrafttreten dieses Gesetzes eine Privatapotheke führen,
 für welche die Voraussetzungen von Artikel 29 Absatz 2 nicht erfüllt sind, sind
@@ -1037,18 +979,14 @@ Fallen die Bewilligungsvoraussetzungen für eine bestehende Privatapotheke
 nach Inkrafttreten dieses Gesetzes durch die Eröffnung einer weiteren öffentlichen Apotheke weg, so ist der Arzt ebenfalls zur Weiterführung während längstens zehn Jahren berechtigt.
 
 5.3 Schlussbestimmungen
-Art. 53
-Inkrafttreten
+Art. 53 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Art. 54
-Aufhebung früherer Erlasse
+Art. 54 Aufhebung früherer Erlasse
 1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 14. März 1865
 über die Ausübung der medizinischen Berufsarten aufgehoben.
-Art. 55 *
-
-…
+Art. 55 * …
 
 811.01
 
@@ -2053,6 +1991,10 @@ Beschluss
 02.12.2021
 02.12.2021
 02.12.2021
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
 
 811.01
 Inkrafttreten
@@ -2079,6 +2021,10 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
 
 Element
 Art. 19a Abs. 1
@@ -2104,6 +2050,10 @@ Art. 30b Abs. 4
 Art. 30c
 Art. 30d
 Art. 46 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 2, a
+Art. 28 Abs. 2, b
+Art. 28 Abs. 4
 
 Änderung
 geändert
@@ -2126,6 +2076,10 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2154,6 +2108,10 @@ BAG-Fundstelle
 22-073
 22-073
 22-073
+24-036
+24-036
+24-036
+24-036
 
 811.01
 
@@ -2649,9 +2607,13 @@ Art. 26 Abs. 5
 Art. 27
 Art. 27 Abs. 2
 Art. 28
+Art. 28 Abs. 2
+Art. 28 Abs. 2, a
+Art. 28 Abs. 2, b
 Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 28 Abs. 3a
+Art. 28 Abs. 4
 Art. 28 Abs. 4
 Art. 28 Abs. 4
 Art. 29
@@ -2660,10 +2622,6 @@ Art. 30a
 Art. 30a
 Art. 30a Abs. 1
 Art. 30a Abs. 3
-Art. 30a Abs. 3
-Art. 30b
-Art. 30b
-Art. 30b Abs. 1
 
 30
 Beschluss
@@ -2697,21 +2655,21 @@ Beschluss
 06.02.2001
 16.12.2020
 06.02.2001
+28.11.2023
+28.11.2023
+28.11.2023
 01.02.2012
 23.01.2018
 23.01.2018
 11.06.2009
 02.12.2021
+28.11.2023
 19.01.2010
 19.01.2010
 06.02.2001
 02.12.2021
 02.12.2021
 16.12.2020
-02.12.2021
-06.02.2001
-02.12.2021
-02.12.2021
 
 Inkrafttreten
 01.01.2002
@@ -2744,21 +2702,21 @@ Inkrafttreten
 01.01.2002
 01.03.2021
 01.01.2002
+01.08.2024
+01.08.2024
+01.08.2024
 01.01.2013
 01.12.2018
 01.12.2018
 01.01.2011
 01.01.2023
+01.08.2024
 01.01.2011
 01.01.2011
 01.01.2002
 01.01.2023
 01.01.2023
 01.03.2021
-01.01.2023
-01.01.2002
-01.01.2023
-01.01.2023
 
 Änderung
 geändert
@@ -2792,8 +2750,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -2801,10 +2763,6 @@ aufgehoben
 eingefügt
 Titel geändert
 geändert
-geändert
-geändert
-eingefügt
-Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -2838,24 +2796,28 @@ BAG-Fundstelle
 01-83
 21-001
 01-83
+24-036
+24-036
+24-036
 12-47
 18-074
 18-074
 09-148, 10-44
 22-073
+24-036
 10-86
 10-86
 01-83
 22-073
 22-073
 21-001
-22-073
-01-83
-22-073
-22-073
 
 31
 Element
+Art. 30a Abs. 3
+Art. 30b
+Art. 30b
+Art. 30b Abs. 1
 Art. 30b Abs. 2
 Art. 30b Abs. 3
 Art. 30b Abs. 3
@@ -2897,13 +2859,13 @@ Art. 41a
 Art. 41b
 Art. 41c
 Art. 41d
-Art. 41e
-Titel 4
-Art. 43
-Art. 43a
 
 811.01
 Beschluss
+02.12.2021
+06.02.2001
+02.12.2021
+02.12.2021
 02.12.2021
 19.01.2010
 02.12.2021
@@ -2945,12 +2907,12 @@ Beschluss
 01.02.2012
 01.02.2012
 01.02.2012
-01.02.2012
-06.02.2001
-27.11.2000
-27.11.2000
 
 Inkrafttreten
+01.01.2023
+01.01.2002
+01.01.2023
+01.01.2023
 01.01.2023
 01.01.2011
 01.01.2023
@@ -2992,12 +2954,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2002
-01.01.2002
-01.01.2002
 
 Änderung
+geändert
+eingefügt
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -3039,12 +3001,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+22-073
+01-83
+22-073
+22-073
 22-073
 10-86
 22-073
@@ -3086,13 +3048,13 @@ BAG-Fundstelle
 12-47
 12-47
 12-47
-12-47
-01-83
-01-48
-01-48
 
 811.01
 Element
+Art. 41e
+Titel 4
+Art. 43
+Art. 43a
 Art. 45a
 Art. 45a
 Art. 45b
@@ -3119,6 +3081,10 @@ Art. T2-1
 
 32
 Beschluss
+01.02.2012
+06.02.2001
+27.11.2000
+27.11.2000
 29.11.2000
 05.06.2005
 29.11.2000
@@ -3144,6 +3110,10 @@ Beschluss
 06.02.2001
 
 Inkrafttreten
+01.01.2013
+01.01.2002
+01.01.2002
+01.01.2002
 01.08.2001
 01.01.2006
 01.08.2001
@@ -3169,6 +3139,10 @@ Inkrafttreten
 01.01.2002
 
 Änderung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -3194,6 +3168,10 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+12-47
+01-83
+01-48
+01-48
 01-43
 05-106
 01-43
