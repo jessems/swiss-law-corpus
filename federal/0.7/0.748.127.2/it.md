@@ -4,8 +4,8 @@ sr: "0.748.127.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/481_481_499"
 title: "Accordo multilaterale del 30 aprile 1956 concernente i diritti commerciali per i trasporti aerei non regolari in Europa"
 lang: "it"
-version: "2019-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20191114/it/xml/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20191114-it-xml-2.xml"
+version: "2024-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20240807/it/xml/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20240807-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo multilaterale<br>concernente i diritti commerciali per i trasporti aerei
 
 Conchiuso a Parigi il 30 aprile 1956<br>Approvato dall’Assemblea federale il 4 marzo 1957[^1]<br>Entrato in vigore il 23 luglio 1957
 
-(Stato 14 novembre 2019)
+(Stato 7 agosto 2024)
 
 I Governi sottoscritti
 
@@ -140,9 +140,9 @@ Il presente accordo è applicabile a tutti i territori metropolitani degli Stati
 
 Fatto a Parigi, il trentesimo giorno del mese di aprile dell’anno millenovecentocinquantasei, in doppio esemplare, nella lingua inglese, francese e spagnuola, ciascuno di questi testi facendo parimente fede. Il presente accordo sarà depositato presso l’Organizzazione della navigazione aerea civile internazionale, che dovrà inviarne copie certificate conformi a tutti gli Stati membri dell’Organizzazione.
 
-*(Seguono le firme)*
+(Seguono le firme)
 
-Campo d’applicazione il 14 novembre 2019
+Campo d’applicazione il 7 agosto 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -158,7 +158,7 @@ Campo d’applicazione il 14 novembre 2019
 | Islanda | 25 settembre | 1961 | 25 dicembre | 1961 |
 | Lussemburgo | 23 dicembre | 1963 | 23 marzo | 1964 |
 | Moldova | 23 dicembre | 1998 A | 23 marzo | 1999 |
-| Monaco | 19 gennaio | 2017 A | 19 gennaio | 2017 |
+| Monaco | 19 gennaio | 2017 A | 19 aprile | 2017 |
 | Norvegia | 5 agosto | 1957 | 5 novembre | 1957 |
 | Paesi Bassi <sup>a</sup> | 20 gennaio | 1958 | 20 aprile | 1958 |
 | Portogallo <sup>b</sup> | 17 ottobre | 1958 | 17 gennaio | 1959 |
@@ -166,14 +166,14 @@ Campo d’applicazione il 14 novembre 2019
 | Isola di Man | 11 gennaio | 1960 | 11 aprile | 1960 |
 | Isole del Canale | 11 gennaio | 1960 | 11 aprile | 1960 |
 | San Marino | 17 maggio | 2016 A | 17 agosto | 2016 |
-| Serbia | 21 marzo | 2017 A | 21 marzo | 2017 |
+| Serbia | 21 marzo | 2017 A | 21 giugno | 2017 |
 | Spagna | 30 maggio | 1957 | 30 agosto | 1957 |
 | Svezia | 13 agosto | 1957 | 13 novembre | 1957 |
 | Svizzera | 2 aprile | 1957 | 21 agosto | 1957 |
 | Turchia | 4 novembre | 1958 | 4 febbraio | 1959 |
 | Ungheria | 16 novembre | 1993 A | 14 febbraio | 1994 |
-| <sup>a</sup> | Per il Regno in Europa. |  |  |  |
-| <sup>b</sup> | L’Acc. s’applica unicamente al territorio metropolitano, ad esclusione delle isole adiacenti di Madera e delle Azzorre. |  |  |  |
+| <sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| <sup>b</sup> L’Acc. s’applica unicamente al territorio metropolitano, ad esclusione delle isole adiacenti di Madera e delle Azzorre. |  |  |  |  |
 
 [^1]: DF del 4 mar. 1957 (RU 1957 443).
 [^2]: RS 0.748.0
