@@ -4,20 +4,22 @@ sr: "0.748.217.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322"
 title: "Abkommen vom 19. Juni 1948 über die internationale Anerkennung von Rechten an Luftfahrzeugen"
 lang: "de"
-version: "2019-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20190807/de/xml/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20190807-de-xml-2.xml"
+version: "2024-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20240807/de/xml/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20240807-de-xml-3.xml"
 format: "akn"
 ---
 
 0.748.217.1
 
-[^1]as Übersetzung
+AS **1960** 1268; BBl **1959** I 433
+
+Übersetzung
 
 Abkommen <br>über die internationale Anerkennung von Rechten <br>an Luftfahrzeugen
 
-Abgeschlossen in Genf am 19. Juni 1948 <br>Von der Bundesversammlung genehmigt am 22. September 1959[^2] <br>In Kraft getreten für die Schweiz am 1. Januar 1961
+Abgeschlossen in Genf am 19. Juni 1948 <br>Von der Bundesversammlung genehmigt am 22. September 1959[^1] <br>In Kraft getreten für die Schweiz am 1. Januar 1961
 
-(Stand am 7. August 2019)
+(Stand am 7. August 2024)
 
 In der Erwägung, dass die Konferenz über die internationale Zivilluftfahrt im November und Dezember 1944 in Chicago die baldige Annahme eines Abkommens über die Übertragung von Rechten an Luftfahrzeugen empfohlen hat,
 
@@ -219,7 +221,7 @@ Dieses Abkommen wird im Archiv der Internationalen Zivilluftfahrtorganisation hi
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. August 2019
+Geltungsbereich am 7. August 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -237,7 +239,7 @@ Geltungsbereich am 7. August 2019
 | Bosnien und Herzegowina | 7. März | 1995 N | 6. März | 1992 |
 | Brasilien | 3. Juli | 1953 | 1. Oktober | 1953 |
 | Chile | 19. Dezember | 1955 | 18. März | 1956 |
-| China* | 28. April | 2000 B | 27. Juli | 2000 |
+| China* | 28. April | 2000 B | 27. August | 2000 |
 | [tab]Macau <sup>a</sup> | 9. Dezember | 1999 | 20. Dezember | 1999 |
 | Côte d’Ivoire | 23. August | 1965 B | 21. November | 1965 |
 | Dänemark | 18. Januar | 1963 | 18. April | 1963 |
@@ -261,7 +263,7 @@ Geltungsbereich am 7. August 2019
 | Katar | 20. April | 2007 B | 19. Juli | 2007 |
 | Kenia | 15. Januar | 1997 B | 15. April | 1997 |
 | Kirgisistan | 28. Februar | 2000 B | 28. Mai | 2000 |
-| Kolumbien | 8. September | 2006 | 7. Dezember | 2006 |
+| Kolumbien | 8. September | 2006 | 6. Dezember | 2006 |
 | Kongo (Brazzaville) | 3. Mai | 1982 B | 1. August | 1982 |
 | Kroatien | 5. Oktober | 1993 B | 3. Januar | 1994 |
 | Kuba | 20. Juni | 1961 | 18. September | 1961 |
@@ -320,8 +322,7 @@ Geltungsbereich am 7. August 2019
 | Vietnam | 18. Juni | 1997 B | 16. September | 1997 |
 | Zentralafrikanische Republik | 2. Juni | 1969 B | 31. August | 1969 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Vom 12. März 1986 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 9. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
+| ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite (Internationale Zivilluftfahrtorganisation: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 12. März 1986 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 9. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-[^1]: AS 1960 1268; BBl 1959 I 433
-[^2]: AS 1960 1267
+[^1]: AS 1960 1267
