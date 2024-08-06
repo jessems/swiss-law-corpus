@@ -4,28 +4,26 @@ sr: "0.748.217.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322"
 title: "Convention du 19 juin 1948 relative à la reconnaissance internationale des droits sur aéronef"
 lang: "fr"
-version: "2019-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20190807/fr/xml/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20190807-fr-xml-2.xml"
+version: "2024-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20240807/fr/xml/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20240807-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.748.217.1
 
-[^1]ro Texte original
+<sup></sup>RO **1960** 1324; FF **1959** I 433
+
+Texte original
 
 Convention<br>relative à la reconnaissance internationale <br>des droits sur aéronef
 
-Conclue à Genève, le 19 juin 1948
+Conclue à Genève, le 19 juin 1948<br>Approuvé par l’Assemblée fédérale le 22 septembre 1959[^1]<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1961
 
-Approuvé par l’Assemblée fédérale le 22 septembre 1959[^2]
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1961
-
-(Etat le 7 août 2019)
+(État le 7 août 2024)
 
 Considérant que la Conférence de l’Aviation Civile Internationale, réunie à Chicago aux mois de novembre et décembre 1944, a recommandé l’adoption à une date rapprochée d’une Convention concernant le transfert de propriété d’aéronefs,
 
-Considérant qu’il est hautement désirable, dans l’intérêt de l’expansion future de l’aviation civile internationale, que des droits sur aéronef soient internationalement reconnus,
+considérant qu’il est hautement désirable, dans l’intérêt de l’expansion future de l’aviation civile internationale, que des droits sur aéronef soient internationalement reconnus,
 
 Les Soussignés, dûment autorisés, sont convenus, au nom de leurs Gouvernements respectifs, des dispositions suivantes:
 
@@ -146,7 +144,7 @@ Sauf dans le cas de vente forcée poursuivie conformément aux dispositions de l
 
 <sup>2</sup>
 
-Toutefois, les États contractants appliquent aux aéronefs immatriculés sur leur territoire :
+Toutefois, les États contractants appliquent aux aéronefs immatriculés sur leur territoire:
 
 - a. Les dispositions des Articles II, III, IX, et
 - b. Les dispositions de l’Article IV, sauf si le sauvetage ou les opérations conservatoires ont pris fin sur leur propre territoire.
@@ -227,7 +225,7 @@ La présente Convention sera déposée dans les archives de l’Organisation de 
 
 (Suivent les signatures)
 
-Champ d’application le 7 août 2019
+Champ d’application le 7 août 2024
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -246,9 +244,9 @@ Champ d’application le 7 août 2019
 | Brésil | 3 juillet | 1953 | 1<sup>er</sup> octobre | 1953 |
 | Cameroun | 23 juillet | 1969 A | 21 octobre | 1969 |
 | Chili | 19 décembre | 1955 | 18 mars | 1956 |
-| Chine<sup>*</sup> | 28 avril | 2000 A | 27 juillet | 2000 |
-| [tab]Macao <sup>a</sup> | 9 décembre | 1999 | 20 décembre | 1999 |
-| Colombie | 8 septembre | 2006 | 7 décembre | 2006 |
+| Chine* | 28 avril | 2000 A | 27 août | 2000 |
+| Macao <sup>a</sup> | 9 décembre | 1999 | 20 décembre | 1999 |
+| Colombie | 8 septembre | 2006 | 6 décembre | 2006 |
 | Congo (Brazzaville) | 3 mai | 1982 A | 1<sup>er</sup> août | 1982 |
 | Côte d’Ivoire | 23 août | 1965 A | 21 novembre | 1965 |
 | Croatie | 5 octobre | 1993 A | 3 janvier | 1994 |
@@ -258,7 +256,7 @@ Champ d’application le 7 août 2019
 | El Salvador | 14 août | 1958 A | 12 novembre | 1958 |
 | Équateur | 14 juillet | 1958 A | 12 octobre | 1958 |
 | Estonie | 31 décembre | 1993 A | 31 mars | 1994 |
-| États-Unis<sup>**</sup> | 6 septembre | 1949 | 17 septembre | 1953 |
+| États-Unis** | 6 septembre | 1949 | 17 septembre | 1953 |
 | Éthiopie | 7 juin | 1979 A | 5 septembre | 1979 |
 | France | 27 février | 1964 | 27 mai | 1964 |
 | Gabon | 14 janvier | 1970 A | 14 avril | 1970 |
@@ -275,7 +273,7 @@ Champ d’application le 7 août 2019
 | Italie | 6 décembre | 1960 | 6 mars | 1961 |
 | Kenya | 15 janvier | 1997 A | 15 avril | 1997 |
 | Kirghizistan | 28 février | 2000 A | 28 mai | 2000 |
-| Koweït<sup>*</sup> | 27 novembre | 1979 A | 25 février | 1980 |
+| Koweït* | 27 novembre | 1979 A | 25 février | 1980 |
 | Laos | 4 juin | 1956 A | 2 septembre | 1956 |
 | Liban | 11 avril | 1969 A | 10 juillet | 1969 |
 | Libye | 5 mars | 1973 A | 4 juin | 1973 |
@@ -287,7 +285,7 @@ Champ d’application le 7 août 2019
 | Maroc | 13 décembre | 1993 A | 13 mars | 1994 |
 | Maurice | 17 avril | 1991 A | 16 juillet | 1991 |
 | Mauritanie | 23 juillet | 1962 A | 21 octobre | 1962 |
-| Mexique<sup>*</sup> | 5 avril | 1950 | 17 septembre | 1953 |
+| Mexique* | 5 avril | 1950 | 17 septembre | 1953 |
 | Monaco | 14 décembre | 1994 A | 14 mars | 1995 |
 | Niger | 27 décembre | 1962 A | 27 mars | 1963 |
 | Nigéria | 10 mai | 2002 A | 8 août | 2002 |
@@ -298,7 +296,7 @@ Champ d’application le 7 août 2019
 | Pakistan | 19 juin | 1953 | 17 septembre | 1953 |
 | Panama | 26 octobre | 1998 A | 24 janvier | 1999 |
 | Paraguay | 26 septembre | 1969 A | 25 décembre | 1969 |
-| Pays-Bas<sup>*</sup> | 1<sup>er</sup> septembre | 1959 | 30 novembre | 1959 |
+| Pays-Bas* | 1<sup>er</sup> septembre | 1959 | 30 novembre | 1959 |
 | Aruba | 31 mars | 1988 A | 29 juin | 1988 |
 | Curaçao | 31 mars | 1988 A | 29 juin | 1988 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 31 mars | 1988 A | 29 juin | 1988 |
@@ -315,7 +313,7 @@ Champ d’application le 7 août 2019
 | Seychelles | 16 janvier | 1979 A | 16 avril | 1979 |
 | Slovénie | 9 avril | 1997 A | 8 juillet | 1997 |
 | Sri Lanka | 24 janvier | 1994 A | 24 avril | 1994 |
-| Suède<sup>*</sup> | 16 novembre | 1955 | 14 février | 1956 |
+| Suède* | 16 novembre | 1955 | 14 février | 1956 |
 | Suisse | 3 octobre | 1960 | 1<sup>er</sup> janvier | 1961 |
 | Suriname | 27 mars | 2003 A | 25 juin | 2003 |
 | Tadjikistan | 20 mars | 1996 A | 18 juin | 1996 |
@@ -327,7 +325,6 @@ Champ d’application le 7 août 2019
 | Uruguay | 21 août | 1985 A | 19 novembre | 1985 |
 | Vietnam | 18 juin | 1997 A | 16 septembre | 1997 |
 | Zimbabwe | 6 février | 1987 A | 7 mai | 1987 |
-| * Réserves et déclarations.** Objections.<br>Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 12 mars 1986 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 9 déc. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.** Objections.<br>Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 12 mars 1986 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 9 déc. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
-[^1]: RO 1960 1324; FF 1959 I 433
-[^2]: AF du 22 sept. 1959 (RO 1960 1323)
+[^1]: AF du 22 sept. 1959 (RO 1960 1323)
