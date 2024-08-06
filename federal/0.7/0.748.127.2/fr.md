@@ -4,26 +4,22 @@ sr: "0.748.127.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/481_481_499"
 title: "Accord multilatéral du 30 avril 1956 sur les droits commerciaux pour les transports aériens non réguliers en Europe"
 lang: "fr"
-version: "2019-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20191114/fr/xml/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20191114-fr-xml-2.xml"
+version: "2024-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20240807/fr/xml/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20240807-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.748.127.2
 
-RO **1957**481; FF **1956** II 534 881
+<sup></sup>RO **1957**481; FF **1956** II 534 881
 
 Texte original
 
 Accord multilatéral<br>sur les droits commerciaux pour les transports aériens <br>non réguliers en Europe
 
-Conclu à Paris le 30 avril 1956
+Conclu à Paris le 30 avril 1956<br>Approuvé par l’Assemblée fédérale le 4 mars 1957[^1]<br>Entré en vigueur le 23 juillet 1957
 
-Approuvé par l’Assemblée fédérale le 4 mars 1957[^1]
-
-Entré en vigueur le 23 juillet 1957
-
-(Etat le 14 novembre 2019)
+(État le 7 août 2024)
 
 Les Gouvernements soussignés,
 
@@ -33,7 +29,7 @@ considérant comme satisfaisant le régime que les dispositions de l’al. 1 de 
 
 désireux d’aboutir à un accord plus étendu au sujet du droit que l’al. 2 de l’art. 5 de la Convention accorde à leurs aéronefs commerciaux d’embarquer ou de débarquer des passagers, des marchandises ou du courrier lorsque ces aéronefs effectuent des transports internationaux contre rémunération ou en exécution d’un contrat de location ou d’affrètement en dehors des services aériens internationaux réguliers,
 
-ont conclu le présent Accord à cette fin.
+ont conclu le présent Accord à cette fin:
 
 ###### Art. 1
 
@@ -144,7 +140,9 @@ Le présent Accord s’applique à tous les territoires métropolitains des Éta
 
 Fait à Paris, le trentième jour du mois d’avril de l’année mil neuf cent cinquante‑six, en double exemplaire, en anglais, français et espagnol, chacun de ces textes faisant également foi. Le présent Accord sera déposé auprès de l’Organisation de l’Aviation civile internationale, qui devra en envoyer des copies certifiées conformes à tous les États membres de l’Organisation.
 
-Champ d’application le 14 novembre 2019
+*(Suivent les signatures)*
+
+Champ d’application le 7 août 2024
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -162,15 +160,15 @@ Champ d’application le 14 novembre 2019
 | Islande | 25 septembre | 1961 | 25 décembre | 1961 |
 | Luxembourg | 23 décembre | 1963 | 23 mars | 1964 |
 | Moldova | 23 décembre | 1998 A | 23 mars | 1999 |
-| Monaco | 19 janvier | 2017 A | 19 janvier | 2017 |
+| Monaco | 19 janvier | 2017 A | 19 avril | 2017 |
 | Norvège | 5 août | 1957 | 5 novembre | 1957 |
 | Pays-Bas <sup>a</sup> | 20 janvier | 1958 | 20 avril | 1958 |
 | Portugal <sup>b</sup> | 17 octobre | 1958 | 17 janvier | 1959 |
 | Royaume-Uni | 11 janvier | 1960 A | 11 avril | 1960 |
-| [tab]Île de Man | 11 janvier | 1960 | 11 avril | 1960 |
-| [tab]Îles de la Manche | 11 janvier | 1960 | 11 avril | 1960 |
+| Île de Man | 11 janvier | 1960 | 11 avril | 1960 |
+| Îles de la Manche | 11 janvier | 1960 | 11 avril | 1960 |
 | Saint-Marin | 17 mai | 2016 A | 17 août | 2016 |
-| Serbie | 21 mars | 2017 A | 21 mars | 2017 |
+| Serbie | 21 mars | 2017 A | 21 juin | 2017 |
 | Suède | 13 août | 1957 | 13 novembre | 1957 |
 | Suisse | 2 avril | 1957 | 21 août | 1957 |
 | Turquie | 4 novembre | 1958 | 4 février | 1959 |

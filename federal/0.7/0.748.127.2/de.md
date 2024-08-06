@@ -4,8 +4,8 @@ sr: "0.748.127.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/481_481_499"
 title: "Mehrseitiges Abkommen vom 30. April 1956 über die Verkehrsrechte für Beförderungen im nicht regelmässigen Luftverkehr in Europa"
 lang: "de"
-version: "2019-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20191114/de/xml/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20191114-de-xml-2.xml"
+version: "2024-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20240807/de/xml/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20240807-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 4. März 1957[^1]
 
 In Kraft getreten am 23. Juli 1957
 
-(Stand am 14. November 2019)
+(Stand am 7. August 2024)
 
 Die unterzeichneten Regierungen,
 
@@ -142,7 +142,9 @@ Dieses Abkommen findet auf alle Gebiete im Mutterland der Vertragsstaaten Anwend
 
 Geschehen zu Paris, am dreissigsten Tag des Monats April des Jahres eintausendneunhundertsechsundfünfzig, in zweifacher Ausfertigung, in englischer, französischer und spanischer Sprache, welche in gleicher Weise gültig sind. Dieses Abkommen wird bei der Internationalen Zivilluftfahrtorganisation hinterlegt, welche davon entsprechende beglaubigte Abschriften allen Mitgliedstaaten der Organisation zustellen wird.
 
-Geltungsbereich am 14. November 2019
+(Es folgen die Unterschriften)
+
+Geltungsbereich am 7. August 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -157,7 +159,7 @@ Geltungsbereich am 14. November 2019
 | Kroatien | 2. Juli | 1999 B | 2. Oktober | 1999 |
 | Luxemburg | 23. Dezember | 1963 | 23. März | 1964 |
 | Moldau | 23. Dezember | 1998 B | 23. März | 1999 |
-| Monaco | 19. Januar | 2017 B | 19. Januar | 2017 |
+| Monaco | 19. Januar | 2017 B | 19. April | 2017 |
 | Niederlande <sup>a</sup> | 20. Januar | 1958 | 20. April | 1958 |
 | Norwegen | 5. August | 1957 | 5. November | 1957 |
 | Österreich | 21. Mai | 1957 | 21. August | 1957 |
@@ -165,15 +167,15 @@ Geltungsbereich am 14. November 2019
 | San Marino | 17. Mai | 2016 B | 17. August | 2016 |
 | Schweden | 13. August | 1957 | 13. November | 1957 |
 | Schweiz | 2. April | 1957 | 21. August | 1957 |
-| Serbien | 21. März | 2017 B | 21. März | 2017 |
+| Serbien | 21. März | 2017 B | 21. Juni | 2017 |
 | Spanien | 30. Mai | 1957 | 30. August | 1957 |
 | Türkei | 4. November | 1958 | 4. Februar | 1959 |
 | Ungarn | 16. November | 1993 B | 14. Februar | 1994 |
 | Vereinigtes Königreich | 11. Januar | 1960 B | 11. April | 1960 |
 | Insel Man | 11. Januar | 1960 | 11. April | 1960 |
 | Kanalinseln | 11. Januar | 1960 | 11. April | 1960 |
-| <sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
-| <sup>b</sup>Das Abk. gilt nur für das portugiesische Mutterland unter Ausschluss der Inseln Madeira und Azoren. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| <sup>b</sup> Das Abk. gilt nur für das portugiesische Mutterland unter Ausschluss der Inseln Madeira und Azoren. |  |  |  |  |
 
 [^1]: Achter Gegenstand des BB vom 4. März 1957 (AS 1957 425)
 [^2]: SR 0.748.0
