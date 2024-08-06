@@ -4,26 +4,22 @@ sr: "0.748.217.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322"
 title: "Convenzione del 19 giugno 1948 concernente il riconoscimento internazionale dei diritti sugli aeromobili"
 lang: "it"
-version: "2019-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20190807/it/xml/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20190807-it-xml-2.xml"
+version: "2024-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20240807/it/xml/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20240807-it-xml-3.xml"
 format: "akn"
 ---
 
-0.748.217.1 (Stato 7 agosto 2019)?[^1]?
-
 0.748.217.1
+
+<sup></sup>RU **1960** 1322; FF **1959** 177
 
 Traduzione
 
 Convenzione<br>concernente il riconoscimento internazionale <br>dei diritti sugli aeromobili
 
-Conchiusa a Ginevra il 19 giugno 1948
+Conchiusa a Ginevra il 19 giugno 1948<br>Approvata dall’Assemblea federale il 22 settembre 1959[^1]<br>Entrata in vigore per la Svizzera il 1° gennaio 1961
 
-Approvata dall’Assemblea federale il 22 settembre 1959[^2]
-
-Entrata in vigore per la Svizzera il 1° gennaio 1961
-
-(Stato 7 agosto 2019)
+(Stato 7 agosto 2024)
 
 Considerando che la Conferenza dell’Aviazione civile internazionale riunita a Chicago nei mesi di novembre e dicembre 1944, ha raccomandato di adottare al più presto una convenzione concernente il trasferimento di proprietà di aeromobili,
 
@@ -234,9 +230,9 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 7 agosto 2019
+Campo d’applicazione il 7 agosto 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 10 agosto | 1964 A | 8 novembre | 1964 |
 | Angola | 24 febbraio | 1998 A | 25 maggio | 1998 |
@@ -253,9 +249,9 @@ Campo d’applicazione il 7 agosto 2019
 | Ceca, Repubblica | 24 agosto | 1998 A | 22 novembre | 1998 |
 | Ciad | 14 febbraio | 1974 A | 15 maggio | 1974 |
 | Cile | 19 dicembre | 1955 | 18 marzo | 1956 |
-| Cina<sup>*</sup> | 28 aprile | 2000 A | 27 luglio | 2000 |
+| Cina* | 28 aprile | 2000 A | 27 agosto | 2000 |
 | [tab]Macao <sup>a</sup> | 9 dicembre | 1999 | 20 dicembre | 1999 |
-| Colombia | 8 settembre | 2006 | 7 dicembre | 2006 |
+| Colombia | 8 settembre | 2006 | 6 dicembre | 2006 |
 | Congo (Brazzaville) | 3 maggio | 1982 A | 1° agosto | 1982 |
 | Côte d’Ivoire | 23 agosto | 1965 A | 21 novembre | 1965 |
 | Croazia | 5 ottobre | 1993 A | 3 gennaio | 1994 |
@@ -300,7 +296,7 @@ Campo d’applicazione il 7 agosto 2019
 | Nigeria | 10 maggio | 2002 A | 8 agosto | 2002 |
 | Norvegia | 5 marzo | 1954 | 3 giugno | 1954 |
 | Oman | 19 marzo | 1992 A | 17 giugno | 1992 |
-| Paesi Bassi | 1<sup>°</sup>settembre | 1959 | 30 novembre | 1959 |
+| Paesi Bassi | 1° settembre | 1959 | 30 novembre | 1959 |
 | Aruba | 31 marzo | 1988 A | 29 giugno | 1988 |
 | Curaçao | 31 marzo | 1988 A | 29 giugno | 1988 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 31 marzo | 1988 A | 29 giugno | 1988 |
@@ -334,10 +330,9 @@ Campo d’applicazione il 7 agosto 2019
 | Uzbekistan | 8 maggio | 1997 A | 6 agosto | 1997 |
 | Vietnam | 18 giugno | 1997 A | 16 settembre | 1997 |
 | Zimbabwe | 6 febbraio | 1987 A | 7 maggio | 1987 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi in inglese e francese possono essere consultati al sito dell’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 12 mar. 1986 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 9 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale dell’aviazione civile: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Dal 12 mar. 1986 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 9 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 
 - [tab]
 
-[^1]: RU 1960 1322; FF 1959 177
-[^2]: RU 1960 1321
+[^1]: RU 1960 1321
