@@ -4,28 +4,22 @@ sr: "0.748.710.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/487"
 title: "Convenzione del 10 settembre 2010 per la repressione di atti illeciti contro l'aviazione civile internazionale"
 lang: "it"
-version: "2022-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20220202/it/xml/fedlex-data-admin-ch-eli-cc-2018-487-20220202-it-xml-2.xml"
+version: "2024-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20240808/it/xml/fedlex-data-admin-ch-eli-cc-2018-487-20240808-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.710.5
 
-RU **2018** 3059; FF **2013** 7331
+<sup></sup>RU **2018** 3059; FF **2013** 7331
 
 Traduzione
 
 Convenzione<br>per la repressione di atti illeciti contro<br>l’aviazione civile internazionale
 
-Conclusa a Pechino il 10 settembre 2010
+Conclusa a Pechino il 10 settembre 2010<br>Approvata dall’Assemblea federale il 20 giugno 2014[^1]<br>Strumento di adesione depositato dalla Svizzera l’11 dicembre 2014<br>Entrata in vigore per la Svizzera il 1° luglio 2018
 
-Approvata dall’Assemblea federale il 20 giugno 2014[^1]
-
-Strumento di adesione depositato dalla Svizzera l’11 dicembre 2014
-
-Entrata in vigore per la Svizzera il 1° luglio 2018
-
-(Stato 2 febbraio 2022)
+(Stato 8 agosto 2024)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -313,16 +307,18 @@ Fatto a Pechino il 10 settembre 2010, nelle lingue francese, inglese, araba, cin
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 febbraio 2022
+Campo d’applicazione l’8 agosto 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Angola | 11 giugno | 2013 A | 1° luglio | 2018 |
 | Bahrein<sup>*</sup> | 26 ottobre | 2017 A | 1° luglio | 2018 |
 | Benin | 27 ottobre | 2017 | 1° luglio | 2018 |
 | Botswana | 30 aprile | 2021 A | 1° giugno | 2021 |
 | Burkina Faso | 24 settembre | 2019 | 1° novembre | 2019 |
+| Capo Verde | 17 gennaio | 2022 A | 1° marzo | 2022 |
 | Ceca, Repubblica<sup>*</sup> | 2 luglio | 2013 | 1° luglio | 2018 |
+| Cina* <sup>a</sup> | 18 agosto | 2023 | 1° ottobre | 2023 |
 | Cipro | 28 marzo | 2019 | 1° maggio | 2019 |
 | Congo (Brazzaville) | 24 settembre | 2019 A | 1° novembre | 2019 |
 | Côte d’Ivoire<sup>*</sup> | 20 marzo | 2015 | 1° luglio | 2018 |
@@ -333,6 +329,7 @@ Campo d’applicazione il 2 febbraio 2022
 | Francia | 15 dicembre | 2016 | 1° luglio | 2018 |
 | Gabon | 24 settembre | 2019 A | 1° novembre | 2019 |
 | Gambia | 15 febbraio | 2021 | 1° aprile | 2021 |
+| Germania* ** | 21 marzo | 2022 | 1° maggio | 2022 |
 | Ghana | 4 giugno | 2018 | 1° agosto | 2018 |
 | Guyana | 26 febbraio | 2013 A | 1° luglio | 2018 |
 | Honduras* | 23 agosto | 2021 A | 1° ottobre | 2021 |
@@ -341,8 +338,10 @@ Campo d’applicazione il 2 febbraio 2022
 | Lussemburgo | 19 novembre | 2021 A | 1° gennaio | 2022 |
 | Mali | 14 novembre | 2012 | 1° luglio | 2018 |
 | Malta | 26 settembre | 2016 A | 1° luglio | 2018 |
+| Mongolia | 3 luglio | 2024 | 1° settembre | 2024 |
 | Mozambico | 17 agosto | 2016 A | 1° luglio | 2018 |
 | Myanmar | 20 marzo | 2013 A | 1° luglio | 2018 |
+| Oman | 27 gennaio | 2023 A | 1° marzo | 2023 |
 | Paesi Bassi<sup>*</sup> | 17 marzo | 2016 | 1° luglio | 2018 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)<sup>*</sup> | 17 marzo | 2016 | 1° luglio | 2018 |
 | Panama | 9 ottobre | 2015 | 1° luglio | 2018 |
@@ -350,15 +349,19 @@ Campo d’applicazione il 2 febbraio 2022
 | Portogallo | 22 aprile | 2021 | 1° giugno | 2021 |
 | Romania | 22 giugno | 2018 | 1° agosto | 2018 |
 | Ruanda | 9 dicembre | 2021 A | 1° febbraio | 2022 |
+| Russia* | 6 ottobre | 2022 A | 1° dicembre | 2022 |
 | Saint Lucia<sup>*</sup> | 12 settembre | 2012 | 1° luglio | 2018 |
 | Sierra Leone | 25 novembre | 2015 | 1° luglio | 2018 |
+| Singapore* | 20 luglio | 2022 A | 1° settembre | 2022 |
+| Slovacchia* | 30 novembre | 2023 A | 1° gennaio | 2024 |
 | Svezia<sup>*</sup> | 12 luglio | 2018 A | 1° settembre | 2018 |
 | Svizzera | 11 dicembre | 2014 A | 1° luglio | 2018 |
+| Tunisia* | 2 aprile | 2024 A | 1° giugno | 2024 |
 | Turchia<sup>*</sup> | 31 maggio | 2018 | 1° luglio | 2018 |
 | Turkmenistan | 17 giugno | 2019 A | 1° agosto | 2019 |
 | Uganda | 28 novembre | 2017 | 1° luglio | 2018 |
 | Uruguay | 5 dicembre | 2019 A | 1° febbraio | 2020 |
-| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet (Organizzazione internazionale dell’aviazione civile (OACI) e www.icao.int) > Français > Recueil des traités > Current lists of parties o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Non si applica alle Regioni amministrative speciali di Hong Kong e Macao. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 20 giu. 2018 (RU 2018 257).
 [^2]: RS 0.732.011
