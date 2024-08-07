@@ -4,8 +4,8 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Zusatzprotokoll Nr. 1 vom 25. September 1975 zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20190814/de/xml/fedlex-data-admin-ch-eli-cc-2003-20-20190814-de-xml-2.xml"
+version: "2024-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20240808/de/xml/fedlex-data-admin-ch-eli-cc-2003-20-20240808-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 9. Dezember 1987
 
 In Kraft getreten für die Schweiz am 15. Februar 1996
 
-(Stand am 14. August 2019)
+(Stand am 8. August 2024)
 
 Die Unterzeichnerregierungen,
 
@@ -123,7 +123,7 @@ Geschehen zu Montreal am 25. September 1975 in vier verbindlichen Wortlauten in 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. August 2019
+Geltungsbereich am 8. August 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ Geltungsbereich am 14. August 2019
 | Kenia | 6. Juli | 1999 B | 4. Oktober | 1999 |
 | Kolumbien | 20. Mai | 1982 | 15. Februar | 1996 |
 | Kroatien | 14. Juli | 1993 N | 15. Februar | 1996 |
-| Kuba* | 21. April | 1998 B | 20. Juli | 1998 |
+| Kuba* | 24. April | 1998 B | 20. Juli | 1998 |
 | Kuwait | 8. November | 1996 | 6. Februar | 1997 |
 | Libanon | 4. August | 2000 B | 2. November | 2000 |
 | Marokko | 26. September | 2012 | 25. Dezember | 2012 |
@@ -199,7 +199,7 @@ Geltungsbereich am 14. August 2019
 | St. Helena und Ascension | 5. Juli | 1984 | 15. Februar | 1996 |
 | Turks- und Caicosinseln | 5. Juli | 1984 | 15. Februar | 1996 |
 | Zypern | 10. November | 1992 | 15. Februar | 1996 |
-| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internet-Seite der Internationale Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. a des BB vom 9. Juni 1987 (AS 2003 156)
 [^2]: SR 0.748.410

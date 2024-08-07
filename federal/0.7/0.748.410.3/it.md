@@ -4,14 +4,14 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Protocollo aggiuntivo n. 1 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929"
 lang: "it"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20190814/it/xml/fedlex-data-admin-ch-eli-cc-2003-20-20190814-it-xml-2.xml"
+version: "2024-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20240808/it/xml/fedlex-data-admin-ch-eli-cc-2003-20-20240808-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.410.3
 
-RU **2003**157; FF **1986**III 634
+<sup></sup>RU **2003**157; FF **1986**III 634
 
 Traduzione
 
@@ -19,15 +19,9 @@ Protocollo aggiuntivo n. 1
 
 che modifica la Convenzione per l’unificazione<br>di alcune norme relative al trasporto aereo internazionale<br>firmata a Varsavia il 12 ottobre 1929
 
-Concluso a Montreal il 25 settembre 1975
+Concluso a Montreal il 25 settembre 1975<br>Approvato dall’Assemblea federale il 9 giugno 1987[^1]<br>Ratificato dalla Svizzera con strumento depositato il 9 dicembre 1987<br>Entrato in vigore per la Svizzera il 15 febbraio 1996
 
-Approvato dall’Assemblea federale il 9 giugno 1987[^1]
-
-Ratificato dalla Svizzera con strumento depositato il 9 dicembre 1987
-
-Entrato in vigore per la Svizzera il 15 febbraio 1996
-
-(Stato 14 agosto 2019)
+(Stato 8 agosto 2024)
 
 I Governi sottoscritti,
 
@@ -125,9 +119,9 @@ Fatto a Montreal, il 25 settembre 1975, in quattro testi autentici redatti nelle
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 agosto 2019
+Campo d’applicazione l’8 agosto 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Argentina | 14 marzo | 1990 | 15 febbraio | 1996 |
 | Azerbaigian | 24 gennaio | 2000 A | 23 aprile | 2000 |
@@ -139,7 +133,7 @@ Campo d’applicazione il 14 agosto 2019
 | Cipro | 10 novembre | 1992 | 15 febbraio | 1996 |
 | Colombia | 20 maggio | 1982 | 15 febbraio | 1996 |
 | Croazia | 14 luglio | 1993 S | 15 febbraio | 1996 |
-| Cuba* | 21 aprile | 1998 A | 20 luglio | 1998 |
+| Cuba* | 24 aprile | 1998 A | 20 luglio | 1998 |
 | Danimarca | 29 giugno | 1983 | 15 febbraio | 1996 |
 | Egitto | 17 novembre | 1978 | 15 febbraio | 1996 |
 | Estonia | 16 marzo | 1998 A | 14 giugno | 1998 |
@@ -201,7 +195,7 @@ Campo d’applicazione il 14 agosto 2019
 | Tunisia | 28 maggio | 1985 | 15 febbraio | 1996 |
 | Uzbekistan | 27 febbraio | 1997 A | 28 maggio | 1997 |
 | Venezuela | 14 luglio | 1978 | 15 febbraio | 1996 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, non sono pubblicate nella RU. Il testo delle stesse può essere consultato sul sito Internet dell’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: Art. 1 cpv.1 lett. a del DF del 9 giu. 1987 (RU 2003 156).
 [^2]: RS 0.748.410

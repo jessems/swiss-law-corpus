@@ -4,28 +4,22 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Protocole additionnel n<sup>o</sup> 1 du 25 septembre 1975 portant modification de la Convention pour l'unification de certaines règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929"
 lang: "fr"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20190814/fr/xml/fedlex-data-admin-ch-eli-cc-2003-20-20190814-fr-xml-2.xml"
+version: "2024-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20240808/fr/xml/fedlex-data-admin-ch-eli-cc-2003-20-20240808-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.748.410.3
 
-RO **2003** 157; FF **1986** III 769
+<sup></sup>RO **2003** 157; FF **1986** III 769
 
 Texte original
 
 Protocole additionnel n<sup>o</sup> 1<br>portant modification de la Convention pour l’unification de <br>certaines règles relatives au transport aérien international <br>signée à Varsovie le 12 octobre 1929
 
-Conclu à Montréal le 25 septembre 1975
+Conclu à Montréal le 25 septembre 1975<br>Approuvé par l’Assemblé fédéral le 9 juin 1987[^1]<br>Ratification déposée par la Suisse le 9 décembre 1987<br>Entré en vigueur pour la Suisse le 15 février 1996
 
-Approuvé par l’Assemblé fédéral le 9 juin 1987[^1]
-
-Ratification déposée par la Suisse le 9 décembre 1987
-
-Entré en vigueur pour la Suisse le 15 février 1996
-
-(Etat le 14 août 2019)
+(État le 8 août 2024)
 
 Les Gouvernements soussignés,
 
@@ -123,7 +117,7 @@ Fait à Montréal le vingt-cinquième jour du mois de septembre de l’année 19
 
 (Suivent les signatures)
 
-Champ d’application le 14 août 2019
+Champ d’application le 8 août 2024
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -137,7 +131,7 @@ Champ d’application le 14 août 2019
 | Chypre | 10 novembre | 1992 | 15 février | 1996 |
 | Colombie | 20 mai | 1982 | 15 février | 1996 |
 | Croatie | 14 juillet | 1993 S | 15 février | 1996 |
-| Cuba* | 21 avril | 1998 A | 20 juillet | 1998 |
+| Cuba* | 24 avril | 1998 A | 20 juillet | 1998 |
 | Danemark | 29 juin | 1983 | 15 février | 1996 |
 | Égypte | 17 novembre | 1978 | 15 février | 1996 |
 | Espagne | 8 janvier | 1985 | 15 février | 1996 |
@@ -199,7 +193,7 @@ Champ d’application le 14 août 2019
 | Togo | 5 mai | 1987 | 15 février | 1996 |
 | Tunisie | 28 mai | 1985 | 15 février | 1996 |
 | Venezuela | 14 juillet | 1978 | 15 février | 1996 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. . Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 9 juin 1987 (RO 2003 156)
 [^2]: RS 0.748.410
