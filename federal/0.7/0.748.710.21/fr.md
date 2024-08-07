@@ -4,8 +4,8 @@ sr: "0.748.710.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/42"
 title: "Protocole additionnel du 10 septembre 2010 à la Convention pour la répression de la capture illicite d'aéronefs"
 lang: "fr"
-version: "2019-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20191029/fr/xml/fedlex-data-admin-ch-eli-cc-2018-42-20191029-fr-xml-2.xml"
+version: "2024-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20240808/fr/xml/fedlex-data-admin-ch-eli-cc-2018-42-20240808-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Protocole additionnel<br>à la Convention pour la répression de la capture illicite d’aéronefs
 
-Conclu à Pékin le 10 septembre 2010
+Conclu à Pékin le 10 septembre 2010<br>Approuvé par l’Assemblée fédérale le 20 juin 2014[^1]<br>Instrument d’adhésion déposé par la Suisse le 11 décembre 2014<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2018
 
-Approuvé par l’Assemblée fédérale le 20 juin 2014[^1]
-
-Instrument d’adhésion déposé par la Suisse le 11 décembre 2014
-
-Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2018
-
-(Etat le 29 octobre 2019)
+(État le 8 août 2024)
 
 Les États parties au présent Protocole,
 
@@ -287,46 +281,64 @@ Fait à Pékin le 10 septembre 2010 en langues française, anglaise, arabe, chin
 
 (Suivent les signatures)
 
-Champ d’application le 29 octobre 2019
+Champ d’application le 8 août 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Bahreïn | 26 octobre | 2017 A | 1<sup>er</sup> janvier | 2018 |
+| Allemagne* | 21 mars | 2022 | 1<sup>er</sup> mai | 2022 |
+| Angola | 11 décembre | 2023 | 1<sup>er</sup> février | 2024 |
+| Arabie Saoudite* | 10 juin | 2021 | 1<sup>er</sup> août | 2021 |
+| Bahreïn | 26 octobre | 2017 A | 1er janvier | 2018 |
 | Bénin | 27 octobre | 2017 | 1<sup>er</sup> janvier | 2018 |
+| Botswana | 30 avril | 2021 A | 1<sup>er</sup> juin | 2021 |
 | Burkina Faso | 24 septembre | 2019 | 1<sup>er</sup> novembre | 2019 |
+| Cap-Vert | 17 janvier | 2022 A | 1<sup>er</sup> mars | 2022 |
+| Chine <sup>a</sup> | 27 octobre | 2023 | 1<sup>er</sup> décembre | 2023 |
 | Chypre* | 28 mars | 2019 | 1<sup>er</sup> mai | 2019 |
 | Congo (Brazzaville) | 1<sup>er</sup> octobre | 2014 A | 1<sup>er</sup> janvier | 2018 |
-| Cuba* | 20 décembre | 2012 A | 1<sup>er</sup> janvier | 2018 |
 | Côte d’Ivoire* | 20 mars | 2015 A | 1<sup>er</sup> janvier | 2018 |
+| Cuba* | 20 décembre | 2012 A | 1<sup>er</sup> janvier | 2018 |
 | Eswatini | 23 novembre | 2016 A | 1<sup>er</sup> janvier | 2018 |
+| Finlande* | 28 juin | 2021 A | 1<sup>er</sup> août | 2021 |
 | France | 15 décembre | 2016 | 1<sup>er</sup> janvier | 2018 |
 | Gabon | 24 septembre | 2019 A | 1<sup>er</sup> novembre | 2019 |
 | Gambie | 30 novembre | 2015 | 1<sup>er</sup> janvier | 2018 |
-| Ghana | 4 juin | 2018 A | 1<sup>er</sup> août | 2018 |
+| Ghana | 4 juin | 2018 | 1<sup>er</sup> août | 2018 |
 | Guyana | 26 février | 2013 A | 1<sup>er</sup> janvier | 2018 |
+| Honduras | 23 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
 | Inde | 30 janvier | 2019 | 1<sup>er</sup> mars | 2019 |
 | Kazakhstan | 14 février | 2019 A | 1<sup>er</sup> avril | 2019 |
 | Koweït | 28 juillet | 2014 A | 1<sup>er</sup> janvier | 2018 |
+| Luxembourg | 19 novembre | 2021 A | 1<sup>er</sup> janvier | 2022 |
 | Mali | 14 novembre | 2012 | 1<sup>er</sup> janvier | 2018 |
-| Malte | 26 septembre | 2016 A | 1<sup>er</sup> janvier | 2018 |
+| Malte | 26 septembre | 2016 | 1<sup>er</sup> janvier | 2018 |
+| Mongolie | 3 juillet | 2024 | 1<sup>er</sup> septembre | 2024 |
 | Mozambique | 17 août | 2016 A | 1<sup>er</sup> janvier | 2018 |
 | Myanmar | 20 mars | 2013 A | 1<sup>er</sup> janvier | 2018 |
+| Oman | 15 août | 2023 A | 1<sup>er</sup> octobre | 2023 |
 | Ouganda | 28 novembre | 2017 | 1<sup>er</sup> janvier | 2018 |
 | Panama | 9 octobre | 2015 | 1<sup>er</sup> janvier | 2018 |
 | Paraguay | 3 août | 2018 | 1<sup>er</sup> octobre | 2018 |
 | Pays-Bas* | 17 mars | 2016 | 1<sup>er</sup> janvier | 2018 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba)* | 17 mars | 2016 | 1<sup>er</sup> janvier | 2018 |
+| Partie caraïbe (Bonaire, Sint <br> Eustatius et Saba)* | 17 mars | 2016 | 1<sup>er</sup> janvier | 2018 |
 | Portugal | 22 janvier | 2019 | 1<sup>er</sup> mars | 2019 |
 | République dominicaine | 22 mars | 2013 | 1<sup>er</sup> janvier | 2018 |
 | République tchèque* | 2 juillet | 2013 | 1<sup>er</sup> janvier | 2018 |
 | Roumanie | 22 juin | 2018 | 1<sup>er</sup> août | 2018 |
+| Russie | 6 octobre | 2022 A | 1<sup>er</sup> décembre | 2022 |
+| Rwanda | 9 décembre | 2021 A | 1<sup>er</sup> février | 2022 |
 | Sainte-Lucie* | 12 septembre | 2012 | 1<sup>er</sup> janvier | 2018 |
+| Seychelles | 15 décembre | 2021 A | 1<sup>er</sup> février | 2022 |
 | Sierra Leone | 25 novembre | 2015 | 1<sup>er</sup> janvier | 2018 |
+| Singapour* | 20 juillet | 2022 A | 1<sup>er</sup> septembre | 2022 |
+| Slovaquie* | 30 novembre | 2023 A | 1<sup>er</sup> janvier | 2024 |
 | Suède* | 12 juillet | 2018 A | 1<sup>er</sup> septembre | 2018 |
 | Suisse | 11 décembre | 2014 A | 1<sup>er</sup> janvier | 2018 |
+| Tunisie* | 2 avril | 2024 A | 1<sup>er</sup> juin | 2024 |
 | Turkménistan | 17 juin | 2019 A | 1<sup>er</sup> août | 2019 |
 | Turquie* | 31 mai | 2018 | 1<sup>er</sup> juillet | 2018 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Uruguay* | 13 mars | 2024 A | 1<sup>er</sup> mai | 2024 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Ne s’applique pas aux régions administratives spéciales de Hong Kong et Macao. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let b de l’AF du 20 juin 2014 (RO 2018 257).
 [^2]: RS 0.748.710.2
