@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento della legge sul turismo"
 lang: "it"
-version: "2022-06-17"
-source: "https://www.lexfind.ch/tolv/219196/it"
+version: "2024-08-09"
+source: "https://www.lexfind.ch/tolv/245211/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge sul turismo
 (RLTur)
-(del 17 dicembre 2014)
+del 17 dicembre 2014 (stato 9 agosto 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sul turismo del 25 giugno 2014 (LTur),
@@ -34,7 +34,7 @@ d) decidere la restituzione degli aiuti finanziari di cui alla lett. c);
 e) emanare la direttiva sui contenuti minimi del rapporto dell’organo di controllo esterno delle
 Organizzazioni turistiche regionali (OTR).
 Competenze UAC3
-(art. 13 lett. d, f e art. 36 LTur)
+(art. 13 lett. d, f e 36 LTur)
 Art. 24
 I seguenti compiti sono delegati all’Ufficio dell’amministrazione e del controlling (UAC):
 a) versare il contributo all’ATT, di regola in sei rate annue;
@@ -55,9 +55,8 @@ alberghieri e sulla ristorazione del 1° giugno 2010.
 Competenze SF
 (art. 13 lett. j LTur)
 1La Sezione delle finanze (SF) è l’autorità competente per il riversamento all’ATT della
-Art. 4
-quota parte della tassa cantonale sulle case da gioco, pari allo 0.9% del prodotto lordo.
-
+Art. 48
+quota parte della tassa cantonale sulle case da gioco stabilita dall’art. 17 lett. b LTur.
 Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 3 Nota marginale modificata dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
@@ -65,15 +64,16 @@ Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 5 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 6 Lett. modificata dal R 15.6.2022; in vigore dal 17.6.2022 - BU 2022, 161.
 7 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+8 Art. modificato dal R 7.8.2024; in vigore dal 9.8.2024 - BU 2024, 180; precedente modifica: BU 2016,
+90.
 1
 2
 
 1
 
 941.110
-2Il versamento è effettuato quattro volte all’anno sulla base dei dati finanziari intimati al Cantone
+2L’importo è versato trimestralmente in quattro rate.
 
-dalla Commissione federale delle case da gioco.8
 Competenze OTR
 (art. 36 LTur)
 Art. 59
@@ -127,13 +127,14 @@ c) fornire ai datori d’alloggio che lo necessitano il materiale necessario all
 pernottamenti e al versamento delle tasse turistiche.
 Piattaforma online
 a) catalogo dei dati
-Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
-Art. modificato dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
-10 Art. modificato dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
-8
+
 9
+10
 
 2
+
+Art. modificato dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
+Art. modificato dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 
 941.110
 Art. 10a11 1La piattaforma online dell’ATT di cui all’art. 15 cpv. 2 lett. m LTur contiene i seguenti
@@ -220,7 +221,7 @@ in zone particolari dello stesso.
 Capitolo quinto
 Assegnazione degli aiuti finanziari pubblici
 Eccezioni ai criteri
-art. 30 LTur)
+(art. 30 LTur)
 Art. 16
 La valutazione di progetti a carattere pubblico senza scopo di lucro può prescindere
 dall’esame della sostenibilità economica se una parte terza garantisce la copertura di eventuali
