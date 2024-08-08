@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/170"
 title: "Vertrag vom 5. April 2022 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die grenzüberschreitende polizeiliche und justizielle Zusammenarbeit (Schweizerisch-deutscher Polizeivertrag)"
 lang: "de"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240501/de/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240501-de-xml-2.xml"
+version: "2024-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240809/de/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240809-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Vertrag<br>zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik
 
 Abgeschlossen am 5. April 2022 <br>Ratifikationsurkunden ausgetauscht am 27. März 2024 <br>In Kraft getreten am 1. Mai 2024
 
-(Stand am 1. Mai 2024)
+(Stand am 9. August 2024)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>die Bundesrepublik Deutschland,
 
@@ -840,6 +840,16 @@ Geschehen zu Berlin am 5. April 2022 in zwei Urschriften, beide in deutscher Spr
 | Für die <br>Schweizerische Eidgenossenschaft: Karin Keller-Sutter | Für die <br>Bundesrepublik Deutschland: Nancy Faeser Günter Sautter |
 |---|---|
 
+# Zuständige Stellen gemäss Artikel 52 des Vertrages[^12]
+
+Schweiz
+
+Als zuständige Behörden im Sinne von Art. 52 des Vertrages werden das Bundesamt für Strassen (ASTRA) für die technische Umsetzung des automatischen Austauschs von Fahrzeug- und Halterdaten, die Staatsanwaltschaften der Kantone bzw. in einigen Kantonen die Kantonspolizeien für die Durchsetzung rechtskräftiger Bussen und die Kantons- und Stadtpolizeien für alle übrigen Umsetzungsmassnahmen gemäss Kapitel VI bestimmt.
+
+Deutschland
+
+Als zuständige Behörde im Sinne von Artikel 52 des Vertrages werden das Bundesamt für Justiz (BfJ) und das Kraftfahrt-Bundesamt (KBA) bestimmt.
+
 [^1]: In der Schweizerischen Eidgenossenschaft kann die Polizei Einvernahmen von Zeuginnen und Zeugen nur im Auftrag der zuständigen Justizbehörden durchführen.
 [^2]: SR 0.353.1
 [^3]: SR 0.351.1
@@ -851,3 +861,4 @@ Geschehen zu Berlin am 5. April 2022 in zwei Urschriften, beide in deutscher Spr
 [^9]: SR 0.631.112.136
 [^10]: SR 0.120
 [^11]: [AS 2003 1026]
+[^12]: Mitteilung vom 9. Aug. 2024 (AS 2024 439).

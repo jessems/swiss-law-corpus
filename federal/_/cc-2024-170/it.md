@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/170"
 title: "Accordo del 5 aprile 2022 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla cooperazione transfrontaliera in materia di polizia e giudiziaria (Accordo di polizia tra Svizzera e Germania)"
 lang: "it"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240501/it/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240501-it-xml-2.xml"
+version: "2024-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240809/it/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240809-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Accordo<br>tra la Confederazione Svizzera <br>e la Repubblica federale di German
 
 (Accordo di polizia tra Svizzera e Germania)
 
-Concluso il 5 aprile 2022<br>Strumenti di ratificazione scambiati il 27 marzo 2024<br>Entrato in vigore il 1° maggio 2024
+Concluso il 5 aprile 2022 <br>Strumenti di ratificazione scambiati il 27 marzo 2024 <br>Entrato in vigore il 1° maggio 2024
 
-(Stato 1° maggio 2024)
+(Stato 9 agosto 2024)
 
-La Confederazione Svizzera<br>e<br>la Repubblica federale di Germania,
+La Confederazione Svizzera <br>e <br>la Repubblica federale di Germania,
 
 di seguito «Stati contraenti»,
 
@@ -840,6 +840,16 @@ Fatto a Berlino il 5 aprile 2022 in due originali in lingua tedesca.
 | Per la <br>Confederazione Svizzera: Karin Keller-Sutter | Per la <br>Repubblica federale di Germania: Nancy Faser<br>Günter Sautter |
 |---|---|
 
+# Servizi competenti secondo l’articolo 52 dell’Accordo[^9]
+
+Svizzera
+
+Quali autorità competenti ai sensi dell’articolo 52 dell’Accordo sono designati l’Ufficio federale delle strade (USTRA) per l’attuazione tecnica dello scambio automatico di dati relativi a veicoli e detentori, i pubblici ministeri dei Cantoni oppure in alcuni Cantoni le polizie cantonali per l’esecuzione di multe passate in giudicato e le polizie cantonali e comunali per tutte le altre misure di attuazione secondo il capitolo VI.
+
+Germania
+
+Quali autorità competenti ai sensi dell’articolo 52 dell’Accordo sono designati l’Ufficio federale di giustizia e l’Autorità federale dei trasporti automobilistici.
+
 [^1]: Nella Confederazione Svizzera, la polizia può interrogare i testimoni solo su incarico dell’autorità giudiziaria competente.
 [^2]: RS 0.353.1
 [^3]: RS 0.351.1
@@ -848,3 +858,4 @@ Fatto a Berlino il 5 aprile 2022 in due originali in lingua tedesca.
 [^6]: RS 0.631.112.136
 [^7]: RS 0.120
 [^8]: [RU 2003 1026]
+[^9]: Comunicazione del 9 ago. 2024 (RU 2024 439).
