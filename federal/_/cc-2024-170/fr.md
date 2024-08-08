@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/170"
 title: "Accord du 5 avril 2022 entre la Confédération suisse et la République fédérale d'Allemagne relatif à la coopération transfrontalière en matière policière et judiciaire (Accord entre la Suisse et l’Allemagne en matière de police)"
 lang: "fr"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240501-fr-xml-2.xml"
+version: "2024-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240809/fr/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240809-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Accord <br>entre la Confédération suisse et la République fédérale d’Alle
 
 Conclu le 5 avril 2022<br>Instruments de ratification échangés le 27 mars 2024<br>Entré en vigueur le 1<sup>er</sup> mai 2024
 
-(État le 1<sup>er</sup> mai 2024)
+(État le 9 août 2024)
 
 La Confédération suisse <br>et<br>la République fédérale d’Allemagne
 
@@ -840,6 +840,16 @@ Fait à Berlin, le 5 avril 2022, en deux originaux rédigés tous deux en langue
 | Pour la <br>Confédération suisse: Karin Keller-Sutter | Pour la <br>République fédérale d’Allemagne: Nancy Faeser Günter Sautter |
 |---|---|
 
+# Services compétents selon l’art. 52 de l’Accord[^10]
+
+Suisse
+
+Les autorités compétentes mentionnées à l’art. 52 de l’Accord sont l’Office fédéral des routes (OFROU) pour la mise en œuvre technique de l’échange automatisé de données relatives à des véhicules et à leurs détenteurs, les ministères publics cantonaux ou, dans certains cantons, la police cantonale pour l’exécution des amendes passées en force et les polices cantonales et les polices municipales pour toutes les autres mesures visées au chap. VI.
+
+Allemagne
+
+Les autorités compétentes mentionnées à l’art. 52 de l’Accord sont l’Office fédéral de la justice et l’Office fédéral des véhicules à moteur.
+
 [^1]: Dans la Confédération suisse, la police peut prendre des dépositions de témoins uniquement sur mandat des autorités judiciaires compétentes.
 [^2]: RS 0.353.1
 [^3]: RS 0.351.1
@@ -849,3 +859,4 @@ Fait à Berlin, le 5 avril 2022, en deux originaux rédigés tous deux en langue
 [^7]: RS 0.631.112.136
 [^8]: RS 0.120
 [^9]: [RO 2003 1026]
+[^10]: Communication du 9 août 2024 (RO 2024 439).
