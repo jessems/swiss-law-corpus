@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.130"
 title: "Verordnung über den Schulbesuch, die Absenzen, Dispensationen und Disziplinarmassnahmen"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/241008/de"
+version: "2024-08-10"
+source: "https://www.lexfind.ch/tolv/245212/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5197"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Absenzen- und Disziplinarverordnung
 Verordnung über den Schulbesuch, die Absenzen, Dispensationen und
 Disziplinarmassnahmen
 (Absenzen- und Disziplinarverordnung)
-Vom 20. Mai 2014 (Stand 1. Juli 2020)
+Vom 20. Mai 2014 (Stand 10. August 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. c und d des Schulgesetzes vom 4. April 1921 1) und auf § 29 Abs. 3 des
 Kantonalen Gesetzes über die Berufsbildung vom 12. September 2007 2), auf Antrag des Erziehungsrats, *
@@ -111,7 +111,7 @@ Die Schulleitung kann Schulanlässe für obligatorisch erklären, auch wenn sie 
 Schulbesuchspflicht
 
 Die Schülerinnen, Schüler und Lernenden sind verpflichtet, alle Pflicht- und Wahlpflichtfächer, alle
-Wahlfächer, für die sie angemeldet sind, sowie alle obligatorischen Schulanlässe zu besuchen.
+Freifächer, für die sie angemeldet sind, sowie alle obligatorischen Schulanlässe zu besuchen. *
 1
 
 IV. Absenzen
@@ -520,8 +520,8 @@ c)
 Arbeitseinsatz für die Schule;
 d)
 gemeinnützige Arbeitsleistung;
-e)
-Ausschluss von Wahlfächern;
+e) *
+Ausschluss von Freifächern;
 f)
 befristeter Ausschluss von einzelnen Pflicht- und Wahlpflichtfächern;
 g)
@@ -843,6 +843,26 @@ aufgehoben
 
 KB 09.05.2020
 
+09.01.2024
+
+10.08.2024
+
+§ 7 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2024
+
+§ 30 Abs. 1, lit. e)
+
+geändert
+
+KB 13.01.2024
+
 9
 
 410.130
@@ -940,6 +960,16 @@ Titel geändert
 
 KB 08.07.2017
 
+§ 7 Abs. 1
+
+09.01.2024
+
+10.08.2024
+
+geändert
+
+KB 13.01.2024
+
 § 10 Abs. 1
 
 04.07.2017
@@ -960,7 +990,7 @@ geändert
 
 KB 09.05.2020
 
-§ 13 Abs. 1
+§ 13 Abs. 1bis
 
 04.07.2017
 
@@ -1040,9 +1070,7 @@ geändert
 
 KB 08.07.2017
 
-§ 24 Abs. 3
-
-bis
+§ 24 Abs. 3bis
 
 04.07.2017
 
@@ -1061,6 +1089,16 @@ KB 08.07.2017
 geändert
 
 KB 08.07.2017
+
+§ 30 Abs. 1, lit. e)
+
+09.01.2024
+
+10.08.2024
+
+geändert
+
+KB 13.01.2024
 
 § 31 Abs. 1, lit. d)
 
@@ -1081,7 +1119,5 @@ KB 09.05.2020
 aufgehoben
 
 KB 09.05.2020
-
-bis
 
 10
