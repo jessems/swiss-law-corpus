@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.825"
 title: "Reglement für die Maturaarbeit an den Gymnasien im Kanton Basel-Stadt"
 lang: "de"
-version: "2017-12-25"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.825/versions/4330/show_as_json"
+version: "2024-08-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.825/versions/6167/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement für die Maturaarbeit an den Gymnasien im Kanton Basel-Stadt
 
-Vom 11. Juli 2008 (Stand 25. Dezember 2017)
+Vom 11. Juli 2008 (Stand 12. August 2024)
 
 Das Erziehungsdepartement des Kantons Basel-Stadt,
 
@@ -51,9 +51,9 @@ beschliesst:
 
 – Sowohl das Thema einer wissenschaftlichen als auch einer produktebezogenen Maturaarbeit muss präzise sein. Dies kann mit einem ausführlichen Titel, einer genauen Fragestellung, einer These oder einer Zielformulierung geschehen. Bei einer produktebezogenen Maturaarbeit müssen vor allem Absicht und Ziel der Maturaarbeit klar definiert werden.
 
-– Das Thema muss schriftlich dokumentiert und mündlich präsentiert werden können.
+– Das Thema muss schriftlich dokumentiert und mündlich präsentiert werden können. Bei einer produktebezogenen Maturaarbeit müssen vor allem Absicht und Ziel der Maturaarbeit klar definiert werden.
 
-– Es muss sich eine Betreuerin oder ein Betreuer gemäss § 10 finden lassen.
+– Für die Betreuung der Maturaarbeit muss sich eine Lehrperson gemäss § 10 finden lassen. \*
 
 ###### § 3 Form
 
@@ -68,6 +68,8 @@ beschliesst:
 <sup>1</sup> Zur Maturaarbeit gehören Eigenbeiträge wie beispielsweise eigene Untersuchungen, Interpretationen, Experimente, Befragungen, Texte, musikalische oder gestalterische Produkte
 
 <sup>2</sup> Die Ergebnisse und Quellen müssen in einem sorgfältig redigierten Text in einer korrekten und verständlichen Sprache dokumentiert sein. Maturaarbeiten können in einer an der entsprechenden Schule unterrichteten Fremdsprache verfasst werden. In diesem Falle muss das Thema einen Bezug zu dieser Sprache oder deren Sprachraum haben. Die Sprache des Textes wird von den Schülerinnen und Schülern in Absprache mit einer schulinternen Lehrperson gemäss § 10 festgelegt.
+
+<sup>3</sup> Der Arbeit wird eine Eigenständigkeitserklärung beigelegt. \*
 
 ###### § 5
 
@@ -111,11 +113,13 @@ beschliesst:
 
 <sup>4</sup> Betreuerinnen und Betreuer begleiten die Arbeit von der Themenfindung bis zur mündlichen Präsentation, insbesondere helfen sie bei der Themenwahl, der Konzepterarbeitung, der Material- und Quellensuche, der Terminplanung und bei methodischen Problemen. Dies wird in einem schulinternen Leitfaden ausführlich dargelegt.
 
-###### § 11 Präsentation
+###### § 11 Präsentation und Fachgespräch \*
 
-<sup>1</sup> Bei der mündlichen Präsentation geht es um die Fähigkeit der Schülerinnen und Schüler, Thesen und Erkenntnisse darzulegen und sie zu vertreten sowie die Vorgehensweise und die angewandten Methoden zu reflektieren. Die mündliche Präsentation erfolgt im Rahmen eines Fachgespräches, das von der Betreuerin oder dem Betreuer im Beisein einer Koreferentin oder einem Koreferenten geleitet wird.
+<sup>1</sup> Bei der mündlichen Präsentation und im anschliessenden Fachgespräch geht es um die Fähigkeit der Schülerinnen und Schüler, die Thesen und Erkenntnisse darzulegen und sie zu vertreten sowie die Vorgehensweise und die angewandten Methoden zu reflektieren. \*
 
-<sup>2</sup> Die mündliche Präsentation dauert bei Einzelarbeiten etwa 15 Minuten, bei Gruppenarbeiten etwa 10 Minuten pro Person. Es ist darauf zu achten, dass sich alle Mitglieder einer Gruppe an der Präsentation gleichwertig beteiligen.
+<sup>1<sup>bis</sup></sup> Das Fachgespräch wird durch die betreuende Lehrperson im Beisein einer koreferierenden Person geführt. \*
+
+<sup>2</sup> Die mündliche Präsentation und das Fachgespräch dauern bei Einzelarbeiten mindestens 20 bis maximal 30 Minuten und bei Gruppenarbeiten 30 Minuten, wovon mindestens die Hälfte aus dem Fachgespräch besteht. Bei Gruppenarbeiten ist darauf zu achten, dass sich alle Mitglieder einer Gruppe an der Präsentation und am Fachgespräch gleichwertig beteiligen. \*
 
 ###### § 12 Bewertung
 
@@ -143,6 +147,10 @@ beschliesst:
 
 <sup>1</sup> Für Schülerinnen und Schüler, die die Maturitätsprüfungen vor dem Schuljahr 2011/2012 ablegen, gilt das bisherige Recht.
 
+###### § 15a \* Übergangsbestimmung zur Änderung betreffend §§ 2, 4 Abs. 3 und 11
+
+<sup>1</sup> Für Schülerinnen und Schüler, die die Maturitätsprüfungen vor dem Schuljahr 2025/2026 ablegen, gilt dieses Reglement in der Fassung vom 27. November 2017.
+
 ###### § 16 Schlussbestimmung
 
 <sup>1</sup> Dieses Reglement ist zu publizieren. Es wird auf Beginn des Schuljahres 2008/2009 am 11. August 2008 wirksam. Auf den gleichen Zeitpunkt wird das Reglement für die Maturaarbeit an den Gymnasien im Kanton Basel-Stadt (Reglement für die Maturaarbeit) vom 2. Februar 2001 aufgehoben.
@@ -158,15 +166,29 @@ KB 26.07.2008
 | 01.06.2011 | 15.08.2011 | § 12 Abs. 2 | geändert | - |
 | 27.11.2017 | 25.12.2017 | § 8 Abs. 1 | geändert | KB 20.12.2017 |
 | 27.11.2017 | 25.12.2017 | § 9 Abs. 1 | geändert | KB 20.12.2017 |
+| 05.03.2024 | 12.08.2024 | § 2 Abs. 1 | geändert | KB 16.03.2024 |
+| 05.03.2024 | 12.08.2024 | § 4 Abs. 3 | eingefügt | KB 16.03.2024 |
+| 05.03.2024 | 12.08.2024 | § 11 | Titel geändert | KB 16.03.2024 |
+| 05.03.2024 | 12.08.2024 | § 11 Abs. 1 | geändert | KB 16.03.2024 |
+| 05.03.2024 | 12.08.2024 | § 11 Abs. 1<sup>bis</sup> | eingefügt | KB 16.03.2024 |
+| 05.03.2024 | 12.08.2024 | § 11 Abs. 2 | geändert | KB 16.03.2024 |
+| 05.03.2024 | 12.08.2024 | § 15a | eingefügt | KB 16.03.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.07.2008 | 11.08.2008 | Erstfassung | KB 26.07.2008 |
+| § 2 Abs. 1 | 05.03.2024 | 12.08.2024 | geändert | KB 16.03.2024 |
+| § 4 Abs. 3 | 05.03.2024 | 12.08.2024 | eingefügt | KB 16.03.2024 |
 | § 7 Abs. 2 | 01.06.2011 | 15.08.2011 | eingefügt | - |
 | § 8 Abs. 1 | 27.11.2017 | 25.12.2017 | geändert | KB 20.12.2017 |
 | § 9 Abs. 1 | 27.11.2017 | 25.12.2017 | geändert | KB 20.12.2017 |
+| § 11 | 05.03.2024 | 12.08.2024 | Titel geändert | KB 16.03.2024 |
+| § 11 Abs. 1 | 05.03.2024 | 12.08.2024 | geändert | KB 16.03.2024 |
+| § 11 Abs. 1<sup>bis</sup> | 05.03.2024 | 12.08.2024 | eingefügt | KB 16.03.2024 |
+| § 11 Abs. 2 | 05.03.2024 | 12.08.2024 | geändert | KB 16.03.2024 |
 | § 12 Abs. 2 | 01.06.2011 | 15.08.2011 | geändert | - |
+| § 15a | 05.03.2024 | 12.08.2024 | eingefügt | KB 16.03.2024 |
 
 [^1]: SG 413.820.
