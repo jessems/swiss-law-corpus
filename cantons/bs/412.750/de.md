@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung"
 lang: "de"
-version: "2020-08-10"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/5978/show_as_json"
+version: "2024-08-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/6551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit
 
 (Sonderpädagogik- und Spitalschulverordnung, SPSSV)
 
-Vom 21. Dezember 2010 (Stand 10. August 2020)
+Vom 21. Dezember 2010 (Stand 12. August 2024)
 
 Der Regierungsrat,
 
@@ -56,9 +56,13 @@ beschliesst:
 - c) Schulische Heilpädagogik;
 - d) Logopädie;
 - e) \* Psychomotorik;
-- f) \* Einführungsklassen.
+- f) \* Einführungsklassen;
+- g) \* Heilpädagogisch geführte klassenübergreifende Fördergruppen;
+- h) \* Heilpädagogisch geführte Förderklassen;
+- i) \* Interventionsangebote (Lerninseln);
+- j) \* Klassen, die von einer zusätzlichen Lehr- oder Fachperson unterstützt werden.
 
-<sup>2</sup> In der Sekundarschule werden nur die Förderangebote nach Abs. 1 lit. a–c, in den weiterführenden Schulen nur die Förderangebote nach Abs. 1 lit. a–b angeboten. \*
+<sup>2</sup> In der Sekundarschule werden nur die Förderangebote nach Abs. 1 lit. a–c sowie die Förderangebote nach Abs. 1 lit. i und j, in den weiterführenden Schulen nur die Förderangebote nach Abs. 1 lit. a–b angeboten. \*
 
 <sup>3</sup> Die Förderangebote umfassen auch die Beratung der Schülerin oder des Schülers, der Erziehungsberechtigten, der Lehrpersonen und der Schulleitung.
 
@@ -90,7 +94,7 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler können durch die Förderung der gesamten Klasse, innerhalb einer Gruppe oder wo nötig auch einzeln gefördert werden.
 
-<sup>2</sup> Die Förderung übernehmen Fach- oder Lehrpersonen. Sie können von Assistenzpersonen mit Qualifikation oder von Praktikantinnen und Praktikanten unterstützt werden.
+<sup>2</sup> Die Förderung übernehmen Fach- oder Lehrpersonen. Sie können von Assistenzpersonen mit Qualifikation oder von Praktikumspersonen sowie von sozialpädagogischen Fachpersonen unterstützt werden. \*
 
 <sup>3</sup> Bei der Wahl der Förderform und der für die Förderung zuständigen Personen berücksichtigt die Schulleitung die Vorschläge der pädagogischen Teams und die der Schule insgesamt für Förderangebote zur Verfügung stehenden Ressourcen.
 
@@ -456,6 +460,13 @@ KB 29.12.2010
 | 10.12.2019 | 19.12.2019 | § 10 Abs. 5 | geändert | KB 14.12.2019 |
 | 10.12.2019 | 19.12.2019 | Titel VIII<sup>bis</sup>. | eingefügt | KB 14.12.2019 |
 | 10.12.2019 | 19.12.2019 | § 26a | eingefügt | KB 14.12.2019 |
+| 28.01.2025 | 12.08.2024 | § 4 Abs. 1, lit. f) | geändert | KB 01.02.2025 |
+| 28.01.2025 | 12.08.2024 | § 4 Abs. 1, lit. g) | eingefügt | KB 01.02.2025 |
+| 28.01.2025 | 12.08.2024 | § 4 Abs. 1, lit. h) | eingefügt | KB 01.02.2025 |
+| 28.01.2025 | 12.08.2024 | § 4 Abs. 1, lit. i) | eingefügt | KB 01.02.2025 |
+| 28.01.2025 | 12.08.2024 | § 4 Abs. 1, lit. j) | eingefügt | KB 01.02.2025 |
+| 28.01.2025 | 12.08.2024 | § 4 Abs. 2 | geändert | KB 01.02.2025 |
+| 28.01.2025 | 12.08.2024 | § 6a Abs. 2 | geändert | KB 01.02.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -468,9 +479,16 @@ KB 29.12.2010
 | § 4 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 4 Abs. 1, lit. e) | 10.12.2019 | 10.08.2020 | geändert | KB 14.12.2019 |
 | § 4 Abs. 1, lit. f) | 10.12.2019 | 10.08.2020 | eingefügt | KB 14.12.2019 |
+| § 4 Abs. 1, lit. f) | 28.01.2025 | 12.08.2024 | geändert | KB 01.02.2025 |
+| § 4 Abs. 1, lit. g) | 28.01.2025 | 12.08.2024 | eingefügt | KB 01.02.2025 |
+| § 4 Abs. 1, lit. h) | 28.01.2025 | 12.08.2024 | eingefügt | KB 01.02.2025 |
+| § 4 Abs. 1, lit. i) | 28.01.2025 | 12.08.2024 | eingefügt | KB 01.02.2025 |
+| § 4 Abs. 1, lit. j) | 28.01.2025 | 12.08.2024 | eingefügt | KB 01.02.2025 |
 | § 4 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
+| § 4 Abs. 2 | 28.01.2025 | 12.08.2024 | geändert | KB 01.02.2025 |
 | § 6 | 18.06.2013 | 23.06.2013 | totalrevidiert | - |
 | § 6a | 18.06.2013 | 23.06.2013 | eingefügt | - |
+| § 6a Abs. 2 | 28.01.2025 | 12.08.2024 | geändert | KB 01.02.2025 |
 | § 7 | 18.06.2013 | 23.06.2013 | totalrevidiert | - |
 | § 8 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 8a | 18.06.2013 | 23.06.2013 | eingefügt | - |
