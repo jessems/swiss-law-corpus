@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.700"
 title: "Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen"
 lang: "de"
-version: "2024-08-10"
-source: "https://www.lexfind.ch/tolv/245213/de"
+version: "2024-08-12"
+source: "https://www.lexfind.ch/tolv/248138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5172"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die Beurteilung und die Schullaufbahnentscheide der
 Schülerinnen und Schüler der Volksschule und der weiterführenden
 Schulen *
 (Schullaufbahnverordnung, SLV)
-Vom 11. September 2012 (Stand 10. August 2024)
+Vom 11. September 2012 (Stand 12. August 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. a und b des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -2068,6 +2068,16 @@ KB 08.07.2015
 
 17.08.2015
 
+§ 27 Abs. 1
+
+geändert
+
+KB 08.07.2015
+
+30.06.2015
+
+17.08.2015
+
 § 27 Abs. 3
 
 geändert
@@ -2364,16 +2374,6 @@ geändert
 
 KB 18.06.2016
 
-14.06.2016
-
-15.08.2016
-
-§ 62 Abs. 1
-
-geändert
-
-KB 18.06.2016
-
 26
 
 410.700
@@ -2388,6 +2388,16 @@ Element
 Änderung
 
 Fundstelle
+
+14.06.2016
+
+15.08.2016
+
+§ 62 Abs. 1
+
+geändert
+
+KB 18.06.2016
 
 14.06.2016
 
@@ -2593,7 +2603,7 @@ KB 08.07.2017
 
 01.01.2018
 
-§ 9 Abs. 1
+§ 9 Abs. 1bis
 
 eingefügt
 
@@ -2643,7 +2653,7 @@ KB 08.07.2017
 
 01.01.2018
 
-§ 12 Abs. 1
+§ 12 Abs. 1bis
 
 eingefügt
 
@@ -2853,6 +2863,16 @@ KB 08.07.2017
 
 01.01.2018
 
+§ 46
+
+Titel geändert
+
+KB 08.07.2017
+
+04.07.2017
+
+01.01.2018
+
 § 46 Abs. 1
 
 geändert
@@ -2864,6 +2884,31 @@ KB 08.07.2017
 01.01.2018
 
 § 46 Abs. 1, lit. b)
+
+geändert
+
+KB 08.07.2017
+
+27
+
+410.700
+
+Schulen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+04.07.2017
+
+01.01.2018
+
+§ 46 Abs. 1, lit. c)
 
 geändert
 
@@ -2889,42 +2934,41 @@ geändert
 
 KB 08.07.2017
 
-bis
+04.07.2017
 
-bis
+01.01.2018
 
-bis
+§ 46 Abs. 1ter
 
-27
+eingefügt
 
-410.700
-
-Schulen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
+KB 08.07.2017
 
 04.07.2017
 
 01.01.2018
 
-§ 46 Abs. 1
+§ 46 Abs. 2
+
+geändert
+
+KB 08.07.2017
+
+04.07.2017
+
+01.01.2018
+
+§ 47 Abs. 1
+
+geändert
+
+KB 08.07.2017
 
 04.07.2017
 
 01.01.2018
 
 § 48
-
-eingefügt
-
-KB 08.07.2017
 
 Titel geändert
 
@@ -2933,6 +2977,22 @@ KB 08.07.2017
 04.07.2017
 
 01.01.2018
+
+§ 48 Abs. 1
+
+geändert
+
+KB 08.07.2017
+
+04.07.2017
+
+01.01.2018
+
+§ 49
+
+Titel geändert
+
+KB 08.07.2017
 
 04.07.2017
 
@@ -2944,13 +3004,16 @@ Titel geändert
 
 KB 08.07.2017
 
+04.07.2017
+
+01.01.2018
+
 § 52 Abs. 2
 
 geändert
 
 KB 08.07.2017
 
-04.07.2017
 04.07.2017
 
 01.01.2018
@@ -2960,6 +3023,8 @@ KB 08.07.2017
 geändert
 
 KB 08.07.2017
+
+04.07.2017
 
 01.01.2018
 
@@ -3203,6 +3268,16 @@ KB 14.07.2018
 
 19.07.2018
 
+§ 49 Abs. 1
+
+geändert
+
+KB 14.07.2018
+
+26.06.2018
+
+19.07.2018
+
 § 49 Abs. 2
 
 geändert
@@ -3329,6 +3404,23 @@ geändert
 
 KB 14.07.2018
 
+bis
+
+28
+
+410.700
+
+Schulen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
 26.06.2018
 
 19.07.2018
@@ -3409,23 +3501,6 @@ aufgehoben
 
 KB 22.06.2019
 
-ter
-
-28
-
-410.700
-
-Schulen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
 18.06.2019
 
 12.08.2019
@@ -3463,6 +3538,26 @@ KB 22.06.2019
 § 32
 
 Titel geändert
+
+KB 22.06.2019
+
+18.06.2019
+
+12.08.2019
+
+§ 32 Abs. 2
+
+geändert
+
+KB 22.06.2019
+
+18.06.2019
+
+12.08.2019
+
+§ 34 Abs. 1
+
+geändert
 
 KB 22.06.2019
 
@@ -3550,9 +3645,29 @@ KB 22.06.2019
 
 12.08.2019
 
+§ 46 Abs. 1quater
+
+eingefügt
+
+KB 22.06.2019
+
+18.06.2019
+
+12.08.2019
+
 § 60
 
 Titel geändert
+
+KB 22.06.2019
+
+18.06.2019
+
+12.08.2019
+
+§ 60 Abs. 1
+
+geändert
 
 KB 22.06.2019
 
@@ -3690,6 +3805,16 @@ KB 22.06.2019
 
 12.08.2019
 
+§ 84 Abs. 3, lit. b)
+
+geändert
+
+KB 22.06.2019
+
+18.06.2019
+
+12.08.2019
+
 § 86 Abs. 1
 
 geändert
@@ -3756,6 +3881,16 @@ geändert
 
 KB 29.05.2021
 
+25.05.2021
+
+16.08.2021
+
+Anhang 01
+
+Name und Inhalt geändert
+
+KB 29.05.2021
+
 13.12.2022
 
 15.08.2022
@@ -3766,165 +3901,25 @@ eingefügt
 
 KB 17.12.2022
 
-06.06.2023
+13.12.2022
 
-14.08.2023
+29.06.2024
 
-§ 46 Abs. 1bis, lit. a)
-
-geändert
-
-KB 17.06.2023
-
-06.06.2023
-
-14.08.2023
-
-§ 46 Abs. 1 , lit. a), ac)
-
-geändert
-
-KB 17.06.2023
-
-06.06.2023
-
-14.08.2023
-
-§ 46 Abs. 1bis, lit. b)
+Anhang 04
 
 aufgehoben
 
+KB 17.12.2022
+
+06.06.2023
+
+14.08.2023
+
+§ 46 Abs. 1 , lit. a)
+
+geändert
+
 KB 17.06.2023
-
-09.01.2024
-
-18.01.2024
-
-§ 13 Abs. 2, lit. a)
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 25 Abs. 2
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 25 Abs. 4
-
-eingefügt
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 27 Abs. 1
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 28
-
-Titel geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 28 Abs. 3
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 30 Abs. 2
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 32 Abs. 2
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 34 Abs. 1
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 46
-
-Titel geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 46 Abs. 1, lit. c)
-
-geändert
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 46 Abs. 1quater
-
-aufgehoben
-
-KB 13.01.2024
-
-09.01.2024
-
-10.08.2024
-
-§ 46 Abs. 2
-
-geändert
-
-KB 13.01.2024
 
 bis
 
@@ -3943,9 +3938,158 @@ Element
 
 Fundstelle
 
+06.06.2023
+
+14.08.2023
+
+06.06.2023
+
+14.08.2023
+
+§ 46 Abs. 1 , lit. a), ac)
+
+geändert
+
+KB 17.06.2023
+
+§ 46 Abs. 1bis, lit. b)
+
+aufgehoben
+
+KB 17.06.2023
+
+09.01.2024
 09.01.2024
 
-10.08.2024
+18.01.2024
+
+§ 13 Abs. 2, lit. a)
+
+geändert
+
+KB 13.01.2024
+
+12.08.2024
+
+§ 25 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 25 Abs. 4
+
+eingefügt
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 27 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 28
+
+Titel geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 28 Abs. 3
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 30 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 32 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 34 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 46
+
+Titel geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 46 Abs. 1, lit. c)
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 46 Abs. 1quater
+
+aufgehoben
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
+
+§ 46 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+12.08.2024
 
 § 46a
 
@@ -3955,7 +4099,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 47 Abs. 1
 
@@ -3965,7 +4109,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 48 Abs. 1
 
@@ -3975,7 +4119,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 48a
 
@@ -3985,7 +4129,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 49
 
@@ -3995,7 +4139,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 49 Abs. 1
 
@@ -4005,7 +4149,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 52 Abs. 1
 
@@ -4015,7 +4159,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 60 Abs. 1
 
@@ -4025,7 +4169,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 63 Abs. 1
 
@@ -4035,7 +4179,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 84 Abs. 3, lit. b)
 
@@ -4045,7 +4189,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 100
 
@@ -4055,13 +4199,15 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 Anhang 01
 
 Inhalt geändert
 
 KB 13.01.2024
+
+bis
 
 bis
 
@@ -4575,7 +4721,7 @@ Fundstelle
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -4615,7 +4761,7 @@ KB 22.06.2019
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 eingefügt
 
@@ -4633,9 +4779,19 @@ KB 22.06.2019
 
 § 27 Abs. 1
 
+30.06.2015
+
+17.08.2015
+
+geändert
+
+KB 08.07.2015
+
+§ 27 Abs. 1
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -4695,7 +4851,7 @@ KB 22.06.2019
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 Titel geändert
 
@@ -4705,7 +4861,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -4725,7 +4881,7 @@ Titel geändert
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -4763,9 +4919,19 @@ KB 08.07.2015
 
 § 32 Abs. 2
 
+18.06.2019
+
+12.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 32 Abs. 2
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -4773,9 +4939,19 @@ KB 13.01.2024
 
 § 34 Abs. 1
 
+18.06.2019
+
+12.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 34 Abs. 1
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -4941,7 +5117,7 @@ geändert
 
 KB 08.07.2015
 
-§ 41 Abs. 4
+§ 41 Abs. 4bis
 
 08.07.2014
 
@@ -5023,13 +5199,38 @@ KB 08.07.2017
 
 § 46
 
+04.07.2017
+
+01.01.2018
+
+Titel geändert
+
+KB 08.07.2017
+
+§ 46
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 Titel geändert
 
 KB 13.01.2024
+
+32
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 46 Abs. 1
 
@@ -5063,30 +5264,23 @@ KB 08.07.2017
 
 § 46 Abs. 1, lit. c)
 
+04.07.2017
+
+01.01.2018
+
+geändert
+
+KB 08.07.2017
+
+§ 46 Abs. 1, lit. c)
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
 KB 13.01.2024
-
-bis
-
-32
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 46 Abs. 1, lit. d)
 
@@ -5098,7 +5292,7 @@ eingefügt
 
 KB 08.07.2017
 
-§ 46 Abs. 1bis
+§ 46 Abs. 1
 
 04.07.2017
 
@@ -5108,9 +5302,7 @@ geändert
 
 KB 08.07.2017
 
-bis
-
-§ 46 Abs. 1 , lit. a)
+§ 46 Abs. 1bis, lit. a)
 
 06.06.2023
 
@@ -5120,7 +5312,7 @@ geändert
 
 KB 17.06.2023
 
-§ 46 Abs. 1bis, lit. a), ac)
+§ 46 Abs. 1 , lit. a), ac)
 
 06.06.2023
 
@@ -5130,9 +5322,7 @@ geändert
 
 KB 17.06.2023
 
-bis
-
-§ 46 Abs. 1 , lit. b)
+§ 46 Abs. 1bis, lit. b)
 
 06.06.2023
 
@@ -5142,7 +5332,11 @@ aufgehoben
 
 KB 17.06.2023
 
-§ 46 Abs. 1ter
+§ 46 Abs. 1
+
+bis
+
+bis
 
 04.07.2017
 
@@ -5152,11 +5346,23 @@ eingefügt
 
 KB 08.07.2017
 
+§ 46 Abs. 1quater
+
+18.06.2019
+
+12.08.2019
+
+eingefügt
+
+KB 22.06.2019
+
 § 46 Abs. 1
+
+ter
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 aufgehoben
 
@@ -5164,9 +5370,19 @@ KB 13.01.2024
 
 § 46 Abs. 2
 
+04.07.2017
+
+01.01.2018
+
+geändert
+
+KB 08.07.2017
+
+§ 46 Abs. 2
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -5176,7 +5392,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 eingefügt
 
@@ -5184,9 +5400,19 @@ KB 13.01.2024
 
 § 47 Abs. 1
 
+04.07.2017
+
+01.01.2018
+
+geändert
+
+KB 08.07.2017
+
+§ 47 Abs. 1
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -5204,9 +5430,19 @@ KB 08.07.2017
 
 § 48 Abs. 1
 
+04.07.2017
+
+01.01.2018
+
+geändert
+
+KB 08.07.2017
+
+§ 48 Abs. 1
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -5216,7 +5452,7 @@ KB 13.01.2024
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 eingefügt
 
@@ -5224,9 +5460,19 @@ KB 13.01.2024
 
 § 49
 
+04.07.2017
+
+01.01.2018
+
+Titel geändert
+
+KB 08.07.2017
+
+§ 49
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 Titel geändert
 
@@ -5234,9 +5480,19 @@ KB 13.01.2024
 
 § 49 Abs. 1
 
+26.06.2018
+
+19.07.2018
+
+geändert
+
+KB 14.07.2018
+
+§ 49 Abs. 1
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -5326,7 +5582,7 @@ KB 14.07.2018
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -5444,9 +5700,19 @@ KB 22.06.2019
 
 § 60 Abs. 1
 
+18.06.2019
+
+12.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 60 Abs. 1
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -5471,6 +5737,23 @@ KB 22.06.2019
 geändert
 
 KB 22.06.2019
+
+quater
+
+33
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 60 Abs. 4
 
@@ -5592,23 +5875,6 @@ eingefügt
 
 KB 18.06.2016
 
-quater
-
-33
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 63 Abs. 1, lit. b)
 
 14.06.2016
@@ -5623,7 +5889,7 @@ KB 18.06.2016
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 eingefügt
 
@@ -5989,6 +6255,21 @@ geändert
 
 KB 14.07.2018
 
+34
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 80
 
 04.07.2017
@@ -6031,9 +6312,19 @@ KB 18.06.2016
 
 § 84 Abs. 3, lit. b)
 
+18.06.2019
+
+12.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 84 Abs. 3, lit. b)
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
@@ -6109,21 +6400,6 @@ geändert
 
 KB 22.06.2019
 
-34
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 88 Abs. 1
 
 25.05.2021
@@ -6198,7 +6474,7 @@ KB 08.07.2017
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 eingefügt
 
@@ -6206,9 +6482,19 @@ KB 13.01.2024
 
 Anhang 01
 
+25.05.2021
+
+16.08.2021
+
+Name und Inhalt geändert
+
+KB 29.05.2021
+
+Anhang 01
+
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 Inhalt geändert
 
@@ -6241,6 +6527,16 @@ Anhang 04
 15.08.2022
 
 eingefügt
+
+KB 17.12.2022
+
+Anhang 04
+
+13.12.2022
+
+29.06.2024
+
+aufgehoben
 
 KB 17.12.2022
 
@@ -6460,61 +6756,3 @@ Schulleitung nach schriftlicher Verwarnung die Versetzung in eine Klasse der all
 anordnen.
 
 1
-
-Schullaufbahnverordnung
-
-Anhang IV 410.700
-
-Anhang IV zur Schullaufbahnverordnung betreffend die Umsetzung der
-Motion Sandra Bothe und Konsorten betreffend «Lernbrücken für Lernlücken zum Ausgleich der Nachteile aufgrund der Corona-Schuljahre»
-(befristet bis am 29. Juni 2024) 1)
-§ 1.
-
-Verbleib im Leistungszug mit höheren Anforderungen nach dem 1. Semester der 1. Sekundarschulklasse in den Schuljahren 2022/23 und 2023/24:
-
-1
-
-Schülerinnen und Schüler der 1. Sekundarschulklasse der Schuljahre 2022/23 und 2023/24,
-die nach dem 1. Semester die Voraussetzungen für den Wechsel in einen Leistungszug mit tieferen
-Anforderungen gemäss § 63 SLV erfüllen, können bis Ende des Schuljahres im Leistungszug mit
-höheren Anforderungen verbleiben.
-2
-In das Zeugnis wird «Verbleib im Leistungszug gemäss Anhang IV zur Schullaufbahnverordnung»
-eingetragen.
-§ 2.
-
-Beförderung in der 1. Klasse des Gymnasiums oder der FMS im Schuljahr 2022/23
-
-1
-
-Für die Schülerinnen und Schüler der 1. Klasse des Gymnasiums oder der FMS, die auf Beginn des
-Schuljahres 2022/23 gemäss § 67 Abs. 1 oder Abs. 3 SLV provisorisch übergetreten sind, gelten für die
-Beförderung die Bestimmungen für definitiv in das Gymnasium oder die FMS übergetretene
-Schülerinnen und Schüler.
-2
-In das Zeugnis nach dem 1. Semester des Schuljahres 2022/23 in der FMS und am Ende des Schuljahres
-2022/23 im Gymnasium wird «Beförderung gemäss Anhang IV zur Schullaufbahnverordnung»
-eingetragen.
-§ 3.
-
-Definitiver Übertritt in das Gymnasium oder die FMS auf Beginn des Schuljahres 2023/24
-
-1
-
-Schülerinnen und Schüler der 3. Sekundarschulklasse des Schuljahres 2022/23, die in einem der beiden
-Zeugnisse die Berechtigung für den Übertritt nach den §§ 69 oder 70 erreichen, können auf Beginn des
-Schuljahres 2023/24 definitiv in das Gymnasium oder die FMS übertreten.
-2
-In das Zeugnis am Ende des Schuljahres 2022/23 wird «Berechtigung für den definitiven Übertritt
-gemäss Anhang IV zur Schullaufbahnverordnung» eingetragen.
-3
-Schülerinnen und Schüler der 3. Sekundarschulklasse des Schuljahres 2022/23, welche die freiwillige
-Aufnahmeprüfung nach § 57b Abs. 2 des Schulgesetzes bestanden haben, können auf Beginn des
-Schuljahres 2023/24 definitiv in das Gymnasium oder die FMS übertreten.
-4
-Im Entscheid über das Bestehen der freiwilligen Aufnahmeprüfung erfolgt der Hinweis «Berechtigung
-für den definitiven Übertritt gemäss Anhang IV zur Schullaufbahnverordnung».
-
-1)
-
-Eingefügt am 13. Dezember 2022, rückwirkend in Kraft ab 15. August 2022, befristet bis 29. Juni 2024 (KB 17.12.2022)
