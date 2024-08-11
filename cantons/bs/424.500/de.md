@@ -1,21 +1,21 @@
 ---
 jurisdiction: "BS"
 number: "424.500"
-title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen"
+title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhabenden eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2017-07-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.500/versions/4208/show_as_json"
+version: "2024-08-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.500/versions/6299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3381"
 format: "lexwork"
 ---
 
 424.500
 
-Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen \*
+Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhabenden eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen \*
 
 (Passerelleverordnung)
 
-Vom 21. Juni 2011 (Stand 13. Juli 2017)
+Vom 21. Juni 2011 (Stand 12. August 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -104,7 +104,9 @@ beschliesst:
 
 ###### § 13 Zulassung
 
-<sup>1</sup> Zu den Ergänzungsprüfungen am GKG werden Studierende zugelassen, welche den ganzen Passerelle-Lehrgang am GKG absolviert und den Unterricht regelmässig besucht haben.
+<sup>1</sup> Zu den Ergänzungsprüfungen am GKG werden Studierende zugelassen, welche den ganzen Passerelle-Lehrgang am GKG absolviert und in jedem Fach mindestens 80 % des Unterrichts besucht haben. \*
+
+<sup>2</sup> Die Schulleitung entscheidet über die Zulassung zu den Ergänzungsprüfungen. \*
 
 ###### § 14 \* Wiederholung der Ergänzungsprüfungen
 
@@ -139,6 +141,9 @@ KB 25.06.2011
 | 04.07.2017 | 13.07.2017 | § 8 Abs. 1, lit. a) | geändert | KB 08.07.2017 |
 | 04.07.2017 | 13.07.2017 | § 8 Abs. 3 | geändert | KB 08.07.2017 |
 | 04.07.2017 | 13.07.2017 | § 12 Abs. 1 | geändert | KB 08.07.2017 |
+| 04.06.2024 | 12.08.2024 | Erlasstitel | geändert | KB 08.06.2024 |
+| 04.06.2024 | 12.08.2024 | § 13 Abs. 1 | geändert | KB 08.06.2024 |
+| 04.06.2024 | 12.08.2024 | § 13 Abs. 2 | eingefügt | KB 08.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -146,6 +151,7 @@ KB 25.06.2011
 |---|---|---|---|---|
 | Erlass | 21.06.2011 | 01.08.2011 | Erstfassung | KB 25.06.2011 |
 | Erlasstitel | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| Erlasstitel | 04.06.2024 | 12.08.2024 | geändert | KB 08.06.2024 |
 | § 1 Abs. 2 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 1 Abs. 3 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 2 Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
@@ -154,6 +160,8 @@ KB 25.06.2011
 | § 8 Abs. 1, lit. a) | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 8 Abs. 3 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 12 Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 13 Abs. 1 | 04.06.2024 | 12.08.2024 | geändert | KB 08.06.2024 |
+| § 13 Abs. 2 | 04.06.2024 | 12.08.2024 | eingefügt | KB 08.06.2024 |
 | § 14 | 07.01.2014 | 12.01.2014 | totalrevidiert | - |
 
 [^1]: EDK Sammlung der Rechtsgrundlagen 4.2.1.3. (http://www.edk.ch).
