@@ -3,22 +3,22 @@ jurisdiction: "BS"
 number: "412.600"
 title: "Verordnung über die Tagesstrukturen und die Ferienangebote"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/240971/de"
+version: "2024-08-12"
+source: "https://www.lexfind.ch/tolv/245711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4790"
 format: "pdf"
 ---
 
-Kindergärten · Primarschulen · Förderangebote
+Kindergärten / Primarschulen / Förderangebote
 
 412.600
 
 Verordnung über die Tagesstrukturen und die Ferienangebote
 (TFV)
-Vom 14. Dezember 2021 (Stand 1. Januar 2022)
+Vom 18. Juni 2024 (Stand 12. August 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf §§ 73 Abs. 2-4, 74 Abs. 2 lit. j und 75 Abs. 5 des Schulgesetzes vom 4. April 1929 1)
-und § 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 2), unter Verweis auf seine Erläuterungen Nr. P210856, auf Antrag des Erziehungsrats,
+gestützt auf §§ 73 Abs. 2 – 4, 74 Abs. 2 lit. j und 75 Abs. 5 des Schulgesetzes vom
+4. April 1929 1) und § 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 2), unter Verweis auf seine Erläuterungen Nr. P240837, auf Antrag des Erziehungsrats,
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -26,177 +26,107 @@ beschliesst:
 
 Gegenstand und Geltungsbereich
 
-Diese Verordnung regelt die Tagesstrukturen und Ferienangebote des Kantons sowie der Gemeinden
-für die Schülerinnen und Schüler der Volksschulen.
-2
-Sie regelt ausserdem die Kostenbeteiligung der Erziehungsberechtigten an diesen Angeboten.
+Diese Verordnung regelt die Tagesstrukturen und Ferienangebote des Kantons und der Gemeinden
+sowie die Kostenbeiträge der Erziehungsberechtigten.
 1
 
 § 2
+
+Fachstelle Tagesstrukturen
+
+Die Fachstelle Tagesstrukturen stellt die schulexternen Tagesstrukturen und Ferienangebote des
+Kantons bereit.
+2
+Sie ist zuständig für die Gesamtplanung, Entwicklung und Koordination der Tagesstrukturen und Ferienangebote des Kantons.
+3
+Sie erfüllt die weiteren Aufgaben, die ihr diese Verordnung zuweist.
+4
+Sie arbeitet zur Erfüllung ihrer Aufgaben mit der für die Tagesstrukturen und Ferienangebote der
+Gemeinden zuständigen Stelle zusammen.
 1
-
-Begriffe
-
-In dieser Verordnung bedeuten:
-a)
-schuleigene Tagesstrukturen: unterrichtsergänzende Angebote für Schülerinnen und
-Schüler der Primar- und Sekundarstufe, die von den Schulen bereitgestellt werden;
-b)
-schulexterne Tagesstrukturen: unterrichtsergänzende Angebote für Schülerinnen und
-Schüler der Primarstufe, die in Ergänzung zu den schuleigenen Tagesstrukturen bereitgestellt werden;
-c)
-Ferienangebote: Angebote für Schülerinnen und Schüler der Primarstufe, die während der
-Schulferien an Schulen oder ausserhalb der Schulen bereitgestellt werden.
 
 § 3
 
-Zuständigkeiten
-
-Zuständig für die Bereitstellung der Angebote für die Schülerinnen und Schüler der vom Kanton geführten Schulen und deren Aufsicht ist:
-a)
-bei den schuleigenen Tagesstrukturen die jeweilige Schulleitung;
-b)
-bei den schulexternen Tagesstrukturen und den Ferienangeboten die Fachstelle Tagesstrukturen.
-1
-
-Zuständig für die Bereitstellung der schuleigenen und schulexternen Tagesstrukturen sowie die Ferienangebote für die Schülerinnen und Schüler der von den Gemeinden geführten Schulen und deren
-Aufsicht ist die zuständige Stelle der Gemeinden.
-3
-Die Volksschulleitung trägt die Gesamtverantwortung für die Angebote gemäss Abs. 1 und übt die
-Oberaufsicht über diese aus.
-2
-
-§ 4
-
-Beauftragung von privaten Anbieterinnen oder Anbietern
-
-Die für die Bereitstellung des Angebots zuständige Stelle kann private Anbieterinnen oder Anbieter
-mit der Durchführung des Angebots beauftragen.
-1
-
-1)
-2)
-
-SG 410.110
-SG 153.800
-
-1
-
-Kindergärten · Primarschulen · Förderangebote
-
-412.600
-
-Sie regelt in einer Leistungsvereinbarung mit der privaten Anbieterin oder dem privaten Anbieter insbesondere:
-a)
-die zu erbringenden Leistungen;
-b)
-die Leistungsabgeltung;
-c)
-das Finanz- und Rechnungswesen, die Berichterstattung und das Controlling;
-d)
-die Geltungsdauer und Auflösung des Auftrags.
-2
-
-§ 5
-
-Anforderungen
-
-Die Tagesstrukturen und die Ferienangebote sind dem tatsächlichen Bedarf entsprechend bereitzustellen.
-2
-Sie verfügen neben einem betrieblichen über ein pädagogisches Konzept, das Massnahmen zur Qualitätssicherung und -entwicklung enthält.
-3
-Sie werden konfessionell und politisch neutral geführt.
-4
-Sie verfügen über Leitungs- und Betreuungspersonal mit der ihrer Funktion entsprechenden fachlichen und persönlichen Eignung.
-5
-Sie bieten eine altersgerechte, ausgewogene und gesunde Verpflegung an.
-6
-Die Leitung Volksschulen und die zuständige Stelle der Gemeinden umschreiben die Anforderungen
-in Richtlinien näher.
-1
-
-§ 6
-
-Weg zwischen der Primarschule oder dem Kindergarten und der Tagesstruktur
-
-Die Leitungen der schuleigenen Tagesstrukturen der Primarstufen und der schulexternen Tagesstrukturen treffen in Absprache mit den Schulleitungen geeignete Massnahmen, wenn Schülerinnen und
-Schüler den Weg zwischen der Primarschule oder dem Kindergarten und der Tagesstruktur nicht
-selbstständig zurücklegen können.
-1
-
-§ 7
-
-Zusammenarbeit
-
-Die Schul- und Tagesstrukturleitungen sowie die Mitarbeitenden der Schulen, der schuleigenen und
-der schulexternen Tagesstrukturen, insbesondere die Lehr-, Fach- und Betreuungspersonen, arbeiten
-eng zusammen.
-2
-Sie informieren sich gegenseitig über Belange, die für die Betreuung und Förderung der Schülerinnen
-und Schüler relevant sind.
-1
-
-§ 8
-
 Investitionsbeiträge
 
-Die Fachstelle Tagesstrukturen oder die zuständige Stelle der Gemeinden kann beauftragten privaten
-Anbieterinnen oder Anbietern auf begründetes Gesuch und mit entsprechenden Nachweisen Investitionsbeiträge gewähren.
-2
-Die Leitung Volksschulen oder die zuständige Stelle der Gemeinden legt in Richtlinien die Kriterien
-und Modalitäten der Beitragsgewährung und -bemessung fest.
+Beiträge an Investitionen in Gebäude und Mobiliar von beauftragten privaten Anbietenden werden
+von der Fachstelle Tagesstrukturen oder der zuständigen Stelle der Gemeinden auf begründetes Ge such hin gewährt.
 1
 
-2. Umfang der Angebote und Aufnahme
-§ 9
+2. Umfang, Anforderungen und Aufnahme
+§ 4
 1
 
 Tagesstrukturen
 
 Die schuleigenen Tagesstrukturen umfassen:
 a)
-auf der Primarstufe Früh-, Mittags- und Nachmittagsbetreuung einschliesslich Verpflegung sowie Hausaufgabenunterstützung am Nachmittag;
+auf der Primarstufe Früh-, Mittags- und Nachmittagsbetreuung einschliesslich Verpflegung sowie Hausaufgabenunterstützung;
 b)
 an den Sekundarschulen Beaufsichtigung und Verpflegung über Mittag sowie Beaufsichtigung einschliesslich Hausaufgabenunterstützung am Nachmittag.
 
 Die schulexternen Tagesstrukturen umfassen die Betreuungsangebote nach Abs. 1 lit. a oder Teile davon.
 2
 
-2
-
-Kindergärten · Primarschulen · Förderangebote
-
-§ 10
-
-412.600
+§ 5
 
 Ferienangebote
 
-Die Ferienangebote umfassen Betreuung und Aktivitäten während einer ganzen Ferienwoche oder an
-einzelnen Wochentagen.
-2
-Das Angebot besteht an mindestens zwölf Schulferienwochen pro Jahr.
+Die Ferienangebote können während einer ganzen Ferienwoche oder an einzelnen Wochentagen besucht werden.
 1
 
-§ 11
+1)
+2)
 
-Aufnahme in Angebote auf der Primarstufe
+SG 410.100
+SG 153.800
 
-Die Aufnahme in ein Angebot setzt eine rechtzeitige Anmeldung bei der zuständigen Stelle voraus.
-Bei schuleigenen Tagesstrukturen wird eine Mindestbelegung vorausgesetzt.
+1
+
+Kindergärten / Primarschulen / Förderangebote
+
+§ 6
+1
+
+412.600
+
+Betreuungsschlüssel in Tagesstrukturen der Primarstufe und Ferienangeboten
+
+Der Betreuungsschlüssel beträgt:
+a)
+in der Regel eine Betreuungsperson pro acht Schülerinnen und Schüler;
+b)
+zwei ausgebildete Betreuungspersonen pro 24 Schülerinnen und Schüler.
+
+Vom Betreuungsschlüssel nach Abs. 1 lit. a kann je nach Alter, Reife und Betreuungsbedarf der
+Schülerinnen und Schüler abgewichen werden.
+2
+
+§ 7
+
+Aufnahme in Tagesstrukturen der Primarstufe und Ferienangebote
+
+Die Aufnahme setzt eine rechtzeitige Anmeldung bei der zuständigen Stelle voraus.
+Für die Aufnahme in die schuleigenen Tagesstrukturen bedarf es einer Mindestbelegung.
 3
 Die Aufnahme erfolgt unter Berücksichtigung des Zeitpunkts der Anmeldung und der verfügbaren
 Plätze.
-4
-Die Leitung Volksschulen und die zuständige Stelle der Gemeinden regeln die Aufnahmekriterien
-und das Aufnahmeverfahren in Richtlinien näher.
 1
 2
 
-3. Kostenbeteiligung der Erziehungsberechtigten
-§ 12
+§ 8
 
-Beiträge für die Angebote für Schülerinnen und Schüler der Primarstufe
+Weg zwischen der Primarschule oder dem Kindergarten und der Tagesstruktur
+
+Die Leitungen der schuleigenen Tagesstrukturen der Primarstufe und der schulexternen Tagesstrukturen treffen in Absprache mit den Schulleitungen geeignete Massnahmen, wenn Schülerinnen und
+Schüler den Weg zwischen der Primarschule oder dem Kindergarten und der Tagesstruktur nicht
+selbstständig zurücklegen können.
+1
+
+3. Kostenbeiträge der Erziehungsberechtigten
+§ 9
+
+Höhe der Beiträge für die Tagesstrukturen der Primarstufe und die Ferienangebote
 
 Die Erziehungsberechtigten beteiligen sich mit Beiträgen an den Kosten des von ihrem Kind besuch ten Angebots.
 2
@@ -205,23 +135,21 @@ Hinterlassenen- und Invalidenvorsorge oder Sozialhilfe beziehen, erhalten auf An
 3
 Die Höhe der Beiträge ist im Anhang festgelegt.
 4
-Die Gemeinden können abweichende Beiträge festlegen.
-5
 Erziehungsberechtigte von Schülerinnen und Schülern ohne Aufenthalt im Kanton haben, vorbehältlich abweichender staatsvertraglicher Regelungen, den für das von ihnen besuchte Angebot festgelegten Normalbeitrag zu entrichten.
 1
 
-§ 13
+§ 10
 
-Beitragserhebung auf der Primarstufe
+Beitragserhebung für die Tagesstrukturen der Primarstufe und die Ferienangebote
 
 Die Fachstelle Tagesstrukturen oder die zuständige Stelle der Gemeinden erhebt die Beiträge der Erziehungsberechtigten.
 2
-Sie können die Beitragserhebung der beauftragten privaten Anbieterin oder dem beauftragten Anbie ter übertragen.
+Sie können die Beitragserhebung den beauftragten privaten Anbietenden übertragen.
 1
 
-§ 14
+§ 11
 
-Beiträge für die Angebote der Sekundarschulen
+Beiträge für die Tagesstrukturen der Sekundarschulen
 
 Für die Mittagsverpflegung der Mensen bezahlen die Schülerinnen und Schüler vor Ort einen angemessenen Beitrag.
 2
@@ -230,27 +158,43 @@ Der beaufsichtigte Aufenthalt über den Mittag und am Nachmittag ist kostenlos.
 Für Nachmittagsaktivitäten können die Schulen kostendeckende Beiträge erheben.
 1
 
-§ 15
+§ 12
 
-Härtefallregelung
+Härtefälle
 
-Die Fachstelle Tagesstrukturen oder die zuständige Stelle der Gemeinden kann Erziehungsberechtigten, für die der Beitrag finanziell nicht tragbar ist, auf Antrag eine ausserordentliche Beitragsreduktion
-gewähren.
-2
-Der Antrag ist zu begründen und hat überprüfbare Auskünfte über die finanziellen Verhältnisse zu
-enthalten.
-3
-Die Leitung Volksschulen und die zuständige Stelle der Gemeinden regeln in ihrem Zuständigkeits bereich in Richtlinien die weiteren Voraussetzungen.
+Die Fachstelle Tagesstrukturen oder die zuständige Stelle der Gemeinden kann auf Gesuch auf die
+Beitragserhebung verzichten, wenn der Beitrag für die Erziehungsberechtigten finanziell nicht tragbar
+ist.
 1
 
-3
+2
 
-Kindergärten · Primarschulen · Förderangebote
+Kindergärten / Primarschulen / Förderangebote
 
 412.600
 
-4. Sanktionen und Rechtsmittel
-§ 16
+Der Antrag ist zu begründen und hat überprüfbare Auskünfte über die finanziellen Verhältnisse zu
+enthalten.
+2
+
+4. Vollzug
+§ 13
+
+Richtlinien
+
+Die Leitung Volksschulen und die zuständige Stelle der Gemeinden erlassen im Rahmen ihrer Zuständigkeit Richtlinien über:
+a)
+die Anforderungen an die Tagesstrukturen und Ferienangebote;
+b)
+die weiteren Kriterien und die Modalitäten der Gewährung und Bemessung von Investitionsbeiträgen;
+c)
+die Kriterien und das Verfahren für die Aufnahme in die Tagesstrukturen und Ferienangebote;
+d)
+Berechnungsmodalitäten für Härtefälle.
+1
+
+5. Sanktionen und Rekurs
+§ 14
 
 Sanktionen
 
@@ -271,18 +215,25 @@ Gemeinden;
 b)
 im Falle von Abs. 1 lit. b die für die Bereitstellung des Angebots zuständige Stelle.
 
-§ 17
+§ 15
 
 Rekurs
 
-Verfügungen, die gestützt auf diese Verordnung ergehen, können im Kanton nach den Bestimmungen des Organisationsgesetzes vom 22. April 1976 bei der Departementsvorsteherin oder dem Departementsvorsteher, in den Gemeinden bei der zuständigen Stelle der Gemeinden angefochten werden.
+Verfügungen, die gestützt auf diese Verordnung ergehen, können im Kanton nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons
+Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der Departementsvorsteherin oder dem
+Departementsvorsteher, in den Gemeinden bei der zuständigen Stelle der Gemeinden angefochten
+werden.
 1
 
-4
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie tritt auf Beginn des Schuljahres 2024/2025 am 12. August
+2024 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über die Tagesstrukturen und die Ferienangebote (TFV) vom 14. Dezember 2021 aufgehoben.
+
+3
 
 412.600
 
-Kindergärten · Primarschulen · Förderangebote
+Kindergärten / Primarschulen / Förderangebote
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -295,21 +246,21 @@ Element
 
 Fundstelle
 
-14.12.2021
+18.06.2024
 
-01.01.2022
+12.08.2024
 
 Erlass
 
 Erstfassung
 
-KB 18.12.2021
+KB 22.06.2024
 
-5
+4
 
 412.600
 
-Kindergärten · Primarschulen · Förderangebote
+Kindergärten / Primarschulen / Förderangebote
 
 Änderungstabelle - Nach Artikel
 Element
@@ -324,22 +275,22 @@ Fundstelle
 
 Erlass
 
-14.12.2021
+18.06.2024
 
-01.01.2022
+12.08.2024
 
 Erstfassung
 
-KB 18.12.2021
+KB 22.06.2024
 
-6
+5
 
 412.600
 
 Tagesstrukturen und Ferienangebote: Verordnung
 
 Anhang
-Beiträge für die Angebote für Schülerinnen und Schüler der Primarstufe (§ 12)
+Beiträge für die Angebote für Schülerinnen und Schüler der Primarstufe (§ 9)
 1. Beiträge für die schuleigenen und schulexternen Tagesstrukturen
 Prämiengruppe
 gemäss § 22 KVO
@@ -347,18 +298,15 @@ gemäss § 22 KVO
 Vergünstigung
 
 Stundenansatz
+in Fr.
 
 Anteil für das
 Frühstück
+in Fr.
 
 Anteil für das
 Mittagessen
-
-Fr.
-
-Fr.
-
-Fr.
+in Fr.
 
 5.50
 
@@ -454,11 +402,10 @@ Prämiengruppe gemäss
 
 Vergünstigung
 
-pro Tag
-Fr.
-
 Normalbeitrag
 
+pro Tag
+in Fr.
 58.65
 
 19 - 22
@@ -522,11 +469,10 @@ Prämiengruppe gemäss
 
 Vergünstigung
 
-pro Woche **
-Fr.
-
 Normalbeitrag
 
+pro Woche **
+in Fr.
 200.00
 
 19 - 22
