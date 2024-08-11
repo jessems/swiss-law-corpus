@@ -4,26 +4,22 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocollo del 24 febbraio 1988 per la repressione degli atti illeciti di violenza negli aeroporti adibiti all'aviazione civile internazionale, complementare alla Convenzione per la repressione di atti illeciti contro la sicurezza dell'aviazione civile, fatta a Montreal il 23 settembre 1971"
 lang: "it"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20200901/it/xml/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20200901-it-xml-2.xml"
+version: "2024-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20240812/it/xml/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20240812-it-xml-3.xml"
 format: "akn"
 ---
 
 0.748.710.31
 
-[^1]ru Traduzione
+<sup></sup>RU **1990** 1935; FF **1989** III 375
+
+Traduzione
 
 Protocollo<br>per la repressione degli atti illeciti di violenza<br>negli aeroporti adibiti all’aviazione civile internazionale,<br>complementare alla Convenzione per la repressione di atti illeciti<br>contro la sicurezza dell’aviazione civile,<br>fatta a Montreal il 23 settembre 1971
 
-Concluso a Montreal il 24 febbraio 1988
+Concluso a Montreal il 24 febbraio 1988<br>Approvato dall’Assemblea federale il 18 giugno 1990[^1]<br>Ratificato dalla Svizzera con strumento depositato il 9 ottobre 1990<br>Entrato in vigore per la Svizzera l’8 novembre 1990
 
-Approvato dall’Assemblea federale il 18 giugno 1990[^2]
-
-Ratificato dalla Svizzera con strumento depositato il 9 ottobre 1990
-
-Entrato in vigore per la Svizzera l’8 novembre 1990
-
-(Stato 1° settembre 2020)
+(Stato 12 agosto 2024)
 
 Gli Stati parti al presente protocollo,
 
@@ -31,17 +27,17 @@ considerando che gli atti illeciti di violenza che pongono a repentaglio o sono 
 
 considerando che tali atti sono motivo di grave preoccupazione per la Comunità internazionale e che, al fine di prevenirli, è urgente prevedere misure appropriate per la punizione degli autori di tali atti;
 
-considerando che è necessario adottare disposizioni complementari a quelle della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, fatta a Montreal il 23 settembre 1971[^3], per far fronte a tali atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale,
+considerando che è necessario adottare disposizioni complementari a quelle della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, fatta a Montreal il 23 settembre 1971[^2], per far fronte a tali atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale,
 
 hanno convenuto le seguenti disposizioni:
 
 ###### Art. I
 
-Il presente Protocollo integra la Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile fatta a Montreal il 23 settembre 1971[^4] (in appresso denominata «la Convenzione»). La Convenzione ed il Protocollo saranno considerati ed interpretati tra le Parti al presente Protocollo come un solo ed unico strumento.
+Il presente Protocollo integra la Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile fatta a Montreal il 23 settembre 1971[^3] (in appresso denominata «la Convenzione»). La Convenzione ed il Protocollo saranno considerati ed interpretati tra le Parti al presente Protocollo come un solo ed unico strumento.
 
 ###### Art. II e III
 
-...[^5]
+...[^4]
 
 ###### Art. IV
 
@@ -59,7 +55,7 @@ Il presente Protocollo è aperto il 24 febbraio 1988 a Montreal alla firma degli
 
 <sup>1.</sup> Non appena dieci degli Stati firmatari avranno depositato i loro strumenti di ratifica del presente Protocollo, esso entrerà in vigore tra gli stessi il trentesimo giorno dopo la data di deposito del decimo strumento di ratifica. Nei confronti di ciascuno Stato che depone il proprio strumento di ratifica successivamente a tale data, esso entrerà in vigore il trentesimo giorno dopo il deposito del suo strumento di ratifica.
 
-<sup>2.</sup> A partire dalla sua entrata in vigore, il presente Protocollo sarà registrato dai depositari, ai sensi dell’articolo 102 della Carta delle Nazioni Unite[^6] e dell’articolo 83 della Convenzione sull’Aviazione Civile internazionale (Chicago, 1944)[^7].
+<sup>2.</sup> A partire dalla sua entrata in vigore, il presente Protocollo sarà registrato dai depositari, ai sensi dell’articolo 102 della Carta delle Nazioni Unite[^5] e dell’articolo 83 della Convenzione sull’Aviazione Civile internazionale (Chicago, 1944)[^6].
 
 ###### Art. VII
 
@@ -100,9 +96,9 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 1° settembre 2020
+Campo d’applicazione il 12 agosto 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 29 aprile | 2002 A | 29 maggio | 2002 |
 | Algeria | 6 ottobre | 1995 A | 5 novembre | 1995 |
@@ -187,7 +183,6 @@ Campo d’applicazione il 1° settembre 2020
 | Iraq | 31 gennaio | 1990 A | 2 marzo | 1990 |
 | Irlanda | 26 luglio | 1991 | 25 agosto | 1991 |
 | Islanda | 9 maggio | 1990 | 8 giugno | 1990 |
-| Isole Cook | 14 aprile | 2005 A | 14 maggio | 2005 |
 | Isole Marshall | 30 maggio | 1989 | 6 agosto | 1989 |
 | Israele | 2 aprile | 1993 | 2 maggio | 1993 |
 | Italia | 13 marzo | 1990 | 12 aprile | 1990 |
@@ -215,24 +210,25 @@ Campo d’applicazione il 1° settembre 2020
 | Maurizio | 17 agosto | 1989 | 16 settembre | 1989 |
 | Messico | 11 ottobre | 1990 | 10 novembre | 1990 |
 | Micronesia | 19 marzo | 2003 A | 18 aprile | 2003 |
-| Moldova | 20 giugno | 1997 A | 20 luglio | 1997 |
+| Moldova | 20 giugno | 1997 A | 27 luglio | 1997 |
 | Monaco | 22 dicembre | 1993 A | 21 gennaio | 1994 |
 | Mongolia | 22 settembre | 1999 A | 22 ottobre | 1999 |
 | Montenegro | 9 gennaio | 2007 S | 3 giugno | 2006 |
 | Mozambico | 16 gennaio | 2003 A | 15 febbraio | 2003 |
-| Myanmar | 20 maggio | 1996 A | 21 giugno | 1996 |
+| Myanmar | 22 maggio | 1996 A | 21 giugno | 1996 |
 | Namibia | 4 novembre | 2005 A | 4 dicembre | 2005 |
 | Nauru | 19 agosto | 2005 A | 18 settembre | 2005 |
 | Nicaragua | 23 aprile | 2002 A | 23 maggio | 2002 |
 | Niger | 23 dicembre | 2008 | 22 gennaio | 2009 |
 | Nigeria | 25 marzo | 2003 A | 24 aprile | 2003 |
-| Niue | 30 settembre | 2009 A | 30 ottobre | 2009 |
 | Norvegia | 29 maggio | 1990 | 28 giugno | 1990 |
 | Nuova Zelanda | 2 agosto | 1999 | 1° settembre | 1999 |
+| Isole Cook | 14 aprile | 2005 A | 14 maggio | 2005 |
+| Niue | 30 settembre | 2009 A | 30 ottobre | 2009 |
 | Oman | 27 novembre | 1992 A | 27 dicembre | 1992 |
 | Paesi Bassi<sup>*</sup> | 11 novembre | 1111 | 11 novembre | 1111 |
 | Aruba<sup>*</sup> | 12 dicembre | 2005 | 12 dicembre | 2005 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>*</sup> | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Parte caraibica Bonaire,<br> Sant’Eustachio e Saba)<sup>*</sup> | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Pakistan | 26 settembre | 2000 | 26 ottobre | 2000 |
 | Palau | 12 ottobre | 1995 A | 11 novembre | 1995 |
 | Panama | 10 aprile | 1996 A | 10 maggio | 1996 |
@@ -252,7 +248,6 @@ Campo d’applicazione il 1° settembre 2020
 | Saint Lucia | 11 giugno | 1990 A | 11 luglio | 1990 |
 | Saint Vincent e Grenadine | 29 novembre | 1991 | 29 dicembre | 1991 |
 | Samoa | 9 luglio | 1998 A | 8 agosto | 1998 |
-| San Marino | 20 gennaio | 2015 A | 20 febbraio | 2015 |
 | São Tomé e Príncipe | 8 maggio | 2006 A | 7 giugno | 2006 |
 | Seicelle | 21 maggio | 2004 A | 20 giugno | 2004 |
 | Senegal | 24 marzo | 2003 | 24 marzo | 2003 |
@@ -270,7 +265,7 @@ Campo d’applicazione il 1° settembre 2020
 | Suriname | 27 marzo | 2003 A | 26 aprile | 2003 |
 | Svezia | 26 luglio | 1990 | 25 agosto | 1990 |
 | Svizzera | 9 ottobre | 1990 | 8 novembre | 1990 |
-| Tagikistan | 29 febbraio | 1996 A | 30 giugno | 1996 |
+| Tagikistan | 29 febbraio | 1996 A | 30 marzo | 1996 |
 | Tanzania | 9 marzo | 2004 | 8 aprile | 2004 |
 | Thailandia | 14 maggio | 1996 A | 13 giugno | 1996 |
 | Togo | 9 febbraio | 1990 | 11 marzo | 1990 |
@@ -287,12 +282,11 @@ Campo d’applicazione il 1° settembre 2020
 | Vanuatu | 9 novembre | 2005 A | 9 dicembre | 2005 |
 | Vietnam | 25 agosto | 1999 A | 24 settembre | 1999 |
 | Yemen | 5 gennaio | 2007 A | 4 febbraio | 2007 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l'OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: RU 1990 1935; FF 1989 III 375
-[^2]: RU 1990 1934
+[^1]: RU 1990 1934
+[^2]: RS 0.748.710.3
 [^3]: RS 0.748.710.3
-[^4]: RS 0.748.710.3
-[^5]: Le mod. possono essere consultate alla RU 1990 1935.
-[^6]: RS 0.120
-[^7]: RS 0.748.0
+[^4]: Le mod. possono essere consultate alla RU 1990 1935.
+[^5]: RS 0.120
+[^6]: RS 0.748.0
