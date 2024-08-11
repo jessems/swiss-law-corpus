@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.820"
 title: "Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt"
 lang: "de"
-version: "2017-12-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.820/versions/4307/show_as_json"
+version: "2024-08-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.820/versions/6164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3586"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt \*
 
 (Maturitätsprüfungsverordnung, MPV)
 
-Vom 28. März 2000 (Stand 21. Dezember 2017)
+Vom 28. März 2000 (Stand 12. August 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -75,12 +75,12 @@ erlässt, gestützt auf das Reglement über die Anerkennung von gymnasialen Matu
 
 ###### § 5 Anforderungen an Lehrpersonen des Maturitätslehrgangs \*
 
-<sup>1</sup> Während der letzten vier Jahre des Maturitätslehrganges, der zu einer schweizerisch anerkannten Maturität führt, ist der Unterricht von Lehrpersonen zu erteilen, \*
+<sup>1</sup> Während der letzten vier Jahre des Maturitätslehrganges, der zu einer schweizerisch anerkannten Maturität führt, ist der Unterricht von Lehrpersonen zu erteilen: \*
 
 - a) \* die über ein von der Schweizerischen Konferenz der Kantonalen Erziehungsdirektorinnen und -direktoren (EDK) anerkanntes Diplom für das höhere Lehramt im entsprechenden Fach oder
 - b) \* über ein von der EDK als gleichwertig anerkanntes Diplom verfügen.
-- c) \* deren Abschluss von der Schweizerischen Konferenz der Kantonalen Erziehungsdirektorinnen und -direktoren (EDK) als dem Basler Oberlehramt, dem höheren Lehramt resp. dem Lehrdiplom für Maturitätsschulen im entsprechenden Fach definitiv als gleichwertig anerkannt wird.
-- d) \* deren Abschluss von der Schweizerischen Konferenz der Kantonalen Erziehungsdirektorinnen und -direktoren (EDK) als dem Basler Oberlehramt, dem höheren Lehramt resp. dem Lehrdiplom für Maturitätsschulen im entsprechenden Fach provisorisch als gleichwertig anerkannt wird, sofern sie in einem Immersionsprojekt unterrichten.
+- c) \* …
+- d) \* …
 
 <sup>2</sup> Über begründete Ausnahmen entscheidet die Leitung Mittelschulen und Berufsbildung. \*
 
@@ -223,13 +223,13 @@ erlässt, gestützt auf das Reglement über die Anerkennung von gymnasialen Matu
 
 ###### § 17 Maturitätsnote in der Maturaarbeit \*
 
-<sup>1</sup> Die Maturitätsnote in der Maturaarbeit wird aufgrund der schriftlichen Arbeit oder des Produkts samt Begleittext sowie deren mündlicher Präsentation mit je einer Note gesetzt. \*
+<sup>1</sup> Die Maturitätsnote in der Maturaarbeit wird aufgrund der schriftlichen Arbeit oder des Produkts samt Begleittext sowie deren mündlicher Präsentation und Fachgespräch mit je einer Note gesetzt. \*
 
 <sup>2</sup> Bei der Bewertung der schriftlichen Arbeit oder des Produkts samt Begleittext sind der Arbeitsprozess und das Arbeitsergebnis zu berücksichtigen. \*
 
 <sup>3</sup> Die Bewertung erfolgt in ganzen und halben Noten. \*
 
-<sup>4</sup> Für die Gesamtnote der Maturaarbeit wird die Note für die schriftliche Arbeit oder das Produkt samt Begleittext zu ⅔ und die Note für die mündliche Präsentation zu ⅓ gewichtet.
+<sup>4</sup> Für die Gesamtnote der Maturaarbeit wird die Note für die schriftliche Arbeit oder das Produkt samt Begleittext und die Note für die mündliche Präsentation und Fachgespräch mit je 50 Prozent gewichtet. \*
 
 <sup>5</sup> Ergibt die Berechnung einer Bewertung ein arithmetisches Mittel mit ,25 oder besser, so wird auf die nächste halbe Note und ergibt sie ein arithmetisches Mittel mit ,75 oder besser, wird sie auf die nächste ganze Note aufgerundet.
 
@@ -350,6 +350,10 @@ erlässt, gestützt auf das Reglement über die Anerkennung von gymnasialen Matu
 
 <sup>5</sup> Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den Beginn des Schuljahres 1999/2000 wirksam.[^4]
 
+###### § 40a \* Übergangsbestimmung zur Änderung betreffend § 17 Abs. 1 und 4
+
+<sup>1</sup> Für Schülerinnen und Schüler, die die Maturitätsprüfungen vor dem Schuljahr 2025/2026 ablegen, gilt diese Verordnung in der Fassung vom 12. Dezember 2017.
+
 KB 01.04.2000
 
 # Änderungstabelle - Nach Beschluss
@@ -452,6 +456,11 @@ KB 01.04.2000
 | 12.12.2017 | 21.12.2017 | § 14 Abs. 1, lit. a) | geändert | KB 16.12.2017 |
 | 12.12.2017 | 21.12.2017 | § 21 Abs. 2 | geändert | KB 16.12.2017 |
 | 12.12.2017 | 21.12.2017 | § 24 Abs. 4 | geändert | KB 16.12.2017 |
+| 27.02.2024 | 12.08.2024 | § 5 Abs. 1, lit. c) | aufgehoben | KB 02.03.2024 |
+| 27.02.2024 | 12.08.2024 | § 5 Abs. 1, lit. d) | aufgehoben | KB 02.03.2024 |
+| 27.02.2024 | 12.08.2024 | § 17 Abs. 1 | geändert | KB 02.03.2024 |
+| 27.02.2024 | 12.08.2024 | § 17 Abs. 4 | geändert | KB 02.03.2024 |
+| 27.02.2024 | 12.08.2024 | § 40a | eingefügt | KB 02.03.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -483,7 +492,9 @@ KB 01.04.2000
 | § 5 Abs. 1, lit. a) | 12.12.2017 | 21.12.2017 | geändert | KB 16.12.2017 |
 | § 5 Abs. 1, lit. b) | 12.12.2017 | 21.12.2017 | geändert | KB 16.12.2017 |
 | § 5 Abs. 1, lit. c) | 19.03.2013 | 12.08.2013 | geändert | - |
+| § 5 Abs. 1, lit. c) | 27.02.2024 | 12.08.2024 | aufgehoben | KB 02.03.2024 |
 | § 5 Abs. 1, lit. d) | 19.03.2013 | 12.08.2013 | eingefügt | - |
+| § 5 Abs. 1, lit. d) | 27.02.2024 | 12.08.2024 | aufgehoben | KB 02.03.2024 |
 | § 5 Abs. 2 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
 | § 8 | 03.05.2011 | 15.08.2011 | totalrevidiert | - |
 | § 8 Abs. 1<sup>bis</sup> | 12.12.2017 | 21.12.2017 | eingefügt | KB 16.12.2017 |
@@ -520,8 +531,10 @@ KB 01.04.2000
 | § 16 Abs. 5 | 17.06.2014 | 18.08.2014 | geändert | - |
 | § 17 | 01.07.2008 | 11.08.2008 | Titel geändert | - |
 | § 17 Abs. 1 | 20.02.2008 | 11.08.2008 | geändert | - |
+| § 17 Abs. 1 | 27.02.2024 | 12.08.2024 | geändert | KB 02.03.2024 |
 | § 17 Abs. 2 | 01.07.2008 | 11.08.2008 | eingefügt | - |
 | § 17 Abs. 3 | 01.07.2008 | 11.08.2008 | eingefügt | - |
+| § 17 Abs. 4 | 27.02.2024 | 12.08.2024 | geändert | KB 02.03.2024 |
 | § 18 Abs. 1 | 17.06.2014 | 18.08.2014 | geändert | - |
 | § 18 Abs. 1<sup>bis</sup> | 17.06.2014 | 18.08.2014 | eingefügt | - |
 | § 18 Abs. 2 | 03.05.2011 | 15.08.2011 | geändert | - |
@@ -553,6 +566,7 @@ KB 01.04.2000
 | § 38 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
 | § 39 | 20.01.2009 | 03.12.2009 | aufgehoben | - |
 | § 40 Abs. 4 | 19.03.2002 | 24.03.2002 | geändert | - |
+| § 40a | 27.02.2024 | 12.08.2024 | eingefügt | KB 02.03.2024 |
 
 [^1]: SG 419.910.
 [^2]: SG 410.100.
