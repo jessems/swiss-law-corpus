@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocole du 24 février 1988 pour la répression des actes illicites de violence dans les aéroports servant à l'aviation civile internationale, complémentaire à la Convention pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile, faite à Montréal le 23 septembre 1971"
 lang: "fr"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20200901/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20200901-fr-xml-2.xml"
+version: "2024-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20240812/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20240812-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 9 octobre 1990
 
 Entré en vigueur pour la Suisse le 8 novembre 1990
 
-(Etat le 1<sup>er</sup> septembre 2020)
+(État le 12 août 2024)
 
 Les États parties au présent Protocole,
 
@@ -98,19 +98,15 @@ Fait à Montréal, le vingt-quatrième jour du mois de février de l’an mil ne
 
 (Suivent les signatures)
 
-Champ d’application le 1
+Champ d’application le 12 août 2024
 
-er
-
-septembre 2020
-
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 21 septembre | 1998 A | 21 octobre | 1998 |
 | Albanie | 29 avril | 2002 A | 29 mai | 2002 |
 | Algérie | 6 octobre | 1995 A | 5 novembre | 1995 |
 | Allemagne | 25 avril | 1994 | 25 mai | 1994 |
-| Andorre<sup>*</sup> | 22 mai | 2006 A | 21 juin | 2006 |
+| Andorre* | 22 mai | 2006 A | 21 juin | 2006 |
 | Angola | 16 janvier | 2008 A | 15 février | 2008 |
 | Antigua-et-Barbuda | 12 juillet | 2010 A | 11 août | 2010 |
 | Arabie Saoudite | 21 février | 1989 | 6 août | 1989 |
@@ -119,8 +115,8 @@ septembre 2020
 | Australie | 23 octobre | 1990 A | 22 novembre | 1990 |
 | Autriche | 28 décembre | 1989 | 27 janvier | 1990 |
 | Azerbaïdjan | 23 mars | 2000 A | 22 avril | 2000 |
-| Bahreïn | 12 février | 1996 A | 13 mars | 1996 |
 | Bahamas | 2 mai | 2008 | 1<sup>er</sup> juin | 2008 |
+| Bahreïn | 12 février | 1996 A | 13 mars | 1996 |
 | Bangladesh | 27 juin | 2005 A | 27 juillet | 2005 |
 | Barbade | 12 septembre | 2002 A | 12 octobre | 2002 |
 | Bélarus | 1<sup>er</sup> mai | 1989 | 6 août | 1989 |
@@ -140,7 +136,7 @@ septembre 2020
 | Canada | 2 août | 1993 | 1<sup>er</sup> septembre | 1993 |
 | Cap-Vert | 12 septembre | 2002 A | 12 octobre | 2002 |
 | Chili | 15 août | 1989 | 14 septembre | 1989 |
-| Chine<sup>*</sup> | 5 mars | 1999 | 4 avril | 1999 |
+| Chine* | 5 mars | 1999 | 4 avril | 1999 |
 | Hong Kong | 18 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Macao | 19 septembre | 2002 | 19 septembre | 2002 |
 | Chypre | 23 avril | 2002 A | 23 mai | 2002 |
@@ -167,7 +163,7 @@ septembre 2020
 | Éthiopie | 15 décembre | 1999 | 14 janvier | 2000 |
 | Fidji | 21 septembre | 1992 A | 21 octobre | 1992 |
 | Finlande | 3 avril | 1998 | 3 mai | 1998 |
-| France<sup>*</sup> | 6 septembre | 1989 | 6 octobre | 1989 |
+| France* | 6 septembre | 1989 | 6 octobre | 1989 |
 | Gabon | 13 août | 2003 | 12 septembre | 2003 |
 | Gambie | 16 juin | 2000 A | 16 juillet | 2000 |
 | Géorgie | 15 février | 1999 A | 17 mars | 1999 |
@@ -181,7 +177,6 @@ septembre 2020
 | Guyana | 19 juin | 2004 A | 19 juillet | 2002 |
 | Honduras | 20 janvier | 2004 A | 19 février | 2004 |
 | Hongrie | 7 septembre | 1988 | 6 août | 1989 |
-| Îles Cook | 14 avril | 2005 A | 14 mai | 2005 |
 | Îles Marshall | 30 mai | 1989 | 6 août | 1989 |
 | Inde | 22 mars | 1995 A | 21 avril | 1995 |
 | Iran | 14 février | 2002 A | 16 mars | 2002 |
@@ -217,20 +212,21 @@ septembre 2020
 | Mauritanie | 8 juillet | 2003 A | 7 août | 2003 |
 | Mexique | 11 octobre | 1990 | 10 novembre | 1990 |
 | Micronésie | 19 mars | 2003 A | 18 avril | 2003 |
-| Moldova | 20 juin | 1997 A | 20 juillet | 1997 |
+| Moldova | 20 juin | 1997 A | 27 juillet | 1997 |
 | Monaco | 22 décembre | 1993 A | 21 janvier | 1994 |
 | Mongolie | 22 septembre | 1999 A | 22 octobre | 1999 |
 | Monténégro | 9 janvier | 2007 S | 3 juin | 2006 |
 | Mozambique | 16 janvier | 2003 A | 15 février | 2003 |
-| Myanmar | 20 mai | 1996 A | 21 juin | 1996 |
+| Myanmar | 22 mai | 1996 A | 21 juin | 1996 |
 | Namibie | 4 novembre | 2005 A | 4 décembre | 2005 |
 | Nauru | 19 août | 2005 A | 18 septembre | 2005 |
 | Nicaragua | 23 avril | 2002 A | 23 mai | 2002 |
 | Niger | 23 décembre | 2008 | 22 janvier | 2009 |
 | Nigéria | 25 mars | 2003 A | 24 avril | 2003 |
-| Nioué | 30 septembre | 2009 A | 30 octobre | 2009 |
 | Norvège | 29 mai | 1990 | 28 juin | 1990 |
 | Nouvelle-Zélande | 2 août | 1999 | 1<sup>er</sup> septembre | 1999 |
+| Îles Cook | 14 avril | 2005 A | 14 mai | 2005 |
+| Nioué | 30 septembre | 2009 A | 30 octobre | 2009 |
 | Oman | 27 novembre | 1992 A | 27 décembre | 1992 |
 | Ouganda | 17 mars | 1994 A | 16 avril | 1994 |
 | Ouzbékistan | 7 février | 1994 A | 9 mars | 1994 |
@@ -239,9 +235,9 @@ septembre 2020
 | Panama | 10 avril | 1996 A | 10 mai | 1996 |
 | Papouasie-Nouvelle-Guinée | 11 juillet | 2002 A | 10 août | 2002 |
 | Paraguay | 23 juillet | 2002 A | 22 août | 2002 |
-| Pays-Bas<sup>*</sup> | 11 novembre | 1111 | 11 novembre | 1111 |
-| Aruba<sup>*</sup> | 12 décembre | 2005 | 12 décembre | 2005 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba)<sup>*</sup> | 10 octobre | 2010 | 10 octobre | 2010 |
+| Pays-Bas* | 11 novembre | 1111 | 11 novembre | 1111 |
+| Aruba* | 12 décembre | 2005 | 12 décembre | 2005 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)* | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pérou | 7 juin | 1989 | 6 août | 1989 |
 | Philippines | 17 décembre | 2003 | 16 janvier | 2004 |
 | Pologne | 12 août | 2004 | 11 septembre | 2004 |
@@ -251,14 +247,13 @@ septembre 2020
 | République dominicaine | 21 juin | 2016 A | 21 juillet | 2016 |
 | République tchèque | 25 mars | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 3 septembre | 1998 | 3 octobre | 1998 |
-| Royaume-Uni<sup>*</sup> | 15 novembre | 1990 | 15 décembre | 1990 |
+| Royaume-Uni* | 15 novembre | 1990 | 15 décembre | 1990 |
 | Île de Man | 14 février | 1997 | 14 février | 1997 |
 | Russie | 31 mars | 1989 | 6 août | 1989 |
 | Rwanda | 16 mai | 2002 | 15 juin | 2002 |
-| Sainte-Lucie | 11 juin | 1990 A | 11 juillet | 1990 |
 | Saint-Kitts-et-Nevis | 3 septembre | 2008 A | 10 octobre | 2008 |
-| Saint-Marin | 20 janvier | 2015 A | 20 février | 2015 |
 | Saint-Vincent-et-les Grenadines | 29 novembre | 1991 | 29 décembre | 1991 |
+| Sainte-Lucie | 11 juin | 1990 A | 11 juillet | 1990 |
 | Samoa | 9 juillet | 1998 A | 8 août | 1998 |
 | Sao Tomé-et-Principe | 8 mai | 2006 A | 7 juin | 2006 |
 | Sénégal | 24 mars | 2003 | 24 mars | 2003 |
@@ -274,7 +269,7 @@ septembre 2020
 | Suisse | 9 octobre | 1990 | 8 novembre | 1990 |
 | Suriname | 27 mars | 2003 A | 26 avril | 2003 |
 | Syrie | 18 juillet | 2002 A | 17 août | 2002 |
-| Tadjikistan | 29 février | 1996 A | 30 juin | 1996 |
+| Tadjikistan | 29 février | 1996 A | 30 mars | 1996 |
 | Tanzanie | 9 mars | 2004 | 8 avril | 2004 |
 | Tchad | 12 juillet | 2017 A | 11 août | 2017 |
 | Thaïlande | 14 mai | 1996 A | 13 juin | 1996 |
@@ -289,7 +284,7 @@ septembre 2020
 | Vanuatu | 9 novembre | 2005 A | 9 décembre | 2005 |
 | Vietnam | 25 août | 1999 A | 24 septembre | 1999 |
 | Yémen | 5 janvier | 2007 A | 4 février | 2007 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1990 1934
 [^2]: RS 0.748.710.3

@@ -4,20 +4,22 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protokoll vom 24. Februar 1988 zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des am 23. September 1971 in Montreal beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20200901/de/xml/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20200901-de-xml-2.xml"
+version: "2024-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20240812/de/xml/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20240812-de-xml-3.xml"
 format: "akn"
 ---
 
 0.748.710.31
 
-[^1]as Übersetzung
+AS **1990** 1935; BBl **1989** III 425
+
+Übersetzung
 
 Protokoll<br>zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf <br>Flughäfen, die der internationalen Zivilluftfahrt dienen,<br>in Ergänzung des am 23. September 1971 in Montreal beschlossenen <br>Übereinkommens zur Bekämpfung widerrechtlicher Handlungen <br>gegen die Sicherheit der Zivilluftfahrt
 
-Abgeschlossen in Montreal am 24. Februar 1988 <br>Von der Bundesversammlung genehmigt am 18. Juni 1990[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1990 <br>In Kraft getreten für die Schweiz am 8. November 1990
+Abgeschlossen in Montreal am 24. Februar 1988 <br>Von der Bundesversammlung genehmigt am 18. Juni 1990[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1990 <br>In Kraft getreten für die Schweiz am 8. November 1990
 
-(Stand am 1. September 2020)
+(Stand am 12. August 2024)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -25,7 +27,7 @@ in der Erwägung, dass widerrechtliche gewalttätige Handlungen, welche die Sich
 
 in der Erwägung, dass solche Handlungen der Völkergemeinschaft Anlass zu ernster Besorgnis geben und dass es zur Abschreckung von solchen Handlungen dringend notwendig ist, geeignete Massnahmen zur Bestrafung der Täter vorzusehen,
 
-in der Erwägung, dass es notwendig ist, in Ergänzung des am 23. September 1971[^3] in Montreal beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt Bestimmungen anzunehmen, um solchen widerrechtlichen gewalttätigen Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, entgegenzutreten –
+in der Erwägung, dass es notwendig ist, in Ergänzung des am 23. September 1971[^2] in Montreal beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt Bestimmungen anzunehmen, um solchen widerrechtlichen gewalttätigen Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, entgegenzutreten –
 
 haben folgendes vereinbart:
 
@@ -35,7 +37,7 @@ Dieses Protokoll ergänzt das am 23. September 1971 in Montreal beschlossene Üb
 
 ###### Art. II und III
 
-...[^4]
+…[^3]
 
 ###### Art. IV
 
@@ -53,7 +55,7 @@ Dieses Protokoll liegt am 24. Februar 1988 in Montreal für die Teilnehmerstaate
 
 <sup>(1)</sup> Sobald zehn Unterzeichnerstaaten ihre Ratifikationsurkunden zu diesem Protokoll hinterlegt haben, tritt es zwischen diesen Staaten am dreissigsten Tag nach Hinterlegung der zehnten Ratifikationsurkunde in Kraft. Für jeden Staat, der seine Ratifikationsurkunde später hinterlegt, tritt es am dreissigsten Tag nach Hinterlegung seiner Ratifikationsurkunde in Kraft.
 
-<sup>(2)</sup> Die Depositare lassen dieses Protokoll sogleich nach seinem Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen[^5] und gemäss Artikel 83 des Abkommens über die Internationale Zivilluftfahrt (Chicago, 1944)[^6] registrieren.
+<sup>(2)</sup> Die Depositare lassen dieses Protokoll sogleich nach seinem Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen[^4] und gemäss Artikel 83 des Abkommens über die Internationale Zivilluftfahrt (Chicago, 1944)[^5] registrieren.
 
 ###### Art. VII
 
@@ -88,7 +90,7 @@ Geschehen zu Montreal am 24. Februar 1988 in vier Urschriften, jede in vier verb
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. September 2020
+Geltungsbereich am 12. August 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -124,7 +126,6 @@ Geltungsbereich am 1. September 2020
 | China* | 5. März | 1999 | 4. April | 1999 |
 | Hongkong | 18. Juni | 1997 | 1. Juli | 1997 |
 | Macau | 19. September | 2002 | 19. September | 2002 |
-| Cook-Inseln | 14. April | 2005 B | 14. Mai | 2005 |
 | Costa Rica | 22. April | 2003 | 22. Mai | 2003 |
 | Côte d’Ivoire | 13. April | 2012 | 13. Mai | 2012 |
 | Dänemark | 23. November | 1989 | 23. Dezember | 1989 |
@@ -197,22 +198,23 @@ Geltungsbereich am 1. September 2020
 | Mauritius | 17. August | 1989 | 16. September | 1989 |
 | Mexiko | 11. Oktober | 1990 | 10. November | 1990 |
 | Mikronesien | 19. März | 2003 B | 18. April | 2003 |
-| Moldau | 20. Juni | 1997 B | 20. Juli | 1997 |
+| Moldau | 20. Juni | 1997 B | 27. Juli | 1997 |
 | Monaco | 22. Dezember | 1993 B | 21. Januar | 1994 |
 | Mongolei | 22. September | 1999 B | 22. Oktober | 1999 |
 | Montenegro | 9. Januar | 2007 N | 3. Juni | 2006 |
 | Mosambik | 16. Januar | 2003 B | 15. Februar | 2003 |
-| Myanmar | 20. Mai | 1996 B | 21. Juni | 1996 |
+| Myanmar | 22. Mai | 1996 B | 21. Juni | 1996 |
 | Namibia | 4. November | 2005 B | 4. Dezember | 2005 |
 | Nauru | 19. August | 2005 B | 18. September | 2005 |
 | Neuseeland | 2. August | 1999 | 1. September | 1999 |
+| Cook-Inseln | 14. April | 2005 B | 14. Mai | 2005 |
+| Niue | 30. September | 2009 B | 30. Oktober | 2009 |
 | Nicaragua | 23. April | 2002 B | 23. Mai | 2002 |
 | Niederlande* | 11. Juli | 1995 | 10. August | 1995 |
 | Aruba* | 12. Dezember | 2005 | 12. Dezember | 2005 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba)* | <br>10. Oktober | <br>2010 | <br>10. Oktober | <br>2010 |
 | Niger | 23. Dezember | 2008 | 22. Januar | 2009 |
 | Nigeria | 25. März | 2003 B | 24. April | 2003 |
-| Niue | 30. September | 2009 B | 30. Oktober | 2009 |
 | Nordmazedonien | 4. Januar | 1995 N | 17. September | 1991 |
 | Norwegen | 29. Mai | 1990 | 28. Juni | 1990 |
 | Oman | 27. November | 1992 B | 27. Dezember | 1992 |
@@ -231,7 +233,6 @@ Geltungsbereich am 1. September 2020
 | Russland | 31. März | 1989 | 6. August | 1989 |
 | São Tomé und Príncipe | 8. Mai | 2006 B | 7. Juni | 2006 |
 | Samoa | 9. Juli | 1998 B | 8. August | 1998 |
-| San Marino | 20. Januar | 2015 B | 20. Februar | 2015 |
 | Saudi-Arabien | 21. Februar | 1989 | 6. August | 1989 |
 | Schweden | 26. Juli | 1990 | 25. August | 1990 |
 | Schweiz | 9. Oktober | 1990 | 8. November | 1990 |
@@ -251,7 +252,7 @@ Geltungsbereich am 1. September 2020
 | Sudan | 15. Mai | 2000 | 14. Juni | 2000 |
 | Suriname | 27. März | 2003 B | 26. April | 2003 |
 | Syrien | 18. Juli | 2002 B | 17. August | 2002 |
-| Tadschikistan | 29. Februar | 1996 B | 30. Juni | 1996 |
+| Tadschikistan | 29. Februar | 1996 B | 30. März | 1996 |
 | Tansania | 9. März | 2004 | 8. April | 2004 |
 | Thailand | 14. Mai | 1996 B | 13. Juni | 1996 |
 | Togo | 9. Februar | 1990 | 11. März | 1990 |
@@ -275,11 +276,10 @@ Geltungsbereich am 1. September 2020
 | Vietnam | 25. August | 1999 B | 24. September | 1999 |
 | Zentralafrikanische Republik | 1. Juli | 1991 B | 31. Juli | 1991 |
 | Zypern | 23. April | 2002 B | 23. Mai | 2002 |
-| * Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int/ > Français > Au sujet de l'OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-[^1]: AS 1990 1935; BBl 1989 III 425
-[^2]: AS 1990 1934
-[^3]: SR 0.748.710.3
-[^4]: Die Änderungen können unter AS 1990 1935 konsultiert werden.
-[^5]: SR 0.120
-[^6]: SR 0.748.0
+[^1]: AS 1990 1934
+[^2]: SR 0.748.710.3
+[^3]: Die Änderungen können unter AS 1990 1935 konsultiert werden.
+[^4]: SR 0.120
+[^5]: SR 0.748.0
