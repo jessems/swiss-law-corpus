@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/240597/de"
+version: "2024-08-12"
+source: "https://www.lexfind.ch/tolv/245219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Abschlussverordnung FMS
 
 Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt
 (Abschlussverordnung FMS)
-Vom 5. April 2005 (Stand 14. August 2023)
+Vom 5. April 2005 (Stand 12. August 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -347,15 +347,17 @@ Dispensationen haben keinen Einfluss auf das Bestehen.
 § 21
 1
 
-Das Fachmaturitätszeugnis erhält, wer kumulativ
-a)
-die Bedingungen zur Erteilung des Fachmittelschulausweises erfüllt
-b)
-die gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom
-12. Juni 2003 zusätzlichen praktischen Leistungen bzw. die ergänzte Allgemeinbildung
-erfolgreich nachgewiesen und
+Bestehen der Fachmaturität *
+
+Das Fachmaturitätszeugnis wird erteilt, wenn: *
+a) *
+die Bedingungen zur Erteilung des Fachmittelschulausweises erfüllt sind,
+b) *
+die gemäss Art. 24 des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 für das gewählte Berufsfeld zusätzliche Leistungen
+mindestens mit genügend bewertet wurden und
 c) *
-im schriftlichen/praktischen Teil sowie in der Präsentation der Fachmaturitätsarbeit jeweils mindestens die Bewertung genügend erhalten hat.
+der schriftliche/praktische Teil sowie die Präsentation der Fachmaturitätsarbeit jeweils
+mindestens mit genügend bewertet wurden.
 
 § 22
 
@@ -839,6 +841,56 @@ KB 29.05.2021
 
 25.05.2021
 
+12.08.2024
+
+§ 21
+
+Titel geändert
+
+KB 29.05.2021
+
+25.05.2021
+
+12.08.2024
+
+§ 21 Abs. 1
+
+geändert
+
+KB 29.05.2021
+
+25.05.2021
+
+12.08.2024
+
+§ 21 Abs. 1, lit. a)
+
+geändert
+
+KB 29.05.2021
+
+25.05.2021
+
+12.08.2024
+
+§ 21 Abs. 1, lit. b)
+
+geändert
+
+KB 29.05.2021
+
+25.05.2021
+
+12.08.2024
+
+§ 21 Abs. 1, lit. c)
+
+geändert
+
+KB 29.05.2021
+
+25.05.2021
+
 16.08.2021
 
 § 22
@@ -987,6 +1039,21 @@ eingefügt
 
 KB 29.05.2021
 
+9
+
+413.630
+
+Abschlussverordnung FMS
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
 25.05.2021
 
 14.08.2023
@@ -997,7 +1064,27 @@ aufgehoben
 
 KB 29.05.2021
 
-9
+25.05.2021
+
+14.08.2023
+
+Anhang 413.630
+
+eingefügt
+
+KB 29.05.2021
+
+25.05.2021
+
+14.08.2023
+
+Anhang 413.630
+
+eingefügt
+
+KB 29.05.2021
+
+10
 
 413.630
 
@@ -1254,6 +1341,46 @@ geändert
 
 KB 29.05.2021
 
+§ 21
+
+25.05.2021
+
+12.08.2024
+
+Titel geändert
+
+KB 29.05.2021
+
+§ 21 Abs. 1
+
+25.05.2021
+
+12.08.2024
+
+geändert
+
+KB 29.05.2021
+
+§ 21 Abs. 1, lit. a)
+
+25.05.2021
+
+12.08.2024
+
+geändert
+
+KB 29.05.2021
+
+§ 21 Abs. 1, lit. b)
+
+25.05.2021
+
+12.08.2024
+
+geändert
+
+KB 29.05.2021
+
 § 21 Abs. 1, lit. c)
 
 03.03.2015
@@ -1263,6 +1390,16 @@ KB 29.05.2021
 geändert
 
 KB 07.03.2015
+
+§ 21 Abs. 1, lit. c)
+
+25.05.2021
+
+12.08.2024
+
+geändert
+
+KB 29.05.2021
 
 § 22
 
@@ -1434,6 +1571,21 @@ eingefügt
 
 KB 29.05.2021
 
+11
+
+413.630
+
+Abschlussverordnung FMS
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Anhang 413.630
 
 25.05.2021
@@ -1444,7 +1596,27 @@ aufgehoben
 
 KB 29.05.2021
 
-10
+Anhang 413.630
+
+25.05.2021
+
+14.08.2023
+
+eingefügt
+
+KB 29.05.2021
+
+Anhang 413.630
+
+25.05.2021
+
+14.08.2023
+
+eingefügt
+
+KB 29.05.2021
+
+12
 
 Anhang 413.630
 
