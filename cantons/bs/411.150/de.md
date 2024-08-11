@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.150"
 title: "Verordnung betreffend die Tätigkeit der Schulräte der Volksschulen"
 lang: "de"
-version: "2019-12-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.150/versions/4740/show_as_json"
+version: "2024-08-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.150/versions/6324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4712"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Tätigkeit der Schulräte der Volksschulen
 
-Vom 23. Dezember 2008 (Stand 26. Dezember 2019)
+Vom 23. Dezember 2008 (Stand 12. August 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -57,9 +57,9 @@ beschliesst:
 
 <sup>1</sup> Betroffene Personen und Organisationen können bei die Schule betreffenden Konflikten die Präsidentin oder den Präsidenten um Vermittlung ersuchen. \*
 
-<sup>2</sup> Um Vermittlung ersuchen können
+<sup>2</sup> Um Vermittlung ersuchen können: \*
 
-- a) \* schulinterne und schulexterne Personen wie Schülerinnen und Schüler, Lehr- und Fachpersonen, Mitglieder der Schulleitung, Erziehungsberechtigte, Anwohnerinnen und Anwohner;
+- a) \* schulinterne und schulexterne Personen wie Schülerinnen und Schüler, Lehr- und Fachpersonen, Mitglieder der Schulleitung, die Tagesstrukturleitung, Erziehungsberechtigte, Anwohnende;
 - b) \* Organisationen, welche die betroffenen Personen oder deren Interessen vertreten, wie der Schülerinnen- und Schülerrat, die Schulkonferenz, der Elternrat oder der Quartierverein.
 
 <sup>3</sup> Um eine Vermittlung kann ersucht werden, wenn die betroffenen Personen oder Organisationen zuvor erfolglos direkt eine Lösung gesucht haben.
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### § 15 Berichterstattung
 
-<sup>1</sup> Die Vertretungen der Elternschaft, der Lehr- und Fachpersonen, der Schulleitung und der Schülerschaft informieren ihre eigene Gruppierung. Der Schulrat beschliesst über die Art und Weise der Information. \*
+<sup>1</sup> Die Vertretungen der Elternschaft, der Lehr- und Fachpersonen, der Schulleitung, der Tagesstruktur und der Schülerschaft informieren ihre eigene Gruppierung. Der Schulrat beschliesst über die Art und Weise der Information. \*
 
 <sup>2</sup> Die Information ist nicht zulässig, wenn ihr ein Gesetz oder überwiegende öffentliche oder private Interessen entgegenstehen. Insbesondere die Vermittlung gemäss § 3 Abs. 1 ist vertraulich zu behandeln.
 
@@ -149,13 +149,13 @@ beschliesst:
 
 ###### § 16 Zusammensetzung
 
-<sup>1</sup> Der Schulrat besteht gemäss § 79b Schulgesetz grundsätzlich aus sieben Personen:
+<sup>1</sup> Der Schulrat besteht gemäss § 79b Schulgesetz grundsätzlich aus acht Personen: \*
 
-- a) die Präsidentin bzw. der Präsident
-- b) vier schulexterne Mitglieder mit zwei Vertretungen der Erziehungsberechtigten und zwei Vertretungen der Gesellschaft
-- c) \* zwei schulinterne Mitglieder mit einer Vertretung der Schulleitung und einer Vertretung der Lehr- und Fachpersonen.
+- a) \* dem Präsidium;
+- b) \* vier schulexternen Mitgliedern mit zwei Vertretungen der Erziehungsberechtigten und zwei Vertretungen der Gesellschaft;
+- c) \* drei schulinternen Mitgliedern mit einer Vertretung der Schulleitung, einer Vertretung der Lehr- und Fachpersonen und einer Vertretung der schuleigenen Tagesstruktur.
 
-Die Präsidentin bzw. der Präsident muss eine schulexterne Person sein.
+Das Präsidium muss eine schulexterne Person sein.
 
 <sup>2</sup> In den Sekundarschulen kann der Schulrat mit zwei Vertretungen der Schülerschaft aus zwei zusätzlichen schulinternen Mitgliedern bestehen. \*
 
@@ -193,6 +193,8 @@ Die Präsidentin bzw. der Präsident muss eine schulexterne Person sein.
 
 <sup>2</sup> Die Schulkonferenz wählt die Vertretung und Ersatzvertretung der Lehr- und Fachpersonen. Gewählt ist jeweils die Kandidatin oder der Kandidat, die oder der am meisten Stimmen auf sich vereinigt (relatives Mehr). \*
 
+<sup>2<sup>bis</sup></sup> Die Tagesstrukturleitung bestimmt die Vertretung der Tagesstruktur. Sie bezieht dabei vorgängig die Mitarbeitenden der Tagesstruktur ein. \*
+
 <sup>3</sup> Die Schülerschaft einer Sekundarschule, wenn vorhanden der Schülerinnen- und Schülerrat, kann zwei Vertretungen aus ihrem Kreis wählen. \*
 
 ###### § 20 Entlassung und Nichtwiederwahl
@@ -207,7 +209,7 @@ Die Präsidentin bzw. der Präsident muss eine schulexterne Person sein.
 
 <sup>2</sup> Die Entschädigung wird gekürzt oder entfällt, wenn nicht eine angemessene Anzahl von Sitzungen besucht wurde.
 
-<sup>3</sup> Die Vertretungen der Lehr- und Fachpersonen, der Schulleitung und der Schülerschaft erhalten keine Entschädigung. \*
+<sup>3</sup> Die Vertretungen der Schulleitung, der Lehr- und Fachpersonen, der Tagesstruktur sowie der Schülerschaft erhalten keine Entschädigung. \*
 
 # V. Zusammenarbeit mit anderen Stellen
 
@@ -275,6 +277,15 @@ KB 31.12.2008
 | 17.12.2019 | 26.12.2019 | § 16 Abs. 2 | geändert | KB 21.12.2019 |
 | 17.12.2019 | 26.12.2019 | § 19 Abs. 2 | geändert | KB 21.12.2019 |
 | 17.12.2019 | 26.12.2019 | § 19 Abs. 3 | geändert | KB 21.12.2019 |
+| 18.06.2024 | 12.08.2024 | § 4 Abs. 2 | geändert | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 4 Abs. 2, lit. a) | geändert | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 15 Abs. 1 | geändert | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 16 Abs. 1 | geändert | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 16 Abs. 1, lit. a) | geändert | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 16 Abs. 1, lit. b) | geändert | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 16 Abs. 1, lit. c) | geändert | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 19 Abs. 2<sup>bis</sup> | eingefügt | KB 22.06.2024 |
+| 18.06.2024 | 12.08.2024 | § 21 Abs. 3 | geändert | KB 22.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -289,7 +300,9 @@ KB 31.12.2008
 | § 4 | 17.12.2019 | 26.12.2019 | Titel geändert | KB 21.12.2019 |
 | § 4 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
 | § 4 Abs. 1 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 4 Abs. 2 | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
 | § 4 Abs. 2, lit. a) | 07.05.2013 | 12.08.2013 | geändert | - |
+| § 4 Abs. 2, lit. a) | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
 | § 4 Abs. 2, lit. b) | 23.06.2009 | 10.08.2009 | geändert | - |
 | § 4 Abs. 2, lit. b) | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 4 Abs. 5 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
@@ -303,7 +316,12 @@ KB 31.12.2008
 | § 10 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
 | § 12 Abs. 3 | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 15 Abs. 1 | 07.05.2013 | 12.08.2013 | geändert | - |
+| § 15 Abs. 1 | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
+| § 16 Abs. 1 | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
+| § 16 Abs. 1, lit. a) | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
+| § 16 Abs. 1, lit. b) | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
 | § 16 Abs. 1, lit. c) | 07.05.2013 | 12.08.2013 | geändert | - |
+| § 16 Abs. 1, lit. c) | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
 | § 16 Abs. 2 | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 16 Abs. 2 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 16 Abs. 3 | 07.05.2013 | 12.08.2013 | geändert | - |
@@ -311,9 +329,11 @@ KB 31.12.2008
 | § 18 Abs. 1, lit. a) | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 19 Abs. 2 | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 19 Abs. 2 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 19 Abs. 2<sup>bis</sup> | 18.06.2024 | 12.08.2024 | eingefügt | KB 22.06.2024 |
 | § 19 Abs. 3 | 23.06.2009 | 10.08.2009 | geändert | - |
 | § 19 Abs. 3 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 21 Abs. 3 | 07.05.2013 | 12.08.2013 | geändert | - |
+| § 21 Abs. 3 | 18.06.2024 | 12.08.2024 | geändert | KB 22.06.2024 |
 | § 23 | 23.06.2009 | 10.08.2009 | Titel geändert | - |
 | § 23 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
 
