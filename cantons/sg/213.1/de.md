@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/3534/show_as_json"
+version: "2024-08-12"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/3535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.03.2023)
+vom 13.01.1983 (Stand 12.08.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -191,13 +191,28 @@ als Gesetz:[^3]
 
 <sup>2</sup> Der Rat kann von den Eltern einen Beitrag an die Kosten verlangen.\*
 
+###### Art. 19<sup>ter</sup>\* Schulergänzende Betreuung
+
+<sup>1</sup> Der Schulträger bietet für die Schülerinnen und Schüler in Kindergarten und Primarschule bedarfsgerecht eine schulergänzende Betreuung an, soweit nicht die politische Gemeinde diese Aufgabe erfüllt. Das Angebot umfasst wenigstens:
+
+- a) die Zeitspanne von Montag bis Freitag von 7 bis 18 Uhr;
+- b) die Schulwochen und acht Wochen der Schulferien.
+
+<sup>2</sup> Der Schulträger erstellt ein Qualitätskonzept.
+
+<sup>3</sup> Der Besuch der schulergänzenden Betreuung ist für Schülerinnen und Schüler freiwillig.
+
+<sup>4</sup> Der Schulträger kann von den Eltern einen Beitrag an die Kosten verlangen.
+
 ###### Art. 20\* Zusätzliche Angebote
 
 <sup>1</sup> Der Schulträger sorgt für:\*
 
-- a)\* den Transport von Schülerinnen und Schülern mit unzumutbarem Schulweg. Hat die politische Gemeinde oder der Schulträger einen Mittagstisch eingerichtet, besteht kein Anspruch auf einen Transport vor dem Mittag nach Hause und nach dem Mittag zur Schule zurück;
+- a)\* den Transport von Schülerinnen und Schülern mit unzumutbarem Schulweg. Kein Anspruch auf einen Transport besteht:
+  -  vor dem Mittag nach Hause und nach dem Mittag zur Schule zurück, wenn die politische Gemeinde oder der Schulträger einen Mittagstisch eingerichtet hat;
+  -  von Zuhause zum schulergänzenden Betreuungsangebot und von diesem nach Hause;
 - b) …
-- c) die Betreuung der Schülerinnen und der Schüler während Mittagstisch und Wartezeiten.
+- c)\* die Betreuung der Schülerinnen und Schüler während Mittagstisch und Wartezeiten.
 
 ###### Art. 20<sup>bis</sup>\* Freiwilliger Instrumental- und Vokalunterricht
 
@@ -1336,9 +1351,14 @@ nGS 18–9
 | Art. 19<sup>bis</sup> | eingefügt | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 19<sup>bis</sup>, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 19<sup>bis</sup>, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 19<sup>ter</sup> | eingefügt | 2023-011 | 24.01.2023 | 12.08.2024 |
 | Art. 20 | geändert | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 20, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 20, Abs. 1, a) | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 20, Abs. 1, a) | geändert | 2023-011 | 24.01.2023 | 12.08.2024 |
+| Art. 20, Abs. 1, a), 1. | eingefügt | 2023-011 | 24.01.2023 | 12.08.2024 |
+| Art. 20, Abs. 1, a), 2. | eingefügt | 2023-011 | 24.01.2023 | 12.08.2024 |
+| Art. 20, Abs. 1, c) | geändert | 2023-011 | 24.01.2023 | 12.08.2024 |
 | Art. 20<sup>bis</sup> | eingefügt | 2018-043 | 15.08.2017 | 01.08.2018 |
 | Art. 20<sup>bis</sup>, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 21 | Artikeltitel geändert | 2023-051 | 08.08.2023 | 01.01.2023 |
@@ -2269,6 +2289,11 @@ nGS 18–9
 | 04.08.2020 | 01.08.2021 | Art. 120, Abs. 2 | geändert | 2020-095 |
 | 04.08.2020 | 01.08.2021 | Art. 124, Abs. 1 | geändert | 2020-095 |
 | 03.08.2021 | 03.08.2021 | Art. 35<sup>bis</sup>, Abs. 3 | geändert | 2021-070 |
+| 24.01.2023 | 12.08.2024 | Art. 19<sup>ter</sup> | eingefügt | 2023-011 |
+| 24.01.2023 | 12.08.2024 | Art. 20, Abs. 1, a) | geändert | 2023-011 |
+| 24.01.2023 | 12.08.2024 | Art. 20, Abs. 1, a), 1. | eingefügt | 2023-011 |
+| 24.01.2023 | 12.08.2024 | Art. 20, Abs. 1, a), 2. | eingefügt | 2023-011 |
+| 24.01.2023 | 12.08.2024 | Art. 20, Abs. 1, c) | geändert | 2023-011 |
 | 24.01.2023 | 01.03.2023 | Art. 78<sup>bis</sup>, Abs. 3 | eingefügt | 2023-006 |
 | 24.01.2023 | 01.03.2023 | Art. 110<sup>bis</sup>, Abs. 2<sup>bis</sup> | eingefügt | 2023-007 |
 | 08.08.2023 | 01.01.2023 | Art. 21 | Artikeltitel geändert | 2023-051 |
