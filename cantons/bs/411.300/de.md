@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.300"
 title: "Verordnung über die Volksschulleitung"
 lang: "de"
-version: "2024-08-10"
-source: "https://www.lexfind.ch/tolv/245214/de"
+version: "2024-08-12"
+source: "https://www.lexfind.ch/tolv/245710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4709"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Volksschulleitung: Verordnung
 411.300
 
 Verordnung über die Volksschulleitung
-Vom 26. Juni 2012 (Stand 10. August 2024)
+Vom 26. Juni 2012 (Stand 12. August 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. n des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrats,
 beschliesst:
@@ -622,7 +622,7 @@ KB 20.04.2017
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 § 8 Abs. 1, lit. a)
 
@@ -723,7 +723,7 @@ KB 20.04.2017
 
 09.01.2024
 
-10.08.2024
+12.08.2024
 
 geändert
 
