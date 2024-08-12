@@ -4,14 +4,14 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe)"
 lang: "fr"
-version: "2020-09-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20200902/fr/xml/fedlex-data-admin-ch-eli-cc-2002-532-20200902-fr-xml-2.xml"
+version: "2024-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20240813/fr/xml/fedlex-data-admin-ch-eli-cc-2002-532-20240813-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.748.710.4
 
-RO **2002** 3546; FF **1993** IV 390
+<sup></sup>RO **2002** 3546; FF **1993** IV 390
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 3 avril 1995
 
 Entrée en vigueur pour la Suisse le 21 juin 1998
 
-(Etat le 2 septembre 2020)
+(État le 13 août 2024)
 
 Les États parties à la présente Convention,
 
@@ -173,7 +173,7 @@ Le dépositaire notifie sans retard à tous les signataires et États parties:
 
 <sup>2.</sup> La dénonciation prendra effet cent quatre-vingt jours après la date à laquelle la notification aura été reçue par le dépositaire.
 
-*En foi de q**uoi,*les Plénipotentiaires soussignés, dûment autorisés, ont signé la présente Convention.
+*En foi de quoi,*les Plénipotentiaires soussignés, dûment autorisés, ont signé la présente Convention.
 
 Fait à Montréal, le premier jour du mois de mars de l’an mil neuf cent quatre-vingt-onze, en un exemplaire original comprenant cinq textes faisant également foi, rédigés dans les langues française, anglaise, espagnole, russe et arabe.
 
@@ -216,9 +216,9 @@ Un agent de détection est une des substances énumérées dans le tableau ci-ap
 
 Tout explosif qui, de par sa composition naturelle, contient un des agents de détection désignés à une concentration égale ou supérieure à la concentration minimale requise, est considéré comme étant marqué.
 
-Champ d’application le 2 septembre 2020
+Champ d’application le 13 août 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan <sup>a</sup> | 1<sup>er</sup> octobre | 2003 | 30 novembre | 2003 |
 | Afrique du Sud <sup>b</sup> | 1<sup>er</sup> décembre | 1999 A | 30 janvier | 2000 |
@@ -253,7 +253,7 @@ Champ d’application le 2 septembre 2020
 | Cap-Vert <sup>a</sup> | 4 novembre | 2002 A | 3 janvier | 2003 |
 | Chili <sup>a</sup> | 2 août | 2000 | 1<sup>er</sup> octobre | 2000 |
 | Chine |  |  |  |  |
-| [tab] Hong Kong <sup>a</sup> <sup>c</sup> | 22 mars | 2001 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong <sup>a</sup> <sup>c</sup> | 22 mars | 2001 | 1<sup>er</sup> juillet | 1997 |
 | Chypre <sup>a</sup> | 20 septembre | 2002 A | 19 novembre | 2002 |
 | Colombie* <sup>a</sup> | 30 septembre | 2013 | 29 novembre | 2013 |
 | Congo (Brazzaville) <sup>a</sup> | 5 février | 2015 | 6 avril | 2015 |
@@ -273,7 +273,7 @@ Champ d’application le 2 septembre 2020
 | Estonie <sup>a</sup> | 5 mars | 1996 A | 21 juin | 1998 |
 | Eswatini <sup>a</sup> | 13 mai | 2003 A | 12 juillet | 2003 |
 | États-Unis <sup>b</sup> | 9 avril | 1997 | 21 juin | 1998 |
-| Fidji <sup>a</sup> | 11 juillet | 2008 A | 10 septembre | 2008 |
+| Fidji <sup>a</sup> | 11 juillet | 2008 A | 9 septembre | 2008 |
 | Finlande <sup>b</sup> | 5 décembre | 2001 | 3 février | 2002 |
 | France <sup>b</sup> | 21 mai | 1997 | 21 juin | 1998 |
 | Gabon <sup>a</sup> | 28 avril | 2017 | 27 juin | 2017 |
@@ -316,7 +316,7 @@ Champ d’application le 2 septembre 2020
 | Mali <sup>a</sup> | 28 septembre | 2000 | 27 novembre | 2000 |
 | Malte <sup>a</sup> | 15 novembre | 1994 A | 21 juin | 1998 |
 | Maroc <sup>a</sup> | 26 mai | 1999 A | 25 juillet | 1999 |
-| Mauritanie <sup>a</sup> | 24 mai | 2011 A | 22 juillet | 2011 |
+| Mauritanie<sup>a</sup> | 24 mai | 2011 A | 23 juillet | 2011 |
 | Mexique <sup>a</sup> | 9 avril | 1992 | 21 juin | 1998 |
 | Moldova <sup>a</sup> | 1<sup>er</sup> décembre | 1997 A | 21 juin | 1998 |
 | Monaco <sup>a</sup> | 14 mai | 1998 A | 13 juillet | 1998 |
@@ -327,9 +327,9 @@ Champ d’application le 2 septembre 2020
 | Nicaragua <sup>a</sup> | 10 janvier | 2006 | 11 mars | 2006 |
 | Niger <sup>a</sup> | 6 mars | 2009 A | 6 mai | 2009 |
 | Nigéria <sup>a</sup> | 10 mai | 2002 A | 9 juillet | 2002 |
-| Nioué <sup>a</sup> | 1<sup>er</sup> décembre | 2009 A | 30 janvier | 2010 |
 | Norvège <sup>b</sup> | 9 juillet | 1992 | 21 juin | 1998 |
 | Nouvelle-Zélande <sup>a</sup> <sup>e</sup> | 19 décembre | 2003 | 17 février | 2004 |
+| Nioué <sup>a</sup> | 1<sup>er</sup> décembre | 2009 A | 30 janvier | 2010 |
 | Oman <sup>a</sup> | 13 décembre | 2001 A | 11 février | 2002 |
 | Ouganda <sup>a</sup> | 2 juillet | 2004 A | 31 août | 2004 |
 | Ouzbékistan <sup>a</sup> | 9 juin | 1999 A | 8 août | 1999 |
@@ -339,12 +339,12 @@ Champ d’application le 2 septembre 2020
 | Pays-Bas <sup>a</sup> <sup>f</sup> | 4 mai | 1998 | 3 juillet | 1998 |
 | Aruba | 30 novembre | 2005 | 30 novembre | 2005 |
 | Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
-| Pérou* | 7 février | 1996 | 21 juin | 1998 |
+| Pérou* <sup>a</sup> | 7 février | 1996 | 21 juin | 1998 |
 | Philippines <sup>a</sup> | 17 décembre | 2003 | 15 février | 2004 |
 | Pologne <sup>b</sup> | 26 septembre | 2006 A | 25 novembre | 2006 |
 | Portugal <sup>a</sup> | 9 octobre | 2002 A | 8 décembre | 2002 |
 | Qatar <sup>a</sup> | 9 novembre | 1998 A | 8 janvier | 1999 |
-| République dominicaine <sup>a</sup> | 9 mai | 2011 A | 7 juillet | 2011 |
+| République dominicaine <sup>a</sup> | 9 mai | 2011 A | 8 juillet | 2011 |
 | République tchèque <sup>b</sup> | 25 mars | 1993 S | 21 juin | 1998 |
 | Roumanie <sup>a</sup> | 21 septembre | 1998 A | 20 novembre | 1998 |
 | Royaume-Uni <sup>b</sup> | 28 avril | 1997 | 21 juin | 1998 |
@@ -386,8 +386,8 @@ Champ d’application le 2 septembre 2020
 | Uruguay <sup>a</sup> | 14 juin | 2001 A | 13 août | 2001 |
 | Vanuatu <sup>a</sup> | 25 janvier | 2006 A | 26 mars | 2006 |
 | Yémen* <sup>a</sup> | 4 juillet | 2007 A | 2 septembre | 2007 |
-| Zambie <sup>b</sup> | 31 mai | 1995 A | 21 juin | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il n’est pas un État producteur.<sup>b</sup> Cet État partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il est un État producteur.<sup>c</sup> En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001, la convention est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>d</sup> La Convention n'est pas applicable aux Îles Féroé.<sup>e</sup> La Convention n'est pas applicable aux Tokélaou.<sup>f</sup> Pour le Royaume en Europe. |  |  |  |  |
+| Zambie <sup>a</sup> | 31 mai | 1995 A | 21 juin | 1998 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il n’est pas un État producteur.<sup>b</sup> Cet État partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il est un État producteur.<sup>c</sup> En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001, la convention est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>d</sup> La Convention n’est pas applicable aux Îles Féroé.<sup>e</sup> La Convention n’est pas applicable aux Tokélaou.<sup>f</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2002 3545
 [^2]: RS 0.120
