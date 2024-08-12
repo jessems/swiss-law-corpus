@@ -4,28 +4,22 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.)"
 lang: "it"
-version: "2020-09-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20200902/it/xml/fedlex-data-admin-ch-eli-cc-2002-532-20200902-it-xml-2.xml"
+version: "2024-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20240813/it/xml/fedlex-data-admin-ch-eli-cc-2002-532-20240813-it-xml-3.xml"
 format: "akn"
 ---
 
 0.748.710.4
 
-RU **2002** 3546; FF **1993**IV 340
+<sup></sup>RU **2002** 3546; FF **1993**IV 340
 
 Traduzione
 
 Convenzione <br>sul contrassegno di esplosivi plastici ed in foglie <br>ai fini del rilevamento
 
-Conclusa a Montreal il 1° marzo 1991
+Conclusa a Montreal il 1° marzo 1991<br>Approvata dall’Assemblea federale il 14 giugno 1994[^1]<br>Ratificata dalla Svizzera con strumento depositato il 3 aprile 1995<br>Entrata in vigore per la Svizzera il 21 giugno 1998
 
-Approvata dall’Assemblea federale il 14 giugno 1994[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 3 aprile 1995
-
-Entrata in vigore per la Svizzera il 21 giugno 1998
-
-(Stato 2 settembre 2020) (Stato 2 settembre 2020)
+(Stato 13 agosto 2024)
 
 Gli Stati contraenti alla presente Convenzione,
 
@@ -216,9 +210,9 @@ Per fattore di rilevamento si intende una delle sostanze enumerate nella tabella
 
 Ogni esplosivo il quale per via della sua composizione naturale, contiene uno dei fattori di rilevamento designati, in concentrazione pari o superiore alla concentrazione minima richiesta, è considerato come essendo contrassegnato.
 
-Campo d’applicazione il 2 settembre 2020
+Campo d’applicazione il 13 agosto 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan <sup>a</sup> | 1° ottobre | 2003 | 30 novembre | 2003 |
 | Albania <sup>a</sup> | 20 ottobre | 2004 A | 19 dicembre | 2004 |
@@ -262,7 +256,6 @@ Campo d’applicazione il 2 settembre 2020
 | Croazia <sup>a</sup> | 24 febbraio | 2005 A | 25 aprile | 2005 |
 | Cuba<sup>* a</sup> | 30 novembre | 2001 A | 29 gennaio | 2002 |
 | Danimarca <sup>a</sup> <sup>d</sup> | 5 ottobre | 1998 | 4 dicembre | 1998 |
-| Dominicana, Repubblica <sup>a</sup> | 9 maggio | 2011 A | 7 luglio | 2011 |
 | Ecuador <sup>a</sup> | 15 dicembre | 1995 | 21 giugno | 1998 |
 | Egitto <sup>a</sup> | 19 luglio | 1993 | 21 giugno | 1998 |
 | El Salvador <sup>a</sup> | 18 febbraio | 2000 A | 18 aprile | 2000 |
@@ -270,7 +263,7 @@ Campo d’applicazione il 2 settembre 2020
 | Eritrea <sup>a</sup> | 1° dicembre | 1994 A | 21 giugno | 1998 |
 | Estonia <sup>a</sup> | 5 marzo | 1996 A | 21 giugno | 1998 |
 | Eswatini <sup>a</sup> | 13 maggio | 2003 A | 12 luglio | 2003 |
-| Figi <sup>a</sup> | 11 luglio | 2008 A | 10 settembre | 2008 |
+| Figi <sup>a</sup> | 11 luglio | 2008 A | 9 settembre | 2008 |
 | Filippine <sup>a</sup> | 17 dicembre | 2003 | 15 febbraio | 2004 |
 | Finlandia <sup>b</sup> | 5 dicembre | 2001 | 3 febbraio | 2002 |
 | Francia <sup>b</sup> | 21 maggio | 1997 | 21 giugno | 1998 |
@@ -315,7 +308,7 @@ Campo d’applicazione il 2 settembre 2020
 | Mali <sup>a</sup> | 28 settembre | 2000 | 27 novembre | 2000 |
 | Malta <sup>a</sup> | 15 novembre | 1994 A | 21 giugno | 1998 |
 | Marocco <sup>a</sup> | 26 maggio | 1999 A | 25 luglio | 1999 |
-| Mauritania <sup>a</sup> | 24 maggio | 2011 A | 22 luglio | 2011 |
+| Mauritania <sup>a</sup> | 24 maggio | 2011 A | 23 luglio | 2011 |
 | Messico <sup>a</sup> | 9 aprile | 1992 | 21 giugno | 1998 |
 | Moldova <sup>a</sup> | 1° dicembre | 1997 A | 21 giugno | 1998 |
 | Monaco <sup>a</sup> | 14 maggio | 1998 A | 13 luglio | 1998 |
@@ -326,15 +319,15 @@ Campo d’applicazione il 2 settembre 2020
 | Nicaragua <sup>a</sup> | 10 gennaio | 2006 | 11 marzo | 2006 |
 | Niger <sup>a</sup> | 6 marzo | 2009 A | 6 maggio | 2009 |
 | Nigeria <sup>a</sup> | 10 maggio | 2002 A | 9 luglio | 2002 |
-| Niue <sup>a</sup> | 1° dicembre | 2009 A | 30 gennaio | 2010 |
 | Norvegia <sup>b</sup> | 9 luglio | 1992 | 21 giugno | 1998 |
 | Nuova Zelanda <sup>a</sup> <sup>e</sup> | 19 dicembre | 2003 | 17 febbraio | 2004 |
+| Niue <sup>a</sup> | 1° dicembre | 2009 A | 30 gennaio | 2010 |
 | Oman <sup>a</sup> | 13 dicembre | 2001 A | 11 febbraio | 2002 |
 | Paesi Bassi <sup>a</sup> <sup>f</sup> | 4 maggio | 1998 | 3 luglio | 1998 |
 | Aruba | 30 novembre | 2005 | 30 novembre | 2005 |
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Palau <sup>a</sup> | 30 novembre | 2001 A | 29 gennaio | 2002 |
-| Panama <sup>a</sup> | 21 aprile | 1996 A | 21 giugno | 1998 |
+| Panama <sup>a</sup> | 12 aprile | 1996 A | 21 giugno | 1998 |
 | Paraguay <sup>a</sup> | 15 ottobre | 2004 A | 14 dicembre | 2004 |
 | Perù<sup>*</sup> <sup>a</sup> | 7 febbraio | 1996 | 21 giugno | 1998 |
 | Polonia <sup>b</sup> | 26 settembre | 2006 A | 25 novembre | 2006 |
@@ -348,6 +341,7 @@ Campo d’applicazione il 2 settembre 2020
 | Isole Vergini britanniche | 27 novembre | 2000 | 26 gennaio | 2001 |
 | Jersey | 31 agosto | 1999 | 30 ottobre | 1999 |
 | Montserrat | 31 agosto | 1999 | 30 ottobre | 1999 |
+| Repubblica Dominicana <sup>a</sup> | 9 maggio | 2011 A | 8 luglio | 2011 |
 | Romania <sup>a</sup> | 21 settembre | 1998 A | 20 novembre | 1998 |
 | Russia <sup>b</sup> | 19 settembre | 2007 | 18 novembre | 2007 |
 | Saint Kitts e Nevis <sup>a</sup> | 9 maggio | 2002 A | 8 luglio | 2002 |
@@ -387,7 +381,7 @@ Campo d’applicazione il 2 settembre 2020
 | Vanuatu <sup>a</sup> | 25 gennaio | 2006 A | 26 marzo | 2006 |
 | Yemen<sup>*</sup> <sup>a</sup> | 4 luglio | 2007 A | 2 settembre | 2007 |
 | Zambia <sup>a</sup> | 31 maggio | 1995 A | 21 giugno | 1998 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Conformemente al par. 2 dell’art. XIII della Conv. , questo Stato Parte dichiara di non essere uno Stato produttore.<sup>b</sup> Conformemente al par. 2 dell’art. XIII della Conv. questo Stato Parte dichiara di essere uno Stato produttore.<sup>c</sup> In base di una dichiarazione della Repubblica popolare cinese del 22 mar. 2001, la <br>convenzione è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.<sup>d</sup> La Conv. non vale per le Isole Faeröer.<sup>e</sup> La Conv. non vale per Tokelau.<sup>f</sup> Per il Regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l'OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> Conformemente al par. 2 dell’art. XIII della Conv. , questo Stato Parte dichiara di non essere uno Stato produttore.<sup>b</sup> Conformemente al par. 2 dell’art. XIII della Conv. questo Stato Parte dichiara di essere uno Stato produttore.<sup>c</sup> In base di una dichiarazione della Repubblica popolare cinese del 22 mar. 2001, la <br>convenzione è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.<sup>d</sup> La Conv. non vale per le Isole Faeröer.<sup>e</sup> La Conv. non vale per Tokelau.<sup>f</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2002 3545
 [^2]: RS 0.120

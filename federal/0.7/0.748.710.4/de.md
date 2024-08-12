@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "2020-09-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20200902/de/xml/fedlex-data-admin-ch-eli-cc-2002-532-20200902-de-xml-2.xml"
+version: "2024-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20240813/de/xml/fedlex-data-admin-ch-eli-cc-2002-532-20240813-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **2002** 3546; BBl **1993** IV 372
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Übereinkommen <br>über die Markierung von Plastiksprengstoffen <br>zum Zweck des Aufspürens
 
 Abgeschlossen in Montreal am 1. März 1991 <br>Von der Bundesversammlung genehmigt am 14. Juni 1994[^2] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995 <br>In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 2. September 2020)
+(Stand am 13. August 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -211,7 +211,7 @@ Ein Markierungsstoff ist jeder der in der folgenden Tabelle aufgeführten Stoffe
 
 Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufgeführten Markierungsstoffe in der erforderlichen Mindestkonzentration oder darüber enthält, gilt als markiert.
 
-Geltungsbereich am 2. September 2020
+Geltungsbereich am 13. August 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -247,14 +247,14 @@ Geltungsbereich am 2. September 2020
 | Côte d’Ivoire <sup>a</sup> | 13. Oktober | 2015 | 12. Dezember | 2015 |
 | Dänemark <sup>a</sup> <sup>d</sup> | 5. Oktober | 1998 | 4. Dezember | 1998 |
 | Deutschland <sup>b</sup> | 17. Dezember | 1998 | 15. Februar | 1999 |
-| Dominikanische Republik <sup>a</sup> | 9. Mai | 2011 B | 7. Juli | 2011 |
+| Dominikanische Republik <sup>a</sup> | 9. Mai | 2011 B | 8. Juli | 2011 |
 | Dschibuti <sup>a</sup> | 11. Juni | 2004 B | 10. August | 2004 |
 | Ecuador <sup>a</sup> | 15. Dezember | 1995 | 21. Juni | 1998 |
 | El Salvador <sup>a</sup> | 18. Februar | 2000 B | 18. April | 2000 |
 | Eritrea <sup>a</sup> | 1. Dezember | 1994 B | 21. Juni | 1998 |
 | Estland <sup>a</sup> | 5. März | 1996 B | 21. Juni | 1998 |
 | Eswatini <sup>a</sup> | 13. Mai | 2003 B | 12. Juli | 2003 |
-| Fidschi <sup>a</sup> | 11. Juli | 2008 B | 10. September | 2008 |
+| Fidschi <sup>a</sup> | 11. Juli | 2008 B | 9. September | 2008 |
 | Finnland <sup>b</sup> | 5. Dezember | 2001 | 3. Februar | 2002 |
 | Frankreich <sup>b</sup> | 21. Mai | 1997 | 21. Juni | 1998 |
 | Gabun <sup>a</sup> | 28. April | 2017 | 27. Juni | 2017 |
@@ -305,7 +305,7 @@ Geltungsbereich am 2. September 2020
 | Malta <sup>a</sup> | 15. November | 1994 B | 21. Juni | 1998 |
 | Marokko <sup>a</sup> | 26. Mai | 1999 B | 25. Juli | 1999 |
 | Marshallinseln <sup>a</sup> | 6. Februar | 2003 B | 7. April | 2003 |
-| Mauretanien <sup>a</sup> | 24. Mai | 2011 B | 22. Juli | 2011 |
+| Mauretanien <sup>a</sup> | 24. Mai | 2011 B | 23. Juli | 2011 |
 | Mexiko <sup>a</sup> | 9. April | 1992 | 21. Juni | 1998 |
 | Moldau <sup>a</sup> | 1. Dezember | 1997 B | 21. Juni | 1998 |
 | Monaco <sup>a</sup> | 14. Mai | 1998 B | 13. Juli | 1998 |
@@ -314,13 +314,13 @@ Geltungsbereich am 2. September 2020
 | Myanmar* <sup>a</sup> | 1. September | 2004 B | 31. Oktober | 2004 |
 | Nauru <sup>a</sup> | 3. April | 2006 B | 2. Juni | 2006 |
 | Neuseeland <sup>a</sup> <sup>e</sup> | 19. Dezember | 2003 | 17. Februar | 2004 |
+| Niue <sup>a</sup> | 1. Dezember | 2009 B | 30. Januar | 2010 |
 | Nicaragua <sup>a</sup> | 10. Januar | 2006 | 11. März | 2006 |
 | Niederlande <sup>a</sup> <sup>f</sup> | 4. Mai | 1998 | 3. Juli | 1998 |
 | Aruba | 30. November | 2005 | 30. November | 2005 |
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Niger <sup>a</sup> | 6. März | 2009 B | 6. Mai | 2009 |
 | Nigeria <sup>a</sup> | 10. Mai | 2002 B | 9. Juli | 2002 |
-| Niue <sup>a</sup> | 1. Dezember | 2009 B | 30. Januar | 2010 |
 | Nordmazedonien <sup>a</sup> | 21. September | 1998 B | 20. November | 1998 |
 | Norwegen <sup>b</sup> | 9. Juli | 1992 | 21. Juni | 1998 |
 | Oman <sup>a</sup> | 13. Dezember | 2001 B | 11. Februar | 2002 |
@@ -328,7 +328,7 @@ Geltungsbereich am 2. September 2020
 | Palau <sup>a</sup> | 30. November | 2001 B | 29. Januar | 2002 |
 | Panama <sup>a</sup> | 12. April | 1996 B | 21. Juni | 1998 |
 | Paraguay <sup>a</sup> | 15. Oktober | 2004 B | 14. Dezember | 2004 |
-| Peru* <sup>a</sup> | 7. Februar | 1996 | 21. Juni | 1998 |
+| Peru* <sup>a</sup> | 7. Februar | 1996 B | 21. Juni | 1998 |
 | Philippinen <sup>a</sup> | 17. Dezember | 2003 | 15. Februar | 2004 |
 | Polen <sup>b</sup> | 26. September | 2006 B | 25. November | 2006 |
 | Portugal <sup>a</sup> | 9. Oktober | 2002 B | 8. Dezember | 2002 |
@@ -382,7 +382,7 @@ Geltungsbereich am 2. September 2020
 | Kaimaninseln | 31. August | 1999 | 30. Oktober | 1999 |
 | Montserrat | 31. August | 1999 | 30. Oktober | 1999 |
 | Zypern <sup>a</sup> | 20. September | 2002 B | 19. November | 2002 |
-| * Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein Herstellerstaat ist.<sup>b</sup> Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein Herstellerstaat ist.<sup>c</sup> Aufgrund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das Übereink. seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.<sup>d</sup> Das Übereink. gilt nicht für die Färöer.<sup>e</sup> Das Übereink. gilt nicht für Tokelau.<sup>f</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein Herstellerstaat ist.<sup>b</sup> Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein Herstellerstaat ist.<sup>c</sup> Aufgrund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das Übereink. seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.<sup>d</sup> Das Übereink. gilt nicht für die Färöer.<sup>e</sup> Das Übereink. gilt nicht für Tokelau.<sup>f</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Gemeinsame Übersetzung der Schweiz, der Bundesrepublik Deutschland und Österreichs.
 [^2]: AS 2002 3545
