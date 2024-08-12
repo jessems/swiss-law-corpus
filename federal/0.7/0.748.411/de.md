@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2023-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20230621/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20230621-de-xml-2.xml"
+version: "2024-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20240813/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20240813-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 21. Juni 2023)
+(Stand am 13. August 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -465,7 +465,7 @@ Geschehen zu Montreal am 28. Mai 1999 in arabischer, chinesischer, englischer, f
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. Juni 2023
+Geltungsbereich am 13. August 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -493,7 +493,6 @@ Geltungsbereich am 21. Juni 2023
 | Chile<sup>*</sup> | 19. März | 2009 | 18. Mai | 2009 |
 | China <sup>a</sup> | 1. Juni | 2005 | 31. Juli | 2005 |
 | Macau | 1. Juni | 2005 | 31. Juli | 2005 |
-| Cook-Inseln | 22. Mai | 2007 B | 21. Juli | 2007 |
 | Costa Rica | 9. Juni | 2011 | 8. August | 2011 |
 | Côte d’Ivoire | 4. Februar | 2015 | 5. April | 2015 |
 | Dänemark <sup>b</sup> | 29. April | 2004 | 28. Juni | 2004 |
@@ -557,6 +556,7 @@ Geltungsbereich am 21. Juni 2023
 | Namibia | 27. September | 2001 | 4. November | 2003 |
 | Nepal* | 16. Oktober | 2018 B | 15. Dezember | 2018 |
 | Neuseeland | 18. November | 2002 | 4. November | 2003 |
+| Cook-Inseln | 22. Mai | 2007 B | 21. Juli | 2007 |
 | Tokelau | 18. November | 2002 | 4. November | 2003 |
 | Nicaragua | 6. September | 2022 B | 5. November | 2022 |
 | Niederlande* | 29. April | 2004 | 28. Juni | 2004 |
@@ -611,7 +611,7 @@ Geltungsbereich am 21. Juni 2023
 | Vereinigtes Königreich | 29. April | 2004 | 28. Juni | 2004 |
 | Vietnam | 27. September | 2018 B | 26. November | 2018 |
 | Zypern | 20. November | 2002 B | 4. November | 2003 |
-| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.<sup>b</sup> Das Übereink. gilt nicht für die Färöer. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: https://www.icao.int/ > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.<sup>b</sup> Das Übereink. gilt nicht für die Färöer. |  |  |  |  |
 
 [^1]: AS 2005 4393
 [^2]: SR 0.748.410
