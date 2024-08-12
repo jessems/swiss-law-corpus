@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/711"
 title: "Ordinanza del 1° novembre 2023 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon)"
 short: "OCon"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-711-20240101-it-xml-6.xml"
+version: "2024-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20240813/it/xml/fedlex-data-admin-ch-eli-cc-2023-711-20240813-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla messa in commercio di concimi
 
 (Ordinanza sui concimi, OCon)
 
-del 1° novembre 2023 (Stato 1° gennaio 2024)
+del 1° novembre 2023 (Stato 13 agosto 2024)
 
 Il Consiglio federale svizzero,
 
@@ -756,7 +756,8 @@ Se il concime organico solido contiene più di una sostanza nutritiva principale
 - a. l’1 per cento di azoto (N) totale;
 - b. l’1 per cento di anidride fosforica (P<sub>2</sub>O<sub>5</sub>); o
 - c. l’1 per cento di ossido di potassio (K<sub>2</sub>O).
-- [tab] La somma dei tenori di tali sostanze nutritive deve essere almeno il 4 per cento.
+
+La somma dei tenori di tali sostanze nutritive deve essere almeno il 4 per cento.
 
 <sup>3</sup> Il tenore in massa di carbonio organico (C<sub>org</sub>) di un concime organico solido deve essere almeno il 15 per cento.
 
@@ -777,7 +778,8 @@ Se il concime organico liquido contiene più di una sostanza nutritiva principal
 - a. l’1 per cento di azoto (N) totale;
 - b. l’1 per cento di anidride fosforica (P<sub>2</sub>O<sub>5</sub>) totale; o
 - c. l’1 per cento di ossido di potassio (K<sub>2</sub>O) totale.
-- [tab] La somma dei tenori di tali sostanze nutritive deve essere almeno il 3 per cento.
+
+La somma dei tenori di tali sostanze nutritive deve essere almeno il 3 per cento.
 
 <sup>3</sup> Il tenore in massa di carbonio organico (C<sub>org</sub>) di un concime organico liquido deve essere almeno il 5 per cento.
 
@@ -820,7 +822,8 @@ Se il concime organo-minerale solido contiene più di una sostanza nutritiva pri
 - a. il 2 per cento di azoto (N) totale, di cui lo 0,5 per cento deve essere azoto organico (N<sub>org</sub>);
 - b. il 2 per cento di anidride fosforica (P<sub>2</sub>O<sub>5</sub>) totale; o
 - c. il 2 per cento di ossido di potassio (K<sub>2</sub>O) totale.
-- [tab] La somma dei tenori di tali sostanze nutritive deve essere almeno l’8 per cento.
+
+La somma dei tenori di tali sostanze nutritive deve essere almeno l’8 per cento.
 
 <sup>3</sup> Il tenore in massa di carbonio organico (C<sub>org</sub>) di un concime organo-minerale solido deve essere almeno il 7,5 per cento.
 
@@ -843,7 +846,8 @@ Se il concime organo-minerale liquido contiene più di una sostanza nutritiva pr
 - a. il 2 per cento di azoto (N) totale, di cui lo 0,5 per cento deve essere azoto organico (N<sub>org</sub>);
 - b. il 2 per cento di anidride fosforica (P<sub>2</sub>O<sub>5</sub>) totale; o
 - c. il 2 per cento di ossido di potassio (K<sub>2</sub>O) totale.
-- [tab] La somma dei tenori di tali sostanze nutritive deve essere almeno il 6 per cento.
+
+La somma dei tenori di tali sostanze nutritive deve essere almeno il 6 per cento.
 
 <sup>3</sup> Il tenore in massa di carbonio organico (C<sub>org</sub>) di un concime organo-minerale liquido deve essere almeno il 3 per cento.
 
@@ -902,9 +906,10 @@ Un concime inorganico solido a base di macroelementi deve essere in forma solida
 - e. il 9 per cento di ossido di calcio (CaO) totale;
 - f. il 10 per cento di anidride solforica (SO<sub>3</sub>) totale; o
 - g. l’1 per cento di ossido di sodio (Na<sub>2</sub>O) totale.
-- [tab] Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento.
 
-<sup>3</sup> Se il concime inorganico solido semplice a base di macroelementi contiene un solo macroelemento dichiarato [azoto (N), fosforo (P), potassio (K), calcio (Ca), magnesio (Mg), sodio (Na), zolfo (S)] e uno o più macroelementi secondari dichiarati [calcio (Ca), magnesio (Mg), sodio (Na), zolfo (S)]:
+Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento.
+
+<sup>3</sup> Se il concime inorganico solido semplice a base di macroelementi contiene un solo macroelemento principale dichiarato [azoto (N), fosforo (P), potassio (K)] e uno o più macroelementi secondari dichiarati [calcio (Ca), magnesio (Mg), sodio (Na), zolfo (S)]:
 
 - a.
   il tenore in massa di quel macroelemento principale è almeno il seguente:
@@ -917,8 +922,10 @@ Un concime inorganico solido a base di macroelementi deve essere in forma solida
   - 2. l’1,5 per cento di ossido di calcio (CaO) totale,
   - 3. l’1,5 per cento di anidride solforica (SO<sub>3</sub>) totale, o
   - 4. l’1 per cento di ossido di sodio (Na<sub>2</sub>O) totale.
-- Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento in massa.
-  - [tab] La somma dei tenori dei macroelementi principali e secondari dichiarati deve essere almeno il 18 per cento.
+
+Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento in massa.
+
+La somma dei tenori dei macroelementi principali e secondari dichiarati deve essere almeno il 18 per cento.
 
 ##### PFC 1(C)(I)(a)(ii): <br>Concime inorganico solido composto a base di macroelementi
 
@@ -936,8 +943,10 @@ Un concime inorganico solido a base di macroelementi deve essere in forma solida
 - e. l’1,5 per cento di ossido di calcio (CaO) totale;
 - f. l’1,5 per cento di anidride solforica (SO<sub>3</sub>) totale; o
 - g. l’1 per cento di ossido di sodio (Na<sub>2</sub>O) totale.
-- [tab] Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento.
-- [tab] La somma dei tenori dei macroelementi dichiarati deve essere almeno il 18 per cento.
+
+Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento.
+
+La somma dei tenori dei macroelementi dichiarati deve essere almeno il 18 per cento.
 
 ##### PFC 1(C)(I)(a)(i-ii)(A): <br>Concime inorganico solido, semplice o composto, a base di nitrato di ammonio ad elevato tenore di azoto
 
@@ -953,7 +962,8 @@ Un concime inorganico solido a base di macroelementi deve essere in forma solida
 
 - a. dopo cinque cicli termici di cui al punto 4.3 del modulo A1 della parte II dell’allegato IV del regolamento (UE) 2009/1009;
 - b. in due prove di resistenza alla detonazione di cui al punto 4.4 del modulo A1 della parte II dell’allegato IV del regolamento (UE) 2009/1009,
-- la compressione subita da uno o più cilindri di sostegno in piombo risulti inferiore al 5 per cento.
+
+la compressione subita da uno o più cilindri di sostegno in piombo risulti inferiore al 5 per cento.
 
 <sup>6</sup> Il tenore in massa di materiale combustibile espresso in carbonio (C) non deve superare:
 
@@ -984,7 +994,8 @@ Un concime inorganico liquido a base di macroelementi deve essere in forma liqui
 - e. il 6 per cento di ossido di calcio (CaO) totale;
 - f. il 5 per cento di anidride solforica (SO<sub>3</sub>) totale; o
 - g. l’1 per cento di ossido di sodio (Na<sub>2</sub>O) totale.
-- [tab] Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento.
+
+Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 40 per cento.
 
 <sup>3</sup> Se il concime inorganico liquido semplice a base di macroelementi contiene un solo macroelemento dichiarato [azoto (N), fosforo (P), potassio (K), calcio (Ca), magnesio (Mg), sodio (Na), zolfo (S)] e uno o più macroelementi secondari dichiarati [calcio (Ca), magnesio (Mg), sodio (Na), zolfo (S)]:
 
@@ -999,8 +1010,10 @@ Un concime inorganico liquido a base di macroelementi deve essere in forma liqui
   - 2. lo 0,75 per cento di ossido di calcio (CaO) totale,
   - 3. lo 0,75 per cento di anidride solforica (SO<sub>3</sub>) totale, o
   - 4. lo 0,5 per cento di ossido di sodio (Na2O) totale.
-  - [tab] Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 20 per cento.
-  - [tab] La somma dei tenori dei macroelementi principali e secondari dichiarati deve essere almeno il 7 per cento.
+
+Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 20 per cento.
+
+La somma dei tenori dei macroelementi principali e secondari dichiarati deve essere almeno il 7 per cento.
 
 ##### PFC 1(C)(I)(b)(ii): Concime inorganico liquido composto a base di macroelementi
 
@@ -1018,8 +1031,10 @@ Un concime inorganico liquido a base di macroelementi deve essere in forma liqui
 - e. lo 0,75 per cento di ossido di calcio (CaO) totale;
 - f. lo 0,75 per cento di anidride solforica (SO<sub>3</sub>) totale; o
 - g. lo 0,5 per cento di ossido di sodio (Na<sub>2</sub>O) totale.
-- [tab] Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 20 per cento.
-- [tab] La somma dei tenori dei macroelementi dichiarati deve essere almeno il 7 per cento.
+
+Tuttavia, il tenore di ossido di sodio (Na<sub>2</sub>O) non deve superare il 20 per cento.
+
+La somma dei tenori dei macroelementi dichiarati deve essere almeno il 7 per cento.
 
 ##### PFC 1(C)(II): Concime inorganico a base di microelementi
 
@@ -1586,6 +1601,7 @@ Devono essere fornite le seguenti informazioni:
     - – azoto (N) totale
     - – quantitativo minimo di azoto organico (N<sub>org</sub>), seguito da una descrizione dell’origine della sostanza organica utilizzata
     - – azoto sotto forma nitrica
+    - – azoto sotto forma ammoniacale
     - – azoto sotto forma ureica,
   - 2.
     anidride fosforica (P<sub>2</sub>O<sub>5</sub>):
