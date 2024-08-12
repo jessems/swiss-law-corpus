@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2023-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20230621/fr/xml/fedlex-data-admin-ch-eli-cc-2005-566-20230621-fr-xml-2.xml"
+version: "2024-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20240813/fr/xml/fedlex-data-admin-ch-eli-cc-2005-566-20240813-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 7 juillet 2005
 
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(État le 21 juin 2023)
+(État le 13 août 2024)
 
 Les États parties à la présente Convention,
 
@@ -473,9 +473,9 @@ Fait à Montréal le 28<sup>e</sup> jour du mois de mai de l’an mil neuf cent 
 
 (Suivent les signatures)
 
-Champ d’application le 21 juin 2023
+Champ d’application le 13 août 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 22 novembre | 2006 | 21 janvier | 2007 |
 | Albanie | 20 octobre | 2004 A | 19 décembre | 2004 |
@@ -496,13 +496,13 @@ Champ d’application le 21 juin 2023
 | Bosnie et Herzégovine | 9 mars | 2007 A | 8 mai | 2007 |
 | Botswana | 28 mars | 2001 A | 4 novembre | 2003 |
 | Brésil | 19 mai | 2006 | 18 juillet | 2006 |
-| Brunéi<sup>*</sup> | 18 mars | 2020 A | 17 mai | 2020 |
+| Brunéi* | 18 mars | 2020 A | 17 mai | 2020 |
 | Bulgarie | 10 novembre | 2003 A | 9 janvier | 2004 |
 | Burkina Faso | 25 juin | 2013 | 24 août | 2013 |
 | Cameroun | 5 septembre | 2003 | 4 novembre | 2003 |
 | Canada* | 19 novembre | 2002 | 4 novembre | 2003 |
 | Cap-Vert | 23 août | 2004 A | 22 octobre | 2004 |
-| Chili<sup>*</sup> | 19 mars | 2009 | 18 mai | 2009 |
+| Chili* | 19 mars | 2009 | 18 mai | 2009 |
 | Chine <sup>a</sup> | 1<sup>er</sup> juin | 2005 | 31 juillet | 2005 |
 | [tab] Macao | 1<sup>er</sup> juin | 2005 | 31 juillet | 2005 |
 | Chypre | 20 novembre | 2002 A | 4 novembre | 2003 |
@@ -532,12 +532,11 @@ Champ d’application le 21 juin 2023
 | Géorgie | 20 décembre | 2010 A | 18 février | 2011 |
 | Ghana | 4 juin | 2018 | 3 août | 2018 |
 | Grèce | 22 juillet | 2002 | 4 novembre | 2003 |
-| Guatemala<sup>*</sup> | 7 juin | 2016 A | 6 août | 2016 |
+| Guatemala* | 7 juin | 2016 A | 6 août | 2016 |
 | Guinée équatoriale | 18 septembre | 2015 | 17 novembre | 2015 |
 | Guyana | 23 décembre | 2014 A | 21 février | 2015 |
 | Honduras | 25 novembre | 2015 A | 24 janvier | 2016 |
 | Hongrie | 8 novembre | 2004 A | 7 janvier | 2005 |
-| Îles Cook | 22 mai | 2007 A | 21 juillet | 2007 |
 | Inde | 1<sup>er</sup> mai | 2009 A | 30 juin | 2009 |
 | Indonésie | 20 mars | 2017 A | 19 mai | 2017 |
 | Irlande | 29 avril | 2004 | 28 juin | 2004 |
@@ -575,6 +574,7 @@ Champ d’application le 21 juin 2023
 | Nigéria | 10 mai | 2002 | 4 novembre | 2003 |
 | Norvège | 29 avril | 2004 A | 28 juin | 2004 |
 | Nouvelle-Zélande | 18 novembre | 2002 | 4 novembre | 2003 |
+| Îles Cook | 22 mai | 2007 A | 21 juillet | 2007 |
 | [tab] Tokelau | 18 novembre | 2002 | 4 novembre | 2003 |
 | Oman | 28 mai | 2007 A | 27 juillet | 2007 |
 | Ouganda | 28 novembre | 2017 A | 27 janvier | 2018 |
@@ -592,7 +592,7 @@ Champ d’application le 21 juin 2023
 | République tchèque* | 16 novembre | 2000 | 4 novembre | 2003 |
 | Roumanie | 20 mars | 2001 | 4 novembre | 2003 |
 | Royaume-Uni | 29 avril | 2004 | 28 juin | 2004 |
-| Russie<sup>*</sup> | 22 juin | 2017 A | 21 août | 2017 |
+| Russie* | 22 juin | 2017 A | 21 août | 2017 |
 | Rwanda | 20 octobre | 2015 A | 19 décembre | 2015 |
 | Saint-Vincent-et-les Grenadines | 29 mars | 2004 A | 28 mai | 2004 |
 | Sénégal | 7 septembre | 2016 | 6 novembre | 2016 |
@@ -607,10 +607,10 @@ Champ d’application le 21 juin 2023
 | Suède | 29 avril | 2004 | 28 juin | 2004 |
 | Suisse | 7 juillet | 2005 | 5 septembre | 2005 |
 | Syrie | 18 juillet | 2002 A | 4 novembre | 2003 |
-| Togo* | 27 septembre | 2016 | 26 novembre | 2016 |
 | Tanzanie | 11 février | 2003 A | 4 novembre | 2003 |
 | Tchad | 12 juillet | 2017 A | 10 septembre | 2017 |
-| Thaïlande<sup>*</sup> | 3 août | 2017 A | 2 octobre | 2017 |
+| Thaïlande* | 3 août | 2017 A | 2 octobre | 2017 |
+| Togo* | 27 septembre | 2016 | 26 novembre | 2016 |
 | Tonga | 20 novembre | 2003 A | 19 janvier | 2004 |
 | Tunisie | 21 septembre | 2018 A | 20 novembre | 2018 |
 | Turquie* | 25 janvier | 2011 | 26 mars | 2011 |
@@ -619,7 +619,7 @@ Champ d’application le 21 juin 2023
 | Uruguay | 4 février | 2008 | 4 avril | 2008 |
 | Vanuatu | 9 novembre | 2005 A | 8 janvier | 2006 |
 | Vietnam | 27 septembre | 2018 A | 26 novembre | 2018 |
-| * [tab]Réserves et déclarations.Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.<sup>b</sup> La Convention ne s’applique pas aux Îles Féroé. |  |  |  |  |
+| * [tab]Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Listes actualisées des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.<sup>b</sup> La Convention ne s’applique pas aux Îles Féroé. |  |  |  |  |
 
 [^1]: RO 2005 4393
 [^2]: RS 0.748.410
