@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2023-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20230621/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20230621-it-xml-2.xml"
+version: "2024-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20240813/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20240813-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>per l’unificazione di alcune norme sul trasporto <br>aereo inte
 
 Conclusa a Montreal il 28 maggio 1999<br>Approvata dall’Assemblea federale il 17 dicembre 2004[^1]<br>Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005<br>Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 21 giugno 2023)
+(Stato 13 agosto 2024)
 
 Gli Stati parte alla presente Convenzione,
 
@@ -467,7 +467,7 @@ Fatto a Montreal il ventottesimo giorno del mese di maggio dell’anno millenove
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 giugno 2023[^12]
+Campo d’applicazione il 13 agosto 2024[^12]
 
 | Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -538,7 +538,6 @@ Campo d’applicazione il 21 giugno 2023[^12]
 | Indonesia | 20 marzo | 2017 A | 19 maggio | 2017 |
 | Irlanda | 29 aprile | 2004 | 28 giugno | 2004 |
 | Islanda | 17 giugno | 2004 | 16 agosto | 2004 |
-| Isole Cook | 22 maggio | 2007 A | 21 luglio | 2007 |
 | Israele* | 19 gennaio | 2011 A | 20 marzo | 2011 |
 | Italia | 29 aprile | 2004 | 28 giugno | 2004 |
 | Kazakistan | 2 luglio | 2015 A | 31 agosto | 2015 |
@@ -569,6 +568,7 @@ Campo d’applicazione il 21 giugno 2023[^12]
 | Nigeria | 10 maggio | 2002 | 4 novembre | 2003 |
 | Norvegia | 29 aprile | 2004 A | 28 giugno | 2004 |
 | Nuova Zelanda | 18 novembre | 2002 | 4 novembre | 2003 |
+| Isole Cook | 22 maggio | 2007 A | 21 luglio | 2007 |
 | Tokelau | 18 novembre | 2002 | 4 novembre | 2003 |
 | Oman | 28 maggio | 2007 A | 27 luglio | 2007 |
 | Paesi Bassi* | 29 aprile | 2004 | 28 giugno | 2004 |
@@ -613,7 +613,7 @@ Campo d’applicazione il 21 giugno 2023[^12]
 | Uruguay | 4 febbraio | 2008 | 4 aprile | 2008 |
 | Vanuatu | 9 novembre | 2005 A | 8 gennaio | 2006 |
 | Vietnam | 27 settembre | 2018 A | 26 novembre | 2018 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in francese e inglese, possono essere consultati sul sito Internet dell’Organizzazione internazionale dell’aviazione civile (OACI): www.icao.int/secretariat/legal/Pages/FR/TreatyCollection_FR.aspx. oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l'OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per le Isole Féroé. |  |  |  |  |
 
@@ -628,4 +628,4 @@ Campo d’applicazione il 21 giugno 2023[^12]
 [^9]: RS 0.748.410.1
 [^10]: RS 0.748.410.2
 [^11]: RS 0.748.410.3,0.748.410.4, 0.748.410.6
-[^12]: RU 2005 4395; 2006 3357; 2007 5431; 2008 1649; 2009 3717; 2010 63; 2011 4321; 2014 2389; 2015 5993; 2017 507, 6009; 2018 5399; 2023 322. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» (www.fedlex.admin.ch/it/treaty).
+[^12]: RU 2005 4395; 2006 3357; 2007 5431; 2008 1649; 2009 3717; 2010 63; 2011 4321; 2014 2389; 2015 5993; 2017 507, 6009; 2018 5399; 2023 322; 2024 417. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty.
