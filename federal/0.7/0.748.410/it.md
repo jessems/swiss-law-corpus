@@ -4,28 +4,22 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Convenzione del 12 ottobre 1929 per l'unificazione di alcune norme sul trasporto aereo internazionale (con Protocollo add.)"
 lang: "it"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20190814/it/xml/fedlex-data-admin-ch-eli-cc-50-438_450_499-20190814-it-xml-2.xml"
+version: "2024-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20240814/it/xml/fedlex-data-admin-ch-eli-cc-50-438_450_499-20240814-it-xml-2.xml"
 format: "akn"
 ---
 
-0.748.410 (Stato 14 agosto 2019)?[^1]?
-
 0.748.410
+
+<sup></sup>CS **13** 605; FF **1933** II 895 ted. 907 franc.
 
 Traduzione
 
-Convenzione<br>per l’unificazione di alcune norme<br>sul trasporto aereo internazionale**[^2]**
+Convenzione<br>per l’unificazione di alcune norme<br>sul trasporto aereo internazionale[^1]
 
-Conchiusa a Varsavia il 12 ottobre 1929
+Conchiusa a Varsavia il 12 ottobre 1929<br>Approvata dall’Assemblea federale il 22 marzo 1934[^2]<br>Ratificazione depositata dalla Svizzera il 9 maggio 1934<br>Entrata in vigore per la Svizzera il 7 agosto 1934
 
-Approvata dall’Assemblea federale il 22 marzo[^3]
-
-Ratificazione depositata dalla Svizzera il 9 maggio 1934
-
-Entrata in vigore per la Svizzera il 7 agosto 1934
-
-(Stato 14 agosto 2019)
+(Stato 14 agosto 2024)
 
 Il Presidente del Reich germanico, il Presidente della Repubblica d’Austria, <br>Sua Maestà il Re dei Belgi, il Presidente degli Stati Uniti del Brasile,<br>Sua Maestà il Re dei Bulgari,<br>il Presidente del Governo nazionalista della Repubblica di Cina,<br>Sua Maestà il Re di Danimarca e d’Islanda, Sua Maestà il Re d’Egitto,<br>Sua Maestà il Re di Spagna, il Capo di Stato della Repubblica di Estonia,<br>il Presidente della Repubblica di Finlandia,<br>il Presidente della Repubblica Francese, Sua Maestà il Re di Gran Bretagna, d’Irlanda e dei Territori Britannici d’Oltre Mare, Imperatore delle Indie,<br>il Presidente della Repubblica Ellenica,<br>Sua Altezza Serenissima il Reggente il Regno d’Ungheria, Sua Maestà il Re d’Italia, Sua Maestà l’Imperatore del Giappone, il Presidente della Repubblica di Lettonia, Sua Altezza Reale la Granduchessa di Lussemburgo,<br>il Presidente degli Stati Uniti del Messico, Sua Maestà il Re di Norvegia,<br>Sua Maestà la Regina dei Paesi Bassi, il Presidente della Repubblica di Polonia, Sua Maestà il Re di Rumenia, Sua Maestà il Re di Svezia,<br>il Consiglio federale svizzero, il Presidente della Repubblica Cecoslovacca,<br>il Comitato Centrale Esecutivo dell’Unione delle Repubbliche Socialiste dei Sovieti, il Presidente degli Stati Uniti del Venezuela, Sua Maestà il Re di Jugoslavia;
 
@@ -39,23 +33,23 @@ hanno designati a questo scopo i loro plenipotenziari i quali, debitamente autor
 
 <sup>1</sup> La presente Convenzione si applica ad ogni trasporto internazionale di persone, bagagli o merci, effettuato con aeromobile dietro rimunerazione. Essa si applica pure ai trasporti gratuiti effettuati con aeromobile da un’impresa di trasporti aerei.
 
-<sup>2</sup> È qualificato «trasporto internazionale» a’ sensi della presente Convenzione, ogni trasporto in cui, secondo le stipulazioni delle parti, il punto di partenza e il punto di destinazione, che abbia luogo o no interruzione di trasporto o trasbordo, sono situati sul territorio di due alte Parti contraenti o sul territorio d’una sola alta Parte contraente, se uno scalo è previsto sul territorio d’un altro Stato, anche se non sia un’alta Parte contraente. Il trasporto senza un tale scalo tra due punti del territorio d’una sola alta Parte contraente non è considerato come internazionale a’ sensi della presente Convenzione.[^4]
+<sup>2</sup> È qualificato «trasporto internazionale» a’ sensi della presente Convenzione, ogni trasporto in cui, secondo le stipulazioni delle parti, il punto di partenza e il punto di destinazione, che abbia luogo o no interruzione di trasporto o trasbordo, sono situati sul territorio di due alte Parti contraenti o sul territorio d’una sola alta Parte contraente, se uno scalo è previsto sul territorio d’un altro Stato, anche se non sia un’alta Parte contraente. Il trasporto senza un tale scalo tra due punti del territorio d’una sola alta Parte contraente non è considerato come internazionale a’ sensi della presente Convenzione.[^3]
 
-<sup>3</sup> Il trasporto da eseguire per aria da diversi vettori successivi è considerato – nei riguardi dell’applicazione della presente Convenzione – come trasporto unico, quando le Parti l’hanno previsto come una sola operazione e sia stato concluso sotto forma d’un solo contratto o d’una serie di contratti; esso non perde il suo carattere internazionale qualora un solo contratto o una serie di contratti debbano essere eseguiti integralmente sul territorio d’un medesimo Stato.[^5]
+<sup>3</sup> Il trasporto da eseguire per aria da diversi vettori successivi è considerato – nei riguardi dell’applicazione della presente Convenzione – come trasporto unico, quando le Parti l’hanno previsto come una sola operazione e sia stato concluso sotto forma d’un solo contratto o d’una serie di contratti; esso non perde il suo carattere internazionale qualora un solo contratto o una serie di contratti debbano essere eseguiti integralmente sul territorio d’un medesimo Stato.[^4]
 
 ###### Art. 2
 
-<sup>1</sup> La Convenzione si applica ai trasporti effettuati dallo Stato o dalle altre persone giuridiche di diritto pubblico, nelle condizioni previste all’art. 1[^6].[^7]
+<sup>1</sup> La Convenzione si applica ai trasporti effettuati dallo Stato o dalle altre persone giuridiche di diritto pubblico, nelle condizioni previste all’art. 1[^5].[^6]
 
-<sup>2</sup> <sup></sup>Nel trasporto delle spedizioni postali, il trasportatore è responsabile unicamente nei confronti dell’Amministrazione postale competente conformemente alle norme applicabili nei rapporti tra trasportatori e le amministrazioni postali.[^8]
+<sup>2</sup> <sup></sup>Nel trasporto delle spedizioni postali, il trasportatore è responsabile unicamente nei confronti dell’Amministrazione postale competente conformemente alle norme applicabili nei rapporti tra trasportatori e le amministrazioni postali.[^7]
 
-<sup>3</sup> <sup></sup>Le disposizioni della presente Convenzione, diverse da quelle del precedente comma 2, non si applicano al trasporto delle spedizioni postali.[^9]
+<sup>3</sup> <sup></sup>Le disposizioni della presente Convenzione, diverse da quelle del precedente comma 2, non si applicano al trasporto delle spedizioni postali.[^8]
 
 # Capitolo II: Titolo di trasporto
 
 ## Sezione I: Biglietto di passaggio
 
-###### Art. 3[^10]
+###### Art. 3[^9]
 
 <sup>1</sup>
 
@@ -69,7 +63,7 @@ Nel trasporto dei viaggiatori è rilasciato un biglietto di passaggio, contenent
 
 ## Sezione II: Scontrino del bagaglio
 
-###### Art. 4[^11]
+###### Art. 4[^10]
 
 <sup>1</sup>
 
@@ -81,7 +75,7 @@ Nel trasporto dei bagagli registrati, è rilasciato uno scontrino di bagaglio, i
 
 <sup>2</sup> Lo scontrino del bagaglio fa fede, fino a prova contraria, della registrazione di questo e delle condizioni del contratto di trasporto. La mancanza, l’irregolarità o la perdita dello scontrino non menoma né l’esistenza, né la validità del contratto di trasporto, il quale sarà nondimeno soggetto alle regole della presente Convenzione. Tuttavia, il vettore che accetta il bagaglio senza che sia stato rilasciato uno scontrino o questo non sia combinato con un biglietto di passaggio conforme alle disposizioni dell’articolo 3, capoverso 1, lettera *c,* non sia incluso in tale biglietto, oppure non contenga l’avviso prescritto nel capoverso 1, lettera *c,*del presente articolo, non avrà diritto di prevalersi delle disposizioni dell’articolo 22, capoverso 2.
 
-## Sezione III:[^12] Documenti relativi alle merci
+## Sezione III:[^11] Documenti relativi alle merci
 
 ###### Art. 5
 
@@ -174,7 +168,7 @@ Il mittente e il destinatario possono far valere tutti i diritti che sono loro c
 
 Il vettore è responsabile del danno verificatosi in caso di morte, di ferimento o di qualsiasi altra lesione corporale subita da un viaggiatore, quando l’infortunio che ha causato il danno sia successo a bordo dell’aeromobile o durante qualsiasi operazione di imbarco e di sbarco.
 
-###### Art. 18[^13]
+###### Art. 18[^12]
 
 <sup>1</sup> Il trasportatore è responsabile del danno intervenuto in caso di distruzione, perdita o deterioramento di bagagli registrati quando l’evento che ha causato il danno si è verificato nel corso del trasporto aereo.
 
@@ -197,23 +191,23 @@ Tuttavia, il trasportatore non è responsabile se dimostra che la distruzione, l
 
 Il vettore è responsabile del danno risultante da un ritardo nel trasporto aereo di viaggiatori, bagagli o merci.
 
-###### Art. 20[^14]
+###### Art. 20[^13]
 
 Nel trasporto di passeggeri o di bagagli ed in caso di danno risultante da un ritardo nel trasporto di merci, il trasportatore non è responsabile se dimostra che lui od i suoi incaricati hanno adottato tutte le misure necessario per evitare il danno o che era loro impossibile adottarle.
 
-###### Art. 21[^15]
+###### Art. 21[^14]
 
 <sup>1</sup> Nel trasporto di passeggeri e di bagagli, nel caso in cui il trasportatore dimostri la responsabilità nel provocare il danno o nel contribuirvi della persona lesa, il tribunale potrà conformemente alle disposizioni della propria legislatura, scartare o attenuare la responsabilità del trasportatore.
 
 <sup>2</sup> Nel trasporto di merci, il trasportatore viene esonerato, interamente o in parte, dalle proprie responsabilità, nella misura in cui dimostri la responsabilità nel provocare il danno o nel contribuirvi della persona che chiede il risarcimento o della persona che ne rappresenta i diritti.
 
-###### Art. 22[^16]
+###### Art. 22[^15]
 
 <sup>1</sup> Nel trasporto di persone, la responsabilità del trasportatore nei confronti di ciascun passeggero è limitata alla somma di 16 600 Diritti speciali di Prelievo. Nel caso in cui, secondo la legge del tribunale investito, l’indennizzo possa essere fissato sotto forma di rendita, il capitale della rendita non può superare tale limite. Tuttavia, mediante una convenzione speciale con il trasportatore, il passeggero potrà fissare un limite di responsabilità più elevato.
 
-- <sup>2</sup> a) Nel trasporto di bagagli registrati …[^17], la responsabilità del trasportatore è limitata alla somma di 17 Diritti speciali di Prelievo per chilogrammo, a meno che non venga effettuata dal mittente al momento della rimessa dei colli al trasportatore una speciale dichiarazione di interesse alla consegna, con l’eventuale pagamento di una tassa supplementare. In tal caso, il trasportatore sarà tenuto a pagare fino alla concorrenza della somma dichiarata, a meno che non dimostri che essa è superiore all’interesse reale del mittente alla consegna.
-- b)[^18] Nel trasporto di merci, la responsabilità del trasportatore è limitata alla somma di 17 Diritti speciali di Prelievo per chilogrammo, salvo dichiarazione speciale di interesse alla consegna, effettuata dal mittente al momento della consegna del collo al trasportatore e mediante il pagamento di un’eventuale tassa supplementare. In tal caso, il trasportatore sarà tenuto a pagare sino a concorrenza della somma dichiarata, a meno che egli non dimostri che questa è superiore all’interesse reale del mittente alla consegna.
-- c)[^19] Nel caso di perdita, deterioramento o ritardo nella consegna di una parte dei bagagli registrati o delle merci, o di ogni oggetto in essi contenuto, ai fini della determinazione del limite di responsabilità del trasportatore, sarà preso in considerazione solamente il peso totale del o dei colli in questione. Tuttavia allorché la perdita, il deterioramento o il ritardo nella consegna di una parte dei bagagli o delle merci, o di un oggetto in essi contenuto, pregiudica il valore di altri colli coperti dalla medesima bolla (di bagagli) o dalla stessa lettera di trasporto aereo, ai fini della determinazione del limite di responsabilità dovrà essere preso in considerazione il peso totale dei colli in questione.
+- <sup>2</sup> a) Nel trasporto di bagagli registrati …[^16], la responsabilità del trasportatore è limitata alla somma di 17 Diritti speciali di Prelievo per chilogrammo, a meno che non venga effettuata dal mittente al momento della rimessa dei colli al trasportatore una speciale dichiarazione di interesse alla consegna, con l’eventuale pagamento di una tassa supplementare. In tal caso, il trasportatore sarà tenuto a pagare fino alla concorrenza della somma dichiarata, a meno che non dimostri che essa è superiore all’interesse reale del mittente alla consegna.
+- b)[^17] Nel trasporto di merci, la responsabilità del trasportatore è limitata alla somma di 17 Diritti speciali di Prelievo per chilogrammo, salvo dichiarazione speciale di interesse alla consegna, effettuata dal mittente al momento della consegna del collo al trasportatore e mediante il pagamento di un’eventuale tassa supplementare. In tal caso, il trasportatore sarà tenuto a pagare sino a concorrenza della somma dichiarata, a meno che egli non dimostri che questa è superiore all’interesse reale del mittente alla consegna.
+- c)[^18] Nel caso di perdita, deterioramento o ritardo nella consegna di una parte dei bagagli registrati o delle merci, o di ogni oggetto in essi contenuto, ai fini della determinazione del limite di responsabilità del trasportatore, sarà preso in considerazione solamente il peso totale del o dei colli in questione. Tuttavia allorché la perdita, il deterioramento o il ritardo nella consegna di una parte dei bagagli o delle merci, o di un oggetto in essi contenuto, pregiudica il valore di altri colli coperti dalla medesima bolla (di bagagli) o dalla stessa lettera di trasporto aereo, ai fini della determinazione del limite di responsabilità dovrà essere preso in considerazione il peso totale dei colli in questione.
 
 <sup>3</sup> In relazione agli oggetti di cui il passeggero mantiene la custodia, la responsabilità del trasportatore è limitata a 332 Diritti speciali di Prelievo per passeggero.
 
@@ -225,37 +219,37 @@ Tuttavia gli Stati che non siano membri del Fondo monetario internazionale e la 
 
 <sup>6</sup> Le somme indicate in Diritti speciali di Prelievo nel presente articolo sono considerate come riferentesi al Diritto speciale di Prelievo quale definito dal Fondo monetario internazionale. La conversione di tali somme in monete nazionali si effettuerà in caso di istanza giudiziaria secondo il valore di tali monete in Diritti speciali di Prelievo alla data della sentenza. Il valore, in Diritti speciali di Prelievo, di una moneta nazionale di una Alta Parte Contraente che sia membro del Fondo monetario internazionale, viene calcolato secondo il metodo di valutazione applicato dal Fondo monetario internazionale alla data della sentenza per le sue proprie operazioni e transazioni. Il valore, in Diritti speciali di Prelievo di una moneta nazionale di un’Alta Parte Contraente che non sia membro del Fondo monetario internazionale viene calcolato secondo le modalità indicate da tale Alta Parte Contraente.
 
-Tuttavia, gli Stati che sono membri del Fondo monetario internazionale e la cui legislazione non permette di applicare le disposizioni del comma 2 b) dell’articolo 22, possono al momento della ratifica o dell’adesione o in ogni momento successivo, dichiarare che il limite di responsabilità del trasportatore è fissato, nei procedimenti giudiziari sul loro territorio, nella somma di duecentocinquanta unità monetarie per chilogrammo, detta unità monetaria corrispondendo a sessantacinque milligrammi e mezzo di oro al titolo di novecento millesimi di fino. Tale somma può essere convertita nella moneta nazionale di cui trattasi in cifre tonde. La conversione di tale somma in moneta nazionale si effettuerà conformemente alla legislazione dello Stato in causa.[^20]
+Tuttavia, gli Stati che sono membri del Fondo monetario internazionale e la cui legislazione non permette di applicare le disposizioni del comma 2 b) dell’articolo 22, possono al momento della ratifica o dell’adesione o in ogni momento successivo, dichiarare che il limite di responsabilità del trasportatore è fissato, nei procedimenti giudiziari sul loro territorio, nella somma di duecentocinquanta unità monetarie per chilogrammo, detta unità monetaria corrispondendo a sessantacinque milligrammi e mezzo di oro al titolo di novecento millesimi di fino. Tale somma può essere convertita nella moneta nazionale di cui trattasi in cifre tonde. La conversione di tale somma in moneta nazionale si effettuerà conformemente alla legislazione dello Stato in causa.[^19]
 
 ###### Art. 23
 
 <sup>1</sup> Ogni clausola tendente a esonerare il vettore dalla sua responsabilità od a stabilire un limite inferiore a quello fissato nella presente Convenzione, è nulla e di nessun effetto; la nullità di questa clausola non ha però per conseguenza la nullità del contratto, il quale resta soggetto alle disposizioni della presente Convenzione.
 
-<sup>2</sup> Il capoverso 1 non si applica alle disposizioni concernenti la perdita o il danno derivante dalla natura o da un vizio della merce trasportata.[^21]
+<sup>2</sup> Il capoverso 1 non si applica alle disposizioni concernenti la perdita o il danno derivante dalla natura o da un vizio della merce trasportata.[^20]
 
-###### Art. 24[^22]
+###### Art. 24[^21]
 
 <sup>1</sup> Nel trasporto di passeggeri e di bagaglio, ogni azione relativa all’accertamento della responsabilità, a qualsiasi titolo, non può essere esercitata che alle condizioni e nei limiti previsti dalla presente Convenzione, senza pregiudizio della determinazione delle persone che hanno il diritto di agire nonché dei loro diritti rispettivi.
 
 <sup>2</sup> Nel trasporto di merci, ogni azione destinata al risarcimento dei danni introdotta, a qualsiasi titolo, sia in virtù della presente Convenzione, a motivo di un contratto o di un atto illecito o per qualsiasi altra causa, non può essere esercitata che alle condizioni e nei limiti di responsabilità previsti dalla presente Convenzione senza pregiudizio della determinazione delle persone che hanno il diritto di agire nonché dei loro rispettivi diritti. Tali limiti di responsabilità costituiscono un massimo e sono invalicabili quali che siano le circostanze che sono all’origine della responsabilità.
 
-###### Art. 25[^23]
+###### Art. 25[^22]
 
 Nel trasporto di passeggeri e di bagagli, i limiti di responsabilità previsti dall’articolo 22 non si applicano se è provato che il danno risulta da un atto od un’omissione del trasportatore o dei suoi incaricati compiuti, sia con l’intenzione di provocare un danno, sia in modo temerario e con la consapevolezza che ne risulterà probabilmente un danno, purché, nel caso di un atto o di una emissione degli incaricati, la prova sia ugualmente fornita che questi ultimi hanno agito nell’esercizio delle loro funzioni.
 
-###### Art. 25 A[^24]
+###### Art. 25 A[^23]
 
 <sup>1</sup> Il preposto contro cui è promossa l’azione per un danno di cui alla presente Convenzione, può valersi dei limiti di responsabilità concessi al vettore in virtù dell’articolo 22, qualora provi d’avere agito nell’esercizio del suo ufficio.
 
 <sup>2</sup> In questo caso, l’ammontare del risarcimento che può essere ottenuto dal vettore o dal suo preposto, non deve superare i detti limiti.
 
-<sup>3</sup> <sup></sup>Nel trasporto di passeggeri e di bagagli, le disposizioni dei commi 1 e 2 del presente articolo non si applicano se è provato che il danno risulta da un atto o da un’omissione dell’incaricato, compiuto, sia con l’intenzione di provocare un danno, sia temerariamente e con la consapevolezza che probabilmente ne conseguirà un danno.[^25]
+<sup>3</sup> <sup></sup>Nel trasporto di passeggeri e di bagagli, le disposizioni dei commi 1 e 2 del presente articolo non si applicano se è provato che il danno risulta da un atto o da un’omissione dell’incaricato, compiuto, sia con l’intenzione di provocare un danno, sia temerariamente e con la consapevolezza che probabilmente ne conseguirà un danno.[^24]
 
 ###### Art. 26
 
 <sup>1</sup> Il ricevimento dei bagagli e delle merci senza protesta da parte del destinatario costituirà presunzione, salvo prova contraria, che le merci furono consegnate in buono stato e conformemente al titolo di trasporto.
 
-<sup>2</sup> In caso d’avaria, il destinatario deve inviare al vettore una protesta immediata, scoperta che abbia l’avaria, e, al più tardi, entro il termine di sette giorni per i bagagli e di quattordici giorni per le merci, a contare dal loro ricevimento. In caso di ritardo, la protesta dovrà essere fatta al più tardi entro ventun giorni a contare da quello in cui il bagaglio o la merce saranno stati posti a sua disposizione.[^26]
+<sup>2</sup> In caso d’avaria, il destinatario deve inviare al vettore una protesta immediata, scoperta che abbia l’avaria, e, al più tardi, entro il termine di sette giorni per i bagagli e di quattordici giorni per le merci, a contare dal loro ricevimento. In caso di ritardo, la protesta dovrà essere fatta al più tardi entro ventun giorni a contare da quello in cui il bagaglio o la merce saranno stati posti a sua disposizione.[^25]
 
 <sup>3</sup> Qualsiasi protesta dev’essere fatta con riserva scritta sul titolo di trasporto, o con altro scritto spedito entro il termine previsto per questa protesta.
 
@@ -267,7 +261,7 @@ In caso di morte del debitore l’azione per responsabilità, entro i limiti pre
 
 ###### Art. 28
 
-<sup>1</sup> L’azione per responsabilità dovrà essere promossa a scelta del richiedente, nel territorio d’una delle alte Parti contraenti, sia davanti il tribunale del domicilio del vettore, della sede principale del suo servizio o del luogo in cui egli possiede uno stabilimento per cura del quale il contratto è stato concluso, sia davanti il tribunale del luogo di destinazione.[^27]
+<sup>1</sup> L’azione per responsabilità dovrà essere promossa a scelta del richiedente, nel territorio d’una delle alte Parti contraenti, sia davanti il tribunale del domicilio del vettore, della sede principale del suo servizio o del luogo in cui egli possiede uno stabilimento per cura del quale il contratto è stato concluso, sia davanti il tribunale del luogo di destinazione.[^26]
 
 <sup>2</sup> La procedura sarà regolata dalla legge del tribunale adito.
 
@@ -285,7 +279,7 @@ In caso di morte del debitore l’azione per responsabilità, entro i limiti pre
 
 <sup>3</sup> Se trattasi di bagagli o di merci, il mittente si rivolgerà al primo vettore ed il destinatario che ha il diritto alla consegna si rivolgerà all’ultimo vettore; l’uno e l’altro potranno, inoltre, agire contro il vettore che ha effettuato il trasporto durante il quale si ebbe la distruzione, la perdita, l’avaria o il ritardo. Questi vettori saranno responsabili solidalmente verso lo speditore ed il destinatario.
 
-###### Art. 30 A[^28]
+###### Art. 30 A[^27]
 
 La presente Convenzione non pregiudica in alcun modo la questione di sapere se la persona ritenuta responsabile in virtù delle disposizioni della suddetta Convenzione abbia o non abbia un ricorso in atto contro qualsiasi altra persona.
 
@@ -303,11 +297,11 @@ La presente Convenzione non pregiudica in alcun modo la questione di sapere se l
 
 Sono nulle tutte le clausole del contratto di trasporto e tutte le convenzioni particolari anteriori al danno colle quali le parti derogherebbero alle regole della presente Convenzione sia determinando la legge applicabile, sia modificando le norme di competenza. Tuttavia, nel trasporto delle merci, le clausole d’arbitrato sono ammesse, entro i limiti della presente Convenzione, quando l’arbitrato deve effettuarsi nei luoghi di competenza dei tribunali previsti all’articolo 28 capoverso 1.
 
-###### Art. 33[^29]
+###### Art. 33[^28]
 
 Subordinatamente alle disposizioni del comma 3 dell’articolo 5, nulla nella presente Convenzione vieta al trasportatore di rifiutare la conclusione di un contratto di trasporto o di formulare dei regolamenti che non siano in contraddizione con le disposizioni della presente Convenzione.
 
-###### Art. 34[^30]
+###### Art. 34[^29]
 
 Le disposizioni degli articoli 3, 4, 5, 6, 7 e 8 relativi ai titoli di trasporto non sono applicabili al trasporto effettuato in circostanze straordinarie al di fuori di ogni normale operazione di utilizzazione di spazio aereo.
 
@@ -349,7 +343,7 @@ La presente Convenzione è redatta in francese, in un solo esemplare che rester�
 
 <sup>3</sup> Esse potranno pure, conformandosi alle sue disposizioni, denunciare la presente Convenzione separatamente per tutti o per parte delle loro colonie, protettorati, territori sotto mandato, per qualsiasi altro territorio soggetto alla loro sovranità o alla loro autorità o per qualsiasi altro territorio sotto il loro protettorato.
 
-###### Art. 40 A[^31]
+###### Art. 40 A[^30]
 
 <sup>1</sup> La locuzione *alta Parte contraente,* negli articoli 37, capoverso 2, e 40, capoverso 1, significa *Stato*. In tutti gli altri casi, la locuzione *alta Parte contraente* significa uno Stato la cui ratificazione o l’adesione alla convenzione abbia avuto effetto e la cui disdetta non sia ancora attuata.
 
@@ -365,15 +359,15 @@ La presente Convenzione, fatta a Varsavia il 12 ottobre 1929, resterà deposta p
 
 Ad Art. 2
 
-Le alte Parti contraenti si riservano il diritto di dichiarare, al momento della ratifica o dell’adesione, che l’art. 2, cpv. 1, della presente Convenzione, non si applicherà ai trasporti internazionali aerei direttamente effettuati dallo Stato, dalle sue colonie, dai suoi protettorati, dai territori sotto mandato o da qualsiasi altro territorio sotto la sua sovranità, dominio o autorità.[^32]
+Le alte Parti contraenti si riservano il diritto di dichiarare, al momento della ratifica o dell’adesione, che l’art. 2, cpv. 1, della presente Convenzione, non si applicherà ai trasporti internazionali aerei direttamente effettuati dallo Stato, dalle sue colonie, dai suoi protettorati, dai territori sotto mandato o da qualsiasi altro territorio sotto la sua sovranità, dominio o autorità.[^31]
 
-Fatto a Varsavia il 12 ottobre 1929.
+*Fatto a Varsavia* il 12 ottobre 1929.
 
-(*Seguono le firme*)
+(Seguono le firme)
 
-Campo d’applicazione il 14 agosto 2019
+Campo d’applicazione il 14 agosto 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 20 febbraio | 1969 A | 21 maggio | 1969 |
 | Algeria | 2 giugno | 1964 A | 31 agosto | 1964 |
@@ -428,7 +422,6 @@ Campo d’applicazione il 14 agosto 2019
 | Filippine<sup>*</sup> | 9 novembre | 1950 A | 7 febbraio | 1951 |
 | Finlandia | 3 luglio | 1937 | 1° ottobre | 1937 |
 | Francia | 15 novembre | 1932 | 13 febbraio | 1933 |
-| Colonie, i paesi protetti e i <br> territori dipendenti dal <br> Ministero francese delle <br> colonie | 15 novembre | 1932 | 13 febbraio | 1933 |
 | Gabon | 15 febbraio | 1969 A | 16 maggio | 1969 |
 | Germania | 30 settembre | 1933 | 29 dicembre | 1933 |
 | Ghana | 11 agosto | 1997 A | 9 novembre | 1997 |
@@ -454,7 +447,7 @@ Campo d’applicazione il 14 agosto 2019
 | Lesotho | 29 aprile | 1975 S | 4 ottobre | 1966 |
 | Lettonia | 15 novembre | 1932 | 13 febbraio | 1933 |
 | Libano | 10 febbraio | 1962 S | 26 novembre | 1941 |
-| Liberia | 30 giugno | 1942 A | 28 settembre | 1942 |
+| Liberia | 2 maggio | 1942 A | 31 luglio | 1942 |
 | Libia | 16 maggio | 1969 A | 14 agosto | 1969 |
 | Liechtenstein | 9 maggio | 1934 A | 7 agosto | 1934 |
 | Lussemburgo | 7 ottobre | 1949 | 5 gennaio | 1950 |
@@ -465,7 +458,7 @@ Campo d’applicazione il 14 agosto 2019
 | Maldive | 13 ottobre | 1995 A | 11 gennaio | 1996 |
 | Mali | 26 gennaio | 1961 A | 26 aprile | 1961 |
 | Malta | 27 gennaio | 1986 S | 21 settembre | 1964 |
-| Marocco | 8 gennaio | 1958 A | 8 aprile | 1958 |
+| Marocco | 5 gennaio | 1958 A | 5 aprile | 1958 |
 | Mauritania | 6 agosto | 1962 A | 4 novembre | 1962 |
 | Maurizio | 17 ottobre | 1989 A | 15 gennaio | 1990 |
 | Messico | 14 febbraio | 1933 | 15 maggio | 1933 |
@@ -493,7 +486,7 @@ Campo d’applicazione il 14 agosto 2019
 | Perù | 5 luglio | 1988 A | 3 ottobre | 1988 |
 | Polonia | 15 novembre | 1932 | 13 febbraio | 1933 |
 | Portogallo | 20 marzo | 1947 A | 18 giugno | 1947 |
-| Qatar<sup>*</sup> | 22 dicembre | 1986 A | 22 marzo | 1987 |
+| Qatar | 22 dicembre | 1986 A | 22 marzo | 1987 |
 | Regno Unito<sup>*</sup> | 14 febbraio | 1933 | 15 maggio | 1933 |
 | Akrotiri e Dhekelia | 3 dicembre | 1934 | 3 marzo | 1935 |
 | Bermuda | 3 dicembre | 1934 | 3 marzo | 1935 |
@@ -526,7 +519,6 @@ Campo d’applicazione il 14 agosto 2019
 | Suriname | 30 giugno | 2003 A | 28 settembre | 2003 |
 | Svezia | 3 luglio | 1937 | 1° ottobre | 1937 |
 | Svizzera | 9 maggio | 1934 | 7 agosto | 1934 |
-| Tagikistan | 3 febbraio | 1994 A | 4 maggio | 1994 |
 | Tanzania | 7 aprile | 1965 A | 6 luglio | 1965 |
 | Togo | 2 luglio | 1980 | 30 settembre | 1980 |
 | Tonga | 31 gennaio | 1977 S | 4 giugno | 1970 |
@@ -545,39 +537,38 @@ Campo d’applicazione il 14 agosto 2019
 | Yemen | 6 maggio | 1982 A | 4 agosto | 1982 |
 | Zambia | 25 marzo | 1970 S | 24 ottobre | 1964 |
 | Zimbabwe | 27 ottobre | 1980 S | 18 aprile | 1980 |
-| <sup>*</sup> Riserve e dichiarazioni.Riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l'OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Fino al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1°lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della <br>dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 | <sup>b</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 8 ott. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
-[^1]: CS 13 605; FF 1933 II 895 ted. 907 franc.
-[^2]: Le mod. del 28 set. 1955 (RS 0.748.410.1; RU 1963 685) e del 25 set. 1975 (RS 0.748.410.3/.6; RU 2003 157 164 172) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto gli specifici campi d’applicazione.
-[^3]: RU 1950 497
-[^4]: Nuovo testo giusta l’art. I lett. a del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^5]: Nuovo testo giusta l’art. I lett. b del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^6]: Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
-[^7]: Vedi però il Prot. addizionale qui di seguito.
-[^8]: Nuovo testo giusta l’art. II del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^9]: Introdotto dall’art. II del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^10]: Nuovo testo giusta l’art. III lett. a e b del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^11]: Nuovo testo giusta l’art. IV lett. a e b del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^12]: Nuovo testo giusta l’art. III del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^13]: Nuovo testo giusta l’art. IV del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^14]: Nuovo testo giusta l’art. V del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^15]: Nuovo testo giusta l’art. VI del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^16]: Nuovo testo giusta l’art. II del Prot. aggiuntivo n. 2 del 25 set. 1975, approvato dall’AF il 9 giu. 1987 ed in vigore per la Svizzera dal 15 feb. 1996 (RU 2003 164; FF 1986 III 634).
-[^17]: Parole soppresse dall’art. VII lett. a) del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 e con effetto per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^18]: Introdotta dall’art. VII lett. b) del di Montreal Prot. n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^19]: Originaria lett. b).
-[^20]: Cpv. 6 introdotto dall’art. VII lett. d) del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^21]: Introdotto dall’art. XII del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^22]: Nuovo testo giusta l’art. VIII del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^23]: Nuovo testo giusta l’art. IX del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^24]: Introdotto dall’art. XIV del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^25]: Nuovo testo giusta l’art. X del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^26]: Nuovo testo giusta l’art. XV del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^27]: Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
-[^28]: Introdotto dall’art. XI del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^29]: Nuovo testo giusta l’art. XII del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^30]: Nuovo testo giusta l’art. XIII del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
-[^31]: Introdotto dall’art. XVII del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
-[^32]: Il CF svizzero non intende fare uso di questo diritto (art. 2 del DF del 22 mar. 1934 (RU 50 497)).
+[^1]: Le mod. del 28 set. 1955 (RS 0.748.410.1; RU 1963 685) e del 25 set. 1975 (RS 0.748.410.3/.6; RU 2003 157 164 172) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto gli specifici campi d’applicazione.
+[^2]: RU 1950 497
+[^3]: Nuovo testo giusta l’art. I lett. a del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^4]: Nuovo testo giusta l’art. I lett. b del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^5]: Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
+[^6]: Vedi però il Prot. addizionale qui di seguito.
+[^7]: Nuovo testo giusta l’art. II del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^8]: Introdotto dall’art. II del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^9]: Nuovo testo giusta l’art. III lett. a e b del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^10]: Nuovo testo giusta l’art. IV lett. a e b del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^11]: Nuovo testo giusta l’art. III del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^12]: Nuovo testo giusta l’art. IV del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^13]: Nuovo testo giusta l’art. V del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^14]: Nuovo testo giusta l’art. VI del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^15]: Nuovo testo giusta l’art. II del Prot. aggiuntivo n. 2 del 25 set. 1975, approvato dall’AF il 9 giu. 1987 ed in vigore per la Svizzera dal 15 feb. 1996 (RU 2003 164; FF 1986 III 634).
+[^16]: Parole soppresse dall’art. VII lett. a) del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 e con effetto per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^17]: Introdotta dall’art. VII lett. b) del di Montreal Prot. n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^18]: Originaria lett. b).
+[^19]: Cpv. 6 introdotto dall’art. VII lett. d) del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^20]: Introdotto dall’art. XII del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^21]: Nuovo testo giusta l’art. VIII del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^22]: Nuovo testo giusta l’art. IX del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^23]: Introdotto dall’art. XIV del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^24]: Nuovo testo giusta l’art. X del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^25]: Nuovo testo giusta l’art. XV del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^26]: Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
+[^27]: Introdotto dall’art. XI del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^28]: Nuovo testo giusta l’art. XII del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^29]: Nuovo testo giusta l’art. XIII del Prot. di Montreal n. 4 del 25 set. 1975, approvato dall’AF il 19 giu. 1987 ed in vigore per la Svizzera dal 14 giu. 1998 (RU 2003 172; FF 1986 III 634).
+[^30]: Introdotto dall’art. XVII del Prot. d’emendamento del 28 set. 1955, approvato dall’AF il 20 set. 1962 ed in vigore per la Svizzera dal 1° ago. 1963 (RU 1963 685; FF 1962 I 1401 ted. 1449 franc.).
+[^31]: Il CF svizzero non intende fare uso di questo diritto (art. 2 del DF del 22 mar. 1934 (RU 50 497)).

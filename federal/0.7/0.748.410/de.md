@@ -4,8 +4,8 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Abkommen vom 12. Oktober 1929 zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (mit Zusatzprotokoll)"
 lang: "de"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20190814/de/xml/fedlex-data-admin-ch-eli-cc-50-438_450_499-20190814-de-xml-2.xml"
+version: "2024-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20240814/de/xml/fedlex-data-admin-ch-eli-cc-50-438_450_499-20240814-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Übersetzung
 
-Abkommen<br>zur Vereinheitlichung von Regeln über <br>die Beförderung im internationalen Luftverkehr**<sup>[^1]</sup>**
+Abkommen<br>zur Vereinheitlichung von Regeln über <br>die Beförderung im internationalen Luftverkehr<sup>[^1]</sup>
 
 Abgeschlossen in Warschau am 12. Oktober 1929 <br>Von der Bundesversammlung genehmigt am 22. März 1934[^2] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 9. Mai 1934 <br>In Kraft getreten für die Schweiz am 7. August 1934
 
-(Stand am 14. August 2019)
+(Stand am 14. August 2024)
 
 Der Deutsche Reichspräsident; der Bundespräsident der Republik Österreich; <br>Seine Majestät der König der Belgier; <br>der Präsident der Vereinigten Staaten von Brasilien; <br>Seine Majestät der König der Bulgaren; <br>der Präsident der Nationalen Regierung der Republik China; <br>Seine Majestät der König von Dänemark und Island; <br>Seine Majestät der König von Ägypten; Seine Majestät der König von Spanien; <br>der Staatschef der Republik Estland; der Präsident der Republik Finnland; <br>der Präsident der Französischen Republik; <br>Seine Majestät der König von Grossbritannien, Irland und der überseeischen <br>britischen Territorien, Kaiser von Indien; der Präsident der Griechischen Republik; Seine Hoheit Serenissimus der Regent des Königreichs Ungarn; <br>Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; <br>der Präsident der Republik Lettland; <br>Ihre königliche Hoheit die Grossherzogin von Luxemburg; <br>der Präsident der Vereinigten Staaten von Mexiko; <br>Seine Majestät der König von Norwegen; <br>Ihre Majestät die Königin der Niederlande; der Präsident der Republik Polen; <br>Seine Majestät der König von Rumänien; Seine Majestät der König von Schweden; der Schweizerische Bundesrat; der Präsident der Tschechoslowakischen Republik; das Zentralexekutivkomitee der Union der Sozialistischen Sowjetrepubliken; <br>der Präsident der Vereinigten Staaten von Venezuela; <br>Seine Majestät der König von Jugoslawien,
 
@@ -363,7 +363,7 @@ Die Hohen Vertragschliessenden Teile behalten sich das Recht vor, bei der Ratifi
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. August 2019
+Geltungsbereich am 14. August 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -426,7 +426,7 @@ Geltungsbereich am 14. August 2019
 | Kamerun | 21. August | 1961 N | 1. Januar | 1960 |
 | Kanada* | 10. Juni | 1947 B | 8. September | 1947 |
 | Kap Verde | 7. Februar | 2002 B | 8. Mai | 2002 |
-| Katar* | 22. Dezember | 1986 B | 22. März | 1987 |
+| Katar | 22. Dezember | 1986 B | 22. März | 1987 |
 | Kenia | 7. Oktober | 1964 B | 12. Dezember | 1963 |
 | Kirgisistan | 9. Februar | 2000 B | 9. Mai | 2000 |
 | Kolumbien | 15. August | 1966 B | 13. November | 1966 |
@@ -441,7 +441,7 @@ Geltungsbereich am 14. August 2019
 | Lesotho | 29. April | 1975 N | 4. Oktober | 1966 |
 | Lettland | 15. November | 1932 | 13. Februar | 1933 |
 | Libanon | 10. Februar | 1962 N | 26. November | 1941 |
-| Liberia | 30. Juni | 1942 B | 28. September | 1942 |
+| Liberia | 2. Mai | 1942 B | 31. Juli | 1942 |
 | Libyen | 16. Mai | 1969 B | 14. August | 1969 |
 | Liechtenstein | 9. Mai | 1934 B | 7. August | 1934 |
 | Luxemburg | 7. Oktober | 1949 | 5. Januar | 1950 |
@@ -451,7 +451,7 @@ Geltungsbereich am 14. August 2019
 | Malediven | 13. Oktober | 1995 B | 11. Januar | 1996 |
 | Mali | 26. Januar | 1961 B | 26. April | 1961 |
 | Malta | 27. Januar | 1986 N | 21. September | 1964 |
-| Marokko | 8. Januar | 1958 B | 8. April | 1958 |
+| Marokko | 5. Januar | 1958 B | 5. April | 1958 |
 | Mauretanien | 6. August | 1962 B | 4. November | 1962 |
 | Mauritius | 17. Oktober | 1989 B | 15. Januar | 1990 |
 | Mexiko | 14. Februar | 1933 | 15. Mai | 1933 |
@@ -506,7 +506,6 @@ Geltungsbereich am 14. August 2019
 | Sudan | 11. Februar | 1975 B | 12. Mai | 1975 |
 | Suriname | 30. Juni | 2003 B | 28. September | 2003 |
 | Syrien | 13. April | 1964 N | 28. September | 1961 |
-| Tadschikistan | 3. Februar | 1994 B | 4. Mai | 1994 |
 | Tansania | 7. April | 1965 B | 6. Juli | 1965 |
 | Togo | 2. Juli | 1980 | 30. September | 1980 |
 | Tonga | 31. Januar | 1977 N | 4. Juni | 1970 |
@@ -536,7 +535,7 @@ Geltungsbereich am 14. August 2019
 | Turks- und Caicosinseln | 3. Dezember | 1934 | 3. März | 1935 |
 | Vietnam | 11. Oktober | 1982 B | 9. Januar | 1983 |
 | Zypern | 23. April | 1963 N | 16. August | 1960 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärungs des Vereinigten Königreichs in Hongkong anwendbar. Seit 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chi-nesischen Erklärung vom 16. Juni 1997 ist das Übereinkommen seit 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Auf Grund der Volksrepublik China vom 8. Oktober 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
 
