@@ -4,22 +4,22 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Convention du 12 octobre 1929 pour l'unification de certaines règles relatives au transport aérien international (avec prot. add.)"
 lang: "fr"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20190814/fr/xml/fedlex-data-admin-ch-eli-cc-50-438_450_499-20190814-fr-xml-2.xml"
+version: "2024-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/20240814/fr/xml/fedlex-data-admin-ch-eli-cc-50-438_450_499-20240814-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.748.410
 
-RS **13** 656; FF **1933** II 907
+<sup></sup>RS **13** 656; FF **1933** II 907
 
 Texte original
 
-Convention<br>pour l’unification de certaines règles relatives<br>au transport aérien international**<sup>[^1]</sup>**
+Convention<br>pour l’unification de certaines règles relatives<br>au transport aérien international<sup>[^1]</sup>
 
 Conclue à Varsovie le 12 octobre 1929<br>Approuvée par l’Assemblée fédérale le 22 mars 1934[^2]<br>Ratification déposée par la Suisse le 9 mai 1934<br>Entrée en vigueur pour la Suisse le 7 août 1934
 
-(Etat le 14 août 2019)
+(État le 14 août 2024)
 
 Le Président du Reich allemand, le Président fédéral de la République d’Autriche, Sa Majesté le Roi des Belges, le Président des États-Unis du Brésil,<br>Sa Majesté le Roi des Bulgares,<br>le Président du Gouvernement nationaliste de la République de Chine,<br>Sa Majesté le Roi de Danemark et d’Islande, Sa Majesté le Roi d’Égypte,<br>Sa Majesté le Roi d’Espagne, le Chef d’État de la République d’Estonie, <br>le Président de la République de Finlande, le Président de la République Française, Sa Majesté le Roi de Grande-Bretagne, d’Irlande et des territoires britanniques <br>au-delà des mers, Empereur des Indes, le Président de la République Hellénique, Son Altesse Sérénissime le Régent du Royaume de Hongrie,<br>Sa Majesté le Roi d’Italie, Sa Majesté l’Empereur du Japon,<br>le Président de la République de Lettonie,<br>Son Altesse Royale la Grande Duchesse de Luxembourg,<br>le Président des États-Unis du Mexique, Sa Majesté le Roi de Norvège,<br>Sa Majesté la Reine des Pays-Bas, le Président de la République de Pologne,<br>Sa Majesté le Roi de Roumanie, Sa Majesté le Roi de Suède,<br>le Conseil Fédéral suisse, le Président de la République tchécoslovaque,<br>le Comité Central Exécutif de l’Union des Républiques Soviétiques Socialistes,<br>le Président des États-Unis du Vénézuéla, Sa Majesté le Roi de Yougoslavie,
 
@@ -365,7 +365,7 @@ Fait à Varsovie le 12 octobre 1929
 
 (Suivent les signatures)
 
-Champ d’application le 14 août 2019
+Champ d’application le 14 août 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -431,6 +431,7 @@ Champ d’application le 14 août 2019
 | Guinée équatoriale | 20 décembre | 1988 A | 19 mars | 1989 |
 | Honduras | 27 juin | 1994 A | 25 septembre | 1994 |
 | Hongrie | 29 mai | 1936 | 27 août | 1936 |
+| Îles Salomon | 9 septembre | 1981 S | 7 juillet | 1978 |
 | Inde | 29 janvier | 1970 S | 15 août | 1947 |
 | Indonésie | 2 février | 1952 S | 27 décembre | 1949 |
 | Iran | 8 juillet | 1975 A | 6 octobre | 1975 |
@@ -448,7 +449,7 @@ Champ d’application le 14 août 2019
 | Lesotho | 29 avril | 1975 S | 4 octobre | 1966 |
 | Lettonie | 15 novembre | 1932 | 13 février | 1933 |
 | Liban | 10 février | 1962 S | 26 novembre | 1941 |
-| Libéria | 30 juin | 1942 A | 28 septembre | 1942 |
+| Libéria | 2 mai | 1942 A | 31 juillet | 1942 |
 | Libye | 16 mai | 1969 A | 14 août | 1969 |
 | Liechtenstein | 9 mai | 1934 A | 7 août | 1934 |
 | Luxembourg | 7 octobre | 1949 | 5 janvier | 1950 |
@@ -459,7 +460,7 @@ Champ d’application le 14 août 2019
 | Maldives | 13 octobre | 1995 A | 11 janvier | 1996 |
 | Mali | 26 janvier | 1961 A | 26 avril | 1961 |
 | Malte | 27 janvier | 1986 S | 21 septembre | 1964 |
-| Maroc | 8 janvier | 1958 A | 8 avril | 1958 |
+| Maroc | 5 janvier | 1958 A | 5 avril | 1958 |
 | Maurice | 17 octobre | 1989 A | 15 janvier | 1990 |
 | Mauritanie | 6 août | 1962 A | 4 novembre | 1962 |
 | Mexique | 14 février | 1933 | 15 mai | 1933 |
@@ -490,7 +491,7 @@ Champ d’application le 14 août 2019
 | Philippines* | 9 novembre | 1950 A | 7 février | 1951 |
 | Pologne | 15 novembre | 1932 | 13 février | 1933 |
 | Portugal | 20 mars | 1947 A | 18 juin | 1947 |
-| Qatar* | 22 décembre | 1986 A | 22 mars | 1987 |
+| Qatar | 22 décembre | 1986 A | 22 mars | 1987 |
 | République dominicaine | 25 février | 1972 A | 25 mai | 1972 |
 | République tchèque | 29 novembre | 1994 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 8 juillet | 1931 | 13 février | 1933 |
@@ -499,7 +500,7 @@ Champ d’application le 14 août 2019
 | Bermudes | 3 décembre | 1934 | 3 mars | 1935 |
 | Gibraltar | 3 décembre | 1934 | 3 mars | 1935 |
 | Îles Cayman | 3 décembre | 1934 | 3 mars | 1935 |
-| Îles Falkland et dépendance (Géorgie du Sud et îles Sandwich du Sud) | 3 décembre | 1934 | 3 mars | 1935 |
+| Îles Falkland et dépendance<br> (Géorgie du Sud et îles Sandwich<br> du Sud) | 3 décembre | 1934 | 3 mars | 1935 |
 | Îles Turques et Caïques | 3 décembre | 1934 | 3 mars | 1935 |
 | Montserrat | 3 décembre | 1934 | 3 mars | 1935 |
 | Sainte-Hélène (avec Ascension) | 3 décembre | 1934 | 3 mars | 1935 |
@@ -507,7 +508,6 @@ Champ d’application le 14 août 2019
 | Russie | 20 août | 1934 | 18 novembre | 1934 |
 | Rwanda | 1<sup>er</sup> décembre | 1964 S | 1<sup>er</sup> juillet | 1962 |
 | Saint-Vincent-et-les Grenadines | 3 décembre | 2001 S | 27 octobre | 1979 |
-| Salomon, Îles | 9 septembre | 1981 S | 7 juillet | 1978 |
 | Samoa | 16 octobre | 1963 S | 1<sup>er</sup> janvier | 1962 |
 | Sénégal | 19 juin | 1964 A | 17 septembre | 1964 |
 | Serbie | 18 juillet | 2001 S | 27 avril | 1992 |
@@ -522,7 +522,6 @@ Champ d’application le 14 août 2019
 | Suisse | 9 mai | 1934 | 7 août | 1934 |
 | Suriname | 30 juin | 2003 A | 28 septembre | 2003 |
 | Syrie | 13 avril | 1964 S | 28 septembre | 1961 |
-| Tadjikistan | 3 février | 1994 A | 4 mai | 1994 |
 | Tanzanie | 7 avril | 1965 A | 6 juillet | 1965 |
 | Togo | 2 juillet | 1980 | 30 septembre | 1980 |
 | Tonga | 31 janvier | 1977 S | 4 juin | 1970 |
@@ -538,7 +537,7 @@ Champ d’application le 14 août 2019
 | Yémen | 6 mai | 1982 A | 4 août | 1982 |
 | Zambie | 25 mars | 1970 S | 24 octobre | 1964 |
 | Zimbabwe | 27 octobre | 1980 S | 18 avril | 1980 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 3 déc. 1934 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 16 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> En vertu de la déclaration de la République populaire de Chine du 8 oct. 1999, la conv. est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l'OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 3 déc. 1934 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 16 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> En vertu de la déclaration de la République populaire de Chine du 8 oct. 1999, la conv. est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: Les Am. du 28 sept. 1955 (RS 0.748.410.1; RO 1963 685) et du 25 sept. 1975 (RS 0.748.410.3/.6; RO 2003 157 164 172) sont insérés dans ce texte, mais ils sont applicables uniquement pour les États les ayant ratifiés. Voir en conséquence leur propre champ d’application.
 [^2]: RO 50 449
