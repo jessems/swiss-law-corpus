@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-fr-xml-3.xml"
+version: "2024-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240815/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240815-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations de télécommunication
 
 (OIT)
 
-du 25 novembre 2015 (État le 15 janvier 2024)
+du 25 novembre 2015 (État le 15 août 2024)
 
 Le Conseil fédéral suisse,
 
@@ -591,7 +591,7 @@ L’ordonnance du 14 juin 2002 sur les installations de télécommunication[^69]
 
 ###### Art. 43 Modification d’autres actes
 
-<sup>1</sup> et <sup>2</sup> …[^70]
+<sup>1 et <sup>2</sup></sup> …[^70]
 
 ###### Art. 44 Dispositions transitoires
 
@@ -609,7 +609,7 @@ Peuvent encore être mises sur le marché jusqu’au 12 juin 2017 les installati
 
 ###### Art. 44a[^76] Disposition transitoire relative à la modification du 23 novembre 2023
 
-Les installations de radiocommunication qui ne satisfont pas aux exigences fixées aux art. 7, al. 2<sup>bis</sup>, 19, al. 2, let. d, et 3, et 24*a*peuvent être mises à disposition sur le marché jusqu’aux dates suivantes:
+Les installations de radiocommunication qui ne satisfont pas aux exigences fixées aux art. 7, al. 2<sup>bis</sup>, 19, al. 2, let. d, et 3, et 24*a* peuvent être mises sur le marché jusqu’aux dates suivantes:[^77]
 
 - a. ordinateurs portables: 27 avril 2026;
 - b. autres installations de radiocommunication: 27 décembre 2024.
@@ -634,7 +634,7 @@ Annexe 1
 
 - 1.2 En cas de réduction ou d’agrandissement de la marque de conformité, les proportions de celle-ci doivent être respectées.
 - **2.** **Marque de conformité étrangère**
-- 2.1 Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^77]</sup>. L’illustration a un caractère informatif.
+- 2.1 Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^78]</sup>. L’illustration a un caractère informatif.
 
 [Bild]
 
@@ -737,7 +737,7 @@ Annexe 4
   - f. des rapports concernant la qualité, tels que les rapports d’inspection, les données d’essais et d’étalonnage, les rapports sur les qualifications du personnel, etc.;
   - g. des moyens de surveillance permettant de vérifier que les objectifs en matière de qualité de la conception et du produit sont atteints et que le système de qualité fonctionne correctement.
 - 3.3 L’organisme d’évaluation de la conformité évalue le système de qualité afin de déterminer s’il satisfait aux exigences visées au ch. 3.2.
-- Il présume la conformité à ces exigences pour les éléments du système de qualité qui sont conformes aux spécifications correspondantes de la norme applicable désignée par le SECO (annexe 2 OAccD[^78]).
+- Il présume la conformité à ces exigences pour les éléments du système de qualité qui sont conformes aux spécifications correspondantes de la norme applicable désignée par le SECO (annexe 2 OAccD[^79]).
 - L’équipe d’inspecteurs doit posséder une expérience des systèmes de gestion de la qualité, connaître les exigences applicables de la présente ordonnance et comporter au moins un membre ayant une expérience d’évaluateur dans le domaine et la technologie des installations de radiocommunication concernées. L’inspection comprend une visite d’évaluation dans les installations du fabricant. Les inspecteurs examinent la documentation technique visée au ch. 3.1, let. b, afin de contrôler la capacité du fabricant à identifier les exigences de la présente ordonnance qui le concernent et à procéder aux examens nécessaires pour garantir la conformité des installations de radiocommunications à ces exigences.
 - La décision est notifiée au fabricant ou à son mandataire.
 - La notification comprend les conclusions de l’inspection et la décision d’évaluation motivée.
@@ -796,7 +796,7 @@ Annexe 5
   - [tab] (lieu et date d’établissement):
   - [tab] (nom, fonction) (signature):
 
-<sup>2</sup> La déclaration de conformité pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VI de la directive 2014/53/UE<sup>[^79]</sup>.
+<sup>2</sup> La déclaration de conformité pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VI de la directive 2014/53/UE<sup>[^80]</sup>.
 
 Annexe 6
 
@@ -809,7 +809,7 @@ Annexe 6
 - – Le soussigné, [nom du fabricant], déclare que l’installation de radiocommunication du type [désignation du type] est conforme à l’ordonnance du 25 novembre 2015 sur les installations de télécommunication.
 - – Le texte complet de la déclaration de conformité est disponible à l’adresse internet suivante: [adresse exacte]
 
-<sup>2</sup> La déclaration de conformité simplifiée pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE<sup>[^80]</sup>.
+<sup>2</sup> La déclaration de conformité simplifiée pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE<sup>[^81]</sup>.
 
 [^1]: RS 784.10
 [^2]: RS 946.51
@@ -887,7 +887,8 @@ Annexe 6
 [^74]: RS 734.26
 [^75]: RS 734.5
 [^76]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720). Erratum du 15 janv. 2024 (RO 2024 22).
-[^77]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
-[^78]: RS 946.512
-[^79]: Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’équipements radioélectriques et abrogeant la directive 1999/5/CE, version du JO L 153, du 22.05.2014, p. 62.
-[^80]: Cf. note de bas de page relative à l’annexe 5 al. 2
+[^77]: Erratum du 15 août 2024 (RO 2024 415).
+[^78]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
+[^79]: RS 946.512
+[^80]: Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’équipements radioélectriques et abrogeant la directive 1999/5/CE, version du JO L 153, du 22.05.2014, p. 62.
+[^81]: Cf. note de bas de page relative à l’annexe 5 al. 2
