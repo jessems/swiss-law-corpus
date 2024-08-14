@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Verordnung vom 25. November 2015 über Fernmeldeanlagen (FAV)"
 short: "FAV"
 lang: "de"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/de/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-de-xml-3.xml"
+version: "2024-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240815/de/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240815-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldeanlagen
 
 (FAV)
 
-vom 25. November 2015 (Stand am 15. Januar 2024)
+vom 25. November 2015 (Stand am 15. August 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -81,7 +81,8 @@ Eine Importeurin oder eine Händlerin ist einer Herstellerin gleichzusetzen, wen
 
 - a. eine Fernmeldeanlage unter ihrem eigenen Namen oder ihrer eigenen Handelsmarke in Verkehr bringt; oder
 - b. eine bereits auf dem Markt befindliche Anlage so verändert, dass die Konformität mit dieser Verordnung beeinträchtigt werden kann.
-- [tab] <sup>9</sup> Die Reparatur einer Fernmeldeanlage ist dem Betreiben gleichzusetzen.
+
+<sup>9</sup> Die Reparatur einer Fernmeldeanlage ist dem Betreiben gleichzusetzen.
 
 ###### Art. 3 Schnittstellen
 
@@ -590,7 +591,7 @@ Die Verordnung vom 14. Juni 2002[^72] über Fernmeldeanlagen wird aufgehoben.
 
 ###### Art. 43 Änderung weiterer Rechtsakte
 
-<sup>1</sup> und <sup>2</sup> …[^73]
+<sup>1 und <sup>2</sup></sup> …[^73]
 
 ###### Art. 44 Übergangsbestimmungen
 
@@ -608,7 +609,7 @@ Bis zum 12. Juni 2017 dürfen Funkanlagen, die nicht der vorliegenden Verordnung
 
 ###### Art. 44a[^79] Übergangsbestimmung zur Änderung vom 23. November 2023
 
-Funkanlagen, welche die Anforderungen nach den Artikeln 7 Absatz 2<sup>bis</sup>, 19 Absätze 2 Buchstabe d und 3 sowie 24*a* nicht erfüllen, dürfen auf dem Markt bis zum folgenden Zeitpunkt bereitgestellt werden:
+Funkanlagen, welche die Anforderungen nach den Artikeln 7 Absatz 2<sup>bis</sup>, 19 Absätze 2 Buchstabe d und 3 sowie 24*a* nicht erfüllen, dürfen bis zum folgenden Zeitpunkt in Verkehr gebracht werden:[^80]
 
 - a. Laptops: bis 27. April 2026;
 - b. übrige Funkanlagen: bis 27. Dezember 2024.
@@ -633,7 +634,7 @@ Anhang 1
 
 - 1.2 Bei einer Verkleinerung oder Vergrösserung des Konformitätskennzeichens müssen seine Proportionen beibehalten werden.
 - **2.** **Ausländisches Konformitätskennzeichen**
-- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008<sup>[^80]</sup> festgelegt ist. Die Illustration dient Informationszwecken.
+- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008<sup>[^81]</sup> festgelegt ist. Die Illustration dient Informationszwecken.
 
 [Bild]
 
@@ -736,7 +737,7 @@ Anhang 4
   - f. die qualitätsbezogenen Unterlagen, wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation des Personals usw.;
   - g. Mittel, mit denen die Erreichung der geforderten Entwurfs- und Produktqualität sowie die konkrete Funktionsweise des Qualitätssicherungssystems überwacht werden können.
 - 3.3 Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem, um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt.
-- Bei den Bestandteilen des Qualitätssicherungssystems, die die entsprechenden Spezifikationen der durch das SECO bezeichneten einschlägigen Norm (Anhang 2 AkkBV[^81]) erfüllen, geht sie von einer Konformität mit diesen Anforderungen aus.
+- Bei den Bestandteilen des Qualitätssicherungssystems, die die entsprechenden Spezifikationen der durch das SECO bezeichneten einschlägigen Norm (Anhang 2 AkkBV[^82]) erfüllen, geht sie von einer Konformität mit diesen Anforderungen aus.
 - Zusätzlich zur Erfahrung mit Qualitätsmanagementsystemen verfügt mindestens ein Mitglied des Auditteams über Erfahrung mit der Bewertung auf dem entsprechenden Gebiet im Bereich Funkanlagen und der betreffenden Funkanlagentechnologie sowie über Kenntnis der geltenden Anforderungen dieser Verordnung. Das Audit umfasst auch einen Kontrollbesuch in den Räumlichkeiten der Herstellerin. Das Auditteam überprüft die in Ziffer 3.1 Buchstabe b genannten technischen Unterlagen, um sich zu vergewissern, dass die Herstellerin in der Lage ist, die Anforderungen dieser Verordnung zu erkennen und die erforderlichen Prüfungen durchzuführen, damit die Konformität der Funkanlage mit diesen Anforderungen gewährleistet ist.
 - Die Herstellerin oder ihre bevollmächtigte Person wird von der Entscheidung in Kenntnis gesetzt.
 - Die Mitteilung enthält die Ergebnisse der Prüfung und die Entscheidung mit ihrer Begründung.
@@ -795,7 +796,7 @@ Anhang 5
   - [tab] (Ort und Datum der Ausstellung):
   - [tab] (Name, Funktion) (Unterschrift):
 
-<sup>2</sup> Die Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VI der Richtlinie 2014/53/EU[^82] ausgestellt werden.
+<sup>2</sup> Die Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VI der Richtlinie 2014/53/EU[^83] ausgestellt werden.
 
 Anhang 6
 
@@ -808,7 +809,7 @@ Anhang 6
 - – Hiermit erklärt [Name der Herstellerin], dass der Funkanlagentyp [Bezeichnung] der Verordnung vom … über Fernmeldeanlagen entspricht.
 - – Der vollständige Text der Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [genaue Adresse]
 
-<sup>2</sup> Die vereinfachte Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VII der Richtlinie 2014/53/EU[^83] ausgestellt werden.
+<sup>2</sup> Die vereinfachte Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VII der Richtlinie 2014/53/EU[^84] ausgestellt werden.
 
 [^1]: SR 784.10
 [^2]: SR 946.51
@@ -889,7 +890,8 @@ Anhang 6
 [^77]: SR 734.26
 [^78]: SR 734.5
 [^79]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720). Berichtigung vom 15. Jan. 2024 (AS 2024 22).
-[^80]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30
-[^81]: SR 946.512
-[^82]: Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG, Fassung gemäss ABl. L 153, vom 22. Mai 2014, S. 62
-[^83]: Siehe Fussnote zu Anhang 5 Abs. 2.
+[^80]: Berichtigung vom 15. Aug. 2024 (AS 2024 415).
+[^81]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30
+[^82]: SR 946.512
+[^83]: Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG, Fassung gemäss ABl. L 153, vom 22. Mai 2014, S. 62
+[^84]: Siehe Fussnote zu Anhang 5 Abs. 2.

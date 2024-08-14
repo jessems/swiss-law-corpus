@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinance of 25 November 2015 on Telecommunications Installations (FAV)"
 short: "FAV"
 lang: "en"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-en-xml-2.xml"
+version: "2024-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240815/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240815-en-xml-9.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Telecommunications Installations
 
 (TIO)
 
-of 25 November 2015 (Status as of 15 January 2024)
+of 25 November 2015 (Status as of 15 August 2024)
 
 The Swiss Federal Council,
 
@@ -60,7 +60,7 @@ In this Ordinance:
 - m. *authorised representative* means any natural person or legal entity established in Switzerland that has received a written mandate from a manufacturer to act on its behalf in relation to specified tasks;
 - n. *importer* means any natural person or legal entity established in Switzerland that places a telecommunications installation from a third country on the Swiss market;
 - o. *distributor* means any natural person or legal entity in the supply chain, other than the manufacturer or the importer, who makes a telecommunications installation available on the market;
-- [tab] o<sup>bis</sup>.[^4] *fulfilment**-service provider* means any natural person or legal entity that, in the course of a business activity, offers any two of the following services: warehousing, packaging, addressing and shipping of products, without being the owner of such products; not included are postal services under Article 2 letter a of the Postal Services Act of 17 December 2010[^5] and any other services involving the movement of goods;
+- o<sup>bis</sup>.[^4] *fulfilment**-service provider* means any natural person or legal entity that, in the course of a business activity, offers any two of the following services: warehousing, packaging, addressing and shipping of products, without being the owner of such products; not included are postal services under Article 2 letter a of the Postal Services Act of 17 December 2010[^5] and any other services involving the movement of goods;
 - p.[^6] *economic operator* means any manufacturer, authorised representative, importer, distributor, fulfilment service provider or any other natural person or legal entity that is subject to obligations connected with manufacturing products, making products available on the market or putting products into service;
 - p<sup>bis</sup>.[^7] *information society service provider*means any natural person or legal entity that offers an information society service, i.e. any service normally provided for a consideration, at a distance, electronically and at the individual request of a recipient;
 - p. *economic operators* means the manufacturer, the authorised representative, the importer and the distributor;
@@ -84,7 +84,8 @@ An importer or a distributor is equivalent to a manufacturer if it:
 
 - a. places a telecommunications installation on the market under its name or its own trade mark; or
 - b. modifies an installation already placed on the market in such a way that compliance with this Ordinance may be affected.
-- [tab] <sup>9</sup> The repair of a telecommunications installation is equivalent to its operation.
+
+<sup>9</sup> The repair of a telecommunications installation is equivalent to its operation.
 
 ###### Art. 3 Interfaces
 
@@ -405,11 +406,14 @@ The following are exempted from the provisions in Chapter 2:
 
 ###### Art. 27 Authorisation for economic operators[^45]
 
-<sup>1</sup> Any person wishing to
+<sup>1</sup>
+
+Any person wishing to:
 
 - a. import radio equipment in accordance with Article 6 paragraph 2 or make such equipment available on the market in accordance with Article 26 paragraph 1; or
 - b. manufacture devices causing interference in accordance with Article 32*b* FMG,
-- [tab] must first obtain authorisation from OFCOM.[^46]
+
+must first obtain authorisation from OFCOM.[^46]
 
 <sup>1bis</sup> OFCOM may make authorisation subject to terms and conditions. It shall issue the required administrative regulations.[^47]
 
@@ -610,7 +614,7 @@ Until 12 June 2017, radio equipment that does not comply with this Ordinance may
 
 ###### Art. 44a[^79] Transitional provision to the Amendment of 23 November 2023
 
-Radio equipment that does not meet the requirements of Articles 7 paragraph 2<sup>bis</sup>, 19 paragraphs 2 letter d and 3 and 24*a* may be made available on the market until the following dates:
+Radio equipment that does not meet the requirements of Articles 7 paragraph 2<sup>bis</sup>, 19 paragraphs 2 letter d and 3 and 24*a* may be placed on the market until the following dates:[^80]
 
 - a. laptops: until 27 April 2026;
 - b. other radio equipment: until 27 December 2024.
@@ -635,7 +639,7 @@ Annex 1
 
 - 1.2 In the case of any reduction in size or enlargement of the conformity marking, these proportions must be retained.
 - **2.** **Foreign conformity marking**
-- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^80] is permitted. The illustration below is for information purposes only.
+- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^81] is permitted. The illustration below is for information purposes only.
 
 [Bild]
 
@@ -702,7 +706,7 @@ Annex 3
 - 2.1 The manufacturer shall take all the measures required to ensure that the production process and its monitoring guarantee the conformity of the manufactured radio equipment with the type described in the type examination certificate and with the applicable requirements of this Ordinance.
 - 2.2 The manufacturer shall take appropriate account of any changes in the radio equipment design or characteristics and changes in the harmonised standards or in other technical specifications by reference to which conformity of the radio equipment is declared.
 - **3** **Conformity marking and declaration of conformity**
-- 3.1 The manufacturer shall affix the conformity marking to each individual item of radio equipment that is in conformity with the type described in the type examination certificate and satisfies the applicable requirements of this Ordinance
+- 3.1 The manufacturer shall affix the conformity marking to each individual item of radio equipment that is in conformity with the type described in the type examination certificate and satisfies the applicable requirements of this Ordinance.
 - 3.2 The manufacturer shall issue a written declaration of conformity for each radio equipment model in accordance with Annex 5.
 - **4** **Authorised representative**
 - 4.1 The manufacturer’s obligations mentioned in point 4 may be fulfilled by its authorised representative on the manufacturer’s behalf and under its responsibility provided such obligations are specified in a mandate.
@@ -738,7 +742,7 @@ Annex 4
   - f. the quality records, such as inspection reports and test data, calibration data, reports concerning the qualifications of the personnel, etc.;
   - g. the means of monitoring the achievement of the required design and product quality and the effective operation of the quality system.
 - 3.3 The conformity assessment body shall assess the quality system to determine whether it satisfies the requirements referred to in point 3.2.
-- It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant standard designated by SECO (Annex 2 AccDO[^81]).
+- It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant standard designated by SECO (Annex 2 AccDO[^82]).
 - In addition to experience in quality management systems, the auditing team shall have at least one member experienced as an assessor in the relevant radio equipment field and radio equipment technology concerned, and knowledge of the applicable requirements of this Ordinance. The audit shall include an assessment visit to the manufacturer's premises. The auditing team shall review the technical documentation referred to in point 3.1 letter b to verify the manufacturer's ability to identify the applicable requirements of this Ordinance and to carry out the necessary examinations with a view to ensuring compliance of the radio equipment with those requirements.
 - The manufacturer or its authorised representative shall be notified of the decision.
 - The notification shall contain the conclusions of the audit and the reasoned assessment decision.
@@ -797,7 +801,7 @@ Annex 5
   - [tab] (Place and date of signature):
   - [tab] (Name, function) (Signature):
 
-<sup>2</sup> The declaration of conformity for radio equipment that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex VI of Directive 2014/53/EU[^82].
+<sup>2</sup> The declaration of conformity for radio equipment that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex VI of Directive 2014/53/EU[^83].
 
 Annex 6
 
@@ -810,7 +814,7 @@ Annex 6
 - – Hereby, [Name of manufacturer] declares that the radio equipment type [designation of type of radio equipment] is in compliance with the Ordinance of 25 November 2015 on Telecommunications Installations.
 - – The full text of the declaration of conformity is available at the following internet address: [exact address]
 
-<sup>2</sup> The simplified declaration of conformity for radio equipment bearing the foreign conformity marking in accordance with Annex 1 point 2 must be issued in accordance with the template in Annex VII to Directive 2014/53/EU[^83].
+<sup>2</sup> The simplified declaration of conformity for radio equipment bearing the foreign conformity marking in accordance with Annex 1 point 2 must be issued in accordance with the template in Annex VII to Directive 2014/53/EU[^84].
 
 [^1]: SR 784.10
 [^2]: SR 946.51
@@ -891,7 +895,8 @@ Annex 6
 [^77]: SR 734.26
 [^78]: SR 734.5
 [^79]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720). Correction of 15 Jan. 2024 (AS 2024 22).
-[^80]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
-[^81]: SR 946.512
-[^82]: Directive 2014/53/EU of the European Parliaments and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by OJ L 153, of 225.2014, p. 62
-[^83]: See footnote to Annex 5 para. 2.
+[^80]: Correction of 15 Aug. 2024 (AS 2024 415).
+[^81]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
+[^82]: SR 946.512
+[^83]: Directive 2014/53/EU of the European Parliaments and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by OJ L 153, of 225.2014, p. 62
+[^84]: See footnote to Annex 5 para. 2.
