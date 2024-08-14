@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-it-xml-3.xml"
+version: "2024-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240815/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240815-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di telecomunicazione
 
 (OIT)
 
-del 25 novembre 2015 (Stato 15 gennaio 2024)
+del 25 novembre 2015 (Stato 15 agosto 2024)
 
 Il Consiglio federale svizzero,
 
@@ -81,7 +81,8 @@ Un importatore o un distributore è equiparato a un fabbricante:
 
 - a. se immette in commercio un impianto di telecomunicazione con il proprio nome o marchio; o
 - b. se modifica un impianto già immesso in commercio tanto da pregiudicarne la conformità alla presente ordinanza.
-- [tab] <sup>9</sup> La riparazione di un impianto di telecomunicazione è equiparata a un esercizio.
+
+<sup>9</sup> La riparazione di un impianto di telecomunicazione è equiparata a un esercizio.
 
 ###### Art. 3 Interfacce
 
@@ -131,7 +132,7 @@ Gli impianti di radiocomunicazione devono essere costruiti in modo da garantire:
 L’UFCOM stabilisce i requisiti essenziali supplementari applicabili, come pure gli impianti di radiocomunicazione o le classi d’impianti ai quali essi si riferiscono, tenendo conto degli atti delegati corrispondenti della Commissione europea. I requisiti essenziali supplementari sono i seguenti:[^15]
 
 - a.[^16] gli impianti devono essere compatibili, oltre che con i dispositivi di ricarica di cui al capoverso 2<sup>bis</sup>, con ulteriori accessori;
-- a.<sup>bis</sup>[^17] gli impianti di radiocomunicazione ricaricabili senza cavo che sono ampiamente disponibili sul mercato devono poter essere ricaricati con un caricatore a induzione o a risonanza magnetica;
+- a<sup>bis</sup>. [^17] gli impianti di radiocomunicazione ricaricabili senza cavo che sono ampiamente disponibili sul mercato devono poter essere ricaricati con un caricatore a induzione o a risonanza magnetica;
 - b. gli impianti devono interagire con altre apparecchiature radio via rete;
 - c. gli impianti possono essere collegati ad interfacce del corrispondente tipo in Svizzera;
 - d. gli impianti non devono danneggiare la rete o il suo funzionamento, né abusare delle risorse della rete arrecando quindi un deterioramento inaccettabile del servizio;
@@ -530,11 +531,12 @@ In caso di modifiche sostanziali delle norme o prescrizioni tecniche applicabili
 
 <sup>1</sup> L’UFCOM può esigere dagli operatori economici i documenti e le informazioni che dimostrano la conformità degli impianti di telecomunicazione alle disposizioni della presente ordinanza e alle proprie prescrizioni, nonché la consegna gratuita dei pertinenti impianti per esaminarli o farli esaminare da uno dei laboratori ai sensi dell’articolo 17.
 
-<sup>2</sup> In occasione dei controlli l’utilizzatore deve presentare:
+<sup>2</sup>
 
-a. la documentazione in suo possesso relativa agli impianti di telecomunicazione; e
+In occasione dei controlli l’utilizzatore deve presentare:
 
-b. le informazioni utili che permettono di identificare la persona responsabile della messa a disposizione sul mercato.
+- a. la documentazione in suo possesso relativa agli impianti di telecomunicazione; e
+- b. le informazioni utili che permettono di identificare la persona responsabile della messa a disposizione sul mercato.
 
 ###### Art. 38 Prove di laboratorio
 
@@ -589,7 +591,7 @@ L’ordinanza del 14 giugno 2002[^69] sugli impianti di telecomunicazione è abr
 
 ###### Art. 43 Modifica di altri atti
 
-<sup>1</sup> e <sup>2</sup> ...[^70]
+<sup>1 e <sup>2</sup></sup> ...[^70]
 
 ###### Art. 44 Disposizioni transitorie
 
@@ -607,7 +609,7 @@ Possono ancora essere immessi in commercio fino al 12 giugno 2017 gli impianti d
 
 ###### Art. 44a[^76] Disposizione transitoria della modifica del 23 novembre 2023
 
-Gli impianti di radiocomunicazione che non soddisfano i requisiti di cui agli articoli 7 capoverso 2<sup>bis</sup>, 19 capoverso 2 lettera d e 3 nonché 24*a*, possono essere messi a disposizione sul mercato fino alle seguenti date:
+Gli impianti di radiocomunicazione che non soddisfano i requisiti di cui agli articoli 7 capoverso 2<sup>bis</sup>, 19 capoverso 2 lettera d e 3 nonché 24*a*, possono essere immessi in commercio fino alle seguenti date:[^77]
 
 - a. laptop: fino al 27 aprile 2026;
 - b. altri impianti di radiocomunicazione: fino al 27 dicembre 2024.
@@ -632,7 +634,7 @@ Allegato 1
 
 - 1.2 In caso di riduzione o di ingrandimento del marchio di conformità, devono essere mantenute le sue proporzioni.
 - **2.** **Marchio di conformità estero**
-- 2.1 È ammesso il marchio di conformità definito nell’allegato II del regolamento (CE) n. 765/2008<sup>[^77]</sup>. L’illustrazione ha carattere informativo.
+- 2.1 È ammesso il marchio di conformità definito nell’allegato II del regolamento (CE) n. 765/2008<sup>[^78]</sup>. L’illustrazione ha carattere informativo.
 
 [Bild]
 
@@ -704,7 +706,6 @@ Allegato 3
 - **4** **Mandatario**
 - 4.1 Gli obblighi del fabbricante previsti nel numero 3 possono essere adempiuti dal suo mandatario, a suo nome e sotto la sua responsabilità, purché siano specificati nel mandato.
 - 4.2 La progettazione e la produzione di impianti di radiocomunicazione nonché la redazione della documentazione tecnica non possono essere delegate al mandatario.
-- [tab]
 
 Allegato 4
 
@@ -736,7 +737,7 @@ Allegato 4
   - f. della documentazione in materia di qualità, quale i rapporti d’ispezione, i dati sulle prove, le tarature, i rapporti sulle qualifiche del personale ecc.;
   - g. dei mezzi di controllo che permettano di verificare che gli obiettivi in materia di qualità di progettazione e del prodotto siano soddisfatti e che il sistema di qualità funzioni correttamente.
 - 3.3 L’organismo di valutazione della conformità valuta il sistema di qualità per determinare se soddisfa i requisiti di cui al numero 3.2.
-- Esso presume la conformità a tali requisiti per gli elementi dei sistemi di qualità che sono conformi alle relative specificazioni della norma applicabile designata dalla SECO (allegato 2 OAccD[^78]).
+- Esso presume la conformità a tali requisiti per gli elementi dei sistemi di qualità che sono conformi alle relative specificazioni della norma applicabile designata dalla SECO (allegato 2 OAccD[^79]).
 - Il gruppo d’ispettori deve avere esperienza dei sistemi di gestione della qualità, conoscere i requisiti applicabili della presente ordinanza e contare almeno un membro con esperienza nella valutazione del settore e nella tecnologia degli impianti di radiocomunicazione oggetto della valutazione. L’ispezione deve comprendere una visita di valutazione agli impianti del fabbricante. Gli ispettori esaminano la documentazione tecnica di cui al numero 3.1 b per controllare la capacità del fabbricante a soddisfare i requisiti della presente ordinanza che lo riguardano e a effettuare le prove necessarie per garantire la conformità degli impianti di radiocomunicazione a tali requisiti.
 - La decisione viene notificata al fabbricante o al suo mandatario.
 - La notifica contiene le conclusioni dell’ispezione e la decisione di valutazione motivata.
@@ -795,7 +796,7 @@ Allegato 5
   - [tab] (luogo e data del rilascio):
   - [tab] (nome, funzione) (firma):
 
-<sup>2</sup> La dichiarazione di conformità per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VI della direttiva 2014/53/UE<sup>[^79]</sup>.
+<sup>2</sup> La dichiarazione di conformità per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VI della direttiva 2014/53/UE<sup>[^80]</sup>.
 
 Allegato 6
 
@@ -808,65 +809,65 @@ Allegato 6
 - – Il richiedente, [nome del fabbricante], dichiara che l’impianto di radiocomunicazione del tipo [descrizione del tipo] è conforme all’ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione.
 - – Il testo completo della dichiarazione di conformità è disponibile all’indirizzo Internet seguente: [indirizzo esatto]
 
-<sup>2</sup> La dichiarazione di conformità abbreviata per un impianto di radiocomunicazione recante il marchio di conformità estero conformemente all’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE<sup>[^80]</sup>.
+<sup>2</sup> La dichiarazione di conformità abbreviata per un impianto di radiocomunicazione recante il marchio di conformità estero conformemente all’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE<sup>[^81]</sup>.
 
 [^1]: RS 784.10
 [^2]: RS 946.51
-[^3]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^4]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^3]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^4]: Introdotta dalla cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
 [^5]: RS 783.0
-[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
-[^7]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^6]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^7]: Introdotta dalla cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
 [^8]: Queste prescrizioni possono essere consultate o ottenute dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch
 [^9]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, o presso l’ASUT, Klösterlistutz 8, 3013 Berna.
 [^10]: Questo elenco può essere consultato o ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch
-[^11]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^11]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^12]: RS 734.26
 [^13]: RS 734.5
-[^14]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^15]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^16]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^17]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^18]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^14]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^15]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^16]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^17]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^18]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
 [^19]: In vigore dal 12 giu. 2018 (vedi art. 45 cpv. 2).
-[^20]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^22]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^20]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^21]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^22]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
 [^23]: RS 946.512
-[^24]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
-[^25]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^26]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^27]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^24]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^25]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^26]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^27]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^28]: RS 311.0
-[^29]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
-[^30]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
-[^31]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
-[^32]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^33]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^34]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^29]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^30]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^31]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^32]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^33]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^34]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^35]: RS 784.102.1
-[^36]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^37]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^36]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^37]: Introdotta dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
 [^38]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, versione della GU L 212 del 22.8.2018, pag. 1.
 [^39]: RS 0.784.403.1
 [^40]: RS 734.26
 [^41]: RS 734.5
-[^42]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^43]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^44]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^45]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^46]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
-[^47]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^48]: Introdotto dal n. I dell’O del 18 nov. 2020 (RU 2020 6213). Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^42]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^43]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^44]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^45]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^46]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^47]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^48]: Introdotto dalla cifra I dell’O del 18 nov. 2020 (RU 2020 6213). Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^49]: RS 784.102.1
-[^50]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^50]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^51]: RS 784.102.1
-[^52]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^52]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^53]: RS 784.102.1
-[^54]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^54]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
 [^55]: RS 734.26
 [^56]: RS 734.5
-[^57]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^57]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^58]: RS 784.102.1
 [^59]: RS 734.26
 [^60]: RS 734.5
@@ -877,16 +878,17 @@ Allegato 6
 [^65]: RS 734.26
 [^66]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^67]: RS 510.518.1
-[^68]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^69]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
+[^68]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^69]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 cifra II, 2008 1903, 2009 5837 6243 all. 3 cifra II n. 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
 [^70]: Le mod. possono essere consultate alla RU 2016 179.
-[^71]: [RU 2002 2086; 2003 4771; 2005 677; 2007 995, 7085 n. II; 2008 1903; 2009 5837, 6243 all. 3 n. II 7; 2012 6561; 2014 4169; 2016 119 art. 30 cpv. 2 lett. e]
-[^72]: [RU 1997 1016; 2000 734art. 19 n. 2,762 n. I 3; 2007 4477 n. IV 23; 2009 6243 all. 3 n. II 4; 2010 2583 all. 4 n. II 1,2749 n. I 1; 2013 3509 all. n. 2. RU 2016 105 art. 29]
+[^71]: [RU 2002 2086; 2003 4771; 2005 677; 2007 995, 7085 cifra II; 2008 1903; 2009 5837, 6243 all. 3 cifra II n. 7; 2012 6561; 2014 4169; 2016 119 art. 30 cpv. 2 lett. e]
+[^72]: [RU 1997 1016; 2000 734art. 19 n. 2,762 cifra I n. 3; 2007 4477 cifra IV n. 23; 2009 6243 all. 3 cifra II n. 4; 2010 2583 all. 4 cifra II n. 1,2749 cifra I n. 1; 2013 3509 all. n. 2. RU 2016 105 art. 29]
 [^73]: [RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
 [^74]: RS 734.26
 [^75]: RS 734.5
-[^76]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720). Correzione del 15 gen. 2024 (RU 2024 22).
-[^77]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
-[^78]: RS 946.512
-[^79]: Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014, pag. 62.
-[^80]: Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
+[^76]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720). Correzione del 15 gen. 2024 (RU 2024 22).
+[^77]: Correzione del 15 ago. 2024 (RU 2024 415).
+[^78]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
+[^79]: RS 946.512
+[^80]: Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014, pag. 62.
+[^81]: Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
