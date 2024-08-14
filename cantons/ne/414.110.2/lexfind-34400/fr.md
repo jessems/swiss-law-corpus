@@ -3,200 +3,140 @@ jurisdiction: "NE"
 number: "414.110.2"
 title: "Règlement concernant le projet pilote pour la maturité professionnelle flexible anticipée"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/232303/fr"
+version: "2024-08-15"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.2.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34400"
-format: "pdf"
+format: "portal-html"
 ---
 
-414.110.2
-6
-juillet
-2023
+6 juillet 2023
 
-Règlement
-concernant le projet pilote pour la maturité
-professionnelle flexible anticipée
+Règlement concernant le projet pilote pour la maturité professionnelle flexible anticipée
 
-État au
-1er août 2023
+[^1]
 
-La conseillère d’État, cheffe du Département de la formation, de la digitalisation
-et des sports,
-vu le règlement général des filières de maturité professionnelle, du 1er juillet
-20151) ;
+État au 15 août 2024
+
+La conseillère d’État, cheffe du Département de la formation, de la digitalisation et des sports,
+
+vu le règlement général des filières de maturité professionnelle, du 1<sup>er</sup> juillet 2015[^2] ;
+
 sur la proposition du service des formations postobligatoires et de l'orientation,
+
 arrête :
 
-Section 1 : Dispositions générales
-Objet
+# Section 1 : Dispositions générales
 
-Article premier 1La présente directive porte sur l'organisation et les conditions
-d'admission au cours de maturité professionnelle santé et social flexible
-anticipée (ci-après : MP anticipée).
-2
+###### Article premier Objet
 
-Le pôle Santé et Social du Centre de formation professionnelle neuchâtelois
-peut proposer aux personnes en formation en mode dual un cours de
-préparation à l'examen d'admission en filière MP anticipée.
-3
+<sup>1</sup> La présente directive porte sur l'organisation et les conditions d'admission au cours de maturité professionnelle santé et social flexible anticipée (ci-après : MP anticipée).
 
-Le règlement général des filières de maturité professionnelle est applicable
-pour le surplus.
-Durée
+<sup>2</sup> Le pôle Santé et Social du Centre de formation professionnelle neuchâtelois peut proposer aux personnes en formation en mode dual un cours de préparation à l'examen d'admission en filière MP anticipée.
 
-Art. 2 1En orientation santé et social, les cours de MP anticipée ont lieu sur
-deux ans : la première année commence lors de la 3ème année d’apprentissage
-CFC et la deuxième année se déroule après l’obtention du CFC.
-2
+<sup>3</sup> Le règlement général des filières de maturité professionnelle est applicable pour le surplus.
 
-Le cours se déroule sur deux journées par semaine la première année et trois
-journées la deuxième année.
-Contenu
+###### Art. 2 Durée
 
-Art. 3 1Le cours couvre toutes les branches de la maturité professionnelle
-orientation santé-social.
-2
+<sup>1</sup> En orientation santé et social, les cours de MP anticipée ont lieu sur deux ans : la première année commence lors de la 3ème année d’apprentissage CFC et la deuxième année se déroule après l’obtention du CFC.
 
-Les personnes en formation sont dispensées de l’enseignement de la culture
-générale en 3ème année. Toutefois, elles ne sont pas dispensées de l’examen de
-culture générale, au sens de la directive du service des formations
-postobligatoires et de l'orientation (ci-après : le service).
-Accessibilité
+<sup>2</sup> Le cours se déroule sur deux journées par semaine la première année et trois journées la deuxième année.
 
-Art. 4 Le cours est accessible, sur inscription, à toute personne qui accomplit
-une formation de trois ans, en voie duale CFC d’assistant-e en pharmacie,
-d’assistant-e en soins et santé communautaire et d’assistant-e socio-éducatifve dans le canton de Neuchâtel.
+###### Art. 3[^3] Contenu
 
-FO 2023 No 29
-1) RSN 414.110.1
+<sup>1</sup> Le cours couvre toutes les branches de la maturité professionnelle orientation santé-social.
 
-1
+<sup>2</sup> Les personnes en formation sont dispensées de l’enseignement de la culture générale en 3<sup>ème</sup> année d’apprentissage, ainsi que de l’examen de culture générale, sous réserve des conditions particulières prévues par la directive du service des formations postobligatoires et de l'orientation (ci-après : le service).
 
-414.110.2
-Section 2 : Inscription et admission
-Admission
+###### Art. 4 Accessibilité
 
-Art. 5 Sont admises en filière de MP anticipée, les personnes en 3ème année
-de formation selon l’article 4 qui peuvent attester de la réussite de l'examen
-d'admission à cette filière.
+Le cours est accessible, sur inscription, à toute personne qui accomplit une formation de trois ans, en voie duale CFC d’assistant-e en pharmacie, d’assistant-e en soins et santé communautaire et d’assistant-e socio-éducatif-ve dans le canton de Neuchâtel.
 
-Cas particuliers
+# Section 2 : Inscription et admission
 
-Art. 6 Les candidat-e-s d'autres provenances ou qui ne remplissent pas les
-critères d'admission peuvent être admis-es sur dossier par la direction du pôle.
+###### Art. 5 Admission
 
-Autorisation
+Sont admises en filière de MP anticipée, les personnes en 3<sup>ème</sup> année de formation selon l’article 4 qui peuvent attester de la réussite de l'examen d'admission à cette filière.
 
-Art. 7 1La personne en formation sous contrat d’apprentissage doit obtenir
-l'autorisation de sa ou son responsable de formation pour s’inscrire en MP
-anticipée.
-2
+###### Art. 6 Cas particuliers
 
-Si la ou le responsable de formation n'est pas satisfait-e des prestations de la
-personne en formation dans l'entreprise, elle ou il peut s'opposer à cette
-inscription, même si les conditions d'admission sont remplies (article 20, alinéa
-3, OFPr).
-3
+Les candidat-e-s d'autres provenances ou qui ne remplissent pas les critères d'admission peuvent être admis-es sur dossier par la direction du pôle.
 
-En cas de litige entre les parties dans l'appréciation de la situation, le différend
-est porté devant le service qui statue.
-Le cours est suivi sans qu’une retenue ne soit opérée sur le salaire ou les
-heures de travail.
-4
+###### Art. 7 Autorisation
 
-Fréquentation
+<sup>1</sup> La personne en formation sous contrat d’apprentissage doit obtenir l'autorisation de sa ou son responsable de formation pour s’inscrire en MP anticipée.
 
-Art. 8 1Une fois admise, la personne en formation a l'obligation de suivre
-toutes les leçons du cours.
-2
+<sup>2</sup> Si la ou le responsable de formation n'est pas satisfait-e des prestations de la personne en formation dans l'entreprise, elle ou il peut s'opposer à cette inscription, même si les conditions d'admission sont remplies (article 20, alinéa 3, OFPr).
 
-En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, la
-direction du pôle peut prononcer le renvoi du cours.
+<sup>3</sup> En cas de litige entre les parties dans l'appréciation de la situation, le différend est porté devant le service qui statue.
 
-Section 3 : Notation, promotion, exclusion
-Évaluation
+<sup>4</sup> Le cours est suivi sans qu’une retenue ne soit opérée sur le salaire ou les heures de travail.
 
-Art. 9 Toutes les branches font l’objet d’une évaluation continue au moyen de
-notes.
+###### Art. 8 Fréquentation
 
-Moyenne
-semestrielle
+<sup>1</sup> Une fois admise, la personne en formation a l'obligation de suivre toutes les leçons du cours.
 
-Art. 10 Pour chaque branche, la moyenne semestrielle correspond à la
-moyenne des résultats obtenus arrondie au demi ou à l'entier.
+<sup>2</sup> En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, la direction du pôle peut prononcer le renvoi du cours.
 
-Moyenne générale Art. 11
+# Section 3 : Notation, promotion, exclusion
 
-La moyenne générale est la moyenne des moyennes semestrielles
-arrondie au dixième.
+###### Art. 9 Évaluation
 
-Promotion
+Toutes les branches font l’objet d’une évaluation continue au moyen de notes.
 
-Art. 12 Pour être promue dans le semestre subséquent, la personne en
-formation doit obtenir les résultats cumulatifs suivants :
-a) obtenir dans les branches de maturité professionnelle :
-- une moyenne générale égale ou supérieure à 4.0 ;
-- pas plus de deux moyennes de branche inférieures à 4.0 ;
-- une somme des écarts entre les notes insuffisantes et la note 4.0 inférieure
-ou égale à 2.0.
-b) le ou la responsable de la personne en formation peut s’opposer à la
-poursuite de la formation au 2ème semestre si les prestations en entreprise
-ne donnent pas satisfaction.
+###### Art. 10 Moyenne semestrielle
 
-2
+Pour chaque branche, la moyenne semestrielle correspond à la moyenne des résultats obtenus arrondie au demi ou à l'entier.
 
-414.110.2
-Exclusion
+###### Art. 11 Moyenne générale
 
-Art. 13 1En cas de non promotion à la fin du 1er, du 2ème ou du 3ème semestre,
-la personne en formation est exclue de la filière.
-Suite à un échec, la personne en formation peut, moyennant l’obtention de son
-CFC, s’inscrire en maturité professionnelle santé-social post-CFC en 1 ou en 2
-ans ; il n’est pas tenu compte de son échec dans sa nouvelle voie.
-2
+La moyenne générale est la moyenne des moyennes semestrielles arrondie au dixième.
 
-Promotion
-conditionnelle
+###### Art. 12 Promotion
 
-Art. 14 La direction peut accorder une promotion conditionnelle lorsque, pour
-cause de maladie, ou de circonstances particulières, les résultats ne
-répondraient pas aux conditions de promotion.
+Pour être promue dans le semestre subséquent, la personne en formation doit obtenir les résultats cumulatifs suivants :
 
-Section 4 : Procédures de qualification et titre
-Procédures de
-qualification
+- a) obtenir dans les branches de maturité professionnelle :
+  - une moyenne générale égale ou supérieure à 4.0 ;
+  - pas plus de deux moyennes de branche inférieures à 4.0 ;
+  - une somme des écarts entre les notes insuffisantes et la note 4.0 inférieure ou égale à 2.0.
+- b) le ou la responsable de la personne en formation peut s’opposer à la poursuite de la formation au 2<sup>ème</sup> semestre si les prestations en entreprise ne donnent pas satisfaction.
 
-Art. 15 L’organisation, l’admission, les branches et les conditions de réussite
-aux procédures de qualification et d’obtention du titre sont celles prévues par le
-règlement général des filières de maturité professionnelle, en particulier les
-articles concernant la maturité professionnelle orientation santé-social.
+###### Art. 13 Exclusion
 
-Passage en voie
-CFC
+<sup>1</sup> En cas de non promotion à la fin du 1<sup>er</sup>, du 2<sup>ème</sup> ou du 3<sup>ème</sup> semestre, la personne en formation est exclue de la filière.
 
-Art. 16 1En cas d’abandon ou d’échec en voie MP anticipée, la personne en
-formation qui désire continuer en voie CFC est tenue, sous réserve des
-conditions particulières prévues par la directive du service, de :
-a) rattraper le contenu du cours de culture générale de troisième année ;
-b) réaliser le travail personnel (TPA) ;
-c) passer l’examen final de culture générale.
-Le rattrapage et le TPA s’effectuent sous le contrôle d’un-e enseignant-e de
-culture générale.
-2
+<sup>2</sup> Suite à un échec, la personne en formation peut, moyennant l’obtention de son CFC, s’inscrire en maturité professionnelle santé-social post-CFC en 1 ou en 2 ans ; il n’est pas tenu compte de son échec dans sa nouvelle voie.
 
-Le CFC ne peut être délivré qu’après l’achèvement avec succès de la
-procédure précitée.
-3
+###### Art. 14 Promotion conditionnelle
 
-Section 5 : Disposition finale
-Entrée en vigueur
+La direction peut accorder une promotion conditionnelle lorsque, pour cause de maladie, ou de circonstances particulières, les résultats ne répondraient pas aux conditions de promotion.
 
-Art. 17 1Le présent règlement entre en vigueur le 1er août 2023 et porte effet
-jusqu’en juillet 2027.
-2
+# Section 4 : Procédures de qualification et titre
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 15 Procédures de qualification
 
-3
+L’organisation, l’admission, les branches et les conditions de réussite aux procédures de qualification et d’obtention du titre sont celles prévues par le règlement général des filières de maturité professionnelle, en particulier les articles concernant la maturité professionnelle orientation santé-social.
+
+###### Art. 16 Passage en voie CFC
+
+<sup>1</sup> En cas d’abandon ou d’échec en voie MP anticipée, la personne en formation qui désire continuer en voie CFC est tenue, sous réserve des conditions particulières prévues par la directive du service, de :
+
+- a) rattraper le contenu du cours de culture générale de troisième année ;
+- b) réaliser le travail personnel (TPA) ;
+- c) passer l’examen final de culture générale.
+
+<sup>2</sup> Le rattrapage et le TPA s’effectuent sous le contrôle d’un-e enseignant-e de culture générale.
+
+<sup>3</sup> Le CFC ne peut être délivré qu’après l’achèvement avec succès de la procédure précitée.
+
+# Section 5 : Disposition finale
+
+###### Art. 17 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> août 2023 et porte effet jusqu’en juillet 2027.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2023 No 29
+[^2]: RSN 414.110.1
+[^3]: Teneur selon A du 12 juin 2024 (FO 2024 N° 25) avec effet au 15 août 2024
