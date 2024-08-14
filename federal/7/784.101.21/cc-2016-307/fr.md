@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2024-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240115-fr-xml-2.xml"
+version: "2024-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240815/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240815-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (État le 15 janvier 2024)
+du 26 mai 2016 (État le 15 août 2024)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -128,7 +128,7 @@ Les installations de radiocommunication soumises aux exigences essentielles addi
 
 ###### Art. 10c[^17] Disposition transitoire relative à la modification du 1<sup>er</sup> janvier 2024
 
-Les installations de radiocommunication soumises aux spécifications techniques définies à l’art. 7, al. 2<sup>bis</sup>, en relation avec l’annexe 7, ch. 1.1 à 1.12, mais qui ne les remplissent pas, peuvent être mises à disposition sur le marché jusqu’au 27 décembre 2024, les installations de radiocommunication visées au ch. 1.13 peuvent l’être jusqu’au 27 avril 2026.
+Les installations de radiocommunication soumises aux spécifications techniques définies à l’art. 7, al. 2<sup>bis</sup>, en relation avec l’annexe 7, ch. 1.1 à 1.12, mais qui ne les remplissent pas, peuvent être mises sur le marché jusqu’au 27 décembre 2024, les installations de radiocommunication visées au ch. 1.13 peuvent l’être jusqu’au 27 avril 2026.
 
 ###### Art. 11 Entrée en vigueur
 
@@ -247,7 +247,8 @@ Annexe 4
   - b. à l’échéance de sa durée de validité, si celle-ci est limitée;
   - c. au décès de son titulaire ou, s’il s’agit d’une personne morale, à la dissolution de celle-ci.
 - 4.3 L’OFCOM détermine si l’extinction d’une homologation en vertu du ch. 4.2, let. a et c, a des effets sur les installations de radiocommunication qui ont déjà été mises sur le marché, sont mises en place ou exploitées. Dans son analyse, il tient dûment compte des risques ainsi que de la nécessité de protéger les investissements des autorités concernées.
-- **4***a* **Révocation de l’homologation**
+
+## 4a Révocation de l’homologation
 
 L’OFCOM peut révoquer l’homologation pour de justes motifs sans dédommagement, en tenant compte des risques et de la protection des investissements, notamment en cas de:
 
@@ -390,7 +391,7 @@ Annexe 7
 [^14]: [RO 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
 [^15]: Introduit par le ch. I de l’O de l’OFCOM du 12 nov. 2019 (RO 2019 4241). Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 27 juil. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3563).
 [^16]: Introduit par le ch. I de l’O de l’OFCOM du 21 juil. 2022 (RO 2022 437). Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 23 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 721).
-[^17]: Introduit par le ch. I de l’O de l’OFCOM du 23 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 721). Erratum du 15 janv. 2024 (RO 2024 23).
+[^17]: Introduit par le ch. I de l’O de l’OFCOM du 23 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 721). Erratum du 15 août 2024 (RO 2024 416).
 [^18]: Le texte de l’accord peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consulté gratuitement à l’adresse Internet suivante: www.rainwat.bipt.be
 [^19]: 2000/637/CE: Décision de la Commission du 22 septembre 2000 relative à l’application de l’art. 3, par. 3, point e), de la directive 1999/5/CE aux équipements hertziens soumis à l’Accord régional relatif aux services radiotéléphoniques dans la navigation intérieure, version du JO L 269 du 21.10.2000, p. 50.
 [^20]: RS 0.747.363.33
