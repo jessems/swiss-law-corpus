@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2024-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240430/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240430-fr-xml-4.xml"
+version: "2024-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240816/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240816-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 30 avril 2024)
+du 11 novembre 2015 (État le 16 août 2024)
 
 Le Conseil fédéral suisse,
 
@@ -643,6 +643,6 @@ Annexe 7
 [^48]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 [^49]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^50]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
-[^51]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/606 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^51]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/422 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^52]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/817 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^53]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/177 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
