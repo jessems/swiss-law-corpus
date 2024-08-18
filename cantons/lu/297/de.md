@@ -1,48 +1,44 @@
 ---
 jurisdiction: "LU"
 number: "297"
-title: "Beschluss über die Vereinigung der Betreibungskreise Udligenswil und Meierskappel zu einem Betreibungskreis"
+title: "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Gisikon-Honau-Root und Udligenswil-Meierskappel zu einem Betreibungskreis"
 lang: "de"
-version: "1997-04-20"
-source: "https://srl.lu.ch/api/de/texts_of_law/297/versions/2464/show_as_json"
+version: "2024-08-19"
+source: "https://srl.lu.ch/api/de/texts_of_law/297/versions/4247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10354"
 format: "lexwork"
 ---
 
 297
 
-Beschluss<br>über die Vereinigung der Betreibungskreise Udligenswil und Meierskappel zu einem Betreibungskreis
+Beschluss<br>über die Genehmigung der Vereinigung der Betreibungskreise Gisikon-Honau-Root und Udligenswil-Meierskappel zu einem Betreibungskreis
 
-vom 15.04.1997 (Stand 20.04.1997)
+vom 19.08.2024 (Stand 19.08.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
 gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^1],
 
-auf Antrag des Justizdepartementes,
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
 ###### Ziff. 1
 
-<sup>1</sup> Die Einwohnergemeinden Udligenswil und Meierskappel werden zu einem einzigen Betreibungskreis Udligenswil-Meierskappel vereinigt.
+<sup>1</sup> Der Beschluss der Gemeinderäte von Gisikon, Honau, Root, Udligenswil und Meierskappel über die Vereinigung der Betreibungskreise Gisikon-Honau-Root und Udligenswil-Meierskappel per 1. September 2024 zu einem Betreibungskreis wird genehmigt.
 
-###### Ziff. 2
-
-<sup>1</sup> Dieser Beschluss ist im Kantonsblatt zu veröffentlichen.
-
-K 1997 1152 | G 1997 138
+G 2024-050
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 15.04.1997 | 20.04.1997 | Erstfassung | K 1997 1152 \| G 1997 138 |
+| Erlass | 19.08.2024 | 19.08.2024 | Erstfassung | G 2024-050 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 15.04.1997 | 20.04.1997 | Erlass | Erstfassung | K 1997 1152 \| G 1997 138 |
+| 19.08.2024 | 19.08.2024 | Erlass | Erstfassung | G 2024-050 |
 
 [^1]: SRL Nr. 290
