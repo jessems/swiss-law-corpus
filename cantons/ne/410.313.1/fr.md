@@ -1,69 +1,69 @@
 ---
 jurisdiction: "NE"
 number: "410.313.1"
-title: "Arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2023-2024"
+title: "Arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2024-2025"
 lang: "fr"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/232266/fr"
+version: "2024-08-19"
+source: "https://www.lexfind.ch/tolv/245597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11703"
 format: "pdf"
 ---
 
 410.313.1
-8
-février
-2023
+17
+janvier
+2024
 
 Arrêté
 définissant les grilles horaires de la scolarité obligatoire
-pour l’année scolaire 2023-2024
+pour l’année scolaire 2024-2025
 
 État en
-août 2023
+août 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831) ;
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842) ;
-vu le décret portant adhésion à la convention scolaire romande (CSR), du 24 juin
-20083) ;
+vu le décret portant adhésion à la convention scolaire romande (CSR), du 24
+juin 20083) ;
 sur la proposition de la conseillère d'État, cheffe du Département de la formation,
 de la digitalisation et des sports,
 arrête :
 
-Article premier Le projet global de formation des élèves, ce qu'ils et elles doivent
-apprendre durant leur scolarité obligatoire ainsi que les niveaux à atteindre à la fin
-de chaque cycle (fin de 4e, 8e et 11e années) sont définis dans le Plan d'études
-romand (PER).
+Article premier Le projet global de formation des élèves, ce qu'ils et elles
+doivent apprendre durant leur scolarité obligatoire ainsi que les niveaux à
+atteindre à la fin de chaque cycle (fin de 4e, 8e et 11e années) sont définis dans
+le Plan d'études romand (PER).
 Art. 2 La grille horaire hebdomadaire des périodes attribuées aux élèves est
 définie dans l'annexe 1 du présent arrêté.
 Art. 3 La grille horaire hebdomadaire des périodes d'encadrement est définie
 dans l'annexe 2 du présent arrêté.
-Art. 4 1Dès la rentrée scolaire d’août 2023, une période de Médias, science
-informatique et usages (MIU) est introduite dans la grille horaire de 8e année.
+Art. 4 1Dès la rentrée scolaire d’août 2024, une période de Médias, science
+informatique et usages (MIU) est introduite dans la grille horaire de 9e année.
 2
 
-Cette introduction, qui a débuté pour la 7e année en août 2022, sera étendue aux
-années 9 et 10 de manière échelonnée jusqu’en 2025.
+Cette introduction, qui a débuté pour la 7e année en août 2022, sera étendue
+en 10e année dès le mois d’août 2025.
 Art. 5 L’arrêté définissant les grilles horaires de la scolarité obligatoire pour
-l'année scolaire 2022-2023, du 19 janvier 20224), est abrogé.
+l'année scolaire 2023-2024, du 8 février 20234), est abrogé.
 Art. 6
+2025.
 
 1
 
-Le présent arrêté entre en vigueur au début de l'année scolaire 2023-2024.
+Le présent arrêté entre en vigueur au début de l'année scolaire 2024-
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-FO 2023 No 6
+FO 2024 No 3
 1) RSN 410.23
 2) RSN 410.10
 3) RSN 410.179
-4) FO 2022 N° 6
+4) FO 2023 N° 6
 
-Annexe 1 à l'arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2023-2024 - Grille horaire des périodes attribuées aux élèves
+Annexe 1 à l'arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2024-2025 - Grille horaire des périodes attribuées aux élèves
 Domaines disciplinaires et disciplines
 ART
 MUS
@@ -291,6 +291,8 @@ Années
 1
 
 1
+1
+1
 
 10e
 11e
@@ -363,9 +365,6 @@ MTR
 26
 1
 
-REX
-ACF
-
 26
 1
 
@@ -381,9 +380,32 @@ ACF
 31
 1
 
-33
+34
 
 33
+
+16
+
+20
+
+27
+
+27
+
+28
+
+28
+
+32
+
+32
+
+34
+
+33
+
+REX
+ACF
 
 3
 2
@@ -391,44 +413,6 @@ ACF
 34/35
 
 8)
-
-16
-
-20
-
-27
-5)
-
-2)
-
-6)
-
-3)
-
-7)
-
-Discipline à niveaux
-Discipline à choix à niveaux
-MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de Civisme.
-4)
-Pour les options professionnelles, compter la ligne POR en plus d’une option pour le total ;
-pour les options académiques, ne considérer qu'une ligne pour le total.
-
-27
-
-28
-
-28
-
-32
-
-32
-
-33
-
-33
-
-34/35
 
 Les options professionnelles sont données sur un semestre ; l’élève suit donc deux options sur l’année
 Options langues modernes : italien ou espagnol
@@ -438,26 +422,49 @@ Quota de périodes calculé sur la base des effectifs des années 9 à 11
 
 1)
 
+5)
+
+2)
+
+6)
+
+Discipline à niveaux
+Discipline à choix à niveaux
+3)
+MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de Civisme.
+4)
+Pour les options professionnelles, compter la ligne POR en plus d’une option pour le total ;
+pour les options académiques, ne considérer qu'une ligne pour le total.
+
+34/35
+
+7)
+
 Années
 
 Domaines
 disciplinaires
 et disciplines
+ère
+e
 e
 Annexe 2 à l'arrêté
 définissant
 les grilles
-horaires de la scolarité
-des périodes d'encadrement
-1ère obligatoire
-2e
-3e pour
-4e l’année
-5e 6e scolaire
-7e 8e 2023-2024
+horaires de la scolarité1obligatoire
+scolaire
+2024-2025
+périodes
+d'encadrement
+2e pour l’année
+3e
+4e
+5e
+6e - Grille7horaire
+8des
 9e
-10e - Grille
-11horaire
+10e
+11e
 Arts
 Musique
 Arts visuels
@@ -532,10 +539,24 @@ FGE
 3
 3
 
+6
+1
+1
 4
+3
+3
+
+6
 1
 1
-2
+4
+3
+3
+
+6
+1
+1
+4
 3
 3
 
@@ -562,9 +583,14 @@ FGE
 11
 9
 
-11 13
+11
 9
+
+13
 9
+
+12
+7
 
 2
 
@@ -579,13 +605,6 @@ FGE
 
 7
 6
-1
-2
-1
-1
-
-5
-4
 1
 2
 1
@@ -599,11 +618,54 @@ FGE
 2
 1
 1
+
+3
+2
+10
+6
+4
+3
+1.5
+1.5
+
+14
+52)
+1
+5
+3
+10
+62)
+4
+4
+2
+2
+
+1
+1
+
+1
+1
+
+5
+4
+1
+2
 1
 1
 
 1
 
+5
+4
+1
+2
+1
+1
+
+1
+
+1
+1
 1
 
 N1 N2 N1 N2
@@ -618,59 +680,29 @@ N1 N2 N1 N2
 3
 3
 6
-12 14
 14
 13/12
-7
-52) 62) 52)
+62) 52)
 62)
 1
-1
-3
-5
 42) 3)
 42) 3)
 4)
-2
-3
 42) 3)
-10 10
 11
 11
-6 62)
 62)
 62)
 2) 3)
-4
-4
 5
 52) 3)
-3
-4
 4
 3
-1.5 2
 2
-1.5 2
 2
 35)
-1
-1
-1
-1
-6
-1
-1
-4
-3
-3
 
-6
 1
-1
-4
-3
-3
 
 POR
 OCM
@@ -699,13 +731,14 @@ MTR
 2
 
 25
-REX
-TDC
-ACF
 
 27
 1
 2
+
+REX
+TDC
+ACF
 
 26
 1
@@ -723,7 +756,7 @@ ACF
 35
 1
 
-38
+39
 
 39
 
@@ -736,8 +769,6 @@ ACF
 
 25
 
-30
-
 Comprend 1 période de Tremplin lecture en coenseignement
 Discipline à niveaux
 3)
@@ -748,19 +779,14 @@ Discipline à choix à niveaux
 MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de Civisme
 2)
 
-5
 4
+1
 1
 2
-1
-1
+3
+3
 
-6
-1
-1
-4
-3
-3
+30
 
 29
 
@@ -772,7 +798,7 @@ MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de C
 
 36
 
-38
+39
 
 39
 
