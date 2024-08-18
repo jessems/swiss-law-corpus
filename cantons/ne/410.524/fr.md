@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.524"
 title: "Arrêté concernant le cycle 2 et l’évaluation des apprentissages de l’élève dans les années 5 à 7 de la scolarité obligatoire"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238537/fr"
+version: "2024-08-19"
+source: "https://www.lexfind.ch/tolv/245601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12454"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Arrêté
 concernant le cycle 2 et l’évaluation des apprentissages
 de l’élève dans les années 5 à 7 de la scolarité obligatoire 1)
 
-Etat au
-1er mars 2024
+Etat en
+août 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
@@ -126,7 +126,7 @@ h) arts visuels (AVI);
 i) musique (MUS);
 j) activités créatrices et manuelles (ACM);
 k) éducation physique (EPH)
-l) médias, science informatique et usages (MIU) en 7e année uniquement.
+l) médias, science informatique et usages (MIU) en 5e et en 7e années.
 3
 
 L'autorité scolaire communale ou intercommunale, d'entente avec le service,
@@ -148,8 +148,8 @@ et de la digitalisation (DFFD) organise des épreuves de référence qui
 
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017, A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
-et A du 17 août 2022 (FO 2022 N° 33) avec effet au début de l’année scolaire 2022-20223
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 20172018, A du 17 août 2022 (FO 2022 N° 33) avec effet au début de l’année scolaire 2022-2023
+et A du 8 juillet 2024 (FO 2024 N°28) avec effet au début de l’année scolaire 2024-2025
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
