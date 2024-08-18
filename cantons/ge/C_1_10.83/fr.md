@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231744/fr"
+version: "2024-08-19"
+source: "https://www.lexfind.ch/tolv/245329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 19 août 2024
 
 Règlement relatif à
 l’enseignement privé
@@ -120,9 +120,9 @@ annoncée.
 raisonnablement suivre l’enseignement souscrit.
 3 La signature d’un contrat d'écolage, la perception d’un écolage ou tout autre engagement ferme auprès du
 public sont interdits avant l’obtention de l’autorisation d’exploiter l’école privée.
-4 Les écoles privées accueillant des élèves mineurs sont tenues d'annoncer leurs effectifs au département au
-plus tard 1 mois après la rentrée des classes de l'école publique genevoise. Les arrivées et les départs en cours
-d'année doivent également être annoncés sans délai.
+4 Les écoles privées sont tenues d'annoncer leurs effectifs d'élèves au département au plus tard 1 mois après
+la rentrée des classes de l'école publique genevoise. Les arrivées et les départs en cours d'année doivent
+également être annoncés sans délai.(2)
 5 Un enseignement dispensé exclusivement à distance n'est pas autorisé.
 Scolarité obligatoire
 6 Lorsqu'elle applique un programme différent du programme général établi par le département conformément
@@ -164,9 +164,27 @@ référence édictés par ses soins relatifs aux mesures de santé.
 4 Conformément à l'article 21B de la loi sur la santé, du 7 avril 2006, l'école privée désigne son médecin
 répondant, dont la mission est décrite dans un cahier des charges réalisé par le service de santé de l’enfance
 et de la jeunesse.
-5 La direction de l'école privée signale les situations de mineurs en danger, conformément à la directive
+5 La direction de l'école privée signale les situations d'élèves en danger, conformément à la directive
 départementale, et doit de surcroît disposer d'un protocole d'intervention interne dans les situations de
-maltraitance, dans le respect des lignes directrices du département.
+maltraitance, dans le respect des lignes directrices du département. (2)
+Art. 7A(2) Conditions d'accueil des enfants de moins de 4 ans
+Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalant au
+cycle élémentaire accueillant des enfants de moins de 4 ans (au 31 décembre de l’année scolaire en cours)
+sont soumises aux conditions suivantes :
+Enseignement
+a) le programme d’enseignement permet l’acquisition progressive d’un socle commun de connaissances et
+de compétences qui font l’objet d’une évaluation. Il est dispensé au minimum 4 demi-journées sur 4 jours
+par semaine;
+Conditions d'encadrement
+b) pour des raisons de sécurité, l’effectif du personnel présent à tout moment de la journée auprès des enfants
+ne doit pas être inférieur à 2 adultes, pour une classe de 22 enfants au maximum de moins de 4 ans, dont
+au moins une enseignante ou un enseignant et une assistante ou un assistant socio-éducatif au bénéfice
+des titres requis ou d’une expérience jugée équivalente;
+c) les conditions d’encadrement sont adaptées de façon appropriée selon les activités proposées ou afin de
+tenir compte des enfants avec des besoins éducatifs particuliers ou en situation de handicap;
+Espaces d'activités
+d) lorsque l’enfant est accueilli au-delà de la demi-journée et que l’école propose en son sein la prise d’un
+repas, des espaces et un encadrement approprié doivent être prévus pour le repas et le repos.
 
 Chapitre II
 
@@ -180,9 +198,6 @@ d’exploiter une école privée.
 2 Par voie de directive, l'autorité de surveillance dresse la liste des documents constituant le dossier à présenter
 en vue de la délivrance d’une autorisation d’exploiter une école privée et établit les formulaires nécessaires.
 3 Elle peut exiger toute pièce justificative et demander des renseignements complémentaires.
-4 Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalant au
-cycle élémentaire peuvent accueillir des enfants dès l’âge de 3 ans révolus au 31 décembre de l’année scolaire
-en cours.
 Art. 9
 Instruction de la demande
 1 L'autorité de surveillance instruit les demandes prévues par la loi. Elle requiert tout préavis émanant des
@@ -191,8 +206,13 @@ concernées.
 2 L'instruction de la demande d’autorisation d’exploiter une école privée donne lieu au prélèvement d'un
 émolument de 400 francs auprès de la requérante ou du requérant.
 Art. 10
+
 Démarches publicitaires
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 1 La publicité orale ou écrite ne doit rien contenir de trompeur, ni recourir à des procédés contraires à la bonne
+
 foi.
 2 Toute publicité trompeuse peut entraîner le retrait de l’autorisation d’exploiter.
 3 Dans la règle, aucune publicité ne peut être faite avant l’obtention de l’autorisation d’exploiter une école privée
@@ -207,11 +227,7 @@ Délivrance et affichage de l’autorisation d’exploiter une école privée
 occupant la fonction de direction dans l'école privée (titulaire de l’autorisation d’exploiter une école privée) ainsi
 que, le cas échéant, la personne assurant la fonction de responsable pédagogique.
 2 L’autorisation d’exploiter une école privée peut être assortie de charges et conditions.
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 3 L’autorité de surveillance édicte une attestation d’autorisation d’exploiter une école privée qui doit être affichée
-
 en évidence dans les locaux de l'école privée.
 Art. 12
 Réactualisation de l’autorisation d’exploiter une école privée
@@ -229,9 +245,9 @@ les écoles privées dispensant des formations débouchant sur des titres reconn
 2 La portée de l’autorisation d’exploiter une école privée est limitée au degré ou au domaine d’enseignement
 présenté dans la demande. Tout enseignement dans un nouveau degré ou un nouveau domaine doit faire l’objet
 d’une demande d’autorisation d’exploiter une école privée complémentaire.
-3 L’autorisation d’exploiter une école privée est initialement délivrée à titre provisoire. Elle est suivie d’un bilan
-annuel d’activités transmis au service, jusqu’à sa confirmation qui intervient en principe au terme de 3 ans
-d’activité de l’école privée.
+3 L’autorisation d’exploiter une école privée est initialement délivrée à titre provisoire. Jusqu’à la confirmation
+de l'autorisation, qui intervient en principe au terme de 3 ans d’activité de l’école privée, l'école fait l'objet d'une
+surveillance pédagogique et administrative annuelle.(2)
 4 L’autorisation d’exploiter une école privée est confirmée si la mise en œuvre des activités de l’école privée
 répond à toutes les conditions légales et réglementaires et a fait l'objet d'une inspection par le département.
 5 L’autorisation d’exploiter une école privée peut être retirée si les dispositions légales et réglementaires ne sont
@@ -259,6 +275,9 @@ extrait des casiers judiciaires ordinaire et spécial.
 a) assurer la direction pédagogique de la structure;
 b) assurer la gestion administrative et financière;
 c) assurer la gestion des ressources humaines;
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 d) assurer le suivi et la sécurité des élèves;
 e) garantir l'octroi des prestations d'enseignement et mettre en œuvre le projet pédagogique conformément
 à l'offre annoncée;
@@ -273,11 +292,7 @@ tout fait grave ayant lieu au sein de l'établissement.
 7 La personne assurant la fonction de responsable pédagogique par délégation est garante de l'élaboration et
 du respect des programmes pédagogiques, du suivi, de l'évaluation et de l'élaboration du plan de formation
 continue du corps enseignant, du suivi de l'élève ainsi que de toutes les tâches inhérentes à la pédagogie.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 8 En cas d'absence ou d'empêchement lié à un cas de force majeure, une personne en mesure de remplacer
-
 la personne titulaire de l’autorisation d’exploiter une école privée est désignée et doit être autorisée par l'autorité
 de surveillance.
 Art. 16
@@ -304,14 +319,15 @@ Art. 17
 Suivi administratif
 L’autorité de surveillance vérifie régulièrement que les conditions liées à l’autorisation d’exploiter une école
 privée sont respectées, en exigeant de la part de l'école privée :
-a) la remise d'un bilan d’activité annuel durant les 3 premières années d'existence de l'école, en vue de la
-confirmation de l’autorisation d’exploiter une école privée;
+a) la remise de tous les éléments permettant une analyse exhaustive de la situation de l'école privée durant
+la période provisoire de l'autorisation d'exploiter une école privée, en vue de la confirmation de ladite
+autorisation;(2)
 b) la réponse à un recensement régulier de l'ensemble des écoles privées;
 c) la production, en tout temps selon la nécessité, de la liste à jour des membres du personnel.
 Art. 18
 Inspection pédagogique dans les écoles privées relevant de la scolarité obligatoire
 1 Des inspections régulières sont menées par l'autorité de surveillance dans les écoles privées relevant de la
-scolarité obligatoire. Une procédure en fixe les modalités.
+scolarité obligatoire. Une directive en fixe les modalités.(2)
 2 Ces contrôles ont lieu aussi souvent que nécessaire, mais au moins une fois tous les 4 ans. Ils sont annoncés
 ou, si une situation exceptionnelle l’exige, peuvent être non annoncés.
 3 La personne titulaire de l’autorisation d’exploiter une école privée collabore avec l'autorité de surveillance en
@@ -322,8 +338,14 @@ les éventuelles exigences émises.
 5 Elle communique par écrit son évaluation et ses éventuelles injonctions ou recommandations à la personne
 titulaire de l’autorisation d’exploiter une école privée.
 Art. 19
+
 Surveillance des écoles privées relevant de la formation obligatoire
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 1 L’autorité de surveillance adapte les modalités de surveillance des écoles privées relevant de la formation
+
 obligatoire, en fonction des degrés d'enseignement, du type de cursus proposé ou du type de diplômes préparés
 et/ou délivrés par l'école privée. Une directive départementale en fixe les modalités.
 2 A cette fin, elle collabore avec les services compétents du département.
@@ -340,15 +362,8 @@ organisés sous sa responsabilité.
 privée d’y remédier dans un délai déterminé.
 3 En cas d’insuffisance persistante, il peut ordonner la scolarisation des élèves en école publique.
 Art. 21
-
 Investigations
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
-1 Lorsque
-
-l’autorité de surveillance est informée ou constate que les conditions d’exploitation sont
+1 Lorsque l’autorité de surveillance est informée ou constate que les conditions d’exploitation sont
 insatisfaisantes, elle peut mener des investigations pour établir les circonstances, le déroulement et les causes
 de cette situation.
 2 La personne titulaire de l’autorisation d’exploiter une école privée doit collaborer avec l’autorité de surveillance.
@@ -398,7 +413,11 @@ chargée d'appliquer le présent titre du règlement.
 s'agissant de l'enseignement à domicile des élèves dont un besoin de pédagogie spécialisée a été reconnu au
 terme d'une procédure d'évaluation standardisée.
 Art. 25
+
 Coût
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 Tous les frais inhérents à l'enseignement à domicile sont à la charge des parents, à l'exception de ceux afférents
 aux contrôles de fin d'année.
 
@@ -415,12 +434,7 @@ suffisant de cours en français, permettant aux élèves d’être intégrés da
 fixées par une directive départementale.
 3 L'élève doit bénéficier d'activités régulières exercées dans un cadre collectif permettant sa socialisation en
 dehors du cercle familial.
-
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 4 L'enseignement et l'éducation respectent les droits fondamentaux de l'enfant et doivent répondre à l'intérêt de
-
 l'enfant.
 Art. 27
 Durée de l’enseignement à domicile
@@ -470,7 +484,12 @@ qu'aux besoins de l’enfant tant au niveau de sa scolarité que de sa socialisa
 ou document utile à l'appréciation de la situation.
 3 La direction générale, respectivement l’office, peut requérir le préavis de la direction de l'établissement scolaire
 dans lequel l'élève est scolarisé au moment du dépôt de la demande d’autorisation d’enseignement à domicile.
-4 La direction générale, respectivement l'office, peut solliciter l'appui d'autres directions ou services du
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
+4 La
+
+direction générale, respectivement l'office, peut solliciter l'appui d'autres directions ou services du
 département dans l'analyse de la demande d’autorisation d’enseignement à domicile.
 5 La direction générale, respectivement l'office, statue par décision sujette à recours.
 Art. 32
@@ -481,11 +500,7 @@ conditions d'octroi n'est pas ou plus remplie.
 3 Tout changement de la ou des personnes chargées de l'enseignement ou tout changement dans le
 programme d'enseignement ou de socialisation doit être immédiatement annoncé à la direction générale,
 respectivement à l'office.
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 4 Les parents peuvent renoncer en tout temps à l'enseignement à domicile, par l'inscription de leur enfant en
-
 école privée ou dans l'enseignement public. Ils en informent sans délai la direction générale, respectivement
 l'office.
 Art. 33
@@ -538,7 +553,12 @@ Evaluation du niveau scolaire
 1 Les évaluations effectuées en fin d'année scolaire permettent d'évaluer l'atteinte des objectifs de l'année de
 scolarité considérée.
 2 Les modalités d'évaluation sont définies par une directive départementale.
+
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 3 La direction générale, respectivement l'office, informe les parents du résultat des évaluations ainsi que de la
+
 validation, la non-validation ou la validation par dérogation de l'année scolaire.
 4 Aucun bulletin scolaire n'est délivré. Sur demande écrite des parents, la direction générale, respectivement
 l'office, peut fournir une attestation de parcours scolaire.
@@ -554,10 +574,6 @@ Renouvellement de l’autorisation d’enseignement à domicile
 année scolaire, par demande déposée avant le 30 avril de l'année en cours. Le délai est fixé au 1 er février de
 l'année en cours pour les élèves dont la scolarité à domicile est suivie par l'office.
 2 La direction générale, respectivement l'office, s'assure que les conditions d'octroi sont toujours réunies.
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
-
 Art. 39
 Intégration dans l'enseignement public en cours de scolarité
 1 L'élève scolarisé à domicile qui intègre l'enseignement public obligatoire régulier en cours de scolarité est
@@ -610,19 +626,33 @@ Accueil adapté à l’âge des enfants (art. 8, al. 4)
 3 Les conditions d'accueil adaptées à l'âge des enfants doivent être définies le 31 décembre 2023 au plus tard
 en concertation avec les écoles privées et sont définies dans le présent règlement en vue de la rentrée scolaire
 2024.
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 Enseignement à domicile
 4 La ou les personnes qui dispensent un enseignement à un élève scolarisé à domicile depuis au moins 3 ans,
+
 au moment de l'entrée en vigueur du présent règlement, sont réputées remplir les conditions de l'article 28,
 alinéas 1 et 2, jusqu'au terme du degré d'enseignement concerné, pour autant qu’il n’y ait pas de lacunes dans
 l’instruction constatées lors des contrôles.
 5 Toute demande déposée pour un autre élève est soumise aux conditions de l'article 28, alinéas 1 et 2.
+Modification du 28 février 2024
+6 Les écoles privées accueillant des enfants de moins de 4 ans au 31 décembre de l’année scolaire en cours
+et qui ont reçu une autorisation d’exploiter, provisoire ou définitive, ont un délai de 3 ans à compter de l’entrée
+en vigueur de la modification du 28 février 2024 pour se mettre en conformité avec l’ensemble des conditions
+fixées à l’article 7A.(2)
 
 RSG
 
 Intitulé
 
 C 1 10.83 R relatif à l’enseignement privé
-Modification :
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05
+(1/4d)
+2. n. : 7A, 44/6;
+n.t. : 5/4, 7/5, 13/3, 17/a, 18/1;
+a. : 8/4
 
 Date
 d'adoption
@@ -634,14 +664,12 @@ vigueur
 
 17.05.2023
 
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
-1. n.t. : rectification selon 7C/1, B 2 05
-(1/4d)
-
 29.08.2023
 
 29.08.2023
+
+28.02.2024
+
+19.08.2024
 
 Source SILGENEVE PUBLIC, 10
