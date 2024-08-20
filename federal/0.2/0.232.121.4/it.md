@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2022-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20220920/it/xml/fedlex-data-admin-ch-eli-cc-2004-98-20220920-it-xml-3.xml"
+version: "2024-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20240821/it/xml/fedlex-data-admin-ch-eli-cc-2004-98-20240821-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Atto di Ginevra<br>relativo all’Accordo dell’Aja concernente la registrazione<br>internazionale dei disegni e modelli industriali
 
-Concluso a Ginevra il 2 luglio 1999
+Concluso a Ginevra il 2 luglio 1999<br>Approvato dall’Assemblea federale l’11 giugno 2001[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002<br>Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-Approvato dall’Assemblea federale l’11 giugno 2001[^1]
-
-Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
-
-Entrato in vigore per la Svizzera il 23 dicembre 2003
-
-(Stato 20 settembre 2022)
+(Stato 21 agosto 2024)
 
 # Disposizioni preliminari
 
@@ -535,9 +529,9 @@ Il Direttore generale è il depositario del presente Atto.
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 settembre 2022
+Campo d’applicazione il 21 agosto 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 febbraio | 2007 A | 19 maggio | 2007 |
 | Armenia | 13 aprile | 2007 A | 13 luglio | 2007 |
@@ -547,6 +541,7 @@ Campo d’applicazione il 20 settembre 2022
 | Bielorussia | 19 aprile | 2021 A | 19 luglio | 2021 |
 | Bosnia ed Erzegovina | 24 settembre | 2008 A | 24 dicembre | 2008 |
 | Botswana | 5 settembre | 2006 A | 5 dicembre | 2006 |
+| Brasile | 13 febbraio | 2023 A | 1° agosto | 2023 |
 | Brunei | 24 settembre | 2013 A | 24 dicembre | 2013 |
 | Bulgaria | 7 luglio | 2008 | 7 ottobre | 2008 |
 | Cambogia | 25 novembre | 2016 A | 25 febbraio | 2017 |
@@ -568,8 +563,10 @@ Campo d’applicazione il 20 settembre 2022
 | Ghana | 16 giugno | 2008 A | 16 settembre | 2008 |
 | Giamaica | 10 novembre | 2021 A | 10 febbraio | 2022 |
 | Giappone | 13 febbraio | 2015 A | 13 maggio | 2015 |
+| Grecia | 13 novembre | 2023 | 13 febbraio | 2024 |
 | Islanda | 6 luglio | 2001 A | 23 dicembre | 2003 |
 | Israele | 3 ottobre | 2019 A | 3 gennaio | 2020 |
+| Italia | 14 dicembre | 2023 | 14 marzo | 2024 |
 | Kirghizistan | 17 febbraio | 2003 A | 23 dicembre | 2003 |
 | Lettonia | 26 aprile | 2005 | 26 luglio | 2005 |
 | Liechtenstein* | 11 agosto | 2003 A | 23 dicembre | 2003 |
@@ -577,6 +574,7 @@ Campo d’applicazione il 20 settembre 2022
 | Lussemburgo* | 3 settembre | 2013 A | 18 dicembre | 2018 |
 | Macedonia del Nord | 22 dicembre | 2005 A | 22 marzo | 2006 |
 | Marocco | 22 aprile | 2022 A | 22 luglio | 2022 |
+| Maurizio | 6 febbraio | 2023 A | 6 maggio | 2023 |
 | Messico | 6 marzo | 2020 A | 6 giugno | 2020 |
 | Moldova* | 19 dicembre | 2001 | 23 dicembre | 2003 |
 | Monaco | 9 marzo | 2011 | 9 giugno | 2011 |
@@ -594,6 +592,7 @@ Campo d’applicazione il 20 settembre 2022
 | Romania | 11 maggio | 2001 | 23 dicembre | 2003 |
 | Ruanda | 31 maggio | 2011 A | 31 agosto | 2011 |
 | Russia | 30 novembre | 2017 | 28 febbraio | 2018 |
+| Saint Kitts e Nevis | 8 luglio | 2024 A | 8 ottobre | 2024 |
 | Samoa | 2 ottobre | 2019 A | 2 gennaio | 2020 |
 | San Marino | 26 ottobre | 2018 A | 26 gennaio | 2019 |
 | São Tomé e Príncipe | 8 settembre | 2008 A | 8 dicembre | 2008 |
@@ -613,7 +612,7 @@ Campo d’applicazione il 20 settembre 2022
 | Ungheria | 1° febbraio | 2004 | 1° maggio | 2004 |
 | Unione europea (UE) | 24 settembre | 2007 A | 1° gennaio | 2008 |
 | Vietnam | 30 settembre | 2019 A | 30 dicembre | 2019 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. <sup>a</sup> L’Atto di Ginevra non si applica a Hong Kong e Macao. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. <sup>a</sup> L’Atto di Ginevra non si applica a Hong Kong e Macao. |  |  |  |  |
 
 [^1]: RU 2004 839
 [^2]: RS 0.232.121.2
