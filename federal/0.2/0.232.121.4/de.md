@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2022-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20220920/de/xml/fedlex-data-admin-ch-eli-cc-2004-98-20220920-de-xml-3.xml"
+version: "2024-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20240821/de/xml/fedlex-data-admin-ch-eli-cc-2004-98-20240821-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 20. September 2022)
+(Stand am 21. August 2024)
 
 # Einleitende Bestimmungen
 
@@ -532,7 +532,7 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. September 2022
+Geltungsbereich am 21. August 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -545,6 +545,7 @@ Geltungsbereich am 20. September 2022
 | Belize | 9. November | 2018 B | 9. Februar | 2019 |
 | Bosnien und Herzegowina | 24. September | 2008 B | 24. Dezember | 2008 |
 | Botsuana | 5. September | 2006 B | 5. Dezember | 2006 |
+| Brasilien | 13. Februar | 2023 B | 1. August | 2023 |
 | Brunei | 24. September | 2013 B | 24. Dezember | 2013 |
 | Bulgarien | 7. Juli | 2008 | 7. Oktober | 2008 |
 | China <sup>a</sup> | 5. Februar | 2022 B | 5. Mai | 2022 |
@@ -559,8 +560,10 @@ Geltungsbereich am 20. September 2022
 | Überseeische Departemente <br> und Gebiete | 18. Dezember | 2006 | 18. März | 2007 |
 | Georgien | 6. Mai | 2003 | 23. Dezember | 2003 |
 | Ghana | 16. Juni | 2008 B | 16. September | 2008 |
+| Griechenland | 13. November | 2023 | 13. Februar | 2024 |
 | Island | 6. Juli | 2001 B | 23. Dezember | 2003 |
 | Israel | 3. Oktober | 2019 B | 3. Januar | 2020 |
+| Italien | 14. Dezember | 2023 | 14. März | 2024 |
 | Jamaika | 10. November | 2021 B | 10. Februar | 2022 |
 | Japan | 13. Februar | 2015 B | 13. Mai | 2015 |
 | Kambodscha | 25. November | 2016 B | 25. Februar | 2017 |
@@ -574,6 +577,7 @@ Geltungsbereich am 20. September 2022
 | Litauen | 26. Juni | 2008 B | 26. September | 2008 |
 | Luxemburg* | 3. September | 2013 B | 18. Dezember | 2018 |
 | Marokko | 22. April | 2022 B | 22. Juli | 2022 |
+| Mauritius | 6. Februar | 2023 B | 6. Mai | 2023 |
 | Mexiko | 6. März | 2020 B | 6. Juni | 2020 |
 | Moldau* | 19. Dezember | 2001 | 23. Dezember | 2003 |
 | Monaco | 9. März | 2011 | 9. Juni | 2011 |
@@ -597,6 +601,7 @@ Geltungsbereich am 20. September 2022
 | Singapur | 17. Januar | 2005 B | 17. April | 2005 |
 | Slowenien | 8. Mai | 2002 | 23. Dezember | 2003 |
 | Spanien* | 23. September | 2003 | 23. Dezember | 2003 |
+| St. Kitts und Nevis | 8. Juli | 2024 B | 8. Oktober | 2024 |
 | Suriname | 10. Juni | 2020 B | 10. September | 2020 |
 | Syrien | 7. Februar | 2008 B | 7. Mai | 2008 |
 | Tadschikistan | 21. Dezember | 2011 B | 21. März | 2012 |
@@ -611,14 +616,14 @@ Geltungsbereich am 20. September 2022
 | Vereinigte Staaten | 13. Februar | 2015 | 13. Mai | 2015 |
 | Vietnam | 30. September | 2019 B | 30. Dezember | 2019 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Die Genfer Akte gilt nicht für Hongkong und Macao. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Trouver et decouvrir > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Die Genfer Akte gilt nicht für Hongkong und Macao. |  |  |  |  |
 
 [^1]: AS 2004 839
 [^2]: SR 0.232.121.2
 [^3]: SR 0.232.04
-[^4]: [BS 11 1045; AS 1971 266, 1975 1599, 1984 886, 1987 587, 2004 3885, 2009 3635. AS 2010 403]
+[^4]: [BS 11 1045; AS 1971 266; 1975 1599; 1984 886; 1987 587; 2004 3885; 2009 3635. AS 2010 403]
 [^5]: SR 0.232.121.2
-[^6]: [AS 1962 1555, 1975 1599, 1975 1797, 1977 225, 1979 157. AS 2010 405]
+[^6]: [AS 1962 1555; 1975 1599; 1975 1797; 1977 225; 1979 157. AS 2010 405]
 [^7]: SR 0.232.121.12
 [^8]: SR 0.232.01
 [^9]: SR 0.632.20 Anhang 1C
