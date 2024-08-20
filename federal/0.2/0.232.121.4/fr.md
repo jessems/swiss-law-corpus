@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2022-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20220920/fr/xml/fedlex-data-admin-ch-eli-cc-2004-98-20220920-fr-xml-3.xml"
+version: "2024-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20240821/fr/xml/fedlex-data-admin-ch-eli-cc-2004-98-20240821-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 septembre 2002
 
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(État le 20 septembre 2022)
+(État le 21 août 2024)
 
 # Dispositions liminaires
 
@@ -533,7 +533,7 @@ Le Directeur général est le dépositaire du présent Acte.
 
 (Suivent les signatures)
 
-Champ d’application le 20 septembre 2022
+Champ d’application le 21 août 2024
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -546,6 +546,7 @@ Champ d’application le 20 septembre 2022
 | Belize | 9 novembre | 2018 A | 9 février | 2019 |
 | Bosnie et Herzégovine | 24 septembre | 2008 A | 24 décembre | 2008 |
 | Botswana | 5 septembre | 2006 A | 5 décembre | 2006 |
+| Brésil | 13 février | 2023 A | 1<sup>er</sup> août | 2023 |
 | Brunéi | 24 septembre | 2013 A | 24 décembre | 2013 |
 | Bulgarie | 7 juillet | 2008 | 7 octobre | 2008 |
 | Cambodge | 25 novembre | 2016 A | 25 février | 2017 |
@@ -566,9 +567,11 @@ Champ d’application le 20 septembre 2022
 | Départements et territoires d’outre-mer | 18 décembre | 2006 | 18 mars | 2007 |
 | Géorgie | 6 mai | 2003 | 23 décembre | 2003 |
 | Ghana | 16 juin | 2008 A | 16 septembre | 2008 |
+| Grèce | 13 novembre | 2023 | 13 février | 2024 |
 | Hongrie | 1<sup>er</sup> février | 2004 | 1<sup>er</sup> mai | 2004 |
 | Islande | 6 juillet | 2001 A | 23 décembre | 2003 |
 | Israël | 3 octobre | 2019 A | 3 janvier | 2020 |
+| Italie | 14 décembre | 2023 | 14 mars | 2024 |
 | Jamaïque | 10 novembre | 2021 A | 10 février | 2022 |
 | Japon | 13 février | 2015 A | 13 mai | 2015 |
 | Kirghizistan | 17 février | 2003 A | 23 décembre | 2003 |
@@ -578,6 +581,7 @@ Champ d’application le 20 septembre 2022
 | Luxembourg* | 3 septembre | 2013 A | 18 décembre | 2018 |
 | Macédoine du Nord | 22 décembre | 2005 A | 22 mars | 2006 |
 | Maroc | 22 avril | 2022 A | 22 juillet | 2022 |
+| Maurice | 6 février | 2023 A | 6 mai | 2023 |
 | Mexique | 6 mars | 2020 A | 6 juin | 2020 |
 | Moldova* | 19 décembre | 2001 | 23 décembre | 2003 |
 | Monaco | 9 mars | 2011 | 9 juin | 2011 |
@@ -595,6 +599,7 @@ Champ d’application le 20 septembre 2022
 | Île de Man | 13 mars | 2018 | 13 juin | 2018 |
 | Russie | 30 novembre | 2017 | 28 février | 2018 |
 | Rwanda | 31 mai | 2011 A | 31 août | 2011 |
+| Saint-Kitts-et-Nevis | 8 juillet | 2024 A | 8 octobre | 2024 |
 | Saint-Marin | 26 octobre | 2018 A | 26 janvier | 2019 |
 | Samoa | 2 octobre | 2019 A | 2 janvier | 2020 |
 | Sao Tomé-et-Principe | 8 septembre | 2008 A | 8 décembre | 2008 |
@@ -611,7 +616,7 @@ Champ d’application le 20 septembre 2022
 | Ukraine | 28 mai | 2002 A | 23 décembre | 2003 |
 | Union européenne (UE) | 24 septembre | 2007 A | 1<sup>er</sup> janvier | 2008 |
 | Vietnam | 30 septembre | 2019 A | 30 décembre | 2019 |
-| <sup>a</sup> L’acte de Genève ne s’applique pas à Hong Kong et Macao.* Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> L’acte de Genève ne s’applique pas à Hong Kong et Macao.* Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2004 839
 [^2]: RS 0.232.121.2
