@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/240922/de"
+version: "2024-08-22"
+source: "https://www.lexfind.ch/tolv/245348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Schulreglement
 
 Reglement für die Schulen der Gemeinden Bettingen und Riehen
 (Schulreglement)
-Vom 16. Juni 2009 (Stand 1. Januar 2022)
+Vom 16. Juni 2009 (Stand 22. August 2024)
 Der Gemeinderat Riehen
 erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen vom 25.
 März 2009 1) folgendes Reglement:
@@ -211,25 +211,37 @@ und legen fest, wie die jährlichen Schwerpunkte im Kollegium und die Teamarbeit
 
 3. Schulräte
 § 10
+1
 
 Zusammensetzung der Schulräte, Amtsdauer
 
-Jeder Schulrat setzt sich wie folgt zusammen:
-a) eine schulexterne Präsidentin oder ein schulexterner Präsident;
-b) drei bis sechs schulexterne Mitglieder:
-– ein oder zwei vom Elternrat gewählte Elterndelegierte, deren Kinder die betreffende Schule besu chen;
-– zwei oder drei an Schulfragen interessierte Personen;
-– eine Delegierte oder ein Delegierter der Gemeindeversammlung Bettingen bzw. der zuständigen
+Jeder Schulrat setzt sich wie folgt zusammen: *
+a) *
+eine schulexterne Präsidentin oder ein schulexterner Präsident;
+b) *
+drei bis sechs schulexterne Mitglieder:
+1.
+ein oder zwei vom Elternrat gewählte Elterndelegierte, deren Kinder die betreffende
+Schule besuchen,
+2.
+zwei oder drei an Schulfragen interessierte Personen,
+3.
+eine delegierte Person der Gemeindeversammlung Bettingen bzw. der zuständigen
 Sachkommission des Einwohnerrats Riehen, sofern diese eine Delegation vornehmen;
-c) zwei schulinterne Mitglieder:
-– eine Vertretung der Schulleitung;
-– eine Vertretung der Lehrpersonen. *
-2
+c) *
+drei schulinterne Mitglieder:
+1.
+eine Vertretung der Schulleitung,
+2.
+eine Vertretung der Lehrpersonen,
+3.
+eine Vertretung der Tagesstrukturen.
+
 Der Elternrat ernennt die Elterndelegierten für den Schulrat gemäss den kantonalen Bestimmungen.
 Elterndelegierte können bis Ende der vierjährigen Amtsperiode im Amt bleiben, auch wenn ihre Kin der die betreffende Schule nicht mehr besuchen.
 3
 Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach kantonalem Recht.
-1
+2
 
 § 10a *
 
@@ -253,7 +265,7 @@ gemeinsamen Fragen der Schulentwicklung.
 
 § 10c *
 
-Richtlinie zu den Aufgaben der Schulräte
+Weisung zu den Aufgaben der Schulräte *
 
 Die zuständige Abteilungsleitung erlässt eine Weisung betreffend Sitzungen des Schulrats, Vermitt lungsverfahren und Unterrichtsbesuche.
 1
@@ -614,7 +626,7 @@ IV. Verschiedene Bestimmungen
 
 Personal der Gemeindeschulen
 
-Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten der Lehrpersonen, Fachpersonen sowie der Mitarbeiterinnen und Mitarbeiter der Schulverwaltung gilt § 5a der Personalordnung.
+Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten der Lehrpersonen, Fachpersonen sowie der Mitarbeitenden der Schulverwaltung gilt § 5a des Personalreglements. *
 1
 
 § 36
@@ -623,19 +635,32 @@ Schülerinnen, Schüler und Eltern
 
 Personendaten der Schülerinnen und Schüler bzw. deren Eltern dürfen nur bearbeitet werden, wenn
 die Bearbeitung gesetzlich vorgesehen oder dies für die Aufgabenerfüllung der Schule notwendig ist.
+1bis
+Besondere Personendaten der Schülerinnen und Schüler dürfen insbesondere im Zusammenhang
+mit der Förderung und Integration von Schülerinnen und Schülern, Platzierungen in der Kriseninterventionsstelle oder im Zusammenhang mit Gefährdungsmeldungen bearbeitet werden. *
 2
 Die Personendaten sind grundsätzlich bei den betroffenen Schülerinnen und Schülern oder Eltern zu
 erheben und dürfen nur zu schulischen Zwecken verwendet werden. Sofern dies für die Aufgabenerfüllung notwendig ist, können Daten auch beim Erziehungsdepartement erhoben werden.
 3
-Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Abteilungsleitung und
-in Absprache mit der Datenschutzberaterin oder dem Datenschutzberater der Gemeinde Richtlinien
-über die Datenbearbeitung, insbesondere bei Leistungstests. Die Schulleitungen erlassen gemeinsam
-eine Richtlinie zur Datenbearbeitung der Personendaten in den Dossiers der Schülerinnen und Schü ler. *
+Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Abteilungsleitung und
+nach Rücksprache mit den Schulleitungen jeweils in einer Richtlinie: *
+a) *
+die Datenbearbeitung im Zusammenhang mit Leistungstests sowie
+b) *
+die datenschutzrechtlichen Vorgaben für das elektronische Dossier der Schülerinnen und
+Schüler, insbesondere die Zugriffsberechtigungen, die Aufbewahrung und die Löschung
+von Personendaten.
 1
 
 § 37 *
 
 …
+
+8
+
+RiE 411.610
+
+Schulreglement
 
 (IV.)2. Akteneinsicht
 § 38
@@ -646,12 +671,6 @@ Die Akteneinsicht betroffener Personen in die eigenen Daten richtet sich nach de
 2
 Im Rahmen eines Schulrekurses richtet sich die Akteneinsicht nach § 44 Abs. 3.
 1
-
-8
-
-RiE 411.610
-
-Schulreglement
 
 § 39
 
@@ -718,12 +737,6 @@ Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
 Akteneinsicht
 
 Den Mitgliedern der Schulrekurskommission wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
-2
-Benötigen sie Auskünfte von Lehrpersonen oder Mitarbeiterinnen und Mitarbeiter der Schulverwaltung oder der Gemeindeverwaltung, kann die Präsidentin oder der Präsident deren Anhörung oder eine
-Stellungnahme anordnen.
-3
-Die Akteneinsicht der betroffenen Schülerinnen oder Schüler sowie deren Eltern richtet sich nach
-dem kantonalen Organisationsgesetz.
 1
 
 9
@@ -731,6 +744,13 @@ dem kantonalen Organisationsgesetz.
 RiE 411.610
 
 Schulreglement
+
+Benötigen sie Auskünfte von Lehrpersonen oder Mitarbeiterinnen und Mitarbeiter der Schulverwaltung oder der Gemeindeverwaltung, kann die Präsidentin oder der Präsident deren Anhörung oder eine
+Stellungnahme anordnen.
+3
+Die Akteneinsicht der betroffenen Schülerinnen oder Schüler sowie deren Eltern richtet sich nach
+dem kantonalen Organisationsgesetz.
+2
 
 VI. Übergangsbestimmungen
 (VI.)1. Kommunalisierung der Primarschule *
@@ -800,6 +820,12 @@ Für die Berechnung der Dienstjahre gilt § 52 analog.
 Über den Bezug der Treueprämien in Ferientagen entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten.
 1
 
+10
+
+RiE 411.610
+
+Schulreglement
+
 § 54
 
 Besitzstand Altersentlastung der Lehrpersonen der Kindergärten der Gemeinde Bettingen und Riehen
@@ -807,12 +833,6 @@ Besitzstand Altersentlastung der Lehrpersonen der Kindergärten der Gemeinde Bet
 In Abweichung von § 23 Abs. 1 Bst. a Schulordnung erhalten Lehrpersonen der Kindergärten der
 Gemeinden Bettingen und Riehen, welche vor dem 1. Juli 2009 eine Altersentlastung hatten, die Altersentlastung weiterhin gemäss bisheriger Regelung in entlasteten Stunden gutgeschrieben.
 1
-
-10
-
-RiE 411.610
-
-Schulreglement
 
 § 55
 
@@ -868,11 +888,6 @@ Jahr in einen unbefristeten Arbeitsvertrag überführt.
 Erstmalige Einreihung der Fachpersonen Logopädie
 
 Die bislang nach kantonalem Recht entlöhnte Funktion «Fachperson Logopädie» wird in das zutref fende Anforderungsniveau gemäss Lohnordnung eingereiht.
-2
-Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gelten für die bislang nach kantonalem Recht entlöhnten Fachpersonen die im Zeitpunkt der Übernahme massgeblichen individuellen
-Lohnstufen.
-3
-Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt der Übernahme vergüteten bisherigen individuellen Entlöhnung.
 1
 
 11
@@ -880,6 +895,12 @@ Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt der Übernahm
 RiE 411.610
 
 Schulreglement
+
+Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gelten für die bislang nach kantonalem Recht entlöhnten Fachpersonen die im Zeitpunkt der Übernahme massgeblichen individuellen
+Lohnstufen.
+3
+Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt der Übernahme vergüteten bisherigen individuellen Entlöhnung.
+2
 
 § 55e *
 1
@@ -950,6 +971,12 @@ Bei der Musik-Akademie Basel unbefristet angestellte Lehrpersonen erhalten bei d
 einen unbefristeten Arbeitsvertrag.
 1
 
+12
+
+RiE 411.610
+
+Schulreglement
+
 § 55m *
 
 Besitzstand Beschäftigungsgrad
@@ -960,12 +987,6 @@ war, wird weiter gewährt.
 2
 Für Abweichungen vom Beschäftigungsgrad gemäss Abs. 1 gilt § 45e der Schulordnung sinngemäss.
 1
-
-12
-
-RiE 411.610
-
-Schulreglement
 
 (VI.) 5. Weitere Bestimmungen *
 § 55n *
@@ -1029,16 +1050,6 @@ Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement)
 Das Personalreglement vom 16. Juli 2002 6) wird wie folgt geändert: 7)
 1
 
-§ 57
-
-Wirksamkeit
-
-Dieses Reglement wird publiziert. Es wird am 1. August 2009 wirksam.
-Für Lehrpersonen der Kindergärten der Gemeinde Riehen werden die §§ 29 bis 34 und die §§ 51 bis
-55 per 1. Juli 2009 wirksam.
-1
-2
-
 4)
 5)
 6)
@@ -1050,6 +1061,22 @@ RiE 162.100.
 § 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
 
 13
+
+RiE 411.610
+
+Schulreglement
+
+§ 57
+
+Wirksamkeit
+
+Dieses Reglement wird publiziert. Es wird am 1. August 2009 wirksam.
+Für Lehrpersonen der Kindergärten der Gemeinde Riehen werden die §§ 29 bis 34 und die §§ 51 bis
+55 per 1. Juli 2009 wirksam.
+1
+2
+
+14
 
 RiE 411.610
 
@@ -1536,7 +1563,7 @@ aufgehoben
 
 -
 
-14
+15
 
 RiE 411.610
 
@@ -2053,7 +2080,7 @@ KB 04.07.2018
 
 bis
 
-15
+16
 
 RiE 411.610
 
@@ -2570,7 +2597,7 @@ KB 18.12.2021
 
 bis
 
-16
+17
 
 RiE 411.610
 
@@ -2605,7 +2632,109 @@ geändert
 
 KB 18.12.2021
 
-17
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1
+
+geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1, lit. a)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1, lit. b)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1, lit. c)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10c
+
+Titel geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 35 Abs. 1
+
+geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 1
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 3
+
+geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 3, lit. a)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 3, lit. b)
+
+eingefügt
+
+KB 17.08.2024
+
+bis
+
+18
 
 RiE 411.610
 
@@ -3092,7 +3221,7 @@ geändert
 
 KB 23.07.2016
 
-18
+19
 
 RiE 411.610
 
@@ -3126,6 +3255,46 @@ KB 23.07.2016
 geändert
 
 KB 18.12.2021
+
+§ 10 Abs. 1
+
+13.08.2024
+
+22.08.2024
+
+geändert
+
+KB 17.08.2024
+
+§ 10 Abs. 1, lit. a)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 10 Abs. 1, lit. b)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 10 Abs. 1, lit. c)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
 
 § 10a
 
@@ -3186,6 +3355,16 @@ KB 06.07.2019
 eingefügt
 
 KB 18.12.2021
+
+§ 10c
+
+13.08.2024
+
+22.08.2024
+
+Titel geändert
+
+KB 17.08.2024
 
 § 11
 
@@ -3557,6 +3736,21 @@ Titel geändert
 
 KB 23.07.2016
 
+20
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 29 Abs. 1
 
 12.07.2016
@@ -3606,21 +3800,6 @@ KB 23.07.2016
 geändert
 
 KB 06.07.2019
-
-19
-
-RiE 411.610
-
-Schulreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 31
 
@@ -3742,6 +3921,26 @@ totalrevidiert
 
 -
 
+§ 35 Abs. 1
+
+13.08.2024
+
+22.08.2024
+
+geändert
+
+KB 17.08.2024
+
+§ 36 Abs. 1
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
 § 36 Abs. 3
 
 02.07.2019
@@ -3751,6 +3950,36 @@ totalrevidiert
 geändert
 
 KB 06.07.2019
+
+§ 36 Abs. 3
+
+13.08.2024
+
+22.08.2024
+
+geändert
+
+KB 17.08.2024
+
+§ 36 Abs. 3, lit. a)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 36 Abs. 3, lit. b)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
 
 § 37
 
@@ -3822,7 +4051,7 @@ eingefügt
 
 -
 
-bis
+§ 42 Abs. 2bis
 
 18.06.2013
 
@@ -4022,6 +4251,23 @@ eingefügt
 
 KB 25.07.2015
 
+bis
+
+21
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 55i
 
 07.07.2015
@@ -4122,23 +4368,6 @@ eingefügt
 
 KB 15.12.2018
 
-§ 42 Abs. 2
-
-20
-
-RiE 411.610
-
-Schulreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 55q.
 
 11.12.2018
@@ -4159,4 +4388,4 @@ eingefügt
 
 KB 15.12.2018
 
-21
+22
