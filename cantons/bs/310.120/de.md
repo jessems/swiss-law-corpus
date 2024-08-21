@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/6233/show_as_json"
+version: "2024-08-22"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/6382/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 1. März 2020)
+Vom 6. Dezember 2011 (Stand 22. August 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -355,12 +355,12 @@ beschliesst:
 
 ###### § 29a \* Eingeschränkte Stellvertretung in Apotheken
 
-<sup>1</sup> Für die Stellvertretung in Apotheken kann auf die Anforderungen an die praktische Weiterbildung gemäss § 35 Abs. 1 verzichtet werden, sofern folgende Nachweise alternativ erbracht werden:
+<sup>1</sup> Für die Stellvertretung in Apotheken kann auf die Anforderung eines eidgenössischen Weiterbildungstitels verzichtet werden, sofern folgende Nachweise alternativ erbracht werden: \*
 
 - a) Nachweis der Tätigkeit in einer öffentlichen Apotheke von mindestens sechs Monaten in einem Pensum von 100 Stellenprozenten;
 - b) Nachweis der Tätigkeit in der Apotheke, für welche die Bewilligung erteilt wird, von mindestens drei Monaten in einem Pensum von 100 Stellenprozenten.
 
-<sup>2</sup> Die Bewilligung berechtigt zu Vertretungen während maximal zwanzig Stunden pro Woche sowie während maximal vier Wochen pro Jahr.
+<sup>2</sup> Die Bewilligung berechtigt zu Vertretungen während maximal zwanzig Stunden pro Woche sowie während maximal sechs Wochen pro Jahr. \*
 
 <sup>3</sup> Pro Apotheke wird in der Regel eine Vertretung bewilligt.
 
@@ -786,6 +786,8 @@ KB 10.12.2011
 | 18.02.2020 | 01.03.2020 | § 49 Abs. 1, lit. a) | aufgehoben | KB 22.02.2020 |
 | 18.02.2020 | 01.03.2020 | Titel XI.2. | aufgehoben | KB 22.02.2020 |
 | 18.02.2020 | 01.03.2020 | § 55 | aufgehoben | KB 22.02.2020 |
+| 13.08.2024 | 22.08.2024 | § 29a Abs. 1 | geändert | KB 17.08.2024 |
+| 13.08.2024 | 22.08.2024 | § 29a Abs. 2 | geändert | KB 17.08.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -851,6 +853,8 @@ KB 10.12.2011
 | § 29 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 29 Abs. 3 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
 | § 29a | 14.08.2018 | 01.09.2018 | eingefügt | KB 18.08.2018 |
+| § 29a Abs. 1 | 13.08.2024 | 22.08.2024 | geändert | KB 17.08.2024 |
+| § 29a Abs. 2 | 13.08.2024 | 22.08.2024 | geändert | KB 17.08.2024 |
 | § 29b | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
 | § 30 Abs. 2 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 31 Abs. 1 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
