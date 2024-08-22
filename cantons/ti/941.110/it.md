@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento della legge sul turismo"
 lang: "it"
-version: "2024-08-09"
-source: "https://www.lexfind.ch/tolv/245211/it"
+version: "2024-08-23"
+source: "https://www.lexfind.ch/tolv/245363/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Regolamento
 della legge sul turismo
 (RLTur)
-del 17 dicembre 2014 (stato 9 agosto 2024)
+del 17 dicembre 2014 (stato 23 agosto 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge sul turismo del 25 giugno 2014 (LTur),
+vista la legge sul turismo del 25 giugno 2014 (LTur),
 decreta:
 Capitolo primo
 Competenze
@@ -54,9 +54,9 @@ OTR della tassa di promozione negli esercizi di cui all’art. 6 cpv. 1 lett. b 
 alberghieri e sulla ristorazione del 1° giugno 2010.
 Competenze SF
 (art. 13 lett. j LTur)
-1La Sezione delle finanze (SF) è l’autorità competente per il riversamento all’ATT della
+1La Sezione delle finanze (SF) è l’autorità competente per il riversamento all’ATT
 Art. 48
-quota parte della tassa cantonale sulle case da gioco stabilita dall’art. 17 lett. b LTur.
+dell’importo derivante dagli introiti della tassa cantonale sulle case da gioco.
 Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 3 Nota marginale modificata dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
@@ -64,15 +64,15 @@ Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 5 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 6 Lett. modificata dal R 15.6.2022; in vigore dal 17.6.2022 - BU 2022, 161.
 7 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
-8 Art. modificato dal R 7.8.2024; in vigore dal 9.8.2024 - BU 2024, 180; precedente modifica: BU 2016,
-90.
+8 Art. modificato dal R 21.8.2024; in vigore dal 23.8.2024 - BU 2024, 196; precedenti modifiche: BU 2016,
+90; BU 2024, 180.
 1
 2
 
 1
 
 941.110
-2L’importo è versato trimestralmente in quattro rate.
+2Il versamento è effettuato in quattro quote annuali.
 
 Competenze OTR
 (art. 36 LTur)
