@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "A 2 07"
 title: "Loi sur la répartition des tâches entre les communes et le canton en matière de sport (3e train)"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/218161/fr"
+version: "2024-08-24"
+source: "https://www.lexfind.ch/tolv/245385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32039"
 format: "pdf"
 ---
 
-rsGE A 2 07: Loi sur la répartition des tâches entre les communes et le canton en ...
+rsGE A 2 07: Loi sur la répartition des tâches entre les communes et le canton en matière de sport ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 mai 2019
+Dernières modifications au 24 août 2024
 
 Loi sur la répartition des tâches
 entre les communes et le canton
@@ -74,7 +74,7 @@ g) concernant le hockey sur glace, le soutien à la réalisation pour l’élite
 domaines relevant des compétences exclusives des communes selon la présente loi.
 Source SILGENEVE PUBLIC, 1
 
-rsGE A 2 07: Loi sur la répartition des tâches entre les communes et le canton en ...
+rsGE A 2 07: Loi sur la répartition des tâches entre les communes et le canton en matière de sport ...
 
 Art. 4
 Compétences conjointes
@@ -82,15 +82,15 @@ Compétences conjointes
 conformément à l’article 17 de la loi sur le sport, du 14 mars 2014.
 2 Le canton et les communes se coordonnent pour la mise à disposition d’infrastructures sportives pour le public,
 les associations et l’élite sportives.
-3 La Ville de Genève et le canton collaborent pour les relations avec les associations faîtières cantonales.
+3 La Ville de Genève et le canton soutiennent les associations faîtières cantonales.(2)
 Art. 5
 Compétences complémentaires
 Le canton et les communes peuvent soutenir des initiatives dans les domaines suivants :
 a) l’accueil et l’organisation de manifestations régionales, nationales et internationales;
 b) la valorisation du bénévolat;
 c) les mesures en faveur de populations à besoins spécifiques;
-d) les mesures en faveur de l’éthique, de la santé et de la sécurité dans le sport, en particulier pour les
-mineurs.
+d) les mesures en faveur de l’éthique, de la santé, de l’insertion, de l’intégration, de la formation et de la
+sécurité dans le sport, en particulier pour les mineurs.(2)
 Art. 6
 Gratuités
 1 Le canton offre la mise à disposition gratuite des infrastructures sportives dont il a la propriété, à l’exception
@@ -124,10 +124,12 @@ L sur la répartition des tâches
 31.08.2017
 entre les communes et le canton
 en matière de sport (3e train)
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 14.05.2019
 (chap. I)
+2. n.t. : 4/3, 5/d
+31.05.2024
 
 01.01.2018
 
@@ -137,5 +139,6 @@ A 2 07
 Intitulé
 
 14.05.2019
+24.08.2024
 
 Source SILGENEVE PUBLIC, 2
