@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 50"
 title: "Loi sur le sport"
 lang: "fr"
-version: "2022-04-30"
-source: "https://www.lexfind.ch/tolv/215505/fr"
+version: "2024-08-24"
+source: "https://www.lexfind.ch/tolv/245386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31974"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 50: Loi sur le sport (LSport)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 avril 2022
+Dernières modifications au 24 août 2024
 
 Loi sur le sport
 (LSport)
@@ -82,8 +82,8 @@ c) encourager la promotion de la relève et contribuer à la mise en place de co
 pratique du sport d'élite;
 d) favoriser l'accueil et l'organisation de manifestations sportives régionales, nationales et internationales;
 e) soutenir les mesures en faveur du sport handicap;
-f) soutenir les mesures en faveur de l’éthique, de la santé et de la sécurité dans le sport, en particulier pour
-les mineurs.
+f) soutenir les mesures en faveur de l’éthique, de la santé, de l’insertion, de l’intégration, de la formation et
+de la sécurité dans le sport, en particulier pour les mineurs.(5)
 3 La collaboration avec les communes visée aux articles 3 et 11 à 20 de la présente loi s’effectue selon les
 dispositions de la loi sur la répartition des tâches entre les communes et le canton en matière de sport (3 e train),
 du 31 août 2017.(2)
@@ -241,7 +241,7 @@ Art. 23
 Voies de recours
 1 Toutes les décisions prises par l'Etat en application de la présente loi sont susceptibles de recours auprès de
 la chambre administrative de la Cour de justice, dans un délai de 30 jours à compter de leur notification.
-2 Demeurent réservées les voies de droit prévues par la loi sur l'instruction publique, du 17 septembre 2015.(1)
+2 Demeurent réservées les voies de droit prévues par la loi sur l'instruction publique, du 17 septembre 2015. (1)
 
 Chapitre XI
 
@@ -275,6 +275,7 @@ Modifications :
 2. n.t. : 4/2, 5/3, 15
 3. n.t. : rectification selon 7C/1, B 2 05 (25)
 4. n.t. : 10/2e
+5. n.t. : 5/2f
 
 Date
 d'adoption
@@ -290,10 +291,12 @@ vigueur
 31.08.2017
 04.09.2018
 25.02.2022
+31.05.2024
 
 01.01.2016
 01.01.2018
 04.09.2018
 30.04.2022
+24.08.2024
 
 Source SILGENEVE PUBLIC, 4
