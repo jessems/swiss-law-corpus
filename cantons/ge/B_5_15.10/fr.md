@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des membres du personnel enseignant non nommé"
 lang: "fr"
-version: "2024-04-03"
-source: "https://www.lexfind.ch/tolv/238860/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseig
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 avril 2024
+Dernières modifications au 27 août 2024
 
 Règlement relatif au traitement
 des membres du personnel
@@ -172,25 +172,25 @@ Les différentes catégories de maîtresses et maîtres (28 périodes d’enseig
 primaire, à l’office médico-pédagogique ou à l’office de l'enfance et de la jeunesse, sont les suivantes :
 a) chargées et chargés d'enseignement généralistes de l'enseignement primaire au bénéfice d'un
 baccalauréat universitaire et d'un certificat complémentaire d'une année, mention « enseignement
-primaire », délivré par l'Institut universitaire de formation des enseignantes et enseignants ou d'un titre jugé
+primaire », délivré par l'Institut universitaire de formation pour l'enseignement (17) ou d'un titre jugé
 équivalent, notamment la licence en sciences de l'éducation, mention « enseignement » de la faculté de
 psychologie et des sciences de l'éducation de l'Université de Genève, le brevet genevois d'aptitude à
 l'enseignement primaire décerné jusqu'en 1995, ou le diplôme d'enseignement d'un autre canton reconnu
 conformément à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février
 1993;
 b) chargées et chargés d'enseignement généralistes de l’enseignement spécialisé au bénéfice d'une maîtrise
-en enseignement spécialisé (MESP) délivré par l'Institut universitaire de formation des enseignantes et
-enseignants ou d'un titre jugé équivalent, notamment un brevet genevois d'aptitude à l'enseignement
-primaire décerné jusqu'en 1995 ou le diplôme d'enseignement d'un autre canton reconnu conformément à
-l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
+en enseignement spécialisé (MESP) délivré par l'Institut universitaire de formation pour l'enseignement (17)
+ou d'un titre jugé équivalent, notamment un brevet genevois d'aptitude à l'enseignement primaire décerné
+jusqu'en 1995 ou le diplôme d'enseignement d'un autre canton reconnu conformément à l'accord
+intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
 c) chargées et chargés d’enseignement spécialistes en éducation physique au bénéfice d’un baccalauréat
 universitaire en sciences du mouvement et du sport (SMS) et d'un diplôme de formation continue (DAS)
-de la discipline, délivré par l'Institut universitaire de formation des enseignantes et enseignants ou d’un
-titre jugé équivalent;
+de la discipline, délivré par l'Institut universitaire de formation pour l'enseignement(17) ou d’un titre jugé
+équivalent;
 d) chargées et chargés d’enseignement spécialistes d'autres disciplines au bénéfice d’un baccalauréat délivré
 par une haute école spécialisée ou d'un brevet fédéral dans la discipline d’enseignement concernée et
 d'un diplôme de formation continue (DAS) en enseignement desdites disciplines, délivré par l'Institut
-universitaire de formation des enseignantes et enseignants ou d’un titre jugé équivalent;
+universitaire de formation pour l'enseignement(17) ou d’un titre jugé équivalent;
 e) suppléantes et suppléants qui poursuivent régulièrement leurs études en vue de l'obtention du titre requis,
 en cas de pénurie de maîtresses et maîtres au bénéfice de tous les titres requis pour l'enseignement.
 Art. 10(15) Traitements applicables
@@ -248,9 +248,9 @@ pour faire face à une pénurie de candidats formés et qui suivent régulièrem
 cours d'emploi, une formation pédagogique conforme à la législation fédérale sur la formation
 professionnelle;
 c) maîtresses et maîtres stagiaires en responsabilité au bénéfice du grade universitaire exigé et inscrits à la
-formation dispensée par l'Institut universitaire de formation des enseignants ou dans tout institut de
+formation dispensée par l'Institut universitaire de formation pour l'enseignement(17) ou dans tout institut de
 formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département
-de l’instruction publique, de la formation et de la jeunesse (13), en vue d'obtenir un diplôme d'enseignement
+de l’instruction publique, de la formation et de la jeunesse(13), en vue d'obtenir un diplôme d'enseignement
 requis par le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de
 maturité, du 4 juin 1998, et le règlement concernant la reconnaissance des diplômes de hautes écoles
 pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adoptés par la Conférence
@@ -267,18 +267,19 @@ Art. 12(6) Traitements applicables
 Les traitements applicables aux maîtresses et maîtres rattachés à l'enseignement secondaire I et II et tertiaire
 B sont basés sur l'échelle des traitements selon les classifications suivantes :(15)
 a) chargées et chargés d’enseignement :
-1° maîtresses et maîtres d’enseignement général ou de formation et
-d’enseignement professionnel :
+1° maîtresses et maîtres d’enseignement général ou de
+formation et d’enseignement professionnel :
 classe 20(12)
 2° maîtresses et maîtres de métiers :
 classe 19(12)
 3° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 classe 19
-– autres disciplines (économie familiale, alimentation, textile,
-travaux manuels et expression orale) :
+– autres disciplines (économie familiale, alimentation,
+textile, travaux manuels et expression orale) :
 classe 16(15)
-b) maîtresses et maîtres en formation dans l'enseignement professionnel :
+b) maîtresses et maîtres en formation dans l'enseignement
+professionnel :
 1° maîtresses et maîtres de formation et d’enseignement
 classe 18(12)
 professionnel :
@@ -298,24 +299,24 @@ d)
 
 e)
 
-– autres disciplines (économie familiale, alimentation, textile,
-travaux manuels et expression orale) :
+– autres disciplines (économie familiale, alimentation,
+textile, travaux manuels et expression orale) :
 suppléantes et suppléants dans l'enseignement secondaire :
-1° maîtresses et maîtres d’enseignement général ou de formation et
-d’enseignement professionnel :
+1° maîtresses et maîtres d’enseignement général ou de
+formation et d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
-– autres disciplines (économie familiale, alimentation, textile,
-travaux manuels et expression orale) :
+– autres disciplines (économie familiale, alimentation,
+textile, travaux manuels et expression orale) :
 suppléantes et suppléants auxiliaires :
-1° maîtresses et maîtres d’enseignement général ou de formation et
-d’enseignement professionnel :
+1° maîtresses et maîtres d’enseignement général ou de
+formation et d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
-– autres disciplines (économie familiale, alimentation, textile,
-travaux manuels et expression orale) :
+– autres disciplines (économie familiale, alimentation,
+textile, travaux manuels et expression orale) :
 
 Chapitre IV
 
@@ -415,6 +416,8 @@ n.t. : intitulé du règlement, chap. I, 9, 10,
 chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 12/c 2°, 12/d 3°, 12/e 3°
 16. n. : 8/3
+17. n.t. : rectification selon 7C/1, B 2 05 (9/a,
+9/b, 9/c, 9/d, 11/c)
 
 27.06.2007
 18.12.2008
@@ -455,7 +458,9 @@ chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 29.03.2023
 
 27.03.2024
+27.08.2024
 
 03.04.2024
+27.08.2024
 
 Source SILGENEVE PUBLIC, 6
