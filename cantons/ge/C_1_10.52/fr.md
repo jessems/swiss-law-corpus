@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.52"
 title: "Règlement du centre de formation professionnelle technique"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/218291/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32012"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCF
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 27 août 2024
 
 Règlement du centre de
 formation professionnelle
@@ -75,12 +75,12 @@ Terminologie
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
+1 Au
+
 sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
 indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
 légal.
-1 Au
-
 Art. 3
 Assistance pédagogique et cours facultatif
 1 Le centre développe des mesures d'assistance pédagogique, notamment des cours d'appui.
@@ -113,7 +113,7 @@ Art. 7
 Formation complémentaire à un titre du degré secondaire II(1)
 1 Conformément à l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche
 concernant l'admission aux études dans les hautes écoles spécialisées, du 2 septembre 2005, le centre
-organise des formations complémentaires à un titre du degré secondaire II(1).
+organise des formations complémentaires à un titre du degré secondaire II (1).
 2 Ces formations offrent une année de pratique professionnelle en école pour les personnes portant un titre de
 formation générale du secondaire II qui souhaitent être admises dans une des filières techniques de la Haute
 école spécialisée de Suisse occidentale.
@@ -129,7 +129,7 @@ c) attestation cantonale de formation professionnelle au sens de l'article 10 du
 loi sur la formation professionnelle, du 17 mars 2008;
 d) certificat de maturité professionnelle;
 e) diplôme d'école supérieure technique;
-f) attestation cantonale de formation complémentaire à un titre du degré secondaire II (1).
+f) attestation cantonale de formation complémentaire à un titre du degré secondaire II(1).
 
 Chapitre III
 
@@ -176,7 +176,7 @@ g) la Conférence suisse des directrices et directeurs d'écoles professionnelle
 h) la Conférence suisse des écoles supérieures;
 i) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
 j) le Secrétariat d’Etat à la formation, à la recherche et à l'innovation;
-k) l'Institut universitaire de formation des enseignants;
+k) l'Institut universitaire de formation pour l'enseignement(4);
 l) l'Institut fédéral des hautes études en formation professionnelle.
 Art. 13
 Commission de formation professionnelle
@@ -299,13 +299,13 @@ de 4,8 au minimum. Dans ce cas, ce titre remplace celui attribué selon l'aliné
 Redoublement
 3 En cas de redoublement, sous réserve des notes acquises préalablement, seules les notes obtenues durant
 l'année répétée sont prises en considération.
+Art. 31
+
 Echec au certificat fédéral de capacité ou à l’attestation fédérale de formation
 professionnelle
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
 être admis à suivre les cours en qualité d'auditeur l'année suivante dans la limite des places disponibles et pour
 autant qu'il ait adopté un comportement adéquat durant sa formation.
-Art. 31
-
 Art. 32
 Maturité professionnelle
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
@@ -339,7 +339,7 @@ Art. 36
 Conditions d’admission
 1 Les candidats doivent avoir terminé avec succès un apprentissage dans une des professions correspondantes
 ou justifier d’une formation équivalente.
-2 En fonction des filières CFC, les apprentis de 3e année au bénéfice de bons résultats scolaires peuvent
+2 En fonction des filières CFC, les apprentis de 3 e année au bénéfice de bons résultats scolaires peuvent
 rejoindre la formation de technicien.
 3 Un concours d’entrée est organisé.
 Art. 37
@@ -389,7 +389,7 @@ déterminées selon les filières.
 Art. 43
 Conditions de promotion en 2e année
 1 Est promu en 2e année l’élève qui obtient une moyenne annuelle de 4,0 au minimum pour chaque groupe.
-2 Les élèves terminant leur CFC durant la 1 re année doivent obtenir leur certification pour être promus en 2 e
+2 Les élèves terminant leur CFC durant la 1 re année doivent obtenir leur certification pour être promus en 2e
 année.
 3 L’élève non promu doit redoubler l’année ou quitter la formation.
 4 L’élève n’est pas autorisé à redoubler plus d’une fois la même année.
@@ -544,6 +544,8 @@ n.t. : 17/3
 2. n.t. : rectification selon 7C/1, B 2 05
 (52/3)
 3. n.t. : 15, 25/2; a. : 16, 17, 18, 19, 20, 21
+4. n.t. : rectification selon 7C/1, B 2 05
+(12/k)
 
 Date
 d'adoption
@@ -564,7 +566,9 @@ vigueur
 04.09.2018
 
 14.04.2021
+27.08.2024
 
 21.04.2021
+27.08.2024
 
 Source SILGENEVE PUBLIC, 8
