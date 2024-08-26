@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/239144/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er septembre 2023
+Dernières modifications au 27 août 2024
 
 Loi sur l’état civil
 (LEC)
@@ -40,35 +40,27 @@ Dispositions générales
 
 Art. 1(5)
 Arrondissement
-1
-Le Conseil d’Etat définit les arrondissements de l’état civil, sur proposition des communes intéressées.(9)
-2
-Le Conseil d’Etat peut, avec l’accord des communes intéressées, concentrer les registres des familles de
+1 Le Conseil d’Etat définit les arrondissements de l’état civil, sur proposition des communes intéressées. (9)
+2 Le Conseil d’Etat peut, avec l’accord des communes intéressées, concentrer les registres des familles de
 plusieurs communes sur un arrondissement voisin ou en un seul registre des familles central subordonné à
 l’autorité cantonale de surveillance (art. 113, ordonnance fédérale).
 Art. 2
 Langue usitée
-1
-Les registres de l’état civil, les extraits et les communications doivent être rédigés en français.
-2
-Les noms, prénoms et indications appartenant aux langues nationales sont transcrits tels quels en lettres
+1 Les registres de l’état civil, les extraits et les communications doivent être rédigés en français.
+2 Les noms, prénoms et indications appartenant aux langues nationales sont transcrits tels quels en lettres
 latines. Ceux qui appartiennent à une langue étrangère sont transcrits aussi exactement que possible en lettres
 latines.
-3
-Sont réservées les dispositions des articles 43, alinéas 2 et 3, 43a et 139 de l’ordonnance fédérale.(6)
+3 Sont réservées les dispositions des articles 43, alinéas 2 et 3, 43a et 139 de l’ordonnance fédérale. (6)
 Art. 3
 Officiers et suppléants
-1
-Les officiers de l’état civil et leurs suppléants sont nommés par le Conseil d’Etat, sur présentation des conseils
+1 Les officiers de l’état civil et leurs suppléants sont nommés par le Conseil d’Etat, sur présentation des conseils
 administratifs ou des maires.
 2 (3)
-3
+3 Le Conseil d’Etat sanctionne disciplinairement les personnes employées dans les offices de l’état civil qui
 
-Le Conseil d’Etat sanctionne disciplinairement les personnes employées dans les offices de l’état civil qui
 contreviennent intentionnellement ou par négligence aux devoirs de leur charge; les peines applicables sont
 celles prévues par l’article 47, alinéa 2, du code civil.(9)
-4
-Il peut révoquer, d’office ou sur proposition des conseils administratifs ou des maires, les officiers d’état civil
+4 Il peut révoquer, d’office ou sur proposition des conseils administratifs ou des maires, les officiers d’état civil
 et suppléants qui ne remplissent plus les conditions d’éligibilité, qui se sont montrés incapables d’exercer leur
 fonction ou dont le comportement est inconciliable avec celle-ci.
 Art. 4
@@ -89,7 +81,7 @@ suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (au
 mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre
 1987), peut être déléguée à l'un des départements.
 Art. 7(3)
-Attributions du département des institutions et du numérique(22)
+Attributions du département des institutions et du numérique (22)
 Le département est l’autorité compétente dans les cas suivants :
 a) demande de rectification (art. 50, al. 2, ordonnance fédérale);(9)
 b) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale).(15)
@@ -115,13 +107,10 @@ Chapitre II
 Compétence en matière d’adoption
 
 Art. 10A(21) Autorité compétente
-1
-Le service état civil, naturalisations et légalisations est l’autorité compétente pour prononcer l’adoption (art.
-268, al. 1, CC).
-2
-La compétence du service état civil, naturalisations et légalisations en matière d’adoption s’étend aux
-adoptions devant être prononcées en Suisse, conformément à la Convention de La Haye sur la protection des
-enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
+1 Le service état civil et légalisations (23) est l’autorité compétente pour prononcer l’adoption (art. 268, al. 1, CC).
+2 La compétence du service état civil et légalisations (23) en matière d’adoption s’étend aux adoptions devant être
+prononcées en Suisse, conformément à la Convention de La Haye sur la protection des enfants et la
+coopération en matière d’adoption internationale, du 29 mai 1993.
 Art. 10B(21) Dispositions d’application
 Le Conseil d’Etat édicte le règlement en matière d’adoption.
 
@@ -132,17 +121,13 @@ Chapitre III
 Procédure en changement de nom
 
 Art. 11(5) Autorité compétente
-1
-Sont de la compétence du Conseil d’Etat l’autorisation de changer de nom ou de porter le nom de la femme
+1 Sont de la compétence du Conseil d’Etat l’autorisation de changer de nom ou de porter le nom de la femme
 comme nom de famille (art. 30 du code civil).
-2
-La demande est adressée au département, qui l’instruit.
+2 La demande est adressée au département, qui l’instruit.
 Art. 12(3) Procédure et décision
-1
-Si la demande est considérée comme fondée, le département, agissant par délégation du Conseil d’Etat,
+1 Si la demande est considérée comme fondée, le département, agissant par délégation du Conseil d’Etat,
 accorde le changement de nom.
-2
-Si la demande est considérée comme infondée par le département, il la renvoie au Conseil d’Etat qui statue.
+2 Si la demande est considérée comme infondée par le département, il la renvoie au Conseil d’Etat qui statue.
 Art. 13(2) Décision
 Le Conseil d’Etat statue définitivement par un arrêté.
 Art. 14(3) Avis
@@ -151,6 +136,7 @@ civil compétents selon l’article 131, alinéa 1, chiffre 2, de l’ordonnance
 cantonaux intéressés.
 Art. 15(3) Changement de prénom
 Les dispositions du présent chapitre sont applicables au changement de prénom.
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 13: Loi sur l’état civil (LEC)
@@ -208,6 +194,8 @@ chap. II, 10A, 10B;
 n.t. : cons.
 22. n.t. : rectification selon 7C/1, B 2 05 (5,
 7 (note), 9)
+23. n.t. : rectification selon 7C/1, B 2 05
+(10A/1, 10A/2)
 
 Date
 d'adoption
@@ -284,5 +272,9 @@ vigueur
 29.08.2023
 
 29.08.2023
+
+27.08.2024
+
+27.08.2024
 
 Source SILGENEVE PUBLIC, 3
