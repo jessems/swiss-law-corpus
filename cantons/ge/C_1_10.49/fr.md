@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.49"
 title: "Règlement du centre de formation pré-professionnelle"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/234655/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32009"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.49: Règlement du centre de formation pré-professionnelle(1) (RCFPP
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 27 août 2024
 
 Règlement du centre de
 formation pré-professionnelle
@@ -124,7 +124,7 @@ h) les commissions d'études mandatées par la direction.
 Art. 8
 Liens avec l'extérieur
 De manière générale, le centre travaille en collaboration avec :
-a) la conférence des directeurs du service de l'accueil de l'enseignement secondaire II et du centre;
+a) la conférence des directeurs du service de l'accueil du degré secondaire II (3) et du centre;
 b) la conférence des directeurs des centres de formation professionnelle;
 c) la direction générale de l'enseignement secondaire II;
 d) l'office pour l’orientation, la formation professionnelle et continue;
@@ -133,7 +133,7 @@ f) la Conférence intercantonale de l’instruction publique de la Suisse romand
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 h) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
 i) le Secrétariat d’Etat à la formation, à la recherche et à l'innovation;
-j) l'Institut universitaire de formation des enseignants;
+j) l'Institut universitaire de formation pour l'enseignement(3);
 k) l'Institut fédéral des hautes études en formation professionnelle;
 l) le cycle d’orientation;
 m) l’office médico-pédagogique;
@@ -232,6 +232,8 @@ Modifications :
 1. n.t. : intitulé du règlement, 1 (note), 1/1,
 15/2c
 2. n.t. : 11; a. : 10
+3. n.t. : rectification selon 7C/1, B 2 05 (8/a,
+8/j)
 
 Date
 d'adoption
@@ -248,7 +250,9 @@ vigueur
 02.09.2020
 
 14.04.2021
+27.08.2024
 
 21.04.2021
+27.08.2024
 
 Source SILGENEVE PUBLIC, 4
