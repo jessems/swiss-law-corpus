@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.54"
 title: "Règlement du centre de formation professionnelle services et hôtellerie / restauration"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/218292/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32010"
 format: "pdf"
 ---
 
-rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
+rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie / ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 27 août 2024
 
 Règlement du centre de
 formation professionnelle
@@ -68,13 +68,14 @@ Cours facultatifs
 2 Il peut organiser des cours facultatifs en complément au programme obligatoire.
 
 Chapitre II
+Art. 4
 
 Offre de formation et titre délivré
+
+Préparatoire
 Source SILGENEVE PUBLIC, 1
 
-rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
-Art. 4
-Préparatoire
+rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie / ...
 Le centre peut ouvrir des classes préparatoires pour les élèves n'ayant pas atteint le niveau suffisant pour entrer
 en formation professionnelle initiale.
 Art. 5
@@ -140,11 +141,11 @@ f) la Conférence intercantonale de l’instruction publique de la Suisse romand
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 h) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
 i) le Secrétariat d’Etat à la formation, à la recherche et à l'innovation;
-j) l'Institut universitaire de formation des enseignants;
+j) l'Institut universitaire de formation pour l'enseignement(2);
+k) l'Institut fédéral des hautes études en formation professionnelle.
 Source SILGENEVE PUBLIC, 2
 
-rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
-k) l'Institut fédéral des hautes études en formation professionnelle.
+rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie / ...
 Art. 11
 Commission de formation professionnelle
 1 Le centre participe à la commission de formation professionnelle services et hôtellerie / restauration, régie par
@@ -212,13 +213,12 @@ Art. 22
 
 Echec au certificat fédéral de capacité ou à l'attestation fédérale de formation
 professionnelle
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
 être admis à suivre les cours en qualité d'auditeur l'année suivante dans la limite des places disponibles et pour
 autant qu'il ait adopté un comportement adéquat durant sa formation.
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie / ...
 Art. 23
 Maturité professionnelle
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
@@ -245,6 +245,8 @@ professionnelle services et
 hôtellerie / restauration
 Modifications :
 1. n.t. : 12; a. : 13, 14
+2. n.t. : rectification selon 7C/1, B 2 05
+(10/j)
 
 Date
 d'adoption
@@ -257,7 +259,9 @@ vigueur
 29.08.2016
 
 14.04.2021
+27.08.2024
 
 21.04.2021
+27.08.2024
 
 Source SILGENEVE PUBLIC, 4
