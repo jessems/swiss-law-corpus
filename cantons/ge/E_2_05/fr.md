@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2024-06-21"
-source: "https://www.lexfind.ch/tolv/239879/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 juin 2024
+Dernières modifications au 27 août 2024
 
 Loi sur l’organisation judiciaire
 (LOJ)
@@ -335,11 +335,13 @@ sanctions disciplinaires ou mesures prévues aux articles 20 et 21;
 b) le conseil est saisi d’une demande de préavis selon l’article 22.
 Art. 19(27) Procédure devant le conseil
 1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
-2 Le président peut classer les dénonciations qui lui apparaissent manifestement mal fondées et en informe
-alors les membres du conseil. Ce dernier doit se réunir si le dénonciateur persiste. Si le conseil estime que la
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+2 Le président peut classer les dénonciations qui lui apparaissent manifestement mal fondées et en informe
+
+alors les membres du conseil. Ce dernier doit se réunir si le dénonciateur persiste. Si le conseil estime que la
 dénonciation est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au dénonciateur
 une amende de 1 000 francs au plus.
 3 Le conseil peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres.
@@ -401,12 +403,11 @@ Art. 26
 Rapport d’activité
 Chaque année civile, les juridictions adressent à la commission de gestion du pouvoir judiciaire un rapport écrit
 de leurs activités.
-Art. 27
-
-Dotation
 Source SILGENEVE PUBLIC, 6
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+Art. 27
+Dotation
 Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2 e partie de la présente
 loi s’entend en autant de pleines charges.
 Art. 28
@@ -462,16 +463,15 @@ Remplacement
 de la Cour de justice et du Tribunal civil, par le premier en rang des vice-présidents.(11)
 2 Lorsque le vice-président est également empêché ou récusé, il est remplacé par un juge.
 3 Entre les juges, le rang est déterminant.
-Art. 33
-Suppléance
-1 Les magistrats titulaires d’une même juridiction se suppléent entre eux.
 Source SILGENEVE PUBLIC, 7
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+Art. 33
+Suppléance
+1 Les magistrats titulaires d’une même juridiction se suppléent entre eux.
 2 Les juges assesseurs d’un même tribunal se suppléent entre eux.
 3 En cas de besoin, les juges suppléants sont appelés à siéger.
 4 Lorsqu’un tribunal ne peut se compléter de la manière précitée, le Grand Conseil élit les juges suppléants
-
 extraordinaires nécessaires.
 5 A la demande du procureur général, tout ancien magistrat du Ministère public en activité dans une autre
 juridiction peut, à titre exceptionnel, exercer la fonction de procureur suppléant.
@@ -488,7 +488,7 @@ gestion.
 2 Au besoin, les juridictions peuvent être dotées d’un ou de plusieurs greffiers de juridiction adjoints. (11)
 3 Un greffier de juridiction peut être affecté à plusieurs juridictions. (11)
 4 Après consultation du secrétaire général du pouvoir judiciaire, les magistrats titulaires de la juridiction
-concernée choisissent le greffier de juridiction et ses adjoints.(11)
+concernée choisissent le greffier de juridiction et ses adjoints. (11)
 5 Après consultation du secrétaire général du pouvoir judiciaire, le président de la juridiction arrête le cahier des
 charges du greffier de juridiction et de ses adjoints.(11)
 6 Les greffiers de juridiction et leurs adjoints sont assermentés par la commission de gestion du pouvoir
@@ -529,10 +529,10 @@ Election
 1 Seuls les magistrats exerçant une pleine charge et les membres du personnel du pouvoir judiciaire occupant
 un poste à un plein temps peuvent être élus et siéger au sein de la commission de gestion.
 2 Ils sont élus pour 3 ans et rééligibles une fois.
-3 Les magistrats sont élus par la conférence des présidents de juridiction. L’article 30 s’applique par analogie.
 Source SILGENEVE PUBLIC, 8
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+3 Les magistrats sont élus par la conférence des présidents de juridiction. L’article 30 s’applique par analogie.
 4 Le membre du personnel et son suppléant sont élus à bulletin secret selon le système majoritaire prévu par
 
 la législation genevoise sur les droits politiques. Peuvent participer à l’élection les membres du personnel qui,
@@ -553,7 +553,7 @@ personnel administratif;
 d) détermine les qualifications du personnel du pouvoir judiciaire et le recrute dans le cadre de son budget
 de fonctionnement tel qu’approuvé par le Grand Conseil;
 e) surveille le fonctionnement des greffes et des services centraux;
-f) organise le contrôle de gestion, le contrôle interne et l’audit interne;(20)
+f) organise le contrôle de gestion, le contrôle interne et l’audit interne; (20)
 g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand
 Conseil;
 h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs,
@@ -596,11 +596,12 @@ Présidence
 1 La conférence des présidents de juridiction élit parmi ses membres un président et un vice-président.
 2 L’article 30 s’applique par analogie.
 Art. 45
+
 Compétences
-La conférence des présidents de juridiction :
 Source SILGENEVE PUBLIC, 9
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+La conférence des présidents de juridiction :
 a) élit les magistrats siégeant à la commission de gestion du pouvoir judiciaire;
 b) préavise le choix du secrétaire général du pouvoir judiciaire;
 c) veille à la formation continue des magistrats du pouvoir judiciaire;
@@ -700,7 +701,7 @@ Inscription au budget de l’Etat
 1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l’objet d’une inscription
 annuelle au budget de l’Etat.
 2 Cette inscription est votée par le Grand Conseil dans le cadre et selon la procédure de l’approbation du budget
-de l’Etat, conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013 (29).
+de l’Etat, conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(29).
 Art. 56
 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à
@@ -737,13 +738,14 @@ de tiers ou, avec l’accord du Conseil d’Etat, au service d’audit interne d
 4 Les articles 9, alinéa 2, 11 à 15 et 17 de la loi sur la surveillance de l’Etat, du 13 mars 2014, sont applicables
 par analogie.
 Art. 56C(20) Champ d’application de l’audit interne
-1 Le champ d’application de l’audit interne comprend l’ensemble du pouvoir judiciaire, à l’exclusion de la Cour
-d’appel du pouvoir judiciaire.
+
 Source SILGENEVE PUBLIC, 11
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-2 L’auditeur interne du pouvoir judiciaire vérifie en outre la cohérence du système de contrôle interne du pouvoir
+1 Le champ d’application de l’audit interne comprend l’ensemble du pouvoir judiciaire, à l’exclusion de la Cour
 
+d’appel du pouvoir judiciaire.
+2 L’auditeur interne du pouvoir judiciaire vérifie en outre la cohérence du système de contrôle interne du pouvoir
 judiciaire avec le système de contrôle interne transversal de l’Etat. Il collabore à cet effet avec le service d’audit
 interne de l’Etat.
 Art. 56D(20) Accès de l’auditeur interne aux procédures judiciaires
@@ -797,12 +799,13 @@ Compétence de la commission de gestion du pouvoir judiciaire
 auquel est tenu le personnel du pouvoir judiciaire.
 2 Le cas échéant, elle consulte le président de la juridiction concernée.
 Art. 60
+
 Conditions
-Le secret de fonction n’est levé que si la révélation est indispensable à la protection d’intérêts supérieurs publics
-ou privés.
 Source SILGENEVE PUBLIC, 12
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+Le secret de fonction n’est levé que si la révélation est indispensable à la protection d’intérêts supérieurs publics
+ou privés.
 
 Titre VII
 
@@ -867,12 +870,12 @@ Art. 67(43) Envoi en médiation
 chapitre III de la loi sur la médiation, du 27 janvier 2023.
 2 Ils facilitent le cas échéant le passage de la procédure au processus de médiation.
 Art. 68(43) Statistiques
-Le pouvoir judiciaire tient des statistiques relatives à la conciliation et aux envois en médiation par les
-juridictions.
-[Art. 69, 70, 71, 72, 73, 74, 75](43)
 Source SILGENEVE PUBLIC, 13
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+Le pouvoir judiciaire tient des statistiques relatives à la conciliation et aux envois en médiation par les
+juridictions.
+[Art. 69, 70, 71, 72, 73, 74, 75](43)
 
 Partie II
 
@@ -934,15 +937,14 @@ Compétences des premiers procureurs
 1 Le règlement de la juridiction arrête l’étendue de la délégation des compétences du procureur général aux
 premiers procureurs. Les compétences visées de l’article 79, alinéa 2, lettres a, e, f et g, ne peuvent pas être
 déléguées.
-2 Les premiers procureurs traitent en outre les procédures qui leurs sont attribuées.
-Art. 82
-
-Remplacement
 Source SILGENEVE PUBLIC, 14
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-1 En cas d’empêchement ou de récusation, le procureur général est remplacé par le premier procureur qu’il a
+2 Les premiers procureurs traitent en outre les procédures qui leurs sont attribuées.
 
+Art. 82
+Remplacement
+1 En cas d’empêchement ou de récusation, le procureur général est remplacé par le premier procureur qu’il a
 désigné.
 2 Faute de remplaçant désigné, le rang des premiers procureurs est déterminant.
 Art. 82A(38) Procureurs extraordinaires
@@ -1007,12 +1009,13 @@ b) l’article 15 de la loi fédérale sur la protection des données, du 19 jui
 4 Il est compétent pour exécuter les actes d’entraide prévus par l’article 11 de la loi fédérale sur le droit
 international privé, du 18 décembre 1987.
 Art. 87
+
 Juges des affaires commerciales
-Siégeant en séance plénière, le Tribunal civil désigne un ou plusieurs juges des affaires commerciales, chargés
-des procédures économiques, financières ou commerciales complexes.
 Source SILGENEVE PUBLIC, 15
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+Siégeant en séance plénière, le Tribunal civil désigne un ou plusieurs juges des affaires commerciales, chargés
+des procédures économiques, financières ou commerciales complexes.
 
 Section 2
 
@@ -1090,14 +1093,12 @@ Tribunal de police
 Art. 95
 Composition
 Le Tribunal de police siège dans la composition d’un juge unique.
-Art. 96
-
-Compétence
 Source SILGENEVE PUBLIC, 16
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+Art. 96
+Compétence
 1 Le Tribunal de police connaît des infractions à propos desquelles le Ministère public entend requérir l’amende,
-
 une peine pécuniaire ou une peine privative de liberté ne dépassant pas 2 ans, révocation de sursis et
 réintégration comprises.(46)
 2 Le Tribunal de police est lié par ce maximum de peine. S’il estime qu’une peine supérieure doit être prononcée,
@@ -1167,12 +1168,14 @@ b) psychologues;
 c) travailleurs sociaux ou autres spécialistes du domaine social;
 d) membres d'organisations se vouant statutairement depuis 5 ans au moins à la défense des droits des
 patients.
-4 Les juges assesseurs sont pris en dehors de l’administration. La commission de gestion du pouvoir judiciaire
-en fixe le nombre. Le Conseil d’Etat fixe par voie réglementaire les exigences de qualification professionnelle
-et d’expérience des juges assesseurs.(28)
+
 Source SILGENEVE PUBLIC, 17
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+4 Les juges assesseurs sont pris en dehors de l’administration. La commission de gestion du pouvoir judiciaire
+
+en fixe le nombre. Le Conseil d’Etat fixe par voie réglementaire les exigences de qualification professionnelle
+et d’expérience des juges assesseurs.(28)
 Art. 104(12) Composition
 1 Le Tribunal de protection de l’adulte et de l’enfant siège dans la composition d'un juge, qui le préside, d'un
 juge assesseur psychiatre et d'un juge assesseur psychologue ou d'un juge assesseur travailleur social ou autre
@@ -1227,14 +1230,16 @@ Art. 111 Dotation
 1 Le Tribunal des mineurs est doté de 7 postes de juge titulaire. (39)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal des mineurs.
 3 12 juges assesseurs, soit 6 médecins et 6 spécialistes de l’éducation, sont rattachés au Tribunal des mineurs.
-Art. 112 Composition
+Art. 112
+
+Composition
+Source SILGENEVE PUBLIC, 18
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside, d’un juge assesseur médecin et
 d’un juge assesseur spécialiste de l’éducation (art. 7, al. 2, PPMin).
 Art. 113 Compétence
 1 Le Tribunal des mineurs est la juridiction prévue par l’article 7, alinéa 1, lettre b, PPMin.
-Source SILGENEVE PUBLIC, 18
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 2 Il exerce les compétences que la PPMin attribue au Tribunal des mineurs.
 3 Il exerce en outre les compétences que la LaCP lui attribue.
 
@@ -1289,17 +1294,18 @@ sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, d
 la chambre de surveillance.(11)
 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale
 d’appel et de révision.
+
+Source SILGENEVE PUBLIC, 19
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 7 20 juges assesseurs, représentant paritairement les partenaires sociaux, sont rattachés à la chambre des
+
 assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et
 d’assurances sociales, dont les modalités sont fixées dans un règlement.(11)
 Art. 118 Allocation des postes et répartition des juges(11)
 1 Siégeant en séance plénière, la Cour de justice alloue aux chambres qui la composent les postes de juge
 titulaire nécessaires à leur fonctionnement.(11)
-Source SILGENEVE PUBLIC, 19
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 2 Dans la répartition des juges, elle tient compte notamment :(11)
-
 a) de l’expérience acquise dans les juridictions dont la chambre concernée connaît des jugements et
 décisions;
 b) des compétences particulières dans les branches du droit concernées, sanctionnées notamment par un
@@ -1329,8 +1335,8 @@ a) le CPC attribue à l’autorité d’appel, à l’autorité de recours, à l
 supérieur en matière d’arbitrage, sauf si la loi désigne une autre autorité;(11)
 b) la législation fédérale attribue à l’autorité supérieure en matière de concordat.
 2 La chambre civile connaît en outre des appels et des recours dirigés contre les décisions de la Justice de paix.
-3 La chambre civile est par ailleurs l’autorité de recours contre les décisions du service état civil, naturalisations
-et légalisations en matière d’adoption.(42)
+3 La chambre civile est par ailleurs l’autorité de recours contre les décisions du service état civil et légalisations (51)
+en matière d’adoption.(42)
 
 Section 2
 
@@ -1359,6 +1365,9 @@ la chambre des prud’hommes comprend au moins une personne de chaque sexe. (3)
 Art. 124 Compétence
 La chambre des prud’hommes connaît :
 a) des appels et des recours dirigés contre les jugements du Tribunal des prud’hommes;
+Source SILGENEVE PUBLIC, 20
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 b) des recours dirigés contre les décisions au fond du juge conciliateur du Tribunal des prud’hommes.(28)
 
 Section 4(11)
@@ -1368,10 +1377,6 @@ Chambre de surveillance
 Art. 125(11) Composition
 1 La chambre de surveillance siège dans la composition de 3 juges.
 2 En matière de poursuites et faillites, la composition de la chambre de surveillance est réglée par la LaLP.
-Source SILGENEVE PUBLIC, 20
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-
 Art. 126 Compétence
 1 La chambre de surveillance exerce la surveillance sur :(11)
 a) les offices cantonaux des poursuites et des faillites(33);
@@ -1429,6 +1434,9 @@ b) l’article 7, alinéa 1, lettre d, PPMin.
 a) le CPP attribue à la juridiction d’appel;
 b) la PPMin attribue à la juridiction d’appel des mineurs.
 3 Elle exerce en outre les compétences que la LaCP lui attribue.
+Source SILGENEVE PUBLIC, 21
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 
 Chapitre IV
 
@@ -1442,11 +1450,7 @@ Chambre constitutionnelle
 
 Art. 130A(21) Composition
 1 La chambre constitutionnelle siège dans la composition de 5 juges.
-Source SILGENEVE PUBLIC, 21
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 2 Un juge délégué conduit la procédure et peut prendre seul les décisions incidentes y relatives. Il tient les
-
 audiences et procède aux transports sur place.(35)
 3 Il peut prendre seul les décisions finales :
 a) de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
@@ -1499,15 +1503,15 @@ par analogie à ces actions.
 4 La chambre administrative connaît en instance cantonale unique des contestations prévues à l’article 61 de
 la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre
 2001.
+Source SILGENEVE PUBLIC, 22
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 5 La chambre administrative connaît en instance cantonale unique des contestations prévues à l’article 67,
+
 alinéa 1, de la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002.
 6 Le recours à la chambre administrative est ouvert dans d’autres cas lorsque la loi le prévoit expressément.
 7 Le recours à la chambre administrative n’est pas recevable contre :
 a) les décisions de la Cour d’appel du pouvoir judiciaire;
-
-Source SILGENEVE PUBLIC, 22
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 b) les décisions du Conseil d’Etat et du Grand Conseil portant sur la levée du secret de fonction d’un de leurs
 membres ou anciens membres, en raison de leur caractère politique prépondérant au sens de l’article 86,
 alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005.
@@ -1565,15 +1569,14 @@ a) des contestations prévues à l'article 43 de la loi sur les prestations comp
 octobre 1968;(10)
 b) des contestations prévues à l’article 49, alinéa 3, de la loi en matière de chômage, du 11 novembre 1983,
 en matière de prestations cantonales complémentaires;
+Source SILGENEVE PUBLIC, 23
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 c) des contestations prévues à l’article 66, alinéa 1, de la loi sur la formation professionnelle, du 15 juin 2007;
 d) (9)
 e) des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1er mars 1996;
 f) des contestations prévues à l’article 20 de la loi instituant une assurance en cas de maternité et d’adoption,
 du 21 avril 2005.
-Source SILGENEVE PUBLIC, 23
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-
 Art. 134A(48) Tribunal arbitral
 1 La chambre des assurances sociales exerce en outre les compétences du Tribunal arbitral prévu par l’article
 27quinquies de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, de l’article 89 de la loi fédérale sur
@@ -1625,18 +1628,18 @@ Sont abrogées :
 a) la loi sur l’organisation judiciaire, du 22 novembre 1941;
 b) la loi instituant un conseil supérieur de la magistrature et une Cour d'appel de la magistrature, du 25
 septembre 1997;
+Source SILGENEVE PUBLIC, 24
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 c) la loi autorisant le Conseil d’Etat à adhérer au concordat sur l’arbitrage, du 27 novembre 1970; (11)
 d) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
 l’entraide judiciaire en matière civile, du 12 décembre 1975;(11)
 e) la loi approuvant l’adhésion du canton de Genève au concordat libérant le demandeur de l’obligation de
 fournir caution pour les frais du procès, du 26 novembre 1902;(11)
-Source SILGENEVE PUBLIC, 24
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 f) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
 l’exécution des jugements civils, du 7 mai 1981;(11)
 g) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
-l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977.(11)
+l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977. (11)
 Art. 142 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Art. 143 Dispositions transitoires générales
@@ -1685,13 +1688,13 @@ f) les juges titulaires d’une chambre du Tribunal de police ou du Tribunal d�
 mesures sont transférés de plein droit au Tribunal pénal;
 g) les juges titulaires, les juges assesseurs, les juges suppléants et les juges assesseurs suppléants du
 Tribunal de la jeunesse sont transférés de plein droit au Tribunal des mineurs;
+Source SILGENEVE PUBLIC, 25
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 h) les juges titulaires, les juges suppléants et les juges assesseurs de la commission cantonale de recours
 en matière administrative sont transférés de plein droit au Tribunal administratif de première instance;
 i) les juges assesseurs de la chambre d’appel en matière de baux et loyers de la Cour de justice sont
 transférés de plein droit à la chambre des baux et loyers de la Cour de justice;
-Source SILGENEVE PUBLIC, 25
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 j) les juges titulaires, les juges suppléants, les juges assesseurs et les juges assesseurs suppléants de la
 commission de surveillance des offices des poursuites et des faillites sont transférés de plein droit à la
 chambre de surveillance de la Cour de justice;(11)
@@ -1728,7 +1731,7 @@ Modification du 25 novembre 2016
 Tribunal des prud’hommes en activité lors de son entrée en vigueur. (28)
 Modification du 3 novembre 2022
 11 Le Grand Conseil procède, en 2023, à l’élection des 14 juges assesseurs, représentant paritairement les
-partenaires sociaux, rattachés à la chambre des prud’hommes, afin de permettre une entrée en fonction au 1er
+partenaires sociaux, rattachés à la chambre des prud’hommes, afin de permettre une entrée en fonction au 1 er
 janvier 2024.(40)
 12 Peuvent être élus lors de l’élection visée à l’alinéa 11, les employeurs et salariés désignés comme tels par
 les organisations professionnelles :
@@ -1742,20 +1745,20 @@ rapport de travail, n’ont pas d’incidence sur l’éligibilité.(40)
 13 Les personnes candidates lors de l’élection visée à l’alinéa 11 doivent, en outre, cumulativement :
 a) jouir d’une bonne réputation et ne faire l’objet d’aucune condamnation pour un crime ou un délit relatif à
 des faits portant atteinte à la probité ou à l’honneur;
-b) ne pas faire l’objet d’un acte de défaut de biens et ne pas être en état de faillite.(40)
+b) ne pas faire l’objet d’un acte de défaut de biens et ne pas être en état de faillite. (40)
 Art. 145 Autres dispositions transitoires
 1 A l’entrée en vigueur de la présente loi, sont maintenus de plein droit dans leurs fonctions :
 a) les membres du conseil supérieur de la magistrature;
 b) les membres de la commission de gestion du pouvoir judiciaire;
-c) les membres de la commission de préavis de la médiation.
-2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la
-présente loi.
-3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires.
 Source SILGENEVE PUBLIC, 26
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas
+c) les membres de la commission de préavis de la médiation.
+2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la
 
+présente loi.
+3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires.
+4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas
 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que
 premiers procureurs.(2)
 5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil
@@ -1812,9 +1815,6 @@ du titre VIII de la 2e partie, 132/1, 133,
 135, 143/2, 144/2e, 144/2j, 144/3;
 a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6),
 110/2, 139/5
-12. n. : 7/1g, 41/1k, 143/10, 144/9;
-n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1,
-58/a, titre IV de la 2e partie, chap. I du
 
 Date
 d'adoption
@@ -1860,13 +1860,12 @@ vigueur
 01.11.2012
 27.09.2011
 
-29.06.2012
-
-01.01.2013
-
 Source SILGENEVE PUBLIC, 27
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+12. n. : 7/1g, 41/1k, 143/10, 144/9;
+n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1,
+58/a, titre IV de la 2e partie, chap. I du
 titre IV de la 2e partie, 103, 104, 105,
 106, 126/1b, 126/3
 13. n.t. : rectification selon 7C/1, B 2 05
@@ -1922,9 +1921,10 @@ n.t. : 124/b
 145/7
 39. n.t. : 91/1, 111/1, 117/1
 40. n. : 144/11, 144/12, 144/13
-n. : 5A, 5B;
-n.t. : 5 (note), 117/4, 123/1, 123/3;
-a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3)
+
+29.06.2012
+
+01.01.2013
 
 03.09.2012
 
@@ -2014,11 +2014,12 @@ a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3)
 
 20.08.2022
 14.01.2023
-01.01.2024
-
 Source SILGENEVE PUBLIC, 28
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+n. : 5A, 5B;
+n.t. : 5 (note), 117/4, 123/1, 123/3;
+a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3)
 41. n.t. : 134/1a 7°
 42. n. : 120/3; a. : 120/1c
 43. n.t. : titre IX de la 1re partie, 66, 67, 68;
@@ -2031,6 +2032,10 @@ a. : 69, 70, 71, 72, 73, 74, 75
 48. n. : 134A; n.t. : 117/1
 49. n.t. : 103/1
 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1
+51. n.t. : rectification selon 7C/1, B 2 05
+(120/3)
+
+01.01.2024
 
 24.11.2022
 27.01.2023
@@ -2051,11 +2056,13 @@ a. : 69, 70, 71, 72, 73, 74, 75
 01.03.2024
 21.06.2024
 21.06.2024
+27.08.2024
 
 26.01.2024
 11.05.2024
 11.05.2024
 21.06.2024
 21.06.2024
+27.08.2024
 
 Source SILGENEVE PUBLIC, 29
