@@ -1,26 +1,26 @@
 ---
 jurisdiction: "GE"
 number: "C 1 10.34"
-title: "Règlement relatif au service de l'accueil de l'enseignement secondaire II"
+title: "Règlement relatif au service de l'accueil du degré secondaire II"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/241728/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32013"
 format: "pdf"
 ---
 
-rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire II (RSAES-II)
+rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 27 août 2024
 
 Règlement relatif au service de
-l'accueil de l'enseignement
-secondaire II
-(RSAES-II)
+l'accueil du degré secondaire II
+(RSADS-II)
 
 C 1 10.34
+(3)
 
 du 29 juin 2016
 (Entrée en vigueur : 29 août 2016)
@@ -43,11 +43,11 @@ Chapitre I
 Dispositions générales
 
 Art. 1
-Définition du service de l'accueil de l’enseignement secondaire II
-Le service de l'accueil de l’enseignement secondaire II (ci-après : service) est un établissement de
-l'enseignement secondaire II au sens de l'article 84 de la loi sur l'instruction publique, du 17 septembre 2015,
-ayant pour but de permettre aux élèves allophones de l'enseignement secondaire II l'insertion en formation
-professionnelle ou scolaire.
+Définition du service de l'accueil du degré secondaire II(3)
+Le service de l'accueil du degré secondaire II(3) (ci-après : service) est un établissement de l'enseignement
+secondaire II au sens de l'article 84 de la loi sur l'instruction publique, du 17 septembre 2015, ayant pour but
+de permettre aux élèves allophones de l'enseignement secondaire II l'insertion en formation professionnelle ou
+scolaire.
 Art. 2
 Terminologie
 1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
@@ -71,13 +71,13 @@ Les classes d’insertion scolaire sont des classes qui reçoivent des élèves 
 scolaire suffisant, en particulier en français, pour envisager directement une intégration dans une école de leur
 choix.
 Art. 5
-
 Classes d'insertion professionnelle
-Source SILGENEVE PUBLIC, 1
-
-rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire II (RSAES-II)
 Les classes d'insertion professionnelle reçoivent des élèves allophones qui n’ont pas un niveau scolaire
 suffisant pour une intégration dans une formation professionnelle.
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
+
 Art. 6
 Accueil scolaire
 L'accueil scolaire est une structure offerte à mi-temps à des jeunes francophones (jusqu'aux vacances
@@ -110,7 +110,7 @@ b) la conférence des directeurs des centres de formation professionnelle;
 c) la direction générale de l'enseignement secondaire II;
 d) l'office pour l'orientation, la formation professionnelle et continue;
 e) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
-f) l'Institut universitaire de formation des enseignants;
+f) l'Institut universitaire de formation pour l'enseignement(3);
 g) l'Institut fédéral des hautes études en formation professionnelle;
 h) la direction générale de l’enseignement obligatoire;
 i) l’office médico-pédagogique;
@@ -148,12 +148,13 @@ c) l'épreuve est de plus grande envergure et doit obligatoirement être annonc�
 élevée qu'une récitation;
 d) le rapport ou dossier est un travail non ponctuel exécuté par l'élève pour une échéance fixée par
 l'enseignant;
-Source SILGENEVE PUBLIC, 2
-
-rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire II (RSAES-II)
 e) les épreuves et récitations sont corrigées au plus vite et restituées aux élèves avec le corrigé et les critères
 de correction.
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
 2 L'appréciation de comportement est remise trimestriellement et prend en compte les arrivées tardives, les
+
 absences injustifiées et la conduite générale de l'élève durant les cours.
 Art. 12
 Bulletins scolaires
@@ -195,10 +196,12 @@ RSG
 Intitulé
 
 C 1 10.34 R relatif au service de l'accueil
-de l'enseignement secondaire II
+du degré secondaire II
 Modifications :
 1. n.t. : 8/a
 2. n.t. : 10
+3. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 (note), 1, 8/f)
 
 Date
 d'adoption
@@ -212,8 +215,10 @@ vigueur
 
 26.08.2020
 14.04.2021
+27.08.2024
 
 02.09.2020
 21.04.2021
+27.08.2024
 
 Source SILGENEVE PUBLIC, 3
