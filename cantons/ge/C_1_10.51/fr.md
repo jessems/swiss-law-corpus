@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.51"
 title: "Règlement du centre de formation professionnelle construction"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/218290/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32011"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 27 août 2024
 
 Règlement du centre de
 formation professionnelle
@@ -70,12 +70,15 @@ décembre 2002, qui transmet à ses étudiants les compétences dont ils ont bes
 manière autonome dans leur secteur d'activités des responsabilités techniques et des responsabilités en
 matière de gestion.
 3 Le centre est rattaché au pôle de formation construction.
+Art. 2
+
+Terminologie
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
-Art. 2
-Terminologie
-1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
+1 Au
+
+sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
 indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
 légal.
@@ -145,7 +148,6 @@ Coordination interne et liens avec l'extérieur
 Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
-
 Art. 11
 Coordination interne
 La direction accomplit son mandat en liaison avec les différents organes de participation du corps enseignant.
@@ -168,7 +170,7 @@ f) la Conférence suisse des directrices et directeurs d'écoles professionnelle
 g) la Conférence suisse des écoles supérieures;
 h) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
 i) le Secrétariat d'Etat à la formation, à la recherche et à l'innovation;
-j) l'Institut universitaire de formation des enseignants;
+j) l'Institut universitaire de formation pour l'enseignement(4);
 k) l'Institut fédéral des hautes études en formation professionnelle.
 Art. 13
 Commission de formation professionnelle
@@ -275,13 +277,13 @@ les conditions de l'alinéa 1 et s'ils obtiennent une moyenne de pratique pour l
 de 4,8 au minimum. Dans ce cas, ce titre remplace celui attribué selon l'alinéa 1.
 Redoublement
 3 En cas de redoublement, seules les notes obtenues durant l'année répétée sont prises en considération.
+Art. 29
+
 Echec au certificat fédéral de capacité ou à l’attestation fédérale de formation
 professionnelle
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
 être admis à suivre les cours en qualité d'auditeur l'année suivante dans la limite des places disponibles et pour
 autant qu'il ait adopté un comportement adéquat durant sa formation.
-Art. 29
-
 Art. 30
 
 Maturité professionnelle
@@ -393,7 +395,7 @@ Art. 44
 Stage
 1 Entre la 1re et la 2e année de formation, chaque étudiant effectue un stage de 10 semaines dans une entreprise
 de son choix à la fin duquel il constituera un dossier y relatif.
-2 La note du rapport de stage, calculée au dixième, compte comme une note de branche au 3 e semestre, avec
+2 La note du rapport de stage, calculée au dixième, compte comme une note de branche au 3e semestre, avec
 un coefficient de 2.
 3 La réalisation du stage en entreprise est conditionnée par la promotion au deuxième niveau de formation,
 conformément à l'article 42.
@@ -493,7 +495,7 @@ moins.
 
 Titre IV
 
-Disposition finales et transitoires
+Dispositions finales et transitoires
 
 Art. 58
 
@@ -523,6 +525,8 @@ n.t. : 15/3
 2. n.t. : rectification selon 7C/1, B 2 05
 (51/2)
 3. n.t. : 10, 14; a. : 15, 16, 17, 18, 19
+4. n.t. : rectification selon 7C/1, B 2 05
+(12/j)
 
 Date
 d'adoption
@@ -543,7 +547,9 @@ vigueur
 04.09.2018
 
 14.04.2021
+27.08.2024
 
 21.04.2021
+27.08.2024
 
 Source SILGENEVE PUBLIC, 8
