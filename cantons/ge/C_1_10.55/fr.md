@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.55"
 title: "Règlement du centre de formation professionnelle nature et environnement"
 lang: "fr"
-version: "2024-03-13"
-source: "https://www.lexfind.ch/tolv/238414/fr"
+version: "2024-08-27"
+source: "https://www.lexfind.ch/tolv/245437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32007"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et envi
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 13 mars 2024
+Dernières modifications au 27 août 2024
 
 Règlement du centre de
 formation professionnelle nature
@@ -152,7 +152,7 @@ g) la Conférence suisse des directrices et directeurs d'écoles professionnelle
 h) la Conférence suisse des écoles supérieures;
 i) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
 j) le Secrétariat d’Etat à la formation, à la recherche et à l'innovation;
-k) l'Institut universitaire de formation des enseignants;
+k) l'Institut universitaire de formation pour l'enseignement(4);
 l) l'Institut fédéral des hautes études en formation professionnelle.
 Art. 13
 Commission de formation professionnelle
@@ -248,7 +248,7 @@ Certificat fédéral de capacité et diplôme cantonal
 suivantes :(3)
 a) une moyenne générale égale ou supérieure à 4,0;
 b) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle; (3)
-c) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9 en 1 re et 2e années;
+c) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9 en 1re et 2e années;
 d) au maximum 4 moyennes de cours insuffisantes totalisant un écart à la moyenne de 2,0 au maximum en
 1re et 2e années;(3)
 e) aucun regroupement de cours professionnel et général inférieur à 4,0 en 3e et 4e années;
@@ -266,7 +266,7 @@ chacune des branches d'enseignement suivies.(3)
 suivantes :(3)
 a) une moyenne générale égale ou supérieure à 4,0;
 b) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 moyennes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum; (3)
+c) au maximum 2 moyennes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum;(3)
 d) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle. (3)
 Art. 29
 Conditions de promotion en maturité professionnelle
@@ -280,9 +280,7 @@ pour l'orientation, la formation professionnelle et continue.
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
-2 Toute résiliation doit reposer sur une évaluation régulière des notes
-
-et/ou des rapports circonstanciés du
+2 Toute résiliation doit reposer sur une évaluation régulière des notes et/ou des rapports circonstanciés du
 
 centre. Cette résiliation entraîne l'exclusion de la formation considérée.
 
@@ -432,20 +430,29 @@ Source SILGENEVE PUBLIC, 6
 rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 Modifications :
 1. n. : (d. : chap. X >> chap. XI) chap. X,
-28.06.2017
 37A, 37B, 37C, 37D, 37E, 37F, 37G,
 37H;
 n.t. : 17/3;
 a. : 2
 2. n.t. : 14; a. : 15, 16, 17, 18, 19, 20
-14.04.2021
-3. n.t. : 26/1, 26/2c, 27/1, 27/3 phr. 1, 27/3c, 06.03.2024
+3. n.t. : 26/1, 26/2c, 27/1, 27/3 phr. 1, 27/3c,
 27/3d, 27/4 phr. 1, 27/4b, 27/4d, 27/4f,
 28/1, 28/3 phr. 1, 28/3c, 28/3d
+4. n.t. : rectification selon 7C/1, B 2 05
+(12/k)
+
+28.06.2017
 
 28.08.2017
 
+14.04.2021
+06.03.2024
+
 21.04.2021
 13.03.2024
+
+27.08.2024
+
+27.08.2024
 
 Source SILGENEVE PUBLIC, 7
