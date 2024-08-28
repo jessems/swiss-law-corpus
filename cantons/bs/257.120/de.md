@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.120"
 title: "Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.120/versions/6276/show_as_json"
+version: "2024-08-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.120/versions/6386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3222"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft
 
-Vom 28. Juni 2016 (Stand 1. November 2020)
+Vom 28. Juni 2016 (Stand 29. August 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -100,7 +100,7 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Der Stab umfasst das Sekretariat, die Ressorts Personelles und Logistik, Kasse und Rechnungswesen, Information und Kommunikation, Aus- und Weiterbildung sowie Informatik. \*
+<sup>1</sup> Der Stab umfasst das Sekretariat, die Ressorts Personelles, Finanzen, Kommunikation, Aus- und Weiterbildung, Informatik sowie Dienste. \*
 
 # 5. Die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte, die Leitende Jugendanwältin oder der Leitende Jugendanwalt
 
@@ -176,38 +176,39 @@ beschliesst:
 
 ###### § 11 Organisation
 
-<sup>1</sup> Der Kriminalpolizei steht eine Leitende Staatsanwältin oder ein Leitender Staatsanwalt vor. Ihr beziehungsweise ihm sind die nötige Anzahl Staatsanwältinnen und Staatsanwälte zugewiesene.
+<sup>1</sup> Der Kriminalpolizei steht eine Leitende Staatsanwältin oder ein Leitender Staatsanwalt vor. Ihr beziehungsweise ihm ist die nötige Anzahl Staatsanwältinnen und Staatsanwälte zugewiesen. \*
 
 <sup>2</sup> Die Kriminalpolizei umfasst:
 
 - 1. die Leitung,
-- 2. der Stab,
-- 3. das Büro für Datenverarbeitung,
-- 4. die Kriminaltechnische Abteilung,
-- 5. das oder die Dezernate,
-- 6. die Fachgruppen,
-- 7. die kriminalpolizeiliche Analysestelle und
+- 2. \* den Stab,
+- 3. \* die Innenfahndung,
+- 4. \* die Forensik,
+- 5. \* die Dezernate mit ihren Fachbereichen,
+- 6. \* …
+- 7. \* die Ausbildungsgruppe,
+- 7<sup>bis</sup>. \* den kantonalen Nachrichtendienst,
 - 8. das der Kriminalpolizei im Rahmen der Kantonalen Krisenorganisation zur Auftragserfüllung zugewiesene Personal.
 
 ###### § 12 Kriminalkommissärinnen und Kriminalkommissäre
 
-<sup>1</sup> Kriminalkommissärinnen und Kriminalkommissäre führen in den ihnen zugewiesenen Verfahren unter der Leitung der zuständigen Staatsanwältin oder des zuständigen Staatsanwalts mit dem ihnen in der Fachgruppe oder im Pikett unterstellten Detektivpersonal die ersten polizeilichen Ermittlungen sowie Untersuchungen durch.
+<sup>1</sup> Kriminalkommissärinnen und Kriminalkommissäre führen in den ihnen zugewiesenen Verfahren unter der Leitung der zuständigen Staatsanwältin oder des zuständigen Staatsanwalts mit dem ihnen im Fachbereich oder im Pikett unterstellten Detektivpersonal die ersten polizeilichen Ermittlungen sowie Untersuchungen durch. \*
 
-<sup>2</sup> Sie sind für Führung, Einsatz und Ausbildung ihrer Fachgruppe verantwortlich.
+<sup>2</sup> Sie sind für Führung, Einsatz und Ausbildung ihres Fachbereichs verantwortlich. \*
 
 ###### § 13 Detektivpersonal
 
-<sup>1</sup> Detektivwachtmeisterinnen und Detektivwachtmeister, Detektivkorporalinnen und Detektivkorporale, Detektivinnen und Detektive sowie zugeteilte Polizistinnen und Polizisten arbeiten gemäss Weisungen der vorgesetzten Kriminalkommissärinnen und Kriminalkommissäre in den Fachgruppen oder der Pikettleitung im Pikett.
+<sup>1</sup> Detektivwachtmeisterinnen und Detektivwachtmeister inklusive solche mit besonderen Aufgaben, Detektivkorporalinnen und Detektivkorporale, Detektivinnen und Detektive sowie zugeteilte Polizistinnen und Polizisten arbeiten gemäss Weisungen der vorgesetzten Kriminalkommissärinnen und Kriminalkommissäre in den Fachbereichen oder der Pikettleitung im Pikett. \*
 
-###### § 14 Büro für Datenverarbeitung
+###### § 14 Innenfahndung \*
 
-<sup>1</sup> Das Büro für Datenverarbeitung bewirtschaftet die kriminalpolizeilich relevanten Personen- und Sachdaten.
+<sup>1</sup> Die Innenfahndung bewirtschaftet die kriminalpolizeilich relevanten Personen- und Sachdaten. \*
 
-<sup>2</sup> Es führt die Geschäftskontrolle der Staatsanwaltschaft und bewirtschaftet das Aktenarchiv sowie die Betäubungsmittelasservate.
+<sup>2</sup> … \*
 
-###### § 15 Kriminaltechnische Abteilung
+###### § 15 Forensik \*
 
-<sup>1</sup> Die kriminaltechnische Abteilung unterstützt die Abklärung des Sachverhaltes im Vorverfahren durch den Einsatz von technischen, daktyloskopischen sowie fotografischen Mitteln und verwaltet die Spurenasservate. Sie umfasst die Fachbereiche und das Sekretariat.
+<sup>1</sup> Die Forensik unterstützt die Abklärung des Sachverhaltes im Vorverfahren durch den Einsatz von technischen, daktyloskopischen sowie fotografischen Mitteln und verwaltet die Spurenasservate. Sie umfasst die Fachbereiche und das Sekretariat. \*
 
 # 10. Allgemeine Abteilung
 
@@ -420,6 +421,23 @@ KB 02.07.2016
 |---|---|---|---|---|
 | 28.06.2016 | 01.07.2016 | Erlass | Erstfassung | KB 02.07.2016 |
 | 13.10.2020 | 01.11.2020 | § 5 Abs. 1 | geändert | KB 17.10.2020 |
+| 20.08.2024 | 29.08.2024 | § 5 Abs. 1 | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 1 | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 2, lit. 2. | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 2, lit. 3. | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 2, lit. 4. | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 2, lit. 5. | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 2, lit. 6. | aufgehoben | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 2, lit. 7. | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 11 Abs. 2, lit. 7<sup>bis</sup>. | eingefügt | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 12 Abs. 1 | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 12 Abs. 2 | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 13 Abs. 1 | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 14 | Titel geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 14 Abs. 1 | geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 14 Abs. 2 | aufgehoben | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 15 | Titel geändert | KB 24.08.2024 |
+| 20.08.2024 | 29.08.2024 | § 15 Abs. 1 | geändert | KB 24.08.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -427,6 +445,23 @@ KB 02.07.2016
 |---|---|---|---|---|
 | Erlass | 28.06.2016 | 01.07.2016 | Erstfassung | KB 02.07.2016 |
 | § 5 Abs. 1 | 13.10.2020 | 01.11.2020 | geändert | KB 17.10.2020 |
+| § 5 Abs. 1 | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 11 Abs. 1 | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 11 Abs. 2, lit. 2. | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 11 Abs. 2, lit. 3. | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 11 Abs. 2, lit. 4. | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 11 Abs. 2, lit. 5. | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 11 Abs. 2, lit. 6. | 20.08.2024 | 29.08.2024 | aufgehoben | KB 24.08.2024 |
+| § 11 Abs. 2, lit. 7. | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 11 Abs. 2, lit. 7<sup>bis</sup>. | 20.08.2024 | 29.08.2024 | eingefügt | KB 24.08.2024 |
+| § 12 Abs. 1 | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 12 Abs. 2 | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 13 Abs. 1 | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 14 | 20.08.2024 | 29.08.2024 | Titel geändert | KB 24.08.2024 |
+| § 14 Abs. 1 | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
+| § 14 Abs. 2 | 20.08.2024 | 29.08.2024 | aufgehoben | KB 24.08.2024 |
+| § 15 | 20.08.2024 | 29.08.2024 | Titel geändert | KB 24.08.2024 |
+| § 15 Abs. 1 | 20.08.2024 | 29.08.2024 | geändert | KB 24.08.2024 |
 
 [^1]: SR 312.0
 [^2]: SG 257.100
