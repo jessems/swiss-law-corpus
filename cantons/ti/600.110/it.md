@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "600.110"
 title: "Regolamento sulla gestione finanziaria dello Stato"
 lang: "it"
-version: "2023-08-25"
-source: "https://www.lexfind.ch/tolv/231668/it"
+version: "2024-08-30"
+source: "https://www.lexfind.ch/tolv/245461/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22044"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla gestione finanziaria dello Stato
 (RGF)1
-del 21 dicembre 2004 (stato 25 agosto 2023)
+del 21 dicembre 2004 (stato 30 agosto 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla gestione e sul controllo finanziario dello Stato del 20 gennaio 1986 (LGF),
@@ -555,16 +555,17 @@ che dovranno essere approvate dalla Sezione delle finanze.
 degli inventari gestiti localmente ai sensi dell’art. 5 cpv. 2.38
 
 Conservazione dei documenti contabili39
-Art. 3040 1Le unità amministrative, previa riproduzione da parte della Sezione delle finanze,
-devono conservare i documenti contabili in modo sistematico e sicuro per almeno 3 anni. Tali
-documenti devono essere originali qualora l’originalità esplichi effetti giuridici a seguito di norme
+Art. 3040 1Le unità amministrative, previa digitalizzazione e relativo inserimento nel gestionale,
+conservano i documenti contabili cartacei per almeno 12 mesi. Tali documenti devono essere
+originali e conservati per almeno 3 anni qualora l’originalità esplichi effetti giuridici a seguito di norme
 legislative o esecutive.
 2La Sezione delle finanze conserva le riproduzioni dei documenti contabili e la tenuta della
-contabilità su supporto informatico per almeno 30 anni.
+contabilità su supporto informatico per almeno 10 anni.
 3…
-4Le unità amministrative autorizzate per delega speciale alla tenuta della contabilità secondo l’art.
-34 lett. n) LGF conservano i documenti contabili e la relativa contabilità su supporto informatico per
-30 anni. I documenti contabili devono essere conservati in originale per almeno 3 anni.
+4Le unità amministrative autorizzate per delega speciale alla tenuta della contabilità secondo
+l’articolo 34 lettera n) LGF conservano i documenti contabili e la relativa contabilità su supporto
+informatico per 10 anni. Per i documenti contabili cartacei valgono le medesime disposizioni del
+capoverso 1.
 5Le unità amministrative competenti sono responsabili dell’osservanza delle disposizioni di
 protezione dei documenti che rivestono importanza storica.
 6La distruzione dei documenti contabili originali deve avvenire in modo da renderli illeggibili sotto
@@ -589,12 +590,11 @@ b) stabilire l’importo al disotto del quale si rinuncia all’avvio della proc
 8’000.– per singolo caso.
 5L’abbandono amministrativo dei crediti non preclude un’eventuale riavvio della procedura d’incasso
 qualora il debitore sia nuovamente reperibile o solvibile.
-6Sono riservate le disposizioni di leggi o regolamenti speciali.
-
 Lett. abrogata dal R 28.2.2018; in vigore dal 2.3.2018 - BU 2018, 85.
 Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 39 Nota marginale modificata dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
-40 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+40 Art. modificato dal R 28.8.2024; in vigore dal 30.8.2024 - BU 2024, 198; precedente modifica: BU 2015,
+306.
 41 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 37
 38
@@ -602,6 +602,8 @@ Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 9
 
 600.110
+6Sono riservate le disposizioni di leggi o regolamenti speciali.
+
 Condono dei crediti
 Art. 32a42 1Al debitore caduto nel bisogno, per il quale il pagamento di quanto dovuto sarebbe
 oltremodo gravoso e al quale è stato concesso un condono per imposte da parte della Divisione
