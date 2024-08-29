@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.250"
 title: "Regolamento concernente le tasse per prestazioni della polizia cantonale"
 lang: "it"
-version: "2024-01-26"
-source: "https://www.lexfind.ch/tolv/234837/it"
+version: "2024-08-30"
+source: "https://www.lexfind.ch/tolv/245459/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20761"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 561.250
 Regolamento
 concernente le tasse per prestazioni della polizia cantonale
-del 29 settembre 2016 (stato 26 gennaio 2024)
+del 29 settembre 2016 (stato 30 agosto 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti l’art. 10 della legge sulla polizia del 12 dicembre 1989 e l’art. 4 del regolamento sulla polizia del
@@ -298,7 +298,7 @@ Diversi:
 –
 rilegatura fascicolo
 fr. 20.–
-h) Prestazioni varie
+h) Prestazioni varie2
 Assistenza procedure esecutive:
 –
 sequestro targhe e licenza di circolazione di veicoli a motore
@@ -329,67 +329,70 @@ supplemento per costi del personale come alla lett. a)
 –
 comunicazione numeri di targa di detentori di veicoli esteri
 fr. 2.–
+Tassa per l’iscrizione e lo svolgimento dei test fisici:
+fr. 100.–
 i) Gestione reperti
 Deposito nei magazzini del Servizio reperti:
 –
 spese di deposito degli oggetti
 – collo fino a 0.25 mc
-fr. 8.– / mese
 – collo da 0.25 a 0.5 mc
-fr. 15.– / mese
 – collo da 0.5 a 1 mc
-fr. 30.– / mese
 –
 spese di custodia e parcheggi automobili
 – all’esterno
-fr. 15.– / giorno
 – all’interno
-fr. 20.– / giorno
 –
 spese di custodia parcheggio motocicli all’interno
-fr. 8.– / giorno
 Deposito presso magazzini privati:
 –
 spese secondo tariffario privato
-Costi effettivi
 Recupero oggetti o veicoli tramite i servizi di polizia:
 –
 tariffa operatore
-fr. 100.– / ora
 –
 tariffa veicolo
-fr. 2.– / km
 Recupero oggetti o veicoli tramite privati:
 –
 ditta di trasporto o trasloco
-Costi effettivi
 –
 garage o carrozzeria di servizio (veicoli)
-Costi effettivi
 Spese di mantenimento/conservazione oggetti:
 –
 lavanderia
-Costi effettivi
 –
 trattamenti di conservazione in genere
-Costi effettivi
 Costi di spedizione:
 –
 spese postali
+2
+
+fr. 8.– / mese
+fr. 15.– / mese
+fr. 30.– / mese
+fr. 15.– / giorno
+fr. 20.– / giorno
+fr. 8.– / giorno
+Costi effettivi
+fr. 100.– / ora
+fr. 2.– / km
+Costi effettivi
+Costi effettivi
+Costi effettivi
+Costi effettivi
 Costo rimborso
-–
-costi di imballaggio
-Costi effettivi
-–
-costi di trasporto
-Costi effettivi
-Cancellazione dati da dispositivi elettronici:
-–
-cancellazione completa dal dispositivo
-fr. 120.–
+
+Lett. modificata dal R 28.8.2024; in vigore dal 30.8.- BU 2024, 200.
 3
 
 561.250
+–
+costi di imballaggio
+–
+costi di trasporto
+Cancellazione dati da dispositivi elettronici:
+–
+cancellazione completa dal dispositivo
 –
 cancellazione selettiva dal dispositivo
 j) Prestazioni varie dipendenti da libero impegno contrattuale
@@ -408,22 +411,25 @@ organizzazione e gestione di ogni altro corso a favore
 di terzi, o per partecipazione, da parte di terzi, a corsi
 organizzati dalla polizia
 
+Costi effettivi
+Costi effettivi
+fr. 120.–
 fr. 600.–
 Importo forfettario
 Importo forfettario
 Importo forfettario
-Importo forfettario2
+Importo forfettario3
 
-Le prestazioni di cui alle lettere a) - i) sono assoggettate all’imposta sul valore aggiunto
+Le prestazioni di cui alle lettere a) – i) sono assoggettate all’imposta sul valore aggiunto
 conformemente alla legge federale concernente l’imposta sul valore aggiunto del 12 giugno 2009.
 L’importo forfettario delle prestazioni di cui alla lettera j) può essere adeguato in sede di consuntivo
 al fine di coprire i costi effettivi sostenuti dalla Polizia cantonale per erogare la prestazione. L’importo
 forfettario di base può essere aggiornato annualmente, prima dell’inizio della prestazione, in base
-all’analisi dei costi effettivi sostenuti negli esercizi precedenti.3
+all’analisi dei costi effettivi sostenuti negli esercizi precedenti.4
 1Il conteggio delle tasse dovute è allestito dalla polizia cantonale conformemente all’art.
 Art. 2
-5 del regolamento sulla polizia del 6 marzo 1990.4
-2Gli importi elencati all’art. 1 lett. b) - i) sono da intendersi come forfettari. Si procede ad un
+5 del regolamento sulla polizia del 6 marzo 1990.5
+2Gli importi elencati all’art. 1 lett. b) – i) sono da intendersi come forfettari. Si procede ad un
 adeguamento secondo la lett. a) di questo decreto soltanto nei casi per i quali è fatta esplicita
 menzione, oppure nei casi che comportano un particolare dispendio di lavoro e/o materiale.
 
@@ -439,14 +445,14 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° ottobre 2016.
 Disposizione transitoria della modifica del 27 gennaio 2021
 Le tariffe di cui all’art.1 lett. d) cfr. 2 relative allarmi già collegati con la polizia entrano in vigore con
-la modifica dell’allacciamento ma al più tardi entro il 30 giugno 2021.5
+la modifica dell’allacciamento ma al più tardi entro il 30 giugno 2021.6
 Pubblicato nel BU 2016, 410.
 
 Lett. modificata dal R 24.1.2024; in vigore dal 26.1.2024 - BU 2024, 19.
 Frase modificata dal R 24.1.2024; in vigore dal 26.1.2024 - BU 2024, 19.
-4 Cpv. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 63.
-5 Disposizione transitoria introdotta dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 66.
-2
+5 Cpv. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 63.
+6 Disposizione transitoria introdotta dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 66.
 3
+4
 
 4
