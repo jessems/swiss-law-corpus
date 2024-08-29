@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.210"
 title: "Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2024"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234723/it"
+version: "2024-08-30"
+source: "https://www.lexfind.ch/tolv/245481/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23054"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Decreto esecutivo
 concernente l’imposizione delle persone fisiche valido per il periodo fiscale
 2024
-del 15 novembre 2023 (stato 1° gennaio 2024)
+del 15 novembre 2023 (stato 30 agosto 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge tributaria del 21 giugno 1994 (LT), in particolare l'articolo 322;
@@ -23,7 +23,7 @@ Reddito da sostanza immobiliare; valore locativo (art. 20 LT)
 1Il valore locativo corrisponde al valore di mercato della pigione per immobili dello stesso
 Art. 1
 genere nella medesima posizione.
-2Il valore locativo delle abitazioni primarie corrisponde mediamente al 60-70% del valore di mercato
+2Il valore locativo delle abitazioni primarie corrisponde mediamente al 60–70% del valore di mercato
 della pigione; in mancanza di altri elementi utili al suo calcolo, esso corrisponde, di regola, al 90%
 del valore di reddito determinato dall'Ufficio di stima nella decisione di stima.
 Deduzione delle spese professionali per attività lucrativa dipendente (art. 25 LT)
@@ -109,9 +109,9 @@ professione che sono sopportate dal contribuente per l'acquisto di attrezzi e st
 (compresi hardware e software), di riviste e libri specializzati, per l'uso di una camera privata a scopi
 professionali, per abiti di lavoro, per l'usura particolare delle scarpe e degli abiti di lavoro, per lavori
 pesanti ecc.
-2La relativa deduzione è ammessa nella misura complessiva di 2'500 franchi l’anno oppure delle
+2La relativa deduzione è ammessa nella misura complessiva di 3’000 franchi l’anno oppure delle
 spese effettive; in quest’ultimo caso devono essere giustificate la totalità delle spese e la loro
-necessità professionale.
+necessità professionale.1
 3La deduzione complessiva del capoverso 2 è dimezzata se l'attività lucrativa dipendente è
 esercitata per meno di 6 mesi all'anno o con un grado di occupazione inferiore al 50%.
 g) attività accessoria
@@ -131,11 +131,14 @@ Art. 10
 Per spese di formazione a fini professionali si intendono le spese che permettono al
 contribuente di mantenere il suo posto di lavoro, di avanzare professionalmente o che sfociano in
 una qualifica professionale che permette di esercitare una nuova attività lucrativa dipendente o
-indipendente oppure di riprenderne una già esercitata precedentemente. Le spese di formazione a
+1
 
 2
 
+Cpv. modificato dal R 28.8.2024; in vigore dal 1.1.2024 – BU 2024, 200.
+
 640.210
+indipendente oppure di riprenderne una già esercitata precedentemente. Le spese di formazione a
 fini professionali includono le spese di formazione e di formazione continua, nonché le spese di
 riqualificazione riguardanti l’attività professionale.
 Deduzione per figli agli studi (art. 34 LT)
@@ -171,36 +174,37 @@ conformemente agli articoli 106, 107 e 111 LT e alle ordinanze e direttive feder
 5.3% del salario lordo
 2. Contributi AD
 1.10% del salario lordo fino a
-fr. 148'200.- (massimo fr. 1'630.20)
+fr. 148'200.– (massimo fr. 1'630.20)
 3. Contributi AINP
-1% del salario lordo (massimo fr. 1'482.-)
+1% del salario lordo (massimo fr. 1'482.–)
 4. Contributi alla previdenza
-4.50% del salario lordo (massimo fr. 39'690.-)
+4.50% del salario lordo (massimo fr. 39'690.–)
 professionale
 (2° pilastro)
 5. Deduzione per premi
 1.50% del salario lordo per le persone sole
 assicurativi e interessi
-(massimo fr. 5'400.-)
+(massimo fr. 5'400.–)
 sui capitali a risparmio
 2% del salario lordo per i coniugi
-(massimo fr. 10'700.-)
+(massimo fr. 10'700.–)
 2.25% del salario lordo per i coniugi con 1 figlio
-(massimo fr. 10'700.-)
+(massimo fr. 10'700.–)
 2.50% del salario lordo per i coniugi con 2 figli o
-più (massimo fr. 10'700.-)
+più (massimo fr. 10'700.–)
 6. Deduzione per spese
-fr. 4'600.- per i contribuenti con un solo reddito
+fr. 4'600.– per i contribuenti con un solo reddito
 professionali (spese di
-fr. 8'200.- per i contribuenti coniugati con doppio
+fr. 8'200.– per i contribuenti coniugati con doppio
 trasporto, per pasti fuori
 reddito
 domicilio e per le altre spese
 necessarie alla professione)
 7. Deduzione per coniugi con
-fr. 7'900.doppio reddito
+fr. 7'900.–
+doppio reddito
 8. Deduzione per figli
-fr. 11'300.- per figlio
+fr. 11'300.–per figlio
 3Il moltiplicatore medio comunale è del 79%.
 Persone che esercitano la prostituzione
 1Le persone che esercitano la prostituzione ai sensi della legge sull’esercizio della
