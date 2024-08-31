@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Verordnung vom 9. November 2005 über die Beaufsichtigung von privaten Versicherungsunternehmen (Aufsichtsverordnung, AVO)"
 short: "AVO"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2005-735-20240101-de-xml-6.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2005-735-20240901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Beaufsichtigung von privaten <br>Versicherungsunternehme
 
 (Aufsichtsverordnung, AVO)
 
-vom 9. November 2005 (Stand am 1. Januar 2024)
+vom 9. November 2005 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -120,21 +120,25 @@ Versicherungsunternehmen, welche Versicherungsprodukte entwickeln und direkt ver
 
 ###### Art. 1h[^18] Der Aufsicht nicht unterstehende Versicherungsvermittlungstätigkeit (Art. 2 Abs. 2 Bst. f und Abs. 4 Bst. c VAG)
 
+<sup>1</sup>
+
 Nicht der Aufsicht untersteht eine Versicherungsvermittlungstätigkeit, wenn:
 
 - a. die jährliche Versicherungsprämie für die vermittelte Versicherung den Betrag von 600 Franken, ohne Steuern, nicht übersteigt;
 - b. die vermittelte Versicherung eine untergeordnete Leistung zur Lieferung eines Produkts oder zur Erbringung einer Dienstleistung durch einen beliebigen Anbieter ist; und
 - c. die Versicherungsvermittlung als Nebentätigkeit erfolgt.
 
-###### Art. 2[^19]
+<sup>2</sup> Absatz 1 gilt nicht für die Zusatzversicherung zur sozialen Krankenversicherung.[^19]
+
+###### Art. 2[^20]
 
 # 2. Titel: Aufnahme der Versicherungstätigkeit
 
 ## 1. Kapitel: Allgemeines
 
-###### Art. 3 Umfang der Bewilligung (Art. 3 VAG)[^20]
+###### Art. 3 Umfang der Bewilligung (Art. 3 VAG)[^21]
 
-<sup>1</sup> Die FINMA erteilt die Bewilligung zum Geschäftsbetrieb für einen oder mehrere Versicherungszweige nach Anhang 1.[^21]
+<sup>1</sup> Die FINMA erteilt die Bewilligung zum Geschäftsbetrieb für einen oder mehrere Versicherungszweige nach Anhang 1.[^22]
 
 <sup>2</sup>
 
@@ -156,7 +160,7 @@ Das dem Versicherungszweig B17 zugerechnete Risiko darf unter den Bedingungen vo
 
 ###### Art. 4 Bewilligung von Fusionen, Spaltungen und Umwandlungen
 
-<sup>1</sup> Die FINMA[^22] erteilt die Bewilligung nach Artikel 3 Absatz 2 VAG, wenn der Schutz der Versicherten, insbesondere der Schutz vor Insolvenzrisiken des übernehmenden Versicherungsunternehmens und vor Missbräuchen, gewährleistet ist.
+<sup>1</sup> Die FINMA[^23] erteilt die Bewilligung nach Artikel 3 Absatz 2 VAG, wenn der Schutz der Versicherten, insbesondere der Schutz vor Insolvenzrisiken des übernehmenden Versicherungsunternehmens und vor Missbräuchen, gewährleistet ist.
 
 <sup>2</sup> Bei Fusionen, Spaltungen und Umwandlungen haben die betroffenen Unternehmen sicherzustellen, dass bestehende Versicherungsverhältnisse unverändert fortgeführt werden.
 
@@ -164,15 +168,15 @@ Das dem Versicherungszweig B17 zugerechnete Risiko darf unter den Bedingungen vo
 
 <sup>4</sup> Wurden Fusionen, Spaltungen oder Umwandlungen nach Artikel 3 Absatz 2 VAG ohne Bewilligung der FINMA im Handelsregister eingetragen, veranlasst diese die zur Wiederherstellung des rechtmässigen Zustandes erforderlichen Massnahmen auf Kosten der beteiligten Gesellschaften.
 
-###### Art. 5 Mitteilungspflicht bei Änderungen des Geschäftsplans (Art. 5 Abs. 2 VAG)[^23]
+###### Art. 5 Mitteilungspflicht bei Änderungen des Geschäftsplans (Art. 5 Abs. 2 VAG)[^24]
 
 Änderungen des Geschäftsplans nach Artikel 5 Absatz 2 VAG sind der FINMA innert vierzehn Tagen ab Eintritt des betreffenden Sachverhaltes mitzuteilen.
 
-###### Art. 5a[^24] Zusatzversicherungen von Krankenkassen
+###### Art. 5a[^25] Zusatzversicherungen von Krankenkassen
 
-Krankenkassen nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^25] (KVAG) dürfen Zusatzversicherungen nach Artikel 2 Absatz 2 KVAG betreiben, sobald ihnen die FINMA die Bewilligung nach Artikel 3 VAG dafür erteilt hat.
+Krankenkassen nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^26] (KVAG) dürfen Zusatzversicherungen nach Artikel 2 Absatz 2 KVAG betreiben, sobald ihnen die FINMA die Bewilligung nach Artikel 3 VAG dafür erteilt hat.
 
-###### Art. 5b[^26] Geschäfte im Zusammenhang mit dem Versicherungsgeschäft (Art. 11 Abs. 1 Bst. a VAG)
+###### Art. 5b[^27] Geschäfte im Zusammenhang mit dem Versicherungsgeschäft (Art. 11 Abs. 1 Bst. a VAG)
 
 <sup>1</sup>
 
@@ -193,7 +197,7 @@ Das Versicherungsunternehmen, das Geschäfte im Zusammenhang mit dem Versicherun
 
 <sup>4</sup> Geschäfte, welche die Anforderungen nach Absatz 1 nicht mehr erfüllen, sind unter Mitteilung an die FINMA umgehend in eine eigenständige juristische Einheit zu überführen. Artikel 5*c* bleibt vorbehalten.
 
-###### Art. 5c[^27] Geschäfte ohne Zusammenhang mit dem Versicherungsgeschäft (Art. 11 Abs. 1 Bst. b VAG)
+###### Art. 5c[^28] Geschäfte ohne Zusammenhang mit dem Versicherungsgeschäft (Art. 11 Abs. 1 Bst. b VAG)
 
 <sup>1</sup>
 
@@ -213,7 +217,7 @@ Die FINMA kann den Betrieb von Geschäften ohne Zusammenhang mit dem Versicherun
 
 <sup>1</sup> Umfasst die Tätigkeit eines Versicherungsunternehmens mehrere Zweige oder mehrere Risiken, so ist für die Festsetzung des Mindestkapitals der Zweig oder das Risiko mit dem höchsten Betrag massgebend.
 
-<sup>2</sup> …[^28]
+<sup>2</sup> …[^29]
 
 ###### Art. 7 Lebensversicherung
 
@@ -254,7 +258,7 @@ Unter besonderen Verhältnissen, namentlich wenn die Risikoexposition des Versic
 
 ## 3. Kapitel: Gewährsvorschriften
 
-###### Art. 12[^29] Verwaltungsrat
+###### Art. 12[^30] Verwaltungsrat
 
 <sup>1</sup> Der Verwaltungsrat muss so zusammengesetzt sein, dass er die Beaufsichtigung und Oberleitung des Versicherungsunternehmens einwandfrei wahrnehmen kann. Im Verwaltungsrat muss insbesondere ausreichendes Versicherungswissen vorhanden sein.
 
@@ -262,7 +266,7 @@ Unter besonderen Verhältnissen, namentlich wenn die Risikoexposition des Versic
 
 <sup>3</sup> Für jedes neue Mitglied ist der FINMA innert 14 Tagen nach seiner Ernennung das Curriculum Vitae zuzustellen.
 
-###### Art. 13[^30] Doppelfunktionen
+###### Art. 13[^31] Doppelfunktionen
 
 <sup>1</sup> Mitglieder des Verwaltungsrates dürfen nicht zugleich Mitglieder der Geschäftsleitung sein.
 
@@ -274,9 +278,9 @@ Unter besonderen Verhältnissen, namentlich wenn die Risikoexposition des Versic
 
 <sup>1</sup> Die für die Geschäftsführung verantwortlichen Personen müssen über die für die Leitung der ihnen unterstellten Bereiche des Versicherungsunternehmens erforderlichen Kenntnisse verfügen.
 
-<sup>2</sup> Für jedes neue Mitglied der Geschäftsleitung ist der FINMA innert vierzehn Tagen nach seiner Ernennung das *Curriculum Vitae* zuzustellen.[^31]
+<sup>2</sup> Für jedes neue Mitglied der Geschäftsleitung ist der FINMA innert vierzehn Tagen nach seiner Ernennung das *Curriculum Vitae* zuzustellen.[^32]
 
-###### Art. 14a[^32] Organisation (Art. 14 VAG)
+###### Art. 14a[^33] Organisation (Art. 14 VAG)
 
 <sup>1</sup> Ein Versicherungsunternehmen muss über eine der Tätigkeit angemessene und dokumentierte Organisation verfügen.
 
@@ -284,7 +288,7 @@ Unter besonderen Verhältnissen, namentlich wenn die Risikoexposition des Versic
 
 <sup>3</sup> Es muss angemessene Regeln und Prozesse zur Unternehmensführung und -kontrolle festlegen.
 
-## 3a. Kapitel:[^33] Interessenkonflikte
+## 3a. Kapitel:[^34] Interessenkonflikte
 
 ###### Art. 14b Begriff (Art. 14a VAG)
 
@@ -313,7 +317,7 @@ Dazu muss es die Interessenkonflikte beschreiben, die bei der Erbringung der bet
 
 ### 1. Abschnitt: …
 
-###### Art. 15[^34]
+###### Art. 15[^35]
 
 ### 2. Abschnitt: Generalbevollmächtigter oder Generalbevollmächtigte
 
@@ -360,19 +364,19 @@ Nicht in seine oder ihre Kompetenzen fallen Erklärungen über:
 
 <sup>2</sup> Auf begründetes Begehren kann die FINMA die Aufbewahrung bestimmter Akten an einem anderen Ort gestatten.
 
-###### Art. 20 Auslandgeschäft (Art. 2 Abs. 4 Bst. b VAG)[^35]
+###### Art. 20 Auslandgeschäft (Art. 2 Abs. 4 Bst. b VAG)[^36]
 
-<sup>1</sup> Ausländische Versicherungsunternehmen, die von der Schweiz aus nur das Auslandgeschäft betreiben, müssen den Nachweis erbringen, dass sie im Sitzstaat zur Ausübung der Versicherungstätigkeit befugt sind und die Sitzstaatsaufsichtsbehörde mit der Errichtung der Niederlassung in der Schweiz einverstanden ist.[^36]
+<sup>1</sup> Ausländische Versicherungsunternehmen, die von der Schweiz aus nur das Auslandgeschäft betreiben, müssen den Nachweis erbringen, dass sie im Sitzstaat zur Ausübung der Versicherungstätigkeit befugt sind und die Sitzstaatsaufsichtsbehörde mit der Errichtung der Niederlassung in der Schweiz einverstanden ist.[^37]
 
-<sup>1bis</sup> Sie unterstehen der gleichen Aufsicht wie Zweigniederlassungen mit Geschäften in der Schweiz.[^37]
+<sup>1bis</sup> Sie unterstehen der gleichen Aufsicht wie Zweigniederlassungen mit Geschäften in der Schweiz.[^38]
 
-<sup>1ter</sup> Ein Geschäft gilt als von der Schweiz aus betrieben, wenn Versicherungsnehmerinnen oder ‑nehmer, die ihren Wohnsitz im Ausland haben, Partei eines Versicherungsvertrags sind.[^38]
+<sup>1ter</sup> Ein Geschäft gilt als von der Schweiz aus betrieben, wenn Versicherungsnehmerinnen oder ‑nehmer, die ihren Wohnsitz im Ausland haben, Partei eines Versicherungsvertrags sind.[^39]
 
 <sup>2</sup> Die Bestimmungen über den Generalbevollmächtigten oder die Generalbevollmächtigte gelten sinngemäss.
 
-# 3. Titel:[^39] Solvabilität
+# 3. Titel:[^40] Solvabilität
 
-## 1. Kapitel: Allgemeine Bestimmungen[^40]
+## 1. Kapitel: Allgemeine Bestimmungen[^41]
 
 ###### Art. 21 Ziel des Schweizer Solvenztests (Art. 9 VAG)
 
@@ -384,7 +388,7 @@ Der SST bestimmt die Ausstattung mit Kapital (Solvabilität), die ein Versicheru
 
 <sup>2</sup> Die Versicherten erleiden keine Einbussen auf ihren garantierten Ansprüchen im Sinne von Absatz 1, wenn das Versicherungsunternehmen am Ende der 12 Monate Vermögenswerte aufweist, die genügen, damit es ohne Neugeschäft ab diesem Zeitpunkt seine dann bestehenden Versicherungsverpflichtungen unter einer fortgeführten Einhaltung des Schutzniveaus des SST regulär erfüllen kann.
 
-###### Art. 22a–22c[^41]
+###### Art. 22a–22c[^42]
 
 Aufgehoben
 
@@ -687,7 +691,7 @@ Wenn das verwendete Standardmodell die spezifische Risikosituation eines Versich
 - b. Szenarien im Zielkapital berücksichtigt werden; oder
 - c. ein anderes Standardmodell oder ein internes Modell verwendet wird.
 
-<sup>4</sup> Für direkt oder indirekt grundpfandgesicherte Anlagen basiert das Standardmodell für Kreditrisiken im SST auf den Vorgaben für den internationalen Standardansatz nach SA-BIZ der Eigenmittelverordnung vom 1. Juni 2012[^42]. Die FINMA kann bei der Umsetzung versicherungsspezifischen Gesichtspunkten Rechnung tragen.
+<sup>4</sup> Für direkt oder indirekt grundpfandgesicherte Anlagen basiert das Standardmodell für Kreditrisiken im SST auf den Vorgaben für den internationalen Standardansatz nach SA-BIZ der Eigenmittelverordnung vom 1. Juni 2012[^43]. Die FINMA kann bei der Umsetzung versicherungsspezifischen Gesichtspunkten Rechnung tragen.
 
 <sup>5</sup> Die FINMA kann für die Anwendungen von Standardmodellen Open-Source-Software verwenden.
 
@@ -740,13 +744,13 @@ Die FINMA genehmigt die Verwendung eines internen Modells oder einer von der FIN
 
 <sup>5</sup> Die FINMA kann Ausführungsbestimmungen über den Inhalt der SST-Berichterstattung erlassen.
 
-###### Art. 50a[^43] Stresstests (Art. 9b VAG)
+###### Art. 50a[^44] Stresstests (Art. 9b VAG)
 
 <sup>1</sup> Die FINMA kann zusätzlich zur SST-Berichterstattung namentlich für Marktvergleiche SST-Berechnungen sowie standardisierte Stresstests verlangen.
 
-<sup>2</sup> Die Ergebnisses der Stresstests einzelner Versicherungsunternehmen und Versicherungsgruppen werden nicht veröffentlicht, ausser die FINMA ordnet dies aufgrund Artikel 22 FINMAG[^44] an.
+<sup>2</sup> Die Ergebnisses der Stresstests einzelner Versicherungsunternehmen und Versicherungsgruppen werden nicht veröffentlicht, ausser die FINMA ordnet dies aufgrund Artikel 22 FINMAG[^45] an.
 
-###### Art. 50b–50f[^45]
+###### Art. 50b–50f[^46]
 
 Aufgehoben
 
@@ -772,7 +776,7 @@ Inhalt und Ausmass der Schutzmassnahmen richten sich nach den folgenden Bereiche
 
 <sup>3</sup> Fällt ein Versicherungsunternehmen in den roten Bereich und kann es der FINMA keine Sofortmassnahmen vorlegen, die für die FINMA unmittelbar erkennbar innerhalb kurzer Zeit zu einem Verlassen des roten Bereichs führen, so darf es keine neuen Versicherungsverträge mehr abschliessen und wird abgewickelt. Die FINMA ergreift die erforderlichen Massnahmen nach Artikel 51 VAG.
 
-<sup>4</sup> Die FINMA kann Versicherungsunternehmen im roten Bereich die Bewilligung gemäss Artikel 37 FINMAG[^46] entziehen.
+<sup>4</sup> Die FINMA kann Versicherungsunternehmen im roten Bereich die Bewilligung gemäss Artikel 37 FINMAG[^47] entziehen.
 
 <sup>5</sup> Die FINMA kann in begründeten Fällen Ausnahmen von den Regelungen nach Absatz 3 genehmigen. Massgebend dafür sind insbesondere das effektive Schutzniveau der Versicherten und die Verfügbarkeit und Effektivität von Massnahmen.
 
@@ -796,7 +800,7 @@ Der Massnahmenplan muss folgende Anforderungen erfüllen:
 
 ## 10. Kapitel: Weitere Bestimmungen
 
-###### Art. 53a[^47] Vereinfachungen (Art. 9b VAG)
+###### Art. 53a[^48] Vereinfachungen (Art. 9b VAG)
 
 Die FINMA kann für Versicherungsunternehmen Vereinfachungen bei der Durchführung des SST verfügen, wenn:
 
@@ -815,7 +819,7 @@ Bei unzureichender Modellierung oder zur Abdeckung weiterer, nicht berücksichti
 
 ## 1. Kapitel: Versicherungstechnische Rückstellungen
 
-### 1. Abschnitt:[^48] Grundsätze
+### 1. Abschnitt:[^49] Grundsätze
 
 ###### Art. 54
 
@@ -829,7 +833,7 @@ Bei unzureichender Modellierung oder zur Abdeckung weiterer, nicht berücksichti
 
 ### 2. Abschnitt: Lebensversicherung
 
-###### Art. 55[^49] Arten versicherungstechnischer Rückstellungen
+###### Art. 55[^50] Arten versicherungstechnischer Rückstellungen
 
 Versicherungstechnische Rückstellungen sind:
 
@@ -837,7 +841,7 @@ Versicherungstechnische Rückstellungen sind:
 - b. Rückstellungen, die zur Bildung ausreichender Rückstellungen erforderlich sind;
 - c. Rückstellungen, die nach aktuariellen und im Geschäftsplan festgehaltenen Methoden gebildet werden, um die Erfüllbarkeit der Verpflichtungen aus den Versicherungsverträgen weiter zu erhöhen.
 
-###### Art. 56[^50] Sollbetrag des gebundenen Vermögens
+###### Art. 56[^51] Sollbetrag des gebundenen Vermögens
 
 <sup>1</sup>
 
@@ -859,9 +863,9 @@ Von den versicherungstechnischen Rückstellungen gemäss Absatz 1 Buchstabe a k�
 
 <sup>1</sup> Betreibt ein Versicherungsunternehmen neben der Lebensversicherung auch die Kranken- und Unfallversicherung, so berechnet sich die Höhe des Sollbetrages für diese beiden Zweige nach den Regeln des Sollbetrages für die Kranken- und Unfallversicherung.
 
-<sup>2</sup> …[^51]
+<sup>2</sup> …[^52]
 
-###### Art. 58[^52] Grundsatz der Einzelberechnung
+###### Art. 58[^53] Grundsatz der Einzelberechnung
 
 <sup>1</sup> Das Versicherungsunternehmen berechnet die versicherungstechnischen Rückstellungen gemäss Artikel 55 Buchstabe a für jeden einzelnen Vertrag.
 
@@ -871,33 +875,33 @@ Von den versicherungstechnischen Rückstellungen gemäss Absatz 1 Buchstabe a k�
 
 Das Versicherungsunternehmen bildet alle versicherungstechnischen Rückstellungen ohne Berücksichtigung einer allfälligen Rückversicherung. Die FINMA kann in begründeten Fällen Ausnahmen zulassen.
 
-###### Art. 60 und 61[^53]
+###### Art. 60 und 61[^54]
 
-###### Art. 62[^54] Verstärkung versicherungstechnischer Rückstellungen (Art. 16 VAG)[^55]
+###### Art. 62[^55] Verstärkung versicherungstechnischer Rückstellungen (Art. 16 VAG)[^56]
 
-<sup>1</sup> Die FINMA kann dem Versicherungsunternehmen die Bewilligung zur planmässigen Verstärkung der versicherungstechnischen Rückstellungen für einen Teil des Versicherungsbestands (Teilbestand) über einen Zeitraum von höchstens fünf Jahren erteilen, sofern die für diesen Teilbestand gebildeten versicherungstechnischen Rückstellungen eine nicht unwesentliche Sicherheitsmarge enthalten.[^56]
+<sup>1</sup> Die FINMA kann dem Versicherungsunternehmen die Bewilligung zur planmässigen Verstärkung der versicherungstechnischen Rückstellungen für einen Teil des Versicherungsbestands (Teilbestand) über einen Zeitraum von höchstens fünf Jahren erteilen, sofern die für diesen Teilbestand gebildeten versicherungstechnischen Rückstellungen eine nicht unwesentliche Sicherheitsmarge enthalten.[^57]
 
 <sup>2</sup> Die Verstärkungen der versicherungstechnischen Rückstellungen sind individuell pro versicherte Person zu führen, sofern sie dieser bei ihrem Ausscheiden aus dem Kollektiv mitgegeben werden müssen.
 
 <sup>3</sup> Die FINMA kann in begründeten Fällen zusätzliche Verstärkungen der versicherungstechnischen Rückstellungen anordnen.
 
-###### Art. 63[^57] Deckung der Abfindungswerte
+###### Art. 63[^58] Deckung der Abfindungswerte
 
 Die versicherungstechnischen Rückstellungen abzüglich der Beträge allfälliger aktivierter Abschlusskosten müssen die Abfindungswerte jederzeit decken.
 
-###### Art. 64[^58]
+###### Art. 64[^59]
 
-###### Art. 65[^59] Zillmerung versicherungstechnischer Rückstellungen und <br>Aktivierung nicht getilgter Abschlusskosten
+###### Art. 65[^60] Zillmerung versicherungstechnischer Rückstellungen und <br>Aktivierung nicht getilgter Abschlusskosten
 
 <sup>1</sup> Die Zillmerung der versicherungstechnischen Rückstellungen ist nicht zulässig. Davon ausgenommen sind die versicherungstechnischen Rückstellungen der Niederlassungen schweizerischer Versicherungsunternehmen in Staaten, in denen die Zillmerung aufsichtsrechtlich zugelassen ist.
 
 <sup>2</sup> Die Aktivierung noch nicht getilgter Abschlusskosten ist grundsätzlich zulässig. Die FINMA erlässt Richtlinien betreffend den Umfang und die Modalitäten der Aktivierung. Sie kann in begründeten Fällen die Aktivierung verbieten.
 
-###### Art. 66–67[^60]
+###### Art. 66–67[^61]
 
 ### 3. Abschnitt: Schadenversicherung
 
-###### Art. 68[^61] Sollbetrag des gebundenen Vermögens
+###### Art. 68[^62] Sollbetrag des gebundenen Vermögens
 
 <sup>1</sup>
 
@@ -911,7 +915,7 @@ Der Sollbetrag des gebundenen Vermögens setzt sich zusammen aus:
 
 <sup>3</sup> Ausstehende Prämien können von den versicherungstechnischen Rückstellungen in Abzug gebracht werden, soweit keine Versicherungsdeckung besteht oder soweit die ausstehenden Prämien mit Versicherungsleistungen verrechnet werden können.
 
-###### Art. 69[^62] Arten versicherungstechnischer Rückstellungen
+###### Art. 69[^63] Arten versicherungstechnischer Rückstellungen
 
 <sup>1</sup>
 
@@ -929,11 +933,13 @@ Versicherungstechnische Rückstellungen sind:
 
 <sup>3</sup> Versicherungsunternehmen, welche die Kreditversicherung betreiben, sind von der Bildung von Schwankungsrückstellungen befreit, sofern ihre zum Soll gestellten Prämieneinnahmen in diesem Versicherungszweig weniger als 4 Prozent der Gesamtsumme der zum Soll gestellten Prämieneinnahmen ausmachen und weniger als 4 Millionen Franken betragen.
 
-## 2. Kapitel:[^63] Grundsätze der Vermögensanlage (Art. 16 VAG)
+## 2. Kapitel:[^64] Grundsätze der Vermögensanlage (Art. 16 VAG)
 
-**Art. 69**a
+###### Art. 69a
 
-<sup>1</sup> Versicherungsunternehmen müssen ihre Vermögenswerte nach dem Grundsatz der unternehmerischen Vorsicht anlegen und dabei folgende Anforderungen einhalten:
+<sup>1</sup>
+
+Versicherungsunternehmen müssen ihre Vermögenswerte nach dem Grundsatz der unternehmerischen Vorsicht anlegen und dabei folgende Anforderungen einhalten:
 
 - a. Sie dürfen ausschliesslich in Vermögenswerte und Instrumente investieren, deren Risiken sie hinreichend beurteilen, bewerten, überwachen, steuern und in ihre Berichterstattung einbeziehen können.
 - b. Sie müssen ihre Vermögenswerte so anlegen, dass Sicherheit, Qualität, Liquidität und Rentabilität des Portfolios als Ganzes sichergestellt werden. Die Belegenheit der Vermögenswerte muss die Verfügbarkeit gewährleisten.
@@ -947,7 +953,9 @@ Versicherungstechnische Rückstellungen sind:
 - f. Sie müssen Anlagen in angemessener Weise so mischen und streuen, dass eine übermässige Abhängigkeit von einer Anlageklasse, einem Vermögenswert, einem Emittenten, einer Unternehmensgruppe, einem Markt, einer geographischen Region sowie eine übermässige Risikokonzentration im Portfolio insgesamt vermieden wird.
 - g. Die Verwendung derivativer Finanzinstrumente ist nur zulässig, sofern diese zur Verringerung von Risiken oder zur effizienten Bewirtschaftung der Kapitalanlagen dienen; unzulässig sind Geschäfte, bei denen entsprechende Wertpapierbestände nicht vorhanden sind (Leerverkäufe).
 
-<sup>2</sup> Werden Anlagen für Lebensversicherungsverträge getätigt, bei denen das Anlagerisiko von der Versicherungsnehmerin oder dem Versicherungsnehmer getragen wird, so gelten Absatz 1 Buchstaben a–d sowie die folgenden Bestimmungen:
+<sup>2</sup>
+
+Werden Anlagen für Lebensversicherungsverträge getätigt, bei denen das Anlagerisiko von der Versicherungsnehmerin oder dem Versicherungsnehmer getragen wird, so gelten Absatz 1 Buchstaben a–d sowie die folgenden Bestimmungen:
 
 - a. Soweit Leistungen aus einem Vertrag direkt an den Wert von Anteilen an kollektiven Kapitalanlagen oder an im internen Anlagebestand gehaltenen Vermögenswerten gebunden sind, müssen die entsprechenden versicherungstechnischen Rückstellungen so genau wie möglich durch die betreffenden Anteile oder, sofern für den Anlagebestand keine Anteile gebildet wurden, durch die betreffenden Vermögenswerte gedeckt werden.
 - b. Soweit Leistungen aus einem Vertrag direkt an einen Index oder an einen anderen als die in Buchstabe a genannten Bezugswerte gebunden sind, müssen die entsprechenden versicherungstechnischen Rückstellungen so genau wie möglich durch die Vermögenswerte abbildet werden, auf denen der Index oder der Bezugswert beruht. Wenn keine Anteile gebildet werden, sind die Rückstellungen durch Vermögenswerte mit angemessener Sicherheit und Realisierbarkeit abzubilden, die so genau wie möglich denjenigen Werten entsprechen, auf denen der jeweilige Referenzwert beruht.
@@ -955,7 +963,7 @@ Versicherungstechnische Rückstellungen sind:
 
 <sup>3</sup> Das Versicherungsunternehmen muss seine Anlagestrategie und die Einhaltung der Anlagegrundsätze nachvollziehbar dokumentieren und überwachen.
 
-## 2a. Kapitel: Gebundenes Vermögen[^64]
+## 2a. Kapitel: Gebundenes Vermögen[^65]
 
 ### 1. Abschnitt: Allgemeines
 
@@ -966,7 +974,7 @@ Das gebundene Vermögen beträgt bei seiner Bestellung mindestens:
 - a. 750 000 Franken für Versicherungsunternehmen, welche die Lebens- versicherung betreiben;
 - b. 100 000 Franken für Versicherungsunternehmen, welche die Schaden- versicherung betreiben.
 
-###### Art. 71[^65] Ermittlung des Sollbetrags des gebundenen Vermögens
+###### Art. 71[^66] Ermittlung des Sollbetrags des gebundenen Vermögens
 
 <sup>1</sup> Das Versicherungsunternehmen berechnet den Sollbetrag für jedes gebundene Vermögen gesondert aufgrund der jeweils aktuellen versicherungstechnischen Rückstellungen.
 
@@ -974,7 +982,7 @@ Das gebundene Vermögen beträgt bei seiner Bestellung mindestens:
 
 ###### Art. 72 Berichterstattung
 
-<sup>1</sup> Innert drei Monaten nach Abschluss des Rechnungsjahres teilt das Versicherungsunternehmen der Prüfgesellschaft den per Ende des Rechnungsjahres berechneten Sollbetrag für jedes gebundene Vermögen zusammen mit dem Verzeichnis der Deckungswerte mit. Innert vier Monaten nach Abschluss des Rechnungsjahres erstattet das Versicherungsunternehmen der FINMA Bericht.[^66]
+<sup>1</sup> Innert drei Monaten nach Abschluss des Rechnungsjahres teilt das Versicherungsunternehmen der Prüfgesellschaft den per Ende des Rechnungsjahres berechneten Sollbetrag für jedes gebundene Vermögen zusammen mit dem Verzeichnis der Deckungswerte mit. Innert vier Monaten nach Abschluss des Rechnungsjahres erstattet das Versicherungsunternehmen der FINMA Bericht.[^67]
 
 <sup>2</sup> Die Versicherungsunternehmen mit Sitz in der Schweiz müssen zudem Bericht erstatten über jeden ausländischen Versicherungsbestand, für den sie im Ausland Sicherheit leisten müssen.
 
@@ -988,7 +996,7 @@ Als ausländischer Versicherungsbestand nach Artikel 17 Absatz 2 VAG gilt die Ge
 
 <sup>2</sup> Stellt das Versicherungsunternehmen eine Unterdeckung fest, so hat es das gebundene Vermögen unverzüglich zu ergänzen. Die FINMA kann in besonderen Fällen eine Frist zur Ergänzung einräumen.
 
-###### Art. 75[^67] Effektenleihe und Pensionsgeschäft
+###### Art. 75[^68] Effektenleihe und Pensionsgeschäft
 
 Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über:
 
@@ -998,13 +1006,13 @@ Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und
 
 ### 2. Abschnitt: Bestellung
 
-###### Art. 76[^68] Bestellung (Art. 17 und 20 VAG)
+###### Art. 76[^69] Bestellung (Art. 17 und 20 VAG)
 
 <sup>1</sup> Das Versicherungsunternehmen muss das gebundene Vermögen durch Zuweisung von Vermögenswerten bestellen. Es wendet dabei den Grundsatz der unternehmerischen Vorsicht nach Artikel 69*a* an.
 
 <sup>2</sup> Es muss diese Werte so erfassen und kennzeichnen, dass es jederzeit ohne Verzug nachweisen kann, welche Werte zum gebundenen Vermögen gehören und dass der Sollbetrag des gebundenen Vermögens gedeckt ist. Die Verwendung und Verwertbarkeit der Werte des gebundenen Vermögens zugunsten der Versicherten muss gewährleistet sein.
 
-###### Art. 76a[^69] Besicherte Vermögenswerte (Art. 17 und 20 VAG)
+###### Art. 76a[^70] Besicherte Vermögenswerte (Art. 17 und 20 VAG)
 
 <sup>1</sup> Besicherte Vermögenswerte und die für sie gestellte Sicherheit werden für Zwecke des gebundenen Vermögens als Einheit betrachtet. Solange ein Vermögenswert einem gebundenen Vermögen zugewiesen ist, muss diesem auch die Sicherheit zugewiesen sein.
 
@@ -1012,7 +1020,7 @@ Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und
 
 <sup>3</sup> Die FINMA kann Ausführungsbestimmungen erlassen.
 
-###### Art. 77[^70] Separate gebundene Vermögen
+###### Art. 77[^71] Separate gebundene Vermögen
 
 <sup>1</sup>
 
@@ -1044,7 +1052,7 @@ Das Versicherungsunternehmen verfügt über:
 
 <sup>2</sup> Die Geschäftsleitung legt die Anlagestrategie fest und unterbreitet sie dem Verwaltungsrat zur Genehmigung.
 
-###### Art. 79[^71] Zulässige Vermögenswerte (Art. 17 und 20 VAG)
+###### Art. 79[^72] Zulässige Vermögenswerte (Art. 17 und 20 VAG)
 
 <sup>1</sup> Die FINMA kann auf Antrag eines Versicherungsunternehmens eine Liste mit Werten genehmigen, die für die Zuweisung zum gebundenen Vermögen geeignet sind.
 
@@ -1067,15 +1075,15 @@ Verfügt das Versicherungsunternehmen über keine von der FINMA genehmigte Liste
 
 <sup>4</sup> Die FINMA kann Ausführungsbestimmungen zu den zulässigen Werten erlassen.
 
-###### Art. 80[^72]
+###### Art. 80[^73]
 
-###### Art. 81[^73] Zulässige Werte für anteilgebundene Lebensversicherungen (Art. 17 und 20 VAG)
+###### Art. 81[^74] Zulässige Werte für anteilgebundene Lebensversicherungen (Art. 17 und 20 VAG)
 
 Für separate gebundene Vermögen in der anteilgebundenen Lebensversicherung in den Versicherungszweigen A2.1, A2.2, A2.3, A2.4, A2.5, A2.6, A6.1 und A6.2 gelten, soweit nach Artikel 69*a* Absatz 2 Buchstaben a und b eine kongruente Deckung vorgesehen ist, die zur Deckung zu stellenden Werte im erforderlichen Umfang als geeignet.
 
-###### Art. 82[^74]
+###### Art. 82[^75]
 
-###### Art. 83[^75] Begrenzungen (Art. 17 und 20 VAG)
+###### Art. 83[^76] Begrenzungen (Art. 17 und 20 VAG)
 
 <sup>1</sup> Die FINMA regelt Begrenzungen für Anlagen, die von den Versicherungsunternehmen nach Artikel 79 Absatz 2 AVO dem gebundenen Vermögen zugewiesen werden.
 
@@ -1092,15 +1100,15 @@ Die Anrechnungswerte der zugewiesenen Werte unterliegen je gebundenes Vermögen 
 
 <sup>4</sup> Separate gebundene Vermögen in den Versicherungszweigen A2.1, A2.2, A2.3, A2.4, A2.5, A2.6, A6.1 und A6.2 sind von den Begrenzungen gemäss Absatz 3 ausgenommen, soweit sie eine kongruente Deckung nach Artikel 69*a* Absatz 2 halten.
 
-### 3. Abschnitt: Zuweisung und Kontrolle[^76]
+### 3. Abschnitt: Zuweisung und Kontrolle[^77]
 
-###### Art. 84 Eignung von Werten (Art. 17 und 20 VAG)[^77]
+###### Art. 84 Eignung von Werten (Art. 17 und 20 VAG)[^78]
 
-<sup>1</sup> Ist ein Wert für die Zuweisung an das gebundene Vermögen ungeeignet, ordnet die FINMA dessen Ersatz an. Sie setzt hierfür eine angemessene Frist.[^78]
+<sup>1</sup> Ist ein Wert für die Zuweisung an das gebundene Vermögen ungeeignet, ordnet die FINMA dessen Ersatz an. Sie setzt hierfür eine angemessene Frist.[^79]
 
-<sup>2</sup> Die Werte des gebundenen Vermögens müssen unbelastet sein. Verbindlichkeiten des Versicherungsunternehmens dürfen nicht mit Forderungen, die zum gebundenen Vermögen gehören, verrechnet werden. Vorbehalten bleibt Artikel 91 Absatz 3 (derivative Finanzinstrumente).[^79]
+<sup>2</sup> Die Werte des gebundenen Vermögens müssen unbelastet sein. Verbindlichkeiten des Versicherungsunternehmens dürfen nicht mit Forderungen, die zum gebundenen Vermögen gehören, verrechnet werden. Vorbehalten bleibt Artikel 91 Absatz 3 (derivative Finanzinstrumente).[^80]
 
-<sup>2bis</sup> Die FINMA kann Ausnahmen zulassen, sofern dadurch die Sicherheit des gebundenen Vermögens nicht beeinträchtigt wird.[^80]
+<sup>2bis</sup> Die FINMA kann Ausnahmen zulassen, sofern dadurch die Sicherheit des gebundenen Vermögens nicht beeinträchtigt wird.[^81]
 
 ###### Art. 85 Prüfungen durch die FINMA
 
@@ -1132,7 +1140,7 @@ Die FINMA prüft jährlich wenigstens einmal, ob:
 
 <sup>4</sup> Die FINMA kann aus wichtigen Gründen jederzeit einen Wechsel des Verwahrungsortes, der Hinterlegungsstelle oder der Verwahrungsart verfügen.
 
-###### Art. 87 Meldung und Haftung der Verwahrstelle (Art. 17 und 20 VAG)[^81]
+###### Art. 87 Meldung und Haftung der Verwahrstelle (Art. 17 und 20 VAG)[^82]
 
 <sup>1</sup> Das Versicherungsunternehmen meldet der FINMA Verwahrungsort, Hinterlegungsstelle und Verwahrungsart sowie deren Änderungen.
 
@@ -1141,11 +1149,11 @@ Die FINMA prüft jährlich wenigstens einmal, ob:
 Die Fremdverwahrung bei einer geeigneten Verwahrstelle ist zulässig. Dabei sind insbesondere die Grundsätze nach Artikel 69*a* und folgende Bedingungen zu erfüllen:
 
 - a. Es muss sichergestellt werden, dass die Verwahrstelle gegenüber dem Versicherungsunternehmen für die Erfüllung der Verwahrpflichten haftet; die Haftung muss angemessen sein und dem Zweck des gebundenen Vermögens Rechnung tragen.
-- b. Bei Fremdverwahrung im Ausland muss zudem das Vorrangprivileg des gebundenen Vermögens entsprechend Schweizer Recht gewährleistet bleiben.[^82]
+- b. Bei Fremdverwahrung im Ausland muss zudem das Vorrangprivileg des gebundenen Vermögens entsprechend Schweizer Recht gewährleistet bleiben.[^83]
 
-<sup>3</sup> …[^83]
+<sup>3</sup> …[^84]
 
-<sup>4</sup> Die FINMA kann bei Vorliegen geeigneter Sicherstellungen weitere Ausnahmen zulassen.[^84]
+<sup>4</sup> Die FINMA kann bei Vorliegen geeigneter Sicherstellungen weitere Ausnahmen zulassen.[^85]
 
 ### 4. Abschnitt: Bewertung der Werte
 
@@ -1155,9 +1163,9 @@ Die Fremdverwahrung bei einer geeigneten Verwahrstelle ist zulässig. Dabei sind
 
 <sup>2</sup> Liegt der Marktwert einer Wandelanleihe deutlich über dem Nominalwert, so kann die FINMA eine Bewertung höchstens zum Marktwert zulassen. Anleihen, welche zwingend in Aktien gewandelt werden, dürfen höchstens zum Marktwert angerechnet werden.
 
-<sup>3</sup> Mit festverzinslichen Wertpapieren vergleichbare strukturierte Produkte oder Kombinationen von Finanzinstrumenten können höchstens zum Wert nach der wissenschaftlichen oder linearen Kostenamortisationsmethode angerechnet werden. Die FINMA regelt Umfang und Rahmenbedingungen für die Anrechnung.[^85]
+<sup>3</sup> Mit festverzinslichen Wertpapieren vergleichbare strukturierte Produkte oder Kombinationen von Finanzinstrumenten können höchstens zum Wert nach der wissenschaftlichen oder linearen Kostenamortisationsmethode angerechnet werden. Die FINMA regelt Umfang und Rahmenbedingungen für die Anrechnung.[^86]
 
-###### Art. 88a[^86] Marchzinsen
+###### Art. 88a[^87] Marchzinsen
 
 Bei der Bewertung der Kapitalanlagen werden auch die Marchzinsen berücksichtigt.
 
@@ -1167,25 +1175,25 @@ Bei der Bewertung der Kapitalanlagen werden auch die Marchzinsen berücksichtigt
 
 <sup>2</sup> Bei der linearen Kostenamortisationsmethode ist die Differenz zwischen Anschaffungswert und Rückzahlungswert jeweils auf den Bilanzstichtag in gleich- mässigen Beträgen als Abschreibung oder als Aufwertung über die Restlaufzeit zu verteilen.
 
-###### Art. 90 Wohn- und Geschäftshäuser (Art. 17 und 20 VAG)[^87]
+###### Art. 90 Wohn- und Geschäftshäuser (Art. 17 und 20 VAG)[^88]
 
 <sup>1</sup> Das Versicherungsunternehmen rechnet Wohn- und Geschäftshäuser, die ihr Eigentum sind, höchstens zum Marktwert an. Die FINMA legt das Verfahren für die Bestimmung des Marktwerts fest.
 
-<sup>2</sup> …[^88]
+<sup>2</sup> …[^89]
 
-###### Art. 91 Derivative Finanzinstrumente (17 und 20 VAG)[^89]
+###### Art. 91 Derivative Finanzinstrumente (17 und 20 VAG)[^90]
 
-<sup>1</sup> Derivative Finanzinstrumente dürfen höchstens zum Marktwert angerechnet werden. Sind sie nicht börsenkotiert, so wird eine marktübliche Bewertungsmethode angewendet.[^90]
+<sup>1</sup> Derivative Finanzinstrumente dürfen höchstens zum Marktwert angerechnet werden. Sind sie nicht börsenkotiert, so wird eine marktübliche Bewertungsmethode angewendet.[^91]
 
-<sup>2</sup> …[^91]
+<sup>2</sup> …[^92]
 
 <sup>3</sup> Die Verrechnung (Netting) aller unter einem Rahmenvertrag abgeschlossener Derivatgeschäfte ist nur dann zulässig, wenn für jedes einzelne gebundene Vermögen ein solcher Rahmenvertrag separat abgeschlossen wird. Negativposten, die aus solchen Verträgen entstehen, sind vom gebundenen Vermögen in Abzug zu bringen. Bezüglich der Ausgestaltung der Rahmenverträge kann die FINMA Auflagen machen.
 
-###### Art. 91a[^92] Anrechnungswert bei besicherten Werten (Art. 17 und 20 VAG)
+###### Art. 91a[^93] Anrechnungswert bei besicherten Werten (Art. 17 und 20 VAG)
 
 Bei Vermögenswerten, die üblicherweise besichert sind, wird als Anrechnungswert für die aus dem Vermögenswert und der erhaltenen Sicherheit bestehenden Einheit kein höherer Wert als der Anrechnungswert der erhaltenen Sicherheit berücksichtigt, soweit diese im entsprechenden gebundenen Vermögen tatsächlich vorhanden ist und im Fall eines *Close-Out-Netting* beim Versicherungsunternehmen verbleibt. Zusätzlich sind die übrigen Begrenzungen der Bewertung insbesondere nach Artikel 93 zu beachten.
 
-###### Art. 91b[^93] Bestellung von Sicherheiten bei derivativen Finanzinstrumenten (Art. 17 und 20 VAG)
+###### Art. 91b[^94] Bestellung von Sicherheiten bei derivativen Finanzinstrumenten (Art. 17 und 20 VAG)
 
 <sup>1</sup> Stellt das Versicherungsunternehmen die Nachschusszahlung aus dem gebundenen Vermögen, so können die betroffenen Vermögenswerte nicht mehr angerechnet werden.
 
@@ -1193,13 +1201,13 @@ Bei Vermögenswerten, die üblicherweise besichert sind, wird als Anrechnungswer
 
 <sup>3</sup> Das Versicherungsunternehmen bestimmt insbesondere unter Berücksichtigung des Risikos, dass die Sicherheit beansprucht wird, den jeweils angemessenen Anrechnungswert im Sinne eines bestmöglichen Schätzwerts der Forderungen gemäss Absatz 2. Der Anrechnungswert darf 75 Prozent des aktuellen Marktwerts des auf Derivate entfallenden Anteils der gestellten Ersteinschusszahlung nicht übersteigen.
 
-###### Art. 92[^94] Kollektive Kapitalanlagen (Art. 17 und 20 VAG)
+###### Art. 92[^95] Kollektive Kapitalanlagen (Art. 17 und 20 VAG)
 
 <sup>1</sup> Kollektive Kapitalanlagen dürfen höchstens zum Marktwert oder, wenn die Anteilscheine nicht kotiert sind, zum Nettoinventarwert angerechnet werden.
 
 <sup>2</sup> Bei Einanlegerfonds müssen die einzelnen Titel des Fondsvermögens im gebundenen Vermögen aufgeführt und analog den direkten Anlagen nach den Vorschriften dieses Abschnittes bewertet werden.
 
-###### Art. 93[^95] Übrige Werte (Art. 17 und 20 VAG)
+###### Art. 93[^96] Übrige Werte (Art. 17 und 20 VAG)
 
 <sup>1</sup> Werte, für die ansonsten nach diesem Abschnitt keine Regelung besteht, dürfen im gebundenen Vermögen nicht zu einem höheren Wert als dem Marktwert angerechnet werden. Die Grundlage für die verwendeten Marktwerte muss dokumentiert werden.
 
@@ -1216,7 +1224,7 @@ Allfällige Verpflichtungen müssen abgezogen werden, soweit sie:
 
 <sup>5</sup> Als Obergrenze für die Bewertung eines gebundenen Vermögens insgesamt gilt in jedem Fall der zu erwartende Verwertungserlös auf Basis von Marktwerten.
 
-###### Art. 93a[^96] Anlagen zur Sicherstellung anteilgebundener Verträge
+###### Art. 93a[^97] Anlagen zur Sicherstellung anteilgebundener Verträge
 
 Anlagen, die der Sicherstellung von Verpflichtungen aus Versicherungsverträgen in den Versicherungszweigen A2, A6.1 oder A6.2 dienen, dürfen höchstens zum Marktwert angerechnet werden.
 
@@ -1224,11 +1232,11 @@ Anlagen, die der Sicherstellung von Verpflichtungen aus Versicherungsverträgen 
 
 Das Versicherungsunternehmen darf die auf fremde Währung lautenden Werte höchstens zum Devisen-Mittelkurs im Zeitpunkt der Bewertung in Schweizerfranken umrechnen.
 
-###### Art. 95 Entscheid über die Bewertung (Art. 17 und 20 VAG)[^97]
+###### Art. 95 Entscheid über die Bewertung (Art. 17 und 20 VAG)[^98]
 
-<sup>1</sup> …[^98]
+<sup>1</sup> …[^99]
 
-<sup>2</sup> Die FINMA kann für einzelne Anlagewerte und -kategorien tiefere Anrechnungswerte festsetzen, wenn dies aus Gründen des Versichertenschutzes geboten erscheint.[^99]
+<sup>2</sup> Die FINMA kann für einzelne Anlagewerte und -kategorien tiefere Anrechnungswerte festsetzen, wenn dies aus Gründen des Versichertenschutzes geboten erscheint.[^100]
 
 <sup>3</sup> Sie kann jederzeit eine Bewertung der Werte des gebundenen Vermögens anordnen.
 
@@ -1236,7 +1244,7 @@ Das Versicherungsunternehmen darf die auf fremde Währung lautenden Werte höchs
 
 ## 1. Kapitel: Risikomanagement
 
-###### Art. 96 Ziel und Inhalt (Art. 22 VAG)[^100]
+###### Art. 96 Ziel und Inhalt (Art. 22 VAG)[^101]
 
 <sup>1</sup>
 
@@ -1244,23 +1252,23 @@ Das Versicherungsunternehmen muss durch ein seinen Geschäftsverhältnissen ange
 
 - a. frühzeitig Risikopotenziale erkannt und beurteilt werden;
 - b. frühzeitig Massnahmen zur Verhinderung oder Absicherung erheblicher Risiken und Risikokumulationen eingeleitet werden; und
-- c. die Geschäftstätigkeit innerhalb der gegebenen Risikotragfähigkeit erfolgt.[^101]
+- c. die Geschäftstätigkeit innerhalb der gegebenen Risikotragfähigkeit erfolgt.[^102]
 
 <sup>2</sup>
 
 Das Risikomanagement umfasst insbesondere:
 
 - a. die Festlegung und regelmässige Überprüfung der Strategien und Massnahmen hinsichtlich aller eingegangenen Risiken durch die Leitungsgremien;
-- b.[^102] eine Risikopolitik, welche der Geschäftsstrategie Rechnung trägt und eine angemessene Kapitalausstattung beinhaltet;
+- b.[^103] eine Risikopolitik, welche der Geschäftsstrategie Rechnung trägt und eine angemessene Kapitalausstattung beinhaltet;
 - c. geeignete Verfahren, die sicherstellen, dass die Risikoüberwachung in die Geschäftsorganisation integriert sind;
-- d.[^103] die Identifikation, die Beurteilung, die Steuerung sowie die Überwachung aller wesentlichen Risiken und Risikokonzentrationen, wobei eine angemessene interne und externe Kommunikation sicherzustellen ist;
-- e.[^104] …
+- d.[^104] die Identifikation, die Beurteilung, die Steuerung sowie die Überwachung aller wesentlichen Risiken und Risikokonzentrationen, wobei eine angemessene interne und externe Kommunikation sicherzustellen ist;
+- e.[^105] …
 
-<sup>3</sup> Die internen Kontrollmechanismen umfassen eine wirksame Compliance-Funktion und wirksame Compliance-Prozesse. Sie stellen in ihrer Gesamtheit sicher, dass die Rechtsnormen und die internen Vorschriften eingehalten werden.[^105]
+<sup>3</sup> Die internen Kontrollmechanismen umfassen eine wirksame Compliance-Funktion und wirksame Compliance-Prozesse. Sie stellen in ihrer Gesamtheit sicher, dass die Rechtsnormen und die internen Vorschriften eingehalten werden.[^106]
 
-<sup>4</sup> Die Risikomanagement-Funktion und die Compliance-Funktion müssen unabhängig sein. Sie sind nach Massgabe der Grösse, der Geschäfts- und Organisationskomple-xität und der Risiken des Versicherungsunternehmens auszustatten. Die Risikomanagement-Funktion muss das Versicherungsunternehmen bei der Förderung einer Risikokultur innerhalb des gesamten Unternehmens unterstützen können.[^106]
+<sup>4</sup> Die Risikomanagement-Funktion und die Compliance-Funktion müssen unabhängig sein. Sie sind nach Massgabe der Grösse, der Geschäfts- und Organisationskomple-xität und der Risiken des Versicherungsunternehmens auszustatten. Die Risikomanagement-Funktion muss das Versicherungsunternehmen bei der Förderung einer Risikokultur innerhalb des gesamten Unternehmens unterstützen können.[^107]
 
-###### Art. 96a[^107] Selbstbeurteilung der Risikosituation und des Kapitalbedarfs (Art. 22 VAG)
+###### Art. 96a[^108] Selbstbeurteilung der Risikosituation und des Kapitalbedarfs (Art. 22 VAG)
 
 <sup>1</sup>
 
@@ -1281,22 +1289,22 @@ Das Versicherungsunternehmen muss mindestens jährlich vorausschauend über die 
 
 <sup>6</sup> Die FINMA kann eine Berichterstattung in kürzeren Abständen anordnen, wenn dies aufgrund der Risikosituation angezeigt ist. Sie kann in begründeten Fällen Ausnahmen von der Berichterstattungspflicht zulassen.
 
-###### Art. 97 Dokumentation (Art. 22 VAG)[^108]
+###### Art. 97 Dokumentation (Art. 22 VAG)[^109]
 
 <sup>1</sup> Das Versicherungsunternehmen hält sein Risikomanagement in einer Dokumentation fest. Diese ist laufend zu aktualisieren.
 
 <sup>2</sup>
 
-Die Dokumentation muss insbesondere folgende Punkte umfassen:[^109]
+Die Dokumentation muss insbesondere folgende Punkte umfassen:[^110]
 
-- a.[^110] Beschrieb der Organisation des unternehmensweiten Risikomanagements sowie der diesbezüglichen Aufgaben, Kompetenzen und Verantwortlichkeiten;
+- a.[^111] Beschrieb der Organisation des unternehmensweiten Risikomanagements sowie der diesbezüglichen Aufgaben, Kompetenzen und Verantwortlichkeiten;
 - b. Anforderungen an das Risikomanagement;
-- c.[^111] Risikopolitik einschliesslich Risikotragfähigkeit und -appetit;
+- c.[^112] Risikopolitik einschliesslich Risikotragfähigkeit und -appetit;
 - d. Verfahren zur Identifikation der wesentlichen Risiken sowie Darstellung der Methode, Instrumente und Prozesse zu deren Messung, Überwachung und Steuerung;
 - e. Darstellung der geltenden Limiten-Systeme für Risikoexpositionen sowie der Kontrollmechanismen;
 - f. unternehmensinterne Richtlinien zum Risikomanagement und der damit verbundenen Prozesse.
 
-###### Art. 98[^112] Operationelle Risiken (Art. 22 VAG)
+###### Art. 98[^113] Operationelle Risiken (Art. 22 VAG)
 
 <sup>1</sup> Das Versicherungsunternehmen muss die operationellen Risiken identifizieren, beurteilen, überwachen und dokumentieren. Es muss sie mindestens jährlich evaluieren.
 
@@ -1306,7 +1314,7 @@ Die Dokumentation muss insbesondere folgende Punkte umfassen:[^109]
 
 <sup>4</sup> Es muss Massnahmen zum Schutz von Personen, Geschäftsprozessen und der Infrastruktur treffen. Zudem muss es über einen Plan zur Aufrechterhaltung des Geschäftsbetriebs in einer Notfallsituation verfügen, der die dafür notwendigen Strategien, Massnahmen, Zuständigkeiten und Kommunikationswege enthält.
 
-###### Art. 98a[^113] Liquiditätsanforderungen (Art. 22 VAG)
+###### Art. 98a[^114] Liquiditätsanforderungen (Art. 22 VAG)
 
 <sup>1</sup> Das Versicherungsunternehmen muss jederzeit über so viel Liquidität verfügen, dass es seinen Zahlungsverpflichtungen auch in Stresssituationen nachkommen kann.
 
@@ -1321,7 +1329,7 @@ Es muss mindestens im Rahmen der jährlichen Kapitalplanung eine Liquiditätspla
 
 <sup>4</sup> Es muss der FINMA jährlich Bericht zur Liquiditätsplanung erstatten. Die FINMA regelt die Anforderungen an die Berichterstattung nach Grösse und Komplexität des Versicherungsunternehmens. Im Einzelfall kann sie ein Versicherungsunternehmen von der Berichterstattungspflicht befreien.
 
-## 1a. Kapitel:[^114] Stabilisierungspläne
+## 1a. Kapitel:[^115] Stabilisierungspläne
 
 ###### Art. 98b Wirtschaftliche Bedeutung (Art. 22a VAG)
 
@@ -1368,7 +1376,7 @@ Der Stabilisierungsplan behandelt insbesondere:
 
 ## 3. Kapitel: Einsatz derivativer Finanzinstrumente
 
-###### Art. 100[^115] Grundsatz (Art. 9b VAG)
+###### Art. 100[^116] Grundsatz (Art. 9b VAG)
 
 <sup>1</sup>
 
@@ -1382,9 +1390,9 @@ Versicherungsunternehmen, die Derivate einsetzen, müssen über genügend Liquid
 
 <sup>3</sup> Die FINMA erlässt Ausführungsbestimmungen zum Einsatz von Derivaten.
 
-###### Art. 101–108[^116]
+###### Art. 101–108[^117]
 
-###### Art. 109[^117] Aufsicht (Art. 25 VAG)
+###### Art. 109[^118] Aufsicht (Art. 25 VAG)
 
 <sup>1</sup>
 
@@ -1399,19 +1407,19 @@ Das Versicherungsunternehmen muss der FINMA mindestens jährlich einen Bericht �
 
 ## 4. Kapitel: Rechnungslegung
 
-###### Art. 110 Wertpapiere und derivative Finanzinstrumente (Art. 26 VAG)[^118]
+###### Art. 110 Wertpapiere und derivative Finanzinstrumente (Art. 26 VAG)[^119]
 
 <sup>1</sup> Die inländischen Versicherungsunternehmen dürfen die festverzinslichen Wertpapiere, die auf eine feste Währung lauten und zu einem zum Voraus bestimmten Zeitpunkt rückzahlbar sind oder amortisiert werden können, höchstens zum Wert nach der wissenschaftlichen oder linearen Kostenamortisationsmethode nach Artikel 89 in die Bilanz einstellen. Mit festverzinslichen Wertpapieren vergleichbare strukturierte Produkte oder Kombinationen von Finanzinstrumenten sind höchstens zum Wert nach der wissenschaftlichen oder linearen Kostenamortisationsmethode zu bilanzieren.
 
-<sup>2</sup> Bei Anteilscheinen an Einanlegerfonds gelten die Ausführungsbestimmungen zur Mindestgliederung der Jahresrechnung nach Artikel 111*b* Absatz 1 sinngemäss für die Darstellung von Direktanlagen des Fondsvermögens.[^119]
+<sup>2</sup> Bei Anteilscheinen an Einanlegerfonds gelten die Ausführungsbestimmungen zur Mindestgliederung der Jahresrechnung nach Artikel 111*b* Absatz 1 sinngemäss für die Darstellung von Direktanlagen des Fondsvermögens.[^120]
 
-<sup>2bis</sup> Wertpapiere und derivative Finanzinstrumente müssen nach den Bestimmungen dieses Artikels bewertet werden.[^120]
+<sup>2bis</sup> Wertpapiere und derivative Finanzinstrumente müssen nach den Bestimmungen dieses Artikels bewertet werden.[^121]
 
-<sup>3</sup> …[^121]
+<sup>3</sup> …[^122]
 
 <sup>4</sup> Die Versicherungsunternehmen können mit Genehmigung der FINMA die zu ausländischen Geschäftsgebieten gehörenden Wertpapiere nach den aufsichtsrechtlichen Bewertungsvorschriften in den einzelnen Ländern bewerten.
 
-<sup>5</sup> Anlagen, die der Sicherstellung von Versicherungsverträgen in den Versicherungszweigen A2, A6.1 und A6.2 dienen, sind zum Marktwert zu bilanzieren.[^122]
+<sup>5</sup> Anlagen, die der Sicherstellung von Versicherungsverträgen in den Versicherungszweigen A2, A6.1 und A6.2 dienen, sind zum Marktwert zu bilanzieren.[^123]
 
 <sup>6</sup>
 
@@ -1428,7 +1436,7 @@ Die am Bilanzstichtag offenen derivativen Finanzinstrumenten dürfen:
 
 <sup>3</sup> Die nach Artikel 110 Absatz 6 ermittelten Werte sind entsprechend dem Risiko, insbesondere bezüglich Handelbarkeit, Annullations- und Erfüllungskosten, Kreditrisiko oder Umfang der eigenen Positionen im Verhältnis zum Marktvolumen, angemessen zu korrigieren.
 
-###### Art. 111a[^123] Bericht über die Finanzlage (Art. 25 VAG)[^124]
+###### Art. 111a[^124] Bericht über die Finanzlage (Art. 25 VAG)[^125]
 
 <sup>1</sup> Die Versicherungsunternehmen veröffentlichen im Rahmen der Aufsichtsberichterstattung mindestens jährlich einen Bericht über ihre Finanzlage.
 
@@ -1444,13 +1452,13 @@ Der Bericht über die Finanzlage enthält quantitative und qualitative Informati
 - f. das Kapitalmanagement;
 - g. die Solvabilität.
 
-<sup>2bis</sup> Die FINMA kann standardisierte Vorlagen zu den zu veröffentlichenden Informationen vorgeben.[^125]
+<sup>2bis</sup> Die FINMA kann standardisierte Vorlagen zu den zu veröffentlichenden Informationen vorgeben.[^126]
 
 <sup>3</sup> Die Versicherungsunternehmen veröffentlichen den Bericht über die Finanzlage jeweils spätestens am 30. April auf ihrer Internetseite.
 
-<sup>4</sup> Die Versicherungsunternehmen, die über keine eigene Internetseite verfügen, müssen den Bericht auf Anfrage innerhalb von 20 Tagen unentgeltlich zur Verfügung stellen.[^126]
+<sup>4</sup> Die Versicherungsunternehmen, die über keine eigene Internetseite verfügen, müssen den Bericht auf Anfrage innerhalb von 20 Tagen unentgeltlich zur Verfügung stellen.[^127]
 
-<sup>5</sup> Von der Veröffentlichungspflicht ausgenommen sind Versicherungsunternehmen mit Bewilligung für den Versicherungszweig C3 (Rückversicherung durch Captives).[^127]
+<sup>5</sup> Von der Veröffentlichungspflicht ausgenommen sind Versicherungsunternehmen mit Bewilligung für den Versicherungszweig C3 (Rückversicherung durch Captives).[^128]
 
 <sup>6</sup>
 
@@ -1461,30 +1469,30 @@ Die FINMA kann von der Veröffentlichungspflicht befreien:
   - 1. Die gebuchten Brutto-Prämien im Gesamtgeschäft betragen weniger als 10 Millionen Franken.
   - 2. Die versicherungstechnischen Brutto-Rückstellungen im Gesamtgeschäft betragen weniger als 50 Millionen Franken.
   - 3. Das Versicherungsunternehmen verfügt über einen kleinen Kreis von Versicherten.
-- b. Versicherungsunternehmen mit Sitz im Ausland, wenn sie am Hauptsitz einem gleichwertigen Offenlegungsregime unterliegen.[^128]
+- b. Versicherungsunternehmen mit Sitz im Ausland, wenn sie am Hauptsitz einem gleichwertigen Offenlegungsregime unterliegen.[^129]
 
-<sup>7</sup> Die FINMA kann im Einzelfall zusätzliche Ausnahmen gewähren.[^129]
+<sup>7</sup> Die FINMA kann im Einzelfall zusätzliche Ausnahmen gewähren.[^130]
 
-###### Art. 111b[^130] Mindestgliederung der Jahresrechnung
+###### Art. 111b[^131] Mindestgliederung der Jahresrechnung
 
 <sup>1</sup> Die FINMA erlässt Ausführungsbestimmungen zur Mindestgliederung der Jahresrechnung.
 
 <sup>2</sup>
 
-Sie kann Abweichungen von den Artikeln 959*a*Absätze 1 und 2, 959*b* Absätze 2 und 3 sowie 959*c*Absätze 1 und 2 des Obligationenrechts[^131] vorsehen, soweit sich dies aus den Besonderheiten des Versicherungsgeschäfts ergibt. Die Mindestgliederung muss insbesondere:
+Sie kann Abweichungen von den Artikeln 959*a*Absätze 1 und 2, 959*b* Absätze 2 und 3 sowie 959*c*Absätze 1 und 2 des Obligationenrechts[^132] vorsehen, soweit sich dies aus den Besonderheiten des Versicherungsgeschäfts ergibt. Die Mindestgliederung muss insbesondere:
 
 - a. eine standardisierte Darstellung von Bilanz und Erfolgsrechnung aufweisen;
 - b. einen Vergleich der Kapitalanlagen mit den entsprechenden versicherungstechnischen Rückstellungen ermöglichen.
 
-## 4a. Kapitel:[^132] Versicherungsunternehmen, die professionelle Versicherungsnehmer versichern
+## 4a. Kapitel:[^133] Versicherungsunternehmen, die professionelle Versicherungsnehmer versichern
 
 ###### Art. 111c Professionelle Versicherungsnehmer (Art. 30a und 30b VAG)
 
-<sup>1</sup> Professionelle Versicherungsnehmer nach Artikel 98*a* Absatz 2 Buchstaben e und f des Versicherungsvertragsgesetzes vom 2. April 1908[^133] verfügen über ein professionelles Risikomanagement, wenn intern oder extern auf Dauer eine fachlich ausgewiesene, im Finanzbereich erfahrene Person mit der Erfassung, Messung, Bewertung von aus dem Versicherungsverhältnis fliessenden Risiken, insbesondere von Gegenparteirisiken, betraut ist.
+<sup>1</sup> Professionelle Versicherungsnehmer nach Artikel 98*a* Absatz 2 Buchstaben e und f des Versicherungsvertragsgesetzes vom 2. April 1908[^134] verfügen über ein professionelles Risikomanagement, wenn intern oder extern auf Dauer eine fachlich ausgewiesene, im Finanzbereich erfahrene Person mit der Erfassung, Messung, Bewertung von aus dem Versicherungsverhältnis fliessenden Risiken, insbesondere von Gegenparteirisiken, betraut ist.
 
 <sup>2</sup> Als Vertragsabschluss im Sinne von Artikel 30*b* VAG gilt auch jede Erneuerung oder wesentliche Anpassung des Vertrags.
 
-## 4b. Kapitel:[^134] Versicherungszweckgesellschaften
+## 4b. Kapitel:[^135] Versicherungszweckgesellschaften
 
 ### 1. Abschnitt: Allgemeines
 
@@ -1496,7 +1504,7 @@ Sie kann Abweichungen von den Artikeln 959*a*Absätze 1 und 2, 959*b* Absätze 2
 
 ###### Art. 111e Begriffe (Art. 30e und 30f VAG)
 
-<sup>1</sup> Als Finanzinstrumente im Sinne der Artikel 30*e* und 30*f* VAG gelten Finanzinstrumente gemäss Artikel 3 Buchstabe a des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^135] (FIDLEG).
+<sup>1</sup> Als Finanzinstrumente im Sinne der Artikel 30*e* und 30*f* VAG gelten Finanzinstrumente gemäss Artikel 3 Buchstabe a des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^136] (FIDLEG).
 
 <sup>2</sup> Als spezifisches Risiko im Sinne von Artikel 30*f*Absatz 1 VAG gelten gleichartige oder verschiedenartige Risiken aus einem oder mehreren Versicherungszweigen eines oder mehrerer Versicherungsunternehmen.
 
@@ -1511,8 +1519,6 @@ Sie kann Abweichungen von den Artikeln 959*a*Absätze 1 und 2, 959*b* Absätze 2
 <sup>3</sup> Die FINMA veröffentlicht die erteilten Bewilligungen.
 
 ###### Art. 111g Bewilligungsgesuch (Art. 30e VAG)
-
-<sup>1</sup>
 
 Das Bewilligungsgesuch muss folgende Angaben und Unterlagen über die Versicherungszweckgesellschaft enthalten:
 
@@ -1595,7 +1601,7 @@ Teilvermögen können vereinigt werden. Bei der Vereinigung zweier Teilvermögen
 
 ###### Art. 111p Anlegerversammlung (Art. 30f VAG)
 
-<sup>1</sup> Für jede Risikogruppe wird eine Anlegerversammlung eingesetzt. Für die Einberufung und Durchführung der Anlegerversammlung gelten die Artikel 699–700 und 701*a*–703 OR[^136] sinngemäss.
+<sup>1</sup> Für jede Risikogruppe wird eine Anlegerversammlung eingesetzt. Für die Einberufung und Durchführung der Anlegerversammlung gelten die Artikel 699–700 und 701*a*–703 OR[^137] sinngemäss.
 
 <sup>2</sup>
 
@@ -1643,7 +1649,7 @@ Die Anlegerversammlung hat folgende Befugnisse:
 
 ## 5. Kapitel: …
 
-###### Art. 112–116[^137]
+###### Art. 112–116[^138]
 
 ## 6. Kapitel: Weitere Grundsätze zur Ausübung der Versicherungstätigkeit
 
@@ -1669,7 +1675,7 @@ Als Missbrauch im Sinn von Artikel 46 Absatz 1 Buchstabe f VAG gelten Benachteil
 
 Der Totalbetrag der vom Versicherungsunternehmen pro Versicherungsnehmerin oder Versicherungsnehmer geführten Prämiendepots darf die Summe der künftigen Prämien nicht übersteigen.
 
-###### Art. 119a[^138] Herausgabe von Dokumenten an die Versicherungsnehmerinnen und -nehmer (Art. 80 VAG)
+###### Art. 119a[^139] Herausgabe von Dokumenten an die Versicherungsnehmerinnen und -nehmer (Art. 80 VAG)
 
 <sup>1</sup> Wird gemäss Artikel 80 VAG die Herausgabe einer Kopie des Dossiers und weiterer Dokumente verlangt, so müssen die Versicherungsunternehmen und Versicherungsvermittlerinnen und -vermittler diese auf einem dauerhaften Datenträger nach Artikel 14*c* Absatz 4 herausgeben.
 
@@ -1681,13 +1687,13 @@ Der Totalbetrag der vom Versicherungsunternehmen pro Versicherungsnehmerin oder 
 
 ### 1. Abschnitt: Tarifierung
 
-###### Art. 120 Grundsätze (Art. 38 VAG)[^139]
+###### Art. 120 Grundsätze (Art. 38 VAG)[^140]
 
-<sup>1</sup> Das Versicherungsunternehmen, das die Lebensversicherung betreibt, ist verpflichtet, für die Tarifierung seiner Verträge sachgerechte biometrische und kapitalmarktbedingte Grundlagen und Berechnungsmethoden sowie sachgerechte Kostengrundlagen zu verwenden. Im Geschäftsplan sind für die verwendeten Grundlagen und Berechnungsmethoden verbindliche Gültigkeitsperioden auszuweisen.[^140]
+<sup>1</sup> Das Versicherungsunternehmen, das die Lebensversicherung betreibt, ist verpflichtet, für die Tarifierung seiner Verträge sachgerechte biometrische und kapitalmarktbedingte Grundlagen und Berechnungsmethoden sowie sachgerechte Kostengrundlagen zu verwenden. Im Geschäftsplan sind für die verwendeten Grundlagen und Berechnungsmethoden verbindliche Gültigkeitsperioden auszuweisen.[^141]
 
 <sup>2</sup> Das Versicherungsunternehmen überprüft die Tarifierungsgrundlagen jährlich anhand statistischer Auswertungen auf ihre Zulänglichkeit hin. Erweisen sich die Tarifierungsgrundlagen als ungenügend, so dürfen sie für neue Verträge nicht mehr verwendet werden.
 
-###### Art. 121[^141] Tarifierung ausserhalb der beruflichen Vorsorge: Technischer Zinssatz für Lebensversicherungen, die auf Schweizerfranken lauten (Art. 36 VAG)
+###### Art. 121[^142] Tarifierung ausserhalb der beruflichen Vorsorge: Technischer Zinssatz für Lebensversicherungen, die auf Schweizerfranken lauten (Art. 36 VAG)
 
 <sup>1</sup> Bei Lebensversicherungsverträgen, die auf Schweizerfranken lauten, bestimmt sich der maximale technische Zinssatz nach einem angepassten rollenden Vierjahresmittel des Referenzzinssatzes.
 
@@ -1711,33 +1717,33 @@ Folgende Teile des rollenden Vierjahresmittels werden mit den nachstehenden Gewi
 
 <sup>7</sup> Bei wesentlich veränderten Verhältnissen, namentlich im Bereich des Kapitalmarktes, kann die FINMA den nach den Absätzen 1–6 ermittelten maximalen technischen Zinssatz angemessen korrigieren.
 
-###### Art. 121a[^142] Tarifierung ausserhalb der beruflichen Vorsorge: Technischer Zinssatz für Lebensversicherungen, die nicht auf Schweizerfranken lauten (Art. 36 VAG)
+###### Art. 121a[^143] Tarifierung ausserhalb der beruflichen Vorsorge: Technischer Zinssatz für Lebensversicherungen, die nicht auf Schweizerfranken lauten (Art. 36 VAG)
 
 Bei nicht auf Schweizer Franken lautenden Lebensversicherungsverträgen legt die FINMA den maximalen technischen Zinssatz analog zu den Vorgaben nach Artikel 121 fest.
 
-###### Art. 121b[^143] Tarifierung ausserhalb der beruflichen Vorsorge: Gemeinsame Bestimmungen zum technischen Zinssatz für Lebensversicherungen (Art. 36 VAG)
+###### Art. 121b[^144] Tarifierung ausserhalb der beruflichen Vorsorge: Gemeinsame Bestimmungen zum technischen Zinssatz für Lebensversicherungen (Art. 36 VAG)
 
 <sup>1</sup> Die FINMA kann auf begründeten Antrag eines Versicherungsunternehmens bei vorgegebenen Policendauern oder einzelnen Produkten höhere technische Zinssätze als diejenigen nach den Artikeln 121 und 121*a* genehmigen.
 
 <sup>2</sup> Sie veröffentlicht den jeweils gültigen maximalen technischen Zinssatz auf ihrer Website. Bei einer Senkung des technischen Zinssatzes muss dieser spätestens nach einer Frist von 6 Monaten nach Veröffentlichung angewendet werden.
 
-###### Art. 121c[^144] Tarifierung ausserhalb der beruflichen Vorsorge: Lebensversicherung mit nicht auf technische Zinssätze gestützter Tarifierung (Art. 36 VAG)
+###### Art. 121c[^145] Tarifierung ausserhalb der beruflichen Vorsorge: Lebensversicherung mit nicht auf technische Zinssätze gestützter Tarifierung (Art. 36 VAG)
 
 Enthalten Lebensversicherungsverträge Garantien, deren Tarifierung sich auf andere kapitalmarktbedingte Grundlagen als auf technische Zinssätze stützt, so sind diese Grundlagen nach Massgabe der Garantien vorsichtig festzulegen.
 
-###### Art. 122 Sterbetafeln und weitere statistische Grundlagen (Art. 36 VAG)[^145]
+###### Art. 122 Sterbetafeln und weitere statistische Grundlagen (Art. 36 VAG)[^146]
 
-<sup>1</sup> Für die Tarifierung der Lebensversicherungsverträge muss das Versicherungsunternehmen von der FINMA anerkannte biometrische und demographische Grundlagen verwenden.[^146]
+<sup>1</sup> Für die Tarifierung der Lebensversicherungsverträge muss das Versicherungsunternehmen von der FINMA anerkannte biometrische und demographische Grundlagen verwenden.[^147]
 
 <sup>2</sup> Das Versicherungsunternehmen überarbeitet die eigenen für die Tarifierung verwendeten statistischen Grundlagen regelmässig und passt sie mindestens alle zehn Jahre den neuesten Erkenntnissen an.
 
-###### Art. 123 Tarifklassen und Erfahrungstarifierung (Art. 36 VAG)[^147]
+###### Art. 123 Tarifklassen und Erfahrungstarifierung (Art. 36 VAG)[^148]
 
 <sup>1</sup> Das Versicherungsunternehmen darf die Einteilung der versicherten Risiken in Tarifklassen sowie die Tarifierung nach der vertragsindividuellen Schadenerfahrung (Erfahrungstarifierung) nur anwenden, wenn dies mit dem Versicherungsnehmer oder der Versicherungsnehmerin vereinbart ist.
 
 <sup>2</sup> Prämienänderungen, die sich aus der Einteilung in eine andere Tarifklasse oder aus der Erfahrungstarifierung ergeben, sind nur zulässig, wenn mit dem Versicherungsnehmer oder der Versicherungsnehmerin vereinbart ist, unter welchen Voraussetzungen die Herauf- oder Herabstufung erfolgt.
 
-<sup>3</sup> Wendet das Versicherungsunternehmen Tarifklassen oder Erfahrungstarifierung an, so muss für die Prämienbestimmung neben der individuellen Schadenerfahrung des zu tarifierenden Teilkollektivbestandes auch die kollektive Schadenerfahrung des den Tarifklassen oder der Erfahrungstarifierung zugrundeliegenden Bestands angemessen berücksichtigt werden. Übergreifende Statistiken können mitberücksichtigt werden, sofern sie die Daten des eigenen Bestandes sachgerecht ergänzen.[^148]
+<sup>3</sup> Wendet das Versicherungsunternehmen Tarifklassen oder Erfahrungstarifierung an, so muss für die Prämienbestimmung neben der individuellen Schadenerfahrung des zu tarifierenden Teilkollektivbestandes auch die kollektive Schadenerfahrung des den Tarifklassen oder der Erfahrungstarifierung zugrundeliegenden Bestands angemessen berücksichtigt werden. Übergreifende Statistiken können mitberücksichtigt werden, sofern sie die Daten des eigenen Bestandes sachgerecht ergänzen.[^149]
 
 <sup>4</sup> Die Tarifierung muss nach anerkannten versicherungsmathematischen Methoden erfolgen.
 
@@ -1753,9 +1759,9 @@ Das Versicherungsunternehmen darf für die Tarifierung von Restschuld- versicher
 
 Betreibt ein Versicherungsunternehmen die Invaliditätsversicherung im Rahmen der Lebensversicherung, so gelten die Vorschriften der Lebensversicherung auch für die Invaliditätsversicherung.
 
-###### Art. 125a[^149] Anteilgebundene Lebensversicherung
+###### Art. 125a[^150] Anteilgebundene Lebensversicherung
 
-Versicherungsverträge in den Versicherungszweigen A2.1, A2.2, A2.3 und A6.1 müssen an offene kollektive Kapitalanlagen gebunden sein, die unter das Kollektivanlagengesetz vom 23. Juni 2006[^150] fallen.
+Versicherungsverträge in den Versicherungszweigen A2.1, A2.2, A2.3 und A6.1 müssen an offene kollektive Kapitalanlagen gebunden sein, die unter das Kollektivanlagengesetz vom 23. Juni 2006[^151] fallen.
 
 ###### Art. 126 Nachversicherungsgarantie
 
@@ -1774,7 +1780,7 @@ Falls das Versicherungsunternehmen eine Nachversicherungsgarantie einräumt, so 
 
 ### 2. Abschnitt: Abfindung und Rückkauf
 
-###### Art. 127 Abfindungswerte (Art. 36 VAG)[^151]
+###### Art. 127 Abfindungswerte (Art. 36 VAG)[^152]
 
 <sup>1</sup> Abfindungswerte sind der FINMA vor ihrer Verwendung zur Genehmigung vorzulegen. Ausgenommen sind Abfindungswerte, die das Versicherungsunternehmen freiwillig gewährt.
 
@@ -1783,12 +1789,12 @@ Falls das Versicherungsunternehmen eine Nachversicherungsgarantie einräumt, so 
 Die Abfindungswerte werden unter folgenden Voraussetzungen genehmigt:
 
 - a. Sie sind angemessen;
-- b.[^152] Sie richten sich nach den Inventardeckungsrückstellungen, die mit den technischen Grundlagen des entsprechenden Versicherungsvertrages berechnet wurden.
-- c.[^153] Abzüge von den Inventardeckungsrückstellungen sind nur zulässig für das Zinsrisiko und für nicht amortisierte Abschlusskosten.
+- b.[^153] Sie richten sich nach den Inventardeckungsrückstellungen, die mit den technischen Grundlagen des entsprechenden Versicherungsvertrages berechnet wurden.
+- c.[^154] Abzüge von den Inventardeckungsrückstellungen sind nur zulässig für das Zinsrisiko und für nicht amortisierte Abschlusskosten.
 - d. Die umgewandelte Versicherung muss gleicher Art sein wie die ursprüngliche Lebensversicherung; weicht das Versicherungsunternehmen hiervon ab, so hat es dies zu begründen;
 - e. Der Zillmersatz, der dem Abzug für nicht amortisierte Abschlusskosten zugrunde liegt, darf die von der FINMA bestimmten Prozentsätze nicht überschreiten. Diese Prozentsätze tragen der Unterschiedlichkeit der vertraglichen Deckungen Rechnung;
 - f. Die FINMA gibt die Prozentsätze nach Buchstabe e und die Basis, auf der sie berechnet werden, in geeigneter Weise bekannt;
-- g.[^154] Der gesamte Abzug für Zinsrisiko und nicht amortisierte Abschlusskosten darf einen Drittel der Inventardeckungsrückstellungen nicht überschreiten.
+- g.[^155] Der gesamte Abzug für Zinsrisiko und nicht amortisierte Abschlusskosten darf einen Drittel der Inventardeckungsrückstellungen nicht überschreiten.
 
 <sup>3</sup> Die FINMA kann sich für die Genehmigung auf einen Bericht des verantwortlichen Aktuars oder der verantwortlichen Aktuarin stützen.
 
@@ -1804,7 +1810,7 @@ Gewährt das Versicherungsunternehmen eine Kapitaloption, so ist die Kapitalleis
 
 ### 3. Abschnitt: Anforderungen an Lebensversicherungsverträge
 
-###### Art. 129a[^155] Information in der nicht-qualifizierten Lebensversicherung: individuelle Offerte (Art. 31 VAG)
+###### Art. 129a[^156] Information in der nicht-qualifizierten Lebensversicherung: individuelle Offerte (Art. 31 VAG)
 
 <sup>1</sup> Vor Abschluss einer nicht-qualifizierten Lebensversicherung muss das Versicherungsunternehmen der Versicherungsnehmerin oder dem Versicherungsnehmer Angaben nach diesem Artikel machen. Weitere Informationspflichten des Versicherungsunternehmens bleiben davon unberührt.
 
@@ -1820,7 +1826,7 @@ Gewährt das Versicherungsunternehmen eine Kapitaloption, so ist die Kapitalleis
 
 <sup>7</sup> Die FINMA kann Ausführungsbestimmungen zu den Absätzen 2–6 erlassen.
 
-###### Art. 129b[^156] Information in der qualifizierten Lebensversicherung: individuelle Offerte (Art. 31 VAG)
+###### Art. 129b[^157] Information in der qualifizierten Lebensversicherung: individuelle Offerte (Art. 31 VAG)
 
 <sup>1</sup> Vor Abschluss einer qualifizierten Lebensversicherung muss das Versicherungsunternehmen die Versicherungsnehmerin oder den Versicherungsnehmer über die offerierten Produktvarianten und die jeweiligen produktspezifischen Merkmale informieren, insbesondere durch individualisierte Beispielrechnungen. Weitere Informationspflichten des Versicherungsunternehmens bleiben davon unberührt.
 
@@ -1856,15 +1862,15 @@ Die Angaben in Absatz 2 müssen wie folgt bestimmt werden:
 
 <sup>6</sup> Die FINMA kann Ausführungsbestimmungen zu den Absätzen 2–5 erlassen.
 
-###### Art. 129c[^157] Information in der qualifizierten Lebensversicherung: Entschädigungen Dritter (Art. 39h Abs. 2 VAG)
+###### Art. 129c[^158] Information in der qualifizierten Lebensversicherung: Entschädigungen Dritter (Art. 39h Abs. 2 VAG)
 
 <sup>1</sup> Entschädigungen, die im Zusammenhang mit qualifizierten Lebensversicherungen von Dritten entgegengenommen werden und von ihrer Natur her den Versicherungsnehmerinnen und -nehmern nicht weitergegeben werden können, namentlich nicht monetäre Entschädigungen, sind durch das Versicherungsunternehmen als Interessenkonflikt nach Artikel 14*a* VAG offenzulegen.
 
 <sup>2</sup> Gesellschaften des Konzerns, dem das Versicherungsunternehmen angehört, gelten für das Versicherungsunternehmen als Dritte.
 
-###### Art. 129d–129l[^158]
+###### Art. 129d–129l[^159]
 
-###### Art. 129m[^159] Angemessenheitsprüfung in der qualifizierten Lebensversicherung (Art. 39j VAG)
+###### Art. 129m[^160] Angemessenheitsprüfung in der qualifizierten Lebensversicherung (Art. 39j VAG)
 
 <sup>1</sup>
 
@@ -1876,15 +1882,15 @@ Bei der Prüfung, ob die Lebensversicherung für die Versicherungsnehmerin oder 
 
 <sup>2</sup> Bei Versicherungsnehmerinnen oder -nehmern, die durch eine bevollmächtigte Person handeln, berücksichtigt das Versicherungsunternehmen, die Versicherungsvermittlerin oder der Versicherungsvermittler für die Angemessenheitsprüfung die Kenntnisse und Erfahrungen dieser Person.
 
-###### Art. 129n[^160] Dokumentation in der qualifizierten Lebensversicherung (Art. 39k VAG)
+###### Art. 129n[^161] Dokumentation in der qualifizierten Lebensversicherung (Art. 39k VAG)
 
 Versicherungsunternehmen sowie Versicherungsvermittlerinnen und -vermittler müssen die Dokumentation so ausgestalten, dass sie in der Lage sind, gegenüber den Versicherungsnehmerinnen und -nehmern innerhalb von zehn Arbeitstagen Rechenschaft abzulegen.
 
-###### Art. 129o[^161] Rechenschaftsablage in der qualifizierten Lebensversicherung (Art. 39k VAG)
+###### Art. 129o[^162] Rechenschaftsablage in der qualifizierten Lebensversicherung (Art. 39k VAG)
 
 Die Rechenschaftsablage erfolgt auf einem dauerhaften Datenträger nach Artikel 14*c*Absatz 4. Sie erfolgt zu den mit den Versicherungsnehmerinnen oder -nehmern vereinbarten Zeitintervallen oder auf deren Anfrage hin.
 
-###### Art. 129p[^162] Werbung in der qualifizierten Lebensversicherung (Art. 39i VAG)
+###### Art. 129p[^163] Werbung in der qualifizierten Lebensversicherung (Art. 39i VAG)
 
 <sup>1</sup> Als Werbung gilt jede an Versicherungsnehmerinnen und -nehmer gerichtete Kommunikation, die darauf abzielt, auf bestimmte qualifizierte Lebensversicherungen aufmerksam zu machen.
 
@@ -2011,7 +2017,7 @@ Das Versicherungsunternehmen übergibt den Versicherungsnehmern und Versicherung
 
 <sup>2</sup> Die Überschusszuweisung ist mindestens einmal jährlich zu ermitteln.
 
-###### Art. 143 Sparprozess und Sparkomponente (Art. 37 Abs. 2 Bst. b VAG)[^163]
+###### Art. 143 Sparprozess und Sparkomponente (Art. 37 Abs. 2 Bst. b VAG)[^164]
 
 <sup>1</sup>
 
@@ -2026,7 +2032,7 @@ Der Sparprozess beinhaltet:
 Der Ertrag im Sparprozess (Sparkomponente) entspricht:
 
 - a. den Kapitalerträgen in der Betriebsrechnung abzüglich der Kapitalanlage- und Kapitalverwaltungskosten (Nettokapitalertrag); und
-- b. den angefallenen Rentenumwandlungsgarantieprämien.[^164]
+- b. den angefallenen Rentenumwandlungsgarantieprämien.[^165]
 
 <sup>3</sup> Der Aufwand im Sparprozess entspricht den Aufwendungen für die technische Verzinsung zum garantierten Zinssatz und für die Abwicklung laufender Altersrenten und Pensioniertenkinderrenten sowie für die Abwicklung von Freizügigkeitspolicen.
 
@@ -2064,15 +2070,15 @@ Der Risikoprozess beinhaltet:
 
 <sup>5</sup> Für diese Verträge gelten die Artikel 152 Absatz 3 und 153 Absatz 1 zweiter Teilsatz nicht.
 
-###### Art. 147 Mindestquote und Ausschüttungsquote (Art. 37 Abs. 3 Bst. c VAG)[^165]
+###### Art. 147 Mindestquote und Ausschüttungsquote (Art. 37 Abs. 3 Bst. c VAG)[^166]
 
 <sup>1</sup> Ein Teil der Komponenten nach den Artikeln 143–145 muss zu Gunsten der Versicherungsnehmer und Versicherungsnehmerinnen verwendet werden (Ausschüt- tungsquote). Die Ausschüttungsquote muss mindestens 90 Prozent der Komponenten umfassen (Mindestquote).
 
 <sup>2</sup>
 
-Entsprechen die Sparkomponente 6 Prozent oder mehr des Deckungskapitals und der nach Artikel 15 des Bundesgesetzes vom 25. Juni 1982[^166] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) festgelegte BVG-Mindestzinssatz zwei Drittel oder weniger dieses Satzes in Prozenten, so sind die Überschüsse wie folgt zu verteilen:
+Entsprechen die Sparkomponente 6 Prozent oder mehr des Deckungskapitals und der nach Artikel 15 des Bundesgesetzes vom 25. Juni 1982[^167] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) festgelegte BVG-Mindestzinssatz zwei Drittel oder weniger dieses Satzes in Prozenten, so sind die Überschüsse wie folgt zu verteilen:
 
-- a.[^167] 4 Prozent der Sparkomponente zu Gunsten des Versicherungsunternehmens;
+- a.[^168] 4 Prozent der Sparkomponente zu Gunsten des Versicherungsunternehmens;
 - b. 90 Prozent des Ergebnisses zu Gunsten der Versicherungsnehmer und Versicherungsnehmerinnen und 10 Prozent zu Gunsten des Versicherungsunternehmens. Unter Ergebnis ist der positive Gesamtsaldo nach Artikel 149 Absätze 1 und 3 abzüglich der geschäftsplanmässig vorgesehenen Bildung von Rückstellungen nach Artikel 149 Absatz 1 Buchstabe a zu verstehen.
 
 <sup>3</sup> Braucht ein Versicherungsunternehmen zur Erfüllung der Solvenzanforderungen zusätzliche Eigenmittel oder steht der Anteil an der Differenz zwischen der Summe der Komponenten und der Ausschüttungsquote, der dem Eigenkapital zugewiesen wird, in einem Missverhältnis zur Zuweisung an den Überschussfonds, so hat es dies der FINMA zu melden. Diese kann auf Antrag oder von Amtes wegen eine von den Absätzen 1 und 2 abweichende Regelung verfügen.
@@ -2135,15 +2141,15 @@ Bei negativem Gesamtsaldo sind nacheinander folgende Massnahmen zu treffen, bis 
 
 <sup>1</sup> Die im Überschussfonds angesammelten Überschussanteile sind nach anerkannten versicherungstechnischen Methoden zuzuteilen, jedoch pro Jahr im Umfang von höchstens zwei Dritteln des Überschussfonds.
 
-<sup>2</sup> Die Zuteilung der Überschussanteile an die Vorsorgeeinrichtungen erfolgt entspre- chend dem anteiligen Deckungskapital, dem Schadenverlauf der versicherten Risiken und dem verursachten Verwaltungsaufwand sowie unter Berücksichtigung von Artikel 68*a* BVG[^168].
+<sup>2</sup> Die Zuteilung der Überschussanteile an die Vorsorgeeinrichtungen erfolgt entspre- chend dem anteiligen Deckungskapital, dem Schadenverlauf der versicherten Risiken und dem verursachten Verwaltungsaufwand sowie unter Berücksichtigung von Artikel 68*a* BVG[^169].
 
 <sup>3</sup> Die FINMA kann aus besonderen Gründen Abweichungen von der Zwei-DrittelRegel in Absatz 1 verfügen.
 
-###### Art. 154[^169]
+###### Art. 154[^170]
 
 ## 4. Kapitel: Kranken- und Unfallversicherung
 
-###### Art. 154a[^170] Verwendung von nicht mehr benötigten versicherungstechnischen Rückstellungen (Art. 31 Abs. 1, 38 und Art. 46 Abs. 1 Bst. f und g VAG)
+###### Art. 154a[^171] Verwendung von nicht mehr benötigten versicherungstechnischen Rückstellungen (Art. 31 Abs. 1, 38 und Art. 46 Abs. 1 Bst. f und g VAG)
 
 <sup>1</sup> Die FINMA kann in der Zusatzversicherung zur sozialen Krankenversicherung Ausführungsbestimmungen zur Verwendung der freigewordenen Mittel erlassen, die durch die Auflösung von nicht mehr benötigten versicherungstechnischen Rückstellungen entstehen.
 
@@ -2151,7 +2157,7 @@ Bei negativem Gesamtsaldo sind nacheinander folgende Massnahmen zu treffen, bis 
 
 <sup>3</sup> Artikel 155 Absatz 1 bleibt vorbehalten.
 
-###### Art. 155[^171] Mitgabe von Alterungsrückstellungen (Art. 16 VAG)
+###### Art. 155[^172] Mitgabe von Alterungsrückstellungen (Art. 16 VAG)
 
 <sup>1</sup> Ist ein Versicherungsunternehmen zur Bildung von Alterungsrückstellungen verpflichtet, so kann es die Rückerstattung eines angemessenen Teils derselben bei vorzeitiger Auflösung des Vertrages an die versicherte Person vorsehen.
 
@@ -2199,11 +2205,11 @@ Für die Einzelunfall- oder Kollektivunfallversicherung von Kindern gilt Artikel
 
 Betreibt ein Versicherungsunternehmen die Invaliditätsversicherung im Rahmen der Kranken- und Unfallversicherung, so gelten die Vorschriften der Kranken- und Unfallversicherung auch für die Invaliditätsversicherung.
 
-###### Art. 160a[^172] Koordination zwischen den Aufsichtsbehörden
+###### Art. 160a[^173] Koordination zwischen den Aufsichtsbehörden
 
 <sup>1</sup>
 
-Die FINMA und die Aufsichtsbehörde im Sinne des KVAG[^173] koordinieren ihre Aufsichtstätigkeiten, wenn die Durchführung einer Versicherung nach Artikel 2 Absatz 2 KVAG einen Einfluss auf die soziale Krankenversicherung hat oder haben kann. Einen Einfluss auf die soziale Krankenversicherung haben namentlich:
+Die FINMA und die Aufsichtsbehörde im Sinne des KVAG[^174] koordinieren ihre Aufsichtstätigkeiten, wenn die Durchführung einer Versicherung nach Artikel 2 Absatz 2 KVAG einen Einfluss auf die soziale Krankenversicherung hat oder haben kann. Einen Einfluss auf die soziale Krankenversicherung haben namentlich:
 
 - a. ungenügende Eigenmittel;
 - b. ungenügende Rückstellungen;
@@ -2327,7 +2333,7 @@ Nicht Gegenstand der kombinierten Feuer- und Elementarschadenversicherung sind S
 - d. Bergbahnen, Seilbahnen, Skiliften, elektrischen Freileitungen und Masten (ausgenommen Ortsnetze);
 - e. Sachen, die sich auf Baustellen befinden;
 - f. Treibhäusern, Treibbeetfenstern und -pflanzen;
-- g. Atomanlagen im Sinne von Artikel 3 Buchstabe d des Kernenergiegesetzes vom 21. März 2003[^174].
+- g. Atomanlagen im Sinne von Artikel 3 Buchstabe d des Kernenergiegesetzes vom 21. März 2003[^175].
 
 <sup>2</sup> Als Baustelle gilt das ganze Areal, auf dem Sachwerte vorhanden sind, die sich dort im Zusammenhang mit einem Bauwerk befinden, selbst vor dessen Beginn und nach dessen Beendigung
 
@@ -2354,7 +2360,7 @@ Von der Elementarschadenversicherung ausgeschlossen sind:
 - a. Schneedruckschäden, die nur Ziegel oder andere Bedachungsmaterialien, Kamine, Dachrinnen oder Ablaufrohre treffen;
 - b. Sturm- und Wasserschäden an Schiffen und Booten auf dem Wasser.
 
-###### Art. 175[^175] Selbstbehalt
+###### Art. 175[^176] Selbstbehalt
 
 <sup>1</sup>
 
@@ -2374,7 +2380,7 @@ Der Anspruchsberechtigte trägt folgenden Selbstbehalt:
 
 <sup>1</sup> Übersteigen die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, aus einem versicherten Ereignis für einen einzelnen Versicherungsnehmer ermittelten Entschädigungen 25 Millionen Franken, so werden sie auf diese Summe gekürzt. Vorbehalten bleibt eine weitergehende Kürzung nach Absatz 2.
 
-<sup>2</sup> Übersteigen die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, für ein versichertes Ereignis in der Schweiz ermittelten Entschädigungen 1 Milliarde Franken, so werden die auf die einzelnen Anspruchsberechtigten entfallenden Entschädigungen derart gekürzt, dass sie zusammen nicht mehr als diese Summe betragen.[^176]
+<sup>2</sup> Übersteigen die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, für ein versichertes Ereignis in der Schweiz ermittelten Entschädigungen 1 Milliarde Franken, so werden die auf die einzelnen Anspruchsberechtigten entfallenden Entschädigungen derart gekürzt, dass sie zusammen nicht mehr als diese Summe betragen.[^177]
 
 <sup>3</sup> Entschädigungen für Fahrhabe- und Gebäudeschäden dürfen nicht zusammengerechnet werden.
 
@@ -2420,13 +2426,13 @@ Der Anspruchsberechtigte trägt folgenden Selbstbehalt:
 
 <sup>3</sup> Die Genehmigung wird erteilt, wenn der Plan eine ausgewogene Kostenverteilung vorsieht.
 
-## 7. Kapitel:[^177] Rückversicherung (Art. 35 Abs. 3 VAG)
+## 7. Kapitel:[^178] Rückversicherung (Art. 35 Abs. 3 VAG)
 
-**Art. 181**a
+###### Art. 181a
 
 Die FINMA berücksichtigt in der Aufsicht über die Rückversicherung hinsichtlich Organisation, Geschäftsplan, Unternehmensführung und Auslagerung die geringe Schutzbedürftigkeit und die Besonderheiten des Geschäftsmodells in der Rückversicherung, insbesondere deren Internationalität sowie den erhöhten Bedarf an Diversifizierung.
 
-# 7. Titel:[^178] Versicherungsvermittlung
+# 7. Titel:[^179] Versicherungsvermittlung
 
 ## 1. Kapitel: Geltungsbereich und Begriffe
 
@@ -2647,6 +2653,22 @@ Für die Aufsicht notwendig sind Kennzahlen und Informationen, die es der FINMA 
 
 Wenn sich bei den Informationen nach Artikel 45 Absatz 1 VAG Änderungen ergeben, muss die Versicherungsvermittlerin oder der Versicherungsvermittler die Kundinnen und Kunden beim nächsten Kundenkontakt darüber informieren.
 
+# 6. Kapitel:[^180] Versicherungsvermittlertätigkeit im Bereich der Zusatzversicherung zur sozialen Krankenversicherung
+
+###### Art. 190d Vereinbarung zwischen Versicherungsunternehmen
+
+<sup>1</sup> Schliessen Versicherungsunternehmen eine Vereinbarung nach Artikel 31*a* Absatz 1 VAG ab, so stellen sie diese der FINMA zu und veröffentlichen sie.
+
+<sup>2</sup> Sie melden der FINMA jede Änderung der Vereinbarung neun Monate vor dem Inkrafttreten der Änderung. Eine Kündigung der Vereinbarung melden sie ihr umgehend.
+
+###### Art. 190e Allgemeinverbindlichkeit von Regelungen der Vereinbarung zwischen Versicherungsunternehmen
+
+Die in Anhang 7 aufgeführten Regelungen der Branchenvereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^181] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind für sämtliche Versicherungsunternehmen, die im Bereich der Zusatzversicherung zur sozialen Krankenversicherung tätig sind, allgemeinverbindlich.
+
+###### Art. 190f Verstösse gegen allgemeinverbindliche Regelungen
+
+Nach Artikel 86 Absatz 1<sup>bis</sup> oder 2 VAG wird bestraft, wer gegen Regelungen nach Artikel 190*e* verstösst.
+
 # 8. Titel: Versicherungsgruppen und Versicherungskonglomerate
 
 ## 1. Kapitel: Versicherungsgruppen
@@ -2667,7 +2689,7 @@ Wenn sich bei den Informationen nach Artikel 45 Absatz 1 VAG Änderungen ergeben
 
 <sup>1</sup> Die Versicherungsgruppe reicht der FINMA jährlich innert drei Monaten nach Jahresabschluss ein vollständiges Gruppenorganigramm ein, in dem alle Unternehmen der Versicherungsgruppe verzeichnet sind. Die FINMA kann dieses in kürzeren Abständen verlangen.
 
-<sup>2</sup> Die Versicherungsgruppe meldet der FINMA bei Vorliegen einer entsprechenden Absicht die Schaffung, den Erwerb oder die Veräusserung einer wesentlichen Beteiligung durch eines der Gruppenunternehmen.[^179]
+<sup>2</sup> Die Versicherungsgruppe meldet der FINMA bei Vorliegen einer entsprechenden Absicht die Schaffung, den Erwerb oder die Veräusserung einer wesentlichen Beteiligung durch eines der Gruppenunternehmen.[^182]
 
 <sup>3</sup> Die FINMA legt im Einzelfall nach Massgabe der Grösse und der Komplexität der Versicherungsgruppe fest, was als wesentliche Beteiligung zu verstehen ist.
 
@@ -2689,7 +2711,7 @@ Gruppeninterne Vorgänge sind Geschäfte und Transaktionen, bei denen beaufsicht
 
 ###### Art. 194 Überwachung gruppeninterner Vorgänge
 
-<sup>1</sup> Die Versicherungsgruppe hat der FINMA vor Eintritt der rechtlichen Wirksamkeit über alle wichtigen gruppeninternen Vorgänge Bericht zu erstatten. Zudem ist der FINMA jährlich innert drei Monaten nach Jahresabschluss über den Bestand der Vorgänge zu berichten. Sie kann eine Berichterstattung in kürzeren Abständen verlangen.[^180]
+<sup>1</sup> Die Versicherungsgruppe hat der FINMA vor Eintritt der rechtlichen Wirksamkeit über alle wichtigen gruppeninternen Vorgänge Bericht zu erstatten. Zudem ist der FINMA jährlich innert drei Monaten nach Jahresabschluss über den Bestand der Vorgänge zu berichten. Sie kann eine Berichterstattung in kürzeren Abständen verlangen.[^183]
 
 <sup>2</sup> Werden Vorgänge zur Unterstützung von Gruppenunternehmen über natürliche oder juristische Personen getätigt, die ausserhalb der Versicherungsgruppe stehen, so ist auch über diese Transaktionen und Geschäfte Bericht zu erstatten.
 
@@ -2697,13 +2719,13 @@ Gruppeninterne Vorgänge sind Geschäfte und Transaktionen, bei denen beaufsicht
 
 ### 2. Abschnitt: Risikomanagement
 
-###### Art. 195[^181] Ziel und Inhalt (Art. 14 und 24 VAG)[^182]
+###### Art. 195[^184] Ziel und Inhalt (Art. 14 und 24 VAG)[^185]
 
 <sup>1</sup> Für Ziel und Inhalt des Risikomanagements gelten die Artikel 96, 96*a*, 98 und 98*a* sinngemäss.
 
 <sup>2</sup> Versicherungsgruppen unterhalten auf Gruppenebene getrennte Risikomanagement- und Compliance-Funktionen mit jeweils gruppenweiter Verantwortung.
 
-<sup>3</sup> Versicherungsgruppen müssen auf Gruppenebene eine Aktuarsfunktion unterhalten mit gruppenweiter Verantwortung und Aufgaben sinngemäss nach Artikel 24 VAG.[^183]
+<sup>3</sup> Versicherungsgruppen müssen auf Gruppenebene eine Aktuarsfunktion unterhalten mit gruppenweiter Verantwortung und Aufgaben sinngemäss nach Artikel 24 VAG.[^186]
 
 ###### Art. 196 Dokumentation
 
@@ -2711,9 +2733,9 @@ Gruppeninterne Vorgänge sind Geschäfte und Transaktionen, bei denen beaufsicht
 
 <sup>2</sup> Im Übrigen findet Artikel 97 sinngemäss Anwendung.
 
-###### Art. 197[^184]
+###### Art. 197[^187]
 
-### 2a. Abschnitt:[^185] Instrumente der Gruppenaufsicht
+### 2a. Abschnitt:[^188] Instrumente der Gruppenaufsicht
 
 ###### Art. 197a Erstellung des Auflösungsplans (Art. 67 VAG)
 
@@ -2743,11 +2765,11 @@ Die Versicherungsgruppe muss über ein Informationssystem verfügen, das für di
 
 ###### Art. 197e International tätige Versicherungsgruppen (Art. 67 VAG)
 
-Die FINMA bezeichnet diejenigen Versicherungsgruppen, welche als international tätig gelten, und macht dies öffentlich. Sie stützt sich hierfür auf die Kriterien gemäss den *Insurance Core Principles and Common Framework for the Supervision of Internationally Active Insurance Groups* vom November 2019[^186] der Internationalen Vereinigung der Versicherungsaufsichtsbehörden.
+Die FINMA bezeichnet diejenigen Versicherungsgruppen, welche als international tätig gelten, und macht dies öffentlich. Sie stützt sich hierfür auf die Kriterien gemäss den *Insurance Core Principles and Common Framework for the Supervision of Internationally Active Insurance Groups* vom November 2019[^189] der Internationalen Vereinigung der Versicherungsaufsichtsbehörden.
 
 ### 3. Abschnitt: Solvabilität
 
-###### Art. 198[^187] Ermittlung und Berichterstattung (Art. 69 VAG)
+###### Art. 198[^190] Ermittlung und Berichterstattung (Art. 69 VAG)
 
 <sup>1</sup> Versicherungsgruppen müssen sich bei der Ermittlung der Solvabilität und der entsprechenden Berichterstattung (Gruppen-SST) sinngemäss nach den Artikeln 21–53*b* zum SST richten.
 
@@ -2755,11 +2777,11 @@ Die FINMA bezeichnet diejenigen Versicherungsgruppen, welche als international t
 
 <sup>3</sup> Transaktionen, die unmittelbar zur Folge haben, dass die Solvabilität der Gruppe nicht mehr erfüllt ist, müssen der FINMA gemeldet werden.
 
-###### Art. 198a[^188] Konsolidierter Gruppen-SST (Art. 69 VAG)[^189]
+###### Art. 198a[^191] Konsolidierter Gruppen-SST (Art. 69 VAG)[^192]
 
-<sup>1</sup> Versicherungsgruppen müssen ihre Solvabilität durch einen konsolidierten Gruppen-SST ermitteln. Dabei werden das massgebende risikotragende Kapital und das Zielkapital auf Basis einer konsolidierten marktkonformen Bilanz (konsolidierte Bilanz) ermittelt.[^190]
+<sup>1</sup> Versicherungsgruppen müssen ihre Solvabilität durch einen konsolidierten Gruppen-SST ermitteln. Dabei werden das massgebende risikotragende Kapital und das Zielkapital auf Basis einer konsolidierten marktkonformen Bilanz (konsolidierte Bilanz) ermittelt.[^193]
 
-<sup>1bis</sup> Die Versicherungsgruppe erfüllt den konsolidierten Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG basierend auf der konsolidierten Bilanz ausreichend ist.[^191]
+<sup>1bis</sup> Die Versicherungsgruppe erfüllt den konsolidierten Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG basierend auf der konsolidierten Bilanz ausreichend ist.[^194]
 
 <sup>2</sup>
 
@@ -2768,7 +2790,7 @@ Die FINMA kann:
 - a. Bestimmungen erlassen, welche der Verfügbarkeit und Übertragbarkeit von Kapital innerhalb der Versicherungsgruppe Rechnung tragen;
 - b. Aufschläge zum Zielkapital oder Abschläge vom risikotragenden Kapital anordnen, falls die Fungibilität stark eingeschränkt ist und dies im Modell nicht genügend berücksichtigt wird.
 
-###### Art. 198b[^192] Granularer Gruppen-SST (Art. 69 VAG)[^193]
+###### Art. 198b[^195] Granularer Gruppen-SST (Art. 69 VAG)[^196]
 
 <sup>1</sup> Die Versicherungsgruppe kann ihre Solvabilität mit Genehmigung der FINMA durch einen granularen Gruppen-SST bestimmen.
 
@@ -2778,16 +2800,16 @@ Die FINMA kann:
 
 <sup>4</sup> Die FINMA kann einer Versicherungsgruppe Vereinfachungen beim granularen Gruppen-SST zugestehen. Dazu gehört namentlich die Zusammenfassung mehrerer juristischer Einheiten zu einer virtuellen Einheit (Cluster).
 
-<sup>5</sup> Die Versicherungsgruppe erfüllt den granularen Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG für jede juristische Einheit, die nicht Teil eines Clusters ist, und jeden Cluster ausreichend ist.[^194]
+<sup>5</sup> Die Versicherungsgruppe erfüllt den granularen Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG für jede juristische Einheit, die nicht Teil eines Clusters ist, und jeden Cluster ausreichend ist.[^197]
 
-###### Art. 198c[^195] Erfüllung (Art. 69 VAG)[^196]
+###### Art. 198c[^198] Erfüllung (Art. 69 VAG)[^199]
 
 Eine Versicherungsgruppe erfüllt die Solvenzanforderungen, wenn sie:
 
 - a. den konsolidierten Gruppen-SST erfüllt; oder
 - b. den von der FINMA genehmigten granularen Gruppen-SST erfüllt.
 
-###### Art. 198d[^197] Risikoabsorbierende Kapitalinstrumente (Art. 69 VAG)
+###### Art. 198d[^200] Risikoabsorbierende Kapitalinstrumente (Art. 69 VAG)
 
 <sup>1</sup>
 
@@ -2805,25 +2827,25 @@ Risikoabsorbierende Kapitalinstrumente können nach Genehmigung durch die FINMA 
 
 <sup>4</sup> Die FINMA kann die Kriterien für die Anrechnung oder Berücksichtigung von risikoabsorbierenden Kapitalinstrumenten regeln, namentlich zur Beurteilung der Qualität der Instrumente, zu deren rechtlicher Durchsetzbarkeit, zur Fungibilität des Kapitals sowie zum Ausfallrisiko des Leistungserbringers. Sie kann im Einzelfall zusätzliche Anforderungen stellen.
 
-###### Art. 199–202[^198]
+###### Art. 199–202[^201]
 
 ###### Art. 203 Externe Überprüfung
 
-<sup>1</sup> Die Versicherungsgruppe muss eine Prüfgesellschaft damit beauftragen, jährlich zu überprüfen, ob die Versicherungsgruppe die Pflichten nach dieser Verordnung einhält. Die Prüfgesellschaft verfasst darüber einen Bericht zuhanden der FINMA.[^199]
+<sup>1</sup> Die Versicherungsgruppe muss eine Prüfgesellschaft damit beauftragen, jährlich zu überprüfen, ob die Versicherungsgruppe die Pflichten nach dieser Verordnung einhält. Die Prüfgesellschaft verfasst darüber einen Bericht zuhanden der FINMA.[^202]
 
 <sup>2</sup> Die FINMA erteilt Weisungen für die Überprüfung. Sie kann die Überprüfung durch eine andere qualifizierte, unabhängige Drittperson zulassen.
 
-###### Art. 203a[^200] Bericht über die Finanzlage
+###### Art. 203a[^203] Bericht über die Finanzlage
 
 Für Versicherungsgruppen gilt Artikel 111*a* sinngemäss. Für die Beschreibung der Solvabilität kann der konsolidierte Gruppen-SST verwendet werden.
 
 ### 4. Abschnitt: …
 
-###### Art. 203b[^201]
+###### Art. 203b[^204]
 
 ## 2. Kapitel: Versicherungskonglomerate
 
-###### Art. 204[^202] Anwendbare Vorschriften
+###### Art. 204[^205] Anwendbare Vorschriften
 
 Die Artikel 191–203*a* betreffend die Versicherungsgruppen finden auf die Versicherungskonglomerate sinngemäss Anwendung.
 
@@ -2831,27 +2853,27 @@ Die Artikel 191–203*a* betreffend die Versicherungsgruppen finden auf die Vers
 
 <sup>1</sup> Massgebend für die Zuteilung der Unternehmen zum Versicherungsbeziehungsweise Finanzbereich ist die Haupttätigkeit des jeweiligen Unternehmens und der Bereich, für den das Unternehmen Dienstleistungen erbringt. Unternehmen, die nicht eindeutig zugeordnet werden können, werden dem Versicherungsbereich zugeordnet.
 
-<sup>2</sup> …[^203]
+<sup>2</sup> …[^206]
 
-###### Art. 206[^204]
+###### Art. 206[^207]
 
-###### Art. 206a[^205]
+###### Art. 206a[^208]
 
 # 9. Titel: …
 
-###### Art. 207 und 208[^206]
+###### Art. 207 und 208[^209]
 
-###### Art. 209–214[^207]
+###### Art. 209–214[^210]
 
 # 10. Titel: …
 
-###### Art. 215[^208]
+###### Art. 215[^211]
 
 # 11. Titel: Übergangs- und Schlussbestimmungen
 
 ###### Art. 216 Übergangsbestimmungen
 
-<sup>1</sup> und <sup>2</sup> …[^209]
+<sup>1 und <sup>2</sup></sup> …[^212]
 
 <sup>3</sup> Ein allfälliger Bestand an Bewertungsreserven nach Artikel 37 Absatz 2 Buchstabe c auf festverzinslichen Wertpapieren darf mit folgender Einschränkung während höchstens fünf Jahren nach Inkrafttreten weiterhin angerechnet werden: Anrechenbar während der Übergangsfrist ist der niedrigste Wert aus dem Bestand der Bewertungsreserven am letzten Bilanzstichtag vor Inkrafttreten und aus den Beständen aus den Folgebewertungen jeweils am Jahresende.
 
@@ -2859,29 +2881,25 @@ Die Artikel 191–203*a* betreffend die Versicherungsgruppen finden auf die Vers
 
 In Bezug auf das Zielkapital (Art. 41–46) und das risikotragende Kapital (Art. 47–50) gelten folgende Vorschriften:
 
-- [tab] a.–c. …[^210]
+- [tab] a.–c. …[^213]
 - d. Sie bauen das zur Bedeckung des Zielkapitals erforderliche risikotragende Kapital innert fünf Jahren nach Inkrafttreten auf.
-- [tab] e.–h. …[^211]
+- [tab] e.–h. …[^214]
 
-<sup>5</sup> …[^212]
+<sup>5</sup> …[^215]
 
 <sup>6</sup> Das Versicherungsunternehmen dokumentiert die Versicherungsnehmer und die Versicherungsnehmerinnen spätestens bei der ersten nach Inkrafttreten gebotenen Information nach Artikel 130 Buchstabe e durch einen Nachtrag zum Vertrag über die Einzelheiten der Überschussausschüttung nach Artikel 130. Der Nachtrag muss mit den Angaben im Geschäftsplan übereinstimmen.
 
-<sup>7–9</sup> …[^213]
+<sup>7–9</sup> …[^216]
 
-<sup>8</sup> Das Übertrittsrecht nach Artikel 156 muss den Versicherten der bei Inkrafttreten bereits geschlossenen Bestände spätestens zwei Jahre nach Inkrafttreten gewährt werden.
+<sup>10</sup> Die nicht zum Betrieb der Lebensversicherung ermächtigten Versicherungs- unternehmen, die im Zeitpunkt des Inkrafttretens über Versicherungen mit beschränk- ten Leistungen bei Unfall, Krankheit und Invalidität wie namentlich die Abonnenten- versicherung verfügen, in denen die Ausrichtung eines Sterbegeldes eingeschlossen ist, dürfen diese Sterbegeldvereinbarung nur noch bis zum Ablauf des Vertrages oder bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 1995[^217] über die Krankenversicherung vorbehalten.
 
-<sup>9</sup> Versicherungsunternehmen, die im Zeitpunkt des Inkrafttretens bereits über eine Bewilligung zum Geschäftsbetrieb verfügen, haben der FINMA innert zwei Jahren nach Inkrafttreten einen neuen Geschäftsplan zur Genehmigung einzureichen. Änderungen des bestehenden Geschäftsplans nach Artikel 5 VAG sind erst nach Einreichung des neuen Geschäftsplanes bekannt zu geben.
+<sup>11–15</sup> …[^218]
 
-<sup>10</sup> Die nicht zum Betrieb der Lebensversicherung ermächtigten Versicherungs- unternehmen, die im Zeitpunkt des Inkrafttretens über Versicherungen mit beschränk- ten Leistungen bei Unfall, Krankheit und Invalidität wie namentlich die Abonnenten- versicherung verfügen, in denen die Ausrichtung eines Sterbegeldes eingeschlossen ist, dürfen diese Sterbegeldvereinbarung nur noch bis zum Ablauf des Vertrages oder bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 1995[^214] über die Krankenversicherung vorbehalten.
+<sup>16</sup> Die Artikel 175 und 176 Absatz 2 sind ab Inkrafttreten der Änderung vom 18. Oktober 2006 auf alle neuen und alle laufenden Versicherungsverträge anwendbar.[^219]
 
-<sup>11–15</sup> …[^215]
+###### Art. 216a[^220]
 
-<sup>16</sup> Die Artikel 175 und 176 Absatz 2 sind ab Inkrafttreten der Änderung vom 18. Oktober 2006 auf alle neuen und alle laufenden Versicherungsverträge anwendbar.[^216]
-
-###### Art. 216a[^217]
-
-###### Art. 216b[^218] Übergangsbestimmungen zur Änderung vom 25. März 2015
+###### Art. 216b[^221] Übergangsbestimmungen zur Änderung vom 25. März 2015
 
 <sup>1</sup> Bestehende Doppelfunktionen im Sinne von Artikel 13 Absatz 1 sind innert drei Jahren ab Inkrafttreten dieser Änderung zu beseitigen. Unter bisherigem Recht bewilligte Ausnahmen im Sinne von Artikel 13 Absatz 3 behalten ihre Gültigkeit.
 
@@ -2889,7 +2907,7 @@ In Bezug auf das Zielkapital (Art. 41–46) und das risikotragende Kapital (Art.
 
 <sup>3</sup> Die FINMA bestimmt, wann der Bericht über die Finanzlage gemäss Artikel 111*a* erstmals zu veröffentlichen ist und die Mindestgliederung nach Artikel 111*b* erstmals anzuwenden ist.
 
-###### Art. 216c[^219] Übergangsbestimmung zur Änderung vom 2. Juni 2023
+###### Art. 216c[^222] Übergangsbestimmung zur Änderung vom 2. Juni 2023
 
 <sup>1</sup> Risikoabsorbierende Kapitalinstrumente, die von der FINMA gemäss bisherigem Recht zur Anrechnung an das risikotragende Kapital oder Berücksichtigung im Zielkapital genehmigt wurden und welche die neuen Voraussetzungen gemäss Artikel 37 in Tier 2 für die regulatorische Anrechenbarkeit nicht erfüllen, dürfen bis zur Rückzahlung, aber maximal bis 10 Jahre nach Inkrafttreten dieser Änderung als risikoabsorbierende Kapitalinstrumente in Tier 2 angerechnet werden. Die FINMA kann diese Frist in begründeten Fällen verlängern.
 
@@ -2913,21 +2931,25 @@ Versicherungsunternehmen können unter folgenden Voraussetzungen während drei J
 
 <sup>8</sup> Versicherungsunternehmen müssen produktspezifische Information in der nicht-qualifizierten Lebensversicherung (Art. 129*a*) und in der qualifizierten Lebensversicherung (Art. 129*b*) ab einem Jahr nach Inkrafttreten dieser Verordnung abgeben.
 
+###### Art. 216d[^223] Übergangsbestimmung zur Änderung vom 14. August 2024
+
+Für Anträge auf Abschluss einer Zusatzversicherung zur sozialen Krankenversicherung, die bis zum 31. Dezember 2024 beim Versicherungsunternehmen eintreffen, darf die Tätigkeit der Versicherungsvermittlerinnen und -vermittler, die über einen Einzelarbeitsvertrag nach Artikel 319 OR[^224] an das Versicherungsunternehmen gebunden sind, bis zum 31. Januar 2025 nach bisherigem Recht entschädigt werden.
+
 ###### Art. 217 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesratsbeschluss vom 22. November 1978[^220] über die Inkraftsetzung des Versicherungsaufsichtsgesetzes und die Weitergeltung von Bundesrecht;
-- 2. Verordnung vom 19. November 1997[^221] über den Einsatz von derivativen Finanzinstrumenten durch die Versicherungseinrichtungen;
-- 3. Verordnung vom 11. September 1931[^222] über die Beaufsichtigung von privaten Versicherungseinrichtungen;
-- 4. Verordnung vom 11. Februar 1976[^223] über die Abgrenzung der Versicherungsaufsichtspflicht;
-- 5. Verordnung vom 3. Dezember 1979[^224] über den Betrieb versicherungsfremder Geschäfte durch die privaten Versicherungseinrichtungen;
-- 6. Bundesratsbeschluss vom 22. November 1955[^225] über die Abonnenten- und die Käufer- und Kundenversicherung;
-- 7. Verordnung vom 18. November 1992[^226] über die Rechtsschutzversicherung;
-- 8. Verordnung vom 18. November 1992[^227] über die Elementarschadenversicherung;
-- 9. Verordnung vom 29. November 1993[^228] über die direkte Lebensversicherung;
-- 10. Verordnung vom 8. September 1993[^229] über die Direktversicherung mit Ausnahme der Lebensversicherung;
-- 11. Verordnung vom 18. November 1992[^230] über die Schwankungsrückstellung in der Kreditversicherung.
+- 1. Bundesratsbeschluss vom 22. November 1978[^225] über die Inkraftsetzung des Versicherungsaufsichtsgesetzes und die Weitergeltung von Bundesrecht;
+- 2. Verordnung vom 19. November 1997[^226] über den Einsatz von derivativen Finanzinstrumenten durch die Versicherungseinrichtungen;
+- 3. Verordnung vom 11. September 1931[^227] über die Beaufsichtigung von privaten Versicherungseinrichtungen;
+- 4. Verordnung vom 11. Februar 1976[^228] über die Abgrenzung der Versicherungsaufsichtspflicht;
+- 5. Verordnung vom 3. Dezember 1979[^229] über den Betrieb versicherungsfremder Geschäfte durch die privaten Versicherungseinrichtungen;
+- 6. Bundesratsbeschluss vom 22. November 1955[^230] über die Abonnenten- und die Käufer- und Kundenversicherung;
+- 7. Verordnung vom 18. November 1992[^231] über die Rechtsschutzversicherung;
+- 8. Verordnung vom 18. November 1992[^232] über die Elementarschadenversicherung;
+- 9. Verordnung vom 29. November 1993[^233] über die direkte Lebensversicherung;
+- 10. Verordnung vom 8. September 1993[^234] über die Direktversicherung mit Ausnahme der Lebensversicherung;
+- 11. Verordnung vom 18. November 1992[^235] über die Schwankungsrückstellung in der Kreditversicherung.
 
 ###### Art. 218 Inkrafttreten
 
@@ -2943,23 +2965,23 @@ Anhang 1
 
 - A1 Kollektivlebensversicherung im Rahmen der beruflichen Vorsorge
 - A2 Anteilgebundene Lebensversicherung
-- A2.1 Fondsanteilgebundene Kapitalversicherung mit Todesfall- oder <br> Invaliditätsschutz
-- A2.2 Fondsanteilgebundene Kapitalversicherung mit Todesfall- oder Invaliditätsschutz sowie Erlebensfallgarantie
-- A2.3 Fondsanteilgebundene Rentenversicherung
-- A2.4 An interne Anlagebestände oder andere Bezugswerte gebundene Lebensversicherung mit Todesfall- oder Invaliditätsschutz
-- A2.5 An interne Anlagebestände oder andere Bezugswerte gebundene Lebensversicherung mit Todesfall- oder Invaliditätsschutz sowie Erlebensfallgarantie
-- A2.6 An interne Anlagebestände oder andere Bezugswerte gebundene Rentenversicherung
+  - A2.1 Fondsanteilgebundene Kapitalversicherung mit Todesfall- oder <br> Invaliditätsschutz
+  - A2.2 Fondsanteilgebundene Kapitalversicherung mit Todesfall- oder Invaliditätsschutz sowie Erlebensfallgarantie
+  - A2.3 Fondsanteilgebundene Rentenversicherung
+  - A2.4 An interne Anlagebestände oder andere Bezugswerte gebundene Lebensversicherung mit Todesfall- oder Invaliditätsschutz
+  - A2.5 An interne Anlagebestände oder andere Bezugswerte gebundene Lebensversicherung mit Todesfall- oder Invaliditätsschutz sowie Erlebensfallgarantie
+  - A2.6 An interne Anlagebestände oder andere Bezugswerte gebundene Rentenversicherung
 - A3 Sonstige Lebensversicherung
-- A3.1 Einzelkapitalversicherung auf den Todes- und Erlebensfall
-- A3.2 Einzelrentenversicherung
-- A3.3 Sonstige Einzellebensversicherung
-- A3.4 Kollektivlebensversicherung ausserhalb der beruflichen Vorsorge
+  - A3.1 Einzelkapitalversicherung auf den Todes- und Erlebensfall
+  - A3.2 Einzelrentenversicherung
+  - A3.3 Sonstige Einzellebensversicherung
+  - A3.4 Kollektivlebensversicherung ausserhalb der beruflichen Vorsorge
 - A4 Unfallversicherung
 - A5 Krankenversicherung
 - A6 Kapitalisationsgeschäfte
-- A6.1 Fondsanteilgebundene Kapitalisationsgeschäfte
-- A6.2 An interne Anlagebestände gebundene Kapitalisationsgeschäfte
-- A6.3 Sonstige Kapitalisationsgeschäfte
+  - A6.1 Fondsanteilgebundene Kapitalisationsgeschäfte
+  - A6.2 An interne Anlagebestände gebundene Kapitalisationsgeschäfte
+  - A6.3 Sonstige Kapitalisationsgeschäfte
 - A7 Tontinengeschäfte
 
 ## B. Schadenversicherung
@@ -3146,6 +3168,68 @@ Anhang 6
 - 3.10 Nachweis der erforderlichen Ausbildung und Erklärung, die erforderliche Weiterbildung zu leisten;
 - 3.11 Angaben und Bestätigung vom Arbeitgeber, mit dem das Anstellungsverhältnis besteht.
 
+Anhang 7
+
+(Art. 190*e*)
+
+# Allgemeinverbindliche Regelungen der Branchenvereinbarung
+
+Folgende Bestimmungen der Vereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^236] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind allgemeinverbindlich:
+
+## 1. Verbot der Telefonwerbung bei Personen, die nie bei einem Versicherungsunternehmen versichert waren oder seit längerer Zeit nicht mehr versichert sind (Art. 31a Abs. 1 Bst. c VAG)
+
+Ziff. 6 Punkt 4:
+
+- [Die Versicherungsunternehmen verpflichten sich,] «auf telefonische Kaltakquise durch eigene Mitarbeitende oder externe Partner zu verzichten. Dabei werden unter Kaltakquise Erstansprachen potentieller Kunden verstanden, zu denen keine Geschäftsbeziehung besteht bzw. die länger als 36 Monate keine Kunden mehr sind, die vom Opting-out Gebrauch gemacht haben oder bei denen der Kontakt nicht auf eine Empfehlung einer dem potentiellen Kunden bekannten Drittperson entstanden ist.»
+
+## 2. Entschädigung der Tätigkeit der Versicherungsvermittlerinnen und ‑vermittler (Art. 31a Abs. 1 Bst. e VAG)
+
+Ziff. 5.4:
+
+- *«*5.4 *Entschädigung*
+  - 5.4.1 Die Entschädigung im Sinne der Branchenvereinbarung ist definiert als alle abschlussbezogenen geldwerten Leistungen an Vermittler für Versicherungsvermittlung.
+  - 5.4.2
+    Als abschlussbezogene geldwerte Leistungen gelten insbesondere:
+    - 5.4.2.1 Nettoprovisionen (inkl. Provisionsstorni);
+    - 5.4.2.2 Courtagen, Kommissionen, Rabatte oder sonstige vermögenswerte Vorteile, die sich auf den Abschluss beziehen, auch wenn sie zeitlich verzögert ausbezahlt werden und/oder periodisch entrichtet werden;
+    - 5.4.2.3 Kosten für eingekaufte Leads (Kontaktadressen, Termine); ausgenommen davon sind von Versicherungsunternehmen (inkl. deren Tochtergesellschaften) selbst generierte Leads zur Verwendung im eigenen Vertrieb (gebundene Versicherungsvermittler);
+    - 5.4.2.4 Fixlohnkosten (abschlussrelevanter Anteil inkl. Sozialversicherungsbeiträge und Steuern);
+    - 5.4.2.5 Abschlusserfolgsabhängige Kosten wie Boni sowie jegliche Form von Entschädigungen aus Zusatzvereinbarungen.
+  - 5.4.3 Variable Entschädigungen sind abschlussbezogene geldwerte Leistungen gemäss Ziff. 5.4.2 ohne Fixlohnkosten (5.4.2.4).
+  - 5.4.4 Abschlussbezogene geldwerte Leistungen an Vermittler im Zusammenhang mit deren Betreuung (z. B. Einladung zu Events, Mittagessen und Weihnachtsgeschenke in sozial üblichem Rahmen) sind im Rahmen der Compliance-Regelung eines jeden Versicherers erlaubt und intern zu regeln. Diese sind nicht Bestandteil der Entschädigung.»
+
+Ziff. 8.2 erster Absatz:
+
+- «8.2 *Beratungsprotokolle*
+- Die Versicherer verpflichten sich, von den Vermittlern eingereichte Versicherungsanträge nur dann zu entschädigen, wenn diese von einem Beratungsprotokoll begleitet sind, welches den definierten Mindeststandards entspricht.»
+
+Ziff. 9.1.2:
+
+- «VVG
+- Für die maximale Entschädigung von Produkten im Krankenzusatzversicherungsbereich (VVG) gilt eine Obergrenze von 16 Nettomonatsprämien (fakturierte Prämie) pro Abschluss.»
+
+Ziff. 9.2:
+
+- «9.2 *Rückforderung der Entschädigung (Storno)*
+-
+  Für die Rückforderung der Entschädigung betreffend sämtliche Produkte gelten folgende Bedingungen unabhängig vom Start der Versicherung (per 1.1. oder unterjährig):
+  - a) Bei einer Vertragsdauer zwischen null bis und mit 365 Tagen muss die Entschädigung vom Vermittler zu 100 % zurückerstattet werden.
+  - b) Bei einer Vertragsdauer zwischen 366 und 730 Tagen bezahlt der Vermittler mindestens 50 % der erhaltenen Entschädigung zurück.
+  - c) Ab dem 731. Tag entscheidet jeder Versicherer über die Höhe individuell.
+- Schaltjahre sind entsprechend zu berücksichtigen. Bei Todesfall einer versicherten Person innerhalb der Fristen mit Rückerstattung kann der Versicherer auf die Rückforderung ganz oder teilweise verzichten.»
+
+## 3. Erstellung und Unterzeichnung von Beratungsprotokollen (Art. 31a Abs. 1 Bst. f VAG)
+
+Ziff. 8.2 zweiter Absatz:
+
+-
+  Das Beratungsprotokoll umfasst mindestens:
+  - – Datum der Beratung;
+  - – Namen des oder der Kunden und Beratungsperson(en);
+  - – Bestätigung, dass der Beratungstermin, der zum Antrag geführt hat, nicht aufgrund einer telefonischen Kaltakquise zustande gekommen ist;
+  - – Bestätigung der Informationen gemäss Art. 45 VAG;
+  - – Zustimmung des Kunden oder der Kundin sowie der Beratungsperson/en bzw. des verantwortlichen digitalen Betreibers entweder mittels Originalunterschrift oder durch Bestätigung in digitaler Form.»
+
 [^1]: SR 961.01
 [^2]: SR 172.220.1
 [^3]: SR 0.961.1
@@ -3164,215 +3248,221 @@ Anhang 6
 [^16]: SR 220
 [^17]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^18]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^19]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^20]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^19]: Eingefügt durch Ziff. I 2 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^20]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
 [^21]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^22]: Ausdruck gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^23]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^24]: Eingefügt durch Anhang Ziff. 6 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^25]: SR 832.12
-[^26]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^22]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^23]: Ausdruck gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^24]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^25]: Eingefügt durch Anhang Ziff. 6 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^26]: SR 832.12
 [^27]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^28]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4425).
-[^29]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^28]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^29]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4425).
 [^30]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^31]: Fassung gemäss Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3989).
-[^32]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^31]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^32]: Fassung gemäss Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3989).
 [^33]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^34]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^35]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^36]: Fassung gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-[^37]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^34]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^35]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^36]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^37]: Fassung gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 [^38]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^39]: Bereinigt gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^40]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^41]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^42]: SR 952.03
-[^43]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^44]: SR 956.1
-[^45]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^46]: SR 956.1
-[^47]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^48]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^39]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^40]: Bereinigt gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^41]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^42]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^43]: SR 952.03
+[^44]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^45]: SR 956.1
+[^46]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^47]: SR 956.1
+[^48]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^49]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^50]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^51]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^52]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^53]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mitWirkung seit 1. Juli 2015 (AS 2015 1147).
-[^54]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^55]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^51]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^52]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^53]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^54]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mitWirkung seit 1. Juli 2015 (AS 2015 1147).
+[^55]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^56]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^57]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^58]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^59]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^60]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^61]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^57]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^58]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^59]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^60]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^61]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
 [^62]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^63]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^64]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^65]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^63]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^64]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^65]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^66]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^67]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^68]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^69]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^70]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^71]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^72]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4425).
-[^73]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^74]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^75]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^68]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^69]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^70]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^71]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^72]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^73]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4425).
+[^74]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^75]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
 [^76]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^77]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^78]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^79]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^80]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^81]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^79]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^80]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^81]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^82]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^83]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^84]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^85]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^86]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^87]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^88]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^89]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^83]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^84]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
+[^85]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^86]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^87]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^88]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^89]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
 [^90]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^91]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^92]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^93]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^94]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^91]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^92]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
+[^93]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^94]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^95]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^96]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^97]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^98]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^99]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^96]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^97]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^98]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^99]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
 [^100]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^101]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^102]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^103]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^104]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^105]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^106]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^104]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^105]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
+[^106]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^107]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^108]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^108]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^109]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^110]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^111]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^112]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^113]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^114]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^115]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^116]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^117]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^113]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^114]: Eingefügt durch Ziff. I der V vom 25. März 2015 (AS 2015 1147). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^115]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^116]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^117]: Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
 [^118]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^119]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^120]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^121]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^122]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^123]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^124]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^125]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^126]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^120]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^121]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^122]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^123]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^124]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^125]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^126]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^127]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^128]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^128]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^129]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^130]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^131]: SR 220
-[^132]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^133]: SR 221.229.1
-[^134]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^135]: SR 950.1
-[^136]: SR 220
-[^137]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^138]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^139]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^130]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^131]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^132]: SR 220
+[^133]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^134]: SR 221.229.1
+[^135]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^136]: SR 950.1
+[^137]: SR 220
+[^138]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^139]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^140]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^141]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^142]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^142]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^143]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^144]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^145]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^145]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^146]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^147]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^148]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^149]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^150]: SR 951.31
-[^151]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^152]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^149]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^150]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^151]: SR 951.31
+[^152]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^153]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^154]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^155]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^154]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^155]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^156]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^157]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^158]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
-[^159]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^158]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^159]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
 [^160]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^161]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^162]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^163]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^163]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^164]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^165]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^166]: SR 831.40
-[^167]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^168]: SR 831.40
-[^169]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^170]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^171]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^172]: Eingefügt durch Anhang Ziff. 6 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^173]: SR 832.12
-[^174]: SR 732.1
-[^175]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
+[^166]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^167]: SR 831.40
+[^168]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^169]: SR 831.40
+[^170]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^171]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^172]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^173]: Eingefügt durch Anhang Ziff. 6 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^174]: SR 832.12
+[^175]: SR 732.1
 [^176]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
-[^177]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^178]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^179]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^180]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^181]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^182]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^183]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^184]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^185]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^186]: Abrufbar unter www.iaisweb.org.
-[^187]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^188]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^189]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^177]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
+[^178]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^179]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^180]: Eingefügt durch Ziff. I 2 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^181]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
+[^182]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^183]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^184]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^185]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^186]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^187]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^188]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^189]: Abrufbar unter: www.iaisweb.org.
 [^190]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^191]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^192]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^191]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^192]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^193]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^194]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^195]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^196]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^197]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^198]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^198]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^199]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^200]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^201]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^202]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^203]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^204]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^205]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^206]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^207]: Aufgehoben durch Art. 38 Abs. 2 der FINMA-Gebühren- und Abgabenverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5343).
-[^208]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^200]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^201]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^202]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^203]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^204]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
+[^205]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^206]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^207]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^208]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
 [^209]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^210]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^210]: Aufgehoben durch Art. 38 Abs. 2 der FINMA-Gebühren- und Abgabenverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5343).
 [^211]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 [^212]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 [^213]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^214]: SR 832.102
+[^214]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 [^215]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^216]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
-[^217]: Eingefügt durch Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007 (AS 2007 3989). Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^218]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^219]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^220]: [AS 1978 1856; 1985 885 Art. 4; 1986 689 Art. 6; 1988 116 Ziff. II Abs. 1 Bst. c]
-[^221]: [AS 1998 84]
-[^222]: [BS 10 311; AS 1979 1588; 1986 2529; 1988 116; 1990 787; 1992 2415; 1993 2614, 3219; 1995 3867 Anhang Ziff. 7; 1996 2243 Ziff. I 38; 1998 84 Anhang Ziff. 1; 1999 3671]
-[^223]: [AS 1976 239]
-[^224]: [AS 1980 53]
-[^225]: [AS 1955 1014]
-[^226]: [AS 1992 2355]
-[^227]: [AS 1992 2359; 1995 1063; 2000 24]
-[^228]: [AS 1993 3230; 1996 2243 Ziff. I 39; 1998 84 Anhang Ziff. 2; 2003 4991; 2004 1615; 2005 2387]
-[^229]: [AS 1993 2620; 1995 5690; 1998 84 Anhang Ziff. 3; 2001 1286 Ziff. II; 2003 4999; 2005 2389]
-[^230]: [AS 1992 2380]
+[^216]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^217]: SR 832.102
+[^218]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^219]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
+[^220]: Eingefügt durch Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007 (AS 2007 3989). Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^221]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^222]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^223]: Eingefügt durch Ziff. I 2 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^224]: SR 220
+[^225]: [AS 1978 1856; 1985 885 Art. 4; 1986 689 Art. 6; 1988 116 Ziff. II Abs. 1 Bst. c]
+[^226]: [AS 1998 84]
+[^227]: [BS 10 311; AS 1979 1588; 1986 2529; 1988 116; 1990 787; 1992 2415; 1993 2614, 3219; 1995 3867 Anhang Ziff. 7; 1996 2243 Ziff. I 38; 1998 84 Anhang Ziff. 1; 1999 3671]
+[^228]: [AS 1976 239]
+[^229]: [AS 1980 53]
+[^230]: [AS 1955 1014]
+[^231]: [AS 1992 2355]
+[^232]: [AS 1992 2359; 1995 1063; 2000 24]
+[^233]: [AS 1993 3230; 1996 2243 Ziff. I 39; 1998 84 Anhang Ziff. 2; 2003 4991; 2004 1615; 2005 2387]
+[^234]: [AS 1993 2620; 1995 5690; 1998 84 Anhang Ziff. 3; 2001 1286 Ziff. II; 2003 4999; 2005 2389]
+[^235]: [AS 1992 2380]
+[^236]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
