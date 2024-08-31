@@ -4,8 +4,8 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Ordonnance du 8 mai 1995 concernant l'admission à l'Ecole polytechnique fédérale de Lausanne"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-449-20231101-fr-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-1999-449-20240901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant l’admission <br>à l’École polytechnique fédérale de Lausanne
 
-du 8 mai 1995 (État le 1<sup>er</sup> novembre 2023)
+du 8 mai 1995 (État le 1<sup>er</sup> septembre 2024)
 
 La Direction de l’École polytechnique fédérale de Lausanne (EPFL),
 
@@ -106,22 +106,22 @@ Quiconque ne remplit pas les conditions des art. 1 à 5 ne peut être admis au p
 | 3. physique | 6 |
 | 4. informatique et calcul scientifique (ICS) | 4 |
 | 5. chimie | 3 |
-| b. groupe 2: |  |
-| 6. biologie | 1 |
-| 7. français | 1 |
-| 8. allemand, italien, anglais ou espagnol (au choix) | 1 |
-| 9. histoire | 1 |
-| 10. géographie | 1 [^25] |
+| b.[^25] groupe 2: |  |
+| 6. biologie | 3 |
+| 7. français | 3 |
+| 8. allemand, italien, anglais ou espagnol (au choix) | 3 |
+| 9. histoire | 3 |
+| 10. géographie | 3 .[^26] |
 
-<sup>2</sup> Si le candidat prouve qu’il a, dans certaines branches du groupe 2, des connaissances correspondant au niveau d’une maturité fédérale, le délégué à la formation[^26] peut le dispenser des examens correspondants.[^27]
+<sup>2</sup> Si le candidat prouve qu’il a, dans certaines branches du groupe 2, des connaissances correspondant au niveau d’une maturité fédérale, le délégué à la formation[^27] peut le dispenser des examens correspondants.[^28]
 
-<sup>3</sup> La matière des examens doit remplir les objectifs des disciplines conformément à l’art. 9 de l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité[^28].[^29]
+<sup>3</sup> La matière des examens doit remplir les objectifs des disciplines conformément à l’art. 9 de l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité[^29].[^30]
 
-<sup>4</sup> …[^30]
+<sup>4</sup> …[^31]
 
-## Section 4 Admission à la formation menant au bachelor après des semestres effectués dans une haute école et admission à la formation menant au master [^31]
+## Section 4 Admission à la formation menant au bachelor après des semestres effectués dans une haute école et admission à la formation menant au master [^32]
 
-###### Art. 9[^32] Changement au sein des EPF
+###### Art. 9[^33] Changement au sein des EPF
 
 <sup>1</sup> Les personnes qui remplissent les conditions pour passer à un semestre supérieur à l’EPFZ peuvent passer au semestre supérieur correspondant à l’EPFL. Cette dernière peut toutefois exiger qu’elles acquièrent des matières manquantes.
 
@@ -129,7 +129,7 @@ Quiconque ne remplit pas les conditions des art. 1 à 5 ne peut être admis au p
 
 <sup>3</sup> Un candidat ne peut être admis dans un nouveau domaine d’études que si, par le passé, il n’a été immatriculé qu’à un seul domaine d’études universitaires. Les domaines d’études délaissés directement après une étape réussie ne sont pas pris en compte.
 
-###### Art. 10[^33] Admission d’étudiants venant d’autres hautes écoles
+###### Art. 10[^34] Admission d’étudiants venant d’autres hautes écoles
 
 <sup>1</sup>
 
@@ -142,37 +142,37 @@ Les étudiants d’une autre haute école qui désirent entamer des études ou p
 
 <sup>2</sup> L’école peut exiger que les étudiants passent un examen d’équivalence ou qu’ils acquièrent des crédits supplémentaires dans le délai imparti.
 
-###### Art. 11[^34] Admission dans la formation menant au master
+###### Art. 11[^35] Admission dans la formation menant au master
 
 <sup>1</sup> Tout titulaire d’un bachelor délivré par une EPF est admis dans la formation menant au master correspondant de l’EPFL.
 
-<sup>1bis</sup> Tout titulaire d’un bachelor d’une haute école universitaire suisse est admis dans la formation menant au master correspondant de l’EPFL, moyennant, le cas échéant, l’acquisition de crédits supplémentaires conformément à l’al. 4.[^35]
+<sup>1bis</sup> Tout titulaire d’un bachelor d’une haute école universitaire suisse est admis dans la formation menant au master correspondant de l’EPFL, moyennant, le cas échéant, l’acquisition de crédits supplémentaires conformément à l’al. 4.[^36]
 
-<sup>2</sup> Ils peuvent être admis dans la formation menant à un autre master, sur décision de l’EPFL.[^36]
+<sup>2</sup> Ils peuvent être admis dans la formation menant à un autre master, sur décision de l’EPFL.[^37]
 
 <sup>3</sup> Tout titulaire d’un bachelor de 180 crédits ECTS (European Credit Transfer and Accumulation System) ou toute personne justifiant d’un niveau d’études équivalent acquis dans une autre haute école suisse ou étrangère peut être admis dans la formation menant au master, sur décision de l’école.
 
-<sup>4</sup> L’EPFL peut exiger des candidats provenant d’une autre haute école qu’ils passent un examen d’équivalence ou qu’ils acquièrent des crédits supplémentaires avant le début ou, au plus tard, à la fin de la première année de la formation menant au master. Elle peut en outre exiger que leur bachelor satisfasse à des exigences minimales concernant la qualité des plans d’études ou des contenus des cours ou concernant la note minimale et, le cas échéant, qu’ils effectuent un stage.[^37]
+<sup>4</sup> L’EPFL peut exiger des candidats provenant d’une autre haute école qu’ils passent un examen d’équivalence ou qu’ils acquièrent des crédits supplémentaires avant le début ou, au plus tard, à la fin de la première année de la formation menant au master. Elle peut en outre exiger que leur bachelor satisfasse à des exigences minimales concernant la qualité des plans d’études ou des contenus des cours ou concernant la note minimale et, le cas échéant, qu’ils effectuent un stage.[^38]
 
-<sup>5</sup> …[^38]
+<sup>5</sup> …[^39]
 
-###### Art. 12[^39]
+###### Art. 12[^40]
 
-## Section 5 Admission d’auditeurs, admissions à la formation continue, à la formation approfondie et au doctorat[^40]
+## Section 5 Admission d’auditeurs, admissions à la formation continue, à la formation approfondie et au doctorat[^41]
 
 ###### Art. 13 Admission d’auditeurs
 
-<sup>1</sup> Le délégué à la formation peut admettre comme auditeurs des personnes qui désirent suivre des enseignements sans viser l’obtention d’un titre académique.[^41]
+<sup>1</sup> Le délégué à la formation peut admettre comme auditeurs des personnes qui désirent suivre des enseignements sans viser l’obtention d’un titre académique.[^42]
 
-<sup>2</sup> Le délégué à la formation peut exclure les auditeurs de certains enseignements ou ne les admettre que dans la mesure où ils prouvent qu’ils ont des connaissances suffisantes et où les locaux et l’équipement à disposition ainsi que les conditions d’encadrement le permettent. Il doit indiquer les limitations d’admission dans les publications officielles.[^42]
+<sup>2</sup> Le délégué à la formation peut exclure les auditeurs de certains enseignements ou ne les admettre que dans la mesure où ils prouvent qu’ils ont des connaissances suffisantes et où les locaux et l’équipement à disposition ainsi que les conditions d’encadrement le permettent. Il doit indiquer les limitations d’admission dans les publications officielles.[^43]
 
 <sup>3</sup> S’il n’y a pas de limitation d’admission, les auditeurs sont considérés comme admis lorsqu’ils ont payé la taxe d’auditeur.
 
-###### Art. 14[^43]
+###### Art. 14[^44]
 
-L’ordonnance du 27 juin 2005 sur la formation continue à l’EPFL[^44] et l’ordonnance du 26 janvier 1998 sur le doctorat de l’EPFL[^45] fixent les conditions d’admission à la formation continue, à la formation approfondie et au doctorat.
+L’ordonnance du 27 juin 2005 sur la formation continue à l’EPFL[^45] et l’ordonnance du 26 janvier 1998 sur le doctorat de l’EPFL[^46] fixent les conditions d’admission à la formation continue, à la formation approfondie et au doctorat.
 
-## Section 6[^46] Cours préparatoire CMS
+## Section 6[^47] Cours préparatoire CMS
 
 ###### Art. 14a
 
@@ -184,48 +184,48 @@ L’ordonnance du 27 juin 2005 sur la formation continue à l’EPFL[^44] et l�
 
 ## Section 1 Dispositions générales
 
-###### Art. 15[^47] Période d’admission
+###### Art. 15[^48] Période d’admission
 
 Les études menant au bachelor ou au master ne peuvent être commencées qu’au début d’un semestre. L’admission dans le premier semestre n’est possible qu’en automne.
 
-###### Art. 16[^48] Décision d’admission
+###### Art. 16[^49] Décision d’admission
 
 <sup>1</sup>
 
-Le délégué à la formation prend les décisions relevant des art. 1 à 14*a* sur la base des documents présentés, en particulier en ce qui concerne:[^49]
+Le délégué à la formation prend les décisions relevant des art. 1 à 14*a* sur la base des documents présentés, en particulier en ce qui concerne:[^50]
 
 - a. l’admission de candidats comme étudiants au premier semestre, y compris l’obligation de passer des examens d’admission et la détermination des branches d’examen;
 - b. l’admission d’auditeurs à des enseignements dont l’entrée n’est pas libre;
-- c.[^50] l’admission au cours préparatoire CMS.
+- c.[^51] l’admission au cours préparatoire CMS.
 
 <sup>2</sup>
 
-Le vice-président pour l’éducation prend les décisions relevant des art. 1 à 14*a* sur la base des documents présentés, en particulier en ce qui concerne:[^51]
+Le vice-président pour l’éducation prend les décisions relevant des art. 1 à 14*a* sur la base des documents présentés, en particulier en ce qui concerne:[^52]
 
 - a. l’admission d’étudiants à des semestres supérieurs, y compris l’obligation de passer des examens d’admission et la détermination des branches d’examen;
 - b. le passage d’une section à une autre, y compris la prise en compte des études et examens antérieurs.
 
-<sup>3</sup> En ce qui concerne l’admission au CMS de candidats porteurs d’un certificat qui leur permet d’être admis sans examen à la formation menant au bachelor et de candidats étrangers non-résidents porteurs d’un certificat de maturité étranger, le délégué à la formation prend en outre ses décisions en fonction de la capacité d’accueil, déterminée notamment par le personnel enseignant et les places d’étude à disposition.[^52]
+<sup>3</sup> En ce qui concerne l’admission au CMS de candidats porteurs d’un certificat qui leur permet d’être admis sans examen à la formation menant au bachelor et de candidats étrangers non-résidents porteurs d’un certificat de maturité étranger, le délégué à la formation prend en outre ses décisions en fonction de la capacité d’accueil, déterminée notamment par le personnel enseignant et les places d’étude à disposition.[^53]
 
 ## Section 2 Dispositions relatives aux examens d’admission
 
 ###### Art. 17 Moment de l’examen d’admission réduit
 
-<sup>1</sup> Le délégué à la formation peut exiger que le candidat passe l’examen d’admission réduit avant le début des études, après avoir suivi un cours préparatoire organisé par l’EPFL ou au plus tard à la fin de la première année d’études.[^53]
+<sup>1</sup> Le délégué à la formation peut exiger que le candidat passe l’examen d’admission réduit avant le début des études, après avoir suivi un cours préparatoire organisé par l’EPFL ou au plus tard à la fin de la première année d’études.[^54]
 
 <sup>2</sup> Les candidats qui doivent passer l’examen au cours de la première année d’études ont, avant cet examen, les mêmes droits et obligations que les étudiants.
 
 ###### Art. 18 Inscription et retrait d’inscription
 
-<sup>1</sup> Le délégué à la formation fixe les dates et les délais d’inscription. Il organise les examens d’admission en collaboration avec le directeur du cours de mathématiques spéciales et la Commission d’admission. Les examens d’admission ont lieu une fois par an.[^54] [^55]
+<sup>1</sup> Le délégué à la formation fixe les dates et les délais d’inscription. Il organise les examens d’admission en collaboration avec le directeur du cours de mathématiques spéciales et la Commission d’admission. Les examens d’admission ont lieu une fois par an.[^55] [^56]
 
-<sup>2</sup> L’inscription peut être retirée dans des délais fixés par le délégué à la formation. Les taxes d’examen acquittées sont dans ce cas remboursées.[^56]
+<sup>2</sup> L’inscription peut être retirée dans des délais fixés par le délégué à la formation. Les taxes d’examen acquittées sont dans ce cas remboursées.[^57]
 
 <sup>3</sup> Un retrait d’inscription tardif ne donne pas droit au remboursement de la taxe d’examen; le retrait d’inscription tardif équivaut à un échec lorsque le candidat ne peut prouver qu’il a été empêché de respecter les délais pour cause de maladie attestée par un certificat médical ou de motifs impérieux.
 
-###### Art. 19[^57] Modalités des examens
+###### Art. 19[^58] Modalités des examens
 
-<sup>1</sup> Le vice-président pour l’éducation[^58] fixe le mode d’interrogation (orale ou écrite) en vue du bon déroulement de l’examen d’admission et en prenant en compte la matière à examiner. La décision est publiée de manière appropriée sur le site Internet de l’EPFL, six mois avant l’examen au plus tard.
+<sup>1</sup> Le vice-président pour l’éducation[^59] fixe le mode d’interrogation (orale ou écrite) en vue du bon déroulement de l’examen d’admission et en prenant en compte la matière à examiner. La décision est publiée de manière appropriée sur le site Internet de l’EPFL, six mois avant l’examen au plus tard.
 
 <sup>2</sup> Le délégué à la formation désigne l’examinateur et, pour l’interrogation orale, l’observateur.
 
@@ -233,7 +233,7 @@ Le vice-président pour l’éducation prend les décisions relevant des art. 1 
 
 <sup>1</sup> Les instruments de travail autorisés pour les différentes branches de l’examen tels que textes, tableaux, machines à calculer, etc., sont indiqués par écrit aux candidats.
 
-<sup>2</sup> Le candidat qui utilise des instruments de travail non autorisés peut être exclu de l’examen par le délégué à la formation; en pareil cas, il est considéré comme ayant échoué à l’examen.[^59]
+<sup>2</sup> Le candidat qui utilise des instruments de travail non autorisés peut être exclu de l’examen par le délégué à la formation; en pareil cas, il est considéré comme ayant échoué à l’examen.[^60]
 
 ###### Art. 21 Absence, abandon et interruption de l’examen
 
@@ -241,11 +241,11 @@ En cas d’absence ou d’abandon sans excuse valable, le candidat est considér
 
 ###### Art. 22 Réussite de l’examen, acquisition de certains résultats en cas de répétition
 
-<sup>1</sup> Les travaux sont notés de 1 à 6, la moyenne requise étant de 4. Les notes sont arrêtées au quart de point. Le zéro est réservé au cas où l’étudiant ne se présenterait pas, sans motif valable, à l’épreuve à laquelle il est inscrit, de même qu’au cas où il se présenterait à l’épreuve, mais rendrait feuille blanche.[^60]
+<sup>1</sup> Les travaux sont notés de 1 à 6, la moyenne requise étant de 4. Les notes sont arrêtées au quart de point. Le zéro est réservé au cas où l’étudiant ne se présenterait pas, sans motif valable, à l’épreuve à laquelle il est inscrit, de même qu’au cas où il se présenterait à l’épreuve, mais rendrait feuille blanche.[^61]
 
-<sup>2</sup> L’examen d’admission est réussi lorsque les notes de l’ensemble des branches énumérées à l’art. 8, al. 1, let. a et b, d’une part, et les notes de l’ensemble des branches du groupe 1 énumérées à l’art. 8, al. 1, let. a, d’autre part, atteignent une moyenne pondérée de 4,0.[^61]
+<sup>2</sup> L’examen d’admission est réussi lorsque les notes de l’ensemble des branches énumérées à l’art. 8, al. 1, let. a et b, d’une part, et les notes de l’ensemble des branches du groupe 1 énumérées à l’art. 8, al. 1, let. a, d’autre part, atteignent une moyenne pondérée de 4,0.[^62]
 
-<sup>3</sup> Le groupe de branches 2 mentionné à l’art. 8, al. 1, ne peut être présenté que si l’ensemble des notes obtenues dans le groupe de branches 1 atteint la moyenne exigée. Le résultat demeure acquis lors d’une nouvelle tentative.[^62]
+<sup>3</sup> Le groupe de branches 2 mentionné à l’art. 8, al. 1, ne peut être présenté que si l’ensemble des notes obtenues dans le groupe de branches 1 atteint la moyenne exigée. Le résultat demeure acquis lors d’une nouvelle tentative.[^63]
 
 ###### Art. 23 Répétition de l’examen
 
@@ -257,11 +257,11 @@ En cas d’absence ou d’abandon sans excuse valable, le candidat est considér
 
 <sup>1</sup> Le résultat de l’examen d’admission de chaque candidat est déterminé par la commission d’admission en accord avec les experts.
 
-<sup>2</sup> Sur la base du rapport de la Commission d’admission, le délégué à la formation communique par décision aux candidats s’ils ont réussi ou non.[^63]
+<sup>2</sup> Sur la base du rapport de la Commission d’admission, le délégué à la formation communique par décision aux candidats s’ils ont réussi ou non.[^64]
 
-###### Art. 25[^64]
+###### Art. 25[^65]
 
-###### Art. 26[^65] Commission d’admission
+###### Art. 26[^66] Commission d’admission
 
 <sup>1</sup> Le vice-président pour l’éducation détermine la composition et les tâches de la commission chargée de l’admission dans les formations menant au bachelor et au master.
 
@@ -271,21 +271,21 @@ En cas d’absence ou d’abandon sans excuse valable, le candidat est considér
 
 ###### Art. 27 Taxe d’examen
 
-<sup>1</sup> Toute personne qui s’inscrit à un examen d’admission doit acquitter une taxe d’examen conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^66].
+<sup>1</sup> Toute personne qui s’inscrit à un examen d’admission doit acquitter une taxe d’examen conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^67].
 
 <sup>2</sup> Les taxes pour les examens d’admission à un semestre supérieur sont fixées en application de l’art. 2, al. 1, let c de l’ordonnance sur les taxes du domaine des EPF.
 
 <sup>3</sup> Le candidat qui se représente à un examen paie de nouveau la taxe correspondante.
 
-<sup>4</sup> Le délégué à la formation peut, sur demande motivée, dispenser les candidats nécessiteux et les candidats boursiers de cette taxe.[^67]
+<sup>4</sup> Le délégué à la formation peut, sur demande motivée, dispenser les candidats nécessiteux et les candidats boursiers de cette taxe.[^68]
 
 ###### Art. 28 Émolument d’admission
 
-<sup>1</sup> Toute personne admise comme étudiant à l’EPFL est tenue de payer un émolument d’admission conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^68]. Le passage d’une EPF à l’autre ne donne pas lieu au paiement de cet émolument.
+<sup>1</sup> Toute personne admise comme étudiant à l’EPFL est tenue de payer un émolument d’admission conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^69]. Le passage d’une EPF à l’autre ne donne pas lieu au paiement de cet émolument.
 
 <sup>2</sup> Aucune dispense du paiement de cet émolument n’est accordée.
 
-###### Art. 28a[^69] Dispositions transitoires
+###### Art. 28a[^70] Dispositions transitoires
 
 <sup>1</sup> L’étudiant qui a changé de section à la suite d’un abandon ou d’un premier échec avant l’entrée en vigueur de la présente modification a le droit de changer une seule fois de section selon l’art. 9, al. 4.
 
@@ -297,7 +297,7 @@ En cas d’absence ou d’abandon sans excuse valable, le candidat est considér
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 
-# Disposition transitoire de la modification du 22 mai 2006[^70]
+# Disposition transitoire de la modification du 22 mai 2006[^71]
 
 [^1]: RS 414.110.37
 [^2]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2006, en vigueur depuis le 23 oct. 2006 (RO 2006 5335).
@@ -323,49 +323,50 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 [^22]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
 [^23]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
 [^24]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^25]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^26]: Nouvelle expression selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2006, en vigueur depuis le 23 oct. 2006 (RO 2006 5335). Il a été tenu compte de cette mod. dans tout le texte.
-[^27]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en vigueur depuis le 1er août 2012 (RO 2012 3777).
-[^28]: RS 413.12
-[^29]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3255).
-[^30]: Introduit par le ch. I de l’O de la direction de l’EPFL du 1er mars 2002 (RO 2002 1763). Abrogé par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
-[^31]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4115).
+[^25]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 17 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 395).
+[^26]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^27]: Nouvelle expression selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2006, en vigueur depuis le 23 oct. 2006 (RO 2006 5335). Il a été tenu compte de cette mod. dans tout le texte.
+[^28]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en vigueur depuis le 1er août 2012 (RO 2012 3777).
+[^29]: RS 413.12
+[^30]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3255).
+[^31]: Introduit par le ch. I de l’O de la direction de l’EPFL du 1er mars 2002 (RO 2002 1763). Abrogé par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
 [^32]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4115).
 [^33]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4115).
 [^34]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4115).
-[^35]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^36]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^35]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4115).
+[^36]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
 [^37]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^38]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
-[^39]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, avec effet au 1er juil. 2003 (RO 2003 3233).
-[^40]: Nouvelle teneur selon l’art. 19 ch. 3 de l’O de la direction de l’EPFL du 27 juin 2005 sur la formation continue à l’EPFL, en vigueur depuis le 1er sept. 2005 (RO 2005 4229).
-[^41]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
-[^42]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^43]: Nouvelle teneur selon l’art. 19 ch. 3 de l’O de la direction de l’EPFL du 27 juin 2005 sur la formation continue à l’EPFL, en vigueur depuis le 1er sept. 2005 (RO 2005 4229).
-[^44]: RS 414.134.2
-[^45]: RS 414.133.2
-[^46]: Introduite par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^47]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
-[^48]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^49]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^50]: Introduite par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^51]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^38]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^39]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
+[^40]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, avec effet au 1er juil. 2003 (RO 2003 3233).
+[^41]: Nouvelle teneur selon l’art. 19 ch. 3 de l’O de la direction de l’EPFL du 27 juin 2005 sur la formation continue à l’EPFL, en vigueur depuis le 1er sept. 2005 (RO 2005 4229).
+[^42]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
+[^43]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^44]: Nouvelle teneur selon l’art. 19 ch. 3 de l’O de la direction de l’EPFL du 27 juin 2005 sur la formation continue à l’EPFL, en vigueur depuis le 1er sept. 2005 (RO 2005 4229).
+[^45]: RS 414.134.2
+[^46]: RS 414.133.2
+[^47]: Introduite par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^48]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
+[^49]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^50]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^51]: Introduite par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
 [^52]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^53]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^54]: Nouvelle teneur de la phrase selon le ch. I de l’O de la Direction de l’EPFL du 5 juil. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4013).
-[^55]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^53]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^54]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^55]: Nouvelle teneur de la phrase selon le ch. I de l’O de la Direction de l’EPFL du 5 juil. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4013).
 [^56]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^57]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en vigueur depuis le 1er août 2012 (RO 2012 3777).
-[^58]: Nouvelle expression selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789). Il a été tenu compte de cette mod. dans tout le texte.
-[^59]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^60]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
-[^61]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002 (RO 2002 1763). Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2006, en vigueur depuis le 23 oct. 2006 (RO 2006 5335).
-[^62]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en vigueur depuis le 1er août 2012 (RO 2012 3777).
-[^63]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^64]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
-[^65]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
-[^66]: RS 414.131.7
-[^67]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
-[^68]: RS 414.131.7
-[^69]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
-[^70]: RO 2006 5335. Abrogée par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
+[^57]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^58]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en vigueur depuis le 1er août 2012 (RO 2012 3777).
+[^59]: Nouvelle expression selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789). Il a été tenu compte de cette mod. dans tout le texte.
+[^60]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^61]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 789).
+[^62]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2006, en vigueur depuis le 23 oct. 2006 (RO 2006 5335).
+[^63]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en vigueur depuis le 1er août 2012 (RO 2012 3777).
+[^64]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^65]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
+[^66]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
+[^67]: RS 414.131.7
+[^68]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis le 1er mars 2002 (RO 2002 1763).
+[^69]: RS 414.131.7
+[^70]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 3233).
+[^71]: RO 2006 5335. Abrogée par le ch. I de l’O de la Direction de l’EPFL du 20 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 789).
