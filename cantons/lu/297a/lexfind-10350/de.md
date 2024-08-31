@@ -3,102 +3,64 @@ jurisdiction: "LU"
 number: "297a"
 title: "Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau"
 lang: "de"
-version: "2008-06-22"
-source: "https://www.lexfind.ch/tolv/55015/de"
+version: "2024-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/297a/versions/4270/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10350"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 297a
-Beschluss
-über die Genehmigung der Bildung der
-Betreibungskreise Hitzkirch, Hochdorf-HohenrainRömerswil und Aesch-Altwis-Ermensee-Schongau
-vom 3. Juni 2008 (Stand 22. Juni 2008)
+297a
+
+Beschluss<br>über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau
+
+vom 03.06.2008 (Stand 01.09.2024)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 19961,
+
+gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-Ziff. 1
-1
+###### Ziff. 1
 
-Der Beschluss der Gemeinderäte von Hochdorf, Hohenrain und Römerswil, per 1. September 2008 den Betreibungskreis Hochdorf-Hohenrain-Römerswil zu bilden, wird genehmigt.
+<sup>1</sup> Der Beschluss der Gemeinderäte von Hochdorf, Hohenrain und Römerswil, per 1. September 2008 den Betreibungskreis Hochdorf-Hohenrain-Römerswil zu bilden, wird genehmigt.
 
-Ziff. 2
-1
+###### Ziff. 2
 
-Der Beschluss der Gemeinderäte Aesch, Altwis, Ermensee und Schongau, per 1. September 2008 den Betreibungskreis Aesch-Altwis-Ermensee-Schongau zu bilden, wird
-genehmigt.
+<sup>1</sup> … \*
 
-Ziff. 3
-1
+###### Ziff. 3
 
-Der Beschluss der Gemeinderäte Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen,
-Retschwil und Sulz, per 1. September 2008 den Betreibungskreis Hitzkirch zu bilden,
-wird genehmigt.
+<sup>1</sup> … \*
 
-1
+###### Ziff. 4
 
-*
+<sup>1</sup> … \*
 
-SRL Nr. 290
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+###### Ziff. 5
+
+<sup>1</sup> Dieser Beschluss ist zu veröffentlichen.
 
 G 2008 221
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 297a
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 03.06.2008 | 22.06.2008 | Erstfassung | G 2008 221 |
+| Ziff. 2 Abs. 1 | 19.08.2024 | 01.09.2024 | aufgehoben | G 2024-049 |
+| Ziff. 3 Abs. 1 | 19.08.2024 | 01.09.2024 | aufgehoben | G 2024-049 |
+| Ziff. 4 Abs. 1 | 19.08.2024 | 01.09.2024 | aufgehoben | G 2024-049 |
 
-Ziff. 4
-1
+# Änderungstabelle - nach Beschlussdatum
 
-Die Regierungsratsbeschlüsse über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, Retschwil/Herlisberg und Römerswil vom 27. November 1998; Hitzkirch/Sulz, Gelfingen, Hämikon und Müswangen vom 22. September
-1998 sowie Aesch, Altwis, Ermensee, Mosen und Schongau vom 22. Februar 2000 zu je
-einem Betreibungskreis werden auf den Zeitpunk der neuen Kreiseinteilung aufgehoben.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 03.06.2008 | 22.06.2008 | Erlass | Erstfassung | G 2008 221 |
+| 19.08.2024 | 01.09.2024 | Ziff. 2 Abs. 1 | aufgehoben | G 2024-049 |
+| 19.08.2024 | 01.09.2024 | Ziff. 3 Abs. 1 | aufgehoben | G 2024-049 |
+| 19.08.2024 | 01.09.2024 | Ziff. 4 Abs. 1 | aufgehoben | G 2024-049 |
 
-Ziff. 5
-1
-
-Dieser Beschluss ist zu veröffentlichen.
-
-Nr. 297a
-
-3
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-03.06.2008
-
-Inkrafttreten
-22.06.2008
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2008 221
-
-4
-
-Nr. 297a
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-03.06.2008
-
-Inkrafttreten
-22.06.2008
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2008 221
+[^1]: SRL Nr. 290
