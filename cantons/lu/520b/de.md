@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233453/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9955"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 520b
 Statut
 der Hochschule Luzern, FH Zentralschweiz
 (FHZ-Statut)
-vom 26. August 2021 (Stand 1. Januar 2024)
+vom 26. August 2021 (Stand 1. September 2024)
 
 Der Fachhochschulrat,
 gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111,
@@ -56,9 +56,10 @@ G 2021-070
 
 Nr. 520b
 
+2
+
 Angehörige der Hochschule Luzern, welche in der Lehre und Forschung tätig sind,
 wahren die wissenschaftliche Integrität und halten sich an die Regeln der guten wissenschaftlichen Praxis.
-2
 
 Art. 4
 
@@ -94,9 +95,10 @@ Anwendungsorientierte Forschung und Entwicklung
 Die Hochschule Luzern führt in ihren Tätigkeitsbereichen anwendungsorientierte Forschungs- und Entwicklungsarbeiten durch.
 1
 
+2
+
 Als Schnittstelle zwischen Praxis und Wissenschaft fördert sie die Innovation in ihren
 Tätigkeitsbereichen und integriert die Forschungsergebnisse in die Ausbildung.
-2
 
 Art. 8
 
@@ -112,13 +114,14 @@ Nr. 520b
 2 Organisation
 2.1 Allgemeines
 Art. 9
+1
+
 Der Fachhochschulrat legt die Organisation der Hochschule Luzern fest und regelt die
 Kompetenzenordnung in Bezug auf die Führungsorgane und -personen der Hochschule
 Luzern gemäss den nachfolgenden Bestimmungen sowie Anhang 1.
-1
+2
 
 Soweit in diesem Statut nichts anderes explizit geregelt ist, richten sich die Zeichnungsberechtigungen und Prozessvorgaben nach dem Unterschriftsreglement der Hochschule Luzern.
-2
 
 2.2 Hochschulleitung
 Art. 10
@@ -126,6 +129,8 @@ Art. 10
 
 Aufgaben und Kompetenzen
 Die Hochschulleitung steht für die multidisziplinäre Kultur der Hochschule Luzern ein.
+
+2
 
 Die Hochschulleitung
 a.
@@ -135,7 +140,6 @@ b.
 wirkt bei Entscheidungen des Fachhochschulrates sowie der Rektorin oder des
 Rektors mit entsprechend der Kompetenzenregelung der Führungsorgane und
 -personen der Hochschule Luzern gemäss Anhang 1.
-2
 
 Art. 11
 
@@ -156,13 +160,14 @@ Die Rektorin oder der Rektor leitet als Vorsitzende oder Vorsitzender die Sitzun
 der Hochschulleitung.
 1
 
+3
+
 Die Leiterin oder der Leiter Marketing und Kommunikation sowie die Leiterin oder der
 Leiter Hochschulentwicklung und -dienste nehmen an den Sitzungen mit beratender
 Stimme teil. Die Rektorin oder der Rektor kann weitere Personen beratend beiziehen.
-3
+4
 
 Die Hochschulleitung legt ihr Geschäftsreglement fest. Die Beschlüsse der Hochschulleitung werden protokolliert. Die Sitzungen der Hochschulleitung sind nicht öffentlich.
-4
 
 4
 
@@ -184,10 +189,8 @@ c.
 die Hochschule Luzern in kantonalen, interkantonalen, nationalen und internationalen Gremien zu vertreten,
 d.
 die interdisziplinäre Zusammenarbeit unter den Departementen sowie die Koordination ihrer Tätigkeiten zu fördern,
-e.
-die Departemente, Finanzen und Services, die Stabsdienste des Rektorats und die
-Abteilungen Marketing und Kommunikation sowie Hochschulentwicklung und
--dienste zu führen,
+e. * die Departemente, Finanzen und Services, das Generalsekretariat und die Abteilungen Marketing und Kommunikation sowie Hochschulentwicklung und -dienste
+zu führen,
 f.
 die Personalentwicklung der Mitarbeitenden zu gewährleisten,
 g.
@@ -205,23 +208,28 @@ Im Übrigen richten sich die Kompetenzen und Aufgaben der Rektorin oder des Rekt
 nach der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1.
 1
 
-Die Rektorin oder der Rektor kann ihre oder seine Kompetenzen und Aufgaben delegieren.
 3
+
+Die Rektorin oder der Rektor kann ihre oder seine Kompetenzen und Aufgaben delegieren.
 
 Art. 13
 
-Stabsdienste des Rektorates
-Die Stabsdienste des Rektorates unterstützen die Rektorin oder den Rektor bei allen
-Aufgaben, sofern diese nicht anderen Organen oder Personen übertragen sind. Die Rektorin oder der Rektor kann Aufgaben an die Stabsdienste delegieren und weitere Personen beratend beiziehen.
+Generalsekretariat *
+Das Generalsekretariat unterstützt die Rektorin oder den Rektor bei allen Aufgaben,
+sofern diese nicht anderen Organen oder Personen übertragen sind. Die Rektorin oder
+der Rektor kann Aufgaben an das Generalsekretariat delegieren und weitere Personen
+beratend beiziehen. *
 1
 
 Nr. 520b
 
 5
 
-Die Stabsdienste erbringen zudem zwecks Einhaltung geltenden Rechts und von Vorgaben von Bund und Kantonen sowie zur Qualitätssicherung und Qualitätsentwicklung
-der Hochschule Luzern Dienstleistungen für Organe und Führungspersonen der Hochschule Luzern.
 2
+
+Das Generalsekretariat erbringt zudem zwecks Einhaltung geltenden Rechts und von
+Vorgaben von Bund und Kantonen sowie zur Qualitätssicherung und Qualitätsentwicklung der Hochschule Luzern Dienstleistungen für Organe und Führungspersonen der
+Hochschule Luzern. *
 
 Art. 14
 
@@ -229,8 +237,9 @@ Qualitätsentwicklung
 Die Hochschule Luzern sorgt für die Erfassung, Sicherung und Verbesserung der Qualität bei der Erfüllung ihres Leistungsauftrags, für die Qualitätssicherung bei der Weiterbildung der Mitarbeitenden sowie bei der Erfüllung der Leitungs- und Verwaltungsaufgaben und der Öffentlichkeitsarbeit.
 1
 
-Die Qualitätssicherung orientiert sich an bereichsspezifischen und international anerkannten Massstäben.
 2
+
+Die Qualitätssicherung orientiert sich an bereichsspezifischen und international anerkannten Massstäben.
 
 Art. 15
 
@@ -241,15 +250,16 @@ der Akquise von Studierenden, Weiterbildungsteilnehmenden und Forschungspartners
 Rektorin oder vom Rektor zu genehmigen.
 1
 
+2
+
 Die Dienstleistungen der Abteilung Marketing und Kommunikation stehen allen Organisationseinheiten zwecks Sicherung strategiekonformer Positionierung und Profilierung
 der Hochschule Luzern durch professionelle Kommunikation und Medienarbeit sowie
 durch kontinuierliche Markenführung zur Verfügung.
-2
+3
 
 Die Entscheidungskompetenzen der Abteilung Marketing und Kommunikation richten
 sich nach der Kompetenzenregelung der Führungsorgane und -personen der Hochschule
 Luzern gemäss Anhang 1.
-3
 
 Art. 16
 
@@ -279,17 +289,18 @@ gemeinsam vereinbarter und hochschulübergreifender Eckwerte und Massnahmen und
 erbringt hochschulübergreifende Dienstleistungen.
 1
 
-Die Organisation der Abteilung Hochschulentwicklung und -dienste ist von der Rektorin oder vom Rektor zu genehmigen.
 2
+
+Die Organisation der Abteilung Hochschulentwicklung und -dienste ist von der Rektorin oder vom Rektor zu genehmigen.
+3
 
 Die Entscheidungskompetenzen der Abteilung Hochschulentwicklung und -dienste
 richten sich nach der Kompetenzenregelung der Führungsorgane und -personen der
 Hochschule Luzern gemäss Anhang 1.
-3
 
 Art. 18
 
-Leitung Hochschulentwicklung und - dienste
+Leitung Hochschulentwicklung und -dienste
 Die Leiterin oder der Leiter der Abteilung Hochschulentwicklung und -dienste übt im
 Auftrag der Rektorin oder des Rektors folgende Aufgaben aus:
 a.
@@ -330,8 +341,9 @@ Nr. 520b
 
 7
 
-Die Organisation der Departemente ist von der Rektorin oder vom Rektor zu genehmigen.
 2
+
+Die Organisation der Departemente ist von der Rektorin oder vom Rektor zu genehmigen.
 
 Art. 21
 
@@ -363,9 +375,10 @@ Die Direktorinnen und Direktoren erstatten der Rektorin oder dem Rektor regelmä
 Bericht.
 1
 
+3
+
 Die Beschlüsse der Direktorinnen und Direktoren sind genehmigungspflichtig, soweit
 die Bestimmungen dieses Statuts eine Genehmigung vorsehen.
-3
 
 2.5 Finanzen und Services
 Art. 22
@@ -408,9 +421,10 @@ dem Rektor regelmässig Bericht. Die Beschlüsse der Verwaltungsdirektorin oder 
 Verwaltungsdirektors sind genehmigungspflichtig, soweit die Bestimmungen dieses Statuts eine Genehmigung vorsehen.
 1
 
+3
+
 Die Organisation von Finanzen und Services ist von der Rektorin oder vom Rektor zu
 genehmigen.
-3
 
 2.6 Ressorts
 Art. 24
@@ -433,6 +447,8 @@ gleichzeitig die Leitung eines Departementes innehat. Im Übrigen organisieren s
 Ressorts selbst.
 1
 
+2
+
 Die Ressortleitenden sind insbesondere verantwortlich für
 a.
 die Entwicklung und Umsetzung der Teilstrategien und der strategischen Ziele,
@@ -441,7 +457,6 @@ die Koordination der Ressortaktivitäten und den Erfahrungsaustausch unter den
 Departementen,
 c.
 die Sicherstellung ressortrelevanter Informationen in der Ressortkonferenz,
-2
 
 Nr. 520b
 
@@ -466,17 +481,20 @@ Wahl und Zusammensetzungen
 Die Departemente bestimmen einen Beirat, dessen Mitglieder von der Departementsleitung jeweils für eine Amtszeit von vier Jahren gewählt werden.
 1
 
-Als Beiräte werden Persönlichkeiten aus Politik, Gesellschaft, Wirtschaft, Wissenschaft oder Kultur mit Berufserfahrung in den Fachgebieten des jeweiligen Departementes gewählt.
 2
 
-Die Departemente können die Funktion des Beirats an rechtlich selbständige Organisationen übertragen.
+Als Beiräte werden Persönlichkeiten aus Politik, Gesellschaft, Wirtschaft, Wissenschaft oder Kultur mit Berufserfahrung in den Fachgebieten des jeweiligen Departementes gewählt.
 3
+
+Die Departemente können die Funktion des Beirats an rechtlich selbständige Organisationen übertragen.
 
 Art. 27
 
 Aufgaben
 Die Beiräte begleiten und unterstützen die Departemente fachkompetent bei der Wahrnehmung ihrer Aufgaben, namentlich in Bezug auf das Leistungsangebot und dessen bedarfsgerechte Weiterentwicklung.
 1
+
+2
 
 Im Einzelnen kommen den Beiräten folgende Aufgaben zu: Sie
 a.
@@ -490,7 +508,6 @@ d.
 lassen sich von den Departementen regelmässig über das Angebot, die Organisation und den Betrieb informieren,
 e.
 können zur Bearbeitung bestimmter Themen im Rahmen der zur Verfügung stehenden finanziellen Mittel Arbeitsgruppen einsetzen.
-2
 
 Art. 28
 
@@ -503,6 +520,38 @@ Entschädigung wird von der Hochschulleitung bestimmt.
 
 Nr. 520b
 
+2.8 Weitere Organisationseinheiten *
+Art. 28a *
+
+Ombudsstelle
+Die Hochschule Luzern unterhält eine Ombudsstelle, die von mehreren vom Fachhochschulrat gewählten Vertrauenspersonen geführt wird.
+1
+
+2
+
+Mitarbeitende, Studierende und Weiterbildungsteilnehmende der Hochschule Luzern
+können sich in Konfliktsituationen mit Hochschulangehörigen an die Ombudsstelle wenden und diese um Vermittlung ersuchen.
+3
+
+Die Ombudsstelle berät die an sie gelangenden Angehörigen der Hochschule Luzern
+und strebt eine einvernehmliche Regelung an.
+4
+
+Der Fachhochschulrat regelt die Einzelheiten der Ombudsstelle in einem Reglement.
+
+Art. 28b *
+
+Meldestelle
+Die Hochschule Luzern unterhält eine von ihr unabhängige Meldestelle für Hinweise
+betreffend vermutete oder tatsächliche Verstösse gegen Gesetze und Verordnungen oder
+andere Unregelmässigkeiten sowie Mängel und Risiken, welche die Hochschule Luzern
+oder deren Angehörige betreffen.
+1
+
+2
+
+Der Fachhochschulrat regelt die Einzelheiten zu den Zuständigkeiten und zum Verfahren.
+
 3 Angehörige der Hochschule Luzern
 3.1 Allgemeines
 Art. 29
@@ -511,9 +560,14 @@ Recht auf Information und Mitwirkung
 Die Angehörigen der Hochschule Luzern sind in ihren Aufgabenbereichen über die Belange der Hochschule Luzern sach- und zeitgerecht zu informieren.
 1
 
+2
+
 Beim Erlass und beim Vollzug von Regelungen ist dem Recht auf Information und
 Mitwirkung Rechnung zu tragen.
-2
+
+Nr. 520b
+
+11
 
 3.2 Mitarbeitende
 Art. 30
@@ -530,14 +584,15 @@ Art. 31
 Mitwirkung
 Die Hochschule Luzern fördert die Mitwirkung ihrer Mitarbeitenden.
 
+2
+
 Die Mitarbeitenden wirken primär stufengerecht in den vertikalen und horizontalen
 Arbeitsprozessen der Hochschule Luzern mit. Sie werden dabei in fachliche und organisatorische Aufgaben, namentlich im Rahmen des individuellen Leistungsauftrags, sowie
 in den Gremien der Kompetenzzentren, der Institute und der Ressorts und bei Konferenzen und Klausuren miteinbezogen.
-2
+3
 
 Die Mitarbeitenden können zudem in den Mitwirkungsorganen der Hochschule Luzern
 institutionell mitwirken.
-3
 
 Art. 32
 
@@ -545,13 +600,10 @@ Mitwirkungsorgane
 Die Mitwirkungsorgane der Hochschule Luzern sind der Mitwirkungsrat auf Stufe Gesamthochschule und die Mitwirkungskommissionen.
 1
 
-Die Rechte und Pflichten sowie die Formen der Mitwirkung dieser Mitwirkungsorgane
-sind im Anhang 2 dieses Statuts geregelt.
 2
 
-Nr. 520b
-
-11
+Die Rechte und Pflichten sowie die Formen der Mitwirkung dieser Mitwirkungsorgane
+sind im Anhang 2 dieses Statuts geregelt.
 
 Art. 33
 
@@ -559,21 +611,25 @@ Mitwirkungsrat
 Der Mitwirkungsrat vertritt die Anliegen und Interessen aller Mitarbeitenden der Hochschule Luzern in der Gesamthochschule.
 1
 
+2
+
 Der Mitwirkungsrat setzt sich aus den Delegierten der sieben Mitwirkungskommissionen zusammen. Der Mitwirkungsrat organisiert sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie aller Mitarbeitendenkategorien selber.
 Das Organisationsreglement ist von der Rektorin oder vom Rektor zu genehmigen.
-2
 
 Art. 34
 
 Mitwirkungskommissionen
-Die Mitwirkungskommissionen vertreten die Anliegen und Interessen der Mitarbeitenden eines Departementes sowie von Rektorat und Services. Rektorat und Services umfasst die Mitarbeitenden von Finanzen und Services, der Stabsdienste des Rektorats und
-der Abteilungen Marketing und Kommunikation sowie Hochschulentwicklung und
--dienste.
+Die Mitwirkungskommissionen vertreten die Anliegen und Interessen der Mitarbeitenden eines Departementes sowie von Rektorat und Services. Rektorat und Services umfasst die Mitarbeitenden von Finanzen und Services, des Generalsekretariats und der Abteilungen Marketing und Kommunikation sowie Hochschulentwicklung und -dienste. *
 1
+
+12
+
+Nr. 520b
+
+2
 
 Pro Departement sowie für Rektorat und Services wird je eine Mitwirkungskommission eingesetzt, die sich aus mindestens fünf Vertreterinnen und Vertretern aller Mitarbeitendenkategorien zusammensetzt. Im Übrigen organisieren sich die Mitwirkungskommissionen nach gleichen Grundsätzen selber. Die Organisationsreglemente sind von der
 Direktorin oder vom Direktor zu genehmigen.
-2
 
 Art. 35
 
@@ -596,13 +652,10 @@ Fragen sowohl auf Stufe Departement wie auf Stufe Gesamthochschule im Rahmen von
 Vernehmlassungen und Aussprachen mit der Rektorin oder dem Rektor sowie der Präsidentin oder dem Präsidenten des Fachhochschulrates an.
 1
 
-Die Sozialpartner können ihre Vertretungen in die Mitwirkungsorgane der Hochschule
-Luzern wählen lassen. Ein Anspruch auf Vertretung besteht nicht.
 2
 
-12
-
-Nr. 520b
+Die Sozialpartner können ihre Vertretungen in die Mitwirkungsorgane der Hochschule
+Luzern wählen lassen. Ein Anspruch auf Vertretung besteht nicht.
 
 3.3 Studierende
 Art. 37
@@ -619,14 +672,19 @@ Grundsätze
 Die Hochschule Luzern fördert die Mitwirkung ihrer Studierenden und Weiterbildungsteilnehmenden.
 1
 
+Nr. 520b
+
+13
+
+2
+
 Die Studierenden und Weiterbildungsteilnehmenden wirken primär in den ordentlichen
 vertikalen und horizontalen studienbezogenen Arbeitsprozessen der Hochschule Luzern
 mit.
-2
+3
 
 Die Studierenden der Ausbildung können zudem in den Mitwirkungsorganen der
 Hochschule Luzern institutionell mitwirken.
-3
 
 Art. 39
 
@@ -634,9 +692,10 @@ Mitwirkungsorgane
 Die Mitwirkungsorgane der Hochschule Luzern sind der Studierendenrat auf Stufe Gesamthochschule und die Studierendenvertretungen auf Stufe Departemente.
 1
 
+2
+
 Rechte und Pflichten sowie die Formen der Mitwirkung dieser Mitwirkungsorgane sind
 im Anhang 2 dieses Statuts geregelt.
-2
 
 Art. 40
 
@@ -644,10 +703,11 @@ Studierendenrat
 Der Studierendenrat vertritt die Anliegen und Interessen aller Studierenden der Hochschule Luzern im Rahmen der Gesamthochschule.
 1
 
+2
+
 Der Studierendenrat setzt sich aus sechs Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert
 sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie
 des Diversity-Grundsatzes selber.
-2
 
 Art. 41
 
@@ -655,13 +715,10 @@ Studierendenvertretungen
 Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Technik und Architektur, Wirtschaft, Informatik, Soziale Arbeit, Design Film Kunst und Musik ein. *
 1
 
-Nr. 520b
-
-13
+2
 
 Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens
 drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber.
-2
 
 Art. 42
 
@@ -678,61 +735,121 @@ Die Tätigkeit von Studierenden in den Mitwirkungsorganen wird monetär oder mit
 Credits entschädigt.
 1
 
-Der Rektor bestimmt die Art und den Umfang der Entschädigung für das Präsidium
-und die Mitglieder des Studierendenrates.
-2
-
-Die Departemente bestimmen die Art und den Umfang der Entschädigung für das Präsidium und die Mitglieder der Studierendenvertretungen.
-3
-
 14
 
 Nr. 520b
 
+2
+
+Die Rektorin oder der Rektor bestimmt die Art und den Umfang der Entschädigung für
+das Präsidium und die Mitglieder des Studierendenrates. *
+3
+
+Die Departemente bestimmen die Art und den Umfang der Entschädigung für das Präsidium und die Mitglieder der Studierendenvertretungen.
+
+Nr. 520b
+
+15
+
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 12 Abs. 1, e.
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
 Art. 19 Abs. 1, e.
+Titel 2.8
+Art. 28a
+Art. 28b
+Art. 34 Abs. 1
 Art. 35 Abs. 1, a.
 Art. 35 Abs. 1, c.
 Art. 35 Abs. 1, d.
 Art. 41 Abs. 1
+Art. 43 Abs. 2
+Anhang 1
+Anhang 2
 
 Beschlussdatum
 26.08.2021
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+13.06.2023
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
 13.06.2023
 13.06.2023
 13.06.2023
 13.06.2023
-13.06.2023
+27.08.2024
+27.08.2024
+27.08.2024
 
 Inkrafttreten
 01.09.2021
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 01.01.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 31.12.2022
 31.12.2022
 31.12.2022
 01.01.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
 eingefügt
 geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2021-070
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2023-074
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
 G 2023-074
 G 2023-074
 G 2023-074
 G 2023-074
-G 2023-074
+G 2024-058
+G 2024-058
+G 2024-058
+
+16
 
 Nr. 520b
-
-15
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -742,6 +859,17 @@ Beschlussdatum
 13.06.2023
 13.06.2023
 13.06.2023
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
 
 Inkrafttreten
 01.09.2021
@@ -750,6 +878,17 @@ Inkrafttreten
 31.12.2022
 31.12.2022
 01.01.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Element
 Erlass
@@ -758,6 +897,17 @@ Art. 35 Abs. 1, a.
 Art. 35 Abs. 1, c.
 Art. 35 Abs. 1, d.
 Art. 41 Abs. 1
+Art. 12 Abs. 1, e.
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Titel 2.8
+Art. 28a
+Art. 28b
+Art. 34 Abs. 1
+Art. 43 Abs. 2
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -766,6 +916,17 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2021-070
@@ -774,9 +935,20 @@ G 2023-074
 G 2023-074
 G 2023-074
 G 2023-074
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
+G 2024-058
 
 Anhang 1
-(Stand 01.09.2021)
+(Stand 01.09.2024)
 
 Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern
 
@@ -1039,7 +1211,7 @@ Organisation Departemente
 Organisation F&S
 Organisation Ressorts
 Organisation M&K, HED
-Organisation Stabsdienste
+Organisation Generalsekretariat
 Prozesse HSLU (OE-übergreifend)
 Prozesse Ressorts
 Prozesse Gremien im Rahmen der Fachstellen
@@ -1228,7 +1400,7 @@ Fachhochschulrat
 Budgetierungsmethodik/-vorgaben
 Budget HSLU
 Ausserordentliche Beiträge
-Grobbudget Departemente, F&S, M&K, HED, Stabsdienste
+Grobbudget Departemente, F&S, M&K, HED, Generalsekretariat
 Rechnungslegungsgrundsätze
 Jahresabschluss HSLU
 Bildung und Auflösung Rückstellungen Rektorat
@@ -1244,7 +1416,7 @@ Revisionsstelle
 Rektor/in
 Mitglieder Hochschulleitung mit Stimmrecht
 Vizedirektor/in Departemente
-Abteilungs-, Instituts-, Stabsleiter/in
+Abteilungs-, Institutsleiter/in, Generalsekretär/in
 Mitarbeitende
 Leiter/in M&K, Leiter/in HED
 Reglement Professorentitel
@@ -1440,7 +1612,7 @@ Führungsgrundsatz: Entscheidet der Rektor/die Rektorin gegen die Mehrheit der H
 Grundsatz gilt analog auch auf Stufe Departementsleitung.
 
 Anhang 2
-(Stand 01.09.2021)
+(Stand 01.09.2024)
 
 Kompetenzenmatrix sowie Formen der Mitwirkung der Angehörigen der HSLU
 Mitwirkungsform
@@ -1469,19 +1641,19 @@ Mitsprache
 
 M
 
-Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts
+Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sach- oder Personalgeschäfts
 
 Entscheid
 
 E
 
-Entscheidungsrecht bei Sachgeschäften gemäss den Entscheidungsregeln im jeweiligen Entscheidungsgremium
+Entscheidungsrecht bei Sach- oder Personalgeschäften gemäss den Entscheidungsregeln im jeweiligen Entscheidungsgremium
 
 Entscheid mit Genehmigungsvorbehalt
 
 E*
 
-Entscheidungsrecht bei Sachgeschäften mit Genehmigungsvorbehalt durch die übergeordnete Instanz
+Entscheidungsrecht bei Sach- oder Personalgeschäften mit Genehmigungsvorbehalt durch die übergeordnete Instanz
 
 Genehmigung
 
@@ -1883,13 +2055,6 @@ E*
 I
 M
 
-I
-
-K
-
-I
-
-M 3)
 M
 E*
 
@@ -1901,18 +2066,30 @@ M
 
 M
 
-Gemäss Kompetenzenregelung in Anhang 1
-
 1) Durch den Fachhochschulrat werden die strukturellen Rahmenbedingungen festgelegt, innerhalb deren sich die Departemente/Abteilungen/Einheiten der HSLU selbständig organisieren können.
 2) Delegation eines Mitglieds in die Findungskommission.
 3) Delegation eines Mitglieds in die Findungskommission, vorausgesetzt, dass ein HSL-Mitglied und ein Mitglied des Mitwirkungsrates der Mitarbeitenden delegiert wird.
 4) Delegation eines Mitglieds in die Findungskommission.
 5) Delegation eines Mitglieds in die Findungskommission, vorausgesetzt, dass auch ein Mitglied der Mitwirkungskommission der Mitarbeitenden delegiert wird.
+7) Anstellung von Professorinnen und Professoren und künstlerische Professorinnen und künstlerische Professoren.
+
+I
+
+K
+
+I
+
+M 3)
+
+Gemäss Kompetenzenregelung in Anhang 1
+
 6) Im Rahmen von Probelektionen, wo diese umsetzbar sind.
 
 A/ I
 
 M 5)
 M
-K 6)
+M 7)
 K
+
+K 6)
