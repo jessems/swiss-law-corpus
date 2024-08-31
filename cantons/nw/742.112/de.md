@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.112"
 title: "Verordnung zur Pflegefinanzierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.112/versions/963/show_as_json"
+version: "2024-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.112/versions/1295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13518"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Pflegefinanzierung
 
 (Pflegefinanzierungsverordnung, PFV)
 
-vom 21.12.2010 (Stand 01.01.2021)
+vom 21.12.2010 (Stand 01.09.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -27,11 +27,11 @@ beschliesst:
 
 ###### § 1 Information
 
-<sup>1</sup> Das Gesundheitsamt informiert die Bevölkerung periodisch über die kantonalen Beiträge.
+<sup>1</sup> Das Amt informiert die Bevölkerung periodisch über die kantonalen Beiträge. \*
 
 ###### § 2 Antrag
 
-<sup>1</sup> Die versicherte Person hat den Antrag für kantonale Beiträge auf dem amtlichen Formular bei der Finanzverwaltung (Amt) einzureichen.
+<sup>1</sup> Die versicherte Person hat den Antrag für kantonale Beiträge auf dem amtlichen Formular beim Amt einzureichen. \*
 
 <sup>2</sup> Das Amt kontrolliert den Wohnsitz der versicherten Person, prüft den Antrag auf Vollständigkeit und veranlasst die notwendigen Ergänzungen.
 
@@ -194,6 +194,8 @@ A 2011, 14
 | 14.12.2021 | 01.01.2021 | § 10 Abs. 2 | geändert | A 2021, 2299 |
 | 14.12.2021 | 01.01.2021 | Titel 1A | eingefügt | A 2021, 2299 |
 | 14.12.2021 | 01.01.2021 | § 11a | eingefügt | A 2021, 2299 |
+| 25.06.2024 | 01.09.2024 | § 1 Abs. 1 | geändert | 2024-021 |
+| 25.06.2024 | 01.09.2024 | § 2 Abs. 1 | geändert | 2024-021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -201,6 +203,8 @@ A 2011, 14
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | A 2011, 14 |
 | Ingress | 14.12.2021 | 01.01.2021 | geändert | A 2021, 2299 |
+| § 1 Abs. 1 | 25.06.2024 | 01.09.2024 | geändert | 2024-021 |
+| § 2 Abs. 1 | 25.06.2024 | 01.09.2024 | geändert | 2024-021 |
 | § 4 Abs. 3 | 14.12.2021 | 01.01.2021 | eingefügt | A 2021, 2299 |
 | § 4a | 24.09.2018 | 01.01.2019 | eingefügt | A 2018, 1662 |
 | § 4a | 14.12.2021 | 01.01.2021 | Titel geändert | A 2021, 2299 |
