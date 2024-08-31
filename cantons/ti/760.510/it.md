@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.510"
 title: "Regolamento di applicazione della legge sulle imposte e tasse di circolazione dei veicoli a motore"
 lang: "it"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239271/it"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245855/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21900"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione della legge sulle imposte e tasse di circolazione dei veicoli a
 motore
-del 1° dicembre 1992 (stato 1° maggio 2024)
+del 1° dicembre 1992 (stato 1° settembre 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sulle imposte e tasse di circolazione del 9 febbraio 1977 e relative modifiche,
@@ -176,49 +176,40 @@ CAPITOLO I
 Disposizioni concernenti i conducenti
 Tasse concernenti i conducenti, competenza e importi
 Art. 515
-La Sezione circolazione riscuote le seguenti tasse:
-a)
-Esami di guida
-Fr.
-1.
-Esame teorico
+La Sezione della circolazione riscuote le seguenti tasse:
+a) Esami di guida
+fr.
+1. Esame teorico
 - scritto
-30.–
+40.–
 - scritto (OAut)
 60.–
-- in forma singola16
-60.–
-2.
-Esame pratico
+Supplemento per:
+- forma singola
+30.–
+- revisione errori
+50.–
+2. Esame pratico
 - cat. A
 120.–
 - cat. A1
 100.–
-- cat. B, BE, B1, C1E, DE, D1E, F,
+- cat. B, BE, B1, C1E, DE, D1E, F
 100.–
-trasporto professionale di persone con veicolo leggero
-- cat. C, C1, D, D1, CE, Filobus17
+Trasporto professionale di persone con veicolo leggero
+- cat. C, C1, D, D1, CE, Filobus
 180.–
-3.
-Esame di guida di controllo:
-supplemento in aggiunta alla tassa base prevista alla
-cifra 2
+Supplemento per:
+- corsa di controllo
 20.–
-4.
-Supplemento per esame effettuato fuori sede, in
-aggiunta alla tassa base prevista ai punti 2 e 3
+- esame effettuato fuori sede
 da 20.– a 100.–
-5.
-Test attitudinale per ammissione alla ripetizione di
-esami
-130.–18
-b) Licenze di condurre19
-1.
-Apertura incarto:
+3. Test attitudinale per ammissione alla ripetizione di esami
+130.–
+b) Licenze di condurre
+1. Apertura incarto:
 20.–
-20
-2.
-Rilascio:
+2. Rilascio:
 – della licenza per allievo conducente
 50.–
 – della licenza di condurre
@@ -231,61 +222,47 @@ condurre in sostituzione di una licenza di altri Cantoni o
 federale
 – del certificato di capacità per conducenti
 35.–
-3.
-Conversione di una licenza estera ed emissione:21
+3. Conversione di una licenza estera ed emissione:
 – della licenza di condurre
 150.–
 – della licenza di condurre (categorie professionali)
 200.–
-4.22
+4.
+5. Rilascio di un’ulteriore licenza di condurre (duplicato o
+modifica, ad eccezione del cambiamento di indirizzo)
+30.–
+6. Emissione di un duplicato della licenza per allievo
+conducente
+30.–
+7. Modifica della licenza per allievo conducente o del
+permesso internazionale di condurre, ad eccezione del
+cambiamento di indirizzo
+10.–
 
 Art. introdotto dal R 23.12.1996; in vigore dal 1.1.1997 - BU 1996, 505.
-Art. modificato dal R 24.4.2024; in vigore dal 1.5.2024 - BU 2024, 112; precedenti modifiche: BU 1996,
-505; BU 2003, 120; BU 2009, 678.
-16 Cifra modificata dal R 12.12.2012; in vigore dal 1.1.2013 - BU 2012, 586; precedente modifica: BU
-2011, 515.
-17 Cifra modificata dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450; precedente modifica: BU
-2011, 515.
-18 Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-19 Lett. modificata dal R 18.3.2003; in vigore dal 1.4.2003 - BU 2003, 120.
-20 Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-21 Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-22 Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
+Art. modificato dal R 26.6.2024; in vigore dal 1.9.2024 - BU 2024, 152; precedenti modifiche: BU 1996,
+505; BU 2003, 120; BU 2009, 678; BU 2011, 515; BU 2012, 586; BU 2013, 450 e 548; BU 2016, 521; BU
+2024, 112.
+
 14
 15
 
 3
 
 760.510
-5.
-6.
-7.
 8.
 
-Rilascio di un’ulteriore licenza di condurre (duplicato o
-modifica, ad eccezione del cambiamento di indirizzo)
-Emissione di un duplicato della licenza per allievo
-conducente
-Modifica della licenza per allievo conducente o del
-permesso internazionale di condurre, ad eccezione del
-cambiamento di indirizzo
 Aggiunta nella licenza di condurre svizzera di una o più
-categorie supplementari sulla base di una licenza
-estera
-
-9. 23
+categorie supplementari sulla base di una licenza estera
+9. Restituzione della licenza di condurre estera a seguito di
+conversione
 c) Libretti di lavoro
-1.
-Rilascio del libretto di lavoro24
-2.
-Decisione ed emissione della dispensa di compilazione
+1. Rilascio del libretto di lavoro
+2. Decisione ed emissione della dispensa di compilazione
 (art. 19 OLR)
 
-30.–
-30.–
-10.–
 60.–
-
+10.–
 20.–
 30.–
 
@@ -293,17 +270,15 @@ CAPITOLO II
 Disposizioni concernenti i veicoli
 Tasse concernenti i veicoli, competenza e importi
 a) Sezione circolazione
-Art. 625
-La Sezione circolazione riscuote le seguenti tasse:
+Art. 616
+La Sezione della circolazione riscuote le seguenti tasse:
 a) Esami dei veicoli
 1.
 Motoveicolo e motoleggera
 2.
 Triciclo e quadriciclo a motore
 3.
-…
-3a. …
-3b. Slitta a motore
+Slitta a motore
 4.
 Monoasse
 5.
@@ -336,14 +311,26 @@ Furgoncino
 27. Rimorchio trainato da veicolo leggero
 28. Rimorchio trainato da veicolo pesante
 29. Semirimorchio
+30. Supplemento per l’esame di un veicolo speciale, di
+un veicolo non omologato o parzialmente omologato
+o che ha subito delle aggiunte o modifiche, secondo
+il genere del veicolo e il tempo impiegato
+da 20.–
+30a. Supplemento per l’esame di un veicolo importato,
+secondo il genere del veicolo e il tempo impiegato
+da 20.–
+31. Supplemento per l’esame di un veicolo cisterna
+adibito al trasporto di merci pericolose o di un
+veicolo adibito al trasporto di merce esplosiva
+31a. Supplemento per l’esame di un veicolo effettuato
+da 20.–
 
-Fr.
+fr.
 55.–
 60.–
-
-60.–
-30.–
-30.–
+80.–
+40.–
+40.–
 80.–
 150.–
 80.–
@@ -352,9 +339,9 @@ Fr.
 80.–
 150.–
 70.–
-40.–
+60.–
 150.–
-40.–
+75.–
 80.–
 150.–
 170.–
@@ -369,48 +356,45 @@ Fr.
 80.–
 80.–
 
-Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
-Cifra modificata dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 678.
-25 Art. modificato dal R 24.4.2024; in vigore dal 1.5.2024 - BU 2024, 112; precedenti modifiche: BU 1996,
-505; BU 2008, 678; BU 2012, 586; BU 2014, 596.
-23
-24
+a 500.–
+a 500.–
+50.–
+a 100.–
+
+Art. modificato dal R 26.6.2024; in vigore dal 1.9.2024 - BU 2024, 152; precedenti modifiche: BU 1996,
+505; BU 2003, 120; BU 2008, 678; BU 2011, 515; BU 2012, 586; BU 2013, 450 e 548; BU 2014, 596; BU
+2016, 521; BU 2017, 128; BU 2018, 472; BU 2024, 112.
+
+16
 
 4
 
 760.510
-30.
 
-Supplemento di tassa per il collaudo di un veicolo
-speciale, di un veicolo non omologato o
-parzialmente omologato o che ha subito delle
-aggiunte o modifiche, secondo il genere del veicolo
-da 20.–
-e il tempo consacrato
-30a. Supplemento di tassa per il collaudo di un veicolo
-importato, esonerato dall’approvazione del tipo, non
-al beneficio di privilegi doganali, secondo il genere
-del veicolo e il tempo consacrato
-da 20.–
-31. Supplemento di tassa per il collaudo di un veicolo
-cisterna adibito al trasporto di merci pericolose
-31a Supplemento per collaudo effettuato fuori sede, in
-da 20.–
-aggiunta alla tassa base prevista ai punti da 1 a 29
-32. Misurazione dei rumori o controllo dei gas di scarico
+32.
+33.
+
+34.
+35.
+36.
+
+fuori sede (applicabile fino ad un massimo di 5
+veicoli)
+Misurazione dei rumori o controllo dei gas di scarico
 o del fumo, secondo il genere del veicolo ed il
 tempo consacrato
 da 20.–
-33. Prova di frenaggio, di accelerazione, di
+Prova di frenaggio, di accelerazione, di
 decelerazione, taratura del tachimetro, ripartizioni
 supplementari di peso o altri controlli tecnici
 secondo il genere del veicolo, le apparecchiature
-da 20.–
 utilizzate ed il tempo consacrato
-34. Ogni pesatura di controllo
-35. Conferma di riparazione26
-36. Conversione tardiva della conferma di riparazione in collaudo27
-b) Licenza di circolazione28
+da 20.–
+Ogni pesatura di controllo
+Conferma di riparazione
+Conversione tardiva della conferma di riparazione in collaudo
+
+b) Licenza di circolazione
 1.
 Rilascio:
 - della licenza di circolazione, della licenza di circolazione
@@ -418,10 +402,10 @@ collettiva o della licenza di circolazione per un veicolo di
 riserva
 - del certificato internazionale per autoveicolo, rimorchio,
 semirimorchio o rinnovo
-- della licenza di circolazione per ciclomotori29
+- della licenza di circolazione per ciclomotori
 2.
 Rilascio:
-- del certificato di capacità per conducenti30
+- del certificato di capacità per conducenti
 3.
 Sostituzione o emissione di un duplicato:
 - della licenza di circolazione, della licenza di circolazione
@@ -432,7 +416,7 @@ riserva
 Modifica della licenza di circolazione, della licenza di
 circolazione collettiva, della licenza di circolazione per un
 veicolo di riserva o della licenza di circolazione per
-ciclomotori ad eccezione del cambiamento di indirizzo.31
+ciclomotori ad eccezione del cambiamento di indirizzo.
 c) Targhe
 1.
 Rilascio:
@@ -440,12 +424,33 @@ Rilascio:
 - di una targa singola o relativa ristampa
 - di una targa di ciclomotore
 - di targhe CC (tassa d’uso)
+- di targhe depositate
+1a
+...
+1b
+Per la ristampa urgente di una targa viene percepito un
+supplemento di fr. 30.–
+1c
+Cessione delle targhe, all’interno della famiglia (coniugi,
+partner registrati, fratelli, discendenti in linea retta)
+supplemento di
+Cessione delle targhe, negli altri casi supplemento di
+1d
+Proroga del periodo di deposito della targa, all’anno
+1e
+Mancato ritiro di una targa acquistata all’asta o a
+prezzo fisso
+da 50.–
+2.
+Esame e decisione concernente il sequestro di targhe
+d) Tassa di prima immatricolazione
+1.
+Tassa per ogni veicolo alla prima immatricolazione
+e) Permessi speciali
+1.
 
-a 500.–
+Tassa base per l’emissione di un permesso
 
-a 500.–
-50.–
-a 100.–
 a 500.–
 
 a 500.–
@@ -457,6 +462,7 @@ a 500.–
 40.–
 20.–
 35.–
+
 30.–
 15.–
 
@@ -466,52 +472,23 @@ a 500.–
 20.–
 10.–
 30.–
+15.–
 
-Cifra introdotta dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 472.
-Cifra introdotta dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 472.
-28 Lett. modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521; precedente modifica: BU 2011,
-515.
-29 Cifra modificata dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450.
-30 Cifra modificata dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
-31 Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521; precedente modifica: BU
-2008, 678.
-26
-27
+50.–
+120.–
+50.–
+a 500.–
+100.–
 
+30.–
+Permesso Permesso
+unico fr. annuale
+fr.
+20.–
+80.–
 5
 
 760.510
-
-1a
-1b
-1c35
-
-1d
-1e
-2.
-
-- di targhe depositate32
-...33
-Per la ristampa urgente di una targa viene percepito un
-supplemento di fr. 30.–34
-Cessione delle targhe, all’interno della famiglia (coniugi,
-partner registrati, fratelli, discendenti in linea retta)
-supplemento di
-Cessione delle targhe, negli altri casi supplemento di
-Proroga del periodo di deposito della targa, all’anno36
-Mancato ritiro di una targa acquistata all’asta o a
-prezzo fisso37
-da 50.–
-Esame e decisione concernente il sequestro di targhe
-
-d) Tassa di prima immatricolazione
-1.
-Tassa per ogni veicolo alla prima immatricolazione38
-39
-2.
-e) Permessi speciali
-
-Tassa base per l’emissione di un permesso
 speciale in deroga alle indicazioni stabilite dalle
 leggi o segnali
 Nel caso si rendesse necessario un esame tecnico, la
@@ -524,7 +501,7 @@ stradali)
 - in casi particolari e complicati, come pure per
 gli eventuali riesami tecnici in casi di permessi
 annuali, verranno fatturati i costi effettivi in base
-al tempo impiegato.40
+al tempo impiegato.
 2.
 Alla tassa base sono aggiunte in modo
 cumulativo le seguenti tasse:
@@ -537,28 +514,19 @@ cumulativo le seguenti tasse:
 - per lo sbalzo posteriore
 - per il permesso festivo
 - per il permesso notturno
-
-15.–
-
-50.–
-120.–
-50.–
-a 200.–
-100.–
-
-30.–
-
-Permesso Permesso
-unico Fr.
-duraturo
-annuale
-Fr.
-
-1.
-
-20.–
-
-80.–
+- per le richieste tardive di trasporti eccezionali
+(art. 21 cpv. 1 RLACS)
+- per le altre eccezioni non elencate
+3.
+Rilascio di un permesso speciale:
+- per gatto delle nevi o motoslitta
+- per veicoli agricoli equipaggiati di calla neve
+- per veicoli allegorici
+- per veicoli d’epoca
+4.
+Modifica, sostituzione del permesso speciale o
+emissione del duplicato durante la validità del
+permesso
 
 100.–
 300.–
@@ -579,48 +547,18 @@ Fr.
 300.–
 300.–
 300.–
+
+da 150.–
+10.–
+
+a 500.–
+60.–
+
 240.–
 240.–
 60.–
 360.–
 
-Cifra modificata dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450.
-Cifra abrogata dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128; precedente modifica: BU 1996,
-505.
-34 Cifra modificata dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 678; precedente modifica: BU
-1996, 505.
-35 Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521; precedente modifica: BU
-1996, 505.
-36 Cifra introdotta dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128.
-37 Cifra modificata dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 472; precedente modifica: BU
-2017, 128.
-38 Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-39 Cifra abrogata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-40 Cifra modificata dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
-32
-33
-
-6
-
-760.510
-
-3.
-
-4.
-
-- per le altre eccezioni non elencate41
-Rilascio di un permesso speciale:
-- per gatto delle nevi o motoslitta
-- per veicoli agricoli equipaggiati di calla neve
-- per veicoli allegorici
-- per veicoli d’epoca
-Modifica, sostituzione del permesso speciale o
-emissione del duplicato durante la validità del
-permesso
-
-10.–
-
-60.–
 20.–
 20.–
 20.–
@@ -634,97 +572,131 @@ riscuotono la tassa corrispondente al genere di veicolo collaudato fissata nel p
 TITOLO III
 Disposizioni diverse
 Tasse diverse, competenza e importi
-Art. 8
-La Sezione circolazione riscuote le seguenti tasse:
+Art. 817
+La Sezione della circolazione riscuote le seguenti tasse:
 a) Maestri conducenti e scuole di guida
-1.42
-2.
-Esame di controllo per maestro conducente
-3.43
-4.
-Omologazione di una sala di teoria
-5.
-Ispezione periodica o supplementare di una scuola di guida
+1. Esame di controllo per maestro conducente
+2. Omologazione di una sala di teoria
+3. Ispezione periodica o supplementare di una scuola guida
+Registrazione e/o aggiornamento dei dati di corsi obbligatori
+- tassa base (presa a carico della pratica)
+- tassa per allievo da trattare
+5. Noleggio infrastruttura per esami teorici
+b) Informazioni
+1. Informazioni sull’identità del detentore di una targa o del suo
 
-Fr.
+fr.
 300.–
 200.–
 fino a
-200.–44
+200.–
 
-b) Informazioni
-1.
-Informazioni sull’identità del detentore di una targa o del suo
-assicuratore
-5.–
-2.
-Altre informazioni
-10.–
-3.
-Abbonamento forfettario annuale per la fornitura
-di informazioni alle compagnie di assicurazione o
-professionali del ramo, secondo contratto
-da 10.– a 10000.–
 4.
+
+40.–
+5.–
+fino a 400.
+fr.
+
+Art. modificato dal R 26.6.2024; in vigore dal 1.9.2024 - BU 2024, 152; precedenti modifiche: BU 2011,
+515; BU 2013, 548; BU 2016, 521.
+
+17
+
+6
+
+760.510
+
+2.
+3.
+4.
+
+assicuratore
+Altre informazioni
+Abbonamento forfettario annuale per la fornitura di
+informazioni alle compagnie di assicurazione o
+professionali del ramo, secondo contratto
 Ricerche, analisi, programmazioni diverse,
 statistiche e altre comunicazioni analoghe,
 secondo i mezzi utilizzati ed il tempo consacrato
-da 10.– a 3000.–
+
 c) Tasse diverse
-1.
-Esame e decisione concernente una
+1. Esame e decisione concernente una
 manifestazione sportiva o altro, soggetta ad
 un’autorizzazione secondo l’art. 52 LCS
-2.
-Esame e decisione concernente il rilascio della
-licenza di circolazione collettiva con targhe
-professionali
-3.
-Sopralluogo alla sede di un’azienda che ha fatto
-richiesta della licenza di circolazione collettiva
-con targhe professionali o che è già titolare di
-tale licenza e targhe
-4.
-Perizia ordinata dall’autorità giudiziaria penale
-5.
-Dichiarazioni, autorizzazioni ed attestazioni
-diverse
-6.45 Tassa di richiamo
-7.
-Fotocopie diverse, per pagina
+2. Esame e decisione concernente il rilascio o
+l’aggiornamento di licenze di circolazione collettive
+o di altre deleghe previste dall’OETV
+3. Ispezioni/sopralluogo nell’ambito della gestione
+delle licenze di circolazione collettive o di altre
+deleghe previste dall’OETV
+4. Perizia ordinata dall’autorità giudiziaria penale
+5. Decisioni, dichiarazioni, autorizzazioni ed
+attestazioni diverse
+6. Tassa di richiamo
+7. Scansioni e fotocopie diverse, per pagina
+8. Corsi di formazione
+9. Abbonamenti forfettari annuali per servizi online
+10. Esame e decisione concernente una
+manifestazione sportiva podistica, di velocità con
+animali o veicoli a trazione animale secondo l’art. 2
+RLACS
+11. Controllo amministrativo o ispezione in loco di
+un’azienda nell’ambito della sorveglianza
+riguardante l’ordinanza sugli addetti alla sicurezza
+(OSAS)
+12. Utilizzo spazi (piazzale o altro) della Sezione per
+corsi o attività di terzi
+13. Tassa amministrativa per l’invio del modulo
+cartaceo “richiesta visita medica” (e-Medko) da
+parte del medico abilitato di livello 1 o 2
+
+da 10.–
+
+5.–
+a 100.–
+
+da 10.– a 10000.–
+da 10.–
+
+a 3000.–
 
 da 50.–
 
 a 1000.–
-100.–
 
-100.–
+da 20.–
+
+a 300.–
+
+a 200.–
+da 100.–
 da 100.– a 10000.–
 da 10.–
-a 100.–
-20.–
--.50
-
-Cifra modificata dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
-Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
-43 Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
-44 Cifra modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
-45 Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-41
-42
-
-7
-
-760.510
-8.
-
-Corsi di formazione46
-
+da 0.50
+da 50.–
 da 50.–
 
 a 1000.–
+20.–
+a 1.50
+a 1000.–
+a 100.–
 
-Art. 8a47 Per i compiti previsti all’art. 23 del regolamento della legge cantonale di applicazione
+da 50.–
+
+a 500.–
+
+da 20.–
+
+a 300.–
+
+da 100.–
+
+a 150.–
+20.–
+
+Art. 8a18 Per i compiti previsti all’art. 23 del regolamento della legge cantonale di applicazione
 della legislazione federale sulla circolazione stradale e la tassa sul traffico pesante del 2 marzo
 1999, l’Area del supporto e del coordinamento della Divisione delle costruzioni preleva le tasse e
 fattura le spese seguenti:
@@ -734,11 +706,23 @@ b) in alternativa alla tassa di cui alla lettera a), per casi particolarmente di
 rendono necessari sopralluoghi, trasferte, perizie ecc., possono essere messe a carico del
 richiedente le spese effettive in base al tempo impiegato.
 Tassa per mancata presentazione
-1Per la mancata presentazione, senza valida giustificazione, agli esami di guida ed agli
-Art. 948
-esami dei veicoli, può essere riscossa l’intera tassa dovuta.
-2Nei casi in cui gli esami di guida o gli esami dei veicoli non possono essere svolti per cause da
-ascrivere all’utente, può essere riscossa l’intera tassa dovuta.
+1Per la mancata presentazione, senza valida giustificazione, agli esami di guida o agli
+Art. 919
+esami dei veicoli, può essere riscossa interamente o parzialmente la tassa dovuta.
+2Se gli esami di guida o gli esami dei veicoli non possono essere svolti per cause da ascrivere
+all’utente, può essere riscossa interamente o parzialmente la tassa dovuta.
+3L’ufficio tecnico della Sezione della circolazione emana le direttive di applicazione.
+Art. introdotto dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
+Art. modificato dal R 26.6.2024; in vigore dal 1.9.2024 - BU 2024, 152; precedente modifica: BU 2013,
+450.
+
+18
+19
+
+7
+
+760.510
+
 Tassa per l’allestimento della licenza di condurre
 1All’emissione della licenza per allievo conducente viene riscosso l’importo totale delle
 Art. 10
@@ -759,7 +743,7 @@ Art. 12
 tassa annuale corrispondente al periodo durante il quale il veicolo non necessita più del permesso.
 2La tassa base e le frazioni di mese non sono bonificate.
 Esonero dalle tasse
-1È concesso l’esonero dalle tasse per i veicoli dello Stato.49
+1È concesso l’esonero dalle tasse per i veicoli dello Stato.20
 Art. 13
 2È concesso l’esonero delle tasse per il rilascio del permesso speciale per i veicoli di enti privati
 chiamati ad intervenire da parte di un’Autorità cantonale.
@@ -774,23 +758,13 @@ Art. 15
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra in vigore il 1° gennaio 1993.
 Pubblicato nel BU 1992, 407.
+Allegato21
 
-Cifra introdotta dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
-Art. introdotto dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
-48 Art. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450.
-49 Cpv. modificato dal R 24.4.2024; in vigore dal 1.5.2024 - BU 2024, 112.
-46
-47
-
-8
-
-760.510
-
-Allegato50
-
+Cpv. modificato dal R 24.4.2024; in vigore dal 1.5.2024 - BU 2024, 112.
 Allegato abrogato dal R 21.12.2022; in vigore dal 1.1.2023 - BU 2022, 325; precedenti modifiche: BU
 2013, 548; BU 2016, 522; BU 2017, 479; BU 2018, 472.
 
-50
+20
+21
 
-9
+8
