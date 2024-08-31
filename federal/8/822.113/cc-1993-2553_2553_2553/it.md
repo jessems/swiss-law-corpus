@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Ordinanza 3 del 18 agosto 1993 concernente la legge sul lavoro (OLL 3) (Tutela della salute)"
 short: "OLL 3"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20151001/it/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20151001-it-xml-5.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20240901/it/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20240901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 3 <br>concernente la legge sul lavoro<br>(OLL 3)
 
 (Tutela della salute)[^1]
 
-del 18 agosto 1993 (Stato 1° ottobre 2015)
+del 18 agosto 1993 (Stato 1° settembre 2024)
 
 Il Consiglio federale svizzero
 
@@ -210,9 +210,24 @@ I posti e le attrezzature di lavoro vanno concepiti ed installati secondo princi
 
 <sup>5</sup> I posti di lavoro permanenti vanno istituiti in locali con vista sull’esterno. I locali senza finestre esterne possono essere adibiti a posti di lavoro soltanto qualora mediante particolari provvedimenti edilizi ed organizzativi sia assicurato, nell’insieme, l’adempimento delle esigenze di tutela della salute.
 
+## Sezione 3a:[^21] Utilizzazione corretta dei prodotti chimici
+
+###### Art. 24a
+
+<sup>1</sup> Il datore di lavoro deve tenere un elenco delle sostanze e dei preparati secondo la legge del 15 dicembre 2000[^22] sui prodotti chimici utilizzati nella sua azienda (prodotti chimici) ed eseguire una valutazione dei pericoli e dei rischi correlati alle attività svolte con tali prodotti. A tal fine può utilizzare il sistema di informazione e di documentazione di cui all’articolo 85 capoverso 1 lettera g dell’ordinanza 1 del 10 maggio 2000[^23] concernente la legge sul lavoro; l’utilizzazione è facoltativa.
+
+<sup>2</sup>
+
+Deve adottare secondo lo stato della tecnica tutte le misure idonee, necessarie e ragionevoli per garantire nella sua azienda l’utilizzazione corretta dei prodotti chimici nonché la protezione dei lavoratori. A tal fine procede secondo il seguente ordine di priorità (principio STOP):
+
+- a. sostituire i prodotti chimici pericolosi;
+- b. adottare misure tecniche;
+- c. adottare misure organizzative;
+- d. mettere a disposizione dispositivi di protezione individuale.
+
 ## Sezione 4: Pesi
 
-###### Art. 25[^21]
+###### Art. 25[^24]
 
 <sup>1</sup> Per evitare che i lavoratori debbano spostare manualmente pesi, il datore di lavoro adotta i debiti provvedimenti organizzativi e mette a disposizione dei lavoratori le attrezzature di lavoro appropriate, segnatamente gli equipaggiamenti meccanici.
 
@@ -234,7 +249,7 @@ I posti e le attrezzature di lavoro vanno concepiti ed installati secondo princi
 
 ###### Art. 27 Equipaggiamenti personali di protezione
 
-<sup>1</sup> Se non è possibile escludere del tutto o parzialmente danni alla salute mediante provvedimenti tecnici od organizzativi, il datore di lavoro deve fornire ai lavoratori equipaggiamenti personali di protezione ragionevoli ed efficaci. Inoltre, deve provvedere affinché tali dispositivi siano sempre in perfetto stato e pronti all’uso.[^22]
+<sup>1</sup> Se non è possibile escludere del tutto o parzialmente danni alla salute mediante provvedimenti tecnici od organizzativi, il datore di lavoro deve fornire ai lavoratori equipaggiamenti personali di protezione ragionevoli ed efficaci. Inoltre, deve provvedere affinché tali dispositivi siano sempre in perfetto stato e pronti all’uso.[^25]
 
 <sup>2</sup> Un equipaggiamento personale di protezione è destinato per principio unicamente ad uso personale. Se le circostanze esigono che un’equipaggiamento personale di protezione sia utilizzato da più persone, il datore di lavoro deve adottare i debiti provvedimenti affinché non ne risultino problemi di salute e di tutela della salute per i diversi utilizzatori.
 
@@ -312,7 +327,7 @@ dell’azienda. Il materiale di pronto soccorso dev’essere facilmente accessib
 
 ## Sezione 8: Manutenzione e pulizia
 
-###### Art. 37[^23]
+###### Art. 37[^26]
 
 <sup>1</sup> Gli edifici, i locali, i depositi, i passaggi, gli impianti d’illuminazione, d’aspirazione e di ventilazione, i posti di lavoro, le attrezzature d’esercizio, gli equipaggiamenti di protezione e le istallazioni sanitarie devono essere mantenuti puliti e in buono stato di funzionamento.
 
@@ -322,7 +337,7 @@ dell’azienda. Il materiale di pronto soccorso dev’essere facilmente accessib
 
 ###### Art. 38 Direttive
 
-<sup>1</sup> La Segreteria di Stato dell’economia[^24] può elaborare direttive sulle esigenze in materia di tutela della salute.
+<sup>1</sup> La Segreteria di Stato dell’economia[^27] può elaborare direttive sulle esigenze in materia di tutela della salute.
 
 <sup>2</sup> Prima d’emanare le direttive occorre consultare la Commissione federale del lavoro, le autorità cantonali, la Commissione federale di coordinamento per la sicurezza sul lavoro nonché altre organizzazioni interessate.
 
@@ -332,18 +347,18 @@ dell’azienda. Il materiale di pronto soccorso dev’essere facilmente accessib
 
 <sup>1</sup>
 
-Su richiesta scritta del datore di lavoro, le autorità possono autorizzare in singoli casi deroghe alle prescrizioni della presente ordinanza, se:[^25]
+Su richiesta scritta del datore di lavoro, le autorità possono autorizzare in singoli casi deroghe alle prescrizioni della presente ordinanza, se:[^28]
 
 - a. il datore di lavoro adotta altri provvedimenti altrettanto efficaci, oppure
 - b. se l’applicazione della prescrizione implicherebbe un rigore eccessivo e se la deroga è compatibile con la protezione dei lavoratori.
 
 <sup>2</sup> Prima d’inoltrare la richiesta il datore di lavoro deve consultare i lavoratori interessati o la loro rappresentanza in seno all’azienda e comunicare alle autorità il risultato di questa consultazione.
 
-###### Art. 40[^26]
+###### Art. 40[^29]
 
 ###### Art. 41 Abrogazione del diritto vigente e entrata in vigore
 
-<sup>1</sup> L’ordinanza III del 26 marzo 1969[^27] per l’esecuzione della legge federale sul lavoro nell’industria, nell’artigianato e nel commercio (Igiene e prevenzione degli infortuni nelle aziende industriali) è abrogata.
+<sup>1</sup> L’ordinanza III del 26 marzo 1969[^30] per l’esecuzione della legge federale sul lavoro nell’industria, nell’artigianato e nel commercio (Igiene e prevenzione degli infortuni nelle aziende industriali) è abrogata.
 
 <sup>2</sup> La presente ordinanza entra in vigore il 1° ottobre 1993.
 
@@ -367,10 +382,13 @@ Su richiesta scritta del datore di lavoro, le autorità possono autorizzare in s
 [^18]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
 [^19]: Abrogato dall’art. 8 dell’O del 28 ott. 2009 concernente la protezione contro il fumo passivo, con effetto dal 1° lug. 2010 (RU 2009 6289).
 [^20]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
-[^21]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
-[^22]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
-[^23]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
-[^24]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^21]: Introdotta dal n. II dell’O del 19 giu. 2024, in vigore dal 1° set. 2024 (RU 2024 316).
+[^22]: RS 813.1
+[^23]: RS 822.111
+[^24]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
 [^25]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
-[^26]: Abrogato dal n. IV 39 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^27]: [RU 1969 567, 1983 1968 art. 107 lett. a]
+[^26]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
+[^27]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^28]: Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 2015 (RU 2015 1079).
+[^29]: Abrogato dal n. IV 39 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^30]: [RU 1969 567, 1983 1968 art. 107 lett. a]
