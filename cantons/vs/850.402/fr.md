@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "fr"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/243950/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Règlement
 sur les différentes structures en faveur de la
 jeunesse *
 (RDSJe)
-du 09.05.2001 (état 01.09.2023)
+du 09.05.2001 (état 01.09.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 1 de la Constitution cantonale;
@@ -256,12 +256,13 @@ Pour délibérer valablement, une majorité de membres au moins (50% + 1)
 doit être présente.
 1
 
-Les votes ont lieu à la majorité des membres présents. En cas d’égalité, la
-voix du président est prépondérante.
+Les votes et les élections ont lieu à la majorité des membres présents. En
+cas d’égalité, la voix du président est prépondérante. *
 2
 
-Les élections se font à bulletins secrets, à la majorité simple. En cas d’éga lité des voix, le sort décide.
 3
+
+…*
 
 Art. 4g *
 
@@ -297,9 +298,6 @@ adopter le rapport d’activité, le budget et les comptes;
 mener des actions concrètes;
 adopter le règlement interne du Parlement des jeunes sur la proposition du bureau.
 
-5
-
-850.402
 Art. 4i *
 
 f) Propositions
@@ -309,6 +307,9 @@ personnes externes, mais dont la proposition est portée par un ou plusieurs
 membres.
 1
 
+5
+
+850.402
 Si la proposition est acceptée par le plénum, le dossier est attribué au bureau ou à un groupe de travail, qui présente un rapport sur ses travaux ainsi
 qu’une proposition lors d’une séance plénière ultérieure lors de laquelle une
 décision est prise.
@@ -361,9 +362,6 @@ Les membres du bureau sont rééligibles, en principe, une fois pour les
 membres de moins de 18 ans.
 2
 
-6
-
-850.402
 Art. 4l *
 
 b) Convocation
@@ -373,6 +371,9 @@ membres du bureau aussi souvent que les affaires l’exigent, mais au moins
 4 fois par an.
 1
 
+6
+
+850.402
 Art. 4m *
 
 c) Compétences
@@ -419,9 +420,6 @@ Les attributions des membres du bureau sont précisées par le règlement
 interne.
 2
 
-7
-
-850.402
 2 Commission pour la promotion et la protection de la jeunesse
 Art. 5
 
@@ -430,6 +428,9 @@ Composition
 La Commission pour la promotion et la protection de la jeunesse est composée de 9 à 15 membres représentatifs des milieux intéressés.
 1
 
+7
+
+850.402
 Ses membres sont nommés par le Conseil d'Etat pour une période de 4
 ans. Leur mandat est renouvelable deux fois.
 2
@@ -471,6 +472,12 @@ a)
 b)
 c)
 
+d)
+
+e)
+
+f)
+
 8
 
 d'approuver le plan d'action que lui présentera la Commission des
@@ -480,22 +487,17 @@ de faire le lien entre les organismes de jeunesse ou s'occupant de la
 jeunesse, notamment les associations de parents, socioculturelles et
 sportives et les organes de décision politique en collaboration avec la
 Commission des jeunes;
-
-850.402
-d)
-
-e)
-
-f)
-g)
-h)
-
 de donner son préavis sur les actes législatifs ou administratifs concernant la promotion et la protection de la jeunesse, ainsi que sur toute
 question qui lui est soumise;
 de présenter à l'autorité compétente les propositions et suggestions
 qui lui paraissent utiles, notamment au sujet de la création de nouvelles institutions ou du soutien d'institutions existantes;
 de prendre connaissance du rapport de planification des institutions
 d'éducation spécialisée du canton;
+
+850.402
+g)
+h)
+
 de prendre connaissance des concepts et des programmes de prévention concernant les jeunes;
 de donner son préavis sur toute question concernant la jeunesse
 lorsque le chef du Département le requiert.
@@ -516,8 +518,6 @@ séjournant sur le territoire valaisan.
 Art. 10
 1
 
-Partenaires
-
 Outre les parents et les enfants, les partenaires de l'Office sont:
 
 a)
@@ -530,6 +530,7 @@ g)
 h)
 i)
 j) *
+k) *
 
 les autorités judiciaires;
 les autorités de protection de l'enfant et de l'adulte;
@@ -542,15 +543,12 @@ les offices d'orientation scolaire et professionnelle;
 les centres médico-sociaux régionaux;
 les professionnels de la santé, les hôpitaux, les institutions de santé
 mentale;
-9
-
-850.402
-k) *
-
 les services officiels de la curatelle.
 
 Art. 11
 1
+
+Partenaires
 
 Mission
 
@@ -562,7 +560,11 @@ b)
 de développer des actions de prévention;
 d'assurer la protection des enfants domiciliés ou séjournant dans le
 canton;
+9
+
+850.402
 c)
+
 de surveiller le placement d'enfants conformément aux dispositions fédérales et cantonales en la matière;
 d) * de réaliser des évaluations sociales et des expertises en collaboration
 avec le Centre pour le développement et la thérapie de l'enfant et de
@@ -591,10 +593,6 @@ n) * d'assumer des mandats de garde (art. 310 CC) lorsque l'intérêt de l'enfan
 o)
 d'assumer d'autres tâches particulières lorsque l'intérêt d'un enfant
 l'exige.
-
-10
-
-850.402
 Art. 12
 1
 
@@ -603,12 +601,15 @@ L'Office est placé sous la responsabilité d'un chef d'Office cantonal. *
 Art. 13
 1
 
+10
+
 Chef d'Office *
 
 Centres régionaux
 
 L'Office est composé de centres régionaux.
 
+850.402
 Les centres régionaux se trouvent à Monthey, Martigny, Sion, Sierre, Viège
 et Brigue. Si les circonstances l'exigent, cette localisation peut être modifiée.
 2
@@ -661,9 +662,6 @@ Le collaborateur en charge du dossier, à défaut le chef de l'Office cantonal,
 est présent lors de la consultation du dossier. *
 4
 
-11
-
-850.402
 Lorsqu'une instance spécialisée souhaite accéder au dossier, l'accord
 préalable du jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - est nécessaire.
 5
@@ -673,6 +671,9 @@ conservation des données contenues dans les dossiers ainsi que l'archivage
 et la transmission des dossiers aux autorités pénales et judiciaires. *
 6
 
+11
+
+850.402
 4 Office chargé des mesures de pédagogie spécialisée
 (logopédie et psychomotricité), du conseil éducatif et de la
 psychologie scolaire *
@@ -713,9 +714,6 @@ d) * les autorités judiciaires et les autorités de protection de l'enfant et d
 l'adulte;
 e)
 les associations, les institutions, les services spécialisés privés ou publics.
-12
-
-850.402
 Art. 19
 
 Mission
@@ -726,10 +724,14 @@ des examens, des expertises, des traitements et de la formation. Lui incombent p
 
 a)
 b)
-c)
+12
 
 celles dont la visée est préventive;
 celles qui exigent les compétences d'une équipe pluridisciplinaire;
+
+850.402
+c)
+
 celles qui concernent la formation des praticiens de la santé mentale.
 
 4.2 … *
@@ -761,9 +763,6 @@ troubles du développement (psychiques, relationnels, comportementaux, logopédi
 e)
 formation: les stages pratiques pour logopédistes, psychomotriciens et
 psychologues; les stages de formation pour psychothérapeutes.
-13
-
-850.402
 Art. 21 *
 
 …
@@ -775,7 +774,9 @@ Art. 22 *
 Art. 23 *
 
 …
+13
 
+850.402
 4.3 … *
 Art. 24
 1
@@ -810,9 +811,6 @@ Art. 26a * Coordinateur pédago-thérapeutique
 Le responsable de centre est assisté d'un coordinateur pédago-thérapeutique.
 1
 
-14
-
-850.402
 Art. 27
 
 Qualification professionnelle
@@ -820,7 +818,7 @@ Qualification professionnelle
 Les collaborateurs du CDTEA sont notamment des logopédistes, des psychologues, des psychomotriciens et des psychothérapeutes. Ils doivent posséder une formation théorique et pratique correspondant à leur fonction. Il
 leur incombe d'actualiser régulièrement leurs connaissances et compétences par une formation continue. Des directives internes, coordonnées
 avec les dispositions des associations faîtières de ces professions au niveau
-national, règlent le perfectionnement et la formation continue au sein du CDTEA.
+national, règlent le perfectionnement et la formation continue au sein du CD TEA.
 1
 
 Art. 28
@@ -831,6 +829,9 @@ Le dossier au nom de l'enfant ou du jeune est conservé jusqu'à sa majorité. D
 intervention et l'archivage ou la destruction du dossier. *
 1
 
+14
+
+850.402
 L'enfant ou le jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - a(ont) le droit de consulter le dossier et de
 s'en faire expliquer le contenu. Ce droit ne s'étend pas aux données concernant des tiers ou provenant de tiers couvertes par le secret professionnel
 et/ou le secret de fonction. Le collaborateur en charge du dossier, à défaut
@@ -860,9 +861,7 @@ Art. 32 *
 Art. 33 *
 
 …
-15
 
-850.402
 4a Secteur chargé des réseaux d'accueil à la journée *
 Art. 33a * Secteur compétent
 Le secteur chargé des réseaux d'accueil à la journée au sens des articles
@@ -875,6 +874,9 @@ homogène des réseaux d'accueil à la journée sur le territoire cantonal et
 d'exercer la haute surveillance des structures d'accueil à la journée.
 2
 
+15
+
+850.402
 Art. 33b * Partenaires
 1
 
@@ -911,11 +913,8 @@ d'accueil à la journée en collaboration avec les établissements de formation;
 Art. 33d * Responsable cantonal
 1
 
-16
-
 Un responsable cantonal est nommé.
 
-850.402
 5 Médiateur
 Art. 34
 
@@ -938,6 +937,9 @@ Il nomme une personne par région linguistique. Des suppléants peuvent
 être nommés.
 2
 
+16
+
+850.402
 Le médiateur peut notamment recevoir des plaintes concernant un éventuel comportement professionnel incorrect d'un collaborateur d'une institution ou d'un service s'occupant d'enfants. En ce cas, il n'entre en matière
 que si la plainte a préalablement été portée à la connaissance du supérieur
 hiérarchique du collaborateur concerné.
@@ -974,9 +976,6 @@ Le médiateur peut recourir à tout moyen qui lui semble raisonnablement
 utile à résoudre le différend qui sépare les parties.
 3
 
-17
-
-850.402
 4
 
 Les parties doivent comparaître personnellement.
@@ -995,6 +994,9 @@ perçu. Le chef du Service peut y renoncer ou le réduire si les circonstances
 le justifient.
 1
 
+17
+
+850.402
 6 Protection des enfants à l'égard des représentations
 cinématographiques et autres supports médiatiques
 Art. 40
@@ -1026,9 +1028,6 @@ Lors de ces séances, la projection de publicité pour l'alcool ou le tabac ains
 offenser la décence sexuelle ou à traumatiser les enfants sont interdits.
 4
 
-18
-
-850.402
 Lorsque le genre de films projetés le justifie, le Département peut interdire
 la projection de films à des enfants n'ayant pas 18 ans révolus, notamment
 lorsque le film projeté est de nature à perturber leur sensibilité ou leur jugement, soit en raison de son caractère violent ou pornographique, soit parce
@@ -1053,8 +1052,11 @@ par le Conseil d'Etat. Leur mandat peut être renouvelé.
 
 3
 
+18
+
 Le Département peut adjoindre à la Commission un ou plusieurs experts.
 
+850.402
 4
 
 Le secrétariat de la Commission est assuré par le Département.
@@ -1086,9 +1088,6 @@ Les membres de la Commission sont tenus au secret de fonction.
 
 Un rapport d'activité est remis annuellement au Département.
 
-19
-
-850.402
 Art. 44
 
 Obligations des exploitants de cinéma permanent et autres organisateurs de représentations cinématographiques
@@ -1115,6 +1114,9 @@ Les frais de la projection des films devant être visionnés par la Commission
 sont à la charge de l'exploitant ou du loueur.
 1
 
+19
+
+850.402
 Le Département peut mettre à la charge de l'exploitant ou du loueur les
 frais de la Commission lorsque, par la faute de l'un d'eux, la Commission se
 réunit mais ne peut pas prendre de décision.
@@ -1582,6 +1584,18 @@ Art. 33d
 
 introduit
 
+21.08.2024 01.09.2024
+
+Art. 4f al. 2
+
+modifié
+
+21.08.2024 01.09.2024
+
+Art. 4f al. 3
+
+abrogé
+
 Source
 publication
 RO/AGS 2023104
@@ -1603,6 +1617,8 @@ RO/AGS 2023104
 RO/AGS 2023104
 RO/AGS 2023104
 RO/AGS 2023104
+RO/AGS 2024090
+RO/AGS 2024090
 
 23
 
@@ -1658,6 +1674,14 @@ Art. 4f
 
 08.11.2023 01.09.2023
 
+Art. 4f al. 2
+
+21.08.2024 01.09.2024
+
+Art. 4f al. 3
+
+21.08.2024 01.09.2024
+
 Art. 4g
 
 08.11.2023 01.09.2023
@@ -1702,14 +1726,6 @@ Art. 10 al. 1, j)
 
 08.11.2023 01.09.2023
 
-Art. 10 al. 1, k)
-
-08.11.2023 01.09.2023
-
-Art. 11 al. 1, d)
-
-08.11.2023 01.09.2023
-
 24
 
 Source
@@ -1737,6 +1753,10 @@ introduit
 RO/AGS 2023104
 introduit
 RO/AGS 2023104
+modifié
+RO/AGS 2024090
+abrogé
+RO/AGS 2024090
 introduit
 RO/AGS 2023104
 introduit
@@ -1756,10 +1776,6 @@ RO/AGS 2023104
 modifié
 RO/AGS 2023104
 modifié
-RO/AGS 2023104
-modifié
-RO/AGS 2023104
-introduit
 RO/AGS 2023104
 modifié
 RO/AGS 2023104
@@ -1770,6 +1786,18 @@ Elément
 Adoption
 
 Entrée en vigueur Modification
+
+Art. 10 al. 1, k)
+
+08.11.2023 01.09.2023
+
+introduit
+
+Art. 11 al. 1, d)
+
+08.11.2023 01.09.2023
+
+modifié
 
 Art. 11 al. 1, e)
 
@@ -1921,18 +1949,6 @@ Art. 21
 
 abrogé
 
-Art. 22
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 23
-
-08.11.2023 01.09.2023
-
-abrogé
-
 Source
 publication
 RO/AGS 2023104
@@ -1969,6 +1985,18 @@ RO/AGS 2023104
 Elément
 
 Adoption
+
+Art. 22
+
+08.11.2023 01.09.2023
+
+abrogé
+
+Art. 23
+
+08.11.2023 01.09.2023
+
+abrogé
 
 Titre 4.3
 
@@ -2090,6 +2118,8 @@ Entrée en vigueur Modification
 
 Source
 publication
+RO/AGS 2023104
+RO/AGS 2023104
 RO/AGS 2023104
 RO/AGS 2023104
 RO/AGS 2023104

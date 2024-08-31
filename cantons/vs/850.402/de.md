@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/243950/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 über die verschiedenen Einrichtungen für die
 Jugend *
 (RüvEJ)
-vom 09.05.2001 (Stand 01.09.2023)
+vom 09.05.2001 (Stand 01.09.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
@@ -251,14 +251,13 @@ Um beschlussfähig zu sein, muss mindestens eine Mehrheit der Mitglieder
 (50% + 1) anwesend sein.
 1
 
-Bei Abstimmungen gilt das Mehrheitsprinzip der anwesenden Mitglieder.
-Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der
-Stichentscheid zu.
+Bei Abstimmungen und Wahlen gilt das Mehrheitsprinzip der anwesenden
+Mitglieder. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu. *
 2
 
-Die Wahlen erfolgen in geheimer Abstimmung mit einfacher Mehrheit. Bei
-Stimmengleichheit entscheidet das Los.
 3
+
+…*
 
 Art. 4g *
 
@@ -279,20 +278,20 @@ a)
 b)
 
 c)
+d)
 
 das Büro aus den Reihen der Mitglieder für die gesamte Zweijahresperiode oder bis zum Ende des Mandats wählen (Art. 4c Abs. 1);
 aus den Reihen der Mitglieder Arbeitsgruppen bilden, um bestimmte
 Themen zu untersuchen, dem Büro einen Bericht und Vorschläge zu
 unterbreiten und die getroffenen Beschlüsse vorzubereiten oder umzusetzen;
 ein Tätigkeitsprogramm für das kommende Jahr erstellen, insbesondere zu aktuellen Themen im Zusammenhang mit der Jugendpolitik;
+Tätigkeitsbericht, Budget und Jahresrechnung verabschieden;
 5
 
 850.402
-d)
 e)
 f)
 
-Tätigkeitsbericht, Budget und Jahresrechnung verabschieden;
 konkrete Massnahmen ergreifen;
 das interne Reglement des Jugendparlaments auf Antrag des Büros
 verabschieden.
@@ -349,17 +348,15 @@ Das Büro ist das ausführende Organ des Parlaments. Es setzt sich zusammen aus:
 a)
 b)
 c)
+d)
 6
 
 der Präsidentin oder dem Präsidenten;
 2 Vizepräsidentinnen oder Vizepräsidenten;
 der Sekretärin oder dem Sekretär;
-
-850.402
-d)
-
 der Kassierin oder dem Kassier.
 
+850.402
 Die Mitglieder des Büros können grundsätzlich einmal wiedergewählt werden, wenn die Mitglieder unter 18 Jahre alt sind.
 2
 
@@ -410,13 +407,14 @@ die Dienststelle regelmässig über seine Projekte und Tätigkeiten informieren,
 Einladungen zuhanden des Jugendparlaments annehmen;
 die Jugendparlamentsmitglieder regelmässig über laufende Geschäfte
 informieren.
-7
 
-850.402
 Die Zuständigkeiten der Mitglieder des Büros sind im internen Reglement
 aufgeführt.
 2
 
+7
+
+850.402
 2 Kommission zur Jugendförderung und zum Jugendschutz
 Art. 5
 
@@ -464,15 +462,17 @@ hat namentlich folgende Aufgaben:
 
 a)
 b)
+c)
 
 8
 
 die Genehmigung des Aktionsplanes, welcher von der Jugendkommission vorgestellt wird;
 den Jugenddelegierten bei der Durchführung der Jugendpolitik unterstützen;
+in Zusammenarbeit mit der Jugendkommission die Verbindung zwischen den Jugendorganisationen und solchen die sich mit der Jugend
+befassen, namentlich die Elternvereinigungen, soziokulturelle und
+sportliche Vereine, und den politischen Entscheidungsorganen sicherzustellen;
 
 850.402
-c)
-
 d)
 
 e)
@@ -481,9 +481,6 @@ f)
 g)
 h)
 
-in Zusammenarbeit mit der Jugendkommission die Verbindung zwischen den Jugendorganisationen und solchen die sich mit der Jugend
-befassen, namentlich die Elternvereinigungen, soziokulturelle und
-sportliche Vereine, und den politischen Entscheidungsorganen sicherzustellen;
 ihre Vormeinung zu gesetzgeberischen Entwürfen und Verwaltungsakten bezüglich der Jugendförderung und dem Jugendschutz abgeben
 sowie zu allen ihr unterbreiteten Fragen Stellung beziehen;
 an die zuständige Behörde die Vorschläge und Anregungen vorbringen, welche ihr zweckmässig erscheinen, namentlich zur Schaffung
@@ -519,6 +516,9 @@ d)
 e)
 f)
 g)
+h)
+i)
+j) *
 
 die Gerichtsbehörden;
 die Kindes- und Erwachsenenschutzbehörden;
@@ -527,18 +527,15 @@ die Schulbehörden und die Lehrerschaft;
 die Vereine und Stiftungen für die Kinderhilfe;
 die Jugendorganisationen;
 die Elternvereine, die soziokulturellen und sportlichen Vereine;
-9
-
-850.402
-h)
-i)
-j) *
-k) *
-
 die Amtsstelle für die Studien- und Berufsberatung;
 die sozialmedizinischen Regionalzentren;
 die Gesundheitsfachleute, die Spitäler, die Institutionen für psychische
 Gesundheit;
+9
+
+850.402
+k) *
+
 die Berufsbeistandschaften.
 
 Art. 11
@@ -578,12 +575,13 @@ l)
 im Rahmen seiner Möglichkeiten die Beiratsvertretung im Interesse
 des Kindes wahrzunehmen;
 m) * die Notplatzierungen im Sinne von Artikel 23 JG vorzunehmen;
-10
-
-850.402
 n) * die Obhut (Art. 310 ZGB) im Interesse des Kindes sicherzustellen;
 o)
 weitere Sonderaufgaben im Interesse des Kindes wahrnehmen.
+
+10
+
+850.402
 Art. 12
 1
 
@@ -639,9 +637,6 @@ Erreichung der Mündigkeit aufbewahrt. In allen Fällen müssen mindestens
 10 Jahre zwischen dem letzten Eintrag und der Archivierung oder Vernichtung der Akte verstrichen sein. *
 1
 
-11
-
-850.402
 Der junge Mensch, der urteilsfähig ist - im gegenteiligen Falle die Eltern
 oder der gesetzliche Vertreter - hat das Recht, Einblick in die Akte zu nehmen und sich den Inhalt erklären zu lassen.
 2
@@ -649,6 +644,9 @@ oder der gesetzliche Vertreter - hat das Recht, Einblick in die Akte zu nehmen u
 Dieses Recht erstreckt sich nicht auf Angaben von oder betreffend Drittpersonen, welche der beruflichen oder behördlichen Geheimhaltungspflicht unterstehen.
 3
 
+11
+
+850.402
 Der mit der Aktenführung beauftragte Mitarbeiter, bei dessen Abwesenheit
 der Chef der kantonalen Amtsstelle, ist anwesend bei der Konsultation der
 Akte. *
@@ -680,11 +678,8 @@ Diese Amtsstelle wird beauftragt durch präventive und ambulante therapeutische 
 
 3
 
-12
-
 Der Chef des ZET untersteht direkt dem Dienstchef. *
 
-850.402
 Art. 18
 
 Partner
@@ -701,9 +696,14 @@ die Lehrerschaft und die Schulbehörden;
 die Gesundheitsfachleute, die Spitäler, die Institutionen für psychische
 Gesundheit;
 d) * die Gerichts- und die Kindes- und Erwachsenenschutzbehörden;
+12
+
+850.402
 e)
+
 die Vereinigungen, die Institutionen, die privaten und öffentlichen
 Fachleute.
+
 Art. 19
 
 Auftrag
@@ -734,20 +734,18 @@ beziehungsmässige, verhaltensbezogene, psychomotorische, der gesprochenen und g
 Kindsmisshandlung; die Aus-, Weiterbildung und ,Aufsicht der schulischen Mediatoren für den Kanton Wallis;
 b) * Aufsicht und Beratung: die Erziehungsberatung für Eltern; die strukturierte oder gelegentliche Zusammenarbeit mit der Schule (Kindergarten, Primarschule, Orientierungsschule, Mittelschule und Berufsschule), den Einrichtungen für die familienexterne Tagesbetreuung von Kindern, den sozialpädagogischen Einrichtungen, den heilpädagogischen
 Institutionen, den im Sozialbereich tätigen Fachleuten; die Bereitschaftsdienst während der Öffnungszeiten;
-13
-
-850.402
-c) *
-
-d)
-
-e)
-
-Abklärungen und Expertisen: Psychologische Tests und Psychodiagnostik; die psychologischen, logopädischen und psychomotorischen
+c) * Abklärungen und Expertisen: Psychologische Tests und Psychodiagnostik; die psychologischen, logopädischen und psychomotorischen
 Abklärungen; die Expertisen betreffend die Entwicklungsstörungen, die
 Situation von Risikofamilien, die verschiedenen Formen der Kindsmisshandlung und die Anhörung des Kindes und des Jugendlichen in
 Zusammenarbeit mit dem Amt für Kindesschutz und/oder auf Verlangen der dafür zuständigen Behörden; Teilnahme an den audiovisuellen
 Befragungen als definierte Fachperson im Sinne von Artikel 154 Absatz 4 Buchstabe d StPO;
+13
+
+850.402
+d)
+
+e)
+
 Konsultation und Therapie: die Therapien und die Konsultationen bezüglich Entwicklungsstörungen (psychische, beziehungsmässige, verhaltensbezogene, logopädische, psychomotorische und lernpsychologische); die Einzel-, Familien- und Gruppenpsychotherapien; die
 psychologische Unterstützung von Gewaltopfern;
 Ausbildung: die Praktika für Logopäden, Psychologen, Psychomotoriktherapeuten sowie Ausbildungspraktika für Psychotherapeuten.
@@ -787,9 +785,6 @@ pädagogisch-therapeutischen Massnahmen, insbesondere die Logopädie,
 gemäss dem Prinzip der Nähe bedient. *
 2
 
-14
-
-850.402
 Art. 26
 
 Leiter der Zentren *
@@ -801,6 +796,9 @@ Art. 26a * Pädagogisch-therapeutischer Koordinator
 Der Leiter des Zentrums wird von einem pädagogisch-therapeutischen Koordinator unterstützt.
 1
 
+14
+
+850.402
 Art. 27
 
 Berufliche Qualifikationen
@@ -840,9 +838,7 @@ Zustimmung des jungen Menschen, der urteilsfähig ist - andernfalls der Eltern o
 Art. 29 *
 
 …
-15
 
-850.402
 Art. 30 *
 
 …
@@ -858,7 +854,9 @@ Art. 32 *
 Art. 33 *
 
 …
+15
 
+850.402
 4a Bereich Tagesbetreuung *
 Art. 33a * Zuständiger Bereich
 Der Bereich Tagesbetreuung ist im Sinne von Artikel 30 und folgenden JG
@@ -895,7 +893,7 @@ a)
 
 b)
 c)
-16
+d)
 
 die Gemeinden und Tageselternvereine bei der Planung und Einrichtung eines Netzwerks der familienergänzenden Betreuung zu beraten
 und zu unterstützen;
@@ -903,18 +901,17 @@ die Tagesbetreuungsstrukturen zu bewerten, zu genehmigen und zu
 überwachen;
 die Verantwortlichen von Tagesbetreuungsstrukturen bei der Erfüllung
 ihrer Aufgaben zu beraten und zu unterstützen;
-
-850.402
-d)
-
 die Weiterbildung des pädagogischen Personals in den Tagesbetreuungsstrukturen in Zusammenarbeit mit den Bildungseinrichtungen zu
 gewährleisten.
 
 Art. 33d * Kantonaler Leiter
 1
 
+16
+
 Es wird ein kantonaler Leiter ernannt.
 
+850.402
 5 Mediator
 Art. 34
 
@@ -957,9 +954,6 @@ Amtsgeheimnis
 Der Mediator und sein Stellvertreter sind an das Amtsgeheimnis für diejenigen Informationen gebunden, welche sie im Rahmen ihrer Mediationstätigkeit zur Kenntnis nehmen.
 1
 
-17
-
-850.402
 Art. 38
 
 Verfahren
@@ -971,6 +965,9 @@ Der Mediator lädt nach Erhalt der Klage die Parteien ein. Die Vorladung,
 welche sich an die von der Klage betroffenen Berufsleute richtet, enthält eine summarische Begründung der Klage.
 2
 
+17
+
+850.402
 Der Mediator kann beliebige Mittel zu Hilfe ziehen, sofern dies vernünftigerweise zur Lösung der Differenzen führt, welche die Parteien entzweien.
 3
 
@@ -1013,9 +1010,6 @@ Das Departement legt das Zutrittsalter und das vorgeschlagene gesetzliche
 Alter der Kinder für Filmaufführungen auf Vormeinung der Kommission fest.
 1
 
-18
-
-850.402
 Ab Jahresbeginn, in dem sie das 7. Altersjahr erreichen, können die Kinder
 an Filmvorführungen teilnehmen, welche ausdrücklich für sie bestimmt sind
 oder solche, die einen instruktiven oder erzieherischen Charakter aufweisen.
@@ -1025,6 +1019,9 @@ Ab Jahresbeginn, in dem sie das 12. Altersjahr erreichen, werden die Kinder zur 
 Gewalt- oder Erotikszenen beinhalten, welche geeignet wären, Kinder in ihrem Schamgefühl zu verletzen.
 3
 
+18
+
+850.402
 Während diesen Vorführungen sind die Ausstrahlung von Alkohol- oder Tabakwerbung sowie die Publikation von Szenen oder Texten, welche die
 Gewalt preisen, den sexuellen Anstand verletzen oder das Kind traumatisieren, verboten.
 4
@@ -1069,9 +1066,6 @@ Die Kommission gibt dem Departement eine begründete Vormeinung bezüglich des g
 Kinder zu Filmvorführungen in Kinosälen.
 2
 
-19
-
-850.402
 Um Kontrollen vorzunehmen haben die Kommissionsmitglieder sowie die
 eigens vom Staatsrat bezeichneten kantonalen Beamten, mittels Vorzeigen
 eines vom Departement ausgestellten Ausweises freien Zugang zu allen
@@ -1085,7 +1079,9 @@ Die Kommissionsmitglieder sind an das Amtsgeheimnis gebunden.
 5
 
 Dem Departement ist jährlich ein Tätigkeitsbericht zu unterbreiten.
+19
 
+850.402
 Art. 44
 
 Verpflichtungen eines Kinobetriebsführers und anderer Organisatoren von Filmaufführungen
@@ -1123,11 +1119,8 @@ der beiden keine Entscheidung gefällt werden kann.
 
 3
 
-20
-
 Das Departement kann einen Kostenvorschuss verlangen.
 
-850.402
 Art. 46
 
 Sanktionen
@@ -1147,9 +1140,9 @@ dem Gesetz in Kraft.
 
 2
 
-Das Departement ist mit dem Vollzug dieses Reglements beauftragt.
+20
 
-21
+Das Departement ist mit dem Vollzug dieses Reglements beauftragt.
 
 850.402
 
@@ -1207,8 +1200,6 @@ Beschluss
 08.11.2023
 08.11.2023
 
-22
-
 Inkrafttreten
 01.06.2001
 01.09.2023
@@ -1421,6 +1412,8 @@ RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
 
+21
+
 850.402
 Beschluss
 08.11.2023
@@ -1443,6 +1436,10 @@ Beschluss
 08.11.2023
 08.11.2023
 08.11.2023
+21.08.2024
+21.08.2024
+
+22
 
 Inkrafttreten
 01.09.2023
@@ -1465,6 +1462,8 @@ Inkrafttreten
 01.09.2023
 01.09.2023
 01.09.2023
+01.09.2024
+01.09.2024
 
 Element
 Art. 23
@@ -1487,6 +1486,8 @@ Art. 33a
 Art. 33b
 Art. 33c
 Art. 33d
+Art. 4f Abs. 2
+Art. 4f Abs. 3
 
 Änderung
 aufgehoben
@@ -1509,8 +1510,280 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
 
 Quelle Publikation
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2024-090
+RO/AGS 2024-090
+
+850.402
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Erlasstitel
+Ingress
+Art. 2 Abs. 1
+Art. 4 Abs. 1, e)
+Titel 1a
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 4e
+Art. 4f
+Art. 4f Abs. 2
+Art. 4f Abs. 3
+Art. 4g
+Art. 4h
+Art. 4i
+Art. 4j
+Art. 4k
+Art. 4l
+Art. 4m
+Art. 5 Abs. 3
+Art. 6 Abs. 1
+Art. 10 Abs. 1, b)
+Art. 10 Abs. 1, j)
+Art. 10 Abs. 1, k)
+Art. 11 Abs. 1, d)
+Art. 11 Abs. 1, e)
+Art. 11 Abs. 1, j)
+Art. 11 Abs. 1, k)
+Art. 11 Abs. 1, m)
+Art. 11 Abs. 1, n)
+Art. 12
+Art. 12 Abs. 1
+Art. 14
+Art. 14 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 4
+Art. 16 Abs. 6
+Titel 4
+Titel 4.1
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a)
+Art. 17 Abs. 1, b)
+Art. 17 Abs. 3
+Art. 18 Abs. 1, d)
+Titel 4.2
+Art. 20
+Art. 20 Abs. 1, a)
+Art. 20 Abs. 1, b)
+Art. 20 Abs. 1, c)
+
+Beschluss
+09.05.2001
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+21.08.2024
+21.08.2024
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+08.11.2023
+
+Inkrafttreten
+01.06.2001
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2024
+01.09.2024
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+
+Quelle Publikation
+BO/Abl. 20/2001
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2024-090
+RO/AGS 2024-090
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
+RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
@@ -1535,277 +1808,9 @@ RO/AGS 2023-104
 23
 
 850.402
-
-Änderungstabelle - Nach Artikel
 Element
-Erlass
-Erlasstitel
-Ingress
-Art. 2 Abs. 1
-Art. 4 Abs. 1, e)
-Titel 1a
-Art. 4a
-Art. 4b
-Art. 4c
-Art. 4d
-Art. 4e
-Art. 4f
-Art. 4g
-Art. 4h
-Art. 4i
-Art. 4j
-Art. 4k
-Art. 4l
-Art. 4m
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 10 Abs. 1, b)
-Art. 10 Abs. 1, j)
-Art. 10 Abs. 1, k)
-Art. 11 Abs. 1, d)
-Art. 11 Abs. 1, e)
-Art. 11 Abs. 1, j)
-Art. 11 Abs. 1, k)
-Art. 11 Abs. 1, m)
-Art. 11 Abs. 1, n)
-Art. 12
-Art. 12 Abs. 1
-Art. 14
-Art. 14 Abs. 1
-Art. 16 Abs. 1
-Art. 16 Abs. 4
-Art. 16 Abs. 6
-Titel 4
-Titel 4.1
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a)
-Art. 17 Abs. 1, b)
-Art. 17 Abs. 3
-Art. 18 Abs. 1, d)
-Titel 4.2
-Art. 20
-Art. 20 Abs. 1, a)
-Art. 20 Abs. 1, b)
-Art. 20 Abs. 1, c)
 Art. 21
 Art. 22
-
-24
-
-Beschluss
-09.05.2001
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-
-Inkrafttreten
-01.06.2001
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 20/2001
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-
-850.402
-Element
 Art. 23
 Titel 4.3
 Art. 24
@@ -1827,7 +1832,11 @@ Art. 33b
 Art. 33c
 Art. 33d
 
+24
+
 Beschluss
+08.11.2023
+08.11.2023
 08.11.2023
 08.11.2023
 08.11.2023
@@ -1870,8 +1879,12 @@ Inkrafttreten
 01.09.2023
 01.09.2023
 01.09.2023
+01.09.2023
+01.09.2023
 
 Änderung
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 Titel geändert
@@ -1914,5 +1927,5 @@ RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
-
-25
+RO/AGS 2023-104
+RO/AGS 2023-104
