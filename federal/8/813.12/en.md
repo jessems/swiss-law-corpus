@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinance of 18 May 2005 on the Placing on the Market and Handling of Biocidal Products (Ordinance on Biocidal Products, OBP)"
 short: "OBP"
 lang: "en"
-version: "2024-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240615/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240615-en-xml-5.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240901/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240901-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Placing on the Market and Handling of Biocidal Products
 
 (Ordinance on Biocidal Products, OBP)
 
-of 18 May 2005 (Status as of 15 June 2024)
+of 18 May 2005 (Status as of 1 September 2024)
 
 The Swiss Federal Council,
 
@@ -37,7 +37,9 @@ This Ordinance regulates:
   - 1. the types of authorisation, including the recognition of authorisations of a Member State of the European Union (EU) or the European Free Trade Association (EFTA) and of Union authorisations, and including parallel trade in biocidal products,
   - 2. the authorisation procedures,
   - 3. the protection and use of owners’ data from previous applications for the benefit of subsequent applicants,
-  - 4. classification, packaging, labelling and the safety data sheet;
+
+- 4. classification, packaging, labelling and the safety data sheet;
+
 - b. particular aspects of the handling of biocidal products and treated articles.
 
 ###### Art. 1a[^6] Scope
@@ -59,7 +61,7 @@ This Ordinance does not apply to:
 
 <sup>4</sup> For imported biocidal products and treated articles that are simply relabelled and exported otherwise unmodified, Articles 42 and 45 apply.[^11]
 
-<sup>5</sup> For biocidal products and treated articles that are exported and which contain hazardous substances or preparations, the PIC Ordinance of 10 November 2004[^12] applies.[^13]
+- [tab] <sup>5</sup> For biocidal products and treated articles that are exported and which contain hazardous substances or preparations, the PIC Ordinance of 10 November 2004[^12] applies.[^13]
 
 ###### Art. 1b[^14] Changes to this Ordinance and priority of international treaties
 
@@ -458,8 +460,7 @@ A biocidal product shall be granted authorisation A<sub>N</sub> provided the app
 
 - a. no unacceptable effects on humans, animals or the environment are to be expected from it or its residues; and
 - b. in the case of a wood preservative or a disinfectant: it is sufficiently effective.
-
-<sup>2</sup> It shall only be authorised for placing on the market for use by the general public if it has none of the properties mentioned in Article 11*d*.[^101]
+- [tab] <sup>2</sup> It shall only be authorised for placing on the market for use by the general public if it has none of the properties mentioned in Article 11*d*.[^101]
 
 ###### Art. 13a Authorisation for parallel trade
 
@@ -475,8 +476,7 @@ A biocidal product shall be considered identical to the reference product if the
 - b. The products are identical in specification and content in respect of the active substances and the type of formulation.
 - c. The products are identical in respect of the non-active substances present.
 - d. The products are either the same or equivalent in packaging size, material or form, in terms of the potential adverse impact on human health, animal health or the environment.
-
-<sup>3</sup> The authorisation for parallel trade shall contain the same conditions for placing on the market and use as in the authorisation for the reference product.[^103]
+- [tab] <sup>3</sup> The authorisation for parallel trade shall contain the same conditions for placing on the market and use as in the authorisation for the reference product.[^103]
 
 ## Section 3a[^104] Liability Guarantee for Biocidal Products with Microorganisms
 
@@ -1203,9 +1203,8 @@ The documentation shall include as a minimum:
 
 <sup>3</sup> The manufacturer shall store production batch samples.
 
-<sup>4</sup> The documentation and the samples must be retained in accordance with Article 45 paragraph 2 of the ChemO[^202].[^203]
-
-<sup>5</sup> Safety data sheets must be retained in accordance with Article 23 ChemO.[^204]
+- [tab] <sup>4</sup> The documentation and the samples must be retained in accordance with Article 45 paragraph 2 of the ChemO[^202].[^203]
+- [tab] <sup>5</sup> Safety data sheets must be retained in accordance with Article 23 ChemO.[^204]
 
 # Chapter 6 Handling of Biocidal Products
 
@@ -2172,8 +2171,8 @@ Products used for the disinfection and preservation of human or animal corpses, 
 [^264]: Amended by Annex No 1 of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
 [^265]: Inserted by Annex No 1 of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
 [^266]: SR 813.11
-[^267]: The list of active substances suitable for the simplified procedure is not published in the Official Compilation. The list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 1. The version of 1 Sept. 2021 applies.
-[^268]: The content of this Annex is only published in the AS or the SR by reference. It is available at: https://fedlex.data.admin.ch/eli/oc/2024/211 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The Union list of approved active substances applies in its version of 15 June 2024.
+[^267]: Only a reference to the content of this Annex is published in the AS and SR. The content can be accessed at: https://fedlex.data.admin.ch/eli/oc/2024/405 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The version of the list of active substances suitable for the simplified procedure of 1 Sept. 2024 applies.
+[^268]: Only a reference to the content of this Annex is published in the AS or the SR. It is available at: https://fedlex.data.admin.ch/eli/oc/2024/405 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The Union list of approved active substances applies in its version of 1 September 2024.
 [^269]: See footnote to Art. 1b para. 3.
 [^270]: SR 814.600
 [^271]: SR 814.610

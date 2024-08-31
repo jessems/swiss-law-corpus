@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2024-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240615/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240615-it-xml-7.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione sul mercato e <br>l’utilizzazione di b
 
 (Ordinanza sui biocidi, OBioc)
 
-del 18 maggio 2005 (Stato 15 giugno 2024)
+del 18 maggio 2005 (Stato 1° settembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -1479,11 +1479,11 @@ Allegato 1
 
 (art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1, 10 cpv. 1, 11 cpv. 2 e 3, 11*h* lett. a,<br>22, 31 cpv. 1 e 62*c* cpv. 1)
 
-# Elenco dei principi attivi ai quali può essere applicata la procedura semplificata[^265]
+# Elenco dei principi attivi ai quali può essere applicata la procedura semplificata<sup>[^265]</sup>
 
 Allegato 2
 
-(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,<br>31 cpv. 1, 62 cpv. 2, 62*c*cpv. 1)
+(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,<br>31 cpv. 1, 62 cpv. 2 e 62*c*cpv. 1)
 
 # Elenco dell’Unione contenente i principi attivi approvati<sup>[^266]</sup>
 
@@ -1929,274 +1929,274 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^2]: RS 814.01
 [^3]: RS 814.91
 [^4]: RS 946.51
-[^5]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^6]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^5]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^6]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^7]: RS 916.307
 [^8]: RS 817.02. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2017.
-[^9]: Abrogata dal n. III 2 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
-[^10]: Introdotto dal n. III 2 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^9]: Abrogata dalla cifra III n. 2 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+[^10]: Introdotto dalla cifra III n. 2 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^11]: RS 814.82
-[^12]: Introdotto dal n. III 2 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^13]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^12]: Introdotto dalla cifra III n. 2 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^13]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^14]: Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi, GU L 167 del 27.6.2012, pag. 1; modificato da ultimo dal regolamento (UE) n. 2021/525, GU L 106 del 26.3.2021, pag. 3.
 [^15]: Nuovo testo giusta l’all. n. 1 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^16]: www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > ARR Svizzera-UE
-[^17]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^18]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^19]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^17]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^18]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^19]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 [^20]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata da ultimo dalla direttiva 2013/21/UE, GU L 158 del 10.6.2013, pag. 240.
 [^21]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata da ultimo dalla direttiva 2013/21/UE, GU L 158 del 10.6.2013, pag. 240.
 [^22]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) n. 944/2013, GU L 261 del 3.10.2013, pag. 5.
-[^23]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^23]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^24]: Regolamento (CE) n. 850/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo agli inquinanti organici persistenti e che modifica la direttiva 79/117/CEE, GU L 158 del 30.4.2004, pag. 7; modificato da ultimo dal regolamento (UE) n. 519/2012, GU L 159 del 20.6.2012, pag. 1.
 [^25]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) n. 474/2014, GU L 136 del 9.5.2014, pag. 19.
 [^26]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^27]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^28]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^29]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^30]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^31]: Introdotto dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^27]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^28]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^29]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^30]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^31]: Introdotto dalla cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^32]: RS 814.201
-[^33]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^34]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^33]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^34]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^35]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^36]: RS 814.912
 [^37]: RS 814.911
 [^38]: RS 451.61
 [^39]: Introdotto dall’all. n. 3 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^40]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^40]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^41]: RS 814.81
 [^42]: RS 814.912
 [^43]: RS 814.911
-[^44]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^45]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^46]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^47]: Abrogato dal n. I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
-[^48]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^49]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^44]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^45]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^46]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^47]: Abrogato dalla cifra I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
+[^48]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^49]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^50]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^51]: Nuovo testo giusta il n. I dell’O dell’UFSP del 5 set. 2023, in vigore dal 1° ott. 2023 (RU 2023 518).
+[^51]: Nuovo testo giusta la cifra I dell’O dell’UFSP del 5 set. 2023, in vigore dal 1° ott. 2023 (RU 2023 518).
 [^52]: Regolamento delegato (UE) n. 1062/2014 della Commissione, del 4 agosto 2014, relativo al programma di lavoro per l’esame sistematico di tutti i principi attivi contenuti nei biocidi di cui al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, GU L 294 del 10.10.2014, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2022/825, GU L 147 del 30.5.2022, pag. 3.
-[^53]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^53]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^54]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^55]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^56]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^57]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^58]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^59]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^55]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^56]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^57]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^58]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^59]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 [^60]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^61]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^61]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^62]: La correzione del 24 set. 2019 concerne soltanto il testo tedesco (RU 2019 3037).
-[^63]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^64]: Introdotta dal n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^65]: Introdotta dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^66]: Abrogati dal n. I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 817).
-[^67]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^68]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^63]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^64]: Introdotta dalla cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^65]: Introdotta dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^66]: Abrogati dalla cifra I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 817).
+[^67]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^68]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^69]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^70]: Cf. note de base de page relative à l’art. 7, al. 1, let. b.
-[^71]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^72]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^73]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^74]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^71]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^72]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^73]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^74]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^75]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^76]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^76]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 [^77]: RS 817.02. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2017.
 [^78]: RS 916.307
 [^79]: RS 814.911
-[^80]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^81]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^82]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^83]: Introdotto dal n. I dell’O del 20 giu. 2014 (RU 2014 2073). Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^80]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^81]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^82]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^83]: Introdotto dalla cifra I dell’O del 20 giu. 2014 (RU 2014 2073). Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^84]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 2.
-[^85]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^85]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^86]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE della Commissione, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2015/830, GU L 132 del 29.5.2015, pag. 8.
-[^87]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^87]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^88]: Regolamento delegato (UE) 2017/2100 della Commissione, del 4 settembre 2017, che stabilisce criteri scientifici per la determinazione delle proprietà di interferenza con il sistema endocrino in applicazione del regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, versione della GU L 301 del 17.11.2017, pag. 1.
-[^89]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^89]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^90]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mar. 2018.
-[^91]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^91]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^92]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3
-[^93]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^93]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^94]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^95]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^96]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^97]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^98]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^99]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^100]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^101]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^95]: Introdotta dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^96]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^97]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^98]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^99]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^100]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^101]: Introdotta dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^102]: RS 814.911
-[^103]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^103]: Introdotta dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^104]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^105]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^106]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^105]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^106]: Introdotta dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^107]: RS 814.911
-[^108]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^108]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^109]: RS 814.911
-[^110]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^110]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^111]: RS 813.11
 [^112]: Originario art. 14a.
-[^113]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^113]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^114]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^115]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^116]: RS 814.911
 [^117]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^118]: Regolamento di esecuzione (UE) n. 354/2013 della Commissione, del 18 aprile 2013, sulle modifiche dei biocidi autorizzati a norma del regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, GU L 109 del 19.4.2013, pag. 4.
-[^119]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^119]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^120]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-[^121]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^122]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^123]: Abrogato dal n. I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 817).
+[^121]: Introdotta dalla cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^122]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^123]: Abrogato dalla cifra I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 817).
 [^124]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^125]: RS 172.010.14
-[^126]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^126]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^127]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^128]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^129]: Introdotta dal n. dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^128]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^129]: Introdotta dal n. dalla cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^130]: RS 814.20
 [^131]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^132]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^133]: Abrogato dal n. I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 817).
-[^134]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^135]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985). La correzione del 22 ott. 2019 concerne soltanto il testo francese (RU 2019 3221).
+[^132]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^133]: Abrogato dalla cifra I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 817).
+[^134]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^135]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985). La correzione del 22 ott. 2019 concerne soltanto il testo francese (RU 2019 3221).
 [^136]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^137]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^138]: Introdotto dal n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^139]: Introdotta dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^140]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^141]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^142]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^143]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^137]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^138]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^139]: Introdotta dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^140]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^141]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^142]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^143]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^144]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^145]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
 [^146]: Direttiva 98/8/CE del Parlamento europeo e del Consiglio, del 16 feb. 1998, relativa all’immissione sul mercato dei biocidi, GU L 123 del 24.4.1998, pag. 1; modificata da ultimo dalla direttiva 2013/44/UE, GU L 204 del 31.07.2013, pag. 49.
-[^147]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^148]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^149]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^147]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^148]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^149]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^150]: RS 813.11
-[^151]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^152]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^151]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^152]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^153]: RS 813.11
-[^154]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^154]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^155]: RS 272
-[^156]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^157]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^158]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^156]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^157]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^158]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^159]: RS 814.912
 [^160]: RS 814.911
 [^161]: La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 274).
-[^162]: Introdotto dal n. dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^163]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^162]: Introdotto dal n. dalla cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^163]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^164]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mar. 2018.
 [^165]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^166]: RS 814.81
 [^167]: Nuovo testo giusta l’all. n. 1 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^168]: RS 814.81
-[^169]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^170]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^171]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^172]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^173]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^174]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^175]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^176]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^177]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^178]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^179]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I ]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^169]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^170]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^171]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^172]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^173]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^174]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^175]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^176]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^177]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^178]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^179]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 cifra II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. cifra I ]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
 [^180]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
 [^181]: Correzione del 23 dic. 2014 (RU 2014 4719).
-[^182]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^183]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^184]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^185]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^186]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^187]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^182]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^183]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^184]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^185]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^186]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^187]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 [^188]: Direttiva 2000/54/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa alla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti biologici durante il lavoro, GU L 262 del 17.10.2000, pag. 21.
-[^189]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^190]: Abrogato dal n. II dell’O del 5 giu. 2015, con effetto dal 1° lug. 2015 (RU 2015 1985).
-[^191]: Introdotto dal n. I dell’O del 18 nov. 2020 (RU 2020 5125). Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^189]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^190]: Abrogato dalla cifra II dell’O del 5 giu. 2015, con effetto dal 1° lug. 2015 (RU 2015 1985).
+[^191]: Introdotto dalla cifra I dell’O del 18 nov. 2020 (RU 2020 5125). Nuovo testo giusta la cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^192]: RS 813.11
-[^193]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^194]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^195]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^193]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^194]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^195]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 [^196]: RS 813.11
-[^197]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^198]: Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 851). Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^199]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^200]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^201]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^202]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^203]: Abrogato dal n. I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
+[^197]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^198]: Introdotto dalla cifra I dell’O del 28 feb. 2007 (RU 2007 851). Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^199]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^200]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^201]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^202]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^203]: Abrogato dalla cifra I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
 [^204]: Introdotto dall’appendice n. 1 dell’O del 10 nov. 2010 (RU 2010 5223). Abrogato dall’all. n. 1 dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6103).
-[^205]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^206]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^207]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^208]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^209]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^205]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^206]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^207]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^208]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^209]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^210]: RS 814.81
-[^211]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^211]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^212]: RS 813.11
-[^213]: Abrogato dal n. I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
-[^214]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^213]: Abrogato dalla cifra I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
+[^214]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^215]: RS 814.911
 [^216]: RS 814.81
-[^217]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^217]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^218]: RS 814.81
 [^219]: Correzione del 23 dic. 2014 (RU 2014 4719).
 [^220]: RS 814.81
-[^221]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^222]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^223]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^224]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^221]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^222]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^223]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^224]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^225]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^226]: www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > ARR Svizzera-UE
-[^227]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^228]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^229]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^227]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^228]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^229]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
 [^230]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^231]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^232]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^233]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^231]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^232]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^233]: Introdotta dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^234]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^235]: Cfr. nota a piè di pagina relativa all’art. 28 cpv. 4.
 [^236]: Correzione del 23 dic. 2014 (RU 2014 4719).
-[^237]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^238]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^239]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^240]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^241]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^242]: Abrogato dal n. I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
-[^243]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^244]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^245]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^237]: Introdotta dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^238]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^239]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^240]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^241]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^242]: Abrogato dalla cifra I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
+[^243]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^244]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^245]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^246]: RS 813.153.1
-[^247]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^248]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^247]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^248]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^249]: Nuovo testo giusta l’all. n. 1 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^250]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^251]: Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^252]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^253]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^254]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^255]: Introdotti dal n. I dell’O del 20 giu. 2014 (RU 2014 2073). Abrogati dal n. I dell’O del 18 nov. 2020, con effetto dal 15 dic. 2020 (RU 2020 5125).
-[^256]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^257]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^258]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^259]: Abrogato dal n. I dell’O del 15 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 709).
-[^260]: Introdotto dal n. I dell’O del 20 giu. 2014 (RU 2014 2073). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 15 dic. 2020 (RU 2020 5125).
-[^261]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^250]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^251]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^252]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^253]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^254]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^255]: Introdotti dalla cifra I dell’O del 20 giu. 2014 (RU 2014 2073). Abrogati dalla cifra I dell’O del 18 nov. 2020, con effetto dal 15 dic. 2020 (RU 2020 5125).
+[^256]: Introdotto dalla cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+[^257]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^258]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+[^259]: Abrogato dalla cifra I dell’O del 15 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 709).
+[^260]: Introdotto dalla cifra I dell’O del 20 giu. 2014 (RU 2014 2073). Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 15 dic. 2020 (RU 2020 5125).
+[^261]: Introdotta dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
 [^262]: Nuovo testo giusta l’all. n. 1 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^263]: Introdotto dall’all. n. 1 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^264]: RS 813.11
-[^265]: Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1. Fa stato la versione del 1° set. 2021.
-[^266]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/211 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 15 giu. 2024.
+[^265]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/405 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° settembre 2024.
+[^266]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/405 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° settembre 2024.
 [^267]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^268]: RS 814.600
 [^269]: RS 814.610
 [^270]: RS 814.81
 [^271]: RS 814.82
-[^272]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^272]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
 [^273]: RS 817.021.23
 [^274]: RS 817.022.13
 [^275]: RS 916.307
@@ -2204,7 +2204,7 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^277]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^278]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1; modificato da ultimo dal regolamento (CE) n. 260/2014, GU L 81 del 19.3.2014, pag. 1.
 [^279]: Direttiva 2010/63/UE del Parlamento europeo e del Consiglio, del 22 settembre 2010, sulla protezione degli animali utilizzati a fini scientifici, versione della GU L 276 del 20.10.2010, pag. 33.
-[^280]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^280]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
 [^281]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.
 [^282]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3
 [^283]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
@@ -2214,5 +2214,5 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^287]: Regolamento (CE) n. 1896/2000 della Commissione, del 7 settembre 2000, concernente la prima fase del programma di cui all’articolo 16, paragrafo 2, della direttiva 98/8/CE del Parlamento europeo e del Consiglio sui biocidi, GU L 228 del 8.9.2000, pag. 6; modificato dal ultimo dal regolamento (CE) n. 2032/2003, GU L 307 del 24.11.2003, pag. 1.
 [^288]: Cfr. nota a piè di pagina relativa all’all. 5 n. 2.3 cpv. 1.
 [^289]: Cfr. nota a piè di pagina relativa all’allegato 5 n. 2.3 cpv. 3 lett. a.
-[^290]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 n. I 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
+[^290]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
 [^291]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.

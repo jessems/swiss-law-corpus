@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2024-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240615/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240615-de-xml-7.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Inverkehrbringen von und den Umgang <br>mit Biozidproduk
 
 (Biozidprodukteverordnung, VBP)
 
-vom 18. Mai 2005 (Stand am 15. Juni 2024)
+vom 18. Mai 2005 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1482,7 +1482,7 @@ Anhang 1
 
 (Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1, 10 Abs. 1, 11 Abs. 2 und 3, 11*h* Bst. a,<br>22, 31 Abs. 1 sowie 62*c* Abs. 1)
 
-# Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe[^267]
+# Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe<sup>[^267]</sup>
 
 Anhang 2
 
@@ -2192,8 +2192,8 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^264]: Fassung gemäss Anhang Ziff. 1 der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
 [^265]: Eingefügt durch Anhang Ziff. 1 der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
 [^266]: SR 813.11
-[^267]: Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom 1. September 2021.
-[^268]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/211 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Die Unionsliste der genehmigten Wirkstoffe gilt in der Fassung vom 15. Juni 2024.
+[^267]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/405 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe gilt in der Fassung vom 1. September 2024.
+[^268]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/405 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Unionsliste genehmigter Wirkstoffe gilt in der Fassung vom 1. September 2024.
 [^269]: Siehe Fussnote zu Art. 1b Abs. 3.
 [^270]: SR 814.600
 [^271]: SR 814.610
