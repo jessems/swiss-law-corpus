@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/773"
 title: "Ordonnance du DFI du 2 décembre 2014 fixant les taux de subventionnement pour les aides financières aux écoles suisses à l'étranger (OESE-DFI)"
 short: "OESE-DFI"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/773/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-773-20180101-fr-xml-7.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/773/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-773-20240901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>fixant les taux de subventionnement pour les aides financi�
 
 (OESE-DFI)
 
-du 2 décembre 2014 (État le 1<sup>er</sup> janvier 2018)
+du 2 décembre 2014 (État le 1<sup>er</sup> septembre 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -58,42 +58,81 @@ En plus des subventions prévues à l’art. 2, les subventions suivantes sont c
 
 ###### Art. 4 Calcul du nombre de postes d’enseignement pour lesquels l’école a droit à des subventions (art. 10, al. 3, LESE; art. 4, let. d, OESE)
 
-<sup>1</sup> Le nombre de postes d’enseignement, y compris la direction de l’école (équivalents plein temps conformément à l’art. 5), pour lesquels l’école a droit à des subventions se calcule selon la formule suivante, «a» étant égal au nombre total d’élèves et de personnes en formation, et «b» égal au nombre d’élèves et de personnes en formation de nationalité suisse: (a + 6b): 60.
+<sup>1</sup> Le nombre de postes d’enseignement (équivalents plein temps conformément à l’art. 5) pour lesquels l’école a droit à des subventions se calcule selon la formule suivante, «a» étant égal au nombre total d’élèves et de personnes en formation, et «b» au nombre d’élèves et de personnes en formation de nationalité suisse: (a + 6b): 60.[^3]
 
 <sup>2</sup> Un reste supérieur ou égal à 0,5 est arrondi vers le haut, un reste inférieur à 0,5 est arrondi vers le bas.
 
-###### Art. 5 Equivalents plein temps (art. 10, al. 2, let. c, LESE)
+<sup>3</sup> Chaque école a en outre droit à une subvention pour un poste de direction.[^4]
+
+###### Art. 5 Équivalents plein temps (art. 10, al. 2, let. c, LESE)
 
 <sup>1</sup> Un poste pour lequel l’école a droit à une subvention peut être réparti entre plusieurs enseignants.
 
 <sup>2</sup>
 
-Les horaires hebdomadaires suivants sont considérés comme équivalents plein temps:
+Les charges horaires hebdomadaires suivantes sont considérées comme équivalents plein temps:[^5]
 
-- a. degré jardin d’enfants: 23 heures par semaine;
-- b. degré primaire: 27 heures par semaine;
+- a.[^6] …
+- b.[^7] degré primaire (y c. jardin d’enfants): 25 heures par semaine;
 - c. degré secondaire I: 26 heures par semaine;
 - d. degré secondaire II: 22 heures par semaine.
 
-###### Art. 6 Subvention par personne habilitée à enseigner en Suisse (art. 10, al. 2, let. c, LESE; art. 4, let. c, OESE)
+###### Art. 6[^8] Subvention par personne habilitée à enseigner en Suisse (art. 10, al. 2, let. c, LESE; art. 4, let. c, OESE)
 
-<sup>1</sup> Les subventions aux personnes habilitées à enseigner en Suisse pour lesquelles l’école a droit à un subventionnement sont calculées par équivalent plein temps comme suit:
+<sup>1</sup> Les subventions aux personnes habilitées à enseigner en Suisse sont calculées en fonction du degré, des années de service et des charges locales en matière d’assurances sociales et d’impôts.
 
-| Degré | de la 1<sup>re</sup> à la 3<sup>e</sup> année de service | de la 4<sup>e</sup> à la 9<sup>e</sup> année de service | de la 10<sup>e</sup> à la 19<sup>e</sup> année de service | dès la 20<sup>e</sup> année de service |
+<sup>2</sup>
+
+En ce qui concerne les charges locales en matière d’assurances sociales et d’impôts, les catégories suivantes s’appliquent:
+
+- a.
+  catégorie A (charges modérées): écoles situées dans des pays qui:
+  - 1. ont conclu une convention de sécurité sociale avec la Suisse ou prévoient un régime d’exemption des charges sociales pour les expatriés, et
+  - 2. imposent le revenu des personnes célibataires à un taux inférieur à 15 % du revenu brut ou prévoient une exemption fiscale pour les expatriés;
+- b.
+  catégorie B (charges moyennes): écoles situées dans des pays qui:
+  - 1. ont conclu une convention de sécurité sociale avec la Suisse ou prévoient un régime d’exemption des charges sociales pour les expatriés, et
+  - 2. imposent le revenu des personnes célibataires à un taux égal ou supérieur à 15 % du revenu brut;
+- c.
+  catégorie C (charges élevées): écoles situées dans des pays qui:
+  - 1. n’ont pas conclu de convention de sécurité sociale avec la Suisse et ne prévoient pas de régime d’exemption des charges sociales pour les expatriés, et
+  - 2. imposent le revenu des personnes célibataires à un taux égal ou supérieur à 15 % du revenu brut.
+
+<sup>3</sup> Les catégories auxquelles appartiennent les différents pays sont définies en annexe.
+
+<sup>4</sup> Les subventions sont accordées par équivalent plein temps comme suit:
+
+| Catégorie A (charges modérées) |  |  |  |  |
 |---|---|---|---|---|
-| Jardin d’enfants | 43 000 | 46 500 | 50 500 | 54 000 |
-| Primaire | 46 500 | 50 500 | 54 000 | 57 500 |
-| Secondaire I | 52 000 | 55 500 | 59 000 | 62 500 |
-| Secondaire II | 56 500 | 63 500 | 71 000 | 78 500 |
-| Direction | 80 000 | 80 000 | 80 000 | 80 000 |
+| Degré | de la 1<sup>re</sup> à la 3<sup>e</sup> année <br>de service | de la 4<sup>e</sup> à la 9<sup>e</sup> année <br>de service | de la 10<sup>e</sup> à la 19<sup>e</sup> année de service | dès la 20<sup>e</sup> année <br>de service |
+| Primaire (y c. jardin d’enfants) | 50 500 | 54 500 | 58 000 | 61 500 |
+| Secondaire I | 56 000 | 59 500 | 63 000 | 66 500 |
+| Secondaire II | 60 500 | 67 500 | 75 000 | 82 500 |
+| Direction | 84 000 | 84 000 | 84 000 | 84 000 |
 
-<sup>2</sup> Si une personne enseigne dans différents degrés ou occupe en même temps également la fonction de directeur de l’école, elle est classée dans la catégorie supérieure, dans la mesure où son taux d’enseignement dans cette catégorie correspond à 60 % au moins d’un équivalent plein temps.
+| Catégorie B (charges moyennes) |  |  |  |  |
+|---|---|---|---|---|
+| Degré | de la 1<sup>re</sup> à la 3<sup>e</sup> année <br>de service | de la 4<sup>e</sup> à la 9<sup>e</sup> année <br>de service | de la 10<sup>e</sup> à la 19<sup>e</sup> année de service | dès la 20<sup>e</sup> année <br>de service |
+| Primaire (y c. jardin d’enfants) | 55 500 | 59 500 | 63 000 | 66 500 |
+| Secondaire I | 61 000 | 64 500 | 68 000 | 71 500 |
+| Secondaire II | 65 500 | 72 500 | 80 000 | 87 500 |
+| Direction | 89 000 | 89 000 | 89 000 | 89 000 |
+
+| Catégorie C (charges élevées) |  |  |  |  |
+|---|---|---|---|---|
+| Degré | de la 1<sup>re</sup> à la 3<sup>e</sup> année <br>de service | de la 4<sup>e</sup> à la 9<sup>e</sup> année <br>de service | de la 10<sup>e</sup> à la 19<sup>e</sup> année de service | dès la 20<sup>e</sup> année <br>de service |
+| Primaire (y c. jardin d’enfants) | 60 500 | 64 500 | 68 000 | 71 500 |
+| Secondaire I | 66 000 | 69 500 | 73 500 | 76 500 |
+| Secondaire II | 70 500 | 77 500 | 85 000 | 92 500 |
+| Direction | 94 000 | 94 000 | 94 000 | 94 000 |
+
+<sup>5</sup> Si une personne enseigne dans différents degrés, elle est classée dans celui où sa charge horaire est la plus élevée.
 
 ###### Art. 7 Subvention par enseignant non habilité à enseigner en Suisse (art. 10, al. 4, LESE; art. 4, let. e, OESE)
 
-<sup>1</sup> Une subvention de 25 000 francs est calculée par équivalent plein temps effectué par des personnes non habilitées à enseigner en Suisse pour lesquelles l’école a droit à des subventions.
+<sup>1</sup> Une subvention de 10 000 francs est accordée par équivalent plein temps effectué par des personnes non habilitées à enseigner en Suisse pour lesquelles l’école a droit à des subventions.[^9]
 
-<sup>2</sup> L’école suisse doit attester que les conditions énoncées à l’art. 10, al. 4, LESE[^3] sont remplies.
+<sup>2</sup> L’école suisse doit attester que les conditions énoncées à l’art. 10, al. 4, LESE[^10] sont remplies.
 
 # Section 4 Subventions en fonction du nombre de langues d’enseignement (art. 10, al. 2, let. d, LESE)
 
@@ -101,13 +140,49 @@ Les horaires hebdomadaires suivants sont considérés comme équivalents plein t
 
 Les aides financières calculées selon les art. 2 à 7 augmentent de 2 % par degré et par langue pour chaque langue d’enseignement supplémentaire qui est une langue nationale suisse sans être une langue du pays hôte.
 
-# Section 5[^4] Entrée en vigueur
+# Section 5[^11] Entrée en vigueur et durée de validité[^12]
 
 ###### Art. 9
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2015.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2015.
+
+<sup>2</sup> Elle a effet jusqu’au 31 décembre 2028.[^13]
+
+Annexe
+
+(art. 6, al. 3)
+
+# Catégories de pays en fonction des charges locales en matière d’assurances sociales et d’impôts
+
+## Catégorie A (charges modérées)
+
+- – Chili
+- – Italie
+- – Singapour
+
+## Catégorie B (charges moyennes)
+
+- – Brésil
+- – Chine
+- – Espagne
+- – Thaïlande
+
+## Catégorie C (charges élevées)
+
+- – Colombie
+- – Mexique
+- – Pérou
 
 [^1]: RS 418.01
 [^2]: RS 418.0
-[^3]: RS 418.0
-[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6281).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
+[^4]: Introduit par le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
+[^6]: Abrogée par le ch. I de l’O du DFI du 1er juil. 2024, avec effet au 1er sept. 2024 (RO 2024 357).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
+[^10]: RS 418.0
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6281).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
+[^13]: Introduit par le ch. I de l’O du DFI du 1er juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 357).
