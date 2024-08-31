@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20220901-it-xml-3.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20240901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla formazione che porta al bachelor e al master<br>presso il Pol
 
 (Ordinanza sulla formazione al PFL)
 
-del 14 giugno 2004 (Stato 1° settembre 2022) (Stato 1° settembre 2022)
+del 14 giugno 2004 (Stato 1° settembre 2024)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 
@@ -44,7 +44,7 @@ Nei suoi campi di studio (sezioni o campi) il PFL rilascia i titoli seguenti:[^3
 - a. il bachelor;
 - b. il master.
 
-<sup>2</sup> I titoli sono muniti del sigillo del PFL e recano il nome del titolare. Sono firmati dal presidente del PFL, dal vicepresidente per gli affari accademici e dal direttore di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo. Nei titoli è indicato il campo di studio e, per il master, la designazione professionale del titolare come pure un eventuale indirizzo particolare [^4]
+<sup>2</sup> I titoli sono muniti del sigillo del PFL e recano il nome del titolare. Recano la firma del presidente del PFL, del vicepresidente per gli affari accademici e del direttore di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo. Nei titoli è indicato il campo di studio e, per il master, la designazione professionale del titolare come pure un eventuale indirizzo particolare.[^4]
 
 <sup>3</sup> ...[^5]
 
@@ -128,13 +128,15 @@ Il master si suddivide in due tappe formative:
 
 <sup>1</sup> Il progetto di master si articola su un semestre e permette di acquisire 30 crediti ECTS.
 
-<sup>2</sup> Il progetto di master deve essere portato a termine entro un anno dal superamento del ciclo di master o dall’ammissione con riserva (art. 29 cpv. 3 dell’ordinanza del 30 giugno 2015[^18] sulla verifica degli studi al PFL).
+<sup>1bis</sup> Deve essere iniziato al più tardi entro un anno dal superamento del ciclo di master.[^18]
+
+<sup>2</sup> Deve essere portato a termine al più tardi entro tre anni dal passaggio al ciclo di master di 60 crediti ECTS e al più tardi entro quattro anni dal passaggio al ciclo di master di 90 crediti ECTS.[^19]
 
 <sup>3</sup> Per avviare il progetto di master è necessario dapprima portare a termine con successo il ciclo master. È fatto salvo l’articolo 29 capoverso 3 dell’ordinanza del 30 giugno 2015 sulla verifica degli studi al PFL; in caso di applicazione di tale articolo, il superamento del ciclo master è condizione essenziale per concludere con successo il progetto di master.
 
 # Sezione 4: Durata della formazione
 
-###### Art. 12[^19] Condizioni legate alla durata
+###### Art. 12[^20] Condizioni legate alla durata
 
 <sup>1</sup> I crediti ECTS richiesti devono essere acquisiti entro la durata massima prevista dalla presente ordinanza per i singoli cicli di formazione.
 
@@ -146,7 +148,7 @@ Il master si suddivide in due tappe formative:
 
 <sup>1</sup> Nel quadro del promovimento della mobilità, il PFL può autorizzare gli studenti iscritti al PFL a studiare durante un semestre o un anno presso un’altra scuola universitaria oppure a realizzare il progetto di master presso un’altra scuola universitaria, nel settore pubblico o nell’industria. Le verifiche delle prestazioni superate con successo presso un’altra scuola universitaria sono prese in considerazione se il programma di studio è stato precedentemente concordato con il responsabile del campo di studio del PFL.
 
-<sup>2</sup> Si applicano le direttive della scuola.[^20]
+<sup>2</sup> Si applicano le direttive della scuola.[^21]
 
 ###### Art. 14 Modifica del diritto vigente
 
@@ -224,12 +226,12 @@ Allegato II
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^21]
+...[^22]
 
 [^1]: RS 414.110.37
 [^2]: RS 414.110.422.3
 [^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal 23 ott. 2006 (RU 2006 3307).
-[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 28 lug. 2022, in vigore dal 1° set. 2022 (RU 2022 441).
+[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
 [^5]: Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
 [^6]: RS 414.132.2
 [^7]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
@@ -243,7 +245,8 @@ Le seguenti ordinanze sono modificate come segue:
 [^15]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
 [^16]: Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
 [^17]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^18]: RS 414.132.2
-[^19]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^18]: Introdotto dal n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
+[^19]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
 [^20]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^21]: Le mod. possono essere consultate alla RU 2004 4335.
+[^21]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^22]: Le mod. possono essere consultate alla RU 2004 4335.
