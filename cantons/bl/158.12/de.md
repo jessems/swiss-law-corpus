@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2024-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/3859/show_as_json"
+version: "2024-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/3912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen
 
-Vom 23.03.2010 (Stand 01.08.2024)
+Vom 23.03.2010 (Stand 01.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -327,6 +327,17 @@ beschliesst:
 
 <sup>2</sup> Die Mitglieder der Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft erhalten für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Tätigkeit eine Vergütung von CHF 80.– pro Stunde.
 
+###### § 30b \* Kantonaler Führungsstab
+
+<sup>1</sup> Für die dauernd bestehende Einsatzbereitschaft wird den Mitgliedern des Kantonalen Führungsstabs eine Pauschalentschädigung von je CHF 500.– jährlich ausbezahlt.
+
+<sup>2</sup> Die Vergütung der Mitglieder des Kantonalen Führungsstabs beträgt CHF 35.– pro Stunde.
+
+<sup>3</sup> Kantonsangestellte können nach Rücksprache mit der oder dem Vorgesetzten die nebenamtliche Tätigkeit beim Kantonalen Führungsstab entweder:
+
+- a. während der Arbeitszeit leisten und sich den effektiven Zeitaufwand an ihre Arbeitszeit anrechnen lassen oder
+- b. ausserhalb der Arbeitszeit leisten und die volle Vergütung nach Abs. 2 beziehen.
+
 ###### § 31 Weitere Kommissionen
 
 <sup>1</sup> Die Mitglieder der folgenden Kommissionen erhalten eine Vergütung von CHF 60.– pro Stunde:
@@ -385,6 +396,7 @@ GS 37.0044
 | 19.12.2023 | 01.08.2024 | § 18 Abs. 4 | geändert | GS 2024.003 |
 | 19.12.2023 | 01.08.2024 | § 18 Abs. 6 | eingefügt | GS 2024.003 |
 | 19.12.2023 | 01.08.2024 | § 18a | eingefügt | GS 2024.003 |
+| 19.03.2024 | 01.09.2024 | § 30b | eingefügt | GS 2024.014 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -417,6 +429,7 @@ GS 37.0044
 | § 25 | 19.06.2012 | 01.07.2012 | totalrevidiert | GS 37.1098 |
 | § 26 | 03.03.2015 | 01.04.2015 | aufgehoben | GS 2015.013 |
 | § 30a | 13.03.2018 | 01.04.2018 | eingefügt | GS 2018.013 |
+| § 30b | 19.03.2024 | 01.09.2024 | eingefügt | GS 2024.014 |
 | § 31 Abs. 1, Bst. f. | 19.04.2011 | 01.05.2011 | eingefügt | GS 37.504 |
 | § 31 Abs. 1, Bst. f. | 13.03.2018 | 01.04.2018 | aufgehoben | GS 2018.013 |
 
