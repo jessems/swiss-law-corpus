@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/242118/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. Oktober 2023)
+Vom 8. Dezember 2005 (Stand 1. September 2024)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung2) und Art. 69 des Gesetzes über
@@ -663,6 +663,11 @@ Für Reisen zu den Ratssitzungen erhält jedes Mitglied des Grossen Rates eine R
 Die Mitglieder des Grossen Rates erhalten zusätzlich zur Reisekostenentschädigung gemäss Absatz 1 eine Reisezeitentschädigung in gleicher Höhe. *
 3
 Die Mitfahrerinnen und Mitfahrer in einer Fahrgemeinschaft erhalten eine Reisezeitentschädigung in der Höhe der Kilometerentschädigung gemäss Absatz 1. *
+Art. 40a *
+Informatikpauschale
+1
+Die Mitglieder des Grossen Rates erhalten eine pauschale Entschädigung von 300
+Franken je Amtsjahr als Beitrag an ihre Informatikauslagen.
 
 2.6.2. Kommissionen
 Art. 41
@@ -681,7 +686,6 @@ Benützung der öffentlichen Verkehrsmittel nicht rechtzeitig zur Kommissionssit
 4
 Die Präsidentenkonferenz kann Kommissionspräsidenten oder allenfalls auch
 andern Kommissionsmitgliedern bei besonders starker Inanspruchnahme ausnahmsweise eine zusätzliche Entschädigung zusprechen.
-
 13
 
 170.140
@@ -1318,6 +1322,7 @@ Beschluss
 14.06.2022
 14.06.2022
 14.06.2022
+30.08.2024
 
 Inkrafttreten
 01.08.2006
@@ -1371,6 +1376,7 @@ Inkrafttreten
 01.04.2023
 01.10.2023
 01.10.2023
+01.09.2024
 
 Element
 Erlass
@@ -1424,6 +1430,7 @@ Art. 26 Abs. 6
 Art. 26 Abs. 7
 Art. 83
 Art. 83 Abs. 1
+Art. 40a
 
 Änderung
 Erstfassung
@@ -1477,6 +1484,7 @@ geändert
 eingefügt
 Titel geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2007, 1043
@@ -1497,6 +1505,7 @@ AGS Fundstelle
 2023-008
 2023-008
 2023-008
+2024-024
 
 27
 
@@ -1531,6 +1540,7 @@ Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 40 Abs. 3
 Art. 40 Abs. 3
+Art. 40a
 Art. 41 Abs. 1
 Art. 41 Abs. 3
 Art. 41a
@@ -1586,6 +1596,7 @@ Beschluss
 19.10.2016
 12.06.2014
 19.10.2016
+30.08.2024
 12.06.2014
 12.06.2014
 18.04.2012
@@ -1639,6 +1650,7 @@ Inkrafttreten
 01.11.2016
 01.08.2014
 01.11.2016
+01.09.2024
 01.08.2014
 01.08.2014
 01.08.2012
@@ -1692,6 +1704,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -1731,6 +1744,7 @@ AGS Fundstelle
 2016-024
 2016-024
 2016-024
+2024-024
 2019-020
 2023-004
 2015-014
