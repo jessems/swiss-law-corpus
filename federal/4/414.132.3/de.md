@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2004-653-20220901-de-xml-3.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2004-653-20240901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne <br>über das Bachelor- und das Masterstudium
 
 (Ausbildungsverordnung ETHL)
 
-vom 14. Juni 2004 (Stand am 1. September 2022)
+vom 14. Juni 2004 (Stand am 1. September 2024)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 
@@ -44,7 +44,7 @@ Die ETHL verleiht in ihren Lehrgebieten (Sektionen oder Lehrgebieten) die folgen
 - a. Bachelor;
 - b. Master.
 
-<sup>2</sup> Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der Inhaberin. Sie ist unterschrieben vom Präsidenten oder von der Präsidentin der ETHL, vom Vizepräsidenten oder von der Vizepräsidentin für akademische Angelegenheiten und vom Vorsteher oder von der Vorsteherin der Sektion. Sie wird ergänzt durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und für den Master die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematische Ausrichtung.[^4]
+<sup>2</sup> Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der Inhaberin. Sie trägt die Unterschrift des Präsidenten oder der Präsidentin der ETHL, des Vizepräsidenten oder der Vizepräsidentin für akademische Angelegenheiten und des Vorstehers oder der Vorsteherin der Sektion. Sie wird ergänzt durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und für den Master die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematische Ausrichtung.[^4]
 
 <sup>3</sup> …[^5]
 
@@ -128,13 +128,15 @@ Das Masterprogramm besteht aus zwei aufeinander folgenden Abschnitten:
 
 <sup>1</sup> Die Masterarbeit dauert ein Semester; wer sie erfolgreich abschliesst, erwirbt 30 ECTS-Kreditpunkte.
 
-<sup>2</sup> Die Masterarbeit muss innerhalb eines Jahres nach bestandener Masterstufe oder gegebenenfalls nach der bedingten Zulassung (Art. 29 Abs. 3 der Studienkontrollverordnung ETHL vom 30. Juni 2015[^18]) erfolgreich abgeschlossen werden.
+<sup>1bis</sup> Sie muss spätestens ein Jahr nach bestandener Masterstufe angefangen werden.[^18]
+
+<sup>2</sup> Sie muss spätestens drei Jahre nach Eintritt in die Masterstufe mit 60 ECTS-Kreditpunkten und spätestens vier Jahre nach Eintritt in die Masterstufe mit 90 ECTS-Kreditpunkten erfolgreich abgeschlossen werden.[^19]
 
 <sup>3</sup> Die bestandene Masterstufe ist Voraussetzung für die Inangriffnahme der Masterarbeit. Artikel 29 Absatz 3 der Studienkontrollverordnung ETHL vom 30. Juni 2015 bleibt vorbehalten; ist dieser anwendbar, so kann die Masterarbeit nur dann erfolgreiche abgeschlossen werden, wenn zuvor die Masterstufe bestanden ist.
 
 # 4. Abschnitt: Studiendauer
 
-###### Art. 12[^19] An die Studiendauer geknüpfte Bedingungen
+###### Art. 12[^20] An die Studiendauer geknüpfte Bedingungen
 
 <sup>1</sup> Die nötigen Kreditpunkte sind innert den in dieser Verordnung für die einzelnen Studienabschnitte festgesetzten Fristen zu erwerben.
 
@@ -146,7 +148,7 @@ Das Masterprogramm besteht aus zwei aufeinander folgenden Abschnitten:
 
 <sup>1</sup> Um die Mobilität zu fördern, kann die ETHL den Studierenden die Erlaubnis erteilen, ein Semester oder ein Jahr an einer anderen Hochschule zu studieren oder die Masterarbeit an einer anderen Hochschule, in der öffentlichen Verwaltung oder in der Industrie zu verfassen und während dieser Zeit an der ETHL immatrikuliert zu bleiben. Die an der Gasthochschule absolvierten Studienleistungen werden angerechnet, sofern das Studienprogramm vorgängig mit dem zuständigen Studienbereichsleiter oder der zuständigen Studienbereichsleiterin an der ETHL festgelegt wurde.
 
-<sup>2</sup> Die Richtlinien der Schule sind anwendbar.[^20]
+<sup>2</sup> Die Richtlinien der Schule sind anwendbar.[^21]
 
 ###### Art. 14 Änderung bisherigen Rechts
 
@@ -224,12 +226,12 @@ Anhang II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^21]
+…[^22]
 
 [^1]: SR 414.110.37
 [^2]: SR 414.110.422.3
 [^3]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit 23. Okt. 2006 (AS 2006 3307).
-[^4]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 28. Juli 2022, in Kraft seit 1. Sept. 2022 (AS 2022 441).
+[^4]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
 [^5]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
 [^6]: SR 414.132.2
 [^7]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
@@ -243,7 +245,8 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^15]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
 [^16]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
 [^17]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
-[^18]: SR 414.132.2
-[^19]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^18]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
+[^19]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
 [^20]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
-[^21]: Die Änderungen können unter AS 2004 4335 konsultiert werden.
+[^21]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^22]: Die Änderungen können unter AS 2004 4335 konsultiert werden.
