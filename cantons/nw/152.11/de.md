@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-12-01"
-source: "https://www.lexfind.ch/tolv/232960/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/251998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -14,13 +14,14 @@ Vollzugsverordnung
 zum Gesetz über die Organisation des Regierungsrates
 und der Verwaltung *
 (Regierungsratsverordnung, RRV)
-vom 7. Juli 1998 (Stand 1. Dezember 2023)
+vom 7. Juli 1998 (Stand 1. September 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26,
 36 und 39 des Gesetzes vom 4. Februar 1998 über die Organisation
-des Regierungsrates und der Verwaltung (Regierungsratsgesetz) 1),
+des Regierungsrates und der Verwaltung (Regierungsratsgesetz)1),
 beschliesst:
+
 1 Regierungsrat
 1.1 Aufgabenbereiche
 § 1
@@ -339,7 +340,7 @@ Beschlussfassung
 
 Der Regierungsrat fasst alle Beschlüsse in offener Abstimmung.
 
-Im übrigen richtet sich das Abstimmungsverfahren bei bestrittenen Geschäften sinngemäss nach der Geschäftsordnung des Landrates 2).
+Im übrigen richtet sich das Abstimmungsverfahren bei bestrittenen Geschäften sinngemäss nach der Geschäftsordnung des Landrates2).
 2
 
 § 26
@@ -561,7 +562,7 @@ Der Staatskanzlei ist das Staatsarchiv angegliedert, das von der
 Staatsarchivarin oder vom Staatsarchivar geleitet wird.
 1
 
-Die Aufgaben des Staatsarchivs sind im Archivierungsgesetz 5) umschrieben. *
+Die Aufgaben des Staatsarchivs sind im Archivierungsgesetz5) umschrieben. *
 2
 
 3 Direktionen
@@ -844,7 +845,7 @@ im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 1
 
 A1 Anhang: Aufgaben und Gliederung der Direktionen
-§ A1-1
+§ A1-1 *
 
 Staatskanzlei
 
@@ -892,7 +893,7 @@ b.
 Datenschutz
 2
 
-§ A1-2
+§ A1-2 *
 
 Finanzdirektion
 
@@ -947,7 +948,7 @@ Rechnungsführung für Verwaltungseinheiten und Subventionsabrechnungen
 10. Salzregal
 11. Telefon , Drucksachen- und Materialzentrale
 12. Mobiliar, Maschinen und Geräte
-13. Pflegefinanzierung (Beitragsleistungen)
+13. * …
 14. Lohnadministration
 15. Staatshaftung
 Steueramt
@@ -992,7 +993,7 @@ g.
 Vertretung des Kantons in allen übrigen Beteiligungen, soweit
 diese nicht direkt einer Direktion zugewiesen sind
 
-§ A1-3
+§ A1-3 *
 
 Baudirektion
 
@@ -1080,7 +1081,7 @@ c. *
 
 …
 
-§ A1-4
+§ A1-4 *
 
 Justiz- und Sicherheitsdirektion
 
@@ -1214,7 +1215,7 @@ d.
 Staatsanwaltschaft
 2
 
-§ A1-5
+§ A1-5 *
 
 Bildungsdirektion
 
@@ -1305,7 +1306,7 @@ b.
 Interkantonale Försterschule Maienfeld (IFM)
 2
 
-§ A1-6
+§ A1-6 *
 
 Landwirtschafts- und Umweltdirektion
 
@@ -1432,7 +1433,7 @@ Kantonales Elektrizitätswerk Nidwalden (EWN)
 b. * Heizverbund untere Kniri AG Stans
 2
 
-§ A1-7
+§ A1-7 *
 
 Gesundheits- und Sozialdirektion
 
@@ -1470,18 +1471,17 @@ Spitalgesetzgebung
 Spitalplanung und Spitalversorgung
 4.
 Berufe und Institutionen im Gesundheitswesen
+5. * Pflegefinanzierung
 1
 
 22
 
 152.11
-5.
 
 c.
 
 d.
 
-Pflegefinanzierung (Information der Bevölkerung, Pflegetaxe und Controlling)
 6.
 Patientenrechte und -pflichten
 7.
@@ -1550,7 +1550,7 @@ Hundeverzeichnis und Hundesteuer), Berufe im Bereich
 der Tiergesundheit
 Kindes- und Erwachsenenschutzbehörde
 
-§ A1-8
+§ A1-8 *
 
 Volkswirtschaftsdirektion
 
@@ -1641,6 +1641,7 @@ Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
 25
 
 152.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1802,6 +1803,86 @@ eingefügt
 
 A 2020, 1279
 
+02.06.2020
+
+01.07.2020
+
+§ A1-1
+
+totalrevidiert
+
+A 2020, 1279
+
+02.06.2020
+
+01.07.2020
+
+§ A1-2
+
+totalrevidiert
+
+A 2020, 1279
+
+02.06.2020
+
+01.07.2020
+
+§ A1-3
+
+totalrevidiert
+
+A 2020, 1279
+
+02.06.2020
+
+01.07.2020
+
+§ A1-4
+
+totalrevidiert
+
+A 2020, 1279
+
+02.06.2020
+
+01.07.2020
+
+§ A1-5
+
+totalrevidiert
+
+A 2020, 1279
+
+02.06.2020
+
+01.07.2020
+
+§ A1-6
+
+totalrevidiert
+
+A 2020, 1279
+
+02.06.2020
+
+01.07.2020
+
+§ A1-7
+
+totalrevidiert
+
+A 2020, 1279
+
+02.06.2020
+
+01.07.2020
+
+§ A1-8
+
+totalrevidiert
+
+A 2020, 1279
+
 25.08.2020
 
 01.01.2021
@@ -1922,6 +2003,19 @@ aufgehoben
 
 2022-023
 
+26
+
+152.11
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
 21.06.2022
 
 01.07.2022
@@ -2001,19 +2095,6 @@ aufgehoben
 aufgehoben
 
 2023-018
-
-26
-
-152.11
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
 
 16.05.2023
 
@@ -2165,9 +2246,30 @@ aufgehoben
 
 2023-038
 
+25.06.2024
+
+01.09.2024
+
+§ A1-2 Abs. 1, b., 13.
+
+aufgehoben
+
+2024-021
+
+25.06.2024
+
+01.09.2024
+
+§ A1-7 Abs. 1, b., 5.
+
+geändert
+
+2024-021
+
 27
 
 152.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2349,6 +2451,26 @@ eingefügt
 
 A 2020, 1279
 
+§ A1-1
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
+
+§ A1-2
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
+
 § A1-2 Abs. 1, a., 1a.
 
 25.08.2020
@@ -2358,6 +2480,26 @@ A 2020, 1279
 geändert
 
 A 2020, 1808
+
+§ A1-2 Abs. 1, b., 13.
+
+25.06.2024
+
+01.09.2024
+
+aufgehoben
+
+2024-021
+
+§ A1-3
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
 
 § A1-3 Abs. 1, c.
 
@@ -2439,6 +2581,16 @@ aufgehoben
 
 2023-018
 
+§ A1-4
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
+
 § A1-4 Abs. 1, c., 16
 
 14.12.2021
@@ -2469,6 +2621,29 @@ geändert
 
 2022-023
 
+§ A1-5
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
+
+28
+
+152.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § A1-5 Abs. 1, d., 5.
 
 08.09.2020
@@ -2478,6 +2653,16 @@ geändert
 geändert
 
 A 2020, 1837
+
+§ A1-6
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
 
 § A1-6 Abs. 1, c.
 
@@ -2528,19 +2713,6 @@ aufgehoben
 aufgehoben
 
 2023-018
-
-28
-
-152.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § A1-6 Abs. 1, c., 10.
 
@@ -2691,5 +2863,35 @@ aufgehoben
 eingefügt
 
 2023-018
+
+§ A1-7
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
+
+§ A1-7 Abs. 1, b., 5.
+
+25.06.2024
+
+01.09.2024
+
+geändert
+
+2024-021
+
+§ A1-8
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
 
 29
