@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "fr"
-version: "2023-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3241/show_as_json"
+version: "2024-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur les différentes structures en faveur de la jeunesse \*
 
 (RDSJe)
 
-du 09.05.2001 (état 01.09.2023)
+du 09.05.2001 (état 01.09.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -130,9 +130,9 @@ arrête:
 
 <sup>1</sup> Pour délibérer valablement, une majorité de membres au moins (50% + 1) doit être présente.
 
-<sup>2</sup> Les votes ont lieu à la majorité des membres présents. En cas d’égalité, la voix du président est prépondérante.
+<sup>2</sup> Les votes et les élections ont lieu à la majorité des membres présents. En cas d’égalité, la voix du président est prépondérante. \*
 
-<sup>3</sup> Les élections se font à bulletins secrets, à la majorité simple. En cas d’égalité des voix, le sort décide.
+<sup>3</sup> … \*
 
 ###### Art. 4g \* d) Participation de tiers
 
@@ -625,6 +625,8 @@ RCV BO/Abl. 20/2001
 | 08.11.2023 | 01.09.2023 | Art. 33b | introduit | RO/AGS 2023-104 |
 | 08.11.2023 | 01.09.2023 | Art. 33c | introduit | RO/AGS 2023-104 |
 | 08.11.2023 | 01.09.2023 | Art. 33d | introduit | RO/AGS 2023-104 |
+| 21.08.2024 | 01.09.2024 | Art. 4f al. 2 | modifié | RO/AGS 2024-090 |
+| 21.08.2024 | 01.09.2024 | Art. 4f al. 3 | abrogé | RO/AGS 2024-090 |
 
 # Tableau des modifications par disposition
 
@@ -642,6 +644,8 @@ RCV BO/Abl. 20/2001
 | Art. 4d | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4e | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4f | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4f al. 2 | 21.08.2024 | 01.09.2024 | modifié | RO/AGS 2024-090 |
+| Art. 4f al. 3 | 21.08.2024 | 01.09.2024 | abrogé | RO/AGS 2024-090 |
 | Art. 4g | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4h | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4i | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |

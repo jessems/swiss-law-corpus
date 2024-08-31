@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "de"
-version: "2023-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3241/show_as_json"
+version: "2024-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die verschiedenen Einrichtungen für die Jugend \*
 
 (RüvEJ)
 
-vom 09.05.2001 (Stand 01.09.2023)
+vom 09.05.2001 (Stand 01.09.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -130,9 +130,9 @@ beschliesst:
 
 <sup>1</sup> Um beschlussfähig zu sein, muss mindestens eine Mehrheit der Mitglieder (50% + 1) anwesend sein.
 
-<sup>2</sup> Bei Abstimmungen gilt das Mehrheitsprinzip der anwesenden Mitglieder. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu.
+<sup>2</sup> Bei Abstimmungen und Wahlen gilt das Mehrheitsprinzip der anwesenden Mitglieder. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu. \*
 
-<sup>3</sup> Die Wahlen erfolgen in geheimer Abstimmung mit einfacher Mehrheit. Bei Stimmengleichheit entscheidet das Los.
+<sup>3</sup> … \*
 
 ###### Art. 4g \* d) Teilnahme Dritter
 
@@ -625,6 +625,8 @@ CSW BO/Abl. 20/2001
 | 08.11.2023 | 01.09.2023 | Art. 33b | eingefügt | RO/AGS 2023-104 |
 | 08.11.2023 | 01.09.2023 | Art. 33c | eingefügt | RO/AGS 2023-104 |
 | 08.11.2023 | 01.09.2023 | Art. 33d | eingefügt | RO/AGS 2023-104 |
+| 21.08.2024 | 01.09.2024 | Art. 4f Abs. 2 | geändert | RO/AGS 2024-090 |
+| 21.08.2024 | 01.09.2024 | Art. 4f Abs. 3 | aufgehoben | RO/AGS 2024-090 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -642,6 +644,8 @@ CSW BO/Abl. 20/2001
 | Art. 4d | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4e | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4f | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4f Abs. 2 | 21.08.2024 | 01.09.2024 | geändert | RO/AGS 2024-090 |
+| Art. 4f Abs. 3 | 21.08.2024 | 01.09.2024 | aufgehoben | RO/AGS 2024-090 |
 | Art. 4g | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4h | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4i | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
