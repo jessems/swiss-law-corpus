@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "rm"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/242118/rm"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245496/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-dals 08-12-2005 (versiun dals 01-10-2023)
+dals 08-12-2005 (versiun dals 01-09-2024)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 32 al. 1 da la constituziun chantunala 2) e sin l'art. 69 da la lescha
@@ -781,6 +781,12 @@ viadi en la medema autezza. *
 Tgi che viagescha sco passagiera u passagier en ina cuminanza da viadi survegn
 ina indemnisaziun dal temp da viadi en l'autezza da l'indemnisaziun per kilometer
 tenor l'alinea 1. *
+Art. 40a *
+Pauschala per l'informatica
+1
+Las commembras ed ils commembers dal Cussegl grond survegnan ina
+indemnisaziun pauschala da 300 francs per onn d'uffizi sco contribuziun a lur
+expensas d'informatica.
 
 2.6.2. Cumissiuns
 Art. 41
@@ -808,16 +814,16 @@ La conferenza da las presidentas e dals presidents po conceder excepziunalmain i
 indemnisaziun supplementara a presidentas u a presidents da cumissiuns u er ad
 autras commembras u ad auters commembers da cumissiuns, sch'ellas u els vegnan
 engrevgiads extraordinariamain.
+
+14
+
+170.140
 Art. 41a *
 2. cumissiun da redacziun
 1
 Per lur preschientscha a las sesidas che han lieu ordaifer las sessiuns survegnan las
 commembras ed ils commembers da la cumissiun da redacziun dal cussegl grond ina
 schurnada da 600 francs.
-
-14
-
-170.140
 Art. 42
 3. cumissiun da gestiun *
 1
@@ -860,15 +866,14 @@ da las fracziuns.
 Las sesidas dal cussegl grond duran per regla:
 a)
 l'avantmezdi da las 8.15 fin las 12.00;
+15
+
+170.140
 b)
 il suentermezdi da las 14.00 fin las 18.00.
 4
 Tut tenor la glista da las fatschentas pon vegnir prolungadas las sesidas dal
 suentermezdi e fatgas sesidas da la saira.
-
-15
-
-170.140
 Art. 45
 Obligaziun da preschientscha
 1
@@ -917,7 +922,6 @@ Urden dal di
 1
 A la fin da mintga sesida ha la presidenta u il president – uschenavant sco pussaivel
 – da communitgar al cussegl grond l'urden dal di da la proxima sesida.
-
 16
 
 170.140
@@ -1537,6 +1541,7 @@ Conclus
 14-06-2022
 14-06-2022
 14-06-2022
+30-08-2024
 
 28
 
@@ -1592,6 +1597,7 @@ Entrada en vigur
 01-04-2023
 01-10-2023
 01-10-2023
+01-09-2024
 
 Element
 relasch
@@ -1645,6 +1651,7 @@ Art. 26 al. 6
 Art. 26 al. 7
 Art. 83
 Art. 83 al. 1
+Art. 40a
 
 Modificaziun
 emprima versiun
@@ -1698,6 +1705,7 @@ midada
 integraziun
 midada dal titel
 midada
+integraziun
 
 Publicaziun en la CUL
 2007, 1043
@@ -1718,6 +1726,7 @@ Publicaziun en la CUL
 2023-008
 2023-008
 2023-008
+2024-024
 
 170.140
 
@@ -1750,6 +1759,7 @@ Art. 40 al. 1
 Art. 40 al. 2
 Art. 40 al. 3
 Art. 40 al. 3
+Art. 40a
 Art. 41 al. 1
 Art. 41 al. 3
 Art. 41a
@@ -1803,6 +1813,7 @@ Conclus
 19-10-2016
 12-06-2014
 19-10-2016
+30-08-2024
 12-06-2014
 12-06-2014
 18-04-2012
@@ -1856,6 +1867,7 @@ Entrada en vigur
 01-11-2016
 01-08-2014
 01-11-2016
+01-09-2024
 01-08-2014
 01-08-2014
 01-08-2012
@@ -1909,6 +1921,7 @@ midada
 midada
 integraziun
 midada
+integraziun
 midada
 aboliziun
 integraziun
@@ -1948,6 +1961,7 @@ Publicaziun en la CUL
 2016-024
 2016-024
 2016-024
+2024-024
 2019-020
 2023-004
 2015-014
