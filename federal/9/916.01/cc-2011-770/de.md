@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240801-de-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. August 2024)
+vom 26. Oktober 2011 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -553,7 +553,7 @@ Marktordnungsspezifische Vorschriften sind in Artikel 27 geregelt.
 
 Das Zollkontingent wird nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz je Stk.<br>**[1]**(CHF) |  | Zollkontingent <br>(Nr) |
 |---|---|---|---|
@@ -576,7 +576,7 @@ Für die Einfuhr der aufgeführten Tiere ist eine GEB erforderlich. Ausnahmen si
 
 Marktordnungsspezifische Vorschriften wie die Verteilung der Zollkontingente sind in der TZV geregelt.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz<br>**[1]**(CHF) |  | Anzahl Stück ohne GEB-Pflicht | (Teil-)Zollkontingent <br>(Nr) |
 |---|---|---|---|---|
@@ -611,17 +611,12 @@ Marktordnungsspezifische Vorschriften wie die Verteilung der Teilzollkontingente
 
 Fleisch und Fleischwaren von Wildschweinen sowie Diät- und Kindernährmittel gehören nicht zum Geltungsbereich der SV. Sie sind weder bewilligungspflichtig, noch werden sie dem Zollkontingent angerechnet. Tarifnummern, in die diese Produkte eingereiht werden können, sind in der 5. Spalte mit den Ergänzungen [3-3] oder [3-4] bezeichnet.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
-
-[3-1] Zollkontingent-Nr. 06.3 ist inbegriffen im präferenziellen Zollkontingent 301 nach Freihandelsverordnung 1 vom 18. Juni 2008 (SR *632.421.0*)
-
-[3-2] Zollkontingent-Nr. 05.1 ist inbegriffen im präferenziellen Zollkontingent 102 nach Freihandelsverordnung 1 vom 18. Juni 2008
-
-[3-3] von der GEB und von der Anrechnung ans Zollkontingent ausgenommen: Diät- und Kindernährmittel
-
-[3-4] von der GEB und von der Anrechnung ans Zollkontingent ausgenommen: Fleisch und Fleischwaren von Wildschweinen sowie Diät- und Kindernährmittel
-
-[3-5] Gehört nicht in den Geltungsbereich der SV
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- [3-1] Zollkontingent-Nr. 06.3 ist inbegriffen im präferenziellen Zollkontingent 301 nach Freihandelsverordnung 1 vom 18. Juni 2008 (SR *632.421.0*)
+- [3-2] Zollkontingent-Nr. 05.1 ist inbegriffen im präferenziellen Zollkontingent 102 nach Freihandelsverordnung 1 vom 18. Juni 2008
+- [3-3] von der GEB und von der Anrechnung ans Zollkontingent ausgenommen: Diät- und Kindernährmittel
+- [3-4] von der GEB und von der Anrechnung ans Zollkontingent ausgenommen: Fleisch und Fleischwaren von Wildschweinen sowie Diät- und Kindernährmittel
+- [3-5] Gehört nicht in den Geltungsbereich der SV
 
 | Tarifnummer |  | Zollansatz **[1]*****<br>***(CHF) |  | Anzahl Stück/kg brutto <br>ohne GEB-Pflicht | (Teil-) Zollkontingent<br>(Nr) | Ergänzungen |
 |---|---|---|---|---|---|---|
@@ -973,13 +968,10 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften wie die Verteilung der Zoll- und Teilzollkontingente sind in Artikel 34–36 geregelt.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
-
-[4-1] Der Zollansatz ist in der Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge (bT) bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR *632.111.722.1*) festgelegt.
-
-[4-2] innerhalb des besonderen Zollkontingents («Fontalkontingent») eingeführt: CHF 50.– je 100 kg brutto
-
-[4-3] Produkte, die innerhalb des Teilzollkontingents Nr. 07.3 eingeführt werden, dürfen ausschliesslich zur menschlichen Ernährung verwendet werden.
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- [4-1] Der Zollansatz ist in der Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge (bT) bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR *632.111.722.1*) festgelegt.
+- [4-2] innerhalb des besonderen Zollkontingents («Fontalkontingent») eingeführt: CHF 50.– je 100 kg brutto
+- [4-3] Produkte, die innerhalb des Teilzollkontingents Nr. 07.3 eingeführt werden, dürfen ausschliesslich zur menschlichen Ernährung verwendet werden.
 
 | Tarifnummer |  | Zollansatz <br>je 100 kg brutto<br>**[1]**(CHF) |  | Anzahl kg brutto<br>ohne GEB-Pflicht | (Teil-)Zollkontingent<br>(Nr.) | Ergänzungen |
 |---|---|---|---|---|---|---|
@@ -1056,11 +1048,9 @@ Marktordnungsspezifische Vorschriften wie die Verteilung der Teilzollkontingente
 
 Es sind keine vom Generaltarif abweichenden Zollansätze festgelegt.
 
-[5-1] Die Teilzollkontingente werden nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
-
-[5-2] Eieralbumin, zu anderen als technischen Zwecken
-
-[5-3] Verzicht auf eine Regelung zur Verteilung des Zollkontingents, jede Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 3 EiV)
+- [5-1] Die Teilzollkontingente werden nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
+- [5-2] Eieralbumin, zu anderen als technischen Zwecken
+- [5-3] Verzicht auf eine Regelung zur Verteilung des Zollkontingents, jede Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 3 EiV)
 
 | Tarifnummer |  | Zollkontingent (Nr) | Ergänzungen |
 |---|---|---|---|
@@ -1091,7 +1081,7 @@ Es sind keine vom Generaltarif abweichenden Zollansätze festgelegt.
 
 Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz je 100 kg brutto<br>**[1]**(CHF) |
 |---|---|
@@ -1114,9 +1104,8 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
 
 Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich. Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR *916.121.10*) geregelt.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
-
-[7-1] 60 000 Stück können innerhalb des Zollkontingents Nr. 104 nach Anhang 3 der Freihandelsverordnung 1 vom 18. Juni 2008 (SR *632.421.0*) zum Nullzoll eingeführt werden. Das präferenzielle Zollkontingent wird gestaffelt freigegeben (Art. 18*a* VEAGOG) und nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- [7-1] 60 000 Stück können innerhalb des Zollkontingents Nr. 104 nach Anhang 3 der Freihandelsverordnung 1 vom 18. Juni 2008 (SR *632.421.0*) zum Nullzoll eingeführt werden. Das präferenzielle Zollkontingent wird gestaffelt freigegeben (Art. 18*a* VEAGOG) und nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
 
 | Tarifnummer | Zollansatz je 100 kg brutto **[1]**(CHF) |  | Zollkontingent<br>(Nr) |
 |---|---|---|---|
@@ -1139,7 +1128,7 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
 
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
-- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.** **<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 - [8-1] Auf eine Regelung zur Verteilung des Zollkontingents Nr. 13 wird verzichtet, jede Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 12 VEAGOG [SR *916.121.10*]).
 
 | Tarifnummer | Zollansatz je 100 kg brutto **[1]**(CHF) |  | Zollkontingent (Nr.) [8-1] |
@@ -1167,7 +1156,7 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften wie die Aufteilung des Kontingents und die Verteilung der Teilzollkontingente sind in den Artikeln 36*a*–42 geregelt. In der Spalte «Warenkategorie und Ergänzungen» ist die Unterteilung des Teilzollkontingents Nr. 14.4 nach Artikel 37 Absatz 2 angegeben.
 
-- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.** **<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 - [9-1] Der Zollansatz ist in der Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR *632.111.722.1*) festgelegt.
 - [9-2] Nicht betroffen von den marktordnungsspezifischen Vorschriften.
 
@@ -1208,21 +1197,16 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR *916.121.10*) geregelt. Die Tarifnummern ohne GEB-Pflicht sind von den Regelungen der VEAGOG nicht betroffen [10-4].
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontingentszollansätze angewendet werden. Bei der Tarifnummer 0709.3019 darf der Zollansatz vom 4. Juli bis 9. September angewendet werden.
-
-[10-1] Sugo-Peretti-Tomaten, eingeführt vom 20. August bis 23. September
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze****einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontin****gentszollansätze angewendet werden. Bei der Tarifnummer 0709.3019 darf der Zollansatz vom 4. Juli bis 9. September angewendet werden.**
+- [10-1] Sugo-Peretti-Tomaten, eingeführt vom 20. August bis 23. September
 
 Die Tarifnummern-Gruppe nach Artikel 4 VEAGOG ist in der 5. Spalte angegeben.
 
-[10-2.1] 1. Gruppe (Tomaten)
-
-[10-2.2] 2. Gruppe (Lollo)
-
-[10-2.3] 3. Gruppe (Bohnen)
-
-[10-2.4] 4. Gruppe (Stangensellerie)
-
-[10-3] Wurzelpetersilie
+- [10-2.1] 1. Gruppe (Tomaten)
+- [10-2.2] 2. Gruppe (Lollo)
+- [10-2.3] 3. Gruppe (Bohnen)
+- [10-2.4] 4. Gruppe (Stangensellerie)
+- [10-3] Wurzelpetersilie
 
 | Tarifnummer |  | Zollansatz je 100 kg brutto **[1]**(CHF) |  | Anzahl kg brutto <br>ohne GEB-Pflicht | Zollkontingent (Nr) | Ergänzungen |
 |---|---|---|---|---|---|---|
@@ -1502,11 +1486,9 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR *916.121.10*) geregelt. Die Tarifnummern ohne GEB-Pflicht sind von den Regelungen der VEAGOG nicht betroffen [12-3].
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontingentszollansätze angewendet werden.
-
-[12-1] für zerstampfte oder zufolge des Transports zu Mus gewordene Früchte<br>keine GEB erforderlich
-
-[12-2] Zollkontingent Nr. 19: ohne Produkte zur industriellen Weiterverarbeitung
+- [**1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontin****gentszollansätze angewendet werden.**
+- [12-1] für zerstampfte oder zufolge des Transports zu Mus gewordene Früchte<br> keine GEB erforderlich
+- [12-2] Zollkontingent Nr. 19: ohne Produkte zur industriellen Weiterverarbeitung
 
 | Tarifnummer | Zollansatz je 100 kg brutto **[1]** (CHF) |  | Anzahl kg brutto <br>ohne GEB-Pflicht | Zollkontingent (Nr) | Ergänzungen |
 |---|---|---|---|---|---|
@@ -1573,7 +1555,7 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR *916.121.10*) geregelt. Die Tarifnummer 0808.4011 ist von den Regelungen der VEAGOG nicht betroffen [13-1].
 
-**[1]****Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz<br>je 100 kg brutto<br>**[1]**(CHF) |  | Anzahl kg brutto <br>ohne GEB-Pflicht | Zollkontingent (Nr.) | Ergänzungen |
 |---|---|---|---|---|---|
@@ -1620,15 +1602,11 @@ Schwellenpreise je Produktegruppe in CHF je 100 kg brutto
 
 Gehört eine Tarifnummer zu einer Produktegruppe, so ist diese in der 2. Spalte angegeben.
 
-[14-1.1-11] Tarifnummern, deren Importrichtwert zugleich Schwellenpreis ist, sind fett gedruckt
-
-[14-2] ausgenommen Bucheckern
-
-[14-4] Die Zollansätze werden aufgrund von Standardrezepturen, die in der Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen (SR *916.112.231*) festgelegt sind, berechnet.
-
-[14-5] Die Zollansätze von Getreidemischungen zu Futterzwecken werden nach Artikel 28 Absatz 5 festgelegt.
-
-[14-6] GEB-pflichtig ab 20 Kilogramm brutto nach den Bestimmungen des LVG (SR *531*)
+- **[14-1.1-11]** **Tarifnummern, deren Importrichtwert zugleich Schwellen****preis ist, sind fett gedruckt**
+- [14-2] ausgenommen Bucheckern
+- [14-4] Die Zollansätze werden aufgrund von Standardrezepturen, die in der Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen (SR *916.112.231*) festgelegt sind, berechnet.
+- [14-5] Die Zollansätze von Getreidemischungen zu Futterzwecken werden nach Artikel 28 Absatz 5 festgelegt.
+- [14-6] GEB-pflichtig ab 20 Kilogramm brutto nach den Bestimmungen des LVG (SR *531*)
 
 Bandbreite
 
@@ -2081,7 +2059,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 
 Für die Einfuhr der aufgeführten Waren ist keine GEB erforderlich.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz je 100 kg brutto <br>**[1]**(CHF) |
 |---|---|
@@ -2162,11 +2140,9 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln 28–33 und die Festlegung der Zollansätze der betroffenen Tarifnummern in Artikel 4 beziehungsweise in Artikel 6 geregelt. Für die Tarifnummern aus dem 12. Kapitel des Zolltarifs bestehen keine spezifischen Vorschriften.
 
-**[1]****Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
-
-[15-1] Der Zollansatz wird nach Artikel 6 festgelegt.
-
-[15-2] GEB-pflichtig ab 20 kg brutto nach den Bestimmungen des LVG
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- [15-1] Der Zollansatz wird nach Artikel 6 festgelegt.
+- [15-2] GEB-pflichtig ab 20 kg brutto nach den Bestimmungen des LVG
 
 | Tarifnummer | Zollansatz je <br>100 kg brutto <br>**[1]**(CHF) |  | Anzahl kg brutto <br>ohne GEB-Pflicht | Zollkontingent<br>(Nr) | Ergänzungen |
 |---|---|---|---|---|---|
@@ -2271,7 +2247,7 @@ Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln
 
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB nach den Bestimmungen des LVG (SR *531*) erforderlich, wenn sie zu Speisezwecken dienen. Ausnahmen sind in der 3. Spalte vermerkt.
 
-[1] **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- [1] **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz je 100 kg brutto<br>**[1]**(CHF) |  | Ergänzungen |
 |---|---|---|---|
@@ -2401,7 +2377,7 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
 
 Marktordnungsspezifische Vorschriften sind in der Vermehrungsmaterial-Verord-nung vom 7. Dezember 1998 (SR *916.151*) festgelegt.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze.<br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
 | Tarifnummer | Zollansatz je 100 kg brutto<br>[1] (CHF) |
 |---|---|
@@ -2425,9 +2401,8 @@ Marktordnungsspezifische Vorschriften sind in der Vermehrungsmaterial-Verord-nun
 
 Für die Einfuhr der aufgeführten Erzeugnisse ist zum Teil eine GEB nach den Bestimmungen des LVG (SR *531*) erforderlich. Die Zollansätze werden nach Artikel 5 festgelegt.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
-
-[18-1] GEB-pflichtig ab 20 kg brutto nach den Bestimmungen des LVG
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
+- [18-1] GEB-pflichtig ab 20 kg brutto nach den Bestimmungen des LVG
 
 | Tarifnummer | Zollansatz je 100 kg brutto<br>**[1]** (CHF) |  | Ergänzungen |
 |---|---|---|---|
@@ -2461,7 +2436,7 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften sind in der Weinverordnung vom 14. November 2007 (SR *916.140*) festgelegt.
 
-[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+- **[1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
 | Tarifnummer | Zollansatz<br>je 100 Liter<br>**[1]** (CHF) |  | Anzahl kg brutto<br>ohne GEB-Pflicht | Zollkontingente<br>(Nr) | Ergänzungen |
 |---|---|---|---|---|---|
@@ -2542,8 +2517,8 @@ Anhang 2
 | 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 14.00 |  | 1001.1939 | 13.00 |  |
 | 1001.1940 | 1.30 |  | 1001.9100 | 40.00 |  | 1001.9931 | 14.00 |  | 1001.9939 | 13.00 |  |
 | 1001.9940 | 1.30 |  | 1002.1000 | 55.00 |  | 1002.9031 | 14.00 |  | 1002.9039 | 12.00 |  |
-| 1002.9040 | 1.20 |  | 1003.1000 | 51.50 |  | 1003.9020 | 6.50 |  | 1003.9030 | 0.40 |  |
-| 1003.9041 | 3.00 |  | 1003.9051 | 14.00 |  | 1003.9059 | 13.00 |  | 1003.9060 | 1.95 |  |
+| 1002.9040 | 1.20 |  | 1003.1000 | 51.50 |  | 1003.9020 | 6.00 | * | 1003.9030 | 0.35 | * |
+| 1003.9041 | 2.75 | * | 1003.9051 | 14.00 |  | 1003.9059 | 12.00 | * | 1003.9060 | 1.80 | * |
 | 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 14.00 |  | 1004.9039 | 0.00 |  |
 | 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.50 |  | 1005.9031 | 14.00 |  |
 | 1005.9039 | 10.00 |  | 1005.9040 | 1.00 |  | 1006.1021 | 14.00 |  | 1006.1029 | 0.00 |  |
@@ -2560,10 +2535,10 @@ Anhang 2
 | 1103.1112 | 23.00 |  | 1103.1192 | 21.00 |  | 1103.1320 | 17.00 |  | 1103.1390 | 25.00 |  |
 | 1103.1912 | 21.00 |  | 1103.1922 | 14.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 3.00 |  |
 | 1103.1993 | 21.00 |  | 1103.2012 | 20.00 |  | 1103.2022 | 18.00 |  | 1103.2092 | 20.00 |  |
-| 1104.1220 | 15.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 21.00 |  | 1104.1922 | 22.00 |  |
-| 1104.1929 | 24.30 |  | 1104.1993 | 21.00 |  | 1104.2220 | 20.00 |  | 1104.2230 | 14.00 |  |
+| 1104.1220 | 15.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 21.00 |  | 1104.1922 | 21.00 | * |
+| 1104.1929 | 23.95 | * | 1104.1993 | 21.00 |  | 1104.2220 | 20.00 |  | 1104.2230 | 14.00 |  |
 | 1104.2320 | 0.00 |  | 1104.2390 | 26.95 |  | 1104.2912 | 21.00 |  | 1104.2923 | 1.00 |  |
-| 1104.2932 | 24.30 |  | 1104.2933 | 21.00 |  | 1104.2993 | 19.00 |  | 1104.3070 | 0.00 |  |
+| 1104.2932 | 23.95 | * | 1104.2933 | 20.00 | * | 1104.2993 | 19.00 |  | 1104.3070 | 0.00 |  |
 | 1104.3081 | 0.00 |  | 1104.3093 | 5.00 |  | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
 | 1106.1010 | 5.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 12.00 |  | 1107.1013 | 0.00 |  |
 | 1107.1094 | 0.00 |  | 1107.2013 | 0.00 |  | 1107.2094 | 0.00 |  | 1108.1120 | 0.00 |  |
@@ -2576,11 +2551,11 @@ Anhang 2
 | 1202.4227 | 0.10 |  | 1203.0010 | 0.00 |  | 1203.0021 | 0.10 |  | 1203.0023 | 78.70 |  |
 | 1203.0024 | 73.30 |  | 1203.0026 | 0.10 |  | 1203.0027 | 0.10 |  | 1204.0010 | 0.00 |  |
 | 1204.0021 | 0.10 |  | 1204.0023 | 47.55 |  | 1204.0024 | 40.75 |  | 1204.0026 | 0.10 |  |
-| 1204.0027 | 0.10 |  | 1205.1010 | 3.00 | * | 1205.1021 | 0.10 |  | 1205.1023 | 50.25 |  |
-| 1205.1024 | 43.45 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 3.00 | * |
+| 1204.0027 | 0.10 |  | 1205.1010 | 3.00 |  | 1205.1021 | 0.10 |  | 1205.1023 | 50.25 |  |
+| 1205.1024 | 43.45 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 3.00 |  |
 | 1205.1051 | 0.10 |  | 1205.1053 | 57.05 |  | 1205.1054 | 50.25 |  | 1205.1056 | 0.10 |  |
-| 1205.1057 | 0.10 |  | 1205.9010 | 3.00 | * | 1205.9021 | 0.10 |  | 1205.9023 | 50.25 |  |
-| 1205.9024 | 43.45 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 3.00 | * |
+| 1205.1057 | 0.10 |  | 1205.9010 | 3.00 |  | 1205.9021 | 0.10 |  | 1205.9023 | 50.25 |  |
+| 1205.9024 | 43.45 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 3.00 |  |
 | 1205.9051 | 0.10 |  | 1205.9053 | 57.05 |  | 1205.9054 | 50.25 |  | 1205.9056 | 0.10 |  |
 | 1205.9057 | 0.10 |  | 1206.0010 | 0.00 |  | 1206.0021 | 0.10 |  | 1206.0023 | 55.40 |  |
 | 1206.0024 | 47.10 |  | 1206.0026 | 0.10 |  | 1206.0027 | 0.10 |  | 1206.0040 | 2.00 |  |
@@ -2600,7 +2575,7 @@ Anhang 2
 | 1207.9117 | 0.10 |  | 1207.9921 | 0.00 |  | 1207.9922 | 0.10 |  | 1207.9923 | 47.55 |  |
 | 1207.9924 | 40.75 |  | 1207.9925 | 0.10 |  | 1207.9926 | 0.10 |  | 1207.9981 | 0.00 |  |
 | 1207.9983 | 0.10 |  | 1207.9984 | 68.25 |  | 1207.9985 | 61.45 |  | 1207.9986 | 0.10 |  |
-| 1207.9987 | 0.10 |  | 1208.1010 | 0.00 |  | 1208.9010 | 0.00 |  | 1209.1010 | 0.00 |  |
+| 1207.9987 | 0.10 |  | 1208.1010 | 1.00 | * | 1208.9010 | 1.00 | * | 1209.1010 | 0.00 |  |
 | 1209.2911 | 0.00 |  | 1209.2912 | 0.00 |  | 1209.9911 | 0.00 |  | 1209.9912 | 0.00 |  |
 | 1209.9991 | 0.00 |  | 1212.2910 | 0.00 |  | 1212.9110 | 0.00 |  | 1212.9291 | 0.00 |  |
 | 1212.9310 | 0.00 |  | 1212.9410 | 0.00 |  | 1212.9920 | 0.00 |  | 1213.0091 | 0.00 |  |
@@ -2628,15 +2603,15 @@ Anhang 2
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
 | 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 21.00 |  | 2302.3020 | 10.00 |  |
 | 2302.4030 | 11.00 |  | 2302.4091 | 11.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
-| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 0.00 |  | 2303.3010 | 0.00 |  |
+| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 2.00 | * | 2303.3010 | 0.00 |  |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
 | 2306.3010 | 0.00 |  | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
 | 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 0.00 |  | 2308.0060 | 0.00 |  |
-| 2309.9011 | 7.75 |  | 2309.9041 | 0.00 |  | 2309.9081 | 162.35 |  | 2309.9082 | 7.75 |  |
-| 2309.9089 | 7.75 |  | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
+| 2309.9011 | 7.60 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.35 |  | 2309.9082 | 7.60 | * |
+| 2309.9089 | 7.60 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
-| **[1]**Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet. |  |  |  |  |  |  |  |  |  |  |  |
+| **[1]** Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet. |  |  |  |  |  |  |  |  |  |  |  |
 
 Anhang 3
 
@@ -2732,7 +2707,7 @@ Anhang 3
 |---|---|---|
 | 09 | Vogeleier in der Schale, davon | 33 735 |
 | 09.1 | Konsumeier | **17 428** |
-| 09.1.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: ab 1. Oktober bis 31. Dezember 2023 | <br>5500 |
+| 09.1.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2024: ab 1. September bis 31. Dezember 2024 | <br>**7500** |
 | 09.2 | Verarbeitungseier für die Nahrungsmittelindustrie | **16 307** |
 | 10 | Eiprodukte getrocknet | 977 |
 |  |  | [2] |
@@ -2760,6 +2735,7 @@ Anhang 3
 | 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. Januar bis 30. Juni 2024 | 10 000 |
 | 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. Februar bis 30. Juni 2024 | 25 000 |
 | 14.2.3 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. April bis 31. Juli 2024 | 12 000 |
+| 14.2.4 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2024: 1. September bis 31. Dezember 2024 | **15 000** |
 | 14.3 | Speisekartoffeln | 6500 |
 | 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. Februar bis 15. Juli 2024 | 20 000 |
 | 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2024: 1. Mai bis 31. Juli 2024 | 5000 |
