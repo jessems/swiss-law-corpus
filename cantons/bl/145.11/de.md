@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2023-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/3686/show_as_json"
+version: "2024-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/3945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.10.2023)
+Vom 23.10.1984 (Stand 01.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -40,7 +40,8 @@ beschliesst:
   -  Zivilstandswesen,
   -  Integrationsfragen,
   -  Kindesschutz- und Familienfragen,
-  -  Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und Mitarbeitende der Sicherheitsdirektion.
+  -  Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und Mitarbeitende der Sicherheitsdirektion,
+  -  frühe Sprachförderung.
 - b. Im Bereich öffentliche Sicherheit:
   -  Sicherheits-, Kriminal- und Verkehrspolizei,
   -  Motorfahrzeugkontrolle,
@@ -553,6 +554,8 @@ GS 28.710
 | 15.08.2023 | 01.10.2023 | § 19d Abs. 1 | totalrevidiert | GS 2023.056 |
 | 15.08.2023 | 01.10.2023 | § 19g | aufgehoben | GS 2023.056 |
 | 15.08.2023 | 01.10.2023 | § 19h | aufgehoben | GS 2023.056 |
+| 25.06.2024 | 01.09.2024 | § 1 Abs. 1, Bst. a., 13. | geändert | GS 2024.032 |
+| 25.06.2024 | 01.09.2024 | § 1 Abs. 1, Bst. a., 14. | eingefügt | GS 2024.032 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -564,6 +567,8 @@ GS 28.710
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | Ingress | 15.08.2023 | 01.10.2023 | geändert | GS 2023.056 |
 | § 1 | 15.08.2023 | 01.10.2023 | totalrevidiert | GS 2023.056 |
+| § 1 Abs. 1, Bst. a., 13. | 25.06.2024 | 01.09.2024 | geändert | GS 2024.032 |
+| § 1 Abs. 1, Bst. a., 14. | 25.06.2024 | 01.09.2024 | eingefügt | GS 2024.032 |
 | § 2 | 15.08.2023 | 01.10.2023 | totalrevidiert | GS 2023.056 |
 | § 2a | 23.10.2007 | 01.10.2007 | eingefügt | GS 36.329 |
 | § 2a | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
