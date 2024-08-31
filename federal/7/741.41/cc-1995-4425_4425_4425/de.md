@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS)"
 short: "VTS"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20240401/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20240401-de-xml-11.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20240901/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20240901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die technischen Anforderungen <br>an Strassenfahrzeuge
 
 (VTS)
 
-vom 19. Juni 1995 (Stand am 1. April 2024)
+vom 19. Juni 1995 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -4021,7 +4021,7 @@ Anhang 2
 | Verordnung (EU) Nr. 630/2012 | Verordnung (EU) Nr. 630/2012 der Kommission vom 12. Juli 2012 zur Änderung der Verordnung (EG) Nr. 692/2008 bezüglich der Anforderungen für die Typgenehmigung von mit Wasserstoff und Gemischen aus Wasserstoff und Erdgas betriebenen Kraftfahrzeugen hinsichtlich der Emissionen und bezüglich der Aufnahme spezifischer Informationen zu Fahrzeugen mit Elektroantrieb in den Beschreibungsbogen für die EG-Typgenehmigung, Fassung gemäss ABl. L 182 vom 13.7.2012, S. 14. |
 | Verordnung (EU) Nr. 3/2014 | Delegierte Verordnung (EU) Nr. 3/2014 der Kommission vom 24. Oktober 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die funktionale Sicherheit von Fahrzeugen für die Genehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. L 7 vom 10.1.2014, S. 1; geändert durch Verordnung (EU) 2016/1824, ABl. L 279 vom 15.10.2016, S. 1. |
 | Verordnung (EU) Nr. 44/2014 | Delegierte Verordnung (EU) Nr. 44/2014 der Kommission vom 21. November 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Bauweise von Fahrzeugen und der allgemeinen Anforderungen im Zusammenhang mit der Typgenehmigung von zwei-, drei- und vierrädrigen Fahrzeugen, ABl. L 25 vom 28.1.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2018/295, ABl. L 56 vom 28.2.2018, S. 1. |
-| Verordnung (EU) Nr. 134/2014 | Delegierte Verordnung (EU) Nr. 134/2014 der Kommission vom 16. Dezember 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Umweltverträglichkeit und die Leistung der Antriebseinheit sowie zur Änderung ihres Anhangs V, ABl. L 53 vom 21.2.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2018/295, ABl. L 56 vom 28.2.2018, S. 1. |
+| Verordnung (EU) Nr. 134/2014 | Delegierte Verordnung (EU) Nr. 134/2014 der Kommission vom 16. Dezember 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Umweltverträglichkeit und die Leistung der Antriebseinheit sowie zur Änderung ihres Anhangs V, ABl. L 53 vom 21.2.2014, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2023/2724, ABl. L, 2023/2724, 6.12.2023. |
 | Verordnung (EU) Nr. 540/2014 | Verordnung (EU) Nr. 540/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über den Geräuschpegel von Kraftfahrzeugen und von Austauschschalldämpferanlagen sowie zur Änderung der Richtlinie 2007/46/EG und zur Aufhebung der Richtlinie 70/157/EWG, ABl. L 158 vom 27.5.2014, S. 131; zuletzt geändert durch Verordnung (EU) 2019/839, ABl. L 138 vom 24.5.2019, S. 70. |
 | Verordnung<br>(EU) Nr. 1322/2014 | Delegierte Verordnung (EU) Nr. 1322/2014 der Kommission vom 19. September 2014 zur Ergänzung und Änderung der Verordnung (EU) Nr. 167/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Bauweise von Fahrzeugen und der allgemeinen Anforderungen im Zusammenhang mit der Typgenehmigung von land- und forstwirtschaftlichen Fahrzeugen, ABl. L 364 vom 18.12.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2018/830, ABl. L 140 vom 6.6.2018, S. 15. |
 | Verordnung (EU) 2015/68 | Delegierte Verordnung (EU) 2015/68 der Kommission vom 15. Oktober 2014 zur Ergänzung der Verordnung (EU) Nr. 167/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen für die Bremsen von Fahrzeugen im Zusammenhang mit der Typgenehmigung von land- und forstwirtschaftlichen Fahrzeugen, ABl. L 17 vom 23.1.2015, S. 1; zuletzt geändert durch Verordnung (EU) 2018/828, ABl. L 140 vom 6.6.2018, S. 5. |
@@ -4050,7 +4050,7 @@ Anhang 2
 | Richtlinie 2009/105/EG | Richtlinie 2009/105/EG des Europäischen Parlaments und des Rates vom 16. September 2009 über einfache Druckbehälter, Fassung gemäss ABl. L 264 vom 8.10.2009, S. 12. |
 | Verordnung (EG) Nr. 1222/2009 | Verordnung (EG) Nr. 1222/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere wesentliche Parameter, ABl. L 342 vom 22.12.2009, S. 46; zuletzt geändert durch Verordnung (EU) Nr. 1235/2011, ABl. L 317 vom 30.11.2011, S. 17. |
 | Richtlinie 2014/29/EU | Richtlinie 2014/29/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung einfacher Druckbehälter auf dem Markt und zur Aufhebung der Richtlinie 2009/105/EG, ABl. L 96 vom 29.3.2014, S. 45. |
-| Richtlinie<br>2014/30/EU | Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, ABl. L 96 vom 29.3.2014, S. 79; zuletzt geändert durch Durchführungsbeschluss (EU) 2022/910, ABl. L 157 vom 10.6.2022, S. 70. |
+| Richtlinie<br>2014/30/EU | Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit (Neufassung), ABl. L 96 vom 29.3.2014, S. 79; geändert durch Verordnung (EU) 2018/1139, ABl. L 212 vom 22.8.2018, S. 1. |
 | Verordnung (EU) 2016/1628 | Verordnung (EU) 2016/1628 des Europäischen Parlaments und des Rates vom 14. September 2016 über die Anforderungen in Bezug auf die Emissionsgrenzwerte für gasförmige Schadstoffe und luftverunreinigende Partikel und die Typgenehmigung für Verbrennungsmotoren für nicht für den Strassenverkehr bestimmte mobile Maschinen und Geräte, zur Änderung der Verordnungen (EU) Nr. 1024/2012 und (EU) Nr. 167/2013 und zur Änderung und Aufhebung der Richtlinie 97/68/EG, ABl. L 252 vom 16.9.2016, S. 53; zuletzt geändert durch Verordnung (EU) 2022/992, ABl. L 169 vom 27.6.2022, S. 43. |
 | Verordnung (EU) <br>2017/654 | Delegierte Verordnung (EU) 2017/654 der Kommission vom 19. Dezember 2016 zur Ergänzung der Verordnung (EU) 2016/1628 des Europäischen Parlaments und des Rates hinsichtlich technischer und allgemeiner Anforderungen in Bezug auf die Emissionsgrenzwerte und die Typgenehmigung von Verbrennungsmotoren für nicht für den Strassenverkehr bestimmte mobile Maschinen und Geräte, ABl. L 102 vom 13.4.2017, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2021/1398, ABl. L 299 vom 24.8.2021, S. 1. |
 | Verordnung (EU) 2017/655 | Delegierte Verordnung (EU) 2017/655 der Kommission vom 19. Dezember 2016 zur Ergänzung der Verordnung (EU) 2016/1628 des Europäischen Parlaments und des Rates im Hinblick auf die Überwachung der Emissionen gasförmiger Schadstoffe von in Betrieb befindlichen Verbrennungsmotoren in nicht für den Strassenverkehr bestimmten mobilen Maschinen und Geräten, ABl. L 102 vom 13.4.2017, S. 334; zuletzt geändert durch Verordnung (EU) 2022/2387, ABl. L 316 vom 8.12.2022, S. 1. |
@@ -5518,15 +5518,25 @@ Kategorien der Richtungsblinker:
 
 ### 63 Für Stand- und Schlusslichter
 
+[Bild]
+
 - Bei Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub>können die horizontalen Sichtwinkel nach aussen auf 45° reduziert werden, wenn vorne bzw. hinten ergänzende seitliche Markierlichter mit einer Leuchtfläche von mindestens je 12,5 cm<sup>2</sup> angebracht sind. Bei Anhängern muss der innere Sichtwinkel mindestens 5° betragen
 
 ### 64 Für Bremslichter
 
+[Bild]
+
 ### 65 Für das zusätzliche Bremslicht
+
+[Bild]
 
 ### 66 Für Parklichter
 
+[Bild]
+
 ### 67 Für Nebelschlusslichter
+
+[Bild]
 
 ## 7 Einstellung
 
@@ -5536,6 +5546,8 @@ Kategorien der Richtungsblinker:
 - 712 Das Fahrzeug, dessen Reifen den vorgeschriebenen Druck aufweisen müssen, steht auf ebener Fläche; die Vorderräder müssen geradeaus gerichtet sein. Eine allfällig automatische Nivellierung muss sich vollständig eingestellt haben.
 - 713 Die Horizontallinie der Kontrollwand muss sich auf gleicher Höhe über dem Boden, die Vertikallinie in gleichem seitlichem Abstand von der Fahrzeuglängsachse befinden wie der Glühfaden des zu prüfenden Lichtes.
 - 714 Bei Fahrzeugen, deren Anbau der Beleuchtungseinrichtungen nach anerkannten internationalen Vorschriften genehmigt ist, richtet sich die Einstellung nach diesen Vorschriften.
+
+[Bild]
 
 ### 72 Fernlichter
 
