@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Regolamento del 31 agosto 2010 sull'organizzazione del Tribunale penale federale (Regolamento sull'organizzazione del TPF, ROTPF)"
 short: "ROTPF"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2010-825-20230601-it-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2010-825-20240901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>sull’organizzazione del Tribunale penale federale
 
 (Regolamento sull’organizzazione del TPF, ROTPF)
 
-del 31 agosto 2010 (Stato 1° giugno 2023)
+del 31 agosto 2010 (Stato 1° settembre 2024)
 
 Il Tribunale penale federale (TPF),
 
@@ -84,9 +84,9 @@ La Corte plenaria è inoltre competente per:
 
 <sup>1</sup> La composizione della Commissione amministrativa è disciplinata dall’articolo 54 capoverso 1 LOAP.
 
-<sup>2</sup> La rappresentanza in caso d’impedimento o ricusa di un membro della Commissione amministrativa è disciplinata dall’articolo 52 capoverso 4 LOAP.
+<sup>2</sup> La rappresentanza in caso d’impedimento del presidente della Commissione amministrativa è disciplinata dall’articolo 52 capoverso 4 LOAP. In caso d’impedimento di un altro membro della Commissione amministrativa, la rappresentanza è assicurata dal giudice con la maggiore anzianità di servizio; se vi sono più giudici con la stessa anzianità di servizio, dal più anziano tra di loro.[^7]
 
-<sup>3</sup> Il presidente del Tribunale penale federale, o chi lo rappresenta conformemente all’articolo 52 capoversi 3 e 4 LOAP, presiede la Commissione amministrativa.
+<sup>3</sup> Il presidente del Tribunale penale federale o chi lo rappresenta presiede la Commissione amministrativa (art. 52 cpv. 3 e 4 LOAP).[^8]
 
 <sup>4</sup> Il segretario generale partecipa alle sedute della Commissione amministrativa con voto consultivo (art. 54 cpv. 2 LOAP).
 
@@ -98,8 +98,8 @@ La Corte plenaria è inoltre competente per:
 
 Alla Commissione amministrativa competono inoltre:
 
-- a.[^7] la proposta alla Corte plenaria relativa alla costituzione delle corti e la nomina dei loro presidenti e vicepresidenti, così come l’assegnazione dei giudici non di carriera alle corti (fatto salvo l’art. 42 cpv. 1<sup>bis</sup> LOAP) e l’assunzione del segretario generale e del suo sostituto (art. 53 cpv. 2 lett. e, f e g LOAP);
-- b.[^8] l’assunzione e il licenziamento dei capi dei servizi (art. 54 cpv. 4 LOAP) su proposta del segretariato generale;
+- a.[^9] la proposta alla Corte plenaria relativa alla costituzione delle corti e la nomina dei loro presidenti e vicepresidenti, così come l’assegnazione dei giudici non di carriera alle corti (fatto salvo l’art. 42 cpv. 1<sup>bis</sup> LOAP) e l’assunzione del segretario generale e del suo sostituto (art. 53 cpv. 2 lett. e, f e g LOAP);
+- b.[^10] l’assunzione e il licenziamento dei capi dei servizi (art. 54 cpv. 4 LOAP) su proposta del segretariato generale;
 - c. tutte le questioni in materia di personale concernenti i membri del Tribunale, gli impiegati, sempre che tali questioni non siano delegate alla presidenza o al segretariato generale;
 - d. la vigilanza sul segretariato generale;
 - e. l’evasione dei ricorsi per i quali essa è stata designata autorità di ricorso;
@@ -156,9 +156,9 @@ Il segretario generale è in particolare competente per:
 - c. l’organizzazione della gestione degli incarti da parte della Cancelleria, d’intesa con i presidenti delle corti;
 - d. l’informazione e le relazioni pubbliche conformemente al regolamento sull’informazione e su istruzione del presidente; per i casi pendenti, d’intesa con i presidenti delle corti;
 - e. le questioni assegnategli per disbrigo dalla Commissione amministrativa;
-- f.[^9] l’assunzione del personale amministrativo sulla base del piano dei posti approvato dalla Commissione amministrativa e il relativo licenziamento, ad eccezione dei capi dei servizi
+- f.[^11] l’assunzione del personale amministrativo sulla base del piano dei posti approvato dalla Commissione amministrativa e il relativo licenziamento, ad eccezione dei capi dei servizi
 
-<sup>2bis</sup> Nell’organizzazione della gestione degli incarti il segretariato generale assicura una completa separazione fra le corti, segnatamente in ambito informatico.[^10]
+<sup>2bis</sup> Nell’organizzazione della gestione degli incarti il segretariato generale assicura una completa separazione fra le corti, segnatamente in ambito informatico.[^12]
 
 <sup>3</sup> La Commissione amministrativa può delegare alcuni settori d’attività al segretario generale supplente per disbrigo autonomo.
 
@@ -180,9 +180,9 @@ Secondo l’articolo 33 LOAP, il Tribunale penale federale si compone di:
 
 - a. una o più corti penali;
 - b. una o più corti dei reclami penali;
-- c.[^11] una Corte d’appello.
+- c.[^13] una Corte d’appello.
 
-###### Art. 13[^12] Composizione delle corti
+###### Art. 13[^14] Composizione delle corti
 
 <sup>1</sup> Le corti sono composte dai giudici loro assegnati dalla Corte plenaria (art. 53 cpv. 2 lett. e LOAP); è fatto salvo l’articolo 42 capoverso 1<sup>bis</sup> LOAP.
 
@@ -194,27 +194,27 @@ Secondo l’articolo 33 LOAP, il Tribunale penale federale si compone di:
 
 <sup>5</sup> In caso di divergenze riguardo al concorso di un giudice in una corte diversa dalla propria, i presidenti delle corti interessate possono chiedere alla Commissione amministrativa di regolare la divergenza. Il giudice interessato è sentito.
 
-<sup>6</sup> Sono fatti salvi i motivi di ricusazione di cui all’articolo 56 del Codice di procedura penale (CPP)[^13].
+<sup>6</sup> Sono fatti salvi i motivi di ricusazione di cui all’articolo 56 del Codice di procedura penale (CPP)[^15].
 
-###### Art. 14[^14] Presidenza delle corti
+###### Art. 14[^16] Presidenza delle corti
 
 <sup>1</sup> La presidenza delle corti è disciplinata dall’articolo 56 LOAP.
 
 <sup>2</sup> La rappresentanza della presidenza delle corti è disciplinata dall’articolo 56 capoverso 2 LOAP.
 
-<sup>3</sup> Le funzioni che i testi tedesco e francese del CPP[^15] attribuiscono rispettivamente alla/al «Präsidentin oder Präsident des betreffenden Gerichts» e al «président du tribunal», sono assunte dal presidente della corte interessata; quest’ultimo le può delegare al presidente del collegio giudicante.
+<sup>3</sup> Le funzioni che i testi tedesco e francese del CPP[^17] attribuiscono rispettivamente alla/al «Präsidentin oder Präsident des betreffenden Gerichts» e al «président du tribunal», sono assunte dal presidente della corte interessata; quest’ultimo le può delegare al presidente del collegio giudicante.
 
 ###### Art. 15 Collegi giudicanti e ripartizioni delle cause
 
 <sup>1</sup> I presidenti delle corti ripartiscono le cause e stabiliscono la composizione dei collegi giudicanti e i loro presidenti.
 
-<sup>2</sup> Per la ripartizione delle cause e la composizione dei collegi giudicanti i presidenti delle corti tengono conto segnatamente dei seguenti criteri: lingua della causa, grado d’occupazione dei giudici, mole di lavoro, conoscenze specifiche, collaborazione in precedenti decisioni concernenti il medesimo ambito specifico, connessione con altri casi nonché assenze.[^16]
+<sup>2</sup> Per la ripartizione delle cause e la composizione dei collegi giudicanti i presidenti delle corti tengono conto segnatamente dei seguenti criteri: lingua della causa, grado d’occupazione dei giudici, mole di lavoro, conoscenze specifiche, collaborazione in precedenti decisioni concernenti il medesimo ambito specifico, connessione con altri casi nonché assenze.[^18]
 
-<sup>3</sup> Il presidente della corte può delegare al giudice unico così come al presidente oppure al giudice relatore di un collegio giudicante composto da tre giudici, l’istruzione della procedura e le funzioni presidenziali.[^17]
+<sup>3</sup> Il presidente della corte può delegare al giudice unico così come al presidente oppure al giudice relatore di un collegio giudicante composto da tre giudici, l’istruzione della procedura e le funzioni presidenziali.[^19]
 
 <sup>4</sup> I presidenti delle corti sono competenti per la concessione dell’assistenza amministrativa o giudiziaria nei confronti di altre autorità relativamente alle procedure pendenti presso di loro.
 
-###### Art. 15a[^18] Modifica della composizione dei collegi giudicanti
+###### Art. 15a[^20] Modifica della composizione dei collegi giudicanti
 
 <sup>1</sup> In caso di impedimento di un giudice di un collegio giudicante si provvede alla sua sostituzione se l’impedimento mette in pericolo la procedura o nuoce alla sua celerità.
 
@@ -222,7 +222,7 @@ Secondo l’articolo 33 LOAP, il Tribunale penale federale si compone di:
 
 ###### Art. 16 Cancellieri
 
-<sup>1</sup> I cancellieri adempiono i compiti secondo l’articolo 59 capoversi 1 e 2 LOAP così come gli articoli 335 capoverso 1 e 348 capoverso 2 CPP[^19].
+<sup>1</sup> I cancellieri adempiono i compiti secondo l’articolo 59 capoversi 1 e 2 LOAP così come gli articoli 335 capoverso 1 e 348 capoverso 2 CPP[^21].
 
 <sup>2</sup> Adempiono altri compiti che i presidenti delle corti o la Commissione amministrativa, di regola d’intesa con il presidente della corte, affidano loro (art. 59 cpv. 3 LOAP).
 
@@ -230,37 +230,37 @@ Secondo l’articolo 33 LOAP, il Tribunale penale federale si compone di:
 
 <sup>1</sup> I membri del collegio giudicante decidono le modalità d’approvazione della versione definitiva di una sentenza.
 
-<sup>2</sup> Il giudice che ha presieduto il collegio giudicante ed il cancelliere firmano le sentenze delle corti. In caso d’impedimento, firma un altro membro del Tribunale, rispettivamente un altro cancelliere.[^20]
+<sup>2</sup> Il giudice che ha presieduto il collegio giudicante ed il cancelliere firmano le sentenze delle corti. In caso d’impedimento, firma un altro membro del Tribunale, rispettivamente un altro cancelliere.[^22]
 
 <sup>3</sup> Le altre sentenze sono firmate dal membro responsabile del Tribunale e da un cancelliere eventualmente coadiuvante. In caso di impedimento, firma il presidente della corte o un altro membro del Tribunale; nelle procedure dinanzi ad un’autorità giudicante monocratica, la supplenza del cancelliere è effettuata da un altro cancelliere.
 
-### Sezione 2: Corte penale[^21]
+### Sezione 2: Corte penale[^23]
 
-###### Art. 18 ...[^22]
+###### Art. 18 ...[^24]
 
-<sup>1</sup> Alla Corte penale competono i compiti assegnatile dall’articolo 35 LOAP o da altre leggi federali.[^23]
+<sup>1</sup> Alla Corte penale competono i compiti assegnatile dall’articolo 35 LOAP o da altre leggi federali.[^25]
 
 <sup>2</sup> La Corte penale giudica in composizione monocratica o quale collegio di tre giudici conformemente all’articolo 36 LOAP.
 
 <sup>3</sup> Una decisione che non è stata presa durante il dibattimento o che non deve essere preceduta da un dibattimento può essere presa mediante circolazione degli atti in caso d’unanimità e se nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.
 
-### Sezione 3: Compiti della Corte dei reclami penali[^24]
+### Sezione 3: Compiti della Corte dei reclami penali[^26]
 
-###### Art. 19 ...[^25]
+###### Art. 19 ...[^27]
 
-<sup>1</sup> Alla Corte dei reclami penali competono i compiti assegnatile dagli articoli 37 e 65 capoverso 3 LOAP o da altre leggi federali.[^26]
+<sup>1</sup> Alla Corte dei reclami penali competono i compiti assegnatile dagli articoli 37 e 65 capoverso 3 LOAP o da altre leggi federali.[^28]
 
-<sup>2</sup> ...[^27]
+<sup>2</sup> ...[^29]
 
-<sup>3</sup> La Corte dei reclami penali giudica nella composizione di tre giudici, nella misura in cui non è competente la direzione della procedura (art. 395 CPP[^28] e 38 LOAP). Essa può prendere decisioni mediante circolazione degli atti in caso d’unanimità e se nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.
+<sup>3</sup> La Corte dei reclami penali giudica nella composizione di tre giudici, nella misura in cui non è competente la direzione del procedimento. Essa può prendere decisioni mediante circolazione degli atti in caso d’unanimità e se nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.[^30]
 
-### Sezione 4:[^29] Compiti della Corte d’appello
+### Sezione 4:[^31] Compiti della Corte d’appello
 
 ###### Art. 19a
 
 <sup>1</sup> La Corte d’appello giudica gli appelli e le domande di revisione (art. 38*a* LOAP).
 
-<sup>2</sup> Essa giudica nella composizione di tre giudici, salvo che la legge attribuisca tale competenza a chi dirige il procedimento (art. 38*b* LOAP).
+<sup>2</sup> Essa giudica nella composizione di tre giudici, salvo che la legge attribuisca tale competenza a chi dirige il procedimento.[^32]
 
 <sup>3</sup> Una decisione presa non durante il dibattimento o in assenza di un dibattimento può essere adottata mediante circolazione degli atti in caso di unanimità e se nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.
 
@@ -278,17 +278,17 @@ I membri del Tribunale, i cancellieri e i rappresentanti delle parti partecipano
 
 ###### Art. 22 Principio di pubblicità in relazione all’amministrazione della giustizia
 
-<sup>1</sup> Secondo l’articolo 64 LOAP e le eccezioni ivi elencate si applica per analogia l’ordinanza del 24 maggio 2006[^30] sulla trasparenza.
+<sup>1</sup> Secondo l’articolo 64 LOAP e le eccezioni ivi elencate si applica per analogia l’ordinanza del 24 maggio 2006[^33] sulla trasparenza.
 
-<sup>2</sup> Il segretario generale può permettere l’accesso a un documento relativo all’amministrazione della giustizia conformemente alla legge del 17 dicembre 2004[^31] sulla trasparenza. Di regola, le richieste devono essere presentate per iscritto. Il richiedente deve firmare una nota che attesta la concessione del permesso d’accesso.
+<sup>2</sup> Il segretario generale può permettere l’accesso a un documento relativo all’amministrazione della giustizia conformemente alla legge del 17 dicembre 2004[^34] sulla trasparenza. Di regola, le richieste devono essere presentate per iscritto. Il richiedente deve firmare una nota che attesta la concessione del permesso d’accesso.
 
-<sup>3</sup> Se l’accesso è limitato, rinviato o rifiutato, il segretario generale ne informa il richiedente mediante decisione soggetta a ricorso ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^32] sulla procedura amministrativa. Non vi è nessuna procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli articoli 82–89 della legge del 17 giugno 2005[^33] sul Tribunale federale.
+<sup>3</sup> Se l’accesso è limitato, rinviato o rifiutato, il segretario generale ne informa il richiedente mediante decisione soggetta a ricorso ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^35] sulla procedura amministrativa. Non vi è nessuna procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli articoli 82–89 della legge del 17 giugno 2005[^36] sul Tribunale federale.
 
-<sup>4</sup> Per la riscossione degli emolumenti sono applicabili le disposizioni del regolamento del 31 marzo 2006[^34] sulle tasse amministrative del Tribunale federale. Se quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti secondo il tariffario allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
+<sup>4</sup> Per la riscossione degli emolumenti sono applicabili le disposizioni del regolamento del 31 marzo 2006[^37] sulle tasse amministrative del Tribunale federale. Se quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti secondo il tariffario allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
 
 ###### Art. 23 Diritto previgente: abrogazione
 
-Il regolamento del Tribunale penale federale del 20 giugno 2006[^35] è abrogato.
+Il regolamento del Tribunale penale federale del 20 giugno 2006[^38] è abrogato.
 
 ###### Art. 24 Entrata in vigore
 
@@ -300,32 +300,35 @@ Il presente regolamento entra in vigore il 1° gennaio 2011.
 [^4]: Introdotto dal n. I dell’O del TPF del 21 apr. 2015, in vigore dal 30 apr. 2015 (RU 2015 1245).
 [^5]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
 [^6]: Introdotto dal n. I dell’O del TPF del 21 apr. 2015, in vigore dal 30 apr. 2015 (RU 2015 1245).
-[^7]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
-[^8]: Nuovo testo giusta il n. I dell’O del TPF del 21 apr. 2015, in vigore dal 30 apr. 2015 (RU 2015 1245).
-[^9]: Introdotta dal n. I dell’O del TPF del 21 apr. 2015, in vigore dal 30 apr. 2015 (RU 2015 1245).
-[^10]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
-[^11]: Introdotta dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
-[^12]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
-[^13]: RS 312.0
+[^7]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 384).
+[^8]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 384).
+[^9]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^10]: Nuovo testo giusta il n. I dell’O del TPF del 21 apr. 2015, in vigore dal 30 apr. 2015 (RU 2015 1245).
+[^11]: Introdotta dal n. I dell’O del TPF del 21 apr. 2015, in vigore dal 30 apr. 2015 (RU 2015 1245).
+[^12]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^13]: Introdotta dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
 [^14]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
 [^15]: RS 312.0
-[^16]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
-[^17]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
-[^18]: Introdotto dal n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
-[^19]: RS 312.0
-[^20]: La correzione del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3535).
-[^21]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
-[^22]: Abrogato dal n. I dell’O del TPF del 21 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 4575).
+[^16]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^17]: RS 312.0
+[^18]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
+[^19]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
+[^20]: Introdotto dal n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
+[^21]: RS 312.0
+[^22]: La correzione del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3535).
 [^23]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
-[^24]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
-[^25]: Abrogato dal n. I dell’O del TPF del 21 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 4575).
-[^26]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
-[^27]: Abrogato dal n. I dell’O del 23 ago. 2011, con effetto dal 1° gen. 2012 (RU 2011 4495).
-[^28]: RS 312.0
-[^29]: Introdotta dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
-[^30]: RS 152.31
-[^31]: RS 152.3
-[^32]: RS 172.021
-[^33]: RS 173.110
-[^34]: RS 173.110.210.2
-[^35]: [RU 2006 4459; 2008 2115]
+[^24]: Abrogato dal n. I dell’O del TPF del 21 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 4575).
+[^25]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
+[^26]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^27]: Abrogato dal n. I dell’O del TPF del 21 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 4575).
+[^28]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
+[^29]: Abrogato dal n. I dell’O del 23 ago. 2011, con effetto dal 1° gen. 2012 (RU 2011 4495).
+[^30]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 384).
+[^31]: Introdotta dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^32]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 384).
+[^33]: RS 152.31
+[^34]: RS 152.3
+[^35]: RS 172.021
+[^36]: RS 173.110
+[^37]: RS 173.110.210.2
+[^38]: [RU 2006 4459; 2008 2115]
