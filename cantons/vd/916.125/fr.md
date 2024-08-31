@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.125"
 title: "LOI sur la viticulture"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/76032c9b-4616-4981-b499-144d6bd52292/html"
+version: "2024-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/38dc930c-0666-41ff-b6a3-2674a4d6969a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20194"
 format: "portal-html"
 ---
@@ -315,9 +315,9 @@ décrète
 
 <sup>2</sup> Sa mission est de promouvoir le vignoble, les vins vaudois et leur image. Il est, pour l'accomplissement de sa mission subordonné à la CIVV, qui définit sa stratégie.
 
-<sup>3</sup> L'OVV possède un comité de direction, composé de 5 membres, nommés pour 5 ans par le Conseil d'Etat, sur proposition du chef du département et après consultation de la CIVV.
+<sup>3</sup> L'OVV possède un Comité de direction de 9 membres maximum, nommé par le Conseil d'État, sur proposition du chef du département et après consultation de la CIVV. Sa rétribution, sa composition et son organisation sont prévus par voie réglementaire.
 
-<sup>4</sup> Les articles 54, 56 et 57 de la loi d'organisation du Conseil d'Etat[^50] sont applicables par analogie aux membres du comité de direction.
+<sup>4</sup> ...
 
 <sup>5</sup> Le comité est organisé par la CIVV.
 
@@ -327,7 +327,7 @@ décrète
 
 <sup>8</sup> …
 
-###### Art. 35 Contrôle de l'Etat[^51]
+###### Art. 35 Contrôle de l'Etat[^50]
 
 <sup>1</sup> Le Conseil d'Etat nomme l'organe de révision.
 
@@ -335,7 +335,7 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat peut en tout temps demander un rapport sur les décisions prises par la CIVV concernant l'organisation et la gestion de l'OVV.
 
-###### Art. 36 Ressources[^52]
+###### Art. 36 Ressources[^51]
 
 <sup>1</sup> Les ressources de l'OVV sont constituées :
 
@@ -347,7 +347,7 @@ par des contributions fédérales ;
 
 le cas échéant, par un subside de l'Etat inscrit au budget.
 
-###### Art. 36a Définitions[^53]
+###### Art. 36a Définitions[^52]
 
 <sup>1</sup> Par producteur, on entend la personne physique ou morale bénéficiant des droits de production qui cultive ou fait cultiver par un tiers des terres dans le but d'en retirer les fruits et de les valoriser.
 
@@ -355,7 +355,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 # Chapitre IX Taxe en faveur de l'Office des vins vaudois
 
-###### Art. 37 Cercle des assujettis et mode de calcul des taxes[^54]
+###### Art. 37 Cercle des assujettis et mode de calcul des taxes[^53]
 
 <sup>1</sup> Chaque producteur est tenu de payer annuellement une taxe à la surface calculée sur l'ensemble des parcelles viticoles qu'il exploite.
 
@@ -365,7 +365,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>3</sup> Les surfaces inférieures à un fossorier, soit 450 m², et les volumes inférieurs à 500 litres ne sont pas soumis à la taxe.
 
-###### Art. 38 Montants maximaux, affectation et fixation des taxes[^55]
+###### Art. 38 Montants maximaux, affectation et fixation des taxes[^54]
 
 <sup>1</sup> Les taxes ne doivent pas dépasser 8 centimes par mètre carré pour la taxe à la surface et 6 centimes par litre pour la taxe à l'encavage.
 
@@ -379,7 +379,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>4</sup> Les modalités de la procédure de consultation sont fixées par le département.
 
-###### Art. 39 Perception des taxes[^56]
+###### Art. 39 Perception des taxes[^55]
 
 <sup>1</sup> Les taxes sont prélevées par l'OVV. Elles sont exigibles le 30 juin de chaque année.
 
@@ -391,17 +391,17 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>5</sup> …
 
-###### Art. 39a Recours[^57]
+###### Art. 39a Recours[^56]
 
 <sup>1</sup> Le bordereau de taxation peut faire l'objet d'un recours auprès de l'office.
 
 <sup>2</sup> La décision de l'office est susceptible de recours auprès du Tribunal cantonal. Pour le surplus, la loi sur la procédure administrative[^16] est applicable.
 
-###### Art. 40 …[^58]
+###### Art. 40 …[^57]
 
 # Chapitre X Autorités et organes d'exécution
 
-###### Art. 41 Compétences du Conseil d'Etat[^59]
+###### Art. 41 Compétences du Conseil d'Etat[^58]
 
 <sup>1</sup> Le Conseil d'Etat :
 
@@ -413,13 +413,13 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 - c. exécute les autres tâches qui lui sont expressément confiées par la présente loi ;
 - d. règle enfin l'application de la législation fédérale[^1] dans la mesure où la présente loi ne le fait pas.
 
-###### Art. 42 Contributions techniques et financières[^60]
+###### Art. 42 Contributions techniques et financières[^59]
 
 <sup>1</sup> Le département, par l'office, peut organiser des essais permanents ou temporaires et des démonstrations pouvant contribuer à l'amélioration des méthodes de culture de la vigne et d'utilisation de ses produits.
 
 <sup>2</sup> …
 
-###### Art. 43 Délégation de tâches et de compétences[^61]
+###### Art. 43 Délégation de tâches et de compétences[^60]
 
 <sup>1</sup> Le Conseil d'Etat peut confier des tâches et déléguer des compétences aux interprofessions et organisations de producteurs répondant aux critères de l'ordonnance sur les interprofessions et les organisations de producteurs.
 
@@ -427,7 +427,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>3</sup> D'entente avec les parties intéressées, il détermine le montant de la rétribution qui leur est allouée pour les tâches confiées et les compétences déléguées.
 
-###### Art. 44 Municipalités[^62]
+###### Art. 44 Municipalités[^61]
 
 <sup>1</sup> Les municipalités :
 
@@ -437,7 +437,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
   - si des vignes ayant bénéficié d'une subvention ont été arrachées avant le délai de quinze ans (art. 18);
 - c. fournissent les renseignements administratifs et prestations requis par l'office tels que préavis en matière de cadastre viticole, contrôle du registre cantonal des vignes, établissement des acquits partiels, affichage de communiqués au pilier public.
 
-###### Art. 45 Contrôleurs viticoles[^63]
+###### Art. 45 Contrôleurs viticoles[^62]
 
 <sup>1</sup> Des contrôleurs viticoles peuvent être désignés par le département pour exercer, dans une région ou un groupe de communes, les attributions suivantes :
 
@@ -451,7 +451,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 # Chapitre XI Contraventions
 
-###### Art. 46 Contraventions[^64]
+###### Art. 46 Contraventions[^63]
 
 <sup>1</sup> Sont passibles d'amende de 500 à 10'000 francs les contraventions aux dispositions suivantes de la présente loi:
 
@@ -466,21 +466,21 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>2</sup> Sont réservées les dispositions répressives de la législation fédérale en matière de viticulture[^6] .
 
-###### Art. 47 Base légale et prescription[^65]
+###### Art. 47 Base légale et prescription[^64]
 
-<sup>1</sup> La loi sur les contraventions[^66] est applicable à la répression des infractions énumérées à l'article précédent.
+<sup>1</sup> La loi sur les contraventions[^65] est applicable à la répression des infractions énumérées à l'article précédent.
 
 <sup>2</sup> La prescription de la poursuite est de deux ans; l'action pénale est prescrite à l'expiration d'un délai de cinq ans dès la commission de l'infraction.
 
 # Chapitre XII Dispositions transitoires, abrogatoires et finales
 
-###### Art. 48 …[^67]
+###### Art. 48 …[^66]
 
-###### Art. 49 …[^68]
+###### Art. 49 …[^67]
 
-###### Art. 50 …[^69]
+###### Art. 50 …[^68]
 
-###### Art. 51 …[^70]
+###### Art. 51 …[^69]
 
 ###### Art. 52 Abrogation
 
@@ -549,24 +549,24 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 [^47]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
 [^48]: Historique: Modif. 3 du 27.05.1987 (Introduction Al. 2; entrée en vigueur au 04.08.1987) / Modif. 6 du 16.03.2004 (Modification Art. 33; entrée en vigueur au 01.06.2004)
 [^49]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1-5; entrée en vigueur au 01.06.2004; Abrogation Al. 6-8; entrée en vigueur au 01.06.2004) / Modif. 12 du 07.05.2024 (Modification Al. 3; entrée en vigueur au 01.09.2024; Abrogation Al. 4; entrée en vigueur au 01.09.2024)
-[^50]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^51]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 35; entrée en vigueur au 01.06.2004)
-[^52]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 36; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. 1; entrée en vigueur au 01.09.2012)
-[^53]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012)
-[^54]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 37; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3; entrée en vigueur au 01.09.2012) / Modif. 11 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Al. 2bis; entrée en vigueur au 01.01.2015)
-[^55]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 38; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3,4; entrée en vigueur au 01.09.2012)
-[^56]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 39; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 4; entrée en vigueur au 01.01.2009) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 10 du 19.06.2012 (Modification Al. 1-3; entrée en vigueur au 01.09.2012; Abrogation Al. 5; entrée en vigueur au 01.09.2012)
-[^57]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 39a; entrée en vigueur au 01.09.2012)
-[^58]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 40; entrée en vigueur au 01.01.1985)
-[^59]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1 a; entrée en vigueur au 01.06.2004; Abrogation Al. 1 d; entrée en vigueur au 01.06.2004)
-[^60]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 42; entrée en vigueur au 01.06.2004) / Modif. 9 du 31.08.2010 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^61]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 43; entrée en vigueur au 01.06.2004)
-[^62]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1 a; entrée en vigueur au 01.01.1985) / Modif. 4 du 18.12.1989 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 6 du 16.03.2004 (Modification Art. 44; entrée en vigueur au 01.06.2004)
-[^63]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 45; entrée en vigueur au 01.06.2004)
-[^64]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1 a,e,g,h; entrée en vigueur au 01.06.2004; Abrogation Al. 1 b,d; entrée en vigueur au 01.06.2004)
-[^65]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004)
-[^66]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^67]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 48; entrée en vigueur au 01.06.2004)
-[^68]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 49; entrée en vigueur au 01.06.2004)
-[^69]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 50; entrée en vigueur au 01.06.2004)
-[^70]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 51; entrée en vigueur au 01.06.2004)
+[^50]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 35; entrée en vigueur au 01.06.2004)
+[^51]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 36; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. 1; entrée en vigueur au 01.09.2012)
+[^52]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012)
+[^53]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 37; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3; entrée en vigueur au 01.09.2012) / Modif. 11 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Al. 2bis; entrée en vigueur au 01.01.2015)
+[^54]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 38; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3,4; entrée en vigueur au 01.09.2012)
+[^55]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 39; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 4; entrée en vigueur au 01.01.2009) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 10 du 19.06.2012 (Modification Al. 1-3; entrée en vigueur au 01.09.2012; Abrogation Al. 5; entrée en vigueur au 01.09.2012)
+[^56]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 39a; entrée en vigueur au 01.09.2012)
+[^57]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 40; entrée en vigueur au 01.01.1985)
+[^58]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1 a; entrée en vigueur au 01.06.2004; Abrogation Al. 1 d; entrée en vigueur au 01.06.2004)
+[^59]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 42; entrée en vigueur au 01.06.2004) / Modif. 9 du 31.08.2010 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^60]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 43; entrée en vigueur au 01.06.2004)
+[^61]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1 a; entrée en vigueur au 01.01.1985) / Modif. 4 du 18.12.1989 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 6 du 16.03.2004 (Modification Art. 44; entrée en vigueur au 01.06.2004)
+[^62]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 45; entrée en vigueur au 01.06.2004)
+[^63]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1 a,e,g,h; entrée en vigueur au 01.06.2004; Abrogation Al. 1 b,d; entrée en vigueur au 01.06.2004)
+[^64]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004)
+[^65]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^66]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 48; entrée en vigueur au 01.06.2004)
+[^67]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 49; entrée en vigueur au 01.06.2004)
+[^68]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 50; entrée en vigueur au 01.06.2004)
+[^69]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 51; entrée en vigueur au 01.06.2004)
+[^70]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
