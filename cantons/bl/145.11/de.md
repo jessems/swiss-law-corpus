@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/237651/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/248408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Oktober 2023)
+Vom 23. Oktober 1984 (Stand 1. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), das Gesetz über die Organisation des Regierungsrats und der
@@ -65,23 +65,21 @@ GS 28.710
 145.11
 
 2
-8.
-9.
-10.
-11.
-12.
-13.
+
 b.
 
 c.
 
+8.
 die Strafverfolgung,
+9.
 Bürgerrechtswesen,
-Zivilstandswesen,
-Integrationsfragen,
-Kindesschutz- und Familienfragen,
-Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und
-Mitarbeitende der Sicherheitsdirektion.
+10. Zivilstandswesen,
+11. Integrationsfragen,
+12. Kindesschutz- und Familienfragen,
+13. * Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und
+Mitarbeitende der Sicherheitsdirektion,
+14. * frühe Sprachförderung.
 Im Bereich öffentliche Sicherheit:
 1.
 Sicherheits-, Kriminal- und Verkehrspolizei,
@@ -119,9 +117,6 @@ Vollzug der Militärgesetzgebung und der Verfügungen des Departements für Vert
 Vollzug des Gesetzes über Beiträge an Schiessanlagen,
 3.
 Vollzug der Vorschriften über den Wehrpflichtersatz,
-4.
-Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
-kantonalen Schiesskommission,
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -130,10 +125,13 @@ GS 28.710
 145.11
 
 3
+4.
 5.
 6.
 7.
 
+Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
+kantonalen Schiesskommission,
 Vollzug der Militärgesetzgebung,
 Vollzug der Gesetzgebung über den Bevölkerungsschutz, den Zivilschutz, den Kulturgüterschutz und der wirtschaftlichen Landesversorgung,
 Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
@@ -177,9 +175,6 @@ bei Geschäften des Regierungsrats und der Direktion von strategisch politischer
 Geschäftsleitung, Rhythmus und Protokoll
 1
 Die Sitzungen der Geschäftsleitung finden in der Regel 14-täglich statt.
-2
-Es wird eine Aktennotiz über den Inhalt und die Ergebnisse der Sitzungen
-verfasst.
 5) SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -190,9 +185,12 @@ GS 28.710
 
 145.11
 
+Es wird eine Aktennotiz über den Inhalt und die Ergebnisse der Sitzungen
+verfasst.
+3
 Das Generalsekretariat stellt die Aktennotiz allen Dienststellenleiterinnen und
 Dienststellenleitern zur Information zu.
-3
+2
 
 § 4
 Befugnisse der Dienststellen
@@ -228,11 +226,7 @@ Zuständig für die schriftliche Anordnung von Pikettdienst für alle anderen
 Arbeitsverhältnisse ist die Dienststellenleiterin oder der Dienststellenleiter.
 3
 Die zuständige Person kann die Anordnungskompetenz delegieren.
-§ 5ter *
 
-Pikettdienst bei der Staatsanwaltschaft und Jugendanwaltschaft
-1
-Die Erste Staatsanwältin oder der Erste Staatsanwalt und die Leitende Jugendanwältin oder der Leitende Jugendanwalt können den Pikettdienst anordnen oder diese Kompetenz delegieren.
 6) SGS 140
 7) SGS 175.11
 
@@ -243,7 +237,11 @@ GS 28.710
 145.11
 
 5
+§ 5ter *
 
+Pikettdienst bei der Staatsanwaltschaft und Jugendanwaltschaft
+1
+Die Erste Staatsanwältin oder der Erste Staatsanwalt und die Leitende Jugendanwältin oder der Leitende Jugendanwalt können den Pikettdienst anordnen oder diese Kompetenz delegieren.
 § 5a *
 Direktionskonferenz
 1
@@ -285,29 +283,23 @@ b.
 Betriebswirtschaft:
 1.
 Finanzen;
-c.
-Human Resources (HR):
-1.
-Organisation;
-d.
-Digitalisierung;
-e.
-Familien, Integration und Dienste mit den Fachbereichen:
-1.
-Familien;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
-145.11
-
 6
 
-f.
-g.
-h.
-i.
+145.11
 
+c.
+
+Human Resources (HR):
+1.
+Organisation;
+Digitalisierung;
+Familien, Integration und Dienste mit den Fachbereichen:
+1.
+Familien;
 2.
 Integration;
 3.
@@ -323,6 +315,14 @@ Rechtsetzung;
 Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
 (KESB) / Administrative Aufsicht Schuldbetreibung und Konkurs (SchK);
 Swisslos-Fonds.
+
+d.
+e.
+
+f.
+g.
+h.
+i.
 
 § 6b *
 Generalsekretariat, selbständige Aufgabenerledigung
@@ -356,16 +356,6 @@ a.
 Straf- und Massnahmenvollzug;
 b.
 Bewährungshilfe;
-c.
-Gefängnisse;
-d.
-Opferhilfe;
-e.
-Interventionsstelle gegen häusliche Gewalt;
-f.
-Vollzugsbehörde Zivil- und Verwaltungsrecht;
-g.
-Massnahmenzentrum für junge Erwachsene Arxhof;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -373,8 +363,18 @@ GS 28.710
 145.11
 
 7
+c.
+d.
+e.
+f.
+g.
 h.
 
+Gefängnisse;
+Opferhilfe;
+Interventionsstelle gegen häusliche Gewalt;
+Vollzugsbehörde Zivil- und Verwaltungsrecht;
+Massnahmenzentrum für junge Erwachsene Arxhof;
 Stabsdienst.
 
 § 6d *
@@ -425,12 +425,6 @@ den Wehrpflichtersatz;
 e
 die Bewirtschaftung der kantonalen Ausbildungsinfrastrukturen für Armee
 und Bevölkerungsschutz;
-f.
-das Schiesswesen, insbesondere die Kontrolle der Schiesspflicht , die
-Anerkennung der Schiessvereine, die Betriebsbewilligung für Schiessanlagen, die Ernennung der kantonalen Schiesskommissionen und die Ausrichtung von Beiträgen an regionale Schiessanlagen;
-g.
-die Leitung der Planung, Umsetzung, Koordination und Steuerung der
-Belange des Bevölkerungsschutzes;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -439,8 +433,12 @@ GS 28.710
 
 145.11
 
-h.
+f.
 
+das Schiesswesen, insbesondere die Kontrolle der Schiesspflicht , die
+Anerkennung der Schiessvereine, die Betriebsbewilligung für Schiessanlagen, die Ernennung der kantonalen Schiesskommissionen und die Ausrichtung von Beiträgen an regionale Schiessanlagen;
+die Leitung der Planung, Umsetzung, Koordination und Steuerung der
+Belange des Bevölkerungsschutzes;
 die Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
 Krisenstabs;
 die Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandantinnen und Schadenplatzkommandanten sowie der Schadenplatzkommandos;
@@ -457,6 +455,8 @@ dem benachbarten Ausland und Privaten;
 die Sicherstellung des kantonalen Delegierten der Wirtschaftlichen
 Landesversorgung.
 
+g.
+h.
 i.
 j.
 k.
@@ -489,6 +489,13 @@ der Armee bekleiden.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+9
 § 12 *
 Zivilrechtsverwaltung, Aufgaben
 1
@@ -497,33 +504,25 @@ a.
 Grundbuchführung;
 b.
 Handelsregisterführung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-9
 c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-l.
-
 Betreibungs- und Konkurswesen;
+d.
 Verschreibungsprotokoll für die Viehverpfändung;
+e.
 Eigentumsvorbehaltsregister;
+f.
 öffentliche Grundstücksversteigerungen;
+g.
 Zivilstandswesen;
+h.
 Erbschaftswesen;
+i.
 Adoptionen und Namensänderungen;
+j.
 Aktuariat der Notariatskommission;
+k.
 Führung des Schiffsregisters;
+l.
 Aufbewahrung von Vorsorgeaufträgen.
 
 § 12a * Zivilrechtsverwaltung, Organisation *
@@ -560,10 +559,6 @@ Prüfung von Bewilligungen betreffend Grundstückserwerb durch Personen im Ausla
 Verfügungen im Bereich des Adoptionswesens;
 4.
 Auskunftsersuchen von adoptierten Personen;
-5.
-Verfügungen im Bereich von Namensänderungsverfahren;
-6.
-Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -572,14 +567,18 @@ GS 28.710
 
 145.11
 
-7.
+5.
+6.
 
+Verfügungen im Bereich von Namensänderungsverfahren;
+Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
 Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss
 Art. 576 sowie 587 Abs. 2 ZGB8);
 Verfügungen betreffend die Führung des Handelsregisters;
 von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der
 eingetragenen Partnerschaft.
 
+7.
 8.
 9.
 
@@ -590,7 +589,9 @@ Das Amt für Migration und Bürgerrecht hat folgende Aufgaben: *
 a. * Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen;
 b. * Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a–66d
 des Schweizerischen Strafgesetzbuchs9);
-c. * Vollzug der Bürgerrechtsgesetzgebung.
+*
+c.
+Vollzug der Bürgerrechtsgesetzgebung.
 2
 Es umfasst folgende Abteilungen:
 a.
@@ -619,8 +620,6 @@ Kantonsbürgerrechts.
 Jugendanwaltschaft
 1
 Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
-2
-Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat. *
 
 8) SR 210
 9) SR 311.0
@@ -632,6 +631,9 @@ GS 28.710
 145.11
 
 11
+
+Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat. *
+2
 
 § 15 *
 Polizei Basel-Landschaft
@@ -688,10 +690,6 @@ die Beschwerdeinstruktion im Rahmen der Vorbereitung von Beschwerdeentscheiden d
 sachlich zuständigen Direktion wahrgenommen wird;
 b.
 die Mitwirkung bei der Ausarbeitung von Rechtserlassen;
-c.
-die Ausarbeitung von juristischen Gutachten und Mitberichten zu Handen
-des Landrates, des Regierungsrats und der Direktionen;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -699,8 +697,11 @@ GS 28.710
 145.11
 
 12
-d.
+c.
 
+die Ausarbeitung von juristischen Gutachten und Mitberichten zu Handen
+des Landrates, des Regierungsrats und der Direktionen;
+d.
 die Ausarbeitung von Rechtsschriften an das Kantonsgericht und an die
 Bundesbehörden in verfassungs- und verwaltungsrechtlichen Verfahren
 sowie die Vertretung des Regierungsrats und des Landrats vor dem
@@ -739,10 +740,6 @@ Leitenden Staatsanwälte.
 Die Staatsanwaltschaft gliedert sich wie folgt:
 a.
 Leitung,
-b.
-Hauptabteilung Allgemeine Delikte,
-c.
-Hauptabteilung Besondere Delikte,
 10) SR 312.0
 11) SGS 250
 12) SR 330
@@ -754,10 +751,14 @@ GS 28.710
 145.11
 
 13
+b.
+c.
 d.
 e.
 f.
 
+Hauptabteilung Allgemeine Delikte,
+Hauptabteilung Besondere Delikte,
 Hauptabteilung Wirtschaftskriminalität,
 Hauptabteilung Strafbefehle,
 Zentrale Dienste.
@@ -1192,7 +1193,7 @@ GS 38.202
 
 01.01.2015
 
-§ 2a Abs. 1, lit. a.
+§ 2a Abs. 1, Bst. a.
 
 geändert
 
@@ -1202,7 +1203,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 2a Abs. 1, lit. b.
+§ 2a Abs. 1, Bst. b.
 
 geändert
 
@@ -1229,7 +1230,7 @@ Publiziert mit
 
 01.01.2015
 
-§ 2a Abs. 1, lit. c.
+§ 2a Abs. 1, Bst. c.
 
 geändert
 
@@ -1239,7 +1240,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 2a Abs. 1, lit. d.
+§ 2a Abs. 1, Bst. d.
 
 geändert
 
@@ -1249,7 +1250,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 2a Abs. 1, lit. e.
+§ 2a Abs. 1, Bst. e.
 
 geändert
 
@@ -1259,7 +1260,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 2a Abs. 1, lit. f.
+§ 2a Abs. 1, Bst. f.
 
 eingefügt
 
@@ -1559,7 +1560,7 @@ GS 2018.040
 
 01.01.2019
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1569,7 +1570,7 @@ GS 2018.040
 
 01.01.2019
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1579,7 +1580,7 @@ GS 2018.040
 
 01.01.2019
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1629,7 +1630,7 @@ GS 2018.075
 
 01.01.2019
 
-§ 3b Abs. 1, lit. a.
+§ 3b Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1656,7 +1657,7 @@ Publiziert mit
 
 01.01.2019
 
-§ 3b Abs. 1, lit. b.
+§ 3b Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1666,7 +1667,7 @@ GS 2018.075
 
 01.01.2019
 
-§ 3b Abs. 1, lit. c.
+§ 3b Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1676,7 +1677,7 @@ GS 2018.075
 
 01.01.2019
 
-§ 3b Abs. 1, lit. d.
+§ 3b Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1706,7 +1707,7 @@ GS 2018.075
 
 01.01.2019
 
-§ 5a Abs. 2, lit. a.
+§ 5a Abs. 2, Bst. a.
 
 eingefügt
 
@@ -1716,7 +1717,7 @@ GS 2018.075
 
 01.01.2019
 
-§ 5a Abs. 2, lit. b.
+§ 5a Abs. 2, Bst. b.
 
 eingefügt
 
@@ -1726,7 +1727,7 @@ GS 2018.075
 
 01.01.2019
 
-§ 5a Abs. 2, lit. c.
+§ 5a Abs. 2, Bst. c.
 
 eingefügt
 
@@ -1746,7 +1747,7 @@ GS 2018.075
 
 01.01.2019
 
-§ 10a Abs. 1, lit. a.
+§ 10a Abs. 1, Bst. a.
 
 geändert
 
@@ -1756,7 +1757,7 @@ GS 2018.079
 
 01.01.2019
 
-§ 10a Abs. 1, lit. b.
+§ 10a Abs. 1, Bst. b.
 
 geändert
 
@@ -1766,7 +1767,7 @@ GS 2018.079
 
 01.01.2019
 
-§ 10a Abs. 1, lit. c.
+§ 10a Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1786,7 +1787,7 @@ GS 2020.014
 
 01.07.2020
 
-§ 19g Abs. 2, lit. c.
+§ 19g Abs. 2, Bst. c.
 
 geändert
 
@@ -1796,7 +1797,7 @@ GS 2020.052
 
 01.07.2020
 
-§ 19g Abs. 2, lit. d.
+§ 19g Abs. 2, Bst. d.
 
 eingefügt
 
@@ -2002,6 +2003,26 @@ aufgehoben
 
 GS 2023.056
 
+25.06.2024
+
+01.09.2024
+
+§ 1 Abs. 1, Bst. a., 13.
+
+geändert
+
+GS 2024.032
+
+25.06.2024
+
+01.09.2024
+
+§ 1 Abs. 1, Bst. a., 14.
+
+eingefügt
+
+GS 2024.032
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -2081,6 +2102,26 @@ totalrevidiert
 
 GS 2023.056
 
+§ 1 Abs. 1, Bst. a., 13.
+
+25.06.2024
+
+01.09.2024
+
+geändert
+
+GS 2024.032
+
+§ 1 Abs. 1, Bst. a., 14.
+
+25.06.2024
+
+01.09.2024
+
+eingefügt
+
+GS 2024.032
+
 §2
 
 15.08.2023
@@ -2111,7 +2152,7 @@ aufgehoben
 
 GS 2017.086
 
-§ 2a Abs. 1, lit. a.
+§ 2a Abs. 1, Bst. a.
 
 28.10.2014
 
@@ -2121,7 +2162,7 @@ geändert
 
 GS 2014.107
 
-§ 2a Abs. 1, lit. b.
+§ 2a Abs. 1, Bst. b.
 
 28.10.2014
 
@@ -2131,7 +2172,7 @@ geändert
 
 GS 2014.107
 
-§ 2a Abs. 1, lit. c.
+§ 2a Abs. 1, Bst. c.
 
 28.10.2014
 
@@ -2141,7 +2182,7 @@ geändert
 
 GS 2014.107
 
-§ 2a Abs. 1, lit. d.
+§ 2a Abs. 1, Bst. d.
 
 28.10.2014
 
@@ -2151,7 +2192,7 @@ geändert
 
 GS 2014.107
 
-§ 2a Abs. 1, lit. e.
+§ 2a Abs. 1, Bst. e.
 
 28.10.2014
 
@@ -2161,7 +2202,7 @@ geändert
 
 GS 2014.107
 
-§ 2a Abs. 1, lit. f.
+§ 2a Abs. 1, Bst. f.
 
 28.10.2014
 
@@ -2251,7 +2292,7 @@ geändert
 
 GS 2018.075
 
-§ 3b Abs. 1, lit. a.
+§ 3b Abs. 1, Bst. a.
 
 27.11.2018
 
@@ -2261,7 +2302,7 @@ eingefügt
 
 GS 2018.075
 
-§ 3b Abs. 1, lit. b.
+§ 3b Abs. 1, Bst. b.
 
 27.11.2018
 
@@ -2271,7 +2312,7 @@ eingefügt
 
 GS 2018.075
 
-§ 3b Abs. 1, lit. c.
+§ 3b Abs. 1, Bst. c.
 
 27.11.2018
 
@@ -2281,7 +2322,7 @@ eingefügt
 
 GS 2018.075
 
-§ 3b Abs. 1, lit. d.
+§ 3b Abs. 1, Bst. d.
 
 27.11.2018
 
@@ -2381,26 +2422,6 @@ totalrevidiert
 
 GS 34.760
 
-§ 5a Abs. 2
-
-27.11.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.075
-
-§ 5a Abs. 2, lit. a.
-
-27.11.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.075
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -2418,7 +2439,17 @@ Wirkung
 
 Publiziert mit
 
-§ 5a Abs. 2, lit. b.
+§ 5a Abs. 2
+
+27.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.075
+
+§ 5a Abs. 2, Bst. a.
 
 27.11.2018
 
@@ -2428,7 +2459,17 @@ eingefügt
 
 GS 2018.075
 
-§ 5a Abs. 2, lit. c.
+§ 5a Abs. 2, Bst. b.
+
+27.11.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.075
+
+§ 5a Abs. 2, Bst. c.
 
 27.11.2018
 
@@ -2608,7 +2649,7 @@ eingefügt
 
 GS 2017.079
 
-§ 10a Abs. 1, lit. a.
+§ 10a Abs. 1, Bst. a.
 
 04.12.2018
 
@@ -2618,7 +2659,7 @@ geändert
 
 GS 2018.079
 
-§ 10a Abs. 1, lit. b.
+§ 10a Abs. 1, Bst. b.
 
 04.12.2018
 
@@ -2628,7 +2669,7 @@ geändert
 
 GS 2018.079
 
-§ 10a Abs. 1, lit. c.
+§ 10a Abs. 1, Bst. c.
 
 04.12.2018
 
@@ -2808,6 +2849,23 @@ totalrevidiert
 
 GS 2023.056
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13
 
 17.12.2002
@@ -2827,23 +2885,6 @@ GS 34.760
 Titel geändert
 
 GS 2018.040
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 1
 
@@ -2865,7 +2906,7 @@ geändert
 
 GS 2018.040
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 05.06.2018
 
@@ -2875,7 +2916,7 @@ eingefügt
 
 GS 2018.040
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 05.06.2018
 
@@ -2885,7 +2926,7 @@ eingefügt
 
 GS 2018.040
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 05.06.2018
 
@@ -3125,7 +3166,7 @@ aufgehoben
 
 GS 2023.056
 
-§ 19g Abs. 2, lit. c.
+§ 19g Abs. 2, Bst. c.
 
 09.06.2020
 
@@ -3135,7 +3176,7 @@ geändert
 
 GS 2020.052
 
-§ 19g Abs. 2, lit. d.
+§ 19g Abs. 2, Bst. d.
 
 09.06.2020
 
