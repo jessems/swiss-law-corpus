@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.3"
 title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/244685/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sur le traitement du personnel de la scolarité
 obligatoire et de l'enseignement secondaire
 du deuxième degré général et professionnel
 (LTSO)
-du 14.09.2011 (état 01.09.2022)
+du 14.09.2011 (état 01.09.2024)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
@@ -581,26 +581,43 @@ Durée de la période
 
 La durée de la période d’enseignement est égale à 45 minutes.
 
-2.2 Enseignement de l'école enfantine et primaire
+2.2 Enseignement de l'école primaire *
 Art. 29
 
 Nombre de périodes d'enseignement
 
-En principe, le temps d’enseignement face aux élèves correspond à 33 périodes/semaine. *
+Le temps d’enseignement face aux élèves correspond à 30 périodes/semaine. *
 1
 
 Les enseignants, dont l’horaire hebdomadaire des élèves est inférieur au
-leur (école enfantine, 1-2 primaire), sont tenus de remplir les activités complémentaires qui leur sont confiées par la direction pour obtenir un temps
-équivalent d’enseignement face aux élèves. S’ils renoncent à ces activités
-complémentaires, leur traitement est réduit en proportion.
+leur, sont tenus de remplir les activités complémentaires qui leur sont
+confiées par la direction pour obtenir un temps équivalent d’enseignement
+face aux élèves. S’ils renoncent à ces activités complémentaires, leur traitement est réduit en proportion. *
 2
 
+Art. 29a * Moyenne pluriannuelle
+Le Département peut, sur demande expresse de la direction, autoriser la
+diminution ou l’augmentation de 2 périodes hebdomadaires au maximum de
+l’horaire d’enseignement d’un enseignant diplômé et employé à plein temps,
+sans influence sur son traitement.
+1
+
+La moyenne pluriannuelle doit être rétablie dans les 3 années scolaires
+suivantes. Les écarts par rapport à cette moyenne, découlant de circonstances particulières, ne donnent toutefois droit à aucune prestation financière.
+2
+
+Le Département est compétent pour autoriser, dans les cas tout à fait particuliers, une application plus souple de la moyenne pluriannuelle.
+3
+
+11
+
+405.3
 2.3 Enseignement du secondaire du premier degré
 Art. 30
 
 Nombre de périodes d'enseignement
 
-En principe, le temps d’enseignement face aux élèves correspond à 26 périodes/semaine.
+Le temps d’enseignement face aux élèves correspond à 25 périodes/semaine. *
 1
 
 Art. 31
@@ -617,9 +634,6 @@ La moyenne pluriannuelle doit être rétablie dans les trois années scolaires
 suivantes. Les écarts par rapport à cette moyenne, découlant de circonstances particulières, ne donnent toutefois droit à aucune prestation financière.
 2
 
-11
-
-405.3
 Le Département est compétent pour autoriser, dans les cas tout à fait particuliers, une application plus souple de la moyenne pluriannuelle.
 3
 
@@ -649,6 +663,9 @@ La moyenne pluriannuelle doit être rétablie dans les trois années scolaires
 suivantes. Les écarts par rapport à cette moyenne, découlant de circonstances particulières, ne donnent toutefois droit à aucune prestation financière.
 2
 
+12
+
+405.3
 Le Département est compétent pour autoriser, dans les cas tout à fait particuliers, une application plus souple de la moyenne pluriannuelle.
 3
 
@@ -664,9 +681,6 @@ Pour les professeurs d'éducation physique, le temps d'enseignement face
 aux élèves est porté à 26 périodes/semaine. *
 2
 
-12
-
-405.3
 Art. 35
 
 Moyenne pluriannuelle
@@ -708,6 +722,9 @@ Les tarifs sont fixés par les dispositions d'application du Conseil d’Etat qu
 tiennent compte de la formation et de l'activité antérieure de l’intervenant.
 2
 
+13
+
+405.3
 Le traitement par période peut également être mensualisé et un décompte
 définitif est établi en fin d’année scolaire.
 3
@@ -723,9 +740,6 @@ Les tarifs des remplaçants sont fixés dans l’ordonnance.
 Celle-ci prévoit les conditions de traitement des remplaçants en cas d’absences justifiées.
 2
 
-13
-
-405.3
 2.7 Dispositions administratives
 Art. 39
 
@@ -761,8 +775,11 @@ un nouveau certificat médical.
 
 4
 
+14
+
 L'avis du médecin-conseil peut en tout temps être requis.
 
+405.3
 Art. 41
 
 Visites médicales
@@ -785,9 +802,6 @@ Pour ses périodes d’enseignement et de remplacement, le traitement servi
 est celui d’un enseignant du degré concerné.
 2
 
-14
-
-405.3
 Art. 43
 
 Temps de direction
@@ -817,6 +831,9 @@ deuxième degré général et professionnel
 
 Le droit au traitement est réglé conformément au plan de classement.
 
+15
+
+405.3
 5 Inspection
 Art. 46
 
@@ -827,9 +844,6 @@ l'enseignement secondaire du deuxième degré général et professionnel
 
 Le droit au traitement est réglé conformément au plan de classement.
 
-15
-
-405.3
 6 Dispositions finales
 Art. 47
 
@@ -865,15 +879,23 @@ de la présente loi, cette réduction devient caduque au moment de l'entrée en
 vigueur de la modification du 12 mai 2022.
 1
 
-A1 Annexe 1 à l'article 2
-Art. A1-1
+16
+
+405.3
+T2 Disposition transitoire de la modification du 15 mars 2024 *
+Art. T2-2 *
+Afin de pallier une pénurie de personnel enseignant, le Conseil d'Etat peut
+assouplir les exigences de titre/diplôme du personnel enseignant dans un
+délai de 5 ans dès l'entrée en vigueur de cette modification.
 1
 
-16
+A1 Annexe 1 à l'article 2
+Art. A1-1
 
 Plan de classement des enseignants
 
-405.3
+1
+
 Niveau
 
 Diplômes
@@ -940,23 +962,18 @@ Fr. 89'984
 
 Fr. 130'477
 
-Classe salariale
+17
+
+405.3
+2
+
+Niveau
 
 Salaires annuels minimal y.c. 13e
 (100%)
 
 Salaires annuels maximal y.c. 13e
 (145%)
-
-Fr. 76'380
-
-Fr. 130'477
-
-2
-
-Niveau
-
-Diplômes
 
 Secondaire 1 Bachelor aca- 14
 (CO)
@@ -964,16 +981,9 @@ démique
 avec une
 branche enseignable
 
-17
+Fr. 76'380
 
-405.3
-Niveau
-
-Salaires annuels minimal y.c. 13e
-(100%)
-
-Salaires annuels maximal y.c. 13e
-(145%)
+Fr. 130'477
 
 Secondaire 1 Bachelor
 14
@@ -1036,16 +1046,6 @@ Fr. 80'158
 
 Fr. 116'229
 
-Secondaire 1 Diplôme can- 17
-(CO)
-tonal EF/
-TM/arts visuels/musique avec
-formation pédagogique
-
-Fr. 80'158
-
-Fr. 116'229
-
 18
 
 Diplômes
@@ -1064,6 +1064,16 @@ Salaires annuels minimal y.c. 13e
 
 Salaires annuels maximal y.c. 13e
 (145%)
+
+Secondaire 1 Diplôme can- 17
+(CO)
+tonal EF/
+TM/arts visuels/musique avec
+formation pédagogique
+
+Fr. 80'158
+
+Fr. 116'229
 
 Secondaire 1 Bachelor aca- 15
 (CO)
@@ -1120,17 +1130,6 @@ Fr. 78'277
 
 Fr. 113'502
 
-Secondaire 1 Bachelor aca- 15
-(CO)
-démique
-sans branche
-enseignable
-avec formation pédagogique
-
-Fr. 78'277
-
-Fr. 113'502
-
 19
 
 405.3
@@ -1141,6 +1140,17 @@ Salaires annuels minimal y.c. 13e
 
 Salaires annuels maximal y.c. 13e
 (145%)
+
+Secondaire 1 Bachelor aca- 15
+(CO)
+démique
+sans branche
+enseignable
+avec formation pédagogique
+
+Fr. 78'277
+
+Fr. 113'502
 
 Secondaire 1 Bachelor aca- 19
 (CO)
@@ -1178,8 +1188,6 @@ Fr. 66'113
 
 Fr. 95'864
 
-3
-
 20
 
 Diplômes
@@ -1187,6 +1195,8 @@ Diplômes
 Classe salariale
 
 405.3
+3
+
 Niveau
 
 Diplômes
@@ -1762,19 +1772,51 @@ Titre 1.1.5
 
 introduit
 
-12.05.2022 01.09.2022
-12.05.2022 01.09.2022
-12.05.2022 01.09.2022
+12.05.2022
+12.05.2022
+12.05.2022
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
 
 Art. 3a
 Titre T1
 Art. T1-1
+Titre 2.2
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29a
+Art. 30 al. 1
+Titre T2
+Art. T2-2
 
 abrogé
 introduit
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
 
 26
+
+01.09.2022
+01.09.2022
+01.09.2022
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Source publication
 RO/AGS 2019-105, 2019106
@@ -1785,6 +1827,13 @@ RO/AGS 2019-105, 2019106
 RO/AGS 2022-069
 RO/AGS 2022-069
 RO/AGS 2022-069
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
 
 405.3
 
@@ -1919,8 +1968,13 @@ Elément
 Art. 27
 Art. 27 al. 1
 Art. 27 al. 1
+Titre 2.2
 Art. 29 al. 1
 Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29a
+Art. 30 al. 1
 Art. 32 al. 2
 Art. 32 al. 2
 Art. 34 al. 2
@@ -1929,6 +1983,8 @@ Art. 48 al. 2
 Art. 48 al. 2
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-2
 
 28
 
@@ -1936,8 +1992,13 @@ Adoption
 10.11.2016
 12.03.2014
 10.11.2016
+15.03.2024
 16.12.2014
 10.11.2016
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
 12.03.2014
 10.11.2016
 12.03.2014
@@ -1946,13 +2007,20 @@ Adoption
 10.11.2016
 12.05.2022
 12.05.2022
+15.03.2024
+15.03.2024
 
 Entrée en vigueur
 01.01.2018
 01.09.2015
 01.01.2018
+01.09.2024
 01.01.2015
 01.01.2018
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 01.09.2015
 01.01.2018
 01.09.2015
@@ -1961,6 +2029,8 @@ Entrée en vigueur
 01.01.2018
 01.09.2022
 01.09.2022
+01.09.2024
+01.09.2024
 
 Modification
 titre modifié
@@ -1968,12 +2038,19 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 introduit
 introduit
 introduit
 introduit
 abrogé
 abrogé
+introduit
+introduit
 introduit
 introduit
 
@@ -1981,8 +2058,13 @@ Source publication
 BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
 BO/Abl. 49/2016, 34/2017
+RO/AGS 2024-087
 BO/Abl. 4/2015
 BO/Abl. 49/2016, 34/2017
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
 BO/Abl. 15/2014
 BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
@@ -1991,3 +2073,5 @@ BO/Abl. 4/2015
 BO/Abl. 49/2016, 34/2017
 RO/AGS 2022-069
 RO/AGS 2022-069
+RO/AGS 2024-087
+RO/AGS 2024-087
