@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/826"
 title: "Regolamento del Tribunale penale federale del 31 agosto 2010 sulle spese, gli emolumenti, le ripetibili e le indennità della procedura penale federale (RSPPF)"
 short: "RSPPF"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2010-826-20191201-it-xml-5.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2010-826-20240901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Tribunale penale federale<br>sulle spese, gli emolumenti, le rip
 
 (RSPPF)
 
-del 31 agosto 2010 (Stato 1° dicembre 2019)
+del 31 agosto 2010 (Stato 1° settembre 2024)
 
 Il Tribunale penale federale (TPF),
 
@@ -214,29 +214,51 @@ Le spese sono rimborsate secondo i costi effettivi. Sono rimborsati al massimo:
 
 Le persone informate sui fatti o altri terzi che sono toccati da misure probatorie hanno diritto alla stessa indennità dei testimoni.
 
-## Sezione 4: Indennità a periti, traduttori e interpreti
+## Sezione 4: Indennità a periti[^16]
 
-###### Art. 19 Indennità ai periti
+###### Art. 19 ... [^17]
 
 <sup>1</sup> In linea di massima, i periti sono indennizzati in funzione delle prestazioni fornite. La tariffa è calcolata in base alle necessarie conoscenze professionali e alla difficoltà d’esecuzione; nel caso di periti liberi professionisti, l’indennità è calcolata di regola secondo le tariffe in uso nella rispettiva associazione professionale o secondo convenzione. Di regola, l’indennità è fissata in base all’onorario presentato dal perito.
 
 <sup>2</sup> Prima di incaricare il perito, chi dirige il procedimento può chiedere un preventivo.
 
-<sup>3</sup> Se la fattura risulta eccessiva, chi dirige il procedimento può ridurre l’indennità. Le inadempienze del perito sono disciplinate dall’articolo 191 CPP[^16].
+<sup>3</sup> Se la fattura risulta eccessiva, chi dirige il procedimento può ridurre l’indennità. Le inadempienze del perito sono disciplinate dall’articolo 191 CPP[^18].
 
 <sup>4</sup> Per le indennità di trasferta e di vitto nonché per le altre spese dei periti, si applicano per analogia, salvo convenzione contraria, le tariffe dell’articolo 13.
 
 <sup>5</sup> Gli onorari e le spese si intendono IVA esclusa.
 
-###### Art. 20 Indennità a interpreti e traduttori
+## Sezione 4a: Indennità a interpreti e traduttori[^19]
 
-<sup>1</sup> Di regola, l’indennità per gli interpreti oscilla tra 80 e 120 franchi all’ora e i traduttori sono indennizzati secondo la loro nota di onorario, ma al massimo secondo la tariffa applicabile alle prestazioni fornite da traduttori o revisori incaricati dall’Amministrazione federale[^17]. La tariffa è calcolata in funzione delle necessarie conoscenze linguistiche e professionali (segnatamente diploma professionale, laurea in lingue, formazione o esperienza professionale equivalenti).
+###### Art. 20[^20] Principio
 
-<sup>2</sup> Se la fattura risulta eccessiva, segnatamente se il mandato non è stato eseguito correttamente o entro i termini prefissati, chi dirige il procedimento può ridurre l’indennità.
+<sup>1</sup> Di regola, l’indennità per gli interpreti e i traduttori si basa sui prezzi di mercato ma ammonta al massimo a 130 franchi all’ora per gli interpreti e a 140 franchi per pagina standard per i traduttori. Una pagina standard è composta di 1800 caratteri (spazi inclusi); determinante per il calcolo è il testo di partenza.
 
-<sup>3</sup> Per le indennità di trasferta e di vitto nonché per le altre spese degli interpreti e traduttori si applicano per analogia, salvo convenzione contraria, le tariffe di cui all’articolo 17.
+<sup>2</sup> Per determinare la tariffa sono considerate, in particolare, le conoscenze linguistiche e professionali, attestate segnatamente da un diploma professionale, da una laurea in lingue, da una formazione o da esperienza professionale equivalenti.
 
-<sup>4</sup> Le indennità si intendono IVA esclusa.
+<sup>3</sup> Il tempo di viaggio è compensato alla metà della tariffa oraria in conformità al capoverso 1; il tempo di attesa è compensato per intero.
+
+###### Art. 20a[^21] Indennità forfettaria
+
+<sup>1</sup> In casi particolari può essere concordata un’indennità forfettaria.
+
+<sup>2</sup> Sono considerati casi particolari i procedimenti di lunga durata che comportano diversi giorni di dibattimenti e interruzioni prevedibili o giorni di riserva.
+
+<sup>3</sup> Nel determinare l’indennità forfettaria, chi dirige il procedimento prende in considerazione le tariffe di cui all’articolo 20 nonché il tempo di lavoro necessario stimato.
+
+###### Art. 20b[^22] Annullamento, rinvio o riduzione del mandato
+
+<sup>1</sup> Se i dibattimenti della causa durano un giorno e il mandato dell’interprete viene annullato o rinviato meno di due giorni lavorativi prima della data prevista, all’interprete è corrisposta un’indennità forfettaria di 200 franchi al giorno e saranno rimborsate le spese inevitabili da lui sostenute.
+
+<sup>2</sup> Se i dibattimenti si svolgono su più giorni, in caso di annullamento o riduzione importante del mandato dell’interprete con breve preavviso, il compenso è stabilito da chi dirige il procedimento secondo il suo apprezzamento.
+
+###### Art. 20c[^23] Calcolo
+
+<sup>1</sup> Se la fattura risulta eccessiva, segnatamente se il mandato non è stato eseguito correttamente o entro i termini prefissati, chi dirige il procedimento può ridurre l’indennità.
+
+<sup>2</sup> Per le indennità di trasferta e di vitto nonché per le altre spese degli interpreti e traduttori si applicano per analogia, salvo convenzione contraria, le tariffe secondo l’articolo 17.
+
+<sup>3</sup> Le indennità si intendono IVA esclusa.
 
 # Capitolo 3: Disposizioni finali
 
@@ -254,11 +276,11 @@ Le persone informate sui fatti o altri terzi che sono toccati da misure probator
 
 <sup>1</sup> Il presente regolamento entra in vigore il 1° gennaio 2011.
 
-<sup>2</sup> Il regolamento del 26 settembre 2006[^18] sulle ripetibili nei procedimenti davanti al Tribunale penale federale e il regolamento dell’11 febbraio 2004[^19] sulle tasse di giustizia del Tribunale penale federale sono abrogati.
+<sup>2</sup> Il regolamento del 26 settembre 2006[^24] sulle ripetibili nei procedimenti davanti al Tribunale penale federale e il regolamento dell’11 febbraio 2004[^25] sulle tasse di giustizia del Tribunale penale federale sono abrogati.
 
 <sup>3</sup> Il presente regolamento si applica anche alle cause pendenti al momento della sua entrata in vigore.
 
-###### Art. 22a[^20] Disposizione transitoria della modifica del 21 agosto 2018
+###### Art. 22a[^26] Disposizione transitoria della modifica del 21 agosto 2018
 
 La modifica del 21 agosto 2018 si applica anche alle cause pendenti al momento della sua entrata in vigore.
 
@@ -277,8 +299,14 @@ La modifica del 21 agosto 2018 si applica anche alle cause pendenti al momento d
 [^13]: RS 312.0
 [^14]: RS 172.220.111.31
 [^15]: RS 172.220.111.31
-[^16]: RS 312.0
-[^17]: Allegato alle istruzioni della Cancelleria federale concernenti i mandati a traduttori e revisori privati: www.bk.admin.ch/themen/lang
-[^18]: [RU 2006 4467, 2008 5959]
-[^19]: [RU 2004 1585]
-[^20]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^16]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^17]: Abrogata dal n. I dell’O del TPF del 22 lug. 2024, con effetto dal 1° set. 2024 (RU 2024 385).
+[^18]: RS 312.0
+[^19]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^20]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^21]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^22]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^23]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^24]: [RU 2006 4467, 2008 5959]
+[^25]: [RU 2004 1585]
+[^26]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
