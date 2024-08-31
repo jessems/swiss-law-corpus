@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/245416/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, amb
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 1er septembre 2024
 
 Loi sur l’exercice des
 professions ou industries
@@ -36,13 +36,11 @@ Chapitre I
 Industries permanentes
 
 Art. 1
-1
-Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou
+1 Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou
 industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au
-département des finances, des ressources humaines et des affaires extérieures(21). Les étrangers doivent, en
+département des finances, des ressources humaines et des affaires extérieures (22). Les étrangers doivent, en
 outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
-2
-C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au
+2 C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au
 registre du commerce dans les cas prévus par la loi.
 
 Section 1
@@ -58,11 +56,9 @@ Section 2
 Pénalités
 
 Art. 3
-1
-Les étrangers qui exercent une profession libérale, commerciale ou industrielle sans avoir obtenu l’autorisation
+1 Les étrangers qui exercent une profession libérale, commerciale ou industrielle sans avoir obtenu l’autorisation
 prévue à l’article 1 sont passibles de l'amende.(13)
-2
-De plus, le Conseil d’Etat peut ordonner la fermeture des établissements ou magasins ouverts sans
+2 De plus, le Conseil d’Etat peut ordonner la fermeture des établissements ou magasins ouverts sans
 autorisation.
 
 Chapitre II
@@ -70,11 +66,9 @@ Chapitre II
 Professions ambulantes et temporaires
 
 Art. 4(11)
-1
-L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente
+1 L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente
 délivrée par le département de l’économie et de l’emploi(20) (ci-après : département).
-2
-La vente ambulante ou temporaire d’alcool, de produits du tabac et de produits assimilés au tabac est régie
+2 La vente ambulante ou temporaire d’alcool, de produits du tabac et de produits assimilés au tabac est régie
 par la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de
 produits assimilés au tabac, du 17 janvier 2020.(19)
 
@@ -83,8 +77,7 @@ Section 1
 Professions ambulantes
 
 Art. 5
-1
-Sont considérés comme professions ambulantes :
+1 Sont considérés comme professions ambulantes :
 
 Source SILGENEVE PUBLIC, 1
 
@@ -101,8 +94,7 @@ d) la profession d’artiste ambulant se rendant de localité en localité, soit
 chanteur, musicien, comédien, acrobate, photographe, camelot, soit pour y exploiter un spectacle, une
 exhibition ou un divertissement (entre autres, panorama, ménagerie, exposition de phénomènes, tir,
 carrousel).
-2
-Est subordonnée à l’obligation de prendre une patente spéciale assimilée à celle d’une profession ambulante,
+2 Est subordonnée à l’obligation de prendre une patente spéciale assimilée à celle d’une profession ambulante,
 l’autorisation accordée aux fabricants de liqueurs et négociants domiciliés dans le canton et hors du canton d’y
 prendre des commandes de spiritueux distillés, de toutes espèces, en quantité inférieure à 40 litres, et de faire
 les livraisons qui en sont la suite (voir loi sur les auberges, débits de boissons et autres établissements
@@ -113,8 +105,7 @@ Section 2
 Professions temporaires
 
 Art. 6
-1
-Sont considérés comme professions temporaires :
+1 Sont considérés comme professions temporaires :
 a) le déballage, c’est-à-dire l’ouverture temporaire d’un débit de marchandises dans un magasin, un hôtel, un
 restaurant, un café, une halle, un établissement public quelconque ou dans une propriété particulière;
 est assimilée au déballage : la vente, avec livraison à court délai, de marchandises entreposées dans une
@@ -126,8 +117,7 @@ public, si la personne qui exerce ce commerce ou procède à cette liquidation n
 taxe cantonale ou municipale d’industrie ou si elle exerce ce commerce ou procède à cette liquidation dans
 les locaux distincts de ceux de l’industrie pour laquelle elle paie sa taxe cantonale ou municipale.
 C’est sous réserve des dispositions de la loi sur la concurrence déloyale et de ses règlements d’exécution.
-2
-Sont assimilées à des professions temporaires :
+2 Sont assimilées à des professions temporaires :
 a) les exploitations d’appareils automatiques (notamment livraisons de marchandises, de jetons, musique,
 bascules, dynamomètres), mis à la disposition du public contre finance, qu’elles s’exercent sur la voie
 publique ou à l’intérieur des établissements publics, tels que théâtres, cinémas, gares, bateaux, hôtels,
@@ -139,14 +129,11 @@ b) la mise en vente des marchandises sans corrélation directe avec l’exercice
 restaurant, kiosque ou établissement similaire où le public a accès, soit par la famille ou les employés de
 ce tenancier.(19)
 Art. 7
-1
-Les patentes sont valables pour tout le canton, sous réserve des prestations communales prévues à l’article
+1 Les patentes sont valables pour tout le canton, sous réserve des prestations communales prévues à l’article
 9 et des règlements spéciaux sur l’usage des patentes.
-2
-Les patentes sont personnelles et non transmissibles et, à l’exception de celles pour le colportage, peuvent
+2 Les patentes sont personnelles et non transmissibles et, à l’exception de celles pour le colportage, peuvent
 comprendre un ou plusieurs aides nominalement désignés.
-3
-Elles ne peuvent être accordées qu’aux personnes âgées de plus de seize ans et, pour les mineurs, qu’avec
+3 Elles ne peuvent être accordées qu’aux personnes âgées de plus de seize ans et, pour les mineurs, qu’avec
 l’autorisation et sous la responsabilité de leur père, pour autant qu’il jouit de sa capacité civile, ou de leur
 représentant légal. Toutefois, lorsqu’il est mentionné sur une patente de colportage que celle-ci a été payée par
 une maison de commerce, un entrepreneur ou un patron quelconque, pour un colporteur à sa solde, le
@@ -158,42 +145,34 @@ Section 3
 Durée de la patente
 
 Art. 8
-1
-Les patentes sont délivrées pour une durée déterminée, variant suivant le genre et l’importance des
+1 Les patentes sont délivrées pour une durée déterminée, variant suivant le genre et l’importance des
 professions auxquelles elles s’appliquent.
 Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes et ...
-2
+2 Leur durée est annuelle, semestrielle, trimestrielle, mensuelle ou journalière, comme indiqué au tableau ci-
 
-Leur durée est annuelle, semestrielle, trimestrielle, mensuelle ou journalière, comme indiqué au tableau ciaprès.
-3
-Les patentes annuelles, semestrielles, trimestrielles et mensuelles prennent date du 1er du mois dans lequel
+après.
+3 Les patentes annuelles, semestrielles, trimestrielles et mensuelles prennent date du 1 er du mois dans lequel
 elles sont délivrées.
-4
-La nature de la marchandise et les numéros des catégories et classes doivent être indiqués sur la patente.
+4 La nature de la marchandise et les numéros des catégories et classes doivent être indiqués sur la patente.
 
 Section 4
 
 Prix et mode de paiement
 
 Art. 9
-1
-Le prix des patentes est fixé par le département, en conformité du tableau ci-après, sous réserve des
+1 Le prix des patentes est fixé par le département, en conformité du tableau ci-après, sous réserve des
 exceptions prévues par la présente loi et des prescriptions édictées à l’article 8 en ce qui concerne la durée des
 patentes.
-2
-C’est sous réserve des réductions de prix qui peuvent être accordées par le département, pour cause de
+2 C’est sous réserve des réductions de prix qui peuvent être accordées par le département, pour cause de
 maladie prolongée ou autre cas de force majeure dûment établie.
-3
-Les communes fixent les conditions et les prix de location des emplacements concédés pour les étalages qui
+3 Les communes fixent les conditions et les prix de location des emplacements concédés pour les étalages qui
 peuvent être exigés par elles à leur profit, indépendamment du prix réclamé par le canton pour la délivrance de
 la patente.
 Art. 10
-1
-Les personnes dont le commerce consiste en marchandises figurant dans plus d’une catégorie du tableau ciaprès paient la taxe pour la catégorie la plus élevée.
-2
-Toutes les marchandises non comprises dans cette énumération sont placées par assimilation dans la
+1 Les personnes dont le commerce consiste en marchandises figurant dans plus d’une catégorie du tableau ciaprès paient la taxe pour la catégorie la plus élevée.
+2 Toutes les marchandises non comprises dans cette énumération sont placées par assimilation dans la
 catégorie dont elles se rapprochent le plus.
 Art. 11
 Lorsqu’un liquidateur, déballeur ou étalagiste occupe dans le canton plusieurs emplacements de vente, il doit
@@ -206,10 +185,8 @@ Produits agricoles et manifestations artistiques, scientifiques, de
 bienfaisance
 
 Art. 12
-1
-N’est pas soumis à l’obligation d’une patente le commerce des produits agricoles amenés sur le marché.
-2
-Peuvent également être spécialement autorisés sans patente les ventes temporaires, l’exercice de
+1 N’est pas soumis à l’obligation d’une patente le commerce des produits agricoles amenés sur le marché.
+2 Peuvent également être spécialement autorisés sans patente les ventes temporaires, l’exercice de
 professions artistiques ambulantes et les expositions temporaires ou ambulantes lorsqu’elles sont faites dans
 un but purement artistique, scientifique ou de bienfaisance.(15)
 
@@ -218,11 +195,9 @@ Section 6
 Patente spéciale pour fête
 
 Art. 13(4)
-1
-Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage,
+1 Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage,
 d’étalage et de déballage à prix réduit et fixer les conditions de celles-ci.
-2
-Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure
+2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure
 à 5 francs (sous réserve d’une réduction de 50% pour les personnes domiciliées dans le canton depuis 3 ans
 au moins).
 
@@ -231,8 +206,7 @@ Section 7
 Refus et retrait de la patente
 
 Art. 14
-1
-Les patentes peuvent être refusées ou retirées en tout temps, sans indemnité, dans les cas suivants :
+1 Les patentes peuvent être refusées ou retirées en tout temps, sans indemnité, dans les cas suivants :
 a) à ceux qui ne se conforment pas aux lois et règlements et notamment à ceux qui ne remplissent pas les
 conditions prévues par la présente loi et par les règlements spéciaux sur l’exercice de certains commerces
 et industries;
@@ -257,23 +231,19 @@ kursaal au sens de la loi fédérale sur les maisons de jeu, du 5 octobre 1929, 
 l’exploitation des jeux dans les kursaals, du 1er mars 1929 (ci-après : l’ordonnance). Le Conseil d’Etat est
 habilité à fixer, par règlement, une limite d’âge d’admission correspondant à celle prévue par
 l’ordonnance.(9)
-2
-Les patentes peuvent être retirées aussi :
+2 Les patentes peuvent être retirées aussi :
 a) à ceux qui sont convaincus d’avoir transmis leur patente sans autorisation à un tiers, de l’avoir utilisée pour
 un autre objet que celui pour lequel elle a été délivrée ou d’avoir abusé de cette patente;
 b) à ceux qui sont convaincus d’avoir trompé le public par de fausses allégations ou qui se refusent à livrer
 la marchandise au prix offert ou indiqué;
 c) à ceux qui, malgré un premier avertissement, importunent le public, agissent d’une manière inconvenante
 ou n’obtempèrent pas aux ordres de l’autorité.
-3
-Les patentes pour artistes ambulants peuvent toujours être refusées ou retirées quand leur usage constitue
+3 Les patentes pour artistes ambulants peuvent toujours être refusées ou retirées quand leur usage constitue
 l’exercice évident d’une mendicité déguisée.
 Art. 15
-1
-Les personnes qui exercent les professions visées aux articles 5 et 6 doivent produire leurs patentes à toute
+1 Les personnes qui exercent les professions visées aux articles 5 et 6 doivent produire leurs patentes à toute
 réquisition du département.
-2
-Les colporteurs (art. 5, al. 1, lettre a) et ceux qui exercent les professions temporaires (art. 6) doivent, en outre,
+2 Les colporteurs (art. 5, al. 1, lettre a) et ceux qui exercent les professions temporaires (art. 6) doivent, en outre,
 toutes les fois qu’ils en sont requis par le département, justifier de la provenance licite des marchandises qu’ils
 mettent en vente.
 Art. 15A(2)
@@ -282,16 +252,12 @@ a) de faire du colportage en utilisant à cet effet des camions automobiles ou a
 b) de pratiquer la vente dite déballage ou étalage dans les halles ou autres locaux, ainsi que sur la voie
 publique et les marchés.
 Art. 16
-1
-Le colportage n’est permis dans les maisons, propriétés particulières et établissements publics, cafés, y
+1 Le colportage n’est permis dans les maisons, propriétés particulières et établissements publics, cafés, y
 compris les terrasses, cantines ou autres lieux analogues, qu’avec l’assentiment du propriétaire, du tenancier
 ou de son représentant. Toute infraction à une défense affichée à cet effet constitue une contravention à la loi.
-2
-Le stationnement des colporteurs sur la voie publique est défendu.
-3
-Le colportage est toujours interdit la nuit dans les maisons et propriétés particulières.
-4
-Les conseils administratifs de la Ville de Genève et de Carouge sont autorisés à interdire le colportage dans
+2 Le stationnement des colporteurs sur la voie publique est défendu.
+3 Le colportage est toujours interdit la nuit dans les maisons et propriétés particulières.
+4 Les conseils administratifs de la Ville de Genève et de Carouge sont autorisés à interdire le colportage dans
 certains quartiers ou certaines artères de leurs communes.
 
 Chapitre III
@@ -304,22 +270,16 @@ Déballage, étalage, colportage, commerces de soldes, liquidations générales
 ou partielles
 
 Art. 17(4)
-1
-La première classe de chaque catégorie comprend les déballages, les commerces de soldes et les liquidations
+1 La première classe de chaque catégorie comprend les déballages, les commerces de soldes et les liquidations
 totales ou partielles.
-2
-La seconde classe comprend les grands étalages qui occupent plusieurs numéros sur la place publique et le
+2 La seconde classe comprend les grands étalages qui occupent plusieurs numéros sur la place publique et le
 colportage avec voiture attelée ou véhicule à moteur.
-3
-Toutefois, l’occupation de plus de trois numéros sur la place publique entraîne une augmentation de prix d’un
+3 Toutefois, l’occupation de plus de trois numéros sur la place publique entraîne une augmentation de prix d’un
 dixième par numéro supplémentaire occupé.
-4
-La troisième classe comprend les petits étalages qui n’occupent qu’un seul numéro et le colportage avec
+4 La troisième classe comprend les petits étalages qui n’occupent qu’un seul numéro et le colportage avec
 voiture à bras ou bicyclette, sous réserve des dispositions spéciales concernant la circulation des baladeuses.
-5
-La quatrième classe comprend les colporteurs qui portent eux-mêmes leurs marchandises.
-6
-Le prix de la patente, dans chaque classe, est proportionné à l’importance de l’exploitation. Son paiement ne
+5 La quatrième classe comprend les colporteurs qui portent eux-mêmes leurs marchandises.
+6 Le prix de la patente, dans chaque classe, est proportionné à l’importance de l’exploitation. Son paiement ne
 peut être fractionné.
 Source SILGENEVE PUBLIC, 4
 
@@ -355,8 +315,7 @@ pour 1 semestre
 275 fr.
 pour 1 année
 475 fr.
-e
-IV classe :
+IVe classe :
 par année
 900 fr.
 Art. 19(19)
@@ -396,8 +355,7 @@ IVe classe :
 par année
 625 fr.
 Art. 20(4)
-1
-Troisième catégorie : poissons, fruits, légumes, fleurs, graines, semences, boulangerie, pâtisserie, bonbons,
+1 Troisième catégorie : poissons, fruits, légumes, fleurs, graines, semences, boulangerie, pâtisserie, bonbons,
 fleurs artificielles en papier, allumettes, petits jouets, ballons, décoration de fête, vieilles ferrailles, journaux,
 horaires, almanachs brochés, programmes et imprimés divers, autres marchandises analogues :
 Ire classe :
@@ -436,13 +394,11 @@ pour 1 semestre
 16 fr.
 pour 1 année
 25 fr.
-2
-Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les
-personnes de nationalité genevoise, ainsi qu’aux étrangers au canton qui justifient, par la production de leur
-permis de séjour ou d’établissement, être domiciliés dans le canton depuis trois ans au moins lorsqu’ils
-sollicitent la patente.
-3
-Celle-ci ne peut être délivrée pour une durée autre que celles prévues au tableau ci-dessus.
+2 Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les
+personnes de nationalité suisse, ainsi qu’aux personnes étrangères qui justifient, par la production de leur
+permis de séjour ou d’établissement, être domiciliées dans le canton depuis 3 ans au moins lorsqu’elles
+sollicitent la patente.(21)
+3 Celle-ci ne peut être délivrée pour une durée autre que celles prévues au tableau ci-dessus.
 Art. 21(4)
 La taxe de toutes les patentes des trois catégories (art. 18 à 20), délivrées exclusivement pour le mois de
 décembre, est doublée.
@@ -472,10 +428,8 @@ Par semestre
 30 fr.
 à
 250 fr.
-1
-La taxe est proportionnée à l’importance de l’industrie. Le paiement de la patente ne peut être fractionné.
-2
-Les patentes d’artisans ambulants et d’acheteurs à domicile ne donnent pas le droit de faire un commerce de
+1 La taxe est proportionnée à l’importance de l’industrie. Le paiement de la patente ne peut être fractionné.
+2 Les patentes d’artisans ambulants et d’acheteurs à domicile ne donnent pas le droit de faire un commerce de
 vente. Tout contrevenant à cette disposition est passible de l'amende, sans préjudice des dispositions prévues
 à l’article 14 (retrait de la patente).(13)
 
@@ -544,21 +498,17 @@ Art. 26(4)
 Source SILGENEVE PUBLIC, 6
 
 rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes et ...
-1
+1 Le prix des patentes pour la vente des spiritueux est fixé à 150 francs.
+2 Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans
 
-Le prix des patentes pour la vente des spiritueux est fixé à 150 francs.
-Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans
 le canton de Genève qui prouvent, par une déclaration officielle, qu’ils possèdent une patente de vente au détail
 des spiritueux dans leur canton de domicile et que ce canton accorde la même faveur dans des cas analogues
 aux négociants genevois.
-3
-Elles sont, d’autre part, toujours délivrées gratuitement aux négociants, établis dans le canton de Genève, qui
+3 Elles sont, d’autre part, toujours délivrées gratuitement aux négociants, établis dans le canton de Genève, qui
 justifient par une déclaration de l’autorité cantonale ou communale compétente qu’ils sont déjà soumis au droit
 d’inscription cantonal ou à une taxe municipale d’industrie. (Cette justification doit être mentionnée sur la
 patente avec l’indication du montant de ce droit ou de cette taxe).
-4
-Dans le cas où la patente est délivrée gratuitement, il est perçu un émolument fixe de 5 francs.
-2
+4 Dans le cas où la patente est délivrée gratuitement, il est perçu un émolument fixe de 5 francs.
 
 Section 5
 
@@ -574,13 +524,10 @@ Section 6
 Patentes pour marchandises énumérées à l’article 6, alinéa 2, lettre b
 
 Art. 28(4)
-1
-La taxe est annuelle. Elle est délivrée au nom du tenancier du commerce principal, alors même que le
+1 La taxe est annuelle. Elle est délivrée au nom du tenancier du commerce principal, alors même que le
 commerce accessoire est exercé par une tierce personne.
-2
-Taxe : 15 à 300 francs, suivant l’importance du commerce principal.
-3
-Son paiement ne peut être fractionné.
+2 Taxe : 15 à 300 francs, suivant l’importance du commerce principal.
+3 Son paiement ne peut être fractionné.
 
 Section 7
 
@@ -599,15 +546,12 @@ Dispositions communes au commerce permanent et aux professions
 temporaires
 
 Art. 30(4)
-1
-Tout marchand qui ouvre un magasin à titre permanent, qui annonce une liquidation partielle ou générale, qui
+1 Tout marchand qui ouvre un magasin à titre permanent, qui annonce une liquidation partielle ou générale, qui
 veut installer un déballage ou un étalage, doit indiquer au public, par une enseigne apparente, son nom, sa
 raison commerciale et son domicile.
-2
-S’il ne fait des opérations qu’en qualité de gérant ou de représentant, l’enseigne doit indiquer sa qualité et le
+2 S’il ne fait des opérations qu’en qualité de gérant ou de représentant, l’enseigne doit indiquer sa qualité et le
 nom de la maison pour laquelle il agit.
-3
-Il est interdit de faire mention dans aucune publication, notamment annonce, prospectus, réclame, enseigne
+3 Il est interdit de faire mention dans aucune publication, notamment annonce, prospectus, réclame, enseigne
 ou affiches, de récompenses ou distinctions honorifiques autres que celles réellement obtenues. Il est interdit
 d’énoncer sciemment ou de tolérer de la part de ses mandataires ou employés des allégations inexactes
 concernant l’exercice de sa profession et de nature à porter atteinte aux principes de bonne foi et de confiance
@@ -624,10 +568,8 @@ Chapitre VI
 Dispositions pénales
 
 Art. 38(4)
-1
-Les contrevenants à la présente loi sont passibles de l'amende.(13)
-2
-En outre, toutes les fois qu’une contravention est dressée en ce qui concerne les professions ambulantes et
+1 Les contrevenants à la présente loi sont passibles de l'amende. (13)
+2 En outre, toutes les fois qu’une contravention est dressée en ce qui concerne les professions ambulantes et
 temporaires, il peut être immédiatement procédé, s’il n’est pas fourni de garanties suffisantes par le
 contrevenant, au séquestre des marchandises offertes en vente, de la recette provenant des entrées, du travail
 Source SILGENEVE PUBLIC, 7
@@ -684,7 +626,8 @@ a. : chap. V, 31, 32, 33, 34, 35, 36, 37
 18. n.t. : rectification selon 7C/1, B 2 05 (4)
 19. n. : 4/2; n.t. : 6/2b, 19
 20. n.t. : rectification selon 7C/1, B 2 05 (4/1)
-21. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+21. n.t. : 20/2
+22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -745,11 +688,13 @@ vigueur
 14.05.2019
 17.01.2020
 31.08.2021
+02.03.2023
 29.08.2023
 
 14.05.2019
 04.07.2020
 31.08.2021
+01.09.2024
 29.08.2023
 
 Source SILGENEVE PUBLIC, 8
