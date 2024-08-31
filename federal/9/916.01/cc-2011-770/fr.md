@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240801-fr-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> août 2024)
+du 26 octobre 2011 (État le 1<sup>er</sup> septembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -2141,10 +2141,8 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Dispositions spécifiques: la répartition des contingents tarifaires est réglée aux art. 28 à 33 et la détermination des droits de douane pour les numéros tarifaires concernés aux art. 4 et 6. Les numéros tarifaires du chap. 12 du tarif douanier ne sont soumis à aucune disposition spécifique.
 
-**[1]****Seuls les droits de douanes qui dérogent au tarif général sont indiqués.****<br>Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
-
-[15-1] Le droit de douane est fixé selon l’art. 6.
-
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués.****<br>** **Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- [15-1] Le droit de douane est fixé selon l’art. 6.
 - [15-2] Ce numéro tarifaire est soumis au régime du PGI à partir de 20 kg brut, conformément aux dispositions de la LAP.
 
 | Numéro tarifaire | Droit de douane par 100 kg brut<br>**[1] (**CHF) |  | Nombre de kg brut non soumis au régime du PGI | N<sup>o</sup> du contingent tarifaire | Informations complémentaires |
@@ -2520,8 +2518,8 @@ Annexe 2
 | 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 14.00 |  | 1001.1939 | 13.00 |  |
 | 1001.1940 | 1.30 |  | 1001.9100 | 40.00 |  | 1001.9931 | 14.00 |  | 1001.9939 | 13.00 |  |
 | 1001.9940 | 1.30 |  | 1002.1000 | 55.00 |  | 1002.9031 | 14.00 |  | 1002.9039 | 12.00 |  |
-| 1002.9040 | 1.20 |  | 1003.1000 | 51.50 |  | 1003.9020 | 6.50 |  | 1003.9030 | 0.40 |  |
-| 1003.9041 | 3.00 |  | 1003.9051 | 14.00 |  | 1003.9059 | 13.00 |  | 1003.9060 | 1.95 |  |
+| 1002.9040 | 1.20 |  | 1003.1000 | 51.50 |  | 1003.9020 | 6.00 | * | 1003.9030 | 0.35 | * |
+| 1003.9041 | 2.75 | * | 1003.9051 | 14.00 |  | 1003.9059 | 12.00 | * | 1003.9060 | 1.80 | * |
 | 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 14.00 |  | 1004.9039 | 0.00 |  |
 | 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.50 |  | 1005.9031 | 14.00 |  |
 | 1005.9039 | 10.00 |  | 1005.9040 | 1.00 |  | 1006.1021 | 14.00 |  | 1006.1029 | 0.00 |  |
@@ -2538,10 +2536,10 @@ Annexe 2
 | 1103.1112 | 23.00 |  | 1103.1192 | 21.00 |  | 1103.1320 | 17.00 |  | 1103.1390 | 25.00 |  |
 | 1103.1912 | 21.00 |  | 1103.1922 | 14.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 3.00 |  |
 | 1103.1993 | 21.00 |  | 1103.2012 | 20.00 |  | 1103.2022 | 18.00 |  | 1103.2092 | 20.00 |  |
-| 1104.1220 | 15.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 21.00 |  | 1104.1922 | 22.00 |  |
-| 1104.1929 | 24.30 |  | 1104.1993 | 21.00 |  | 1104.2220 | 20.00 |  | 1104.2230 | 14.00 |  |
+| 1104.1220 | 15.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 21.00 |  | 1104.1922 | 21.00 | * |
+| 1104.1929 | 23.95 | * | 1104.1993 | 21.00 |  | 1104.2220 | 20.00 |  | 1104.2230 | 14.00 |  |
 | 1104.2320 | 0.00 |  | 1104.2390 | 26.95 |  | 1104.2912 | 21.00 |  | 1104.2923 | 1.00 |  |
-| 1104.2932 | 24.30 |  | 1104.2933 | 21.00 |  | 1104.2993 | 19.00 |  | 1104.3070 | 0.00 |  |
+| 1104.2932 | 23.95 | * | 1104.2933 | 20.00 | * | 1104.2993 | 19.00 |  | 1104.3070 | 0.00 |  |
 | 1104.3081 | 0.00 |  | 1104.3093 | 5.00 |  | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
 | 1106.1010 | 5.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 12.00 |  | 1107.1013 | 0.00 |  |
 | 1107.1094 | 0.00 |  | 1107.2013 | 0.00 |  | 1107.2094 | 0.00 |  | 1108.1120 | 0.00 |  |
@@ -2554,11 +2552,11 @@ Annexe 2
 | 1202.4227 | 0.10 |  | 1203.0010 | 0.00 |  | 1203.0021 | 0.10 |  | 1203.0023 | 78.70 |  |
 | 1203.0024 | 73.30 |  | 1203.0026 | 0.10 |  | 1203.0027 | 0.10 |  | 1204.0010 | 0.00 |  |
 | 1204.0021 | 0.10 |  | 1204.0023 | 47.55 |  | 1204.0024 | 40.75 |  | 1204.0026 | 0.10 |  |
-| 1204.0027 | 0.10 |  | 1205.1010 | 3.00 | * | 1205.1021 | 0.10 |  | 1205.1023 | 50.25 |  |
-| 1205.1024 | 43.45 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 3.00 | * |
+| 1204.0027 | 0.10 |  | 1205.1010 | 3.00 |  | 1205.1021 | 0.10 |  | 1205.1023 | 50.25 |  |
+| 1205.1024 | 43.45 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 3.00 |  |
 | 1205.1051 | 0.10 |  | 1205.1053 | 57.05 |  | 1205.1054 | 50.25 |  | 1205.1056 | 0.10 |  |
-| 1205.1057 | 0.10 |  | 1205.9010 | 3.00 | * | 1205.9021 | 0.10 |  | 1205.9023 | 50.25 |  |
-| 1205.9024 | 43.45 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 3.00 | * |
+| 1205.1057 | 0.10 |  | 1205.9010 | 3.00 |  | 1205.9021 | 0.10 |  | 1205.9023 | 50.25 |  |
+| 1205.9024 | 43.45 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 3.00 |  |
 | 1205.9051 | 0.10 |  | 1205.9053 | 57.05 |  | 1205.9054 | 50.25 |  | 1205.9056 | 0.10 |  |
 | 1205.9057 | 0.10 |  | 1206.0010 | 0.00 |  | 1206.0021 | 0.10 |  | 1206.0023 | 55.40 |  |
 | 1206.0024 | 47.10 |  | 1206.0026 | 0.10 |  | 1206.0027 | 0.10 |  | 1206.0040 | 2.00 |  |
@@ -2578,7 +2576,7 @@ Annexe 2
 | 1207.9117 | 0.10 |  | 1207.9921 | 0.00 |  | 1207.9922 | 0.10 |  | 1207.9923 | 47.55 |  |
 | 1207.9924 | 40.75 |  | 1207.9925 | 0.10 |  | 1207.9926 | 0.10 |  | 1207.9981 | 0.00 |  |
 | 1207.9983 | 0.10 |  | 1207.9984 | 68.25 |  | 1207.9985 | 61.45 |  | 1207.9986 | 0.10 |  |
-| 1207.9987 | 0.10 |  | 1208.1010 | 0.00 |  | 1208.9010 | 0.00 |  | 1209.1010 | 0.00 |  |
+| 1207.9987 | 0.10 |  | 1208.1010 | 1.00 | * | 1208.9010 | 1.00 | * | 1209.1010 | 0.00 |  |
 | 1209.2911 | 0.00 |  | 1209.2912 | 0.00 |  | 1209.9911 | 0.00 |  | 1209.9912 | 0.00 |  |
 | 1209.9991 | 0.00 |  | 1212.2910 | 0.00 |  | 1212.9110 | 0.00 |  | 1212.9291 | 0.00 |  |
 | 1212.9310 | 0.00 |  | 1212.9410 | 0.00 |  | 1212.9920 | 0.00 |  | 1213.0091 | 0.00 |  |
@@ -2606,13 +2604,13 @@ Annexe 2
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
 | 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 21.00 |  | 2302.3020 | 10.00 |  |
 | 2302.4030 | 11.00 |  | 2302.4091 | 11.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
-| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 0.00 |  | 2303.3010 | 0.00 |  |
+| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 2.00 | * | 2303.3010 | 0.00 |  |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
 | 2306.3010 | 0.00 |  | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
 | 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 0.00 |  | 2308.0060 | 0.00 |  |
-| 2309.9011 | 7.75 |  | 2309.9041 | 0.00 |  | 2309.9081 | 162.35 |  | 2309.9082 | 7.75 |  |
-| 2309.9089 | 7.75 |  | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
+| 2309.9011 | 7.60 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.35 |  | 2309.9082 | 7.60 | * |
+| 2309.9089 | 7.60 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
 | **[1]**Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés sont signalés par un astérisque («*»). |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -2711,7 +2709,7 @@ Annexe 3
 |---|---|---|
 | 09 | Œufs d’oiseaux, en coquille, dont: | 33 735 |
 | 09.1 | Œufs de consommation | **17 428** |
-| 09.1.1 | Augmentation temporaire du contingent tarifaire <br>partiel pour 2023: du 1<sup>er</sup> octobre au 31 décembre 2023 | **5500** |
+| 09.1.1 | Augmentation temporaire du contingent tarifaire <br>partiel pour 2024: du 1<sup>er</sup> septembre au 31 décembre 2024 | **7500** |
 | 09.2 | Œufs de fabrication destinés à l’industrie alimentaire | **16 307** |
 | 10 | Produits d’œufs séchés | 977<br>**[2]** |
 | 11 | Produits d’œufs autres que séchés | 6866<br>**[2]** |
@@ -2736,6 +2734,7 @@ Annexe 3
 | 14.2.1 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> janvier au 30 juin 2024 | 10 000 |
 | 14.2.2 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> février au 30 juin 2024 | 25 000 |
 | 14.2.3 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> avril au 31 juillet 2024 | 12 000 |
+| 14.2.4 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> septembre au 31 décembre 2024 | **15 000** |
 | 14.3 | Pommes de terre de table | 6500 |
 | 14.3.1 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> février au 15 juillet 2024 | 20 000 |
 | 14.3.2 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> mai au 31 juillet 2024 | 5000 |
