@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/241964/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/252321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Vergütungen für die Inhaberinnen und Inhaber
 von Nebenämtern und für die Mitglieder von kantonalen
 Arbeitsgruppen
-Vom 23. März 2010 (Stand 1. August 2024)
+Vom 23. März 2010 (Stand 1. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 40 Abs. 1 und § 41 Abs. 1 des Dekrets zum Personalgesetz vom
 8. Juni 20001),
@@ -151,7 +151,7 @@ ordentlichen Arbeitsverhältnisses ohne besondere Entschädigung.
 § 8c *
 Veterinärdienstliche Expertinnen und Experten
 1
-Die zur Abklärung von speziellen Sachverhalten und zur Prüfung von speziel len Tierhaltungen zugezogenen Fachleute erhalten pro Stunde eine Vergütung
+Die zur Abklärung von speziellen Sachverhalten und zur Prüfung von speziellen Tierhaltungen zugezogenen Fachleute erhalten pro Stunde eine Vergütung
 von CHF 100.–.
 
 5) SGS 178.112
@@ -464,7 +464,7 @@ GS 37.0044
 
 9
 
-In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Refe rat entsprechend der Beanspruchung angemessen erhöhen.
+In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Referat entsprechend der Beanspruchung angemessen erhöhen.
 4
 
 § 25 *
@@ -564,6 +564,31 @@ eine Vergütung von CHF 120.– pro Stunde.
 Die Mitglieder der Fachkommission Aufsicht über die Staatsanwaltschaft und
 die Jugendanwaltschaft erhalten für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Tätigkeit eine Vergütung von CHF 80.– pro
 Stunde.
+§ 30b * Kantonaler Führungsstab
+1
+Für die dauernd bestehende Einsatzbereitschaft wird den Mitgliedern des
+Kantonalen Führungsstabs eine Pauschalentschädigung von je CHF 500.–
+jährlich ausbezahlt.
+2
+Die Vergütung der Mitglieder des Kantonalen Führungsstabs beträgt
+CHF 35.– pro Stunde.
+3
+Kantonsangestellte können nach Rücksprache mit der oder dem Vorgesetzten die nebenamtliche Tätigkeit beim Kantonalen Führungsstab entweder:
+a.
+während der Arbeitszeit leisten und sich den effektiven Zeitaufwand an ihre Arbeitszeit anrechnen lassen oder
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0044
+
+11
+
+158.12
+
+b.
+
+ausserhalb der Arbeitszeit leisten und die volle Vergütung nach Abs. 2
+beziehen.
+
 § 31
 Weitere Kommissionen
 1
@@ -580,18 +605,10 @@ Arealbaukommission;
 e.
 Nomenklaturkommission;
 f. * …
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0044
-
-11
-
-158.12
-
+2
 Die Kommissionsmitglieder erhalten neben der Sitzungszeit auch diejenige
 Zeit vergütet, welche sie für ihre Expertentätigkeit, für Prüfungsvorbereitung
 und für Aktenstudium benötigen, sofern dies durch die Präsidentin, den Präsidenten oder durch die Kommission angeordnet wird.
-2
 
 4 Schlussbestimmungen
 § 32
@@ -615,8 +632,8 @@ GS 37.0044
 
 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -640,7 +657,7 @@ GS 37.0044
 
 01.05.2011
 
-§ 31 Abs. 1, lit. f.
+§ 31 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -750,7 +767,7 @@ GS 2018.013
 
 01.04.2018
 
-§ 31 Abs. 1, lit. f.
+§ 31 Abs. 1, Bst. f.
 
 aufgehoben
 
@@ -800,7 +817,7 @@ GS 2020.087
 
 01.01.2021
 
-§ 8b Abs. 1, lit. a.
+§ 8b Abs. 1, Bst. a.
 
 geändert
 
@@ -810,7 +827,7 @@ GS 2020.087
 
 01.01.2021
 
-§ 8b Abs. 1, lit. b.
+§ 8b Abs. 1, Bst. b.
 
 geändert
 
@@ -820,7 +837,7 @@ GS 2020.087
 
 01.01.2021
 
-§ 8b Abs. 1, lit. c.
+§ 8b Abs. 1, Bst. c.
 
 geändert
 
@@ -830,7 +847,7 @@ GS 2020.087
 
 01.01.2021
 
-§ 8b Abs. 1, lit. d.
+§ 8b Abs. 1, Bst. d.
 
 geändert
 
@@ -840,7 +857,7 @@ GS 2020.087
 
 01.01.2021
 
-§ 8b Abs. 1, lit. e.
+§ 8b Abs. 1, Bst. e.
 
 geändert
 
@@ -850,7 +867,7 @@ GS 2020.087
 
 01.01.2021
 
-§ 8b Abs. 1, lit. f.
+§ 8b Abs. 1, Bst. f.
 
 geändert
 
@@ -915,6 +932,16 @@ GS 2024.003
 eingefügt
 
 GS 2024.003
+
+19.03.2024
+
+01.09.2024
+
+§ 30b
+
+eingefügt
+
+GS 2024.014
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -924,10 +951,10 @@ GS 37.0044
 
 13
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -975,7 +1002,7 @@ geändert
 
 GS 2020.087
 
-§ 8b Abs. 1, lit. a.
+§ 8b Abs. 1, Bst. a.
 
 10.11.2020
 
@@ -985,7 +1012,7 @@ geändert
 
 GS 2020.087
 
-§ 8b Abs. 1, lit. b.
+§ 8b Abs. 1, Bst. b.
 
 10.11.2020
 
@@ -995,7 +1022,7 @@ geändert
 
 GS 2020.087
 
-§ 8b Abs. 1, lit. c.
+§ 8b Abs. 1, Bst. c.
 
 10.11.2020
 
@@ -1005,7 +1032,7 @@ geändert
 
 GS 2020.087
 
-§ 8b Abs. 1, lit. d.
+§ 8b Abs. 1, Bst. d.
 
 10.11.2020
 
@@ -1015,7 +1042,7 @@ geändert
 
 GS 2020.087
 
-§ 8b Abs. 1, lit. e.
+§ 8b Abs. 1, Bst. e.
 
 10.11.2020
 
@@ -1025,7 +1052,7 @@ geändert
 
 GS 2020.087
 
-§ 8b Abs. 1, lit. f.
+§ 8b Abs. 1, Bst. f.
 
 10.11.2020
 
@@ -1205,7 +1232,17 @@ eingefügt
 
 GS 2018.013
 
-§ 31 Abs. 1, lit. f.
+§ 30b
+
+19.03.2024
+
+01.09.2024
+
+eingefügt
+
+GS 2024.014
+
+§ 31 Abs. 1, Bst. f.
 
 19.04.2011
 
@@ -1215,7 +1252,7 @@ eingefügt
 
 GS 37.504
 
-§ 31 Abs. 1, lit. f.
+§ 31 Abs. 1, Bst. f.
 
 13.03.2018
 
