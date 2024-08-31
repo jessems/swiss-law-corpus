@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/242118/it"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245496/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 ottobre 2023)
+del 8 dicembre 2005 (stato 1 settembre 2024)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 32 cpv. 1 della Costituzione cantonale2) e l'art. 69 della legge sul Gran
@@ -663,6 +663,11 @@ ammontare. *
 3
 Ai granconsiglieri che viaggiano come passeggeri in un'automobile condivisa viene
 corrisposta un'indennità per tempo di trasferta pari all'indennità per chilometro conformemente al capoverso 1. *
+Art. 40a *
+Forfetaria per l'informatica
+1
+I membri del Gran Consiglio ricevono un indennizzo forfetario di 300 franchi per
+anno di carica quale contributo per le loro spese informatiche.
 
 2.6.2. Commissioni
 Art. 41
@@ -684,15 +689,15 @@ mezzi di trasporto pubblici, non può presentarsi puntualmente alla seduta della
 La Conferenza dei presidenti può accordare in via eccezionale ai presidenti delle
 commissioni o eventualmente anche ad altri membri delle commissioni un'indennità
 supplementare in caso di lavori particolarmente impegnativi.
+
+13
+
+170.140
 Art. 41a *
 2. Commissione di redazione
 1
 I membri della Commissione di redazione del Gran Consiglio ricevono una diaria
 di 600 franchi per la loro presenza a sedute che non si tengono durante la sessione.
-
-13
-
-170.140
 Art. 42
 3. Commissione della gestione *
 1
@@ -731,13 +736,14 @@ a)
 il mattino dalle ore 8.15 alle 12.00
 b)
 il pomeriggio dalle ore 14.00 alle 18.00.
-4
-A seconda della mole di lavoro possono essere prolungate le sedute pomeridiane o
-tenute sedute serali.
 
 14
 
 170.140
+4
+
+A seconda della mole di lavoro possono essere prolungate le sedute pomeridiane o
+tenute sedute serali.
 Art. 45
 Obbligo di presenza
 1
@@ -1305,6 +1311,7 @@ Decisione
 14.06.2022
 14.06.2022
 14.06.2022
+30.08.2024
 
 26
 
@@ -1360,6 +1367,7 @@ Entrata in vigore
 01.04.2023
 01.10.2023
 01.10.2023
+01.09.2024
 
 Elemento
 atto normativo
@@ -1413,6 +1421,7 @@ Art. 26 cpv. 6
 Art. 26 cpv. 7
 Art. 83
 Art. 83 cpv. 1
+Art. 40a
 
 Cambiamento
 prima versione
@@ -1466,6 +1475,7 @@ modifica
 introduzione
 modifica titolo
 modifica
+introduzione
 
 Rimando AGS
 2007, 1043
@@ -1486,6 +1496,7 @@ Rimando AGS
 2023-008
 2023-008
 2023-008
+2024-024
 
 170.140
 
@@ -1518,6 +1529,7 @@ Art. 40 cpv. 1
 Art. 40 cpv. 2
 Art. 40 cpv. 3
 Art. 40 cpv. 3
+Art. 40a
 Art. 41 cpv. 1
 Art. 41 cpv. 3
 Art. 41a
@@ -1571,6 +1583,7 @@ Decisione
 19.10.2016
 12.06.2014
 19.10.2016
+30.08.2024
 12.06.2014
 12.06.2014
 18.04.2012
@@ -1624,6 +1637,7 @@ Entrata in vigore
 01.11.2016
 01.08.2014
 01.11.2016
+01.09.2024
 01.08.2014
 01.08.2014
 01.08.2012
@@ -1677,6 +1691,7 @@ modifica
 modifica
 introduzione
 modifica
+introduzione
 modifica
 abrogazione
 introduzione
@@ -1716,6 +1731,7 @@ Rimando AGS
 2016-024
 2016-024
 2016-024
+2024-024
 2019-020
 2023-004
 2015-014
