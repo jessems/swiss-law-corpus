@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Ordonnance du 30 juin 2015 sur le contrôle des études menant au bachelor et au master à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-476-20230901-fr-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-476-20240901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le contrôle des études menant au bachelor et au master à l�
 
 (Ordonnance sur le contrôle des études à l’EPFL)
 
-du 30 juin 2015 (État le 1<sup>er</sup> septembre 2023)
+du 30 juin 2015 (État le 1<sup>er</sup> septembre 2024)
 
 La Direction de l’École polytechnique fédérale de Lausanne (Direction de l’EPFL),
 
@@ -254,7 +254,7 @@ Le règlement d’application ou la fiche de cours définit les branches dont l�
 
 <sup>1</sup> Les crédits requis du cycle bachelor et du cycle master doivent être acquis conformément à la présente ordonnance, à l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^12] et au règlement d’application.
 
-<sup>2</sup> Dans le cycle bachelor, 60 crédits au moins doivent être acquis par tranche de deux ans.
+<sup>2</sup> …[^13]
 
 ###### Art. 27 Répétition
 
@@ -264,7 +264,7 @@ Le règlement d’application ou la fiche de cours définit les branches dont l�
 
 ###### Art. 28 Échec définitif
 
-Si l’étudiant n’acquiert pas les crédits requis conformément à la présente ordonnance et au règlement d’application, dans le respect des durées maximales fixées par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^13], il se trouve en situation d’échec définitif.
+Si l’étudiant n’acquiert pas les crédits requis conformément à la présente ordonnance et au règlement d’application, dans le respect des durées maximales fixées par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^14], il se trouve en situation d’échec définitif.
 
 ###### Art. 29 Admission conditionnelle au cycle consécutif
 
@@ -292,18 +292,18 @@ Peut être admis conditionnellement au projet de master l’étudiant qui:
 
 <sup>2</sup> Sur demande, le directeur de section peut confier la direction du projet de master à un professeur ou un maître d’enseignement et de recherche rattaché à une autre section ou à un collaborateur scientifique.
 
-<sup>2bis</sup> Le projet de master doit être déposé dans le délai imparti par l’EPFL. Le fait de ne pas déposer le projet de master dans ce délai, constitue un échec.[^14]
+<sup>2bis</sup> Le projet de master doit être déposé dans le délai imparti par l’EPFL. Le fait de ne pas déposer le projet de master dans ce délai, constitue un échec.[^15]
 
 <sup>3</sup>
 
 L’examen du projet de master consiste en l’évaluation, par l’enseignant qui a dirigé le projet et un expert à l’examen désigné par l’enseignant en accord avec le directeur de section:
 
 - a. du projet de master, et
-- b. d’une soutenance devant l’enseignant et l’expert à l’examen.[^15]
+- b. d’une soutenance devant l’enseignant et l’expert à l’examen.[^16]
 
-<sup>3bis</sup> Seul l’enseignant peut inviter d’autres personnes à la soutenance; celles-ci ne participent pas à l’évaluation.[^16]
+<sup>3bis</sup> Seul l’enseignant peut inviter d’autres personnes à la soutenance; celles-ci ne participent pas à l’évaluation.[^17]
 
-<sup>4</sup> Si la qualité rédactionnelle du projet est jugée insuffisante, l’enseignant peut exiger que l’étudiant y remédie dans un délai de deux semaines à compter de la soutenance.[^17]
+<sup>4</sup> Si la qualité rédactionnelle du projet est jugée insuffisante, l’enseignant peut exiger que l’étudiant y remédie dans un délai de deux semaines à compter de la soutenance.[^18]
 
 ###### Art. 31 Conditions de réussite
 
@@ -313,7 +313,7 @@ L’examen du projet de master consiste en l’évaluation, par l’enseignant q
 
 ###### Art. 32 Répétition
 
-<sup>1</sup> En cas d’échec, un nouveau projet de master peut être présenté dans le respect de la durée maximale prévue par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^18].
+<sup>1</sup> En cas d’échec, un nouveau projet de master doit être présenté impérativement au semestre qui suit et dans le respect de la durée maximale prévue par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^19].[^20]
 
 <sup>2</sup> Un second échec constitue un échec définitif.
 
@@ -321,11 +321,11 @@ L’examen du projet de master consiste en l’évaluation, par l’enseignant q
 
 ###### Art. 33 Abrogation
 
-L’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^19] est abrogée.
+L’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^21] est abrogée.
 
 ###### Art. 34 Disposition transitoire
 
-Le chapitre 2 de l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^20] demeure applicable jusqu’au 31 août 2017 aux étudiants répétant le cycle propédeutique durant l’année académique 2016–2017.
+Le chapitre 2 de l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^22] demeure applicable jusqu’au 31 août 2017 aux étudiants répétant le cycle propédeutique durant l’année académique 2016–2017.
 
 ###### Art. 35 Entrée en vigueur
 
@@ -343,11 +343,13 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2016.
 [^10]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 1er juin 2019 (RO 2019 2641).
 [^11]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 15 sept. 2019 (RO 2019 2641).
 [^12]: RS 414.132.3
-[^13]: RS 414.132.3
-[^14]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
-[^15]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
-[^16]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
-[^17]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
-[^18]: RS 414.132.3
-[^19]: [RO 2004 4323; 2006 4125; 2008 3721]
-[^20]: RO 2004 4323; 2006 4125; 2008 3721
+[^13]: Abrogé par le ch. I de l’O de la Direction de l’EPFL du 17 juil. 2024, avec effet au 1er sept. 2024 (RO 2024 396).
+[^14]: RS 414.132.3
+[^15]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
+[^16]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
+[^17]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
+[^18]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 27 juil. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 447).
+[^19]: RS 414.132.3
+[^20]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 17 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 396).
+[^21]: [RO 2004 4323; 2006 4125; 2008 3721]
+[^22]: RO 2004 4323; 2006 4125; 2008 3721
