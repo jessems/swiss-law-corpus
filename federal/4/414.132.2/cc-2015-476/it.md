@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Ordinanza del 30 giugno 2015 sulla verifica degli studi che portano al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla verifica degli studi al PFL)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-476-20230901-it-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2015-476-20240901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla verifica degli studi che portano al bachelor<br>e al master p
 
 (Ordinanza sulla verifica degli studi al PFL)
 
-del 30 giugno 2015 (Stato 1° settembre 2023)
+del 30 giugno 2015 (Stato 1° settembre 2024)
 
 La Direzione del Politecnico federale di Losanna (Direzione del PFL),
 
@@ -254,7 +254,7 @@ Il regolamento di applicazione o la scheda dei corsi definisce le discipline di 
 
 <sup>1</sup> I crediti richiesti per il ciclo bachelor e per il ciclo master devono essere acquisiti in conformità alla presente ordinanza, all’ordinanza del 14 giugno 2004[^11] sulla formazione al PFL e al regolamento di applicazione.
 
-<sup>2</sup> Nel ciclo bachelor devono essere acquisiti almeno 60 crediti nell’arco di due anni.
+<sup>2</sup> ...[^12]
 
 ###### Art. 27 Ripetizione
 
@@ -264,7 +264,7 @@ Il regolamento di applicazione o la scheda dei corsi definisce le discipline di 
 
 ###### Art. 28 Esclusione definitiva dagli studi
 
-Gli studenti che non acquisiscono i credit richiesti conformemente alla presente ordinanza e al regolamento di applicazione entro il periodo massimo fissato dall’ordinanza del 14 giugno 2004[^12] sulla formazione al PFL sono esclusi definitivamente dagli studi.
+Gli studenti che non acquisiscono i credit richiesti conformemente alla presente ordinanza e al regolamento di applicazione entro il periodo massimo fissato dall’ordinanza del 14 giugno 2004[^13] sulla formazione al PFL sono esclusi definitivamente dagli studi.
 
 ###### Art. 29 Ammissione con riserva al ciclo successivo
 
@@ -292,18 +292,18 @@ Possono essere ammessi con riserva al progetto di master gli studenti:
 
 <sup>2</sup> Su richiesta, il direttore di sezione può affidare la direzione del progetto di master a un professore, a un collaboratore scientifico con funzioni direttive di un’altra sezione o a un collaboratore scientifico.
 
-<sup>2bis</sup> Il progetto di master deve essere consegnato entro il termine fissato dal PFL. Se non è consegnato entro tale termine, il progetto di master è considerato non superato.[^13]
+<sup>2bis</sup> Il progetto di master deve essere consegnato entro il termine fissato dal PFL. Se non è consegnato entro tale termine, il progetto di master è considerato non superato.[^14]
 
 <sup>3</sup>
 
 L’esame del progetto di master consiste nella valutazione da parte dell’insegnante che ha diretto il progetto e di un esperto designato dall’insegnante d’intesa con il direttore di sezione:
 
 - a. del progetto di master; e
-- b. della discussione di fronte all’insegnante e all’esperto.[^14]
+- b. della discussione di fronte all’insegnante e all’esperto.[^15]
 
-<sup>3bis</sup> Soltanto l’insegnante può invitare altre persone alla discussione; queste ultime non partecipano alla valutazione.[^15]
+<sup>3bis</sup> Soltanto l’insegnante può invitare altre persone alla discussione; queste ultime non partecipano alla valutazione.[^16]
 
-<sup>4</sup> Se la qualità redazionale del progetto di master è giudicata insufficiente, l’insegnante può esigere dallo studente che siano apportati i dovuti miglioramenti entro due settimane dalla discussione.[^16]
+<sup>4</sup> Se la qualità redazionale del progetto di master è giudicata insufficiente, l’insegnante può esigere dallo studente che siano apportati i dovuti miglioramenti entro due settimane dalla discussione.[^17]
 
 ###### Art. 31 Condizioni per il superamento
 
@@ -313,7 +313,7 @@ L’esame del progetto di master consiste nella valutazione da parte dell’inse
 
 ###### Art. 32 Ripetizione
 
-<sup>1</sup> In caso di non superamento può essere presentato un nuovo progetto di master entro la durata massima prevista dall’ordinanza del 14 giugno 2004[^17] sulla formazione al PFL.
+<sup>1</sup> In caso di non superamento è obbligatorio presentare un nuovo progetto di master nel semestre successivo ed entro la durata massima prevista dall’ordinanza del 14 giugno 2004[^18] sulla formazione al PFL.[^19]
 
 <sup>2</sup> Un secondo non superamento comporta l’esclusione definitiva.
 
@@ -321,32 +321,34 @@ L’esame del progetto di master consiste nella valutazione da parte dell’inse
 
 ###### Art. 33 Abrogazione
 
-L’ordinanza del 14 giugno 2004[^18] sulla verifica degli studi al PFL è abrogata.
+L’ordinanza del 14 giugno 2004[^20] sulla verifica degli studi al PFL è abrogata.
 
 ###### Art. 34 Disposizione transitoria
 
-Il capitolo 2 dell’ordinanza del 14 giugno 2004[^19] sulla verifica degli studi al PFL si applica fino al 31 agosto 2017 agli studenti che ripetono il ciclo propedeutico nel corso dell’anno accademico 2016–2017.
+Il capitolo 2 dell’ordinanza del 14 giugno 2004[^21] sulla verifica degli studi al PFL si applica fino al 31 agosto 2017 agli studenti che ripetono il ciclo propedeutico nel corso dell’anno accademico 2016–2017.
 
 ###### Art. 35 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2016.
 
 [^1]: RS 414.110.37
-[^2]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
-[^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
-[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^2]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
+[^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
 [^5]: Nuovo testo giusta l’art. 16 dell’O del 2 ago. 2021 sui provvedimenti disciplinari, in vigore dal 1° nov. 2021 (RU 2021 482).
 [^6]: RS 414.138.2
 [^7]: RS 172.021
 [^8]: RS 414.132.3
-[^9]: Introdotto dal n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 1° giu. 2019 (RU 2019 2641).
-[^10]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
+[^9]: Introdotto dal n. I dell’O della Direzione del PFL del 20 ago. 2019, in vigore dal 1° giu. 2019 (RU 2019 2641).
+[^10]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
 [^11]: RS 414.132.3
-[^12]: RS 414.132.3
-[^13]: Introdotto dal n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
-[^14]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
-[^15]: Introdotto dal n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
-[^16]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
-[^17]: RS 414.132.3
-[^18]: [RU 2004 4323, 2006 4124, 2008 3721]
-[^19]: RU 2004 4323, 2006 4124, 2008 3721
+[^12]: Abrogato dal n. I dell’O della Direzione del PFL del 17 lug. 2024, con effetto dal 1° set. 2024 (RU 2024 396).
+[^13]: RS 414.132.3
+[^14]: Introdotto dal n. I dell’O della Direzione del PFL del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^15]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^16]: Introdotto dal n. I dell’O della Direzione del PFL del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^17]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^18]: RS 414.132.3
+[^19]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 396).
+[^20]: [RU 2004 4323, 2006 4124, 2008 3721]
+[^21]: RU 2004 4323, 2006 4124, 2008 3721
