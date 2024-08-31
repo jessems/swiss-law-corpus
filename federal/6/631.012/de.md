@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20240801-de-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20240901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. August 2024)
+vom 4. April 2007 (Stand am 1. September 2024)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -412,7 +412,7 @@ Anhang 1
 | 1104. 29 18 | Anders bearbeitete Körner von Weizen, Roggen, Mengkorn oder Triticale, geschält oder gerollt | zu technischen Zwecken | 40.— |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | —.50 |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 12.60 |
+| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 12.00 |
 | 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 29 99 | Anders bearbeitete Körner von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 30 89 | Weizenkeime | zur Teilentfettung für die menschliche Ernährung | 28.80 |
