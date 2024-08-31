@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "154.120"
-title: "Weisungen zum Vollzug des Parkplatzreglements"
+title: "Weisungen zum Vollzug der Parkplatzverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/243740/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21600"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ Kanton Zug
 
 154.120
 
-Weisungen zum Vollzug des Parkplatzreglements
-Vom 10. September 2015 (Stand 1. Januar 2016)
+Weisungen zum Vollzug der Parkplatzverordnung
+Vom 16. Juli 2024 (Stand 1. September 2024)
 
-Der Baudirektor des Kantons Zug,
-gestützt auf § 5 des Reglements über die Bewirtschaftung und Zuteilung
-von Parkplätzen in der kantonalen Verwaltung vom 4. Juli 19951),
+Die Baudirektion des Kantons Zug,
+gestützt auf § 5 Verordnung über die Bewirtschaftung und Zuteilung von
+Parkplätzen in der kantonalen Verwaltung (Parkplatzverordnung, PPV) vom
+4. Juli 19951),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -28,213 +29,287 @@ Sachlich
 1
 Personenwagen sind der Gebührenregelung unterstellt, sofern sie in kantonalen Einstellhallen, auf kantonalen Aussenplätzen oder auf zugemieteten
 Parkplätzen abgestellt werden.
-2
-Von der Gebührenregelung sind in speziell bezeichneten Bereichen befreit:
-a) Motorräder, Motorfahrräder, Zweirad-Kleinelektrofahrzeuge;
-b) Fahrräder.
 § 2
 Persönlich
 1
 Die Weisungen gelten ohne Ausnahme und ohne Berücksichtigung des
 Arbeitspensums für:
-a) das Personal der Staatsverwaltung, der Gerichte, der kantonalen Schulen und Anstalten;
-b) das Mensa Personal.
-2
-Das Reinigungspersonal parkiert gratis. Die Gültigkeit dieser Parkingausweise ist zeitlich beschränkt.
+a) das Personal der Kantonsverwaltung, der Gerichte, der kantonalen
+Schulen und Anstalten;
+b) das Mensa-Personal.
+
 1)
 
 BGS 154.219
 
-GS 2015/076
+GS 2024/047
 
 1
 
 154.120
-§ 3
-Zeitlich
-1
-Die Parkingberechtigung gilt grundsätzlich während der Arbeitszeit. Während der Ferien gilt die Berechtigung nicht. Bei Missbrauch wird eine
-Pauschale von Fr. 50.– pro Tag verrechnet.
-2
-Die Parkingberechtigung ist persönlich und nicht übertragbar.
-
 1.2. Berechtigung
-§ 4
+§ 3
 Allgemeines
 1
-Parkieren ist mit Parkingausweis, auf Aussenplätzen auch mit Tages- oder
-Handwerkerkarten möglich.
+Die Parkberechtigung ist persönlich und kann nur im Rahmen von definierten Parkgemeinschaften geteilt werden.
 2
+Tageskarten ausgenommen erfolgt die Registrierung der Berechtigungen
+für die einzelnen Standorte digital über das Kennzeichen des Fahrzeugs.
+Hierzu benötigt jede bzw. jeder Parkierende ein persönliches Konto bei Parkingpay.
+3
 Für alle anderen gelten die an den Kassen angegebenen Tarife.
-3
-Es gibt keine gratis Ausfahrtkarten.
-§ 5
-Parkingausweise
-1
-Parkingausweise werden nur per Monatsanfang ausgestellt.
-2
-Pro Parkingberechtigung wird ein Parkingausweis mit max. 2 Kennzeichen ausgestellt.
-3
-Die Parkingberechtigung kann nicht sistiert, sondern muss gekündigt
-und anschliessend neu beantragt werden.
 4
-Die Kündigung einer Parkingberechtigung ist per Monatsende möglich,
-frühestens jedoch 4 Monate nach deren Ausstellung. Die Kündigungsfrist
-beträgt ein Monat.
+Es gibt keine gratis Ausfahrtkarten. Ämter und Gerichte können Ausfahrtkarten beim Parkingmanagement für 10 Franken pro Karte beziehen. Diese
+sollen nur in Ausnahmefällen (besondere Anlässe wie Jurierungen, spezielle
+Gäste) abgegeben werden.
+§ 4
+Parkberechtigungen
+1
+Parkberechtigungen werden nur per Monatsanfang und nur für ganze Monate ausgestellt.
+2
+Jede Parkberechtigung kann für maximal zwei Kennzeichen ausgestellt
+werden.
+3
+Die Parkberechtigung kann nicht sistiert, sondern muss gekündigt und anschliessend neu beantragt werden.
+4
+Die Kündigung einer Parkberechtigung ist per Monatsende möglich, frühestens jedoch vier Monate nach deren Ausstellung. Die Kündigungsfrist
+beträgt einen Monat.
 5
-Bei Beendigung des Arbeitsverhältnisses ist keine Kündigung erforderlich.
-6
-Der Parkingausweis ist innert 3 Arbeitstagen nach Ablauf der Berechtigung zu retournieren. Danach wird die Gebühr für Externe (normaler Tarif)
-monatsweise bis zur Rückgabe des Ausweises verrechnet.
-7
-Bei Verlust, Diebstahl, Unsorgfalt, neuem Kennzeichen etc. wird ein neuer
-Parkingausweis gegen eine Gebühr von Fr. 50.– abgegeben.
-8
-Parkierberechtigt ist nur, wer den Ausweis gut sichtbar hinter die Windschutzscheibe legt.
-§ 6
+Die Verrechnung der Gebühren für Parkberechtigungen erfolgt im Rahmen der Lohnabrechnung.
+§ 5
 Tageskarten
 1
-Tageskarte: Fr. 10.– pro Tag / Gültigkeitsdauer 00.00 Uhr bis 24.00 Uhr.
-2
-Mitarbeitende können zum Parkieren auf Aussenplätzen Tageskarten erwerben. Für Einstellhallen können keine Tageskarten bezogen werden.
+Auf folgenden Aussenplätzen können Mitarbeitende der entsprechenden
+Standorte Tageskarten beziehen:
+a) Lüssiweg 24, Zug (Kantonschule Zug); Fr. 10.– pro Tag
+b) Bergackerstrasse 42, Cham (Landwirtschaftliches Bildungszentrum);
+Fr. 5.– pro Tag
+c) Lorzenstrasse 4, Cham (Amt für Zivilschutz und Militär); Fr. 5.– pro
+Tag
+d) Seminarstrasse 12, Menzingen (Kantonsschule Menzingen); Fr. 5.–
+pro Tag
 2
 
 154.120
-3
+2
 
+Die verantwortlichen Organisationseinheiten sind für die Ausgabe der Tageskarten besorgt.
+3
 Tageskarten müssen in jedem Fall mit Datum und Kontrollschildnummer
 versehen sein. Es sind nur gut lesbar beschriftete Karten gültig. Beschriftungen mit Bleistift und ausgebleichte Beschriftungen sind ungültig.
-4
-Schüler an Kantonalen Schulen können pro Schultag eine Tageskarte erwerben.
-§ 7
+§ 6
 Handwerker Tageskarten
 1
-Handwerker Tageskarte: Fr. 10.– pro Tag / Gültigkeitsdauer 00.00 Uhr bis
-24.00 Uhr
+Handwerker Tageskarten können nur für gekennzeichnete Firmenfahrzeuge für Fr. 10.– pro Tag bezogen werden. Die Abgabe dieser Karten erfolgt
+lediglich, wenn die Arbeit nicht ohne Fahrzeug verrichtet werden kann (namentlich mehrmalige Anlieferungen täglich, «Fahrende Werkstatt» und
+dgl.) und berechtigt nur zum Parkieren auf dafür gekennzeichneten Aussenparkplätzen. In Einstellhallen gelten die normalen Tarife.
 2
-Handwerker Tageskarten können nur für gekennzeichnete Firmenfahrzeuge bezogen werden. Die Abgabe dieser Karten erfolgt lediglich, wenn die
-Arbeit nicht ohne Fahrzeug verrichtet werden kann (z.B. mehrmalige Anlieferungen täglich, «Fahrende Werkstatt» und dgl.) und berechtigt nur zum
-Parkieren auf Aussenparkplätzen. In Einstellhallen gelten die normalen Tarife.
-3
 Handwerker Tageskarten müssen in jedem Fall mit Datum und Kontrollschildnummer versehen sein. Es sind nur gut lesbar beschriftete Karten gültig. Beschriftungen mit Bleistift und ausgebleichte Beschriftungen sind ungültig.
-§ 8
+§ 7
 Gebührenreduziertes Parkieren
 1
-Gebührenreduziert Parkieren darf, wer:
-a) mindestens fünf Arbeitstage pro Monat Schichtdienst, d.h. regelmässig Dienstzeiten ausserhalb der definierten Normalarbeitszeit zwischen 20.00 Uhr und 06.00 Uhr leistet und mindestens ein Arbeitsweg
-(Hin- oder Rückweg) nachweislich nur mit einem privaten
-Motorfahrzeug auf zumutbare Weise zurückgelegt werden kann. Als
-nicht zumutbar gilt das Zurücklegen eines Arbeitsweges (Hin- oder
-Rückfahrt) ohne Privatfahrzeug dann, wenn dies mit einem öffentlichen Verkehrsmittel nicht innert einer Stunde möglich ist;
-b) mindestens fünf Arbeitstage pro Monat Pikettdienst:
-b1) für die kantonale Verwaltung leistet, sofern diese Person gemäss
-Verordnung über besondere Entschädigungen (§13 Pikettdienst),
-entschädigt wird;
-b2) für die gemeindliche Feuerwehr leistet;
-c) für Sondereinsätze der Zuger Polizei sein Privatfahrzeug benötigt.
+Gebührenreduziert parkieren darf, wer:
+a) mindestens fünf Arbeitstage pro Monat Schichtdienst, d.h. regelmässig Dienstzeiten ausserhalb der definierten Normalarbeitszeit zwischen 20.00 Uhr und 06.00 Uhr leistet und mindestens einen Arbeitsweg (Hin- oder Rückfahrt) nachweislich nur mit einem privaten
+Motorfahrzeug auf zumutbare Weise zurücklegen kann. Als nicht zumutbar gilt das Zurücklegen eines Arbeitsweges (Hin- oder Rückfahrt)
+ohne Privatfahrzeug dann, wenn dies mit einem öffentlichen Verkehrsmittel länger als eine Stunde dauert.
+b) mindestens fünf Arbeitstage pro Monat Pikettdienst
+ba) für die kantonale Verwaltung leistet, sofern diese Person gemäss
+Verordnung über besondere Entschädigungen2) (§ 13 Pikettdienst) entschädigt wird;
+bb) für die gemeindliche Feuerwehr leistet.
+
+2)
+
+BGS 154.221
 
 3
 
 154.120
-1.3. Zuteilung von Parkingberechtigungen und Vergabekriterien
-§ 9
-Anträge und Beurteilung
+1.3. Zuteilung von Parkberechtigungen
+§ 8
+Anträge, Beurteilung und Zuteilung
 1
-Die Generalsekretärinnen und Generalsekretäre der Gerichte, die Amtsleiterinnen und Amtsleiter der Verwaltung beurteilen das Begehren der jeweiligen Antragstellerin bzw. des Antragstellers. Sie fällen bei Zustimmung
-den Gebührenentscheid gemäss Reglement. Der abschliessende Entscheid
-liegt bei den Gerichtspräsidien bzw. bei der Direktion.
+Mitarbeitende stellen ihr Gesuch für eine Parkberechtigung mindestens
+sechs Wochen vor der Gültigkeit mit dem dafür vorgesehenen Onlineformular mit folgenden Angaben:
+a) Gebührenbegründung gemäss § 1 Abs. 3 PPV3)
+b) Arbeitsort
+c) Wohnort
 2
-Falls dem Gesuch nicht oder nur teilweise entsprochen wird, entscheiden
-die Gerichtspräsidien bzw. die Direktionen abschliessend.
+Die Generalsekretärinnen und Generalsekretäre der Gerichte bzw. die
+Amtsleiterinnen und Amtsleiter der Direktionen beurteilen über das Onlineformular den Anspruch gemäss § 1 Abs. 3 PPV. In Organisationseinheiten
+mit ausserordentlich grossen Mengengerüsten – namentlich die Zuger Polizei – kann die Beurteilung der Gesuche ausnahmsweise delegiert werden.
 3
-Das Parkingmanagement teilt nach Verfügbarkeit der Parkplätze einen
-Standort zu.
+Die Baudirektion, vertreten durch das Parkingmanagement des Hochbauamts, berechnet mit Google Maps die Differenz der Fahrzeit in Minuten
+zwischen der Wohnadresse und der Adresse des Arbeitsorts mit öffentlichen
+Verkehrsmitteln und dem Auto und teilt in der Reihenfolge der grössten
+Differenz und nach der Verfügbarkeit der Parkplätze eine Berechtigung zu.
 4
-Funktionsänderungen und Wohnortswechsel von Mitarbeitenden sind zusammen mit einer Neubeurteilung des Gebührenentscheids zu melden.
-§ 10
-Ausnahmen
+Die Zuteilung von Parkberechtigungen nach § 1 Abs. 3 Bst. c PPV erfolgt
+nach Rayons. Ein Rayon umfasst einen oder mehrere Arbeitsstandorte in
+unmittelbarer Nähe. Die Rayons sind im iZug (Hochbauamt/Parkingmanagement) abrufbar.
+5
+Die Zuteilung von Parkberechtigungen innerhalb des Rayons erfolgt nach
+Möglichkeit am nächstgelegenen Arbeitsort. Ist kein Parkplatz vorhanden,
+wird der Antrag abgelehnt. Wird ein Parkplatz frei, kommt diejenige Person
+zum Zug, welche die Kriterien gemäss § 1 Abs. 3 PPV zu diesem Zeitpunkt
+als nächste erfüllt.
+6
+Die Gültigkeit einer Parkberechtigung ist unbefristet.
+7
+Wer die Kriterien gemäss § 1 Abs. 3 PPV nicht mehr erfüllt, verliert die
+Parkberechtigung.
+8
+Die Parkberechtigung kann vom Parkingmanagement entzogen werden,
+wenn betrieblich notwendig.
+
+3)
+
+4
+
+BGS 154.219
+
+154.120
+§ 9
+
+Berechnungsmethode Differenz Arbeitsweg ÖV–Auto
+(Wohnadresse–Adresse des Arbeitsorts)
 1
-Parkfelder können für spezielle Benutzergruppen, namentlich für Regierungsrätinnen und Regierungsräte, Gerichtspräsidentinnen und Gerichtspräsidenten, Amtsleiterinnen und Amtsleiter, frei gehalten werden.
+Die Berechnung erfolgt mit Google Maps wie folgt:
+a) ÖV: Die schnellste Verbindung dienstags mit Abfahrt zwischen 06.30
+und 07.30 Uhr.
+b) Auto: Der Mittelwert der geschätzten Fahrdauer mit Abfahrt dienstags
+um 7.00 Uhr.
+c) Massgebender Wert: Bst. a minus Bst. b.
+§ 10
+Mutationen
+1
+Funktionsänderungen – welche die Kriterien von § 1 Abs. 3 Bst. a und b
+PPV4) tangieren – oder Wohnortswechsel sind über das Onlineformular
+mindestens sechs Wochen vor der Gültigkeit der Anpassung zu melden.
+§ 11
+Parkgemeinschaften
+1
+Personen, welche gemäss § 1 Abs. 3 PPV5) eine Parkberechtigung erhalten,
+können den Parkplatz mit Arbeitskolleginnen oder -kollegen der Kantonsverwaltung, der Gerichte, der kantonalen Schulen sowie des Mensa-Personals teilen.
+2
+Bei der Online-Anmeldung (vgl. § 8) muss hierzu der Name, der Wohnort
+und das Kennzeichen der bzw. des Zweitberechtigten angegeben werden.
+3
+Die Gebühren werden der bzw. dem Erstberechtigten verrechnet. Für die
+Aufteilung der Kosten sind die Parteien selber besorgt.
+4
+Mutationen von Parkgemeinschaften sind sechs Wochen vor dem Wechsel
+mit dem Onlineformular zu melden.
 
 2. Vollzug
-§ 11
-Verwaltungszentrum an der Aa
+§ 12
+Kompetenzen
 1
-Die Parkplätze im 1. Untergeschoss des Parkhauses (Einfahrtsgeschoss)
-sind für Besucherinnen, Besucher und Gäste sowie für Mitarbeiterinnen und
-Mitarbeiter ohne Parkingausweis frei gehalten. Mitarbeiterinnen und Mitarbeiter mit Parkingausweis parkieren grundsätzlich im 2. Untergeschoss.
-2
-Sofern die Einstellhalle besetzt ist, kann auf die Parkfelder im Gaswerkareal ausgewichen werden. Der Parkingausweis ist gut sichtbar hinter der
-Windschutzscheibe zu deponieren.
-3
-Mitarbeitende mit einem Gebührenentscheid «Vollgebühr» erhalten, vorbehältlich der speziellen Benutzergruppen gemäss § 10 hievor, die Berechtigung zum Parkieren im Freien (Gaswerkareal oder alte Kläranlage beim
-ZVB-Areal). Falls das Parkplatzangebot in der Einstellhalle es zulässt, teilt
-das Parkingmanagement nach Priorität und dann nach Massgabe des
-Arbeitsweges von Tür zu Tür mit öffentlichen Verkehrsmitteln weitere
-Parkplätze zu.
+Die Baudirektion überträgt die Zuteilung der Parkplätze gemäss § 1 Abs. 3
+PPV6) und den technischen Vollzug sowie die Parkfeldkontrolle dem Parkingmanagement des Hochbauamts.
 
-4
+4)
+5)
+6)
+
+BGS 154.219
+BGS 154.219
+BGS 154.219
+
+5
 
 154.120
-4
+2
 
-Bei dienstlichen Besuchen im Verwaltungszentrum an der Aa ist der Parkplatz auf dem Gaswerkareal (hinter KBZ) zu benützen. Der Parkingausweis
-oder eine Tageskarte muss gut sichtbar hinter die Windschutzscheibe gelegt
-oder die Parkgebühr an der Parkuhr bezahlt werden.
-5
-Eine beschränkte Anzahl Kurzzeitparkplätze befindet sich entlang dem
-Verwaltungsgebäude 2, Aabachstrasse 3.
-§ 12
+Aufgrund der besonderen Gegebenheiten wird die Entscheidungskompetenz gemäss § 6 Abs. 1a folgenden Organisationseinheiten delegiert:
+a) Kaufmännisches Bildungszentrum Zug (KBZ): Für Parkplätze (1–25)
+entlang Aabachstrasse 7, Zug;
+b) Rettungsdienst Zug (RDZ): Für eingezäuntes Provisorium auf dem
+Gaswerkareal.
+3
+Es gelten dabei die gleichen Kriterien wie in § 1 Abs. 3 PPV.
+§ 13
+Sonderlösungen
+1
+Aufgrund der besonderen Gegebenheiten im Zuger Kantonsspital mit
+Betrieb im Schicht- und Nachtdienst wird vergünstigtes Parkieren mit Saldokarten umgesetzt.
+2
+Aufgrund der besonderen Gegebenheiten (keine Aussenparkplätze) im
+gewerblich-industriellen Bildungszentrum Zug (GIBZ) wird vergünstigtes
+parkieren mit Tageskarten im Parkhaus GIBZ angeboten.
+3
+Für Mitarbeitende des Strassenunterhalts, der Zuger Polizei und des Amts
+für Zivilschutz und Militär auf dem Areal Hinterberg gelten aufgrund besonderer Umstände – namentlich aufgrund der Aufwuchsfähigkeit im Ereignisfall oder in ausserordentlichen Lagen (hohe Einsatzbereitschaft, Schaden- und Winterdienst) und der dezentralen Lage – herabgesetzte Tarife
+(§ 1 Abs. 5 PPV7)). Die Gebühren betragen 50% der unter § 2 Abs. 1 Bst. a
+PPV aufgeführten Tarife.
+4
+Das Reinigungspersonal parkiert zeitlich beschränkt gratis:
+a) Montag bis Freitag ab 16.45 bis 22.00 Uhr;
+b) auf Aussenplätzen bei Schulanlagen während der Schulferien: Montag
+bis Freitag ab 6.00 bis 19.00 Uhr.
+§ 14
+Parkplätze für Pikett- und Notfalleinsätze
+1
+Für Pikett- oder Notfalleinsätze ausserhalb der normalen Arbeitszeit sind
+speziell gekennzeichnete Aussenparkplätze vorgesehen.
+§ 15
+Verwaltungszentrum An der Aa
+1
+Die Parkplätze im 1. Untergeschoss des Parkhauses An der Aa (Einfahrtsgeschoss) sind für Besucherinnen und Besucher bestimmt. Mitarbeitende
+mit Parkberechtigung parkieren grundsätzlich im 2. Untergeschoss.
+
+7)
+
+6
+
+BGS 154.219
+
+154.120
+2
+
+Mitarbeitende der Zuger Polizei mit Parkberechtigung aufgrund von
+«Schichtdienst» parkieren in erster Linie auf den für die Zuger Polizei vorgesehenen Aussenplätzen. Sofern diese besetzt sind, kann in die Einstellhalle An der Aa ausgewichen werden. Für die Mitarbeitenden gilt der Tarif für
+Einstellhallen.
+§ 16
 Veranstaltungen
 1
 Die Parkplatzbewirtschaftung wird grundsätzlich immer aufrechterhalten.
 2
 Bei Veranstaltungen im Interesse des Kantons, bei Grossveranstaltungen
-und dgl. kann die Bewirtschaftung im Einzelfall aufgehoben werden. Ein
-schriftliches, begründetes Gesuch ist frühzeitig beim Parkingmanagement
-einzureichen.
+und dergleichen kann die Bewirtschaftung im Einzelfall aufgehoben werden. Ein schriftliches, begründetes Gesuch ist frühzeitig beim Parkingmanagement einzureichen.
 3
 Bei Einladungen zu Veranstaltungen soll der Vermerk angebracht werden:
 «Bitte benutzen Sie die öffentlichen Verkehrsmittel. Es ist nur ein beschränktes, bewirtschaftetes Parkplatzangebot vorhanden».
-§ 13
-Administration
-1
-Parkingausweise müssen im Intranet via Workflow bestellt, mutiert oder
-gekündigt werden.
-2
-Tages- und Handwerker Tageskarten können an den Verkaufsstellen gemäss Angaben im Intranet bezogen werden.
-§ 14
-Kompetenzen
-1
-Die Baudirektion überträgt den weiteren technischen Vollzug und die
-Parkfeldkontrolle dem Parkingmanagement des Hochbauamts.
-§ 15
+§ 17
 Sanktionen
 1
 Wer gegen das Reglement oder die Weisung verstösst, wird bei der Parkfeldkontrolle mit einer Privatanzeige belegt.
-2
-Wegen unsachgemässer Handhabung von Parkingausweisen, Tageskarten
-und dergleichen notwendige Hilfeleistungen Dritter werden dem Verursacher weiter verrechnet.
 
-5
-
-154.120
 3. Schlussbestimmungen
-§ 16
-Aufhebung bisheriger Weisungen
+§ 18
+Übergangsbestimmungen
 1
-Die Weisung des Baudirektors vom 31. März 2004 wird aufgehoben.
+Aufgrund der neu geregelten Zuteilung von Parkplätzen müssen sämtliche
+Berechtigungen neu beantragt werden.
+2
+Die Umstellung erfolgt nach Gemeinden gestaffelt. Aufgrund der Reduktion an Parkplätzen am Standort An der Aa wird in einem ersten Schritt die
+Gemeinde Zug umgestellt.
+3
+Die «alten» Parkplatzberechtigungen auf den Arealen «Gaswerk» und
+«Alte Kläranlage» können so lange genutzt werden, wie die Parkplätze noch
+verfügbar sind. Die Personen mit entsprechenden Parkberechtigungen werden laufend informiert.
 
-6
+7
 
 154.120
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-10.09.2015
+16.07.2024
+
+8
 
 Inkrafttreten
-01.01.2016
+01.09.2024
 
 Element
 Erlass
@@ -243,9 +318,7 @@ Erlass
 Erstfassung
 
 GS Fundstelle
-GS 2015/076
-
-7
+GS 2024/047
 
 154.120
 
@@ -253,16 +326,16 @@ GS 2015/076
 Element
 Erlass
 
-8
-
 Beschluss
-10.09.2015
+16.07.2024
 
 Inkrafttreten
-01.01.2016
+01.09.2024
 
 Änderung
 Erstfassung
 
 GS Fundstelle
-GS 2015/076
+GS 2024/047
+
+9
