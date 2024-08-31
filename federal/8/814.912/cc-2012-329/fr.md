@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Ordonnance du 9 mai 2012 sur l'utilisation des organismes en milieu confiné (Ordonnance sur l'utilisation confinée, OUC)"
 short: "OUC"
 lang: "fr"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20220526/fr/xml/fedlex-data-admin-ch-eli-cc-2012-329-20220526-fr-xml-8.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-329-20240901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’utilisation des organismes en milieu confiné
 
 (Ordonnance sur l’utilisation confinée, OUC)
 
-du 9 mai 2012 (État le 26 mai 2022)
+du 9 mai 2012 (État le 1<sup>er</sup> septembre 2024)
 
 *Le Conseil fédéral suisse,*
 
@@ -95,14 +95,14 @@ Les organismes suivants doivent être utilisés en milieu confiné sauf s’ils 
 - c.[^17]
   organismes exotiques soumis au confinement obligatoire:
   - 1. petits invertébrés exotiques,
-  - 2. organismes exotiques envahissants au sens de l’annexe 2 de l’ordonnance sur la dissémination dans l’environnement, et
-  - 3. organismes qui sont considérés comme des organismes nuisibles particulièrement dangereux au sens de l’ordonnance édictée par le Département fédéral de l’économie, de la formation et de la recherche et par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication en vertu des art. 4, al. 3, 24, al. 2, et 29, al. 2, de l’ordonnance du 31 octobre 2018 sur la santé des végétaux[^18], et organismes qui sont considérés comme des organismes de quarantaine potentiels au sens de l’ordonnance édictée par l’Office fédéral de l’agriculture (OFAG) ou par l’Office fédéral de l’environnement (OFEV) en vertu de l’art. 5, al. 2, de l’ordonnance sur la santé des végétaux.
+  - 2.[^18] organismes exotiques envahissants au sens de l’annexe 2.1 de l’ordonnance sur la dissémination dans l’environnement, et
+  - 3. organismes qui sont considérés comme des organismes nuisibles particulièrement dangereux au sens de l’ordonnance édictée par le Département fédéral de l’économie, de la formation et de la recherche et par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication en vertu des art. 4, al. 3, 24, al. 2, et 29, al. 2, de l’ordonnance du 31 octobre 2018 sur la santé des végétaux[^19], et organismes qui sont considérés comme des organismes de quarantaine potentiels au sens de l’ordonnance édictée par l’Office fédéral de l’agriculture (OFAG) ou par l’Office fédéral de l’environnement (OFEV) en vertu de l’art. 5, al. 2, de l’ordonnance sur la santé des végétaux.
 
 <sup>2</sup> Quiconque utilise des organismes en milieu confiné est tenu d’étudier et d’évaluer au préalable le risque lié à la présence de ces organismes (attribution des organismes à des groupes), puis d’étudier et d’évaluer le risque présenté par les activités prévues impliquant des organismes (classification des activités).
 
 <sup>3</sup> Quiconque utilise des animaux et des plantes génétiquement modifiés en milieu confiné est tenu de s’assurer au préalable, au moyen d’une pesée des intérêts au sens de l’art. 8 de la LGG, que l’intégrité des organismes vivants est respectée.
 
-###### Art. 5a[^19] Détection primaire en dehors du milieu confiné
+###### Art. 5a[^20] Détection primaire en dehors du milieu confiné
 
 <sup>1</sup>
 
@@ -117,9 +117,9 @@ En cas d’apparition naturelle répétée ou de dissémination volontaire, invo
 
 La détection au sens de l’al. 1 n’est autorisée que pour les collaborateurs justifiant d’une expertise spécifique des autorités compétentes suivantes:
 
-- a. les services cantonaux d’intervention en cas d’événements B au sens de l’art. 3, let. e, de l’ordonnance du 29 avril 2015 sur les laboratoires de microbiologie[^20];
-- b. les organes de la police des épizooties en cas de mesures de lutte au sens de l’art. 63 de l’ordonnance du 27 juin 1995 sur les épizooties[^21];
-- c. les services phytosanitaires fédéraux ou cantonaux en cas de mesures de précaution au sens de l’art. 10, de surveillance au sens de l’art. 18 ou d’enquête au sens de l’art. 19 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux (OSaVé)[^22];
+- a. les services cantonaux d’intervention en cas d’événements B au sens de l’art. 3, let. e, de l’ordonnance du 29 avril 2015 sur les laboratoires de microbiologie[^21];
+- b. les organes de la police des épizooties en cas de mesures de lutte au sens de l’art. 63 de l’ordonnance du 27 juin 1995 sur les épizooties[^22];
+- c. les services phytosanitaires fédéraux ou cantonaux en cas de mesures de précaution au sens de l’art. 10, de surveillance au sens de l’art. 18 ou d’enquête au sens de l’art. 19 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux (OSaVé)[^23];
 - d. les entreprises agréées en vertu de l’art. 76 OSaVé en cas d’examens au sens de l’art. 84 de celle‑ci.
 
 ###### Art. 6 Attribution des organismes à des groupes
@@ -152,7 +152,7 @@ Pour évaluer le risque étudié, on attribuera l’activité prévue à l’une
 
 <sup>3</sup> Le risque doit être réétudié ou réévalué lorsque l’activité change ou que des connaissances nouvelles importantes sont acquises.
 
-<sup>4</sup> Lorsque l’activité peut exposer les travailleurs à des microorganismes, l’étude et l’évaluation du risque au sens de la présente ordonnance peuvent être combinées à l’évaluation du risque au sens des art. 5 à 7 de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^23].
+<sup>4</sup> Lorsque l’activité peut exposer les travailleurs à des microorganismes, l’étude et l’évaluation du risque au sens de la présente ordonnance peuvent être combinées à l’évaluation du risque au sens des art. 5 à 7 de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^24].
 
 ## Section 2 Exigences relatives à l’utilisation d’organismes génétiquement modifiés, d’organismes pathogènes ou d’organismes exotiques soumis au confinement obligatoire
 
@@ -168,7 +168,7 @@ Pour évaluer le risque étudié, on attribuera l’activité prévue à l’une
 
 <sup>2</sup> Toute modification technique ou administrative de l’activité notifiée ainsi que sa cessation doivent être notifiées.
 
-<sup>3</sup> Si une autorisation au sens de l’art. 49, al. 2, de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)[^24] est requise, elle doit être disponible avant le début de l’activité.
+<sup>3</sup> Si une autorisation au sens de l’art. 49, al. 2, de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)[^25] est requise, elle doit être disponible avant le début de l’activité.
 
 ###### Art. 10 Autorisation des activités des classes 3 et 4
 
@@ -184,7 +184,7 @@ Pour évaluer le risque étudié, on attribuera l’activité prévue à l’une
 
 <sup>2</sup> Les notifications et les demandes d’autorisation doivent contenir les informations requises au sens de l’annexe 3. Dans ces informations, les étapes de travail et les méthodes apparentées peuvent être réunies en fonction de leur type, de leur ampleur et de leur but.
 
-<sup>3</sup> Les informations doivent être saisies directement dans la base de données électroniques ECOGEN visée à l’art. 27*a*.[^25]
+<sup>3</sup> Les informations doivent être saisies directement dans la base de données électroniques ECOGEN visée à l’art. 27*a*.[^26]
 
 ###### Art. 12 Mesures de sécurité
 
@@ -195,7 +195,7 @@ Quiconque utilise en milieu confiné des organismes génétiquement modifiés, d
 - a. de garantir, pour les activités des classes 1 et 2, que tout échappement d’organismes sera réduit au point de ne pas mettre en danger l’être humain, les animaux ou l’environnement ni la diversité biologique et l’utilisation durable de ses éléments;
 - b. de garantir, pour les activités des classes 3 et 4, que ces organismes ne s’échapperont pas.
 
-<sup>2</sup> Les mesures de sécurité générales visées à l’annexe 4 et les mesures de sécurité particulières requises selon le type d’installation et la classe d’activité doivent être prises et un programme de sécurité de l’entreprise doit être établi. Celui-ci doit tenir compte de manière appropriée de l’éventuel potentiel d’utilisation à des fins malveillantes. Les mesures de sécurité prises doivent tenir compte du risque étudié dans le cas donné et correspondre à l’état de la technique en matière de sécurité.[^26]
+<sup>2</sup> Les mesures de sécurité générales visées à l’annexe 4 et les mesures de sécurité particulières requises selon le type d’installation et la classe d’activité doivent être prises et un programme de sécurité de l’entreprise doit être établi. Celui-ci doit tenir compte de manière appropriée de l’éventuel potentiel d’utilisation à des fins malveillantes. Les mesures de sécurité prises doivent tenir compte du risque étudié dans le cas donné et correspondre à l’état de la technique en matière de sécurité.[^27]
 
 <sup>3</sup>
 
@@ -255,7 +255,7 @@ Le service compétent désigné par le canton doit être immédiatement informé
 
 - a. des organismes sont parvenus dans l’environnement alors que leur échappement aurait dû avoir été empêché conformément à l’art. 12, al. 1;
 - b. il y a eu un risque concret que des organismes s’échappent lors d’activités des classes 3 et 4, ou
-- c.[^27] il existe un soupçon concret d’utilisation à des fins malveillantes.
+- c.[^28] il existe un soupçon concret d’utilisation à des fins malveillantes.
 
 <sup>2</sup> Les cantons informent l’office fédéral compétent des événements communiqués.
 
@@ -271,12 +271,12 @@ Le service compétent désigné par le canton doit être immédiatement informé
 
 Les tâches administratives de ce bureau sont les suivantes:
 
-- a. recevoir les notifications et les demandes d’autorisation prévues aux art. 8 à 12 ainsi que les notifications au sens de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^28];
+- a. recevoir les notifications et les demandes d’autorisation prévues aux art. 8 à 12 ainsi que les notifications au sens de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^29];
 - b. vérifier les notifications et les demandes d’autorisation, réclamer, le cas échéant, la remise des informations manquantes dans un délai de 20 jours et confirmer au notifiant ou au requérant que la documentation est complète;
 - c. transmettre les notifications et les demandes d’autorisation complètes à l’office fédéral compétent (art. 18, al. 1) pour décision ainsi qu’aux services spécialisés (art. 18, al. 2) pour avis;
 - d. publier le dépôt des notifications et des demandes d’autorisation dans la Feuille fédérale et rendre accessibles au public les informations non confidentielles;
 - e. assurer le suivi des dossiers concernant les notifications et les demandes d’autorisation;
-- f.[^29] gérer la base de données électroniques ECOGEN visée à l’art. 27*a*;
+- f.[^30] gérer la base de données électroniques ECOGEN visée à l’art. 27*a*;
 - g. tenir un registre des activités notifiées et autorisées et le rendre accessible au public, de même que les résultats des enquêtes prévues à l’art. 27, dans la mesure où il ne s’agit pas d’informations confidentielles, par l’intermédiaire de services d’information et de communication automatisés;
 - h.
   renseigner et conseiller sur les questions suivantes:
@@ -302,12 +302,12 @@ Sont considérés comme services spécialisés:
 - a. pour toutes les activités, l’OFSP, l’OFEV, la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain (CENH), le service compétent désigné par le canton ainsi que, à sa demande, le Secrétariat d’état à l’économie (SECO);
 - b. pour les activités des classes 2 à 4, la Caisse nationale suisse d’assurance en cas d’accident (CNA);
 - c. pour les activités des classes 3 et 4 ainsi que pour les demandes au sens de l’art. 12, al. 3, la CFSB;
-- d. pour les activités impliquant des organismes pathogènes pour les animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^30];
+- d. pour les activités impliquant des organismes pathogènes pour les animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^31];
 - e. pour les activités impliquant des organismes pathogènes pour les plantes ou des organismes exotiques soumis au confinement obligatoire, l’Office fédéral de l’agriculture (OFAG).
 
 <sup>3</sup> Lorsque l’OFSP, l’OFEV, l’OFAG ou l’OSAV sont des services spécialisés, l’office fédéral compétent prend la décision avec leur accord pour autant que se pose la question de la conformité aux lois à exécuter par ces offices.
 
-<sup>4</sup> Pour les activités avec des épizooties hautement contagieuses au sens de l’art. 2 de l’OFE[^31] qu’il est prévu de réaliser en dehors de l’Institut de virologie et d’immunologie[^32] (IVI), l’office fédéral compétent coordonne sa décision avec celle de l’OSAV selon l’art. 49, al. 2, OFE.
+<sup>4</sup> Pour les activités avec des épizooties hautement contagieuses au sens de l’art. 2 de l’OFE[^32] qu’il est prévu de réaliser en dehors de l’Institut de virologie et d’immunologie[^33] (IVI), l’office fédéral compétent coordonne sa décision avec celle de l’OSAV selon l’art. 49, al. 2, OFE.
 
 ###### Art. 19 Procédure de notification
 
@@ -315,7 +315,7 @@ Sont considérés comme services spécialisés:
 
 <sup>2</sup> Il peut interdire l’activité entièrement ou partiellement s’il a des raisons de penser que les exigences au sens des art. 4 à 7 ne sont pas remplies. Il transmet sa décision à l’auteur de la notification, aux services spécialisés et au Bureau de biotechnologie de la Confédération dans les 90 jours suivant la confirmation que le dossier est complet.
 
-<sup>3</sup> S’il ne rend pas de décision dans le délai fixé, les activités de classe 1 soumises à notification et les modifications d’activités de classe 2 déjà notifiées sont considérées comme compatibles avec la présente ordonnance, sous réserve de nouvelles connaissances importantes.[^33]
+<sup>3</sup> S’il ne rend pas de décision dans le délai fixé, les activités de classe 1 soumises à notification et les modifications d’activités de classe 2 déjà notifiées sont considérées comme compatibles avec la présente ordonnance, sous réserve de nouvelles connaissances importantes.[^34]
 
 ###### Art. 20 Procédure d’autorisation
 
@@ -379,7 +379,7 @@ La compétence en matière de surveillance du transport d’organismes génétiq
 
 ## Section 4 Collecte, traitement et confidentialité des informations
 
-###### Art. 26[^34] Liste des organismes classés
+###### Art. 26[^35] Liste des organismes classés
 
 <sup>1</sup> L’OFEV tient, avec l’approbation de l’OFSP, du SECO, de l’OSAV, de l’OFAG et de la CNA, et après consultation de la CFSB, une liste non exhaustive et accessible au public des organismes classés dans un des quatre groupes selon les critères de l’annexe 2.1.
 
@@ -391,7 +391,7 @@ La compétence en matière de surveillance du transport d’organismes génétiq
 
 L’OFEV et l’OFSP peuvent mener des enquêtes sur toutes les activités impliquant des organismes génétiquement modifiés, pathogènes ou exotiques en milieu confiné, en particulier sur la nature, le nombre et le calendrier de ces activités.
 
-###### Art. 27a[^35] Banque de données électroniques ECOGEN
+###### Art. 27a[^36] Banque de données électroniques ECOGEN
 
 <sup>1</sup>
 
@@ -443,7 +443,7 @@ Les informations suivantes sont dans tous les cas accessibles au public:
 
 <sup>1</sup> Est tenu d’acquitter un émolument toute personne qui sollicite une prestation du Bureau de biotechnologie de la Confédération, de l’OFEV ou de l’OFSP, ou une décision de ces offices rendue en application de la présente ordonnance.
 
-<sup>2</sup> Dans la mesure où la présente ordonnance ne contient pas de réglementation particulière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^36] s’appliquent.
+<sup>2</sup> Dans la mesure où la présente ordonnance ne contient pas de réglementation particulière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^37] s’appliquent.
 
 ###### Art. 30 Calcul des émoluments
 
@@ -465,7 +465,7 @@ Les informations suivantes sont dans tous les cas accessibles au public:
 
 Sont réputés débours les frais supplémentaires afférents à une prestation donnée, notamment:
 
-- a. les indemnisations des membres des commissions extraparlementaires au sens de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^37];
+- a. les indemnisations des membres des commissions extraparlementaires au sens de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^38];
 - b. les frais occasionnés par l’administration de la preuve, par des expertises scientifiques, par des examens spéciaux ou pour la mise à disposition de documents;
 - c. les frais afférents aux travaux que le Bureau de biotechnologie de la Confédération, l’OFEV ou l’OFSP confient à des tiers.
 
@@ -483,8 +483,8 @@ Sont réputés débours les frais supplémentaires afférents à une prestation 
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 25 août 1999 sur l’utilisation confinée[^38];
-- 2. ordonnance du 15 octobre 2001 fixant les émoluments pour les prestations relevant de l’ordonnance sur l’utilisation confinée[^39].
+- 1. ordonnance du 25 août 1999 sur l’utilisation confinée[^39];
+- 2. ordonnance du 15 octobre 2001 fixant les émoluments pour les prestations relevant de l’ordonnance sur l’utilisation confinée[^40].
 
 ###### Art. 34 Modification du droit en vigueur
 
@@ -500,9 +500,9 @@ La modification du droit en vigueur est réglée à l’annexe 5.
 
 <sup>4</sup> Les activités impliquant des organismes exotiques soumis au confinement obligatoire peuvent encore être poursuivies pendant une année à compter de l’entrée en vigueur de la présente ordonnance sans notification ni demande d’autorisation.
 
-###### Art. 35a[^40] Disposition transitoire relative à la modification du 31 octobre 2018
+###### Art. 35a[^41] Disposition transitoire relative à la modification du 31 octobre 2018
 
-S’agissant des mauvaises herbes particulièrement dangereuses au sens de l’annexe 6 de l’ordonnance du 27 octobre 2010 sur la protection des végétaux[^41], le confinement obligatoire selon l’art. 5, al. 1, let. c, demeurera en vigueur jusqu’au 31 décembre 2023.
+S’agissant des mauvaises herbes particulièrement dangereuses au sens de l’annexe 6 de l’ordonnance du 27 octobre 2010 sur la protection des végétaux[^42], le confinement obligatoire selon l’art. 5, al. 1, let. c, demeurera en vigueur jusqu’au 31 décembre 2023.
 
 ###### Art. 36 Entrée en vigueur
 
@@ -593,25 +593,25 @@ Annexe 2.1
 
 <sup>1</sup> Lors de l’évaluation du risque, il faut se fonder en principe sur les effets des organismes sur l’être humain, les animaux et les plantes sains.
 
-<sup>2</sup> Le risque doit être considéré comme nul ou négligeable (groupe 1)
+<sup>2</sup> Le risque doit être considéré comme nul ou négligeable (groupe 1):
 
 - a. s’il est improbable qu’un organisme provoque une maladie chez l’être humain, les animaux ou les plantes ou qu’il cause d’autres dommages à l’environnement ou à la diversité biologique et à l’utilisation durable de ses éléments, et
 - b. que ces dommages ne sont pas graves.
 
-<sup>3</sup> Le risque doit être considéré comme faible (groupe 2)
+<sup>3</sup> Le risque doit être considéré comme faible (groupe 2):
 
 - a. si un organisme peut provoquer une maladie chez l’être humain, les animaux ou les plantes ou causer d’autres dommages à l’environnement ou à la diversité biologique et à l’utilisation durable de ses éléments;
 - b. que cette maladie ou ces dommages sont rarement graves;
 - c. qu’une propagation de cet organisme est improbable, et
 - d. qu’il existe normalement des mesures préventives ou thérapeutiques permettant de lutter efficacement contre cette maladie ou ces dommages.
 
-<sup>4</sup> Le risque doit être considéré comme modéré (groupe 3)
+<sup>4</sup> Le risque doit être considéré comme modéré (groupe 3):
 
 - a. si un organisme peut provoquer une maladie grave chez l’être humain, les animaux ou les plantes ou causer d’autres dommages graves à l’environnement ou à la diversité biologique et à l’utilisation durable de ses éléments;
 - b. qu’une propagation de cet organisme est probable, et
 - c. qu’il existe normalement des mesures préventives ou thérapeutiques permettant de lutter efficacement contre cette maladie ou ces dommages.
 
-<sup>5</sup> Le risque doit être considéré comme élevé (groupe 4)
+<sup>5</sup> Le risque doit être considéré comme élevé (groupe 4):
 
 - a. si un organisme provoque une maladie grave chez l’être humain, les animaux ou les plantes ou cause d’autres dommages graves et irréversibles à l’environnement ou à la diversité biologique et à l’utilisation durable de ses éléments;
 - b. qu’une propagation de cet organisme est très probable, et
@@ -669,7 +669,7 @@ Pour étudier le risque présenté par les activités prévues impliquant des or
 
 <sup>4</sup> Si l’on travaille avec des organismes du groupe 4, l’activité doit en principe être attribuée à la classe 4. Si un diagnostic primaire d’organismes du groupe 4 issus de matériel clinique non inactivé est effectué en utilisant une méthode directe ou indirecte sans multiplication, cette activité peut être attribuée à la classe 3. Si des analyses supplémentaires sont réalisées sur le même matériel d’origine que celui qui comporte les organismes du groupe 4, l’activité doit être attribuée, dans tous les cas, à la classe 4.
 
-<sup>5</sup> Le diagnostic primaire d’organismes pathogènes pour les animaux des groupes 3 ou 4 peut, pour ce qui est des dérogations visées à l’art. 49, al. 2, OFE[^42], être attribué à la classe 2 lorsqu’on peut supposer que les échantillons ne contiennent très probablement pas d’organismes pathogènes.
+<sup>5</sup> Le diagnostic primaire d’organismes pathogènes pour les animaux des groupes 3 ou 4 peut, pour ce qui est des dérogations visées à l’art. 49, al. 2, OFE[^43], être attribué à la classe 2 lorsqu’on peut supposer que les échantillons ne contiennent très probablement pas d’organismes pathogènes.
 
 Annexe 3
 
@@ -686,7 +686,7 @@ La notification globale au sens de l’art. 8 comprend les informations suivante
 - a. nom et adresse postale de l’entreprise, des personnes responsables des activités ainsi que des personnes chargées de la surveillance de la sécurité biologique;
 - b. sites et types des installations dans lesquelles les activités sont réalisées;
 - c. confirmation que des activités de classe 1 impliquant des organismes génétiquement modifiés sont réalisées dans ces installations;
-- d. confirmation qu’une pesée des intérêts au sens de l’art. 8 de la LGG a été effectuée, dans le cas des activités impliquant des animaux génétiquement modifiés qui tombent dans le champ d’application de l’ordonnance du 23 avril 2008 sur la protection des animaux[^43].
+- d. confirmation qu’une pesée des intérêts au sens de l’art. 8 de la LGG a été effectuée, dans le cas des activités impliquant des animaux génétiquement modifiés qui tombent dans le champ d’application de l’ordonnance du 23 avril 2008 sur la protection des animaux[^44].
 
 Annexe 3.2
 
@@ -705,7 +705,7 @@ Annexe 3.2
 - c. durée des activités;
 - d. site et type de l’installation;
 - e. confirmation de la garantie couvrant la responsabilité civile pour les activités des classes 3 et 4 impliquant des organismes génétiquement modifiés ou pathogènes (art. 13);
-- f. confirmation qu’une pesée des intérêts au sens de l’art. 8 de la LGG a été effectuée, dans le cas des activités impliquant des animaux génétiquement modifiés qui tombent dans le champ d’application de l’ordonnance du 23 avril 2008 sur la protection des animaux[^44].
+- f. confirmation qu’une pesée des intérêts au sens de l’art. 8 de la LGG a été effectuée, dans le cas des activités impliquant des animaux génétiquement modifiés qui tombent dans le champ d’application de l’ordonnance du 23 avril 2008 sur la protection des animaux[^45].
 
 ## 3 Informations techniques
 
@@ -731,7 +731,7 @@ Les mesures de sécurité suivantes sont valables pour tous les types et classes
 - b. le respect du programme de sécurité de l’entreprise et des directives et règles de conduite qui s’y rapportent;
 - c. l’affectation d’au moins une personne à la surveillance de la sécurité biologique et à la prévention de l’utilisation d’organismes à des fins malveillantes; cette personne doit posséder des connaissances et des compétences suffisantes, tant dans le domaine spécifique qu’en matière de sécurité, pour remplir sa mission; font notamment partie de ses tâches la mise en place, la mise à jour et la mise en œuvre du programme de sécurité, l’information, le conseil et la formation dispensés aux employés, la vérification du respect des règles de sécurité biologique ainsi que la communication avec les autorités pour ce qui concerne les notifications, les demandes d’autorisation, les mesures de sécurité et le programme de sécurité;
 - d. l’affectation de suffisamment de personnel qualifié aux questions de sécurité;
-- e. le respect des principes des bonnes pratiques microbiologiques au sens de l’annexe 3, ch. 1, al. 1, de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^45], y compris la mise à disposition de douches et de dispositifs de décontamination pour le personnel;
+- e. le respect des principes des bonnes pratiques microbiologiques au sens de l’annexe 3, ch. 1, al. 1, de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^46], y compris la mise à disposition de douches et de dispositifs de décontamination pour le personnel;
 - f. le contrôle approprié des mesures de surveillance et de l’entretien de l’équipement;
 - g. les tests de vérification, le cas échéant, de la présence d’organismes utilisés et aptes à survivre en dehors des barrières physiques primaires;
 - h. l’utilisation de possibilités de stockage adaptées pour les ustensiles et les matériaux qui pourraient être contaminés;
@@ -825,7 +825,7 @@ Annexe 5
 
 # Modification du droit en vigueur
 
-…[^46]
+…[^47]
 
 [^1]: RS 814.01
 [^2]: RS 814.91
@@ -844,32 +844,33 @@ Annexe 5
 [^15]: RS 916.161
 [^16]: RS 813.12
 [^17]: Nouvelle teneur selon l’annexe 8 ch. 4 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^18]: RS 916.20
-[^19]: Introduit par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
-[^20]: RS 818.101.32
-[^21]: RS 916.401
-[^22]: RS 916.20
-[^23]: RS 832.321
-[^24]: RS 916.401
-[^25]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^18]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
+[^19]: RS 916.20
+[^20]: Introduit par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^21]: RS 818.101.32
+[^22]: RS 916.401
+[^23]: RS 916.20
+[^24]: RS 832.321
+[^25]: RS 916.401
 [^26]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
-[^27]: Introduite par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
-[^28]: RS 832.321
-[^29]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
-[^30]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^31]: RS 916.401
-[^32]: La désignation de l’unité administrative a été adaptée au 1er mai 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^28]: Introduite par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^29]: RS 832.321
+[^30]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^31]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^32]: RS 916.401
+[^33]: La désignation de l’unité administrative a été adaptée au 1er mai 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
-[^35]: Introduit par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
-[^36]: RS 172.041.1
-[^37]: RS 172.010.1
-[^38]: [RO 1999 2783; 2003 4793 ch. I 3; 2006 4705 ch. II 82; 2007 4477 ch. IV 35; 2008 4377 annexe 5 ch. 6]
-[^39]: [RO 2001 2878]
-[^40]: Introduit par l’annexe 8 ch. 4 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^41]: RO 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
-[^42]: RS 916.401
-[^43]: RS 455.1
+[^35]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^36]: Introduit par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
+[^37]: RS 172.041.1
+[^38]: RS 172.010.1
+[^39]: [RO 1999 2783; 2003 4793 ch. I 3; 2006 4705 ch. II 82; 2007 4477 ch. IV 35; 2008 4377 annexe 5 ch. 6]
+[^40]: [RO 2001 2878]
+[^41]: Introduit par l’annexe 8 ch. 4 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
+[^42]: RO 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
+[^43]: RS 916.401
 [^44]: RS 455.1
-[^45]: RS 832.321
-[^46]: Les mod. peuvent être consultées au RO 2012 2777.
+[^45]: RS 455.1
+[^46]: RS 832.321
+[^47]: Les mod. peuvent être consultées au RO 2012 2777.

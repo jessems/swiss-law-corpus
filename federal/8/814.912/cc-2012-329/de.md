@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Verordnung vom 9. Mai 2012 über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)"
 short: "ESV"
 lang: "de"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20220526/de/xml/fedlex-data-admin-ch-eli-cc-2012-329-20220526-de-xml-8.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2012-329-20240901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Umgang mit Organismen in geschlossenen Systemen
 
 (Einschliessungsverordnung, ESV)
 
-vom 9. Mai 2012 (Stand am 26. Mai 2022)
+vom 9. Mai 2012 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -95,14 +95,14 @@ Der Umgang mit folgenden Organismen muss in geschlossenen Systemen erfolgen, aus
 - c.[^17]
   einschliessungspflichtige gebietsfremde Organismen:
   - 1. gebietsfremde wirbellose Kleintiere,
-  - 2. invasive gebietsfremde Organismen nach Anhang 2 der Freisetzungsverordnung, und
-  - 3. Organismen, die nach der Verordnung, die das Eidgenössische Departement für Wirtschaft, Bildung und Forschung und das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation gestützt auf die Artikel 4 Absatz 3, 24 Absatz 2 und 29 Absatz 2 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^18] erlassen haben, als besonders gefährliche Schadorganismen gelten, und Organismen, die nach der Verordnung, die das Bundesamt für Landwirtschaft (BLW) beziehungsweise das Bundesamt für Umwelt (BAFU) gestützt auf Artikel 5 Absatz 2 der Pflanzengesundheitsverordnung erlassen haben, als potenzielle Quarantäneorganismen gelten.
+  - 2.[^18] invasive gebietsfremde Organismen nach Anhang 2.1 der Freisetzungsverordnung, und
+  - 3. Organismen, die nach der Verordnung, die das Eidgenössische Departement für Wirtschaft, Bildung und Forschung und das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation gestützt auf die Artikel 4 Absatz 3, 24 Absatz 2 und 29 Absatz 2 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^19] erlassen haben, als besonders gefährliche Schadorganismen gelten, und Organismen, die nach der Verordnung, die das Bundesamt für Landwirtschaft (BLW) beziehungsweise das Bundesamt für Umwelt (BAFU) gestützt auf Artikel 5 Absatz 2 der Pflanzengesundheitsverordnung erlassen haben, als potenzielle Quarantäneorganismen gelten.
 
 <sup>2</sup> Wer mit Organismen in geschlossenen Systemen umgeht, muss vorher das Risiko, das vom Vorkommen der Organismen ausgeht, ermitteln und bewerten (Gruppierung der Organismen) und anschliessend das Risiko der geplanten Tätigkeiten mit den Organismen ermitteln und bewerten (Klassierung der Tätigkeiten).
 
 <sup>3</sup> Wer mit gentechnisch veränderten Tieren und Pflanzen in geschlossenen Systemen umgeht, muss vorher mittels Interessenabwägung nach Artikel 8 GTG sicherstellen, dass die Würde der Kreatur nicht missachtet wird.
 
-###### Art. 5a[^19] Primärer Nachweis ausserhalb von geschlossenen Systemen
+###### Art. 5a[^20] Primärer Nachweis ausserhalb von geschlossenen Systemen
 
 <sup>1</sup>
 
@@ -117,9 +117,9 @@ Tritt ein pathogener Organismus mit erheblichem Schädigungspotenzial gehäuft n
 
 Der Nachweis nach Absatz 1 ist nur den über spezifische Fachexpertise verfügenden Mitarbeiterinnen und Mitarbeitern der folgenden zuständigen Behörden erlaubt:
 
-- a. den kantonalen Ereignisdiensten bei B-Ereignissen nach Artikel 3 Buchstabe e der Verordnung vom 29. April 2015[^20] über mikrobiologische Laboratorien;
-- b. den seuchenpolizeilichen Organen bei Bekämpfungsmassnahmen nach Artikel 63 der Tierseuchenverordnung vom 27. Juni 1995[^21];
-- c. den eidgenössischen oder kantonalen Pflanzenschutzdiensten bei Vorsorgemassnahmen nach Artikel 10, bei Überwachungen nach Artikel 18 und bei Erhebungen nach Artikel 19 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^22] (PGesV);
+- a. den kantonalen Ereignisdiensten bei B-Ereignissen nach Artikel 3 Buchstabe e der Verordnung vom 29. April 2015[^21] über mikrobiologische Laboratorien;
+- b. den seuchenpolizeilichen Organen bei Bekämpfungsmassnahmen nach Artikel 63 der Tierseuchenverordnung vom 27. Juni 1995[^22];
+- c. den eidgenössischen oder kantonalen Pflanzenschutzdiensten bei Vorsorgemassnahmen nach Artikel 10, bei Überwachungen nach Artikel 18 und bei Erhebungen nach Artikel 19 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^23] (PGesV);
 - d. den nach Artikel 76 PGesV zugelassenen Betrieben bei Untersuchungen nach Artikel 84 PGesV.
 
 ###### Art. 6 Gruppierung der Organismen
@@ -152,7 +152,7 @@ Zur Bewertung des ermittelten Risikos ist die geplante Tätigkeit nach den Krite
 
 <sup>3</sup> Das Risiko ist neu zu ermitteln und zu bewerten, wenn die Tätigkeit ändert oder wesentliche neue Erkenntnisse vorliegen.
 
-<sup>4</sup> Handelt es sich um eine Tätigkeit, bei der Arbeitnehmerinnen und Arbeitnehmer Mikroorganismen ausgesetzt sein können, so kann die Risikoermittlung und ‑bewertung nach dieser Verordnung mit der Risikobewertung nach den Artikeln 5–7 der Verordnung vom 25. August 1999[^23] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen kombiniert werden.
+<sup>4</sup> Handelt es sich um eine Tätigkeit, bei der Arbeitnehmerinnen und Arbeitnehmer Mikroorganismen ausgesetzt sein können, so kann die Risikoermittlung und ‑bewertung nach dieser Verordnung mit der Risikobewertung nach den Artikeln 5–7 der Verordnung vom 25. August 1999[^24] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen kombiniert werden.
 
 ## 2. Abschnitt: Anforderungen an den Umgang mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen gebietsfremden Organismen
 
@@ -168,7 +168,7 @@ Zur Bewertung des ermittelten Risikos ist die geplante Tätigkeit nach den Krite
 
 <sup>2</sup> Jede fachliche und administrative Änderung der gemeldeten Tätigkeit sowie deren Beendigung sind zu melden.
 
-<sup>3</sup> Ist eine Bewilligung nach Artikel 49 Absatz 2 der Tierseuchenverordnung vom 27. Juni 1995[^24] (TSV) erforderlich, so muss diese vor Beginn der Tätigkeit vorliegen.
+<sup>3</sup> Ist eine Bewilligung nach Artikel 49 Absatz 2 der Tierseuchenverordnung vom 27. Juni 1995[^25] (TSV) erforderlich, so muss diese vor Beginn der Tätigkeit vorliegen.
 
 ###### Art. 10 Bewilligung von Tätigkeiten der Klassen 3 und 4
 
@@ -184,7 +184,7 @@ Zur Bewertung des ermittelten Risikos ist die geplante Tätigkeit nach den Krite
 
 <sup>2</sup> Meldungen und Bewilligungsgesuche müssen die Angaben nach Anhang 3 enthalten. In den Angaben können nach Art, Umfang und Zweck zusammengehörige Arbeitsschritte und Methoden zusammengefasst werden.
 
-<sup>3</sup> Die Angaben sind direkt in die elektronische Datenbank ECOGEN (Art. 27*a*) einzugeben.[^25]
+<sup>3</sup> Die Angaben sind direkt in die elektronische Datenbank ECOGEN (Art. 27*a*) einzugeben.[^26]
 
 ###### Art. 12 Sicherheitsmassnahmen
 
@@ -195,7 +195,7 @@ Wer mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen ge
 - a. bei Tätigkeiten der Klassen 1 und 2 sicherstellen, dass ein Entweichen dieser Organismen so begrenzt wird, dass der Mensch, die Tiere und die Umwelt sowie die biologische Vielfalt und deren nachhaltige Nutzung nicht gefährdet werden können;
 - b. bei Tätigkeiten der Klassen 3 und 4 sicherstellen, dass diese Organismen nicht entweichen können.
 
-<sup>2</sup> Die in Anhang 4 aufgeführten allgemeinen Sicherheitsmassnahmen sowie die nach Art und Klasse der Tätigkeit erforderlichen besonderen Sicherheitsmassnahmen sind zu ergreifen, und ein betriebliches Sicherheitskonzept ist zu erstellen. Dieses hat auch die allfällige Eignung von Organismen zur missbräuchlichen Verwendung angemessen zu berücksichtigen. Die getroffenen Sicherheitsmassnahmen müssen dem im Einzelfall ermittelten Risiko Rechnung tragen und dem Stand der Sicherheitstechnik entsprechen.[^26]
+<sup>2</sup> Die in Anhang 4 aufgeführten allgemeinen Sicherheitsmassnahmen sowie die nach Art und Klasse der Tätigkeit erforderlichen besonderen Sicherheitsmassnahmen sind zu ergreifen, und ein betriebliches Sicherheitskonzept ist zu erstellen. Dieses hat auch die allfällige Eignung von Organismen zur missbräuchlichen Verwendung angemessen zu berücksichtigen. Die getroffenen Sicherheitsmassnahmen müssen dem im Einzelfall ermittelten Risiko Rechnung tragen und dem Stand der Sicherheitstechnik entsprechen.[^27]
 
 <sup>3</sup>
 
@@ -255,7 +255,7 @@ Die vom Kanton bezeichnete Fachstelle ist unverzüglich zu informieren, sofern b
 
 - a. Organismen in die Umwelt gelangt sind, deren Entweichen nach Artikel 12 Absatz 1 hätte verhindert werden müssen;
 - b. die konkrete Gefahr bestand, dass bei Tätigkeiten der Klassen 3 und 4 Organismen in die Umwelt gelangen konnten; oder
-- c.[^27] der konkrete Verdacht einer missbräuchlichen Verwendung besteht.
+- c.[^28] der konkrete Verdacht einer missbräuchlichen Verwendung besteht.
 
 <sup>2</sup> Die Kantone informieren das zuständige Bundesamt über die mitgeteilten Vorkommnisse.
 
@@ -271,12 +271,12 @@ Die vom Kanton bezeichnete Fachstelle ist unverzüglich zu informieren, sofern b
 
 Die Kontaktstelle hat folgende administrative Aufgaben:
 
-- a. sie nimmt die Meldungen und Bewilligungsgesuche nach den Artikeln 8–12 sowie die Meldungen nach der Verordnung vom 25. August 1999[^28] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen entgegen;
+- a. sie nimmt die Meldungen und Bewilligungsgesuche nach den Artikeln 8–12 sowie die Meldungen nach der Verordnung vom 25. August 1999[^29] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen entgegen;
 - b. sie prüft die Meldungen und Bewilligungsgesuche, fordert allfällige fehlende Angaben innert 20 Tagen nach und bestätigt die Vollständigkeit der meldenden oder gesuchstellenden Person;
 - c. sie übermittelt die vollständigen Meldungen und Bewilligungsgesuche dem zuständigen Bundesamt (Art. 18 Abs. 1) zum Entscheid und den Fachstellen (Art. 18 Abs. 2) zur Stellungnahme;
 - d. sie zeigt den Eingang der Meldungen und Bewilligungsgesuche im Bundesblatt an und macht die Meldungen und Bewilligungsgesuche, soweit sie nicht vertraulich sind, öffentlich zugänglich;
 - e. sie führt die Termin- und Geschäftskontrolle zu den eingegangenen Meldungen und Bewilligungsgesuchen;
-- f.[^29] sie führt die elektronische Datenbank ECOGEN (Art. 27*a*);
+- f.[^30] sie führt die elektronische Datenbank ECOGEN (Art. 27*a*);
 - g. sie führt ein Verzeichnis der gemeldeten und bewilligten Tätigkeiten und macht dieses sowie die Ergebnisse der Erhebungen nach Artikel 27, soweit keine vertraulichen Angaben betroffen sind, über automatisierte Informations- und Kommunikationsdienste öffentlich zugänglich;
 - h.
   sie ist Auskunfts- und Beratungsstelle zu Anfragen über:
@@ -302,12 +302,12 @@ Als Fachstellen gelten:
 - a. für alle Tätigkeiten das BAG, das BAFU, die Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich (EKAH), die vom Kanton bezeichnete Fachstelle sowie, auf dessen Antrag, das Staatssekretariat für Wirtschaft (SECO);
 - b. für Tätigkeiten der Klassen 2‒4 die Schweizerische Unfallversicherungsanstalt (SUVA);
 - c. für Tätigkeiten der Klassen 3 und 4 sowie für Gesuche nach Artikel 12 Absatz 3 Buchstabe a die EFBS;
-- d. für Tätigkeiten mit tierpathogenen Organismen das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^30];
+- d. für Tätigkeiten mit tierpathogenen Organismen das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^31];
 - e. für Tätigkeiten mit pflanzenpathogenen und einschliessungspflichtigen gebietsfremden Organismen das Bundesamt für Landwirtschaft (BLW).
 
 <sup>3</sup> Sind das BAG, das BAFU, das BLW oder das BLV Fachstellen, so entscheidet das zuständige Bundesamt mit deren Zustimmung, soweit die Vereinbarkeit mit den von diesen Stellen zu vollziehenden Gesetzen in Frage steht.
 
-<sup>4</sup> Bei Tätigkeiten mit hochansteckenden Seuchen nach Artikel 2 TSV[^31], die ausserhalb des Instituts für Virologie und Immunologie[^32] (IVI) durchgeführt werden sollen, koordiniert das zuständige Bundesamt seinen Entscheid mit demjenigen des BLV nach Artikel 49 Absatz 2 TSV.
+<sup>4</sup> Bei Tätigkeiten mit hochansteckenden Seuchen nach Artikel 2 TSV[^32], die ausserhalb des Instituts für Virologie und Immunologie[^33] (IVI) durchgeführt werden sollen, koordiniert das zuständige Bundesamt seinen Entscheid mit demjenigen des BLV nach Artikel 49 Absatz 2 TSV.
 
 ###### Art. 19 Meldeverfahren
 
@@ -315,7 +315,7 @@ Als Fachstellen gelten:
 
 <sup>2</sup> Das zuständige Bundesamt kann die Tätigkeit ganz oder teilweise verbieten, wenn Grund zur Annahme besteht, dass die Anforderungen nach den Artikeln 4–7 nicht erfüllt sind. Es übermittelt seinen Entscheid innerhalb von 90 Tagen nach Bestätigung der Vollständigkeit an die meldende Person, die Fachstellen sowie die Kontaktstelle Biotechnologie des Bundes.
 
-<sup>3</sup> Erlässt das zuständige Bundesamt innert Frist keinen Entscheid, so gelten meldepflichtige Tätigkeiten der Klasse 1 und Änderungen von bereits gemeldeten Tätigkeiten der Klasse 2 unter Vorbehalt wesentlicher neuer Erkenntnisse als mit dieser Verordnung vereinbar.[^33]
+<sup>3</sup> Erlässt das zuständige Bundesamt innert Frist keinen Entscheid, so gelten meldepflichtige Tätigkeiten der Klasse 1 und Änderungen von bereits gemeldeten Tätigkeiten der Klasse 2 unter Vorbehalt wesentlicher neuer Erkenntnisse als mit dieser Verordnung vereinbar.[^34]
 
 ###### Art. 20 Bewilligungsverfahren
 
@@ -379,7 +379,7 @@ Die Zuständigkeit für die Überwachung des Transports von gentechnisch veränd
 
 ## 4. Abschnitt: Beschaffung, Verarbeitung und Vertraulichkeit von Daten
 
-###### Art. 26[^34] Listen der zugeordneten Organismen
+###### Art. 26[^35] Listen der zugeordneten Organismen
 
 <sup>1</sup> Das BAFU führt mit Zustimmung des BAG, des SECO, des BLV, des BLW und der SUVA sowie nach Anhörung der EFBS eine öffentlich zugängliche, nicht abschliessende Liste, in der Organismen nach den Kriterien von Anhang 2.1 einer der vier Gruppen zugeordnet sind.
 
@@ -391,7 +391,7 @@ Die Zuständigkeit für die Überwachung des Transports von gentechnisch veränd
 
 Das BAFU und das BAG können über alle Tätigkeiten mit gentechnisch veränderten, pathogenen und gebietsfremden Organismen in geschlossenen Systemen Erhebungen durchführen, insbesondere über Art, Anzahl und Zeitplan dieser Tätigkeiten.
 
-###### Art. 27a[^35] Elektronische Datenbank ECOGEN
+###### Art. 27a[^36] Elektronische Datenbank ECOGEN
 
 <sup>1</sup>
 
@@ -443,7 +443,7 @@ Folgende Angaben sind in jedem Fall öffentlich:
 
 <sup>1</sup> Wer eine Dienstleistung der Kontaktstelle Biotechnologie des Bundes, des BAFU oder des BAG bzw. eine Verfügung dieser Bundesämter nach dieser Verordnung veranlasst, muss eine Gebühr bezahlen.
 
-<sup>2</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^36].
+<sup>2</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^37].
 
 ###### Art. 30 Gebührenbemessung
 
@@ -465,7 +465,7 @@ Folgende Angaben sind in jedem Fall öffentlich:
 
 Als Auslagen gelten die Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, insbesondere:
 
-- a. Entschädigungen der Mitglieder ausserparlamentarischer Kommissionen nach der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^37];
+- a. Entschädigungen der Mitglieder ausserparlamentarischer Kommissionen nach der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^38];
 - b. Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen, besondere Prüfungen oder die Beschaffung von Unterlagen verursacht werden;
 - c. Kosten für Arbeiten, welche die Kontaktstelle Biotechnologie des Bundes, das BAFU oder das BAG von Dritten erstellen lässt.
 
@@ -483,8 +483,8 @@ Als Auslagen gelten die Kosten, die für die einzelne Dienstleistung zusätzlich
 
 Die folgenden Verordnungen werden aufgehoben:
 
-- 1. Einschliessungsverordnung vom 25. August 1999[^38];
-- 2. Verordnung vom 15. Oktober 2001[^39] über die Gebühren für Dienstleistungen nach der Einschliessungsverordnung.
+- 1. Einschliessungsverordnung vom 25. August 1999[^39];
+- 2. Verordnung vom 15. Oktober 2001[^40] über die Gebühren für Dienstleistungen nach der Einschliessungsverordnung.
 
 ###### Art. 34 Änderung bisherigen Rechts
 
@@ -500,9 +500,9 @@ Die Änderung bisherigen Rechts wird in Anhang 5 geregelt.
 
 <sup>4</sup> Tätigkeiten mit einschliessungspflichtigen gebietsfremden Organismen dürfen noch während eines Jahres seit Inkrafttreten dieser Verordnung ohne Meldung oder Bewilligungsgesuch durchgeführt werden.
 
-###### Art. 35a[^40] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+###### Art. 35a[^41] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
 
-Für besonders gefährliche Unkräuter nach Anhang 6 der Pflanzenschutzverordnung vom 27. Oktober 2010[^41] gilt die Einschliessungspflicht nach Artikel 5 Absatz 1 Buchstabe c noch bis zum 31. Dezember 2023.
+Für besonders gefährliche Unkräuter nach Anhang 6 der Pflanzenschutzverordnung vom 27. Oktober 2010[^42] gilt die Einschliessungspflicht nach Artikel 5 Absatz 1 Buchstabe c noch bis zum 31. Dezember 2023.
 
 ###### Art. 36 Inkrafttreten
 
@@ -669,7 +669,7 @@ Zur Ermittlung des Risikos, welches von geplanten Tätigkeiten mit Organismen im
 
 <sup>4</sup> Wird mit Organismen der Gruppe 4 gearbeitet, so ist die Tätigkeit grundsätzlich der Klasse 4 zuzuordnen. Wird eine primäre Diagnostik von Organismen der Gruppe 4 aus nicht inaktiviertem klinischen Material durch direkte oder indirekte Methoden ohne Vermehrung durchgeführt, so kann diese Tätigkeit der Klasse 3 zugeordnet werden. Werden weitere Untersuchungen mit demselben Ursprungsmaterial, das Organismen der Gruppe 4 enthält, durchgeführt, so ist diese Tätigkeit in jedem Fall der Klasse 4 zuzuordnen.
 
-<sup>5</sup> Primäre Diagnostik von tierpathogenen Organismen der Gruppe 3 oder 4 kann in den Ausnahmefällen nach Artikel 49 Absatz 2 TSV[^42] der Klasse 2 zugeordnet werden, wenn davon ausgegangen werden kann, dass mit grosser Wahrscheinlichkeit keine pathogenen Organismen in den Proben vorhanden sind.
+<sup>5</sup> Primäre Diagnostik von tierpathogenen Organismen der Gruppe 3 oder 4 kann in den Ausnahmefällen nach Artikel 49 Absatz 2 TSV[^43] der Klasse 2 zugeordnet werden, wenn davon ausgegangen werden kann, dass mit grosser Wahrscheinlichkeit keine pathogenen Organismen in den Proben vorhanden sind.
 
 Anhang 3
 
@@ -686,7 +686,7 @@ Die globale Meldung nach Artikel 8 umfasst folgende Angaben:
 - a. Namen und Postadressen des Betriebs, der für die Tätigkeiten verantwortlichen Personen und der mit der Überwachung der biologischen Sicherheit beauftragten Personen;
 - b. Standort und Art der Anlagen, in denen die Tätigkeiten durchgeführt werden;
 - c. Bestätigung, dass in diesen Anlagen Tätigkeiten der Klasse 1 mit gentechnisch veränderten Organismen durchgeführt werden;
-- d. Bestätigung der Durchführung einer Interessenabwägung nach Artikel 8 GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 2008[^43] fallen.
+- d. Bestätigung der Durchführung einer Interessenabwägung nach Artikel 8 GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 2008[^44] fallen.
 
 Anhang 3.2
 
@@ -705,7 +705,7 @@ Anhang 3.2
 - c. Dauer der Tätigkeiten;
 - d. Standort und Art der Anlage;
 - e. Bestätigung der Sicherstellung der Haftpflicht für Tätigkeiten mit gentechnisch veränderten und pathogenen Organismen der Klassen 3 und 4 (Art. 13);
-- f. Bestätigung der Durchführung einer Interessenabwägung nach Artikel 8 GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 2008[^44] fallen.
+- f. Bestätigung der Durchführung einer Interessenabwägung nach Artikel 8 GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 2008[^45] fallen.
 
 ## 3 Fachliche Angaben
 
@@ -731,7 +731,7 @@ Folgende Sicherheitsmassnahmen gelten für alle Arten und Klassen von Tätigkeit
 - b. Einhaltung des betrieblichen Sicherheitskonzeptes und der dazugehörigen Betriebsanweisungen und Verhaltensregeln;
 - c. Einsatz von mindestens einer Person für die Überwachung der biologischen Sicherheit und zur Prävention vor missbräuchlicher Verwendung von Organismen; die Person muss sowohl in fachlicher Hinsicht als auch in Sicherheitsfragen über ausreichende Kenntnisse und Fähigkeiten zur Erfüllung ihrer Aufgabe verfügen; zu ihrer Aufgabe gehört insbesondere die Erstellung, Aufdatierung und Umsetzung des Sicherheitskonzepts, die Information, Beratung und Schulung der Mitarbeiterinnen und Mitarbeiter, die Überprüfung der Einhaltung der Biosicherheitsregeln sowie die Kommunikation mit den Behörden bezüglich Meldungen, Bewilligungsgesuchen, Sicherheitsmassnahmen und Sicherheitskonzept;
 - d. Einsatz von genügend und in Sicherheitsfragen ausreichend ausgebildetem Personal;
-- e. Einhaltung der Grundsätze der guten mikrobiologischen Praxis nach Anhang 3 Ziffer 1 Absatz 1 der Verordnung vom 25. August 1999[^45] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen, einschliesslich der Bereitstellung von Wasch- und Dekontaminationseinrichtungen für das Personal;
+- e. Einhaltung der Grundsätze der guten mikrobiologischen Praxis nach Anhang 3 Ziffer 1 Absatz 1 der Verordnung vom 25. August 1999[^46] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen, einschliesslich der Bereitstellung von Wasch- und Dekontaminationseinrichtungen für das Personal;
 - f. angemessene Kontrolle und Wartung der Überwachungsmassnahmen und der Ausrüstung;
 - g. bei Bedarf Testen des Vorkommens verwendeter und lebensfähiger Organismen ausserhalb der primären physikalischen Schranken;
 - h. Benützung geeigneter Aufbewahrungsmöglichkeiten für Geräte und Materialien, die kontaminiert sein könnten;
@@ -825,7 +825,7 @@ Anhang 5
 
 # Änderung bisherigen Rechts
 
-…[^46]
+…[^47]
 
 [^1]: SR 814.01
 [^2]: SR 814.91
@@ -844,32 +844,33 @@ Anhang 5
 [^15]: SR 916.161
 [^16]: SR 813.12
 [^17]: Fassung gemäss Anhang 8 Ziff. 4 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^18]: SR 916.20
-[^19]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
-[^20]: SR 818.101.32
-[^21]: SR 916.401
-[^22]: SR 916.20
-[^23]: SR 832.321
-[^24]: SR 916.401
-[^25]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^18]: Fassung gemäss Anhang Ziff. 1 der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^19]: SR 916.20
+[^20]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^21]: SR 818.101.32
+[^22]: SR 916.401
+[^23]: SR 916.20
+[^24]: SR 832.321
+[^25]: SR 916.401
 [^26]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
-[^27]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
-[^28]: SR 832.321
-[^29]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
-[^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^31]: SR 916.401
-[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst.
-[^33]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^27]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^28]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^29]: SR 832.321
+[^30]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^32]: SR 916.401
+[^33]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst.
 [^34]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
-[^35]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
-[^36]: SR 172.041.1
-[^37]: SR 172.010.1
-[^38]: [AS 1999 2783; 2003 4793 Ziff. I 3; 2006 4705 Ziff. II 82; 2007 4477 Ziff. IV 35; 2008 4377 Anhang 5 Ziff. 6]
-[^39]: [AS 2001 2878]
-[^40]: Eingefügt durch Anhang 8 Ziff. 4 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^41]: AS 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
-[^42]: SR 916.401
-[^43]: SR 455.1
+[^35]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^36]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^37]: SR 172.041.1
+[^38]: SR 172.010.1
+[^39]: [AS 1999 2783; 2003 4793 Ziff. I 3; 2006 4705 Ziff. II 82; 2007 4477 Ziff. IV 35; 2008 4377 Anhang 5 Ziff. 6]
+[^40]: [AS 2001 2878]
+[^41]: Eingefügt durch Anhang 8 Ziff. 4 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+[^42]: AS 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
+[^43]: SR 916.401
 [^44]: SR 455.1
-[^45]: SR 832.321
-[^46]: Die Änderungen können unter AS 2012 2777 konsultiert werden.
+[^45]: SR 455.1
+[^46]: SR 832.321
+[^47]: Die Änderungen können unter AS 2012 2777 konsultiert werden.
