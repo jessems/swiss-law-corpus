@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Verordnung vom 10. September 2008 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)"
 short: "FrSV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-614-20230101-de-xml-4.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2008-614-20240901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Umgang mit Organismen in der Umwelt
 
 (Freisetzungsverordnung, FrSV)
 
-vom 10. September 2008 (Stand am 1. Januar 2023)
+vom 10. September 2008 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -202,7 +202,7 @@ Wer gentechnisch veränderte Organismen oder Erzeugnisse, die aus solchen herges
 
 ###### Art. 10 Kennzeichnung der gentechnisch veränderten Organismen
 
-- [tab] <sup>1</sup> Wer gentechnisch veränderte Organismen in Verkehr bringt, muss diese für die Abnehmerin oder den Abnehmer gut wahrnehmbar mit dem Hinweis «gentechnisch verändert» oder «genetisch verändert» kennzeichnen.
+<sup>1</sup> Wer gentechnisch veränderte Organismen in Verkehr bringt, muss diese für die Abnehmerin oder den Abnehmer gut wahrnehmbar mit dem Hinweis «gentechnisch verändert» oder «genetisch verändert» kennzeichnen.
 
 <sup>2</sup>
 
@@ -322,14 +322,16 @@ Der Umgang mit gebietsfremden Organismen in der Umwelt muss so erfolgen, dass da
 - b. die Organismen sich in der Umwelt nicht unkontrolliert verbreiten und vermehren können;
 - c. die Populationen geschützter Organismen, insbesondere solcher, die in den Roten Listen aufgeführt sind, oder für das betroffene Ökosystem wichtiger Organismen, insbesondere solcher, die für das Wachstum und die Vermehrung von Pflanzen wichtig sind, nicht beeinträchtigt werden;
 - d. keine Art von Nichtzielorganismen in ihrem Bestand gefährdet werden kann;
-- a. der Stoffhaushalt der Umwelt nicht schwerwiegend oder dauerhaft beeinträchtigt wird;
-- b. wichtige Funktionen des betroffenen Ökosystems, insbesondere die Fruchtbarkeit des Bodens, nicht schwerwiegend oder dauerhaft beeinträchtigt werden.
+- e. der Stoffhaushalt der Umwelt nicht schwerwiegend oder dauerhaft beeinträchtigt wird;
+- f. wichtige Funktionen des betroffenen Ökosystems, insbesondere die Fruchtbarkeit des Bodens, nicht schwerwiegend oder dauerhaft beeinträchtigt werden.
 
-<sup>2</sup> Mit invasiven gebietsfremden Organismen nach Anhang 2 darf in der Umwelt nicht direkt umgegangen werden; ausgenommen sind Massnahmen, die deren Bekämpfung dienen. Das BAFU kann im Einzelfall eine Ausnahmebewilligung für den direkten Umgang in der Umwelt erteilen, wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass sie oder er alle erforderlichen Massnahmen zur Einhaltung von Absatz 1 ergriffen hat.[^28]
+<sup>2</sup> Mit invasiven gebietsfremden Organismen nach Anhang 2.1 darf in der Umwelt nicht direkt umgegangen werden; ausgenommen sind Massnahmen, die deren Bekämpfung dienen. Das BAFU kann im Einzelfall eine Ausnahmebewilligung für den direkten Umgang in der Umwelt erteilen, wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass sie oder er alle erforderlichen Massnahmen zur Einhaltung von Absatz 1 ergriffen hat.[^28]
 
-<sup>3</sup> Abgetragener Boden, der mit invasiven gebietsfremden Organismen nach Anhang 2 belastet ist, muss am Entnahmeort verwertet oder so entsorgt werden, dass eine Weiterverbreitung dieser Organismen ausgeschlossen ist.[^29]
+<sup>2bis</sup> Invasive gebietsfremde Organismen nach Anhang 2.2 dürfen nicht für den direkten Umgang in der Umwelt in Verkehr gebracht werden.[^29]
 
-<sup>4</sup> Vorbehalten bleiben die Regelungen der Wald-, Fischerei- und Jagdgesetzgebung.[^30]
+<sup>3</sup> Abgetragener Boden, der mit invasiven gebietsfremden Organismen nach Anhang 2.1 belastet ist, muss am Entnahmeort verwertet oder so entsorgt werden, dass eine Weiterverbreitung dieser Organismen ausgeschlossen ist.[^30]
+
+<sup>4</sup> Vorbehalten bleiben die Regelungen der Wald-, Fischerei- und Jagdgesetzgebung.[^31]
 
 ###### Art. 16 Schutz besonders empfindlicher oder schützenswerter Lebensräume vor gebietsfremden Organismen
 
@@ -341,7 +343,7 @@ Der Umgang mit gebietsfremden Organismen in der Umwelt muss so erfolgen, dass da
 
 ## 1. Abschnitt: Freisetzungsversuche
 
-###### Art. 17[^31] Bewilligungspflicht
+###### Art. 17[^32] Bewilligungspflicht
 
 Eine Bewilligung des BAFU benötigt, wer folgende Organismen im Versuch freisetzen will:
 
@@ -375,7 +377,7 @@ Das Gesuch muss insbesondere folgende Unterlagen enthalten:
   - 1. Angaben zum Ziel und zum Kontext des Versuchs,
   - 2. Begründung, warum die angestrebten Erkenntnisse nicht durch Versuche im geschlossenen System gewonnen werden können,
   - 3. Darstellung der zu erwartenden neuen wissenschaftlichen Ergebnisse über die Auswirkungen auf Menschen, Tiere, Umwelt, biologische Vielfalt und deren nachhaltige Nutzung sowie über die Wirksamkeit von Sicherheitsmassnahmen, die dank dem Versuch gewonnen werden können;
-- b. ein technisches Dossier mit den Angaben nach Anhang IIIA oder IIIB der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^32] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, jedoch ohne Ausführungen zu den Überwachungsplänen;
+- b. ein technisches Dossier mit den Angaben nach Anhang IIIA oder IIIB der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^33] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, jedoch ohne Ausführungen zu den Überwachungsplänen;
 - c.
   die Ergebnisse früherer Versuche, insbesondere:
   - 1. Ergebnisse von Vorversuchen im geschlossenen System, die der Abklärung der biologischen Sicherheit dienten,
@@ -410,13 +412,15 @@ Das Gesuch muss insbesondere folgende Unterlagen enthalten:
 
 - a. Angaben zum Ziel und zum Kontext des Versuchs;
 - b. ein technisches Dossier mit den Angaben nach Anhang 3.1;
-- c. die Ergebnisse früherer Versuche, insbesondere:
-- 1. Ergebnisse von Vorversuchen im geschlossenen System, die der Abklärung der biologischen Sicherheit dienten,
+- c.
+  die Ergebnisse früherer Versuche, insbesondere:
+  - 1. Ergebnisse von Vorversuchen im geschlossenen System, die der Abklärung der biologischen Sicherheit dienten,
   - 2. Daten, Ergebnisse und Beurteilungen von Freisetzungsversuchen, die mit den gleichen Organismen unter vergleichbaren klimatischen Bedingungen und bei vergleichbarer Fauna und Flora durchgeführt wurden;
 - d. die Risikoermittlung und -bewertung nach Anhang 4;
-- e. einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 12 und 13 ausreichen, und der mindestens folgende Angaben umfasst:
-- 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
-- 2. Dauer und Häufigkeit der Überwachung;
+- e.
+  einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 12 und 13 ausreichen, und der mindestens folgende Angaben umfasst:
+  - 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
+  - 2. Dauer und Häufigkeit der Überwachung;
 - f. Angaben darüber, ob die Öffentlichkeit über den geplanten Freisetzungsversuch informiert wird;
 - g. den Nachweis, dass die Sicherstellungspflichten erfüllt sind.
 
@@ -441,13 +445,15 @@ Das Gesuch muss insbesondere folgende Unterlagen enthalten:
 
 - a. Angaben zum Ziel und zum Kontext des Versuchs;
 - b. ein technisches Dossier mit den Angaben nach Anhang 3.3;
-- c. die Ergebnisse früherer Versuche, insbesondere:
-- 1. Ergebnisse von Vorversuchen im geschlossenen System, die der Abklärung der biologischen Sicherheit dienten,
+- c.
+  die Ergebnisse früherer Versuche, insbesondere:
+  - 1. Ergebnisse von Vorversuchen im geschlossenen System, die der Abklärung der biologischen Sicherheit dienten,
   - 2. Daten, Ergebnisse und Beurteilungen von Freisetzungsversuchen, die mit den gleichen Organismen unter vergleichbaren klimatischen Bedingungen und bei vergleichbarer Fauna und Flora durchgeführt wurden;
 - d. die Risikoermittlung und -bewertung nach Anhang 4;
-- e. einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 15 und 16 ausreichen, und der mindestens folgende Angaben umfasst:
-- 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
-- 2. Dauer und Häufigkeit der Überwachung;
+- e.
+  einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 15 und 16 ausreichen, und der mindestens folgende Angaben umfasst:
+  - 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
+  - 2. Dauer und Häufigkeit der Überwachung;
 - f. Angaben darüber, ob die Öffentlichkeit über den geplanten Freisetzungsversuch informiert wird.
 
 <sup>3</sup> In der Dokumentation der Ergebnisse früherer Versuche nach Absatz 2 Buchstabe c Ziffer 2 kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
@@ -469,7 +475,8 @@ Ein vereinfachtes Bewilligungsverfahren kann für Freisetzungsversuche mit gente
 
 - a. bereits ein Freisetzungsversuch mit vergleichbaren möglichen Gefährdungen und Beeinträchtigungen in der Schweiz bewilligt wurde, insbesondere wenn die gleichen Organismen betroffen sind;
 - b. diese aus einer Kreuzung zweier bereits für das Inverkehrbringen zur direkten Verwendung in der Umwelt bewilligter Organismen hervorgegangen sind und gezeigt werden kann, dass die Summe der Eigenschaften der Kreuzung sich nicht von der Summe der Eigenschaften der bewilligten Organismen unterscheidet.
-- [tab] <sup>2</sup> Für ein vereinfachtes Bewilligungsverfahren müssen mindestens die Unterlagen nach Artikel 19 Absatz 2 Buchstaben a, d, e und h beziehungsweise nach Artikel 20 Absatz 2 Buchstaben a, d, e und g oder Artikel 21 Absatz 2 Buchstaben a, d und e eingereicht werden.
+
+<sup>2</sup> Für ein vereinfachtes Bewilligungsverfahren müssen mindestens die Unterlagen nach Artikel 19 Absatz 2 Buchstaben a, d, e und h beziehungsweise nach Artikel 20 Absatz 2 Buchstaben a, d, e und g oder Artikel 21 Absatz 2 Buchstaben a, d und e eingereicht werden.
 
 ###### Art. 23 Änderungen und neue Erkenntnisse
 
@@ -500,7 +507,7 @@ Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss dem BAFU spätestens
 
 ## 2. Abschnitt: Inverkehrbringen
 
-###### Art. 25[^33] Bewilligungspflicht
+###### Art. 25[^34] Bewilligungspflicht
 
 Eine Bewilligung benötigt, wer folgende Organismen für den Umgang in der Umwelt erstmals oder für eine neue Verwendung in Verkehr bringen will:
 
@@ -514,25 +521,25 @@ Die Bewilligung nach Artikel 25 wird, je nach Produkt, von einer der folgenden B
 
 | Produkt | Bewilligungsbehörde | massgebliches Bewilligungsverfahren |
 |---|---|---|
-| a.Arzneimittel | Schweizerisches <br>Heilmittelinstitut | Arzneimittelverordnung vom <br>21. September 2018[^34] |
-| b.Lebensmittel, Zusatzstoffe <br>und Verarbeitungshilfsstoffe | Bundesamt für <br>Lebensmittelsicherheit und Veterinär-<br>wesen (BLV)[^35] | Lebensmittel- und Gebrauchsgegenständeverordnung vom <br>23. November 2005[^36] |
+| a.Arzneimittel | Schweizerisches <br>Heilmittelinstitut | Arzneimittelverordnung vom <br>21. September 2018[^35] |
+| b.Lebensmittel, Zusatzstoffe <br>und Verarbeitungshilfsstoffe | Bundesamt für <br>Lebensmittelsicherheit und Veterinär-<br>wesen (BLV)[^36] | Lebensmittel- und Gebrauchsgegenständeverordnung vom <br>23. November 2005[^37] |
 | c.pflanzliches <br>Vermehrungsmaterial für <br>ausschliesslich <br>forstwirtschaftliche <br>Verwendungen | BAFU | Freisetzungsverordnung vom <br>10. September 2008 |
-| d.[^37]pflanzliches Vermehrungsmaterial für alle übrigen Verwendungen | BLW | Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^38] |
-| e.[^39]Pflanzenschutzmittel | BLV | Pflanzenschutzmittelverordnung vom 12. Mai 2010[^40] |
-| f.Dünger | BLW | Dünger-Verordnung vom <br>10. Januar 2001[^41] |
-| g.Futtermittel | BLW | Futtermittel-Verordnung vom <br>26. Mai 1999[^42] |
-| h.[^43]… |  |  |
-| i.[^44]… |  |  |
-| j. Biozidprodukte | BAG | Biozidprodukteverordnung vom 18. Mai 2005[^45] |
+| d.[^38]pflanzliches Vermehrungsmaterial für alle übrigen Verwendungen | BLW | Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^39] |
+| e.[^40]Pflanzenschutzmittel | BLV | Pflanzenschutzmittelverordnung vom 12. Mai 2010[^41] |
+| f.Dünger | BLW | Dünger-Verordnung vom <br>10. Januar 2001[^42] |
+| g.Futtermittel | BLW | Futtermittel-Verordnung vom <br>26. Mai 1999[^43] |
+| h.[^44]… |  |  |
+| i.[^45]… |  |  |
+| j. Biozidprodukte | BAG | Biozidprodukteverordnung vom 18. Mai 2005[^46] |
 | k.alle übrigen Produkte | BAFU | Freisetzungsverordnung vom 10. September 2008 |
 
 ###### Art. 27 Ausnahmen von der Bewilligungspflicht
 
 Keine Bewilligung ist erforderlich für das Inverkehrbringen von:
 
-- a. pflanzlichem Vermehrungsmaterial nach Artikel 14*a* der Saatgut-Verordnung vom 7. Dezember 1998[^46];
-- b. Futtermitteln nach Artikel 21*b* der Futtermittel-Verordnung vom 26. Mai 1999[^47];
-- c. Lebensmitteln, sofern die Voraussetzungen nach Artikel 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^48] erfüllt sind.
+- a. pflanzlichem Vermehrungsmaterial nach Artikel 14*a* der Saatgut-Verordnung vom 7. Dezember 1998[^47];
+- b. Futtermitteln nach Artikel 21*b* der Futtermittel-Verordnung vom 26. Mai 1999[^48];
+- c. Lebensmitteln, sofern die Voraussetzungen nach Artikel 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^49] erfüllt sind.
 
 ###### Art. 28 Bewilligungsgesuch für das Inverkehrbringen gentechnisch <br>veränderter Organismen
 
@@ -542,7 +549,7 @@ Keine Bewilligung ist erforderlich für das Inverkehrbringen von:
 
 Das Gesuch muss insbesondere folgende Angaben enthalten:
 
-- a. ein technisches Dossier mit den Angaben nach den Anhängen IIIA beziehungsweise IIIB und IV der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^49] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates;
+- a. ein technisches Dossier mit den Angaben nach den Anhängen IIIA beziehungsweise IIIB und IV der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^50] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates;
 - b. die Ergebnisse früherer Untersuchungen mit den gleichen Organismen betreffend Gefährdungen oder Beeinträchtigungen des Menschen oder der Umwelt, insbesondere solche Untersuchungen in geschlossenen Systemen und allenfalls im Freiland;
 - c. soweit verfügbar, allfällige Bewilligungen und Beurteilungen schweizerischer und ausländischer Behörden zu Freisetzungsversuchen und zum Inverkehrbringen bezüglich der gleichen Organismen;
 - d. eine Risikoermittlung und -bewertung nach Anhang 4;
@@ -553,7 +560,7 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 - f. eine Interessenabwägung nach Artikel 8 GTG, die zeigt, dass durch die gentechnische Veränderung des Erbmaterials bei Tieren und Pflanzen die Würde der Kreatur nicht missachtet worden ist;
 - g. einen Vorschlag für die Kennzeichnung (Art. 10), die Information der Abnehmerinnen und Abnehmer (Art. 5) sowie für die allfällige Verpackung der Organismen;
 - h. den Nachweis, dass die Sicherstellungspflichten erfüllt sind;
-- i.[^50] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015[^51].
+- i.[^51] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015[^52].
 
 <sup>3</sup> <sup></sup>In der Dokumentation der Ergebnisse früherer Untersuchungen nach Absatz 2 Buchstabe b kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
 
@@ -569,12 +576,13 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 - b. die Ergebnisse früherer Untersuchungen mit den gleichen Organismen betreffend Gefährdungen oder Beeinträchtigungen des Menschen oder der Umwelt, insbesondere solche Untersuchungen in geschlossenen Systemen und allenfalls im Freiland;
 - c. soweit verfügbar, allfällige Bewilligungen und Beurteilungen schweizerischer und ausländischer Behörden zu Freisetzungsversuchen und zum Inverkehrbringen bezüglich der gleichen Organismen;
 - d. eine Risikoermittlung und -bewertung nach Anhang 4;
-- e. einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 12 und 13 ausreichen, und der mindestens folgende Angaben umfasst:
-- 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
-- 2. Dauer und Häufigkeit der Überwachung;
+- e.
+  einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 12 und 13 ausreichen, und der mindestens folgende Angaben umfasst:
+  - 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
+  - 2. Dauer und Häufigkeit der Überwachung;
 - f. einen Vorschlag für die Information der Abnehmerinnen und Abnehmer (Art. 5) sowie für die allfällige Verpackung der Organismen;
 - g. den Nachweis, dass die Sicherstellungspflichten erfüllt sind;
-- h.[^52] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^53]</sup>.
+- h.[^53] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^54]</sup>.
 
 <sup>3</sup> In der Dokumentation der Ergebnisse früherer Untersuchungen nach Absatz 2 Buchstabe b kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
 
@@ -590,11 +598,12 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 - b. die Ergebnisse früherer Untersuchungen mit den gleichen Organismen betreffend Gefährdungen oder Beeinträchtigungen des Menschen oder der Umwelt, insbesondere solche Untersuchungen in geschlossenen Systemen und allenfalls im Freiland;
 - c. soweit verfügbar, allfällige Bewilligungen und Beurteilungen schweizerischer und ausländischer Behörden zu Freisetzungsversuchen und zum Inverkehrbringen bezüglich der gleichen Organismen;
 - d. eine Risikoermittlung und -bewertung nach Anhang 4;
-- e. einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 15 und 16 ausreichen, und der mindestens folgende Angaben umfasst:
-- 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
-- 2. Dauer und Häufigkeit der Überwachung;
+- e.
+  einen Überwachungsplan, mit dem die Gesuchstellerin oder der Gesuchsteller überprüfen wird, ob die Annahmen der Risikoermittlung und -bewertung nach Anhang 4 zutreffen und ob die Schutzmassnahmen zur Einhaltung der Anforderungen nach den Artikeln 15 und 16 ausreichen, und der mindestens folgende Angaben umfasst:
+  - 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
+  - 2. Dauer und Häufigkeit der Überwachung;
 - f. einen Vorschlag für die Information der Abnehmerinnen und Abnehmer (Art. 5) sowie für die allfällige Verpackung der Organismen;
-- g.[^54] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^55]</sup>.
+- g.[^55] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^56]</sup>.
 
 <sup>3</sup> In der Dokumentation der Ergebnisse früherer Untersuchungen nach Absatz 2 Buchstabe b kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
 
@@ -613,7 +622,7 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 Wer gentechnisch veränderte Organismen, die zum Inverkehrbringen zugelassen sind, direkt in die Umwelt ausbringt, muss dem BAFU spätestens zwei Wochen nach dem Ausbringen melden:
 
 - a. Namen und Adresse;
-- b. den Erkennungsmarker des gentechnisch veränderten Organismus nach dem Anhang der Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004[^56] über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser fehlt, die Identität des Organismus unter Angabe der wesentlichen Eigenschaften und Merkmale;
+- b. den Erkennungsmarker des gentechnisch veränderten Organismus nach dem Anhang der Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004[^57] über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser fehlt, die Identität des Organismus unter Angabe der wesentlichen Eigenschaften und Merkmale;
 - c. die Grundstücke, wo die Organismen ausgebracht werden;
 - d. den Zeitrahmen, insbesondere Beginn und Ende des Ausbringens der Organismen;
 - e. die Art der Verwendung und des Ausbringens der Organismen.
@@ -655,7 +664,7 @@ Es publiziert den Eingang des Gesuchs im Bundesblatt, sobald das Gesuch vollstä
 - a. am Sitz des BAFU;
 - b. in der Gemeinde, in welcher der Freisetzungsversuch stattfinden soll.
 
-<sup>3</sup> Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^57] über das Verwaltungsverfahren Parteirechte beansprucht, muss während der Auflagefrist schriftlich, mit Angaben zur Parteistellung, Einsprache erheben.
+<sup>3</sup> Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^58] über das Verwaltungsverfahren Parteirechte beansprucht, muss während der Auflagefrist schriftlich, mit Angaben zur Parteistellung, Einsprache erheben.
 
 <sup>4</sup> Während der Auflagefrist kann zudem jede weitere Person zu den Akten schriftlich Stellung nehmen.
 
@@ -788,7 +797,7 @@ Die Bewilligungsbehörde bewilligt das Inverkehrbringen unter Berücksichtigung 
   - 1. die Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen (Art. 9) sowie die Wahlfreiheit der Konsumentinnen und Konsumenten nicht beeinträchtigt werden,
   - 2. die Beurteilung des Gesuchs, insbesondere aufgrund der Interessenabwägung nach Artikel 8 GTG, ergibt, dass die Würde der Kreatur bei den verwendeten Tieren oder Pflanzen durch die gentechnische Veränderung nicht missachtet worden ist;
 - d. das Inverkehrbringen nach den vom BAG und vom BAFU sowie gegebenenfalls nach den vom BLV und vom BLW zu vollziehenden Gesetzen zulässig ist und diese Ämter deshalb dem Inverkehrbringen zustimmen;
-- e.[^58] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Meldepflicht gemäss Artikel 4 oder 8 Absatz 3 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^59]</sup> eingehalten worden ist.
+- e.[^59] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Meldepflicht gemäss Artikel 4 oder 8 Absatz 3 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^60]</sup> eingehalten worden ist.
 
 <sup>2</sup>
 
@@ -835,16 +844,16 @@ Es kann:
 
 Die nachträgliche Kontrolle (Marktüberwachung) wird durchgeführt:
 
-- a. bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 2000[^60];
-- b. bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 1992[^61];
-- c. bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 1992[^62];
-- d. bei pflanzlichem Vermehrungsmaterial für alle übrigen Verwendungen nach der Saatgut-Verordnung vom 7. Dezember 1998[^63];
-- e. bei Pflanzenschutzmitteln nach der Pflanzenschutzmittelverordnung vom 18. Mai 2005[^64];
-- f. bei Düngern nach der Dünger-Verordnung vom 10. Januar 2001[^65];
-- g. bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 1999[^66];
+- a. bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 2000[^61];
+- b. bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 1992[^62];
+- c. bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 1992[^63];
+- d. bei pflanzlichem Vermehrungsmaterial für alle übrigen Verwendungen nach der Saatgut-Verordnung vom 7. Dezember 1998[^64];
+- e. bei Pflanzenschutzmitteln nach der Pflanzenschutzmittelverordnung vom 18. Mai 2005[^65];
+- f. bei Düngern nach der Dünger-Verordnung vom 10. Januar 2001[^66];
+- g. bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 1999[^67];
 - h. bei immunologischen Arzneimitteln für den tierärztlichen Gebrauch nach dem Heilmittelgesetz vom 15. Dezember 2000;
-- i.[^67] …
-- j. bei Biozidprodukten nach der Biozidprodukteverordnung vom 18. Mai 2005[^68].
+- i.[^68] …
+- j. bei Biozidprodukten nach der Biozidprodukteverordnung vom 18. Mai 2005[^69].
 
 <sup>2</sup> Die zuständige Behörde informiert das BAFU und das BAG über die von ihr erlassenen Verfügungen, falls Bestimmungen dieser Verordnung betroffen sind.
 
@@ -863,6 +872,7 @@ Sie kontrollieren anhand von Stichproben oder auf Ersuchen des BAFU insbesondere
 - a. die Vorschriften über die Information der Abnehmerinnen und Abnehmer (Art. 5) eingehalten werden;
 - b. das Inverkehrbringen gentechnisch veränderter oder pathogener Organismen bewilligt ist;
 - c. der Umgang mit bestimmten Organismen nicht verboten ist;
+- c<sup>bis</sup>.[^70] das Inverkehrbringen bestimmter Organismen nicht verboten ist;
 - d. die mit der Bewilligung für das Inverkehrbringen verknüpften Bedingungen und Auflagen eingehalten werden;
 - e. gentechnisch veränderte Organismen richtig gekennzeichnet sind (Art. 10);
 - f. die vom BAFU nach Absatz 4 angeordneten Massnahmen befolgt werden.
@@ -874,6 +884,14 @@ Sie kontrollieren anhand von Stichproben oder auf Ersuchen des BAFU insbesondere
 <sup>5</sup> Die für die Kontrollen erforderlichen Proben, Nachweismittel und -methoden sind den zuständigen Behörden zur Verfügung zu stellen.
 
 <sup>6</sup> Ergibt die Kontrolle, dass Bestimmungen dieser Verordnung verletzt werden, so muss die verantwortliche Person die Kosten der Kontrolle tragen. Die kontrollierende Behörde stellt ihr die Rechnung direkt zu.
+
+###### Art. 48a[^71] Vollzug durch das Bundesamt für Zoll und Grenzsicherheit bei verbotenen invasiven gebietsfremden Organismen
+
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) überwacht, ob bei der Einfuhr von Organismen die Pflichten nach Artikel 15 Absätze 2 und 2<sup>bis</sup> eingehalten werden; es führt zu diesem Zweck in Absprache mit dem BAFU zeitlich befristete physische Kontrollen durch.
+
+<sup>2</sup> Stellt es eine Widerhandlung fest oder hat es einen entsprechenden Verdacht, so kann das BAZG die Waren vorläufig sicherstellen; es informiert das BAFU, welches über das weitere Vorgehen entscheidet. Ordnet das BAFU die Einziehung an, so weist das BAZG die anmeldepflichtige Person darauf hin, dass die Waren anstelle der Einziehung vor Ort entsorgt werden können.
+
+<sup>3</sup> Das BAZG übermittelt dem BAFU die für den Vollzug von Artikel 15 Absätze 2 und 2<sup>bis</sup> notwendigen Daten.
 
 ## 3. Abschnitt: Überwachung der Sorgfaltspflicht
 
@@ -904,7 +922,7 @@ Zu diesem Zweck sorgt es bei Bedarf für:
 
 <sup>3</sup> Es verwendet für das Monitoring so weit wie möglich Daten bestehender Monitoringsysteme im Umwelt- und Landwirtschaftsbereich und prüft zudem besondere Beobachtungen Dritter.
 
-<sup>4</sup> Die für den Vollzug dieser Verordnung zuständigen eidgenössischen und kantonalen Stellen teilen dem BAFU auf Anfrage die erforderlichen Daten mit; insbesondere teilt das BLW die Daten aufgrund der Verordnung vom 23. Oktober 2013[^69] über Informationssysteme im Bereich der Landwirtschaft, der Direktzahlungsverordnung vom 23. Oktober 2013[^70], der Bio-Verordnung vom 22. September 1997[^71] und der Verordnung vom 7. Dezember 1998[^72] über die Beurteilung der Nachhaltigkeit in der Landwirtschaft mit.[^73]
+<sup>4</sup> Die für den Vollzug dieser Verordnung zuständigen eidgenössischen und kantonalen Stellen teilen dem BAFU auf Anfrage die erforderlichen Daten mit; insbesondere teilt das BLW die Daten aufgrund der Verordnung vom 23. Oktober 2013[^72] über Informationssysteme im Bereich der Landwirtschaft, der Direktzahlungsverordnung vom 23. Oktober 2013[^73], der Bio-Verordnung vom 22. September 1997[^74] und der Verordnung vom 7. Dezember 1998[^75] über die Beurteilung der Nachhaltigkeit in der Landwirtschaft mit.[^76]
 
 <sup>5</sup>
 
@@ -984,9 +1002,9 @@ Wer den Behörden Gesuchsunterlagen einreicht, muss:
 
 ###### Art. 57
 
-<sup>1</sup> Für Verfügungen und Dienstleistungen des BAFU werden Gebühren nach der Gebührenverordnung BAFU vom 3. Juni 2005[^74] erhoben.
+<sup>1</sup> Für Verfügungen und Dienstleistungen des BAFU werden Gebühren nach der Gebührenverordnung BAFU vom 3. Juni 2005[^77] erhoben.
 
-<sup>2</sup> Für Stellungnahmen von Bundesämtern, die im Rahmen des Erlasses von Verfügungen und der Erbringung von Dienstleistungen durch das BAFU diesem eine Stellungnahme einreichen, wird eine Gebühr nach Artikel 8 der Allgemeinen Gebührenverordnung vom 8. September 2004[^75] erhoben.
+<sup>2</sup> Für Stellungnahmen von Bundesämtern, die im Rahmen des Erlasses von Verfügungen und der Erbringung von Dienstleistungen durch das BAFU diesem eine Stellungnahme einreichen, wird eine Gebühr nach Artikel 8 der Allgemeinen Gebührenverordnung vom 8. September 2004[^78] erhoben.
 
 ## 7. Abschnitt: Weitere Aufgaben des BAFU und des UVEK
 
@@ -996,15 +1014,15 @@ Wer den Behörden Gesuchsunterlagen einreicht, muss:
 
 <sup>2</sup> Es sorgt zusammen mit dem BAG dafür, dass periodisch Veranstaltungen zur Aus- und Weiterbildung von Personen durchgeführt werden, die Aufgaben nach dieser Verordnung erfüllen.
 
-###### Art. 59 Änderung der Listen von Anhang 2
+###### Art. 59[^79] Änderung der Listen der Anhänge 2.1 und 2.2
 
-Das UVEK passt nach Anhörung der betroffenen Bundesstellen sowie der betroffenen Kreise die Listen von Anhang 2 an, wenn es zu neuen Erkenntnissen über die Invasivität gebietsfremder Organismen gelangt.
+Das UVEK passt nach Anhörung der betroffenen Bundesstellen, der Kantone sowie der weiteren betroffenen Kreise die Listen der Anhänge 2.1 und 2.2 an, wenn es zu neuen Erkenntnissen über die Invasivität gebietsfremder Organismen gelangt.
 
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 60 Aufhebung bisherigen Rechts
 
-Die Freisetzungsverordnung vom 25. August 1999[^76] wird aufgehoben.
+Die Freisetzungsverordnung vom 25. August 1999[^80] wird aufgehoben.
 
 ###### Art. 61 Änderung bisherigen Rechts
 
@@ -1041,27 +1059,38 @@ Anhang 1
 - e. natürliche Prozesse wie Konjugation, Transduktion oder Transformation;
 - f. Veränderung des Ploidie-Niveaus, einschliesslich der Aneuploidie, und Elimination von Chromosomen.
 
-Anhang 2
+Anhang 2.1
 
 (Art. 15 Abs. 2)
 
-# Verbotene invasive gebietsfremde Organismen
+# Für den direkten Umgang in der Umwelt verbotene invasive gebietsfremde Organismen
 
 ## 1 Pflanzen
 
-| Wissenschaftlicher Name |  | Deutscher Name |  | Nom français |  | Nome italiano |
-|---|---|---|---|---|---|---|
-| *Ambrosia artemisiifolia* |  | Aufrechte Ambrosie, Beifussblättriges Traubenkraut |  | Ambroisie à feuilles d’armoise, Ambroisie élevée |  | Ambrosia con foglie di artemisia |
-| *Crassula helmsii* |  | Nadelkraut |  | Orpin de Helms |  | Erba grassa di Helms |
-| *Elodea nuttalli* |  | Nuttalls Wasserpest |  | Elodée de Nuttall |  | Peste d’acqua di Nuttall |
-| *Heracleum mantegazzianum* |  | Riesenbärenklau |  | Berce du Caucase, Berce de Mantegazzi |  | Panace di Mantegazzi |
-| *Hydrocotyle ranunculoides* |  | Grosser Wassernabel |  | Hydrocotyle fausse-renoncule |  | Soldinella reniforme |
-| *Impatiens glandulifera* |  | Drüsiges Springkraut |  | Impatiente<br>glanduleuse |  | Balsamina<br>ghiandalosa |
-| *Ludwigia spp. (L. grandiflora, L. peploides)* |  | Südamerikanische Heusenkräuter |  | Jussies sudaméricaines |  | Porracchie sudamericane |
-| *Reynoutria spp. (Fallopia spp., Polygonum polystachyum, P. cuspidatum)* |  | Asiatische Staudenknöteriche inkl. Hybride |  | Renouées asiatiques, hybrides incl. |  | Poligoni asiatici, incl. ibridi |
-| *Rhus typhina* |  | Essigbaum |  | Sumac |  | Sommacco maggiore |
-| *Senecio inaequidens* |  | Schmalblättriges Greiskraut |  | Séneçon du Cap |  | Senecione sudafricano |
-| *Solidago spp. (S.canadensis, S. gigantea, S. nemoralis; ohne S. virgaurea)* |  | Amerikanische Goldruten <br>inkl. Hybride |  | Solidages américains, Verges d’or américaines, <br>hybrides incl. |  | Verghe d’oro americane, <br>incl. ibridi |
+| Wissenschaftlicher Name | Deutscher Name | Nom français | Nome italiano |
+|---|---|---|---|
+| *Ailanthus altissima* | Götterbaum | Ailante | Ailanto |
+| *Ambrosia spp.**(A. artemisiifolia,**A. confertiflora*, *A. psilostachya, A. trifida*) | Ambrosien, Traubenkräuter | Ambroisies | Ambrosie |
+| *Asclepias syriaca* | Syrische Seidenpflanze | Asclépiade de Syrie | Albero della seta |
+| *Cabomba**caroliniana* | Karolina-Haarnixe | Cabomba, Evantail de Caroline | Cabomba della Carolina |
+| *Celastrus**orbiculatus* | Rundblättriger Baumwürger | Bourreau des arbres asiatique | Celastro |
+| *Crassula helmsii* | Nadelkraut | Orpin de Helms | Erba grassa di Helms |
+| *Elodea spp.**(E. candensis,**E. densa, E. nuttalli)* | Wasserpest | Elodée | Peste d’acqua |
+| *Heracleum**mantegazzianum* | Riesenbärenklau | Berce du Caucase, Berce de Mantegazzi | Panace di Mantegazzi |
+| *Humulus japonicus* | Japanischer Hopfen | Houblon du Japon | Luppolo giapponese |
+| *Hydrocotyle**ranunculoides* | Grosser Wassernabel | Hydrocotyle fausse-renoncule | Soldinella reniforme |
+| *Impatiens**glandulifera* | Drüsiges Springkraut | Impatiente glanduleuse | Balsamina ghiandalosa |
+| *Lagarosiphon major* | Schmalrohr | Grand lagarosiphon | Peste d’acqua arcuata |
+| *Ludwigia spp. (L. grandiflora, L. peploides,**L. x kentiana)* | Südamerikanische Heusenkräuter <br>inkl. Hybride | Jussies sudaméricaines <br>hybrides incl. | Porracchie sudamericane <br>incl. ibridi |
+| *Myriophyllum* spp. (*M. aquaticum,**M. heterophyllum,* *ausser**einheimische Arten)* | Tausendblätter | Myriophylles | Miriofilli |
+| *Pueraria lobata* | Kopoubohne | Puéraire hérissée | Kudzu |
+| *Reynoutria spp.**(Fallopia**spp.,**Polygonum* *polystachyum**,**P. cuspidatum, P. perfoliatum)* | Asiatische Knöteriche inkl. Hybride | Renouées asiatiques hybrides incl. | Poligoni asiatici incl. ibridi |
+| *Rhus typhina* | Essigbaum | Sumac | Sommacco maggiore |
+| *Salvinia molesta* | Lästiger Schwimmfarn | Salvinie géante | Erba pesce gigante |
+| *Senecio inaequidens* | Schmalblättriges Greiskraut | Séneçon du Cap | Senecione sudafricano |
+| *Sicyos angulatus* | Haargurke | Sicyos anguleux | Sicios angoloso |
+| *Solidago spp.**(S. canadensis, S. gigantea, S. graminifolia; ohne S. virgaurea)* | Amerikanische Goldruten <br>inkl. Hybride | Solidages américains, Verges d’or américaines, <br>hybrides incl. | Verghe d’oro americane, <br>incl. ibridi |
+| *Toxicodendron**radicans* | Kletternder Giftsumach | Arbre à la gale | Edera velenosa |
 
 ## 2 Tiere
 
@@ -1070,6 +1099,46 @@ Anhang 2
 | *Harmonia axyridis* |  | Asiatischer Marienkäfer |  | Coccinelle asiatique |  | Coccinella asiatica |
 | *Trachemys scripta elegans* |  | Rotwangen-Schmuckschildkröte |  | Tortue de Floride |  | Tartaruga dalle orecchie rosse |
 | *Rana catesbeiana* |  | Amerikanischer Ochsenfrosch |  | Grenouille taureau |  | Rana toro |
+
+Anhang 2.2
+
+(Art. 15 Abs. 2<sup>bis</sup>)
+
+# Für das Inverkehrbringen für den direkten Umgang in der Umwelt verbotene invasive gebietsfremde Organismen
+
+| Wissenschaftlicher Name | Deutscher Name | Nom français | Nome italiano |
+|---|---|---|---|
+| *Acacia dealbata* | Falsche Mimose | Mimosa blanchâtre | Mimosa |
+| *Amorpha fruticosa* | Bastardindigo | Amorphe buissonnante | Indaco bastardo |
+| *Artemisia**verlotiorum* | Verlotscher Beifuss | Armoise des frères Verlot | Assenzio dei fratelli Verlot |
+| *Aster novi-belgii aggr.* *(A. ×salignus,**A. ×versicolor,**A. lanceo-latus, A. novi-belgii,**A. parviflorus)* | Neubelgische Aster (Weiden-Aster, Gescheckte Aster, Lanzettblättrige Aster, Neubelgische Aster, Tradescants Aster) | Aster de la Nouvelle-Belgique (Aster à feuilles de saule, Aster versicolore, Aster lancéolé, Aster de la Nouvelle-Belgique, Aster de Tradescant) | Astro americano (Astro a foglie di salice, Astro cangiante, Astro lanceolato, Astro americano, Astro di Tradescant) |
+| *Azolla filiculoides* | Grosser Algenfarn | Azolla fausse filicule | Azolla maggiore |
+| *Broussonetia**papyrifera* | Papiermaulbeerbaum | Mûrier à papier | Gelso da carta |
+| *Buddleja davidii* | Schmetterlingsstrauch | Buddléia de David | Buddleja |
+| *Bunias orientalis* | Glattes Zackenschötchen | Bunias d’Orient | Cascellore orientale |
+| *Cornus sericea* | Seidiger Hornstrauch | Cornouiller soyeux | Corniolo serico |
+| *Cotoneaster**horizontalis* | Korallenstrauch | Cotonéaster horizontal | Cotognastro orizzontale |
+| *Echinocystis lobata* | Stachelgurke, Igelgurke | Concombre sauvage, C. piquant | Sicios lobata |
+| *Erigeron annuus* | Einjähriges Berufkraut | Vergerette annuelle | Cespica annua |
+| *Galega officinalis* | Geissraute | Galéga officinal | Capraggine comune |
+| *Glyceria striata* | Gestreiftes Süssgras | Glycérie striée | Gramignone striato |
+| *Lonicera henryi* | Henrys Geissblatt | Chèvrefeuille de Henry | Caprifoglio di Henry |
+| *Lonicera japonica* | Japanisches Geissblatt | Chèvrefeuille du Japon | Caprifoglio giapponese |
+| *Lupinus polyphyllus* | Vielblättrige Lupine | Lupin à folioles nombreuses | Lupino fogliuto |
+| *Oenanthe javanica* | Wasserfenchel, Japanische Petersilie | Persil japonais | Finocchio acquatico di Giava |
+| *Parthenocissus**quinquefolia**aggr. (P. inserta,**P. quinquefolia)* | Fünffingerige - / Gewöhnliche Jungfernrebe | Vigne vierge à cinq folioles / - commune | Vite del Canadà comune / Vite del Canadà domestica |
+| *Paulownia**tomentosa* | Blauglockenbaum | Paulownia | Paulownia |
+| *Pennisetum setaceum* | Afrikanisches Lampenputzergras | Herbe aux écouvillons, Herbe fontaine | Penniseto allungato |
+| *Phyllostachys aurea* | Gold-Bambus | Bambou moyen | Bambù dorato |
+| *Prunus laurocerasus* | Kirschlorbeer | Laurier-cerise | Lauroceraso |
+| *Prunus serotina* | Herbst-Traubenkirsche | Merisier tardif | Pruno autunnale |
+| *Pseudosasa japonica* | Japanischer Bambus | Bambou du Japon | Pseudosasa giapponese |
+| *Rubus armeniacus* | Armenische Brombeere | Ronce d’Arménie | Rovo d’Armenia |
+| *Rubus phoenicolasius* | Rotborstige Himbeere | Framboisier du Japon | Lampone del Giappone |
+| *Sagittaria latifolia* | Breitblättriges Pfeilkraut | Sagittaire à larges feuilles | Sagittaria americana |
+| *Sedum spurium* | Kaukasus-Fettkraut | Orpin bâtard | Borracina caucasica |
+| *Sedum stoloniferum* | Ausläuferbildendes Fettkraut | Orpin stolonifère | Borracina stolonifera |
+| *Trachycarpus**fortunei* | Chinesische Hanfpalme, Fortunes Hanfpalme | Palmier chanvre | Palma di Fortune |
 
 Anhang 3
 
@@ -1081,62 +1150,72 @@ Anhang 3.1
 
 # Bewilligungsgesuche für Freisetzungsversuche mit pathogenen Organismen
 
-| 1 | Allgemeine Informationen |
-|---|---|
-| 11 | Name und Adresse der Gesuchstellerin oder des Gesuchstellers<br>(Unternehmen oder Institut); |
-| 12 | Name, Qualifikation und Erfahrung der verantwortlichen Wissenschaftlerinnen und Wissenschaftler. |
-| 2 | Bezeichnung und Charakterisierung der Organismen |
-| 21 | Wissenschaftliche Bezeichnung und sonstige Namen; |
-| 22 | taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp; |
-| 23 | phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt; |
-| 24 | Methoden zur Aufzucht und Herstellung der Organismen; |
-| 25 | genaue Quelle und Reinheit der für den Versuch vorgesehenen Stämme und Kulturen; |
-| 26 | Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, sowie die dabei gemachten Erfahrungen; |
-| 27 | Biologie und Ökologie: |
-| 271 | Art der Pathogenität, Wirtsorganismen; |
-| 272 | Toxine und andere umweltgefährdende Metaboliten; |
-| 273 | Resistenz bzw. Empfindlichkeit gegen Antibiotika, Fungizide sowie andere Agenzien; |
-| 274 | geografische Verbreitung und natürlicher Lebensraum; |
-| 275 | Persistenz und Vermehrung unter den schweizerischen Verhältnissen; |
-| 276 | Mobilität; |
-| 277 | Beteiligung an Umweltprozessen. |
-| 3 | Durchführung des Freisetzungsversuchs |
-| 31 | Beschreibung des Freisetzungsversuchs einschliesslich der Methoden und der Menge freizusetzender Organismen; |
-| 32 | Zeitplan; |
-| 33 | Eingriffe am Versuchsgelände vor, während und nach dem Freisetzungsversuch; |
-| 34 | Massnahmen zum Schutz der Beschäftigten während des Freisetzungsversuchs; |
-| 35 | Verfahren zur Inaktivierung der Organismen nach Abschluss des Versuchs. |
-| 4 | Ort des Freisetzungsversuchs |
-| 41 | geografische Lage, Grösse des Versuchsgeländes und Beschreibung der näheren Umgebung; |
-| 42 | klimatische, geologische und pedologische Eigenschaften des Versuchsgeländes und der näheren Umgebung; |
-| 43 | Flora und Fauna einschliesslich Nutzpflanzen, Nutztiere und wandernder Arten; |
-| 44 | Beschreibung des Ökosystems. |
-| 5 | Mögliche Einwirkungen |
-| 51 | Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre<br>Gesundheit (z. B. allergene, pathogene oder toxische Wirkung, Hautreizung); |
-| 52 | Einwirkungen auf die Umwelt und die biologische Vielfalt: |
-| 521 | Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens; |
-| 522 | Potenzial zur Festsetzung und Ausbreitung am Freisetzungsort; |
-| 523 | erwartete ökologische Rolle am Freisetzungsort, Identifizierung und<br>Beschreibung der Zielorganismen, Folgen der Einwirkungen auf die Zielorganismen; |
-| 524 | einheimische Feinde der Zielorganismen am Freisetzungsort, die von der Einwirkung indirekt betroffen sein könnten; |
-| 525 | mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen; |
-| 526 | mögliche Konkurrenzierung oder Verdrängung einheimischer Arten; |
-| 527 | Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen; |
-| 528 | Einwirkungen auf Pflanzen; |
-| 529 | andere möglicherweise bedeutsame Einwirkungen. |
-| 6 | Sicherheitsmassnahmen |
-| 61 | Vorsorgemassnahmen: |
-| 611 | Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organismen ausserhalb des Versuchsgeländes; |
-| 612 | Methoden und Verfahren zum Schutz des Geländes vor dem Betreten durch Unbefugte; |
-| 613 | Methoden und Verfahren zum Schutz gegen das Eindringen anderer<br>Organismen; |
-| 62 | Abfallentsorgung: |
-| 621 | Art und Menge der erzeugten Abfälle; |
-| 622 | mögliche Gefahren; |
-| 623 | Beschreibung des geplanten Entsorgungsverfahrens; |
-| 63 | Notfallpläne: |
-| 631 | Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer<br>unerwarteten Ausbreitung; |
-| 632 | Methoden zur Dekontaminierung der betroffenen Geländeabschnitte; |
-| 633 | Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der Ausbreitung der Organismen betroffen sind; |
-| 634 | Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen. |
+## 1 Allgemeine Informationen
+
+- 11 Name und Adresse der Gesuchstellerin oder des Gesuchstellers<br> (Unternehmen oder Institut);
+- 12 Name, Qualifikation und Erfahrung der verantwortlichen Wissenschaftlerinnen und Wissenschaftler.
+
+## 2 Bezeichnung und Charakterisierung der Organismen
+
+- 21 Wissenschaftliche Bezeichnung und sonstige Namen;
+- 22 taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp;
+- 23 phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt;
+- 24 Methoden zur Aufzucht und Herstellung der Organismen;
+- 25 genaue Quelle und Reinheit der für den Versuch vorgesehenen Stämme und Kulturen;
+- 26 Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, sowie die dabei gemachten Erfahrungen;
+- 27 Biologie und Ökologie:
+- 271 Art der Pathogenität, Wirtsorganismen;
+- 272 Toxine und andere umweltgefährdende Metaboliten;
+- 273 Resistenz bzw. Empfindlichkeit gegen Antibiotika, Fungizide sowie andere Agenzien;
+- 274 geografische Verbreitung und natürlicher Lebensraum;
+- 275 Persistenz und Vermehrung unter den schweizerischen Verhältnissen;
+- 276 Mobilität;
+- 277 Beteiligung an Umweltprozessen.
+
+## 3 Durchführung des Freisetzungsversuchs
+
+- 31 Beschreibung des Freisetzungsversuchs einschliesslich der Methoden und der Menge freizusetzender Organismen;
+- 32 Zeitplan;
+- 33 Eingriffe am Versuchsgelände vor, während und nach dem Freisetzungsversuch;
+- 34 Massnahmen zum Schutz der Beschäftigten während des Freisetzungsversuchs;
+- 35 Verfahren zur Inaktivierung der Organismen nach Abschluss des Versuchs.
+
+## 4 Ort des Freisetzungsversuchs
+
+- 41 geografische Lage, Grösse des Versuchsgeländes und Beschreibung der näheren Umgebung;
+- 42 klimatische, geologische und pedologische Eigenschaften des Versuchsgeländes und der näheren Umgebung;
+- 43 Flora und Fauna einschliesslich Nutzpflanzen, Nutztiere und wandernder Arten;
+- 44 Beschreibung des Ökosystems.
+
+## 5 Mögliche Einwirkungen
+
+- 51 Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre<br> Gesundheit (z. B. allergene, pathogene oder toxische Wirkung, Hautreizung);
+- 52 Einwirkungen auf die Umwelt und die biologische Vielfalt:
+- 521 Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens;
+- 522 Potenzial zur Festsetzung und Ausbreitung am Freisetzungsort;
+- 523 erwartete ökologische Rolle am Freisetzungsort, Identifizierung und<br> Beschreibung der Zielorganismen, Folgen der Einwirkungen auf die Zielorganismen;
+- 524 einheimische Feinde der Zielorganismen am Freisetzungsort, die von der Einwirkung indirekt betroffen sein könnten;
+- 525 mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen;
+- 526 mögliche Konkurrenzierung oder Verdrängung einheimischer Arten;
+- 527 Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen;
+- 528 Einwirkungen auf Pflanzen;
+- 529 andere möglicherweise bedeutsame Einwirkungen.
+
+## 6 Sicherheitsmassnahmen
+
+- 61 Vorsorgemassnahmen:
+- 611 Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organismen ausserhalb des Versuchsgeländes;
+- 612 Methoden und Verfahren zum Schutz des Geländes vor dem Betreten durch Unbefugte;
+- 613 Methoden und Verfahren zum Schutz gegen das Eindringen anderer<br> Organismen;
+- 62 Abfallentsorgung:
+- 621 Art und Menge der erzeugten Abfälle;
+- 622 mögliche Gefahren;
+- 623 Beschreibung des geplanten Entsorgungsverfahrens;
+- 63 Notfallpläne:
+- 631 Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer<br> unerwarteten Ausbreitung;
+- 632 Methoden zur Dekontaminierung der betroffenen Geländeabschnitte;
+- 633 Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der Ausbreitung der Organismen betroffen sind;
+- 634 Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 
 Anhang 3.2
 
@@ -1144,50 +1223,56 @@ Anhang 3.2
 
 # Bewilligungsgesuche <br>für das Inverkehrbringen pathogener Organismen
 
-| 1 | Allgemeine Informationen |
-|---|---|
-| 11 | Name und Adresse der Gesuchstellerin oder des Gesuchstellers (Unternehmen oder Institut); |
-| 12 | Beschreibung der Art und des Umfangs der vorgesehenen Verwendungen; |
-| 13 | Beschreibung der geografischen Gebiete und Umweltbereiche, in denen die Organismen verwendet werden sollen. |
-| 2 | Bezeichnung und Charakterisierung der Organismen |
-| 21 | Wissenschaftliche Bezeichnung und sonstige Namen; |
-| 22 | taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp; |
-| 23 | phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt; |
-| 24 | Methoden zur Aufzucht und Herstellung der Organismen; |
-| 25 | genaue Quelle und Reinheit der für das Inverkehrbringen vorgesehenen Stämme und Kulturen; |
-| 26 | Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, bzw. Länder, in denen sie bereits in Verkehr gebracht werden, sowie die dabei gemachten Erfahrungen; |
-| 27 | Biologie und Ökologie: |
-| 271 | Art der Pathogenität, Wirtsorganismen; |
-| 272 | Toxine und andere umweltgefährdende Metaboliten; |
-| 273 | Resistenz bzw. Empfindlichkeit gegen Antibiotika, Fungizide sowie andere<br>Agenzien; |
-| 274 | geografische Verbreitung und natürlicher Lebensraum; |
-| 275 | Persistenz und Vermehrung unter den schweizerischen Verhältnissen; |
-| 276 | Mobilität; |
-| 277 | Beteiligung an Umweltprozessen. |
-| 3 | Mögliche Einwirkungen |
-| 31 | Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre<br>Gesundheit (z.B. allergene, pathogene oder toxische Wirkung, Hautreizung); |
-| 32 | Einwirkungen auf die Umwelt und die biologische Vielfalt: |
-| 321 | Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens; |
-| 322 | Potenzial zur Festsetzung und Ausbreitung über den Verwendungsort<br>hinaus; |
-| 323 | erwartete ökologische Rolle am Verwendungsort, Einwirkungen auf Zielorganismen, Biologie und Verbreitung der Zielorganismen; |
-| 324 | einheimische Feinde der Zielorganismen am Verwendungsort; |
-| 325 | mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen; |
-| 326 | mögliche Konkurrenzierung oder Verdrängung einheimischer Arten; |
-| 327 | Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen; |
-| 328 | Einwirkungen auf Pflanzen; |
-| 329 | andere möglicherweise bedeutsame Einwirkungen. |
-| 4 | Sicherheitsmassnahmen |
-| 41 | Vorsorgemassnahmen: |
-|  | Methoden und Verfahren zur Vermeidung und Minimierung der Ausbreitung der Organismen ausserhalb des Verwendungsbereichs; |
-| 42 | Abfallentsorgung: |
-| 421 | Art und Menge der beim direkten Umgang in der Umwelt erzeugten Abfälle; |
-| 422 | mögliche Gefahren; |
-| 423 | bestimmungsgemässe Entsorgung durch die Verwenderin oder den <br>Verwender; |
-| 43 | Notfallpläne: |
-| 431 | Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer<br>unerwarteten Ausbreitung; |
-| 432 | Methoden zur Dekontaminierung betroffener Lebensräume; |
-| 433 | Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der unerwünschten Ausbreitung der Organismen betroffen sind; |
-| 434 | Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen. |
+## 1 Allgemeine Informationen
+
+- 11 Name und Adresse der Gesuchstellerin oder des Gesuchstellers (Unternehmen oder Institut);
+- 12 Beschreibung der Art und des Umfangs der vorgesehenen Verwendungen;
+- 13 Beschreibung der geografischen Gebiete und Umweltbereiche, in denen die Organismen verwendet werden sollen.
+
+## 2 Bezeichnung und Charakterisierung der Organismen
+
+- 21 Wissenschaftliche Bezeichnung und sonstige Namen;
+- 22 taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp;
+- 23 phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt;
+- 24 Methoden zur Aufzucht und Herstellung der Organismen;
+- 25 genaue Quelle und Reinheit der für das Inverkehrbringen vorgesehenen Stämme und Kulturen;
+- 26 Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, bzw. Länder, in denen sie bereits in Verkehr gebracht werden, sowie die dabei gemachten Erfahrungen;
+- 27 Biologie und Ökologie:
+- 271 Art der Pathogenität, Wirtsorganismen;
+- 272 Toxine und andere umweltgefährdende Metaboliten;
+- 273 Resistenz bzw. Empfindlichkeit gegen Antibiotika, Fungizide sowie andere<br> Agenzien;
+- 274 geografische Verbreitung und natürlicher Lebensraum;
+- 275 Persistenz und Vermehrung unter den schweizerischen Verhältnissen;
+- 276 Mobilität;
+- 277 Beteiligung an Umweltprozessen.
+
+## 3 Mögliche Einwirkungen
+
+- 31 Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre<br> Gesundheit (z.B. allergene, pathogene oder toxische Wirkung, Hautreizung);
+- 32 Einwirkungen auf die Umwelt und die biologische Vielfalt:
+- 321 Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens;
+- 322 Potenzial zur Festsetzung und Ausbreitung über den Verwendungsort<br> hinaus;
+- 323 erwartete ökologische Rolle am Verwendungsort, Einwirkungen auf Zielorganismen, Biologie und Verbreitung der Zielorganismen;
+- 324 einheimische Feinde der Zielorganismen am Verwendungsort;
+- 325 mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen;
+- 326 mögliche Konkurrenzierung oder Verdrängung einheimischer Arten;
+- 327 Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen;
+- 328 Einwirkungen auf Pflanzen;
+- 329 andere möglicherweise bedeutsame Einwirkungen.
+
+## 4 Sicherheitsmassnahmen
+
+- 41 Vorsorgemassnahmen:
+- Methoden und Verfahren zur Vermeidung und Minimierung der Ausbreitung der Organismen ausserhalb des Verwendungsbereichs;
+- 42 Abfallentsorgung:
+- 421 Art und Menge der beim direkten Umgang in der Umwelt erzeugten Abfälle;
+- 422 mögliche Gefahren;
+- 423 bestimmungsgemässe Entsorgung durch die Verwenderin oder den <br> Verwender;
+- 43 Notfallpläne:
+- 431 Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer<br> unerwarteten Ausbreitung;
+- 432 Methoden zur Dekontaminierung betroffener Lebensräume;
+- 433 Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der unerwünschten Ausbreitung der Organismen betroffen sind;
+- 434 Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 
 Anhang 3.3
 
@@ -1195,64 +1280,74 @@ Anhang 3.3
 
 # Bewilligungsgesuche für Freisetzungsversuche mit <br>gebietsfremden wirbellosen Kleintieren <br>(Arthropoden, Anneliden, Nematoden, Plathelminthen)
 
-| 1 | Allgemeine Informationen |
-|---|---|
-| 11 | Name und Adresse der Gesuchstellerin oder des Gesuchstellers (Unternehmen oder Institut); |
-| 12 | Name, Qualifikation und Erfahrung der verantwortlichen Wissenschaftlerinnen und Wissenschaftler. |
-| 2 | Bezeichnung und Charakterisierung der Organismen |
-| 21 | Wissenschaftliche Bezeichnung und sonstige Namen; |
-| 22 | taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp; |
-| 23 | Bestätigung der taxonomischen Daten durch eine anerkannte wissenschaftliche Autorität sowie Name und Adresse der Institution, bei der <br>Referenztiere archiviert werden; |
-| 24 | phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt; |
-| 25 | Methoden zur Aufzucht und Herstellung der Organismen; |
-| 26 | genaue Quelle und Reinheit der für den Versuch vorgesehenen Stämme und Biotypen, zudem Name und Adresse der Organisation, welche die Tiere züchtet, sowie genaue Angaben zum Ort (Längen- und Breitengrad, Höhe, Habitat, Wirte) und zur Jahreszeit der Feldsammlung; |
-| 27 | Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, sowie die dabei gemachten Erfahrungen; |
-| 28 | Biologie und Ökologie: |
-| 281 | natürliche Verbreitung der Organismen; |
-| 282 | Rolle und Bedeutung der Organismen im ursprünglichen Ökosystem; |
-| 283 | Beschreibung der Biologie, insbesondere der Fortpflanzung, der <br>Generationsdauer, der Wege der biologischen Verbreitung, der Wirts-, Habitats- und Klimaansprüche der Organismen sowie des möglichen Wirtskreises; |
-| 284 | Beschreibung der als Wirte getesteten Organismen sowie Methoden zur Untersuchung der Wirtsspezifität; |
-| 285 | Beschreibung der möglichen assoziierten Organismen (natürliche Feinde, Pathogene, Kommensalen) und Methoden, diese zu eliminieren; |
-| 286 | besondere Resistenzen bzw. Empfindlichkeiten (Kälte, Trockenheit, <br>Pflanzenschutzmittel usw.); |
-| 287 | derzeitige geografische Verbreitung; |
-| 288 | Persistenz und Vermehrung unter den schweizerischen Verhältnissen; |
-| 289 | Hinweise auf invasives Verhalten in anderen Gebieten durch die <br>Organismen selbst oder durch nahe verwandte Organismen. |
-| 3 | Durchführung des Freisetzungsversuchs |
-| 31 | Beschreibung des Freisetzungsversuchs einschliesslich der Methoden und der Menge freizusetzender Organismen; |
-| 32 | Zeitplan; |
-| 33 | Eingriffe am Versuchsgelände vor, während und nach dem Freisetzungsversuch; |
-| 34 | Verfahren zur Inaktivierung der Organismen nach Abschluss des Versuchs. |
-| 4 | Ort des Freisetzungsversuchs |
-| 41 | geografische Lage, Grösse des Versuchsgeländes und Beschreibung der näheren Umgebung; |
-| 42 | klimatische, geologische und pedologische Eigenschaften des Versuchsgeländes und der näheren Umgebung; |
-| 43 | Flora und Fauna einschliesslich Nutzpflanzen, Nutztiere und wandernder Arten; |
-| 44 | Beschreibung des Ökosystems. |
-| 5 | Mögliche Einwirkungen |
-| 51 | Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre <br>Gesundheit (z.B. allergene oder toxische Einwirkung, Hautreizung, <br>Übertragung von Krankheiten); |
-| 52 | Einwirkungen auf die Umwelt und die biologische Vielfalt: |
-| 521 | Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens; |
-| 522 | Potenzial zur Festsetzung und Ausbreitung am Freisetzungsort; |
-| 523 | erwartete ökologische Rolle am Freisetzungsort, Identifizierung und <br>Beschreibung der Zielorganismen, Folgen der Einwirkungen auf die Zielorganismen; |
-| 524 | einheimische Feinde der Zielorganismen am Freisetzungsort, die von der Einwirkung indirekt betroffen sein könnten; |
-| 525 | mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen; |
-| 526 | mögliche Konkurrenzierung oder Verdrängung einheimischer Arten; |
-| 527 | Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen; |
-| 528 | Einwirkungen auf Pflanzen; |
-| 529 | andere möglicherweise bedeutsame Einwirkungen. |
-| 6 | Sicherheitsmassnahmen |
-| 61 | Vorsorgemassnahmen: |
-|  | Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organismen ausserhalb des Versuchsgeländes; |
-| 612 | Methoden und Verfahren zum Schutz des Geländes vor dem Betreten durch Unbefugte; |
-| 613 | Methoden und Verfahren zum Schutz gegen das Eindringen anderer <br>Organismen; |
-| 62 | Abfallentsorgung: |
-| 621 | Art und Menge der erzeugten Abfälle; |
-| 622 | mögliche Gefahren; |
-| 623 | Beschreibung des geplanten Entsorgungsverfahrens; |
-| 63 | Notfallpläne: |
-| 631 | Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer <br>unerwarteten Ausbreitung; |
-| 632 | Methoden zur Dekontaminierung der betroffenen Geländeabschnitte; |
-| 633 | Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der Ausbreitung der Organismen betroffen sind; |
-| 634 | Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen. |
+## 1 Allgemeine Informationen
+
+- 11 Name und Adresse der Gesuchstellerin oder des Gesuchstellers (Unternehmen oder Institut);
+- 12 Name, Qualifikation und Erfahrung der verantwortlichen Wissenschaftlerinnen und Wissenschaftler.
+
+## 2 Bezeichnung und Charakterisierung der Organismen
+
+- 21 Wissenschaftliche Bezeichnung und sonstige Namen;
+- 22 taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp;
+- 23 Bestätigung der taxonomischen Daten durch eine anerkannte wissenschaftliche Autorität sowie Name und Adresse der Institution, bei der <br> Referenztiere archiviert werden;
+- 24 phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt;
+- 25 Methoden zur Aufzucht und Herstellung der Organismen;
+- 26 genaue Quelle und Reinheit der für den Versuch vorgesehenen Stämme und Biotypen, zudem Name und Adresse der Organisation, welche die Tiere züchtet, sowie genaue Angaben zum Ort (Längen- und Breitengrad, Höhe, Habitat, Wirte) und zur Jahreszeit der Feldsammlung;
+- 27 Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, sowie die dabei gemachten Erfahrungen;
+- 28 Biologie und Ökologie:
+- 281 natürliche Verbreitung der Organismen;
+- 282 Rolle und Bedeutung der Organismen im ursprünglichen Ökosystem;
+- 283 Beschreibung der Biologie, insbesondere der Fortpflanzung, der <br> Generationsdauer, der Wege der biologischen Verbreitung, der Wirts-, Habitats- und Klimaansprüche der Organismen sowie des möglichen Wirtskreises;
+- 284 Beschreibung der als Wirte getesteten Organismen sowie Methoden zur Untersuchung der Wirtsspezifität;
+- 285 Beschreibung der möglichen assoziierten Organismen (natürliche Feinde, Pathogene, Kommensalen) und Methoden, diese zu eliminieren;
+- 286 besondere Resistenzen bzw. Empfindlichkeiten (Kälte, Trockenheit, <br> Pflanzenschutzmittel usw.);
+- 287 derzeitige geografische Verbreitung;
+- 288 Persistenz und Vermehrung unter den schweizerischen Verhältnissen;
+- 289 Hinweise auf invasives Verhalten in anderen Gebieten durch die <br> Organismen selbst oder durch nahe verwandte Organismen.
+
+## 3 Durchführung des Freisetzungsversuchs
+
+- 31 Beschreibung des Freisetzungsversuchs einschliesslich der Methoden und der Menge freizusetzender Organismen;
+- 32 Zeitplan;
+- 33 Eingriffe am Versuchsgelände vor, während und nach dem Freisetzungsversuch;
+- 34 Verfahren zur Inaktivierung der Organismen nach Abschluss des Versuchs.
+
+## 4 Ort des Freisetzungsversuchs
+
+- 41 geografische Lage, Grösse des Versuchsgeländes und Beschreibung der näheren Umgebung;
+- 42 klimatische, geologische und pedologische Eigenschaften des Versuchsgeländes und der näheren Umgebung;
+- 43 Flora und Fauna einschliesslich Nutzpflanzen, Nutztiere und wandernder Arten;
+- 44 Beschreibung des Ökosystems.
+
+## 5 Mögliche Einwirkungen
+
+- 51 Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre <br> Gesundheit (z.B. allergene oder toxische Einwirkung, Hautreizung, <br> Übertragung von Krankheiten);
+- 52 Einwirkungen auf die Umwelt und die biologische Vielfalt:
+- 521 Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens;
+- 522 Potenzial zur Festsetzung und Ausbreitung am Freisetzungsort;
+- 523 erwartete ökologische Rolle am Freisetzungsort, Identifizierung und <br> Beschreibung der Zielorganismen, Folgen der Einwirkungen auf die Zielorganismen;
+- 524 einheimische Feinde der Zielorganismen am Freisetzungsort, die von der Einwirkung indirekt betroffen sein könnten;
+- 525 mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen;
+- 526 mögliche Konkurrenzierung oder Verdrängung einheimischer Arten;
+- 527 Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen;
+- 528 Einwirkungen auf Pflanzen;
+- 529 andere möglicherweise bedeutsame Einwirkungen.
+
+## 6 Sicherheitsmassnahmen
+
+- 61 Vorsorgemassnahmen:
+- 611 Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organismen ausserhalb des Versuchsgeländes;
+- 612 Methoden und Verfahren zum Schutz des Geländes vor dem Betreten durch Unbefugte;
+- 613 Methoden und Verfahren zum Schutz gegen das Eindringen anderer <br> Organismen;
+- 62 Abfallentsorgung:
+- 621 Art und Menge der erzeugten Abfälle;
+- 622 mögliche Gefahren;
+- 623 Beschreibung des geplanten Entsorgungsverfahrens;
+- 63 Notfallpläne:
+- 631 Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer <br> unerwarteten Ausbreitung;
+- 632 Methoden zur Dekontaminierung der betroffenen Geländeabschnitte;
+- 633 Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der Ausbreitung der Organismen betroffen sind;
+- 634 Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 
 Anhang 3.4
 
@@ -1260,53 +1355,59 @@ Anhang 3.4
 
 # Bewilligungsgesuche für das Inverkehrbringen gebietsfremder wirbelloser Kleintiere <br>(Arthropoden, Anneliden, Nematoden, Plathelminthen)
 
-| 1 | Allgemeine Informationen |
-|---|---|
-| 11 | Name und Adresse der Gesuchstellerin oder des Gesuchstellers (Unternehmen oder Institut); |
-| 12 | Beschreibung der Art und des Umfangs der vorgesehenen Verwendungen; |
-| 13 | Beschreibung der geografischen Gebiete und Umweltbereiche, in denen die Organismen verwendet werden sollen. |
-| 2 | Bezeichnung und Charakterisierung der Organismen |
-| 21 | Wissenschaftliche Bezeichnung und sonstige Namen; |
-| 22 | taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp; |
-| 23 | Bestätigung der taxonomischen Daten durch eine anerkannte wissenschaftliche Autorität sowie Name und Adresse der Institution, bei der <br>Referenztiere archiviert werden; |
-| 24 | phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt; |
-| 25 | Methoden zur Aufzucht und Herstellung der Organismen; |
-| 26 | genaue Quelle und Reinheit der für das Inverkehrbringen vorgesehenen Stämme und Biotypen, zudem Name und Adresse der Organisation, welche die Tiere züchtet, sowie genaue Angaben zum Ort (Längen- und Breitengrad, Höhe, Habitat, Wirte) und zur Jahreszeit der Feldsammlung; |
-| 27 | Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, bzw. Länder, in denen sie bereits in Verkehr gebracht werden, sowie die dabei gemachten Erfahrungen; |
-| 28 | Biologie und Ökologie: |
-| 281 | natürliche Verbreitung der Organismen; |
-| 282 | Rolle und Bedeutung der Organismen im ursprünglichen Ökosystem; |
-| 283 | Beschreibung der Biologie, insbesondere der Fortpflanzung, der Generationsdauer, der Wege der biologischen Verbreitung, der Wirts-, Habitats- und Klimaansprüche sowie des möglichen Wirtskreises; |
-| 284 | Beschreibung der als Wirte getesteten Organismen sowie Methoden zur Untersuchung der Wirtsspezifität; |
-| 285 | Beschreibung der möglichen assoziierten Organismen (natürliche Feinde, Pathogene, Kommensalen) und Methoden, diese zu eliminieren; |
-| 286 | besondere Resistenzen bzw. Empfindlichkeiten (Kälte, Trockenheit, <br>Pflanzenschutzmittel usw.); |
-| 287 | derzeitige geografische Verbreitung; |
-| 288 | Persistenz und Vermehrung unter den schweizerischen Verhältnissen; |
-| 289 | Hinweise auf invasives Verhalten in anderen Gebieten durch die <br>Organismen selbst oder durch nahe verwandte Organismen. |
-| 3 | Mögliche Einwirkungen |
-| 31 | Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre <br>Gesundheit (z.B. allergene oder toxische Einwirkung, Hautreizung, Übertragung von Krankheiten); |
-| 32 | Einwirkungen auf die Umwelt und die biologische Vielfalt: |
-| 321 | Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens; |
-| 322 | Potenzial zur Festsetzung und Ausbreitung über den Verwendungsort <br>hinaus; |
-| 323 | erwartete ökologische Rolle am Verwendungsort, Identifizierung und <br>Beschreibung der Zielorganismen, Folgen der Einwirkungen auf die Zielorganismen; |
-| 324 | einheimische Feinde der Zielorganismen am Verwendungsort, die von der Einwirkung indirekt betroffen sein könnten; |
-| 325 | mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen; |
-| 326 | mögliche Konkurrenzierung oder Verdrängung einheimischer Arten; |
-| 327 | Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen; |
-| 328 | Einwirkungen auf Pflanzen; |
-| 329 | andere möglicherweise bedeutsame Einwirkungen. |
-| 4 | Sicherheitsmassnahmen |
-| 41 | Vorsorgemassnahmen: |
-|  | Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organismen ausserhalb des Verwendungsbereichs; |
-| 42 | Abfallentsorgung: |
-| 421 | Art und Menge der beim direkten Umgang in der Umwelt <br>erzeugten Abfälle; |
-| 422 | mögliche Gefahren; |
-| 423 | bestimmungsgemässe Entsorgung durch die Verwenderin oder den <br>Verwender; |
-| 43 | Notfallpläne: |
-| 431 | Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer <br>unerwarteten Ausbreitung; |
-| 432 | Methoden zur Dekontaminierung betroffener Lebensräume; |
-| 433 | Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der unerwünschten Ausbreitung der Organismen betroffen sind; |
-| 434 | Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen. |
+## 1 Allgemeine Informationen
+
+- 11 Name und Adresse der Gesuchstellerin oder des Gesuchstellers (Unternehmen oder Institut);
+- 12 Beschreibung der Art und des Umfangs der vorgesehenen Verwendungen;
+- 13 Beschreibung der geografischen Gebiete und Umweltbereiche, in denen die Organismen verwendet werden sollen.
+
+## 2 Bezeichnung und Charakterisierung der Organismen
+
+- 21 Wissenschaftliche Bezeichnung und sonstige Namen;
+- 22 taxonomische Daten, einschliesslich Subspezies, Stamm oder Biotyp;
+- 23 Bestätigung der taxonomischen Daten durch eine anerkannte wissenschaftliche Autorität sowie Name und Adresse der Institution, bei der <br> Referenztiere archiviert werden;
+- 24 phänotypische und genetische Marker sowie Beschreibung der Möglichkeiten zur eindeutigen Identifikation der Organismen in der Umwelt;
+- 25 Methoden zur Aufzucht und Herstellung der Organismen;
+- 26 genaue Quelle und Reinheit der für das Inverkehrbringen vorgesehenen Stämme und Biotypen, zudem Name und Adresse der Organisation, welche die Tiere züchtet, sowie genaue Angaben zum Ort (Längen- und Breitengrad, Höhe, Habitat, Wirte) und zur Jahreszeit der Feldsammlung;
+- 27 Regionen, in denen die Organismen bereits absichtlich oder unabsichtlich freigesetzt wurden, bzw. Länder, in denen sie bereits in Verkehr gebracht werden, sowie die dabei gemachten Erfahrungen;
+- 28 Biologie und Ökologie:
+- 281 natürliche Verbreitung der Organismen;
+- 282 Rolle und Bedeutung der Organismen im ursprünglichen Ökosystem;
+- 283 Beschreibung der Biologie, insbesondere der Fortpflanzung, der Generationsdauer, der Wege der biologischen Verbreitung, der Wirts-, Habitats- und Klimaansprüche sowie des möglichen Wirtskreises;
+- 284 Beschreibung der als Wirte getesteten Organismen sowie Methoden zur Untersuchung der Wirtsspezifität;
+- 285 Beschreibung der möglichen assoziierten Organismen (natürliche Feinde, Pathogene, Kommensalen) und Methoden, diese zu eliminieren;
+- 286 besondere Resistenzen bzw. Empfindlichkeiten (Kälte, Trockenheit, <br> Pflanzenschutzmittel usw.);
+- 287 derzeitige geografische Verbreitung;
+- 288 Persistenz und Vermehrung unter den schweizerischen Verhältnissen;
+- 289 Hinweise auf invasives Verhalten in anderen Gebieten durch die <br> Organismen selbst oder durch nahe verwandte Organismen.
+
+## 3 Mögliche Einwirkungen
+
+- 31 Einwirkungen auf Mensch und Tier, insbesondere Gefahren für ihre <br> Gesundheit (z.B. allergene oder toxische Einwirkung, Hautreizung, Übertragung von Krankheiten);
+- 32 Einwirkungen auf die Umwelt und die biologische Vielfalt:
+- 321 Einwirkungen auf Umweltprozesse oder wichtige Funktionen des Bodens;
+- 322 Potenzial zur Festsetzung und Ausbreitung über den Verwendungsort <br> hinaus;
+- 323 erwartete ökologische Rolle am Verwendungsort, Identifizierung und <br> Beschreibung der Zielorganismen, Folgen der Einwirkungen auf die Zielorganismen;
+- 324 einheimische Feinde der Zielorganismen am Verwendungsort, die von der Einwirkung indirekt betroffen sein könnten;
+- 325 mögliche direkte und indirekte Einwirkungen auf Nichtzielorganismen;
+- 326 mögliche Konkurrenzierung oder Verdrängung einheimischer Arten;
+- 327 Potenzial zur Hybridisierung mit einheimischen Stämmen oder Biotypen;
+- 328 Einwirkungen auf Pflanzen;
+- 329 andere möglicherweise bedeutsame Einwirkungen.
+
+## 4 Sicherheitsmassnahmen
+
+- 41 Vorsorgemassnahmen:
+- Methoden und Verfahren zur Vermeidung oder Minimierung der Ausbreitung der Organismen ausserhalb des Verwendungsbereichs;
+- 42 Abfallentsorgung:
+- 421 Art und Menge der beim direkten Umgang in der Umwelt <br> erzeugten Abfälle;
+- 422 mögliche Gefahren;
+- 423 bestimmungsgemässe Entsorgung durch die Verwenderin oder den <br> Verwender;
+- 43 Notfallpläne:
+- 431 Methoden und Verfahren zur Kontrolle der Organismen für den Fall einer <br> unerwarteten Ausbreitung;
+- 432 Methoden zur Dekontaminierung betroffener Lebensräume;
+- 433 Methoden zur Beseitigung oder Behandlung von Pflanzen, Tieren, Böden usw., die von der unerwünschten Ausbreitung der Organismen betroffen sind;
+- 434 Pläne zum Schutz von Menschen und Tieren sowie der Umwelt und der biologischen Vielfalt im Fall des Auftretens unerwünschter Einwirkungen.
 
 Anhang 4
 
@@ -1318,9 +1419,8 @@ Anhang 4
 
 <sup>1</sup> Das Ziel der Risikoermittlung besteht darin, für den konkreten Fall eines Umgangs mit Organismen in der Umwelt Folgen zu ermitteln und abzuschätzen für:
 
-Mensch, Tier und Umwelt sowie die biologische Vielfalt und deren nachhaltige Nutzung;
-
-im Fall von gentechnisch veränderten Organismen die langfristige Erhaltung der Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen.
+- a. Mensch, Tier und Umwelt sowie die biologische Vielfalt und deren nachhaltige Nutzung;
+- b. im Fall von gentechnisch veränderten Organismen die langfristige Erhaltung der Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen.
 
 <sup>2</sup> In der Risikobewertung ist die Tragbarkeit des Risikos zu bewerten.
 
@@ -1328,7 +1428,7 @@ im Fall von gentechnisch veränderten Organismen die langfristige Erhaltung der 
 
 ## 2 Gefahrenidentifikation und Risikoermittlung
 
-2.1 Gefahrenidentifikation
+### 2.1 Gefahrenidentifikation
 
 <sup>1</sup> Das Potenzial von Organismen, beim Umgang in der Umwelt die beiden Schutzziele nach Ziffer 1 Absatz 1 zu beeinträchtigen, ist zu ermitteln. Dabei sind insbesondere zu berücksichtigen:
 
@@ -1340,7 +1440,7 @@ im Fall von gentechnisch veränderten Organismen die langfristige Erhaltung der 
 
 <sup>2</sup> Grundlage für diese Ermittlung sind die Angaben nach den Artikeln 19, 20 oder 21 bzw. 28, 29 oder 30.
 
-2.2 Risikoermittlung
+### 2.2 Risikoermittlung
 
 <sup>1</sup> Das Risiko wird bestimmt durch das Ausmass der möglichen Schädigungen der unter Ziffer 1 Absatz 1 genannten Schutzziele und der Wahrscheinlichkeit, mit der die Schädigungen eintreten.
 
@@ -1352,24 +1452,27 @@ im Fall von gentechnisch veränderten Organismen die langfristige Erhaltung der 
 - d. *Beeinträchtigung anderer Organismen (Nichtzielorganismen):* die Art der direkten Einwirkungen (z. B. durch toxische Genprodukte) oder der indirekten Einwirkungen (z. B. durch eine Änderung der Bodenbewirtschaftung) sowie die Dauer (akut, chronisch) und die Schwere der Einwirkungen sind anzugeben;
 - e. *Gefährdung von Stoffkreisläufen*: die Art der Veränderung von Schad- und Nährstoffen im Boden oder im Wasser sowie der Grad der Veränderung sind anzugeben und im Hinblick auf die Störung wichtiger Funktionen des Ökosystems (Stickstofffixierung, Bodenatmung usw.) zu beurteilen;
 - f. *Resistenzentwicklung*: die Art der Resistenzentwicklung, die Konsequenzen für Bekämpfungsstrategien und die ökologischen Auswirkungen der alternativen Bekämpfungsstrategien sind anzugeben.
-- [tab] <sup>3</sup> Im Fall von gentechnisch veränderten Organismen sind zum Schutz der Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen mindestens folgende Schadensszenarien zu prüfen:
+
+<sup>3</sup> Im Fall von gentechnisch veränderten Organismen sind zum Schutz der Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen mindestens folgende Schadensszenarien zu prüfen:
+
 - a. *Verunreinigung von Produktionsflächen durch vertikalen Gentransfer:* der Gentransfer durch sexuelle Rekombination (z. B. Mechanismen der Auskreuzung, Pollenflugdistanzen, mögliche Kreuzungspartner innerhalb der kultivierten oder genutzten Arten, Fertilität der Nachkommen und ihre Selektionsvorteile) sind anzugeben;
 - b. *Verunreinigungen von Erzeugnissen ohne gentechnisch veränderte Organismen durch den Einsatz von Geräten:* der Einsatz von Geräten zum Ausbringen bzw. zum Bearbeiten der Organismen (z. B. Saat- oder Erntemaschinen), die gewöhnliche Anwendungspraxis (z. B. eigene bzw. von Genossenschaften geliehene Maschinen) sowie Reinigungsverfahren sind anzugeben;
 - c. *Verunreinigung von Erzeugnissen ohne gentechnisch veränderte Organismen durch unbeabsichtigte Verluste:* mögliche Wege des Entweichens (z. B. Durchwuchs, Abdrift bei Pflanzenschutzmitteln, Transportverluste) sowie die Etablierung und Ausbreitung der Organismen (z. B. Voraussetzungen für eine Etablierung in der Umwelt, Entwicklung der Populationsdichte) sind anzugeben;
 - d. *Verunreinigung von Erzeugnissen ohne gentechnisch veränderte Organismen bei der Verarbeitung:* die üblichen Verarbeitungswege, -schritte und ‑orte, an denen Vermischungen und Verwechslungen stattfinden können, sind anzugeben.
-- [tab] <sup>4</sup> Für alle Schadensszenarien ist die Wahrscheinlichkeit, dass bei einem Umgang in der Umwelt Schäden auftreten, zu ermitteln.
+
+<sup>4</sup> Für alle Schadensszenarien ist die Wahrscheinlichkeit, dass bei einem Umgang in der Umwelt Schäden auftreten, zu ermitteln.
 
 <sup>5</sup> Die Angaben sind so weit als möglich zu quantifizieren.
 
 ## 3 Risikobewertung und Risikomanagement
 
-3.1 Beurteilung der Sicherheitsmassnahmen
+### 3.1 Beurteilung der Sicherheitsmassnahmen
 
 <sup>1</sup> Aufgrund der Risikoermittlung sind die möglichen Sicherheitsmassnahmen zu ermitteln; dabei ist ihre Wirksamkeit im Hinblick auf eine Reduktion des Risikos zu beurteilen.
 
 <sup>2</sup> Stehen mehrere gleichwertige Sicherheitsmassnahmen zur Verfügung, so ist die Wahl der vorgeschlagenen Sicherheitsmassnahmen zu begründen.
 
-3.2 Bewertung des Risikos
+### 3.2 Bewertung des Risikos
 
 <sup>1</sup> Das Risiko des geplanten Umgangs in der Umwelt ist aufgrund von Art, Schwere und Wahrscheinlichkeit möglicher Schäden und unter Berücksichtigung der geplanten Sicherheitsmassnahmen auf seine Tragbarkeit zu prüfen.
 
@@ -1389,7 +1492,7 @@ Anhang 5
 
 # Änderung bisherigen Rechts
 
-…[^77]
+…[^81]
 
 [^1]: SR 814.01
 [^2]: SR 814.91
@@ -1418,53 +1521,57 @@ Anhang 5
 [^25]: Fassung gemäss Anhang Ziff. 2 der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
 [^26]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
 [^27]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^28]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^29]: Fassung gemäss Anhang 6 Ziff. 12 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
-[^30]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^28]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^29]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^30]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
 [^31]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^32]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
-[^33]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^34]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^36]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
-[^37]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^38]: SR 916.151
-[^39]: Fassung gemäss Anhang Ziff. 2 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^40]: SR 916.161
-[^41]: SR 916.171
-[^42]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
-[^43]: Aufgehoben durch Anhang Ziff. 3 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
-[^44]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
-[^45]: SR 813.12
-[^46]: SR 916.151
-[^47]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
-[^48]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
-[^49]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
-[^50]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
-[^51]: SR 451.61
-[^52]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
-[^53]: SR 451.61
-[^54]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
-[^55]: SR 451.61
-[^56]: ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern bezogen werden.
-[^57]: SR 172.021
-[^58]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
-[^59]: SR 451.61
-[^60]: SR 812.21
-[^61]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
-[^62]: SR 921.01
-[^63]: SR 916.151
-[^64]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 Ziff. III, 1469 Anhang 4 Ziff. 54, 1843, 4541, 6291; 2008 2155, 4377 Anhang 5 Ziff. 11, 5271; 2009 401 Anhang Ziff. 3, 2845; 2010 2101, 3845. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
-[^65]: SR 916.171
-[^66]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
-[^67]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
-[^68]: SR 813.12
-[^69]: SR 919.117.71
-[^70]: SR 910.13
-[^71]: SR 910.18
-[^72]: SR 919.118
-[^73]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^74]: SR 814.014
-[^75]: SR 172.041.1
-[^76]: [AS 1999 2748; 2001 522 Anhang Ziff. 4, 1191 Art. 51 Ziff. 2, 3294 Ziff. II 9; 2003 4793 Ziff. I 2; 2004 4801 Art. 14; 2005 973 Ziff. II, 2603 Art. 8 Ziff. 1, 2695 Ziff. II 14, 3035 Art. 69 Ziff. 2; 2006 4705 Ziff. II 81]
-[^77]: Die Änderungen können unter AS 2008 4377 konsultiert werden.
+[^32]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^33]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
+[^34]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^35]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^36]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^37]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
+[^38]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+[^39]: SR 916.151
+[^40]: Fassung gemäss Anhang Ziff. 2 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^41]: SR 916.161
+[^42]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. AS 2023 711]. Siehe heute: die V vom 1. November 2023 (SR 916.171).
+[^43]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
+[^44]: Aufgehoben durch Anhang Ziff. 3 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
+[^45]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
+[^46]: SR 813.12
+[^47]: SR 916.151
+[^48]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
+[^49]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
+[^50]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
+[^51]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^52]: SR 451.61
+[^53]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^54]: SR 451.61
+[^55]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^56]: SR 451.61
+[^57]: ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern bezogen werden.
+[^58]: SR 172.021
+[^59]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^60]: SR 451.61
+[^61]: SR 812.21
+[^62]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
+[^63]: SR 921.01
+[^64]: SR 916.151
+[^65]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 Ziff. III, 1469 Anhang 4 Ziff. 54, 1843, 4541, 6291; 2008 2155, 4377 Anhang 5 Ziff. 11, 5271; 2009 401 Anhang Ziff. 3, 2845; 2010 2101, 3845. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
+[^66]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. AS 2023 711]. Siehe heute: die V vom 1. November 2023 (SR 916.171).
+[^67]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
+[^68]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
+[^69]: SR 813.12
+[^70]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^71]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^72]: SR 919.117.71
+[^73]: SR 910.13
+[^74]: SR 910.18
+[^75]: SR 919.118
+[^76]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+[^77]: SR 814.014
+[^78]: SR 172.041.1
+[^79]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^80]: [AS 1999 2748; 2001 522 Anhang Ziff. 4, 1191 Art. 51 Ziff. 2, 3294 Ziff. II 9; 2003 4793 Ziff. I 2; 2004 4801 Art. 14; 2005 973 Ziff. II, 2603 Art. 8 Ziff. 1, 2695 Ziff. II 14, 3035 Art. 69 Ziff. 2; 2006 4705 Ziff. II 81]
+[^81]: Die Änderungen können unter AS 2008 4377 konsultiert werden.
