@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/245028/it"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245494/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinanza sulla gestione finanziaria cantonale (OGFC)
-del 25 settembre 2012 (stato 1 settembre 2020)
+del 25 settembre 2012 (stato 1 settembre 2024)
 
 emanata dal Governo il 25 settembre 2012
 visto l'art. 45 cpv. 1 della Costituzione cantonale1),
@@ -68,23 +68,26 @@ Ai fini dell'equilibrio di bilancio a medio termine si prende a riferimento un c
 congiunturale di durata compresa tra quattro e otto anni.
 3
 In sede di determinazione del preventivo e dei tassi fiscali occorre tenere conto dello sviluppo economico e del capitale proprio liberamente disponibile. Inoltre occorre
-considerare il presunto scostamento rispetto al risultato contabile atteso.
+considerare il presunto scostamento rispetto al risultato contabile atteso, tenendo
+conto delle posizioni di correzione inserite in modo forfetario nel preventivo in
+gruppi di spese e di ricavi selezionati. *
 Art. 2b *
 Capitale proprio disponibile
 1
 Il capitale proprio disponibile comprende il capitale proprio a destinazione vincolata e quello liberamente disponibile.
 2
-Il capitale proprio a destinazione vincolata comprende impegni e anticipi per finanziamenti speciali nel capitale proprio nonché i prefinanziamenti di grandi progetti.
+Il capitale proprio a destinazione vincolata comprende impegni e anticipi per finanziamenti speciali nel capitale proprio nonché prefinanziamenti conformemente
+all'articolo 24. *
 3
 Il capitale proprio liberamente disponibile è a disposizione per la copertura di eccedenze di spesa nel conto economico conformemente all'articolo 2a capoverso 1 e per
-la costituzione di prefinanziamenti di grandi progetti conformemente all'articolo 24.
-Esso corrisponde all'eccedenza di bilancio al netto:
+la costituzione di prefinanziamenti conformemente all'articolo 24. Esso corrisponde
+all'eccedenza di bilancio al netto: *
 a)
 dei beni amministrativi senza i mutui finanziati dalla Confederazione, ossia
 mutui conformemente alla nuova politica regionale, mutui alla Cooperativa
 grigionese di credito agrario nonché mutui da crediti di investimento forestali;
-b) * delle azioni e delle quote di partecipazione nei beni patrimoniali detenute per
-ragioni di interesse politico.
+b) * delle azioni e delle quote di partecipazione nei beni patrimoniali detenute
+nell'interesse politico.
 Art. 3
 Nuova gestione pubblica
 1
@@ -96,7 +99,7 @@ le prestazioni vengono strutturate secondo prodotti e gruppi di prodotti e compl
 b)
 gli obiettivi e gli indicatori concretizzano gli effetti dei gruppi di prodotti stabiliti dal Gran Consiglio e coincidono con le relative prescrizioni essenziali.
 3
-I dipartimenti stipulano periodicamente con i propri servizi degli accordi di prestazioni.
+I dipartimenti stipulano degli accordi di prestazioni con i propri servizi. *
 4
 Il vincolo pluriennale di finanze e prestazioni avviene nel piano dei compiti e delle
 finanze integrato (PCFI).
@@ -107,17 +110,17 @@ finanze integrato (PCFI).
 Art. 4
 Crediti individuali
 1
-Quale complemento ai crediti individuali conformemente all'articolo 36 capoverso 2 della legge sulla gestione finanziaria2) vanno tenuti in particolare i seguenti conti quali crediti individuali: *
+Quale complemento ai crediti individuali conformemente all'articolo 15 capoverso 2 e all'articolo 36 capoverso 2 della legge sulla gestione finanziaria 2) vanno tenuti
+in particolare i seguenti conti quali crediti individuali: *
 a)
 conti nel quadro di accordi di programma con la Confederazione;
 b)
 compensazioni interne tra i finanziamenti speciali, i conti speciali, nonché i
 tribunali cantonali da un lato e altre rubriche dei conti dall'altro;
-c)
-conti con importi non influenzabili dai servizi;
+c) * conti con importi non influenzabili dai servizi e significativi in termini di importo;
 d) * conti con importi senza relazione diretta con il mandato di prestazioni dei servizi;
-e) * conti con importi senza base giuridica per l'adempimento di un compito costituzionale conformemente all'articolo 33 capoverso 1 della legge sulla gestione
-finanziaria.
+e) * conti con importi senza base giuridica per l'adempimento di un compito costituzionale conformemente all'articolo 33 capoverso 1 lettera a della legge sulla
+gestione finanziaria.
 Art. 5
 Finanziamento per causalità e compenso dei vantaggi
 1
@@ -150,7 +153,6 @@ Se un progetto contiene sia uscite liberamente determinabili, sia uscite vincola
 esse devono essere indicate.
 4
 …*
-
 2)
 
 CSC 710.100
@@ -162,10 +164,11 @@ Art. 8
 3. Clausola del livello dei prezzi
 1
 Se il credito d'impegno contiene una clausola del livello dei prezzi, esso aumenta o
-diminuisce in rapporto all'indice dei prezzi alla base del decreto di concessione del
-credito. *
+diminuisce fino all'aggiudicazione della commessa in proporzione alla variazione
+dell'indice e dopo l'aggiudicazione della commessa secondo la regolamentazione
+contrattuale. *
 2
-Se viene deciso un credito netto con una clausola del livello dei prezzi, esso aumenta o diminuisce in proporzione alla variazione del credito lordo, purché le entrate non siano indicizzate.
+…*
 3
 Il calcolo del rincaro avviene per il periodo fra la data del calcolo del preventivo
 (base di prezzo del credito d'impegno) e quella dell'aggiudicazione dei lavori sulla
@@ -187,7 +190,7 @@ nonché progetti che il Governo può decidere di propria competenza.
 2
 Se superano l'importo di dieci milioni di franchi, i crediti d'impegno e i crediti aggiuntivi vanno richiesti al Gran Consiglio con un messaggio separato. Negli altri casi
 possono anche essere richiesti con il messaggio sul preventivo o sul conto annuale, il
-Governo deve però approvare previamente il progetto. *
+Governo deve però approvare previamente il progetto e la procedura. *
 3
 In casi urgenti, il Governo può chiedere senza messaggio alla Commissione della
 gestione, all'attenzione del Gran Consiglio, un credito aggiuntivo non soggetto a referendum finanziario.
@@ -214,8 +217,18 @@ Approvazioni per superamenti di credito, crediti suppletivi e trasferimenti di c
 devono essere richieste all'autorità competente prima di ogni impegno o prestazione
 non coperta da crediti. Gli impegni possono essere assunti solo dopo l'approvazione.
 2
-I crediti suppletivi vengono di regola richiesti soltanto se è dimostrata una particolare necessità e urgenza. Se possibile, i crediti suppletivi devono essere compensati.
-I crediti suppletivi a carico del conto economico possono essere compensati solo attraverso sgravi del conto economico e crediti suppletivi a carico del conto degli investimenti possono essere compensati solo attraverso sgravi del conto degli investimenti. *
+I crediti suppletivi vengono di regola richiesti soltanto se è dimostrata una particolare necessità e urgenza. *
+3
+Se possibile, i crediti suppletivi devono essere compensati. I crediti suppletivi a carico del conto economico possono essere compensati solo attraverso sgravi del conto
+economico e crediti suppletivi a carico del conto degli investimenti possono essere
+compensati solo attraverso sgravi del conto degli investimenti. *
+4
+Non occorre prendere in esame una compensazione conformemente al capoverso 3
+per: *
+a)
+richieste di credito suppletivo necessarie a seguito di ritardi in progetti d'investimento; nonché
+b)
+accordi di programma con la Confederazione nella misura di crediti non utilizzati negli anni precedenti.
 Art. 12
 Sorpassi di credito
 1
@@ -239,26 +252,27 @@ fino a 50 000 franchi per credito individuale, il Governo.
 5
 Uscite supplementari ai sensi dell'articolo 21 capoverso 1 lettera c della legge sulla
 gestione finanziaria necessitano della previa approvazione del Dipartimento delle finanze e dei comuni. *
+
+5
+
+710.110
 Art. 13
 Richiesta di credito
 1
 La richiesta per un sorpasso di credito o per un credito suppletivo deve contenere
 almeno le informazioni seguenti:
-a)
-necessità oggettiva e conseguenze di una rinuncia all'aumento del credito;
-b)
-urgenza;
+a) * necessità e conseguenze di una rinuncia all'aumento del credito;
+b) * urgenza;
 c)
 calcolo dell'entità necessaria del credito;
 d)
 imprevedibilità delle spese supplementari e dei minori ricavi;
-5
-
-710.110
 e)
 possibilità di compensazione esaminate e proposte;
 f)
 influsso sulla necessità di crediti negli anni successivi.
+1bis
+Le richieste ai sensi dell'articolo 11 capoverso 4 per l'utilizzo di crediti non sfruttati negli anni precedenti a seguito di ritardi in progetti d'investimento nonché di accordi di programma con la Confederazione devono esclusivamente esporre la fattispecie e derivare l'entità del credito. *
 2
 Le richieste di credito suppletivo e le richieste di sorpassi di credito che vanno ap provate dal Governo vengono presentate al Governo dal Dipartimento delle finanze
 e dei comuni.
@@ -287,25 +301,25 @@ l'importo di 300 000 franchi all'anno conformemente al capoverso 4, esso deve es
 essere limitato al massimo alla durata del credito d'impegno. *
 5
 Essi possono o l'istanza di assunzione può prolungare al massimo due volte contratti di lavoro per impieghi a tempo determinato secondo quanto previsto dal capo verso 2 fino al capoverso 4 non inseriti a preventivo e stipularli per una durata complessiva di 24 mesi. *
+
+6
+
+710.110
 Art. 15
 Trasferimenti di spese per il personale
 1
 Ai sensi dell'articolo 20 capoverso 3 lettera d della legge sulla gestione finanziaria,
 i dipartimenti possono impiegare risparmi sullo stipendio, nonché prestazioni supplementari dell'assicurazione del personale dovute a posti vacanti e ad assenze per
-ragioni di servizio per trasferimenti tra i preventivi globali dei servizi.
+ragioni di servizio per trasferimenti neutrali dal profilo dei costi tra preventivi globali dei servizi. *
 Art. 16
 Trasferimento di crediti individuali *
 1
 Trasferimenti di crediti ai sensi dell'articolo 21 capoverso 1 lettera d della legge
 sulla gestione finanziaria all'interno del conto degli investimenti per l'ampliamento
-di strade nazionali, cantonali e di collegamento possono venire approvati dall'Ufficio
-tecnico per un importo fino a 300 000 franchi per unità e dal Dipartimento per un
-importo superiore a 300 000 franchi per unità. *
-6
-
-710.110
+di strade nazionali e cantonali possono venire approvati dall'Ufficio tecnico per un
+importo fino a 300 000 franchi per unità e dal Dipartimento per un importo superiore
+a 300 000 franchi per unità. *
 2
-
 Trasferimenti di crediti ai sensi dell'articolo 21 capoverso 1 lettera d della legge
 sulla gestione finanziaria tra voci di sussidio identiche del conto economico e del
 conto degli investimenti possono venire approvati dal servizio competente per un
@@ -334,6 +348,9 @@ Art. 19 *
 
 …
 
+7
+
+710.110
 Art. 20
 Conto degli investimenti
 1
@@ -349,12 +366,7 @@ vengono attribuite al conto economico. *
 2
 I contributi per investimenti, nonché le modifiche di partecipazioni e di prestiti dei
 beni amministrativi devono essere registrati nel conto degli investimenti indipendentemente dal loro importo.
-
-7
-
-710.110
 3
-
 La manutenzione edilizia delle strade fino a cinque milioni di franchi per unità se condo il preventivo viene addebitata al conto economico. *
 4
 Se contributi forfetari comprendono una quota d'esercizio e una quota per investimenti ciascuna superiore a un milione di franchi, queste vengono attribuite forfetariamente al conto economico e al conto degli investimenti. Fanno eccezione i contributi forfetari erogati nel quadro di accordi di finanziamento e di accordi di programma con la Confederazione. *
@@ -380,29 +392,28 @@ c)
 l'ammontare dell'impegno può essere stimato in modo affidabile; e
 d) * la prima attribuzione ammonta almeno a 100 000 franchi. Fanno eccezione gli
 accantonamenti conformemente al capoverso 1bis.
+
+8
+
+710.110
 1bis
+
 Un accantonamento va costituito anche nei seguenti casi: *
-a)
 per impegni, la cui base giuridica viene meno; oppure
-b)
 per impegni nel quadro di un credito d'impegno a termine, alla fine della sua
 validità.
 2
 Gli accantonamenti possono essere utilizzati soltanto per lo scopo per il quale sono
 stati costituiti. Essi vanno sciolti a favore del settore a spese del quale sono stati costituiti.
+a)
+b)
+
 Art. 24
 Prefinanziamenti *
 1
-La costituzione di prefinanziamenti (riserve) necessita di una decisione separata del
-Gran Consiglio. Essa va limitata a progetti di grande portata. In caso di progetti già
-approvati, la decisione può essere chiesta con il messaggio sul preventivo o sul conto annuale. In assenza di un progetto approvato, la decisione deve essere chiesta con
-un messaggio separato. *
-
-8
-
-710.110
+La costituzione di prefinanziamenti necessita di una decisione del Gran Consiglio
+nel quadro di un messaggio separato. Essa va limitata a progetti di grande portata. *
 2
-
 I prefinanziamenti costituiti devono essere dichiarati in modo chiaro ed essere utilizzati conformemente alla loro destinazione. Essi vanno sciolti a favore del conto
 economico non appena vengono meno i presupposti. *
 Art. 25
@@ -438,6 +449,9 @@ Valutazione dei beni patrimoniali
 I beni patrimoniali vengono valutati come segue alla data di chiusura del bilancio: *
 a)
 attivi liquidi ai valori nominali;
+9
+
+710.110
 b)
 crediti ai valori nominali;
 c) * titoli con valore di borsa al valore di borsa medio alla fine dell'anno, in caso di
@@ -454,14 +468,8 @@ scorte e lavori in corso al valore d'acquisto rispettivamente ai costi di produz
 h)
 investimenti materiali al valore di mercato, fondi e fabbricati almeno ogni 10
 anni;
-
-9
-
-710.110
 i)
-
 crediti nei confronti di finanziamenti speciali e fondi in capitale di terzi ai va lori nominali.
-
 Art. 28
 Ammortamento dei beni amministrativi
 1
@@ -475,15 +483,15 @@ a) * per opere edili secondo la durata di utilizzo ipotizzata dell'intero fabbri
 tuttavia almeno il 2,5 per cento;
 b)
 per altri investimenti materiali e investimenti immateriali il 20 per cento.
+4
+Eventuali investimenti prefinanziati vengono ammortizzati nella misura del 100 per
+cento. *
 Art. 29
 Rettifiche del valore
 1
-Se per una posizione dei beni patrimoniali o amministrativi è prevedibile una riduzione permanente del valore, il suo valore a bilancio viene rettificato.
+Se per una posizione dei beni patrimoniali o amministrativi è prevedibile una riduzione del valore, il suo valore a bilancio viene rettificato. *
 2
-Una riduzione del valore è permanente se con ogni probabilità si deve supporre che
-il valore a bilancio non potrà più essere raggiunto in tempi prevedibili, oppure se a
-seguito di distruzione, invecchiamento o circostanze simili la posizione ha perso del
-tutto o in parte il valore o questa non può più essere sfruttata nella misura precedente. *
+…*
 3
 Se per i crediti vi è un rischio di perdita, va costituito un delcredere. Le posizioni
 rilevanti nei crediti vengono valutate singolarmente. Il valore delle posizioni rimanenti può essere rettificato in modo forfetario. L'aliquota forfetaria di rettifica del
@@ -496,7 +504,12 @@ Principi per il calcolo delle tasse
 Le tasse devono rispettare il principio della causalità, della copertura dei costi e
 dell'equivalenza. Gli interessati devono assumersi i costi per particolari prestazioni e
 atti ufficiali che avvengono nell'interesse o su incarico di terzi.
+
+10
+
+710.110
 2
+
 Le tasse sono commisurate:
 a)
 ai costi complessivi;
@@ -508,9 +521,6 @@ allo sviluppo dei costi.
 4
 Di regola vengono riscosse tasse forfetarie in base ad aliquote del costo di produzione che si orientano a classi di stipendio. Prestazioni e spese particolari possono
 essere fatturate in aggiunta. Per prestazioni di poco valore non vengono riscosse tasse.
-10
-
-710.110
 Art. 31
 Contabilità analitica
 1
@@ -542,7 +552,12 @@ i rischi con un potenziale dei danni a partire da 100 000 franchi all'anno vengo
 2
 L'Amministrazione delle finanze è competente per la stipulazione dei contratti di
 assicurazione, la liquidazione di sinistri nonché per la costituzione di accantonamenti per rischi non assicurati. *
+
+11
+
+710.110
 3
+
 Istituti cantonali, persone giuridiche con partecipazione di maggioranza del Cantone, nonché istituti cofinanziati dal Cantone possono essere assicurati nei contratti
 quadro cantonali.
 
@@ -551,12 +566,7 @@ Art. 34
 Garanzie di sussidio e impegni contributivi in sospeso *
 1
 La garanzia di sussidi deve essere subordinata alla concessione del credito. I sussidi garantiti vengono versati solamente nel quadro dei crediti di preventivo approvati. *
-
-11
-
-710.110
 2
-
 Dopo la fine di ogni anno civile i servizi comunicano all'Amministrazione delle finanze lo stato dei sussidi garantiti, versati e ancora in sospeso per singoli progetti di
 terzi. Sono esclusi dall'obbligo di comunicazione: *
 a) * garanzie di sussidio per spese d'esercizio annuali ricorrenti di terzi;
@@ -590,7 +600,9 @@ b) * …
 3
 I servizi sono competenti per il versamento di sussidi garantiti o di sussidi da riversare, nonché di sussidi certi per legge o per contratto quanto a scopo, ammontare,
 anno in cui vengono versati e beneficiari. *
+12
 
+710.110
 6. Competenze
 Art. 37
 Dipartimento delle finanze e dei comuni
@@ -601,12 +613,7 @@ organizzare le finanze e la contabilità ed emanare le necessarie istruzioni;
 b)
 coordinare l'allestimento del preventivo, del piano finanziario continuo e del
 conto annuale.
-
-12
-
-710.110
 2
-
 Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse di diffida e di incasso, nonché le tasse determinanti per i rimborsi. Gli interessi di mora ammontano al massimo al sei per cento, le
 tasse di diffida al massimo a 30 franchi, per domande d'esecuzione al massimo a
 100 franchi e per domande di rigetto dell'opposizione al massimo a 200 franchi. *
@@ -615,10 +622,16 @@ Esso conferisce procure ad avvocati per rappresentare il Cantone in cause di cre
 Art. 38
 Procedura di corapporto
 1
-Nuovi affari, risposte a interventi parlamentari, nonché documentazione di consultazione con notevoli ripercussioni sulla gestione finanziaria del Cantone o dei comuni, nonché questioni di fondo in merito all'applicazione del diritto cantonale sulla gestione finanziaria vanno trasmessi per esame preliminare al Dipartimento delle finanze e dei comuni prima della decisione. Sono fatti salvi affari nell'ambito dell'ese cuzione del preventivo.
+Affari rilevanti in materia di diritto finanziario o affari del Governo, risposte a interventi parlamentari nonché documentazione di consultazione con notevoli ripercussioni sulla gestione finanziaria del Cantone o dei comuni vanno trasmessi dal dipartimento richiedente al Dipartimento delle finanze e dei comuni per esame preliminare prima del decreto governativo. Sono esclusi dalla procedura di corapporto affari nell'ambito dell'esecuzione del preventivo. *
 2
 Per la procedura di corapporto devono essere di regola concesse al Dipartimento
-delle finanze e dei comuni due settimane, in combinazione con messaggi quattro settimane.
+delle finanze e dei comuni due settimane, in combinazione con documentazione in
+consultazione e messaggi a destinazione del Gran Consiglio quattro settimane. *
+3
+Il corapporto viene aggiunto agli atti della richiesta relativi all'affare del Governo. *
+4
+Il Dipartimento delle finanze e dei comuni deve inoltre essere consultato per questioni di fondo relative all'applicazione del diritto sulla gestione finanziaria e in caso
+di nuova disciplina di competenze finanziarie considerevoli. *
 Art. 39
 Dipartimenti
 1
@@ -631,6 +644,10 @@ Per quanto riguarda i crediti, la Cancelleria dello Stato è equiparata a un dip
 La Commissione di vigilanza sugli avvocati e la Commissione notarile rientrano,
 per quanto riguarda i crediti, nella sfera di competenze del Dipartimento di giustizia,
 polizia e sanità.
+
+13
+
+710.110
 Art. 40
 Accordi di programma con la Confederazione
 1
@@ -645,23 +662,17 @@ controllano costantemente l'impiego dei crediti, inclusi gli impegni non ancora
 pagati, e sono competenti per il loro rispetto;
 b)
 garantiscono che le loro uscite ed entrate si fondino su una base giuridica sufficiente;
-
-13
-
-710.110
 c)
-d)
-e)
-f)
-g)
-
 garantiscono il rispetto dei principi della gestione finanziaria nell'impiego dei
 propri crediti e dei valori patrimoniali loro affidati;
+d)
 effettuano controlli sugli accantonamenti e sugli impegni eventuali;
+e)
 fanno valere i diritti finanziari nei confronti di terzi;
+f)
 tengono un inventario dei valori patrimoniali importanti;
+g)
 allestiscono e controllano i giustificativi delle fatture per quanto riguarda esattezza materiale e aritmetica.
-
 Art. 42
 Amministrazione di investimenti finanziari e debiti
 1
@@ -687,7 +698,12 @@ modifica di destinazione per lo sfruttamento adeguato della sostanza edificata
 esistente;
 e)
 è necessaria per la continuazione o lo scioglimento di contratti d'affitto esistenti, conclusi allo scopo di adempiere compiti statali; oppure se
+
+14
+
+710.110
 f)
+
 concerne le spese di pianificazione e di progettazione per la preparazione di
 un progetto.
 2
@@ -699,23 +715,18 @@ Delega di competenze in materia di uscite
 La competenza in materia di uscite è il diritto di contrarre impegni finanziari nel
 quadro di crediti di preventivo approvati. Essa spetta al Governo nella misura in cui
 per un impegno concreto non venga delegata dai capoversi seguenti, da un atto normativo o, nel caso singolo, da un decreto governativo. *
-
-14
-
-710.110
 2
-
-I dipartimenti decidono impegni una tantum fino a 300 000 franchi per unità e impegni annuali ricorrenti per un periodo di tre anni e oltre fino a 100 000 franchi per
+I dipartimenti decidono impegni una tantum fino a 500 000 franchi per unità e impegni annuali ricorrenti per un periodo di tre anni e oltre fino a 200 000 franchi per
 unità e anno. I dipartimenti possono decidere impegni indispensabili per la protezione contro i danni senza limiti di importo. *
 3
-I servizi decidono impegni una tantum fino a 50 000 franchi per unità e impegni
-annuali ricorrenti per un periodo di tre anni e oltre fino a 20 000 franchi per unità e
+I servizi decidono impegni una tantum fino a 100 000 franchi per unità e impegni
+annuali ricorrenti per un periodo di tre anni e oltre fino a 40 000 franchi per unità e
 anno. Essi sono competenti senza limiti di importo per gli impegni per i quali non è
 necessario un credito suppletivo conformemente all'articolo 20 capoverso 3 lettera a
 e lettera b della legge sulla gestione finanziaria. *
 4
 Senza disposizioni di altro tenore, a partire dal livello dei dipartimenti le competenze conformemente al capoverso 3 valgono anche per i conti di bilancio. Per uscite
-del finanziamento speciale strade questi importi raddoppiano. *
+del finanziamento speciale strade questi importi raddoppiano. I servizi sono competenti per uscite nel quadro di accordi di programma tra il Governo e la Confederazione fino ai limiti conformemente al capoverso 2 e i dipartimenti sono competenti senza limiti di importo. *
 5
 Se un impegno originariamente approvato viene superato di al massimo il 10 per
 cento, la competenza per l'autorizzazione dell'impegno aggiuntivo si determina in
@@ -737,7 +748,11 @@ e)
 la concessione e la revoca di mutui dei beni amministrativi;
 f)
 l'acquisto di partecipazioni, nonché l'assunzione di impegni eventuali.
+15
+
+710.110
 2
+
 Per la determinazione dell'importo rilevante delle uscite, un contratto, un mandato
 o un'ordinazione sono considerati di principio un'unità. Se più unità di questo tipo
 sono in stretta relazione oggettiva in modo tale che una di esse senza le altre non sarebbe adeguata o utilizzabile, esse possono essere sommate.
@@ -749,10 +764,6 @@ Vendita di beni materiali e locazioni
 Le competenze per la vendita di beni mobili, macchinari e veicoli dei beni amministrativi e la locazione di immobili si conformano all'articolo 44 capoversi 3 e 4.
 2
 La vendita o la locazione deve avvenire a condizioni di mercato.
-
-15
-
-710.110
 Art. 47
 Rinunce a entrate
 1
@@ -781,12 +792,21 @@ Art. 49
 Persone aventi diritto *
 1
 I responsabili dei servizi e i loro supplenti hanno diritto di autorizzare delle uscite
-per il loro settore. I dipartimenti possono concedere del tutto o in parte questo diritto
+per il loro settore. I responsabili dei servizi e i loro supplenti nonché le persone che
+hanno diritto di autorizzare delle uscite per i dipartimenti e la Cancelleria dello Stato
+conformemente al capoverso 2 possono concedere del tutto o in parte questo diritto
 anche ad altri collaboratori. *
+
+16
+
+710.110
 2
-I direttori dei dipartimenti, i segretari generali e il Cancelliere hanno il diritto di autorizzare delle uscite per il dipartimento rispettivamente per la Cancelleria dello Sta to, nonché per tutti i servizi e i settori loro subordinati. *
+
+I direttori dei dipartimenti, i segretari generali e il Cancelliere hanno il diritto di autorizzare delle uscite per il dipartimento rispettivamente per la Cancelleria dello Sta to, nonché per tutti i servizi e i settori loro subordinati. I dipartimenti rispettivamente
+la Cancelleria dello Stato possono concedere del tutto o in parte questo diritto anche
+ad altri collaboratori. *
 3
-Chi viene favorito da un'uscita, non ha in questo caso il diritto di autorizzare l'uscita e di impartire istruzioni. Chi approva un'uscita o chi da solo ha ordinato una prestazione, non ha in questo caso il diritto di impartire istruzioni. *
+Chi viene favorito da un'uscita, non ha in questo caso il diritto di autorizzare l'uscita e di impartire istruzioni. *
 4
 …*
 Art. 49a *
@@ -799,20 +819,18 @@ A eccezione dell'articolo 49 capoverso 3, le persone aventi diritto di autorizza
 delle uscite hanno anche il diritto di impartire istruzioni per il loro settore. D'accordo
 con l'Amministrazione delle finanze, i servizi determinano le altre persone aventi diritto di impartire istruzioni.
 
-16
-
-710.110
 8. Registrazioni contabili e pagamenti
 Art. 50
 Documenti giustificativi
 1
-Ogni documento giustificativo del versamento richiede la firma di due persone. Oltre ad attestare la correttezza materiale e aritmetica, esso deve essere provvisto della
-firma di una persona avente diritto di impartire istruzioni. Con la sua firma questa
-persona conferma che l'uscita è stata previamente approvata in modo corretto. Se
-l'importo approvato è superiore al limite conformemente all'articolo 44, va indicata
-la corrispondente base di delega. *
+Ogni documento giustificativo del versamento richiede la firma o l'approvazione
+elettronica di due persone. Oltre ad attestare la correttezza materiale e aritmetica, esso deve essere provvisto della firma o dell'approvazione elettronica di una persona
+avente diritto di impartire istruzioni. Con la sua firma o approvazione elettronica
+questa persona conferma che l'uscita è stata previamente approvata in modo corretto.
+Se l'importo approvato è superiore al limite conformemente all'articolo 44, va indicata la corrispondente base di delega. *
 2
-I documenti giustificativi di entrate necessitano di principio della firma di una persona avente diritto di impartire istruzioni. *
+I documenti giustificativi di entrate necessitano di principio della firma o
+dell'approvazione elettronica di una persona avente diritto di impartire istruzioni. *
 3
 Il documento giustificativo elettronico è equiparato al documento giustificativo
 cartaceo. *
@@ -823,6 +841,10 @@ Non sono ammessi anticipi. Sono fatti salvi anticipi stabiliti contrattualmente 
 usuali per il settore. Il Governo decide in merito a ulteriori eccezioni.
 2
 Pagamenti parziali possono essere effettuati nella misura in cui le prestazioni vengono fornite e dimostrate. Essi non possono superare gli impegni complessivi prevedibili del Cantone.
+
+17
+
+710.110
 Art. 52
 Obbligo di conservazione
 1
@@ -847,9 +869,6 @@ gestione finanziaria cantonale del 14 dicembre 2004.
 2
 Gli adeguamenti necessari delle ordinanze governative in relazione all'introduzione
 del MCA2 avvengono in un'ordinanza separata.
-17
-
-710.110
 Art. 55
 Entrata in vigore e termine transitorio
 1
@@ -1216,6 +1235,36 @@ Decisione
 25.02.2020
 25.02.2020
 11.08.2020
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
 
 20
 
@@ -1256,6 +1305,36 @@ Entrata in vigore
 31.12.2019
 31.12.2019
 01.09.2020
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Elemento
 Art. 14 cpv. 3
@@ -1294,6 +1373,36 @@ Allegato 1
 Art. 2a cpv. 1
 Art. 27 cpv. 1, c)
 Art. 2b cpv. 3, b)
+Art. 2a cpv. 3
+Art. 2b cpv. 2
+Art. 2b cpv. 3
+Art. 2b cpv. 3, b)
+Art. 3 cpv. 3
+Art. 4 cpv. 1
+Art. 4 cpv. 1, c)
+Art. 4 cpv. 1, e)
+Art. 8 cpv. 1
+Art. 8 cpv. 2
+Art. 9 cpv. 2
+Art. 11 cpv. 2
+Art. 11 cpv. 3
+Art. 11 cpv. 4
+Art. 13 cpv. 1, a)
+Art. 13 cpv. 1, b)
+Art. 13 cpv. 1bis
+Art. 15 cpv. 1
+Art. 16 cpv. 1
+Art. 24 cpv. 1
+Art. 28 cpv. 4
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 38 cpv. 1
+Art. 38 cpv. 2
+Art. 38 cpv. 3
+Art. 38 cpv. 4
+Art. 44 cpv. 2
+Art. 44 cpv. 3
+Art. 44 cpv. 4
 
 Cambiamento
 modifica
@@ -1329,6 +1438,36 @@ modifica
 modifica
 modifica
 contenuto modificato
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
 modifica
 modifica
 modifica
@@ -1370,6 +1509,79 @@ Rimando AGS
 2020-003
 2020-003
 2020-038
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+
+710.110
+Decisione
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+
+Entrata in vigore
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+
+Elemento
+Art. 49 cpv. 1
+Art. 49 cpv. 2
+Art. 49 cpv. 3
+Art. 50 cpv. 1
+Art. 50 cpv. 2
+Allegato 1
+
+Cambiamento
+modifica
+modifica
+modifica
+modifica
+modifica
+contenuto modificato
+
+Rimando AGS
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+
+21
 
 710.110
 
@@ -1380,27 +1592,46 @@ Art. 2
 Art. 2 cpv. 3
 Art. 2a
 Art. 2a cpv. 1
+Art. 2a cpv. 3
 Art. 2b
+Art. 2b cpv. 2
+Art. 2b cpv. 3
 Art. 2b cpv. 3, b)
+Art. 2b cpv. 3, b)
+Art. 3 cpv. 3
 Art. 4 cpv. 1
+Art. 4 cpv. 1
+Art. 4 cpv. 1, c)
 Art. 4 cpv. 1, d)
+Art. 4 cpv. 1, e)
 Art. 4 cpv. 1, e)
 Art. 7 cpv. 4
 Art. 8 cpv. 1
+Art. 8 cpv. 1
+Art. 8 cpv. 2
 Art. 9 cpv. 1
 Art. 9 cpv. 1, a)
 Art. 9 cpv. 1, b)
 Art. 9 cpv. 2
+Art. 9 cpv. 2
 Art. 10 cpv. 2
 Art. 11 cpv. 2
+Art. 11 cpv. 2
+Art. 11 cpv. 3
+Art. 11 cpv. 4
 Art. 12 cpv. 4
 Art. 12 cpv. 5
+Art. 13 cpv. 1, a)
+Art. 13 cpv. 1, b)
+Art. 13 cpv. 1bis
 Art. 14 cpv. 2
 Art. 14 cpv. 3
 Art. 14 cpv. 4
 Art. 14 cpv. 4bis
 Art. 14 cpv. 5
+Art. 15 cpv. 1
 Art. 16
+Art. 16 cpv. 1
 Art. 16 cpv. 1
 Art. 16 cpv. 1
 Art. 16 cpv. 2
@@ -1417,25 +1648,8 @@ Art. 22 cpv. 3
 Art. 23 cpv. 1, d)
 Art. 23 cpv. 1bis
 Art. 24
-Art. 24 cpv. 1
-Art. 24 cpv. 2
-Art. 25 cpv. 2
-Art. 27 cpv. 1
-Art. 27 cpv. 1, c)
-Art. 27 cpv. 1, c)
-Art. 28 cpv. 2
-Art. 28 cpv. 3, a)
-Art. 29 cpv. 2
-Art. 29 cpv. 3
-Art. 33 cpv. 2
-Art. 34
-Art. 34 cpv. 1
-Art. 34 cpv. 1
-Art. 34 cpv. 2
-Art. 34 cpv. 2, a)
-Art. 34 cpv. 2, b)
-Art. 34 cpv. 2, b)
-Art. 34 cpv. 2, c)
+
+22
 
 Decisione
 25.09.2012
@@ -1443,29 +1657,48 @@ Decisione
 15.12.2015
 19.12.2019
 25.02.2020
+20.08.2024
 19.12.2019
+20.08.2024
+20.08.2024
 11.08.2020
+20.08.2024
+20.08.2024
+19.12.2019
+20.08.2024
+20.08.2024
 19.12.2019
 19.12.2019
-19.12.2019
+20.08.2024
 16.12.2014
 16.12.2014
+20.08.2024
+20.08.2024
+19.12.2019
+19.12.2019
+19.12.2019
+19.12.2019
+20.08.2024
+19.12.2019
+19.12.2019
+20.08.2024
+20.08.2024
+20.08.2024
+19.12.2019
+19.12.2019
+20.08.2024
+20.08.2024
+20.08.2024
 19.12.2019
 19.12.2019
 19.12.2019
 19.12.2019
 19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
+20.08.2024
 15.12.2015
 15.12.2015
 19.12.2019
+20.08.2024
 15.12.2015
 19.12.2019
 15.12.2015
@@ -1480,25 +1713,6 @@ Decisione
 19.12.2019
 19.12.2019
 19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-16.12.2014
-16.12.2014
-25.02.2020
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-15.12.2015
-16.12.2014
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-19.12.2019
-15.12.2015
 
 Entrata in vigore
 01.12.2012
@@ -1506,29 +1720,48 @@ Entrata in vigore
 01.01.2016
 31.12.2019
 31.12.2019
+01.09.2024
 31.12.2019
+01.09.2024
+01.09.2024
 01.09.2020
+01.09.2024
+01.09.2024
+31.12.2019
+01.09.2024
+01.09.2024
 31.12.2019
 31.12.2019
-31.12.2019
+01.09.2024
 01.01.2015
 01.01.2015
+01.09.2024
+01.09.2024
+31.12.2019
+31.12.2019
+31.12.2019
+31.12.2019
+01.09.2024
+31.12.2019
+31.12.2019
+01.09.2024
+01.09.2024
+01.09.2024
+31.12.2019
+31.12.2019
+01.09.2024
+01.09.2024
+01.09.2024
 31.12.2019
 31.12.2019
 31.12.2019
 31.12.2019
 31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
+01.09.2024
 01.01.2016
 01.01.2016
 31.12.2019
+01.09.2024
 01.01.2016
 31.12.2019
 01.01.2016
@@ -1543,25 +1776,6 @@ Entrata in vigore
 31.12.2019
 31.12.2019
 31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-01.01.2015
-01.01.2015
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-01.01.2016
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-31.12.2019
-01.01.2016
 
 Cambiamento
 prima versione
@@ -1569,16 +1783,9 @@ modifica titolo
 modifica
 introduzione
 modifica
-introduzione
-modifica
-modifica
 modifica
 introduzione
-abrogazione
 modifica
-modifica
-introduzione
-introduzione
 modifica
 modifica
 modifica
@@ -1588,33 +1795,30 @@ modifica
 modifica
 modifica
 introduzione
-modifica
-modifica titolo
-modifica
-modifica
-introduzione
-modifica
 modifica
 abrogazione
-modifica
-modifica
-modifica
-introduzione
 modifica
 modifica
 abrogazione
 modifica
 introduzione
-modifica titolo
+introduzione
 modifica
 modifica
 modifica
 modifica
 modifica
+introduzione
+introduzione
 modifica
-abrogazione
 modifica
 modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+introduzione
 modifica
 modifica
 modifica titolo
@@ -1622,38 +1826,67 @@ modifica
 modifica
 modifica
 introduzione
-introduzione
+modifica
+modifica
+abrogazione
+modifica
+modifica
 modifica
 introduzione
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+modifica titolo
 
 Rimando AGS
 2015-050
 2015-050
 2019-035
 2020-003
+2024-023
 2019-035
+2024-023
+2024-023
 2020-038
+2024-023
+2024-023
+2019-035
+2024-023
+2024-023
 2019-035
 2019-035
-2019-035
+2024-023
 2014-039
 2014-039
+2024-023
+2024-023
+2019-035
+2019-035
+2019-035
+2019-035
+2024-023
+2019-035
+2019-035
+2024-023
+2024-023
+2024-023
+2019-035
+2019-035
+2024-023
+2024-023
+2024-023
 2019-035
 2019-035
 2019-035
 2019-035
 2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
+2024-023
 2015-050
 2015-050
 2019-035
+2024-023
 2015-050
 2019-035
 2015-050
@@ -1668,30 +1901,32 @@ Rimando AGS
 2019-035
 2019-035
 2019-035
-2019-035
-2019-035
-2019-035
-2014-039
-2014-039
-2020-003
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2015-050
-2014-039
-2015-050
-2015-050
-2015-050
-2015-050
-2019-035
-2015-050
-
-21
 
 710.110
 Elemento
+Art. 24 cpv. 1
+Art. 24 cpv. 1
+Art. 24 cpv. 2
+Art. 25 cpv. 2
+Art. 27 cpv. 1
+Art. 27 cpv. 1, c)
+Art. 27 cpv. 1, c)
+Art. 28 cpv. 2
+Art. 28 cpv. 3, a)
+Art. 28 cpv. 4
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 33 cpv. 2
+Art. 34
+Art. 34 cpv. 1
+Art. 34 cpv. 1
+Art. 34 cpv. 2
+Art. 34 cpv. 2, a)
+Art. 34 cpv. 2, b)
+Art. 34 cpv. 2, b)
+Art. 34 cpv. 2, c)
 Art. 34 cpv. 2, d)
 Art. 34 cpv. 3
 Art. 34 cpv. 4
@@ -1704,34 +1939,62 @@ Art. 36 cpv. 2, a)
 Art. 36 cpv. 2, b)
 Art. 36 cpv. 3
 Art. 37 cpv. 2
+Art. 38 cpv. 1
+Art. 38 cpv. 2
+Art. 38 cpv. 3
+Art. 38 cpv. 4
 Titolo 7.
 Art. 43 cpv. 1
 Art. 43 cpv. 2
 Art. 44 cpv. 1
 Art. 44 cpv. 2
 Art. 44 cpv. 2
+Art. 44 cpv. 2
 Art. 44 cpv. 3
 Art. 44 cpv. 3
+Art. 44 cpv. 3
+Art. 44 cpv. 4
 Art. 44 cpv. 4
 Art. 44 cpv. 5
 Art. 47 cpv. 1
 Art. 48 cpv. 3
 Art. 49
 Art. 49 cpv. 1
+Art. 49 cpv. 1
 Art. 49 cpv. 2
+Art. 49 cpv. 2
+Art. 49 cpv. 3
 Art. 49 cpv. 3
 Art. 49 cpv. 4
 Art. 49a
 Art. 50 cpv. 1
+Art. 50 cpv. 1
 Art. 50 cpv. 2
-Art. 50 cpv. 3
-Allegato 1
-Allegato 1
-Allegato 1
-
-22
 
 Decisione
+19.12.2019
+20.08.2024
+19.12.2019
+19.12.2019
+16.12.2014
+16.12.2014
+25.02.2020
+19.12.2019
+19.12.2019
+20.08.2024
+20.08.2024
+19.12.2019
+20.08.2024
+19.12.2019
+19.12.2019
+15.12.2015
+16.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+19.12.2019
+15.12.2015
 15.12.2015
 15.12.2015
 16.12.2014
@@ -1744,32 +2007,62 @@ Decisione
 16.12.2014
 16.12.2014
 15.02.2016
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
 19.12.2019
 19.12.2019
 19.12.2019
 16.12.2014
 16.12.2014
 19.12.2019
+20.08.2024
 16.12.2014
 19.12.2019
+20.08.2024
+19.12.2019
+20.08.2024
 19.12.2019
 19.12.2019
-19.12.2019
 16.12.2014
 16.12.2014
 16.12.2014
+20.08.2024
+16.12.2014
+20.08.2024
+16.12.2014
+20.08.2024
 16.12.2014
 16.12.2014
 16.12.2014
+20.08.2024
 16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-15.12.2015
-19.12.2019
 
 Entrata in vigore
+31.12.2019
+01.09.2024
+31.12.2019
+31.12.2019
+01.01.2015
+01.01.2015
+31.12.2019
+31.12.2019
+31.12.2019
+01.09.2024
+01.09.2024
+31.12.2019
+01.09.2024
+31.12.2019
+31.12.2019
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+31.12.2019
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2015
@@ -1782,32 +2075,62 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.07.2016
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 31.12.2019
 31.12.2019
 31.12.2019
 01.01.2015
 01.01.2015
 31.12.2019
+01.09.2024
 01.01.2015
 31.12.2019
+01.09.2024
+31.12.2019
+01.09.2024
 31.12.2019
 31.12.2019
-31.12.2019
 01.01.2015
 01.01.2015
 01.01.2015
+01.09.2024
+01.01.2015
+01.09.2024
+01.01.2015
+01.09.2024
 01.01.2015
 01.01.2015
 01.01.2015
+01.09.2024
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-31.12.2019
 
 Cambiamento
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+introduzione
 introduzione
 abrogazione
 modifica
@@ -1823,6 +2146,13 @@ modifica
 modifica
 modifica
 introduzione
+introduzione
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -1836,16 +2166,39 @@ modifica titolo
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
 abrogazione
 introduzione
 modifica
 modifica
-introduzione
-contenuto modificato
-contenuto modificato
-contenuto modificato
+modifica
 
 Rimando AGS
+2019-035
+2024-023
+2019-035
+2019-035
+2014-039
+2014-039
+2020-003
+2019-035
+2019-035
+2024-023
+2024-023
+2019-035
+2024-023
+2019-035
+2019-035
+2015-050
+2014-039
+2015-050
+2015-050
+2015-050
+2015-050
+2019-035
+2015-050
 2015-050
 2015-050
 2014-039
@@ -1858,59 +2211,111 @@ Rimando AGS
 2014-039
 2014-039
 2016-002
+2024-023
+2024-023
+2024-023
+2024-023
 2019-035
 2019-035
 2019-035
 2014-039
 2014-039
 2019-035
+2024-023
 2014-039
 2019-035
+2024-023
+2019-035
+2024-023
 2019-035
 2019-035
-2019-035
 2014-039
 2014-039
 2014-039
+2024-023
+2014-039
+2024-023
+2014-039
+2024-023
 2014-039
 2014-039
 2014-039
+2024-023
 2014-039
-2014-039
-2014-039
+
+23
+
+710.110
+Elemento
+Art. 50 cpv. 2
+Art. 50 cpv. 3
+Allegato 1
+Allegato 1
+Allegato 1
+Allegato 1
+
+24
+
+Decisione
+20.08.2024
+16.12.2014
+16.12.2014
+15.12.2015
+19.12.2019
+20.08.2024
+
+Entrata in vigore
+01.09.2024
+01.01.2015
+01.01.2015
+01.01.2016
+31.12.2019
+01.09.2024
+
+Cambiamento
+modifica
+introduzione
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+
+Rimando AGS
+2024-023
 2014-039
 2014-039
 2015-050
 2019-035
+2024-023
 
 710.110-A1
 
 Allegato 1: Struttura della contabilità (art. 17)
-(Stato 31 dicembre 2019)
+(stato 1° settembre 2024)
 
 1.
 
 Beni patrimoniali
 
-I beni patrimoniali vengono suddivisi come segue:
+I beni patrimoniali (BP) vengono suddivisi come segue:
 a) liquidità e investimenti di denaro a breve termine;
 b) crediti;
 c) investimenti finanziari a breve termine;
 d) delimitazioni contabili attive;
 e) scorte e lavori in corso;
 f) investimenti finanziari a lungo termine;
-g) investimenti materiali, inclusi immobili da acquisto preventivo;
+g) investimenti materiali e immateriali BP;
 h) crediti verso finanziamenti speciali e fondi nel capitale di terzi.
 
 2.
 
 Beni amministrativi
 
-I beni amministrativi vengono suddivisi come segue:
-a) investimenti materiali;
-b) investimenti immateriali;
-c) mutui;
-d) partecipazioni e capitali azionari;
+I beni amministrativi (BA) vengono suddivisi come segue:
+a) investimenti materiali BA;
+b) investimenti immateriali BA;
+c) mutui BA;
+d) partecipazioni e capitali azionari BA;
 e) contributi per investimenti.
 
 3.
@@ -1934,8 +2339,8 @@ g) impegni a favore di finanziamenti speciali e fondi nel capitale di terzi.
 Capitale proprio
 
 Il capitale proprio viene suddiviso come segue:
-a) impegni e anticipi a favore di finanziamenti speciali;
-b) fondi;
+a) finanziamenti speciali nel capitale proprio;
+b) fondi nel capitale proprio;
 c) prefinanziamenti;
 d) altro capitale proprio;
 e) eccedenza di bilancio / disavanzo di bilancio ripartiti in risultato annuale e risultati cumulati degli anni precedenti.
@@ -1944,27 +2349,27 @@ e) eccedenza di bilancio / disavanzo di bilancio ripartiti in risultato annuale 
 
 Documentazione del capitale proprio
 
-La documentazione del capitale proprio mostra le cause delle variazioni del capitale proprio.
+1 La documentazione del capitale proprio mostra le cause delle variazioni del capitale proprio.
 2 Vanno indicati dettagliatamente i seguenti conti di bilancio:
-a) impegni e anticipi a favore di finanziamenti speciali;
-b) fondi;
+a) finanziamenti speciali nel capitale proprio;
+b) fondi nel capitale proprio;
 c) prefinanziamenti;
 d) altro capitale proprio;
 e) eccedenza di bilancio / disavanzo di bilancio ripartiti in risultato annuale e risultati cumulati degli anni precedenti.
-1
 
 6.
 
 Specchietto degli accantonamenti
 
-1 Nello specchietto degli accantonamenti vanno indicati singolarmente tutti gli accantonamenti sostanziali.
+Nello specchietto degli accantonamenti vanno indicati singolarmente tutti gli accantonamenti sostanziali.
 2 Gli accantonamenti vanno articolati a seconda della categoria.
 3 Lo specchietto degli accantonamenti contiene:
 a) designazione del tipo di accantonamento;
 b) commento sul tipo di accantonamento;
 c) stato dell'importo degli accantonamenti alla fine dell'anno precedente in franchi;
 d) stato degli accantonamenti alla fine dell'anno corrente in franchi;
-e) commento in merito alla modifica dell'accantonamento.
+e) commento in merito alla modifica degli accantonamenti.
+1
 
 7.
 
@@ -1992,60 +2397,67 @@ senza sussidi a carico di finanziamenti speciali nel capitale di terzi.
 
 Specchietto degli investimenti
 
-1 Lo specchietto degli investimenti contiene la somma dei valori contabili degli investimenti e gli ammortamenti cumulati all'inizio e alla fine del periodo.
+Lo specchietto degli investimenti contiene la somma dei valori contabili degli investimenti e gli ammortamenti cumulati all'inizio e alla fine del periodo.
 2 I valori contabili lordi vanno coordinati in relazione ai seguenti movimenti:
 a) entrate;
 b) uscite e alienazioni;
 c) incrementi o diminuzioni durante il periodo, che risultano da nuove valutazioni,
 incrementi di valore o perdite di valore;
 d) ammortamenti;
-e) differenze di cambio;
-f) altri movimenti.
+e) altri movimenti.
+1
 
 9.
 
 Articolazione per tipi del conto economico
 
-Il conto economico comprende:
-a) le spese per il personale;
-b) le spese per beni e servizi e altre spese d'esercizio;
-c) gli ammortamenti dei beni amministrativi;
-d) le spese finanziarie;
-e) i versamenti in fondi e finanziamenti speciali;
-f) le spese di riversamento;
-g) i contributi da riversare;
-h) le spese straordinarie;
-i) le spese dovute a compensazioni interne;
-j) il gettito fiscale;
-k) i ricavi da regalie e concessioni;
-l) i ricavi e le tasse;
+Il conto economico comprende i seguenti tipi di spese e di ricavi:
+a) spese per il personale;
+b) spese per beni e servizi e altre spese d'esercizio;
+c) ammortamenti dei beni amministrativi;
+d) spese finanziarie;
+e) versamenti in fondi e finanziamenti speciali;
+f) spese di riversamento;
+g) contributi da riversare;
+h) spese straordinarie;
+i) compensazioni interne;
+j) gettito fiscale;
+k) regalie e concessioni;
+l) ricavi e tasse;
+m) ricavi diversi;
 3
 
 710.110-A1
-m) i ricavi diversi;
-n) i ricavi finanziari;
-o) i prelevamenti da fondi e finanziamenti speciali;
-p) i ricavi da riversamenti;
-q) i contributi da riversare;
-r) i ricavi straordinari;
-s) i ricavi dovuti a compensazioni interne;
+n)
+o)
+p)
+q)
+r)
+s)
 
 10.
+
+ricavi finanziari;
+prelevamenti da finanziamenti speciali e fondi;
+ricavi da riversamenti;
+contributi da riversare;
+ricavi straordinari;
+compensazioni interne;
 
 Articolazione per tipi del conto degli investimenti
 
 Il conto degli investimenti comprende:
-a) uscite per investimenti materiali;
+a) investimenti materiali;
 b) investimenti per conto di terzi;
 c) investimenti immateriali;
 d) mutui;
 e) partecipazioni e capitali azionari;
 f) contributi propri per investimenti;
 g) contributi per investimenti da riversare;
-h) investimenti straordinari;
-i) trasferimento di investimenti materiali nei beni patrimoniali;
-j) rimborsi;
-k) alienazione di investimenti immateriali;
+h) uscite straordinarie per investimenti;
+i) trasferimenti di investimenti materiali nei beni patrimoniali;
+j) rimborsi da uscite per investimenti per conto di terzi;
+k) trasferimento di investimenti immateriali nei beni patrimoniali;
 l) contributi per investimenti per conto proprio;
 m) restituzione di mutui;
 n) trasferimento di partecipazioni;
@@ -2066,33 +2478,37 @@ funzioni:
 4 Sanità
 5 Sicurezza sociale
 6 Trasporti e comunicazioni
-7 Protezione dell'ambiente e pianificazione territoriale
+7 Protezione dell'ambiente e assetto del territorio
+8 Economia pubblica
 
 4
 
 710.110-A1
-8
 9
 
 12.
 
-Economia pubblica
 Finanze e imposte
 
 Indicazioni supplementari
 
 In via supplementare, l'allegato contiene in particolare:
-a) l'articolazione funzionale del conto economico e del conto degli investimenti;
-b) un elenco degli investimenti finanziari;
-c) un elenco degli immobili;
-d) un elenco degli impegni nei confronti di finanziamenti speciali e di fondi nel
+a) i principi contabili;
+b) l'articolazione funzionale del conto economico e del conto degli investimenti;
+c) un elenco degli investimenti finanziari;
+d) un elenco degli immobili;
+e) un elenco degli impegni nei confronti di finanziamenti speciali e di fondi nel
 capitale di terzi;
-e) la presentazione del capitale proprio allargato;
-f) la presentazione degli strumenti finanziari derivati in sospeso;
-g) indicazioni relative a eventi dopo la data di chiusura del bilancio;
-h) lo stato dell'utilizzo dei crediti d'impegno;
-i) un elenco dei beneficiari di sussidi cantonali superiori a 3 milioni di franchi;
-j) il riepilogo degli accordi di programma con la Confederazione;
-k) gli indicatori finanziari.
+f) finanziamento speciale perequazione finanziaria per i comuni e finanziamento
+speciale strade;
+g) la presentazione del capitale proprio allargato;
+h) i crediti eventuali non quantificabili;
+i) la presentazione degli strumenti finanziari derivati in sospeso;
+j) le prestazioni di sicurezza e cauzioni d'affitto;
+k) indicazioni relative a eventi dopo la data di chiusura del bilancio;
+l) lo stato dell'utilizzo dei crediti d'impegno;
+m) un elenco dei beneficiari di sussidi cantonali superiori a tre milioni di franchi;
+n) il riepilogo degli accordi di programma con la Confederazione;
+o) gli indicatori finanziari.
 
 5
