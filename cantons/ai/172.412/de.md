@@ -3,155 +3,98 @@ jurisdiction: "AI"
 number: "172.412"
 title: "Standeskommissionsbeschluss über die Wahlen der Arbeitgebervertreter in die Verwaltungskommission der Kantonalen Versicherungskasse"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6190/de"
+version: "2024-09-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.412/versions/2304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1637"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 172.412
 
-Standeskommissionsbeschluss über die
-Wahlen der Arbeitgebervertreter in die
-Verwaltungskommission der Kantonalen
-Versicherungskasse
-vom 11. November 2014 (Stand 1. Januar 2015)
+Standeskommissionsbeschluss über die Wahlen der Arbeitgebervertreter in die Verwaltungskommission der Kantonalen Versicherungskasse
+
+vom 11.11.2014 (Stand 01.09.2024)
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
+
 gestützt auf Art. 3 Abs. 2 der Verordnung über die Kantonale Versicherungskasse vom 24. Juni 2013,
+
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Die Standeskommission wählt drei Arbeitgebervertreter1) in die Verwaltungskommission der Kantonalen Versicherungskasse.
-1
+<sup>1</sup> Die Standeskommission wählt drei Arbeitgebervertreter[^1] in die Verwaltungskommission der Kantonalen Versicherungskasse.
 
-Zwei Arbeitgebervertreter werden durch die Standeskommission als Vertreter des Kantons gestellt.
-2
+<sup>2</sup> Mindestens ein und höchstens zwei Arbeitgebersitze werden mit Mitgliedern der Standeskommission als Vertreter des Kantons besetzt. \*
 
-3
+<sup>3</sup> Die übrigen Sitze werden mit Vertretern der angeschlossenen Arbeitgeber besetzt. \*
 
-Ein Sitz wird mit einem Vertreter der angeschlossenen Arbeitgeber besetzt.
+<sup>4</sup> Die angeschlossenen Arbeitgeber haben für ihre Vertreter das Vorschlagsrecht. \*
 
-Art. 2
+###### Art. 2 Anforderungen
 
-Anforderungen
+<sup>1</sup> Kandidaten haben die gesetzlichen Anforderungen für die Verwaltung von Vorsorgeeinrichtungen zu erfüllen.
 
-Kandidaten haben die gesetzlichen Anforderungen für die Verwaltung von
-Vorsorgeeinrichtungen zu erfüllen.
-1
+<sup>2</sup> Sie legen der Wahlbehörde vor der Wahl einen Strafregister- und einen Betreibungsregisterauszug vor.
 
-Sie legen der Wahlbehörde vor der Wahl einen Strafregister- und einen Betreibungsregisterauszug vor.
-2
+<sup>3</sup> Die Standeskommission kann im Rahmen eines Mandatsbeschriebs weitere Anforderungen festlegen. \*
 
-Art. 3
+###### Art. 3 Wiederwahl und Mandatsende \*
 
-Vorgehen
+<sup>1</sup> Arbeitgebervertreter können wiedergewählt werden. Ohne Rücktritt gelten sie als vorgeschlagen. \*
 
-1
+<sup>2</sup> Rücktritte sind mit einer Frist von 90 Tagen auf das Ende eines Monats der Geschäftsstelle der Versicherungskasse zuhanden der Standeskommission einzureichen. \*
 
-Arbeitgebervertreter können wiedergewählt werden.
+<sup>2a</sup> Ist das Mandat als Arbeitgebervertreter an die Mitgliedschaft in einer Behörde gebunden, endet das Mandat mit dem Ausscheiden aus der Behörde. \*
 
-1)
+<sup>3</sup> Die Geschäftsstelle teilt den angeschlossenen Arbeitgebern den Rücktritt ihres Vertreters umgehend mit und informiert die Standeskommission.
 
-Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+<sup>4</sup> Angeschlossene Arbeitgeber können der Geschäftsstelle innert 30 Tagen nach der Mitteilung eines Rücktritts oder nach dem Ausscheiden eines Vertreters aus der Verwaltungskommission Wahlvorschläge melden. \*
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 4 Mitteilungen
 
-172.412
+<sup>1</sup> Die Ratskanzlei sorgt für die Mitteilung der Wahlen an die Versicherungskasse, die Arbeitgeber, die Gewählten und die übrigen Kandidaten.
 
-Kanton Appenzell Innerrhoden
+###### Art. 5 \* …
 
-Rücktritte sind bis spätestens 90 Tage vor Ablauf der Amtsperiode bei der
-Geschäftsstelle der Versicherungskasse zuhanden der Standeskommission
-einzureichen. Ohne Rücktritte gelten Bisherige für die neue Amtsperiode als
-vorgeschlagen.
-2
+###### Art. 6 Inkrafttreten
 
-Die Geschäftsstelle teilt den angeschlossenen Arbeitgebern den Rücktritt
-ihres Vertreters umgehend mit und informiert die Standeskommission.
-3
+<sup>1</sup> Dieser Beschluss tritt am 1. September 2024 in Kraft. \*
 
-Angeschlossene Arbeitgeber können der Geschäftsstelle bis 60 Tage vor
-Ablauf der Amtsperiode Wahlvorschläge für ihren Vertreter melden.
-4
+cGS -
 
-Art. 4
+# Änderungstabelle – Nach Beschluss
 
-Mitteilungen
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 11.11.2014 | 01.01.2015 | Erlass | Erstfassung | - |
+| 11.11.2014 | 01.09.2024 | Art. 1 Abs. 2 | geändert | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 1 Abs. 3 | geändert | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 1 Abs. 4 | eingefügt | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 2 Abs. 3 | eingefügt | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 3 | Titel geändert | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 3 Abs. 1 | geändert | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 3 Abs. 2 | geändert | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 3 Abs. 2a | eingefügt | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 3 Abs. 4 | geändert | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 5 | aufgehoben | 2024-21 |
+| 11.11.2014 | 01.09.2024 | Art. 6 Abs. 1 | geändert | 2024-21 |
 
-Die Ratskanzlei sorgt für die Mitteilung der Wahlen an die Versicherungskasse, die Arbeitgeber, die Gewählten und die übrigen Kandidaten.
-1
+# Änderungstabelle – Nach Artikel
 
-Art. 5
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 11.11.2014 | 01.01.2015 | Erstfassung | - |
+| Art. 1 Abs. 2 | 11.11.2014 | 01.09.2024 | geändert | 2024-21 |
+| Art. 1 Abs. 3 | 11.11.2014 | 01.09.2024 | geändert | 2024-21 |
+| Art. 1 Abs. 4 | 11.11.2014 | 01.09.2024 | eingefügt | 2024-21 |
+| Art. 2 Abs. 3 | 11.11.2014 | 01.09.2024 | eingefügt | 2024-21 |
+| Art. 3 | 11.11.2014 | 01.09.2024 | Titel geändert | 2024-21 |
+| Art. 3 Abs. 1 | 11.11.2014 | 01.09.2024 | geändert | 2024-21 |
+| Art. 3 Abs. 2 | 11.11.2014 | 01.09.2024 | geändert | 2024-21 |
+| Art. 3 Abs. 2a | 11.11.2014 | 01.09.2024 | eingefügt | 2024-21 |
+| Art. 3 Abs. 4 | 11.11.2014 | 01.09.2024 | geändert | 2024-21 |
+| Art. 5 | 11.11.2014 | 01.09.2024 | aufgehoben | 2024-21 |
+| Art. 6 Abs. 1 | 11.11.2014 | 01.09.2024 | geändert | 2024-21 |
 
-Übergang
-
-Die für 2015 bis 2018 gewählten Arbeitgebervertreter bleiben im Amt. Allfällige Ersatzwahlen sowie die Wahl für die Amtsperiode 2019 bis 2022 werden nach neuem Recht vorgenommen.
-1
-
-Art. 6
-1
-
-2
-
-Inkrafttreten
-
-Dieser Beschluss tritt am 1. Januar 2015 in Kraft.
-
-172.412
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-11.11.2014
-
-01.01.2015
-
-Erlass
-
-Erstfassung
-
--
-
-3
-
-172.412
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-11.11.2014
-
-01.01.2015
-
-Erstfassung
-
--
-
-4
+[^1]: Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
