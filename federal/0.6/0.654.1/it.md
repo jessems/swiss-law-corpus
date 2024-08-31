@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20240601-it-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20240901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo multilaterale <br>tra autorità competenti concernente lo scambio <br>di
 
 Concluso il 27 gennaio 2016<br>Approvato dall’Assemblea federale il 16 giugno 2017[^1]<br>Entrato in vigore il 1° dicembre 2017
 
-(Stato 1° giugno 2024)
+(Stato 1° settembre 2024)
 
 Considerato che le Giurisdizioni dei firmatari dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese («Accordo») sono le Parti della Convenzione sulla reciproca assistenza amministrativa in materia fiscale o della stessa Convenzione sulla reciproca assistenza amministrativa in materia fiscale così come emendata dal Protocollo («Convenzione»)[^2] oppure i territori compresi da questa Convenzione o che hanno firmato o espresso la loro intenzione di firmare la Convenzione e riconosciuto che la Convenzione deve essere in vigore ed effettiva nei loro confronti prima che vi sia il primo scambio automatico delle rendicontazioni Paese per Paese;
 
@@ -148,12 +148,13 @@ Salvo se stabilito diversamente nell’Accordo, il Segretariato dell’Organo di
 
 Fatto in francese e in inglese, entrambi i testi facenti ugualmente fede.
 
-Campo d’applicazione il 1° giugno 2024
+Campo d’applicazione il 1° settembre 2024
 
 La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese verso gli Stati e i territori seguenti conformemente al paragrafo 2 della sezione 8 del presente Accordo:
 
 |  | Con effetto dal |
 |---|---|
+| Albania | 1° gennaio 2024 |
 | Andorra | 1° gennaio 2018 |
 | Anguilla | 1° gennaio 2018* |
 | Arabia Saudita | 1° gennaio 2018 |
@@ -242,10 +243,11 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Tunisia | 1° gennaio 2018* |
 | Turchia | 1° gennaio 2019 |
 | Turks e Caicos, Isole | 1° gennaio 2018* |
+| Ucraina | 1° gennaio 2024 |
 | Ungheria | 1° gennaio 2018 |
 | Uruguay | 1° gennaio 2018** |
 | Vergini Britanniche, Isole | 1° gennaio 2018* |
-| * Questi Stati e territori applicano sistematicamente lo scambio automatico di informazioni senza che vi sia reciprocità sulla base di una notifica secondo il paragrafo 1 b) della sezione 8 dell’Accordo multilaterale. Questo significa che essi non ricevono rendicontazioni Paese per Paese da parte della Svizzera, ma gliele trasmettono.** Incluse le rendicontazioni Paese per Paese fornite su base volontaria in Svizzera per i periodi fiscali 2016 e 2017 in conformità alla dichiarazione relativa alla data effettiva per lo scambio di informazioni previsto dall’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese[^5]. |  |
+| * Questi Stati e territori applicano sistematicamente lo scambio automatico di informazioni senza che vi sia reciprocità sulla base di una notifica secondo il paragrafo 1 b) della sezione 8 dell’Accordo multilaterale. Questo significa che essi non ricevono rendicontazioni Paese per Paese da parte della Svizzera, ma gliele trasmettono.** Incluse le rendicontazioni Paese per Paese fornite in Svizzera su base volontaria per i periodi fiscali 2016 e 2017 in conformità alla dichiarazione relativa alla data effettiva per lo scambio di informazioni previsto dall’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese[^5]. |  |
 
 [^1]: RU 2017 7243
 [^2]: RS 0.652.1
