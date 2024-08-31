@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238286/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.1
 
 Mittelschulgesetz
-vom 12. Juni 1980 (Stand 1. Januar 2024)
+vom 12. Juni 1980 (Stand 1. September 2024)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. September 19791 Kenntnis genommen und
@@ -927,6 +927,16 @@ Art. 69*
 …
 
 215.1
+Art. 69bis*
+
+Gesundheitspolizeiliche Massnahmen
+
+Im Fall einer besonderen oder ausserordentlichen Lage nach Art. 6 oder 7 des
+eidgenössischen Epidemiengesetzes vom 28. September 20126 ordnet die Regierung befristete und gesamtkantonal geltende gesundheitspolizeiliche Massnahmen
+in den Mittelschulen zur Abwehr und Bekämpfung übertragbarer Krankheiten
+und anderer Gefährdungen der Gesundheit an.
+1
+
 2. Bildungsrat*
 Art. 70*
 
@@ -943,7 +953,7 @@ Der Bildungsrat leitet und beaufsichtigt die Mittelschulen.*
 …*
 
 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm
-die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung6 und des Bildungsauftrags nach Art. 3 dieses Gesetzes.*
+die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung7 und des Bildungsauftrags nach Art. 3 dieses Gesetzes.*
 2bis
 
 Er arbeitet in Zusammenarbeit mit den zuständigen Stellen des Kantons Steuerungswissen in Monitoringberichten auf. Regierung und Kantonsrat nehmen von
@@ -980,12 +990,14 @@ Art. 75
 
 Stellung und Aufgaben
 
-Das zuständige Departement7 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.*
+Das zuständige Departement8 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.*
 1
 
 6
 7
+8
 
+SR 818.101.
 Art. 10 KV, sGS 111.1.
 Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
 
@@ -1001,7 +1013,7 @@ Art. 76
 Grundsatz
 
 Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des
-Gesetzes über die Verwaltungsrechtspflege8, soweit dieses Gesetz nichts anderes
+Gesetzes über die Verwaltungsrechtspflege9, soweit dieses Gesetz nichts anderes
 bestimmt.
 1
 
@@ -1052,7 +1064,7 @@ b) Ausbildung und Abschluss jenen der staatlichen Mittelschulen gleichwertig
 sind;
 1
 
-8
+9
 
 16
 
@@ -1147,11 +1159,11 @@ e) die Disziplinarordnung für Schülerinnen und Schüler.
 
 Art. 86
 
-9
+10
 
 Art. 87
 
-10
+11
 
 Art. 88*
 
@@ -1165,12 +1177,12 @@ Art. 89
 
 Vollzugsbeginn
 
-Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule11 in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.*
+Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule12 in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.*
 1
 
-9
 10
 11
+12
 
 18
 
@@ -1663,8 +1675,8 @@ Gliederungstitel 6.1.
 Art. 67, Abs. 1
 Art. 68, Abs. 1
 Art. 69
+Art. 69bis
 Gliederungstitel 6.2.
-Art. 70
 
 Änderungstyp
 geändert
@@ -1706,7 +1718,7 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
+eingefügt
 geändert
 
 nGS-Fundstelle
@@ -1810,8 +1822,8 @@ keine Angabe
 30–89
 30–89
 47–38
+2024-025
 2019-045
-47–38
 
 08.08.2023
 08.08.2023
@@ -1827,8 +1839,8 @@ keine Angabe
 06.04.1995
 06.04.1995
 29.11.2011
+25.06.2024
 14.08.2018
-29.11.2011
 
 01.01.2024
 01.01.2024
@@ -1844,13 +1856,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.09.2024
 01.06.2020
-keine Angabe
 
 21
 
 215.1
 Bestimmung
+Art. 70
 Art. 70, Abs. 1
 Art. 70, Abs. 2
 Art. 70, Abs. 2bis
@@ -1883,6 +1896,7 @@ Art. 89, Abs. 1
 
 Änderungstyp
 geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1913,6 +1927,7 @@ geändert
 geändert
 
 nGS-Fundstelle
+47–38
 2019-045
 2019-045
 2019-045
@@ -1932,6 +1947,7 @@ nGS-Fundstelle
 2019-045
 
 Erlassdatum
+29.11.2011
 14.08.2018
 14.08.2018
 14.08.2018
@@ -1951,6 +1967,7 @@ Erlassdatum
 14.08.2018
 
 Vollzugsbeginn
+keine Angabe
 01.06.2020
 01.06.2020
 01.06.2020
@@ -2017,7 +2034,6 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
 16-17
@@ -2028,7 +2044,6 @@ nGS-Fundstelle
 29–31
 30–89
 30-89
-30–89
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -2040,13 +2055,11 @@ Erlassdatum
 12.08.1993
 06.04.1995
 06.04.1995
-06.04.1995
 
 22
 
 Vollzugsbeginn
 01.08.1981
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2064,10 +2077,10 @@ Art. 4
 Art. 71
 Art. 30, Abs. 2
 Gliederungstitel 6.1.
-Art. 67, Abs. 1
 
 215.1
 Erlassdatum
+06.04.1995
 06.04.1995
 06.04.1995
 06.04.1995
@@ -2100,8 +2113,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 67, Abs. 1
 Art. 68, Abs. 1
 Art. 75, Abs. 1
 Art. 82, Abs. 2
@@ -2177,9 +2192,7 @@ Art. 51
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
 
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2203,7 +2216,6 @@ Art. 6
 Art. 7
 Art. 11
 Art. 22
-Art. 23
 
 Änderungstyp
 geändert
@@ -2211,6 +2223,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -2242,7 +2255,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2250,6 +2262,7 @@ geändert
 geändert
 
 nGS-Fundstelle
+30–89
 30–89
 30–89
 30–89
@@ -2291,12 +2304,12 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47–38
 
 23
 
 215.1
 Erlassdatum
+29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -2351,8 +2364,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 23
 Art. 24
 Art. 25
 Art. 26
@@ -2396,9 +2411,7 @@ Art. 53
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
 
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2432,11 +2445,11 @@ Art. 64
 Art. 65
 Art. 66
 Art. 66bis
-Art. 69
 
 24
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -2479,7 +2492,6 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
 
 nGS-Fundstelle
 47–38
@@ -2489,16 +2501,17 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47-38
-47–38
-47–38
-47–38
 47–38
 47-38
 47–38
 47–38
 47–38
 47–38
+47-38
+47–38
+47–38
+47–38
+47–38
 47–38
 47–38
 47–38
@@ -2520,7 +2533,6 @@ nGS-Fundstelle
 47–38
 47–38
 47-38
-47–38
 47–38
 47–38
 47–38
@@ -2528,6 +2540,7 @@ nGS-Fundstelle
 
 215.1
 Erlassdatum
+29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -2574,6 +2587,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2592,6 +2606,7 @@ keine Angabe
 01.06.2020
 
 Bestimmung
+Art. 69
 Art. 70
 Art. 73
 Art. 74
@@ -2634,9 +2649,7 @@ Art. 35
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
 
-01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -2660,9 +2673,9 @@ Art. 70, Abs. 3
 Art. 72, Abs. 1
 Art. 77, Abs. 1
 Art. 78, Abs. 1
-Art. 80
 
 Änderungstyp
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -2704,9 +2717,9 @@ eingefügt
 geändert
 geändert
 geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
+47–38
 47–38
 47–38
 47–38
@@ -2748,12 +2761,14 @@ nGS-Fundstelle
 2019-045
 2019-045
 2019-045
-2019-045
 
 25
 
 215.1
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+14.08.2018
+01.06.2020
+Art. 80
 14.08.2018
 14.08.2018
 08.08.2023
@@ -2764,7 +2779,6 @@ Erlassdatum
 08.08.2023
 08.08.2023
 
-Vollzugsbeginn
 01.06.2020
 01.06.2020
 01.01.2024
@@ -2775,7 +2789,6 @@ Vollzugsbeginn
 01.01.2024
 01.01.2024
 
-Bestimmung
 Art. 80, Abs. 1
 Art. 81, Abs. 2
 Art. 29, Abs. 1
@@ -2793,6 +2806,7 @@ Art. 64
 08.08.2023
 08.08.2023
 08.08.2023
+25.06.2024
 
 01.01.2024
 01.01.2024
@@ -2801,6 +2815,7 @@ Art. 64
 01.01.2024
 01.01.2024
 01.01.2024
+01.09.2024
 
 Art. 64, Abs. 1
 Art. 64, Abs. 2
@@ -2809,10 +2824,12 @@ Art. 65, Abs. 2
 Art. 66, Abs. 1
 Art. 66bis, Abs. 1
 Art. 66bis, Abs. 2
+Art. 69bis
 
 26
 
 Änderungstyp
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -2829,10 +2846,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 2019-045
 2019-045
+2019-045
 2023-057
 2023-057
 2023-057
@@ -2847,3 +2866,4 @@ nGS-Fundstelle
 2023-057
 2023-057
 2023-057
+2024-025
