@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.3"
 title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/244685/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ obligatorischen Schulzeit und der
 allgemeinen Mittelschule und
 Berufsfachschule
 (GBOS)
-vom 14.09.2011 (Stand 01.09.2022)
+vom 14.09.2011 (Stand 01.09.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der
@@ -568,30 +568,45 @@ Dauer der Unterrichtslektion
 
 Eine Unterrichtslektion dauert 45 Minuten.
 
-2.2 Kindergarten- und Primarstufe
+2.2 Primarstufe *
 Art. 29
 
 Anzahl Unterrichtslektionen
 
-Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 33
-wöchentlichen Unterrichtslektionen. *
+Die Unterrichtszeit in Anwesenheit der Schüler entspricht 30 wöchentlichen
+Unterrichtslektionen. *
 1
 
 Lehrpersonen, deren wöchentlicher Stundenplan über jenem der Schüler
-liegt (Kindergarten, 1.-2. Primarschule), müssen Zusatztätigkeiten wahrnehmen, die ihnen von der Schuldirektion anvertraut werden, um eine Äquivalenz der Unterrichtszeit in Anwesenheit der Schüler zu erlangen. Falls eine
-Lehrperson auf die Zusatztätigkeiten verzichtet, wird ihr Gehalt entsprechend gekürzt.
+liegt, müssen Zusatztätigkeiten wahrnehmen, die ihnen von der Schuldirektion anvertraut werden, um eine Äquivalenz der Unterrichtszeit in Anwesenheit der Schüler zu erlangen. Falls eine Lehrperson auf die Zusatztätigkeiten
+verzichtet, wird ihr Gehalt entsprechend gekürzt. *
 2
+
+Art. 29a * Mehrjahresdurchschnitt
+Auf ausdrückliches Gesuch der Schuldirektion hin kann das Departement
+für eine diplomierte vollamtliche Lehrperson die Herabsetzung oder die Erhöhung der wöchentlichen Unterrichtszeit um maximal 2 wöchentliche Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die Besoldung
+hat.
+1
 
 11
 
 405.3
+Der Mehrjahresdurchschnitt muss innerhalb der 3 folgenden Schuljahre
+wiederhergestellt werden. Die Abweichungen von diesem Durchschnitt, die
+von besonderen Umständen herrühren, geben jedoch kein Anrecht auf eine
+finanzielle Entschädigung.
+2
+
+In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung des Mehrjahresdurchschnitts bewilligen.
+3
+
 2.3 Sekundarstufe I
 Art. 30
 
 Anzahl Unterrichtslektionen
 
-Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 26
-wöchentlichen Unterrichtslektionen.
+Die Unterrichtszeit in Anwesenheit der Schüler entspricht 25 wöchentlichen
+Unterrichtslektionen. *
 1
 
 Art. 31
@@ -623,6 +638,9 @@ Unterrichtslektionen.
 Für die Sportlehrer entspricht die Unterrichtszeit in Anwesenheit der Schüler 26 wöchentlichen Unterrichtslektionen. *
 2
 
+12
+
+405.3
 Art. 33
 
 Mehrjahresdurchschnitt
@@ -632,9 +650,6 @@ für eine diplomierte vollamtliche Lehrperson die Herabsetzung oder die Erhöhun
 Unterrichtslektionen bewilligen, ohne dass dies einen Einfluss auf die Besoldung hat.
 1
 
-12
-
-405.3
 Der Mehrjahresdurchschnitt muss innerhalb der drei folgenden Schuljahre
 wieder hergestellt werden. Die Abweichungen von diesem Durchschnitt, die
 von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine finanzielle Entschädigung.
@@ -672,6 +687,9 @@ von besondern Umständen herrühren, geben jedoch kein Anrecht auf eine finanzie
 In ganz besonderen Fällen kann das Departement eine flexiblere Anwendung des Mehrjahresdurchschnitts bewilligen.
 3
 
+13
+
+405.3
 Art. 36
 
 Teilbesoldung
@@ -683,9 +701,6 @@ Die betroffenen Berufsfachschullehrpersonen werden proportional zu ihrer
 wöchentlichen Unterrichtszeit entlöhnt.
 2
 
-13
-
-405.3
 Art. 37
 
 Besoldung pro Unterrichtslektion
@@ -726,6 +741,9 @@ Tagen nach abgeschlossener obligatorischer oder freiwilliger Dienstpflicht
 die Meldekarte für Lohnausfallentschädigung zustellen.
 2
 
+14
+
+405.3
 Art. 40
 
 Arztzeugnis
@@ -741,9 +759,6 @@ Bei Bedarf kann die zuständige Dienststelle des Departements im gleichen
 Sinn intervenieren.
 2
 
-14
-
-405.3
 Bei längerer Abwesenheit muss die Lehrperson alle drei Monate ein neues
 ärztliches Zeugnis vorweisen.
 3
@@ -783,6 +798,9 @@ Die Berechnung der Schuldirektionszeit setzt sich aus mehreren Kriterien
 Betreuung der Kinder mit Stützunterricht und/oder Schülerhilfe usw.) zusammen.
 1
 
+15
+
+405.3
 Die Verordnung über die Schuldirektionen legt die Modalitäten betreffend
 die personellen Ressourcen fest, die für die pädagogischen und administrativen Aufgaben nötig sind.
 2
@@ -795,9 +813,6 @@ Die Gemeinden oder Gemeindeverbände müssen die Infrastruktur, die
 administrativen und logistischen Ressourcen gemäss den in der entsprechenden Verordnung definierten Bedingungen zur Verfügung stellen.
 1
 
-15
-
-405.3
 4 Schuldirektion der allgemeinen Mittelschulen und
 Berufsfachschulen
 Art. 45
@@ -838,6 +853,9 @@ Das vorliegende Gesetz tritt auf das Schuljahr 2012-2013 in Kraft.
 
 …*
 
+16
+
+405.3
 Das Inkrafttreten der Artikel 32 und 34 wird spätestens auf Anfang des
 Schuljahres 2015-2016 festgelegt.
 3
@@ -845,14 +863,18 @@ Schuljahres 2015-2016 festgelegt.
 Die Besoldungstabelle für das Lehrpersonal der Sekundarstufe I muss spätestens Ende des Schuljahres 2013-2014 überprüft werden.
 4
 
-16
-
-405.3
 T1 Übergangsbestimmung von der Änderung vom 12. Mai
 2022 *
 Art. T1-1 *
 Sieht eine Anstellungsverfügung oder ein Entscheid über einen Funktionswechsel, der eine Lohnerhöhung des Lehrpersonals für das Schuljahr
 2022/2023 zur Folge hat, eine Kürzung des Anfangslohns im Sinne von Artikel 3a des vorliegenden Gesetzes vor, so wird diese Kürzung mit dem Inkrafttreten der Änderung vom 12. Mai 2022 hinfällig.
+1
+
+T2 Übergangsbestimmung von der Änderung vom 15. März
+2024 *
+Art. T2-2 *
+Um einem Lehrkräftemangel entgegenzuwirken, kann der Staatsrat innerhalb von 5 Jahren nach Inkrafttreten dieser Änderung die Anforderungen an
+die Titel/Diplome des Lehrpersonals lockern.
 1
 
 A1 Anhang 1 zu Artikel 2
@@ -862,6 +884,9 @@ Lohntabelle der Lehrpersonen
 
 1
 
+17
+
+405.3
 Stufe
 
 Diplome
@@ -909,21 +934,6 @@ Fr. 57'694
 
 Fr. 83'656
 
-17
-
-405.3
-Stufe
-
-Diplome
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
-
 Primarstufe Kantonales Diplom in schulischer
 Heilpädagogik
 
@@ -947,6 +957,15 @@ Fr. 130'477
 
 Stufe
 
+Diplome
+
+Sekundarstufe Universitärer
+1 (OS)
+Bachelor mit
+Unterrichtsfach
+
+18
+
 Lohnklasse Jahreslohn
 inkl. 13. Monatslohn
 (min. 100%)
@@ -955,16 +974,24 @@ Jahreslohn
 inkl. 13. Monatslohn
 (max. 145%)
 
-Sekundarstufe Universitärer
-1 (OS)
-Bachelor mit
-Unterrichtsfach
-
 14
+
+Fr. 130'477
 
 Fr. 89'984
 
-Fr. 130'477
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(max. 145%)
 
 Sekundarstufe Bachelor FH
 1 (OS)
@@ -994,23 +1021,6 @@ Fr. 89'984
 
 Fr. 130'477
 
-18
-
-Diplome
-
-405.3
-Stufe
-
-Diplome
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
-
 Sekundarstufe Bachelor FH 14
 1 (OS)
 in einem
@@ -1038,11 +1048,24 @@ Diplom in
 schulischer
 Heilpädagogik
 
-17
-
 Fr. 80'158
 
 Fr. 116'229
+
+17
+
+19
+
+405.3
+Stufe
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(max. 145%)
 
 Sekundarstufe Kantonales
 1 (OS)
@@ -1078,20 +1101,8 @@ Fr. 78'277
 
 Fr. 113'502
 
-19
-
-405.3
-Stufe
-
-Diplome
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
+Sekundarstufe Eidgenössi1 (OS)
+scher Fachausweis
 
 15
 
@@ -1109,11 +1120,22 @@ Fr. 78'277
 
 Fr. 113'502
 
-Sekundarstufe Pädagogi1 (OS)
-sche Ausbildung Primarstufe (und
-Anmeldebestätigung bei
-fehlender
-akademischer Ausbildung)
+20
+
+Diplome
+
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(max. 145%)
 
 15
 
@@ -1138,24 +1160,6 @@ Fr. 73'780
 
 Fr. 106'981
 
-Sekundarstufe Eidgenössi1 (OS)
-scher Fachausweis
-
-20
-
-405.3
-Stufe
-
-Diplome
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
-
 Sekundarstufe Ohne akade- 19
 1 (OS)
 misches Diplom oder
@@ -1165,6 +1169,23 @@ pädagogischer Ausbildung
 Fr. 73'780
 
 Fr. 106'981
+
+Sekundarstufe Pädagogi1 (OS)
+sche Ausbildung Primarstufe (und
+Anmeldebestätigung bei
+fehlender
+akademischer Ausbildung)
+
+21
+
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
 
 Sekundarstufe Ohne akade- 21
 1 (OS)
@@ -1177,6 +1198,9 @@ oder Hauswirtschaft ohne pädagogische Ausbildung
 
 Fr. 66'113
 
+Jahreslohn
+inkl. 13. Monatslohn
+(max. 145%)
 Fr. 95'864
 
 3
@@ -1202,16 +1226,9 @@ Unterrichtsfach
 
 9
 
-Fr. 151'949
-
 Fr. 104'792
 
-21
-
-405.3
-Stufe
-
-Diplome
+Fr. 151'949
 
 Allgemeine
 Mittelschule
@@ -1234,6 +1251,21 @@ pädagogischer Ausbildung
 Fr. 104'792
 
 Fr. 151'949
+
+22
+
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
 
 Allgemeine
 Mittelschule
@@ -1293,29 +1325,6 @@ Fr. 87'963
 
 Fr. 127'547
 
-22
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-405.3
-Stufe
-
-Diplome
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
-Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
-
 Allgemeine
 Mittelschule
 
@@ -1340,6 +1349,21 @@ pädagogischer Ausbildung
 Fr. 82'081
 
 Fr. 119'018
+
+23
+
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
 
 Allgemeine
 Mittelschule
@@ -1388,9 +1412,6 @@ Fr. 66'113
 
 Fr. 95'864
 
-23
-
-405.3
 4
 
 Stufe
@@ -1413,9 +1434,24 @@ pädagogischer Ausbildung
 
 3
 
+Fr. 151'949
+
+24
+
 Fr. 104'792
 
-Fr. 151'949
+405.3
+Stufe
+
+Diplome
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
+Jahreslohn
+inkl. 13. Monatslohn
+(max. 145%)
 
 Berufsfachschule
 
@@ -1452,22 +1488,11 @@ Berufsfachschule
 Eidgenössischer Fachausweis mit
 pädagogischer Ausbildung
 
+6
+
 Fr. 89'984
 
 Fr. 130'477
-
-24
-
-6
-
-405.3
-Stufe
-
-Diplome
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
 
 Berufsfachschule
 
@@ -1477,20 +1502,16 @@ mit pädagogischer Ausbildung
 
 Fr. 82'081
 
-Jahreslohn
-inkl. 13. Monatslohn
-(max. 145%)
 Fr. 119'018
 
 5
 
+25
+
+405.3
 Stufe
 
 Diplome
-
-Lohnklasse Jahreslohn
-inkl. 13. Monatslohn
-(min. 100%)
 
 Direktionsund/oder Aufsichtsfunktion
 
@@ -1543,18 +1564,19 @@ Fr. 107'099
 
 Fr. 155'294
 
+Referenz Jahr 2010
+
+26
+
+Lohnklasse Jahreslohn
+inkl. 13. Monatslohn
+(min. 100%)
+
 2
 
 Jahreslohn
 inkl. 13. Monatslohn
 (max. 145%)
-
-25
-
-405.3
-Referenz Jahr 2010
-
-26
 
 405.3
 
@@ -1603,6 +1625,13 @@ Beschluss
 12.05.2022
 12.05.2022
 12.05.2022
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
 
 Inkrafttreten
 01.09.2012
@@ -1648,6 +1677,13 @@ Inkrafttreten
 01.09.2022
 01.09.2022
 01.09.2022
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Element
 Erlass
@@ -1693,6 +1729,13 @@ Titel 1.1.5
 Art. 3a
 Titel T1
 Art. T1-1
+Titel 2.2
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29a
+Art. 30 Abs. 1
+Titel T2
+Art. T2-2
 
 Änderung
 Erstfassung
@@ -1736,6 +1779,13 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -1783,6 +1833,13 @@ RO/AGS 2019-105, 2019-106
 RO/AGS 2022-069
 RO/AGS 2022-069
 RO/AGS 2022-069
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
 
 27
 
@@ -1823,8 +1880,13 @@ Art. 27
 Art. 27
 Art. 27 Abs. 1
 Art. 27 Abs. 1
+Titel 2.2
 Art. 29 Abs. 1
 Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29a
+Art. 30 Abs. 1
 Art. 32 Abs. 2
 Art. 32 Abs. 2
 Art. 34 Abs. 2
@@ -1833,6 +1895,8 @@ Art. 48 Abs. 2
 Art. 48 Abs. 2
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-2
 
 28
 
@@ -1870,8 +1934,13 @@ Beschluss
 10.11.2016
 12.03.2014
 10.11.2016
+15.03.2024
 16.12.2014
 10.11.2016
+15.03.2024
+15.03.2024
+15.03.2024
+15.03.2024
 12.03.2014
 10.11.2016
 12.03.2014
@@ -1880,6 +1949,8 @@ Beschluss
 10.11.2016
 12.05.2022
 12.05.2022
+15.03.2024
+15.03.2024
 
 Inkrafttreten
 01.09.2012
@@ -1915,8 +1986,13 @@ Inkrafttreten
 01.01.2018
 01.09.2015
 01.01.2018
+01.09.2024
 01.01.2015
 01.01.2018
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 01.09.2015
 01.01.2018
 01.09.2015
@@ -1925,6 +2001,8 @@ Inkrafttreten
 01.01.2018
 01.09.2022
 01.09.2022
+01.09.2024
+01.09.2024
 
 Änderung
 Erstfassung
@@ -1962,12 +2040,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -2005,8 +2090,13 @@ BO/Abl. 15/2014
 BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
 BO/Abl. 49/2016, 34/2017
+RO/AGS 2024-087
 BO/Abl. 4/2015
 BO/Abl. 49/2016, 34/2017
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
+RO/AGS 2024-087
 BO/Abl. 15/2014
 BO/Abl. 49/2016, 34/2017
 BO/Abl. 15/2014
@@ -2015,3 +2105,9 @@ BO/Abl. 4/2015
 BO/Abl. 49/2016, 34/2017
 RO/AGS 2022-069
 RO/AGS 2022-069
+RO/AGS 2024-087
+RO/AGS 2024-087
+
+405.3
+
+29
