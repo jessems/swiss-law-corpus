@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/2924/show_as_json"
+version: "2024-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/3656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Berufsbildung
 
 (EG-BB)
 
-vom 23.09.2007 (Stand 01.06.2020)
+vom 23.09.2007 (Stand 01.09.2024)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -232,6 +232,8 @@ als Gesetz:[^3]
 - a) Aufgabenerfüllung und Berichterstattung durch die Berufsfachschulkommission;
 - b) welche Zuständigkeiten die Berufsfachschulkommission durch Reglement der Schulleitung übertragen kann.
 
+<sup>2</sup> Im Fall einer besonderen oder ausserordentlichen Lage nach Art. 6 oder 7 des eidgenössischen Epidemiengesetzes vom 28. September 2012[^14] ordnet die Regierung befristete und gesamtkantonal geltende gesundheitspolizeiliche Massnahmen in der Berufsfachschule zur Abwehr und Bekämpfung übertragbarer Krankheiten und anderer Gefährdungen der Gesundheit an.\*
+
 ###### Art. 19 e) Konferenz der Präsidentinnen und Präsidenten der Berufsfachschulkommissionen\*
 
 <sup>1</sup> Die Präsidentinnen und Präsidenten der Berufsfachschulkommissionen bilden eine Konferenz.
@@ -244,21 +246,21 @@ als Gesetz:[^3]
 
 <sup>1</sup> Je Beruf oder Berufsfeld mit Beschulung im Kanton besteht eine kantonale Fachkommission.
 
-<sup>2</sup> Die kantonalen Fachkommissionen überwachen die Umsetzung der Bildungsverordnungen nach Art. 19 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^14], wirken bei deren Weiterentwicklung in der Verbundpartnerschaft[^15] mit und fördern die Vernetzung zwischen den Organisationen der Arbeitswelt und den Berufsfachschulen.
+<sup>2</sup> Die kantonalen Fachkommissionen überwachen die Umsetzung der Bildungsverordnungen nach Art. 19 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^15], wirken bei deren Weiterentwicklung in der Verbundpartnerschaft[^16] mit und fördern die Vernetzung zwischen den Organisationen der Arbeitswelt und den Berufsfachschulen.
 
 <sup>3</sup> Die zuständige Stelle des Kantons erlässt ein Pflichtenheft.
 
 ###### Art. 20 Private Anbieterinnen und Anbieter
 
-<sup>1</sup> Private Anbieterinnen und Anbieter der schulisch organisierten Grundbildung, die Lernende auf das Qualifikationsverfahren zum eidgenössischen Fähigkeitszeugnis oder Berufsattest vorbereiten, bedürfen einer Anerkennung[^16] der zuständigen Stelle des Kantons.
+<sup>1</sup> Private Anbieterinnen und Anbieter der schulisch organisierten Grundbildung, die Lernende auf das Qualifikationsverfahren zum eidgenössischen Fähigkeitszeugnis oder Berufsattest vorbereiten, bedürfen einer Anerkennung[^17] der zuständigen Stelle des Kantons.
 
 <sup>2</sup> Die Anerkennung setzt voraus, dass bundesrechtliche Vorgaben, insbesondere die Anforderungen an die Berufsbildungsverantwortlichen und an das Bildungsangebot, eingehalten werden und die Mitwirkung im Qualifikationsverfahren sichergestellt ist.
 
-## (2.5.) 5. Abschlussprüfung[^17]
+## (2.5.) 5. Abschlussprüfung[^18]
 
 ###### Art. 21 Übertragung
 
-<sup>1</sup> Die Regierung kann die Durchführung von Abschlussprüfungen[^18] Dritten übertragen.
+<sup>1</sup> Die Regierung kann die Durchführung von Abschlussprüfungen[^19] Dritten übertragen.
 
 <sup>2</sup> Diese erlassen ein Reglement über die Organisation der Prüfungen. Das Reglement bedarf der Genehmigung durch das zuständige Departement.
 
@@ -269,15 +271,15 @@ als Gesetz:[^3]
 <sup>1</sup> Eine nicht bestandene Abschlussprüfung kann:
 
 - a) frühestens nach einem halben Jahr wiederholt werden;
-- b) frühestens nach einem weiteren Jahr[^19] ein zweites Mal wiederholt werden.
+- b) frühestens nach einem weiteren Jahr[^20] ein zweites Mal wiederholt werden.
 
-<sup>2</sup> Vorbehalten bleibt die eidgenössische Berufsmaturitätsverordnung.[^20]
+<sup>2</sup> Vorbehalten bleibt die eidgenössische Berufsmaturitätsverordnung.[^21]
 
 # (3.) III. Höhere Berufsbildung und Weiterbildung
 
 ###### Art. 23 Höhere Berufsbildung
 
-<sup>1</sup> Der Kanton kann Institutionen führen, die höhere Berufsbildung[^21] anbieten.
+<sup>1</sup> Der Kanton kann Institutionen führen, die höhere Berufsbildung[^22] anbieten.
 
 <sup>2</sup> Die Regierung legt das Angebot fest.
 
@@ -321,7 +323,7 @@ als Gesetz:[^3]
 
 ###### Art. 28 Kostentragung a) private Berufsfachschulen
 
-<sup>1</sup> Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen Trägerbeitrags die Kosten für den Pflichtunterricht sowie die Stütz- und Freikurse an privaten Berufsfachschulen.[^22]
+<sup>1</sup> Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen Trägerbeitrags die Kosten für den Pflichtunterricht sowie die Stütz- und Freikurse an privaten Berufsfachschulen.[^23]
 
 ###### Art. 29 b) ausserkantonale Angebote
 
@@ -343,7 +345,7 @@ als Gesetz:[^3]
 - a) Vorbereitungskurse auf eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen. Ein Beitrag beträgt höchstens 50 Prozent der Kosten;
 - b) Bildungsgänge an Höheren Fachschulen. Ein Beitrag beträgt höchstens 90 Prozent der Kosten.
 
-<sup>2</sup> Beiträge an ausserkantonale Angebote werden geleistet, wenn im Kanton kein gleichwertiges Angebot besteht. Massgebend ist der stipendienrechtliche Wohnsitz[^23] der Lernenden. Die zuständige Stelle des Kantons bezeichnet die beitragsberechtigten Angebote.
+<sup>2</sup> Beiträge an ausserkantonale Angebote werden geleistet, wenn im Kanton kein gleichwertiges Angebot besteht. Massgebend ist der stipendienrechtliche Wohnsitz[^24] der Lernenden. Die zuständige Stelle des Kantons bezeichnet die beitragsberechtigten Angebote.
 
 <sup>3</sup> Vorbehalten bleiben interkantonale Vereinbarungen.
 
@@ -399,7 +401,7 @@ als Gesetz:[^3]
 
 ###### Art. 37a\* Gebühren von höchstens 80 Prozent der Kosten
 
-<sup>1</sup> Der Kanton erhebt Gebühren von höchstens 80 Prozent der Kosten für die Bildung der Berufsbildnerinnen und Berufsbildner.[^24]
+<sup>1</sup> Der Kanton erhebt Gebühren von höchstens 80 Prozent der Kosten für die Bildung der Berufsbildnerinnen und Berufsbildner.[^25]
 
 ###### Art. 38 Kostendeckende Gebühren
 
@@ -420,13 +422,13 @@ als Gesetz:[^3]
 
 ###### Art. 39a\* Gebühren und Schulgelder
 
-<sup>1</sup> Gebühren und Schulgelder an einer Informatikmittelschule richten sich nach dem Mittelschulgesetz vom 12. Juni 1980[^25].
+<sup>1</sup> Gebühren und Schulgelder an einer Informatikmittelschule richten sich nach dem Mittelschulgesetz vom 12. Juni 1980[^26].
 
 # (6.) VI. Rechtspflege
 
 ###### Art. 40 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^26], soweit dieser Erlass nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^27], soweit dieser Erlass nichts anderes bestimmt.
 
 ###### Art. 41 Verfügungen unterer Organe\*
 
@@ -442,13 +444,13 @@ als Gesetz:[^3]
 
 ###### Art. 45 Akteneinsicht im Strafverfahren
 
-<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^27]
+<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^28]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 46 [^28]
+###### Art. 46 [^29]
 
-###### Art. 47 [^29]
+###### Art. 47 [^30]
 
 ###### Art. 47a\* Übergangsbestimmung des V. Nachtrags vom 25. November 2018
 
@@ -456,7 +458,7 @@ als Gesetz:[^3]
 
 ###### Art. 48 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^30] wird aufgehoben.
+<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^31] wird aufgehoben.
 
 ###### Art. 49 Vollzugsbeginn
 
@@ -464,7 +466,7 @@ als Gesetz:[^3]
 
 ###### Art. 50 Referendum
 
-<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^31]
+<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^32]
 
 nGS 42-115
 
@@ -499,6 +501,7 @@ nGS 42-115
 | Art. 18, Abs. 3<sup>bis</sup> | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
 | Art. 18, Abs. 4 | aufgehoben | 2020-002 | 25.11.2018 | 01.06.2020 |
 | Art. 18a | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18a, Abs. 2 | eingefügt | 2024-025 | 25.06.2024 | 01.09.2024 |
 | Art. 19 | Artikeltitel geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
 | Art. 19, Abs. 2 | geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
 | Art. 19, Abs. 3 | geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
@@ -563,6 +566,7 @@ nGS 42-115
 | 25.11.2018 | 01.06.2020 | Art. 42 | aufgehoben | 2020-002 |
 | 25.11.2018 | 01.06.2020 | Art. 43 | aufgehoben | 2020-002 |
 | 25.11.2018 | 01.06.2020 | Art. 47a | eingefügt | 2020-002 |
+| 25.06.2024 | 01.09.2024 | Art. 18a, Abs. 2 | eingefügt | 2024-025 |
 
 [^1]: ABl 2006, 2733 ff.
 [^2]: Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG); eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101; abgekürzt BBV).
@@ -577,21 +581,22 @@ nGS 42-115
 [^11]: Vgl. Art. 22 Abs. 3 und 4 BBG.
 [^12]: Vgl. Art. 24 Abs. 5 Bst. b BBG.
 [^13]: Art. 18 Abs. 2 dieses Erlasses.
-[^14]: SR 412.10.
-[^15]: vgl. Art. 1 BBG.
-[^16]: Vgl. Art. 16 Abs. 2 Bst. a BBG.
-[^17]: Vgl. Art. 33 ff. BBG.
-[^18]: Vgl. Art. 37 ff. BBG.
-[^19]: Vgl. Art. 33 BBV.
-[^20]: Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November 1998 (SR 412.103.1).
-[^21]: Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
-[^22]: Art. 9 Abs. 3 dieses Erlasses.
-[^23]: Vgl. Art. 6 ff. StipG, sGS 211.5.
-[^24]: Art. 45 BBG, SR 412.10.
-[^25]: sGS 215.1.
-[^26]: sGS 951.1.
-[^27]: SR 412.10.
-[^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: SR 818.101.
+[^15]: SR 412.10.
+[^16]: vgl. Art. 1 BBG.
+[^17]: Vgl. Art. 16 Abs. 2 Bst. a BBG.
+[^18]: Vgl. Art. 33 ff. BBG.
+[^19]: Vgl. Art. 37 ff. BBG.
+[^20]: Vgl. Art. 33 BBV.
+[^21]: Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November 1998 (SR 412.103.1).
+[^22]: Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
+[^23]: Art. 9 Abs. 3 dieses Erlasses.
+[^24]: Vgl. Art. 6 ff. StipG, sGS 211.5.
+[^25]: Art. 45 BBG, SR 412.10.
+[^26]: sGS 215.1.
+[^27]: sGS 951.1.
+[^28]: SR 412.10.
 [^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^30]: nGS 36–76 (sGS 231.1)
-[^31]: Art. 6 RIG, sGS 125.1.
+[^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^31]: nGS 36–76 (sGS 231.1)
+[^32]: Art. 6 RIG, sGS 125.1.
