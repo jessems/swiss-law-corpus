@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/22/7"
 title: "Verordnung über die Wildruhezonen"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/243528/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6726"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VI E/22/7
 Verordnung über die Wildruhezonen
 (Wildruhezonenverordnung, WrZV)
-Vom 25. Oktober 2016 (Stand 1. August 2023)
+Vom 25. Oktober 2016 (Stand 1. September 2024)
 
 Der Regierungsrat,
 gestützt auf Artikel 4ter Absatz 1 der eidgenössischen Jagdverordnung1), Artikel 7 Absatz 4 des Kantonalen Jagdgesetzes2) und Artikel 32 Absatz 1 der
@@ -81,8 +81,8 @@ Ruhezeiten
 Für die Wildruhezonen gelten folgende Ruhezeiten:
 
 Wildruhezonen
-1–9
-10–17, 33 *
+1–9, 33 *
+10–17 *
 18–27
 28, 29
 30–32
@@ -266,7 +266,7 @@ SBE 2021 12
 
 01.08.2023
 
-Art. 4 Abs. 1, Tabelle, "10–17, 33"
+Art. 4 Abs. 1, Tabelle, "10–17"
 
 umbenannt
 
@@ -291,6 +291,36 @@ Anhang 1
 Inhalt geändert
 
 SBE 2023 30
+
+13.08.2024
+
+01.09.2024
+
+Art. 4 Abs. 1, Tabelle, "1–9, 33"
+
+umbenannt
+
+SBE 2024 17
+
+13.08.2024
+
+01.09.2024
+
+Art. 4 Abs. 1, Tabelle, "10–17"
+
+umbenannt
+
+SBE 2024 17
+
+13.08.2024
+
+01.09.2024
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2024 17
 
 5
 
@@ -317,7 +347,17 @@ eingefügt
 
 SBE 2021 12
 
-Art. 4 Abs. 1, Tabelle, "10–17, 33"
+Art. 4 Abs. 1, Tabelle, "1–9, 33"
+
+13.08.2024
+
+01.09.2024
+
+umbenannt
+
+SBE 2024 17
+
+Art. 4 Abs. 1, Tabelle, "10–17"
 
 06.07.2023
 
@@ -326,6 +366,16 @@ Art. 4 Abs. 1, Tabelle, "10–17, 33"
 umbenannt
 
 SBE 2023 30
+
+Art. 4 Abs. 1, Tabelle, "10–17"
+
+13.08.2024
+
+01.09.2024
+
+umbenannt
+
+SBE 2024 17
 
 Art. 5 Abs. 5
 
@@ -367,365 +417,516 @@ Inhalt geändert
 
 SBE 2023 30
 
+Anhang 1
+
+13.08.2024
+
+01.09.2024
+
+Inhalt geändert
+
+SBE 2024 17
+
 6
 
-1 - Äschenwald - Hämmerliberg - Schwändiwald
+Anhang zur Verordnung über die Wildruhezonen vom 25. Oktober 2016
+(WrzV, VI E/22/7)
+Verzeichnis der Wildruhezonen
+Nr. Name
+1
+Äschenwald – Hämmerliberg – Schwändiwald
+2
+Muesalp
+3
+Schwändital
+4
+Meerenalp
+5
+Sitenwald
+6
+Gruebenwald – Driangel
+7
+Bünt – Steinschlag
+8
+Büelstogg
+9
+Niderental – Wartstalden
+10 Mürtschen
+11 Bulsterenwald
+12 Gulderstock Saumen – aufgehoben
+13 Sülzli – Bruchrunenwald
+14 Färispitz – Underem Faal
+15 Chnügrat
+16 Bräch
+17 Bärenboden
+18 Büelserwald
+19 Mittler Nüen
+20 Firzwald
+21 Fliissenwald
+22 Glarner Howald
+23 Zindelchopf – Hübeliblanggen
+24 Rossweid – Waldibach
+25 Plattenwald
+26 Dachsenstein
+27 Ärbs
+28 Mittentaghoren - Gschwämm
+29 Sedel
+30 Äugstenwald
+31 Geisstal
+32 Durnachtal
+33 Chilchenwald
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Ruhezeit
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 31.03.
+21.12. – 30.04.
+21.12. – 30.04.
+aufgehoben
+21.12. – 30.04.
+21.12. – 30.04.
+21.12. – 30.04.
+21.12. – 30.04.
+21.12. – 30.04.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+21.12. – 30.06.
+01.04. – 30.06.
+01.04. – 30.06.
+01.09. – 31.10.
+01.09. – 31.10.
+01.09. – 31.10.
+21.12. – 31.03.
 
-Ruhezeit:
+Legende für die nachfolgenden Karten ohne Gesamtübersicht
+Wildruhezone
 
-21.12. - 31.03.
+────
+────
+────
+────
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Erlaubte Ski- oder Schneeschuhroute (Routengebot)
+Erlaubter Weg (Wegegebot)
+Erlaubter Weg, Begehung mit Ski, Schneeschuhen etc. verboten (Wegegebot)
+Weg gesperrt 21.12. – 31.03.; Wegegebot 01.04. – 30.06.
 
-2 - Muesalp
+Schneesportrouten und Wanderwege können sich überlagern
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Gesamtübersicht
 
-Ruhezeit:
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+Ruhezeiten:
+21.12. – 31.03.
+01.04. – 30.06.
+21.12. – 30.04.
+01.09. – 31.10.
+21.12. – 30.06.
 
-21.12. - 31.03.
+2
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+1. Äschenwald – Hämmerliberg – Schwändiwald
 
-3 - Schwändital
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 31.03.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-4 - Meerenalp
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 31.03.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-5 - Sitenwald
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 31.03.
-
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
-
-6 - Gruebenwald - Driangel
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 31.03.
-
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
-
-7 - Bünt-Steinschlag
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 31.03.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-8 - Büelstogg
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 31.03.
-
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
-
-9 - Niderental - Wartstalden
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 31.03.
-
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
-
-10 - Mürtschen
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.04.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-11 - Bulsterenwald
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.04.
+3
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
 
-13 - Sülzli - Bruchrunenwald
+2. Muesalp
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.04.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-14 - Färispitz - Underem Faal
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.04.
+4
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
 
-15 - Chnügrat
+3. Schwändital
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.04.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-16 - Bräch
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.04.
+5
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
 
-17 - Bärenboden
+4. Meerenalp
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.04.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-18 - Büelser Wald
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.06.
+6
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten
+Wegen oder Routen, Leinenpflicht.
 
-19 - Mittler Nüen
+5. Sitenwald
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.06.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-20 - Firzwald
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.06.
+7
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
 
-21 - Fliissenwald
+6. Gruebenwald – Driangel
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.06.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-22 - Glarner Howald
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.06.
+8
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
 
-23 - Zindelchopf - Hübeliblanggen
+7. Bünt – Steinschlag
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.06.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-24 - Rossweid - Waldibach
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.06.
+9
 
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
 
-25 - Plattenwald
+8. Büelstogg
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.06.
-
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
-
-26 - Dachsenstein
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-21.12. - 30.06.
+10
 
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
 
-27 - Ärbs
+9. Niderental – Wartstalden
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-21.12. - 30.06.
-
-Schutzbestimmung: Betreten oder befahren nur auf Pisten,
-Loipen und eingezeichneten Wegen oder
-Routen, Leinenpflicht
-
-28 - Mittentaghoren-Gschwämm
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 31.03.
 
-01.04. - 30.06.
+11
 
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
 
-29 - Sedel
+10. Mürtschen
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-01.04. - 30.06.
-
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
-
-30 - Äugstenwald
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 30.04.
 
-01.09. - 31.10.
+12
 
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
 
-31 - Geisstal
+11. Bulsterenwald
 
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
-
-Ruhezeit:
-
-01.09. - 31.10.
-
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
-
-32 - Durnachtal
-
-Grundlage/Quelle: Geodaten Kanton GL | Rasterkarte © swisstopo
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
 
 Ruhezeit:
+21.12. – 30.04.
 
-01.09. - 31.10.
+13
 
-Schutzbestimmung: Zutrittsverbot abseits der eingezeichneten
-Wege, Leinenpflicht
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+12. Gulderstock Saumen – aufgehoben
+
+14
+
+13. Sülzli – Bruchrunenwald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.04.
+
+15
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+14. Färispitz – Underem Faal
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.04.
+
+16
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+15. Chnügrat
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.04.
+
+17
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+16. Bräch
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.04.
+
+18
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten
+Wegen oder Routen, Leinenpflicht.
+
+17. Bärenboden
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.04.
+
+19
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und
+eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+18. Büelser Wald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+20
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+19. Mittler Nüen
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+21
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+20. Firzwald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+22
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+21. Fliisenwald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+23
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+22. Glarner Howald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+24
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+23. Zindelchopf – Hübeliblanggen
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+25
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten
+Wegen oder Routen, Leinenpflicht.
+
+24. Rossweid - Waldibach
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+26
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und
+eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+25. Plattenwald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+27
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+26. Dachsenstein
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+28
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+27. Ärbs
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 30.06.
+
+29
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
+
+28. Mittentaghoren – Gschwämm
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+01.04. – 30.06.
+
+30
+
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
+
+29. Sedel
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+01.04. – 30.06.
+
+31
+
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
+
+30. Äugstenwald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+01.09. – 31.10.
+
+32
+
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
+
+31. Geisstal
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+01.09. – 31.10.
+
+33
+
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
+
+32. Durnachtal
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+01.09. – 31.10.
+
+34
+
+Schutzbestimmung:
+Zutrittsverbot abseits der eingezeichneten Wege, Leinenpflicht.
+
+33. Chilchenwald
+
+Grundlagen/Quellen: Geodaten Kanton Glarus / Rasterkarte © swisstopo
+
+Ruhezeit:
+21.12. – 31.03.
+
+35
+
+Schutzbestimmung:
+Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht.
