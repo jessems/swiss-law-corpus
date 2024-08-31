@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237056/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014 (Stand 1. Januar 2024)
+vom 13. Juni 2014 (Stand 1. September 2024)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 20111,
@@ -936,6 +936,8 @@ Nr. 521
 für den Bachelor of Science in Business Psychology: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
 3. * für den Bachelor of Science in Mobility, Data Science and Economics: eine
 eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
+4. * für den Bachelor of Science in International Sustainable Tourism: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen
+Grundbildung,
 b.
 eine eidgenössisch anerkannte Berufsmaturität ohne Grundbildung im jeweiligen
 Fachbereich und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
@@ -1096,7 +1098,9 @@ werden.
 
 Art. A2a-5 *
 
-Bachelor International IT Management
+Bachelor International IT Management, Bachelor Immersive
+Technologies *
+1
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a.
 eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter
@@ -1116,13 +1120,11 @@ eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein
 Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
 g.
 ein anerkannter, den Unterabsätzen a–f entsprechender ausländischer Studienberechtigungsausweis und mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
-h.
-sowie ein international anerkanntes Sprachdiplom in englischer Sprache auf mindestens Niveau B2 gemäss dem «Common European Framework of Reference for
-Languages» (CEFR).
+h. * sowie ein international anerkanntes Sprachdiplom oder eine Eignungsabklärung in
+englischer Sprache auf mindestens Niveau B2 gemäss dem «Common European
+Framework of Reference for Languages» (CEFR).
 2
 Bei ausländischen Studierenden kann zusätzlich ein persönliches Interview zur Eignungsabklärung durchgeführt werden.
-1
-
 3
 
 In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung gemäss den Unterabsätzen a–g abgesehen und eine Zulassung «sur dossier» erteilt
@@ -1137,7 +1139,7 @@ zur Bachelor-Ausbildung an der Hochschule Luzern
 – Soziale Arbeit
 Art. A3-1 *
 
-Zulassungsvoraussetzungen
+Bachelor in Sozialer Arbeit *
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a.
 eine anerkannte Berufsmaturität,
@@ -1154,30 +1156,76 @@ materielle Leistungen kompensieren,
 f.
 und in jedem Fall das Bestehen einer schulinternen Eignungsabklärung.
 2
-In Ergänzung zu den Voraussetzungen gemäss a bis e wird von Bewerberinnen und
-Bewerbern nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des
+In Ergänzung zu den Voraussetzungen gemäss a–e wird von Bewerberinnen und Bewerbern nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des
 deutschsprachigen Raums abgeschlossen haben, ein anerkanntes Sprachdiplom in
-Deutsch auf Niveau C1 (Goethe-Zertifikat) vorausgesetzt.
+Deutsch auf Niveau C1 (Goethe-Zertifikat) vorausgesetzt. *
 1
+
+3
+
+Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/
+Soziales, anerkannte Fachmaturität für das Berufsfeld Soziale Arbeit oder Diplom einer
+höheren Fachschule im Bereich Soziale Arbeit) muss in jedem Fall der Nachweis einer
+mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden. *
+4
+
+Eignungsabklärung: Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Soziale Arbeit setzt zusätzlich das erfolgreiche Bestehen einer schulinternen Eignungsabklärung voraus, in der geklärt wird, ob Bewerberinnen und Bewerber für das
+Berufsfeld persönlich geeignet sind. *
 
 Art. A3-2
 
-Arbeitspraxis
-Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/
-Soziales, anerkannte Fachmaturität für das Berufsfeld soziale Arbeit oder Diplom einer
-höheren Fachschule im Bereich soziale Arbeit) muss in jedem Fall der Nachweis einer
-mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden.
-1
-
-Art. A3-3
-
-Eignungsprüfung
-Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit.
+Bachelor in Pflege *
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: *
+a. * eine anerkannte Berufsmaturität,
+b. * eine anerkannte gymnasiale Maturität,
+c. * ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Gesundheit,
+d. * ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen
+Maturität vergleichbar ist,
+e. * und in jedem Fall das Bestehen einer schulinternen Eignungsabklärung.
 1
 
 Nr. 521
 
 23
+
+2
+
+In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (mindestens Niveau C1) erbringen. *
+3
+
+Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/
+Soziales, anerkannte Fachmaturität für das Berufsfeld Gesundheit oder Diplom) muss in
+jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitswelterfahrung erbracht werden, die vor, während und/oder nach dem Studium erlangt werden
+kann. Der Nachweis der Arbeitswelterfahrung ist Bedingung für die Aushändigung des
+Diploms. *
+
+Art. A3-3
+
+Bachelor in Pflege für dipl. Pflegefachpersonen *
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: *
+a. * ein Pflegeabschluss auf Tertiärstufe (Abschluss auf Stufe höhere Fachschule oder
+äquivalenter Abschluss),
+b. * eine anerkannte Berufsmaturiät,
+c. * eine anerkannte gymnasiale Maturität,
+d. * ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Pflege,
+e. * ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen
+Maturität vergleichbar ist.
+2
+Personen ohne Maturität nach den Unterabsätzen b–e müssen über gute Mathematikkenntnisse verfügen (Niveau Berufsmaturität Gesundheit) und zusätzlich den Nachweis
+von ausreichenden Englischkenntnissen (mindestens Niveau B1) erbringen. *
+1
+
+3
+
+In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (Niveau C1) erbringen. *
+4
+
+Es kann eine Eignungsabklärung stattfinden. Das Abklärungsverfahren wird durch das
+Departement festgelegt. *
+
+24
+
+Nr. 521
 
 A4 Anhang 4: Voraussetzungen für die Zulassung
 zur Bachelor-Ausbildung an der Hochschule Luzern
@@ -1225,9 +1273,9 @@ gleichwertigen Vorbildung.
 In Ergänzung zu den Voraussetzungen gemäss a–d werden zudem dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache vorausgesetzt.
 1
 
-24
-
 Nr. 521
+
+25
 
 Art. A4-3
 
@@ -1280,17 +1328,19 @@ ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Musik und Theater,
 d. * der Abschluss einer anerkannten dreijährigen Handelsmittelschule oder einer anerkannten dreijährigen Fachmittelschule,
 1
 
-Nr. 521
-e.
-f.
-g.
+26
 
-25
+Nr. 521
+
+e.
 
 der Abschluss einer anderen anerkannten gleichwertigen allgemeinbildenden Ausbildung auf Sekundarstufe II, oder
 der Nachweis einer anderweitig erworbenen gleichwertigen allgemeinbildenden
 Ausbildung
 sowie in jedem Fall das Bestehen des Zulassungsverfahrens.
+
+f.
+g.
 
 Art. A5-2
 
@@ -1298,9 +1348,9 @@ Ausnahmen
 In Ausnahmefällen kann von einer abgeschlossenen Ausbildung auf der Sekundarstufe II abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann.
 1
 
-26
-
 Nr. 521
+
+27
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1327,6 +1377,7 @@ Art. A1-1 Abs. 1, f.
 Art. A1-1 Abs. 3
 Art. A2-1
 Art. A2-1 Abs. 1, a., 3.
+Art. A2-1 Abs. 1, a., 4.
 Titel A2a
 Art. A2a-1
 Art. A2a-1
@@ -1337,16 +1388,32 @@ Art. A2a-3
 Art. A2a-3 Abs. 1
 Art. A2a-4
 Art. A2a-5
+Art. A2a-5
+Art. A2a-5 Abs. 1, h.
 Art. A3-1
-Titel A4
-Art. A4-1
-Art. A4-1 Abs. 1
-Art. A4-1a
-Art. A4-2 Abs. 1, e.
-Art. A4-4 Abs. 1
-Art. A4-4 Abs. 3
-Art. A4-5
-Art. A5-1 Abs. 1, d.
+Art. A3-1
+Art. A3-1 Abs. 2
+Art. A3-1 Abs. 3
+Art. A3-1 Abs. 4
+Art. A3-2
+Art. A3-2 Abs. 1
+Art. A3-2 Abs. 1, a.
+Art. A3-2 Abs. 1, b.
+Art. A3-2 Abs. 1, c.
+Art. A3-2 Abs. 1, d.
+Art. A3-2 Abs. 1, e.
+Art. A3-2 Abs. 2
+Art. A3-2 Abs. 3
+Art. A3-3
+Art. A3-3 Abs. 1
+Art. A3-3 Abs. 1, a.
+Art. A3-3 Abs. 1, b.
+Art. A3-3 Abs. 1, c.
+Art. A3-3 Abs. 1, d.
+Art. A3-3 Abs. 1, e.
+Art. A3-3 Abs. 2
+Art. A3-3 Abs. 3
+Art. A3-3 Abs. 4
 
 Beschlussdatum
 13.06.2014
@@ -1372,6 +1439,7 @@ Beschlussdatum
 31.08.2023
 29.03.2020
 29.03.2023
+27.08.2024
 01.09.2016
 01.09.2016
 18.06.2020
@@ -1382,16 +1450,32 @@ Beschlussdatum
 31.08.2023
 30.08.2019
 30.08.2019
+27.08.2024
+27.08.2024
 18.06.2020
-31.08.2023
-18.06.2020
-25.11.2021
-18.06.2020
-31.08.2023
-31.08.2023
-31.08.2023
-01.09.2016
-25.11.2021
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
 
 Inkrafttreten
 01.09.2014
@@ -1417,6 +1501,7 @@ Inkrafttreten
 01.09.2023
 01.03.2021
 01.03.2023
+01.09.2024
 01.09.2016
 01.09.2016
 01.09.2020
@@ -1427,16 +1512,32 @@ Inkrafttreten
 01.01.2024
 01.09.2019
 01.09.2019
+01.09.2024
+01.09.2024
 01.09.2020
-01.01.2024
-01.09.2020
-01.01.2022
-01.09.2020
-01.01.2024
-01.01.2024
-01.01.2024
-01.09.2016
-01.01.2022
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Änderung
 Erstfassung
@@ -1464,6 +1565,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 Titel geändert
 eingefügt
@@ -1472,16 +1574,32 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Titel geändert
 geändert
 geändert
+Titel geändert
 geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2014 299
@@ -1507,6 +1625,7 @@ G 2023-084
 G 2023-084
 G 2021-020
 G 2023-034
+G 2024-057
 G 2016 239
 G 2016 239
 G 2020-048
@@ -1517,7 +1636,80 @@ G 2016 239
 G 2023-084
 G 2019-037
 G 2019-037
+G 2024-057
+G 2024-057
 G 2020-048
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+
+28
+Element
+Titel A4
+Art. A4-1
+Art. A4-1 Abs. 1
+Art. A4-1a
+Art. A4-2 Abs. 1, e.
+Art. A4-4 Abs. 1
+Art. A4-4 Abs. 3
+Art. A4-5
+Art. A5-1 Abs. 1, d.
+
+Nr. 521
+Beschlussdatum
+31.08.2023
+18.06.2020
+25.11.2021
+18.06.2020
+31.08.2023
+31.08.2023
+31.08.2023
+01.09.2016
+25.11.2021
+
+Inkrafttreten
+01.01.2024
+01.09.2020
+01.01.2022
+01.09.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.09.2016
+01.01.2022
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
 G 2023-084
 G 2020-048
 G 2021-089
@@ -1530,7 +1722,7 @@ G 2021-089
 
 Nr. 521
 
-27
+29
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1577,6 +1769,23 @@ Beschlussdatum
 31.08.2023
 31.08.2023
 31.08.2023
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
 
 Inkrafttreten
 01.09.2014
@@ -1622,6 +1831,23 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Element
 Erlass
@@ -1667,6 +1893,23 @@ Titel A4
 Art. A4-2 Abs. 1, e.
 Art. A4-4 Abs. 1
 Art. A4-4 Abs. 3
+Art. A2-1 Abs. 1, a., 4.
+Art. A2a-5
+Art. A2a-5 Abs. 1, h.
+Art. A3-1
+Art. A3-1 Abs. 2
+Art. A3-1 Abs. 3
+Art. A3-1 Abs. 4
+Art. A3-2
+Art. A3-2 Abs. 1
+Art. A3-2 Abs. 1, a.
+Art. A3-2 Abs. 1, b.
+Art. A3-2 Abs. 1, c.
+Art. A3-2 Abs. 1, d.
+Art. A3-2 Abs. 1, e.
+Art. A3-2 Abs. 2
+Art. A3-2 Abs. 3
+Art. A3-3
 
 Änderung
 Erstfassung
@@ -1712,6 +1955,23 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 
 Fundstelle G
 G 2014 299
@@ -1757,3 +2017,77 @@ G 2023-084
 G 2023-084
 G 2023-084
 G 2023-084
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+
+30
+Beschlussdatum
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+
+Nr. 521
+Inkrafttreten
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+
+Element
+Art. A3-3 Abs. 1
+Art. A3-3 Abs. 1, a.
+Art. A3-3 Abs. 1, b.
+Art. A3-3 Abs. 1, c.
+Art. A3-3 Abs. 1, d.
+Art. A3-3 Abs. 1, e.
+Art. A3-3 Abs. 2
+Art. A3-3 Abs. 3
+Art. A3-3 Abs. 4
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
