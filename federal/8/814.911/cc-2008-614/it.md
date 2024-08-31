@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordinanza del 10 settembre 2008 sull'utilizzazione di organismi nell'ambiente (Ordinanza sull'emissione deliberata nell'ambiente, OEDA)"
 short: "OEDA"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-614-20230101-it-xml-4.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2008-614-20240901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’utilizzazione di organismi nell’ambiente
 
 (Ordinanza sull’emissione deliberata nell’ambiente, OEDA)
 
-del 10 settembre 2008 (Stato 1° gennaio 2023)
+del 10 settembre 2008 (Stato 1° settembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -325,11 +325,13 @@ L’utilizzazione nell’ambiente di organismi alloctoni deve avvenire in modo t
 - e. non pregiudicare in maniera grave o duratura l’equilibrio delle sostanze nell’ambiente;
 - f. non pregiudicare in maniera grave o duratura funzioni importanti dell’ecosistema interessato, in particolare la fertilità del suolo.
 
-<sup>2</sup> Gli organismi alloctoni invasivi secondo l’allegato 2 non possono essere utilizzati direttamente nell’ambiente; fanno eccezione le misure intese a combattere tali organismi. Nel singolo caso, l’UFAM può concedere una deroga per l’utilizzazione diretta se il richiedente prova che ha adottato tutte le misure necessarie per adempiere quanto disposto dal capoverso 1.[^28]
+<sup>2</sup> Gli organismi alloctoni invasivi secondo l’allegato 2.1 non possono essere utilizzati direttamente nell’ambiente; fanno eccezione le misure intese a combattere tali organismi. Nel singolo caso, l’UFAM può concedere una deroga per l’utilizzazione diretta se il richiedente prova che ha adottato tutte le misure necessarie per adempiere quanto disposto dal capoverso 1.[^28]
 
-<sup>3</sup> Se è inquinato da organismi alloctoni invasivi di cui all’allegato 2, il suolo asportato deve essere riciclato o smaltito nel luogo in cui viene prelevato in modo tale da escludere l’ulteriore diffusione di tali organismi.[^29]
+<sup>2bis</sup> Gli organismi alloctoni invasivi secondo l’allegato 2.2 non possono essere messi in commercio ai fini dell’utilizzazione diretta nell’ambiente.[^29]
 
-<sup>4</sup> Sono fatte salve le disposizioni della legislazione sulle foreste, sulla caccia e sulla pesca.[^30]
+<sup>3</sup> Se è inquinato da organismi alloctoni invasivi di cui all’allegato 2.1, il suolo asportato deve essere riciclato o smaltito nel luogo in cui viene prelevato in modo tale da escludere l’ulteriore diffusione di tali organismi.[^30]
+
+<sup>4</sup> Sono fatte salve le disposizioni della legislazione sulle foreste, sulla caccia e sulla pesca.[^31]
 
 ###### Art. 16 Protezione di spazi vitali particolarmente sensibili o degni di protezione da organismi alloctoni
 
@@ -341,7 +343,7 @@ L’utilizzazione nell’ambiente di organismi alloctoni deve avvenire in modo t
 
 ## Sezione 1: Emissioni sperimentali
 
-###### Art. 17[^31] Obbligo di autorizzazione
+###### Art. 17[^32] Obbligo di autorizzazione
 
 Necessita di un’autorizzazione dell’UFAM chi intende immettere nell’ambiente a titolo sperimentale:
 
@@ -375,7 +377,7 @@ La domanda deve in particolare comprendere i seguenti documenti:
   - 1. indicazioni sullo scopo e sul contesto dell’emissione sperimentale,
   - 2. motivo per cui le conoscenze che si vogliono acquisire non possono essere ottenute mediante esperimenti in sistemi chiusi,
   - 3. illustrazione dei nuovi risultati scientifici previsti che possono essere ottenuti con l’esperimento in questione, relativi alle ripercussioni sull’uomo, sugli animali, sull’ambiente, sulla diversità biologica e sulla sua utilizzazione sostenibile, nonché all’efficacia delle misure di sicurezza;
-- b. un dossier tecnico con i dati secondo l’allegato IIIA o IIIB della direttiva 2001/18/CE del Parlamento europeo e del Consiglio, del 12 marzo 2001[^32], sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio, ma senza informazioni relative ai piani di sorveglianza;
+- b. un dossier tecnico con i dati secondo l’allegato IIIA o IIIB della direttiva 2001/18/CE del Parlamento europeo e del Consiglio, del 12 marzo 2001[^33], sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio, ma senza informazioni relative ai piani di sorveglianza;
 - c.
   i risultati di esperimenti precedenti, in particolare:
   - 1. i risultati di esperimenti preliminari in sistemi chiusi che sono serviti all’accertamento della sicurezza biologica,
@@ -505,7 +507,7 @@ Al più tardi entro quattro mesi dalla conclusione dell’emissione sperimentale
 
 ## Sezione 2: Messa in commercio
 
-###### Art. 25[^33] Obbligo di autorizzazione
+###### Art. 25[^34] Obbligo di autorizzazione
 
 Necessita di un’autorizzazione chi intende mettere in commercio per la prima volta per un’utilizzazione diretta nell’ambiente o per una nuova utilizzazione:
 
@@ -519,25 +521,25 @@ A seconda del prodotto, l’autorizzazione di cui all’articolo 25 è rilasciat
 
 | Prodotto | Autorità competente per il rilascio dell’autorizzazione | Atto che stabilisce la procedura di autorizzazione determinante |
 |---|---|---|
-| a.Medicamenti | Istituto svizzero per gli agenti terapeutici | ordinanza del 21 settembre 2018[^34] sui medicamenti |
-| b. Derrate alimentari, additivi e<br> materie ausiliarie per la <br>lavorazione | Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^35] | ordinanza del 23 novembre 2005[^36] sulle derrate alimentari e gli oggetti d’uso |
+| a.Medicamenti | Istituto svizzero per gli agenti terapeutici | ordinanza del 21 settembre 2018[^35] sui medicamenti |
+| b. Derrate alimentari, additivi e<br> materie ausiliarie per la <br>lavorazione | Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^36] | ordinanza del 23 novembre 2005[^37] sulle derrate alimentari e gli oggetti d’uso |
 | c.Materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale | UFAM | ordinanza del 10 settembre 2008 sull’emissione deliberata nell’ambiente |
-| d.[^37]Materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi | UFAG | ordinanza del 7 dicembre 1998[^38] sul materiale di moltiplicazione |
-| e.[^39] Prodotti fitosanitari | USAV | ordinanza del 12 maggio 2010[^40] sui prodotti fitosanitari |
-| f. Concimi | UFAG | ordinanza del 10 gennaio 2001[^41] sui concimi |
-| g. Alimenti per animali | UFAG | ordinanza del 26 maggio 1999[^42] sugli alimenti per animali |
-| h.[^43] ... |  |  |
-| i.[^44]... |  |  |
-| j. Biocidi | UFSP | ordinanza del 18 maggio 2005[^45] sui biocidi |
+| d.[^38]Materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi | UFAG | ordinanza del 7 dicembre 1998[^39] sul materiale di moltiplicazione |
+| e.[^40] Prodotti fitosanitari | USAV | ordinanza del 12 maggio 2010[^41] sui prodotti fitosanitari |
+| f. Concimi | UFAG | ordinanza del 10 gennaio 2001[^42] sui concimi |
+| g. Alimenti per animali | UFAG | ordinanza del 26 maggio 1999[^43] sugli alimenti per animali |
+| h.[^44] ... |  |  |
+| i.[^45]... |  |  |
+| j. Biocidi | UFSP | ordinanza del 18 maggio 2005[^46] sui biocidi |
 | k.Tutti gli altri prodotti | UFAM | ordinanza del 10 settembre 2008 sull’emissione deliberata nell’ambiente |
 
 ###### Art. 27 Deroghe all’obbligo di autorizzazione
 
 Non necessita di un’autorizzazione la messa in commercio di:
 
-- a. materiale vegetale di moltiplicazione secondo l’articolo 14*a* dell’ordinanza del 7 dicembre 1998[^46] sulle sementi;
-- b. alimenti per animali secondo l’articolo 21*b* dell’ordinanza del 26 maggio 1999[^47] sugli alimenti per animali;
-- c. derrate alimentari, sempre che siano soddisfatte le condizioni di cui all’articolo 23 dell’ordinanza del 23 novembre 2005[^48] sulle derrate alimentari e gli oggetti d’uso.
+- a. materiale vegetale di moltiplicazione secondo l’articolo 14*a* dell’ordinanza del 7 dicembre 1998[^47] sulle sementi;
+- b. alimenti per animali secondo l’articolo 21*b* dell’ordinanza del 26 maggio 1999[^48] sugli alimenti per animali;
+- c. derrate alimentari, sempre che siano soddisfatte le condizioni di cui all’articolo 23 dell’ordinanza del 23 novembre 2005[^49] sulle derrate alimentari e gli oggetti d’uso.
 
 ###### Art. 28 Domanda di autorizzazione per la messa in commercio di organismi geneticamente modificati
 
@@ -547,7 +549,7 @@ Non necessita di un’autorizzazione la messa in commercio di:
 
 La domanda deve comprendere in particolare i seguenti dati:
 
-- a. un dossier tecnico con i dati di cui all’allegato IIIA o IIIB e IV della direttiva 2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 2001[^49] sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio;
+- a. un dossier tecnico con i dati di cui all’allegato IIIA o IIIB e IV della direttiva 2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 2001[^50] sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio;
 - b. i risultati di ricerche precedenti con gli stessi organismi relative ai pericoli e ai pregiudizi per l’uomo o l’ambiente, in particolare le ricerche in sistemi chiusi ed eventualmente in pieno campo;
 - c. eventuali autorizzazioni e valutazioni di autorità svizzere o estere relative a emissioni sperimentali e alla messa in commercio degli stessi organismi;
 - d. un’analisi e una valutazione del rischio secondo l’allegato 4;
@@ -558,7 +560,7 @@ La domanda deve comprendere in particolare i seguenti dati:
 - f. una ponderazione degli interessi secondo l’articolo 8 LIG che mostri che la modificazione del materiale genetico di animali e piante mediante tecniche d’ingegneria genetica non ha leso la dignità della creatura;
 - g. una proposta per l’etichettatura (art. 10), l’informazione degli acquirenti (art. 5) e l’eventuale imballaggio degli organismi;
 - h. la prova che l’obbligo di fornire garanzie è adempiuto;
-- i.[^50] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^51].
+- i.[^51] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^52].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di ricerche precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -580,7 +582,7 @@ La domanda deve in particolare comprendere i seguenti dati:
   - 2. durata e frequenza della sorveglianza;
 - f. una proposta per l’informazione degli acquirenti (art. 5) e per l’eventuale imballaggio degli organismi;
 - g. la prova che l’obbligo di fornire garanzie è adempiuto;
-- h.[^52] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^53].
+- h.[^53] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^54].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di esperimenti precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -601,7 +603,7 @@ La domanda deve in particolare comprendere i seguenti dati:
   - 1. tipo, specificità, sensibilità e attendibilità dei metodi;
   - 2. durata e frequenza della sorveglianza;
 - f. una proposta per l’informazione degli acquirenti (art. 5) e per l’eventuale imballaggio degli organismi;
-- g.[^54] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^55].
+- g.[^55] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^56].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di ricerche precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -620,7 +622,7 @@ La domanda deve in particolare comprendere i seguenti dati:
 Chi emette direttamente nell’ambiente organismi geneticamente modificati la cui messa in commercio è autorizzata deve comunicare all’UFAM al più tardi due settimane dopo l’emissione:
 
 - a. il nome e l’indirizzo;
-- b. l’identificatore unico ai sensi dell’allegato del regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio 2004[^56], che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in mancanza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali;
+- b. l’identificatore unico ai sensi dell’allegato del regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio 2004[^57], che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in mancanza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali;
 - c. i terreni su cui avviene l’emissione degli organismi;
 - d. il periodo in cui è prevista l’emissione degli organismi, in particolare l’inizio e la fine;
 - e. il tipo di utilizzazione e di emissione degli organismi.
@@ -662,7 +664,7 @@ L’UFAM pubblica sul Foglio federale il deposito della domanda appena questa è
 - a. presso la sede dell’UFAM;
 - b. nel Comune in cui è prevista l’emissione sperimentale.
 
-<sup>3</sup> Chi, secondo le prescrizioni della legge federale del 20 dicembre 1968[^57] sulla procedura amministrativa, fa valere i propri diritti di parte deve presentare ricorso per scritto durante il termine di esposizione pubblica indicando la qualità di parte.
+<sup>3</sup> Chi, secondo le prescrizioni della legge federale del 20 dicembre 1968[^58] sulla procedura amministrativa, fa valere i propri diritti di parte deve presentare ricorso per scritto durante il termine di esposizione pubblica indicando la qualità di parte.
 
 <sup>4</sup> Durante il termine di esposizione pubblica, inoltre, qualsiasi altra persona può esprimersi per scritto in merito agli atti.
 
@@ -795,7 +797,7 @@ L’autorità competente per il rilascio dell’autorizzazione autorizza la mess
   - 1. non vengono pregiudicate né la produzione senza organismi geneticamente modificati (art. 9) né la libertà di scelta dei consumatori,
   - 2. dalla valutazione della domanda, e in particolare in base alla ponderazione degli interessi secondo l’articolo 8 LIG, risulta che negli animali o nelle piante impiegati la modificazione genetica non ha leso la dignità della creatura;
 - d. la messa in commercio è ammissibile secondo le leggi per la cui esecuzione sono competenti l’UFSP, l’UFAM, nonché eventualmente l’USAV e l’UFAG, e tali Uffici acconsentono pertanto alla messa in commercio;
-- e.[^58] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, è stato adempiuto l’obbligo di notifica di cui all’articolo 4 o 8 capoverso 3 dell’ordinanza di Nagoya dell’11 dicembre 2015[^59].
+- e.[^59] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, è stato adempiuto l’obbligo di notifica di cui all’articolo 4 o 8 capoverso 3 dell’ordinanza di Nagoya dell’11 dicembre 2015[^60].
 
 <sup>2</sup>
 
@@ -842,16 +844,16 @@ L’UFAM può:
 
 Il controllo successivo (sorveglianza del mercato) è effettuato:
 
-- a. per i medicamenti, secondo la legge del 15 dicembre 2000[^60] sugli agenti terapeutici;
-- b. per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre 1992[^61] sulle derrate alimentari;
-- c. per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 1992[^62] sulle foreste;
-- d. per il materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi, secondo l’ordinanza del 7 dicembre 1998[^63] sulle sementi;
-- e. per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’ordinanza del 18 maggio 2005[^64] sui prodotti fitosanitari;
-- f. per i concimi, secondo l’ordinanza del 10 gennaio 2001[^65] sui concimi;
-- g. per gli alimenti per animali, secondo l’ordinanza del 26 maggio 1999[^66] sugli alimenti per animali;
-- h. per i medicamenti immunologici per uso veterinario, secondo la legge del 15 dicembre 2000[^67] sugli agenti terapeutici;
-- i.[^68] ...
-- j. per i biocidi, secondo l’ordinanza del 18 maggio 2005[^69] sui biocidi.
+- a. per i medicamenti, secondo la legge del 15 dicembre 2000[^61] sugli agenti terapeutici;
+- b. per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre 1992[^62] sulle derrate alimentari;
+- c. per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 1992[^63] sulle foreste;
+- d. per il materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi, secondo l’ordinanza del 7 dicembre 1998[^64] sulle sementi;
+- e. per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’ordinanza del 18 maggio 2005[^65] sui prodotti fitosanitari;
+- f. per i concimi, secondo l’ordinanza del 10 gennaio 2001[^66] sui concimi;
+- g. per gli alimenti per animali, secondo l’ordinanza del 26 maggio 1999[^67] sugli alimenti per animali;
+- h. per i medicamenti immunologici per uso veterinario, secondo la legge del 15 dicembre 2000[^68] sugli agenti terapeutici;
+- i.[^69] ...
+- j. per i biocidi, secondo l’ordinanza del 18 maggio 2005[^70] sui biocidi.
 
 <sup>2</sup> L’autorità competente informa l’UFAM e l’UFSP riguardo alle decisioni da essa emanate, se si rifanno a disposizioni della presente ordinanza.
 
@@ -870,6 +872,7 @@ I Cantoni controllano, sulla base di campioni o su richiesta dell’UFAM, in par
 - a. sono rispettate le prescrizioni sull’informazione degli acquirenti (art. 5);
 - b. la messa in commercio di organismi geneticamente modificati o patogeni è autorizzata;
 - c. l’utilizzazione di determinati organismi non è vietata;
+- c<sup>bis</sup>.[^71] la messa in commercio di determinati organismi non è vietata;
 - d. sono rispettati gli oneri e le condizioni connessi all’autorizzazione per la messa in commercio;
 - e. gli organismi geneticamente modificati sono etichettati correttamente (art. 10);
 - f. sono osservate le misure ordinate dall’UFAM secondo il capoverso 4.
@@ -881,6 +884,14 @@ I Cantoni controllano, sulla base di campioni o su richiesta dell’UFAM, in par
 <sup>5</sup> I campioni, i mezzi e i metodi di rilevazione necessari al controllo devono essere messi a disposizione delle autorità competenti.
 
 <sup>6</sup> Se dal controllo emerge che sono violate le disposizioni della presente ordinanza, la persona responsabile deve farsi carico delle spese del controllo. L’autorità incaricata del controllo le presenta direttamente la fattura.
+
+###### Art. 48a[^72] Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini in materia di organismi alloctoni invasivi vietati
+
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) sorveglia l’osservanza degli obblighi di cui all’articolo 15 capoversi 2 e 2<sup>bis</sup> al momento dell’importazione di organismi; a tal fine effettua, d’intesa con l’UFAM, controlli fisici limitati nel tempo.
+
+<sup>2</sup> Se constata o sospetta un’infrazione, l’UDSC può mettere provvisoriamente al sicuro la merce; ne informa l’UFAM, che decide sul seguito della procedura. Se l’UFAM ordina la confisca, l’UDSC informa la persona soggetta all’obbligo di dichiarazione della possibilità di smaltire sul posto la merce per la quale è stata ordinata la confisca.
+
+<sup>3</sup> L’UDSC trasmette all’UFAM i dati necessari per l’esecuzione dell’articolo 15 capoversi 2 e 2<sup>bis</sup>.
 
 ## Sezione 3: Sorveglianza dell’obbligo di diligenza
 
@@ -911,7 +922,7 @@ A tale scopo provvede se necessario affinché:
 
 <sup>3</sup> Ai fini del monitoraggio impiega, nella misura del possibile, i dati di sistemi di monitoraggio già esistenti nei settori dell’ambiente e dell’agricoltura ed esamina inoltre osservazioni particolari effettuate da terzi.
 
-<sup>4</sup> I servizi federali e cantonali competenti per l’esecuzione della presente ordinanza comunicano all’UFAM, su richiesta, i dati necessari; in particolare l’UFAG comunica i dati secondo l’ordinanza del 23 ottobre 2013[^70] sui sistemi d’informazione nel campo dell’agricoltura, l’ordinanza del 23 ottobre 2013[^71] sui pagamenti diretti, l’ordinanza del 22 settembre 1997[^72] sull’agricoltura biologica e l’ordinanza del 7 dicembre 1998[^73] concernente l’analisi della sostenibilità nell’agricoltura.[^74]
+<sup>4</sup> I servizi federali e cantonali competenti per l’esecuzione della presente ordinanza comunicano all’UFAM, su richiesta, i dati necessari; in particolare l’UFAG comunica i dati secondo l’ordinanza del 23 ottobre 2013[^73] sui sistemi d’informazione nel campo dell’agricoltura, l’ordinanza del 23 ottobre 2013[^74] sui pagamenti diretti, l’ordinanza del 22 settembre 1997[^75] sull’agricoltura biologica e l’ordinanza del 7 dicembre 1998[^76] concernente l’analisi della sostenibilità nell’agricoltura.[^77]
 
 <sup>5</sup>
 
@@ -991,9 +1002,9 @@ Chi inoltra alle autorità documenti relativi alla domanda deve:
 
 ###### Art. 57
 
-<sup>1</sup> Per le decisioni e le prestazioni dell’UFAM sono riscossi emolumenti secondo l’ordinanza del 3 giugno 2005[^75] sugli emolumenti dell’UFAM.
+<sup>1</sup> Per le decisioni e le prestazioni dell’UFAM sono riscossi emolumenti secondo l’ordinanza del 3 giugno 2005[^78] sugli emolumenti dell’UFAM.
 
-<sup>2</sup> Per i pareri presentati da Uffici federali nell’ambito di decisioni o prestazioni da parte dell’UFAM è riscosso un emolumento secondo l’articolo 8 dell’ordinanza generale dell’8 settembre 2004[^76] sugli emolumenti.
+<sup>2</sup> Per i pareri presentati da Uffici federali nell’ambito di decisioni o prestazioni da parte dell’UFAM è riscosso un emolumento secondo l’articolo 8 dell’ordinanza generale dell’8 settembre 2004[^79] sugli emolumenti.
 
 ## Sezione 7: Altri compiti dell’UFAM e del DATEC
 
@@ -1003,15 +1014,15 @@ Chi inoltra alle autorità documenti relativi alla domanda deve:
 
 <sup>2</sup> In collaborazione con l’UFSP, l’UFAM provvede affinché siano organizzate periodicamente manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
 
-###### Art. 59 Modifica degli elenchi di cui all’allegato 2
+###### Art. 59[^80] Modifica degli elenchi di cui agli allegati 2.1 e 2.2
 
-Dopo aver consultato i servizi federali e gli ambienti interessati, il DATEC aggiorna gli elenchi di cui all’allegato 2 ogni qualvolta giunge a nuove conoscenze sull’invasività degli organismi alloctoni.
+Dopo aver consultato i servizi federali, i Cantoni e gli altri ambienti interessati, il DATEC aggiorna gli elenchi di cui agli allegati 2.1 e 2.2 ogni qualvolta giunge a nuove conoscenze sull’invasività degli organismi alloctoni.
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 60 Diritto previgente: abrogazione
 
-L’ordinanza del 25 agosto 1999[^77] sull’emissione deliberata nell’ambiente è abrogata.
+L’ordinanza del 25 agosto 1999[^81] sull’emissione deliberata nell’ambiente è abrogata.
 
 ###### Art. 61 Modifica del diritto vigente
 
@@ -1048,27 +1059,38 @@ Allegato 1
 - e. i processi naturali come la coniugazione, la trasduzione o la lavorazione;
 - f. il cambiamento del grado di ploidia, compresa l’aneuploidia, e l’eliminazione di cromosomi.
 
-Allegato 2
+Allegato 2.1
 
 (art. 15 cpv. 2)
 
-# Organismi alloctoni invasivi vietati
+# Organismi alloctoni invasivi la cui utilizzazione diretta nell’ambiente è vietata
 
 ## 1 Flora
 
 | Nome scientifico | Nome tedesco | Nome francese | Nome italiano |
 |---|---|---|---|
-| Ambrosia artemisiifolia | Aufrechte Ambrosie, Beifussblättriges Traubenkraut | Ambroisie à feuilles d’armoise, Ambroisie élevée | Ambrosia con foglie di artemisia |
+| Ailanthus altissima | Götterbaum | Ailante | Ailanto |
+| Ambrosia spp. (A. artemisiifolia, A. confertiflora, A. psilostachya, A. trifida) | Ambrosien, Traubenkräuter | Ambroisies | Ambrosia |
+| Asclepias syriaca | Syrische Seidenpflanze | Asclépiade de Syrie | Albero della seta |
+| Cabomba caroliniana | Karolina-Haarnixe | Cabomba, Evantail de Caroline | Cabomba della Carolina |
+| Celastrus orbiculatus | Rundblättriger Baumwürger | Bourreau des arbres asiatique | Celastro |
 | Crassula helmsii | Nadelkraut | Orpin de Helms | Erba grassa di Helms |
-| Elodea nuttalli | Nuttalls Wasserpest | Elodée de Nuttall | Peste d’acqua di Nuttall |
+| Elodea spp. (E. candensis, E. densa, E. nuttalli) | Wasserpest | Elodée | Peste d’acqua |
 | Heracleum mantegazzianum | Riesenbärenklau | Berce du Caucase, Berce de Mantegazzi | Panace di Mantegazzi |
-| Hydrocotyle ranunculoides | Grosser Wassernabel | Hydrocotyle fausse-renoncule | Soldinella reniforme |
+| Humulus japonicus | Japanischer Hopfen | Houblon du Japon | Luppolo giapponese |
+| Hydrocotyle ranunculoides | Grosser Wassernabel | Hydrocotyle fausse‑renoncule | Soldinella reniforme |
 | Impatiens glandulifera | Drüsiges Springkraut | Impatiente glanduleuse | Balsamina ghiandalosa |
-| Ludwigia spp.<br>(L. grandiflora,<br>L. peploides) | Südamerikanische Heusenkräuter | Jussies sudaméricaines | Porracchie sudamericane |
-| Reynoutria spp. (Fallopia spp., Polygonum polystachyum, P. cuspidatum) | Asiatische Staudenknöteriche inkl. Hybride | Renouées asiatiques, hybrides incl. | Poligoni asiatici, incl. ibridi |
+| Lagarosiphon major | Schmalrohr | Grand lagarosiphon | Peste d’acqua arcuata |
+| Ludwigia spp. (L. grandiflora, L. peploides, L. x kentiana) | Südamerikanische Heusenkräuter <br>inkl. Hybride | Jussies sudaméricaines <br>hybrides incl. | Porracchie sudamericane <br>incl. ibridi |
+| Myriophyllum spp. (M. aquaticum, M. heterophyllum, senza specie indigene) | Tausendblätter | Myriophylles | Miriofilli |
+| Pueraria lobata | Kopoubohne | Puéraire hérissée | Kudzu |
+| Reynoutria spp. (Fallopia spp., Polygonum polystachyum, P. cuspidatum, P. perfoliatum) | Asiatische Knöteriche <br>inkl. Hybride | Renouées asiatiques <br>hybrides incl. | Poligoni asiatici <br>incl. ibridi |
 | Rhus typhina | Essigbaum | Sumac | Sommacco maggiore |
+| Salvinia molesta | Lästiger Schwimmfarn | Salvinie géante | Erba pesce gigante |
 | Senecio inaequidens | Schmalblättriges Greiskraut | Séneçon du Cap | Senecione sudafricano |
-| Solidago spp.<br>(S. canadensis,<br>S. gigantea,<br>S. nemoralis;<br>senza S. virgaurea) | Amerikanische Goldruten inkl. Hybride | Solidages américains, Verges d’or américaines, hybrides incl. | Verghe d’oro americane, inclusi ibridi |
+| Sicyos angulatus | Haargurke | Sicyos anguleux | Sicios angoloso |
+| Solidago spp. (S. canadensis, S. gigantea, S. graminifolia; senza S. virgaurea) | Amerikanische Goldruten <br>inkl. Hybride | Solidages américains, Verges d’or américaines <br>hybrides incl. | Verghe d’oro americane <br>incl. ibridi |
+| Toxicodendron radicans | Kletternder Giftsumach | Arbre à la gale | Edera velenosa |
 
 ## 2 Fauna
 
@@ -1077,6 +1099,46 @@ Allegato 2
 | Harmonia axyridis | Asiatischer Marienkäfer | Coccinelle asiatique | Coccinella asiatica |
 | Trachemys scripta elegans | Rotwangen-Schmuckschildkröte | Tortue de Floride | Tartaruga dalle orecchie rosse |
 | Rana catesbeiana | Amerikanischer Ochsenfrosch | Grenouille taureau | Rana toro |
+
+Allegato 2.2
+
+(art. 15 cpv. 2<sup>bis</sup>)
+
+# Organismi alloctoni invasivi la cui messa in commercio ai fini dell’utilizzazione diretta nell’ambiente è vietata
+
+| Nome scientifico | Nome tedesco | Nome francese | Nome italiano |
+|---|---|---|---|
+| Acacia dealbata | Falsche Mimose | Mimosa blanchâtre | Mimosa |
+| Amorpha fruticosa | Bastardindigo | Amorphe buissonnante | Indaco bastardo |
+| Artemisia verlotiorum | Verlotscher Beifuss | Armoise des frères Verlot | Assenzio dei fratelli Verlot |
+| Aster novi-belgii aggr. (Aster ×salignus, A. ×versicolor, A. lanceo-latus, A. novi-belgii, A. parviflorus) | Neubelgische Aster (Weiden-Aster, Gescheckte Aster, Lanzettblättrige Aster, Neubelgische Aster, Tradescants Aster) | Aster de la Nouvelle-Belgique (Aster à feuilles de saule, Aster versicolore, Aster lancéolé, Aster de la Nouvelle-Belgique, Aster de Tradescant) | Astro americano (Astro a foglie di salice, Astro cangiante, Astro lanceolato, Astro americano, Astro di Tradescant) |
+| Azolla filiculoides | Grosser Algenfarn | Azolla fausse filicule | Azolla maggiore |
+| Broussonetia papyrifera | Papiermaulbeerbaum | Mûrier à papier | Gelso da carta |
+| Buddleja davidii | Schmetterlingsstrauch | Buddléia de David | Buddleja |
+| Bunias orientalis | Glattes Zackenschötchen | Bunias d’Orient | Cascellore orientale |
+| Cornus sericea | Seidiger Hornstrauch | Cornouiller soyeux | Corniolo serico |
+| Cotoneaster horizontalis | Korallenstrauch | Cotonéaster horizontal | Cotognastro orizzontale |
+| Echinocystis lobata | Stachelgurke, Igelgurke | Concombre sauvage, C. piquant | Sicios lobata |
+| Erigeron annuus | Einjähriges Berufkraut | Vergerette annuelle | Cespica annua |
+| Galega officinalis | Geissraute | Galéga officinal | Capraggine comune |
+| Glyceria striata | Gestreiftes Süssgras | Glycérie striée | Gramignone striato |
+| Lonicera henryi | Henrys Geissblatt | Chèvrefeuille de Henry | Caprifoglio di Henry |
+| Lonicera japonica | Japanisches Geissblatt | Chèvrefeuille du Japon | Caprifoglio giapponese |
+| Lupinus polyphyllus | Vielblättrige Lupine | Lupin à folioles nombreuses | Lupino fogliuto |
+| Oenanthe javanica | Wasserfenchel, Japanische Petersilie | Persil japonais | Finocchio acquatico di Giava |
+| Parthenocissus quinquefolia aggr. (P. inserta, P. quinquefolia) | Fünffingerige - / Gewöhnliche Jungfernrebe | Vigne vierge à cinq folioles / - commune | Vite del Canada comune / Vite del Canada domestica |
+| Paulownia tomentosa | Blauglockenbaum | Paulownia | Paulownia |
+| Pennisetum setaceum | Afrikanisches Lampenputzergras | Herbe aux écouvillons, Herbe fontaine | Penniseto allungato |
+| Phyllostachys aurea | Gold-Bambus | Bambou moyen | Bambù dorato |
+| Prunus laurocerasus | Kirschlorbeer | Laurier-cerise | Lauroceraso |
+| Prunus serotina | Herbst-Traubenkirsche | Merisier tardif | Pruno autunnale |
+| Pseudosasa japonica | Japanischer Bambus | Bambou du Japon | Pseudosasa giapponese |
+| Rubus armeniacus | Armenische Brombeere | Ronce d’Arménie | Rovo d’Armenia |
+| Rubus phoenicolasius | Rotborstige Himbeere | Framboisier du Japon | Lampone giapponese |
+| Sagittaria latifolia | Breitblättriges Pfeilkraut | Sagittaire à larges feuilles | Sagittaria americana |
+| Sedum spurium | Kaukasus-Fettkraut | Orpin bâtard | Borracina caucasica |
+| Sedum stoloniferum | Ausläuferbildendes Fettkraut | Orpin stolonifère | Borracina stolonifera |
+| Trachycarpus fortunei | Chinesische Hanfpalme, Fortunes Hanfpalme | Palmier chanvre | Palma di Fortune |
 
 Allegato 3
 
@@ -1220,40 +1282,27 @@ Allegato 3.3
 
 ## 1 Informazioni generali
 
-11 Nome e indirizzo del richiedente (impresa o istituto);
-
-12 nome, qualifica ed esperienza dei responsabili scientifici.
+- 11 Nome e indirizzo del richiedente (impresa o istituto);
+- 12 nome, qualifica ed esperienza dei responsabili scientifici.
 
 ## 2 Designazione ed etichettatura degli organismi
 
-21 Denominazione scientifica e altri nomi;
-
-22 dati tassonomici, incluse le sottospecie, il ceppo o il biotipo;
-
+- 21 Denominazione scientifica e altri nomi;
+- 22 dati tassonomici, incluse le sottospecie, il ceppo o il biotipo;
 - 23 conferma dei dati tassonomici da parte di un’autorità scientifica riconosciuta, nonché nome e indirizzo dell’istituzione che archivia gli animali di riferimento;
 - 24 marcatori fenotipici e genetici, nonché descrizione delle possibilità per l’identificazione univoca degli organismi nell’ambiente;
-
-25 metodi di coltura e di produzione degli organismi;
-
+- 25 metodi di coltura e di produzione degli organismi;
 - 26 fonte e purezza dei ceppi e dei biotipi selezionati per l’emissione sperimentale, nome e indirizzo dell’organizzazione che alleva gli animali e indicazioni precise sul luogo (longitudine e latitudine, altezza, spazio vitale, ospiti) e sulla stagione della raccolta sul campo;
 - 27 regioni in cui l’emissione sperimentale degli organismi ha già avuto luogo intenzionalmente o involontariamente, nonché esperienze fatte al riguardo.
-
-28 Biologia ed ecologia:
-
-281 diffusione naturale degli organismi;
-
-282 ruolo e importanza degli organismi nell’ecosistema originario;
-
+- 28 Biologia ed ecologia:
+- 281 diffusione naturale degli organismi;
+- 282 ruolo e importanza degli organismi nell’ecosistema originario;
 - 283 descrizione della biologia, in particolare della riproduzione, del tempo di generazione, delle vie di diffusione biologica, delle esigenze degli organismi in materia di ospiti, spazio vitale e clima nonché della cerchia di ospiti possibile;
 - 284 descrizione degli organismi testati quali ospiti e metodi di analisi della specificità dell’ospite;
 - 285 descrizione di possibili organismi associati (nemici naturali, patogeni, commensali) e metodi per eliminarli;
-
-286 particolari resistenze e sensibilità (freddo, siccità, prodotti fitosanitari ecc.);
-
-287 diffusione geografica attuale;
-
-288 persistenza e riproduzione alle condizioni presenti in Svizzera;
-
+- 286 particolari resistenze e sensibilità (freddo, siccità, prodotti fitosanitari ecc.);
+- 287 diffusione geografica attuale;
+- 288 persistenza e riproduzione alle condizioni presenti in Svizzera;
 - 289 indicazioni sul comportamento invasivo in altre zone da parte degli stessi organismi o di organismi strettamente imparentati.
 
 ## 3 Effettuazione dell’emissione sperimentale
@@ -1348,24 +1397,15 @@ Allegato 3.4
 
 ## 4 Misure di sicurezza
 
-41 Misure preventive:
-
+- 41 Misure preventive:
 - metodi e procedure per impedire o ridurre al minimo la diffusione degli organismi al di fuori del settore d’impiego.
-
-42 Smaltimento dei rifiuti:
-
-421 tipo e quantità di rifiuti prodotti nell’utilizzazione diretta nell’ambiente;
-
-422 possibili pericoli;
-
-423 smaltimento da parte dell’utente conformemente alle disposizioni.
-
-43 Piani d’emergenza:
-
+- 42 Smaltimento dei rifiuti:
+- 421 tipo e quantità di rifiuti prodotti nell’utilizzazione diretta nell’ambiente;
+- 422 possibili pericoli;
+- 423 smaltimento da parte dell’utente conformemente alle disposizioni.
+- 43 Piani d’emergenza:
 - 431 metodi e procedure per il controllo degli organismi in caso di diffusione imprevista;
-
-432 metodi per la decontaminazione di spazi vitali colpiti;
-
+- 432 metodi per la decontaminazione di spazi vitali colpiti;
 - 433 metodi di eliminazione o trattamento di piante, animali, suoli ecc. esposti alla diffusione indesiderata degli organismi;
 - 434 piani per la protezione dell’uomo, degli animali, dell’ambiente e della diversità biologica in caso di effetti indesiderati.
 
@@ -1452,18 +1492,16 @@ Allegato 5
 
 # Modifica del diritto vigente
 
-Le ordinanze qui appresso sono modificate come segue:
-
-...[^78]
+...[^82]
 
 [^1]: RS 814.01
 [^2]: RS 814.91
-[^3]: [RU 1974 1071, 1985 1992 n. I 2, 1991 362 n. II 405, 1997 1155 all. n. 5, 2000 1891 n. III 2, 2001 2790 all. n. 6, 2003 4803 all. n. 7, 2004 4763 all. n. II 3, 2005 2293, 2006 2197 all. n. 95 4137, 2008 3437 n. II 34, 2012 7281. RU 2015 1435 art. 85 n.1]. Vedi ora la L del 28 set. 2012 (RS 818.101).
+[^3]: [RU 1974 1071; 1985 1992 n. I 2; 1991 362 n. II 405; 1997 1155 all. n. 5; 2000 1891 n. III 2; 2001 2790 all. n. 6; 2003 4803 all. n. 7; 2004 4763 all. n. II 3; 2005 2293; 2006 2197 all. n. 95, 4137; 2008 3437 n. II 34; 2012 7281. RU 2015 1435 art. 85 n.1]. Vedi ora la L del 28 set. 2012 (RS 818.101).
 [^4]: RS 0.451.43
 [^5]: RS 814.912
 [^6]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 [^7]: RS 832.321
-[^8]: [RU 2005 3035 4097 5211, 2006 4851, 2007 821 n. III 1469 all. 4 n. 54 1843 4541 6291, 2008 2155 4377 all. 5 n. 11 5271, 2009 401 all. n. 3 2845, 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
+[^8]: [RU 2005 3035, 4097, 5211; 2006 4851; 2007 821 n. III, 1469 all. 4 n. 54, 1843, 4541, 6291; 2008 2155, 4377 all. 5 n. 11, 5271; 2009 401 all. n. 3, 2845; 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
 [^9]: RS 813.12
 [^10]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
 [^11]: RS 916.20
@@ -1483,54 +1521,58 @@ Le ordinanze qui appresso sono modificate come segue:
 [^25]: Nuovo testo giusta l’all. n. 2 dell’O del 27 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3131).
 [^26]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 [^27]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^28]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^29]: Nuovo testo giusta l’all. 6 n. 12 dell’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-[^30]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^28]: Nuovo testo giusta il n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^29]: Introdotto dal n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^30]: Nuovo testo giusta il n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
 [^31]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^32]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
-[^33]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^34]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sul-le pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019. Di detto adeguamento è tenuto conto in tutto il presente testo.
-[^35]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^36]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
-[^37]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^38]: RS 916.151
-[^39]: Nuovo testo giusta l’all. n. 2 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^40]: RS 916.161
-[^41]: RS 916.171
-[^42]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^43]: Abrogata dall’all. n. 3 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
-[^44]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
-[^45]: RS 813.12
-[^46]: RS 916.151
-[^47]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^48]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
-[^49]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
-[^50]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^51]: RS 451.61
-[^52]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^53]: RS 451.61
-[^54]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^55]: RS 451.61
-[^56]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
-[^57]: RS 172.021
-[^58]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^59]: RS 451.61
-[^60]: RS 812.21
-[^61]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
-[^62]: RS 921.01
-[^63]: RS 916.151
-[^64]: [RU 2005 3035 4097 5211, 2006 4851, 2007 821 n. III 1469 all. 4 n. 54 1843 4541 6291, 2008 2155 4377 all. 5 n. 11 5271, 2009 401 all. n. 3 2845, 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
-[^65]: RS 916.171
-[^66]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^67]: RS 812.21
-[^68]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
-[^69]: RS 813.12
-[^70]: RS 919.117.71
-[^71]: RS 910.13
-[^72]: RS 910.18
-[^73]: RS 919.118
-[^74]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^75]: RS 814.014
-[^76]: RS 172.041.1
-[^77]: [RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2, 2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 n. II 14 3035 art. 69 n. 2, 2006 4705 n. II 81]
-[^78]: Le mod. possono essere consultate alla RU 2008 4377
+[^32]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^33]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
+[^34]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^35]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sul-le pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019. Di detto adeguamento è tenuto conto in tutto il presente testo.
+[^36]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^37]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
+[^38]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^39]: RS 916.151
+[^40]: Nuovo testo giusta l’all. n. 2 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^41]: RS 916.161
+[^42]: [RU 2001 522; 2003 940 all. n. 3, 4793 n. I 7, 4923; 2005 2695 n. II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 n. II 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2. RU 2023 711 all. 5 n. I]. Vedi ora l’O del 1° nov. 2023 (RS 916.171).
+[^43]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^44]: Abrogata dall’all. n. 3 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
+[^45]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
+[^46]: RS 813.12
+[^47]: RS 916.151
+[^48]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^49]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
+[^50]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
+[^51]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^52]: RS 451.61
+[^53]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^54]: RS 451.61
+[^55]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^56]: RS 451.61
+[^57]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
+[^58]: RS 172.021
+[^59]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^60]: RS 451.61
+[^61]: RS 812.21
+[^62]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^63]: RS 921.01
+[^64]: RS 916.151
+[^65]: [RU 2005 3035, 4097, 5211; 2006 4851; 2007 821 n. III, 1469 all. 4 n. 54, 1843, 4541 6291; 2008 2155, 4377 all. 5 n. 11, 5271; 2009 401 all. n. 3, 2845; 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
+[^66]: [RU 2001 522; 2003 940 all. n. 3, 4793 n. I 7, 4923; 2005 2695 n. II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 n. II 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2. RU 2023 711 all. 5 n. I]. Vedi ora l’O del 1° nov. 2023 (RS 916.171).
+[^67]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^68]: RS 812.21
+[^69]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
+[^70]: RS 813.12
+[^71]: Introdotta dal n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^72]: Introdotto dal n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^73]: RS 919.117.71
+[^74]: RS 910.13
+[^75]: RS 910.18
+[^76]: RS 919.118
+[^77]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^78]: RS 814.014
+[^79]: RS 172.041.1
+[^80]: Nuovo testo giusta il n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^81]: [RU 1999 2748; 2001 522 all. n. 4, 1191 art. 51 n. 2, 3294 n. II 9; 2003 4793 n. I 2; 2004 4801 art. 14; 2005 973 n. II, 2603 art. 8 n. 1, 2695 n. II 14, 3035 art. 69 n. 2; 2006 4705 n. II 81]
+[^82]: Le mod. possono essere consultate alla RU 2008 4377

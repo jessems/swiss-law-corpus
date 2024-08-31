@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordonnance du 10 septembre 2008 sur l'utilisation d'organismes dans l'environnement (Ordonnance sur la dissémination dans l'environnement, ODE)"
 short: "ODE"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-614-20230101-fr-xml-4.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-614-20240901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’utilisation d’organismes dans l’environnement
 
 (Ordonnance sur la dissémination dans l’environnement, ODE)
 
-du 10 septembre 2008 (État le 1<sup>er</sup> janvier 2023)
+du 10 septembre 2008 (État le 1<sup>er</sup> septembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -325,11 +325,13 @@ Les organismes exotiques doivent être utilisés dans l’environnement de mani�
 - e. que l’équilibre des composantes de l’environnement ne soit pas perturbé gravement ou durablement;
 - f. que les fonctions importantes de l’écosystème touché, en particulier la fertilité du sol, ne soient pas perturbées gravement ou durablement.
 
-<sup>2</sup> Les organismes exotiques envahissants au sens de l’annexe 2 ne doivent pas être utilisés directement dans l’environnement; sont exceptées les mesures de lutte contre ces organismes. L’OFEV peut accorder, au cas par cas, des dérogations pour l’utilisation directe dans l’environnement si le requérant prouve qu’il a pris toutes les mesures requises pour respecter les exigences de l’al. 1.[^29]
+<sup>2</sup> Les organismes exotiques envahissants au sens de l’annexe 2.1 ne doivent pas être utilisés directement dans l’environnement; sont exceptées les mesures de lutte contre ces organismes. L’OFEV peut accorder, au cas par cas, des dérogations pour l’utilisation directe dans l’environnement si le requérant prouve qu’il a pris toutes les mesures requises pour respecter les exigences de l’al. 1.[^29]
 
-<sup>3</sup> Le sol décapé qui est contaminé par des organismes exotiques envahissants au sens de l’annexe 2 doit être valorisé au lieu d’enlèvement ou éliminé de manière à exclure toute nouvelle propagation de ces organismes.[^30]
+<sup>2bis</sup> Les organismes exotiques envahissants au sens de l’annexe 2.2 ne doivent pas être mis en circulation à des fins d’utilisation directe dans l’environnement.[^30]
 
-<sup>4</sup> Les dispositions de la législation sur les forêts, la pêche et la chasse sont réservées.[^31]
+<sup>3</sup> Le sol décapé qui est contaminé par des organismes exotiques envahissants au sens de l’annexe 2.1 doit être valorisé au lieu d’enlèvement ou éliminé de manière à exclure toute nouvelle propagation de ces organismes.[^31]
+
+<sup>4</sup> Les dispositions de la législation sur les forêts, la pêche et la chasse sont réservées.[^32]
 
 ###### Art. 16 Protection des biotopes particulièrement sensibles ou dignes d’être protégés contre les organismes exotiques
 
@@ -341,7 +343,7 @@ Les organismes exotiques doivent être utilisés dans l’environnement de mani�
 
 ## Section 1 Dissémination expérimentale
 
-###### Art. 17[^32] Régime de l’autorisation
+###### Art. 17[^33] Régime de l’autorisation
 
 Quiconque entend disséminer à titre expérimental les organismes suivants doit obtenir une autorisation de l’OFEV:
 
@@ -375,7 +377,7 @@ La demande doit notamment comprendre les documents suivants:
   - 1. une présentation de l’objectif et du contexte de la dissémination,
   - 2. les raisons pour lesquelles les connaissances recherchées ne peuvent pas être acquises par d’autres essais en milieu confiné,
   - 3. une présentation des nouveaux résultats scientifiques pertinents concernant les conséquences pour l’être humain, les animaux, l’environnement, la diversité biologique et l’utilisation durable de ses éléments, ainsi que l’efficacité des mesures de sécurité, qui pourront être obtenus grâce à la dissémination;
-- b. un dossier technique comprenant les indications détaillées aux annexes IIIA ou IIIB de la Directive 2001/18/CE du Parlement européen et du Conseil du 12 mars 2001 relative à la dissémination volontaire d’organismes génétiquement modifiés dans l’environnement et abrogeant la Directive 90/220/CEE du Conseil[^33], sans les remarques sur les plans de surveillance;
+- b. un dossier technique comprenant les indications détaillées aux annexes IIIA ou IIIB de la Directive 2001/18/CE du Parlement européen et du Conseil du 12 mars 2001 relative à la dissémination volontaire d’organismes génétiquement modifiés dans l’environnement et abrogeant la Directive 90/220/CEE du Conseil[^34], sans les remarques sur les plans de surveillance;
 - c.
   les résultats d’essais antérieurs, en particulier:
   - 1. les résultats d’essais préliminaires en milieu confiné, notamment s’ils servent à déterminer la sécurité biologique,
@@ -505,7 +507,7 @@ Le titulaire d’une autorisation est tenu de présenter un rapport à l’OFEV 
 
 ## Section 2 Mise en circulation
 
-###### Art. 25[^34] Régime de l’autorisation
+###### Art. 25[^35] Régime de l’autorisation
 
 Quiconque entend utiliser pour la première fois dans l’environnement ou mettre en circulation pour une nouvelle utilisation les organismes suivants doit obtenir une autorisation:
 
@@ -519,25 +521,25 @@ L’autorisation au sens de l’art. 25 est délivrée par l’un des services f
 
 | Produit | Autorité compétente | Procédure d’autorisation applicable |
 |---|---|---|
-| a.médicaments | Institut suisse des produits thérapeutiques | ordonnance du 21 septembre 2018 sur les médicaments[^35] |
-| b.denrées alimentaires, additifs et auxiliaires technologiques | Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^36] | ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^37] |
-| c.matériel végétal de multiplication pour emplois sylvicoles uniquement | OFEV | ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^38] |
-| d.[^39]matériel végétal de multiplication pour tout autre emploi | OFAG | ordonnance du 7 décembre 1998 sur le matériel de multiplication[^40] |
-| e.[^41]produits phytosanitaires | OSAV | ordonnance du 12 mai 2010 sur les produits phytosanitaires[^42] |
-| f.engrais | OFAG | ordonnance du 10 janvier 2001 sur les engrais[^43] |
-| g.aliments pour animaux | OFAG | ordonnance du 26 mai 1999 sur les aliments pour animaux[^44] |
-| h.[^45]… |  |  |
-| i.[^46]… |  |  |
-| j. produits biocides[tab] | OFSP | ordonnance du 18 mai 2005 sur les produits biocides[^47] |
+| a.médicaments | Institut suisse des produits thérapeutiques | ordonnance du 21 septembre 2018 sur les médicaments[^36] |
+| b.denrées alimentaires, additifs et auxiliaires technologiques | Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^37] | ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^38] |
+| c.matériel végétal de multiplication pour emplois sylvicoles uniquement | OFEV | ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^39] |
+| d.[^40]matériel végétal de multiplication pour tout autre emploi | OFAG | ordonnance du 7 décembre 1998 sur le matériel de multiplication[^41] |
+| e.[^42]produits phytosanitaires | OSAV | ordonnance du 12 mai 2010 sur les produits phytosanitaires[^43] |
+| f.engrais | OFAG | ordonnance du 10 janvier 2001 sur les engrais[^44] |
+| g.aliments pour animaux | OFAG | ordonnance du 26 mai 1999 sur les aliments pour animaux[^45] |
+| h.[^46]… |  |  |
+| i.[^47]… |  |  |
+| j. produits biocides[tab] | OFSP | ordonnance du 18 mai 2005 sur les produits biocides[^48] |
 | k.autres produits | OFEV | ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement |
 
 ###### Art. 27 Dérogations au régime de l’autorisation
 
 N’est pas soumise à autorisation, la mise en circulation:
 
-- a. de matériel végétal de multiplication au sens de l’art. 14*a* de l’ordonnance du 7 décembre 1998 sur les semences[^48];
-- b. d’aliments pour animaux au sens de l’art. 21*b* de l’ordonnance du 26 mai 1999 sur les aliments pour animaux[^49];
-- c. de denrées alimentaires, dans la mesure où les prescriptions de l’art. 23 de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^50] sont remplies.
+- a. de matériel végétal de multiplication au sens de l’art. 14*a* de l’ordonnance du 7 décembre 1998 sur les semences[^49];
+- b. d’aliments pour animaux au sens de l’art. 21*b* de l’ordonnance du 26 mai 1999 sur les aliments pour animaux[^50];
+- c. de denrées alimentaires, dans la mesure où les prescriptions de l’art. 23 de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^51] sont remplies.
 
 ###### Art. 28 Demande d’autorisation pour la mise en circulation d’organismes génétiquement modifiés
 
@@ -547,7 +549,7 @@ N’est pas soumise à autorisation, la mise en circulation:
 
 La demande doit notamment inclure les documents suivants:
 
-- a. un dossier technique comprenant les indications détaillées aux annexes IIIA ou IIIB et IV de la Directive 2001/18/CE du Parlement européen et du Conseil du 12 mars 2001 relative à la dissémination volontaire d’organismes génétiquement modifiés dans l’environnement et abrogeant la Directive 90/220/CEE du Conseil[^51];
+- a. un dossier technique comprenant les indications détaillées aux annexes IIIA ou IIIB et IV de la Directive 2001/18/CE du Parlement européen et du Conseil du 12 mars 2001 relative à la dissémination volontaire d’organismes génétiquement modifiés dans l’environnement et abrogeant la Directive 90/220/CEE du Conseil[^52];
 - b. les résultats de recherches antérieures, réalisées avec les mêmes organismes, concernant les risques pour l’être humain ou l’environnement ou les atteintes portées à ceux-ci, en particulier les résultats de recherches en milieu confiné et éventuellement en plein champ;
 - c. les autorisations et évaluations éventuelles des autorités suisses et étrangères concernant la dissémination expérimentale et la mise en circulation des mêmes organismes, lorsqu’elles sont disponibles;
 - d. une étude et une évaluation du risque au sens de l’annexe 4;
@@ -558,7 +560,7 @@ La demande doit notamment inclure les documents suivants:
 - f. une pesée des intérêts au sens de l’art. 8 LGG, montrant que l’intégrité des organismes vivants (animaux ou plantes) n’a pas été lésée par la modification génétique du patrimoine héréditaire;
 - g. une proposition pour la désignation (art. 10), l’information de l’acquéreur (art. 5) et l’emballage éventuel des organismes;
 - h. la preuve que l’obligation de fournir des garanties est remplie;
-- i.[^52] pour les organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 2015[^53].
+- i.[^53] pour les organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 2015[^54].
 
 <sup>3</sup> Dans la documentation des résultats de recherches antérieures au sens de l’al. 2, let. b, il est possible de se référer aux données ou aux résultats d’un autre requérant, si celui-ci a donné son accord par écrit.
 
@@ -580,7 +582,7 @@ La demande doit notamment inclure les documents suivants:
   - 2. la durée et la fréquence de la surveillance;
 - f. une proposition pour l’information de l’acquéreur (art. 5) et l’emballage éventuel des organismes;
 - g. la preuve que l’obligation de fournir des garanties est remplie;
-- h.[^54] pour les organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 2015[^55].
+- h.[^55] pour les organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 2015[^56].
 
 <sup>3</sup> Dans la documentation des résultats de recherches antérieures au sens de l’al. 2, let. b, il est possible de se référer aux données ou aux résultats d’un autre requérant, si celui-ci a donné son accord par écrit.
 
@@ -601,7 +603,7 @@ La demande doit notamment inclure les documents suivants:
   - 1. la nature, la spécificité, la sensibilité et la fiabilité des méthodes,
   - 2. la durée et la fréquence de la surveillance;
 - f. une proposition pour l’information de l’acquéreur (art. 5) et l’emballage éventuel des organismes;
-- g.[^56] pour les organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 2015[^57].
+- g.[^57] pour les organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 2015[^58].
 
 <sup>3</sup> Dans la documentation des résultats de recherches antérieures au sens de l’al. 2, let. b, il est possible de se référer aux données ou aux résultats d’un autre requérant, si celui-ci a donné son accord par écrit.
 
@@ -620,7 +622,7 @@ La demande doit notamment inclure les documents suivants:
 Quiconque épand directement dans l’environnement des organismes génétiquement modifiés dont la mise en circulation est autorisée doit notifier à l’OFEV, au plus tard deux semaines après l’épandage:
 
 - a. son nom et son adresse;
-- b. l’identificateur unique des organismes génétiquement modifiés, élaboré au sens de l’annexe du Règlement (CE) n<sup>o</sup> 65/2004 de la Commission du 14 janvier 2004 instaurant un système pour l’élaboration et l’attribution d’identificateurs uniques pour les organismes génétiquement modifiés<sup>[^58]</sup>, ou, s’il n’existe pas, l’identité des organismes ainsi que leurs principales propriétés et caractéristiques;
+- b. l’identificateur unique des organismes génétiquement modifiés, élaboré au sens de l’annexe du Règlement (CE) n<sup>o</sup> 65/2004 de la Commission du 14 janvier 2004 instaurant un système pour l’élaboration et l’attribution d’identificateurs uniques pour les organismes génétiquement modifiés<sup>[^59]</sup>, ou, s’il n’existe pas, l’identité des organismes ainsi que leurs principales propriétés et caractéristiques;
 - c. les terrains sur lesquels les organismes sont épandus;
 - d. la période d’épandage des organismes, et en particulier les dates de début et de fin;
 - e. le type d’emploi et d’épandage des organismes.
@@ -662,7 +664,7 @@ Il publie le dépôt de la demande, dès que celle-ci est complète, dans la Feu
 - a. au siège de l’OFEV;
 - b. dans la commune dans laquelle la dissémination expérimentale doit avoir lieu.
 
-<sup>3</sup> Quiconque fait usage de ses droits de partie au sens de la loi du 20 décembre 1968 sur la procédure administrative[^59] doit déposer une opposition écrite dans le délai de mise à l’enquête, en indiquant sa qualité de partie.
+<sup>3</sup> Quiconque fait usage de ses droits de partie au sens de la loi du 20 décembre 1968 sur la procédure administrative[^60] doit déposer une opposition écrite dans le délai de mise à l’enquête, en indiquant sa qualité de partie.
 
 <sup>4</sup> Pendant le délai de mise à l’enquête, toute autre personne peut donner par écrit son avis sur les documents.
 
@@ -675,7 +677,7 @@ Il publie le dépôt de la demande, dès que celle-ci est complète, dans la Feu
 L’OFEV examine la demande. Il la soumet en même temps qu’il publie le dépôt de la demande dans la Feuille fédérale aux services spécialisés suivants pour évaluation dans leur domaine de compétences et pour avis dans un délai de 50 jours:
 
 - a. l’OFSP, l’OSAV et l’OFAG;
-- b.[^60] la Commission fédérale d’experts pour la sécurité biologique (CFSB) et la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain (CENH);
+- b.[^61] la Commission fédérale d’experts pour la sécurité biologique (CFSB) et la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain (CENH);
 - c. le service spécialisé désigné par le canton concerné afin qu’il donne des indications concernant les particularités du site.
 
 <sup>2</sup> L’OFEV soumet les avis au sens de l’art. 36, al. 3 et 4, aux services spécialisés.
@@ -795,7 +797,7 @@ L’autorité compétente octroie l’autorisation de mise en circulation, en te
   - 1. la dissémination expérimentale ne porte pas atteinte à une production exempte d’organismes génétiquement modifiés (art. 9) ni au libre choix des consommateurs,
   - 2. l’évaluation de la demande, notamment sur la base de la pesée des intérêts au sens de l’art. 8 LGG, établit que l’intégrité des organismes vivants (animaux ou plantes) utilisés n’a pas été lésée par la modification génétique;
 - d. la mise en circulation est licite au sens des lois dont l’exécution est confiée à l’OFSP et à l’OFEV, ainsi que, le cas échéant, à l’OSAV et à l’OFAG, et que pour cette raison, ces offices ont donné leur accord;
-- e.[^61] dans le cas d’organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, l’obligation de notifier au sens de l’art. 4 ou 8, al. 3, de l’ordonnance de Nagoya du 11 décembre 2015[^62] a été respectée.
+- e.[^62] dans le cas d’organismes qui constituent des ressources génétiques utilisées ou dont le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, l’obligation de notifier au sens de l’art. 4 ou 8, al. 3, de l’ordonnance de Nagoya du 11 décembre 2015[^63] a été respectée.
 
 <sup>2</sup>
 
@@ -842,16 +844,16 @@ Il peut:
 
 Le contrôle ultérieur (surveillance du marché) est effectué:
 
-- a. pour les médicaments, selon la loi du 15 décembre 2000 sur les produits thérapeutiques[^63];
-- b. pour les denrées alimentaires et les objets usuels, selon la loi du 9 octobre 1992 sur les denrées alimentaires[^64];
-- c. pour le matériel végétal de multiplication destiné exclusivement à un usage sylvicole, selon l’ordonnance du 30 novembre 1992 sur les forêts[^65];
-- d. pour le matériel végétal de multiplication destiné à tous les autres usages, selon l’ordonnance du 7 décembre 1998 sur les semences[^66];
-- e. pour les produits phytosanitaires, selon l’ordonnance du 18 mai 2005 sur les produits phytosanitaires[^67];
-- f. pour les engrais, selon l’ordonnance du 10 janvier 2001 sur les engrais[^68];
-- g. pour les aliments pour animaux, selon l’ordonnance du 26 mai 1999 sur les aliments pour animaux[^69];
-- h. pour les médicaments immunologiques à usage vétérinaire, selon la loi du 15 décembre 2000 sur les produits thérapeutiques[^70];
-- i.[^71] …
-- j. pour les produits biocides, selon l’ordonnance du 18 mai 2005 sur les produits biocides.[^72]
+- a. pour les médicaments, selon la loi du 15 décembre 2000 sur les produits thérapeutiques[^64];
+- b. pour les denrées alimentaires et les objets usuels, selon la loi du 9 octobre 1992 sur les denrées alimentaires[^65];
+- c. pour le matériel végétal de multiplication destiné exclusivement à un usage sylvicole, selon l’ordonnance du 30 novembre 1992 sur les forêts[^66];
+- d. pour le matériel végétal de multiplication destiné à tous les autres usages, selon l’ordonnance du 7 décembre 1998 sur les semences[^67];
+- e. pour les produits phytosanitaires, selon l’ordonnance du 18 mai 2005 sur les produits phytosanitaires[^68];
+- f. pour les engrais, selon l’ordonnance du 10 janvier 2001 sur les engrais[^69];
+- g. pour les aliments pour animaux, selon l’ordonnance du 26 mai 1999 sur les aliments pour animaux[^70];
+- h. pour les médicaments immunologiques à usage vétérinaire, selon la loi du 15 décembre 2000 sur les produits thérapeutiques[^71];
+- i.[^72] …
+- j. pour les produits biocides, selon l’ordonnance du 18 mai 2005 sur les produits biocides.[^73]
 
 <sup>2</sup> L’autorité compétente informe l’OFEV et l’OFSP des décisions qu’elle a arrêtées dans le cas où des dispositions de la présente ordonnance sont concernées.
 
@@ -870,6 +872,7 @@ Ils contrôlent, par sondages ou sur demande de l’OFEV, notamment si:
 - a. les prescriptions relatives à l’information de l’acquéreur (art. 5) sont respectées;
 - b. la mise en circulation d’organismes génétiquement modifiés ou pathogènes est autorisée;
 - c. l’utilisation de certains organismes n’est pas interdite;
+- c<sup>bis</sup>.[^74] la mise en circulation de certains organismes n’est pas interdite;
 - d. les conditions et les charges fixées dans l’autorisation de mise en circulation sont respectées;
 - e. les organismes génétiquement modifiés sont désignés correctement (art. 10);
 - f. les mesures ordonnées par l’OFEV au sens de l’al. 4 sont observées.
@@ -881,6 +884,14 @@ Ils contrôlent, par sondages ou sur demande de l’OFEV, notamment si:
 <sup>5</sup> Les échantillons ainsi que les moyens et les méthodes de détection nécessaires aux contrôles doivent être mis à la disposition des autorités compétentes.
 
 <sup>6</sup> Si le contrôle indique que des dispositions de la présente ordonnance sont violées, le responsable doit supporter les frais du contrôle. L’autorité chargée du contrôle lui envoie directement la facture.
+
+###### Art. 48a[^75] Tâches d’exécution de l’Office fédéral de la douane et de la sécurité des frontières en matière d’organismes exotiques envahissants interdits
+
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) surveille, lors de l’importation d’organismes, le respect des obligations au sens de l’art. 15, al. 2 et 2<sup>bis</sup>; il effectue à cette fin des contrôles physiques limités dans le temps en accord avec l’OFEV.
+
+<sup>2</sup> S’il constate ou soupçonne une infraction, l’OFDF peut provisoirement mettre les marchandises en sûreté; il en informe l’OFEV, qui décide de la suite de la procédure. Si l’OFEV ordonne la confiscation, l’OFDF informe la personne assujettie à l’obligation de déclarer qu’il est possible d’éliminer sur place les marchandises pour lesquelles la confiscation est ordonnée.
+
+<sup>3</sup> L’OFDF transmet à l’OFEV les données nécessaires à l’exécution de l’art. 15, al. 2 et 2<sup>bis</sup>.
 
 ## Section 3 Surveillance du devoir de diligence
 
@@ -911,7 +922,7 @@ Ils contrôlent, par sondages ou sur demande de l’OFEV, notamment si:
 
 <sup>3</sup> Dans la mesure du possible, il utilise pour le monitoring les données des systèmes de monitoring existant dans les domaines de l’environnement et de l’agriculture, et examine en outre les observations spécifiques de tiers.
 
-<sup>4</sup> Sur demande, les services fédéraux et cantonaux chargés de l’exécution de la présente ordonnance fournissent à l’OFEV les données nécessaires; il s’agit notamment, pour l’OFAG, des données collectées en vertu de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^73], de l’ordonnance du 23 octobre 2013 sur les paiements directs[^74], de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique[^75] et de l’ordonnance du 7 décembre 1998 sur l’évaluation de la durabilité de l’agriculture[^76].[^77]
+<sup>4</sup> Sur demande, les services fédéraux et cantonaux chargés de l’exécution de la présente ordonnance fournissent à l’OFEV les données nécessaires; il s’agit notamment, pour l’OFAG, des données collectées en vertu de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^76], de l’ordonnance du 23 octobre 2013 sur les paiements directs[^77], de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique[^78] et de l’ordonnance du 7 décembre 1998 sur l’évaluation de la durabilité de l’agriculture[^79].[^80]
 
 <sup>5</sup>
 
@@ -991,9 +1002,9 @@ Quiconque soumet aux autorités des documents relatifs à la demande est tenu de
 
 ###### Art. 57
 
-<sup>1</sup> Les décisions et les prestations de l’OFEV sont soumises aux émoluments prévus par l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV[^78].
+<sup>1</sup> Les décisions et les prestations de l’OFEV sont soumises aux émoluments prévus par l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV[^81].
 
-<sup>2</sup> Les avis remis par les offices fédéraux à l’OFEV dans le cadre de décisions et de prestations de cet office sont soumis à émoluments en vertu de l’art. 8 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^79].
+<sup>2</sup> Les avis remis par les offices fédéraux à l’OFEV dans le cadre de décisions et de prestations de cet office sont soumis à émoluments en vertu de l’art. 8 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^82].
 
 ## Section 7 Autres tâches de l’OFEV et du DETEC
 
@@ -1003,15 +1014,15 @@ Quiconque soumet aux autorités des documents relatifs à la demande est tenu de
 
 <sup>2</sup> Il veille avec l’OFSP à ce que soient organisées périodiquement des manifestations destinées à la formation et au perfectionnement des personnes qui effectuent des tâches en vertu de la présente ordonnance.
 
-###### Art. 59 Modification des listes de l’annexe 2
+###### Art. 59[^83] Modification des listes des annexes 2.1 et 2.2
 
-Après avoir pris l’avis des services fédéraux et des milieux concernés, le DETEC adapte les listes de l’annexe 2 s’il prend connaissance de nouveaux éléments concernant l’invasivité des organismes exotiques.
+Après avoir pris l’avis des services fédéraux, des cantons et des autres milieux concernés, le DETEC adapte les listes des annexes 2.1 et 2.2 s’il prend connaissance de nouveaux éléments concernant l’invasivité des organismes exotiques.
 
 # Chapitre 5 Dispositions finales
 
 ###### Art. 60 Abrogation du droit en vigueur
 
-L’ordonnance du 25 août 1999 sur la dissémination dans l’environnement[^80] est abrogée.
+L’ordonnance du 25 août 1999 sur la dissémination dans l’environnement[^84] est abrogée.
 
 ###### Art. 61 Modification du droit en vigueur
 
@@ -1048,27 +1059,38 @@ Annexe 1
 - e. les processus naturels comme la conjugaison, la transduction ou la transformation;
 - f. la modification du degré de ploïdie, aneuploïdie comprise, et l’élimination de chromosomes.
 
-Annexe 2
+Annexe 2.1
 
 (art. 15, al. 2)
 
-# Organismes exotiques envahissants interdits
+# Organismes exotiques envahissants dont l’utilisation directe dans l’environnement est interdite
 
 ## 1 Plantes
 
 | Nom scientifique | Deutscher Name | Nom français | Nome italiano |
 |---|---|---|---|
-| Ambrosia artemisiifolia | Aufrechte Ambrosie, Beifussblättriges Traubenkraut | Ambroisie à feuilles d’armoise, Ambroisie élevée | Ambrosia con foglie di artemisia |
-| Crassula helmsii | Nadelkraut | Orpin de Helms | Erba grassa di Helms |
-| Elodea nuttalli | Nuttalls Wasserpest | Élodée de Nuttall | Peste d’acqua di Nuttall |
-| Heracleum mantegazzianum | Riesenbärenklau | Berce du Caucase, Berce de Mantegazzi | Panace di Mantegazzi |
-| Hydrocotyle ranunculoides | Grosser Wassernabel | Hydrocotyle fausse-renoncule | Soldinella reniforme |
-| Impatiens glandulifera | Drüsiges Springkraut | Impatiente glanduleuse | Balsamina ghiandalosa |
-| Ludwigia spp. (L. grandiflora, L. peploides) | Südamerikanische Heusenkräuter | Jussies sudaméricaines | Porracchie sudamericane |
-| Reynoutria spp. (Fallopia spp., Polygonum polystachyum, P. cuspidatum) | Asiatische Staudenknöteriche inkl. Hybride | Renouées asiatiques, hybrides incl. | Poligoni asiatici, incl. ibridi |
-| Rhus typhina | Essigbaum | Sumac | Sommacco maggiore |
-| Senecio inaequidens | Schmalblättriges Greiskraut | Séneçon du Cap | Senecione sudafricano |
-| Solidago spp. (S. canadensis, S. gigantea, S. nemoralis; senza S. virgaurea) | Amerikanische Goldruten inkl. Hybride | Solidages américains, Verges d’or américaines, hybrides incl. | Verghe d’oro americane, inclusi ibridi |
+| *Ailanthus altissima* | Götterbaum | Ailante | Ailanto |
+| *Ambrosia spp.**(A. artemisiifolia,**A. confertiflora*, *A. psilostachya, A. trifida*) | Ambrosien, Traubenkräuter | Ambroisies | Ambrosie |
+| *Asclepias syriaca* | Syrische Seidenpflanze | Asclépiade de Syrie | Albero della seta |
+| *Cabomba**caroliniana* | Karolina-Haarnixe | Cabomba, Evantail de Caroline | Cabomba della Carolina |
+| *Celastrus**orbiculatus* | Rundblättriger Baumwürger | Bourreau des arbres asiatique | Celastro |
+| *Crassula helmsii* | Nadelkraut | Orpin de Helms | Erba grassa di Helms |
+| *Elodea spp.**(E. candensis,**E. densa, E. nuttalli)* | Wasserpest | Elodée | Peste d’acqua |
+| *Heracleum**mantegazzianum* | Riesenbärenklau | Berce du Caucase, Berce de Mantegazzi | Panace di Mantegazzi |
+| *Humulus japonicus* | Japanischer Hopfen | Houblon du Japon | Luppolo giapponese |
+| *Hydrocotyle**ranunculoides* | Grosser Wassernabel | Hydrocotyle fausse-renoncule | Soldinella reniforme |
+| *Impatiens**glandulifera* | Drüsiges Springkraut | Impatiente glanduleuse | Balsamina ghiandalosa |
+| *Lagarosiphon major* | Schmalrohr | Grand lagarosiphon | Peste d’acqua arcuata |
+| *Ludwigia spp.**(L. grandiflora, L. peploides,* *L. x kentiana)* | Südamerikanische Heusenkräuter <br>inkl. Hybride | Jussies sudaméricaines <br>hybrides incl. | Porracchie sudamericane <br>incl. ibridi |
+| *Myriophyllum* spp. (*M. aquaticum, M. heterophyllum,**exceptées**les espèces indigènes)* | Tausendblätter | Myriophylles | Miriofilli |
+| *Pueraria lobata* | Kopoubohne | Puéraire hérissée | Kudzu |
+| *Reynoutria spp.**(Fallopia**spp.,**Polygonum* *polystachyum**,**P. cuspidatum,* *P. perfoliatum)* | Asiatische Knöteriche inkl. Hybride | Renouées asiatiques hybrides incl. | Poligoni asiatici incl. ibridi |
+| *Rhus typhina* | Essigbaum | Sumac | Sommacco maggiore |
+| *Salvinia molesta* | Lästiger Schwimmfarn | Salvinie géante | Erba pesce gigante |
+| *Senecio inaequidens* | Schmalblättriges Greiskraut | Séneçon du Cap | Senecione sudafricano |
+| *Sicyos angulatus* | Haargurke | Sicyos anguleux | Sicios angoloso |
+| *Solidago spp.**(S. canadensis**,**S. gigantea,* *S. graminifolia;* *exceptée* *S. virgaurea)* | Amerikanische Goldruten <br>inkl. Hybride | Solidages américains, Verges d’or américaines <br>hybrides incl. | Verghe d’oro americane <br>incl. ibridi |
+| *Toxicodendron**radicans* | Kletternder Giftsumach | Arbre à la gale | Edera velenosa |
 
 ## 2 Animaux
 
@@ -1077,6 +1099,46 @@ Annexe 2
 | *Harmonia axyridis* | Asiatischer Marienkäfer | Coccinelle asiatique | Coccinella asiatica |
 | *Trachemys scripta elegans* | Rotwangen-Schmuckschildkröte | Tortue de Floride | Tartaruga dalle orecchie rosse |
 | *Rana catesbeiana* | Amerikanischer<br>Ochsenfrosch | Grenouille taureau | Rana toro |
+
+Annexe 2.2
+
+(art. 15, al. 2<sup>bis</sup>)
+
+# Organismes exotiques envahissants dont la mise en circulation à des fins d’utilisation directe dans l’environnement est interdite
+
+| Nom scientifique | Deutscher Name | Nom français | Nome italiano |
+|---|---|---|---|
+| *Acacia dealbata* | Falsche Mimose | Mimosa blanchâtre | Mimosa |
+| *Amorpha fruticosa* | Bastardindigo | Amorphe buissonnante | Indaco bastardo |
+| *Artemisia**verlotiorum* | Verlotscher Beifuss | Armoise des frères Verlot | Assenzio dei fratelli Verlot |
+| *Aster novi-belgii aggr.* *(Aster ×salignus, A. ×versicolor, A. lanceolatus,**A. novi**‑belgii, A. parviflorus**)* | Neubelgische Aster (Weiden-Aster, Gescheckte Aster, Lanzettblättrige Aster, Neubelgische Aster, Tradescants Aster) | Aster de la Nouvelle-Belgique (Aster à feuilles de saule, Aster versicolore, Aster lancéolé, Aster de la Nouvelle-Belgique, Aster de Tradescant) | Astro americano (Astro a foglie di salice, Astro cangiante, Astro lanceolato, Astro americano, Astro di Tradescant) |
+| *Azolla filiculoides* | Grosser Algenfarn | Azolla fausse filicule | Azolla maggiore |
+| *Broussonetia**papyrifera* | Papiermaulbeerbaum | Mûrier à papier | Gelso da carta |
+| *Buddleja davidii* | Schmetterlingsstrauch | Buddléia de David | Buddleja |
+| *Bunias orientalis* | Glattes Zackenschötchen | Bunias d’Orient | Cascellore orientale |
+| *Cornus sericea* | Seidiger Hornstrauch | Cornouiller soyeux | Corniolo serico |
+| *Cotoneaster**horizontalis* | Korallenstrauch | Cotonéaster horizontal | Cotognastro orizzontale |
+| *Echinocystis lobata* | Stachelgurke, Igelgurke | Concombre sauvage, C. piquant | Sicios lobata |
+| *Erigeron annuus* | Einjähriges Berufkraut | Vergerette annuelle | Cespica annua |
+| *Galega officinalis* | Geissraute | Galéga officinal | Capraggine comune |
+| *Glyceria striata* | Gestreiftes Süssgras | Glycérie striée | Gramignone striato |
+| *Lonicera henryi* | Henrys Geissblatt | Chèvrefeuille de Henry | Caprifoglio di Henry |
+| *Lonicera japonica* | Japanisches Geissblatt | Chèvrefeuille du Japon | Caprifoglio giapponese |
+| *Lupinus polyphyllus* | Vielblättrige Lupine | Lupin à folioles nombreuses | Lupino fogliuto |
+| *Oenanthe javanica* | Wasserfenchel, Japanische Petersilie | Persil japonais | Finocchio acquatico di Giava |
+| *Parthenocissus**quinquefolia**aggr. (P.* *inserta,**P. quinquefolia)* | Fünffingerige - / Gewöhnliche Jungfernrebe | Vigne vierge à cinq folioles / - commune | Vite del Canadà comune / Vite del Canadà domestica |
+| *Paulownia tomentosa* | Blauglockenbaum | Paulownia | Paulownia |
+| *Pennisetum setaceum* | Afrikanisches Lampenputzergras | Herbe aux écouvillons, Herbe fontaine | Penniseto allungato |
+| *Phyllostachys aurea* | Gold-Bambus | Bambou moyen | Bambù dorato |
+| *Prunus laurocerasus* | Kirschlorbeer | Laurier-cerise | Lauroceraso |
+| *Prunus serotina* | Herbst-Traubenkirsche | Merisier tardif | Pruno autunnale |
+| *Pseudosasa japonica* | Japanischer Bambus | Bambou du Japon | Pseudosasa giapponese |
+| *Rubus armeniacus* | Armenische Brombeere | Ronce d’Arménie | Rovo d’Armenia |
+| *Rubus phoenicolasius* | Rotborstige Himbeere | Framboisier du Japon | Lampone del Giappone |
+| *Sagittaria latifolia* | Breitblättriges Pfeilkraut | Sagittaire à larges feuilles | Sagittaria americana |
+| *Sedum spurium* | Kaukasus-Fettkraut | Orpin bâtard | Borracina caucasica |
+| *Sedum stoloniferum* | Ausläuferbildendes Fettkraut | Orpin stolonifère | Borracina stolonifera |
+| *Trachycarpus fortunei* | Chinesische Hanfpalme, Fortunes Hanfpalme | Palmier chanvre | Palma di Fortune |
 
 Annexe 3
 
@@ -1125,7 +1187,7 @@ Annexe 3.1
 - 43 Flore et faune, y compris les plantes et les animaux utiles ainsi que les espèces migratrices
 - 44 Description de l’écosystème
 
-5 Effets potentiels
+## 5 Effets potentiels
 
 - 51 Effets sur l’être humain et les animaux, en particulier risques pour leur santé (p. ex. effet allergène, pathogène ou toxique, irritation de la peau)
 - 52 Effets sur l’environnement et la diversité biologique:
@@ -1430,7 +1492,7 @@ Annexe 5
 
 # Modification du droit en vigueur
 
-…[^81]
+…[^85]
 
 [^1]: RS 814.01
 [^2]: RS 814.91
@@ -1460,56 +1522,60 @@ Annexe 5
 [^26]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
 [^27]: Introduit par l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 [^28]: Introduit par l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-[^29]: Nouvelle teneur selon l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^30]: Nouvelle teneur selon l’annexe 6 ch. 12 de l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
-[^31]: Nouvelle teneur selon l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
+[^30]: Introduit par le ch. I de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
 [^32]: Nouvelle teneur selon l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-[^33]: JOCE L 106 du 17.4.2001, p. 1; la directive peut être commandée à l’OFEV, 3003 Berne.
-[^34]: Nouvelle teneur selon l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-[^35]: RS 812.212.21. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019. Il a été tenu compte de cette mod. dans tout le texte.
-[^36]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^37]: [RO 2005 5451, 2006 4909,2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
-[^38]: RS 814.911
-[^39]: Nouvelle teneur selon l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^40]: RS 916.151
-[^41]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^42]: RS 916.161
-[^43]: RS 916.171
-[^44]: [RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927, 2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14, 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307).
-[^45]: Abrogée par l’annexe ch. 3 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
-[^46]: Abrogée par l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, avec effet au 1er janv. 2020 (RO 2018 4209).
-[^47]: RS 813.12
-[^48]: RS 916.151
-[^49]: [RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927, 2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14, 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307).
-[^50]: [RO 2005 5451, 2006 4909,2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
-[^51]: JOCE L 106 du 17.4.2001, p. 1; la directive peut être commandée à l’OFEV, 3003 Berne.
-[^52]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
-[^53]: RS 451.61
-[^54]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
-[^55]: RS 451.61
-[^56]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
-[^57]: RS 451.61
-[^58]: JOCE L 10 du 16.1.2004, p. 5; le règlement peut être commandé à l’OFEV, 3003 Berne.
-[^59]: RS 172.021
-[^60]: Nouvelle teneur selon l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-[^61]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
-[^62]: RS 451.61
-[^63]: RS 812.21
-[^64]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement l’art. 4 de la LF du 20 juin 2014 (RS 817.0).
-[^65]: RS 921.01
-[^66]: RS 916.151
-[^67]: [RO 2005 3035 4097 4479 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 4541 6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe ch. 3 2845. RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mai 2010 (RS 916.161).
-[^68]: RS 916.171
-[^69]: [RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927, 2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14, 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307).
-[^70]: RS 812.21
-[^71]: Abrogée par l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, avec effet au 1er janv. 2020 (RO 2018 4209).
-[^72]: RS 813.12
-[^73]: RS 919.117.71
-[^74]: RS 910.13
-[^75]: RS 910.18
-[^76]: RS 919.118
-[^77]: Nouvelle teneur selon l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^78]: RS 814.014
-[^79]: RS 172.041.1
-[^80]: [RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2, 2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,2006 4705 ch. II 81]
-[^81]: Les mod. peuvent être consultées au RO 2012 2777.
+[^33]: Nouvelle teneur selon l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+[^34]: JOCE L 106 du 17.4.2001, p. 1; la directive peut être commandée à l’OFEV, 3003 Berne.
+[^35]: Nouvelle teneur selon l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+[^36]: RS 812.212.21. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019. Il a été tenu compte de cette mod. dans tout le texte.
+[^37]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^38]: [RO 2005 5451, 2006 4909,2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
+[^39]: RS 814.911
+[^40]: Nouvelle teneur selon l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
+[^41]: RS 916.151
+[^42]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^43]: RS 916.161
+[^44]: [RO 2001 522; 2003 940 annexe ch. 3, 4793 ch. I 7, 4923; 2005 2695 ch. II 18; 2007 6295; 2008 4377 annexe 5 ch. 12; 2010 2631 annexe ch. 3; 2011 2403, 2699 annexe 8 ch. II 3; 2013 3971; 2015 1903 annexe 6 ch. 7; 2016 277 annexe ch. 8; 2018 4205; 2020 5125 annexe ch. 4; 2021 686; 2022 265 annexe ch. 2. RO 2023 711 annexe 5 ch. I]. Voir actuellement l’O du 1er nov. 2023 (RS 916.171).
+[^45]: [RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927, 2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14, 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307).
+[^46]: Abrogée par l’annexe ch. 3 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
+[^47]: Abrogée par l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, avec effet au 1er janv. 2020 (RO 2018 4209).
+[^48]: RS 813.12
+[^49]: RS 916.151
+[^50]: [RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927, 2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14, 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307).
+[^51]: [RO 2005 5451, 2006 4909,2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
+[^52]: JOCE L 106 du 17.4.2001, p. 1; la directive peut être commandée à l’OFEV, 3003 Berne.
+[^53]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
+[^54]: RS 451.61
+[^55]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
+[^56]: RS 451.61
+[^57]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
+[^58]: RS 451.61
+[^59]: JOCE L 10 du 16.1.2004, p. 5; le règlement peut être commandé à l’OFEV, 3003 Berne.
+[^60]: RS 172.021
+[^61]: Nouvelle teneur selon l’annexe 5 ch. 10 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+[^62]: Introduite par l’annexe ch. 4 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 277).
+[^63]: RS 451.61
+[^64]: RS 812.21
+[^65]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement l’art. 4 de la LF du 20 juin 2014 (RS 817.0).
+[^66]: RS 921.01
+[^67]: RS 916.151
+[^68]: [RO 2005 3035 4097 4479 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 4541 6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe ch. 3 2845. RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mai 2010 (RS 916.161).
+[^69]: [RO 2001 522; 2003 940 annexe ch. 3, 4793 ch. I 7, 4923; 2005 2695 ch. II 18; 2007 6295; 2008 4377 annexe 5 ch. 12; 2010 2631 annexe ch. 3; 2011 2403, 2699 annexe 8 ch. II 3; 2013 3971; 2015 1903 annexe 6 ch. 7; 2016 277 annexe ch. 8; 2018 4205; 2020 5125 annexe ch. 4; 2021 686; 2022 265 annexe ch. 2. RO 2023 711 annexe 5 ch. I]. Voir actuellement l’O du 1er nov. 2023 (RS 916.171).
+[^70]: [RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927, 2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14, 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307).
+[^71]: RS 812.21
+[^72]: Abrogée par l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, avec effet au 1er janv. 2020 (RO 2018 4209).
+[^73]: RS 813.12
+[^74]: Introduite par le ch. I de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
+[^75]: Introduit par le ch. I de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
+[^76]: RS 919.117.71
+[^77]: RS 910.13
+[^78]: RS 910.18
+[^79]: RS 919.118
+[^80]: Nouvelle teneur selon l’annexe 8 ch. 3 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
+[^81]: RS 814.014
+[^82]: RS 172.041.1
+[^83]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
+[^84]: [RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2, 2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,2006 4705 ch. II 81]
+[^85]: Les mod. peuvent être consultées au RO 2008 4377.
