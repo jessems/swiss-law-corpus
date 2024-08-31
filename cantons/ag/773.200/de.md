@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.200"
 title: "Energiegesetz des Kantons Aargau"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/773.200/versions/3467/show_as_json"
+version: "2024-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/773.200/versions/3591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1577"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz des Kantons Aargau
 
 (EnergieG)
 
-Vom 17.01.2012 (Stand 01.07.2024)
+Vom 17.01.2012 (Stand 01.09.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -333,6 +333,8 @@ Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwi
 
 <sup>2</sup> Für Statutenänderungen, die das Stimmrecht des Kantons verkleinern, holt der Regierungsrat die Zustimmung des Grossen Rats ein.
 
+<sup>3</sup> Der Regierungsrat setzt sich im Rahmen seiner Stimmrechte dafür ein, dass die Wasserkraftwerke sowie die Netze in öffentlicher schweizerischer Hand verbleiben. \*
+
 # 10. Vollzug
 
 ###### § 31 Zuständigkeit des Gemeinderats
@@ -438,6 +440,7 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 17.01.2012 | 01.09.2012 | Erlass | Erstfassung | 2012/5-03 |
+| 08.09.2020 | 01.09.2024 | § 30 Abs. 3 | eingefügt | 2024/07-01 |
 | 19.09.2023 | 01.07.2024 | § 35 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
@@ -445,6 +448,7 @@ i.V. Ommerli
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.01.2012 | 01.09.2012 | Erstfassung | 2012/5-03 |
+| § 30 Abs. 3 | 08.09.2020 | 01.09.2024 | eingefügt | 2024/07-01 |
 | § 35 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 
 [^1]: SR 730.0
