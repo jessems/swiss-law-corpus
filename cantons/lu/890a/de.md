@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237196/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 890a
 Verordnung
 über die Arbeitslosenversicherung
 und den Arbeitslosenhilfsfonds
-vom 5. November 2002 (Stand 1. Januar 2023)
+vom 5. November 2002 (Stand 1. September 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 2, 3 Absatz 4, 12 Absatz 2 und 14 Absätze 3 und 5 des Gesetzes
@@ -66,18 +66,17 @@ Das Geschäftsfeld Wirtschaft und Arbeit informiert die tripartite Kommission pe
 § 2
 
 Arbeitsvermittlungsregionen
-Der Kanton ist in vier Arbeitsvermittlungsregionen eingeteilt: *
-a. * Arbeitsvermittlungsregion I: bestehend aus der Gemeinde Luzern (exkl. Ortsteil
-Littau)
-b. * Arbeitsvermittlungsregion II: bestehend aus den Gemeinden Adligenswil, Aesch,
+Der Kanton ist in drei Arbeitsvermittlungsregionen eingeteilt: *
+a. *
+b. * Arbeitsvermittlungsregion I: bestehend aus den Gemeinden Adligenswil, Aesch,
 Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon,
-Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Ortsteil
-Littau der Gemeinde Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
+Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern,
+Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
 c. * …
-d. * Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden,
+d. * Arbeitsvermittlungsregion II: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden,
 Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden,
 Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
-e. * Arbeitsvermittlungsregion IV: bestehend aus den Gemeinden Alberswil, Altbüron,
+e. * Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Alberswil, Altbüron,
 Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli,
 Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Willisau,
 Wolhusen, Zell
@@ -211,14 +210,19 @@ Ingress
 § 1 Abs. 2, d.
 § 1 Abs. 3
 § 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1, a.
 § 2 Abs. 1, a.
 § 2 Abs. 1, b.
 § 2 Abs. 1, b.
 § 2 Abs. 1, b.
+§ 2 Abs. 1, b.
 § 2 Abs. 1, c.
 § 2 Abs. 1, c.
 § 2 Abs. 1, d.
 § 2 Abs. 1, d.
+§ 2 Abs. 1, d.
+§ 2 Abs. 1, e.
 § 2 Abs. 1, e.
 § 2 Abs. 1, e.
 § 2 Abs. 1, e.
@@ -253,17 +257,22 @@ Beschlussdatum
 23.03.2004
 20.11.2018
 28.02.2023
+02.07.2024
 20.10.2009
+02.07.2024
 20.10.2009
 09.12.2020
 28.02.2023
+02.07.2024
 16.03.2007
 28.02.2023
 04.12.2012
 20.08.2019
+02.07.2024
 04.12.2012
 09.12.2020
 28.02.2023
+02.07.2024
 20.11.2018
 23.03.2004
 20.11.2018
@@ -295,17 +304,22 @@ Inkrafttreten
 01.04.2004
 01.01.2019
 01.01.2023
+01.09.2024
 01.01.2010
+01.09.2024
 01.01.2010
 01.01.2021
 01.01.2023
+01.09.2024
 01.04.2007
 01.01.2023
 01.01.2013
 01.01.2020
+01.09.2024
 01.01.2013
 01.01.2021
 01.01.2023
+01.09.2024
 01.01.2019
 01.04.2004
 01.01.2019
@@ -342,7 +356,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -379,17 +398,22 @@ G 2023-027
 G 2004 250
 G 2018-091
 G 2023-027
+G 2024-048
 G 2009 319
+G 2024-048
 G 2009 319
 G 2020-099
 G 2023-027
+G 2024-048
 G 2007 40
 G 2023-027
 G 2012 349
 G 2019-036
+G 2024-048
 G 2012 349
 G 2020-099
 G 2023-027
+G 2024-048
 G 2018-091
 G 2004 250
 G 2018-091
@@ -454,6 +478,11 @@ Beschlussdatum
 28.02.2023
 28.02.2023
 28.02.2023
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
 
 Inkrafttreten
 01.12.2002
@@ -496,6 +525,11 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Element
 Erlass
@@ -538,6 +572,11 @@ Titel 2
 § 3 Abs. 2, c., 4.
 § 3 Abs. 2, c., 5.
 §4
+§ 2 Abs. 1
+§ 2 Abs. 1, a.
+§ 2 Abs. 1, b.
+§ 2 Abs. 1, d.
+§ 2 Abs. 1, e.
 
 Änderung
 Erstfassung
@@ -580,6 +619,11 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2002 548
@@ -622,3 +666,8 @@ G 2023-027
 G 2023-027
 G 2023-027
 G 2023-027
+G 2024-048
+G 2024-048
+G 2024-048
+G 2024-048
+G 2024-048
