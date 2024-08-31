@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20240401-fr-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20240901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1<br>relative à la loi sur le travail
 
 (OLT 1)
 
-du 10 mai 2000 (État le 1<sup>er</sup> avril 2024)
+du 10 mai 2000 (État le 1<sup>er</sup> septembre 2024)
 
 <sup>Le Conseil fédéral suisse,</sup>
 
@@ -985,7 +985,8 @@ Le SECO exploite, dans le cadre de son activité de surveillance et d’exécuti
 - c. la banque de données sur le droit du travail, qui contient des informations générales sur le droit du travail public et privé;
 - d. la banque de données sur l’exécution, gérée par la Commission fédérale de coordination pour la sécurité au travail (CFST) et contenant les données relatives à l’activité d’inspection des organes d’exécution de la loi et de la LAA;
 - e. les visites d’entreprises;
-- f. la gestion des adresses.
+- f. la gestion des adresses;
+- g.[^52] l’exécution des obligations visées à l’art. 24*a* de l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail[^53].
 
 <sup>2</sup>
 
@@ -1003,9 +1004,18 @@ Le système peut contenir en outre:
 - a. des plans, des descriptifs de plans, des approbations des plans et des autorisations d’exploiter selon l’art. 7, al. 4, de la loi;
 - b. des procès-verbaux de visites d’entreprises;
 - c. le motif de l’inscription dans le système;
-- d. des décisions, des analyses de risques, des expertises, des dénonciations et des sanctions pénales.
+- d. des décisions, des analyses de risques, des expertises, des dénonciations et des sanctions pénales;
+- e.[^54]
+  en lien avec des substances et des préparations (produits chimiques) au sens de la loi du 15 décembre 2000 sur les produits chimiques (LChim)[^55]:
+  - 1. une liste des produits chimiques stockés et utilisés dans l’entreprise, y compris les activités qui y sont menées, ainsi que les noms des travailleurs qui exercent ces activités,
+  - 2. des informations sur les exigences relatives à l’utilisation de produits chimiques en entreprise, sur les dangers et les risques qu’ils représentent et sur les expositions à ces produits, les mesures de protection à prendre et celles qui ont été prises, en particulier concernant les produits chimiques soumis à communication au sens de l’art. 48 de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^56] ainsi que les interdictions selon l’annexe 1.17 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^57],
+  - 3.
+    les données non confidentielles suivantes issues du registre des substances et des préparations au sens de l’art. 27 LChim, qui peuvent être consultées de manière automatisée:
+    - − données visées à l’art. 73, al. 5, OChim
+    - − données visées à l’art. 34, al. 1, de l’ordonnance sur les produits biocides du 18 mai 2005[^58]
+    - − données visées à l’art. 52, al. 3, de l’ordonnance du 12 mai 2010 sur les produits phytosanitaires[^59].
 
-###### Art. 86[^52] Systèmes d’information et de documentation des cantons (art. 44b LTr)
+###### Art. 86[^60] Systèmes d’information et de documentation des cantons (art. 44b LTr)
 
 <sup>1</sup> L’autorité cantonale exploite, dans le cadre de son activité de surveillance et d’exécution, un système d’information et de documentation sur les entreprises industrielles.
 
@@ -1017,7 +1027,7 @@ Le système contient pour chaque entreprise industrielle:
 - b. l’indication de la lettre de l’art. 5, al. 2, de la loi selon laquelle l’entreprise a été assujettie;
 - c. les plans, les descriptifs de plans, les approbations des plans et les autorisations d’exploiter.
 
-###### Art. 87[^53] Échange de données et sécurité des données (art. 44, al. 2, 44a et 44b LTr)
+###### Art. 87[^61] Échange de données et sécurité des données (art. 44, al. 2, 44a et 44b LTr)
 
 <sup>1</sup> Les autorités de la Confédération et des cantons qui sont compétentes pour l’exécution de la loi ou de la LAA s’accordent mutuellement accès à leurs données, pour autant que l’accomplissement de leurs tâches l’exige. L’autorité cantonale communique sans délai au SECO en particulier les données visées à l’art. 86, al. 2, let. a et b.
 
@@ -1033,11 +1043,11 @@ Le système contient pour chaque entreprise industrielle:
 
 <sup>2</sup> Les données personnelles sont, pour autant qu’elles ne doivent pas être transmises aux Archives fédérales, détruites cinq ans après l’expiration de leur validité. Ce délai ne s’applique pas aux données rendues anonymes et traitées à des fins de planification, de recherche ou de statistique.
 
-###### Art. 89[^54] Protection des données (art. 33 LPD, art. 44 à 46 LTr)
+###### Art. 89[^62] Protection des données (art. 33 LPD, art. 44 à 46 LTr)
 
 Les droits des personnes concernées, notamment les droits d’information, de rectification et de destruction des données sont régis par les dispositions de la LPD, sous réserve de clauses dérogatoires prévues par la loi.
 
-###### Art. 90[^55] Disposition pénale
+###### Art. 90[^63] Disposition pénale
 
 La poursuite pénale pour violation de la protection des données ou infraction à l’obligation de renseigner est régie par la LPD.
 
@@ -1047,7 +1057,7 @@ La poursuite pénale pour violation de la protection des données ou infraction 
 
 ###### Art. 91
 
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail[^56] est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail[^64] est abrogée.
 
 ## Section 2 Dispositions transitoires
 
@@ -1055,7 +1065,7 @@ L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail[^56] est ab
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du 31 mars 2003.
 
-###### Art. 93[^57]
+###### Art. 93[^65]
 
 ## Section 3 Entrée en vigueur
 
@@ -1063,7 +1073,7 @@ Les permis concernant la durée de travail délivrés sur la base de l’ancienn
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000, sous réserve de l’al. 2.
 
-<sup>2</sup> Les dispositions du chapitre 8 concernant la protection des données et la gestion des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles[^58].
+<sup>2</sup> Les dispositions du chapitre 8 concernant la protection des données et la gestion des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles[^66].
 
 Annexe
 
@@ -1153,7 +1163,7 @@ Travail de nuit et du dimanche pour le maniement d’installations de traitement
 
 ## 14. Construction de tunnels et de galeries
 
-Travail de nuit et du dimanche pour effectuer, sur mandat des autorités, les travaux suivants lorsque ceux-ci ne relèvent pas de l’art. 48*a* de l’ordonnance 2 du 10 mai 2000 relative à la loi sur le travail[^59]:
+Travail de nuit et du dimanche pour effectuer, sur mandat des autorités, les travaux suivants lorsque ceux-ci ne relèvent pas de l’art. 48*a* de l’ordonnance 2 du 10 mai 2000 relative à la loi sur le travail[^67]:
 
 - – les travaux d’assainissement et d’aménagement sur des routes fortement fréquentées;
 - – les travaux de creusement, d’aménagement ou de sécurisation effectués sur des tunnels et de galeries préexistantes ou en cours de construction;
@@ -1221,16 +1231,24 @@ Au maximum douze interventions par année la nuit ou le dimanche pour les bilans
 [^44]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4809).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
 [^46]: RS 172.010
-[^47]: Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
+[^47]: Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2011 3381).
 [^48]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011 (RO 2002 1347).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
-[^54]: Nouvelle teneur selon l’annexe 2 ch. II 110 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^55]: Nouvelle teneur selon l’annexe 2 ch. II 110 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^56]: [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
-[^57]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^58]: RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
-[^59]: RS 822.112
+[^52]: Introduite par le ch. I de l’O du 19 juin 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 316).
+[^53]: RS 822.113
+[^54]: Introduite par le ch. I de l’O du 19 juin 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 316).
+[^55]: RS 813.1
+[^56]: RS 813.11
+[^57]: RS 814.81
+[^58]: RS 813.12
+[^59]: RS 916.161
+[^60]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
+[^62]: Nouvelle teneur selon l’annexe 2 ch. II 110 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^63]: Nouvelle teneur selon l’annexe 2 ch. II 110 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^64]: [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
+[^65]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^66]: RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
+[^67]: RS 822.112

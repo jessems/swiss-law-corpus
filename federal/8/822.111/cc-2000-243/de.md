@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2000-243-20240401-de-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2000-243-20240901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung 1<br>zum Arbeitsgesetz
 
 (ArGV 1)
 
-vom 10. Mai 2000 (Stand am 1. April 2024)
+vom 10. Mai 2000 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -985,7 +985,8 @@ Das SECO führt im Rahmen seiner Aufsichts- und Vollzugstätigkeiten ein automat
 - c. die arbeitsrechtliche Datenbank, die allgemeine Informationen zum öffentlichen und privaten Arbeitsrecht enthält;
 - d. die Vollzugsdatenbank der Eidgenössischen Koordinationskommission für Arbeitssicherheit (EKAS), die Daten aus der Inspektionstätigkeit der Durchführungsorgane des Gesetzes und des UVG enthält;
 - e. die Betriebsbesuche;
-- f. die Adressverwaltung.
+- f. die Adressverwaltung;
+- g.[^52] die Erfüllung der Aufgaben nach Artikel 24*a* der Verordnung 3 vom 18. August 1993[^53] zum Arbeitsgesetz.
 
 <sup>2</sup>
 
@@ -1003,9 +1004,18 @@ Das System kann außerdem enthalten:
 - a. Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen im Rahmen der Verfahren nach Artikel 7 Absatz 4 des Gesetzes;
 - b. Protokolle über Betriebsbesuche;
 - c. den Grund des Eintrags;
-- d. Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile.
+- d. Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile;
+- e.[^54]
+  im Zusammenhang mit Stoffen und Zubereitungen (Chemikalien) nach dem Chemikaliengesetz vom 15. Dezember 2000[^55] (ChemG):
+  - 1. eine Liste der im Betrieb gelagerten und verwendeten Chemikalien, einschliesslich der damit ausgeführten Tätigkeiten, sowie die Namen der Arbeitnehmer und Arbeitnehmerinnen, welche diese Tätigkeiten ausführen,
+  - 2. Informationen zu den Vorgaben für den Umgang mit den im Betrieb verwendeten Chemikalien, zu den von ihnen ausgehenden Gefährdungen und Risiken sowie zu Expositionen gegenüber diesen Chemikalien, zu den zu treffenden und getroffenen Schutzmassnahmen, insbesondere betreffend meldepflichtige Chemikalien nach Artikel 48 der Chemikalienverordnung vom 5. Juni 2015[^56] (ChemV) sowie betreffend Verbote nach Anhang 1.17 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^57],
+  - 3.
+    die folgenden nicht vertraulichen Daten aus dem Register über Stoffe und Zubereitungen nach Artikel 27 ChemG, die automatisiert abgerufen werden können:
+    - – Daten nach Artikel 73 Absatz 5 ChemV
+    - – Daten nach Artikel 34 Absatz 1 der Biozidprodukteverordnung vom 18. Mai 2005[^58]
+    - – Daten nach Artikel 52 Absatz 3 der Pflanzenschutzmittelverordnung vom 12. Mai 2010[^59].
 
-###### Art. 86[^52] Informations- und Dokumentationssysteme der Kantone (Art. 44b ArG)
+###### Art. 86[^60] Informations- und Dokumentationssysteme der Kantone (Art. 44b ArG)
 
 <sup>1</sup> Die kantonale Behörde führt im Rahmen ihrer Aufsichts- und Vollzugstätigkeiten ein Informations- und Dokumentationssystem für industrielle Betriebe.
 
@@ -1017,7 +1027,7 @@ Das System enthält zu jedem industriellen Betrieb:
 - b. die Angabe, nach welchem Buchstaben von Artikel 5 Absatz 2 des Gesetzes der Betrieb unterstellt wurde;
 - c. Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen.
 
-###### Art. 87[^53] Datenaustausch und -sicherheit (Art. 44 Abs. 2, 44a und 44b ArG)
+###### Art. 87[^61] Datenaustausch und -sicherheit (Art. 44 Abs. 2, 44a und 44b ArG)
 
 <sup>1</sup> Die Behörden des Bundes und der Kantone, die für den Vollzug des Gesetzes oder des UVG zuständig sind, tauschen ihre Daten gegenseitig aus, soweit es für die Erfüllung ihrer Aufgaben nötig ist. Die kantonale Behörde teilt dem SECO insbesondere die Daten nach Artikel 86 Absatz 2 Buchstaben a und b umgehend mit.
 
@@ -1033,11 +1043,11 @@ Das System enthält zu jedem industriellen Betrieb:
 
 <sup>2</sup> Daten, die Personen betreffen, sind fünf Jahre nach Ablauf ihrer Gültigkeit zu vernichten, sofern sie nicht dem Bundesarchiv übergeben werden müssen. Für anonymisierte Daten, die zu Zwecken der Planung, Forschung oder Statistik erarbeitet worden sind, gilt diese Frist nicht.
 
-###### Art. 89[^54] Datenschutz (Art. 33 DSG, Art. 44–46 ArG)
+###### Art. 89[^62] Datenschutz (Art. 33 DSG, Art. 44–46 ArG)
 
 Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Vernichtungsrecht, richten sich nach den Bestimmungen des DSG, soweit das Gesetz (ArG) keine abweichenden Bestimmungen kennt.
 
-###### Art. 90[^55] Strafbestimmung
+###### Art. 90[^63] Strafbestimmung
 
 Die Strafverfolgung für Verletzungen des Datenschutzes und der Auskunftspflicht richtet sich nach dem DSG.
 
@@ -1047,7 +1057,7 @@ Die Strafverfolgung für Verletzungen des Datenschutzes und der Auskunftspflicht
 
 ###### Art. 91
 
-Die Verordnung 1 vom 14. Januar 1966[^56] zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 1966[^64] zum Arbeitsgesetz wird aufgehoben.
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
@@ -1055,7 +1065,7 @@ Die Verordnung 1 vom 14. Januar 1966[^56] zum Arbeitsgesetz wird aufgehoben.
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
 
-###### Art. 93[^57]
+###### Art. 93[^65]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -1063,7 +1073,7 @@ Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
 
-<sup>2</sup> Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung (Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 2000[^58] über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten in Kraft.
+<sup>2</sup> Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung (Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 2000[^66] über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten in Kraft.
 
 Anhang
 
@@ -1153,7 +1163,7 @@ Nacht- und Sonntagsarbeit für die Bedienung von Wärmebehandlungsanlagen.
 
 ## 14. Strassenbau, Tunnelbau sowie Tiefenbohrungen
 
-Nacht- und Sonntagsarbeit, um im Auftrag von Behörden folgende Arbeiten, die nicht unter Artikel 48*a* der Verordnung 2 vom 10. Mai 2000[^59] zum Arbeitsgesetz fallen, auszuführen:
+Nacht- und Sonntagsarbeit, um im Auftrag von Behörden folgende Arbeiten, die nicht unter Artikel 48*a* der Verordnung 2 vom 10. Mai 2000[^67] zum Arbeitsgesetz fallen, auszuführen:
 
 - – Sanierungs- und Ausbauarbeiten auf stark befahrenen Strassen;
 - – Vortriebs-, Ausbau- und Sicherungsarbeiten an bestehenden und neuen Tunnels, Galerien und Stollen;
@@ -1226,11 +1236,19 @@ Höchstens zwölf Einsätze in der Nacht oder am Sonntag pro Jahr für internati
 [^49]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).
 [^50]: Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3381).
 [^51]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-[^52]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
-[^53]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-[^54]: Fassung gemäss Anhang 2 Ziff. II 110 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^55]: Fassung gemäss Anhang 2 Ziff. II 110 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^56]: [AS 1966 86; 1969 77 Ziff. II Bst. E Ziff. 1, 368; 1972 868; 1974 1817; 1977 2367; 1978 1707; 1979 643; 1989 2483; 2000 187 Art. 22 Abs. 1 Ziff. 8]
-[^57]: Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^58]: AS 2000 1891. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
-[^59]: SR 822.112
+[^52]: Eingefügt durch Ziff. I der V vom 19. Juni 2024, in Kraft seit 1. Sept. 2024 (AS 2024 316).
+[^53]: SR 822.113
+[^54]: Eingefügt durch Ziff. I der V vom 19. Juni 2024, in Kraft seit 1. Sept. 2024 (AS 2024 316).
+[^55]: SR 813.1
+[^56]: SR 813.11
+[^57]: SR 814.81
+[^58]: SR 813.12
+[^59]: SR 916.161
+[^60]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
+[^61]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+[^62]: Fassung gemäss Anhang 2 Ziff. II 110 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^63]: Fassung gemäss Anhang 2 Ziff. II 110 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^64]: [AS 1966 86; 1969 77 Ziff. II Bst. E Ziff. 1, 368; 1972 868; 1974 1817; 1977 2367; 1978 1707; 1979 643; 1989 2483; 2000 187 Art. 22 Abs. 1 Ziff. 8]
+[^65]: Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^66]: AS 2000 1891. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
+[^67]: SR 822.112
