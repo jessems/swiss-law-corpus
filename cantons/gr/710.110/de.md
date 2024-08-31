@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/245028/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Verordnung über den kantonalen Finanzhaushalt (FHV)
-Vom 25. September 2012 (Stand 1. September 2020)
+Vom 25. September 2012 (Stand 1. September 2024)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 25. September 2012
@@ -72,24 +72,24 @@ Ein mittelfristiger Ausgleich erfasst einen Konjunkturzyklus über die Dauer von
 vier bis acht Jahren.
 3
 Bei der Festlegung des Budgets und der Steuerfüsse ist auf die Wirtschaftsentwicklung und auf das frei verfügbare Eigenkapital Rücksicht zu nehmen. Zudem ist die
-mutmassliche Abweichung zum erwarteten Rechnungsergebnis zu berücksichtigen.
+mutmassliche Abweichung zum erwarteten Rechnungsergebnis zu berücksichtigen;
+dies unter Beachtung von pauschal budgetierten Korrekturpositionen in ausgewählten Aufwand- und Ertragsgruppen. *
 Art. 2b *
 Verfügbares Eigenkapital
 1
 Das verfügbare Eigenkapital umfasst das zweckgebundene und das frei verfügbare
 Eigenkapital.
 2
-Das zweckgebundene Eigenkapital umfasst Verpflichtungen und Vorschüsse gegenüber den Spezialfinanzierungen im Eigenkapital sowie die Vorfinanzierungen
-von Grossprojekten.
+Das zweckgebundene Eigenkapital umfasst Verpflichtungen und Vorschüsse gegenüber den Spezialfinanzierungen im Eigenkapital sowie Vorfinanzierungen gemäss Artikel 24. *
 3
 Das frei verfügbare Eigenkapital steht zur Deckung von Aufwandüberschüssen der
-Erfolgsrechnung gemäss Artikel 2a Absatz 1 und für die Bildung von Vorfinanzierungen von Grossprojekten gemäss Artikel 24 zur Verfügung. Es entspricht dem Bilanzüberschuss abzüglich:
+Erfolgsrechnung gemäss Artikel 2a Absatz 1 und für die Bildung von Vorfinanzierungen gemäss Artikel 24 zur Verfügung. Es entspricht dem Bilanzüberschuss abzüglich: *
 a)
 des Verwaltungsvermögens ohne die bundesfinanzierten Darlehen, nämlich
 Darlehen gemäss Neuer Regionalpolitik, Darlehen an die Landwirtschaftliche
 Kreditgenossenschaft Graubünden sowie Darlehen aus forstwirtschaftlichen
 Investitionskrediten;
-b) * der Aktien und Anteilscheine im Finanzvermögen, welche aus politischem Interesse gehalten werden.
+b) * der Aktien und Anteilscheine im Finanzvermögen, welche im politischen Interesse gehalten werden.
 Art. 3
 Wirkungsorientierte Verwaltungsführung
 1
@@ -102,29 +102,29 @@ mit dazugehörigen Zielen und Indikatoren ergänzt;
 b)
 Die Ziele und Indikatoren konkretisieren die vom Grossen Rat vorgegebenen
 Wirkungen der Produktgruppen und decken deren wesentlichen Vorgaben ab.
-3
-Die Departemente schliessen periodisch mit ihren Dienststellen Leistungsvereinbarungen ab.
 
 2
 
 710.110
-4
+3
 
+Die Departemente schliessen mit ihren Dienststellen Leistungsvereinbarungen
+ab. *
+4
 Die mehrjährige Verknüpfung der Finanzen und Leistungen erfolgt im integrierten
 Aufgaben- und Finanzplan (IAFP).
 Art. 4
 Einzelkredite
 1
-Ergänzend zu den Einzelkrediten gemäss Artikel 36 Absatz 2 des Finanzhaushaltsgesetzes2) sind insbesondere folgende Konten als Einzelkredite zu führen: *
+Ergänzend zu den Einzelkrediten gemäss Artikel 15 Absatz 2 und Artikel 36 Absatz 2 des Finanzhaushaltsgesetzes2) sind insbesondere folgende Konten als Einzelkredite zu führen: *
 a)
 Konten im Rahmen von Programmvereinbarungen mit dem Bund;
 b)
 Interne Verrechnungen zwischen Spezialfinanzierungen, den Sonderrechnungen sowie den kantonalen Gerichten einerseits und anderen Rechnungsrubriken andererseits;
-c)
-Konten mit Beträgen, die von den Dienststellen nicht beeinflussbar sind;
+c) * Konten mit Beträgen, die von den Dienststellen nicht beeinflussbar und betragsmässig wesentlich sind;
 d) * Konten mit Beträgen, die nicht im unmittelbaren Zusammenhang mit dem
 Leistungsauftrag der Dienststellen stehen;
-e) * Konten mit Beträgen ohne Rechtsgrundlage zur Erfüllung einer verfassungsmässigen Aufgabe gemäss Artikel 33 Absatz 1 des Finanzhaushaltsgesetzes.
+e) * Konten mit Beträgen ohne Rechtsgrundlage zur Erfüllung einer verfassungsmässigen Aufgabe gemäss Artikel 33 Absatz 1 Litera a des Finanzhaushaltsgesetzes.
 Art. 5
 Verursacherfinanzierung und Vorteilsabgeltung
 1
@@ -143,6 +143,14 @@ Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
 2
 Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm mit mehreren
 Vorhaben.
+
+2)
+
+BR 710.100
+
+3
+
+710.110
 Art. 7
 2. Bestandteile
 1
@@ -152,16 +160,7 @@ Erträge oder Ausgaben und Einnahmen, die nach der Genehmigung zur Realisierung
 des Vorhabens nötig sind.
 2
 Er kann für unvorhergesehene Aufwände oder Ausgaben eine Reserve von höchstens zehn Prozent beinhalten.
-
-2)
-
-BR 710.100
-
 3
-
-710.110
-3
-
 Enthält ein Vorhaben sowohl frei bestimmbare als auch gebundene Ausgaben, sind
 diese auszuweisen.
 4
@@ -170,10 +169,9 @@ Art. 8
 3. Preisstandklausel
 1
 Enthält der Verpflichtungskredit eine Preisstandklausel, erhöht oder vermindert er
-sich nach Massgabe des dem Kreditbeschluss zugrunde gelegten Preisindexes. *
+sich bis zur Auftragsvergabe im Ausmass der Indexveränderung und nach der Auftragsvergabe gemäss der vertraglichen Regelung. *
 2
-Wird ein Nettokredit mit einer Preisstandklausel beschlossen, erhöht oder vermindert er sich nach Massgabe der Bruttokredit-Veränderung, sofern die Einnahmen
-nicht indexiert sind.
+…*
 3
 Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt der
 Berechnung des Kostenvoranschlages (Preisbasis des Verpflichtungskredites) und
@@ -195,20 +193,20 @@ Davon ausgenommen sind Projekte der Spezialfinanzierung Strassen, bauliche Unter
 Verpflichtungs- und Zusatzkredite sind dem Grossen Rat mit separater Botschaft
 zu beantragen, wenn sie zehn Millionen Franken übersteigen. In den übrigen Fällen
 können sie auch mit der Botschaft zum Budget oder zur Jahresrechnung beantragt
-werden, wobei die Regierung dem Vorhaben vorgängig zustimmen muss. *
+werden, wobei die Regierung dem Vorhaben und Vorgehen vorgängig zustimmen
+muss. *
 3
 In dringenden Fällen kann die Regierung einen Zusatzkredit, der nicht dem Finanzreferendum untersteht, der Geschäftsprüfungskommission zuhanden des Grossen
 Rates ohne Botschaft beantragen.
-Art. 10
-5. Abrechnung
-1
-Ein Verpflichtungskredit ist unverzüglich abzurechnen, sobald das Vorhaben ausgeführt ist und allfällige Beiträge Dritter definitiv festgelegt sind.
 
 4
 
 710.110
+Art. 10
+5. Abrechnung
+1
+Ein Verpflichtungskredit ist unverzüglich abzurechnen, sobald das Vorhaben ausgeführt ist und allfällige Beiträge Dritter definitiv festgelegt sind.
 2
-
 Für Abschlussarbeiten, die erst später ausgeführt oder beendet werden können,
 kann nach Abschluss der ordentlichen Arbeiten eine angemessene Rückstellung gebildet werden. Allfällige Differenzen zwischen den späteren Ausgaben oder Einnahmen und der Rückstellung sind über die Erfolgsrechnung oder die Investitionsrechnung auszugleichen. Nicht beanspruchte Rückstellungen sind spätestens fünf Jahre
 nach ihrer Bildung aufzulösen. *
@@ -220,9 +218,18 @@ Nachtragskredite
 Genehmigungen für Kreditüberschreitungen, Nachtragskredite und Kreditumlagerungen sind vor jeder kreditmässig nicht gedeckten Verpflichtung oder Leistung bei
 der zuständigen Instanz zu beantragen. Die Verpflichtungen dürfen erst nach der Genehmigung eingegangen werden.
 2
-Nachtragskredite werden in der Regel nur beantragt, wenn eine besondere Notwendigkeit und Dringlichkeit ausgewiesen ist. Wenn möglich sind Nachtragskredite zu
-kompensieren. Nachtragskredite zu Lasten der Erfolgsrechnung können dabei nur
-durch Entlastungen der Erfolgsrechnung und Nachtragskredite zu Lasten der Investitionsrechnung nur durch Entlastungen der Investitionsrechnung kompensiert werden. *
+Nachtragskredite werden in der Regel nur beantragt, wenn eine besondere Notwendigkeit und Dringlichkeit ausgewiesen ist. *
+3
+Wenn möglich sind Nachtragskredite zu kompensieren. Nachtragskredite zu Lasten
+der Erfolgsrechnung können dabei nur durch Entlastungen der Erfolgsrechnung und
+Nachtragskredite zu Lasten der Investitionsrechnung nur durch Entlastungen der Investitionsrechnung kompensiert werden. *
+4
+Keine Kompensation gemäss Absatz 3 muss geprüft werden für: *
+a)
+notwendige Nachtragskreditanträge infolge von Verzögerungen von Investitionsprojekten; sowie
+b)
+Programmvereinbarungen mit dem Bund im Umfang von nicht beanspruchten
+Krediten in den Vorjahren.
 Art. 12
 Kreditüberschreitungen
 1
@@ -235,7 +242,12 @@ Jahresrechnung summarisch zu orientieren.
 Die Departemente beschliessen Kreditüberschreitungen zur Schadenabwehr im
 Sinne von Artikel 20 Absatz 3 Litera c des Finanzhaushaltsgesetzes. Die Regierung
 ist darüber umgehend zu orientieren.
+
+5
+
+710.110
 4
+
 Für Ausgaben auf Einzelkrediten innerhalb der Toleranzgrenze gemäss Artikel 21 Absatz 1 Litera a des Finanzhaushaltsgesetzes gelten die allgemeinen Bestimmungen über Nachtragskredite und folgende Zuständigkeiten und Verfahren: *
 a)
 bis zwei Prozent je Einzelkredit, mindestens jedoch bis 3000 Franken die
@@ -247,19 +259,12 @@ bis 50 000 Franken je Einzelkredit die Regierung.
 5
 Mehrausgaben im Sinne von Artikel 21 Absatz 1 Litera c des Finanzhaushaltsgesetzes bedürfen der vorgängigen Zustimmung des Departementes für Finanzen und
 Gemeinden. *
-
-5
-
-710.110
 Art. 13
 Kreditantrag
 1
 Der Antrag für eine Kreditüberschreitung oder einen Nachtragskredit muss mindestens folgende Informationen beinhalten:
-a)
-sachliche Notwendigkeit beziehungsweise Konsequenzen eines Verzichts auf
-die Krediterhöhung;
-b)
-zeitliche Dringlichkeit;
+a) * Notwendigkeit beziehungsweise Konsequenzen eines Verzichts auf die Krediterhöhung;
+b) * Dringlichkeit;
 c)
 Herleitung des erforderlichen Kreditumfanges;
 d)
@@ -268,6 +273,9 @@ e)
 geprüfte und vorgeschlagene Kompensationsmöglichkeiten;
 f)
 Einfluss auf den Kreditbedarf in den Folgejahren.
+1bis
+Anträge im Sinne von Artikel 11 Absatz 4 für die Verwendung von nicht beanspruchten Krediten aus den Vorjahren infolge von Verzögerungen von Investitionsprojekten sowie Programmvereinbarungen mit dem Bund haben ausschliesslich den
+Sachverhalt darzulegen und den Kreditumfang herzuleiten. *
 2
 Die Nachtragskreditanträge und die von der Regierung zu genehmigenden Kreditüberschreitungsanträge werden vom Departement für Finanzen und Gemeinden der
 Regierung vorgelegt.
@@ -281,7 +289,12 @@ Sie können im Rahmen von zusätzlichen Personalversicherungsleistungen, die auf
 3
 Sie können befristete Anstellungen vornehmen beziehungsweise der Anstellungsinstanz beantragen, soweit diese durch nicht budgetierte zweckgebundene Beiträge
 Dritter finanziert werden. *
+
+6
+
+710.110
 4
+
 Sie können für die Abwicklung von Projekten im Rahmen der dafür budgetierten
 Mittel für Dienstleistungen, Planungen und Projektierungen durch Dritte sowie für
 Honorare für externe Berater und Fachexperten befristete Anstellungen bis
@@ -295,21 +308,16 @@ längstens die Dauer des Verpflichtungskredites zu befristen. *
 Sie können beziehungsweise die Anstellungsinstanz kann Arbeitsverträge für befristete nicht budgetierte Anstellungen nach Absatz 2 bis Absatz 4 maximal zwei
 Mal verlängern und längstens bis zu einer Vertragsdauer von insgesamt 24 Monaten
 abschliessen. *
-
-6
-
-710.110
 Art. 15
 Umlagerungen von Personalaufwendungen
 1
-Die Departemente können im Sinne von Artikel 20 Absatz 3 Litera d des Finanzhaushaltsgesetzes Lohneinsparungen sowie zusätzliche Personalversicherungsleistungen aufgrund von Vakanzen und Dienstabwesenheiten für Umlagerungen zwischen Globalbudgets der Dienststellen verwenden.
+Die Departemente können im Sinne von Artikel 20 Absatz 3 Litera d des Finanzhaushaltsgesetzes Lohneinsparungen sowie zusätzliche Personalversicherungsleistungen aufgrund von Vakanzen und Dienstabwesenheiten für haushaltsneutrale Umlagerungen zwischen Globalbudgets der Dienststellen verwenden. *
 Art. 16
 Umlagerung von Einzelkrediten *
 1
-Kreditumlagerungen im Sinne von Artikel 21 Absatz 1 Litera d des Finanzhaushaltsgesetzes innerhalb der Investitionsrechnung für den Ausbau der National-,
-Kantons- und Verbindungsstrassen können – pro Einheit – bis 300 000 Franken
-durch das Tiefbauamt und über 300 000 Franken durch das Departement genehmigt
-werden. *
+Kreditumlagerungen im Sinne von Artikel 21 Absatz 1 Litera d des Finanzhaushaltsgesetzes innerhalb der Investitionsrechnung für den Ausbau der National- und
+Kantonsstrassen können – pro Einheit – bis 300 000 Franken durch das Tiefbauamt
+und über 300 000 Franken durch das Departement genehmigt werden. *
 2
 Kreditumlagerungen im Sinne von Artikel 21 Absatz 1 Litera d des Finanzhaushaltsgesetzes zwischen gleich lautenden Beitragskonten der Erfolgsrechnung und
 der Investitionsrechnung können – pro Einheit – bis 50 000 Franken durch die zuständige Dienststelle und über 50 000 Franken durch das Departement genehmigt
@@ -322,6 +330,10 @@ Aufbau des Rechnungswesens
 Die Bilanz mit Finanz- und Verwaltungsvermögen sowie Fremd- und Eigenkapital,
 der Anhang mit dem Eigenkapitalnachweis, dem Rückstellungs-, Beteiligungs-, Gewährleistungs- und Anlagespiegel sowie die Arten- und Funktionengliederung der
 Erfolgs- und Investitionsrechnung sind im Detail gemäss dem Anhang dieser Verordnung auszugestalten. *
+
+7
+
+710.110
 Art. 18
 Erfolgsrechnung
 1
@@ -336,9 +348,6 @@ Art. 19 *
 
 …
 
-7
-
-710.110
 Art. 20
 Investitionsrechnung
 1
@@ -369,6 +378,9 @@ flüssigen Mittel und kurzfristigen Geldanlagen. *
 Die Geldflussrechnung ist in drei Teile gegliedert. Der erste Teil zeigt den Geldfluss aus operativer Tätigkeit auf. Der zweite Teil zeigt den Geldfluss aus der Investitions- und Anlagetätigkeit auf. Der dritte Teil zeigt den Geldfluss aus der Finanzierungstätigkeit auf. *
 3
 …*
+8
+
+710.110
 Art. 23
 Rückstellungen
 1
@@ -386,12 +398,7 @@ d) * die erste Zuweisung beträgt mindestens 100 000 Franken. Davon ausgenommen 
 Eine Rückstellung ist auch in folgenden Fällen zu bilden: *
 a)
 für Verpflichtungen, deren Rechtsgrundlage wegfällt; oder
-
-8
-
-710.110
 b)
-
 für Verpflichtungen im Rahmen eines befristeten Verpflichtungskredites am
 Ende seiner Geltungsdauer.
 2
@@ -400,10 +407,8 @@ wurden. Sie sind zu Gunsten jenes Bereichs aufzulösen, zu Lasten dessen sie geb
 Art. 24
 Vorfinanzierungen *
 1
-Die Bildung von Vorfinanzierungen (Reserven) benötigt einen separaten Beschluss
-des Grossen Rates. Sie ist auf Grossprojekte zu beschränken. Der Beschluss kann
-bei bereits genehmigten Vorhaben mit der Botschaft zum Budget oder zur Jahresrechnung beantragt werden. Ohne genehmigtes Vorhaben ist der Beschluss mit einer
-separaten Botschaft zu beantragen. *
+Die Bildung von Vorfinanzierungen benötigt einen Beschluss des Grossen Rates
+im Rahmen einer separaten Botschaft. Sie ist auf Grossprojekte zu beschränken. *
 2
 Gebildete Vorfinanzierungen sind offen auszuweisen und bestimmungsgemäss zu
 verwenden. Sie sind zugunsten der Erfolgsrechnung aufzulösen, sobald die Voraussetzungen hinfällig sind. *
@@ -428,7 +433,11 @@ Die Vermögenswerte, die über mehrere Jahre genutzt werden, sind in einer Anlag
 2
 Die Anlagenbuchhaltung weist detaillierte Angaben über die Entwicklung dieser
 Vermögenswerte aus.
+9
+
+710.110
 3
+
 Die Anlagen sind im Anhang zu erläutern. Der Anlagespiegel enthält die Summe
 der Anlagebuchwerte und die kumulierten Abschreibungen zu Beginn und am Ende
 der Periode.
@@ -440,9 +449,6 @@ a)
 flüssige Mittel zu Nominalwerten;
 b)
 Forderungen zu Nominalwerten;
-9
-
-710.110
 c) * Wertschriften mit Kurswert zum durchschnittlichen Kurswert am Jahresende,
 bei eingeschränkter Realisierbarkeit aufgrund von relativ geringem Handelsvolumen unter Vornahme eines pauschalen Abschlags von 20 Prozent;
 d)
@@ -471,16 +477,14 @@ Es gelten folgende Abschreibungssätze:
 a) * für Hochbauten nach der angenommenen Nutzungsdauer für das Gesamtgebäude, mindestens aber 2,5 Prozent;
 b)
 für übrige Sachanlagen und immaterielle Anlagen 20 Prozent.
+4
+Allfällig vorfinanzierte Investitionen werden zu 100 Prozent abgeschrieben. *
 Art. 29
 Wertberichtigungen
 1
-Ist bei einer Position des Finanz- oder des Verwaltungsvermögens eine dauerhafte
-Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
+Ist bei einer Position des Finanz- oder des Verwaltungsvermögens eine Wertminderung absehbar, wird deren bilanzierter Wert berichtigt. *
 2
-Dauerhaft ist die Wertminderung dann, wenn aller Voraussicht nach angenommen
-werden muss, dass der bilanzierte Wert auf absehbare Zeit nicht mehr erreicht werden kann, oder dann, wenn die Position durch Zerstörung, Alterung oder ähnliche
-Umstände den Wert teilweise oder ganz verloren hat beziehungsweise sie nicht mehr
-im bisherigen Ausmass genutzt werden kann. *
+…*
 3
 Liegt bei den Forderungen ein Verlustrisiko vor, ist ein Delkredere zu bilden. Wesentliche Positionen bei Forderungen werden einzeln bewertet. Die übrigen Positionen können pauschal wertberichtigt werden. Der pauschale Wertberichtigungssatz
 beträgt in der Regel maximal fünf Prozent. *
@@ -618,16 +622,24 @@ Es erteilt Vollmachten an Rechtsanwälte für die Vertretung des Kantons in Ford
 Art. 38
 Mitberichtsverfahren
 1
-Neue Geschäfte, Antworten auf parlamentarische Vorstösse sowie Vernehmlassungsvorlagen mit namhaften Auswirkungen auf den Finanzhaushalt des Kantons
-oder der Gemeinden sowie grundsätzliche Fragen zur Anwendung des Finanzhaushaltsrechts und zur Regelung von finanziell relevanten Kompetenzen sind vor dem
-Beschluss dem Departement für Finanzen und Gemeinden für eine Vorprüfung zuzustellen. Davon ausgenommen sind Geschäfte im Rahmen des Budgetvollzugs.
+Finanzrechtlich relevante Geschäfte oder Geschäfte der Regierung, Antworten auf
+parlamentarische Vorstösse sowie Vernehmlassungsvorlagen mit namhaften Auswirkungen auf den Finanzhaushalt des Kantons oder der Gemeinden sind durch das
+antragstellende Departement vor dem Regierungsbeschluss dem Departement für Finanzen und Gemeinden für eine Vorprüfung zuzustellen. Vom Mitberichtsverfahren
+ausgenommen sind Geschäfte im Rahmen des Budgetvollzugs. *
 2
 Für das Mitberichtsverfahren sind dem Departement für Finanzen und Gemeinden
-in der Regel zwei Wochen, im Zusammenhang mit Botschaften vier Wochen einzuräumen.
-
+in der Regel zwei Wochen, im Zusammenhang mit Vernehmlassungsvorlagen und
+Botschaften an den Grossen Rat vier Wochen einzuräumen. *
+3
+Der Mitbericht wird den Antragsakten zum Geschäft der Regierung beigefügt. *
 13
 
 710.110
+4
+
+Das Departement für Finanzen und Gemeinden ist im Übrigen bei grundsätzlichen
+Fragen zur Anwendung des Finanzhaushaltsrechts und bei der Neuregelung von
+namhaften Finanzkompetenzen zu konsultieren. *
 Art. 39
 Departemente
 1
@@ -709,19 +721,20 @@ Die Ausgabenkompetenz ist das Recht, im Rahmen der genehmigten Budgetkredite
 finanzielle Verpflichtungen einzugehen. Sie steht der Regierung zu, soweit sie nicht
 durch die nachstehenden Absätze, durch Rechtserlass oder im Einzelfall durch Regierungsbeschluss für eine konkrete Verpflichtung delegiert ist. *
 2
-Die Departemente beschliessen einmalige Verpflichtungen bis 300 000 Franken
+Die Departemente beschliessen einmalige Verpflichtungen bis 500 000 Franken
 pro Einheit und jährlich wiederkehrende Verpflichtungen über drei und mehr Jahre
-bis 100 000 Franken pro Einheit und Jahr. Verpflichtungen, die zur Schadenabwehr
+bis 200 000 Franken pro Einheit und Jahr. Verpflichtungen, die zur Schadenabwehr
 unerlässlich sind, können die Departemente ohne Betragslimite beschliessen. *
 3
-Die Dienststellen beschliessen einmalige Verpflichtungen bis 50 000 Franken pro
+Die Dienststellen beschliessen einmalige Verpflichtungen bis 100 000 Franken pro
 Einheit und jährlich wiederkehrende Verpflichtungen über drei und mehr Jahre bis
-20 000 Franken pro Einheit und Jahr. Sie sind ohne Betragslimiten zuständig für
+40 000 Franken pro Einheit und Jahr. Sie sind ohne Betragslimiten zuständig für
 nachtragskreditbefreite Verpflichtungen gemäss Artikel 20 Absatz 3 Litera a und Litera b des Finanzhaushaltsgesetzes. *
 4
 Ohne anderslautende Bestimmungen ab der Stufe der Departemente gelten die
-Kompetenzen gemäss Absatz 3 auch für Bilanzkonten. Für Ausgaben der Spezialfinanzierung Strassen verdoppeln sich die Beträge. *
-
+Kompetenzen gemäss Absatz 3 auch für Bilanzkonten. Für Ausgaben der Spezialfinanzierung Strassen verdoppeln sich die Beträge. Für Ausgaben im Rahmen von
+Programmvereinbarungen der Regierung mit dem Bund sind die Dienststellen bis zu
+den Limiten gemäss Absatz 2 und die Departemente ohne Betragslimiten zuständig. *
 15
 
 710.110
@@ -788,13 +801,14 @@ Für sämtliche Abschreibungen aufgrund von Verlustscheinen und von Forderungen,
 Art. 49
 Berechtigte Personen *
 1
-Die Dienststellenleitenden und Stellvertretenden sind für ihren Bereich ausgabenberechtigt. Die Departemente können diese Berechtigung ganz oder teilweise auch
-anderen Mitarbeitenden gewähren. *
+Die Dienststellenleitenden und Stellvertretenden sind für ihren Bereich ausgabenberechtigt. Die Dienststellenleitenden und Stellvertretenden sowie die für die Departemente beziehungsweise für die Standeskanzlei ausgabenberechtigten Personen gemäss Absatz 2 können diese Berechtigung ganz oder teilweise auch anderen Mitarbeitenden gewähren. *
 2
-Die Departementsvorstehenden, die Generalsekretärinnen und Generalsekretäre sowie die Kanzleidirektion sind für das Departement beziehungsweise die Standeskanzlei sowie für alle ihnen unterstellten Dienststellen und Bereiche ausgabenberechtigt. *
+Die Departementsvorstehenden, die Generalsekretärinnen und Generalsekretäre sowie die Kanzleidirektorin oder der Kanzleidirektor sind für das Departement beziehungsweise für die Standeskanzlei sowie für alle ihnen unterstellten Dienststellen
+und Bereiche ausgabenberechtigt. Die Departemente beziehungsweise die Standeskanzlei können diese Berechtigung ganz oder teilweise auch anderen Mitarbeitenden
+gewähren. *
 3
 Wer durch eine Ausgabe begünstigt wird, ist für diesen Fall nicht ausgaben- und
-anweisungsberechtigt. Wer eine Ausgabe genehmigt oder eine Leistung alleine bestellt hat, ist für diesen Fall nicht anweisungsberechtigt. *
+anweisungsberechtigt. *
 4
 …*
 Art. 49a *
@@ -812,13 +826,11 @@ für ihren Bereich auch anweisungsberechtigt. Die Dienststellen bestimmen im Ein
 Art. 50
 Buchungsbelege
 1
-Jeder Auszahlungsbeleg erfordert die Unterschriften von zwei Personen. Er muss
-neben der Bestätigung der materiellen und rechnerischen Richtigkeit die Unterschrift
-einer anweisungsberechtigten Person tragen. Diese bestätigt mit ihrer Unterschrift,
-dass die Ausgabe vorgängig korrekt genehmigt worden ist. Liegt der genehmigte
-Betrag über der Limite gemäss Artikel 44, ist die entsprechende Delegationsgrundlage anzugeben. *
+Jeder Auszahlungsbeleg erfordert die Unterschrift oder elektronische Genehmigung von zwei Personen. Er muss neben der Bestätigung der materiellen und rechnerischen Richtigkeit die Unterschrift oder elektronische Genehmigung einer anweisungsberechtigten Person tragen. Diese bestätigt mit ihrer Unterschrift oder elektronischen Genehmigung, dass die Ausgabe vorgängig korrekt genehmigt worden ist.
+Liegt der genehmigte Betrag über der Limite gemäss Artikel 44, ist die entsprechende Delegationsgrundlage anzugeben. *
 2
-Einnahmenbelege bedürfen grundsätzlich der Unterschrift einer anweisungsberechtigten Person. *
+Einnahmenbelege bedürfen grundsätzlich der Unterschrift oder der elektronischen
+Genehmigung einer anweisungsberechtigten Person. *
 3
 Der elektronische Beleg ist dem Beleg in Papierform gleichgestellt. *
 Art. 51
@@ -849,11 +861,13 @@ Art. 54
 Aufhebung und Änderung von Erlassen
 1
 Mit Inkrafttreten dieser Verordnung wird die Verordnung über den kantonalen Finanzhaushalt vom 14. Dezember 2004 aufgehoben.
-2
-Die erforderlichen Anpassungen von regierungsrätlichen Verordnungen im Zusammenhang mit der Einführung des HRM2 erfolgen in einer separaten Verordnung.
+
 18
 
 710.110
+2
+
+Die erforderlichen Anpassungen von regierungsrätlichen Verordnungen im Zusammenhang mit der Einführung des HRM2 erfolgen in einer separaten Verordnung.
 Art. 55
 Inkrafttreten und Übergangsfrist
 1
@@ -1221,6 +1235,36 @@ Beschluss
 25.02.2020
 25.02.2020
 11.08.2020
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
 
 Inkrafttreten
 31.12.2019
@@ -1259,6 +1303,36 @@ Inkrafttreten
 31.12.2019
 31.12.2019
 01.09.2020
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 
 Element
 Art. 14 Abs. 3
@@ -1297,6 +1371,36 @@ Anhang 1
 Art. 2a Abs. 1
 Art. 27 Abs. 1, c)
 Art. 2b Abs. 3, b)
+Art. 2a Abs. 3
+Art. 2b Abs. 2
+Art. 2b Abs. 3
+Art. 2b Abs. 3, b)
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 1, e)
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 1, b)
+Art. 13 Abs. 1bis
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 24 Abs. 1
+Art. 28 Abs. 4
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 44 Abs. 4
 
 Änderung
 geändert
@@ -1332,6 +1436,36 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1373,8 +1507,81 @@ AGS Fundstelle
 2020-003
 2020-003
 2020-038
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
 
 21
+
+710.110
+Beschluss
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
+
+22
+
+Inkrafttreten
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+
+Element
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Anhang 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+
+AGS Fundstelle
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
+2024-023
 
 710.110
 
@@ -1385,27 +1592,46 @@ Art. 2
 Art. 2 Abs. 3
 Art. 2a
 Art. 2a Abs. 1
+Art. 2a Abs. 3
 Art. 2b
+Art. 2b Abs. 2
+Art. 2b Abs. 3
 Art. 2b Abs. 3, b)
+Art. 2b Abs. 3, b)
+Art. 3 Abs. 3
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, d)
+Art. 4 Abs. 1, e)
 Art. 4 Abs. 1, e)
 Art. 7 Abs. 4
 Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 9 Abs. 1, a)
 Art. 9 Abs. 1, b)
 Art. 9 Abs. 2
+Art. 9 Abs. 2
 Art. 10 Abs. 2
 Art. 11 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
 Art. 12 Abs. 4
 Art. 12 Abs. 5
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 1, b)
+Art. 13 Abs. 1bis
 Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 14 Abs. 4
 Art. 14 Abs. 4bis
 Art. 14 Abs. 5
+Art. 15 Abs. 1
 Art. 16
+Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 2
@@ -1422,27 +1648,6 @@ Art. 22 Abs. 3
 Art. 23 Abs. 1, d)
 Art. 23 Abs. 1bis
 Art. 24
-Art. 24 Abs. 1
-Art. 24 Abs. 2
-Art. 25 Abs. 2
-Art. 27 Abs. 1
-Art. 27 Abs. 1, c)
-Art. 27 Abs. 1, c)
-Art. 28 Abs. 2
-Art. 28 Abs. 3, a)
-Art. 29 Abs. 2
-Art. 29 Abs. 3
-Art. 33 Abs. 2
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 34 Abs. 2, a)
-Art. 34 Abs. 2, b)
-Art. 34 Abs. 2, b)
-Art. 34 Abs. 2, c)
-
-22
 
 Beschluss
 25.09.2012
@@ -1450,29 +1655,48 @@ Beschluss
 15.12.2015
 19.12.2019
 25.02.2020
+20.08.2024
 19.12.2019
+20.08.2024
+20.08.2024
 11.08.2020
+20.08.2024
+20.08.2024
+19.12.2019
+20.08.2024
+20.08.2024
 19.12.2019
 19.12.2019
-19.12.2019
+20.08.2024
 16.12.2014
 16.12.2014
+20.08.2024
+20.08.2024
+19.12.2019
+19.12.2019
+19.12.2019
+19.12.2019
+20.08.2024
+19.12.2019
+19.12.2019
+20.08.2024
+20.08.2024
+20.08.2024
+19.12.2019
+19.12.2019
+20.08.2024
+20.08.2024
+20.08.2024
 19.12.2019
 19.12.2019
 19.12.2019
 19.12.2019
 19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
+20.08.2024
 15.12.2015
 15.12.2015
 19.12.2019
+20.08.2024
 15.12.2015
 19.12.2019
 15.12.2015
@@ -1487,25 +1711,6 @@ Beschluss
 19.12.2019
 19.12.2019
 19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-16.12.2014
-16.12.2014
-25.02.2020
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-19.12.2019
-15.12.2015
-16.12.2014
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-19.12.2019
-15.12.2015
 
 Inkrafttreten
 01.12.2012
@@ -1513,29 +1718,48 @@ Inkrafttreten
 01.01.2016
 31.12.2019
 31.12.2019
+01.09.2024
 31.12.2019
+01.09.2024
+01.09.2024
 01.09.2020
+01.09.2024
+01.09.2024
+31.12.2019
+01.09.2024
+01.09.2024
 31.12.2019
 31.12.2019
-31.12.2019
+01.09.2024
 01.01.2015
 01.01.2015
+01.09.2024
+01.09.2024
+31.12.2019
+31.12.2019
+31.12.2019
+31.12.2019
+01.09.2024
+31.12.2019
+31.12.2019
+01.09.2024
+01.09.2024
+01.09.2024
+31.12.2019
+31.12.2019
+01.09.2024
+01.09.2024
+01.09.2024
 31.12.2019
 31.12.2019
 31.12.2019
 31.12.2019
 31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
+01.09.2024
 01.01.2016
 01.01.2016
 31.12.2019
+01.09.2024
 01.01.2016
 31.12.2019
 01.01.2016
@@ -1550,25 +1774,6 @@ Inkrafttreten
 31.12.2019
 31.12.2019
 31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-01.01.2015
-01.01.2015
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-31.12.2019
-01.01.2016
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-31.12.2019
-01.01.2016
 
 Änderung
 Erstfassung
@@ -1576,16 +1781,9 @@ Titel geändert
 geändert
 eingefügt
 geändert
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
-aufgehoben
 geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -1595,33 +1793,30 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 aufgehoben
 geändert
 eingefügt
-Titel geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
-aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 Titel geändert
@@ -1629,38 +1824,67 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+Titel geändert
 
 AGS Fundstelle
 2015-050
 2015-050
 2019-035
 2020-003
+2024-023
 2019-035
+2024-023
+2024-023
 2020-038
+2024-023
+2024-023
+2019-035
+2024-023
+2024-023
 2019-035
 2019-035
-2019-035
+2024-023
 2014-039
 2014-039
+2024-023
+2024-023
+2019-035
+2019-035
+2019-035
+2019-035
+2024-023
+2019-035
+2019-035
+2024-023
+2024-023
+2024-023
+2019-035
+2019-035
+2024-023
+2024-023
+2024-023
 2019-035
 2019-035
 2019-035
 2019-035
 2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
+2024-023
 2015-050
 2015-050
 2019-035
+2024-023
 2015-050
 2019-035
 2015-050
@@ -1675,28 +1899,34 @@ AGS Fundstelle
 2019-035
 2019-035
 2019-035
-2019-035
-2019-035
-2019-035
-2014-039
-2014-039
-2020-003
-2019-035
-2019-035
-2019-035
-2019-035
-2019-035
-2015-050
-2014-039
-2015-050
-2015-050
-2015-050
-2015-050
-2019-035
-2015-050
+
+23
 
 710.110
 Element
+Art. 24 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 25 Abs. 2
+Art. 27 Abs. 1
+Art. 27 Abs. 1, c)
+Art. 27 Abs. 1, c)
+Art. 28 Abs. 2
+Art. 28 Abs. 3, a)
+Art. 28 Abs. 4
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 33 Abs. 2
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 2, a)
+Art. 34 Abs. 2, b)
+Art. 34 Abs. 2, b)
+Art. 34 Abs. 2, c)
 Art. 34 Abs. 2, d)
 Art. 34 Abs. 3
 Art. 34 Abs. 4
@@ -1709,32 +1939,64 @@ Art. 36 Abs. 2, a)
 Art. 36 Abs. 2, b)
 Art. 36 Abs. 3
 Art. 37 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
 Titel 7.
 Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 44 Abs. 1
 Art. 44 Abs. 2
 Art. 44 Abs. 2
+Art. 44 Abs. 2
 Art. 44 Abs. 3
 Art. 44 Abs. 3
+Art. 44 Abs. 3
+Art. 44 Abs. 4
 Art. 44 Abs. 4
 Art. 44 Abs. 5
 Art. 47 Abs. 1
 Art. 48 Abs. 3
 Art. 49
 Art. 49 Abs. 1
+Art. 49 Abs. 1
 Art. 49 Abs. 2
+Art. 49 Abs. 2
+Art. 49 Abs. 3
 Art. 49 Abs. 3
 Art. 49 Abs. 4
 Art. 49a
 Art. 50 Abs. 1
+Art. 50 Abs. 1
 Art. 50 Abs. 2
-Art. 50 Abs. 3
-Anhang 1
-Anhang 1
-Anhang 1
+
+24
 
 Beschluss
+19.12.2019
+20.08.2024
+19.12.2019
+19.12.2019
+16.12.2014
+16.12.2014
+25.02.2020
+19.12.2019
+19.12.2019
+20.08.2024
+20.08.2024
+19.12.2019
+20.08.2024
+19.12.2019
+19.12.2019
+15.12.2015
+16.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+19.12.2019
+15.12.2015
 15.12.2015
 15.12.2015
 16.12.2014
@@ -1747,32 +2009,62 @@ Beschluss
 16.12.2014
 16.12.2014
 15.02.2016
+20.08.2024
+20.08.2024
+20.08.2024
+20.08.2024
 19.12.2019
 19.12.2019
 19.12.2019
 16.12.2014
 16.12.2014
 19.12.2019
+20.08.2024
 16.12.2014
 19.12.2019
+20.08.2024
+19.12.2019
+20.08.2024
 19.12.2019
 19.12.2019
-19.12.2019
 16.12.2014
 16.12.2014
 16.12.2014
+20.08.2024
+16.12.2014
+20.08.2024
+16.12.2014
+20.08.2024
 16.12.2014
 16.12.2014
 16.12.2014
+20.08.2024
 16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-15.12.2015
-19.12.2019
 
 Inkrafttreten
+31.12.2019
+01.09.2024
+31.12.2019
+31.12.2019
+01.01.2015
+01.01.2015
+31.12.2019
+31.12.2019
+31.12.2019
+01.09.2024
+01.09.2024
+31.12.2019
+01.09.2024
+31.12.2019
+31.12.2019
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+31.12.2019
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2015
@@ -1785,32 +2077,62 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.07.2016
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 31.12.2019
 31.12.2019
 31.12.2019
 01.01.2015
 01.01.2015
 31.12.2019
+01.09.2024
 01.01.2015
 31.12.2019
+01.09.2024
+31.12.2019
+01.09.2024
 31.12.2019
 31.12.2019
-31.12.2019
 01.01.2015
 01.01.2015
 01.01.2015
+01.09.2024
+01.01.2015
+01.09.2024
+01.01.2015
+01.09.2024
 01.01.2015
 01.01.2015
 01.01.2015
+01.09.2024
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-31.12.2019
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -1826,6 +2148,13 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1839,16 +2168,39 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+geändert
 
 AGS Fundstelle
+2019-035
+2024-023
+2019-035
+2019-035
+2014-039
+2014-039
+2020-003
+2019-035
+2019-035
+2024-023
+2024-023
+2019-035
+2024-023
+2019-035
+2019-035
+2015-050
+2014-039
+2015-050
+2015-050
+2015-050
+2015-050
+2019-035
+2015-050
 2015-050
 2015-050
 2014-039
@@ -1861,61 +2213,109 @@ AGS Fundstelle
 2014-039
 2014-039
 2016-002
+2024-023
+2024-023
+2024-023
+2024-023
 2019-035
 2019-035
 2019-035
 2014-039
 2014-039
 2019-035
+2024-023
 2014-039
 2019-035
+2024-023
+2019-035
+2024-023
 2019-035
 2019-035
-2019-035
 2014-039
 2014-039
 2014-039
+2024-023
+2014-039
+2024-023
+2014-039
+2024-023
 2014-039
 2014-039
 2014-039
+2024-023
 2014-039
-2014-039
-2014-039
+
+710.110
+Element
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Beschluss
+20.08.2024
+16.12.2014
+16.12.2014
+15.12.2015
+19.12.2019
+20.08.2024
+
+Inkrafttreten
+01.09.2024
+01.01.2015
+01.01.2015
+01.01.2016
+31.12.2019
+01.09.2024
+
+Änderung
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+2024-023
 2014-039
 2014-039
 2015-050
 2019-035
+2024-023
 
-23
+25
 
 710.110-A1
 
 Anhang 1: Aufbau des Rechnungswesens (Art. 17)
-(Stand 31. Dezember 2019)
+(Stand 1. September 2024)
 
 1.
 
 Finanzvermögen
 
-Das Finanzvermögen wird wie folgt unterteilt:
+Das Finanzvermögen (FV) wird wie folgt unterteilt:
 a) flüssige Mittel und kurzfristige Geldanlagen;
 b) Forderungen;
 c) kurzfristige Finanzanlagen;
 d) aktive Rechnungsabgrenzungen;
 e) Vorräte und angefangene Arbeiten;
 f) langfristige Finanzanlagen;
-g) Sachanlagen inklusive Immobilien aus vorsorglichem Erwerb;
+g) Sach- und immaterielle Anlagen FV;
 h) Forderungen gegenüber Spezialfinanzierungen und Fonds im Fremdkapital.
 
 2.
 
 Verwaltungsvermögen
 
-Das Verwaltungsvermögen wird wie folgt unterteilt:
-a) Sachanlagen;
-b) immaterielle Anlagen;
-c) Darlehen;
-d) Beteiligungen und Grundkapitalien;
+Das Verwaltungsvermögen (VV) wird wie folgt unterteilt:
+a) Sachanlagen VV;
+b) immaterielle Anlagen VV;
+c) Darlehen VV;
+d) Beteiligungen, Grundkapitalien VV;
 e) Investitionsbeiträge.
 
 3.
@@ -1925,7 +2325,7 @@ Fremdkapital
 Das Fremdkapital wird wie folgt unterteilt:
 a) laufende Verbindlichkeiten;
 b) kurzfristige Finanzverbindlichkeiten;
-c) passive Rechnungsabgrenzung;
+c) passive Rechnungsabgrenzungen;
 d) kurzfristige Rückstellungen;
 e) langfristige Finanzverbindlichkeiten;
 f) langfristige Rückstellungen;
@@ -1939,8 +2339,8 @@ g) Verbindlichkeiten gegenüber Spezialfinanzierungen und Fonds im Fremdkapital.
 Eigenkapital
 
 Das Eigenkapital wird wie folgt unterteilt:
-a) Verpflichtungen bzw. Vorschüsse gegenüber Spezialfinanzierungen;
-b) Fonds;
+a) Spezialfinanzierungen im Eigenkapital;
+b) Fonds im Eigenkapital;
 c) Vorfinanzierungen;
 d) übriges Eigenkapital;
 e) Bilanzüberschuss / Bilanzfehlbetrag unterteilt in Jahresergebnis und kumulierte
@@ -1952,8 +2352,8 @@ Eigenkapitalnachweis
 
 Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals.
 Es sind folgende Bilanzkonten detailliert aufzuführen:
-a) Verpflichtungen beziehungsweise Vorschüsse gegenüber Spezialfinanzierungen;
-b) Fonds;
+a) Spezialfinanzierungen im Eigenkapital;
+b) Fonds im Eigenkapital;
 c) Vorfinanzierungen;
 d) übriges Eigenkapital;
 e) Bilanzüberschuss / Bilanzfehlbetrag unterteilt in Jahresergebnis und kumulierte
@@ -1974,7 +2374,7 @@ a) Bezeichnung der Rückstellungsart;
 b) Kommentar zur Rückstellungsart;
 c) Stand Rückstellungshöhe Ende Vorjahr in Franken;
 d) Stand Rückstellungen Ende laufendes Jahr in Franken;
-e) Kommentar zur Veränderung der Rückstellung.
+e) Kommentar zur Veränderung der Rückstellungen.
 1
 
 7.
@@ -2011,58 +2411,57 @@ b) Abgänge und Veräusserungen;
 c) Zuwächse oder Abnahmen während der Periode, die aus Neubewertungen,
 Wertsteigerungen oder Wertverlusten resultieren;
 d) Abschreibungen;
-e) Wechselkursdifferenzen;
-f) andere Bewegungen.
+e) andere Bewegungen.
 1
 
 9.
 
 Artengliederung Erfolgsrechnung
 
-Die Erfolgsrechnung umfasst:
-a) den Personalaufwand;
-b) den Sach- und übrigen Betriebsaufwand;
-c) die Abschreibungen des Verwaltungsvermögens;
-d) den Finanzaufwand;
-e) die Einlagen in Fonds und Spezialfinanzierungen;
-f) den Transferaufwand;
-g) die durchlaufenden Beiträge;
-h) den ausserordentlichen Aufwand;
-i) die Aufwände aufgrund der internen Verrechnungen;
-j) den Fiskalertrag;
+Die Erfolgsrechnung umfasst folgende Aufwand- und Ertragsarten:
+a) Personalaufwand;
+b) Sach- und übriger Betriebsaufwand;
+c) Abschreibungen des Verwaltungsvermögens;
+d) Finanzaufwand;
+e) Einlagen in Fonds und Spezialfinanzierungen;
+f) Transferaufwand;
+g) durchlaufende Beiträge;
+h) ausserordentlicher Aufwand;
+i) interne Verrechnungen;
+j) Fiskalertrag;
+k) Regalien und Konzessionen;
 3
 
 710.110-A1
-k) die Erträge aus Regalien und Konzessionen;
-l) die Entgelte;
-m) die verschiedenen Erträge;
-n) den Finanzertrag;
-o) die Entnahmen aus Fonds und Spezialfinanzierungen;
-p) den Transferertrag;
-q) die durchlaufenden Beiträge;
-r) die ausserordentlichen Erträge;
-s) die Erträge aufgrund der internen Verrechnungen.
+l) Entgelte;
+m) übrige Erträge;
+n) Finanzertrag;
+o) Entnahmen aus Spezialfinanzierungen und Fonds;
+p) Transferertrag;
+q) durchlaufende Beiträge;
+r) ausserordentlicher Ertrag;
+s) interne Verrechnungen.
 
 10.
 
 Artengliederung Investitionsrechnung
 
 Die Investitionsrechnung umfasst:
-a) Ausgaben für Sachanlagen;
+a) Sachanlagen;
 b) Investitionen auf Rechnung Dritter;
 c) immaterielle Anlagen;
 d) Darlehen;
 e) Beteiligungen und Grundkapitalien;
 f) eigene Investitionsbeiträge;
 g) durchlaufende Investitionsbeiträge;
-h) ausserordentliche Investitionen;
-i) Übertragung von Sachanlagen in das Finanzvermögen;
-j) Rückerstattungen;
-k) Abgang immaterieller Sachanlagen;
+h) ausserordentliche Investitionsausgaben;
+i) Übertragungen von Sachanlagen in das Finanzvermögen;
+j) Rückerstattungen von Investitionsausgaben auf Rechnung Dritter;
+k) Übertragung immaterielle Anlagen in das Finanzvermögen;
 l) Investitionsbeiträge für eigene Rechnung;
-m) Rückzahlungen von Darlehen;
-n) Übertragungen von Beteiligungen;
-o) Rückzahlungen eigener Investitionsbeiträge;
+m) Rückzahlung von Darlehen;
+n) Übertragung von Beteiligungen;
+o) Rückzahlung eigener Investitionsbeiträge;
 p) durchlaufende Investitionsbeiträge;
 q) ausserordentliche Investitionseinnahmen.
 
@@ -2078,37 +2477,40 @@ gegliedert:
 3 Kultur, Sport und Freizeit, Kirche
 4 Gesundheit
 5 Soziale Sicherheit
+6 Verkehr und Nachrichtenübermittlung
 
 4
 
 710.110-A1
-6
 7
 8
 9
 
-Verkehr und Nachrichtenübermittlung
+12.
+
 Umweltschutz und Raumordnung
 Volkswirtschaft
 Finanzen und Steuern
 
-12.
-
 Zusätzliche Angaben
 
 Der Anhang enthält zusätzlich insbesondere:
-a) die funktionale Gliederung der Erfolgs- und Investitionsrechnung;
-b) ein Verzeichnis der Finanzanlagen;
-c) ein Verzeichnis der Liegenschaften;
-d) ein Verzeichnis der Verbindlichkeiten gegenüber den Spezialfinanzierungen und
+a) Rechnungsgrundsätze;
+b) die Funktionale Gliederung der Erfolgs- und Investitionsrechnung;
+c) ein Verzeichnis der Finanzanlagen;
+d) ein Verzeichnis der Liegenschaften;
+e) ein Verzeichnis der Verbindlichkeiten gegenüber den Spezialfinanzierungen und
 den Fonds im Fremdkapital;
-e) den Ausweis des erweiterten Eigenkapitals;
-f) den Ausweis der offenen derivativen Finanzinstrumente;
-g) Angaben zu Ereignissen nach dem Bilanzstichtag;
-h) den Stand der Beanspruchung der Verpflichtungskredite;
-i) ein Verzeichnis der Empfänger von Kantonsbeiträgen von mehr als 3 Millionen
-Franken;
-j) den Ausweis der Programmvereinbarungen mit dem Bund;
-k) die Finanzkennzahlen.
+f) Spezialfinanzierung Finanzausgleich für Gemeinden und Spezialfinanzierung
+Strassen;
+g) den Ausweis des erweiterten Eigenkapitals;
+h) nicht bezifferbare Eventualforderungen;
+i) den Ausweis der offenen derivativen Finanzinstrumente;
+j) Sicherheitsleistungen und Mietzinshinterlegungen;
+k) Angaben zu Ereignissen nach dem Bilanzstichtag;
+l) den Stand der Beanspruchung der Verpflichtungskredite;
+m) ein Verzeichnis der Empfänger von Kantonsbeiträgen von mehr als drei Millionen Franken;
+n) den Ausweis der Programmvereinbarungen mit dem Bund;
+o) die Finanzkennzahlen.
 
 5
