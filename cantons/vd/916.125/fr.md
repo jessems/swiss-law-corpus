@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "916.125"
 title: "LOI sur la viticulture"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/245350/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20194"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2015 jusqu'au 31.08.2024 (Actuelle)
-Document généré le : 20.08.2024
+Entrée en vigueur dès le 01.09.2024 (Actuelle)
+Document généré le : 01.09.2024
 
 LOI
 sur la viticulture
@@ -683,7 +683,7 @@ Art. 34
 
 Office des vins vaudois
 
-But et organisation 6
+But et organisation 6, 12
 
 1 L'Office des vins vaudois (ci-après : l'OVV) est une institution de droit public jouissant de la
 
@@ -693,20 +693,15 @@ personnalité morale. Son siège est à Lausanne.
 
 l'accomplissement de sa mission subordonné à la CIVV, qui définit sa stratégie.
 
-3 L'OVV possède un comité de direction, composé de 5 membres, nommés pour 5 ans par le Conseil
+3 L'OVV possède un Comité de direction de 9 membres maximum, nommé par le Conseil d'État, sur
 
-d'Etat, sur proposition du chef du département et après consultation de la CIVV.
-
-4 Les articles 54, 56 et 57 de la loi d'organisation du Conseil d'Etat [L] sont applicables par analogie aux
-
-membres du comité de direction.
-
+proposition du chef du département et après consultation de la CIVV. Sa rétribution, sa composition et
+son organisation sont prévus par voie réglementaire.
+4 ...
 5 Le comité est organisé par la CIVV.
 6…
 7…
 8…
-
-[L] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
 Art. 35
 
@@ -733,11 +728,12 @@ b. par des contributions volontaires ;
 c. par des contributions fédérales ;
 d. le cas échéant, par un subside de l'Etat inscrit au budget.
 
-6
-10
-
 Modifié par la loi du 16.03.2004 entrée en vigueur le 01.06.2004
-Modifié par la loi du 19.06.2012 entrée en vigueur le 01.09.2012
+Modifié par la loi du 07.05.2024 entrée en vigueur le 01.09.2024
+10 Modifié par la loi du 19.06.2012 entrée en vigueur le 01.09.2012
+6
+
+12
 
 10
 
@@ -877,8 +873,8 @@ exécute les autres tâches qui lui sont expressément confiées par la présent
 
 d.
 
-règle enfin l'application de la législation fédérale [M] dans la mesure où la présente loi ne le fait pas.
-[M] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+règle enfin l'application de la législation fédérale [L] dans la mesure où la présente loi ne le fait pas.
+[L] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
 
 Modifié par la loi du 16.03.2004 entrée en vigueur le 01.06.2004
 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
@@ -1041,7 +1037,7 @@ Art. 47
 
 Base légale et prescription 6
 
-1 La loi sur les contraventions [N] est applicable à la répression des infractions énumérées à l'article
+1 La loi sur les contraventions [M] est applicable à la répression des infractions énumérées à l'article
 
 précédent.
 
@@ -1049,7 +1045,7 @@ précédent.
 
 cinq ans dès la commission de l'infraction.
 
-[N] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[M] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 2
 6
