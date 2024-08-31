@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/6"
 title: "Verordnung über die Kindes- und Erwachsenenschutzbehörde"
 lang: "de"
-version: "2019-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/6/versions/2092/show_as_json"
+version: "2024-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/6/versions/2493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7616"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Kindes- und Erwachsenenschutzbehörde \*
 
 (VO KESB)
 
-Vom 20.11.2012 (Stand 01.07.2019)
+Vom 20.11.2012 (Stand 01.09.2024)
 
 Der Regierungsrat,
 
@@ -36,7 +36,7 @@ verordnet:
 - e. die Entschädigung der Beistände und der Vorsorgebeauftragten;
 - f. \* die Fachstelle Erbschaft.
 
-<sup>2</sup> Die KESB ist die nach Artikel 13 Absatz 4 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen zuständige Instanz. \*
+<sup>2</sup> Die KESB ist die nach Artikel 13 Absatz 4 des Transplantationsgesetzes[^4] zuständige Instanz. \*
 
 ###### Art. 2 Personenbezeichnungen
 
@@ -54,13 +54,13 @@ verordnet:
 
 ###### Art. 4 Traktandenliste, Besetzung, Aktenauflage
 
-<sup>1</sup> Die Anträge sind bis spätestens fünf Tage vor der nächsten Sitzung beim Sekretariat der KESB einzureichen. \*
+<sup>1</sup> Die Anträge sind bis spätestens fünf Tage vor der nächsten Sitzung bei der protokollführenden Person einzureichen. \*
 
 <sup>2</sup> Der Präsident bestimmt die Traktandenliste und die Besetzung. Die Traktandenliste ist mindestens vier Tage vor dem Sitzungstermin zur Verfügung zu stellen. \*
 
 <sup>3</sup> In besonderen Fällen kann die KESB zu Beginn ihrer Sitzung mit einfachem Mehr über die Ergänzung der Traktandenliste mit zusätzlichen Geschäften beschliessen.
 
-<sup>4</sup> Die Akten zu den Sitzungsgeschäften liegen in den Räumlichkeiten der KESB zur Sitzungsvorbereitung auf.
+<sup>4</sup> Die Akten zu den Sitzungsgeschäften werden elektronisch zur Verfügung gestellt. \*
 
 ###### Art. 5 Beschlussfassung, Eröffnung
 
@@ -71,6 +71,10 @@ verordnet:
 <sup>2</sup> Sie kann ihre Beschlüsse auf dem Zirkulationsweg treffen. Zirkularbeschlüsse sind als solche zu bezeichnen und bedürfen der Einstimmigkeit. Fehlt diese oder verlangt ein Mitglied die Beratung, ist der Beschluss an einer Sitzung zu behandeln. \*
 
 <sup>3</sup> Die Mitteilung der Beschlüsse erfolgt durch schriftliche Zustellung. Die KESB kann im Einzelfall die mündliche Eröffnung beschliessen. \*
+
+###### Art. 5a \* Öffentliche Bekanntmachung
+
+<sup>1</sup> Kann eine Zustellung wegen unbekannten Aufenthaltes oder aus einem anderen Grund nicht erfolgen, so kann die KESB ihren Beschluss im Amtsblatt veröffentlichen.
 
 ###### Art. 6 Zeichnungsberechtigung
 
@@ -108,7 +112,7 @@ verordnet:
 
 ###### Art. 9 Anhörung
 
-<sup>1</sup> Die erste Einladung zu einer persönlichen Anhörung gemäss Artikel 447 Absatz 1 ZGB[^4] erfolgt formlos und ohne Androhung von Säumnisfolgen. \*
+<sup>1</sup> Die erste Einladung zu einer persönlichen Anhörung gemäss Artikel 447 Absatz 1 des Schweizerischen Zivilgesetzbuches (ZGB)[^5] erfolgt formlos und ohne Androhung von Säumnisfolgen. \*
 
 <sup>2</sup> Die Anhörung erfolgt durch ein Mitglied der KESB. Dieses kann die Anhörung in einfachen Fällen an einen Mitarbeitenden der unterstützenden Dienste delegieren. \*
 
@@ -149,7 +153,7 @@ verordnet:
 
 <sup>1</sup> Die KESB legt die Entschädigung und den Spesenersatz der Mandatsträger mit der Abnahme des Rechenschaftsberichtes fest. \*
 
-<sup>1a</sup> Sie kann den Mandatsträgern dafür vor Ablauf der Berichtsperiode Akontozahlungen vergüten. \*
+<sup>1a</sup> Innerhalb der Berichtsperiode kann eine Akontozahlung nach Ablauf eines Jahres für höchstens zwölf Monate ausgezahlt werden. \*
 
 <sup>2</sup> Die Kosten für die Entschädigung und den Spesenersatz werden dem verwalteten Vermögen der betreuten Person belastet. \*
 
@@ -161,7 +165,7 @@ verordnet:
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Bei minderjährigen Personen trägt der Staat diese Kosten. Bei Ermahnungen oder Weisungen nach Artikel 307 Absatz 3 ZGB oder Massnahmen nach Artikel 308 Absatz 2 ZGB (betreffend Vaterschaft, persönlicher Verkehr) werden sie den Eltern indessen je hälftig auferlegt. Im Falle klarer Verletzung von Mitwirkungspflichten eines Elternteiles, können diesem die gesamten Kosten auferlegt werden. \*
+<sup>5</sup> Bei minderjährigen Personen trägt der Staat diese Kosten. Bei Ermahnungen oder Weisungen nach Artikel 307 Absatz 3 ZGB oder Massnahmen nach Artikel 308 Absatz 2 ZGB (betreffend Vaterschaft, persönlicher Verkehr) können sie den Eltern indessen je hälftig auferlegt werden. Im Falle klarer Verletzung von Mitwirkungspflichten eines Elternteiles, können diesem die gesamten Kosten auferlegt werden. \*
 
 ###### Art. 15 Inhalt der Entschädigung
 
@@ -203,6 +207,8 @@ verordnet:
 
 <sup>2</sup> Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet. Bei Benützung eines privaten Motorfahrzeugs werden 0.70 Franken pro Kilometer vergütet. \*
 
+<sup>2a</sup> Beistandspersonen mit ausserkantonalem Wohn- oder Geschäftssitz werden Reisespesen ab der Kantonsgrenze verrechnet. Ausgenommen sind Mandate, bei welchen sowohl die Beistandsperson wie auch die betreute Person ausserhalb des Kantons ihren Wohn- oder Geschäftssitz haben. \*
+
 <sup>3</sup> Übersteigen die Spesen 300 Franken pro Jahr, ist dies der KESB umgehend anzuzeigen. Andernfalls erfolgt nur in begründeten Ausnahmefällen eine Entschädigung. \*
 
 # 6. Weitere Regelungen
@@ -220,6 +226,12 @@ verordnet:
 <sup>2</sup> Die Entschädigung geht vollumfänglich zu Lasten der auftraggebenden Person. Eine Bevorschussung durch den Staat ist ausgeschlossen. \*
 
 ###### Art. 20 \* …
+
+###### Art. 21 \* Datenbearbeitung
+
+<sup>1</sup> Die Verknüpfung der Software der KESB und der Fachstelle Erbschaft mit der kantonalen Datenplattform der Einwohnerregister zur Erfassung und Aktualisierung der Daten mittels automatischem Zugriffs- und Abgleichverfahren ist zulässig.
+
+<sup>2</sup> Der automatische Zugriff und Abgleich umfasst die Personendaten der Merkmalsgruppen 1–6 gemäss Anhang 1 der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^6].
 
 SBE XII/5
 
@@ -303,6 +315,15 @@ SBE XII/5
 | 18.06.2019 | 01.07.2019 | Art. 19 Abs. 1 | geändert | SBE 2019 11 |
 | 18.06.2019 | 01.07.2019 | Art. 19 Abs. 2 | geändert | SBE 2019 11 |
 | 18.06.2019 | 01.07.2019 | Art. 20 | aufgehoben | SBE 2019 11 |
+| 13.08.2024 | 01.09.2024 | Art. 1 Abs. 2 | geändert | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 4 Abs. 1 | geändert | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 4 Abs. 4 | geändert | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 5a | eingefügt | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 9 Abs. 1 | geändert | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 14 Abs. 1a | geändert | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 14 Abs. 5 | geändert | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 17 Abs. 2a | eingefügt | SBE 2024 19 |
+| 13.08.2024 | 01.09.2024 | Art. 21 | eingefügt | SBE 2024 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -313,14 +334,18 @@ SBE XII/5
 | Ingress | 19.05.2015 | 01.06.2015 | geändert | SBE 2015 10 |
 | Art. 1 Abs. 1, f. | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 1 Abs. 2 | 19.05.2015 | 01.06.2015 | eingefügt | SBE 2015 10 |
+| Art. 1 Abs. 2 | 13.08.2024 | 01.09.2024 | geändert | SBE 2024 19 |
 | Art. 3 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 3 Abs. 3 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 4 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
+| Art. 4 Abs. 1 | 13.08.2024 | 01.09.2024 | geändert | SBE 2024 19 |
 | Art. 4 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
+| Art. 4 Abs. 4 | 13.08.2024 | 01.09.2024 | geändert | SBE 2024 19 |
 | Art. 5 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 5 Abs. 1a | 18.06.2019 | 01.07.2019 | eingefügt | SBE 2019 11 |
 | Art. 5 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 5 Abs. 3 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
+| Art. 5a | 13.08.2024 | 01.09.2024 | eingefügt | SBE 2024 19 |
 | Art. 6 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 6 Abs. 1a | 18.06.2019 | 01.07.2019 | eingefügt | SBE 2019 11 |
 | Art. 6 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
@@ -331,6 +356,7 @@ SBE XII/5
 | Art. 8 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 8 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 9 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
+| Art. 9 Abs. 1 | 13.08.2024 | 01.09.2024 | geändert | SBE 2024 19 |
 | Art. 9 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 10 | 18.06.2019 | 01.07.2019 | Sachüberschrift geänd. | SBE 2019 11 |
 | Art. 11 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
@@ -343,6 +369,7 @@ SBE XII/5
 | Art. 14 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 14 Abs. 1a | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
 | Art. 14 Abs. 1a | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
+| Art. 14 Abs. 1a | 13.08.2024 | 01.09.2024 | geändert | SBE 2024 19 |
 | Art. 14 Abs. 2 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
 | Art. 14 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 14 Abs. 3 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
@@ -353,6 +380,7 @@ SBE XII/5
 | Art. 14 Abs. 4 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
 | Art. 14 Abs. 4 | 18.06.2019 | 01.07.2019 | aufgehoben | SBE 2019 11 |
 | Art. 14 Abs. 5 | 18.06.2019 | 01.07.2019 | eingefügt | SBE 2019 11 |
+| Art. 14 Abs. 5 | 13.08.2024 | 01.09.2024 | geändert | SBE 2024 19 |
 | Art. 15 Abs. 1 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
 | Art. 15 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 15 Abs. 1, d. | 22.04.2014 | 01.07.2014 | aufgehoben | SBE 2014 13 |
@@ -380,12 +408,16 @@ SBE XII/5
 | Art. 17 Abs. 1 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
 | Art. 17 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 17 Abs. 2 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 17 Abs. 2a | 13.08.2024 | 01.09.2024 | eingefügt | SBE 2024 19 |
 | Art. 17 Abs. 3 | 18.06.2019 | 01.07.2019 | eingefügt | SBE 2019 11 |
 | Art. 19 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 19 Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. 20 | 18.06.2019 | 01.07.2019 | aufgehoben | SBE 2019 11 |
+| Art. 21 | 13.08.2024 | 01.09.2024 | eingefügt | SBE 2024 19 |
 
 [^1]: GS I A/1/1
 [^2]: GS III B/1/1
 [^3]: GS VIII A/1/1
-[^4]: SR 210
+[^4]: SR 810.21
+[^5]: SR 210
+[^6]: GS I C/21/3
