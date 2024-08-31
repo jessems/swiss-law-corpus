@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.112"
 title: "Verordnung zur Pflegefinanzierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/229476/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13518"
 format: "pdf"
 ---
@@ -13,20 +13,21 @@ format: "pdf"
 Verordnung
 zur Pflegefinanzierung
 (Pflegefinanzierungsverordnung, PFV)
-vom 21. Dezember 2010 (Stand 1. Januar 2021)
+vom 21. Dezember 2010 (Stand 1. September 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28i,
 28k, 28m und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum
 Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)1), *
 beschliesst:
+
 1 Beiträge an Pflegeleistungen
 § 1
 
 Information
 
-Das Gesundheitsamt informiert die Bevölkerung periodisch über die
-kantonalen Beiträge.
+Das Amt informiert die Bevölkerung periodisch über die kantonalen
+Beiträge. *
 1
 
 § 2
@@ -34,7 +35,7 @@ kantonalen Beiträge.
 Antrag
 
 Die versicherte Person hat den Antrag für kantonale Beiträge auf dem
-amtlichen Formular bei der Finanzverwaltung (Amt) einzureichen.
+amtlichen Formular beim Amt einzureichen. *
 1
 
 Das Amt kontrolliert den Wohnsitz der versicherten Person, prüft den
@@ -349,6 +350,7 @@ NG 152.11
 6
 
 742.112
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -500,9 +502,30 @@ eingefügt
 
 A 2021, 2299
 
+25.06.2024
+
+01.09.2024
+
+§ 1 Abs. 1
+
+geändert
+
+2024-021
+
+25.06.2024
+
+01.09.2024
+
+§ 2 Abs. 1
+
+geändert
+
+2024-021
+
 7
 
 742.112
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -533,6 +556,26 @@ Ingress
 geändert
 
 A 2021, 2299
+
+§ 1 Abs. 1
+
+25.06.2024
+
+01.09.2024
+
+geändert
+
+2024-021
+
+§ 2 Abs. 1
+
+25.06.2024
+
+01.09.2024
+
+geändert
+
+2024-021
 
 § 4 Abs. 3
 
