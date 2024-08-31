@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230981/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 30: Loi sur l'université (LU)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2023
+Dernières modifications au 1er septembre 2024
 
 Loi sur l'université
 (LU)
@@ -155,8 +155,10 @@ collaboratrices et collaborateurs de l’enseignement et de la recherche, à qua
 préférence est donnée à la personne qui appartient au sexe sous-représenté.
 4 Le règlement sur le personnel prévoit que, avec l’autorisation du Conseil d’Etat, l’université peut, sur
 dérogation et dans l’intérêt de l’enseignement et de la recherche, procéder à un rachat de caisse de pension
-ou dépasser l’âge de la retraite ou le montant maximum du traitement pour la fonction afin de s’assurer ou de
-conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
+ou dépasser le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la
+collaboration d’une professeure éminente ou d’un professeur éminent.(13)
+5 Le règlement interne sur le personnel prévoit que le rectorat peut autoriser la cessation des rapports de service
+d’une ou d'un membre du personnel au-delà de l’âge limite, mais pas au-delà de 67 ans.(13)
 Art. 14
 Activités accessoires
 1 Les activités accessoires de membres du personnel doivent être compatibles avec leurs fonctions et les règles
@@ -198,12 +200,15 @@ appelés à participer au coût de celle-ci.(6)
 6 Les étudiantes et étudiants suivant une formation continue participent aux coûts de celle-ci.(6)
 7 Les conditions d’inscription sont fixées dans les règlements des unités principales d’enseignement et de
 recherche ou des autres unités d’enseignement et de recherche. (6)
-8 L’université offre également des activités destinées à différents publics sans que les conditions de
-l’immatriculation aient à être remplies. Elle peut percevoir des émoluments qui tiennent compte des coûts induits
-par ces activités.(6)
+
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 30: Loi sur l'université (LU)
+8 L’université
+
+offre également des activités destinées à différents publics sans que les conditions de
+l’immatriculation aient à être remplies. Elle peut percevoir des émoluments qui tiennent compte des coûts induits
+par ces activités.(6)
 Art. 17(5) Restriction d’accès
 1 En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de
 l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès aux études dans une unité
@@ -261,16 +266,14 @@ Art. 22(6) Immeubles et équipements
 1 Les ressources et moyens nécessaires à l’entretien courant des immeubles, y compris les installations
 techniques, que l’Etat met à la disposition de l’université lui sont alloués.
 2 L’université assume cet entretien dans une perspective de développement durable.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 30: Loi sur l'université (LU)
 Art. 23
 Planification et gestion
 1 L’université se dote des outils nécessaires à sa gestion et informe les autorités, le public et la communauté
 universitaire sur ses orientations, sa gestion et ses résultats.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 30: Loi sur l'université (LU)
-2 L’université
-
-gère ses ressources et en règle dans son budget la répartition entre les différentes unités
+2 L’université gère ses ressources et en règle dans son budget la répartition entre les différentes unités
 d’enseignement et de recherche et les services centraux. Le budget est inscrit dans un plan financier
 pluriannuel.(6)
 3 L’université dispose d’un système de contrôle interne comprenant au moins un service d’audit interne et un
@@ -330,13 +333,15 @@ c) le comité d’audit.
 3 Les organes des unités principales d’enseignement et de recherche sont :
 a) le décanat, dirigé par la doyenne ou le doyen;
 b) le conseil participatif.
-4 Les membres des organes mentionnés aux alinéas 2 et 3 sont désignés pour un mandat de quatre ans, sauf
-pour les étudiants qui sont mis au bénéfice d’un mandat de deux ans, renouvelable.
-5 L’université comprend :
-a) des unités principales d’enseignement et de recherche, qui correspondent notamment aux facultés, ellesmêmes susceptibles de comporter des subdivisions;
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 30: Loi sur l'université (LU)
+4 Les membres des organes mentionnés aux alinéas 2 et 3 sont désignés pour un mandat de quatre ans, sauf
+
+pour les étudiants qui sont mis au bénéfice d’un mandat de deux ans, renouvelable.
+5 L’université comprend :
+a) des unités principales d’enseignement et de recherche, qui correspondent notamment aux facultés, ellesmêmes susceptibles de comporter des subdivisions;
 b) d’autres unités d’enseignement et/ou de recherche;
 c) des services et subdivisions.
 
@@ -395,15 +400,15 @@ développement à long terme;
 n) organiser la valorisation de la recherche;
 o) décider la création, la transformation, la suppression et l’organisation des services et subdivisions de
 l’université;
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 30: Loi sur l'université (LU)
 p) adopter des règlements cadres concernant les compétences des unités principales d’enseignement et de
 recherche;
 q) approuver les règlements des unités principales d’enseignement et de recherche et des autres unités
 adoptés par leur conseil participatif;
 r) adopter les règlements et programmes d’études, sur proposition des unités principales d’enseignement et
 de recherche;
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 30: Loi sur l'université (LU)
 s) décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de
 leur ratification par le Conseil d’Etat;
 t) nommer et mettre fin aux rapports de service des fonctionnaires. Cette compétence ne peut pas être
@@ -463,7 +468,12 @@ f) se prononce à titre consultatif sur les objets dont elle est saisie;
 g) donne son préavis sur la charte éthique et déontologique.
 4 L’assemblée de l’université reçoit toutes informations utiles, en particulier les rapports d’évaluation internes
 ou externes.
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 30: Loi sur l'université (LU)
 5 L’assemblée de l’université peut formuler de sa propre initiative toute recommandation à l’intention du rectorat;
+
 les autres organes centraux et les unités principales d’enseignement et de recherche répondent à ses questions
 par l’intermédiaire du rectorat.
 
@@ -474,12 +484,8 @@ Organe de révision externe
 Art. 33
 Organe de révision
 1 L’organe de révision est nommé, en principe, pour une période initiale de deux ans, renouvelable deux fois.
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 30: Loi sur l'université (LU)
 2 Il révise les comptes de l’université annuellement.
 3 Il s’acquitte de ses tâches selon les directives et le cahier des charges édictés à son intention par le comité
-
 d’audit, et collabore de manière appropriée avec les personnes responsables du contrôle interne.
 4 Ses rapports sont communiqués au rectorat et au département.
 
@@ -497,7 +503,7 @@ Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, 
 3 Le rectorat sollicite l’avis du conseil d’orientation stratégique en particulier sur :
 a) le plan stratégique à long terme;
 b) la négociation de la convention d’objectifs avec l’Etat, le contenu du mandat de l’évaluation externe de la
-convention d’objectifs et les conclusions à tirer de cette évaluation externe;(6)
+convention d’objectifs et les conclusions à tirer de cette évaluation externe; (6)
 c) le budget inscrit dans un plan financier pluriannuel;
 d) la création et la suppression des unités principales d’enseignement et de recherche; (6)
 e) les collaborations institutionnelles.(6)
@@ -531,19 +537,21 @@ expérience et de son expertise.
 7 Le Conseil d’Etat peut, d’entente avec le rectorat et la direction de la HES-SO Genève, mettre en place un
 comité d’éthique et de déontologie commun à l’université et à la HES-SO Genève.(6)
 Art. 36
+
 Comité d’audit
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 30: Loi sur l'université (LU)
 1 Le comité d’audit est composé de 5 à 9 personnalités des deux sexes, dont un représentant du rectorat. Deux
+
 au moins ont des compétences avérées en matière de système de contrôle interne financier et/ou non financier.
-Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, sur proposition du rectorat.(6)
+Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, sur proposition du rectorat. (6)
 2 Le comité d’audit :
 a) approuve la charte d’audit interne de l'université ainsi que les révisions ultérieures de celle-ci;
 b) approuve le plan pluriannuel et le programme annuel du service d’audit interne et fait régulièrement le point
 de leurs exécutions;
 c) approuve le rapport annuel d’activités du service d’audit interne;
 d) examine les rapports d’audit;
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 30: Loi sur l'université (LU)
 e) examine les suites données par les responsables aux recommandations contenues dans les rapports
 d’audit;
 f) veille à la coordination des missions réalisées par le service d'audit interne et celles confiées à des organes
@@ -596,23 +604,24 @@ La loi concernant la fondation de la faculté autonome de théologie protestante
 réservée.
 
 Section 8
+Art. 40
 
 Compétences réservées au Conseil d’Etat
 
-Art. 40
 Attributions
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 30: Loi sur l'université (LU)
 1 Le Conseil d’Etat nomme :
+
 a) la rectrice ou le recteur;
 b) les membres du conseil d’orientation stratégique;
 c) les membres du comité d’éthique et de déontologie;
 d) les membres du comité d’audit.
 2 Le Conseil d’Etat négocie avec le rectorat la convention d’objectifs soumise à ratification du Grand Conseil,
 puis la met en œuvre pour ce qui concerne l’Etat. Il mandate une évaluation externe de sa mise en œuvre à
-laquelle l’université est associée. Cette évaluation est transmise pour information au Grand Conseil. (6)
+laquelle l’université est associée. Cette évaluation est transmise pour information au Grand Conseil.(6)
 3 Le Conseil d’Etat approuve, sur proposition de l’université :
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 30: Loi sur l'université (LU)
 a) le statut;
 b) le règlement interne sur le personnel;(6)
 c) le règlement interne sur les finances.(6)
@@ -666,23 +675,21 @@ Conseil de discipline
 1 L’étudiante ou l’étudiant, l’auditrice ou l’auditeur qui enfreint les règles et usages de l’université est passible
 des sanctions suivantes prononcées par un conseil de discipline, compte tenu notamment de la gravité de
 l’infraction :
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 30: Loi sur l'université (LU)
 a) l’avertissement;
 b) la suspension;
 c) l’exclusion.
 2 La composition du conseil de discipline est fixée par le rectorat.
 
 Chapitre VI
-Art. 45
 
 Dispositions finales et transitoires
 
+Art. 45
 Régime transitoire
-
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 30: Loi sur l'université (LU)
 1 L’université et le Conseil d’Etat disposent d’un délai de 20 mois dès l’entrée en vigueur de la présente loi pour
-
 édicter les dispositions prévues à l’article 1, alinéa 3, à l’exception du règlement sur le personnel et du règlement
 du Conseil d’Etat prévu à l’article 38, qui entrent en vigueur simultanément à la présente loi.
 2 Dès l’entrée en vigueur de la présente loi, le conseil de l’université institué par la loi sur l’université, du 26 mai
@@ -734,8 +741,6 @@ a. : 34/3d, 34/3e (d. : 34/3f-g >> 34/3d-e),
 8. n.t. : 27/5, 36A
 9. n.t. : rectification selon 7C/1, B 2 05 (48)
 10. n. : 43/5, 43/6, 43/7
-11. n. : 18A
-12. n. : 3/3
 
 Date
 d'adoption
@@ -769,14 +774,24 @@ vigueur
 23.11.2018
 18.02.2019
 10.04.2019
-14.10.2022
-23.03.2023
 
 01.05.2018
 26.01.2019
 18.02.2019
 08.06.2019
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 30: Loi sur l'université (LU)
+11. n. : 18A
+12. n. : 3/3
+13. n. : 13/5; n.t. : 13/4
+
+14.10.2022
+23.03.2023
+23.11.2023
+
 10.12.2022
 01.07.2023
+01.09.2024
 
-Source SILGENEVE PUBLIC, 11
+Source SILGENEVE PUBLIC, 12
