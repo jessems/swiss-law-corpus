@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/3543/show_as_json"
+version: "2024-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/3655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulgesetz
 
 (MSG)
 
-vom 12.06.1980 (Stand 01.01.2024)
+vom 12.06.1980 (Stand 01.09.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -489,6 +489,10 @@ als Gesetz:[^3]
 
 ###### Art. 69\* …
 
+###### Art. 69<sup>bis</sup>\* Gesundheitspolizeiliche Massnahmen
+
+<sup>1</sup> Im Fall einer besonderen oder ausserordentlichen Lage nach Art. 6 oder 7 des eidgenössischen Epidemiengesetzes vom 28. September 2012[^6] ordnet die Regierung befristete und gesamtkantonal geltende gesundheitspolizeiliche Massnahmen in den Mittelschulen zur Abwehr und Bekämpfung übertragbarer Krankheiten und anderer Gefährdungen der Gesundheit an.
+
 ## (6.2.) 2. Bildungsrat\*
 
 ###### Art. 70\* Stellung und Aufgaben
@@ -497,7 +501,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> …\*
 
-<sup>2<sup>bis</sup></sup> Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung[^6] und des Bildungsauftrags nach Art. 3 dieses Gesetzes.\*
+<sup>2<sup>bis</sup></sup> Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung[^7] und des Bildungsauftrags nach Art. 3 dieses Gesetzes.\*
 
 <sup>3</sup> Er arbeitet in Zusammenarbeit mit den zuständigen Stellen des Kantons Steuerungswissen in Monitoringberichten auf. Regierung und Kantonsrat nehmen von den Berichten Kenntnis.\*
 
@@ -517,13 +521,13 @@ als Gesetz:[^3]
 
 ###### Art. 75 Stellung und Aufgaben
 
-<sup>1</sup> Das zuständige Departement[^7] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.\*
+<sup>1</sup> Das zuständige Departement[^8] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.\*
 
 # (7.) VII. Verwaltungsverfahren und Rechtsschutz
 
 ###### Art. 76 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^8], soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^9], soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 77\* Beschwerden
 
@@ -606,9 +610,9 @@ als Gesetz:[^3]
 - d) die Fortbildung und die Beurlaubung der Lehrpersonen;
 - e) die Disziplinarordnung für Schülerinnen und Schüler.
 
-###### Art. 86 [^9]
+###### Art. 86 [^10]
 
-###### Art. 87 [^10]
+###### Art. 87 [^11]
 
 ###### Art. 88\* Übergangsbestimmung
 
@@ -616,7 +620,7 @@ als Gesetz:[^3]
 
 ###### Art. 89 Vollzugsbeginn
 
-<sup>1</sup> Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule[^11] in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.\*
+<sup>1</sup> Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule[^12] in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.\*
 
 nGS 16-17
 
@@ -745,6 +749,7 @@ nGS 16-17
 | Art. 67, Abs. 1 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 68, Abs. 1 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 69 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 69<sup>bis</sup> | eingefügt | 2024-025 | 25.06.2024 | 01.09.2024 |
 | Gliederungstitel 6.2. | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 70 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 70, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
@@ -933,15 +938,17 @@ nGS 16-17
 | 08.08.2023 | 01.01.2024 | Art. 66, Abs. 1 | geändert | 2023-057 |
 | 08.08.2023 | 01.01.2024 | Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2023-057 |
 | 08.08.2023 | 01.01.2024 | Art. 66<sup>bis</sup>, Abs. 2 | geändert | 2023-057 |
+| 25.06.2024 | 01.09.2024 | Art. 69<sup>bis</sup> | eingefügt | 2024-025 |
 
 [^1]: ABl 1979, 1537.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
 [^3]: Abgekürzt MSG. nGS 16–17; nGS 25–24; nGS 32–89; nGS 37–68; nGS 43–112. Vom Grossen Rat erlassen am 22. April 1980; nach unbenützter Referendumsfrist rechtsgültig geworden am 12. Juni 1980; in Vollzug ab Beginn des Schuljahres 1981/82.
 [^4]: SR 442.1.
 [^5]: sGS 143.1.
-[^6]: Art. 10 KV, sGS 111.1.
-[^7]: Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
-[^8]: sGS 951.1.
-[^9]: Überholt.
+[^6]: SR 818.101.
+[^7]: Art. 10 KV, sGS 111.1.
+[^8]: Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+[^9]: sGS 951.1.
 [^10]: Überholt.
-[^11]: sGS 215.2.
+[^11]: Überholt.
+[^12]: sGS 215.2.
