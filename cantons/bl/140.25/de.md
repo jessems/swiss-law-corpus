@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2023-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/3609/show_as_json"
+version: "2024-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/3944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zuständigkeit für die Genehmigung von Gemeindenormen
 
-Vom 24.10.2017 (Stand 01.07.2023)
+Vom 24.10.2017 (Stand 01.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -99,7 +99,8 @@ beschliesst:
 - e. Reklamen,
 - f. Parkieren,
 - g. \* Einbürgerung,
-- h. \* Stiftungsaufsicht.
+- h. \* Stiftungsaufsicht,
+- i. \* frühe Sprachförderung.
 
 ###### § 7 Bildungs-, Kultur- und Sportdirektion
 
@@ -132,6 +133,8 @@ GS 2017.055
 | 30.05.2023 | 01.07.2023 | § 3 Abs. 1, Bst. j. | geändert | GS 2023.038 |
 | 30.05.2023 | 01.07.2023 | § 3 Abs. 1, Bst. k. | eingefügt | GS 2023.038 |
 | 30.05.2023 | 01.07.2023 | § 4 Abs. 1, Bst. d. | aufgehoben | GS 2023.038 |
+| 25.06.2024 | 01.09.2024 | § 6 Abs. 1, Bst. h. | geändert | GS 2024.032 |
+| 25.06.2024 | 01.09.2024 | § 6 Abs. 1, Bst. i. | eingefügt | GS 2024.032 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -144,5 +147,7 @@ GS 2017.055
 | § 4 Abs. 1, Bst. d. | 30.05.2023 | 01.07.2023 | aufgehoben | GS 2023.038 |
 | § 6 Abs. 1, Bst. g. | 13.04.2021 | 01.04.2022 | geändert | GS 2021.039 |
 | § 6 Abs. 1, Bst. h. | 13.04.2021 | 01.04.2022 | eingefügt | GS 2021.039 |
+| § 6 Abs. 1, Bst. h. | 25.06.2024 | 01.09.2024 | geändert | GS 2024.032 |
+| § 6 Abs. 1, Bst. i. | 25.06.2024 | 01.09.2024 | eingefügt | GS 2024.032 |
 
 [^1]: GS 24.293, SGS 180
