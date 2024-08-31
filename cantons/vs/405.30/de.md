@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/244684/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ obligatorischen Schulzeit und der
 allgemeinen Mittelschule und
 Berufsfachschule
 (VBOS)
-vom 20.06.2012 (Stand 01.01.2023)
+vom 20.06.2012 (Stand 01.09.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -1270,7 +1270,7 @@ In Sonderfällen entscheidet das Departement.
 
 Art. 48
 
-Besoldung der Lehrbeaufragten nach Lektionen *
+Besoldung der Lehrbeauftragten nach Lektionen *
 
 Bei einzelnen Einsätzen an einer Berufsfachschule wird der Lehrbeauftragte im Stundentarif entschädigt, der auf jener Lohnklasse (inkl. 13. Monatslohn, Erfahrungsanteil und Ferienanspruch) basiert, die seinen Qualifikationen entspricht.
 1
@@ -1279,24 +1279,73 @@ Weiter gelten die Bestimmungen von Artikel 40 bis 42 der vorliegenden
 Verordnung.
 2
 
+Für Lehrbeauftragte, deren Vollzeitwochenpensum nicht 23 Lektionen beträgt, wird der Stundentarif anteilig berechnet. *
+2bis
+
 6 Primarschulunterricht
 Art. 49
+1
 
 Stellvertreter
 
-Die Lektionentarife der Stellvertreter werden im Anhang der vorliegenden
-Verordnung präzisiert.
-1
+…*
 
+25
+
+405.30
 Stellvertreter, die im Besitz der erforderlichen Titel und Diplome sind, erhalten 90 Prozent der Besoldung jener Besoldungsklasse (einschliesslich Anteil
 13. Monatslohn, Erfahrungsanteil und Ferienanspruch), die einer Lehrperson
 mit einer Jahresanstellung zugeteilt wird. Die Besoldung einer nicht diplomierten Lehrperson entspricht 60 Prozent jener Besoldungsklasse, die einer
 diplomierten Lehrperson mit einer Jahresanstellung zugeteilt wird.
 2
 
-25
+Befindet sich der Stellvertreter im letzten Studienjahr einer Pädagogischen Hochschule, erhält er 80 Prozent der Besoldung jener Besoldungsklasse, die einer diplomierten Lehrperson mit einer Jahresanstellung zugeteilt wird. *
+2bis
 
-405.30
+Verfügt der Stellvertreter über ein Lehrdiplom für die Sekundarstufe I
+und/oder II, erhält er 80 Prozent der Besoldung jener Besoldungsklasse, die
+einer diplomierten Lehrperson auf Primarstufe mit einer Jahresanstellung zugeteilt wird. *
+2ter
+
+Schulstufe/
+Titel
+
+Anerkanntes
+Lehrdiplom
+für die Primarstufe
+
+Studierende
+im dritten
+Studienjahr
+der PH-VS
+
+Anerkanntes
+Lehrdiplom
+für die Sekundarstufe
+I oder II
+
+Lehrpersonen ohne Diplom, einschliesslich
+Studierende
+im ersten
+und zweiten
+Studienjahr
+der PH-VS
+
+Primarstufe
+(1H bis 8H)
+
+90 Prozent
+der Besoldungsklasse
+
+80 Prozent
+der Besoldungsklasse
+
+80 Prozent
+der Besoldungsklasse
+
+60 Prozent
+der Besoldungsklasse
+
 Dauert eine und dieselbe Stellvertretung innerhalb eines Schuljahres 19 effektive Wochen oder mehr, erhält der Stellvertreter die in der Verordnung
 oder im Gesetz über die Besoldung des Lehrpersonals der obligatorischen
 Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14.
@@ -1310,16 +1359,18 @@ Klasse, wird der Lektionentarif angewendet, der für ihren Beschäftigungsgrad g
 
 Art. 50 *
 
+26
+
 …
 
+405.30
 7 Sekundarstufe I
 Art. 51
+1
 
 Stellvertreter
 
-Die Lektionentarife der Stellvertreter werden im Anhang der vorliegenden
-Verordnung präzisiert.
-1
+…*
 
 Stellvertreter, die im Besitz der erforderlichen Titel und Diplome sind, erhalten 90 Prozent der Besoldung jener Besoldungsklasse (einschliesslich Anteil
 13. Monatslohn, Erfahrungsanteil und Ferienanspruch), die einer Lehrperson
@@ -1327,6 +1378,58 @@ mit einer Jahresanstellung zugeteilt wird. Die Besoldung einer nicht diplomierte
 diplomierten Lehrperson mit einer Jahresanstellung zugeteilt wird.
 2
 
+Die Besoldung von Stellvertretern für Situationen, die nicht in Absatz 2 erwähnt werden, ist in der folgenden Tabelle festgelegt. *
+2bis
+
+Schulstufe/ Titel
+
+Erforderlicher Abschluss in
+einem Unterrichtsfach / Mit
+anerkannter
+pädagogischer
+Ausbildung
+
+Erforderli- Erforderlicher Abcher Abschluss
+schluss in
+ohne Un- einem Unterrichts- terrichtsfach / Mit fach / Keianerkann- ne
+ter
+pädagogipädagogi- sche Ausscher
+bildung
+Ausbildung
+ODER Anerkanntes
+Lehrdiplom in einer anderen Unterrichtsstufe
+
+Erforderlicher Abschluss
+ohne Unterrichtsfach / Keine
+pädagogische Ausbildung
+
+Nicht diplomiert
+oder tieferer Abschluss
+als der
+verlangte
+Titel / Keine
+pädagogische Ausbildung
+
+Sekundarstufe I
+
+90 Prozent
+der Besoldungsklasse
+
+80 Prozent
+der Besoldungsklasse
+
+70 Prozent
+der Besoldungsklasse
+
+60 Prozent
+der Besoldungsklasse
+
+80 Prozent
+der Besoldungsklasse
+
+27
+
+405.30
 Im Prinzip wird die Lektionenentlastung (Klassenlehrer, ausserschulische
 und kulturelle Tätigkeiten usw.), die einer zu vertretenden Lehrperson bewilligt wurde, dem Stellvertreter nicht bezahlt. In Sonderfällen kann die zuständige Dienststelle auf Gesuch der Direktion entscheiden, ob diese Unterrichtslektionen zur Entlastung teilweise oder vollständig entschädigt werden.
 3
@@ -1339,9 +1442,6 @@ ihr Wochenprogramm zwölf oder mehr, jedoch weniger als 20 Unterrichtslektionen,
 keine Entschädigung.
 4
 
-26
-
-405.30
 Dauert eine und dieselbe Stellvertretung innerhalb eines Schuljahres 19 effektive Wochen oder mehr, erhält der Stellvertreter die in der Verordnung
 oder im Gesetz über die Besoldung des Personals der obligatorischen
 Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14.
@@ -1368,31 +1468,90 @@ eingestuft. Ihnen wird eine Frist von drei Jahren gewährt, um die Anforderungen
 kann die Anstellungsbehörde diese Frist neu einschätzen.
 2
 
+28
+
+405.30
 Lehrpersonen, die über ein Diplom für die Mittelschule verfügen aber an
 der Berufsfachschule unterrichten, werden nicht wie im obigen Absatz erwähnt in eine Warteklasse eingestuft. Um die Anforderungen für den Unterricht an der Berufsfachschule zu erfüllen, ist eine Frist von zwei Jahren vorgesehen.
 3
 
 Art. 54
+1
 
 Stellvertreter
 
-Die Lektionentarife der Stellvertreter werden im Anhang der vorliegenden
-Verordnung präzisiert.
-1
+…*
 
-27
-
-405.30
 Stellvertreter, die im Besitz der erforderlichen Titel und Diplome sind, erhalten 90 Prozent der Besoldung jener Besoldungsklasse (einschliesslich Anteil
 13. Monatslohn, Erfahrungsanteil und Ferienanspruch), die einer Lehrperson
 mit einer Jahresanstellung zugeteilt wird. Ist dies nicht der Fall, entspricht
 die Besoldung eines nicht-diplomierten Stellvertreters 60 Prozent der Besoldung jener Besoldungsklasse (einschliesslich Anteil 13. Monatslohn, Erfahrungsanteil und Ferienanspruch), die einer Lehrperson mit einer Jahresanstellung zugeteilt wird.
 2
 
+Die Besoldung von Stellvertretern für Fälle, die nicht in Absatz 2 erwähnt
+werden, ist in der folgenden Tabelle festgelegt. *
+2bis
+
+29
+
+405.30
+Schulstufe/Titel
+
+Erforderlicher Abschluss in
+einem Unterrichtsfach / Mit
+anerkannter
+pädagogischer
+Ausbildung
+
+Erforderli- Erforderlicher Abcher Titel
+schluss
+in einem
+ohne Un- Unterterrichts- richtsfach
+fach / Mit / Keine
+anerkann- pädagogiter
+sche Auspädagogi- bildung
+scher
+Ausbildung
+ODER Anerkanntes
+Lehrdiplom in einer anderen Uterrichtsstufe
+
+Erforderlicher Titel
+ohne Unterrichtsfach / Keine
+pädagogische Ausbildung
+
+Nicht diplomiert
+oder tieferer Abschluss
+als der
+verlangte
+Titel / Keine
+pädagogische Ausbildung
+
+Allgemeine
+Mittelschule und
+Berufsfachschule
+
+90 Prozent
+der Besoldungsklasse
+
+80 Prozent
+der Besoldungsklasse
+
+70 Prozent
+der Besoldungsklasse
+
+60 Prozent
+der Besoldungsklasse
+
+80 Prozent
+der Besoldungsklasse
+
+Für Stellvertreter, deren Vollzeitwochenpensum nicht 23 Lektionen beträgt, wird der Stundentarif anteilig berechnet. *
+2ter
+
 Im Prinzip wird die Lektionenentlastung, die einer zu vertretenden Lehrkraft
 bewilligt wurde, dem Stellvertreter nicht bezahlt. In Sonderfällen kann die
 Dienststelle für Unterrichtswesen oder die Dienststelle für Berufsbildung auf
-Gesuch der Direktion entscheiden, ob diese Unterrichtslektionen zur Entlastung teilweise oder vollständig entschädigt werden.
+Gesuch der Direktion entscheiden, ob diese Unterrichtslektionen zur Entlastung teilweise oder vollständig entschädigt werden. *
 3
 
 Die Lehrpersonen der Sekundarstufe II, die für ein regelmässiges Teilpensum während des ganzen Schuljahres angestellt sind, werden für jene Unterrichtslektionen, die sie als Stellvertretung an ihrer Schule erteilen, gemäss
@@ -1403,6 +1562,9 @@ oder mehr, jedoch weniger als 20 Unterrichtslektionen, erhalten sie für die
 ersten drei Unterrichtslektionen eines Semesters keine Entschädigung.
 4
 
+30
+
+405.30
 Dauert eine und dieselbe Stellvertretung innerhalb eines Schuljahres 19 effektive Wochen oder mehr, erhält der Stellvertreter die in der Verordnung
 oder im Gesetz über die Besoldung des Personals der obligatorischen
 Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14.
@@ -1422,9 +1584,6 @@ Art. 56 *
 
 …
 
-28
-
-405.30
 9 Schluss- und Übergangsbestimmungen
 Art. 57
 
@@ -1454,6 +1613,9 @@ Departements und unter Vorbehalt der Beschwerde an den Staatsrat innerhalb von 3
 Auf das Beschwerdeverfahren findet das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege Anwendung.
 2
 
+31
+
+405.30
 Art. 60
 1
 
@@ -1464,7 +1626,7 @@ Die vorliegende Verordnung tritt auf den 1. September 2012 in Kraft.
 Sie hebt die Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen vom 30. September 1983 auf.
 2
 
-29
+32
 
 405.30
 
@@ -1568,8 +1730,6 @@ Art. 27 Abs. 2, b)
 
 Art. 27 Abs. 2, c)
 
-30
-
 Änderung
 
 Quelle
@@ -1623,6 +1783,8 @@ eingefügt
 RO/AGS 2020011
 eingefügt
 RO/AGS 2020011
+
+33
 
 405.30
 Beschluss Inkrafttreten Element
@@ -1734,6 +1896,8 @@ Art. 35 Abs. 1, b)
 
 Art. 35 Abs. 1, c)
 
+34
+
 Änderung
 
 Quelle
@@ -1791,8 +1955,6 @@ geändert
 RO/AGS 2020011
 geändert
 RO/AGS 2020011
-
-31
 
 405.30
 Beschluss Inkrafttreten Element
@@ -1904,8 +2066,6 @@ Art. 59 Abs. 1
 
 Art. 15 Abs. 1bis
 
-32
-
 Änderung
 
 Quelle
@@ -1963,6 +2123,8 @@ geändert
 RO/AGS 2020129
 eingefügt
 RO/AGS 2022090
+
+35
 
 405.30
 Beschluss Inkrafttreten Element
@@ -2074,6 +2236,8 @@ effektive Wochen"
 30.11.2022 01.01.2023
 30.11.2022 01.01.2023
 
+36
+
 Änderung
 
 Quelle
@@ -2129,8 +2293,6 @@ umbenannt
 RO/AGS 2022090
 umbenannt
 RO/AGS 2022090
-
-33
 
 405.30
 Beschluss Inkrafttreten Element
@@ -2174,10 +2336,52 @@ Art. 42a
 
 Art. 42b
 
-30.11.2022 01.01.2023
-30.11.2022 01.01.2023
+08.05.2024 01.09.2024
 
-34
+Art. 48
+
+08.05.2024 01.09.2024
+
+Art. 48 Abs. 2bis
+
+08.05.2024 01.09.2024
+
+Art. 49 Abs. 1
+
+08.05.2024 01.09.2024
+
+Art. 49 Abs. 2bis
+
+08.05.2024 01.09.2024
+
+Art. 49 Abs. 2ter
+
+08.05.2024 01.09.2024
+
+Art. 51 Abs. 1
+
+08.05.2024 01.09.2024
+
+Art. 51 Abs. 2bis
+
+08.05.2024 01.09.2024
+
+Art. 54 Abs. 1
+
+08.05.2024 01.09.2024
+
+Art. 54 Abs. 2bis
+
+08.05.2024 01.09.2024
+
+Art. 54 Abs. 2ter
+
+08.05.2024 01.09.2024
+
+Art. 54 Abs. 3
+
+30.11.2022 01.01.2023
+30.11.2022 01.01.2023
 
 Änderung
 
@@ -2203,6 +2407,29 @@ eingefügt
 RO/AGS 2022090
 eingefügt
 RO/AGS 2022090
+Titel geändert RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+aufgehoben
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+aufgehoben
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+aufgehoben
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+geändert
+RO/AGS 2024054
+
+37
 
 405.30
 
@@ -2210,57 +2437,6 @@ RO/AGS 2022090
 Element
 
 Beschluss Inkrafttreten Änderung
-
-Quelle
-Publikation
-Erstfassung
-BO/Abl. 27/2012
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-eingefügt
-RO/AGS 2022090
-geändert
-RO/AGS 2022090
-geändert
-RO/AGS 2022090
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-eingefügt
-RO/AGS 2022090
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-Titel geändert RO/AGS 2022090
-geändert
-RO/AGS 2022090
-geändert
-RO/AGS 2022090
-eingefügt
-RO/AGS 2022090
-eingefügt
-RO/AGS 2022090
-Titel geändert RO/AGS 2022090
-geändert
-RO/AGS 2020129
-geändert
-RO/AGS 2022090
-eingefügt
-RO/AGS 2020129
-eingefügt
-RO/AGS 2020129
-geändert
-RO/AGS 2020011
 
 Erlass
 Ingress
@@ -2360,7 +2536,58 @@ Art. 21 Abs. 1
 
 18.12.2019 01.01.2020
 
-35
+38
+
+Quelle
+Publikation
+Erstfassung
+BO/Abl. 27/2012
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+eingefügt
+RO/AGS 2022090
+geändert
+RO/AGS 2022090
+geändert
+RO/AGS 2022090
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+eingefügt
+RO/AGS 2022090
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+Titel geändert RO/AGS 2022090
+geändert
+RO/AGS 2022090
+geändert
+RO/AGS 2022090
+eingefügt
+RO/AGS 2022090
+eingefügt
+RO/AGS 2022090
+Titel geändert RO/AGS 2022090
+geändert
+RO/AGS 2020129
+geändert
+RO/AGS 2022090
+eingefügt
+RO/AGS 2020129
+eingefügt
+RO/AGS 2020129
+geändert
+RO/AGS 2020011
 
 405.30
 Element
@@ -2477,8 +2704,6 @@ Art. 29 Abs. 5
 
 18.12.2019 01.01.2020
 
-36
-
 Quelle
 Publikation
 geändert
@@ -2532,67 +2757,13 @@ geändert
 RO/AGS 2020011
 geändert
 RO/AGS 2020011
+
+39
 
 405.30
 Element
 
 Beschluss Inkrafttreten Änderung
-
-Quelle
-Publikation
-eingefügt
-RO/AGS 2020011
-eingefügt
-RO/AGS 2020011
-eingefügt
-RO/AGS 2020011
-geändert
-RO/AGS 2022090
-geändert
-RO/AGS 2022090
-geändert
-RO/AGS 2022090
-eingefügt
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-eingefügt
-RO/AGS 2020011
-Titel geändert RO/AGS 2022090
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020129
-geändert
-RO/AGS 2022090
-geändert
-RO/AGS 2020129
-geändert
-RO/AGS 2020129
-geändert
-RO/AGS 2020129
-geändert
-RO/AGS 2022090
-geändert
-RO/AGS 2020129
-geändert
-RO/AGS 2022090
 
 Art. 29 Abs. 6
 
@@ -2702,7 +2873,63 @@ Art. 36 Abs. 1, c), 1.
 
 30.11.2022 01.01.2023
 
-37
+40
+
+Quelle
+Publikation
+eingefügt
+RO/AGS 2020011
+eingefügt
+RO/AGS 2020011
+eingefügt
+RO/AGS 2020011
+geändert
+RO/AGS 2022090
+geändert
+RO/AGS 2022090
+geändert
+RO/AGS 2022090
+eingefügt
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+eingefügt
+RO/AGS 2020011
+Titel geändert RO/AGS 2022090
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020129
+geändert
+RO/AGS 2022090
+geändert
+RO/AGS 2020129
+geändert
+RO/AGS 2020129
+geändert
+RO/AGS 2020129
+geändert
+RO/AGS 2022090
+geändert
+RO/AGS 2020129
+geändert
+RO/AGS 2022090
 
 405.30
 Element
@@ -2805,8 +3032,6 @@ Art. 42b
 
 30.11.2022 01.01.2023
 
-38
-
 30.11.2022 01.01.2023
 30.11.2022 01.01.2023
 30.11.2022 01.01.2023
@@ -2869,36 +3094,13 @@ eingefügt
 RO/AGS 2022090
 eingefügt
 RO/AGS 2022090
+
+41
 
 405.30
 Element
 
 Beschluss Inkrafttreten Änderung
-
-Quelle
-Publikation
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-Titel geändert RO/AGS 2020129
-aufgehoben
-RO/AGS 2020011
-geändert
-BO/Abl. 13/2016,
-8/2015
-aufgehoben
-RO/AGS 2020011
-aufgehoben
-RO/AGS 2020011
-aufgehoben
-RO/AGS 2020011
-geändert
-RO/AGS 2020011
-geändert
-RO/AGS 2020129
 
 Art. 45 Abs. 1
 
@@ -2916,6 +3118,30 @@ Art. 48
 
 23.12.2020 01.01.2021
 
+Art. 48
+
+08.05.2024 01.09.2024
+
+Art. 48 Abs. 2bis
+
+08.05.2024 01.09.2024
+
+Art. 49 Abs. 1
+
+08.05.2024 01.09.2024
+
+Art. 49 Abs. 2
+
+bis
+
+08.05.2024 01.09.2024
+
+Art. 49 Abs. 2
+
+ter
+
+08.05.2024 01.09.2024
+
 Art. 50
 
 18.12.2019 01.01.2020
@@ -2924,9 +3150,33 @@ Art. 50 Abs. 1
 
 16.03.2016 01.08.2015
 
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+
+08.05.2024 01.09.2024
+bis
+
+08.05.2024 01.09.2024
+
 Art. 52
 
 18.12.2019 01.01.2020
+
+Art. 54 Abs. 1
+
+08.05.2024 01.09.2024
+
+Art. 54 Abs. 2bis
+
+08.05.2024 01.09.2024
+
+Art. 54 Abs. 2ter
+
+08.05.2024 01.09.2024
+
+Art. 54 Abs. 3
+
+08.05.2024 01.09.2024
 
 Art. 55
 
@@ -2944,4 +3194,50 @@ Art. 59 Abs. 1
 
 23.12.2020 01.01.2021
 
-39
+42
+
+Quelle
+Publikation
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+Titel geändert RO/AGS 2020129
+Titel geändert RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+aufgehoben
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+aufgehoben
+RO/AGS 2020011
+geändert
+BO/Abl. 13/2016,
+8/2015
+aufgehoben
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+aufgehoben
+RO/AGS 2020011
+aufgehoben
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+eingefügt
+RO/AGS 2024054
+geändert
+RO/AGS 2024054
+aufgehoben
+RO/AGS 2020011
+aufgehoben
+RO/AGS 2020011
+geändert
+RO/AGS 2020011
+geändert
+RO/AGS 2020129

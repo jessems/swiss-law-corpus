@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/244684/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ scolarité obligatoire et de l'enseignement
 secondaire du deuxième degré général et
 professionnel
 (OTSO)
-du 20.06.2012 (état 01.01.2023)
+du 20.06.2012 (état 01.09.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais;
@@ -1312,20 +1312,78 @@ le chargé de cours bénéficie d’un tarif horaire basé sur la classe de trai
 Il bénéficie des dispositions des articles 40 à 42 de la présente ordonnance.
 2
 
+Pour les chargés de cours dont l’horaire hebdomadaire à plein temps
+n’est pas de 23 périodes, le tarif horaire est calculé proportionnellement. *
+2bis
+
 6 Enseignement primaire
 Art. 49
+1
 
 Remplaçants
 
-Les tarifs des périodes de remplacement sont définis dans l'annexe de la
-présente ordonnance.
-1
+…*
 
 S'il dispose des titres et diplômes requis pour l’enseignement qu’il dispense, le remplaçant perçoit un traitement correspondant aux 90 pour cent
 de la classe de traitement usuelle (y compris la part du 13 e salaire, parts
 d'expérience et droit aux vacances) attribuée à un enseignant diplômé engagé à l'année. Dans le cas contraire, le traitement d'un remplaçant non diplô mé correspond aux 60 pour cent de la classe de traitement usuelle attribuée
 à un enseignant diplômé engagé à l'année.
 2
+
+Si le remplaçant est en dernière année de formation dans une Haute
+Ecole Pédagogique, il perçoit un traitement correspondant aux 80 pour cent
+de la classe de traitement usuelle attribuée à un enseignant diplômé engagé
+à l’année. *
+2bis
+
+Si le remplaçant est au bénéfice d’un diplôme pour enseigner dans le Secondaire du premier degré et/ou du deuxième degré, il perçoit un traitement
+correspondant aux 80 pour cent de la classe de traitement usuelle attribuée
+à un enseignant diplômé dans le primaire engagé à l’année. *
+2ter
+
+25
+
+405.30
+Degré scolaire/Titre
+
+Titre reconnu pour l’enseignement
+primaire
+
+En troisième
+année de
+formation
+HEP-VS
+
+Titre recon- Non diplônu dans l’en- mé, y comseignement pris les étudu Secondiants en
+daire du pre- première et
+mier ou du
+deuxième
+deuxième
+année de
+degré
+formation à
+la HEP-VS
+
+Primaire (1H- 90 pour cent
+8H)
+de la classe
+de traitement
+usuelle
+
+80 pour cent
+de la classe
+de traitement
+usuelle
+
+80 pour cent
+de la classe
+de traitement
+usuelle
+
+60 pour cent
+de la classe
+de traitement
+usuelle
 
 Si la durée du même remplacement en cours d'année scolaire est égale ou
 supérieure à 19 semaines effectives, le remplaçant reçoit le traitement fixé
@@ -1341,23 +1399,101 @@ Art. 50 *
 
 …
 
-25
-
-405.30
 7 Enseignement secondaire du premier degré
 Art. 51
+1
 
 Remplaçants
 
-Les tarifs des périodes de remplacement sont définis dans l'annexe de la
-présente ordonnance.
-1
+…*
 
 S'il dispose des titres et diplômes requis pour l’enseignement qu’il dispense, le remplaçant perçoit un traitement correspondant aux 90 pour cent
 de la classe de traitement usuelle (y compris la part du 13 e salaire, parts
 d'expérience et droit aux vacances) attribuée à un enseignant diplômé engagé à l'année. Dans le cas contraire, le traitement d'un remplaçant non diplô mé correspond aux 60 pour cent de la classe de traitement usuelle attribuée
 à un enseignant diplômé engagé à l'année.
 2
+
+Le traitement des remplaçants pour les situations qui ne sont pas mentionnées dans l’alinéa 2 est défini dans le tableau ci-dessous. *
+2bis
+
+26
+
+405.30
+Degré
+scolaire/
+Titre
+
+Titre requis dans
+une
+branche
+enseignable/
+Avec formation
+pédagogique reconnue
+
+Titre reTitre requis sans quis dans
+branche
+une
+enseibranche
+gnable/
+enseiAvec For- gnable /
+mation
+Pas de
+pédagoformation
+gique re- pédagoconnue
+gique
+OU Titre
+reconnu
+pour l’enseignement dans
+un autre
+degré
+d'enseignement
+
+Titre requis sans
+branche
+enseignable/
+Pas de
+formation
+pédagogique
+
+Non diplômé ou
+titre inférieur au
+titre requis/Pas
+de formation pédagogique
+
+Enseignement du
+Secondaire du
+premier
+degré
+
+90 pour
+cent de la
+classe de
+traitement
+usuelle
+
+80 pour
+cent de la
+classe de
+traitement
+usuelle
+
+70 pour
+cent de la
+classe de
+traitement
+usuelle
+
+60 pour
+cent de la
+classe de
+traitement
+usuelle
+
+80 pour
+cent de la
+classe de
+traitement
+usuelle
 
 En principe, les décharges (titulaires, activités parascolaires et culturelles,
 etc.) accordées aux maîtres remplacés ne sont pas payées aux remplaçants. Dans les cas particuliers, à la demande de la direction, le Service
@@ -1373,6 +1509,9 @@ par semaine, ils ne reçoivent aucune rémunération pour les trois premières
 périodes effectuées au cours d'un semestre.
 4
 
+27
+
+405.30
 Si la durée du même remplacement en cours d'année scolaire est égale ou
 supérieure à 19 semaines effectives, le remplaçant reçoit le traitement fixé
 par la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14
@@ -1381,11 +1520,8 @@ septembre 2011. Le calcul rectificatif se fait à la fin du remplacement.
 
 Art. 52 *
 
-26
-
 …
 
-405.30
 8 Enseignement secondaire du deuxième degré
 Art. 53
 
@@ -1412,12 +1548,11 @@ formation professionnelle est prévu.
 3
 
 Art. 54
+1
 
 Remplaçants
 
-Les tarifs des périodes de remplacement sont définis dans l'annexe de la
-présente ordonnance.
-1
+…*
 
 S'il dispose des titres et diplômes requis pour l’enseignement qu’il dispense, le remplaçant perçoit un traitement correspondant aux 90 pour cent
 de la classe de traitement usuelle attribuée à un enseignant diplômé engagé
@@ -1427,12 +1562,98 @@ part du 13e salaire, parts d'expérience et droit aux vacances) attribuée à un
 enseignant diplômé engagé à l'année.
 2
 
+28
+
+405.30
+Le traitement des remplaçants pour les situations qui ne sont pas mentionnées dans l’alinéa 2 est défini dans le tableau ci-dessous. *
+2bis
+
+Degré
+scolaire/
+Titre
+
+Titre requis dans
+une
+branche
+enseignable/
+Avec formation
+pédagogique reconnue
+
+Titre reTitre requis sans quis dans
+branche
+une
+enseibranche
+gnable/
+enseiAvec For- gnable /
+mation
+Pas de
+pédagoformation
+gique re- pédagoconnue
+gique
+OU Titre
+reconnu
+pour l’enseignement dans
+un autre
+degré
+d'enseignement
+
+Titre requis sans
+branche
+enseignable/
+Pas de
+formation
+pédagogique
+
+Non diplômé ou
+titre inférieur au
+titre requis/Pas
+de formation pédagogique
+
+Enseignement du
+Secondaire du
+deuxième
+degré général et
+professionnel
+
+90 pour
+cent de la
+classe de
+traitement
+usuelle
+
+80 pour
+cent de la
+classe de
+traitement
+usuelle
+
+70 pour
+cent de la
+classe de
+traitement
+usuelle
+
+60 pour
+cent de la
+classe de
+traitement
+usuelle
+
+80 pour
+cent de la
+classe de
+traitement
+usuelle
+
+Pour les remplaçants dont l’horaire hebdomadaire à plein temps n’est pas
+de 23 périodes, le tarif horaire est calculé proportionnellement. *
+2ter
+
 En principe, les décharges accordées aux maîtres remplacés ne sont pas
-payées aux remplaçants. Dans les cas particuliers, à la demande de la direction, le Service de l'enseignement ou le Service de la formation et de
-l'orientation professionnelle décide si ces périodes de décharge sont partiellement ou totalement rétribuées.
+payées aux remplaçants. Dans les cas particuliers, à la demande de la direction, le Service de l'enseignement ou le Service de la formation professionnelle décide si ces périodes de décharge sont partiellement ou totalement rétribuées. *
 3
 
-27
+29
 
 405.30
 Les enseignants des écoles secondaires du deuxième degré engagés pour
@@ -1480,7 +1701,7 @@ pas l'objet d'ordonnances, de règlements ou de décisions spécifiques, sont
 applicables par analogie les dispositions de la loi sur le traitement du personnel de l’Etat du Valais du 12 novembre 1982 et l’ordonnance y relative.
 1
 
-28
+30
 
 405.30
 Art. 59
@@ -1507,7 +1728,7 @@ des écoles primaires, du cycle d’orientation et des écoles secondaires du
 deuxième degré du 30 septembre 1983.
 2
 
-29
+31
 
 405.30
 
@@ -1614,7 +1835,7 @@ Art. 27 al. 2, b)
 
 Art. 27 al. 2, c)
 
-30
+32
 
 Modification
 
@@ -1872,7 +2093,7 @@ RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020011
 
-31
+33
 
 405.30
 Adoption
@@ -2043,7 +2264,7 @@ Art. 15 al. 1bis
 
 introduit
 
-32
+34
 
 Source
 publication
@@ -2272,7 +2493,7 @@ RO/AGS 2022090
 RO/AGS 2022090
 RO/AGS 2022090
 
-33
+35
 
 405.30
 Adoption
@@ -2344,36 +2565,122 @@ Art. 42b
 
 introduit
 
-30.11.2022 01.01.2023
-30.11.2022 01.01.2023
+08.05.2024 01.09.2024
 
-34
+Art. 48
 
 titre modifié
+
+08.05.2024 01.09.2024
+
+Art. 48 al. 2bis
+
+introduit
+
+08.05.2024 01.09.2024
+
+Art. 49 al. 1
+
+abrogé
+
+08.05.2024 01.09.2024
+
+30.11.2022 01.01.2023
+30.11.2022 01.01.2023
+
+titre modifié
+
+RO/AGS 2022090
+
+introduit
+
+RO/AGS 2022090
+
+introduit
+
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+
+Art. 49 al. 2
+
+introduit
+
+08.05.2024 01.09.2024
+
+Art. 49 al. 2
+
+ter
+
+introduit
+
+08.05.2024 01.09.2024
+
+Art. 51 al. 1
+
+08.05.2024 01.09.2024
+
+Art. 51 al. 2
+
+08.05.2024 01.09.2024
+
+Art. 54 al. 1
+
+08.05.2024 01.09.2024
+
+abrogé
+introduit
+abrogé
+
+Art. 54 al. 2
+
+bis
+
+introduit
+
+08.05.2024 01.09.2024
+
+Art. 54 al. 2
+
+ter
+
+introduit
+
+08.05.2024 01.09.2024
+
+Art. 54 al. 3
+
+36
+
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+
+introduit
+
+bis
+
+bis
 
 Source
 publication
 RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
 
-introduit
-
-RO/AGS 2022090
-
-introduit
-
-RO/AGS 2022090
-
-introduit
-
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
-RO/AGS 2022090
+modifié
 
 405.30
 
@@ -2536,7 +2843,7 @@ RO/AGS 2020129
 modifié
 RO/AGS 2020011
 
-35
+37
 
 405.30
 Elément
@@ -2705,7 +3012,7 @@ Art. 29 al. 5
 
 modifié
 
-36
+38
 
 Adoption
 
@@ -2944,7 +3251,7 @@ RO/AGS 2022090
 RO/AGS 2020129
 RO/AGS 2022090
 
-37
+39
 
 405.30
 Elément
@@ -3117,7 +3424,7 @@ titre modifié
 RO/AGS 2022090
 RO/AGS 2022090
 
-38
+40
 
 Adoption
 
@@ -3189,6 +3496,43 @@ Art. 48
 
 titre modifié
 
+08.05.2024 01.09.2024
+
+titre modifié
+
+08.05.2024 01.09.2024
+
+introduit
+
+Art. 48
+Art. 48 al. 2
+
+bis
+
+Art. 49 al. 1
+
+modifié
+
+08.05.2024 01.09.2024
+
+abrogé
+
+Art. 49 al. 2
+
+bis
+
+08.05.2024 01.09.2024
+
+introduit
+
+Art. 49 al. 2
+
+ter
+
+08.05.2024 01.09.2024
+
+introduit
+
 Art. 50
 
 18.12.2019 01.01.2020
@@ -3201,11 +3545,51 @@ Art. 50 al. 1
 
 modifié
 
+Art. 51 al. 1
+
+08.05.2024 01.09.2024
+
+abrogé
+
+Art. 51 al. 2bis
+
+08.05.2024 01.09.2024
+
+introduit
+
 Art. 52
 
 18.12.2019 01.01.2020
 
 abrogé
+
+Art. 54 al. 1
+
+08.05.2024 01.09.2024
+
+abrogé
+
+Art. 54 al. 2
+
+bis
+
+08.05.2024 01.09.2024
+
+introduit
+
+Art. 54 al. 2
+
+ter
+
+08.05.2024 01.09.2024
+
+introduit
+
+Art. 54 al. 3
+
+08.05.2024 01.09.2024
+
+modifié
 
 Art. 55
 
@@ -3231,8 +3615,6 @@ Art. 59 al. 1
 
 modifié
 
-modifié
-
 Source
 publication
 RO/AGS 2022090
@@ -3242,13 +3624,24 @@ RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020129
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
 RO/AGS 2020011
 BO/Abl. 13/2016,
 8/2015
+RO/AGS 2024054
+RO/AGS 2024054
 RO/AGS 2020011
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
+RO/AGS 2024054
 RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020011
 RO/AGS 2020129
 
-39
+41
