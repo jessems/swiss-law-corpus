@@ -1,314 +1,191 @@
 ---
 jurisdiction: "NE"
 number: "631.011"
-title: "Règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal"
+title: "Règlement concernant les remises d’impôt"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238607/fr"
+version: "2024-09-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.011.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11414"
-format: "pdf"
+format: "portal-html"
 ---
 
-631.011
-1er
-novembre
-2000
+23 octobre 2024
 
-Règlement
-concernant le traitement des demandes
-en remise des impôts directs cantonal et communal
+Règlement concernant les remises d’impôt
 
-Etat au
-1er mars 2024
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
-sur la proposition du conseiller d'Etat, chef du Département des finances et des
-affaires sociales,
-arrête:
-
-CHAPITRE PREMIER
-Dispositions générales
-But de la
-procédure de
-remise
+[^1]
 
-Article premier 1La procédure de remise a pour but de contribuer durablement
-à l'assainissement de la situation économique du contribuable par la
-renonciation à titre exceptionnel, de tout ou partie de la créance d'impôt. La
-remise doit profiter au contribuable lui-même, et non à ses créanciers.
-2
+État au 1<sup>er</sup> septembre 2024
 
-La procédure de remise ne remplace pas les voies de droit existantes ni ne peut
-modifier les taxations entrées en force.
-Liberté
-d'appréciation
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Art. 2 Le contribuable n'a pas un droit à la remise, laquelle relève de la liberté
-d'appréciation de l'autorité.
+vu la loi sur les contributions directes (LCdir), du 21 mars 2000[^2] ;
 
-Fondement de la Art. 32)
-décision de remise
+sur la proposition de la conseillère d'État, cheffe du Département de la formation, des finances et de la digitalisation,
 
-1
-
-L'autorité de remise fonde sa décision sur l'examen de la situation
-économique du contribuable, considérée dans son ensemble. Est déterminante
-à cet égard la situation du contribuable au moment où la décision est prise.
-L’autorité examine en outre si des restrictions du train de vie du contribuable
-sont indiquées et si elles peuvent ou auraient pu être exigées. De telles
-restrictions sont en principe considérées comme raisonnables si les dépenses
-en question dépassent le minimum vital au sens de la législation sur la poursuite
-pour dettes et la faillite (art. 93 de la loi fédérale sur la poursuite pour dettes et
-la faillite (LP), du 11 avril 18893)).
-2
-
-3
+arrête :
 
-Si le contribuable était en mesure, au moment de l'échéance, de s'acquitter de
-la somme due dans un délai convenable, l'autorité de remise en tient compte.
-Département
-compétent
+# Chapitre premier Dispositions générales
 
-Art. 44) 1Le Département de la formation, des finances et de la digitalisation (ciaprès: le département) est compétent pour statuer sur les demandes en remise.
+###### Article premier Objet
 
-FO 2000 No 85
-1) RSN 631.0
-2) Teneur selon A du 4 juillet 2022 (FO 2022 N° 27), avec effet au 1er juillet 2022
-3) RS 281.1
-4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-
-1
-
-631.011
-2
-
-Sa décision porte sur les remises d'impôts, cantonal et communal.
+Le présent règlement désigne les autorités compétentes et précise les conditions d’octroi, les motifs de refus ainsi que la procédure de remise.
 
-3
+###### Art. 2 Fondement de la décision de remise
 
-Il consulte, au préalable, la commune, l'office de perception de l'Etat, cas
-échéant, l'autorité de taxation.
-Instruction
+<sup>1</sup> L’autorité de remise fonde sa décision sur la situation économique de la ou du contribuable, considérée dans son ensemble (revenu et fortune). Est déterminante à cet égard la situation au moment où la décision est prise.
 
-Art. 5 L'office de perception compétent est chargé de l'instruction de la
-demande.
+<sup>2</sup> L’autorité examine en outre si des restrictions du train de vie de la ou du contribuable sont indiquées et si elles peuvent ou auraient pu être exigées. De telles restrictions sont en principe considérées comme raisonnables si les dépenses en question dépassent le minimum vital au sens de la législation sur la poursuite pour dettes et la faillite (art. 93 de la loi fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril 1889[^3]), complété par les tranches payées de l’impôt courant.
 
-CHAPITRE 2
-Demande en remise
-Objet de la
-demande
+<sup>3</sup> Si la ou le contribuable était en mesure, au moment de l’échéance, de s’acquitter de la somme due dans un délai convenable, l’autorité de remise en tient compte.
 
-Art. 6
+<sup>4</sup> La procédure de remise ne remplace pas les voies de droit existantes ni ne peut modifier les taxations entrées en force.
 
-1
+###### Art. 3 Autorités de remise – a) décision
 
-Peuvent uniquement faire l'objet d'une demande en remise:
+<sup>1</sup> Le département en charge de l’autorité fiscale (ci-après : le département) est compétent pour statuer sur les demandes en remise sous réserve de l’alinéa 2.
 
-a) les impôts dont le solde est d'un montant supérieur à 100 francs;
-b) les intérêts;
-c) les frais de poursuites.
-2
+<sup>2</sup> L’autorité fiscale cantonale est compétente pour statuer dans les cas suivants :
 
-Ces montants doivent être fixés par une décision entrée en force et ne doivent
-pas encore avoir été payés.
-Lieu du dépôt et
-forme de la
-demande
+- a) la remise porte sur un montant total (comprenant impôt, intérêt et amende) inférieur à 1'000 francs ;
+- b) en cas d’irrecevabilité de la demande.
 
-Art. 75) 1La demande en remise, motivée par écrit et accompagnée des
-moyens de preuves nécessaires, doit être adressée au département.
-2
+###### Art. 4 b) instruction
 
-Le requérant doit exposer dans sa demande la situation de dénuement dans
-laquelle il est tombé et montrer que le paiement de l'impôt, des intérêts ou des
-frais de poursuite aurait pour lui des conséquences très dures.
+<sup>1</sup> L’autorité fiscale cantonale est chargée de l’instruction de toutes les demandes en remise.
 
-CHAPITRE 3
-Motif de la remise
-Dénuement
+<sup>2</sup> Elle consulte, au préalable, la commune et l’office du contentieux et du désendettement.
 
-Art. 86)
+###### Art. 5 Demande en remise – a) objet
 
-1
+<sup>1</sup> Peuvent uniquement faire l’objet d’une demande en remise :
 
-Le dénuement est le motif de la remise.
+- a) des impôts, y compris des rappels d’impôts ;
+- b) des intérêts ;
+- c) des amendes pour une contravention.
 
-2
+<sup>2</sup> Ces montants doivent avoir été fixés par une décision entrée en force et ne doivent pas encore avoir été payés.
 
-Il y a dénuement lorsque le paiement partiel ou complet du montant dû
-représenterait pour le contribuable un sacrifice disproportionné par rapport à sa
-capacité financière.
-3
+<sup>3</sup> Peuvent encore être présentées après paiement :
 
-Il y a disproportion lorsque la dette fiscale ne peut pas être payée dans un
-avenir plus ou moins rapproché, bien que le train de vie du contribuable ait été
-ramené au minimum vital au sens de la législation sur la poursuite pour dettes
-et la faillite (art. 93 LP).
-Simples
-fluctuations du
-revenu, cession
-volontaire de
-sources du revenu
-ou d'éléments de
-la fortune
+- a) les demandes en remise dans les cas d’imposition à la source ;
+- b) les demandes en remise pour lesquelles un paiement a été fait sous réserve.
 
-Art. 9 1Les simples fluctuations du revenu du contribuable sont périodiquement
-prises en compte lors de la taxation et ne constituent pas un motif de remise.
-2
+###### Art. 6 b) motivation
 
-Lorsque le contribuable a volontairement cédé des sources de son revenu ou
-des éléments de sa fortune, la diminution du revenu ou de la fortune ne sera pas
-prise en considération lors de l'examen de la demande en remise.
+La ou le contribuable doit exposer dans sa demande la situation de dénuement dans laquelle il se trouve et montrer que le paiement de l’impôt, de l’intérêt et de l’amende aurait pour lui des conséquences très dures.
 
-5)
+# Chapitre DEUXIÈME
 
-6)
+# Conditions et motifs de refus
 
-2
+###### Art. 7 Dénuement des personnes physiques
 
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013 N°
-22) avec effet immédiat
-Teneur selon A du 4 juillet 2022 (FO 2022 N° 27), avec effet au 1er juillet 2022
+<sup>1</sup> Une personne physique est dans le dénuement (art. 242, al. 1 LCdir) :
 
-631.011
-CHAPITRE 4
-Remise dans les procédures de liquidation et d'exécution forcée
-Remise au stade
-de la poursuite
+- a) lorsque ses moyens financiers ne suffisent pas à subvenir au minimum vital au sens de la LP; ou
+- b) lorsque la totalité du montant dû est disproportionnée par rapport à sa capacité financière.
 
-Art. 10 L'autorité de remise n'entre pas en matière sur une demande en remise
-déposée après l'envoi de la réquisition de poursuite.
+<sup>2</sup> Il y a disproportion par rapport à la capacité financière en particulier lorsque la dette fiscale ne peut pas être payée intégralement dans un avenir plus ou moins rapproché, bien que le train de vie du contribuable ait été réduit dans les limites du raisonnable.
 
-Faillite, concordat,
-liquidation
+<sup>3</sup> La réduction du train de vie est raisonnablement exigible lorsque les frais liés au train de vie dépassent le minimum vital au sens de la LP, complété par les tranches payées de l’impôt courant.
 
-Art. 11 1Si le contribuable qui demande la remise est sur le point de conclure
-un concordat ou si la faillite est imminente, sa demande en remise est rejetée.
-2
+###### Art. 8 Causes de dénuement pour les personnes physiques
 
-Si le requérant se trouve en liquidation, sa demande est rejetée.
+<sup>1</sup> Sont en particulier considérées comme causes conduisant à une situation de dénuement pour une personne physique :
 
-Rachat d'actes de
-défaut de biens
+- a) une aggravation sensible et durable de la situation économique de la personne depuis l’année fiscale à la laquelle se rapporte la demande en remise, en raison :
+  - 1. de charges extraordinaires découlant de l’entretien de la famille ou d’obligations d’entretien ;
+  - 2. de coûts élevés de maladie, d’accident ou de soins qui ne sont pas supportés par des tiers ; ou
+  - 3. d’un chômage prolongé.
+- b) un surendettement important dû à des dépenses extraordinaires qui ont leur origine dans la situation personnelle de la personne et pour lesquelles elle n’a pas à répondre.
 
-Art. 12 Les principes de la remise ne sont pas applicables en matière de rachat
-d'actes de défaut de biens.
+<sup>2</sup> Si la situation de dénuement est due à d’autres causes, l’autorité de remise ne peut renoncer aux prétentions légales du canton et des communes au bénéfice d’autres créanciers. Lorsque d’autres créanciers renoncent à tout ou partie de leurs créances, une remise peut être accordée dans les mêmes proportions dans la mesure où cela contribue à un assainissement durable de la situation économique de la personne (art. 242, al. 2 LCdir).
 
-Remise en
-présence d'actes
-de défaut de biens
+<sup>3</sup> Les pertes de revenu et les dépenses déjà prises en compte dans la taxation ou le calcul de l’impôt ne sont pas reconnues comme étant des causes de dénuement. Cela vaut en particulier pour les fluctuations usuelles du revenu du contribuable.
 
-Art. 13 Si les collectivités publiques détiennent un ou plusieurs actes de défaut
-de biens à l'encontre du contribuable, la remise est conditionnée au rachat du
-ou des actes de défaut de biens.
+###### Art. 9 Dénuement et causes de dénuement pour les personnes morales
 
-CHAPITRE 5
-Cas particuliers
-Taxation d'office
+<sup>1</sup> Une personne morale est dans le dénuement lorsqu’elle doit être assainie.
 
-Art. 14 L'autorité de remise n'entre pas en matière sur une demande en remise
-déposée après le prononcé d'une taxation d'office.
+<sup>2</sup> Pour les personnes morales, une perte en capital ou un surendettement sont considérés comme des causes de dénuement, s’ils mettent en danger leur existence économique et des emplois.
 
-Remise sur
-Art. 157)
-demande du fonds
-de
-désendettement
-CHAPITRE 6
+<sup>3</sup> Lorsque les détentrices et détenteurs de parts fournissent des prestations d’assainissement et que d’autres créanciers renoncent à tout ou partie de leurs créances, une remise peut être accordée dans les mêmes proportions que les renonciations de créances dans la mesure où cela contribue à un assainissement durable de la situation économique (art. 242, al. 2 LCdir).
 
-Décès du requérant
-Art. 16
+<sup>4</sup> La remise de l’impôt est refusée si l’assainissement est nécessaire en raison de l’octroi d’avantages appréciables en argent, en particulier sur des distributions de bénéfices ouvertes ou dissimulées, ou si la personne morale n’était pas dotée d’un capital propre suffisant.
 
-1
+# Chapitre TROISIÈME
 
-Le décès du contribuable rend caduque la demande en remise.
+# Remise dans les procédures de liquidation et d’exécution forcée
 
-2
+###### Art. 10 Faillite, concordat judiciaires, liquidation
 
-Les héritiers (art. 14 LCdir) peuvent déposer une demande en remise aux
-conditions fixées à l'article 242 LCdir.
+<sup>1</sup> Si la ou le contribuable est sur le point de conclure un concordat judiciaire ou si sa faillite est imminente, sa demande en remise est rejetée. L’autorité de remise accorde à la ou au contribuable un sursis à la perception des créances fiscales pour lui permettre de prendre les mesures en vue de l’assainissement. Le sursis est accordé jusqu’à ce que la situation économique soit clarifiée, pour plus de six mois uniquement lorsque des circonstances exceptionnelles le justifient.
 
-CHAPITRE 7
-Collaboration du requérant
-Renseignements
+<sup>2</sup> En cas de concordat judiciaire, l’office du contentieux et du désendettement peut adhérer au concordat (art. 305 LP). L’extinction et le caractère exécutoire de la créance fiscale se déterminent suivant les dispositions de la LP relatives au concordat ou à la faillite. La procédure de remise devient sans objet.
 
-Art. 17 1Le requérant est tenu de renseigner de manière exhaustive l'autorité
-de remise sur sa situation économique.
-2
+<sup>3</sup> Si la personne requérante se trouve en liquidation, sa demande est rejetée.
 
-Si le requérant néglige de collaborer, l'autorité de remise n'entre pas en matière
-sur sa demande.
-Moyens d'enquête
-de l'autorité de
-remise
+###### Art. 11 Concordat extrajudiciaire et règlement amiable des dettes
 
-Art. 18 L'autorité de remise dispose de tous les moyens d'enquête prévus par
-la loi.
+L’office du contentieux et du désendettement peut adhérer à un concordat extrajudiciaire ou à un règlement amiable des dettes si la majorité des autres créanciers de même rang y adhère également et si les créances qu’ils représentent constituent au moins la moitié de la totalité des créances de la troisième classe (art. 219 LP). La part non couverte du montant de l’impôt est considérée comme remise.
 
-7)
+###### Art. 12 Rachat d’acte de défaut de biens
 
-Abrogé par A du 1er décembre 2021 (RSN 831.30; FO 2021 N° 48) avec effet au 1er janvier
-2022
+<sup>1</sup> L’office du contentieux et du désendettement est compétent pour traiter les demandes de rachat d’actes de défaut de biens, après préavis de l’autorité de remise.
 
-3
+<sup>2</sup> Le rachat au-dessous de la valeur nominale est admis :
 
-631.011
-CHAPITRE 8
-Décision
-Décision
+- a) dans la mesure où la remise partielle de la dette fiscale semble justifiée ; ou
+- b) lorsque les circonstances laissent présumer que la dette fiscale ne pourra pas être payée complètement dans un avenir plus ou moins rapproché.
 
-Art. 19 1L'autorité de remise admet la demande en remise, soit totalement, soit
-partiellement ou la rejette, ou la déclare irrecevable.
-2
+<sup>3</sup> Lorsqu’un acte de défaut de biens est racheté, la créance fiscale s’éteint.
 
-Si, en procédure de remise, il est possible de tenir compte de la situation du
-requérant par le biais de facilités de paiements (art. 240 LCdir) plutôt que par
-une remise, l'autorité de remise rejettera, totalement ou partiellement, la
-demande et recommandera à l'autorité de perception compétente d'accorder
-des facilités de paiements.
-Gratuité
+# Chapitre QUATRIÈME
 
-Art. 20 La procédure de remise est gratuite.
+# Décès du requérant
 
-CHAPITRE 9
-Perception de l'impôt
-Art. 21
-l'impôt.
+###### Art. 13
 
-1
+<sup>1</sup> Le décès de la ou du contribuable rend caduque la demande en remise.
 
-Le dépôt d'une demande en remise ne suspend pas la perception de
+<sup>2</sup> Les héritiers (art. 14 LCdir) peuvent déposer une demande en remise aux conditions fixées aux articles 242 et suivants LCdir.
 
-2
+# CHAPITRE CINQUIÈME
 
-Lorsqu'un montant d'impôt est remis entièrement ou partiellement, la collectivité
-publique renonce définitivement, dans cette mesure, à sa créance, à l'intérêt et
-aux frais de sommations.
+# Décision
 
-CHAPITRE 10
-Dispositions finales
-Entrée en vigueur
-et exécution
+###### Art. 14
 
-Art. 228)
+<sup>1</sup> L’autorité de remise admet la demande en remise, soit totalement, soit partiellement ou la rejette, ou la déclare irrecevable.
 
-1
+<sup>2</sup> Si en procédure de remise, il est possible de tenir compte de la situation de la personne requérante par le biais de facilités de paiement (art. 240 LCdir) plutôt que par une remise, l’autorité de remise rejettera, totalement ou partiellement, la demande et recommandera à l’autorité fiscale d’accorder des facilités de paiements.
 
-Le présent règlement entrera en vigueur le 1er janvier 2001.
+# CHAPITRE SIXIÈME
 
-2
+# Perception de l’impôt
 
-Le département est chargé de veiller à l'exécution du présent règlement qui
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 15
 
-8)
+<sup>1</sup> Le dépôt d’une demande en remise ne suspend pas la perception de l’impôt.
 
-4
+<sup>2</sup> Lorsqu’un montant d’impôt est remis entièrement ou partiellement, la collectivité publique renonce définitivement, dans cette mesure, à l’impôt, à l’intérêt et à l’amende.
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+# CHAPITRE SEPTIÈME
+
+# Dispositions finales
+
+###### Art. 16 Abrogation
+
+Le règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal, du 1<sup>er</sup> novembre 2000[^4], est abrogé.
+
+###### Art. 17 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent règlement entre en vigueur avec effet rétroactif au 1<sup>er</sup> septembre 2024.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2024 No 43
+[^2]: RSN 631.0
+[^3]: RS 281.1
+[^4]: FO 2000 N° 85
