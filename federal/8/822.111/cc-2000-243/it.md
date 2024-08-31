@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20240401-it-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20240901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>concernente la legge sul lavoro
 
 (OLL 1)
 
-del 10 maggio 2000 (Stato 1° aprile 2024)
+del 10 maggio 2000 (Stato 1° settembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -985,7 +985,8 @@ La SECO, nell’ambito della sua attività di vigilanza e di esecuzione, gestisc
 - c. la banca dati inerente al diritto del lavoro, che contiene informazioni generali sul diritto pubblico e privato del lavoro;
 - d. la banca dati inerente all’esecuzione, gestita dalla Commissione federale di coordinamento per la sicurezza sul lavoro (CFSL), che contiene in particolare dati sull’attività d’ispezione degli organi d’esecuzione della legge e della LAINF;
 - e. le ispezioni alle aziende;
-- f. la gestione degli indirizzi.
+- f. la gestione degli indirizzi;
+- g.[^51] l’adempimento dei compiti secondo l’articolo 24*a* dell’ordinanza 3 del 18 agosto 1993[^52] concernente la legge sul lavoro.
 
 <sup>2</sup>
 
@@ -1003,9 +1004,18 @@ Il sistema può inoltre contenere:
 - a. i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi d’esercizio nell’ambito della procedura di cui all’articolo 7 capoverso 4 della legge;
 - b. i verbali delle ispezioni delle aziende;
 - c. il motivo dell’iscrizione;
-- d. le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze penali.
+- d. le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze penali;
+- e.[^53]
+  in relazione alle sostanze e ai preparati (prodotti chimici) secondo la legge del 15 dicembre 2000[^54] sui prodotti chimici (LPChim):
+  - 1. una lista dei prodotti chimici depositati e impiegati nell’azienda, comprese le attività che implicano tali prodotti, nonché i nomi dei lavoratori che svolgono tali attività,
+  - 2. le informazioni sulle disposizioni per l’utilizzazione dei prodotti chimici impiegati nell’azienda, sui pericoli e sui rischi che essi comportano, sull’esposizione a tali prodotti, sulle misure di protezione adottate e da adottare, in particolare concernenti i prodotti chimici assoggettati all’obbligo di annuncio di cui all’articolo 48 dell’ordinanza del 5 giugno 2015[^55] sui prodotti chimici (OPChim) nonché i divieti secondo l’allegato 1.17 dell’ordinanza del 18 maggio 2005[^56] sulla riduzione dei rischi inerenti ai prodotti chimici,
+  - 3.
+    i seguenti dati non confidenziali provenienti dal registro delle sostanze e dei preparati di cui all’articolo 27 LPChim che possono essere richiamati in modo automatizzato:
+    - – i dati secondo l’articolo 73 capoverso 5 OPChim
+    - – i dati secondo l’articolo 34 capoverso 1 dell’ordinanza del 18 maggio 2005[^57] sui biocidi
+    - – i dati secondo l’articolo 52 capoverso 3 dell’ordinanza del 12 maggio 2010[^58] sui prodotti fitosanitari.
 
-###### Art. 86[^51] Sistemi di informazione e di documentazione dei Cantoni (art. 44b LL)
+###### Art. 86[^59] Sistemi di informazione e di documentazione dei Cantoni (art. 44b LL)
 
 <sup>1</sup> L’autorità cantonale, nell’ambito della sua attività di vigilanza e di esecuzione, gestisce un sistema di informazione e di documentazione per le aziende industriali.
 
@@ -1017,7 +1027,7 @@ Il sistema contiene per ogni azienda industriale:
 - b. l’indicazione delle lettere dell’articolo 5 capoverso 2 della legge in base alle quali è stata assoggettata l’azienda;
 - c. i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi d’esercizio.
 
-###### Art. 87[^52] Scambio di dati e sicurezza dei dati (art. 44 cpv. 2, 44a e 44b LL)
+###### Art. 87[^60] Scambio di dati e sicurezza dei dati (art. 44 cpv. 2, 44a e 44b LL)
 
 <sup>1</sup> Le autorità della Confederazione e dei Cantoni responsabili dell’esecuzione della legge o della LAINF si scambiano reciprocamente i dati se ciò è necessario per l’adempimento dei loro compiti legali. L’autorità cantonale comunica immediatamente alla SECO in particolare i dati di cui all’articolo 86 capoverso 2 lettere a e b.
 
@@ -1033,11 +1043,11 @@ Il sistema contiene per ogni azienda industriale:
 
 <sup>2</sup> I dati concernenti persone devono essere distrutti cinque anni dopo la scadenza della loro validità, sempreché non debbano essere consegnati all’Archivio federale. Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione, ricerca o statistica.
 
-###### Art. 89[^53] Protezione dei dati (art. 33 LPD, 44–46 LL)
+###### Art. 89[^61] Protezione dei dati (art. 33 LPD, 44–46 LL)
 
 I diritti delle persone interessate, segnatamente il diritto di accesso, rettifica e distruzione, sono retti dalle disposizioni della LPD, nella misura in cui la LL non contiene disposizioni contrarie.
 
-###### Art. 90[^54] Disposizione penale
+###### Art. 90[^62] Disposizione penale
 
 Il perseguimento penale per violazioni della protezione dei dati e dell’obbligo di accesso è disciplinato dalla LPD.
 
@@ -1047,7 +1057,7 @@ Il perseguimento penale per violazioni della protezione dei dati e dell’obblig
 
 ###### Art. 91
 
-L’ordinanza 1 del 14 gennaio 1966[^55] concernente la legge sul lavoro è abrogata.
+L’ordinanza 1 del 14 gennaio 1966[^63] concernente la legge sul lavoro è abrogata.
 
 ## Sezione 2: Disposizioni transitorie
 
@@ -1055,7 +1065,7 @@ L’ordinanza 1 del 14 gennaio 1966[^55] concernente la legge sul lavoro è abro
 
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo 2003.
 
-###### Art. 93[^56]
+###### Art. 93[^64]
 
 ## Sezione 3: Entrata in vigore
 
@@ -1063,7 +1073,7 @@ I permessi concernenti la durata del lavoro rilasciati in virtù del diritto ant
 
 <sup>1</sup> La presente ordinanza, fatto salvo il capoverso 2, entra in vigore il 1° agosto 2000.
 
-<sup>2</sup> Le disposizioni del capitolo ottavo sulla protezione dei dati e la gestione dei dati (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali[^57].
+<sup>2</sup> Le disposizioni del capitolo ottavo sulla protezione dei dati e la gestione dei dati (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali[^65].
 
 Allegato
 
@@ -1153,7 +1163,7 @@ lavoro notturno e domenicale per il servizio degli impianti di trattamento termi
 
 ## 14. Costruzione di strade e di gallerie nonché trivellazioni in profondità:
 
-lavoro notturno e domenicale per effettuare, su mandato delle autorità, i seguenti lavori non contemplati nell’articolo 48*a* dell’ordinanza 2 del 10 maggio 2000[^58] concernete la legge sul lavoro:
+lavoro notturno e domenicale per effettuare, su mandato delle autorità, i seguenti lavori non contemplati nell’articolo 48*a* dell’ordinanza 2 del 10 maggio 2000[^66] concernete la legge sul lavoro:
 
 - – lavori di risanamento e di sistemazione su strade fortemente trafficate;
 - – lavori di avanzamento, di sistemazione e di sicurezza a gallerie e cunicoli in fase di costruzione o esistenti;
@@ -1225,11 +1235,19 @@ al massimo 12 impieghi all’anno di notte o di domenica per i rendiconti mensil
 [^48]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1347).
 [^49]: Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3381).
 [^50]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
-[^51]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
-[^52]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
-[^53]: Nuovo testo giusta l’all. 2 n. II 110 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^54]: Nuovo testo giusta l’all. 2 n. II 110 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^55]: [RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
-[^56]: Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^57]: RU 2000 1891. Questa L è entrata in vigore il 1° set. 2000.
-[^58]: RS 822.112
+[^51]: Introdotta dal n. I dell’O del 19 giu. 2024, in vigore dal 1° set. 2024 (RU 2024 316).
+[^52]: RS 822.113
+[^53]: Introdotta dal n. I dell’O del 19 giu. 2024, in vigore dal 1° set. 2024 (RU 2024 316).
+[^54]: RS 813.1
+[^55]: RS 813.11
+[^56]: RS 814.81
+[^57]: RS 813.12
+[^58]: RS 916.161
+[^59]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
+[^60]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 2399).
+[^61]: Nuovo testo giusta l’all. 2 n. II 110 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^62]: Nuovo testo giusta l’all. 2 n. II 110 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^63]: [RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
+[^64]: Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^65]: RU 2000 1891. Questa L è entrata in vigore il 1° set. 2000.
+[^66]: RS 822.112
