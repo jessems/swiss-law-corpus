@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2024-05-11"
-source: "https://www.lexfind.ch/tolv/239437/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 05: Loi générale relative au personnel de l’administration cantonal
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 11 mai 2024
+Dernières modifications au 1er septembre 2024
 
 Loi générale relative au
 personnel de l’administration
@@ -113,7 +113,7 @@ l’accomplissement des tâches dévolues de façon durable à l’administratio
 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre
 l’accomplissement de tâches dévolues occasionnellement à l’administration ou aux établissements, ou le
 remplacement temporaire du titulaire d’une fonction permanente.
-4 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration. (11)
+4 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration.(11)
 5 Cette inscription fait notamment l’objet d’une publication dans les quotidiens genevois selon les procédures
 arrêtées par le Conseil d’Etat.(11)
 6 Les rapports de service sont régis par des dispositions statutaires. (11)
@@ -209,7 +209,7 @@ de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer l
 normes énoncées dans la loi sur les traitements.
 3 La commission de gestion du pouvoir judiciaire peut déléguer au secrétaire général du pouvoir judiciaire la
 compétence de procéder à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution
-compte tenu des normes énoncées dans la loi sur les traitements. (12)
+compte tenu des normes énoncées dans la loi sur les traitements.(12)
 4 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder
 à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes
 énoncées dans la loi sur les traitements.(12)
@@ -238,12 +238,12 @@ Art. 15(9) Domicile
 1 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut exiger des
 membres du personnel occupant une fonction permanente et qui sont au bénéfice d’un engagement de durée
 indéterminée l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment
-quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service. (12)
+quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.(12)
 2 Le Conseil d’Etat peut déléguer cette compétence aux départements et à la chancellerie d’Etat agissant
 d’entente avec l’office du personnel de l’Etat.
 3 La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du
 pouvoir judiciaire.(12)
-4 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement. (12)
+4 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement.(12)
 
 Titre III
 
@@ -297,7 +297,7 @@ pouvoir judiciaire.(12)
 départements et de la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat pour les
 membres du personnel n’ayant pas la qualité de fonctionnaire. (12)
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de
-l’établissement pour les membres du personnel n’ayant pas la qualité de fonctionnaire. (12)
+l’établissement pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(12)
 Art. 18
 Non-licenciement d’une femme enceinte
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent
@@ -334,7 +334,7 @@ Source SILGENEVE PUBLIC, 5
 rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du pouvoir ...
 réinsertion professionnels et de rechercher si un autre poste au sein de l'administration cantonale correspond
 aux capacités de l'intéressé. Les modalités sont fixées par règlement.
-Art. 21A(35) Convention de départ
+Art. 21A(36) Convention de départ
 1 L’autorité compétente et le fonctionnaire peuvent convenir par accord écrit de la fin des rapports de service
 lorsque leur continuation n’est plus compatible avec le bon fonctionnement de l’administration.
 2 Une indemnité de départ, qui tiendra notamment compte du traitement de base, des années de service et des
@@ -352,7 +352,7 @@ c) la disparition durable d'un motif d'engagement.
 Art. 23(9) Suppression d’un poste
 1 Lorsque, pour des motifs de réorganisation ou de restructuration du service, un poste occupé par un membre
 du personnel régulier est supprimé, le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le
-conseil d'administration peut résilier les rapports de travail. (12)
+conseil d'administration peut résilier les rapports de travail.(12)
 2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel régulier
 un autre poste correspondant à ses capacités.
 3 Le membre du personnel régulier est entendu.
@@ -383,9 +383,9 @@ Retraite et invalidité
 Art. 25
 Retraite
 1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année.
-2 Afin de conserver la collaboration d’un membre de son personnel difficilement remplaçable à brève échéance,
-et avec son accord, le Conseil d’Etat ou le conseil d’administration peut autoriser, dans des cas exceptionnels,
-la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.(16)
+2 Un membre du personnel peut, à sa demande, cesser ses rapports de service au-delà de l’âge limite, mais
+pas au-delà de 67 ans. Le Conseil d’Etat ou le conseil d’administration peuvent s’opposer à la cessation des
+rapports de service au-delà de l’âge limite.(35)
 3 Le contrat conclu pour une durée indéterminée prend fin automatiquement. (16)
 Art. 26(12) Invalidité
 1 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut mettre fin
@@ -467,13 +467,13 @@ Recours contre une décision de résiliation des rapports de service
 Source SILGENEVE PUBLIC, 7
 
 rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du pouvoir ...
-1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du
+1 Peut recourir à la chambre administrative de la Cour de justice(21) pour violation de la loi tout membre du
 
 personnel dont les rapports de service ont été résiliés.
-2 (35)
+2 (36)
 3 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose
 
-pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. (35)
+pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. (36)
 4 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre
 administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et
 supérieur à 24 mois du dernier traitement brut à l’exclusion de tout autre élément de rémunération; concernant
@@ -483,12 +483,12 @@ Tout membre du personnel peut recourir à la chambre administrative de la Cour d
 relatives à un certificat de travail le concernant.
 Art. 32
 Procédure
-1 Le recours à la chambre administrative de la Cour de justice (21) contre une sanction disciplinaire doit être exercé
+1 Le recours à la chambre administrative de la Cour de justice(21) contre une sanction disciplinaire doit être exercé
 par une requête écrite, motivée sommairement et accompagnée des pièces justificatives pertinentes.
 2 Un échange d’écriture n’est autorisé qu’exceptionnellement.
 3 La chambre administrative de la Cour de justice (21) ordonne d’entrée de cause et à bref délai la comparution
 personnelle des parties. Elle peut ordonner préalablement la production de pièces.
-4 Les parties font citer leurs témoins par la chambre administrative de la Cour de justice(21). Les enquêtes suivent
+4 Les parties font citer leurs témoins par la chambre administrative de la Cour de justice (21). Les enquêtes suivent
 immédiatement la comparution personnelle.
 5 La chambre administrative de la Cour de justice(21) statue à bref délai.
 6 Le recours à la chambre administrative de la Cour de justice (21) contre une décision de licenciement s’instruit
@@ -597,7 +597,8 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10,
 32. n. : 2C
 33. n. : 8A
 34. n.t. : 2A/1a
-35. n. : 21A; n.t. : 31/3; a. : 31/2
+35. n.t. : 25/2
+36. n. : 21A; n.t. : 31/3; a. : 31/2
 
 11.06.1999
 29.06.2001
@@ -666,6 +667,7 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10,
 29.01.2021
 25.02.2022
 23.03.2023
+23.11.2023
 26.01.2024
 
 01.01.2012
@@ -681,6 +683,7 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10,
 26.03.2022
 30.04.2022
 01.07.2023
+01.09.2024
 11.05.2024
 
 Source SILGENEVE PUBLIC, 9
