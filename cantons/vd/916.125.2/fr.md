@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "916.125.2"
 title: "RÈGLEMENT sur les vins vaudois"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234467/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18379"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 (Actuelle)
-Document généré le : 01.01.2024
+Entrée en vigueur dès le 01.09.2024 (Actuelle)
+Document généré le : 03.09.2024
 
 RÈGLEMENT
 sur les vins vaudois
@@ -1440,6 +1440,57 @@ commerce après une période de vieillissement d'au moins 18 mois pour les vins 
 les vins blancs à partir du 1er octobre de l'année de récolte.
 2 La mention « Grande réserve » n'est pas admise.
 
+Titre Va
+Art. 58b
+
+Comité de direction de l'Office des vins vaudois 10
+Composition 10
+
+1 Le comité de direction de l'Office des vins vaudois est composé de cinq à neuf membres au maximum
+
+dont :
+a.
+
+des représentants des régions viticoles, des producteurs et des encaveurs du canton ;
+
+b.
+
+un représentant de Vaud Promotion ;
+
+c.
+
+des spécialistes, notamment en matière de vente, de distribution et de marketing ;
+
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+10 Modifié par le règlement du 28.08.2024 entré en vigueur le 01.09.2024
+5
+8
+
+20
+
+d.
+
+un représentant de l'État, avec voix consultative.
+
+Art. 58c
+
+Organisation 10
+
+1 Le Conseil d'État nomme les membres du comité et désigne le président pour un mandat de deux ans,
+
+renouvelable.
+
+2 Les articles 54a, alinéas 2 et 3 et 56 de la loi sur l'organisation du Conseil d'État s'appliquent par
+
+analogie.
+
+Art. 58d
+
+Rétribution 10
+
+1 L'article 57 de la loi sur l'organisation du Conseil d'État s'applique par analogie.
+
 Titre VI
 
 Art. 59
@@ -1453,15 +1504,6 @@ Dispositions pénales
 dispositions pénales de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets
 usuels[K] et à la loi relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires
 et les objets usuels[L].
-
-5
-8
-
-Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-20
-
 [K] Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
 [L] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
 
@@ -1489,6 +1531,14 @@ Disposition transitoire 8
 en vigueur du règlement modifiant le règlement du 27 mai 2009 sur les vins vaudois, être encore
 autorisée lorsqu'elle a fait l'objet d'un long usage paisible et que la qualité du vin est égale ou
 supérieure à une AOC.
+
+10
+8
+
+Modifié par le règlement du 28.08.2024 entré en vigueur le 01.09.2024
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+21
 
 Art. 61
 
@@ -1526,17 +1576,15 @@ Les articles 44 à 55 sont entrés en vigueur le 15 novembre 2010 (FAO 19.11.201
 Annexes 3, 4, 7
 1. Liste des cépages_2018
 
-8
 3
 4
 7
 
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
 Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
 Modifié par le règlement du 28.06.2013 entré en vigueur le 01.07.2013
 Modifié par le règlement du 13.07.2018 entré en vigueur le 13.07.2018
 
-21
+22
 
 Liste des cépages_2018
 
