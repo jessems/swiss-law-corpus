@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230752/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/252182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Zuständigkeit für die Genehmigung von
 Gemeindenormen
-Vom 24. Oktober 2017 (Stand 1. Juli 2023)
+Vom 24. Oktober 2017 (Stand 1. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 168 Absatz 2 des Gesetzes vom 28. Mai 19701) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz), *
 beschliesst:
@@ -163,7 +163,8 @@ Reklamen,
 f.
 Parkieren,
 g. * Einbürgerung,
-h. * Stiftungsaufsicht.
+h. * Stiftungsaufsicht,
+i. * frühe Sprachförderung.
 § 7
 Bildungs-, Kultur- und Sportdirektion
 1
@@ -200,8 +201,8 @@ GS 2017.055
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -235,7 +236,7 @@ GS 2017.086
 
 01.04.2022
 
-§ 6 Abs. 1, lit. g.
+§ 6 Abs. 1, Bst. g.
 
 geändert
 
@@ -245,7 +246,7 @@ GS 2021.039
 
 01.04.2022
 
-§ 6 Abs. 1, lit. h.
+§ 6 Abs. 1, Bst. h.
 
 eingefügt
 
@@ -255,7 +256,7 @@ GS 2021.039
 
 01.07.2023
 
-§ 3 Abs. 1, lit. j.
+§ 3 Abs. 1, Bst. j.
 
 geändert
 
@@ -265,7 +266,7 @@ GS 2023.038
 
 01.07.2023
 
-§ 3 Abs. 1, lit. k.
+§ 3 Abs. 1, Bst. k.
 
 eingefügt
 
@@ -275,11 +276,31 @@ GS 2023.038
 
 01.07.2023
 
-§ 4 Abs. 1, lit. d.
+§ 4 Abs. 1, Bst. d.
 
 aufgehoben
 
 GS 2023.038
+
+25.06.2024
+
+01.09.2024
+
+§ 6 Abs. 1, Bst. h.
+
+geändert
+
+GS 2024.032
+
+25.06.2024
+
+01.09.2024
+
+§ 6 Abs. 1, Bst. i.
+
+eingefügt
+
+GS 2024.032
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -289,10 +310,10 @@ GS 2017.055
 
 5
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -320,7 +341,7 @@ geändert
 
 GS 2017.086
 
-§ 3 Abs. 1, lit. j.
+§ 3 Abs. 1, Bst. j.
 
 30.05.2023
 
@@ -330,7 +351,7 @@ geändert
 
 GS 2023.038
 
-§ 3 Abs. 1, lit. k.
+§ 3 Abs. 1, Bst. k.
 
 30.05.2023
 
@@ -340,7 +361,7 @@ eingefügt
 
 GS 2023.038
 
-§ 4 Abs. 1, lit. d.
+§ 4 Abs. 1, Bst. d.
 
 30.05.2023
 
@@ -350,7 +371,7 @@ aufgehoben
 
 GS 2023.038
 
-§ 6 Abs. 1, lit. g.
+§ 6 Abs. 1, Bst. g.
 
 13.04.2021
 
@@ -360,7 +381,7 @@ geändert
 
 GS 2021.039
 
-§ 6 Abs. 1, lit. h.
+§ 6 Abs. 1, Bst. h.
 
 13.04.2021
 
@@ -369,6 +390,26 @@ GS 2021.039
 eingefügt
 
 GS 2021.039
+
+§ 6 Abs. 1, Bst. h.
+
+25.06.2024
+
+01.09.2024
+
+geändert
+
+GS 2024.032
+
+§ 6 Abs. 1, Bst. i.
+
+25.06.2024
+
+01.09.2024
+
+eingefügt
+
+GS 2024.032
 
 * Änderungstabellen am Schluss des Erlasses
 
