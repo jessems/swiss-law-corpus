@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242826/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/253881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,15 +16,14 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Direktion für Inneres und Justiz für die
 zentralen Personendatensammlungen (PDS DV DIJ)
-vom 24.09.2021 (Stand 01.01.2024)
+vom 24.09.2021 (Stand 01.09.2024)
 
 Die Direktion für Inneres und Justiz des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)2) und Artikel 11 Absatz 1 der Verordnung vom
 20. Januar 2021 über die Zentrale Personenverwaltung (ZPV V)3),
 beschliesst:
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Direktionsverordnung regelt die Antrags- und Zugriffsrechte sowie den
 Zugriff über Systeme auf zentrale Personendatensammlungen nach Artikel 4
@@ -34,8 +33,7 @@ Absatz 1 Buchstabe b PDSG.
 Sie beinhaltet die Berechtigungsregeln der Direktion für Inneres und Justiz für
 die Gemeinderegistersysteme-Plattform (GERES-Plattform) und die Zentrale
 Personenverwaltung (ZPV) nach Artikel 18 GERES V und Artikel 11 ZPV V.
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Diese Verordnung gilt für die folgenden Einheiten der Direktion für Inneres
 und Justiz:
@@ -76,8 +74,7 @@ ZPV im Anhang 2.
 3
 Die Benutzerkonten der berechtigten Einheiten, Funktionen und Systeme
 werden anhand der Anhänge 1 und 2 erstellt.
-Art. 3
-Inkrafttreten
+Art. 3 Inkrafttreten
 1
 Diese Direktionsverordnung tritt am 1. November 2021 in Kraft.
 
@@ -97,6 +94,7 @@ Beschluss
 20.12.2021
 31.03.2022
 04.12.2023
+31.07.2024
 
 Inkrafttreten
 01.11.2021
@@ -104,6 +102,7 @@ Inkrafttreten
 01.02.2022
 01.05.2022
 01.01.2024
+01.09.2024
 
 Element
 Erlass
@@ -111,9 +110,11 @@ Anhang 1
 Anhang 2
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -125,6 +126,7 @@ BAG-Fundstelle
 22-001
 22-032
 23-110
+24-037
 
 152.053.2
 
@@ -136,6 +138,7 @@ Erlass
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 
 Beschluss
@@ -143,6 +146,7 @@ Beschluss
 20.12.2021
 31.03.2022
 04.12.2023
+31.07.2024
 20.12.2021
 
 Inkrafttreten
@@ -150,10 +154,12 @@ Inkrafttreten
 01.02.2022
 01.05.2022
 01.01.2024
+01.09.2024
 01.02.2022
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -164,6 +170,7 @@ BAG-Fundstelle
 22-001
 22-032
 23-110
+24-037
 22-001
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
@@ -186,12 +193,13 @@ x
 x
 x
 x
+Kt.
 
 1 Kantonales Jugendamt KJA
 
-1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleitung und Stellvertretung der Abteilung Finanzen und Ressourcen
+1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleitung und Stellvertretung KJA
 
-Kt.
+aktiv
 
 Art. 14 KDSG2, gesperrte Personen einsehen
 
@@ -244,7 +252,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.2-A1
 
-(01.01.2024)
+(01.09.2024)
 
 Berechtigungsregeln der DIJ für die GERES-Plattform
 
@@ -254,13 +262,31 @@ GERES V
 1.1.2 Abteilung Recht und Adoption
 Zweck: Auskunftserteilung im Sinne von Artikel 268d
 ZGB1
+1.1.3 Abteilung Aufsicht und Leistungscontrolling
+Zweck: Erteilung einer Bewilligung zur Aufnahme eines
+Pflegekindes im Sinne der PAVO2
 
 1
 
+2
+
 SR 210
+SR 211.222.338
+x
+
+x
+
+x
+x
+
+x
+x
 x
 5 J.
 Kt.
+
+Kt.
+aktiv
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
@@ -280,6 +306,9 @@ Alter
 Datenraum
 
 Mutationsrecht
+Historisierung
+
+x
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
@@ -294,10 +323,6 @@ Standardprofil 8: KS-Massnahmen
 Standardprofil 7: ES-Massnahmen
 
 Standardprofil 6: ZEMIS-Nummer
-
-Historisierung
-
-x
 
 Standardprofil 5: Ausländerrecht
 
@@ -414,7 +439,32 @@ Basisprofil
 3
 152.053.2-A1
 
+Alter
+
+Geschlecht
+
+Staatsangehörigkeit
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Kt.
+
 Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+5 J.
+
+Kt.
 
 Alle
 
@@ -423,7 +473,7 @@ Alle
 Alle
 
 aktiv,
-weggezogen
+weg-
 
 Alle
 
@@ -442,8 +492,6 @@ zur vollständigen Abbildung von Personendossiers
 im Kundenportal des ASV (Kundenonlineservice
 KOS)
 - Entwicklung, Wartung, Betrieb und Support:
-o PPF: Zinitrionic
-o KOS: Nexplore
 
 X
 
@@ -462,33 +510,8 @@ X
 X
 
 X
-
-5 J.
-
-Kt.
-
-Alle
-
-Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
-
-Alle
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
-
-Geschlecht
-
-Alle
-
-Personenstatus (aktiv, weggezogen, verstorben)
-
-Alter
-
-Kt.
-
-Staatsangehörigkeit
 
 Datenraum
 
@@ -536,6 +559,12 @@ Standardprofil 2: Heimatort / Staatsangehörigkeit
 Standardprofil 1: AHV - Nummer
 
 4
+
+5
+
+152.053.2-A1
+o PPF: Zinitrionic
+o KOS: Nexplore
 
 3 Grundbuchämter
 3.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Leitung und Stellvertretung kantonales Grundbuchamt; Delegation an Leitungen der regionalen Ämter bzw. Dienststellen-Leiterinnen und Leiter
@@ -637,18 +666,16 @@ Standardprofil 4: Bevölkerungsbewegung
 
 Standardprofil 3: Zivilstandsangaben
 
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
 Basisprofil
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
 
-Standardprofil 2: Heimatort / Staatsangehörigkeit
-
-152.053.2-A1
-
 Standardprofil 1: AHV - Nummer
 
-5
+gezogen
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
@@ -772,6 +799,7 @@ Datenraum
 
 Alter
 Geschlecht
+
 Konfession
 Staatsangehörigkeit
 
@@ -851,6 +879,7 @@ x
 x
 
 Geschlecht
+
 Konfession
 Staatsangehörigkeit
 
@@ -859,7 +888,7 @@ Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
 5 J.
-Kt
+Kt.
 Alle
 Alle
 Alle
@@ -995,7 +1024,9 @@ Basisprofil
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
 
-7.1.1 Personen mit Eintrag im bernischen Notariatsregister des Kantons Bern; diplomierte Notariatsfachangestellte; Kanzleipersonal
+7.1.1 Personen mit Eintrag im Notariatsregister des
+Kantons Bern; diplomierte Notariatsfachangestellte;
+Kanzleipersonal
 Zweck: Erfüllung hauptberuflicher Aufgaben; Sicherstellung der korrekten Anmeldung der Urschriften in Bezug
 auf die Personendaten beim Grundbuch- oder Handelsregisteramt
 x
@@ -1075,12 +1106,14 @@ Datum Version
 01.02.2022
 01.05.2022
 01.01.2024
+01.09.2024
 
 Datum Stellungnahme
 14.09.2021
 09.12.2021
 31.03.2022
 20.11.2023
+05.07.2024
 
 1
 
