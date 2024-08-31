@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Legge federale del 17 dicembre 2004 sulla sorveglianza delle imprese di assicurazione (Legge sulla sorveglianza degli assicuratori, LSA)"
 short: "LSA"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2005-734-20240101-it-xml-3.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2005-734-20240901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla sorveglianza delle imprese di assicurazione
 
 (Legge sulla sorveglianza degli assicuratori, LSA)
 
-del 17 dicembre 2004 (Stato 1° gennaio 2024)
+del 17 dicembre 2004 (Stato 1° settembre 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -53,7 +53,7 @@ Non sottostanno alla sorveglianza secondo la presente legge:
 - a. le imprese di assicurazione con sede all’estero che praticano in Svizzera soltanto la riassicurazione;
 - b. le imprese di assicurazione sottostanti a una sorveglianza speciale in virtù del diritto federale, entro i limiti di tale sorveglianza; sono considerati tali in particolare gli istituti di previdenza iscritti nel registro della previdenza professionale;
 - b<sup>bis</sup>.[^7] le imprese statali o garantite dallo Stato di assicurazione contro i rischi delle esportazioni estere;
-- . gli intermediari assicurativi che hanno un rapporto di dipendenza con uno stipulante, per quanto curino unicamente gli interessi di quest’ultimo e delle società da questo dominate;
+- c. gli intermediari assicurativi che hanno un rapporto di dipendenza con uno stipulante, per quanto curino unicamente gli interessi di quest’ultimo e delle società da questo dominate;
 - d. [^8]
   le società cooperative di assicurazione esistenti il 1° gennaio 1993:
   - 1. che hanno sede in Svizzera,
@@ -545,9 +545,24 @@ Il Consiglio federale emana disposizioni:
 
 <sup>2</sup> La regola di cui al capoverso 1 prevale sull’accordo di cui all’articolo 31*a*.[^61]
 
-###### Art. 31a[^62] Accordo tra imprese di assicurazione
+###### Art. 31a[^62] Disciplinamento dell’attività degli intermediari assicurativi nel settore dell’assicurazione complementare a quella sociale contro le malattie
 
-Le imprese di assicurazione possono stipulare un accordo che disciplini la pubblicità telefonica, la rinuncia alle prestazioni dei call center e la fissazione di limiti all’indennizzo dell’attività degli intermediari.
+<sup>1</sup>
+
+Le imprese di assicurazione possono concludere un accordo che disciplini, nel settore dell’assicurazione complementare a quella sociale contro le malattie:
+
+- a. la pubblicità telefonica;
+- b. la rinuncia alle prestazioni dei call center;
+- c. il divieto di pubblicità telefonica rivolta alle persone che non sono mai state assicurate presso di loro o che non lo sono più da tempo;
+- d. la formazione degli intermediari assicurativi;
+- e. la limitazione della rimunerazione dell’attività degli intermediari assicurativi;
+- f. la redazione e la firma di un verbale per i colloqui di consulenza.
+
+<sup>2</sup> Su richiesta delle imprese di assicurazione che rappresentano insieme almeno il 66 per cento dei premi degli stipulanti, il Consiglio federale può, per via di ordinanza, conferire carattere obbligatorio generale al disciplinamento dei punti di cui al capoverso 1 lettere c–f. Il disciplinamento dev’essere conforme alla legislazione e l’importo della rimunerazione di cui al capoverso 1 lettera e dev’essere stabilito secondo le regole dell’economia. Prima di conferire il carattere di obbligatorietà il Consiglio federale sente le imprese di assicurazione.
+
+<sup>3</sup> Il Consiglio federale determina nell’ordinanza di cui al capoverso 2 le infrazioni penali al disciplinamento a cui è stato conferito carattere obbligatorio.
+
+<sup>4</sup> Sono fatte salve le disposizioni relative alla protezione dagli abusi.
 
 ###### Art. 32 Assicurazione della protezione giuridica
 
@@ -644,13 +659,15 @@ Il Consiglio federale emana prescrizioni concernenti:
 
 ###### Art. 38 Esame delle tariffe soggette ad approvazione
 
-Nella procedura d’approvazione la FINMA esamina in base ai calcoli tariffali presentatile dagli istituti d’assicurazione se i premi previsti sono stabiliti entro limiti tali da garantire, da un lato, la solvibilità dei singoli istituti d’assicurazione e, dall’altro, la protezione degli assicurati contro gli abusi. È fatto salvo l’articolo 33 capoverso 3.
+<sup>1</sup> Nella procedura d’approvazione la FINMA esamina in base ai calcoli tariffali presentatile dagli istituti d’assicurazione se i premi previsti sono stabiliti entro limiti tali da garantire, da un lato, la solvibilità dei singoli istituti d’assicurazione e, dall’altro, la protezione degli assicurati contro gli abusi. È fatto salvo l’articolo 33 capoverso 3.
+
+<sup>2</sup> Se un’impresa di assicurazione non rispetta un disciplinamento a cui è stato conferito carattere obbligatorio secondo l’articolo 31*a* capoverso 2, la FINMA può rifiutarsi di approvarne le tariffe, ordinare l’adeguamento delle tariffe esistenti e adottare provvedimenti conservativi secondo l’articolo 51.[^67]
 
 ###### Art. 39 Prestazioni minime
 
 Le imprese di assicurazione cui è stata trasferita la proprietà dei beni degli istituti di previdenza da esse istituiti e dipendenti da esse sotto il profilo economico o organizzativo devono fornire almeno le prestazioni previste dalla previdenza professionale obbligatoria.
 
-## Sezione 7:[^67] Assicurazioni sulla vita qualificate
+## Sezione 7:[^68] Assicurazioni sulla vita qualificate
 
 ###### Art. 39a Definizione
 
@@ -680,7 +697,7 @@ Le indicazioni comprendono in particolare:
 - d. i costi dell’assicurazione;
 - e. le informazioni riguardanti le autorizzazioni e le approvazioni connesse all’assicurazione.
 
-<sup>3</sup> Se un’assicurazione sulla vita qualificata comprende uno strumento finanziario ai sensi dell’articolo 3 lettera a della legge del 15 giugno 2018[^68] sui servizi finanziari (LSerFi), nel foglio informativo di base per l’assicurazione sulla vita qualificata devono essere fornite le indicazioni essenziali riguardanti il relativo strumento finanziario. Se il foglio informativo di base per lo strumento finanziario è a disposizione dello stipulante, è consentito rinviarvi. È parimenti lecito rinviare ai documenti redatti in virtù di una normativa estera, se sono equivalenti al foglio informativo di base secondo l’articolo 59 capoverso 2 LSerFi.
+<sup>3</sup> Se un’assicurazione sulla vita qualificata comprende uno strumento finanziario ai sensi dell’articolo 3 lettera a della legge del 15 giugno 2018[^69] sui servizi finanziari (LSerFi), nel foglio informativo di base per l’assicurazione sulla vita qualificata devono essere fornite le indicazioni essenziali riguardanti il relativo strumento finanziario. Se il foglio informativo di base per lo strumento finanziario è a disposizione dello stipulante, è consentito rinviarvi. È parimenti lecito rinviare ai documenti redatti in virtù di una normativa estera, se sono equivalenti al foglio informativo di base secondo l’articolo 59 capoverso 2 LSerFi.
 
 ###### Art. 39d Requisiti
 
@@ -748,7 +765,7 @@ Le imprese di assicurazione e gli intermediari assicurativi tengono una document
 
 <sup>3</sup> Su richiesta degli stipulanti, essi rendono inoltre conto della valutazione e dell’evoluzione degli strumenti finanziari compresi nelle assicurazioni sulla vita qualificate e degli eventuali costi connessi.
 
-# Capitolo 4:[^69] Intermediari assicurativi
+# Capitolo 4:[^70] Intermediari assicurativi
 
 ###### Art. 40 Definizione
 
@@ -775,8 +792,8 @@ Sono iscritti nel registro se forniscono la prova che:
 
 Non sono iscritti nel registro gli intermediari assicurativi non vincolati:
 
-- a. nei confronti dei quali è stata emessa una condanna penale per un reato intenzionale secondo gli articoli 86 e 87 della presente legge o che sono iscritti nel casellario giudiziale per reati contro il patrimonio secondo gli articoli 137–172<sup>ter</sup> del Codice penale[^70]; o
-- b. nei confronti dei quali è stato ordinato un divieto di esercizio della professione o di esercizio dell’attività secondo, rispettivamente, gli articoli 33 e 33*a* della legge del 22 giugno 2007[^71] sulla vigilanza dei mercati finanziari (LFINMA).
+- a. nei confronti dei quali è stata emessa una condanna penale per un reato intenzionale secondo gli articoli 86 e 87 della presente legge o che sono iscritti nel casellario giudiziale per reati contro il patrimonio secondo gli articoli 137–172<sup>ter</sup> del Codice penale[^71]; o
+- b. nei confronti dei quali è stato ordinato un divieto di esercizio della professione o di esercizio dell’attività secondo, rispettivamente, gli articoli 33 e 33*a* della legge del 22 giugno 2007[^72] sulla vigilanza dei mercati finanziari (LFINMA).
 
 <sup>4</sup> Il Consiglio federale definisce i requisiti per l’assicurazione di responsabilità civile professionale e fissa l’ammontare minimo delle garanzie finanziarie. Può delegare alla FINMA il disciplinamento dei dettagli di natura tecnica.
 
@@ -861,24 +878,24 @@ Se ricevono un compenso dagli stipulanti, gli intermediari assicurativi non vinc
 La FINMA:
 
 - a. vigila sul rispetto della legislazione in materia di assicurazione e di sorveglianza;
-- b.[^72] controlla che le imprese di assicurazione e gli intermediari assicurativi godano di buona reputazione e garantiscano l’esecuzione degli obblighi derivanti dalla presente legge;
+- b.[^73] controlla che le imprese di assicurazione e gli intermediari assicurativi godano di buona reputazione e garantiscano l’esecuzione degli obblighi derivanti dalla presente legge;
 - c. vigila sul rispetto del piano d’esercizio;
 - d. vigila affinché le imprese di assicurazione siano solvibili, costituiscano le riserve tecniche nel rispetto delle prescrizioni e amministrino e investano gli elementi patrimoniali in modo regolare;
-- e. vigila sull’esecuzione regolare della liquidazione dei sinistri disciplinata nelle disposizioni della legge del 19 dicembre 1958[^73] sulla circolazione stradale concernenti l’assicurazione di responsabilità civile per i veicoli a motore;
+- e. vigila sull’esecuzione regolare della liquidazione dei sinistri disciplinata nelle disposizioni della legge del 19 dicembre 1958[^74] sulla circolazione stradale concernenti l’assicurazione di responsabilità civile per i veicoli a motore;
 - f. protegge gli assicurati contro gli abusi compiuti da imprese di assicurazione e da intermediari assicurativi;
 - g. interviene in caso di irregolarità che mettono in pericolo gli interessi degli assicurati.
 
-<sup>2</sup> …[^74]
+<sup>2</sup> …[^75]
 
 <sup>3</sup> Il Consiglio federale emana disposizioni esecutive concernenti i singoli compiti.
 
-###### Art. 47[^75] Diritto di controllo e obbligo di informare in caso di delega di funzioni
+###### Art. 47[^76] Diritto di controllo e obbligo di informare in caso di delega di funzioni
 
 <sup>1</sup> La FINMA può effettuare controlli in qualsiasi momento.
 
-<sup>2</sup> Se un’impresa di assicurazione delega funzioni essenziali ad altre persone fisiche o giuridiche, tali persone sono sottoposte all’obbligo di informazione e di comunicazione ai sensi dell’articolo 29 della legge del 22 giugno 2007[^76] sulla vigilanza dei mercati finanziari.
+<sup>2</sup> Se un’impresa di assicurazione delega funzioni essenziali ad altre persone fisiche o giuridiche, tali persone sono sottoposte all’obbligo di informazione e di comunicazione ai sensi dell’articolo 29 della legge del 22 giugno 2007[^77] sulla vigilanza dei mercati finanziari.
 
-###### Art. 48[^77]
+###### Art. 48[^78]
 
 ###### Art. 49 Pubblicazione di decisioni
 
@@ -886,13 +903,13 @@ La FINMA:
 
 <sup>2</sup> I tribunali svizzeri trasmettono gratuitamente alla FINMA una copia di tutte le sentenze concernenti disposizioni del diritto in materia di contratto d’assicurazione.
 
-###### Art. 50[^78]
+###### Art. 50[^79]
 
-## Sezione 2: Misure di protezione, misure in caso di pericolo di insolvenza e liquidazione [^79]
+## Sezione 2: Misure di protezione, misure in caso di pericolo di insolvenza e liquidazione [^80]
 
-###### Art. 51 Misure di protezione [^80]
+###### Art. 51 Misure di protezione [^81]
 
-<sup>1</sup> Se un’impresa di assicurazione, una società importante del gruppo o del conglomerato o un intermediario assicurativo non rispetta le prescrizioni della presente legge, di un’ordinanza o gli ordini della FINMA oppure se gli interessi degli assicurati paiono altrimenti messi in pericolo, la FINMA adotta le misure di protezione che ritiene necessarie per tutelare gli interessi degli assicurati.[^81]
+<sup>1</sup> Se un’impresa di assicurazione, una società importante del gruppo o del conglomerato o un intermediario assicurativo non rispetta le prescrizioni della presente legge, di un’ordinanza o gli ordini della FINMA oppure se gli interessi degli assicurati paiono altrimenti messi in pericolo, la FINMA adotta le misure di protezione che ritiene necessarie per tutelare gli interessi degli assicurati.[^82]
 
 <sup>2</sup>
 
@@ -905,14 +922,14 @@ La FINMA può in particolare:
 - e. ordinare la realizzazione del patrimonio vincolato;
 - f. esigere la revoca delle persone incaricate della direzione generale, della sorveglianza, del controllo o della gestione oppure del mandatario generale nonché dell’attuario responsabile e vietare loro, per cinque anni al massimo, l’esercizio di qualsiasi attività assicurativa ulteriore;
 - g. stralciare un intermediario assicurativo dal registro di cui all’articolo 42;
-- h.[^82] assegnare elementi patrimoniali dell’impresa di assicurazione al patrimonio vincolato fino a concorrenza dell’importo legale ai sensi dell’articolo 18;
-- i.[^83] ordinare la moratoria e la proroga delle scadenze.
+- h.[^83] assegnare elementi patrimoniali dell’impresa di assicurazione al patrimonio vincolato fino a concorrenza dell’importo legale ai sensi dell’articolo 18;
+- i.[^84] ordinare la moratoria e la proroga delle scadenze.
 
-<sup>3</sup> La FINMA provvede a una pubblicazione adeguata delle misure se è necessario per attuarle o per proteggere terzi. Essa può rinunciare alla loro pubblicazione qualora ciò pregiudicasse lo scopo delle misure ordinate.[^84]
+<sup>3</sup> La FINMA provvede a una pubblicazione adeguata delle misure se è necessario per attuarle o per proteggere terzi. Essa può rinunciare alla loro pubblicazione qualora ciò pregiudicasse lo scopo delle misure ordinate.[^85]
 
-<sup>4</sup> Se la FINMA non decide altrimenti circa il decorso degli interessi, una moratoria ha gli effetti previsti nell’articolo 297 della legge federale dell’11 aprile 1889[^85] sulla esecuzione e sul fallimento (LEF).[^86]
+<sup>4</sup> Se la FINMA non decide altrimenti circa il decorso degli interessi, una moratoria ha gli effetti previsti nell’articolo 297 della legge federale dell’11 aprile 1889[^86] sulla esecuzione e sul fallimento (LEF).[^87]
 
-###### Art. 51a[^87] Misure in caso di pericolo d’insolvenza
+###### Art. 51a[^88] Misure in caso di pericolo d’insolvenza
 
 <sup>1</sup>
 
@@ -936,11 +953,11 @@ Gli strumenti di capitale di terzi approvati dalla FINMA come strumenti di capit
 
 <sup>5</sup> L’esistenza e gli effetti di questi strumenti di capitale di terzi sono attestati in modo trasparente nel quadro della presentazione dei conti.
 
-<sup>6</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 LEF[^88]) e all’avviso al giudice (art. 716*a* cpv. 1 n. 7, 725*a* cpv. 3, 725*b* cpv. 3 e 728*c* cpv. 3 CO[^89]) non sono applicabili alle imprese di assicurazione.
+<sup>6</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 LEF[^89]) e all’avviso al giudice (art. 716*a* cpv. 1 n. 7, 725*a* cpv. 3, 725*b* cpv. 3 e 728*c* cpv. 3 CO[^90]) non sono applicabili alle imprese di assicurazione.
 
 <sup>7</sup> Gli ordini della FINMA riguardano tutti gli elementi patrimoniali dell’impresa di assicurazione con attivi e passivi e le relazioni contrattuali, in Svizzera o all’estero.
 
-###### Art. 51b[^90] Prevalenza degli accordi di compensazione, di valorizzazione e di trasferimento
+###### Art. 51b[^91] Prevalenza degli accordi di compensazione, di valorizzazione e di trasferimento
 
 <sup>1</sup>
 
@@ -952,11 +969,11 @@ Rimangono impregiudicati da tutti gli ordini di cui alle sezioni 2–2*c* del pr
 
 <sup>2</sup> È fatto salvo l’articolo 52*g*.
 
-###### Art. 52[^91] Liquidazione
+###### Art. 52[^92] Liquidazione
 
 La revoca, da parte della FINMA, dell’autorizzazione d’esercizio a un’impresa di assicurazione determina lo scioglimento di quest’ultima. La FINMA designa il liquidatore e ne sorveglia l’attività.
 
-## Sezione 2a:[^92] Risanamento
+## Sezione 2a:[^93] Risanamento
 
 ###### Art. 52a Procedura
 
@@ -984,7 +1001,7 @@ Il piano di risanamento indica come eliminare il pericolo d’insolvenza dell’
 
 ###### Art. 52c Trasferimento del portafoglio o di parti di esso nonché di altre parti dell’impresa di assicurazione
 
-<sup>1</sup> In caso di trasferimento secondo l’articolo 52*b* capoverso 1 lettera a, l’assuntore subentra al posto dell’impresa di assicurazione dopo l’omologazione del piano di risanamento. La legge del 3 ottobre 2003[^93] sulla fusione non è applicabile.
+<sup>1</sup> In caso di trasferimento secondo l’articolo 52*b* capoverso 1 lettera a, l’assuntore subentra al posto dell’impresa di assicurazione dopo l’omologazione del piano di risanamento. La legge del 3 ottobre 2003[^94] sulla fusione non è applicabile.
 
 <sup>2</sup> In casi fondati la FINMA può accordare all’assuntore per un periodo di tempo limitato un allentamento dei requisiti prudenziali previsti in relazione al portafoglio trasferito, se gli interessi degli assicurati rimangono tutelati.
 
@@ -1017,7 +1034,7 @@ La conversione di capitale di terzi in capitale proprio e la riduzione dei credi
 
 - a. il credito capitale e il pagamento degli interessi di strumenti di capitale di terzi approvati dalla FINMA come strumenti di capitale assorbenti il rischio imputabili al capitale sopportante i rischi secondo l’articolo 9*a* o che possono essere presi in considerazione nel capitale previsto secondo l’articolo 9*a*;
 - b. gli altri crediti postergati;
-- c. i crediti della terza classe ai sensi dell’articolo 219 capoverso 4 LEF[^94];
+- c. i crediti della terza classe ai sensi dell’articolo 219 capoverso 4 LEF[^95];
 - d. i crediti derivanti da contratti d’assicurazione per i quali non è prescritto un patrimonio vincolato secondo l’articolo 17;
 - e. i crediti derivanti da contratti d’assicurazione per i quali è prescritto un patrimonio vincolato secondo l’articolo 17, nella misura in cui non sono coperti;
 - f. i crediti della seconda classe ai sensi dell’articolo 219 capoverso 4 LEF;
@@ -1121,7 +1138,7 @@ La FINMA omologa il piano di risanamento segnatamente se esso:
 
 ###### Art. 52m Esercizio di pretese
 
-<sup>1</sup> Non appena la FINMA ha omologato il piano di risanamento, l’impresa di assicurazione ha il diritto di domandare la revocazione di negozi giuridici secondo gli articoli 285–292 LEF[^95].
+<sup>1</sup> Non appena la FINMA ha omologato il piano di risanamento, l’impresa di assicurazione ha il diritto di domandare la revocazione di negozi giuridici secondo gli articoli 285–292 LEF[^96].
 
 <sup>2</sup> Se il piano di risanamento esclude per l’impresa di assicurazione il diritto di domandare la revocazione di negozi giuridici, tale revocazione può essere chiesta da ogni creditore nella misura in cui il piano di risanamento attenti ai suoi diritti.
 
@@ -1131,31 +1148,31 @@ La FINMA omologa il piano di risanamento segnatamente se esso:
 
 <sup>5</sup> Il diritto di domandare la revocazione si prescrive in tre anni dall’omologazione del piano di risanamento.
 
-<sup>6</sup> Per l’esercizio di pretese fondate sulla responsabilità conformemente agli articoli 752–760 CO[^96], i capoversi 1–3 si applicano per analogia.
+<sup>6</sup> Per l’esercizio di pretese fondate sulla responsabilità conformemente agli articoli 752–760 CO[^97], i capoversi 1–3 si applicano per analogia.
 
-## Sezione 2b: Fallimento dell’assicurazione[^97]
+## Sezione 2b: Fallimento dell’assicurazione[^98]
 
-###### Art. 53[^98] Dichiarazione di fallimento
+###### Art. 53[^99] Dichiarazione di fallimento
 
 <sup>1</sup> Se la condizione di cui all’articolo 51*a* capoverso 1 è soddisfatta e non vi è alcuna prospettiva di risanamento o il risanamento è fallito, la FINMA revoca l’autorizzazione all’impresa di assicurazione, dichiara il fallimento e lo rende pubblico.
 
 <sup>2</sup> La FINMA nomina uno o più liquidatori del fallimento. Questi sottostanno alla sua vigilanza e su richiesta le fanno rapporto.
 
-###### Art. 54[^99] Effetti e svolgimento
+###### Art. 54[^100] Effetti e svolgimento
 
-<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^100].
+<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^101].
 
-<sup>2</sup> Il fallimento deve essere liquidato conformemente agli articoli 221–270 LEF. A tal fine la FINMA può, fatte salve le disposizioni della presente sezione, emanare decisioni derogatorie. [^101]
+<sup>2</sup> Il fallimento deve essere liquidato conformemente agli articoli 221–270 LEF. A tal fine la FINMA può, fatte salve le disposizioni della presente sezione, emanare decisioni derogatorie. [^102]
 
-<sup>3</sup> Può disciplinare i particolari della procedura.[^102]
+<sup>3</sup> Può disciplinare i particolari della procedura.[^103]
 
-###### Art. 54a[^103] Crediti degli assicurati derivanti da contratti d’assicurazione
+###### Art. 54a[^104] Crediti degli assicurati derivanti da contratti d’assicurazione
 
-<sup>1</sup> I crediti degli assicurati derivanti da contratti d’assicurazione sono assegnati alla seconda classe secondo l’articolo 219 capoverso 4 LEF[^104], ma vengono soddisfatti dalla massa fallimentare solo dopo tutti gli altri crediti della seconda classe. Tra i crediti non coperti derivanti da contratti d’assicurazione vengono soddisfatti prima i crediti per i quali è prescritto un patrimonio vincolato secondo l’articolo 17 della presente legge e in seguito quelli per i quali non è prescritto un patrimonio vincolato.
+<sup>1</sup> I crediti degli assicurati derivanti da contratti d’assicurazione sono assegnati alla seconda classe secondo l’articolo 219 capoverso 4 LEF[^105], ma vengono soddisfatti dalla massa fallimentare solo dopo tutti gli altri crediti della seconda classe. Tra i crediti non coperti derivanti da contratti d’assicurazione vengono soddisfatti prima i crediti per i quali è prescritto un patrimonio vincolato secondo l’articolo 17 della presente legge e in seguito quelli per i quali non è prescritto un patrimonio vincolato.
 
 <sup>2</sup> I crediti di cui al capoverso 1 che possono essere constatati mediante i libri dell’impresa di assicurazione sono considerati insinuati.
 
-###### Art. 54a<sup>bis</sup>[^105] Patrimonio vincolato
+###### Art. 54a<sup>bis</sup>[^106] Patrimonio vincolato
 
 <sup>1</sup> Il ricavato della realizzazione del patrimonio vincolato serve in primo luogo a coprire i crediti degli assicurati garantiti in virtù dell’articolo 17. L’eccedenza viene ripartita proporzionalmente tra eventuali altri patrimoni vincolati dell’impresa di assicurazione. Un eventuale residuo è versato alla massa fallimentare.
 
@@ -1168,11 +1185,11 @@ Prima del passaggio in giudicato della graduatoria, il liquidatore del falliment
 
 <sup>3</sup> Il liquidatore del fallimento deve chiedere la restituzione dei pagamenti effettuati indebitamente. Se la restituzione non ha luogo, egli risponde soltanto se, all’atto di soddisfare i crediti di cui al capoverso 2, ha agito intenzionalmente o per negligenza grave.
 
-###### Art. 54a<sup>ter</sup>[^106] Strumenti di capitale di terzi assimilabili a capitale proprio
+###### Art. 54a<sup>ter</sup>[^107] Strumenti di capitale di terzi assimilabili a capitale proprio
 
 In caso di fallimento, il credito capitale e il pagamento degli interessi di strumenti di capitale assorbenti il rischio approvati dalla FINMA come strumenti di capitale imputabili al capitale sopportante i rischi secondo l’articolo 9*a* o che possono essere presi in considerazione nel capitale previsto secondo l’articolo 9*a* sono soddisfatti dopo i crediti non postergati e quelli postergati non imputabili al capitale sopportante i rischi secondo l’articolo 9*a* o che non possono essere presi in considerazione nel capitale previsto secondo l’articolo 9*a*.
 
-###### Art. 54b[^107] Assemblea dei creditori e comitato dei creditori
+###### Art. 54b[^108] Assemblea dei creditori e comitato dei creditori
 
 <sup>1</sup>
 
@@ -1183,27 +1200,27 @@ Il liquidatore del fallimento può proporre alla FINMA:
 
 <sup>2</sup> La FINMA non è vincolata alle proposte del liquidatore del fallimento.
 
-###### Art. 54b<sup>bis</sup>[^108] Impegni assunti con le misure di protezione o nella procedura di risanamento
+###### Art. 54b<sup>bis</sup>[^109] Impegni assunti con le misure di protezione o nella procedura di risanamento
 
 Gli impegni che l’impresa di assicurazione ha legittimamente assunto, con l’approvazione della FINMA o di un incaricato dell’inchiesta o del risanamento da essa designato, per la durata delle misure di cui all’articolo 51 capoverso 2 lettere a, b, d, e ed i o durante una procedura di risanamento sono soddisfatti, in caso di fallimento, prima di tutti gli altri.
 
-###### Art. 54c[^109] Ripartizione e chiusura della procedura
+###### Art. 54c[^110] Ripartizione e chiusura della procedura
 
-<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^110] non sono considerati.[^111]
+<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^111] non sono considerati.[^112]
 
-<sup>2</sup> Prima di essere approvati, lo stato di ripartizione e il conto finale sono depositati per dieci giorni per consultazione. L’avviso del deposito e l’approvazione sono pubblicati nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA.[^112]
+<sup>2</sup> Prima di essere approvati, lo stato di ripartizione e il conto finale sono depositati per dieci giorni per consultazione. L’avviso del deposito e l’approvazione sono pubblicati nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA.[^113]
 
 <sup>3</sup> La FINMA prende le disposizioni necessarie per chiudere la procedura. Rende pubblica la chiusura.
 
-## Sezione 2c: Procedura[^113]
+## Sezione 2c: Procedura[^114]
 
-###### Art. 54d[^114] Ricorsi contro l’omologazione del piano di risanamento
+###### Art. 54d[^115] Ricorsi contro l’omologazione del piano di risanamento
 
 <sup>1</sup> Se accoglie il ricorso contro l’omologazione del piano di risanamento, il giudice può unicamente accordare un’indennità.
 
 <sup>2</sup> L’indennità è generalmente accordata sotto forma di azioni, altri diritti di partecipazione, opzioni o buoni di recupero.
 
-###### Art. 54e[^115] Ricorsi di creditori e proprietari in caso di misure di insolvenza
+###### Art. 54e[^116] Ricorsi di creditori e proprietari in caso di misure di insolvenza
 
 <sup>1</sup>
 
@@ -1213,17 +1230,17 @@ Nelle procedure di cui all’articolo 51*a* capoverso 1, i creditori e i proprie
 - b. gli atti di realizzazione;
 - c. l’approvazione dello stato di ripartizione e del conto finale.
 
-<sup>2</sup> Gli atti di realizzazione del liquidatore del fallimento sono considerati atti materiali. Chiunque ha un interesse degno di protezione può esigere al riguardo dalla FINMA una decisione ai sensi dell’articolo 25*a* della legge federale del 20 dicembre 1968[^116] sulla procedura amministrativa (PA).
+<sup>2</sup> Gli atti di realizzazione del liquidatore del fallimento sono considerati atti materiali. Chiunque ha un interesse degno di protezione può esigere al riguardo dalla FINMA una decisione ai sensi dell’articolo 25*a* della legge federale del 20 dicembre 1968[^117] sulla procedura amministrativa (PA).
 
-<sup>3</sup> Il ricorso secondo l’articolo 17 LEF[^117] è escluso in queste procedure.
+<sup>3</sup> Il ricorso secondo l’articolo 17 LEF[^118] è escluso in queste procedure.
 
-###### Art. 54f[^118] Termini
+###### Art. 54f[^119] Termini
 
-<sup>1</sup> Il termine per interporre ricorso contro l’omologazione del piano di risanamento e contro gli atti di realizzazione è di dieci giorni. L’articolo 22*a* PA[^119] non è applicabile.
+<sup>1</sup> Il termine per interporre ricorso contro l’omologazione del piano di risanamento e contro gli atti di realizzazione è di dieci giorni. L’articolo 22*a* PA[^120] non è applicabile.
 
 <sup>2</sup> Il termine per interporre ricorso contro l’omologazione del piano di risanamento decorre dal giorno successivo a quello in cui sono resi noti pubblicamente i principi del piano di risanamento. Il termine per interporre ricorso contro l’approvazione dello stato di ripartizione e del conto finale decorre dal giorno successivo a quello in cui è stata resa nota pubblicamente l’approvazione.
 
-###### Art. 54g[^120] Effetto sospensivo
+###### Art. 54g[^121] Effetto sospensivo
 
 I ricorsi interposti nelle procedure di cui all’articolo 51*a* capoverso 1 non hanno effetto sospensivo. Su domanda, il giudice dell’istruzione può accordare l’effetto sospensivo. La concessione dell’effetto sospensivo è esclusa per ricorsi interposti contro:
 
@@ -1232,11 +1249,11 @@ I ricorsi interposti nelle procedure di cui all’articolo 51*a* capoverso 1 non
 - c. l’omologazione del piano di risanamento;
 - d. l’ordine di fallimento.
 
-###### Art. 54h[^121] Fondo nazionale di garanzia
+###### Art. 54h[^122] Fondo nazionale di garanzia
 
-Se, in seguito all’insolvenza di un’impresa di assicurazione, al Fondo nazionale di garanzia è conferito un compito di cui all’articolo 76 capoverso 4 lettera b della legge federale del 19 dicembre 1958[^122] sulla circolazione stradale, nella procedura di cui all’articolo 51*a* capoverso 1 della presente legge lo stesso Fondo assume la posizione di creditore per tutelare i propri interessi.
+Se, in seguito all’insolvenza di un’impresa di assicurazione, al Fondo nazionale di garanzia è conferito un compito di cui all’articolo 76 capoverso 4 lettera b della legge federale del 19 dicembre 1958[^123] sulla circolazione stradale, nella procedura di cui all’articolo 51*a* capoverso 1 della presente legge lo stesso Fondo assume la posizione di creditore per tutelare i propri interessi.
 
-###### Art. 54i[^123] Riconoscimento di decreti di fallimento e di misure esteri
+###### Art. 54i[^124] Riconoscimento di decreti di fallimento e di misure esteri
 
 <sup>1</sup> La FINMA decide in merito al riconoscimento di decreti di fallimento e di misure di insolvenza pronunciati all’estero nei confronti di imprese di assicurazione.
 
@@ -1244,18 +1261,18 @@ Se, in seguito all’insolvenza di un’impresa di assicurazione, al Fondo nazio
 
 La FINMA può, senza che sia eseguita una procedura in Svizzera, mettere a disposizione della massa di insolvenza estera il patrimonio situato in Svizzera, se nella procedura estera di insolvenza:
 
-- a. i crediti garantiti da pegno e i crediti privilegiati ai sensi dell’articolo 219 LEF[^124] di creditori domiciliati in Svizzera nonché i crediti derivanti da contratti d’assicurazione per i quali è prestata una garanzia ai sensi dell’articolo 17 della presente legge sono trattati in maniera equivalente; e
+- a. i crediti garantiti da pegno e i crediti privilegiati ai sensi dell’articolo 219 LEF[^125] di creditori domiciliati in Svizzera nonché i crediti derivanti da contratti d’assicurazione per i quali è prestata una garanzia ai sensi dell’articolo 17 della presente legge sono trattati in maniera equivalente; e
 - b. gli altri crediti di creditori domiciliati in Svizzera sono presi adeguatamente in considerazione.
 
 <sup>3</sup> Essa può riconoscere anche decreti di fallimento e misure pronunciati nello Stato in cui l’impresa di assicurazione ha la sua sede effettiva.
 
 <sup>4</sup> Se per il patrimonio situato in Svizzera viene eseguita una procedura in Svizzera, nella graduatoria possono essere menzionati anche creditori della terza classe secondo l’articolo 219 capoverso 4 LEF e creditori domiciliati all’estero.
 
-<sup>5</sup> Se l’impresa di assicurazione ha una succursale in Svizzera, la procedura prevista dall’articolo 50 capoverso 1 LEF è ammessa finché la graduatoria secondo l’articolo 172 della legge federale del 18 dicembre 1987[^125] sul diritto internazionale privato (LDIP) passa in giudicato.
+<sup>5</sup> Se l’impresa di assicurazione ha una succursale in Svizzera, la procedura prevista dall’articolo 50 capoverso 1 LEF è ammessa finché la graduatoria secondo l’articolo 172 della legge federale del 18 dicembre 1987[^126] sul diritto internazionale privato (LDIP) passa in giudicato.
 
 <sup>6</sup> Per il rimanente si applicano gli articoli 166–175 LDIP.
 
-###### Art. 54j[^126] Coordinamento con le procedure estere
+###### Art. 54j[^127] Coordinamento con le procedure estere
 
 <sup>1</sup> Se l’impresa di assicurazione è oggetto di una procedura di esecuzione forzata anche all’estero, la FINMA coordina, per quanto possibile, la procedura di insolvenza con i competenti organi esteri.
 
@@ -1263,9 +1280,9 @@ La FINMA può, senza che sia eseguita una procedura in Svizzera, mettere a dispo
 
 ## Sezione 3: ...
 
-###### Art. 55 e 56[^127]
+###### Art. 55 e 56[^128]
 
-## Sezione 4: Misure di protezione supplementari applicabili alle imprese di assicurazione estere[^128]
+## Sezione 4: Misure di protezione supplementari applicabili alle imprese di assicurazione estere[^129]
 
 ###### Art. 57 Esclusione dei crediti di terzi
 
@@ -1273,7 +1290,7 @@ Per le imprese estere, gli elementi del patrimonio vincolato e delle cauzioni so
 
 ###### Art. 58 Foro dell’esecuzione e realizzazione forzata
 
-<sup>1</sup> Per i crediti derivanti dai contratti d’assicurazione del portafoglio garantito in virtù della presente legge, un’impresa di assicurazione estera è escussa in via di realizzazione del pegno (art. 151 segg. LEF[^129]) nel luogo in cui si trova la sua succursale svizzera. Se la FINMA svincola un fondo per la realizzazione, l’esecuzione è proseguita nel luogo in cui si trova il fondo.
+<sup>1</sup> Per i crediti derivanti dai contratti d’assicurazione del portafoglio garantito in virtù della presente legge, un’impresa di assicurazione estera è escussa in via di realizzazione del pegno (art. 151 segg. LEF[^130]) nel luogo in cui si trova la sua succursale svizzera. Se la FINMA svincola un fondo per la realizzazione, l’esecuzione è proseguita nel luogo in cui si trova il fondo.
 
 <sup>2</sup> Se è presentata una domanda di realizzazione del pegno, l’ufficio delle esecuzioni ne informa la FINMA entro tre giorni.
 
@@ -1303,11 +1320,11 @@ Il piano di liquidazione contiene indicazioni circa:
 
 <sup>5</sup> L’impresa di assicurazione che ha soddisfatto gli obblighi derivanti dal diritto in materia di sorveglianza è liberata dalla sorveglianza e riottiene le cauzioni da essa depositate.
 
-###### Art. 61[^130] Revoca dell’autorizzazione
+###### Art. 61[^131] Revoca dell’autorizzazione
 
 <sup>1</sup> La FINMA può revocare l’autorizzazione a esercitare alcuni o tutti i rami assicurativi all’impresa di assicurazione che ha cessato l’attività da più di sei mesi.
 
-<sup>2</sup> La FINMA adotta, in caso di revoca dell’autorizzazione ai sensi della presente legge o dell’articolo 37 della legge del 22 giugno 2007[^131] sulla vigilanza dei mercati finanziari, tutti i provvedimenti necessari a tutelare gli interessi degli assicurati, segnatamente i provvedimenti di cui all’articolo 51.
+<sup>2</sup> La FINMA adotta, in caso di revoca dell’autorizzazione ai sensi della presente legge o dell’articolo 37 della legge del 22 giugno 2007[^132] sulla vigilanza dei mercati finanziari, tutti i provvedimenti necessari a tutelare gli interessi degli assicurati, segnatamente i provvedimenti di cui all’articolo 51.
 
 <sup>3</sup> L’impresa di assicurazione alla quale è stata revocata l’autorizzazione non può stipulare nuovi contratti di assicurazione; i contratti in vigore non possono essere prorogati e le coperture contrattuali non possono essere estese.
 
@@ -1354,7 +1371,7 @@ La FINMA può assoggettare alla sorveglianza di gruppi un gruppo assicurativo di
 
 La sorveglianza di gruppi secondo la presente sezione è esercitata a titolo complementare rispetto alla sorveglianza individuale di un’impresa di assicurazione.
 
-###### Art. 67[^132] Strumenti della sorveglianza dei gruppi
+###### Art. 67[^133] Strumenti della sorveglianza dei gruppi
 
 <sup>1</sup> Il gruppo assicurativo e le persone incaricate della gestione, da un lato, e quelle incaricate della direzione generale, della sorveglianza e del controllo del gruppo assicurativo, dall’altro, devono offrire la garanzia di un’attività irreprensibile.
 
@@ -1372,21 +1389,21 @@ La sorveglianza di gruppi secondo la presente sezione è esercitata a titolo com
 
 La FINMA può emanare prescrizioni concernenti la vigilanza su processi interni ai gruppi e sulla concentrazione dei rischi a livello di gruppo.
 
-###### Art. 69[^133] Solvibilità
+###### Art. 69[^134] Solvibilità
 
 <sup>1</sup> Il gruppo assicurativo deve disporre di sufficiente solvibilità.
 
 <sup>2</sup> Gli articoli 9–9*c* si applicano per analogia.
 
-###### Art. 70[^134] Società di audit
+###### Art. 70[^135] Società di audit
 
-I gruppi assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^135] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^136] sui mercati finanziari. L’articolo 28 si applica per analogia.
+I gruppi assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^136] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^137] sui mercati finanziari. L’articolo 28 si applica per analogia.
 
-###### Art. 71[^137] Obbligo d’informazione e di notifica
+###### Art. 71[^138] Obbligo d’informazione e di notifica
 
-Le imprese di assicurazione facenti parte di un gruppo assicurativo rispettano l’obbligo d’informazione e di notifica di cui all’articolo 29 LFINMA[^138].
+Le imprese di assicurazione facenti parte di un gruppo assicurativo rispettano l’obbligo d’informazione e di notifica di cui all’articolo 29 LFINMA[^139].
 
-###### Art. 71<sup>bis</sup>[^139] Piano d’esercizio
+###### Art. 71<sup>bis</sup>[^140] Piano d’esercizio
 
 <sup>1</sup> Le modifiche della società madre del gruppo che riguardano gli elementi del piano d’esercizio di cui all’articolo 4 capoverso 2 lettera g devono essere sottoposte per approvazione alla FINMA.
 
@@ -1399,7 +1416,7 @@ Le imprese di assicurazione facenti parte di un gruppo assicurativo rispettano l
 Due o più imprese formano un conglomerato assicurativo se:
 
 - a. almeno una è un’impresa di assicurazione;
-- b.[^140] almeno una è una banca o una società di intermediazione mobiliare di notevole importanza economica;
+- b.[^141] almeno una è una banca o una società di intermediazione mobiliare di notevole importanza economica;
 - c. nel loro insieme operano prevalentemente nel settore assicurativo; e
 - d. costituiscono un’unità economica o sono altrimenti collegate tra di loro per influenza o controllo.
 
@@ -1412,13 +1429,13 @@ La FINMA può assoggettare alla sorveglianza di conglomerati un conglomerato ass
 - a. è effettivamente diretto a partire dalla Svizzera;
 - b. è effettivamente diretto a partire dall’estero, non essendovi tuttavia sottoposto a una sorveglianza di conglomerati equivalente.
 
-<sup>2</sup> Se altre autorità estere rivendicano nel contempo la sorveglianza integrale o parziale del conglomerato assicurativo, la FINMA, salvaguardando le sue competenze e tenendo conto di un’eventuale sorveglianza di gruppi, si accorda con tali autorità sulle competenze, le modalità e l’oggetto della sorveglianza. Prima di pronunciarsi, essa consulta le imprese del conglomerato assicurativo che hanno sede in Svizzera.[^141]
+<sup>2</sup> Se altre autorità estere rivendicano nel contempo la sorveglianza integrale o parziale del conglomerato assicurativo, la FINMA, salvaguardando le sue competenze e tenendo conto di un’eventuale sorveglianza di gruppi, si accorda con tali autorità sulle competenze, le modalità e l’oggetto della sorveglianza. Prima di pronunciarsi, essa consulta le imprese del conglomerato assicurativo che hanno sede in Svizzera.[^142]
 
 ###### Art. 74 Relazione con la sorveglianza individuale e di gruppi
 
 La sorveglianza di conglomerati secondo la presente sezione è esercitata a titolo complementare rispetto alla sorveglianza individuale e di gruppi assicurativi o finanziari da parte delle autorità di sorveglianza competenti nel caso specifico.
 
-###### Art. 75[^142] Strumenti della sorveglianza di conglomerati assicurativi
+###### Art. 75[^143] Strumenti della sorveglianza di conglomerati assicurativi
 
 <sup>1</sup> Il conglomerato assicurativo e le persone incaricate della gestione, da un lato, e quelle incaricate della direzione generale, della sorveglianza e del controllo del conglomerato assicurativo, dall’altro, devono offrire la garanzia di un’attività irreprensibile.
 
@@ -1436,35 +1453,35 @@ La sorveglianza di conglomerati secondo la presente sezione è esercitata a tito
 
 La FINMA può emanare prescrizioni concernenti la vigilanza su processi interni ai conglomerati e sulla concentrazione dei rischi a livello di conglomerato.
 
-###### Art. 77[^143] Solvibilità
+###### Art. 77[^144] Solvibilità
 
 <sup>1</sup> Il conglomerato assicurativo deve disporre di sufficiente solvibilità.
 
 <sup>2</sup> Gli articoli 9–9*c* si applicano per analogia.
 
-###### Art. 78[^144] Società di audit
+###### Art. 78[^145] Società di audit
 
-I conglomerati assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^145] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^146] sui mercati finanziari. L’articolo 28 si applica per analogia.
+I conglomerati assicurativi incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^146] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^147] sui mercati finanziari. L’articolo 28 si applica per analogia.
 
 ###### Art. 79 Obbligo d’informare
 
 L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese del conglomerato assicurativo.
 
-###### Art. 79<sup>bis</sup>[^147] Piano d’esercizio
+###### Art. 79<sup>bis</sup>[^148] Piano d’esercizio
 
 <sup>1</sup> La società madre del conglomerato sottopone per approvazione alla FINMA le modifiche che riguardano gli elementi del piano d’esercizio di cui all’articolo 4 capoverso 2 lettera g.
 
 <sup>2</sup> Per le altre società importanti del conglomerato di cui all’articolo 2*a* la FINMA può prevedere un obbligo di approvazione secondo il capoverso 1.
 
-# Capitolo 7: Consegna di documenti agli stipulanti e all’assicurato[^148]
+# Capitolo 7: Consegna di documenti agli stipulanti e all’assicurato[^149]
 
-###### Art. 80[^149] Diritto
+###### Art. 80[^150] Diritto
 
 <sup>1</sup> Gli stipulanti e l’assicurato hanno in ogni momento diritto alla consegna di una copia del proprio dossier e di tutti gli altri documenti che li riguardano elaborati dall’impresa di assicurazione o dall’intermediario assicurativo nell’ambito della relazione d’affari.
 
 <sup>2</sup> Con il consenso dello stipulante e dell’assicurato, la consegna può avvenire in forma elettronica.
 
-###### Art. 81[^150] Procedura
+###### Art. 81[^151] Procedura
 
 <sup>1</sup> Chi intende far valere il diritto alla consegna di documenti, presenta una richiesta in forma scritta o in un’altra forma che ne consenta la prova per testo.
 
@@ -1472,13 +1489,13 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 
 <sup>3</sup> In una lite successiva, il giudice può tenere conto, nella decisione sulle spese giudiziarie, del rifiuto della consegna dei documenti.
 
-###### Art. 82 e 83[^151]
+###### Art. 82 e 83[^152]
 
-# Capitolo 7a: Decisioni tariffali e contenzioso giudiziario[^152]
+# Capitolo 7a: Decisioni tariffali e contenzioso giudiziario[^153]
 
-###### Art. 84 Decisioni tariffali[^153]
+###### Art. 84 Decisioni tariffali[^154]
 
-<sup>1</sup> Nel Foglio federale sono comunicate le decisioni prese sui tariffali concernenti contratti d’assicurazioni in corso. La comunicazione descrive sommariamente l’oggetto e il contenuto della decisione e, per gli assicurati, equivale a notificazione della decisione secondo l’articolo 36 della legge federale del 20 dicembre 1968[^154] sulla procedura amministrativa.
+<sup>1</sup> Nel Foglio federale sono comunicate le decisioni prese sui tariffali concernenti contratti d’assicurazioni in corso. La comunicazione descrive sommariamente l’oggetto e il contenuto della decisione e, per gli assicurati, equivale a notificazione della decisione secondo l’articolo 36 della legge federale del 20 dicembre 1968[^155] sulla procedura amministrativa.
 
 <sup>2</sup> I ricorsi devono essere presentati entro 30 giorni dalla comunicazione della decisione.
 
@@ -1488,11 +1505,11 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 
 <sup>1</sup> Il giudice decide le controversie di diritto privato che sorgono fra le imprese di assicurazione o fra queste e gli assicurati.
 
-<sup>2</sup> e <sup>3</sup> …[^155]
+<sup>2 e <sup>3</sup></sup> …[^156]
 
 # Capitolo 8: Disposizioni penali
 
-###### Art. 86[^156] Contravvenzioni
+###### Art. 86[^157] Contravvenzioni
 
 <sup>1</sup>
 
@@ -1502,9 +1519,11 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 - b. viola uno degli obblighi di notificazione di cui all’articolo 21;
 - c. viola uno degli obblighi di comunicazione o d’informazione di cui agli articoli 14*a* capoverso 2, 45, 45*a* capoverso 2 e 45*b*.
 
-<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 50 000 franchi.
+<sup>1bis</sup> È punito con la multa sino a 100 000 franchi chiunque, intenzionalmente, commette, nel settore dell’assicurazione complementare a quella sociale contro le malattie, un’infrazione ai sensi dell’articolo 31*a* capoverso 3.[^158]
 
-###### Art. 87[^157] Delitti
+<sup>2</sup> Chi, nei casi di cui ai capoversi 1 e 1<sup>bis</sup>, ha agito per negligenza è punito con la multa sino a 50 000 franchi.[^159]
+
+###### Art. 87[^160] Delitti
 
 <sup>1</sup>
 
@@ -1521,7 +1540,7 @@ L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese de
 
 ###### Art. 88 Esecuzione
 
-<sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione della presente legge.[^158]
+<sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione della presente legge.[^161]
 
 <sup>2</sup> Prima di emanare prescrizioni, il Consiglio federale consulta le organizzazioni interessate.
 
@@ -1549,7 +1568,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>8</sup> Su domanda motivata, la FINMA può prorogare i termini di cui ai capoversi 5, 6, 7.
 
-###### Art. 90a[^159] Disposizioni transitorie della modifica del 18 marzo 2022
+###### Art. 90a[^162] Disposizioni transitorie della modifica del 18 marzo 2022
 
 <sup>1</sup> Le imprese di assicurazione che intendono usufruire degli allentamenti previsti in materia di sorveglianza dichiarano alla FINMA, entro sei mesi dall’entrata in vigore della modifica del 18 marzo 2022, quali delle operazioni di cui all’articolo 4 capoverso 2 lettera k vogliono concludere.
 
@@ -1565,7 +1584,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:1° gennaio 2006[^160]
+Data dell’entrata in vigore:1° gennaio 2006[^163]
 
 Allegato
 
@@ -1577,17 +1596,17 @@ I
 
 Le seguenti leggi federali sono abrogate:
 
-- 1. legge del 4 febbraio 1919[^161] sulle cauzioni;
-- 2. legge federale del 25 giugno 1930[^162] sulla garanzia degli obblighi derivanti da assicurazioni sulla vita;
-- 3. legge del 23 giugno 1978[^163] sulla sorveglianza degli assicuratori;
-- 4. legge del 20 marzo 1992[^164] sull’assicurazione contro i danni;
-- 5. legge del 18 giugno 1993[^165] sull’assicurazione vita.
+- 1. legge del 4 febbraio 1919[^164] sulle cauzioni;
+- 2. legge federale del 25 giugno 1930[^165] sulla garanzia degli obblighi derivanti da assicurazioni sulla vita;
+- 3. legge del 23 giugno 1978[^166] sulla sorveglianza degli assicuratori;
+- 4. legge del 20 marzo 1992[^167] sull’assicurazione contro i danni;
+- 5. legge del 18 giugno 1993[^168] sull’assicurazione vita.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^166]
+…[^169]
 
 [^1]: RS 101
 [^2]: FF 2003 3233
@@ -1650,108 +1669,111 @@ Le leggi federali qui appresso sono modificate come segue:
 [^59]: RS 221.229.1
 [^60]: Introdotta dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
 [^61]: Introdotto dall’all. n. 3 della LF del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
-[^62]: Introdotto dall’all. n. 3 della LF del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
+[^62]: Introdotto dall’all. n. 3 della LF del 26 set. 2014 sulla vigilanza sull’assicurazione malattie (RU 2015 5137; FF 2012 1623). Nuovo testo giusta il n. I 2 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
 [^63]: RS 741.01
 [^64]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
 [^65]: Nuovo testo del per. giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
 [^66]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^67]: Introdotta dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^68]: RS 950.1
-[^69]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^70]: RS 311.0
-[^71]: RS 956.1
-[^72]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^73]: RS 741.01
-[^74]: Abrogato dall’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^75]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^76]: RS 956.1
-[^77]: Abrogato dall’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^67]: Introdotto dal n. I 2 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
+[^68]: Introdotta dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^69]: RS 950.1
+[^70]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^71]: RS 311.0
+[^72]: RS 956.1
+[^73]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^74]: RS 741.01
+[^75]: Abrogato dall’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^76]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^77]: RS 956.1
 [^78]: Abrogato dall’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^79]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^79]: Abrogato dall’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 [^80]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
 [^81]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^82]: Introdotta dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^83]: Introdotta dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^84]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^85]: RS 281.1
-[^86]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^82]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^83]: Introdotta dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^84]: Introdotta dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^85]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^86]: RS 281.1
 [^87]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^88]: RS 281.1
-[^89]: RS 220
-[^90]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^91]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^92]: Introdotta dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^93]: RS 221.301
-[^94]: RS 281.1
+[^88]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^89]: RS 281.1
+[^90]: RS 220
+[^91]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^92]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^93]: Introdotta dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^94]: RS 221.301
 [^95]: RS 281.1
-[^96]: RS 220
-[^97]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^98]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^99]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^100]: RS 281.1
-[^101]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^96]: RS 281.1
+[^97]: RS 220
+[^98]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^99]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^100]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^101]: RS 281.1
 [^102]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^103]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^104]: RS 281.1
-[^105]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^103]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^104]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^105]: RS 281.1
 [^106]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^107]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^108]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^109]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^110]: RS 281.1
-[^111]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^112]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^113]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^114]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^115]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^116]: RS 172.021
-[^117]: RS 281.1
-[^118]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^119]: RS 172.021
-[^120]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^107]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^108]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^109]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^110]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^111]: RS 281.1
+[^112]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^113]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^114]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^115]: Introdotto dall’all. n. 5 della LF del 18 mar. 2011 (Garanzia dei depositi)(RU 2011 3919; FF 2010 3513). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^116]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^117]: RS 172.021
+[^118]: RS 281.1
+[^119]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^120]: RS 172.021
 [^121]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^122]: RS 741.01
-[^123]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^124]: RS 281.1
-[^125]: RS 291
-[^126]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^127]: Abrogati dal n. I della LF del 18 mar. 2022, con effetto dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^128]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^129]: RS 281.1
-[^130]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^131]: RS 956.1
-[^132]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^122]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^123]: RS 741.01
+[^124]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^125]: RS 281.1
+[^126]: RS 291
+[^127]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^128]: Abrogati dal n. I della LF del 18 mar. 2022, con effetto dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^129]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^130]: RS 281.1
+[^131]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^132]: RS 956.1
 [^133]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^134]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^135]: RS 221.302
-[^136]: RS 956.1
-[^137]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^138]: RS 956.1
-[^139]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^140]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^141]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^142]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^134]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^135]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^136]: RS 221.302
+[^137]: RS 956.1
+[^138]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^139]: RS 956.1
+[^140]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^141]: Nuovo testo giusta l’all. n. II 19 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^142]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^143]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^144]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^145]: RS 221.302
-[^146]: RS 956.1
-[^147]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^148]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^144]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^145]: Nuovo testo giusta l’all. n. 9 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^146]: RS 221.302
+[^147]: RS 956.1
+[^148]: Introdotto dall’all. n. 15 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
 [^149]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
 [^150]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^151]: Abrogati dall’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^152]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^153]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^154]: RS 172.021
-[^155]: Abrogati dall’all. 1 n. II 31 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^156]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^151]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^152]: Abrogati dall’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^153]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^154]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^155]: RS 172.021
+[^156]: Abrogati dall’all. 1 n. II 31 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^157]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^158]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^159]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
-[^160]: DF del 9 nov. 2005.
-[^161]: [CS 10 290; RU 1978 1836 art. 51 e all. n. 1, 1992 2363 all. n. 3, 1993 3209, 1995 1227 all. n. 18]
-[^162]: [CS 10 297; RU 1978 1836 all. n. 2; 1992 288 all. n. 67, 2363 all. n. 4; 1993 3211; 1995 1227 all. n. 19]
-[^163]: [RU 1978 1836; 1988 414; 1992 288 all. n. 66, 733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 n. I 12, 5679, 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12]
-[^164]: [RU 1992 2363, 1993 3247]
-[^165]: [RU 1993 3221, 2004 1677 all. n. 6]
-[^166]: Le mod. possono essere consultate alla RU 2005 5269.
+[^158]: Introdotto dal n. I 2 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
+[^159]: Nuovo testo giusta il n. II della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
+[^160]: Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^161]: Nuovo testo giusta l’all. n. 18 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^162]: Introdotto dal n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 7833).
+[^163]: DF del 9 nov. 2005.
+[^164]: [CS 10 290; RU 1978 1836 art. 51 e all. n. 1, 1992 2363 all. n. 3, 1993 3209, 1995 1227 all. n. 18]
+[^165]: [CS 10 297; RU 1978 1836 all. n. 2; 1992 288 all. n. 67, 2363 all. n. 4; 1993 3211; 1995 1227 all. n. 19]
+[^166]: [RU 1978 1836; 1988 414; 1992 288 all. n. 66, 733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 n. I 12, 5679, 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12]
+[^167]: [RU 1992 2363, 1993 3247]
+[^168]: [RU 1993 3221, 2004 1677 all. n. 6]
+[^169]: Le mod. possono essere consultate alla RU 2005 5269.
