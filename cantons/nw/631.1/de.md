@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Gewässer"
 lang: "de"
-version: "2020-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/631.1/versions/1256/show_as_json"
+version: "2024-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/631.1/versions/1429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewässer
 
 (Gewässergesetz, GewG)
 
-vom 12.02.2020 (Stand 01.11.2020)
+vom 12.02.2020 (Stand 01.09.2024)
 
 Der Landrat von Nidwalden,
 
@@ -333,7 +333,7 @@ beschliesst:
 
 ###### Art. 34 b) Uferlinie Seen
 
-<sup>1</sup> Die Uferlinie des Vierwaldstädtersees ergibt sich aus seiner horizontalen Begrenzung bei einem Wasserstand von 434.00 m.ü.M.
+<sup>1</sup> Die Uferlinie des Vierwaldstättersees ergibt sich aus seiner horizontalen Begrenzung bei einem Wasserstand von 434.00 m.ü.M.
 
 <sup>2</sup> Die Direktion legt die Uferlinie bei den übrigen Seen gestützt auf den regelmässig wiederkehrenden höchsten Wasserstand im Einzelfall fest.
 
@@ -350,7 +350,7 @@ beschliesst:
 
 ###### Art. 36 d) Bauten und Anlagen im Gewässerraum
 
-<sup>1</sup> Die für die Bewilligung zuständige Instanz erteilt gestützt auf die Bundesgesetzgebung über den Gewässerschutz[^21] Ausnahmenbewilligungen für Bauten und Anlagen im Gewässerraum; sie bedürfen der Genehmigung der Direktion.
+<sup>1</sup> Die für die Bewilligung zuständige Instanz erteilt gestützt auf die Bundesgesetzgebung über den Gewässerschutz[^21] Ausnahmenbewilligungen für Bauten und Anlagen im Gewässerraum; sie bedürfen der Zustimmung der Direktion. \*
 
 ###### Art. 37 3. Abflusswege a) allgemein
 
@@ -1489,12 +1489,14 @@ A 2020, 327, 2029
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 12.02.2020 | 01.11.2020 | Erlass | Erstfassung | A 2020, 327, 2029 |
+| 29.05.2024 | 01.09.2024 | Art. 36 Abs. 1 | geändert | 2024-023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.02.2020 | 01.11.2020 | Erstfassung | A 2020, 327, 2029 |
+| Art. 36 Abs. 1 | 29.05.2024 | 01.09.2024 | geändert | 2024-023 |
 
 [^1]: SR 721.100
 [^2]: SR 721.80
