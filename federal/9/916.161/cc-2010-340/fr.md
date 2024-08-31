@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Ordonnance du 12 mai 2010 sur la mise en circulation des produits phytosanitaires (Ordonnance sur les produits phytosanitaires, OPPh)"
 short: "OPPh"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-340-20240701-fr-xml-4.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2010-340-20240901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la mise en circulation des produits phytosanitaires
 
 (Ordonnance sur les produits phytosanitaires, OPPh)
 
-du 12 mai 2010 (État le 1<sup>er</sup> juillet 2024)
+du 12 mai 2010 (État le 1<sup>er</sup> septembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -401,7 +401,7 @@ Sous réserve de l’art. 34, un produit phytosanitaire ne peut être autorisé 
 
 Un produit phytosanitaire n’est autorisé en outre que:
 
-- a. s’il ne contient pas d’organismes considérés comme des organismes exotiques envahissants au sens de l’art. 3, let. h, ODE[^65] ou figurant à l’annexe 2 de l’ODE;
+- a.[^65] s’il ne contient pas d’organismes considérés comme des organismes exotiques envahissants au sens de l’art. 3, let. h, ODE ou figurant aux annexes 2.1 et 2.2 ODE;
 - b. si l’identité et les caractéristiques biologiques des micro-organismes et des macro-organismes qu’il contient sont suffisamment connues;
 - c. s’il ne contient pas de mélange de substances actives destinées à lutter contre des groupes différents d’organismes nuisibles tels que des insectes, des champignons ou des mauvaises herbes.
 
@@ -4193,7 +4193,7 @@ Annexe 12
 [^62]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 784).
 [^63]: RS 172.010
 [^64]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^65]: RS 814.911
+[^65]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 1er mars 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 116).
 [^66]: Cf. note relative à l’art. 3, al. 1, let. d.
 [^67]: Nouvelle teneur selon le ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 3451).
 [^68]: Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4199).
