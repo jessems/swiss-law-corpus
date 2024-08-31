@@ -3,283 +3,136 @@ jurisdiction: "VD"
 number: "142.11.1"
 title: "RÈGLEMENT fixant les émoluments en matière de police des étrangers et d'asile"
 lang: "fr"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/190018/fr"
+version: "2024-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/142.11.1?id=15998095-bef6-4ed7-9d0e-e8e8e94b4d4d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21118"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.04.2011 (Actuelle)
-Document généré le : 25.08.2020
-
 RÈGLEMENT
-142.11.1
-fixant les émoluments en matière de police des étrangers et
-d'asile
-du 16 février 2011
+
+fixant les émoluments en matière de police des étrangers et d'asile
+
+du 14 août 2024
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 123 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr) [A]
-vu l'ordonnance du Conseil fédéral du 24 octobre 2007 sur les émoluments perçus en
-application de la loi fédérale sur les étrangers (Oem-LEtr) [B]
-vu l'ordonnance du Conseil fédéral du 20 janvier 2010 sur l'établissement de documents de
-voyage pour étrangers (ODV) [C]
-vu les articles 1 et 39 de la loi du 18 décembre 2007 d'application dans le Canton de Vaud de la
-loi fédérale du 16 décembre 2005 sur les étrangers (LVLEtr) [D]
-vu le préavis du Département de l'intérieur
+
+vu l'article 123 de la loi fédérale du 16.12.2005 sur les étrangers et l'intégration (LEI)[^1]
+
+vu l'ordonnance du Conseil fédéral du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers (Oem-LEI)[^2]
+
+vu l'ordonnance du Conseil fédéral du 14 novembre 2012 sur l'établissement de documents de voyage pour les étrangers (ODV)[^3]
+
+vu l'article 39 de la loi du 18 décembre 2007 d'application dans le Canton de Vaud de la loi fédérale sur les étrangers et l'intégration (LVLEI)[^4]
+
+vu le préavis du Département de l'économie, de l'innovation, de l'emploi et du patrimoine (DEIEP)
+
 arrête
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[B] Ordonnance du 24.10.2007 sur les émoluments perçus en application de la loi sur les étrangers
 
-(RS 142.209)
-[C] Ordonnance du 20.01.2010 sur l'établissement de documents de voyage pour les étrangers
+# Chapitre I Disposition générale
 
-(RS 143.5)
-[D] Actuellement loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale
+###### Art. 1 Objet
 
-sur les étrangers (RSV 142.11)
+<sup>1</sup> Le présent règlement complète l'ordonnance du Conseil fédéral du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration[^2] (ci-après Oem-LEI) en ce qu'il fixe les émoluments cantonaux dus dans le domaine du droit des étrangers et de l'asile. Il règle en outre la répartition des émoluments prévus par le droit cantonal et fédéral entre le Canton et les communes.
 
-Chapitre I
+# Chapitre II Assujettissement et facturation
 
-Emoluments soumis à répartition entre l'Etat et les
-communes
+###### Art. 2 Débiteur
 
-Art. 1
-1 Après déduction des émoluments dus aux autorités fédérales, les émoluments suivants sont soumis
+<sup>1</sup> Quiconque sollicite une décision ou une prestation en application de la LEI[^1] et de l'Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes[^5] (ALCP), ainsi que de la Convention du 4 janvier 1960 instituant l'Association européenne de Libre-Echange[^6] (Convention instituant l'AELE), des accords d'association à Schengen et de l'Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l'Union européenne et de la fin de l'applicabilité de l'accord sur la libre circulation des personnes[^7] doit s'acquitter de l'émolument prévu dans l'Oem-LEI[^2] ou dans le présent règlement.
 
-à répartition entre l'Etat et les communes :
-1.
+<sup>2</sup> Les personnes ou entités ayant présenté une demande en faveur d'un étranger répondent solidairement avec ce dernier du paiement de l'émolument.
 
-Octroi de l'autorisation d'établissement : Fr. 95.-
+<sup>3</sup> Lorsque plusieurs personnes ou entités requièrent ensemble une même prestation, elles répondent solidairement entre elles de l'émolument afférent.
 
-2.
+###### Art. 3 Perception
 
-Prolongation de l'autorisation d'établissement (ainsi que prolongation du délai pendant lequel
-l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable) : Fr. 65.-
+<sup>1</sup> Les émoluments sont perçus aux guichets du contrôle des habitants des communes, sur la base d'une facture émise par la commune ou le service cantonal en charge de la population[^8], ou par paiement en ligne.
 
-1
+<sup>2</sup> Le service cantonal en charge de la population peut exiger le dépôt préalable d'une somme équivalente aux émoluments, frais spéciaux et débours qui peuvent être perçus en application du présent règlement, à titre d'avance de frais.
 
-3.
+###### Art. 4 Rétrocession
 
-Octroi de l'autorisation de séjour, de courte durée, frontalière et pour les personnes admises à titre
-provisoire : Fr. 95.-
+<sup>1</sup> Les émoluments perçus par le contrôle des habitants des communes devront être rétrocédés au service cantonal en charge de la population sur la base la facture établie par ce dernier. Ce montant devra être payé dans les 30 jours suivant la date d'émission de la facture.
 
-4.
+<sup>2</sup> Lorsque les émoluments sont perçus par le service cantonal en charge de la population, le montant dû au contrôle des habitants de la commune est porté au crédit de celui-ci dans la facture mensuelle qu'il reçoit, ou est versé par remboursement (note de crédit) dans un délai de 60 jours suivant la date d'émission de la facture. Les corrections de factures précédentes sont déduites du décompte mensuel établi par le service cantonal en charge de la population.
 
-Modification du but d'un séjour autorisé, notamment pour prise d'emploi en cours de séjour, ainsi
-que l'autorisation de changer de canton, de place ou de profession : Fr. 95.-
+# Chapitre III Montants des émoluments
 
-5.
+###### Art. 5 Application des tarifs prévus par le droit fédéral
 
-Prolongation de l'autorisation de séjour de courte durée, de séjour ou pour frontalier : Fr. 75.-
+<sup>1</sup> A défaut de disposition dans le présent règlement, les tarifs maximums prévus par l'Oem-LEI[^2] s'appliquent.
 
-6.
+###### Art. 6 Montants fixés par le droit cantonal
 
-Prolongation du livret pour étrangers pour les personnes admises à titre provisoire : Fr. 40.-
+<sup>1</sup> Conformément à l'article 8, alinéa 7 et à l'article 9 Oem-LEI[^2], le Canton perçoit les émoluments suivants :
 
-7.
+- a. Décisions de refus d'octroi, de refus de renouvellement et de révocation des autorisations de courte durée ou de séjour : CHF 117.-
+- b. Demande de réexamen : CHF 300.- à 500.-
+- c. Établissement d'une attestation de séjour : CHF 20.-
+- d. Demande de document de voyage pour étrangers : CHF 25.-
+- e. Demande d'octroi de tolérance de séjour en vue de mariage : CHF 20.-
 
-Délivrance d'un duplicata (en cas de détérioration, perte ou vol) : Fr. 40.-
+###### Art. 7 Réduction des émoluments
 
-8.
+<sup>1</sup> Le service cantonal en charge de la population peut, si la situation économique de l'étranger le justifie, réduire ou supprimer les émoluments.
 
-Changement d'adresse à l'intérieur du canton : Fr. 25.-
+###### Art. 8 Débours
 
-9.
+<sup>1</sup> Les débours sont calculés à part et sont perçus en sus du montant de l'émolument fédéral et cantonal.
 
-Examen de toute autre demande de modification d'un titre de séjour : Fr. 40.-
+<sup>2</sup> Sont réputés débours les frais supplémentaires afférents à une prestation donnée, notamment :
 
-10.
+- a. les honoraires d'experts, les honoraires du médecin-conseil qui a établi un certificat et les honoraires du traducteur ;
+- b. les frais occasionnés par l'établissement de photocopies ou d'autres documents, lesquels sont facturés à CHF 0.50.- par pièce ;
+- c. les frais des investigations faites à l'étranger ;
+- d. les frais de port; notamment les envois en recommandé des titres de séjour adressés au domicile des administrés ou aux employeurs.
 
-Établissement, remplacement et toute autre modification du titre de séjour non biométrique (à
-ajouter au montant de l'émolument de l'autorisation) : Fr. 10.-
+# Chapitre IV Emoluments soumis à répartition entre le Canton et les communes
 
-11.
+###### Art. 9 Émoluments fédéraux et cantonaux soumis à répartition
 
-a.
+<sup>1</sup> A l'exception des émoluments prévus à l'article 11 du présent règlement, les émoluments prévus par les dispositions suivantes sont soumis à répartition entre le Canton et les communes :
 
-Pour le visa d'une lettre d'invitation (déclaration de prise en charge) personne seule : Fr. 30.-
+- a. article 8 Oem-LEI[^2] ;
+- b. article 6, alinéa 1, lettre a du présent règlement.
 
-b.
+###### Art. 10 Clé de répartition
 
-famille (père, mère, enfant(s) mineur(s) vivant en ménage commun) : Fr. 40.-
+<sup>1</sup> Après déduction de la part due aux autorités fédérales, la répartition des émoluments entre Canton et communes s'élève à :
 
-Refus ou révocation de l'autorisation de séjour ou du renouvellement, au maximum : Fr. 117.-
+- a. 70% en faveur du Canton et 30% en faveur de la commune s'agissant de l'octroi et le renouvellement des autorisations (UE-AELE ou Etat tiers) de courte durée, de séjour, d'établissement et de légitimation (art. 8, al. 1, let. b à f et art. 8, al. 4 et 5 Oem-LEI).
+- b. 80% en faveur du Canton et 20% en faveur de la commune s'agissant du renouvellement du délai de contrôle de l'autorisation d'établissement en ligne (art. 8, al. 1, let. f Oem-LEI).
+- c. 60% en faveur du Canton et 40% en faveur de la commune pour toutes les autres prestations, notamment maintien de l'autorisation d'établissement, modification ou duplicata de l'autorisation, renouvellement d'autorisation F et S, ainsi que tous types de refus et révocation d'autorisation (art. 8, al. 1, let. g, h, l, m Oem-LEI et art. 6, al.1, let. a du présent règlement).
+- d. Un montant forfaitaire de 10 CHF en faveur de la commune pour les changements d'adresse à l'intérieur du canton (art. 8, al. 1, let. j Oem-LEI).
 
-Chapitre II
+# Chapitre V Emoluments revenant intégralement au Canton
 
-Emoluments revenant intégralement à l'Etat
+###### Art. 11 Émoluments fédéraux et cantonaux non soumis à répartition
 
-Art. 2
-1 Après déduction des émoluments dus aux autorités fédérales, les émoluments suivants reviennent
+<sup>1</sup> Après déduction de la part due aux autorités fédérales, les émoluments prévus aux dispositions suivantes reviennent intégralement au Canton
 
-entièrement à l'Etat :
-1.
+- a. article 8, alinéa 1, lettres a, i et k Oem-LEI[^2] ;
+- b. article 8, alinéa 1, lettres b et e Oem-LEI s'agissant uniquement de l'octroi, du renouvellement et de la prolongation des autorisations frontalières ;
+- c. article 8, alinéas 2 et 3 Oem-LEI ;
+- d. article 12 Oem-LEI ;
+- e. article 6, alinéa 1, lettres b à e du présent règlement.
 
-Autorisation habilitant à délivrer un visa ou assurance d'autorisation de séjour : Fr. 95.-
+# Chapitre VI Dispositions finales
 
-2.
+###### Art. 12 Abrogation
 
-Demande d'information : Fr. 15.-
+<sup>1</sup> Le règlement du 16 février 2011 fixant les émoluments en matière de police des étrangers et d'asile est abrogé.
 
-3.
+###### Art. 13 Application et entrée en vigueur
 
-Établissement d'une attestation : Fr. 20.-
+<sup>1</sup> Le département de l'économie, de l'innovation, de l'emploi et du patrimoine est chargé de l'exécution du présent règlement qui entre en vigueur le 1er septembre 2024.
 
-4.
-
-Carte frontalière ou renouvellement (bergers) : Fr. 20.-
-
-5.
-
-Laissez-passer frontalier : Fr. 6.-
-
-6.
-
-Validation de passeports ou listes collectives par personne : Fr. 1.- mais au minimum Fr. 20.Pour la zone frontalière, cet émolument est réduit de moitié.
-
-7.
-
-Dépôt d'une demande de document de voyage pour étrangers : Fr. 25.-
-
-8.
-
-Demande de réexamen : Fr. 300.- à Fr. 500.-
-
-9.
-
-Saisie des données biométriques : Fr. 20.-
-
-10.
-
-Établissement, remplacement et toute autre modification du titre de séjour biométrique (à ajouter au
-montant de l'émolument de l'autorisation) : Fr. 22.-
-
-11.
-
-Prolongation du délai de départ : Fr. 25.-
-
-2
-
-12.
-
-Révocations des autorisations d'établissement sous signature du chef du Département de l'intérieur :
-Fr. 300.- à Fr. 500.-
-
-Art. 3
-1 Les enfants célibataires de moins de 18 ans qui peuvent se prévaloir des dispositions de l'Accord sur
-
-la libre circulation des personnes ou de la Convention instituant l'AELE, paient pour les prestations
-visées à l'article 1, chiffre 8, un émolument de CHF 12.50, dans tous les autres cas à CHF 30.maximum.
-2 Les étrangers qui peuvent se prévaloir des dispositions de l'Accord sur la libre circulation des
-
-personnes ou de la Convention instituant l'AELE paient un émolument de CHF 65.- au maximum pour
-les prestations visées à l'article 1, chiffre 3, 4, 5 et 11 et à l'article 2, chiffre 1.
-3 Si des étrangers, qui peuvent se prévaloir des dispositions de l'Accord sur la libre circulation des
-
-personnes ou de la Convention instituant l'AELE, produisent une assurance d'autorisation (art. 2 ch. 1),
-le Service de la population renonce à prélever un émolument supplémentaire.
-4 Les alinéas 1 à 3 s'appliquent par analogie aux membres étrangers de la famille d'un ressortissant
-
-suisse qui peuvent se prévaloir de l'article 42, alinéa 2 LEtr [A] .
-
-5 Pour les décisions et les prestations concernant plus de douze personnes réunies, un émolument de
-
-groupe est perçu. Il s'élève au plus au montant correspondant à douze émoluments visés aux
-articles 1, 2 et 3 du présent règlement, à l'exception de l'émolument de saisie des données
-biométriques (art. 2 al. 1 ch. 9) qui est perçu individuellement.
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-
-Art. 4
-1 L'émolument pour les visas de catégorie C ou D délivrés par le Service de la population se monte
-
-à 60 EUR au cours du jour.
-
-2 L'émolument pour les visas délivrés aux enfants de 6 ans et plus mais de moins de 12 ans se monte
-
-à 35 EUR au cours du jour.
-
-3 Les mêmes émoluments sont perçus en cas de refus du visa.
-4 Sont réservés les cas prévus par l'article 13 Oem-LEtr [B] , dans lesquels les visas sont délivrés
-
-gratuitement.
-
-5 Le 50 % des émoluments perçus pour la délivrance de visas est versé à l'Office fédéral des migrations
-
-(ODM).
-
-[B] Ordonnance du 24.10.2007 sur les émoluments perçus en application de la loi sur les étrangers
-
-(RS 142.209)
-
-3
-
-Chapitre III
-
-Dispositions générales et finales
-
-Art. 5
-1 Est tenu d'acquitter un émolument celui qui sollicite une prestation au sens des articles 1, 2 ou 4. Les
-
-débours sont calculés à part.
-
-2 Les personnes ou entités ayant présenté une demande en faveur d'un étranger répondent
-
-solidairement avec ce dernier du paiement de l'émolument.
-
-3 Lorsque plusieurs personnes ou entités requièrent ensemble une même prestation, elles répondent
-
-solidairement entre elles de l'émolument afférent.
-
-Art. 6
-1 Le Service de la population peut, si la situation économique de l'étranger le justifie, réduire ou
-
-supprimer les émoluments, à condition que la requête en soit faite au moment du dépôt de la demande.
-
-Art. 7
-1 Les émoluments dus sont perçus à la demande ou sur la base d'une facture avec bulletin de
-
-versement envoyé par le service cantonal compétent.
-
-Art. 8
-1 Le produit des émoluments perçus à la demande par les bureaux des étrangers et contrôles des
-
-habitants des communes devra être rétrocédé au Service de la population sur la base d'un bordereau
-de factures établi par ce dernier. Le montant ainsi fixé devra être payé dans les deux mois suivant la
-date de réception dudit bordereau.
-
-Art. 9
-1 Sont réputés débours les frais supplémentaires afférents à une prestation donnée, notamment :
-
-a.
-
-les honoraires d'experts, les honoraires du médecin-conseil qui a établi un certificat et les honoraires
-du traducteur ;
-
-b.
-
-les frais occasionnés par l'établissement de photocopies ou d'autres documents sont facturés à
-CHF 1.- par pièce ;
-
-c.
-
-les frais des investigations faites à l'étranger ;
-
-d.
-
-les frais de port, de téléphone, de téléfax, de télégramme et de télex ;
-
-e.
-
-les frais afférents aux travaux exécutés par des tiers.
-
-Art. 10
-1 Le règlement du 2 avril 2008 fixant les taxes de police des étrangers et d'asile est abrogé.
-
-4
-
-Art. 11
-1 Le Département de l'intérieur est chargé de l'exécution du présent règlement qui entre en vigueur
-
-le 1er avril 2011.
-
-5
+[^1]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration, RS 142.20
+[^2]: Ordonnance du 24.10.2007 sur les émoluments perçus en application de la loi sur les étrangers et l’intégration, RS 142.209
+[^3]: Ordonnance du 14.11.2012 sur l'établissement de documents de voyage pour étrangers, RS 143.5
+[^4]: Loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale sur les étrangers (BLV 142.11)
+[^5]: Accord du 21.06.1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, RS 0.142.112.681
+[^6]: Convention du 4.01.1960 instituant l'Association Européenne de Libre-Echange (AELE)
+[^7]: Accord du 25.02.2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE, RS 0.142.113.672
+[^8]: Voir l'organigramme de l'Etat de Vaud
