@@ -1,508 +1,614 @@
 ---
 jurisdiction: "GE"
 number: "A 4 05.01"
-title: "Règlement d’application de la loi sur la nationalité genevoise"
+title: "Règlement d’application de la loi sur le droit de cité genevois"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/232848/fr"
+version: "2024-09-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a4_05p01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
+**Refonte**
 
-Source SILGENEVE PUBLIC
+Règlement d’application de la loi sur le droit de cité genevois<br>(RDCG)
 
-Dernières modifications au 31 août 2021
+du 3 juillet 2024
 
-Règlement d’application de la loi
-sur la nationalité genevoise
-(RNat)
-
-A 4 05.01
-
-du 15 juillet 1992
-(Entrée en vigueur : 21 juillet 1992)
+(Entrée en vigueur : 1<sup>er</sup> septembre 2024)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur la nationalité genevoise, du 13 mars 1992,
+
+vu la loi fédérale sur la nationalité suisse, du 20 juin 2014 (ci-après : la loi fédérale);
+
+vu l'ordonnance fédérale sur la nationalité suisse, du 17 juin 2016 (ci-après : l'ordonnance fédérale);
+
+vu la loi sur le droit de cité genevois, du 2 mars 2023 (ci-après : la loi),
+
 arrête :
 
-Chapitre I
-
-Autorités compétentes
-
-Art. 1(9)
-Département de la sécurité, de la population et de la santé(30)
-1 Le département de la sécurité, de la population et de la santé (30) (ci-après : département) est chargé de
-l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi).(24)
-2 Le département délègue cette tâche au service Suisses (secteur naturalisations) (29) sous réserve des
-attributions conférées au service état civil et légalisations (22).
-Art. 2(24) Office cantonal de la population et des migrations
-Le service Suisses est l’autorité compétente pour :
-a) déterminer la nationalité genevoise d'une personne;
-b) tenir le registre des citoyens genevois;
-c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
-d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise;
-e) régler la procédure de prestation de serment des nouveaux citoyens majeurs et percevoir, pour les
-candidats ayant obtenu leur majorité civile en cours de procédure, un émolument complémentaire de
-350 francs, notamment pour la délivrance de l'arrêté au sens de l'article 18, alinéa 1, de la loi.(25)
-Art. 3(9)
-Service état civil et légalisations(22)
-Le service état civil et légalisations(22) est chargé :
-a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
-b) de communiquer aux officiers d'état civil communaux les cas d'acquisition et de perte de la nationalité
-genevoise et du droit de cité communal.
-Art. 4
-Chambre administrative de la Cour de justice(15)
-Les décisions prises en application des articles 2 à 4 de la loi peuvent faire l’objet d’un recours à la chambre
-administrative de la Cour de justice(15).
-
-Chapitre II
-
-Acquisition par décision de l’autorité cantonale
-
-Section 1
-
-Naturalisation de Confédérés
-
-Art. 5
-Procédure et autorité compétente(9)
-1 Le candidat confédéré et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs,
-s’ils sont compris dans la demande, présentent une requête signée accompagnée des actes officiels suivants :(8)
-a) les documents établissant l’état civil du ou des candidats;
-b) (14)
-c) une photographie.
-2 La procédure est engagée si :
-a) la durée de séjour répond aux normes cantonales;
-Source SILGENEVE PUBLIC, 1
-
-rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
-b) tous les documents requis sont présentés.
-3 Le Conseil d'Etat statue par arrêté.(9)
-
-Art. 6(7)
-Emoluments
-Le département perçoit, au moment du dépôt de la requête, un émolument pour frais administratifs de
-100 francs.
-[Art. 7, 8, 9](9)
-Art. 10
-Lettre d’engagement solennel
-Le candidat majeur signe au département la lettre d’engagement solennel.
-
-Section 2
-
-Naturalisation d’étrangers
-
-Art. 11(20) Introduction de la requête
-1 Le candidat étranger et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs, s’ils
-sont compris dans la demande, présentent la requête signée en naturalisation suisse et genevoise, qui doit
-obligatoirement être accompagnée des premiers documents suivants :
-a) un acte tiré du registre de l'état civil suisse datant de moins de 6 mois;
-b) une photographie;
-c) une attestation de l'administration fiscale, datant de moins de 3 mois, certifiant qu'il a intégralement acquitté
-ses impôts;
-d) une attestation de l'office cantonal des poursuites(27), datant de moins de 3 mois, certifiant qu'il n'a fait l'objet
-d'aucune poursuite en force ni acte de défaut de biens dans les 5 ans;
-e) un extrait du casier judiciaire central, datant de moins de 3 mois, ne comportant aucune condamnation
-révélant un réel mépris de nos lois;
-f) une attestation de connaissance orale de la langue nationale, correspondant à un niveau équivalent ou
-supérieur au niveau A2 (intermédiaire) du Cadre européen commun de référence pour les langues, publié
-par le Conseil de l'Europe; la maîtrise du français est exigée pour la naturalisation ordinaire;
-g) une attestation de réussite du test de validation des connaissances d'histoire, de géographie et des
-institutions suisses et genevoises.
-2 Sont exemptées de l'obligation de présenter une attestation au sens de l’alinéa 1, lettre f, les personnes qui
-sont de langue maternelle française, les personnes qui ont suivi l'enseignement obligatoire dans le canton de
-Genève ou les personnes qui sont titulaires d'un diplôme de langue reconnu.
-3 Sont exemptées de l'obligation de présenter une attestation au sens de l’alinéa 1, lettre g, les personnes qui
-ont suivi l'enseignement obligatoire dans le canton de Genève.
-4 Les personnes très âgées, analphabètes ou gravement atteintes dans leur santé sont dispensées de
-l'obligation de présenter une attestation au sens de l’alinéa 1, lettre f ou g. Elles sont toutefois astreintes à
-participer aux séances d'information à l'intégration proposées par les associations habilitées par le département.
-Sont libérées de cette obligation les personnes qui en raison de leur état de santé sont dans l'incapacité de
-suivre les séances d'information à l'intégration, ainsi que les personnes pour lesquelles l'autonomie est
-manifeste.
-5 Les personnes qui n'ont pas réussi le test permettant de recevoir l'attestation prévue à l’alinéa 1, lettre f, ou
-celle prévue à l’alinéa 1, lettre g, sont autorisées à se représenter aux examens au plus tôt 3 mois après la date
-des résultats.
-6 La procédure est engagée si :
-a) la durée du séjour répond aux normes fédérales et cantonales;
-b) tous les documents requis sont présentés;
-c) le candidat est au bénéfice d'un titre de séjour valable;
-d) le séjour en Suisse du candidat n’a pas subi d’interruption de fait de plus de 6 mois.
-7 Le candidat accomplissant des études doit les effectuer sur le territoire de la Confédération.
-8 Le candidat doit être au bénéfice d'un titre de séjour valable pendant toute la durée de la procédure, sous
-réserve du cas où la décision de renouvellement a été prise mais que le titre de séjour n'a pas encore été
-produit et délivré.
-Art. 12(25) Emoluments de naturalisation ordinaire
-Le département perçoit, au moment du dépôt de la requête, un émolument de naturalisation ordinaire destiné
-à couvrir les frais de procédure de :
-a) 300 francs pour l'étranger mineur de 11 à 17 ans (procédure allégée);
-b) 850 francs pour l'étranger majeur de moins de 25 ans (procédure allégée);
-c) 1 250 francs pour l'étranger de plus de 25 ans (procédure individuelle);
-Source SILGENEVE PUBLIC, 2
-
-rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
-d) 1 360 francs pour les couples, dont l'un des deux membres a moins de 25 ans (procédure pour couple);
-e) 2 000 francs pour les couples de plus de 25 ans (procédure pour couple);
-f) 300 francs par enfant compris dans les différents types de procédure.
-Art. 13
-Procédure
-1 Le département procède à l’enquête prescrite par la loi. (16)
-2 Si le préavis cantonal est favorable, le département adresse le rapport d’enquête, à titre confidentiel :
-a) à l'autorité fédérale;
-b) au Conseil administratif ou au maire de la commune choisie :
-1° si le candidat est âgé de moins de 25 ans, le dossier est traité par le Conseil administratif ou le maire,
-2° si le candidat est âgé de plus de 25 ans, le Conseil administratif ou le maire transmet le dossier au
-Conseil municipal.(16)
-3 Le département applique la procédure fixée à l’article 16 de la loi dès que le candidat entre dans sa 25 e année.
-4 Une procédure engagée conformément à l’article 15 de la loi est valable tant que le candidat n’est pas entré
-dans sa 28e année, à moins que la prolongation de la procédure ne lui soit pas imputable.
-5 La procédure peut être suspendue à l’échéance du titre de séjour ou d’établissement jusqu’à son
-renouvellement.
-6 La procédure peut être suspendue par le département jusqu'à amélioration notoire des carences constatées
-lors de l'enquête.(16)
-7 Si le préavis cantonal est défavorable et si une remédiation n'est pas possible dans un délai raisonnable, le
-Conseil d'Etat statue conformément à l'article 21 du présent règlement.(16)
-Art. 14
-Classement de la procédure
-1 Une procédure est classée, soit à la demande du candidat, soit par décision du département, si la requête est
-déclarée irrecevable ou si elle a été suspendue pendant plus de 3 ans.
-2 Elle ne peut être réengagée que si le candidat dépose une nouvelle requête.
-Art. 15
-Enquête
-1 Une enquête est conduite sur la personnalité du candidat et les membres de sa famille par un enquêteur
-assermenté du département ou par un enquêteur communal assermenté.
-2 L’enquête constate les aptitudes du candidat à se faire naturaliser.
-3 L’enquête a un caractère strictement confidentiel, seules les autorités habilitées à se prononcer sur une
-naturalisation peuvent en prendre connaissance.
-4 Les personnes sollicitées par l’enquêteur doivent apporter le concours nécessaire à la bonne exécution de
-l’enquête dans l’intérêt public général.
-Art. 16
-Modalité de la délégation communale
-1 Lorsqu’une commune demande à établir elle-même les rapports d’enquêtes, elle doit :
-a) offrir les garanties nécessaires pour une application conforme aux exigences légales;
-b) se conformer aux directives administratives du département.
-2 Le département peut surseoir en tout temps à l’envoi de dossiers si des circonstances particulières l’exigent.
-3 Une convention signée entre le chef du département et le Conseil administratif ou le maire fixe la délégation
-de compétence.
-4 Cette convention a une durée d’une année. Elle est renouvelable tacitement et peut être dénoncée par les
-parties moyennant un préavis de 6 mois avant son échéance.
-Art. 17(5) Préavis du Conseil administratif ou du maire
-Le Conseil administratif ou le maire retourne le rapport d’enquête au département avec son préavis et en
-informe le candidat.
-Art. 18(5) Préavis du Conseil municipal
-Le Conseil municipal retourne le rapport d’enquête au département avec son préavis et en informe le candidat.
-[Art. 19, 20](6)
-Art. 21
-Examen par le Conseil d’Etat
-1 Le Conseil d’Etat examine les requêtes en naturalisation suisse et genevoise qui lui sont soumises par le
-département.
-2 Le Conseil d’Etat statue par arrêté.(7)
-Source SILGENEVE PUBLIC, 3
-
-rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
-
-Section 3
-
-Réintégration
-
-Art. 22
-Procédure et autorités compétentes
-1 Le Confédéré présente sa requête en réintégration dans la nationalité genevoise, dans les cas prévus à
-l’article 26 de la loi, au Conseil d’Etat, accompagnée d’actes officiels établissant son état civil.
-2 Le Conseil d’Etat statue par arrêté.
-3 Le Genevois présente sa requête en réintégration dans son droits de cité, dans les cas prévus à l’article 47
-de la loi, auprès du service état civil et légalisations(22), accompagnée d’actes officiels établissant son état civil.
-4 Le candidat réintègre l’ancien droit de cité qu’il possédait en dernier lieu.
-
-Chapitre III
-
-Acquisition par décision de l’autorité fédérale
-
-Section 1
-
-Naturalisation ordinaire
-
-Art. 23
-Décision de naturalisation dans un canton et une commune
-1 Dans la procédure ordinaire de naturalisation d’un étranger, la nationalité suisse s’acquiert par la naturalisation
-dans un canton et une commune, après la délivrance de l’autorisation fédérale.
-2 Cette autorisation est délivrée par l’Office fédéral de la police.
-
-Section 2
-
-Réintégration, naturalisation facilitée
-
-Art. 24
-Compétence
-Le Département fédéral de justice et police statue sur la réintégration et la naturalisation facilitée, après avoir
-consulté le canton.
-Art. 25
-Introduction de la requête
-1 L’étranger domicilié dans le canton présente sa requête signée accompagnée d’actes officiels établissant son
-état civil, d’une attestation de séjour et d’une photographie, au département qui constate que les conditions de
-la loi fédérale sur l’acquisition et la perte de la nationalité suisse, du 29 septembre 1952, sont remplies.
-Enquête
-2 Le département est chargé d’examiner la requête transmise au canton, soit directement par le candidat, soit
-par l’autorité fédérale. Il procède à une enquête et adresse le dossier à l’autorité fédérale, avec le préavis
-cantonal.
-
-Chapitre IV
-
-Perte par décision de l’autorité
-
-Section 1
-
-Perte par le seul effet de la loi
-
-Art. 26
-Par changement d’état civil
-1 Le Genevois qui a perdu sa nationalité genevoise, par l’acquisition du droit de cité par naturalisation dans un
-autre canton, doit être informé par écrit, par le service état civil et légalisations (22), de son droit de conserver la
-nationalité genevoise.
-2 Aucun émolument ne peut être perçu.
-
-Section 2
-
-Renonciation à la nationalité genevoise
-
-Art. 27
-
-Introduction de la requête
-Genevois ayant déjà une nationalité confédérée
-Le citoyen genevois qui possède déjà la nationalité d’un autre canton et qui désire être libéré des liens de la
-nationalité genevoise présente sa requête au Conseil d’Etat accompagnée d’actes officiels établissant son état
-civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres
-de sa famille et, le cas échéant, d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16
-ans demandant à être compris dans l’acte de libération.
-Art. 28
-Genevois ayant en outre une nationalité étrangère acquise ou assurée
-Le citoyen genevois qui a en outre une nationalité étrangère acquise ou assurée et désire être libéré des liens
-de la nationalité suisse et genevoise présente sa requête au Conseil d’Etat, par l’intermédiaire d’un représentant
-diplomatique ou consulaire de la Confédération suisse, accompagnée d’actes officiels établissant son état civil,
-de la preuve de sa nationalité étrangère acquise ou assurée, d’un certificat de domicile pour lui et sa famille et,
-le cas échéant, d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant
-à être compris dans l’acte de libération.
-Source SILGENEVE PUBLIC, 4
-
-rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
-
-Art. 29
-Examen par le Conseil d’Etat
-Le Conseil d’Etat examine la requête et statue par arrêté.
-Art. 30
-Emoluments
-L’émolument de libération des liens de la nationalité genevoise est fixé à 200 francs. Le département est chargé
-de sa perception.
-
-Section 3
-
-Annulation et retrait par décision de l’autorité cantonale
-
-Art. 31
-Autorité compétente
-Le Conseil d’Etat est compétent pour annuler et retirer la nationalité genevoise.
-
-Section 4
-
-Annulation et retrait par décision de l’autorité fédérale
-
-Art. 32
-Autorité compétente
-Le Département fédéral de justice et police est compétent pour annuler et retirer la nationalité suisse et,
-d’entente avec le Conseil d’Etat, la nationalité genevoise.
-
-Chapitre V
-
-Dispositions communes
-
-Art. 33
-
-Communication des cas d’acquisition et de perte de la nationalité genevoise par décision de
-l’autorité
-Le département communique les cas d’acquisition et de perte de la nationalité genevoise par décision de
-l’autorité :
-a) au service état civil et légalisations;(24)
-b) à l’office cantonal de la population et des migrations;(24)
-c) au Secrétariat d’Etat aux migrations;(24)
-d) au service Suisses (secteur passeports).(24)
-
-Chapitre VI
-
-Disposition finale
-
-Art. 34
-Clause abrogatoire
-Le règlement d’application de la loi sur la nationalité genevoise, du 17 février 1956, est abrogé.
-
-Chapitre VII
-
-Dispositions transitoires
-
-Art. 35
-Calcul des taxes
-1 Les taxes fixées à plus de 10 000 francs avant l’entrée en vigueur de la loi sont ramenées à 10 000 francs.
-2 Les autres taxes font l’objet d’une réduction de 30%, le montant minimum étant de 300 francs.
-Art. 36
-Demandes pendantes
-Les demandes sont pendantes au sens de la loi tant qu’elles n’ont pas fait l’objet d’un arrêté du Conseil d’Etat.
-
-RSG
-
-Intitulé
-
-A 4 05.01 R d’application de la loi sur la
-nationalité genevoise
-Modifications :
-1. n.t. : 33/c
-2. n.t. : dénomination du département (1/1,
-1 (note), 1/1b, 3 (note), 3 phr. 1)
-3. n.t. : 13/2
-4. n.t. : 19, annexe
-5. n.t. : 6, 12, 17, 18
-6. n.t. : 12; a. : 19, 20, Annexe (art. 19)
-7. n.t. : 6, 21/2
-8. n.t. : 5/1 phr. 1, 11/1 phr.1
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-15.07.1992
-
-21.07.1992
-
-24.02.1993
-22.12.1993
-
-25.05.1993
-01.01.1994
-
-09.04.1997
-22.06.1998
-10.03.1999
-11.10.2000
-31.01.2001
-01.11.2006
-
-17.04.1997
-02.07.1998
-01.01.2000
-28.10.2000
-08.02.2001
-01.01.2007
-Source SILGENEVE PUBLIC, 5
-
-rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
-9. n. : 33/e;
-n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b,
-33/d;
-a. : 7, 8, 9
-10. n.t. : 12
-11. a. : 21/3
-12. a. : 11/1c (d. : 11/1d >> 11/1c)
-13. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1/1)
-14. a. : 5/1b, 11/1b
-15. n.t. : rectification selon 7C/1, B 2 05
-(4 (note), 4)
-16. n. : 13/6, 13/7;
-n.t. : 11/1, 13/1, 13/2;
-a. : 11/4
-17. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1/1)
-18. n. : 11/4; n.t. : 11/2c
-19. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1/1, 1/2, 3 (note), 3 phr. 1, 22/3,
-26/1, 33/b, 33/c)
-20. n.t. : 11
-21. n.t. : 12/2
-22. n.t. : Remplacement de « service de
-l’état civil » par « service état civil et
-légalisations » : 1/2, 3, 22/3, 26/1, 33/b
-23. n.t. : 2/1 phr. 1, 33/e
-24. n.t. : 1/1, 2, 33/c;
-a. : 33/a (d. : 33/b-e >> 33/a-d)
-25. n.t. : 2/e, 12
-26. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1/1)
-27. n.t. : rectification selon 7C/1, B 2 05
-(11/1d)
-28. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1/1)
-29. n.t. : rectification selon 7C/1, B 2 05 (1/2)
-30. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1/1)
-
-13.12.2006
-
-01.01.2007
-
-17.12.2007
-04.02.2009
-30.11.2009
-18.05.2010
-
-01.01.2008
-12.02.2009
-08.12.2009
-18.05.2010
-
-09.06.2010
-01.01.2011
-
-17.06.2010
-01.01.2011
-
-07.12.2011
-
-15.12.2011
-
-03.09.2012
-
-03.09.2012
-
-15.05.2013
-15.05.2014
-
-18.05.2013
-15.05.2014
-
-23.07.2014
-27.08.2014
-17.12.2014
-
-01.09.2014
-06.09.2014
-01.01.2015
-
-28.01.2015
-29.06.2016
-
-01.03.2015
-01.07.2016
-
-26.04.2017
-04.09.2018
-
-01.06.2017
-04.09.2018
-
-18.02.2019
-
-18.02.2019
-
-14.05.2019
-
-14.05.2019
-
-03.09.2019
-31.08.2021
-
-03.09.2019
-31.08.2021
-
-Source SILGENEVE PUBLIC, 6
+# Titre I Dispositions générales
+
+###### Art. 1 Objet
+
+Le présent règlement précise les dispositions prévues par la loi et fixe les modalités de sa mise en œuvre.
+
+###### Art. 2 Département compétent
+
+Le département chargé de la population, du droit de cité et de la migration (ci-après : département) est le département compétent mentionné dans la loi.
+
+###### Art. 3 Service des naturalisations
+
+<sup>1</sup> Le département délègue au service des naturalisations (ci-après : service) de l'office cantonal de la population et des migrations (ci-après : l’office) les compétences qui lui sont attribuées par la loi, en particulier celles découlant de son article 5, alinéa 3.
+
+<sup>2</sup> Le service est également compétent pour :
+
+- a) examiner les demandes d'exemption portant sur les conditions de la participation à la vie économique ou l'acquisition d’une formation, des connaissances orales et écrites de la langue française ainsi que des connaissances générales sur les conditions de vie en Suisse et dans le canton de Genève, en application des articles 9 de l'ordonnance fédérale et 26 de la loi;
+- b) régler la procédure de prestation de serment des futures citoyennes et futurs citoyens majeurs et percevoir, pour les personnes requérantes ayant atteint leur majorité civile en cours de procédure, l'émolument visé à l'article 13, alinéa 3;
+- c) traiter la requête en réintégration dans son ancien droit de cité genevois d'une citoyenne ou d'un citoyen genevois au sens des articles 39 et suivants de la loi;
+- d) effectuer les enquêtes visées à l'article 34, alinéa 2, de la loi fédérale;
+- e) se prononcer sur la demande de naturalisation facilitée, la demande de réintégration ou le retrait de la nationalité suisse, conformément aux articles 25, alinéa 1, 29, alinéa 1, ou 42 de la loi fédérale;
+- f) instruire la procédure d'annulation au sens des articles 49 et suivants de la loi.
+
+<sup>3</sup> Le service peut édicter des directives qui appliquent ou précisent le présent règlement.
+
+###### Art. 4 Service état civil et légalisations
+
+<sup>1</sup> Le service état civil et légalisations de l’office est compétent pour traiter les demandes de réintégration dans le droit de cité communal au sens de l'article 61 de la loi.
+
+<sup>2</sup> L'office d’état civil spécialisé du service état civil et légalisations est compétent pour enregistrer les cas d'acquisition et de perte du droit de cité genevois intervenant par décision de l'autorité.
+
+###### Art. 5 Autres autorités compétentes
+
+<sup>1</sup> L'office d'état civil auquel incombe l'enregistrement d'un événement d'état civil survenu en Suisse ou à l'étranger est compétent pour enregistrer les cas d'acquisition et de perte du droit de cité genevois intervenant par le seul effet de la loi.
+
+<sup>2</sup> Le centre cantonal de biométrie de l’office est compétent pour :
+
+- a) tenir à jour le registre des citoyennes et citoyens genevois;
+- b) confirmer le droit de cité genevois d'une personne;
+- c) délivrer les certificats de droit de cité genevois portant la preuve de l'acquisition de l'origine genevoise.
+
+<sup>3</sup> Le service de gestion des données de l’office est compétent pour inscrire dans le registre cantonal des habitantes et habitants :
+
+- a) l'acquisition ou la perte du droit de cité genevois des personnes domiciliées dans le canton de Genève;
+- b) l'acquisition ou la perte d'un droit de cité d'un autre canton, par décision de l'autorité fédérale, des personnes domiciliées dans le canton de Genève;
+- c) l'acquisition ou la perte du droit de cité communal des personnes domiciliées dans le canton de Genève.
+
+<sup>4</sup> La commune compétente est l'une de celles qui sont visées par l'article 27, alinéas 2 et 3, de la loi. Ses attributions sont énumérées à l'article 5, alinéa 4, de la loi.
+
+###### Art. 6 Intégration
+
+<sup>1</sup> Le niveau d'intégration de la personne requérante est examiné lors de l'instruction de son dossier, notamment sur la base des documents joints à la demande, de son audition et de la consultation du casier judiciaire informatique VOSTRA.
+
+<sup>2</sup> Le service veille à ce que la personne requérante ait connaissance des moyens mis à sa disposition par l'Etat de Genève pour la préparation à l'évaluation des connaissances générales sur les conditions de vie en Suisse et dans le canton de Genève.
+
+<sup>3</sup> Le bureau de l'intégration et de la citoyenneté peut compléter l'offre de formation en lien avec la naturalisation et proposer des actions favorisant l'intégration des personnes requérantes.
+
+<sup>4</sup> Le département peut conclure des conventions avec des associations à but non lucratif œuvrant pour l'intégration des personnes étrangères dans le canton de Genève. Ces associations doivent disposer de compétences reconnues en matière d'enseignement de la langue française et en matière de citoyenneté, afin de déceler les situations d'analphabétisme ou d'illettrisme, respectivement de donner des cours d'alphabétisation, ainsi que les séances d'information à l'intégration visées à l'article 24, alinéas 2 et 4.
+
+###### Art. 7 Commission consultative « Intégration et naturalisation »
+
+<sup>1</sup> Une commission consultative « Intégration et naturalisation » (ci-après : la commission consultative) est instituée par un protocole d'accord entre les départements concernés et les associations membres de la commission consultative.
+
+<sup>2</sup> La commission consultative est composée de la direction du service, du bureau de l'intégration et de la citoyenneté et des associations mentionnées à l'article 6, alinéa 4. La direction du service la préside.
+
+<sup>3</sup> La commission consultative est compétente pour examiner les demandes d'exemption de tests visées aux articles 24 et 25.
+
+<sup>4</sup> Le protocole d'accord règle notamment la composition exacte de la commission consultative, ainsi que la teneur et l'organisation des séances d'information à l'intégration.
+
+###### Art. 8 Communication de la décision prise par l'autorité
+
+<sup>1</sup> La chancellerie d'Etat communique les arrêtés de refus de naturalisation suisse et d'annulation de la naturalisation suisse :
+
+- a) à la personne requérante;
+- b) à la commune concernée; et
+- c) au service.
+
+<sup>2</sup> Le centre cantonal de biométrie communique les arrêtés de naturalisation à la personne requérante mineure ayant fait l'objet d'une procédure individuelle.
+
+<sup>3</sup> Le service communique les arrêtés de naturalisation :
+
+- a) à la personne requérante majeure; et
+- b) à la commune concernée, lorsque cette dernière a rendu un préavis négatif.
+
+<sup>4</sup> Le service communique les arrêtés de réintégration dans le droit de cité genevois à la personne confédérée et à la commune concernée.
+
+<sup>5</sup> Le service communique les arrêtés de libération du droit de cité genevois à la personne requérante et à la commune concernée.
+
+<sup>6</sup> Les arrêtés de libération du droit de cité genevois des personnes domiciliées à l'étranger sont communiqués à la personne requérante par l'intermédiaire du Secrétariat d'Etat aux migrations.
+
+<sup>7</sup> Le service communique les cas d'acquisition et de perte du droit de cité genevois par décision de l'autorité :
+
+- a) au centre cantonal de biométrie;
+- b) au service de gestion des données;
+- c) à l'office d'état civil spécialisé;
+- d) à l’office cantonal de la protection de la population et des affaires militaires;
+- e) au Secrétariat d'Etat aux migrations.
+
+<sup>8</sup> L'article 49a de l'ordonnance fédérale sur l'état civil, du 28 avril 2004, est applicable pour le surplus.
+
+###### Art. 9 Devoir de collaboration de la personne requérante
+
+<sup>1</sup> Les personnes sollicitées par le service doivent apporter le concours nécessaire à la bonne exécution de l'enquête, et notamment remplir de manière exhaustive et conforme à la vérité tous les formulaires nécessaires au traitement de leur demande de naturalisation, participer à l'entretien de naturalisation et transmettre tout document sollicité par le service.
+
+<sup>2</sup> Les personnes requérantes sont tenues de fournir au service, spontanément, des renseignements sur toutes les circonstances ou tous les changements de circonstances survenus au cours de la procédure dont elles savent, ou doivent savoir, qu'ils pourraient être susceptibles de modifier la procédure, voire de faire obstacle à la naturalisation.
+
+<sup>3</sup> Les renseignements visés à l'alinéa 2 comprennent notamment les infractions pour lesquelles la personne requérante a été condamnée pénalement, de même que les procédures pénales pendantes la concernant et dont elle a connaissance.
+
+###### Art. 10 Entraide administrative
+
+<sup>1</sup> Les autorités cantonales responsables de l'exécution de la loi et du présent règlement peuvent s'échanger les données personnelles des personnes requérantes ou naturalisées, dans la mesure où les destinataires en ont besoin pour accomplir les tâches qui leur incombent en vertu des dispositions légales cantonales et fédérales.
+
+<sup>2</sup> Le service est autorisé à communiquer avec les autorités de poursuite pénale et avec le Service de renseignement de la Confédération, dans le cadre de l'évaluation d’une menace pour la sûreté intérieure ou extérieure de la Suisse visée à l'article 3 de l'ordonnance fédérale, ainsi que dans le cadre de l’évaluation du non-respect de la sécurité et de l'ordre publics visée à l'article 4 de l'ordonnance fédérale.
+
+<sup>3</sup> Le service est autorisé à communiquer avec l'administration fiscale cantonale et avec l'office cantonal des poursuites dans le cadre de l'évaluation de la condition de la réputation financière visée à l'article 4, alinéa 1, de l'ordonnance fédérale.
+
+<sup>4</sup> Le service est autorisé à communiquer avec l'Hospice général dans le cadre de la prise en compte des circonstances personnelles visée à l'article 9 de l'ordonnance fédérale.
+
+<sup>5</sup> Le service est autorisé à communiquer avec le département chargé de l'instruction publique dans le cadre de l'évaluation des connaissances générales de la Suisse visée à l'article 2, alinéa 1, lettre a, de l'ordonnance fédérale, ainsi que dans le cadre de l'évaluation des connaissances de français de la personne candidate visée à l'article 6, alinéas 1 et 2, lettre b, de l'ordonnance fédérale.
+
+###### Art. 11 Transmission de données anonymisées
+
+Le service est autorisé à communiquer des données anonymisées, notamment aux hautes écoles, aux offices de la statistique ou à tout autre organisme, à des fins de recherche scientifique ou pour l'établissement de statistiques répondant à un intérêt public, la demande devant être écrite et motivée.
+
+###### Art. 12 Consultation du casier judiciaire informatique VOSTRA, des juridictions pénales et des autorités de poursuite pénale
+
+<sup>1</sup> Le service consulte le casier judiciaire informatique VOSTRA pour confirmer ou infirmer, dans le rapport d'enquête, la réalisation du critère du respect de la sécurité et de l'ordre publics au sens de l'article 20 de la loi. Il consulte également ce casier à réception de l'autorisation fédérale et, en cas de besoin, à n'importe quel moment de la procédure.
+
+<sup>2</sup> Lorsque la personne requérante est âgée de 12 à 18 ans, le service interroge la juridiction pénale des mineurs du canton et, en cas de nécessité, celle d'autres cantons, afin de valider ou d’invalider, dans le rapport d'enquête, la réalisation du critère du respect de la sécurité et de l'ordre publics. L'article 19, alinéa 2, de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, demeure réservé.
+
+<sup>3</sup> Le service peut également solliciter des autorités pénales compétentes qu'elles l'informent sur d'éventuelles interventions policières et procédures pénales.
+
+<sup>4</sup> Les autorités mentionnées aux alinéas 2 et 3 communiquent également au service, sur demande de ce dernier et gratuitement, toutes les données nécessaires à la vérification de la réalisation du critère du respect de la sécurité et de l'ordre publics.
+
+<sup>5</sup> Les données ainsi recueillies sont strictement confidentielles. Seules les autorités habilitées à se prononcer sur une naturalisation peuvent en prendre connaissance. L'article 39 de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, demeure réservé.
+
+###### Art. 13 Emoluments
+
+*Acquisition du droit de cité genevois par les personnes confédérées*
+
+<sup>1</sup> Le service perçoit, au moment du dépôt de la requête, un émolument de 100 francs destiné à couvrir les frais de procédure.
+
+*Naturalisation ordinaire des personnes étrangères*
+
+<sup>2</sup> Le service perçoit, au moment du dépôt de la requête, un émolument de naturalisation ordinaire, destiné à couvrir les frais de procédure, d'un montant de :
+
+- a) 300 francs pour la personne étrangère mineure de 9 à 17 ans (procédure individuelle allégée);
+- b) 850 francs pour la personne étrangère majeure de moins de 25 ans (procédure individuelle allégée);
+- c) 1 250 francs pour la personne étrangère de plus de 25 ans (procédure individuelle);
+- d) 1 360 francs pour les couples mariés ou liés par un partenariat enregistré, dont au moins l'un des deux membres a moins de 25 ans (procédure pour couple);
+- e) 2 000 francs pour les couples mariés ou liés par un partenariat enregistré, dont les deux membres ont plus de 25 ans (procédure pour couple);
+- f) 300 francs par enfant mineur compris dans la procédure de ses parents.
+
+<sup>3</sup> Le service perçoit, avant la convocation à la prestation de serment, un émolument de 350 francs, destiné à couvrir les frais en lien avec la prestation de serment, pour l'enfant mineur qui a atteint sa majorité avant la délivrance de l'arrêté de naturalisation du Conseil d'Etat.
+
+*Renonciation*
+
+<sup>4</sup> Le service perçoit, au moment du dépôt de la requête en libération du droit de cité, un émolument de 200 francs destiné à couvrir les frais de procédure.
+
+*Certificat de droit de cité genevois*
+
+<sup>5</sup> Le centre cantonal de biométrie perçoit, avant la délivrance du certificat de droit de cité genevois, un émolument de 30 francs.
+
+# Titre II Acquisition du droit de cité genevois et de la nationalité suisse
+
+## Chapitre I Acquisition par décision de l'autorité cantonale
+
+### Section 1 Acquisition du droit de cité genevois par les personnes confédérées
+
+###### Art. 14 Procédure
+
+<sup>1</sup> La personne requérante et, le cas échéant, sa conjointe ou son conjoint ou sa ou son partenaire enregistré, ainsi que ses enfants mineurs s'ils sont compris dans la demande, présentent une requête sur la formule ad hoc signée et accompagnée des actes officiels et documents suivants :
+
+- a) l'original de l'acte tiré du registre de l'état civil suisse et datant de moins de 6 mois;
+- b) une photocopie du certificat de domicile pour Confédérés ou de l'attestation d'établissement pour Confédérés;
+- c) pour les enfants mineurs, les consentements requis par l'article 12, alinéas 2 et 3, de la loi;
+- d) la copie d'une pièce d'identité des personnes dont le consentement est requis au sens de la lettre c du présent alinéa et de l'article 12 de la loi.
+
+<sup>2</sup> Le service peut exiger la remise de tout document supplémentaire nécessaire à la clarification de la situation personnelle de la personne requérante.
+
+<sup>3</sup> La procédure est engagée uniquement si :
+
+- a) la condition de la durée de séjour de l'article 11, alinéa 1, de la loi est remplie;
+- b) tous les documents requis ont été présentés; et
+- c) l'émolument a été payé.
+
+### Section 2 Naturalisation de personnes étrangères
+
+###### Art. 15 Déclarations personnelles
+
+<sup>1</sup> La personne requérante confirme par sa signature sur la ou les formules officielles :
+
+- a) qu'elle respecte la sécurité et l'ordre publics suisses;
+- b) qu'elle a pleinement conscience du risque que sa demande soit rejetée :
+  - 1° si elle fait l'objet d'une procédure pénale en cours ou si elle a fait l'objet d'une condamnation pénale, en Suisse ou à l'étranger, pour des crimes ou des délits,
+  - 2° en raison de sa dépendance à l'assistance publique au cours des 3 années précédant le dépôt de la demande de naturalisation,
+  - 3° en raison d'arriérés d'impôts, de poursuites en force ou d'actes de défaut de biens de moins de 5 ans.
+
+<sup>2</sup> Les déclarations écrites mentionnées à l’alinéa 1 doivent être signées individuellement par toutes les personnes majeures comprises dans la demande.
+
+<sup>3</sup> Les déclarations prévues à l'alinéa 1, lettres a et b, chiffre 1, doivent également être signées par les représentants légaux des personnes mineures ayant atteint l'âge de 12 ans révolus.
+
+###### Art. 16 Respect de la sécurité et de l'ordre publics
+
+<sup>1</sup> Les inscriptions au casier judiciaire informatique VOSTRA visées à l'article 4, alinéas 2 et 3, de l'ordonnance fédérale et relatives au respect de la sécurité et de l'ordre publics font obstacle à la naturalisation.
+
+<sup>2</sup> Les peines et mesures fondées sur la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, qui ne figurent pas au casier judiciaire informatique VOSTRA doivent être examinées au cas par cas.
+
+<sup>3</sup> Lorsque la personne requérante fait l'objet d'une inscription au casier judiciaire informatique VOSTRA en raison d’une condamnation pénale faisant obstacle à la naturalisation, le service rend son préavis sans examiner la réalisation des autres conditions matérielles requises pour déterminer le niveau d'intégration.
+
+###### Art. 17 Evaluation des connaissances linguistiques
+
+<sup>1</sup> La personne requérante doit prouver qu'elle dispose du niveau minimal de connaissances en français visé à l'article 6 de l'ordonnance fédérale.
+
+<sup>2</sup> La personne requérante peut disposer d'une attestation des compétences linguistiques minimales en français, reconnue par le Secrétariat d'Etat aux migrations.
+
+<sup>3</sup> Est également considérée comme attestation des compétences linguistiques au sens de l'article 6, alinéa 2, lettre d, de l'ordonnance fédérale la maturité gymnasiale ou fédérale effectuée dans une autre langue nationale et obtenue avec la moyenne en français.
+
+<sup>4</sup> En cas de scolarité obligatoire en filière bilingue, le taux d'enseignement en français doit être égal ou supérieur à 50% pour répondre à l'exigence de l'article 6, alinéa 2, lettre b, de l'ordonnance fédérale.
+
+###### Art. 18 Evaluation des connaissances générales sur les conditions de vie en Suisse et dans le canton de Genève
+
+<sup>1</sup> L'évaluation des connaissances générales sur les conditions de vie en Suisse et dans le canton de Genève (ci-après : test de connaissances générales) se fait par écrit. Les tests effectués sur support papier sont conservés pendant 3 mois par le service.
+
+<sup>2</sup> Le test de connaissances générales porte notamment sur les sujets suivants :
+
+- a) géographie, histoire, us et coutumes, religions et jours de fête en Suisse et dans le canton de Genève;
+- b) aspects politiques et sociétaux, démocratie, fédéralisme, droits et devoirs des citoyennes et citoyens.
+
+<sup>3</sup> Le contenu, les modalités de l'évaluation ainsi que les conditions de sa réussite sont déterminés par voie de directives émises par le service.
+
+<sup>4</sup> Sont dispensées du test de connaissances générales les personnes qui :
+
+- a) sont âgées de moins de 12 ans au moment du dépôt de la demande;
+- b) remplissent les conditions d'exemption prévues aux articles 23, alinéa 1, et 26, alinéa 1, de la loi.
+
+###### Art. 19 Indices d'intégration insuffisante
+
+<sup>1</sup> Sont considérées comme des indices tendant à démontrer une intégration insuffisante et ne permettant pas une dispense du test linguistique au sens de l'article 23, alinéa 1, de la loi, les situations où la personne requérante :
+
+- a) a suivi sa scolarité obligatoire, dispensée en français, pendant moins de 5 ans;
+- b) a suivi sa scolarité obligatoire avec un taux d'enseignement en français inférieur à 50%;
+- c) n'a pas obtenu son diplôme de fin de formation du degré secondaire II ou du degré tertiaire, avec un taux d'enseignement en français de 50% au moins.
+
+<sup>2</sup> Sont considérées comme des indices tendant à démontrer une intégration insuffisante et ne permettant pas une dispense du test de connaissances générales, au sens de l'article 23, alinéa 1, de la loi, les situations où la personne requérante :
+
+- a) n'a pas suivi dans le canton de Genève les cycles 2 et 3 du plan d'études romand, correspondant aux degrés allant de la 5<sup>e</sup> année primaire à la 11<sup>e</sup> année du cycle d’orientation, ou les a suivis pendant moins de 5 ans;
+- b) a suivi sa scolarité obligatoire dans une école privée du canton de Genève qui ne suit pas le programme d'enseignement de l'instruction publique genevoise;
+- c) n'a pas obtenu son diplôme de fin de formation du degré secondaire II ou du degré tertiaire dans un établissement dont le programme d'enseignement est équivalent à celui de l'instruction publique genevoise.
+
+###### Art. 20 Demande de dispense
+
+<sup>1</sup> En vue de l'examen de sa demande de dispense du test linguistique prévue à l'article 23, alinéa 1, de la loi, la personne requérante doit, au moment du dépôt de sa demande de naturalisation, produire les documents suivants :
+
+- a) une attestation de scolarité obligatoire certifiant d'une scolarité en français pendant au minimum 5 ans ou son diplôme du degré secondaire II ou du degré tertiaire obtenu au terme d'une formation en français;
+- b) pour les personnes fréquentant ou ayant fréquenté une école privée, le formulaire fourni par le service.
+
+<sup>2</sup> En vue de l'examen de sa demande de dispense au test de connaissances générales, la personne requérante doit, au moment du dépôt de sa demande de naturalisation, produire les documents suivants :
+
+- a) une attestation du canton de Genève certifiant d'une scolarité obligatoire pendant au minimum 5 ans ou son diplôme de fin de formation du degré secondaire II ou du degré tertiaire;
+- b) pour les personnes fréquentant ou ayant fréquenté une école privée, le formulaire fourni par le service.
+
+<sup>3</sup> Lorsque la personne requérante âgée de 12 à 25 ans ne peut pas être dispensée du test de connaissances générales en vertu de l'article 19, alinéa 2, elle passe une évaluation simplifiée de ses connaissances générales sur les conditions de vie en Suisse et dans le canton de Genève. Cette évaluation a lieu au moyen d'un test écrit simplifié, lors de son audition par une enquêtrice ou un enquêteur.
+
+<sup>4</sup> Sur demande, le service confirme, par écrit, que la personne requérante est dispensée des tests.
+
+<sup>5</sup> Le contenu et les modalités de l'évaluation citée à l'alinéa 3, ainsi que les conditions de sa réussite, sont déterminés par voie de directive émise par le service.
+
+###### Art. 21 Conséquences de la réussite ou de l'échec du test de connaissances générales
+
+<sup>1</sup> Le service délivre l'attestation de réussite ou d'échec au test de connaissances générales. La durée de validité de cette attestation est illimitée.
+
+<sup>2</sup> Les personnes qui n'ont pas réussi le test écrit de connaissances générales sont autorisées à se représenter à une session de test ultérieure.
+
+<sup>3</sup> En cas d'échec au test écrit simplifié de connaissances générales au sens de l'article 20, alinéa 3, l'enquêtrice ou l'enquêteur chargé du dossier organise une nouvelle audition, dans le délai d'un mois au plus tôt, pour une nouvelle tentative. La procédure de naturalisation est suspendue jusqu'à la réussite du test écrit simplifié, mais au maximum pour une durée de 3 ans, et la reprise de la procédure a lieu à la demande de la personne requérante.
+
+<sup>4</sup> L'attestation de réussite du test de connaissances générales ne dispense pas le service d'évaluer les intérêts civiques de la personne requérante, ni de s'assurer qu'elle s'est familiarisée avec les conditions de vie en Suisse au sens du droit fédéral, en particulier le réseau d'amitié, la participation à la vie locale et le suivi des médias et de l'actualité.
+
+###### Art. 22 Participation à la vie économique ou acquisition d'une formation
+
+<sup>1</sup> La personne requérante majeure participe à la vie économique lorsque son revenu, sa fortune ou des prestations de tiers auxquelles elle a droit lui permettent de couvrir le coût de la vie et de s’acquitter de son éventuelle obligation d’entretien.
+
+<sup>2</sup> La personne requérante acquiert une formation lorsqu'elle suit, au moment du dépôt de sa demande et en cours de procédure de naturalisation, une formation ou un perfectionnement menant à un diplôme reconnu aux niveaux fédéral ou cantonal.
+
+<sup>3</sup> La personne requérante collabore en fournissant au service, spontanément ou sur requête, tout document justifiant de sa situation financière. L'article 6 est applicable pour le surplus.
+
+<sup>4</sup> Le service peut requérir lui-même ces informations, procéder à des vérifications ou demander des renseignements complémentaires auprès des services concernés des administrations cantonale ou fédérale.
+
+<sup>5</sup> Le service consulte l'autorité compétente pour l'octroi de l'assistance publique, afin de vérifier si la personne requérante est ou a été à la charge de l'assistance publique, conformément à l'article 24, alinéa 3, de la loi.
+
+<sup>6</sup> La personne requérante en cours d’acquisition d’une formation collabore en fournissant au service, spontanément ou sur requête, les documents attestant de cette dernière. L'article 9 est applicable pour le surplus.
+
+###### Art. 23 Intégration des membres de la famille de nationalité étrangère
+
+<sup>1</sup> Le critère d'encouragement de l'intégration des membres de la famille de nationalité étrangère au sens de l'article 25 de la loi n'est pas rempli lorsque l'instruction révèle que la personne requérante s'oppose à l'intégration des membres de sa famille de nationalité étrangère.
+
+<sup>2</sup> Lorsque l'instruction permet de déceler de forts indices que la personne requérante s'oppose à l'intégration des membres de sa famille de nationalité étrangère, l'enquêtrice ou l'enquêteur procède à l'audition de ces derniers.
+
+<sup>3</sup> Selon les circonstances, l'enquêtrice ou l'enquêteur peut également procéder à l'audition de tiers, de même que consulter toute autorité pouvant se prononcer sur la situation familiale.
+
+<sup>4</sup> L'article 29 est applicable pour le surplus.
+
+###### Art. 24 Exemptions au test de connaissances générales et aux tests de connaissances orales et écrites en français – Conditions
+
+<sup>1</sup> Les personnes en situation d'analphabétisme ou d'illettrisme et les personnes gravement atteintes dans leur santé au sens de l'article 9, lettres a, b et c, chiffre 1, de l'ordonnance fédérale, ou souffrant de troubles cognitifs liés à l'âge, peuvent être exemptées de l'obligation de démontrer la réalisation des conditions visées aux articles 17 et 18 du présent règlement et de l'obligation de présenter, au moment du dépôt de leur demande de naturalisation ordinaire, une attestation au sens de l'article 28, alinéa 1, lettres g et h, du présent règlement.
+
+<sup>2</sup> Elles sont toutefois astreintes à passer préalablement, au moins une fois, le ou les tests dont elles demandent à être exemptées, ainsi qu'à participer aux séances d'information à l'intégration proposées par les associations habilitées par le département.
+
+<sup>3</sup> Sont libérées de l'obligation de passer préalablement, au moins une fois, le ou les tests dont elles demandent à être exemptées en application de l'alinéa 2 les personnes dont l'état de santé rend manifestement impossible toute participation à une session de test, en dépit d'éventuelles conditions spéciales et de moyens auxiliaires adaptés à leur situation médicale pouvant être proposés par les établissements d'évaluation.
+
+<sup>4</sup> Sont libérées de l'obligation de participer aux séances d'information à l'intégration au sens de l'alinéa 2 les personnes qui, en raison de leur état de santé, sont dans l'incapacité de suivre de telles séances ou pour lesquelles il est constaté un niveau d'autonomie sociale suffisant.
+
+###### Art. 25 Exemptions au test de connaissances générales et aux tests de connaissances orales et écrites en français – Procédure
+
+<sup>1</sup> Toute demande d'exemption doit être déposée avant le dépôt de la demande de naturalisation, auprès de l'association compétente de la commission consultative, au moyen du formulaire de demande d'exemption délivré par le service et des documents complémentaires sollicités par le service.
+
+<sup>2</sup> Les membres de la commission consultative peuvent solliciter de la personne requérante toute pièce complémentaire qu'ils estiment utile pour l'instruction de la demande d'exemption. Le service peut également demander des renseignements complémentaires auprès des administrations ou auprès de tiers concernés.
+
+<sup>3</sup> Les associations membres de la commission consultative établissent un rapport explicatif.
+
+<sup>4</sup> Le service informe par écrit la personne requérante du préavis rendu par la commission consultative.
+
+###### Art. 26 Exemptions à la participation à la vie économique ou à l’acquisition d'une formation – Conditions et procédure
+
+<sup>1</sup> Les personnes qui se trouvent dans une des situations visées à l'article 9 de l'ordonnance fédérale peuvent être exemptées de l'obligation de démontrer leur participation à la vie économique ou leur acquisition d'une formation au sens de l'article 24 de la loi.
+
+<sup>2</sup> La demande d'exemption doit être déposée avant le dépôt de la demande de naturalisation, auprès du service, au moyen du formulaire de demande d'exemption et des documents demandés.
+
+<sup>3</sup> Le service rend son préavis après examen de l'ensemble des pièces au dossier d'exemption et informe par écrit la personne requérante.
+
+###### Art. 27 Portée des préavis rendus par la commission consultative et le service
+
+<sup>1</sup> En cas de préavis positif de la commission consultative, la personne requérante est habilitée à déposer son dossier de naturalisation sans y joindre les attestations visées à l'article 28, lettres g ou h.
+
+<sup>2</sup> En cas de préavis positif du service, l'absence de participation à la vie économique ou d'acquisition d'une formation pour juste motif est prise en compte de manière appropriée, dans le cadre de l'examen des conditions matérielles de la naturalisation.
+
+<sup>3</sup> En cas de dépôt du dossier de naturalisation ordinaire par la personne requérante nonobstant un préavis négatif, le service est habilité à :
+
+- a) mettre en suspens la procédure en application de l'article 36, alinéas 2 et 3, du présent règlement; ou
+- b) proposer au Conseil d'Etat de rendre un arrêté de refus de naturalisation en vertu de l'article 33, alinéa 3, lettre a, de la loi.
+
+###### Art. 28 Documents à joindre obligatoirement à la formule officielle
+
+<sup>1</sup> La formule officielle doit obligatoirement être accompagnée des documents suivants, qui concernent la personne requérante et, le cas échéant, les personnes incluses dans la demande, sauf exceptions prévues aux articles 18 à 20 et 24 :
+
+- a) la formule fédérale;
+- b) l'original de l'acte tiré du registre de l'état civil suisse contenant la mention « en vue d’une procédure de naturalisation », datant de moins de 6 mois;
+- c) une photocopie de l'autorisation d'établissement, dont le délai de contrôle n'est pas dépassé ou qui a été échangée contre une carte de légitimation délivrée par le Département fédéral des affaires étrangères, ainsi que tout autre document d'identité nécessaire;
+- d) 2 photographies format passeport;
+- e) pour les personnes majeures uniquement, une attestation de l'administration fiscale cantonale, datant de moins de 3 mois;
+- f) pour les personnes majeures uniquement, une attestation de l'office cantonal des poursuites ou de l'autorité compétente du lieu où la personne requérante a précédemment séjourné en Suisse au cours des 5 ans précédant sa demande, datant de moins de 3 mois;
+- g) l'attestation de connaissance de la langue française visée à l'article 17 du présent règlement;
+- h) l'original de l'attestation de réussite du test de connaissances générales visée à l'article 21 du présent règlement;
+- i) pour les enfants mineurs uniquement, les consentements requis par l'article 18 de la loi;
+- j) une copie d'une pièce d'identité des personnes dont le consentement est requis au sens de la lettre i.
+
+<sup>2</sup> Le service détermine tout document complémentaire devant être joint à la demande.
+
+###### Art. 29 Enquête sur le niveau d’intégration et la résidence effective de la personne requérante et de sa famille
+
+<sup>1</sup> L'enquête est menée par une enquêtrice ou un enquêteur assermenté du département.
+
+<sup>2</sup> Les personnes requérantes sollicitées par l'enquêtrice ou l'enquêteur doivent apporter le concours nécessaire à la bonne exécution de l'enquête dans l'intérêt public. L’article 9 est réservé pour le surplus.
+
+<sup>3</sup> L'enquêtrice ou l'enquêteur auditionne la personne requérante âgée de 12 ans ou plus au moment du dépôt de la demande et prend contact si nécessaire avec les personnes indiquées en référence. L'article 16, alinéa 3, demeure réservé.
+
+<sup>4</sup> En cas de doute sur la résidence effective ou sur le niveau d'intégration de la personne requérante, une enquête domiciliaire et des investigations complémentaires peuvent être menées. Leurs modalités sont précisées par voie de directives émises par le service.
+
+<sup>5</sup> Le rapport d'enquête est lié à la procédure qu'il documente. En cas de nouvelle demande, un nouveau rapport d'enquête doit être établi.
+
+###### Art. 30 Reprise de la procédure
+
+<sup>1</sup> En cas de reprise de la procédure après une mise en suspens, un rapport d'enquête complémentaire doit être établi et, selon les circonstances, une nouvelle audition de la personne requérante doit être effectuée.
+
+<sup>2</sup> Un rapport d'enquête complémentaire doit être établi lorsque le motif de la suspension concerne :
+
+- a) une personne requérante ayant atteint l'âge de 12 ans durant la suspension, qui doit alors être auditionnée. Les articles 18 à 20 demeurent réservés;
+- b) une personne requérante ayant atteint l'âge de 18 ans durant la suspension, qui doit alors être auditionnée et produire les documents prévus à l'article 28, alinéa 1, lettres e et f.
+
+###### Art. 31 Préavis de la commune
+
+<sup>1</sup> Le service transmet à la commune compétente le rapport d'enquête et les éventuels compléments d'enquête, le « formulaire photo » ainsi que le préavis communal à compléter. Il peut également lui transmettre d'autres documents, à titre exceptionnel et uniquement lorsque cela s'avère nécessaire.
+
+<sup>2</sup> La commune compétente ne mène pas de nouvelle enquête sur le niveau d'intégration de la personne requérante. Si cela s'avère nécessaire, elle peut attirer l'attention du service sur des aspects qu'elle estime douteux. Dans un tel cas, le service peut demander à la commune compétente de procéder à une vérification sommaire au sens de l'article 29, alinéa 4, de la loi et de lui transmettre un rapport écrit circonstancié.
+
+<sup>3</sup> La commune compétente transmet son préavis au service dans un délai de 3 mois et en informe par écrit la personne requérante.
+
+<sup>4</sup> Lorsque le préavis négatif n'est pas conforme au droit ou qu'il s'appuie sur des faits ne ressortant pas du dossier de naturalisation de la personne requérante, le service informe la commune compétente de son intention de ne pas suivre son préavis et de soumettre au Conseil d'Etat un projet d'arrêté de naturalisation avec indication des voies de recours. L'arrêté de naturalisation est notifié à la commune compétente.
+
+###### Art. 32 Durée de la procédure
+
+<sup>1</sup> Les circonstances visées à l'article 31, alinéa 2, de la loi dépendent notamment :
+
+- a) de la complexité du dossier;
+- b) du niveau de collaboration de la personne requérante.
+
+<sup>2</sup> L'article 36 du présent règlement est réservé.
+
+###### Art. 33 Autorisation fédérale
+
+<sup>1</sup> Après réception du préavis communal, le service transmet au Secrétariat d'Etat aux migrations le rapport d'enquête favorable, les éventuels compléments d'enquête, le formulaire fédéral dûment complété par la personne requérante et l'autorisation fédérale à compléter, ainsi que toute pièce du dossier utile à la délivrance de l'autorisation fédérale.
+
+<sup>2</sup> Les conditions d'octroi sont réglées par le droit fédéral.
+
+###### Art. 34 Non-entrée en matière
+
+<sup>1</sup> Le service n'entre pas en matière sur les demandes de naturalisation notamment lorsque :
+
+- a) les conditions formelles prévues à l'article 17 de la loi ne sont pas remplies;
+- b) tous les documents requis visés par l'article 28 du présent règlement ne sont pas joints à la formule officielle;
+- c) l'attestation de langue n'est pas conforme aux exigences prévues par les articles 21 de la loi et 17, alinéas 1 et 2, du présent règlement;
+- d) la personne requérante a échoué au test visé aux articles 22, alinéa 1, de la loi et 18, alinéa 1, du présent règlement;
+- e) la personne requérante a été à la charge de l'assistance publique dans les 3 ans précédant le dépôt de sa demande de naturalisation;
+- f) la personne requérante a fait l'objet de poursuites en force ou d'actes de défaut de biens de moins de 5 ans, pour un montant total de plus de 1 500 francs;
+- g) la personne requérante ne s'est pas intégralement acquittée de ses impôts au moment du dépôt de sa demande de naturalisation.
+
+<sup>2</sup> Les articles 24 et 26 du présent règlement demeurent réservés s'agissant des hypothèses visées à l'alinéa 1, lettres c à g, du présent article.
+
+<sup>3</sup> Dans tous les cas, le service informe la personne requérante de la non-entrée en matière sur sa demande de naturalisation et lui retourne son dossier.
+
+###### Art. 35 Décision d'irrecevabilité
+
+<sup>1</sup> Le service rend une décision d'irrecevabilité :
+
+- a) lorsque la personne requérante viole son devoir de collaboration au sens des articles 6 de la loi et 9 du présent règlement;
+- b) lorsqu'il apparaît qu'au moment de l'instruction de la demande par une enquêtrice ou un enquêteur, la personne requérante ne remplit pas toutes les conditions formelles des articles 9 de la loi fédérale et 17 de la loi;
+- c) lorsque la personne requérante ne s'est pas acquittée, dans le délai imparti, des émoluments prévus à l'article 13, alinéa 2, du présent règlement.
+
+<sup>2</sup> Dans tous les cas, le service informe la personne requérante de l'irrecevabilité de sa demande de naturalisation.
+
+<sup>3</sup> La procédure ne peut être réengagée que si la personne requérante dépose une nouvelle demande, sujette à émolument.
+
+###### Art. 36 Suspension de la procédure de naturalisation
+
+<sup>1</sup> Lorsque le sort de la procédure de naturalisation dépend de celui d'une procédure pendante devant une autorité civile, pénale ou administrative, le service peut suspendre la procédure de naturalisation jusqu’à droit connu sur celle-ci. Sont notamment visées la procédure pénale ou la procédure de prolongation, de révocation ou de caducité de l'autorisation d'établissement, ouvertes à l'encontre de la personne requérante.
+
+<sup>2</sup> Le service peut également suspendre la procédure de naturalisation jusqu'à amélioration notoire des carences constatées lors de l'enquête.
+
+<sup>3</sup> Les carences pouvant donner lieu à une suspension de la procédure de naturalisation concernent notamment les situations suivantes :
+
+- a) le sens civique, le réseau d'amitié, le suivi des médias et de l'actualité suisses, la participation à la vie locale ou l'encouragement de l'intégration des membres de la famille de nationalité étrangère se sont révélés insuffisants;
+- b) la personne requérante ne dispose pas d'une fortune propre à assurer son indépendance financière et ne participe pas, ou de manière insuffisante, à la vie économique, ou ne suit aucune formation certifiante;
+- c) la personne requérante fait l'objet, en cours de procédure, de poursuites ou actes de défaut de biens;
+- d) la personne requérante est, en cours de procédure, en retard dans le paiement de ses impôts ou fait l'objet d'une dette d'impôts, y compris en cas d'accord de paiement conclu avec les autorités fiscales;
+- e) la personne requérante devient dépendante de l'assistance publique en cours de procédure.
+
+<sup>4</sup> La mise en suspens peut être ordonnée à tout moment de la procédure de naturalisation.
+
+###### Art. 37 Classement de la procédure de naturalisation
+
+<sup>1</sup> La procédure de naturalisation peut être classée à la demande de la personne requérante ou à l'initiative du service.
+
+<sup>2</sup> Le service peut classer une procédure de naturalisation notamment lorsque :
+
+- a) la personne requérante a déclaré son départ de Suisse durant la procédure de naturalisation;
+- b) la personne requérante a quitté le territoire suisse durant la procédure de naturalisation, pendant plus de 6 mois, pour des motifs personnels;
+- c) la personne requérante a quitté le territoire suisse durant la procédure de naturalisation, pendant plus d'un an, sur ordre de son employeur ou à des fins de formation ou de perfectionnement;
+- d) la personne requérante a transféré son domicile dans un autre canton avant l'examen des conditions matérielles de la naturalisation;
+- e) la procédure de naturalisation a été suspendue pendant plus de 36 mois au total et que la personne requérante n'a pas demandé la reprise de sa procédure de naturalisation;
+- f) la personne requérante ne s'est pas acquittée, dans le délai imparti, des émoluments prévus à l'article 13, alinéa 3.
+
+<sup>3</sup> La procédure de naturalisation ne peut être réengagée que si la personne requérante dépose une nouvelle demande, sujette à émolument.
+
+###### Art. 38 Prestation de serment
+
+<sup>1</sup> La personne requérante peut demander à reporter sa présence à la cérémonie de prestation de serment, pour juste motif et sur présentation des justificatifs nécessaires. Le service lui notifie alors une nouvelle convocation.
+
+<sup>2</sup> La personne requérante majeure au bénéfice d'une exemption en application de l'article 24, en raison d'un lourd handicap ou d'une grave maladie, peut être dispensée, sur demande, de la prestation de serment.
+
+<sup>3</sup> Lorsque le délai pour sa participation à la prochaine cérémonie de prestation de serment relève d'une rigueur excessive, la personne requérante majeure au bénéfice d'une procédure de naturalisation accélérée au sens du droit fédéral peut également être dispensée, sur demande, de la prestation de serment.
+
+<sup>4</sup> Lorsque, sans raison valable, la personne requérante ne s'est pas présentée à la cérémonie de prestation de serment, le service la convoque une ultime fois à la cérémonie de prestation de serment suivante.
+
+###### Art. 39 Caducité de l'arrêté de naturalisation
+
+<sup>1</sup> L'arrêté de naturalisation devient caduc lorsque :
+
+- a) une seconde fois et sans raison valable, la personne requérante ne s'est pas présentée à la cérémonie de prestation de serment à laquelle elle avait été convoquée en application de l'article 35, alinéa 4;
+- b) les conditions de la naturalisation ordinaire ne sont plus remplies entre son prononcé et la cérémonie de prestation de serment.
+
+<sup>2</sup> Le service informe la personne requérante de la caducité de son arrêté de naturalisation.
+
+### Section 3 Réintégration dans le droit de cité genevois
+
+###### Art. 40 Procédure
+
+<sup>1</sup> La citoyenne ou le citoyen genevois et, le cas échéant, ses enfants mineurs s'ils sont compris dans la demande, présentent une requête sur la formule ad hoc signée et accompagnée des actes officiels et documents suivants :
+
+- a) l'original de l'acte tiré du registre de l'état civil suisse datant de moins de 6 mois;
+- b) l'original d'un acte d'état civil attestant la possession antérieure d'un droit de cité genevois, datant de moins de 6 mois;
+- c) une photocopie du certificat de domicile;
+- d) le consentement requis par l'article 42, alinéa 1, de la loi s'agissant des enfants mineurs;
+- e) une copie d'une pièce d'identité des personnes dont le consentement est requis au sens de la lettre d du présent alinéa et de l'article 42, alinéa 1, de la loi.
+
+<sup>2</sup> Le service détermine tout document supplémentaire devant être joint à la demande.
+
+<sup>3</sup> La procédure en réintégration dans le droit de cité genevois est engagée uniquement si tous les documents requis sont présentés.
+
+<sup>4</sup> Le service rend une décision de non-entrée en matière si la condition visée à l'alinéa 3 n'est pas remplie.
+
+<sup>5</sup> Le Conseil d’Etat se prononce sur les requêtes en réintégration dans le droit de cité genevois qui lui sont soumises par le service et statue par un arrêté sujet à recours.
+
+## Chapitre II Acquisition par décision de l'autorité fédérale
+
+###### Art. 41 Décision de l'autorité fédérale
+
+<sup>1</sup> Le service est l'autorité cantonale compétente visée aux articles 25, alinéa 1, et 29, alinéa 1, de la loi fédérale.
+
+<sup>2</sup> Le service effectue l'enquête visée à l'article 34, alinéa 2, de la loi fédérale. L'article 29 du présent règlement est applicable.
+
+# Titre III Perte du droit de cité genevois et de la nationalité suisse
+
+## Chapitre I Perte par le seul effet de la loi
+
+###### Art. 42 Par acquisition d'un nouveau droit de cité cantonal – Procédure
+
+<sup>1</sup> La personne requérante doit signer la déclaration de renonciation au droit de cité genevois avant le prononcé de l'acquisition de son nouveau droit de cité cantonal et l'envoyer en original au service état civil et légalisations.
+
+<sup>2</sup> Le service état civil et légalisations prend acte de la renonciation au droit de cité genevois et ordonne à l'office d'état civil compétent la radiation du droit de cité genevois dans le registre de l'état civil.
+
+<sup>3</sup> Aucun émolument ne peut être perçu.
+
+## Chapitre II Perte par décision de l'autorité
+
+### Section 1 Renonciation au droit de cité genevois
+
+###### Art. 43 Procédure
+
+<sup>1</sup> La citoyenne ou le citoyen genevois et, le cas échéant, ses enfants mineurs s'ils sont compris dans la demande, présentent une requête sur la formule ad hoc signée et accompagnée des actes officiels et documents suivants :
+
+- a) pour les personnes célibataires sans enfants uniquement, l'original de l'acte tiré du registre de l'état civil suisse datant de moins de 6 mois;
+- b) pour les personnes mariées, divorcées ou veuves uniquement, l'original du certificat de famille tiré du registre de l'état civil suisse datant de moins de 6 mois;
+- c) pour les personnes célibataires avec enfants uniquement, l'original du certificat relatif à l'état de la famille tiré du registre de l'état civil suisse datant de moins de 6 mois;
+- d) une attestation sur l'honneur certifiant qu'elle ou il possède au moins un droit de cité d'un autre canton;
+- e) pour les personnes domiciliées hors canton uniquement, une attestation de résidence;
+- f) pour les enfants mineurs uniquement, les consentements et assentiments requis par l'article 47, alinéas 3 et 4, de la loi;
+- g) la copie d'une pièce d'identité des personnes dont le consentement est requis au sens de la lettre f du présent article;
+- h) la déclaration de la conjointe ou du conjoint et des enfants mineurs de plus de 16 ans qui demandent à être compris dans la demande;
+- i) pour la citoyenne ou le citoyen genevois domicilié à l'étranger uniquement, la preuve d'une nationalité étrangère acquise et assurée.
+
+<sup>2</sup> Le service détermine tout document supplémentaire devant être joint à la demande.
+
+<sup>3</sup> La requête est déposée :
+
+- a) auprès du service pour la citoyenne ou le citoyen genevois domicilié dans un autre canton;
+- b) auprès de la représentation diplomatique ou consulaire suisse compétente pour la citoyenne ou le citoyen genevois domicilié à l'étranger. La représentation diplomatique ou consulaire suisse compétente transmet la demande au service par le biais du Secrétariat d'Etat aux migrations.
+
+<sup>4</sup> La procédure est engagée uniquement si tous les documents requis sont joints à la requête.
+
+<sup>5</sup> Le service rend une décision de non-entrée en matière si les conditions de l'alinéa 3 ne sont pas remplies.
+
+<sup>6</sup> Après instruction du dossier par le service, le Conseil d'Etat se prononce sur les requêtes en libération et statue par arrêté.
+
+### Section 2 Annulation par décision de l'autorité cantonale
+
+###### Art. 44 Procédure
+
+<sup>1</sup> L'enquête vise à identifier les déclarations mensongères ou la dissimulation de faits essentiels ayant pu indûment amener à naturaliser ou à réintégrer dans le droit de cité genevois la personne requérante et, le cas échéant, les personnes qui étaient comprises dans la demande. L'article 29 est applicable par analogie.
+
+<sup>2</sup> Une fois l'instruction terminée, le service invite la citoyenne ou le citoyen genevois à exercer son droit d'être entendu.
+
+<sup>3</sup> Si les conditions d'annulation sont remplies, le service transmet le dossier au Conseil d'Etat, qui statue par arrêté.
+
+# Titre IV Dispositions finales et transitoires
+
+###### Art. 45 Clause abrogatoire
+
+Le règlement d'application de la loi sur la nationalité genevoise, du 15 juillet 1992, est abrogé.
+
+###### Art. 46 Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1<sup>er</sup> septembre 2024.
+
+###### Art. 47 Dispositions transitoires
+
+<sup>1</sup> Les demandes déposées avant le 1<sup>er</sup> janvier 2018 sont traitées conformément aux dispositions de l'ancien droit, sous réserve de l’alinéa 2.
+
+<sup>2</sup> Les articles 2 à 12, 24 à 27 et 34 à 39 du présent règlement sont immédiatement applicables à toutes les demandes.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| A 4 05.01 R d’application de la loi sur le droit de cité genevois | 03.07.2024 | 01.09.2024 |
+| Modification : néant |  |  |
