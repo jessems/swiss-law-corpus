@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Verordnung der ETH Lausanne vom 30. Juni 2015 über die Kontrolle des Bachelor- und des Masterstudiums (Studienkontrollverordnung ETHL)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-476-20230901-de-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2015-476-20240901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne<br>über die Kontrolle des Bachelor- und des Masters
 
 (Studienkontrollverordnung ETHL)
 
-vom 30. Juni 2015 (Stand am 1. September 2023)
+vom 30. Juni 2015 (Stand am 1. September 2024)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne <br>(Schulleitung ETHL),
 
@@ -254,7 +254,7 @@ Das Vollzugsreglement oder das Verzeichnis der Lehrveranstaltungen legt fest, in
 
 <sup>1</sup> Die erforderlichen Kreditpunkte für die Bachelor- und die Masterstufe müssen gemäss dieser Verordnung, der Ausbildungsverordnung ETHL vom 14. Juni 2004[^11] und dem Vollzugsreglement erworben werden.
 
-<sup>2</sup> Auf der Bachelorstufe müssen die Studierenden in einem Zeitraum von zwei Jahren mindestens 60 Kreditpunkte erzielen.
+<sup>2</sup> …[^12]
 
 ###### Art. 27 Wiederholung
 
@@ -264,7 +264,7 @@ Das Vollzugsreglement oder das Verzeichnis der Lehrveranstaltungen legt fest, in
 
 ###### Art. 28 Definitiver Ausschluss
 
-Studierende, welche die gemäss dieser Verordnung und dem Vollzugsreglement erforderlichen Kreditpunkte nicht innerhalb der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^12] festgelegten Fristen erzielen, werden definitiv ausgeschlossen.
+Studierende, welche die gemäss dieser Verordnung und dem Vollzugsreglement erforderlichen Kreditpunkte nicht innerhalb der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^13] festgelegten Fristen erzielen, werden definitiv ausgeschlossen.
 
 ###### Art. 29 Bedingte Zulassung zur Masterstufe und zur Masterarbeit
 
@@ -292,17 +292,18 @@ Studierende können bedingt zur Masterarbeit zugelassen werden, sofern:
 
 <sup>2</sup> Auf Gesuch kann der Vorsteher oder die Vorsteherin der Sektion die Betreuung der Masterarbeit einem Professor, einer Professorin, einem leitenden wissenschaftlichen Mitarbeiter oder einer leitenden wissenschaftlichen Mitarbeiterin einer anderen Sektion oder einem wissenschaftlichen Mitarbeiter oder einer wissenschaftlichen Mitarbeiterin übertragen.
 
-<sup>2bis</sup> Die Masterarbeit muss innerhalb der von der ETHL vorgegebenen Frist eingereicht werden. Wird die Masterarbeit nicht fristgerecht eingereicht, so gilt sie als nicht bestanden.[^13]
+<sup>2bis</sup> Die Masterarbeit muss innerhalb der von der ETHL vorgegebenen Frist eingereicht werden. Wird die Masterarbeit nicht fristgerecht eingereicht, so gilt sie als nicht bestanden.[^14]
 
-<sup>3</sup> Die Prüfung der Masterarbeit besteht aus der Bewertung durch den Dozenten oder die Dozentin, der oder die die Masterarbeit betreut hat, und durch einen Prüfungsexperten oder eine Prüfungsexpertin, der oder die vom Dozenten oder von der Dozentin nach Absprache mit dem Vorsteher oder der Vorsteherin der Sektion bestimmt wird:
+<sup>3</sup>
 
-a. der Masterarbeit; und
+Die Prüfung der Masterarbeit besteht aus der Bewertung durch den Dozenten oder die Dozentin, der oder die die Masterarbeit betreut hat, und durch einen Prüfungsexperten oder eine Prüfungsexpertin, der oder die vom Dozenten oder von der Dozentin nach Absprache mit dem Vorsteher oder der Vorsteherin der Sektion bestimmt wird:
 
-b. einer Verteidigung vor dem Dozenten oder der Dozentin und dem Prüfungsexperten oder der Prüfungsexpertin.[^14]
+- a. der Masterarbeit; und
+- b. einer Verteidigung vor dem Dozenten oder der Dozentin und dem Prüfungsexperten oder der Prüfungsexpertin.[^15]
 
-<sup>3bis</sup> Einzig der Dozent oder die Dozentin kann weitere Personen zur Verteidigung einladen; diese wirken nicht an der Bewertung mit. [^15]
+<sup>3bis</sup> Einzig der Dozent oder die Dozentin kann weitere Personen zur Verteidigung einladen; diese wirken nicht an der Bewertung mit. [^16]
 
-<sup>4</sup> Wird die redaktionelle Qualität der Masterarbeit als ungenügend beurteilt, so kann der Dozent oder die Dozentin verlangen, dass der oder die Studierende die Arbeit innerhalb von zwei Wochen nach der Verteidigung nachbessert.[^16]
+<sup>4</sup> Wird die redaktionelle Qualität der Masterarbeit als ungenügend beurteilt, so kann der Dozent oder die Dozentin verlangen, dass der oder die Studierende die Arbeit innerhalb von zwei Wochen nach der Verteidigung nachbessert.[^17]
 
 ###### Art. 31 Voraussetzungen für den erfolgreichen Abschluss der Masterarbeit
 
@@ -312,7 +313,7 @@ b. einer Verteidigung vor dem Dozenten oder der Dozentin und dem Prüfungsexpert
 
 ###### Art. 32 Wiederholung
 
-<sup>1</sup> Bei Nichtbestehen kann unter Einhaltung der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^17] festgelegten Fristen eine neue Masterarbeit vorgelegt werden.
+<sup>1</sup> Bei Nichtbestehen muss zwingend im darauffolgenden Semester und unter Einhaltung der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^18] festgelegten Fristen eine neue Masterarbeit vorgelegt werden.[^19]
 
 <sup>2</sup> Ein zweiter nicht erfolgreicher Abschluss führt zum definitiven Ausschluss.
 
@@ -320,11 +321,11 @@ b. einer Verteidigung vor dem Dozenten oder der Dozentin und dem Prüfungsexpert
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Die Studienkontrollverordnung ETHL vom 14. Juni 2004[^18] wird aufgehoben.
+Die Studienkontrollverordnung ETHL vom 14. Juni 2004[^20] wird aufgehoben.
 
 ###### Art. 34 Übergangsbestimmung
 
-Das 2. Kapitel der Studienkontrollverordnung ETHL vom 14. Juni 2004[^19] bleibt bis am 31. August 2017 anwendbar für Studierende, die im Studienjahr 2016−2017 die Grundstufe wiederholen.
+Das 2. Kapitel der Studienkontrollverordnung ETHL vom 14. Juni 2004[^21] bleibt bis am 31. August 2017 anwendbar für Studierende, die im Studienjahr 2016−2017 die Grundstufe wiederholen.
 
 ###### Art. 35 Inkrafttreten
 
@@ -341,11 +342,13 @@ Diese Verordnung tritt am 1. September 2016 in Kraft.
 [^9]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 20. Aug. 2019, in Kraft seit 1. Juni 2019 (AS 2019 2641).
 [^10]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Aug. 2019, in Kraft seit 15. Sept. 2019 (AS 2019 2641).
 [^11]: SR 414.132.3
-[^12]: SR 414.132.3
-[^13]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
-[^14]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
-[^15]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
-[^16]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
-[^17]: SR 414.132.3
-[^18]: [AS 2004 4323; 2006 4125; 2008 3721]
-[^19]: AS 2004 4323; 2006 4125; 2008 3721
+[^12]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 17. Juli 2024, mit Wirkung seit 1. Sept. 2024 (AS 2024 396).
+[^13]: SR 414.132.3
+[^14]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
+[^15]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
+[^16]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
+[^17]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 27. Juli 2023, in Kraft seit 1. Sept. 2023 (AS 2023 447).
+[^18]: SR 414.132.3
+[^19]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 396).
+[^20]: [AS 2004 4323; 2006 4125; 2008 3721]
+[^21]: AS 2004 4323; 2006 4125; 2008 3721
