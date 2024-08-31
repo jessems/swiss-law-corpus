@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Ordonnance 3 du 18 août 1993 relative à la loi sur le travail (OLT 3) (Protection de la santé)"
 short: "OLT 3"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20151001/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20151001-fr-xml-5.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20240901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 3 <br>relative à la loi sur le travail<br>(OLT 3)
 
 (Protection de la santé)[^1]
 
-du 18 août 1993 (État le 1<sup>er</sup> octobre 2015)
+du 18 août 1993 (État le 1<sup>er</sup> septembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -210,9 +210,24 @@ Les postes de travail et les équipements doivent être conçus et aménagés co
 
 <sup>5</sup> Les travailleurs doivent pouvoir bénéficier de la vue sur l’extérieur depuis leur poste de travail permanent. Dans les locaux sans fenêtres en façade, l’aménagement de postes de travail permanents n’est autorisé que si des mesures particulières de construction ou d’organisation garantissent que les exigences en matière de protection de la santé sont globalement respectées.
 
+## Section 3a[^22] Utilisation prudente de produits chimiques
+
+###### Art. 24a
+
+<sup>1</sup> L’employeur tient un inventaire des substances et des préparations utilisées dans son entreprise conformément à la loi du 15 décembre 2000 sur les produits chimiques[^23] (produits chimiques) et effectue une évaluation des dangers et des risques liés aux activités exercées avec ces produits chimiques. À cette fin, il peut utiliser volontairement le système d’information et de documentation prévu à l’art. 85, al. 1, let. g, de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail[^24].
+
+<sup>2</sup>
+
+Il prend toutes les mesures appropriées, nécessaires et raisonnablement exigibles, en fonction de l’état de la technique, pour garantir dans son entreprise une utilisation prudente des produits chimiques ainsi que la protection des travailleurs. Pour ce faire, il procède dans l’ordre de priorité suivant (principe STOP):
+
+- a. substituer les produits chimiques dangereux;
+- b. prendre des mesures techniques;
+- c. prendre des mesures organisationnelles;
+- d. mettre à disposition des équipements de protection individuelle.
+
 ## Section 4 Charges
 
-###### Art. 25[^22]
+###### Art. 25[^25]
 
 <sup>1</sup> L’employeur prend les mesures d’organisation appropriées et met à disposition les équipements adéquats, notamment les dispositifs mécaniques, pour éviter que les travailleurs ne doivent déplacer des charges manuellement.
 
@@ -234,7 +249,7 @@ Les postes de travail et les équipements doivent être conçus et aménagés co
 
 ###### Art. 27 Equipements individuels de protection
 
-<sup>1</sup> Si des mesures d’ordre technique ou organisationnel ne permettent pas, ou que partiellement, d’éviter toute atteinte à la santé, l’employeur doit mettre à la disposition des travailleurs des équipements individuels de protection qui doivent être efficaces et dont le port peut être raisonnablement exigé des travailleurs. Il doit veiller à ce qu’ils puissent en tout temps être utilisés conformément à l’usage prévu.[^23]
+<sup>1</sup> Si des mesures d’ordre technique ou organisationnel ne permettent pas, ou que partiellement, d’éviter toute atteinte à la santé, l’employeur doit mettre à la disposition des travailleurs des équipements individuels de protection qui doivent être efficaces et dont le port peut être raisonnablement exigé des travailleurs. Il doit veiller à ce qu’ils puissent en tout temps être utilisés conformément à l’usage prévu.[^26]
 
 <sup>2</sup> Les équipements individuels de protection sont en principe destinés à un usage personnel. Si les circonstances exigent l’utilisation d’un équipement individuel de protection par plusieurs personnes, l’employeur doit prendre les mesures nécessaires afin d’assurer le maintien de la protection de la santé.
 
@@ -302,7 +317,7 @@ Les femmes enceintes et les mères allaitantes doivent pouvoir s’allonger et s
 
 ###### Art. 36 Premiers secours
 
-<sup>1</sup> Les moyens nécessaires pour les premiers secours doivent être disponibles en permanence, compte tenu des dangers résultant de l’exploitation, de l’importance et de l’emplacement de l’entreprise. Le matériel de premiers secours doit être facilement accessible et être disponible dans tous les endroits où les conditions de travail le requièrent.[^24]
+<sup>1</sup> Les moyens nécessaires pour les premiers secours doivent être disponibles en permanence, compte tenu des dangers résultant de l’exploitation, de l’importance et de l’emplacement de l’entreprise. Le matériel de premiers secours doit être facilement accessible et être disponible dans tous les endroits où les conditions de travail le requièrent.[^27]
 
 <sup>2</sup> Au besoin, des infirmeries convenablement situées et équipées seront mises à disposition, ainsi que du personnel ayant reçu une formation sanitaire. Les locaux destinés à l’infirmerie doivent être facilement accessibles avec des brancards.
 
@@ -310,7 +325,7 @@ Les femmes enceintes et les mères allaitantes doivent pouvoir s’allonger et s
 
 ## Section 8 Entretien et nettoyage
 
-###### Art. 37[^25]
+###### Art. 37[^28]
 
 <sup>1</sup> Les bâtiments, les locaux, les entrepôts, les passages, les installations d’éclairage, d’aspiration et de ventilation, les postes de travail, les installations d’exploitation, les équipements de protection et les installations sanitaires doivent être maintenus propres et en bon état de marche.
 
@@ -320,7 +335,7 @@ Les femmes enceintes et les mères allaitantes doivent pouvoir s’allonger et s
 
 ###### Art. 38 Directives
 
-<sup>1</sup> Le Secrétariat d’Etat à l’économie[^26] peut élaborer des directives concernant les exigences en matière de protection de la santé.
+<sup>1</sup> Le Secrétariat d’Etat à l’économie[^29] peut élaborer des directives concernant les exigences en matière de protection de la santé.
 
 <sup>2</sup> Avant d’édicter des directives, il consultera la Commission fédérale du travail, les autorités cantonales, la Commission fédérale de coordination pour la sécurité au travail ainsi que d’autres organisations intéressées.
 
@@ -330,18 +345,18 @@ Les femmes enceintes et les mères allaitantes doivent pouvoir s’allonger et s
 
 <sup>1</sup>
 
-Les autorités peuvent, à la demande écrite de l’employeur, autoriser, dans chaque cas d’espèce, des dérogations aux prescriptions de la présente ordonnance lorsque:[^27]
+Les autorités peuvent, à la demande écrite de l’employeur, autoriser, dans chaque cas d’espèce, des dérogations aux prescriptions de la présente ordonnance lorsque:[^30]
 
 - a. l’employeur prend une autre mesure aussi efficace; ou
 - b. l’application de la prescription conduirait à une rigueur excessive et que la dérogation ne compromet pas la protection des travailleurs.
 
 <sup>2</sup> Avant de présenter sa demande, l’employeur doit donner la possibilité aux travailleurs concernés ou à leurs représentants au sein de l’entreprise de s’exprimer sur ce sujet. Il doit communiquer le résultat de cette consultation à l’autorité.
 
-###### Art. 40[^28]
+###### Art. 40[^31]
 
 ###### Art. 41 Abrogation du droit en vigueur et entrée en vigueur
 
-<sup>1</sup> L’ordonnance III du 26 mars 1969[^29] concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Hygiène et prévention des accidents dans les entreprises industrielles) est abrogée.
+<sup>1</sup> L’ordonnance III du 26 mars 1969[^32] concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Hygiène et prévention des accidents dans les entreprises industrielles) est abrogée.
 
 <sup>2</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1993.
 
@@ -366,11 +381,14 @@ Les autorités peuvent, à la demande écrite de l’employeur, autoriser, dans 
 [^19]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
 [^20]: Abrogé par l’art. 8 de l’O du 28 oct. 2009 concernant le tabagisme passif, avec effet au 1er mai 2010 (RO 2009 6289).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^22]: Introduite par le ch. II de l’O du 19 juin 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 316).
+[^23]: RS 813.1
+[^24]: RS 822.111
 [^25]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
-[^26]: Nouvelle dénomination selon l’art. 22, al. 1, ch. 9, de l’O du 17 nov. 1999, en vigueur depuis le 1er juil. 1999 (RO 2000 187).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
-[^28]: Abrogé par le ch. IV 39 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^29]: [RO 1969 569, 1983 1968, art. 107, let. a]
+[^28]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^29]: Nouvelle dénomination selon l’art. 22, al. 1, ch. 9, de l’O du 17 nov. 1999, en vigueur depuis le 1er juil. 1999 (RO 2000 187).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^31]: Abrogé par le ch. IV 39 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^32]: [RO 1969 569, 1983 1968, art. 107, let. a]

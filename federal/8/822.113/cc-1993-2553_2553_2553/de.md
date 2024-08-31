@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Verordnung 3 vom 18. August 1993 zum Arbeitsgesetz (ArGV 3) (Gesundheitsschutz)"
 short: "ArGV 3"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20151001/de/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20151001-de-xml-5.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20240901/de/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20240901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung 3 <br>zum Arbeitsgesetz<br>(ArGV 3)
 
 (Gesundheitsschutz)<sup>[^1]</sup>
 
-vom 18. August 1993 (Stand am 1. Oktober 2015)
+vom 18. August 1993 (Stand am 1. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -210,9 +210,24 @@ Arbeitsplätze und Arbeitsmittel sind nach ergonomischen Gesichtspunkten zu gest
 
 <sup>5</sup> Von ständigen Arbeitsplätzen aus muss die Sicht ins Freie vorhanden sein. In Räumen ohne Fassadenfenster sind ständige Arbeitsplätze nur zulässig, wenn durch besondere bauliche oder organisatorische Massnahmen sichergestellt ist, dass den Anforderungen des Gesundheitsschutzes insgesamt Genüge getan ist.
 
+## 3a. Abschnitt:[^26] Sorgfältiger Umgang mit Chemikalien
+
+###### Art. 24a
+
+<sup>1</sup> Der Arbeitgeber muss ein Verzeichnis der in seinem Betrieb verwendeten Stoffe und Zubereitungen nach dem Chemikaliengesetz vom 15. Dezember 2000[^27] (Chemikalien) führen und eine Gefährdungs- und Risikobeurteilung der damit ausgeführten Tätigkeiten vornehmen. Dazu kann er das Informations- und Dokumentationssystem nach Artikel 85 Absatz 1 Buchstabe g der Verordnung 1 vom 10. Mai 2000[^28] zum Arbeitsgesetz nutzen; die Nutzung ist freiwillig.
+
+<sup>2</sup>
+
+Er muss gemäss dem Stand der Technik alle geeigneten, erforderlichen und zumutbaren Massnahmen treffen, um in seinem Betrieb den sorgfältigen Umgang mit Chemikalien sowie den Schutz der Arbeitnehmer zu gewährleisten. Dabei geht er in der folgenden Reihenfolge (STOP-Prinzip) vor:
+
+- a. gefährliche Chemikalien substituieren;
+- b. technische Massnahmen treffen;
+- c. organisatorische Massnahmen treffen;
+- d. persönliche Schutzausrüstung zur Verfügung stellen.
+
 ## 4. Abschnitt: Lasten
 
-###### Art. 25[^26]
+###### Art. 25[^29]
 
 <sup>1</sup> Um zu vermeiden, dass die Arbeitnehmer Lasten manuell handhaben müssen, trifft der Arbeitgeber die geeigneten organisatorischen Massnahmen und stellt den Arbeitnehmern die geeigneten Arbeitsmittel, insbesondere mechanische Ausrüstungen, zur Verfügung.
 
@@ -234,7 +249,7 @@ Arbeitsplätze und Arbeitsmittel sind nach ergonomischen Gesichtspunkten zu gest
 
 ###### Art. 27 Persönliche Schutzausrüstung
 
-<sup>1</sup> Können Gesundheitsbeeinträchtigungen durch technische oder organisatorische Massnahmen nicht oder nicht vollständig ausgeschlossen werden, so muss der Arbeitgeber den Arbeitnehmern zumutbare und wirksame persönliche Schutzausrüstungen zur Verfügung stellen. Er muss dafür sorgen, dass diese jederzeit bestimmungsgemäss verwendet werden können.[^27]
+<sup>1</sup> Können Gesundheitsbeeinträchtigungen durch technische oder organisatorische Massnahmen nicht oder nicht vollständig ausgeschlossen werden, so muss der Arbeitgeber den Arbeitnehmern zumutbare und wirksame persönliche Schutzausrüstungen zur Verfügung stellen. Er muss dafür sorgen, dass diese jederzeit bestimmungsgemäss verwendet werden können.[^30]
 
 <sup>2</sup> Grundsätzlich ist eine persönliche Schutzausrüstung für den persönlichen Gebrauch bestimmt. Erfordern die Umstände, dass eine persönliche Schutzausrüstung von mehreren Personen benutzt wird, so muss der Arbeitgeber entsprechende Massnahmen treffen, damit sich dadurch für die verschiedenen Benutzer keine Gesundheits- und Hygieneprobleme ergeben.
 
@@ -308,7 +323,7 @@ Schwangere Frauen und stillende Mütter müssen sich unter geeigneten Bedingunge
 
 <sup>3</sup> Die Sanitätsräume und die Aufbewahrungsstellen für die Erste-Hilfe-Ausstattung sind gut sichtbar zu kennzeichnen.
 
-## 8. Abschnitt:[^28] Instandhaltung und Reinigung
+## 8. Abschnitt:[^31] Instandhaltung und Reinigung
 
 ###### Art. 37
 
@@ -320,7 +335,7 @@ Schwangere Frauen und stillende Mütter müssen sich unter geeigneten Bedingunge
 
 ###### Art. 38 Richtlinien
 
-<sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO)[^29] kann Richtlinien über die Anforderungen des Gesundheitsschutzes aufstellen.
+<sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO)[^32] kann Richtlinien über die Anforderungen des Gesundheitsschutzes aufstellen.
 
 <sup>2</sup> Vor Erlass der Richtlinien sind die Eidgenössische Arbeitskommission, die kantonalen Behörden, die Eidgenössische Koordinationskommission für Arbeitssicherheit sowie weitere interessierte Organisationen anzuhören.
 
@@ -330,18 +345,18 @@ Schwangere Frauen und stillende Mütter müssen sich unter geeigneten Bedingunge
 
 <sup>1</sup>
 
-Die Behörden können auf schriftlichen Antrag des Arbeitgebers im Einzelfall Ausnahmen von den Vorschriften dieser Verordnung bewilligen, wenn:[^30]
+Die Behörden können auf schriftlichen Antrag des Arbeitgebers im Einzelfall Ausnahmen von den Vorschriften dieser Verordnung bewilligen, wenn:[^33]
 
 - a. der Arbeitgeber eine andere, ebenso wirksame Massnahme trifft, oder
 - b. die Durchführung der Vorschrift zu einer unverhältnismässigen Härte führen würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.
 
 <sup>2</sup> Bevor der Arbeitgeber den Antrag stellt, muss er den betroffenen Arbeitnehmern oder deren Vertretung im Betrieb Gelegenheit geben, sich dazu zu äussern und der Behörde das Ergebnis dieser Anhörung mitteilen.
 
-###### Art. 40[^31]
+###### Art. 40[^34]
 
 ###### Art. 41 Aufhebung bisherigen Rechts und Inkrafttreten
 
-<sup>1</sup> Die Verordnung III vom 26. März 1969[^32] zum Arbeitsgesetz (Gesundheitsvorsorge und Unfallverhütung in industriellen Betrieben) wird aufgehoben.
+<sup>1</sup> Die Verordnung III vom 26. März 1969[^35] zum Arbeitsgesetz (Gesundheitsvorsorge und Unfallverhütung in industriellen Betrieben) wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
 
@@ -370,10 +385,13 @@ Die Behörden können auf schriftlichen Antrag des Arbeitgebers im Einzelfall Au
 [^23]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
 [^24]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
 [^25]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
-[^26]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
-[^27]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
-[^28]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
-[^29]: Ausdruck gemäss Art. 22 Abs. 1 Ziff. 9 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187).
+[^26]: Eingefügt durch Ziff. II der V vom 19. Juni 2024, in Kraft seit 1. Sept. 2024 (AS 2024 316).
+[^27]: SR 813.1
+[^28]: SR 822.111
+[^29]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
 [^30]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
-[^31]: Aufgehoben durch Ziff. IV 39 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^32]: [AS 1969 561, 1983 1968 Art. 107 Bst. a]
+[^31]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^32]: Ausdruck gemäss Art. 22 Abs. 1 Ziff. 9 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187).
+[^33]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^34]: Aufgehoben durch Ziff. IV 39 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^35]: [AS 1969 561; 1983 1968 Art. 107 Bst. a]
