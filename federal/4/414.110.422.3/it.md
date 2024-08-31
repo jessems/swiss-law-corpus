@@ -4,8 +4,8 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20231101/it/xml/fedlex-data-admin-ch-eli-cc-1999-449-20231101-it-xml-2.xml"
+version: "2024-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20240901/it/xml/fedlex-data-admin-ch-eli-cc-1999-449-20240901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’ammissione al Politecnico federale di Losanna
 
-dell’8 maggio 1995 (Stato 1° novembre 2023)
+dell’8 maggio 1995 (Stato 1° settembre 2024)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 
@@ -107,11 +107,11 @@ Coloro che non soddisfano le condizioni di cui agli articoli 1–5 possono esser
 | 4. informatica e calcolo scientifico (ICS) | 4 |
 | 5. chimica | 3 |
 | b. Gruppo 2: |  |
-| 6. biologia | 1 |
-| 7. francese | 1 |
-| 8. tedesco, italiano, inglese o spagnolo (a scelta) | 1 |
-| 9. storia | 1 |
-| 10. geografia | 1 [^25] |
+| 6. biologia | 3 |
+| 7. francese | 3 |
+| 8. tedesco, italiano, inglese o spagnolo (a scelta) | 3 |
+| 9. storia | 3 |
+| 10. geografia | 3 [^25] |
 
 <sup>2</sup> Nel caso in cui un candidato può provare di avere conoscenze che corrispondono al livello di una maturità federale in alcune delle discipline del gruppo 2, il delegato alla formazione[^26] può dispensarlo dagli esami corrispondenti.[^27]
 
@@ -172,7 +172,7 @@ Gli studenti di un’altra scuola universitaria che desiderano iniziare o proseg
 
 L’ordinanza sulla formazione continua al PFL del 27 giugno 2005[^44] e l’ordinanza del 26 gennaio 1998[^45] sul dottorato conferito dal Politecnico federale di Losanna fissano le condizioni di ammissione alla formazione continua, alla formazione approfondita e al dottorato.
 
-# Sezione 6:[^46] Corso di preparazione CMS
+## Sezione 6:[^46] Corso di preparazione CMS
 
 ###### Art. 14a
 
@@ -323,7 +323,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1995.
 [^22]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 20 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 789).
 [^23]: Abrogato dal n. I dell’O della Direzione del PFL del 20 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 789).
 [^24]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal 1° mar. 2002 (RU 2002 1763).
-[^25]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 20 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 789).
+[^25]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 398).
 [^26]: Nuova espr. giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal 23 ott. 2006 (RU 2006 5335). Di detta mod. é tenuto conto in tutto il presente testo.
 [^27]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 16 apr. 2012, in vigore dal 1° ago. 2012 (RU 2012 3777).
 [^28]: RS 413.12
@@ -359,7 +359,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1995.
 [^58]: Nuova espr. giusta il n. I dell’O della Direzione del PFL del 20 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 789). Di detta mod. è tenuto conto in tutto il presente testo.
 [^59]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal 1° mar. 2002 (RU 2002 1763).
 [^60]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 20 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 789).
-[^61]: Abrogato dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 1763). Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal 23 ott. 2006 (RU 2006 5335).
+[^61]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal 23 ott. 2006 (RU 2006 5335).
 [^62]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 16 apr. 2012, in vigore dal 1° ago. 2012 (RU 2012 3777).
 [^63]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal 1° mar. 2002 (RU 2002 1763).
 [^64]: Abrogato dal n. I dell’O della Direzione del PFL del 20 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 789).
