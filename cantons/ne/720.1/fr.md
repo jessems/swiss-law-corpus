@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241436/fr"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur les constructions (RELConstr.)
 
 Etat au
-1er juillet 2024
+1er septembre 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -62,7 +62,7 @@ des problématiques à traiter.
 
 RLN XII 334
 1) RSN 720.0
-2) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+2) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 3) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 4) Teneur selon A du 21 janvier 2004 (FO 2004 N° 7) et A du 12 novembre 2014 (FO 2014 N°
 46) avec effet au 1er décembre 2014
@@ -144,10 +144,10 @@ h) les places d’amarrage de bateaux, les pontons et les bouées d’amarrage;
 
 8)
 
-Introduit par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1 er juin 2023
+Introduit par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1er juin 2023
 Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 10) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par A du 28 avril 2021 (FO 2021 N° 17) avec effet au 1 er mai 2021
+modifié par A du 28 avril 2021 (FO 2021 N° 17) avec effet au 1er mai 2021
 11) RSN 701.0
 9)
 
@@ -314,7 +314,7 @@ profondeur de 0.50 m et le volume de 10m³.
 
 13)
 
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, modifié
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014, modifié
 par A du 14 décembre 2016 (FO 2016 N° 50) et A du 28 avril 2021 (FO 2021 N° 17) avec effet
 au 1er mai 2021
 
@@ -497,7 +497,7 @@ i) abrogée;
 
 8
 
-Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019, A du 28 avril 2021
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019, A du 28 avril 2021
 (FO 2021 N° 17) avec effet au 1er mai 2021 et A du 26 juin 2023 (FO 2023 N° 26) avec effet
 rétroactif au 1er juin 2023
 
@@ -551,7 +551,7 @@ sur les infrastructures existantes;
 
 19)
 
-Introduit par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1 er juin 2023
+Introduit par A du 26 juin 2023 (FO 2023 N° 26) avec effet rétroactif au 1er juin 2023
 
 9
 
@@ -619,9 +619,9 @@ Sont en particulier réputées transformation importante au sens de l'alinéa 1:
 
 Teneur selon A du 2 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Abrogé par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-22) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du
+22) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017 et A du
 10 mai 2023 (FO 2023 N° 19) avec effet immédiat
-23) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+23) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 24) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
 modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
 21)
@@ -779,8 +779,8 @@ importantes sont doublées d'informations tactiles ou acoustiques.
 
 12
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 
 720.1
 2
@@ -939,7 +939,7 @@ privé, doublée d'une mention au registre foncier au profit de la commune.
 
 30)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 32) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 31)
@@ -1104,10 +1104,10 @@ stationnement voitures et deux-roues motorisés.
 
 37)
 
-Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
+Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 39) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
-40) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
+40) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 41) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 38)
 
@@ -1199,7 +1199,7 @@ remplacement
 
 42)
 
-Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023 et A du 25
+Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023 et A du 25
 mars 2024 (FO 2024 N° 13) avec effet au 1er juillet 2024
 43) Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 44) Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
@@ -1278,7 +1278,7 @@ Plan de situation
 
 46)
 
-Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
+Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 48) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 49) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
@@ -1412,7 +1412,7 @@ définitive
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et modifié par A du 12 novembre 2014 (FO
 2014 N° 46) avec effet au 1er décembre 2014 et A du 14 décembre 2016 (FO 2016 N° 50)
 53) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-54) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+54) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 
 20
 
@@ -1544,11 +1544,11 @@ recours, il en informe immédiatement le maître de l'ouvrage.
 
 56)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
 58) Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N° 51)
 59) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-60) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+60) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 57)
 
 22
@@ -1631,8 +1631,8 @@ du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
 62) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 63) Teneur selon A du 17 décembre 2003 (FO 2003 N° 98) et A du 12 novembre 2014 (FO 2014
 N° 46) avec effet au 1er décembre 2014
-64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-65) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+65) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 23
 
@@ -1706,7 +1706,7 @@ procédure simplifiée ayant recueilli l'accord des voisins;
 24
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 
 720.1
 b) informer les communes de la mise à l'enquête publique afin qu'elles puissent
@@ -1768,7 +1768,7 @@ ouvrables dès réception du dossier complet, pour les projets soumis à la
 68)
 69)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 25
@@ -1845,11 +1845,11 @@ justification particulière ou tentative de conciliation des parties.
 avec ou sans mise à l'enquête publique dans le cadre d'une procédure
 70)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 72) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-73) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-74) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+73) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+74) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 75) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 71)
 
@@ -1919,10 +1919,10 @@ conciliation des parties, le Conseil communal se prononce sur les oppositions
 qui relèvent de sa compétence et statue sur la demande de sanction préalable
 76)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 78) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 80) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 81) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 77)
@@ -1993,10 +1993,10 @@ Art. 7687)
 
 82)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 84) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-85) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+85) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 86) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 87) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 83)
@@ -2074,10 +2074,10 @@ ses plans qu'en se conformant à une nouvelle procédure.
 
 88)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 90) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-91) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+91) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 92) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 93) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 89)
@@ -2145,7 +2145,7 @@ cantonale, lorsque le projet a fait l'objet de décisions spéciales de droit ca
 94)
 
 RSN 844.10
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 96) Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
 avec effet au 1er décembre 2014
 95)
@@ -2217,14 +2217,14 @@ Abrogé.
 97)
 
 Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
 99) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020 (FO
 2020 N° 14) avec effet au 1er avril 2020
 100) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014 N°
 46) avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet
 au 1er janvier 2018
-101) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014, A du
+101) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020 (FO
 2020 N° 14) avec effet au 1er avril 2020
 98)
@@ -2270,13 +2270,25 @@ La commune peut reporter l’émolument sur le maître de l'ouvrage.
 
 2
 
+e) préavis relatifs
+aux questions
+énergétiques
+
+Art. 91bter104) 1Les préavis relatifs aux questions énergétiques établis dans le
+cadre des cas prévus aux articles 91 à 91b du présent règlement font dans tous
+les cas l’objet d’un émolument supplémentaire à charge de la commune selon
+le tarif arrêté par le Conseil d’Etat.
+La commune peut reporter l’émolument sur le maître d’ouvrage.
+
+2
+
 Saisie
 informatique du
 dossier par le
 service ou la
 commune
 
-Art. 91c104) 1Sur requête motivée du requérant qui ne dispose pas des moyens
+Art. 91c105) 1Sur requête motivée du requérant qui ne dispose pas des moyens
 informatiques adéquats, le service ou la commune peut saisir le dossier dans le
 SATAC à sa place.
 2
@@ -2289,11 +2301,24 @@ La saisie par la commune fait l'objet d'un émolument à charge du requérant
 selon le tarif communal.
 Voies de droit
 
-Art. 91d105) Toute décision prise en application des articles 91 et suivants du
+Art. 91d106) Toute décision prise en application des articles 91 et suivants du
 présent règlement est susceptible d'un recours auprès du Conseil d'Etat, puis
 au Tribunal cantonal par analogie avec l'article 52 de la loi sur les constructions
 (LConstr.), du 25 mars 1996.
 
+102) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, modifié
+
+par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril
+2020 (FO 2020 N° 14) avec effet au 1er avril 2020
+103) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
+104) Introduit par A du 3 juillet 2024 (FO 2024 N° 27) avec effet au 1 er septembre 2024
+105) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
+modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+106) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+
+32
+
+720.1
 CHAPITRE 9
 Dispositions transitoires et finales
 Disposition
@@ -2310,34 +2335,22 @@ antérieur
 
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
-102) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, modifié
-
-par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril
-2020 (FO 2020 N° 14) avec effet au 1er avril 2020
-103) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-104) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-105) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-
-32
-
-720.1
 a) le règlement d'application de la loi sur les constructions, du 12 novembre
-1957106);
+1957107);
 b) l'arrêté concernant les mesures à prendre en faveur des handicapés
-physiques dans le domaine de la construction, du 5 décembre 1983107);
+physiques dans le domaine de la construction, du 5 décembre 1983108);
 c) l'arrêté concernant l'interdiction des cultures de champignons dans les caves
-des immeubles habités, du 19 juillet 1950108).
+des immeubles habités, du 19 juillet 1950109).
 2
 
 L'article 8, alinéa 2, du règlement d'exécution de la loi sur la protection de la
-nature, du 21 décembre 1994109), est abrogé.
+nature, du 21 décembre 1994110), est abrogé.
 Disposition
 nouvelle
 
 Art. 94 Le règlement d'exécution de la loi sur la protection de la nature, du 21
-décembre 1994110), est complété par la disposition suivante:
-Art. 8a 111)
+décembre 1994111), est complété par la disposition suivante:
+Art. 8a 112)
 
 d) coordination
 
@@ -2354,7 +2367,7 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Dispositions transitoires à la modification du 12 novembre 2014112)
+Dispositions transitoires à la modification du 12 novembre 2014113)
 Pour les communes de La Chaux-de-Fonds, Corcelles-Cormondrèche,
 Hauterive, Milvignes et Les Ponts-de-Martel
 1Le nouveau droit s'applique à toutes les demandes de permis de construire
@@ -2367,6 +2380,18 @@ a) si elles sont déjà saisies dans un système informatique au 1er décembre 2
 b) et si elles sont formellement déposées devant l'autorité communale avant le
 1er janvier 2015.
 Pour les autres communes
+
+107) RLN II 672
+108) RLN X 33
+109) RLN II 238
+110) RSN 461.100
+111) RSN 461.100
+112) Texte inséré dans ledit R
+113) FO 2014 N° 46
+
+33
+
+720.1
 1Le nouveau droit s'applique à toutes les demandes de permis de construire
 
 pendantes au 1er décembre 2014, sous réserve des alinéas qui suivent.
@@ -2376,18 +2401,6 @@ pendantes au 1er décembre 2014, sous réserve des alinéas qui suivent.
 la loi sur les constructions (RELConstr.), du 16 octobre 1996, ne sont pas
 applicables; leur entrée en vigueur sera arrêtée ultérieurement par un arrêté du
 Conseil d'Etat.
-
-106) RLN II 672
-107) RLN X 33
-108) RLN II 238
-109) RSN 461.100
-110) RSN 461.100
-111) Texte inséré dans ledit R
-112) FO 2014 N° 46
-
-33
-
-720.1
 3Les articles 42, 45, 53, 66 et 68 RELConstr. reproduits ci-dessous dans leur
 
 teneur au 30 novembre 2014 restent applicables jusqu'à l'entrée en vigueur des
@@ -2432,14 +2445,11 @@ qui sera jointe à la demande de sanction préalable ou définitive.
 Art. 68
 Si des décisions spéciales négatives doivent être rendues, elles sont notifiées
 dès que possible au requérant par le service.
-
-Dispositions transitoires du 13 mai 2015113)
-
-113) FO 2015 N° 20
-
 34
 
 720.1
+
+Dispositions transitoires du 13 mai 2015114)
 Pour les communes de Bevaix, Boudry, Brot-Plamboz, Cortaillod,
 Cressier, La Chaux-du-Milieu, La Sagne, Les Brenets, Neuchâtel, SaintAubin-Sauges et Val-de-Travers
 1Le nouveau droit s'applique à toutes les demandes de permis de construire
@@ -2453,7 +2463,7 @@ a) si elles sont déjà saisies dans un système informatique au 1er juin 2015;
 b) et si elles sont formellement déposées devant l'autorité communale avant le
 1er juillet 2015.
 
-Dispositions transitoires du 18 novembre 2015114)
+Dispositions transitoires du 18 novembre 2015115)
 Pour les communes de Brot-Dessous, Cornaux, Enges, Fresens, Gorgier,
 La Brévine, La Côte-aux-Fées, La Tène, Le Cerneux-Péquignot, Le
 Landeron, Le Locle, Les Planchettes, Les Verrières, Lignières, Montalchez,
@@ -2470,31 +2480,31 @@ a) si elles sont déjà saisies dans un système informatique au 1er décembre
 b) et si elles sont formellement déposées devant l'autorité communale avant le
 1er décembre 2015.
 
-Dispositions transitoires du 14 décembre 2016115)
+Dispositions transitoires du 14 décembre 2016116)
 1
 
 Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation cantonaux et
 communaux, découlant de la loi adaptant la législation cantonale à l'accord
 intercantonal harmonisant la terminologie dans le domaine des constructions
-(AIHC), du 6 novembre 2012116), les articles 4b, chiffre 4, lettres a, b, e et g; 4c,
+(AIHC), du 6 novembre 2012117), les articles 4b, chiffre 4, lettres a, b, e et g; 4c,
 chiffre 2, lettre c; 18, alinéas 1 et 2; 43, alinéa 2, lettres f, i et alinéa 3; 43a, alinéa
 1; 46, alinéa 1, lettres c, e et alinéa 3 reproduits ci-dessous dans leur teneur au
 31 décembre 2016 restent applicables.
 Art. 4b
-a) les bûchers, cabanons de jardin et serres d'une surface maximale de 8
-mètres carrés et d'une hauteur totale de 2,50 mètres à raison d'une
-installation par bâtiment ou unité d'habitations individuelles ou
-groupées;
-
-114) FO 2015 N° 46
-115) FO 2016 N° 50 et FO 2017 N° 8
-116) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016 avec
+114) FO 2015 N° 20
+115) FO 2015 N° 46
+116) FO 2016 N° 50 et FO 2017 N° 8
+117) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016 avec
 
 effet au 1er janvier 2017
 
 35
 
 720.1
+a) les bûchers, cabanons de jardin et serres d'une surface maximale de 8
+mètres carrés et d'une hauteur totale de 2,50 mètres à raison d'une
+installation par bâtiment ou unité d'habitations individuelles ou
+groupées;
 b) les pergolas et terrasses de jardin non couvertes et ouvertes sur 2 côtés
 au moins d'une surface maximale de 12 mètres carrés et d'une hauteur
 maximale de 2,50 mètres à raison d'une installation par bâtiment ou
@@ -2541,15 +2551,15 @@ Art. 43a
 A la demande de sanction préalable sont joints les plans du projet et les
 plans de coupe à l'échelle 1:200 en principe, comportant une étude de
 volume, avec indication du nombre et des niveaux d'étages ainsi que de
-leur affectation, des gabarits et de leurs attaches, des façades des
-bâtiments voisins et du profil du terrain naturel et aménagé jusqu'aux
-limites cadastrales; la position des coupes sera indiquée sur le plan de
-situation et sur le plan du rez-de-chaussée.
 1
 
 36
 
 720.1
+leur affectation, des gabarits et de leurs attaches, des façades des
+bâtiments voisins et du profil du terrain naturel et aménagé jusqu'aux
+limites cadastrales; la position des coupes sera indiquée sur le plan de
+situation et sur le plan du rez-de-chaussée.
 Art. 46
 c) les plans de toutes les façades avec indication de la cote du plancher
 fini au rez-de-chaussée, de la hauteur de construction selon le
@@ -2570,7 +2580,7 @@ terrain naturel et, par une ligne continue, le terrain futur.
 Abrogé.
 
 Dispositions transitoires à la modification du 31 mai 2023 (places de
-stationnement sur fonds privés)117)
+stationnement sur fonds privés)118)
 Les demandes de permis de construire pendantes au moment de l’entrée en
 vigueur du présent arrêté seront traitées selon le nouveau droit, si elles n’ont
 pas encore été mises à l’enquête publique.
@@ -2592,12 +2602,12 @@ l’enquête publique avant l’entrée en vigueur du présent arrêté. Il en v
 pour les demandes de permis de construire nécessitant une enquête
 complémentaire.
 
-117) FO 2023 N° 22
+118) FO 2023 N° 22
 
 37
 
 720.1
-ANNEXE 1118)
+ANNEXE 1119)
 ANNEXE 1 - Calcul du nombre de places de stationnement à réaliser pour
 les voitures automobiles
 Étape 1 : définition du besoin brut1
@@ -2749,7 +2759,7 @@ lorsqu’il n’y a pas de facteur de réduction ou au besoin net réduit lorsqu
 
 lorsqu’il n’y a pas de facteur de réduction ou au besoin net réduit lorsqu’il y en a.
 
-118) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
+119) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
 
 38
 
@@ -2762,12 +2772,12 @@ net réduit.
 39
 
 720.1
-ANNEXE 2119)
+ANNEXE 2120)
 ANNEXE 2 - Carte des types de localisation
 
 La carte a été établie selon l’horaire des transports publics 2022
 
-119) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
+120) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 
 40
 
@@ -3109,43 +3119,25 @@ Conditions .....................................................................
 CHAPITRE 7
 Exécution des travaux
 Avis obligatoire .................................................................................
-89
 Abrogé ...............................................................................................
-89a
 CHAPITRE 8
 Émoluments
 Département .....................................................................................
-90
 Service ..............................................................................................
-91
 a) préavis de synthèse .....................................................................
-91
 b) préavis de préconsultation .............................................................
-91a
 c) retrait de la demande et préavis négatif .........................................
-91b
 d) préavis relatifs à la prévention et la défense contre les incendies et
-les éléments naturels .................................................................... 91bbi
-s
-
+les éléments naturels ....................................................................
+e) préavis relatifs aux questions énergétiques ...................................
 Saisie informatique du dossier par le service ou la commune ...........
 Voies de droit ....................................................................................
-
-91c
-91d
-
 CHAPITRE 9
 Dispositions transitoires et finales
 Disposition transitoire ........................................................................
 Abrogation du droit antérieur .............................................................
 Disposition nouvelle ..........................................................................
 Entrée en vigueur ..............................................................................
-
-92
-93
-94
-95
-
 ANNEXE 1
 Calcul du nombre de places de stationnement à réaliser pour les
 voitures automobiles
@@ -3153,3 +3145,22 @@ ANNEXE 2
 Carte des types de localisation
 
 44
+
+89
+89a
+
+90
+91
+91
+91a
+91b
+91bbis
+91bter
+
+91c
+91d
+
+92
+93
+94
+95
