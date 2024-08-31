@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.200"
 title: "Energiegesetz des Kantons Aargau"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239948/de"
+version: "2024-09-01"
+source: "https://www.lexfind.ch/tolv/245467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1577"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 773.200
 
 Energiegesetz des Kantons Aargau (EnergieG)
-Vom 17. Januar 2012 (Stand 1. Juli 2024)
+Vom 17. Januar 2012 (Stand 1. September 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 89 der Bundesverfassung, Art. 19 des Energiegesetzes (EnG) vom
@@ -52,7 +52,6 @@ SR 730.0
 SR 734.7
 
 * Änderungstabellen am Schluss des Erlasses
-2012/5-03
 
 1
 
@@ -186,10 +185,8 @@ die Investitionen wirtschaftlich tragbar sind. Sie streben einen Energiestandard
 den gesetzlichen Mindestanforderungen an.
 2 Kanton und Gemeinden berücksichtigen bei der Beschaffung der Energie insbesondere erneuerbare Energiequellen und neue Nutzungsarten von Energie sowie neue
 technische Verfahren zur Erhöhung der Energieeffizienz und Energierückgewinnung.
-3 Werden bei vom Kanton subventionierten Bauten und Anlagen zweckmässige
-Massnahmen getroffen, die über die Anforderungen dieses Gesetzes hinausgehen,
-dürfen die damit zusammenhängenden Mehrkosten nicht zu Subventionskürzungen
-führen.
+3 Werden bei vom Kanton subventionierten Bauten und Anlagen zweckmässige Massnahmen getroffen, die über die Anforderungen dieses Gesetzes hinausgehen, dürfen
+die damit zusammenhängenden Mehrkosten nicht zu Subventionskürzungen führen.
 
 3. Energieeffizienz in der Mobilität
 § 12
@@ -197,15 +194,16 @@ Energieeffiziente Massnahmen
 1 Der Kanton kann zur Unterstützung der Ziele gemäss § 2 Massnahmen zur Steigerung der Energieeffizienz und zur Verbesserung der CO₂-Bilanz in der Mobilität eigenständige rechtliche Grundlagen erlassen. Gegenstand der Regelungen sind insbesondere Massnahmen in den Bereichen Verkehrsinfrastruktur, Antriebssysteme und
 CO₂-arme Mobilität.
 
-5
-
-773.200
 4. Planungs- und Umsetzungsmassnahmen
 § 13
 Kantonale Energieplanung
 1 Der Regierungsrat erstellt eine Energieplanung für jeweils zehn Jahre, die mindestens alle fünf Jahre überprüft und soweit erforderlich angepasst wird. Der Grosse Rat
 genehmigt die Energieplanung. Er kann Änderungen verlangen.
+5
+
+773.200
 2 Die Energieplanung gibt die angestrebten Ziele und Zielpfade verbindlich vor und
+
 beurteilt die Zielerreichung sowie die Energieversorgungssicherheit im Kanton in der
 abgelaufenen Planungsphase. Sie zeigt Massnahmen zur Erreichung der Ziele und der
 Zielpfade sowie zur Stärkung der Versorgungssicherheit in der folgenden Planungsphase auf.
@@ -228,20 +226,19 @@ wird und
 b)
 das Gebiet in der kommunalen Energieplanung entsprechend ausgeschieden ist.
 Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwicklung
-und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1) bleibt gewährleistet.
+und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 3) bleibt gewährleistet.
 4 Bei der Gebietsausscheidung gemäss Absatz 3 sind die bestehenden Leitungsinfrastrukturen zu berücksichtigen.
-1)
+5 Ausgenommen von dieser Verpflichtung ist, wer den Wärmebedarf für Heizung und
+Warmwasser mehrheitlich mit erneuerbaren Energien oder nicht auf andere Weise
+nutzbarer Abwärme deckt.
+
+3)
 
 6
 
 SAR 713.100
 
 773.200
-5 Ausgenommen von dieser Verpflichtung ist, wer den Wärmebedarf für Heizung und
-
-Warmwasser mehrheitlich mit erneuerbaren Energien oder nicht auf andere Weise
-nutzbarer Abwärme deckt.
-
 5. Förderungsmassnahmen
 § 15
 Information, Beratung, Aus-, Weiter- und Fortbildung
@@ -266,15 +263,14 @@ diese Anforderung nicht.
 erstellt werden, wenn die Abwärme fachgerecht und mehrheitlich genutzt wird. Diese
 Anforderung gilt nicht für Anlagen, die mit überwiegend landwirtschaftlichem Grüngut betrieben werden, ohne Verbindung zum öffentlichen Gasverteilnetz sind und
 diese auch nicht mit verhältnismässigem Aufwand hergestellt werden kann.
-3 Elektrizitätserzeugungsanlagen mit erneuerbaren festen oder flüssigen Brennstoffen
+3
+Elektrizitätserzeugungsanlagen mit erneuerbaren festen oder flüssigen Brennstoffen
 dürfen erstellt werden, wenn die Abwärme fachgerecht und weitgehend genutzt wird.
+4 Elektrizitätserzeugungsanlagen zur Notstromerzeugung, deren Abwärme nicht genutzt wird, dürfen erstellt und im Notfall sowie für kurze Probeläufe betrieben werden.
 
 7
 
 773.200
-4 Elektrizitätserzeugungsanlagen zur Notstromerzeugung, deren Abwärme nicht ge-
-
-nutzt wird, dürfen erstellt und im Notfall sowie für kurze Probeläufe betrieben werden.
 § 18
 Minimaler energetischer Nutzen von Energieerzeugungsanlagen
 1 Der Regierungsrat legt Anforderungen an den minimalen energetischen Nutzen für
@@ -283,7 +279,8 @@ Erzeugung und ihr Einfluss auf die Umwelt berücksichtigt. Eine Bau- oder Betrie
 § 19
 Betriebsbewilligung für Energieerzeugungsanlagen
 1 Grössere Energieerzeugungsanlagen benötigen eine Betriebsbewilligung des Regierungsrats, wenn die Anlagen nicht einer besonderen Gesetzgebung des Bundes unterliegen.
-2 Der Regierungsrat legt für die Abgrenzung der Betriebsbewilligungspflicht leistungsbezogene Schwellenwerte nach Art der Energieerzeugungsanlagen durch Verordnung fest.
+2
+Der Regierungsrat legt für die Abgrenzung der Betriebsbewilligungspflicht leistungsbezogene Schwellenwerte nach Art der Energieerzeugungsanlagen durch Verordnung fest.
 3 Die kantonale Betriebsbewilligung regelt insbesondere Umfang, Art und Dauer sowie Beendigung und Verpflichtungen bei Beendigung des Betriebs. Sie kann weitere
 Nebenbestimmungen enthalten, namentlich betreffend
 a)
@@ -312,14 +309,16 @@ Besondere Regelungen von Standortgemeinden
 1 Die Standortgemeinden von grossen Energieerzeugungsanlagen können mit der Inhaberin oder dem Inhaber der Betriebsbewilligung eine Abgeltung vereinbaren. Diese
 muss angemessen und für den Betrieb wirtschaftlich tragbar sein.
 
-8
-
-773.200
 7. Energieleitungen
 § 21
 Leitungen
 1 Grundeigentümerinnen und -eigentümer sind verpflichtet, die Durchleitung leitungsgebundener Energie auf ihrem Gebiet zu dulden.
+
+8
+
+773.200
 2 Die Pflicht zur Duldung besteht auch dann, wenn die leitungsgebundene Energie
+
 ihre Liegenschaften nicht erschliesst.
 3 Soweit das Bundesrecht nichts anderes vorsieht, richten sich Zuständigkeit und Verfahren nach den Vorschriften der Baugesetzgebung.
 4 Die Netzbetreiber erteilen den Behörden die erforderlichen Auskünfte über den Verlauf ihrer Leitungen.
@@ -349,13 +348,13 @@ a)
 die Versorgung nicht mehr gewährleistet ist,
 b)
 gesetzliche Bestimmungen oder wichtige Nebenbestimmungen der Netzzuweisung oder des Leistungsauftrags trotz Mahnung verletzt werden.
+§ 24
+Anschlusskosten
+1 Grundeigentümerinnen und -eigentümer tragen die Kosten für den Anschluss.
 
 9
 
 773.200
-§ 24
-Anschlusskosten
-1 Grundeigentümerinnen und -eigentümer tragen die Kosten für den Anschluss.
 § 25
 Leistungsauftrag
 1 Der Regierungsrat kann die Zuteilung der Netzgebiete an die Netzbetreiber mit einem Leistungsauftrag verbinden. Der Leistungsauftrag darf einzelne Netzbetreiber
@@ -376,7 +375,7 @@ Eigene Energieanlagen, Beteiligungen
 der private Sektor die betreffenden Bedürfnisse nicht oder ungenügend deckt. Sie können sich an solchen Unternehmen beteiligen oder die erforderlichen Zusammenarbeitsverträge abschliessen.
 2 Der Grosse Rat beschliesst die Errichtung eigener kantonaler Anlagen oder Unternehmen und regelt deren Organisation und Betrieb. Er entscheidet über die Beteiligungen des Kantons an Unternehmen der Energieversorgung und genehmigt die entsprechenden Vereinbarungen. Vorbehalten bleibt das Referendum gemäss Kantonsverfassung.
 3 Der Regierungsrat ist ermächtigt, Änderungen des Vertrags über die Gründung der
-Gesellschaft der Nordostschweizerischen Kraftwerke AG (NOK) 1) endgültig zuzustimmen, wenn diese folgende Gegenstände betreffen:
+Gesellschaft der Nordostschweizerischen Kraftwerke AG (NOK) 4) endgültig zuzustimmen, wenn diese folgende Gegenstände betreffen:
 a)
 Änderungen der Vertragsparteien und der Beteiligungsverhältnisse,
 b)
@@ -387,16 +386,15 @@ d)
 Verpflichtung zur Lieferung oder zum Bezug elektrischer Energie,
 e)
 Vorzugsrecht der Axpo AG zum Erwerb von Konzessionen.
-1)
+4 Die aufgrund dieses Gesetzes organisierten Unternehmen des Staats und der Gemeinden tragen mit ihrer Tätigkeit zur Erreichung der Ziele dieses Gesetzes bei.
+
+4)
 
 10
 
 Seit 1. Januar 2010 Axpo AG mit Sitz in Baden
 
 773.200
-4 Die aufgrund dieses Gesetzes organisierten Unternehmen des Staats und der Ge-
-
-meinden tragen mit ihrer Tätigkeit zur Erreichung der Ziele dieses Gesetzes bei.
 § 29
 Beteiligung des Kantons
 1 Der Regierungsrat kann die Verpflichtungen, die dem Kanton im Zusammenhang
@@ -406,14 +404,14 @@ Kanton der AEW Energie AG übertragen.
 2 Die Übertragung von Aktien an Dritte bedarf der Zustimmung des Grossen Rats.
 Umfasst ein solcher Beschluss die Übertragung von 50 % oder mehr der gesamten
 Aktien, untersteht er dem Referendum gemäss Kantonsverfassung.
-3
-Beschlüsse des Grossen Rats über eine Fusion der AEW Energie AG mit anderen
+3 Beschlüsse des Grossen Rats über eine Fusion der AEW Energie AG mit anderen
 Gesellschaften oder über die Einbringung der AEW Energie AG in eine Holding-Gesellschaft unterstehen dem Referendum, wenn der Kanton an diesen Gesellschaften
 mit weniger als 50 % beteiligt ist.
 § 30
 Wahrnehmung der Aktionärsrechte
 1 Der Regierungsrat übt alle dem Kanton zustehenden Aktionärsrechte aus.
 2 Für Statutenänderungen, die das Stimmrecht des Kantons verkleinern, holt der Regierungsrat die Zustimmung des Grossen Rats ein.
+3 Der Regierungsrat setzt sich im Rahmen seiner Stimmrechte dafür ein, dass die Wasserkraftwerke sowie die Netze in öffentlicher schweizerischer Hand verbleiben. *
 
 10. Vollzug
 § 31
@@ -429,24 +427,20 @@ Zuständigkeit des Regierungsrats
 Erfolgskontrolle
 1 Der Regierungsrat erstattet dem Grossen Rat alle fünf Jahre Bericht über den Stand
 des Vollzugs des Energiegesetzes.
-
+2 Der Bericht soll insbesondere Auskunft geben über
+a)
+die Erreichung der gesetzten Ziele,
+b)
+die Wirkungen der einzelnen Massnahmen sowie das Kosten-Nutzenverhältnis,
+c)
+unausgeschöpfte Potenziale,
+d)
+die Entwicklung auf Bundesebene und die längerfristigen Tendenzen,
+e)
+allfällige Bedürfnisse nach Änderung des Gesetzes.
 11
 
 773.200
-2 Der Bericht soll insbesondere Auskunft geben über
-
-a)
-b)
-c)
-d)
-e)
-
-die Erreichung der gesetzten Ziele,
-die Wirkungen der einzelnen Massnahmen sowie das Kosten-Nutzenverhältnis,
-unausgeschöpfte Potenziale,
-die Entwicklung auf Bundesebene und die längerfristigen Tendenzen,
-allfällige Bedürfnisse nach Änderung des Gesetzes.
-
 § 34
 Ausnahmen
 1 Bei ausserordentlichen Verhältnissen, insbesondere bei unzumutbarer Härte, kann
@@ -460,7 +454,8 @@ Ausführungsbestimmungen zulassen.
 
 § 36
 Verwaltungsstrafe
-1 Mit Busse bis Fr. 50'000.– wird bestraft, wer
+1
+Mit Busse bis Fr. 50'000.– wird bestraft, wer
 a)
 Vorschriften über Energiebedarf und Raumlufthygiene von Bauten und Anlagen verletzt (§ 4),
 b)
@@ -497,23 +492,23 @@ f)
 die Inhaberin oder den Inhaber einer Betriebsbewilligung,
 g)
 Bauleitende.
-
-12
-
-773.200
-3 Erfolgt die Widerhandlung aus Gewinnsucht, ist die Richterin oder der Richter nicht
-
+3
+Erfolgt die Widerhandlung aus Gewinnsucht, ist die Richterin oder der Richter nicht
 an den Höchstbetrag der Busse gebunden.
 4 Anstelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft
 sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln
 sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Strafzahlung
 verurteilt.
+
+12
+
+773.200
 5 Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen
+
 Strafgesetzbuchs Anwendung.
 § 37
 Verhältnis zum Verwaltungszwang
-1
-Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Verwaltungszwangs angeordnet werden.
+1 Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Verwaltungszwangs angeordnet werden.
 § 38
 Strafverfahren
 1 Für Untersuchung und Beurteilung der Übertretung dieses Gesetzes sind die strafrichterlichen Behörden zuständig.
@@ -539,49 +534,66 @@ VOEGTLI
 Protokollführer
 i.V. OMMERLI
 
-13
-
-773.200
 Datum der Veröffentlichung: 30. März 2012
 Ablauf der Referendumsfrist: 28. Juni 2012
 Inkrafttreten: 1. September 2012
 
-14
+13
 
 773.200
 Änderungstabelle - Nach Beschluss
 Beschluss
+17.01.2012
+08.09.2020
 19.09.2023
 
+14
+
 Inkrafttreten
+01.09.2012
+01.09.2024
 01.07.2024
 
 Element
+Erlass
+§ 30 Abs. 3
 § 35
 
 Änderung
+Erstfassung
+eingefügt
 aufgehoben
 
 AGS Fundstelle
+2012/5-03
+2024/07-01
 2024/04-01
-
-15
 
 773.200
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 30 Abs. 3
 § 35
 
-16
-
 Beschluss
+17.01.2012
+08.09.2020
 19.09.2023
 
 Inkrafttreten
+01.09.2012
+01.09.2024
 01.07.2024
 
 Änderung
+Erstfassung
+eingefügt
 aufgehoben
 
 AGS Fundstelle
+2012/5-03
+2024/07-01
 2024/04-01
+
+15
