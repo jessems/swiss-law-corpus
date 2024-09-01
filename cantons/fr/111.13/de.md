@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2022"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2023"
 lang: "de"
-version: "2023-09-04"
-source: "https://www.lexfind.ch/tolv/232319/de"
+version: "2024-09-02"
+source: "https://www.lexfind.ch/tolv/245668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 111.13
 Verordnung über den Bestand der zivilrechtlichen
 Bevölkerung der Gemeinden im Kanton Freiburg
-am 31. Dezember 2022
-vom 04.09.2023 (Fassung in Kraft getreten am 04.09.2023)
+am 31. Dezember 2023
+vom 02.09.2024 (Fassung in Kraft getreten am 02.09.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 1 des Gesetzes vom 7. Februar 2006 über die
@@ -26,10 +26,10 @@ beschliesst:
 Art. 1
 1
 Der Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton
-Freiburg am 31. Dezember 2022 wird im Anhang 1 veröffentlicht.
+Freiburg am 31. Dezember 2023 wird im Anhang 1 veröffentlicht.
 A1
 
-ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2022
+ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2023
 (Art. 1)
 
 Art. A1-1 SAANEBEZIRK – 26 Gemeinden
@@ -41,118 +41,118 @@ Zivilrechtliche Bevölkerung
 
 Autigny
 
-794
+804
 
 Avry
 
-1'921
+1926
 
 Belfaux
 
-3'406
+3470
 
 Bois-d'Amont
 
-2'344
+2381
 
 La Brillaz
 
-2'118
+2201
 
 Chénens
 
-835
+847
 
 Corminbœuf
 
-2'893
+2928
 
 Cottens
 
-1'521
+1508
 
 1
 
-Bestand der Bevölkerung am 31. Dezember 2021 – V
+Bestand der Bevölkerung am 31. Dezember 2023– V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Ferpicloz
 
-263
+251
 
 Fribourg/Freiburg
 
-37'535
+38'443
 
 Gibloux
 
-7'934
+8134
 
 Givisiez
 
-3'183
+3309
 
 Granges-Paccot
 
-3'853
+3936
 
 Grolley
 
-2'085
+2092
 
 Hauterive
 
-2'668
+2687
 
 Marly
 
-8'596
+9069
 
 Matran
 
-1'677
+1735
 
 Le Mouret
 
-3'250
+3323
 
 Neyruz
 
-2'837
+2875
 
 Pierrafortscha
 
-154
+150
 
 Ponthaux
 
-796
+806
 
 Prez
 
-2'454
+2472
 
 La Sonnaz
 
-1'381
+1406
 
 Treyvaux
 
-1'531
+1596
 
 Villars-sur-Glâne
 
-12'328
+12'444
 
 Villarsel-sur-Marly
 
-68
+74
 
 TOTAL
 
-108'425
+110'867
 
 111.13
 
@@ -165,73 +165,73 @@ Zivilrechtliche Bevölkerung
 
 Bösingen
 
-3'339
+3341
 
 Brünisried
 
-694
+700
 
 Düdingen
 
-8'793
+8939
 
 Giffers
 
-1'710
+1684
 
 Heitenried
 
-1'419
+1403
 
 Plaffeien
 
-3'619
+3668
 
 Plasselb
 
-1'038
+1059
 
 Rechthalten
 
-1'135
+1152
 
 St. Silvester
 
-1'017
+1014
 
 St. Ursen
 
-1'431
+1441
 2
 
-Bestand der Bevölkerung am 31. Dezember 2021 – V
+Bestand der Bevölkerung am 31. Dezember 2023– V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Schmitten
 
-4'262
+4300
 
 Tafers
 
-7'805
+7900
 
 Tentlingen
 
-1'336
+1358
 
 Ueberstorf
 
-2'404
+2400
 
 Wünnewil-Flamatt
 
-5'641
+5722
 
 TOTAL
 
-45'643
+46'081
 
 111.13
 
@@ -244,113 +244,113 @@ Zivilrechtliche Bevölkerung
 
 Bas-Intyamon
 
-1'598
+1697
 
 Botterens
 
-733
+741
 
 Broc
 
-2'648
+2801
 
 Bulle
 
-25'722
+26'749
 
 Châtel-sur-Montsalvens
 
-348
+359
 
 Corbières
 
-1'021
+1042
 
 Crésuz
 
-449
+474
 
 Echarlens
 
-839
+841
 
 Grandvillard
 
-871
+858
 
 Gruyères
 
-2'282
+2301
 
 Hauteville
 
-702
+730
 
 Haut-Intyamon
 
-1'664
+1691
 
 Jaun
 
-636
+647
 
 Marsens
 
-2'071
+2115
 
 Morlon
 
-661
+713
 
 Le Pâquier
 
-1'372
+1390
 
 Pont-en-Ogoz
 
-1'973
+2013
 
 Pont-la-Ville
 
-630
+613
 
 Riaz
 
-2'874
+2890
 
 La Roche
 
-1'829
+1859
 
 Sâles
 
-1'448
+1452
 
 Sorens
 
-1'105
+1096
 
 Val-de-Charmey
 
-2'619
+2665
 3
 
-Bestand der Bevölkerung am 31. Dezember 2021 – V
+Bestand der Bevölkerung am 31. Dezember 2023– V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Vaulruz
 
-1'116
+1128
 
 Vuadens
 
-2'541
+2556
 
 TOTAL
 
-59'752
+61'421
 
 111.13
 
@@ -363,67 +363,67 @@ Zivilrechtliche Bevölkerung
 
 Courgevaux
 
-1'394
+1462
 
 Courtepin
 
-5'702
+5765
 
 Cressier
 
-1'056
+1094
 
 Fräschels
 
-442
+440
 
 Greng
 
-170
+167
 
 Gurmels
 
-4'524
+4695
 
 Kerzers
 
-5'280
+5448
 
 Kleinbösingen
 
-703
+705
 
 Meyriez
 
-565
+564
 
 Misery-Courtion
 
-2'321
+2364
 
 Mont-Vully
 
-4'433
+4452
 
 Muntelier
 
-956
+964
 
 Murten/Morat
 
-9'414
+9531
 
 Ried bei Kerzers
 
-1'223
+1223
 
 Ulmiz
 
-423
+425
 
 TOTAL
 
-38'606
+39'299
 
 Art. A1-5 GLANEBEZIRK – 18 Gemeinden
 1
@@ -434,85 +434,85 @@ Zivilrechtliche Bevölkerung
 
 Auboranges
 
-288
+286
 
 Billens-Hennens
 
-876
+882
 
 Chapelle
 
-334
+349
 
 Le Châtelard
 
-354
+352
 
 Châtonnaye
 
-884
+865
 
 Ecublens
 
-380
+405
 4
 
-Bestand der Bevölkerung am 31. Dezember 2021 – V
+Bestand der Bevölkerung am 31. Dezember 2023– V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Grangettes
 
-213
+212
 
 Massonnens
 
-586
+606
 
 Mézières
 
-1'081
+1147
 
 Montet
 
-493
+532
 
 Romont
 
-5'593
+5891
 
 Rue
 
-1'588
+1592
 
 Siviriez
 
-2'528
+2566
 
 Torny
 
-1'058
+1082
 
 Ursy
 
-3'486
+3493
 
 Villaz
 
-2'345
+2347
 
 Villorsonnens
 
-1'512
+1526
 
 Vuisternens-devant-Romont
 
-2'381
+2352
 
 TOTAL
 
-25'980
+26'485
 
 111.13
 
@@ -525,85 +525,85 @@ Zivilrechtliche Bevölkerung
 
 Belmont-Broye
 
-5'844
+6011
 
 Châtillon
 
-513
+527
 
 Cheyres-Châbles
 
-2'405
+2468
 
 Cugy
 
-1'942
+1989
 
 Delley-Portalban
 
-1'309
+1339
 
 Estavayer
 
-10'133
+10'296
 
 Fétigny
 
-1'180
+1189
 
 Gletterens
 
-1'118
+1135
 
 Lully
 
-1'217
+1214
 
 Ménières
 
-437
+442
 
 Montagny
 
-2'932
+3017
 
 Les Montets
 
-1'586
+1614
 
 Nuvilly
 
-487
+493
 
 Prévondavaux
 
-101
+97
 
 Saint-Aubin
 
-1'929
+1970
 
 Sévaz
 
-319
+314
 5
 
-Bestand der Bevölkerung am 31. Dezember 2021 – V
+Bestand der Bevölkerung am 31. Dezember 2023– V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Surpierre
 
-1'208
+1230
 
 Vallon
 
-501
+520
 
 TOTAL
 
-35'161
+35'865
 
 111.13
 
@@ -616,43 +616,43 @@ Zivilrechtliche Bevölkerung
 
 Attalens
 
-3'682
+3678
 
 Bossonnens
 
-1'575
+1609
 
 Châtel-Saint-Denis
 
-8'163
+8512
 
 Le Flon
 
-1'193
+1203
 
 Granges
 
-922
+970
 
 Remaufens
 
-1'288
+1285
 
 Saint-Martin
 
-1'021
+1011
 
 Semsales
 
-1'551
+1575
 
 La Verrerie
 
-1'324
+1346
 
 TOTAL
 
-20'719
+21'189
 
 Art. A1-8 ZUSAMMENSTELLUNG – 126 Gemeinden
 1
@@ -663,45 +663,45 @@ Zivilrechtliche Bevölkerung
 
 Saanebezirk
 
-108'425
+110'867
 
 Sensebezirk
 
-45'643
+46'081
 
 Greyerzbezirk
 
-59'752
+61'421
 
 Seebezirk
 
-38'606
+39'299
 
 Glanebezirk
 
-25'980
+26'485
 
 Broyebezirk
 
-35'161
+35'865
 
 Vivisbachbezirk
 
-20'719
+21'189
 
 KANTON FREIBURG
 
-334'286
+341'207
 
 6
 
-Bestand der Bevölkerung am 31. Dezember 2021 – V
+Bestand der Bevölkerung am 31. Dezember 2023– V
 
 111.13
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-04.09.2023
+02.09.2024
 
 Berührtes Element
 Erlass
@@ -710,8 +710,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-04.09.2023
-2023_069
+02.09.2024
+2024_059
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -721,10 +721,10 @@ Erlass
 Grunderlass
 
 Beschluss
-04.09.2023
+02.09.2024
 
 7
 
 Inkrafttreten Quelle (ASF seit 2002)
-04.09.2023
-2023_069
+02.09.2024
+2024_059
