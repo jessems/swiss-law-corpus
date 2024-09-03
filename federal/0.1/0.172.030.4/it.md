@@ -4,14 +4,14 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convenzione del 5 ottobre 1961 che sopprime la legalizzazione degli atti pubblici esteri (con. all. e elenchi)"
 lang: "it"
-version: "2021-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20210706/it/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20210706-it-xml-3.xml"
+version: "2024-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20240904/it/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20240904-it-xml-4.xml"
 format: "akn"
 ---
 
 0.172.030.4
 
-RU **197**3 349; FF **1971** II 163
+<sup></sup>RU **197**3 349; FF **1971** II 163
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione che sopprime la legalizzazione<br>degli atti pubblici esteri
 
 Conchiusa all’Aia il 5 ottobre 1961<br>Approvata dall’Assemblea federale il 27 aprile 1972[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 10 gennaio 1973<br>Entrata in vigore per la Svizzera l’11 marzo 1973
 
-(Stato 6 luglio 2021)
+(Stato 4 settembre 2024)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -139,7 +139,7 @@ Il Ministero degli Affari Esteri dei Paesi Bassi notificherà agli Stati di cui 
 - e) le estensioni di cui all’articolo 13 e la data dell’effetto;
 - f) le disdette di cui all’articolo 14 capoverso 3.
 
-*In fede di ch**e*, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
+*In fede di che*, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 
 Fatto all’Aia, il 5 ottobre 1961 in francese ed inglese, il testo francese essendo poziore per le divergenze, in un solo esemplare che sarà depositato presso gli archivi del Governo dei Paesi Bassi e di cui una copia, certificata conforme, sarà consegnata per via diplomatica a ciascuno degli Stati rappresentati alla Nona sessione della Conferenza dell’Aia di diritto internazionale privato, nonché all’Irlanda, all’Islanda, al Liechtenstein e alla Turchia.
 
@@ -178,62 +178,70 @@ Gurtengasse 5
 
 Tel. +41 58 462 37 69
 
-Fax +41 58 463 19 16
+Email: legalisation@bk.admin.ch
 
 ## B. Autorità cantonali:
 
-www.bk.admin.ch/bk/it/home/service/legalizzazioni.html
+https://www.bk.admin.ch/bk/it/home/service/legalizzazioni.html
 
-### Elenco delle autorità estere competenti a postillare giusta l’articolo 3 capoverso 1 della convenzione[^3]
+# Elenco delle autorità estere competenti a postillare giusta l’articolo 3 capoverso 1 della Convenzione[^3]
 
-Campo d’applicazione il 6 luglio 2021
+Campo d’applicazione il 4 settembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Albania <sup>a</sup> | 3 settembre | 2003 A | 9 maggio | 2004 |
+| Albania | 3 settembre | 2003 A | 9 maggio | 2004 |
 | Andorra | 15 aprile | 1996 A | 31 dicembre | 1996 |
-| Antigua e Barbuda | 17 maggio | 1985 S | 1° novembre | 1981 |
-| Argentina<sup>*</sup> | 8 maggio | 1987 A | 18 febbraio | 1988 |
+| Antigua e Barbuda | 1° maggio | 1985 S | 1° novembre | 1981 |
+| Arabia Saudita | 8 aprile | 2022 A | 7 dicembre | 2022 |
+| Argentina* | 8 maggio | 1987 A | 18 febbraio | 1988 |
 | Armenia | 19 novembre | 1993 A | 14 agosto | 1994 |
-| Australia<sup>*</sup> | 11 luglio | 1994 A | 16 marzo | 1995 |
-| Austria<sup>*</sup> | 14 novembre | 1967 | 13 gennaio | 1968 |
-| Azerbaigian <sup>b</sup> | 13 maggio | 2004 A | 2 marzo | 2005 |
-| Bahamas | 10 magio | 1976 S | 10 luglio | 1973 |
-| Bahrein<sup>*</sup> | 10 aprile | 2013 A | 31 dicembre | 2013 |
+| Australia | 11 luglio | 1994 A | 16 marzo | 1995 |
+| Isola Christmas | 11 luglio | 1994 | 16 marzo | 1995 |
+| Isola di Norfolk | 11 luglio | 1994 | 16 marzo | 1995 |
+| Isole Ashmore e Cartier | 11 luglio | 1994 | 16 marzo | 1995 |
+| Isole Cocos | 11 luglio | 1994 | 16 marzo | 1995 |
+| Territorio australiano <br> dell’Antartico | 11 luglio | 1994 | 16 marzo | 1995 |
+| Territorio dell’Isola di Heard <br> e delle Isole McDonald | 11 luglio | 1994 | 16 marzo | 1995 |
+| Territorio delle Isole del mare <br> di Corallo | 11 luglio | 1994 | 16 marzo | 1995 |
+| Austria* | 14 novembre | 1967 | 13 gennaio | 1968 |
+| Azerbaigian | 13 maggio | 2004 A | 2 marzo | 2005 |
+| Bahamas | 10 maggio | 1976 S | 10 luglio | 1973 |
+| Bahrein* | 10 aprile | 2013 A | 31 dicembre | 2013 |
+| Bangladesh | 29 luglio | 2024 A | 30 marzo | 2025 |
 | Barbados | 30 agosto | 1995 S | 30 novembre | 1966 |
-| Belarus | 16 giugno | 1992 S | 31 maggio | 1992 |
-| Belgio | 11 dicembre | 1975 | 2 febbraio | 1976 |
+| Belgio | 11 dicembre | 1975 | 9 febbraio | 1976 |
 | Belize | 17 luglio | 1992 A | 11 aprile | 1993 |
+| Bielorussia* | 16 giugno | 1992 S | 31 maggio | 1992 |
 | Bolivia | 6 settembre | 2017 A | 7 maggio | 2018 |
-| Bosnia e Erzegovina<sup>*</sup> | 1° ottobre | 1993 S | 6 marzo | 1992 |
+| Bosnia ed Erzegovina* | 23 agosto | 1993 S | 6 marzo | 1992 |
 | Botswana | 16 settembre | 1968 S | 30 settembre | 1966 |
-| Brasile<sup>*</sup> | 2 dicembre | 2015 A | 14 agosto | 2016 |
+| Brasile* | 2 dicembre | 2015 A | 14 agosto | 2016 |
 | Brunei | 23 febbraio | 1987 A | 3 dicembre | 1987 |
 | Bulgaria | 1° agosto | 2000 A | 29 aprile | 2001 |
-| Burundi <sup>c</sup> | 10 giugno | 2014 A | 13 febbraio | 2015 |
+| Burundi | 10 giugno | 2014 A | 13 febbraio | 2015 |
+| Canada | 12 maggio | 2023 A | 11 gennaio | 2024 |
 | Capo Verde | 7 maggio | 2009 A | 13 febbraio | 2010 |
-| Ceca Repubblica | 23 giugno | 1998 A | 16 marzo | 1999 |
-| Cile<sup>*</sup> | 16 dicembre | 2015 A | 30 agosto | 2016 |
-| Cina |  |  |  |  |
-| Hong Kong <sup>d</sup><sup>*</sup> | 12 giugno | 1985 | 1° luglio | 1997 |
-| Macao <sup>e</sup> | 10 dicembre | 1999 | 20 dicembre | 1999 |
+| Cile* | 16 dicembre | 2015 A | 30 agosto | 2016 |
+| Cina* | 8 marzo | 2023 A | 7 novembre | 2023 |
+| Hong Kong* | 16 giugno | 1997 | 1° luglio | 1997 |
+| Macao | 10 dicembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 26 luglio | 1972 A | 30 aprile | 1973 |
-| Colombia<sup>*</sup> | 27 aprile | 2000 A | 30 gennaio | 2001 |
-| Corea (Sud) | 25 ottobre | 2006 A | 14 luglio | 2007 |
+| Colombia* | 27 aprile | 2000 A | 30 gennaio | 2001 |
+| Corea del Sud | 25 ottobre | 2006 A | 14 luglio | 2007 |
 | Costa Rica | 6 aprile | 2011 A | 14 dicembre | 2011 |
-| Croazia | 23 aprile | 1993 S | 7 ottobre | 1991 |
-| Danimarca <sup>f</sup> | 30 ottobre | 2006 | 29 dicembre | 2006 |
+| Croazia | 23 aprile | 1993 S | 8 ottobre | 1991 |
+| Danimarca <sup>a</sup> | 30 ottobre | 2006 | 29 dicembre | 2006 |
+| Isole Færør | 14 ottobre | 2021 | 13 dicembre | 2021 |
 | Dominica | 22 ottobre | 2002 S | 3 novembre | 1978 |
-| Dominicana, Repubblica <sup>g</sup> | 12 dicembre | 2008 A | 30 agosto | 2009 |
-| Ecuador<sup>*</sup> | 2 luglio | 2004 A | 2 aprile | 2005 |
+| Ecuador* | 2 luglio | 2004 A | 2 aprile | 2005 |
 | El Salvador | 14 settembre | 1995 A | 31 maggio | 1996 |
 | Estonia* | 11 dicembre | 2000 A | 30 settembre | 2001 |
-| Eswatini | 17 luglio | 1978 S | 6 settembre | 1968 |
+| Eswatini | 3 luglio | 1978 S | 6 settembre | 1968 |
 | Figi | 29 marzo | 1971 S | 10 ottobre | 1970 |
-| Filippine <sup>h</sup><sup>*</sup> | 12 settembre | 2018 A | 14 maggio | 2019 |
-| Finlandia<sup>*</sup> | 27 giugno | 1985 | 26 agosto | 1985 |
-| Francia<sup>*</sup> | 25 novembre | 1964 | 24 gennaio | 1965 |
-| Comore <sup>i</sup> | 25 novembre | 1964 A | 24 gennaio | 1965 |
+| Filippine* | 12 settembre | 2018 A | 14 maggio | 2019 |
+| Finlandia* | 27 giugno | 1985 | 26 agosto | 1985 |
+| Francia* ** | 25 novembre | 1964 | 24 gennaio | 1965 |
 | Guadalupa | 25 novembre | 1964 | 24 gennaio | 1965 |
 | Guayana francese | 25 novembre | 1964 | 24 gennaio | 1965 |
 | Isole Wallis e Futuna | 25 novembre | 1964 | 24 gennaio | 1965 |
@@ -241,143 +249,123 @@ Campo d’applicazione il 6 luglio 2021
 | Mayotte | 25 novembre | 1964 | 24 gennaio | 1965 |
 | Nuova Caledonia | 25 novembre | 1964 | 24 gennaio | 1965 |
 | Polinesia francese | 25 novembre | 1964 | 24 gennaio | 1965 |
-| Riunione | 25 novembre | 1964 | 24 gennaio | 1965 |
-| Saint-Barthélemy | 25 novembre | 1964 | 24 gennaio | 1965 |
-| Saint-Martin | 25 novembre | 1964 | 24 gennaio | 1965 |
+| Réunion | 25 novembre | 1964 | 24 gennaio | 1965 |
+| Saint Barthélemy | 25 novembre | 1964 | 24 gennaio | 1965 |
+| Saint Martin | 25 novembre | 1964 | 24 gennaio | 1965 |
 | St. Pierre e Miquelon | 25 novembre | 1964 | 24 gennaio | 1965 |
-| Territori Australi e Antartici Francesi | 25 novembre | 1964 | 24 gennaio | 1965 |
-| Territori della Costa francese dei Somali (anche territori francesi degli Afari e degli Issa o Gibuti) <sup>i</sup> | 25 novembre | 1964 A | 24 gennaio | 1965 |
-| Georgia<sup>*</sup> | 21 agosto | 2006 A | 14 maggio | 2007 |
-| Germania<sup>*</sup> | 15 dicembre | 1965 | 13 febbraio | 1966 |
+| Territori Australi e Antartici <br> Francesi | 25 novembre | 1964 | 24 gennaio | 1965 |
+| Georgia* | 21 agosto | 2006 A | 14 maggio | 2007 |
+| Germania* ** | 15 dicembre | 1965 | 13 febbraio | 1966 |
 | Giamaica | 2 novembre | 2020 A | 3 luglio | 2021 |
 | Giappone | 28 maggio | 1970 | 27 luglio | 1970 |
 | Grecia | 19 marzo | 1985 | 18 maggio | 1985 |
 | Grenada | 17 luglio | 2001 A | 7 aprile | 2002 |
-| Guatemala<sup>*</sup> | 19 gennaio | 2017 A | 18 settembre | 2017 |
+| Guatemala* | 19 gennaio | 2017 A | 18 settembre | 2017 |
 | Guyana | 30 luglio | 2018 A | 18 aprile | 2019 |
 | Honduras | 20 gennaio | 2004 A | 30 settembre | 2004 |
-| India <sup>j</sup> | 26 ottobre | 2004 A | 14 luglio | 2005 |
+| India | 26 ottobre | 2004 A | 14 giugno | 2005 |
+| Indonesia* | 5 ottobre | 2021 A | 4 giugno | 2022 |
 | Irlanda | 8 gennaio | 1999 | 9 marzo | 1999 |
 | Islanda | 28 settembre | 2004 | 27 novembre | 2004 |
 | Isole Cook | 13 luglio | 2004 A | 30 aprile | 2005 |
 | Isole Marshall | 18 novembre | 1991 A | 14 agosto | 1992 |
 | Israele | 11 novembre | 1977 A | 14 agosto | 1978 |
 | Italia | 13 dicembre | 1977 | 11 febbraio | 1978 |
-| Kazakistan<sup>*</sup> | 5 aprile | 2000 A | 30 gennaio | 2001 |
-| Kirghizistan <sup>k</sup> | 15 novembre | 2010 A | 31 luglio | 2011 |
-| Kosovo <sup>l</sup><sup>*</sup> | 6 novembre | 2015 A | 14 luglio | 2016 |
+| Kazakistan* | 5 aprile | 2000 A | 30 gennaio | 2001 |
+| Kirghizistan | 15 novembre | 2010 A | 31 luglio | 2011 |
+| Kosovo* | 6 novembre | 2015 A | 14 luglio | 2016 |
 | Lesotho | 24 aprile | 1972 S | 4 ottobre | 1966 |
-| Lettonia | 11 maggio | 1995 A | 30 gennaio | 1996 |
-| Liberia <sup>m</sup> | 24 maggio | 1995 A | 8 febbraio | 1996 |
+| Lettonia* | 11 maggio | 1995 A | 30 gennaio | 1996 |
+| Liberia | 24 maggio | 1995 A | 8 febbraio | 1996 |
 | Liechtenstein | 19 luglio | 1972 | 17 settembre | 1972 |
 | Lituania* | 5 novembre | 1996 A | 19 luglio | 1997 |
 | Lussemburgo | 4 aprile | 1979 | 3 giugno | 1979 |
-| Macedonia del Nord | 23 settembre | 1993 S | 17 settembre | 1991 |
-| Malawi | 24 febbraio | 1967 A | 2 dicembre | 1967 |
-| Malta | 12 giugno | 1967 A | 3 marzo | 1968 |
-| Marocco <sup>n</sup> | 27 novembre | 2015 A | 14 agosto | 2016 |
+| Macedonia del Nord | 23 settembre | 1993 S | 17 novembre | 1991 |
+| Malawi | 24 febbraio | 1967 A | 1° dicembre | 1967 |
+| Malta | 12 giugno | 1967 A | 2 marzo | 1968 |
+| Marocco | 27 novembre | 2015 A | 14 agosto | 2016 |
 | Maurizio | 20 dicembre | 1968 S | 12 marzo | 1968 |
 | Messico | 1° dicembre | 1994 A | 14 agosto | 1995 |
-| Moldova <sup>o</sup> | 19 giugno | 2006 A | 16 marzo | 2007 |
-| Monaco | 24 aprile | 2002 A | 1° novembre | 2002 |
-| Mongolia <sup>p</sup> | 2 aprile | 2009 A | 31 dicembre | 2009 |
+| Moldova | 19 giugno | 2006 A | 16 marzo | 2007 |
+| Monaco | 24 aprile | 2002 A | 31 dicembre | 2002 |
+| Mongolia | 2 aprile | 2009 A | 31 dicembre | 2009 |
 | Montenegro | 30 gennaio | 2007 S | 3 giugno | 2006 |
 | Namibia | 25 aprile | 2000 A | 30 gennaio | 2001 |
 | Nicaragua | 7 settembre | 2012 A | 14 maggio | 2013 |
 | Niue | 10 giugno | 1998 A | 2 marzo | 1999 |
 | Norvegia | 30 maggio | 1983 | 29 luglio | 1983 |
-| Nuova Zelanda<sup>*</sup> | 7 febbraio | 2001 A | 22 novembre | 2001 |
+| Nuova Zelanda<sup>b</sup> | 7 febbraio | 2001 A | 22 novembre | 2001 |
 | Oman* | 12 maggio | 2011 A | 30 gennaio | 2012 |
-| Paesi Bassi | 9 agosto | 1965 | 8 ottobre | 1965 |
-| Aruba | 1° marzo | 1967 A | 30 aprile | 1967 |
-| Curaçao | 1° marzo | 1967 A | 30 aprile | 1967 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 1° marzo | 1967 A | 30 aprile | 1967 |
-| Sint Maarten | 1° marzo | 1967 A | 30 aprile | 1967 |
+| Paesi Bassi** | 9 agosto | 1965 | 8 ottobre | 1965 |
+| Aruba | 1° marzo | 1967 | 30 aprile | 1967 |
+| Curaçao | 1° marzo | 1967 | 30 aprile | 1967 |
+| Parte caraibica (Bonaire, <br> Sint Eustatius e Saba) | 1° marzo | 1967 | 30 aprile | 1967 |
+| Sint Maarten | 1° marzo | 1967 | 30 aprile | 1967 |
+| Pakistan* | 8 luglio | 2022 A | 9 marzo | 2023 |
 | Palau | 17 ottobre | 2019 A | 23 giugno | 2020 |
 | Panama | 30 ottobre | 1990 A | 4 agosto | 1991 |
-| Paraguay <sup>q</sup> | 10 dicembre | 2013 A | 30 agosto | 2014 |
-| Perù <sup>r</sup> | 13 gennaio | 2010 A | 30 settembre | 2010 |
-| Polonia | 17 novembre | 2004 A | 14 agosto | 2005 |
-| Portogallo<sup>*</sup> | 6 dicembre | 1968 | 4 febbraio | 1969 |
-| Territori portoghesi | 22 ottobre | 1969 A | 21 dicembre | 1969 |
+| Paraguay | 10 dicembre | 2013 A | 30 agosto | 2014 |
+| Perù | 13 gennaio | 2010 A | 30 settembre | 2010 |
+| Polonia* | 17 novembre | 2004 A | 14 agosto | 2005 |
+| Portogallo* | 6 dicembre | 1968 | 4 febbraio | 1969 |
+| Territori portoghesi | 22 ottobre | 1969 | 21 dicembre | 1969 |
 | Regno Unito | 21 agosto | 1964 | 24 gennaio | 1965 |
-| Anguilla | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Bermuda | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Gibilterra <sup>s</sup> | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Guernesey | 21 agosto | 1964 A | 24 gennaio | 1965 |
-| Guiana britannica <sup>i</sup> | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Isola di Man | 21 agosto | 1964 A | 24 gennaio | 1965 |
-| Isole Caimane | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Isole Falkland | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Isole Gilbert e Ellice <sup>i</sup> | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Isole Salomone britanniche <sup>i</sup> | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Isole Turche e Caicos | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Isole Vergini britanniche | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Jersey | 21 agosto | 1964 A | 24 gennaio | 1965 |
-| Montserrat | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Rodesia del Sud <sup>i</sup> | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Sant’Elena e dipendenze<br> (Ascension e Tristan da<br> Cunha) | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Terra antartica britannica | 24 febbraio | 1965 A | 25 aprile | 1965 |
-| Romania<sup>*</sup> | 7 giugno | 2000 A | 16 marzo | 2001 |
-| Russia<sup>*</sup> | 4 settembre | 1991 A | 31 maggio | 1992 |
+| Anguilla | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Bermuda | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Gibilterra | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Guernsey | 21 agosto | 1964 | 24 gennaio | 1965 |
+| Isola di Man | 21 agosto | 1964 | 24 gennaio | 1965 |
+| Isole Cayman | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Isole Falkland | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Isole Turche e Caicos | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Isole Vergini britanniche | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Jersey | 21 agosto | 1964 | 24 gennaio | 1965 |
+| Montserrat | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Terra antartica britannica | 24 febbraio | 1965 | 25 aprile | 1965 |
+| Repubblica Ceca | 23 giugno | 1998 A | 16 marzo | 1999 |
+| Repubblica Dominicana | 12 dicembre | 2008 A | 30 agosto | 2009 |
+| Romania* | 7 giugno | 2000 A | 16 marzo | 2001 |
+| Ruanda* | 6 ottobre | 2023 A | 5 giugno | 2024 |
+| Russia* | 4 settembre | 1991 A | 31 maggio | 1992 |
 | Saint Kitts e Nevis | 26 febbraio | 1994 A | 14 dicembre | 1994 |
-| Saint Lucia | 5 dicembre | 2001 A | 7 aprile | 2002 |
-| Saint Vincent e Grenadine | 2 maggio | 2002 S | 25 aprile | 1965 |
+| Saint Lucia | 5 dicembre | 2001 A | 31 luglio | 2002 |
+| Saint Vincent e Grenadine | 2 maggio | 2002 S | 27 ottobre | 1979 |
 | Samoa | 18 gennaio | 1999 A | 13 settembre | 1999 |
 | San Marino | 26 maggio | 1994 A | 13 febbraio | 1995 |
-| São Tomé e Príncipe | 19 dicembre | 2007 A | 13 settembre | 2008 |
-| Seicelle | 9 giugno | 1978 A | 31 marzo | 1979 |
-| Serbia<sup>*</sup> | 26 aprile | 2001 S | 24 gennaio | 1965 |
+| Senegal | 13 luglio | 2022 A | 23 marzo | 2023 |
+| Serbia* | 26 aprile | 2001 S | 24 gennaio | 1965 |
+| Seycelles | 9 giugno | 1978 A | 31 marzo | 1979 |
+| Singapore | 18 gennaio | 2021 A | 16 settembre | 2021 |
 | Slovacchia | 6 giugno | 2001 A | 18 febbraio | 2002 |
 | Slovenia | 8 giugno | 1992 S | 25 giugno | 1991 |
-| Spagna<sup>*</sup> | 27 luglio | 1978 | 25 settembre | 1978 |
-| Stati Uniti<sup>*</sup> | 24 dicembre | 1980 A | 15 ottobre | 1981 |
+| Spagna* | 27 luglio | 1978 | 25 settembre | 1978 |
+| Stati Uniti* | 24 dicembre | 1980 A | 15 ottobre | 1981 |
 | Sudafrica | 3 agosto | 1994 A | 30 aprile | 1995 |
-| Suriname | 11 novembre | 1976 S | 25 novembre | 1975 |
+| Suriname | 29 ottobre | 1976 S | 25 novembre | 1975 |
 | Svezia | 2 marzo | 1999 | 1° maggio | 1999 |
-| Svizzera<sup>*</sup> | 10 gennaio | 1973 | 11 marzo | 1973 |
-| Tagikistan <sup>t</sup> | 20 febbraio | 2015 A | 31 ottobre | 2015 |
-| Tonga<sup>*</sup> | 28 ottobre | 1971 S | 4 giugno | 1970 |
+| Svizzera* | 10 gennaio | 1973 | 11 marzo | 1973 |
+| São Tomé e Príncipe | 19 dicembre | 2007 A | 13 settembre | 2008 |
+| Tagikistan | 20 febbraio | 2015 A | 31 ottobre | 2015 |
+| Tonga* | 28 ottobre | 1971 S | 4 giugno | 1970 |
 | Trinidad e Tobago | 28 ottobre | 1999 A | 14 luglio | 2000 |
-| Tunisia <sup>u</sup> | 10 luglio | 2017 A | 30 marzo | 2018 |
+| Tunisia | 10 luglio | 2017 A | 30 marzo | 2018 |
 | Turchia | 31 luglio | 1985 | 29 settembre | 1985 |
-| Ucraina<sup>*</sup> | 2 aprile | 2003 A | 22 dicembre | 2003 |
-| Ungheria<sup>*</sup> | 18 aprile | 1972 A | 18 gennaio | 1973 |
+| Ucraina* | 2 aprile | 2003 A | 22 dicembre | 2003 |
+| Ungheria* | 18 aprile | 1972 A | 18 gennaio | 1973 |
 | Uruguay | 9 febbraio | 2012 A | 14 ottobre | 2012 |
-| Uzbekistan <sup>v</sup> | 25 luglio | 2011 A | 15 aprile | 2012 |
+| Uzbekistan | 25 luglio | 2011 A | 15 aprile | 2012 |
 | Vanuatu | 1° agosto | 2008 S | 30 luglio | 1980 |
 | Venezuela | 1° luglio | 1998 A | 16 marzo | 1999 |
-| <sup>*</sup> Riserve e dichiarazioni. Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet https://www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> L’adesione dell’Albania non è stata accettata dalla Grecia. |  |  |  |  |
-| <sup>b</sup> L’adesione dell’Azerbaigian non è stata accettata dalla Germania. |  |  |  |  |
-| <sup>c</sup> L’adesione del Burundi non è stata accettata dalla Germania, dall’Austria, dalla Polonia e dalla Repubblica Ceca. |  |  |  |  |
-| <sup>d</sup> Sino al 30 giu. 1997 la Conv. era applicabile anche a Hong Kong sulla base di una dichiarazione de estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi applicabili a Hong Kong prima della retrocessione alla Cina rimangono applicabili alla RAS. |  |  |  |  |
-| <sup>e</sup> Dal 4 feb. 1969 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>f</sup> La Conv. non si applica alle Isole Faeröer né alla Groenlandia. |  |  |  |  |
-| <sup>g</sup> L’adesione della Repubblica Dominicana non è stata accettata dalla Germania e dall’Austria. |  |  |  |  |
-| <sup>h</sup> L’adesione delle Filippine non è stata accettata dall’Austria, dalla Germania, dalla Finlandia e dalla Grecia. |  |  |  |  |
-| <sup>i</sup> Questo paese é diventato indipendente. Nessuna dichiarazione é stata fatta sul mantenimento in vigore della Conv. Data dell’indipendenza: le Comore francesi diventano Comore (7 lug. 1975), i territori francesi della Costa francese dei Somali (anche territori francesi degli Afari e degli Issa o Gibuti) diventa Gibuti (27 giu. 1977), la Guyana britannica diventa la Repubblica di Guyana (26 mag. 1966), le Isole Salomone britanniche diventano Isole Salomone (7 lug. 1978), le Isole Gilbert ed Ellice diventano le Kiribati (12 lug. 1979), rispettivamente Tuvalu (1° ott. 1978), la Rhodesia del Sud diventata la Repubblica dello Zimbabwe (18 apr. 1980). |  |  |  |  |
-| <sup>j</sup> L’adesione dell’India non è stata accettata dalla Germania. |  |  |  |  |
-| <sup>k</sup> L’adesione del Kirghizistan non è stata accettata dal Belgio, dalla Germania, dall’Austria e dalla Grecia. |  |  |  |  |
-| <sup>l</sup> L’adesione del Kosovo non è stata accettata dalla Germania, dall’Argentina, dall’Australia, dall’Azerbaigian, dal Belarus, dal Brasile, dalla Cile, dalla Cina (Honk Kong e Macao), da Cipro, dalla Georgia, dalla Grecia, dall’India, da Israele, da Maurizio, dal Messico, dalla Moldova, dalla Namibia, dal Nicaragua, dall’Uzbekistan, dal Paraguay, dal Perù, dalla Polonia, da Regno Unito, dalla Romania, dalla Serbia, dalla Slovacchia, dall’Ucraina e dal Venezuela. |  |  |  |  |
-| <sup>m</sup> L’adesione della Liberia non è stata accettata dalla Germania e dal Belgio. |  |  |  |  |
-| <sup>n</sup> L’adesione di Marocco non è stata accettata dalla Germania. |  |  |  |  |
-| <sup>o</sup> L’adesione della Moldova non è stata accettata dalla Germania. |  |  |  |  |
-| <sup>p</sup> L’adesione della Mongolia non è stata accettata dalla Germania, dall’Austria, dal Belgio, dalla Finlandia e dalla Grecia. |  |  |  |  |
-| <sup>q</sup> L’adesione del Paraguay non è stata accettata dalla Germania. |  |  |  |  |
-| <sup>r</sup> L’adesione del Perù non è stata accettata dalla Grecia. |  |  |  |  |
-| <sup>s</sup> L’adesione di Gibilterra non è stata accettata dalla Spagna. |  |  |  |  |
-| <sup>t</sup> L’adesione di Tagikistan non è stata accettata dall’Austria, dal Belgio e dalla Germania. |  |  |  |  |
-| <sup>u</sup> L’adesione della Tunisia non è stata accettata dalla Germania, dall’Austria, dal Belgio e dalla Grecia. |  |  |  |  |
-| <sup>v</sup> L’adesione dell’Uzbekistan non è stata accettata dal Belgio, dalla Germania, dall’Austria e dalla Grecia. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella AS, ad eccezione delle riserve e delle dichiarazioni della Svizzera. <br>I testi, in inglese, possono essere consultati sul sito Internet del Depositario, del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/009051.html oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.Le obiezioni all’adesione di un altro Stato ai sensi dell’articolo 12 paragrafo 2 della Convenzione non sono pubblicate nella RU ma possono essere consultate sul sito Internet del Depositario: https://treatydatabase.overheid.nl/en/Treaty/Details/009051_db.html .<sup>a</sup> La Conv. non si applica alla Groenlandia.<sup>b</sup> La Conv. non si applica a Tokelau.[tab] |  |  |  |  |
 
 Dichiarazione
 
-# Svizzera[^4]
+Svizzera[^4]
 
-Il 12 giugno 2018 la Svizzera ha notificato che riconoscerà come autentici soltanto gli atti per i quali le autorità competenti designate dal Kosovo conformemente alle disposizioni dell’art. 6 della Convenzione avranno rilasciato una postilla.
+Il 12 giugno 2018, facendo riferimento a una dichiarazione della Serbia del 29 maggio 2017, la Svizzera ha notificato che, per quanto riguarda i documenti pubblici redatti sul territorio del Kosovo, riconoscerà come autentici solo i documenti per i quali è stata rilasciata una postilla dalle autorità competenti designate dal Kosovo, conformemente alle disposizioni dell’articolo 6 della Convenzione.
 
 [^1]: Art. 1 cpv. 1 del DF del 27 apr. 1972 (RU 1973 348).
-[^2]: RU 2018 1257
-[^3]: L’elenco delle autorità estere non è pubblicato nella RU (RU 2011 4609). Gli elenchi in francese ed inglese si possono consultare sul sito Internet della Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41 od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+[^2]: RU 2024 487
+[^3]: L’elenco delle autorità estere competenti non è pubblicato nella RU. Possono essere consultate sul sito Internet del Depositario: https://treatydatabase.overheid.nl/en/Treaty/Details/009051_du.html .
 [^4]: RU 2019 1135
