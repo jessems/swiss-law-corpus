@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Trattato di unione doganale conchiuso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale e allegati)"
 lang: "it"
-version: "2024-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20240410/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20240410-it-xml-2.xml"
+version: "2024-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20240904/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20240904-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato di unione doganale <br>conchiuso tra la Confederazione Svizzera <br>e i
 
 Conchiuso il 29 marzo 1923<br>Approvato dall’Assemblea federale il 21 dicembre 1923[^1]<br>Istrumenti di ratificazione scambiati il 28 dicembre 1923<br>Entrato in vigore il 1° gennaio 1924
 
-(Stato 10 aprile 2024)
+(Stato 4 settembre 2024)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza il Principe regnante di Liechtenstein,
 
@@ -87,7 +87,7 @@ Il Principato di Liechtenstein autorizza la Confederazione Svizzera a rappresent
 
 Nel caso di trattati commerciali e doganali con l’Austria, il Governo del Principato deve essere sentito prima della conclusione di essi.
 
-###### Art. 8<sup>bis</sup>[^2]
+###### Art. 8<sup>bis</sup> [^2]
 
 Il presente Trattato non limita il diritto del Principato del Liechtenstein di diventare Parte contraente a convenzioni internazionali o membro di organizzazioni internazionali di cui la Svizzera fa parte.
 
