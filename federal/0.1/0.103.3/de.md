@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Internationales Übereinkommen vom 20. Dezember 2006 zum Schutz aller Personen vor dem Verschwindenlassen"
 lang: "de"
-version: "2023-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20231013/de/xml/fedlex-data-admin-ch-eli-cc-2016-757-20231013-de-xml-4.xml"
+version: "2024-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20240910/de/xml/fedlex-data-admin-ch-eli-cc-2016-757-20240910-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 2. Dezember 2016
 
 In Kraft getreten für die Schweiz am 1. Januar 2017
 
-(Stand am 13. Oktober 2023)
+(Stand am 10. September 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -487,13 +487,14 @@ Dieses Übereinkommen lässt die Bestimmungen des humanitären Völkerrechts ein
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 13. Oktober 2023
+Geltungsbereich am 10. September 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 8. November | 2007 | 23. Dezember | 2010 |
 | Argentinien | 14. Dezember | 2007 | 23. Dezember | 2010 |
 | Armenien | 24. Januar | 2011 | 23. Februar | 2011 |
+| Bangladesch | 30. August | 2024 B | 29. September | 2024 |
 | Belgien** | 2. Juni | 2011 | 2. Juli | 2011 |
 | Belize | 14. August | 2015 B | 13. September | 2015 |
 | Benin | 2. November | 2017 | 2. Dezember | 2017 |
@@ -503,6 +504,7 @@ Geltungsbereich am 13. Oktober 2023
 | Burkina Faso | 3. Dezember | 2009 | 23. Dezember | 2010 |
 | Chile | 8. Dezember | 2009 | 23. Dezember | 2010 |
 | Costa Rica | 16. Februar | 2012 | 17. März | 2012 |
+| Côte d’Ivoire | 6. Juni | 2024 B | 6. Juli | 2024 |
 | Dänemark <sup>a</sup> | 13. Januar | 2022 | 12. Februar | 2022 |
 | Deutschland* ** | 24. September | 2009 | 23. Dezember | 2010 |
 | Dominica | 13. Mai | 2019 B | 12. Juni | 2019 |
@@ -558,7 +560,9 @@ Geltungsbereich am 13. Oktober 2023
 | Slowenien | 15. Dezember | 2021 | 14. Januar | 2022 |
 | Spanien | 24. September | 2009 | 23. Dezember | 2010 |
 | Sri Lanka | 25. Mai | 2016 | 24. Juni | 2016 |
+| Südafrika | 14. Mai | 2024 B | 13. Juni | 2024 |
 | Sudan* | 10. August | 2021 B | 9. September | 2021 |
+| Thailand* | 14. Mai | 2024 | 13. Juni | 2024 |
 | Togo | 21. Juli | 2014 | 20. August | 2014 |
 | Tschechische Republik | 8. Februar | 2017 | 10. März | 2017 |
 | Tunesien | 29. Juni | 2011 | 29. Juli | 2011 |
