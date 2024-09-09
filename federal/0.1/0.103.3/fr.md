@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Convention internationale du 20 décembre 2006 pour la protection de toutes les personnes contre les disparitions forcées"
 lang: "fr"
-version: "2023-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20231013/fr/xml/fedlex-data-admin-ch-eli-cc-2016-757-20231013-fr-xml-4.xml"
+version: "2024-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20240910/fr/xml/fedlex-data-admin-ch-eli-cc-2016-757-20240910-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale<br>pour la protection de toutes les personnes contre l
 
 Conclue à New York le 20 décembre 2006<br>Approuvée par l’Assemblée fédérale le 18 décembre 2015[^1]<br>Instrument de ratification déposé par la Suisse le 2 décembre 2016<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2017
 
-(État le 13 octobre 2023)
+(État le 10 septembre 2024)
 
 Les États Parties à la présente Convention,
 
@@ -479,15 +479,17 @@ La présente Convention est sans préjudice des dispositions du droit internatio
 
 (Suivent les signatures)
 
-Champ d’application le 13 octobre 2023
+Champ d’application le 10 septembre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afrique du Sud | 14 mai | 2024 A | 13 juin | 2024 |
 | Albanie | 8 novembre | 2007 | 23 décembre | 2010 |
 | Allemagne* ** | 24 septembre | 2009 | 23 décembre | 2010 |
 | Argentine | 14 décembre | 2007 | 23 décembre | 2010 |
 | Arménie | 24 janvier | 2011 | 23 février | 2011 |
 | Autriche | 7 juin | 2012 | 7 juillet | 2012 |
+| Bangladesh | 30 août | 2024 A | 29 septembre | 2024 |
 | Belgique** | 2 juin | 2011 | 2 juillet | 2011 |
 | Belize | 14 août | 2015 A | 13 septembre | 2015 |
 | Bénin | 2 novembre | 2017 | 2 décembre | 2017 |
@@ -501,6 +503,7 @@ Champ d’application le 13 octobre 2023
 | Colombie | 11 juillet | 2012 | 10 août | 2012 |
 | Corée (Sud) | 4 janvier | 2023 A | 3 février | 2023 |
 | Costa Rica | 16 février | 2012 | 17 mars | 2012 |
+| Côte d’Ivoire | 6 juin | 2024 A | 6 juillet | 2024 |
 | Croatie | 31 janvier | 2022 | 2 mars | 2022 |
 | Cuba* | 2 février | 2009 | 23 décembre | 2010 |
 | Danemark <sup>a</sup> | 13 janvier | 2022 | 12 février | 2022 |
@@ -552,6 +555,7 @@ Champ d’application le 13 octobre 2023
 | Soudan* | 10 août | 2021 A | 9 septembre | 2021 |
 | Sri Lanka | 25 mai | 2016 | 24 juin | 2016 |
 | Suisse* ** | 2 décembre | 2016 | 1 janvier | 2017 |
+| Thaïlande* | 14 mai | 2024 | 13 juin | 2024 |
 | Togo | 21 juillet | 2014 | 20 août | 2014 |
 | Tunisie | 29 juin | 2011 | 29 juillet | 2011 |
 | Ukraine* | 14 août | 2015 A | 13 septembre | 2015 |

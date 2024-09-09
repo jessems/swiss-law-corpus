@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Convenzione internazionale del 20 dicembre 2006 per la protezione di tutte le persone dalla sparizione forzata"
 lang: "it"
-version: "2023-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20231013/it/xml/fedlex-data-admin-ch-eli-cc-2016-757-20231013-it-xml-4.xml"
+version: "2024-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20240910/it/xml/fedlex-data-admin-ch-eli-cc-2016-757-20240910-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale <br>per la protezione di tutte le persone <br>dalla s
 
 Conclusa a New York il 20 dicembre 2006<br>Approvata dall’Assemblea federale il 18 dicembre 2015[^1]<br>Strumento di ratifica depositato dalla Svizzera il 2 dicembre 2016<br>Entrata in vigore per la Svizzera il 1° gennaio 2017
 
-(Stato 13 ottobre 2023)
+(Stato 10 settembre 2024)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -481,7 +481,7 @@ La presente Convenzione non pregiudica le disposizioni del diritto internazional
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 ottobre 2023
+Campo d’applicazione il 10 settembre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -489,6 +489,7 @@ Campo d’applicazione il 13 ottobre 2023
 | Argentina | 14 dicembre | 2007 | 23 dicembre | 2010 |
 | Armenia | 24 gennaio | 2011 | 23 febbraio | 2011 |
 | Austria | 7 giugno | 2012 | 7 luglio | 2012 |
+| Bangladesh | 30 agosto | 2024 A | 29 settembre | 2024 |
 | Belgio<sup>*</sup><sup>*</sup> | 2 giugno | 2011 | 2 luglio | 2011 |
 | Belize | 14 agosto | 2015 A | 13 settembre | 2015 |
 | Benin | 2 novembre | 2017 | 2 dicembre | 2017 |
@@ -502,6 +503,7 @@ Campo d’applicazione il 13 ottobre 2023
 | Cile | 8 dicembre | 2009 | 23 dicembre | 2010 |
 | Colombia | 11 luglio | 2012 | 10 agosto | 2012 |
 | Corea del Sud | 4 gennaio | 2023 A | 3 febbraio | 2023 |
+| Costa d’Avorio | 6 giugno | 2024 A | 6 luglio | 2024 |
 | Costa Rica | 16 febbraio | 2012 | 17 marzo | 2012 |
 | Croazia | 31 gennaio | 2022 | 2 marzo | 2022 |
 | Cuba<sup>*</sup> | 2 febbraio | 2009 | 23 dicembre | 2010 |
@@ -552,14 +554,16 @@ Campo d’applicazione il 13 ottobre 2023
 | Slovenia | 15 dicembre | 2021 | 14 gennaio | 2022 |
 | Spagna | 24 settembre | 2009 | 23 dicembre | 2010 |
 | Sri Lanka | 25 maggio | 2016 | 24 giugno | 2016 |
+| Sudafrica | 14 maggio | 2024 A | 13 giugno | 2024 |
 | Sudan* | 10 agosto | 2021 A | 9 settembre | 2021 |
 | Svizzera* ** | 2 dicembre | 2016 | 1° gennaio | 2017 |
+| Thailandia* | 14 maggio | 2024 | 13 giugno | 2024 |
 | Togo | 21 luglio | 2014 | 20 agosto | 2014 |
 | Tunisia | 29 giugno | 2011 | 29 luglio | 2011 |
 | Ucraina<sup>*</sup> | 14 agosto | 2015 A | 13 settembre | 2015 |
 | Uruguay | 4 marzo | 2009 | 23 dicembre | 2010 |
 | Zambia | 4 aprile | 2011 | 4 maggio | 2011 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle isole Faroe e Groenlandia.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazionir lr obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure otte-nuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle isole Faroe e Groenlandia.[tab] |  |  |  |  |
 
 Dichiarazioni
 
@@ -569,7 +573,7 @@ Dichiarazioni
 
 2. Conformemente all’articolo 32 della Convenzione, la Svizzera riconosce la competenza del Comitato sulle sparizioni forzate a ricevere ed esaminare comunicazioni in cui uno Stato parte lamenta che un altro Stato parte non sta adempiendo agli obblighi derivanti dalla Convenzione.
 
-Stati che hanno dichiarato di riconoscere la competenza del Comitato sulle sparizioni forzate, conformemente agli articoli 31 e 32 della Convenzione
+# Stati che hanno dichiarato di riconoscere la competenza del Comitato sulle sparizioni forzate, conformemente agli articoli 31 e 32 della Convenzione
 
 Albania
 
