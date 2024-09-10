@@ -4,26 +4,24 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Convenzione del 29 dicembre 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con Allegati e Memorandum)"
 lang: "it"
-version: "2019-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20190321/it/xml/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20190321-it-xml-2.xml"
+version: "2024-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20240911/it/xml/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20240911-it-xml-6.xml"
 format: "akn"
 ---
 
 0.814.287
 
+<sup></sup>RU **1979** 1335; FF **1978** II 429
+
 Traduzione
 
-Convenzione<br>sulla prevenzione dell’inquinamento marino <br>causato dallo scarico di rifiuti ed altre materie**[^1]**
+Convenzione<br>sulla prevenzione dell’inquinamento marino <br>causato dallo scarico di rifiuti ed altre materie[^1]
 
-Conclusa a Londra, Messico, Mosca e Washington il 29 dicembre 1972
-
-Approvata dall’Assemblea federale il 14 marzo 1979[^2]
-
-Strumento di ratifica depositato dalla Svizzera il 31 luglio 1979
+Conclusa a Londra, Messico, Mosca e Washington il 29 dicembre 1972<br>Approvata dall’Assemblea federale il 14 marzo 1979[^2]<br>Strumento di ratifica depositato dalla Svizzera il 31 luglio 1979
 
 Entrata in vigore per la Svizzera il 30 agosto 1979
 
-(Stato 21 marzo 2019)
+(Stato 11 settembre 2024)
 
 Le Parti contraenti della presente Convenzione,
 
@@ -311,20 +309,20 @@ Il presente paragrafo non si applica alle scorie radioattive o alle altre materi
 
 # Aggiunta
 
-# Norme relative al controllo dell’incenerimento <br>in mare di rifiuti e di altri materiali[^3]ru
+## Norme relative al controllo dell’incenerimento <br>in mare di rifiuti e di altri materiali[^3]ru
 
-## Parte prima
+### Parte prima
 
-### Regola 1Definizioni
+#### Regola 1Definizioni
 
 Ai fini della presente aggiunta:
 
 - 1) Per «impianto di incenerimento in mare» si intende una nave, una piattaforma o un’altra opera artificiale destinata ad effettuare operazioni d’incenerimento in mare.
 - 2) Per «incenerimento in mare» si intende la combustione intenzionale di rifiuti o di altri materiali in impianti di incenerimento in mare per ottenere la loro distruzione termica. Questa definizione non include le attività secondarie derivanti dall’uso normale di navi, piattaforme o altre opere artificiali.
 
-### Regola 2Campo d’applicazione
+#### Regola 2Campo d’applicazione
 
-1) La seconda parte delle presenti regole si applica ai rifiuti o ai seguenti altri materiali.
+1) La seconda parte delle presenti regole si applica ai rifiuti o ai seguenti altri materiali:
 
 - a) quelli menzionati al paragrafo 1 dell’Allegato I;
 - b) i pesticidi ed i loro sottoprodotti non menzionati all’Allegato I.
@@ -337,9 +335,9 @@ Ai fini della presente aggiunta:
 
 5) Per il rilascio di autorizzazioni di cui ai paragrafi 3 e 4 della presente regola, le Parti contraenti devono tenere in debito conto tutte le disposizioni delle presenti regole e delle direttive tecniche relative al controllo dell’incenerimento in mare di rifiuti o di altri materiali applicabili ai rifiuti in questione.
 
-## Parte seconda
+### Parte seconda
 
-### Regola 3 Approvazione ed ispezioni del sistema d’incenerimento
+#### Regola 3 Approvazione ed ispezioni del sistema d’incenerimento
 
 1) Il sistema d’incenerimento di ciascun impianto d’incenerimento previsto in mare deve essere sottoposto alle ispezioni specificate qui di seguito. In conformità alle disposizioni del paragrafo 1) dell’articolo VII della Convenzione, ogni Parte contraente che si proponga di rilasciare un permesso di incenerimento deve assicurarsi che siano state effettuate le ispezioni dell’impianto di incenerimento in mare che verrà utilizzato e che il sistema d’incenerimento risponda alle disposizioni contenute nelle presenti regole. Se la ispezione iniziale viene effettuata sotto la direzione di una Parte contraente, quest’ultima rilascia un’autorizzazione specifica sulla quale vengono indicati i collaudi richiesti. I risultati di ogni ispezione sono riportati in un verbale di ispezione.
 
@@ -358,7 +356,7 @@ Ai fini della presente aggiunta:
 
 3) Dopo ogni ispezione non può essere apportato alcun cambiamento importante che possa modificare il funzionamento del sistema d’incenerimento senza l’autorizzazione della Parte contraente che ha rilasciato il certificato di approvazione.
 
-### Regola 4Rifiuti che richiedono lavori speciali
+#### Regola 4Rifiuti che richiedono lavori speciali
 
 1) Qualora una Parte contraente abbia dei dubbi sulla distruttibilità termica dei rifiuti o di altri materiali che si vuole incenerire, devono essere effettuati esperimenti pilota in laboratorio.
 
@@ -368,7 +366,7 @@ Ai fini della presente aggiunta:
 
 4) I risultati dei collaudi speciali di cui ai paragrafi 1), 2) e 3) della presente regola devono essere registrati e allegati al verbale d’ispezione. Copia di detti risultati deve essere inviata all’Organizzazione.
 
-### Regola 5Condizioni di funzionamento degli impianti d’incenerimento in mare
+#### Regola 5Condizioni di funzionamento degli impianti d’incenerimento in mare
 
 1) Il funzionamento del sistema d’incenerimento deve essere controllato per assicurarsi che l’incenerimento dei rifiuti o di altri materiali non avvenga ad una temperatura di fiamma inferiore ai 1250 °C, fatte salve le condizioni di cui alla disposizione 4.
 
@@ -388,7 +386,7 @@ C<sub>CO</sub> = concentrazione dell’ossido di carbonio nel gas di combustione
 
 4) L’impianto d’incenerimento in mare deve essere permanentemente preparato a rispondere immediatamente agli appelli radioelettrici lanciati durante l’operazione d’incenerimento.
 
-### Regola 6Apparecchi e metodi di registrazione
+#### Regola 6Apparecchi e metodi di registrazione
 
 1) Gli impianti d’incenerimento in mare devono usare apparecchi o metodi di registrazione approvati in conformità alla disposizione 3. 1 seguenti dati minimi devono essere registrati nel corso di ogni operazione d’incenerimento e conservati ai fini dell’ispezione della Parte contraente che ha rilasciato l’autorizzazione:
 
@@ -401,13 +399,13 @@ C<sub>CO</sub> = concentrazione dell’ossido di carbonio nel gas di combustione
 
 2) A bordo dell’impianto in mare devono essere disponibili copie dei certificati d’autorizzazione e dei verbali d’ispezione di cui alla regola 3, nonché copie di autorizzazione d’incenerimento concessi da una Parte contraente per i rifiuti o gli altri materiali destinati ad essere inceneriti nell’impianto di incenerimento.
 
-### Regola 7Controllo della natura dei rifiuti inceneriti
+#### Regola 7Controllo della natura dei rifiuti inceneriti
 
 Una richiesta di autorizzazione per l’incenerimento in mare di rifiuti o di altri materiali deve essere accompagnata da informazioni sufficientemente particolareggiate sulle loro caratteristiche in modo da essere conformi a quanto prescritto dalla <br>regola 9.
 
-### Regola 8Luoghi d’incenerimento
+#### Regola 8Luoghi d’incenerimento
 
-1) I criteri che regolano la scelta dei luoghi d’incenerimento sono determinati dai seguenti fattori, nonché dalle osservazioni di cui all’Allegato III della Convenzione;
+1) I criteri che regolano la scelta dei luoghi d’incenerimento sono determinati dai seguenti fattori, nonché dalle osservazioni di cui all’Allegato III della Convenzione:
 
 - a) le caratteristiche di dispersione nell’atmosfera della zona, in particolar modo la velocità e la direzione dei venti, la stabilità atmosferica, la frequenza delle inversioni e delle nebbie, i tipi di precipitazioni e la loro importanza, l’umidità, in modo da determinare la possibile incidenza degli elementi inquinanti sfuggiti dall’impianto d’incenerimento in mare sull’ambiente circostante, rivolgendo una particolare attenzione all’eventualità del trasporto atmosferico degli elementi inquinanti verso le zone costiere;
 - b) le caratteristiche di dispersione oceanica della zona in modo da valutare il possibile effetto degli elementi inquinanti scaricati nell’oceano in seguito all’azione che il «pennacchio» atmosferico esercita sulla superficie dell’acqua e viceversa;
@@ -415,7 +413,7 @@ Una richiesta di autorizzazione per l’incenerimento in mare di rifiuti o di al
 
 2) Le coordinate delle zone d’incenerimento designate in modo continuo devono avere una larga diffusione ed essere comunicate all’Organizzazione.
 
-### Regola 9Notifica
+#### Regola 9Notifica
 
 Le Parti contraenti devono osservare le procedure di notifica adottate delle Parti contraenti di comune accordo.
 
@@ -495,9 +493,9 @@ La Conferenza ha convenuto, su parere del Gruppo di lavoro tecnico, che durante 
 
 All’entrata in vigore della Convenzione, questo metodo di rigetto, che sarà utilizzato non oltre un periodo di cinque anni, sarà sottoposto alle disposizioni applicabili dell’articolo XIV paragrafo 4.
 
-Campo d’applicazione il 21 marzo 2019
+Campo d’applicazione l’11 settembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 2 aprile | 1975 A | 30 agosto | 1975 |
 | Antigua e Barbuda | 6 gennaio | 1989 A | 5 febbraio | 1989 |
@@ -508,7 +506,7 @@ Campo d’applicazione il 21 marzo 2019
 | Belarus | 29 gennaio | 1976 | 28 febbraio | 1976 |
 | Belgio<sup>*</sup> | 12 giugno | 1985 | 12 luglio | 1985 |
 | Benin | 28 aprile | 2011 A | 28 maggio | 2011 |
-| Bolivia | 10 luglio | 1999 A | 9 agosto | 1999 |
+| Bolivia | 10 luglio | 1999 | 9 agosto | 1999 |
 | Brasile | 26 luglio | 1982 A | 25 agosto | 1982 |
 | Bulgaria | 25 gennaio | 2006 A | 24 febbraio | 2006 |
 | Canada | 13 novembre | 1975 | 13 dicembre | 1975 |
@@ -539,7 +537,7 @@ Campo d’applicazione il 21 marzo 2019
 | Giordania | 11 novembre | 1974 | 30 agosto | 1975 |
 | Grecia<sup>*</sup> | 10 agosto | 1981 | 9 settembre | 1981 |
 | Guatemala | 14 luglio | 1975 | 30 agosto | 1975 |
-| Guinea equatoriale | 21 gennaio | 2004 | 20 febbraio | 2004 |
+| Guinea equatoriale | 21 gennaio | 2004 A | 20 febbraio | 2004 |
 | Haiti | 28 agosto | 1975 | 27 settembre | 1975 |
 | Honduras | 2 maggio | 1980 | 1° giugno | 1980 |
 | Iran | 20 gennaio | 1997 A | 19 febbraio | 1997 |
@@ -563,7 +561,7 @@ Campo d’applicazione il 21 marzo 2019
 | Paesi Bassi | 2 dicembre | 1977 | 1° gennaio | 1978 |
 | Aruba | 2 dicembre | 1977 | 1° gennaio | 1978 |
 | Curaçao | 2 dicembre | 1977 | 1° gennaio | 1978 |
-| Parte caraibica, Sant'Eustachio e Saba) | 2 dicembre | 1977 | 1° gennaio | 1978 |
+| Parte caraibica, Sant'Eustachio e<br> Saba) | 2 dicembre | 1977 | 1° gennaio | 1978 |
 | Sint Maartin | 2 dicembre | 1977 | 1° gennaio | 1978 |
 | Pakistan | 9 marzo | 1995 A | 8 aprile | 1995 |
 | Panama | 31 luglio | 1975 | 30 agosto | 1975 |
@@ -576,14 +574,14 @@ Campo d’applicazione il 21 marzo 2019
 | Guernesey | 17 novembre | 1975 | 17 dicembre | 1975 |
 | Isola di Man | 17 novembre | 1975 | 17 dicembre | 1975 |
 | Isole Caimane | 17 novembre | 1975 | 17 dicembre | 1975 |
-| Isole Falkland e dipendenze (Georgia del Sud e Isole <br> Sandwich del Sud) | 17 novembre | 1975 | 17 dicembre | 1975 |
+| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole <br> Sandwich del Sud) | 17 novembre | 1975 | 17 dicembre | 1975 |
 | Isole Turche e Caicos | 17 novembre | 1975 | 17 dicembre | 1975 |
 | Isole Vergini britanniche | 17 novembre | 1975 | 17 dicembre | 1975 |
 | Jersey | 5 marzo | 1976 A | 4 aprile | 1976 |
 | Montserrat | 17 novembre | 1975 | 17 dicembre | 1975 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 17 novembre | 1975 | 17 dicembre | 1975 |
-| Territorio britannico dell’Oceano Indiano | 17 novembre | 1975 | 17 dicembre | 1975 |
-| Pitcairn (Ducie, Oeno, Henderson e Pitcairn) | 17 novembre | 1975 | 17 dicembre | 1975 |
+| Territorio britannico dell’Oceano<br> Indiano | 17 novembre | 1975 | 17 dicembre | 1975 |
+| Pitcairn (Ducie, Oeno, Henderson<br> e Pitcairn) | 17 novembre | 1975 | 17 dicembre | 1975 |
 | Russia | 30 dicembre | 1975 | 29 gennaio | 1976 |
 | Saint Lucia | 23 agosto | 1985 A | 22 settembre | 1985 |
 | Saint Vincent e Grenadine | 24 ottobre | 2001 A | 23 novembre | 2001 |
@@ -605,9 +603,8 @@ Campo d’applicazione il 21 marzo 2019
 | Ucraina | 5 febbraio | 1976 | 6 marzo | 1976 |
 | Ungheria | 5 febbraio | 1976 | 6 marzo | 1976 |
 | Vanuatu | 22 settembre | 1992 A | 22 ottobre | 1992 |
-| [tab] |  |  |  |  |
-| <sup>*</sup>Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazione e obiezioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non vale per le isole Cook, Niue e Tokelau. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non vale per le isole Cook, Niue e Tokelau. |  |  |  |  |
 
-[^1]: RU 1979 1335; FF 1978 II 429 Per le Parti contraenti della presente Conv., che sono nel contempo Membri del Prot. del 1996 del 7 nov. 1996 (RS 0.814.287.1), il Prot. sostituirà la presente Conv.
-[^2]: RU 1979 1334
+[^1]: Per le Parti contraenti della presente Conv., che sono nel contempo Membri del Prot. del 1996 del 7 nov. 1996 (RS 0.814.287.1), il Prot. sostituirà la presente Conv.
+[^2]: Art. 1 de DF del 14 mar. 1979 (RU 1979 1334).
 [^3]: RU 1986 1341

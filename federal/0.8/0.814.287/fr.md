@@ -4,42 +4,38 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Convention du 29 décembre 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets (avec annexes et mémorandum)"
 lang: "fr"
-version: "2019-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20190321/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20190321-fr-xml-2.xml"
+version: "2024-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20240911/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20240911-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.814.287
 
-[^1]ro Texte original
+<sup></sup>RO **1979** 1335; FF **1978** II 441
 
-Convention<br>sur la prévention de la pollution des mers<br>résultant de l’immersion de déchets**[^2]**
+Texte original
 
-Conclue à Londres, Mexico, Moscou et Washington le 29 décembre 1972
+Convention<br>sur la prévention de la pollution des mers<br>résultant de l’immersion de déchets<sup>[^1]</sup>
 
-Approuvée par l’Assemblée fédérale le 14 mars 1979[^3]
+Conclue à Londres, Mexico, Moscou et Washington le 29 décembre 1972<br>Approuvée par l’Assemblée fédérale le 14 mars 1979[^2]<br>Instrument de ratification déposé par la Suisse le 31 juillet 1979<br>Entrée en vigueur pour la Suisse le 30 août 1979
 
-Instrument de ratification déposé par la Suisse le 31 juillet 1979
-
-Entrée en vigueur pour la Suisse le 30 août 1979
-
-(Etat le 21 mars 2019)
+(État le 11 septembre 2024)
 
 Les Parties contractantes à la présente Convention,
 
-reconnaissant que le milieu marin et les organismes vivants qu’il nourrit sont d’une importance capitale pour l’humanité et que l’humanité tout entière a intérêt à veiller à ce que ce milieu soit géré en sorte que ses qualités et ses ressources ne soient pas altérées;
+reconnaissant que le milieu marin et les organismes vivants qu’il nourrit sont d’une importance capitale pour l’humanité et que l’humanité tout entière a intérêt à veiller à ce que ce milieu soit géré en sorte que ses qualités et ses ressources ne soient pas altérées,
 
-reconnaissant que la capacité de la mer d’assimiler les déchets et de les rendre inoffensifs et ses possibilités de régénérer les ressources naturelles ne sont pas illimitées;
+reconnaissant que la capacité de la mer d’assimiler les déchets et de les rendre inoffensifs et ses possibilités de régénérer les ressources naturelles ne sont pas illimitées,
 
-reconnaissant que les Etats ont, en vertu de la Charte des Nations Unies et des principes du droit international, le droit souverain d’exploiter leurs propres ressources selon leur politique de l’environnement et qu’ils ont le devoir de s’assurer que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommage à l’environnement d’autres Etats ou de zones situées en dehors des limites de leur juridiction nationale;
+reconnaissant que les États ont, en vertu de la Charte des Nations Unies et des principes du droit international, le droit souverain d’exploiter leurs propres ressources selon leur politique de l’environnement et qu’ils ont le devoir de s’assurer que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommage à l’environnement d’autres États ou de zones situées en dehors des limites de leur juridiction nationale,
 
-rappelant la Résolution 2749 (XXV) de l’Assemblée générale des Nations Unies sur les principes gouvernant les fonds marins et leur sous‑sol situés en dehors des limites des juridictions nationales;
+rappelant la Résolution 2749 (XXV) de l’Assemblée générale des Nations Unies sur les principes gouvernant les fonds marins et leur sous‑sol situés en dehors des limites des juridictions nationales,
 
-constatant que la pollution marine a des sources multiples, notamment l’immersion, l’évacuation par l’intermédiaire de l’atmosphère, des cours d’eau, des estuaires, des émissaires et des canalisations, et qu’il est important que les Etats utilisent les meilleurs moyens possibles pour prévenir une telle pollution et mettent au point des produits et des procédés qui réduiront la quantité de déchets nuisibles à éliminer;
+constatant que la pollution marine a des sources multiples, notamment l’immersion, l’évacuation par l’intermédiaire de l’atmosphère, des cours d’eau, des estuaires, des émissaires et des canalisations, et qu’il est important que les États utilisent les meilleurs moyens possibles pour prévenir une telle pollution et mettent au point des produits et des procédés qui réduiront la quantité de déchets nuisibles à éliminer,
 
-convaincues qu’une action internationale de contrôle de la pollution des mers résultant d’opérations d’immersion peut et doit être menée sans tarder, mais que cette action ne doit pas empêcher l’étude de mesures de lutte contre les autres sources de pollution marine dès que possible; et
+convaincues qu’une action internationale de contrôle de la pollution des mers résultant d’opérations d’immersion peut et doit être menée sans tarder, mais que cette action ne doit pas empêcher l’étude de mesures de lutte contre les autres sources de pollution marine dès que possible, et
 
-désireuses d’améliorer la protection du milieu marin en encourageant les Etats ayant des intérêts communs dans des régions géographiques déterminées à conclure des accords appropriés pour compléter la présente Convention;
+désireuses d’améliorer la protection du milieu marin en encourageant les États ayant des intérêts communs dans des régions géographiques déterminées à conclure des accords appropriés pour compléter la présente Convention,
 
 sont convenus de ce qui suit:
 
@@ -67,7 +63,7 @@ Aux fins de la présente Convention:
 
 <sup>2.</sup> L’expression «navires et aéronefs» s’entend des véhicules circulant sur l’eau, dans l’eau ou dans les airs, quel qu’en soit le type. Cette expression englobe les véhicules sur coussin d’air et les engins flottants, qu’ils soient autopropulsés ou non.
 
-<sup>3.</sup> Le terme «mer» s’entend de toutes les eaux marines à l’exception des eaux intérieures des Etats.
+<sup>3.</sup> Le terme «mer» s’entend de toutes les eaux marines à l’exception des eaux intérieures des États.
 
 <sup>4.</sup> L’expression «déchets et autres matières» s’entend des matériaux et substances de tout type, de toute forme et de toute nature.
 
@@ -115,7 +111,7 @@ Chaque Partie contractante désigne une ou plusieurs autorités compétentes pou
 La ou les autorités compétentes d’une Partie contractante délivreront les permis généraux ou spécifiques préalables conformément aux dispositions du par. 1 ci-dessus pour les matières destinées à l’immersion:
 
 - a. chargées sur son territoire;
-- b. chargées par un navire ou un aéronef enregistré sur son territoire ou battant son pavillon, lorsque ce chargement a lieu sur le territoire d’un Etat non Partie à la présente Convention.
+- b. chargées par un navire ou un aéronef enregistré sur son territoire ou battant son pavillon, lorsque ce chargement a lieu sur le territoire d’un État non Partie à la présente Convention.
 
 <sup>3.</sup> Dans la délivrance des permis prévus au par. 1, al. a et b ci‑dessus, la ou les autorités compétentes se conforment aux dispositions de l’Annexe III, ainsi qu’aux critères, mesures et conditions supplémentaires qu’elles jugeraient pertinents.
 
@@ -135,7 +131,7 @@ Chaque Partie contractante applique les mesures requises pour la mise en œuvre 
 
 <sup>3.</sup> Les Parties conviennent de coopérer à l’élaboration de procédures en vue de la mise en œuvre effective de la présente Convention, particulièrement en haute mer, y compris de procédures pour signaler des navires et aéronefs observés alors qu’ils se livrent à des opérations d’immersion en contravention des dispositions de la présente Convention.
 
-<sup>4.</sup> La présente Convention ne s’applique pas aux navires et aéronefs jouissant de l’immunité d’Etat qui leur est conférée par le droit international. Néanmoins, chaque Partie, par l’adoption de mesures appropriées, veille à ce que de tels navires et aéronefs dont elle est propriétaire ou utilisatrice agissent de manière conforme aux buts et objectifs de la présente Convention et informe l’Organisation en conséquence.
+<sup>4.</sup> La présente Convention ne s’applique pas aux navires et aéronefs jouissant de l’immunité d’État qui leur est conférée par le droit international. Néanmoins, chaque Partie, par l’adoption de mesures appropriées, veille à ce que de tels navires et aéronefs dont elle est propriétaire ou utilisatrice agissent de manière conforme aux buts et objectifs de la présente Convention et informe l’Organisation en conséquence.
 
 <sup>5.</sup> Aucune des dispositions de la présente Convention ne porte atteinte au droit de chaque Partie d’adopter d’autres mesures, conformément aux principes du droit international, pour prévenir l’immersion en mer.
 
@@ -155,7 +151,7 @@ de préférence à l’égard des pays intéressés, agissant ainsi dans le sens
 
 ###### Art. X
 
-En accord avec les principes du droit international relatifs à la responsabilité des Etats en matière de dommages causés à l’environnement d’autres Etats ou à tout autre secteur de l’environnement par l’immersion de déchets ou autres matières de toute sorte, les Parties contractantes entreprendront l’élaboration de procédures pour la détermination des responsabilités et pour le règlement des différends en ce qui concerne l’immersion.
+En accord avec les principes du droit international relatifs à la responsabilité des États en matière de dommages causés à l’environnement d’autres États ou à tout autre secteur de l’environnement par l’immersion de déchets ou autres matières de toute sorte, les Parties contractantes entreprendront l’élaboration de procédures pour la détermination des responsabilités et pour le règlement des différends en ce qui concerne l’immersion.
 
 ###### Art. XI
 
@@ -176,7 +172,7 @@ Les Parties s’efforceront également de promouvoir, au sein de l’organisatio
 
 ###### Art. XIII
 
-Aucune disposition de la présente Convention ne préjuge la codification et l’élabo-ration du droit de la mer par la Conférence des Nations Unies sur le droit de la mer convoquée en vertu de la résolution 2750C (XXV) de l’Assemblée générale des Nations Unies ni les revendications et positions juridiques présentes ou futures de tout Etat touchant le droit de la mer et la nature et l’étendue de sa juridiction côtière et de la juridiction qu’il exerce sur les navires battant son pavillon. Les Parties contractantes conviennent de se consulter lors d’une réunion qui sera convoquée par l’Organisation postérieurement à la Conférence sur le droit de la mer et en tout cas au plus tard en 1976 en vue de définir la nature et l’étendue des droits et obligations d’un Etat côtier quant à l’application des dispositions de la Convention dans une zone adjacente à ses côtes.
+Aucune disposition de la présente Convention ne préjuge la codification et l’élabo-ration du droit de la mer par la Conférence des Nations Unies sur le droit de la mer convoquée en vertu de la résolution 2750C (XXV) de l’Assemblée générale des Nations Unies ni les revendications et positions juridiques présentes ou futures de tout État touchant le droit de la mer et la nature et l’étendue de sa juridiction côtière et de la juridiction qu’il exerce sur les navires battant son pavillon. Les Parties contractantes conviennent de se consulter lors d’une réunion qui sera convoquée par l’Organisation postérieurement à la Conférence sur le droit de la mer et en tout cas au plus tard en 1976 en vue de définir la nature et l’étendue des droits et obligations d’un État côtier quant à l’application des dispositions de la Convention dans une zone adjacente à ses côtes.
 
 ###### Art. XIV
 
@@ -221,15 +217,15 @@ Lors des réunions consultatives ou spéciales, les Parties contractantes procè
 
 ###### Art. XVI
 
-La présente Convention sera ouverte à la signature de tout Etat à Londres, Mexico, Moscou et Washington du 29 décembre 1972 au 31 décembre 1973.
+La présente Convention sera ouverte à la signature de tout État à Londres, Mexico, Moscou et Washington du 29 décembre 1972 au 31 décembre 1973.
 
 ###### Art. XVII
 
-La présente Convention sera soumise à ratification. Les instruments de ratification seront déposés auprès des Gouvernements des Etats‑Unis d’Amérique, du Mexique, du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord, et de l’Union des Républiques Socialistes Soviétiques.
+La présente Convention sera soumise à ratification. Les instruments de ratification seront déposés auprès des Gouvernements des États‑Unis d’Amérique, du Mexique, du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord, et de l’Union des Républiques Socialistes Soviétiques.
 
 ###### Art. XVIII
 
-La présente Convention, après le 31 décembre 1973, sera ouverte à l’adhésion de tout Etat. Les instruments d’adhésion seront déposés auprès des Gouvernements des Etats‑Unis d’Amérique, du Mexique, du Royaume‑Uni de Grande-Bretagne et d’Irlande du Nord, et de l’Union des Républiques Socialistes Soviétiques.
+La présente Convention, après le 31 décembre 1973, sera ouverte à l’adhésion de tout État. Les instruments d’adhésion seront déposés auprès des Gouvernements des États‑Unis d’Amérique, du Mexique, du Royaume‑Uni de Grande-Bretagne et d’Irlande du Nord, et de l’Union des Républiques Socialistes Soviétiques.
 
 ###### Art. XIX
 
@@ -250,7 +246,7 @@ Toute Partie contractante pourra dénoncer la présente Convention moyennant un 
 
 ###### Art. XXII
 
-L’original de la présente Convention, dont les textes en anglais, espagnol, français et russe font également foi, est déposé auprès des Gouvernements des Etats-Unis d’Amérique, du Mexique, du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord et de l’Union des Républiques Socialistes Soviétiques, qui en transmettent des copies certifiées conformes à tous les Etats.
+L’original de la présente Convention, dont les textes en anglais, espagnol, français et russe font également foi, est déposé auprès des Gouvernements des États-Unis d’Amérique, du Mexique, du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord et de l’Union des Républiques Socialistes Soviétiques, qui en transmettent des copies certifiées conformes à tous les États.
 
 *En foi de quoi,* les Plénipotentiaires soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, apposent leur signature à la présente Convention.
 
@@ -274,14 +270,14 @@ Annexe I
 
 7. Les matières produites pour la guerre biologique et chimique sous quelque forme que ce soit (solide, liquide, semi‑liquide, gazeuse ou vivante).
 
-8. A l’exception du par. 6 ci-dessus, les par. 1 à 7 de la présente Annexe ne s’appliquent pas aux substances qui sont rapidement rendues inoffensives dans la mer par des processus physiques, chimiques ou biologiques pourvu:
+8. À l’exception du par. 6 ci-dessus, les par. 1 à 7 de la présente Annexe ne s’appliquent pas aux substances qui sont rapidement rendues inoffensives dans la mer par des processus physiques, chimiques ou biologiques pourvu:
 
 - i. qu’ils n’altèrent pas le goût des organismes marins comestibles, ou
 - ii. qu’ils ne présentent pas de danger pour la vie de l’homme ni des animaux domestiques.
 
 En cas de doute sur l’innocuité d’une substance, la Partie concernée aura recours à la procédure consultative prévue à l’art. XIV.
 
-9. A l’exception des déchets industriels tels que définis au par. 11 ci-dessous, la présente Annexe ne s’applique pas aux déchets et autres matières, tels les boues d’égout et les matériaux de dragage, qui contiennent les substances définies aux par. 1 à 5 ci‑dessus à l’état de contaminants en traces. Le par. 6 ci-dessus ne s’applique pas aux déchets et autres matières (par exemple les boues d’égout et les déblais de dragage) qui contiennent des niveaux «de minimis» de radioactivité (pouvant faire l’objet d’exemptions) tels que définis par l’AIEA et adoptés par les Parties contractantes. A moins d’être interdite par ailleurs par l’Annexe I, l’immersion de ces déchets est soumise aux dispositions des Annexes II et III selon le cas.
+9. À l’exception des déchets industriels tels que définis au par. 11 ci-dessous, la présente Annexe ne s’applique pas aux déchets et autres matières, tels les boues d’égout et les matériaux de dragage, qui contiennent les substances définies aux par. 1 à 5 ci‑dessus à l’état de contaminants en traces. Le par. 6 ci-dessus ne s’applique pas aux déchets et autres matières (par exemple les boues d’égout et les déblais de dragage) qui contiennent des niveaux «de minimis» de radioactivité (pouvant faire l’objet d’exemptions) tels que définis par l’AIEA et adoptés par les Parties contractantes. À moins d’être interdite par ailleurs par l’Annexe I, l’immersion de ces déchets est soumise aux dispositions des Annexes II et III selon le cas.
 
 - 10. a) L’incinération en mer de déchets industriels tels que définis au par. 11 ci-dessous et de boues d’épuration est interdite.
 - b) L’incinération en mer de tous autres déchets ou matières est subordonnée à la délivrance d’un permis spécifique.
@@ -310,9 +306,11 @@ Le présent paragraphe ne s’applique pas aux déchets radioactifs ni aux autre
 
 12. Dans un délai de 25 ans à compter de la date à laquelle l’amendement au par. 6 entre en vigueur et par la suite, à chaque intervalle de 25 ans, les Parties contractantes devront avoir achevé une étude scientifique concernant tous les déchets radioactifs et autres matières radioactives autres que les déchets ou matières fortement radioactifs, en tenant compte de tous les autres facteurs qu’elles jugeront appropriés, et devront passer en revue l’inscription de ces matières à l’Annexe I conformément aux procédures énoncées à l’art. XV.
 
-# [^4]ro Additif <br>Règles relatives au contrôle de l’incinération en mer<br>de déchets et autres matières
+# Additif
 
-## Première partie
+## Règles relatives au contrôle de l’incinération en mer<br>de déchets et autres matières
+
+### Première partie
 
 ###### Règle 1 Définitions
 
@@ -336,7 +334,7 @@ Aux fins du présent additif:
 
 5) Pour la délivrance des permis prévus aux par. 3 et 4 de la présente règle, les Parties contractantes doivent tenir pleinement compte de toutes les dispositions des présentes règles et des directives techniques relatives au contrôle de l’incinération en mer de déchets et autres matières applicables aux déchets en question.
 
-## Deuxième partie
+### Deuxième partie
 
 ###### Règle 3 Approbation et visites du système d’incinération
 
@@ -344,7 +342,7 @@ Aux fins du présent additif:
 
 - a) Une visite initiale doit être effectuée afin de s’assurer qu’au cours des opérations d’incinération de déchets et autres matières, le taux de combustion et le taux de destruction dépassent 99,9 p. 100.
 - b)
-  Dans le cadre de la visite initiale, l’Etat sous la direction duquel la visite est effectuée doit:
+  Dans le cadre de la visite initiale, l’État sous la direction duquel la visite est effectuée doit:
   - i) approuver l’emplacement, le type et le mode d’emploi des appareils de mesure de la température;
   - ii) approuver les dispositifs d’échantillonnage des gaz y compris l’emplacement des points de prélèvement et les systèmes d’analyse ainsi que les modalités d’enregistrement;
   - iii) s’assurer que des dispositifs approuvés ont été installés pour couper automatiquement l’arrivée des déchets dans l’incinérateur si la température tombe au‑dessous d’un minimum convenu;
@@ -493,9 +491,9 @@ La Conférence est convenue, sur l’avis du Groupe de travail technique, que pe
 
 Lors de l’entrée en vigueur de la Convention, cette méthode de rejet, qui ne sera pas utilisée pendant plus de cinq ans, sera soumise aux dispositions applicables de l’Art. XIV, par. 4.
 
-Champ d’application de la convention le 21 mars 2019
+Champ d’application de la convention le 11 septembre 2024
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration<br>de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration<br>de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 2 avril | 1975 A | 30 août | 1975 |
 | Afrique du Sud | 7 août | 1978 A | 6 septembre | 1978 |
@@ -505,10 +503,10 @@ Champ d’application de la convention le 21 mars 2019
 | Australie | 21 août | 1985 | 20 septembre | 1985 |
 | Azerbaïdjan | 1<sup>er</sup> juillet | 1997 A | 31 juillet | 1997 |
 | Barbade | 4 mai | 1994 A | 3 juin | 1994 |
-| Bénin | 28 avril | 2011 A | 28 mai | 2011 |
 | Bélarus | 29 janvier | 1976 | 28 février | 1976 |
 | Belgique* | 12 juin | 1985 | 12 juillet | 1985 |
-| Bolivie | 10 juillet | 1999 A | 9 août | 1999 |
+| Bénin | 28 avril | 2011 A | 28 mai | 2011 |
+| Bolivie | 10 juillet | 1999 | 9 août | 1999 |
 | Brésil | 26 juillet | 1982 A | 25 août | 1982 |
 | Bulgarie | 25 janvier | 2006 A | 24 février | 2006 |
 | Canada | 13 novembre | 1975 | 13 décembre | 1975 |
@@ -525,20 +523,21 @@ Champ d’application de la convention le 21 mars 2019
 | Croatie | 23 septembre | 1992 S | 8 octobre | 1991 |
 | Cuba | 1<sup>er</sup> décembre | 1975 A | 31 décembre | 1975 |
 | Danemark | 23 octobre | 1974 | 30 août | 1975 |
-| Iles Féroé | 2 novembre | 1976 A | 15 novembre | 1976 |
-| Egypte | 30 juin | 1992 A | 30 juillet | 1992 |
-| Emirats arabes unis | 9 août | 1974 A | 30 août | 1975 |
+| Îles Féroé | 2 novembre | 1976 A | 15 novembre | 1976 |
+| Égypte | 30 juin | 1992 A | 30 juillet | 1992 |
+| Émirats arabes unis | 9 août | 1974 A | 30 août | 1975 |
 | Espagne | 31 juillet | 1974 | 30 août | 1975 |
-| Etats-Unis | 29 avril | 1974 | 30 août | 1975 |
+| États-Unis | 29 avril | 1974 | 30 août | 1975 |
 | Finlande | 3 mai | 1979 | 2 juin | 1979 |
 | France* | 3 février | 1977 | 5 mars | 1977 |
 | Gabon | 5 février | 1982 A | 7 mars | 1982 |
 | Grèce* | 10 août | 1981 | 9 septembre | 1981 |
 | Guatemala | 14 juillet | 1975 | 30 août | 1975 |
-| Guinée équatoriale | 21 janvier | 2004 | 20 février | 2004 |
+| Guinée équatoriale | 21 janvier | 2004 A | 20 février | 2004 |
 | Haïti | 28 août | 1975 | 27 septembre | 1975 |
 | Honduras | 2 mai | 1980 | 1<sup>er</sup> juin | 1980 |
 | Hongrie | 5 février | 1976 | 6 mars | 1976 |
+| Îles Salomon | 6 mars | 1984 S | 7 juillet | 1978 |
 | Iran | 20 janvier | 1997 A | 19 février | 1997 |
 | Irlande | 17 février | 1982 | 19 mars | 1982 |
 | Islande | 24 mai | 1973 | 30 août | 1975 |
@@ -566,7 +565,7 @@ Champ d’application de la convention le 21 mars 2019
 | Pays-Bas | 2 décembre | 1977 | 1<sup>er</sup> janvier | 1978 |
 | Aruba | 2 décembre | 1977 | 1<sup>er</sup> janvier | 1978 |
 | Curaçao | 2 décembre | 1977 | 1<sup>er</sup> janvier | 1978 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | <br> 2 décembre | <br>1977 | <br>1<sup>er</sup> janvier | <br>1978 |
+| Partie caraïbe (Bonaire, Sint <br> Eustatius et Saba) | <br> 2 décembre | <br>1977 | <br>1<sup>er</sup> janvier | <br>1978 |
 | Sint Maarten | 2 décembre | 1977 | 1<sup>er</sup> janvier | 1978 |
 | Pérou | 7 mai | 2003 | 6 juin | 2003 |
 | Philippines | 10 août | 1973 | 30 août | 1975 |
@@ -576,12 +575,12 @@ Champ d’application de la convention le 21 mars 2019
 | Royaume-Uni | 17 novembre | 1975 | 17 décembre | 1975 |
 | Bermudes | 17 novembre | 1975 | 17 décembre | 1975 |
 | Guernesey | 17 novembre | 1975 | 17 décembre | 1975 |
-| Ile de Man | 17 novembre | 1975 | 17 décembre | 1975 |
-| Iles Cayman | 17 novembre | 1975 | 17 décembre | 1975 |
-| Iles Falkland et dépendances<br> (Géorgie du Sud et îles <br> Sandwich du Sud) | 17 novembre | 1975 | 17 décembre | 1975 |
-| Iles Pitcairn (Ducie, Oeno,<br> Henderson et Pitcairn) | 17 novembre | 1975 | 17 décembre | 1975 |
-| Iles Turques et Caïques | 17 novembre | 1975 | 17 décembre | 1975 |
-| Iles Vierges britanniques | 17 novembre | 1975 | 17 décembre | 1975 |
+| Île de Man | 17 novembre | 1975 | 17 décembre | 1975 |
+| Îles Cayman | 17 novembre | 1975 | 17 décembre | 1975 |
+| Îles Falkland et dépendances<br> (Géorgie du Sud et îles <br> Sandwich du Sud) | 17 novembre | 1975 | 17 décembre | 1975 |
+| Îles Pitcairn (Ducie, Oeno,<br> Henderson et Pitcairn) | 17 novembre | 1975 | 17 décembre | 1975 |
+| Îles Turques et Caïques | 17 novembre | 1975 | 17 décembre | 1975 |
+| Îles Vierges britanniques | 17 novembre | 1975 | 17 décembre | 1975 |
 | Jersey | 5 mars | 1976 A | 4 avril | 1976 |
 | Montserrat | 17 novembre | 1975 | 17 décembre | 1975 |
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da<br> Cunha) | 17 novembre | 1975 | 17 décembre | 1975 |
@@ -589,7 +588,6 @@ Champ d’application de la convention le 21 mars 2019
 | Russie | 30 décembre | 1975 | 29 janvier | 1976 |
 | Sainte-Lucie | 23 août | 1985 A | 22 septembre | 1985 |
 | [tab]Saint-Vincent-et-les Grenadines | 24 octobre | 2001 A | 23 novembre | 2001 |
-| Salomon, Iles | 6 mars | 1984 S | 7 juillet | 1978 |
 | Serbie | 25 juin | 1976 A | 25 juillet | 1976 |
 | Seychelles | 29 octobre | 1984 A | 28 novembre | 1984 |
 | Sierra Leone | 12 mars | 2008 A | 11 avril | 2008 |
@@ -603,12 +601,7 @@ Champ d’application de la convention le 21 mars 2019
 | Tunisie | 13 avril | 1976 | 13 mai | 1976 |
 | Ukraine | 5 février | 1976 | 6 mars | 1976 |
 | Vanuatu | 22 septembre | 1992 A | 22 octobre | 1992 |
-| * | Réserves et déclarations. |  |  |  |
-| ** | Objections. |  |  |  |
-|  | Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | La convention ne s’applique pas à Nioué, les Iles-Cook et Tokélaou. |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention ne s’applique pas à Nioué, les Îles-Cook et Tokélaou. |  |  |  |  |
 
-[^1]: RO 1979 1335; FF 1978 II 441
-[^2]: Le Prot. de 1996 du 7 nov. 1996 à la Conv. de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et d'autres matières remplace la présente Conv. entre les Parties contractantes au présent Prot. qui sont également Parties à la dite Conv., (RS 0.814.287.1 art. 23).
-[^3]: Art. 1er de l’AF du 14 mars 1979 (RO 1979 1334)
-[^4]: RO 1986 1341
+[^1]: Le Prot. de 1996 du 7 nov. 1996 à la Conv. de 1972 sur la prévention de la pollution des mers résultant de l’immersion de déchets et d’autres matières remplace la présente Conv. entre les Parties contractantes au présent Prot. qui sont également Parties à la dite Conv., (RS 0.814.287.1 art. 23).
+[^2]: Art. 1er de l’AF du 14 mars 1979 (RO 1979 1334)
