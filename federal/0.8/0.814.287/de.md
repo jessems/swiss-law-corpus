@@ -4,26 +4,28 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Übereinkommen vom 29. Dezember 1972 über die Verhütung der Meeresverschmutzung durch das Versenken von Abfällen und anderen Stoffen (mit Anlagen und Memorandum)"
 lang: "de"
-version: "2019-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20190321/de/xml/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20190321-de-xml-2.xml"
+version: "2024-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20240911/de/xml/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20240911-de-xml-6.xml"
 format: "akn"
 ---
 
 0.814.287
 
-[^1]as Übersetzung
+AS **1979** 1335; BBl **1978** II 445
 
-Übereinkommen <br>über die Verhütung der Meeresverschmutzung <br>durch das Versenken von Abfällen und anderen Stoffen**<sup>[^2]</sup>**
+Übersetzung
+
+Übereinkommen <br>über die Verhütung der Meeresverschmutzung <br>durch das Versenken von Abfällen und anderen Stoffen<sup>[^1]</sup>
 
 Abgeschlossen in London, Mexiko, Moskau und Washington am 29. Dezember 1972
 
-Von der Bundesversammlung genehmigt am 14. März 1979[^3]
+Von der Bundesversammlung genehmigt am 14. März 1979[^2]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Juli 1979
 
 In Kraft getreten für die Schweiz am 30. August 1979
 
-(Stand am 21. März 2019)
+(Stand am 11. September 2024)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -481,14 +483,14 @@ Die Konferenz kam auf Anraten der Technischen Arbeitsgruppe überein, dass fünf
 
 Sobald das Übereinkommen in Kraft tritt, unterliegt diese Beseitigungsmethode, die nicht länger als fünf Jahre angewendet werden darf, den entsprechenden Bestimmungen des Artikels XIV Absatz 4.
 
-Geltungsbereich am 21. März 2019
+Geltungsbereich am 11. September 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 2. April | 1975 B | 30. August | 1975 |
 | Ägypten | 30. Juni | 1992 B | 30. Juli | 1992 |
 | Antigua und Barbuda | 6. Januar | 1989 B | 5. Februar | 1989 |
-| Äquatorialguinea | 21. Januar | 2004 | 20. Februar | 2004 |
+| Äquatorialguinea | 21. Januar | 2004 B | 20. Februar | 2004 |
 | Argentinien* ** | 12. September | 1979 | 12. Oktober | 1979 |
 | Aserbaidschan | 1. Juli | 1997 B | 31. Juli | 1997 |
 | Australien | 21. August | 1985 | 20. September | 1985 |
@@ -496,7 +498,7 @@ Geltungsbereich am 21. März 2019
 | Belarus | 29. Januar | 1976 | 28. Februar | 1976 |
 | Belgien* | 12. Juni | 1985 | 12. Juli | 1985 |
 | Benin | 28. April | 2011 B | 28. Mai | 2011 |
-| Bolivien | 10. Juli | 1999 B | 9. August | 1999 |
+| Bolivien | 10. Juli | 1999 | 9. August | 1999 |
 | Brasilien | 26. Juli | 1982 B | 25. August | 1982 |
 | Bulgarien | 25. Januar | 2006 B | 24. Februar | 2006 |
 | Chile | 4. August | 1977 B | 3. September | 1977 |
@@ -593,9 +595,8 @@ Geltungsbereich am 21. März 2019
 | Zypern | 7. Juni | 1990 B | 7. Juli | 1990 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
 | ** Einwendungen. |  |  |  |  |
-| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Gilt nicht für die Cook-Inseln, Niue und Tokelau. |  |  |  |  |
+| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/ > Qui nous sommes > Conventions > État des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Gilt nicht für die Cook-Inseln, Niue und Tokelau. |  |  |  |  |
 
-[^1]: AS 1979 1335; BBl 1978 II 445
-[^2]: Für die Vertragsparteien des Prot. vom 7. Nov. 1996, die auch Vertragsparteien des Übereink. sind, ersetzt das Prot. das Übereink. (siehe SR 0.814.287.1 Art. 23).
-[^3]: AS 1979 1334
+[^1]: Für die Vertragsparteien des Prot. vom 7. Nov. 1996, die auch Vertragsparteien des Übereink. sind, ersetzt das Prot. das Übereink. (siehe SR 0.814.287.1 Art. 23).
+[^2]: AS 1979 1334
