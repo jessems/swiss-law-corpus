@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2024-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240625/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240625-de-xml-2.xml"
+version: "2024-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240913/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240913-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 25. Juni 2024)
+vom 8. Juni 2012 (Stand am 13. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -893,7 +893,7 @@ Anhang 10
 [^17]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
 [^18]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019 (AS 2019 3429). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
 [^19]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
-[^20]: Eingefügt durch Ziff. I der V vom 10. März 2023, in Kraft vom 10. März 2023 um 18.00 Uhr bis zum 11. Sept. 2023, verlängert bis zum 11. März 2024 und verlängert bis zum 12. Sept. 2024 (AS 2023 118, 476; 2024 88).
+[^20]: Eingefügt durch Ziff. I der V vom 10. März 2023, in Kraft vom 10. März 2023 um 18.00 Uhr bis zum 11. Sept. 2023, verlängert bis zum 11. März 2024 und verlängert bis zum 12. Sept. 2024 (AS 2023 118, 476; 2024 88), ab 13. Sept. 2024 unbefristet in Kraft (AS 2024 483).
 [^21]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
 [^22]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^23]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
