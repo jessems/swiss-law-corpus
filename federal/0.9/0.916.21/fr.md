@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2020-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20201106/fr/xml/fedlex-data-admin-ch-eli-cc-2004-466-20201106-fr-xml-2.xml"
+version: "2024-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20240913/fr/xml/fedlex-data-admin-ch-eli-cc-2004-466-20240913-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention de Rotterdam<br>sur la procédure de consentement préalable en conna
 
 Conclue à Rotterdam le 10 septembre 1998<br>Approuvée par l’Assemblée fédérale le 26 septembre 2001[^1]<br>Instrument de ratification déposé par la Suisse le 10 janvier 2002<br>Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 6 novembre 2020)
+(État le 13 septembre 2024)
 
 Les Parties à la Convention,
 
@@ -268,7 +268,7 @@ Les renseignements suivants ne sont pas considérés comme confidentiels aux fin
 
 <sup>5</sup> Toute Partie qui a besoin de renseignements sur les mouvements de transit sur son territoire de produits chimiques inscrits à l’annexe III peut le signaler au Secrétariat, qui en informe toutes les Parties.
 
-**Art. 15** Application de la Convention
+###### Art. 15 Application de la Convention
 
 <sup>1</sup>
 
@@ -792,7 +792,7 @@ Annexe VII
 22. Le Comité, pour examiner les questions générales relatives au respect conformément au par. 25 ci-dessous, peut:
 
 - a) Demander des informations à toutes les Parties;
-- b) Selon les orientations fournies par la Conférence des Parties, demander des informations pertinentes à toute source fiable et à des experts extérieurs; et
+- b) Selon les orientations fournies par la Conférence des Parties, demander des informations pertinentes à toute source fiable et à des experts extérieurs, et
 - c) Consulter le Secrétariat et s’appuyer sur son expérience et ses connaissances.
 
 23. Sous réserve de l’art. 14 de la Convention, le Comité, toute Partie ou tout tiers prenant part aux délibérations du Comité protège les informations confidentielles reçues comme telles.
@@ -832,9 +832,9 @@ Annexe VII
 
 30. Les présents mécanismes et procédures sont sans préjudice de l’art. 20 de la Convention.
 
-Champ d’application le 22 octobre 2020
+Champ d’application le 13 septembre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 6 mars | 2013 A | 4 juin | 2013 |
 | Afrique du Sud | 4 septembre | 2002 A | 24 février | 2004 |
@@ -849,6 +849,7 @@ Champ d’application le 22 octobre 2020
 | Autriche* | 27 août | 2002 | 24 février | 2004 |
 | Bahreïn | 16 avril | 2012 A | 15 juillet | 2012 |
 | Barbade | 8 octobre | 2020 | 6 janvier | 2021 |
+| Bélarus | 11 mars | 2024 A | 9 juin | 2024 |
 | Belgique | 23 octobre | 2002 | 24 février | 2004 |
 | Belize | 20 avril | 2005 A | 19 juillet | 2005 |
 | Bénin | 5 janvier | 2004 | 4 avril | 2004 |
@@ -865,8 +866,8 @@ Champ d’application le 22 octobre 2020
 | Cap-Vert | 1<sup>er</sup> mars | 2006 A | 30 mai | 2006 |
 | Chili | 20 janvier | 2005 | 20 avril | 2005 |
 | Chine | 22 mars | 2005 | 20 juin | 2005 |
-| [tab] Hong Kong | 26 août | 2008 | 26 août | 2008 |
-| [tab] Macao | 22 mars | 2005 | 20 juin | 2005 |
+| Hong Kong | 26 août | 2008 | 26 août | 2008 |
+| Macao | 22 mars | 2005 | 20 juin | 2005 |
 | Chypre | 17 décembre | 2004 | 17 mars | 2005 |
 | Colombie | 3 décembre | 2008 | 3 mars | 2009 |
 | Congo (Brazzaville) | 13 juillet | 2006 | 11 octobre | 2006 |
@@ -895,6 +896,7 @@ Champ d’application le 22 octobre 2020
 | Géorgie | 27 février | 2007 A | 28 mai | 2007 |
 | Ghana | 30 mai | 2003 | 24 février | 2004 |
 | Grèce | 23 décembre | 2003 | 22 mars | 2004 |
+| Grenade | 15 octobre | 2021 A | 13 janvier | 2022 |
 | Guatemala | 19 avril | 2010 A | 18 juillet | 2010 |
 | Guinée | 7 septembre | 2000 A | 24 février | 2004 |
 | Guinée-Bissau | 12 juin | 2008 | 10 septembre | 2008 |
@@ -902,7 +904,6 @@ Champ d’application le 22 octobre 2020
 | Guyana | 25 juin | 2007 A | 23 septembre | 2007 |
 | Honduras | 26 septembre | 2011 A | 25 décembre | 2011 |
 | Hongrie | 31 octobre | 2000 | 24 février | 2004 |
-| Îles Cook | 29 juin | 2004 A | 27 septembre | 2004 |
 | Îles Marshall | 27 janvier | 2003 A | 24 février | 2004 |
 | Inde | 24 mai | 2005 A | 22 août | 2005 |
 | Indonésie | 24 septembre | 2013 | 23 décembre | 2013 |
@@ -949,6 +950,7 @@ Champ d’application le 22 octobre 2020
 | Nigéria | 28 juin | 2001 A | 24 février | 2004 |
 | Norvège* | 25 octobre | 2001 | 24 février | 2004 |
 | Nouvelle-Zélande <sup>b</sup> | 23 septembre | 2003 | 24 février | 2004 |
+| Îles Cook | 29 juin | 2004 A | 27 septembre | 2004 |
 | Oman | 31 janvier | 2000 A | 24 février | 2004 |
 | Ouganda | 18 août | 2008 A | 16 novembre | 2008 |
 | Pakistan | 14 juillet | 2005 | 12 octobre | 2005 |
@@ -1002,6 +1004,6 @@ Champ d’application le 22 octobre 2020
 | Yémen | 4 février | 2006 A | 5 mai | 2006 |
 | Zambie | 28 janvier | 2011 A | 28 avril | 2011 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 A | 30 mai | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Exclusion territoriale à l’égard des îles Féroé et du Groenland.<sup>b</sup>Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.<sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Exclusion territoriale à l’égard des îles Féroé et du Groenland.<sup>b</sup> Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2004 3463
