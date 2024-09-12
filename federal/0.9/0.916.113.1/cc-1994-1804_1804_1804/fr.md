@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240101-fr-xml-3.xml"
+version: "2024-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240913/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240913-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 27 janvier 1994
 
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(État le 1<sup>er</sup> janvier 2024)
+(État le 13 septembre 2024)
 
 # Chapitre I Objectifs
 
@@ -537,11 +537,12 @@ Appendice
 | Total | 2000 |
 | * Ne participe pas à la Conférence des Nations Unies sur le sucre, 1992, mais est inclus en sa qualité de Membre de l’Organisation internationale du sucre créée en vertu de l’Accord international de 1987 sur le sucre |  |
 
-Champ d’application le 5 octobre 2016
+Champ d’application le 13 septembre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 22 décembre | 1992 | 10 décembre | 1996 |
+| Arabie Saoudite | 17 octobre | 2022 A | 17 octobre | 2022 |
 | Argentine | 9 juillet | 2009 | 9 juillet | 2009 |
 | Australie | 24 décembre | 1992 | 10 décembre | 1996 |
 | Barbade | 27 mars | 2007 A | 27 mars | 2007 |
@@ -557,6 +558,7 @@ Champ d’application le 5 octobre 2016
 | Côte d’Ivoire | 23 mars | 1993 A | 10 décembre | 1996 |
 | Cuba | 14 octobre | 1994 | 10 décembre | 1996 |
 | Égypte | 20 octobre | 1998 A | 20 octobre | 1998 |
+| El Salvador | 12 décembre | 2023 A | 12 décembre | 2023 |
 | Émirats arabes unis | 11 mai | 2007 A | 11 mai | 2007 |
 | Équateur | 29 décembre | 1993 A | 10 décembre | 1996 |
 | Eswatini | 23 décembre | 1992 | 10 décembre | 1996 |
@@ -568,7 +570,6 @@ Champ d’application le 5 octobre 2016
 | Honduras | 27 octobre | 1998 A | 27 octobre | 1998 |
 | Hongrie | 19 mars | 1993 | 10 décembre | 1996 |
 | Inde | 20 janvier | 1993 | 10 décembre | 1996 |
-| Indonésie | 12 mai | 2011 A | 12 mai | 2011 |
 | Iran | 29 avril | 2002 A | 29 avril | 2002 |
 | Jamaïque | 23 mars | 1993 | 10 décembre | 1996 |
 | Kenya | 6 novembre | 1995 A | 10 décembre | 1996 |
@@ -578,18 +579,18 @@ Champ d’application le 5 octobre 2016
 | Maroc | 8 avril | 2009 A | 8 avril | 2009 |
 | Maurice | 18 décembre | 1992 | 10 décembre | 1996 |
 | Mexique | 16 juin | 1997 A | 16 juin | 1997 |
-| Moldova | 9 juin | 1998 A | 9 juin | 1998 |
 | Mozambique | 18 janvier | 2005 A | 18 janvier | 2005 |
 | Nigéria | 19 octobre | 1999 A | 19 octobre | 1999 |
 | Nicaragua | 29 janvier | 2010 A | 29 janvier | 2010 |
 | Ouganda | 9 mars | 2007 A | 9 mars | 2007 |
 | Pakistan | 22 janvier | 2002 A | 22 janvier | 2002 |
-| Paraguay | 19 septembre | 2005 A | 19 septembre | 2005 |
 | Philippines | 14 novembre | 1996 A | 10 décembre | 1996 |
-| Roumanie | 10 décembre | 1999 A | 10 décembre | 1999 |
-| Russie | 7 janvier | 2003 A | 7 janvier | 2003 |
 | République dominicaine | 19 mars | 1998 | 19 mars | 1998 |
+| Roumanie | 10 décembre | 1999 A | 10 décembre | 1999 |
+| Royaume-Uni | 1<sup>er</sup> janvier | 2021 A | 1<sup>er</sup> janvier | 2021 |
+| Russie | 7 janvier | 2003 A | 7 janvier | 2003 |
 | Serbie | 14 mai | 2002 A | 14 mai | 2002 |
+| Soudan | 26 juin | 2024 A | 26 juin | 2024 |
 | Sri Lanka | 6 août | 2013 A | 6 août | 2013 |
 | Suisse | 27 janvier | 1994 | 10 décembre | 1996 |
 | Tanzanie | 31 octobre | 2002 A | 31 octobre | 2002 |
@@ -605,11 +606,7 @@ Champ d’application le 5 octobre 2016
 
 Les États suivants appliquent l’accord selon l’art. 39 à titre provisoire:
 
-El Salvador
-
 Panama
-
-Soudan
 
 [^1]: RO 1994 1803
 [^2]: RO 1991 454

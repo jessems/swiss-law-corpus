@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240101-de-xml-3.xml"
+version: "2024-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240913/de/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240913-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,13 +25,13 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 1. Januar 2024)
+(Stand am 13. September 2024)
 
 # Kapitel I Ziele des Übereinkommens
 
 ###### Art. 1 Ziele des Übereinkommens
 
-Das Internationale Zucker-Übereinkommen von 1992, nachstehend als «dieses Übereinkommen» bezeichnet, zielt gemäss der von der Handels- und Entwicklungskonferenz der Vereinten Nationen (UNCTAD) verabschiedeten Entschliessung 93 (IV) darauf ab,
+Das Internationale Zucker-Übereinkommen von 1992, nachstehend als «dieses Übereinkommen» bezeichnet, zielt gemäss der von der Handels- und Entwicklungskonferenz der Vereinten Nationen (UNCTAD) verabschiedeten Entschliessung 93 (IV) darauf ab:
 
 - a) die internationale Zusammenarbeit im Bereich der Zuckerwirtschaft und der damit zusammenhängenden Fragen zu intensivieren;
 - b) als Forum für zwischenstaatliche Konsultationen über Zucker und über Möglichkeiten zur Förderung der Weltzuckerwirtschaft zu dienen;
@@ -42,7 +42,7 @@ Das Internationale Zucker-Übereinkommen von 1992, nachstehend als «dieses Übe
 
 ###### Art. 2 Begriffsbestimmungen
 
-Im Sinne dieses Übereinkommens bedeutet
+Im Sinne dieses Übereinkommens bedeutet:
 
 - 1. «Organisation» die Internationale Zucker-Organisation gemäss Artikel 3;
 - 2. «Rat» den Internationalen Zuckerrat gemäss Artikel 3 Absatz 3;
@@ -83,12 +83,16 @@ Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf «Regie
 
 <sup>4.</sup> Wird der Sitz der Organisation in ein Land verlegt, das Mitglied der Organisation ist, so schliesst dieses Mitglied so bald wie möglich mit der Organisation ein vom Rat zu genehmigendes Abkommen über Rechtsstellung, Vorrechte und Immunitäten der Organisation, ihres Exekutivdirektors, ihres Personals und ihrer Experten sowie der Delegationen der Mitglieder, die sich in Wahrnehmung ihrer Aufgaben in diesem Land aufhalten, ab.
 
-<sup>5.</sup> Solange im Rahmen des in Absatz 4 genannten Abkommens keine anderen Steuerabkommen in Kraft gesetzt werden, gewährt das neue Gastland bis zum Abschluss dieses Abkommens Steuerbefreiung
+<sup>5.</sup>
+
+Solange im Rahmen des in Absatz 4 genannten Abkommens keine anderen Steuerabkommen in Kraft gesetzt werden, gewährt das neue Gastland bis zum Abschluss dieses Abkommens Steuerbefreiung:
 
 - a) für die von der Organisation an ihre Beamten gezahlten Bezüge, sofern diese Beamten nicht Staatsangehörige des Gastlandes sind, sowie
 - b) für die Guthaben, Einkünfte und sonstigen Vermögenswerte der Organisation.
 
-<sup>6.</sup> Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes die schriftliche Zusicherung zu erwirken,
+<sup>6.</sup>
+
+Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes die schriftliche Zusicherung zu erwirken:
 
 - a) dass es so bald wie möglich mit der Organisation ein Abkommen gemäss Absatz 4 abschliesst und
 - b) dass es bis zum Abschluss eines solchen Abkommens die in Absatz 5 genannten Befreiungen gewährt.
@@ -125,7 +129,9 @@ Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf «Regie
 
 <sup>1.</sup> Der Rat hält grundsätzlich in jedem Halbjahr eine ordentliche Tagung ab.
 
-<sup>2.</sup> Der Rat tritt zu ausserordentlichen Tagungen zusammen, wenn er dies beschliesst oder wenn es
+<sup>2.</sup>
+
+Der Rat tritt zu ausserordentlichen Tagungen zusammen, wenn er dies beschliesst oder wenn es:
 
 - a) von fünf Mitgliedern,
 - b) von zwei oder mehr Mitgliedern mit insgesamt mindestens 250 Stimmen gemäss Artikel 11 sowie Artikel 25
@@ -510,7 +516,7 @@ Anhang
 | * Nimmt zwar an der Zuckerkonferenz der Vereinten Nationen von 1992 nicht teil, wird aber als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internationalen Zucker-Organisation gleichwohl aufgeführt. |
 |---|
 
-Geltungsbereich am 5. Oktober 2016
+Geltungsbereich am 13. September 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -526,6 +532,7 @@ Geltungsbereich am 5. Oktober 2016
 | Côte d’Ivoire | 23. März | 1993 B | 10. Dezember | 1996 |
 | Dominikanische Republik | 19. März | 1998 | 19. März | 1998 |
 | Ecuador | 29. Dezember | 1993 B | 10. Dezember | 1996 |
+| El Salvador | 12. Dezember | 2023 B | 12. Dezember | 2023 |
 | Eswatini | 23. Dezember | 1992 | 10. Dezember | 1996 |
 | Europäische Union | 20. November | 1992 | 10. Dezember | 1996 |
 | Fidschi | 21. Dezember | 1992 | 10. Dezember | 1996 |
@@ -534,7 +541,6 @@ Geltungsbereich am 5. Oktober 2016
 | Guyana | 24. Dezember | 1992 | 10. Dezember | 1996 |
 | Honduras | 27. Oktober | 1998 B | 27. Oktober | 1998 |
 | Indien | 20. Januar | 1993 | 10. Dezember | 1996 |
-| Indonesien | 12. Mai | 2011 B | 12. Mai | 2011 |
 | Iran | 29. April | 2002 B | 29. April | 2002 |
 | Jamaika | 23. März | 1993 | 10. Dezember | 1996 |
 | Kamerun | 20. Februar | 2006 B | 20. Februar | 2006 |
@@ -550,21 +556,21 @@ Geltungsbereich am 5. Oktober 2016
 | Marokko | 8. April | 2009 B | 8. April | 2009 |
 | Mauritius | 18. Dezember | 1992 | 10. Dezember | 1996 |
 | Mexiko | 16. Juni | 1997 B | 16. Juni | 1997 |
-| Moldau | 9. Juni | 1998 B | 9. Juni | 1998 |
 | Mosambik | 18. Januar | 2005 B | 18. Januar | 2005 |
 | Nicaragua | 29. Januar | 2010 B | 29. Januar | 2010 |
 | Nigeria | 19. Oktober | 1999 B | 19. Oktober | 1999 |
 | Pakistan | 22. Januar | 2002 B | 22. Januar | 2002 |
-| Paraguay | 19. September | 2005 B | 19. September | 2005 |
 | Philippinen | 14. November | 1996 B | 10. Dezember | 1996 |
 | Rumänien | 10. Dezember | 1999 B | 10. Dezember | 1999 |
 | Russland | 7. Januar | 2003 B | 7. Januar | 2003 |
 | Sambia | 21. Juni | 2000 | 21. Juni | 2000 |
+| Saudi-Arabien | 17. Oktober | 2022 B | 17. Oktober | 2022 |
 | Schweiz | 27. Januar | 1994 | 10. Dezember | 1996 |
 | Serbien | 14. Mai | 2002 B | 14. Mai | 2002 |
 | Simbabwe | 14. Dezember | 1994 B | 10. Dezember | 1996 |
 | Sri Lanka | 6. August | 2013 B | 6. August | 2013 |
 | Südafrika | 22. Dezember | 1992 | 10. Dezember | 1996 |
+| Sudan | 26. Juni | 2024 B | 26. Juni | 2024 |
 | Tansania | 31. Oktober | 2002 B | 31. Oktober | 2002 |
 | Thailand | 8. April | 1993 | 10. Dezember | 1996 |
 | Tschad | 11. Dezember | 2007 B | 11. Dezember | 2007 |
@@ -574,15 +580,12 @@ Geltungsbereich am 5. Oktober 2016
 | Ukraine | 28. Oktober | 1994 B | 10. Dezember | 1996 |
 | Ungarn | 19. März | 1993 | 10. Dezember | 1996 |
 | Vereinigte Arabische Emirate | 11. Mai | 2007 B | 11. Mai | 2007 |
+| Vereinigtes Königreich | 1. Januar | 2021 B | 1. Januar | 2021 |
 | Vietnam | 16. November | 2000 B | 16. November | 2000 |
 
-Folgende Staaten wenden das Übereinkommen gemäss Artikel 39 vorläufig an:
-
-El Salvador
+Folgender Staat wendet das Übereinkommen gemäss Artikel 39 vorläufig an:
 
 Panama
-
-Sudan
 
 [^1]: AS 1994 1803
 [^2]: AS 1991 454
