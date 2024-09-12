@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2020-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20201106/it/xml/fedlex-data-admin-ch-eli-cc-2004-466-20201106-it-xml-2.xml"
+version: "2024-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20240913/it/xml/fedlex-data-admin-ch-eli-cc-2004-466-20240913-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ RU **2004** 3465; FF **2000** 5307
 
 Traduzione
 
-Convenzione di Rotterdam<br>concernente la procedura di assenso preliminare<br>con conoscenza di causa per taluni prodotti chimici<br>e pesticidi**[^1]** pericolosi nel commercio internazionale
+Convenzione di Rotterdam<br>concernente la procedura di assenso preliminare<br>con conoscenza di causa per taluni prodotti chimici<br>e pesticidi[^1] pericolosi nel commercio internazionale
 
-Conclusa a Rotterdam il 10 settembre 1998
+Conclusa a Rotterdam il 10 settembre 1998<br>Approvata dall’Assemblea nazionale svizzera il 26 settembre 2001[^2]<br>Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002<br>Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-Approvata dall’Assemblea nazionale svizzera il 26 settembre 2001[^2]
-
-Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
-
-Entrata in vigore per la Svizzera il 24 febbraio 2004
-
-(Stato 6 novembre 2020)
+(Stato 13 settembre 2024)
 
 Le Parti alla presente Convenzione,
 
@@ -839,9 +833,9 @@ Allegato VII
 
 30. I presenti meccanismi e procedure non portano pregiudizio all’articolo 20 della Convenzione.
 
-Campo d’applicazione il 22 ottobre 2020
+Campo d’applicazione il 13 settembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 6 marzo | 2013 A | 4 giugno | 2013 |
 | Albania | 9 agosto | 2010 A | 7 novembre | 2010 |
@@ -857,6 +851,7 @@ Campo d’applicazione il 22 ottobre 2020
 | Belgio | 23 ottobre | 2002 | 24 febbraio | 2004 |
 | Belize | 20 aprile | 2005 A | 19 luglio | 2005 |
 | Benin | 5 gennaio | 2004 | 4 aprile | 2004 |
+| Bielorussia | 11 marzo | 2024 A | 9 giugno | 2024 |
 | Bolivia | 18 dicembre | 2003 A | 17 marzo | 2004 |
 | Bosnia e Erzegovina | 19 marzo | 2007 A | 17 giugno | 2007 |
 | Botswana* | 5 febbraio | 2008 A | 5 maggio | 2008 |
@@ -907,6 +902,7 @@ Campo d’applicazione il 22 ottobre 2020
 | Gibuti | 10 novembre | 2004 A | 8 febbraio | 2005 |
 | Giordania | 22 luglio | 2002 A | 24 febbraio | 2004 |
 | Grecia | 23 dicembre | 2003 | 22 marzo | 2004 |
+| Grenada | 15 ottobre | 2021 A | 13 gennaio | 2022 |
 | Guatemala | 19 aprile | 2010 A | 18 luglio | 2010 |
 | Guinea | 7 settembre | 2000 A | 24 febbraio | 2004 |
 | Guinea equatoriale | 7 febbraio | 2003 A | 24 febbraio | 2004 |
@@ -918,7 +914,6 @@ Campo d’applicazione il 22 ottobre 2020
 | Iran | 26 agosto | 2004 | 24 novembre | 2004 |
 | Iraq | 18 aprile | 2017 A | 17 luglio | 2017 |
 | Irlanda | 10 giugno | 2005 A | 8 settembre | 2005 |
-| Isole Cook | 29 giugno | 2004 A | 27 settembre | 2004 |
 | Isole Marshall | 27 gennaio | 2003 A | 24 febbraio | 2004 |
 | Israele* | 3 ottobre | 2011 | 1° gennaio | 2012 |
 | Italia | 27 agosto | 2002 | 24 febbraio | 2004 |
@@ -957,6 +952,7 @@ Campo d’applicazione il 22 ottobre 2020
 | Nigeria | 28 giugno | 2001 A | 24 febbraio | 2004 |
 | Norvegia* | 25 ottobre | 2001 | 24 febbraio | 2004 |
 | Nuova Zelanda <sup>b</sup> | 23 settembre | 2003 | 24 febbraio | 2004 |
+| Isole Cook | 29 giugno | 2004 A | 27 settembre | 2004 |
 | Oman | 31 gennaio | 2000 A | 24 febbraio | 2004 |
 | Paesi Bassi* <sup>c</sup> | 20 aprile | 2000 | 24 febbraio | 2004 |
 | Pakistan | 14 luglio | 2005 | 12 ottobre | 2005 |
@@ -1009,10 +1005,7 @@ Campo d’applicazione il 22 ottobre 2020
 | Yemen | 4 febbraio | 2006 A | 5 maggio | 2006 |
 | Zambia | 28 gennaio | 2011 A | 28 aprile | 2011 |
 | Zimbabwe | 1° marzo | 2012 A | 30 maggio | 2012 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia. |  |  |  |  |
-| <sup>b</sup> La Conv. non vale per il Tokelau. |  |  |  |  |
-| <sup>c</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia.<sup>b</sup> La Conv. non vale per il Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Adeguamento al testo italiano della Conv. nella versione approvata dalla Comunità europea (Dec. 2003/106/CE, del Consiglio, del 19 dic. 2002; GU L 63 del 6 mar. 2003, p. 27). L’adeguamento ha effetto in tutto il testo della Conv. Vedi RU 2006 3445.
 [^2]: RU 2004 3463

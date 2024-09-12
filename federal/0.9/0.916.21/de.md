@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2020-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20201106/de/xml/fedlex-data-admin-ch-eli-cc-2004-466-20201106-de-xml-2.xml"
+version: "2024-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20240913/de/xml/fedlex-data-admin-ch-eli-cc-2004-466-20240913-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2004**3465; BBl **2000** 6069
 
 Übersetzung
 
-Rotterdamer Übereinkommen<br>über das Verfahren der vorherigen Zustimmung <br>nach Inkenntnissetzung für bestimmte gefährliche Chemikalien <br>sowie Pestizide**[^1]** im internationalen Handel
+Rotterdamer Übereinkommen<br>über das Verfahren der vorherigen Zustimmung <br>nach Inkenntnissetzung für bestimmte gefährliche Chemikalien <br>sowie Pestizide[^1] im internationalen Handel
 
 Abgeschlossen in Rotterdam am 10. September 1998
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 6. November 2020)
+(Stand am 13. September 2024)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -59,7 +59,7 @@ Ziel dieses Übereinkommens ist es, die gemeinsame Verantwortung und gemeinschaf
 
 ###### Art. 2 Begriffsbestimmungen
 
-Im Sinne dieses Übereinkommens
+Im Sinne dieses Übereinkommens:
 
 - a. bedeutet «Chemikalien» hergestellte oder aus der Natur gewonnene, allein oder in einem Gemisch oder in einer Zubereitung vorliegende Stoffe mit Ausnahme von lebenden Organismen. Dazu gehören folgende Kategorien: Pestizide (einschliesslich sehr gefährlicher Pestizid-Formulierungen) und Industriechemikalien;
 - b. bedeutet «verbotene Chemikalien» Chemikalien, deren Verwendung – gleichgültig für welchen Zweck – innerhalb einer oder mehrerer Kategorien aus Gesundheits- oder Umweltschutzgründen durch unmittelbar geltende Rechtsvorschriften verboten ist. Darin eingeschlossen sind Chemikalien, für deren erstmalige Verwendung die Zulassung verweigert worden ist oder die von der Industrie entweder im Inland vom Markt genommen oder von einer weiteren Berücksichtigung im innerstaatlichen Zulassungsverfahren ausgenommen worden sind, wobei klar erkenntlich sein muss, dass diese Massnahmen aus Gesundheits- oder Umweltschutzgründen ergriffen worden sind;
@@ -73,7 +73,9 @@ Im Sinne dieses Übereinkommens
 
 ###### Art. 3 Geltungsbereich des übereinkommens
 
-<sup>1</sup> Dieses Übereinkommen findet Anwendung auf
+<sup>1</sup>
+
+Dieses Übereinkommen findet Anwendung auf:
 
 - a. verbotene oder strengen Beschränkungen unterliegende Chemikalien und
 - b. sehr gefährliche Pestizid-Formulierungen.
@@ -194,7 +196,9 @@ Eine Vertragspartei, die auf Grund der Absätze 2 und 4 oder des Artikels 11 Abs
 
 ###### Art. 11 Verpflichtungen im Hinblick auf Ausfuhren von in Anlage III aufgenommenen Chemikalien
 
-<sup>1</sup> Jede ausführende Vertragspartei
+<sup>1</sup>
+
+Jede ausführende Vertragspartei:
 
 - a. wendet angemessene Rechts- bzw. Verwaltungsvorschriften an, um die vom Sekretariat nach Artikel 10 Absatz 10 zugeleiteten Antworten an die Betroffenen innerhalb ihres Hoheitsbereichs weiterzugeben;
 - b. erlässt angemessene Rechts- bzw. Verwaltungsvorschriften, um sicherzustellen, dass Ausführer innerhalb ihres Hoheitsbereichs spätestens sechs Monate nach dem Zeitpunkt, zu dem das Sekretariat die Vertragsparteien erstmals nach Artikel 10 Absatz 10 über die einzelnen Antworten informiert hat, den Entscheidungen in diesen Antworten nachkommen;
@@ -203,7 +207,9 @@ Eine Vertragspartei, die auf Grund der Absätze 2 und 4 oder des Artikels 11 Abs
   - 1. bei der Beschaffung weiterer Informationen, um ihnen zu helfen, Massnahmen nach Artikel 10 Absatz 4 und Artikel 11 Absatz 2 Buchstabe c zu ergreifen;
   - 2. bei der Stärkung ihrer Kapazitäten und Fähigkeiten in Bezug auf ein sicheres Management von Chemikalien während deren gesamter Lebensdauer.
 
-<sup>2</sup> Jede Vertragspartei stellt sicher, dass eine in Anlage III aufgenommene Chemikalie nicht aus ihrem Hoheitsgebiet an eine einführende Vertragspartei ausgeführt wird, die unter aussergewöhnlichen Umständen keine Antwort übermittelt hat oder die eine vorläufige Antwort übermittelt hat, die keine vorläufige Entscheidung enthält, es sei denn,
+<sup>2</sup>
+
+Jede Vertragspartei stellt sicher, dass eine in Anlage III aufgenommene Chemikalie nicht aus ihrem Hoheitsgebiet an eine einführende Vertragspartei ausgeführt wird, die unter aussergewöhnlichen Umständen keine Antwort übermittelt hat oder die eine vorläufige Antwort übermittelt hat, die keine vorläufige Entscheidung enthält, es sei denn:
 
 - a. es handelt sich um eine Chemikalie, die zum Zeitpunkt der Einfuhr bei der einführenden Vertragspartei als Chemikalie registriert ist;
 - b. es handelt sich um eine Chemikalie, die nachweislich von der einführenden Vertragspartei bereits verwendet oder eingeführt worden ist und für die keine Rechtsvorschriften über ein Verbot ihrer Verwendung erlassen worden sind;
@@ -221,7 +227,9 @@ Die Verpflichtungen der ausführenden Vertragsparteien nach diesem Absatz treten
 
 <sup>4</sup> Die einführende Vertragspartei bestätigt den Empfang der ersten nach Erlass der unmittelbar geltenden Rechtsvorschriften bei ihr eingegangenen Ausfuhrnotifikation. Hat die ausführende Vertragspartei diese Bestätigung nicht binnen dreissig Tagen nach Absendung der Ausfuhrnotifikation erhalten, so legt sie eine zweite Ausfuhrnotifikation vor. Die ausführende Vertragspartei bemüht sich nach Kräften sicherzustellen, dass die einführende Vertragspartei die zweite Notifikation erhält.
 
-<sup>5</sup> Die in Absatz 1 niedergelegten Verpflichtungen einer Vertragspartei entfallen,
+<sup>5</sup>
+
+Die in Absatz 1 niedergelegten Verpflichtungen einer Vertragspartei entfallen:
 
 - a. sobald die Chemikalie in Anlage III aufgenommen worden ist;
 - b. sobald die einführende Vertragspartei dem Sekretariat für diese Chemikalie eine Antwort nach Artikel 10 Absatz 2 erteilt hat;
@@ -241,7 +249,9 @@ Die Verpflichtungen der ausführenden Vertragsparteien nach diesem Absatz treten
 
 ###### Art. 14 Informationsaustausch
 
-<sup>1</sup> Soweit angebracht und im Einklang mit dem Ziel dieses Übereinkommens erleichtert jede Vertragspartei
+<sup>1</sup>
+
+Soweit angebracht und im Einklang mit dem Ziel dieses Übereinkommens erleichtert jede Vertragspartei:
 
 - a. den Austausch wissenschaftlicher, technischer, wirtschaftlicher und rechtlicher Informationen über die in den Geltungsbereich des Übereinkommens fallenden Chemikalien, einschliesslich toxikologischer, ökotoxikologischer und sicherheitsbezogener Informationen;
 - b. die Bereitstellung öffentlich zugänglicher Informationen über interne Rechtsvorschriften, die für die Ziele des Übereinkommens von Belang sind;
@@ -297,13 +307,17 @@ Die Konferenz der Vertragsparteien erarbeitet und genehmigt so bald wie möglich
 
 <sup>4</sup> Die Konferenz der Vertragsparteien vereinbart und beschliesst auf ihrer ersten Tagung durch Konsens eine Geschäftsordnung und eine Finanzordnung für sich selbst und für alle Nebenorgane sowie Finanzbestimmungen für die Tätigkeit des Sekretariats.
 
-<sup>5</sup> Die Konferenz der Vertragsparteien prüft und bewertet laufend die Durchführung dieses Übereinkommens. Sie nimmt die ihr auf Grund des Übereinkommens übertragenen Aufgaben wahr; zu diesem Zweck
+<sup>5</sup>
+
+Die Konferenz der Vertragsparteien prüft und bewertet laufend die Durchführung dieses Übereinkommens. Sie nimmt die ihr auf Grund des Übereinkommens übertragenen Aufgaben wahr; zu diesem Zweck:
 
 - a. setzt sie zusätzlich zu den Anforderungen des Absatzes 6 die von ihr zur Durchführung des Übereinkommens für notwendig erachteten Nebenorgane ein;
 - b. arbeitet sie gegebenenfalls mit den zuständigen internationalen Organisationen sowie zwischenstaatlichen und nichtstaatlichen Stellen zusammen;
 - c. prüft und ergreift sie weitere Massnahmen, die zur Erreichung der Ziele des Übereinkommens erforderlich sind.
 
-<sup>6</sup> Die Konferenz der Vertragsparteien setzt auf ihrer ersten Tagung ein als Chemikalienprüfungsausschuss zu bezeichnendes Nebenorgan ein, das die diesem Ausschuss auf Grund des Übereinkommens zugewiesenen Aufgaben wahrnimmt. Dabei
+<sup>6</sup>
+
+Die Konferenz der Vertragsparteien setzt auf ihrer ersten Tagung ein als Chemikalienprüfungsausschuss zu bezeichnendes Nebenorgan ein, das die diesem Ausschuss auf Grund des Übereinkommens zugewiesenen Aufgaben wahrnimmt. Dabei:
 
 - a. werden die Mitglieder des Chemikalienprüfungsausschusses von der Konferenz der Vertragsparteien ernannt. Der Ausschuss besteht aus einer begrenzten Anzahl von Fachleuten für Chemikalien-Management, die von den Regierungen benannt werden. Die Ausschussmitglieder werden auf der Grundlage einer ausgewogenen geografischen Verteilung ernannt, wobei auch ein ausgewogenes Verhältnis zwischen Industrie- und Entwicklungsländern gewährleistet sein muss;
 - b. entscheidet die Konferenz der Vertragsparteien über das Mandat, die Organisation und die Arbeitsweise des Ausschusses;
@@ -480,7 +494,7 @@ Anlage II
 
 # Kriterien für die Aufnahme verbotener oder strengen Beschränkungen unterliegender Chemikalien in Anlage III
 
-Bei der Prüfung der vom Sekretariat übermittelten Notifikationen nach Artikel 5 Absatz 5 wird der Chemikalienprüfungsausschuss
+Bei der Prüfung der vom Sekretariat übermittelten Notifikationen nach Artikel 5 Absatz 5 wird der Chemikalienprüfungsausschuss:
 
 - a. bestätigen, dass die unmittelbar geltenden Rechtsvorschriften zum Schutz der menschlichen Gesundheit oder der Umwelt erlassen worden sind;
 - b. feststellen, dass die unmittelbar geltenden Rechtsvorschriften auf Grund einer Risikobewertung erlassen worden sind. Diese Bewertung muss sich auf eine Überprüfung der wissenschaftlichen Daten unter Berücksichtigung der Gegebenheiten bei der fraglichen Vertragspartei stützen. Zu diesem Zweck haben die vorgelegten Unterlagen zu belegen, dass
@@ -819,9 +833,9 @@ Anlage VII
 
 30. Artikel 20 des Übereinkommens bleibt von diesen Verfahren und Mechanismen unberührt.
 
-Geltungsbereich am 22. Oktober 2020
+Geltungsbereich am 13. September 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 6. März | 2013 B | 4. Juni | 2013 |
 | Albanien | 9. August | 2010 B | 7. November | 2010 |
@@ -834,6 +848,7 @@ Geltungsbereich am 22. Oktober 2020
 | Australien | 20. Mai | 2004 | 18. August | 2004 |
 | Bahrain | 16. April | 2012 B | 15. Juli | 2012 |
 | Barbados | 8. Oktober | 2020 | 6. Januar | 2021 |
+| Belarus | 11. März | 2024 B | 9. Juni | 2024 |
 | Belgien | 23. Oktober | 2002 | 24. Februar | 2004 |
 | Belize | 20. April | 2005 B | 19. Juli | 2005 |
 | Benin | 5. Januar | 2004 | 4. April | 2004 |
@@ -848,7 +863,6 @@ Geltungsbereich am 22. Oktober 2020
 | China | 22. März | 2005 | 20. Juni | 2005 |
 | Hongkong | 26. August | 2008 | 26. August | 2008 |
 | Macau | 22. März | 2005 | 20. Juni | 2005 |
-| Cook-Inseln | 29. Juni | 2004 B | 27. September | 2004 |
 | Costa Rica | 13. August | 2009 | 11. November | 2009 |
 | Côte d’Ivoire | 20. Januar | 2004 | 19. April | 2004 |
 | Dänemark <sup>a</sup> | 15. Januar | 2004 | 14. April | 2004 |
@@ -868,6 +882,7 @@ Geltungsbereich am 22. Oktober 2020
 | Gambia | 26. Februar | 2002 B | 24. Februar | 2004 |
 | Georgien | 27. Februar | 2007 B | 28. Mai | 2007 |
 | Ghana | 30. Mai | 2003 | 24. Februar | 2004 |
+| Grenada | 15. Oktober | 2021 B | 13. Januar | 2022 |
 | Griechenland | 23. Dezember | 2003 | 22. März | 2004 |
 | Guatemala | 19. April | 2010 B | 18. Juli | 2010 |
 | Guinea | 7. September | 2000 B | 24. Februar | 2004 |
@@ -928,6 +943,7 @@ Geltungsbereich am 22. Oktober 2020
 | Namibia | 24. Juni | 2005 | 22. September | 2005 |
 | Nepal | 9. Februar | 2007 B | 10. Mai | 2007 |
 | Neuseeland <sup>b</sup> | 23. September | 2003 | 24. Februar | 2004 |
+| Cook-Inseln | 29. Juni | 2004 B | 27. September | 2004 |
 | Nicaragua | 19. September | 2008 B | 18. Dezember | 2008 |
 | Niederlande* <sup>c</sup> | 20. April | 2000 | 24. Februar | 2004 |
 | Niger | 16. Februar | 2006 B | 17. Mai | 2006 |
@@ -989,7 +1005,7 @@ Geltungsbereich am 22. Oktober 2020
 | Vereinigtes Königreich | 17. Juni | 2004 | 15. September | 2004 |
 | Vietnam | 7. Mai | 2007 B | 5. August | 2007 |
 | Zypern | 17. Dezember | 2004 | 17. März | 2005 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.<sup>b</sup> Das Übereink. gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.<sup>b</sup> Das Übereink. gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Anpassung an den im deutschsprachigen Raum üblichen Begriff, wie er in der deutschen Fassung des von der Europäischen Gemeinschaft genehmigten Rotterdamer Übereink. verwendet wird (Beschluss 2003/106/EG vom 19. Dez. 2002; ABl. L 63/27 vom 6. März 2003). Diese Anpassung gilt für den ganzen Übereinkommenstext. Siehe AS 2006 3445.
 [^2]: AS 2004 3463
