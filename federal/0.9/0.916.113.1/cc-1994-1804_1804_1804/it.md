@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240101-it-xml-3.xml"
+version: "2024-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240913/it/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240913-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo internazionale<br>sullo zucchero del 1992
 
 Fatto a Ginevra il 20 marzo 1992<br>Approvato dall’Assemblea federale il 28 settembre 1993[^1]<br>Applicato a titolo provvisorio dalla Svizzera dal 20 gennaio 1993<br>Ratificato dalla Svizzera con strumento depositato il 27 gennaio 1994
 
-(Stato 1° gennaio 2024)
+(Stato 13 settembre 2024)
 
 # Capitolo I: Obiettivi
 
@@ -277,7 +277,9 @@ Il numero legale per le riunioni del Comitato amministrativo è costituito dalla
 - c) Non sono ammesse le frazioni di voto. Le cifre possono essere arrotondate nel corso dei calcoli e per controllare che il numero totale dei voti sia ripartito.
 - d) I voti indicati nell’allegato, che non sono attribuiti al momento dell’entrata in vigore del presente Accordo, verranno ripartiti tra i Membri che detengono più di sei voti, come indicato nell’allegato. I voti non attribuiti sono ripartiti secondo il rapporto esistente tra il numero dei loro voti indicati nell’allegato e il numero totale di voti di tutti i Membri che detengono più di sei voti.
 
-3. I voti sono esaminati ogni anno secondo la procedura indicata di seguito:
+<sup>3.</sup>
+
+I voti sono esaminati ogni anno secondo la procedura indicata di seguito:
 
 - a)
   Ogni anno, compreso quello dell’entrata in vigore del presente Accordo, al momento della pubblicazione dell’*Annuario dello zucchero*da parte dell’Organizzazione internazionale dello zucchero, è calcolata una base composita di tonnellaggio per ciascun membro, la quale comprende:
@@ -502,10 +504,11 @@ Allegato
 |  |  | **Totale** | **2000** |
 | * Non partecipa alla Conferenza sullo zucchero 1992 delle Nazioni Unite, ma è incluso nella sua qualità di Membro dell’Organizzazione internazionale dello zucchero creata in virtù dell’Acc. internazionale sullo zucchero del 1987. |  |  |  |
 
-Campo d’applicazione il 5 ottobre 2016
+Campo d’applicazione il 13 settembre 2024
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Arabia Saudita | 17 ottobre | 2022 A | 17 ottobre | 2022 |
 | Argentina | 9 luglio | 2009 | 9 luglio | 2009 |
 | Australia | 24 dicembre | 1992 | 10 dicembre | 1996 |
 | Barbados | 27 marzo | 2007 A | 27 marzo | 2007 |
@@ -524,6 +527,7 @@ Campo d’applicazione il 5 ottobre 2016
 | Dominicana, Repubblica | 19 marzo | 1998 | 19 marzo | 1998 |
 | Ecuador | 29 dicembre | 1993 A | 10 dicembre | 1996 |
 | Egitto | 20 ottobre | 1998 A | 20 ottobre | 1998 |
+| El Salvador | 12 dicembre | 2023 A | 12 dicembre | 2023 |
 | Emirati Arabi Uniti | 11 maggio | 2007 A | 11 maggio | 2007 |
 | Eswatini | 23 dicembre | 1992 | 10 dicembre | 1996 |
 | Etiopia | 8 agosto | 2002 A | 8 agosto | 2002 |
@@ -535,7 +539,6 @@ Campo d’applicazione il 5 ottobre 2016
 | Guyana | 24 dicembre | 1992 | 10 dicembre | 1996 |
 | Honduras | 27 ottobre | 1998 A | 27 ottobre | 1998 |
 | India | 20 gennaio | 1993 | 10 dicembre | 1996 |
-| Indonesia | 12 maggio | 2011 A | 12 maggio | 2011 |
 | Iran | 29 aprile | 2002 A | 29 aprile | 2002 |
 | Kenya | 6 novembre | 1995 A | 10 dicembre | 1996 |
 | Lettonia | 7 luglio | 1994 A | 10 dicembre | 1996 |
@@ -544,17 +547,17 @@ Campo d’applicazione il 5 ottobre 2016
 | Marocco | 8 aprile | 2009 A | 8 aprile | 2009 |
 | Maurizio | 18 dicembre | 1992 | 10 dicembre | 1996 |
 | Messico | 16 giugno | 1997 A | 16 giugno | 1997 |
-| Moldova | 9 giugno | 1998 A | 9 giugno | 1998 |
 | Mozambico | 18 gennaio | 2005 A | 18 gennaio | 2005 |
 | Nicaragua | 29 gennaio | 2010 A | 29 gennaio | 2010 |
 | Nigeria | 19 ottobre | 1999 A | 19 ottobre | 1999 |
 | Pakistan | 22 gennaio | 2002 A | 22 gennaio | 2002 |
-| Paraguay | 19 settembre | 2005 A | 19 settembre | 2005 |
+| Regno Unito | 1° gennaio | 2021 A | 1° gennaio | 2021 |
 | Romania | 10 dicembre | 1999 A | 10 dicembre | 1999 |
 | Russia | 7 gennaio | 2003 A | 7 gennaio | 2003 |
 | Serbia | 14 maggio | 2002 A | 14 maggio | 2002 |
 | Sri Lanka | 6 agosto | 2013 A | 6 agosto | 2013 |
 | Sudafrica | 22 dicembre | 1992 | 10 dicembre | 1996 |
+| Sudan | 26 giugno | 2024 A | 26 giugno | 2024 |
 | Svizzera | 27 gennaio | 1994 | 10 dicembre | 1996 |
 | Tanzania | 31 ottobre | 2002 A | 31 ottobre | 2002 |
 | Thailandia | 8 aprile | 1993 | 10 dicembre | 1996 |
@@ -570,11 +573,7 @@ Campo d’applicazione il 5 ottobre 2016
 
 Gli Stati seguenti applicano l’accordo a titolo provvisorio, secondo l’articolo 39:
 
-El Salvador
-
 Panama
-
-Sudan
 
 [^1]: RU 1994 1803
 [^2]: RU 1991 454
