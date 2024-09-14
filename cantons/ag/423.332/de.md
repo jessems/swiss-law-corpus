@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/3315/show_as_json"
+version: "2024-09-15"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/3596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2023)
+Vom 19.05.2010 (Stand 15.09.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -399,7 +399,7 @@ beschliesst:
 
 ###### § 40 Thema, unredliche Handlungen und Wiederholung
 
-<sup>1</sup> Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum absolvierten Praktikum oder Bildungsgang respektive gestalterischen Propädeutikum steht und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung Aargau und der Schülerin beziehungsweise dem Schüler vereinbart wurde. \*
+<sup>1</sup> Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum absolvierten Praktikum oder Bildungsgang respektive gestalterischen Propädeutikum steht und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren Fachschule Gesundheit und Soziales respektive der Schule für Gestaltung Aargau und der Schülerin beziehungsweise dem Schüler vereinbart wurde. \*
 
 <sup>2</sup> Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als ungültig und die Fachmaturität als nicht bestanden erklärt.
 
@@ -409,7 +409,7 @@ beschliesst:
 
 <sup>1</sup> Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
 
-<sup>2</sup> Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und eine Person des Praktikumsbetriebs oder eine Lehrperson der Höheren Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung Aargau bewertet, welche die Schülerin oder den Schüler betreuen. Die Bewertung der Fachmaturitätsarbeit erfolgt aufgrund des Arbeitsprozesses, des Arbeitsergebnisses der schriftlichen oder schriftlich kommentierten Arbeit und aufgrund der durchgeführten Präsentation. \*
+<sup>2</sup> Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und eine Person des Praktikumsbetriebs oder eine Lehrperson der Höheren Fachschule Gesundheit und Soziales respektive der Schule für Gestaltung Aargau bewertet, welche die Schülerin oder den Schüler betreuen. Die Bewertung der Fachmaturitätsarbeit erfolgt aufgrund des Arbeitsprozesses, des Arbeitsergebnisses der schriftlichen oder schriftlich kommentierten Arbeit und aufgrund der durchgeführten Präsentation. \*
 
 <sup>3</sup> Wird die Fachmaturitätsarbeit mit einer ungenügenden Note bewertet, muss diese nachgebessert werden und wird höchstens mit der Note 4 bewertet.
 
@@ -424,7 +424,7 @@ beschliesst:
 <sup>1</sup> Die Fachmaturität ist bestanden, wenn
 
 - a) die Note der Fachmaturitätsarbeit mindestens 4 beträgt,
-- b) \* das Praktikum, sofern es absolviert werden muss, mindestens mit dem Prädikat «genügend» bewertet oder der Bildungsgang an der Höheren Fachschule Gesundheit und Soziales Aarau respektive das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich absolviert wurde und
+- b) \* das Praktikum, sofern es absolviert werden muss, mindestens mit dem Prädikat «genügend» bewertet oder der Bildungsgang an der Höheren Fachschule Gesundheit und Soziales respektive das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich absolviert wurde und
 - c) \* die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Sprachzertifikat, Einführungs- und Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
 
 ## 5.3. Gemeinsame Bestimmungen
@@ -606,6 +606,9 @@ Dr. Grünenfelder
 | 27.10.2021 | 01.08.2022 | § 45b | eingefügt | 2022/10-04 |
 | 15.06.2022 | 01.08.2023 | § 17 Abs. 1, lit. c) | geändert | 2022/18-07 |
 | 17.05.2023 | 01.08.2023 | § 8 Abs. 2 | geändert | 2023/05-04 |
+| 05.06.2024 | 15.09.2024 | § 40 Abs. 1 | geändert | 2024/07-03 |
+| 05.06.2024 | 15.09.2024 | § 41 Abs. 2 | geändert | 2024/07-03 |
+| 05.06.2024 | 15.09.2024 | § 43 Abs. 1, lit. b) | geändert | 2024/07-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -703,10 +706,13 @@ Dr. Grünenfelder
 | § 39 Abs. 2 | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 39 Abs. 3 | 02.03.2011 | 01.05.2011 | eingefügt | 2011/2-03 |
 | § 40 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 40 Abs. 1 | 05.06.2024 | 15.09.2024 | geändert | 2024/07-03 |
 | § 41 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| § 41 Abs. 2 | 05.06.2024 | 15.09.2024 | geändert | 2024/07-03 |
 | § 42 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
 | § 43 Abs. 1, lit. b) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 43 Abs. 1, lit. b) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
+| § 43 Abs. 1, lit. b) | 05.06.2024 | 15.09.2024 | geändert | 2024/07-03 |
 | § 43 Abs. 1, lit. c) | 27.10.2021 | 01.08.2022 | geändert | 2022/10-04 |
 | § 45 Abs. 2, lit. c<sup>bis</sup>) | 27.10.2021 | 01.08.2022 | eingefügt | 2022/10-04 |
 | § 45 Abs. 2, lit. d) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
