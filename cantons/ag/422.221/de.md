@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/208130/de"
+version: "2024-09-15"
+source: "https://www.lexfind.ch/tolv/245754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Kantonale Schule für Berufsbildung
-Vom 7. November 2007 (Stand 1. August 2021)
+Vom 7. November 2007 (Stand 15. September 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 7 Abs. 2 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1),
@@ -43,7 +43,6 @@ SAR 422.200
 SAR 400.300
 
 * Änderungstabellen am Schluss des Erlasses
-2007 S. 424
 
 1
 
@@ -53,7 +52,7 @@ Ferienregelung
 1 Die Schulleitung legt den Ferienplan unter Berücksichtigung der regionalen Besonderheiten fest.
 § 5
 Subsidiäres Recht
-1 Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1) anwendbar.
+1 Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 3) anwendbar.
 
 2. Brückenangebote
 2.1. Allgemeines
@@ -79,7 +78,7 @@ Praxisbetrieben wird in einer zusätzlichen Vereinbarung zwischen Lernenden, Pra
 3 Bei mit Praktika kombinierten Angeboten umfasst der Schulteil in der Regel
 80 Schultage pro Schuljahr.
 
-1)
+3)
 
 2
 
@@ -99,7 +98,7 @@ Lernverhalten und Arbeitsverhalten,
 c)
 Berufsfindung und Berufsvorbereitung.
 2 Die Lerninhalte des Fachunterrichts und der Allgemeinbildung sind auf die Inhalte
-der Bildungsverordnungen im Sinne des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 1) beschränkt.
+der Bildungsverordnungen im Sinne des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 4) beschränkt.
 3 Die Kantonale Schule für Berufsbildung kann auf standardisierte Zertifikationsprüfungen vorbereiten.
 § 11
 Ressourcensteuerung
@@ -121,7 +120,7 @@ Schriftliche Beurteilung
 1 Die Lernenden können jederzeit eine schriftliche Beurteilung verlangen, soweit sie
 mindestens sechs Monate Schulbesuch aufweisen. *
 
-1)
+4)
 
 SR 412.10
 
@@ -140,7 +139,7 @@ Noten.
 schlechteste Note darstellt. Die Note 4 bedeutet genügend. Halbe Noten sind zulässig.
 § 15
 Versicherung
-1 Die Lernenden werden in Ergänzung zur obligatorischen Krankenversicherung gemäss Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 1) gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbebtrieb versichert.
+1 Die Lernenden werden in Ergänzung zur obligatorischen Krankenversicherung gemäss Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 5) gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbebtrieb versichert.
 
 2.2. Aufnahmeverfahren
 § 15a * Altersgrenze
@@ -162,7 +161,7 @@ schulische oder kombinierte kantonale Brückenangebote auf Antrag eines Teams vo
 Fachpersonen aus verschiedenen Bereichen (Triageprozess) unter Berücksichtigung
 des individuellen Förderbedarfs und der Aufnahmekapazität. *
 
-1)
+5)
 
 4
 
@@ -218,9 +217,8 @@ Aufgaben und Kompetenzen
 3.2. Schulkommission
 § 26
 Zusammensetzung
-1 Die Abteilung Berufsbildung und Mittelschule wählt auf eine Amtsdauer von vier
-Jahren eine Schulkommission von 7–9 Mitgliedern, davon eine Präsidentin oder einen
-Präsidenten.
+1 Das Departement Bildung, Kultur und Sport wählt auf eine Amtsdauer von vier Jahren eine Schulkommission von 7–9 Mitgliedern, davon eine Präsidentin oder einen
+Präsidenten. *
 2 Der Schulkommission gehören insbesondere Persönlichkeiten aus den Bereichen
 Wirtschaft, Berufsbildung, Berufs- und Laufbahnberatung sowie eine Vertreterin oder
 ein Vertreter des Amts für Wirtschaft und Arbeit an. Die Rektorin oder der Rektor
@@ -263,6 +261,7 @@ DR. GRÜNENFELDER
 422.221
 Änderungstabelle - Nach Beschluss
 Beschluss
+07.11.2007
 09.05.2012
 14.01.2015
 14.01.2015
@@ -286,10 +285,12 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+05.06.2024
 
 8
 
 Inkrafttreten
+01.01.2008
 01.08.2012
 01.03.2015
 01.03.2015
@@ -313,8 +314,10 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+15.09.2024
 
 Element
+Erlass
 § 11 Abs. 1
 § 11 Abs. 1
 § 16 Abs. 1
@@ -338,8 +341,10 @@ Titel 2.3.
 § 1 Abs. 2
 § 3 Abs. 1
 § 14 Abs. 1
+§ 26 Abs. 1
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -363,8 +368,10 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
 
 AGS Fundstelle
+2007 S. 424
 2012/3-15
 2015/1-06
 2015/1-06
@@ -388,10 +395,12 @@ AGS Fundstelle
 2021/09-06
 2021/09-06
 2021/09-06
+2024/07-03
 
 422.221
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 2
 § 3 Abs. 1
 § 7 Abs. 1
@@ -415,8 +424,10 @@ Element
 Titel 2.3.
 § 22
 § 23
+§ 26 Abs. 1
 
 Beschluss
+07.11.2007
 30.06.2021
 30.06.2021
 25.05.2016
@@ -440,8 +451,10 @@ Beschluss
 14.01.2015
 14.01.2015
 14.01.2015
+05.06.2024
 
 Inkrafttreten
+01.01.2008
 01.08.2021
 01.08.2021
 01.01.2017
@@ -465,8 +478,10 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+15.09.2024
 
 Änderung
+Erstfassung
 aufgehoben
 geändert
 geändert
@@ -490,8 +505,10 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
+2007 S. 424
 2021/09-06
 2021/09-06
 2016/6-03
@@ -515,5 +532,6 @@ AGS Fundstelle
 2015/1-06
 2015/1-06
 2015/1-06
+2024/07-03
 
 9
