@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordinance of 31 August 2022 on Data Protection (Data Protection Ordinance, DPO)"
 short: "DPO"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240101-en-xml-4.xml"
+version: "2024-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240915/en/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240915-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Data Protection
 
 (Data Protection Ordinance, DPO)
 
-of 31 August 2022 (Status as of 1 January 2024)
+of 31 August 2022 (Status as of 15 September 2024)
 
 The Swiss Federal Council,
 
@@ -584,8 +584,9 @@ Annex 1
 | 41 | Slovenia* |  |
 | 42 | Sweden* |  |
 | 43 | Uruguay*** |  |
+| 44 | United States*** | For personal data processed by organisations certified under the Principles of the Swiss-US Privacy Framework[^7], an adequate level of protection is deemed to be guaranteed based on the safeguards provided by Executive Order 14086 of 7 October 2022[^8], the Rule on the United States Attorney General's Data Protection Review Court of 7 October 2022[^9] and Intelligence Community Directive 126 (Implementation Procedures for the Signals Intelligence Redress Mechanism under Executive Order 14086) issued by the Office of the Director of National Intelligence on 6 December 2022[^10] and the Designation of Switzerland on 7 June 2024[^11] as a country covered by the two-layer redress mechanism, including access to the Data Protection Review Court. |
 
-- * The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with Directive (EU) 2016/680[^7].
+- * The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with Directive (EU) 2016/680[^12].
 - ** The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with an implementing decision of the European Commission in which the adequacy of data protection is established in accordance with Directive (EU) 2016/680.
 - *** The assessment of the adequacy of data protection does not include the disclosure of personal data in terms of the cooperation provided for under Directive (EU) 2016/680.
 
@@ -597,13 +598,13 @@ Annex 2
 
 I
 
-The Ordinance to the Federal Data Protection Act of 14 June 1993[^8] is repealed.
+The Ordinance to the Federal Data Protection Act of 14 June 1993[^13] is repealed.
 
 II
 
 The enactments below are amended as follows:
 
-…[^9]
+…[^14]
 
 [^1]: SR 235.1
 [^2]: SR 152.3
@@ -611,6 +612,11 @@ The enactments below are amended as follows:
 [^4]: SR 172.041.1
 [^5]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ L 119 of 4.5.2016, p. 89.
 [^6]: The text of the Canadian Federal Act is available at https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
-[^7]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ. L 119 of 4.5.2016, p. 89.
-[^8]: [AS 1993 1962; 2000 1227 Annex No II 7; 2006 2331 Annex 2 No 3, 4705 No II 24; 2007 4993; 2008 189; 2010 3399]
-[^9]: The amendments may be consulted under AS 2022 568..
+[^7]: The principles are available at: www.dataprivacyframework.gov/s/framework-text?tabset-c1491=3.
+[^8]: The Executive Order 14086 is available at: www.state.gov/executive-order-14086-policy-and-procedures/.
+[^9]: The Rule is available at: www.federalregister.gov/documents/2022/10/14/2022-22234/data-protection-review-court.
+[^10]: The Directive is available at: www.dni.gov/files/documents/ICD/ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf.
+[^11]: The list is available at: www.justice.gov/opcl/media/1355326/dl?inline.
+[^12]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ. L 119 of 4.5.2016, p. 89.
+[^13]: [AS 1993 1962; 2000 1227 Annex No II 7; 2006 2331 Annex 2 No 3, 4705 No II 24; 2007 4993; 2008 189; 2010 3399]
+[^14]: The amendments may be consulted under AS 2022 568.
