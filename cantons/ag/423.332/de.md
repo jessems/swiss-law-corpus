@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231251/de"
+version: "2024-09-15"
+source: "https://www.lexfind.ch/tolv/245753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. August 2023)
+Vom 19. Mai 2010 (Stand 15. September 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -43,7 +43,6 @@ haben Anspruch auf einen angemessenen Nachteilsausgleich.
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-2010 S. 166
 
 1
 
@@ -72,7 +71,7 @@ das Mittel der beiden Noten. *
 3ter … *
 4…*
 4bis … *
-5 Ergibt das Mittel der Noten gemäss Absatz 3bis einen Viertelswert, wird auf die
+5 Ergibt das Mittel der Noten gemäss Absatz 3 bis einen Viertelswert, wird auf die
 nächsthöhere halbe oder ganze Note gerundet. *
 § 4a * Berufsfeldunterricht
 1 Die Zeugnisnote im Berufsfeldunterricht wird aus dem Mittel der Zeugnisnoten in
@@ -106,8 +105,7 @@ Voraussetzungen von § 5 nicht beziehungsweise wiederum nicht erfüllt, wird aus
 Schule entlassen.
 § 8
 Zeugnis
-1
-Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
+1 Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
 2 Das Zeugnis enthält die Noten sämtlicher Grundlagenfächer, die Note des Berufsfeldunterrichts und die Noten sämtlicher berufsfeldbezogener Fächer, an den Promotionsterminen den Promotionsentscheid und gegebenenfalls einen Hinweis auf § 5
 Abs. 2. *
 3 Die Zeugnisnoten werden in ganzen oder halben Noten ausgewiesen. 6 ist die
@@ -347,10 +345,10 @@ für die Studiengänge Vorschul- und Unterstufe sowie Primarstufe auszuweisen.
 3 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Lehrplanzielen.
 § 30
 Fremdsprachen
-1 Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER 1) erfolgreich abgeschlossen hat, wird auf Gesuch
+1 Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER 2) erfolgreich abgeschlossen hat, wird auf Gesuch
 hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung dispensiert. *
 
-1)
+2)
 
 Gemeinsamer Europäischer Referenzrahmen
 
@@ -361,7 +359,7 @@ Gemeinsamer Europäischer Referenzrahmen
 
 nationalen Prüfungen gemäss der Empfehlung Nr. 11 der Schweizerischen Berufsbildungsämter-Konferenz betreffend die Anrechnung der Fremdsprachendiplome im
 Zusammenhang mit der Berufsmaturität und der kaufmännischen Grundbildung EFZ
-vom 24. Mai 2017 1) berücksichtigt. *
+vom 24. Mai 2017 3) berücksichtigt. *
 § 31
 Prüfungsfächer
 1 Prüfungsfächer sind:
@@ -399,7 +397,7 @@ sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidat
 darauf aufmerksam zu machen. *
 2 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei
 der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. *
-1)
+3)
 
 10
 
@@ -467,8 +465,8 @@ mündlich präsentieren und anschliessend an die Präsentation ein Fachgespräch
 § 40
 Thema, unredliche Handlungen und Wiederholung
 1 Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum absolvierten Praktikum oder Bildungsgang respektive gestalterischen Propädeutikum steht
-und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung Aargau
-und der Schülerin beziehungsweise dem Schüler vereinbart wurde. *
+und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren Fachschule Gesundheit und Soziales respektive der Schule für Gestaltung Aargau und der
+Schülerin beziehungsweise dem Schüler vereinbart wurde. *
 2 Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen
 nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission
 FMS durch das Departement Bildung, Kultur und Sport als ungültig und die Fachmaturität als nicht bestanden erklärt.
@@ -481,13 +479,12 @@ FMS durch das Departement Bildung, Kultur und Sport als ungültig und die Fachma
 Notengebung, Nachbesserung und Wiederholung
 1 Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
 2 Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und eine
-Person des Praktikumsbetriebs oder eine Lehrperson der Höheren Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung Aargau bewertet,
-welche die Schülerin oder den Schüler betreuen. Die Bewertung der Fachmaturitätsarbeit erfolgt aufgrund des Arbeitsprozesses, des Arbeitsergebnisses der schriftlichen
-oder schriftlich kommentierten Arbeit und aufgrund der durchgeführten Präsentation. *
+Person des Praktikumsbetriebs oder eine Lehrperson der Höheren Fachschule Gesundheit und Soziales respektive der Schule für Gestaltung Aargau bewertet, welche
+die Schülerin oder den Schüler betreuen. Die Bewertung der Fachmaturitätsarbeit erfolgt aufgrund des Arbeitsprozesses, des Arbeitsergebnisses der schriftlichen oder
+schriftlich kommentierten Arbeit und aufgrund der durchgeführten Präsentation. *
 3 Wird die Fachmaturitätsarbeit mit einer ungenügenden Note bewertet, muss diese
 nachgebessert werden und wird höchstens mit der Note 4 bewertet.
-4
-Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer ungenügenden Note bewertet, kann im darauffolgenden Schuljahr eine neue Fachmaturitätsarbeit
+4 Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer ungenügenden Note bewertet, kann im darauffolgenden Schuljahr eine neue Fachmaturitätsarbeit
 verfasst werden. Das Verfassen einer dritten Fachmaturitätsarbeit ist nicht gestattet.
 
 5.2.3. Bestehen
@@ -501,8 +498,8 @@ Bestehensnorm
 a)
 die Note der Fachmaturitätsarbeit mindestens 4 beträgt,
 b) * das Praktikum, sofern es absolviert werden muss, mindestens mit dem Prädikat
-«genügend» bewertet oder der Bildungsgang an der Höheren Fachschule Gesundheit und Soziales Aarau respektive das gestalterische Propädeutikum an
-der Schule für Gestaltung Aargau erfolgreich absolviert wurde und
+«genügend» bewertet oder der Bildungsgang an der Höheren Fachschule Gesundheit und Soziales respektive das gestalterische Propädeutikum an der
+Schule für Gestaltung Aargau erfolgreich absolviert wurde und
 c) * die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Sprachzertifikat,
 Einführungs- und Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
 
@@ -589,6 +586,7 @@ DR. GRÜNENFELDER
 423.332
 Änderungstabelle - Nach Beschluss
 Beschluss
+19.05.2010
 02.03.2011
 02.03.2011
 02.03.2011
@@ -644,7 +642,6 @@ Beschluss
 09.05.2018
 09.05.2018
 15.05.2019
-27.10.2021
 27.10.2021
 27.10.2021
 27.10.2021
@@ -657,6 +654,7 @@ Beschluss
 16
 
 Inkrafttreten
+01.08.2010
 01.05.2011
 01.05.2011
 01.05.2011
@@ -720,9 +718,9 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
-01.08.2022
 
 Element
+Erlass
 Titel 5.2.
 § 39 Abs. 1
 § 39 Abs. 2
@@ -786,9 +784,9 @@ Titel 6.
 § 4 Abs. 3ter
 § 4 Abs. 4bis
 § 4 Abs. 5
-§ 4a
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -852,9 +850,9 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-eingefügt
 
 AGS Fundstelle
+2010 S. 166
 2011/2-03
 2011/2-03
 2011/2-03
@@ -918,7 +916,6 @@ AGS Fundstelle
 2022/10-04
 2022/10-04
 2022/10-04
-2022/10-04
 
 423.332
 Beschluss
@@ -964,8 +961,12 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
+27.10.2021
 15.06.2022
 17.05.2023
+05.06.2024
+05.06.2024
+05.06.2024
 
 Inkrafttreten
 01.08.2022
@@ -1010,10 +1011,15 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2022
 01.08.2023
 01.08.2023
+15.09.2024
+15.09.2024
+15.09.2024
 
 Element
+§ 4a
 § 8 Abs. 2
 § 8 Abs. 3
 § 13 Abs. 1, lit. a)
@@ -1058,8 +1064,12 @@ Titel 5.2.
 § 45b
 § 17 Abs. 1, lit. c)
 § 8 Abs. 2
+§ 40 Abs. 1
+§ 41 Abs. 2
+§ 43 Abs. 1, lit. b)
 
 Änderung
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1102,6 +1112,9 @@ Titel geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1148,14 +1161,19 @@ AGS Fundstelle
 2022/10-04
 2022/10-04
 2022/10-04
+2022/10-04
 2022/18-07
 2023/05-04
+2024/07-03
+2024/07-03
+2024/07-03
 
 17
 
 423.332
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 2a
 § 4 Abs. 1
 § 4 Abs. 1
@@ -1219,11 +1237,11 @@ Element
 § 20 Abs. 2bis
 § 21
 § 24 Abs. 1
-§ 24 Abs. 1
 
 18
 
 Beschluss
+19.05.2010
 25.09.2013
 09.05.2018
 27.10.2021
@@ -1287,9 +1305,9 @@ Beschluss
 27.10.2021
 28.10.2015
 11.05.2011
-27.10.2021
 
 Inkrafttreten
+01.08.2010
 01.01.2014
 01.08.2018
 01.08.2022
@@ -1353,9 +1371,9 @@ Inkrafttreten
 01.08.2022
 01.08.2016
 01.08.2011
-01.08.2022
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 geändert
@@ -1418,10 +1436,10 @@ geändert
 geändert
 eingefügt
 aufgehoben
-geändert
 geändert
 
 AGS Fundstelle
+2010 S. 166
 2013/7-16
 2018/4-19
 2022/10-04
@@ -1485,10 +1503,10 @@ AGS Fundstelle
 2022/10-04
 2016/3-03
 2011/3-33
-2022/10-04
 
 423.332
 Element
+§ 24 Abs. 1
 § 25 Abs. 3
 § 28 Abs. 1
 § 28 Abs. 2
@@ -1516,8 +1534,11 @@ Titel 5.2.
 § 39 Abs. 2
 § 39 Abs. 3
 § 40 Abs. 1
+§ 40 Abs. 1
+§ 41 Abs. 2
 § 41 Abs. 2
 § 42
+§ 43 Abs. 1, lit. b)
 § 43 Abs. 1, lit. b)
 § 43 Abs. 1, lit. b)
 § 43 Abs. 1, lit. c)
@@ -1536,6 +1557,7 @@ Titel 6.
 
 Beschluss
 27.10.2021
+27.10.2021
 27.03.2013
 27.03.2013
 27.10.2021
@@ -1562,10 +1584,13 @@ Beschluss
 27.10.2021
 02.03.2011
 02.03.2011
+05.06.2024
 02.03.2011
+05.06.2024
 28.10.2015
 02.03.2011
 27.10.2021
+05.06.2024
 27.10.2021
 27.10.2021
 02.03.2011
@@ -1582,6 +1607,7 @@ Beschluss
 
 Inkrafttreten
 01.08.2022
+01.08.2022
 01.08.2013
 01.08.2013
 01.08.2022
@@ -1608,10 +1634,13 @@ Inkrafttreten
 01.08.2022
 01.05.2011
 01.05.2011
+15.09.2024
 01.05.2011
+15.09.2024
 01.08.2016
 01.05.2011
 01.08.2022
+15.09.2024
 01.08.2022
 01.08.2022
 01.05.2011
@@ -1629,33 +1658,37 @@ Inkrafttreten
 Änderung
 geändert
 geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1674,6 +1707,7 @@ eingefügt
 
 AGS Fundstelle
 2022/10-04
+2022/10-04
 2013/3-15
 2013/3-15
 2022/10-04
@@ -1700,10 +1734,13 @@ AGS Fundstelle
 2022/10-04
 2011/2-03
 2011/2-03
+2024/07-03
 2011/2-03
+2024/07-03
 2016/3-03
 2011/2-03
 2022/10-04
+2024/07-03
 2022/10-04
 2022/10-04
 2011/2-03
