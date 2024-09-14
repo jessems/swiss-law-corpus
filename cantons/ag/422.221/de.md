@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2021-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/3021/show_as_json"
+version: "2024-09-15"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/3594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonale Schule für Berufsbildung
 
-Vom 07.11.2007 (Stand 01.08.2021)
+Vom 07.11.2007 (Stand 15.09.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -183,7 +183,7 @@ beschliesst:
 
 ###### § 26 Zusammensetzung
 
-<sup>1</sup> Die Abteilung Berufsbildung und Mittelschule wählt auf eine Amtsdauer von vier Jahren eine Schulkommission von 7–9 Mitgliedern, davon eine Präsidentin oder einen Präsidenten.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport wählt auf eine Amtsdauer von vier Jahren eine Schulkommission von 7–9 Mitgliedern, davon eine Präsidentin oder einen Präsidenten. \*
 
 <sup>2</sup> Der Schulkommission gehören insbesondere Persönlichkeiten aus den Bereichen Wirtschaft, Berufsbildung, Berufs- und Laufbahnberatung sowie eine Vertreterin oder ein Vertreter des Amts für Wirtschaft und Arbeit an. Die Rektorin oder der Rektor nimmt von Amts wegen an den Sitzungen der Schulkommission teil.
 
@@ -251,6 +251,7 @@ Dr. Grünenfelder
 | 30.06.2021 | 01.08.2021 | § 1 Abs. 2 | aufgehoben | 2021/09-06 |
 | 30.06.2021 | 01.08.2021 | § 3 Abs. 1 | geändert | 2021/09-06 |
 | 30.06.2021 | 01.08.2021 | § 14 Abs. 1 | geändert | 2021/09-06 |
+| 05.06.2024 | 15.09.2024 | § 26 Abs. 1 | geändert | 2024/07-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -280,6 +281,7 @@ Dr. Grünenfelder
 | Titel 2.3. | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
 | § 22 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
 | § 23 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
+| § 26 Abs. 1 | 05.06.2024 | 15.09.2024 | geändert | 2024/07-03 |
 
 [^1]: SAR 422.200
 [^2]: SAR 400.300
