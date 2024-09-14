@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/241901/de"
+version: "2024-09-15"
+source: "https://www.lexfind.ch/tolv/250044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,20 +13,21 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 1. August 2024)
+Vom 3. Juni 2015 (Stand 15. September 2024)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom
-6. März 2007 1) die §§ 3, 4 Abs. 4, 7, 10 Abs. 2, 11, 20 Abs. 2, 24 Abs. 2, 26 Abs. 2,
-30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und 50 des
-Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2) sowie
-Art. 14 Abs. 1 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 3),
+gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
+vom 6. März 2007 1) die §§ 3, 4 Abs. 4, 7, 10 Abs. 2, 11, 20 Abs. 2, 24 Abs. 2, 26
+Abs. 2, 30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und
+50 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober
+2009 2) sowie Art. 14 Abs. 1 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 3),
 beschliesst:
 
 1. Allgemeines
 § 1
 Geltungsbereich, Schultypen
-1 Die vorliegende Verordnung gilt für folgende Mittelschulen:
+1
+Die vorliegende Verordnung gilt für folgende Mittelschulen:
 a)
 Alte Kantonsschule Aarau,
 b)
@@ -40,13 +41,12 @@ e)
 Kantonsschule Wohlen,
 f)
 Kantonsschule Zofingen.
-2 Die Mittelschulen führen folgende Schultypen:
+2
+Die Mittelschulen führen folgende Schultypen:
 a)
 das Gymnasium an sämtlichen Kantonsschulen,
 b)
-die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau
-und der Kantonsschule Baden,
-
+die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
 1)
 2)
 3)
@@ -56,34 +56,40 @@ SAR 423.120
 SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
-2015/6-03
 
 1
 
 423.123
 c) * die Fachmittelschule mit den Berufsfeldern Pädagogik, Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information, Gestaltung und
-Kunst sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information sowie Gestaltung und Kunst an der Neuen Kantonsschule Aarau und an der Kantonsschule
-Wettingen. An den Fachmittelschulen Stein, Wohlen und Zofingen werden die
-vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme der
-Berufsfelder und der Fachmaturitätslehrgänge Kommunikation und Information sowie Gestaltung und Kunst geführt.
+Kunst sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information sowie Gestaltung und Kunst an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An den Fachmittelschulen Stein, Wohlen und Zofingen
+werden die vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme der Berufsfelder und der Fachmaturitätslehrgänge Kommunikation und
+Information sowie Gestaltung und Kunst geführt.
 § 2
 Anhänge und Ressourcenzuteilung
-1 Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen zum
-betrieblichen Praxisaufenthalt (Langzeitpraktikum) und die Lehrpläne.
-2 Das Departement Bildung, Kultur und Sport (BKS) teilt den Schulen die verfügbaren Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
-3 Die Kantonsschulen können im Rahmen der bewilligten Kredite zweisprachige Maturitätslehrgänge mit International Baccalaureate (IB) Diploma Programme anbieten.
+1
+Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen
+zum betrieblichen Praxisaufenthalt (Langzeitpraktikum) und die Lehrpläne.
+2
+Das Departement Bildung, Kultur und Sport (BKS) teilt den Schulen die verfügbaren Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
+3
+Die Kantonsschulen können im Rahmen der bewilligten Kredite zweisprachige
+Maturitätslehrgänge mit International Baccalaureate (IB) Diploma Programme anbieten.
 
 2. Schülerinnen und Schüler der Mittelschulen
 § 3
 Schülerinnen und Schüler
-1 Schülerinnen und Schüler der Mittelschulen absolvieren entweder eine der ordentlichen Ausbildungen an den Mittelschulen oder besuchen den Unterricht als Hospitantinnen und Hospitanten.
+1
+Schülerinnen und Schüler der Mittelschulen absolvieren entweder eine der ordentlichen Ausbildungen an den Mittelschulen oder besuchen den Unterricht als Hospitantinnen und Hospitanten.
 § 4
 Unterrichtsbesuch
-1 Die Schülerinnen und Schüler sind verpflichtet, den Unterricht in den obligatorischen Fächern und in den gewählten Freifächern zu besuchen.
-2 Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
+1
+Die Schülerinnen und Schüler sind verpflichtet, den Unterricht in den obligatorischen Fächern und in den gewählten Freifächern zu besuchen.
+2
+Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
 dem Unterricht für obligatorisch erklären.
 § 4a * Angebote zur Begabtenförderung
-1 Die Mittelschulen bieten Schülerinnen und Schülern im Rahmen der Begabtenförderung die Möglichkeit, sich selbständig oder in kleinen Gruppen intensiv mit einem
+1
+Die Mittelschulen bieten Schülerinnen und Schülern im Rahmen der Begabtenförderung die Möglichkeit, sich selbständig oder in kleinen Gruppen intensiv mit einem
 Fachgebiet auseinander zu setzen. Es handelt sich namentlich um folgende Angebote:
 a)
 Teilnahme an Workshops und Wettbewerbsvorbereitungen,
@@ -91,408 +97,510 @@ b)
 Teilnahme an anspruchsvollen, individuellen Projekten,
 c)
 Teilnahme an Veranstaltungen der universitären Hochschulen.
-2 Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
-einer Klasse gestattet werden.
 
 2
 
 423.123
+2
+
+Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
+einer Klasse gestattet werden.
 § 4b * Teilnahmevoraussetzungen und Entscheid
-1 An den Angeboten der Begabtenförderung können Schülerinnen und Schüler teilnehmen,
+1
+An den Angeboten der Begabtenförderung können Schülerinnen und Schüler teilnehmen,
 a)
 deren kognitive Leistungsfähigkeit dokumentiert ist,
 b)
 die über Leistungswillen verfügen,
 c)
-welche die von der Schule festgelegten Anforderungskriterien zum Besuch des
-gewünschten Angebots erfüllen und
+welche die von der Schule festgelegten Anforderungskriterien zum Besuch
+des gewünschten Angebots erfüllen und
 d)
 die über eine Empfehlung einer ihrer Lehrpersonen verfügen.
-2 Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
+2
+Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
 Überspringen einer Klasse und eröffnet den Entscheid.
 § 5
 Dispensation vom Unterricht
-1 Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
+1
+Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
 einzelner Fächer.
-2 Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin
-beziehungsweise der Schularzt beigezogen werden.
+2
+Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin beziehungsweise der Schularzt beigezogen werden.
 § 6
 Absenzen und Urlaub
-1 Das Absenzen- und Urlaubswesen ist in der von der Schulleitung erlassenen Schulordnung geregelt. *
+1
+Das Absenzen- und Urlaubswesen ist in der von der Schulleitung erlassenen Schulordnung geregelt. *
 § 7
 Schulfreie Tage
-1 In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 1) anwendbar.
-2 Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
+1
+In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 4) anwendbar.
+2
+Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
 § 8
 Einhaltung der Schulordnung
-1 Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
-2 Soweit nicht disziplinarische Massnahmen gemäss § 48 des Mittelschuldekrets zu
-treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden
-gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen werden:
+1
+Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
+2
+Soweit nicht disziplinarische Massnahmen gemäss § 48 des Mittelschuldekrets zu
+treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen werden:
 a)
 während des Unterrichts durch die betreffenden Lehrpersonen,
 b)
 im Übrigen durch die Abteilungslehrperson und die Schulleitung.
-§ 9
-Freiwilliger Austritt
-1 Der freiwillige Austritt einer Schülerin oder eines Schülers aus der Mittelschule im
-Lauf der Schulzeit ist der Schulleitung schriftlich mitzuteilen.
-2 Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
-1)
+
+4)
 
 SAR 421.313
 
 3
 
 423.123
+§ 9
+Freiwilliger Austritt
+1
+Der freiwillige Austritt einer Schülerin oder eines Schülers aus der Mittelschule im
+Lauf der Schulzeit ist der Schulleitung schriftlich mitzuteilen.
+2
+Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 § 10
 Schülerorganisation
-1 Die Schülerinnen und Schüler können eine Schülerorganisation bilden. Die Statuten
-bedürfen der Genehmigung durch die Schulleitung.
-2 Die Schülerorganisation kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
+1
+Die Schülerinnen und Schüler können eine Schülerorganisation bilden. Die Statuten bedürfen der Genehmigung durch die Schulleitung.
+2
+Die Schülerorganisation kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 § 11
 Individuelle Anliegen und Anliegen von Abteilungen
-1 Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit an
-die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der Schulleitung wenden.
-2 Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
+1
+Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit an
+die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der
+Schulleitung wenden.
+2
+Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
 
 3. Aufnahme
 3.1. Allgemeines
 § 12
 Altersgrenze
-1 Schülerinnen und Schüler werden in der Regel bis zum vollendeten 18. Altersjahr in
-eine 1. Klasse einer Mittelschule aufgenommen. *
+1
+Schülerinnen und Schüler werden in der Regel bis zum vollendeten 18. Altersjahr
+in eine 1. Klasse einer Mittelschule aufgenommen. *
 
 3.2. Prüfungsfreie Aufnahme in die 1. Klasse aller Schultypen
 § 13
 Anmeldung
-1 Schülerinnen und Schüler der Abschlussklassen der Bezirks- und Sekundarschulen können sich mit Zustimmung der Eltern bis zum 28. Februar über die Anmeldeplattform des BKS für die gewünschte Mittelschule anmelden.
-1bis Ausgenommen von Absatz 1 sind in den Schuljahren 2025/26 bis und mit 2028/29
-die Schülerinnen und Schüler aus den Bezirksschulkreisen Frick, Möhlintal, Regio
-Laufenburg und Unteres Fricktal. Diese müssen sich jeweils an dem vom BKS jährlich festgelegten Datum anmelden. *
-2 Die Bezirks- und Sekundarschulen übermitteln den Mittelschulen jeweils bis zum
+1
+Schülerinnen und Schüler der Abschlussklassen der Bezirks- und Sekundarschulen können sich mit Zustimmung der Eltern bis zum 28. Februar über die Anmeldeplattform des BKS für die gewünschte Mittelschule anmelden.
+1bis
+Ausgenommen von Absatz 1 sind in den Schuljahren 2025/26 bis und mit
+2028/29 die Schülerinnen und Schüler aus den Bezirksschulkreisen Frick, Möhlintal,
+Regio Laufenburg und Unteres Fricktal. Diese müssen sich jeweils an dem vom
+BKS jährlich festgelegten Datum anmelden. *
+2
+Die Bezirks- und Sekundarschulen übermitteln den Mittelschulen jeweils bis zum
 20. Juni die Abschlussnoten der angemeldeten Schülerinnen und Schüler.
-§ 14
-Aufnahme in die 1. Klasse des Gymnasiums
-1 Wer am Ende der 3. Klasse der Bezirksschule in den Fächern und nach Berechnung
-gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse des Gymnasiums
-aufgenommen. *
-
 4
 
 423.123
-2 Wer am Ende des 1. Semesters der 3. Klasse der Bezirksschule in den Fächern und
-
+§ 14
+Aufnahme in die 1. Klasse des Gymnasiums
+1
+Wer am Ende der 3. Klasse der Bezirksschule in den Fächern und nach Berechnung gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten
+Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse des
+Gymnasiums aufgenommen. *
+2
+Wer am Ende des 1. Semesters der 3. Klasse der Bezirksschule in den Fächern und
 nach Berechnung gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen Notendurchschnitt am Ende der 3. Klasse der Bezirksschule nicht erreicht, wird provisorisch in
 die 1. Klasse des Gymnasiums aufgenommen. *
 § 15
-
 Aufnahme in die 1. Klasse der Handels-, Informatik- oder Fachmittelschule
-1 Wer am Ende der 3. Klasse der Bezirks- beziehungsweise Sekundarschule in den
-Fächern und nach Berechnung gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat, wird definitiv in die 1. Klasse der Handels-, Informatik- oder Fachmittelschule aufgenommen. *
-2 Wer am Ende des 1. Semesters der 3. Klasse der Bezirks- beziehungsweise Sekundarschule in den Fächern und nach Berechnung gemäss Anhang 27 einen arithmetisch
-auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat und diesen Notendurchschnitt am Ende der 3. Klasse der Bezirksbeziehungsweise Sekundarschule nicht erreicht, wird provisorisch in die 1. Klasse der
-Handels-, Informatik- oder Fachmittelschule aufgenommen. *
+1
+Wer am Ende der 3. Klasse der Bezirks- beziehungsweise Sekundarschule in den
+Fächern und nach Berechnung gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat, wird definitiv in die 1. Klasse der Handels-, Informatik- oder Fachmittel schule aufgenommen. *
+2
+Wer am Ende des 1. Semesters der 3. Klasse der Bezirks- beziehungsweise Sekundarschule in den Fächern und nach Berechnung gemäss Anhang 27 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat und diesen Notendurchschnitt am Ende der 3. Klasse
+der Bezirks- beziehungsweise Sekundarschule nicht erreicht, wird provisorisch in
+die 1. Klasse der Handels-, Informatik- oder Fachmittelschule aufgenommen. *
 § 16
 Gültigkeit
-1 Die Notendurchschnitte gemäss den §§ 14 und 15 berechtigen zum einmaligen Eintritt in einen Mittelschullehrgang auf Beginn eines der beiden Schuljahre, die im Anschluss an die 3. Klasse der Bezirks- oder Sekundarschule folgen. *
+1
+Die Notendurchschnitte gemäss den §§ 14 und 15 berechtigen zum einmaligen Eintritt in einen Mittelschullehrgang auf Beginn eines der beiden Schuljahre, die im Anschluss an die 3. Klasse der Bezirks- oder Sekundarschule folgen. *
 
 3.3. Aufnahme in die 1. Klasse aller Schultypen mittels
 Aufnahmeprüfung
 § 17
 Zulassung zur Aufnahmeprüfung
-1 Zur Aufnahmeprüfung an das Gymnasium wird zugelassen, wer im Vorjahr die
+1
+Zur Aufnahmeprüfung an das Gymnasium wird zugelassen, wer im Vorjahr die
 3. Klasse der Bezirksschule absolviert hat oder über eine Vorbildung verfügt, wie sie
 von der entsprechenden Stufe anderer gleichwertiger Schulen vermittelt wird. *
-2 Zur Aufnahmeprüfung an die Handels-, Informatik- und Fachmittelschulen wird zugelassen, wer im Vorjahr die 3. Klasse der Bezirks- oder Sekundarschule absolviert
-hat oder über eine Vorbildung verfügt, wie sie von der entsprechenden Stufe anderer
-gleichwertiger Schulen vermittelt wird. *
-§ 18
-Leitung, Anmeldetermin und -verfahren
-1 Die Aufnahmeprüfungen stehen unter der Leitung der jeweils zuständigen Mittelschule. Das BKS legt in Absprache mit der Rektorenkonferenz jährlich fest, welche
-Mittelschulen die Leitung der Aufnahmeprüfungen innehaben.
+2
+Zur Aufnahmeprüfung an die Handels-, Informatik- und Fachmittelschulen wird
+zugelassen, wer im Vorjahr die 3. Klasse der Bezirks- oder Sekundarschule absolviert hat oder über eine Vorbildung verfügt, wie sie von der entsprechenden Stufe
+anderer gleichwertiger Schulen vermittelt wird. *
 
 5
 
 423.123
-2 Die Schülerinnen und Schüler melden sich jeweils bis zum 28. Februar über die An-
-
-meldeplattform des BKS für die Aufnahmeprüfung an das Gymnasium oder an die
-Handels-, Informatik- und Fachmittelschule an.
+§ 18
+Leitung, Anmeldetermin und -verfahren
+1
+Die Aufnahmeprüfungen stehen unter der Leitung der jeweils zuständigen Mittelschule. Das BKS legt in Absprache mit der Rektorenkonferenz jährlich fest, welche
+Mittelschulen die Leitung der Aufnahmeprüfungen innehaben.
+2
+Die Schülerinnen und Schüler melden sich jeweils bis zum 28. Februar über die
+Anmeldeplattform des BKS für die Aufnahmeprüfung an das Gymnasium oder an
+die Handels-, Informatik- und Fachmittelschule an.
 § 19
 Prüfungstermine und -orte
-1 Das BKS legt die Prüfungstermine und -orte auf Vorschlag der Rektorenkonferenz
+1
+Das BKS legt die Prüfungstermine und -orte auf Vorschlag der Rektorenkonferenz
 fest und schreibt diese öffentlich aus.
 § 20
 Anforderungsprofil der jeweiligen Aufnahmeprüfung und Wegleitung
-1 Die jeweilige Aufnahmeprüfung orientiert sich am Anforderungsprofil des aufnehmenden Schultyps.
-2 Die Gymnasien verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese
+1
+Die jeweilige Aufnahmeprüfung orientiert sich am Anforderungsprofil des aufnehmenden Schultyps.
+2
+Die Gymnasien verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese
 dem BKS zur Genehmigung.
-3 Die Handels-, Informatik- und Fachmittelschulen verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese dem BKS zur Genehmigung.
+3
+Die Handels-, Informatik- und Fachmittelschulen verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese dem BKS zur Genehmigung.
 § 21
 Prüfungsfächer
-1 An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch und
-Mathematik schriftlich geprüft.
+1
+An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch
+und Mathematik schriftlich geprüft.
 § 22
 Bestehensnorm
-1 Der Durchschnitt der Prüfungsnoten in Englisch und Französisch ergibt die Fachnote
-Fremdsprachen.
-2 Die jeweilige Aufnahmeprüfung ist bestanden, wenn
+1
+Der Durchschnitt der Prüfungsnoten in Englisch und Französisch ergibt die Fachnote Fremdsprachen.
+2
+Die jeweilige Aufnahmeprüfung ist bestanden, wenn
 a)
 die Fachnote Fremdsprachen und die Fachnoten in den beiden anderen Prüfungsfächern einen Notendurchschnitt von wenigstens 4 ergeben und
 b)
 von den drei Fachnoten nicht mehr als eine Note unter 4 erzielt wurde.
-3 Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden
+3
+Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden
 auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezimalstelle gerundet.
 § 23
 Aufnahme und Wiederholung der Aufnahmeprüfung
-1 In die 1. Klasse einer Mittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung in den jeweiligen Schultyp besteht.
-2 Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
-3 Die Aufnahmeprüfung kann einmal wiederholt werden.
+1
+In die 1. Klasse einer Mittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung in den jeweiligen Schultyp besteht.
 
 6
 
 423.123
+2
+3
+
+Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
+Die Aufnahmeprüfung kann einmal wiederholt werden.
+
 § 24
 Gültigkeit
-1 Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in einen Mittelschullehrgang auf Beginn eines der beiden auf die Prüfung folgenden Schuljahre. *
+1
+Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in einen
+Mittelschullehrgang auf Beginn eines der beiden auf die Prüfung folgenden Schuljahre. *
 § 25
 Verstösse gegen die Prüfungsordnung *
-1 Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig, wenn unredliche
-Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden,
-sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. *
-2 Die Aufnahmeprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern
-es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+1
+Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig, wenn unredliche
+Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. *
+2
+Die Aufnahmeprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
+hat.
 
 3.4. Aufnahme in die 1. Klasse auf Gesuch
 § 26
 Aufnahme in die 1. Klasse aller Schultypen
-1 Wer die 3. Klasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
+1
+Wer die 3. Klasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
 1. Klasse einer Mittelschule aufgenommen werden. *
-2 Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
+2
+Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
 an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
 a)
 ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der Mittelschule zu enthalten hat und
 b)
 weitere Belege, die das Nichterreichen des erforderlichen Notendurchschnitts
 begründen.
-3 Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
-4 Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
+3
+Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
+4
+Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
 § 27
 Vorzeitige Aufnahme in die 1. Klasse des Gymnasiums
 1
 Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
-2 Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
-3 Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
-
 7
 
 423.123
+2
+
+Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
+3
+Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
+
 3.5. Aufnahme in Speziallehrgänge am Gymnasium
 § 28
 Aufnahme in zweisprachige Lehrgänge
-1 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
+1
+Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
 im Rahmen der verfügbaren Plätze in einen zweisprachigen Lehrgang aufgenommen
 werden.
-2 Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet die
+2
+Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet die
 Schulleitung über die Aufnahme nach Massgabe der Leistungen im Zeugnis der
 3. Klasse der Bezirksschule oder in der Aufnahmeprüfung und aufgrund schulorganisatorischer Gegebenheiten. *
-3 Über die Vergabe von im Lauf eines Lehrgangs frei werdenden Plätzen entscheidet
+3
+Über die Vergabe von im Lauf eines Lehrgangs frei werdenden Plätzen entscheidet
 die Schulleitung aufgrund der Leistungen in den Promotionsfächern.
 § 29
 Aufnahme in das zweisprachige IB Diploma Programme
-1 Schülerinnen und Schüler, die bereits einen zweisprachigen Lehrgang besuchen,
-können im Rahmen der verfügbaren Plätze zu Beginn der 3. Klasse in das IB Diploma
-Programme aufgenommen werden.
-2 Über die Aufnahme entscheidet die Schulleitung nach Massgabe der Leistungen in
+1
+Schülerinnen und Schüler, die bereits einen zweisprachigen Lehrgang besuchen,
+können im Rahmen der verfügbaren Plätze zu Beginn der 3. Klasse in das IB Diploma Programme aufgenommen werden.
+2
+Über die Aufnahme entscheidet die Schulleitung nach Massgabe der Leistungen in
 den Promotionsfächern im Zeugnis der 1. Klasse und aufgrund eines Motivationsgesprächs.
-3 Das IB Diploma Programme oder Teile davon können nicht wiederholt werden.
-4 Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
+3
+Das IB Diploma Programme oder Teile davon können nicht wiederholt werden.
+4
+Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
 des IB Diploma Programmes nicht erfüllt, wird einer anderen Abteilung zugeteilt.
 § 30
 Aufnahme in den Lehrgang für Leistungssportlerinnen und -sportler *
-1 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
-im Rahmen der verfügbaren Plätze den Lehrgang für Leistungssportlerinnen und
--sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen. *
-
-3.6. Aufnahme ins Hospitium und Übertritt ins Definitivum
-§ 31
-Hospitantinnen und Hospitanten
-1 Hospitantinnen und Hospitanten besuchen den Unterricht gemäss den vereinbarten
-Bedingungen für eine im Voraus festgelegte Zeitspanne. Anders als in höheren Klassen können als Hospitantinnen und Hospitanten in eine 1. Klasse nur Personen aufgenommen werden, welche die Sekundarstufe I nicht oder nicht regulär durchlaufen haben.
-2 Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schülerinnen und Schüler definitiv aufgenommen werden und eine der ordentlichen Ausbildungen an den Mittelschulen absolvieren.
+1
+Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
+im Rahmen der verfügbaren Plätze den Lehrgang für Leistungssportlerinnen und sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen. *
 
 8
 
 423.123
-3 Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Ent-
-
-scheid.
+3.6. Aufnahme ins Hospitium und Übertritt ins Definitivum
+§ 31
+Hospitantinnen und Hospitanten
+1
+Hospitantinnen und Hospitanten besuchen den Unterricht gemäss den vereinbarten
+Bedingungen für eine im Voraus festgelegte Zeitspanne. Anders als in höheren Klassen können als Hospitantinnen und Hospitanten in eine 1. Klasse nur Personen aufgenommen werden, welche die Sekundarstufe I nicht oder nicht regulär durchlaufen
+haben.
+2
+Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schülerinnen und Schüler definitiv aufgenommen werden und eine der ordentlichen Ausbildungen an den Mittelschulen absolvieren.
+3
+Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Entscheid.
 
 3.7. Aufnahme und Übertritt im Laufe des Lehrgangs
 § 32
 Aufnahme von Schülerinnen und Schülern im Laufe des Lehrgangs
-1 Schülerinnen und Schüler, die gestützt auf § 4 Abs. 3 des Mittelschuldekrets eintreten, behalten ihren bisherigen Promotionsstatus bei.
-2 Über die provisorische oder definitive Aufnahme übriger Bewerberinnen und Bewerber entscheidet die Schulleitung und eröffnet den Entscheid.
+1
+Schülerinnen und Schüler, die gestützt auf § 4 Abs. 3 des Mittelschuldekrets eintreten, behalten ihren bisherigen Promotionsstatus bei.
+2
+Über die provisorische oder definitive Aufnahme übriger Bewerberinnen und Bewerber entscheidet die Schulleitung und eröffnet den Entscheid.
 § 33
 
 Übertritt vom Gymnasium in die Handels-, Informatik- oder Fachmittelschule
-1 Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden, sind berechtigt, im Laufe des ersten Schuljahrs in die Handels-, Informatik- oder Fachmittelschule überzutreten. *
-2 Die übertretenden Schülerinnen und Schüler werden definitiv in die Handels-, Informatik- oder Fachmittelschule aufgenommen. *
+1
+Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden, sind berechtigt, im Laufe des ersten Schuljahrs in die Handels-, Informatik- oder Fachmittelschule überzutreten. *
+2
+Die übertretenden Schülerinnen und Schüler werden definitiv in die Handels-, Informatik- oder Fachmittelschule aufgenommen. *
 
 3.8. Aufnahme in Fachmaturitätslehrgänge
 § 33a * Allgemeines
-1 Die Aufnahme in einen Fachmaturitätslehrgang erfolgt in der Regel unmittelbar
-nach Erwerb des Fachmittelschulausweises. In begründeten Fällen kann die Schulleitung die Aufnahme nach einem Unterbruch von höchstens zwei Jahren seit dem Erwerb des Fachmittelschulausweises gestatten.
-§ 34
-Aufnahme in den Fachmaturitätslehrgang Pädagogik
-1 In den Fachmaturitätslehrgang Pädagogik wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Pädagogik oder den Fachmittelschulausweis in einem andern Berufsfeld erworben hat und während zwei Jahren Pädagogik/Psychologie als
-berufsfeldbezogenes Fach oder Freifach belegt sowie die selbstständige Arbeit absolviert hat, die thematisch sowohl im eigenen Berufsfeldbereich als auch im Bereich
-Pädagogik angesiedelt ist. *
-2…*
+1
+Die Aufnahme in einen Fachmaturitätslehrgang erfolgt in der Regel unmittelbar
+nach Erwerb des Fachmittelschulausweises. In begründeten Fällen kann die Schulleitung die Aufnahme nach einem Unterbruch von höchstens zwei Jahren seit dem
+Erwerb des Fachmittelschulausweises gestatten.
 
 9
 
 423.123
+§ 34
+Aufnahme in den Fachmaturitätslehrgang Pädagogik
+1
+In den Fachmaturitätslehrgang Pädagogik wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Pädagogik oder den Fachmittelschulausweis in einem
+andern Berufsfeld erworben hat und während zwei Jahren Pädagogik/Psychologie
+als berufsfeldbezogenes Fach oder Freifach belegt sowie die selbstständige Arbeit
+absolviert hat, die thematisch sowohl im eigenen Berufsfeldbereich als auch im Bereich Pädagogik angesiedelt ist. *
+2
+…*
 § 35
 
 Aufnahme in den Fachmaturitätslehrgang Gesundheit/Naturwissenschaften *
-1 In den Fachmaturitätslehrgang Gesundheit/Naturwissenschaften wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Gesundheit/Naturwissenschaften oder den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und
-während zwei Jahren Pädagogik/Psychologie als berufsfeldbezogenes Fach oder Freifach belegt sowie die selbstständige Arbeit absolviert hat, die thematisch sowohl im
-eigenen Berufsfeldbereich als auch im Bereich Gesundheit/Naturwissenschaften angesiedelt ist. *
-2 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF an der Höheren Fachschule Gesundheit und Soziales Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerwähnten
-Bildungsgänge erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang aufgenommen zu werden.
+1
+In den Fachmaturitätslehrgang Gesundheit/Naturwissenschaften wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Gesundheit/Naturwissenschaften oder den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und
+während zwei Jahren Pädagogik/Psychologie als berufsfeldbezogenes Fach oder
+Freifach belegt sowie die selbstständige Arbeit absolviert hat, die thematisch sowohl
+im eigenen Berufsfeldbereich als auch im Bereich Gesundheit/Naturwissenschaften
+angesiedelt ist. *
+2
+Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Pflege HF
+oder Operationstechnik HF an der Höheren Fachschule Gesundheit und Soziales absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerwähnten Bildungsgänge erfolgreich durchlaufen haben, um in
+den Fachmaturitätslehrgang aufgenommen zu werden. *
 § 36
 Aufnahme in den Fachmaturitätslehrgang Soziale Arbeit
-1 In den Fachmaturitätslehrgang Soziale Arbeit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Soziale Arbeit oder den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren Pädagogik/Psychologie als berufsfeldbezogenes Fach oder Freifach belegt sowie die selbstständige Arbeit absolviert hat, die thematisch sowohl im eigenen Berufsfeldbereich als auch im
-Bereich Soziale Arbeit angesiedelt ist. *
-2 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Sozialpädagogin/Sozialpädagoge HF an der Höheren Fachschule Gesundheit und Soziales Aarau
-absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen haben, um in den
-Fachmaturitätslehrgang aufgenommen zu werden.
-§ 37
-
-Aufnahme in den Fachmaturitätslehrgang Kommunikation und Information *
-1 In den Fachmaturitätslehrgang Kommunikation und Information wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Kommunikation und Information oder den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und
-während mindestens einem Jahr Medienkunde als berufsfeldbezogenes Fach oder
-Freifach belegt sowie die selbstständige Arbeit absolviert hat, die thematisch sowohl
-im eigenen Berufsfeldbereich als auch im Bereich Kommunikation und Information
-angesiedelt ist. *
+1
+In den Fachmaturitätslehrgang Soziale Arbeit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Soziale Arbeit oder den Fachmittelschulausweis in
+einem anderen Berufsfeld erworben hat und während zwei Jahren Pädagogik/
+Psychologie als berufsfeldbezogenes Fach oder Freifach belegt sowie die selbstständige Arbeit absolviert hat, die thematisch sowohl im eigenen Berufsfeldbereich als
+auch im Bereich Soziale Arbeit angesiedelt ist. *
+2
+Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs
+Sozialpädagogik HF an der Höheren Fachschule Gesundheit und Soziales absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren
+zum vorerwähnten Bildungsgang erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang aufgenommen zu werden. *
 
 10
 
 423.123
+§ 37
+
+Aufnahme in den Fachmaturitätslehrgang Kommunikation und Information *
+1
+In den Fachmaturitätslehrgang Kommunikation und Information wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Kommunikation und Information oder den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und
+während mindestens einem Jahr Medienkunde als berufsfeldbezogenes Fach oder
+Freifach belegt sowie die selbstständige Arbeit absolviert hat, die thematisch sowohl
+im eigenen Berufsfeldbereich als auch im Bereich Kommunikation und Information
+angesiedelt ist. *
 § 38
 Aufnahme in den Fachmaturitätslehrgang Gestaltung und Kunst *
-1 In den Fachmaturitätslehrgang Gestaltung und Kunst wird aufgenommen, wer einen
-Fachmittelschulausweis erworben und das Aufnahmeverfahren in das gestalterische
-Propädeutikum an der Schule für Gestaltung Aargau erfolgreich durchlaufen hat oder
-einen Fachmittelschulausweis im Berufsfeld Gestaltung und Kunst erworben hat und
-über eine Praktikumsstelle im Bereich Gestaltung oder Kunst verfügt. *
+1
+In den Fachmaturitätslehrgang Gestaltung und Kunst wird aufgenommen, wer
+einen Fachmittelschulausweis erworben und das Aufnahmeverfahren in das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich durchlaufen
+hat oder einen Fachmittelschulausweis im Berufsfeld Gestaltung und Kunst erworben hat und über eine Praktikumsstelle im Bereich Gestaltung oder Kunst verfügt. *
 
 4. Lehrpersonen und weitere Mitarbeitende
 § 39
 Abteilungslehrperson
-1 Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungslehrperson ein.
-2 Die Aufgaben als Abteilungslehrperson umfassen insbesondere die Betreuung der
+1
+Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungslehrperson ein.
+2
+Die Aufgaben als Abteilungslehrperson umfassen insbesondere die Betreuung der
 Abteilung und der Schülerinnen und Schüler, den Kontakt zu den Eltern und deren
 Beratung sowie organisatorische und administrative Arbeiten.
 § 40
 Weitere Mitarbeitende
-1 Für die Verwaltung und den Betrieb verfügt die Schule über administrative und technische Mitarbeitende. Sie sind der Rektorin beziehungsweise dem Rektor unterstellt.
-2 Die Rektorin beziehungsweise der Rektor erlässt Pflichtenhefte für die Aufgaben
+1
+Für die Verwaltung und den Betrieb verfügt die Schule über administrative und
+technische Mitarbeitende. Sie sind der Rektorin beziehungsweise dem Rektor unterstellt.
+2
+Die Rektorin beziehungsweise der Rektor erlässt Pflichtenhefte für die Aufgaben
 und Pflichten dieser Mitarbeitenden.
-
-5. Lehrpersonenkonferenz
-5.1. Gesamtkonferenz
-§ 41
-Organisation
-1 Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der Gesamtkonferenz.
-2 Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, wenn es
-die Geschäfte erfordern oder auf Begehren von mindestens einem Viertel der Konferenzmitglieder. Über die Sitzung ist ein Protokoll zu führen. Die Teilnahme ist für die
-Mitglieder obligatorisch.
-3 Die Delegation der Schülerorganisation wird zu allen Geschäften eingeladen. Davon
-ausgenommen sind Geschäfte, die Disziplinarfälle und personelle Entscheide betreffen.
 
 11
 
 423.123
+5. Lehrpersonenkonferenz
+5.1. Gesamtkonferenz
+§ 41
+Organisation
+1
+Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der Gesamtkonferenz.
+2
+Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, wenn es
+die Geschäfte erfordern oder auf Begehren von mindestens einem Viertel der Konferenzmitglieder. Über die Sitzung ist ein Protokoll zu führen. Die Teilnahme ist für
+die Mitglieder obligatorisch.
+3
+Die Delegation der Schülerorganisation wird zu allen Geschäften eingeladen. Davon ausgenommen sind Geschäfte, die Disziplinarfälle und personelle Entscheide
+betreffen.
 § 42
 Aufgaben und Befugnisse
-1 Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin beziehungsweise vom Rektor zugewiesen oder die von der Lehrerschaft eingebracht werden.
-2 Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
+1
+Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin beziehungsweise vom Rektor zugewiesen oder die von der Lehrerschaft eingebracht werden.
+2
+Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 
 5.2. Konferenzausschuss
 § 43
 Konferenzausschuss
-1 Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich aus
-drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn herangetragen werden.
+1
+Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich
+aus drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn herangetragen werden.
 
 5.3. Abteilungskonferenz
 § 44
 Abteilungskonferenz
-1 Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungslehrperson einberufen, die den Vorsitz führt.
-2 Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen Fächern abzustimmen und erzieherische Fragen zu behandeln.
-3 Sie behandelt im Übrigen die ihr von der Schulleitung vorgelegten Geschäfte.
-
-5.4. Promotionskonferenz
-§ 45
-Promotionskonferenz
-1 Alle am Unterricht einer Abteilung beteiligten Lehrpersonen sowie ein Mitglied der
-Schulleitung bilden die Promotionskonferenz. Bei Bedarf können weitere Lehrpersonen zugezogen werden.
-2 Das Mitglied der Schulleitung oder die Abteilungslehrperson leitet die Promotionskonferenz.
-3 Die Promotionsentscheide werden von der am Unterricht der Abteilung beteiligten
-Lehrpersonen gefällt.
-
+1
+Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungslehrperson einberufen, die den Vorsitz führt.
+2
+Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen
+Fächern abzustimmen und erzieherische Fragen zu behandeln.
+3
+Sie behandelt im Übrigen die ihr von der Schulleitung vorgelegten Geschäfte.
 12
 
 423.123
+5.4. Promotionskonferenz
+§ 45
+Promotionskonferenz
+1
+Alle am Unterricht einer Abteilung beteiligten Lehrpersonen sowie ein Mitglied
+der Schulleitung bilden die Promotionskonferenz. Bei Bedarf können weitere Lehrpersonen zugezogen werden.
+2
+Das Mitglied der Schulleitung oder die Abteilungslehrperson leitet die Promotionskonferenz.
+3
+Die Promotionsentscheide werden von der am Unterricht der Abteilung beteiligten
+Lehrpersonen gefällt.
+
 5.5. Fachschaftskonferenz und Konferenz der
 Fachschaftsvorsitzenden
 § 46
 Fachschaftskonferenz
-1 Für jedes Fach oder eine Fächergruppe besteht eine Fachschaftskonferenz. Sie setzt
-sich aus allen Lehrpersonen zusammen, die das jeweilige Fach unterrichten. Die Rektorin beziehungsweise der Rektor bestimmt die Lehrperson, die den Vorsitz einnimmt. Im Übrigen konstituiert sich die Fachschaftskonferenz selbst.
-2 Sie behandelt unterrichtsbezogene Fragen aus ihrem Fachbereich sowie die ihr von
+1
+Für jedes Fach oder eine Fächergruppe besteht eine Fachschaftskonferenz. Sie setzt
+sich aus allen Lehrpersonen zusammen, die das jeweilige Fach unterrichten. Die
+Rektorin beziehungsweise der Rektor bestimmt die Lehrperson, die den Vorsitz einnimmt. Im Übrigen konstituiert sich die Fachschaftskonferenz selbst.
+2
+Sie behandelt unterrichtsbezogene Fragen aus ihrem Fachbereich sowie die ihr von
 der Schulleitung zugewiesenen Geschäfte.
 § 47
 Konferenz der Fachschaftsvorsitzenden
-1 Die Konferenz der Fachschaftsvorsitzenden, die sich aus den Vorsitzenden der
-Fachschaftskonferenzen zusammensetzt, wird von der Rektorin beziehungsweise dem
-Rektor einberufen. Die Rektorin beziehungsweise der Rektor bestimmt den Vorsitz.
-Im Übrigen konstituiert sich die Konferenz selbst.
-2 Sie behandelt die ihr von der Rektorin beziehungsweise dem Rektor zugewiesenen
+1
+Die Konferenz der Fachschaftsvorsitzenden, die sich aus den Vorsitzenden der
+Fachschaftskonferenzen zusammensetzt, wird von der Rektorin beziehungsweise
+dem Rektor einberufen. Die Rektorin beziehungsweise der Rektor bestimmt den
+Vorsitz. Im Übrigen konstituiert sich die Konferenz selbst.
+2
+Sie behandelt die ihr von der Rektorin beziehungsweise dem Rektor zugewiesenen
 Themen.
 
 5.6. Konferenztermine
 § 48
 Konferenztermine
-1 Alle Konferenzen mit Ausnahme der Promotionskonferenz finden ausserhalb der
+1
+Alle Konferenzen mit Ausnahme der Promotionskonferenz finden ausserhalb der
 Unterrichtszeit statt.
-
-6. Organe der einzelnen Schule
-6.1. Schulleitung
-§ 49
-Aufgaben und Kompetenzen
-1 Die Aufgaben und Kompetenzen der Rektorin beziehungsweise des Rektors und der
-weiteren Mitglieder der Schulleitung ergeben sich im Wesentlichen aus dem Berufsauftrag der Schulleitung und den vereinbarten Pflichtenheften.
 
 13
 
 423.123
+6. Organe der einzelnen Schule
+6.1. Schulleitung
+§ 49
+Aufgaben und Kompetenzen
+1
+Die Aufgaben und Kompetenzen der Rektorin beziehungsweise des Rektors und
+der weiteren Mitglieder der Schulleitung ergeben sich im Wesentlichen aus dem
+Berufsauftrag der Schulleitung und den vereinbarten Pflichtenheften.
+
 6.2. Schulkommission
 § 50
 Organisation
-1 Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern beschränkt.
-2 Die Schulkommission wird von der Präsidentin beziehungsweise vom Präsidenten
+1
+Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern beschränkt.
+2
+Die Schulkommission wird von der Präsidentin beziehungsweise vom Präsidenten
 zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder auf Begehren von
 mindestens einem Drittel der Mitglieder. Die Sitzungen sind durch eine Vertretung
 der Schule zu protokollieren.
-3 Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der Präsident
+3
+Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der Präsident
 den Stichentscheid.
-4 Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
+4
+Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
 § 51
 Aufgaben und Kompetenzen
-1 Die Schulkommission ist insbesondere zuständig für die
+1
+Die Schulkommission ist insbesondere zuständig für die
 a)
 Beratung der Schulleitung bei grundsätzlichen Geschäften und im Personalwesen,
 b)
@@ -500,47 +608,54 @@ Unterstützung der Schulleitung in Fragen der Schulführung, der Schulentwicklun
 c)
 Mitwirkung im Verfahren zur Anstellung der Rektorin beziehungsweise des
 Rektors und der übrigen Schulleitungsmitglieder.
-2 Die Schulkommission wird durch die Schulleitung regelmässig insbesondere über
+2
+Die Schulkommission wird durch die Schulleitung regelmässig insbesondere über
 Planungen, Ergebnisse, Problemstellungen und Massnahmen informiert.
-3 Sie kann dem BKS in allen mit der Schule zusammenhängenden Fragen Anträge zur
-Prüfung unterbreiten.
-
-7. Schulübergreifende Organe
-7.1. Rektorenkonferenz
-§ 52
-Organisation
-1 Die Rektorinnen und Rektoren der aargauischen Mittelschulen bilden die Rektorenkonferenz. *
-2 Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte
-Ansprechperson des BKS. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und der vorgesetzten Behörde.
-3 Eine Vertreterin beziehungsweise ein Vertreter des BKS hat Einsitz in der Rektorenkonferenz.
+3
+Sie kann dem BKS in allen mit der Schule zusammenhängenden Fragen Anträge
+zur Prüfung unterbreiten.
 
 14
 
 423.123
+7. Schulübergreifende Organe
+7.1. Rektorenkonferenz
+§ 52
+Organisation
+1
+Die Rektorinnen und Rektoren der aargauischen Mittelschulen bilden die Rektorenkonferenz. *
+2
+Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte Ansprechperson des BKS. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und der vorgesetzten Behörde.
+3
+Eine Vertreterin beziehungsweise ein Vertreter des BKS hat Einsitz in der Rektorenkonferenz.
 § 53
 Aufgaben und Befugnisse
-1 Neben den der Rektorenkonferenz in § 46 des Mittelschuldekrets übertragenen Aufgaben und Befugnissen ist sie insbesondere zuständig für die
+1
+Neben den der Rektorenkonferenz in § 46 des Mittelschuldekrets übertragenen
+Aufgaben und Befugnissen ist sie insbesondere zuständig für die
 a)
-jährliche Erarbeitung der notwendigen Unterlagen für eine optimale Abteilungsplanung und von Entscheidgrundlagen für die Zuteilung von Schülerinnen
-und Schülern gemäss § 5 des Mittelschuldekrets zuhanden des BKS,
+jährliche Erarbeitung der notwendigen Unterlagen für eine optimale Abteilungsplanung und von Entscheidgrundlagen für die Zuteilung von Schülerinnen und Schülern gemäss § 5 des Mittelschuldekrets zuhanden des BKS,
 b)
 Orientierung des BKS über die Entwicklungstendenzen an den Mittelschulen,
 c)
 Behandlung der ihr vom BKS zugewiesenen Geschäfte,
 d)
 Mitarbeit an den Schwerpunkten der Qualitätsentwicklung für alle Schulen.
-2 Die Rektorenkonferenz nimmt Stellung zu wichtigen bildungspolitischen Fragen der
-Sekundarstufe II.
+2
+Die Rektorenkonferenz nimmt Stellung zu wichtigen bildungspolitischen Fragen
+der Sekundarstufe II.
 
 7.2. Kantonale Mittelschulkommission
 § 54
 Organisation
-1 Die Kantonale Mittelschulkommission wird von ihrer Präsidentin beziehungsweise
+1
+Die Kantonale Mittelschulkommission wird von ihrer Präsidentin beziehungsweise
 ihrem Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder
 auf Begehren aus dem Kreis ihrer Mitglieder.
 § 55
 Aufgaben und Befugnisse
-1 Neben den der Kantonalen Mittelschulkommission in § 47 des Mittelschuldekrets
+1
+Neben den der Kantonalen Mittelschulkommission in § 47 des Mittelschuldekrets
 übertragenen Aufgaben und Befugnissen ist sie als beratende Kommission des BKS
 zuständig für
 a)
@@ -549,44 +664,52 @@ b)
 die Erarbeitung von Richtlinien zur Aufgabenerfüllung der Schulkommissionen,
 c)
 die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
-
-8. Übergangs- und Schlussbestimmungen
-§ 56
-1…*
-2…*
-3
-…*
-4…*
-5…*
-6…*
-7…*
-8…*
-9…*
-
-Übergangsbestimmungen
-
 15
 
 423.123
-10 Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule im Be-
-
-reich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die
+8. Übergangs- und Schlussbestimmungen
+§ 56
+Übergangsbestimmungen
+1
+…*
+2
+…*
+3
+…*
+4
+…*
+5
+…*
+6
+…*
+7
+…*
+8
+…*
+9
+…*
+10
+Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die
 Stundentafel gemäss Anhang 15 und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts, sofern sie dies wünschen. *
-10bis Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule vor
+10bis
+Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule vor
 dem Schuljahr 2018/19 begonnen haben, gelten die Stundentafel gemäss Anhang 15
 und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts. *
-11 … *
-12 … *
+11
+…*
+12
+…*
 13
 Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule ab
 Beginn des Schuljahrs 2015/16 und vor dem Schuljahr 2019/20 begonnen haben, gilt
 die Stundentafel gemäss Anhang 13a. *
-14 In den Schuljahren 2023/24 und 2024/25 erfolgt der organisatorische und personelle
-Aufbau der Kantonsschule Stein. Der Schulbetrieb wird erst ab Schuljahr 2025/26
-aufgenommen. *
+14
+In den Schuljahren 2023/24 und 2024/25 erfolgt der organisatorische und personelle Aufbau der Kantonsschule Stein. Der Schulbetrieb wird erst ab Schuljahr
+2025/26 aufgenommen. *
 § 57
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
+1
+Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 
 Aarau, 3. Juni 2015
 
@@ -599,8 +722,10 @@ GRÜNENFELDER
 16
 
 423.123
+
 Änderungstabelle - Nach Beschluss
 Beschluss
+03.06.2015
 28.10.2015
 28.10.2015
 28.10.2015
@@ -655,10 +780,6 @@ Beschluss
 29.08.2018
 29.08.2018
 29.08.2018
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
 15.05.2019
 15.05.2019
 15.05.2019
@@ -667,6 +788,7 @@ Beschluss
 15.05.2019
 
 Inkrafttreten
+01.07.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -717,10 +839,6 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -733,6 +851,7 @@ Inkrafttreten
 01.08.2019
 
 Element
+Erlass
 § 56 Abs. 6
 § 56 Abs. 7
 § 56 Abs. 8
@@ -793,12 +912,9 @@ Anhang 13b
 § 56 Abs. 6
 § 56 Abs. 7
 § 56 Abs. 11
-§ 56 Abs. 12
-Anhang 01a
-Anhang 02
-Anhang 03
 
 Änderung
+Erstfassung
 eingefügt
 eingefügt
 eingefügt
@@ -859,12 +975,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 AGS Fundstelle
+2015/6-03
 2016/3-03
 2016/3-03
 2016/3-03
@@ -919,10 +1032,6 @@ AGS Fundstelle
 2019/3-04
 2019/3-04
 2019/3-04
-2019/3-14
-2019/3-14
-2019/3-14
-2019/3-14
 2019/3-14
 2019/3-14
 2019/3-14
@@ -934,6 +1043,10 @@ AGS Fundstelle
 
 423.123
 Beschluss
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
 15.05.2019
 15.05.2019
 15.05.2019
@@ -1014,6 +1127,10 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1058,6 +1175,10 @@ Inkrafttreten
 01.08.2022
 
 Element
+§ 56 Abs. 12
+Anhang 01a
+Anhang 02
+Anhang 03
 Anhang 04
 Anhang 05
 Anhang 06
@@ -1120,29 +1241,18 @@ Anhang 18
 Anhang 19
 
 27.10.2021
-27.10.2021
 
-01.08.2022
 01.08.2022
 
 Anhang 20
-Anhang 21
-
-27.10.2021
-
-01.08.2022
-
-Anhang 22
-
-04.05.2022
-
-01.08.2022
-
-§ 6 Abs. 1
 
 18
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1204,11 +1314,12 @@ eingefügt
 Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
-Name und Inhalt geändert
-Name und Inhalt geändert
-geändert
 
 AGS Fundstelle
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
 2019/3-14
 2019/3-14
 2019/3-14
@@ -1270,28 +1381,40 @@ AGS Fundstelle
 2022/10-04
 2022/10-04
 2022/10-04
-2022/10-04
-2022/10-04
-2022/12-06
 
 423.123
 Beschluss
-04.05.2022
-04.05.2022
-04.05.2022
-04.05.2022
-04.05.2022
-04.05.2022
+27.10.2021
 
 Inkrafttreten
 01.08.2022
+
+Element
+Anhang 21
+
+27.10.2021
+
+01.08.2022
+
+Anhang 22
+
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+04.05.2022
+
+01.08.2022
+01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
 01.08.2022
 
-Element
+§ 6 Abs. 1
 § 30
 § 30 Abs. 1
 § 52 Abs. 1
@@ -1319,6 +1442,10 @@ Anhang 03b
 13.12.2023
 13.12.2023
 22.05.2024
+05.06.2024
+05.06.2024
+05.06.2024
+05.06.2024
 
 01.08.2022
 01.08.2022
@@ -1340,6 +1467,10 @@ Anhang 03b
 01.08.2024
 01.08.2024
 01.08.2024
+15.09.2024
+15.09.2024
+15.09.2024
+15.09.2024
 
 Anhang 03c
 Anhang 05
@@ -1361,8 +1492,15 @@ Anhang 16a
 § 13 Abs. 1bis
 Anhang 01b
 Anhang 12c
+§ 35 Abs. 2
+§ 36 Abs. 2
+Anhang 19
+Anhang 20
 
 Änderung
+Name und Inhalt geändert
+Name und Inhalt geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1389,8 +1527,15 @@ Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2022/10-04
+2022/10-04
+2022/12-06
 2022/12-05
 2022/12-05
 2022/12-06
@@ -1417,12 +1562,18 @@ AGS Fundstelle
 2024/03-07
 2024/03-07
 2024/05-06
+2024/07-03
+2024/07-03
+2024/07-03
+2024/07-03
 
 19
 
 423.123
+
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 1, lit. cbis)
 § 1 Abs. 2, lit. c)
 § 1 Abs. 2, lit. c)
@@ -1455,7 +1606,9 @@ Element
 § 34 Abs. 2
 § 35
 § 35 Abs. 1
+§ 35 Abs. 2
 § 36 Abs. 1
+§ 36 Abs. 2
 § 37
 § 37 Abs. 1
 § 38
@@ -1481,16 +1634,11 @@ Element
 § 56 Abs. 12
 § 56 Abs. 12
 § 56 Abs. 13
-§ 56 Abs. 14
-Anhang 01
-Anhang 01a
-Anhang 01a
-Anhang 01a
-Anhang 01b
 
 20
 
 Beschluss
+03.06.2015
 10.08.2022
 27.10.2021
 15.06.2022
@@ -1523,7 +1671,9 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
+05.06.2024
 27.10.2021
+05.06.2024
 27.10.2021
 27.10.2021
 27.10.2021
@@ -1549,14 +1699,9 @@ Beschluss
 09.05.2018
 15.05.2019
 29.08.2018
-10.08.2022
-03.05.2017
-28.10.2015
-03.05.2017
-15.05.2019
-28.10.2015
 
 Inkrafttreten
+01.07.2016
 01.08.2023
 01.08.2022
 01.08.2023
@@ -1589,7 +1734,9 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+15.09.2024
 01.08.2022
+15.09.2024
 01.08.2022
 01.08.2022
 01.08.2022
@@ -1615,14 +1762,9 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2019
-01.08.2023
-01.08.2017
-01.08.2016
-01.08.2017
-01.08.2019
-01.08.2016
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 geändert
@@ -1656,6 +1798,8 @@ aufgehoben
 Titel geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
@@ -1679,16 +1823,11 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-Inhalt geändert
-Inhalt geändert
 aufgehoben
 eingefügt
 
 AGS Fundstelle
+2015/6-03
 2022/18-08
 2022/10-04
 2022/18-07
@@ -1721,7 +1860,9 @@ AGS Fundstelle
 2022/10-04
 2022/10-04
 2022/10-04
+2024/07-03
 2022/10-04
+2024/07-03
 2022/10-04
 2022/10-04
 2022/10-04
@@ -1747,15 +1888,15 @@ AGS Fundstelle
 2018/4-18
 2019/3-14
 2019/3-04
-2022/18-08
-2017/5-21
-2016/3-03
-2017/5-21
-2019/3-14
-2016/3-03
 
 423.123
 Element
+§ 56 Abs. 14
+Anhang 01
+Anhang 01a
+Anhang 01a
+Anhang 01a
+Anhang 01b
 Anhang 01b
 Anhang 01b
 Anhang 02
@@ -1768,6 +1909,12 @@ Anhang 03b
 Anhang 03b
 
 Beschluss
+10.08.2022
+03.05.2017
+28.10.2015
+03.05.2017
+15.05.2019
+28.10.2015
 03.05.2017
 13.12.2023
 28.10.2015
@@ -1780,6 +1927,12 @@ Beschluss
 04.05.2022
 
 Inkrafttreten
+01.08.2023
+01.08.2017
+01.08.2016
+01.08.2017
+01.08.2019
+01.08.2016
 01.08.2017
 01.08.2024
 01.08.2016
@@ -1840,13 +1993,6 @@ Anhang 14a
 Anhang 14b
 Anhang 14b
 Anhang 14c
-Anhang 15
-Anhang 15
-Anhang 15a
-Anhang 15a
-Anhang 15a
-Anhang 15a
-Anhang 15b
 
 04.05.2022
 28.10.2015
@@ -1896,13 +2042,6 @@ Anhang 15b
 15.05.2019
 09.05.2018
 15.05.2019
-15.05.2019
-03.05.2017
-09.05.2018
-09.05.2018
-15.05.2019
-25.09.2019
-27.10.2021
 15.05.2019
 
 01.08.2022
@@ -1954,15 +2093,14 @@ Anhang 15b
 01.08.2018
 01.08.2019
 01.08.2019
-01.08.2017
-01.08.2018
-01.08.2018
-01.08.2019
-01.08.2020
-01.08.2022
-01.08.2019
 
 Änderung
+eingefügt
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2022,15 +2160,14 @@ aufgehoben
 eingefügt
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
 
 AGS Fundstelle
+2022/18-08
+2017/5-21
+2016/3-03
+2017/5-21
+2019/3-14
+2016/3-03
 2017/5-21
 2024/03-07
 2016/3-03
@@ -2090,18 +2227,18 @@ AGS Fundstelle
 2018/4-18
 2019/3-14
 2019/3-14
-2017/5-21
-2018/4-19
-2018/4-19
-2019/3-15
-2020/9-03
-2022/10-04
-2019/3-15
 
 21
 
 423.123
 Element
+Anhang 15
+Anhang 15
+Anhang 15a
+Anhang 15a
+Anhang 15a
+Anhang 15a
+Anhang 15b
 Anhang 15b
 Anhang 15b
 Anhang 15c
@@ -2116,6 +2253,13 @@ Anhang 18
 Anhang 19
 
 Beschluss
+03.05.2017
+09.05.2018
+09.05.2018
+15.05.2019
+25.09.2019
+27.10.2021
+15.05.2019
 25.09.2019
 27.10.2021
 27.10.2021
@@ -2130,6 +2274,13 @@ Beschluss
 27.10.2021
 
 Inkrafttreten
+01.08.2017
+01.08.2018
+01.08.2018
+01.08.2019
+01.08.2020
+01.08.2022
+01.08.2019
 01.08.2020
 01.08.2022
 01.08.2022
@@ -2143,13 +2294,19 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 
+Anhang 19
+Anhang 20
 Anhang 20
 Anhang 21
 
+05.06.2024
 27.10.2021
+05.06.2024
 27.10.2021
 
+15.09.2024
 01.08.2022
+15.09.2024
 01.08.2022
 
 Anhang 22
@@ -2196,6 +2353,13 @@ Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -2203,6 +2367,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
@@ -2217,6 +2383,13 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2017/5-21
+2018/4-19
+2018/4-19
+2019/3-15
+2020/9-03
+2022/10-04
+2019/3-15
 2020/9-03
 2022/10-04
 2022/10-04
@@ -2229,7 +2402,9 @@ AGS Fundstelle
 2020/9-08
 2022/10-04
 2022/10-04
+2024/07-03
 2022/10-04
+2024/07-03
 2022/10-04
 2022/10-04
 2017/5-21
@@ -107481,12 +107656,10 @@ Gymnasium
 Dezember 2012
 Stand August 2022
 
-Kantonsschule Wohlen
-Allmendstrasse 26, 5610 Wohlen
-T 056 618 49 94, info@kswo.ch
-www.kanti-wohlen.ch
+Kantonsschule Wohlen I Allmendstrasse 26 I 5610 Wohlen
+T 056 618 49 94 I info@kswo.ch I www.kanti-wohlen.ch
 
-16. Februar 2022
+9. Dezember 2024
 
 Inhaltsverzeichnis
 Grundlagenfach Bildnerisches Gestalten
@@ -107495,183 +107668,183 @@ Grundlagenfach Bildnerisches Gestalten
 
 Schwerpunktfach Bildnerisches Gestalten
 
-9
+10
 
 Ergänzungsfach Bildnerisches Gestalten
 
-13
+14
 
 Grundlagenfach Biologie
 
-15
+16
 
 Ergänzungsfach Biologie
 
-20
+21
 
 Grundlagenfach Chemie
 
-22
+23
 
 Ergänzungsfach Chemie
 
-30
+31
 
 Schwerpunktfach Biologie und Chemie
 
-33
+34
 
 Grundlagenfach Deutsch
 
-42
+43
 
 Grundlagenfach Englisch
 
-47
+48
 
 Grundlagenfach Französisch
 
-57
+58
 
 Schwerpunktfach Französisch
 
-65
+66
 
 Grundlagenfach Geografie
 
-68
+69
 
 Ergänzungsfach Geografie
 
-72
+73
 
 Grundlagenfach Geschichte
 
-74
+75
 
 Ergänzungsfach Geschichte
 
-81
+82
 
 Obligatorisches Fach Informatik (bisher)
 
-83
+84
 
 Obligatorisches Fach Informatik (neu)
 
-90
+91
 
 Ergänzungsfach Informatik
 
-97
+98
 
 Grundlagenfach Instrument
 
-100
+101
 
 Schwerpunktfach Instrument
 
-104
+105
 
 Ergänzungsfach Instrument
 
-106
+107
 
 Grundlagenfach Italienisch
 
-108
+109
 
 Schwerpunktfach Italienisch
 
-114
+115
 
 Schwerpunktfach Latein
 
-117
+118
 
 Grundlagenfach Mathematik
 
-120
+121
 
 Ergänzungsfach Mathematik
 
-130
+131
 
 Grundlagenfach Musik
 
-133
+134
 
 Schwerpunktfach Musik
 
-137
+138
 
 Ergänzungsfach Musik
 
-141
+142
 
 Ergänzungsfach Pädagogik und Psychologie
 
-142
+143
 
 Ergänzungsfach Philosophie
 
-145
+146
 
 Schwerpunktfach Philosophie/Pädagogik/Psychologie
 
-148
+149
 
 Grundlagenfach Physik
 
-155
+156
 
 Ergänzungsfach Physik
 
-160
+161
 
 Schwerpunktfach Physik und Anwendungen der Mathematik
 
-162
+164
 
 Ergänzungsfach Religion
 
-168
+170
 
 Schwerpunktfach Spanisch
 
-172
+174
 
 Freifach Spanisch
 
-176
+178
 
 Grundlagenfach Sport
 
-178
+180
 
 Ergänzungsfach Sport
 
-186
+188
 
 Grundlagenfach Wirtschaft und Recht
 
-188
+190
 
 Schwerpunktfach Wirtschaft und Recht
 
-191
+193
 
 Ergänzungsfach Wirtschaft und Recht
 
-195
+197
 
 Richtlinien Projektunterricht
 
-197
+199
 
 Richtlinien Maturaarbeit
 
-200
+202
 
 Grundlagenfach Bildnerisches Gestalten
 A. STUNDENDOTATION
@@ -107709,12 +107882,11 @@ Die Schülerinnen und Schüler können
 
 − Punkt, Linie, Fläche, Tonwert
 
-− innerhalb einer bildnerischen Technik verschiedene
-Anwendungsmöglichkeiten entdecken.
-− Bilder aus der Vorstellung und Objekte nach Beobachtung linear und mit Tonwerten differenziert wiedergeben.
+− innerhalb einer bildnerischen Technik verschiedene Anwendungsmöglichkeiten entdecken.
+− Bilder aus der Vorstellung und Objekte nach Beobachtung linear und mit Tonwerten differenziert
+wiedergeben.
 − einfache Kompositionsprinzipien auf der Bildfläche anwenden.
-− Assoziation und Zufälle im eigenen Entwurfsprozess
-nutzen.
+− Assoziation und Zufälle im eigenen Entwurfsprozess nutzen.
 
 − Komposition
 − Entwerfen
@@ -107730,10 +107902,10 @@ Die Schülerinnen und Schüler können
 − Farbauftrag
 − Farbkontraste
 
-− Wirkungen von Farbkombinationen beschreiben
-und selber erzielen.
-− die sieben Farbkontraste nach J. Itten erkennen und
-anwenden.
+− Wirkungen von Farbkombinationen
+beschreiben und selber erzielen.
+− die sieben Farbkontraste nach J. Itten
+erkennen und anwenden.
 − verschiedene Farbauftragsarten wie pastos,
 deckend, lasierend anwenden.
 − eigene Vorlieben für Farben benennen und
@@ -107750,10 +107922,10 @@ Die Schülerinnen und Schüler können
 − Plastik und/oder Skulptur
 − Raumdarstellung
 
-− die additive und/oder subtraktive Technik kennen
-und anwenden.
-− elementare raumbildende Mittel auf der Bildfläche
-benennen und anwenden.
+− die additive und/oder subtraktive Technik
+kennen und anwenden.
+− elementare raumbildende Mittel auf der
+Bildfläche benennen und anwenden.
 
 4. Lerngebiet: Visuelle Kommunikation und Medien
 Grobinhalte
@@ -107763,9 +107935,9 @@ Die Schülerinnen und Schüler können
 
 − Bildsprache
 
-− Inhaltliche und formale Aspekte in Bildern sowie
-bildnerische Darstellungsarten benennen und
-anwenden.
+− Inhaltliche und formale Aspekte in Bildern
+sowie bildnerische Darstellungsarten
+benennen und anwenden.
 
 − Digitale Bilder
 
@@ -107778,9 +107950,10 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-− Bildbetrachtung
+ldbetrachtung
 
-− Bezüge zwischen Kunst und Unterricht erkennen.
+− Bezüge zwischen Kunst und Unterricht
+erkennen.
 − Konzepte nachvollziehen und ihre Eindrücke
 formulieren.
 
@@ -107801,13 +107974,14 @@ Die Schülerinnen und Schüler können
 
 − prozesshaftes Arbeiten in Einzelschritte wie
 Suchen, Ordnen, Beurteilen, Entwerfen,
-Kombinieren, Ausführen und Reflektieren und
-Dokumentieren unterteilen.
+Kombinieren, Ausführen und Reflektieren
+und Dokumentieren unterteilen.
 − Bildnerische Mittel unterscheiden und gezielt
 anwenden (z.B. Komposition, perspektivische
 Standorte etc.)
-− komplexere bildnerische Techniken wie z.B. eine
-Drucktechnik einsetzen und bewusst steuern.
+− komplexere bildnerische Techniken wie z.B.
+eine Drucktechnik einsetzen und bewusst
+steuern.
 
 2. Lerngebiet: Farbe
 Grobinhalte
@@ -107822,12 +107996,12 @@ Die Schülerinnen und Schüler können
 − Farbfunktion
 
 − Farbauftragsarten differenzieren, mit weiteren
-bildnerischen Techniken kombinieren und gezielt
-einsetzen.
+bildnerischen Techniken kombinieren und
+gezielt einsetzen.
 − Farben nach Farbrichtung, Sättigung und
 Helligkeit ordnen.
-− Aspekte der Farbenlehre an einem angewandten
-Beispiel vertiefen.
+− Aspekte der Farbenlehre an einem
+angewandten Beispiel vertiefen.
 Gegenstands- von Erscheinungs- und
 Ausdrucksfarbe, Symbolfarbe und autonomer
 Farbe unterscheiden.
@@ -107842,10 +108016,11 @@ Die Schülerinnen und Schüler können
 − Raumbildende Mittel
 − Menschlicher Körper im Raum
 
-− eine weitere räumliche Technik wie Konstruktion,
-Assemblage, Relief anwenden.
-− eine Raumsituation mit Fluchtpunktperspektive
-auf der Bildfläche wiedergeben.
+− eine weitere räumliche Technik wie
+Konstruktion, Assemblage, Relief anwenden.
+− eine Raumsituation mit
+Fluchtpunktperspektive auf der Bildfläche
+wiedergeben.
 − Den menschlischen Körper im Raum als
 Ausdrucksmittel begreifen.
 
@@ -107862,11 +108037,12 @@ Die Schülerinnen und Schüler können
 
 − Digitale Bildmedien
 
-− Wirkungsabsichten von Bildmedien einschätzen.
+− Wirkungsabsichten von Bildmedien
+einschätzen.
 − eine Information oder Aussage verständlich
 gestalterisch formulieren.
-− Kriterien zur Anordnung von Bild und Text in der
-praktischen Arbeit umsetzen.
+− Kriterien zur Anordnung von Bild und Text in
+der praktischen Arbeit umsetzen.
 − Werkzeugpalette eines digitalen Programmes
 ausprobieren (wahlweise Bildbearbeitungs-,
 Layout-, Filmschnittprogramm).
@@ -107883,25 +108059,28 @@ fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 − Definitionen von Kunst benennen und diese
 hinterfragen.
-− Die persönliche Wahrnehmung in Bezug auf Kunst
-überprüfen und begründen.
+− Die persönliche Wahrnehmung in Bezug auf
+Kunst überprüfen und begründen.
 − Bilder durch Beschreibung, Analyse und
 Interpretation erfassen.
 − ausgewählte Kunstepochen und –stile
 unterscheiden können.
-− Kunsterzeugnisse einer Epoche oder einem Stil
-zuordnen und diese Zuordnung begründen.
+− Kunsterzeugnisse einer Epoche oder einem
+Stil zuordnen und diese Zuordnung
+begründen.
 − Bilder aus vergangenen Epochen mit
-zeitgenössischer Kunst vergleichend beurteilen.
+zeitgenössischer Kunst vergleichend
+beurteilen.
 − ausgewählte Bilder vergangener Epochen und
-zeitgenössischer Kunst im Original betrachten.
+zeitgenössischer Kunst im Original
+betrachten.
 − sich offen auf Kunst und Kultur einlassen.
 
 7
 
 3. KLASSE
-In der dritten Klasse wird vermehrt in prozessorientierten Projekten gearbeitet. Es soll bei den Aufgabenstellungen darauf geachtet werden, dass die Schülerinnen und Schüler ihre gestalterischen Grundlagen in allen
-Lerngebieten weiter ausbauen und Gelerntes transferieren können.
+In der dritten Klasse wird vermehrt in prozessorientierten Projekten gearbeitet. Es soll bei den Aufgabenstellungen darauf geachtet werden, dass die Schülerinnen und Schüler ihre gestalterischen
+Grundlagen in allen Lerngebieten weiter ausbauen und Gelerntes transferieren können.
 
 1. Lerngebiete: Erweiterte Gestaltungsprozesse: Bild / Farbe / Raum und Körper
 Grobinhalte
@@ -107912,20 +108091,23 @@ Die Schülerinnen und Schüler können
 − wahrnehmen und verstehen
 − planen und gestalten
 
-− sich orientieren und sich definieren
+− sich orientieren und sich
+definieren
 
-− bildnerische Mittel in der eigenen Gestaltung
-reflektiert anwenden
+− bildnerische Mittel in der eigenen
+Gestaltung reflektiert anwenden
 − verschiedene bildnerische Techniken und
-Materialien in ihren Eigenheiten einschätzen und
-angemessen und zweckgerichtet einsetzen.
-− Gesehenes und Erfahrenes in andere ästhetische
-Ausdrucksformen übersetzen.
+Materialien in ihren Eigenheiten einschätzen
+und angemessen und zweckgerichtet
+einsetzen.
+− Gesehenes und Erfahrenes in andere
+ästhetische Ausdrucksformen übersetzen.
 − Vertrauen in die eigenen gestalterischen
-Fähigkeiten erwerben und diese in konkreten
-Situationen produktiv anwenden.
-− eine selbstständig geplante Arbeit realisieren,
-dokumentieren, präsentieren und reflektieren.
+Fähigkeiten erwerben und diese in
+konkreten Situationen produktiv anwenden.
+− eine selbstständig geplante Arbeit
+realisieren, dokumentieren, präsentieren
+und reflektieren.
 
 2. Lerngebiete: Visuelle Kommunikation und Medien / Kunst
 Grobinhalte
@@ -107933,29 +108115,38 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-− Fotografie oder Animation oder Film
+− Fotografie oder Animation oder
+Film
 
 − Bildbearbeitung
 − Film
 − Zeitgenössische Kunst und Kultur
 
-− Menschen und Objekte mit Wirkungsabsichten
-inszenieren und abbilden.
-− Grundlagen der Aufnahmetechnik in Fotografie
-oder Film verstehen und anwenden.
-− Bildmanipulationen erkennen, kritisch beurteilen
-und Sehkonventionen hinterfragen.
-− Filmsprachliche Mittel erkennen und benennen.
-− Sich differenziert zu inhaltichen und formalen
-Gesichtspunkten zeitgenössischer Werke
-äussern.
-− Eigene Interessen und Standpunkte in Bezug auf
-künstlerische und kulturelle Erzeugnisse
+− Menschen und Objekte mit
+Wirkungsabsichten inszenieren und
+abbilden.
+− Grundlagen der Aufnahmetechnik in
+Fotografie oder Film verstehen und
+anwenden.
+− Bildmanipulationen erkennen, kritisch
+beurteilen und Sehkonventionen
+hinterfragen.
+− Filmsprachliche Mittel erkennen und
+benennen.
+− Sich differenziert zu inhaltichen und
+formalen Gesichtspunkten zeitgenössischer
+Werke äussern.
+− Eigene Interessen und Standpunkte in Bezug
+auf künstlerische und kulturelle Erzeugnisse
 entwickeln und formulieren.
-− Möglichkeiten der eigenen aktiven Mitgestaltung
-des Lebensumfeldes entdecken.
 
 8
+
+− Möglichkeiten der eigenen aktiven
+Mitgestaltung des Lebensumfeldes
+entdecken.
+
+9
 
 Schwerpunktfach Bildnerisches Gestalten
 STUNDENDOTATION
@@ -107985,72 +108176,74 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Wahrnehmen
 
-
-
+•
+•
 
-
+•
 
 Bildbetrachtung
 
-
+•
 
-
+•
 
 Visuelle Kommunikation
 
-
+•
 
-
+•
 
 Kunst- und Kulturgeschichte
 
-
-
-
+•
+•
+•
 
-
+•
 
-
+•
 
 Fotografie (optional im 3. od. 4.
 Jahr)
 
-
-
+•
+•
 
-
+•
 
 Ausstellungen, Veranstaltungen
 oder mehrtägige Exkursionen
 
-
+•
 
-Durch Wahrnehmung über mehrere Sinne eine Vorstellung bilden.
-Diese Erfahrung und Erinnerungen mit Wissen verknüpfen und in den Ideenfindungsprozess einbringen
-
-die Bedeutung und Wirkung von Bildern in Bezug auf
-das Motiv, die Darstellungsweise und den Kontext
-erfassen.
-mediale Bilder und Bildmanipulation im Informations- sowie Werbebereich differenziert und kritisch
-betrachten.
-Das kunstgeschichtliche Epochenwissen aus dem
-Grundlagenfach vertiefen
-Sich mittels einer differenzierten Fachsprache ausdrücken.
-einen Zugang zu exemplarisch ausgewählter zeitgenössischer Kunst finden und Aspekte davon in einem
-kunsthistorischen Kontext verstehen.
-Erscheinungsformen von Alltags- und Jugendkultur
-des 20. Jh. zueinander und zu parallelen Ereignissen
-in Beziehung setzen.
+Durch Wahrnehmung über mehrere Sinne eine
+Vorstellung bilden.
+Diese Erfahrung und Erinnerungen mit Wissen
+verknüpfen und in den Ideenfindungsprozess
+einbringen
+die Bedeutung und Wirkung von Bildern in Bezug auf das Motiv, die Darstellungsweise und
+den Kontext erfassen.
+mediale Bilder und Bildmanipulation im Informations- sowie Werbebereich differenziert und
+kritisch betrachten.
+Das kunstgeschichtliche Epochenwissen aus
+dem Grundlagenfach vertiefen
+Sich mittels einer differenzierten Fachsprache
+ausdrücken.
+einen Zugang zu exemplarisch ausgewählter
+zeitgenössischer Kunst finden und Aspekte davon in einem kunsthistorischen Kontext verstehen.
+Erscheinungsformen von Alltags- und Jugendkultur des 20. Jh. zueinander und zu parallelen
+Ereignissen in Beziehung setzen.
 unterschiedliche Anwendungsbereiche der Fotografie erkennen und benennen.
-Fotografie exemplarisch in einem historischen Kontext verstehen.
-vor Originalwerken über inhaltliche sowohl formale
-Gesichtspunkte diskutieren.
+Fotografie exemplarisch in einem historischen
+Kontext verstehen.
+vor Originalwerken über inhaltliche sowohl
+formale Gesichtspunkte diskutieren.
 
-9
+10
 
 2. Lerngebiet: Planen und realisieren
 Grobinhalte
@@ -108060,67 +108253,65 @@ Die Schülerinnen und Schüler können
 
 Eine Auswahl aus folgenden analogen
 Techniken und Verfahren
- Malerei
- Zeichnung
- Drucktechniken
- 3D-Techniken
+• Malerei
+• Zeichnung
+• Drucktechniken
+• 3D-Techniken
 
-
+•
 
 Bildaussage
 
-
+•
 
-
-
+•
+•
 
-
+•
 
-
+•
 
-Werkzeuge, Mittel und Techniken einzeln und in
-Kombination sowohl wirkungsorientiert als auch intuitiv einsetzten.
-ihren gestalterischen Ausdruck und die technische
-Differenziertheit steigern.
-analoge Gestaltung versiert mit digitalen Verfahren
-ergänzen und kombinieren.
-eine Bildgestaltung gezielt und begründet in Bezug
-auf eine allgemein verständliche Aussage entwickeln.
-eine Installation, Aktion oder Performance in Bezug
-auf eine Aussage planen oder auch experimentell
-durchführen.
+Werkzeuge, Mittel und Techniken einzeln und
+in Kombination sowohl wirkungsorientiert als
+auch intuitiv einsetzten.
+ihren gestalterischen Ausdruck und die technische Differenziertheit steigern.
+analoge Gestaltung versiert mit digitalen Verfahren ergänzen und kombinieren.
+eine Bildgestaltung gezielt und begründet in
+Bezug auf eine allgemein verständliche Aussage entwickeln.
+eine Installation, Aktion oder Performance in
+Bezug auf eine Aussage planen oder auch experimentell durchführen.
 
- Digitale Bildbearbeitung
+• Digitale Bildbearbeitung
 (optional 3. oder 4. Klasse)
 
-
+•
 
-Die Kenntnisse der digitalen Bildbearbeitungspalette
-aus dem Grundlagenfach vertiefen und in kreativen
-Prozessen anwenden.
+Die Kenntnisse der digitalen Bildbearbeitungspalette aus dem Grundlagenfach vertiefen und
+in kreativen Prozessen anwenden.
 
- Fotografie
+• Fotografie
 (optional 3. oder 4. Klasse)
 
-
+•
 
-eine Fotografie bezüglich Inhalt, Komposition, Licht,
-Schatten und Raum bewusst gestalten.
+eine Fotografie bezüglich Inhalt, Komposition,
+Licht, Schatten und Raum bewusst gestalten.
 
-
+•
 
 eine Arbeit entwickeln durch Sammeln,
-Beobachten, Experimentieren, Recherchieren,
-Beurteilen und Reagieren.
-durch kritische Reflexion ihre Arbeit optimieren.
+Beobachten, Experimentieren,
+Recherchieren, Beurteilen und Reagieren.
+durch kritische Reflexion ihre Arbeit
+optimieren.
 
-
-
+•
+•
 
 Projektarbeit
 Methode und Prozess
 
-
+•
 
 3. Lerngebiet: Sich orientieren, sich definieren
 Grobinhalte
@@ -108128,36 +108319,36 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Selbstreflexion
 
-
-
-
+•
 
-Entscheidungen, Vorgehensweisen und Resultate
-begründen, beurteilen und Kritik annehmen.
-ihre Arbeit in einen Bezug zu Kunst stellen.
-offen und neugierig auf Ungewohntes reagieren.
+•
+•
 
-
+•
 
 Individuelle Interessen
 
-
+•
 
-eigene Ziele und Präferenzen formulieren und selbständig Schwerpunkte setzten.
+Entscheidungen, Vorgehensweisen und Resultate begründen, beurteilen und Kritik annehmen.
+ihre Arbeit in einen Bezug zu Kunst stellen.
+offen und neugierig auf Ungewohntes reagieren.
+eigene Ziele und Präferenzen formulieren und
+selbständig Schwerpunkte setzten.
 
-
+11
+
+•
+
+•
 
 Individueller Ausdruck
 
-
-
 die eigene Bildsprache entwickeln.
-
-10
 
 4. KLASSE
 1. Lerngebiet: Wahrnehmen und verstehen
@@ -108166,50 +108357,50 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
+
+•
 
 Kunst ab Renaissance bis heute
 
-
-
+•
 
-
+•
 
-
+•
+
+•
 
 Architektur und Design
 
-
+•
 
-
+•
 
-
+•
 
 Ausstellungen, Veranstaltungen
 oder mehrtägige Exkursionen
 
-
+•
 
-
+•
 
-
+•
 
 Filmanalyse
 
-
-
 ihr kunsthistorisches Wissen festigen und erweitern.
-Gestaltung als kultur- und zeitbedingt anerkennen
-und Seh- und Darstellungskonventionen hinterfragen.
-sich eigenständig in thematische Schwerpunkte einarbeiten.
-Wirkungsabsichten und funktionale Gesichtspunkte
-von Architektur oder Design erkennen und beschreiben.
-Architektur oder Design exemplarisch in einem historischen Kontext verstehen und Besonderheiten
-zeitgenössischer Werke benennen.
-in der Begegnung mit Fachpersonen Ihre Vorstellung
-von gestalterischer Arbeit und gestalterischen Berufen erweitern.
-vor Originalwerken über inhaltliche sowohl formale
-Gesichtspunkte diskutieren.
+Gestaltung als kultur- und zeitbedingt anerkennen und Seh- und Darstellungskonventionen hinterfragen.
+sich eigenständig in thematische Schwerpunkte
+einarbeiten.
+Wirkungsabsichten und funktionale Gesichtspunkte von Architektur oder Design erkennen
+und beschreiben.
+Architektur oder Design exemplarisch in einem
+historischen Kontext verstehen und Besonderheiten zeitgenössischer Werke benennen.
+in der Begegnung mit Fachpersonen Ihre Vorstellung von gestalterischer Arbeit und gestalterischen Berufen erweitern.
+vor Originalwerken über inhaltliche sowohl
+formale Gesichtspunkte diskutieren.
 Kriterien der Filmanalyse exemplarisch anwenden.
 
 2. Lerngebiet: Planen und realisieren
@@ -108218,71 +108409,67 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Design und Architektur
 
- Layout Typographie
+• Layout Typographie
 (optional 3. oder 4. Klasse)
 
-
+•
 
 in einer eigenen Arbeit Bezüge zwischen Form,
 Funktion und Material herstellen.
 
-
+•
 
-Inhalte durch die Anordnung von Bild und Text verständlich, übersichtlich und lesbar gestalten.
-mit einem Layoutprogramm ein Dokument unter
-Einbezug von Typographie, Bildern und grafischen
-Mitteln gestalten.
+Inhalte durch die Anordnung von Bild und Text
+verständlich, übersichtlich und lesbar gestalten.
+mit einem Layoutprogramm ein Dokument unter Einbezug von Typographie, Bildern und grafischen Mitteln gestalten.
 
-
+•
 
-
+12
+
+•
 
 Projektarbeit
 
-
-
+•
+•
+•
 
-zu inhaltlichen und zeitlichen Rahmenvorgaben ein
-eigenes Projekt durchführen.
-gezielt recherchieren und ihre eigene Arbeit mit
-theoretischen Grundlagen verknüpfen.
+•
 
-11
+Dokumentation und
+Präsentieren
 
-
+•
+•
 
-Dokumentation und Präsentieren
-
-
-
-eine Arbeit entwickeln und durch kritische Reflexion
-optimieren.
-
-
-
-Resultate in passender Form aufbereiten und präsentieren.
-Arbeitsprozess und Produkt für ein Fachpublikum,
-den Anforderungen entsprechend, nachvollziehbar
-und ansprechend dokumentieren und präsentieren.
-
-
-
-
+•
 
 Bild und Zeit
 
-
-
-
+•
+•
+•
 
-einen zeitlichen Ablauf durch Bildfolgen logisch und
-verständlich konzipieren und visualisieren.
-ein bewegtes Bild durch Aufnahmegrösse und Kameraführung bewusst gestalten.
-eine Videokamera und ein Schnittprogramm bedienen.
+zu inhaltlichen und zeitlichen Rahmenvorgaben
+ein eigenes Projekt durchführen.
+gezielt recherchieren und ihre eigene Arbeit
+mit theoretischen Grundlagen verknüpfen.
+eine Arbeit entwickeln und durch kritische Reflexion optimieren.
+Resultate in passender Form aufbereiten und
+präsentieren.
+Arbeitsprozess und Produkt für ein Fachpublikum, den Anforderungen entsprechend, nachvollziehbar und ansprechend dokumentieren
+und präsentieren.
+einen zeitlichen Ablauf durch Bildfolgen logisch
+und verständlich konzipieren und visualisieren.
+ein bewegtes Bild durch Aufnahmegrösse und
+Kameraführung bewusst gestalten.
+eine Videokamera und ein Schnittprogramm
+bedienen.
 
 3. Lerngebiet: Sich orientieren, sich definieren
 Grobinhalte
@@ -108290,43 +108477,40 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Selbstreflexion
 
-
-
+•
 
-
+•
+•
 
 Individuelle Interessen
 
-
-
-
+•
+•
+•
 
-
+•
 
-
+•
 
 Individueller Ausdruck
 
-
+•
 
-Entscheidungen, Vorgehensweisen und Resultate
-begründen, beurteilen und Kritik annehmen.
+Entscheidungen, Vorgehensweisen und Resultate begründen, beurteilen und Kritik annehmen.
 eigene Fortschritte erkennen.
 selbständig Schwerpunkte setzen.
-eigene Interessen in Bezug auf die Studienrichtung
-oder Berufswahl definieren.
-bei entsprechendem Interesse sich individuell auf
-spezielle Anforderungen von gestalterischen Studiengängen vorbereiten.
-bei entsprechendem Interesse geeignete Dokumentationen für Aufnahmeverfahren an gestalterischen
-Vorkursen bzw. Propädeutika erstellen.
-die eigene Bildsprache entwickeln und die Freude am
-persönlichen Ausdruck stärken.
+eigene Interessen in Bezug auf die Studienrichtung oder Berufswahl definieren.
+bei entsprechendem Interesse sich individuell
+auf spezielle Anforderungen von gestalterischen Studiengängen vorbereiten.
+bei entsprechendem Interesse geeignete Dokumentationen für Aufnahmeverfahren an gestalterischen Vorkursen bzw. Propädeutika erstellen.
+die eigene Bildsprache entwickeln und die
+Freude am persönlichen Ausdruck stärken.
 
-12
+13
 
 Ergänzungsfach Bildnerisches Gestalten
 STUNDENDOTATION
@@ -108338,9 +108522,10 @@ Klasse
 
 3.
 
+4.
+
 Wochenstunden
 
-4.
 4
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
@@ -108358,15 +108543,15 @@ Design
 Visuelle Kommunikation
 Medienkunde
 
-− Wirkungsabsichten von Bildmedien erkennen und einschätzen.
+− Wirkungsabsichten von Bildmedien erkennen und
+einschätzen.
 − sich einen Sachtext erschliessen.
 − Künstlerische Werke inhaltlich und formal analysieren.
 − eine verfeinerte Fachsprache anwenden
 
 2. Lerngebiet: Planen und Realisieren
 Grobinhalte
-Es ist eine Auswahl aus folgenden Bereichen
-möglich:
+Es ist eine Auswahl aus folgenden Bereichen möglich:
 Malerei und Zeichnung, Druckgrafik
 Plastik, Skulptur, Objekt
 Grafik Design und visuelle Kommunikation
@@ -108375,15 +108560,14 @@ Architektur und Design
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-− Bildnerische Mittel und Techniken vertieft sowohl experimentell, spielerisch wie auch in zielgerichteter Form
-nutzen.
-− eine inhaltlich und formal definierte Aufgabe in einem
-begrenzten Zeitfenster erfüllen.
-− eine Arbeit selbständig über einen längeren Zeitraum
-planen, entwickeln, den Prozess dokumentieren und reflektieren.
+− Bildnerische Mittel und Techniken vertieft sowohl
+experimentell, spielerisch wie auch in zielgerichteter Form nutzen.
+− eine inhaltlich und formal definierte Aufgabe in
+einem begrenzten Zeitfenster erfüllen.
+− eine Arbeit selbständig über einen längeren Zeitraum planen, entwickeln, den Prozess dokumentieren und reflektieren.
 − Digitale Medien ädequat einsetzen.
 
-13
+14
 
 3. Lerngebiet: Sich orientieren und sich definieren
 Grobinhalte
@@ -108393,20 +108577,23 @@ Die Schülerinnen und Schüler können
 
 Persönliche Positionierung und Reflexion
 
-− ihre eigene Arbeit in Bezug zu Werken aus Kunst oder
-angewandter Gestaltung setzen.
+− ihre eigene Arbeit in Bezug zu Werken aus Kunst
+oder angewandter Gestaltung setzen.
 − eigene und fremde Arbeiten bewerten und Lernfortschritte erkennen.
-− eigene Interessen bezüglich Studienrichtung oder Berufswahl definieren.
-− bei entsprechendem Interesse sich individuell auf spezielle Anforderungen von gestalterischen Studiengängen
-vorbereiten.
+− eigene Interessen bezüglich Studienrichtung
+oder Berufswahl definieren.
+− bei entsprechendem Interesse sich individuell auf
+spezielle Anforderungen von gestalterischen
+Studiengängen vorbereiten.
 
 Individuelle Interessen
 
 Präsentation, Ausstellung, Portfolio
+
 − eigene Resultate in passender Form präsentieren.
 − bei entsprechendem Interesse geeignete Dokumentationen für Aufnahmeverfahren an gestalterischen Vorkursen bzw. Propädeutika erstellen.
 
-14
+15
 
 Grundlagenfach Biologie
 STUNDENDOTATION
@@ -108435,28 +108622,28 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-
+•
 
 die Merkmale des Lebens erklären.
 
-
+•
 
 die Faszination des Lebens erfahren.
 
 1.2. Organisationsebenen
 
-
+•
 
-anhand der hierarchischen Struktur des Lebens auf
-die verschiedenen Arbeitsweisen der Biologie rückschliessen.
+anhand der hierarchischen Struktur des Lebens
+auf die verschiedenen Arbeitsweisen der Biologie rückschliessen.
 
 1.3. Arbeitsweisen
 
-
+•
 
-die Arbeitsweisen der Naturwissenschaftler (Beschaffung von Informationen, Durchführung von
-Experimenten, Publizieren, Umgang mit Quellen,
-Vermeiden von Plagiaten) erläutern.
+die Arbeitsweisen der Naturwissenschaftler
+(Beschaffung von Informationen, Durchführung von Experimenten, Publizieren, Umgang
+mit Quellen, Vermeiden von Plagiaten) erläutern.
 
 1.1. Merkmale des Lebens
 
@@ -108465,59 +108652,57 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-
+•
 
-Organellen und Membranen sowohl strukturell als
-auch funktionell in den Grundzügen beschreiben.
+Organellen und Membranen sowohl strukturell
+als auch funktionell in den Grundzügen beschreiben.
 
-
+•
 
 Pflanzen- und Tierzellen voneinander unterscheiden.
 
 2.2. Transport
 
-
+•
 
-die wichtigsten Stofftransportformen (aktiv und
-passiv) beschreiben und verstehen.
+die wichtigsten Stofftransportformen (aktiv
+und passiv) beschreiben und verstehen.
 
 2.3. Zellteilung
 
-
-
+•
+•
 
 Bedeutung der Chromosomensätze erklären.
-Gemeinsamkeiten und Unterschiede von Mitose und
-Meiose erkennen.
+Gemeinsamkeiten und Unterschiede von Mitose und Meiose erkennen.
 die Bedeutung des Zellzyklus erklären.
-die biologische Bedeutung der Meiose (Genetik,
-Evolution) beurteilen.
+die biologische Bedeutung der Meiose (Genetik, Evolution) beurteilen.
 das Prinzip des Generationswechsels erklären.
-den Aufbau und die Funktion wichtiger Inhaltsstoffe
-(Kohlenhydrate, Fette, Eiweisse) erläutern.
-Anatomie und Physiologie des Verdauungssystems
-in Zusammenhang bringen.
+den Aufbau und die Funktion wichtiger Inhaltsstoffe (Kohlenhydrate, Fette, Eiweisse) erläutern.
+Anatomie und Physiologie des Verdauungssys-
 
 2.1. Aufbau einer Zelle
 
-
-
+•
+•
 
 2.4 Inhaltsstoffe
 
-
-
-
+•
+•
+•
 
-15
+16
 
+tems in Zusammenhang bringen.
 2.5 Stoffwechsel
 
-
-
-
+•
+•
+•
 
-Aufbau, Funktion und Bedeutung der Enzyme erläutern.
+Aufbau, Funktion und Bedeutung der Enzyme
+erläutern.
 die zentralen anabolen und katabolen Stoffwechselwege erklären.
 die Zusammenhänge zur Ökologie aufzeigen.
 
@@ -108529,82 +108714,86 @@ Fachliche Kompetenzen
 3.1. Vielfalt der Lebewesen
 
 Die Schülerinnen und Schüler können
- die Vielfalt der Lebewesen erkennen und Verwandtschaftsbeziehungen aufzeigen.
+• die Vielfalt der Lebewesen erkennen und Verwandtschaftsbeziehungen aufzeigen.
 
 3.2 Systematische Kategorien
 
-
+•
 
-die wichtigsten systematischen Kategorien, deren
-historische Entwicklung sowie deren evolutionsbiologische Zusammenhänge erkennen.
+die wichtigsten systematischen Kategorien,
+deren historische Entwicklung sowie deren
+evolutionsbiologische Zusammenhänge erkennen.
 
 3.3 Artenkenntnis
 
-
+•
 
-exemplarisch die Vielfalt der uns umgebenden Lebewesen kennenlernen.
-sich über eine angemessene Artenkenntnis ausweisen.
+exemplarisch die Vielfalt der uns umgebenden
+Lebewesen kennenlernen.
+sich über eine angemessene Artenkenntnis
+ausweisen.
 
-
+•
 3.4 Mikroorganismen
 
-
-
-
+•
+•
+•
 
-Grundlagen der Anatomie und Physiologie der Mikroorganismen (Viren, Bakterien) verknüpfen.
-beispielhaft den Ablauf einer ausgewählten Infektionskrankheit erklären.
+Grundlagen der Anatomie und Physiologie der
+Mikroorganismen (Viren, Bakterien) verknüpfen.
+beispielhaft den Ablauf einer ausgewählten
+Infektionskrankheit erklären.
 die unspezifische von der spezifischen Immunabwehr unterscheiden.
 
 4. Lerngebiet: Ökologie I
 Grobinhalte
-
-Fachliche Kompetenzen
-
 4.1 Grundlagen der Ökologie
-
-Die Schülerinnen und Schüler können
- die Auswirkungen abiotischer und biotischer Faktoren erklären.
- die grundlegenden Begriffe der Ökologie definieren.
 
 4.2 Wechselwirkungen zwischen Organismen
 
-
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• die Auswirkungen abiotischer und biotischer
+Faktoren erklären.
+• die grundlegenden Begriffe der Ökologie definieren.
+•
 
-
-
-
+•
+•
+•
 4.3 Ausgewählte Ökosysteme
 
-
+•
+•
 
-
-
-die Wechselwirkungen zwischen Lebewesen an
-ausgewählten Beispielen (wie Konkurrenz, Symbiose, Parasitismus, Tarnung etc.) erläutern.
-das Prinzip der Trophiestufen inkl. Anreicherung
-erklären.
-populationsdynamische Prozesse anhand der Gesetze von LOTKA und VOLTERRA diskutieren.
+die Wechselwirkungen zwischen Lebewesen
+an ausgewählten Beispielen (wie Konkurrenz,
+Symbiose, Parasitismus, Tarnung etc.) erläutern.
+das Prinzip der Trophiestufen inkl. Anreicherung erklären.
+populationsdynamische Prozesse anhand der
+Gesetze von LOTKA und VOLTERRA diskutieren.
 Fortpflanzungsstrategien deuten.
-grundlegende Prinzipien (z.B. Stoffkreisläufe, Energiefluss) anhand eines exemplarischen Ökosystems
-erklären.
-mögliche Auswirkungen menschlichen Handelns auf
-Ökosysteme kritisch hinterfragen.
+grundlegende Prinzipien (z.B. Stoffkreisläufe,
+Energiefluss) anhand eines exemplarischen
+Ökosystems erklären.
+mögliche Auswirkungen menschlichen Han-
+
+17
+
+delns auf Ökosysteme kritisch hinterfragen.
 
 2. KLASSE
 4. Lerngebiet: Ökologie II
-
-16
-
 Grobinhalte
 4.4 Energiestoffwechsel
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Abläufe der Photosynthese und Zellatmung
+• die Abläufe der Photosynthese und Zellatmung
 erklären.
- den Einfluss ausgewählter abiotischer Faktoren auf
-die Photosynthese beurteilen.
+• den Einfluss ausgewählter abiotischer Faktoren
+auf die Photosynthese beurteilen.
 
 5. Lerngebiet: Allgemeine Botanik
 Grobinhalte
@@ -108612,11 +108801,12 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- verschiedene technische Hilfsmittel selbständig
+• verschiedene technische Hilfsmittel selbständig
 bedienen sowie einfache Präparate selber herstellen.
- Zellen im Mikroskop erkennen, beschreiben und
-charakterisieren.
- Anatomie und Physiologie der wichtigsten Pflanzenorgane (z.B. Wurzel, Sprossachse, Blätter, Blüten) miteinander in Beziehung bringen.
+• Zellen im Mikroskop erkennen, beschreiben
+und charakterisieren.
+• Anatomie und Physiologie der wichtigsten
+Pflanzenorgane (z.B. Wurzel, Sprossachse, Blätter, Blüten) miteinander in Beziehung bringen.
 
 6. Lerngebiet: Anatomie, Physiologie und Pathologie der Tiere mit Schwergewicht
 Mensch I
@@ -108626,14 +108816,13 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Anatomie und Physiologie der folgenden Organe/Organsysteme in Zusammenhang bringen: Muskulatur, Herz/Kreislauf, Atmung, Niere.
- anhand eigener Beobachtungen (z.B. Sektionen,
-Blutdruckmessung, Dottersackforelle, Hydra etc.)
-Rückschlüsse auf die physiologischen Zusammenhänge ziehen.
- biologische Grundlagen ausgewählter Krankheiten
-erklären.
+• Anatomie und Physiologie der folgenden Organe/Organsysteme in Zusammenhang bringen: Muskulatur, Herz/Kreislauf, Atmung,
+Niere.
+• anhand eigener Beobachtungen (z.B. Sektionen, Blutdruckmessung, Dottersackforelle,
+Hydra etc.) Rückschlüsse auf die physiologischen Zusammenhänge ziehen.
+• biologische Grundlagen ausgewählter Krankheiten erklären.
 
-17
+18
 
 3. KLASSE
 6. Lerngebiet: Anatomie, Physiologie und Pathologie der Tiere mit Schwergewicht
@@ -108645,17 +108834,18 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Grundlagen der Neurologie und Endokrinologie
-erfassen.
- Bau von Nervenzellen und Erregungsleitung erklären.
- das Prinzip der Hormonregulation erläutern.
- am Beispiel der Zuckerregulation und Sexualhormonen die Wirkung von Hormonen erklären.
-
-
-
-
+• die Grundlagen der Neurologie und Endokrinologie erfassen.
+• Bau von Nervenzellen und Erregungsleitung
+erklären.
+• das Prinzip der Hormonregulation erläutern.
+• am Beispiel der Zuckerregulation und Sexualhormonen die Wirkung von Hormonen erklären.
+•
+•
+•
+•
 
-Sinn und Zweck der sexuellen und asexuellen Fortpflanzung erkennen.
+Sinn und Zweck der sexuellen und asexuellen
+Fortpflanzung erkennen.
 Vor- und Nachteile von Klontechniken abschätzen.
 das Potenzial verschiedener Stammzellen erkennen.
 die Embryonalentwicklung ausgewählter Lebewesen (z.B. Amphibien, Mensch) darstellen.
@@ -108668,46 +108858,46 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Ergebnisse von Kreuzungsversuchen interpretieren
-und beurteilen.
- die Bedeutung Meiose als Voraussetzung für die
-Neukombination von Erbmerkmalen erkennen.
-
-
+• Ergebnisse von Kreuzungsversuchen interpretieren und beurteilen.
+• die Bedeutung Meiose als Voraussetzung für
+die Neukombination von Erbmerkmalen erkennen.
+•
+•
 
-einfache Stammbäume analysieren und Erbgänge
-erkennen.
+einfache Stammbäume analysieren und
+Erbgänge erkennen.
 Ursachen und Symptome ausgewählter Erbkrankheiten in Zusammenhang bringen.
 
-
+•
 
-die Begriffe DNA, Chromosom und Genom in einen
-Zusammenhang bringen
+die Begriffe DNA, Chromosom und Genom in
+einen Zusammenhang bringen
 
-
+•
 
-die Abläufe und Bedeutung der Replikation, Transkription und Translation aufzeigen
+die Abläufe und Bedeutung der Replikation,
+Transkription und Translation aufzeigen
 
 7.4 Mutationen
 
-
+•
 
-Gen-, Chromosomen- und Genommutationen voneinander unterscheiden.
+Gen-, Chromosomen- und Genommutationen
+von-einander unterscheiden.
 
 7.5 Gentechnologie
 
-
+•
 
-die gentechnischen Abläufe der Herstellung eines
-transgenen Organismus erläutern.
-Chancen und Risiken der Gentechnologie abwägen
-sowie grundsätzliche Fragen diskutieren.
+die gentechnischen Abläufe der Herstellung
+eines transgenen Organismus erläutern.
+Chancen und Risiken der Gentechnologie abwägen sowie grundsätzliche Fragen diskutieren.
 
 7.3. Molekulargenetik
 
-
+•
 
-18
+19
 
 8. Lerngebiet: Evolution
 Grobinhalte
@@ -108717,30 +108907,29 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Bedeutung der Darwin’schen Evolutionstheorie
-erfassen.
- Sichtweisen von Cuvier und Lamarck gegenüber
-Darwins Evolutionstheorie klar abgrenzen.
-
-
-
+• die Bedeutung der Darwin’schen Evolutionstheorie erfassen.
+• Sichtweisen von Cuvier und Lamarck gegenüber Darwins Evolutionstheorie klar abgrenzen.
+•
+•
+•
 
 8.3 Entwicklung des Lebens
 
-
-
-
+•
+•
+•
 
-die Methoden der Stammesgeschichtsforschung
-erfassen.
+die Methoden der Stammesgeschichtsforschung erfassen.
 die Ergebnisse derselben einordnen und beurteilen.
 die Prinzipien der Mutation und Selektion verstehen.
 Mechanismen der Artbildung unterscheiden.
-die wichtigsten Entwicklungsschritte zeitlich einordnen.
-paläoanthropologische Fakten deuten und mit der
-aktuellen Sichtweise der Menschwerdung in Verbindung bringen.
+die wichtigsten Entwicklungsschritte zeitlich
+einordnen.
+paläoanthropologische Fakten deuten und mit
+der aktuellen Sichtweise der Menschwerdung
+in Verbindung bringen.
 
-19
+20
 
 Ergänzungsfach Biologie
 STUNDENDOTATION
@@ -108750,9 +108939,9 @@ Klasse
 
 2.
 
-Wochenstunden
-
 3.
+
+Wochenstunden
 
 4.
 4
@@ -108766,61 +108955,64 @@ Die Schülerinnen und Schüler können
 
 1.1 Evolution des Menschen
 
-− über vertiefte Kenntnisse der Menschwerdung (Paläoanthropologie) referieren.
-− die wichtigsten Vertreter der Primaten einordnen
-(Primatologie).
+− über vertiefte Kenntnisse der Menschwerdung
+(Paläoanthropologie) referieren.
+− die wichtigsten Vertreter der Primaten einordnen (Primatologie).
 
 1.2. Suchtmittel
 
-− die Mechanismen der biochemischen und physiologischen Auswirkungen ausgewählter Suchtmittel
-(z.B. Opiate, Koffein etc.) erklären.
-− ausgehend von Versuchsergebnissen Rückschlüsse
-auf die Wirkung ausgewählter Suchtmittel (z.B.
-Koffein) schliessen.
+− die Mechanismen der biochemischen und
+physiologischen Auswirkungen ausgewählter
+Suchtmittel (z.B. Opiate, Koffein etc.) erklären.
+− ausgehend von Versuchsergebnissen Rückschlüsse auf die Wirkung ausgewählter
+Suchtmittel (z.B. Koffein) schliessen.
 − die gesellschaftliche Relevanz ausgewählter
 Suchtmittel erkennen.
 
 1.3. Ernährung
 
-− vertiefte Kenntnisse zur Anatomie, Physiologie und
-Biochemie der Verdauung erlangen.
-− verschiedene Formen der Fehlernährung und deren
-Auswirkungen einordnen.
+− vertiefte Kenntnisse zur Anatomie, Physiologie und Biochemie der Verdauung erlangen.
+− verschiedene Formen der Fehlernährung und
+deren Auswirkungen einordnen.
 
 1.4 Krankheiten
 
-− die biologischen Grundlagen ausgewählter Krankheiten (z.B. Krebs) verstehen.
+− die biologischen Grundlagen ausgewählter
+Krankheiten (z.B. Krebs) verstehen.
 − ausgewählte Alterungsprozesse erklären.
 
 1.5 Gehirn
 
-− verschiedene Hirnareale mit deren spezifischen
-Funktionen in Zusammenhang bringen.
+− verschiedene Hirnareale mit deren spezifischen Funktionen in Zusammenhang bringen.
 − die Grundlagen des circadianen Rhythmus erklären.
 − die molekularen Grundlagen der Gedächtnisbildung nachvollziehen.
 
 1.6 Sinnesorgane
 
-− über Grundkenntnisse zum Aufbau und zur Funktion ausgewählter Sinnesorgane Auskunft geben.
-− das gemeinsame übergeordnete Prinzip der Sinnesorgane (Übersetzen eines adäquaten Reizes in
-eine Folge von Aktionspotentialen) verstehen.
+− über Grundkenntnisse zum Aufbau und zur
+Funktion ausgewählter Sinnesorgane Auskunft geben.
+− das gemeinsame übergeordnete Prinzip der
+Sinnesorgane (Übersetzen eines adäquaten
+Reizes in eine Folge von Aktionspotentialen)
+verstehen.
 − Experimente durchführen und auswerten.
-− die Verbindung zur Neurologie anhand von Sinnestäuschungen erfahren.
+− die Verbindung zur Neurologie anhand von
 
+21
+
+Sinnestäuschungen erfahren.
 1.7 Immunologie
 
-− vertiefte fachliche Kenntnisse zur Physiologie und
-
-20
-
-Pathologie des Immunsystems erlangen.
+− vertiefte fachliche Kenntnisse zur Physiologie
+und Pathologie des Immunsystems erlangen.
 − Experimente zur Immunologie durchführen.
+
 1.8 Ökologie
 
-− Umwelteinflüsse auf Organismen analysieren und
-beurteilen.
-− praktische Untersuchungen und Experimente zu
-ökologischen Fragestellungen (z.B. Flechtenkartierung, Bestandsaufnahmen etc.) planen, durchführen und auswerten.
+− Umwelteinflüsse auf Organismen analysieren
+und beurteilen.
+− praktische Untersuchungen und Experimente
+zu ökologischen Fragestellungen (z.B. Flechtenkartierung, Bestandsaufnahmen etc.) planen, durchführen und auswerten.
 
 2. Lerngebiet: Genetik
 Grobinhalte zur Auswahl
@@ -108830,18 +109022,17 @@ Die Schülerinnen und Schüler können
 
 2.1. Molekulargenetik
 
-− sich über ein fundiertes Basiswissen der wichtigsten
-molekularbiologischen Prozesse ausweisen.
-− die zentralen gentechnologischen Arbeitsschritte
-selber durchführen.
+− sich über ein fundiertes Basiswissen der wichtigsten molekularbiologischen Prozesse ausweisen.
+− die zentralen gentechnologischen Arbeitsschritte selber durchführen.
 − bakterielle Genregulationsmodelle erklären.
-− die gesellschaftliche Relevanz der modernen genetischen Untersuchungsmethoden sowie deren Resultate beurteilen.
+− die gesellschaftliche Relevanz der modernen
+genetischen Untersuchungsmethoden sowie
+deren Resultate beurteilen.
 
 2.2. Medizinische Genetik
 
 − die Grundlagen der medizinischen Genetik erläutern.
-− Chancen und Risiken der personifizierten Medizin
-beurteilen.
+− Chancen und Risiken der personifizierten Medizin beurteilen.
 
 3. Lerngebiet: Verhaltensbiologie
 Grobinhalte zur Auswahl
@@ -108852,20 +109043,19 @@ Die Schülerinnen und Schüler können
 3.1. Lern- und Sozialverhalten
 
 − die Bedeutung von Ethogrammen einordnen.
-− historische und moderne Erklärungsansätze zum
-Lernverhalten beurteilen.
+− historische und moderne Erklärungsansätze
+zum Lernverhalten beurteilen.
 − verschiedene Lernformen unterscheiden.
-− eigene Lernstrategien kritisch hinterfragen und
-bewerten.
-− anhand von proximaten und ultimaten Ursachen
-ausgewählte Sozialverhalten erklären.
+− eigene Lernstrategien kritisch hinterfragen
+und bewerten.
+− anhand von proximaten und ultimaten Ursachen ausgewählte Sozialverhalten erklären.
 
 3.2. Humanethologie
 
 − ihr eigenes Verhalten in einen verhaltensbiologischen Kontext stellen.
 − menschliche Verhaltensmuster einordnen.
 
-21
+22
 
 Grundlagenfach Chemie
 STUNDENDOTATION
@@ -108891,92 +109081,88 @@ LERNGEBIETE UND FACHLICHE KOMPETENZEN
 1. KLASSE
 1. Lerngebiet: Stoffe und ihre Eigenschaften
 Grobinhalte
-
-
+•
+•
 
-
+•
 
-
+•
 
 fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
-Spezifische Eigenschaften zur Charakteri-  Stoffe mit ihren Eigenschaften wie z.B. Dichte,
+Spezifische Eigenschaften zur Charak- • Stoffe mit ihren Eigenschaften wie z.B. Dichte,
 Farbe, Löslichkeit, etc. charakterisieren.
-sierung von Reinstoffen
-
-erklären, dass es für jeden Stoff kleinste Teilchen
-Konzept der kleinsten Teilchen
-gibt und diese die spezifischen Eigenschaften eines
-- Stoffe und ihre Eigenschaften
-Reinstoffes bedingen.
-- Reinstoffe, Gemische, Verbindungen
- das Konzept der kleinsten Teilchen anwenden, um
-und Elemente
-physikalische Vorgänge zu beschreiben.
-- Aggregatzustände und deren Ände die Aggregatzustände und ihre Änderungen mit
-rungen
-dem Teilchenmodell beschreiben.
- im PSE Name und Atomsymbol bekannter ElemenAtomsymbole, Formeln
-te einander zuordnen.
- von einigen ausgewählten Verbindungen Formeln
-und Namen angeben.
- für gegebene Atome und Verbindungen die relatiMasse von Atomen und Verbindungen
-ve und absolute Masse mit Hilfe des PSE bestimmen.
+terisierung von Reinstoffen
+•
+erklären, dass es für jeden Stoff kleinste TeilKonzept der kleinsten Teilchen
+chen gibt und diese die spezifischen Eigen- Stoffe und ihre Eigenschaften
+schaften eines Reinstoffes bedingen.
+- Reinstoffe, Gemische, Verbindun• das Konzept der kleinsten Teilchen anwengen und Elemente
+den, um physikalische Vorgänge zu beschrei- Aggregatzustände und deren Änben.
+derungen
+• die Aggregatzustände und ihre Änderungen
+mit dem Teilchenmodell beschreiben.
+Atomsymbole, Formeln
+• im PSE Name und Atomsymbol bekannter
+Elemente einander zuordnen.
+• von einigen ausgewählten Verbindungen
+Formeln und Namen angeben.
+Masse von Atomen und Verbindun•
+für
+gegebene Atome und Verbindungen die
+gen
+relative und absolute Masse mit Hilfe des PSE
+bestimmen.
 
 2. Lerngebiet: Atombau und Periodensystem
 Grobinhalte
-
+•
 
-Elektrische Ladung und Coulomb-Gesetz
+Elektrische Ladung und CoulombGesetz
 
-
+•
 
 Atom-Modelle
 
-
+•
 
 Kern/Hülle-Modell
-- Elementarteilchen Proton, Neutron,
-Elektron
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die elektrische Ladung als materiegebundene
-stoffliche Eigenschaft beschreiben.
- Anziehungs- und Abstossungskräfte mit Hilfe des
-Coulomb-Gesetzes qualitativ beschreiben und
-vergleichen.
- sich den Modellcharakter der Vorstellungen von
-Atomen bewusst machen und die Bedeutung von
-Modellen in den Naturwissenschaften erläutern.
- die Elementarteilchen Proton, Neutron und Elektron und deren Eigenschaften aufzählen.
- die Entwicklung des Kern/Hülle-Modells aufgrund
+• die elektrische Ladung als materiegebundene stoffliche Eigenschaft beschreiben.
+• Anziehungs- und Abstossungskräfte mit Hilfe des Coulomb-Gesetzes qualitativ beschreiben und vergleichen.
+• sich den Modellcharakter der Vorstellungen
+von Atomen bewusst machen und die Bedeutung von Modellen in den Naturwissenschaften erläutern.
+• die Elementarteilchen Proton, Neutron und
 
-22
+23
 
 -
 
+Elementarteilchen Proton, Neutron, Elektron
 Rutherford-Experiment
 Bildung von einatomigen Ionen
 Nukleonen, Ordnungszahl, Isotope
 
-
+•
 
-
-
-
-
+•
+
+•
+•
+•
 
 Radioaktivität
-
-
+•
+•
+•
 
-
-
+•
+•
 
-
-
+•
 
 Schalenmodell der Atomhülle
 Atomrumpf und Valenzschale
@@ -108984,430 +109170,450 @@ Ionisierungsenergien
 Energieniveauschema
 Elektronenkonfiguration
 
-
+•
 
-
-
+•
+•
 
 Periodensystem der Elemente
 Aufbau des PSE
-Regelmässigkeiten innerhalb des PSE
+Regelmässigkeiten innerhalb des
+PSE
 PSE als Datensammlung
 
-
+•
+•
 
-
+•
 
-des Streuversuchs von Rutherford nachvollziehen.
-die Bildung einatomiger Ionen durch Hinzufügen
-bzw. Wegnehmen von Elektronen aus der Atomhülle beschreiben.
-die Begriffe Nukleonenzahl, Ordnungszahl und
-Isotope definieren.
-für eine gegebene Atomsorte die sie aufbauenden Elementarteilchen angeben und vice versa.
-die Eigenschaften von Alpha-, Beta- und GammaStrahlung beschreiben.
+Elektron und deren Eigenschaften aufzählen.
+die Entwicklung des Kern/Hülle-Modells
+aufgrund des Streuversuchs von Rutherford
+nachvollziehen.
+die Bildung einatomiger Ionen durch Hinzufügen bzw. Wegnehmen von Elektronen aus
+der Atomhülle beschreiben.
+die Begriffe Nukleonenzahl, Ordnungszahl
+und Isotope definieren.
+für eine gegebene Atomsorte die sie aufbauenden Elementarteilchen angeben und
+vice versa.
+die Eigenschaften von Alpha-, Beta- und
+Gamma-Strahlung beschreiben.
 einfache Kernvorgänge mit der Nuklidschreibweise formulieren.
-den Zusammenhang von Massendefekt, Bindungsenergie und Energieumsatz bei Kernreaktionen beschreiben.
-die Wirkung radioaktiver Strahlen auf Lebewesen
-beschreiben.
-anhand ausgewählter Beispiele die Bedeutung
-von radioaktiver Strahlung bzw. von Kernumwandlungen beschreiben (z.B. Kernkraftwerke,
-medizinische Anwendungen, usw.).
+den Zusammenhang von Massendefekt,
+Bindungsenergie und Energieumsatz bei
+Kernreaktionen beschreiben.
+die Wirkung radioaktiver Strahlen auf Lebewesen beschreiben.
+anhand ausgewählter Beispiele die Bedeutung von radioaktiver Strahlung bzw. von
+Kernumwandlungen beschreiben (z.B. Kernkraftwerke, medizinische Anwendungen,
+usw.).
 mit Hilfe des Schalen-Modells die Hülle eines
-Atoms unter Berücksichtigung der Energieniveaus der darin enthaltenen Elektronen beschreiben und zeichnen.
-die Elektronenverteilung in der Atomhülle mit der
-Lage des entsprechenden Atomsymbols im Periodensystem der Elemente in Beziehung setzen.
-die Ordnungskriterien für die Anordnung der
-Elemente im PSE aufzählen.
-die Begriffe Metalle und Nichtmetalle definieren,
-und deren chemisches Verhalten anhand der
-Elektronenkonfiguration erklären.
-den Verlauf der Anziehungskräfte zwischen Kern
-und Valenzelektronen innerhalb von Gruppen und
-Perioden mit der Struktur der Atome deuten.
+Atoms unter Berücksichtigung der Energieniveaus der darin enthaltenen Elektronen
+beschreiben und zeichnen.
+die Elektronenverteilung in der Atomhülle
+mit der Lage des entsprechenden Atomsymbols im Periodensystem der Elemente in Beziehung setzen.
+die Ordnungskriterien für die Anordnung
+der Elemente im PSE aufzählen.
+die Begriffe Metalle und Nichtmetalle definieren, und deren chemisches Verhalten anhand der Elektronenkonfiguration erklären.
+den Verlauf der Anziehungskräfte zwischen
+Kern und Valenzelektronen innerhalb von
+Gruppen und Perioden mit der Struktur der
+Atome deuten.
 
-23
+24
 
 3. Lerngebiet: Chemische Bindung und Stoffklassen
 3.1 Elektronenpaarbindung und molekular aufgebaute Stoffe
 Grobinhalte
-
+•
 
-
+•
 
-
-
-
-
+Kugelwolkenmodell
+- Das Elektron als Ladungswolke
+- Räumliche Anordnung der Ladungswolken
+- Lewis-Formeln von Atomen
+Elektronenpaarbindung
 
-
-
+•
 
-
+Lewis-Formeln von Molekülen
+
+•
+
+Keil/Strich-Schreibweise
+
+•
+•
+
+Skelettschreibweise
+Molekül-Geometrien
+
+•
+
+Elektronegativität und Polarität von
+kovalenten Bindungen
+Dipol-Charakter von Molekülen
+
+•
+
+•
+
+Zwischenmolekulare Kräfte
+- Van der Waals-Kräfte
+- Wasserstoffbrücken
+- Dipol/Dipol-Wechselwirkungen
 
 fachliche Kompetenzen
-
 Die Schülerinnen und Schüler können
- ein räumliches Modell der Atomhülle, in dem die
-Kugelwolkenmodell
-Elektronen als Ladungswolken beschrieben wer- Das Elektron als Ladungswolke
-den, darstellen.
-- Räumliche Anordnung der Ladungs für beliebige Atomsorten des PSE die entsprewolken
-chende Lewis-Formel aufschreiben.
-- Lewis-Formeln von Atomen
- mit einem geeigneten Bindungsmodell das WeElektronenpaarbindung
-sen der Elektronenpaarbindung beschreiben.
- mit Hilfe des PSE die Lewis-Formeln einfacher
-Moleküle selbständig herleiten.
-Lewis-Formeln von Molekülen
- die Gestalt von Molekülen mit der Keil/StrichSchreibweise dreidimensional darstellen.
-Keil/Strich-Schreibweise
- für gegebene Moleküle die Skelettformel aufzeichnen bzw. aufgrund einer gegebenen SkelettSkelettschreibweise
-formel die Struktur des Moleküls in der LewisMolekül-Geometrien
-bzw. Keil/Strich-Schreibweise angeben.
- die Polarität einer Bindung anhand von Elektronegativitäts-Werten beurteilen.
-Elektronegativität und Polarität von kova-  die Bedeutung der Bindungspolarität für die Entstehung von zwischenmolekularen Kräften erklälenten Bindungen
-ren.
-Dipol-Charakter von Molekülen
- die Siedetemperaturen von molekularen Stoffen
-qualitativ interpretieren.
- die Mischbarkeit verschiedener molekular aufgeZwischenmolekulare Kräfte
-bauter Stoffe interpretieren.
-- Van der Waals-Kräfte
--
-
-Wasserstoffbrücken
-Dipol/Dipol-Wechselwirkungen
+• ein räumliches Modell der Atomhülle, in
+dem die Elektronen als Ladungswolken beschrieben werden, darstellen.
+• für beliebige Atomsorten des PSE die entsprechende Lewis-Formel aufschreiben.
+• mit einem geeigneten Bindungsmodell das
+Wesen der Elektronenpaarbindung beschreiben.
+• mit Hilfe des PSE die Lewis-Formeln einfacher Moleküle selbständig herleiten.
+• die Gestalt von Molekülen mit der
+Keil/Strich-Schreibweise dreidimensional
+darstellen.
+• für gegebene Moleküle die Skelettformel
+aufzeichnen bzw. aufgrund einer gegebenen Skelettformel die Struktur des Moleküls
+in der Lewis- bzw. Keil/Strich-Schreibweise
+angeben.
+• die Polarität einer Bindung anhand von
+Elektronegativitäts-Werten beurteilen.
+• die Bedeutung der Bindungspolarität für die
+Entstehung von zwischenmolekularen Kräften erklären.
+• die Siedetemperaturen von molekularen
+Stoffen qualitativ interpretieren.
+• die Mischbarkeit verschiedener molekular
+aufgebauter Stoffe interpretieren.
 
 2. KLASSE
 3.2 Ionenbindung und Salze
 Grobinhalte
-
+•
 
 Bildung einatomiger Ionen
 
-
+•
 
 Ermitteln von Ionenladungen
 
-
+•
 
 Einatomige und mehratomige Ionen
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Bildung einatomiger Ionen bei der Reaktion
-von Metallen und Nichtmetallen erklären.
- mit Hilfe des PSE für Hauptgruppen-Elemente die
-Ladungen des häufigsten Ions ableiten.
- bei Nebengruppen-Elementen mit Hilfe der im
-PSE verzeichneten Oxidationszahlen mögliche
-Ionen-Ladungen ableiten
- die Namen und Formeln wichtiger ein- und mehratomiger Ionen nennen.
+• die Bildung einatomiger Ionen bei der Reaktion von Metallen und Nichtmetallen erklären.
+• mit Hilfe des PSE für HauptgruppenElemente die Ladungen des häufigsten Ions
+ableiten.
+• bei Nebengruppen-Elementen mit Hilfe der
+im PSE verzeichneten Oxidationszahlen
+mögliche Ionen-Ladungen ableiten
 
-24
+25
 
-
+•
 
 Ionenbindung
 
-
+•
 
 Ionengitter und Verhältnisformel
 
-
-
+•
+•
 
 Nomenklatur von Salzen
 Eigenschaften von Salzen
 
-
+•
 
 Lösevorgang von Salzen in Wasser
 
- mit einem geeigneten Modell das Wesen der Ionenbindung und des Ionenverbands beschreiben.
- bei gegebenen Ionen die Verhältnisformel eines
-Salzes ableiten.
- Reaktionsgleichungen für die Bildung von Salzen
-aus den Elementen fachlich korrekt aufstellen.
- Salze systematisch benennen.
- Eigenschaften wie z.B. Härte, Sprödigkeit, hohe
-Schmelz- und Siedetemperaturen anhand des
-vorgestellten Modells erklären.
- den Lösevorgang eines Salzes in Wasser auf der
-Teilchen-Ebene beschreiben.
+• die Namen und Formeln wichtiger ein- und
+mehratomiger Ionen nennen.
+• mit einem geeigneten Modell das Wesen der
+Ionenbindung und des Ionenverbands beschreiben.
+• bei gegebenen Ionen die Verhältnisformel
+eines Salzes ableiten.
+• Reaktionsgleichungen für die Bildung von
+Salzen aus den Elementen fachlich korrekt
+aufstellen.
+• Salze systematisch benennen.
+• Eigenschaften wie z.B. Härte, Sprödigkeit,
+hohe Schmelz- und Siedetemperaturen anhand des vorgestellten Modells erklären.
+• den Lösevorgang eines Salzes in Wasser auf
+der Teilchen-Ebene beschreiben.
 
 3.3 Metallische Bindung und Metalle
 Grobinhalte
-
+•
 
 Metallbindung
 
-
+•
 
 Eigenschaften von Metallen
 
-
+•
 
 Legierungen
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- das für diesen Bindungstyp charakteristische Modell von Atomrümpfen und frei beweglichen
-Elektronen erklären.
- Eigenschaften wie z.B. elektrische Leitfähigkeit,
-Duktilität, hohe Schmelz- und Siedetemperaturen anhand des vorgestellten Modells erklären.
- den Begriff „Legierungen“ erklären und einige
-ausgewählte Beispiele von Legierungen nennen.
+• das für diesen Bindungstyp charakteristische
+Modell von Atomrümpfen und frei beweglichen Elektronen erklären.
+• Eigenschaften wie z.B. elektrische Leitfähigkeit, Duktilität, hohe Schmelz- und Siedetemperaturen anhand des vorgestellten
+Modells erklären.
+• den Begriff „Legierungen“ erklären und einige ausgewählte Beispiele von Legierungen
+nennen.
 
 4. Lerngebiet: Stoffumwandlungen
 4.1 Quantitative Beschreibung von Stoffumwandlungen
 Grobinhalte
-
+•
 
 Quantitative Beschreibung von Stoffumwandlungen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Begriffe Stoffmenge, molare Masse, molares
-Volumen von Gasen und Stoffmengenkonzentration definieren.
- Massen in Stoffmengen und Teilchenzahlen umrechnen und umgekehrt.
- Reaktionsgleichungen aufstellen und für einfache
-Beispiele stöchiometrische Berechnungen anstellen.
- stöchiometrische Fragestellungen bearbeiten.
+• die Begriffe Stoffmenge, molare Masse, molares Volumen von Gasen und Stoffmengenkonzentration definieren.
+• Massen in Stoffmengen und Teilchenzahlen
+umrechnen und umgekehrt.
+• Reaktionsgleichungen aufstellen und für
+einfache Beispiele stöchiometrische Berechnungen anstellen.
+• stöchiometrische Fragestellungen bearbeiten.
+
+26
 
 4.2 Energetik / Triebkräfte chemischer Reaktionen
-
-25
-
 Grobinhalte
-
+•
 
 Enthalpie
 
-
+•
 
 Entropie
 
-
+•
 
 Gibbs-Helmholtz-Beziehung
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- energetische Veränderungen bei exothermen und
-endothermen Vorgängen aus der Struktur der
-Edukte und Produkte abschätzen.
- die Reaktionsenthalpie mit Hilfe von Tabellenwerten berechnen.
- Reaktions-Entropieänderungen an Beispielen erklären.
- die Gibbs-Helmholtz-Beziehung zur Abschätzung
-der Spontaneität einfacher chemischer Vorgänge
-verwenden.
+• energetische Veränderungen bei exothermen und endothermen Vorgängen aus der
+Struktur der Edukte und Produkte abschätzen.
+• die Reaktionsenthalpie mit Hilfe von Tabellenwerten berechnen.
+• Reaktions-Entropieänderungen an Beispielen erklären.
+• die Gibbs-Helmholtz-Beziehung zur Abschätzung der Spontaneität einfacher chemischer Vorgänge verwenden.
 
 4.3 Reaktionsgeschwindigkeit
 Grobinhalte
-
+•
 
-Reaktionsgeschwindigkeit und deren Beeinflussung
+Reaktionsgeschwindigkeit und deren
+Beeinflussung
 
-
+•
 
 Katalysatoren
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- den Begriff Reaktionsgeschwindigkeit definieren.
- die Abhängigkeit der Reaktionsgeschwindigkeit
-von Temperatur, Konzentration und Zerteilungsgrad erklären.
- die Reaktionsgeschwindigkeits-TemperaturRegel (RGT-Regel) anwenden.
- erklären, dass eine Reaktion auf unterschiedlichen Reaktionswegen ablaufen kann.
- das Funktionsprinzip von Katalysatoren erklären.
+• den Begriff Reaktionsgeschwindigkeit definieren.
+• die Abhängigkeit der Reaktionsgeschwindigkeit von Temperatur, Konzentration und
+Zerteilungsgrad erklären.
+• die Reaktionsgeschwindigkeits-TemperaturRegel (RGT-Regel) anwenden.
+• erklären, dass eine Reaktion auf unterschiedlichen Reaktionswegen ablaufen kann.
+• das Funktionsprinzip von Katalysatoren erklären.
 
 4.4 Gleichgewichtsreaktionen
 Grobinhalte
-
-
+•
+•
 
-
+•
 
-
+•
 
 fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
- Gleichgewichtsreaktionen als ein System von
-Umkehrbarkeit chemischer Reaktionen
+Umkehrbarkeit chemischer Reaktionen • Gleichgewichtsreaktionen als ein System von
 Hin- und Rückreaktionen beschreiben.
-
-das dynamische chemische Gleichgewicht mit
-das dynamische Gleichgewicht chemischer
-einem qualitativen Modell auf Stoff- und TeilReaktionen
-chenebene beschreiben.
- aus einer gegebenen Reaktionsgleichung das
+•
+das dynamische chemische Gleichgewicht
+das dynamische Gleichgewicht chemimit einem qualitativen Modell auf Stoff- und
+scher Reaktionen
+Teilchenebene beschreiben.
+• aus einer gegebenen Reaktionsgleichung
 das Massenwirkungsgesetz
-Massenwirkungsgesetz formulieren.
- voraussagen, wie sich Konzentrations-, Druckund Temperaturänderungen auf ein chemisches
+das Massenwirkungsgesetz formulieren.
+• voraussagen, wie sich Konzentrations-,
+Druck- und Temperaturänderungen auf ein
 Le Châtelier-Prinzip
-Gleichgewicht auswirken.
+chemisches Gleichgewicht auswirken.
 
-26
+27
 
 6. Lerngebiet: praktische Laborarbeit
 Grobinhalte
-
-
-
-
+•
+
+Kenntnis von Glaswaren
+
+•
+•
+
+Sicherheitsaspekte
+Korrekte Handhabung von Chemikalien
+
+•
+
+Durchführung und Auswertung von
+einfachen Experimenten
 
 fachliche Kompetenzen
-
 Die Schülerinnen und Schüler können
- die einfachsten Glaswaren und Labor-Hilfsmittel
-Kenntnis von Glaswaren
-mit ihrem Fachausdruck benennen.
-
-die Warnhinweise zu Gefahrstoffen verstehen.
-Sicherheitsaspekte
- auch mit leicht entzündlichen Stoffen richtig umKorrekte Handhabung von Chemikalien
-gehen.
-Durchführung und Auswertung von einfa-  ein einfaches Experiment anhand einer ausformulierten Arbeitsvorschrift sachgerecht ausführen.
-chen Experimenten
- sorgfältig beobachten und ihre Beobachtungen
-festhalten.
- können aus experimentellen Beobachtungen
-selbständig Schlussfolgerungen ziehen.
+• die einfachsten Glaswaren und LaborHilfsmittel mit ihrem Fachausdruck benennen.
+• die Warnhinweise zu Gefahrstoffen verstehen.
+• auch mit leicht entzündlichen Stoffen richtig
+umgehen.
+• ein einfaches Experiment anhand einer ausformulierten Arbeitsvorschrift sachgerecht
+ausführen.
+• sorgfältig beobachten und ihre Beobachtungen festhalten.
+• können aus experimentellen Beobachtungen selbständig Schlussfolgerungen ziehen.
 
 3. KLASSE
 4. Lerngebiet: Stoffumwandlungen
 4.5 Säure/Base-Reaktionen
 Grobinhalte
-
+•
 
-
+Säuren und Basen; potentielle Säure
+und potentielle Base
 
-
+•
 
-
-
+Stärke potentieller Säuren
+
+•
+
+pH-Wert
+
+•
+
+pH-Wert von Salzlösungen
+
+•
+
+die Bedeutung von Säure/BaseReaktionen
 
 Fachliche Kompetenzen
-
 Die Schülerinnen und Schüler können
- Säure/Base-Reaktionen als Übertragungen von
-Säuren und Basen; potentielle Säure und
-Wasserstoff-Ionen erklären.
-potentielle Base
- die Begriffe Säure und Base definieren.
- für eine gegebene Säure und Base die Protolysereaktion formulieren.
-
-die Säurekonstante als Mass für die Stärke einer
-Stärke potentieller Säuren
-Säure nennen.
- die Gleichgewichts-Lage von Protolysen aufgrund
-der Säurestärke der beteiligten Säuren qualitativ
-angeben.
- den pH-Wert definieren.
-pH-Wert
- für wässrige Lösungen einfache pH-WertBerechnungen durchführen.
-
-qualitativ den pH-Wert von Salzlösungen interpH-Wert von Salzlösungen
-pretieren.
-die Bedeutung von Säure/Base-Reaktionen  an einigen ausgewählten Beispielen aus dem Alltag die Bedeutung von Säure/Base-Reaktionen
-erklären.
+• Säure/Base-Reaktionen als Übertragungen
+von Wasserstoff-Ionen erklären.
+• die Begriffe Säure und Base definieren.
+• für eine gegebene Säure und Base die Protolysereaktion formulieren.
+• die Säurekonstante als Mass für die Stärke
+einer Säure nennen.
+• die Gleichgewichts-Lage von Protolysen aufgrund der Säurestärke der beteiligten Säuren qualitativ angeben.
+• den pH-Wert definieren.
+• für wässrige Lösungen einfache pH-WertBerechnungen durchführen.
+• qualitativ den pH-Wert von Salzlösungen interpretieren.
+• an einigen ausgewählten Beispielen aus dem
+Alltag die Bedeutung von Säure/BaseReaktionen erklären.
 
-27
+28
 
 4.6 Redox-Reaktionen
 Grobinhalte
-
+•
 
 Begriffe Reduktion und Oxidation
 
-
+•
 
 Potentielle Reduktions- und Oxidationsmittel
 
-
+•
 
 Oxidationszahlen
 
-
+•
 
 Redox-Reaktionen
 
-
+•
 
 Galvanische Elemente / Elektrolyse
 
-
+•
 
 Brennstoffzelle
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Redoxreaktion als Elektronenübertragung
-bzw. -verschiebung definieren.
- die Redox-Reihe anwenden, um die Stärke von
-potentiellen Reduktions- und Oxidationsmitteln
-abzuschätzen.
- die Oxidationszahlen von Atomen in Molekülen
-und mehratomigen Ionen ermitteln.
- mit Hilfe der Redox-Reihe die spontane Richtung
-von Redoxvorgängen unter StandardBedingungen qualitativ voraussagen.
- die elektrochemische Stromerzeugung (Prinzip
-der Batterie) und die Elektrolyse erklären.
- die Funktionsweise zweier konkreter Beispiele
-gängiger Batterien erklären.
- die Funktionsweise und Bedeutung von Brennstoffzellen erklären.
+• die Redoxreaktion als Elektronenübertragung bzw. -verschiebung definieren.
+• die Redox-Reihe anwenden, um die Stärke
+von potentiellen Reduktions- und Oxidationsmitteln abzuschätzen.
+• die Oxidationszahlen von Atomen in Molekülen und mehratomigen Ionen ermitteln.
+• mit Hilfe der Redox-Reihe die spontane Richtung von Redoxvorgängen unter StandardBedingungen qualitativ voraussagen.
+• die elektrochemische Stromerzeugung (Prinzip der Batterie) und die Elektrolyse erklären.
+• die Funktionsweise zweier konkreter Beispiele gängiger Batterien erklären.
+• die Funktionsweise und Bedeutung von
+Brennstoffzellen erklären.
 
 5. Lerngebiet: Organische Chemie
 5.1 Systematik und Eigenschaften organischer Stoffe
 Grobinhalte
-
+•
 
-Besonderheiten der Atomsorte Kohlenstoff
+•
 
-
+•
 
-Kohlenwasserstoffe als Grundgerüste organischer Moleküle
-
-
-
-Stoffklassen und funktionelle Gruppen
-
-
-
-Nomenklatur
-
-
-
-Eigenschaften organischer Stoffe
+•
+•
 
 fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- die Vielfalt der Kohlenstoffverbindungen mit der
-Besonderheit des Kohlenstoffatoms erklären.
- die ersten zehn Vertreter der homologen Reihe
-der unverzweigten Alkane mit Namen und Formeln aufzählen.
- einige wichtige Stoffklassen mit deren funktionellen Gruppe wie z. B. Alkohole, Carbonsäuren aufzählen.
- einfache organische Verbindungen nach den
-IUPAC-Regeln benennen.
- typische Eigenschaften von organischen Stoffen
-wie erhöhte Fettlöslichkeit und hoher Energiegehalt aufgrund der Teilchenstruktur erklären.
 
-28
+Die Schülerinnen und Schüler können
+• die Vielfalt der Kohlenstoffverbindungen
+Besonderheiten der Atomsorte Kohmit der Besonderheit des Kohlenstoffatoms
+lenstoff
+erklären.
+• die ersten zehn Vertreter der homologen
+Kohlenwasserstoffe als Grundgerüste
+Reihe der unverzweigten Alkane mit Namen
+organischer Moleküle
+und Formeln aufzählen.
+•
+einige wichtige Stoffklassen mit deren funkStoffklassen und funktionelle Gruppen
+tionellen Gruppe wie z. B. Alkohole, Carbonsäuren aufzählen.
+Nomenklatur
+• einfache organische Verbindungen nach den
+IUPAC-Regeln benennen.
+Eigenschaften organischer Stoffe
+• typische Eigenschaften von organischen
+Stoffen wie erhöhte Fettlöslichkeit und hoher Energiegehalt aufgrund der Teilchenstruktur erklären.
+
+29
 
 5.2 Charakteristische Umwandlungen organischer Stoffe
 Grobinhalte
-
+•
 
 Umwandlungen organischer Stoffe
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- einfache Reaktionstypen der organischen Chemie
-erkennen und anwenden.
+• einfache Reaktionstypen der organischen
+Chemie erkennen und anwenden.
 
-29
+30
 
 Ergänzungsfach Chemie
 STUNDENDOTATION
@@ -109434,140 +109640,142 @@ Grobinhalte
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-− unter Beachtung der Sicherheitsvorschriften
-auch komplexere chemische Experimente
-sachgerecht
+− unter Beachtung der
+Sicherheitsvorschriften auch komplexere
+chemische Experimente sachgerecht
 − ausführen.
-− gängige technische Labor- bzw. Analyse-Geräte
-sinnvoll einsetzen und sicher damit umgehen.
-− Warnhinweise zu Gefahrenstoffen verstehen.
-− sich über das Gefahrenpotential von Stoffen
-informieren.
-− aus experimentellen Beobachtungen logische
-Schlussfolgerungen ziehen.
+− gängige technische Labor- bzw. AnalyseGeräte sinnvoll einsetzen und sicher damit
+umgehen.
+− Warnhinweise zu Gefahrenstoffen
+verstehen.
+− sich über das Gefahrenpotential von
+Stoffen informieren.
+− aus experimentellen Beobachtungen
+logische Schlussfolgerungen ziehen.
 − ihre praktische Arbeit angemessen
 protokollieren bzw. fachgerecht darstellen.
 
 2. Lerngebiet: Vertiefung der theoretischen chemischen Grundlagen
 Grobinhalte zur Auswahl
-2.1 Physikalische Chemie (z.B. quantenchemische
-Aspekte des Atoms und der Atombindung, Fotochemie)
+2.1 Physikalische Chemie (z.B. quantenchemische Aspekte des Atoms und der Atombindung, Fotochemie)
 
-2.2 Anorganische Chemie (z.B. Komplexchemie,
-Säure/Base-Titrationen, Bedeutung von Puffersystemen, Schwerlösliche Salze)
+2.2 Anorganische Chemie (z.B. Komplexchemie, Säure/Base-Titrationen, Bedeutung von
+Puffersystemen, Schwerlösliche Salze)
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 − über Grundkenntnisse der physikalischen
 Chemie Auskunft geben.
 − Zusammenhänge zwischen theoretischen
-Konzepten und Alltagsphänomenen aufzeigen.
+Konzepten und Alltagsphänomenen
+aufzeigen.
 Die Schülerinnen und Schüler können
 − vertiefte Zusammenhänge ausgewählter
-Bereiche der anorganischen Chemie erklären.
+Bereiche der anorganischen Chemie
+erklären.
 − über einige ausgewählte Beispiele von
-anorganischen Reaktionen in ihrer täglichen
-Umgebung Auskunft geben.
-− die Verbindung zu Vorgängen in der Natur und
-Technik herstellen.
+anorganischen Reaktionen in ihrer
+täglichen Umgebung Auskunft geben.
 
-30
+31
 
-2.3 Organische Chemie (z.B. Struktur organischer
-Stoffe, Nomenklatur, ausgewählte Reaktionsmechanismen)
+− die Verbindung zu Vorgängen in der
+Natur und Technik herstellen.
+2.3 Organische Chemie (z.B. Struktur organischer Stoffe, Nomenklatur, ausgewählte Reaktionsmechanismen)
 
 2.4 Biochemie (z.B. Biomoleküle, Beispiele enzymatisch katalysierter Reaktionen, Fotosynthese)
 
-2.4 Toxikologie/Pharmakologie (z.B. Aufnahme,
-Verteilung, Abbau und Ausscheidung von Stoffen im
-Körper, Mechanismen der Toxizität)
-
-2.5 Analytische Chemie (z.B. Analysemethoden wie
-Titration oder Gravimetrie, Instrumentelle Analytik
-wie UV/VIS- und IR-Spektroskopie, NMR, MS)
-
-2.7 Umweltchemie (z.B. Emission, Transport und
-Immission von Umweltchemikalien, Probleme der
-Abfallentsorgung, Bioakkumulation)
-
 Die Schülerinnen und Schüler können
-− vertiefte fachliche Kenntnisse der organischen
-Chemie darlegen.
+− vertiefte fachliche Kenntnisse der
+organischen Chemie darlegen.
 − die Bedeutung der organischen Chemie für
 biologische, medizinische und
 pharmazeutische Aufgabenstellungen
 erläutern.
 Die Schülerinnen und Schüler können
-− biologisch wichtige organische Stoffe wie z.B.
-Kohlenhydrate, Proteine, DNA beschreiben.
+− biologisch wichtige organische Stoffe wie
+z.B. Kohlenhydrate, Proteine, DNA
+beschreiben.
 − wichtige Eigenschaften der genannten
 Biomoleküle erklären.
-− typische biochemische Nachweismethoden wie
-z.B. PCR, Gelelektrophorese, Chromatographie
-usw. beschreiben.
+− typische biochemische Nachweismethoden
+wie z.B. PCR, Gelelektrophorese,
+Chromatographie usw. beschreiben.
+
 Die Schülerinnen und Schüler können
-− die Grundlagen der Toxikologie /
+2.4 Toxikologie/Pharmakologie (z.B. Aufnahme, Verteilung, Abbau und Ausscheidung von − die Grundlagen der Toxikologie /
 Pharmakologie erklären.
+Stoffen im Körper, Mechanismen der Toxizität)
 − anhand aktueller Beispiele vertiefte
 Zusammenhänge zwischen Physiologie,
 Anatomie, Chemie und
 Toxikologie/Pharmakologie beschreiben.
+2.5 Analytische Chemie (z.B. Analysemethoden
+wie Titration oder Gravimetrie, Instrumentelle
+Analytik wie UV/VIS- und IR-Spektroskopie,
+NMR, MS)
+
+2.7 Umweltchemie (z.B. Emission, Transport
+und Immission von Umweltchemikalien, Probleme der Abfallentsorgung, Bioakkumulation)
+
 Die Schülerinnen und Schüler können
-− das Grundprinzip spektroskopischer Verfahren
-wie z.B. NMR-, IR- UV/Visible- und
-Massenspektroskopie erklären.
-− Spektren einfacher Moleküle interpretieren,
-z.B. im Hinblick auf deren Strukturaufklärung.
+− das Grundprinzip spektroskopischer
+Verfahren wie z.B. NMR-, IR- UV/Visibleund Massenspektroskopie erklären.
+− Spektren einfacher Moleküle
+interpretieren, z.B. im Hinblick auf deren
+Strukturaufklärung.
 Die Schülerinnen und Schüler können
 − anhand geeigneter aktueller Beispiele die
-Prinzipien der Umweltchemie wie Entstehung,
-Ausbreitung und Verhalten von Stoffen in der
-Umwelt erklären.
+Prinzipien der Umweltchemie wie
+Entstehung, Ausbreitung und Verhalten
+von Stoffen in der Umwelt erklären.
 − anhand geeigneter aktueller Beispiele die
 Wirkung von chemischen Stoffen auf
 Lebewesen erklären.
 
 3. Lerngebiet: Anwendungen der Chemie im Alltag und in der Technik
-Gerade bei Anwendungen der Chemie im Alltag und in der Technik ist der technische Fortschritt
-rasant, und soll deshalb in die Unterrichtsgestaltung einfliessen, damit inhaltlich aktuelle Lern- und
-deren Teilgebiete gebührend berücksichtig werden können. Die Grobziele und die damit verbundenen fachlichen Kompetenzen dieses Lerngebietes sollen deshalb durch aktuelle und gesellschaftlich
-relevante Inhalte erreicht werden. Die Grobinhalte und fachlichen Kompetenzen dieses Lerngebietes können auch an geeigneten Inhalten der anderen Lerngebiete realisiert werden.
+Gerade bei Anwendungen der Chemie im Alltag und in der Technik ist der technische
+Fortschritt rasant, und soll deshalb in die Unterrichtsgestaltung einfliessen, damit inhaltlich aktuelle Lern- und deren Teilgebiete gebührend berücksichtig werden können. Die
+Grobziele und die damit verbundenen fachlichen Kompetenzen dieses Lerngebietes sol-
+
+32
+
+len deshalb durch aktuelle und gesellschaftlich relevante Inhalte erreicht werden. Die
+Grobinhalte und fachlichen Kompetenzen dieses Lerngebietes können auch an geeigneten Inhalten der anderen Lerngebiete realisiert werden.
 Grobinhalte zur Auswahl
-
-fachliche Kompetenzen
-
-31
 
 3.1 Anwendungen in der Technik
 3.2 Anwendungen im Alltag
 
+fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-− Beispiele chemischer Anwendungen im Alltag
-oder in der Technik nennen und verstehen.
+− Beispiele chemischer Anwendungen im
+Alltag oder in der Technik nennen und
+verstehen.
 − Zusammenhänge zwischen Struktur,
 Eigenschaft oder chemischer Stabilität und
-Anforderungen für den Alltag oder die Technik
-erkennen.
+Anforderungen für den Alltag oder die
+Technik erkennen.
 
-32
+33
 
 Schwerpunktfach Biologie und Chemie
 Teilfach Biologie
 STUNDENDOTATION
 Klasse
 
-1.
+1. 2.
 
 Wochenstunden
 
 0
 
-2.
-
-3.
 0
 
+3.
+
 4.
+
 3
 
 3
@@ -109579,55 +109787,58 @@ Grobinhalte
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-
+•
 
-Experimente zur Beeinflussung des Bakterienwachstums planen, durchführen, auswerten und diskutieren.
+Experimente zur Beeinflussung des Bakterienwachstums planen, durchführen, auswerten
+und diskutieren.
 
-
+•
 
 naturwissenschaftliche Berichte verfassen.
 
-
+•
 
-fundiert über ausgewählte Lebensweisen von Bakterien (z.B. Biofilm, Konjugation etc.) Auskunft geben.
+fundiert über ausgewählte Lebensweisen von
+Bakterien (z.B. Biofilm, Konjugation etc.) Auskunft geben.
 
-
+•
 
 die Bedeutung der Gärung experimentell erfahren.
 
-
+•
 
 verschiedene Gärungstypen unterscheiden.
 
-
+•
 
-sich mit biotechnologischen Anwendungen vertraut
-machen.
+sich mit biotechnologischen Anwendungen
+vertraut machen.
 
 1.3 Anabole und katabole Prozesse
 
-
+•
 
-Stoffwechselwege und deren Bedeutung für verschiedene Organismengruppen verstehen.
+Stoffwechselwege und deren Bedeutung für
+verschiedene Organismengruppen verstehen.
 
 1.4 Erkenntnisgewinnung
 
-
+•
 
-anhand eigener Versuche Rückschlüsse auf den Bau
-der involvierten Organe ziehen.
+anhand eigener Versuche Rückschlüsse auf den
+Bau der involvierten Organe ziehen.
 
-
+•
 
-sich über ein vertieftes Wissen zum Bau und zur
-Funktion des Nervensystems ausweisen.
+sich über ein vertieftes Wissen zum Bau und
+zur Funktion des Nervensystems ausweisen.
 
-
+•
 
 praktische Untersuchen an Lebewesen planen,
 durchführen und auswerten.
 
-
+•
 
 evolutive Entwicklungen erkennen und diskutieren.
 
@@ -109645,21 +109856,21 @@ Die Schülerinnen und Schüler können
 
 2.1 Praktische Ökologie
 
-
+•
 
-die Grundlagen zur Untersuchung eines Ökosystems
-erwerben.
+die Grundlagen zur Untersuchung eines Ökosystems erwerben.
 
 2.2 Ökosysteme
 
-
+•
 
-exemplarisch in einem Ökosystem (z.B. Gewässer,
-Wiese, Wald oder Boden) Daten erheben, auswerten, darstellen und diskutieren.
+exemplarisch in einem Ökosystem (z.B. Gewäs-
 
-33
+34
 
-
+ser, Wiese, Wald oder Boden) Daten erheben,
+auswerten, darstellen und diskutieren.
+•
 
 pflanzensoziologische Untersuchungen durchführen.
 
@@ -109674,66 +109885,67 @@ Die Schülerinnen und Schüler können
 
 3.2 Immunmoleküle
 
-
+•
 
-Wirkungsweise ausgewählter Suchtmittel auf den
-Metabolismus untersuchen und verstehen.
+Wirkungsweise ausgewählter Suchtmittel auf
+den Metabolismus untersuchen und verstehen.
 
-
+•
 
-die Bedeutung und die Wirkungsmechanismen ausgewählter Gifte erklären.
+die Bedeutung und die Wirkungsmechanismen
+ausgewählter Gifte erklären.
 
-
+•
 
-die molekularen Mechanismen der spezifischen
-Immunabwehr inkl. deren Fehlfunktionen erklären.
+die molekularen Mechanismen der spezifischen Immunabwehr inkl. deren Fehlfunktionen erklären.
 
-
+•
 
 die Entstehung der Antikörpervielfalt erläutern.
 
-
+•
 
 Experimente mit Antikörpern durchführen.
 
-3.3 Wechselwirkungen zwischen DNA und Proteinen 
+3.3 Wechselwirkungen zwischen DNA und Pro- •
+teinen
+•
 
 prokaryotische von eukaryotischen Genregulationsmodellen unterscheiden.
+fehlerhafte Wechselwirkungen am Beispiel der
+Entstehung von z.B. Krebs aufzeigen.
 
-
+•
 
-fehlerhafte Wechselwirkungen am Beispiel der Entstehung von z.B. Krebs aufzeigen.
+gentechnologische Methoden (Restriktionsenzyme, Gelelektrophorese etc.) anwenden.
 
-
+•
 
-gentechnologische Methoden (Restriktionsenzyme,
-Gelelektrophorese etc.) anwenden.
-
-
-
-die Bedeutung der Gentechnik zur Klärung gesellschaftsrelevanter Fragen (z.B. Diagnose von Krankheiten, Artbildung, Völkerwanderung) verstehen.
+die Bedeutung der Gentechnik zur Klärung
+gesellschaftsrelevanter Fragen (z.B. Diagnose
+von Krankheiten, Artbildung, Völkerwanderung) verstehen.
 
 3.5 Phylogenie (optional)
 
-
+•
 
 Kladogramme auf Grund von Proteinuntersuchungen erstellen.
 
 3.6 Enzyme (optional)
 
-
+•
 
 Versuche mit Enzymen durchführen und auswerten.
 
 3.7 Cytogenetik (optional)
 
-
+•
 
 Karyogramme erstellen und auswerten.
 
 3.8 Bioinformatik (optional)
 
-
+•
 
 lernen die Arbeitsweise mit Datenbanken kennen.
 
@@ -109747,38 +109959,37 @@ Die Schülerinnen und Schüler können
 
 4.1 Soziobiologie
 
-
+•
 
-anhand von proximaten und ultimaten Fragestellungen ausgewählte Sozialverhalten diskutieren und
-erklären.
+anhand von proximaten und ultimaten Fragestellungen ausgewählte Sozialverhalten diskutieren und erklären.
+
+35
 
 4.2 Ethogramm (optional)
 
-
+4.3 Lernverhalten (optional)
+
+•
 
 Ethogramme selber erstellen.
 
-
+•
 
-Verhaltensweisen auf Basis von Ethogrammen deuten.
+Verhaltensweisen auf Basis von Ethogrammen
+deuten.
 
-
+•
 
-die spezifischen Verknüpfungen von Erfahrung und
-Verhalten erklären.
+die spezifischen Verknüpfungen von Erfahrung
+und Verhalten erklären.
 
-4.3 Lernverhalten (optional)
-
-34
-
-
+•
 
 einfache Versuche zum Lernverhalten auswerten.
 
-* Die mit einem Stern markierten Lerngebiete eignen sich besonders für die Zusammenarbeit der
-am Kombi-SPF beteiligten Fächer.
+* Die mit einem Stern markierten Lerngebiete eignen sich besonders für die Zusammenarbeit der am Kombi-SPF beteiligten Fächer.
 
-35
+36
 
 Teilfach Chemie
 STUNDENDOTATION
@@ -109805,246 +110016,254 @@ Wochenstunden
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
 3. KLASSE
 1. Lerngebiet: praktische Laborarbeit
-Die Grobinhalte und fachlichen Kompetenzen dieses Lerngebiets werden sowohl in der dritten wie
-auch in der vierten Klasse durch geeignete Praktikumsversuche realisiert.
+Die Grobinhalte und fachlichen Kompetenzen dieses Lerngebiets werden sowohl in der
+dritten wie auch in der vierten Klasse durch geeignete Praktikumsversuche realisiert.
 Grobinhalte
- Korrekter Umgang mit Glaswaren und
+• Korrekter Umgang mit Glaswaren und
 Apparaturen
 
- Sicherheit im Labor
- Korrekte Handhabung von Chemikalien
+• Sicherheit im Labor
+• Korrekte Handhabung von Chemikalien
 
- Sorgfältige Planung, Durchführung und
+• Sorgfältige Planung, Durchführung und
 Auswertung von Experimenten
 
- Experimente protokollieren und Bericht
+• Experimente protokollieren und Bericht
 schreiben
- Praktische Anwendung und Erweiterung der
-im Theorie-Unterricht behandelten Themen
+• Praktische Anwendung und Erweiterung
+der im Theorie-Unterricht behandelten
+Themen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die wichtigsten Glaswaren und Labor-Hilfsmittel
-mit ihrem Fachausdruck benennen.
- einfache Apparaturen selber zusammenbauen und
-sicher anwenden.
- Sicherheitsvorschriften sinnvoll interpretieren und
-entsprechend handeln.
- Warnhinweise zu Gefahrstoffen verstehen und sich
-über das Gefahrenpotential der verwendeten Stoffe informieren.
- auch mit leicht entzündlichen oder gesundheitsgefährdenden Stoffen richtig umgehen.
- auch ohne schriftliche Vorschrift planen, wie ein
-chemisches Problem experimentell gelöst werden
-kann.
- Wege vorschlagen, wie eine konkrete Fragestellung experimentell beantwortet werden könnte.
- sorgfältig beobachten und ihre Beobachtungen
-nachvollziehbar protokollieren.
- aus experimentellen Beobachtungen selbständig
-Schlussfolgerungen ziehen.
- ihre praktische Arbeit angemessen protokollieren
-und daraus einen Bericht über ihre praktische Arbeit anfertigen.
- anhand ausgewählter Experimente die im Theorieunterricht erworbenen Kenntnisse im Labor anwenden und vertiefen.
+• die wichtigsten Glaswaren und LaborHilfsmittel mit ihrem Fachausdruck benennen.
+• einfache Apparaturen selber zusammenbauen und sicher anwenden.
+• Sicherheitsvorschriften sinnvoll interpretieren
+und entsprechend handeln.
+• Warnhinweise zu Gefahrstoffen verstehen
+und sich über das Gefahrenpotential der verwendeten Stoffe informieren.
+• auch mit leicht entzündlichen oder gesundheitsgefährdenden Stoffen richtig umgehen.
+• auch ohne schriftliche Vorschrift planen, wie
+ein chemisches Problem experimentell gelöst
+werden kann.
+• Wege vorschlagen, wie eine konkrete Fragestellung experimentell beantwortet werden
+könnte.
+• sorgfältig beobachten und ihre Beobachtungen nachvollziehbar protokollieren.
+• aus experimentellen Beobachtungen selbständig Schlussfolgerungen ziehen.
+• ihre praktische Arbeit angemessen protokollieren und daraus einen Bericht über ihre
+praktische Arbeit anfertigen.
+• anhand ausgewählter Experimente die im
+Theorieunterricht erworbenen Kenntnisse im
+Labor anwenden und vertiefen.
+
+37
 
 2. Lerngebiet: Vertiefung der theoretischen chemischen Grundlagen
-
-36
-
 2.1 Anorganische Chemie
 Grobinhalte
- Schwerlösliche Salze
+• Schwerlösliche Salze
 
- Komplex-Ionen
- Ligandenaustausch-Reaktionen
+• Komplex-Ionen
+• Ligandenaustausch-Reaktionen
 
- Mehrzähnige Liganden
- Komplex-Reaktionen in Natur und Technik
- pH-Pufferlösungen
+• Mehrzähnige Liganden
+• Komplex-Reaktionen in Natur und
+Technik
+• pH-Pufferlösungen
 
- Säure/Base-Titrationen
+• Säure/Base-Titrationen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- das Löslichkeits-Gleichgewicht eines
+• das Löslichkeits-Gleichgewicht eines
 schwerlöslichen Salzes quantitativ
 beschreiben.
- den Aufbau von Komplexen beschreiben.
- die Reaktionsgleichung einer einfachen
-Ligandenaustausch-Reaktion formulieren.
- die Gleichgewichts-Lage von
-Ligandenaustausch-Reaktionen mit Hilfe von
-Komplexbildungskonstanten abschätzen.
- die Stabilität von Komplexen mit mehrzähnigen Liganden erklären.
- einige ausgewählte Beispiele von KomplexReaktionen in Natur und Technik aufzählen.
- die Bedeutung und die Funktionsweise einer
-pH-Pufferlösung erläutern.
- die Gleichung von Henderson-Hasselbalch
-quantitativ anwenden.
- pH-Pufferkurven zeichnen und
+• den Aufbau von Komplexen
+beschreiben.
+• die Reaktionsgleichung einer einfachen
+Ligandenaustausch-Reaktion
+formulieren.
+• die Gleichgewichts-Lage von
+Ligandenaustausch-Reaktionen mit Hilfe
+von Komplexbildungskonstanten
+abschätzen.
+• die Stabilität von Komplexen mit mehrzähnigen Liganden erklären.
+• einige ausgewählte Beispiele von
+Komplex-Reaktionen in Natur und
+Technik aufzählen.
+• die Bedeutung und die Funktionsweise
+einer pH-Pufferlösung erläutern.
+• die Gleichung von HendersonHasselbalch quantitativ anwenden.
+• pH-Pufferkurven zeichnen und
 interpretieren.
- eine Titration praktisch durchführen und
-anhand der aufgenommenen Titrationskurve
-deuten.
+• eine Titration praktisch durchführen und
+anhand der aufgenommenen
+Titrationskurve deuten.
 
 2.2 Physikalische Chemie (optional)
 Grobinhalte
 
- Welle-Teilchen-Dualismus
+• Welle-Teilchen-Dualismus
 
- Orbitalmodell
- Hybridisierung
+• Orbitalmodell
+• Hybridisierung
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Licht und Elektronen als Teilchen- und
+• Licht und Elektronen als Teilchen- und
 Wellenerscheinungen deuten.
- die Bedeutung des Wellenmodells von
+• die Bedeutung des Wellenmodells von
 Elektronen für die Struktur der
 Elektronenhülle erklären.
- die Grundzüge des Orbitalmodells für Atome
-erklären.
- das Hybridisierungsmodell an einfachen
+• die Grundzüge des Orbitalmodells für
+Atome erklären.
+• das Hybridisierungsmodell an einfachen
 Beispielen anwenden.
-
-3. Lerngebiet: Anwendungen der Chemie im Alltag und in der Technik
-Gerade bei Anwendungen der Chemie im Alltag und in der Technik ist der technische Fortschritt
-rasant, und soll deshalb in die Unterrichtsgestaltung einfliessen, damit inhaltlich aktuelle Lern- und
-deren Teilgebiete gebührend berücksichtig werden können. Die Grobziele und die damit verbundenen fachlichen Kompetenzen dieses Lerngebietes sollen deshalb durch aktuelle und gesellschaftlich
-
-37
-
-relevante Inhalte erreicht werden. Die Grobinhalte und fachlichen Kompetenzen dieses Lerngebiets
-werden sowohl in der dritten wie auch in der vierten Klasse an geeigneten Inhalten anderer Lerngebiete realisiert.
-Grobinhalte
-
- Anwendungen in der Technik
- Anwendungen im Alltag
-
- Gesellschaftliche Verantwortung
-
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- gesellschaftlich relevante Anwendungen in
-der Technik oder im Alltag aufzählen.
- Zusammenhänge zwischen chemischen
-Aspekten wie z.B. Struktur, Eigenschaften
-oder chemischer Stabilität und technischen
-Anforderungen erklären.
- Nutzen und/oder Gefahren von
-Anwendungen der Chemie in der Technik
-oder im Alltag anhand konkreter Beispiele
-diskutieren.
 
 38
 
-4. KLASSE
-4. Lerngebiet: Chemie und Umwelt
-Das Ausmass und die Bedeutung der Emission und Immission von Stoffen in der Umwelt ist grossen
-und raschen Veränderungen unterworfen. War beispielsweise vor einigen Jahren das Thema saurer
-Regen und Waldsterben sehr aktuell, sind heute Themen wie Ozon oder Klimawandel wesentlich
-dringlicher. Die Grobziele und die damit verbundenen fachlichen Kompetenzen dieses Lerngebietes
-sollen deshalb durch aktuelle und gesellschaftlich relevante Inhalte erreicht werden.
+3. Lerngebiet: Anwendungen der Chemie im Alltag und in der Technik
+Gerade bei Anwendungen der Chemie im Alltag und in der Technik ist der technische
+Fortschritt rasant, und soll deshalb in die Unterrichtsgestaltung einfliessen, damit inhaltlich aktuelle Lern- und deren Teilgebiete gebührend berücksichtig werden können. Die
+Grobziele und die damit verbundenen fachlichen Kompetenzen dieses Lerngebietes sollen deshalb durch aktuelle und gesellschaftlich relevante Inhalte erreicht werden. Die
+Grobinhalte und fachlichen Kompetenzen dieses Lerngebiets werden sowohl in der dritten wie auch in der vierten Klasse an geeigneten Inhalten anderer Lerngebiete realisiert.
 Grobinhalte
 
-
+• Anwendungen in der Technik
+• Anwendungen im Alltag
+
+• Gesellschaftliche Verantwortung
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• gesellschaftlich relevante Anwendungen
+in der Technik oder im Alltag aufzählen.
+• Zusammenhänge zwischen chemischen
+Aspekten wie z.B. Struktur, Eigenschaften
+oder chemischer Stabilität und
+technischen Anforderungen erklären.
+• Nutzen und/oder Gefahren von
+Anwendungen der Chemie in der Technik
+oder im Alltag anhand konkreter
+Beispiele diskutieren.
+
+39
+
+4. KLASSE
+4. Lerngebiet: Chemie und Umwelt
+Das Ausmass und die Bedeutung der Emission und Immission von Stoffen in der Umwelt
+ist grossen und raschen Veränderungen unterworfen. War beispielsweise vor einigen
+Jahren das Thema saurer Regen und Waldsterben sehr aktuell, sind heute Themen wie
+Ozon oder Klimawandel wesentlich dringlicher. Die Grobziele und die damit verbundenen fachlichen Kompetenzen dieses Lerngebietes sollen deshalb durch aktuelle und gesellschaftlich relevante Inhalte erreicht werden.
+Grobinhalte
+
+•
 
 Stoffe in der Umwelt
 
-
+•
 
 Wirkung von Stoffen auf Lebewesen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Prinzipien der Umweltchemie wie
-Entstehung, Ausbreitung und Verhalten von
-Stoffen in der Umwelt erklären.
- anhand aktueller Beispiele die Wirkung von
-chemischen Stoffen auf Lebewesen erklären.
+• Prinzipien der Umweltchemie wie
+Entstehung, Ausbreitung und Verhalten
+von Stoffen in der Umwelt erklären.
+• anhand aktueller Beispiele die Wirkung
+von chemischen Stoffen auf Lebewesen
+erklären.
 
 2. Lerngebiet: Vertiefung der theoretischen chemischen Grundlagen
 2.3 Organische Chemie
 Grobinhalte
-
-
-
+•
 
-
+•
+•
 
-
-
+•
 
-
+•
+•
+
+•
 
 fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
-Besonderheiten der Atomsorte Kohlenstoff
- erklären, warum Kohlenstoff die Basis der
-organischen Verbindungen darstellt.
-Kohlenwasserstoffe als Grundgerüste
- Alkane, Alkene, Alkine und Arene sicher
-organischer Moleküle
+• erklären, warum Kohlenstoff die Basis
+der organischen Verbindungen darstellt.
+• Alkane, Alkene, Alkine und Arene sicher
 voneinander unterscheiden.
+Kohlenwasserstoffe als Grundgerüste
+• wichtige funktionelle Gruppen erkennen
+organischer Moleküle
+und benennen wie z.B. Hydroxyl-,
 Funktionelle Gruppen
- wichtige funktionelle Gruppen erkennen und
-benennen wie z.B. Hydroxyl-, Carbonyl-,
-Carboxyl- und Amino- Gruppe.
+Carbonyl-, Carboxyl- und AminoGruppe.
+• die typischen Eigenschaften von
 Struktur funktionieller Gruppen und
- die typischen Eigenschaften von organischen
+organischen Stoffklassen auf Grund ihrer
 Eigenschaften organischer Stoffklassen
-Stoffklassen auf Grund ihrer funktioniellen
-Gruppen erklären.
-Nomenklatur organischer Verbindungen
- einfache organische Moleküle systematisch
-benennen.
-Struktur organischer Moleküle und Isomerie  zwischen Konstitution, Konfiguration und
-Konformation eines organischen Moleküls
-unterscheiden.
- die Bedeutung der Isomerie für Biologie,
+funktioniellen Gruppen erklären.
+Nomenklatur organischer Verbindungen • einfache organische Moleküle
+systematisch benennen.
+Struktur organischer Moleküle und
+• zwischen Konstitution, Konfiguration
+Isomerie
+und Konformation eines organischen
+Moleküls unterscheiden.
+• die Bedeutung der Isomerie für Biologie,
 Medizin und Pharmakologie verstehen.
+• ausgewählte organische Reaktionstypen
+an einfachen Beispielen erkennen und
 Reaktionstypen der organischen Chemie
- ausgewählte organische Reaktionstypen an
-einfachen Beispielen erkennen und erklären.
+erklären.
+Besonderheiten der Atomsorte
+Kohlenstoff
+
+40
 
 2. Lerngebiet: Vertiefung der theoretischen chemischen Grundlagen
 2.4 Toxikologie/Pharmakologie
-
-39
-
 Grobinhalte
-
+•
 
 Grundkonzepte der
 Toxikologie/Pharmakologie
 
-
+•
 
-Aufnahme, Verteilung und Ausscheidung
-von Fremdstoffen
+Aufnahme, Verteilung und
+Ausscheidung von Fremdstoffen
 
-
+•
 
 Umwandlung von Fremdstoffen
 
-
+•
 
 Wirkweise von Fremdstoffen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die grafische Darstellung der Dosis/WirkungsBeziehung interpretieren.
- ausgewählte Begriffe wie z.B. EC 50, LD 50 ,
+• die grafische Darstellung der
+Dosis/Wirkungs-Beziehung
+interpretieren.
+• ausgewählte Begriffe wie z.B. EC50, LD50 ,
 NOEL definieren.
- die Aufnahme, Verteilung und Ausscheidung
-von Stoffen auf Grund ihrer chemischen und
-physikalischen Eigenschaften nachvollziehen.
- Phase-I - und Phase-II - Reaktionen
-beschreiben und für ausgewählte Beispiele
-nachvollziehen.
- für ausgewählte Beispiele die Wirkweise von
-Fremdstoffen erklären.
+• die Aufnahme, Verteilung und
+Ausscheidung von Stoffen auf Grund
+ihrer chemischen und physikalischen
+Eigenschaften nachvollziehen.
+• Phase-I - und Phase-II - Reaktionen
+beschreiben und für ausgewählte
+Beispiele nachvollziehen.
+• für ausgewählte Beispiele die Wirkweise
+von Fremdstoffen erklären.
 
-40
+41
 
 Gemeinsame Lerngebiete und fachliche Kompetenzen des kombinierten Schwertpunktfaches Biologie und Chemie
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
@@ -110057,12 +110276,12 @@ Die Schülerinnen und Schüler können
 
 1.1 Lebensräume
 
-
+•
 
-mittels chemischen und biologischen Methoden
-Daten erheben, auswerten, darstellen und diskutieren.
+mittels chemischen und biologischen Methoden Daten erheben, auswerten, darstellen und
+diskutieren.
 
-
+•
 
 Lebensräume ausgehend von biologischen und
 chemischen Blickwinkeln beurteilen.
@@ -110075,20 +110294,20 @@ Die Schülerinnen und Schüler können
 
 2.1 Naturwissenschaftliche Arbeit
 
-
+•
 
-sich zu einem selbst gewählten Thema die notwendigen theoretischen Hintergründe erarbeiten.
+sich zu einem selbst gewählten Thema die
+notwendigen theoretischen Hintergründe erarbeiten.
 
-
+•
 
-ausgehend von Hypothesen die Versuche planen,
-auswerten und diskutieren.
+ausgehend von Hypothesen die Versuche planen, auswerten und diskutieren.
 
-
+•
 
 einen schriftlichen Bericht nach naturwissenschaftlichem Raster erstellen.
 
-41
+42
 
 Grundlagenfach Deutsch
 STUNDENDOTATION
@@ -110113,8 +110332,9 @@ Wochenstunden
 4
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
-Die basalen fachlichen Kompetenzen für allgemeine Studierfähigkeit in Erstsprache vom 17. März 2016 gemäss
-Anhang zum Rahmenlehrplan der EDK für die Maturitätsschulen vom 9. Juni 1994 sind kursiv und blau markiert.
+Die basalen fachlichen Kompetenzen für allgemeine Studierfähigkeit in Erstsprache vom 17.
+März 2016 gemäss Anhang zum Rahmenlehrplan der EDK für die Maturitätsschulen vom 9. Juni
+1994 sind kursiv und blau markiert.
 
 1. KLASSE
 Lerngebiete / Grobinhalte
@@ -110125,19 +110345,16 @@ fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
 
-1.1. Einführung in literarische Gattungen
-und Textsorten (Epik, Dramatik, Lyrik)
+1.1. Einführung in literarische Gattungen und Textsorten (Epik, Dramatik, Lyrik)
+1.2 Gemeinsame Lektüre, Besprechung und Diskussion
 
-
+•
 
 literarische Ausdrucksformen charakterisieren
 
-1.2 Gemeinsame Lektüre, Besprechung
-und Diskussion
-
-
-
-
+•
+•
+•
 
 Texte genau lesen, analysieren und verstehen
 das eigene Verständnis reflektieren
@@ -110145,16 +110362,15 @@ mit Texten produktiv umgehen
 
 1.3 Lesetechnik
 
-
+•
 
-Lesetechniken und -strategien unterscheiden sowie situations- und
-textsortengerecht einsetzen
+Lesetechniken und -strategien unterscheiden sowie situations- und textsortengerecht einsetzen
 
 1.4 Methoden der Textinterpretation
 
-
-
-
+•
+•
+•
 
 literarische Grundbegriffe anwenden
 grundlegende Interpretationsverfahren umsetzen
@@ -110162,7 +110378,7 @@ sich mit Literatur analytisch und kreativ auseinandersetzen
 
 1.5 Sachtexte
 
-
+•
 
 Sachtexte analysieren und verstehen
 
@@ -110172,40 +110388,38 @@ Die Schülerinnen und Schüler können
 
 2.1 Schulische Textsorten
 
-
+•
 
 Textsorten charakterisieren und umsetzen
 
 2.2 Literarische Textsorten
 
-
+•
 
 kurze erzählende Texte verfassen
 
 2.3 Schreibprozess
 
-
+•
 
-grundsätzliche Funktionen des Schreibens bei der Textproduktion
-berücksichtigen
-ihr Schreiben als strukturierten Prozess organisieren und reflektieren
-analoge und digitale Wörterbücher bzw. Informationsmedien
-sinnvoll nutzen
+grundsätzliche Funktionen des Schreibens bei der Textproduktion berücksichtigen
+ihr Schreiben als strukturierten Prozess organisieren und
+reflektieren
 
-
-
+•
+•
 
-2.4 Inspirations- und Kreativtechniken
+analoge und digitale Wörterbücher bzw. Informationsmedien sinnvoll nutzen
 
-
-
-ihre Kreativität gezielt erweitern
-
-42
+43
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+
+2.4 Inspirations- und Kreativtechniken
+
+•
 
 3. Hören und Sprechen
 
@@ -110213,31 +110427,35 @@ Die Schülerinnen und Schüler können
 
 3.1 Zuhören
 
-
+•
 
 mündlicher Rede folgen und diese sinngemäss wiedergeben
 
 3.2 Diskutieren
 
-
-
-
+•
+•
 
 einen kurzen Redebeitrag prägnant gestalten
 sich differenziert und sachbezogen in eine Diskussion einbringen
 die eigene Position vertreten und fremde Positionen erfragen
 
+•
+
 3.3 Präsentieren
 
-
-
+•
+
+ihre Kreativität gezielt erweitern
+
+•
 
 Sachverhalte wirkungsvoll und adressatengerecht vortragen
 Präsentationstechniken gezielt einsetzen
 
 3.4. Vorlesen
 
-
+•
 
 Texte gestaltend und publikumsorientiert vorlesen
 
@@ -110247,20 +110465,19 @@ Die Schülerinnen und Schüler können
 
 4.1 Grammatik
 
-
+•
 
-die grundlegenden Regeln der Rechtschreibung, Zeichensetzung
-und Grammatik sicher anwenden
+die grundlegenden Regeln der Rechtschreibung, Zeichensetzung und Grammatik sicher anwenden
 
 4.2 Kommunikationstheorie
 
-
+•
 
 Kommunikationsprozesse analysieren
 
 4.3 Umgang mit Medien
 
-
+•
 
 ihre Medienbiographie reflektieren
 
@@ -110273,89 +110490,92 @@ fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
 
-1.1 Literarische Texte verschiedener
-Gattungen zu thematischen Schwerpunkten
+1.1 Literarische Texte verschiedener Gattungen zu thematischen
+Schwerpunkten
 
-
-
+•
+•
 
-sprachlich und inhaltlich anspruchsvolle Texte verstehen
 gattungsspezifische Grundbegriffe anwenden
 
 1.2 Exemplarischer Einblick in eine
 literaturgeschichtliche Epoche
 
-
+•
 
 die historische Dimension von Literatur erkennen
 
-1.3 Vertiefung in die Methoden der
-Interpretation
+1.3 Vertiefung in die Methoden
+der Interpretation
 
-
-
+•
+•
 
 komplexere Interpretationsverfahren gezielt anwenden
-sich durch eigene Fragestellungen mit Texten auseinandersetzen
 
 1.4. Textualität und Literarizität
 
-
-
+•
+•
 
+sprachlich und inhaltlich anspruchsvolle Texte verstehen
+
+sich durch eigene Fragestellungen mit Texten auseinandersetzen
 Kriterien der Textualität unterscheiden und anwenden
-reflektieren, was Texte in besonderem Sinne zu Literatur macht
+reflektieren, was Texte in besonderem Sinne zu Literatur
+macht
 
-1.5. Literatur und mediale Umsetzungen
-
-
-
-Bezüge zwischen literarischen Texten und ihren medialen Adaptionen herausarbeiten
-
-1.6. Sachtexte
-
-
-
-anspruchsvolle Sachtexte verstehen und beurteilen
-
-1.7. Recherche
-
-
-
-die für ein vertieftes Leseverständnis benötigten Informationen
-gezielt beschaffen
-
-2. Schreiben
-
-Die Schülerinnen und Schüler können
-
-43
+44
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
 
+1.5. Literatur und mediale Umsetzungen
+
+•
+
+Bezüge zwischen literarischen Texten und ihren medialen
+Adaptionen herausarbeiten
+
+1.6. Sachtexte
+
+•
+
+anspruchsvolle Sachtexte verstehen und beurteilen
+
+1.7. Recherche
+
+•
+
+die für ein vertieftes Leseverständnis benötigten Informationen gezielt beschaffen
+
+2. Schreiben
+
+Die Schülerinnen und Schüler können
+
 2.1 Sachtextsorten
 
-
+•
 
 wichtige Sachtextsorten charakterisieren und umsetzen
 
 2.2 Schreibprozess
 
-
-
+•
 
-2.3. Einführung ins wissenschaftliche
-Schreiben
+eigene und fremde Texte redaktionell überarbeiten und
+verbessern
 
-
+•
 
-eigene und fremde Texte redaktionell überarbeiten und verbessern
-den Computer und digitale Hilfsmittel für das Schreiben effizient
-nutzen
-Grundregeln und Methoden des wissenschaftlichen Schreibens
-anwenden
+den Computer und digitale Hilfsmittel für das Schreiben
+effizient nutzen
+Grundregeln und Methoden des wissenschaftlichen Schreibens anwenden
+
+2.3. Einführung ins wissenschaftliche Schreiben
+
+•
 
 3. Hören und Sprechen
 
@@ -110363,27 +110583,26 @@ Die Schülerinnen und Schüler können
 
 3.1 Zuhören
 
-
+•
 
 mündlicher Rede folgen und zum Gesagten Stellung nehmen
 
 3.2 Argumentieren
 
-
+•
 
 differenziert und sachbezogen argumentieren
 
 3.3 Präsentations- und Vortragstechnik
 3.4. Feedback
 
-
+•
 
 ein Referat vorbereiten und halten
 
-
+•
 
-eine konstruktive Rückmeldung geben und auf Kritik angemessen
-reagieren
+eine konstruktive Rückmeldung geben und auf Kritik angemessen reagieren
 
 4. Sprach- und Medienreflexion
 
@@ -110391,17 +110610,18 @@ Die Schülerinnen und Schüler können
 
 4.1 Grammatik
 
-
+•
 
-grammatische Probleme am Einzelfall reflektieren und bewältigen
+grammatische Probleme am Einzelfall reflektieren und
+bewältigen
 
 4.2 Sprachwissenschaft
 
-
+•
 
 exemplarische sprachwissenschaftliche Fragen erörtern
 
-44
+45
 
 3. KLASSE
 Lerngebiete / Grobinhalte
@@ -110414,62 +110634,65 @@ Die Schülerinnen und Schüler können
 
 1.1 Literarische Texte aus verschiedenen Gattungen und Epochen
 
-
-
+•
 
-anspruchsvolle Texte verschiedener Epochen analysieren, verstehen
-und literaturgeschichtlich einordnen
-ein Sensorium für andere Kulturen und für die Geschichtlichkeit
-von Texten entwickeln
+anspruchsvolle Texte verschiedener Epochen analysieren,
+verstehen und literaturgeschichtlich einordnen
+
+•
+
+ein Sensorium für andere Kulturen und für die Geschichtlichkeit von Texten entwickeln
 
 1.2 Literaturgeschichte
 
-
-
+•
+•
 
 literarische Epochen charakterisieren
 zu Texten aus älteren Epochen einen Zugang finden
 
 1.3 Selbstständige Interpretation
 
-
+•
 
-ein literarisches Werk selbstständig lesen und es in seinen Grundzügen interpretieren
+ein literarisches Werk selbstständig lesen und es in seinen
+Grundzügen interpretieren
 
 1.4. Sach- und Medientexte
 
-
+•
 
-die Argumentationsstruktur von anspruchsvollen Sachtexten und
-journalistischen Texten analysieren
+die Argumentationsstruktur von anspruchsvollen Sachtexten und journalistischen Texten analysieren
 die Textqualität kritisch beurteilen
 
-
+•
 2. Schreiben
 
 Die Schülerinnen und Schüler können
 
 2.1 Argumentierendes Schreiben
 
-
+•
 
-einen Sachverhalt erörtern und dazu differenziert Stellung nehmen
+einen Sachverhalt erörtern und dazu differenziert Stellung
+nehmen
 
 2.2 Journalistische Textsorten
 
-
+•
 
 journalistische Textsorten charakterisieren und selber produktiv umsetzen
 
-2.3 Literarisches und kreatives Schreiben
+2.3 Literarisches und kreatives
+Schreiben
 
-
+•
 
 Texte für ein Publikum verfassen
 
 2.4. Schreibprozess
 
-
+•
 
 das eigene Schreiben stilistisch variieren
 
@@ -110479,19 +110702,19 @@ Die Schülerinnen und Schüler können
 
 3.1 Vortragen
 
-
+•
 
 literarische Texte szenisch umsetzen
 
 3.2 Argumentieren
 
-
+•
 
 differenziert, sachbezogen und kritisch argumentieren
 
 3.3 Gespräche
 
-
+•
 
 ein Gespräch strukturiert führen
 
@@ -110501,19 +110724,20 @@ Die Schülerinnen und Schüler können
 
 4.1 Sprachwissenschaft
 
-
-
+•
+•
 
 4.2 Umgang mit Medien
 
-
+•
 
-Wandel und Kontinuität der Sprache an ausgewählten Beispielen
-erläutern
-ein Bewusstsein für sprachliche Phänomene entwickeln und linguistische Begriffe zu deren Beschreibung anwenden
-Erscheinungsformen der Medienlandschaft analysieren und verstehen
+Wandel und Kontinuität der Sprache an ausgewählten Beispielen erläutern
+ein Bewusstsein für sprachliche Phänomene entwickeln und
+linguistische Begriffe zu deren Beschreibung anwenden
+Erscheinungsformen der Medienlandschaft analysieren und
+verstehen
 
-45
+46
 
 4. KLASSE
 Lerngebiete / Grobinhalte
@@ -110524,39 +110748,40 @@ fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
 
-1.1 Literaturgeschichte und exemplarische Texte der Gegenwartsliteratur
+1.1 Literaturgeschichte und
+exemplarische Texte der Gegenwartsliteratur
 
-
+•
 
-Texte verschiedener Epochen analysieren, verstehen, in ihren kulturellen und literaturhistorischen Kontext einordnen und dabei diese
-Einordnung kritisch hinterfragen
+Texte verschiedener Epochen analysieren, verstehen, in
+ihren kulturellen und literaturhistorischen Kontext einordnen und dabei diese Einordnung kritisch hinterfragen
 
 1.2. Anspruchsvolle Methoden der
 Interpretation
 
-
-
+•
+•
 
 1.3 Wertung und Literaturkritik
 
-
-
+•
 
 unterschiedliche Interpretationsansätze nachvollziehen
-ein literarisches Werk selbstständig erarbeiten und interpretieren
-sowie den Leseprozess reflektieren
-ein begründetes Werturteil über einen literarischen Text abgeben
+ein literarisches Werk selbstständig erarbeiten und interpretieren sowie den Leseprozess reflektieren
+ein begründetes Werturteil über einen literarischen Text
+abgeben
 Fragen der literarischen Qualität reflektieren
 
+•
 1.4. Literatur und Gesellschaft
 
-
+•
 
 1.5. Sach- und Medientexte
 
-
-
-
+•
+•
+•
 
 2. Schreiben
 
@@ -110564,13 +110789,13 @@ Die Schülerinnen und Schüler können
 
 2.1 Argumentierendes und essayistisches Schreiben
 
-
+•
 
 prüfungsrelevante Textsorten verfassen
 
 2.2 Schreibprozess
 
-
+•
 
 das eigene Schreiben reflektieren
 
@@ -110580,24 +110805,26 @@ Die Schülerinnen und Schüler können
 
 3.1 Vortrag und Rhetorik
 
-
-
+•
+•
 
 3.2 Prüfungsgespräch
 
-
-
+•
+•
 
-literarische Texte als Beitrag zu aktuellen und vergangenen gesellschaftlichen Debatten wahrnehmen
+literarische Texte als Beitrag zu aktuellen und vergangenen
+gesellschaftlichen Debatten wahrnehmen
 die Rolle der Literatur für die Gesellschaft reflektieren
 Aspekte des Literaturbetriebs charakterisieren
-mit essayistischen, philosophischen und wissenschaftlichen Texten
-umgehen
 
-eine Rede nach rhetorischen Gesichtspunkten verfassen und halten
+mit essayistischen, philosophischen und wissenschaftlichen
+Texten umgehen
+
+eine Rede nach rhetorischen Gesichtspunkten verfassen und
+halten
 rhetorische Figuren unterscheiden und gezielt einsetzen
-ein Prüfungsgespräch kompetent und fachsprachlich adäquat
-gestalten
+ein Prüfungsgespräch kompetent und fachsprachlich adäquat gestalten
 Positionen differenziert vertreten
 
 4. Sprach- und Medienreflexion
@@ -110606,17 +110833,17 @@ Die Schülerinnen und Schüler können
 
 4.1 Sprachphilosophie
 
-
+•
 
 Zusammenhänge von Sprache und Wirklichkeit kritisch reflektieren
 
 4.2 Umgang mit Medien
 
-
+•
 
 sich kompetent und kritisch in der Medienlandschaft bewegen
 
-46
+47
 
 Grundlagenfach Englisch
 STUNDENDOTATION
@@ -110643,18 +110870,15 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
-
+•
 
-
-
-
+•
 
 Grammatik der Bezirksschule: Wiederholung
-- Zeiten (Present simple/continuous; past
-simple/continuous; past/ present perfect;
-going to-/will-future)
+- Zeiten (Present simple/continuous;
+past simple/continuous; past/ present perfect; going to-/will-future)
 - Das Passiv
 - Modalverben
 - Indirekte Rede
@@ -110664,24 +110888,30 @@ Grammatik der intermediate Stufe: Vertiefung und Erweiterung
 Wortschatz des Lehrmittels, evt. eines
 Grund- und Aufbauwortschatzes
 
+•
+•
+
+•
+
+•
+•
+
+•
+
 Sprachvergleich
 
-
-
-
-
-
-
-
-der Lernstufe entsprechend grammatikalische
-Strukturen erkennen und anwenden
+der Lernstufe entsprechend grammatikalische Strukturen erkennen und anwenden
 grammatikalische Systeme in ihren Zusammenhängen verstehen (z.B. Zeitensystem)
 
-ihre Sprachkompetenz der Lernstufe entsprechend im Bereich des Wortschatzes erweitern
-der Stufe entsprechende Wörterbücher benützen (gedruckt und online)
-grundlegende Gemeinsamkeiten und Unterschiede in den Bereichen Grammatik und Wortschatz zwischen Englisch und anderen Schulsprachen erkennen
+ihre Sprachkompetenz der Lernstufe entsprechend im Bereich des Wortschatzes
+erweitern
+der Stufe entsprechende Wörterbücher
+benützen (gedruckt und online)
+grundlegende Gemeinsamkeiten und Unterschiede in den Bereichen Grammatik
+und Wortschatz zwischen Englisch und
+anderen Schulsprachen erkennen
 
-47
+48
 
 2. Lerngebiet: Kommunikation
 Grobinhalte
@@ -110689,64 +110919,59 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Hören
 
-
+•
 
-
+•
 
-
+•
 
 Sprechen
 
-
-
-
+•
+•
+•
 
-
-
+•
+•
 
 der Lernstufe entsprechend Hörtexte im
-Rahmen des Lehrmittels verstehen (z.B. Alltagssituationen, Songs, einfache Dialoge und
-Sachtexte)
+Rahmen des Lehrmittels verstehen (z.B.
+Alltagssituationen, Songs, einfache Dialoge und Sachtexte)
 die Hauptpunkte von einfachen / mittelschweren, vom Lehrmittel unabhängigen, authentischen Hörtexten verstehen
-die ihnen bekannten Wörter, Ausdrücke und
-Strukturen korrekt anwenden
-sich ausdrücken, ohne dass die Aussprache
-das Verständnis hemmt
-sich in den meisten häufig wiederkehrenden
-Alltagssituationen mit einfachen sprachlichen
-Mitteln verständigen
-sich an einfachen Gesprächen über vertraute
-Themen beteiligen
-eine geübte Präsentation eines vertrauten
-Themas machen und auf Fragen eingehen
-(z.B. über Hobby, Familie, persönliche Erlebnisse)
+die ihnen bekannten Wörter, Ausdrücke
+und Strukturen korrekt anwenden
+sich ausdrücken, ohne dass die Aussprache das Verständnis hemmt
+sich in den meisten häufig wiederkehrenden Alltagssituationen mit einfachen
+sprachlichen Mitteln verständigen
+sich an einfachen Gesprächen über vertraute Themen beteiligen
+eine geübte Präsentation eines vertrauten Themas machen und auf Fragen eingehen (z.B. über Hobby, Familie, persönliche Erlebnisse)
 
-
+•
 
 Lesen
 
-
+•
 
-einfache / mittelschwere Texte (meistens im
-Rahmen des Lehrmittels oder einfache literarische Werke) vorlesen, verstehen, in eigenen
-Worten zusammenfassen und ihre Meinung
-dazu äussern
+einfache / mittelschwere Texte (meistens
+im Rahmen des Lehrmittels oder einfache literarische Werke) vorlesen, verstehen, in eigenen Worten zusammenfassen und ihre Meinung dazu äussern
 
-
+•
 
 Schreiben
 
-
+•
 
-die ihnen bekannten Wörter, Ausdrücke und
-Strukturen korrekt anwenden
-einfache kürzere Texte schreiben (z.B. persönlicher Brief, kurze Mitteilungen, kurze Zusammenfassungen, Kommentare)
+die ihnen bekannten Wörter, Ausdrücke
+und Strukturen korrekt anwenden
+einfache kürzere Texte schreiben (z.B.
+persönlicher Brief, kurze Mitteilungen,
+kurze Zusammenfassungen, Kommentare)
 
-48
+49
 
 3. Lerngebiet: Literatur und Kultur
 Grobinhalte
@@ -110754,41 +110979,43 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
-Literarische Lehrmitteltexte und stufengerechte Originaltexte (Jugendliteratur, kurze
-Romane, Theaterstück, Shortstorys und Lyrik)
+Literarische Lehrmitteltexte und stufengerechte Originaltexte (Jugendliteratur,
+kurze Romane, Theaterstück, Shortstorys
+und Lyrik)
 
-
+•
 
-
+•
 
-Einführung in die Grundbegriffe der Literaturanalyse (z.B. plot, character, setting, etc.)
+Einführung in die Grundbegriffe der Literaturanalyse (z.B. plot, character, setting,
+etc.)
 
-
+•
 
-Grundbegriffe der Literaturanalyse verstehen
-und anwenden
+Grundbegriffe der Literaturanalyse verstehen und anwenden
 
-
+•
 
-kulturelle Aspekte z.B. aus dem sozialen, politischen, gesellschaftlichen, wirtschaftlichen
-oder historischen Bereich
+kulturelle Aspekte z.B. aus dem sozialen,
+politischen, gesellschaftlichen, wirtschaftlichen oder historischen Bereich
 
-
+•
 
-einfache / mittelschwere Beiträge (Text, Tondokument, Film) über gesellschaftliche Aspekte der englischsprachigen Welt verstehen,
-in eigenen Worten zusammenfassen und ihre
-Meinung dazu äussern (z.B. Festivals, Traditionen, Schulsysteme)
-über Ähnlichkeiten und Unterschiede zwischen verschiedenen Ländern und Regionen
-sprechen
+einfache / mittelschwere Beiträge (Text,
+Tondokument, Film) über gesellschaftliche Aspekte der englischsprachigen Welt
+verstehen, in eigenen Worten zusammenfassen und ihre Meinung dazu äussern (z.B. Festivals, Traditionen, Schulsysteme)
+über Ähnlichkeiten und Unterschiede
+zwischen verschiedenen Ländern und
+Regionen sprechen
 
-
+•
 
-
+•
 
-einfache / mittelschwere Originaltexte lesen
-und verstehen
+einfache / mittelschwere Originaltexte
+lesen und verstehen
 relevante Aspekte des Werkes zusammenfassen und kommentieren
 
 2. KLASSE
@@ -110798,93 +111025,104 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Grammatik der upper-intermediate Stufe: Vertiefung und Erweiterung
 
-
+•
 
 Wortschatz (Erweiterung)
 
-
+•
 
-der Lernstufe entsprechend grammatikalische Strukturen reflektieren und anwenden,
-sowie Zusammenhänge im grammatikalischen System erkennen
+der Lernstufe entsprechend grammatikalische Strukturen reflektieren und anwenden, sowie Zusammenhänge im
+grammatikalischen System erkennen
 
-
+•
 
 lexikalische Strukturen (z.B. verb patterns,
-word formation, chunks) erkennen und die daraus gewonnenen Erkenntnisse anwenden
-ihre Sprachkompetenz der Lernstufe entsprechend im Bereich des Wortschatzes erweitern
-(z.B. collocations, phrasal verbs)
+word formation, chunks) erkennen und
+die daraus gewonnenen Erkenntnisse
+anwenden
+ihre Sprachkompetenz der Lernstufe entsprechend im Bereich des Wortschatzes
+erweitern (z.B. collocations, phrasal verbs)
 
-
+•
 
-
-
+•
 
 Sprachvergleich
 
-Gemeinsamkeiten in den Bereichen Wortschatz und Grammatik zwischen Englisch und
-anderen Schulsprachen erkennen
+•
+
+Gemeinsamkeiten in den Bereichen
+Wortschatz und Grammatik zwischen
+Englisch und anderen Schulsprachen erkennen
+
+50
 
 2. Lerngebiet: Kommunikation
-
-49
-
 Grobinhalte
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Hören
 
-
+•
 
-
+•
 
-
+•
 
 Sprechen
 
-
-
-
-
-
+•
+•
+•
+•
+•
 
-
+•
 
 Lesen
 
-
+•
 
-
+•
 
-
+•
 
 Schreiben
 
-
-
+•
+•
 
-mittelschwere bis anspruchsvolle Hörtexte
-des im Klassenunterricht verwendeten Lehrmittels verstehen
-die Hauptpunkte der vom Lehrmittel unabhängigen Hörtexte verstehen, wenn Standardsprache klar und eher langsam gesprochen wird (z.B. Songs, Ausschnitte aus TVShows)
+mittelschwere bis anspruchsvolle Hörtexte des im Klassenunterricht verwendeten
+Lehrmittels verstehen
+die Hauptpunkte der vom Lehrmittel unabhängigen Hörtexte verstehen, wenn
+Standardsprache klar und eher langsam
+gesprochen wird (z.B. Songs, Ausschnitte
+aus TV-Shows)
 relativ fliessend sprechen
-die ihnen bekannten Wörter, Ausdrücke und
-Strukturen korrekt anwenden
-sich in Alltagssituationen ohne grössere Probleme verständigen
+die ihnen bekannten Wörter, Ausdrücke
+und Strukturen korrekt anwenden
+sich in Alltagssituationen ohne grössere
+Probleme verständigen
 sich an einfachen Gesprächen über allgemeine Themen beteiligen
-ein selbst gewähltes, vertrautes Thema präsentieren, eine nachfolgende Diskussion einleiten und weitgehend führen
-mittelschwere Texte (meistens im Rahmen
-des Lehrmittels) vorlesen, verstehen, in eigenen Worten zusammenfassen und ihre Meinung dazu äussern
+ein selbst gewähltes, vertrautes Thema
+präsentieren, eine nachfolgende Diskussion einleiten und weitgehend führen
+mittelschwere Texte (meistens im Rahmen des Lehrmittels) vorlesen, verstehen,
+in eigenen Worten zusammenfassen und
+ihre Meinung dazu äussern
 authentische Sachtexte und mittelschwere literarische Werke mit Hilfe verschiedener Lesestrategien erschliessen
-die ihnen bekannten Wörter, Ausdrücke und
-Strukturen korrekt anwenden
-unterschiedliche kürzere Textsorten schreiben (z.B. Kurzaufsätze, persönliche Stellungnahmen)
+die ihnen bekannten Wörter, Ausdrücke
+und Strukturen korrekt anwenden
+unterschiedliche kürzere Textsorten
+schreiben (z.B. Kurzaufsätze, persönliche
+Stellungnahmen)
 
 3. Lerngebiet: Literatur und Kultur
 Grobinhalte
@@ -110892,41 +111130,42 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
-Stufengerechte Originalliteratur (z.B. Romane, 3-act plays, etc.)
+Stufengerechte Originalliteratur (z.B.
+Romane, 3-act plays, etc.)
 
-
+•
 
-mittelschwere Originaltexte lesen und verstehen
+mittelschwere Originaltexte lesen und
+verstehen
 
-
+•
 
-Vertiefung der Literaturanalyse (z.B. point of
-view, theme, motif, etc.)
+Vertiefung der Literaturanalyse (z.B.
+point of view, theme, motif, etc.)
 
-
+•
 
 weitere Begriffe der Literaturanalyse verstehen und anwenden
 stilistische Mittel erkennen
 
-
+•
 
-50
+51
 
-
+•
 
-kulturelle Aspekte z.B. aus dem sozialen, politischen, gesellschaftlichen, wirtschaftlichen
-oder historischen Bereich
+•
 
-
+kulturelle Aspekte z.B. aus dem sozialen,
+politischen, gesellschaftlichen, wirtschaftlichen oder historischen Bereich
 
-
+•
 
-Eigenheiten anderer Kulturen anhand englischsprachiger Beiträge (Texte, Tondokumente, Film) erkennen und benennen
-ihre eigenen Wertvorstellungen reflektieren
-und so einen differenzierten Umgang mit
-‚Andersartigkeit’ pflegen
+Eigenheiten anderer Kulturen anhand
+englischsprachiger Beiträge (Texte, Tondokumente, Film) erkennen und benennen
+ihre eigenen Wertvorstellungen reflektieren und so einen differenzierten Umgang mit ‚Andersartigkeit’ pflegen
 
 3. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -110935,45 +111174,43 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
-Grammatikthemen der upper-intermediate /
-advanced Stufe
+Grammatikthemen der upperintermediate / advanced Stufe
 
-
+•
 
-anspruchsvolle grammatikalische Strukturen
-erkennen und anwenden
+anspruchsvolle grammatikalische Strukturen erkennen und anwenden
 
-
+•
 
 Wortschatz
 
-
+•
 
-ihren Wortschatz selbständig thematisch erweitern und anwenden
+ihren Wortschatz selbständig thematisch
+erweitern und anwenden
 einsprachige Wörterbücher benutzen
 
-
-
+•
+•
 
 Sprachreflexion
 
-
-
+•
+•
 
-
+•
 
 Sprachvergleich
 
-
+•
 
 verschiedene sprachliche Register unterscheiden
-sich zur Wirkung der englischen Sprache (z.B.
-Stilmittel in Werbetexten, politische Reden)
-äussern
-Vergleiche zwischen Englisch und anderen
-Schulsprachen herstellen
+sich zur Wirkung der englischen Sprache
+(z.B. Stilmittel in Werbetexten, politische
+Reden) äussern
+Vergleiche zwischen Englisch und anderen Schulsprachen herstellen
 
 2. Lerngebiet: Kommunikation
 Grobinhalte
@@ -110981,72 +111218,71 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Hören
 
-
+•
 
-
+•
 
-
+•
 
 Sprechen
 
-
-
-
-
+•
+•
+•
 
-längere authentische Redebeiträge und Vorträge verstehen und komplexer Argumentation folgen, wenn das Thema vertraut ist
-die Hauptpunkte von authentischen, anspruchsvollen Hörtexten wie Vorlesungen,
-Reden, TV-Beiträge zu weniger vertrauten
-Themen weitgehend verstehen
+längere authentische Redebeiträge und
+Vorträge verstehen und komplexer Argumentation folgen, wenn das Thema
+vertraut ist
+die Hauptpunkte von authentischen, anspruchsvollen Hörtexten wie Vorlesungen, Reden, TV-Beiträge zu weniger vertrauten Themen weitgehend verstehen
 relativ fliessend frei sprechen
 ein ausreichend breites Spektrum an
 Sprachmitteln einsetzen
-die ihnen bekannten Wörter, Ausdrücke und
-Strukturen korrekt anwenden
-sich ohne grössere Probleme an Gesprächen
+die ihnen bekannten Wörter, Ausdrücke
+und Strukturen korrekt anwenden
 
-51
+52
 
-
+•
 
-
+•
 
-
+•
+
+•
 
 Lesen
 
-
+•
 
-
+•
 
-
+•
 
 Schreiben
 
-
-
+•
+•
 
-
+•
 
-über allgemeine Themen und im Unterricht
-gelesene Texte beteiligen
-ein literarisches Werk oder ein gesellschaftliches Thema klar strukturiert und überzeugend präsentieren
-eine Präsentation zu einem selbstgewählten
-Thema geben, die eigene Argumentation auf
-die Zuhörer abstimmen, auf Rückfragen adäquat reagieren und die eigene Meinung auf
-einfache, aber schlüssige Art begründen
-aktuelle Medienbeiträge verstehen, aufgrund
-gegebener Kriterien analysieren und kritisch
-reflektieren (z.B. Zeitungsartikel, Reportagen, Interviews)
+sich ohne grössere Probleme an Gesprächen über allgemeine Themen und im
+Unterricht gelesene Texte beteiligen
+ein literarisches Werk oder ein gesellschaftliches Thema klar strukturiert und
+überzeugend präsentieren
+eine Präsentation zu einem selbstgewählten Thema geben, die eigene Argumentation auf die Zuhörer abstimmen, auf Rückfragen adäquat reagieren
+und die eigene Meinung auf einfache,
+aber schlüssige Art begründen
+aktuelle Medienbeiträge verstehen, aufgrund gegebener Kriterien analysieren
+und kritisch reflektieren (z.B. Zeitungsartikel, Reportagen, Interviews)
 versch. Sach- und literarische Texte weitgehend selbständig erarbeiten
-die ihnen bekannten Wörter, Ausdrücke und
-Strukturen korrekt anwenden
-verschiedene Textsorten produzieren (z.B.
-Berichte, Rezensionen, formelle Briefe, Leserbriefe)
+die ihnen bekannten Wörter, Ausdrücke
+und Strukturen korrekt anwenden
+verschiedene Textsorten produzieren
+(z.B. Berichte, Rezensionen, formelle Briefe, Leserbriefe)
 klar aufgebaute, längere Texte schreiben
 
 3. Lerngebiet: Literatur und Kultur
@@ -111055,58 +111291,61 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
-der Lernstufe entsprechende Originalliteratur
-(wenn möglich aus verschiedenen Epochen)
+der Lernstufe entsprechende Originalliteratur (wenn möglich aus verschiedenen Epochen)
 
-
+•
 
-
+•
 
-
+•
 
-
+•
 
 weitgehend eigenständige Literaturanalyse
-
 
-sich anhand von literarischen Werken kritisch
-mit der englischsprachigen Welt auseinandersetzen und einen Bezug zu ihrer eigenen
-Welt herstellen
-mittelschwere bis anspruchsvolle literarische
-Texte verstehen und Auskunft geben über
-Handlungsstruktur, Hauptthemen und Beziehungen der Figuren
-mit Hilfe literarischer Kenntnisse Erzähltechniken wie z.B. Perspektivenwechsel oder innere Monologe erkennen und in ihrer Funktion verstehen
-allein oder in Kleingruppen eine für andere
-nachvollziehbare Interpretation eines Textes
-erarbeiten
+•
 
-52
+sich anhand von literarischen Werken
+kritisch mit der englischsprachigen Welt
+auseinandersetzen und einen Bezug zu
+ihrer eigenen Welt herstellen
+mittelschwere bis anspruchsvolle literarische Texte verstehen und Auskunft geben über Handlungsstruktur, Hauptthemen und Beziehungen der Figuren
+mit Hilfe literarischer Kenntnisse Erzähltechniken wie z.B. Perspektivenwechsel
+oder innere Monologe erkennen und in
+ihrer Funktion verstehen
+allein oder in Kleingruppen eine für andere nachvollziehbare Interpretation eines Textes erarbeiten
 
-
+53
+
+•
+
+•
 
 Literatur im Kontext
 
-
-
+•
 
-
+•
 
-kulturelle Aspekte z.B. aus dem sozialen, politischen, gesellschaftlichen, wirtschaftlichen
-oder historischen Bereich
+•
 
-
+kulturelle Aspekte z.B. aus dem sozialen,
+politischen, gesellschaftlichen, wirtschaftlichen oder historischen Bereich
 
-
+•
 
-literarische Originaltexte verschiedener Länder, Genres und Epochen lesen und verstehen
-Texte anhand literatur- und kulturgeschichtlicher Merkmale verstehen und interpretieren
-(z.B. 19th-century novels und ihre Filmadaptionen)
-gesellschaftliche Aspekte verstehen, kommentieren und mit eigenen Wertvorstellungen in Verbindung setzen
-englischsprachige Beiträge aus verschiedenen Medien sowie literarische und Sachtexte
-im soziokulturellen und historischen Kontext
-verstehen und kritisch reflektieren (z.B. USelections, current affairs, global issues)
+literarische Originaltexte verschiedener
+Länder, Genres und Epochen lesen und
+verstehen
+Texte anhand literatur- und kulturgeschichtlicher Merkmale verstehen und interpretieren (z.B. 19th-century novels und
+ihre Filmadaptionen)
+gesellschaftliche Aspekte verstehen,
+kommentieren und mit eigenen Wertvorstellungen in Verbindung setzen
+englischsprachige Beiträge aus verschiedenen Medien sowie literarische und
+Sachtexte im soziokulturellen und historischen Kontext verstehen und kritisch
+reflektieren (z.B. US-elections, current affairs, global issues)
 
 4. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -111115,46 +111354,46 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Grammatikthemen der advanced Stufe
 
-
+•
 
-ihre Kenntnisse der englischen Grammatik
-aktualisieren und anwenden
+ihre Kenntnisse der englischen Grammatik aktualisieren und anwenden
 
-
+•
 
 Wortschatz
 
-
+•
 
-einen breiten Wortschatz differenziert und situationsgerecht anwenden
-lexikalische Strukturen erkennen und anwenden
+einen breiten Wortschatz differenziert
+und situationsgerecht anwenden
+lexikalische Strukturen erkennen und
+anwenden
 individuell ihren Wortschatz erweitern
 
-
-
-
+•
+•
+•
 
-
+•
 
 Sprachreflexion
+•
 
-
+die Wirkung der englischen Sprache in literarischen wie auch in nichtliterarischen
+Texten und mündlichen Beiträgen kritisch reflektieren
 
-die Wirkung der englischen Sprache in literarischen wie auch in nichtliterarischen Texten
-und mündlichen Beiträgen kritisch reflektieren
+•
 
-
-
-Querverbindungen zu anderen Sprachen herstellen und zur Erweiterung der eigenen
-Sprachkompetenz nutzen
+Querverbindungen zu anderen Sprachen
+herstellen und zur Erweiterung der eigenen Sprachkompetenz nutzen
 
 Sprachvergleich
 
-53
+54
 
 2. Lerngebiet: Kommunikation
 Grobinhalte
@@ -111162,86 +111401,90 @@ Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
 Hören
 
-
+•
 
-
-
+•
+•
 
-
+•
 
 Sprechen
 
-
+•
 
-
-
+•
 
-
+•
 
-
+•
 
-
+•
+
+•
 
 Lesen
 
-
+•
 
-
+•
 
-
+•
 
 Schreiben
 
-
+•
 
-
-
-
-
+•
+•
 
-längeren authentischen Redebeiträgen folgen, auch wenn diese nicht klar strukturiert
-und wenn Zusammenhänge nicht explizit
-ausgedrückt sind
-ohne allzu grosse Mühe Fernsehsendungen
-und Spielfilme verstehen
-Hörtexte mit markanten, regional oder sozial
-bedingten Abweichungen von der Standardsprache grob einordnen und in den
-Hauptpunkten verstehen
-sich ohne grössere Probleme fliessend und
-der Situation entsprechend relativ stilsicher
-ausdrücken
-eine breite Palette an Redemitteln klar und
-ohne sich stark einzuschränken einsetzen
-ein Thema mit hohem Informationsgehalt
-klar strukturiert präsentieren und Fragen dazu kompetent beantworten
-in Gruppen Diskussionen selbständig planen
-und durchführen (z.B. zu aktuellen kontroversen Themen)
-ihre Gedanken und Meinungen präzise ausdrücken und in Diskussionen eigene Beiträge
-mit denen anderer verknüpfen
-authentische Sachtexte aus verschiedenen
-Quellen wie z.B. Zeitungen, Fachmagazinen
-oder Internetseiten ohne grössere Schwierigkeiten verstehen, kommentieren und diskutieren
-anspruchsvolle Sach- und literarische Texte
-mit den nötigen Hilfsmitteln selbständig erarbeiten, interpretieren und sich kritisch damit auseinandersetzen
-umfangreiche syntaktische Strukturen und
-ein breites Vokabular anwenden (unter Verwendung der entsprechenden Hilfsmittel)
+längeren authentischen Redebeiträgen
+folgen, auch wenn diese nicht klar strukturiert und wenn Zusammenhänge nicht
+explizit ausgedrückt sind
+ohne allzu grosse Mühe Fernsehsendungen und Spielfilme verstehen
+Hörtexte mit markanten, regional oder
+sozial bedingten Abweichungen von der
+Standardsprache grob einordnen und in
+den Hauptpunkten verstehen
+sich ohne grössere Probleme fliessend
+und der Situation entsprechend relativ
+stilsicher ausdrücken
+eine breite Palette an Redemitteln klar
+und ohne sich stark einzuschränken einsetzen
+ein Thema mit hohem Informationsgehalt klar strukturiert präsentieren und
+Fragen dazu kompetent beantworten
+in Gruppen Diskussionen selbständig
+planen und durchführen (z.B. zu aktuellen kontroversen Themen)
+ihre Gedanken und Meinungen präzise
+ausdrücken und in Diskussionen eigene
+Beiträge mit denen anderer verknüpfen
+authentische Sachtexte aus verschiedenen Quellen wie z.B. Zeitungen, Fachmagazinen oder Internetseiten ohne grössere Schwierigkeiten verstehen, kommentieren und diskutieren
+anspruchsvolle Sach- und literarische
+Texte mit den nötigen Hilfsmitteln selbständig erarbeiten, interpretieren und
+sich kritisch damit auseinandersetzen
+umfangreiche syntaktische Strukturen
+und ein breites Vokabular anwenden
+(unter Verwendung der entsprechenden
+Hilfsmittel)
 Stilmittel und Register anwenden
 sich weitgehend korrekt und adressatengerecht ausdrücken
-überzeugend argumentieren
-Informationen aus verschiedenen Quellen
-
-54
-
-
-
-verarbeiten und sie in klar strukturierter, kohärenter Form darstellen
-unterschiedliche längere Textsorten schreiben (z.B. essay, composition)
 
 55
+
+•
+•
+
+•
+
+überzeugend argumentieren
+Informationen aus verschiedenen Quellen verarbeiten und sie in klar strukturierter, kohärenter Form darstellen
+unterschiedliche längere Textsorten
+schreiben (z.B. essay, composition)
+
+56
 
 3. Lerngebiet: Literatur und Kultur
 Grobinhalte
@@ -111249,66 +111492,71 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
+•
 
-Originaltexte (unterschiedlicher Genres) aus
-verschiedenen Epochen
+Originaltexte (unterschiedlicher Genres)
+aus verschiedenen Epochen
 
-
+•
 
-
-
+•
+•
 
-
+•
 
 eigenständige Literaturanalyse
 
-
-
+•
+•
 
-
+•
 
 Literatur im Kontext
 
-
-
+•
 
-
+•
 
-kulturelle Aspekte z.B. aus dem sozialen, politischen, gesellschaftlichen, wirtschaftlichen
-oder historischen Bereich
+•
 
-
+kulturelle Aspekte z.B. aus dem sozialen,
+politischen, gesellschaftlichen, wirtschaftlichen oder historischen Bereich
 
-
+•
 
-
+•
 
-anspruchsvolle literarische Originaltexte analysieren, interpretieren und in ihren Kontext
-stellen (je nach Werk mit entsprechenden
-Hilfsmitteln)
+•
+
+anspruchsvolle literarische Originaltexte
+analysieren, interpretieren und in ihren
+Kontext stellen (je nach Werk mit entsprechenden Hilfsmitteln)
 vieldeutige Texte verstehen und mehrere
 Deutungen zulassen
-in einem literarischen Text verschiedene bedeutungsrelevante Aspekte (z.B. Handlungsablauf, Hauptthematik, Figurenkonstellation,
-stilistische Mittel) erkennen, benennen und
-beschreiben
-zwischen der fiktionalen und der eigenen
-Welt Bezüge schaffen
-selbständig eine für andere nachvollziehbare
-Interpretation eines Textes erarbeiten
-literarische Originaltexte verschiedener Länder, Genres und Epochen lesen und verstehen
+in einem literarischen Text verschiedene
+bedeutungsrelevante Aspekte (z.B.
+Handlungsablauf, Hauptthematik, Figurenkonstellation, stilistische Mittel) erkennen, benennen und beschreiben
+zwischen der fiktionalen und der eigenen Welt Bezüge schaffen
+selbständig eine für andere nachvollziehbare Interpretation eines Textes erarbeiten
+literarische Originaltexte verschiedener
+Länder, Genres und Epochen lesen und
+verstehen
 Texte anhand literatur- und kulturgeschichtlicher Merkmale verstehen und interpretieren
+gesellschaftliche Grundstrukturen und
+Wertvorstellungen ausgewählter Länder
+des englischsprachigen Kulturraums,
+auch im Vergleich, verstehen
+authentische englischsprachige Beiträge
+aus verschiedenen Medien sowie literarische und Sachtexte im soziokulturellen
+und historischen Kontext verstehen und
+kritisch reflektieren
+sich anhand authentischer Beiträge (Literatur, Sachtexte, Filme) kritisch mit der
+englischsprachigen Welt auseinandersetzen und dadurch ihre
+Kompetenz zur Selbstreflexion fördern
+(z.B. current affairs, native populations,
+colonialism)
 
-gesellschaftliche Grundstrukturen und Wertvorstellungen ausgewählter Länder des englischsprachigen Kulturraums, auch im Vergleich, verstehen
-authentische englischsprachige Beiträge aus
-verschiedenen Medien sowie literarische und
-Sachtexte im soziokulturellen und historischen Kontext verstehen und kritisch reflektieren
-sich anhand authentischer Beiträge (Literatur, Sachtexte, Filme) kritisch mit der englischsprachigen Welt auseinandersetzen und
-dadurch ihre
-Kompetenz zur Selbstreflexion fördern (z.B.
-current affairs, native populations, colonialism)
-
-56
+57
 
 Grundlagenfach Französisch
 STUNDENDOTATION
@@ -111331,339 +111579,364 @@ LERNGEBIETE UND FACHLICHE KOMPETENZEN
 1. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
 1.1 Grobinhalt: Grammatik
- morphologische und syntaktische
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• morphologische und syntaktische
 Grundstrukturen, z.B. Verben, Zeiten
-und Modi, Satzbau, Wortarten (je nach
-Wahl des Lehrmittels)
+• bereits erworbene morphologische und
+und Modi, Satzbau, Wortarten (je
+syntaktische Grundstrukturen anwenden
+nach Wahl des Lehrmittels)
+• neu erlernte Grundstrukturen bilden und
+anwenden
 1.2 Grobinhalt: Wortschatz
- themen- und textbezogener
-Grundwortschatz
-
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• themen- und textbezogener
+• den bereits erworbenen Wortschatz anGrundwortschatz
+wenden und erweitern
 1.3 Grobinhalt: Sprachreflexion
-
+•
 
 Selbstkorrektur
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- bereits erworbene morphologische und syntaktische Grundstrukturen anwenden
- neu erlernte Grundstrukturen bilden und anwenden
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- den bereits erworbenen Wortschatz anwenden
-und erweitern
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- elementare Fehler in ihren Sprachstrukturen
-erkennen und verbessern
+• elementare Fehler in ihren
+Sprachstrukturen erkennen und
+verbessern
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalt: Hören
 fachliche Kompetenzen
- Deutlich und relativ langsam gesprochene Die Schülerinnen und Schüler können
-einfache Redebeiträge und
- die Hauptpunkte eines Redebeitrags versteSprechsituationen in Standardsprache,
-hen
-z.B. Alltagsgespräch, didaktisierte
- das Unterrichtsgespräch und die AnweisunHörverständnisübungen, didaktisierte
-gen der Lehrperson in Französisch verstehen
-Fernseh- und Radiosendungen, Film,
-Podcasts
- Unterrichtsgespräch in der Fremdsprache
+Die Schülerinnen und Schüler können
+• Deutlich und relativ langsam
+• die Hauptpunkte eines Redebeitrags vergesprochene einfache Redebeiträge
+stehen
+und Sprechsituationen in
+Standardsprache, z.B. Alltagsgespräch,
+• das Unterrichtsgespräch und die Anweididaktisierte Hörverständnisübungen,
+sungen der Lehrperson in Französisch
+didaktisierte Fernseh- und
+verstehen
+Radiosendungen, Film, Podcasts
+• Unterrichtsgespräch in der
+Fremdsprache
 2.2 Grobinhalt: Sprechen
- Redebeiträge
- Rollenspiele
- Diskussionen
- Präsentationen, Kurzreferate
- Unterrichtsgespräch
+• Redebeiträge
+• Rollenspiele
+• Diskussionen
+• Präsentationen, Kurzreferate
+• Unterrichtsgespräch
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- sich spontan und verständlich ausdrücken
- in Rollenspielen sprechen
- an Diskussionen teilnehmen und ihre Meinung ausdrücken
- eine erste strukturierte Präsentation halten
- am Unterrichtsgespräch teilnehmen
-
-57
-
-2.3 Grobinhalt: Lesen
- einfache literarische und andere
-Originaltexte, z.B. didaktisierte Lektüre,
-einfache Medientexte
- Lesestrategien
-
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- Texte verstehen und global
-zusammenfassen
- die explizite Struktur eines Textes
-erkennen
- Unverstandenes durch den Kontext
-erschliessen
- weitgehend korrekt vorlesen
-2.4 Grobinhalt: Schreiben
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- einfache Texte
- kurze, kohärente Texte schreiben
- verschiedene Textsorten, z.B. Kommentar,
- schreibend kreativ mit Sprache und Texten
-Interview, innerer Monolog, Dialoge
-umgehen
-
-3. Lerngebiet: Literatur und Kultur
-3.1 Grobinhalt: Literaturanalyse und Interpretation fachliche Kompetenzen
-
-
-
-Handlungsebene eines literarischen Textes Die Schülerinnen und Schüler können
- die Figuren, ihre Handlungen und ihre
-Themenanalyse
-Beziehungen untereinander beschreiben
-und erklären
- die Themen erkennen und beschreiben
-3.2 Grobinhalte: Literaturgeschichte
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- einfache literarische Texte aus dem 20.
-und 21. Jahrhundert, z.B. Schmitt,
- vom literarischen Text ausgehend einen
-Monsieur Ibrahim et les fleurs du coran ;
-Bezug zur eigenen Lebenswirklichkeit
-Malle, Au revoir les enfants
-herstellen
- einfaches textimmanentes Kontextwissen,
- den für das Textverständnis erforderlichen
-z.B. la Résistance
-historischen Kontext mit eigenen Worten
-wiedergeben
-3.3 Grobinhalte: Civilisation und Kultur
-fachliche Kompetenzen
- einfache Themen aus der Gesellschaft und Die Schülerinnen und Schüler können
-Kultur der französischsprachigen Schweiz,
- ausgewählte Themen erarbeiten und mit
-Frankreichs bzw. der Francophonie, z.B.
-eigenen Worten wiedergeben
-Regionen und ihre Besonderheiten, die
-Lebenswirklichkeit französischsprachiger
-Jugendlicher, Umwelt
- einfache Chansons, Filme, Medientexte,
-Werbespots, Musikclips
+• sich spontan und verständlich ausdrücken
+• in Rollenspielen sprechen
+• an Diskussionen teilnehmen und ihre
+Meinung ausdrücken
+• eine erste strukturierte Präsentation halten
 
 58
+
+•
+2.3 Grobinhalt: Lesen
+• einfache literarische und andere
+Originaltexte, z.B. didaktisierte
+Lektüre, einfache Medientexte
+• Lesestrategien
+
+2.4 Grobinhalt: Schreiben
+• einfache Texte
+• verschiedene Textsorten, z.B.
+Kommentar, Interview, innerer
+Monolog, Dialoge
+
+am Unterrichtsgespräch teilnehmen
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• Texte verstehen und global
+zusammenfassen
+• die explizite Struktur eines Textes
+erkennen
+• Unverstandenes durch den Kontext
+erschliessen
+• weitgehend korrekt vorlesen
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• kurze, kohärente Texte schreiben
+• schreibend kreativ mit Sprache und
+Texten umgehen
+
+3. Lerngebiet: Literatur und Kultur
+3.1 Grobinhalt: Literaturanalyse und
+Interpretation
+• Handlungsebene eines literarischen
+Textes
+• Themenanalyse
+
+fachliche Kompetenzen
+
+Die Schülerinnen und Schüler können
+• die Figuren, ihre Handlungen und ihre
+Beziehungen untereinander
+beschreiben und erklären
+• die Themen erkennen und
+beschreiben
+3.2 Grobinhalte: Literaturgeschichte
+fachliche Kompetenzen
+• einfache literarische Texte aus dem 20. Die Schülerinnen und Schüler können
+und 21. Jahrhundert, z.B. Schmitt,
+• vom literarischen Text ausgehend
+Monsieur Ibrahim et les fleurs du
+einen Bezug zur eigenen
+coran ; Malle, Au revoir les enfants
+Lebenswirklichkeit herstellen
+• den für das Textverständnis
+• einfaches textimmanentes
+erforderlichen historischen Kontext
+Kontextwissen, z.B. la Résistance
+mit eigenen Worten wiedergeben
+3.3 Grobinhalte: Civilisation und Kultur
+fachliche Kompetenzen
+• einfache Themen aus der Gesellschaft Die Schülerinnen und Schüler können
+• ausgewählte Themen erarbeiten und
+und Kultur der französischsprachigen
+mit eigenen Worten wiedergeben
+Schweiz, Frankreichs bzw. der
+Francophonie, z.B. Regionen und ihre
+Besonderheiten, die
+Lebenswirklichkeit
+französischsprachiger Jugendlicher,
+Umwelt
+• einfache Chansons, Filme,
+Medientexte, Werbespots, Musikclips
+
+59
 
 2. KLASSE
 1. Lerngebiet: Sprache + Sprachreflexion
 1.1 Grobinhalt: Grammatik
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- morphologische und syntaktische
-Grundstrukturen, z.B. Zeiten und Modi,
- bereits erworbene morphologische und syntakWortarten, Satzbau, Äusserungsarten (je
-tische Grundstrukturen korrekt anwenden
-nach Wahl des Lehrmittels)
- neu erlernte Strukturen bilden und anwenden
+• morphologische und syntaktische
+Grundstrukturen, z.B. Zeiten und
+Modi, Wortarten, Satzbau,
+Äusserungsarten (je nach Wahl des
+Lehrmittels)
 1.2 Grobinhalt: Wortschatz
- themen- und textbezogener
+• themen- und textbezogener
 Grundwortschatz
- Wortfamilien
-
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- den bereits erworbenen Wortschatz sicher anwenden und erweitern
- mithilfe des bestehenden Wortschatzes Wörter
-der gleichen Wortfamilie erschliessen
+• Wortfamilien
 
 1.3 Grobinhalt: Sprachreflexion
- Selbstkorrektur
+• Selbstkorrektur
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Fehler in ihren Sprachstrukturen erkennen
-und verbessern
+• bereits erworbene morphologische und
+syntaktische Grundstrukturen korrekt anwenden
+• neu erlernte Strukturen bilden und anwenden
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• den bereits erworbenen Wortschatz sicher
+anwenden und erweitern
+• mithilfe des bestehenden Wortschatzes
+Wörter der gleichen Wortfamilie erschliessen
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• Fehler in ihren Sprachstrukturen
+erkennen und verbessern
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalt: Hören
- Deutlich gesprochene authentische
-Redebeiträge und Sprechsituationen in
-Standardsprache, z.B. Alltagsgespräch,
-Diskussionen, Hörverständnisübungen,
-Fernseh- und Radiosendungen, Film,
-Podcasts
- Unterrichtsgespräch in der
+• Deutlich gesprochene authentische
+Redebeiträge und Sprechsituationen
+in Standardsprache, z.B.
+Alltagsgespräch, Diskussionen,
+Hörverständnisübungen, Fernsehund Radiosendungen, Film, Podcasts
+• Unterrichtsgespräch in der
 Fremdsprache
 2.2 Grobinhalt: Sprechen
- Redebeiträge
- Rollenspiele
- Diskussionen
- Präsentationen
- Unterrichtsgespräch
+• Redebeiträge
+• Rollenspiele
+• Diskussionen
+• Präsentationen
+• Unterrichtsgespräch
 
 2.3 Grobinhalte: Lesen
-
+•
 
 literarische und andere Originaltexte
 einfachen bis mittleren
-Schwierigkeitsgrades, z.B. didaktisierte
-Lektüre, Medientexte
+Schwierigkeitsgrades, z.B.
+didaktisierte Lektüre, Medientexte
 
 2.4 Grobinhalte: Schreiben
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Hauptpunkte eines Redebeitrags
+• die Hauptpunkte eines Redebeitrags
 verstehen
- das Unterrichtsgespräch und die
+• das Unterrichtsgespräch und die
 Anweisungen der Lehrperson in
 Französisch verstehen
-
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- sich spontan, zusammenhängend und
-weitgehend korrekt ausdrücken
- in Rollenspielen sprechen
- an Diskussionen teilnehmen und ihre
-Meinung ausdrücken
- Referate halten
- am Unterrichtsgespräch teilnehmen
+• sich spontan, zusammenhängend
+und weitgehend korrekt ausdrücken
+• in Rollenspielen sprechen
+• an Diskussionen teilnehmen und
+ihre Meinung ausdrücken
+• Referate halten
+• am Unterrichtsgespräch teilnehmen
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Texte sinnvoll zusammenfassen
- die Struktur eines Textes erkennen und
-beschreiben
- Unverstandenes durch den Kontext
+• Texte sinnvoll zusammenfassen
+• die Struktur eines Textes erkennen
+und beschreiben
+• Unverstandenes durch den Kontext
 erschliessen
- längere Lesepensen bewältigen
- weitgehend korrekt und fliessend
+• längere Lesepensen bewältigen
+• weitgehend korrekt und fliessend
 vorlesen
 fachliche Kompetenzen
 
-59
+60
 
-
-
+•
+•
 
 kürzere Texte
 verschiedene Textsorten, z.B.
-Stellungnahme, Kommentar, Journal,
-Brief, innerer Monolog, Dialog, cahier
-de lecture
+Stellungnahme, Kommentar,
+Journal, Brief, innerer Monolog,
+Dialog, cahier de lecture
 
 Die Schülerinnen und Schüler können
- Texte verständlich und kohärent
+• Texte verständlich und kohärent
 schreiben
- schreibend kreativ mit Sprache und
+• schreibend kreativ mit Sprache und
 Texten umgehen
 
 3. Lerngebiet: Literatur und Kultur
-3.1 Grobinhalt: Literaturanalyse und Interpretation fachliche Kompetenzen
-
-
+3.1 Grobinhalt: Literaturanalyse und
+Interpretation
+• Handlungsebene eines literarischen
+Textes
+• erste Grundbegriffe der
+Literaturanalyse, z.B. Figur, Erzähler,
+narrative Struktur
+• Themenanalyse
 
-Handlungsebene eines literarischen Textes Die Schülerinnen und Schüler können
- die Handlungsstruktur sinnvoll gliedern
-erste Grundbegriffe der Literaturanalyse,
-und erklären
-z.B. Figur, Erzähler, narrative Struktur
-
-Figuren und ihre Beziehungen
- Themenanalyse
+fachliche Kompetenzen
+
+Die Schülerinnen und Schüler können
+• die Handlungsstruktur sinnvoll
+gliedern und erklären
+• Figuren und ihre Beziehungen
 untereinander analysieren
- erste Grundbegriffe der Literaturanalyse
-anwenden
- die Themen erkennen und beschreiben
- einen literarischen Text selbständig lesen
+• erste Grundbegriffe der
+Literaturanalyse anwenden
+• die Themen erkennen und
+beschreiben
+• einen literarischen Text selbständig
+lesen
 3.2 Grobinhalt: Literaturgeschichte
 fachliche Kompetenzen
- literarische Originaltexte aus dem 20. und Die Schülerinnen und Schüler können
-21. Jahrhundert von einfachem bis
- elementare Informationen zum Kontext
-mittlerem Schwierigkeitsgrad, z.B. Camus,
-des gelesenen Textes mit eigenen Worten
-Les Justes; Gary, La Vie devant soi
-wiedergeben
- elementare literaturgeschichtliche
+• literarische Originaltexte aus dem 20. Die Schülerinnen und Schüler können
+und 21. Jahrhundert von einfachem
+• elementare Informationen zum
+bis mittlerem Schwierigkeitsgrad, z.B.
+Kontext des gelesenen Textes mit
+Camus, Les Justes; Gary, La Vie devant
+eigenen Worten wiedergeben
+soi
+• elementare literaturgeschichtliche
 Kenntnisse
 3.3 Grobinhalt: Civilisation und Kultur
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Themen aus der Gesellschaft und Kultur
-der französischsprachigen Schweiz,
- ausgewählte Aspekte der
-Frankreichs bzw. der Francophonie, z.B.
-französischsprachigen Gesellschaft und
-die Lebenswirklichkeit
-Kultur in eigenen Worten beschreiben und
-französischsprachiger Menschen, Themen
-dazu Stellung nehmen
-wie Familie und Jugend, Schule und Beruf,
-Romandie
- Filme, Chansons, Medientexte,
+• Themen aus der Gesellschaft und
+Kultur der französischsprachigen
+• ausgewählte Aspekte der
+Schweiz, Frankreichs bzw. der
+französischsprachigen Gesellschaft
+Francophonie, z.B. die
+und Kultur in eigenen Worten
+Lebenswirklichkeit
+beschreiben und dazu Stellung
+französischsprachiger Menschen,
+nehmen
+Themen wie Familie und Jugend,
+Schule und Beruf, Romandie
+• Filme, Chansons, Medientexte,
 Werbespots, Musikclips
 
-60
+61
 
 3. KLASSE
 1. Lerngebiet: Sprache + Sprachreflexion
 1.1 Grobinhalt: Grammatik
- morphologische und syntaktische
+• morphologische und syntaktische
 Grund- und Aufbaustrukturen, z.B.
 Nebensatzsyntax, Infinitivstrukturen
 und compléments du verbe, Passiv,
 Wortarten
 
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- die bereits erworbenen
-morphologischen und syntaktischen
-Grundstrukturen sicher anwenden
- neu erlernte komplexere
-Aufbaustrukturen bilden und anwenden
-
 1.2 Grobinhalt: Wortschatz
- themen- und textbezogender Grundund Aufbauwortschatz
- Wortfamilien
-
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- den bereits erworbenen Wortschatz
-anwenden und erweitern
- mithilfe des bestehenden Wortschatzes
-Wörter der gleichen Wortfamilie
-erschliessen
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- können Fehler in ihren Sprachstrukturen
-erkennen und verbessern
- können zwischen langage courant und
-langage familier unterscheiden
- Bezüge zu anderen Sprachen herstellen
+• themen- und textbezogender
+Grund- und Aufbauwortschatz
+• Wortfamilien
 
 1.3 Grobinhalt: Sprachreflexion
- Selbstkorrektur
- Die beiden Sprachregister: langage
+• Selbstkorrektur
+• Die beiden Sprachregister: langage
 courant, langage familier
- Sprachvergleich, z.B. faux amis,
-sprachverwandte Wörter und Strukturen
+• Sprachvergleich, z.B. faux amis,
+sprachverwandte Wörter und
+Strukturen
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• die bereits erworbenen
+morphologischen und syntaktischen
+Grundstrukturen sicher anwenden
+• neu erlernte komplexere
+Aufbaustrukturen bilden und
+anwenden
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• den bereits erworbenen Wortschatz
+anwenden und erweitern
+• mithilfe des bestehenden
+Wortschatzes Wörter der gleichen
+Wortfamilie erschliessen
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• können Fehler in ihren
+Sprachstrukturen erkennen und
+verbessern
+• können zwischen langage courant
+und langage familier unterscheiden
+• Bezüge zu anderen Sprachen
+herstellen
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalt: Hören
-
+•
 
-
+•
 
-Authentische, längere Redebeiträge und
-Sprechsituationen in Standardsprache,
-z.B. Film, Fernseh- und
-Radiosendungen, Podcasts
+Authentische, längere Redebeiträge
+und Sprechsituationen in
+Standardsprache, z.B. Film, Fernsehund Radiosendungen, Podcasts
 Unterrichtsgespräch
 
 2.2 Grobinhalt: Sprechen
-
-
-
-
+•
+•
+•
+•
 
 Redebeiträge
 Diskussionen
@@ -111671,7 +111944,7 @@ Präsentationen
 Unterrichtsgespräch
 
 2.3 Grobinhalt: Lesen
-
+•
 
 literarische und andere Originaltexte
 mittleren Schwierigkeitsgrades, z.B.
@@ -111680,165 +111953,163 @@ Theaterstücke, Medientexte
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- authentische Redebeiträge in der
-Standardsprache weitgehend verstehen
- das Unterrichtsgespräch über
+• authentische Redebeiträge in der
+Standardsprache weitgehend
+verstehen
+• das Unterrichtsgespräch über
 anspruchsvollere Themen verstehen
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- sich spontan, zusammenhängend und
-weitgehend korrekt ausdrücken
- sich kritisch äussern und ihre Meinung
-vertreten
- an einer Diskussion teilnehmen und sie
-leiten
- Präsentationen halten
- sich am Unterrichtsgespräch beteiligen
+• sich spontan, zusammenhängend
+und weitgehend korrekt ausdrücken
+• sich kritisch äussern und ihre
+Meinung vertreten
+• an einer Diskussion teilnehmen und
+sie leiten
+• Präsentationen halten
+• sich am Unterrichtsgespräch
+beteiligen
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Texte präzis zusammenfassen
- Texte und Textpassagen analysieren und
-interpretieren
- Texte selbständig lesen und erarbeiten
+• Texte präzis zusammenfassen
+• Texte und Textpassagen analysieren
+und interpretieren
 
-61
+62
 
-
-
+•
+•
 2.4 Grobinhalt: Schreiben
-
-
+•
+•
 
 längere Texte
 unterschiedliche Textsorten, z.B.
 argumentative und fiktionale Texte
 
+Texte selbständig lesen und
+erarbeiten
 Sinn gebend vorlesen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Texte verständlich, kohärent und
-sprachlich weitgehend korrekt schreiben
- die Textsortenmerkmale auf den
+• Texte verständlich, kohärent und
+sprachlich weitgehend korrekt
+schreiben
+• die Textsortenmerkmale auf den
 eigenen Text anwenden
- schreibend kreativ mit Sprache und
+• schreibend kreativ mit Sprache und
 Texten umgehen
 
 3. Lerngebiet: Literatur und Kultur
-3.1 Grobinhalt: Literaturanalyse und Interpretation fachliche Kompetenzen
-
-
-
-
-
-Themenanalyse
-Grundbegriffe der Literaturanalyse, z.B.
-Figur, Erzählsituation, elementare
-rhetorische Figuren
-verschiedene Gattungen, z.B. Komödie,
-Fabeln, Erzählung, Roman, Poesie
-
-3.2 Grobinhalt: Literaturgeschichte
- literarische Originaltexte vom 17. bis 21.
-Jahrhundert mittleren
-Schwierigkeitsgrades, z.B. Molière et le
-classicisme, Camus, Sartre et
-l’existentialisme, le théâtre absurde
- literaturgeschichtlicher Kontext
-3.3 Grobinhalt: Civilisation und Kultur
-
-
-
-
+3.1 Grobinhalt: Literaturanalyse und
+fachliche Kompetenzen
+Interpretation
 Die Schülerinnen und Schüler können
- Handlungsablauf, Figurenkonstellationen
-und Themen eines literarischen Textes
-analysieren und deren Bedeutung erklären
- die für die Literaturanalyse relevanten
-Grundbegriffe auf den literarischen Text
-anwenden
- einen literarischen Text auf seine
+• Themenanalyse
+• Handlungsablauf,
+• Grundbegriffe der Literaturanalyse,
+Figurenkonstellationen und Themen
+z.B. Figur, Erzählsituation, elementare
+eines literarischen Textes analysieren
+rhetorische Figuren
+und deren Bedeutung erklären
+• verschiedene Gattungen, z.B.
+• die für die Literaturanalyse relevanten
+Komödie, Fabeln, Erzählung, Roman,
+Grundbegriffe auf den literarischen
+Poesie
+Text anwenden
+• einen literarischen Text auf seine
 gattungsspezifischen Merkmale hin
 analysieren
- einen literarischen Text selbständig lesen
+• einen literarischen Text selbständig
+lesen
+3.2 Grobinhalt: Literaturgeschichte
+fachliche Kompetenzen
+• literarische Originaltexte vom 17. bis Die Schülerinnen und Schüler können
+• den literaturgeschichtlichen Kontext
+21. Jahrhundert mittleren
+Schwierigkeitsgrades, z.B. Molière et le
+eines Textes mit eigenen Worten
+classicisme, Camus, Sartre et
+wiedergeben
+l’existentialisme, le théâtre absurde
+• literaturgeschichtlicher Kontext
+3.3 Grobinhalt: Civilisation und Kultur
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- den literaturgeschichtlichen Kontext eines
-Textes mit eigenen Worten wiedergeben
+• komplexere Themen aus der
+• ausgewählte Themen der
+Gesellschaft und Kultur der
+französischsprachigen Gesellschaft
+französischsprachigen Schweiz,
+und Kultur analysieren und dazu
+Frankreichs bzw. der Francophonie,
+z.B. Gesellschaft zur Zeit von Louis XIV,
+Stellung nehmen
+2. Weltkrieg und seine Auswirkungen,
+Maghreb, Einwanderung, Banlieue
+• Chansons, Filme, Medientexte
 
-fachliche Kompetenzen
-komplexere Themen aus der Gesellschaft Die Schülerinnen und Schüler können
-und Kultur der französischsprachigen
- ausgewählte Themen der
-Schweiz, Frankreichs bzw. der
-französischsprachigen Gesellschaft und
-Francophonie, z.B. Gesellschaft zur Zeit
-Kultur analysieren und dazu Stellung
-von Louis XIV, 2. Weltkrieg und seine
-nehmen
-Auswirkungen, Maghreb, Einwanderung,
-Banlieue
-Chansons, Filme, Medientexte
-
-62
+63
 
 4. KLASSE
 1. Lerngebiet: Sprache + Sprachreflexion
 1. 1 Grobinhalt: Grammatik
- morphologische und syntaktische
-Grund- und Aufbaustrukturen (je nach
-Kenntnisstand der Abteilung)
+• morphologische und syntaktische
+Grund- und Aufbaustrukturen (je
+nach Kenntnisstand der Abteilung)
 
 1.2 Grobinhalt: Wortschatz
- erweiterter themen- und
+• erweiterter themen- und
 textbezogener Grund- und
 Aufbauwortschatz
- Wortfamilien
-
+• Wortfamilien
 1.3 Grobinhalte: Sprachreflexion
-
-
-
-
-Selbstkorrektur
-Die beiden Sprachregister: langage
+• Selbstkorrektur
+• Die beiden Sprachregister: langage
 courant, langage familier
-Sprachvergleich, z.B. faux amis,
-sprachverwandte Wörter und Strukturen
+• Sprachvergleich, z.B. faux amis,
+sprachverwandte Wörter und
+Strukturen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die bereits erworbenen morphosyntaktische Grundstrukturen sicher und
-korrekt anwenden
- neu erlernte komplexere morphosyntaktische Strukturen bilden und
+• die bereits erworbenen morphosyntaktische Grundstrukturen sicher
+und korrekt anwenden
+• neu erlernte komplexere morphosyntaktische Strukturen bilden und
 sicher und korrekt anwenden
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- den bereits erworbenen Wortschatz
+• den bereits erworbenen Wortschatz
 sicher anwenden und erweitern
- mithilfe des bestehenden Wortschatzes
-Wörter der gleichen Wortfamilie
-erschliessen
+• mithilfe des bestehenden
+Wortschatzes Wörter der gleichen
+Wortfamilie erschliessen
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- können Fehler in ihren Sprachstrukturen
-erkennen und verbessern
- können zwischen langage courant und
-langage familier unterscheiden
- Bezüge zu anderen Sprachen herstellen
+• können Fehler in ihren
+Sprachstrukturen erkennen und
+verbessern
+• können zwischen langage courant
+und langage familier unterscheiden
+• Bezüge zu anderen Sprachen
+herstellen
 
 2. Lerngebiet: Kommunikation
 2.1. Grobinhalt: Hören
- Authentische, anspruchsvollere
-Redebeiträge und Sprechsituationen in
-Standardsprache, z.B. Film, Fernsehund Radiosendungen, Podcasts,
-Diskussionen
- Unterrichtsgespräch
+• Authentische, anspruchsvollere
+Redebeiträge und Sprechsituationen
+in Standardsprache, z.B. Film,
+Fernseh- und Radiosendungen,
+Podcasts, Diskussionen
+• Unterrichtsgespräch
 2.2 Grobinhalt: Sprechen
-
-
-
-
+•
+•
+•
+•
 
 Redebeiträge
 Diskussionen
@@ -111849,103 +112120,108 @@ Unterrichtsgespräch
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- authentische Redebeiträge weitgehend
-verstehen
- das Unterrichtsgespräch über
+• authentische Redebeiträge
+weitgehend verstehen
+• das Unterrichtsgespräch über
 anspruchsvollere Themen verstehen
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- sich kritisch äussern und überzeugend
-argumentieren
- an einer Diskussion teilnehmen und sie
-leiten
- Präsentationen halten
- sich am Unterrichtsgespräch beteiligen
+• sich kritisch äussern und
+überzeugend argumentieren
+• an einer Diskussion teilnehmen und
+sie leiten
+• Präsentationen halten
+• sich am Unterrichtsgespräch
+beteiligen
 fachliche Kompetenzen
 
-63
+64
 
-
+•
 
 literarische und andere Originaltexte
 mittleren bis anspruchsvollen
-Schwierigkeitsgrades, z.B. Erzählungen,
-Romane, Theaterstücke,
-Sekundärliteratur, Medientexte,
-Sachtexte
+Schwierigkeitsgrades, z.B.
+Erzählungen, Romane,
+Theaterstücke, Sekundärliteratur,
+Medientexte, Sachtexte
 
 2.4 Grobinhalt: Schreiben
- längere Texte
- unterschiedliche Textsorten, z.B.
+• längere Texte
+• unterschiedliche Textsorten, z.B.
 argumentative und fiktionale Texte
 
 Die Schülerinnen und Schüler können
- die Struktur und die Argumentation in
-einem Text analysieren
- Texte interpretieren bzw. kritisch
+• die Struktur und die Argumentation
+in einem Text analysieren
+• Texte interpretieren bzw. kritisch
 reflektieren
- Texte selbständig lesen und erarbeiten
- Sinn gebend vorlesen
+• Texte selbständig lesen und
+erarbeiten
+• Sinn gebend vorlesen
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Texte verständlich und logisch, der
-Textsorte angemessen und sprachlich
-weitgehend korrekt schreiben
- schreibend kreativ mit Sprache und
+• Texte verständlich und logisch, der
+Textsorte angemessen und
+sprachlich weitgehend korrekt
+schreiben
+• schreibend kreativ mit Sprache und
 Texten umgehen
 
 3. Lerngebiet: Literatur und Kultur
 3.1. Grobinhalt: Literaturanalyse und
-Interpretation
- Themenanalyse
- Grundbegriffe der Literaturanalyse, z.B.
-Figur, Erzählsituation, elementare
-rhetorische Figuren
- verschiedene Gattungen, z.B. Komödie,
-Fabeln, Erzählung, Roman, Sonnett,
-Autobiografie
-
 fachliche Kompetenzen
-
+Interpretation
 Die Schülerinnen und Schüler können
- einen literarischen Text inhaltlich und
-stilistisch analysieren und interpretieren
- einen literarischen Text auf seine
+• Themenanalyse
+• einen literarischen Text inhaltlich und
+• Grundbegriffe der Literaturanalyse,
+stilistisch analysieren und
+z.B. Figur, Erzählsituation, elementare
+interpretieren
+rhetorische Figuren
+• einen literarischen Text auf seine
+• verschiedene Gattungen, z.B.
 gattungsspezifischen Merkmale hin
+Komödie, Fabeln, Erzählung, Roman,
 analysieren
- einen längeren literarischen Text
+Sonnett, Autobiografie
+• einen längeren literarischen Text
 selbständig lesen
 3.2 Grobinhalte: Literaturgeschichte
 fachliche Kompetenzen
- literarische Originaltexte vom 17. bis 21. Die Schülerinnen und Schüler können
- den literatur- bzw. kulturgeschichtlichen
-Jahrhundert mittleren bis anspruchsvollen
-Schwierigkeitsgrades, z.B. Voltaire et le
-Kontext eines Textes mit eigenen Worten
-siècle des Lumières, Zola et le
+• literarische Originaltexte vom 17. bis Die Schülerinnen und Schüler können
+21. Jahrhundert mittleren bis
+• den literatur- bzw.
+anspruchsvollen Schwierigkeitsgrades,
+kulturgeschichtlichen Kontext eines
+z.B. Voltaire et le siècle des Lumières,
+Textes mit eigenen Worten
 wiedergeben und den Bezug zum Text
-naturalisme, les poètes du romantisme, le
+Zola et le naturalisme, les poètes du
 erläutern
-roman actuel
- literatur- bzw. kulturgeschichtlicher
+romantisme, le roman actuel
+• literatur- bzw. kulturgeschichtlicher
 Kontext
 3.3 Grobinhalte: Civilisation und Kultur
 fachliche Kompetenzen
- komplexere Themen aus der Gesellschaft Die Schülerinnen und Schüler können
-und Kultur der französischsprachigen
- ausgewählte Themen der
-Schweiz, Frankreichs bzw. der
-französischsprachigen Gesellschaft und
-Francophonie, z.B. Französische
-Kultur verstehen und erklären
-Revolution und ihre Aktualität, Kultur des
-19. Jahrhunderts und ihre Spuren in der
-heutigen Zeit, Maghreb, Karibik,
-Einwanderung, Banlieue, 2. Weltkrieg und
-seine Auswirkungen, Jugendkultur
- Chansons, Filme, Sachtexte
+Die Schülerinnen und Schüler können
+• komplexere Themen aus der
+• ausgewählte Themen der
+Gesellschaft und Kultur der
+französischsprachigen Gesellschaft
+französischsprachigen Schweiz,
+und Kultur verstehen und erklären
+Frankreichs bzw. der Francophonie,
+z.B. Französische Revolution und ihre
+Aktualität, Kultur des 19. Jahrhunderts
+und ihre Spuren in der heutigen Zeit,
+Maghreb, Karibik, Einwanderung,
+Banlieue, 2. Weltkrieg und seine
+Auswirkungen, Jugendkultur
+• Chansons, Filme, Sachtexte
 
-64
+65
 
 Schwerpunktfach Französisch
 STUNDENDOTATION
@@ -111970,213 +112246,234 @@ Wochenstunden
 6
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
-(In den Lerngebieten 2. und 3. werden die 3. und 4. Klassen gemeinsam unterrichtet: „Zofinger Modell“)
+(In den Lerngebieten 2. und 3. werden die 3. und 4. Klassen gemeinsam unterrichtet:
+„Zofinger Modell“)
 3. KLASSE
 1. Lerngebiet: Sprache + Sprachreflexion
 1.1 Grobinhalt: Grammatik
-fachliche Kompetenzen
- morphologische und syntaktische Grund- Die Schülerinnen und Schüler können
-und Aufbaustrukturen, z.B.
- die bereits erworbenen Grundstrukturen
-Nebensatzsyntax, Infinitivstrukturen und
-anwenden
-compléments du verbe, Passiv, Wortarten
- neue komplexere syntaktische
-Aufbaustrukuren bilden und anwenden
-1.2 Grobinhalt: Wortschatz
-
-
+• morphologische und syntaktische
+Grund-und Aufbaustrukturen, z.B.
+Nebensatzsyntax, Infinitivstrukturen
+und compléments du verbe, Passiv,
+Wortarten
 
-themen- und textbezogener
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• die bereits erworbenen
+Grundstrukturen anwenden
+• neue komplexere syntaktische
+Aufbaustrukuren bilden und
+anwenden
+
+1.2 Grobinhalt: Wortschatz
+• themen- und textbezogener
 Aufbauwortschatz
-Wortfamilien
+• Wortfamilien
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• einen breiten Grundwortschatz sicher
+anwenden
+• mithilfe des bestehenden
+Wortschatzes Wörter der gleichen
+Wortfamilie erschliessen
 
 1.3 Grobinhalt: Sprachreflexion
- Selbstkorrektur
- verschiedene Sprachregister
+• Selbstkorrektur
+• verschiedene Sprachregister
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- einen breiten Grundwortschatz sicher
-anwenden
- mithilfe des bestehenden Wortschatzes
-Wörter der gleichen Wortfamilie
-erschliessen
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- können Fehler in ihren Sprachstrukturen
-erkennen und verbessern
- verschiedene Sprachregister
+• können Fehler in ihren
+Sprachstrukturen erkennen und
+verbessern
+• verschiedene Sprachregister
 unterscheiden
 
 4. KLASSE
 1. Lerngebiet: Sprache + Sprachreflexion
 1.1 Grobinhalt: Grammatik
+• morphologische und syntaktische
+Grund-und Aufbaustrukturen
+
 fachliche Kompetenzen
- morphologische und syntaktische Grund- Die Schülerinnen und Schüler können
-und Aufbaustrukturen
- die bereits erworbenen Grundstrukturen
+Die Schülerinnen und Schüler können
+• die bereits erworbenen
+Grundstrukturen anwenden
+• neue komplexere syntaktische
+Aufbaustrukturen bilden und
 anwenden
- neue komplexere syntaktische
-Aufbaustrukturen bilden und anwenden
+
 1.2 Grobinhalt: Wortschatz
 
 fachliche Kompetenzen
 
-65
+66
 
-
-
+•
+•
 
 themen- und textbezogener
 Aufbauwortschatz
 Wortfamilien
 
 1.3 Grobinhalt: Sprachreflexion
-
-
-
-
-Selbstkorrektur
-verschiedene Sprachregister
-Wissenserweiterung
+• Selbstkorrektur
+• verschiedene Sprachregister
+• Wissenserweiterung
 
 Die Schülerinnen und Schüler können
- einen breiten Wortschatz
+• einen breiten Wortschatz
 situationsgerecht anwenden
- mithilfe des bestehenden Wortschatzes
-Wörter der gleichen Wortfamilie
-erschliessen
+• mithilfe des bestehenden
+Wortschatzes Wörter der gleichen
+Wortfamilie erschliessen
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- können Fehler in ihren Sprachstrukturen
-erkennen und verbessern
- können verschiedene Sprachregister
+• können Fehler in ihren
+Sprachstrukturen erkennen und
+verbessern
+• können verschiedene Sprachregister
 erkennen und erklären
- ihre Ausdrucksweise situativ angemessen
-anpassen
- fehlende Kenntnisse selbstständig
+• ihre Ausdrucksweise situativ
+angemessen anpassen
+• fehlende Kenntnisse selbstständig
 aufarbeiten
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalt: Hören
 fachliche Kompetenzen
- Authentische, komplexe Redebeiträge und Die Schülerinnen und Schüler können
-Sprechsituationen
- in längeren Redebeiträgen und
+• Authentische, komplexe Redebeiträge Die Schülerinnen und Schüler können
+• in längeren Redebeiträgen und
+und Sprechsituationen
 Präsentationen auch komplexerer
- Komplexe Präsentationen
+• Komplexe Präsentationen
 Argumentation folgen
 2.2 Grobinhalt: Sprechen
- ausführliche Redebeiträge zu
+• ausführliche Redebeiträge zu
 anspruchsvollen Themen
- Diskussionen
- Präsentationen
- Unterrichtsgespräch
+• Diskussionen
+• Präsentationen
+• Unterrichtsgespräch
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- sich fliessend und frei äussern
- ihren Standpunkt begründen und vertreten
- an einer Diskussion teilnehmen und sie
+• sich fliessend und frei äussern
+• ihren Standpunkt begründen und
+vertreten
+• an einer Diskussion teilnehmen und sie
 leiten
- überzeugend präsentieren
- sich am Unterrichtsgespräch beteiligen
+• überzeugend präsentieren
+• sich am Unterrichtsgespräch beteiligen
 
 2.3 Grobinhalt: Lesen
 fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- anspruchsvolle literarische und andere
-Originaltexte, z.B. Erzählungen, Romane,
- Texte zusammenfassen, analysieren und
-Theaterstücke, Sekundärliteratur,
-interpretieren bzw. kritisch reflektieren
-Medientexte, Sachtexte
- Texte selbständig lesen und erarbeiten
- korrekt und Sinn gebend vorlesen
+• anspruchsvolle literarische und andere Die Schülerinnen und Schüler können
+Originaltexte, z.B. Erzählungen,
+• Texte zusammenfassen, analysieren
+Romane, Theaterstücke,
+und interpretieren bzw. kritisch
+Sekundärliteratur, Medientexte,
+reflektieren
+Sachtexte
+• Texte selbständig lesen und erarbeiten
+• korrekt und Sinn gebend vorlesen
 2.4 Grobinhalt: Schreiben
- komplexere Texte zu anspruchsvollen
+• komplexere Texte zu anspruchsvollen
 Themen
- unterschiedliche Textsorten, z.B.
+• unterschiedliche Textsorten, z.B.
 argumentative und fiktionale Texte
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Texte strukturiert, stilistisch angemessen
-und sprachlich korrekt schreiben
- argumentieren und Stellung nehmen
- schreibend kreativ mit Sprache und Texten
-umgehen
+• Texte strukturiert, stilistisch
+angemessen und sprachlich korrekt
+schreiben
+• argumentieren und Stellung nehmen
+• schreibend kreativ mit Sprache und
+Texten umgehen
 
 3. Lerngebiet: Literatur und Kultur
-3.1 Grobinhalt: Literaturanalyse und Interpretation fachliche Kompetenzen
+3.1 Grobinhalt: Literaturanalyse und
 
-66
+fachliche Kompetenzen
 
-
-
+67
 
-Grundbegriffe der Literaturanalyse, z.B. Die Schülerinnen und Schüler können
-Figur, Erzählsituation, rhetorische Figuren
- einen literarischen Text mit den
+Interpretation
+•
+•
+
+Die Schülerinnen und Schüler können
+Grundbegriffe der Literaturanalyse,
+• einen literarischen Text mit den
+z.B. Figur, Erzählsituation, rhetorische
 relevanten Grundbegriffen der
-verschiedene literarische Gattungen, z..B.
+Figuren
 Literaturanalyse analysieren und
-philosophische Erzählung, klassisches und
+verschiedene literarische Gattungen,
 interpretieren
-modernes Theater, klassische und
-avantgardistische Gedichtformen,
- Stilmittel und rhetorische Figuren
-traditioneller und moderner Roman
-erkennen und ihre Wirkung beschreiben
- einen literarischen Text auf seine
-gattungs- und formspezifischen Merkmale
-hin analysieren
- eine längeren literarischen Text
+z..B. philosophische Erzählung,
+klassisches und modernes Theater,
+• Stilmittel und rhetorische Figuren
+klassische und avantgardistische
+erkennen und ihre Wirkung
+Gedichtformen, traditioneller und
+beschreiben
+moderner Roman
+• einen literarischen Text auf seine
+gattungs- und formspezifischen
+Merkmale hin analysieren
+• eine längeren literarischen Text
 selbständig lesen
 
 3.2 Grobinhalt: Literaturgeschichte
 fachliche Kompetenzen
- anspruchsvolle literarische Originaltexte Die Schülerinnen und Schüler können
-vom 17. bis 21. Jahrhundert
- den literatur- bzw. kulturgeschichtlichen
-Kontext eines Textes mit eigenen Worten
- literarische Epochen und Strömungen seit
+Die Schülerinnen und Schüler können
+• anspruchsvolle literarische
+• den literatur- bzw.
+Originaltexte vom 17. bis 21.
+kulturgeschichtlichen Kontext eines
+Jahrhundert
+Textes mit eigenen Worten
+• literarische Epochen und Strömungen
 wiedergeben und den Bezug zum Text
-dem 17. Jahrhundert, z.B. Molière et le
+seit dem 17. Jahrhundert, z.B. Molière
 erläutern
-classicisme, Voltaire et le siècle des
-Lumières, Flaubert et le réalisme,
- die Merkmale verschiedener Epochen und
-Baudelaire et le romantisme, Breton et le
-Strömungen erklären
-surréalisme, Beckett et le théâtre
+et le classicisme, Voltaire et le siècle
+• die Merkmale verschiedener Epochen
+des Lumières, Flaubert et le réalisme,
+Baudelaire et le romantisme, Breton et
+und Strömungen erklären
+le surréalisme, Beckett et le théâtre
 moderne, Sartre, Camus et
 l’existentialisme, Literatur aus dem
 Maghreb, Westafrika, der Karibik, der
 Romandie, le roman actuel
 3.3 Grobinhalt: Civilisation und Kultur
 fachliche Kompetenzen
- komplexere Themen aus der Gesellschaft Die Schülerinnen und Schüler können
-und Kultur der Schweiz, Frankreichs bzw.
- ausgewählte gesellschaftliche und
-der Francophonie, z.B. Französische
+Die Schülerinnen und Schüler können
+• komplexere Themen aus der
+Gesellschaft und Kultur der Schweiz,
+• ausgewählte gesellschaftliche und
+Frankreichs bzw. der Francophonie,
 kulturelle Themen der
-Revolution und ihre Aktualität, Kultur des
+z.B. Französische Revolution und ihre
 französischsprachigen Welt fundiert
-19. Jahrhunderts und ihre Spuren in der
+Aktualität, Kultur des 19. Jahrhunderts
 erläutern und dazu kritisch Stellung
-heutigen Zeit, Maghreb, Karibik,
+und ihre Spuren in der heutigen Zeit,
 nehmen
-Westafrika, Einwanderung, Banlieue, 2.
-Weltkrieg und seine Auswirkungen,
+Maghreb, Karibik, Westafrika,
+Einwanderung, Banlieue, 2. Weltkrieg
+und seine Auswirkungen,
 Jugendkultur, politisches und
 gesellschaftliches System Frankreichs,
 Kino, Kunst, Architektur
- Chansons, Filme, Sachtexte, Rap, Poetry
-Slam
+• Chansons, Filme, Sachtexte, Rap,
+Poetry Slam
 
-67
+68
 
 Grundlagenfach Geografie
 STUNDENDOTATION
@@ -112210,27 +112507,29 @@ Die Schülerinnen und Schüler können
 
 1.1 Topografisches Grundwissen
 
-
+•
 
 Möglichkeiten der kartografischen Darstellung beschreiben.
 
 1.2 Kartografie
 
-
+•
 
 Karten lesen und interpretieren.
 
 1.3 Orientierung auf der Erde
 
-
+•
 
-sich auf der Erde orientieren und aktuelle Ereignisse mit geografischen Informationsmitteln einordnen.
+sich auf der Erde orientieren und aktuelle Ereignisse mit
+geografischen Informationsmitteln einordnen.
 
-1.4 Erhebung, Analyse und Darstellung
-räumlicher Informationen
+1.4 Erhebung, Analyse und
+Darstellung räumlicher
+Informationen
 
- Daten erheben, analysieren und die Ergebnisse in Form von
-Karten, Texten und Grafiken präsentieren.
+• Daten erheben, analysieren und die Ergebnisse in Form
+von Karten, Texten und Grafiken präsentieren.
 
 2. Die Erde als Himmelskörper
 
@@ -112239,23 +112538,23 @@ Die Schülerinnen und Schüler können
 2.1 Entstehung von Weltall,
 Sonnensystem und Erde
 
-
+•
 
 die Entstehung von Sternen und Planeten nachvollziehen.
 
 2.2 Rotation der Erde
 
-
+•
 
-die Rotation der Erde im Sonnensystem beschreiben und die
-Konsequenzen für die Erde erklären.
+die Rotation der Erde im Sonnensystem beschreiben und
+die Konsequenzen für die Erde erklären.
 
 2.3 Revolution der Erde
 
-
+•
 
-die Revolution der Erde im Sonnensystem beschreiben und die
-Konsequenzen für die Erde erklären.
+die Revolution der Erde im Sonnensystem beschreiben
+und die Konsequenzen für die Erde erklären.
 
 3. Meteorologie und Klimatologie I
 
@@ -112263,47 +112562,49 @@ Die Schülerinnen und Schüler können
 
 3.1 Aufbau der Atmosphäre
 
-
+•
 
-den Aufbau der Atmosphäre beschreiben und ihre Bedeutung
-für Wetter und Klima erklären.
+den Aufbau der Atmosphäre beschreiben und ihre Bedeutung für Wetter und Klima erklären.
 
-3.2 Klimaelemente und Klimafaktoren
+3.2 Klimaelemente und
+Klimafaktoren
 
-
+•
 
-beschreiben, welche Klimaelemente und –faktoren das Klima
-bestimmen.
+beschreiben, welche Klimaelemente und –faktoren das
+Klima bestimmen.
 
 3.3 Wetterphänomene
 
-
+•
 
 Wetterphänomene beschreiben und erklären
 
-68
+69
 
 Lerngebiete / Grobinhalte
-4. Geologie und Oberflächenprozesse I
 
 fachliche Kompetenzen
+
+4. Geologie und Oberflächenprozesse I
+
 Die Schülerinnen und Schüler können
 
 4.1 Aufbau der Erde
 
-
+•
 
 den Aufbau der Erde beschreiben.
 
 4.2 Plattentektonik
 
-
+•
 
 die plattentektonischen Prozesse erklären.
 
 4.3 Vulkanismus und Erdbeben
 
-
+•
 
 Vulkanismus und Erdbeben beschreiben und erklären.
 
@@ -112313,17 +112614,17 @@ Die Schülerinnen und Schüler können
 
 5.1 Ressourcen und Reserven
 
-
+•
 
-die wirtschaftliche und geopolitische Bedeutung von Ressourcen analysieren und bewerten.
+die wirtschaftliche und geopolitische Bedeutung von
+Ressourcen analysieren und bewerten.
 
 5.2 Umweltprobleme und
 Umweltpolitik
 
-
+•
 
-ausgewählte Umweltprobleme verstehen und Möglichkeiten
-der Umweltpolitik beurteilen.
+ausgewählte Umweltprobleme verstehen und Möglichkeiten der Umweltpolitik beurteilen.
 
 2. KLASSE
 Lerngebiete / Grobinhalte
@@ -112333,17 +112634,18 @@ Lerngebiete / Grobinhalte
 demografische Transformation
 1.2 Migration und Integration
 
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
- wichtige demografische Prozesse analysieren,
-ursächlich erklären, Folgen abschätzen und
-Massnahmen beurteilen.
- soziale Ursachen und Folgen von Migration erkennen
-sowie darauf bezogene Massahmen beurteilen.
-
 1.3 Kulturen und Raum
 
- Lebensweisen in ihren Grundzügen verstehen und Veränderungsprozesse erklären.
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+• wichtige demografische Prozesse analysieren,
+ursächlich erklären, Folgen abschätzen und
+Massnahmen beurteilen.
+• soziale Ursachen und Folgen von Migration
+erkennen sowie darauf bezogene Massahmen
+beurteilen.
+• Lebensweisen in ihren Grundzügen verstehen und
+Veränderungsprozesse erklären.
 
 2. Meteorologie und Klimatologie II
 
@@ -112351,102 +112653,96 @@ Die Schülerinnen und Schüler können
 
 2.1 Wetterlagen Europas
 
- Wetterphänomene interpretieren und mit
+• Wetterphänomene interpretieren und mit
 Grosswetterlagen in Verbindung bringen.
 
 2.2 Globale Zirkulation
 
- die jahreszeitliche globale Verteilung von Zyklonen
-und Antizyklonen erklären.
+• die jahreszeitliche globale Verteilung von
+Zyklonen und Antizyklonen erklären.
 
 2.3 Klima- und Vegetationszonen
 
- den Zusammenhang zwischen Klima und Vegetation
-bzw. Landnutzung verstehen.
+• den Zusammenhang zwischen Klima und
+Vegetation bzw. Landnutzung verstehen.
 
 2.4 Natürliche Klimaänderungen und
 anthropogene Beeinflussung
 
- die natürliche und die durch den Menschen bedingte
-Klimaänderung verstehen und beurteilen.
+• die natürliche und die durch den Menschen
+bedingte Klimaänderung verstehen und
 
-69
+70
 
 Lerngebiete / Grobinhalte
-3. Geologie und Oberflächenprozesse II
 
 fachliche Kompetenzen
-Die Schülerinnen und Schüler können
+beurteilen.
 
+3. Geologie und Oberflächenprozesse II
+
+3.1 Kreislauf der Gesteine, Lagerstätten
+und Rohstoffe
 3.2 Mineralien und Gesteine
-
- den Kreislauf der Gesteine beschreiben und den
-Zusammenhang mit ihrer Struktur und
-Zusammensetzung verstehen.
- ausgewählte Mineralien und Gesteine bestimmen.
-
-3.3 Geologische Geschichte und tektonischer
-Aufbau eines Grossraumes
-
- die geologische Geschichte und den tektonischen
-Aufbau eines Grossraumes nachvollziehen.
-
+3.3 Geologische Geschichte und tektonischer Aufbau eines Grossraumes
 3.4 Verwitterung, Erosion, Akkumulation:
 Landschaftsformen
-
- die Landschaftsformen der Erdoberfläche erkennen
-und die sie formenden Prozesse beschreiben.
-
 3.5 Bodenkunde
-
- Aufbau von Böden und Prozesse ihrer Bildung erklären
-und ihre Bedeutung für Natur und Landwirtschaft
-erkennen.
-
-3.1 Kreislauf der Gesteine, Lagerstätten und
-Rohstoffe
 
 4. Methoden und Informationsmittel
 
-Die Schülerinnen und Schüler können
-
-4.1 Erhebung, Analyse und Darstellung räumlicher Informationen
-
- Daten erheben, analysieren und die Ergebnisse in Form
-von Karten, Texten und Grafiken präsentieren.
-
+4.1 Erhebung, Analyse und Darstellung
+räumlicher Informationen
 4.2 Arbeitsmethoden
 
- ausgewählter Arbeitsmethoden anwenden.
+Die Schülerinnen und Schüler können
+• den Kreislauf der Gesteine beschreiben und den
+Zusammenhang mit ihrer Struktur und
+Zusammensetzung verstehen.
+• ausgewählte Mineralien und Gesteine
+bestimmen.
+• die geologische Geschichte und den tektonischen
+Aufbau eines Grossraumes nachvollziehen.
+• die Landschaftsformen der Erdoberfläche
+erkennen und die sie formenden Prozesse
+beschreiben.
+• Aufbau von Böden und Prozesse ihrer Bildung
+erklären und ihre Bedeutung für Natur und
+Landwirtschaft erkennen.
+Die Schülerinnen und Schüler können
+• Daten erheben, analysieren und die Ergebnisse in
+Form von Karten, Texten und Grafiken
+präsentieren.
+• ausgewählter Arbeitsmethoden anwenden.
 
 3. KLASSE
 1. Entwicklung der Weltgesellschaft
 
 Die Schülerinnen und Schüler können
 
-1.1 Globale Verteilung von Wohlstand und
-Armut
+1.1 Globale Verteilung von Wohlstand
+und Armut
 
- räumliche und soziale Ungleichheiten auf regionaler
-bis globaler Ebene beschreiben.
+• räumliche und soziale Ungleichheiten auf
+regionaler bis globaler Ebene beschreiben.
 
 1.2 Landflucht und Verstädterung
 
- die globale Urbanisierung erklären.
+• die globale Urbanisierung erklären.
 
 1.3 Entwicklungstheorien
 
- Entwicklungstheorien erläutern und vergleichend
+• Entwicklungstheorien erläutern und vergleichend
 beurteilen.
 
 1.4 Entwicklungszusammenarbeit
 
- unterschiedliche Ansätze der
-Entwicklungszusammenarbeit und Projektbeispiele
-vergleichen und bewerten.
- die Aktivitäten von Ländern in globalen Märkten
-beschreiben und ihre Rolle in der Welthandelspolitik
-erklären.
+• unterschiedliche Ansätze der
+Entwicklungszusammenarbeit und
+Projektbeispiele vergleichen und bewerten.
+• die Aktivitäten von Ländern in globalen Märkten
+beschreiben und ihre Rolle in der
+Welthandelspolitik erklären.
 
 1.5 Welthandelsbeziehungen und
 Weltwirtschaftspolitik
@@ -112454,52 +112750,52 @@ Weltwirtschaftspolitik
 
 Die Schülerinnen und Schüler können
 
-2.1 Landschaftswandel
+71
 
- die Strukturveränderungen der Landschaft in der
-Schweiz seit der Industrialisierung beschreiben und die
-Folgen beurteilen.
- die Siedlungsentwicklung der Schweiz seit der
-Industrialisierung beschreiben und die Folgen
+2.1 Landschaftswandel
 
 2.2 Urbanisierung, Entstehung von
 Agglomerationen
-
-70
-
-beurteilen.
 2.3 Entwicklung der Verkehrsnetzwerke
 
 2.4 Räumliche Nutzungskonflikte
 2.5 Raumplanung in der Schweiz
 
-3 Zusammenwirken von Gesellschaft und
-Natur
+3 Zusammenwirken von Gesellschaft
+und Natur
 3.1 Naturgefahren
 
- die Verkehrsentwicklung in Vergangenheit, Gegenwart
-und naher Zukunft beschreiben und die Folgen für die
-Siedlungsstruktur erklären.
- räumliche Nutzungskonflikte erkennen und
+• die Strukturveränderungen der Landschaft in der
+Schweiz seit der Industrialisierung beschreiben
+und die Folgen beurteilen.
+• die Siedlungsentwicklung der Schweiz seit der
+Industrialisierung beschreiben und die Folgen
+beurteilen.
+• die Verkehrsentwicklung in Vergangenheit,
+Gegenwart und naher Zukunft beschreiben und
+die Folgen für die Siedlungsstruktur erklären.
+• räumliche Nutzungskonflikte erkennen und
 analysieren.
- die Grundzüge der schweizerischen Raumplanung
+• die Grundzüge der schweizerischen Raumplanung
 verstehen sowie ihre Möglichkeiten und Grenzen
 beurteilen.
 Die Schülerinnen und Schüler können
- die Entstehung ausgewählter Naturgefahren erklären.
+• die Entstehung ausgewählter Naturgefahren
+erklären.
 
 3.2 Umgang mit Naturgefahren
 
- den Umgang mit Naturgefahren nachvollziehen und
-Beispiele beurteilen.
+• den Umgang mit Naturgefahren nachvollziehen
+und Beispiele beurteilen.
 
-3.3 Umweltprobleme und Umweltpolitik
+3.3 Umweltprobleme und
+Umweltpolitik
 
- zu Umweltproblemen Lösungsansätze entwickeln.
+• zu Umweltproblemen Lösungsansätze entwickeln.
 
 3.4 Nachhaltige Entwicklung
 
- Konzepte der nachhaltigen Entwicklung und ihre
+• Konzepte der nachhaltigen Entwicklung und ihre
 räumlichen Bezüge verstehen.
 
 4. Wirtschaft und Ressourcen II
@@ -112508,35 +112804,33 @@ Die Schülerinnen und Schüler können
 
 4.1 Fossile Energieträger
 
- die Bedeutung und Reichweite der fossilen
+• die Bedeutung und Reichweite der fossilen
 Energieträger erkennen.
 
 4.2 Alternativenergien
 
- die Bedeutung und das Potential der
+• die Bedeutung und das Potential der
 Alternativenergien erkennen.
 
 4.3 Energiepolitik
 
- Formen der Energienutzung bezüglich ihrer
+• Formen der Energienutzung bezüglich ihrer
 gesellschaftlichen und ökologischen Bedeutung
 beurteilen.
 
 5. Methoden und Informationsmittel
 
-Die Schülerinnen und Schüler können
-
 5.1 Erhebung, Analyse und Darstellung
 räumlicher Informationen
-
- Daten erheben, analysieren und die Ergebnisse in Form
-von Karten, Texten und Grafiken präsentieren.
-
 5.2 Arbeitsmethoden
 
- ausgewählte Arbeitsmethoden anwenden.
+Die Schülerinnen und Schüler können
+• Daten erheben, analysieren und die Ergebnisse in
+Form von Karten, Texten und Grafiken
+präsentieren.
+• ausgewählte Arbeitsmethoden anwenden.
 
-71
+72
 
 Ergänzungsfach Geografie
 STUNDENDOTATION
@@ -112564,8 +112858,8 @@ physischen Geografie
 
 Die Schülerinnen und Schüler können
 
-1.1 Vertiefung ausgewählter Themen der
-physischen Geografie
+1.1 Vertiefung ausgewählter Themen
+der physischen Geografie
 
 −
 
@@ -112580,55 +112874,52 @@ Zum Beispiel:
 
 −
 
-Verbindungen zur Humangeografie erkennen sowie gesellschaftliche
-Folgen physischer Prozesse einschätzen und beurteilen.
+Verbindungen zur Humangeografie erkennen sowie gesellschaftliche Folgen physischer Prozesse einschätzen und beurteilen.
 
 −
 
-in Zusammenhängen denken, Typen und Modelle bilden und damit
-argumentieren.
+in Zusammenhängen denken, Typen und Modelle bilden und
+damit argumentieren.
 
 −
 
 Geografische Informationsmittel wie Karten, Luft- und Satellitenbilder verarbeiten, analysieren und interpretieren.
 
-1.2. Schnittfelder zur Humangeografie
-
 −
 
 Lösungsansätze für ökologische Probleme erarbeiten.
+
+1.2. Schnittfelder zur Humangeografie
 
 2. Ausgewählte Themen mit Bezug zur
 Humangeografie
 
 Die Schülerinnen und Schüler können
 
-2.1 Vertiefung ausgewählter Themen der
-Humangeografie
+2.1 Vertiefung ausgewählter Themen
+der Humangeografie
 
 −
 
 Humangeografische Sachverhalte unter Anwendung sozialwissenschaftlicher Theorien erklären.
 
+−
+
+Verbindungen zur physischen Geografie erkennen sowie physische Folgen gesellschaftlicher Prozesse einschätzen und beurteilen.
+
+−
+
+in Zusammenhängen von Handlungen und Interaktionen
+denken, Typen und Modelle bilden und damit argumentieren.
+
 Zum Beispiel:
-
-−
-
-Verbindungen zur physischen Geografie erkennen sowie physische
-Folgen gesellschaftlicher Prozesse einschätzen und beurteilen.
-
-−
-
-in Zusammenhängen von Handlungen und Interaktionen denken,
-Typen und Modelle bilden und damit argumentieren.
-
 − Tourismus
 − Siedlungsentwicklung
 − Entwicklungszusammenarbeit
 − Ethnologie
 − Demographie
 
-72
+73
 
 Lerngebiete
 
@@ -112644,7 +112935,7 @@ den Gehalt von Aussagen und Argumenten kritisch beurteilen.
 
 Geografische Informationsmittel wie Karten, Luft- und Satellitenbilder verarbeiten, analysieren und interpretieren.
 
-73
+74
 
 Grundlagenfach Geschichte
 STUNDENDOTATION
@@ -112666,35 +112957,35 @@ Wochenstunden
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
 1. KLASSE
 Lerngebiete / Grobinhalte
-1. Umgang mit Materialien und Arbeitsmethoden
+1. Umgang mit Materialien und
+Arbeitsmethoden
 1.1 Klassifizierung von Materialien
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können.
-
-
-
+•
+•
+•
 
 den Unterschied zwischen Quellen und Darstellungen erläutern.
 eine Quelle ihrer Gattung zuordnen.
-Ursachen für den Verlust von Quellenmaterial finden und seine
-Auswirkungen darlegen.
+Ursachen für den Verlust von Quellenmaterial finden und
+seine Auswirkungen darlegen.
 
 1.2 Bearbeitung von Materialien
 
-
-
+•
+•
 
 die Absicht des Verfassers kritisch hinterfragen.
-aufgrund vorgegebener Fragen Texte, Bildquellen und Karten
-auswerten.
+aufgrund vorgegebener Fragen Texte, Bildquellen und Karten auswerten.
 
 1.3 Erarbeitung von Fragestellungen
 
-
+•
 
-zu einem vorgegebenen Thema Fragen formulieren und diese
-gruppieren.
+zu einem vorgegebenen Thema Fragen formulieren und
+diese gruppieren.
 
 2. Fakten und Zusammenhänge
 2.1 Politische Geschichte
@@ -112703,21 +112994,22 @@ Die Schülerinnen und Schüler können
 
 2.1.1 Staatliche Strukturen
 
-
-
-
-
+•
+•
+•
+•
 
 zentrale Begriffe der Staatskunde und politischen Geschichte anwenden.
-die Funktionsweise historischer und heutiger staatlicher Institutionen verstehen und darlegen.
+die Funktionsweise historischer und heutiger staatlicher
+Institutionen verstehen und darlegen.
 verschiedene Staats- und Regierungsformen vergleichen.
 Vor- und Nachteile des politischen Systems der Schweiz diskutieren.
 
 2.1.2 Herausbildung von Staaten
 
-
-
-
+•
+•
+•
 
 Vorformen von Staatlichkeit erläutern.
 Entstehung von Staatlichkeit darlegen.
@@ -112725,46 +113017,47 @@ Auswirkungen von Staatenbildungsprozessen analysieren.
 
 2.1.3 Kontinuität und Wandel
 
-
+•
 
-politische Entwicklungen vormoderner Epochen analysieren und
-ihre Auswirkungen aufzeigen.
+politische Entwicklungen vormoderner Epochen analysieren
+und ihre Auswirkungen aufzeigen.
 Voraussetzungen für Kontinuität und Umbrüche beurteilen.
-innere und äussere Herausforderungen ausgewählter Staatswesen
-diskutieren und ihre Auseinandersetzung damit beschreiben.
+innere und äussere Herausforderungen ausgewählter
+Staatswesen diskutieren und ihre Auseinandersetzung damit beschreiben.
 
-
-
+•
+•
 
-74
+75
 
 Lerngebiete / Grobinhalte
+
 2.2. Internationale und supranationale Zusammenarbeit
-Kooperation und Konflikte zwischen
-Staaten
+Kooperation und Konflikte zwischen Staaten
 
 fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-
-
 
-
+Die Schülerinnen und Schüler können
+•
+•
+
+•
 
 an historischen oder aktuellen Beispielen Formen der Zusammenarbeit zwischen Staaten darlegen.
-an einem Fallbeispiel die Bedeutung einer internationalen oder
-supranationalen Organisation für Sicherheit, Zusammenarbeit und
-Menschenrechte beurteilen.
+an einem Fallbeispiel die Bedeutung einer internationalen
+oder supranationalen Organisation für Sicherheit, Zusammenarbeit und Menschenrechte beurteilen.
 Prozesse, die zu Konflikten und teils gewaltsamen Auseinandersetzungen führen, analysieren.
 
 3. Nachdenken über Geschichte
 Methodische Zugänge der Geschichtswissenschaft
 
-
-
+•
+•
 
-Möglichkeiten und Grenzen der Geschichtswissenschaft exemplarisch nachvollziehen.
-ausgewählte Periodisierungsmuster darlegen und deren Folgen für
-das Verständnis von Geschichte beurteilen.
+Möglichkeiten und Grenzen der Geschichtswissenschaft
+exemplarisch nachvollziehen.
+ausgewählte Periodisierungsmuster darlegen und deren
+Folgen für das Verständnis von Geschichte beurteilen.
 
 2. KLASSE
 Lerngebiete / Grobinhalte
@@ -112774,268 +113067,288 @@ mit Materialien
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-
-
-
+•
+•
+•
 
 1.2 Bearbeitung von Materialien
 
-
+•
 
-
-
+•
+•
 
 1.3 Erarbeitung von Fragestellungen
 
-
-
+•
 
-die in einer Quelle vorhandenen Positionen des Verfassers herausarbeiten.
-Textquellen, Bilder oder Sachquellen zeitlich einordnen und in
-ihren Kontext stellen.
-erkennen, welche Aussagebereiche von Materialien abgedeckt
-werden, welche nicht.
-aufgrund einer vorgegebenen Fragestellung die Inhalte von Materialien herausarbeiten und in eigenen Worten korrekt wiedergeben.
-Inhalte in einen bekannten oder neuen Zusammenhang stellen.
-Ursachen, Probleme und Folgen von konkreten Themenstellungen
-beschreiben.
-zu einer überschaubaren Menge verschiedener Materialien Fragen
-formulieren und erkennen, inwiefern Antworten möglich sind.
-Anforderungen an weiteres Material formulieren, damit die Antworten ergänzt oder präzisiert werden können.
+•
 
-75
+die in einer Quelle vorhandenen Positionen des Verfassers
+herausarbeiten.
+Textquellen, Bilder oder Sachquellen zeitlich einordnen und
+in ihren Kontext stellen.
+erkennen, welche Aussagebereiche von Materialien abgedeckt werden, welche nicht.
+aufgrund einer vorgegebenen Fragestellung die Inhalte von
+Materialien herausarbeiten und in eigenen Worten korrekt
+wiedergeben.
+Inhalte in einen bekannten oder neuen Zusammenhang
+stellen.
+Ursachen, Probleme und Folgen von konkreten Themenstellungen beschreiben.
+zu einer überschaubaren Menge verschiedener Materialien
+Fragen formulieren und erkennen, inwiefern Antworten
+möglich sind.
+Anforderungen an weiteres Material formulieren, damit die
+Antworten ergänzt oder präzisiert werden können.
+
+76
 
 2. Fakten und Zusammenhänge
 2.1 Vorindustrielle Wirtschaftsformen
 2.1.1 städtische Produktionsformen
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
-
+•
 
 2.1.2 ländliche Produktionsformen
 
-
+•
 
-
-
+•
+•
 
 2.1.3 überregionaler Handel
 
-
-
+•
+
+•
 
 2.2. Weltvorstellungen und Lebensformen im Wandel
-2.2.1 Die Rolle religiöser Vorstellungen
-für Lebensformen und Weltbilder
+2.2.1 Die Rolle religiöser Vorstellungen für Lebensformen und
+Weltbilder
 
-Möglichkeiten und Grenzen landwirtschaftlicher Produktion unter
-verschiedenen klimatischen Voraussetzungen und sich verändernden Produktionsformen erläutern.
-ländliche Gesellsschaftsstrukturen kennen, sie mit anderen vergleichen und beurteilen.
-Bedürfnisse der ländlichen Bevölkerung formulieren und das daraus resultierende Konfliktpotenzial aufzeigen.
-Funktionsweise des Fernhandels und die Bedeutung von Rahmenbedingungen anhand eines ausgewählten Beispiels erläutern.
-Auswirkungen der wirtschaftlichen Prosperität einzelner Familien
-anhand eines Beispiels auf Politik und Gesellschaft darstellen.
+Möglichkeiten und Grenzen landwirtschaftlicher Produktion
+unter verschiedenen klimatischen Voraussetzungen und sich
+verändernden Produktionsformen erläutern.
+ländliche Gesellsschaftsstrukturen kennen, sie mit anderen
+vergleichen und beurteilen.
+Bedürfnisse der ländlichen Bevölkerung formulieren und
+das daraus resultierende Konfliktpotenzial aufzeigen.
+Funktionsweise des Fernhandels und die Bedeutung von
+Rahmenbedingungen anhand eines ausgewählten Beispiels
+erläutern.
+Auswirkungen der wirtschaftlichen Prosperität einzelner
+Familien anhand eines Beispiels auf Politik und Gesellschaft
+darstellen.
 
 Die Schülerinnen und Schüler können
-
-
+•
+
+•
 
 2.2.2 Zeitvorstellungen
 
-die Besonderheiten städtischer Produktionsformen und ihre Voraussetzungen nennen.
-Risiken und Schutzbestrebungen verschiedener Wirtschaftszweige
-darstellen und ihre Auswirkungen auf Politik und Gesellschaft analysieren.
-Formen vorindustrieller Grossproduktion erläutern und ihre Folgen
-für verschiedene Regionen, Bevölkerungsgruppen und die Gesellschaftsstruktur schildern.
+die Besonderheiten städtischer Produktionsformen und ihre
+Voraussetzungen nennen.
+Risiken und Schutzbestrebungen verschiedener Wirtschaftszweige darstellen und ihre Auswirkungen auf Politik und
+Gesellschaft analysieren.
+Formen vorindustrieller Grossproduktion erläutern und ihre
+Folgen für verschiedene Regionen, Bevölkerungsgruppen
+und die Gesellschaftsstruktur schildern.
 
-erklären, wie sich religiöse Vorstellungen und die Lebenswelt der
-Menschen gegenseitig bedingen und durchdringen.
-Druckmittel und Abhängigkeiten von Gruppen oder einzelnen
-Menschen analysieren und Einschränkungen bzw. verbliebene
-Freiräume und ihre Bedeutung aufzeigen.
+•
+•
 
-
-
-
+erklären, wie sich religiöse Vorstellungen und die Lebenswelt der Menschen gegenseitig bedingen und durchdringen.
+Druckmittel und Abhängigkeiten von Gruppen oder einzelnen Menschen analysieren und Einschränkungen bzw. verbliebene Freiräume und ihre Bedeutung aufzeigen.
 Ursachen von Veränderungsimpulsen finden und beschreiben.
-zu verschiedenen Zeiten herrschende Zukunftsvorstellungen erläutern und ihre Auswirkungen auf Denken, Glauben, Gesellschaft
-und politische Systeme analysieren.
-
-
-
-aufzeigen, wie man mit Schwierigkeiten bei der Darstellung fremder oder historischer Denk- und Lebensformen umgehen könnte.
+zu verschiedenen Zeiten herrschende Zukunftsvorstellungen
+erläutern und ihre Auswirkungen auf Denken, Glauben, Gesellschaft und politische Systeme analysieren.
 
 3. Nachdenken über Geschichte
 Methodische Zugänge der Geschichtswissenschaft
 
+•
+
+aufzeigen, wie man mit Schwierigkeiten bei der Darstellung
+fremder oder historischer Denk- und Lebensformen umgehen könnte.
+
+77
+
 3. KLASSE
 Lerngebiete / Grobinhalte
-
-fachliche Kompetenzen
-
 1. Arbeitsmethoden und Umgang
 mit Materialien
-
-Die Schülerinnen und Schüler können
-
-76
-
-Lerngebiete / Grobinhalte
-
-fachliche Kompetenzen
-
 1.1 Klassifizierung von Materialien
 
-
-
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+•
+•
 
 1.2 Bearbeitung von Materialien
 
-
-
+•
+•
 
-
+•
 1.3 Erarbeitung von Fragestellungen
 
-
+•
 
-ein kleineres Dossier aus verschiedenen Materialien korrekt klassifizieren und bearbeiten.
-erklären, warum für verschiedene Themen nur bestimmte Materialien vorhanden sind.
-Aussagen statistischer Materialien in eigene Worte fassen und
-auswerten.
-Möglichkeiten und Grenzen der Aussagekraft statistischer Materialien beurteilen und beschreiben, wie Manipulationen möglich
-sind.
+ein kleineres Dossier aus verschiedenen Materialien korrekt
+klassifizieren und bearbeiten.
+erklären, warum für verschiedene Themen nur bestimmte
+Materialien vorhanden sind.
+Aussagen statistischer Materialien in eigene Worte fassen
+und auswerten.
+Möglichkeiten und Grenzen der Aussagekraft statistischer
+Materialien beurteilen und beschreiben, wie Manipulationen möglich sind.
 den Einsatz medialer Ausdrucksformen beurteilen.
-selbstständig Fragestellungen für ein kleineres Dossier aus verschiedenen Materialien entwickeln, das Dossier damit bearbeiten,
-die Ergebnisse darstellen und in einen grösseren historischen Zusammenhang einordnen.
+selbstständig Fragestellungen für ein kleineres Dossier aus
+verschiedenen Materialien entwickeln, das Dossier damit
+bearbeiten, die Ergebnisse darstellen und in einen grösseren
+historischen Zusammenhang einordnen.
 
 2. Fakten und Zusammenhänge
 2.1 Aufbrüche und Umbrüche
 
 Die Schülerinnen und Schüler können
 
-2.1.1 Herrschafts- und Gesellschaftsstrukturen zwischen Umbruch und
-Erneuerung
+2.1.1 Herrschafts- und Gesellschaftsstrukturen zwischen Umbruch und Erneuerung
 
-
+•
 
-
+•
 
 2.1.2 Emanzipationsbestrebungen
 
-
+•
 
-
+•
 
 2.1.3 Nationale Bewegungen
 
-
+•
 
-
+•
 
-2.1.4 Internationale Beziehungen zwischen imperialen Bestrebungen und
-Verständigung
+2.1.4 Internationale Beziehungen
+zwischen imperialen Bestrebungen
+und Verständigung
 
-
+•
 
-
-
-2.2 Natur und Technik in einer globalisierten Welt
+•
 
 erklären, unter welchen Umständen neue politische, gesellschaftliche und wirtschaftliche Ideen und Ideologien entstehen, sich umsetzen lassen oder scheitern.
-erläutern, wie sich Menschen für die Durchsetzung neuer Ideen im
-Spannungsfeld zwischen Revolution und Reform einsetzen.
-aufzeigen, auf welche Weise verschiedene Gruppen Abhängigkeiten aufzulösen versuchen und welche Faktoren Erfolg bzw. Misserfolg bestimmen.
-den Stellenwert neuer Kommunikationsformen für die Entstehung
-von Emanzipationsbewegungen beurteilen.
-Faktoren nennen und erläutern, die für die Nationenbildung relevant sind, und die Auswirkungen übersteigerter nationaler Identität beurteilen.
-die Probleme von Vielvölkerstaaten analysieren und die Folgen
-dieser Entwicklung auf andere Staaten und ethnische Gruppen
-aufzeigen.
-weltpolitische Brennpunkte erkennen, die Interessen der verschiedenen Mächte beschreiben und Möglichkeiten, mit Konflikten umzugehen, aufzeigen.
-die Rolle aussereuropäischer Gebiete für den Machtzuwachs bzw.
-Machterhalt europäischer Staaten beschreiben und die Folgen des
-Aufeinandertreffens verschiedener Kulturen beurteilen.
+erläutern, wie sich Menschen für die Durchsetzung neuer
+Ideen im Spannungsfeld zwischen Revolution und Reform
+einsetzen.
+aufzeigen, auf welche Weise verschiedene Gruppen Abhängigkeiten aufzulösen versuchen und welche Faktoren Erfolg
+bzw. Misserfolg bestimmen.
+den Stellenwert neuer Kommunikationsformen für die Entstehung von Emanzipationsbewegungen beurteilen.
+Faktoren nennen und erläutern, die für die Nationenbildung relevant sind, und die Auswirkungen übersteigerter
+nationaler Identität beurteilen.
+die Probleme von Vielvölkerstaaten analysieren und die
+Folgen dieser Entwicklung auf andere Staaten und ethnische Gruppen aufzeigen.
+weltpolitische Brennpunkte erkennen, die Interessen der
+verschiedenen Mächte beschreiben und Möglichkeiten, mit
+Konflikten umzugehen, aufzeigen.
+die Rolle aussereuropäischer Gebiete für den Machtzuwachs
 
-Die Schülerinnen und Schüler können
-
-77
+78
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+bzw. Machterhalt europäischer Staaten beschreiben und die
+Folgen des Aufeinandertreffens verschiedener Kulturen beurteilen.
 
-2.2.1 Industrialisierung: Ressourcen,
-technische Entwicklungen und Absatzmärkte
+2.2 Natur und Technik in einer
+globalisierten Welt
+2.2.1 Industrialisierung: Ressourcen, technische Entwicklungen
+und Absatzmärkte
 
-
-
+Die Schülerinnen und Schüler können
+•
 
-
-
-
+•
+
+•
+•
+•
 
 2.2.2 Veränderungen im Verhältnis
-zwischen Mensch, Technik und Natur
+zwischen Mensch, Technik und
+Natur
 
-
+•
 
-
+•
 
-Zusammenhänge von technischen Entwicklungen, Rohstoffvorkommen, verfügbarem Kapital und Absatzmärkten erklären.
-die Auswirkungen der Industrialisierung auf politische und gesellschaftliche Strukturen sowie die Arbeits- und Lebensformen aufzeigen.
-Gegenentwürfe zu den kapitalistischen Wirtschafts- und Gesellschaftsmodellen erklären.
-die Entstehung neuer Konsummuster beschreiben und die Auswirkungen für Gesellschaft und Umwelt beurteilen.
-Probleme der Nutzung von Ressourcen darstellen und ihren Stellenwert bei lokalen oder globalen Konflikten einschätzen.
-Veränderungen in der Wahrnehmung von Natur, Raum und Zeit
-beschreiben und Folgen für den menschlichen Alltag daraus ableiten.
-Auswirkungen von Umweltschäden auf den Alltag von Menschen
-und ihre Bewältigung durch Politik und Gesellschaft erläutern.
+Zusammenhänge von technischen Entwicklungen, Rohstoffvorkommen, verfügbarem Kapital und Absatzmärkten
+erklären.
+die Auswirkungen der Industrialisierung auf politische und
+gesellschaftliche Strukturen sowie die Arbeits- und Lebensformen aufzeigen.
+Gegenentwürfe zu den kapitalistischen Wirtschafts- und
+Gesellschaftsmodellen erklären.
+die Entstehung neuer Konsummuster beschreiben und die
+Auswirkungen für Gesellschaft und Umwelt beurteilen.
+Probleme der Nutzung von Ressourcen darstellen und ihren
+Stellenwert bei lokalen oder globalen Konflikten einschätzen.
+Veränderungen in der Wahrnehmung von Natur, Raum und
+Zeit beschreiben und Folgen für den menschlichen Alltag
+daraus ableiten.
+Auswirkungen von Umweltschäden auf den Alltag von
+Menschen und ihre Bewältigung durch Politik und Gesellschaft erläutern.
 
 3. Nachdenken über Geschichte
 Methodische Zugänge der Geschichtswissenschaft
 
-
+•
 
 erkennen, dass parallele historische Entwicklungen mit unterschiedlicher Geschwindigkeit ablaufen können.
 
-78
+79
 
 4. KLASSE
 Lerngebiete / Grobinhalte
-1. Umgang mit Materialien und Arbeitsmethoden
+1. Umgang mit Materialien und
+Arbeitsmethoden
 1.1 Klassifizierung von Materialien
 
 1.2 Bearbeitung von Materialien
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-
+•
 
-Materialien (Quellen, Darstellungen, populäre Darstellungen von
-Geschichte in Belletristik oder Film) einordnen und deren Geschichtsbilder und Ideologien reflektieren.
+Materialien (Quellen, Darstellungen, populäre Darstellungen von Geschichte in Belletristik oder Film) einordnen und
+deren Geschichtsbilder und Ideologien reflektieren.
 
-
+•
 
-selbständig Materialien (Texte, Quellen, Karten, Grafiken, Statistiken, Bilder oder Filme) finden, bearbeiten und historische Bezüge
-herstellen.
+selbständig Materialien (Texte, Quellen, Karten, Grafiken,
+Statistiken, Bilder oder Filme) finden, bearbeiten und historische Bezüge herstellen.
 Material und Verfasser politischen Standpunkten oder einem ideologischen Hintergrund zuordnen.
 
-
+•
 
 1.3 Erarbeitung von Fragestellungen
 
-
-
-
+•
+•
+•
 
-eigene Fragestellungen zu umfangreicheren Quellen und Dokumenten entwickeln.
-eruieren, welche Fragen offen bleiben, und neue Fragen entwickeln.
-historische Sachverhalte und Prozesse eigenständig darstellen
-(z.B. mittels Grafiken, Diagrammen, Modellen …)
+eigene Fragestellungen zu umfangreicheren Quellen und
+Dokumenten entwickeln.
+eruieren, welche Fragen offen bleiben, und neue Fragen
+entwickeln.
+historische Sachverhalte und Prozesse eigenständig darstellen (z.B. mittels Grafiken, Diagrammen, Modellen …)
 
 2. Fakten und Zusammenhänge
 2.1 Totalitarismus
@@ -113044,59 +113357,62 @@ Die Schülerinnen und Schüler können
 
 2.1.1 Entstehung
 
-
-
+•
+•
 
 Ursachen des Totalitarismus darlegen.
-erklären, wie faschistische, nationalsozialistische oder kommunistische Bewegungen die Macht übernahmen und ein totalitäres System durchsetzen konnten.
+erklären, wie faschistische, nationalsozialistische oder kommunistische Bewegungen die Macht übernahmen und ein
+totalitäres System durchsetzen konnten.
 
 2.1.2 Ideologie
 
-
-
+•
+•
 
 die Kernelemente einer Ideologie beschreiben.
-ausgewählte Theorien zur Erklärung von totalitären Bewegungen
-und Ideologien (z.B. Totalitarismustheorien, Faschismustheorien)
-verstehen.
+ausgewählte Theorien zur Erklärung von totalitären Bewegungen und Ideologien (z.B. Totalitarismustheorien, Faschismustheorien) verstehen.
 
 2.1.3 Herrschaft
 
-
+•
 
-Mittel der Herrschaftsausübung in totalitären Systemen analysieren und vergleichen.
+Mittel der Herrschaftsausübung in totalitären Systemen
+analysieren und vergleichen.
 die Frage individueller Handlungsspielräume kritisch diskutieren.
 die Folgen totalitärer Systeme für Europa und die Welt darlegen.
 
-
-
+•
+•
+
 2.2. Weltordnung und Weltunordnung
 2.2.1 Krisen und Konflikte
 
 Die Schülerinnen und Schüler können
-
-
-
+•
+•
+•
 
-Ursachen, Eskalationsfaktoren und Folgen von Konflikten darlegen.
-Folgen der Konkurrenz zweier Weltsysteme im Kalten Krieg aufzeigen.
-die Interessen und die Machtmittel der beiden Lager vergleichen.
+Ursachen, Eskalationsfaktoren und Folgen von Konflikten
+darlegen.
+Folgen der Konkurrenz zweier Weltsysteme im Kalten Krieg
+aufzeigen.
+die Interessen und die Machtmittel der beiden Lager ver-
 
-79
+80
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+gleichen.
 
 2.2.2 Neue Weltordnung?
 
-
-
+•
+•
 
-innen- und weltpolitische Herausforderungen neu aufsteigender
-Mächte analysieren.
-Konzepte für Weltordnungen vergleichen und ihre Chancen und
-Gefahren aufzeigen.
+innen- und weltpolitische Herausforderungen neu aufsteigender Mächte analysieren.
+Konzepte für Weltordnungen vergleichen und ihre Chancen
+und Gefahren aufzeigen.
 
 2.3 Offene Gesellschaften
 
@@ -113105,23 +113421,25 @@ Die Schülerinnen und Schüler können
 Demokratie, Menschenrechte und
 Bedrohungen dieser Grundwerte
 
-
-
+•
 
-Etablierung und Sicherung von Demokratie und Menschenrechten
-in einem Staat darstellen und Gefährdungen beurteilen.
-Herausforderungen und Chancen einer multikulturellen Gesellschaft verstehen.
+•
+
+Etablierung und Sicherung von Demokratie und Menschenrechten in einem Staat darstellen und Gefährdungen beurteilen.
+Herausforderungen und Chancen einer multikulturellen
+Gesellschaft verstehen.
 
 3. Nachdenken über Geschichte
 Methodische Zugänge der Geschichtswissenschaft
 
-
-
+•
+•
 
-Zeit- und Kulturgebundenheit historischer Darstellungen darlegen.
+Zeit- und Kulturgebundenheit historischer Darstellungen
+darlegen.
 eigene Deutungsmuster der Vergangenheit kritisch reflektieren.
 
-80
+81
 
 Ergänzungsfach Geschichte
 STUNDENDOTATION
@@ -113131,80 +113449,71 @@ Klasse
 
 2.
 
-3.
-
 Wochenstunden
+
+3.
 
 4.
 4
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
 Lerngebiete / Grobinhalte
-1. Umgang mit Materialien und Arbeitsmethoden
+1. Umgang mit Materialien und
+Arbeitsmethoden
 1.1 Klassifizierung von Materialien
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-− Materialien (Quellen, Darstellungen, populäre Darstellungen von
-Geschichte in Belletristik oder Film) einordnen und deren Geschichtsbilder und Ideologien reflektieren.
+− Materialien (Quellen, Darstellungen, populäre Darstellungen
+von Geschichte in Belletristik oder Film) einordnen und deren Geschichtsbilder und Ideologien reflektieren.
 
 1.2 Bearbeitung von Materialien
 
-− selbständig grössere Materialbestände von Texten, Quellen, Karten, Grafiken, Statistiken, Bildern und Filmen finden, bearbeiten
-und davon ausgehend historische Bezüge herstellen.
-− Material und Verfasser politischen Standpunkten oder einem ideologischen Hintergrund zuordnen.
+− selbständig grössere Materialbestände von Texten, Quellen,
+Karten, Grafiken, Statistiken, Bildern und Filmen finden, bearbeiten und davon ausgehend historische Bezüge herstellen.
+− Material und Verfasser politischen Standpunkten oder einem
+ideologischen Hintergrund zuordnen.
 
 1.3 Erarbeitung von Fragestellungen
 
-− eigene Fragestellungen zu grösseren Quellenbeständen und Dokumenten erarbeiten.
-− eruieren, welche Fragen offen bleiben, und neue Fragen entwickeln.
-− historische Sachverhalte und Prozesse eigenständig darstellen (z.B.
-mittels Grafiken, Diagrammen, Modellen…)
+− eigene Fragestellungen zu grösseren Quellenbeständen und
+Dokumenten erarbeiten.
+− eruieren, welche Fragen offen bleiben, und neue Fragen
+entwickeln.
+− historische Sachverhalte und Prozesse eigenständig darstellen (z.B. mittels Grafiken, Diagrammen, Modellen…)
 
 2. Macht und Herrschaft
 
 Die Schülerinnen und Schüler können
 
-2.1 Machtkonstellationen, Konflikte
-und Machtverschiebungen
+2.1 Machtkonstellationen, Konflikte und Machtverschiebungen
 (z.B. Aktuelle inner- oder zwischenstaatliche Konflikte)
 
-−
-−
-−
-−
+− Machtgefüge analysieren und ihr Zustandekommen begründen.
+− Abhängigkeitsverhältnisse beschreiben und beurteilen.
+− Gründe für Kooperation beziehungsweise Spannungen aufzeigen.
+− mögliche Reaktionen einzelner Beteiligter auf Verschiebungen im Machtgefüge aufzeigen und Neupositionierungen
+bzw. Beharren begründen.
+− erläutern, wie sich gefundene Kompromisse auf das Machtgefüge sowie das Selbstverständnis und die Interessen der
+Beteiligten auswirken.
+− die Folgen der Ergebnisse für die verschiedenen Beteiligten
+und die direkt oder indirekt Betroffenen beurteilen.
+− politische, wirtschaftliche und soziale Beweggründe für die
+Herausbildung von Interessen und Ansprüchen beschreiben.
 
-−
-
-−
 2.2. Andersdenkende als Herausforderungen für Staat und Gesellschaft
-(z.B. Protestbewegungen)
 
-−
-−
-−
-
-Machtgefüge analysieren und ihr Zustandekommen begründen.
-Abhängigkeitsverhältnisse beschreiben und beurteilen.
-Gründe für Kooperation beziehungsweise Spannungen aufzeigen.
-mögliche Reaktionen einzelner Beteiligter auf Verschiebungen im
-Machtgefüge aufzeigen und Neupositionierungen bzw. Beharren
-begründen.
-erläutern, wie sich gefundene Kompromisse auf das Machtgefüge
-sowie das Selbstverständnis und die Interessen der Beteiligten
-auswirken.
-die Folgen der Ergebnisse für die verschiedenen Beteiligten und die
-direkt oder indirekt Betroffenen beurteilen.
-politische, wirtschaftliche und soziale Beweggründe für die Herausbildung von Interessen und Ansprüchen beschreiben.
-Konfliktfelder beschreiben und die Interessen direkt und indirekt
-Betroffener vergleichen.
-Argumentationsstrukturen und Strategien analysieren.
-
-81
+82
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+
+(z.B. Protestbewegungen)
+
+− Konfliktfelder beschreiben und die Interessen direkt und
+indirekt Betroffener vergleichen.
+− Argumentationsstrukturen und Strategien analysieren.
 − Ausdrucksmittel und Aktionsformen erläutern.
 − Machtmittel und Ressourcen der beteiligten Gruppen einschätzen.
 
@@ -113212,29 +113521,28 @@ fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
 
-3.1. Kulturelle Prägung, Rollenbilder
-und Verständigungsprozesse
+3.1. Kulturelle Prägung, Rollenbilder und Verständigungsprozesse
 (z.B. Minderheiten)
 
-− erläutern, wie einzelne Menschen oder Gruppen Herausforderungen und Bedrohungen wahrnehmen und erklären, wie sie auf diese
-reagieren.
-− beschreiben, welche Ursachen unterschiedliche Wahrnehmungen
-haben.
+− erläutern, wie einzelne Menschen oder Gruppen Herausforderungen und Bedrohungen wahrnehmen und erklären, wie
+sie auf diese reagieren.
+− beschreiben, welche Ursachen unterschiedliche Wahrnehmungen haben.
 − erläutern, warum Verständigung ein langfristiger und störungsanfälliger Prozess ist.
 − die Folgen von gelungener Wahrnehmung, gelungener Verständigung und Störungen des Verständigungsprozess erläutern und beurteilen.
 −
-− Ursachen und Folgen von gesellschaftlichem und kulturellem Wandel begründen.
+− Ursachen und Folgen von gesellschaftlichem und kulturellem
+Wandel begründen.
 − analysieren, wie kulturelle und weltanschauliche Denkmuster Argumentationsstrukturen prägen.
-− darstellen, wie sich verschiedene kulturelle und weltanschauliche
-Denkmuster auf den Prozess einer Lösungsfindung auswirken.
+− darstellen, wie sich verschiedene kulturelle und weltanschauliche Denkmuster auf den Prozess einer Lösungsfindung
+auswirken.
 −
 
 3.2. Weltanschauung und Denkmuster
 (z.B. Subkulturen)
 
-82
+83
 
-Obligatorisches Fach Informatik (bisher)1
+Obligatorisches Fach Informatik (bisher) 1
 A. STUNDENDOTATION
 Klasse
 Wochenlektionen
@@ -113253,95 +113561,89 @@ Wochenlektionen
 
 B. DIDAKTISCHE KONZEPTION
 (1) Beitrag des Faches zur gymnasialen Bildung
-Im Kern beruht die Informatik auf der Erkenntnis, dass jegliche Informationen in Form von digitalen Daten
-repräsentiert und mithilfe programmierbarer Automaten beliebig manipuliert und weiterverarbeitet werden
-können. Aufgrund der Allgemeingültigkeit dieser Grundidee und der Allgegenwärtigkeit digitaler Geräte ist es
-nicht verwunderlich, dass die Informatik zunehmend in allen Bereichen des Lebens sowie in allen wissenschaftlichen Fachrichtungen Einzug hält. Das obligatorische Fach Informatik vermittelt ein grundlegendes
-Verständnis der automatischen Verarbeitung digitaler Informationen und damit die Fähigkeit, Charakteristika
-und Stellenwert der Informatik zu erkennen und einzuordnen sowie Einsatzmöglichkeiten der Informatik zu
-nutzen und zu beurteilen.
-Im obligatorischen Fach Informatik kommt dem Programmieren in einer höheren Programmiersprache ein
-zentraler Stellenwert zu. Indem die Schülerinnen und Schüler den Computer als programmierbaren Automaten kennen lernen, erlangen sie praktische Fähigkeiten im Umgang mit algorithmischer Problemlösung und
-Projektorganisation und erfahren Modellierung und Simulation als dritte wissenschaftliche Methode neben
-Theorie und Experiment. Dadurch fördert der Informatikunterricht universelle Kompetenzen wie systematische Problemlösungsstrategien, strukturiertes Denken und präzises Arbeiten, lässt aber auch Raum für Kreativität und eröffnet neue Gestaltungsmöglichkeiten. Diese praktischen Erfahrungen bilden zudem die Basis für
-vertiefte Einblicke in die technischen Hintergründe der modernen Informationsgesellschaft, beispielsweise die
-Repräsentation und Verwaltung digitaler Daten, den Zusammenhang zwischen Hardware und Software, die
-Kommunikation zwischen digitalen Geräten, die digitale Modellbildung und die Organisation und Absicherung
-vernetzter Systeme.
-Diese Kenntnisse vermitteln einerseits die Kompetenz, existierende Softwarelösungen effektiv, aber auch
-kritisch zu nutzen, und ermöglichen andererseits eine fundierte Beurteilung von Chancen und Gefahren digitaler Technologien. Der Informatikunterricht leistet damit einen wichtigen Beitrag sowohl zur allgemeinen Studierfähigkeit als auch zur Gesellschaftsreife.
+Im Kern beruht die Informatik auf der Erkenntnis, dass jegliche Informationen in Form von digitalen
+Daten repräsentiert und mithilfe programmierbarer Automaten beliebig manipuliert und weiterverarbeitet werden können. Aufgrund der Allgemeingültigkeit dieser Grundidee und der Allgegenwärtigkeit digitaler Geräte ist es nicht verwunderlich, dass die Informatik zunehmend in allen
+Bereichen des Lebens sowie in allen wissenschaftlichen Fachrichtungen Einzug hält. Das obligatorische Fach Informatik vermittelt ein grundlegendes Verständnis der automatischen Verarbeitung
+digitaler Informationen und damit die Fähigkeit, Charakteristika und Stellenwert der Informatik zu
+erkennen und einzuordnen sowie Einsatzmöglichkeiten der Informatik zu nutzen und zu beurteilen.
+Im obligatorischen Fach Informatik kommt dem Programmieren in einer höheren Programmiersprache ein zentraler Stellenwert zu. Indem die Schülerinnen und Schüler den Computer als programmierbaren Automaten kennen lernen, erlangen sie praktische Fähigkeiten im Umgang mit
+algorithmischer Problemlösung und Projektorganisation und erfahren Modellierung und Simulation als dritte wissenschaftliche Methode neben Theorie und Experiment. Dadurch fördert der Informatikunterricht universelle Kompetenzen wie systematische Problemlösungsstrategien, strukturiertes Denken und präzises Arbeiten, lässt aber auch Raum für Kreativität und eröffnet neue Gestaltungsmöglichkeiten. Diese praktischen Erfahrungen bilden zudem die Basis für vertiefte Einblicke in die technischen Hintergründe der modernen Informationsgesellschaft, beispielsweise die
+Repräsentation und Verwaltung digitaler Daten, den Zusammenhang zwischen Hardware und
+Software, die Kommunikation zwischen digitalen Geräten, die digitale Modellbildung und die Organisation und Absicherung vernetzter Systeme.
+Diese Kenntnisse vermitteln einerseits die Kompetenz, existierende Softwarelösungen effektiv, aber
+auch kritisch zu nutzen, und ermöglichen andererseits eine fundierte Beurteilung von Chancen und
+Gefahren digitaler Technologien. Der Informatikunterricht leistet damit einen wichtigen Beitrag
+sowohl zur allgemeinen Studierfähigkeit als auch zur Gesellschaftsreife.
+
+Dieser Lehrplanteil für das Fach Informatik (obligatorisches Fach) gilt für Schülerinnen und
+Schüler, die den Maturitätslehrgang in den Schuljahren 2016/17, 2017/18 beziehungsweise
+2018/19 begonnen haben.
 
 1
 
-Dieser Lehrplanteil für das Fach Informatik (obligatorisches Fach) gilt für Schülerinnen und Schüler, die den
-Maturitätslehrgang in den Schuljahren 2016/17, 2017/18 beziehungsweise 2018/19 begonnen haben.
-
-83
+84
 
 (2) Überfachliche Kompetenzen
 Das obligatorische Fach Informatik fördert besonders:
 Reflexive Fähigkeiten
- Strukturiert denken
- Mit unterschiedlichen Abstraktionsebenen umgehen
- Eigene Lösungswege formal beschreiben und kritisch analysieren
- Erkennen, welche Vorteile und Schwierigkeiten exaktes Arbeiten mit sich bringt
+• Strukturiert denken
+• Mit unterschiedlichen Abstraktionsebenen umgehen
+• Eigene Lösungswege formal beschreiben und kritisch analysieren
+• Erkennen, welche Vorteile und Schwierigkeiten exaktes Arbeiten mit sich bringt
 Sozialkompetenz
- Lösungen in Gruppen erarbeiten
- Bereit sein, Problemstellungen von verschiedenen Seiten zu betrachten und kritisch zu beurteilen
+• Lösungen in Gruppen erarbeiten
+• Bereit sein, Problemstellungen von verschiedenen Seiten zu betrachten und kritisch zu beurteilen
 Sprachkompetenz
- Umgangssprache in eine formale Sprache übersetzen
- Sachverhalte und Abläufe präzise beschreiben
+• Umgangssprache in eine formale Sprache übersetzen
+• Sachverhalte und Abläufe präzise beschreiben
 Interessen
- Informatikmittel nicht nur anwenden sondern auch verstehen wollen
- Ausdauer und Kreativität bei der Erarbeitung von Lösungen zeigen
- Teile der Wirklichkeit in einem digitalen Modell abbilden
- Sich mit Automatisierungsprojekten auseinandersetzen
+• Informatikmittel nicht nur anwenden sondern auch verstehen wollen
+• Ausdauer und Kreativität bei der Erarbeitung von Lösungen zeigen
+• Teile der Wirklichkeit in einem digitalen Modell abbilden
+• Sich mit Automatisierungsprojekten auseinandersetzen
 IKT-Kompetenzen:
- Sich in Informatikanwendungen selbständig und rasch zurechtfinden
- Ursachen von Problemen und Fehlern systematisch und zielgerichtet eruieren
- Mit Informatikmitteln verantwortungsbewusst umgehen
+• Sich in Informatikanwendungen selbständig und rasch zurechtfinden
+• Ursachen von Problemen und Fehlern systematisch und zielgerichtet eruieren
+• Mit Informatikmitteln verantwortungsbewusst umgehen
 (3) Fachdidaktische Hinweise
- Informatikunterricht beinhaltet Arbeit am Computer. Entsprechend hoch sind die Anforderungen an
-die Verfügbarkeit der Infrastruktur.
- Prinzipiell eignen sich alle gängigen Unterrichtsmethoden für den Informatikunterricht (z.B. Theorieund Praxis-Aufteilung). Die folgenden Methoden werden den spezifischen Anforderungen besonders
-gut gerecht (z.B. der Individualisierung): Lernaufgabe, Leitprogramm, Gruppenarbeit, Entdeckendes
-Lernen, Projektunterricht.
- Das Ziel des Informatikunterrichts am Gymnasium ist es nicht, auf die Praxis vorzubereiten (im Gegensatz zu einer Informatiklehre), sondern an die Hochschulreife heranzuführen. Trotzdem eignet
-sich der Informatikunterricht sehr gut zur Vermittlung von Inhalten anhand aktueller Beispiele aus der
-Praxis.
+• Informatikunterricht beinhaltet Arbeit am Computer. Entsprechend hoch sind die Anforderungen an die Verfügbarkeit der Infrastruktur.
+• Prinzipiell eignen sich alle gängigen Unterrichtsmethoden für den Informatikunterricht
+(z.B. Theorie- und Praxis-Aufteilung). Die folgenden Methoden werden den spezifischen
+Anforderungen besonders gut gerecht (z.B. der Individualisierung): Lernaufgabe, Leitprogramm, Gruppenarbeit, Entdeckendes Lernen, Projektunterricht.
+• Das Ziel des Informatikunterrichts am Gymnasium ist es nicht, auf die Praxis vorzubereiten
+(im Gegensatz zu einer Informatiklehre), sondern an die Hochschulreife heranzuführen.
+Trotzdem eignet sich der Informatikunterricht sehr gut zur Vermittlung von Inhalten anhand aktueller Beispiele aus der Praxis.
 (4) Leistungsbewertung
-Die Leistungsbewertung soll transparent und nachvollziehbar sein. Die Anzahl Bewertungsanlässe pro Jahr
-und die Durchführungsmodalitäten richten sich nach den Weisungen der Schule. Der Prozess und/oder die
-Ergebnisse von Kleinprojekten können ebenfalls bewertet werden – unter Berücksichtigung vorgängig bekannt gegebener Kriterien.
+Die Leistungsbewertung soll transparent und nachvollziehbar sein. Die Anzahl Bewertungsanlässe
+pro Jahr und die Durchführungsmodalitäten richten sich nach den Weisungen der Schule. Der Prozess und/oder die Ergebnisse von Kleinprojekten können ebenfalls bewertet werden – unter Berücksichtigung vorgängig bekannt gegebener Kriterien.
 
-84
+85
 
 (5) Querverbindung zu anderen Fächern
- Alle Fächer
+• Alle Fächer
 o Strukturiertes Herangehen an die Lösung von Problemen
 o Präzision in der Planung, Darstellung und Umsetzung von Lösungsansätzen
 o Verständnis informatischer Grundprinzipien (IKT Werkzeuge)
- Sprachfächer
+• Sprachfächer
 o Unterscheidung von Syntax und Semantik
- Wissenschaftliche Fächer
+• Wissenschaftliche Fächer
 o Simulation als Mittel zum Erkenntnisgewinn
- Mathematik
+• Mathematik
 o Rechnen mit verschiedenen Zahlensystemen, Algorithmen, Funktionen, etc.
- Physik
+• Physik
 o Elektronik, Signalverarbeitung
- Wirtschaft und Recht
+• Wirtschaft und Recht
 o Datenschutz, Datennutzungsrechte
 (6) Vorbereitung der Lernenden auf die Maturitätsarbeit
- Selbständigkeit, Teamfähigkeit, Projektplanung
- Exakte Umsetzung von Vorgaben und Abläufen
- Arbeit mit einfachen wissenschaftlichen Modellen
- Recherche in Datenbanken; Datennutzung, Datenschutz
+• Selbständigkeit, Teamfähigkeit, Projektplanung
+• Exakte Umsetzung von Vorgaben und Abläufen
+• Arbeit mit einfachen wissenschaftlichen Modellen
+• Recherche in Datenbanken; Datennutzung, Datenschutz
 (7) Präzisierung zu den Lerngebieten
- Zu Beginn des Informatikunterrichts erfolgt eine Einführung in die informatische Infrastruktur der
-Kantonsschule und deren Nutzung.
- Das Programmieren hat eine starke Gewichtung und macht rund einen Drittel der Unterrichtslektionen aus.
+• Zu Beginn des Informatikunterrichts erfolgt eine Einführung in die informatische Infrastruktur der Kantonsschule und deren Nutzung.
+• Das Programmieren hat eine starke Gewichtung und macht rund einen Drittel der Unterrichtslektionen aus.
 
-85
+86
 
 C. KLASSEN-LEHRPLÄNE
 1. KLASSE
@@ -113350,35 +113652,36 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Algorithmen
+• Algorithmen
 
 Die Schülerinnen und Schüler können
- definieren, was ein Algorithmus ist.
- einen Algorithmus auf verschiedene Arten
-beschreiben.
- einfache Algorithmen interpretieren.
- einfache Probleme mit eigenen Algorithmen
-lösen.
+• definieren, was ein Algorithmus ist.
+• einen Algorithmus auf verschiedene Arten beschreiben.
+• einfache Algorithmen interpretieren.
+• einfache Probleme mit eigenen Algorithmen lösen.
 
- Datenstrukturen
+• Datenstrukturen
 
-
-
+•
 
- Programmieren
+•
 
-
-
-
-
+• Programmieren
 
-elementare und strukturierte Datentypen
-verstehen (z.B. Felder, Listen, Bäume).
+•
+•
+
+•
+
+•
+
+elementare und strukturierte Datentypen verstehen (z.B. Felder, Listen, Bäume).
 für einfache Probleme geeignete Datenstrukturen verwenden.
 die wesentlichen Strukturelemente einer
 Programmiersprache einsetzen.
 Algorithmen in einer höheren Programmiersprache implementieren (z.B. Python).
-syntaktische und semantische Fehler in einem Programm erkennen und korrigieren.
+syntaktische und semantische Fehler in
+einem Programm erkennen und korrigieren.
 Daten persistent speichern.
 
 2. Lerngebiet: Daten, Information, Wissen
@@ -113386,53 +113689,53 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Repräsentation von Information
+• Repräsentation von Information
 
 Die Schülerinnen und Schüler können
- digitale und analoge Datenverarbeitung unterscheiden.
- Information und Daten voneinander abgrenzen.
- Code, Syntax, Semantik voneinander abgrenzen.
- verschiedene Dateiformate anhand einfacher
-Beispiele erklären (z.B. Textformate, XML,
-Bildformate, ausführbare Dateien).
+• digitale und analoge Datenverarbeitung
+unterscheiden.
+• Information und Daten voneinander abgrenzen.
+• Code, Syntax, Semantik voneinander abgrenzen.
+• verschiedene Dateiformate anhand einfacher Beispiele erklären (z.B. Textformate, XML, Bildformate, ausführbare Dateien).
 
- Codierung
+87
 
-
+• Codierung
 
-
+•
 
-binäre Zahlen und andere Zeichendarstellungen verstehen und einfache Operationen
-durchführen.
-verschiedene Codierungen verstehen und
+•
 
-86
-
-anwenden (z.B. verlustfreie und verlustbehaftete Codierung).
+binäre Zahlen und andere Zeichendarstellungen verstehen und einfache Operationen durchführen.
+verschiedene Codierungen verstehen
+und anwenden (z.B. verlustfreie und verlustbehaftete Codierung).
 
 3. Lerngebiet: Systeme, Vernetzung und Sicherheit
 Grobinhalte
 
 fachliche Kompetenzen
 
- Computersystem
+• Computersystem
 
 Die Schülerinnen und Schüler können
- die Architektur eines Computers und die
+• die Architektur eines Computers und die
 Funktionsweise der wichtigsten Komponenten beschreiben.
- das Zusammenspiel zwischen Hardware, Betriebssystem und Anwendungsprogrammen
-erklären.
+• das Zusammenspiel zwischen Hardware,
+Betriebssystem und Anwendungsprogrammen erklären.
 
- Computernetzwerke
+• Computernetzwerke
 
-
-
-
-
+•
+•
+•
 
-den Unterschied zwischen lokalen und globalen Netzwerken erklären.
+•
+
+den Unterschied zwischen lokalen und
+globalen Netzwerken erklären.
 verschiedene Ebenen der Kommunikation unterscheiden.
-die Übermittlung und Adressierung von Daten in Computernetzwerken beschreiben.
+die Übermittlung und Adressierung von
+Daten in Computernetzwerken beschreiben.
 eine Netzwerkumgebung analysieren.
 
 4. Lerngebiet: Aspekte der Informationsgesellschaft
@@ -113440,19 +113743,20 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Projektentwicklung
+• Projektentwicklung
 
 Die Schülerinnen und Schüler können
- kleine Informatiklösungen planen und umsetzen.
- Grenzen, Chancen und Risiken der Automatisierung einschätzen.
+• kleine Informatiklösungen planen und
+umsetzen.
+• Grenzen, Chancen und Risiken der Automatisierung einschätzen.
 
- Kollaboration
+• Kollaboration
 
-
+•
 
 verschiedene Möglichkeiten der elektronischen Kommunikation und Kollaboration gezielt einsetzen.
 
-87
+88
 
 2. KLASSE
 1. Lerngebiet: Algorithmen und Programmieren
@@ -113460,92 +113764,91 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Programmieren
+• Programmieren
 
 Die Schülerinnen und Schüler können
- modular programmieren (auf verschiedenen
-Ebenen, z.B. Methoden, Klassen (OO), Bibliotheken)
+• modular programmieren (auf verschiedenen Ebenen, z.B. Methoden, Klassen
+(OO), Bibliotheken)
 
 2. Lerngebiet: Daten, Information, Wissen
 Grobinhalte
 
 fachliche Kompetenzen
 
- Datenbanken
+• Datenbanken
 
 Die Schülerinnen und Schüler können
- eine Datenbankabfragesprache einsetzen
-(SQL).
- Datenbanken als Organisationsform grosser
-Datenmengen verstehen.
+• eine Datenbankabfragesprache einsetzen (SQL).
+• Datenbanken als Organisationsform
+grosser Datenmengen verstehen.
 
 3. Lerngebiet: Systeme, Vernetzung und Sicherheit
 Grobinhalte
 
 fachliche Kompetenzen
 
- Verschlüsselung
+• Verschlüsselung
 
 Die Schülerinnen und Schüler können
- Verschlüsselungsprinzipien und Zertifikate
-erklären (symmetrische und asymmetrische
-Verfahren, ohne mathematische Hintergründe).
- die Sicherheit von Verschlüsselungsverfahren
-und Passwörtern einschätzen.
- geeignete Verschlüsselungsmethoden verwenden (in der Praxis, z.B. Email- und Dateien-Verschlüsselung).
+• Verschlüsselungsprinzipien und Zertifikate erklären (symmetrische und asymmetrische Verfahren, ohne mathematische
+Hintergründe).
+• die Sicherheit von Verschlüsselungsverfahren und Passwörtern einschätzen.
+• geeignete Verschlüsselungsmethoden
+verwenden (in der Praxis, z.B. Email- und
+Dateien-Verschlüsselung).
 
- Sicherheit
+• Sicherheit
 
-
-
+•
+•
 
 Sicherheitsrisiken erkennen und erklären.
 geeignete Schutzmassnahmen treffen.
 
-88
+89
 
 4. Lerngebiet: Modellierung und Simulation
 Grobinhalte
 
 fachliche Kompetenzen
 
- Modellierung
+• Modellierung
 
 Die Schülerinnen und Schüler können
- einfache nicht-deterministische Systeme und
-Prozesse als Modell beschreiben und für eine
-entsprechende Simulation geeignete Methoden ermitteln.
+• einfache nicht-deterministische Systeme
+und Prozesse als Modell beschreiben und
+für eine entsprechende Simulation geeignete Methoden ermitteln.
 
- Simulation und Visualisierung
+• Simulation und Visualisierung
 
-
+•
 
-Simulationen planen, durchführen und die
-Ergebnisse angemessen visualisieren.
+Simulationen planen, durchführen und
+die Ergebnisse angemessen visualisieren.
 
 5. Lerngebiet: Aspekte der Informationsgesellschaft
 Grobinhalte
 
 fachliche Kompetenzen
 
- Kollaboration
+• Kollaboration
 
 Die Schülerinnen und Schüler können
- die Bedeutung von Metadaten in Kommunikationssystemen erklären (z.B. Telefonverbindungsdaten).
+• die Bedeutung von Metadaten in Kommunikationssystemen erklären (z.B. Telefonverbindungsdaten).
 
- Recht und Wirtschaft
+• Recht und Wirtschaft
 
-
+•
 
-
+•
 
-wichtige Datennutzungs-Rechte und deren
-Grenzen verstehen, Datenschutz-Rechte einfordern.
-Interessen der Gesellschaft, aber auch von
-kommerziellen Akteuren und von Kriminellen
-im Internet bewerten und darauf reagieren.
+wichtige Datennutzungs-Rechte und deren Grenzen verstehen, DatenschutzRechte einfordern.
+Interessen der Gesellschaft, aber auch
+von kommerziellen Akteuren und von
+Kriminellen im Internet bewerten und
+darauf reagieren.
 
-89
+90
 
 Obligatorisches Fach Informatik (neu)
 A. STUNDENDOTATION
@@ -113566,87 +113869,119 @@ Wochenlektionen
 
 B. DIDAKTISCHE KONZEPTION
 (1) Beitrag des Faches zur gymnasialen Bildung
-Im Kern beruht die Informatik auf der Erkenntnis, dass jegliche Information in Form von digitalen Daten repräsentiert und mithilfe programmierbarer Automaten beliebig manipuliert und weiterverarbeitet werden kann.
-Aufgrund der Allgemeingültigkeit dieser Grundidee und der Allgegenwärtigkeit digitaler Geräte ist es nicht
-verwunderlich, dass die Informatik zunehmend in allen Bereichen des Lebens sowie in allen wissenschaftlichen
-Fachrichtungen Einzug hält. Im obligatorischen Fach Informatik wird ein grundlegendes Verständnis der automatischen Verarbeitung digitaler Information vermittelt. Dies erlaubt es, Charakteristika und Stellenwert
-der Informatik zu erkennen und einzuordnen sowie Einsatzmöglichkeiten der Informatik zu nutzen als auch
+Im Kern beruht die Informatik auf der Erkenntnis, dass jegliche Information in Form von digitalen
+Daten repräsentiert und mithilfe programmierbarer Automaten beliebig manipuliert und weiterverarbeitet werden kann. Aufgrund der Allgemeingültigkeit dieser Grundidee und der Allgegenwärtigkeit digitaler Geräte ist es nicht verwunderlich, dass die Informatik zunehmend in allen
+Bereichen des Lebens sowie in allen wissenschaftlichen Fachrichtungen Einzug hält. Im obligatorischen Fach Informatik wird ein grundlegendes Verständnis der automatischen Verarbeitung
+digitaler Information vermittelt. Dies erlaubt es, Charakteristika und Stellenwert der Informatik
+zu erkennen und einzuordnen sowie Einsatzmöglichkeiten der Informatik zu nutzen als auch
 technisch und ethisch zu beurteilen.
-Im obligatorischen Fach Informatik kommt dem Programmieren ein zentraler Stellenwert zu. Indem die Schülerinnen und Schüler den Computer als programmierbaren Automaten kennen lernen, erlangen sie praktische
-Fähigkeiten in Planung und algorithmischer Problemlösung. Sie erfahren Modellierung und Simulation als
-wissenschaftliche Methode neben Theorie und Experiment. Dadurch fördert der Informatikunterricht universelle Kompetenzen wie systematische Problemlösungsstrategien, strukturiertes Denken und präzises Arbeiten, lässt aber auch Raum für Kreativität und eröffnet neue Gestaltungsmöglichkeiten. Diese praktischen Erfahrungen bilden zudem die Basis für vertiefte Einblicke in die technischen Hintergründe der modernen Informationsgesellschaft, beispielsweise die Repräsentation und Verwaltung digitaler Daten, den Zusammenhang
-zwischen Hardware und Software, die Kommunikation zwischen digitalen Geräten, die digitale Modellbildung
-und die Organisation und Absicherung vernetzter Systeme. Einsicht in deren Zusammenspiel bildet die Voraussetzung für deren verantwortungsvollen Einsatz.
-Diese Kenntnisse vermitteln einerseits die Kompetenz, existierende Softwarelösungen effektiv, aber auch
-kritisch zu nutzen, und ermöglichen andererseits eine fundierte Beurteilung von Chancen und Gefahren digitaler Technologien. Der Informatikunterricht leistet damit einen wichtigen Beitrag sowohl zur allgemeinen Studierfähigkeit als auch zur Gesellschaftsreife.
-
-90
-
-(2) Überfachliche Kompetenzen
-Das obligatorische Fach Informatik fördert besonders:
-Reflexive Fähigkeiten
- Strukturiert denken
- Mit unterschiedlichen Abstraktionsebenen umgehen
- Eigene Lösungswege formal beschreiben und kritisch analysieren
- Erkennen, welche Vorteile und Schwierigkeiten exaktes Arbeiten mit sich bringt
-Sozialkompetenz
- Lösungen in Gruppen erarbeiten
- Bereit sein, Problemstellungen von verschiedenen Seiten zu betrachten und kritisch zu beurteilen
-Sprachkompetenz
- Natürliche Sprache in eine formale Sprache übersetzen und umgekehrt
- Sachverhalte und Abläufe präzise beschreiben
-Interessen
- Informatikmittel nicht nur anwenden sondern auch verstehen wollen
- Informatiklösungen kritisch beurteilen und hinterfragen
- Ausdauer, Sorgfalt und Kreativität bei der Erarbeitung von Lösungen zeigen
- Teile der Wirklichkeit in einem digitalen Modell abbilden
- Sich mit Automatisierungsprojekten auseinandersetzen
-IKT-Kompetenzen:
- Sich in Informatikanwendungen selbständig und rasch zurechtfinden
- Ursachen von Problemen und Fehlern systematisch und zielgerichtet eruieren
- Mit Informatikmitteln verantwortungsbewusst umgehen
-(3) Fachdidaktische Hinweise
- Informatikunterricht beinhaltet Arbeit am Computer. Entsprechend hoch sind die Anforderungen an die Verfügbarkeit der Infrastruktur.
- Prinzipiell eignen sich alle gängigen Unterrichtsmethoden für den Informatikunterricht (z.B.
-Theorie- und Praxis-Aufteilung). Die folgenden Methoden werden den spezifischen Anforderungen besonders gut gerecht (z.B. der Individualisierung): Lernaufgabe, Leitprogramm,
-Gruppenarbeit, Entdeckendes Lernen, Projektunterricht.
- Das Ziel des Informatikunterrichts am Gymnasium ist es nicht, auf die Praxis vorzubereiten
-(im Gegensatz zu einer Informatiklehre), sondern an die Hochschulreife heranzuführen. Trotzdem eignet sich der Informatikunterricht sehr gut zur Vermittlung von Inhalten anhand aktueller Beispiele aus der Praxis.
-(4) Leistungsbewertung
-Die Leistungsbewertung soll transparent und nachvollziehbar sein. Die Anzahl Bewertungsanlässe pro Jahr
-und die Durchführungsmodalitäten richten sich nach den Weisungen der Schule. Der Prozess und/oder die
-Ergebnisse von Kleinprojekten können ebenfalls bewertet werden – unter Berücksichtigung vorgängig bekannt gegebener Kriterien.
+Im obligatorischen Fach Informatik kommt dem Programmieren ein zentraler Stellenwert zu.
+Indem die Schülerinnen und Schüler den Computer als programmierbaren Automaten kennen
+lernen, erlangen sie praktische Fähigkeiten in Planung und algorithmischer Problemlösung. Sie
+erfahren Modellierung und Simulation als wissenschaftliche Methode neben Theorie und Experiment. Dadurch fördert der Informatikunterricht universelle Kompetenzen wie systematische
+Problemlösungsstrategien, strukturiertes Denken und präzises Arbeiten, lässt aber auch Raum für
+Kreativität und eröffnet neue Gestaltungsmöglichkeiten. Diese praktischen Erfahrungen bilden
+zudem die Basis für vertiefte Einblicke in die technischen Hintergründe der modernen Informationsgesellschaft, beispielsweise die Repräsentation und Verwaltung digitaler Daten, den Zusammenhang zwischen Hardware und Software, die Kommunikation zwischen digitalen Geräten, die
+digitale Modellbildung und die Organisation und Absicherung vernetzter Systeme. Einsicht in
+deren Zusammenspiel bildet die Voraussetzung für deren verantwortungsvollen Einsatz.
+Diese Kenntnisse vermitteln einerseits die Kompetenz, existierende Softwarelösungen effektiv,
+aber auch kritisch zu nutzen, und ermöglichen andererseits eine fundierte Beurteilung von Chancen und Gefahren digitaler Technologien. Der Informatikunterricht leistet damit einen wichtigen
+Beitrag sowohl zur allgemeinen Studierfähigkeit als auch zur Gesellschaftsreife.
 
 91
 
+(2) Überfachliche Kompetenzen
+Das obligatorische Fach Informatik fördert besonders:
+
+Reflexive Fähigkeiten
+•
+•
+•
+•
+
+Strukturiert denken
+Mit unterschiedlichen Abstraktionsebenen umgehen
+Eigene Lösungswege formal beschreiben und kritisch analysieren
+Erkennen, welche Vorteile und Schwierigkeiten exaktes Arbeiten mit sich bringt
+
+Sozialkompetenz
+•
+•
+
+Lösungen in Gruppen erarbeiten
+Bereit sein, Problemstellungen von verschiedenen Seiten zu betrachten und kritisch zu beurteilen
+
+Sprachkompetenz
+•
+•
+
+Natürliche Sprache in eine formale Sprache übersetzen und umgekehrt
+Sachverhalte und Abläufe präzise beschreiben
+
+Interessen
+•
+•
+•
+•
+•
+
+Informatikmittel nicht nur anwenden sondern auch verstehen wollen
+Informatiklösungen kritisch beurteilen und hinterfragen
+Ausdauer, Sorgfalt und Kreativität bei der Erarbeitung von Lösungen zeigen
+Teile der Wirklichkeit in einem digitalen Modell abbilden
+Sich mit Automatisierungsprojekten auseinandersetzen
+
+IKT-Kompetenzen:
+•
+•
+•
+
+Sich in Informatikanwendungen selbständig und rasch zurechtfinden
+Ursachen von Problemen und Fehlern systematisch und zielgerichtet eruieren
+Mit Informatikmitteln verantwortungsbewusst umgehen
+
+(3) Fachdidaktische Hinweise
+• Informatikunterricht beinhaltet Arbeit am Computer. Entsprechend hoch sind die Anforderungen an die Verfügbarkeit der Infrastruktur.
+• Prinzipiell eignen sich alle gängigen Unterrichtsmethoden für den Informatikunterricht (z.B.
+Theorie- und Praxis-Aufteilung). Die folgenden Methoden werden den spezifischen Anforderungen besonders gut gerecht (z.B. der Individualisierung): Lernaufgabe, Leitprogramm,
+Gruppenarbeit, Entdeckendes Lernen, Projektunterricht.
+• Das Ziel des Informatikunterrichts am Gymnasium ist es nicht, auf die Praxis vorzubereiten
+(im Gegensatz zu einer Informatiklehre), sondern an die Hochschulreife heranzuführen. Trotzdem eignet sich der Informatikunterricht sehr gut zur Vermittlung von Inhalten anhand aktueller Beispiele aus der Praxis.
+(4) Leistungsbewertung
+Die Leistungsbewertung soll transparent und nachvollziehbar sein. Die Anzahl Bewertungsanlässe pro Jahr und die Durchführungsmodalitäten richten sich nach den Weisungen der Schule. Der
+Prozess und/oder die Ergebnisse von Kleinprojekten können ebenfalls bewertet werden – unter
+Berücksichtigung vorgängig bekannt gegebener Kriterien.
+
+92
+
 (5) Querverbindung zu anderen Fächern
- Alle Fächer
+• Alle Fächer
 o Strukturiertes Herangehen an die Lösung von Problemen
 o Präzision in der Planung, Darstellung und Umsetzung von Lösungsansätzen
 o Verständnis informatischer Grundprinzipien (IKT Werkzeuge)
- Sprachfächer
+• Sprachfächer
 o Unterscheidung von Syntax und Semantik
- Wissenschaftliche Fächer
+• Wissenschaftliche Fächer
 o Simulation als Mittel zum Erkenntnisgewinn
- Mathematik
+• Mathematik
 o Rechnen mit verschiedenen Zahlensystemen, Algorithmen, Funktionen, etc.
- Physik
+• Physik
 o Elektronik, Signalverarbeitung
- Wirtschaft und Recht
+• Wirtschaft und Recht
 o Datenschutz, Datennutzungsrechte
 (6) Vorbereitung der Lernenden auf die Maturitätsarbeit
- Selbständigkeit, Teamfähigkeit, Projektplanung
- Exakte Umsetzung von Vorgaben und Abläufen
- Arbeit mit einfachen wissenschaftlichen Modellen
- Recherche in Datenbanken; Datennutzung, Datenschutz
+• Selbständigkeit, Teamfähigkeit, Projektplanung
+• Exakte Umsetzung von Vorgaben und Abläufen
+• Arbeit mit einfachen wissenschaftlichen Modellen
+• Recherche in Datenbanken; Datennutzung, Datenschutz
 (7) Präzisierung zu den Lerngebieten
- Zu Beginn des Informatikunterrichts erfolgt eine Einführung in die informatische Infrastruktur
+• Zu Beginn des Informatikunterrichts erfolgt eine Einführung in die informatische Infrastruktur
 der Kantonsschule und deren Nutzung.
- Das Programmieren hat eine starke Gewichtung und macht rund einen Drittel der Unterrichtslektionen aus.
- Die angegebenen Lerngebiete müssen nicht zwingend getrennt voneinander behandelt werden. Manche Gebiete überschneiden sich inhaltlich und können dementsprechend kombiniert
+• Das Programmieren hat eine starke Gewichtung und macht rund einen Drittel der Unterrichtslektionen aus.
+• Die angegebenen Lerngebiete müssen nicht zwingend getrennt voneinander behandelt werden. Manche Gebiete überschneiden sich inhaltlich und können dementsprechend kombiniert
 werden.
 
-92
+93
 
 C. KLASSEN-LEHRPLÄNE
 1. KLASSE
@@ -113655,44 +113990,45 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Algorithmen
+• Algorithmen
 
 Die Schülerinnen und Schüler können
-
+•
 
 definieren, was ein Algorithmus ist.
 
-
+•
 
-einfache Algorithmen interpretieren respektive auf dem
-Papier durchspielen.
+einfache Algorithmen interpretieren respektive
+auf dem Papier durchspielen.
 
- Datenstrukturen
+• Datenstrukturen
 
-
+•
 
 elementare Datentypen unterscheiden und einsetzen.
 
-
+•
 
-für einfache Probleme geeignete Datenstrukturen verwenden.
+für einfache Probleme geeignete Datenstrukturen
+verwenden.
 
- Programmieren
+• Programmieren
 
-
+•
 
 die wesentlichen Strukturelemente einer Programmiersprache einsetzen (Schleifen, Verzweigungen, Variablen)
 
-
+•
 
 einfache Algorithmen in einer Programmiersprache implementieren (z.B. Python).
 
-
+•
 
-syntaktische und semantische Fehler in einem Programm
-erkennen und korrigieren.
+syntaktische und semantische Fehler in einem
+Programm erkennen und korrigieren.
 
-
+•
 
 Daten persistent speichern.
 
@@ -113701,107 +114037,106 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Repräsentation von Information
+• Repräsentation von Information
 
 Die Schülerinnen und Schüler können
-
+•
 
 digitale und analoge Datenverarbeitung unterscheiden.
 
-
+•
 
 Information und Daten voneinander abgrenzen.
 
-
+•
 
 Code, Syntax, Semantik voneinander abgrenzen.
 
-
+•
 
-verschiedene Dateiformate anhand einfacher Beispiele
-erklären (z.B. Textformate, XML, Bildformate, ausführbare Dateien).
+verschiedene Dateiformate anhand einfacher Beispiele erklären (z.B. Textformate, XML, Bildformate, ausführbare Dateien).
 
- Codierung
+• Codierung
 
-
+•
 
-binäre Zahlen und andere Zeichendarstellungen verwenden und einfache Operationen durchführen (z.B. Addition)
+binäre Zahlen und andere Zeichendarstellungen
+verwenden und einfache Operationen durchführen (z.B. Addition)
 
-
+•
 
-verschiedene Aspekte von Codierungen unterscheiden
-und erklären (z.B. verlustfreie und verlustbehaftete Codierung in Bildern).
+verschiedene Aspekte von Codierungen unterscheiden und erklären (z.B. verlustfreie und verlustbehaftete Codierung in Bildern).
 
-93
+94
 
 3. Lerngebiet: Systeme, Vernetzung und Sicherheit
 Grobinhalte
 
 fachliche Kompetenzen
 
- Computersystem
+• Computersystem
 
 Die Schülerinnen und Schüler können
-
+•
 
-die Architektur eines Computers und die wichtigsten
-Komponenten und Schnittstellen beschreiben.
+die Architektur eines Computers und die wichtigsten Komponenten und Schnittstellen beschreiben.
 
-
+•
 
-das Zusammenspiel zwischen Hardware, Betriebssystem
-und Anwendungsprogrammen erklären.
+das Zusammenspiel zwischen Hardware, Betriebssystem und Anwendungsprogrammen erklären.
 
- Computernetzwerke
+• Computernetzwerke
 
-
+•
 
 eine einfache Netzwerkumgebung skizzieren.
 
-
+•
 
-den Unterschied zwischen lokalen und globalen Netzwerken erklären.
+den Unterschied zwischen lokalen und globalen
+Netzwerken erklären.
 
-
+•
 
-verschiedene Netzwerkschichten unterscheiden (Vierschichten-Modell)
+verschiedene Netzwerkschichten unterscheiden
+(Vierschichten-Modell)
 
-
+•
 
-die Übermittlung und Adressierung von Daten in Computernetzwerken beschreiben.
+die Übermittlung und Adressierung von Daten in
+Computernetzwerken beschreiben.
 
- Sicherheit
+• Sicherheit
 
-
+•
 
-erklären, warum das Email-Konto ein besonders gutes
-Passwort zum Schutz benötigt.
+erklären, warum das Email-Konto ein besonders
+gutes Passwort zum Schutz benötigt.
 
 4. Lerngebiet: Aspekte der Informationsgesellschaft
 Grobinhalte
 
 fachliche Kompetenzen
 
- Automatisierung
+• Automatisierung
 
 Die Schülerinnen und Schüler können
-
+•
 
 Grenzen, Chancen und Risiken der Automatisierung einschätzen.
 
-
+•
 
-Kleine Informatiklösungen planen und umsetzen (z.B. ein
-einfaches Spiel)
+Kleine Informatiklösungen planen und umsetzen
+(z.B. ein einfaches Spiel)
 
- Kollaboration
+• Kollaboration
 
-
+•
 
-Ausgewählte informatikgestützte Kollaborationsformen
-einsetzen.
+Ausgewählte informatikgestützte Kollaborationsformen einsetzen.
 
-94
+95
 
 2. KLASSE
 1. Lerngebiet: Algorithmen und Programmieren
@@ -113809,28 +114144,28 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Programmieren
+• Programmieren
 
 Die Schülerinnen und Schüler können
-
+•
 
-modular programmieren (mit Hilfe von Methoden, Gebrauch von Bibliotheken)
+modular programmieren (mit Hilfe von Methoden,
+Gebrauch von Bibliotheken)
 
- Datenstrukturen
+• Datenstrukturen
 
-
+•
 
- Algorithmen
+elementare und strukturierte Datentypen einsetzen (z.B. Listen).
 
-
+• Algorithmen
 
-elementare und strukturierte Datentypen einsetzen (z.B.
-Listen).
-einen Algorithmus auf verschiedene Arten beschreiben,
-beispielsweise umgangssprachlich, in Pseudocode oder
-mittels Struktogramm.
+•
 
-
+einen Algorithmus auf verschiedene Arten beschreiben, beispielsweise umgangssprachlich, in
+Pseudocode oder mittels Struktogramm.
+
+•
 
 Lösungen für einfache Probleme mit eigenen Algorithmen formulieren.
 
@@ -113839,14 +114174,15 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Datenbanken
+• Datenbanken
 
 Die Schülerinnen und Schüler können
-
+•
 
-eine Datenbankabfragesprache einsetzen (z.B. MySQL)
+eine Datenbankabfragesprache einsetzen (z.B.
+MySQL)
 
-
+•
 
 Datenbanken als Organisationsform grosser Datenmengen verstehen.
 
@@ -113855,82 +114191,86 @@ Grobinhalte
 
 fachliche Kompetenzen
 
- Verschlüsselung
+• Verschlüsselung
 
 Die Schülerinnen und Schüler können
-
+•
 
 Monoalphabetische und polyalphabetische Verschlüsselungsverfahren unterscheiden.
 
-
+•
 
-Verschlüsselungsmethoden im Alltag erkennen und verwenden (z.B. end-to-end-Verschlüsselung, https).
+Verschlüsselungsmethoden im Alltag erkennen
+und verwenden (z.B. end-to-end-Verschlüsselung,
+https).
 
-
+•
 
-Verschlüsselungsprinzipien und Zertifikate erklären
-(symmetrische und asymmetrische Verfahren, ohne mathematische Hintergründe).
+Verschlüsselungsprinzipien und Zertifikate erklären (symmetrische und asymmetrische Verfahren,
+ohne mathematische Hintergründe).
 
-
+•
 
-die Sicherheit von Verschlüsselungsverfahren und Passwörtern einschätzen.
+die Sicherheit von Verschlüsselungsverfahren und
+Passwörtern einschätzen.
 
- Sicherheit
+• Sicherheit
 
-
+•
 
 Sicherheitsrisiken erkennen und erklären.
 
-
+•
 
 geeignete Schutzmassnahmen treffen.
 
-95
+96
 
 4. Lerngebiet: Modellierung und Simulation
 Grobinhalte
 
 fachliche Kompetenzen
 
- Modellierung
+• Modellierung
 
 Die Schülerinnen und Schüler können
-
+•
 
-Unterschiede und Beziehungen zwischen der Wirklichkeit
-und ihren Modellen erklären.
+Unterschiede und Beziehungen zwischen der
+Wirklichkeit und ihren Modellen erklären.
 
- Simulation und Visualisierung
+• Simulation und Visualisierung
 
-
+•
 
-einfache Simulationen durchführen und die Ergebnisse
-interpretieren.
+einfache Simulationen durchführen und die Ergebnisse interpretieren.
 
 5. Lerngebiet: Aspekte der Informationsgesellschaft
 Grobinhalte
 
 fachliche Kompetenzen
 
- Kollaboration
+• Kollaboration
 
 Die Schülerinnen und Schüler können
-
+•
 
 die Bedeutung von Metadaten in Kommunikationssystemen erklären (z.B. Telefonverbindungsdaten).
 
- Recht, Wirtschaft und Gesellschaft
+• Recht, Wirtschaft und Gesellschaft
 
-
+•
 
-wichtige Datennutzungs-Rechte und deren Grenzen verstehen, Datenschutz-Rechte einfordern.
+wichtige Datennutzungs-Rechte und deren Gren-
 
-
+•
 
-Interessen der Gesellschaft, aber auch von kommerziellen Akteuren und von Kriminellen im Internet bewerten
-und darauf reagieren.
+Interessen der Gesellschaft, aber auch von kom-
 
-96
+zen verstehen, Datenschutz-Rechte einfordern.
+merziellen Akteuren und von Kriminellen im Internet bewerten und darauf reagieren.
+
+97
 
 Ergänzungsfach Informatik
 A. STUNDENDOTATION
@@ -113948,188 +114288,188 @@ Wochenlektionen
 
 B. DIDAKTISCHE KONZEPTION
 (1) Beitrag des Faches zur gymnasialen Bildung
-Die Informatik durchdringt zunehmend alle Bereiche des Lebens. Sie betrifft in der Anwendung alle wissenschaftlichen Fachrichtungen. Das Ergänzungsfach vermittelt die Kompetenz, Wesen und Stellenwert der Informatik zu erkennen und einzuordnen sowie die Einsatzmöglichkeiten der Informatik zu beurteilen.
-Das Ergänzungsfach Informatik leistet einen entscheidenden Beitrag zur Allgemeinbildung, indem universell
-einsetzbare Kompetenzen zur Bewältigung von Problemen gefördert werden. Ein zentraler Problembereich
-betrifft das Verstehen und Beherrschen komplexer Systeme. Darüber hinaus werden die Auswirkungen der
-Informatik im gesellschaftlichen und historischen Kontext sichtbar.
-Das Ergänzungsfach Informatik befähigt die Lernenden zur Analyse und Modellierung von ausgewählten
-Problemstellungen sowie zum Entwurf von algorithmischen und praktischen Informatiklösungen. Deren Realisierung durch selbst geschriebene Programme ermöglicht eine direkte Überprüfung der Lösungsqualität. Die
-Schülerinnen und Schüler erfahren, welche Lösungen technisch machbar sind, sinnvoll eingesetzt werden
-können und welche Ressourcen dazu nötig sind.
-Das Ergänzungsfach Informatik vertieft Grundlagen aus dem obligatorischen Fach und vermittelt Einblicke in
-anspruchsvolle und nach Möglichkeit aktuelle Teilgebiete der Informatik. In einzelnen Bereichen, die sich besonders für ein projektorientiertes und vernetztes Vorgehen eignen, findet eine Vertiefung statt.
+Die Informatik durchdringt zunehmend alle Bereiche des Lebens. Sie betrifft in der Anwendung
+alle wissenschaftlichen Fachrichtungen. Das Ergänzungsfach vermittelt die Kompetenz, Wesen
+und Stellenwert der Informatik zu erkennen und einzuordnen sowie die Einsatzmöglichkeiten
+der Informatik zu beurteilen.
+Das Ergänzungsfach Informatik leistet einen entscheidenden Beitrag zur Allgemeinbildung, indem universell einsetzbare Kompetenzen zur Bewältigung von Problemen gefördert werden. Ein
+zentraler Problembereich betrifft das Verstehen und Beherrschen komplexer Systeme. Darüber
+hinaus werden die Auswirkungen der Informatik im gesellschaftlichen und historischen Kontext
+sichtbar.
+Das Ergänzungsfach Informatik befähigt die Lernenden zur Analyse und Modellierung von ausgewählten Problemstellungen sowie zum Entwurf von algorithmischen und praktischen Informatiklösungen. Deren Realisierung durch selbst geschriebene Programme ermöglicht eine direkte
+Überprüfung der Lösungsqualität. Die Schülerinnen und Schüler erfahren, welche Lösungen
+technisch machbar sind, sinnvoll eingesetzt werden können und welche Ressourcen dazu nötig
+sind.
+Das Ergänzungsfach Informatik vertieft Grundlagen aus dem obligatorischen Fach und vermittelt
+Einblicke in anspruchsvolle und nach Möglichkeit aktuelle Teilgebiete der Informatik. In einzelnen Bereichen, die sich besonders für ein projektorientiertes und vernetztes Vorgehen eignen,
+findet eine Vertiefung statt.
 
-97
+98
 
 (2) Überfachliche Kompetenzen
 Das Ergänzungsfach Informatik fördert
 Reflexive Fähigkeiten
- Probleme analysieren, strukturieren und modellieren
+• Probleme analysieren, strukturieren und modellieren
 Sozialkompetenz
- Zu Team- und Projektarbeit bereit sein
+• Zu Team- und Projektarbeit bereit sein
 Sprachkompetenz
- Lösungsstrategien mündlich und schriftlich verständlich formulieren
+• Lösungsstrategien mündlich und schriftlich verständlich formulieren
 Praktische Fähigkeiten und IKT-Kompetenzen
- Das Internet zur gezielten Suche nach geeigneter Information zur Unterstützung bei der Realisierung von
-eigenen Lösungen nutzen
+• Das Internet zur gezielten Suche nach geeigneter Information zur Unterstützung bei der Realisierung von eigenen Lösungen nutzen
 Interessen
- Sich mit den Einsatzmöglichkeiten der Informatik und deren Auswirkungen im Alltag auseinandersetzen
- Bereit sein, Informatiklösungen in verschiedenen Anwendungsgebieten genau zu analysieren und zu hinterfragen
+• Sich mit den Einsatzmöglichkeiten der Informatik und deren Auswirkungen im Alltag auseinandersetzen
+• Bereit sein, Informatiklösungen in verschiedenen Anwendungsgebieten genau zu analysieren
+und zu hinterfragen
 
 C. KLASSEN-LEHRPLÄNE
 Die nachfolgenden Themen sind als Auswahl zu verstehen. Eine angemessene Tiefe der ausgewählten Themen hat im Unterricht Vorrang vor der Breite aller Themen. Nach Möglichkeit werden die Themen entsprechend dem Interesse der Klasse gewählt. Aus jedem Lerngebiet soll mindestens ein Teilgebiet behandelt werden.
 
 1. Lerngebiet: Grundlagen und Konzepte
 Teilgebiete zur Auswahl
-
+•
 
-Theoretische Informatik (z.B. endliche Automaten, reguläre Ausdrücke, Komplexitätstheorie, Grenzen der Bere-
-
-
+Theoretische Informatik (z.B. endliche Automaten,
+reguläre Ausdrücke, Komplexitätstheorie, Grenzen
 
 fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
-
+•
 
-Aus den behandelten Themen die Bedeutung der funda-
+Aus den behandelten Themen die Bedeutung der
 
-chenbarkeit)
+der Berechenbarkeit)
 
-mentalen Begriffe verstehen und erklären (z.B. Effizienz
+fundamentalen Begriffe verstehen und erklären
 
-Netzwerke (z.B. Netzwerkarten, vernetzte Systeme,
+•
 
-und Komplexität, Deterministik, Protokoll, Stack und
+Netzwerke (z.B. Netzwerkarten, vernetzte Syste-
 
-TCP/IP-Protokoll)
+(z.B. Effizienz und Komplexität, Deterministik, Pro-
 
-Heap, Register)
-
-
+•
 
 Logik (z.B. Boolsche Algebra, Aussagenlogik)
 
-
+•
 
-Digitaltechnik und Rechnerstruktur (z.B. elementare
+Digitaltechnik und Rechnerstruktur (z.B. elemen-
 
-
+zepte beschreiben und anwenden (z.B. Zustand,
 
-beschreiben und anwenden (z.B. Zustand, Al-phabet,
+tare Schaltalgebra, Einsatz von Mikroprozessoren)
 
-Schaltalgebra, Einsatz von Mikroprozessoren)
+Al-phabet, Zeitkomplexität, Client-Server, von-
 
-Zeitkomplexität, Client-Server, von-Neumann-
+tokoll, Stack und Heap, Register)
 
-Aus den behandelten Themen fundamentale Konzepte
+me, TCP/IP-Protokoll)
+•
 
-Architektur)
-
+Aus den behandelten Themen fundamentale Kon-
 
-Aus den behandelten Themen einzelne Beispiele umsetzen
+Neumann-Architektur)
+•
 
-98
+Aus den behandelten Themen einzelne Beispiele
+umsetzen
+
+99
 
 2. Lerngebiet: Information
 Teilgebiete zur Auswahl:
-
+•
 
-Informationsrepräsentation (z.B. Informationsgehalt,
-Komprimierung, Kodierung)
+Informationsrepräsentation (z.B. Informationsgehalt, Komprimierung, Kodierung)
 
-
-
+•
+•
 
 fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
-
+•
 
-Datenstrukturen (z.B. Stapel, dynamische Listen, Gra-
+Datenstrukturen (z.B. Stapel, dynamische Listen,
 
-komprimiert/unkomprimiert, hierarchisch, indiziert, ko-
+(z.B. komprimiert/unkomprimiert, hierarchisch,
 
-phen, Bäume)
+Graphen, Bäume)
 
-diert)
+indiziert, kodiert)
 
-Datenbanken (z.B. Entity-Relationship-Modell, Skalier-
+Datenbanken (z.B. Entity-Relationship-Modell,
 
-
+•
 
-barkeit, Normalisierung)
-
+Skalierbarkeit, Normalisierung)
+•
 
-Informationen auf verschiedene Arten darstellen (z.B.
+Informationen auf verschiedene Arten darstellen
 
-Datensicherheit (z.B. fehlererkennende und -
+le entwerfen (z.B. dynamische Listen, Baumstruk-
 
-Für eine Problemstellung angepasste Datenmodelle
-entwerfen (z.B. dynamische Listen, Baumstrukturen)
+Datensicherheit (z.B. fehlererkennende und korrigierende Kodes, Prüfsummen, Hashing)
 
-
+Für eine Problemstellung angepasste Datenmodelturen)
 
-korrigierende Kodes, Prüfsummen, Hashing)
+•
 
 Die Qualität eines Datenmodells hinsichtlich Vollständigkeit, Effizienz und Erweiterbarkeit beurteilen.
 
-
+•
 
-Methoden zur Erhöhung der Datensicherheit erklären
-(z.B. Redundanz, Fehlererkennung und Fehlerkorrektur)
+Methoden zur Erhöhung der Datensicherheit erklären (z.B. Redundanz, Fehlererkennung und Fehlerkorrektur)
 
 3. Lerngebiet: Automation
 Teilgebiete zur Auswahl
 
 fachliche Kompetenzen
 
- Algorithmen aus ausgewählten Bereichen (z.B. Graphentheo-
+• Algorithmen aus ausgewählten Bereichen (z.B. Gra-
 
 Die Schülerinnen und Schüler können
 
-rie, Kryptologie, Komprimierung, Betriebssysteme, Kommuni-
+phentheorie, Kryptologie, Komprimierung, Betriebssys-
 
-
+•
 
-kation)
+teme, Kommunikation)
 
 Probleme strukturieren und sinnvolle Lösungswege formulieren.
 
-
+•
 
-Gegebene Algorithmen bezüglich Effizienz, Korrektheit
-und Sonderfällen analysieren.
+Gegebene Algorithmen bezüglich Effizienz, Korrektheit und Sonderfällen analysieren.
 
-
+•
 
-Die Funktionsweise eines Algorithmus erklären und einen
-Algorithmus auf dem Papier ausführen
+Die Funktionsweise eines Algorithmus erklären
+und einen Algorithmus auf dem Papier ausführen
 
- Programmieren, exemplarische Implementierung von Algo-
+• Programmieren, exemplarische Implementierung von
 
-
+•
 
-rithmen aus den einzelnen Teilgebieten
+Algorithmen aus den einzelnen Teilgebieten
 
-Programmierkonzepte beschreiben und anwenden (z.B.
-Rekursion, Objektorientierung, Modularisierung)
+Programmierkonzepte beschreiben und anwenden (z.B. Rekursion, Objektorientierung, Modularisierung)
 
-
+•
 
-Ausgewählte Algorithmen in einer Programmiersprache
-implementieren (z.B. Suchen, Sortieren, LZW, shortest
-Path, Client-Server-Applikationen)
+Ausgewählte Algorithmen in einer Programmiersprache implementieren (z.B. Suchen, Sortieren,
+LZW, shortest Path, Client-Server-Applikationen)
 
- Projektentwicklung (z.B. die Umsetzung einer kleineren Applikation)
+• Projektentwicklung (z.B. die Umsetzung einer kleineren
+Applikation)
 
-
+•
 
-Informatiklösungen planen und einzeln oder im Team
-umsetzen.
+Informatiklösungen planen und einzeln oder im
+Team umsetzen.
 
-99
+100
 
 Grundlagenfach Instrument
 STUNDENDOTATION
@@ -114161,30 +114501,32 @@ Die Schülerinnen und Schüler
 1.1 Instrumentaltechnik
 - Erarbeitungs- und Übtechniken
 
-
-
+•
+•
 
-verfügen über eine entwicklungsfähige instrumentaltechnische
-Basis.
-können elementare Erarbeitungs- und Übtechniken beschreiben
-und anwenden.
-sind sich der Bedeutung von Körperhaltung und Atmung bewusst.
-verfügen über erste stilistische Erfahrungen für die Wiedergabe
-der von ihnen gespielten Werke.
-sind in der Lage, einen ihrem instrumentaltechnischen Stand entsprechenden Notentext zu lesen, zu verstehen und auf dem Instrument wiederzugeben.
+verfügen über eine entwicklungsfähige instrumentaltechnische Basis.
+können elementare Erarbeitungs- und Übtechniken beschreiben und anwenden.
+sind sich der Bedeutung von Körperhaltung und Atmung
+bewusst.
+verfügen über erste stilistische Erfahrungen für die Wiedergabe der von ihnen gespielten Werke.
+sind in der Lage, einen ihrem instrumentaltechnischen
+Stand entsprechenden Notentext zu lesen, zu verstehen und
+auf dem Instrument wiederzugeben.
 verfügen über Erfahrung in der Selbsteinschätzung.
 
 1.2 Körper und Atmung
+
+•
+
 1.3 Interpretation
 - Stilbewusstsein
 - Textumsetzung
 
-
-
+•
 
 1.4 Selbstwahrnehmung
 
-
+•
 
 2. Musizierpraxis
 
@@ -114194,11 +114536,14 @@ Die Schülerinnen und Schüler können
 - stilistische Vielfalt
 - Repertoireaufbau und –pflege
 
-
+•
 
-
+•
 
-
+•
+•
+•
+
 2.2 Gemeinsames Musizieren
 2.3 Spielformen
 - Prima Vista-Spiel
@@ -114206,50 +114551,46 @@ Die Schülerinnen und Schüler können
 - Stegreifspiel
 - Auswendigspiel
 
-
-
+•
+•
+•
 
 2.4 Vorspielen
 
-
+•
 
 3. Instrumentenspezifische theoretische Grundlagen
 3.1 Melodik und Harmonik
 
-
-
-
-
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
 3.2 Rhythmik
 
-soweit instrumentaltechnisch möglich auf die Erarbeitung von
-Musikstücken aus unterschiedlichen Stilen und Epochen zurückblicken.
+soweit instrumentaltechnisch möglich auf die Erarbeitung
+von Musikstücken aus unterschiedlichen Stilen und Epochen
+zurückblicken.
 ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken vorweisen.
 mit ihrer Lehrperson zusammenspielen.
-Musikstücke auf einem für sie einfacheren Niveau ab Blatt spielen
-bzw. singen.
+Musikstücke auf einem für sie einfacheren Niveau ab Blatt
+spielen bzw. singen.
 einfache Improvisationsansätze anwenden.
 ihnen bekannte Melodien aus dem Stegreif spielen.
-kürzere Musikstücke auf einem für sie einfachen Niveau im Unterricht auswendig vortragen.
-Musikstücke vor ihrer Lehrperson bzw. in einem nicht-öffentlichen
-Rahmen (z.B. Klassenstunde) vortragen.
+kürzere Musikstücke auf einem für sie einfachen Niveau im
+Unterricht auswendig vortragen.
+Musikstücke vor ihrer Lehrperson bzw. in einem nichtöffentlichen Rahmen (z.B. Klassenstunde) vortragen.
 
-
+•
+•
 
-
-
-Dur-, Moll-, pentatonische, chromatische und Ganztonleitern auf
-ihrem Instrument spielen bzw. singen.
-Dreiklänge (Dur, Moll, vermindert, übermässig) auf dem Instrument umsetzen.
-einfache rhythmische Muster mit allen Notenwerten, Pausen,
-Triolen, Punktierungen und Synkopen auf ihrem Instrument realisieren.
+Dur-, Moll-, pentatonische, chromatische und Ganztonleitern auf ihrem Instrument spielen bzw. singen.
+Dreiklänge (Dur, Moll, vermindert, übermässig) auf dem
+Instrument umsetzen.
+einfache rhythmische Muster mit allen Notenwerten, Pausen, Triolen, Punktierungen und Synkopen auf ihrem Instrument realisieren.
 die Ebenen Metrum, Rhythmus und Taktart unterscheiden.
 
-100
+101
 
 Lerngebiete / Grobinhalte
 
@@ -114257,20 +114598,21 @@ fachliche Kompetenzen
 
 3.3 Klang
 
-
+•
 
-4. Instrumentenspezifische Kenntnisse
+4. Instrumentenspezifische
+Kenntnisse
 4.1 Musikgeschichte
 4.2 Instrumentenkunde und geschichte
 
 Klangfarben wahrnehmen, verbal beschreiben und auf ihrem Instrument ansatzweise umsetzen.
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
-die von ihnen erarbeiteten Musikstücke nach Stilen und Epochen
-einordnen.
+die von ihnen erarbeiteten Musikstücke nach Stilen und
+Epochen einordnen.
 ihr Instrument sachgerecht pflegen.
 
 2. KLASSE
@@ -114285,38 +114627,38 @@ Die Schülerinnen und Schüler
 1.1 Instrumentaltechnik
 - Erarbeitungs- und Übtechnniken
 
-
-
+•
+•
 
 1.2 Körper und Atmung
 
-
+•
 
 1.3 Interpretation
 - Stilbewusstsein
 - Textumsetzung
 - Ausdrucksfähigkeit
 
-
-
-
+•
+•
+•
 
 weisen gegenüber dem Beginn der 1. Klasse einen instrumentaltechnischen Fortschritt von mindestens einer Kompetenzstufe aus.
-können die wesentlichsten Erarbeitungs- und Übtechniken beschreiben und anwenden.
+können die wesentlichsten Erarbeitungs- und Übtechniken beschreiben
+und anwenden.
 können ihr Instrument bzw. ihre Stimme physiologisch angemessen betätigen.
-sind bestrebt, die von ihnen gespielte Musik mit persönlichem Ausdruck und Engagement zu spielen.
-verfügen über die notwendigen stilistischen Grundkenntnisse für die Wiedergabe
-der von ihnen gespielten Werke.
-sind in der Lage, einen ihrem instrumentaltechnischen Stand entsprechenden
-Notentext zu lesen, zu verstehen und auf dem Instrument wiederzugeben.
+sind bestrebt, die von ihnen gespielte Musik mit persönlichem Ausdruck
+und Engagement zu spielen.
+verfügen über die notwendigen stilistischen Grundkenntnisse für die Wiedergabe der von ihnen gespielten Werke.
+sind in der Lage, einen ihrem instrumentaltechnischen Stand entsprechenden Notentext zu lesen, zu verstehen und auf dem Instrument wiederzugeben.
 verfügen über Erfahrung in der Selbsteinschätzung.
-sind fähig, substanzielle Differenzen zwischen Intention und Realisierung beim
-Musizieren wahrzunehmen.
+sind fähig, substanzielle Differenzen zwischen Intention und Realisierung
+beim Musizieren wahrzunehmen.
 
 1.4 Selbstwahrnehmung
 
-
-
+•
+•
 
 2. Musizierpraxis
 
@@ -114326,13 +114668,14 @@ Die Schülerinnen und Schüler können
 - stilistische Vielfalt
 - Repertoireaufbau und –pflege
 
-
+•
 
 2.2 Gemeinsames Musizieren
 
-
+•
 
-mit ihrer Lehrperson und anderen SchülerInnen von mindestens gleichem technischem Niveau zusammenspielen.
+mit ihrer Lehrperson und anderen SchülerInnen von mindestens gleichem
+technischem Niveau zusammenspielen.
 
 2.3 Spielformen
 - Prima Vista-Spiel
@@ -114341,10 +114684,10 @@ mit ihrer Lehrperson und anderen SchülerInnen von mindestens gleichem technisch
 - Auswendigspiel
 2.4 Vorspielen
 
-
+•
 
-Musikstücke auf einem für sie einfacheren Niveau (2 Kompetenzstufen tiefer) ab
-Blatt spielen bzw. singen.
+Musikstücke auf einem für sie einfacheren Niveau (2 Kompetenzstufen
+tiefer) ab Blatt spielen bzw. singen.
 fortgeschrittenere Improvisationsaufgaben lösen.
 ihnen bekannte Melodien aus dem Stegreif spielen.
 kürzere Musikstücke im Unterricht auswendig vortragen.
@@ -114354,34 +114697,34 @@ Musikstücke im Schulrahmen vortragen.
 Grundlagen
 3.1 Melodik und Harmonik
 
-
+•
 
-
-
-
-
+•
+•
+•
+•
 
-auf die Erarbeitung von Werken aus unterschiedlichen Stilen und Epochen zurückblicken.
+auf die Erarbeitung von Werken aus unterschiedlichen Stilen und Epochen
+zurückblicken.
 ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken vorweisen.
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
-Drei- und Vierklänge sowie ihre Umkehrungen erkennen und spielen bzw. singen.
+Drei- und Vierklänge sowie ihre Umkehrungen erkennen und spielen bzw.
+singen.
 Harmonische Funktionen bewusst wahrnehmen und im Musikstück adäquat umsetzen.
+komplexere rhythmische Muster mit allen Notenwerten, Pausen, Triolen,
+Punktierungen und Synkopen auf ihrem Instrument realisieren.
 
 3.2 Rhythmik
 
-
-
-komplexere rhythmische Muster mit allen Notenwerten, Pausen, Triolen, Punktierungen und Synkopen auf ihrem Instrument realisieren.
+•
 
 3.3 Klang
 
-
-
-Klangfarben wahrnehmen, verbal beschreiben und auf ihrem Instrument umsetzen.
+•
 
 4. Instrumentenspezifische Kenntnisse
 
@@ -114389,34 +114732,37 @@ Die Schülerinnen und Schüler können
 
 4.1 Musikgeschichte
 
-
-
-
+•
+•
+
+Klangfarben wahrnehmen, verbal beschreiben und auf ihrem Instrument
+umsetzen.
 
 die von ihnen erarbeiteten Musikstücke nach Stilen und Epochen einordnen.
-die für ihr Instrument zentralen Stile und Epochen der Musikgeschichte benennen
-und zeitlich einordnen.
-verschiedene musikalische Gattungen aus dem Repertoire ihres Instruments be-
+die für ihr Instrument zentralen Stile und Epochen der Musikgeschichte
 
-101
+102
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
-nennen.
+•
 
 4.2 Instrumentenkunde und -geschichte
 
-
-
-
-
+•
+•
+•
+•
 
-die Entstehung und Weiterentwicklung ihres Instruments in den wesentlichen
-Grundzügen erklären.
+benennen und zeitlich einordnen.
+verschiedene musikalische Gattungen aus dem Repertoire ihres Instruments benennen.
+die Entstehung und Weiterentwicklung ihres Instruments in den wesentlichen Grundzügen erklären.
 die einzelnen Teile ihres Instruments benennen und ihre Funktion erklären.
-über die Funktionsweise und die wichtigsten physikalischen Grundlagen der Klangerzeugung ihres Instruments kompetent Auskunft geben.
-die geläufigsten Vortragsbezeichnungen und instrumentenspezifischen Fachtermini korrekt anwenden.
+über die Funktionsweise und die wichtigsten physikalischen Grundlagen
+der Klangerzeugung ihres Instruments kompetent Auskunft geben.
+die geläufigsten Vortragsbezeichnungen und instrumentenspezifischen
+Fachtermini korrekt anwenden.
 
 3. KLASSE
 Lerngebiete / Grobinhalte
@@ -114430,47 +114776,44 @@ Die Schülerinnen und Schüler
 1.1 Instrumentaltechnik
 - Erarbeitungs- und Übtechnniken
 
-
+•
+•
 
-
 1.2 Körper und Atmung
 
-
+•
 
 1.3 Interpretation
 - Stilbewusstsein
 - Textumsetzung
 - Ausdrucksfähigkeit
 
-
-
+•
+•
+•
+•
 
-
-
-
-
-weisen gegenüber dem Beginn der 1. Klasse einen instrumentaltechnischen Fortschritt von mindestens zwei Kompetenzstufen
-aus.
-können verschiedene Erarbeitungs- und Übtechniken beschreiben
-und im Übprozess erfolgreich anwenden.
-setzen ihren Körper und ihre Atmung bewusst und physiologisch
-angemessen zugunsten der musikalischen Aussage ein.
-sind fähig, für ein zu erarbeitendes Stück interpretatorische Ideen
-zu formulieren.
-sind fähig, einen musikalischen Text stilbewusst umzusetzen und
-die von ihnen gespielte Musik mit persönlichem Ausdruck und Engagement vorzutragen.
-sind in der Lage, einen ihrem instrumentaltechnischen Stand entsprechenden Notentext fehlerfrei zu lesen, zu verstehen und auf
-dem Instrument wiederzugeben.
-sind fähig, Differenzen zwischen Intention und Realisierung beim
-Musizieren wahrzunehmen.
+weisen gegenüber dem Beginn der 1. Klasse einen instrumentaltechnischen Fortschritt von mindestens zwei Kompetenzstufen aus.
+können verschiedene Erarbeitungs- und Übtechniken beschreiben und im Übprozess erfolgreich anwenden.
+setzen ihren Körper und ihre Atmung bewusst und physiologisch angemessen zugunsten der musikalischen Aussage
+ein.
+sind fähig, für ein zu erarbeitendes Stück interpretatorische
+Ideen zu formulieren.
+sind fähig, einen musikalischen Text stilbewusst umzusetzen
+und die von ihnen gespielte Musik mit persönlichem Ausdruck und Engagement vorzutragen.
+sind in der Lage, einen ihrem instrumentaltechnischen
+Stand entsprechenden Notentext fehlerfrei zu lesen, zu verstehen und auf dem Instrument wiederzugeben.
+sind fähig, Differenzen zwischen Intention und Realisierung
+beim Musizieren wahrzunehmen.
 verfügen über Erfahrungen in der Selbsteinschätzung.
-sind fähig, ein für sie mittelschweres Musikstück selbständig einzustudieren.
+sind fähig, ein für sie mittelschweres Musikstück selbständig
+einzustudieren.
 
 1.4 Selbstwahrnehmung
 - Selbständigkeit
 
-
-
+•
+•
 
 2. Musizierpraxis
 
@@ -114480,15 +114823,14 @@ Die Schülerinnen und Schüler können
 - stilistische Vielfalt
 - Repertoireaufbau und –pflege
 
-
+•
 
-
+•
 2.2 Gemeinsames Musizieren
 
-
+•
 
-auf die Erarbeitung von Musik aus möglichst vielen der folgenden
-Epochen und Stilbereiche zurückblicken:
+auf die Erarbeitung von Musik aus möglichst vielen der folgenden Epochen und Stilbereiche zurückblicken:
 1. „Renaissance/Barock“
 2. „Klassik“
 3. „Romantik“
@@ -114499,11 +114841,10 @@ Epochen und Stilbereiche zurückblicken:
 8. „Jazz/Blues“
 9. „Rock/Pop“
 10. „Folk/Volksmusik“
-ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken aus
-unterschiedlichen Stilen und Epochen vorweisen.
+ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken aus unterschiedlichen Stilen und Epochen vorweisen.
 mit ihrer Lehrperson und anderen InstrumentalpartnerInnen unterschiedlichen Niveaus zusammenspielen.
 
-102
+103
 
 Lerngebiete / Grobinhalte
 
@@ -114517,43 +114858,46 @@ fachliche Kompetenzen
 2.4 Vorspielen
 2.5 Zukunftsperspektiven
 
-
+•
 
 3. Instrumentenspezifische theoretische Grundlagen
 3.1 Melodik und Harmonik
 
-
-
-
-
-
+•
+•
+•
+•
+•
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
 3.2 Rhythmik
 
-
+•
 
 3.3 Klang
 
-
+•
 
-4. Instrumentenspezifische Kenntnisse
+4. Instrumentenspezifische
+Kenntnisse
 4.1 Musikgeschichte
 
-Drei- und Vierklänge sowie ihre Umkehrungen erkennen und spielen bzw. singen.
-Harmonische Funktionen bewusst wahrnehmen und im Musikstück adäquat umsetzen.
-komplexere rhythmische Muster mit allen Notenwerten, Pausen,
-Triolen, Punktierungen und Synkopen auf ihrem Instrument realisieren.
-Klangfarben differenziert wahrnehmen, verbal beschreiben und
-auf ihrem Instrument umsetzen.
+Drei- und Vierklänge sowie ihre Umkehrungen erkennen
+und spielen bzw. singen.
+Harmonische Funktionen bewusst wahrnehmen und im
+Musikstück adäquat umsetzen.
+komplexere rhythmische Muster mit allen Notenwerten,
+Pausen, Triolen, Punktierungen und Synkopen auf ihrem Instrument realisieren.
+Klangfarben differenziert wahrnehmen, verbal beschreiben
+und auf ihrem Instrument umsetzen.
 
 Die Schülerinnen und Schüler können
-
-
-
+•
+•
+•
 
 4.2 Instrumentenkunde und geschichte
 
@@ -114562,20 +114906,18 @@ fortgeschrittenere Improvisationsansätze anwenden.
 ihnen bekannte Melodien aus dem Stegreif spielen.
 kürzere Musikstücke im Unterricht auswendig vortragen.
 Musikstücke in einem passenden Rahmen vortragen.
-über ihre weiteren Möglichkeiten (Unterricht, Ensembles etc.)
-nach Beendigung des Grundlagenfachs Auskunft geben.
+über ihre weiteren Möglichkeiten (Unterricht, Ensembles
+etc.) nach Beendigung des Grundlagenfachs Auskunft geben.
 
-
+•
 
-die von ihnen erarbeiteten Musikstücke nach Stilen, Epochen und
-Gattungen einordnen.
-die für ihr Instrument zentralen Stile, Epochen und Gattungen der
-Musikgeschichte benennen und zeitlich einordnen.
-verschiedene musikalische Gattungen aus dem Repertoire ihres
-Instruments benennen.
+die von ihnen erarbeiteten Musikstücke nach Stilen, Epochen und Gattungen einordnen.
+die für ihr Instrument zentralen Stile, Epochen und Gattungen der Musikgeschichte benennen und zeitlich einordnen.
+verschiedene musikalische Gattungen aus dem Repertoire
+ihres Instruments benennen.
 die geläufigsten Vortragsbezeichnungen und instrumentenspezifischen Fachtermini korrekt anwenden.
 
-103
+104
 
 Schwerpunktfach Instrument
 STUNDENDOTATION
@@ -114610,33 +114952,35 @@ Die Schülerinnen und Schüler
 
 1.1 Instrumentaltechnik
 
-
+•
 
 2. Musizierpraxis
 
-beherrschen ihr Instrument technisch auf fortgeschrittenem Niveau (mind. Kompetenzstufe 3).
- verfügen über ein erweitertes Repertoire an Erarbeitungs- und
-Übtechniken.
- setzen ihren Körper und ihre Atmung bewusst und physiologisch
-angemessen zugunsten der musikalischen Aussage ein.
- sind fähig, für ein zu erarbeitendes Stück interpretatorische Parameter zu formulieren.
- sind fähig, einen musikalischen Text stilbewusst umzusetzen und
-die von ihnen gespielte Musik mit persönlichem Ausdruck und Engagement vorzutragen.
- sind in der Lage, einen ihrem instrumentaltechnischen Stand entsprechenden Notentext fehlerfrei zu lesen, zu verstehen und auf
-dem Instrument wiederzugeben.
- sind fähig, Differenzen zwischen Intention und Realisierung beim
-Musizieren wahrzunehmen.
- sind sich ihres aktuellen technischen Standes, ihrer Stärken und
-Schwächen sowie ihrer instrumentalen Entwicklungsmöglichkeiten bewusst.
- sind fähig, ein für sie mittelschweres Werk selbständig einzustudieren.
+beherrschen ihr Instrument technisch auf fortgeschrittenem
+Niveau (mind. Kompetenzstufe 3).
+• verfügen über ein erweitertes Repertoire an Erarbeitungsund Übtechniken.
+• setzen ihren Körper und ihre Atmung bewusst und physiologisch angemessen zugunsten der musikalischen Aussage
+ein.
+• sind fähig, für ein zu erarbeitendes Stück interpretatorische
+Parameter zu formulieren.
+• sind fähig, einen musikalischen Text stilbewusst umzusetzen
+und die von ihnen gespielte Musik mit persönlichem Ausdruck und Engagement vorzutragen.
+• sind in der Lage, einen ihrem instrumentaltechnischen
+Stand entsprechenden Notentext fehlerfrei zu lesen, zu verstehen und auf dem Instrument wiederzugeben.
+• sind fähig, Differenzen zwischen Intention und Realisierung
+beim Musizieren wahrzunehmen.
+• sind sich ihres aktuellen technischen Standes, ihrer Stärken
+und Schwächen sowie ihrer instrumentalen Entwicklungsmöglichkeiten bewusst.
+• sind fähig, ein für sie mittelschweres Werk selbständig einzustudieren.
 Die Schülerinnen und Schüler können
 
 2.1 individuelles Musizieren
 
-
+•
 
 - Erarbeitungs- und Übtechnniken
 1.2 Körper und Atmung
+
 1.3 Interpretation
 - Stilbewusstsein
 - Textumsetzung
@@ -114648,13 +114992,12 @@ Die Schülerinnen und Schüler können
 - stilistische Vielfalt
 - Repertoireaufbau und –pflege
 
-
+•
 2.2 Gemeinsames Musizieren
 
-
+•
 
-auf die Erarbeitung von Musik aus möglichst vielen der folgenden
-Epochen und Stilbereiche zurückblicken:
+auf die Erarbeitung von Musik aus möglichst vielen der folgenden Epochen und Stilbereiche zurückblicken:
 1. „Renaissance/Barock“
 2. „Klassik“
 3. „Romantik“
@@ -114665,12 +115008,11 @@ Epochen und Stilbereiche zurückblicken:
 8. „Jazz/Blues“
 9. „Rock/Pop“
 10. „Folk/Volksmusik“
-ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken aus
-unterschiedlichen Stilen und Epochen vorweisen.
-sich über eine Zusammenspielkompetenz in Chor/Orchester/Big
-Band oder einer Kammermusikformation ausweisen.
+ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken aus unterschiedlichen Stilen und Epochen vorweisen.
+sich über eine Zusammenspielkompetenz in
+Chor/Orchester/Big Band oder einer Kammermusikformation ausweisen.
 
-104
+105
 
 Lerngebiete / Grobinhalte
 
@@ -114678,88 +115020,80 @@ fachliche Kompetenzen
 
 2.3 Spielformen
 
-
+•
 
 - Prima Vista-Spiel
-
-
-
-
 - Improvisation
 - Stegreifspiel
-
-
-
-Musikstücke auf einem für sie einfacheren Niveau ab Blatt spielen
-bzw. singen.
-fortgeschrittenere Improvisationsansätze anwenden.
-ihnen bekannte Melodien aus dem Stegreif in verschiedenen Tonarten spielen.
-kürzere Musikstücke im Unterricht auswendig vortragen.
-
 - Auswendigspiel
 2.4 Vorspielen
 
-
+•
+•
+•
+•
 
-im Rahmen eines öffentlichen Auftritts die von ihnen erarbeiteten
-Werke zur Aufführung bringen.
+Musikstücke auf einem für sie einfacheren Niveau ab Blatt
+spielen bzw. singen.
+fortgeschrittenere Improvisationsansätze anwenden.
+ihnen bekannte Melodien aus dem Stegreif in verschiedenen Tonarten spielen.
+kürzere Musikstücke im Unterricht auswendig vortragen.
+im Rahmen eines öffentlichen Auftritts die von ihnen erarbeiteten Werke zur Aufführung bringen.
 
 3. Instrumentenspezifische theoretische Grundlagen
 3.1 Melodik und Harmonik
 
 Die Schülerinnen und Schüler können
-
-
-
+•
+•
+•
 
 3.2 Rhythmik
 
-
+•
 
 3.3 Klang
 
-
+•
 
-Dur-, Moll-, pentatonische, chromatische und Ganztonleitern auf
-ihrem Instrument spielen bzw. singen.
-Drei- und Vierklänge sowie ihre Umkehrungen erkennen und spielen bzw. singen.
-Harmonische Funktionen bewusst wahrnehmen und im Musikstück adäquat umsetzen.
-komplexere rhythmische Muster mit allen Notenwerten, Pausen,
-Triolen, Punktierungen und Synkopen auf ihrem Instrument realisieren.
-Klangfarben differenziert wahrnehmen, verbal beschreiben und
-auf ihrem Instrument klar erkennbar umsetzen.
+Dur-, Moll-, pentatonische, chromatische und Ganztonleitern auf ihrem Instrument spielen bzw. singen.
+Drei- und Vierklänge sowie ihre Umkehrungen erkennen
+und spielen bzw. singen.
+Harmonische Funktionen bewusst wahrnehmen und im
+Musikstück adäquat umsetzen.
+komplexere rhythmische Muster mit allen Notenwerten,
+Pausen, Triolen, Punktierungen und Synkopen auf ihrem Instrument realisieren.
+Klangfarben differenziert wahrnehmen, verbal beschreiben
+und auf ihrem Instrument klar erkennbar umsetzen.
 
-4. Instrumentenspezifische Kenntnisse
+4. Instrumentenspezifische
+Kenntnisse
 4.1 Musikgeschichte
 
 Die Schülerinnen und Schüler können
-
+•
+•
 
-
-4.2 Instrumentenkunde und -
+4.2 Instrumentenkunde und geschichte
 
-
+•
+•
+•
+•
 
-geschichte
-
-
-
-
-
-
-die wichtigen biografischen Daten und Hauptwerke der von ihnen
-gespielten Komponisten sowie der für ihr Instrument wichtigen
-Komponisten benennen.
-die für ihr Instrument wichtigen Gattungen benennen und musikhistorisch richtig einordnen.
-die Entstehung und Weiterentwicklung ihres Instruments in den
-wesentlichen Grundzügen erklären.
+die wichtigen biografischen Daten und Hauptwerke der von
+ihnen gespielten Komponisten sowie der für ihr Instrument
+wichtigen Komponisten benennen.
+die für ihr Instrument wichtigen Gattungen benennen und
+musikhistorisch richtig einordnen.
+die Entstehung und Weiterentwicklung ihres Instruments in
+den wesentlichen Grundzügen erklären.
 über die Funktionsweise und die wichtigsten physikalischen
-Grundlagen der Klangerzeugung ihres Instruments kompetent
-Auskunft geben.
+Grundlagen der Klangerzeugung ihres Instruments kompetent Auskunft geben.
 die geläufigsten Vortragsbezeichnungen und instrumentenspezifischen Fachtermini korrekt anwenden.
 ihr Instrument selbständig und sachgerecht pflegen.
 
-105
+106
 
 Ergänzungsfach Instrument
 STUNDENDOTATION
@@ -114767,9 +115101,9 @@ Klasse
 
 1.
 
-Wochenstunden
-
 2.
+
+Wochenstunden
 
 3.
 
@@ -114787,18 +115121,21 @@ Die Schülerinnen und Schüler
 
 1.1 Instrumentaltechnik
 
-− beherrschen ihr Instrument technisch auf fortgeschrittenem Niveau
-(mind. Kompetenzstufe 3).
-− verfügen über ein erweitertes Repertoire an Erarbeitungs- und
-Übtechniken.
-− setzen ihren Körper und ihre Atmung bewusst und physiologisch
-angemessen zugunsten der musikalischen Aussage ein.
-− sind fähig, die für ein zu erarbeitendes Stück notwendigen interpretatorischen Parameter zu formulieren.
-− sind fähig, die von ihnen erarbeiteten Werke stilistisch adäquat und
-mit persönlichem Ausdruck und Engagement zu interpretieren.
-− sind in der Lage, einen musikalischen Text von fortgeschrittenem
-Schwierigkeitsgrad selbständig zu lesen, zu verstehen und auf dem
-Instrument umzusetzen.
+− beherrschen ihr Instrument technisch auf fortgeschrittenem
+Niveau (mind. Kompetenzstufe 3).
+− verfügen über ein erweitertes Repertoire an Erarbeitungsund Übtechniken.
+− setzen ihren Körper und ihre Atmung bewusst und physiologisch angemessen zugunsten der musikalischen Aussage ein.
+− sind fähig, die für ein zu erarbeitendes Stück notwendigen
+interpretatorischen Parameter zu formulieren.
+− sind fähig, die von ihnen erarbeiteten Werke stilistisch adäquat und mit persönlichem Ausdruck und Engagement zu
+interpretieren.
+− sind in der Lage, einen musikalischen Text von fortgeschrittenem Schwierigkeitsgrad selbständig zu lesen, zu verstehen
+und auf dem Instrument umzusetzen.
+− sind fähig, Differenzen zwischen Intention und Realisierung
+beim Musizieren wahrzunehmen.
+− sind sich ihres aktuellen technischen Standes, ihrer Stärken
+und Schwächen sowie ihrer instrumentalen Entwicklungsmöglichkeiten bewusst.
+− sind fähig, ein für sie mittelschweres Werk selbständig einzustudieren.
 
 - Erarbeitungs- und Übtechnniken
 1.2 Körper und Atmung
@@ -114810,13 +115147,6 @@ Instrument umzusetzen.
 1.4 Selbstwahrnehmung
 - Selbständigkeit
 
-− sind fähig, Differenzen zwischen Intention und Realisierung beim
-Musizieren wahrzunehmen.
-− sind sich ihres aktuellen technischen Standes, ihrer Stärken und
-Schwächen sowie ihrer instrumentalen Entwicklungsmöglichkeiten
-bewusst.
-− sind fähig, ein für sie mittelschweres Werk selbständig einzustudieren.
-
 2. Musizierpraxis
 
 Die Schülerinnen und Schüler können
@@ -114825,8 +115155,7 @@ Die Schülerinnen und Schüler können
 - stilistische Vielfalt
 - Repertoireaufbau und –pflege
 
-− auf die Erarbeitung von Musik aus möglichst vielen der folgenden
-Epochen und Stilbereiche zurückblicken:
+− auf die Erarbeitung von Musik aus möglichst vielen der folgenden Epochen und Stilbereiche zurückblicken:
 
 2.2 Gemeinsames Musizieren
 
@@ -114840,12 +115169,11 @@ Epochen und Stilbereiche zurückblicken:
 8. „Jazz/Blues“
 9. „Rock/Pop“
 10. „Folk/Volksmusik“
-− ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken aus
-unterschiedlichen Stilen und Epochen vorweisen.
-− sich über eine Zusammenspielkompetenz in Chor/Orchester/Big
-Band oder einer Kammermusikformation ausweisen.
+− ein aktives Repertoire von mind. 3 erarbeiteten Musikstücken aus unterschiedlichen Stilen und Epochen vorweisen.
+− sich über eine Zusammenspielkompetenz in
+Chor/Orchester/Big Band oder einer Kammermusikformation ausweisen.
 
-106
+107
 
 Lerngebiete / Grobinhalte
 
@@ -114857,21 +115185,22 @@ fachliche Kompetenzen
 - Stegreifspiel
 - Auswendigspiel
 
-− Musikstücke auf einem für sie einfacheren Niveau ab Blatt spielen
-bzw. singen.
+− Musikstücke auf einem für sie einfacheren Niveau ab Blatt
+spielen bzw. singen.
 − verschiedene Improvisationsansätze anwenden.
-− ihnen bekannte Melodien aus dem Stegreif in mehreren Tonarten
-spielen.
+− ihnen bekannte Melodien aus dem Stegreif in mehreren
+Tonarten spielen.
 − kürzere Musikstücke im Unterricht auswendig vortragen.
-− in einem passenden Rahmen die von ihnen erarbeiteten Werke zur
-Aufführung bringen.
-− über ihre weiteren Möglichkeiten (Unterricht, Ensembles etc.) nach
-Beendigung des Ergänzungsfachs Auskunft geben.
+− in einem passenden Rahmen die von ihnen erarbeiteten
+Werke zur Aufführung bringen.
+− über ihre weiteren Möglichkeiten (Unterricht, Ensembles
+etc.) nach Beendigung des Ergänzungsfachs Auskunft geben.
 
 2.4 Vorspielen
 2.5 Zukunftsperspektiven
 
-3. Instrumentenspezifische theoretische Grundlagen
+3. Instrumentenspezifische
+theoretische Grundlagen
 3.1 Melodik und Harmonik
 
 3.2 Rhythmik
@@ -114884,27 +115213,28 @@ Kenntnisse
 4.2 Instrumentenkunde und geschichte
 
 Die Schülerinnen und Schüler können
-− Dur-, Moll-, pentatonische, chromatische und Ganztonleitern auf
-ihrem Instrument spielen bzw. singen.
-− Drei- und Vierklänge sowie ihre Umkehrungen erkennen und spielen bzw. singen.
-− Harmonische Funktionen bewusst wahrnehmen und im Musikstück
-adäquat umsetzen.
-− die harmonischen Hauptstufen sowie ausgewählte Nebenstufen
-(z.B. Zwischendominanten, neapolitanischen Sextakkord, Trugschluss) erkennen.
-− sich über instrumentenspezifisch zusätzlich notwendige harmonische Kenntnisse ausweisen.
+− Dur-, Moll-, pentatonische, chromatische und Ganztonleitern
+auf ihrem Instrument spielen bzw. singen.
+− Drei- und Vierklänge sowie ihre Umkehrungen erkennen
+und spielen bzw. singen.
+− Harmonische Funktionen bewusst wahrnehmen und im Musikstück adäquat umsetzen.
+− die harmonischen Hauptstufen sowie ausgewählte Nebenstufen (z.B. Zwischendominanten, neapolitanischen Sextakkord, Trugschluss) erkennen.
+− sich über instrumentenspezifisch zusätzlich notwendige
+harmonische Kenntnisse ausweisen.
 − die Ebenen Metrum, Rhythmus und Taktart unterscheiden.
 − komplexere rhythmische Muster erkennen und umsetzen.
-− Klangfarben differenziert wahrnehmen, adäquat beschreiben und
-auf ihrem Instrument klar erkennbar umsetzen.
+− Klangfarben differenziert wahrnehmen, adäquat beschreiben und auf ihrem Instrument klar erkennbar umsetzen.
 
 Die Schülerinnen und Schüler können
-− die für ihr Instrument wichtigen Gattungen benennen und musikhistorisch richtig einordnen.
-− sich über die Kenntnis einer repräsentativen Auswahl von Hauptwerken für ihr Instrument sowie über ein grundlegendes historisches Umfeldwissen ausweisen.
+− die für ihr Instrument wichtigen Gattungen benennen und
+musikhistorisch richtig einordnen.
+− sich über die Kenntnis einer repräsentativen Auswahl von
+Hauptwerken für ihr Instrument sowie über ein grundlegendes historisches Umfeldwissen ausweisen.
 − die Entstehung und Weiterentwicklung sowie die wichtigsten physikalischen Grundlagen ihres Instruments erklären.
 − die geläufigsten Vortragsbezeichnungen und instrumentenspezifischen Fachtermini korrekt anwenden.
 − ihr Instrument selbständig und sachgerecht pflegen.
 
-107
+108
 
 Grundlagenfach Italienisch
 (FF 1. und 2. Klasse, GLF 3. und 4. Klasse)
@@ -114933,291 +115263,289 @@ Wochenstunden
 1. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
 1.1 Grobinhalte Grammatik
-
+•
 
 Elementare morphologische und
 syntaktische Strukturen und Regeln
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- ausgewählte Bereiche des grammatikalischen
-Basiswissens anwenden
-
+• ausgewählte Bereiche des grammatikalischen Basiswissens anwenden
+•
 
 1.2 Grobinhalte Wortschatz
-
+•
 
 Grundwortschatz
 
 1.3 Grobinhalte Sprachreflexion
-
+•
 
 Soziolinguistische Normen
 
-relevante Gemeinsamkeiten und Unterschiede
-zwischen Mutter- und Zielsprache erkennen
+relevante Gemeinsamkeiten und Unterschiede zwischen Mutter- und Zielsprache
+erkennen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Alltagssituationen mit Hilfe eines ausgewählten
-und begrenzten Vokabulars meistern
- ihren Grundwortschatz zu ausgewählten Wortfeldern wie Alltag, Beruf, Freizeit, Reisen etc. in
-selbständiger Arbeit festigen und vertiefen
+• Alltagssituationen mit Hilfe eines ausgewählten und begrenzten Vokabulars meistern
+• ihren Grundwortschatz zu ausgewählten
+Wortfeldern wie Alltag, Beruf, Freizeit, Reisen etc. in selbständiger Arbeit festigen
+und vertiefen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die grundlegenden Regeln der Kommunikation
-(Anreden, Begrüssen, Duzen und Siezen usw.)
-in Alltagssituationen adäquat umsetzen
+• die grundlegenden Regeln der Kommunikation (Anreden, Begrüssen, Duzen und
+Siezen usw.) in Alltagssituationen adäquat
+umsetzen
 
-108
+109
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalte
-
+•
 
 Hören
 
-
+•
 
 Lesen
 
-
+•
 
 Sprechen
 
-
+•
 
 Schreiben
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- einfache Texte verstehen und deren
+• einfache Texte verstehen und deren
 Inhalt wiedergeben
- einfache Anweisungen und Erklärungen
+• einfache Anweisungen und Erklärungen
 verstehen sowie Alltagsgesprächen
 folgen
- einfache Texte korrekt vorlesen
- sich kurz vorstellen und einfache
+• einfache Texte korrekt vorlesen
+• sich kurz vorstellen und einfache
 Alltagsgespräche führen
- kurze Texte verfassen (z.B. Postkarten
+• kurze Texte verfassen (z.B. Postkarten
 und Dialoge)
 
 3. Lerngebiet: Literatur und Kultur
 3.1 Grobinhalte
-
+•
 
 Lektüre
 
-
+•
 
 Civiltà italiana
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- einfache zeitgenössische Texte
+• einfache zeitgenössische Texte
 verstehen und deren Inhalt
 wiedergeben
- unterschiedliche Aspekte der
+• unterschiedliche Aspekte der
 italienischsprachigen Welt (Musik,
 Kunst, Architektur, Geographie, Land
 und Leute usw.) sich Kenntnisse
 aneignen
- den Inhalt ausgewählter Canzoni und
+• den Inhalt ausgewählter Canzoni und
 Filmsequenzen verstehen
 
 2. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
 1.1 Grobinhalte Grammatik
-
+•
 
 Weiterführende morphologische und
 syntaktische Strukturen und Regeln
 
 1.2 Grobinhalte Wortschatz
-
+•
 
 Grund- und Aufbauwortschatz
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- anspruchsvollere grammatikalische Kenntnisse
-anwenden
+• anspruchsvollere grammatikalische Kenntnisse anwenden
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- einfache Regeln der Wortbildung in die Praxis
-umsetzen
- Begriffe einfach umschreiben
- typische Redewendungen sinnvoll anwenden
+• einfache Regeln der Wortbildung in die
+Praxis umsetzen
+• Begriffe einfach umschreiben
+• typische Redewendungen sinnvoll anwenden
 
-109
+110
 
 1.3 Grobinhalte Sprachreflexion
-
+•
 
 Einführung in den Gebrauch von
 Hilfsmitteln
 
-
+•
 
 Wortfeldarbeit
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Wörterbücher kompetent benutzen
- semantische Strategien (Synonyme, Antonyme,
-Wortfamilien, usw.) zur Festigung und Erweiterung ihres Wortschatzes entwickeln und einsetzen
+• Wörterbücher kompetent benutzen
+• semantische Strategien (Synonyme, Antonyme, Wortfamilien, usw.) zur Festigung
+und Erweiterung ihres Wortschatzes entwickeln und einsetzen
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalte
-
+•
 
 Hören
 
-
+•
 
 Sprechen
 
-
+•
 
 Lesen
 
-
+•
 
 Schreiben
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- authentische Redebeiträge, Canzoni
+• authentische Redebeiträge, Canzoni
 bzw. Filme im Wesentlichen verstehen
- zunehmend zusammenhängend
+• zunehmend zusammenhängend
 sprechen, sich unterhalten und
 diskutieren
- kurze Referate zu ausgewählten
+• kurze Referate zu ausgewählten
 Themen halten
- den Inhalt von Büchern und Filmen
+• den Inhalt von Büchern und Filmen
 zusammenfassend wiedergeben und
 dazu Stellung nehmen
- Texte selbständig lesen und Sinn
+• Texte selbständig lesen und Sinn
 gebend vorlesen
- erste längere Texte verfassen
+• erste längere Texte verfassen
 
 3. Lerngebiet: Literatur und Kultur
 3.1 Grobinhalte
-
+•
 
 Literatur
 
-
+•
 
 Civiltà italiana
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die Handlungsstruktur sinnvoll gliedern
+• die Handlungsstruktur sinnvoll gliedern
 und erklären
- Figuren und ihre Beziehungen
+• Figuren und ihre Beziehungen
 analysieren
- unterschiedliche Aspekte der
+• unterschiedliche Aspekte der
 italienischsprachigen Welt (Musik,
 Kunst, Architektur, Geographie, Land
 und Leute usw.) sich Kenntnisse
 aneignen
- den Inhalt ausgewählter Canzoni und
+• den Inhalt ausgewählter Canzoni und
 Filmsequenzen verstehen
 
-110
+111
 
 3. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
 1.1 Grobinhalte Grammatik
-
+•
 
 Komplexere morphologische und
 syntaktische Strukturen und Regeln
 
 1.2 Grobinhalte Wortschatz
-
+•
 
 Aufbauwortschatz
 
 1.3 Grobinhalte Sprachreflexion
-
+•
 
 Stil und Register
 
-
+•
 
 Verwendung von Hilfsmitteln
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- grammatikalische Kenntnisse vertiefen
+• grammatikalische Kenntnisse vertiefen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Wortschatz erweitern und anwenden
+• Wortschatz erweitern und anwenden
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- gewisse Abweichungen von der Standardsprache erkennen
- sich notwendige Informationen aus verschiedenen Quellen beschaffen
+• gewisse Abweichungen von der Standardsprache erkennen
+• sich notwendige Informationen aus verschiedenen Quellen beschaffen
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalte
-
+•
 
 Hören
 
-
+•
 
 Sprechen
 
-
+•
 
 Lesen
 
-
+•
 
 Schreiben
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- den Gesprächen und Gedankengängen
+• den Gesprächen und Gedankengängen
 von Muttersprachlern folgen,
 Originalbeiträge (z. B. aus Funk und
 Fernsehen) verstehen
- sich in Diskussionen differenziert
+• sich in Diskussionen differenziert
 äussern
- Referate zu literarischen Werken sowie
+• Referate zu literarischen Werken sowie
 anderen Themen ( wie z. B. Kunst,
 Geschichte, Geografie Italiens) halten
- Texte aus verschiedenen Gattungen
+• Texte aus verschiedenen Gattungen
 lesen und verstehen
- sich selbstständig mit individuellen
+• sich selbstständig mit individuellen
 Lektüren auseinandersetzen
- erste Essais schreiben zu Themen aus
+• erste Essais schreiben zu Themen aus
 Gesellschaft, Politik Sport usw.
 
 3. Lerngebiet: Literatur und Kultur
 3.1 Grobinhalte
-
+•
 
 Literatur
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- sich selbstständig mit einem
+• sich selbstständig mit einem
 literarischen Werk des 20. und 21.
 
-111
+112
 
-
+•
+
+•
 
 Civiltà italiana
-
-
 
 Jahrhundert auseinandersetzen
 historisch und kulturell relevante
@@ -115230,108 +115558,109 @@ erarbeiten und sich kritisch dazu
 4. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
 1.1 Grobinhalte Grammatik
-
+•
 
 Komplexe morphologische und
 syntaktische Strukturen und Regeln
 
 1.2 Grobinhalte Wortschatz
-
+•
 
 Erweiterter Wortschatz
 
 1.3 Grobinhalte Sprachreflexion
-
+•
 
 Selbstkorrektur
 
-
+•
 
 Stil und Register
 
-
+•
 
 Sprachvergleich
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- selbstständig die Regeln der italienischen Sprache repetieren
+• selbstständig die Regeln der italienischen
+Sprache repetieren
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- ihren Wortschatz selbstständig festigen und
-vertiefen
+• ihren Wortschatz selbstständig festigen
+und vertiefen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Fehler in ihren Sprachstrukturen erkennen und
-verbessern
- lingua letteraria von lingua parlata unterscheiden
- Bezüge zu anderen Sprachen herstellen : „faux
-amis“, sprachverwandte Wörter und Strukturen
-erkennen
+• Fehler in ihren Sprachstrukturen erkennen
+und verbessern
+• lingua letteraria von lingua parlata unterscheiden
+• Bezüge zu anderen Sprachen herstellen :
+„faux amis“, sprachverwandte Wörter und
+Strukturen erkennen
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalte
-
-
+•
+•
 
 Hören
 Sprechen
 
-
+•
 
 Lesen
 
-
+•
 
 Schreiben
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- den Gesprächen und Gedankengängen
+• den Gesprächen und Gedankengängen
 von Muttersprachlern folgen (Radio-,
 Fernsehenbeiträge, Filme),
 Originalbeiträge verstehen und
 kommentieren
- sich in Diskussionen kritischdifferenziert äussern
- sich mittels individueller Lektüren
+• sich in Diskussionen kritischdifferenziert äussern
+• sich mittels individueller Lektüren
 selbstständig mit einem Thema
 auseinandersetzen (z. B. als
 Vorbereitung auf einen Theaterbesuch)
 
-112
+113
 
-
+•
 
 Aufsätze, Erörterungen, Kommentare
 verfassen
 
 3. Lerngebiet: Literatur und Kultur
 3.1 Grobinhalte
-
+•
 
 Literatur
 
-
+•
 
 Literaturgeschichte
 
-
+•
 
 Civiltà italiana
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- literarische Werke verschiedener
+• literarische Werke verschiedener
 Epochen (Trecento bis Moderne)
 analysieren und interpretieren
- historisch und kulturell relevante
+• historisch und kulturell relevante
 Themen (z. B. il Risorgimento, la Mafia)
 erarbeiten und sich kritisch dazu
 äussern
 
-113
+114
 
 Schwerpunktfach Italienisch
 STUNDENDOTATION
@@ -115357,129 +115686,130 @@ LERNGEBIETE UND FACHLICHE KOMPETENZEN
 3. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
 1.1 Grobinhalte Grammatik
-
+•
 
 Komplexe morphologische und
 syntaktische Strukturen und Regeln
 
 1.2 Grobinhalte Wortschatz
-
+•
 
 Aufbauwortschatz
 
 1.3 Grobinhalte Sprachreflexion
-
+•
 
 Stil und Register
 
-
+•
 
 Verwendung von Hilfsmitteln
 
-
+•
 
 Übersetzen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- vertiefte grammatikalische Kenntnisse anwenden
+• vertiefte grammatikalische Kenntnisse anwenden
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- Wortschatz erweitern und anwenden
+• Wortschatz erweitern und anwenden
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- gewisse Abweichungen von der Standardsprache erkennen und einordnen
- sich notwendige Informationen aus verschiedensten Quellen beschaffen
- ausgewählte Textpassagen in die Muttersprache/Zielsprache übersetzen
+• gewisse Abweichungen von der Standardsprache erkennen und einordnen
+• sich notwendige Informationen aus verschiedensten Quellen beschaffen
+• ausgewählte Textpassagen in die Muttersprache/Zielsprache übersetzen
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalte
-
+•
 
 Hören
 
-
+•
 
 Sprechen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- authentische, komplexe Redebeiträge (z.
-B. aus Funk und Fernsehen) und
-Gedankengänge von Muttersprachigen
-verstehen
- in Diskussionen klar und nuanciert die
+• authentische, komplexe Redebeiträge
+(z. B. aus Funk und Fernsehen) und
+Gedankengänge von
+Muttersprachigen verstehen
+• in Diskussionen klar und nuanciert die
 eigene Meinung vertreten
+• Vorträge zu literarischen und
 
-114
+115
 
-
-
+•
 
 Lesen
 
-
+•
 
 Schreiben
 
-
-
+•
+•
+•
 
-
-
-Vorträge zu literarischen und
 nichtliterarischen Werken sowie zu
 anderen Themen halten
-Texte verschiedener Gattungen (Theater,
-Prosa) lesen und verstehen
+Texte verschiedener Gattungen
+(Theater, Prosa) lesen und verstehen
 sich mittels individueller Lektüren
 selbstständig mit einem Thema
 auseinandersetzen
-Texte strukturiert, stilistisch angemessen
-und sprachlich korrekt schreiben
+Texte strukturiert, stilistisch
+angemessen und sprachlich korrekt
+schreiben
 
 3. Lerngebiet: Literatur und Kultur
 3.1 Grobinhalte
-
+•
 
 Literaturgeschichte
 
-
+•
 
 Literatur
 
-
+•
 
 Civiltà italiana
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- einen summarischen Überblick über die
-italienische Literaturgeschichte geben (u.
-a. le Tre Corone, la Commedia Goldoniana,
-il Romanticismo, il Verismo, il Primo ed il
+• einen summarischen Überblick über
+die italienische Literaturgeschichte
+geben (u. a. le Tre Corone, la
+Commedia Goldoniana, il
+Romanticismo, il Verismo, il Primo ed il
 Secondo Novecento)
- literarische Werke verschiedener Epochen
-analysieren und interpretieren. Stilmittel
-und rhetorische Figuren erkennen und ihre
+• literarische Werke verschiedener
+Epochen analysieren und
+interpretieren. Stilmittel und
+rhetorische Figuren erkennen und ihre
 Wirkung beschreiben
- historisch und kulturell relevante Themen
-(z. B. Nord-Süd-Problematik,
+• historisch und kulturell relevante
+Themen (z. B. Nord-Süd-Problematik,
 Jugendarbeitslosigkeit) erarbeiten und
 sich kritisch dazu äussern
 
 4. KLASSE
 1. Lerngebiet: Sprache und Sprachreflexion
 1.1 Grobinhalte Grammatik
-
+•
 
 Komplexe morphologische und
 syntaktische Strukturen und Regeln
 
 1.2 Grobinhalte Wortschatz
-
+•
 
 Wortschatz
 
@@ -115487,21 +115817,22 @@ Wortschatz
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- selbständig die Regeln der italienischen Sprache repetieren und vertiefen
+• selbständig die Regeln der italienischen
+Sprache repetieren und vertiefen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- ihren Wortschatz selbständig erweitern und
-vertiefen
+• ihren Wortschatz selbständig erweitern
+und vertiefen
 
 fachliche Kompetenzen
 
-115
+116
 
-
-
-
-
+•
+•
+•
+•
 
 Selbstkorrektur
 Stil und Register
@@ -115509,73 +115840,75 @@ Sprachvergleich
 Übersetzen
 
 Die Schülerinnen und Schüler können
- Fehler in ihren Sprachstrukturen erkennen und
-verbessern
- lingua letteraria von lingua parlata unterscheiden
- Bezüge zu anderen Sprachen herstellen : „faux
-amis“, sprachverwandte Wörter und Strukturen
-erkennen
- komplexere Textpassagen in die Zielsprache
-übersetzen
+• Fehler in ihren Sprachstrukturen erkennen
+und verbessern
+• lingua letteraria von lingua parlata unterscheiden
+• Bezüge zu anderen Sprachen herstellen :
+„faux amis“, sprachverwandte Wörter und
+Strukturen erkennen
+• komplexere Textpassagen in die Zielsprache übersetzen
 
 2. Lerngebiet: Kommunikation
 2.1 Grobinhalte
-
+•
 
 Hören
 
-
+•
 
 Sprechen
 
-
+•
 
 Lesen
 
-
+•
 
 Schreiben
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- authentische, komplexe Redebeiträge (z.
-B. aus Funk und Fernsehen) und Gedankengänge von Muttersprachigen verstehen
- in Diskussionen klar und nuanciert die eigene Meinung vertreten
- Vorträge zu literarischen und nichtliterarischen Werken sowie zu anderen Themen
-halten
- Texte verschiedener Gattungen (Theater,
-Prosa, Poesie) lesen und verstehen
- sich mittels individueller Lektüren selbstständig mit einem Thema auseinandersetzen
- Texte strukturiert, stilistisch angemessen
-und sprachlich korrekt schreiben
+• authentische, komplexe Redebeiträge
+(z. B. aus Funk und Fernsehen) und Gedankengänge von Muttersprachigen
+verstehen
+• in Diskussionen klar und nuanciert die
+eigene Meinung vertreten
+• Vorträge zu literarischen und nichtliterarischen Werken sowie zu anderen
+Themen halten
+• Texte verschiedener Gattungen (Theater, Prosa, Poesie) lesen und verstehen
+• sich mittels individueller Lektüren
+selbstständig mit einem Thema auseinandersetzen
+• Texte strukturiert, stilistisch angemessen und sprachlich korrekt schreiben
 
 3. Lerngebiet: Literatur und Kultur
 3.1 Grobinhalte
-
+•
 
 Literaturgeschichte
 
-
+•
 
 Literatur
 
-
+•
 
 Civiltà italiana
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- einen summarischen Überblick über die
-italienische Literaturgeschichte geben (u.
-a. le Tre Corone, la Commedia Goldoniana, il
-Romanticismo, il Verismo, il Primo ed il Secondo Novecento)
- literarische Werke verschiedener Epochen
-(Trecento bis Moderne) analysieren und interpretieren. Stilmittel und rhetorische Figuren erkennen und ihre Wirkung beschreiben
- historisch und kulturell relevante Themen
-(z. B. il Risorgimento, la Mafia) erarbeiten
-und sich kritisch dazu äussern
+• einen summarischen Überblick über
+die italienische Literaturgeschichte
+geben (u. a. le Tre Corone, la Commedia
+Goldoniana, il Romanticismo, il Verismo,
+il Primo ed il Secondo Novecento)
+• literarische Werke verschiedener Epochen (Trecento bis Moderne) analysieren und interpretieren. Stilmittel und
+rhetorische Figuren erkennen und ihre
+Wirkung beschreiben
+• historisch und kulturell relevante
+Themen (z. B. il Risorgimento, la Mafia)
+erarbeiten und sich kritisch dazu äussern
 
-116
+117
 
 Schwerpunktfach Latein
 STUNDENDOTATION
@@ -115597,13 +115930,13 @@ Wochenstunden
 6
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
-Im Lehrplan für das SPF Latein wird bewusst auf eine Verteilung der Module auf die Jahrgangsstufen
-verzichtet. Die Schülerinnen und Schüler der dritten und vierten Klasse werden gemeinsam in einem
-Modul unterrichtet, so dass sich die Module abwechselnd auf die dritte oder vierte Klasse verteilen
-können. Die Module dieses Lehrplans sind nicht in der Reihenfolge ihrer Behandlung im Unterricht
-aufgeführt, sondern sind als variabel einsetzbare Bausteine zu verstehen. Innerhalb eines Moduls
-sind die Inhalte nach unterschiedlichen Schwierigkeitsgraden differenziert. Genaueres zu dieser
-Differenzierung wird in den Fachrichtlinien festgehalten.
+Im Lehrplan für das SPF Latein wird bewusst auf eine Verteilung der Module auf die
+Jahrgangsstufen verzichtet. Die Schülerinnen und Schüler der dritten und vierten Klasse
+werden gemeinsam in einem Modul unterrichtet, so dass sich die Module abwechselnd
+auf die dritte oder vierte Klasse verteilen können. Die Module dieses Lehrplans sind nicht
+in der Reihenfolge ihrer Behandlung im Unterricht aufgeführt, sondern sind als variabel
+einsetzbare Bausteine zu verstehen. Innerhalb eines Moduls sind die Inhalte nach unterschiedlichen Schwierigkeitsgraden differenziert. Genaueres zu dieser Differenzierung
+wird in den Fachrichtlinien festgehalten.
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
@@ -115613,25 +115946,23 @@ fachliche Kompetenzen
 
 Die Schülerinnen und Schüler können
 
-1.1.1 Wortbildung und Umgang mit
-dem Wörterbuch
+1.1.1 Wortbildung und Umgang
+mit dem Wörterbuch
 
-
-
-
-
+•
+•
+•
+•
 
 die wichtigsten Prinzipien der Wortbildung an neuen Wörtern anwenden.
-Kriterien für die Zusamenstellung von Wortfamilien formulieren
-und Wortfamilien bilden.
-die Bedeutung unbekannter Wörter aufgrund ihrer Zugehörigkeit
-zu Wortfamilien erschliessen.
-das Wörterbuch zielgerichtet und auf den Kontext bezogen anwenden und schnell die dem Kontext entsprechende Bedeutung
-eines unbekannten Wortes finden.
+Kriterien für die Zusamenstellung von Wortfamilien formulieren und Wortfamilien bilden.
+die Bedeutung unbekannter Wörter aufgrund ihrer Zugehörigkeit zu Wortfamilien erschliessen.
+das Wörterbuch zielgerichtet und auf den Kontext bezogen
+anwenden und schnell die dem Kontext entsprechende Bedeutung eines unbekannten Wortes finden.
 
 1.1.2 Erweiterung des Wortschatzes
 
-
+•
 
 1.2. Umgang mit Texten
 
@@ -115639,68 +115970,67 @@ Die Schülerinnen und Schüler können
 
 1.2.1 Texterfassung
 
-
-
-
+•
+•
+•
 
 1.2.2 Textanalyse
 
-
-
+•
 
-sich einen lektürerelevanten Wortschatz für Dichtung und Prosa
-erarbeiten.
+sich einen lektürerelevanten Wortschatz für Dichtung und
+Prosa erarbeiten.
 
-aufgrund der Textsorte geeignete Texterschliessungsmethoden
-wählen und anwenden.
-mit geeigneten Methoden den inhaltlichen Aufbau eines Textes
-erschliessen und den Inhalt paraphrasieren.
-einen auf diese Weise erschlossenen Text zu anderen bekannten
-oder unbekannten Texten oder bildlichen Darstellungen in Bezug
-setzen.
-den sprachlichen Aufbau eines Textes herausarbeiten und seine
-syntaktischen Strukturen beschreiben.
-die bewusst gestaltete Kunstform lateinischer Texte erkennen und
+aufgrund der Textsorte geeignete Texterschliessungsmethoden wählen und anwenden.
+mit geeigneten Methoden den inhaltlichen Aufbau eines
+Textes erschliessen und den Inhalt paraphrasieren.
+einen auf diese Weise erschlossenen Text zu anderen bekannten oder unbekannten Texten oder bildlichen Darstellungen in Bezug setzen.
+den sprachlichen Aufbau eines Textes herausarbeiten und
+seine syntaktischen Strukturen beschreiben.
 
-117
+118
 
 Lerngebiete / Grobinhalte
 
-fachliche Kompetenzen
-beschreiben.
-
 1.2.3 Übersetzungstechnik
 
-
+fachliche Kompetenzen
+•
 
-
-
-
+die bewusst gestaltete Kunstform lateinischer Texte erkennen und beschreiben.
+
+•
+
+einen Text so übersetzen, dass die lateinische Syntax durch
+eine der deutschen Grammatik folgende Ausdrucksweise
+wiedergegeben wird.
+Übersetzungsvarianten eines Textes formulieren, sie miteinander vergleichen und sie inhaltlich und stilistisch beurteilen.
+ausgewählte deutsche Textstücke in grammatikalisch korrektes Latein übersetzen.
+ihren Wortschatz der deutschen Hochsprache durch die
+Übersetzung lateinischer Texte verfeinern und erweitern.
+
+•
+
+•
+•
 
 1.2.4 Deutung eines Textes
 
-
-
+•
+•
 
-
+•
 
-
+•
 
-einen Text so übersetzen, dass die lateinische Syntax durch eine
-der deutschen Grammatik folgende Ausdrucksweise wiedergegeben wird.
-Übersetzungsvarianten eines Textes formulieren, sie miteinander
-vergleichen und sie inhaltlich und stilistisch beurteilen.
-ausgewählte deutsche Textstücke in grammatikalisch korrektes
-Latein übersetzen.
-ihren Wortschatz der deutschen Hochsprache durch die Übersetzung lateinischer Texte verfeinern und erweitern.
-einen Text in seinen historischen Zusammenhang einbetten und
-seinen Aussagewert beurteilen.
-einen Text in die geistesgeschichtlichen Traditionen einbetten und
-die eigenständige Leistung des Autors vor dem Hintergrund literarischer Denkmuster beurteilen.
-einen Textinhalt in Bezug zu ihrer eigenen Lebenswelt setzen und
-die darin enthaltenen Erfahrungen und Blickwinkel mit den eigenen vergleichen.
-die den unterschiedlichen Erfahrungen und Blickwinkeln zugrundeliegenden Wertvorstellungen reflektieren und mit ihren eigenen
-konfrontieren.
+einen Text in seinen historischen Zusammenhang einbetten
+und seinen Aussagewert beurteilen.
+einen Text in die geistesgeschichtlichen Traditionen einbetten und die eigenständige Leistung des Autors vor dem Hintergrund literarischer Denkmuster beurteilen.
+einen Textinhalt in Bezug zu ihrer eigenen Lebenswelt setzen und die darin enthaltenen Erfahrungen und Blickwinkel
+mit den eigenen vergleichen.
+die den unterschiedlichen Erfahrungen und Blickwinkeln
+zugrundeliegenden Wertvorstellungen reflektieren und mit
+ihren eigenen konfrontieren.
 
 2. Thematische Arbeit
 2.1. Denken, Glauben, Handeln
@@ -115709,69 +116039,73 @@ Die Schülerinnen und Schüler können
 
 2.1.1 Denkformen, Denkschulen
 
-
+•
 
-
+•
 
-
+•
 
-
+•
 
 2.1.2 Naturverständnis, Selbstverständnis
 
-
+•
 
-
+Texte verschiedener philosophischer Schulen miteinander
+vergleichen und die darin beschriebenen Vorstellungen von
+Logik, Ethik, Physik verstehen und kommentieren.
+die Rezeption dieser philosophischen Schulen durch die
+Römer analysieren und vor dem Hintergrund der römischen
+Gesellschaft und ihrer Wertvorstellungen beurteilen.
+den durch die Ausbreitung des Christentums entstandenen
+Dualismus von Glauben und Denken beschreiben und seine
+Auswirkungen auf das Weltbild und Denken der mittelalterlichen Menschen darstellen.
+ihre eigenen Erfahrungen mit dem Dualismus von Glauben
+und Denken mit dem Gelernten in Verbindung bringen und
+dies bezogen auf ihre Lebenswirklichkeit reflektieren.
+die in lateinischen Texten entworfenen Modelle und Vorstellungen über den Platz des Menschen im Kosmos und
+sein Vehältnis zur Natur beschreiben, erklären und beurteilen.
 
-Texte verschiedener philosophischer Schulen miteinander vergleichen und die darin beschriebenen Vorstellungen von Logik, Ethik,
-Physik verstehen und kommentieren.
-die Rezeption dieser philosophischen Schulen durch die Römer
-analysieren und vor dem Hintergrund der römischen Gesellschaft
-und ihrer Wertvorstellungen beurteilen.
-den durch die Ausbreitung des Christentums entstandenen Dualismus von Glauben und Denken beschreiben und seine Auswirkungen auf das Weltbild und Denken der mittelalterlichen Menschen darstellen.
-ihre eigenen Erfahrungen mit dem Dualismus von Glauben und
-Denken mit dem Gelernten in Verbindung bringen und dies bezogen auf ihre Lebenswirklichkeit reflektieren.
-die in lateinischen Texten entworfenen Modelle und Vorstellungen
-über den Platz des Menschen im Kosmos und sein Vehältnis zur
-Natur beschreiben, erklären und beurteilen.
-die Rolle von Religion und Mythos in diesen Vorstellungen analysieren und darstellen.
-
-118
+119
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
-
+•
+•
 
-
+•
 
 2.1.3 Möglichkeiten und Grenzen
 menschlichen Handelns
 
-
+•
 
-
+•
 
-
+•
 
-darstellen, wie Menschen aufgrund ihrer Vorstellungen über ihren
-Platz im Kosmos einen Lebenssinn ableiten und für sich Lebensziele definieren.
-bei besonderem Interesse der Lerngruppe: Formen menschlicher
-Selbstwahrnehmung und die ihr entsprechenden Selbstbilder und
-Formen menschlicher Selbstbetrachtung erläutern, in Bezug zu ihren eigenen Daseinsvorstellungen setzen und auf dem Hintergrund
-von Religion und gesellschaftlichen Wertvorstellungen reflektieren.
-Sinn und Zweck gesetzlicher, gesellschaftlicher und religiöser
-Normierungen und Wertsetzungen beschreiben und die sich
-dadurch ergebenden Chancen und Probleme für menschliches
-Handeln erörtern und reflektieren.
-darlegen, wie Einzelpersonen oder Gruppen versuchen, andere
-zum Handeln für ihre eigenen Interessen zu bringen und wie unter
-diesen Umständen selbstbestimmtes Handeln aussehen kann.
-beschreiben, wie Denkmuster einerseits, Glaubens- und Wertvorstellungen andererseits Handlungen im familiären, sozialen oder
-gesellschaftlich-politischen Kontext beeinflussen und prägen, aber
-auch verunmöglichen.
+die Rolle von Religion und Mythos in diesen Vorstellungen
+analysieren und darstellen.
+darstellen, wie Menschen aufgrund ihrer Vorstellungen
+über ihren Platz im Kosmos einen Lebenssinn ableiten und
+für sich Lebensziele definieren.
+bei besonderem Interesse der Lerngruppe: Formen menschlicher Selbstwahrnehmung und die ihr entsprechenden
+Selbstbilder und Formen menschlicher Selbstbetrachtung
+erläutern, in Bezug zu ihren eigenen Daseinsvorstellungen
+setzen und auf dem Hintergrund von Religion und gesellschaftlichen Wertvorstellungen reflektieren.
+Sinn und Zweck gesetzlicher, gesellschaftlicher und religiöser Normierungen und Wertsetzungen beschreiben und die
+sich dadurch ergebenden Chancen und Probleme für
+menschliches Handeln erörtern und reflektieren.
+darlegen, wie Einzelpersonen oder Gruppen versuchen,
+andere zum Handeln für ihre eigenen Interessen zu bringen
+und wie unter diesen Umständen selbstbestimmtes Handeln
+aussehen kann.
+beschreiben, wie Denkmuster einerseits, Glaubens- und
+Wertvorstellungen andererseits Handlungen im familiären,
+sozialen oder gesellschaftlich-politischen Kontext beeinflussen und prägen, aber auch verunmöglichen.
 
-119
+120
 
 Grundlagenfach Mathematik
 STUNDENDOTATION
@@ -115796,8 +116130,9 @@ Wochenstunden
 4
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
-Die basalen fachlichen Kompetenzen für allgemeine Studierfähigkeit in Mathematik vom 17. März 2016 gemäss
-Anhang zum Rahmenlehrplan der EDK für die Maturitätsschulen vom 9. Juni 1994 sind kursiv und blau markiert.
+Die basalen fachlichen Kompetenzen für allgemeine Studierfähigkeit in Mathematik vom 17.
+März 2016 gemäss Anhang zum Rahmenlehrplan der EDK für die Maturitätsschulen vom 9. Juni
+1994 sind kursiv und blau markiert.
 Allgemeine Bildungsziele
 Grobinhalte
 
@@ -115810,37 +116145,38 @@ Die Schülerinnen und Schüler können
 
 Beschreibung von Modellen
 
-
+•
 
-mit eigenen Worten einfache mathematische Begriffe (z.B. die Wurzel, der Logarithmus zu einer bestimmten Basis, allgemeiner Funktionsbegriff, Gleichung, das Integral, Zufallsexperiment) und mathematische Zusammenhänge stringent definieren oder beschreiben.
+mit eigenen Worten einfache mathematische Begriffe (z.B. die Wurzel,
+der Logarithmus zu einer bestimmten Basis, allgemeiner Funktionsbegriff, Gleichung, das Integral, Zufallsexperiment) und mathematische
+Zusammenhänge stringent definieren oder beschreiben.
 
-
+•
 
-einfache Beweise (z.B. Existenz unendlich vieler Primzahlen, Strahlensätze, geometrische oder zahlentheoretische Sätze) und logische Argumentationen (z.B. Negation
-einer Aussage) nachvollziehen.
+einfache Beweise (z.B. Existenz unendlich vieler Primzahlen, Strahlensätze, geometrische oder zahlentheoretische Sätze) und logische Argumentationen (z.B. Negation einer Aussage) nachvollziehen.
 
-
+•
 
-anhand eines Gegenbeispiels zeigen, dass eine Aussage falsch ist und wissen, dass
-ein Beispiel nicht ausreichend ist, um eine Aussage zu beweisen.
+anhand eines Gegenbeispiels zeigen, dass eine Aussage falsch ist und
+wissen, dass ein Beispiel nicht ausreichend ist, um eine Aussage zu beweisen.
 
-
+•
 
 Wenn-Dann-Aussagen korrekt interpretieren.
 
-
+•
 
-das Prinzip einer Schlussfolgerung Voraussetzung-Behauptung-Beweis an einfachen
-Beispielen erläutern.
+das Prinzip einer Schlussfolgerung Voraussetzung-Behauptung-Beweis
+an einfachen Beispielen erläutern.
 
-
+•
 
-die Mathematik als Basis zur Erstellung eines wissenschaftlichen Modells erkennen.
+die Mathematik als Basis zur Erstellung eines wissenschaftlichen Modells
+erkennen.
 
-
+•
 
-zwischen Voraussetzungen, Folgerungen und Voraussagen eines wissenschaftlichen
-Modells unterscheiden.
+zwischen Voraussetzungen, Folgerungen und Voraussagen eines wissenschaftlichen Modells unterscheiden.
 
 1. KLASSE
 1. Zahlen
@@ -115851,108 +116187,111 @@ fachliche Kompetenzen
 1.1 Zahlbereiche
 
 Die Schülerinnen und Schüler können
-
+•
 
-Resultate mit Überschlagsrechnungen schätzen, mit sinnvoller Genauigkeit angeben
-und auf Plausibilität prüfen.
+Resultate mit Überschlagsrechnungen schätzen, mit sinnvoller Genauigkeit angeben und auf Plausibilität prüfen.
 
-
+•
 
-natürliche, ganze, rationale, irrationale und reelle Zahlen erkennen und unterscheiden
+natürliche, ganze, rationale, irrationale und reelle Zahlen erkennen und
+unterscheiden
 
-
+•
 
 einfache Kopfrechnungen ausführen und beherrschen die Klammerregeln.
 
-
+•
 
 einfache Rechnungen mit Brüchen (+,-,∙,÷) durchführen.
 
-
+121
+
+1. Zahlen
+•
 
 einfache Prozentaufgaben lösen und den direkten Dreisatz anwenden.
 
-
+•
 
-einfache logische Argumentationen über natürliche, ganze, rationale, irrationale und
+einfache logische Argumentationen über natürliche, ganze, rationale,
+irrationale und reelle Zahlen (z.B. Teilbarkeit, gerade/ungerade, grösser/kleiner) führen.
 
-120
-
-1. Zahlen
-reelle Zahlen (z.B. Teilbarkeit, gerade/ungerade, grösser/kleiner) führen.
-
+•
 
 einfache mathematische Symbole korrekt verwenden.
 
 2. Funktionen
 2.1 Begriff der Funktion
 
+Die Schülerinnen und Schüler können
+•
+
+erklären, was man unter einer Funktion versteht, und verwenden insbesondere die Notation y=f(x) korrekt.
+
+•
+
+unterschiedliche Schreibweisen von Funktionszuordnungen benützen
+
+•
+
+das zweidimensionale kartesische Koordinatensystem korrekt benutzen.
+
+•
+
 2.2.1 Lineare Funktionen
 
 2.2.2 Quadratische Funktionen
 
-Die Schülerinnen und Schüler können
-
+Funktionen auswerten und eine Funktion graphisch darstellen (mit Hilfe
 
-erklären, was man unter einer Funktion versteht, und verwenden insbesondere die
-Notation y=f(x) korrekt.
+einer Wertetabelle).
 
-
+•
 
-unterschiedliche Schreibweisen von Funktionszuordnungen benützen
+die Termdarstellung einer Funktion anhand des Graphen rekonstruieren
+(nur in einfachen Fällen).
 
-
+•
 
-das zweidimensionale kartesische Koordinatensystem korrekt benutzen.
+einfache Merkmale eines Graphen erkennen und benennen (Nullstellen,
+y-Achsenabschnitt, Positivität/Negativität, Monotonie, Symmetrien oder
+Extrema).
 
-
-
-Funktionen auswerten und eine Funktion graphisch darstellen (mit Hilfe einer
-Wertetabelle).
-
-
-
-die Termdarstellung einer Funktion anhand des Graphen rekonstruieren (nur in
-einfachen Fällen).
-
-
-
-einfache Merkmale eines Graphen erkennen und benennen (Nullstellen, yAchsenabschnitt, Positivität/Negativität, Monotonie, Symmetrien oder Extrema).
-
-
+•
 
 lineare Funktionen grafisch darstellen
 
-
+•
 
 die Steigung und den y-Achsenabschnitt einer Geraden angeben
 
-
+•
 
-die Gleichung der Geraden aufstellen, wenn zwei Punkte oder ein Punkt und die
-Steigung gegeben sind
+die Gleichung der Geraden aufstellen, wenn zwei Punkte oder ein Punkt
+und die Steigung gegeben sind
 
-
+•
 
 Schnittpunkte von Geraden bestimmen
 
-
+•
 
 die direkte und die indirekte Proportionalität erkennen.
 
-
+•
 
 quadratische Funktionen grafisch darstellen
 
-
+•
 
 den Scheitelpunkt und die Nullstellen einer Parabel bestimmen
 
-
+•
 
 die Gleichungen verschobener und gespiegelter Parabeln aufstellen
 
 3. Gleichungen
+
 3.1 Gleichungen allgemein
 
 3.1.1 Lineare Gleichungen
@@ -115960,96 +116299,96 @@ die Gleichungen verschobener und gespiegelter Parabeln aufstellen
 3.1.2 Quadratische Gleichungen
 
 Die Schülerinnen und Schüler können
-
+•
 
 erklären, was man unter einer Lösung einer Gleichung (auch mit mehreren Unbekannten) versteht und Lösungen rechnerisch nachprüfen.
 
-
+•
 
 verschiedene Typen von Gleichungen unterscheiden.
 
-
+•
 
-geeignete in Texten vorliegende Problemstellungen durch Gleichungen formalisieren
-und lösen.
+geeignete in Texten vorliegende Problemstellungen durch Gleichungen
+formalisieren und lösen.
 
-
+•
 
 lineare Gleichungen lösen.
 
-
+•
 
 in Texten vorliegende Problemstellungen durch Gleichungen formalisieren.
 
-
+•
 
 erklären, was eine quadratische Gleichung ist
 
-
+•
 
 die Auflösungsformel für quadratische Gleichungen anwenden
 
-
+•
 
 die Anzahl der Lösungen einer quadratischen Gleichung bestimmen
 
-
-
-einen quadratischen Term in Linearfaktoren zerlegen
-
-
-
-die Lösung der quadratischen Gleichung in Zusammenhang mit den Nullstellen
-der quadratischen Funktion bringen
-
-121
+122
 
 3.2 Lineare Gleichungssysteme
 
-
+•
+
+einen quadratischen Term in Linearfaktoren zerlegen
+
+•
+
+die Lösung der quadratischen Gleichung in Zusammenhang mit den
+Nullstellen der quadratischen Funktion bringen
+
+•
 
 quadratische Gleichungen äquivalent umformen
 
-
+•
 
 einfache Wurzelgleichungen lösen
 
-
+•
 
-quadratische Gleichungen mit verschiedenen Methoden lösen (Faktorzerlegung,
-Auflösungsformel) und diese miteinander vergleichen in Bezug auf ihre Effizienz.
+quadratische Gleichungen mit verschiedenen Methoden lösen (Faktorzerlegung, Auflösungsformel) und diese miteinander vergleichen in
+Bezug auf ihre Effizienz.
 
-
+•
 
-einfache Gleichungen mit Wurzel- und Bruchtermen lösen und Scheinlösungen
-erkennen.
+einfache Gleichungen mit Wurzel- und Bruchtermen lösen und Scheinlösungen erkennen.
 
-
+•
 
-lineare 2x2 und 3x3 Gleichungssysteme mit verschiedene Methoden lösen (z.B.
-Gleichsetzungsmethode, Substitutionsmethode, Additionsmethode) und diese miteinander vergleichen.
+lineare 2x2 und 3x3 Gleichungssysteme mit verschiedene Methoden
+lösen (z.B. Gleichsetzungsmethode, Substitutionsmethode, Additionsmethode) und diese miteinander vergleichen.
 
-
+•
 
-lineare Gleichungssysteme mit zwei und drei Unbekannten auflösen und diese
-geometrisch interpretieren und ihre Lösungsmengen graphisch darstellen.
+lineare Gleichungssysteme mit zwei und drei Unbekannten auflösen
+und diese geometrisch interpretieren und ihre Lösungsmengen graphisch darstellen.
 
-
+•
 
 die Lösbarkeit von linearen Gleichungssystemen untersuchen
 
-
+•
 
-erklären, was man unter einer Lösung eines Gleichungssystems versteht und Lösungen rechnerisch nachprüfen.
+erklären, was man unter einer Lösung eines Gleichungssystems versteht
+und Lösungen rechnerisch nachprüfen.
 
-
+•
 
-das Prinzip der Elimination von Unbekannten in Gleichungssystemen erläutern.
+das Prinzip der Elimination von Unbekannten in Gleichungssystemen
+erläutern.
 
-
+•
 
-geeignete in Texten vorliegende Problemstellungen durch lineare Gleichungssysteme
-formalisieren und lösen.
+geeignete in Texten vorliegende Problemstellungen durch lineare Gleichungssysteme formalisieren und lösen.
 
 4. Geometrie
 4.1 Ähnlichkeit / Strahlensätze
@@ -116057,102 +116396,104 @@ formalisieren und lösen.
 4.2 Trigonometrie (1.Teil)
 
 Die Schülerinnen und Schüler können
-
+•
 
-die bestimmenden Elemente einer zentrischen Streckung (ZS) nennen und aus
-einer ZS entstehende Abbildungen konstruieren
+die bestimmenden Elemente einer zentrischen Streckung (ZS) nennen
+und aus einer ZS entstehende Abbildungen konstruieren
 
-
+•
 
 die Strahlensätze in typischen Situationen anwenden
 
-
+•
 
-Kongruenzsätze und Ähnlichkeitssätze benennen und in typischen Situationen
-anwenden
+Kongruenzsätze und Ähnlichkeitssätze benennen und in typischen
+Situationen anwenden
 
-
+•
 
 ähnliche Figuren erkennen
 
-
+•
 
 in entsprechenden geometrischen Figuren die Strahlensätze oder Ähnlichkeit erkennen und anwenden.
 
-
+•
 
 den Unterschied zwischen Ähnlichkeit und Kongruenz erklären.
 
-
+•
 
 den Satz des Pythagoras erklären und anwenden.
 
-
+•
 
 den Unterschied zwischen Winkel und Bogenmass erklären.
 
-
+•
 
-Seitenlängen und Winkel von beliebigen Dreiecken berechnen (Sinus- und Kosinussatz).
+Seitenlängen und Winkel von beliebigen Dreiecken berechnen (Sinusund Kosinussatz).
 
-
+•
 
 Winkel im Gradmass und im Bogenmass messen und sicher damit umgehen.
 
-
+•
 
-die trigonometrischen Funktionen im rechtwinkligen Dreieck erklären und definieren
-sowie Längen und Winkel im Dreieck berechnen.
+die trigonometrischen Funktionen im rechtwinkligen Dreieck erklären
+und definieren sowie Längen und Winkel im Dreieck berechnen.
 
-
+•
 
 den Begriff des Vektors erklären.
 
-
+•
 
-einen Vektor des ℝ2 bzw. ℝ3 als geordnetes Zahlenpaar bzw. Zahlentripel verstehen
+einen Vektor des ℝ2 bzw. ℝ3 als geordnetes Zahlenpaar bzw. Zahlentri-
 
 6. Vektorgeometrie
 6.1 Vektoren (1. Teil)
 
-und geometrisch in der Ebene bzw. im Raum deuten.
-
+123
 
-die Norm eines Vektors im ℝ2 bzw. ℝ3 berechnen und geometrisch deuten.
+pel verstehen und geometrisch in der Ebene bzw. im Raum deuten.
+•
 
-
+die Norm eines Vektors im ℝ2 bzw. ℝ3 berechnen und geometrisch
 
-Vektoren im ℝ2 bzw. ℝ3 rechnerisch wie geometrisch addieren und subtrahieren.
+deuten.
+•
 
-
+Vektoren im ℝ2 bzw. ℝ3 rechnerisch wie geometrisch addieren und
+subtrahieren.
 
-Vektoren des ℝ2 bzw. ℝ3 mit einem Skalar multiplizieren und das Resultat geomet-
+•
 
-122
+Vektoren des ℝ2 bzw. ℝ3 mit einem Skalar multiplizieren und das Resultat geometrisch deuten.
 
-risch deuten.
-
+•
 
-einen Vektor im ℝ2 rechnerisch und geometrisch als Linearkombination zweier
-vorgegebenen Vektoren darstellen.
+einen Vektor im ℝ2 rechnerisch und geometrisch als Linearkombination
+
+zweier vorgegebenen Vektoren darstellen.
 
 6.2 Anwendungen
 
-
+•
 
-in der Ebene einfache vektorielle Grössen, wie etwa Kräfte, in Teilgrössen zerlegen
-bzw. zu einer Gesamtgrösse addieren.
+in der Ebene einfache vektorielle Grössen, wie etwa Kräfte, in Teilgrössen zerlegen bzw. zu einer Gesamtgrösse addieren.
 
-
+•
 
-Vektoren rechnerisch und grafisch addieren, subtrahieren und mit einer Zahl
-multiplizieren.
+Vektoren rechnerisch und grafisch addieren, subtrahieren und mit einer
+Zahl multiplizieren.
 
-
+•
 
-Vektoren rechnerisch und grafisch nach vorgegebenen Richtungen zerlegen.
+Vektoren rechnerisch und grafisch nach vorgegebenen Richtungen
+zerlegen.
 
-
+•
 
 den Abstand zwischen zwei Punkten im ℝ2 bzw. ℝ3 berechnen.
 
@@ -116166,245 +116507,241 @@ fachliche Kompetenzen
 1.2 Zahlenfolgen
 
 Die Schülerinnen und Schüler können
-
+•
 
 die explizite und die rekursive Definition einiger Zahlenfolgen aufschreiben
 
-
+•
 
 Summenzeichen benutzen und damit eine Reihe beschreiben
 
-
+•
 
-arithmetische Folgen erster Ordnung den linearen Funktionen zuordnen sowie
+arithmetische Folgen erster Ordnung den linearen Funktionen zuordnen
+sowie ihre Glieder und Teilsummen berechnen
+
+•
+
+geometrische Folgen den exponentiellen Funktionen zuordnen sowie
 ihre Glieder und Teilsummen berechnen
 
-
+•
 
-geometrische Folgen den exponentiellen Funktionen zuordnen sowie ihre Glieder
-und Teilsummen berechnen
+Folgen und Reihen in der Geometrie, bei Wachstumsprozessen und in
+der Finanzmathematik anwenden
 
-
-
-Folgen und Reihen in der Geometrie, bei Wachstumsprozessen und in der Finanzmathematik anwenden
-
-
+•
 
 die Korrektheit einer Formel für eine gegebene Folge überprüfen.
 
-
+•
 
 in einfachen Beispielen die Konvergenz bzw. Divergenz einer Zahlenfolge erkennen.
 
-
+•
 
-Zahlenfolgen, welche eine lineare bzw. exponentielle Entwicklung zeigen, erkennen
-und unterscheiden.
+Zahlenfolgen, welche eine lineare bzw. exponentielle Entwicklung zeigen, erkennen und unterscheiden.
 
 2. Funktionen
+
+124
+
 2.1 Begriff der Funktion
-
-Die Schülerinnen und Schüler können
-
-
-erklären, welche formalen Veränderungen des Funktionsterms welche Veränderungen des Graphen nach sich ziehen.
-
-123
 
 2.2.3 Potenzfunktionen
 
 2.2.4 Exponential und Logarithmusfunktionen
 
-
+Die Schülerinnen und Schüler können
+•
+
+erklären, welche formalen Veränderungen des Funktionsterms welche
+Veränderungen des Graphen nach sich ziehen.
+
+•
 
 die Potenzgesetze (in einfachen Beispielen) anwenden
 
-
+•
 
 mit natürlichen und ganzen Exponenten rechnen
 
-
+•
 
 die Wirkung von rationalen Exponenten in Potenzen erklären
 
-
+•
 
 Potenzfunktionen an ihrer grafischen Darstellung erkennen
 
-
+•
 
 Umkehrfunktionen bestimmen
 
-
+•
 
-die Beziehung der Graphen einer Funktion und ihrer Umkehrfunktion erklären
+die Beziehung der Graphen einer Funktion und ihrer Umkehrfunktion
+erklären
 
-
+•
 
 den Logarithmus definieren
 
-
+•
 
 die Logarithmengesetze (in einfachen Beispielen) anwenden
 
-
+•
 
 Exponential- und Logarithmusfunktion grafisch darstellen
 
-
+•
 
-Funktionsgleichungen für das exponentielle Wachstum und den exponentiellen
-Zerfall aufstellen
+Funktionsgleichungen für das exponentielle Wachstum und den exponentiellen Zerfall aufstellen
 
-
+•
 
 lineare und exponentielle Wachstums- und Zerfallsprozesse unterscheiden
 
-
+•
 
 erklären, wie die Eulersche Zahl definiert ist und wann sie benutzt wird
 
-
+•
 
 Exponential- und Logarithmusgleichungen lösen.
 
-
+•
 
-funktionale Zuordnungen (lineare Funktion, quadratische Funktion, Potenzfunktion,
-Polynomfunktion, Exponentialfunktion, Logarithmusfunktion, trigonometrische
-Funktion) erkennen, typisieren und rechnerisch bearbeiten.
+funktionale Zuordnungen (lineare Funktion, quadratische Funktion,
+Potenzfunktion, Polynomfunktion, Exponentialfunktion, Logarithmusfunktion, trigonometrische Funktion) erkennen, typisieren und rechnerisch bearbeiten.
 
 3. Gleichungen
 3.1 Gleichungen
 
 Die Schülerinnen und Schüler können
-
+•
 
 einfache Exponential- und Logarithmusgleichungen lösen.
 
-
+•
 
 einfache trigonometrische Gleichungen lösen.
 
-
+•
 
-geeignete in Texten vorliegende Problemstellungen durch Gleichungen formalisieren
-und lösen
+geeignete in Texten vorliegende Problemstellungen durch Gleichungen
+formalisieren und lösen
 
 4. Geometrie
 4.2 Trigonometrie (2.Teil)
 
 Die Schülerinnen und Schüler können
-
+•
 
 die trigonometrischen Funktionen am Einheitskreis definieren
 
-
+•
 
 die verallgemeinerten trigonometrischen Funktionen kennen
 
-
+•
 
 die Additionstheoreme anwenden
 
-
+•
 
-die Darstellung der trigonometrischen Funktionswerte am Einheitskreis (als Koordinaten) erklären.
+die Darstellung der trigonometrischen Funktionswerte am Einheitskreis
+(als Koordinaten) erklären.
 
-
+•
 
 die trigonometrischen Funktionswerte für spezielle Winkel ohne Hilfsmittel berechnen.
 
-
+•
 
-die Beziehungen 𝑠𝑖𝑛2 (𝑥) + 𝑐𝑜𝑠 2 (𝑥) = 1 und 𝑡𝑎𝑛(𝑥) =
+die Beziehungen 𝑠𝑠𝑠𝑠𝑛𝑛2 (𝑥𝑥) + 𝑐𝑐𝑐𝑐𝑠𝑠 2 (𝑥𝑥) = 1 und 𝑡𝑡𝑡𝑡𝑡𝑡(𝑥𝑥) = 𝑐𝑐𝑐𝑐𝑐𝑐(𝑥𝑥) erklären und
+in entsprechenden Situationen anwenden.
 
-𝑠𝑖𝑛(𝑥)
-𝑐𝑜𝑠(𝑥)
+𝑠𝑠𝑠𝑠𝑠𝑠(𝑥𝑥)
 
-erklären und in
+125
 
-entsprechenden Situationen anwenden.
-
+4. Geometrie
+•
 
-die trigonometrischen Funktionen für beliebige Winkel graphisch darstellen und ihre
-Periodizität erklären.
+die trigonometrischen Funktionen für beliebige Winkel graphisch darstellen und ihre Periodizität erklären.
 
-
+•
 
-den Zusammenhang zwischen der Definition am Einheitskreis und den Graphen der
-trigonometrischen Funktionen erklären.
-
-124
+den Zusammenhang zwischen der Definition am Einheitskreis und den
+Graphen der trigonometrischen Funktionen erklären.
 
 5. Analysis
 5.1 Grenzwerte
 
 Die Schülerinnen und Schüler können
-
+•
 
 mit der Notation des Limes umgehen
 
-
+•
 
-an Beispielen erklären, dass die Summe unendlich vieler Summanden endlich sein
-kann
+an Beispielen erklären, dass die Summe unendlich vieler Summanden
+endlich sein kann
 
-
+•
 
 die Grenzwerte einiger konvergenter Zahlenfolgen bestimmen
 
-
+•
 
-den Grenzwert einer konvergenten Zahlenfolge als diejenige Zahl verstehen, welcher
-sich die Folgenglieder beliebig genau annähern.
+den Grenzwert einer konvergenten Zahlenfolge als diejenige Zahl verstehen, welcher sich die Folgenglieder beliebig genau annähern.
 
-
+•
 
 einfache divergente Zahlenfolgen erkennen.
 
 6. Vektorgeometrie
 6.1 Vektoren
 
+Die Schülerinnen und Schüler können
+•
+
 6.2 Anwendungen
 
-Die Schülerinnen und Schüler können
-
+•
 
 das Skalarprodukt zweier Vektoren im ℝ2 bzw. ℝ3 berechnen.
-
-
-
 mit Hilfe von Vektoren Punkte, Geraden beschreiben
 
-
+•
 
 dreidimensionale Darstellungen interpretieren
 
-
+•
 
 die gegenseitige Lage von Geraden beschreiben
 
-
+•
 
 Schnittpunkte und Schnittwinkel von Geraden berechnen
 
-
+•
 
 das vektorielle Produkt definieren und berechnen
 
-
+•
 
 Flächeninhalte von räumlichen Dreiecken berechnen
 
-
+•
 
 Einfache Rauminhalte berechnen
 
-
+•
 
-den Winkel zwischen zwei Vektoren des ℝ2 bzw. ℝ3 mit Hilfe des Skalarprodukts
-berechnen.
+den Winkel zwischen zwei Vektoren des ℝ2 bzw. ℝ3 mit Hilfe des Skalarprodukts berechnen.
 
 3. KLASSE
 5. Analysis
@@ -116418,165 +116755,160 @@ Die Schülerinnen und Schüler können
 
 5.2.1 Begriff der Ableitung
 
-
+•
 
 Grenzwerte von Funktionen berechnen
 
-
+•
 
 Grenzwerte von Differenzenquotienten bestimmen
 
-
+•
 
 die Ableitung als momentane Änderungsrate erklären
 
-
+•
 
-die Ableitung als Differentialquotient, d.h. als Grenzwert von Differenzenquotienten,
-definieren.
+die Ableitung als Differentialquotient, d.h. als Grenzwert von Differenzenquotienten, definieren.
 
-
+126
 
-die Ableitung als Tangentensteigung, d.h. als Grenzwert von Sekantensteigungen,
-interpretieren und erklären.
+•
 
-
+die Ableitung als Tangentensteigung, d.h. als Grenzwert von Sekantensteigungen, interpretieren und erklären.
 
-die Ableitungen elementarer Funktionen, wie etwa 𝑥 𝑛 , 𝑥 −𝑛 , 𝑒 𝑥 , 𝑙𝑛(𝑥), 𝑠𝑖𝑛(𝑥) oder
-𝑐𝑜𝑠(𝑥) angeben.
+•
 
-
+die Ableitungen elementarer Funktionen, wie etwa 𝑥𝑥 𝑛𝑛 , 𝑥𝑥 −𝑛𝑛 , 𝑒𝑒 𝑥𝑥 , 𝑙𝑙𝑙𝑙(𝑥𝑥),
+𝑠𝑠𝑠𝑠𝑠𝑠(𝑥𝑥) oder 𝑐𝑐𝑐𝑐𝑐𝑐(𝑥𝑥) angeben.
 
-die Summen-, Faktor-, Produkt-, Quotienten- und Kettenregel auf einfache Funktionen
-anwenden.
+•
 
-
+die Summen-, Faktor-, Produkt-, Quotienten- und Kettenregel auf einfache Funktionen anwenden.
 
-Polynome 𝑎𝑛 𝑥 𝑛 + ⋯ + 𝑎1 𝑥 + 𝑎0 mit Hilfe der Summen- und der Faktorregel ablei-
+•
 
-125
+Polynome 𝑎𝑎𝑛𝑛 𝑥𝑥 𝑛𝑛 + ⋯ + 𝑎𝑎1 𝑥𝑥 + 𝑎𝑎0 mit Hilfe der Summen- und der Faktorregel ableiten.
 
-ten.
-
+•
+•
+5.2.2 Rechnen mit Ableitungen (1.Teil)
 
-die allgemeine Exponentialfunktion 𝑎 𝑥 = 𝑒 𝑙𝑛(𝑎) 𝑥 mit Hilfe der Kettenregel ableiten.
-
-
-
+die allgemeine Exponentialfunktion 𝑎𝑎 𝑥𝑥 = 𝑒𝑒 𝑙𝑙𝑙𝑙(𝑎𝑎) 𝑥𝑥 mit Hilfe der Kettenregel
+ableiten.
 Tangenten an Funktionsgraphen bestimmen.
 
-
+•
 
 Ableitungen mit Hilfe von Differentialquotienten berechnen
 
-
+•
 
-den Zusammenhang zwischen dem Graphen einer Funktion und dem Graphen ihrer
-Ableitungsfunktion verstehen
+den Zusammenhang zwischen dem Graphen einer Funktion und dem
+Graphen ihrer Ableitungsfunktion verstehen
 
-
+•
 
 die Ableitungsregeln anwenden
 
-
+•
 
-die Gleichung einer Tangente und einer Normalen an einen Funktionsgraphen
-aufstellen
+die Gleichung einer Tangente und einer Normalen an einen Funktionsgraphen aufstellen
 
-
+•
 
 ganzrationale Funktionen erkennen
 
-
+•
 
-die notwendigen und hinreichenden Bedingungen für relative Extrema und Wendepunkte von Funktionsgraphen anwenden
+die notwendigen und hinreichenden Bedingungen für relative Extrema
+und Wendepunkte von Funktionsgraphen anwenden
 
-
+•
 
 Funktionsgleichungen aus gegebenen Bedingungen bestimmen
 
-
+•
 
 die Kurvendiskussion durchführen
 
-
+•
 
-den Unterschied zwischen algebraischen und nummerischen Lösungsverfahren
-erklären
+den Unterschied zwischen algebraischen und nummerischen Lösungsverfahren erklären
 
-
+•
 
 Optimierungsaufgaben lösen
 
 5.3.1 Begriff des Integrals
 
-
+•
 
 das bestimmte Integral als Grenzwert einer Summe erkennen
 
 5.3.2 Rechnen mit Integralen
 
-
+•
 
 die wichtigsten Integrationsregeln anwenden
 
-
+•
 
 mit dem bestimmten Integral Flächeninhalte berechnen
 
-
+•
 
 das unbestimmte Integral als Menge aller Stammfunktionen definieren
 
-
+•
 
-den Hauptsatz der Differential- und Integralrechnung (Fundamentalsatz der Analysis)
-erkennen und ihn zur Berechnung einfacher bestimmter Integrale einsetzen.
+den Hauptsatz der Differential- und Integralrechnung (Fundamentalsatz
+der Analysis) erkennen und ihn zur Berechnung einfacher bestimmter Integrale einsetzen.
 
-
+•
 
-Stammfunktionen von elementaren Funktionen, wie etwa konstante Funktionen, 𝑥 𝑛 ,
-𝑥 −𝑛 , 𝑒 𝑥 , 𝑙𝑛(𝑥), 𝑠𝑖𝑛(𝑥) oder 𝑐𝑜𝑠(𝑥) angeben.
+Stammfunktionen von elementaren Funktionen, wie etwa konstante
+Funktionen, 𝑥𝑥 𝑛𝑛 , 𝑥𝑥 −𝑛𝑛 , 𝑒𝑒 𝑥𝑥 , 𝑙𝑙𝑙𝑙(𝑥𝑥), 𝑠𝑠𝑠𝑠𝑠𝑠(𝑥𝑥) oder 𝑐𝑐𝑐𝑐𝑐𝑐(𝑥𝑥) angeben.
 
-
+5.2.3 Ausgezeichnete Kurvenpunkte anhand ganzrationaler Funktionen
 
-einfache Funktionen, wie etwa Polynome, mit Hilfe der Summen- und der Faktorregel
-integrieren.
+•
 
-
+5.4 Anwendungen
 
-mit Hilfe des Hauptsatzes der Differential- und Integralrechnung (Fundamentalsatz
-der Analysis) den Zusammenhang zwischen Integrieren und Differenzieren erkennen
-und einfache bestimmte Integrale berechnen.
+einfache Funktionen, wie etwa Polynome, mit Hilfe der Summen- und der
+Faktorregel integrieren.
 
-
+•
 
-die Graphen von elementaren Funktionen, wie etwa 𝑥 𝑛 , 𝑥 −𝑛 , 𝑒 𝑥 , 𝑙𝑛(𝑥), 𝑠𝑖𝑛(𝑥) oder
-𝑐𝑜𝑠(𝑥) skizzieren.
+mit Hilfe des Hauptsatzes der Differential- und Integralrechnung (Fundamentalsatz der Analysis) den Zusammenhang zwischen Integrieren und
+Differenzieren erkennen und einfache bestimmte Integrale berechnen.
 
-
+•
 
-die Graphen von Polynomen skizzieren, falls nötig mit Elementen einer Kurvendiskussion.
+die Graphen von elementaren Funktionen, wie etwa 𝑥𝑥 𝑛𝑛 , 𝑥𝑥 −𝑛𝑛 , 𝑒𝑒 𝑥𝑥 , 𝑙𝑙𝑙𝑙(𝑥𝑥),
+𝑠𝑠𝑠𝑠𝑠𝑠(𝑥𝑥) oder 𝑐𝑐𝑐𝑐𝑐𝑐(𝑥𝑥) skizzieren.
 
-
+•
 
-einfache Optimierungsaufgaben ohne und mit einer Nebenbedingung lösen.
+die Graphen von Polynomen skizzieren, falls nötig mit Elementen einer
+Kurvendiskussion.
 
-
+•
+
+einfache Optimierungsaufgaben ohne und mit einer Nebenbedingung
+lösen.
+
+•
 
 endliche Flächen unter den Graphen einfacher Funktionen berechnen.
 
-
+•
 
-bei einfachen Beispielen den zeitlichen Verlauf einer Grösse aus ihrem Anfangswert
-und ihrer Änderungsrate bestimmen.
+bei einfachen Beispielen den zeitlichen Verlauf einer Grösse aus ihrem
+Anfangswert und ihrer Änderungsrate bestimmen.
 
-5.2.2 Rechnen mit Ableitungen (1.Teil)
-
-5.2.3 Ausgezeichnete Kurvenpunkte anhand
-ganzrationaler Funktionen
-
-5.4 Anwendungen
+127
 
 7. Stochastik
 Lerngebiete / Grobinhalte
@@ -116586,78 +116918,80 @@ fachliche Kompetenzen
 7.1 Kombinatorik
 
 Die Schülerinnen und Schüler können
-
-
-den binomischen Lehrsatz anwenden
-
-126
 
 7.2 Deskriptive Statistik
 
 7.3.1 Begriffe der Wahrscheinlichkeit
 
-
+•
+
+den binomischen Lehrsatz anwenden
+
+•
 
 die Pfad- und Summenregel bei mehrstufigen Versuchen anwenden
 
-
+•
 
-die Anzahl Möglichkeiten mit Hilfe von Permutationen, Kombinationen und Variationen (mit und ohne Wiederholung) bestimmen
+die Anzahl Möglichkeiten mit Hilfe von Permutationen, Kombinationen
+und Variationen (mit und ohne Wiederholung) bestimmen
 
-
+•
 
 das Additionsprinzip und das Multiplikationsprinzip anwenden.
 
-
+•
 
-die wichtigsten Darstellungsformen (Tabelle, Balkendiagramm, Kreisdiagramm,
-Histogramm, Kurvendiagramm, Boxplot) von Statistiken interpretieren und vergleichen.
+die wichtigsten Darstellungsformen (Tabelle, Balkendiagramm, Kreisdiagramm, Histogramm, Kurvendiagramm, Boxplot) von Statistiken interpretieren und vergleichen.
 
-
+•
 
-die gängigen Kennzahlen der Lage und der Streuung (arithmetisches Mittel, Median,
-Modus, Standardabweichung) interpretieren, vergleichen anwenden und für kleine Datensätze berechnen.
+die gängigen Kennzahlen der Lage und der Streuung (arithmetisches
+Mittel, Median, Modus, Standardabweichung) interpretieren, vergleichen
+anwenden und für kleine Datensätze berechnen.
 
-
+•
 
 Summenzeichen benutzen.
 
-
+•
 
 Fakultäten benutzen.
 
-
+•
 
 die Begriffe Zufallsexperiment, Ereignis und Wahrscheinlichkeit erklären
 
-
+•
 
 bei mehrstufigen Versuchen Baumdiagramme zeichnen
 
-
+•
 
 abhängige und unabhängige Ereignisse unterscheiden
 
-
+•
 
-die Begriffe Zufallsvariable, Erwartungswert und Standardabweichung erklären
+die Begriffe Zufallsvariable, Erwartungswert und Standardabweichung
+erklären
 
-
+•
 
 charakterisieren, was man unter einem Zufallsexperiment versteht.
 
-
+•
 
-erklären, was man unter der relativen Häufigkeit und was man unter der Wahrscheinlichkeit eines Ereignisses versteht.
+erklären, was man unter der relativen Häufigkeit und was man unter der
+Wahrscheinlichkeit eines Ereignisses versteht.
 
-
+•
 
 Wahrscheinlichkeiten und bedingte Wahrscheinlichkeiten berechnen.
 
-
+•
 
-erklären, was man unter einer Zufallsgrösse und was man unter einer Verteilung
-versteht.
+erklären, was man unter einer Zufallsgrösse und was man unter einer
+Verteilung versteht.
 
 4. KLASSE
 5. Analysis
@@ -116671,45 +117005,46 @@ Die Schülerinnen und Schüler können
 
 5.2.5 Spezielle Funktionen
 
+•
+
+die Produkt-, Quotienten- und Kettenregel anwenden
+
+•
+
+Schnittwinkel von Funktionsgraphen berechnen
+
+•
+
+die Kurvendiskussion von Wurzel-, Exponential-, Logarithmusfunktionen
+sowie von trigonometrischen und gebrochenrationalen Funktionen
+durchführen
+
+•
+
+die Funktionsgleichungen auffinden
+
+128
+
 5.4.1 Flächen- und Rauminhalte
 
 5.4.2 Anwendungen
 
-
-
-die Produkt-, Quotienten- und Kettenregel anwenden
-
-
-
-Schnittwinkel von Funktionsgraphen berechnen
-
-
-
-die Kurvendiskussion von Wurzel-, Exponential-, Logarithmusfunktionen sowie von
-trigonometrischen und gebrochenrationalen Funktionen durchführen
-
-
-
-die Funktionsgleichungen auffinden
-
-
+•
 
 die Extremwertprobleme lösen
 
-
+•
 
 das uneigentliche Integral zur Berechnung von Flächen benutzen
 
-
+•
 
 das Volumen von Rotationskörpern berechnen
 
-
+•
 
-die Differentialrechnung und Integralrechnung in Anwendungen aus Geometrie,
-Physik und anderen Wissenschaften benützen
-
-127
+die Differentialrechnung und Integralrechnung in Anwendungen aus
+Geometrie, Physik und anderen Wissenschaften benützen
 
 6. Vektorgeometrie
 6.2.1 Ebene
@@ -116717,98 +117052,92 @@ Physik und anderen Wissenschaften benützen
 6.2.2 Räumliche Anwendungen
 
 Die Schülerinnen und Schüler können
-
+•
 
 die Ebene im Raum mit Hilfe einer Koordinatengleichung beschreiben
 
-
+•
 
 spezielle Lagen von Ebenen im Koordinatensystem erkennen
 
-
+•
 
 die gegenseitige Lage von Ebenen bestimmen
 
-
+•
 
 Schnittpunkt und Schnittwinkel von Gerade und Ebene berechnen
 
-
+•
 
 Schnittgerade und Schnittwinkel zwischen zwei Ebenen berechnen
 
-
+•
 
-Abstände zwischen 2 Punkten, zwischen einem Punkt und Gerade und zwischen
-einem Punkt und Ebene berechnen
+Abstände zwischen 2 Punkten, zwischen einem Punkt und Gerade und
+zwischen einem Punkt und Ebene berechnen
 
-
+•
 
 Punkte und Geraden an Ebenen spiegeln
 
-
+•
 
-einen Vektor des ℝ3 als geordnetes Zahlentripel verstehen und geometrisch im Raum
-deuten.
+einen Vektor des ℝ3 als geordnetes Zahlentripel verstehen und geometrisch im Raum deuten.
 
-
+•
+•
+•
+•
+•
+•
 
 die Norm eines Vektors im ℝ3 berechnen und geometrisch deuten.
 
-
-
 Vektoren im ℝ3 rechnerisch wie geometrisch addieren und subtrahieren.
 
-
-
 Vektoren des ℝ3 mit einem Skalar multiplizieren und das Resultat geometrisch deuten.
-
-
-
 das Skalarprodukt zweier Vektoren im ℝ3 berechnen.
-
-
 
 den Abstand zwischen zwei Punkten im ℝ3 berechnen.
 
-
-
-den Winkel zwischen zwei Vektoren des ℝ3 mit Hilfe des Skalarprodukts berechnen.
+den Winkel zwischen zwei Vektoren des ℝ3 mit Hilfe des Skalarprodukts
+berechnen.
 
 7. Stochastik
 7.3.2 Binomial- und Normalverteilung
 
 Die Schülerinnen und Schüler können
-
+•
 
 die Binomialverteilung erklären und anwenden.
 
-
+•
 
-den Einsatzbereich der Normalverteilung erklären und die Gausssche Glockenkurve
-beschreiben.
+den Einsatzbereich der Normalverteilung erklären und die Gausssche
+Glockenkurve beschreiben.
 
-
+•
 
 Vertrauensintervalle beschreiben.
 
-
+•
 
 den Zusammenhang zwischen Binomial- und Normalverteilung erklären
 
-
+•
 
-den Einsatzbereich der Normalverteilung erklären und die Gausssche Glockenkurve
-beschreiben
+den Einsatzbereich der Normalverteilung erklären und die Gausssche
+Glockenkurve beschreiben
 
-
+•
 
 Hypothesen testen
 
-128
+129
 
-Die nachstehend aufgeführten basalen fachlichen Kompetenzen werden bereits in der Bezirksschule erworben. Sie sind
-der Vollständigkeit halber auch vorstehend integriert.
+Die nachstehend aufgeführten basalen fachlichen Kompetenzen werden bereits in der Bezirksschule
+erworben. Sie sind der Vollständigkeit halber auch vorstehend integriert.
 Vorkenntnisse
 Grobinhalte
 
@@ -116817,40 +117146,40 @@ fachliche Kompetenzen
 Zahlen – Zahlenbereiche
 
 Die Schülerinnen und Schüler können
-
+•
 
 natürliche, ganze und rationale Zahlen erkennen und unterscheiden.
 
-
+•
 
 einfache Kopfrechnungen ausführen und beherrschen die Klammerregeln.
 
-
+•
 
 einfache Rechnungen mit Brüchen (+,-,∙,÷) durchführen.
 
-
+•
 
 einfache Prozentaufgaben lösen und den direkten Dreisatz anwenden.
 
-
+•
 
-einfache logische Argumentationen über natürliche, ganze und rationale Zahlen (z.B.
-Teilbarkeit, gerade/ungerade, grösser/kleiner) führen.
+einfache logische Argumentationen über natürliche, ganze und rationale
+Zahlen (z.B. Teilbarkeit, gerade/ungerade, grösser/kleiner) führen.
 
 Funktionen – Begriff der Funktion
 
-
+•
 
 das zweidimensionale kartesische Koordinatensystem korrekt benutzen.
 
 Geometrie – Ähnlichkeit
 
-
+•
 
 den Satz des Pythagoras erklären und anwenden.
 
-129
+130
 
 Ergänzungsfach Mathematik
 STUNDENDOTATION
@@ -116882,22 +117211,23 @@ Lerngebiete / Grobinhalte
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 − erklären, was eine Differenzialgleichung ist
-− einsehen, dass eine Gleichung auch Funktionen
-als Lösungen haben kann
+− einsehen, dass eine Gleichung auch Funktionen als Lösungen haben kann
 − geeignete Differenzialgleichungen mit Richtungsfeldern geometrisch beschreiben
-− Differenzialgleichungen nach den Begriffen gewöhnlich, homogen, Ordnung, Grad unterscheiden
-− erklären, dass viele Vorgänge in der Natur und in
-der Gesellschaft mit Hilfe von Differenzialgleichungen beschreibbar sind
-− an geeigneten Beispielen die Methode der Variablenseparation und die Methode der Variation
-der Konstanten anwenden
-− lineare Differenzialgleichungen erster Ordnung
-mit konstanten Koeffizienten lösen
+− Differenzialgleichungen nach den Begriffen
+gewöhnlich, homogen, Ordnung, Grad unterscheiden
+− erklären, dass viele Vorgänge in der Natur
+und in der Gesellschaft mit Hilfe von Differenzialgleichungen beschreibbar sind
+− an geeigneten Beispielen die Methode der
+Variablenseparation und die Methode der
+Variation der Konstanten anwenden
+− lineare Differenzialgleichungen erster Ordnung mit konstanten Koeffizienten lösen
 − einen Algorithmus angeben, der ein Anfangswertproblem näherungsweise löst
-− einsehen, dass bei der Modellierung der Wirklichkeit Vereinfachungen notwendig sind
-− einige Probleme aus der Physik oder aus anderen
-Wissenschaften mit Hilfe von Differenzialgleichungen darstellen und lösen
+− einsehen, dass bei der Modellierung der
+Wirklichkeit Vereinfachungen notwendig
+sind
+− einige Probleme aus der Physik oder aus anderen Wissenschaften mit Hilfe von Differenzialgleichungen darstellen und lösen
 
-130
+131
 
 2. Lineare Algebra
 − Matrizen
@@ -116910,12 +117240,11 @@ Wissenschaften mit Hilfe von Differenzialgleichungen darstellen und lösen
 Die Schülerinnen und Schüler können
 − erklären, was Matrizen sind
 − Matrizen nach den Begriffen Einheitsmatrix,
-Dreiecksmatrix, Diagonalmatrix, transponierte
-Matrix, reguläre Matrix unterscheiden
-− Matrizen addieren, multiplizieren, invertieren
-und deren Rang angeben
+Dreiecksmatrix, Diagonalmatrix, transponierte Matrix, reguläre Matrix unterscheiden
+− Matrizen addieren, multiplizieren, invertieren und deren Rang angeben
 − die Rolle der Determinante bei der Matrixinversion erklären
-− Eigenwerte und Eigenvektoren von Matrizen bestimmen und deuten
+− Eigenwerte und Eigenvektoren von Matrizen
+bestimmen und deuten
 − Matrizen zum Lösen von linearen Gleichungssystemen einsetzen
 − erklären, was eine affine Abbildung ist
 − Affinitäts-, Ähnlichkeits- und Kongruenzabbildungen mit Hilfe von Matrizen beschreiben
@@ -116927,15 +117256,13 @@ und deren Rang angeben
 − Numerische Methoden
 
 Die Schülerinnen und Schüler können
-− die Substitutionsmethode, die partielle Integration und die Partialbruchzerlegung an Beispielen
-anwenden
-− verschiedene numerische Methoden erklären und
-anwenden
+− die Substitutionsmethode, die partielle Integration und die Partialbruchzerlegung an
+Beispielen anwenden
+− verschiedene numerische Methoden erklären und anwenden
 
 3.2 Parameterdarstellung von Kurven
 
-− die Parameterdarstellung von Kurven an einigen
-Beispielen anwenden
+− die Parameterdarstellung von Kurven an einigen Beispielen anwenden
 
 3.3 Reihenentwicklung
 − Potenzreihen
@@ -116946,7 +117273,7 @@ Beispielen anwenden
 − Funktionen in Potenzreihen entwickeln
 − Näherungspolynome für Funktionen bestimmen
 
-131
+132
 
 3.4 Komplexe Zahlen
 − i als imaginäre Einheit
@@ -116956,22 +117283,22 @@ Beispielen anwenden
 − Einheitswurzeln
 
 − die komplexe Einheit definieren
-− kennen verschiedene Schreibweisen für komplexe Zahlen
-− komplexe Zahlen in der Gaussschen Zahlenebene
-darstellen
-− die Grundoperationen auf die komplexen Zahlen
-anwenden und geometrisch interpretieren
+− kennen verschiedene Schreibweisen für
+komplexe Zahlen
+− komplexe Zahlen in der Gaussschen Zahlenebene darstellen
+− die Grundoperationen auf die komplexen
+Zahlen anwenden und geometrisch interpretieren
 − im Komplexen Wurzeln berechnen
 
 3.5 Funktionen von zwei Variabeln
 − Geometrische Deutung
 − Differentiation
 
-− die Darstellung von Kurven an einigen Beispielen
-anwenden
-− die partiellen Ableitungen bestimmen und kennen deren Bedeutung
+− die Darstellung von Kurven an einigen Beispielen anwenden
+− die partiellen Ableitungen bestimmen und
+kennen deren Bedeutung
 
-132
+133
 
 Grundlagenfach Musik
 STUNDENDOTATION
@@ -117002,128 +117329,124 @@ Die Schülerinnen und Schüler können
 
 1.1 Melodieverlauf
 
-
+•
 
 die Intervalle bis zur Oktave erkennen
 
-
+•
 
 einfache kurze Motive notieren
 
-
+•
 
-Dur, Moll in verschiedenen Ausprägungen, Pentatonik, Chromatik und Ganztonlei-
+Dur, Moll in verschiedenen Ausprägungen, Pentatonik, Chromatik und
 
 1.2 Tonsysteme
 
-ter erkennen
+Ganztonleiter erkennen
 1.3 Rhythmik
-
-
-
-einfache Rhythmuselemente erkennen und notieren
-
-
-
-Taktarten wahrnehmen
 
 1.4 Harmonik
 
-
-
-die Dreiklänge in Grundstellung erkennen
-
 1.5 Formales
-
-
-
-einfache Formmodelle wie Wiederholung und Variation erkennen
-
-
-
-kleine Liedformen bewusst wahrnehmen
 
 1.6 Werkkenntnis
 
-
-
-Werke verschiedener Stilrichtungen bewusst wahrnehmen
-
 2. Reflexion (Wissen, Nachdenken, Äussern)
-
-Die Schülerinnen und Schüler können
-
 2.1 allgemeine Musiklehre
 
-
+•
 
-Noten lesen in Violin- und Bassschlüssel, Intervalle bestimmen und schreiben
+einfache Rhythmuselemente erkennen und notieren
 
-
+•
 
-Dur, Moll in verschiedenen Ausprägungen, Pentatonik, Chromatik und Ganztonleiter bestimmen und schreiben
+Taktarten wahrnehmen
 
-
+•
 
-Musik in korrekter Art und Weise notieren (Metrum, Rhythmus usw.)
+die Dreiklänge in Grundstellung erkennen
 
-
-
-Motive und Motivveränderungen beschreiben
-
-
+•
 
 einfache Formmodelle wie Wiederholung und Variation erkennen
 
-
+•
 
 kleine Liedformen bewusst wahrnehmen
 
-2.3 Werkkenntnis
+•
 
-
-
-einfachere Werke verschiedener Stilarten sinnvoll beschreiben
-
-3. Reproduktion (Wiedergeben)
+Werke verschiedener Stilrichtungen bewusst wahrnehmen
 
 Die Schülerinnen und Schüler können
+•
 
-3.1 Singen
+Noten lesen in Violin- und Bassschlüssel, Intervalle bestimmen und schreiben
 
-
+•
 
-mit der eigenen Stimme bewusst und sinnvoll umgehen
-
-
-
-einfachere ein- und mehrstimmige Gesänge verschiedener Stilrichtungen interpre-
+Dur, Moll in verschiedenen Ausprägungen, Pentatonik, Chromatik und
+Ganztonleiter bestimmen und schreiben
 
 2.2 Formales
 
-tieren
-
+2.3 Werkkenntnis
 
-die einzelnen Elemente der allgemeinen Musiklehre mit der Stimme wiedergeben
+3. Reproduktion (Wiedergeben)
+3.1 Singen
 
-133
+•
+
+Musik in korrekter Art und Weise notieren (Metrum, Rhythmus usw.)
+
+•
+
+Motive und Motivveränderungen beschreiben
+
+•
+
+einfache Formmodelle wie Wiederholung und Variation erkennen
+
+•
+
+kleine Liedformen bewusst wahrnehmen
+
+•
+
+einfachere Werke verschiedener Stilarten sinnvoll beschreiben
+
+Die Schülerinnen und Schüler können
+•
+
+mit der eigenen Stimme bewusst und sinnvoll umgehen
+
+•
+
+einfachere ein- und mehrstimmige Gesänge verschiedener Stilrichtungen
+interpretieren
+
+•
+
+die einzelnen Elemente der allgemeinen Musiklehre mit der Stimme
+wiedergeben
+
+134
 
 Lerngebiete / Grobinhalte
-
-fachliche Kompetenzen
-
 3.2 Rhythmus
-
-
-
-einfachere rhythmische Modelle ab Notat oder nach Gehör wiedergeben
 
 3.3 Prima vista Training
 
-
+fachliche Kompetenzen
+•
 
-einfachere melodische und rhythmische Wendungen vom Blatt lesend oder nach
-Gehör erfassen und wiedergeben
+einfachere rhythmische Modelle ab Notat oder nach Gehör wiedergeben
+
+•
+
+einfachere melodische und rhythmische Wendungen vom Blatt lesend
+oder nach Gehör erfassen und wiedergeben
 
 4. Produktion (Erfinden)
 
@@ -117131,14 +117454,13 @@ Die Schülerinnen und Schüler können
 
 4.1 Improvisation
 
-
+•
 
-mit ihrem Körper (Stimme oder Bodypercussion) oder mit ihrem Instrument in
-Kleingruppen kreativ mit Tonsystemen umgehen
+mit ihrem Körper (Stimme oder Bodypercussion) oder mit ihrem Instrument in Kleingruppen kreativ mit Tonsystemen umgehen
 
 4.2 Komposition
 
-
+•
 
 eigene kleine Liedformen entwerfen
 
@@ -117153,97 +117475,95 @@ Die Schülerinnen und Schüler können
 
 1.1 Melodieverlauf
 
-
+•
 
 einfache kurze Themen notieren
 
-1.2 Rhythmik
-
-
+•
 
 einfache Rhythmusmodelle notieren
 
-1.3 Harmonik
-
-
+•
 
 Mehrstimmigkeit bewusst wahrnehmen
 
-
+1.2 Rhythmik
 
-Drei- und Vierklänge in Grundstellung und Umkehrungen erkennen
-
-
-
-die Hauptstufen erkennen
-
-
-
-einige gängige Formmodelle bewusst wahrnehmen (z.B. Satz, Periode, Bluessche-
+1.3 Harmonik
 
 1.4 Formales
 
-ma)
+•
+
+Drei- und Vierklänge in Grundstellung und Umkehrungen erkennen
+
+•
+
+die Hauptstufen erkennen
+
+•
+
+einige gängige Formmodelle bewusst wahrnehmen (z.B. Satz, Periode,
+Bluesschema)
+
 1.5 Klang
 
-
+•
 
-verschiedene Klangfarben bewusst wahrnehmen und den jeweiligen Instrumenten
-bzw. Stimmlagen zuordnen
+verschiedene Klangfarben bewusst wahrnehmen und den jeweiligen
+Instrumenten bzw. Stimmlagen zuordnen
 
 1.6 Werkkenntnis
 
-
-
 2. Reflexion (Wissen, Nachdenken, Äussern)
-
-Die Schülerinnen und Schüler können
-
 2.1 Melodieverlauf
 
-
+•
 
 Werke verschiedener Stilrichtungen bewusst wahrnehmen
+
+Die Schülerinnen und Schüler können
+•
 
 einfachere Melodieverläufe sinnvoll mit entsprechender Fachterminologie beschreiben und analysieren
 
 2.2 Rhythmik
 
-
+•
 
-einfachere rhythmische Verläufe sinnvoll mit entsprechender Fachterminologie
-beschreiben und analysieren
+einfachere rhythmische Verläufe sinnvoll mit entsprechender Fachterminologie beschreiben und analysieren
 
 2.3 Harmonik
 
-
+•
 
-die Grundlagen der klassischen Harmonielehre (Kadenz, Modulation, Stufenlehre/
-Funktionslehre, Stimmführung) anwenden
+die Grundlagen der klassischen Harmonielehre (Kadenz, Modulation,
+Stufenlehre/ Funktionslehre, Stimmführung) anwenden
 
 2.4 Formales
 
-
+•
 
-einige gängige Formmodelle (z.B. Satz, Periode, Bluesschema) beschreiben und
-analysieren
+einige gängige Formmodelle (z.B. Satz, Periode, Bluesschema) beschreiben und analysieren
 
 2.5 Akustik
 
-
+•
 
-Grundlagen der Akustik (wie Klang und Geräusch, Obertonreihe, Resonanz, Stimmungssysteme, Instrumentenkunde) verstehen
+Grundlagen der Akustik (wie Klang und Geräusch, Obertonreihe, Reso-
 
-
+•
 
-akustische Phänomene des eigenen Instruments/ der Singstimme wahrnehmen und
+akustische Phänomene des eigenen Instruments/ der Singstimme wahr-
 
-134
+nanz, Stimmungssysteme, Instrumentenkunde) verstehen
+
+135
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
-erklären
+nehmen und erklären
 
 3. Reproduktion (Wiedergeben)
 
@@ -117251,50 +117571,48 @@ Die Schülerinnen und Schüler können
 
 3.1 Singen
 
-
+•
 
 mit der eigenen Stimme bewusst und sinnvoll umgehen
 
-
+•
 
-einfachere ein- und mehrstimmige Gesänge verschiedener Stilrichtungen interpretieren
-
-
-
-harmonische Modelle singend nachvollziehen
+einfachere ein- und mehrstimmige Gesänge verschiedener Stilrichtungen
+interpretieren
 
 3.2 Rhythmus
 
-
+3.3 Prima vista Training
+
+•
+
+harmonische Modelle singend nachvollziehen
+
+•
 
 einfachere rhythmische Modelle ab Notat oder nach Gehör wiedergeben
 
-3.3 Prima vista Training
+•
 
-
-
-einfachere melodische und rhythmische Wendungen vom Blatt lesend oder nach
-Gehör erfassen und wiedergeben
+einfachere melodische und rhythmische Wendungen vom Blatt lesend
+oder nach Gehör erfassen und wiedergeben
 
 4. Produktion (Erfinden)
-
-Die Schülerinnen und Schüler können
-
 4.1 Arrangieren
 
-
+4.2 Komponieren
+4.3 Improvisieren
+
+Die Schülerinnen und Schüler können
+•
 
 einfache Melodien selbstständig harmonisieren
 
-4.2 Komponieren
-
-
+•
 
 einfache formale Verläufe selbstständig bewusst ausgestalten
 
-4.3 Improvisieren
-
-
+•
 
 in Kleingruppen über einfache Harmoniefolgen solieren
 
@@ -117309,125 +117627,122 @@ Die Schülerinnen und Schüler können
 
 1.1 Melodieverlauf
 
-
-
-mittelschwere Melodieverläufe (z.B. einfache Volkslieder) notieren
-
 1.2 Rhythmik
-
-
-
-mittelschwere rhythmische Verläufe in den gängigen Taktarten notieren
 
 1.3 Harmonik
 
-
+•
 
-akkordfremde Töne (wie Durchgänge, Vorhalte) bewusst wahrnehmen und notieren
+mittelschwere Melodieverläufe (z.B. einfache Volkslieder) notieren
 
-1.4 Formales
+•
 
-
+mittelschwere rhythmische Verläufe in den gängigen Taktarten notieren
+
+•
+
+akkordfremde Töne (wie Durchgänge, Vorhalte) bewusst wahrnehmen
+
+•
 
 einfache harmonische Modelle erfassen
 
-
+•
 
-grössere gängige Formverläufe (wie grosse Liedform ABA, Sonatensatzform)
-bewusst nachvollziehen
+grössere gängige Formverläufe (wie grosse Liedform ABA, Sonatensatz-
 
+und notieren
+1.4 Formales
+
+form) bewusst nachvollziehen
 1.5 Werkkenntnis
 
-
+•
 
-Werke verschiedener Stilrichtungen bewusst wahrnehmen und in der Musikgeschichte einordnen
+Werke verschiedener Stilrichtungen bewusst wahrnehmen und in der
+Musikgeschichte einordnen
 
 2. Reflexion (Wissen, Nachdenken, Äussern)
-
-Die Schülerinnen und Schüler können
-
 2.1 Melodieverlauf
 
-
+Die Schülerinnen und Schüler können
+•
 
-Melodieverläufe ausgewählter Epochen und Stile mit entsprechender Fachterminologie beschreiben und analysieren
+Melodieverläufe ausgewählter Epochen und Stile mit entsprechender
+Fachterminologie beschreiben und analysieren
 
 2.2 Rhythmik
 
-
+•
 
 rhythmische Verläufe ausgewählter Epochen und Stile mit entsprechender Fachterminologie beschreiben und analysieren
 
-135
+136
 
 Lerngebiete / Grobinhalte
-
-fachliche Kompetenzen
-
 2.3 Harmonik
 
-
+fachliche Kompetenzen
+•
 
-neben der klassischen Harmonielehre auch andere harmonische Sprachen (z.B.
-modale Harmonik, Jazzharmonik, Atonalität) beschreiben
+neben der klassischen Harmonielehre auch andere harmonische Sprachen
+(z.B. modale Harmonik, Jazzharmonik, Atonalität) beschreiben
 
 2.4 Formales
 
-
+•
 
 einige gängige grossformale Verläufe (z.B. Liedform ABA, Rondo, Sonatensatzform) beschreiben und analysieren
 
-
+•
 
 homophone und polyphone Kompositionsprinzipien (z.B. Fuge, Gregorianik) erfassen und beschreiben
 
 2.5 Musikgeschichte
 
-
+•
+
+stilistische Merkmale verschiedener Epochen und Stile erkennen und
+beschreiben
 
 3. Reproduktion (Wiedergeben)
-
-Die Schülerinnen und Schüler können
-
 3.1 Singen
 
-
+Die Schülerinnen und Schüler können
+•
 
-stilistische Merkmale verschiedener Epochen und Stile erkennen und beschreiben
-
-mittelschwere ein- und mehrstimmige Gesänge verschiedener Epochen und Stile
-interpretieren
+mittelschwere ein- und mehrstimmige Gesänge verschiedener Epochen
+und Stile interpretieren
 
 3.2 Rhythmus
 
-
+•
 
 mittelschwere rhythmische Modelle ab Notat oder nach Gehör wiedergeben
 
 3.3 Prima vista Training
 
-
+•
 
-mittelschwere melodische und rhythmische Wendungen vom Blatt lesend oder
-nach Gehör erfassen und wiedergeben
+mittelschwere melodische und rhythmische Wendungen vom Blatt lesend
+oder nach Gehör erfassen und wiedergeben
 
 4. Produktion (Erfinden)
-
-Die Schülerinnen und Schüler können
-
 4.1 Arrangieren
 
-
+Die Schülerinnen und Schüler können
+•
 
-in Kleingruppen vorgegebenes Material stilgerecht arrangieren (z.B. mittelalterlicher Tanz)
+in Kleingruppen vorgegebenes Material stilgerecht arrangieren (z.B.
+mittelalterlicher Tanz)
 
 4.2. Komponieren
 
-
+•
 
 stilistische Merkmale in einfachen kompositorischen Prozessen einbeziehen
 
-136
+137
 
 Schwerpunktfach Musik
 STUNDENDOTATION
@@ -117458,96 +117773,93 @@ Lerngebiete / Grobinhalte
 1.1 Melodieverlauf
 
 1.2 Rhythmik
-
 1.3 Harmonik
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-
-
-
-
-
-
+•
+•
+•
+•
+•
 
+•
 1.4 Formales und Satztechnik
 
-
-
-
+•
+•
+•
 
 1.5 Werkkenntnis
-2. Reflexion (Wissen, Nachdenken,
-Äussern)
+2. Reflexion (Wissen, Nachdenken, Äussern)
 2.1 Melodieverlauf
 
-
+•
 
-tonale Melodieverläufe aus der Literatur (z.B. Themen von Sonate
-und Sinfonie; Songs ) notieren
+tonale Melodieverläufe aus der Literatur (z.B. Themen von
+Sonate und Sinfonie; Songs ) notieren
 Einfache atonale Wendungen notieren
-anspruchsvollere rhythmische Verläufe in den gängigen Taktarten
-notieren
+anspruchsvollere rhythmische Verläufe in den gängigen
+Taktarten notieren
 Drei- und Vierklänge mit Umkehrungen notieren
-einfachere tonale Harmoniefolgen (Haupt- und Nebenstufen,
-Hauptstufen in Umkehrungen) bewusst wahrnehmen und notieren
-einfachere harmonische Modelle in Jazz und Popmusik adäquat
-beschreiben und notieren
-polyphon strukturierte Werke (wie Invention und Fuge) bewusst
-verfolgen und sinnvoll beschreiben
+einfachere tonale Harmoniefolgen (Haupt- und Nebenstufen, Hauptstufen in Umkehrungen) bewusst wahrnehmen
+und notieren
+einfachere harmonische Modelle in Jazz und Popmusik adäquat beschreiben und notieren
+polyphon strukturierte Werke (wie Invention und Fuge)
+bewusst verfolgen und sinnvoll beschreiben
 motivisch-thematische Arbeit erkennen und sinnvoll beschreiben
 einfachere formale Strukturen aus Jazz und Pop (z.B. Bluesschema) bewusst wahrnehmen
-Werke verschiedener Stilrichtungen und Epochen differenziert
-wahrnehmen und in der Musikgeschichte einordnen
+Werke verschiedener Stilrichtungen und Epochen differenziert wahrnehmen und in der Musikgeschichte einordnen
 
 Die Schülerinnen und Schüler können
-
+•
 
 Melodieverläufe ausgewählter Epochen und Stile mit entsprechender Fachterminologie beschreiben und analysieren
 
 2.2 Rhythmik
 
-
-
-rhythmische Verläufe ausgewählter Epochen und Stile mit entsprechender Fachterminologie beschreiben und analysieren
+•
 
 2.3 Harmonik
 
-
-
+•
 
-Drei- und Vierklänge mit Umkehrungen bestimmen und notieren
-einfachere tonale Harmoniefolgen (z.B. mit Haupt- und Nebenstufen in allen Stellungen, Trugschluss, Orgelpunkt, Einschiebung,
-Modulation) analysieren und notieren
-einfachere harmonische Modelle in Jazz und Popmusik adäquat
-analysieren und notieren
+rhythmische Verläufe ausgewählter Epochen und Stile mit
+entsprechender Fachterminologie beschreiben und analysieren
+Drei- und Vierklänge mit Umkehrungen bestimmen und
+notieren
+einfachere tonale Harmoniefolgen (z.B. mit Haupt- und Nebenstufen in allen Stellungen, Trugschluss, Orgelpunkt, Einschiebung, Modulation) analysieren und notieren
 
-
+•
 
-137
+138
 
 Lerngebiete / Grobinhalte
 
-fachliche Kompetenzen
-
 2.4 Formales
 
-
-
-
+fachliche Kompetenzen
+•
 
-2.5 Werkkenntnis und Musikgeschichte
+einfachere harmonische Modelle in Jazz und Popmusik adäquat analysieren und notieren
 
-
-
+•
 
-polyphon strukturierte Werke (wie Invention und Fuge) detailliert
-analysieren
+polyphon strukturierte Werke (wie Invention und Fuge)
+detailliert analysieren
 motivisch-thematische Arbeit adäquat analysieren
 einfachere formale Strukturen aus Jazz und Pop (z.B. Bluesschema) beschreiben und notieren
-eine Vielzahl an Merkmalen verschiedener Epochen und Stile abrufen
-vertiefte Kenntnisse anspruchsvoller Werke von Mittelalter bis
-Neuzeit vorweisen
+eine Vielzahl an Merkmalen verschiedener Epochen und
+Stile abrufen
+vertiefte Kenntnisse anspruchsvoller Werke von Mittelalter
+bis Neuzeit vorweisen
+
+•
+•
+2.5 Werkkenntnis und Musikgeschichte
+
+•
+•
 
 3. Reproduktion (Wiedergeben)
 
@@ -117555,23 +117867,22 @@ Die Schülerinnen und Schüler können
 
 3.1 Singen
 
-
-
+•
+•
 
-anspruchsvollere ein- und mehrstimmige Gesänge verschiedener
-Epochen und Stile interpretieren
-Elemente der Harmonielehre (z.B. Drei- und Vierklänge in allen
-Stellungen) auch singend nachvollziehen
-anspruchsvollere rhythmische Modelle ab Notat oder nach Gehör
-wiedergeben
+anspruchsvollere ein- und mehrstimmige Gesänge verschiedener Epochen und Stile interpretieren
+Elemente der Harmonielehre (z.B. Drei- und Vierklänge in
+allen Stellungen) auch singend nachvollziehen
+anspruchsvollere rhythmische Modelle ab Notat oder nach
+Gehör wiedergeben
 
 3.2 Rhythmus
 
-
+•
 
 3.3 Prima vista Training
 
-
+•
 
 4. Produktion (Erfinden)
 
@@ -117579,27 +117890,26 @@ Die Schülerinnen und Schüler können
 
 4.1 Arrangieren
 
-
+•
 
 vorgegebenes Material in Kleingruppen stilgerecht arrangieren
 
 4.2. Komponieren
 
-
+•
 
-stilistische Merkmale in einfacheren kompositorischen Prozessen
-einbeziehen
+stilistische Merkmale in einfacheren kompositorischen Prozessen einbeziehen
 
 4.3 Improvisieren
 
-
+•
 
 sich in Gruppenimprovisationen sinnvoll einbringen
 
-anspruchsvollere melodische und rhythmische Wendungen vom
-Blatt lesend oder nach Gehör erfassen und wiedergeben
+anspruchsvollere melodische und rhythmische Wendungen
+vom Blatt lesend oder nach Gehör erfassen und wiedergeben
 
-138
+139
 
 4. KLASSE
 Lerngebiete / Grobinhalte
@@ -117608,117 +117918,115 @@ Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-
+•
 
 1.2 Rhythmik
 
-
-
+•
+•
 
 1.3 Harmonik
 
-
+•
 
-
-
+•
+•
 1.4 Formales und Satztechnik
 
-
-
-
+•
+•
+•
 
 1.5 Werkkenntnis
 
-2. Reflexion (Wissen, Nachdenken,
-Äussern)
+2. Reflexion (Wissen, Nachdenken, Äussern)
 2.1 Melodieverlauf
 
-
+•
 
-anspruchsvollere tonale Melodieverläufe aus der Literatur (mit
-Modulation; anspruchsvolle Songs ) notieren
-atonale Melodieverläufe aus der Literatur notieren
-komplexere rhythmische Verläufe aus der Literatur (z.B. in kombinierten Taktarten) notieren
-anspruchsvollere tonale Harmoniefolgen (z.B. Trugschluss, Neapolitaner, Zwischendominaten, einfache Modulationen) bewusst
-wahrnehmen und notieren
-nicht dur-moll-tonale harmonische Strukturen erfassen und sinnvoll beschreiben
-anspruchsvollere harmonische Modelle in Jazz und Popmusik
-adäquat beschreiben und notieren
-grossformale Verläufe (wie Sonatensatzform, Rondo) bewusst
-verfolgen und sinnvoll beschreiben
-verschiedene Verarbeitungsprinzipien wie Variation, Imitation und
-Sequenz erkennen und sinnvoll beschreiben
-komplexere formale Strukturen aus Jazz und Pop bewusst wahrnehmen
-Werke verschiedener Stilrichtungen und Epochen differenziert
-wahrnehmen und in der Musikgeschichte einordnen, insbesondere
-Werke, welche nach 1900 entstanden sind
+anspruchsvollere tonale Harmoniefolgen (z.B. Trugschluss,
+Neapolitaner, Zwischendominaten, einfache Modulationen)
+bewusst wahrnehmen und notieren
+nicht dur-moll-tonale harmonische Strukturen erfassen und
+sinnvoll beschreiben
+anspruchsvollere harmonische Modelle in Jazz und Popmusik adäquat beschreiben und notieren
+grossformale Verläufe (wie Sonatensatzform, Rondo) bewusst verfolgen und sinnvoll beschreiben
+verschiedene Verarbeitungsprinzipien wie Variation, Imitation und Sequenz erkennen und sinnvoll beschreiben
+komplexere formale Strukturen aus Jazz und Pop bewusst
+wahrnehmen
+Werke verschiedener Stilrichtungen und Epochen differenziert wahrnehmen und in der Musikgeschichte einordnen,
+insbesondere Werke, welche nach 1900 entstanden sind
 
 Die Schülerinnen und Schüler können
-
-
-anspruchsvolle Melodieverläufe ausgewählter Epochen und Stile
-mit entsprechender Fachterminologie beschreiben und analysieren
+•
 
 2.2 Rhythmik
 
-
+•
 
 2.3 Harmonik
 
-
+•
+•
 
-anspruchsvolle rhythmische Verläufe ausgewählter Epochen und
-Stile mit entsprechender Fachterminologie beschreiben und analysieren
-komplexere tonale und nicht dur-moll-tonale Harmoniefolgen
-analysieren und notieren
-anspruchsvollere harmonische Modelle in Jazz und Popmusik adäquat analysieren und notieren
-einige gängige grossformale Verläufe (z.B. Liedform ABA, Rondo,
-Sonatensatzform) beschreiben und analysieren
-homophone und polyphone Kompositionsprinzipien (z.B. Fuge,
-Gregorianik) erfassen und beschreiben
-stilistische Merkmale verschiedener Epochen und Stile erkennen
-und beschreiben
-
-
 2.4 Formales
 
-
-
+anspruchsvollere tonale Melodieverläufe aus der Literatur
+(mit Modulation; anspruchsvolle Songs ) notieren
+atonale Melodieverläufe aus der Literatur notieren
+komplexere rhythmische Verläufe aus der Literatur (z.B. in
+kombinierten Taktarten) notieren
+
+•
+•
+
+anspruchsvolle Melodieverläufe ausgewählter Epochen und
+Stile mit entsprechender Fachterminologie beschreiben und
+analysieren
+anspruchsvolle rhythmische Verläufe ausgewählter Epochen
+und Stile mit entsprechender Fachterminologie beschreiben
+und analysieren
+komplexere tonale und nicht dur-moll-tonale Harmoniefolgen analysieren und notieren
+anspruchsvollere harmonische Modelle in Jazz und Popmusik adäquat analysieren und notieren
+einige gängige grossformale Verläufe (z.B. Liedform ABA,
+Rondo, Sonatensatzform) beschreiben und analysieren
+homophone und polyphone Kompositionsprinzipien (z.B.
+Fuge, Gregorianik) erfassen und beschreiben
+stilistische Merkmale verschiedener Epochen und Stile erkennen und beschreiben
 
 2.5 Musikgeschichte
 
-
+•
 
 3. Reproduktion (Wiedergeben)
 
 Die Schülerinnen und Schüler können
 
-3.1 Singen
-
-
-
-mittelschwere ein- und mehrstimmige Gesänge verschiedener
-Epochen und Stile interpretieren
-
-139
+140
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
 
+3.1 Singen
+
+•
+
+mittelschwere ein- und mehrstimmige Gesänge verschiedener Epochen und Stile interpretieren
+
 3.2 Rhythmus
 
-
+•
 
-mittelschwere rhythmische Modelle ab Notat oder nach Gehör
-wiedergeben
+mittelschwere rhythmische Modelle ab Notat oder nach
+Gehör wiedergeben
 
 3.3 Prima vista Training
 
-
+•
 
-mittelschwere melodische und rhythmische Wendungen vom Blatt
-lesend oder nach Gehör erfassen und wiedergeben
+mittelschwere melodische und rhythmische Wendungen
+vom Blatt lesend oder nach Gehör erfassen und wiedergeben
 
 4. Produktion (Erfinden)
 
@@ -117726,19 +118034,17 @@ Die Schülerinnen und Schüler können
 
 4.1 Arrangieren
 
-
+•
 
-in Kleingruppen vorgegebenes Material stilgerecht arrangieren
-(z.B. mittelalterlicher Tanz)
+in Kleingruppen vorgegebenes Material stilgerecht arrangieren (z.B. mittelalterlicher Tanz)
 
 4.2. Komponieren
 
-
+•
 
-stilistische Merkmale in einfachen kompositorischen Prozessen
-einbeziehen
+stilistische Merkmale in einfachen kompositorischen Prozessen einbeziehen
 
-140
+141
 
 Ergänzungsfach Musik
 STUNDENDOTATION
@@ -117766,7 +118072,8 @@ Die Schülerinnen und Schüler können
 
 1.1 Werkkenntnis
 
-− einige Werke mit verschiedenen Analysemethoden adäquat beschreiben
+− einige Werke mit verschiedenen Analysemethoden adäquat
+beschreiben
 
 1.2. Stilkunde
 
@@ -117782,17 +118089,17 @@ Teilgebiete zur Auswahl
 
 2.2. eigene Komposition
 
-o im Rahmen des gewählten Themas Musik adäquat beschreiben und
-analysieren
+o im Rahmen des gewählten Themas Musik adäquat beschreiben und analysieren
 o eine selbständige Recherche zum gewählten Thema durchführen
-o ihre Ergebnisse der Analyse und der Recherche in geeigneter Form
-schriftlich darstellen und mündlich präsentieren
-o ein eigenes Musikstück oder ein eigenes Arrangement verfassen
-und adäquat notieren
-o einen angemessen anspruchsvollen Tonsatz (tonalen oder experimentellen Charakters) schreiben
-o eine Interpretation des eigenen Stücks oder Arrangements erarbeiten
+o ihre Ergebnisse der Analyse und der Recherche in geeigneter
+Form schriftlich darstellen und mündlich präsentieren
+o ein eigenes Musikstück oder ein eigenes Arrangement verfassen und adäquat notieren
+o einen angemessen anspruchsvollen Tonsatz (tonalen oder
+experimentellen Charakters) schreiben
+o eine Interpretation des eigenen Stücks oder Arrangements
+erarbeiten
 
-141
+142
 
 Ergänzungsfach Pädagogik und Psychologie
 STUNDENDOTATION
@@ -117818,79 +118125,80 @@ Wissenschaften
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
- den Forschungsgegenstand und die Ziele der Pädagogik bzw. der
-Psychologie erläutern.
- Alltagstheorien von wissenschaftlichen Theorien unterscheiden.
+• den Forschungsgegenstand und die Ziele der Pädagogik
+bzw. der Psychologie erläutern.
+• Alltagstheorien von wissenschaftlichen Theorien unterscheiden.
 
 1.2. Modellvorstellungen
 
-
+•
 
-mit Hilfe einfacher Modellvorstellungen psychische Prozesse und
-Verhalten systematisch beschreiben. Z.B.: Grundmodell psychischen Geschehens gemäss H.P. Nolting.
+mit Hilfe einfacher Modellvorstellungen psychische Prozesse
+und Verhalten systematisch beschreiben. Z.B.: Grundmodell
+psychischen Geschehens gemäss H.P. Nolting.
 
 1.3. Methoden
 
-
+•
 
-Untersuchungen im Hinblick auf das methodische Vorgehen und
-deren Befunde kritisch reflektieren.
+Untersuchungen im Hinblick auf das methodische Vorgehen
+und deren Befunde kritisch reflektieren.
 
 2. Lerngebiet: Allgemeine Psychologie
 Grobinhalte
 Teilgebiete zur Auswahl
-2.1 Psychische Funktionen und Fähigkeiten
+2.1 Psychische Funktionen und
+Fähigkeiten
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
- die Bedeutung bestimmter psychischer Phänomene wie Sprache,
-Denken oder Wahrnehmung für das menschliche Erleben und Verhalten darlegen. Z.B. in ausgewählten Beispielen aus dem Alltag
-typische Denk- und Wahrnehmungsmuster bei Stress- oder Misserfolgserleben identifzieren.
+• die Bedeutung bestimmter psychischer Phänomene wie
+Sprache, Denken oder Wahrnehmung für das menschliche
+Erleben und Verhalten darlegen. Z.B. in ausgewählten Beispielen aus dem Alltag typische Denk- und Wahrnehmungsmuster bei Stress- oder Misserfolgserleben identifzieren.
 
 2.2 Psychische Kräfte
 
-
-
+•
+•
+•
 
-
+den Zusammenhang zwischen Kognition, Emotion und Motivation herstellen.
+die Bedingungen und Auswirkungen ausgewählter emotionaler und motivationaler Zustände, z.B. Angst, Stress und
+Liebe erläutern.
+Möglichkeiten für die (Wieder-) Herstellung eines inneren
+Gleichgewichts aufzeigen. Z.B.: Persönliche Stressverstärker
+erkennen und verändern.
 
-den Zusammenhang zwischen Kognition, Emotion und Motivation
-herstellen.
-die Bedingungen und Auswirkungen ausgewählter emotionaler
-und motivationaler Zustände, z.B. Angst, Stress und Liebe erläutern.
-Möglichkeiten für die (Wieder-) Herstellung eines inneren Gleichgewichts aufzeigen. Z.B.: Persönliche Stressverstärker erkennen
-und verändern.
-
-142
+143
 
 3. Lerngebiet: Erziehungstheorie und Erziehungspraxis
 Grobinhalte
 Teilgebiete zur Auswahl
-3.1. Aufgaben, Ziele und Inhalte der
-Erziehung
+3.1. Aufgaben, Ziele und Inhalte
+der Erziehung
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
- „Personalisation, Sozialisation und Enkulturation“ als grundlegende Aufgaben der Erziehung darstellen.
- mögliche negative Folgen einer unzulänglichen oder fehlenden
-Erziehung aufzeigen, z.B. Hospitalismus.
- die Bedeutung der Beziehung begründen. Z.B. Bindungstheorie.
- Erziehungskonzepte in ihrer historischen, gesellschaftlichen und
-individuellen Bedingtheit erkennen.
+• „Personalisation, Sozialisation und Enkulturation“ als grundlegende Aufgaben der Erziehung darstellen.
+• mögliche negative Folgen einer unzulänglichen oder fehlenden Erziehung aufzeigen, z.B. Hospitalismus.
+• die Bedeutung der Beziehung begründen. Z.B. Bindungstheorie.
+• Erziehungskonzepte in ihrer historischen, gesellschaftlichen
+und individuellen Bedingtheit erkennen.
 
-3.2 Erziehungsmassnahmen und -stile
+3.2 Erziehungsmassnahmen und stile
 
-
-
+•
+•
 
-
-
+•
+•
 
-unterschiedliche Erziehungsmassnahmen situationsbezogen evaluieren.
-Merkmale der sozialen Interaktion und Kommunikation in autoritären, antiautoritären, laisser-faire und demokratischen Erziehungshaltungen erkennen und deren Auswirkungen auf die Persönlichkeitsentwicklung ableiten.
+unterschiedliche Erziehungsmassnahmen situationsbezogen
+evaluieren.
+Merkmale der sozialen Interaktion und Kommunikation in
+autoritären, antiautoritären, laisser-faire und demokratischen Erziehungshaltungen erkennen und deren Auswirkungen auf die Persönlichkeitsentwicklung ableiten.
 das typologische Konzept nach Lewin und das dimensionsorientierte Konzept von Tausch & Tausch miteinander vergleichen.
-zu konkreten Erziehungssituationen fundiert Stellung nehmen und
-begründete Handlungsvorschläge entwickeln.
+zu konkreten Erziehungssituationen fundiert Stellung nehmen und begründete Handlungsvorschläge entwickeln.
 
 4. Lerngebiet: Individuum und Gesellschaft
 Grobinhalte
@@ -117899,59 +118207,59 @@ Teilgebiete zur Auswahl
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
- ausgewählte psychische Phänomene (z.B. Sprache, Denken, Emotion) und Sozialverhalten in ihrem Entwicklungsverlauf beschreiben.
+• ausgewählte psychische Phänomene (z.B. Sprache, Denken,
+Emotion) und Sozialverhalten in ihrem Entwicklungsverlauf
+beschreiben.
 
 4.2 Persönlichkeit
 
-
+•
 
-
-
-
+•
+•
 4.3. Soziale Interaktion und Kommunikation
 
-
+•
 
-
-
+•
+•
+
+die Begriffe und Konstrukte von mindestens zwei Denkmodellen beschreiben und erläutern. Z.B. Tiefenpsychologie,
+Verhaltenspsychologie, humanistische oder systemische Psychologie.
+aus mindestens zwei der oben genannten Perspektiven das
+Erleben und Verhalten in konkreten Fallbeispielen analysieren.
+von einem gegebenen Fall pädagogische oder psychologische Massnahmen ableiten.
+gruppenspezifische Merkmale und sozialpsychologische
+Prozesse erläutern. Z.B.: Gruppe, Rolle, Normen, normativer
+und informativer sozialer Einfluss, Minderheits-, Mehrheitseinfluss.
+aktuelle sozialpsychologische Phänomene analysieren. Z.B.
+Mobbing, Zivilcourage.
+Gesprächsstörungen mit Hilfe eines kommunikationspsychologischen Modells diagnostizieren und Möglichkeiten
+einer gelungenen Kommunikation aufzeigen. Z.B. Kommunikationsmodelle von Schulz v. Thun oder Watzlawick.
+
+144
 
 4.4. Psychische Gesundheit und
 Krankheit
 
-
-
+•
+•
 
-die Begriffe und Konstrukte von mindestens zwei Denkmodellen
-beschreiben und erläutern. Z.B. Tiefenpsychologie, Verhaltenspsychologie, humanistische oder systemische Psychologie.
-aus mindestens zwei der oben genannten Perspektiven das Erleben und Verhalten in konkreten Fallbeispielen analysieren.
-von einem gegebenen Fall pädagogische oder psychologische
-Massnahmen ableiten.
-gruppenspezifische Merkmale und sozialpsychologische Prozesse
-erläutern. Z.B.: Gruppe, Rolle, Normen, normativer und informativer sozialer Einfluss, Minderheits-, Mehrheitseinfluss.
-aktuelle sozialpsychologische Phänomene analysieren. Z.B. Mobbing, Zivilcourage.
-Gesprächsstörungen mit Hilfe eines kommunikationspsychologischen Modells diagnostizieren und Möglichkeiten einer gelungenen Kommunikation aufzeigen. Z.B. Kommunikationsmodelle von
-Schulz v. Thun oder Watzlawick.
-Kriterien für eine psychische Störung nennen und den Normbegriff
-kritisch hinterfragen.
-die zentralen Symptome von ausgewählten psychischen Störun-
+•
+•
+•
 
-143
-
-
-
-
-
-
-gen beschreiben. Z.B. Depression, Angst- und Zwangsstörung,
-Essstörung, Borderline, Schizophrenie, Suizidalität.
-mögliche Ursachen und Risikofaktoren von psychischen Störungen
-darlegen.
-auf Grundlage zweier Ansätze einen Therapieplan skizzieren, z.B.
-psychoanalytischer, verhaltenstherapeutischer, klientenzentrierter
-oder systemischer Ansatz.
+Kriterien für eine psychische Störung nennen und den
+Normbegriff kritisch hinterfragen.
+die zentralen Symptome von ausgewählten psychischen
+Störungen beschreiben. Z.B. Depression, Angst- und
+Zwangsstörung, Essstörung, Borderline, Schizophrenie, Suizidalität.
+mögliche Ursachen und Risikofaktoren von psychischen
+Störungen darlegen.
+auf Grundlage zweier Ansätze einen Therapieplan skizzieren, z.B. psychoanalytischer, verhaltenstherapeutischer, klientenzentrierter oder systemischer Ansatz.
 Möglichkeiten zur Förderung und Erhaltung von psychischer Gesundheit aufzeigen.
 
-144
+145
 
 Ergänzungsfach Philosophie
 STUNDENDOTATION
@@ -117969,7 +118277,8 @@ Wochenstunden
 4
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
-Lerngebiete / Grobinhalte zur Auswahl
+Lerngebiete / Grobinhalte zur
+Auswahl
 
 fachliche Kompetenzen
 
@@ -117981,79 +118290,81 @@ Die Schülerinnen und Schüler können
 
 1. 2 Wichtige Fragestellungen der
 philosophischen Tradition
-2. Grundlegende Themen und Begriffe der Philosophie
-
-2.1 Anthropologie: Menschenbilder
-verschiedener Epochen (obligatorisch)
+2. Grundlegende Themen und
+Begriffe der Philosophie
+2.1 Anthropologie: Menschenbilder verschiedener Epochen (obligatorisch)
 
 2. 2 Erkenntnistheorie: Ideenlehre
-(Platon), Rationalismus, Empirismus,
-Kantsche Erkenntnistheorie, Konstruktivismus (obligatorisch)
-2. 3 Methoden des Denkens (Logik,
-Dialektik, Phänomenologie, Hermeneutik)
+(Platon), Rationalismus, Empirismus, Kantsche Erkenntnistheorie,
+Konstruktivismus (obligatorisch)
+2. 3 Methoden des Denkens (Logik, Dialektik, Phänomenologie,
+Hermeneutik)
 
 − die Eigenart des philosophischen Fragens verstehen.
-− Anlässe des Philosophierens (Staunen, Zweifel, Kritik, Aufklärung,
-Sinnfrage) nachvollziehen.
-− hinter einem alltäglichen Phänomen eine philosophische Fragestellung sehen (z.B. Was ist Zeit?).
+− Anlässe des Philosophierens (Staunen, Zweifel, Kritik, Aufklärung, Sinnfrage) nachvollziehen.
+− hinter einem alltäglichen Phänomen eine philosophische
+Fragestellung sehen (z.B. Was ist Zeit?).
 − wichtige philosophische Fragestellungen verstehen.
 
 Die Schülerinnen und Schüler können
-− die Dimensionen und die Problematik der spezifisch menschlichen
-Existenzweise erkennen (z.B. anthropologische Konstanten wie
-Sprache und Wissen vom eigenen Tod).
-− verschiedene Menschenbilder unterscheiden und historisch einordnen.
+− die Dimensionen und die Problematik der spezifisch menschlichen Existenzweise erkennen (z.B. anthropologische Konstanten wie Sprache und Wissen vom eigenen Tod).
+− verschiedene Menschenbilder unterscheiden und historisch
+einordnen.
 − den Bezug anthropologischer Sichtweisen zu ihrem eigenen
 Menschsein herstellen.
-− sich ausweisen in der Kenntnis erkenntnistheoretischer Grundbegriffe und Grundpositionen.
+− sich ausweisen in der Kenntnis erkenntnistheoretischer
+Grundbegriffe und Grundpositionen.
 − die Möglichkeitsbedingungen und Grenzen des menschlichen Erkennens überprüfen.
-− sowohl Meinungen als auch wissenschaftliche Erkenntnisprozesse
-auf ihre Qualität hin untersuchen.
+− sowohl Meinungen als auch wissenschaftliche Erkenntnisprozesse auf ihre Qualität hin untersuchen.
 − die logische Gültigkeit von Argumenten überprüfen.
-− die Relativität und Geschichtlichkeit von Wahrheitstheorien erkennen (Problematisierungen der Beziehung von Denken und Wirklichkeit).
+− die Relativität und Geschichtlichkeit von Wahrheitstheorien
+erkennen (Problematisierungen der Beziehung von Denken
+und Wirklichkeit).
 
 2. 4 Wahrheitstheorien
 2. 5 Sprachphilosophie (optional)
 
-− grundlegende Probleme und Begriffe der Sprachphilosophie analysieren (z.B. Zeichencharakter der Sprache, sprachliches Handeln,
-Sprachspiele).
-− die Bedingtheit des Denkens durch die Strukturen der Sprache
-erfassen.
+− grundlegende Probleme und Begriffe der Sprachphilosophie
+analysieren (z.B. Zeichencharakter der Sprache, sprachliches
+Handeln, Sprachspiele).
+− die Bedingtheit des Denkens durch die Strukturen der Sprache erfassen.
 
-145
+146
 
-Lerngebiete / Grobinhalte zur Auswahl
-2. 6 Ethik: Tugendethik, Utilitarismus,
-Deontologie (Kant), Relativismus,
-Diskursethik (obligatorisch)
+Lerngebiete / Grobinhalte zur
+Auswahl
+2. 6 Ethik: Tugendethik, Utilitarismus, Deontologie (Kant), Relativismus, Diskursethik (obligatorisch)
 
 2. 7 Politische Philosophie (optional)
 
 3. Philosophische Texte
-3.1 Philosophische Texte der Antike,
-des Mittelalters, der Neuzeit und der
-Gegenwart
+3.1 Philosophische Texte der Antike, des Mittelalters, der Neuzeit
+und der Gegenwart
+
+fachliche Kompetenzen
+− sich ausweisen in der Kenntnis ethischer Grundbegriffe und
+-Positionen.
+− ein ethisches Problem aufgrund verschiedener ethischer
+Grundpositionen beurteilen und eine eigene differenzierte
+und begründete Stellungnahme entwickeln.
+− hinter aktuellen Geschehnissen ein allfälliges ethisches Problem erkennen.
+− verschiedene Staatstheorien und ihre zugrundeliegenden
+Menschenbilder erklären (z.B. Demokratietheorien/Marxismus)
+− grundlegende Begriffe der politischen Philosophie (Gerechtigkeit, Macht, Glück usw.) erfassen.
+Die Schülerinnen und Schüler können
+− den philosophischen Fragen und Texten in beharrlicher Analyse-und Denkarbeit nachgehen, auch wenn sich Schwierigkeiten ergeben.
+− verschiedene philosophische Texte im Hinblick auf dieselbe
+philosophische Fragestellung in Beziehung zueinander setzen.
+− ausgewählte Textausschnitte selbständig lesen und verstehen.
+− die Hauptgedanken wichtiger Philosophen und bedeutender
+philosophischer Strömungen in ihre kulturgeschichtlichen
+Orte einordnen.
 
 3. 2 Methoden der Textinterpretation
 
-fachliche Kompetenzen
-− sich ausweisen in der Kenntnis ethischer Grundbegriffe und Positionen.
-− ein ethisches Problem aufgrund verschiedener ethischer Grundpositionen beurteilen und eine eigene differenzierte und begründete
-Stellungnahme entwickeln.
-− hinter aktuellen Geschehnissen ein allfälliges ethisches Problem
-erkennen.
-− verschiedene Staatstheorien und ihre zugrundeliegenden Menschenbilder erklären (z.B. Demokratietheorien/Marxismus)
-− grundlegende Begriffe der politischen Philosophie (Gerechtigkeit,
-Macht, Glück usw.) erfassen.
-Die Schülerinnen und Schüler können
-− den philosophischen Fragen und Texten in beharrlicher Analyseund Denkarbeit nachgehen, auch wenn sich Schwierigkeiten ergeben.
-− verschiedene philosophische Texte im Hinblick auf dieselbe philosophische Fragestellung in Beziehung zueinander setzen.
-− ausgewählte Textausschnitte selbständig lesen und verstehen.
-− die Hauptgedanken wichtiger Philosophen und bedeutender philosophischer Strömungen in ihre kulturgeschichtlichen Orte einordnen.
 − mit sprachlicher Sensibilität an Texte herantreten.
 − textanalytische Verfahrensweisen anwenden.
-− mit verschiedenen Methoden Texte erschliessen (Logik, Dialektik,
-Phänomenologie, Hermeneutik).
+− mit verschiedenen Methoden Texte erschliessen (Logik, Dialektik, Phänomenologie, Hermeneutik).
 
 4. Methoden der philosophischen
 Auseinandersetzung
@@ -118063,12 +118374,12 @@ Die Schülerinnen und Schüler können
 4.1 Der philosophische Dialog
 
 − die sokratische Methode der Dialogführung anwenden.
-− philosophische Fragen und Themen im Dialog gemeinsam entwickeln
+− philosophische Fragen und Themen im Dialog gemeinsam
+entwickeln
 
 4. 2 Der philosophische Essay
 
-− philosophische Fragen und Themen in einem argumentierenden
-Essay selbständig entwickeln und vertiefen
+− philosophische Fragen und Themen in einem argumentierenden Essay selbständig entwickeln und vertiefen
 
 4.3 Die Erörterung
 
@@ -118079,35 +118390,37 @@ Essay selbständig entwickeln und vertiefen
 
 Die Schülerinnen und Schüler können
 
+147
+
+Lerngebiete / Grobinhalte zur
+Auswahl
 5.1 Anwenden
-
-− grundlegende und ausgewählte philosophische Begriffe sachgemäss verwenden.
-− ausgewählte philosophische Positionen und Theorien verstehen,
-einordnen und vergleichen.
-
-146
-
-Lerngebiete / Grobinhalte zur Auswahl
-
-fachliche Kompetenzen
-− philosophische Theorien oder Modelle auf Einzelfälle und gesellschaftliche Probleme beziehen.
-− den Zusammenhang zwischen einer philosophischen Frage oder
-Theorie und der persönlichen Lebensweit herstellen.
 
 5. 2 Beurteilen
 
 5. 3 Selbständiges Weiterdenken
 
-− ausgewählte philosophische Positionen und Theorien auf ihre
-Stichhaltigkeit und Widerspruchslosigkeit prüfen und zu einem eigenen Urteil gelangen.
-− Konsequenzen philosophischer Positionen und Theorien abschätzen.
-− philosophisches Denken von fachwissenschaftlichen und religiösen
-Ansätzen unterscheiden.
+fachliche Kompetenzen
+− grundlegende und ausgewählte philosophische Begriffe
+sachgemäss verwenden.
+− ausgewählte philosophische Positionen und Theorien verstehen, einordnen und vergleichen.
+− philosophische Theorien oder Modelle auf Einzelfälle und
+gesellschaftliche Probleme beziehen.
+− den Zusammenhang zwischen einer philosophischen Frage
+oder Theorie und der persönlichen Lebensweit herstellen.
+− ausgewählte philosophische Positionen und Theorien auf
+ihre Stichhaltigkeit und Widerspruchslosigkeit prüfen und zu
+einem eigenen Urteil gelangen.
+− Konsequenzen philosophischer Positionen und Theorien
+abschätzen.
+− philosophisches Denken von fachwissenschaftlichen und
+religiösen Ansätzen unterscheiden.
 − einen philosophischen Gedanken selbständig weiterführen.
-− selbsterworbene (philosophische) Erkenntnisse fachgerecht darstellen und vertreten.
+− selbsterworbene (philosophische) Erkenntnisse fachgerecht
+darstellen und vertreten.
 − komplexe Zusammenhänge begrifflich klar darstellen.
 
-147
+148
 
 Schwerpunktfach Philosophie/Pädagogik/Psychologie
 STUNDENDOTATION
@@ -118127,8 +118440,8 @@ Wochenstunden
 
 6
 
-I. LERNGEBIETE UND FACHLICHE KOMPETENZEN DER TEILFÄCHER PÄDAGOGIK
-& PSYCHOLOGIE
+I. LERNGEBIETE UND FACHLICHE KOMPETENZEN DER TEILFÄCHER
+PÄDAGOGIK & PSYCHOLOGIE
 3. KLASSE
 1. Lerngebiet: Grundlagen der Fachgebiete Pädagogik und Psychologie
 Grobinhalte
@@ -118142,14 +118455,17 @@ Wissenschaften
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
-den Forschungsgegenstand und die Ziele der Pädagogik bzw. der Psychologie erläutern.
+den Forschungsgegenstand und die Ziele der Pädagogik bzw.
+der Psychologie erläutern.
 Alltagstheorien von wissenschaftlichen Theorien unterscheiden.
-mit Hilfe einfacher Modellvorstellungen psychische Prozesse und Verhalten systematisch beschreiben. Z.B.: Grundmodell psychischen Geschehens gemäss H.P. Nolting.
-geistes- und sozialwissenschaftliche Methoden darstellen. Bsp. Experiment, Test, Befragung, Interview, hermeneutisches Verfahren.
-Untersuchungen im Hinblick auf das methodische Vorgehen und deren
-Befunde kritisch reflektieren.
-eine kleinere Untersuchung gemäss der empirischen Vorgehensweise
-entwickeln, durchführen und auswerten.
+mit Hilfe einfacher Modellvorstellungen psychische Prozesse
+und Verhalten systematisch beschreiben. Z.B.: Grundmodell
+psychischen Geschehens gemäss H.P. Nolting.
+geistes- und sozialwissenschaftliche Methoden darstellen. Bsp.
+Experiment, Test, Befragung, Interview, hermeneutisches Verfahren.
+Untersuchungen im Hinblick auf das methodische Vorgehen
+und deren Befunde kritisch reflektieren.
+eine kleinere Untersuchung gemäss der empirischen Vorgehensweise entwickeln, durchführen und auswerten.
 
 2. Lerngebiet: Entwicklung und Persönlichkeit
 Grobinhalte
@@ -118162,14 +118478,17 @@ Teilgebiete zur Auswahl
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
 illustrieren, wie Anlage, Umwelt und Selbst die Persönlichkeitsentwicklung wechselseitig steuern.
-ausgewählte psychische Phänomene (z.B. Sprache, Denken, Emotion)
-und Sozialverhalten in ihrem Entwicklungsverlauf beschreiben.
-die Begriffe und Konstrukte von mindestens zwei Denkmodellen beschreiben und erläutern. Z.B. Tiefenpsychologie, klassische und kognitive Verhaltenspsychologie, humanistische oder systemische Psychologie.
-aus mindestens zwei der oben genannten Perspektiven das Erleben
-und Verhalten in konkreten Fallbeispielen analysieren.
-zu einem Fall pädagogische oder psychologische Massnahmen entwickeln.
+ausgewählte psychische Phänomene (z.B. Sprache, Denken,
+Emotion) und Sozialverhalten in ihrem Entwicklungsverlauf
+beschreiben.
+die Begriffe und Konstrukte von mindestens zwei Denkmodellen beschreiben und erläutern. Z.B. Tiefenpsychologie, klassische und kognitive Verhaltenspsychologie, humanistische oder
+systemische Psychologie.
+aus mindestens zwei der oben genannten Perspektiven das Erleben und Verhalten in konkreten Fallbeispielen analysieren.
+zu einem Fall pädagogische oder psychologische Massnahmen
 
-148
+149
+
+entwickeln.
 
 3. Lerngebiet: Allgemeine Psychologie
 Grobinhalte
@@ -118182,19 +118501,23 @@ Teilgebiete zur Auswahl
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
-grundlegende Faktoren und Funktionen der Wahrnehmung darstellen.
-Z.B. individuelle und soziale Faktoren, selektive Funktion.
-die Bedeutung der Wahrnehmung für das menschliche Erleben und
-Verhalten darlegen. Z.B. in ausgewählten Beispielen aus dem Alltag
-typische Denk- und Wahrnehmungsmuster bei Stress- oder Misserfolgserleben identifzieren.
-kognitive Prozesse und Fähigkeiten beschreiben. Z.B. Sprache, Denken, Gedächtnis, Intelligenz.
-Anwendungsbezüge herstellen. Z.B. effektive Lernstrategien entwickeln.
-den Zusammenhang zwischen Kognition, Emotion und Motivation
-erkennen.
-die Bedingungen und Auswirkungen ausgewählter emotionaler und
-motivationaler Zustände, z.B. Angst, Stress und Liebe, erläutern.
-Möglichkeiten für die (Wieder-) Herstellung eines inneren Gleichgewichts aufzeigen. Z.B.: Persönliche Stressverstärker wahrnehmen und
-verändern.
+grundlegende Faktoren und Funktionen der Wahrnehmung
+darstellen. Z.B. individuelle und soziale Faktoren, selektive
+Funktion.
+die Bedeutung der Wahrnehmung für das menschliche Erleben
+und Verhalten darlegen. Z.B. in ausgewählten Beispielen aus
+dem Alltag typische Denk- und Wahrnehmungsmuster bei
+Stress- oder Misserfolgserleben identifzieren.
+kognitive Prozesse und Fähigkeiten beschreiben. Z.B. Sprache,
+Denken, Gedächtnis, Intelligenz.
+Anwendungsbezüge herstellen. Z.B. effektive Lernstrategien
+entwickeln.
+den Zusammenhang zwischen Kognition, Emotion und Motivation erkennen.
+die Bedingungen und Auswirkungen ausgewählter emotionaler
+und motivationaler Zustände, z.B. Angst, Stress und Liebe, erläutern.
+Möglichkeiten für die (Wieder-) Herstellung eines inneren
+Gleichgewichts aufzeigen. Z.B.: Persönliche Stressverstärker
+wahrnehmen und verändern.
 
 4. Lerngebiet: Soziale Interaktion
 Grobinhalte
@@ -118205,14 +118528,12 @@ Teilgebiete zur Auswahl
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
-gruppenspezifische Merkmale und sozialpsychologische Prozesse erläutern. Z.B.: Gruppe, Rolle, Normen, normativer und informativer
-sozialer Einfluss, Minderheits-, Mehrheitseinfluss.
-die Bedingungen für „Hilfsbereitschaft“, „Autorität“ und „Gehorsam“
-am Beispiel klassischer sozialpsychologischer Experimente aufzeigen.
-Z.B.: Darley & Latané, Milgram, Zimbardo.
-aktuelle sozialpsychologische Phänomene analysieren. Z.B. Mobbing,
-Zivilcourage.
-Gesprächsstörungen mit Hilfe eines Kommunikationsmodelles diagnostizieren und Möglichkeiten einer gelungenen Kommunikation aufzeigen. Z.B. Schulz von Thun oder Watzlawick.
+gruppenspezifische Merkmale und sozialpsychologische Prozesse erläutern. Z.B.: Gruppe, Rolle, Normen, normativer und informativer sozialer Einfluss, Minderheits-, Mehrheitseinfluss.
+die Bedingungen für „Hilfsbereitschaft“, „Autorität“ und „Gehorsam“ am Beispiel klassischer sozialpsychologischer Experimente aufzeigen. Z.B.: Darley & Latané, Milgram, Zimbardo.
+aktuelle sozialpsychologische Phänomene analysieren. Z.B.
+Mobbing, Zivilcourage.
+Gesprächsstörungen mit Hilfe eines Kommunikationsmodelles
+diagnostizieren und Möglichkeiten einer gelungenen Kommunikation aufzeigen. Z.B. Schulz von Thun oder Watzlawick.
 
 4. KLASSE
 1. Lerngebiet: Erziehungstheorie und Erziehungspraxis
@@ -118222,62 +118543,55 @@ Teilgebiete zur Auswahl
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
 
-149
+150
 
 1.1. Geschichte der Pädagogik
 
-1.2. Aufgaben, Ziele und Inhalte der
-Erziehung
+1.2. Aufgaben, Ziele und Inhalte
+der Erziehung
 
-1.3. Erziehungsmassnahmen und -stile
+1.3. Erziehungsmassnahmen und stile
 
-Erziehungskonzepte ausgewählter Pädagogen und Pädagoginnen
-darstellen und in ihrer historischen, gesellschaftlichen und individuellen
-Bedingtheit erkennen: z.B. J. Itard, J.J. Rousseau, H. Pestalozzi, M.
-Montessori, A. Miller, A.S. Neill.
-„Personalisation, Sozialisation und Enkulturation“ als grundlegende
-Aufgaben der Erziehung darstellen.
-mögliche negative Folgen einer unzulänglichen oder fehlenden Erziehung aufzeigen, z.B. Hospitalismus.
+Erziehungskonzepte ausgewählter Pädagogen und Pädagoginnen darstellen und in ihrer historischen, gesellschaftlichen und
+individuellen Bedingtheit erkennen: z.B. J. Itard, J.J. Rousseau, H.
+Pestalozzi, M. Montessori, A. Miller, A.S. Neill.
+„Personalisation, Sozialisation und Enkulturation“ als grundlegende Aufgaben der Erziehung darstellen.
+mögliche negative Folgen einer unzulänglichen oder fehlenden
+Erziehung aufzeigen, z.B. Hospitalismus.
 die Bedeutung der Beziehung begründen. Z.B. Bindungstheorie.
-unterschiedliche Erziehungsmassnahmen situationsbezogen evaluieren.
-Merkmale der sozialen Interaktion und Kommunikation in autoritären,
-antiautoritären, laisser-faire und demokratischen Erziehungshaltungen
-erkennen und deren Auswirkungen auf die Persönlichkeitsentwicklung
-ableiten.
-das typologische Konzept nach Lewin und das dimensionsorientierte
-Konzept von Tausch & Tausch miteinander vergleichen.
-zu konkreten Erziehungssituationen fundiert Stellung nehmen und
-begründete Handlungsvorschläge entwickeln.
+unterschiedliche Erziehungsmassnahmen situationsbezogen
+evaluieren.
+Merkmale der sozialen Interaktion und Kommunikation in autoritären, antiautoritären, laisser-faire und demokratischen Erziehungshaltungen erkennen und deren Auswirkungen auf die
+Persönlichkeitsentwicklung ableiten.
+das typologische Konzept nach Lewin und das dimensionsorientierte Konzept von Tausch & Tausch miteinander vergleichen.
+zu konkreten Erziehungssituationen fundiert Stellung nehmen
+und begründete Handlungsvorschläge entwickeln.
 
 2. Lerngebiet: Psychische Gesundheit und psychische Störungen
 Grobinhalte
 Teilgebiete zur Auswahl
 2.1. Normfrage
-
 2.2 Psychische Krankheit
 
 2.3 Psychische Gesundheit
 
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
-Kriterien für eine psychische Störung nennen und den Normbegriff
-kritisch hinterfragen.
-die zentralen Symptome von ausgewählten psychischen Störungen
-beschreiben. Z.B. Depression, Angst- und Zwangsstörung, Essstörung,
-Borderline, Schizophrenie, Suizidalität.
+Kriterien für eine psychische Störung nennen und den Normbegriff kritisch hinterfragen.
+die zentralen Symptome von ausgewählten psychischen Störungen beschreiben. Z.B. Depression, Angst- und Zwangsstörung, Essstörung, Borderline, Schizophrenie, Suizidalität.
 mögliche Ursachen von psychischen Störungen darlegen.
-auf Grundlage zweier Ansätze einen Therapieplan skizzieren, z.B. psychoanalytischer, verhaltenstherapeutischer, klientenzentrierter oder
-systemischer Ansatz.
+auf Grundlage zweier Ansätze einen Therapieplan skizzieren,
+z.B. psychoanalytischer, verhaltenstherapeutischer, klientenzentrierter oder systemischer Ansatz.
 Möglichkeiten zur Prävention von psychischen Störungen aufzeigen.
-Ressourcen zur Förderung und Erhaltung von psychischer Gesundheit
-erläutern.
+Ressourcen zur Förderung und Erhaltung von psychischer Gesundheit erläutern.
 
-150
+151
 
 II. LERNGEBIETE UND FACHLICHE KOMPETENZEN DES TEILFACHS
 PHILOSOPHIE
 3. KLASSE
-Lerngebiete / Grobinhalte zur Auswahl
+Lerngebiete / Grobinhalte zur
+Auswahl
 
 fachliche Kompetenzen
 
@@ -118289,81 +118603,78 @@ Die Schülerinnen und Schüler können
 
 1. 2 Wichtige Fragestellungen der
 philosophischen Tradition
-2. Grundlegende Themen und Begriffe
-der Philosophie
-
-2.1 Anthropologie: Menschenbilder
-verschiedener Epochen (obligatorisch)
+2. Grundlegende Themen und
+Begriffe der Philosophie
+2.1 Anthropologie: Menschenbilder verschiedener Epochen (obligatorisch)
 
 2. 2 Erkenntnistheorie: Ideenlehre
-(Platon), Rationalismus, Empirismus,
-Kantsche Erkenntnistheorie, Konstruktivismus (obligatorisch)
+(Platon), Rationalismus, Empirismus, Kantsche Erkenntnistheorie,
+Konstruktivismus (obligatorisch)
 2. 3 Methoden des Denkens (Logik,
 Dialektik, Phänomenologie, Hermeneutik)
+2. 4 Wahrheitstheorien
+2. 5 Sprachphilosophie (optional)
+
+3. Philosophische Texte
+3.1 Philosophische Texte der Antike, des Mittelalters, der Neuzeit
+und der Gegenwart
 
 die Eigenart des philosophischen Fragens verstehen.
-Anlässe des Philosophierens (Staunen, Zweifel, Kritik, Aufklärung,
-Sinnfrage) nachvollziehen.
-hinter einem alltäglichen Phänomen eine philosophische Fragestellung
-sehen (z.B. Was ist Zeit?).
+Anlässe des Philosophierens (Staunen, Zweifel, Kritik, Aufklärung, Sinnfrage) nachvollziehen.
+hinter einem alltäglichen Phänomen eine philosophische Fragestellung sehen (z.B. Was ist Zeit?).
 
 wichtige philosophische Fragestellungen verstehen.
 
 Die Schülerinnen und Schüler können
-die Dimensionen und die Problematik der spezifisch menschlichen
-Existenzweise erkennen (z.B. anthropologische Konstanten wie Sprache, Wissen um den eigenen Tod).
-verschiedene Menschenbilder unterscheiden und historisch einordnen.
-den Bezug anthropologischer Sichtweisen zu ihrem eigenen Menschsein herstellen.
-sich ausweisen in der Kenntnis erkenntnistheoretischer Grundbegriffe
-und Grundpositionen.
-die Möglichkeitsbedingungen und Grenzen des menschlichen Erkennens überprüfen.
-sowohl Meinungen als auch wissenschaftliche Erkenntnisprozesse auf
-ihre Qualität hin untersuchen.
+die Dimensionen und die Problematik der spezifisch menschlichen Existenzweise erkennen (z.B. anthropologische Konstanten
+wie Sprache, Wissen um den eigenen Tod).
+verschiedene Menschenbilder unterscheiden und historisch
+einordnen.
+den Bezug anthropologischer Sichtweisen zu ihrem eigenen
+Menschsein herstellen.
+sich ausweisen in der Kenntnis erkenntnistheoretischer Grundbegriffe und Grundpositionen.
+die Möglichkeitsbedingungen und Grenzen des menschlichen
+Erkennens überprüfen.
+sowohl Meinungen als auch wissenschaftliche Erkenntnisprozesse auf ihre Qualität hin untersuchen.
 die logische Gültigkeit von Argumenten überprüfen.
-die Relativität und Geschichtlichkeit von Wahrheitstheorien erkennen
-(Problematisierungen der Beziehung von Denken und Wirklichkeit).
-
-2. 4 Wahrheitstheorien
-2. 5 Sprachphilosophie (optional)
-
-grundlegende Probleme und Begriffe der Sprachphilosophie analysieren (z.B. Zeichencharakter der Sprache, sprachliches Handeln, Sprachspiele).
-die Bedingtheit des Denkens durch die Strukturen der Sprache erfassen.
-
-3. Philosophische Texte
+die Relativität und Geschichtlichkeit von Wahrheitstheorien
+erkennen (Problematisierungen der Beziehung von Denken und
+Wirklichkeit).
+grundlegende Probleme und Begriffe der Sprachphilosophie
+analysieren (z.B. Zeichencharakter der Sprache, sprachliches
+Handeln, Sprachspiele).
+die Bedingtheit des Denkens durch die Strukturen der Sprache
+erfassen.
 
 Die Schülerinnen und Schüler können
-
-3.1 Philosophische Texte der Antike,
-des Mittelalters, der Neuzeit und der
-Gegenwart
-
-den philosophischen Fragen und Texten in beharrlicher Analyse-und
-Denkarbeit nachgehen, auch wenn sich Schwierigkeiten ergeben.
+den philosophischen Fragen und Texten in beharrlicher Analyseund Denkarbeit nachgehen, auch wenn sich Schwierigkeiten
+ergeben.
 verschiedene philosophische Texte im Hinblick auf dieselbe philosophische Fragestellung in Beziehung zueinander setzen.
 ausgewählte Textausschnitte selbständig lesen und verstehen.
 
-151
+152
 
-Lerngebiete / Grobinhalte zur Auswahl
+Lerngebiete / Grobinhalte zur
+Auswahl
+
+3. 2 Methoden der Textinterpretation
+4. Methoden der philosophischen
+Auseinandersetzung
 
 fachliche Kompetenzen
 
-3. 2 Methoden der Textinterpretation
-
 mit sprachlicher Sensibilität an Texte herantreten.
 textanalytische Verfahrensweisen anwenden.
+Die Schülerinnen und Schüler können
 
-4. Methoden der philosophischen
-Auseinandersetzung
 4.1 Der philosophische Dialog
+
+die sokratische Methode der Dialogführung erklären.
+philosophische Fragen und Themen im Dialog gemeinsam entwickeln.
 
 4. 2 Die Erörterung
 
-Die Schülerinnen und Schüler können
-die sokratische Methode der Dialogführung erklären.
-philosophische Fragen und Themen im Dialog gemeinsam entwickeln.
-Argumente entwickeln, auf ihre Stichhaltigkeit und Überzeugungskraft
-prüfen und gegeneinander abwägen.
+Argumente entwickeln, auf ihre Stichhaltigkeit und Überzeugungskraft prüfen und gegeneinander abwägen.
 Kriterien für eine differenzierte Stellungnahme anwenden.
 
 4. KLASSE
@@ -118371,53 +118682,53 @@ Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
 
-1. Grundlegende Themen und Begriffe
-der Philosophie
+1. Grundlegende Themen und
+Begriffe der Philosophie
 
 Die Schülerinnen und Schüler können
 
-1.1 Ethik: Tugendethik, Utilitarismus,
-Deontologie (Kant), Relativismus,
-Diskursethik (obligatorisch)
+1.1 Ethik: Tugendethik, Utilitarismus, Deontologie (Kant), Relativismus, Diskursethik (obligatorisch)
 
 1. 2 Politische Philosophie (optional)
 
 1. 3 Philosophie des Geistes (optional)
 
 2. Philosophische Texte
-2.1 Philosophische Texte der Antike,
-des Mittelalters, der Neuzeit und der
-Gegenwart
+2.1 Philosophische Texte der Antike, des Mittelalters, der Neuzeit
+und der Gegenwart
 
-2. 2 Methoden der Textinterpretation
-
-sich ausweisen in der Kenntnis ethischer Grundbegriffe (z.B. Moral,
-Werte, Normen, kategorischer Imperativ) und ethischer Positionen.
+sich ausweisen in der Kenntnis ethischer Grundbegriffe (z.B.
+Moral, Werte, Normen, kategorischer Imperativ) und ethischer
+Positionen.
 ein ethisches Problem aufgrund verschiedener ethischer Grundpositionen beurteilen und eine eigene differenzierte und begründete Stellungnahme entwickeln.
-hinter aktuellen Geschehnissen ein allfälliges ethisches Problem erkennen.
+hinter aktuellen Geschehnissen ein allfälliges ethisches Problem
+erkennen.
 verschiedene Staatstheorien und ihre zugrundeliegenden Menschenbilder erklären (z.B. Demokratietheorien, Marxismus).
-grundlegende Begriffe der politischen Philosophie (z.B. Gerechtigkeit,
-Macht, Glück) erfassen.
-verschiedene Theorien über den Bezug zwischen körperlichen und
-geistigen Zuständen (Leib-Seele-Problem) erklären.
-über die verschiedenen Manifestationen des Geistes (z.B. Bewusstsein,
-Selbstbewusstsein, Freiheit des Willens, Verstand, Vernunft) nachdenken.
+grundlegende Begriffe der politischen Philosophie (z.B. Gerechtigkeit, Macht, Glück) erfassen.
+verschiedene Theorien über den Bezug zwischen körperlichen
+und geistigen Zuständen (Leib-Seele-Problem) erklären.
+über die verschiedenen Manifestationen des Geistes (z.B. Bewusstsein, Selbstbewusstsein, Freiheit des Willens, Verstand,
+Vernunft) nachdenken.
 Die Schülerinnen und Schüler können
-ausgewählte philosophische Texte selbständig lesen, verstehen und
-kritisch interpretieren.
+ausgewählte philosophische Texte selbständig lesen, verstehen
+und kritisch interpretieren.
 verschiedene philosophische Texte im Hinblick auf dieselbe philosophische Fragestellung systematisch vergleichen.
-die Hauptgedanken wichtiger Philosophen und bedeutender philosophischer Strömungen in ihre kulturgeschichtlichen Orte einordnen.
+die Hauptgedanken wichtiger Philosophen und bedeutender
+philosophischer Strömungen in ihre kulturgeschichtlichen Orte
 
-mit verschiedenen Methoden Texte erschliessen (Logik, Dialektik,
-Phänomenologie, Hermeneutik).
-
-152
+153
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+einordnen.
 
-3. Methoden der philosophischen Auseinandersetzung
+2. 2 Methoden der Textinterpretation
+
+mit verschiedenen Methoden Texte erschliessen (Logik, Dialektik, Phänomenologie, Hermeneutik).
+
+3. Methoden der philosophischen
+Auseinandersetzung
 
 Die Schülerinnen und Schüler können
 
@@ -118429,13 +118740,11 @@ vertiefen.
 
 3.2 Der philosophische Essay
 
-philosophische Fragen und Themen in einem argumentierenden Essay
-selbständig entwickeln und vertiefen
+philosophische Fragen und Themen in einem argumentierenden Essay selbständig entwickeln und vertiefen
 
 3.3 Die Erörterung
 
-Argumente entwickeln, auf ihre Stichhaltigkeit und Überzeugungskraft
-prüfen und gegeneinander abwägen.
+Argumente entwickeln, auf ihre Stichhaltigkeit und Überzeugungskraft prüfen und gegeneinander abwägen.
 Kriterien für eine differenzierte Stellungnahme anwenden.
 
 4. Eigenes Philosophieren
@@ -118448,23 +118757,22 @@ Die Schülerinnen und Schüler können
 
 4.3 Selbständiges Weiterdenken
 
-grundlegende und ausgewählte philosophische Begriffe sachgemäss
-verwenden.
+grundlegende und ausgewählte philosophische Begriffe sachgemäss verwenden.
 ausgewählte philosophische Positionen und Theorien verstehen, einordnen und vergleichen.
 philosophische Theorien oder Modelle auf Einzelfälle und gesellschaftliche Probleme beziehen.
-den Zusammenhang zwischen einer philosophischen Frage oder Theorie und der persönlichen Lebensweit herstellen.
-ausgewählte philosophische Positionen und Theorien auf ihre Stichhaltigkeit und Widerspruchslosigkeit prüfen und zu einem eigenen Urteil
-gelangen.
+den Zusammenhang zwischen einer philosophischen Frage oder
+Theorie und der persönlichen Lebensweit herstellen.
+ausgewählte philosophische Positionen und Theorien auf ihre
+Stichhaltigkeit und Widerspruchslosigkeit prüfen und zu einem
+eigenen Urteil gelangen.
 Konsequenzen philosophischer Positionen und Theorien abschätzen.
-philosophisches Denken von fachwissenschaftlichen und religiösen
-Ansätzen unterscheiden.
-
+philosophisches Denken von fachwissenschaftlichen und religiösen Ansätzen unterscheiden.
 einen philosophischen Gedanken selbständig weiterführen.
-selbsterworbene (philosophische) Erkenntnisse fachgerecht darstellen
-und vertreten.
+selbsterworbene (philosophische) Erkenntnisse fachgerecht
+darstellen und vertreten.
 komplexe Zusammenhänge begrifflich klar darstellen.
 
-153
+154
 
 III. GEMEINSAME LERNGEBIETE UND FACHLICHE KOMPETENZEN DES
 KOMBINIERTEN SCHWERPUNKTFACHES PHILOSOPHIE/ PÄDAGOGIK/
@@ -118475,27 +118783,26 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können ...
 
-Zwischen den Lehrpersonen prozessual festgelegte Fragestellungen aus den
-im Lernplan genannten Lerngebieten.
+Zwischen den Lehrpersonen prozessual festgelegte Fragestellungen aus den im Lernplan genannten Lerngebieten.
 
-ein Thema differenziert aus der philosophischen, pädagogischen und
-psychologischen Perspektive betrachten.
+ein Thema differenziert aus der philosophischen, pädagogischen und psychologischen Perspektive betrachten.
 
-Beispiel einer interdisziplinären Fragestellung des PPP: Was ist normal?
+Beispiel einer interdisziplinären
+Fragestellung des PPP: Was ist
+normal?
 
 Bsp.:
-Philosophischer Ansatz: Warum denken wir in Oppositionen? Welche
-Differenzen/ Oppositionen dominieren in der abendländischen Kultur?
-(Geist-Körper Dualismus). Was sind und wie funktionieren Normsetzungen?
-Psychologischer Ansatz: Was heisst „Abweichung von der Norm“?
-Wann spricht man von Sinnkrise, Entwicklungsproblem oder psychischer Störung? Welches sind mögliche Ursachen? Welche Behandlung
-ist sinnvoll? Wie kann psychisches Leiden verhindert werden?
-Pädagogischer Ansatz: Welchen Zusammenhang gibt es zwischen
-Erzieherverhaltensweisen und der psychischen Abweichung? Unter
-welchen Umständen ist eine seelische Fehlentwicklung, wann eine
-gesunde Persönlichkeitsentwicklung wahrscheinlich?
+Philosophischer Ansatz: Warum denken wir in Oppositionen?
+Welche Differenzen/ Oppositionen dominieren in der abendländischen Kultur? (Geist-Körper Dualismus). Was sind und wie
+funktionieren Normsetzungen?
+Psychologischer Ansatz: Was heisst „Abweichung von der
+Norm“? Wann spricht man von Sinnkrise, Entwicklungsproblem
+oder psychischer Störung? Welches sind mögliche Ursachen?
+Welche Behandlung ist sinnvoll? Wie kann psychisches Leiden
+verhindert werden?
+Pädagogischer Ansatz: Welchen Zusammenhang gibt es zwischen Erzieherverhaltensweisen und der psychischen Abweichung? Unter welchen Umständen ist eine seelische Fehlentwicklung, wann eine gesunde Persönlichkeitsentwicklung wahrscheinlich?
 
-154
+155
 
 Grundlagenfach Physik
 STUNDENDOTATION
@@ -118521,16 +118828,23 @@ Grobinhalte
 
 fachliche Kompetenzen
 
-Die Schülerinnen und Schüler können
+Zehnerpotenzen und Dezimalvorsätze Die Schülerinnen und Schüler können
 − Dezimalvorsätze in Zehnerpotenzen
+Signifikante Ziffern
 umwandeln und umgekehrt.
-− die Genauigkeit einer Berechnung
+Physikalische Grössen und Einheiten
+−
+die Genauigkeit einer Berechnung
+Naturwissenschaftliche Methoden und
 abschätzen und Resultate mit sinnvoller
+Erkenntnisgewinnung
 Genauigkeit angeben.
-− bei Messungen den Messfehler abschätzen.
+− bei Messungen den Messfehler
 Die Inhalte dieses Lerngebietes sind auch
+abschätzen.
+integraler Bestandteil aller folgenden
 − mit physikalische Grössen und Einheiten
-integraler Bestandteil aller folgenden Lerngebiete!
+Lerngebiete!
 korrekt umgehen.
 − Naturwissenschaftliche Methoden zur
 Gewinnung von Erkenntnissen erklären.
@@ -118539,26 +118853,23 @@ Gewinnung von Erkenntnissen erklären.
 −
 −
 
-Zehnerpotenzen und Dezimalvorsätze
-Signifikante Ziffern
-Physikalische Grössen und Einheiten
-Naturwissenschaftliche Methoden und
-Erkenntnisgewinnung
-
 2. Lerngebiet: Mechanik – Kinematik
 Grobinhalte
-− Gleichförmige und gleichmässig
-beschleunigte geradlinige Bewegung
-− Gleichförmige Kreisbewegung
 
 fachliche Kompetenzen
+
 Die Schülerinnen und Schüler können
-− das Modell des Massenpunktes sinnvoll anwenden und seine Grenzen erkennen.
-− zur eindeutigen Beschreibung einer Bewegung
-das zugehörige Bezugssystem angeben.
-− Bewegungen mathematisch und mittels Diagrammen beschreiben und berechnen.
-− die Bewegung eines Körpers im freien Fall und
-Wurfbewegungen beschreiben und berechnen.
+− Gleichförmige und gleichmässig
+− das Modell des Massenpunktes sinnvoll
+beschleunigte geradlinige Bewegung
+anwenden und seine Grenzen erkennen.
+− Gleichförmige Kreisbewegung
+− zur eindeutigen Beschreibung einer Bewegung das zugehörige Bezugssystem angeben.
+− Bewegungen mathematisch und mittels
+Diagrammen beschreiben und berechnen.
+− die Bewegung eines Körpers im freien Fall
+und Wurfbewegungen beschreiben und
+berechnen.
 − Bewegungen messtechnisch erfassen.
 
 3. Lerngebiet: Mechanik – Dynamik
@@ -118570,17 +118881,18 @@ fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 − mit der Kraft als vektorielle Grösse
 umgehen.
+
+156
+
 − Kräfte und ihre Auswirkungen auf den
-Bewegungszustand untersuchen, erkennen
-und verstehen.
-
-155
-
+Bewegungszustand untersuchen,
+erkennen und verstehen.
 − den Unterschied zwischen schwerer und
 träger Masse erkennen.
-− in statischen und dynamischen Situationen
-die wirkenden Kräfte sowie die resultierende
-Kraft (bzw. Drehmomente) bestimmen.
+− in statischen und dynamischen
+Situationen die wirkenden Kräfte sowie
+die resultierende Kraft (bzw.
+Drehmomente) bestimmen.
 − die Kreisbewegung erklären.
 − Bewegungen in beschleunigten
 Bezugssystemen qualitativ erklären.
@@ -118605,7 +118917,8 @@ anwenden.
 unterscheiden.
 − die Bedeutung von Stossprozessen für
 Sport, Technik und moderne Physik
-erkennen und einfache Stösse berechnen.
+erkennen und einfache Stösse
+berechnen.
 
 3. KLASSE
 1. Lerngebiet: Mechanik – Hydrostatik/Aerostatik
@@ -118615,10 +118928,11 @@ Grobinhalte
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-− die Unterschiede in der Druckverteilung in
-idealen Flüssigkeiten und Gasen erklären.
-− den hydrostatischen Auftrieb erklären und
-berechnen.
+− die Unterschiede in der Druckverteilung
+in idealen Flüssigkeiten und Gasen
+erklären.
+− den hydrostatischen Auftrieb erklären
+und berechnen.
 
 2. Lerngebiet: Wärmelehre
 Grobinhalte
@@ -118628,52 +118942,55 @@ Interpretation
 − Wärme
 − Ideale Gase
 − Wärmekapazität & Phasenübergänge
-− Wärmetransport
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 − die Begriffe Wärme und Temperatur
 unterscheiden.
-− makrosopische Grössen mittels des Modells
-des idealen Gases mikroskopisch richtig
-deuten.
-− p, V und T eines idealen Gases in Beziehung
-setzen und Zustandsänderungen in
-Diagrammen darstellen.
+− makrosopische Grössen mittels des
+Modells des idealen Gases
+mikroskopisch richtig deuten.
+− p, V und T eines idealen Gases in
+
+157
+
+− Wärmetransport
+
+Beziehung setzen und
+Zustandsänderungen in Diagrammen
+darstellen.
 − Prozesse des Verdampfens und
-Kondensierens, Schmelzens und Erstarrens
-
-156
-
-sowie einfache kalorimetrische Prozesse
-beschreiben und berechnen.
-− die Wärmetransportprozesse Wärmeleitung,
-Konvektion und Wärmestrahlung
-unterscheiden und einfache Berechnungen
-anstellen.
+Kondensierens, Schmelzens und
+Erstarrens sowie einfache
+kalorimetrische Prozesse beschreiben
+und berechnen.
+− die Wärmetransportprozesse
+Wärmeleitung, Konvektion und
+Wärmestrahlung unterscheiden und
+einfache Berechnungen anstellen.
 
 3. Lerngebiet: Technik – Energietechnik
 Grobinhalte
+− Hauptsätze der Wärmelehre
+− Wärmekraftmaschinen ;
+thermodynamischer Wirkungsgrad
+Leistungszahl
+− Solarzellen (Aspekte der modernen
+Physik – Halbleitertechnik/physik)
+− Solarkonstante
+− Windenergie; strömungsmechanische
+Aspekte
 
 fachliche Kompetenzen
-
 Die Schülerinnen und Schüler können
-− Hauptsätze der Wärmelehre
 − die Umsetzung von Wärme in Arbeit in
-− Wärmekraftmaschinen ; thermodynamischer
 Kreisprozessen erklären und berechnen.
-Wirkungsgrad Leistungszahl
-− die Funktionsweise einer Wärmepumpe und
-− Solarzellen (Aspekte der modernen Physik –
-eines Kühlschrankes erklären.
-Halbleitertechnik/physik)
+− die Funktionsweise einer Wärmepumpe
+und eines Kühlschrankes erklären.
 − Bedeutung und Probleme regenerativer
-− Solarkonstante
-Energiequellen erkennen (Solarenergie und
-Windenergie).
-− Windenergie; strömungsmechanische
+Energiequellen erkennen (Solarenergie
+und Windenergie).
 − den anthropogenen Treibhauseffekt
-Aspekte
 erörtern und kennen die Bedeutung der
 Solarkonstanten.
 − die kulturelle, gesellschaftliche und
@@ -118683,38 +119000,38 @@ Wärmekraftmaschinen erkennen.
 4. Lerngebiet: Elektromagnetismus – Elektrizitätslehre
 Grobinhalte
 
-− Stromkreis: Spannung, Strom, Ohmscher
-Widerstand
-− Serie- und Parallelschaltung
-− Elektrische Leistung
-
 fachliche Kompetenzen
+
 Die Schülerinnen und Schüler können
-− die Bedeutung von Spannung und Strom
-anhand einer Analogie erklären.
+− die Bedeutung von Spannung und
+− Stromkreis: Spannung, Strom, Ohmscher
+Strom anhand einer Analogie erklären.
+Widerstand
 − Schaltungen aufbauen, ausmessen und
+− Serie- und Parallelschaltung
 berechnen.
-− die Bedeutung von Spannung, Strom und
-Leistung im Alltag kennen.
+− Elektrische Leistung
+− die Bedeutung von Spannung, Strom
+und Leistung im Alltag kennen.
 
 5. Lerngebiet: Mechanik – Gravitation
 Grobinhalte
-− Gravitationsgesetz und Gravitationsfeld
-− Planetenbewegung
 
 fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-− das Gravitationsgesetz und Gravitationsfeld
-anwenden, um Bewegungsgrössen von
+
+− Gravitationsgesetz und Gravitationsfeld Die Schülerinnen und Schüler können
+− das Gravitationsgesetz und
+− Planetenbewegung
+Gravitationsfeld anwenden, um
+Bewegungsgrössen von
 Himmelskörpern zu berechnen.
 − die Kepler’schen Gesetze anwenden und
 deren historische Bedeutung erkennen.
 
+158
+
 4. KLASSE
 1. Lerngebiet: Elektromagnetismus – Felder
-
-157
-
 Grobinhalte
 − Coulombgesetz und Elektrisches Feld
 − Erdmagnetfeld
@@ -118724,8 +119041,8 @@ Grobinhalte
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
-− die Kräfte zwischen Punktladungen mit Hilfe
-des Coulombgesetzes berechnen.
+− die Kräfte zwischen Punktladungen mit
+Hilfe des Coulombgesetzes berechnen.
 − das Konzept des Feldbegriffs erklären.
 − ein Feld grafisch darstellen.
 − die Analogie aber auch die Unterschiede
@@ -118733,9 +119050,8 @@ zwischen dem Gravitationsfeld und dem
 elektrischen Feld erkennen.
 − die Bedeutung des Erdmagnetfeldes
 erkennen.
-− das Magnetfeld um einen stromführenden
-Draht bzw. in einer Spule darstellen und
-einfache Berechnungen anstellen.
+− das Magnetfeld um einen stromführenden Draht bzw. in einer Spule darstellen und einfache Berechnungen
+anstellen.
 − Betrag und Richtung der Lorentzkraft
 bestimmen.
 − das Funktionsprinzip des Elektromotors
@@ -118743,32 +119059,36 @@ bzw. Generators erklären.
 
 2. Lerngebiet: Periodische Vorgänge
 Grobinhalte
-− Grundbegriffe (Frequenz, Kreisfrequenz,
-Periode, Elongation, Phase)
-− Differentialgleichung des harmonischen
-Oszillators
-− Federpendel
-− Fadenpendel
-− Longitudinal- und Transversalwellen
-− Wellengeschwindigkeit
-− Prinzip von Huygens
-− Wellenphänomene: Reflexion, Interferenz
-und Beugung
-− stehende Wellen
 
 fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-− den Zusammenhang zwischen Schwingung
-und Kreisbewegung verstehen und erklären.
+
+− Grundbegriffe (Frequenz, Kreisfrequenz, Die Schülerinnen und Schüler können
+Periode, Elongation, Phase)
+− den Zusammenhang zwischen
+− Differentialgleichung des harmonischen
+Schwingung und Kreisbewegung
+Oszillators
+verstehen und erklären.
+− Federpendel
 − Gemeinsamkeiten von Federpendel und
+− Fadenpendel
 Fadenpendel erkennen.
-− mit harmonischen Schwingungen
-Berechnungen anstellen.
-− das Resonanzphänomen erklären und seine
-Bedeutung erkennen.
+−
+mit
+harmonischen Schwingungen
+− Longitudinal- und Transversalwellen
+Berechnungen
+anstellen.
+− Wellengeschwindigkeit
+− das Resonanzphänomen erklären und
+− Prinzip von Huygens
+seine Bedeutung erkennen.
+− Wellenphänomene: Reflexion,
 − zwischen Wellen und Schwingungen
+Interferenz und Beugung
 unterscheiden.
 − die Reflexion und Interferenz von
+− stehende Wellen
 harmonischen Wellen verstehen und
 darstellen.
 − die Bedeutung stehender Wellen für die
@@ -118776,7 +119096,7 @@ Akustik erkennen.
 − das Prinzip von Huygens anschaulich
 anwenden.
 
-158
+159
 
 3. Lerngebiet: Neuere Physik
 Grobinhalte
@@ -118789,18 +119109,19 @@ Die Schülerinnen und Schüler können
 − Einblicke in Fragen der Astrophysik /
 Kosmologie
 
-− Grenzen der klassischen Physik erkennen.
-− Beugungsphänomene erörtern und einfache
-Berechnungen vornehmen.
+− Grenzen der klassischen Physik
+erkennen.
+− Beugungsphänomene erörtern und
+einfache Berechnungen vornehmen.
 − in einfachen Worten erörtern, was die
 Physik unter Wellen-Teilchen-Dualismus
 versteht.
 − die Bedeutung der Heisenberg'schen
 Unschärferelation erkennen.
-− einen Einblick in grundlegende Fragen der
-heutigen Physik gewinnen.
+− einen Einblick in grundlegende Fragen
+der heutigen Physik gewinnen.
 
-159
+160
 
 Ergänzungsfach Physik
 STUNDENDOTATION
@@ -118831,10 +119152,9 @@ Die Schülerinnen und Schüler können
 
 − Elastische und inelastische Stösse
 
-− die Impulserhaltung einsetzen, um Stossvorgänge zu beschreiben
-und zu berechnen.
-− den Zusammenhang zwischen Kraft und Impuls mit Worten und
-mathematisch formulieren.
+− die Impulserhaltung einsetzen, um Stossvorgänge zu beschreiben und zu berechnen.
+− den Zusammenhang zwischen Kraft und Impuls mit Worten
+und mathematisch formulieren.
 − die gefundenen Gesetzmässigkeiten experimentell überprüfen.
 
 2. Neuere Physik – Relativitätstheorie
@@ -118848,33 +119168,31 @@ Energie und Impuls
 − Allgemeine Relativitätstheorie
 
 Die Schülerinnen und Schüler können
-− die Grenzen der klassischen Physik erkennen und die historische
-und kulturelle Bedeutung von Einsteins Theorien verstehen.
-− verstehen und erklären, weshalb es keine absolute Gleichzeitigkeit
-gibt.
-− die relativistischen Effekte im Zusammenhang mit bewegten Körpern berechnen.
+− die Grenzen der klassischen Physik erkennen und die historische und kulturelle Bedeutung von Einsteins Theorien verstehen.
+− verstehen und erklären, weshalb es keine absolute Gleichzeitigkeit gibt.
+− die relativistischen Effekte im Zusammenhang mit bewegten
+Körpern berechnen.
 − Minkowski-Diagramme zeichnen und interpretieren.
-− die Bedeutung des relativistischen Dopplereffekts für die Astronomie verstehen.
-− den begrenzten Geltungsbereich der speziellen Relativitätstheorie
-sowie Grundprinzipien der Allgemeinen Relativitätstheorie an einem einfachen Beispiel nennen.
-− den begrenzten Geltungsbereich der speziellen Relativitätstheorie
-sowie Grundprinzipien der Allgemeinen Relativitätstheorie an einem einfachen Beispiel nennen.
+− die Bedeutung des relativistischen Dopplereffekts für die
+Astronomie verstehen.
+− den begrenzten Geltungsbereich der speziellen Relativitätstheorie sowie Grundprinzipien der Allgemeinen Relativitätstheorie an einem einfachen Beispiel nennen.
+− den begrenzten Geltungsbereich der speziellen Relativitätstheorie sowie Grundprinzipien der Allgemeinen Relativitätstheorie an einem einfachen Beispiel nennen.
 
 3. Mechanik – Starrer Körper
 − Drehmoment
 − Rotationsenergie
-− Drehimpuls, Drehimpulserhaltung
+− Drehimpuls, Drehimpulserhal-
 
 Die Schülerinnen und Schüler können
-− Drehbewegungen und deren Ursachen in konkreten Situationen
-beschreiben und berechnen.
-− das Prinzip der Energieerhaltung bei Rotationsbwegungen anwen-
+− Drehbewegungen und deren Ursachen in konkreten Situationen beschreiben und berechnen.
 
-160
+161
 
-den.
-− Rotations-Bewegungsvorgänge analysieren und vorhersagen unter
-Anwendung des Prinzips der Drehimpulserhaltung.
+tung
+
+− das Prinzip der Energieerhaltung bei Rotationsbwegungen
+anwenden.
+− Rotations-Bewegungsvorgänge analysieren und vorhersagen unter Anwendung des Prinzips der Drehimpulserhaltung.
 
 4. Elektrizität
 − Spannung, Potenzial
@@ -118882,58 +119200,58 @@ Anwendung des Prinzips der Drehimpulserhaltung.
 − Auf- und Entladung des Kondensators
 − Verzweigte Schaltungen
 − Induktion, Selbstinduktion
-− Wechselstrom, kapazitive und induktive Widerstände
+− Wechselstrom, kapazitive und
+induktive Widerstände
 
 Die Schülerinnen und Schüler können
-− den Kondensator als Bauteil zur Speicherung von Ladung bzw.
-Energie erklären und Berechnungen ausführen.
-− den Vorgang der Auf- und Entladung mithilfe von Diagrammen
-erklären und die entsprechenden Differenzialgleichungen lösen.
+− den Kondensator als Bauteil zur Speicherung von Ladung
+bzw. Energie erklären und Berechnungen ausführen.
+− den Vorgang der Auf- und Entladung mithilfe von Diagrammen erklären und die entsprechenden Differenzialgleichungen lösen.
 − elektrische Netzwerke berechnen.
-− das Verhalten von Spulen und Kondensatoren in Gleich- und Wechselstrom-schaltungen erklären.
+− das Verhalten von Spulen und Kondensatoren in Gleich- und
+Wechselstrom-schaltungen erklären.
 − einfache Wechselstromschaltungen berechnen.
 − Spannungen und Ströme in Wechselstromschaltungen messen.
-− die Differenzialrechnung und die Vektorgeometrie auf die Elektrizitätslehre anwenden.
+− die Differenzialrechnung und die Vektorgeometrie auf die
+Elektrizitätslehre anwenden.
 
 5. Technik – Vertiefung Schwingungen und Wellen
 − Differenzialgleichung des harmonischen Oszillators
 − Gedämpfte Schwingungen
-
-Die Schülerinnen und Schüler können
-− die Differenzialrechnung auf Schwingungen und Wellen anwenden.
-
 − Erzwungene Schwingungen
-
-− Wellen mathematisch beschreiben
-
 − Wellengleichung
 − Stehende Wellen
-
-− akustische Wahrnehmungen mithilfe von Stehenden Wellen,
-Schallstärke und -pegel erklären.
-
 − Schall
 
+Die Schülerinnen und Schüler können
+− die Differenzialrechnung auf Schwingungen und Wellen
+anwenden.
+− Wellen mathematisch beschreiben
+− akustische Wahrnehmungen mithilfe von Stehenden Wellen,
+Schallstärke und -pegel erklären.
 − die gefundenen Gesetzmässigkeiten experimentell überprüfen.
 − Technische Anwendungen von mechanischen und elektromagnetischen Schwingungen und Wellen verstehen.
 
 6. Neuere Physik - ausgewählte Themen
-Vertiefung in ausgewählten Themen
-aus den Bereichen:
+Vertiefung in ausgewählten Themen aus den Bereichen:
 − Astronomie
 − Chaostheorie
 − Atom- und Teilchenphysik
+− Quantenphysik
 
 Die Schülerinnen und Schüler können
-− anspruchsvolle Aufgaben für einen ausgewählten Inhalt lösen.
-− sich selbständig theoretische Grundlagen zu einem Themenkreis
-erarbeiten.
+− anspruchsvolle Aufgaben für einen ausgewählten Inhalt
+lösen.
+− sich selbständig theoretische Grundlagen zu einem Themenkreis erarbeiten.
 
-− Quantenphysik
 − Simulation und Modellbildung
-Die Aufzählung ist nicht abschliessend.
+Die Aufzählung ist nicht abschlies-
 
-161
+162
+
+send.
+
+163
 
 Schwerpunktfach Physik und Anwendungen der Mathematik
 STUNDENDOTATION
@@ -118969,94 +119287,108 @@ Werkzeuge
 
 Die Schülerinnen und Schüler können
 
- Analyse von Problemstellungen aus
+• Analyse von Problemstellungen
+aus Natur und Technik
 
- komplexe Aufgabenstellungen mit den Mitteln der Mathematik
-(insbesondere Analysis und Vektorgeometrie) formalisieren.
+• Wissensbeschaffung und Umgang mit Medien
 
-Natur und Technik
+2. Mechanik – Impulserhaltung
+und Stossvorgänge
 
- Wissensbeschaffung und Umgang
-mit Medien
-2. Mechanik – Impulserhaltung und
-Stossvorgänge
+• komplexe Aufgabenstellungen mit den Mitteln der Mathematik (insbesondere Analysis und Vektorgeometrie) formalisieren.
+• sich selbstständig Kenntnisse zu einem bestimmten Themenkreis erarbeiten.
 
- Impulserhaltung
- Elastische und inelastische Stösse
- Kraftstoss
-3. Neuere Physik – Relativitätstheorie * ( Matrizenrechnung, Affine
-Abb.)
+Die Schülerinnen und Schüler können
 
- Relativität der Gleichzeitigkeit
- Zeitdilatation und Längenkontraktion
+• Impulserhaltung
+• Elastische und inelastische Stös-
 
- Minkowski-Diagramme
- Lorentz-Transformation
- Relativistischer Dopplereffekt
- Relativistische Beschreibung von
+• die Impulserhaltung einsetzen, um Stossvorgänge zu beschreiben und zu berechnen.
+
+• Kraftstoss
+
+• die gefundenen Gesetzmässigkeiten experimentell überprüfen.
+
+se
+
+• den Zusammenhang zwischen Kraft und Impuls mit Worten
+und mathematisch formulieren.
+
+3. Neuere Physik – Relativitätstheorie * ( Matrizenrechnung,
+Affine Abb.)
+
+Die Schülerinnen und Schüler können
+
+• Relativität der Gleichzeitigkeit
+• Zeitdilatation und Längenkon-
+
+• die Grenzen der klassischen Physik erkennen und die historische und kulturelle Bedeutung von Einsteins Theorien verstehen.
+
+traktion
+
+• Minkowski-Diagramme
+• Lorentz-Transformation
+• Relativistischer Dopplereffekt
+• Relativistische Beschreibung von
 Energie und Impuls
 
- Allgemeine Relativitätstheorie
+• Allgemeine Relativitätstheorie
 
- sich selbstständig Kenntnisse zu einem bestimmten Themenkreis
-erarbeiten.
+• verstehen und erklären, weshalb es keine absolute Gleichzeitigkeit gibt.
+• die relativistischen Effekte im Zusammenhang mit bewegten
+Körpern berechnen.
+• Minkowski-Diagramme zeichnen und interpretieren.
+• die kausale Verkettung von Ereignissen mithilfe des Viererabstands-quadrates analysieren.
+• die Bedeutung des relativistischen Dopplereffekts für die Astronomie verstehen.
+• den begrenzten Geltungsbereich der speziellen Relativitäts-
 
-Die Schülerinnen und Schüler können
- die Impulserhaltung einsetzen, um Stossvorgänge zu beschreiben
-und zu berechnen.
- den Zusammenhang zwischen Kraft und Impuls mit Worten und
-mathematisch formulieren.
- die gefundenen Gesetzmässigkeiten experimentell überprüfen.
-Die Schülerinnen und Schüler können
- die Grenzen der klassischen Physik erkennen und die historische und
-kulturelle Bedeutung von Einsteins Theorien verstehen.
- verstehen und erklären, weshalb es keine absolute Gleichzeitigkeit
-gibt.
- die relativistischen Effekte im Zusammenhang mit bewegten Körpern berechnen.
- Minkowski-Diagramme zeichnen und interpretieren.
- die kausale Verkettung von Ereignissen mithilfe des Viererabstandsquadrates analysieren.
- die Bedeutung des relativistischen Dopplereffekts für die Astronomie verstehen.
- den begrenzten Geltungsbereich der speziellen Relativitätstheorie
-sowie Grundprinzipien der Allgemeinen Relativitätstheorie an einem
-einfachen Beispiel nennen.
-
-162
+164
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+theorie sowie Grundprinzipien der Allgemeinen Relativitätstheorie an einem einfachen Beispiel nennen.
 
 4. Mechanik – Starrer Körper
 
 Die Schülerinnen und Schüler können
 
- Drehmoment
- Rotationsenergie
- Drehimpuls, Drehimpulserhaltung
+• Drehmoment
+• Rotationsenergie
+• Drehimpuls, Drehimpulserhal-
 
- Drehbewegungen und deren Ursachen in konkreten Situationen
-beschreiben und berechnen.
+• Drehbewegungen und deren Ursachen in konkreten Situationen beschreiben und berechnen.
 
-und -änderung
-5. Technik – Wechselstrom, Elektronik * ( Differentialgleichungen,
-komplexe Zahlen)
+tung und -änderung
 
- Wechselspannungen und –ströme
- Komplexe ohmsche, kapazitive und
-induktive Widerstände
+• das Prinzip der Energieerhaltung bei Rotationsbwegungen
+anwenden.
+• die Bewegungen von Kreiseln und Kollergängen erklären und
+experimentell untersuchen.
 
- Schwingkreise
- Filter- und OperationsvertärkerSchaltungen
+5. Technik – Wechselstrom, Elektro-nik * ( Differentialgleichungen, komplexe Zahlen)
 
- das Prinzip der Energieerhaltung bei Rotationsbwegungen anwenden.
- die Bewegungen von Kreiseln und Kollergängen erklären und experimentell untersuchen.
 Die Schülerinnen und Schüler können
- Spannungen und Ströme in Wechselstromschaltungen messen.
- das Verhalten von Spulen und Kondensatoren in Gleich- und Wechselstromschaltungen beschreiben und berechnen.
- Elektrische Netzwerke berechnen.
- elektronische Schaltungen planen, aufbauen und analysieren.
- verschiedene Grundtypen elektronischer Schaltungen erkennen und
-deren Einsatzgebiete in technischen Geräten nennen.
+
+• Wechselspannungen und –
+
+• Spannungen und Ströme in Wechselstromschaltungen messen.
+
+• Komplexe ohmsche, kapazitive
+
+• das Verhalten von Spulen und Kondensatoren in Gleich- und
+Wechselstromschaltungen beschreiben und berechnen.
+
+ströme
+
+und induktive Widerstände
+
+• Schwingkreise
+• Filter- und OperationsvertärkerSchaltungen
+
+• Elektrische Netzwerke berechnen.
+• elektronische Schaltungen planen, aufbauen und analysieren.
+• verschiedene Grundtypen elektronischer Schaltungen erkennen und deren Einsatzgebiete in technischen Geräten nennen.
 
 4. KLASSE:
 Lerngebiete / Grobinhalte
@@ -119068,78 +119400,77 @@ Werkzeuge
 
 Die Schülerinnen und Schüler können
 
- Experimente und Datenanalyse
+• Experimente und Datenanalyse
 
- Messgeräte wie Multimeter, Sensoren und Oszilloskop zweckmässig
-einsetzen.
- anspruchsvolle Experimente planen und aufbauen.
- Daten mit geeigneten Methoden auswertung und Resultate sinnvoll
-darstellen.
- die Ungenauigkeit eines Resultates mit Hilfe der Fehlerfortpflanzung
-bestimmen.
+• Messgeräte wie Multimeter, Sensoren und Oszilloskop
+zweckmässig einsetzen.
+• anspruchsvolle Experimente planen und aufbauen.
+• Daten mit geeigneten Methoden auswertung und Resultate
+sinnvoll darstellen.
+• die Ungenauigkeit eines Resultates mit Hilfe der Fehlerfortpflanzung bestimmen.
 
-7. Elektromagnetismus – Vertiefung
-Elektrizitätslehre und Magnetismus
+7. Elektromagnetismus – Vertiefung Elektrizitätslehre und Magnetismus
 
- Gauß-Gesetz
- Potenzial und Spannung
- Lorentzkraft als Vektorprodukt
- Induktion, Selbstinduktion
+• Gauß-Gesetz
+• Potenzial und Spannung
+• Lorentzkraft als Vektorprodukt
+• Induktion, Selbstinduktion
 
 Die Schülerinnen und Schüler können
- mithilfe des Coulomb- und/oder Gauß-Gesetzes die von Ladungen
-verschiedener geometrischer Anordnug erzeugten elektrischen Felder erklären und berechnen.
- elektrische Potenziale und Spannungen von/zwischen Punkten in
-elektrischen Feldern berechnen.
- Kräfte auf elektrisch geladene Körper in E- und B-Feldern erklären
-und berechnen.
- in konkreten Situationen induzierte Ströme und Spannungen berechnen.
- die gefundenen Gesetzmässigkeiten experimentell überprüfen.
+• mithilfe des Coulomb- und/oder Gauß-Gesetzes die von Ladungen verschiedener geometrischer Anordnug erzeugten
+elektrischen Felder erklären und berechnen.
+• elektrische Potenziale und Spannungen von/zwischen Punkten in elektrischen Feldern berechnen.
+• Kräfte auf elektrisch geladene Körper in E- und B-Feldern
+erklären und berechnen.
+• in konkreten Situationen induzierte Ströme und Spannungen
 
-163
+165
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+berechnen.
+• die gefundenen Gesetzmässigkeiten experimentell überprüfen.
 
 8. Neuere Physik – Quantenphysik,
-Vertiefung Schwingungen u. Wellen
+Vertiefung Schwingungen u.
+Wellen
+
+• Strahlungsgesetze
+• Photoeffekt, Wirkungsquantum
+• Materiewellen
+• Unschärferelation
+• Differenzialgleichung des harmonischen Oszillators
+
+• Wellengleichung
 
 Die Schülerinnen und Schüler können
+• Strahlungsphänomene mithilfe der Gesetze von Kirchhoff,
+Planck und Wien beschreiben.
+• die physikalische und kulturelle Bedeutung des Photoeffekts
+erklären.
+• Den Comptoneffekt und seine physikalische Bedeutung
+nachvollziehen
+• die Elektronenbeugung mittels der Hypothesen von De Broglie erklären.
+• die Genauigkeit eines Messvorgangs aufgrund der Unschärferelation abschätzen.
+• Wellen mathematisch beschreiben.
+• die Teilchen-Wellenfunktion auf ausgewählte Potenziale anwenden
 
- Strahlungsgesetze
- Photoeffekt, Wirkungsquantum
- Materiewellen
- Unschärferelation
- Differenzialgleichung des harmonischen Oszillators
-
- Wellengleichung
-
- Strahlungsphänomene mithilfe der Gesetze von Kirchhoff, Planck
-und Wien beschreiben.
- die physikalische und kulturelle Bedeutung des Photoeffekts erklären.
- Den Comptoneffekt und seine physikalische Bedeutung nachvollziehen
- die Elektronenbeugung mittels der Hypothesen von De Broglie erklären.
- die Genauigkeit eines Messvorgangs aufgrund der Unschärferelation
-abschätzen.
- Wellen mathematisch beschreiben.
- die Teilchen-Wellenfunktion auf ausgewählte Potenziale anwenden
-
-164
+166
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN - TEIL MATHEMATIK
 3. UND 4. KLASSE
 1. Komplexe Zahlen
 Lerngebiete / Grobinhalte
-
-
-
-
-
-
-
-
-
+•
+•
+•
+•
+•
+•
+•
+•
+•
 
 i als imaginäre Einheit
 Normalform, Polarform und
@@ -119155,34 +119486,35 @@ Anwendung auf Schwingungen
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
- die komplexe Einheit definieren
- kennen verschiedene Schreibweisen für
+• die komplexe Einheit definieren
+• kennen verschiedene Schreibweisen für
 komplexe Zahlen
- komplexe Zahlen in der Gaussschen
+• komplexe Zahlen in der Gaussschen
 Zahlenebene darstellen
- die Grundoperationen auf die komplexen
-Zahlen anwenden und geometrisch
-interpretieren
- im Komplexen Wurzeln berechnen
- Iterationen mit numerischen Anwendungen
-ausführen
- die Mandelbrotmenge graphisch darstellen
- die Geraden- und Kreisgleichung in der
+• die Grundoperationen auf die
+komplexen Zahlen anwenden und
+geometrisch interpretieren
+• im Komplexen Wurzeln berechnen
+• Iterationen mit numerischen
+Anwendungen ausführen
+• die Mandelbrotmenge graphisch
+darstellen
+• die Geraden- und Kreisgleichung in der
 komplexen Form angeben
- die lineare und reziproke Funktion in der
-komplexen Ebene auf Kreis und Gerade
-anwenden
- eine harmonische Schwingungen mit
+• die lineare und reziproke Funktion in
+der komplexen Ebene auf Kreis und
+Gerade anwenden
+• eine harmonische Schwingungen mit
 komplexem Zahlen darstellen
 
 2. Lineare Algebra
-
-
-
-
-
-
-
+•
+•
+•
+•
+•
+•
+•
 
 Affine Abbildungen
 Fixpunkte und Fixgeraden
@@ -119193,36 +119525,36 @@ Eigenwerte und Eigenvektoren
 Gaussalgorithmus
 
 Die Schülerinnen und Schüler können
- erklären, was eine affine Abbildung ist
- Affinitäts-, Ähnlichkeits- und
+• erklären, was eine affine Abbildung ist
+• Affinitäts-, Ähnlichkeits- und
 Kongruenzabbildungen mit Hilfe von
 Matrizen beschreiben
- Fixpunkte und Fixgeraden einiger
+• Fixpunkte und Fixgeraden einiger
 Affinitäten bestimmen
- erklären, was Matrizen sind
- Matrizen addieren, multiplizieren,
+• erklären, was Matrizen sind
+• Matrizen addieren, multiplizieren,
 invertieren
- Eigenwerte und Eigenvektoren von Matrizen
-bestimmen und deuten
- Matrizen zum Lösen von linearen
+• Eigenwerte und Eigenvektoren von
+Matrizen bestimmen und deuten
+• Matrizen zum Lösen von linearen
 Gleichungssystemen einsetzen
- den Gaussalgorithmus anwenden
+• den Gaussalgorithmus anwenden
 
-165
+167
 
 3. Differenzialgleichungen
-
-
-
-
-
-
-
+•
+•
+•
+•
+•
+•
+•
 
 Definition
 Interpretation
-Lineare Differenzialgleichung erster und
-zweiter Ordnung
+Lineare Differenzialgleichung erster
+und zweiter Ordnung
 Richtungsfeld und Kurvenschar
 Approximatives Lösungsverfahren
 Anwendungen aus der Physik und
@@ -119230,118 +119562,123 @@ Biologie
 Modellbildung
 
 Die Schülerinnen und Schüler können
- erklären, was eine Differenzialgleichung ist
- einsehen, dass eine Gleichung auch
+• erklären, was eine Differenzialgleichung
+ist
+• einsehen, dass eine Gleichung auch
 Funktionen als Lösungen haben kann
- Differenzialgleichungen nach den Begriffen
-linear, homogen, Ordnung, Grad
-unterscheiden
- erklären, dass viele Vorgänge in der Natur
-und in der Gesellschaft mit Hilfe von
-Differenzialgleichungen beschreibbar sind
+• Differenzialgleichungen nach den
+Begriffen linear, homogen, Ordnung,
+Grad unterscheiden
+• erklären, dass viele Vorgänge in der
+Natur und in der Gesellschaft mit Hilfe
+von Differenzialgleichungen
+beschreibbar sind
+•
 
-
+•
 
-
-
-
-
-
+•
+•
 
-
+•
 
-
+•
+
+•
+
+•
 
 in einfachen Problemstellungen die
-Methode der Variablenseparation und die
-Methode der Variation der Konstanten
-anwenden
+Methode der Variablenseparation und
+die Methode der Variation der
+Konstanten anwenden
 lineare Differenzialgleichungen erster
-Ordnung mit konstanten Koeffizienten lösen
+Ordnung mit konstanten Koeffizienten
+lösen
 einige lineare Differenzialgleichungen
 zweiter Ordnung lösen
 geeignete Differenzialgleichungen mit
-Richtungsfeldern geometrisch beschreiben
+Richtungsfeldern geometrisch
+beschreiben
 einen Algorithmus angeben, der ein
-Anfangswertproblem näherungsweise löst
+Anfangswertproblem näherungsweise
+löst
 einsehen, dass bei der Modellierung der
-Wirklichkeit Vereinfachungen notwendig
-sind
+Wirklichkeit Vereinfachungen
+notwendig sind
 einige Probleme aus der Physik oder aus
 anderen Wissenschaften mit Hilfe von
 Differenzialgleichungen darstellen und
 lösen, wie etwa Wachstumsprozesse,
 Räuber-Beute-Modell…..
-Anwendungen zur Differenzialgleichung
-zweiter Ordnung erklären, wie etwa
-Federpendel, RCL-Schaltkreis
+Anwendungen zur
+Differenzialgleichung zweiter Ordnung
+erklären, wie etwa Federpendel, RCLSchaltkreis
 
-166
+168
 
 4. Weitere Anwendungen
 4.1 Nullstellenberechnung
 
 Die Schülerinnen und Schüler können
- Bisektion, Regula Falsi und
+• Bisektion, Regula Falsi und
 Newtonverfahren zur numerischen
 Berechnung von Nullstellen anwenden
 
 4.2 Integrationsmethoden
- Substitution, partielle Integration,
+• Substitution, partielle Integration,
 Partialbruchzerlegung
- numerische Methoden
+• numerische Methoden
 
 Die Schülerinnen und Schüler können
- die aufgeführten Methoden an Beispielen
-anwenden
- mehrere numerische Integrationsmethoden
-erklären und anwenden
+• die aufgeführten Methoden an Beispielen anwenden
+• mehrere numerische Integrationsmethoden erklären und anwenden
 
 4.3 Reihenentwicklung
- Potenzreihen (obligatorisch)
- Taylorreihen (obligatorisch)
- Näherungspolynome (optional)
- Fourierreihen (optional)
+• Potenzreihen (obligatorisch)
+• Taylorreihen (obligatorisch)
+• Näherungspolynome (optional)
+• Fourierreihen (optional)
 
 Die Schülerinnen und Schüler können
- Potenzreihen definieren
- Funktionen in Potenzreihen entwickeln
- Näherungspolynome für Funktionen
+• Potenzreihen definieren
+• Funktionen in Potenzreihen entwickeln
+• Näherungspolynome für Funktionen
 bestimmen
- das Prinzip der Fourierreihen zur
-Beschreibung periodischer Bewegungen
-erläutern
- Fourierkoeffizienten einiger Signale
+• das Prinzip der Fourierreihen zur
+Beschreibung periodischer
+Bewegungen erläutern
+• Fourierkoeffizienten einiger Signale
 berechnen, z.B. Dreiecks- oder
 Rechtecksspannung
 
 5. Optionale Lerngebiete
 5.1 Zyklometrische Funktionen (optional)
- Zyklometrische Funktionen
+• Zyklometrische Funktionen
 
 Die Schülerinnen und Schüler können
- die Graphen von zyklometrischen
+• die Graphen von zyklometrischen
 Funktionen zeichnen
- zyklometrische Funktionen ableiten
- zyklometrische Funktionen bei partieller
-Integration anwenden
+• zyklometrische Funktionen ableiten
+• zyklometrische Funktionen bei
+partieller Integration anwenden
 
 5.2 Analysis (optional)
- Funktionen mehrere Variablen
- Parameterdarstellung von Kurven
- Fouriertransformation
- Dynamische Systeme
+• Funktionen mehrere Variablen
+• Parameterdarstellung von Kurven
+• Fouriertransformation
+• Dynamische Systeme
 
 Die Schülerinnen und Schüler können
- Diese Themen wurden bisher nicht
+• Diese Themen wurden bisher nicht
 unterrichtet
 
 5.3 Geometrie (optional)
- Kegelschnitte,
- Sphärische Geometrie
- Bézierkurven
+• Kegelschnitte,
+• Sphärische Geometrie
+• Bézierkurven
 
-
+•
 
 Diese Themen wurden bisher nicht
 unterrichtet oder im Akzentfach
@@ -119349,17 +119686,17 @@ durchgenommen (sphärische
 Trigonometrie)
 
 5.4 Stochastik (optional)
- Vertrauensintervalle und
+• Vertrauensintervalle und
 Irrtumswahrscheinlichkeiten,
- Hypothesentest,
- Monte-Carlo-Tests
+• Hypothesentest,
+• Monte-Carlo-Tests
 
-
+•
 
-Diese Themen gehören weitgehend zum
-Grundlagenfach
+Diese Themen gehören weitgehend
+zum Grundlagenfach
 
-167
+169
 
 Ergänzungsfach Religion
 STUNDENDOTATION
@@ -119381,6 +119718,22 @@ Wochenlektionen
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
 1. Lerngebiet: Religion und Kultur
 Grobinhalte
+
+fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+− den Begriff Religion etymologisch herleiten,
+inhaltlich problematisieren und vor diesem
+Hintergrund ihr eigenes Religionsverständnis reflektieren
+− die eigene religiöse und weltanschauliche
+Sozialisierung kritisch reflektieren
+− positive und negative Erfahrungen mit Religion bewusst machen und formulieren
+− den eigenen religiösen und weltanschaulichen Standpunkt begründen und vertreten
+− negative wie positive Funktionen von Religion darlegen
+− die klassische Positionen der Religionskritik
+von Feuerbach, Marx und Freud, einschätzen und hinterfragen
+− Gemeinsamkeiten der Weltreligionen differenziert benennen
+− mit den einschlägigen Begriffen differenziert und korrekt umgehen
+
 
 
 Religionsbegriff
@@ -119389,47 +119742,44 @@ Religionsbegriff
 
 Religiöse Sondergruppen und -formen
 
+− traditionelle Religionen von religiösen Sondergruppen und -formen unterscheiden
+− die Definitionsproblematik allgemeiner Beurteilungskriterien zu sektiererischen Organisationen als solche nachvollziehen
+− die Mechanismen von totalitären religiösen
+wie antireligiösen Gruppierungen erkennen
+− die Eigenheiten von religiösem Fundamentalismus beschreiben
+− Beispiele unterschiedlicher Rezeptionen
+religiöser Texte mit ihren lebensbejahenden, aber auch gefährlichen Traditionen
+darlegen
+
 
 
 Religiöse Phänomene
 
-fachliche Kompetenzen
-Die Schülerinnen und Schüler können
-− den Begriff Religion etymologisch herleiten, inhaltlich problematisieren und vor diesem Hintergrund ihr eigenes Religionsverständnis reflektieren
-− die eigene religiöse und weltanschauliche Sozialisierung kritisch reflektieren
-− positive und negative Erfahrungen mit Religion
-bewusst machen und formulieren
-− den eigenen religiösen und weltanschaulichen
-Standpunkt begründen und vertreten
-− negative wie positive Funktionen von Religion
-darlegen
-− die klassische Positionen der Religionskritik von
-Feuerbach, Marx und Freud, einschätzen und
-hinterfragen
-− Gemeinsamkeiten der Weltreligionen differenziert benennen
-− mit den einschlägigen Begriffen differenziert
-und korrekt umgehen
-− traditionelle Religionen von religiösen Sondergruppen und -formen unterscheiden
-− die Definitionsproblematik allgemeiner Beurteilungskriterien zu sektiererischen Organisationen
-als solche nachvollziehen
-− die Mechanismen von totalitären religiösen wie
-antireligiösen Gruppierungen erkennen
-− die Eigenheiten von religiösem Fundamentalismus beschreiben
-− Beispiele unterschiedlicher Rezeptionen religiöser Texte mit ihren lebensbejahenden, aber auch
-gefährlichen Traditionen darlegen
-− Säkulare Gegenwartserscheinungen als religiöse
-Phänomene identifizieren
+− Säkulare Gegenwartserscheinungen als religiöse Phänomene identifizieren
 
-168
+170
 
-− religiöse oder quasireligiöse Elemente im öffentlichen Raum als solche wahrnehmen und einordnen
-− die verschiedenen Weltanschauungen von Religion unterscheiden
-− Kult und Ritus als eine Dimension von Religion
-wahrnehmen und im religiösen Alltag in der
-Schweiz erkennen
+− religiöse oder quasireligiöse Elemente im
+öffentlichen Raum als solche wahrnehmen
+und einordnen
+− die verschiedenen Weltanschauungen von
+Religion unterscheiden
+− Kult und Ritus als eine Dimension von Religion wahrnehmen und im religiösen Alltag
+in der Schweiz erkennen
 
 
 Religiöse, philosophische und naturwissenschaftliche Sprache
+
+− begründen, wie und warum Religion symbolische Sprache verwendet
+− religiöse Symbolsprache im eigenen Alltag
+erkennen und im religiösen, künstlerischen
+oder psychologischen Kontext verstehen,
+deuten und interpretieren
+− die Bedeutung und Eigenart mythologischer Texte erkennen und diese von Texten
+mit historischem oder wissenschaftlichem
+Anspruch unterscheiden
+− den Unterschied zwischen religiösen, philosophischen und naturwissenschaftlichen
+Fragestellungen erfassen
 
 
 
@@ -119439,38 +119789,34 @@ Religion und Staat
 
 Menschenbild und Ethik
 
-− begründen, wie und warum Religion symbolische Sprache verwendet
-− religiöse Symbolsprache im eigenen Alltag erkennen und im religiösen, künstlerischen oder
-psychologischen Kontext verstehen, deuten und
-interpretieren
-− die Bedeutung und Eigenart mythologischer
-Texte erkennen und diese von Texten mit historischem oder wissenschaftlichem Anspruch unterscheiden
-− den Unterschied zwischen religiösen, philosophischen und naturwissenschaftlichen Fragestellungen erfassen
-− die Verschränkung von Religion und Staat beschreiben
-− stereotype Vorurteile gegenüber Religionen analysieren und hinterfragen
+− die Verschränkung von Religion und Staat
+beschreiben
+− stereotype Vorurteile gegenüber Religionen
+analysieren und hinterfragen
 − den Anteil kultureller und religiöser Hintergründe von politischen Konflikten beurteilen
 − Diskriminierungen wie der latente Antisemitismus in ihrer Bedeutung für die Gegenwart einordnen
-− die religiösen Prägungen von säkularen Gesellschaften verstehen (z.B. der chinesischen vom
-Konfuzianismus und Taoismus)
-− die Zusammenhänge zwischen ethischen Wertvorstellungen und dem entsprechenden Menschen- und Weltbild erkennen
-− Grundbegriffe wie Ethik, Tugend und Moral unterscheiden
+− die religiösen Prägungen von säkularen Gesellschaften verstehen (z.B. der chinesischen
+vom Konfuzianismus und Taoismus)
+− die Zusammenhänge zwischen ethischen
+Wertvorstellungen und dem entsprechenden Menschen- und Weltbild erkennen
+− Grundbegriffe wie Ethik, Tugend und Moral
+unterscheiden
 − die Herausforderung neuer ethischer Fragestellungen für die Religionen benennen
-− Begründungsmodelle ethischer Argumentation
-erläutern
-− ethische Fragen stellen und diese mit der eigenen Erfahrung und mit religiösen und philosophischen Vorstellungen in einen Dialog bringen
+− Begründungsmodelle ethischer Argumentation erläutern
+− ethische Fragen stellen und diese mit der
+eigenen Erfahrung und mit religiösen und
+philosophischen Vorstellungen in einen Dialog bringen
+
+171
+
 − aktuelle ethische Debatten führen
-
-169
-
-− die kulturelle und historische Verankerung von
-Normen, Werten und Regeln erkennen und von
-der religiösen unterscheiden
-− mögliche Auswirkungen von religiösen Normen
-auf das Zusammenleben der Menschen kritisch
-diskutieren und bewerten.
-− sich im Hinblick auf die zahlreichen Moralvorstellungen ein Urteil bilden, das den Besonderheiten
-ihres Glaubens und den damit verbundenen
-Grundwerten Rechnung trägt
+− die kulturelle und historische Verankerung
+von Normen, Werten und Regeln erkennen
+und von der religiösen unterscheiden
+− mögliche Auswirkungen von religiösen
+Normen auf das Zusammenleben der Menschen kritisch diskutieren und bewerten.
+− sich im Hinblick auf die zahlreichen Moralvorstellungen ein Urteil bilden, das den Besonderheiten ihres Glaubens und den damit
+verbundenen Grundwerten Rechnung trägt
 
 2. Lerngebiet: Weltreligionen
 Grobinhalte
@@ -119482,85 +119828,86 @@ Die Schülerinnen und Schüler können
 
 elementare Aussagen religiöser Traditionen
 
+− die Sinnfrage als wesentliche Frage menschlicher Existenz erkennen und das Ringen um
+Antworten auf die Sinnfrage nachvollziehen
+− elementare Aussagen religiöser Traditionen
+in heutigen Denkkategorien ausdrücken und
+auf eine mögliche Relevanz für das eigenen
+Leben überprüfen
+− sich mit der eigenen Selbst- und Weltdeutung auseinandersetzen und diese in Frage
+stellen lassen
+− in heutigen religiösen Konzepten Phänomene der klassischen Religionen wiedererkennen und kritisch hinterfragen
+− wesentliche Elemente religiöser Tradition
+wiedergeben, z.B.:
+o der Monotheismus, der Bundesgedanke, die Prophetie und das Toraverständnis im Judentum
+o die Trinität, Jesus als Christus, der
+Gottesreichsgedanke im Christentum
+o die Fünf Säulen im Islam
+o die Vorstellung der Wiedergeburt
+und das Kastensystem im Hinduismus
+o die Bedeutung von Buddha, der
+Mönchsgemeinschaft (Sangha) und
+der Lehre (Dharma) im Buddhismus
+
 
 
 Religionsstifter
 
-− die Sinnfrage als wesentliche Frage menschlicher
-Existenz erkennen und das Ringen um Antworten
-auf die Sinnfrage nachvollziehen
-− elementare Aussagen religiöser Traditionen in
-heutigen Denkkategorien ausdrücken und auf eine
-mögliche Relevanz für das eigenen Leben überprüfen
-− sich mit der eigenen Selbst- und Weltdeutung
-auseinandersetzen und diese in Frage stellen lassen
-− in heutigen religiösen Konzepten Phänomene der
-klassischen Religionen wiedererkennen und kritisch hinterfragen
-− wesentliche Elemente religiöser Tradition wiedergeben, z.B.:
-o der Monotheismus, der Bundesgedanke,
-die Prophetie und das Toraverständnis im
-Judentum
-o die Trinität, Jesus als Christus, der Gottesreichsgedanke im Christentum
-o die Fünf Säulen im Islam
-o die Vorstellung der Wiedergeburt und das
-Kastensystem im Hinduismus
-o die Bedeutung von Buddha, der Mönchsgemeinschaft (Sangha) und der Lehre
-(Dharma) im Buddhismus
+− die Person der Religionsstifter in ihrem historischen Kontext einbetten, von ihrer theologischen Deutung abgrenzen und in ihrer Bedeutung für die eigene Religion erschliessen
 
-− die Person der Religionsstifter in ihrem historischen Kontext einbetten, von ihrer theologischen
-Deutung abgrenzen und in ihrer Bedeutung für die
-eigene Religion erschliessen
 
 
 Heilige Schriften
 
 − sich in heiligen Schriften zurechtfinden
 
-− die Schwierigkeiten und Kriterien für die Überset-
+172
 
-170
-
-zung religiöser Texte in eine andere Sprache einschätzen und benennen
-− religiöse Texte deuten und vor dem historischen
-Hintergrund verstehen (Exegese)
-− unterschiedliche Zugänge zu den heiligen Schriften in den jeweiligen Religionen nachvollziehen
-sowie Gemeinsamkeiten und Unterschiede erkennen
-− die Situationsbezogenheit religiöser Texte erkennen, Schlüsse für eine zeitgemässe Auslegung daraus ziehen und unterschiedliche Interpretationsansätze schematisch darlegen
+− die Schwierigkeiten und Kriterien für die
+Übersetzung religiöser Texte in eine andere
+Sprache einschätzen und benennen
+− religiöse Texte deuten und vor dem historischen Hintergrund verstehen (Exegese)
+− unterschiedliche Zugänge zu den heiligen
+Schriften in den jeweiligen Religionen nachvollziehen sowie Gemeinsamkeiten und Unterschiede erkennen
+− die Situationsbezogenheit religiöser Texte
+erkennen, Schlüsse für eine zeitgemässe Auslegung daraus ziehen und unterschiedliche
+Interpretationsansätze schematisch darlegen
 
 
 
 Religiöse Riten
-− ausgewählte religiöse Feiertage charakterisieren
-und den ursprünglichen Sinn verstehen
+
+− ausgewählte religiöse Feiertage charakterisieren und den ursprünglichen Sinn verstehen
 − die spezifische religiöse Architektur kennen
-
-− mit der nötigen Offenheit und zugleich kritischen
-Distanz der religiösen Praxis fremder Religionen
-begegnen und eine eigene Position formulieren
-
-
+− mit der nötigen Offenheit und zugleich kritischen Distanz der religiösen Praxis fremder
+Religionen begegnen und eine eigene Position formulieren
 
 
 
 Religiöse Strömungen
 
-Interreligiöser Dialog
-
 − Wesenszüge von Natur- und Schriftreligionen
 differenziert begründen
 
-− Übereinstimmungen, Parallelen wie Unterschiede
-zwischen den Weltreligionen feststellen und aufzeigen
-− gemeinsame Anliegen sowie trennende Lehrinhalte zwischen den verschiedenen Weltreligionen bezeichnen
-− sachlich differenziert und respektvoll einen Dialog
-zu kontroversen religiösen Themen führen, eine
-Gesprächskultur herstellen und pflegen
-− Regeln für einen sinnvollen Vergleich von Religion
-formulieren und anwenden
-− aus religiösen Vorstellungen persönliche Konsequenzen für den eigenen Umgang mit Menschen
-aus anderen Kulturen ableiten
+
 
-171
+Interreligiöser Dialog
+
+− Übereinstimmungen, Parallelen wie Unterschiede zwischen den Weltreligionen feststellen und aufzeigen
+− gemeinsame Anliegen sowie trennende
+Lehrinhalte zwischen den verschiedenen
+Weltreligionen bezeichnen
+− sachlich differenziert und respektvoll einen
+Dialog zu kontroversen religiösen Themen
+führen, eine Gesprächskultur herstellen und
+pflegen
+− Regeln für einen sinnvollen Vergleich von
+Religion formulieren und anwenden
+− aus religiösen Vorstellungen persönliche
+Konsequenzen für den eigenen Umgang mit
+Menschen aus anderen Kulturen ableiten
+
+173
 
 Schwerpunktfach Spanisch
 STUNDENDOTATION
@@ -119596,20 +119943,48 @@ Die Schülerinnen und Schüler können
 
 1.1 Grammatik
 - Verbkonjugationen in folgenden Zeiten und Modi:
-indicativo: presente, perfecto compuesto, pretérito indefinido, imperfecto, pluscuamperfecto, futuro I y
-II, condicional I y II
-subjuntivo: presente, perfecto compuesto, imperfecto, pluscuamperfecto
+indicativo: presente, perfecto
+compuesto, pretérito indefinido, imperfecto, pluscuamperfecto, futuro I y II, condicional I y II
+subjuntivo: presente, perfecto
+compuesto, imperfecto, pluscuamperfecto
 imperativo, gerundio
 
-
+•
 
-die grammatikalischen Grundstrukturen gemäss des verwendeten
-Lehrmittels und nebenstehender Liste korrekt anwenden.
+-
+
+-
+
+-
+
+-
+
+die grammatikalischen Grundstrukturen gemäss des verwendeten Lehrmittels und nebenstehender Liste korrekt
+anwenden.
+
+einfache Verbalperiphrasen mit gerundio und infinitivo
+die Vergangenheitszeiten
+im indicativo korrekt anwenden
+den subjuntivo in Hauptsätzen und in adverbialen
+Nebensätzen (temporal,
+final, konzessiv, modal)
+sowie in einfachen Relativsätzen
+doppelte Objektpronomen
+Präpositionen
+Adjektiv und Adverb
+ser und estar
+Vergleich
+
+174
+
+Lerngebiete / Grobinhalte
+
+fachliche Kompetenzen
 
 1.2 Wortschatz
 
-
-
+•
+•
 
 einen aktiven Grundwortschatz von ca. 2500 Wörtern anwenden.
 den bestehenden Wortschatz zur Erschliessung unbekannter Wörter nutzen.
@@ -119618,128 +119993,104 @@ den bestehenden Wortschatz zur Erschliessung unbekannter Wörter nutzen.
 
 Die Schülerinnen und Schüler können
 
--
-
--
-
-einfache Verbalperiphrasen
-mit gerundio und infinitivo
-die Vergangenheitszeiten im
-indicativo korrekt anwenden
-den subjuntivo in Hauptsätzen
-und in adverbialen Nebensätzen (temporal, final, konzessiv, modal) sowie in einfachen
-Relativ-sätzen
-doppelte Objektpronomen
-Präpositionen
-Adjektiv und Adverb
-ser und estar
-Vergleich
-
-172
-
-Lerngebiete / Grobinhalte
-
-fachliche Kompetenzen
-
 2.1 Lesen
 
-
+•
 
-einfachere literarische und nicht literarische Texte erschliessen und
-analysieren.
+einfachere literarische und nicht literarische Texte erschliessen und analysieren.
 
 2.2 Hören
 
-
+•
 
-kürzere Redebeiträge verstehen, wenn klare Standardsprache
-verwendet wird und es um vertraute Themen geht.
-authentischen medialen Beiträgen (Nachrichten, Reportagen,
-Filme, Musik, usw.) die Hauptinformationen entnehmen.
+kürzere Redebeiträge verstehen, wenn klare Standardsprache verwendet wird und es um vertraute Themen geht.
+authentischen medialen Beiträgen (Nachrichten, Reportagen, Filme, Musik, usw.) die Hauptinformationen entnehmen.
 
-
+•
+
 3. Sprechen (B1.2)
 Mündliche Kommunikation
-Verschiedene Gesprächssituationen, Diskussionen, Kurzvorträge
+Verschiedene Gesprächssituationen, Diskussionen,
+Kurzvorträge
+
+Die Schülerinnen und Schüler können
+•
+•
+•
+•
 
 4. Schreiben (B1.2)
 Verschiedene Textsorten
-Berichte, kreative Texte, Briefe, emails, Zusammenfassungen, Beschreibungen
+Berichte, kreative Texte,
+Briefe, emails, Zusammenfassungen, Beschreibungen
 
 Die Schülerinnen und Schüler können
-
-
-
-
-
-Die Schülerinnen und Schüler können
-
-
-
-
-
-
+•
+•
+•
+•
+•
+•
 
 5. Literatur, Kultur, Film
 Literatur
 Originaltexte verschiedener
-Gat-tungen aus Spanien und
-Latein-amerika
+Gat-tungen aus Spanien
+und Latein-amerika
 
-
-
-
-
-Kultur
-
-
-
-Film
+die meisten Alltagssituationen angemessen bewältigen.
+an Gesprächen über Themen, die ihnen vertraut sind, teilnehmen.
+Geschichten, Ereignisse und eigene Erfahrungen in zusammenhängenden Sätzen wiedergeben.
+die Hauptpunkte eines Sachverhaltes erläutern und ihre
+eigene Meinung erklären und begründen.
 
 über Themen, die ihnen vertraut sind, einfache, zusammenhängende Texte schreiben.
 einfache, kreative Texte verfassen.
-persönliche Briefe und emails verfassen und darin von Erfahrungen
-und Eindrücken berichten.
+persönliche Briefe und emails verfassen und darin von Erfahrungen und Eindrücken berichten.
 einfachere Texte schriftlich zusammenfassen.
 zu einem bekannten Sachverhalt Stellung nehmen.
 eine Bildbeschreibung verfassen.
 
 Die Schülerinnen und Schüler können
+•
 
-
+•
+•
 
-Einblicke in kulturelle und landeskundliche Gegebenheiten
-und Phänomene der spanischsprachigen Länder
-
-die meisten Alltagssituationen angemessen bewältigen.
-an Gesprächen über Themen, die ihnen vertraut sind, teilnehmen.
-Geschichten, Ereignisse und eigene Erfahrungen in zusammenhängenden Sätzen wiedergeben.
-die Hauptpunkte eines Sachverhaltes erläutern und ihre eigene
-Meinung erklären und begründen.
-
-einfachere literarische Originaltexte verstehen und auf der Basis
-literaturwissenschaftlicher Interpretationsmethoden deuten.
+einfachere literarische Originaltexte verstehen und auf der
+Basis literaturwissenschaftlicher Interpretationsmethoden
+deuten.
 Texte auf spezifische Fragestellungen hin miteinander vergleichen.
-sich eigenständig mit einer Lektüre auseinandersetzen und ihre
-Reflexionen mündlich und schriftlich darlegen.
-einzelne soziokulturelle, historische, politische, geographische und
-wirtschaftliche Phänomene und Gegebenheiten der hispanischen
-Welt erkennen und beschreiben.
-wichtige gesellschaftliche Grundstrukturen und Wertvorstellungen
-sowie aktuelle Strömungen in der spanischsprachigen Welt verstehen.
-Filme anhand filmsprachlicher Kriterien (z.B. Handlungsablauf,
-Figurenkonstellationen, Musik, Kameraführung, Perspektive) analysieren und interpretieren.
+sich eigenständig mit einer Lektüre auseinandersetzen und
+ihre Reflexionen mündlich und schriftlich darlegen.
 
-Filme aus Spanien und Lateinamerika:
-Spielfilme, Dokumentarfilme,
+Kultur
+Einblicke in kulturelle und
+landeskundliche Gegebenheiten und Phänomene der
 
-173
+•
+
+einzelne soziokulturelle, historische, politische, geographische und wirtschaftliche Phänomene und Gegebenheiten
+der hispanischen Welt erkennen und beschreiben.
+
+175
 
 Lerngebiete / Grobinhalte
+spanischsprachigen Länder
+
+Film
 
 fachliche Kompetenzen
+•
 
-Literaturverfilmungen
+wichtige gesellschaftliche Grundstrukturen und Wertvorstellungen sowie aktuelle Strömungen in der spanischsprachigen Welt verstehen.
+
+•
+
+Filme anhand filmsprachlicher Kriterien (z.B. Handlungsablauf, Figurenkonstellationen, Musik, Kameraführung, Perspektive) analysieren und interpretieren.
+
+Filme aus Spanien und Lateinamerika:
+Spielfilme, Dokumentarfilme, Literaturverfilmungen
 
 4. KLASSE
 Lerngebiete / Grobinhalte
@@ -119758,24 +120109,22 @@ Die Schülerinnen und Schüler können
 Verbalperiphrasen
 - Relativsätze, Adverbialsätze
 
-
+•
 
 1.2 Wortschatz
 
-
+•
 
-
+•
+•
 
-
+komplexere grammatikalische Strukturen auf fortgeschrittenem Niveau sicher und korrekt anwenden.
+eingeübte morphologische und syntaktische Strukturen in
+der mündlichen und schriftlichen Kommunikation korrekt
+und spontan anwenden.
 
-komplexere grammatikalische Strukturen auf fortgeschrittenem
-Niveau sicher und korrekt anwenden.
-eingeübte morphologische und syntaktische Strukturen in der
-mündlichen und schriftlichen Kommunikation korrekt und spontan
-anwenden.
-
-einen erweiterten aktiven Grundwortschatz von ca. 3500 Wörtern
-situationsgerecht anwenden.
+einen erweiterten aktiven Grundwortschatz von ca. 3500
+Wörtern situationsgerecht anwenden.
 den bestehenden Wortschatz zur Erschliessung unbekannter Wörter nutzen.
 
 2. Verstehen (B2-C1)
@@ -119784,103 +120133,98 @@ Die Schülerinnen und Schüler können
 
 2.1 Lesen
 
-
+•
 
-selbstständig komplexe literarische und nicht literarische Texte
-erschliessen und analysieren.
+selbstständig komplexe literarische und nicht literarische
+Texte erschliessen und analysieren.
 
 2.2 Hören
 
-
+•
 
-längere Redebeiträge verstehen und komplexer Argumentation
-folgen.
-authentische mediale Beiträge (Nachrichten, Reportagen, Filme,
-usw.) weitgehend verstehen.
+längere Redebeiträge verstehen und komplexer Argumentation folgen.
+authentische mediale Beiträge (Nachrichten, Reportagen,
+Filme, usw.) weitgehend verstehen.
 
-
+•
 
 3. Sprechen (B2)
 Mündliche Kommunikation
-Verschiedene Gesprächssituationen, Diskussionen, Kurzvorträ-ge
+Verschiedene Gesprächssituati-onen, Diskussionen,
+Kurzvorträ-ge
 
 Die Schülerinnen und Schüler können
-
-
-
-
-
-4. Schreiben (B2)
-Verschiedene Textsorten
-Berichte, kreative Texte, Briefe, emails, Zusammenfassungen, Beschreibungen
+•
+•
+•
+•
 
 spontan und fliessend ein Alltagsgespräch führen.
-sich an Diskussionen zu verschiedenen Themen aktiv beteiligen,
-ihre Ansichten vertreten und begründen.
+sich an Diskussionen zu verschiedenen Themen aktiv beteiligen, ihre Ansichten vertreten und begründen.
 Geschichten, Ereignisse und eigene Erfahrungen in zusammenhängenden Sätzen wiedergeben.
-die Hauptpunkte eines Sachverhaltes erläutern und ihre eigene
-Meinung erklären und begründen.
+die Hauptpunkte eines Sachverhaltes erläutern und ihre
+eigene Meinung erklären und begründen.
 
-Die Schülerinnen und Schüler können
-
-
-
-
-über komplexere Themen vertiefte Texte schreiben.
-argumentative und kreative (fiktionale) Texte verfassen.
-literarische Analysen verfassen.
-
-174
+176
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
 
-5. Literatur, Kultur, Film
+4. Schreiben (B2)
 
 Die Schülerinnen und Schüler können
 
+Verschiedene Textsorten
+Berichte, kreative Texte,
+Briefe, emails, Zusammenfassungen, Beschreibungen
+5. Literatur, Kultur, Film
 Literatur
 Originaltexte verschiedener
-Gat-tungen aus Spanien und
-Latein-amerika
+Gat-tungen aus Spanien
+und Latein-amerika
 
-
+•
+•
+•
 
-
-
-
+Die Schülerinnen und Schüler können
+•
+
+•
+•
+•
 
 Kultur
-Einblicke in kulturelle und landeskundliche Gegebenheiten
-und Phänomene der spanischsprachigen Länder
+Einblicke in kulturelle und
+lan-deskundliche Gegebenheiten und Phänomene der
+spanisch-sprachigen Länder
 
-
+•
 
-
+•
 
-
+•
 Film
+Filme aus Spanien und Latein-amerika:
+Spielfilme, Dokumentarfilme, Li-teraturverfilmungen
 
-komplexe literarische Originaltexte verschiedener Gattungen und
-Epochen aus Spanien und Lateinamerika verstehen und analysieren.
-literarische Texte auf der Basis literaturwissenschaftlicher Interpretationsmethoden deuten.
-historisch-soziale Hintergründe und biographische Informationen
-über den Verfasser zur Textanalyse beiziehen.
-ihre eigenständige Auseinandersetzung mit einer Lektüre und ihre
-Reflexionen mündlich und schriftlich darlegen.
+über komplexere Themen vertiefte Texte schreiben.
+argumentative und kreative (fiktionale) Texte verfassen.
+literarische Analysen verfassen.
+
+komplexe literarische Originaltexte verschiedener Gattungen und Epochen aus Spanien und Lateinamerika verstehen
+und analysieren.
+literarische Texte auf der Basis literaturwissenschaftlicher
+Interpretationsmethoden deuten.
+historisch-soziale Hintergründe und biographische Informationen über den Verfasser zur Textanalyse beiziehen.
+ihre eigenständige Auseinandersetzung mit einer Lektüre
+und ihre Reflexionen mündlich und schriftlich darlegen.
 verschiedene soziokulturelle, historische, politische, geographische und wirtschaftliche Phänomene und Gegebenheiten der hispanischen Welt verstehen und analysieren.
-wichtige gesellschaftliche Grundstrukturen und Wertvorstellungen
-sowie aktuelle Strömungen in der spanisch sprachigen Welt verstehen und kritisch einordnen.
-Filme anhand filmsprachlicher Kriterien (z.B. Handlungsablauf,
-Figurenkonstellationen, Musik, Kameraführung, Perspektive)
-analysieren und interpretieren.
+wichtige gesellschaftliche Grundstrukturen und Wertvorstellungen sowie aktuelle Strömungen in der spanisch sprachigen Welt verstehen und kritisch einordnen.
+Filme anhand filmsprachlicher Kriterien (z.B. Handlungsablauf, Figurenkonstellationen, Musik, Kameraführung, Perspektive) analysieren und interpretieren.
 
-Filme aus Spanien und Lateinamerika:
-Spielfilme, Dokumentarfilme,
-Li-teraturverfilmungen
-
-175
+177
 
 Freifach Spanisch
 STUNDENDOTATION
@@ -119898,9 +120242,11 @@ Wochenstunden
 
 3
 
-Der Spanischunterricht ermöglicht den Studierenden, eine vielfältige kulturelle Welt kennenzulernen, die einen Bogen vom arabischen, über den westlichen bis zum amerikanischen Kulturraum
-spannt.
-Durch die Auseinandersetzung mit der hispanischen Kulturwelt und Denkweise werden die Lernenden angehalten, eigene Werte und Normen kritisch zu hinterfragen und eine facettenreiche Persönlichkeit zu entfalten.
+Der Spanischunterricht ermöglicht den Studierenden, eine vielfältige kulturelle Welt
+kennenzulernen, die einen Bogen vom arabischen, über den westlichen bis zum amerikanischen Kulturraum spannt.
+Durch die Auseinandersetzung mit der hispanischen Kulturwelt und Denkweise werden
+die Lernenden angehalten, eigene Werte und Normen kritisch zu hinterfragen und eine
+facettenreiche Persönlichkeit zu entfalten.
 Der Spanischunterricht fördert:
 
 -
@@ -119920,19 +120266,19 @@ Die Schülerinnen und Schüler können
 
 1.1 Grammatik
 
-
+•
 
-grundlegende syntaktische und morphologische Strukturen gemäss des verwendeten Lehrmittels korrekt anwenden.
+grundlegende syntaktische und morphologische Strukturen
+gemäss des verwendeten Lehrmittels korrekt anwenden.
 
 1.2 Wortschatz
 
-
+•
 
-einen Basiswortschatz von ca. 1000 Wörtern situationsgerecht und
-korrekt anwenden.
+einen Basiswortschatz von ca. 1000 Wörtern situationsgerecht und korrekt anwenden.
 den bestehenden Wortschatz zur Erschliessung unbekannter Wörter nutzen.
 
-
+•
 
 2. Verstehen
 
@@ -119940,26 +120286,29 @@ Die Schülerinnen und Schüler können
 
 2.1 Lesen
 
-
-
+•
+•
 
 lautlich und sprachmelodisch korrekt lesen.
 einfache Texte und Anweisungen verstehen.
 
 2.2 Hören
 
-
-
+•
 
-kurze Redebeiträge zu bekannten Themen weitgehend verstehen.
-didaktisch überarbeitete mediale Beiträge mit bekanntem Wortschatz verstehen.
+kurze Redebeiträge zu bekannten Themen weitgehend
+verstehen.
+didaktisch überarbeitete mediale Beiträge mit bekanntem
+Wortschatz verstehen.
+
+•
 
 3. Sprechen
 
 Die Schülerinnen und Schüler können
-
-
-
+•
+•
+•
 
 4. Schreiben
 
@@ -119969,22 +120318,22 @@ eigene Erfahrungen und Ereignisse beschreiben.
 
 Die Schülerinnen und Schüler können
 
-176
+178
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
-
-
-
-
+•
+•
+•
+•
 
 5. Literatur
 
 Die Schülerinnen und Schüler können
-
-
-
+•
+•
+•
 
 6. Kultur
 
@@ -119998,15 +120347,16 @@ Texte inhaltlich zusammenfassen.
 wichtige Fragestellungen erkennen und beantworten.
 
 Die Schülerinnen und Schüler können
-
+•
 
-
+•
 
-einige kulturelle, historische, politische, geographische und wirtschaftliche Phänomene der hispanischen Welt erkennen und verstehen.
-einzelne gesellschaftliche Grundstrukturen und Wertvorstellungen
-sowie aktuelle Strömungen in der spanisch sprachigen Welt verstehen.
+einige kulturelle, historische, politische, geographische und
+wirtschaftliche Phänomene der hispanischen Welt erkennen
+und verstehen.
+einzelne gesellschaftliche Grundstrukturen und Wertvorstellungen sowie aktuelle Strömungen in der spanisch sprachigen Welt verstehen.
 
-177
+179
 
 Grundlagenfach Sport
 STUNDENDOTATION
@@ -120033,45 +120383,39 @@ Wochenstunden
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
 1. KLASSE
 Lerngebiete / Grobinhalte
-
-fachliche Kompetenzen
-
 1. Energetische Faktoren, Steuerung
 der Motorik
+• Ausdauer
+• Beweglichkeit
+• Kraft
+• Schnelligkeit
+• Koordination
 
+fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-
-
-
-
-
+•
+•
 
-
-
-Ausdauer
-Beweglichkeit
-Kraft
-Schnelligkeit
-Koordination
-
-
-
-Ausdauer, Kraft, Schnelligkeit und Beweglichkeit erhalten oder entwickeln
-ihre koordinativen Fähigkeiten und Fertigkeiten erweitern und verbessern
+Ausdauer, Kraft, Schnelligkeit und Beweglichkeit
+erhalten oder entwickeln
+ihre koordinativen Fähigkeiten und Fertigkeiten
+erweitern und verbessern
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 2. Bewegungslernen
 
-
+•
 
-Aufnehmen, verarbeiten,
-umsetzen
+Aufnehmen,
+verarbeiten, umsetzen
 
 3. Tanzen, Darstellen
 
-
-
+•
+•
+
+•
 
 Mindestens ein Gerät
 aus:
@@ -120080,32 +120424,26 @@ Barren, MinitrampKasten, Schaukelringe
 
 5. Laufen, Springen, Werfen
 
-
-
-
-
-Mindestens 1 Disziplin
-aus:
-
 durch gezieltes Beobachten die eigene Bewegungsqualität verbessern
 
 Die Schülerinnen und Schüler können
 
-
+•
 
 Einfache Tanzschritte
 und –formen
-Einfache Darstellungen
-mit und ohne Handgeräte
-(z.B. Rope-Skipping)
+Einfache
+Darstellungen mit und
+ohne Handgeräte (z.B.
+Rope-Skipping)
 
 4. Balancieren, Klettern, Drehen
 
-
+•
 
 Die Schülerinnen und Schüler können
 
-
+•
 
 ein tänzerisches und gymnastisches
 Bewegungsrepertoire erwerben
@@ -120113,40 +120451,42 @@ alleine oder in einer Kleingruppe eine
 Bewegungskombination gestalten
 
 Die Schülerinnen und Schüler können
-
+•
 
 einzelne Elemente und Verbindungen erwerben und so
 das eigene Bewegungsrepertoire erweitern
 
 Die Schülerinnen und Schüler können
 
-
-
-ihre leichtathletischen Grundfertigkeiten disziplinspezifisch anpassen und einsetzen
-
-178
+180
 
 Lerngebiete / Grobinhalte
 
+•
+
+Mindestens 1 Disziplin
+aus:
 Schnelllauf, Weit-/
 Hochsprung, Hürden,
 Ball-oder Speerwurf,
 Kugelstos-sen,
 Langstreckenlauf
+
 6. Spielen
 
-
+•
 
 Mindestens 1
 Schwerpunktspiel aus:
 Basketball, Handball,
-Fussball, Volleyball, Unihockey
+Fussball, Volleyball,
+Unihockey
 
 7. Sport im Wasser
 
-
+•
 
-
+•
 
 Mindestens 1 Stil aus:
 Brustcrawl,
@@ -120156,7 +120496,7 @@ Distanzschwimmen
 
 8. Trendsportarten
 
-
+•
 
 1 Spiel aus:
 Baseball, Ultimate,
@@ -120165,168 +120505,169 @@ etc
 
 9. Outdoor Sport
 
-
+•
 
 Mindestens 1 OutdoorAktivität
 
 fachliche Kompetenzen
 
+•
+
+ihre leichtathletischen Grundfertigkeiten disziplinspezifisch anpassen und einsetzen
+
 Leistungsbewertung: Schulinterne Wertungstabellen
 
 Die Schülerinnen und Schüler können
 
- im ausgewählten Sportspiel technisch korrekt mitspielen
+• im ausgewählten Sportspiel technisch korrekt
+mitspielen
 und sich regelkonform verhalten
- in spezifischen Spielsituationen individuell- und kollektivtaktisch angemessen handeln
+• in spezifischen Spielsituationen individuellund kollektivtaktisch angemessen handeln
 Die Schülerinnen und Schüler können
 
-
+•
 
-die Grobform des entsprechenden Schwimmstils erwerben oder anwenden
+die Grobform des entsprechenden Schwimmstils
+erwerben oder anwenden
 
-
+•
 
 1 Km schwimmen
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 Die Schülerinnen und Schüler können
 
-
+•
 
-im ausgewählten Sportspiel technisch und taktisch
-korrekt mitspielen und sich regelkonform verhalten
+im ausgewählten Sportspiel technisch und
+taktisch korrekt mitspielen und sich
+regelkonform verhalten
 
 Die Schülerinnen und Schüler können
 
-
+•
 
-sich in der jeweiligen Umgebung orientieren und
-adäquat verhalten
+sich in der jeweiligen Umgebung orientieren
+und adäquat verhalten
 
-
+•
 
-gegenüber der Gruppe, der Umgebung und der Natur Verantwortung übernehmen
+gegenüber der Gruppe, der Umgebung und der Natur
+Verantwortung übernehmen
 
-179
+181
 
 2. KLASSE
 Lerngebiete / Grobinhalte
+1. Energetische Faktoren,
+Steuerung der Motorik
+• Ausdauer
+• Beweglichkeit
+• Kraft
+• Schnelligkeit
+• Koordination
 
 fachliche Kompetenzen
-
-1. Energetische Faktoren, Steuerung der Motorik
-
 Die Schülerinnen und Schüler können
+•
+•
 
-
-
-
-
-
-
-
-
-Ausdauer
-Beweglichkeit
-Kraft
-Schnelligkeit
-Koordination
-
-
-
-Ausdauer, Kraft, Schnelligkeit und Beweglichkeit erhalten oder entwickeln
-ihre koordinativen Fähigkeiten und Fertigkeiten erweitern und verbessern
+Ausdauer, Kraft, Schnelligkeit und Beweglichkeit
+erhalten oder entwickeln
+ihre koordinativen Fähigkeiten und Fertigkeiten
+erweitern und verbessern
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 
 2. Bewegungslernen
-
+•
 
-
+•
 
-
-
-Mindestens ein weiteres
-Gerät aus:
-Boden, Reck, (Stufen-)
-Barren, MinitrampKasten, Schaukelringe,
-grosses Trampolin
+•
 
 5. Laufen, Springen, Werfen
-
-
 Mindestens 1 weitere
 Disziplin aus:
 Schnelllauf, Weit-/
 Hochsprung, Hürden,
 Ball-oder Speerwurf,
-Kugelstos-sen,
 
-bei Beobachtungsaufträgen präzise Rückmeldungen zur
-Bewegungsausführung geben und erhaltene Rückmeldungen verarbeiten und umsetzen
+bei Beobachtungsaufträgen präzise Rückmeldungen zur Bewegungsausführung geben und erhaltene Rückmeldungen verarbeiten und umsetzen
 
 Die Schülerinnen und Schüler können
-
+•
 
-Weitere Tanzschritte und
-–formen
-Erweiterte Darstellungen
-mit und ohne Handgeräte
+Weitere Tanzschritte
+und –formen
+Erweiterte
+Darstellungen mit und
+ohne Handgeräte
 oder:
 Aerobic
 
 4. Balancieren, Klettern, Drehen
-
+• Mindestens ein
+weiteres Gerät aus:
+Boden, Reck, (Stufen-)
+Barren, MinitrampKasten, Schaukelringe,
+grosses Trampolin
 
-
+•
 
-Aufnehmen, verarbeiten,
-umsetzen
+•
+
+Aufnehmen,
+verarbeiten, umsetzen
 
 3. Tanzen, Darstellen
-
+•
 
 Die Schülerinnen und Schüler können
 
-
+•
 
 ihr tänzerisches und gymnastisches
-Bewegungsrepertoire anwenden und erweitern
+Bewegungsrepertoire anwenden und
+erweitern
 alleine oder in einer Kleingruppe eine
 Bewegungskombination gestalten
 
 Die Schülerinnen und Schüler können
-
+•
 
-einzelne Elemente und Verbindungen erwerben und so
-das eigene Bewegungsrepertoire erweitern
+einzelne Elemente und Verbindungen erwerben
+und so das eigene Bewegungsrepertoire
+erweitern
 
 Die Schülerinnen und Schüler können
-
+•
 
 ihre leichtathletischen Grundfertigkeiten disziplinspezifisch anpassen und einsetzen
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 
-180
+182
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
 
+Kugelstos-sen,
 Langstreckenlauf
 6. Spielen
-
+•
 
 Mindestens 1 weiteres
 Schwerpunktspiel aus:
 Basketball, Handball,
-Fussball, Volleyball, Unihockey, Eishockey
+Fussball, Volleyball,
+Unihockey, Eishockey
 
 7. Sport im Wasser
-
+•
 
-
+•
 
 Mindestens 1 Stil aus:
 Brustcrawl,
@@ -120335,25 +120676,27 @@ Rückencrawl
 Distanzschwimmen
 
 Die Schülerinnen und Schüler können
-
+•
 
-im ausgewählten Sportspiel technisch korrekt mitspielen und sich regelkonform verhalten
-in spezifischen Spielsituationen individuell- und kollektivtaktisch angemessen handeln
+im ausgewählten Sportspiel technisch korrekt
+mitspielen und sich regelkonform verhalten
+in spezifischen Spielsituationen individuell- und
+kollektivtaktisch angemessen handeln
 
-
+•
 
 Die Schülerinnen und Schüler können
-
+•
 
-die Grobform des entsprechenden Schwimmstils erwerben oder anwenden
-bei entsprechender Wahl 40 Minuten ohne Unterbruch
-schwimmen
+die Grobform des entsprechenden Schwimmstils
+erwerben oder anwenden
+bei entsprechender Wahl 40 Minuten ohne Unterbruch schwimmen
 
-
+•
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 8. Trendsportarten
-
+•
 
 1 weiteres Spiel aus:
 Baseball, Ultimate,
@@ -120364,138 +120707,150 @@ etc
 Mindestens 1 OutdoorAktivität
 
 Die Schülerinnen und Schüler können
-
+•
 
-im ausgewählten Sportspiel technisch und taktisch
-korrekt mitspielen und sich regelkonform verhalten
+im ausgewählten Sportspiel technisch und
+taktisch korrekt mitspielen und sich
+regelkonform verhalten
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
-sich in der jeweiligen Umgebung orientieren und
-adäquat verhalten
-gegenüber der Gruppe, der Umgebung und der Natur
-Verantwortung übernehmen
+sich in der jeweiligen Umgebung orientieren
+und adäquat verhalten
+gegenüber der Gruppe, der Umgebung und der
+Natur Verantwortung übernehmen
 
-181
+183
 
 3. KLASSE
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
 
-1. Energetische Faktoren, Steuerung der Motorik
+1. Energetische Faktoren,
+Steuerung der Motorik
 
 Die Schülerinnen und Schüler können
-
 
 Schwerpunkte setzen in den
 Bereichen
- Ausdauer
- Beweglichkeit
- Kraft
- Schnelligkeit
- Koordination
+• Ausdauer
+• Beweglichkeit
+• Kraft
+• Schnelligkeit
+• Koordination
 
-
-
-
+•
 
-spezifische Schwerpunkte aus Ausdauer, Kraft, Schnelligkeit und Beweglichkeit entwickeln und erhalten
-ihre koordinativen Fähigkeiten und Fertigkeiten erweitern und verbessern
+•
+•
+•
+
+spezifische Schwerpunkte aus Ausdauer, Kraft,
+Schnelligkeit und Beweglichkeit entwickeln und
+erhalten
+ihre koordinativen Fähigkeiten und Fertigkeiten
+erweitern und verbessern
 Grundsätze der Trainingslehre anwenden
 sich selbständig auf einen Ausdauertest vorbereiten
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 2. Bewegungslernen
-
+•
 
-
-
+•
+•
 
-Mindestens 1 Gerät aus:
-Boden, Reck, (Stufen-)
-Barren, MinitrampKasten, Ringe, grosses
-Trampolin
-oder:
-Gerätebahn
+•
 
-5. Laufen, Springen, Werfen
+Aufnehmen,
+verarbeiten, umsetzen
 
-durch mediengestützte Analysen die
-Bewegungsqualität verbessern
+3. Tanzen, Darstellen
+•
 
 Die Schülerinnen und Schüler können
-
 
-Weitere Tanzschritte und
-–formen
+Die Schülerinnen und Schüler können
+•
+
+Weitere Tanzschritte
+und –formen
 oder:
 Aerobic
-1 Darstellung als Team,
+1 Darstellung als
+Team,
 z. B. im Bereich:
 Hip-Hop,
 Partnerakrobatik,
 Double-Dutch
 
 4. Balancieren, Klettern, Drehen
-
+• Mindestens 1 Gerät
+aus:
+Boden, Reck, (Stufen-)
+Barren, MinitrampKasten, Ringe, grosses
+Trampolin
+oder:
+Gerätebahn
 
-
+durch mediengestützte Analysen die
+Bewegungsqualität verbessern
 
-Aufnehmen, verarbeiten,
-umsetzen
-
-3. Tanzen, Darstellen
-
-
-Die Schülerinnen und Schüler können
-
-
+•
 
 ihr tänzerisches und gymnastisches
-Bewegungsrepertoire erweitern und anwenden
+Bewegungsrepertoire erweitern und
+anwenden
 in einer Gruppe eine Bewegungskombination
 gestalten
 
 Die Schülerinnen und Schüler können
-
+•
 
-einzelne Elemente und Verbindungen erwerben und so
-das eigene Bewegungsrepertoire erweitern
+einzelne Elemente und Verbindungen erwerben
+und so das eigene Bewegungsrepertoire
+erweitern
+
+184
+
+Lerngebiete / Grobinhalte
+
+fachliche Kompetenzen
+
+5. Laufen, Springen, Werfen
 
 Die Schülerinnen und Schüler können
 
-182
+•
 
-Lerngebiete / Grobinhalte
-
+•
 
-fachliche Kompetenzen
-
+Mehrkampf aus mind.
+3 Disziplinen
 
-Mehrkampf aus mind. 3
-Disziplinen
-
-ihre leichtathletischen Grundfertigkeiten differenziert
-anwenden
+ihre leichtathletischen Grundfertigkeiten differenziert anwenden
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 6. Spielen
-
+•
 
-
+•
 
-
+•
 
 Mindestens 1 weiteres
-Schwerpunkt-spiel aus:
+Schwerpunkt-spiel
+aus:
 Basketball, Handball,
-Fussball, Volleyball, Unihockey, Eishockey/, Badminton
+Fussball, Volleyball,
+Unihockey, Eishockey/,
+Badminton
 
 7. Sport im Wasser
-
+•
 
 Die Schülerinnen und Schüler können
 
@@ -120505,24 +120860,26 @@ Brustgleichschlag,
 Rückencrawl, Delfin
 Aquathlon
 
-
+•
 
-im ausgewählten Sportspiel technisch und taktisch
-korrekt mitspielen und sich regelkonform verhalten
-in spezifischen Spielsituationen individuell- und kollektivtaktisch angemessen handeln
+im ausgewählten Sportspiel technisch und taktisch korrekt mitspielen und sich regelkonform
+verhalten
+in spezifischen Spielsituationen individuell- und
+kollektivtaktisch angemessen handeln
 
 Die Schülerinnen und Schüler können
-
+•
 
 die Grob- oder Feinformen des entsprechenden
 Schwimmstils in einer Kurzdistanz auf Zeit anwenden
-die vorgegebenen Lauf-/ und Schwimmdistanzen in angemessener Zeit bewältigen
+die vorgegebenen Lauf-/ und Schwimmdistanzen
+in angemessener Zeit bewältigen
 
-
+•
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 8. Trendsportarten
-
+•
 
 1 Spiel aus: Touch,
 Flagball, Rugby,
@@ -120534,152 +120891,157 @@ Parkour
 Mindestens 1 OutdoorAktivität
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
-im ausgewählten Sportspiel korrekt mitspielen und
-sich regelkonform verhalten
+im ausgewählten Sportspiel korrekt mitspielen
+und sich regelkonform verhalten
 die Philosophie von Parkour erfahren und umsetzen
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
-sich in der jeweiligen Umgebung orientieren und
-adäquat verhalten
-gegenüber der Gruppe, der Umgebung und der Natur
-Verantwortung übernehmen
+sich in der jeweiligen Umgebung orientieren
+und adäquat verhalten
+gegenüber der Gruppe, der Umgebung und der
+Natur Verantwortung übernehmen
+
+185
 
 4. KLASSE
-Vorbemerkung: Unterricht teilweise nicht mehr im Klassenverband, sondern in Sportarten nach Wahl
+Vorbemerkung: Unterricht teilweise nicht mehr im Klassenverband, sondern in Sportarten nach
+Wahl
 
 Lerngebiete / Grobinhalte
-
-fachliche Kompetenzen
-
-183
-
-Lerngebiete / Grobinhalte
-1. Energetische Faktoren, Steuerung der Motorik
- Ausdauer
- Beweglichkeit
- Kraft
- Schnelligkeit
- Koordination
+1. Energetische Faktoren,
+Steuerung der Motorik
+• Ausdauer
+• Beweglichkeit
+• Kraft
+• Schnelligkeit
+• Koordination
 
 fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 in selbst gewählten Bereichen:
- Ausdauer, Kraft und Beweglichkeit entwickeln und erhalten
- ihre koordinativen Fähigkeiten und Fertigkeiten erweitern und verbessern
+• Ausdauer, Kraft und Beweglichkeit entwickeln
+und erhalten
+• ihre koordinativen Fähigkeiten und Fertigkeiten
+erweitern und verbessern
 Leistungsbewertung: Schulinterne Wertungstabellen
 
 2. Bewegungslernen
-
+•
 
-Aufnehmen, verarbeiten,
-umsetzen
+Aufnehmen,
+verarbeiten, umsetzen
 
 3. Tanzen, Darstellen
-
+•
 
 Anspruchsvolle
 Tanzschritte und –
 formen (z.B. Salsa)
 
 4. Balancieren, Klettern, Drehen
-
-
-Attraktive Geräte und
+• Attraktive Geräte und
 Formen wie:
 Grosses Trampolin,
 Slackline, etc.
-
 5. Laufen, Springen, Werfen
-
+•
 
 Mehrkampf mit mind. 3
 Disziplinen
 
 Die Schülerinnen und Schüler können
 bei entsprechender Wahl
- gezielt die Analyse der eigenen Bewegungsqualität vertiefen
+• gezielt die Analyse der eigenen Bewegungsqualität vertiefen
 Die Schülerinnen und Schüler können
 bei entsprechender Wahl
- ihr tänzerisches Repertoire gezielt vertiefen und erweitern
+• ihr tänzerisches Repertoire gezielt vertiefen und
+erweitern
 Die Schülerinnen und Schüler können
 bei entsprechender Wahl
- ihr Bewegungsrepertoire gezielt vertiefen und erweitern
+• ihr Bewegungsrepertoire gezielt vertiefen und
+erweitern
 
 Die Schülerinnen und Schüler können
 bei entsprechender Wahl
- ihre leichtathletischen Fertigkeiten gezielt anwenden
+• ihre leichtathletischen Fertigkeiten gezielt anwenden
 
 Leistungsbewertung: Schulinterne Wertungstabellen
 6. Spielen
-
+•
 
-Schwerpunktspiele aus:
-Basketball, Fussball, Volleyball, Unihockey, Eishockey, Badminton,
-Squash, Oversea Games,
-Curling, usw…
-
-7. Sport im Wasser
+Schwerpunktspiele
+aus:
+Basketball, Fussball,
+Volleyball, Unihockey,
 
 Die Schülerinnen und Schüler können
 bei entsprechender Wahl
- im intensiven Spiel ihre spielspezifischen
+• im intensiven Spiel ihre spielspezifischen
 Fertigkeiten anwenden
- ihre taktischen und technischen Fähigkeiten gezielt vertiefen
+• ihre taktischen und technischen Fähigkeiten ge-
 
-Die Schülerinnen und Schüler können
-
-184
+186
 
 Lerngebiete / Grobinhalte
-
 
-Keine spezifischen Angebote; bei Nachfrage und
-personellen Voraussetzungen entsprechende
-Angebote (z.B. Rettungsschwimmen)
+fachliche Kompetenzen
+
+Eis-hockey, Badminton,
+Squash, Oversea Games,
+Curling, usw…
+7. Sport im Wasser
+•
+
+Keine spezifischen Angebote; bei Nachfrage
+und personellen Voraussetzungen entsprechende Angebote (z.B.
+Rettungsschwimmen)
 
 8. Trendsportarten
-
+•
 
 Sportarten, die sich an
 der gesellschaftlichen
 Aktualität orientieren
 
 9. Outdoor Sport
-
+•
 
-Ausgewählte Outdoorveranstaltungen, ggf. mit
-Eventcharakter, z.B.
-Schlauchbootfahrt Reuss
+Ausgewählte Outdoorveranstaltungen, ggf.
+mit Eventcharakter, z.B.
+Schlauchbootfahrt
+Reuss
 
-fachliche Kompetenzen
-bei entsprechender Wahl
-
-
-
-Kenntnisse und Fähigkeiten in ausgewählten schwimmspezifischen Bereichen erwerben
+zielt vertiefen
 
 Die Schülerinnen und Schüler können
 bei entsprechender Wahl
- die Philosophie der gewählten Sportart(en) in der
-Ausübung erleben und erfahren
- die nötigen Grundfertigkeiten in der/ den gewählten
-Sportart(en) erwerben
+
+•
+
+Kenntnisse und Fähigkeiten in ausgewählten
+schwimmspezifischen Bereichen erwerben
+
 Die Schülerinnen und Schüler können
-
-
+bei entsprechender Wahl
+• die Philosophie der gewählten Sportart(en) in
+der Ausübung erleben und erfahren
+• die nötigen Grundfertigkeiten in der/ den gewählten Sportart(en) erwerben
+Die Schülerinnen und Schüler können
+•
+•
 
-sich in der jeweiligen Umgebung orientieren und
-adäquat verhalten
-gegenüber der Gruppe, der Umgebung und der Natur
-Verantwortung übernehmen
+sich in der jeweiligen Umgebung orientieren
+und adäquat verhalten
+gegenüber der Gruppe, der Umgebung und der
+Natur Verantwortung übernehmen
 
-185
+187
 
 Ergänzungsfach Sport
 STUNDENDOTATION
@@ -120704,7 +121066,8 @@ Wochenstunden
 4
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
-Die Lerngebiete sind verbindlich. Die Grobinhalte sind Pflicht-Optionen, aus denen die Lehrpersonen die definitive Auswahl treffen.
+Die Lerngebiete sind verbindlich. Die Grobinhalte sind Pflicht-Optionen, aus denen die
+Lehrpersonen die definitive Auswahl treffen.
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
@@ -120719,16 +121082,19 @@ Steuerung der Motorik
 − Trainingssteuerung
 
 − im Zusammenhang mit Bewegung und Kraft
-− die Funktion des aktiven und passiven Bewegungsapparates beschreiben
-− die Möglichkeiten der Energiebereitstellung bei unterschiedlichen
-Bewegungsanforderungen erklären
-− das neuromuskuläre Funktionssystem und die Sensomotorik erklären
+− die Funktion des aktiven und passiven Bewegungsapparates
+beschreiben
+− die Möglichkeiten der Energiebereitstellung bei unterschiedlichen Bewegungsanforderungen erklären
+− das neuromuskuläre Funktionssystem und die Sensomotorik
+erklären
 − die koordinativen Fähigkeiten im Kontext erläutern
-− Tests der Leistungsdiagnostik durchführen und auswerten
-− Methoden des Trainings verstehen und zielgerichtet anwenden
-− in einem ausgewählten Bereich einen Trainingsplan erstellen,
-anwenden und auswerten und so die eigene sportliche
-Leistungsfähigkeit gezielt verbessern
+− Tests der Leistungsdiagnostik durchführen und
+auswerten
+− Methoden des Trainings verstehen und zielgerichtet
+anwenden
+− in einem ausgewählten Bereich einen Trainingsplan
+erstellen, anwenden und auswerten und so die eigene
+sportliche Leistungsfähigkeit gezielt verbessern
 Querverbindungen zu anderen Fächern:
 Siehe unter 4) KLT
 
@@ -120745,26 +121111,26 @@ Die Schülerinnen und Schüler können
 −
 −
 −
-−
 
 Modelle der Bewegungslehre erklären
 die unterschiedlichen Wahrnehmungskanäle unterscheiden
 Bewegungsabläufe in verschiedenen Formen analysieren
 Feedback geben und erhaltene Feedbackinformationen verarbeiten
-ihre sportlichen Fertigkeiten und Fähigkeiten mit spezifischen Aufbaureihen verbessern
-− Bewegungen durch Einsatz von Rhythmus, Dynamik und Ausdruck
-gestalten und variieren
+− ihre sportlichen Fertigkeiten und Fähigkeiten mit spezifi-
 
-186
+188
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
+schen Aufbaureihen verbessern
+− Bewegungen durch Einsatz von Rhythmus, Dynamik und
+Ausdruck gestalten und variieren
 Querverbindungen zu anderen Fächern:
 Siehe unter 4) KLT
 Mögliche Leistungsbewertung:
-Schriftliche und praktische Tests (Koordination und Kooperation an
-Geräten, Tanzprojekt, usw.)
+Schriftliche und praktische Tests (Koordination und Kooperation
+an Geräten, Tanzprojekt, usw.)
 
 3. Sportspiele
 
@@ -120772,21 +121138,16 @@ Die Schülerinnen und Schüler können
 
 In mindestens 2 ausgewählten
 Sportspielen
-− Korrekte Techniken anwenden
-und/ oder taktische Elemente
+− Korrekte Techniken
+anwenden und/ oder
+taktische Elemente
 anwenden
 − Spielregeln vertiefen
 
-−
-−
-−
-−
-
-die Grundtechniken von ausgewählten Sportspielen anwenden
-taktische Elemente und Spielsysteme
-in ausgewählten Sportspielen anwenden und mitgestalten
-ausgewählte Sportspiele als Schiedsrichter angemessen leiten
-
+− die Grundtechniken von ausgewählten Sportspielen anwenden
+− taktische Elemente und Spielsysteme
+− in ausgewählten Sportspielen anwenden und mitgestalten
+− ausgewählte Sportspiele als Schiedsrichter angemessen leiten
 Mögliche Leistungsbewertung
 Schriftlicher Test
 Nach Möglichkeit Spielleiterprüfung an einem Turnier
@@ -120797,8 +121158,7 @@ Die Schülerinnen und Schüler können
 
 Ausgewählte Bereiche aus:
 
-− die Auswirkungen von sportlicher Betätigung auf die Gesundheit
-erklären
+− die Auswirkungen von sportlicher Betätigung auf die Gesundheit erklären
 − Leitmotive für das Sporttreiben nennen und hinterfragen
 − zum gewählten Themenbereich kritisch Stellung nehmen
 
@@ -120809,16 +121169,17 @@ Handeln
 − Umfeldeinflüsse auf
 sportliches Handeln
 − Ein aktuelles Themenfeld
-aufarbeiten (z.Bsp. sportliche
-Grossanlässe, Sport und
-Gewalt, Sport und Umwelt)
+aufarbeiten (z.Bsp.
+sportliche Grossanlässe,
+Sport und Gewalt, Sport
+und Umwelt)
 
 Querverbindungen zu anderen Fächern:
 Siehe unter 4) KLT
 Leistungsbewertung:
 Schriftlicher Test zu entsprechenden Lerngebieten
 
-187
+189
 
 Grundlagenfach Wirtschaft und Recht
 STUNDENDOTATION
@@ -120849,30 +121210,30 @@ Die Schülerinnen und Schüler können
 
 1.1 Makroökonomie
 
-
+•
 
-die Gebiete der Wirtschaftswissenschaften voneinander abgrenzen.
+die Gebiete der Wirtschaftswissenschaften voneinander
+abgrenzen.
 
-
+•
 
 den erweiterten Wirtschaftskreislauf aufzeichnen, die wirtschaftlichen Grössen bestimmen und die Gesamtzusammenhänge analysieren.
 
-
+•
 
-die volkswirtschaftlichen Zielsetzungen aufzeichnen und deren
-Zielbeziehungen analysieren und abgrenzen.
+die volkswirtschaftlichen Zielsetzungen aufzeichnen und
+deren Zielbeziehungen analysieren und abgrenzen.
 
-
+•
 
-Volkswirtschaftliche Aktualitäten / Abstimmungsvorlagen kennen
-und beurteilen.
+Volkswirtschaftliche Aktualitäten / Abstimmungsvorlagen
+kennen und beurteilen.
 
-
+•
 
-die wirtschaftliche Handlungsweise des Menschen modellhaft
-beschreiben und beurteilen (inkl. Bedürfnispyramide).
+die wirtschaftliche Handlungsweise des Menschen modellhaft beschreiben und beurteilen (inkl. Bedürfnispyramide).
 
-
+•
 
 aktuelle volkswirtschaftliche Themen verstehen.
 
@@ -120884,33 +121245,34 @@ Die Schülerinnen und Schüler können
 
 2.1 Unternehmensmodell
 
-
+•
 
-die relevanten Umweltsphären und Anspruchsgruppen eines Unternehmens beschreiben und Zielkonflikte aufzeigen.
+die relevanten Umweltsphären und Anspruchsgruppen
+eines Unternehmens beschreiben und Zielkonflikte aufzeigen.
 
 2.2 Unternehmensfunktionen
 
-
+•
 
-Finanzierungsarten unterscheiden und Aktien sowie Obligationen
-als Anlagemöglichkeit kennen und beurteilen.
+Finanzierungsarten unterscheiden und Aktien sowie Obligationen als Anlagemöglichkeit kennen und beurteilen.
 
-
+•
 
-Einige Funktionen (Marketing, Produktion, Beschaffung) kennen
-und deren Aufgaben verstehen.
+Einige Funktionen (Marketing, Produktion, Beschaffung)
+kennen und deren Aufgaben verstehen.
 
-
+•
 
 einfache finanzielle Vorgänge in Betrieben abbilden.
 
-
+•
 
-einen einfachen Abschluss mit Bilanz und Erfolgsrechnung erstellen.
+einen einfachen Abschluss mit Bilanz und Erfolgsrechnung
+erstellen.
 
 2.3 Finanzbuchhaltung
 
-188
+190
 
 2. KLASSE
 Lerngebiete / Grobinhalte
@@ -120923,30 +121285,27 @@ Die Schülerinnen und Schüler können
 
 1.1 Makroökonomie
 
-
+•
 
-Problemstellungen aus mindestens einem makroökonomischen
-Gebiet wie Konjunktur, Wachstum, Geldpolitik, Arbeitslosigkeit,
-Staatsfinanzen oder Aussenhandel analysieren.
+Problemstellungen aus mindestens einem makroökonomischen Gebiet wie Konjunktur, Wachstum, Geldpolitik, Arbeitslosigkeit, Staatsfinanzen oder Aussenhandel analysieren.
 
-
+•
 
-Volkswirtschaftliche Aktualitäten / Abstimmungsvorlagen kennen
-und beurteilen.
+Volkswirtschaftliche Aktualitäten / Abstimmungsvorlagen
+kennen und beurteilen.
 
-
+•
 
 die Preisbildung erklären und anwenden.
 
-
+•
 
-Rechtfertigung und Grenzen staatlicher Eingriffe bei externen
-Effekten und Wettbewerbsbeschränkungen aufzeigen.
+Rechtfertigung und Grenzen staatlicher Eingriffe bei externen Effekten und Wettbewerbsbeschränkungen aufzeigen.
 
-
+•
 
-Volkswirtschaftliche Aktualitäten / Abstimmungsvorlagen kennen
-und beurteilen.
+Volkswirtschaftliche Aktualitäten / Abstimmungsvorlagen
+kennen und beurteilen.
 
 1.2 Mikroökonomie
 
@@ -120956,12 +121315,12 @@ Die Schülerinnen und Schüler können
 
 2.1 Haushalte
 
-
+•
 
-wichtige Elemente des Budgets erklären, z.B. Lohnabrechnung
-und Sozialversicherungsbeiträge, Krankenkassenprämien, Haushaltsversicherungen, Sparen und Finanzanlagen, Schulden und Betreibung, Steuern, Telekom- und Verkehrsmittelkosten.
+wichtige Elemente des Budgets erklären, z.B. Lohnabrechnung und Sozialversicherungsbeiträge, Krankenkassenprämien, Haushaltsversicherungen, Sparen und Finanzanlagen,
+Schulden und Betreibung, Steuern, Telekom- und Verkehrsmittelkosten.
 
-
+•
 
 Ein klar strukturiertes Haushaltsbudget aufstellen und
 Optimierungsmöglichkeiten aufzeigen.
@@ -120972,71 +121331,70 @@ Die Schülerinnen und Schüler können
 
 3.1 Einführung ins Recht
 
-
+•
 
-im Rahmen der jeweiligen Sachgebiete auf privat- und öffentlichrechtliche Grundsätze zurückgreifen.
+im Rahmen der jeweiligen Sachgebiete auf privat- und öffentlich-rechtliche Grundsätze zurückgreifen.
 
 3.2 Personenrecht
 
-
+•
 
-Grundbegriffe zur Persönlichkeit und Handlungsfähigkeit anwenden.
+Grundbegriffe zur Persönlichkeit und Handlungsfähigkeit
+anwenden.
 
-
+•
 
-zwischen natürlichen und juristischen Personen unterscheiden und
-Beispiele dazu nennen.
+zwischen natürlichen und juristischen Personen unterscheiden und Beispiele dazu nennen.
 
-
+•
 
 Begriff und Entstehung von Obligationen erklären.
 
-
+•
 
-Grundsätze der Vertragslehre anwenden und den Kaufvertrag
-erklären.
+Grundsätze der Vertragslehre anwenden und den Kaufvertrag erklären.
 
-
+•
 
 Voraussetzungen der Haftplicht prüfen.
 
-
+•
 
 den Zweck von Sanktionen im Jugend- und
 Erwachsenenstrafrecht erklären und unterscheiden.
 
-
+•
 
-objektive und subjektive Voraussetzungen der Strafbarkeit
-prüfen.
-
-
-
-strafmildernde und strafverschärfende Tatbestände identi-
+objektive und subjektive Voraussetzungen der
+Strafbarkeit prüfen.
 
 3.3 Obligationenrecht
 
 3.4. Strafrecht
 
-189
+191
 
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
-fizieren.
-
+•
+
+strafmildernde und strafverschärfende Tatbestände
+identi-fizieren.
+
+•
 
 Arten von Sanktionen unterscheiden.
 
-
+•
 
 Formen des Strafvollzugs erklären.
 
-
+•
 
 Grundsätze und Ablauf des Strafprozesses skizzieren.
 
-190
+192
 
 Schwerpunktfach Wirtschaft und Recht
 STUNDENDOTATION
@@ -121069,140 +121427,136 @@ Die Schülerinnen und Schüler können
 
 Funktionsweise von Märkten
 
-
-
-
+•
+•
 
-Psychologische Grundlagen der Oekonomie
+Psychologische Grundlagen der
+Oekonomie
 
-
+•
+•
 
-die Handlungsweise des Menschen am Modell des „homo
-oeconomicus“ kritisch reflektieren.
+die Handlungsweise des Menschen am Modell des
+„homo oeconomicus“ kritisch reflektieren.
 
-
+•
 
-Wirtschaftssysteme und Wirtschaftsideologien anhand
-von relevanten Kriterien unterscheiden.
+Wirtschaftssysteme und Wirtschaftsideologien
+anhand von relevanten Kriterien unterscheiden.
 
-
+•
 
 die volkswirtschaftliche Gesamtrechnung aus drei
 Blickwinkeln nachvollziehen.
 
-
+•
 
-den Konjunkturzyklus anhand von geeigneten Indikatoren
-beschreiben.
-die wichtigsten Konjunkturkonzepte und deren Begründer
-kennen und Vergleiche anstellen.
+den Konjunkturzyklus anhand von geeigneten
+Indikatoren beschreiben.
+die wichtigsten Konjunkturkonzepte und deren
+Begründer kennen und Vergleiche anstellen.
 zwischen Wachstum und Konjunktur unterscheiden.
 
 Wirtschaftssysteme
-
 Volkswirtschaftliche Gesamtrechnung
-
 Konjunktur, Konjunkturpolitik und
 Wachstum
 
-
-
+den Verlauf von Angebots- und NachfrageFunktionen
+darstellen und begründen.
+Verschiebungen des Marktgleichgewichtes
+analysieren.
+Modellannahmen der vollkommenen Konkurrenz
+anhand realer Märkte überprüfen.
 
+•
+•
 Strukturwandel
 
-Aktuelle volkswirtschaftliche Themen
-
-2. BETRIEBSWIRTSCHAFTSLEHRE
-Finanzbuchhaltung
-
-den Verlauf von Angebots- und Nachfrage-Funktionen
-darstellen und begründen.
-Verschiebungen des Marktgleichgewichtes analysieren.
-Modellannahmen der vollkommenen Konkurrenz anhand
-realer Märkte überprüfen.
-
-
+•
 
 Auswirkungen des Strukturwandels erklären (inkl.
 Auswirkungen auf die Wirtschaftssektoren).
 
-
+Aktuelle volkswirtschaftliche Themen
 
-regelmässig aktuelle wirtschaftspolitische Themen oder
-Abstimmungsvorlagen analysieren.
+•
+
+regelmässig aktuelle wirtschaftspolitische Themen
+oder Abstimmungsvorlagen analysieren.
+
+2. BETRIEBSWIRTSCHAFTSLEHRE
+Finanzbuchhaltung
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
-typische Geschäftsfälle mittels Buchungssätzen festhalten
-(inkl. Mehrwertsteuer).
-folgende Probleme des Jahresabschlusses bewältigen:
-Bestandeskorrekturen, Abschreibungen, aktive und
-passive
+typische Geschäftsfälle mittels Buchungssätzen
+festhalten (inkl. Mehrwertsteuer).
+folgende Probleme des Jahresabschlusses
+bewältigen: Bestandeskorrekturen, Abschreibungen,
 
-191
+193
 
-
-
-Rechnungsabgrenzungen, Rückstellungen.
-spezielle Konti und Buchungen in der Einzelunternehmun g
-und in der Aktiengesellschaft kennen.
-
+•
 strategische Unternehmungsführung
-
-
-
-
+•
+•
+•
 Marketing
 
-
-
-
+•
+•
+•
 
 3. RECHT
 Gesellschaftsrecht
 
-
+•
 
-
-
-
-
+•
+•
+•
+•
 
 spezielle Vertragslehre
 (Kaufvertrag, Gebrauchsüberlassungs-verträge, Verträge auf Arbeitsleistung)
 
+Das Unternehmungsmodell mit Umweltsphären und
+Anspruchsgruppen (aus der Einführung in Wirtschaft
+und Recht) repetieren.
+das Unternehmungskonzept mit seinen Bereichen
+verstehen.
+einen Businessplan aufstellen.
 Methoden der Marktforschung unterscheiden.
-die Lebenszyklus-Analyse und die BCG-Matrix am Beispiel
-anwenden.
+die Lebenszyklus-Analyse und die BCG-Matrix am
+Beispiel anwenden.
 für ein Produkt einen Marketingmix auf Basis des
 4P-Modells gestalten.
 
 Die Schülerinnen und Schüler können
 
-
-
-
-
+•
+•
+•
+•
 
 allgemeine Vertragslehre
 
-Das Unternehmungsmodell mit Umweltsphären und
-Anspruchsgruppen (aus der Einführung in Wirtschaft und
-Recht) repetieren.
-das Unternehmungskonzept mit seinen Bereichen
-verstehen.
-einen Businessplan aufstellen.
+aktive und passive
+Rechnungsabgrenzungen, Rückstellungen.
+spezielle Konti und Buchungen in der
+Einzelunternehmung und in der Aktiengesellschaft
+kennen.
 
-
-
-
-
-
-
-
-
+•
+•
+•
+•
+•
+•
+•
 
 Kriterien zur Auswahl einer Rechtsform aus Sicht des
 Eigentümers aufstellen.
@@ -121214,29 +121568,30 @@ Unternehmungen am Beispiel des Konzerns und der
 Fusion beschreiben.
 die Arten von Anträgen unterscheiden und das
 Zustandekommen eines Vertrages beurteilen.
-Regeln zur Vertragserfüllung anwenden und Folgen von
-Nicht- und Schlechterfüllung aufzeigen.
+Regeln zur Vertragserfüllung anwenden und Folgen
+von Nicht- und Schlechterfüllung aufzeigen.
 Auswirkungen von Erlöschen bzw. Verjährung von
 Obligationen beschreiben.
-geeignete Sicherungsmittel für Verträge vorschlagen.
-zwischen Kauf, Tausch und Schenkung unterscheiden.
-die rechtlichen Möglichkeiten bei den Verletzungen des
-Kaufvertrages am konkreten Fall prüfen.
-zwischen Miete, Pacht, Gebrauchsleihe, Darlehen und
-Leasing unterscheiden.
+geeignete Sicherungsmittel für Verträge
+vorschlagen.
+zwischen Kauf, Tausch und Schenkung
+unterscheiden.
+die rechtlichen Möglichkeiten bei den Verletzungen
+des Kaufvertrages am konkreten Fall prüfen.
+zwischen Miete, Pacht, Gebrauchsleihe, Darlehen
+und Leasing unterscheiden.
 die besonderen Kündigungsregeln bei der Miete von
 Wohnungen aus Sicht von Mieter und Vermieter
 anwenden.
 zwischen Arbeitsvertrag, Werkvertrag und Auftrag
 unterscheiden.
-prüfen, ob ein konkreter Arbeitsvertrag konform ist mit
-den gesetzlichen Bestimmungen.
+prüfen, ob ein konkreter Arbeitsvertrag konform ist
+mit den gesetzlichen Bestimmungen.
 Fälle zu allen behandelten Themen lösen.
 
+194
+
 4. KLASSE
-
-192
-
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
@@ -121247,86 +121602,90 @@ Die Schülerinnen und Schüler können
 
 Geld- und Geldpolitik
 
-
-
-
-
+•
+•
+•
+•
 
-
 Beschäftigung und Arbeitslosigkeit
-
-Staatsverschuldung
 
-Aussenwirtschaft
+•
+•
 
 Funktionen des Geldes und dessen Entstehung
 beschreiben.
-Messverfahren für das Preisniveau erklären und mit Daten
-eigene Berechnungen anstellen.
-Ziele und Aufgaben von Zentralbanken beschreiben und
-geldpolitische Instrumente erklären.
-Aufgaben und Funktionen von Banken verstehen (inkl.
-Bankenkrise).
-Formen und Ursachen von Arbeitslosigkeit beschreiben
-und deren Messung erklären.
-Ansätze zur Bekämpfung von Arbeitslosigkeit entwerfen.
+Messverfahren für das Preisniveau erklären und mit
+Daten eigene Berechnungen anstellen.
+Ziele und Aufgaben von Zentralbanken beschreiben
+und geldpolitische Instrumente erklären.
+Aufgaben und Funktionen von Banken verstehen
+(inkl. Bankenkrise).
+Formen und Ursachen von Arbeitslosigkeit
+beschreiben und deren Messung erklären.
+Ansätze zur Bekämpfung von Arbeitslosigkeit
+entwerfen.
 
-
+Staatsverschuldung
+
+•
 
 Probleme der Staatsverschuldung verstehen und
 Lösungsansätze erklären.
 
-
+Aussenwirtschaft
 
-den Aufbau der Zahlungsbilanz verstehen und beispielhaft
-anwenden.
-Globalisierung und deren Folgen analysieren (u.a. terms of
-trade)
-Arten von Wechselkurssystemen unterscheiden und deren
-Auswirkungen auf den Handel beurteilen.
+•
 
-
-
+den Aufbau der Zahlungsbilanz verstehen und
+beispielhaft anwenden.
+Globalisierung und deren Folgen analysieren (u.a.
+terms of trade)
+Arten von Wechselkurssystemen unterscheiden und
+deren Auswirkungen auf den Handel beurteilen.
+
+•
+•
 Mögliche weitere Themen:
 Soziale Sicherheit
 
-Internationale Organisationen
-Aktuelle volkswirtschaftliche Themen
-2. BETRIEBSWIRTSCHAFTSLEHRE
-Bilanz- und Erfolgsanalyse
-
-
+•
 
 Die Sozialversicherungen der Schweiz kennen (inkl.
 Umverteilungsgedanke) und deren Finanzierungsproblematik verstehen.
 
-
+Internationale Organisationen
 
-Ziele und Aufgaben von WTO und IWF/Weltbank kennen.
+•
 
-
+Ziele und Aufgaben von WTO und IWF/Weltbank
+kennen.
 
-regelmässig aktuelle wirtschaftspolitische Themen oder
-Abstimmungsvorlagen analysieren.
+•
+
+regelmässig aktuelle wirtschaftspolitische Themen
+oder Abstimmungsvorlagen analysieren.
+
+Aktuelle volkswirtschaftliche Themen
+
+2. BETRIEBSWIRTSCHAFTSLEHRE
+Bilanz- und Erfolgsanalyse
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
 Finanzierungslehre
 
-
-
-
+•
+•
+•
 
 Organisationslehre
 
-
-
-
+•
 
-Bewertungsvorschriften anwenden und stille Reserven
-berechnen.
+Bewertungsvorschriften anwenden und stille
+Reserven berechnen.
 Bilanz und Erfolgsrechnung anhand von Kennzahlen
 interpretieren.
 Finanzierungsarten unterscheiden.
@@ -121335,78 +121694,89 @@ geeignete Sicherungsmittel vorschlagen.
 einfache Investitionsentscheide fällen.
 ein Organigramm sachgerecht interpretieren und
 mögliche Verbesserungen vorschlagen.
-die Prinzipien der Stellenbildung anwenden.
-die Ablauforganisation einer Unternehmung verstehen.
 
-193
+195
 
 Lerngebiete / Grobinhalte
 
-fachliche Kompetenzen
-
-
 Betriebsbuchhaltung
-
-
 
-Eine Betriebsabrechnung mit Kostenarten, Kostenstellen
-und Kostenträgern aufstellen und interpretieren.
-Kalkulationen anhand des Betriebsabrechnungsbogens
-durchführen.
-Deckungsbeiträge und Nutzschwellen berechnen und
-grafisch darstellen.
+fachliche Kompetenzen
+•
+•
 
+die Prinzipien der Stellenbildung anwenden.
+die Ablauforganisation einer Unternehmung
+verstehen.
+
+•
+
+Eine Betriebsabrechnung mit Kostenarten,
+Kostenstellen und Kostenträgern aufstellen und
+interpretieren.
+Kalkulationen anhand des
+Betriebsabrechnungsbogens durchführen.
+Deckungsbeiträge und Nutzschwellen berechnen
+und grafisch darstellen.
+
+•
 Mögliche weitere Themen:
-
+
+•
+
+Personal
+spezielle Betriebswirtschaftslehre
+(z.B. Banken und Versicherungen)
+
+3. RECHT
+Schuldbetreibungs- und Konkursrecht
+
+•
 
 Aufgaben der Personalwirtschaft beschreiben, z.B.
 Personalbeschaffung, Entlöhnung.
 
-
+•
 
-Funktionsweise von Banken und Versicherungen kennen
-und deren wichtigste Geschäftsarten verstehen.
-
-Personal
-
-spezielle Betriebswirtschaftslehre
-(z.B. Banken und Versicherungen)
-3. RECHT
-Schuldbetreibungs- und Konkursrecht
+Funktionsweise von Banken und Versicherungen
+kennen und deren wichtigste Geschäftsarten
+verstehen.
 
 Die Schülerinnen und Schüler können
-
-
-
-
-
+•
+•
+•
+•
+•
 
-einem Fall die zutreffende Art der Zwangsvollstreckung
-begründet zuordnen.
-die Verfahrensschritte bei allen Betreibungsarten aus
-Sicht von Gläubiger und Schuldner erläutern.
+einem Fall die zutreffende Art der
+Zwangsvollstreckung begründet zuordnen.
+die Verfahrensschritte bei allen Betreibungsarten
+aus Sicht von Gläubiger und Schuldner erläutern.
 einen einfachen Kollokationsplan erstellen.
 die Arten von Nachlassverträgen erklären.
-die Sicherungsmittel im Betreibungsrecht unterscheiden.
+die Sicherungsmittel im Betreibungsrecht
+unterscheiden.
 
-Zivilgesetzbuch (zwei der vier nachfolgenden Themen müssen behandelt
-werden):
+Zivilgesetzbuch (zwei der vier
+nachfol- genden Themen müssen
+behandelt werden):
 Familienrecht
 
-
+•
 
 Erbrecht
 
-
+•
 
-Ziele und Kerngedanken des jeweiligen Rechtsgebietes
-beschreiben.
+Ziele und Kerngedanken des jeweiligen
+Rechtsgebietes beschreiben.
 Einfache Fälle aus dem jeweiligen Gebiet lösen.
 
 Sachenrecht
 Steuerrecht
 
-194
+196
 
 Ergänzungsfach Wirtschaft und Recht
 STUNDENDOTATION
@@ -121437,36 +121807,36 @@ Die Schülerinnen und Schüler können
 Mögliche Themen sind:
 Arbeit
 
-− die Bedeutung des Produktionsfaktors Arbeit für ein Unternehmen einschätzen.
+− die Bedeutung des Produktionsfaktors Arbeit für ein
+Unternehmen einschätzen.
 − Massnahmen zur Motivation und Honorierung der Mitarbeitenden im betrieblichen Kontext vorschlagen.
 
 Wohnen
 
-− Entscheidungsgrundlagen für die Wahl eines Wohnobjektes
-erarbeiten.
+− Entscheidungsgrundlagen für die Wahl eines Wohnobjektes erarbeiten.
 − Varianten zur Finanzierung von Wohneigentum vergleichen.
 
 Steuern
 
-− Einkommens- und Vermögensgrössen unterscheiden und am
-Beispiel der Steuererklärung anwenden.
-− Rechnung oder Budget eines öffentlichen Haushaltes nach
-verschiedenen Kriterien untersuchen.
-
 Konsum
 
-− für ein Produkt einen Marketingmix (product, place, price,
-promotion) gestalten.
+− Einkommens- und Vermögensgrössen unterscheiden
+und am Beispiel der Steuererklärung anwenden.
+− Rechnung oder Budget eines öffentlichen Haushaltes
+nach verschiedenen Kriterien untersuchen.
+− für ein Produkt einen Marketingmix (product, place,
+price, promotion) gestalten.
 − Konsumentscheidungen mit Hilfe eines Budgets planen.
 
 Internationaler Handel
 
-− die Verflechtung der schweizerischen Unternehmungen mit
-dem Ausland verstehen.
+− die Verflechtung der schweizerischen Unternehmungen
+mit dem Ausland verstehen.
 
 Bank und Börse
 
-− Die wichtigsten Bankgeschäfte aus Unternehmungssicht erklären.
+− Die wichtigsten Bankgeschäfte aus Unternehmungssicht
+erklären.
 
 2. VOLKSWIRTSCHAFTSLEHRE
 
@@ -121475,26 +121845,26 @@ Die Schülerinnen und Schüler können
 Mögliche Themen sind:
 Arbeit
 
-− den Arbeitsmarkt im Modell analysieren und Auswirkungen
-von Eingriffen erklären.
-− Ursachen und Massnahmen zur Bekämpfung von Arbeitslosigkeit beschreiben und Methoden zu deren Messung aufzeigen.
-− die Auswirkungen des Mietrechts auf Angebot und Nachfrage
-
-195
-
 Wohnen
+
+− den Arbeitsmarkt im Modell analysieren und Auswirkungen von Eingriffen erklären.
+− Ursachen und Massnahmen zur Bekämpfung von Arbeitslosigkeit beschreiben und Methoden zu deren
+Messung aufzeigen.
+− die Auswirkungen des Mietrechts auf Angebot und
+Nachfrage im Wohnungsmarkt analysieren.
+
+197
 
 Konsum
 
+− den volkswirtschaftlichen Zusammenhang von Konsumieren, Investieren und Sparen ergründen.
+− externe Effekte des Konsums mikroökonomisch analysieren.
+
 Steuern
 
-im Wohnungsmarkt analysieren.
-− den volkswirtschaftlichen Zusammenhang von Konsumieren,
-Investieren und Sparen ergründen.
-− externe Effekte des Konsums mikroökonomisch analysieren.
-− Wohlfahrts- und Verteilungseffekte von verschiedenen Steuermodellen beschreiben.
-− Föderalismus und Steuerwettbewerb in einen Zusammenhang
-bringen.
+− Wohlfahrts- und Verteilungseffekte von verschiedenen
+Steuermodellen beschreiben.
+− Föderalismus und Steuerwettbewerb in einen Zusammenhang bringen.
 
 Staatsfinanzen
 
@@ -121502,42 +121872,38 @@ Staatsfinanzen
 
 Internationaler Handel
 
-− die verschiedenen Währungssysteme erklären und aktuelle
-Bezüge herstellen.
+− die verschiedenen Währungssysteme erklären und aktuelle Bezüge herstellen.
 
 Bank und Börse
 
-− Funktionsweise der Börse verstehen.
-
 3. RECHT
 
+− Funktionsweise der Börse verstehen.
 Die Schülerinnen und Schüler können
 
 Mögliche Themen sind:
 Arbeit
 
-− wichtige privat- und öffentlich-rechtliche Bestimmungen zu
-Arbeitsverhältnissen anwenden.
-− das Wesen der Gesamtarbeitsverträge im gesellschaftlichen
-Kontext beurteilen.
+− wichtige privat- und öffentlich-rechtliche Bestimmungen zu Arbeitsverhältnissen anwenden.
+− das Wesen der Gesamtarbeitsverträge im gesellschaftlichen Kontext beurteilen.
 
 Wohnen
 
 − Ehe, Konkubinat und eingetragene Partnerschaft vergleichen.
-− Mietrechtliche Konflikte mit Hilfe des Gesetzes und weiteren
-Quellen lösen.
+− Mietrechtliche Konflikte mit Hilfe des Gesetzes und weiteren Quellen lösen.
 
 Konsum
 
+− Darlehensvertrag und Konsumkreditverträge vergleichen.
+− Vor– und Nachteile von Konsumentenschutzmassnahmen abwägen.
+
 Steuern
 
-− Darlehensvertrag und Konsumkreditverträge vergleichen.
-− Vor– und Nachteile von Konsumentenschutzmassnahmen
-abwägen.
-− Arten von Steuern unterscheiden und anhand einfacher Beispiele berechnen.
+− Arten von Steuern unterscheiden und anhand einfacher
+Beispiele berechnen.
 − Steuerdelikte im internationalen Kontext einordnen.
 
-196
+198
 
 Richtlinien Projektunterricht
 STUNDENDOTATION
@@ -121559,7 +121925,6 @@ Wochenstunden
 (inkl. Wissenschaftliches Schreiben in 2. Klasse)
 
 LERNGEBIETE UND FACHLICHE KOMPETENZEN
-
 Lerngebiete / Grobinhalte
 
 fachliche Kompetenzen
@@ -121567,70 +121932,72 @@ fachliche Kompetenzen
 1. Planung eines Projekts
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
 2. Informationsbeschaffung
 
 Die Schülerinnen und Schüler können
-
-
+•
+•
 
 3. Durchführung eines Projekts
 
-
-
-
-
+•
+•
+•
+•
 
 die Ergebnisse schriftlich präzise darstellen.
 Tatsachen und eigene Meinung unterscheiden.
 Regeln des Quellennachweises anwenden.
 
 Die Schülerinnen und Schüler können
-
+•
 
 6. Zusammenarbeit
 
 mit Unterstützung der Lehrperson die gewählte Untersuchungsmethode einsetzen.
 den Arbeitsprozess möglichst selbstständig steuern.
 den Arbeitsprozess reflektieren und dokumentieren.
-Instrumente einsetzen, mit denen die Durchführung eines Projektes gesteuert wird (z.B. Arbeitsprotokolle, Journale).
+Instrumente einsetzen, mit denen die Durchführung eines
+Projektes gesteuert wird (z.B. Arbeitsprotokolle, Journale).
 das Projekt evaluieren.
 
 Die Schülerinnen und Schüler können
-
-
-
+•
+•
+•
 
 5. Präsentationstechnik
 
 Informationen beschaffen, kritisch prüfen und für das eigene Vorhaben nutzen.
-verschiedene Mittel und Verfahren der Informationsbeschaffung
-anwenden.
+verschiedene Mittel und Verfahren der Informationsbeschaffung anwenden.
 
 Die Schülerinnen und Schüler können
-
+•
 
 4. Dokumentation
 
-aus ersten Ideen eine sinnvolle Fragestellung entwickeln und Themen strukturieren
+aus ersten Ideen eine sinnvolle Fragestellung entwickeln
+und Themen strukturieren
 einen Projektplan mit Zeitplan erstellen.
 
-die Ergebnisse und ihre Entstehung auf angemessene Weise präsentieren und vertreten.
+die Ergebnisse und ihre Entstehung auf angemessene Weise
+präsentieren und vertreten.
 
 Die Schülerinnen und Schüler können
-
-
-
-
+•
+•
+•
+•
 
 wichtige Grundsätze der Zusammenarbeit beschreiben.
 gemeinsam planen, organisieren und darstellen.
 im Team effizient arbeiten.
 konstruktives Feedback geben.
 
-197
+199
 
 Die Regelungen betr. des Projektunterrichts sind in folgenden Dokumenten festgehalten:
 
@@ -121641,13 +122008,14 @@ MD224_16)
 die Übersicht über die Vorbereitung auf die Maturaarbeit (MD224_23, siehe
 folgende Seite)
 
-198
+200
 
 WIPUMA: wiss. Arbeiten, Projektunterricht, Maturaarbeit
 
 Übersicht Aufbau projektartiges Arbeiten
 
-Med1 = Mediothekseinf.; Med2= Mediotheksrecherche; Inf = Informatikgrundkurs (1.+2.Sem.), WS = Wiss. Schreiben; X = Hauptverantwortung; x = Mitverantwortung; grau markiert = Inhalte in best. Fächern oder freiwillig
+Med1 = Mediothekseinf.; Med2= Mediotheksrecherche; Inf = Informatikgrundkurs (1.+2.Sem.), WS =
+Wiss. Schreiben; X = Hauptverantwortung; x = Mitverantwortung; grau markiert = Inhalte in best. Fächern oder freiwillig
 
 Lernbereiche
 
@@ -121702,6 +122070,7 @@ Lernmanagement / selbständige Steuerung des
 Arbeitsprozesses
 
 Thema
+
 Informationsmanagement
 
 Fachliche Verfahren (an Beispielen)
@@ -121765,6 +122134,7 @@ X
 x
 
 X
+
 X
 X
 X
@@ -121795,6 +122165,7 @@ X
 x
 
 x
+
 X
 x
 X
@@ -121806,14 +122177,14 @@ X
 
 x
 x
-X
 
+X
 X
 x
 
 X
 
-199
+201
 
 Richtlinien Maturaarbeit
 STUNDENDOTATION
@@ -121840,112 +122211,115 @@ Fachliche Kompetenzen
 1. Planung eines Projekts
 
 Die Schülerinnen und Schüler können
-
+•
 
-die Themenfindung proaktiv gestalten: mit heuristischen und kreativen Methoden ein
-Thema finden und motiviert durchziehen.
+die Themenfindung proaktiv gestalten: mit heuristischen und kreativen Methoden ein Thema finden und motiviert durchziehen.
 
-
+•
 
-aus ersten Ideen eine sinnvolle und innovative Fragestellung und Zielsetzung entwickeln.
+aus ersten Ideen eine sinnvolle und innovative Fragestellung und Zielsetzung
+entwickeln.
 
-
+•
 
 auf die Fragestellung bezogen geeignete Verfahren wählen und themengerecht anpassen.
 
-
+•
 
 die Instrumente zur Projektplanung selbstständig anwenden (z.B. Projektvertrag, Projektzeitplan, Kriterienraster zur Selbsteinschätzung und Selbstkorrektur).
 
 2. Informationsbeschaffung
 
 Die Schülerinnen und Schüler können
-
+•
 
-Informationen gezielt suchen, gewichten, kritisch prüfen, auswählen, zusammenfassen
-und zitieren.
+Informationen gezielt suchen, gewichten, kritisch prüfen, auswählen, zusammenfassen und zitieren.
 
 3. Durchführung eines Projekts
 
-
+•
 
 verschiedene Mittel und Verfahren der Informationsbeschaffung anwenden.
 
-
+•
 
 Daten und Informationen präzise erheben und auswerten.
 
 Die Schülerinnen und Schüler können
-
+•
 
-das gewählte Verfahren (z.B. Untersuchungsmethode, gestalterisches Verfahren) selbstständig einsetzen.
+das gewählte Verfahren (z.B. Untersuchungsmethode, gestalterisches Verfah-
 
-
+•
 
-Mit Hilfe verschiedener Techniken und Methoden zu spezifischen neuen Erkenntnissen
-gelangen.
+Mit Hilfe verschiedener Techniken und Methoden zu spezifischen neuen Er-
+
+ren) selbstständig einsetzen.
+kenntnissen gelangen.
 
 4. Dokumentation
 
 5. Präsentationstechnik
 
-
+•
 
 den Arbeitsprozess selbstständig reflektieren und steuern.
 
-
+•
 
 das Projekt reflektieren und evaluieren.
 
 Die Schülerinnen und Schüler können
-
+•
 
-die Arbeit sauber, fehlerfrei und ansprechend gestalten mit richtiger
-Zitierweise und sprachlicher Präzision.
+die Arbeit sauber, fehlerfrei und ansprechend gestalten mit richtiger Zitierweise und sprachlicher Präzision.
 
-
+•
 
-Ergebnisse und Verfahren sachlich richtig, widerspruchsfrei und nachvollziehbar darstellen.
+Ergebnisse und Verfahren sachlich richtig, widerspruchsfrei und
+nachvollziehbar darstellen.
 
-
+•
 
 Tatsachen und eigene Meinung unterscheiden.
 
-
+•
 
 korrekt mit Quellen umgehen.
 
-
+•
 
 einen Gedankengang klar gliedern und schlüssig entwickeln.
 
-
+•
 
 Ergebnisse sachgerecht und plausibel interpretieren.
 
 Die Schülerinnen und Schüler können
-
 
-Die Ergebnisse und den Arbeitsprozess vor Publikum engagiert, sachlich richtig und
-wirkungsvoll darlegen und in der Diskussion kompetent vertreten.
+202
 
-200
+•
 
-
+Die Ergebnisse und den Arbeitsprozess vor Publikum engagiert, sachlich richtig
+und wirkungsvoll darlegen und in der Diskussion kompetent vertreten.
 
-6. Zusammenarbeit
+•
 
 Gedankengänge, Methoden und Ergebnisse kreativ und ansprechend visualisieren.
 
+6. Zusammenarbeit
+
 Die Schülerinnen und Schüler können
-
+•
 
-mit der Betreuungsperson konstruktiv zusammenarbeiten und bei Bedarf Unterstützung
-einholen.
+mit der Betreuungsperson konstruktiv zusammenarbeiten und bei Bedarf
 
-
+•
 
 Kontakte mit externen Stellen herstellen und nutzen.
+
+Unterstützung einholen.
 
 Die Regelungen betr. Maturaarbeit sind in folgenden Dokumenten festgehalten:
 
@@ -121955,7 +122329,7 @@ das Maturaarbeit-Reglement (Qualitätshandbuch MD224_03)
 die Übersicht über die Vorbereitung auf die Maturaarbeit (Qualitätshandbuch
 MD224_23)
 
-201
+203
 
 Anhang 10
 
@@ -271604,7 +271978,7 @@ Informatik
 
 423.123
 
-Anhang 19 1 (Stand 1. August 2022)
+Anhang 19 1 (Stand 15. September 2024)
 
 Fachmaturitätslehrgang Gesundheit/Naturwissenschaften
 1. Gliederung
@@ -271662,18 +272036,16 @@ Für die Organisation und die Durchführung des Vertiefungsmoduls sind die
 Fachmittelschulen verantwortlich.
 
 5. Integrierte Fachmaturität als Bestandteil einer Ausbildung an der
-Höheren Fachschule Gesundheit und Soziales Aarau
+Höheren Fachschule Gesundheit und Soziales
 Schülerinnen und Schüler, die sich an der Höheren Fachschule Gesundheit und
-Soziales Aarau ausbilden lassen und gleichzeitig die Fachmaturität
-Gesundheit/Naturwissenschaften erlangen möchten, absolvieren das Praktikum, das
-Einführungs- und das Vertiefungsmodul im Rahmen des Bildungsgangs
-Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF.
+Soziales ausbilden lassen und gleichzeitig die Fachmaturität Gesundheit/
+Naturwissenschaften erlangen möchten, absolvieren das Praktikum, das Einführungsund das Vertiefungsmodul im Rahmen des Bildungsgangs Pflege HF oder Operationstechnik HF.
 
 2
 
 423.123
 
-Anhang 20 1 (Stand 1. August 2022)
+Anhang 20 1 (Stand 15. September 2024)
 
 Fachmaturitätslehrgang Soziale Arbeit
 1. Gliederung
@@ -271718,11 +272090,11 @@ Für die Organisation und die Durchführung des Vertiefungsmoduls sind die
 Fachmittelschulen verantwortlich.
 
 4. Integrierte Fachmaturität als Bestandteil einer Ausbildung an der
-Höheren Fachschule Gesundheit und Soziales Aarau
+Höheren Fachschule Gesundheit und Soziales
 Schülerinnen und Schüler, die sich an der Höheren Fachschule Gesundheit und
-Soziales Aarau ausbilden lassen und gleichzeitig die Fachmaturität Soziale Arbeit
-erlangen möchten, absolvieren das Praktikum und das Vertiefungsmodul im Rahmen
-des Bildungsgangs Sozialpädagogin/Sozialpädagoge HF.
+Soziales ausbilden lassen und gleichzeitig die Fachmaturität Soziale Arbeit erlangen
+möchten, absolvieren das Praktikum und das Vertiefungsmodul im Rahmen des
+Bildungsgangs Sozialpädagogik HF.
 
 2
 
