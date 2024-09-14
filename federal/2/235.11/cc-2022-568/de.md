@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Verordnung vom 31.August 2022 über den Datenschutz (Datenschutzverordnung, DSV)"
 short: "DSV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240101-de-xml-5.xml"
+version: "2024-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240915/de/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240915-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Datenschutz
 
 (Datenschutzverordnung, DSV)
 
-vom 31. August 2022 (Stand am 1. Januar 2024)
+vom 31. August 2022 (Stand am 15. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -582,8 +582,9 @@ Anhang 1
 | 41 | Slowenien* |  |
 | 42 | Schweden* |  |
 | 43 | Uruguay*** |  |
+| 44 | Vereinigte Staaten*** | Für Personendaten, die von Organisationen bearbeitet werden, die gemäss den Grundsätzen des Datenschutzrahmens zwischen der Schweiz und den USA[^7] zertifiziert sind, gilt ein angemessenes Schutzniveau als gewährleistet, und zwar aufgrund der Garantien, die durch die Durchführungsverordnung 14086 vom 7. Oktober 2022[^8], die Vorschrift über das Gericht zur Datenschutzüberprüfung des Generalstaatsanwalts der Vereinigten Staaten vom 7. Oktober 2022[^9] und der Richtlinie 126 der Nachrichtendienstgemeinschaft (Verfahren für die Umsetzung für den Beschwerdemechanismus im Bereich der Nachrichtendienste gemäss Durchführungsverordnung 14086), die vom Büro der Direktorin des Nationalen Nachrichtendienstes am 6. Dezember 2022[^10] erstellt wurde, gewährt werden sowie aufgrund der Ernennung der Schweiz am 7. Juni 2024[^11] als Staat, der vom zweistufigen Beschwerdemechanismus einschliesslich des Zugangs zum Gericht zur Datenschutzüberprüfung profitiert. |
 
-- * Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe vonPersonendaten nach der Richtlinie (EU) 2016/680[^7] mit ein.
+- * Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe vonPersonendaten nach der Richtlinie (EU) 2016/680[^12] mit ein.
 - ** Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe von Personendaten gemäss einem Durchführungsbeschluss der Europäischen Kommission, mit welchem die Angemessenheit des Datenschutzes nach der Richtlinie (EU) 2016/680 festgestellt wird, mit ein.
 - *** Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe von Personendaten im Rahmen der von der Richtlinie (EU) 2016/680 vorgesehenen Zusammenarbeit nicht mit ein.
 
@@ -595,13 +596,13 @@ Anhang 2
 
 I
 
-Die Verordnung zum Bundesgesetz über den Datenschutz vom 14. Juni 1993[^8] wird aufgehoben.
+Die Verordnung zum Bundesgesetz über den Datenschutz vom 14. Juni 1993[^13] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^9]
+…[^14]
 
 [^1]: SR 235.1
 [^2]: SR 152.3
@@ -609,6 +610,11 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^4]: SR 172.041.1
 [^5]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
 [^6]: Der Text des kanadischen Bundesgesetzes ist abrufbar unter https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
-[^7]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
-[^8]: [AS 1993 1962; 2000 1227 Anhang Ziff. II 7; 2006 2331 Anhang 2 Ziff. 3, 4705 Ziff. II 24; 2007 4993; 2008 189; 2010 3399]
-[^9]: Die Änderungen können unter AS 2022 568 und AS 2022 585 Anhang 6 Ziff. II 1 konsultiert werden.
+[^7]: Die Grundsätze sind abrufbar unter: www.dataprivacyframework.gov/s/framework-text?tabset-c1491=3.
+[^8]: Das Exekutivdekret 14086 ist abrufbar unter: www.state.gov/executive-order-14086- policy-and-procedures/.
+[^9]: Die Vorschrift ist abrufbar unter: www.federalregister.gov/documents/2022/10/14/ 2022-22234/data-protection-review-court.
+[^10]: Die Richtlinie ist abrufbar unter: www.dni.gov/files/documents/ICD/ ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf.
+[^11]: Die Ernennung ist abrufbar unter: www.justice.gov/opcl/media/1355326/dl?inline.
+[^12]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
+[^13]: [AS 1993 1962; 2000 1227 Anhang Ziff. II 7; 2006 2331 Anhang 2 Ziff. 3, 4705 Ziff. II 24; 2007 4993; 2008 189; 2010 3399]
+[^14]: Die Änderungen können unter AS 2022 568 und AS 2022 585 Anhang 6 Ziff. II 1 konsultiert werden.

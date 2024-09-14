@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordinanza del 31 agosto 2022 sulla protezione dei dati (OPDa)"
 short: "OPDa"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240101-it-xml-5.xml"
+version: "2024-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240915/it/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240915-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione dei dati
 
 (OPDa)
 
-del 31 agosto 2022 (Stato 1° gennaio 2024)
+del 31 agosto 2022 (Stato 15 settembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -582,8 +582,9 @@ Allegato 1
 | 41 | Slovenia* |  |
 | 42 | Svezia* |  |
 | 43 | Uruguay*** |  |
+| 44 | Stati Uniti*** | Per i dati personali trattati dalle organizzazioni certificate secondo i principi del quadro per la protezione dei dati tra la Svizzera e gli Stati Uniti[^7] è garantito un adeguato livello di protezione in virtù delle garanzie previste dal decreto presidenziale 14086 del 7 ottobre 2022[^8], dal regolamento del procuratore generale degli Stati Uniti del 7 ottobre 2022[^9] sul Tribunale del riesame in materia di protezione dei dati, dalla direttiva 126 della comunità dell’intelligence (procedure di attuazione del meccanismo di ricorso in materia di intelligence secondo il decreto presidenziale 14086) emanata il 6 dicembre 2022[^10] dalla direzione dell’intelligence nazionale, nonché in virtù della designazione della Svizzera il 7 giugno 2024[^11] come Stato che beneficia del meccanismo di ricorso a due livelli, compreso l’accesso al Tribunale del riesame in materia di protezione dei dati. |
 
-- * La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali secondo la direttiva (UE) 2016/680[^7].
+- * La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali secondo la direttiva (UE) 2016/680[^12].
 - ** La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali in base a una decisione di esecuzione della Commissione europea che constata l’adeguatezza della protezione dei dati secondo la direttiva (UE) 2016/680.
 - *** La valutazione dell’adeguatezza della protezione dei dati non include la comunicazione di dati personali nel quadro della cooperazione prevista dalla direttiva (UE) 2016/680.
 
@@ -595,13 +596,13 @@ Allegato 2
 
 I
 
-L’ordinanza del 14 giugno 1993[^8] relativa alla legge federale sulla protezione dei dati (OLPD) è abrogata.
+L’ordinanza del 14 giugno 1993[^13] relativa alla legge federale sulla protezione dei dati (OLPD) è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^9]
+...[^14]
 
 [^1]: RS 235.1
 [^2]: RS 152.3
@@ -609,6 +610,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: RS 172.041.1
 [^5]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
 [^6]: Il testo della legge federale canadese è reperibile al seguente indirizzo: https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html
-[^7]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
-[^8]: [RU 1993 1962; 2000 1227 all. n. II 7; 2006 2331 all. 2 n. 3, 4705 n. II 24, 2007 4993, 2008 189, 2010 3399; 2012 5521]
-[^9]: Le mod. possono essere consultate alla RU 2022 568.
+[^7]: I principi sono reperibili al seguente indirizzo: www.dataprivacyframework.gov/s/framework-text?tabset-c1491=3.
+[^8]: Il decreto presidenziale 14086 è reperibile al seguente indirizzo: www.state.gov/executive-order-14086-policy-and-procedures/.
+[^9]: Il regolamento è reperibile al seguente indirizzo: www.federalregister.gov/ documents/2022/10/14/2022-22234/data-protection-review-court.
+[^10]: La direttiva è reperibile al seguente indirizzo: www.dni.gov/files/documents/ICD/ ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf.
+[^11]: La designazione è reperibile al seguente indirizzo: www.justice.gov/opcl/media/1355326/dl?inline.
+[^12]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
+[^13]: [RU 1993 1962; 2000 1227 all. n. II 7; 2006 2331 all. 2 n. 3, 4705 n. II 24, 2007 4993, 2008 189, 2010 3399; 2012 5521]
+[^14]: Le mod. possono essere consultate alla RU 2022 568.
