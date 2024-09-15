@@ -4,22 +4,22 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocollo del 30 novembre 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20211126/it/xml/fedlex-data-admin-ch-eli-cc-2006-54-20211126-it-xml-2.xml"
+version: "2024-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20240916/it/xml/fedlex-data-admin-ch-eli-cc-2006-54-20240916-it-xml-3.xml"
 format: "akn"
 ---
 
 0.814.327
 
-RU **2006** 259; FF **2004** 2633
+<sup></sup>RU **2006** 259; FF **2004** 2633
 
 Traduzione
 
-Protocollo<br>alla Convenzione sull’inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico**[^1]**
+Protocollo<br>alla Convenzione sull’inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico[^1]
 
 Concluso a Göteborg il 30 novembre 19990<br>Approvato dall’Assemblea federale il 18 marzo 2005[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 14 settembre 2005<br>Entrato in vigore per la Svizzera il 13 dicembre 2005
 
-(Stato 26 novembre 2021)
+(Stato 16 settembre 2024)
 
 Le Parti,
 
@@ -88,12 +88,12 @@ Ai fini del presente protocollo,
 - 10. per «zolfo» s’intendono tutti i composti dello zolfo, espressi come anidride solforosa (SO<sub>2</sub>);
 - 11. per «composti organici volatili» o COV s’intendono, se non specificato diversamente, tutti i composti organici di natura antropica, diversi dal metano, che possono produrre ossidanti fotochimici per reazione con gli ossidi di azoto in presenza di radiazioni solari;
 - 11<sup>bis</sup>.[^13] per «particolato» o «PM» s’intende un inquinante atmosferico costituito da una miscela di particelle disperse in atmosfera. Le particelle presentano differenti proprietà fisiche (come dimensioni e forma) e composizioni chimiche. Salvo indicazione contraria, tutti i riferimenti al particolato nel presente protocollo si riferiscono a particelle con diametro aerodinamico uguale o inferiore a 10 micrometri (μm) (PM10), comprese quelle con diametro aerodinamico pari o inferiore a 2,5 µm (PM2,5);
-- [tab] 11<sup>ter</sup>. [^14] per «nero di carbonio» s’intende un materiale carbonioso particellare particolato che assorbe la luce;
-- [tab] 11<sup>quater</sup>.[^15].per «precursori dell’ozono» s’intendono ossidi di azoto, composti organici volatili, metano e monossido di carbonio;
+- 11<sup>ter</sup>.[^14] per «nero di carbonio» s’intende un materiale carbonioso particellare particolato che assorbe la luce;
+- 11<sup>quater</sup>.[^15] per «precursori dell’ozono» s’intendono ossidi di azoto, composti organici volatili, metano e monossido di carbonio;
 - 12. per «carico critico» s’intende una valutazione quantitativa dell’esposizione a uno o più inquinanti al di sotto della quale, secondo le attuali conoscenze, non si hanno effetti nocivi significativi per determinati elementi sensibili dell’ambiente;
 - 13.[^16] per «livelli critici» s’intendono le concentrazioni di inquinanti nell’atmosfera o di flussi verso recettori al di sopra delle quali, secondo le attuali conoscenze, vi possono essere effetti nocivi diretti per i destinatari come gli esseri umani, le piante, gli ecosistemi o i materiali;
 - 14. per «zona di gestione delle emissioni inquinanti» o ZGEI s’intende la zona designata nell’allegato III secondo le condizioni enunciate nel paragrafo 9 dell’articolo 3;
-- [tab] 15. [^17]per «fonte fissa» s’intende ogni edificio, struttura, attrezzatura, impianto o apparecchio che emette o può emettere zolfo, ossidi di azoto, composti organici volatili, ammoniaca o particolato o direttamente o indirettamente in atmosfera;
+- 15. [^17] per «fonte fissa» s’intende ogni edificio, struttura, attrezzatura, impianto o apparecchio che emette o può emettere zolfo, ossidi di azoto, composti organici volatili, ammoniaca o particolato o direttamente o indirettamente in atmosfera;
 - 16.[^18] per «fonte fissa nuova» s’intende qualsiasi fonte fissa la cui costruzione o modifica sostanziale sia iniziata alla scadenza di un anno dall’entrata in vigore per una parte del presente protocollo. Una parte può decidere di non considerare come fonte fissa nuova qualsiasi fonte fissa per la quale l’autorità nazionale competente abbia già fornito la propria approvazione prima dell’entrata in vigore del protocollo per la parte medesima e a condizione che la costruzione o modifica sostanziale abbia avuto inizio entro cinque anni da tale data. Spetta alle autorità nazionali competenti stabilire se si tratti di modifica sostanziale o meno, tenendo in considerazione fattori quali i vantaggi che tale modifica presenta per l’ambiente.
 
 ###### Art. 2 Obiettivo
@@ -309,7 +309,7 @@ Le parti incoraggiano la ricerca, lo sviluppo, la sorveglianza e la cooperazione
 - b)[^75] perfezionamento delle banche dati sulle emissioni, in particolare quelle relative al particolato, incluso il nero di carbonio, all’ammoniaca e ai composti organici volatili;
 - c)[^76] miglioramento delle tecniche e dei sistemi di sorveglianza e dei modelli di trasporto, delle concentrazioni e dei depositi di zolfo, composti dell’azoto, composti organici volatili e particolato, incluso il nero di carbonio, nonché della formazione di ozono o di particelle secondarie;
 - d) migliore comprensione scientifica del destino a lungo termine delle emissioni e del relativo impatto sulle concentrazioni di fondo emisferiche di zolfo, azoto, composti organici volatili, ozono e particelle, con particolare attenzione alla chimica della troposfera libera e alla possibilità di un flusso intercontinentale di inquinanti;
-- [tab] d<sup>bis</sup>)[^77] miglioramento delle conoscenze scientifiche sui potenziali benefici collaterali per la mitigazione dei cambiamenti climatici associati ai potenziali scenari di riduzione delle emissioni degli inquinanti atmosferici (come il metano, il monossido di carbonio e il nero di carbonio) che provocano forzatura radiativa a breve termine e altri effetti climatici;
+- d<sup>bis</sup>)[^77] miglioramento delle conoscenze scientifiche sui potenziali benefici collaterali per la mitigazione dei cambiamenti climatici associati ai potenziali scenari di riduzione delle emissioni degli inquinanti atmosferici (come il metano, il monossido di carbonio e il nero di carbonio) che provocano forzatura radiativa a breve termine e altri effetti climatici;
 - e)[^78] ulteriore elaborazione di una strategia globale per ridurre gli effetti negativi dell’acidificazione, dell’eutrofizzazione, dell’inquinamento fotochimico e del particolato, comprese le sinergie e gli effetti combinati di tali fenomeni;
 - f)[^79] elaborazione di strategie volte a ridurre ulteriormente le emissioni di zolfo, ossidi di azoto, ammoniaca, composti organici volatili e altri precursori dell’ozono, e particolato in base ai carichi critici e ai livelli critici nonché al progresso tecnico; miglioramento dei modelli di valutazione integrata per calcolare la ripartizione ottimizzata a livello internazionale delle riduzioni delle emissioni sulla base di un’equa ripartizione dei costi tra le parti. Particolare attenzione meritano le emissioni derivanti dall’agricoltura e dai trasporti;
 - g)[^80] identificazione delle tendenze nel tempo e comprensione scientifica degli effetti più generali delle emissioni di zolfo, azoto, composti organici volatili e particolato e dell’inquinamento fotochimico per la salute umana, per l’ambiente, in particolare l’acidificazione e l’eutrofizzazione, e per i materiali, soprattutto i monumenti di valore storico e culturale, in considerazione della relazione tra gli ossidi di zolfo, gli ossidi di azoto, l’ammoniaca, i composti organici volatili, il particolato e l’ozono troposferico;
@@ -394,9 +394,10 @@ Gli allegati del presente protocollo ne costituiscono parte integrante.
 Le modifiche agli allegati da IV a XI vengono adottate per consenso delle parti presenti in una seduta dell’Organo esecutivo. Allo scadere di un anno dalla data in cui viene comunicata dal Segretario esecutivo della Commissione a tutte le parti, ogni modifica ai suddetti allegati entra in vigore per le parti che non hanno fatto pervenire al Depositario una notifica secondo le disposizioni di cui alla lettera a):
 
 - a) le parti che non sono in grado di approvare una modifica agli allegati da IV a XI lo notificano per iscritto al Depositario entro un anno a decorrere dalla data di comunicazione della sua adozione. Il Depositario comunica immediatamente a tutte le parti di aver ricevuto tale notifica. Una parte può sostituire in qualsiasi momento una sua precedente notifica con un’accettazione e, dopo aver depositato lo strumento di accettazione presso il Depositario, la modifica ai suddetti allegati avrà effetto per tale parte;
-- b) qualsiasi modifica degli allegati da IV a XI non entra in vigore se un numero complessivo di sedici o più parti:
-- i) ha fatto pervenire una notifica secondo le disposizioni di cui alla lettera a), oppure
-- ii) a respinto la procedura di cui al presente paragrafo e non ha ancora depositato uno strumento di accettazione in conformità delle disposizioni del paragrafo 3.
+- b)
+  qualsiasi modifica degli allegati da IV a XI non entra in vigore se un numero complessivo di sedici o più parti:
+  - i) ha fatto pervenire una notifica secondo le disposizioni di cui alla lettera a), oppure
+  - ii) a respinto la procedura di cui al presente paragrafo e non ha ancora depositato uno strumento di accettazione in conformità delle disposizioni del paragrafo 3.
 
 ###### Art. 14 Firma
 
@@ -455,7 +456,7 @@ Allegato I
 
 ### A. Per le Parti che rientrano in una zona geografica delle attività dell’EMEP
 
-1. I carichi critici (definiti nell’art. 1) di acidità per gli ecosistemi sono determinati ai sensi del *Manual on Methodologies and Criteria for Modelling and Mapping Cr**i**tical Loads and Levels and Air Pollution Effects, Risks and Trends*della convenzione. Essi rappresentano la quantità massima di deposito acidificante che un ecosistema può tollerare nel lungo termine senza subire danni. I carichi critici di acidità relativi all’azoto tengono conto dei processi di eliminazione dell’azoto all’interno degli ecosistemi (ad esempio, l’assorbimento da parte dei vegetali). I carichi critici di acidità relativi allo zolfo sono carichi che, a lungo termine, non avranno effetti nefasti sulla struttura e sulle funzioni di un ecosistema. Un carico critico di acidità di zolfo più azoto tiene conto dell’azoto solo qualora il deposito di azoto sia superiore alla quantità eliminata dai processi di eliminazione dell’azoto dell’ecosistema come l’assorbimento da parte della vegetazione. Tutti i carichi critici riferiti dalle parti, e approvati dall’organo esecutivo della Convenzione, sono sintetizzati per poter essere impiegati nei modelli di valutazione integrata utilizzati come orientamenti per definire l’impegno per la riduzione delle emissioni dell’allegato II.
+1. I carichi critici (definiti nell’art. 1) di acidità per gli ecosistemi sono determinati ai sensi del *Manual on Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends*della convenzione. Essi rappresentano la quantità massima di deposito acidificante che un ecosistema può tollerare nel lungo termine senza subire danni. I carichi critici di acidità relativi all’azoto tengono conto dei processi di eliminazione dell’azoto all’interno degli ecosistemi (ad esempio, l’assorbimento da parte dei vegetali). I carichi critici di acidità relativi allo zolfo sono carichi che, a lungo termine, non avranno effetti nefasti sulla struttura e sulle funzioni di un ecosistema. Un carico critico di acidità di zolfo più azoto tiene conto dell’azoto solo qualora il deposito di azoto sia superiore alla quantità eliminata dai processi di eliminazione dell’azoto dell’ecosistema come l’assorbimento da parte della vegetazione. Tutti i carichi critici riferiti dalle parti, e approvati dall’organo esecutivo della Convenzione, sono sintetizzati per poter essere impiegati nei modelli di valutazione integrata utilizzati come orientamenti per definire l’impegno per la riduzione delle emissioni dell’allegato II.
 
 ### B. Per le Parti dell’America settentrionale
 
@@ -479,7 +480,7 @@ Allegato I
 
 ### A. Per le Parti che rientrano in una zona geografica delle attività dell’EMEP
 
-6. I livelli critici (ai sensi dell’art. 1) di ozono sono determinati al fine di proteggere i vegetali ai sensi del *Manual on Methodologies and Criteria for Mode**l**ling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends*, elaborato in virtù della Convenzione. Sono espressi come valore cumulativo dei flussi stomatici oppure delle concentrazioni in cima alla copertura vegetale. I carichi critici si basano di preferenza sui flussi stomatici, essendo considerati biologicamente più pertinenti in quanto tengono conto dell’effetto modificatore dei fattori correlati al clima, al suolo e ai vegetali sull’assorbimento dell’ozono da parte della vegetazione.
+6. I livelli critici (ai sensi dell’art. 1) di ozono sono determinati al fine di proteggere i vegetali ai sensi del *Manual on Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends*, elaborato in virtù della Convenzione. Sono espressi come valore cumulativo dei flussi stomatici oppure delle concentrazioni in cima alla copertura vegetale. I carichi critici si basano di preferenza sui flussi stomatici, essendo considerati biologicamente più pertinenti in quanto tengono conto dell’effetto modificatore dei fattori correlati al clima, al suolo e ai vegetali sull’assorbimento dell’ozono da parte della vegetazione.
 
 7. I livelli critici sono stati calcolati per un numero determinato di specie coltivate, la vegetazione (semi)naturale e alcune essenze forestali. I livelli critici considerati sono correlati agli effetti ambientali più importanti (quali ad esempio la crescente insicurezza dell’approvvigionamento alimentare, la diminuzione dello stoccaggio del carbonio nella biomassa vivente degli alberi e altri effetti nefasti sugli ecosistemi forestali e (semi)naturali).
 
@@ -505,11 +506,11 @@ Allegato I
 
 ## V. Livelli critici di ammoniaca
 
-14. I livelli critici (ai sensi dell’art. 1) di ammoniaca sono determinati al fine di proteggere i vegetali ai sensi dal *Manual on Methodologies and Crit**e**ria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends*.
+14. I livelli critici (ai sensi dell’art. 1) di ammoniaca sono determinati al fine di proteggere i vegetali ai sensi dal *Manual on Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends*.
 
 ## VI. Livelli accettabili di inquinanti atmosferici da determinare <br>per la protezione dei materiali
 
-15. Sono determinati livelli accettabili di inquinanti acidificanti, d’ozono e di particolati al fine di proteggere i materiali e il patrimonio culturale ai sensi del *M**a**nual on Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends*, elaborato in virtù della Convenzione. I livelli accettabili di inquinanti rappresentano l’esposizione massima che un materiale può sopportare a lungo termine senza subire alcun danno superiore ai tassi di corrosione specifici. Tali danni, calcolabili in base alle funzioni dose-reazioni disponibili, sono dovuti a diversi inquinanti che interagiscono in vari modi a seconda del materiale: acidità (biossido di zolfo [SO<sub>2</sub>], acido nitrico [HNO<sub>3</sub>]), ozono e particolati.
+15. Sono determinati livelli accettabili di inquinanti acidificanti, d’ozono e di particolati al fine di proteggere i materiali e il patrimonio culturale ai sensi del *Manual on Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends*, elaborato in virtù della Convenzione. I livelli accettabili di inquinanti rappresentano l’esposizione massima che un materiale può sopportare a lungo termine senza subire alcun danno superiore ai tassi di corrosione specifici. Tali danni, calcolabili in base alle funzioni dose-reazioni disponibili, sono dovuti a diversi inquinanti che interagiscono in vari modi a seconda del materiale: acidità (biossido di zolfo [SO<sub>2</sub>], acido nitrico [HNO<sub>3</sub>]), ozono e particolati.
 
 Allegato II
 
@@ -1019,7 +1020,7 @@ Valori limite per le emissioni di NO<sub>x</sub> prodotte da motori fissi nuovi
 | In modalità liquida (per tutti i combustibili liquidi) <sup>d</sup> |  |
 | 1–20 MW<sub>th</sub> | 225 |
 | > 20 MW<sub>th</sub> | 225 |
-| Motori diesel > 5 MW<sub>th</sub> (accensione spontanea) *Regime basso (< 300 giri/min) / medio <br>(300–1 200 giri/min)* |  |
+| Motori diesel > 5 MW<sub>th</sub> (accensione spontanea) *Regime basso (< 300 giri/min) / medio**<br>(300–1 200 giri/min)* |  |
 | 5–20 MW<sub>th</sub> |  |
 | Olio combustibile pesante (HFO) e bio-oli | 225 |
 | Olio combustibile leggero (LFO) e gas naturale (GN) | 190 |
@@ -2149,16 +2150,16 @@ Valori limite raccomandati per le emissioni di polveri rilasciate da nuovi impia
 | Impianti a combustione automatica | 50 |
 | *Nota:* tenore di O<sub>2</sub> di riferimento: 13 %. |  |
 
-- ii)
-  le emissioni da stufe e caldaie a combustione residenziali esistenti possono essere ridotte mediante le seguenti misure primarie:
-  - aa)
-    campagne di informazione e di sensibilizzazione del pubblico riguardo alla necessità di:
-    - – utilizzare correttamente stufe e caldaie
-    - – utilizzare solo legno non trattato
-    - – stagionare correttamente il legno in modo che abbia il giusto tenore di umidità,
-  - bb) un programma che promuova la sostituzione delle caldaie e delle stufe vecchie con apparecchi moderni, oppure
-  - cc) l’obbligo di sostituire o mettere a norma i vecchi impianti;
-
+-
+  - ii)
+    le emissioni da stufe e caldaie a combustione residenziali esistenti possono essere ridotte mediante le seguenti misure primarie:
+    - aa)
+      campagne di informazione e di sensibilizzazione del pubblico riguardo alla necessità di:
+      - – utilizzare correttamente stufe e caldaie
+      - – utilizzare solo legno non trattato
+      - – stagionare correttamente il legno in modo che abbia il giusto tenore di umidità,
+    - bb) un programma che promuova la sostituzione delle caldaie e delle stufe vecchie con apparecchi moderni, oppure
+    - cc) l’obbligo di sostituire o mettere a norma i vecchi impianti;
 - b) impianti di combustione non domestici con una potenza termica nominale di 100 kW<sub>th</sub>–1 MW<sub>th</sub>:
 
 Tabella 13
@@ -2385,7 +2386,7 @@ Contenuto massimo di COV di pitture e vernici
 |  | BS | 100 |
 | Pitture per effetti decorativi | BA | 200 |
 |  | BS | 200 |
-| * g/l di prodotto pronto all’uso. | [tab] | [tab] |
+| * g/l di prodotto pronto all’uso. |  |  |
 
 Tabella 2
 
@@ -2433,10 +2434,11 @@ Contenuto massimo di COV nei prodotti per carrozzeria
 - c) Architectural coatings – 40 C.F.R., parte 59, sottoparte D; e
 - d) Aerosol coatings – 40 C.F.R., parte 59, sottoparte E.
 
-Campo d’applicazione il 26 novembre 2021
+Campo d’applicazione il 16 settembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Austria | 13 giugno | 2024 | 11 settembre | 2024 |
 | Belgio | 13 settembre | 2007 | 12 dicembre | 2007 |
 | Bulgaria<sup>*</sup> | 5 luglio | 2005 | 3 ottobre | 2005 |
 | Canada | 28 novembre | 2017 | 26 febbraio | 2018 |
@@ -2448,6 +2450,8 @@ Campo d’applicazione il 26 novembre 2021
 | Finlandia | 23 dicembre | 2003 | 17 maggio | 2005 |
 | Francia | 10 aprile | 2007 | 9 luglio | 2007 |
 | Germania | 21 ottobre | 2004 | 17 maggio | 2005 |
+| Grecia | 9 febbraio | 2023 | 10 maggio | 2023 |
+| Irlanda | 17 aprile | 2023 | 16 luglio | 2023 |
 | Lettonia | 25 maggio | 2004 | 17 maggio | 2005 |
 | Lituania | 2 aprile | 2004 A | 17 maggio | 2005 |
 | Lussemburgo | 7 agosto | 2001 | 17 maggio | 2005 |
@@ -2466,7 +2470,7 @@ Campo d’applicazione il 26 novembre 2021
 | Svizzera | 14 settembre | 2005 | 13 dicembre | 2005 |
 | Ungheria | 13 novembre | 2006 | 11 febbraio | 2007 |
 | Unione europea | 23 giugno | 2003 A | 17 maggio | 2005 |
-| * Riserve e dichiarazioni.[tab]Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet della Commissione economica per l’Europa delle Nazioni Unite: www.unece.org > About UNECE > Legal instruments, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup>Il Prot. non s’applica né alle Isole Färöer né alla Groenlandia.<sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non s’applica né alle Isole Färöer né alla Groenlandia.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Le mod. del 4 mag. 2012 (RS 0.814.327.1; RU 2019 2709) sono inserite nel presente testo. Queste valgono però soltanto nei rapporti tra gli Stati che le hanno ratificate. Vedi dunque lo specifico campo d’applicazione del testo RS citato tra parentesi.
 [^2]: RU 2006 257

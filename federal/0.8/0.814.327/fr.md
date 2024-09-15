@@ -4,28 +4,22 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocole du 30 novembre 1999 à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexes)"
 lang: "fr"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20211126/fr/xml/fedlex-data-admin-ch-eli-cc-2006-54-20211126-fr-xml-2.xml"
+version: "2024-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20240916/fr/xml/fedlex-data-admin-ch-eli-cc-2006-54-20240916-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.814.327
 
-RO **2006** 259; FF **2004** 2809
+<sup></sup>RO **2006** 259; FF **2004** 2809
 
 Texte original
 
-Protocole à la Convention de 1979<br>sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l’acidification, de l’eutrophisation et de l’ozone troposphérique**<sup>[^1]</sup>**
+Protocole à la Convention de 1979<br>sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l’acidification, de l’eutrophisation et de l’ozone troposphérique[^1]
 
-Conclu à Göteborg le 30 novembre 1999
+Conclu à Göteborg le 30 novembre 1999<br>Approuvé par l’Assemblée fédérale le 18 mars 2005[^2]<br>Instrument de ratification déposé par la Suisse le 14 septembre 2005<br>Entré en vigueur pour la Suisse le 13 décembre 2005
 
-Approuvé par l’Assemblée fédérale le 18 mars 2005[^2]
-
-Instrument de ratification déposé par la Suisse le 14 septembre 2005
-
-Entré en vigueur pour la Suisse le 13 décembre 2005
-
-(Etat le 26 novembre 2021)
+(État le 16 septembre 2024)
 
 Les Parties,
 
@@ -279,7 +273,7 @@ Sous réserve de ses lois et règlements et conformément à ses obligations au 
   - ii)[^62] les niveaux des émissions pour l’année de référence comme spécifié à l’annexe II en utilisant les mêmes méthodes et la même résolution temporelle et spatiale;
   - iii)[^63] des données sur les projections des émissions, et
   - iv)[^64] un rapport d’inventaire contenant des informations détaillées au sujet des inventaires et projections des émissions communiqués;
-- [tab] b<sup>bis</sup>)[^65] chaque Partie située dans la zone géographique des activités de l’EMEP devrait communiquer à l’Organe exécutif, par l’intermédiaire du Secrétaire exécutif de la Commission, les informations disponibles sur ses programmes d’étude des effets de la pollution atmosphérique sur la santé et l’environnement, ainsi que sur les programmes de surveillance et de modélisation de l’atmosphère dans le cadre de la Convention, selon les directives adoptées par l’Organe exécutif;
+- b<sup>bis</sup>)[^65] chaque Partie située dans la zone géographique des activités de l’EMEP devrait communiquer à l’Organe exécutif, par l’intermédiaire du Secrétaire exécutif de la Commission, les informations disponibles sur ses programmes d’étude des effets de la pollution atmosphérique sur la santé et l’environnement, ainsi que sur les programmes de surveillance et de modélisation de l’atmosphère dans le cadre de la Convention, selon les directives adoptées par l’Organe exécutif;
 - c)[^66] les Parties situées en dehors de la zone géographique des activités de l’EMEP devraient communiquer les informations disponibles sur les niveaux des émissions, notamment pour l’année de référence indiquée à l’annexe II et en fonction de la zone géographique sur laquelle portent ses engagements de réduction des émissions. Les Parties situées en dehors de la zone géographique des activités de l’EMEP devraient mettre à disposition des informations analogues à celles visées à l’al. b<sup>bis</sup>, si l’Organe exécutif leur en fait la demande;
 - d)[^67] chaque Partie devrait également communiquer, lorsqu’ils sont disponibles, ses inventaires et projections des émissions de carbone noir, selon les directives adoptées par l’Organe exécutif.
 
@@ -402,8 +396,9 @@ Les annexes du présent Protocole font partie intégrante du Protocole.
 Les amendements aux annexes IV à XI sont adoptés par consensus par les Parties présentes à une session de l’Organe exécutif. À l’expiration d’un délai d’un an à compter de la date à laquelle le Secrétaire exécutif de la Commission l’a communiqué à toutes les Parties, tout amendement à l’une quelconque de ces annexes prend effet à l’égard des Parties qui n’ont pas soumis de notification au Dépositaire conformément aux dispositions de l’al. a ci-dessous:
 
 - a) toute Partie qui n’est pas en mesure d’approuver un amendement aux annexes IV à XI en donne notification au Dépositaire par écrit dans un délai d’un an à compter de la date de la communication de son adoption. Le Dépositaire informe sans tarder toutes les Parties de la réception de cette notification. Une Partie peut à tout moment substituer une acceptation à sa notification antérieure et, après le dépôt d’un instrument d’acceptation auprès du Dépositaire, l’amendement à cette annexe prend effet à l’égard de cette Partie;
-- b) un amendement aux annexes IV à XI n’entre pas en vigueur si un groupe d’au moins 16 Parties a:
-- i) soumis une notification conformément aux dispositions de l’al. a ci‑dessus, ou
+- b)
+  un amendement aux annexes IV à XI n’entre pas en vigueur si un groupe d’au moins 16 Parties a:
+  - i) soumis une notification conformément aux dispositions de l’al. a ci‑dessus, ou
   - ii) refusé la procédure exposée dans le présent paragraphe et n’a pas encore déposé d’instrument d’acceptation conformément aux dispositions du par. 3 ci-dessus.
 
 ###### Art. 14 Signature
@@ -513,7 +508,7 @@ Annexe I
 
 ## V. Niveaux critiques d’ammoniac
 
-14. Des niveaux critiques (tels que définis à l’article premier) d’ammoniac sont déterminés pour protéger les végétaux conformément au *Manual on Method**o**logies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends.*
+14. Des niveaux critiques (tels que définis à l’article premier) d’ammoniac sont déterminés pour protéger les végétaux conformément au *Manual on Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends.*
 
 ## VI. Niveaux acceptables de polluants atmosphériques à déterminer pour protéger les matériaux
 
@@ -1028,7 +1023,7 @@ Valeurs limites pour les émissions de NO<sub>x</sub> provenant de moteurs fixes
 | En mode liquide (tous combustibles liquides) <sup>d</sup> |  |
 | 1–20 MW<sub>th</sub> | 225 |
 | > 20 MW<sub>th</sub> | 225 |
-| Moteurs diesel >5 MW<sub>th</sub> (allumage par compression) *Régime bas (< 300 tr/mn) ou <br>intermédiaire (300–1200 tr/mn)* |  |
+| Moteurs diesel >5 MW<sub>th</sub> (allumage par compression) *Régime bas (< 300 tr/mn) ou**<br>intermédiaire (300–1200 tr/mn)* |  |
 | 5–20 MW<sub>th</sub> |  |
 | Fioul lourd et biocarburants | 225 |
 | Fioul léger et gaz naturel | 190 |
@@ -2158,16 +2153,16 @@ Valeurs limites d’émission recommandées pour les poussières provenant d’i
 | Installations de combustion automatique | 50 |
 | *Note:* teneur de référence en O<sub>2</sub>: 13 %. |  |
 
-- ii)
-  Les émissions des poêles et chaudières domestiques existants peuvent être réduites par les mesures primaires suivantes:
-  - aa)
-    campagnes d’information et de sensibilisation du public sur la nécessité:
-    - – d’utiliser correctement les poêles et chaudières,
-    - – de ne brûler que du bois non traité,
-    - – de préparer convenablement et sécher le bois de manière à en réduire la teneur en eau,
-  - bb) programme visant à promouvoir le remplacement des poêles et chaudières les plus anciens par des appareils modernes, ou
-  - cc) imposition de l’obligation d’échanger ou de mettre aux normes les vieilles installations;
-
+-
+  - ii)
+    Les émissions des poêles et chaudières domestiques existants peuvent être réduites par les mesures primaires suivantes:
+    - aa)
+      campagnes d’information et de sensibilisation du public sur la nécessité:
+      - – d’utiliser correctement les poêles et chaudières,
+      - – de ne brûler que du bois non traité,
+      - – de préparer convenablement et sécher le bois de manière à en réduire la teneur en eau,
+    - bb) programme visant à promouvoir le remplacement des poêles et chaudières les plus anciens par des appareils modernes, ou
+    - cc) imposition de l’obligation d’échanger ou de mettre aux normes les vieilles installations;
 - b) Installations de combustion autres que domestiques d’une puissance thermique nominale de 100 kW<sub>th</sub> à 1 MW<sub>th</sub>:
 
 Tableau 13
@@ -2443,11 +2438,12 @@ Teneur maximale en COV pour les produits de retouche de véhicules
 - c) Revêtements pour bâtiments – C.F.R., titre 40, partie 59, section D;
 - d) Peintures aérosol – C.F.R., titre 40, partie 59, section E.
 
-Champ d’application le 26 novembre 2021
+Champ d’application le 16 septembre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 21 octobre | 2004 | 17 mai | 2005 |
+| Autriche | 13 juin | 2024 | 11 septembre | 2024 |
 | Belgique | 13 septembre | 2007 | 12 décembre | 2007 |
 | Bulgarie* | 5 juillet | 2005 | 3 octobre | 2005 |
 | Canada | 28 novembre | 2017 | 26 février | 2018 |
@@ -2455,11 +2451,13 @@ Champ d’application le 26 novembre 2021
 | Croatie* | 7 octobre | 2008 | 5 janvier | 2009 |
 | Danemark <sup>a</sup> | 11 juin | 2002 | 17 mai | 2005 |
 | Espagne | 28 janvier | 2005 | 17 mai | 2005 |
-| Estonie<sup>*</sup> | 7 octobre | 2019 A | 5 janvier | 2020 |
+| Estonie* | 7 octobre | 2019 A | 5 janvier | 2020 |
 | États-Unis* | 22 novembre | 2004 | 17 mai | 2005 |
 | Finlande | 23 décembre | 2003 | 17 mai | 2005 |
 | France | 10 avril | 2007 | 9 juillet | 2007 |
+| Grèce | 9 février | 2023 | 10 mai | 2023 |
 | Hongrie | 13 novembre | 2006 | 11 février | 2007 |
+| Irlande | 17 avril | 2023 | 16 juillet | 2023 |
 | Lettonie | 25 mai | 2004 | 17 mai | 2005 |
 | Lituanie | 2 avril | 2004 A | 17 mai | 2005 |
 | Luxembourg | 7 août | 2001 | 17 mai | 2005 |
@@ -2476,7 +2474,7 @@ Champ d’application le 26 novembre 2021
 | Suède | 28 mars | 2002 | 17 mai | 2005 |
 | Suisse | 14 septembre | 2005 | 13 décembre | 2005 |
 | Union européenne | 23 juin | 2003 A | 17 mai | 2005 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Le Protocole ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: L’Am. du 4 mai 2012 (RS 0.814.327.1; RO 2019 2709) a été inséré dans le présent texte et ne régit que les rapports entre les États l’ayant ratifié. Par conséquent, se référer au champ d’application du texte RS cité entre parenthèse.
 [^2]: RO 2006 257
