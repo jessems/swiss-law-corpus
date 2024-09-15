@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen)"
 lang: "de"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20211126/de/xml/fedlex-data-admin-ch-eli-cc-2006-54-20211126-de-xml-2.xml"
+version: "2024-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20240916/de/xml/fedlex-data-admin-ch-eli-cc-2006-54-20240916-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2006** 259; BBl **2004** 3013
 
 Übersetzung
 
-Protokoll zum Übereinkommen von 1979 <br>über weiträumige grenzüberschreitende <br>Luftverunreinigung, betreffend die Verringerung <br>von Versauerung, Eutrophierung und bodennahem Ozon**[^1]**
+Protokoll zum Übereinkommen von 1979 <br>über weiträumige grenzüberschreitende <br>Luftverunreinigung, betreffend die Verringerung <br>von Versauerung, Eutrophierung und bodennahem Ozon[^1]
 
 Abgeschlossen in Göteborg am 30. November 1999
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 14. September 2005
 
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 26. November 2021)
+(Stand am 16. September 2024)
 
 Die Vertragsparteien,
 
@@ -565,7 +565,7 @@ Emissionshöchstmengen für den Zeitraum 2010 bis 2020 für Vertragsparteien, di
 | 23 Vereinigtes Königreich Grossbritannien und Nordirland | 2005 | 625 | 1181 | 297 | 1200 |
 | 24 Vereinigte Staaten von Amerika | 2004 | <sup>b</sup> | <sup>c</sup> |  | <sup>d</sup> |
 | 25 Europäische Union | 2003 | 7832 | 8180 | 4294 | 7585 |
-| <sup>a</sup>Die Zahlen betreffen den europäischen Teil des Landes. |  |  |  |  |  |
+| <sup>a</sup> Die Zahlen betreffen den europäischen Teil des Landes. |  |  |  |  |  |
 | <sup>b</sup> Bei Annahme dieses Protokolls im Jahr 2004 haben die Vereinigten Staaten von Amerika für das Jahr 2010 einen Richtzielwert von 16 013 000 amerikanischen Tonnen für die gesamten Schwefelemissionen des PEMA für Schwefel vorgelegt, der die 48 zusammenhängenden Bundesstaaten und den District of Columbia umfasst. Dieser Wert ergibt umgerechnet 14 527 000 Tonnen. |  |  |  |  |  |
 | <sup>c</sup> Bei der Annahme dieses Protokolls im Jahr 2004 haben die Vereinigten Staaten von Amerika für das Jahr 2010 einen Richtzielwert von 6 897 000 amerikanischen Tonnen für die gesamten NOx-Emissionen des PEMA für NOx vorgelegt, der folgende Gebiete umfasst: Connecticut, Delaware, District of Columbia, Illinois, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, West Virginia und Wisconsin. Dieser Wert ergibt umgerechnet 6 257 000 Tonnen. |  |  |  |  |  |
 | <sup>d</sup> Bei der Annahme des vorliegenden Protokolls im Jahr 2004 haben die Vereinigten Staaten von Amerika für das Jahr 2010 einen Richtzielwert von 4 972 000 amerikanischen Tonnen für die gesamten VOC-Emissionen des PEMA für VOC vorgelegt, der folgende Gebiete umfasst: Connecticut, Delaware, District of Columbia, Illinois, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, West Virginia und Wisconsin. Diese Zahl ergibt umgerechnet 4 511 000 Tonnen. |  |  |  |  |  |
@@ -739,13 +739,6 @@ Verpflichtungen zur Emissionsreduktion hinsichtlich flüchtiger organischer Verb
 | 31 Schweiz <sup>c</sup> | 103 | 30 |
 | 32 Vereinigtes Königreich Grossbritannien und Nordirland | 1088 | 32 |
 | 33 Vereinigte Staaten von Amerika <sup>d</sup> |  |  |
-| [tab] |  |  |
-| [tab] |  |  |
-| [tab] |  |  |
-| [tab] |  |  |
-| [tab] |  |  |
-| [tab] |  |  |
-| [tab] |  |  |
 | 34 Europäische Union | 8842 | 28 |
 | <sup>a</sup> Bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu diesem Protokoll wird Kanada Folgendes vorlegen: a) einen Schätzwert für die Gesamtemissionen flüchtiger organischer Verbindungen im Jahr 2005, entweder auf nationaler Ebene oder für sein PEMA, sofern ein solches vorgelegt worden ist, und b) einen Richtwert für die Reduktion der Gesamtemissionen flüchtiger organischer Verbindungen im Jahr 2020 im Verhältnis zur Emissionsmenge des Jahres 2005, entweder auf nationaler Ebene oder für sein PEMA. Die Angaben zu Buchstabe a werden in die Tabelle und die Angaben zu Buchstabe b in eine Fussnote zu der Tabelle aufgenommen. Sofern ein PEMA vorgelegt worden ist, wird dies als Anpassung des Anhangs III des Protokolls einbezogen. |  |  |
 | <sup>b</sup> Die Zahlen betreffen den europäischen Teil des Landes. |  |  |
@@ -940,7 +933,6 @@ Grenzwerte für SO<sub>x</sub>-Emissionen aus der Titandioxidproduktion (Jahresd
 - m) Small Municipal Waste Combustors – 40 C.F.R. Part 60, Subpart AAAA;
 - n) Commercial and Industrial Solid Waste Combustors – 40 C.F.R. Part 60, Subpart CCCC; und
 - o) Other Solid Waste Combustors – 40 C.F.R. Part 60, Subpart EEEE.
-- [tab]
 
 Anhang V
 
@@ -1105,7 +1097,6 @@ Grenzwerte für NO<sub>x</sub>-Emissionen aus der Herstellung von Salpetersäure
 - m) Portland Cement – 40 C.F.R. Part 60, Subpart ;
 - n) Commercial and Industrial Solid Waste Combustors – 40 C.F.R. Part 60, Subpart CCCC; und
 - o) Other Solid Waste Combustors – 40 C.F.R. Part 60, Subpart EEEE.
-- [tab]
 
 Anhang VI
 
@@ -2163,16 +2154,16 @@ Empfohlene Grenzwerte für Staubemissionen aus neuen, mit festen Brennstoffen be
 | automatische Feuerungsanlagen | 50 |
 | *Anmerkung:* O<sub>2</sub>-Bezugsgehalt: 13 %. |  |
 
-- ii)
-  Die Emissionen aus bestehenden Kleinfeuerungsanlagen und -kesseln für Wohngebäude können durch folgende Primärmassnahmen verringert werden:
-  - aa)
-    öffentliche Informations- und Aufklärungsprogramme über:
-    - – den ordnungsgemässen Betrieb von Öfen und Kesseln;
-    - – den ausschliesslichen Einsatz von unbehandeltem Holz;
-    - – die richtige Trocknung von Holz wegen des Feuchtigkeitsgehalts;
-  - bb) Auflegung eines Programms zur Förderung des Austauschs der ältesten Kessel und Öfen durch moderne Heizungstechnik; und
-  - cc) Einführung einer Pflicht zum Austausch oder zur Nachrüstung alter Anlagen.
-
+-
+  - ii)
+    Die Emissionen aus bestehenden Kleinfeuerungsanlagen und -kesseln für Wohngebäude können durch folgende Primärmassnahmen verringert werden:
+    - aa)
+      öffentliche Informations- und Aufklärungsprogramme über:
+      - – den ordnungsgemässen Betrieb von Öfen und Kesseln;
+      - – den ausschliesslichen Einsatz von unbehandeltem Holz;
+      - – die richtige Trocknung von Holz wegen des Feuchtigkeitsgehalts;
+    - bb) Auflegung eines Programms zur Förderung des Austauschs der ältesten Kessel und Öfen durch moderne Heizungstechnik; und
+    - cc) Einführung einer Pflicht zum Austausch oder zur Nachrüstung alter Anlagen.
 - b) Feuerungsanlagen für Nichtwohngebäude mit einer thermischen Nennleistung von 100 kW<sub>th</sub>-1 MW<sub>th</sub>:
 
 Tabelle 13
@@ -2400,7 +2391,7 @@ VOC-Höchstgehalt von Farben und Lacken
 |  | Lb | 100 |
 | Lacke für Dekorationseffekte | Wb | 200 |
 |  | Lb | 200 |
-| * g/l gebrauchsfertig. | [tab] | [tab] |
+| * g/l gebrauchsfertig. |  |  |
 
 Tabelle 2
 
@@ -2448,9 +2439,9 @@ VOC-Höchstgehalt von Produkten für die Fahrzeugreparaturlackierung
 - (c) Architectural coatings – 40 C.F.R. Part 59, Subpart D; und
 - (d) Aerosol coatings – 40 C.F.R. Part 59, Subpart E.»
 
-Geltungsbereich am 26. November 2021
+Geltungsbereich am 16. September 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Belgien | 13. September | 2007 | 12. Dezember | 2007 |
 | Bulgarien* | 5. Juli | 2005 | 3. Oktober | 2005 |
@@ -2460,6 +2451,8 @@ Geltungsbereich am 26. November 2021
 | Europäische Union | 23. Juni | 2003 B | 17. Mai | 2005 |
 | Finnland | 23. Dezember | 2003 | 17. Mai | 2005 |
 | Frankreich | 10. April | 2007 | 9. Juli | 2007 |
+| Griechenland | 9. Februar | 2023 | 10. Mai | 2023 |
+| Irland | 17. April | 2023 | 16. Juli | 2023 |
 | Kanada | 28. November | 2017 | 26. Februar | 2018 |
 | Kroatien* | 7. Oktober | 2008 | 5. Januar | 2009 |
 | Lettland | 25. Mai | 2004 | 17. Mai | 2005 |
@@ -2469,6 +2462,7 @@ Geltungsbereich am 26. November 2021
 | Niederlande* <sup>b</sup> | 5. Februar | 2004 | 17. Mai | 2005 |
 | Nordmazedonien | 5. Juni | 2014 B | 3. September | 2014 |
 | Norwegen | 30. Januar | 2002 | 17. Mai | 2005 |
+| Österreich | 13. Juni | 2024 | 11. September | 2024 |
 | Portugal | 16. Februar | 2005 | 17. Mai | 2005 |
 | Rumänien* | 5. September | 2003 | 17. Mai | 2005 |
 | Schweden | 28. März | 2002 | 17. Mai | 2005 |
@@ -2481,7 +2475,7 @@ Geltungsbereich am 26. November 2021
 | Vereinigte Staaten* | 22. November | 2004 | 17. Mai | 2005 |
 | Vereinigtes Königreich* | 8. Dezember | 2005 | 8. März | 2005 |
 | Zypern | 11. April | 2007 B | 10. Juli | 2007 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werdenn.<sup>a</sup>Das Prot. gilt nicht für die Färöer und Grönland.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Prot. gilt nicht für die Färöer und Grönland.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Die Änd. vom 4. Mai 2012 (SR 0.814.327.1; AS 2019 2709) ist im vorliegenden Text eingebaut, gilt aber nur im Verhältnis zu jenen Staaten, die ihr beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
 [^2]: AS 2006 257
