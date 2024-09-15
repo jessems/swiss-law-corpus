@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc)"
 short: "OITEAc"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2014-755-20240701-it-xml-2.xml"
+version: "2024-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20240916/it/xml/fedlex-data-admin-ch-eli-cc-2014-755-20240916-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione, il transito<br>e l’esportazione di 
 
 (OITEAc)
 
-del 28 novembre 2014 (Stato 1° luglio 2024)
+del 28 novembre 2014 (Stato 16 settembre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -121,7 +121,7 @@ L’USAV autorizza, su richiesta, l’importazione di oltre cinque cani, gatti o
 
 <sup>3</sup> L’identificazione deve essere effettuata prima della vaccinazione antirabbica conformemente all’articolo 11 e prima di un’eventuale titolazione conformemente all’articolo 14 capoverso 2 lettera b.
 
-4 Essa deve essere annotata nel passaporto per animali da compagnia o nel certificato veterinario e nel rapporto di analisi del laboratorio in cui è definita la titolazione.
+<sup>4</sup> Essa deve essere annotata nel passaporto per animali da compagnia o nel certificato veterinario e nel rapporto di analisi del laboratorio in cui è definita la titolazione.
 
 ###### Art. 9 Passaporto per animali da compagnia
 
@@ -430,8 +430,6 @@ Si applica l’allegato I del regolamento (UE) 2016/429[^38], che prevede i segu
 
 Allegato 2
 
-# ...
-
 Allegato 3
 
 (art. 6 cpv. 2)
@@ -460,7 +458,7 @@ a. Stati membri dell’UE e altri Stati europei che utilizzano un passaporto <br
   - 2.7 San Marino
   - 2.8 Città del Vaticano
 
-b. i seguenti Stati e territori con situazione epizooziologica favorevole riguardo <br>alla rabbia:
+b. i seguenti Stati e territori con situazione epizooziologica favorevole riguardo alla rabbia:
 
 - 1. Antigua e Barbuda
 - 2. Argentina
@@ -469,7 +467,7 @@ b. i seguenti Stati e territori con situazione epizooziologica favorevole riguar
 - 5. Australia
 - 6. Bahrein
 - 7. Barbados
-- 8. Belarus
+- 8. ...
 - 9. Bermuda
 - 10. Bonaire, Sint Eustatius e Saba
 - 11. Bosnia e Erzegovina
@@ -494,7 +492,7 @@ b. i seguenti Stati e territori con situazione epizooziologica favorevole riguar
 - 30. Nuova Caledonia
 - 31. Nuova Zelanda
 - 32. Macedonia del Nord
-- 33. Russia
+- 33. ...
 - 34. Singapore
 - 35. Sant’Elena
 - 36. Saint Kitts e Nevis
@@ -576,7 +574,7 @@ II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## …[^49]
+…[^49]
 
 [^1]: RS 916.40
 [^2]: RS 0.916.026.81
