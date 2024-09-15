@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht)"
 short: "EDAV-Ht"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20240701-de-xml-2.xml"
+version: "2024-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20240916/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20240916-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ein-, Durch- und Ausfuhr von Heimtieren
 
 (EDAV-Ht)
 
-vom 28. November 2014 (Stand am 1. Juli 2024)
+vom 28. November 2014 (Stand am 16. September 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -460,7 +460,7 @@ a. EU-Mitgliedstaaten und weitere europäische Staaten und Gebiete, <br>die eine
   - 2.7 San Marino
   - 2.8 Vatikanstadt
 
-b. die folgenden Staaten und Gebiete mit günstiger Seuchenlage bezüglich <br>Tollwut:
+b. die folgenden Staaten und Gebiete mit günstiger Seuchenlage bezüglich Tollwut:
 
 - 1. Antigua und Barbuda
 - 2. Argentinien
@@ -469,7 +469,7 @@ b. die folgenden Staaten und Gebiete mit günstiger Seuchenlage bezüglich <br>T
 - 5. Australien
 - 6. Bahrain
 - 7. Barbados
-- 8. Belarus
+- 8. …
 - 9. Bermuda
 - 10. Bonaire, St. Eustatius und Saba
 - 11. Bosnien und Herzegowina
@@ -494,7 +494,7 @@ b. die folgenden Staaten und Gebiete mit günstiger Seuchenlage bezüglich <br>T
 - 30. Neukaledonien
 - 31. Neuseeland
 - 32. Nordmazedonien
-- 33. Russland
+- 33. …
 - 34. Singapur
 - 35. St. Helena
 - 36. St. Kitts und Nevis
