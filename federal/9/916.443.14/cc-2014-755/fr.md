@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Ordonnance du 28 novembre 2014 concernant l'importation, le transit et l'exportation d'animaux de compagnie (OITE-AC)"
 short: "OITE-AC"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2014-755-20240701-fr-xml-2.xml"
+version: "2024-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20240916/fr/xml/fedlex-data-admin-ch-eli-cc-2014-755-20240916-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant l’importation, le transit et l’exportation d’ani
 
 (OITE-AC)
 
-du 28 novembre 2014 (État le 1<sup>er</sup> juillet 2024)
+du 28 novembre 2014 (État le 16 septembre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -109,7 +109,7 @@ L’OSAV autorise sur demande l’importation de plus de cinq chiens, chats ou f
 
 ###### Art. 7[^18] Nombre maximal de chiens, chats et furets autorisés à l’importation en provenance d’États membres de l’UE, de l’Islande, de la Norvège et de l’Irlande du Nord
 
-- [tab] <sup>1</sup> Le nombre maximal autorisé fixé à l’art. 6*a*, al. 1 et 2, et les exigences qui y sont définies en matière de dérogations sont applicables par analogie à l’importation de chiens, de chats et de furets en provenance d’États membres de l’UE, de l’Islande, de la Norvège et de l’Irlande du Nord. Si un voyageur emporte plus de cinq animaux, l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande, la Norvège et l’Irlande du Nord[^19] est applicable à tous les animaux.
+<sup>1</sup> Le nombre maximal autorisé fixé à l’art. 6*a*, al. 1 et 2, et les exigences qui y sont définies en matière de dérogations sont applicables par analogie à l’importation de chiens, de chats et de furets en provenance d’États membres de l’UE, de l’Islande, de la Norvège et de l’Irlande du Nord. Si un voyageur emporte plus de cinq animaux, l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande, la Norvège et l’Irlande du Nord[^19] est applicable à tous les animaux.
 
 <sup>2</sup> Aucune autorisation n’est requise pour ces importations.
 
@@ -467,7 +467,7 @@ b. les autres États et territoires suivants jouissant d’une situation épizoo
 - 5. Australie
 - 6. Bahreïn
 - 7. Barbade
-- 8. Bélarus
+- 8. …
 - 9. Bermudes
 - 10. Bonaire, Saint-Eustache et Saba
 - 11. Bosnie et Herzégovine
@@ -492,7 +492,7 @@ b. les autres États et territoires suivants jouissant d’une situation épizoo
 - 30. Nouvelle-Calédonie
 - 31. Nouvelle-Zélande
 - 32. Macédoine du Nord
-- 33. Russie
+- 33. …
 - 34. Singapour
 - 35. Sainte-Hélène
 - 36. Saint-Kitts-et-Nevis
@@ -505,7 +505,7 @@ b. les autres États et territoires suivants jouissant d’une situation épizoo
 - 43. Vanuatu
 - 44. Émirats arabes unis
 - 45. États-Unis (y compris Guam, îles Mariannes du Nord, îles Vierges américaines, Porto Rico et Samoa américaines)
-- 46. Royaume-Uni excepté l'Irlande du Nord
+- 46. Royaume-Uni excepté l’Irlande du Nord
 - 47. Wallis-et-Futuna
 
 c. les États et territoires suivants où la rage urbaine ne peut être exclue:
@@ -573,7 +573,7 @@ II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^49]
+…[^49]
 
 [^1]: RS 916.40
 [^2]: RS 0.916.026.81
