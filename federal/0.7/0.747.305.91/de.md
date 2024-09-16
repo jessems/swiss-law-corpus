@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen)"
 lang: "de"
-version: "2019-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20190226/de/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20190226-de-xml-4.xml"
+version: "2024-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20240917/de/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20240917-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen zur Schaffung einer <br>Internationalen Seeschiffahrts-Organisation<sup
 
 Abgeschlossen in Genf am 6. März 1948 <br>Von der Bundesversammlung genehmigt am 6. Juni 1955[^2] <br>In Kraft getreten am 17. März 1958
 
-(Stand am 26. Februar 2019)
+(Stand am 17. September 2024)
 
 Die am vorliegenden Abkommen beteiligten Staaten
 
@@ -529,7 +529,7 @@ b. Die Vertreter der Mitglieder, einschliesslich der Stellvertreter und Experten
 
 Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges passen sich die Mitgliedstaaten möglichst den Standardklauseln des allgemeinen Abkommens betreffend die Privilegien und Immunitäten der Spezialorganisationen an.
 
-Geltungsbereich am 26. Februar 2019
+Geltungsbereich am 17. September 2024
 
 | Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -554,60 +554,61 @@ Geltungsbereich am 26. Februar 2019
 | Benin | 19. März | 1980 | 19. März | 1980 |
 | Bolivien | 6. Juli | 1987 | 6. Juli | 1987 |
 | Bosnien und Herzegowina | 16. Juli | 1993 | 16. Juli | 1993 |
+| Botsuana | 22. Oktober | 2021 | 22. Oktober | 2021 |
 | Brasilien | 4. März | 1963 | 4. März | 1963 |
 | Brunei | 31. Dezember | 1984 | 31. Dezember | 1984 |
 | Bulgarien | 5. April | 1960 | 5. April | 1960 |
 | Chile | 17. Februar | 1972 | 17. Februar | 1972 |
 | China | 1. März | 1973 | 1. März | 1973 |
-| [tab]Hongkong <sup>a</sup> | 1. Juli | 1997 | 1. Juli | 1997 |
-| [tab]Macau <sup>b</sup> | 19. Dezember | 1999 | 19. Dezember | 1999 |
-| Cook-Inseln | 18. Juli | 2008 | 18. Juli | 2008 |
+| Hongkong <sup>a</sup> | 1. Juli | 1997 | 1. Juli | 1997 |
+| Macau <sup>b</sup> | 19. Dezember | 1999 | 19. Dezember | 1999 |
 | Costa Rica | 4. März | 1981 | 4. März | 1981 |
-| Côte d'Ivoire | 4. November | 1960 | 4. November | 1960 |
-| Dänemark<sup>*</sup> | 3. Juni | 1959 | 3. Juni | 1959 |
-| [tab]Färöer | 18. Dezember | 2002 | 18. Dezember | 2002 |
+| Côte d’Ivoire | 4. November | 1960 | 4. November | 1960 |
+| Dänemark* | 3. Juni | 1959 | 3. Juni | 1959 |
+| Färöer | 18. Dezember | 2002 | 18. Dezember | 2002 |
 | Deutschland | 7. Januar | 1959 U | 7. Januar | 1959 |
 | Dominica | 18. Dezember | 1979 | 18. Dezember | 1979 |
 | Dominikanische Republik | 25. August | 1953 | 17. März | 1958 |
 | Dschibuti | 20. Februar | 1979 | 20. Februar | 1979 |
-| Ecuador<sup>*</sup> | 12. Juli | 1956 | 17. März | 1958 |
+| Ecuador* | 12. Juli | 1956 | 17. März | 1958 |
 | El Salvador | 12. Februar | 1981 | 12. Februar | 1981 |
 | Eritrea | 31. August | 1993 | 31. August | 1993 |
 | Estland | 31. Januar | 1992 | 31. Januar | 1992 |
 | Fidschi | 14. März | 1983 | 14. März | 1983 |
-| Finnland<sup>*</sup> | 21. April | 1959 | 21. April | 1959 |
+| Finnland* | 21. April | 1959 | 21. April | 1959 |
 | Frankreich | 9. April | 1952 | 17. März | 1958 |
 | Gabun | 1. April | 1976 | 1. April | 1976 |
 | Gambia | 11. Januar | 1979 | 11. Januar | 1979 |
 | Georgien | 22. Juni | 1993 | 22. Juni | 1993 |
 | Ghana | 6. Juli | 1959 | 6. Juli | 1959 |
 | Grenada | 3. Dezember | 1999 | 3. Dezember | 1998 |
-| Griechenland<sup>*</sup> | 31. Dezember | 1958 | 31. Dezember | 1958 |
+| Griechenland* | 31. Dezember | 1958 | 31. Dezember | 1958 |
 | Guatemala | 16. März | 1983 | 16. März | 1983 |
 | Guinea | 3. Dezember | 1975 | 3. Dezember | 1975 |
 | Guinea-Bissau | 6. Dezember | 1977 | 6. Dezember | 1977 |
 | Guyana | 13. Mai | 1980 | 13. Mai | 1980 |
 | Haiti | 23. Juni | 1953 | 17. März | 1958 |
 | Honduras | 23. August | 1954 | 17. März | 1958 |
-| Indien<sup>*</sup> | 6. Januar | 1959 | 6. Januar | 1959 |
-| Indonesien<sup>*</sup> | 18. Januar | 1961 | 18. Januar | 1961 |
-| Irak<sup>*</sup> | 28. August | 1973 | 28. August | 1973 |
+| Indien* | 6. Januar | 1959 | 6. Januar | 1959 |
+| Indonesien* | 18. Januar | 1961 | 18. Januar | 1961 |
+| Irak* | 28. August | 1973 | 28. August | 1973 |
 | Iran | 2. Januar | 1958 | 17. März | 1958 |
 | Irland | 26. Februar | 1951 | 17. März | 1958 |
-| Island<sup>*</sup> | 8. November | 1960 | 8. November | 1960 |
+| Island* | 8. November | 1960 | 8. November | 1960 |
 | Israel | 24. April | 1952 | 17. März | 1958 |
 | Italien | 28. Januar | 1957 | 17. März | 1958 |
 | Jamaika | 11. Mai | 1976 | 11. Mai | 1976 |
 | Japan | 17. März | 1958 | 17. März | 1958 |
 | Jemen | 14. März | 1979 | 14. März | 1979 |
 | Jordanien | 9. November | 1973 | 9. November | 1973 |
-| Kambodscha<sup>*</sup> | 3. Januar | 1961 | 3. Januar | 1961 |
+| Kambodscha* | 3. Januar | 1961 | 3. Januar | 1961 |
 | Kamerun | 1. Mai | 1961 | 1. Mai | 1961 |
 | Kanada | 15. Oktober | 1948 | 17. März | 1958 |
 | Kap Verde | 24. August | 1976 | 24. August | 1976 |
 | Kasachstan | 11. März | 1994 | 11. März | 1994 |
 | Katar | 19. Mai | 1977 | 19. Mai | 1977 |
 | Kenia | 22. August | 1973 | 22. August | 1973 |
+| Kirgisistan | 27. Februar | 2024 | 27. Februar | 2024 |
 | Kiribati | 28. Oktober | 2003 | 28. Oktober | 2003 |
 | Kolumbien | 19. November | 1974 | 19. November | 1974 |
 | Komoren | 3. August | 2001 | 3. August | 2001 |
@@ -616,7 +617,7 @@ Geltungsbereich am 26. Februar 2019
 | Korea (Nord-) | 16. April | 1986 | 16. April | 1986 |
 | Korea (Süd-) | 10. April | 1962 | 10. April | 1962 |
 | Kroatien | 8. Juli | 1992 | 8. Juli | 1992 |
-| Kuba<sup>*</sup> | 6. Mai | 1966 | 6. Mai | 1966 |
+| Kuba* | 6. Mai | 1966 | 6. Mai | 1966 |
 | Kuwait | 5. Juli | 1960 | 5. Juli | 1960 |
 | Lettland | 1. März | 1993 | 1. März | 1993 |
 | Libanon | 3. Mai | 1966 | 3. Mai | 1966 |
@@ -626,14 +627,14 @@ Geltungsbereich am 26. Februar 2019
 | Luxemburg | 14. Februar | 1991 | 14. Februar | 1991 |
 | Madagaskar | 8. März | 1961 | 8. März | 1961 |
 | Malawi | 19. Januar | 1989 | 19. Januar | 1989 |
-| Malaysia<sup>*</sup> | 17. Juni | 1971 | 17. Juni | 1971 |
+| Malaysia* | 17. Juni | 1971 | 17. Juni | 1971 |
 | Malediven | 31. Mai | 1967 | 31. Mai | 1967 |
 | Malta | 22. Juni | 1966 U | 22. Juni | 1966 |
-| Marokko<sup>*</sup> | 30. Juli | 1962 | 30. Juli | 1962 |
+| Marokko* | 30. Juli | 1962 | 30. Juli | 1962 |
 | Marshallinseln | 26. März | 1998 | 26. März | 1998 |
 | Mauretanien | 8. Mai | 1961 | 8. Mai | 1961 |
 | Mauritius | 18. Mai | 1978 | 18. Mai | 1978 |
-| Mexiko<sup>*</sup> | 21. September | 1954 | 17. März | 1958 |
+| Mexiko* | 21. September | 1954 | 17. März | 1958 |
 | Moldau | 12. Dezember | 2001 | 12. Dezember | 2001 |
 | Monaco | 22. Dezember | 1989 | 22. Dezember | 1989 |
 | Mongolei | 11. Dezember | 1996 | 11. Dezember | 1996 |
@@ -644,15 +645,16 @@ Geltungsbereich am 26. Februar 2019
 | Nauru | 14. Mai | 2018 | 14. Mai | 2018 |
 | Nepal | 31. Januar | 1979 | 31. Januar | 1979 |
 | Neuseeland | 9. November | 1960 | 9. November | 1960 |
+| Cook-Inseln | 18. Juli | 2008 | 18. Juli | 2008 |
 | Nicaragua | 17. März | 1982 | 17. März | 1982 |
 | Niederlande | 31. März | 1949 | 17. März | 1958 |
-| [tab]Aruba <sup>c</sup> | 1. Januar | 1986 | 1. Januar | 1986 |
+| Aruba <sup>c</sup> | 1. Januar | 1986 | 1. Januar | 1986 |
 | Curaçao | 3. Oktober | 1949 | 17. März | 1958 |
-| Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 3. Oktober | 1949 | 17. März | 1958 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 3. Oktober | 1949 | 17. März | 1958 |
 | Sint Maarten | 3. Oktober | 1949 | 17. März | 1958 |
 | Nigeria | 15. März | 1962 | 15. März | 1962 |
 | Nordmazedonien | 13. Oktober | 1993 | 13. Oktober | 1993 |
-| Norwegen<sup>*</sup> | 29. Dezember | 1958 | 29. Dezember | 1958 |
+| Norwegen* | 29. Dezember | 1958 | 29. Dezember | 1958 |
 | Oman | 30. Januar | 1974 | 30. Januar | 1974 |
 | Österreich | 2. April | 1975 | 2. April | 1975 |
 | Pakistan | 21. November | 1958 | 21. November | 1958 |
@@ -662,7 +664,7 @@ Geltungsbereich am 26. Februar 2019
 | Paraguay | 15. März | 1993 | 15. März | 1993 |
 | Peru | 15. April | 1968 | 15. April | 1968 |
 | Philippinen | 9. November | 1964 | 9. November | 1964 |
-| Polen<sup>*</sup> | 16. März | 1960 | 16. März | 1960 |
+| Polen* | 16. März | 1960 | 16. März | 1960 |
 | Portugal | 17. März | 1976 | 17. März | 1976 |
 | Rumänien | 28. April | 1965 | 28. April | 1965 |
 | Russland | 24. Dezember | 1958 | 24. Dezember | 1958 |
@@ -672,8 +674,8 @@ Geltungsbereich am 26. Februar 2019
 | San Marino | 12. März | 2002 | 12. März | 2002 |
 | São Tomé und Príncipe | 9. Juli | 1990 | 9. Juli | 1990 |
 | Saudi-Arabien | 25. Februar | 1969 | 25. Februar | 1969 |
-| Schweden<sup>*</sup> | 27. April | 1959 | 27. April | 1959 |
-| Schweiz<sup>*</sup> | 20. Juli | 1955 | 17. März | 1958 |
+| Schweden* | 27. April | 1959 | 27. April | 1959 |
+| Schweiz* | 20. Juli | 1955 | 17. März | 1958 |
 | Senegal | 7. November | 1960 | 7. November | 1960 |
 | Serbien | 11. Dezember | 2000 | 11. Dezember | 2000 |
 | Seychellen | 13. Juni | 1978 | 13. Juni | 1978 |
@@ -683,8 +685,8 @@ Geltungsbereich am 26. Februar 2019
 | Slowakei | 24. März | 1993 | 24. März | 1993 |
 | Slowenien | 10. Februar | 1993 | 10. Februar | 1993 |
 | Somalia | 4. April | 1978 | 4. April | 1978 |
-| Spanien<sup>*</sup> | 23. Januar | 1962 | 23. Januar | 1962 |
-| Sri Lanka<sup>*</sup> | 6. April | 1972 | 6. April | 1972 |
+| Spanien* | 23. Januar | 1962 | 23. Januar | 1962 |
+| Sri Lanka* | 6. April | 1972 | 6. April | 1972 |
 | St. Kitts und Nevis | 8. Oktober | 2001 | 8. Oktober | 2001 |
 | St. Lucia | 10. April | 1980 | 10. April | 1980 |
 | St. Vincent und die Grenadinen | 29. April | 1981 | 29. April | 1981 |
@@ -701,7 +703,7 @@ Geltungsbereich am 26. Februar 2019
 | Tschechische Republik | 18. Juni | 1993 | 18. Juni | 1993 |
 | Tunesien | 23. Mai | 1963 | 23. Mai | 1963 |
 | Turkmenistan | 26. August | 1993 | 26. August | 1993 |
-| Türkei<sup>*</sup> | 25. März | 1958 | 25. März | 1958 |
+| Türkei* | 25. März | 1958 | 25. März | 1958 |
 | Tuvalu | 19. Mai | 2004 | 19. Mai | 2004 |
 | Uganda | 30. Juni | 2009 | 30. Juni | 2009 |
 | Ukraine | 28. März | 1994 | 28. März | 1994 |
@@ -710,13 +712,13 @@ Geltungsbereich am 26. Februar 2019
 | Vanuatu | 21. Oktober | 1986 | 21. Oktober | 1986 |
 | Venezuela | 27. Oktober | 1975 | 27. Oktober | 1975 |
 | Vereinigte Arabische Emirate | 4. März | 1980 | 4. März | 1980 |
-| Vereinigte Staaten<sup>*</sup> | 17. August | 1950 | 17. März | 1958 |
+| Vereinigte Staaten* | 17. August | 1950 | 17. März | 1958 |
 | Vereinigtes Königreich | 14. Februar | 1949 | 17. März | 1958 |
-| Vietnam<sup>*</sup> | 12. Juni | 1984 | 12. Juni | 1984 |
+| Vietnam* | 12. Juni | 1984 | 12. Juni | 1984 |
 | Zypern | 21. November | 1973 | 21. November | 1973 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Vom 7. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Dezember 1984 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 2. Februar 1990 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs. |  |  |  |  |
 
-# Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen
 
 **Schweiz**
 

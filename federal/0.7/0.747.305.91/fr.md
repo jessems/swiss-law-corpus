@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes)"
 lang: "fr"
-version: "2019-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20190226/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20190226-fr-xml-4.xml"
+version: "2024-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20240917/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20240917-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 6 juin 1955[^2]
 
 Entrée en vigueur le 17 mars 1958
 
-(État le 26 février 2019)
+(État le 17 septembre 2024)
 
 Les états parties à la présente convention
 
@@ -120,8 +120,7 @@ Les fonctions de l’Assemblée sont les suivantes:
 - g) voter le budget et déterminer le fonctionnement financier de l’Organisation, conformément à la partie XIII[^12];
 - h) examiner les dépenses et approuver les comptes de l’Organisation;
 - i) remplir les fonctions dévolues à l’Organisation, sous la réserve que l’Assemblée renverra au Conseil les questions visées aux par. a) et b) de l’art. 2 pour qu’il formule, à leur sujet, des recommandations ou propose des instruments appropriés; sous réserve en outre que tous instruments ou recommandations soumis par le Conseil à l’Assemblée et que celle-ci n’aura pas acceptés seront renvoyés au Conseil pour nouvel examen, accompagnés éventuellement des observations de l’Assemblée;
-- j) recommander aux Membres l’adoption de règles et de directives relatives à la sécurité maritime, à la prévention de la pollution des mers par les navires, à la lutte contre cette pollution et à d’autres questions concernant les effets
-- de la navigation maritime sur le milieu marin assignées à l’Organisation aux termes ou en vertu d’instruments internationaux, ou l’adoption d’amendements à ces règles et directives qui lui ont été soumis;
+- j) recommander aux Membres l’adoption de règles et de directives relatives à la sécurité maritime, à la prévention de la pollution des mers par les navires, à la lutte contre cette pollution et à d’autres questions concernant les effets de la navigation maritime sur le milieu marin assignées à l’Organisation aux termes ou en vertu d’instruments internationaux, ou l’adoption d’amendements à ces règles et directives qui lui ont été soumis;
 - k) prendre toute mesure qu’elle jugerait appropriée pour favoriser la coopération technique conformément aux dispositions de l’al. e) de l’art. 2, en tenant compte des besoins propres aux pays en développement;
 - l) [^13] décider de réunir une conférence internationale ou de suivre toute autre procédure appropriée pour l’adoption des convention internationales ou des amendements à des conventions internationales élaborés par le Comité de la sécurité maritime, le Comité juridique, le Comité de la protection du milieu marin, le Comité de la coopération technique, le Comité de la simplification des formalités ou par d’autres organes de l’Organisation;
 - m) renvoyer au Conseil, pour examen ou décision, toute affaire de la compétence de l’Organisation, étant entendu, toutefois que la charge de faire des recommandations, prévue à l’al. j) du présent article, ne doit pas être déléguée.
@@ -534,9 +533,9 @@ Section 3
 
 Pour l’application des dispositions des sections 1 et 2 de la présente Annexe, les membres se conformeront, dans la mesure du possible, aux clauses types de la Convention générale sur les privilèges et immunités des institutions spécialisées.
 
-Champ d’application le 26 février 2019
+Champ d’application le 17 septembre 2024
 
-| Etats parties | Ratification Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 28 février | 1995 | 28 février | 1995 |
 | Albanie | 24 mai | 1993 | 24 mai | 1993 |
@@ -560,17 +559,18 @@ Champ d’application le 26 février 2019
 | Bénin | 19 mars | 1980 | 19 mars | 1980 |
 | Bolivie | 6 juillet | 1987 | 6 juillet | 1987 |
 | Bosnie et Herzégovine | 16 juillet | 1993 | 16 juillet | 1993 |
+| Botswana | 22 octobre | 2021 | 22 octobre | 2021 |
 | Brésil | 4 mars | 1963 | 4 mars | 1963 |
 | Brunéi | 31 décembre | 1984 | 31 décembre | 1984 |
 | Bulgarie | 5 avril | 1960 | 5 avril | 1960 |
-| Cambodge<sup>*</sup> | 3 janvier | 1961 | 3 janvier | 1961 |
+| Cambodge* | 3 janvier | 1961 | 3 janvier | 1961 |
 | Cameroun | 1<sup>er</sup> mai | 1961 | 1<sup>er</sup> mai | 1961 |
 | Canada | 15 octobre | 1948 | 17 mars | 1958 |
 | Cap-Vert | 24 août | 1976 | 24 août | 1976 |
 | Chili | 17 février | 1972 | 17 février | 1972 |
 | Chine | 1<sup>er</sup> mars | 1973 | 1<sup>er</sup> mars | 1973 |
-| [tab] Hong Kong <sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab] Macao <sup>b</sup> | 19 décembre | 1999 | 19 décembre | 1999 |
+| Hong Kong <sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao <sup>b</sup> | 19 décembre | 1999 | 19 décembre | 1999 |
 | Chypre | 21 novembre | 1973 | 21 novembre | 1973 |
 | Colombie | 19 novembre | 1974 | 19 novembre | 1974 |
 | Comores | 3 août | 2001 | 3 août | 2001 |
@@ -579,30 +579,30 @@ Champ d’application le 26 février 2019
 | Corée (Nord) | 16 avril | 1986 | 16 avril | 1986 |
 | Corée (Sud) | 10 avril | 1962 | 10 avril | 1962 |
 | Costa Rica | 4 mars | 1981 | 4 mars | 1981 |
-| Côte d'Ivoire | 4 novembre | 1960 | 4 novembre | 1960 |
+| Côte d’Ivoire | 4 novembre | 1960 | 4 novembre | 1960 |
 | Croatie | 8 juillet | 1992 | 8 juillet | 1992 |
-| Cuba<sup>*</sup> | 6 mai | 1966 | 6 mai | 1966 |
-| Danemark<sup>*</sup> | 3 juin | 1959 | 3 juin | 1959 |
-| [tab] Iles Féroé | 18 décembre | 2002 | 18 décembre | 2002 |
+| Cuba* | 6 mai | 1966 | 6 mai | 1966 |
+| Danemark* | 3 juin | 1959 | 3 juin | 1959 |
+| Îles Féroé | 18 décembre | 2002 | 18 décembre | 2002 |
 | Djibouti | 20 février | 1979 | 20 février | 1979 |
 | Dominique | 18 décembre | 1979 | 18 décembre | 1979 |
-| Egypte | 17 mars | 1958 | 17 mars | 1958 |
+| Égypte | 17 mars | 1958 | 17 mars | 1958 |
 | El Salvador | 12 février | 1981 | 12 février | 1981 |
-| Emirats arabes unis | 4 mars | 1980 | 4 mars | 1980 |
-| Equateur<sup>*</sup> | 12 juillet | 1956 | 17 mars | 1958 |
-| Erythrée | 31 août | 1993 | 31 août | 1993 |
-| Espagne<sup>*</sup> | 23 janvier | 1962 | 23 janvier | 1962 |
+| Émirats arabes unis | 4 mars | 1980 | 4 mars | 1980 |
+| Équateur* | 12 juillet | 1956 | 17 mars | 1958 |
+| Érythrée | 31 août | 1993 | 31 août | 1993 |
+| Espagne* | 23 janvier | 1962 | 23 janvier | 1962 |
 | Estonie | 31 janvier | 1992 | 31 janvier | 1992 |
-| Etats-Unis<sup>*</sup> | 17 août | 1950 | 17 mars | 1958 |
-| Ethiopie | 3 juillet | 1975 | 3 juillet | 1975 |
+| États-Unis* | 17 août | 1950 | 17 mars | 1958 |
+| Éthiopie | 3 juillet | 1975 | 3 juillet | 1975 |
 | Fidji | 14 mars | 1983 | 14 mars | 1983 |
-| Finlande<sup>*</sup> | 21 avril | 1959 | 21 avril | 1959 |
+| Finlande* | 21 avril | 1959 | 21 avril | 1959 |
 | France | 9 avril | 1952 | 17 mars | 1958 |
 | Gabon | 1<sup>er</sup> avril | 1976 | 1<sup>er</sup> avril | 1976 |
 | Gambie | 11 janvier | 1979 | 11 janvier | 1979 |
 | Géorgie | 22 juin | 1993 | 22 juin | 1993 |
 | Ghana | 6 juillet | 1959 | 6 juillet | 1959 |
-| Grèce<sup>*</sup> | 31 décembre | 1958 | 31 décembre | 1958 |
+| Grèce* | 31 décembre | 1958 | 31 décembre | 1958 |
 | Grenade | 3 décembre | 1999 | 3 décembre | 1998 |
 | Guatemala | 16 mars | 1983 | 16 mars | 1983 |
 | Guinée | 3 décembre | 1975 | 3 décembre | 1975 |
@@ -612,14 +612,13 @@ Champ d’application le 26 février 2019
 | Haïti | 23 juin | 1953 | 17 mars | 1958 |
 | Honduras | 23 août | 1954 | 17 mars | 1958 |
 | Hongrie | 10 juin | 1970 | 10 juin | 1970 |
-| Iles Cook | 18 juillet | 2008 | 18 juillet | 2008 |
-| Iles Marshall | 26 mars | 1998 | 26 mars | 1998 |
-| Inde<sup>*</sup> | 6 janvier | 1959 | 6 janvier | 1959 |
-| Indonésie<sup>*</sup> | 18 janvier | 1961 | 18 janvier | 1961 |
+| Îles Marshall | 26 mars | 1998 | 26 mars | 1998 |
+| Inde* | 6 janvier | 1959 | 6 janvier | 1959 |
+| Indonésie* | 18 janvier | 1961 | 18 janvier | 1961 |
 | Iran | 2 janvier | 1958 | 17 mars | 1958 |
-| Iraq<sup>*</sup> | 28 août | 1973 | 28 août | 1973 |
+| Iraq* | 28 août | 1973 | 28 août | 1973 |
 | Irlande | 26 février | 1951 | 17 mars | 1958 |
-| Islande<sup>*</sup> | 8 novembre | 1960 | 8 novembre | 1960 |
+| Islande* | 8 novembre | 1960 | 8 novembre | 1960 |
 | Israël | 24 avril | 1952 | 17 mars | 1958 |
 | Italie | 28 janvier | 1957 | 17 mars | 1958 |
 | Jamaïque | 11 mai | 1976 | 11 mai | 1976 |
@@ -627,6 +626,7 @@ Champ d’application le 26 février 2019
 | Jordanie | 9 novembre | 1973 | 9 novembre | 1973 |
 | Kazakhstan | 11 mars | 1994 | 11 mars | 1994 |
 | Kenya | 22 août | 1973 | 22 août | 1973 |
+| Kirghizistan | 27 février | 2024 | 27 février | 2024 |
 | Kiribati | 28 octobre | 2003 | 28 octobre | 2003 |
 | Koweït | 5 juillet | 1960 | 5 juillet | 1960 |
 | Lettonie | 1<sup>er</sup> mars | 1993 | 1<sup>er</sup> mars | 1993 |
@@ -637,14 +637,14 @@ Champ d’application le 26 février 2019
 | Luxembourg | 14 février | 1991 | 14 février | 1991 |
 | Macédoine du Nord | 13 octobre | 1993 | 13 octobre | 1993 |
 | Madagascar | 8 mars | 1961 | 8 mars | 1961 |
-| Malaisie<sup>*</sup> | 17 juin | 1971 | 17 juin | 1971 |
+| Malaisie* | 17 juin | 1971 | 17 juin | 1971 |
 | Malawi | 19 janvier | 1989 | 19 janvier | 1989 |
 | Maldives | 31 mai | 1967 | 31 mai | 1967 |
 | Malte | 22 juin | 1966 Si | 22 juin | 1966 |
-| Maroc<sup>*</sup> | 30 juillet | 1962 | 30 juillet | 1962 |
+| Maroc* | 30 juillet | 1962 | 30 juillet | 1962 |
 | Maurice | 18 mai | 1978 | 18 mai | 1978 |
 | Mauritanie | 8 mai | 1961 | 8 mai | 1961 |
-| Mexique<sup>*</sup> | 21 septembre | 1954 | 17 mars | 1958 |
+| Mexique* | 21 septembre | 1954 | 17 mars | 1958 |
 | Moldova | 12 décembre | 2001 | 12 décembre | 2001 |
 | Monaco | 22 décembre | 1989 | 22 décembre | 1989 |
 | Mongolie | 11 décembre | 1996 | 11 décembre | 1996 |
@@ -656,8 +656,9 @@ Champ d’application le 26 février 2019
 | Népal | 31 janvier | 1979 | 31 janvier | 1979 |
 | Nicaragua | 17 mars | 1982 | 17 mars | 1982 |
 | Nigéria | 15 mars | 1962 | 15 mars | 1962 |
-| Norvège<sup>*</sup> | 29 décembre | 1958 | 29 décembre | 1958 |
+| Norvège* | 29 décembre | 1958 | 29 décembre | 1958 |
 | Nouvelle-Zélande | 9 novembre | 1960 | 9 novembre | 1960 |
+| Îles Cook | 18 juillet | 2008 | 18 juillet | 2008 |
 | Oman | 30 janvier | 1974 | 30 janvier | 1974 |
 | Ouganda | 30 juin | 2009 | 30 juin | 2009 |
 | Pakistan | 21 novembre | 1958 | 21 novembre | 1958 |
@@ -666,14 +667,14 @@ Champ d’application le 26 février 2019
 | Papouasie-Nouvelle-Guinée | 6 mai | 1976 | 6 mai | 1976 |
 | Paraguay | 15 mars | 1993 | 15 mars | 1993 |
 | Pays-Bas | 31 mars | 1949 | 17 mars | 1958 |
-| [tab] Aruba <sup>c</sup> | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
+| Aruba <sup>c</sup> | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
 | Curaçao | 3 octobre | 1949 | 17 mars | 1958 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 3 octobre | 1949 | 17 mars | 1958 |
 | Sint Maarten | 3 octobre | 1949 | 17 mars | 1958 |
 | Pérou | 15 avril | 1968 | 15 avril | 1968 |
 | Philippines | 9 novembre | 1964 | 9 novembre | 1964 |
-| Pologne<sup>*</sup> | 16 mars | 1960 | 16 mars | 1960 |
-| Portugal<sup>*</sup> | 17 mars | 1976 | 17 mars | 1976 |
+| Pologne* | 16 mars | 1960 | 16 mars | 1960 |
+| Portugal* | 17 mars | 1976 | 17 mars | 1976 |
 | Qatar | 19 mai | 1977 | 19 mai | 1977 |
 | République dominicaine | 25 août | 1953 | 17 mars | 1958 |
 | République tchèque | 18 juin | 1993 | 18 juin | 1993 |
@@ -684,7 +685,7 @@ Champ d’application le 26 février 2019
 | Saint-Kitts-et-Nevis | 8 octobre | 2001 | 8 octobre | 2001 |
 | Saint-Marin | 12 mars | 2002 | 12 mars | 2002 |
 | Saint-Vincent-et-les Grenadines | 29 avril | 1981 | 29 avril | 1981 |
-| Salomon, Iles | 27 juin | 1988 | 27 juin | 1988 |
+| Salomon, Îles | 27 juin | 1988 | 27 juin | 1988 |
 | Samoa | 25 octobre | 1996 | 25 octobre | 1996 |
 | Sao Tomé-et-Principe | 9 juillet | 1990 | 9 juillet | 1990 |
 | Sénégal | 7 novembre | 1960 | 7 novembre | 1960 |
@@ -696,9 +697,9 @@ Champ d’application le 26 février 2019
 | Slovénie | 10 février | 1993 | 10 février | 1993 |
 | Somalie | 4 avril | 1978 | 4 avril | 1978 |
 | Soudan | 5 juillet | 1974 | 5 juillet | 1974 |
-| Sri Lanka<sup>*</sup> | 6 avril | 1972 | 6 avril | 1972 |
-| Suède<sup>*</sup> | 27 avril | 1959 | 27 avril | 1959 |
-| Suisse<sup>*</sup> | 20 juillet | 1955 | 17 mars | 1958 |
+| Sri Lanka* | 6 avril | 1972 | 6 avril | 1972 |
+| Suède* | 27 avril | 1959 | 27 avril | 1959 |
+| Suisse* | 20 juillet | 1955 | 17 mars | 1958 |
 | Suriname | 14 octobre | 1976 | 14 octobre | 1976 |
 | Syrie | 28 janvier | 1963 | 28 janvier | 1963 |
 | Tanzanie | 8 janvier | 1974 | 8 janvier | 1974 |
@@ -709,26 +710,23 @@ Champ d’application le 26 février 2019
 | Trinité-et-Tobago | 27 avril | 1965 | 27 avril | 1965 |
 | Tunisie | 23 mai | 1963 | 23 mai | 1963 |
 | Turkménistan | 26 août | 1993 | 26 août | 1993 |
-| Turquie<sup>*</sup> | 25 mars | 1958 | 25 mars | 1958 |
+| Turquie* | 25 mars | 1958 | 25 mars | 1958 |
 | Tuvalu | 19 mai | 2004 | 19 mai | 2004 |
 | Ukraine | 28 mars | 1994 | 28 mars | 1994 |
 | Uruguay | 10 mai | 1968 Si | 10 mai | 1968 |
 | Vanuatu | 21 octobre | 1986 | 21 octobre | 1986 |
 | Venezuela | 27 octobre | 1975 | 27 octobre | 1975 |
-| Vietnam<sup>*</sup> | 12 juin | 1984 | 12 juin | 1984 |
+| Vietnam* | 12 juin | 1984 | 12 juin | 1984 |
 | Yémen | 14 mars | 1979 | 14 mars | 1979 |
 | Zambie | 2 octobre | 2014 | 2 octobre | 2014 |
 | Zimbabwe | 16 août | 2005 | 16 août | 2005 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Du 7 juin 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 décembre 1984, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup> Du 2 février 1990 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999 |  |  |  |  |
-| <sup>c</sup> Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 7 juin 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 décembre 1984, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 2 février 1990 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999<sup>c</sup> Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |  |
 
 Réserves et déclarations
 
 **Suisse**
 
-A l’occasion du dépôt de son instrument de ratification de la convention relative à la création d’une Organisation maritime (IMCO), la Suisse fait la réserve générale, que sa collaboration à l’IMCO, notamment en ce qui concerne les relations de cette organisation avec l’Organisation des Nations Unies, ne peut dépasser le cadre que lui assigne sa position d’Etat perpétuellement neutre. C’est dans le sens de cette réserve générale qu’elle formule une réserve particulière, tant à l’égard du texte de l’art. VI, tel qu’il figure dans l’accord, actuellement à l’état de projet entre l’IMCO et l’ONU, qu’à l’égard de toute clause analogue qui pourrait remplacer ou compléter cette disposition, dans ledit accord ou dans un autre arrangement.
+À l’occasion du dépôt de son instrument de ratification de la convention relative à la création d’une Organisation maritime (IMCO), la Suisse fait la réserve générale, que sa collaboration à l’IMCO, notamment en ce qui concerne les relations de cette organisation avec l’Organisation des Nations Unies, ne peut dépasser le cadre que lui assigne sa position d’État perpétuellement neutre. C’est dans le sens de cette réserve générale qu’elle formule une réserve particulière, tant à l’égard du texte de l’art. VI, tel qu’il figure dans l’accord, actuellement à l’état de projet entre l’IMCO et l’ONU, qu’à l’égard de toute clause analogue qui pourrait remplacer ou compléter cette disposition, dans ledit accord ou dans un autre arrangement.
 
 [^1]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1982 671 670; FF 1980 II 721).
 [^2]: RO 1958 1023
@@ -759,7 +757,7 @@ A l’occasion du dépôt de son instrument de ratification de la convention rel
 [^27]: Mots introduits par le Résolution de l’Assemblé générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^28]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
 [^29]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975, en vigueur pour la Suisse depuis le 1er avr. 1978 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937).
-[^30]: Abrogé par la Résolution de l’Assemblée générale de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937). Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721) et selon le Résolution du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur paour la Suisse depuis le 10 nov. 1984, les anciens articles 32 à 42 deviennent les art. 31 à 41 et les références aux articles qui figurent dans le texte de la convention sont modifiées en conséquence (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^30]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721) et selon le Résolution du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur paour la Suisse depuis le 10 nov. 1984, les anciens articles 32 à 42 deviennent les art. 31 à 41 et les références aux articles qui figurent dans le texte de la convention sont modifiées en conséquence (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^31]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
 [^32]: Mots introduits par le Résolution de l’Assemblé générale de l’OMCI du 17 nov. 1977 approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^33]: Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980, en vigueur pour la Suisse depuis le 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
