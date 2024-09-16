@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convenzione del 6 marzo 1948 istitutiva dell'Organizzazione marittima internazionale (con All.)"
 lang: "it"
-version: "2019-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20190226/it/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20190226-it-xml-4.xml"
+version: "2024-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20240917/it/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20240917-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,9 @@ Traduzione
 
 Convenzione istitutiva<br>dell’Organizzazione marittima internazionale<sup>[^1]</sup>
 
-Conchiusa a Ginevra il 6 marzo 1948
+Conchiusa a Ginevra il 6 marzo 1948<br>Approvata dall’Assemblea federale il 6 giugno 1955[^2]<br>Entrata in vigore il 17 marzo 1958
 
-Approvata dall’Assemblea federale il 6 giugno 1955[^2]
-
-Entrata in vigore il 17 marzo 1958
-
-(Stato 26 febbraio 2019)
+(Stato 17 settembre 2024)
 
 Gli stati che partecipano alla presente convenzione decidono di istituire l’Organizzazione marittima internazionale (chiamata qui di seguito «l’Organizzazione»).
 
@@ -69,7 +65,7 @@ Gli Stati non membri delle Nazioni Unite che sono stati invitati a mandare rappr
 
 ###### Art. 7
 
-Ogni Stato che non possiede i requisiti previsti negli articoli 5 e 6 può domandare, per il tramite del Segretario generale dell’Organizzazione, di diventare membro; esso sarà accolto come membro quando avrà aderito alla Convenzione conformemente alle disposizioni all’articolo 76, purché la domanda d’ammissione sia stata accettata, mediante raccomandazione del Consiglio, dai due terzi dei membri dell’Organizzazione, esclusi i membri associati.
+Ogni Stato che non possiede i requisiti previsti negli articoli 5 e 6 può domandare, per il tramite del Segretario generale dell’Organizzazione, di diventare membro; esso sarà accolto come membro quando avrà aderito alla Convenzione conformemente alle disposizioni dell’articolo 76, purché la domanda d’ammissione sia stata accettata, mediante raccomandazione del Consiglio, dai due terzi dei membri dell’Organizzazione, esclusi i membri associati.
 
 ###### Art. 8
 
@@ -303,9 +299,7 @@ Il Comitato per la cooperazione tecnica si aduna almeno una volta all’anno. El
 
 Nonostante qualsiasi disposizione contraria alla presente Convenzione, ma con riserva delle disposizioni dell’articolo 42, il Comitato per la cooperazione tecnica, quando esercita le funzioni assegnategli da o in virtù di una convenzione internazionale o di qualsiasi altro strumento, si conforma alle pertinenti disposizioni della convenzione o di questo strumento, in particolare per le norme procedurali.
 
-# Parte XI[^34]
-
-# Comitato per la semplificazione delle formalità
+# Parte XI[^34]: Comitato per la semplificazione delle formalità
 
 ###### Art. 47
 
@@ -517,22 +511,22 @@ Allegato II
 
 Fin tanto che non avranno aderito alla Convenzione generale sui privilegi e le immunità delle istituzioni specializzate, per quanto concerne l’Organizzazione, i membri applicheranno all’Organizzazione o rispetto a questa le disposizioni concernenti la capacità giuridica, i privilegi e le immunità, seguenti.
 
-## Capo I
+Capo I
 
 L’Organizzazione gode, sul territorio di ciascun membro, della capacità giuridica necessaria al raggiungimento dei suoi scopi e all’esercizio delle sue funzioni.
 
-## Capo II
+Capo II
 
 - a. L’Organizzazione gode, sul territorio di ciascun membro, dei privilegi e delle immunità necessari al raggiungimento dei suoi scopi e all’esercizio delle sue funzioni.
 - b. I rappresentanti dei membri, compresi i supplenti, i consiglieri, i funzionari e gl’impiegati dell’Organizzazione fruiscono parimente dei privilegi e delle immunità necessari al libero esercizio delle funzioni che assumono nell’Organizzazione.
 
-## Capo III
+Capo III
 
 Nell’applicare le disposizioni dei Capi primo e secondo del presente Allegato, i membri si uniformeranno, per quanto sia possibile, alle clausole normali della Convenzione generale su i privilegi e le immunità delle istituzioni specializzate.
 
-Campo d’applicazione il 26 febbraio 2019
+Campo d’applicazione il 17 settembre 2024
 
-| Stati partecipanti | Ratifica Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 24 maggio | 1993 | 24 maggio | 1993 |
 | Algeria | 31 ottobre | 1963 | 31 ottobre | 1963 |
@@ -554,6 +548,7 @@ Campo d’applicazione il 26 febbraio 2019
 | Belarus | 29 novembre | 2016 | 29 novembre | 2016 |
 | Bolivia | 6 luglio | 1987 | 6 luglio | 1987 |
 | Bosnia e Erzegovina | 16 luglio | 1993 | 16 luglio | 1993 |
+| Botswana | 22 ottobre | 2021 | 22 ottobre | 2021 |
 | Brasile | 4 marzo | 1963 | 4 marzo | 1963 |
 | Brunei | 31 dicembre | 1984 | 31 dicembre | 1984 |
 | Bulgaria | 5 aprile | 1960 | 5 aprile | 1960 |
@@ -571,7 +566,6 @@ Campo d’applicazione il 26 febbraio 2019
 | Comore | 3 agosto | 2001 | 3 agosto | 2001 |
 | Congo (Brazzaville) | 5 settembre | 1975 | 5 settembre | 1975 |
 | Congo (Kinshasa) | 16 agosto | 1973 | 16 agosto | 1973 |
-| Cook, Isole | 18 luglio | 2008 | 18 luglio | 2008 |
 | Corea (Nord) | 16 aprile | 1986 | 16 aprile | 1986 |
 | Corea (Sud) | 10 aprile | 1962 | 10 aprile | 1962 |
 | Costa Rica | 4 marzo | 1981 | 4 marzo | 1981 |
@@ -623,6 +617,7 @@ Campo d’applicazione il 26 febbraio 2019
 | Kazakstan | 11 marzo | 1994 | 11 marzo | 1994 |
 | Kenya | 22 agosto | 1973 | 22 agosto | 1973 |
 | Kiribati | 28 ottobre | 2003 | 28 ottobre | 2003 |
+| Kirghizistan | 27 febbraio | 2024 | 27 febbraio | 2024 |
 | Kuwait | 5 luglio | 1960 | 5 luglio | 1960 |
 | Lettonia | 1° marzo | 1993 | 1° marzo | 1993 |
 | Libano | 3 maggio | 1966 | 3 maggio | 1966 |
@@ -630,7 +625,7 @@ Campo d’applicazione il 26 febbraio 2019
 | Libia | 16 febbraio | 1970 | 16 febbraio | 1970 |
 | Lituania | 7 dicembre | 1995 | 7 dicembre | 1995 |
 | Lussemburgo | 14 febbraio | 1991 | 14 febbraio | 1991 |
-| Macedonia del nord | 13 ottobre | 1993 | 13 ottobre | 1993 |
+| Macedonia del Nord | 13 ottobre | 1993 | 13 ottobre | 1993 |
 | Madagascar | 8 marzo | 1961 | 8 marzo | 1961 |
 | Malawi | 19 gennaio | 1989 | 19 gennaio | 1989 |
 | Malaysia<sup>*</sup> | 17 giugno | 1971 | 17 giugno | 1971 |
@@ -653,11 +648,12 @@ Campo d’applicazione il 26 febbraio 2019
 | Nigeria | 15 marzo | 1962 | 15 marzo | 1962 |
 | Norvegia<sup>*</sup> | 29 dicembre | 1958 | 29 dicembre | 1958 |
 | Nuova Zelanda | 9 novembre | 1960 | 9 novembre | 1960 |
+| Cook, Isole | 18 luglio | 2008 | 18 luglio | 2008 |
 | Oman | 30 gennaio | 1974 | 30 gennaio | 1974 |
 | Paesi Bassi | 31 marzo | 1949 | 17 marzo | 1958 |
 | Aruba <sup>c</sup> | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | Curaçao | 3 ottobre | 1949 | 17 marzo | 1958 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 3 ottobre | 1949 | 17 marzo | 1958 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 3 ottobre | 1949 | 17 marzo | 1958 |
 | Sint Maarten | 3 ottobre | 1949 | 17 marzo | 1958 |
 | Pakistan | 21 novembre | 1958 | 21 novembre | 1958 |
 | Palau | 8 settembre | 2011 | 8 settembre | 2011 |
@@ -715,10 +711,7 @@ Campo d’applicazione il 26 febbraio 2019
 | Yemen | 14 marzo | 1979 | 14 marzo | 1979 |
 | Zambia | 2 ottobre | 2014 | 2 ottobre | 2014 |
 | Zimbabwe | 16 agosto | 2005 | 16 agosto | 2005 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Dal 7 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 dic. 1984, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup> Dal 2 feb. 1990 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 apr. 1987, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>c</sup> Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 7 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 dic. 1984, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Dal 2 feb. 1990 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 apr. 1987, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -760,9 +753,9 @@ In occasione del deposito del proprio istrumento di ratificazione per la convenz
 [^32]: Introdotto dalla ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag.1982 (RU 1982 671 670; FF 1980 II 681).
 [^33]: Introdotta dalla ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
 [^34]: Introdotta dagli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^35]: Le originari parti XI a XX diventano parti XII a XXI, rispettivamente gli art. 47 a 77 diventano art. 52 a 82, le riferenze a tali parti ed articoli che figurano nel testo della conv., sono stati adattati in conseguenza (RU 2025 438).Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681), le originari parti VIII a XVII diventano parti XI a XX, rispettiva-mente gli art. 33 a 63 diventano art. 43 a 73, le riferenze a tali parti ed art. che fi-gurano nel testo della Conv., sono stati adattati in conseguenza.
-[^36]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^37]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^35]: Le originari parti XI a XX diventano parti XII a XXI, rispettivamente gli art. 47 a 77 diventano art. 52 a 82, le riferenze a tali parti ed articoli che figurano nel testo della conv., sono stati adattati in conseguenza (RU 2025 438).Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268; 1982 670; FF 1980 II 681), le originari parti VIII a XVII diventano parti XI a XX, rispettiva-mente gli art. 33 a 63 diventano art. 43 a 73, le riferenze a tali parti ed art. che fi-gurano nel testo della Conv., sono stati adattati in conseguenza.
+[^36]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671, 670; FF 1980 II 681).
+[^37]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671, 670; FF 1980 II 681).
 [^38]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^39]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^40]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
