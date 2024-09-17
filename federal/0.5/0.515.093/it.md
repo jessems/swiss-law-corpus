@@ -4,28 +4,22 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convenzione del 30 maggio 2008 sulle munizioni a grappolo"
 lang: "it"
-version: "2021-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20210225/it/xml/fedlex-data-admin-ch-eli-cc-2012-617-20210225-it-xml-2.xml"
+version: "2024-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20240918/it/xml/fedlex-data-admin-ch-eli-cc-2012-617-20240918-it-xml-5.xml"
 format: "akn"
 ---
 
 0.515.093
 
-RU **2012** 5385; FF **2011**5323
+<sup></sup>RU **2012** 5385; FF **2011**5323
 
 Traduzione
 
 Convenzione <br>sulle munizioni a grappolo
 
-Conclusa a Dublino il 30 maggio 2008
+Conclusa a Dublino il 30 maggio 2008<br>Approvata dall’Assemblea federale il 16 marzo 2012[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012<br>Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-Approvata dall’Assemblea federale il 16 marzo 2012[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012
-
-Entrata in vigore per la Svizzera il 1° gennaio 2013
-
-(Stato 25 febbraio 2021)
+(Stato 18 settembre 2024)
 
 Gli Stati Parte della presente Convenzione,
 
@@ -162,7 +156,7 @@ Nell’adempimento degli obblighi di cui al paragrafo 1 del presente articolo, c
 - (d) rimuovere e distruggere tutti i residuati di munizioni a grappolo che si trovano in aree poste sotto la sua giurisdizione o il suo controllo; e
 - (e) condurre un’azione di educazione alla riduzione dei rischi per sensibilizzare i civili che vivono all’interno o nei dintorni delle aree contaminate dalle munizioni a grappolo ai pericoli rappresentati da detti residuati.
 
-<sup>3.</sup> Nell’ambito dell’esercizio delle attività di cui al paragrafo 2 del presente articolo, ciascuno Stato Parte tiene conto delle norme internazionali, segnatamente delle Norme internazionali delle azioni di lotta contro le mine (IMAS, *Inte**r**national Mine Action Standards*).
+<sup>3.</sup> Nell’ambito dell’esercizio delle attività di cui al paragrafo 2 del presente articolo, ciascuno Stato Parte tiene conto delle norme internazionali, segnatamente delle Norme internazionali delle azioni di lotta contro le mine (IMAS, *International Mine Action Standards*).
 
 <sup>4.</sup> Il presente paragrafo si applica nei casi in cui le munizioni a grappolo siano state utilizzate o abbandonate da uno Stato Parte prima dell’entrata in vigore della presente Convenzione per detto Stato Parte e siano diventate residuati di munizioni a grappolo in aree poste sotto la giurisdizione o il controllo di un altro Stato Parte al momento dell’entrata in vigore della presente Convenzione per quest’ultimo.
 
@@ -402,9 +396,9 @@ I testi della presente Convenzione redatti nelle lingue inglese, araba, cinese, 
 
 (Seguono le firme)
 
-Campo d’applicazione il 25 febbraio 2021
+Campo d’applicazione il 18 settembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 8 settembre | 2011 | 1° marzo | 2012 |
 | Albania | 16 giugno | 2009 | 1° agosto | 2010 |
@@ -461,7 +455,6 @@ Campo d’applicazione il 25 febbraio 2021
 | Lesotho | 28 maggio | 2010 | 1° novembre | 2010 |
 | Libano | 5 novembre | 2010 | 1° giugno | 2011 |
 | Liechtenstein | 4 marzo | 2013 | 1° settembre | 2013 |
-| Lituania* | 24 marzo | 2011 | 1° settembre | 2011 |
 | Lussemburgo | 10 luglio | 2009 | 1° agosto | 2010 |
 | Macedonia del Nord | 8 ottobre | 2009 | 1° agosto | 2010 |
 | Madagascar | 20 maggio | 2017 | 1° novembre | 2017 |
@@ -480,13 +473,15 @@ Campo d’applicazione il 25 febbraio 2021
 | Nauru | 4 febbraio | 2013 | 1° agosto | 2013 |
 | Nicaragua | 2 novembre | 2009 | 1° agosto | 2010 |
 | Niger | 2 giugno | 2009 | 1° agosto | 2010 |
+| Nigeria | 28 febbraio | 2023 | 1° agosto | 2023 |
+| Niue | 6 agosto | 2020 A | 1° febbraio | 2021 |
 | Norvegia* | 3 dicembre | 2008 | 1° agosto | 2010 |
 | Nuova Zelanda <sup>b</sup> | 22 dicembre | 2009 | 1° agosto | 2010 |
-| Niue | 6 agosto | 2020 A | 1° febbraio | 2021 |
 | Paesi Bassi | 23 febbraio | 2011 | 1° agosto | 2011 |
+| Curaçao | 20 settembre | 2022 | 20 settembre | 2022 |
 | Palau | 19 aprile | 2016 | 1° ottobre | 2016 |
 | Palestina | 2 gennaio | 2015 A | 1° luglio | 2015 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 23 febbraio | 2011 | 1° agosto | 2011 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 23 febbraio | 2011 | 1° agosto | 2011 |
 | Panama | 29 novembre | 2010 | 1° maggio | 2011 |
 | Paraguay | 12 marzo | 2015 | 1° settembre | 2015 |
 | Perù | 26 settembre | 2012 | 1° marzo | 2013 |
@@ -510,6 +505,7 @@ Campo d’applicazione il 25 febbraio 2021
 | Spagna | 17 giugno | 2009 | 1° agosto | 2010 |
 | Sri Lanka | 1° marzo | 2018 A | 1° settembre | 2018 |
 | Sudafrica | 28 maggio | 2015 | 1° novembre | 2015 |
+| Sudan del Sud | 3 agosto | 2023 A | 1° febbraio | 2024 |
 | Svezia | 23 aprile | 2012 | 1° ottobre | 2012 |
 | Svizzera* | 17 luglio | 2012 | 1° gennaio | 2013 |
 | Togo | 22 giugno | 2012 | 1° dicembre | 2012 |
@@ -518,7 +514,7 @@ Campo d’applicazione il 25 febbraio 2021
 | Ungheria | 3 luglio | 2012 | 1° gennaio | 2013 |
 | Uruguay | 24 settembre | 2009 | 1° agosto | 2010 |
 | Zambia | 12 agosto | 2009 | 1° agosto | 2010 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate RU, eccetto quelle della Svizzera.<br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer<sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate RU, eccetto quelle della Svizzera.<br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer<sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 Dichiarazione
 
