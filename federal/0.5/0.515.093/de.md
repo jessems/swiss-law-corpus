@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Übereinkommen vom 30. Mai 2008 über Streumunition"
 lang: "de"
-version: "2021-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20210225/de/xml/fedlex-data-admin-ch-eli-cc-2012-617-20210225-de-xml-2.xml"
+version: "2024-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20240918/de/xml/fedlex-data-admin-ch-eli-cc-2012-617-20240918-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ AS **2012** 5385; BBl **2011** 5905
 
 Übereinkommen<br>über Streumunition
 
-Abgeschlossen in Dublin am 30. Mai 2008
+Abgeschlossen in Dublin am 30. Mai 2008<br>Von der Bundesversammlung genehmigt am 16. März 2012[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 17. Juli 2012<br>Für die Schweiz in Kraft getreten am 1. Januar 2013
 
-Von der Bundesversammlung genehmigt am 16. März 2012[^1]
-
-Schweizerische Ratifikationsurkunde hinterlegt am 17. Juli 2012
-
-Für die Schweiz in Kraft getreten am 1. Januar 2013
-
-(Stand am 25. Februar 2021)
+(Stand am 18. September 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -47,7 +41,7 @@ Die Vertragsstaaten dieses Übereinkommens,
 
 *eingedenk* des Übereinkommens über die Rechte von Menschen mit Behinderungen, das unter anderem vorschreibt, dass die Vertragsstaaten jenes Übereinkommens sich dazu verpflichten, die volle Verwirklichung aller Menschenrechte und Grundfreiheiten für alle Menschen mit Behinderungen ohne jede Diskriminierung aufgrund von Behinderung zu gewährleisten und zu fördern;
 
-*im Bewusstsein*der Notwendigkeit einer angemessenen Koordinierung der Anstrengungen, die in verschiedenen Gremien unternommen werden, um auf die Rechte und Bedürfnisse der Opfer verschiedener Arten von Waffen einzugehen, und *entschlo**s**sen*, Diskriminierung unter den Opfern verschiedener Arten von Waffen zu vermeiden;
+*im Bewusstsein*der Notwendigkeit einer angemessenen Koordinierung der Anstrengungen, die in verschiedenen Gremien unternommen werden, um auf die Rechte und Bedürfnisse der Opfer verschiedener Arten von Waffen einzugehen, und *entschlos**sen*, Diskriminierung unter den Opfern verschiedener Arten von Waffen zu vermeiden;
 
 in *Bekräftigung*dessen, dass in Fällen, die von diesem Übereinkommen oder anderen internationalen Übereinkünften nicht erfasst sind, Zivilpersonen und Kombattanten unter dem Schutz und der Herrschaft der Grundsätze des Völkerrechts verbleiben, wie sie sich aus feststehenden Gebräuchen, aus den Grundsätzen der Menschlichkeit und aus den Forderungen des öffentlichen Gewissens ergeben;
 
@@ -61,7 +55,7 @@ in *Bekräftigung*dessen, dass in Fällen, die von diesem Übereinkommen oder an
 
 *erfreut* ausserdem über die Schritte, die in den letzten Jahren auf nationaler, regionaler und weltweiter Ebene mit dem Ziel des Verbots, der Beschränkung oder der Aussetzung des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von Streumunition unternommen worden sind;
 
-unter*Betonung*der Rolle des öffentlichen Gewissens bei der Förderung der Grundsätze der Menschlichkeit, erkennbar am weltweiten Ruf nach einem Ende des Leidens von Zivilpersonen, das durch Streumunition verursacht wird, und in *Ane**r**kennung* der diesbezüglichen Anstrengungen der Vereinten Nationen, des Internationalen Komitees vom Roten Kreuz, der Cluster Munition Coalition und zahlreicher anderer nichtstaatlicher Organisationen weltweit;
+unter*Betonung*der Rolle des öffentlichen Gewissens bei der Förderung der Grundsätze der Menschlichkeit, erkennbar am weltweiten Ruf nach einem Ende des Leidens von Zivilpersonen, das durch Streumunition verursacht wird, und in *Aner**kennung* der diesbezüglichen Anstrengungen der Vereinten Nationen, des Internationalen Komitees vom Roten Kreuz, der Cluster Munition Coalition und zahlreicher anderer nichtstaatlicher Organisationen weltweit;
 
 *in Bekräftigung* der Erklärung der Konferenz von Oslo über Streumunition, mit der Staaten unter anderem die durch den Einsatz von Streumunition verursachten schwerwiegenden Folgen anerkannten und sich dazu verpflichteten, bis 2008 eine rechtsverbindliche Übereinkunft zu schliessen, die den Einsatz, die Herstellung, die Weitergabe und die Lagerung von Streumunition, welche Zivilpersonen unannehmbaren Schaden zufügt, verbietet und einen Rahmen für Zusammenarbeit und Hilfe schafft, der eine ausreichende Fürsorge und Rehabilitation für die Opfer, die Räumung kontaminierter Gebiete, Aufklärung zur Gefahrenminderung und die Vernichtung von Beständen sicherstellt;
 
@@ -401,9 +395,9 @@ Der arabische, der chinesische, der englische, der französische, der russische 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 25. Februar 2021
+Geltungsbereich am 18. September 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 8. September | 2011 | 1. März | 2012 |
 | Albanien | 16. Juni | 2009 | 1. August | 2010 |
@@ -457,7 +451,6 @@ Geltungsbereich am 25. Februar 2021
 | Lesotho | 28. Mai | 2010 | 1. November | 2010 |
 | Libanon | 5. November | 2010 | 1. Juni | 2011 |
 | Liechtenstein | 4. März | 2013 | 1. September | 2013 |
-| Litauen* | 24. März | 2011 | 1. September | 2011 |
 | Luxemburg | 10. Juli | 2009 | 1. August | 2010 |
 | Madagaskar | 20. Mai | 2017 | 1. November | 2017 |
 | Malawi | 7. Oktober | 2009 | 1. August | 2010 |
@@ -474,11 +467,13 @@ Geltungsbereich am 25. Februar 2021
 | Namibia | 31. August | 2018 | 1. Februar | 2019 |
 | Nauru | 4. Februar | 2013 | 1. August | 2013 |
 | Neuseeland <sup>b</sup> | 22. Dezember | 2009 | 1. August | 2010 |
-| Niue | 6. August | 2020 B | 1. Februar | 2021 |
 | Nicaragua | 2. November | 2009 | 1. August | 2010 |
 | Niederlande | 23. Februar | 2011 | 1. August | 2011 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 23. Februar | 2011 | 1. August | 2011 |
+| Curaçao | 20. September | 2022 | 20. September | 2022 |
+| Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 23. Februar | 2011 | 1. August | 2011 |
 | Niger | 2. Juni | 2009 | 1. August | 2010 |
+| Nigeria | 28. Februar | 2023 | 1. August | 2023 |
+| Niue | 6. August | 2020 B | 1. Februar | 2021 |
 | Nordmazedonien | 8. Oktober | 2009 | 1. August | 2010 |
 | Norwegen* | 3. Dezember | 2008 | 1. August | 2010 |
 | Österreich | 2. April | 2009 | 1. August | 2010 |
@@ -508,6 +503,7 @@ Geltungsbereich am 25. Februar 2021
 | St. Lucia | 15. September | 2020 B | 1. März | 2021 |
 | St. Vincent und die Grenadinen | 29. Oktober | 2010 | 1. Mai | 2011 |
 | Südafrika | 28. Mai | 2015 | 1. November | 2015 |
+| Südsudan | 3. August | 2023 B | 1. Februar | 2024 |
 | Togo | 22. Juni | 2012 | 1. Dezember | 2012 |
 | Trinidad und Tobago | 21. September | 2011 B | 1. März | 2012 |
 | Tschad | 26. März | 2013 | 1. September | 2013 |
@@ -517,7 +513,7 @@ Geltungsbereich am 25. Februar 2021
 | Uruguay | 24. September | 2009 | 1. August | 2010 |
 | Vereinigtes Königreich | 4. Mai | 2010 | 1. November | 2010 |
 | Insel Man | 21. Februar | 2014 | 21. Februar | 2014 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 Erklärung
 

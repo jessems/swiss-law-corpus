@@ -4,28 +4,22 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convention du 30 mai 2008 sur les armes à sous-munitions"
 lang: "fr"
-version: "2021-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20210225/fr/xml/fedlex-data-admin-ch-eli-cc-2012-617-20210225-fr-xml-2.xml"
+version: "2024-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20240918/fr/xml/fedlex-data-admin-ch-eli-cc-2012-617-20240918-fr-xml-5.xml"
 format: "akn"
 ---
 
 0.515.093
 
-RO **2012** 5385; FF **2011** 5495
+<sup></sup>RO **2012** 5385; FF **2011** 5495
 
 Texte original
 
 Convention<br>sur les armes à sous-munitions
 
-Conclue à Dublin le 30 mai 2008
+Conclue à Dublin le 30 mai 2008<br>Approuvée par l’Assemblée fédérale le 16 mars 2012[^1]<br>Instrument de ratification déposé par la Suisse le 17 juillet 2012<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2013
 
-Approuvée par l’Assemblée fédérale le 16 mars 2012[^1]
-
-Instrument de ratification déposé par la Suisse le 17 juillet 2012
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2013
-
-(Etat le 25 février 2021)
+(État le 18 septembre 2024)
 
 Les États parties à la présente Convention,
 
@@ -162,7 +156,7 @@ En remplissant les obligations énoncées au par. 1 du présent article, chaque 
 - (d) enlever et détruire tous les restes d’armes à sous-munitions se trouvant dans les zones sous sa juridiction ou son contrôle, et
 - (e) dispenser une éducation à la réduction des risques pour sensibiliser les civils vivant à l’intérieur ou autour des zones contaminées par les armes à sous-munitions aux dangers que représentent ces restes.
 
-<sup>3.</sup> Dans l’exercice des activités mentionnées dans le par. 2 du présent article, chaque État partie tiendra compte des normes internationales, notamment des Normes internationales de la lutte antimines (IMAS, *International Mine Action Sta**n**dards*).
+<sup>3.</sup> Dans l’exercice des activités mentionnées dans le par. 2 du présent article, chaque État partie tiendra compte des normes internationales, notamment des Normes internationales de la lutte antimines (IMAS, *International Mine Action Standards*).
 
 <sup>4.</sup> Le présent paragraphe s’applique dans les cas où les armes à sous-munitions ont été utilisées ou abandonnées par un État partie avant l’entrée en vigueur de la présente Convention pour cet État partie et sont devenues des restes d’armes à sous-munitions dans des zones situées sous la juridiction ou le contrôle d’un autre État partie au moment de l’entrée en vigueur de la présente Convention pour ce dernier.
 
@@ -402,9 +396,9 @@ Les textes de la présente Convention rédigés en anglais, arabe, chinois, espa
 
 (Suivent les signatures)
 
-Champ d’application le 25 février 2021
+Champ d’application le 18 septembre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 8 septembre | 2011 | 1<sup>er</sup> mars | 2012 |
 | Afrique du Sud | 28 mai | 2015 | 1<sup>er</sup> novembre | 2015 |
@@ -460,7 +454,6 @@ Champ d’application le 25 février 2021
 | Lesotho | 28 mai | 2010 | 1<sup>er</sup> novembre | 2010 |
 | Liban | 5 novembre | 2010 | 1<sup>er</sup> juin | 2011 |
 | Liechtenstein | 4 mars | 2013 | 1<sup>er</sup> septembre | 2013 |
-| Lituanie* | 24 mars | 2011 | 1<sup>er</sup> septembre | 2011 |
 | Luxembourg | 10 juillet | 2009 | 1<sup>er</sup> août | 2010 |
 | Macédoine du Nord | 8 octobre | 2009 | 1<sup>er</sup> août | 2010 |
 | Madagascar | 20 mai | 2017 | 1<sup>er</sup> novembre | 2017 |
@@ -479,15 +472,17 @@ Champ d’application le 25 février 2021
 | Nauru | 4 février | 2013 | 1<sup>er</sup> août | 2013 |
 | Nicaragua | 2 novembre | 2009 | 1<sup>er</sup> août | 2010 |
 | Niger | 2 juin | 2009 | 1<sup>er</sup> août | 2010 |
+| Nigéria | 28 février | 2023 | 1<sup>er</sup>août | 2023 |
+| Nioué | 6 août | 2020 A | 1<sup>er</sup> février | 2021 |
 | Norvège* | 3 décembre | 2008 | 1<sup>er</sup> août | 2010 |
 | Nouvelle-Zélande <sup>b</sup> | 22 décembre | 2009 | 1<sup>er</sup> août | 2010 |
-| Nioué | 6 août | 2020 A | 1<sup>er</sup> février | 2021 |
 | Palaos | 19 avril | 2016 | 1<sup>er</sup> octobre | 2016 |
 | Palestine | 2 janvier | 2015 A | 1<sup>er</sup> juillet | 2015 |
 | Panama | 29 novembre | 2010 | 1<sup>er</sup> mai | 2011 |
 | Paraguay | 12 mars | 2015 | 1<sup>er</sup> septembre | 2015 |
 | Pays-Bas | 23 février | 2011 | 1<sup>er</sup> août | 2011 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 23 février | 2011 | 1<sup>er</sup> août | 2011 |
+| Curaçao | 20 septembre | 2022 | 20 septembre | 2022 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 23 février | 2011 | 1<sup>er</sup> août | 2011 |
 | Pérou | 26 septembre | 2012 | 1<sup>er</sup> mars | 2013 |
 | Philippines | 3 janvier | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Portugal | 9 mars | 2011 | 1<sup>er</sup> septembre | 2011 |
@@ -508,6 +503,7 @@ Champ d’application le 25 février 2021
 | Slovaquie | 24 juillet | 2015 A | 1<sup>er</sup> janvier | 2016 |
 | Slovénie | 19 août | 2009 | 1<sup>er</sup> août | 2010 |
 | Somalie | 30 septembre | 2015 | 1<sup>er</sup> mars | 2016 |
+| Soudan du Sud | 3 août | 2023 A | 1<sup>er</sup> février | 2024 |
 | Sri Lanka | 1<sup>er</sup> mars | 2018 A | 1<sup>er</sup> septembre | 2018 |
 | Suisse* | 17 juillet | 2012 | 1<sup>er</sup> janvier | 2013 |
 | Suède | 23 avril | 2012 | 1<sup>er</sup> octobre | 2012 |
@@ -518,7 +514,7 @@ Champ d’application le 25 février 2021
 | Tunisie | 28 septembre | 2010 | 1<sup>er</sup> mars | 2011 |
 | Uruguay | 24 septembre | 2009 | 1<sup>er</sup> août | 2010 |
 | Zambie | 12 août | 2009 | 1<sup>er</sup> août | 2010 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé.<sup>b</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé.<sup>b</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 Déclaration
 
