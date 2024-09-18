@@ -4,8 +4,8 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Vertrag vom 27. Januar 1967 über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper"
 lang: "de"
-version: "2020-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20200716/de/xml/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20200716-de-xml-5.xml"
+version: "2024-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20240919/de/xml/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20240919-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag <br>über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei 
 
 Abgeschlossen in Washington, Moskau und London am 27. Januar 1967 <br>Unterzeichnet von der Schweiz am 27. Januar 1967 <br>Von der Bundesversammlung genehmigt am 2. Oktober 1969[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969 <br>In Kraft getreten für die Schweiz am 18. Dezember 1969
 
-(Stand am 16. Juli 2020)
+(Stand am 19. September 2024)
 
 Die Vertragsstaaten,
 
@@ -143,12 +143,13 @@ Geschehen zu London, Moskau und Washington am 27. Januar 1967 in drei Urschrifte
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. Juli 2020
+Geltungsbereich am 19. September 2024
 
-| Vertragsstaaten | Ratifikation<sup>[^3]</sup> Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <sup>a</sup> Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 17. März | 1988 | 17. März | 1988 |
 | Ägypten | 10. Oktober | 1967 | 10. Oktober | 1967 |
+| Algerien | 27. Januar | 1992 B | 27. Januar | 1992 |
 | Antigua und Barbuda | 26. Dezember | 1988 N | 1. November | 1981 |
 | Äquatorialguinea | 16. Januar | 1989 B | 16. Januar | 1989 |
 | Argentinien | 26. März | 1969 | 26. März | 1969 |
@@ -162,6 +163,7 @@ Geltungsbereich am 16. Juli 2020
 | Belarus | 31. Oktober | 1967 | 31. Oktober | 1967 |
 | Belgien | 30. März | 1973 | 30. März | 1973 |
 | Benin | 19. Juni | 1986 B | 19. Juni | 1986 |
+| Bosnien und Herzegowina | 29. September | 2020 B | 29. September | 2020 |
 | Brasilien* | 5. März | 1969 | 5. März | 1969 |
 | Bulgarien | 28. März | 1967 | 10. Oktober | 1967 |
 | Burkina Faso | 18. Juni | 1968 | 18. Juni | 1968 |
@@ -183,8 +185,9 @@ Geltungsbereich am 16. Juli 2020
 | Frankreich | 5. August | 1970 | 5. August | 1970 |
 | Gambia | 2. Juni | 1968 | 2. Juni | 1968 |
 | Griechenland | 19. Januar | 1971 | 19. Januar | 1971 |
+| Guinea-Bissau | 20. August | 1976 B | 20. August | 1976 |
 | Indien | 18. Januar | 1982 | 18. Januar | 1982 |
-| Indonesien | 27. Juni | 1999 | 27. Juni | 1999 |
+| Indonesien | 25. Juni | 2002 | 25. Juni | 2002 |
 | Irak | 4. Dezember | 1968 | 4. Dezember | 1968 |
 | Iran | 22. April | 1968 | 21. Dezember | 1970 |
 | Irland | 17. Juli | 1968 | 17. Juli | 1968 |
@@ -198,9 +201,12 @@ Geltungsbereich am 16. Juli 2020
 | Kasachstan | 11. Juli | 1998 B | 11. Juli | 1998 |
 | Katar | 13. März | 2012 B | 13. März | 2012 |
 | Kenia | 19. Januar | 1984 B | 19. Januar | 1984 |
+| Kolumbien* | 21. März | 2024 | 21. März | 2024 |
 | Korea (Nord-) | 5. März | 2009 B | 5. März | 2009 |
 | Korea (Süd-) | 13. Oktober | 1967 | 13. Oktober | 1967 |
 | Kuwait | 7. Juni | 1972 B | 7. Juni | 1972 |
+| Kroatien | 10. März | 2023 B | 10. März | 2023 |
+| Kuba* | 3. Juni | 1977 | 3. Juni | 1977 |
 | Laos | 27. November | 1972 | 27. November | 1972 |
 | Libanon | 31. März | 1969 | 31. März | 1969 |
 | Libyen | 3. Juli | 1968 B | 3. Juli | 1968 |
@@ -225,8 +231,10 @@ Geltungsbereich am 16. Juli 2020
 | Niger | 17. April | 1967 | 10. Oktober | 1967 |
 | Nigeria | 14. November | 1967 B | 14. November | 1967 |
 | Norwegen | 1. Juli | 1969 | 1. Juli | 1969 |
+| Oman | 4. Februar | 2022 B | 4. Februar | 2022 |
 | Österreich | 26. Februar | 1968 | 26. Februar | 1968 |
 | Pakistan | 8. April | 1968 | 8. April | 1968 |
+| Panama | 9. August | 2023 | 9. August | 2023 |
 | Papua-Neuguinea | 27. Oktober | 1980 N | 16. September | 1975 |
 | Paraguay | 22. Dezember | 2016 B | 22. Dezember | 2016 |
 | Peru | 28. Februar | 1979 | 28. Februar | 1979 |
@@ -267,10 +275,10 @@ Geltungsbereich am 16. Juli 2020
 | Gebiete unter territorialer <br> Souveränität des Vereinigten <br> Königreichs | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Vietnam | 20. Juni | 1980 B | 20. Juni | 1980 |
 | Zypern | 5. Juli | 1972 | 5. Juli | 1972 |
-| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Vom 10. Okt. 1967 bis zum 30. Juni 1997 war der Vertrag auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.<br>Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist der Vertrag seit dem <br>1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>b</sup> Auf Grund einer Erklärung der Volksrepublik China vom 9. Dez. 1999 ist der Vertrag seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf den Internetseiten der Depositarregierungen, der Vereinigten Staaten von Amerika (www.state.gov/outer-space-treaty) und des Vereinigten Königreichs von Grossbritannien und Nordirland (www.gov.uk/government/publications/treaty-on-principles-governing-the-activities-of-states-in-the-exploration-and-use-of-outer-space-including-the-moon-and-other-celestial-bodies-lond) eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder mehreren dieser Regierungen, hinterlegt. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene Hinterlegung. |  |  |  |  |
+| <sup>b</sup> Vom 10. Okt. 1967 bis zum 30. Juni 1997 war der Vertrag auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.<br>Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist der Vertrag seit dem <br>1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| <sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 9. Dez. 1999 ist der Vertrag seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
 
 [^1]: AS 1970 85
 [^2]: SR 0.120
-[^3]: Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder mehreren dieser Regierungen, hinterlegt. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene Hinterlegung.
