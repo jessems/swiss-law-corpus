@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/245763/de"
+version: "2024-09-23"
+source: "https://www.lexfind.ch/tolv/252405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 901
 
 Gesundheitsgesetz (GesG)
-Vom 21. Februar 2008 (Stand 1. Juli 2024)
+Vom 21. Februar 2008 (Stand 23. September 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1, § 110 und § 111 der Kantonsverfassung vom 17. Mai
 19841),
@@ -600,19 +600,66 @@ gesamtschweizerisch anerkannten Berufsabschluss verfügen. *
 
 GS 36.0808
 
-13
-
 901
+
+13
 
 Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen
 für die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
 2
 
+3.7 Zulassung von Leistungserbringern zur Tätigkeit zulasten der
+obligatorischen Krankenpflegeversicherung *
+§ 35a * Zulassung
+1
+Wer als Leistungserbringer im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung tätig sein will, bedarf einer Zulassung der
+Direktion und untersteht deren Aufsicht.
+2
+Die Voraussetzungen für die Erteilung der Zulassung richten sich nach dem
+Bundesrecht.
+3
+Die Zulassung kann mit Einschränkungen fachlicher, zeitlicher und räumlicher
+Art oder mit Auflagen oder Bedingungen verbunden werden, soweit dies für die
+Sicherung einer qualitativ hochstehenden, wirtschaftlichen und zweckmässigen
+Leistungserbringung erforderlich ist.
+4
+Ungenutzte Zulassungen verfallen nach 12 Monaten. Die Direktion entscheidet in begründeten Einzelfällen über Ausnahmen.
+5
+Der Regierungsrat regelt die Einzelheiten des Zulassungsverfahrens sowie
+die Meldepflichten der Inhaberinnen und Inhaber einer Zulassung. Er kann besondere Bestimmungen für Praxisübernahmen erlassen.
+§ 35b *
+
+Beschränkung der Anzahl Ärztinnen und Ärzte, die im ambulanten Bereich Leistungen erbringen
+1
+Der Regierungsrat legt in einem oder mehreren medizinischen Fachgebieten
+oder in bestimmten Regionen Höchstzahlen für Ärztinnen und Ärzte fest, die im
+ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung
+Leistungen erbringen. Dabei strebt er eine bedarfsgerechte und wirtschaftliche
+Versorgung der Bevölkerung an und beachtet die Vorgaben des Bundesrechts.
+2
+Er kann die Möglichkeit vorsehen, dass die Direktion in Einzelfällen aufgrund
+der Versorgungssituation in einem Fachgebiet oder einer Region von den
+Höchstzahlen abweichen kann.
+3
+Er kann einen sofortigen Zulassungsstopp in einem bestimmten Fachgebiet
+anordnen, sofern die Voraussetzungen gemäss Art. 55a Abs. 6 KVG7) erfüllt
+sind.
+
+7) SR 832.10
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+14
+
+901
+
 § 35c *
 
 Beschränkung der Zulassung von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen
 1
-Der Regierungsrat kann einen sofortigen Zulassungsstopp von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen, anordnen, sofern die Voraussetzungen gemäss Art. 55b KVG7) erfüllt sind.
+Der Regierungsrat kann einen sofortigen Zulassungsstopp von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen, anordnen, sofern die Voraussetzungen gemäss Art. 55b KVG8) erfüllt sind.
 
 4 Institutionen im Gesundheitsbereich
 § 36 *
@@ -643,24 +690,21 @@ a.
 über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung genügt;
 b.
 über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
-7) SR 832.10
+*
+c.
+eine fachlich verantwortliche Person gemäss Abs. 2 bezeichnet hat, welche für die Einhaltung der gesundheitspolizeilichen Vorschriften verantwortlich ist;
+d. * die besonderen fachlichen Voraussetzungen gemäss Abs. 3 und Abs. 3bis
+erfüllt.
+8) SR 832.10
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
 
-14
+15
 
 901
 
-c. *
-
-eine fachlich verantwortliche Person gemäss Abs. 2 bezeichnet hat, welche für die Einhaltung der gesundheitspolizeilichen Vorschriften verantwortlich ist;
-*
-d.
-die besonderen fachlichen Voraussetzungen gemäss Abs. 3 und Abs. 3bis
-erfüllt.
-2
 Die verantwortliche Person muss die Voraussetzungen für eine Bewilligung
 zur fachlich eigenverantwortlichen Tätigkeit nach diesem Gesetz erfüllen, welche das Tätigkeitsgebiet des Betriebs abdeckt. *
 3
@@ -669,16 +713,17 @@ besonderen fachlichen Voraussetzungen erteilt: *
 a. * …
 b. * an Leistungserbringer nach dem Bundesgesetz über die Krankenversicherung, wenn sie die Voraussetzungen erfüllen, um Leistungen zulasten
 der obligatorischen Krankenpflegeversicherung zu erbringen;
-c. * an medizinische Laboratorien und Blutspendedienste, wenn sie die Voraussetzungen erfüllen, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung zu erbringen, soweit das Bundesrecht nicht etwas
-Anderes vorsieht;
 *
-d.
-an Krankentransport- und Rettungsunternehmen, wenn sie über eine Anerkennung einer gesamtschweizerischen Fachorganisation verfügen.
+c.
+an medizinische Laboratorien und Blutspendedienste, wenn sie die Voraussetzungen erfüllen, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung zu erbringen, soweit das Bundesrecht nicht etwas
+Anderes vorsieht;
+d. * an Krankentransport- und Rettungsunternehmen, wenn sie über eine Anerkennung einer gesamtschweizerischen Fachorganisation verfügen.
 3bis
 Der Regierungsrat kann die Voraussetzungen für die Erteilung der Betriebsbewilligung näher regeln. *
 4
 Im Übrigen gelten die Bestimmungen über die Erteilung und den Entzug der
 Bewilligungen für die fachlich eigenverantwortliche Berufsausübung im Gesundheitsbereich sinngemäss. *
+2
 
 5 Rechte und Pflichten der Patientinnen und Patienten
 § 39
@@ -694,17 +739,16 @@ Elementare Rechte
 1
 Jede Patientin und jeder Patient hat Anspruch auf Achtung ihrer oder seiner
 Würde.
+2
+Jede Patientin und jeder Patient hat das Recht auf Information und Selbstbestimmung bezüglich medizinischer und pflegerischer Massnahmen.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
 
-15
+16
 
 901
-
-Jede Patientin und jeder Patient hat das Recht auf Information und Selbstbestimmung bezüglich medizinischer und pflegerischer Massnahmen.
-2
 
 § 40a * Information
 1
@@ -738,7 +782,7 @@ Urteilsfähige Patientinnen und Patienten dürfen nur mit deren Einwilligung beh
 Behandlung urteilsunfähiger Personen
 1
 Die Behandlung urteilsunfähiger Patientinnen und Patienten richtet sich nach
-den Bestimmungen von Art. 377 ff. ZGB8).
+den Bestimmungen von Art. 377 ff. ZGB9).
 § 43a * Lehre und Forschung
 1
 Für den Einbezug in Lehrveranstaltungen bedarf es der ausdrücklichen Zustimmung der Patientin oder des Patienten.
@@ -747,25 +791,25 @@ Die Zustimmung zum ordentlichen klinischen Unterricht am Krankenbett wird
 vermutet.
 3
 Für Forschungsvorhaben an Menschen und an Verstorbenen ist die Zustimmung der Ethikkommission einzuholen.
-
-8) SR 210
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-16
-
-901
-
 § 43b * Obduktionen
 1
 Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person vor
 ihrem Tod im Zustand der Urteilsfähigkeit oder nach ihrem Tod die nächsten
 Angehörigen ausdrücklich eingewilligt haben.
-2
+9) SR 210
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+17
+
+901
+
 Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur
 Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit darstellt.
+2
+
 § 43c * Besuch
 1
 Bei stationärer Behandlung hat jede Patientin und jeder Patient das Recht,
@@ -800,21 +844,20 @@ im Rahmen eines aufsichtsrechtlichen Verfahrens gegen die Inhaberin
 oder den Inhaber einer Berufsausübungs- oder Betriebsbewilligung;
 b.
 wenn Massnahmen zur Bekämpfung von übertragbaren Krankheiten geprüft werden müssen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-17
-
-901
-
 § 45
 Auskünfte
 1
 Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren
 ausdrücklicher Zustimmung erteilt werden. *
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+18
+
+901
+
 Sofern aus den Umständen nicht auf einen Geheimhaltungswillen der Patientin oder des Patienten geschlossen werden muss, wird die Zustimmung vermutet für:
 a.
 Auskünfte an Bezugspersonen;
@@ -823,9 +866,11 @@ medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärzti
 Behandlung und Betreuung unmittelbar übernehmen.
 3
 Wurden von der Patientin oder vom Patienten keine Personen bezeichnet,
-gelten als Bezugspersonen die Personen gemäss Art. 378 Abs. 1 ZGB9). *
+gelten als Bezugspersonen die Personen gemäss Art. 378 Abs. 1 ZGB10). *
 4
 Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
+2
+
 § 46
 Pflichten der Patientinnen und Patienten
 1
@@ -846,13 +891,13 @@ Veterinärmedizin
 Im Bereich der Veterinärmedizin werden die Rechte der Tiere im Verhältnis
 zu den behandelnden Fachpersonen durch ihre Halterinnen und Halter ausgeübt.
 
-9) SR 210
+10) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
 
-18
+19
 
 901
 
@@ -883,7 +928,7 @@ Voraussetzungen
 1
 Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
 a.
-über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz10) genügt;
+über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz11) genügt;
 b.
 über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
 c.
@@ -891,7 +936,7 @@ c.
 2
 Der Regierungsrat regelt die fachlichen und betrieblichen Voraussetzungen
 für die Erteilung der Bewilligungen im Einzelnen, soweit sich diese nicht aus
-dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz11).
+dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz12).
 3
 Die Direktion kann die Dauer und den Umfang einer Bewilligung einschränken.
 § 51
@@ -899,14 +944,14 @@ Kontrollen
 1
 Die Direktion führt periodisch und bei Bedarf Inspektionen der im Heilmittelbereich tätigen Betriebe durch, soweit der Kanton hierfür zuständig ist. Sie kann
 hierzu externe Fachleute beiziehen.
-10) SR 812.21
 11) SR 812.21
+12) SR 812.21
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
 
-19
+20
 
 901
 
@@ -953,7 +998,7 @@ zu führen.
 
 GS 36.0808
 
-20
+21
 
 901
 
@@ -991,7 +1036,7 @@ Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung h
 
 GS 36.0808
 
-21
+22
 
 901
 
@@ -1042,7 +1087,7 @@ qualifiziertes Personal ein. Sie können diese Aufgabe an eine geeignete Institu
 
 GS 36.0808
 
-22
+23
 
 901
 
@@ -1090,7 +1135,7 @@ Ergeben die Kontrollen eine wahrscheinliche Gefährdung durch Krankheitserreger,
 
 GS 36.0808
 
-23
+24
 
 901
 
@@ -1145,7 +1190,7 @@ GS 36.0808
 
 901
 
-24
+25
 
 § 70
 Drogentherapien
@@ -1198,11 +1243,11 @@ und - Pilzkontrolleure durch.
 
 GS 36.0808
 
-25
+26
 
 901
 
-§ 75a * Inkonvenienzentschädigung für Hebammen12)
+§ 75a * Inkonvenienzentschädigung für Hebammen13)
 1
 Der Kanton richtet Inkonvenienzentschädigungen an freiberuflich tätige Hebammen für geleistete Bereitschaftsdienste bei Hausgeburten, bei ambulanten
 Geburten in Einrichtungen der Geburtshilfe und in Geburtshäusern im Kanton
@@ -1236,7 +1281,7 @@ Kantonale Führungsstäbe
 1
 In Katastrophen und Notlagen vollziehen die Gesundheitsbehörden die Weisungen der kantonalen Führungsstäbe.
 
-12) Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a
+13) Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a
 auf § 75a, siehe S. 3 von GS 2017.015.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1245,7 +1290,7 @@ GS 36.0808
 
 901
 
-26
+27
 7.7 Besondere Aufgaben der Gemeinden
 § 79 *
 
@@ -1299,7 +1344,7 @@ GS 36.0808
 
 901
 
-27
+28
 
 § 84
 Sofortige Vollstreckbarkeit bestimmter Verfügungen
@@ -1318,7 +1363,7 @@ das Interesse des Gesundheitsschutzes nicht entgegensteht.
 Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes
 1
 Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung
-vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Abs. 2 Bst. a oder b der Verordnung vom 15. November 197713)
+vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Abs. 2 Bst. a oder b der Verordnung vom 15. November 197714)
 über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert
 der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der Tätigkeit
 einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen,
@@ -1327,12 +1372,12 @@ eine solche Tätigkeit ausgeübt werden darf, gilt nicht als kantonale Berufsaus
 § 86
 Änderung des Spitalgesetzes
 1
-Das Spitalgesetz vom 24. Juni 197614) wird wie folgt geändert: ...15)
+Das Spitalgesetz vom 24. Juni 197615) wird wie folgt geändert: ...16)
 § 87
 Änderung des Umweltschutzgesetzes
 1
-Das Umweltschutzgesetz vom 27. Februar 1991 16)
-geändert: ...17)
+Das Umweltschutzgesetz vom 27. Februar 1991 17)
+geändert: ...18)
 
 wird
 
@@ -1345,30 +1390,16 @@ Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
 a.
-das Gesundheitsgesetz vom 10. Dezember 197318);
+das Gesundheitsgesetz vom 10. Dezember 197319);
 b.
-das Epidemiendekret vom 3. Juni 198319).
-13) GS 26.597, SGS 917
-14) GS 26.187, SGS 930
-15) GS 36.831
-16) GS 30.787, SGS 780
-17) GS 36.832
-18) GS 25.379, SGS 901
-19) GS 28.499, SGS 961.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-901
-
-28
-§ 89
-Inkrafttreten
-1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes20).
-
-20) Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
+das Epidemiendekret vom 3. Juni 198320).
+14) GS 26.597, SGS 917
+15) GS 26.187, SGS 930
+16) GS 36.831
+17) GS 30.787, SGS 780
+18) GS 36.832
+19) GS 25.379, SGS 901
+20) GS 28.499, SGS 961.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1377,9 +1408,23 @@ GS 36.0808
 901
 
 29
+§ 89
+Inkrafttreten
+1
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes21).
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+21) Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+30
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1583,7 +1628,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 80 Abs. 1, lit. a.
+§ 80 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1593,7 +1638,7 @@ GS 2014.045
 
 01.01.2015
 
-§ 80 Abs. 1, lit. b.
+§ 80 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1663,7 +1708,7 @@ GS 2017.015
 
 01.01.2018
 
-§ 22 Abs. 2, lit. c.
+§ 22 Abs. 2, Bst. c.
 
 geändert
 
@@ -1673,7 +1718,7 @@ GS 2017.072
 
 01.01.2018
 
-§ 22 Abs. 2, lit. e.
+§ 22 Abs. 2, Bst. e.
 
 eingefügt
 
@@ -1683,7 +1728,7 @@ GS 2017.072
 
 01.01.2018
 
-§ 22 Abs. 2, lit. f.
+§ 22 Abs. 2, Bst. f.
 
 eingefügt
 
@@ -1693,7 +1738,7 @@ GS 2017.072
 
 01.01.2018
 
-§ 22 Abs. 2, lit. g.
+§ 22 Abs. 2, Bst. g.
 
 eingefügt
 
@@ -1703,7 +1748,7 @@ GS 2017.072
 
 01.01.2018
 
-§ 22 Abs. 2, lit. h.
+§ 22 Abs. 2, Bst. h.
 
 eingefügt
 
@@ -1743,7 +1788,7 @@ GS 2017.072
 
 01.01.2018
 
-§ 37 Abs. 2, lit. a.
+§ 37 Abs. 2, Bst. a.
 
 geändert
 
@@ -1753,7 +1798,7 @@ GS 2018.005
 
 01.01.2018
 
-§ 37 Abs. 2, lit. a.bis
+§ 37 Abs. 2, Bst. a.bis
 
 eingefügt
 
@@ -1763,7 +1808,7 @@ GS 2018.005
 
 01.01.2018
 
-§ 38 Abs. 3, lit. a.
+§ 38 Abs. 3, Bst. a.
 
 aufgehoben
 
@@ -1775,8 +1820,8 @@ GS 36.0808
 
 901
 
-30
-Beschluss
+31
+Beschlussdatum
 
 Inkraft seit
 
@@ -1910,7 +1955,7 @@ GS 2023.007
 
 01.01.2023
 
-§ 10 Abs. 1, lit. a.
+§ 10 Abs. 1, Bst. a.
 
 geändert
 
@@ -1920,7 +1965,7 @@ GS 2023.007
 
 01.01.2023
 
-§ 10 Abs. 1, lit. abis.
+§ 10 Abs. 1, Bst. abis.
 
 eingefügt
 
@@ -1940,7 +1985,7 @@ GS 2023.007
 
 01.01.2023
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 geändert
 
@@ -1950,7 +1995,7 @@ GS 2023.007
 
 01.01.2023
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 geändert
 
@@ -2010,7 +2055,7 @@ GS 2023.007
 
 01.01.2023
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 geändert
 
@@ -2020,7 +2065,7 @@ GS 2023.007
 
 01.01.2023
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -2193,433 +2238,6 @@ GS 2023.007
 § 33
 
 Titel geändert
-
-GS 2023.007
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-901
-
-31
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1, lit. a.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1, lit. c.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1, lit. d.
-
-aufgehoben
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1, lit. f.
-
-aufgehoben
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1, lit. g.
-
-aufgehoben
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1, lit. h.
-
-aufgehoben
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 1, lit. i.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 2
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 3
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 3, lit. a.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 33 Abs. 3, lit. b.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 34
-
-aufgehoben
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 35 Abs. 1
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 1
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 1, lit. c.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 1, lit. d.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 2
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 3
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 3, lit. b.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 3, lit. c.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 3, lit. d.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 3bis
-
-eingefügt
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 38 Abs. 4
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 39 Abs. 1
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 55a
-
-eingefügt
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 58 Abs. 1, lit. c.
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 58 Abs. 1, lit. d.
-
-eingefügt
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 66 Abs. 1
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 66 Abs. 4
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 67
-
-Titel geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 67 Abs. 2
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 67 Abs. 3
-
-eingefügt
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 72
-
-Titel geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 72 Abs. 1
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 72 Abs. 2
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 72 Abs. 3
-
-eingefügt
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 72 Abs. 4
-
-eingefügt
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 73
-
-aufgehoben
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 74 Abs. 2
-
-geändert
-
-GS 2023.007
-
-03.11.2022
-
-01.01.2023
-
-§ 75a Abs. 1
-
-geändert
 
 GS 2023.007
 
@@ -2630,7 +2248,434 @@ GS 36.0808
 901
 
 32
-Beschluss
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1, Bst. d.
+
+aufgehoben
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1, Bst. f.
+
+aufgehoben
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1, Bst. g.
+
+aufgehoben
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1, Bst. h.
+
+aufgehoben
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 1, Bst. i.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 2
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 3
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 3, Bst. a.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 33 Abs. 3, Bst. b.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 34
+
+aufgehoben
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 1
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 1, Bst. d.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 2
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 3
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 3, Bst. b.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 3, Bst. c.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 3, Bst. d.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 3bis
+
+eingefügt
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 38 Abs. 4
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 55a
+
+eingefügt
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 58 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 58 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 66 Abs. 1
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 66 Abs. 4
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 67
+
+Titel geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 67 Abs. 2
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 67 Abs. 3
+
+eingefügt
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 72
+
+Titel geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 72 Abs. 1
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 72 Abs. 2
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 72 Abs. 3
+
+eingefügt
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 72 Abs. 4
+
+eingefügt
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 73
+
+aufgehoben
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 74 Abs. 2
+
+geändert
+
+GS 2023.007
+
+03.11.2022
+
+01.01.2023
+
+§ 75a Abs. 1
+
+geändert
+
+GS 2023.007
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+33
+Beschlussdatum
 
 Inkraft seit
 
@@ -2660,6 +2705,46 @@ Inhalt geändert
 
 GS 2023.007
 
+11.04.2024
+
+23.09.2024
+
+Titel 3.7
+
+eingefügt
+
+GS 2024.056
+
+11.04.2024
+
+23.09.2024
+
+§ 35a
+
+eingefügt
+
+GS 2024.056
+
+11.04.2024
+
+23.09.2024
+
+§ 35b
+
+eingefügt
+
+GS 2024.056
+
+11.04.2024
+
+23.09.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.056
+
 27.06.2024
 
 01.07.2024
@@ -2670,18 +2755,28 @@ eingefügt
 
 GS 2024.037
 
+27.06.2024
+
+01.07.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.037
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
 
 901
 
-33
+34
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2789,7 +2884,7 @@ geändert
 
 GS 2023.007
 
-§ 10 Abs. 1, lit. a.
+§ 10 Abs. 1, Bst. a.
 
 03.11.2022
 
@@ -2799,7 +2894,7 @@ geändert
 
 GS 2023.007
 
-§ 10 Abs. 1, lit. abis.
+§ 10 Abs. 1, Bst. abis.
 
 03.11.2022
 
@@ -2819,7 +2914,7 @@ Titel geändert
 
 GS 2023.007
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 03.11.2022
 
@@ -2829,7 +2924,7 @@ geändert
 
 GS 2023.007
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 03.11.2022
 
@@ -2889,7 +2984,7 @@ geändert
 
 GS 2023.007
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 03.11.2022
 
@@ -2899,7 +2994,7 @@ geändert
 
 GS 2023.007
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 03.11.2022
 
@@ -2989,7 +3084,7 @@ geändert
 
 GS 2023.007
 
-§ 22 Abs. 2, lit. c.
+§ 22 Abs. 2, Bst. c.
 
 28.09.2017
 
@@ -2999,7 +3094,7 @@ geändert
 
 GS 2017.072
 
-§ 22 Abs. 2, lit. e.
+§ 22 Abs. 2, Bst. e.
 
 28.09.2017
 
@@ -3009,7 +3104,7 @@ eingefügt
 
 GS 2017.072
 
-§ 22 Abs. 2, lit. f.
+§ 22 Abs. 2, Bst. f.
 
 28.09.2017
 
@@ -3019,7 +3114,7 @@ eingefügt
 
 GS 2017.072
 
-§ 22 Abs. 2, lit. g.
+§ 22 Abs. 2, Bst. g.
 
 28.09.2017
 
@@ -3029,7 +3124,7 @@ eingefügt
 
 GS 2017.072
 
-§ 22 Abs. 2, lit. h.
+§ 22 Abs. 2, Bst. h.
 
 28.09.2017
 
@@ -3075,10 +3170,10 @@ GS 36.0808
 
 901
 
-34
+35
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3226,7 +3321,7 @@ geändert
 
 GS 2023.007
 
-§ 33 Abs. 1, lit. a.
+§ 33 Abs. 1, Bst. a.
 
 03.11.2022
 
@@ -3236,7 +3331,7 @@ geändert
 
 GS 2023.007
 
-§ 33 Abs. 1, lit. c.
+§ 33 Abs. 1, Bst. c.
 
 03.11.2022
 
@@ -3246,7 +3341,7 @@ geändert
 
 GS 2023.007
 
-§ 33 Abs. 1, lit. d.
+§ 33 Abs. 1, Bst. d.
 
 03.11.2022
 
@@ -3256,7 +3351,7 @@ aufgehoben
 
 GS 2023.007
 
-§ 33 Abs. 1, lit. f.
+§ 33 Abs. 1, Bst. f.
 
 03.11.2022
 
@@ -3266,7 +3361,7 @@ aufgehoben
 
 GS 2023.007
 
-§ 33 Abs. 1, lit. g.
+§ 33 Abs. 1, Bst. g.
 
 03.11.2022
 
@@ -3276,7 +3371,7 @@ aufgehoben
 
 GS 2023.007
 
-§ 33 Abs. 1, lit. h.
+§ 33 Abs. 1, Bst. h.
 
 03.11.2022
 
@@ -3286,7 +3381,7 @@ aufgehoben
 
 GS 2023.007
 
-§ 33 Abs. 1, lit. i.
+§ 33 Abs. 1, Bst. i.
 
 03.11.2022
 
@@ -3316,7 +3411,7 @@ geändert
 
 GS 2023.007
 
-§ 33 Abs. 3, lit. a.
+§ 33 Abs. 3, Bst. a.
 
 03.11.2022
 
@@ -3326,7 +3421,7 @@ geändert
 
 GS 2023.007
 
-§ 33 Abs. 3, lit. b.
+§ 33 Abs. 3, Bst. b.
 
 03.11.2022
 
@@ -3356,6 +3451,36 @@ geändert
 
 GS 2023.007
 
+Titel 3.7
+
+11.04.2024
+
+23.09.2024
+
+eingefügt
+
+GS 2024.056
+
+§ 35a
+
+11.04.2024
+
+23.09.2024
+
+eingefügt
+
+GS 2024.056
+
+§ 35b
+
+11.04.2024
+
+23.09.2024
+
+eingefügt
+
+GS 2024.056
+
 § 35c
 
 27.06.2024
@@ -3376,7 +3501,7 @@ totalrevidiert
 
 GS 37.876
 
-§ 37 Abs. 2, lit. a.
+§ 37 Abs. 2, Bst. a.
 
 16.11.2017
 
@@ -3386,7 +3511,7 @@ geändert
 
 GS 2018.005
 
-§ 37 Abs. 2, lit. a.bis
+§ 37 Abs. 2, Bst. a.bis
 
 16.11.2017
 
@@ -3406,7 +3531,7 @@ geändert
 
 GS 2023.007
 
-§ 38 Abs. 1, lit. c.
+§ 38 Abs. 1, Bst. c.
 
 03.11.2022
 
@@ -3416,7 +3541,7 @@ geändert
 
 GS 2023.007
 
-§ 38 Abs. 1, lit. d.
+§ 38 Abs. 1, Bst. d.
 
 03.11.2022
 
@@ -3446,7 +3571,7 @@ geändert
 
 GS 2023.007
 
-§ 38 Abs. 3, lit. a.
+§ 38 Abs. 3, Bst. a.
 
 16.11.2017
 
@@ -3456,7 +3581,7 @@ aufgehoben
 
 GS 2018.005
 
-§ 38 Abs. 3, lit. b.
+§ 38 Abs. 3, Bst. b.
 
 03.11.2022
 
@@ -3466,7 +3591,24 @@ geändert
 
 GS 2023.007
 
-§ 38 Abs. 3, lit. c.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+36
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 38 Abs. 3, Bst. c.
 
 03.11.2022
 
@@ -3476,7 +3618,7 @@ geändert
 
 GS 2023.007
 
-§ 38 Abs. 3, lit. d.
+§ 38 Abs. 3, Bst. d.
 
 03.11.2022
 
@@ -3495,23 +3637,6 @@ GS 2023.007
 eingefügt
 
 GS 2023.007
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-901
-
-35
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 38 Abs. 4
 
@@ -3623,7 +3748,7 @@ eingefügt
 
 GS 2023.007
 
-§ 58 Abs. 1, lit. c.
+§ 58 Abs. 1, Bst. c.
 
 03.11.2022
 
@@ -3633,7 +3758,7 @@ geändert
 
 GS 2023.007
 
-§ 58 Abs. 1, lit. d.
+§ 58 Abs. 1, Bst. d.
 
 03.11.2022
 
@@ -3833,7 +3958,7 @@ geändert
 
 GS 2014.045
 
-§ 80 Abs. 1, lit. a.
+§ 80 Abs. 1, Bst. a.
 
 16.01.2014
 
@@ -3843,7 +3968,7 @@ eingefügt
 
 GS 2014.045
 
-§ 80 Abs. 1, lit. b.
+§ 80 Abs. 1, Bst. b.
 
 16.01.2014
 
@@ -3893,6 +4018,23 @@ eingefügt
 
 GS 38.231
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+37
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 16.01.2014
@@ -3923,23 +4065,6 @@ Inhalt geändert
 
 GS 2017.072
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-901
-
-36
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 16.11.2017
@@ -3969,6 +4094,26 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.007
+
+Anhang 1
+
+11.04.2024
+
+23.09.2024
+
+Inhalt geändert
+
+GS 2024.056
+
+Anhang 1
+
+27.06.2024
+
+01.07.2024
+
+Inhalt geändert
+
+GS 2024.037
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3996,16 +4141,29 @@ In Kraft seit
 
 01.01.2009
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Protokoll der 2. Lesung betr.
+die jeweilige Gesetzesänderung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+- Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+11.04.2024 2024.056
+
+23.09.2024 2023/636, Teilrevision; Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung, Abstimmung: 22.09.2024
+
+27.06.2024 2024.037
+
+01.07.2024 2024/246, Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (EG BGFAP)
 
 03.11.2022 2023.007
 
@@ -4027,6 +4185,9 @@ In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
 01.01.2016 2016/273, Bericht zu Motion 2013/155 «Faire
 Entschädigung ambulant tätiger Hebammen»
+1/2
+
+Vademecum SGS 901
 
 16.01.2014 2014.045
 
@@ -4058,10 +4219,6 @@ Notfalldienst
 37.867
 
 01.01.2012 2011/223, Verselbständigung der Spitäler und
-der Kantonalen Psychiatrischen Dienste als öf1/2
-
-Vademecum SGS 901
-
-fentlich-rechtliche Anstalten; Revision des Spitalgesetzes
+der Kantonalen Psychiatrischen Dienste als öffentlich-rechtliche Anstalten; Revision des Spitalgesetzes
 
 2/2
