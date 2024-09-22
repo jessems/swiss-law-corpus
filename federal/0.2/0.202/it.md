@@ -4,8 +4,8 @@ sr: "0.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/471_466_467"
 title: "Statuto organico dell'Istituto internazionale per l'unificazione del diritto privato, del 15 marzo 1940"
 lang: "it"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20110623/it/xml/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20110623-it-xml-2.xml"
+version: "2024-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20240923/it/xml/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20240923-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **1964** 487; FF **1963** 1113
 
-Traduzione*[^1]*
+Traduzione
 
 Statuto organico<br>dell’Istituto internazionale per l’unificazione<br>del diritto privato, del 15 marzo 1940
 
-Conchiuso a Roma il 15 marzo 1940<br>Approvato dall’Assemblea federale il 21 febbraio 1964[^2]<br>Istrumento d’adesione depositato dalla Svizzera il 20 aprile 1940<br>Entrato in vigore per la Svizzera il 21 aprile 1940
+Conchiuso a Roma il 15 marzo 1940<br>Approvato dall’Assemblea federale il 21 febbraio 1964[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 20 aprile 1940<br>Entrato in vigore per la Svizzera il 21 aprile 1940
 
-(Stato 23 giugno 2011)
+(Stato 23 settembre 2024)
 
 ###### Art. 1
 
@@ -51,29 +51,24 @@ L’Istituto internazionale per l’Unificazione del diritto privato ha sede in 
 
 Gli organi dell’Istituto sono:
 
-1° l’Assemblea generale;
+- [tab] 1° l’Assemblea generale;
+- [tab] 2° il Presidente;
+- [tab] 3° il Consiglio di Direzione;
+- [tab] 4° il Comitato Permanente;
+- [tab] 5° il Tribunale amministrativo;
+- [tab] 6° la Segreteria.
 
-2° il Presidente;
-
-3° il Consiglio di Direzione;
-
-4° il Comitato Permanente;
-
-5° il Tribunale amministrativo;
-
-6° la Segreteria.
-
-###### Art. 5[^3]
+###### Art. 5[^2]
 
 L’Assemblea generale si compone di un rappresentante di ciascun Governo partecipante. 1 Governi, eccettuato quello italiano, vi saranno rappresentati dai loro agenti diplomatici presso il Governo italiano o dai loro delegati.
 
-L’Assemblea si riunisce a Roma in sessione ordinaria almeno una volta all’anno, su convocazione del Presidente, per l’approvazione dei conti annui delle entrate e delle spese e del bilancio.[^4]
+L’Assemblea si riunisce a Roma in sessione ordinaria almeno una volta all’anno, su convocazione del Presidente, per l’approvazione dei conti annui delle entrate e delle spese e del bilancio.[^3]
 
 Ogni tre anni, su proposta del Consiglio di Direzione, essa approva il programma dei lavori dell’Istituto e, conformemente all’articolo 16 paragrafo 4, rivede, ove occorra, alla maggioranza dei due terzi dei membri presenti e votanti, le risoluzioni prese in virtù del paragrafo 3 di detto articolo.
 
 ###### Art. 6
 
-Il Consiglio di Direzione si compone del Presidente e di venticinque membri.[^5]
+Il Consiglio di Direzione si compone del Presidente e di venticinque membri.[^4]
 
 Il Presidente è nominato dal Governo italiano.
 
@@ -99,7 +94,7 @@ Il Comitato Permanente è convocato dal Presidente, ogniqualvolta lo reputi util
 
 ###### Art. 7<sup>bis</sup>
 
-Il Tribunale amministrativo è competente per statuire sulle controversie fra l’Istituto e i suoi funzionari o impiegati, o i loro aventi diritto, relative segnatamente all’interpretazione o all’applicazione del Regolamento del personale[^6]. Le controversie sorte da rapporti contrattuali fra l’Istituto e i terzi saranno sottoposte a questo Tribunale, in quanto tale competenza sia espressamente riconosciuta dalle parti nel contratto che dà luogo al litigio.
+Il Tribunale amministrativo è competente per statuire sulle controversie fra l’Istituto e i suoi funzionari o impiegati, o i loro aventi diritto, relative segnatamente all’interpretazione o all’applicazione del Regolamento del personale[^5]. Le controversie sorte da rapporti contrattuali fra l’Istituto e i terzi saranno sottoposte a questo Tribunale, in quanto tale competenza sia espressamente riconosciuta dalle parti nel contratto che dà luogo al litigio.
 
 Il Tribunale è composto di tre membri titolari e d’un membro supplente, scelti fuori dell’Istituto e appartenenti, di preferenza, a nazionalità diverse. Essi sono eletti dall’Assemblea generale per la durata di cinque anni. In caso di vacanza, il Tribunale si completa per cooptazione.
 
@@ -133,7 +128,7 @@ Le lingue ufficiali dell’Istituto sono l’italiano, il tedesco, l’inglese, 
 
 Il Consiglio di Direzione prende i provvedimenti atti ad attuare i compiti enunciati nell’articolo 1.
 
-Esso stabilisce il programma di lavoro dell’Istituto.[^7]
+Esso stabilisce il programma di lavoro dell’Istituto.[^6]
 
 Esso approva il rapporto annuale sull’attività dell’Istituto.
 
@@ -175,9 +170,9 @@ Il Presidente rappresenta l’Istituto.
 
 Il potere esecutivo sarà esercitato dal Consiglio di Direzione.
 
-###### Art. 16[^8]
+###### Art. 16[^7]
 
-1.[^9] Le spese annue di esercizio e di mantenimento dell’Istituto saranno coperte dalle entrate iscritte nel bilancio di previsione dell’Istituto, che comprenderanno segnatamente il contributo ordinario di base del Governo italiano, promotore dell’Istituto, approvato dal Parlamento italiano e fissato dal Governo in 300 milioni annui di lire italiane a partire dal 1985; il contributo potrà essere riveduto a ogni scadenza triennale dalla legge d’approvazione del bilancio dello Stato italiano, così pure i contributi annui ordinari degli altri Governi partecipanti.
+1.[^8] Le spese annue di esercizio e di mantenimento dell’Istituto saranno coperte dalle entrate iscritte nel bilancio di previsione dell’Istituto, che comprenderanno segnatamente il contributo ordinario di base del Governo italiano, promotore dell’Istituto, approvato dal Parlamento italiano e fissato dal Governo in 300 milioni annui di lire italiane a partire dal 1985; il contributo potrà essere riveduto a ogni scadenza triennale dalla legge d’approvazione del bilancio dello Stato italiano, così pure i contributi annui ordinari degli altri Governi partecipanti.
 
 <sup>2.</sup> Ai fini della ripartizione, tra gli altri Governi partecipanti, delle aliquote delle spese annue non coperte dal contributo del Governo italiano o mediante entrate provenienti da altra fonte, i sopraccitati Governi verranno ripartiti in diverse categorie a ciascuna delle quali corrisponderà un determinato numero di unità.
 
@@ -187,15 +182,15 @@ Il potere esecutivo sarà esercitato dal Consiglio di Direzione.
 
 <sup>5.</sup> Le risoluzioni prese dall’Assemblea generale in virtù dei paragrafi 3 e 4 del presente articolo saranno notificate dal Governo italiano a ciascun Governo partecipante.
 
-<sup>6.</sup> Entro un anno dalla notificazione di cui al paragrafo 5[^10] del presente articolo, ogni Governo partecipante ha la facoltà di interporre reclami, alla prossima Assemblea generale, contro le risoluzioni relative alla propria classificazione. L’Assemblea generale si pronuncerà in merito mediante risoluzione, presa alla maggioranza dei due terzi dei membri presenti e votanti, che sarà notificata, tramite il Governo italiano, al Governo interessato. Quest’ultimo, tuttavia, potrà disdire la sua adesione all’Istituto secondo la procedura prevista nel capoverso 3 dell’articolo 19.
+<sup>6.</sup> Entro un anno dalla notificazione di cui al paragrafo 5[^9] del presente articolo, ogni Governo partecipante ha la facoltà di interporre reclami, alla prossima Assemblea generale, contro le risoluzioni relative alla propria classificazione. L’Assemblea generale si pronuncerà in merito mediante risoluzione, presa alla maggioranza dei due terzi dei membri presenti e votanti, che sarà notificata, tramite il Governo italiano, al Governo interessato. Quest’ultimo, tuttavia, potrà disdire la sua adesione all’Istituto secondo la procedura prevista nel capoverso 3 dell’articolo 19.
 
-7.[^11] I Governi partecipanti, in ritardo di più di due anni nel pagamento dei loro contributo, perdono il diritto di voto in seno all’Assemblea generale sino a quando avranno regolato la loro posizione. Inoltre, non sarà tenuto conto di questi Governi ai fini della maggioranza richiesta dall’articolo 19 del presente Statuto.
+7.[^10] I Governi partecipanti, in ritardo di più di due anni nel pagamento dei loro contributo, perdono il diritto di voto in seno all’Assemblea generale sino a quando avranno regolato la loro posizione. Inoltre, non sarà tenuto conto di questi Governi ai fini della maggioranza richiesta dall’articolo 19 del presente Statuto.
 
 <sup>8.</sup> I locali necessari all’esercizio dei servizi dell’Istituto sono messi a disposizione dal Governo italiano.
 
 <sup>9.</sup> In attesa che siano incassati i contributi dovuti dai Governi partecipanti e per fronteggiare sia le spese correnti sia quelle impreviste, è costituito un Fondo d’esercizio dell’Istituto.
 
-<sup>10.</sup> Le norme concernenti il Fondo d’esercizio devono far parte del Regolamento dell’Istituto[^12]. Esse saranno adottate e modificate dall’Assemblea generale alla maggioranza dei due terzi dei membri presenti e votanti.
+<sup>10.</sup> Le norme concernenti il Fondo d’esercizio devono far parte del Regolamento dell’Istituto[^11]. Esse saranno adottate e modificate dall’Assemblea generale alla maggioranza dei due terzi dei membri presenti e votanti.
 
 ###### Art. 17
 
@@ -207,11 +202,11 @@ L’Assemblea generale nominerà, su proposta del Presidente, uno o due commissa
 
 Il Governo italiano non incorrerà in alcuna responsabilità, finanziaria o altra, per l’amministrazione dell’Istituto, né in alcuna responsabilità civile per l’esercizio dei servizi del medesimo e segnatamente verso il personale dell’Istituto.
 
-###### Art. 18[^13]
+###### Art. 18[^12]
 
 L’impegno del Governo italiano concernente il contributo annuo e i locali dell’Istituto, conformemente all’articolo 16, è stipulato per la durata di sei anni. Esso rimarrà in vigore per un nuovo periodo di sei anni se il Governo italiano, almeno due anni prima della fine del periodo in corso, non avrà notificato agli altri Governi partecipanti la sua intenzione di farne cessare gli effetti. In tal caso, l’Assemblea generale sarà convocata dal Presidente, se è necessario, in seduta straordinaria.
 
-Spetterà all’Assemblea generale, qualora essa decidesse la soppressione dell’Istituto, di prendere, senza pregiudicare le disposizioni dello Statuto e del Regolamento[^14] concernenti il Fondo d’esercizio, tutti i provvedimenti utili concernenti le proprietà acquistate dall’Istituto nel corso dei suo esercizio e, segnatamente, gli archivi e le raccolte di documenti e libri o periodici.
+Spetterà all’Assemblea generale, qualora essa decidesse la soppressione dell’Istituto, di prendere, senza pregiudicare le disposizioni dello Statuto e del Regolamento[^13] concernenti il Fondo d’esercizio, tutti i provvedimenti utili concernenti le proprietà acquistate dall’Istituto nel corso dei suo esercizio e, segnatamente, gli archivi e le raccolte di documenti e libri o periodici.
 
 È, tuttavia inteso che, in tal caso, i terreni, gli edifici e gli oggetti mobili messi a disposizione dell’Istituto dal Governo italiano ritorneranno allo stesso.
 
@@ -239,7 +234,7 @@ Il presente Statuto entrerà in vigore non appena sei Governi almeno avranno not
 
 Il presente Statuto, che porterà la data del 15 marzo 1940, resterà depositato negli archivi del Governo italiano. Copia del testo certificata conforme sarà trasmessa, per cura del Governo italiano, a ciascun Governo partecipante.
 
-Campo d'applicazione il 23 giugno 2011
+Campo d'applicazione il 23 settembre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -280,6 +275,7 @@ Campo d'applicazione il 23 giugno 2011
 | Lussemburgo | 10 settembre | 1973 | 10 settembre | 1973 |
 | Malta | 27 settembre | 1993 | 27 settembre | 1993 |
 | Messico | 6 maggio | 1940 | 6 maggio | 1940 |
+| Mongolia | 21 aprile | 2023 A | 21 aprile | 2023 |
 | Nicaragua | 20 aprile | 1940 | 21 aprile | 1940 |
 | Nigeria | 29 ottobre | 1964 | 29 ottobre | 1964 |
 | Norvegia | 16 luglio | 1951 | 16 luglio | 1951 |
@@ -294,6 +290,7 @@ Campo d'applicazione il 23 giugno 2011
 | San Marino | 4 febbraio | 1945 | 4 febbraio | 1945 |
 | Santa Sede | 19 aprile | 1945 | 19 aprile | 1945 |
 | Serbia | 13 aprile | 2001 | 13 aprile | 2001 |
+| Singapore | 1° marzo | 2023 A | 1° marzo | 2023 |
 | Slovacchia | 13 gennaio | 1993 | 13 gennaio | 1993 |
 | Slovenia | 30 gennaio | 1995 | 30 gennaio | 1995 |
 | Spagna | 13 aprile | 1940 | 21 aprile | 1940 |
@@ -307,17 +304,16 @@ Campo d'applicazione il 23 giugno 2011
 | Uruguay | 23 aprile | 1940 | 23 aprile | 1940 |
 | Venezuela | 15 maggio | 1940 | 15 maggio | 1940 |
 
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1964 465
-[^3]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 16 giu. 1965, approvato dall’AF il 17 giu. 1968 e entrato in vigore per la Svizzera il 15 lug. 1968 (RU 1969 452 451; FF 1967 II 933).
-[^4]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in vigore per tutti gli Stati partecipanti il 29 set. 1969 (RU 1977 286 n. I).
-[^5]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 12 dic. 1989 ed entrato in vigore per la Svizzera il 26 mar. 1993 (RU 2007 3471).
-[^6]: Non pubblicato nella RU.
-[^7]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in vigore per tutti gli Stati partecipanti il 29 set. 1976 (RU 1977 286 n. I).
-[^8]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 16 giu. 1965, approvato dall’AF il 17 giu. 1968 e entrato in vigore per la Svizzera il 15 lug. 1968 (RU 1969 452 451; FF 1967 II 933).
-[^9]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 9 nov. 1984 e entrato in vigore per tutti gli Stati partecipanti il 13 gen. 1986 (RU 1986 473 n. I).
-[^10]: Rettificazione della traduzione italiana pubblicata nella RU.
-[^11]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in vigore per tutti gli Stati partecipanti il 29 set. 1916 (RU 1977 286 n. I).
-[^12]: Non pubblicato nella RU.
-[^13]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 16 giu. 1965, approvato dall’AF il 17 giu. 1968 e entrato in vigore per la Svizzera il 15 lug. 1968 (RU 1969 452 451; FF 1967 II 933).
-[^14]: Non pubblicato nella RU.
+[^1]: RU 1964 465
+[^2]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 16 giu. 1965, approvato dall’AF il 17 giu. 1968 e entrato in vigore per la Svizzera il 15 lug. 1968 (RU 1969 452 451; FF 1967 II 933).
+[^3]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in vigore per tutti gli Stati partecipanti il 29 set. 1969 (RU 1977 286 n. I).
+[^4]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 12 dic. 1989 ed entrato in vigore per la Svizzera il 26 mar. 1993 (RU 2007 3471).
+[^5]: Non pubblicato nella RU.
+[^6]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in vigore per tutti gli Stati partecipanti il 29 set. 1976 (RU 1977 286 n. I).
+[^7]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 16 giu. 1965, approvato dall’AF il 17 giu. 1968 e entrato in vigore per la Svizzera il 15 lug. 1968 (RU 1969 452 451; FF 1967 II 933).
+[^8]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 9 nov. 1984 e entrato in vigore per tutti gli Stati partecipanti il 13 gen. 1986 (RU 1986 473 n. I).
+[^9]: Rettificazione della traduzione italiana pubblicata nella RU.
+[^10]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 18 feb. 1969 e entrato in vigore per tutti gli Stati partecipanti il 29 set. 1916 (RU 1977 286 n. I).
+[^11]: Non pubblicato nella RU.
+[^12]: Nuovo testo adottato dall’Assemblea generale dell’Istituto il 16 giu. 1965, approvato dall’AF il 17 giu. 1968 e entrato in vigore per la Svizzera il 15 lug. 1968 (RU 1969 452 451; FF 1967 II 933).
+[^13]: Non pubblicato nella RU.
