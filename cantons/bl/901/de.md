@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/4009/show_as_json"
+version: "2024-09-23"
+source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/4013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.07.2024)
+Vom 21.02.2008 (Stand 23.09.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -350,9 +350,31 @@ beschliesst:[^2]
 
 <sup>2</sup> Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen für die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
 
+## 3.7 Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung \*
+
+###### § 35a \* Zulassung
+
+<sup>1</sup> Wer als Leistungserbringer im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung tätig sein will, bedarf einer Zulassung der Direktion und untersteht deren Aufsicht.
+
+<sup>2</sup> Die Voraussetzungen für die Erteilung der Zulassung richten sich nach dem Bundesrecht.
+
+<sup>3</sup> Die Zulassung kann mit Einschränkungen fachlicher, zeitlicher und räumlicher Art oder mit Auflagen oder Bedingungen verbunden werden, soweit dies für die Sicherung einer qualitativ hochstehenden, wirtschaftlichen und zweckmässigen Leistungserbringung erforderlich ist.
+
+<sup>4</sup> Ungenutzte Zulassungen verfallen nach 12 Monaten. Die Direktion entscheidet in begründeten Einzelfällen über Ausnahmen.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten des Zulassungsverfahrens sowie die Meldepflichten der Inhaberinnen und Inhaber einer Zulassung. Er kann besondere Bestimmungen für Praxisübernahmen erlassen.
+
+###### § 35b \* Beschränkung der Anzahl Ärztinnen und Ärzte, die im ambulanten Bereich Leistungen erbringen
+
+<sup>1</sup> Der Regierungsrat legt in einem oder mehreren medizinischen Fachgebieten oder in bestimmten Regionen Höchstzahlen für Ärztinnen und Ärzte fest, die im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung Leistungen erbringen. Dabei strebt er eine bedarfsgerechte und wirtschaftliche Versorgung der Bevölkerung an und beachtet die Vorgaben des Bundesrechts.
+
+<sup>2</sup> Er kann die Möglichkeit vorsehen, dass die Direktion in Einzelfällen aufgrund der Versorgungssituation in einem Fachgebiet oder einer Region von den Höchstzahlen abweichen kann.
+
+<sup>3</sup> Er kann einen sofortigen Zulassungsstopp in einem bestimmten Fachgebiet anordnen, sofern die Voraussetzungen gemäss Art. 55a Abs. 6 KVG[^7] erfüllt sind.
+
 ###### § 35c \* Beschränkung der Zulassung von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen
 
-<sup>1</sup> Der Regierungsrat kann einen sofortigen Zulassungsstopp von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen, anordnen, sofern die Voraussetzungen gemäss Art. 55b KVG[^7] erfüllt sind.
+<sup>1</sup> Der Regierungsrat kann einen sofortigen Zulassungsstopp von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen, anordnen, sofern die Voraussetzungen gemäss Art. 55b KVG[^8] erfüllt sind.
 
 # 4 Institutionen im Gesundheitsbereich
 
@@ -432,7 +454,7 @@ beschliesst:[^2]
 
 ###### § 43 \* Behandlung urteilsunfähiger Personen
 
-<sup>1</sup> Die Behandlung urteilsunfähiger Patientinnen und Patienten richtet sich nach den Bestimmungen von Art. 377 ff. ZGB[^8].
+<sup>1</sup> Die Behandlung urteilsunfähiger Patientinnen und Patienten richtet sich nach den Bestimmungen von Art. 377 ff. ZGB[^9].
 
 ###### § 43a \* Lehre und Forschung
 
@@ -484,7 +506,7 @@ beschliesst:[^2]
 - a. Auskünfte an Bezugspersonen;
 - b. medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die Behandlung und Betreuung unmittelbar übernehmen.
 
-<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen die Personen gemäss Art. 378 Abs. 1 ZGB[^9]. \*
+<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen die Personen gemäss Art. 378 Abs. 1 ZGB[^10]. \*
 
 <sup>4</sup> Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
 
@@ -525,11 +547,11 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
 
-- a. über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz[^10] genügt;
+- a. über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz[^11] genügt;
 - b. über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
 - c. über ein geeignetes Qualitätssicherungssystem verfügt.
 
-<sup>2</sup> Der Regierungsrat regelt die fachlichen und betrieblichen Voraussetzungen für die Erteilung der Bewilligungen im Einzelnen, soweit sich diese nicht aus dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz[^11].
+<sup>2</sup> Der Regierungsrat regelt die fachlichen und betrieblichen Voraussetzungen für die Erteilung der Bewilligungen im Einzelnen, soweit sich diese nicht aus dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz[^12].
 
 <sup>3</sup> Die Direktion kann die Dauer und den Umfang einer Bewilligung einschränken.
 
@@ -719,7 +741,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Der Kanton führt periodisch Kurse für die kommunalen Pilzkontrolleurinnen und - Pilzkontrolleure durch.
 
-###### § 75a \* Inkonvenienzentschädigung für Hebammen[^12]
+###### § 75a \* Inkonvenienzentschädigung für Hebammen[^13]
 
 <sup>1</sup> Der Kanton richtet Inkonvenienzentschädigungen an freiberuflich tätige Hebammen für geleistete Bereitschaftsdienste bei Hausgeburten, bei ambulanten Geburten in Einrichtungen der Geburtshilfe und in Geburtshäusern im Kanton sowie bei ambulanten Wochenbettbetreuungen aus. \*
 
@@ -794,32 +816,32 @@ beschliesst:[^2]
 
 ###### § 85a \* Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes
 
-<sup>1</sup> Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Abs. 2 Bst. a oder b der Verordnung vom 15. November 1977[^13] über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Abs. 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Abs. 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten dieses Gesetzes behält.
+<sup>1</sup> Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Abs. 2 Bst. a oder b der Verordnung vom 15. November 1977[^14] über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Abs. 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Abs. 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten dieses Gesetzes behält.
 
 ###### § 86 Änderung des Spitalgesetzes
 
-<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976[^14] wird wie folgt geändert: ...[^15]
+<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976[^15] wird wie folgt geändert: ...[^16]
 
 ###### § 87 Änderung des Umweltschutzgesetzes
 
-<sup>1</sup> Das Umweltschutzgesetz vom 27. Februar 1991[^16] wird wie folgt geändert: ...[^17]
+<sup>1</sup> Das Umweltschutzgesetz vom 27. Februar 1991[^17] wird wie folgt geändert: ...[^18]
 
 ###### § 88 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a. das Gesundheitsgesetz vom 10. Dezember 1973[^18];
-- b. das Epidemiendekret vom 3. Juni 1983[^19].
+- a. das Gesundheitsgesetz vom 10. Dezember 1973[^19];
+- b. das Epidemiendekret vom 3. Juni 1983[^20].
 
 ###### § 89 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^20].
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^21].
 
 GS 36.0808
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21993)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/22560)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -947,6 +969,10 @@ GS 36.0808
 | 03.11.2022 | 01.01.2023 | § 75a Abs. 1 | geändert | GS 2023.007 |
 | 03.11.2022 | 01.01.2023 | § 75a Abs. 2<sup>bis</sup> | eingefügt | GS 2023.007 |
 | 03.11.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2023.007 |
+| 11.04.2024 | 23.09.2024 | Titel 3.7 | eingefügt | GS 2024.056 |
+| 11.04.2024 | 23.09.2024 | § 35a | eingefügt | GS 2024.056 |
+| 11.04.2024 | 23.09.2024 | § 35b | eingefügt | GS 2024.056 |
+| 11.04.2024 | 23.09.2024 | Anhang 1 | Inhalt geändert | GS 2024.056 |
 | 27.06.2024 | 01.07.2024 | § 35c | eingefügt | GS 2024.037 |
 | 27.06.2024 | 01.07.2024 | Anhang 1 | Inhalt geändert | GS 2024.037 |
 
@@ -1019,6 +1045,9 @@ GS 36.0808
 | § 33 Abs. 3, Bst. b. | 03.11.2022 | 01.01.2023 | geändert | GS 2023.007 |
 | § 34 | 03.11.2022 | 01.01.2023 | aufgehoben | GS 2023.007 |
 | § 35 Abs. 1 | 03.11.2022 | 01.01.2023 | geändert | GS 2023.007 |
+| Titel 3.7 | 11.04.2024 | 23.09.2024 | eingefügt | GS 2024.056 |
+| § 35a | 11.04.2024 | 23.09.2024 | eingefügt | GS 2024.056 |
+| § 35b | 11.04.2024 | 23.09.2024 | eingefügt | GS 2024.056 |
 | § 35c | 27.06.2024 | 01.07.2024 | eingefügt | GS 2024.037 |
 | § 36 | 17.11.2011 | 01.01.2012 | totalrevidiert | GS 37.876 |
 | § 37 Abs. 2, Bst. a. | 16.11.2017 | 01.01.2018 | geändert | GS 2018.005 |
@@ -1077,6 +1106,7 @@ GS 36.0808
 | Anhang 1 | 16.11.2017 | 01.01.2018 | Inhalt geändert | GS 2018.005 |
 | Anhang 1 | 17.01.2019 | 01.08.2019 | Inhalt geändert | GS 2019.037 |
 | Anhang 1 | 03.11.2022 | 01.01.2023 | Inhalt geändert | GS 2023.007 |
+| Anhang 1 | 11.04.2024 | 23.09.2024 | Inhalt geändert | GS 2024.056 |
 | Anhang 1 | 27.06.2024 | 01.07.2024 | Inhalt geändert | GS 2024.037 |
 
 [^1]: SGS 100
@@ -1086,16 +1116,17 @@ GS 36.0808
 [^5]: SR 311.0
 [^6]: SR 210
 [^7]: SR 832.10
-[^8]: SR 210
+[^8]: SR 832.10
 [^9]: SR 210
-[^10]: SR 812.21
+[^10]: SR 210
 [^11]: SR 812.21
-[^12]: Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a auf § 75a, siehe S. 3 von GS 2017.015.
-[^13]: GS 26.597, SGS 917
-[^14]: GS 26.187, SGS 930
-[^15]: GS 36.831
-[^16]: GS 30.787, SGS 780
-[^17]: GS 36.832
-[^18]: GS 25.379, SGS 901
-[^19]: GS 28.499, SGS 961.1
-[^20]: Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
+[^12]: SR 812.21
+[^13]: Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a auf § 75a, siehe S. 3 von GS 2017.015.
+[^14]: GS 26.597, SGS 917
+[^15]: GS 26.187, SGS 930
+[^16]: GS 36.831
+[^17]: GS 30.787, SGS 780
+[^18]: GS 36.832
+[^19]: GS 25.379, SGS 901
+[^20]: GS 28.499, SGS 961.1
+[^21]: Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
