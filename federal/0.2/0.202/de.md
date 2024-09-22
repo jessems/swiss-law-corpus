@@ -4,8 +4,8 @@ sr: "0.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/471_466_467"
 title: "Grundstatut des Internationalen Instituts für die Vereinheitlichung des Privatrechts vom 15. März 1940"
 lang: "de"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20110623/de/xml/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20110623-de-xml-2.xml"
+version: "2024-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20240923/de/xml/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20240923-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,13 +19,13 @@ Grundstatut <br>des Internationalen Instituts für die Vereinheitlichung <br>des
 
 Abgeschlossen in Rom am 15. März 1940 <br>Von der Bundesversammlung genehmigt am 21. Februar 1964[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 20. April 1940 <br>In Kraft getreten für die Schweiz am 21. April 1940
 
-(Stand am 23. Juni 2011)
+(Stand am 23. September 2024)
 
 ###### Art. 1
 
 Das Internationale Institut für die Vereinheitlichung des Privatrechts hat zum Zweck, die Mittel zur Angleichung und Koordination des Privatrechts der Staaten oder der Staatengruppen zu studieren und stufenweise die Annahme einer einheitlichen Privatrechtsgesetzgebung durch die verschiedenen Staaten vorzubereiten.
 
-Das Institut erstrebt diesen Zweck, indem es
+Das Institut erstrebt diesen Zweck, indem es:
 
 - a. Entwürfe zu Gesetzen oder Abkommen für die Begründung eines einheitlichen innerstaatlichen Rechts vorbereitet;
 - b. Entwürfe zu Abkommen vorbereitet, um die internationalen Beziehungen auf dem Gebiet des Privatrechts zu erleichtern;
@@ -234,7 +234,7 @@ Das vorliegende Statut tritt in Kraft, sobald mindestens sechs Regierungen ihren
 
 Das vorliegende Statut, welches das Datum vom 15. März 1940 trägt, bleibt in den Archiven der italienischen Regierung niedergelegt. Eine beglaubigte Abschrift des Wortlautes wird durch Vermittlung der italienischen Regierung jeder beteiligten Regierung zugestellt.
 
-Geltungsbereich am 23. Juni 2011
+Geltungsbereich am 23. September 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -272,6 +272,7 @@ Geltungsbereich am 23. Juni 2011
 | Luxemburg | 10. September | 1973 | 10. September | 1973 |
 | Malta | 27. September | 1993 | 27. September | 1993 |
 | Mexiko | 6. Mai | 1940 | 6. Mai | 1940 |
+| Mongolei | 21. April | 2023 B | 21. April | 2023 |
 | Nicaragua | 20. April | 1940 | 21. April | 1940 |
 | Niederlande | 14. April | 1940 | 21. April | 1940 |
 | Nigeria | 29. Oktober | 1964 | 29. Oktober | 1964 |
@@ -288,6 +289,7 @@ Geltungsbereich am 23. Juni 2011
 | Schweden | 12. April | 1940 | 21. April | 1940 |
 | Schweiz | 20. April | 1940 | 21. April | 1940 |
 | Serbien | 13. April | 2001 | 13. April | 2001 |
+| Singapur | 1. März | 2023 B | 1. März | 2023 |
 | Slowakei | 13. Januar | 1993 | 13. Januar | 1993 |
 | Slowenien | 30. Januar | 1995 | 30. Januar | 1995 |
 | Spanien | 13. April | 1940 | 21. April | 1940 |
