@@ -4,28 +4,28 @@ sr: "0.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/471_466_467"
 title: "Statut organique de l'Institut international pour l'Unification du droit privé, du 15 mars 1940"
 lang: "fr"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20110623/fr/xml/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20110623-fr-xml-2.xml"
+version: "2024-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/471_466_467/20240923/fr/xml/fedlex-data-admin-ch-eli-cc-1964-471_466_467-20240923-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.202
 
-RO **1964** 466 ; FF **1963** II 349
+<sup></sup>RO **1964** 466; FF **1963** II 349
 
 Texte original
 
 Statut organique<br>de l’Institut international pour l’unification<br>du droit privé, du 15 mars 1940
 
-Conclu a Rome le 15 mars 1940<br>Approuvé par l’Assemblée fédérale le 21 février 1964[^1]<br>Instrument d'adhésion déposé par la Suisse le 20 avril 1940<br>Entré en vigueur pour la Suisse le 21 avril 1940
+Conclu a Rome le 15 mars 1940<br>Approuvé par l’Assemblée fédérale le 21 février 1964[^1]<br>Instrument d’adhésion déposé par la Suisse le 20 avril 1940<br>Entré en vigueur pour la Suisse le 21 avril 1940
 
-(Etat le 23 juin 2011)
+(État le 23 septembre 2024)
 
 ###### Art. 1
 
-L’Institut international pour l’Unification du droit privé a pour objet d’étudier les moyens d’harmoniser et de coordonner le droit privé entre les Etats ou entre les groupes d’Etats et de préparer graduellement l’adoption par les divers Etats d’une législation de droit privé uniforme.
+L’Institut international pour l’Unification du droit privé a pour objet d’étudier les moyens d’harmoniser et de coordonner le droit privé entre les États ou entre les groupes d’États et de préparer graduellement l’adoption par les divers États d’une législation de droit privé uniforme.
 
-A cette fin l’Institut:
+À cette fin l’Institut:
 
 - a*.* Prépare des projets de lois ou de conventions visant à établir un droit interne uniforme;
 - b*.* Prépare des projets d’accords en vue de faciliter les rapports internationaux en matière de droit privé;
@@ -172,9 +172,9 @@ Le pouvoir exécutif sera exercé par le Conseil de Direction.
 
 ###### Art. 16[^8]
 
-1.[^9] Les dépenses annuelles relatives au fonctionnement et à l’entretien de l’Institut seront couvertes par les recettes inscrites au budget de l’Institut, qui comprendront notamment la contribution ordinaire de base du Gouvernement italien promoteur, telle qu’approuvée par le Parlement italien, et que ledit Gouvernement déclare fixer à compter de l’année 1985 à la somme de 300 millions de lires italiennes par an, laquelle pourra être révisée à l’expiration de chaque période triennale par la loi d’approbation du budget de l’Etat italien, ainsi que les contributions ordinaires annuelles des autres Gouvernements participants.
+1.[^9] Les dépenses annuelles relatives au fonctionnement et à l’entretien de l’Institut seront couvertes par les recettes inscrites au budget de l’Institut, qui comprendront notamment la contribution ordinaire de base du Gouvernement italien promoteur, telle qu’approuvée par le Parlement italien, et que ledit Gouvernement déclare fixer à compter de l’année 1985 à la somme de 300 millions de lires italiennes par an, laquelle pourra être révisée à l’expiration de chaque période triennale par la loi d’approbation du budget de l’État italien, ainsi que les contributions ordinaires annuelles des autres Gouvernements participants.
 
-<sup>2.</sup> Aux fins de la répartition de la quote-part des dépenses annuelles non couvertes par la contribution ordinaire du Gouvernement italien ou par des recettes provenant d’autres sources, entre les autres Gouvernements participants, ces derniers seront divisés en catégories. A chaque catégorie correspondra un certain nombre d’unités.
+<sup>2.</sup> Aux fins de la répartition de la quote-part des dépenses annuelles non couvertes par la contribution ordinaire du Gouvernement italien ou par des recettes provenant d’autres sources, entre les autres Gouvernements participants, ces derniers seront divisés en catégories. À chaque catégorie correspondra un certain nombre d’unités.
 
 <sup>3.</sup> Le nombre des catégories, le nombre d’unités correspondant à chaque catégorie, le montant de chaque unité, ainsi que le classement de chaque Gouvernement dans une catégorie seront fixés par une résolution de l’Assemblée générale prise à la majorité des deux tiers des membres présents et votants, sur proposition d’une Commission nommée par l’Assemblée. Dans ce classement, l’Assemblée tiendra compte, parmi d’autres considérations, du revenu national du pays représenté.
 
@@ -234,9 +234,9 @@ Le présent Statut entrera en vigueur dès que six Gouvernements au moins auront
 
 Le présent Statut, qui portera la date du 15 mars 1940, restera déposé dans les archives du Gouvernement italien. Copie certifiée conforme du texte sera remise, par les soins du Gouvernement italien, à chacun des Gouvernements participants.
 
-Champ d'application le 23 juin 2011
+Champ d’application le 23 septembre 2024
 
-| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 27 avril | 1971 | 27 avril | 1971 |
 | Allemagne | 9 février | 1973 | 9 février | 1973 |
@@ -257,10 +257,10 @@ Champ d'application le 23 juin 2011
 | Croatie | 1<sup>er</sup> janvier | 1996 | 1<sup>er</sup> janvier | 1996 |
 | Cuba | 14 octobre | 1940 | 14 octobre | 1940 |
 | Danemark | 5 juin | 1940 | 5 juin | 1940 |
-| Egypte | 25 décembre | 1951 | 25 décembre | 1951 |
+| Égypte | 25 décembre | 1951 | 25 décembre | 1951 |
 | Espagne | 13 avril | 1940 | 21 avril | 1940 |
 | Estonie | 10 décembre | 2001 | 10 décembre | 2001 |
-| Etats-Unis | 13 mars | 1964 | 13 mars | 1964 |
+| États-Unis | 13 mars | 1964 | 13 mars | 1964 |
 | Finlande | 5 mai | 1940 | 5 mai | 1940 |
 | France | 3 août | 1948 | 3 août | 1948 |
 | Grèce | 20 avril | 1940 | 21 avril | 1940 |
@@ -278,6 +278,7 @@ Champ d'application le 23 juin 2011
 | Luxembourg | 10 septembre | 1973 | 10 septembre | 1973 |
 | Malte | 27 septembre | 1993 | 27 septembre | 1993 |
 | Mexique | 6 mai | 1940 | 6 mai | 1940 |
+| Mongolie | 21 avril | 2023 A | 21 avril | 2023 |
 | Nicaragua | 20 avril | 1940 | 21 avril | 1940 |
 | Nigéria | 29 octobre | 1964 | 29 octobre | 1964 |
 | Norvège | 16 juillet | 1951 | 16 juillet | 1951 |
@@ -289,10 +290,11 @@ Champ d'application le 23 juin 2011
 | République tchèque | 12 décembre | 1992 | 12 décembre | 1992 |
 | Roumanie | 20 avril | 1940 | 21 avril | 1940 |
 | Royaume-Uni | 24 septembre | 1948 | 24 septembre | 1948 |
-| Russie |  |  | 1<sup>er</sup> janvier | 1990 |
+| Russie | 1<sup>er</sup> janvier | 1990 | 1<sup>er</sup> janvier | 1990 |
 | Saint-Marin | 4 février | 1945 | 4 février | 1945 |
 | Saint-Siège | 19 avril | 1945 | 19 avril | 1945 |
 | Serbie | 13 avril | 2001 | 13 avril | 2001 |
+| Singapour | 1<sup>er</sup> mars | 2023 A | 1<sup>er</sup> mars | 2023 |
 | Slovaquie | 13 janvier | 1993 | 13 janvier | 1993 |
 | Slovénie | 30 janvier | 1995 | 30 janvier | 1995 |
 | Suède | 12 avril | 1940 | 21 avril | 1940 |
