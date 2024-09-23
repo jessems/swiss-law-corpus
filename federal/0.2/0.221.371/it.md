@@ -4,8 +4,8 @@ sr: "0.221.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/375"
 title: "Convenzione del 1° luglio 1985 relativa alla legge applicabile ai trust ed al loro riconoscimento"
 lang: "it"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20200505/it/xml/fedlex-data-admin-ch-eli-cc-2007-375-20200505-it-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20240924/it/xml/fedlex-data-admin-ch-eli-cc-2007-375-20240924-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione <br>relativa alla legge applicabile ai trust ed <br>al loro riconoscimento
 
-Conclusa all’Aia il 1° luglio 1985
+Conclusa all’Aia il 1° luglio 1985<br>Approvata dall’Assemblea federale il 20 dicembre 2006[^1]<br>Ratificata dalla Svizzera con strumento depositato il 26 aprile 2007<br>Entrata in vigore per la Svizzera il 1° luglio 2007
 
-Approvata dall’Assemblea federale il 20 dicembre 2006[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 26 aprile 2007
-
-Entrata in vigore per la Svizzera il 1° luglio 2007
-
-(Stato 5 maggio 2020)
+(Stato 24 settembre 2024)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -267,9 +261,9 @@ Fatto a L’Aja, il 1° luglio 1985, in francese ed inglese, i due testi facenti
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 maggio 2020
+Campo d’applicazione il 24 settembre 2024
 
-| Stati parte | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 17 ottobre | 1991 | 1° gennaio | 1992 |
 | Canada<sup>*</sup> <sup>a</sup> | 20 ottobre | 1992 | 1° gennaio | 1993 |
@@ -281,11 +275,12 @@ Campo d’applicazione il 5 maggio 2020
 | Lussemburgo<sup>*</sup> | 16 ottobre | 2003 | 1° gennaio | 2004 |
 | Malta | 7 dicembre | 1994 A | 1° marzo | 1996 |
 | Monaco<sup>*</sup> | 1° giugno | 2007 A | 1° settembre | 2008 |
-| Paesi Bassi <sup>b</sup> | 28 novembre | 1995 | 1° febbraio | 1996 |
+| Paesi Bassi | 28 novembre | 1995 | 1° febbraio | 1996 |
+| Curaçao | 27 novembre | 2023 | 1° febbraio | 2024 |
 | Panama | 30 agosto | 2017 A | 1° dicembre | 2018 |
-| Regno Unito<sup>*</sup> <sup>c</sup> | 17 novembre | 1989 | 1° gennaio | 1992 |
+| Regno Unito<sup>*</sup> <sup>b</sup> | 17 novembre | 1989 | 1° gennaio | 1992 |
 | San Marino | 28 aprile | 2005 A | 1<sup>°</sup> agosto | 2006 |
 | Svizzera | 26 aprile | 2007 | 1° luglio | 2007 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet della Conferenza dell’Aja: www.hcch.net/ > Français > Instruments > Conventions, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. si applica alle province Alberta, Columbia Britannica, Isola Principe Edoardo, Manitoba, Nuovo Brunswick, Saskatchewan, Terranova e Labrador, Nuova Scozia, nonché Ontario.<sup>b</sup>La Conv. s’applica solo al Regno in Europa.<sup>c</sup>La Conv. s’applica inoltre a Akrotiri e Dhekelia (basi britanniche a Cipro), alle Bermuda, alla Georgia del Sud e alle Isole Sandwich del Sud, a Gibilterra, a Guernesey, all’Isola di Man, alle Isole Malvine, alle Isole Turche e Caicos, alle Isole Vergini Britanniche, a Jersey, a Montserrat, a Sant’Elena ed alla Terra antartica britannica. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, in inglese, possono essere consultati sul sito Internet del Depositario, del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/000066.html oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. si applica alle province Alberta, Columbia Britannica, Isola Principe Edoardo, Manitoba, Nuovo Brunswick, Saskatchewan, Terranova e Labrador, Nuova Scozia, nonché Ontario.<sup>b</sup> La Conv. s’applica inoltre a Akrotiri e Dhekelia (basi britanniche a Cipro), alle Bermuda, alla Georgia del Sud e alle Isole Sandwich del Sud, a Gibilterra, a Guernesey, all’Isola di Man, alle Isole Malvine, alle Isole Turche e Caicos, alle Isole Vergini Britanniche, a Jersey, a Montserrat, a Sant’Elena ed alla Terra antartica britannica. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 20 dic. 2006 (RU 2007 2849).

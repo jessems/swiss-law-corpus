@@ -4,28 +4,22 @@ sr: "0.221.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/375"
 title: "Convention du 1<sup>er</sup> juillet 1985 relative à la loi applicable au trust et à sa reconnaissance"
 lang: "fr"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20200505/fr/xml/fedlex-data-admin-ch-eli-cc-2007-375-20200505-fr-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20240924/fr/xml/fedlex-data-admin-ch-eli-cc-2007-375-20240924-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.221.371
 
-RO **2007** 2855; FF **2006** 561
+<sup></sup>RO **2007** 2855; FF **2006** 561
 
 Texte original
 
 Convention<br>relative à la loi applicable au trust et à sa reconnaissance
 
-Conclue à La Haye le 1<sup>er</sup> juillet 1985
+Conclue à La Haye le 1<sup>er</sup> juillet 1985<br>Approuvée par l’Assemblée fédérale le 20 décembre 2006[^1]<br>Instrument de ratification déposé par la Suisse le 26 avril 2007<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 2007
 
-Approuvée par l’Assemblée fédérale le 20 décembre 2006[^1]
-
-Instrument de ratification déposé par la Suisse le 26 avril 2007
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 2007
-
-(Etat le 5 mai 2020)
+(État le 24 septembre 2024)
 
 Les États signataires de la présente Convention,
 
@@ -269,7 +263,7 @@ Fait à La Haye, le 1<sup>er</sup> juillet 1985, en français et en anglais, les
 
 (Suivent les signatures)
 
-Champ d’application le 5 mai 2020
+Champ d’application le 24 septembre 2024
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -284,10 +278,11 @@ Champ d’application le 5 mai 2020
 | Malte | 7 décembre | 1994 A | 1<sup>er</sup> mars | 1996 |
 | Monaco* | 1<sup>er</sup> juin | 2007 A | 1<sup>er</sup> septembre | 2008 |
 | Panama | 30 août | 2017 A | 1<sup>er</sup> décembre | 2018 |
-| Pays-Bas <sup>b</sup> | 28 novembre | 1995 | 1<sup>er</sup> février | 1996 |
-| Royaume-Uni* <sup>c</sup> | 17 novembre | 1989 | 1<sup>er</sup> janvier | 1992 |
+| Pays-Bas | 28 novembre | 1995 | 1<sup>er</sup> février | 1996 |
+| Curaçao | 27 novembre | 2023 | 1<sup>er</sup> février | 2024 |
+| Royaume-Uni* <sup>b</sup> | 17 novembre | 1989 | 1<sup>er</sup> janvier | 1992 |
 | Saint-Marin | 28 avril | 2005 A | 1<sup>er</sup> août | 2006 |
 | Suisse | 26 avril | 2007 | 1<sup>er</sup> juillet | 2007 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention s’applique aux provinces Alberta, Colombie-Britannique, Île-du-Prince-Édouard, Manitoba, Nouveau-Brunswick, Saskatchewan, Terre-Neuve-et-Labrador, Nouvelle-Écosse et Ontario.<sup>b</sup>La Convention ne s’applique qu’au Royaume en Europe.<sup>c</sup>La Convention s’applique aussi à Akrotiri et Dhekelia (Bases britanniques de Chypre), aux Bermudes, à la Géorgie du Sud et les Îles Sandwich du Sud, à Gibraltar, à Guernesey, à l’Île de Man, aux Îles Malouines, aux Îles Turques et Caïques, aux Îles Vierges<br>britanniques, au Jersey, à Montserrat, à Sainte-Hélène et au Territoire antarctique<br>britannique. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site internet du dépositaire, du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/000066.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention s’applique aux provinces Alberta, Colombie-Britannique, Île-du-Prince-Édouard, Manitoba, Nouveau-Brunswick, Saskatchewan, Terre-Neuve-et-Labrador, Nouvelle-Écosse et Ontario.<sup>b</sup> La Convention s’applique aussi à Akrotiri et Dhekelia (Bases britanniques de Chypre), aux Bermudes, à la Géorgie du Sud et les Îles Sandwich du Sud, à Gibraltar, à Guernesey, à l’Île de Man, aux Îles Malouines, aux Îles Turques et Caïques, aux Îles Vierges<br>britanniques, au Jersey, à Montserrat, à Sainte-Hélène et au Territoire antarctique<br>britannique. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 20 déc. 2006 (RO 2007 2849).
