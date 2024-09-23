@@ -4,14 +4,14 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Secondo protocollo addizionale del 17 marzo 1978 alla Convenzione europea di estradizione"
 lang: "it"
-version: "2020-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20200915/it/xml/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20200915-it-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20240924/it/xml/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20240924-it-xml-1.xml"
 format: "akn"
 ---
 
 0.353.12
 
-RU **1985** 724; FF **1983** IV 121
+<sup></sup>RU **1985** 724; FF **1983** IV 121
 
 Traduzione
 
@@ -19,7 +19,7 @@ Secondo protocollo addizionale<br>alla Convenzione europea di estradizione
 
 Conchiuso a Strasburgo il 17 marzo 1978<br>Approvato dall’Assemblea federale il 13 dicembre 1984[^1]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 marzo 1985<br>Entrato in vigore per la Svizzera il 9 giugno 1985
 
-(Stato 15 settembre 2020)
+(Stato 24 settembre 2024)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 
@@ -156,9 +156,9 @@ Fatto a Strasburgo, il 17 marzo 1978, in francese e in inglese, i due testi face
 
 (Seguono le firme)
 
-Campo d’applicazione il 15 settembre 2020
+Campo d’applicazione il 24 settembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 maggio | 1998 | 17 agosto | 1998 |
 | Armenia | 18 dicembre | 2003 | 17 marzo | 2004 |
@@ -174,6 +174,7 @@ Campo d’applicazione il 15 settembre 2020
 | Danimarca | 7 marzo | 1983 | 5 giugno | 1983 |
 | Estonia | 28 aprile | 1997 | 27 luglio | 1997 |
 | Finlandia | 30 gennaio | 1985 A | 30 aprile | 1985 |
+| Francia* | 10 giugno | 2021 | 8 settembre | 2021 |
 | Georgia* | 15 giugno | 2001 | 13 settembre | 2001 |
 | Germania | 8 marzo | 1991 | 6 giugno | 1991 |
 | Irlanda* | 22 marzo | 2019 | 21 giugno | 2019 |
@@ -190,7 +191,7 @@ Campo d’applicazione il 15 settembre 2020
 | Paesi Bassi* | 12 gennaio | 1982 | 5 giugno | 1983 |
 | Aruba | 12 gennaio | 1982 | 5 giugno | 1983 |
 | Curaçao | 12 gennaio | 1982 | 5 giugno | 1983 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 12 gennaio | 1982 | 5 giugno | 1983 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 12 gennaio | 1982 | 5 giugno | 1983 |
 | Sint Maarten | 12 gennaio | 1982 | 5 giugno | 1983 |
 | Polonia | 15 giugno | 1993 | 13 settembre | 1993 |
 | Portogallo | 25 gennaio | 1990 | 25 aprile | 1990 |
@@ -210,12 +211,11 @@ Campo d’applicazione il 15 settembre 2020
 | Turchia* | 10 luglio | 1992 | 8 ottobre | 1992 |
 | Ucraina* | 11 marzo | 1998 | 9 giugno | 1998 |
 | Ungheria | 13 luglio | 1993 | 11 ottobre | 1993 |
-| * Riserve e dichiarazioni. |  |  |  |  |
-| Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni. Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
-Svizzera**[^3]**
+Svizzera[^3]
 
 La Svizzera dichiara di non accettare il Titolo II.
 
