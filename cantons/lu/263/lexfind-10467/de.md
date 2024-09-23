@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/237023/de"
+version: "2024-09-24"
+source: "https://www.lexfind.ch/tolv/247291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10467"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 263
 Geschäftsordnung
 für das Kantonsgericht des Kantons Luzern
 (GOKG)
-vom 26. März 2013 (Stand 1. April 2018)
+vom 26. März 2013 (Stand 24. September 2024)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf § 20 des Justizgesetzes vom 10. Mai 20101,
@@ -189,8 +189,10 @@ Für die Ausübung der Fachaufsicht (Abs. 2n) zieht die Geschäftsleitung den Pr
 § 5
 
 Präsidentenkonferenz
-Der Präsident oder die Präsidentin des Kantonsgerichtes bildet zusammen mit den Abteilungs- und Kammerpräsidien die Präsidentenkonferenz. Der Generalsekretär oder die
-Generalsekretärin wird bei Bedarf zur Beratung beigezogen.
+Der Präsident oder die Präsidentin des Kantonsgerichts bildet zusammen mit dem Vizepräsidium und den Abteilungspräsidien die Präsidentenkonferenz. Der Generalsekretär
+oder die Generalsekretärin gehört der Präsidentenkonferenz mit beratender Stimme an.
+Er oder sie kann weitere Mitarbeiterinnen und Mitarbeiter des Generalsekretariats zur
+Unterstützung beiziehen. *
 1
 
 2
@@ -214,8 +216,7 @@ Abteilungen nach Massgabe der Rechtsfrage, auf der das Schwergewicht der Entsche
 Kantonsgerichtes.
 4
 
-Mindestens zwei Präsidentinnen oder Präsidenten einer Abteilung oder einer Kammer
-können die Einberufung der Präsidentenkonferenz bewirken.
+Mindestens zwei Präsidentinnen oder Präsidenten einer Abteilung können die Einberufung der Präsidentenkonferenz bewirken. *
 
 § 6
 
@@ -238,14 +239,15 @@ b.
 die Bewilligung von Nebenbeschäftigungen von Kantonsrichterinnen und -richtern,
 c.
 den Erlass von Richtlinien über die Bestellung der Spruchkörper und die Einsetzung der Instruktionsrichterinnen und -richter,
-3
-Die Konstituierung des Gesamtgerichtes findet in der Regel nach der Gesamterneuerungswahl des Kantonsgerichtes und nach Ergänzungswahlen für den Rest der Amtsdauer statt.
 1
 
 Nr. 263
 
 5
 
+3
+
+Die Konstituierung des Gesamtgerichtes findet in der Regel nach der Gesamterneuerungswahl des Kantonsgerichtes und nach Ergänzungswahlen für den Rest der Amtsdauer statt.
 4
 
 Im Rahmen der Konstituierung bestellt das Gesamtgericht die einzelnen Abteilungen
@@ -301,15 +303,16 @@ b.
 das Controlling innerhalb der Abteilung,
 c.
 die Auswahl der Urteile und Entscheide für die Publikation.
-3
-Wo eine Abteilung in Kammern unterteilt ist, führt der Abteilungspräsident oder die
-Abteilungspräsidentin eine Kammer und behält die Gesamtverantwortung für die Abteilung. Die Abteilung wählt einen Präsidenten oder eine Präsidentin für die Führung der
-anderen Kammer. Dieser oder diese übernimmt die vom Abteilungspräsidium übertragenen Aufgaben.
 
 6
 
 Nr. 263
 
+3
+
+Wo eine Abteilung in Kammern unterteilt ist, führt der Abteilungspräsident oder die
+Abteilungspräsidentin eine Kammer und behält die Gesamtverantwortung für die Abteilung. Die Abteilung wählt einen Präsidenten oder eine Präsidentin für die Führung der
+anderen Kammer. Dieser oder diese übernimmt die vom Abteilungspräsidium übertragenen Aufgaben.
 4
 
 Die Präsidentinnen und Präsidenten werden vom amtsältesten Mitglied ihrer Abteilung
@@ -369,6 +372,12 @@ b.
 die Organisation und Informatik Gerichte (ORIG),
 c.
 der oder die Organisations- und Informatikbeauftragte (OIB),
+1
+
+Nr. 263
+
+7
+
 d.
 das Finanz- und Rechnungswesen Gerichte (FRG),
 e.
@@ -381,21 +390,13 @@ h.
 das Archiv,
 i.
 der Bereich Gebäude, Mobiliar und Material,
-1
-
-Nr. 263
-
-7
-
 j.
-
 die Sicherheit.
+2
 Die ORIG gewährleistet für das Kantonsgericht und die ihm unterstellten Gerichte und
 Dienststellen eine funktionierende Informatikinfrastruktur und die Unterstützung der
 Anwenderinnen und Anwender. Sie führt Informatik- und Organisationsprojekte nach
 den Vorgaben der Geschäftsleitung.
-2
-
 3
 
 Das FRG besorgt das Rechnungswesen des Kantonsgerichtes und die zentrale
@@ -435,6 +436,10 @@ Abteilungen und Kammern
 Das Kantonsgericht gliedert sich für die Rechtsprechung in vier Abteilungen.
 Die Abteilung kann die weitere Unterteilung in Kammern beschliessen.
 
+8
+
+Nr. 263
+
 § 13
 
 Konstituierung und Geschäftslastenausgleich
@@ -445,11 +450,6 @@ können Richterinnen oder Richter einer anderen Abteilung für die Beurteilung b
 2
 
 Als besondere Fälle gelten namentlich Ausstand, Vakanzen und rechtsgebietsübergreifende Streitsachen.
-
-8
-
-Nr. 263
-
 3
 
 Den Abteilungen werden die Fälle gemäss den §§ 14 ff. nach Rechtsgebieten zugeteilt.
@@ -493,6 +493,16 @@ n. * die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug d
 zweiten Abteilung.
 1
 
+4
+5
+
+SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 272. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 263
+
+9
+
 § 15
 
 Zweite Abteilung
@@ -505,30 +515,17 @@ c.
 Berufungsverfahren im Strafrecht,
 d.
 die übrigen Revisionen im Strafrecht,
-1
-
-4
-5
-
-SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 272. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 263
-e. *
-f.
-g. *
-h.
-i.
-
-9
-
-Rechtsmittel betreffend selbständige nachträgliche Entscheide des Gerichts (Art.
+e. * Rechtsmittel betreffend selbständige nachträgliche Entscheide des Gerichts (Art.
 363 ff. StPO6) und Beschwerden bezüglich des Vollzugs von jugendstrafrechtlichen Sanktionen (Art. 43 JStPO7),
+f.
 Verwaltungsgerichtsbeschwerden betreffend Strafvollzug,
-die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der
+g. * die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der
 ersten Abteilung,
+h.
 Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
+i.
 Entscheide, die nicht einer anderen Abteilung zugewiesen sind.
+1
 
 § 16
 
@@ -562,10 +559,6 @@ deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
 
 Beide Abteilungen bestimmen im Anschluss an die Konstituierung aus ihren Reihen
 zwei weitere Richterinnen oder Richter, die bei der Erlassprüfung eingesetzt werden.
-3
-
-Im Regelfall wirken bei der Erlassprüfung fünf Richterinnen und Richter mit. Drei davon gehören der Abteilung an, in deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
-
 6
 7
 8
@@ -582,6 +575,9 @@ SR 832.20
 
 Nr. 263
 
+3
+
+Im Regelfall wirken bei der Erlassprüfung fünf Richterinnen und Richter mit. Drei davon gehören der Abteilung an, in deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
 4
 
 Offensichtlich unbegründete oder unzulässige Prüfungsanträge können in Dreierbesetzung erledigt werden, wovon zwei der Abteilung angehören, in deren Geschäftskreis die
@@ -647,6 +643,11 @@ der Instruktionsrichterin, und zwar ab der Einsetzung (§ 25 Abs. 2) in allen Ve
 Die geteilte Verfahrensleitung obliegt nach Zuweisung des Falles zum Referat bis zu
 dessen Zirkulation dem Instruktionsrichter oder der Instruktionsrichterin, in den übrigen
 Verfahrensphasen dem Präsidenten oder der Präsidentin der Abteilung oder Kammer.
+
+Nr. 263
+
+11
+
 4
 
 Die Verfahrensleitung umfasst insbesondere die folgenden präsidialen Befugnisse
@@ -654,11 +655,6 @@ a.
 die Massnahmen nach § 22 Absätze 1 und 2,
 b.
 die Einsetzung von Ersatz- und Fachrichterinnen und -richtern (§§ 23 und 24),
-
-Nr. 263
-
-11
-
 c.
 die Leitung der Verhandlung und der Beratung (§§ 27 und 29),
 d.
@@ -955,6 +951,8 @@ Nr. 263
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 5 Abs. 1
+§ 5 Abs. 4
 § 14 Abs. 1, m.
 § 14 Abs. 1, n.
 § 15 Abs. 1, e.
@@ -962,6 +960,8 @@ Erlass
 
 Beschlussdatum
 26.03.2013
+24.09.2024
+24.09.2024
 12.03.2018
 12.03.2018
 12.03.2018
@@ -969,6 +969,8 @@ Beschlussdatum
 
 Inkrafttreten
 01.06.2013
+24.09.2024
+24.09.2024
 01.04.2018
 01.04.2018
 01.04.2018
@@ -977,12 +979,16 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 
 Fundstelle G
 G 2013 101
+G 2024-060
+G 2024-060
 G 2018-019
 G 2018-019
 G 2018-019
@@ -999,6 +1005,8 @@ Beschlussdatum
 12.03.2018
 12.03.2018
 12.03.2018
+24.09.2024
+24.09.2024
 
 Inkrafttreten
 01.06.2013
@@ -1006,6 +1014,8 @@ Inkrafttreten
 01.04.2018
 01.04.2018
 01.04.2018
+24.09.2024
+24.09.2024
 
 Element
 Erlass
@@ -1013,11 +1023,15 @@ Erlass
 § 14 Abs. 1, n.
 § 15 Abs. 1, e.
 § 15 Abs. 1, g.
+§ 5 Abs. 1
+§ 5 Abs. 4
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -1027,3 +1041,5 @@ G 2018-019
 G 2018-019
 G 2018-019
 G 2018-019
+G 2024-060
+G 2024-060
