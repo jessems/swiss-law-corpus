@@ -4,22 +4,22 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Deuxième protocole additionnel du 17 mars 1978 à la Convention européenne d'extradition"
 lang: "fr"
-version: "2020-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20200915/fr/xml/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20200915-fr-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20240924/fr/xml/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20240924-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.353.12
 
-RO **1985**724; FF **1983**IV 129
+<sup></sup>RO **1985**724; FF **1983**IV 129
 
-TTexte original
+Texte original
 
 Deuxième protocole additionnel<br>à la Convention européenne d’extradition
 
 Conclu à Strasbourg le 17 mars 1978<br>Approuvé par l’Assemblée fédérale le 13 décembre 1984[^1]<br>Instrument de ratification déposé par la Suisse le 11 mars 1985<br>Entré en vigueur pour la Suisse le 9 juin 1985
 
-(Etat le 15 septembre 2020)
+(État le 24 septembre 2024)
 
 Les États membres du Conseil de l’Europe, signataires du présent Protocole,
 
@@ -156,41 +156,41 @@ Fait à Strasbourg, le 17 mars 1978, en français et en anglais, les deux textes
 
 (Suivent les signatures)
 
-Champ d’application le 15 septembre 2020
+Champ d’application le 24 septembre 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succesion (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succesion (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 12 février | 2003 A | 13 mai | 2003 |
 | Albanie | 19 mai | 1998 | 17 août | 1998 |
 | Allemagne | 8 mars | 1991 | 6 juin | 1991 |
 | Arménie | 18 décembre | 2003 | 17 mars | 2004 |
-| Autriche<sup>*</sup> | 2 mai | 1983 | 31 juillet | 1983 |
-| Azerbaïdjan<sup>*</sup> | 28 juin | 2002 | 26 septembre | 2002 |
-| Belgique<sup>*</sup> | 18 novembre | 1997 | 16 février | 1998 |
+| Autriche* | 2 mai | 1983 | 31 juillet | 1983 |
+| Azerbaïdjan* | 28 juin | 2002 | 26 septembre | 2002 |
+| Belgique* | 18 novembre | 1997 | 16 février | 1998 |
 | Bosnie et Herzégovine | 25 avril | 2005 | 24 juillet | 2005 |
-| Bulgarie<sup>*</sup> | 17 juin | 1994 | 14 septembre | 1994 |
+| Bulgarie* | 17 juin | 1994 | 14 septembre | 1994 |
 | Chypre | 13 avril | 1984 | 12 juillet | 1984 |
-| Corée (Sud)<sup>*</sup> | 29 septembre | 2011 A | 29 décembre | 2011 |
+| Corée (Sud)* | 29 septembre | 2011 A | 29 décembre | 2011 |
 | Croatie | 25 janvier | 1995 A | 25 avril | 1995 |
 | Danemark | 7 mars | 1983 | 5 juin | 1983 |
-| Espagne<sup>*</sup> | 11 mars | 1985 | 9 juin | 1985 |
+| Espagne* | 11 mars | 1985 | 9 juin | 1985 |
 | Estonie | 28 avril | 1997 | 27 juillet | 1997 |
 | Finlande | 30 janvier | 1985 A | 30 avril | 1985 |
-| Géorgie<sup>*</sup> | 15 juin | 2001 | 13 septembre | 2001 |
+| France* | 10 juin | 2021 | 8 septembre | 2021 |
+| Géorgie* | 15 juin | 2001 | 13 septembre | 2001 |
 | Hongrie | 13 juillet | 1993 | 11 octobre | 1993 |
-| Irlande<sup>*</sup> | 22 mars | 2019 | 21 juin | 2019 |
+| Irlande* | 22 mars | 2019 | 21 juin | 2019 |
 | Islande | 20 juin | 1984 | 18 septembre | 1984 |
 | Italie | 23 janvier | 1985 | 23 avril | 1985 |
-| Lettonie<sup>*</sup> | 2 mai | 1997 | 31 juillet | 1997 |
+| Lettonie* | 2 mai | 1997 | 31 juillet | 1997 |
 | Lituanie | 20 juin | 1995 | 18 septembre | 1995 |
 | Macédoine du Nord | 28 juillet | 1999 | 26 octobre | 1999 |
-| Malte<sup>*</sup> | 20 novembre | 2000 | 18 février | 2001 |
+| Malte* | 20 novembre | 2000 | 18 février | 2001 |
 | Moldova | 27 juin | 2001 | 25 septembre | 2001 |
-| Monaco<sup>*</sup> | 30 janvier | 2009 | 1<sup>er</sup> mai | 2009 |
+| Monaco* | 30 janvier | 2009 | 1<sup>er</sup> mai | 2009 |
 | Monténégro | 6 juin | 2006 S | 6 juin | 2006 |
-| Norvège<sup>*</sup> | 11 décembre | 1986 | 11 mars | 1987 |
-| Pays-Bas<sup>*</sup> | 12 janvier | 1982 | 5 juin | 1983 |
-| Antilles néerlandaises | 12 janvier | 1982 | 5 juin | 1983 |
+| Norvège* | 11 décembre | 1986 | 11 mars | 1987 |
+| Pays-Bas* | 12 janvier | 1982 | 5 juin | 1983 |
 | Aruba | 12 janvier | 1982 | 5 juin | 1983 |
 | Curaçao | 12 janvier | 1982 | 5 juin | 1983 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 12 janvier | 1982 | 5 juin | 1983 |
@@ -199,19 +199,19 @@ Champ d’application le 15 septembre 2020
 | Portugal | 25 janvier | 1990 | 25 avril | 1990 |
 | République tchèque | 19 novembre | 1996 | 17 février | 1997 |
 | Roumanie | 10 septembre | 1997 | 9 décembre | 1997 |
-| Royaume-Uni<sup>*</sup> | 8 mars | 1994 | 6 juin | 1994 |
+| Royaume-Uni* | 8 mars | 1994 | 6 juin | 1994 |
 | Gibraltar | 29 juillet | 2019 | 27 octobre | 2019 |
-| Guernesey<sup>*</sup> | 25 avril | 2003 | 25 avril | 2003 |
-| Île de Man<sup>*</sup> | 25 avril | 2003 | 25 avril | 2003 |
-| Russie<sup>*</sup> | 10 décembre | 1999 | 9 mars | 2000 |
+| Guernesey* | 25 avril | 2003 | 25 avril | 2003 |
+| Île de Man* | 25 avril | 2003 | 25 avril | 2003 |
+| Russie* | 10 décembre | 1999 | 9 mars | 2000 |
 | Serbie | 23 juin | 2003 A | 21 septembre | 2003 |
 | Slovaquie | 23 septembre | 1996 | 22 décembre | 1996 |
 | Slovénie | 16 février | 1995 | 17 mai | 1995 |
 | Suède | 13 juin | 1979 | 5 juin | 1983 |
-| Suisse<sup>*</sup> | 11 mars | 1985 | 9 juin | 1985 |
-| Turquie<sup>*</sup> | 10 juillet | 1992 | 8 octobre | 1992 |
-| Ukraine<sup>*</sup> | 11 mars | 1998 | 9 juin | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Suisse* | 11 mars | 1985 | 9 juin | 1985 |
+| Turquie* | 10 juillet | 1992 | 8 octobre | 1992 |
+| Ukraine* | 11 mars | 1998 | 9 juin | 1998 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
