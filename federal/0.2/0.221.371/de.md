@@ -4,8 +4,8 @@ sr: "0.221.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/375"
 title: "Übereinkommen vom 1. Juli 1985 über das auf Trusts anzuwendende Recht und über ihre Anerkennung"
 lang: "de"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20200505/de/xml/fedlex-data-admin-ch-eli-cc-2007-375-20200505-de-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20240924/de/xml/fedlex-data-admin-ch-eli-cc-2007-375-20240924-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. April 2007
 
 In Kraft getreten für die Schweiz am 1. Juli 2007
 
-(Stand am 5. Mai 2020)
+(Stand am 24. September 2024)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -267,7 +267,7 @@ Geschehen in Den Haag am 1. Juli 1985 in englischer und französischer Sprache, 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Mai 2020
+Geltungsbereich am 24. September 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -280,16 +280,16 @@ Geltungsbereich am 5. Mai 2020
 | Luxemburg* | 16. Oktober | 2003 | 1. Januar | 2004 |
 | Malta | 7. Dezember | 1994 B | 1. März | 1996 |
 | Monaco* | 1. Juni | 2007 B | 1. September | 2008 |
-| Niederlande <sup>b</sup> | 28. November | 1995 | 1. Februar | 1996 |
+| Niederlande | 28. November | 1995 | 1. Februar | 1996 |
+| Curaçao | 27. November | 2023 | 1. Februar | 2024 |
 | Panama | 30. August | 2017 B | 1. Dezember | 2018 |
 | San Marino | 28. April | 2005 B | 1. August | 2006 |
 | Schweiz | 26. April | 2007 | 1. Juli | 2007 |
-| Vereinigtes Königreich* <sup>c</sup> | 17. November | 1989 | 1. Januar | 1992 |
+| Vereinigtes Königreich* <sup>b</sup> | 17. November | 1989 | 1. Januar | 1992 |
 | Zypern* | 15. März | 2017 | 1. Juni | 2017 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net/ > Français > Instruments > Conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Das Übereinkommen gilt für die Provinzen Alberta, Britisch-Kolumbien, Manitoba, Neubraunschweig, Neufundland und Labrador, Neuschottland, Prinz-Edouard-Insel, Saskatchewan und Ontario. |  |  |  |  |
-| <sup>b</sup> Das Übereinkommen gilt nur für das Königreich in Europa. |  |  |  |  |
-| <sup>c</sup> Das Übereinkommen gilt auch für Akrotiri und Dhekelia, Bermudas, Südgeorgien und Südliche Sandwichinsel, Gibraltar, Guernsey, Insel Man, Falklandinseln, Turks-und-Caicosinseln, Britische Jungferninseln, Jersey, Montserrat, St. Helena und das Britische Antarktis-Territorium. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite des Depositars, des Ministeriums für Auswärtige Angelegenheiten des Königreichs der Niederlande: <br>https://treatydatabase.overheid.nl/en/Treaty/Details/000066.html eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Das Übereinkommen gilt für die Provinzen Alberta, Britisch-Kolumbien, Manitoba, Neubraunschweig, Neufundland und Labrador, Neuschottland, Prinz-Eduard-Insel, Saskatchewan und Ontario. |  |  |  |  |
+| <sup>b</sup> Das Übereinkommen gilt auch für Akrotiri und Dhekelia, Bermudas, Südgeorgien und Südliche Sandwichinsel, Gibraltar, Guernsey, Insel Man, Falklandinseln, Turks-und-Caicosinseln, Britische Jungferninseln, Jersey, Montserrat, St. Helena und das Britische Antarktis-Territorium. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 20. Dez. 2006 (AS 2007 2849).
