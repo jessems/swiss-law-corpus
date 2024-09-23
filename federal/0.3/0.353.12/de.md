@@ -4,8 +4,8 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Zweites Zusatzprotokoll vom 17. März 1978 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2020-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20200915/de/xml/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20200915-de-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20240924/de/xml/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20240924-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Zweites Zusatzprotokoll<br>zum Europäischen Auslieferungsübereinkommen
 
 Abgeschlossen in Strassburg am 17. März 1978 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1984[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985 <br>In Kraft getreten für die Schweiz am 9. Juni 1985
 
-(Stand am 15. September 2020)
+(Stand am 24. September 2024)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 
@@ -109,7 +109,9 @@ Artikel 12 Absatz 1 des Übereinkommens wird durch folgende Bestimmungen ersetzt
 
 <sup>1.</sup> Die von einem Staat zu einer Bestimmung des Übereinkommens angebrachten Vorbehalte finden auch auf dieses Protokoll Anwendung, sofern dieser Staat bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde keine anderslautende Absicht zum Ausdruck bringt.
 
-<sup>2.</sup> Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er sich das Recht vorbehält,
+<sup>2.</sup>
+
+Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er sich das Recht vorbehält:
 
 - a. Kapitel I nicht anzunehmen;
 - b. Kapitel II nicht oder nur hinsichtlich bestimmter in Artikel 2 bezeichneter strafbarer Handlungen oder Kategorien von strafbaren Handlungen anzunehmen;
@@ -137,7 +139,7 @@ Das Europäische Komitee für Strafrechtsfragen des Europarats wird die Durchfü
 
 ###### Art. 12
 
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und jedem Staat, der dem Übereinkommen beigetreten ist,
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und jedem Staat, der dem Übereinkommen beigetreten ist:
 
 - a. jede Unterzeichnung dieses Protokolls;
 - b. jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
@@ -154,7 +156,7 @@ Geschehen zu Strassburg am 17. März 1978 in englischer und französischer Sprac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 15. September 2020
+Geltungsbereich am 24. September 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B)<br>Nachfolge- erklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -168,6 +170,7 @@ Geltungsbereich am 15. September 2020
 | Deutschland | 8. März | 1991 | 6. Juni | 1991 |
 | Estland | 28. April | 1997 | 27. Juli | 1997 |
 | Finnland | 30. Januar | 1985 B | 30. April | 1985 |
+| Frankreich* | 10. Juni | 2021 | 8. September | 2021 |
 | Georgien* | 15. Juni | 2001 | 13. September | 2001 |
 | Irland<sup>*</sup> | 22. März | 2019 | 21. Juni | 2019 |
 | Island | 20. Juni | 1984 | 18. September | 1984 |
@@ -208,12 +211,11 @@ Geltungsbereich am 15. September 2020
 | Guernsey* | 25. April | 2003 | 25. April | 2003 |
 | Insel Man* | 25. April | 2003 | 25. April | 2003 |
 | Zypern | 13. April | 1984 | 12. Juli | 1984 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-Schweiz**[^3]**
+Schweiz[^3]
 
 Die Schweiz erklärt, Kapitel II nicht anzunehmen.
 
