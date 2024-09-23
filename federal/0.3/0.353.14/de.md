@@ -4,8 +4,8 @@ sr: "0.353.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/607"
 title: "Viertes Zusatzprotokoll vom 20. September 2012 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/607/20200511/de/xml/fedlex-data-admin-ch-eli-cc-2016-607-20200511-de-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/607/20240924/de/xml/fedlex-data-admin-ch-eli-cc-2016-607-20240924-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Juli 2016
 
 In Kraft getreten für die Schweiz am 1. November 2016
 
-(Stand am 11. Mai 2020)
+(Stand am 24. September 2024)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 
@@ -112,7 +112,7 @@ Die ersuchte Vertragspartei kann dieser Beschränkung jederzeit widersprechen, w
 
 Der Wortlaut des Artikels 15 des Übereinkommens wird zu dessen Absatz 1 und durch einen Absatz 2 mit folgendem Wortlaut ergänzt:
 
-<sup>2.</sup> Die ersuchte Vertragspartei trifft die Entscheidung über die in Absatz 1 vorgesehene Zustimmung so bald wie möglich und innerhalb von höchstens 90 Tagen nach Eingehen des Ersuchens um Zustimmung und gegebenenfalls der in Artikel 12 Absatz 2 erwähnten Unterlagen. Ist es der ersuchten Vertragspartei nicht möglich, die in diesem Absatz vorgesehene Frist einzuhalten, so unterrichtet sie die ersuchende Vertragspartei hiervon und gibt die Gründe für die Verzögerung und die Zeit an, die voraussichtlich benötigt wird, um die Entscheidung zu treffen.»
+«2. Die ersuchte Vertragspartei trifft die Entscheidung über die in Absatz 1 vorgesehene Zustimmung so bald wie möglich und innerhalb von höchstens 90 Tagen nach Eingehen des Ersuchens um Zustimmung und gegebenenfalls der in Artikel 12 Absatz 2 erwähnten Unterlagen. Ist es der ersuchten Vertragspartei nicht möglich, die in diesem Absatz vorgesehene Frist einzuhalten, so unterrichtet sie die ersuchende Vertragspartei hiervon und gibt die Gründe für die Verzögerung und die Zeit an, die voraussichtlich benötigt wird, um die Entscheidung zu treffen.»
 
 ###### Art. 5 Durchlieferung
 
@@ -230,14 +230,17 @@ Geschehen zu Wien am 20. September 2012 in englischer und französischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. Mai 2020
+Geltungsbereich am 24. September 2024
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 14. August | 2013 | 1. Juni | 2014 |
+| Aserbaidschan* | 10. Januar | 2023 | 1. Mai | 2023 |
+| Frankreich* | 10. Juni | 2021 | 1. Oktober | 2021 |
 | Italien<sup>*</sup> | 30. August | 2019 | 1. Dezember | 2019 |
 | Lettland<sup>*</sup> | 24. Februar | 2014 | 1. Juni | 2014 |
 | Österreich | 1. Februar | 2016 | 1. Juni | 2016 |
+| Portugal | 28. Juli | 2021 | 1. November | 2021 |
 | Russland<sup>*</sup> | 29. Mai | 2017 | 1. September | 2017 |
 | Schweiz<sup>*</sup> | 15. Juli | 2016 | 1. November | 2016 |
 | Serbien | 10. Januar | 2014 | 1. Juni | 2014 |
@@ -246,7 +249,7 @@ Geltungsbereich am 11. Mai 2020
 | Ukraine<sup>*</sup> | 13. November | 2018 | 1. März | 2019 |
 | Vereinigtes Königreich<sup>*</sup> | 23. September | 2014 | 1. Januar | 2015 |
 | Gibraltar | 29. Juli | 2019 | 27. Oktober | 2019 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 

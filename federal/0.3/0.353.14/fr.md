@@ -4,28 +4,22 @@ sr: "0.353.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/607"
 title: "Quatrième Protocole additionnel du 20 septembre 2012 à la Convention européenne d'extradition"
 lang: "fr"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/607/20200511/fr/xml/fedlex-data-admin-ch-eli-cc-2016-607-20200511-fr-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/607/20240924/fr/xml/fedlex-data-admin-ch-eli-cc-2016-607-20240924-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.353.14
 
-RO **2016** 3591; FF **2015** 3567
+<sup></sup>RO **2016** 3591; FF **2015** 3567
 
-*Texte original*
+Texte original
 
 Quatrième Protocole <br>additionnel à la Convention européenne d’extradition
 
-Conclu à Vienne le 20 septembre 2012
+Conclu à Vienne le 20 septembre 2012<br>Approuvé par l’Assemblée fédérale le 18 mars 2016[^1]<br>Instrument de ratification déposé par la Suisse le 15 juillet 2016<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 2016
 
-Approuvé par l’Assemblée fédérale le 18 mars 2016[^1]
-
-Instrument de ratification déposé par la Suisse le 15 juillet 2016
-
-Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 2016
-
-(Etat le 11 mai 2020)
+(État le 24 septembre 2024)
 
 Les États membres du Conseil de l’Europe, signataires du présent Protocole,
 
@@ -230,23 +224,26 @@ Fait à Vienne, le 20 septembre 2012, en français et en anglais, les deux texte
 
 (Suivent les signatures)
 
-Champ d’application le 11 mai 2020
+Champ d’application le 24 septembre 2024
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 14 août | 2013 | 1<sup>er</sup> juin | 2014 |
 | Autriche | 1<sup>er</sup> février | 2016 | 1<sup>er</sup> juin | 2016 |
-| Italie<sup>*</sup> | 30 août | 2019 | 1<sup>er</sup> décembre | 2019 |
-| Lettonie<sup>*</sup> | 24 février | 2014 | 1<sup>er</sup> juin | 2014 |
-| Royaume-Uni<sup>*</sup> | 23 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
+| Azerbaïdjan* | 10 janvier | 2023 | 1<sup>er</sup> mai | 2023 |
+| France* | 10 juin | 2021 | 1<sup>er</sup> octobre | 2021 |
+| Italie* | 30 août | 2019 | 1<sup>er</sup> décembre | 2019 |
+| Lettonie* | 24 février | 2014 | 1<sup>er</sup> juin | 2014 |
+| Portugal | 28 juillet | 2021 | 1<sup>er</sup> novembre | 2021 |
+| Royaume-Uni* | 23 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
 | Gibraltar | 29 juillet | 2019 | 27 octobre | 2019 |
-| Russie<sup>*</sup> | 29 mai | 2017 | 1<sup>er</sup> septembre | 2017 |
+| Russie* | 29 mai | 2017 | 1<sup>er</sup> septembre | 2017 |
 | Serbie | 10 janvier | 2014 | 1<sup>er</sup> juin | 2014 |
-| Slovénie<sup>*</sup> | 3 juin | 2015 | 1<sup>er</sup> octobre | 2015 |
-| Suisse<sup>*</sup> | 15 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
-| Turquie<sup>*</sup> | 11 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
-| Ukraine<sup>*</sup> | 13 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Slovénie* | 3 juin | 2015 | 1<sup>er</sup> octobre | 2015 |
+| Suisse* | 15 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
+| Turquie* | 11 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
+| Ukraine* | 13 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations et réserves
 
