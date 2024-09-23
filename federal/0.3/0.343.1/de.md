@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Zusatzprotokoll vom 18. Dezember 1997 zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200505/de/xml/fedlex-data-admin-ch-eli-cc-2004-648-20200505-de-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20240924/de/xml/fedlex-data-admin-ch-eli-cc-2004-648-20240924-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 18. Juni 2004
 
 In Kraft getreten für die Schweiz am 1. Oktober 2004
 
-(Stand am 5. Mai 2020)
+(Stand am 24. September 2024)
 
 Präambel
 
@@ -66,7 +66,9 @@ Zur Anwendung dieses Artikels stellt der Urteilsstaat dem Vollstreckungsstaat Fo
 - a) eine Erklärung, aus der die Meinung der verurteilten Person zu ihrer vorgesehenen Überstellung hervorgeht, und
 - b) eine Abschrift der Ausweisungs‑ oder Abschiebungsanordnung oder einer sonstigen Anordnung, die bewirkt, dass die verurteilte Person nach der Entlassung aus der Haft nicht mehr im Hoheitsgebiet des Urteilsstaats bleiben darf.
 
-<sup>4.</sup> Eine nach diesem Artikel überstellte Person darf wegen einer anderen vor der Überstellung begangenen Handlung als derjenigen, die der zu vollstreckenden Sanktion zugrunde liegt, nur dann verfolgt, abgeurteilt, zur Vollstreckung einer Strafe oder sichernden Massnahme[^5] in Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden,
+<sup>4.</sup>
+
+Eine nach diesem Artikel überstellte Person darf wegen einer anderen vor der Überstellung begangenen Handlung als derjenigen, die der zu vollstreckenden Sanktion zugrunde liegt, nur dann verfolgt, abgeurteilt, zur Vollstreckung einer Strafe oder sichernden Massnahme[^5] in Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden:
 
 - a) wenn der Urteilsstaat dies genehmigt; zu diesem Zweck ist ein Ersuchen zu stellen, dem alle zweckdienlichen Unterlagen und ein gerichtliches Protokoll über alle Erklärungen der verurteilten Person beizufügen sind. Die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre;
 - b) wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das Hoheitsgebiet des Vollstreckungsstaats innerhalb von 45 Tagen nach ihrer endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen dieses Gebiets dorthin zurückgekehrt ist.
@@ -113,7 +115,7 @@ Dieses Protokoll ist auf die Vollstreckung von Sanktionen anwendbar, die vor ode
 
 ###### Art. 9 Notifikationen
 
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats, jedem Unterzeichner, jeder Vertragspartei und jedem anderen Staat, der eingeladen worden ist, dem Übereinkommen beizutreten,
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats, jedem Unterzeichner, jeder Vertragspartei und jedem anderen Staat, der eingeladen worden ist, dem Übereinkommen beizutreten:
 
 - a) jede Unterzeichnung;
 - b) jede Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde;
@@ -126,7 +128,7 @@ Geschehen zu Strassburg am 18. Dezember 1997 in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Mai 2020
+Geltungsbereich am 24. September 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -142,6 +144,7 @@ Geltungsbereich am 5. Mai 2020
 | Heiliger Stuhl | 15. Januar | 2019 B | 1. Mai | 2019 |
 | Irland* | 13. Dezember | 2006 | 1. April | 2007 |
 | Island | 25. Mai | 2000 | 1. September | 2000 |
+| Italien* | 15. Juni | 2021 | 1. Oktober | 2021 |
 | Kroatien | 10. Oktober | 2008 | 1. Februar | 2009 |
 | Lettland | 2. Juni | 2005 | 1. Oktober | 2005 |
 | Liechtenstein | 13. Mai | 2003 | 1. September | 2003 |
@@ -155,6 +158,7 @@ Geltungsbereich am 5. Mai 2020
 | Norwegen | 25. September | 2000 | 1. Januar | 2001 |
 | Österreich | 7. Dezember | 2000 | 1. April | 2001 |
 | Polen | 1. Februar | 2000 | 1. Juni | 2000 |
+| Portugal | 11. Juli | 2023 | 1. November | 2023 |
 | Rumänien* | 7. Dezember | 2001 | 1. April | 2002 |
 | Russland* | 28. August | 2007 | 1. Dezember | 2007 |
 | San Marino | 25. Juni | 2004 | 1. Oktober | 2004 |
@@ -169,7 +173,7 @@ Geltungsbereich am 5. Mai 2020
 | Ungarn | 4. Mai | 2001 | 1. September | 2001 |
 | Vereinigtes Königreich<sup>*</sup> | 17. Juli | 2009 | 1. November | 2009 |
 | Zypern | 1. Juni | 2001 | 1. Oktober | 2001 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 19. Dez. 2003 (AS 2004 4161)
 [^2]: SR 0.343
