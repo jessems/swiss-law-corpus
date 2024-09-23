@@ -3,138 +3,96 @@ jurisdiction: "NE"
 number: "151.107"
 title: "Règlement de fonctionnement de la commission des affaires extérieures"
 lang: "fr"
-version: "2013-09-03"
-source: "https://www.lexfind.ch/tolv/225996/fr"
+version: "2024-09-24"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/151.107.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10127"
-format: "pdf"
+format: "portal-html"
 ---
 
-151.107
-18
-janvier
-2005
+18 janvier 2005
 
-Règlement de fonctionnement
-de la commission des affaires extérieures
+Règlement de fonctionnement<br>de la commission des affaires extérieures
 
-Etat au
-3 septembre 2013
+[^1]
 
-La commission des affaires extérieures du Grand Conseil de la République et
-Canton de Neuchâtel,
-vu l'article 66, alinéa 4 de la loi d'organisation du Grand Conseil (OGC), du 30
-octobre 20121);
+Etat au<br>24 septembre 2024
+
+La commission des affaires extérieures du Grand Conseil de la République et Canton de Neuchâtel,
+
+vu l'article 66, alinéa 4 de la loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012[^2];
+
 après consultation du Conseil d'Etat,
+
 se donne le règlement de fonctionnement suivant:
 
-Bureau
+###### Article premier[^3] Bureau
 
-Article premier2) 1Le bureau est formé de la présidente ou du président, de
-la vice-présidente ou du vice-président ainsi que du membre rapporteur
-général.
-2
+<sup>1</sup> Le bureau est formé de la présidente ou du président, de la vice-présidente ou du vice-président ainsi que du membre rapporteur général.
 
-Sous réserve des dispositions qui suivent, le bureau de la commission se
-prononce sur toute question d'organisation interne de la commission.
-Membre
-rapporteur
+<sup>2</sup> Sous réserve des dispositions qui suivent, le bureau de la commission se prononce sur toute question d'organisation interne de la commission.
 
-Art. 1a3) 1La commission désigne un membre rapporteur général au début de
-la législature.
-2
+###### Art. 1a[^4] Membre rapporteur
 
-Elle peut désigner un autre membre comme rapporteur pour des objets
-spécifiques.
-Séances
+<sup>1</sup> La commission désigne un membre rapporteur général au début de la législature.
 
-Art. 2 1La commission se réunit selon les besoins, mais au moins quatre fois
-par année.
-2
+<sup>2</sup> Elle peut désigner un autre membre comme rapporteur pour des objets spécifiques.
 
-Elle est convoquée à l'initiative de sa présidence ou à la demande de son
-bureau, d'un tiers de ses membres ou du Conseil d'Etat.
-3
+<sup>3</sup> Dans le cadre des rapports de la commission des affaires extérieures relatifs à l’examen des rapports annuels des commissions interparlementaires traités sans débat au Grand Conseil, l’indemnité de rapporteur-e n’est pas majorée.
 
-Les séances de la commission ne sont pas publiques.
+###### Art. 2 Séances
 
-4
+<sup>1</sup> La commission se réunit selon les besoins, mais au moins quatre fois par année.
 
-La commission décide de l'information qu'elle entend donner à des tiers sur
-ses travaux.
-Décisions
+<sup>2</sup> Elle est convoquée à l'initiative de sa présidence ou à la demande de son bureau, d'un tiers de ses membres ou du Conseil d'Etat.
 
-Art. 3
+<sup>3</sup> Les séances de la commission ne sont pas publiques.
 
-1
+<sup>4</sup> La commission décide de l'information qu'elle entend donner à des tiers sur ses travaux.
 
-La commission délibère et prend ses décisions en séance.
+###### Art. 3 Décisions
 
-2
+<sup>1</sup> La commission délibère et prend ses décisions en séance.
 
-A l'initiative de sa présidence, elle peut aussi prendre ses décisions par voie
-de circulation, si aucun membre ne demande une délibération en séance.
-Délégations
+<sup>2</sup> A l'initiative de sa présidence, elle peut aussi prendre ses décisions par voie de circulation, si aucun membre ne demande une délibération en séance.
 
-Art. 4 1La commission peut nommer des délégations chargées d'un mandat
-particulier.
-2
+###### Art. 4 Délégations
 
-Elle définit leur fonctionnement dans un règlement ad hoc.
+<sup>1</sup> La commission peut nommer des délégations chargées d'un mandat particulier.
 
-FO 2005 No 8
-1) RSN 151.10. Teneur selon A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
-2) Teneur selon A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
-3) Introduit par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
+<sup>2</sup> Elle définit leur fonctionnement dans un règlement ad hoc.
 
-1
+###### Art. 5 et Art. 6[^5]
 
-151.107
-Art. 5 et Art. 64)
-Courrier et
-informations
+###### Art. 7 Courrier et informations
 
-Art. 7 1Le courrier adressé à la commission est transmis de suite à sa
-présidence. Celle-ci en informe sans délai le bureau du Grand Conseil et en
-donne connaissance aux autres membres de la commission à la prochaine
-séance.
-2
+<sup>1</sup> Le courrier adressé à la commission est transmis de suite à sa présidence. Celle-ci en informe sans délai le bureau du Grand Conseil et en donne connaissance aux autres membres de la commission à la prochaine séance.
 
-La présidence informe le bureau du Grand Conseil de ses contacts et en fait
-rapport à la commission.
-Art. 85)
-Représentants des Art. 96) 1En règle générale, assistent aux séances de la commission, avec
-services de l'Etat voix consultative:
+<sup>2</sup> La présidence informe le bureau du Grand Conseil de ses contacts et en fait rapport à la commission.
 
-a) une personne déléguée aux affaires extérieures,
-b) une personne représentant le service juridique.
-2
+###### Art. 8[^6]
 
-La commission peut demander la participation ponctuelle à ses séances des
-membres de l'administration cantonale dont elle estime la présence nécessaire
-ou souhaitable.
-Art. 107)
-Entrée en vigueur
-et publication
+###### Art. 9[^7] Représentants des services de l'Etat
 
-Art. 11
+<sup>1</sup> En règle générale, assistent aux séances de la commission, avec voix consultative:
 
-1
+- a) une personne déléguée aux affaires extérieures,
+- b) une personne représentant le service juridique.
 
-Le présent règlement entre en vigueur immédiatement.
+<sup>2</sup> La commission peut demander la participation ponctuelle à ses séances des membres de l'administration cantonale dont elle estime la présence nécessaire ou souhaitable.
 
-2
+###### Art. 10[^8]
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 11 Entrée en vigueur et publication
 
-4)
-5)
-6)
-7)
+<sup>1</sup> Le présent règlement entre en vigueur immédiatement.
 
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Abrogés par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
-Abrogé par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
-Teneur selon A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
-Abrogé par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
+[^1]: FO 2005 No 8
+[^2]: RSN 151.10. Teneur selon A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
+[^3]: Teneur selon A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
+[^4]: Introduit par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat et modifiié par A du 24 septembre 2024 (FO 2024 N° 40) avec effet immédiat
+[^5]: Abrogés par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
+[^6]: Abrogé par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
+[^7]: Teneur selon A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
+[^8]: Abrogé par A du 3 septembre 2013 (FO 2014 N° 31) avec effet immédiat
