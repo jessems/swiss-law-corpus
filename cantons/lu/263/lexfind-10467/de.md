@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 lang: "de"
-version: "2018-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/3249/show_as_json"
+version: "2024-09-24"
+source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/4277/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10467"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung<br>für das Kantonsgericht des Kantons Luzern
 
 (GOKG)
 
-vom 26.03.2013 (Stand 01.04.2018)
+vom 26.03.2013 (Stand 24.09.2024)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -96,7 +96,7 @@ beschliesst:
 
 ###### § 5 Präsidentenkonferenz
 
-<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes bildet zusammen mit den Abteilungs- und Kammerpräsidien die Präsidentenkonferenz. Der Generalsekretär oder die Generalsekretärin wird bei Bedarf zur Beratung beigezogen.
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichts bildet zusammen mit dem Vizepräsidium und den Abteilungspräsidien die Präsidentenkonferenz. Der Generalsekretär oder die Generalsekretärin gehört der Präsidentenkonferenz mit beratender Stimme an. Er oder sie kann weitere Mitarbeiterinnen und Mitarbeiter des Generalsekretariats zur Unterstützung beiziehen. \*
 
 <sup>2</sup> Die Präsidentenkonferenz ist zuständig für
 
@@ -108,7 +108,7 @@ beschliesst:
 
 <sup>3</sup> Im Fall von Absatz 2b entscheiden die Präsidentinnen und Präsidenten der betroffenen Abteilungen nach Massgabe der Rechtsfrage, auf der das Schwergewicht der Entscheidung liegt. Bei Stimmenparität entscheidet der Präsident oder die Präsidentin des Kantonsgerichtes.
 
-<sup>4</sup> Mindestens zwei Präsidentinnen oder Präsidenten einer Abteilung oder einer Kammer können die Einberufung der Präsidentenkonferenz bewirken.
+<sup>4</sup> Mindestens zwei Präsidentinnen oder Präsidenten einer Abteilung können die Einberufung der Präsidentenkonferenz bewirken. \*
 
 ###### § 6 Gesamtgericht: Zuständigkeit
 
@@ -484,6 +484,8 @@ G 2013 101
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.03.2013 | 01.06.2013 | Erstfassung | G 2013 101 |
+| § 5 Abs. 1 | 24.09.2024 | 24.09.2024 | geändert | G 2024-060 |
+| § 5 Abs. 4 | 24.09.2024 | 24.09.2024 | geändert | G 2024-060 |
 | § 14 Abs. 1, m. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
 | § 14 Abs. 1, n. | 12.03.2018 | 01.04.2018 | eingefügt | G 2018-019 |
 | § 15 Abs. 1, e. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
@@ -498,6 +500,8 @@ G 2013 101
 | 12.03.2018 | 01.04.2018 | § 14 Abs. 1, n. | eingefügt | G 2018-019 |
 | 12.03.2018 | 01.04.2018 | § 15 Abs. 1, e. | geändert | G 2018-019 |
 | 12.03.2018 | 01.04.2018 | § 15 Abs. 1, g. | geändert | G 2018-019 |
+| 24.09.2024 | 24.09.2024 | § 5 Abs. 1 | geändert | G 2024-060 |
+| 24.09.2024 | 24.09.2024 | § 5 Abs. 4 | geändert | G 2024-060 |
 
 [^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
