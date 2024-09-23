@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocollo addizionale del 18 dicembre 1997 alla Convenzione sul trasferimento dei condannati"
 lang: "it"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200505/it/xml/fedlex-data-admin-ch-eli-cc-2004-648-20200505-it-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20240924/it/xml/fedlex-data-admin-ch-eli-cc-2004-648-20240924-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo addizionale<br>alla Convenzione sul trasferimento dei condannati
 
-Concluso a Strasburgo il 18 dicembre 1997
+Concluso a Strasburgo il 18 dicembre 1997<br>Approvato dall’Assemblea federale il 19 dicembre 2003[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 18 giugno 2004<br>Entrato in vigore per la Svizzera il 1° ottobre 2004
 
-Approvato dall’Assemblea federale il 19 dicembre 2003[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 18 giugno 2004
-
-Entrato in vigore per la Svizzera il 1° ottobre 2004
-
-(Stato 5 maggio 2020)
+(Stato 24 settembre 2024)
 
 *Preambolo*
 
@@ -132,9 +126,9 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 5 maggio 2020
+Campo d’applicazione il 24 settembre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 7 dicembre | 2000 | 1° aprile | 2001 |
 | Belgio<sup>*</sup> | 26 maggio | 2005 | 1° settembre | 2005 |
@@ -151,6 +145,7 @@ Campo d’applicazione il 5 maggio 2020
 | Grecia | 13 settembre | 2005 | 1° gennaio | 2006 |
 | Irlanda<sup>*</sup> | 13 dicembre | 2006 | 1° aprile | 2007 |
 | Islanda | 25 maggio | 2000 | 1° settembre | 2000 |
+| Italia* | 15 giugno | 2021 | 1° ottobre | 2021 |
 | Lettonia | 2 giugno | 2005 | 1° ottobre | 2005 |
 | Liechtenstein | 13 maggio | 2003 | 1° settembre | 2003 |
 | Lituania | 31 gennaio | 2001 | 1° maggio | 2001 |
@@ -162,6 +157,7 @@ Campo d’applicazione il 5 maggio 2020
 | Norvegia | 25 settembre | 2000 | 1° gennaio | 2001 |
 | Paesi Bassi<sup>*</sup> | 18 giugno | 2002 | 1° ottobre | 2002 |
 | Polonia | 1° febbraio | 2000 | 1° giugno | 2000 |
+| Portogallo | 11 luglio | 2023 | 1° novembre | 2023 |
 | Regno Unito<sup>*</sup> | 17 luglio | 2009 | 1° novembre | 2009 |
 | Romania<sup>*</sup> | 7 dicembre | 2001 | 1° aprile | 2002 |
 | Russia<sup>*</sup> | 28 agosto | 2007 | 1° dicembre | 2007 |
@@ -175,7 +171,7 @@ Campo d’applicazione il 5 maggio 2020
 | Turchia<sup>*</sup> | 2 maggio | 2016 | 1° settembre | 2016 |
 | Ucraina<sup>*</sup> | 1° luglio | 2003 | 1° novembre | 2003 |
 | Ungheria | 4 maggio | 2001 | 1° settembre | 2001 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 19 dic. 2003 (RU 2004 4161).
 [^2]: RS 0.343

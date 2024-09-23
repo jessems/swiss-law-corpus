@@ -4,28 +4,22 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocole additionnel du 18 décembre 1997 à la Convention sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200505/fr/xml/fedlex-data-admin-ch-eli-cc-2004-648-20200505-fr-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20240924/fr/xml/fedlex-data-admin-ch-eli-cc-2004-648-20240924-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.343.1
 
-RO **2004** 4307; FF **2002** 4036
+<sup></sup>RO **2004** 4307; FF **2002** 4036
 
 Texte original
 
 Protocole additionnel<br>à la Convention sur le transfèrement<br>des personnes condamnées
 
-Conclu à Strasbourg le 18 décembre 1997
+Conclu à Strasbourg le 18 décembre 1997<br>Approuvé par l’Assemblée fédérale le 19 décembre 2003[^1]<br>Instrument de ratification déposé par la Suisse le 18 juin 2004<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> octobre 2004
 
-Approuvé par l’Assemblée fédérale le 19 décembre 2003[^1]
-
-Instrument de ratification déposé par la Suisse le 18 juin 2004
-
-Entré en vigueur pour la Suisse le 1<sup>er</sup> octobre 2004
-
-(Etat le 5 mai 2020)
+(État le 24 septembre 2024)
 
 *Préambule*
 
@@ -128,9 +122,9 @@ Fait à Strasbourg, le 18 décembre 1997, en français et en anglais, les deux t
 
 (Suivent les signatures)
 
-Champ d’application le 5 mai 2020
+Champ d’application le 24 septembre 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de Succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de Succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 17 avril | 2007 | 1<sup>er</sup> août | 2007 |
 | Autriche | 7 décembre | 2000 | 1<sup>er</sup> avril | 2001 |
@@ -148,6 +142,7 @@ Champ d’application le 5 mai 2020
 | Hongrie | 4 mai | 2001 | 1<sup>er</sup> septembre | 2001 |
 | Irlande* | 13 décembre | 2006 | 1<sup>er</sup> avril | 2007 |
 | Islande | 25 mai | 2000 | 1<sup>er</sup> septembre | 2000 |
+| Italie* | 15 juin | 2021 | 1<sup>er</sup> octobre | 2021 |
 | Lettonie | 2 juin | 2005 | 1<sup>er</sup> octobre | 2005 |
 | Liechtenstein | 13 mai | 2003 | 1<sup>er</sup> septembre | 2003 |
 | Lituanie | 31 janvier | 2001 | 1<sup>er</sup> mai | 2001 |
@@ -159,9 +154,10 @@ Champ d’application le 5 mai 2020
 | Norvège | 25 septembre | 2000 | 1<sup>er</sup> janvier | 2001 |
 | Pays-Bas* | 18 juin | 2002 | 1<sup>er</sup> octobre | 2002 |
 | Pologne | 1<sup>er</sup> février | 2000 | 1<sup>er</sup> juin | 2000 |
+| Portugal | 11 juillet | 2023 | 1<sup>er</sup> novembre | 2023 |
 | République tchèque | 2 octobre | 2002 | 1<sup>er</sup> février | 2003 |
 | Roumanie* | 7 décembre | 2001 | 1<sup>er</sup> avril | 2002 |
-| Royaume-Uni<sup>*</sup> | 17 juillet | 2009 | 1<sup>er</sup> novembre | 2009 |
+| Royaume-Uni* | 17 juillet | 2009 | 1<sup>er</sup> novembre | 2009 |
 | Russie* | 28 août | 2007 | 1<sup>er</sup> décembre | 2007 |
 | Saint-Marin | 25 juin | 2004 | 1<sup>er</sup> octobre | 2004 |
 | Saint-Siège | 15 janvier | 2019 A | 1<sup>er</sup> mai | 2019 |
@@ -169,9 +165,9 @@ Champ d’application le 5 mai 2020
 | Slovénie | 26 septembre | 2013 | 1<sup>er</sup> janvier | 2014 |
 | Suède | 24 novembre | 2000 | 1<sup>er</sup> mars | 2001 |
 | Suisse | 18 juin | 2004 | 1<sup>er</sup> octobre | 2004 |
-| Turquie<sup>*</sup> | 2 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
-| Ukraine<sup>*</sup> | 1<sup>er</sup> juillet | 2003 | 1<sup>er</sup> novembre | 2003 |
-| * Réserves et déclarations.<sup></sup><sup></sup>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Turquie* | 2 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
+| Ukraine* | 1<sup>er</sup> juillet | 2003 | 1<sup>er</sup> novembre | 2003 |
+| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: <br>http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 19 déc. 2003 (RO 2004 4161).
 [^2]: RS 0.343
