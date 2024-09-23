@@ -4,8 +4,8 @@ sr: "0.972.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1227_1227_1227"
 title: "Übereinkommen vom 19. November 1984 zur Errichtung der Interamerikanischen Investitionsgesellschaft (mit Anlage)"
 lang: "de"
-version: "1989-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1227_1227_1227/19890801/de/xml/fedlex-data-admin-ch-eli-cc-1986-1227_1227_1227-19890801-de-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1227_1227_1227/20240924/de/xml/fedlex-data-admin-ch-eli-cc-1986-1227_1227_1227-20240924-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **1986** 1227; BBl **1984** III 821
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen*<br>*zur Errichtung der Interamerikanischen Investitionsgesellschaft
 
 Abgeschlossen in Washington am 19. November 1984
 
-Von der Bundesversammlung genehmigt am 22. März 1985[^2]
+Von der Bundesversammlung genehmigt am 22. März 1985[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1985
 
 In Kraft getreten für die Schweiz am 23. März 1986
 
-(Stand am 1. August 1989)
+(Stand am 24. September 2024)
 
 Die Staaten, in deren Namen dieses Übereinkommen unterzeichnet wird,
 
@@ -203,14 +203,13 @@ Die Gesellschaft hat einen Gouverneursrat, ein Exekutivdirektorium, einen Vorsit
 - b) Die Exekutivdirektoren und die Stellvertreter werden aus der Mitte der Exekutivdirektoren und Stellvertreter der Bank gewählt oder ernannt, ausser wenn
   - i) ein Mitgliedstaat oder eine Gruppe von Mitgliedstaaten der Gesellschaft im Exekutivdirektorium der Bank durch einen Exekutivdirektor und einen Stellvertreter vertreten wird, die Angehörige von Staaten sind, die nicht Mitglieder der Gesellschaft sind, und
   - ii) angesichts der unterschiedlichen Beteiligungsstruktur und Zusammensetzung die unter Buchstabe c Ziffer iii bezeichneten Mitgliedstaaten entsprechend der unter ihnen vereinbarten Rotationsregelung ihre eigenen Vertreter für die ihnen zustehenden Posten im Exekutivdirektorium der Gesellschaft bestimmen, sofern sie durch Direktoren oder Stellvertreter der Bank nicht angemessen vertreten werden können.
-- c)
+- c)[^2]
   Das Exekutivdirektorium der Gesellschaft setzt sich wie folgt zusammen:
-  - i) Ein Exekutivdirektor wird von dem Mitgliedstaat ernannt, der die meisten Anteile an der Gesellschaft besitzt;
+  - i) ein Exekutivdirektor wird von dem Mitgliedstaat ernannt, der die meisten Anteile an der Gesellschaft besitzt;
   - ii) neun Exekutivdirektoren werden von den Gouverneuren der in der Entwicklung befindlichen regionalen Mitgliedstaaten gewählt;
-  - iii) zwei Exekutivdirektoren werden von den Gouverneuren der übrigen Mitgliedstaaten gewählt.
-- [tab] Das Verfahren für die Wahl der Exekutivdirektoren wird durch die Vorschriften geregelt, die der Gouverneursrat mit einer Mehrheit von mindestens zwei Dritteln der Stimmen der Mitglieder beschliesst.
-- [tab] Ein zusätzlicher Exekutivdirektor kann von den Gouverneuren der unter Ziffer iii bezeichneten Mitgliedstaaten unter den Bedingungen und innerhalb der Frist, die nach den genannten Vorschriften festzusetzen sind, oder, wenn diese Bedingungen nicht erfüllt werden, von den Gouverneuren der in der Entwicklung befindlichen regionalen Mitgliedstaaten nach Massgabe der genannten Vorschriften gewählt werden.
-- [tab] Jeder Exekutivdirektor kann einen Stellvertretenden Direktor benennen, der die Vollmacht hat, in seiner Abwesenheit für ihn zu handeln.
+  - iii) vier Exekutivdirektoren werden von den Gouverneuren der übrigen Mitgliedstaaten gewählt.
+- Das Verfahren für die Wahl der Exekutivdirektoren wird durch die Vorschriften geregelt, die der Gouverneursrat mit einer Mehrheit von mindestens zwei Dritteln der Stimmen der Mitglieder beschliesst.
+- Jeder Exekutivdirektor kann einen Stellvertretenden Direktor benennen, der die Vollmacht hat, in seiner Abwesenheit für ihn zu handeln.
 - d) Ein Exekutivdirektor darf nicht gleichzeitig Gouverneur der Gesellschaft sein.
 - e) Gewählte Exekutivdirektoren werden für eine Amtszeit von drei Jahren gewählt und können für weitere Amtszeiten wiedergewählt werden.
 - f) Jeder Direktor ist berechtigt, die Anzahl Stimmen abzugeben, über die das oder die Mitglieder der Gesellschaft verfügen, deren Stimmen bei seiner Ernennung oder Wahl anfielen.
@@ -488,7 +487,7 @@ Anlage A
 
 Geltungsbereich des Übereinkommens am 1. August 1989
 
-| Vertragsstaaten | Ratifikation | Inkrafttreten |  |  |
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Argentinien | 6. Dezember | 1985 | 23. März | 1986 |
 | Bahamas | 23. März | 1986 | 23. März | 1986 |
@@ -523,5 +522,5 @@ Geltungsbereich des Übereinkommens am 1. August 1989
 | Venezuela | 17. Januar | 1986 | 23. März | 1986 |
 | Vereinigte Staaten von Amerika | 12. September | 1985 | 23. März | 1986 |
 
-[^1]: Übersetzung des französischen Originaltextes.
-[^2]: AS 1986 1226
+[^1]: AS 1986 1226
+[^2]: Fassung gemäss der Resolution CII/AG-9/24 des Gouverneursrats vom 24. Sept. 2024, in Kraft getreten für die Schweiz am 24. Sept. 2024 (AS 2024 605).

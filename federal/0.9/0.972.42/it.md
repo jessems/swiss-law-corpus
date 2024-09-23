@@ -4,8 +4,8 @@ sr: "0.972.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1227_1227_1227"
 title: "Accordo istitutivo del 19 novembre 1984 della Società interamericana d'investimento (con All.)"
 lang: "it"
-version: "1989-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1227_1227_1227/19890801/it/xml/fedlex-data-admin-ch-eli-cc-1986-1227_1227_1227-19890801-it-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1227_1227_1227/20240924/it/xml/fedlex-data-admin-ch-eli-cc-1986-1227_1227_1227-20240924-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 RU **1986** 1227; FF **1984** III 801
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo istitutivo<br>della Società interamericana d’investimento
 
-Concluso a Washington il 19 novembre 1984
+Concluso a Washington il 19 novembre 1984<br>Approvato dall’Assemblea federale il 22 marzo 1985[^1]<br>Strumento di ratifica depositato dalla Svizzera il 28 ottobre 1985<br>Entrato in vigore per la Svizzera il 23 marzo 1986
 
-Approvato dall’Assemblea federale il 22 marzo 1985[^2]
-
-Strumento di ratifica depositato dalla Svizzera il 28 ottobre 1985
-
-Entrato in vigore per la Svizzera il 23 marzo 1986
-
-(Stato 1° agosto 1989)
+(Stato 24 settembre 2024)
 
 I Paesi, i cui rappresentanti firmano il presente Accordo,
 
@@ -206,14 +200,13 @@ La Società comprende un’Assemblea dei governatori, un Consiglio d’amministr
   Gli Amministratori e i loro Supplenti sono eletti o designati tra gli Amministratori della Banca e i loro Supplenti salvo nei casi seguenti:
   - (i) un Paese o un gruppo di Paesi membri della Società è rappresentato al Consiglio d’amministrazione della Banca da un Amministratore e un Supplente, cittadini di Paesi non Membri della Società;
   - (ii) vista la diversa struttura di partecipazione e di composizione, i Paesi membri di cui alla sezione 4(c (iii) qui appresso possono, secondo il sistema di rotazione deciso tra di loro, designare ai posti che spettano loro i propri rappresentanti al Consiglio d’amministrazione della Società qualora non possano essere rappresentati adeguatamente dagli Amministratori della Banca o dai loro Supplenti;
-- (c)
+- (c)[^2]
   Il Consiglio d’amministrazione della Società è composto di:
   - (i) un Amministratore designato dal Membro in possesso del maggior numero d’azioni della Società;
   - (ii) nove Amministratori eletti dai Governatori dei Paesi membri regionali in sviluppo; e
-  - (iii) due Amministratori eletti dai Governatori degli altri Paesi membri.
-- [tab] A maggioranza di almeno due terzi dei voti, l’Assemblea dei governatori adotta il regolamento per la procedura di elezione degli Amministratori.
-- [tab] I Governatori dei Paesi membri di cui al comma (iii) qui sopra possono eleggere un Amministratore aggiuntivo alle condizioni e secondo il termine stabiliti dal regolamento precitato. Se tali condizioni non possono essere soddisfatte, l’Amministratore può essere eletto dai Governatori dei Paesi membri regionali in sviluppo, giusta il disposto di detto regolamento.
-- [tab] Ogni Amministratore nomina un supplente che, in sua assenza, ha pieni poteri di agire in sua vece.
+  - [tab] (iii) quattro Amministratori eletti dai Governatori degli altri Paesi membri.
+- A maggioranza di almeno due terzi dei voti, l’Assemblea dei governatori adotta il regolamento per la procedura di elezione degli Amministratori.
+- Ogni Amministratore nomina un supplente che, in sua assenza, ha pieni poteri di agire in sua vece.
 - (d) Nessun amministratore può svolgere simultaneamente le proprie funzioni e quelle di governatore della Società;
 - (e) Gli Amministratori eletti hanno un mandato di tre anni e sono rieleggibili;
 - (f) Ogni Amministratore può emettere il numero di voti di cui dispongono il Membro o i Membri della Società i cui voti hanno contato per la sua elezione o designazione;
@@ -455,10 +448,10 @@ Allegato A
 | Perù |  | 420 | 2,10 |
 | Totale parziale |  | 1 800 | 9,00 |
 
-| * | I rappresentanti dell’Argentina e del Brasile hanno dichiarato che la loro partecipazione al capitale sociale deve essere proporzionata non solo alla loro percentuale al capitale della BID, ma deve anche mantenere il tasso di partecipazione relativa al totale dei contributi dei Paesi membri regionali al suddetto capitale della Banca. |
-|---|---|
-| ** | La delegazione del Messico aderisce alla sottoscrizione rubricata onde contribuire ad eliminare l’eccedenza che ostacolava l’entrata in servizio della Società. Tiene comunque che si metta a verbale il desiderio del Messico d’accrescere la propria partecipazione, al capitale sociale di questi enti multilaterali, affinché il sistema degli indici rifletta oggetti-vamente l’importanza del Paese, quanto ad economia, popolazione e bisogno di sostegno finanziario ai fini dello sviluppo. |
-| *** | Il Venezuela ratifica la decisione di sottoscrivere 1248 azioni della Società, rappresentanti il 6,238% sul capitale sociale, onde consentire alla medesima d’iniziare la propria attività nei termini meglio adeguati. Il Venezuela tiene comunque che si metta a verbale il suo desidero, reiteratamente espresso, d’accrescere in futuro la propria partecipazione al capitale sociale. |
+| * I rappresentanti dell’Argentina e del Brasile hanno dichiarato che la loro partecipazione al capitale sociale deve essere proporzionata non solo alla loro percentuale al capitale della BID, ma deve anche mantenere il tasso di partecipazione relativa al totale dei contributi dei Paesi membri regionali al suddetto capitale della Banca. |
+|---|
+| ** La delegazione del Messico aderisce alla sottoscrizione rubricata onde contribuire ad eliminare l’eccedenza che ostacolava l’entrata in servizio della Società. Tiene comunque che si metta a verbale il desiderio del Messico d’accrescere la propria partecipazione, al capitale sociale di questi enti multilaterali, affinché il sistema degli indici rifletta oggetti-vamente l’importanza del Paese, quanto ad economia, popolazione e bisogno di sostegno finanziario ai fini dello sviluppo. |
+| *** Il Venezuela ratifica la decisione di sottoscrivere 1248 azioni della Società, rappresentanti il 6,238% sul capitale sociale, onde consentire alla medesima d’iniziare la propria attività nei termini meglio adeguati. Il Venezuela tiene comunque che si metta a verbale il suo desidero, reiteratamente espresso, d’accrescere in futuro la propria partecipazione al capitale sociale. |
 
 | Paesi membri | Numero d’azione<br>sul capitale iniziale<br>versabile | Percentuale |  |
 |---|---|---|---|
@@ -495,7 +488,7 @@ Allegato A
 | Totale parziale |  | 3 900 | 19,50 |
 | Totale |  | 20 000 | 100,00 |
 
-Campo d’applicazione dell’accordo il 1
+Campo d’applicazione il 1
 
 o
 
@@ -536,5 +529,5 @@ agosto 1989
 | Uruguay | 23 marzo | 1986 | 23 marzo | 1986 |
 | Venezuela | 17 gennaio | 1986 | 23 marzo | 1986 |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 1986 1226
+[^1]: RU 1986 1226
+[^2]: Nuovo testo giusta la Risoluzione CII/AG-9/24 dell’Assemblea dei Governatori del 24 set. 2024, in vigore per la Svizzera dal 24 set. 2024 (RU 2024 605).
