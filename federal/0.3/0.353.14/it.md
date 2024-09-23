@@ -4,28 +4,22 @@ sr: "0.353.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/607"
 title: "Quarto Protocollo addizionale del 20 settembre 2012 alla Convenzione europea di estradizione"
 lang: "it"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/607/20200511/it/xml/fedlex-data-admin-ch-eli-cc-2016-607-20200511-it-xml-2.xml"
+version: "2024-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/607/20240924/it/xml/fedlex-data-admin-ch-eli-cc-2016-607-20240924-it-xml-1.xml"
 format: "akn"
 ---
 
 0.353.14
 
-RU **2016** 3591; FF **2015** 3113
+<sup></sup>RU **2016** 3591; FF **2015** 3113
 
-*Traduzione*
+Traduzione
 
 Quarto Protocollo addizionale <br>alla Convenzione europea di estradizione
 
-Concluso a Vienna il 20 settembre 2012
+Concluso a Vienna il 20 settembre 2012<br>Approvato dall’Assemblea federale il 18 marzo 2016[^1]<br>Strumento di ratifica depositato dalla Svizzera il 15 luglio 2016<br>Entrato in vigore per la Svizzera il 1° novembre 2016
 
-Approvato dall’Assemblea federale il 18 marzo 2016[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 15 luglio 2016
-
-Entrato in vigore per la Svizzera il 1° novembre 2016
-
-(Stato 11 maggio 2020)
+(Stato 24 settembre 2024)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 
@@ -230,23 +224,26 @@ Fatto a Vienna, il 20 settembre 2012, in francese e in inglese, i due testi face
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 maggio 2020
+Campo d’applicazione il 24 settembre 2024
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 14 agosto | 2013 | 1° giugno | 2014 |
 | Austria | 1° febbraio | 2016 | 1° giugno | 2016 |
-| Italia<sup>*</sup> | 30 agosto | 2019 | 1° dicembre | 2019 |
-| Lettonia<sup>*</sup> | 24 febbraio | 2014 | 1° giugno | 2014 |
-| Regno Unito<sup>*</sup> | 23 settembre | 2014 | 1° gennaio | 2015 |
+| Azerbaigian* | 10 gennaio | 2023 | 1° maggio | 2023 |
+| Francia* | 10 giugno | 2021 | 1° ottobre | 2021 |
+| Italia* | 30 agosto | 2019 | 1° dicembre | 2019 |
+| Lettonia* | 24 febbraio | 2014 | 1° giugno | 2014 |
+| Portogallo | 28 luglio | 2021 | 1° novembre | 2021 |
+| Regno Unito* | 23 settembre | 2014 | 1° gennaio | 2015 |
 | Gibilterra | 29 luglio | 2019 | 27 ottobre | 2019 |
-| <sup>Russia*</sup> | 29 maggio | 2017 | 1° settembre | 2017 |
+| Russia* | 29 maggio | 2017 | 1° settembre | 2017 |
 | Serbia | 10 gennaio | 2014 | 1° giugno | 2014 |
-| Slovenia<sup>*</sup> | 3 giugno | 2015 | 1° ottobre | 2015 |
-| Svizzera<sup>*</sup> | 15 luglio | 2016 | 1° novembre | 2016 |
-| Turchia<sup>*</sup> | 11 luglio | 2016 | 1° novembre | 2016 |
-| Ucraina<sup>*</sup> | 13 novembre | 2018 | 1° marzo | 2019 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Slovenia* | 3 giugno | 2015 | 1° ottobre | 2015 |
+| Svizzera* | 15 luglio | 2016 | 1° novembre | 2016 |
+| Turchia* | 11 luglio | 2016 | 1° novembre | 2016 |
+| Ucraina* | 13 novembre | 2018 | 1° marzo | 2019 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
