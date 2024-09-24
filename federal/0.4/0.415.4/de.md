@@ -4,8 +4,8 @@ sr: "0.415.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/363"
 title: "Übereinkommen vom 18. September 2014 des Europarats gegen die Manipulation von Sportwettbewerben (Magglinger Konvention)"
 lang: "de"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/363/20190901/de/xml/fedlex-data-admin-ch-eli-cc-2019-363-20190901-de-xml-2.xml"
+version: "2024-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/363/20240925/de/xml/fedlex-data-admin-ch-eli-cc-2019-363-20240925-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **2019** 1963; BBl **2018** 1033
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Übereinkommen des Europarats <br>gegen die Manipulation von Sportwettbewerben
 
@@ -27,7 +27,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 16. Mai 2019
 
 In Kraft getreten für die Schweiz am 1. September 2019
 
-(Stand am 1. September 2019)
+(Stand am 25. September 2024)
 
 *Präambel*
 
@@ -537,17 +537,22 @@ Geschehen zu Magglingen am 18. September 2014 in englischer und französischer S
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 24. Juni 2019
+Geltungsbereich am 25. September 2024
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Belgien* | 1. Juli | 2024 | 1. November | 2024 |
+| Frankreich | 21. Juni | 2023 | 1. Oktober | 2023 |
+| Griechenland* | 16. Juni | 2020 | 1. Oktober | 2020 |
+| Island | 6. Dezember | 2022 | 1. April | 2023 |
 | Italien* | 11. Juni | 2019 | 1. Oktober | 2019 |
+| Litauen | 30. Juli | 2024 | 1. November | 2024 |
 | Moldau | 7. März | 2019 | 1. September | 2019 |
 | Norwegen | 9. Dezember | 2014 | 1. September | 2019 |
 | Portugal* | 29. September | 2015 | 1. September | 2019 |
 | Schweiz* | 16. Mai | 2019 | 1. September | 2019 |
 | Ukraine | 10. Januar | 2017 | 1. September | 2019 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -565,7 +570,7 @@ Erklärungen gemäss Artikel 9 Absatz 2 bzw. Artikel 13 Absatz 2.
 [^1]: Zwischen der Schweiz, Deutschland und Österreich abgestimmte deutsche Übersetzung des englischen und des französischen Originaltextes. Abweichungen in den Übersetzungen Deutschlands (DE) und Österreichs (AT) sind gekennzeichnet.
 [^2]: AS 2019 1961
 [^3]: SR 0.101
-[^4]: SR 0.415.3. Für AT: das Europäische Übereinkommen über Gewalttätigkeiten und Fehlverhalten von Zuschauern bei Sportveranstaltungen und insbesondere bei Fussballspielen Für DE: das Europäische Übereinkommen über Gewalttätigkeiten und Fehlverhalten von Zuschauern bei Sportveranstaltungen und insbesondere bei Fussballspielen
+[^4]: [AS 1990 1749; 1991 946; 2005 1153; 2012 625; 2016 497; 2018 291. AS 2020 1857]. Für AT: das Europäische Übereinkommen über Gewalttätigkeiten und Fehlverhalten von Zuschauern bei Sportveranstaltungen und insbesondere bei Fussballspielen Für DE: das Europäische Übereinkommen über Gewalttätigkeiten und Fehlverhalten von Zuschauern bei Sportveranstaltungen und insbesondere bei Fussballspielen
 [^5]: SR 0.812.122.1. Für AT: die Anti-Doping-Konvention
 [^6]: SR 0.311.55
 [^7]: Für DE und AT: das Übereinkommen des Europarats über Geldwäsche sowie Ermittlung, Beschlagnahme und Einziehung von Erträgen aus Straftaten und über die Finanzierung des Terrorismus

@@ -4,8 +4,8 @@ sr: "0.415.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/363"
 title: "Convenzione del 18 settembre 2014 del Consiglio d'Europa sulla manipolazione delle competizioni sportive (Convenzione di Macolin)"
 lang: "it"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/363/20190901/it/xml/fedlex-data-admin-ch-eli-cc-2019-363-20190901-it-xml-2.xml"
+version: "2024-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/363/20240925/it/xml/fedlex-data-admin-ch-eli-cc-2019-363-20240925-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Convenzione del Consiglio d’Europa <br>sulla manipolazione delle competizioni 
 
 (Convenzione di Macolin)
 
-Conclusa a Macolin il 18 settembre 2014
+Conclusa a Macolin il 18 settembre 2014<br>Approvata dall’Assemblea federale il 14 dicembre 2018[^1]<br>Strumento di ratificazione depositato dalla Svizzera il 16 maggio 2019<br>Entrata in vigore il 1° settembre 2019
 
-Approvata dall’Assemblea federale il 14 dicembre 2018[^1]
-
-Strumento di ratificazione depositato dalla Svizzera il 16 maggio 2019
-
-Entrata in vigore il 1° settembre 2019
-
-(Stato 1° settembre 2019)
+(Stato 25 settembre 2024)
 
 *Preambolo*
 
@@ -43,7 +37,7 @@ consapevoli che la manipolazione di competizioni sportive può riguardare ogni P
 
 preoccupati per il coinvolgimento delle attività criminali, in particolare del crimine organizzato, nella manipolazione delle competizioni sportive, e per la sua natura transnazionale;
 
-richiamando la Convenzione per la salvaguardia dei Diritti dell’Uomo e delle Libertà fondamentali[^2] (1950, ETS n. 5) e i suoi protocolli, la Convenzione europea sulla violenza e i disordini degli spettatori durante le manifestazioni sportive, segnatamente nelle partite di calcio[^3] (1985, ETS n. 120), la Convenzione contro il doping[^4] (1989, ETS n. 135), la Convenzione penale sulla corruzione[^5] (1999, ETS n. 173) e la Convenzione del Consiglio d’Europa sul riciclaggio, la ricerca, il sequestro e la confisca dei proventi di reato e sul finanziamento del terrorismo (2005, CETS n. 198);
+richiamando la Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali[^2] (1950, ETS n. 5) e i suoi protocolli, la Convenzione europea sulla violenza e i disordini degli spettatori durante le manifestazioni sportive, segnatamente nelle partite di calcio[^3] (1985, ETS n. 120), la Convenzione contro il doping[^4] (1989, ETS n. 135), la Convenzione penale sulla corruzione[^5] (1999, ETS n. 173) e la Convenzione del Consiglio d’Europa sul riciclaggio, la ricerca, il sequestro e la confisca dei proventi di reato e sul finanziamento del terrorismo (2005, CETS n. 198);
 
 richiamando la Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale[^6] (2000) e i relativi protocolli;
 
@@ -537,17 +531,22 @@ Fatta a Macolin, il 18 settembre 2014, in inglese e francese, entrambi i testi e
 
 (Seguono le firme)
 
-Campo d’applicazione il 24 giugno 2019
+Campo d’applicazione il 25 settembre 2024
 
-| Stati parte | Ratifica |  | Entrée en vigueur |  |
+| Stati parte | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Belgio* | 1° luglio | 2024 | 1° novembre | 2024 |
+| Francia | 21 giugno | 2023 | 1° ottobre | 2023 |
+| Grecia* | 16 giugno | 2020 | 1° ottobre | 2020 |
+| Islanda | 6 dicembre | 2022 | 1° aprile | 2023 |
 | Italia* | 11 giugno | 2019 | 1° ottobre | 2019 |
+| Lituania | 30 luglio | 2024 | 1° novembre | 2024 |
 | Moldova | 7 marzo | 2019 | 1° settembre | 2019 |
 | Norvegia | 9 dicembre | 2014 | 1° settembre | 2019 |
 | Portogallo* | 29 settembre | 2015 | 1° settembre | 2019 |
 | Svizzera* | 16 maggio | 2019 | 1° settembre | 2019 |
 | Ucraina | 10 gennaio | 2017 | 1° settembre | 2019 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Esplora > Ufficio trattati > Lista completa oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -564,7 +563,7 @@ Dichiarazioni conformemente agli art. 9 par. 2 e 13 par. 2.
 
 [^1]: RU 2019 1961
 [^2]: RS 0.101
-[^3]: RS 0.415.3
+[^3]: [RU 1990 1749; 1991 946; 2005 1153; 2012 625; 2016 497; 2018 291. RU 2020 1857]
 [^4]: RS 0.812.122.1
 [^5]: RS 0.311.55
 [^6]: RS 0.311.54
