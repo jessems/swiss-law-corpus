@@ -4,8 +4,8 @@ sr: "0.415.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/797"
 title: "Übereinkommen des Europarats vom 3. Juli 2016 über einen ganzheitlichen Ansatz für Sicherheit, Schutz und Dienstleistungen bei Fussballspielen und anderen Sportveranstaltungen"
 lang: "de"
-version: "2022-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20221028/de/xml/fedlex-data-admin-ch-eli-cc-2019-797-20221028-de-xml-3.xml"
+version: "2024-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20240925/de/xml/fedlex-data-admin-ch-eli-cc-2019-797-20240925-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. November 2019
 
 In Kraft getreten für die Schweiz am 1. Januar 2020
 
-(Stand am 28. Oktober 2022)
+(Stand am 25. September 2024)
 
 *Präambel*
 
@@ -303,15 +303,19 @@ Geschehen zu Saint-Denis am 3. Juli 2016 in englischer und französischer Sprach
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. Oktober 2022
+Geltungsbereich am 25. September 2024
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Aserbaidschan* | 11. Dezember | 2018 | 1. Februar | 2019 |
+| Belgien | 9. September | 2024 | 1. November | 2024 |
 | Bulgarien | 10. Dezember | 2019 | 1. Februar | 2020 |
+| Deutschland* | 12. Januar | 2023 | 1. März | 2023 |
 | Estland | 16. Dezember | 2019 | 1. Februar | 2020 |
 | Finnland | 4. Januar | 2022 | 1. März | 2022 |
 | Frankreich* | 6. Februar | 2017 | 1. November | 2017 |
+| Griechenland* | 25. April | 2023 | 1. Juni | 2023 |
+| Island* | 6. Dezember | 2022 | 1. Februar | 2023 |
 | Italien | 18. November | 2020 | 1. Januar | 2021 |
 | Kroatien | 13. November | 2020 | 1. Januar | 2021 |
 | Litauen | 2. Februar | 2021 | 1. April | 2021 |
@@ -324,13 +328,15 @@ Geltungsbereich am 28. Oktober 2022
 | Portugal | 19. Juni | 2018 | 1. August | 2018 |
 | Rumänien | 17. Februar | 2020 | 1. April | 2020 |
 | Russland | 3. Oktober | 2017 | 1. Dezember | 2017 |
+| Schweden | 6. April | 2023 | 1. Juni | 2023 |
 | Schweiz | 21. November | 2019 | 1. Januar | 2020 |
 | Slowakei | 11. März | 2022 | 1. Mai | 2022 |
 | Slowenien | 10. Februar | 2021 | 1. April | 2021 |
 | Spanien* | 6. September | 2019 | 1. November | 2019 |
 | Tschechische Republik | 16. Mai | 2019 | 1. Juli | 2019 |
 | Türkei* | 25. Mai | 2020 | 1. Juli | 2020 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt für den europäischen Teil der Niederlande. |  |  |  |  |
+| Vereinigtes Königreich | 31. Oktober | 2023 | 1. Dezember | 2023 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt für den europäischen Teil der Niederlande. |  |  |  |  |
 
 [^1]: AS 2019 5031
 [^2]: SR 0.440.1
