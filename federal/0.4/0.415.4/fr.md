@@ -4,8 +4,8 @@ sr: "0.415.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/363"
 title: "Convention du 18 septembre 2014 du Conseil de l'Europe sur la manipulation de compétitions sportives (Convention de Macolin)"
 lang: "fr"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/363/20190901/fr/xml/fedlex-data-admin-ch-eli-cc-2019-363-20190901-fr-xml-2.xml"
+version: "2024-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/363/20240925/fr/xml/fedlex-data-admin-ch-eli-cc-2019-363-20240925-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Convention du Conseil de l’Europe <br>sur la manipulation de compétitions spo
 
 (Convention de Macolin)
 
-Conclue à Macolin le 18 septembre 2014
+Conclue à Macolin le 18 septembre 2014<br>Approuvée par l’Assemblée fédérale le 14 décembre 2018[^1]<br>Instrument de ratification déposé par la Suisse le 16 mai 2019<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> septembre 2019
 
-Approuvée par l’Assemblée fédérale le 14 décembre 2018[^1]
-
-Instrument de ratification déposé par la Suisse le 16 mai 2019
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> septembre 2019
-
-(Etat le 1<sup>er</sup> septembre 2019)
+(État le 25 septembre 2024)
 
 *Préambule*
 
@@ -537,17 +531,22 @@ Fait à Macolin, le 18 septembre 2014, en français et en anglais, les deux text
 
 (Suivent les signatures)
 
-Champ d’application le 24 juin 2019
+Champ d’application le 25 septembre 2024
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Italie<sup>*</sup> | 11 juin | 2019 | 1<sup>er</sup> octobre | 2019 |
+| Belgique* | 1<sup>er</sup> juillet | 2024 | 1<sup>er</sup> novembre | 2024 |
+| France | 21 juin | 2023 | 1<sup>er</sup> octobre | 2023 |
+| Grèce* | 16 juin | 2020 | 1<sup>er</sup> octobre | 2020 |
+| Islande | 6 décembre | 2022 | 1<sup>er</sup> avril | 2023 |
+| Italie* | 11 juin | 2019 | 1<sup>er</sup> octobre | 2019 |
+| Lituanie | 30 juillet | 2024 | 1<sup>er</sup> novembre | 2024 |
 | Moldova | 7 mars | 2019 | 1<sup>er</sup> septembre | 2019 |
 | Norvège | 9 décembre | 2014 | 1<sup>er</sup> septembre | 2019 |
 | Portugal* | 29 septembre | 2015 | 1<sup>er</sup> septembre | 2019 |
 | Suisse* | 16 mai | 2019 | 1<sup>er</sup> septembre | 2019 |
 | Ukraine | 10 janvier | 2017 | 1<sup>er</sup> septembre | 2019 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et Déclarations
 
@@ -564,7 +563,7 @@ Déclarations conformément aux art. 9, par. 2, respectivement 13, par. 2.
 
 [^1]: RO 2019 1961
 [^2]: RS 0.101
-[^3]: RS 0.415.3
+[^3]: [RO 1990 1749; 1991 946; 2005 1153; 2012 625; 2016 497; 2018 291. RO 2020 1857]
 [^4]: RS 0.812.122.1
 [^5]: RS 0.311.55
 [^6]: RS 0.311.54
