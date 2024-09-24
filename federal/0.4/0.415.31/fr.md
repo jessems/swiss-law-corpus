@@ -4,8 +4,8 @@ sr: "0.415.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/797"
 title: "Convention du Conseil de l'Europe du 3 juillet 2016 sur une approche intégrée de la sécurité, de la sûreté et des services lors des matches de football et autres manifestations sportives"
 lang: "fr"
-version: "2022-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20221028/fr/xml/fedlex-data-admin-ch-eli-cc-2019-797-20221028-fr-xml-3.xml"
+version: "2024-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/797/20240925/fr/xml/fedlex-data-admin-ch-eli-cc-2019-797-20240925-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Convention du Conseil de l’Europe <br>sur une approche intégrée de la sécurité, de la sûreté et des services lors des matches de football et autres manifestations sportives
 
-Conclue à Saint-Denis le 3 juillet 2016
+Conclue à Saint-Denis le 3 juillet 2016<br>Approuvée par l’Assemblée fédérale le 21 juin 2019[^1]<br>Instrument de ratification déposé par la Suisse le 21 novembre 2019<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2020
 
-Approuvée par l’Assemblée fédérale le 21 juin 2019[^1]
-
-Instrument de ratification déposé par la Suisse le 21 novembre 2019
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2020
-
-(État le 28 octobre 2022)
+(État le 25 septembre 2024)
 
 *Préambule*
 
@@ -303,18 +297,22 @@ Fait à Saint-Denis, le 3 juillet 2016 en français et en anglais, les deux text
 
 (Suivent les signatures)
 
-Champ d’application le 28 octobre 2022
+Champ d’application le 25 septembre 2024
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Allemagne* | 12 janvier | 2023 | 1<sup>er</sup> mars | 2023 |
 | Autriche | 3 août | 2021 | 1<sup>er</sup> octobre | 2021 |
 | Azerbaïdjan* | 11 décembre | 2018 | 1<sup>er</sup> février | 2019 |
+| Belgique | 9 septembre | 2024 | 1<sup>er</sup> novembre | 2024 |
 | Bulgarie | 10 décembre | 2019 | 1<sup>er</sup> février | 2020 |
 | Croatie | 13 novembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Espagne* | 6 septembre | 2019 | 1<sup>er</sup> novembre | 2019 |
 | Estonie | 16 décembre | 2019 | 1<sup>er</sup> février | 2020 |
 | Finlande | 4 janvier | 2022 | 1<sup>er</sup> mars | 2022 |
 | France* | 6 février | 2017 | 1<sup>er</sup> novembre | 2017 |
+| Grèce* | 25 avril | 2023 | 1<sup>er</sup> juin | 2023 |
+| Islande* | 6 décembre | 2022 | 1<sup>er</sup> février | 2023 |
 | Italie | 18 novembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Lituanie | 2 février | 2021 | 1<sup>er</sup> avril | 2021 |
 | Moldova* | 10 janvier | 2018 | 1<sup>er</sup> mars | 2018 |
@@ -325,12 +323,14 @@ Champ d’application le 28 octobre 2022
 | Portugal | 19 juin | 2018 | 1<sup>er</sup> août | 2018 |
 | République tchèque | 16 mai | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Roumanie | 17 février | 2020 | 1<sup>er</sup> avril | 2020 |
+| Royaume-Uni | 31 octobre | 2023 | 1<sup>er</sup> décembre | 2023 |
 | Russie | 3 octobre | 2017 | 1<sup>er</sup> décembre | 2017 |
 | Slovaquie | 11 mars | 2022 | 1<sup>er</sup> mai | 2022 |
 | Slovénie | 10 février | 2021 | 1<sup>er</sup> avril | 2021 |
+| Suède | 6 avril | 2023 | 1<sup>er</sup> juin | 2023 |
 | Suisse | 21 novembre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Turquie* | 25 mai | 2020 | 1<sup>er</sup> juillet | 2020 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention s’applique pour la partie européenne des Pays-Bas. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: <br>http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention s’applique pour la partie européenne des Pays-Bas. |  |  |  |  |
 
 [^1]: RO 2019 5031
 [^2]: RS 0.440.1
