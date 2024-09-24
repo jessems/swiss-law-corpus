@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.160"
 title: "Règlement d'application de la loi sur la péréquation financière intercommunale"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238505/fr"
+version: "2024-09-25"
+source: "https://www.lexfind.ch/tolv/247437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10318"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur la péréquation financière intercommunale
 (RALPFI)
 
 Etat au
-1er mars 2024
+25 septembre 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 25, 27 et 28 de la loi sur la péréquation financière intercommunale,
@@ -33,13 +33,13 @@ Objet
 Article premier2) 1Le présent règlement fixe la procédure pour le décompte
 annuel de la péréquation financière intercommunale et les versements effectués
 par l'intermédiaire du fonds de péréquation.
-2
+2Il
 
-Il détermine également les règles pour le calcul et le versement de la
+détermine également les règles pour le calcul et le versement de la
 péréquation complémentaire des ressources, dite péréquation verticale.
-3
+3Il
 
-Il définit enfin les bases de calcul servant à établir les montants de la
+définit enfin les bases de calcul servant à établir les montants de la
 péréquation communiqués aux communes pour leur budget.
 Décompte annuel,
 principes
@@ -48,58 +48,59 @@ Art. 23) 1Pour chaque commune, le décompte annuel présente le solde net en
 sa faveur ou à sa charge résultant de la péréquation des ressources et de la
 compensation des charges structurelles effectuée domaine par domaine dans
 les domaines des charges scolaires et de l’accueil extrafamilial.
-2
+2Le service en charge des communes établit le décompte fondé sur le chapitre
 
-Le service des communes établit le décompte fondé sur le chapitre 2 de la loi
-sur la péréquation financière intercommunale, avec l’appui des services des
-contributions et de statistiques.
-Le service de la protection de l’adulte et de la jeunesse établit le décompte
+2 de la loi sur la péréquation financière intercommunale, avec l’appui du service
+des contributions et du service de statistique.
+3Le service de la protection de l’adulte et de la jeunesse établit le décompte
+
 relatif à la répartition entre les communes des charges relatives à l’accueil
 extrafamilial.
-3
+4Le
 
-Le service de l’enseignement obligatoire établit le décompte relatif à la
+service de l’enseignement obligatoire établit le décompte relatif à la
 répartition entre les communes des charges liées au traitement et à la
 prévoyance professionnelle du personnel enseignant.
-4
+5Le service en charge des communes établit le décompte fondé sur les chapitres
 
-Le Conseil d’Etat arrête le décompte annuel de l’année n au plus tard le 30
-septembre de l’année n-1.
-5
-
-Bases du
-décompte
+3 et 3A de la loi sur la péréquation financière intercommunale, avec l’appui du
+service financier, du service de statistique et du service de la géomatique et du
+registre foncier.
 
 FO 2000 No 97
 1) RSN 171.16
 2) Teneur selon A du 22 mars 2006 (FO 2006 N° 23)
-3) Teneur selon A du 22 mars 2006 (FO 2006 N° 23), A du 22 juin 2015 (FO 2015 N° 25) avec
-effet rétroactif au 1er janvier 2015 et A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er janvier
-2020
+3) Teneur selon A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1er janvier 2015 et A
+du 22 mai 2019 (FO 2019 N° 24) avec effet au 1er janvier 2020 et A du 25 septembre 2024
+(FO 2024 N° 39) avec effet immédiat
 
 1
 
 171.160
+6Le Conseil d’État arrête le décompte annuel de l’année n au plus tard le 30
+
+septembre de l’année n-1
+Bases du
+décompte
+
 Art. 2a4) 1Le produit de l'impôt des personnes physiques harmonisé et de
 l'impôt à la source harmonisé se détermine selon l'article 6 de la loi.
-2
+2Le coefficient de l'impôt communal pris en compte dans le calcul de l'indice des
 
-Le coefficient de l'impôt communal pris en compte dans le calcul de l'indice des
 ressources fiscales harmonisées est celui de la période considérée. Il s'applique
 aussi bien au produit de l'impôt des personnes physiques et à celui de l'impôt à
 la source perçus au cours de l'année considérée relatifs à la période considérée
 qu'à ceux perçus au cours de l'année considérée relatifs aux périodes
 antérieures.
-3
+3A
 
-A titre exceptionnel, lorsqu'une modification importante du coefficient fiscal
+titre exceptionnel, lorsqu'une modification importante du coefficient fiscal
 communal l'impose, le Conseil d'Etat peut déroger à la règle visée à l'alinéa
 précédent et décider que les ressources fiscales perçues au titre des périodes
 fiscales précédant la modification seront harmonisées sur la base du coefficient
 d'impôt en vigueur avant la modification.
-4
+4L'indice de ressources fiscales harmonisées est déterminé exclusivement sur
 
-L'indice de ressources fiscales harmonisées est déterminé exclusivement sur
 la base des relevés fiscaux provenant des services de l'Etat (tableaux de bord
 communaux).
 Péréquation
@@ -109,19 +110,13 @@ Art. 35) 1Le montant réparti entre les communes bénéficiaires de la péréqua
 verticale correspond au montant permettant à chacune d'elles de disposer du
 revenu fiscal minimal fixé dans la loi, dans la limite des moyens affectés par la
 loi au fonds d'aide aux communes.
-2
+2Le revenu fiscal minimal se détermine à partir de l'indice de ressources fiscales
 
-Le revenu fiscal minimal se détermine à partir de l'indice de ressources fiscales
 harmonisées établi selon les bases de calcul fixées dans la loi, après prise en
 considération des montants perçus au titre de la péréquation horizontale des
 ressources.
-3
-
-Abrogé.
-
-4
-
-Abrogé.
+3Abrogé.
+4Abrogé.
 
 Versements
 
@@ -133,16 +128,10 @@ Les versements des communes au fonds de péréquation et les versements du
 fonds de péréquation aux communes bénéficiaires ont lieu sous la forme:
 a) d'un acompte dont l'échéance est fixée valeur 30 avril;
 b) d'un versement final dont l'échéance est fixée valeur 31 octobre.
-3
+3Le versement de la péréquation verticale, de la dotation au titre des charges de
 
-Le versement de la péréquation verticale et de la dotation au titre des charges
-de centre est effectué en même temps que le versement final susmentionné.
-4
-
-Les versements dont les communes doivent s'acquitter ou dont elles sont
-bénéficiaires leur sont communiqués en règle générale 30 jours avant
-l'échéance.
-Acompte
+centre et de celle destinée aux communes d’altitude est effectué en même
+temps que le versement final susmentionné.
 
 4)
 
@@ -152,24 +141,27 @@ Acompte
 
 2
 
-Introduit par A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1 er janvier 2015 et
-modifié par A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er janvier 2020
+Introduit par A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1er janvier 2015 et
+modifié par A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1er janvier 2020
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23), A du 22 juin 2015 (FO 2015 N° 25 et FO
 2015 N° 26) avec effet rétroactif au 1er janvier 2015 et A du 22 mai 2019 (FO 2019 N° 24) avec
 effet au 1er janvier 2020
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 mai 2019 (FO 2019 N° 24) avec
-effet au 1er janvier 2020
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23), A du 22 mai 2019 (FO 2019 N° 24) avec
+effet au 1er janvier 2020 et A du 25 septembre 2024 (FO 2024 N° 39) avec effet immédiat
 
 171.160
+4Les
+
+versements dont les communes doivent s'acquitter ou dont elles sont
+bénéficiaires leur sont communiqués en règle générale 30 jours avant
+l'échéance.
+Acompte
+
 Art. 57)
 
-1
+1L'acompte correspond à 50% du montant du décompte annuel.
 
-L'acompte correspond à 50% du montant du décompte annuel.
-
-2
-
-Abrogé.
+2Abrogé.
 
 Versement final
 
@@ -183,9 +175,7 @@ Intérêt moratoire
 Art. 810) 1Un intérêt moratoire au taux de 5% est calculé sur tout montant
 impayé dû par les communes au fonds de péréquation, dès le lendemain de son
 échéance.
-2
-
-L'intérêt moratoire est ajouté à l'acompte ou au versement final suivant.
+2L'intérêt moratoire est ajouté à l'acompte ou au versement final suivant.
 
 Gestion des
 versements
@@ -199,17 +189,13 @@ et exécution
 
 Art. 1012)
 
-1
+1Le présent règlement entre en vigueur le 1er janvier 2001.
 
-Le présent règlement entre en vigueur le 1er janvier 2001.
+2Le Département de la formation, des finances et de la digitalisation est chargé
 
-2
-
-Le Département de la formation, des finances et de la digitalisation est chargé
 de son application.
-3
+3Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 7)
@@ -218,7 +204,7 @@ Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 juin 2015 (FO 2015 N�
 effet rétroactif au 1er janvier 2015
 8) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 juin 2015 (FO 2015 N° 25) avec
 effet rétroactif au 1er janvier 2015
-9) Abrogé par A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er janvier 2020
+9) Abrogé par A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1er janvier 2020
 10) Teneur selon A du 22 mars 2006 (FO 2006 N° 23)
 11) Introduit par A du 22 mars 2006 (FO 2006 N° 23)
 12) Introduit par A du 22 mars 2006 (FO 2006 N° 23). La désignation du département a été adaptée
