@@ -4,28 +4,22 @@ sr: "0.441.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/382"
 title: "Charte européenne du 5 novembre 1992 des langues régionales ou minoritaires"
 lang: "fr"
-version: "2013-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20130814/fr/xml/fedlex-data-admin-ch-eli-cc-2003-382-20130814-fr-xml-2.xml"
+version: "2024-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20240926/fr/xml/fedlex-data-admin-ch-eli-cc-2003-382-20240926-fr-xml-7.xml"
 format: "akn"
 ---
 
 0.441.2
 
-RO **2003** 2507; FF **1997** I 1105
+<sup></sup>RO **2003** 2507; FF **1997** I 1105
 
 Texte original
 
 Charte européenne<br>des langues régionales ou minoritaires
 
-Conclue à Strasbourg le 5 novembre 1992
+Conclue à Strasbourg le 5 novembre 1992<br>Approuvée par l’Assemblée fédérale le 25 septembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 23 décembre 1997<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> avril 1998
 
-Approuvée par l’Assemblée fédérale le 25 septembre 1997[^1]
-
-Instrument de ratification déposé par la Suisse le 23 décembre 1997
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> avril 1998
-
-(Etat le 14 août 2013)
+(État le 26 septembre 2024)
 
 *Préambule*
 
@@ -169,13 +163,13 @@ Les Parties s’engagent, en ce qui concerne les circonscriptions des autorités
   - i) à prévoir que les juridictions, à la demande d’une des parties, mènent la procédure dans les langues régionales ou minoritaires, et/ou
   - ii) à permettre, lorsqu’une partie à un litige doit comparaître en personne devant un tribunal, qu’elle s’exprime dans sa langue régionale ou minoritaire sans pour autant encourir des frais additionnels, et/ou
   - iii) à permettre la production de documents et de preuves dans les langues régionales ou minoritaires,
-  - [tab] si nécessaire par un recours à des interprètes et à des traductions;
+- si nécessaire par un recours à des interprètes et à des traductions;
 - c)
   dans les procédures devant les juridictions compétentes en matière administrative:
   - i) à prévoir que les juridictions, à la demande d’une des parties, mènent la procédure dans les langues régionales ou minoritaires, et/ou
   - ii) à permettre, lorsqu’une partie à un litige doit comparaître en personne devant un tribunal, qu’elle s’exprime dans sa langue régionale ou minoritaire sans pour autant encourir des frais additionnels, et/ou
   - iii) à permettre la production de documents et de preuves dans les langues régionales ou minoritaires,
-  - [tab] si nécessaire par un recours à des interprètes et à des traductions;
+- si nécessaire par un recours à des interprètes et à des traductions;
 - d) à prendre des mesures afin que l’application des alinéas i et iii des par. b et c ci-dessus et l’emploi éventuel d’interprètes et de traductions n’entraînent pas de frais additionnels pour les intéressés.
 
 <sup>2.</sup>
@@ -379,14 +373,14 @@ Fait à Strasbourg, le 5 novembre 1992, en français et en anglais, les deux tex
 
 (Suivent les signatures)
 
-Champ d’application le 14 août 2013
+Champ d’application le 26 septembre 2024
 
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne* | 16 septembre | 1998 | 1<sup>er</sup> janvier | 1999 |
 | Arménie* | 25 janvier | 2002 | 1<sup>er</sup> mai | 2002 |
 | Autriche* | 28 juin | 2001 | 1<sup>er</sup> octobre | 2001 |
-| Bosnie et Herzégovine<sup>*</sup> | 21 septembre | 2010 | 1<sup>er</sup> janvier | 2011 |
+| Bosnie et Herzégovine* | 21 septembre | 2010 | 1<sup>er</sup> janvier | 2011 |
 | Chypre* | 26 août | 2002 | 1<sup>er</sup> décembre | 2002 |
 | Croatie* | 5 novembre | 1997 | 1<sup>er</sup> mars | 1998 |
 | Danemark* | 8 septembre | 2000 | 1<sup>er</sup> janvier | 2001 |
@@ -395,21 +389,22 @@ Champ d’application le 14 août 2013
 | Hongrie* | 26 avril | 1995 | 1<sup>er</sup> mars | 1998 |
 | Liechtenstein* | 18 novembre | 1997 | 1<sup>er</sup> mars | 1998 |
 | Luxembourg | 22 juin | 2005 | 1<sup>er</sup> octobre | 2005 |
-| Monténégro<sup>*</sup> | 6 juin | 2006 S | 6 juin | 2006 |
+| Monténégro* | 6 juin | 2006 S | 6 juin | 2006 |
 | Norvège* | 10 novembre | 1993 | 1<sup>er</sup> mars | 1998 |
 | Pays-Bas* <sup>a</sup> | 2 mai | 1996 | 1<sup>er</sup> mars | 1998 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)* | 22 janvier | 2024 | 22 janvier | 2024 |
 | Pologne* | 12 février | 2009 | 1<sup>er</sup> juin | 2009 |
 | République tchèque* | 15 novembre | 2006 | 1<sup>er</sup> mars | 2007 |
 | Roumanie* | 29 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
 | Royaume-Uni* <sup>b</sup> | 27 mars | 2001 | 1<sup>er</sup> juillet | 2001 |
-| [tab] Île de Man* | 23 avril | 2003 | 23 avril | 2003 |
+| Île de Man* | 23 avril | 2003 | 23 avril | 2003 |
 | Serbie* | 15 février | 2006 | 1<sup>er</sup> juin | 2006 |
 | Slovaquie* | 5 septembre | 2001 | 1<sup>er</sup> janvier | 2002 |
 | Slovénie* | 4 octobre | 2000 | 1<sup>er</sup> janvier | 2001 |
 | Suède* | 9 février | 2000 | 1<sup>er</sup> juin | 2000 |
 | Suisse* | 23 décembre | 1997 | 1<sup>er</sup> avril | 1998 |
 | Ukraine* | 19 septembre | 2005 | 1<sup>er</sup> janvier | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe.<sup>b</sup>La Charte s’applique à la Grande-Bretagne et à l’Irlande du Nord. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe.<sup>b</sup> La Charte s’applique à la Grande-Bretagne et à l’Irlande du Nord. |  |  |  |  |
 
 Réserves et déclarations
 
