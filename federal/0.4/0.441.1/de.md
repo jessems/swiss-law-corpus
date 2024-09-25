@@ -4,8 +4,8 @@ sr: "0.441.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/360"
 title: "Rahmenübereinkommen vom 1. Februar 1995 zum Schutz nationaler Minderheiten"
 lang: "de"
-version: "2006-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/360/20060912/de/xml/fedlex-data-admin-ch-eli-cc-2002-360-20060912-de-xml-2.xml"
+version: "2024-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/360/20240926/de/xml/fedlex-data-admin-ch-eli-cc-2002-360-20240926-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **2002**2630; BBl **1998** 1293
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Rahmenübereinkommen<br>zum Schutz nationaler Minderheiten
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1998
 
 In Kraft getreten für die Schweiz am 1. Februar 1999
 
-(Stand am 31. Oktober 2006)
+(Stand am 26. September 2024)
 
 Die Mitgliedstaaten des Europarats<br>und<br>die anderen Staaten, die dieses Rahmenübereinkommen unterzeichnen,
 
@@ -247,7 +247,7 @@ Dieses Rahmenübereinkommen liegt für die Mitgliedstaaten des Europarats zur Un
 
 ###### Art. 32
 
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates, anderen Unterzeichnerstaaten und jedem Staat, der diesem Rahmenübereinkommen beigetreten ist,
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates, anderen Unterzeichnerstaaten und jedem Staat, der diesem Rahmenübereinkommen beigetreten ist:
 
 - a) jede Unterzeichnung;
 - b) jede Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs- oder Beitrittsurkunde;
@@ -260,7 +260,7 @@ Geschehen zu Strassburg am 1. Februar 1995 in englischer und französischer Spra
 
 (Es folgen die Unterschriften)
 
-# Geltungsbereich am 12. September 2006[^5]
+Geltungsbereich am 26. September 2024
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -281,15 +281,14 @@ Geschehen zu Strassburg am 1. Februar 1995 in englischer und französischer Spra
 | Liechtenstein* | 18. November | 1997 | 1. März | 1998 |
 | Litauen | 23. März | 2000 | 1. Juli | 2000 |
 | Malta* | 10. Februar | 1998 | 1. Juni | 1998 |
-| Mazedonien* | 10. April | 1997 | 1. Februar | 1998 |
-| Moldova | 20. November | 1996 | 1. Februar | 1998 |
+| Moldau | 20. November | 1996 | 1. Februar | 1998 |
 | Montenegro | 11. Mai | 2001 B | 6. Juni | 2006 |
 | Niederlande* <sup>a</sup> | 16. Februar | 2005 | 1. Juni | 2005 |
+| Nordmazedonien* | 10. April | 1997 | 1. Februar | 1998 |
 | Norwegen | 17. März | 1999 | 1. Juli | 1999 |
 | Österreich* | 31. März | 1998 | 1. Juli | 1998 |
 | Polen* | 20. Dezember | 2000 | 1. April | 2001 |
 | Rumänien | 11. Mai | 1995 | 1. Februar | 1998 |
-| Russland* | 21. August | 1998 | 1. Dezember | 1998 |
 | San Marino | 5. Dezember | 1996 | 1. Februar | 1998 |
 | Schweden* | 9. Februar | 2000 | 1. Juni | 2000 |
 | Schweiz* | 21. Oktober | 1998 | 1. Februar | 1999 |
@@ -316,5 +315,4 @@ Die Schweiz erklärt, dass die Bestimmungen des Rahmenübereinkommens, die den G
 [^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 [^2]: AS 2002 2629
 [^3]: SR 0.101
-[^4]: SR 0.101.06/.07/.09
-[^5]: Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (ttp://www.eda.admin.ch/eda/de/home/topics/intorg/euroc/coswtr/monito.html).
+[^4]: SR 0.101.06, 0.101.07, 0.101.09

@@ -4,8 +4,8 @@ sr: "0.441.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/360"
 title: "Convenzione-quadro del 1° febbraio 1995 per la protezione delle minoranze nazionali"
 lang: "it"
-version: "2006-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/360/20060912/it/xml/fedlex-data-admin-ch-eli-cc-2002-360-20060912-it-xml-2.xml"
+version: "2024-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/360/20240926/it/xml/fedlex-data-admin-ch-eli-cc-2002-360-20240926-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 RU **2002** 2630; FF **1998** 903
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione-quadro<br>per la protezione delle minoranze nazionali
 
-Conclusa a Strasburgo il 1° febbraio 1995
+Conclusa a Strasburgo il 1° febbraio 1995<br>Approvata dall’Assemblea federale il 21 settembre 1998[^1]<br>Ratificata dalla Svizzera con strumento depositato il 21 ottobre 1998<br>Entrata in vigore per la Svizzera il 1° febbraio 1999
 
-Approvata dall’Assemblea federale il 21 settembre 1998[^2]
-
-Ratificata dalla Svizzera con strumento depositato il 21 ottobre 1998
-
-Entrata in vigore per la Svizzera il 1° febbraio 1999
-
-(Stato 31 ottobre 2006)
+(Stato 26 settembre 2024)
 
 Gli Stati membri del Consiglio d’Europa <br>e <br>gli altri Stati firmatari della presente Convenzione-quadro,
 
@@ -45,7 +39,7 @@ considerando che la creazione di un clima di tolleranza e di dialogo è necessar
 
 considerando che lo sviluppo di una Europa tollerante e prospera non dipende solo dalla cooperazione tra Stati ma si fonda anche su di una cooperazione transfrontaliera tra collettività locali e regionali rispettose della costituzione e dell’integrità territoriale di ogni Stato;
 
-tenendo in considerazione la Convenzione di salvaguardia dei Diritti dell’uomo e delle Libertà fondamentali[^3] ed i suoi Protocolli[^4];
+tenendo in considerazione la Convenzione di salvaguardia dei Diritti dell’uomo e delle Libertà fondamentali[^2] ed i suoi Protocolli[^3];
 
 tenendo in considerazione gli impegni relativi alla protezione delle minoranze nazionali contenuti nelle convenzioni e dichiarazioni delle Nazioni Unite nonché nei documenti della Conferenza sulla sicurezza e la cooperazione in Europa, specialmente quello di Copenaghen del 29 giugno 1990;
 
@@ -260,7 +254,7 @@ Fatto a Strasburgo, il 1<sup>o</sup> febbraio 1995, in francese ed in inglese, i
 
 (Seguono le firme)
 
-# Campo d'applicazione il 12 settembre 2006[^5]
+Campo d’applicazione il 26 settembre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -282,7 +276,7 @@ Fatto a Strasburgo, il 1<sup>o</sup> febbraio 1995, in francese ed in inglese, i
 | Lettonia<sup>*</sup> | 6 giugno | 2005 | 1° ottobre | 2005 |
 | Liechtenstein<sup>*</sup> | 18 novembre | 1997 | 1° marzo | 1998 |
 | Lituania | 23 marzo | 2000 | 1° luglio | 2000 |
-| Macedonia<sup>*</sup> | 10 aprile | 1997 | 1° febbraio | 1998 |
+| Macedonia del Nord<sup>*</sup> | 10 aprile | 1997 | 1° febbraio | 1998 |
 | Malta<sup>*</sup> | 10 febbraio | 1998 | 1° giugno | 1998 |
 | Moldova | 20 novembre | 1996 | 1° febbraio | 1998 |
 | Montenegro | 11 maggio | 2001 A | 6 giugno | 2006 |
@@ -292,7 +286,6 @@ Fatto a Strasburgo, il 1<sup>o</sup> febbraio 1995, in francese ed in inglese, i
 | Regno Unito | 15 gennaio | 1998 | 1° maggio | 1998 |
 | Repubblica Ceca | 18 dicembre | 1997 | 1° aprile | 1998 |
 | Romania | 11 maggio | 1995 | 1° febbraio | 1998 |
-| Russia<sup>*</sup> | 21 agosto | 1998 | 1° dicembre | 1998 |
 | San Marino | 5 dicembre | 1996 | 1° febbraio | 1998 |
 | Serbia | 11 maggio | 2001 A | 1° settembre | 2001 |
 | Slovacchia | 14 settembre | 1995 | 1° febbraio | 1998 |
@@ -302,8 +295,8 @@ Fatto a Strasburgo, il 1<sup>o</sup> febbraio 1995, in francese ed in inglese, i
 | Svizzera<sup>*</sup> | 21 ottobre | 1998 | 1° febbraio | 1999 |
 | Ucraina | 26 gennaio | 1998 | 1° maggio | 1998 |
 | Ungheria | 25 settembre | 1995 | 1° febbraio | 1998 |
-| [tab]* | [tab]Riserve e dichiarazioni. <br>Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| [tab]<sup>a</sup> | [tab]Per il Regno in Europa. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 Dichiarazioni
 
@@ -313,8 +306,6 @@ La Svizzera dichiara che in Svizzera costituiscono minoranze nazionali ai sensi 
 
 La Svizzera dichiara che le disposizioni della Convenzione-quadro in merito all’uso della lingua nei rapporti tra singoli e autorità amministrative sono applicabili senza pregiudicare i principi osservati dalla Confederazione e dai Cantoni nella determinazione delle lingue ufficiali.
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ ediz. franc. della presente Raccolta.
-[^2]: RU 2002 2629
-[^3]: RS 0.101
-[^4]: RS 0.101.06/.07/.09
-[^5]: Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE (ttp://www.eda.admin.ch/eda/de/home/topics/intorg/euroc/coswtr/monito.html).
+[^1]: RU 2002 2629
+[^2]: RS 0.101
+[^3]: RS 0.101.06, 0.101.07, 0.101.09
