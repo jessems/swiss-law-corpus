@@ -4,8 +4,8 @@ sr: "0.441.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/382"
 title: "Carta europea del 5 novembre 1992 delle lingue regionali o minoritarie"
 lang: "it"
-version: "2013-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20130814/it/xml/fedlex-data-admin-ch-eli-cc-2003-382-20130814-it-xml-2.xml"
+version: "2024-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20240926/it/xml/fedlex-data-admin-ch-eli-cc-2003-382-20240926-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Carta europea<br>delle lingue regionali o minoritarie
 
-Conclusa a Strasburgo il 5 novembre 1992
+Conclusa a Strasburgo il 5 novembre 1992<br>Approvata dall’Assemblea federale il 25 settembre 1997[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 23 dicembre 1997<br>Entrata in vigore per la Svizzera il 1° aprile 1998
 
-Approvata dall’Assemblea federale il 25 settembre 1997[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 23 dicembre 1997
-
-Entrata in vigore per la Svizzera il 1° aprile 1998
-
-(Stato 14 agosto 2013)
+(Stato 26 settembre 2024)
 
 *Preambolo*
 
@@ -378,11 +372,10 @@ Fatto a Strasburgo, il 5 novembre 1992, in francese e in inglese, entrambi i tes
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 agosto 2013
+Campo d’applicazione il 26 settembre 2024
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di<br> successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-|  | Dichiarazione di successione (S) |  |  |  |
 | Armenia<sup>*</sup> | 25 gennaio | 2002 | 1° maggio | 2002 |
 | Austria<sup>*</sup> | 28 giugno | 2001 | 1° ottobre | 2001 |
 | Bosnia ed Erzegovina<sup>*</sup> | 21 settembre | 2010 | 1° gennaio | 2011 |
@@ -397,9 +390,10 @@ Campo d’applicazione il 14 agosto 2013
 | Montenegro<sup>*</sup> | 6 giugno | 2006 S | 6 giugno | 2006 |
 | Norvegia<sup>*</sup> | 10 novembre | 1993 | 1° marzo | 1998 |
 | Paesi Bassi<sup>*</sup> <sup>a</sup> | 2 maggio | 1996 | 1° marzo | 1998 |
+| Parte caraibica (Bonaire, <br> Sint Eustatius e Saba)* | 22 gennaio | 2024 | 22 gennaio | 2024 |
 | Polonia<sup>*</sup> | 12 febbraio | 2009 | 1° giugno | 2009 |
 | Regno Unito<sup>*</sup> <sup>b</sup> | 27 marzo | 2001 | 1° luglio | 2001 |
-| [tab]Isola di Man<sup>*</sup> | 23 aprile | 2003 | 23 aprile | 2003 |
+| Isola di Man<sup>*</sup> | 23 aprile | 2003 | 23 aprile | 2003 |
 | Romania<sup>*</sup> | 29 gennaio | 2008 | 1° maggio | 2008 |
 | Serbia<sup>*</sup> | 15 febbraio | 2006 | 1° giugno | 2006 |
 | Slovacchia<sup>*</sup> | 5 settembre | 2001 | 1° gennaio | 2002 |
@@ -409,10 +403,9 @@ Campo d’applicazione il 14 agosto 2013
 | Svizzera<sup>*</sup> | 23 dicembre | 1997 | 1° aprile | 1998 |
 | Ucraina<sup>*</sup> | 19 settembre | 2005 | 1° gennaio | 2006 |
 | Ungheria<sup>*</sup> | 26 aprile | 1995 | 1° marzo | 1998 |
-| * | Riserve e dichiarazioni. |  |  |  |
-|  | Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| a | Per il Regno in Europa. |  |  |  |
-| b | La carta vale per la Gran Bretagna per l’Irlanda del Nord. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| <sup>b</sup> La carta vale per la Gran Bretagna per l’Irlanda del Nord. |  |  |  |  |
 
 Riserve e dichiarazioni
 
