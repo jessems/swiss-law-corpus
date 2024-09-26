@@ -4,8 +4,8 @@ sr: "131.218"
 eli: "https://fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga"
 title: "Verfassung des Kantons Zug, vom 31. Januar 1894"
 lang: "de"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20190322/de/xml/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20190322-de-xml-6.xml"
+version: "2024-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20240927/de/xml/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20240927-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Zug
 
-vom 31. Januar 1894 (Stand am 22. März 2019)[^1]
+vom 31. Januar 1894 (Stand am 27. September 2024)[^1]
 
 # I. Titel: Allgemeine Grundsätze
 
@@ -207,6 +207,18 @@ Das Gesetz bestimmt für jede Gemeindeart den Kreis der Stimmberechtigten.
 
 Das Gesetz regelt die Einrichtung der Stimmregister und das Verfahren bei den Wahlen und Abstimmungen.
 
+###### § 29a[^35]
+
+<sup>1</sup>
+
+Die Transparenz in der Politik wird gewährleistet, indem:
+
+- a. die im Kantonsrat vertretenen politischen Parteien ihre Finanzierung offenlegen;
+- b. die Finanzierung von bedeutenden Kampagnen im Hinblick auf kantonale Wahlen und Abstimmungen offengelegt werden;
+- c. die vom Volk in öffentliche kantonale Ämter gewählten Personen ihre Interessenbindungen offenlegen.
+
+<sup>2</sup> Das Gesetz regelt die Einzelheiten.
+
 # III. Titel: Öffentliche Gewalten
 
 ## I. Abschnitt: Souveräne Gewalt
@@ -227,18 +239,18 @@ Die verfassungsmässigen Rechte werden vom Volke ausgeübt:
   - 1. der beiden Mitglieder des schweizerischen Ständerates für eine vierjährige Amtsdauer,
   - 2. der Mitglieder des Kantonsrates,
   - 3. der Mitglieder des Regierungsrates,
-  - 4.[^35] der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Strafgerichtes, des Obergerichtes und des Verwaltungsgerichtes; vorbehalten bleibt die Wahl ausserordentlicher Ersatzmitglieder durch den Kantonsrat gemäss § 41 Bst. l,
+  - 4.[^36] der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Strafgerichtes, des Obergerichtes und des Verwaltungsgerichtes; vorbehalten bleibt die Wahl ausserordentlicher Ersatzmitglieder durch den Kantonsrat gemäss § 41 Bst. l,
   - 5. aller weitern Behörden, Beamten und Angestellten, deren Wahl verfassungsgemäss oder nach eidgenössischen und kantonalen Gesetzen dem Volke zusteht.
 
 ###### § 32
 
-<sup>1</sup> Jede Veränderung der schweizerischen Bundesverfassung[^36] muss dem Volke zur Annahme oder Verwerfung vorgelegt werden.
+<sup>1</sup> Jede Veränderung der schweizerischen Bundesverfassung[^37] muss dem Volke zur Annahme oder Verwerfung vorgelegt werden.
 
-<sup>2</sup> Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme (Art. 121 BV[^37]).
+<sup>2</sup> Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme (Art. 121 BV[^38]).
 
-###### § 33[^38]
+###### § 33[^39]
 
-###### § 34[^39]
+###### § 34[^40]
 
 <sup>1</sup> Gesetze und allgemeinverbindliche Kantonsratsbeschlüsse sowie Beschlüsse, die eine neue einmalige Ausgabe von mehr als 500 000 Franken oder eine neue wiederkehrende Ausgabe von mehr als 50 000 Franken im Jahr zur Folge haben, unterliegen der Volksabstimmung, wenn ein entsprechendes von 1500 Stimmberechtigten unterzeichnetes Begehren eingereicht wird (Referendum).
 
@@ -252,7 +264,7 @@ Die verfassungsmässigen Rechte werden vom Volke ausgeübt:
 
 <sup>6</sup> Dem Kantonsrat steht das Recht zu, ein Gesetz oder einen Beschluss in seiner Gesamtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
 
-###### § 35[^40]
+###### § 35[^41]
 
 <sup>1</sup> 2000 Stimmberechtigte können unterschriftlich das Begehren um Erlass, Aufhebung oder Änderung eines Gesetzes oder eines Kantonsratsbeschlusses stellen (Gesetzesinitiative) sowie die Einreichung einer Standesinitiative beim Bund verlangen. Ausgenommen sind Beschlüsse, die ausschliesslich in die Zuständigkeit des Kantonsrates fallen.
 
@@ -282,7 +294,7 @@ Alle Volksbegehren sind der Stempelpflicht enthoben. Für Beglaubigung der Stimm
 
 ## II. Abschnitt: Gesetzgebende und aufsehende Gewalt
 
-###### § 38[^41]
+###### § 38[^42]
 
 <sup>1</sup> Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus 80 Mitgliedern.
 
@@ -292,40 +304,40 @@ Alle Volksbegehren sind der Stempelpflicht enthoben. Für Beglaubigung der Stimm
 
 <sup>4</sup> Die Zuteilung der Sitze aufgrund der Stimmenzahlen erfolgt zuerst an die Parteien und politischen Gruppierungen entsprechend deren Wählerstärke im Kanton. Danach werden die Sitze der Parteien und politischen Gruppierungen auf die Wahlkreise nach Massgabe ihrer Sitzzahl gemäss Absatz 3 zugeteilt (doppeltproportionales Zuteilungsverfahren).
 
-###### § 39[^42]
+###### § 39[^43]
 
 ###### § 40
 
 <sup>1</sup> Der Kantonsrat ernennt durch geheime Abstimmung auf die Dauer von zwei Jahren aus seiner Mitte den Präsidenten, den Vizepräsidenten und zwei Stimmenzähler.
 
-<sup>2</sup> …[^43]
+<sup>2</sup> …[^44]
 
 ###### § 41
 
-Dem Kantonsrat kommen folgende Obliegenheiten zu:[^44]
+Dem Kantonsrat kommen folgende Obliegenheiten zu:[^45]
 
 - a. die Entscheidung über die Vollmachten seiner Mitglieder;
-- b. das ausschliessliche Recht der Gesetzgebung mit Vorbehalt der Bestimmungen der §§ 33[^45], 34 und 35;
+- b. das ausschliessliche Recht der Gesetzgebung mit Vorbehalt der Bestimmungen der §§ 33[^46], 34 und 35;
 - c. die Oberaufsicht über die Behörden, sowie über die Erhaltung und Vollziehung der Verfassung und der Gesetze;
 - d. die Oberaufsicht über den Staatshaushalt;
 - e. die Festsetzung der Besoldungen und amtlichen Gebühren;
 - f. das Recht der Begnadigung und der Amnestie für politische Verbrechen und Vergehen;
-- g.[^46] die Beschlussfassung über die Amtsberichte des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes sowie über die vom Regierungsrat jährlich abzulegende Staatsrechnung;
-- h.[^47] die Beschlussfassung über die Budgets und Nachtragskredite sowie die Genehmigung der Leistungsaufträge;
+- g.[^47] die Beschlussfassung über die Amtsberichte des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes sowie über die vom Regierungsrat jährlich abzulegende Staatsrechnung;
+- h.[^48] die Beschlussfassung über die Budgets und Nachtragskredite sowie die Genehmigung der Leistungsaufträge;
 - i. die Genehmigung aller Verträge mit andern Kantonen unter Vorbehalt der Bundeskompetenz, sowie der Verträge über Salzlieferungen;
 - k. die Behandlung eingehender Bittschriften und Beschwerden;
-- l. 1.[^48] die Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Kantonsgerichtes und des Strafgerichtes je auf die Dauer von sechs Jahren;
-  - 2.[^49] die Festsetzung der Zahl der hauptamtlichen Richter an jedem Gericht und deren Wahl aus den Mitgliedern des betreffenden Gerichtes,
-  - 3.[^50] die Wahl der Präsidenten des Kantonsgerichtes und des Strafgerichtes aus den Mitgliedern dieser Gerichte,
-  - 4.[^51] die Wahl der Präsidenten des Obergerichtes und des Verwaltungsgerichtes aus den Mitgliedern dieser Gerichte,
-  - 5.[^52] die Wahl ausserordentlicher Ersatzmitglieder der Gerichte; die Einzelheiten regelt das Gesetz,
+- l. 1.[^49] die Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Kantonsgerichtes und des Strafgerichtes je auf die Dauer von sechs Jahren;
+  - 2.[^50] die Festsetzung der Zahl der hauptamtlichen Richter an jedem Gericht und deren Wahl aus den Mitgliedern des betreffenden Gerichtes,
+  - 3.[^51] die Wahl der Präsidenten des Kantonsgerichtes und des Strafgerichtes aus den Mitgliedern dieser Gerichte,
+  - 4.[^52] die Wahl der Präsidenten des Obergerichtes und des Verwaltungsgerichtes aus den Mitgliedern dieser Gerichte,
+  - 5.[^53] die Wahl ausserordentlicher Ersatzmitglieder der Gerichte; die Einzelheiten regelt das Gesetz,
   - [tab] je auf die Dauer von vier Jahren;
-- m.[^53] Wahl des Landschreibers;
-- n.[^54] die Bestätigung der vom Regierungsrat vorgenommenen Wahlen der vom Kanton zu wählenden Mitglieder des Bankrates und der Revisionsstelle der Zuger Kantonalbank;
-- o.[^55] der Entscheid über Kompetenz-Streitigkeiten zwischen der vollziehenden und der richterlichen Gewalt;
-- p.[^56] …
-- q.[^57] die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt sind und
-- r.[^58] die Ausübung der den Kantonen in der Bundesverfassung[^59] eingeräumten bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung, Referendum, Standesinitiative).
+- m.[^54] Wahl des Landschreibers;
+- n.[^55] die Bestätigung der vom Regierungsrat vorgenommenen Wahlen der vom Kanton zu wählenden Mitglieder des Bankrates und der Revisionsstelle der Zuger Kantonalbank;
+- o.[^56] der Entscheid über Kompetenz-Streitigkeiten zwischen der vollziehenden und der richterlichen Gewalt;
+- p.[^57] …
+- q.[^58] die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt sind und
+- r.[^59] die Ausübung der den Kantonen in der Bundesverfassung[^60] eingeräumten bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung, Referendum, Standesinitiative).
 
 ###### § 42
 
@@ -345,9 +357,9 @@ Um gültig verhandeln zu können, ist die Anwesenheit der absoluten Mehrheit der
 
 ###### § 45
 
-<sup>1</sup> Der Regierungsrat besteht aus sieben Mitgliedern.[^60]
+<sup>1</sup> Der Regierungsrat besteht aus sieben Mitgliedern.[^61]
 
-<sup>2</sup> In den eidgenössischen Räten dürfen keine Mitglieder des Regierungsrates sitzen.[^61]
+<sup>2</sup> In den eidgenössischen Räten dürfen keine Mitglieder des Regierungsrates sitzen.[^62]
 
 ###### § 46
 
@@ -362,25 +374,25 @@ Der Regierungsrat ist mit dem Vollzug der Gesetze, Verordnungen und Beschlüsse 
 - a. die Besorgung der innern und äussern Angelegenheiten;
 - b. die Vorsorge für Erhaltung der öffentlichen Ordnung und Sicherheit;
 - c. die Beaufsichtigung und Leitung aller Zweige der Verwaltung;
-- d.[^62] der Erlass der notwendigen Verordnungen;
+- d.[^63] der Erlass der notwendigen Verordnungen;
 - e. die Einreichung von Vorschlägen zu Gesetzen und Beschlüssen an den Kantonsrat;
 - f. die Vorlage eines Berichtes über seine Geschäftsführung, der Staatsrechnung und des Voranschlages (Budgets) des nächsten Rechnungsjahres;
-- g.[^63] Vorschläge für die vom Kantonsrat zu bestätigenden Wahlen von Behörden und Beamten;
-- h.[^64] die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter Vorbehalt der Zuständigkeit des Verwaltungsgerichtes;
-- i.[^65] der Vollzug der in Rechtskraft erwachsenen Strafurteile, sofern das Gesetz nichts anderes bestimmt;
-- k.[^66] die Vornahme aller dem Kanton zustehenden Wahlen, welche nicht durch Verfassung oder Gesetz einer andern Behörde oder dem Volk übertragen sind.
+- g.[^64] Vorschläge für die vom Kantonsrat zu bestätigenden Wahlen von Behörden und Beamten;
+- h.[^65] die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter Vorbehalt der Zuständigkeit des Verwaltungsgerichtes;
+- i.[^66] der Vollzug der in Rechtskraft erwachsenen Strafurteile, sofern das Gesetz nichts anderes bestimmt;
+- k.[^67] die Vornahme aller dem Kanton zustehenden Wahlen, welche nicht durch Verfassung oder Gesetz einer andern Behörde oder dem Volk übertragen sind.
 
-<sup>2</sup> Die Mitglieder des Regierungsrates haben im Kantonsrat beratende Stimme und das Recht, zu allen Geschäften Anträge zu stellen.[^67]
+<sup>2</sup> Die Mitglieder des Regierungsrates haben im Kantonsrat beratende Stimme und das Recht, zu allen Geschäften Anträge zu stellen.[^68]
 
 ###### § 48
 
 Die Geschäftsordnung des Regierungsrates wird durch ein vom Kantonsrat aufzustellendes Reglement bestimmt.
 
-## IV. Abschnitt:[^68] Richterliche Gewalt[^69]
+## IV. Abschnitt:[^69] Richterliche Gewalt[^70]
 
 ### A. Friedensrichter
 
-###### § 49[^70]
+###### § 49[^71]
 
 <sup>1</sup> Ordentliche Schlichtungsbehörde ist der Friedensrichter.
 
@@ -388,15 +400,15 @@ Die Geschäftsordnung des Regierungsrates wird durch ein vom Kantonsrat aufzuste
 
 <sup>3</sup> Das Gesetz kann vorsehen, dass zwei oder mehrere Gemeinden einen gemeinsamen Friedensrichter einsetzen.
 
-###### § 50[^71]
+###### § 50[^72]
 
 Das Gesetz kann für bestimmte Streitsachen besondere Schlichtungsbehörden vorsehen.
 
-###### § 51[^72]
+###### § 51[^73]
 
 ### B. Kantonsgericht
 
-###### § 52[^73]
+###### § 52[^74]
 
 Das Kantonsgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimmten Zahl von Mitgliedern und Ersatzmitgliedern.
 
@@ -404,43 +416,43 @@ Das Kantonsgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimm
 
 ###### § 53
 
-<sup>1</sup> Das Strafgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimmten Zahl von Mitgliedern und Ersatzmitgliedern.[^74]
+<sup>1</sup> Das Strafgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimmten Zahl von Mitgliedern und Ersatzmitgliedern.[^75]
 
-<sup>2</sup> …[^75]
+<sup>2</sup> …[^76]
 
 ### D. Obergericht
 
-###### § 54[^76]
+###### § 54[^77]
 
-<sup>1</sup> Das Obergericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten Anzahl von Mitgliedern und Ersatzmitgliedern.[^77]
+<sup>1</sup> Das Obergericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten Anzahl von Mitgliedern und Ersatzmitgliedern.[^78]
 
-<sup>2</sup> Es ist die oberste kantonale Gerichtsbehörde in Zivil- und Strafsachen und übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizeikommandos und der Übertretungsstrafbehörden der Gemeinden – sowie über das Konkursamt und die Betreibungsämter aus.[^78]
+<sup>2</sup> Es ist die oberste kantonale Gerichtsbehörde in Zivil- und Strafsachen und übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizeikommandos und der Übertretungsstrafbehörden der Gemeinden – sowie über das Konkursamt und die Betreibungsämter aus.[^79]
 
 <sup>3</sup> In diesem Bereich kann es dem Kantonsrat den Erlass von Gesetzen und Beschlüssen vorschlagen.
 
-### E.[^79] Verwaltungsgericht
+### E.[^80] Verwaltungsgericht
 
 ###### § 55
 
-<sup>1</sup> Das Verwaltungsgericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten Anzahl von Mitgliedern und Ersatzmitgliedern.[^80]
+<sup>1</sup> Das Verwaltungsgericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten Anzahl von Mitgliedern und Ersatzmitgliedern.[^81]
 
 <sup>2</sup> Das Verwaltungsgericht ist die oberste kantonale Gerichtsbehörde in Verwaltungssachen.
 
 <sup>3</sup> Im Bereich der Verwaltungsgerichtsbarkeit kann es dem Kantonsrat den Erlass von Gesetzen und Beschlüssen vorschlagen.
 
-### F.[^81] Jugendstrafrechtspflege
+### F.[^82] Jugendstrafrechtspflege
 
-###### § 56[^82]
+###### § 56[^83]
 
 Das Gesetz regelt die Organisation der Jugendstrafrechtspflege. Es kann für diese besondere Gerichte vorsehen.
 
-### G.[^83] …
+### G.[^84] …
 
-###### § 57[^84]
+###### § 57[^85]
 
-### H.[^85] Allgemeine Bestimmungen
+### H.[^86] Allgemeine Bestimmungen
 
-###### § 58[^86]
+###### § 58[^87]
 
 <sup>1</sup> Das Gesetz bestimmt die Organisation und Zuständigkeit der Gerichtsbehörden.
 
@@ -448,23 +460,23 @@ Das Gesetz regelt die Organisation der Jugendstrafrechtspflege. Es kann für die
 
 ###### § 59
 
-<sup>1</sup> Die Verhandlungen vor den Gerichten sind öffentlich.[^87]
+<sup>1</sup> Die Verhandlungen vor den Gerichten sind öffentlich.[^88]
 
 <sup>2</sup> Das Gesetz bestimmt die Ausnahmen.
 
-###### § 60[^88]
+###### § 60[^89]
 
 ###### § 61
 
 Zu einem gültigen Rechtsspruch ist die Anwesenheit der festgesetzten Mitgliederzahl der Gerichte oder ihrer Abteilungen erforderlich.
 
-###### § 62[^89]
+###### § 62[^90]
 
-###### § 63[^90]
+###### § 63[^91]
 
 <sup>1</sup> Die Justizverwaltung ist Sache der Gerichte. Das Gesetz regelt die Einzelheiten.
 
-<sup>2</sup> Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern, die der Aufsicht des Obergerichts unterstehen, werden vom Verwaltungsgericht beurteilt. Zur Beurteilung von Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern, die der Aufsicht des Verwaltungsgerichts unterstehen, ist das Obergericht zuständig.[^91]
+<sup>2</sup> Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern, die der Aufsicht des Obergerichts unterstehen, werden vom Verwaltungsgericht beurteilt. Zur Beurteilung von Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern, die der Aufsicht des Verwaltungsgerichts unterstehen, ist das Obergericht zuständig.[^92]
 
 #### §§ 64–69
 
@@ -476,15 +488,15 @@ Aufgehoben
 
 ###### § 70
 
-<sup>1</sup> Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen.[^92]
+<sup>1</sup> Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen.[^93]
 
-<sup>2</sup> Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der Gemeinde.[^93]
+<sup>2</sup> Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der Gemeinde.[^94]
 
-<sup>3–6</sup> …[^94]
+<sup>3–6</sup> …[^95]
 
 ### B. Bürgergemeinde
 
-###### § 71[^95]
+###### § 71[^96]
 
 Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten.
 
@@ -492,23 +504,23 @@ Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten.
 
 ###### § 72
 
-<sup>1</sup> Die Kirchgemeinde umfasst die in ihrem Gebiet wohnhaften Personen gleicher Konfession.[^96]
+<sup>1</sup> Die Kirchgemeinde umfasst die in ihrem Gebiet wohnhaften Personen gleicher Konfession.[^97]
 
-<sup>2</sup> Kollaturrechte bleiben vorbehalten, sind aber zuhanden der Kirchgemeinde ablösbar.[^97]
+<sup>2</sup> Kollaturrechte bleiben vorbehalten, sind aber zuhanden der Kirchgemeinde ablösbar.[^98]
 
-<sup>3–5</sup> …[^98]
+<sup>3–5</sup> …[^99]
 
 ### D. Korporationsgemeinde
 
-###### § 73[^99]
+###### § 73[^100]
 
 <sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde.
 
 <sup>2</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen.
 
-### E. Gemeinsame Bestimmungen[^100]
+### E. Gemeinsame Bestimmungen[^101]
 
-###### § 74[^101]
+###### § 74[^102]
 
 <sup>1</sup> Die Gemeinden, ausgenommen die Korporationsgemeinden, erheben Steuern, wenn ihre Einnahmen zur Erfüllung ihrer Aufgaben nicht ausreichen.
 
@@ -516,21 +528,21 @@ Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten.
 
 ###### § 75
 
-Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kultuszwecke einer Religionsgenossenschaft, der er nicht angehört, auferlegt werden (Art. 49 BV[^102]).
+Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kultuszwecke einer Religionsgenossenschaft, der er nicht angehört, auferlegt werden (Art. 49 BV[^103]).
 
 ###### § 76
 
-<sup>1</sup> Die nähere Organisation der Gemeinden und deren Befugnisse werden durch das Gesetz bestimmt.[^103]
+<sup>1</sup> Die nähere Organisation der Gemeinden und deren Befugnisse werden durch das Gesetz bestimmt.[^104]
 
-<sup>2 und<sup>3</sup></sup> …[^104]
+<sup>2 und<sup>3</sup></sup> …[^105]
 
 # IV. Titel: Amtsdauer und Wahlart der Behörden
 
-###### § 77[^105]
+###### § 77[^106]
 
 <sup>1</sup> Die Amtsdauer der vom Volk oder vom Kantonsrat gewählten kantonalen Behörden und Beamten sowie der vom Volk gewählten Behörden und Beamten der Gemeinden beträgt vier Jahre.
 
-<sup>2</sup> Die Amtsdauer der Mitglieder und Ersatzmitglieder der Gerichte sowie der Schlichtungsbehörden beträgt sechs Jahre. Ersatz- und Ergänzungswahlen erfolgen für den Rest der Amtsdauer.[^106]
+<sup>2</sup> Die Amtsdauer der Mitglieder und Ersatzmitglieder der Gerichte sowie der Schlichtungsbehörden beträgt sechs Jahre. Ersatz- und Ergänzungswahlen erfolgen für den Rest der Amtsdauer.[^107]
 
 ###### § 78
 
@@ -539,20 +551,20 @@ Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kult
 An der Urne werden gewählt:
 
 - a. die beiden Ständeräte;
-- b.[^107] von den kantonalen Behörden: die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts, des Kantonsgerichts, des Strafgerichts und des Verwaltungsgerichts;
-- c.[^108] von den Behörden der Einwohnergemeinde: die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.[^109]
+- b.[^108] von den kantonalen Behörden: die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts, des Kantonsgerichts, des Strafgerichts und des Verwaltungsgerichts;
+- c.[^109] von den Behörden der Einwohnergemeinde: die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.[^110]
 
-<sup>2</sup> Bei den Wahlen der Mitglieder des Kantonsrates und des Grossen Gemeinderates muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens zur Anwendung kommen.[^110]
+<sup>2</sup> Bei den Wahlen der Mitglieder des Kantonsrates und des Grossen Gemeinderates muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens zur Anwendung kommen.[^111]
 
-<sup>2a</sup> Die Gesamterneuerungswahlen des Kantonsrats richten sich nach dem Verhältniswahlrecht im Sinne von § 38.[^111]
+<sup>2a</sup> Die Gesamterneuerungswahlen des Kantonsrats richten sich nach dem Verhältniswahlrecht im Sinne von § 38.[^112]
 
-<sup>3</sup> Die übrigen Wahlen werden im Majorzverfahren durchgeführt..[^112]
+<sup>3</sup> Die übrigen Wahlen werden im Majorzverfahren durchgeführt..[^113]
 
-<sup>4 und<sup>5</sup></sup> …[^113]
+<sup>4 und<sup>5</sup></sup> …[^114]
 
 # V. Titel: Bestimmungen betreffend Verfassungsrevision
 
-###### § 79[^114]
+###### § 79[^115]
 
 <sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 
@@ -562,9 +574,9 @@ An der Urne werden gewählt:
 
 <sup>4</sup> Dem Kantonsrat steht das Recht zu, eine Verfassungs-Revision in ihrer Gesamtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
 
-## §§ 80–83[^115]
+## §§ 80–83[^116]
 
-###### § 84[^116]
+###### § 84[^117]
 
 <sup>1</sup> Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr sind auf dem Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen für den Fall von Katastrophen, kriegerischen Ereignissen oder anderen Notlagen, die wegen ausserordentlicher sachlicher und zeitlicher Dringlichkeit im vorgeschriebenen Verfahren und mit den ordentlichen Mitteln nicht bewältigt werden können.
 
@@ -584,11 +596,11 @@ Ist die vorwürfige Verfassung von der Mehrheit der an der Abstimmung teilnehmen
 
 <sup>3</sup> Für die Vorberatung dieser Gesetzesentwürfe hat der Kantonsrat eigene Kommissionen zu bezeichnen.
 
-###### § 3[^117]
+###### § 3[^118]
 
 Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht, fallen auch Personen weiblichen Geschlechtes unter diese Bestimmung, soweit sich nicht ausdrücklich oder aus dem Zweck etwas anderes ergibt.
 
-###### § 4[^118]
+###### § 4[^119]
 
 ###### § 5
 
@@ -596,13 +608,13 @@ Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht,
 
 <sup>2</sup> Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht zur gleichen Zeit stattfinden.
 
-###### § 6[^119]
+###### § 6[^120]
 
-###### § 7[^120]
+###### § 7[^121]
 
 Die am 1.1.2007 beginnende Amtsdauer der Mitglieder des Ständerates wird um ein Jahr verlängert. Sie endet mit Beginn der Wintersession des Ständerates im Jahre 2011.
 
-###### § 8[^121]
+###### § 8[^122]
 
 Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in § 78 Absatz 1 Buchstabe c der Kantonsverfassung an der Urne gewählt wurden, bleiben bis zum Ablauf der laufenden Amtsperiode im Amt.
 
@@ -904,6 +916,8 @@ Niederlassung
 
 **Obergericht** s. Gerichte
 
+**Offenlegung** der Politikfinanzierung 29*a*
+
 **Öffentlichkeit**
 
 - – des Staatshaushaltes 12
@@ -920,6 +934,8 @@ Niederlassung
 - – Behandlung durch Kantonsrat 41*k*
 
 **Pfrundvermögen** Steuerfreiheit 15
+
+Politikfinanzierung, Offenlegung 29*a*
 
 Polizei
 
@@ -1049,6 +1065,8 @@ Strafrecht
 
 **Teilrevision**, Totalrevision s. Revision
 
+**Transparenz**, in der Politik 29*a*
+
 **Unentgeltlichkeit** der Rechtspflege 7
 
 Unvereinbarkeit
@@ -1131,7 +1149,7 @@ Wahlen
 
 **Zwangsabtretung** 11
 
-[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
 [^2]: SR 101
 [^3]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 7, 15, 72 und 122 der BV vom 18. April 1999 (SR 101).
 [^4]: [BS 1 3; AS 1985 1648]. Der genannten Bestimmung entsprechen heute die Art. 15, 19, 41, 62 und 63 der BV vom 18. April 1999 (SR 101).
@@ -1165,90 +1183,91 @@ Wahlen
 [^32]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 [^33]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 [^34]: Angenommen in der Volksabstimmung vom 6. Dez. 1954, in Kraft seit 1. Juli 1955 (GS 17 192 193). Gewährleistungsbeschluss vom 25. März 1955 (BBl 1955 I 567 131).
-[^35]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
-[^36]: SR 101
-[^37]: [BS 1 3; AS 1977 2230]. Den genannten Bestimmungen entsprechen heute die Art. 136, 139, 140, 192 und 194 der BV vom 18. April 1999 (SR 101).
-[^38]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^39]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^35]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 27. Sept. 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 2, 1707).
+[^36]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
+[^37]: SR 101
+[^38]: [BS 1 3; AS 1977 2230]. Den genannten Bestimmungen entsprechen heute die Art. 136, 139, 140, 192 und 194 der BV vom 18. April 1999 (SR 101).
+[^39]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 [^40]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^41]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 2. Nov. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
-[^42]: Aufgehoben in der Volksabstimmung vom 8. Juni 1997, mit Wirkung seit 1. Jan. 1998. Gewährleistungsbeschluss vom 15. Juni 1998 (BBl 1998 3597 Art. 1 Ziff. 3, 3).
-[^43]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^44]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^45]: Diese Bestimmung ist heute aufgehoben.
-[^46]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^41]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^42]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 2. Nov. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
+[^43]: Aufgehoben in der Volksabstimmung vom 8. Juni 1997, mit Wirkung seit 1. Jan. 1998. Gewährleistungsbeschluss vom 15. Juni 1998 (BBl 1998 3597 Art. 1 Ziff. 3, 3).
+[^44]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^45]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^46]: Diese Bestimmung ist heute aufgehoben.
 [^47]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^48]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
-[^49]: Ursprünglich Ziff. 1.
-[^50]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^51]: Ursprünglich Ziff. 3.
-[^52]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^53]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^54]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 1. Jan. 1995. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
-[^55]: Ursprünglich Bst. p. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^56]: Ursprünglich Bst. q. Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 2 2153).
-[^57]: Ursprünglich Bst. r. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^58]: Ursprünglich Bst. s. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^59]: SR 101
-[^60]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^61]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 2. Nov. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
-[^62]: Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
+[^48]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^49]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
+[^50]: Ursprünglich Ziff. 1.
+[^51]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^52]: Ursprünglich Ziff. 3.
+[^53]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^54]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^55]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 1. Jan. 1995. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
+[^56]: Ursprünglich Bst. p. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^57]: Ursprünglich Bst. q. Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 2 2153).
+[^58]: Ursprünglich Bst. r. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^59]: Ursprünglich Bst. s. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^60]: SR 101
+[^61]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^62]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 2. Nov. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
 [^63]: Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
-[^64]: Angenommen in der Volksabstimmung vom 13. Juni 1976, in Kraft seit 13. Juni 1976. Gewährleistungsbeschluss vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
-[^65]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^66]: Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
-[^67]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^68]: Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
-[^69]: Angenommen in der Volksabstimmung vom 13. Juni 1976, in Kraft seit 13. Juni 1976. Gewährleistungsbeschluss vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
-[^70]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^64]: Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
+[^65]: Angenommen in der Volksabstimmung vom 13. Juni 1976, in Kraft seit 13. Juni 1976. Gewährleistungsbeschluss vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
+[^66]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^67]: Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
+[^68]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^69]: Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
+[^70]: Angenommen in der Volksabstimmung vom 13. Juni 1976, in Kraft seit 13. Juni 1976. Gewährleistungsbeschluss vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
 [^71]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^72]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^73]: Angenommen in der Volksabstimmung vom 9. Juni 1996, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 2, I 1393).
-[^74]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
-[^75]: Aufgehoben in der Volksabstimmung vom 12. März 2000, mit Wirkung seit 1. Jan. 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
-[^76]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^77]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^72]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^73]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^74]: Angenommen in der Volksabstimmung vom 9. Juni 1996, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 2, I 1393).
+[^75]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
+[^76]: Aufgehoben in der Volksabstimmung vom 12. März 2000, mit Wirkung seit 1. Jan. 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
+[^77]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 [^78]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^79]: Ursprünglich D.bis. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^80]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^81]: Ursprünglich Bst. E.
-[^82]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^83]: Ursprünglich Bst. F.
-[^84]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^85]: Ursprünglich Bst. G.
-[^86]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^87]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^88]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^89]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^90]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^91]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 1. Jan. 1995. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
-[^92]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^79]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^80]: Ursprünglich D.bis. Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^81]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^82]: Ursprünglich Bst. E.
+[^83]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^84]: Ursprünglich Bst. F.
+[^85]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^86]: Ursprünglich Bst. G.
+[^87]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^88]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^89]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+[^90]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^91]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^92]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 1. Jan. 1995. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
 [^93]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^94]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^95]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^94]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^95]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 [^96]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 [^97]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^98]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^99]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^98]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^99]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 [^100]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 [^101]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^102]: [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 15 der BV vom 18. April 1999 (SR 101).
-[^103]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^104]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^105]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 1. Jan. 1995. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
-[^106]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
-[^107]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
+[^102]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^103]: [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 15 der BV vom 18. April 1999 (SR 101).
+[^104]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^105]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^106]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 1. Jan. 1995. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
+[^107]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 [^108]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
-[^109]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^110]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 15. Juni 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
-[^111]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 2. Nov. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
-[^112]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 15. Juni 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
-[^113]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[^114]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^115]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^116]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-[^117]: Angenommen in der Volksabstimmung vom 7. Febr. 1971, in Kraft seit 7. Febr. 1971. Gewährleistungsbeschluss vom 10. Juni 1971 (BBl 1971 I 1514 1344).
-[^118]: Dahingefallen infolge der Strafprozessordnung für den Kanton Zug vom 3. Okt. 1940.
-[^119]: Dahingefallen infolge des Gesetzes vom 17. April 1902 betreffend das Verfahren bei Wahlen und Abstimmungen.
-[^120]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
+[^109]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
+[^110]: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^111]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 15. Juni 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
+[^112]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 2. Nov. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
+[^113]: Angenommen in der Volksabstimmung vom 9. Juni 2013, in Kraft seit 15. Juni 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 3 3723).
+[^114]: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+[^115]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^116]: Aufgehoben in der Volksabstimmung vom 2. Dez. 1990, mit Wirkung seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^117]: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+[^118]: Angenommen in der Volksabstimmung vom 7. Febr. 1971, in Kraft seit 7. Febr. 1971. Gewährleistungsbeschluss vom 10. Juni 1971 (BBl 1971 I 1514 1344).
+[^119]: Dahingefallen infolge der Strafprozessordnung für den Kanton Zug vom 3. Okt. 1940.
+[^120]: Dahingefallen infolge des Gesetzes vom 17. April 1902 betreffend das Verfahren bei Wahlen und Abstimmungen.
 [^121]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
+[^122]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 30. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
