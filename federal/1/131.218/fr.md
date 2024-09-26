@@ -4,8 +4,8 @@ sr: "131.218"
 eli: "https://fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga"
 title: "Constitution du canton de Zoug, du 31 janvier 1894"
 lang: "fr"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20190322/fr/xml/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20190322-fr-xml-6.xml"
+version: "2024-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20240927/fr/xml/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20240927-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,15 @@ Traduction[^1]
 
 Constitution <br>du canton de Zoug
 
-du 31 janvier 1894 (Etat le 22 mars 2019)[^2]
+du 31 janvier 1894 (État le 27 septembre 2024)[^2]
 
 # Titre I Principes généraux
 
 ###### § 1
 
-<sup>1</sup> Le canton de Zoug est un Etat libre démocratique.
+<sup>1</sup> Le canton de Zoug est un État libre démocratique.
 
-<sup>2</sup> Il est, en tant que tel, autant que la souveraineté n’est pas limitée par la Constitution fédérale[^3], un Etat confédéré souverain de la Confédération suisse.
+<sup>2</sup> Il est, en tant que tel, autant que la souveraineté n’est pas limitée par la Constitution fédérale[^3], un État confédéré souverain de la Confédération suisse.
 
 ###### § 2
 
@@ -63,7 +63,7 @@ La gratuité de la justice et de l’assistance judiciaire est garantie par les 
 
 <sup>3</sup> Nul ne peut être arrêté sauf dans les cas visés par la loi et des règles prescrites. Chaque personne arrêtée sera interrogée en règlegénérale immédiatement.
 
-<sup>4</sup> L’Etat doit fournir une réparation morale et une compensation adéquate aux personnes mises en état d’arrestation illégalement ou sans culpabilité.
+<sup>4</sup> L’État doit fournir une réparation morale et une compensation adéquate aux personnes mises en état d’arrestation illégalement ou sans culpabilité.
 
 <sup>5</sup> Pour obtenir un aveu, des moyens de contraintes ne peuvent être appliqués.
 
@@ -77,15 +77,15 @@ La liberté d’expression par la parole et l’écriture ainsi que le droit de 
 
 ###### § 11
 
-<sup>1</sup> La propriété des personnes privées, des corporations cléricales ou laïques et des communes est inviolable. Sous la haute surveillance de l’Etat, les communes, ainsi que les corporations cléricales et laïques peuvent gérer leur fortune et utiliser les revenus dans le cadre de la loi et des règlements des fondations.
+<sup>1</sup> La propriété des personnes privées, des corporations cléricales ou laïques et des communes est inviolable. Sous la haute surveillance de l’État, les communes, ainsi que les corporations cléricales et laïques peuvent gérer leur fortune et utiliser les revenus dans le cadre de la loi et des règlements des fondations.
 
 <sup>2</sup> La création de nouvelles corporations est soumise à l’approbation du Grand Conseil.
 
-<sup>3</sup> La cession de biens immobiliers à des fins publiques peut être demandée uniquement pour des considérations de bien-être général par l’Etat ou les communes, et contre une indemnisation intégrale.
+<sup>3</sup> La cession de biens immobiliers à des fins publiques peut être demandée uniquement pour des considérations de bien-être général par l’État ou les communes, et contre une indemnisation intégrale.
 
 ###### § 12
 
-La publicité des finances de l’Etat est assurée. Aucun électeur dans le canton ne peut s’en voir refuser l’accès.
+La publicité des finances de l’État est assurée. Aucun électeur dans le canton ne peut s’en voir refuser l’accès.
 
 ###### § 13
 
@@ -97,15 +97,15 @@ Les bâtiments sont assurés, dans le cadre de la loi, contre les dommages caus�
 
 ###### § 15
 
-<sup>1</sup> Les contribuables doivent contribuer aux charges de l’Etat et des communes en proportion des ressources dont ils disposent.[^13]
+<sup>1</sup> Les contribuables doivent contribuer aux charges de l’État et des communes en proportion des ressources dont ils disposent.[^13]
 
-<sup>2</sup> Sont exonérés de l’impôt: l’Etat, les communes municipales, les communes bourgeoises, les paroisses, les biens et bénéfices ecclésiastiques, ainsi que leur produit, les fortunes et revenus affectés exclusivement à des buts d’utilité publique. La loi peut permettre d’autres exemptions et tempéraments d’impôts.[^14]
+<sup>2</sup> Sont exonérés de l’impôt: l’État, les communes municipales, les communes bourgeoises, les paroisses, les biens et bénéfices ecclésiastiques, ainsi que leur produit, les fortunes et revenus affectés exclusivement à des buts d’utilité publique. La loi peut permettre d’autres exemptions et tempéraments d’impôts.[^14]
 
 <sup>3</sup> La qualité d’électeur, implique une contribution modérée et équivalente aux charges publiques.
 
-<sup>4</sup> L’Etat est en droit de décider, en plus des impôts existants, des nouveaux impôts indirects. Il fait parvenir aux communes municipales la part des recettes fiscales qui est actuellement prévue. La loi définit la quote-part dans le domaine des nouveaux impôts indirects.
+<sup>4</sup> L’État est en droit de décider, en plus des impôts existants, des nouveaux impôts indirects. Il fait parvenir aux communes municipales la part des recettes fiscales qui est actuellement prévue. La loi définit la quote-part dans le domaine des nouveaux impôts indirects.
 
-<sup>5</sup> L’Etat perçoit un impôt sur les successions dont la progressivité s’accroît selon l’éloignement de la parenté et l’importance de la succession. La loi détermine les degrés de parenté et les montants minimaux qui en sont exonérés. La loi règle en outre la répartition, entre le canton et les communes municipales, de l’impôt sur les successions, dont la moitié au moins échoit aux communes municipales.[^15]
+<sup>5</sup> L’État perçoit un impôt sur les successions dont la progressivité s’accroît selon l’éloignement de la parenté et l’importance de la succession. La loi détermine les degrés de parenté et les montants minimaux qui en sont exonérés. La loi règle en outre la répartition, entre le canton et les communes municipales, de l’impôt sur les successions, dont la moitié au moins échoit aux communes municipales.[^15]
 
 <sup>6</sup> La législation adoptera les dispositions permettant de déterminer plus précisément la capacité fiscale.
 
@@ -123,7 +123,7 @@ Les autorités et les fonctionnaires cantonaux élus par le peuple ou par le Gra
 
 ###### § 19
 
-<sup>1</sup> L’Etat et les communes ainsi que leurs autorités et fonctionnaires répondent de leurs actes dans les limites de la loi.[^18]
+<sup>1</sup> L’État et les communes ainsi que leurs autorités et fonctionnaires répondent de leurs actes dans les limites de la loi.[^18]
 
 <sup>2</sup> Les autres collectivités et établissements de droit public sont responsables dans la même mesure.[^19]
 
@@ -131,7 +131,7 @@ Les autorités et les fonctionnaires cantonaux élus par le peuple ou par le Gra
 
 ###### § 19<sup>bis</sup> [^21]
 
-<sup>1</sup> Les membres du Grand Conseil, du Conseil d’Etat, de la Cour suprême et du Tribunal administratif n’encourent aucune responsabilité du fait des déclarations orales et écrites qu’ils font lors des débats au Grand Conseil et dans ses commissions.
+<sup>1</sup> Les membres du Grand Conseil, du Conseil d’État, de la Cour suprême et du Tribunal administratif n’encourent aucune responsabilité du fait des déclarations orales et écrites qu’ils font lors des débats au Grand Conseil et dans ses commissions.
 
 <sup>2</sup> En cas d’abus, le Grand Conseil peut lever l’immunité.
 
@@ -151,9 +151,9 @@ Ne peuvent faire simultanément partie d’une autorité judiciaire ou exécutiv
 
 <sup>1</sup> Les pouvoirs législatif, exécutif et judiciaire sont séparés. Aucun pouvoir ne peut intervenir dans le champ d’activité réservé aux autres pouvoirs par la constitution ou la loi.
 
-<sup>2</sup> Personne ne peut être simultanément membre du Grand Conseil, du Conseil d’Etat ou d’un tribunal.
+<sup>2</sup> Personne ne peut être simultanément membre du Grand Conseil, du Conseil d’État ou d’un tribunal.
 
-<sup>3</sup> Les chefs d’offices et de divisions au sens de la loi sur l’organisation de l’administration, les personnes ayant des fonctions de procureur, les greffiers et le chancelier ne peuvent pas être membres du Grand Conseil, du Conseil d’Etat ou d’un tribunal.[^27]
+<sup>3</sup> Les chefs d’offices et de divisions au sens de la loi sur l’organisation de l’administration, les personnes ayant des fonctions de procureur, les greffiers et le chancelier ne peuvent pas être membres du Grand Conseil, du Conseil d’État ou d’un tribunal.[^27]
 
 <sup>4</sup> La loi peut prévoir d’autres incompatibilités.[^28]
 
@@ -209,6 +209,18 @@ La loi détermine pour chaque type de commune le cercle des électeurs.
 
 La loi règle l’organisation des registres électoraux et la procédure en matière d’élections et de votations.
 
+###### § 29a[^36]
+
+<sup>1</sup>
+
+La transparence de la vie politique est garantie par:
+
+- a. la déclaration du financement des partis représentés au Grand Conseil;
+- b. la déclaration du financement des campagnes importantes en vue d’élections ou de votations cantonales;
+- c. la déclaration des liens d’intérêts des personnes élues aux fonctions publiques cantonales.
+
+<sup>2</sup> La loi règle les modalités.
+
 # Titre III Pouvoirs publics
 
 ## Chapitre I Pouvoir souverain
@@ -226,21 +238,21 @@ Les droits constitutionnels sont exercés par le peuple:
 - c. par le droit de présentation (initiative);
 - d.
   par l’élection des autorités et fonctionnaires suivants:
-  - 1. les deux membres du Conseil des Etats suisse pour une durée du mandat de quatre ans,
+  - 1. les deux membres du Conseil des États suisse pour une durée du mandat de quatre ans,
   - 2. les membres du Grand Conseil,
-  - 3. les membres du Conseil d’Etat,
-  - 4.[^36] les juges et les juges-suppléants du Tribunal cantonal, de la Cour de cassation pénale, de la Cour suprême[^37], du Tribunal administratif; est réservée l’élection des juges-suppléants extraordinaires, à laquelle le Grand Conseil procède en vertu du § 41, let. 1,
+  - 3. les membres du Conseil d’État,
+  - 4.[^37] les juges et les juges-suppléants du Tribunal cantonal, de la Cour de cassation pénale, de la Cour suprême[^38], du Tribunal administratif; est réservée l’élection des juges-suppléants extraordinaires, à laquelle le Grand Conseil procède en vertu du § 41, let. 1,
   - 5. toutes les autres autorités, fonctionnaires et employés dont l’élection est attribuée au peuple selon la constitution ou les lois fédérales et cantonales.
 
 ###### § 32
 
-<sup>1</sup> Chaque amendement de la Constitution fédérale[^38] doit être soumis au peuple pour l’acceptation ou le rejet.
+<sup>1</sup> Chaque amendement de la Constitution fédérale[^39] doit être soumis au peuple pour l’acceptation ou le rejet.
 
-<sup>2</sup> Le résultat d’une votation populaire à ce sujet est considéré comme le vote de l’Etat (art. 121 cst.[^39]).
+<sup>2</sup> Le résultat d’une votation populaire à ce sujet est considéré comme le vote de l’État (art. 121 cst.[^40]).
 
-###### § 33[^40]
+###### § 33[^41]
 
-###### § 34[^41]
+###### § 34[^42]
 
 <sup>1</sup> Les lois et les arrêtés de portée générale du Grand Conseil, de même que les arrêtés portant sur une nouvelle dépense unique de plus de 500 000 francs ou sur une nouvelle dépense périodique de plus de 50000 francs par année, sont assujettis à la votation populaire lorsqu’une demande signée par 1500 citoyens actifs est déposée à cet effet (référendum).
 
@@ -250,11 +262,11 @@ Les droits constitutionnels sont exercés par le peuple:
 
 <sup>4</sup> La votation populaire peut en outre être décidée par un tiers des membres du Grand Conseil, immédiatement après le vote final (référendum des autorités).
 
-<sup>5</sup> La votation populaire doit avoir lieu dans les six mois qui suivent respectivement le dépôt des signatures auprès de la Chancellerie d’Etat ou le jour où la décision a été prise par le Grand Conseil. Lorsqu’une votation fédérale ou cantonale est prévue dans les trois mois qui suivent l’échéance de ce délai, la votation populaire peut être réunie avec ce scrutin.
+<sup>5</sup> La votation populaire doit avoir lieu dans les six mois qui suivent respectivement le dépôt des signatures auprès de la Chancellerie d’État ou le jour où la décision a été prise par le Grand Conseil. Lorsqu’une votation fédérale ou cantonale est prévue dans les trois mois qui suivent l’échéance de ce délai, la votation populaire peut être réunie avec ce scrutin.
 
 <sup>6</sup> Le Grand Conseil a le droit de soumettre une loi ou un arrêté au vote dans sa totalité ou de façon à ce que ses diverses matières fassent l’objet d’un vote séparé.
 
-###### § 35[^42]
+###### § 35[^43]
 
 <sup>1</sup> 2000 citoyens actifs peuvent demander, par requête signée, l’adoption, l’abrogation ou la modification d’une loi ou d’un arrêté du Grand Conseil (initiative législative), ou le dépôt d’une initiative cantonale auprès de la Confédération. Font exception les arrêtés qui relèvent de la compétence exclusive du Grand Conseil.
 
@@ -284,7 +296,7 @@ Aucune demande de référendum ou d’initiatives populaires n’est soumise au 
 
 ## Chapitre II Pouvoir législatif et surveillant
 
-###### § 38[^43]
+###### § 38[^44]
 
 <sup>1</sup> Le Grand Conseil exerce le pouvoir législatif et constitue l’autorité de surveillance. Il se compose de 80 membres.
 
@@ -294,40 +306,40 @@ Aucune demande de référendum ou d’initiatives populaires n’est soumise au 
 
 <sup>4</sup> Les sièges sont d’abord répartis entre les partis et les groupements politiques en fonction de leur force électorale dans le canton. Les sièges obtenus par les partis et les groupements politiques sont ensuite répartis entre les arrondissements, en fonction du nombre de sièges qui leur est attribué selon l’al. 3 (méthode de répartition bi-proportionnelle).
 
-###### § 39[^44]
+###### § 39[^45]
 
 ###### § 40
 
 <sup>1</sup> Le Grand Conseil nomme, au scrutin secret, pour une durée de deux ans et parmi ses membres, le président, le vice-président et deux scrutateurs.
 
-<sup>2</sup> …[^45]
+<sup>2</sup> …[^46]
 
 ###### § 41
 
-Le Grand Conseil a les attributions suivantes:[^46]
+Le Grand Conseil a les attributions suivantes:[^47]
 
 - a. la décision sur les pleins pouvoirs de ses membres;
-- b. le droit exclusif de légiférer sous réserve des dispositions des §§ 33[^47], 34 et 35;
+- b. le droit exclusif de légiférer sous réserve des dispositions des §§ 33[^48], 34 et 35;
 - c. la haute surveillance sur les autorités, ainsi que sur la préservation et l’application de la Constitution et des lois;
-- d. la haute surveillance sur les finances de l’Etat;
+- d. la haute surveillance sur les finances de l’État;
 - e. il fixe les traitements et les émoluments administratifs;
 - f. le droit de grâce et d’amnistie pour les crimes et délits politiques;
-- g.[^48] il approuve les rapports d’activité du Conseil d’Etat, de la Cour suprême et du Tribunal administratif et le compte d’Etat que le Conseil d’Etat doit présenter chaque année;
-- h.[^49] il arrête les budgets et les crédits supplémentaires et approuve les mandats de prestation;
+- g.[^49] il approuve les rapports d’activité du Conseil d’État, de la Cour suprême et du Tribunal administratif et le compte d’État que le Conseil d’État doit présenter chaque année;
+- h.[^50] il arrête les budgets et les crédits supplémentaires et approuve les mandats de prestation;
 - i. l’approbation de tous les accords avec les autres cantons, sous réserve de compétence fédérale, ainsi que les accords sur les livraisons de sel;
 - k. le traitement des pétitions et des recours déposés;
-- l. 1.[^50] il fixe le nombre des juges et des juges suppléants du Tribunal cantonal et de la Cour pénale, pour une durée de six ans,
-  - 2.[^51] il fixe le nombre des juges à titre professionnel pour chaque tribunal ainsi que leur nomination parmi les membres du tribunal concerné,
-  - 3.[^52] il élit le président du Tribunal cantonal et de la Cour pénale parmi les membres de ces tribunaux,
-  - 4.[^53] il élit le président de la Cour suprême et du Tribunal administratif parmi les membres de ces tribunaux,
-  - 5.[^54] il élit les juges-suppléants extraordinaires des tribunaux; la loi fixe les modalités,
+- l. 1.[^51] il fixe le nombre des juges et des juges suppléants du Tribunal cantonal et de la Cour pénale, pour une durée de six ans,
+  - 2.[^52] il fixe le nombre des juges à titre professionnel pour chaque tribunal ainsi que leur nomination parmi les membres du tribunal concerné,
+  - 3.[^53] il élit le président du Tribunal cantonal et de la Cour pénale parmi les membres de ces tribunaux,
+  - 4.[^54] il élit le président de la Cour suprême et du Tribunal administratif parmi les membres de ces tribunaux,
+  - 5.[^55] il élit les juges-suppléants extraordinaires des tribunaux; la loi fixe les modalités,
   - [tab] pour la durée de quatre ans chacun;
-- m.[^55] il élit le chancelier cantonal;
-- n.[^56] il confirme la nomination par le Conseil d’Etat des membres du Conseil de banque et de l’organe de contrôle de la Banque cantonale zougoise devant être nommés par le canton;
-- o.[^57] il tranche les conflits de compétence entre le pouvoir exécutif et le pouvoir judiciaire;
-- p.[^58] …
-- q.[^59] il exerce tous les autres droits de souveraineté dans la mesure où ils ne sont pas expressément limités par les constitutions fédérale et cantonale en vigueur; et
-- r.[^60] il exerce les droits de participation que la constitution fédérale[^61] accorde aux cantons (convocation de l’Assemblée fédérale, référendum, initiative cantonale).
+- m.[^56] il élit le chancelier cantonal;
+- n.[^57] il confirme la nomination par le Conseil d’État des membres du Conseil de banque et de l’organe de contrôle de la Banque cantonale zougoise devant être nommés par le canton;
+- o.[^58] il tranche les conflits de compétence entre le pouvoir exécutif et le pouvoir judiciaire;
+- p.[^59] …
+- q.[^60] il exerce tous les autres droits de souveraineté dans la mesure où ils ne sont pas expressément limités par les constitutions fédérale et cantonale en vigueur; et
+- r.[^61] il exerce les droits de participation que la constitution fédérale[^62] accorde aux cantons (convocation de l’Assemblée fédérale, référendum, initiative cantonale).
 
 ###### § 42
 
@@ -335,7 +347,7 @@ Les membres du Grand Conseil sont rémunérés par le canton.
 
 ###### § 43
 
-<sup>1</sup> Le Grand Conseil se réunit autant de fois que le président le juge nécessaire et si le Conseil d’Etat ou bien un quart des membres du Grand conseil le demandent par écrit et en spécifiant les raisons.
+<sup>1</sup> Le Grand Conseil se réunit autant de fois que le président le juge nécessaire et si le Conseil d’État ou bien un quart des membres du Grand conseil le demandent par écrit et en spécifiant les raisons.
 
 <sup>2</sup> Les séances du Grand Conseil sont généralement ouvertes au public.
 
@@ -347,42 +359,42 @@ Pour pouvoir traiter les dossiers valablement, la présence de la majorité abso
 
 ###### § 45
 
-<sup>1</sup> Le Conseil d’Etat se compose de sept membres.[^62]
+<sup>1</sup> Le Conseil d’État se compose de sept membres.[^63]
 
-<sup>2</sup> Les membres du Conseil d’Etat ne peuvent siéger simultanément aux Chambres fédérales.[^63]
+<sup>2</sup> Les membres du Conseil d’État ne peuvent siéger simultanément aux Chambres fédérales.[^64]
 
 ###### § 46
 
-Le Grand Conseil élit le président du Conseil d’Etat et le Préfet parmi les membres du Conseil d’Etat pour une durée de deux ans. En l’absence du président du Conseil d’Etat ou du Préfet, le plus ancien membre en fonction du Conseil d’Etat remplit cette charge.
+Le Grand Conseil élit le président du Conseil d’État et le Préfet parmi les membres du Conseil d’État pour une durée de deux ans. En l’absence du président du Conseil d’État ou du Préfet, le plus ancien membre en fonction du Conseil d’État remplit cette charge.
 
 ###### § 47
 
 <sup>1</sup>
 
-Le Conseil d’Etat est chargé de l’exécution des lois, des ordonnances et des arrêtés ainsi que de l’administration et de la gestion de l’Etat. En particulier, les compétences suivantes lui appartiennent:
+Le Conseil d’État est chargé de l’exécution des lois, des ordonnances et des arrêtés ainsi que de l’administration et de la gestion de l’État. En particulier, les compétences suivantes lui appartiennent:
 
 - a. traiter les affaires intérieures et extérieures;
 - b. maintenir l’ordre et la sécurité publics;
 - c. surveiller et diriger toutes les branches de l’administration;
-- d.[^64] édicter les ordonnances nécessaires;
+- d.[^65] édicter les ordonnances nécessaires;
 - e. soumettre des propositions de loi et de décisions au Grand Conseil;
-- f. présenter son rapport de gestion, les comptes de l’Etat et le budget de l’année suivante;
-- g.[^65] proposer les nominations d’autorités et de fonctionnaires, qui doivent être ratifiées par le Grand conseil;
-- h.[^66] surveiller les autorités administratives inférieures et exercer le pouvoir de décision sur les réclamations et recours faits contre elles, sous réserve de la compétence du Tribunal administratif;
-- i.[^67] assurer l’exécution des jugements pénaux entrés en force, à moins que la loi n’en dispose autrement;
-- k.[^68] procéder à toutes les nominations qui incombent au canton et que la constitution ou la loi ne confie pas à une autre autorité ou au peuple.
+- f. présenter son rapport de gestion, les comptes de l’État et le budget de l’année suivante;
+- g.[^66] proposer les nominations d’autorités et de fonctionnaires, qui doivent être ratifiées par le Grand conseil;
+- h.[^67] surveiller les autorités administratives inférieures et exercer le pouvoir de décision sur les réclamations et recours faits contre elles, sous réserve de la compétence du Tribunal administratif;
+- i.[^68] assurer l’exécution des jugements pénaux entrés en force, à moins que la loi n’en dispose autrement;
+- k.[^69] procéder à toutes les nominations qui incombent au canton et que la constitution ou la loi ne confie pas à une autre autorité ou au peuple.
 
-<sup>2</sup> Les membres du Conseil d’Etat ont voix consultative au Grand Conseil et le droit de présenter des propositions dans toutes les affaires.[^69]
+<sup>2</sup> Les membres du Conseil d’État ont voix consultative au Grand Conseil et le droit de présenter des propositions dans toutes les affaires.[^70]
 
 ###### § 48
 
-Le règlement d’ordre intérieur du Conseil d’Etat est établi par le Grand Conseil.
+Le règlement d’ordre intérieur du Conseil d’État est établi par le Grand Conseil.
 
-## Chapitre IV[^70] Pouvoir judiciaire[^71]
+## Chapitre IV[^71] Pouvoir judiciaire[^72]
 
 ### A. Juge de paix
 
-###### § 49[^72]
+###### § 49[^73]
 
 <sup>1</sup> L’autorité de conciliation ordinaire est le juge de paix.
 
@@ -390,15 +402,15 @@ Le règlement d’ordre intérieur du Conseil d’Etat est établi par le Grand 
 
 <sup>3</sup> La loi peut prévoir que deux communes ou plus instituent un juge de paix commun.
 
-###### § 50[^73]
+###### § 50[^74]
 
 La loi peut prévoir des autorités de conciliation spéciales pour certains litiges.
 
-###### § 51[^74]
+###### § 51[^75]
 
 ### B. Tribunal cantonal
 
-###### § 52[^75]
+###### § 52[^76]
 
 Le Tribunal cantonal est constitué du président et du nombre de juges et de juges-suppléants qu’aura fixé le Grand Conseil.
 
@@ -406,43 +418,43 @@ Le Tribunal cantonal est constitué du président et du nombre de juges et de ju
 
 ###### § 53
 
-<sup>1</sup> La Cour pénale se compose du président et du nombre de juges et de juges suppléants défini par le Grand Conseil.[^76]
+<sup>1</sup> La Cour pénale se compose du président et du nombre de juges et de juges suppléants défini par le Grand Conseil.[^77]
 
-<sup>2</sup> …[^77]
+<sup>2</sup> …[^78]
 
 ### D. Cour suprême
 
-###### § 54[^78]
+###### § 54[^79]
 
-<sup>1</sup> La Cour suprême est composée du président et du nombre de membres et de suppléants prévu par la loi.[^79]
+<sup>1</sup> La Cour suprême est composée du président et du nombre de membres et de suppléants prévu par la loi.[^80]
 
-<sup>2</sup> Elle est l’autorité judiciaire suprême du canton en matière civile et pénale et exerce la surveillance sur l’ensemble de la justice civile et pénale – à l’exception du commandement de la police et des autorités pénales compétentes en matière de contraventions des communes – de même que sur l’office des faillites et sur les offices des poursuites.[^80]
+<sup>2</sup> Elle est l’autorité judiciaire suprême du canton en matière civile et pénale et exerce la surveillance sur l’ensemble de la justice civile et pénale – à l’exception du commandement de la police et des autorités pénales compétentes en matière de contraventions des communes – de même que sur l’office des faillites et sur les offices des poursuites.[^81]
 
 <sup>3</sup> Dans ce domaine, elle peut proposer au Grand Conseil d’édicter des lois et des arrêtés.
 
-### E.[^81] Tribunal administratif
+### E.[^82] Tribunal administratif
 
 ###### § 55
 
-<sup>1</sup> Le Tribunal administratif est composé du président et du nombre de membres et de suppléants prévu par la loi.[^82]
+<sup>1</sup> Le Tribunal administratif est composé du président et du nombre de membres et de suppléants prévu par la loi.[^83]
 
 <sup>2</sup> Le Tribunal administratif est l’autorité judiciaire suprême du canton en matière administrative.
 
 <sup>3</sup> Dans le domaine de la juridiction administrative, il peut proposer au Grand Conseil d’édicter des lois et des arrêtés.
 
-### F.[^83] Juridiction des mineurs
+### F.[^84] Juridiction des mineurs
 
-###### § 56[^84]
+###### § 56[^85]
 
 La loi règle l’organisation de la justice pénale des mineurs. Elle peut instituer des tribunaux spéciaux.
 
-### G.[^85] …
+### G.[^86] …
 
-###### § 57[^86]
+###### § 57[^87]
 
-### H.[^87] Dispositions générales
+### H.[^88] Dispositions générales
 
-###### § 58[^88]
+###### § 58[^89]
 
 <sup>1</sup> La loi règle l’organisation et la compétence des autorités judiciaires.
 
@@ -450,23 +462,23 @@ La loi règle l’organisation de la justice pénale des mineurs. Elle peut inst
 
 ###### § 59
 
-<sup>1</sup> Les débats devant les tribunaux sont publics.[^89]
+<sup>1</sup> Les débats devant les tribunaux sont publics.[^90]
 
 <sup>2</sup> La loi détermine les exceptions.
 
-###### § 60[^90]
+###### § 60[^91]
 
 ###### § 61
 
 Une sentence valable ne peut être rendue par les tribunaux ou leurs sections qu’en présence du nombre de juges fixé.
 
-###### § 62[^91]
+###### § 62[^92]
 
-###### § 63[^92]
+###### § 63[^93]
 
 <sup>1</sup> L’administration judiciaire relève des tribunaux. La loi règle les détails.
 
-<sup>2</sup> Les litiges résultant des rapports de travail de membres des autorités et de collaborateurs soumis à la surveillance de la Cour suprême sont tranchés par le Tribunal administratif. Les litiges résultant des rapports de travail de membres des autorités et de collaborateurs soumis à la surveillance du Tribunal administratif sont tranchés par la Cour suprême.[^93]
+<sup>2</sup> Les litiges résultant des rapports de travail de membres des autorités et de collaborateurs soumis à la surveillance de la Cour suprême sont tranchés par le Tribunal administratif. Les litiges résultant des rapports de travail de membres des autorités et de collaborateurs soumis à la surveillance du Tribunal administratif sont tranchés par la Cour suprême.[^94]
 
 #### §§ 64 à 69
 
@@ -478,15 +490,15 @@ Abrogés
 
 ###### § 70
 
-<sup>1</sup> La commune municipale comprend toutes les personnes domiciliées dans la commune.[^94]
+<sup>1</sup> La commune municipale comprend toutes les personnes domiciliées dans la commune.[^95]
 
-<sup>2</sup> Le conseil communal s’occupe conformément à la constitution et à la loi, des affaires de la commune.[^95]
+<sup>2</sup> Le conseil communal s’occupe conformément à la constitution et à la loi, des affaires de la commune.[^96]
 
-<sup>3 à<sup>6</sup></sup> …[^96]
+<sup>3 à<sup>6</sup></sup> …[^97]
 
 ### B. Commune bourgeoise
 
-###### § 71[^97]
+###### § 71[^98]
 
 Font partie de la commune bourgeoise toutes les personnes originaires de cette commune.
 
@@ -494,23 +506,23 @@ Font partie de la commune bourgeoise toutes les personnes originaires de cette c
 
 ###### § 72
 
-<sup>1</sup> La paroisse comprend les personnes de même confession qui sont domiciliées sur son territoire.[^98]
+<sup>1</sup> La paroisse comprend les personnes de même confession qui sont domiciliées sur son territoire.[^99]
 
-<sup>2</sup> Les droits de collation sont réservés, mais peuvent être rachetés au profit de la paroisse.[^99]
+<sup>2</sup> Les droits de collation sont réservés, mais peuvent être rachetés au profit de la paroisse.[^100]
 
-<sup>3 à <sup>5</sup></sup> …[^100]
+<sup>3 à <sup>5</sup></sup> …[^101]
 
 ### D. Commune corporative
 
-###### § 73[^101]
+###### § 73[^102]
 
 <sup>1</sup> Les personnes qui participent à un bien corporatif forment une commune corporative.
 
 <sup>2</sup> Le bien corporatif doit être conservé dans son état initial en tant que bien indivisible; sont réservées des libéralités effectuées dans un but d’utilité publique.
 
-### E. Dispositions communes[^102]
+### E. Dispositions communes[^103]
 
-###### § 74[^103]
+###### § 74[^104]
 
 <sup>1</sup> Les communes, à l’exception des communes corporatives, lèvent des impôts lorsque leurs recettes ne suffisent pas pour leur permettre de remplir leurs tâches.
 
@@ -518,21 +530,21 @@ Font partie de la commune bourgeoise toutes les personnes originaires de cette c
 
 ###### § 75
 
-Nul n’est tenu de payer des impôts dont le produit est spécialement affecté aux frais proprement dits du culte d’une communauté religieuse à laquelle il n’appartient pas (art. 49 Cst.[^104]).
+Nul n’est tenu de payer des impôts dont le produit est spécialement affecté aux frais proprement dits du culte d’une communauté religieuse à laquelle il n’appartient pas (art. 49 Cst.[^105]).
 
 ###### § 76
 
-<sup>1</sup> La loi règle en détail l’organisation des communes et fixe leurs attributions.[^105]
+<sup>1</sup> La loi règle en détail l’organisation des communes et fixe leurs attributions.[^106]
 
-<sup>2 et<sup>3</sup></sup> …[^106]
+<sup>2 et<sup>3</sup></sup> …[^107]
 
 # Titre IV Durée du mandat et mode d’élection des autorités
 
-###### § 77[^107]
+###### § 77[^108]
 
 <sup>1</sup> La durée du mandat des autorités et des fonctionnaires cantonaux élus par le peuple ou par le Grand Conseil ainsi que des autorités et des fonctionnaires communaux élus par le peuple est de quatre ans.
 
-<sup>2</sup> La durée du mandat des membres et des suppléants des tribunaux et des autorités de conciliation est de six ans. Lorsque des élections de remplacement et des élections complémentaires ont lieu, elle court jusqu’à la fin de la période de fonction.[^108]
+<sup>2</sup> La durée du mandat des membres et des suppléants des tribunaux et des autorités de conciliation est de six ans. Lorsque des élections de remplacement et des élections complémentaires ont lieu, elle court jusqu’à la fin de la période de fonction.[^109]
 
 ###### § 78
 
@@ -540,21 +552,21 @@ Nul n’est tenu de payer des impôts dont le produit est spécialement affecté
 
 Sont élus par scrutin aux urnes:
 
-- a. les deux conseillers aux Etats;
-- b.[^109] parmi les autorités cantonales: les membres du Grand Conseil, du Conseil d’Etat, de la Cour suprême, du Tribunal cantonal, de la Cour de cassation pénale et du Tribunal administratif;
-- c.[^110] parmi les autorités de la commune municipale: les membres du conseil général, du conseil communal et de la commission de vérification des comptes ainsi que son président, en outre le juge de paix.[^111]
+- a. les deux conseillers aux États;
+- b.[^110] parmi les autorités cantonales: les membres du Grand Conseil, du Conseil d’État, de la Cour suprême, du Tribunal cantonal, de la Cour de cassation pénale et du Tribunal administratif;
+- c.[^111] parmi les autorités de la commune municipale: les membres du conseil général, du conseil communal et de la commission de vérification des comptes ainsi que son président, en outre le juge de paix.[^112]
 
-<sup>2</sup> Lors de l’élection des membres du Grand Conseil et du conseil général, le système électoral proportionnel doit être appliqué dès que plus de deux membres dans un arrondissement sont à élire pour la même autorité.[^112]
+<sup>2</sup> Lors de l’élection des membres du Grand Conseil et du conseil général, le système électoral proportionnel doit être appliqué dès que plus de deux membres dans un arrondissement sont à élire pour la même autorité.[^113]
 
-<sup>2a</sup> Les élections pour le renouvellement intégral du Grand Conseil ont lieu selon le système proportionnel au sens du § 38.[^113]
+<sup>2a</sup> Les élections pour le renouvellement intégral du Grand Conseil ont lieu selon le système proportionnel au sens du § 38.[^114]
 
-<sup>3</sup> Les autres élections ont lieu selon le système majoritaire.[^114]
+<sup>3</sup> Les autres élections ont lieu selon le système majoritaire.[^115]
 
-<sup>4 et<sup>5</sup></sup> …[^115]
+<sup>4 et<sup>5</sup></sup> …[^116]
 
 # Titre V Dispositions concernant la révision constitutionnelle
 
-###### § 79[^116]
+###### § 79[^117]
 
 <sup>1</sup> La constitution peut être révisée totalement ou partiellement en tout temps.
 
@@ -564,13 +576,13 @@ Sont élus par scrutin aux urnes:
 
 <sup>4</sup> Le Grand Conseil a le droit de soumettre une révision constitutionnelle au vote dans sa totalité ou de façon à ce que ses diverses matières fassent l’objet d’un vote séparé.
 
-## §§ 80 à 83[^117]
+## §§ 80 à 83[^118]
 
-###### § 84[^118]
+###### § 84[^119]
 
 <sup>1</sup> En cas de catastrophes, d’événements de guerre ou d’autres situations de nécessité impossibles à maîtriser, vu l’urgence matérielle et temporelle, suivant la procédure habituelle et avec les moyens ordinaires, les mesures nécessaires seront prises par voie législative pour protéger la population et écarter les dangers imminents.
 
-<sup>2</sup> Le Grand Conseil et le Conseil d’Etat pourront être habilités par cette législation à déroger provisoirement à la constitution. Les ordonnances et les mesures prises dans le cadre de ces compétences seront abrogées dès que les conditions prévues à l’al. 1 ne sont plus remplies, à moins qu’elles ne soient prolongées conformément à la procédure ordinaire.
+<sup>2</sup> Le Grand Conseil et le Conseil d’État pourront être habilités par cette législation à déroger provisoirement à la constitution. Les ordonnances et les mesures prises dans le cadre de ces compétences seront abrogées dès que les conditions prévues à l’al. 1 ne sont plus remplies, à moins qu’elles ne soient prolongées conformément à la procédure ordinaire.
 
 # Titre VI Dispositions finales et transitoires
 
@@ -586,11 +598,11 @@ Si la présente constitution est acceptée par la majorité des électeurs parti
 
 <sup>3</sup> Le Grand Conseil doit désigner des commissions spécifiques pour l’examen préalable de ces projets de loi.
 
-###### § 3[^119]
+###### § 3[^120]
 
 Lorsque la constitution ou une loi parle de personnes du sexe masculin, les personnes du sexe féminin sont aussi visées par cette disposition, à moins que le contraire ne résulte d’une disposition expresse ou du but de la disposition.
 
-###### § 4[^120]
+###### § 4[^121]
 
 ###### § 5
 
@@ -598,13 +610,13 @@ Lorsque la constitution ou une loi parle de personnes du sexe masculin, les pers
 
 <sup>2</sup> Les élections des autorités politiques et juridiques ne peuvent avoir lieu en même temps.
 
-###### § 6[^121]
+###### § 6[^122]
 
-###### § 7[^122]
+###### § 7[^123]
 
-La durée du mandat des membres du Conseil des Etats qui a débuté le 1.1.2007 est prolongée d’un an. Elle prend fin au début de la session d’hiver 2011[^123] du Conseil des Etats.
+La durée du mandat des membres du Conseil des États qui a débuté le 1.1.2007 est prolongée d’un an. Elle prend fin au début de la session d’hiver 2011[^124] du Conseil des États.
 
-###### § 8[^124]
+###### § 8[^125]
 
 Les secrétaires communaux élus par scrutin aux urnes avant l’entrée en vigueur du § 78, al. 1, let. c, de la Constitution cantonale restent en fonction jusqu’à la fin de la période administrative en cours.
 
@@ -618,7 +630,7 @@ Administration
 
 – mandats de prestation 41<sup>h</sup>
 
-– responsabilité et surveillance (Conseil d’Etat) 47
+– responsabilité et surveillance (Conseil d’État) 47
 
 – salaire du personnel 41
 
@@ -666,7 +678,7 @@ Budget
 
 – attribution du Grand Conseil 40
 
-– budget de l’Etat 47
+– budget de l’État 47
 
 – décision 41<sup>h</sup>
 
@@ -674,7 +686,7 @@ Canton
 
 – administration cantonale v. administration
 
-– gouvernement v. Conseil d’Etat
+– gouvernement v. Conseil d’État
 
 – Grand Conseil v. Grand Conseil
 
@@ -690,7 +702,7 @@ Censure
 
 – liberté d’expression garantie 10
 
-Chancellerie d’Etat
+Chancellerie d’État
 
 – élection chancelier/ière 41
 
@@ -724,7 +736,7 @@ Comptes
 
 – commission de vérifications des comptes 78
 
-– présentation par le Conseil d’Etat 47
+– présentation par le Conseil d’État 47
 
 Confédération
 
@@ -734,7 +746,7 @@ Confédération
 
 – de compétence 41
 
-Conseil d’Etat 43, 45 à 48
+Conseil d’État 43, 45 à 48
 
 – élection du président 46
 
@@ -812,27 +824,27 @@ Droits
 
 – liberté individuelle 8
 
-Ecoles 4
+Écoles 4
 
-Egalité
+Égalité
 
 – de droit 5
 
 – entre femmes et hommes 5
 
-Eglise 3, 75
+Église 3, 75
 
 – propriété cléricales ou laïques 11
 
-Electeur
+Électeur
 
 – cercle des électeurs dans les communes 27
 
-– droit d’accès aux finances de l’Etat 12
+– droit d’accès aux finances de l’État 12
 
 – obligations 17
 
-Elections 5
+Élections 5
 
 – cantonales 27
 
@@ -844,15 +856,15 @@ Elections 5
 
 – fédérales 26
 
-– organisation par le Conseil d’Etat 47
+– organisation par le Conseil d’État 47
 
 – registres électoraux et procédure 29
 
 – système électoral proportionnel 78
 
-Eligibilité 27
+Éligibilité 27
 
-Etat
+État
 
 – administration v. administration
 
@@ -868,7 +880,7 @@ Etat
 
 – tâches 8
 
-Etrangers 22
+Étrangers 22
 
 Exécution
 
@@ -876,11 +888,11 @@ Exécution
 
 Finances
 
-– compétences du Conseil d’Etat 47
+– compétences du Conseil d’État 47
 
 – compétences du Grand Conseil 41
 
-– publicité des finances de l’Etat 12
+– publicité des finances de l’État 12
 
 Grand Conseil 34 à 36, 41, 44
 
@@ -888,7 +900,7 @@ Grand Conseil 34 à 36, 41, 44
 
 – élection de la présidence 40
 
-– élection de la présidence du Conseil d’Etat 46
+– élection de la présidence du Conseil d’État 46
 
 – élections par le 18
 
@@ -900,7 +912,7 @@ Grand Conseil 34 à 36, 41, 44
 
 – pouvoir législatif 38
 
-– rapports avec le Conseil d’Etat 79 à 82
+– rapports avec le Conseil d’État 79 à 82
 
 – réunions (publiques) 43, 44
 
@@ -1008,7 +1020,7 @@ Minorités
 
 **Nominations** 41, 47
 
-– par le Conseil d’Etat 47
+– par le Conseil d’État 47
 
 – par le Grand Conseil 41
 
@@ -1051,6 +1063,8 @@ Police
 – commandement de la 54
 
 – offices de police communaux 54
+
+Politique, garantie transparence 29*a*
 
 Pouvoir 21
 
@@ -1132,7 +1146,7 @@ Rapport/s
 
 – des débats tribunaux 63
 
-– du Conseil d’Etat 41, 47
+– du Conseil d’État 41, 47
 
 – rapport intermédiaire lors d’une initiative 35
 
@@ -1154,11 +1168,11 @@ Représentant(e)s 30, 38
 
 Responsabilité
 
-– de l’Etat, des communes et des fonctionnaires 19
+– de l’État, des communes et des fonctionnaires 19
 
 – des collectivités publiques 19
 
-– des membres du Grand Conseil et du conseil d’Etat 19<sup>bis</sup>
+– des membres du Grand Conseil et du conseil d’État 19<sup>bis</sup>
 
 Réunion/s
 
@@ -1208,7 +1222,7 @@ Surveillance
 
 – sous celle de l’état 11
 
-– par le Conseil d’Etat 47
+– par le Conseil d’État 47
 
 – par la Cour suprême 54, 63
 
@@ -1231,6 +1245,8 @@ Torture
 Traités
 
 – internationaux 22
+
+Transparence, vie politique 29*a*
 
 Tribunal cantonal 31, 41, 52
 
@@ -1279,11 +1295,11 @@ Vote/Votations 34 à 36
 – vote populaire obligatoire 79
 
 [^1]: Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^3]: RS 101
 [^4]: [RS 1 3]. Aux disp. mentionnées correspondent actuellement les art. 7, 15, 72 et 122 de la Cst. du 18 avr. 1999 (RS 101).
-[^5]: [RS 1 3; RO 1985 1648]. A la disp. mentionnée correspondent actuellement les art. 15, 19, 41, 62 et 63 de la Cst. du 18 avr. 1999 (RS 101).
-[^6]: A la disp. mentionnée correspondent actuellement les art. 19, 41 et 62 de la Cst. du 18 avr. 1999 (RS 101).
+[^5]: [RS 1 3; RO 1985 1648]. À la disp. mentionnée correspondent actuellement les art. 15, 19, 41, 62 et 63 de la Cst. du 18 avr. 1999 (RS 101).
+[^6]: À la disp. mentionnée correspondent actuellement les art. 19, 41 et 62 de la Cst. du 18 avr. 1999 (RS 101).
 [^7]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
 [^8]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
 [^9]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
@@ -1313,92 +1329,93 @@ Vote/Votations 34 à 36
 [^33]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
 [^34]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
 [^35]: Accepté en votation populaire du 6 déc. 1954, en vigueur depuis le 1er juil. 1955 (GS 17 192 193). Garantie de l’Ass. féd. du 25 mars 1955 (FF 1955 I 567 126).
-[^36]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
-[^37]: La traduction publiée dans la FF 2007 7197 a été rectifiée.
-[^38]: RS 101
-[^39]: [RS 1 3; RO 1977 2230]. Aux disp. mentionnées correspondent actuellement les art. 136, 139, 140, 192 et 194 de la Cst. du 18 avr. 1999 (RS 101).
-[^40]: Abrogé en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^41]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^36]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 27 sept. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 2, 1707).
+[^37]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
+[^38]: La traduction publiée dans la FF 2007 7197 a été rectifiée.
+[^39]: RS 101
+[^40]: [RS 1 3; RO 1977 2230]. Aux disp. mentionnées correspondent actuellement les art. 136, 139, 140, 192 et 194 de la Cst. du 18 avr. 1999 (RS 101).
+[^41]: Abrogé en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
 [^42]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^43]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 2 nov. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
-[^44]: Abrogé en votation populaire du 8 juin 1997, avec effet au 1er janv. 1998. Garantie de l’Ass. féd. du 15 juin 1998 (FF 1998 3179 art. 1 ch. 3, 3).
-[^45]: Abrogé en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^46]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^47]: Cette disp. est abrogée.
-[^48]: Acceptée en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^43]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^44]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 2 nov. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
+[^45]: Abrogé en votation populaire du 8 juin 1997, avec effet au 1er janv. 1998. Garantie de l’Ass. féd. du 15 juin 1998 (FF 1998 3179 art. 1 ch. 3, 3).
+[^46]: Abrogé en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^47]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^48]: Cette disp. est abrogée.
 [^49]: Acceptée en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^50]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 3, 2000 4851).
-[^51]: Anciennement ch. 1.
-[^52]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^53]: Anciennement ch. 3.
-[^54]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^55]: Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^56]: Acceptée en votation populaire du 4 déc. 1994, en vigueur depuis le 1er janv. 1995. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 4, 1995 III 1349).
-[^57]: Anciennement let. p. Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^58]: Anciennement let. q. Abrogée en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 2 1955).
-[^59]: Anciennement let. r. Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^60]: Anciennement let. s. Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^61]: RS 101
-[^62]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^63]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 2 nov. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
-[^64]: Acceptée en votation populaire du 22 sept. 1940, en vigueur depuis le 1er janv. 1941 (GS 14 379 384). Garantie de l’Ass. féd. du 26 mars 1941 (RO 57 333; FF 1940 1281).
+[^50]: Acceptée en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^51]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 3, 2000 4851).
+[^52]: Anciennement ch. 1.
+[^53]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^54]: Anciennement ch. 3.
+[^55]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^56]: Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^57]: Acceptée en votation populaire du 4 déc. 1994, en vigueur depuis le 1er janv. 1995. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 4, 1995 III 1349).
+[^58]: Anciennement let. p. Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^59]: Anciennement let. q. Abrogée en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 2 1955).
+[^60]: Anciennement let. r. Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^61]: Anciennement let. s. Acceptée en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^62]: RS 101
+[^63]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^64]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 2 nov. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
 [^65]: Acceptée en votation populaire du 22 sept. 1940, en vigueur depuis le 1er janv. 1941 (GS 14 379 384). Garantie de l’Ass. féd. du 26 mars 1941 (RO 57 333; FF 1940 1281).
-[^66]: Acceptée en votation populaire du 13 juin 1976, en vigueur depuis le 13 juin 1976. Garantie de l’Ass. féd. du 17 déc. 1976 (FF 1976 III 1570 art. 1 ch. 3 1042).
-[^67]: Acceptée en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^68]: Acceptée en votation populaire du 22 sept. 1940, en vigueur depuis le 1er janv. 1941 (GS 14 379 384). Garantie de l’Ass. féd. du 26 mars 1941 (RO 57 333; FF 1940 1281).
-[^69]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^70]: Accepté en votation populaire du 22 sept. 1940, en vigueur depuis le 1er janv. 1941 (GS 14 379 384). Garantie de l’Ass. féd. du 26 mars 1941 (RO 57 333; FF 1940 1281).
-[^71]: Accepté en votation populaire du 13 juin 1976, en vigueur depuis le 13 juin 1976. Garantie de l’Ass. féd. du 17 déc. 1976 (FF 1976 III 1570 art. 1 ch. 3 1042).
-[^72]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^66]: Acceptée en votation populaire du 22 sept. 1940, en vigueur depuis le 1er janv. 1941 (GS 14 379 384). Garantie de l’Ass. féd. du 26 mars 1941 (RO 57 333; FF 1940 1281).
+[^67]: Acceptée en votation populaire du 13 juin 1976, en vigueur depuis le 13 juin 1976. Garantie de l’Ass. féd. du 17 déc. 1976 (FF 1976 III 1570 art. 1 ch. 3 1042).
+[^68]: Acceptée en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^69]: Acceptée en votation populaire du 22 sept. 1940, en vigueur depuis le 1er janv. 1941 (GS 14 379 384). Garantie de l’Ass. féd. du 26 mars 1941 (RO 57 333; FF 1940 1281).
+[^70]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^71]: Accepté en votation populaire du 22 sept. 1940, en vigueur depuis le 1er janv. 1941 (GS 14 379 384). Garantie de l’Ass. féd. du 26 mars 1941 (RO 57 333; FF 1940 1281).
+[^72]: Accepté en votation populaire du 13 juin 1976, en vigueur depuis le 13 juin 1976. Garantie de l’Ass. féd. du 17 déc. 1976 (FF 1976 III 1570 art. 1 ch. 3 1042).
 [^73]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^74]: Abrogé en votation populaire du 28 nov. 2010, avec effet au 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^75]: Accepté en votation populaire du 9 juin 1996, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 2, I 1327).
-[^76]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 3, 2000 4851).
-[^77]: Abrogé en votation populaire du 12 mars 2000, avec effet au 1er janv. 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 3, 2000 4851).
-[^78]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^79]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^74]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^75]: Abrogé en votation populaire du 28 nov. 2010, avec effet au 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^76]: Accepté en votation populaire du 9 juin 1996, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 2, I 1327).
+[^77]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 3, 2000 4851).
+[^78]: Abrogé en votation populaire du 12 mars 2000, avec effet au 1er janv. 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 3, 2000 4851).
+[^79]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
 [^80]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^81]: Anciennement let. D.bis. Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^82]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^83]: Anciennement let. E.
-[^84]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^85]: Anciennement let. F.
-[^86]: Abrogé en votation populaire du 28 nov. 2010, avec effet au 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^87]: Anciennement let. G.
-[^88]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^89]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^90]: Abrogé en votation populaire du 28 nov. 2010, avec effet au 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^91]: Abrogé en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^92]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^93]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 1er janv. 1995. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 4, 1995 III 1349).
-[^94]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^81]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^82]: Anciennement let. D.bis. Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^83]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^84]: Anciennement let. E.
+[^85]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^86]: Anciennement let. F.
+[^87]: Abrogé en votation populaire du 28 nov. 2010, avec effet au 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^88]: Anciennement let. G.
+[^89]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^90]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^91]: Abrogé en votation populaire du 28 nov. 2010, avec effet au 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
+[^92]: Abrogé en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^93]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^94]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 1er janv. 1995. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 4, 1995 III 1349).
 [^95]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^96]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^97]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^96]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^97]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
 [^98]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
 [^99]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^100]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^101]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^100]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^101]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
 [^102]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
 [^103]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^104]: [RS 1 3]. A la disp. mentionnée corresponde actuellement l’art. 15 de la Cst. du 18 avr. 1999 (RS 101).
-[^105]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^106]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^107]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 1er janv. 1995. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 4, 1995 III 1349).
-[^108]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
-[^109]: Acceptée en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
+[^104]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^105]: [RS 1 3]. À la disp. mentionnée corresponde actuellement l’art. 15 de la Cst. du 18 avr. 1999 (RS 101).
+[^106]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^107]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^108]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 1er janv. 1995. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 4, 1995 III 1349).
+[^109]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 2,2011 7403).
 [^110]: Acceptée en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
-[^111]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^112]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 15 juin 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
-[^113]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 2 nov. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
-[^114]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 15 juin 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
-[^115]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
-[^116]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^117]: Abrogés en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^118]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
-[^119]: Accepté en votation populaire du 7 fév. 1971, en vigueur depuis le 7 fév. 1971. Garantie de l’Ass. féd. du 10 juin 1971 (FF 1971 I 1539 1370).
-[^120]: Sans objet suite à l’introduction de la procédure pénale du canton de Zoug, du 3 oct. 1940.
-[^121]: Sans objet suite à l’introduction de la L du 17 avr. 1902 concernant la procédure pour les élections et les votations.
-[^122]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
-[^123]: La traduction publiée dans la FF 2007 7197 a été rectifiée.
-[^124]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
+[^111]: Acceptée en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
+[^112]: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^113]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 15 juin 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
+[^114]: Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 2 nov. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
+[^115]: Accepté en votation populaire du 9 juin 2013, en vigueur depuis le 15 juin 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 3 3573).
+[^116]: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 ch. 2 286).
+[^117]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^118]: Abrogés en votation populaire du 2 déc. 1990, avec effet au 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^119]: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 art. 1 ch. 1, III 645).
+[^120]: Accepté en votation populaire du 7 fév. 1971, en vigueur depuis le 7 fév. 1971. Garantie de l’Ass. féd. du 10 juin 1971 (FF 1971 I 1539 1370).
+[^121]: Sans objet suite à l’introduction de la procédure pénale du canton de Zoug, du 3 oct. 1940.
+[^122]: Sans objet suite à l’introduction de la L du 17 avr. 1902 concernant la procédure pour les élections et les votations.
+[^123]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).
+[^124]: La traduction publiée dans la FF 2007 7197 a été rectifiée.
+[^125]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 30 juin 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 3, 2007 7197).

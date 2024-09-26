@@ -4,8 +4,8 @@ sr: "131.218"
 eli: "https://fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga"
 title: "Costituzione del Cantone di Zugo, del 31 gennaio 1894"
 lang: "it"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20190322/it/xml/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20190322-it-xml-6.xml"
+version: "2024-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20240927/it/xml/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20240927-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>del Cantone di Zugo
 
-del 31 gennaio 1894 (Stato 22 marzo 2019)[^2]
+del 31 gennaio (Stato 27 settembre 2024)[^2]
 
 # Titolo I: Principi
 
@@ -209,6 +209,18 @@ La legge determina per ogni tipo di Comune la cerchia degli aventi diritto di vo
 
 La legge disciplina l’organizzazione dei cataloghi elettorali e la procedura in materia di elezioni e votazioni.
 
+###### § 29a[^36]
+
+<sup>1</sup>
+
+La trasparenza della politica è garantita tramite:
+
+- a. la comunicazione da parte dei partiti rappresentati in seno al Gran Consiglio in merito al loro finanziamento;
+- b. la comunicazione del finanziamento delle campagne importanti in vista delle elezioni o votazioni cantonali;
+- c. la comunicazione delle relazioni d’interesse delle persone elette a funzioni pubbliche cantonali.
+
+<sup>2</sup> La legge disciplina i dettagli.
+
 # Titolo III: Poteri pubblici
 
 ## Sezione I: Potere sovrano
@@ -229,18 +241,18 @@ I diritti costituzionali sono esercitati dal Popolo mediante:
   - 1. i due deputati al Consiglio degli Stati, per un quadriennio,
   - 2. i membri del Gran Consiglio,
   - 3. i membri del Consiglio di Stato,
-  - 4.[^36] i membri e i membri supplenti del Tribunale cantonale, del Tribunale penale, del Tribunale d’appello e del Tribunale amministrativo; è fatta salva l’elezione dei membri supplenti straordinari da parte del Gran Consiglio conformemente al § 41 lettera 1,
+  - 4.[^37] i membri e i membri supplenti del Tribunale cantonale, del Tribunale penale, del Tribunale d’appello e del Tribunale amministrativo; è fatta salva l’elezione dei membri supplenti straordinari da parte del Gran Consiglio conformemente al § 41 lettera 1,
   - 5. tutte le altre autorità e tutti gli altri funzionari e impiegati la cui elezione competa al Popolo in virtù della Costituzione o di leggi federali e cantonali.
 
 ###### § 32
 
-<sup>1</sup> Ogni modifica della Costituzione federale[^37] dev’essere sottoposta al Popolo per l’accettazione o il rifiuto.
+<sup>1</sup> Ogni modifica della Costituzione federale[^38] dev’essere sottoposta al Popolo per l’accettazione o il rifiuto.
 
-<sup>2</sup> L’esito della votazione è considerato nel contempo come voto del Cantone (art. 121 della Costituzione federale[^38]).
+<sup>2</sup> L’esito della votazione è considerato nel contempo come voto del Cantone (art. 121 della Costituzione federale[^39]).
 
-###### § 33[^39]
+###### § 33[^40]
 
-###### § 34[^40]
+###### § 34[^41]
 
 <sup>1</sup> Le leggi e i decreti di obbligatorietà generale del Gran Consiglio, come anche le decisioni vertenti su una nuova spesa unica di oltre 500 000 franchi o su una nuova spesa ricorrente di oltre 50 000 franchi annui sono sottoposti al voto del Popolo su domanda firmata di almeno 1500 aventi diritto di voto (referendum).
 
@@ -254,7 +266,7 @@ I diritti costituzionali sono esercitati dal Popolo mediante:
 
 <sup>6</sup> Il Gran Consiglio ha il diritto di sottoporre al voto del Popolo una legge o un decreto nella sua totalità o nelle sue singole parti.
 
-###### § 35[^41]
+###### § 35[^42]
 
 <sup>1</sup> 2000 aventi diritto di voto possono chiedere, con domanda firmata, l’emanazione, l’abrogazione o la modifica di una legge o di un decreto del Gran Consiglio (iniziativa legislativa) o il deposito di un’iniziativa cantonale in sede federale. Sono eccettuati i decreti di competenza esclusiva del Gran Consiglio.
 
@@ -284,7 +296,7 @@ Tutte le domande popolari di referendum o d’iniziativa sono esenti dalla tassa
 
 ## Sezione II: Potere legislativo e di vigilanza
 
-###### § 38[^42]
+###### § 38[^43]
 
 <sup>1</sup> Il Gran Consiglio esercita il potere legislativo e di vigilanza. Si compone di 80 membri.
 
@@ -294,40 +306,40 @@ Tutte le domande popolari di referendum o d’iniziativa sono esenti dalla tassa
 
 <sup>4</sup> I seggi sono dapprima attribuiti ai partiti e ai gruppi politici in funzione della rispettiva forza elettorale nel Cantone. I seggi ottenuti dai partiti e dai gruppi politici sono in seguito ripartiti fra i circondari, in funzione del numero di seggi spettante agli stessi secondo il capoverso 3 (metodo di ripartizione bi-proporzionale).
 
-###### § 39[^43]
+###### § 39[^44]
 
 ###### § 40
 
 <sup>1</sup> Il Gran Consiglio elegge fra i suoi membri, a scrutinio segreto e per un biennio, i propri presidente e vicepresidente e due scrutatori.
 
-<sup>2</sup> …[^44]
+<sup>2</sup> …[^45]
 
 ###### § 41
 
-Il Gran Consiglio ha le seguenti incombenze: [^45]
+Il Gran Consiglio ha le seguenti incombenze: [^46]
 
 - a. verifica dei poteri dei suoi membri;
-- b. diritto esclusivo di legiferare, fatte salve le disposizioni dei §§ 33[^46], 34 e 35;
+- b. diritto esclusivo di legiferare, fatte salve le disposizioni dei §§ 33[^47], 34 e 35;
 - c. alta vigilanza sulle autorità, nonché sulla salvaguardia e sull’esecuzione della Costituzione e delle leggi;
 - d. alta vigilanza sulle finanze dello Stato;
 - e. determinazione delle rimunerazioni e degli emolumenti ufficiali;
 - f. diritto di grazia e diritto di amnistia per crimini e delitti politici;
-- g.[^47] delibera sui rapporti di attività del Consiglio di Stato, del Tribunale d’appello e del Tribunale amministrativo nonché sul conto di Stato che il Consiglio di Stato è tenuto a presentare ogni anno;
-- h.[^48] delibera sui preventivi e sui crediti aggiuntivi nonché approvazione dei mandati di prestazione;
+- g.[^48] delibera sui rapporti di attività del Consiglio di Stato, del Tribunale d’appello e del Tribunale amministrativo nonché sul conto di Stato che il Consiglio di Stato è tenuto a presentare ogni anno;
+- h.[^49] delibera sui preventivi e sui crediti aggiuntivi nonché approvazione dei mandati di prestazione;
 - i. approvazione di tutti i trattati con gli altri Cantoni, fatta salva la competenza federale, nonché degli accordi sulle forniture di sale;
 - k. trattazione di petizioni e ricorsi;
-- l. 1.[^49] determinazione del numero dei membri e dei membri supplenti del Tribunale cantonale e del Tribunale penale, per una durata di sei anni,
-  - 2.[^50] determinazione del numero dei giudici di carriera per ogni tribunale, nonché loro elezione tra i membri del singolo tribunale,
-  - 3.[^51] elezione del presidente del Tribunale cantonale e del presidente del Tribunale penale tra i membri di questi stessi tribunali,
-  - 4.[^52] elezione del presidente del Tribunale d’appello e del Tribunale amministrativo tra i membri di questi tribunali,
-  - 5.[^53] elezione dei membri supplenti straordinari dei tribunali; i particolari sono disciplinati dalla legge;
+- l. 1.[^50] determinazione del numero dei membri e dei membri supplenti del Tribunale cantonale e del Tribunale penale, per una durata di sei anni,
+  - 2.[^51] determinazione del numero dei giudici di carriera per ogni tribunale, nonché loro elezione tra i membri del singolo tribunale,
+  - 3.[^52] elezione del presidente del Tribunale cantonale e del presidente del Tribunale penale tra i membri di questi stessi tribunali,
+  - 4.[^53] elezione del presidente del Tribunale d’appello e del Tribunale amministrativo tra i membri di questi tribunali,
+  - 5.[^54] elezione dei membri supplenti straordinari dei tribunali; i particolari sono disciplinati dalla legge;
   - [tab] il tutto, fatto salvo il numero 1, per una durata di quattro anni;
-- m.[^54] elezione del cancelliere dello Stato;
-- n.[^55] ratifica delle nomine, effettuate dal Consiglio di Stato, dei membri del Consiglio di banca e dell’ufficio di revisione della Banca cantonale zughese che devono essere designati dal Cantone;
-- o.[^56] risoluzione dei conflitti di competenza fra potere esecutivo e potere giudiziario;
-- p.[^57] …
-- q.[^58] esercizio di tutti gli altri diritti di sovranità, per quanto non espressamente limitati dalle Costituzioni federale e cantonale in vigore; e
-- r.[^59] esercizio dei diritti di partecipazione che la Costituzione federale[^60] accorda ai Cantoni in ambito federale (convocazione dell’Assemblea federale, referendum, iniziativa cantonale).
+- m.[^55] elezione del cancelliere dello Stato;
+- n.[^56] ratifica delle nomine, effettuate dal Consiglio di Stato, dei membri del Consiglio di banca e dell’ufficio di revisione della Banca cantonale zughese che devono essere designati dal Cantone;
+- o.[^57] risoluzione dei conflitti di competenza fra potere esecutivo e potere giudiziario;
+- p.[^58] …
+- q.[^59] esercizio di tutti gli altri diritti di sovranità, per quanto non espressamente limitati dalle Costituzioni federale e cantonale in vigore; e
+- r.[^60] esercizio dei diritti di partecipazione che la Costituzione federale[^61] accorda ai Cantoni in ambito federale (convocazione dell’Assemblea federale, referendum, iniziativa cantonale).
 
 ###### § 42
 
@@ -347,9 +359,9 @@ Per la validità delle deliberazioni è necessaria la presenza della maggioranza
 
 ###### § 45
 
-<sup>1</sup> Il Consiglio di Stato si compone di sette membri.[^61]
+<sup>1</sup> Il Consiglio di Stato si compone di sette membri.[^62]
 
-<sup>2</sup> Nessun membro del Consiglio di Stato può far parte simultaneamente delle Camere federali.[^62]
+<sup>2</sup> Nessun membro del Consiglio di Stato può far parte simultaneamente delle Camere federali.[^63]
 
 ###### § 46
 
@@ -364,25 +376,25 @@ Il Consiglio di Stato è incaricato dell’esecuzione delle leggi, delle ordinan
 - a. cura degli affari interni ed esterni;
 - b. misure preventive per il mantenimento dell’ordine e della sicurezza pubblici;
 - c. vigilanza e direzione di tutti i settori dell’amministrazione;
-- d.[^63] emanazione delle ordinanze necessarie;
+- d.[^64] emanazione delle ordinanze necessarie;
 - e. presentazione al Gran Consiglio di disegni di legge e di decisioni;
 - f. presentazione del rapporto di gestione, del conto di Stato e del bilancio di previsione (budget) per l’anno contabile successivo;
-- g.[^64] presentazione di candidature per le nomine di autorità e funzionari che devono essere ratificate dal Gran Consiglio;
-- h.[^65] vigilanza sulle autorità amministrative inferiori e potere decisionale in merito ai reclami e ricorsi contro le stesse, fatta salva la competenza del Tribunale amministrativo;
-- i.[^66] esecuzione delle sentenze penali passate in giudicato, salvo che la legge disponga altrimenti;
-- k.[^67] nomine di competenza del Cantone che la Costituzione o la legge non affidano a un’altra autorità o al Popolo.
+- g.[^65] presentazione di candidature per le nomine di autorità e funzionari che devono essere ratificate dal Gran Consiglio;
+- h.[^66] vigilanza sulle autorità amministrative inferiori e potere decisionale in merito ai reclami e ricorsi contro le stesse, fatta salva la competenza del Tribunale amministrativo;
+- i.[^67] esecuzione delle sentenze penali passate in giudicato, salvo che la legge disponga altrimenti;
+- k.[^68] nomine di competenza del Cantone che la Costituzione o la legge non affidano a un’altra autorità o al Popolo.
 
-<sup>2</sup> I membri del Consiglio di Stato hanno voto consultivo in Gran Consiglio e il diritto di presentare proposte in merito a tutti gli oggetti in deliberazione.[^68]
+<sup>2</sup> I membri del Consiglio di Stato hanno voto consultivo in Gran Consiglio e il diritto di presentare proposte in merito a tutti gli oggetti in deliberazione.[^69]
 
 ###### § 48
 
 Il regolamento interno del Consiglio di Stato è elaborato dal Gran Consiglio.
 
-## Sezione IV:[^69] Potere giudiziario[^70]
+## Sezione IV:[^70] Potere giudiziario[^71]
 
 ### A. Giudice di pace
 
-###### § 49[^71]
+###### § 49[^72]
 
 <sup>1</sup> Lʼautorità di conciliazione ordinaria è il giudice di pace.
 
@@ -390,15 +402,15 @@ Il regolamento interno del Consiglio di Stato è elaborato dal Gran Consiglio.
 
 <sup>3</sup> La legge può prevedere che due o più Comuni istituiscano un giudice di pace comune.
 
-###### § 50[^72]
+###### § 50[^73]
 
 Per determinate controversie la legge può prevedere speciali autorità di conciliazione.
 
-###### § 51[^73]
+###### § 51[^74]
 
 ### B. Tribunale cantonale
 
-###### § 52[^74]
+###### § 52[^75]
 
 Il Tribunale cantonale si compone del presidente e di un numero di membri e membri supplenti stabilito dal Gran Consiglio.
 
@@ -406,43 +418,43 @@ Il Tribunale cantonale si compone del presidente e di un numero di membri e memb
 
 ###### § 53
 
-<sup>1</sup> Il Tribunale penale si compone del presidente e di un numero di membri e membri supplenti stabilito dal Gran Consiglio.[^75]
+<sup>1</sup> Il Tribunale penale si compone del presidente e di un numero di membri e membri supplenti stabilito dal Gran Consiglio.[^76]
 
-<sup>2</sup> …[^76]
+<sup>2</sup> …[^77]
 
 ### D. Tribunale d’appello
 
-###### § 54[^77]
+###### § 54[^78]
 
-<sup>1</sup> Il Tribunale d’appello si compone del presidente e del numero di membri e membri supplenti previsto dalla legge.[^78]
+<sup>1</sup> Il Tribunale d’appello si compone del presidente e del numero di membri e membri supplenti previsto dalla legge.[^79]
 
-<sup>2</sup> Il Tribunale d’appello è l’autorità giudiziaria cantonale suprema in materia civile e penale ed esercita la vigilanza sull’insieme della giustizia civile e penale – eccettuati il Comando della polizia e le autorità penali comunali competenti in materia di contravvenzioni – come anche sull’Ufficio dei fallimenti e sugli uffici d’esecuzione per debiti.[^79]
+<sup>2</sup> Il Tribunale d’appello è l’autorità giudiziaria cantonale suprema in materia civile e penale ed esercita la vigilanza sull’insieme della giustizia civile e penale – eccettuati il Comando della polizia e le autorità penali comunali competenti in materia di contravvenzioni – come anche sull’Ufficio dei fallimenti e sugli uffici d’esecuzione per debiti.[^80]
 
 <sup>3</sup> In questo settore, esso può proporre al Gran Consiglio l’emanazione di leggi e decreti.
 
-### E.[^80] Tribunale amministrativo
+### E.[^81] Tribunale amministrativo
 
 ###### § 55
 
-<sup>1</sup> Il Tribunale amministrativo si compone del presidente e del numero di membri e membri supplenti previsto dalla legge.[^81]
+<sup>1</sup> Il Tribunale amministrativo si compone del presidente e del numero di membri e membri supplenti previsto dalla legge.[^82]
 
 <sup>2</sup> Il Tribunale amministrativo è l’autorità giudiziaria cantonale suprema in materia amministrativa.
 
 <sup>3</sup> Nel settore della giurisdizione amministrativa, esso può proporre al Gran Consiglio l’emanazione di leggi e decreti.
 
-### F.[^82] Giurisdizione minorile
+### F.[^83] Giurisdizione minorile
 
-###### § 56[^83]
+###### § 56[^84]
 
 La legge disciplina lʼorganizzazione della giustizia penale minorile. Può istituire appositi tribunali.
 
-### G.[^84] …
+### G.[^85] …
 
-###### § 57[^85]
+###### § 57[^86]
 
-### H.[^86] Disposizioni generali
+### H.[^87] Disposizioni generali
 
-###### § 58[^87]
+###### § 58[^88]
 
 <sup>1</sup> La legge determina l’organizzazione e la competenza delle autorità giudiziarie.
 
@@ -450,23 +462,23 @@ La legge disciplina lʼorganizzazione della giustizia penale minorile. Può isti
 
 ###### § 59
 
-<sup>1</sup> Le udienze dei tribunali sono pubbliche.[^88]
+<sup>1</sup> Le udienze dei tribunali sono pubbliche.[^89]
 
 <sup>2</sup> La legge determina le eccezioni.
 
-###### § 60[^89]
+###### § 60[^90]
 
 ###### § 61
 
 I tribunali e le loro sezioni pronunciano validamente se è presente il numero di giudici prescritto.
 
-###### § 62[^90]
+###### § 62[^91]
 
-###### § 63[^91]
+###### § 63[^92]
 
 <sup>1</sup> L’amministrazione giudiziaria è di competenza dei tribunali. La legge disciplina i particolari.
 
-<sup>2</sup> Le controversie risultanti dai rapporti di lavoro di membri di autorità e collaboratori sottostanti alla vigilanza del Tribunale d’appello sono decise dal Tribunale amministrativo. Quelle risultanti dai rapporti di lavoro di membri di autorità e collaboratori sottostanti alla vigilanza del Tribunale amministrativo sono decise dal Tribunale d’appello.[^92]
+<sup>2</sup> Le controversie risultanti dai rapporti di lavoro di membri di autorità e collaboratori sottostanti alla vigilanza del Tribunale d’appello sono decise dal Tribunale amministrativo. Quelle risultanti dai rapporti di lavoro di membri di autorità e collaboratori sottostanti alla vigilanza del Tribunale amministrativo sono decise dal Tribunale d’appello.[^93]
 
 #### §§ 64 a 69
 
@@ -478,15 +490,15 @@ Abrogati
 
 ###### § 70
 
-<sup>1</sup> Il Comune politico comprende tutte le persone residenti nel Comune.[^93]
+<sup>1</sup> Il Comune politico comprende tutte le persone residenti nel Comune.[^94]
 
-<sup>2</sup> Gli affari del Comune politico sono sbrigati dal Municipio, conformemente alla Costituzione e alla legge.[^94]
+<sup>2</sup> Gli affari del Comune politico sono sbrigati dal Municipio, conformemente alla Costituzione e alla legge.[^95]
 
-<sup>3 a<sup>6</sup></sup> …[^95]
+<sup>3 a<sup>6</sup></sup> …[^96]
 
 ### B. Comune patriziale
 
-###### § 71[^96]
+###### § 71[^97]
 
 Il Comune patriziale comprende tutte le persone originarie di un dato Comune.
 
@@ -494,23 +506,23 @@ Il Comune patriziale comprende tutte le persone originarie di un dato Comune.
 
 ###### § 72
 
-<sup>1</sup> La parrocchia comprende le persone di una stessa confessione residenti sul suo territorio.[^97]
+<sup>1</sup> La parrocchia comprende le persone di una stessa confessione residenti sul suo territorio.[^98]
 
-<sup>2</sup> Sono fatti salvi i diritti ecclesiastici di collazione, che possono però essere riscattati a profitto della parrocchia.[^98]
+<sup>2</sup> Sono fatti salvi i diritti ecclesiastici di collazione, che possono però essere riscattati a profitto della parrocchia.[^99]
 
-<sup>3 a <sup>5</sup></sup> …[^99]
+<sup>3 a <sup>5</sup></sup> …[^100]
 
 ### D. Comune corporativo
 
-###### § 73[^100]
+###### § 73[^101]
 
 <sup>1</sup> I partecipanti a un bene corporativo costituiscono un Comune corporativo.
 
 <sup>2</sup> Il bene corporativo dev’essere conservato nella sua consistenza come bene indivisibile; sono fatte salve le liberalità a fini di utilità pubblica.
 
-### E. Disposizioni comuni[^101]
+### E. Disposizioni comuni[^102]
 
-###### § 74[^102]
+###### § 74[^103]
 
 <sup>1</sup> I Comuni, eccettuati quelli corporativi, riscuotono imposte se i loro introiti non bastano per l’adempimento dei loro compiti.
 
@@ -518,21 +530,21 @@ Il Comune patriziale comprende tutte le persone originarie di un dato Comune.
 
 ###### § 75
 
-Nessuno è tenuto a pagare imposte riscosse specificatamente per fini strettamente di culto di una comunità religiosa di cui non fa parte (art. 49 della Costituzione federale[^103]).
+Nessuno è tenuto a pagare imposte riscosse specificatamente per fini strettamente di culto di una comunità religiosa di cui non fa parte (art. 49 della Costituzione federale[^104]).
 
 ###### § 76
 
-<sup>1</sup> I dettagli dell’organizzazione e le attribuzioni dei Comuni sono disciplinati dalla legge.[^104]
+<sup>1</sup> I dettagli dell’organizzazione e le attribuzioni dei Comuni sono disciplinati dalla legge.[^105]
 
-<sup>2 e <sup>3</sup></sup> …[^105]
+<sup>2 e <sup>3</sup></sup> …[^106]
 
 # Titolo IV: Durata del mandato e modo di elezione delle autorità
 
-###### § 77[^106]
+###### § 77[^107]
 
 <sup>1</sup> La durata del mandato delle autorità e dei funzionari cantonali eletti dal Popolo o dal Gran Consiglio, nonché delle autorità e dei funzionari comunali eletti dal Popolo è di quattro anni.
 
-<sup>2</sup> La durata del mandato dei membri e dei membri supplenti dei tribunali come anche delle autorità di conciliazione è di sei anni. Le elezioni suppletorie e complementari sono effettuate per la durata residua del mandato.[^107]
+<sup>2</sup> La durata del mandato dei membri e dei membri supplenti dei tribunali come anche delle autorità di conciliazione è di sei anni. Le elezioni suppletorie e complementari sono effettuate per la durata residua del mandato.[^108]
 
 ###### § 78
 
@@ -541,20 +553,20 @@ Nessuno è tenuto a pagare imposte riscosse specificatamente per fini strettamen
 Sono eletti alle urne:
 
 - a. i due deputati al Consiglio degli Stati;
-- b.[^108] per quanto concerne le autorità cantonali: i membri del Gran Consiglio, del Consiglio di Stato, del Tribunale d’appello, del Tribunale cantonale, del Tribunale penale e del Tribunale amministrativo;
-- c.[^109] per quanto concerne le autorità del Comune politico: i membri del Consiglio comunale, del Municipio e della Commissione di verifica dei conti, nonché del suo presidente, e il giudice di pace.[^110]
+- b.[^109] per quanto concerne le autorità cantonali: i membri del Gran Consiglio, del Consiglio di Stato, del Tribunale d’appello, del Tribunale cantonale, del Tribunale penale e del Tribunale amministrativo;
+- c.[^110] per quanto concerne le autorità del Comune politico: i membri del Consiglio comunale, del Municipio e della Commissione di verifica dei conti, nonché del suo presidente, e il giudice di pace.[^111]
 
-<sup>2</sup> Nelle elezioni di membri del Gran Consiglio e del Consiglio comunale, appena che in un circondario debbano essere eletti più di due membri nella stessa autorità, dev’essere applicato il sistema proporzionale.[^111]
+<sup>2</sup> Nelle elezioni di membri del Gran Consiglio e del Consiglio comunale, appena che in un circondario debbano essere eletti più di due membri nella stessa autorità, dev’essere applicato il sistema proporzionale.[^112]
 
-<sup>2a</sup> Le elezioni per il rinnovo integrale del Gran Consiglio si svolgono secondo il sistema proporzionale ai sensi del § 38.[^112]
+<sup>2a</sup> Le elezioni per il rinnovo integrale del Gran Consiglio si svolgono secondo il sistema proporzionale ai sensi del § 38.[^113]
 
-<sup>3</sup> Le altre elezioni si svolgono secondo il sistema maggioritario.[^113]
+<sup>3</sup> Le altre elezioni si svolgono secondo il sistema maggioritario.[^114]
 
-<sup>4 e <sup>5</sup></sup> …[^114]
+<sup>4 e <sup>5</sup></sup> …[^115]
 
 # Titolo V: Disposizioni concernenti la revisione costituzionale
 
-###### § 79[^115]
+###### § 79[^116]
 
 <sup>1</sup> La presente Costituzione può essere riveduta in ogni tempo, totalmente o parzialmente.
 
@@ -564,9 +576,9 @@ Sono eletti alle urne:
 
 <sup>4</sup> Il Gran Consiglio ha il diritto di sottoporre una revisione costituzionale al voto del Popolo nella sua totalità o nelle sue singole parti.
 
-## §§ 80 a 83[^116]
+## §§ 80 a 83[^117]
 
-###### § 84[^117]
+###### § 84[^118]
 
 <sup>1</sup> A tutela della popolazione, provvedimenti di emergenza vanno previsti in via legislativa per parare al pericolo immediato in caso di catastrofi, eventi bellici o altre situazioni estreme cui non si possa far fronte secondo la procedura prescritta e con i mezzi ordinari data la straordinaria urgenza materiale e di tempo.
 
@@ -586,11 +598,11 @@ Se accettata dalla maggioranza degli aventi diritto di voto partecipanti alla vo
 
 <sup>3</sup> Per l’esame preliminare dei relativi disegni di legge il Gran Consiglio deve designare proprie commissioni.
 
-###### § 3[^118]
+###### § 3[^119]
 
 Laddove la Costituzione o una legge si riferisca a persone di sesso maschile, il riferimento vale anche per le persone di sesso femminile, eccetto che il contrario risulti dal contesto o dallo scopo della singola disposizione.
 
-###### § 4[^119]
+###### § 4[^120]
 
 ###### § 5
 
@@ -598,13 +610,13 @@ Laddove la Costituzione o una legge si riferisca a persone di sesso maschile, il
 
 <sup>2</sup> Le elezioni delle autorità politiche e giudiziarie non devono svolgersi contemporaneamente.
 
-###### § 6[^120]
+###### § 6[^121]
 
-###### § 7[^121]
+###### § 7[^122]
 
 La durata del mandato dei deputati al Consiglio degli Stati iniziata il 1° gennaio 2007 è prorogata di un anno. Termina all’inizio della sessione invernale 2011 del Consiglio degli Stati.
 
-###### § 8[^122]
+###### § 8[^123]
 
 I segretari comunali eletti alle urne prima dell’entrata in vigore della modifica del § 78 capoverso 1 lettera c della presente Costituzione rimangono in funzione sino alla fine del periodo amministrativo in corso.
 
@@ -614,700 +626,8 @@ I numeri indicano i paragrafi e parti di paragrafo della Costituzione
 
 Amministrazione
 
-- [tab] – amministrazione dello 47
-- [tab] – competenza dei tribunali della amministrazione giudiziaria 63
-- [tab] – direzione del Consiglio di Stato di tutti i settori dell’ 47
-- [tab] – legge sull’organizzazione dell’ 21
-- [tab] – vigilanza del Consiglio di Stato di tutti i settori dell’ 47
-
-Attività
-
-- [tab] – delibera del Gran Consiglio sui rapporti 41
-- [tab] – intromissione nel campo di attività degli altri stabilito dalla
-  - [tab] – Costituzione 21
-  - [tab] – legge 21
-
-Autorità
-
-- [tab] – alta vigilanza del Gran Consiglio sulle 41
-- [tab] – autorità
-  - [tab] – cantonali 18
-  - [tab] – comunali 18
-- [tab] – competenza delle autorità giudiziarie 58
-- [tab] – controversie risultanti dai rapporti di lavoro di
-  - [tab] – autorità e collaboratori 63
-  - [tab] – membri di 63
-- [tab] – durata del mandato delle 77 ss
-- [tab] – elezione di autorità 31
-- [tab] – modo di elezione delle 77 ss
-- [tab] – organizzazione delle autorità giudiziarie 58
-- [tab] – presentazione del Consiglio di Stato di candidature per le nomine di 47
-- [tab] – referendum
-  - [tab] – facoltativo 34
-  - [tab] – obbligatorio 79
-- [tab] – sede delle 24
-- [tab] – Tribunale d’appello autorità giudiziaria cantonale suprema in materia
-  - [tab] – amministrativa 55
-  - [tab] – civile 54
-  - [tab] – penale 54
-- [tab] – vigilanza del Consiglio di Stato sulle autorità amministrative inferiori 47
-
-Bilancio
-
-- [tab] – delibera sul conto di Stato 41
-- [tab] – presentazione del bilancio di previsione 47
-
-Cancelleria dello Stato
-
-- [tab] – elezione del cancelliere dello Stato 41
-- [tab] – incompatibilità
-  - [tab] – dei cancellieri dei tribunali 21
-- [tab] – votazione popolare da svolgersi entro sei mesi dal deposito delle firme presso la 34
-
-Cantone/i
-
-- [tab] – approvazione di tutti i trattati con gli altri 41
-- [tab] – assicurazione immobiliare cantonale 14
-- [tab] – capacità di voto in materia cantonale 25
-- [tab] – capitale del 24
-- [tab] – cittadinanza
-  - [tab] – cantonale 23
-  - [tab] – conferimento della 23
-- [tab] – comuni politici del 24
-- [tab] – deposito di un’iniziativa cantonale 35
-- [tab] – diritto di
-  - [tab] – eleggere 27
-  - [tab] – stabilirsi liberamente in qualsivoglia Comune 22
-  - [tab] – voto 27
-- [tab] – elezione alle urne
-  - [tab] – delle autorità del 78
-  - [tab] – dei membri e i membri supplenti del Tribunale cantonale 31
-- [tab] – esercizio
-  - [tab] – dei diritti di partecipazione 41
-  - [tab] – del diritto di voto per le
-  - – elezioni cantonali 27
-  - – votazioni cantonali 27
-- [tab] – indennizzazioni dei membri del Gran Consiglio da parte del 42
-- [tab] – istruzione pubblica 4
-- [tab] – libero Stato democratico 1
-- [tab] – nomine dei membri
-  - [tab] – del Consiglio di banca 41
-  - [tab] – dell’ufficio di revisione della Banca cantonale 41
-  - [tab] – di competenza del 47
-- [tab] – parità dei sessi 5
-- [tab] – ripartizione delle imposte fra
-  - [tab] – Cantone 15
-  - [tab] – Comuni 15
-- [tab] – sede delle autorità cantonali 24
-- [tab] – solenne
-  - [tab] – giuramento 18
-  - [tab] – promessa 18
-- [tab] – sovranità cantonale 1
-- [tab] – suddivisione del 24 ss
-- [tab] – trasparenza della gestione finanziaria 12
-- [tab] – votazione popolare deve svolgersi entro sei mesi dal
-  - [tab] – deposito delle firme presso la Cancelleria dello Stato 34
-  - [tab] – giorno della decisione del Gran Consiglio 34
-- [tab] – voto del Cantone 32
-
-Capitale
-
-- [tab] – del Cantone 24
-
-**Circondario****elettorale**38
-
-Cittadinanza
-
-- [tab] – condizione per
-  - [tab] – avere diritto di voto 27
-  - [tab] – eleggere 27
-  - [tab] – essere eleggibili 27
-- [tab] – conferimento della cittadinanza
-  - [tab] – cantonale 23
-  - [tab] – di un comune 23
-- [tab] – decadimento della cittadinanza cantonale 23
-
-Commissione (i)
-
-- [tab] – commissione
-  - [tab] – del Gran Consiglio 2
-  - [tab] – incaricata dell’esame preliminare 35
-- [tab] – responsabilità dei membri del Gran Consiglio 19<sup>bis</sup>
-
-Compiti del Comune 74
-
-Comune (i) 70 ss
-
-- [tab] – attestazione ufficiale
-  - [tab] – dei firmatari 35
-  - [tab] – del diritto di voto 34
-- [tab] – attribuzioni dei 76
-- [tab] – bene comune 13
-- [tab] – capacità di voto 25
-- [tab] – cerchia degli aventi diritto di voto 28
-- [tab] – cittadinanza di un 23
-- [tab] – composizione del Canton Zugo 24
-- [tab] – comune
-  - [tab] – corporativo 73
-  - [tab] – patriziale 71
-  - [tab] – politico 70
-- [tab] – diritto di stabilirsi liberamente in qualsivoglia 22
-- [tab] – durata del mandato
-  - [tab] – dei funzionari comunali eletti dal Popolo 77
-  - [tab] – delle autorità eletti dal Popolo 77
-- [tab] – elezione alle urne
-  - [tab] – dei membri del
-  - – Consiglio comunale 78
-  - – Municipio 78
-  - [tab] – dei membri della Commissione di verifica dei conti 78
-  - [tab] – del un giudice di pace 49, 78
-- [tab] – esenzione dalle imposte 15
-- [tab] – esercizio del diritto di voto per quanto concerne le
-  - [tab] – elezioni
-  - – cantonali 27
-  - – federali 26
-  - [tab] – votazioni
-  - – cantonali 27
-  - – federali 26
-- [tab] – esproprio di beni fondiari a fini pubblici 11
-- [tab] – giuramento solennemente 18
-- [tab] – imposte riscosse specificatamente per fini strettamente di culto 75
-- [tab] – inviolabilità della proprietà dei 11
-- [tab] – istruzione pubblica 4
-- [tab] – organizzazione dei 76
-- [tab] – perequazione
-  - [tab] – finanziaria 15
-  - [tab] – finanziaria fra i 74
-- [tab] – promessa solennemente 18
-- [tab] – responsabilità dei 19
-- [tab] – riscossione delle imposte 74
-
-**Comunità religiose**
-
-- [tab] – imposte riscosse specificatamente per fini strettamente di culto 75
-
-**Consiglio di Stato**
-
-– dei membri del 31, 78
-
-- [tab] – immunità dei membri del 19<sup>bis</sup>
-- [tab] – incompatibilità dei membri del 21
-
-Corporazioni
-
-- [tab] – corporazioni
-  - [tab] – ecclesiastiche possono gestire il loro patrimonio 11
-  - [tab] – laiche possono gestire il loro patrimonio 11
-- [tab] – inviolabilità della proprietà di corporazioni
-  - [tab] – ecclesiastiche 11
-  - [tab] – laiche 11
-- [tab] – istituzione di nuove corporazioni 11
-
-Costituzione
-
-- [tab] – affari del Comune politico 70
-- [tab] – campo di attività dei tre poteri 21
-- [tab] – competenza delle autorità giudiziarie 58
-- [tab] – Costituzione federale 1, 3, 4, 13, 21, 32, 75
-- [tab] – diritti di partecipazione accordati dalla 41
-- [tab] – esercizio dal Popolo dei diritti costituzionali 31
-- [tab] – garanzia
-  - [tab] – del libero esercizio del culto 3
-  - [tab] – della libertà
-  - – di coscienza 3
-  - – di credo 3
-- [tab] – giuramento solennemente di osservare la 18
-- [tab] – imposte riscosse specificatamente per fini strettamente di culto 75
-- [tab] – istruzione pubblica 4
-- [tab] – libertà
-  - [tab] – d’industria 13
-  - [tab] – di commercio 13
-- [tab] – modifica della 32
-- [tab] – nomine di competenza del Cantone 47
-- [tab] – organizzazione delle autorità giudiziarie 58
-- [tab] – poteri deroganti alla 84
-- [tab] – promessa solennemente di osservare la 18
-- [tab] – revisione della 79
-- [tab] – votazioni popolari sulla 36
-- [tab] – Zugo Stato confederato sovrano 1
-
-Diritto (i)
-
-- [tab] – attestazione del diritto di voto 37
-- [tab] – avente diritto di voto 12, 17
-- [tab] – certezza del 60
-- [tab] – concessione legale di ulteriori 15
-- [tab] – diritti
-  - [tab] – di partecipazione accordati ai Cantoni 41
-  - [tab] – di sovranità 41
-  - [tab] – ecclesiastici di collazione 72
-- [tab] – diritto
-  - [tab] – di amnistia 41
-  - [tab] – di grazia 41
-  - [tab] – di eleggere 27
-  - [tab] – di presentare proposte 47
-  - [tab] – di proposta 31
-  - [tab] – di sottoporre una revisione costituzionale al voto del Popolo 79
-  - [tab] – di stabilirsi liberamente in qualsivoglia Comune 22
-  - [tab] – di votare 27
-  - [tab] – di voto 15, 27, 28
-- [tab] – diritto
-  - [tab] – di voto per quanto concerne le
-  - – elezioni cantonali 26
-  - – votazioni cantonali 26
-  - [tab] – diritto di voto per quanto concerne le
-  - – elezioni federali 26
-  - – votazioni federali 26
-  - [tab] – esclusivo di legiferare 41
-- [tab] – enti ed istituti di diritto pubblico 19
-- [tab] – esercizio dei diritti
-  - [tab] – costituzionali 31
-  - [tab] – di sovranità 30
-- [tab] – garanzia del diritto di
-  - [tab] – associazione 10
-  - – abuso del 10
-  - [tab] – petizione 10
-  - – abuso del 10
-  - [tab] – riunione 10
-  - – abuso del 10
-- [tab] – iniziativa
-  - [tab] – cantonale in sede federale 35
-  - [tab] – legislativa 35
-- [tab] – interdizione 28
-- [tab] – obbligo di
-  - [tab] – partecipare alle deliberazioni 17
-  - [tab] – presenziare alle Assemblee comunali 17
-- [tab] – referendum
-  - [tab] – facoltativo 34
-  - [tab] – obbligatorio 79
-
-**Disposizioni finali e transitorie** 1ss disp. fin. e trans.
-
-**Divisi dei poteri**21
-
-**Durata**
-
-- [tab] – del mandato dei deputati al Consiglio degli Stati iniziata il 1° gennaio 2007 7 disp. fin. e trans.
-- [tab] – iniziale del mandato 5 disp. fin. e trans.
-
-**Eleggibilità**27
-
-Elezioni alle urne
-
-- [tab] – dei deputati al Consiglio degli Stati 78
-- [tab] – dei membri del
-  - [tab] – Consiglio di Stato 78
-  - [tab] – Gran Consiglio 78
-  - [tab] – Tribunale amministrativo 78
-  - [tab] – Tribunale cantonale 78
-  - [tab] – Tribunale d’appello 78
-  - [tab] – Tribunale penale 78
-
-Elezioni e votazioni
-
-- [tab] – diritto di voto per quanto concerne le
-  - [tab] – elezioni federali 26
-  - [tab] – votazioni federali 26
-- [tab] – esercizio del diritto di voto per le
-  - [tab] – elezioni cantonali 27
-  - [tab] – votazioni cantonali 27
-- [tab] – organizzazione
-  - [tab] – dei cataloghi elettorali 29
-  - [tab] – della procedura elettorale 29
-
-Firme
-
-- [tab] – iniziativa legislativa 35
-- [tab] – referendum facoltativo 34
-
-**Gran Consiglio**
-
-- [tab] – candidature da ratificarsi dal 47
-- [tab] – composizione 38
-- [tab] – durata del mandato 77
-- [tab] – elezione
-  - [tab] – degli scrutatori del 40
-  - [tab] – del presidente del 40, 46
-  - [tab] – del vicepresidente del 40
-  - [tab] – dei membri del 31, 78
-- [tab] – giuramento solennemente 18
-- [tab] – incombenze del 41
-- [tab] – incompatibilità 21
-- [tab] – indennizzazione dei membri del 42
-- [tab] – iniziativa legislativa 35
-- [tab] – istituzione di nuove corporazioni 11
-- [tab] – levata dell’immunità 19<sup>bis</sup>
-- [tab] – numero di seggi in seno al 38
-- [tab] – presentazione
-  - [tab] – di decisioni al 47
-  - [tab] – disegni di legge al 47
-- [tab] – promessa solennemente 18
-- [tab] – potere
-  - [tab] – di vigilanza 38
-  - [tab] – legislativo 38
-- [tab] – quorum di presenza necessario per la validità delle deliberazioni del 44
-- [tab] – referendum facoltativo 34
-- [tab] – regolamento interno del Consiglio di Stato 48
-- [tab] – responsabilità del membri del 19<sup>bis</sup>
-- [tab] – revisione costituzionale 79, 84
-- [tab] – rinnovo integrale del 38
-- [tab] – riunioni del 43
-  - [tab] – pubblicità delle 43
-- [tab] – seggi in seno al 38
-  - [tab] – attribuzioni dei seggi in seno al 38
-- [tab] – votazioni popolare sulle decisioni del Gran Consiglio 36
-- [tab] – voto consultivo in 47
-
-**Gratuito patrocinio**7
-
-**Grazia**
-
-- [tab] – diritto di 41
-
-**Giudice**
-
-- [tab] – determinazione del numero dei 41
-- [tab] – di pace 49 ss
-  - [tab] – compiti del 50
-  - [tab] – elezione alle urne del 49
-- [tab] – elezione tra i membri del singolo tribunale 41
-- [tab] – giudicatura di pace 51
-- [tab] – giudice naturale 6
-- [tab] – quorum prescritto per la pronuncia valevole 61
-
-**Giurisdizione**
-
-- [tab] – amministrativa 55
-- [tab] – minorile 56
-
-**Immunità**
-
-- [tab] – dei membri del Consiglio di Stato 19<sup>bis</sup>
-- [tab] – il Gran Consiglio può togliere l’immunità 19<sup>bis</sup>
-
-**Imposte**
-
-- [tab] – esenzioni dalle 15
-- [tab] – imposte riscosse specificatamente per fini strettamente di culto di una comunità religiosa di cui non fa parte 75
-- [tab] – introduzione di nuove imposte indirette 15
-- [tab] – riscossione dell'imposta sulle successioni 15
-- [tab] – riscossione di 74
-
-Incompatibilità
-
-- [tab] – dei cancellieri dei tribunali 21
-- [tab] – dei membri del Consiglio di Stato 21
-- [tab] – del cancelliere 20
-- [tab] – di membri di autorità
-  - [tab] – esecutive 20
-  - [tab] – giudiziarie 20
-
-Iniziativa
-
-- [tab] – diritto di proposta 31
-- [tab] – domande popolari d’iniziativa 37
-- [tab] – iniziativa
-  - [tab] – cantonale 35
-  - [tab] – legislativa 35
-- [tab] – iniziativa
-  - [tab] – cantonale 41
-  - [tab] – costituzionale 79
-  - [tab] – legislativa 79
-- [tab] – votazioni popolari sulle proposte di 36
-
-Istruzione
-
-- [tab] – Cantone, con il sostegno dei Comuni, provvede all’istruzione pubblica 4
-- [tab] – giurisdizione minorile 56
-- [tab] – istruzione primaria 4
-
-**Libertà**
-
-- [tab] – garanzia della libertà
-  - [tab] – di espressione 10
-  - [tab] – di coscienza 3
-  - [tab] – di credo 3
-  - [tab] – personale 3, 8
-- [tab] – riconoscimento della libertà
-  - [tab] – d’industria 13
-  - [tab] – di commercio 13
-
-Municipio
-
-- [tab] – Comune politico 70
-
-Nomine
-
-- [tab] – di competenza del Cantone 47
-- [tab] – incompatibilità 21
-- [tab] – nomine ratificate dal
-  - [tab] – Gran Consiglio 21
-  - [tab] – Consiglio di Stato 41
-- [tab] – presentazione di candidature per le 47
-
-**Ordinanze**
-
-- [tab] – emanazione delle 47
-- [tab] – esecuzione delle 47
-
-**Ordine**
-
-- [tab] – misure preventive per il mantenimento
-  - [tab] – dell’ordine 47
-  - [tab] – della sicurezza pubblici 47
-
-Organizzazione
-
-- [tab] – cataloghi elettorali 29
-- [tab] – gratuità della procedura 7
-- [tab] – gratuito patrocinio 7
-- [tab] – legge sull’ 21
-- [tab] – organizzazione
-  - [tab] – dei Comuni 76
-  - [tab] – delle autorità giudiziarie 58
-- [tab] – procedura in materia di
-  - [tab] – elezioni 29
-  - [tab] – votazioni 29
-
-Perequazione finanziaria
-
-- [tab] – fra i Comuni 74
-
-Popolo
-
-- [tab] – autorità
-  - [tab] – cantonali eletti dal 18
-  - [tab] – comunali eletti dal 18
-- [tab] – durata del mandato dei funzionari
-  - [tab] – cantonali eletti dal Popolo 77
-  - [tab] – delle autorità eletti dal Popolo 77
-- [tab] – durata del mandato
-  - [tab] – dei funzionari comunali eletti dal 77
-  - [tab] – delle autorità elette dal 77
-- [tab] – elezione competente al 31
-- [tab] – esercizio dei diritti costituzionali 31
-- [tab] – funzionari
-  - [tab] – cantonali eletti dal 18
-  - [tab] – comunali eletti dal 18
-- [tab] – modifica della Costituzione federale 32
-- [tab] – nomine di competenza del Cantone non affidate al Popolo 47
-- [tab] – referendum
-  - [tab] – facoltativo 34
-  - [tab] – obbligatorio 79
-- [tab] – revisione
-  - [tab] – costituzionale chiesta dal 79
-  - [tab] – sottoposta al 79
-- [tab] – sovranità 2, 30
-
-Potere
-
-- [tab] – del Gran Consiglio 38
-- [tab] – di vigilanza 38
-- [tab] – legislativo 38
-
-Progetto elaborato 35
-
-Promessa
-
-- [tab] – solenne 18
-
-Proporzionalità
-
-- [tab] – partecipazione dei contribuenti 15
-
-Proposta generica 35
-
-Pubblicità delle deliberazioni
-
-- [tab] – pubblicità delle
-  - [tab] – sedute del Gran Consiglio 43
-  - [tab] – udienze dei tribunali 59
-
-Referendum
-
-- [tab] – esenzione dalla tassa di bollo delle domande di 37
-- [tab] – facoltativo 34
-  - [tab] – delle autorità 34
-- [tab] – obbligatorio 32, 79
-
-Regime transitorio 1 ss disp. fin. e trans.
-
-Responsabilità
-
-- [tab] – degli enti di diritto pubblico 19
-- [tab] – degli istituti di diritto pubblico 19
-- [tab] – dei comuni 19
-- [tab] – delle autorità
-  - [tab] – dei Comuni 19
-  - [tab] – dello Stato 19
-- [tab] – dello Stato 19
-
-Revisione della Costituzione 79 ss
-
-Ripartizione bi-proporzionale 38
-
-**Sedute**
-
-- [tab] – prima seduta del Gran Consiglio dopo il deposito delle firme 35
-- [tab] – pubblicità delle sedute del Gran Consiglio 43
-
-**Sesso/i**
-
-- [tab] – diritto di
-  - [tab] – eleggere 27
-  - [tab] – votare 27
-- [tab] – eleggibilità 27
-- [tab] – parità dei 5
-- [tab] – sesso maschile e femminile 3
-- [tab] – svizzeri d’ambo i sessi 27
-
-**Sistema**
-
-- [tab] – maggioritario 78
-- [tab] – proporzionale 38, 78
-
-**Stato**
-
-- [tab] – alta vigilanza dello 11
-- [tab] – amministrazione dello 21, 47
-- [tab] – arresto senza colpa 8
-- [tab] – Consiglio di Stato 19<sup>bis</sup>, 21, 31, 41, 43, 45, 46, 47, 48, 84
-- [tab] – contribuenti
-- [tab] – delibera su conto di 41
-- [tab] – elezione da parte del Gran Consiglio del cancelliere dello 41
-- [tab] – esenzione dalle imposte 15
-- [tab] – esproprio di beni fondiari a fini pubblici 11
-- [tab] – indennità adeguata 8
-- [tab] – introduzione di nuove imposte indirette 15
-- [tab] – presentazione del conto di 47
-- [tab] – responsabilità
-  - [tab] – dei loro funzionari 19
-  - [tab] – delle autorità 19
-  - [tab] – dello 19
-- [tab] – riparazione morale 8
-- [tab] – riscossione di un’imposta sulle successioni 15
-- [tab] – sei mesi dal deposito delle firme presso la Cancelleria dello 34
-- [tab] – trasparenza dell’intera gestione finanziaria dello 12
-- [tab] – vigilanza del Gran Consiglio sulle finanze dello 41
-
-Territorio
-
-- [tab] – parrocchie 72
-
-Tribunale (i)
-
-- [tab] – amministrazione giudiziaria 67
-- [tab] – controversie risultanti dai rapporti di lavoro di membri di autorità e collaboratori sottostanti alla vigilanza del Tribunale d’appello 63
-- [tab] – delibera sui rapporti di attività del Tribunale
-  - [tab] – amministrativo 41
-  - [tab] – d’appello 41
-- [tab] – durata del mandato dei membri
-  - [tab] – dei 77
-  - [tab] – supplenti dei 77
-- [tab] – elezione dei membri supplenti straordinari del Tribunale
-  - [tab] – amministrativo 41
-  - [tab] – cantonale 41
-  - [tab] – d’appello 41
-- [tab] – elezione del presidente del Tribunale
-  - [tab] – amministrativo 41
-  - [tab] – cantonale 41
-  - [tab] – d’appello 41
-  - [tab] – penale 41
-- [tab] – elezione popolare dei membri dei Tribunale
-  - [tab] – amministrativo 31, 78
-  - [tab] – cantonale 31, 78
-  - [tab] – d’appello 31, 78
-  - [tab] – penale 31, 78
-- [tab] – elezione
-  - [tab] – tra i membri del singolo tribunale 41
-- [tab] – elezioni alle urne dei membri del Tribunale
-  - [tab] – penale 79
-- [tab] – Giurisdizione minorile 56
-- [tab] – incompatibilità 21
-- [tab] – introduzione di tribunali d’eccezione 6
-- [tab] – numero dei giudici di carriera per ogni tribunale 41
-- [tab] – numero dei membri del Tribunale
-  - [tab] – cantonale 41
-  - [tab] – penale 41
-- [tab] – procedura 51
-- [tab] – quorum 61
-- [tab] – sezioni dei 58
-- [tab] – Tribunale
-  - [tab] – amministrativo 55
-  - [tab] – arbitrale 57
-  - [tab] – cantonale 52
-  - [tab] – d’appello 54
-  - [tab] – penale 53
-  - [tab] – speciale 56
-- [tab] – Tribunale cantonale 41
-- [tab] – tribunali arbitrali 6
-- [tab] – udienze dei 59
-- [tab] – vigilanza del Tribunale amministrativo 47
-
-Vigilanza
-
-- [tab] – alta vigilanza
-  - [tab] – del Gran Consiglio 41
-  - [tab] – sulle finanze dello Stato 41
-  - [tab] – dello Stato
-  - – su Comuni 11
-  - – corporazioni 11
-- [tab] – controversie risultanti dai rapporti di lavoro di membri di autorità e collaboratori sottostanti alla vigilanza del Tribunale d’appello 63
-- [tab] – del Consiglio di Stato 47
-- [tab] – del Tribunale d’appello 54
-
-Vita
-
-- [tab] – comunione di 20
-
-Votazioni
-
-- [tab] – diritto di voto in elezioni
-  - [tab] – cantonali 27
-  - [tab] – federali 26
-- [tab] – maggioranza assoluta dei votanti 36
-- [tab] – procedura in materia di 29
-- [tab] – votazioni popolari
-  - [tab] – sulla Costituzione 36
-  - [tab] – sulle decisioni del Gran Consiglio 36
-  - [tab] – sulle leggi 36
-  - [tab] – sulle proposte d’iniziativa 36
-
-Voto
-
-- [tab] – agevolazione dell’espressione del 36
-- [tab] – attestazione del diritto di 37
-- [tab] – aventi diritto di 28
-- [tab] – capacità di voto in materia
-  - [tab] – federale 25
-  - [tab] – cantonale 25
-  - [tab] – comunale 25
-- [tab] – diritto di voto 15
-- [tab] – iniziativa legislativa 35
-- [tab] – interdizione per
-  - [tab] – debolezza mentali 27
-  - [tab] – infermità mentale 27
-- [tab] – obbligo di fornire un contributo modico agli oneri pubblici 15
-- [tab] – obbligo di
-  - [tab] – partecipare alle deliberazioni delle Assemblee comunali 17
-  - [tab] – presenziare alle Assemblee comunali 17
-- [tab] – possibilità di visionare l’intera gestione finanziaria dello Stato 12
-- [tab] – referendum
-  - [tab] – facoltativo 34
-  - [tab] – obbligatorio 79
-- [tab] – revisione costituzionale 79
-- [tab] – votazioni cantonali espletate esclusivamente nel Comune di domicilio 27
-- [tab] – votazioni federali rette dalla legislazione federale 26
-- [tab] – voto consultivo in Gran Consiglio 47
-
-Zugo
-
-- [tab] – capitale del Cantone di 24
-- [tab] – comuni del Cantone di 24
-- [tab] – libero Stato democratico 1
-
 [^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
 [^3]: RS 101
 [^4]: [RS 1 3]. A queste disp. corrispondono ora gli art. 7, 15, 72 e 122 della Cost. del 18 apr. 1999 (RS 101).
 [^5]: [CS 1 3; RU 1985 1648]. A queste disp. corrispondono ora gli art. 15, 19, 41, 62 e 63 della Cost. del 18 apr. 1999 (RS 101).
@@ -1341,90 +661,91 @@ Zugo
 [^33]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
 [^34]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
 [^35]: Accettato nella votazione popolare del 6 dic. 1954, in vigore dal 1° lug. 1955 (GS 17 192 193). Garanzia dell’AF del 25 mar. 1955 (FF 1955 I 567 131 ediz. ted. 224 126 ediz. franc.).
-[^36]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
-[^37]: RS 101
-[^38]: [CS 1 3; RU 1977 2230]. A queste disp. corrispondono ora gli art. 136, 139, 140, 192 e 194 della Cost. del 18 apr. 1999 (RS 101).
-[^39]: Abrogato nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^40]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^36]: Accettato nella votazione popolare del 22 set. 2024, in vigore dal 27 set. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 2, 1707).
+[^37]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
+[^38]: RS 101
+[^39]: [CS 1 3; RU 1977 2230]. A queste disp. corrispondono ora gli art. 136, 139, 140, 192 e 194 della Cost. del 18 apr. 1999 (RS 101).
+[^40]: Abrogato nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
 [^41]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^42]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 2 nov. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
-[^43]: Abrogato nella votazione popolare dellʼ8 giu. 1997, con effetto dal 1° gen. 1998. Garanzia dell’AF del 15 giu. 1998 (FF 1998 2862 art. 1 n. 3, 3).
-[^44]: Abrogato nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^45]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^46]: Questa disp. è abrogata.
-[^47]: Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^42]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^43]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 2 nov. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
+[^44]: Abrogato nella votazione popolare dellʼ8 giu. 1997, con effetto dal 1° gen. 1998. Garanzia dell’AF del 15 giu. 1998 (FF 1998 2862 art. 1 n. 3, 3).
+[^45]: Abrogato nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^46]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^47]: Questa disp. è abrogata.
 [^48]: Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^49]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 3, 2000 4567).
-[^50]: Originario n. 1.
-[^51]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^52]: Originario n. 3.
-[^53]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^54]: Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^55]: Accettata nella votazione popolare del 4 dic. 1994, in vigore dal 1° gen. 1995. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 4, 1995 III 1241).
-[^56]: Originaria lett. p. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^57]: Originaria lett. q. Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 2 1905).
-[^58]: Originaria lett. r. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^59]: Originaria lett. s. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^60]: RS 101
-[^61]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^62]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 2 nov. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
-[^63]: Accettata nella votazione popolare del 22 set. 1940, in vigore dal 1° gen. 1941 (GS 14 379 384). Garanzia dell’AF del 26 mar. 1941 (RU 57 347; FF 1940 1257 ediz. ted. 1281 ediz. franc.).
+[^49]: Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^50]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 3, 2000 4567).
+[^51]: Originario n. 1.
+[^52]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^53]: Originario n. 3.
+[^54]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^55]: Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^56]: Accettata nella votazione popolare del 4 dic. 1994, in vigore dal 1° gen. 1995. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 4, 1995 III 1241).
+[^57]: Originaria lett. p. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^58]: Originaria lett. q. Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 2 1905).
+[^59]: Originaria lett. r. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^60]: Originaria lett. s. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^61]: RS 101
+[^62]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^63]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 2 nov. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
 [^64]: Accettata nella votazione popolare del 22 set. 1940, in vigore dal 1° gen. 1941 (GS 14 379 384). Garanzia dell’AF del 26 mar. 1941 (RU 57 347; FF 1940 1257 ediz. ted. 1281 ediz. franc.).
-[^65]: Accettata nella votazione popolare del 13 giu. 1976, in vigore dal 13 giu. 1976. Garanzia dell’AF del 17 dic. 1976 (FF 1976 III 1539 art. 1 n. 3 1051).
-[^66]: Accettata nella votazione popolare del 22 set. 1940, in vigore dal 1° gen. 1941 (GS 14 379 384). Garanzia dell’AF del 26 mar. 1941 (RU 57 347; FF 1940 1257 ediz. ted. 1281 ediz. franc.).
-[^67]: Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^68]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^69]: Accettata nella votazione popolare del 22 set. 1940, in vigore dal 1° gen. 1941 (GS 14 379 384). Garanzia dell’AF del 26 mar. 1941 (RU 57 347; FF 1940 1257 ediz. ted. 1281 ediz. franc.).
-[^70]: Accettato nella votazione popolare del 13 giu. 1976, in vigore dal 13 giu. 1976. Garanzia dell’AF del 17 dic. 1976 (FF 1976 III 1539 art. 1 n. 3 1051).
-[^71]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^65]: Accettata nella votazione popolare del 22 set. 1940, in vigore dal 1° gen. 1941 (GS 14 379 384). Garanzia dell’AF del 26 mar. 1941 (RU 57 347; FF 1940 1257 ediz. ted. 1281 ediz. franc.).
+[^66]: Accettata nella votazione popolare del 13 giu. 1976, in vigore dal 13 giu. 1976. Garanzia dell’AF del 17 dic. 1976 (FF 1976 III 1539 art. 1 n. 3 1051).
+[^67]: Accettata nella votazione popolare del 22 set. 1940, in vigore dal 1° gen. 1941 (GS 14 379 384). Garanzia dell’AF del 26 mar. 1941 (RU 57 347; FF 1940 1257 ediz. ted. 1281 ediz. franc.).
+[^68]: Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^69]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^70]: Accettata nella votazione popolare del 22 set. 1940, in vigore dal 1° gen. 1941 (GS 14 379 384). Garanzia dell’AF del 26 mar. 1941 (RU 57 347; FF 1940 1257 ediz. ted. 1281 ediz. franc.).
+[^71]: Accettato nella votazione popolare del 13 giu. 1976, in vigore dal 13 giu. 1976. Garanzia dell’AF del 17 dic. 1976 (FF 1976 III 1539 art. 1 n. 3 1051).
 [^72]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^73]: Abrogato nella votazione popolare del 28 nov. 2010, con effetto dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^74]: Accettato nella votazione popolare del 9 giu. 1996, in vigore dal 1° gen. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 2 I 1268).
-[^75]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 3, 2000 4567).
-[^76]: Abrogato nella votazione popolare del 12 mar. 2000, con effetto dal 1° gen. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 3, 2000 4567).
-[^77]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^78]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^73]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^74]: Abrogato nella votazione popolare del 28 nov. 2010, con effetto dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^75]: Accettato nella votazione popolare del 9 giu. 1996, in vigore dal 1° gen. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 2 I 1268).
+[^76]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 3, 2000 4567).
+[^77]: Abrogato nella votazione popolare del 12 mar. 2000, con effetto dal 1° gen. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 3, 2000 4567).
+[^78]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
 [^79]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^80]: Originaria lett. D.bis. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^81]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^82]: Originaria lett. E.
-[^83]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^84]: Originaria lett. F.
-[^85]: Abrogato nella votazione popolare del 28 nov. 2010, con effetto dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^86]: Originaria lett. G.
-[^87]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^88]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^89]: Abrogato nella votazione popolare del 28 nov. 2010, con effetto dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^90]: Abrogato nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^91]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^92]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 1° gen. 1995. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 4, 1995 III 1241).
-[^93]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^80]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^81]: Originaria lett. D.bis. Accettata nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^82]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^83]: Originaria lett. E.
+[^84]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^85]: Originaria lett. F.
+[^86]: Abrogato nella votazione popolare del 28 nov. 2010, con effetto dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^87]: Originaria lett. G.
+[^88]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^89]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^90]: Abrogato nella votazione popolare del 28 nov. 2010, con effetto dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
+[^91]: Abrogato nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^92]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^93]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 1° gen. 1995. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 4, 1995 III 1241).
 [^94]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^95]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^96]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^95]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^96]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
 [^97]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
 [^98]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^99]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^100]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^99]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^100]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
 [^101]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
 [^102]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^103]: [RS 1 3]. A questa disp. corrisponde ora l’art. 15 della Cost. del 18 apr. 1999 (RS 101).
-[^104]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^105]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^106]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 1° gen. 1995. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 4, 1995 III 1241).
-[^107]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
-[^108]: Accettata nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
+[^103]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^104]: [RS 1 3]. A questa disp. corrisponde ora l’art. 15 della Cost. del 18 apr. 1999 (RS 101).
+[^105]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^106]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^107]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 1° gen. 1995. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 4, 1995 III 1241).
+[^108]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 2, 2011 7145).
 [^109]: Accettata nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
-[^110]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^111]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 15 giu. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
-[^112]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 2 nov. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
-[^113]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 15 giu. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
-[^114]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
-[^115]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^116]: Abrogati nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^117]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
-[^118]: Accettato nella votazione popolare del 7 feb. 1971, in vigore dal 7 feb. 1971. Garanzia dell’AF del 10 giu. 1971 (FF 1971 I 1 188 1042).
-[^119]: Privo d’oggetto a seguito della procedura penale per il Canton Zugo del 3 ott. 1940.
-[^120]: Privo d’oggetto a seguito della L del 17 apr. 1902 concernente la procedura per le elezioni e le votazioni.
-[^121]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
+[^110]: Accettata nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
+[^111]: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^112]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 15 giu. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
+[^113]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 2 nov. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
+[^114]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 15 giu. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 3 3183).
+[^115]: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n. 2 309).
+[^116]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^117]: Abrogati nella votazione popolare del 2 dic. 1990, con effetto dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^118]: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1, III 587).
+[^119]: Accettato nella votazione popolare del 7 feb. 1971, in vigore dal 7 feb. 1971. Garanzia dell’AF del 10 giu. 1971 (FF 1971 I 1 188 1042).
+[^120]: Privo d’oggetto a seguito della procedura penale per il Canton Zugo del 3 ott. 1940.
+[^121]: Privo d’oggetto a seguito della L del 17 apr. 1902 concernente la procedura per le elezioni e le votazioni.
 [^122]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
+[^123]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 30 giu. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 3, 2007 6913).
