@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2018-06-23"
-source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/1827/show_as_json"
+version: "2024-09-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/2638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "lexwork"
 ---
 
 111.1
 
-Verfassung<br>des Kantons Zug
+Verfassung<br>des Kantons Zug \*
 
-Vom 31. Januar 1894 (Stand 23. Juni 2018)
+(Kantonsverfassung, KV)
+
+Vom 31. Januar 1894 (Stand 27. September 2024)
 
 # 1. Allgemeine Grundsätze
 
@@ -202,6 +204,16 @@ Vom 31. Januar 1894 (Stand 23. Juni 2018)
 ###### § 29 \*
 
 <sup>1</sup> Das Gesetz regelt die Einrichtung der Stimmregister und das Verfahren bei den Wahlen und Abstimmungen.
+
+###### § 29a \*
+
+<sup>1</sup> Die Transparenz in der Politik wird gewährleistet, indem
+
+- a) die im Kantonsrat vertretenen politischen Parteien ihre Finanzierung offenlegen;
+- b) die Finanzierung von bedeutenden Kampagnen im Hinblick auf kantonale Wahlen und Abstimmungen offengelegt werden;
+- c) die vom Volk in öffentliche kantonale Ämter gewählten Personen ihre Interessenbindungen offenlegen.
+
+<sup>2</sup> Das Gesetz regelt die Einzelheiten.
 
 # 3. Öffentliche Gewalten
 
@@ -766,12 +778,15 @@ GS 7, 362 (SH I, 3)
 | 09.06.2013 | 15.06.2013 | § 78 Abs. 2 | geändert | GS 2013/023 |
 | 09.06.2013 | 15.06.2013 | § 78 Abs. 3 | geändert | GS 2013/023 |
 | 29.03.2018 | 23.06.2018 | § 27 Abs. 3 | geändert | GS 2018/022 |
+| 30.11.2023 | 27.09.2024 | Erlasstitel | geändert | GS 2024/065 |
+| 30.11.2023 | 27.09.2024 | § 29a | eingefügt | GS 2024/065 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.01.1894 | 28.07.1894 | Erstfassung | GS 7, 362 (SH I, 3) |
+| Erlasstitel | 30.11.2023 | 27.09.2024 | geändert | GS 2024/065 |
 | § 5 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 179 |
 | § 6 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 741 |
 | § 9 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 741 |
@@ -799,6 +814,7 @@ GS 7, 362 (SH I, 3)
 | § 27 Abs. 3 | 29.03.2018 | 23.06.2018 | geändert | GS 2018/022 |
 | § 28 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
 | § 29 | 25.10.1954 | 01.07.1955 | unbekannt | GS 17, 192 |
+| § 29a | 30.11.2023 | 27.09.2024 | eingefügt | GS 2024/065 |
 | § 31 Abs. 1, d), 4. | 28.03.1996 | 01.01.1997 | unbekannt | GS 25, 287 |
 | § 31 Abs. 1, d), 4. | 28.09.2006 | 30.06.2007 | geändert | GS 29, 233 |
 | § 33 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 155 |
