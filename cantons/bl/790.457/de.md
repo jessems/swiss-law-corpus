@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.457"
 title: "Verordnung über das Naturschutzgebiet «Widenhölzli», Gemeinde Reigoldswil"
 lang: "de"
-version: "2003-01-13"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.457/versions/1166/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.457/versions/4137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4072"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Widenhölzli», Gemeinde Reigoldswil
 
-Vom 09.12.2002 (Stand 13.01.2003)
+Vom 09.12.2002 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -48,6 +48,8 @@ beschliesst:
 
 <sup>4</sup> Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen, waldrechtlichen Bestimmungen.
 
+<sup>5</sup> Das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen sind verboten. Als Ausnahme von diesem Verbot bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 ###### § 4 Betreuung des Naturschutzgebietes
 
 <sup>1</sup> Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20. November 1991[^2] über den Natur- und Landschaftsschutz.
@@ -77,12 +79,14 @@ GS 34.0902
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 09.12.2002 | 13.01.2003 | Erlass | Erstfassung | GS 34.0902 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.12.2002 | 13.01.2003 | Erstfassung | GS 34.0902 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
