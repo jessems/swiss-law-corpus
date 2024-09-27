@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.451"
 title: "Verordnung über das Naturschutzgebiet «Binzenberg-Chüeweid», Bretzwil und Reigoldswil"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.451/versions/1031/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.451/versions/4131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3944"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Binzenberg-Chüeweid», Bretzwil und Reigoldswil
 
-Vom 09.12.2014 (Stand 01.01.2015)
+Vom 09.12.2014 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -51,7 +51,7 @@ beschliesst:
 - b. Umbrechen des Bodens;
 - c. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden, oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
 - d. Durchführen von nicht bewilligten Veranstaltungen;
-- e. Campieren oder Modellfliegen;
+- e. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - f. Entfachen von Feuer ohne Bewilligung;
 - g. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - h. Laufenlassen von Hunden;
@@ -63,6 +63,8 @@ beschliesst:
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Bekämpfung von fremdländischen Problemarten.
 
 <sup>4</sup> Nutzung und Unterhalt bestehender Wege bleiben gewährleistet.
+
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. e bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
@@ -127,12 +129,16 @@ GS 2014.114
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 09.12.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014.114 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. e. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.12.2014 | 01.01.2015 | Erstfassung | GS 2014.114 |
+| § 3 Abs. 2, Bst. e. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 31.59, SGS 790
