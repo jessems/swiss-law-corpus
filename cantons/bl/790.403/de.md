@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.403"
 title: "Verordnung über das Naturschutzgebiet «Reinacherheide», Reinach und Arlesheim"
 lang: "de"
-version: "2009-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.403/versions/1353/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.403/versions/4020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3970"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Reinacherheide», Reinach und Arlesheim \*
 
-Vom 07.09.1993 (Stand 01.01.2009)
+Vom 07.09.1993 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -57,7 +57,8 @@ beschliesst:
 - f. \* Entfachen von Feuer ausserhalb der festgelegten Feuerstellen, Wegwerfen von Abfällen, Campieren sowie Durchführen von Veranstaltungen;
 - g. Pflücken, Ausgraben und Einbringen von Pflanzen sowie Stören, Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
 - h. Einsatz von chemischen Mitteln zur Schädlingsbekämpfung sowie Ausbringen von Düngemitteln;
-- i. Befahren ohne Berechtigung, ausgenommen Veloverkehr auf dem Verbindungsweg zwischen Schwimmbad und Birsbrücke.
+- i. \* Befahren ohne Berechtigung, ausgenommen Veloverkehr auf dem Verbindungsweg zwischen Schwimmbad und Birsbrücke;
+- k. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegekonzept sowie im Zusammenhang mit der Grundwassernutzung.
 
@@ -66,6 +67,8 @@ beschliesst:
 <sup>5</sup> Der traditionelle "Birslauf", welcher zweimal jährlich stattfindet und durch das Naturschutzgebiet führt, bleibt unter weitestgehender Schonung der Natur weiterhin gewährleistet. Der Anlass darf jedoch im Frühling nur bis am 10. April und im Herbst frühestens ab dem 01. September durchgeführt werden. Die Anzahl der Teilnehmer ist auf höchstens 1000 beschränkt. Eine Verknüpfung des Anlasses mit anderen sportlichen Disziplinen ist nicht erlaubt. Die Wege dürfen von den Läufern und Zuschauern nicht verlassen werden. Installationen und Werbemassnahmen innerhalb des Naturschutzgebiets sind verboten. Das Bewilligungsgesuch ist im Rahmen des waldrechtlichen Bewilligungsverfahrens beim Forstamt beider Basel einzureichen. \*
 
 <sup>6</sup> Der Unterhalt und die Nutzung der bestehenden Zufahrt zum Kraftwerk Dornachbrugg sowie die Rechte der privaten Grundeigentümerschaft bezüglich Eigengebrauch bleiben gewährleistet. \*
+
+<sup>7</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Haftung
 
@@ -129,6 +132,9 @@ GS 31.352
 | 02.12.2008 | 01.01.2009 | § 3 Abs. 4 | eingefügt | GS 36.841 |
 | 02.12.2008 | 01.01.2009 | § 3 Abs. 5 | eingefügt | GS 36.841 |
 | 02.12.2008 | 01.01.2009 | § 3 Abs. 6 | eingefügt | GS 36.841 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. i. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 7 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -145,9 +151,12 @@ GS 31.352
 | § 2 Abs. 1, Bst. j. | 02.12.2008 | 01.01.2009 | eingefügt | GS 36.841 |
 | § 2 Abs. 1, Bst. k. | 02.12.2008 | 01.01.2009 | eingefügt | GS 36.841 |
 | § 3 Abs. 2, Bst. f. | 02.12.2008 | 01.01.2009 | geändert | GS 36.841 |
+| § 3 Abs. 2, Bst. i. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 3 Abs. 4 | 02.12.2008 | 01.01.2009 | eingefügt | GS 36.841 |
 | § 3 Abs. 5 | 02.12.2008 | 01.01.2009 | eingefügt | GS 36.841 |
 | § 3 Abs. 6 | 02.12.2008 | 01.01.2009 | eingefügt | GS 36.841 |
+| § 3 Abs. 7 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: GS 27.152, SGS 790.14
