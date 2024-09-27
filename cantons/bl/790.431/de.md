@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.431"
 title: "Verordnung über das Naturschutzgebiet «Wasserfalle - Roti Flue», Diegten und Eptingen"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.431/versions/3972/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.431/versions/4049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4019"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Wasserfalle - Roti Flue», Diegten und Eptingen
 
-Vom 17.08.1999 (Stand 01.01.2007)
+Vom 17.08.1999 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -48,7 +48,7 @@ beschliesst:
 <sup>2</sup> Verboten sind insbesondere:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. Campieren, Lagern in Gruppen, Modellfliegen sowie Durchführen von sportlichen Veranstaltungen abseits der erlaubten Wege;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Durchführen von sportlichen Veranstaltungen abseits der erlaubten Wege;
 - c. Verlassen der erlaubten Wege und Klettern ausserhalb der erlaubten Felsbereiche oder während der Sperrzeiten;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Laufenlassen von Hunden;
@@ -65,6 +65,8 @@ beschliesst:
 <sup>5</sup> Nutzung und Unterhalt des Rastplatzes mit Feuerstelle im Gebiet «Wasserfalle» bleiben im bisherigen Rahmen und unter Beachtung der Schutzziele gewährleistet.
 
 <sup>6</sup> Die Rechte der Gemeinderschaft Witwald bezüglich Eigengebrauch bleiben gewährleistet.
+
+<sup>7</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -120,12 +122,16 @@ GS 33.0754
 |---|---|---|---|---|
 | 17.08.1999 | 01.10.1999 | Erlass | Erstfassung | GS 33.0754 |
 | 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 7 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.08.1999 | 01.10.1999 | Erstfassung | GS 33.0754 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 7 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: SGS 790
