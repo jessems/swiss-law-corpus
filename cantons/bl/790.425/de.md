@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.425"
 title: "Verordnung über das Naturschutzgebiet «Wartenberg», Muttenz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/222152/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3938"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Wartenberg», Muttenz
-Vom 15. Dezember 1998 (Stand 1. Januar 2007)
+Vom 15. Dezember 1998 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
 § 1
 Schutzgebiet
@@ -92,9 +92,12 @@ h.
 Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
 i.
 Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungsund Pflegeplan nicht enthalten sind;
-j.
-Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
-soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
+j. * Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
+soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist;
+*
+k.
+Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen.
 3
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutzungsund Pflegekonzept.
 4
@@ -103,15 +106,10 @@ gewährleistet.
 5
 Traditionelle kommunale Veranstaltungen (1.-Augustfeuer, Fasnachtsfeuer,
 Wartenbergfest) bleiben im Rahmen der Schutzziele gewährleistet.
-§ 4
-Aufsicht, Pflege und Unterhalt
-1
-Aufsicht, Pflege und Unterhalt obliegt den Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 2) über den
-Natur- und Landschaftsschutz bleiben massgebend.
-2
-Die Grundeigentümerin kann Pflege und Aufsicht auch geeigneten Dritten
-übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
-2) GS 31.59, SGS 790
+6
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -121,6 +119,15 @@ GS 33.0476
 
 790.425
 
+§ 4
+Aufsicht, Pflege und Unterhalt
+1
+Aufsicht, Pflege und Unterhalt obliegt den Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 2) über den
+Natur- und Landschaftsschutz bleiben massgebend.
+2
+Die Grundeigentümerin kann Pflege und Aufsicht auch geeigneten Dritten
+übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+3
 Das von der Einwohnergemeinde Muttenz, der Grundeigentümerin, der
 kantonalen Naturschutzfachstelle und dem Forstamt gemeinsam erarbeitete
 Pflege- und Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
@@ -128,8 +135,6 @@ Pflege- und Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterh
 Das Pflege- und Nutzungskonzept ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
 5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden.
-3
-
 § 5
 Haftung
 1
@@ -153,6 +158,16 @@ Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägige
 2
 Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
 verjüngt werden können.
+2) GS 31.59, SGS 790
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0476
+
+4
+
+790.425
+
 § 8
 Veränderungen im Schutzgebiet
 1
@@ -162,19 +177,10 @@ Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0476
-
-4
-
-790.425
-
+2
 Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
 Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
-2
-
 § 10
 Inkrafttreten
 1
@@ -219,6 +225,36 @@ geändert
 
 GS 35.1119
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. j.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. k.
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 6
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0476
@@ -227,7 +263,7 @@ GS 33.0476
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -247,6 +283,36 @@ Erlass
 Erstfassung
 
 GS 33.0476
+
+§ 3 Abs. 2, Bst. j.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 2, Bst. k.
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
+
+§ 3 Abs. 6
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
