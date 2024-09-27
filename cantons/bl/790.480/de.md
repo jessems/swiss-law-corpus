@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.480"
 title: "Verordnung über das Naturschutzgebiet «Kleinfegg», Pfeffingen"
 lang: "de"
-version: "2010-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.480/versions/1357/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.480/versions/4160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4112"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Kleinfegg», Pfeffingen
 
-Vom 24.11.2009 (Stand 01.01.2010)
+Vom 24.11.2009 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -51,11 +51,14 @@ beschliesst:
 - g. Reiten oder Befahren des Gebiets mit Velos oder Mountainbikes sowie Motorfahrzeugverkehr gemäss Art. 15 Abs. 2 WaG[^2];
 - h. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
 - i. Pflücken, Ausgraben (ausser für die Problempflanzenbekämpfung) oder unbewilligtes Ansiedeln von Pflanzen sowie Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
-- j. Erstellen neuer Wald- und Maschinenwege.
+- j. \* Erstellen neuer Wald- und Maschinenwege;
+- k. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept zur Bekämpfung von fremdländischen Problempflanzen sowie zur Pflege und Aufwertung des Naturschutzgebiets.
 
 <sup>4</sup> Der Unterhalt bestehender Wege, Bauten und Anlagen sowie die Rechte der Grundeigentümer und Bewirtschafter bezüglich Eigengebrauch bleiben gewährleistet.
+
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
@@ -114,12 +117,18 @@ GS 36.1254
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 24.11.2009 | 01.01.2010 | Erlass | Erstfassung | GS 36.1254 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. j. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 24.11.2009 | 01.01.2010 | Erstfassung | GS 36.1254 |
+| § 3 Abs. 2, Bst. j. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SR 921.0
