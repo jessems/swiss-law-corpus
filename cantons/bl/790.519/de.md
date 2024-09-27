@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.519"
 title: "Verordnung über das Naturschutzgebiet «Roti Flue - Dübach», Rothenfluh"
 lang: "de"
-version: "2013-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.519/versions/876/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.519/versions/4210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4051"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Roti Flue - Dübach», Rothenfluh
 
-Vom 22.01.2013 (Stand 01.03.2013)
+Vom 22.01.2013 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -55,7 +55,7 @@ beschliesst:
 - d. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden, oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
 - e. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen im Wald;
 - f. Durchführen von Veranstaltungen in den Magerwiesen und -weiden und in der Naturwaldfläche;
-- g. Campieren oder Modellfliegen;
+- g. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - h. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - i. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - j. Betreten der Magerwiesen und -weiden;
@@ -66,6 +66,8 @@ beschliesst:
 - o. Erstellen neuer Wald-, Maschinen- und Fusswege.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss den in § 5 Absatz 3 genannten Nutz- und Schutzkonzepten zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Bekämpfung von fremdländischen Problemarten.
+
+<sup>3<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>4</sup> Ausnahmen vom Verbot gemäss § 3 Absatz 2 Buchstabe l können z.B. im Rahmen von Reitweg- und Radwegkonzepten von der Einwohnergemeinde in Zusammenarbeit mit dem Amt für Wald beider Basel und der kantonalen Naturschutzfachstelle (Abteilung Natur und Landschaft des Amts für Raumplanung) festgelegt werden.
 
@@ -79,7 +81,7 @@ beschliesst:
 
 ###### § 4 Bewilligungen
 
-<sup>1</sup> Alle Veranstaltungen im Wald ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+<sup>1</sup> Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
 
 <sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig.
 
@@ -136,12 +138,18 @@ GS 38.0026
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 22.01.2013 | 01.03.2013 | Erlass | Erstfassung | GS 38.0026 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 3<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 22.01.2013 | 01.03.2013 | Erstfassung | GS 38.0026 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 3<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 33.486, SGS 570
