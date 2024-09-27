@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.506"
 title: "Verordnung über das Naturschutzgebiet «Zwischenflüe-Brunnenstig», Niederdorf und Lampenberg"
 lang: "de"
-version: "2022-12-22"
-source: "https://www.lexfind.ch/tolv/237714/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3966"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Zwischenflüe-Brunnenstig»,
 Niederdorf und Lampenberg
-Vom 29. November 2022 (Stand 22. Dezember 2022)
+Vom 29. November 2022 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -135,7 +135,7 @@ Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertun
 4
 Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen mit
 Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
-gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen.
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 5
 Nutzung und Unterhalt der bestehenden Wege und Anlagen im bisherigen
 Rahmen bleiben gewährleistet. Insbesondere sind die Nutzung und der Unterhalt sowie die erforderliche Sicherheitspflege der im Waldentwicklungsplan enthaltenen offiziellen Feuerstelle am Nordrand des Gebiets gewährleistet.
@@ -238,8 +238,8 @@ GS 2022.113
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -258,6 +258,16 @@ Erlass
 Erstfassung
 
 GS 2022.113
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 4
+
+geändert
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -267,10 +277,10 @@ GS 2022.113
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -287,6 +297,16 @@ Erlass
 Erstfassung
 
 GS 2022.113
+
+§ 3 Abs. 4
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
