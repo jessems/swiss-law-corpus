@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.541"
 title: "Verordnung über das Naturschutzgebiet «Erhollen-Chlummen», Liesberg"
 lang: "de"
-version: "2021-12-18"
-source: "https://www.lexfind.ch/tolv/237790/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33807"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Erhollen-Chlummen»,
 Liesberg
-Vom 30. November 2021 (Stand 18. Dezember 2021)
+Vom 30. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -86,8 +86,7 @@ d.
 das Durchführen von Veranstaltungen jeglicher Art;
 e.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
-f.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+f. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 g.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -130,6 +129,10 @@ Nutzung der Wege erlaubt.
 Als Ausnahme vom Veranstaltungsverbot gemäss § 3 Abs. 1 Bst. d können
 im Zeitraum von November bis Februar im ganzen Schutzgebiet innerhalb von
 3 Jahren maximal 2 bewilligungspflichtige Orientierungsläufe von hohem öffentlichem Interesse (nationaler OL, Weltcup OL u. ä.) im Rahmen einer Veranstaltungsbewilligung freigegeben werden.
+7bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. f bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 8
 Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
 Schutzbestimmungen bewilligen.
@@ -151,8 +154,6 @@ Das Nutz- und Schutzkonzept vom 18. August 2020 für die Wald-Naturschutzgebiete
 geschützten Gebiets. Die Schutzziele sind nach 25 Jahren von den beiden
 kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für
 die nächste Periode zu entrichten.
-4
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 
 4) SGS 790
 
@@ -163,6 +164,9 @@ GS 2022.004
 4
 
 790.541
+
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+4
 
 § 5
 Haftung
@@ -201,8 +205,8 @@ GS 2022.004
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -221,6 +225,26 @@ Erlass
 Erstfassung
 
 GS 2022.004
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. f.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 7bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -230,10 +254,10 @@ GS 2022.004
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -250,6 +274,26 @@ Erlass
 Erstfassung
 
 GS 2022.004
+
+§ 3 Abs. 1, Bst. f.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 7bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
