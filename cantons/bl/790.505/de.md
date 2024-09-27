@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.505"
 title: "Verordnung über das Naturschutzgebiet «Forstweid», Röschenz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.505/versions/707/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.505/versions/4196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3939"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Forstweid», Röschenz
 
-Vom 20.12.2011 (Stand 01.01.2012)
+Vom 20.12.2011 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -44,7 +44,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - c. Umbrechen des Bodens ohne Bewilligung;
 - d. Umwandlung der Mähwiesen-Flächen in Dauerweiden ohne Bewilligung;
 - e. Aktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
-- f. Campieren oder Modellfliegen;
+- f. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - g. Entfachen von Feuer ohne Berechtigung;
 - h. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - i. Laufenlassen von Hunden;
@@ -55,6 +55,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Besucherlenkung sowie zur Bekämpfung von fremdländischen Problemarten.
 
 <sup>4</sup> Der Unterhalt bestehender Wege sowie Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. f bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle und der Grundeigentümerin vorgenommen werden.
 
@@ -89,12 +91,16 @@ GS 37.0796
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 20.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 37.0796 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. f. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 20.12.2011 | 01.01.2012 | Erstfassung | GS 37.0796 |
+| § 3 Abs. 2, Bst. f. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 31.59, SGS 790
