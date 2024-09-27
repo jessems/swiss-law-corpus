@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.406"
 title: "Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf"
 lang: "de"
-version: "1979-09-18"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.406/versions/670/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.406/versions/4023/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3993"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf
 
-Vom 18.09.1979 (Stand 18.09.1979)
+Vom 18.09.1979 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnung vom 30. April 1964[^1] betreffend den Natur- und Heimatschutz, beschliesst:
 
@@ -33,6 +33,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnun
 
 <sup>1</sup> Das Ausgraben, Pflücken und Einbringen von Pflanzen, das Stören, Fangen, Töten und Aussetzen von Tieren ist verboten.
 
+<sup>2</sup> Das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen sind verboten. Als Ausnahme von diesem Verbot bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 ###### § 5 Unterhalt, Pflege und Aufsicht
 
 <sup>1</sup> Unterhalt, Pflege und Aufsicht obliegen der vom Natur- und Vogelschutzverein Bubendorf eingesetzten Weiherkommission. In dieser Kommission ist der Bund für Naturschutz Baselland durch ein Vorstandsmitglied vertreten.
@@ -44,11 +46,13 @@ GS 27.165
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 18.09.1979 | 18.09.1979 | Erlass | Erstfassung | GS 27.165 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 2 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 18.09.1979 | 18.09.1979 | Erstfassung | GS 27.165 |
+| § 4 Abs. 2 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 22.641, SGS 790.1
