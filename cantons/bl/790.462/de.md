@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.462"
 title: "Verordnung über das Naturschutzgebiet «Bürtenflue-Ängiberg», Lauwil und Reigoldswil"
 lang: "de"
-version: "2003-01-13"
-source: "https://www.lexfind.ch/tolv/248775/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4078"
 format: "pdf"
 ---
@@ -16,21 +16,25 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Bürtenflue-Ängiberg»,
 Lauwil und Reigoldswil
-Vom 9. Dezember 2002 (Stand 13. Januar 2003)
+Vom 9. Dezember 2002 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Bürtenflue-Ängiberg», bestehend aus den Parzellen Nr. 324 und
-399 sowie einer Teilfläche von Parzelle Nr. 314, Gemeinde Lauwil, und einer
-Teilfläche von Parzelle Nr. 176, Gemeinde Reigoldswil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons
-Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Bürtenflue-Ängiberg», Gemeinden Lauwil und Reigoldswil, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung
+in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft
+aufgenommen, besteht aus den Parzellen Nr. 399 und 553 und Teilflächen der
+Parzellen Nr. 263, 314, 324 und 398, alle im Grundbuch Lauwil, sowie einer
+Teilfläche der Parzelle Nr. 176, im Grundbuch Reigoldswil. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+einen integralen Bestandteil dieser Verordnung bildet und auf dem Geoportal
+des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche
+des Naturschutzgebiets beträgt 51,23 ha. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 51,26 ha.
+... *
 § 2
 Schutzziele
 1
@@ -49,9 +53,6 @@ Erhaltung unerschlossener und ungenutzter Waldgebiete als Lebensraum
 für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
 f.
 Förderung und Erhaltung ungestörter Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
-g.
-Erhaltung der Nassstandorte und der naturnahen Fliessgewässer mit den
-Tuffterrassen;
 1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
@@ -62,15 +63,18 @@ GS 34.0920
 
 790.462
 
-h.
-i.
+g.
 
+Erhaltung der Nassstandorte und der naturnahen Fliessgewässer mit den
+Tuffterrassen;
 Förderung von naturnahen, stufig aufgebauten Waldrändern;
 Erhaltung und Förderung der strukturreichen Weideflächen als Lebensraum für Arten von Magerweiden und Nassstandorten;
 Erhaltung und Förderung der seltenen und der geschützten Arten, insbesondere der Arten der Fels-, Felsschutt- und Nassstandorte sowie der
 Reptilien;
 Erhaltung des Weidgrabens als kulturhistorisches Objekt.
 
+h.
+i.
 j.
 k.
 
@@ -105,16 +109,16 @@ j.
 Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
 k.
 Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
+*
 l.
 Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und
-Schutzkonzept nicht enthalten sind.
+Schutzkonzept nicht enthalten sind;
+*
+m. Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen.
 3
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan. Der Unterhalt bestehender Wald- und Maschinenwege
 bleibt gewährleistet.
-4
-Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben
-gewährleistet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0920
@@ -122,6 +126,14 @@ GS 34.0920
 3
 
 790.462
+
+Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben
+gewährleistet.
+5
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. m bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
+4
 
 § 4
 Bewilligungen
@@ -151,13 +163,6 @@ Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 7
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
-des naturnahen Waldbaus.
 2) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
@@ -168,11 +173,18 @@ GS 34.0920
 
 790.462
 
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+2
+
+§ 7
+Waldareal
+1
+Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
+des naturnahen Waldbaus.
+2
 Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
 3
 Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
-2
-
 § 8
 Jagd
 1
@@ -209,8 +221,8 @@ GS 34.0920
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -229,6 +241,76 @@ Erlass
 Erstfassung
 
 GS 34.0920
+
+27.08.2024
+
+28.09.2024
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 1 Abs. 3
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. l.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. m.
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+Anhang 1
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -238,10 +320,10 @@ GS 34.0920
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -259,6 +341,85 @@ Erstfassung
 
 GS 34.0920
 
+§ 1 Abs. 1
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 1 Abs. 2
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 1 Abs. 3
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 2, Bst. l.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 2, Bst. m.
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
+
+§ 3 Abs. 5
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
+
+Anhang 1
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0920
+
+2024-1187
+
+27. August 2024
+
+Legende
+Perimeter
+211 Naturwaldreservat (>5ha)
+212 Altholzinsel (<5ha)
