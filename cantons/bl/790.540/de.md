@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.540"
 title: "Verordnung über das Naturschutzgebiet «Chestel», Liesberg"
 lang: "de"
-version: "2021-12-18"
-source: "https://www.lexfind.ch/tolv/237789/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33806"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Chestel», Liesberg
-Vom 30. November 2021 (Stand 18. Dezember 2021)
+Vom 30. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -78,8 +78,7 @@ e.
 das Klettern ausserhalb des erlaubten Klettersektors;
 f.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
-g.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+g. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 h.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -102,9 +101,7 @@ und der Grundeigentümerschaft vorgenommen werden.
 5
 Als Ausnahme vom Veranstaltungsverbot gemäss § 3 Abs. 1 Bst. d bleibt die
 Nutzung der Wege erlaubt.
-6
-Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
-Schutzbestimmungen bewilligen.
+
 2) SGS 570
 3) SR 921.0
 
@@ -115,6 +112,14 @@ GS 2022.003
 3
 
 790.540
+
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
+6
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
+Schutzbestimmungen bewilligen.
+5bis
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -143,11 +148,6 @@ sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erf
 Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 3
 Das Klettern erfolgt auf eigene Gefahr und auf eigenes Risiko.
-§ 6
-Waldareal
-1
-Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
-
 4) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -158,6 +158,10 @@ GS 2022.003
 
 790.540
 
+§ 6
+Waldareal
+1
+Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
 § 7
 Jagd
 1
@@ -184,8 +188,8 @@ GS 2022.003
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -204,6 +208,26 @@ Erlass
 Erstfassung
 
 GS 2022.003
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -213,10 +237,10 @@ GS 2022.003
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -233,6 +257,26 @@ Erlass
 Erstfassung
 
 GS 2022.003
+
+§ 3 Abs. 1, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
