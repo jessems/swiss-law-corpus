@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.410"
 title: "Verordnung über das Naturschutzgebiet «Tal», Anwil und Rothenfluh"
 lang: "de"
-version: "2007-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.410/versions/674/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.410/versions/4027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4029"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Tal», Anwil und Rothenfluh
 
-Vom 03.12.1991 (Stand 01.05.2007)
+Vom 03.12.1991 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnung vom 30. April 1964[^1] betreffend den Natur- und Heimatschutz, beschliesst:
 
@@ -53,7 +53,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnun
 - a. Bauten, Anlagen und Einrichtungen aller Art;
 - b. Terrainveränderungen, soweit sie nicht zur Erreichung der Schutzziele nötig sind;
 - c. Aufforstungen, Neuanpflanzungen oder Entfernung von Gehölzen, welche den Schutzzielen widersprechen;
-- d. \* Durchführen von sportlichen Veranstaltungen abseits der erlaubten Wege, Campieren, Modellfliegen oder Klettern;
+- d. \* Durchführen von sportlichen Veranstaltungen abseits der erlaubten Wege, Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 - e. \* Verlassen der Wege, Laufenlassen von Hunden sowie Reiten oder Befahren mit Mountainbikes abseits der erlaubten Wege;
 - f. \* Verwendung von Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln auf Feucht- und Magerwiesen sowie an Gewässerufern und Waldrändern;
 - g. \* Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Stören oder unbewilligtes Aussetzen von Tieren;
@@ -65,6 +65,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnun
 <sup>4</sup> Nutzung und Unterhalt der bestehenden Gebäude im bisherigen Rahmen sowie die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet. \*
 
 <sup>5</sup> Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet. \*
+
+<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. d bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 \* Pflege, Unterhalt und Nutzung
 
@@ -154,6 +156,8 @@ GS 30.746
 | 18.01.2000 | 01.03.2000 | § 8 | totalrevidiert | GS 33.1054 |
 | 18.01.2000 | 01.03.2000 | § 9 | totalrevidiert | GS 33.1054 |
 | 20.03.2007 | 01.05.2007 | § 1 | totalrevidiert | GS 36.57 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. d. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -177,6 +181,7 @@ GS 30.746
 | § 2 Abs. 1, Bst. o. | 18.01.2000 | 01.03.2000 | eingefügt | GS 33.1054 |
 | § 2 Abs. 1, Bst. p. | 18.01.2000 | 01.03.2000 | eingefügt | GS 33.1054 |
 | § 3 Abs. 2, Bst. d. | 18.01.2000 | 01.03.2000 | geändert | GS 33.1054 |
+| § 3 Abs. 2, Bst. d. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 | § 3 Abs. 2, Bst. e. | 18.01.2000 | 01.03.2000 | geändert | GS 33.1054 |
 | § 3 Abs. 2, Bst. f. | 18.01.2000 | 01.03.2000 | geändert | GS 33.1054 |
 | § 3 Abs. 2, Bst. g. | 18.01.2000 | 01.03.2000 | geändert | GS 33.1054 |
@@ -185,6 +190,7 @@ GS 30.746
 | § 3 Abs. 3 | 18.01.2000 | 01.03.2000 | geändert | GS 33.1054 |
 | § 3 Abs. 4 | 18.01.2000 | 01.03.2000 | eingefügt | GS 33.1054 |
 | § 3 Abs. 5 | 18.01.2000 | 01.03.2000 | eingefügt | GS 33.1054 |
+| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 4 | 18.01.2000 | 01.03.2000 | totalrevidiert | GS 33.1054 |
 | § 5 | 18.01.2000 | 01.03.2000 | totalrevidiert | GS 33.1054 |
 | § 6 | 18.01.2000 | 01.03.2000 | totalrevidiert | GS 33.1054 |
