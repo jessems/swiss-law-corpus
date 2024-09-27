@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.464"
 title: "Verordnung über das Naturschutzgebiet «Schleipfet», Gemeinde Oltingen"
 lang: "de"
-version: "2005-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.464/versions/3291/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.464/versions/4144/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4082"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Schleipfet», Gemeinde Oltingen
 
-Vom 15.03.2005 (Stand 01.05.2005)
+Vom 15.03.2005 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,6 +49,8 @@ beschliesst:
 
 <sup>4</sup> Änderungen der Bewirtschaftungsvereinbarung sind möglich, soweit diese nicht in Widerspruch zu den Schutzzielen stehen, wie z. B. eine im Vergleich zur Bewirtschaftungsvereinbarung 2004 geringfügige Ausdehnung der Fromentalwiese zulasten der Magerwiese.
 
+<sup>5</sup> Das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen sind verboten. Als Ausnahme von diesem Verbot bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 ###### § 4 Pflege des Naturschutzgebietes
 
 <sup>1</sup> Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung und dem Grundeigentümer für die sachgerechte Pflege des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes über den Natur- und Landschaftsschutz vom 20. November 1991[^2].
@@ -76,12 +78,14 @@ GS 35.0495
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.03.2005 | 01.05.2005 | Erlass | Erstfassung | GS 35.0495 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.03.2005 | 01.05.2005 | Erstfassung | GS 35.0495 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790
 [^2]: SGS 790
