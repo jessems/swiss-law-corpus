@@ -3,257 +3,130 @@ jurisdiction: "BL"
 number: "790.436"
 title: "Verordnung über das Naturschutzgebiet «Chastelenflue», Arboldswil"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/222166/de"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.436/versions/4065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3989"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 790.436
 
-Verordnung
-über das Naturschutzgebiet «Chastelenflue», Arboldswil
-Vom 23. November 1999 (Stand 1. Januar 2007)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
-§ 1
-Schutzgebiet
-1
-Das Gebiet «Chastelenflue», Arboldswil, bestehend aus den Parzellen Nr.
-571 und 572, beide im Eigentum der Bürgergemeinde Arboldswil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte
-des Kantons Basel-Landschaft aufgenommen.
-2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
-der kantonalen Naturschutzfachstelle eingesehen werden kann.
-3
-Die Gesamtfläche des Naturschutzgebietes beträgt 9,06 ha.
-§ 2
-Schutzziel
-1
-Für das Naturschutzgebiet gelten folgende Schutzziele:
-a.
-Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
-ihrer typischen Fauna und Flora;
-b.
-Förderung strukturreicher, extensiv genutzter Waldbestände mit hohem
-Tot- und Altholzanteil;
-c.
-Erhaltung und Förderung der licht- und wärmeliebenden Arten, insbesondere der Waldföhren;
-d.
-Erhaltung und Förderung unbeeinträchtigter Felsstandorte mit deren charakteristischen Lebensgemeinschaften;
-e.
-Förderung von naturnahen, stufig aufgebauten Waldrändern;
-f.
-Erhaltung und Förderung der geschützten Arten sowie der Tier- und
-Pflanzenarten der Roten Listen, insbesondere der Reptilien.
-§ 3
-Schutzmassnahmen
-1
-Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
-Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-1) GS 31.59, SGS 790
+Verordnung<br>über das Naturschutzgebiet «Chastelenflue», Arboldswil
 
-* Änderungstabellen am Schluss des Erlasses
+Vom 23.11.1999 (Stand 28.09.2024)
 
-GS 33.0922
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
-2
+###### § 1 Schutzgebiet
 
-790.436
+<sup>1</sup> Das Gebiet «Chastelenflue», Arboldswil, bestehend aus den Parzellen Nr. 571 und 572, beide im Eigentum der Bürgergemeinde Arboldswil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
 
-Verboten sind insbesondere:
-a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
-jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-b.
-Campieren, Lagern in Gruppen oder Modellfliegen;
-c.
-Durchführen von sportlichen Veranstaltungen;
-d.
-Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-e.
-Entfachen von Feuer ausserhalb der bezeichneten Feuerstellen;
-f.
-Klettern;
-g.
-Laufenlassen von Hunden, Reiten oder Befahren mit Mountainbikes;
-h.
-Befahren mit Motorfahrzeugen ohne Bewilligung;
-i.
-Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
-j.
-Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen ohne Bewilligung;
-k.
-Stören sowie unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
-l.
-Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungsund Pflegeplan nicht enthalten sind;
-m. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
-soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan.
-4
-Der Unterhalt bestehender Wald-, Maschinen- und Wanderwege bleibt
-gewährleistet.
-2
+<sup>2</sup> Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
 
-§ 4
-Aufsicht, Pflege und Unterhalt
-1
-Aufsicht, Pflege und Unterhalt obliegen der Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 2) über den
-Natur- und Landschaftsschutz bleiben massgebend.
-2
-Die Grundeigentümerin kann die Pflege auch geeigneten Dritten übertragen.
-Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
-3
-Der von der kantonalen Naturschutzfachstelle, dem Forstamt und der Eigentümerin gemeinsam erarbeitete Pflege- und Nutzungsplan bildet die Grundlage
-für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
+<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 9,06 ha.
 
-2) GS 31.59, SGS 790
+###### § 2 Schutzziel
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
+
+- a. Erhaltung und Förderung der standortgemässen Waldgesellschaften mit ihrer typischen Fauna und Flora;
+- b. Förderung strukturreicher, extensiv genutzter Waldbestände mit hohem Tot- und Altholzanteil;
+- c. Erhaltung und Förderung der licht- und wärmeliebenden Arten, insbesondere der Waldföhren;
+- d. Erhaltung und Förderung unbeeinträchtigter Felsstandorte mit deren charakteristischen Lebensgemeinschaften;
+- e. Förderung von naturnahen, stufig aufgebauten Waldrändern;
+- f. Erhaltung und Förderung der geschützten Arten sowie der Tier- und Pflanzenarten der Roten Listen, insbesondere der Reptilien.
+
+###### § 3 Schutzmassnahmen
+
+<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+
+<sup>2</sup> Verboten sind insbesondere:
+
+- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
+- c. Durchführen von sportlichen Veranstaltungen;
+- d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+- e. Entfachen von Feuer ausserhalb der bezeichneten Feuerstellen;
+- f. Klettern;
+- g. Laufenlassen von Hunden, Reiten oder Befahren mit Mountainbikes;
+- h. Befahren mit Motorfahrzeugen ohne Bewilligung;
+- i. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
+- j. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen ohne Bewilligung;
+- k. Stören sowie unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
+- l. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungs- und Pflegeplan nicht enthalten sind;
+- m. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
+
+<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan.
+
+<sup>4</sup> Der Unterhalt bestehender Wald-, Maschinen- und Wanderwege bleibt gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
+###### § 4 Aufsicht, Pflege und Unterhalt
+
+<sup>1</sup> Aufsicht, Pflege und Unterhalt obliegen der Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991[^2] über den Natur- und Landschaftsschutz bleiben massgebend.
+
+<sup>2</sup> Die Grundeigentümerin kann die Pflege auch geeigneten Dritten übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+
+<sup>3</sup> Der von der kantonalen Naturschutzfachstelle, dem Forstamt und der Eigentümerin gemeinsam erarbeitete Pflege- und Nutzungsplan bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
+
+<sup>4</sup> Der Pflege- und Nutzungsplan ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
+
+<sup>5</sup> Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+
+###### § 5 Haftung
+
+<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
+<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+
+###### § 6 Waldareal
+
+<sup>1</sup> Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze des naturnahen Waldbaus.
+
+<sup>2</sup> Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
+
+<sup>3</sup> Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
+
+###### § 7 Jagd
+
+<sup>1</sup> Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin gestattet.
+
+<sup>2</sup> Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich verjüngt werden können.
+
+###### § 8 Veränderungen im Schutzgebiet
+
+<sup>1</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+
+###### § 9 Übertretungen
+
+<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. \*
+
+<sup>2</sup> Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 GS 33.0922
 
-3
+# Änderungstabelle - Nach Beschlussdatum
 
-790.436
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 23.11.1999 | 01.01.2000 | Erlass | Erstfassung | GS 33.0922 |
+| 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
-Der Pflege- und Nutzungsplan ist nach 25 Jahren von den beiden kantonalen
-Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen
-und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
-5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-4
+# Änderungstabelle - Nach Paragraf
 
-§ 5
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 6
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
-des naturnahen Waldbaus.
-2
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
-§ 7
-Jagd
-1
-Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin gestattet.
-2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
-verjüngt werden können.
-§ 8
-Veränderungen im Schutzgebiet
-1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-§ 9
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
-* Änderungstabellen am Schluss des Erlasses
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 23.11.1999 | 01.01.2000 | Erstfassung | GS 33.0922 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
-GS 33.0922
-
-4
-
-790.436
-
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
-Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
-Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
-2
-
-§ 10
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2000 in Kraft.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0922
-
-790.436
-
-5
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-23.11.1999
-
-01.01.2000
-
-Erlass
-
-Erstfassung
-
-GS 33.0922
-
-19.12.2006
-
-01.01.2007
-
-§ 9 Abs. 1
-
-geändert
-
-GS 35.1119
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0922
-
-790.436
-
-6
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-23.11.1999
-
-01.01.2000
-
-Erstfassung
-
-GS 33.0922
-
-§ 9 Abs. 1
-
-19.12.2006
-
-01.01.2007
-
-geändert
-
-GS 35.1119
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0922
+[^1]: GS 31.59, SGS 790
+[^2]: GS 31.59, SGS 790
