@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.405"
 title: "Verordnung über das Naturschutzgebiet «Chilpen», Diegten"
 lang: "de"
-version: "2007-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.405/versions/669/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.405/versions/4022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3959"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Chilpen», Diegten \*
 
-Vom 11.12.1990 (Stand 01.05.2007)
+Vom 11.12.1990 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnung vom 30. April 1964[^1] betreffend den Natur- und Heimatschutz, beschliesst:
 
@@ -50,9 +50,12 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnun
 - f. Verlassen der Wege, Reiten sowie Betreten mit Hunden;
 - g. Pflücken, Ausgraben und Einbringen von Pflanzen sowie Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
 - h. Einsatz von chemischen Mitteln zur Schädlingsbekämpfung;
-- i. Ausbringen von Düngemitteln auf den Parzellen Nr. 2507, 2510, 2523, 2526 und 2529.
+- i. \* Ausbringen von Düngemitteln auf den Parzellen Nr. 2507, 2510, 2523, 2526 und 2529;
+- k. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben naturschützerische Pflegeeingriffe und Gestaltungsmassnahmen gemäss Pflegekonzept. Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet. \*
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Veränderungen im Schutzgebiet
 
@@ -106,6 +109,9 @@ GS 30.464
 | 20.03.2007 | 01.05.2007 | § 2 Abs. 1, Bst. h. | geändert | GS 35.58 |
 | 20.03.2007 | 01.05.2007 | Erlasstitel | geändert | GS 36.58 |
 | 20.03.2007 | 01.05.2007 | § 1 | totalrevidiert | GS 36.58 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. i. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -116,7 +122,10 @@ GS 30.464
 | § 1 | 20.03.2007 | 01.05.2007 | totalrevidiert | GS 36.58 |
 | § 2 | 14.12.2004 | 01.01.2005 | totalrevidiert | GS 35.387 |
 | § 2 Abs. 1, Bst. h. | 20.03.2007 | 01.05.2007 | geändert | GS 35.58 |
+| § 3 Abs. 2, Bst. i. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 3 Abs. 3 | 14.12.2004 | 01.01.2005 | geändert | GS 35.387 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 6 | 14.12.2004 | 01.01.2005 | totalrevidiert | GS 35.387 |
 | § 7 | 14.12.2004 | 01.01.2005 | totalrevidiert | GS 35.387 |
 | § 8 | 14.12.2004 | 01.01.2005 | totalrevidiert | GS 35.387 |
