@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.468"
 title: "Verordnung über das Naturschutzgebiet «Rumpel-Chlapfen», Oltingen"
 lang: "de"
-version: "2007-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.468/versions/1188/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.468/versions/4148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Rumpel-Chlapfen», Oltingen
 
-Vom 20.03.2007 (Stand 01.05.2007)
+Vom 20.03.2007 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -59,7 +59,7 @@ beschliesst:
 - c. Umwandlung der Magerwiesen-Flächen in Dauerweiden ohne Bewilligung;
 - d. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden, oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächigen Störungen oder Schädigungen von Standorten geschützter Arten;
 - e. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen;
-- f. Campieren oder Modellfliegen;
+- f. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - g. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - h. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - i. Verlassen der erlaubten Wege in den Magerwiesen und -weiden sowie Klettern;
@@ -74,13 +74,15 @@ beschliesst:
 
 <sup>4</sup> Nutzung und Rekultivierung der beiden Gruben im «Ried» bleiben im Rahmen der rechtskräftigen Bewilligungen gewährleistet.
 
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. f bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
 <sup>6</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
 ###### § 4 Bewilligungen
 
-<sup>1</sup> Alle Veranstaltungen ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebietes entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen, waldrechtlichen Bestimmungen.
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen, waldrechtlichen Bestimmungen. \*
 
 <sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Forstamt beider Basel zuständig. Für Veranstaltungen im Offenland erteilt der Gemeinderat die Bewilligung im Einverständnis mit der kantonalen Naturschutzfachstelle.
 
@@ -133,12 +135,18 @@ GS 36.0052
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 20.03.2007 | 01.05.2007 | Erlass | Erstfassung | GS 36.0052 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. f. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 20.03.2007 | 01.05.2007 | Erstfassung | GS 36.0052 |
+| § 3 Abs. 2, Bst. f. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
