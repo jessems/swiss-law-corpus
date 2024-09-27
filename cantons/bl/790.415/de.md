@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.415"
 title: "Verordnung über das Naturschutzgebiet «Schanz-Walten», Eptingen und Diegten"
 lang: "de"
-version: "1999-05-01"
-source: "https://www.lexfind.ch/tolv/222141/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3914"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Schanz-Walten», Eptingen
 und Diegten
-Vom 9. Januar 1996 (Stand 1. Mai 1999)
+Vom 9. Januar 1996 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
 § 1*
 Schutzgebiet
@@ -84,7 +84,9 @@ Ausbringen von Düngemitteln sowie Verwenden von Schädlingsbekämpfungsmitteln 
 i.
 Erstellen neuer Wald- und Rückewege;
 j. * Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
-wenn dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
+wenn dies im Nutzungs- und Pflegeplan nicht vorgesehen ist;
+k. * Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen.
 3
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan sowie im Zusammenhang mit der Grundwassernutzung.
 4
@@ -92,14 +94,10 @@ Die Nutzung des unteren Teiles von Parzelle Nr. 1564 als Zufahrt und Installatio
 5
 Die Rechte der Gemeinderschaft Witwald bezüglich Eigengebrauch bleiben
 gewährleistet *
-§ 4
-Aufsicht, Pflege und Unterhalt
-1
-Aufsicht, Pflege und Unterhalt obliegen dem jeweiligen Grundeigentümer in
-Zusammenarbeit mit der kantonalen Naturschutzfachstelle sowie dem Forstamt beider Basel.
-2
-Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten
-übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+6
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -109,13 +107,20 @@ GS 32.395
 
 790.415
 
+§ 4
+Aufsicht, Pflege und Unterhalt
+1
+Aufsicht, Pflege und Unterhalt obliegen dem jeweiligen Grundeigentümer in
+Zusammenarbeit mit der kantonalen Naturschutzfachstelle sowie dem Forstamt beider Basel.
+2
+Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten
+übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+3
 Die kantonale Naturschutzfachstelle erarbeitet zusammen mit den Eigentümern sowie dem Forstamt einen Pflege- und Nutzungsplan. Dieser bildet die
 Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Grundwasserverunreinigungen zu
 vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-3
-
 § 5
 Haftung
 1
@@ -145,6 +150,15 @@ Veränderungen im Schutzgebiet
 1
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.395
+
+4
+
+790.415
+
 § 9
 Jagd
 1
@@ -162,7 +176,7 @@ GS 32.395
 
 790.415
 
-4
+5
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -199,7 +213,7 @@ GS 33.639
 
 01.05.1999
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 geändert
 
@@ -209,7 +223,7 @@ GS 33.639
 
 01.05.1999
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 geändert
 
@@ -219,7 +233,7 @@ GS 33.639
 
 01.05.1999
 
-§ 2 Abs. 1, lit. f.
+§ 2 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -229,7 +243,7 @@ GS 33.639
 
 01.05.1999
 
-§ 3 Abs. 2, lit. c.
+§ 3 Abs. 2, Bst. c.
 
 geändert
 
@@ -239,7 +253,7 @@ GS 33.639
 
 01.05.1999
 
-§ 3 Abs. 2, lit. f.
+§ 3 Abs. 2, Bst. f.
 
 geändert
 
@@ -249,7 +263,7 @@ GS 33.639
 
 01.05.1999
 
-§ 3 Abs. 2, lit. j.
+§ 3 Abs. 2, Bst. j.
 
 geändert
 
@@ -275,15 +289,45 @@ geändert
 
 GS 33.639
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. j.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. k.
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 6
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.395
 
 790.415
 
-5
+6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -314,7 +358,7 @@ totalrevidiert
 
 GS 33.639
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 30.03.1999
 
@@ -324,7 +368,7 @@ geändert
 
 GS 33.639
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 30.03.1999
 
@@ -334,7 +378,7 @@ geändert
 
 GS 33.639
 
-§ 2 Abs. 1, lit. f.
+§ 2 Abs. 1, Bst. f.
 
 30.03.1999
 
@@ -344,7 +388,7 @@ eingefügt
 
 GS 33.639
 
-§ 3 Abs. 2, lit. c.
+§ 3 Abs. 2, Bst. c.
 
 30.03.1999
 
@@ -354,7 +398,7 @@ geändert
 
 GS 33.639
 
-§ 3 Abs. 2, lit. f.
+§ 3 Abs. 2, Bst. f.
 
 30.03.1999
 
@@ -364,7 +408,7 @@ geändert
 
 GS 33.639
 
-§ 3 Abs. 2, lit. j.
+§ 3 Abs. 2, Bst. j.
 
 30.03.1999
 
@@ -373,6 +417,26 @@ GS 33.639
 geändert
 
 GS 33.639
+
+§ 3 Abs. 2, Bst. j.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 2, Bst. k.
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 3 Abs. 5
 
@@ -383,6 +447,16 @@ GS 33.639
 eingefügt
 
 GS 33.639
+
+§ 3 Abs. 6
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 7 Abs. 2
 
