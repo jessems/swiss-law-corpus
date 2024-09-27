@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.442"
 title: "Verordnung über das Naturschutzgebiet «Schöntalfluh-Spittelweid», Langenbruck"
 lang: "de"
-version: "2018-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.442/versions/2296/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.442/versions/4072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3955"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Schöntalfluh-Spittelweid», Langenbruck \*
 
-Vom 28.11.2000 (Stand 01.10.2018)
+Vom 28.11.2000 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Schutz- und Nutzungsplan vorgesehen sind;
 - b. Zuschütten oder Ausplanieren der Erzgrablöcher;
-- c. Campieren, Lagern in Gruppen, Modellfliegen oder Klettern;
+- c. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 - d. Durchführen von sportlichen Veranstaltungen;
 - e. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - f. Entfachen von Feuer ohne Bewilligung;
@@ -68,6 +68,8 @@ beschliesst:
 - b. die forstwirtschaftliche Nutzung des Waldareals gemäss Waldwirtschaftsplan sowie Schutz- und Nutzungsplan mit Abgeltungsberechnung.
 
 <sup>4</sup> Der Unterhalt bestehender Wald- und Maschinenwege und die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. c bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -130,6 +132,8 @@ GS 33.1417
 | 11.12.2012 | 01.01.2013 | § 4 Abs. 4 | geändert | GS 37.1206 |
 | 11.09.2018 | 01.10.2018 | Erlasstitel | geändert | GS 2018.059 |
 | 11.09.2018 | 01.10.2018 | § 1 Abs. 1 | geändert | GS 2018.059 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -139,6 +143,8 @@ GS 33.1417
 | Erlasstitel | 11.09.2018 | 01.10.2018 | geändert | GS 2018.059 |
 | § 1 | 11.12.2012 | 01.01.2013 | totalrevidiert | GS 37.1206 |
 | § 1 Abs. 1 | 11.09.2018 | 01.10.2018 | geändert | GS 2018.059 |
+| § 3 Abs. 2, Bst. c. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 4 Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | GS 37.1206 |
 | § 4 Abs. 4 | 11.12.2012 | 01.01.2013 | geändert | GS 37.1206 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
