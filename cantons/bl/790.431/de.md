@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.431"
 title: "Verordnung über das Naturschutzgebiet «Wasserfalle - Roti Flue», Diegten und Eptingen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/246816/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/247699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4019"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Wasserfalle - Roti Flue»,
 Diegten und Eptingen
-Vom 17. August 1999 (Stand 1. Januar 2007)
+Vom 17. August 1999 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -74,9 +74,10 @@ Verboten sind insbesondere:
 a.
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
 jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
+*
 b.
-Campieren, Lagern in Gruppen, Modellfliegen sowie Durchführen von
-sportlichen Veranstaltungen abseits der erlaubten Wege;
+Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen,
+Durchführen von sportlichen Veranstaltungen abseits der erlaubten Wege;
 c.
 Verlassen der erlaubten Wege und Klettern ausserhalb der erlaubten
 Felsbereiche oder während der Sperrzeiten;
@@ -104,6 +105,19 @@ gewährleistet.
 6
 Die Rechte der Gemeinderschaft Witwald bezüglich Eigengebrauch bleiben
 gewährleistet.
+7
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0754
+
+3
+
+790.431
+
 § 4
 Aufsicht, Pflege und Unterhalt
 1
@@ -114,16 +128,7 @@ Landschaftsschutz vom 20. November 19912) bleiben massgebend.
 2
 Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten
 übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
-2) SGS 790
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0754
-
 3
-
-790.431
-
 Der von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern gemeinsam erarbeitete Pflege- und Nutzungsplan bildet die Grundlage
 für Nutzung, Pflege und Unterhalt des geschützten Gebietes. Für den Kletterbetrieb ist ausserdem das Kletterkonzept vom 17. Mai 1999 verbindlich.
 4
@@ -132,8 +137,6 @@ Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen
 und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
 5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-3
-
 § 5
 Haftung
 1
@@ -155,14 +158,8 @@ Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimm
 Jagd
 1
 Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin gestattet.
-2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
-verjüngt werden können.
-§ 8
-Veränderungen im Schutzgebiet
-1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+2) SGS 790
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0754
@@ -171,6 +168,15 @@ GS 33.0754
 
 790.431
 
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+2
+
+§ 8
+Veränderungen im Schutzgebiet
+1
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 9
 Übertretungen
 1
@@ -223,6 +229,26 @@ geändert
 
 GS 35.1119
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, lit. b.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 7
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0754
@@ -251,6 +277,26 @@ Erlass
 Erstfassung
 
 GS 33.0754
+
+§ 3 Abs. 2, lit. b.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 7
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
