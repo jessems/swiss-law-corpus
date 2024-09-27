@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.445"
 title: "Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/222178/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/248684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3995"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Muniloch-Aletenfluh»,
 Lauwil
-Vom 12. Dezember 2000 (Stand 1. Januar 2007)
+Vom 12. Dezember 2000 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
 § 1
 Schutzgebiet
@@ -66,8 +66,7 @@ a.
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
 jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen
 sind;
-b.
-Campieren, Lagern in Gruppen, Modellfliegen oder Klettern;
+b. * Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 c.
 Durchführen von sportlichen Veranstaltungen;
 d.
@@ -88,6 +87,10 @@ Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und
 Schutzkonzept.
 4
 Der Bestand der Jagdhütte im heutigen Zustand bleibt gewährleistet.
+5
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 2
 
 § 4
@@ -102,12 +105,7 @@ Forstdienst.
 3
 Das von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern gemeinsam erarbeitete Nutz- und Schutzkonzept bildet die Grundlage
 für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
-4
-Das Nutz- und Schutzkonzept mit Abgeltungsberechnung ist nach 25 Jahren
-von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen
-Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
-5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+
 2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -117,6 +115,13 @@ GS 33.1441
 3
 
 790.445
+
+Das Nutz- und Schutzkonzept mit Abgeltungsberechnung ist nach 25 Jahren
+von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen
+Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
+5
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+4
 
 § 5
 Haftung
@@ -147,6 +152,15 @@ Veränderungen im Schutzgebiet
 1
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1441
+
+4
+
+790.445
+
 § 9
 Übertretungen
 1
@@ -159,16 +173,17 @@ Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1441
 
 790.445
 
-4
+5
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -198,18 +213,38 @@ geändert
 
 GS 35.1119
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. b.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1441
 
 790.445
 
-5
+6
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -226,6 +261,26 @@ Erlass
 Erstfassung
 
 GS 33.1441
+
+§ 3 Abs. 2, Bst. b.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
