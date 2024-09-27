@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.428"
 title: "Verordnung über das Naturschutzgebiet «Esel», Waldenburg"
 lang: "de"
-version: "2011-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.428/versions/697/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.428/versions/4036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Esel», Waldenburg
 
-Vom 05.01.1999 (Stand 01.04.2011)
+Vom 05.01.1999 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -42,7 +42,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>2</sup> Verboten sind insbesondere:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. Campieren, Lagern in Gruppen oder Modellfliegen;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - c. Durchführen von sportlichen Veranstaltungen abseits der Wege;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Entfachen von Feuer ohne Bewilligung;
@@ -55,6 +55,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan.
 
 <sup>4</sup> Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -111,6 +113,8 @@ GS 33.0562
 | 05.01.1999 | 01.03.1999 | Erlass | Erstfassung | GS 33.0562 |
 | 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1190 |
 | 01.03.2011 | 01.04.2011 | § 1 | totalrevidiert | GS 37.0440 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -118,6 +122,8 @@ GS 33.0562
 |---|---|---|---|---|
 | Erlass | 05.01.1999 | 01.03.1999 | Erstfassung | GS 33.0562 |
 | § 1 | 01.03.2011 | 01.04.2011 | totalrevidiert | GS 37.0440 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1190 |
 
 [^1]: GS 31.59, SGS 790
