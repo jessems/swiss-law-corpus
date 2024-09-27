@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.416"
 title: "Verordnung über das Naturschutzgebiet «Edlisberg-Meiersberg», Oberdorf und Waldenburg"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.416/versions/680/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.416/versions/4044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3943"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Edlisberg-Meiersberg», Oberdorf und Waldenburg
 
-Vom 14.01.1997 (Stand 01.01.2007)
+Vom 14.01.1997 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -45,7 +45,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>2</sup> Verboten sind insbesondere:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. Campieren, Lagern in Gruppen ausserhalb des Rastplatzes bei der Gipsgrube, Modellfliegen, Klettern sowie Durchführen von sportlichen Veranstaltungen;
+- b. \* Campieren, Lagern in Gruppen ausserhalb des Rastplatzes bei der Gipsgrube, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern sowie Durchführen von sportlichen Veranstaltungen;
 - c. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - d. Laufenlassen von Hunden sowie Reiten abseits der Wege;
 - e. Verwenden von chemischen Schädlingsbekämpfungsmitteln sowie Ausbringen von Düngemitteln auf Magerwiesen, an Gewässerufern und an Waldrändern;
@@ -58,6 +58,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan sowie die Rechte der Eigentümer bezüglich Eigengebrauch.
 
 <sup>4</sup> Der Betrieb der benachbarten Schiessanlage sowie deren Unterhalt bleiben gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -115,12 +117,16 @@ GS 32.741
 |---|---|---|---|---|
 | 14.01.1997 | 01.03.1997 | Erlass | Erstfassung | GS 32.741 |
 | 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | 35.1119 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 14.01.1997 | 01.03.1997 | Erstfassung | GS 32.741 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | 35.1119 |
 
 [^1]: GS 31.59, SGS 790
