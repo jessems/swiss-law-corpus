@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.420"
 title: "Verordnung über das Naturschutzgebiet «Eichen», Bretzwil"
 lang: "de"
-version: "2014-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.420/versions/684/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.420/versions/4047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3936"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Eichen», Bretzwil
 
-Vom 16.06.1998 (Stand 01.10.2014)
+Vom 16.06.1998 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz beschliesst:
 
@@ -43,7 +43,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen, sofern diese nicht im Nutzungs- und Pflegeplan vorgesehen sind;
 - b. Entfachen von Feuer ohne Bewilligung;
-- c. Campieren, Lagern in Gruppen, Modellfliegen sowie Durchführen von sportlichen Veranstaltungen;
+- c. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Durchführen von sportlichen Veranstaltungen;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Verlassen der Wege, Laufenlassen von Hunden oder Reiten abseits der Wege;
 - f. Verwenden von chemischen Schädlingsbekämpfungsmitteln sowie Ausbringen von Düngemitteln auf Magerwiesen, Magerweiden, an Gewässerufern, an Hecken und an Waldrändern;
@@ -55,6 +55,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan.
 
 <sup>4</sup> Der Unterhalt bestehender Wege bleibt gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. c bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -109,6 +111,8 @@ GS 33.202
 | 16.09.2014 | 01.10.2014 | § 1 | totalrevidiert | GS 2014.094 |
 | 16.09.2014 | 01.10.2014 | § 4 Abs. 3 | geändert | GS 2014.094 |
 | 16.09.2014 | 01.10.2014 | § 4 Abs. 4 | geändert | GS 2014.094 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -116,6 +120,8 @@ GS 33.202
 |---|---|---|---|---|
 | Erlass | 16.06.1998 | 01.08.1998 | Erstfassung | GS 33.202 |
 | § 1 | 16.09.2014 | 01.10.2014 | totalrevidiert | GS 2014.094 |
+| § 3 Abs. 2, Bst. c. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 4 Abs. 3 | 16.09.2014 | 01.10.2014 | geändert | GS 2014.094 |
 | § 4 Abs. 4 | 16.09.2014 | 01.10.2014 | geändert | GS 2014.094 |
 | § 8 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
