@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.415"
 title: "Verordnung über das Naturschutzgebiet «Schanz-Walten», Eptingen und Diegten"
 lang: "de"
-version: "1999-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.415/versions/679/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.415/versions/4043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3914"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Schanz-Walten», Eptingen und Diegten
 
-Vom 09.01.1996 (Stand 01.05.1999)
+Vom 09.01.1996 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -51,13 +51,16 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - g. Pflücken, Ausgraben oder Ansiedeln von Pflanzen sowie Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
 - h. Ausbringen von Düngemitteln sowie Verwenden von Schädlingsbekämpfungsmitteln und anderen grundwassergefährdeten Stoffen;
 - i. Erstellen neuer Wald- und Rückewege;
-- j. \* Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, wenn dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
+- j. \* Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, wenn dies im Nutzungs- und Pflegeplan nicht vorgesehen ist;
+- k. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan sowie im Zusammenhang mit der Grundwassernutzung.
 
 <sup>4</sup> Die Nutzung des unteren Teiles von Parzelle Nr. 1564 als Zufahrt und Installationsplatz bei Sanierungsarbeiten an der Autobahn N2 sowie der Leitungsunterhalt bleiben gewährleistet.
 
 <sup>5</sup> Die Rechte der Gemeinderschaft Witwald bezüglich Eigengebrauch bleiben gewährleistet \*
+
+<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -113,6 +116,9 @@ GS 32.395
 | 30.03.1999 | 01.05.1999 | § 3 Abs. 2, Bst. j. | geändert | GS 33.639 |
 | 30.03.1999 | 01.05.1999 | § 3 Abs. 5 | eingefügt | GS 33.639 |
 | 30.03.1999 | 01.05.1999 | § 7 Abs. 2 | geändert | GS 33.639 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. j. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -126,7 +132,10 @@ GS 32.395
 | § 3 Abs. 2, Bst. c. | 30.03.1999 | 01.05.1999 | geändert | GS 33.639 |
 | § 3 Abs. 2, Bst. f. | 30.03.1999 | 01.05.1999 | geändert | GS 33.639 |
 | § 3 Abs. 2, Bst. j. | 30.03.1999 | 01.05.1999 | geändert | GS 33.639 |
+| § 3 Abs. 2, Bst. j. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 3 Abs. 5 | 30.03.1999 | 01.05.1999 | eingefügt | GS 33.639 |
+| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 7 Abs. 2 | 30.03.1999 | 01.05.1999 | geändert | GS 33.639 |
 
 [^1]: GS 31.59, SGS 790
