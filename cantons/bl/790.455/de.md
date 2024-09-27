@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.455"
 title: "Verordnung über das Naturschutzgebiet «Ämmenegg-Ulmet», Bretzwil und Lauwil"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.455/versions/1098/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.455/versions/4135/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4039"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Ämmenegg-Ulmet», Bretzwil und Lauwil
 
-Vom 15.01.2002 (Stand 01.01.2015)
+Vom 15.01.2002 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -52,11 +52,11 @@ beschliesst:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen sind;
 - b. Freizeitaktivitäten mit übermässigen Immissionen auf Fauna und Flora;
-- c. Modellfliegen;
+- c. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - d. Durchführen von nicht bewilligten Veranstaltungen;
 - e. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - f. Verlassen der erlaubten Wege in den Fels- und Felsfuss-Bereichen;
-- g. Laufen lassen von Hunden oder Modellfliegen;
+- g. \* Laufen lassen von Hunden;
 - h. Reiten oder Befahren des Gebietes abseits der erlaubten Wege;
 - i. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - j. Befahren mit Motorfahrzeugen ohne Berechtigung;
@@ -67,6 +67,8 @@ beschliesst:
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
 
 <sup>4</sup> Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch sowie Nutzung und Unterhalt der Vogelberingungs-Unterkunft bleiben gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. c bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -132,6 +134,9 @@ GS 34.0428
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014.129 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2014.129 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 3 | aufgehoben | GS 2014.129 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -142,6 +147,9 @@ GS 34.0428
 | § 1 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.129 |
 | § 1 Abs. 2 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.129 |
 | § 1 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014.129 |
+| § 3 Abs. 2, Bst. c. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 10 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: SGS 790, GS 31.59
