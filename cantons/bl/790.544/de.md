@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.544"
 title: "Verordnung über das Naturschutzgebiet «Röserental», Liestal"
 lang: "de"
-version: "2021-12-18"
-source: "https://www.lexfind.ch/tolv/237791/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33811"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Röserental», Liestal
-Vom 30. November 2021 (Stand 18. Dezember 2021)
+Vom 30. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -94,8 +94,7 @@ das Durchführen von Veranstaltungen jeglicher Art abseits der erlaubten
 Wege;
 f.
 das Verlassen der Wege in der Totalwaldreservatsfläche;
-g.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+g. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 h.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 i.
@@ -109,8 +108,7 @@ kWaG2) und Waldentwicklungsplan sowie Motorfahrzeugverkehr ausser
 zu forstlichen Zwecken gemäss Art. 15 WaG3);
 l.
 das Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeder Art sowie das Ausbringen von Düngemitteln;
-m. das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen sowie
-das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
+
 2) SGS 570
 3) SR 921.0
 
@@ -122,6 +120,10 @@ GS 2022.008
 
 790.544
 
+m.
+
+das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen sowie
+das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
 n.
 das Erstellen neuer Wald- und Maschinenwege.
 2
@@ -146,6 +148,10 @@ von 3 Jahren maximal 2 bewilligungspflichtige Orientierungslaufanlässe von
 hohem öffentlichen Interesse (nationaler OL, Weltcup OL u. ä.) in den dafür definierten Bereichen bewilligt werden. Diese Ausnahmeregelung umfasst den
 Hügel «Christen» sowie einen Korridor entlang des Wanderwegs zwischen den
 Laufgebieten «Muni» und «Schauenburg» (vgl. Karte «Erschliessung und Besucherlenkung» im Nutz- und Schutzkonzept vom 21. Juni 2021).
+7bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 8
 Die Durchführung des jährlichen Banntags bleibt gewährleistet und untersteht
 nicht der Bewilligungspflicht gemäss § 4.
@@ -154,11 +160,6 @@ Bewilligungen
 1
 Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt
 werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
-2
-Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
-wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
-Basel zuständig.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.008
@@ -166,6 +167,11 @@ GS 2022.008
 4
 
 790.544
+
+Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
+wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
+Basel zuständig.
+2
 
 § 5
 Aufsicht, Pflege und Unterhalt
@@ -197,7 +203,6 @@ Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verurs
 Waldareal
 1
 Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
-
 4) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -234,8 +239,8 @@ GS 2022.008
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -254,6 +259,26 @@ Erlass
 Erstfassung
 
 GS 2022.008
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 7bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -263,10 +288,10 @@ GS 2022.008
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -283,6 +308,26 @@ Erlass
 Erstfassung
 
 GS 2022.008
+
+§ 3 Abs. 1, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 7bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
