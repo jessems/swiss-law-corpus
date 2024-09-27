@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.407"
 title: "Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil"
 lang: "de"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/222133/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/248644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4021"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 
 Regierungsratsverordnung über 9 Naturschutzgebiete in
 Bretzwil
-Vom 18. September 1979 (Stand 1. August 1998)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnung vom 30. April 1964 1) betreffend den Natur- und Heimatschutz, beschliesst:
+Vom 18. September 1979 (Stand 28. September 2024)
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnung vom 30. April 19641) betreffend den Natur- und Heimatschutz, beschliesst:
 § 1
 Schutzgebiete
 1
@@ -34,7 +34,7 @@ Ruine Ramstein, Kataster Nr. E 7, ca. 3 ha, im Eigentum von Dr. E. Reinhart, 453
 f.
 Riedberg-Südhang, Kataster Nr. C 138, ca. 8 ha, im Eigentum der Bürgergemeinde Bretzwil,
 g.
-Krachen, Kataster Nr. C 138 und E 6, ca. 2 ha, im Eigentum der Bürger gemeinde Bretzwil,
+Krachen, Kataster Nr. C 138 und E 6, ca. 2 ha, im Eigentum der Bürgergemeinde Bretzwil,
 h.
 Aemmenegg, Kataster Nr. C 144, ca. 3 ha, im Eigentum der Bürgergemeinde Bretzwil,
 i.
@@ -60,12 +60,17 @@ GS 27.166
 
 Alle das Schutzziel beeinträchtigenden Massnahmen sind zu unterlassen,
 insbesondere die unbesonnene Verwendung von chemischen Schädlingsbekämpfungsmitteln und Kunstdüngern.
+3
+Das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen
+mit Modellflugzeugen oder Drohnen sind verboten. Als Ausnahme von diesem
+Verbot bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche
+und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 2
 
 § 4
 Unterhalt, Pflege und Aufsicht
 1
-Unterhalt, Pflege und Aufsicht obliegen dem Eigentümer, der jedoch die er wachsenden Aufgaben delegieren kann.
+Unterhalt, Pflege und Aufsicht obliegen dem Eigentümer, der jedoch die erwachsenden Aufgaben delegieren kann.
 § 5
 Nutzung
 1
@@ -84,8 +89,8 @@ GS 27.166
 
 3
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -109,11 +114,21 @@ GS 27.166
 
 01.08.1998
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 aufgehoben
 
 GS 33.202
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 3
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -126,7 +141,7 @@ GS 27.166
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -144,7 +159,7 @@ Erstfassung
 
 GS 27.166
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 16.06.1998
 
@@ -153,6 +168,16 @@ GS 27.166
 aufgehoben
 
 GS 33.202
+
+§ 3 Abs. 3
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
