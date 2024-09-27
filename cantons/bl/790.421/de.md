@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.421"
 title: "Verordnung über das Naturschutzgebiet «Tenniker Fluh - Sangeten», Tenniken"
 lang: "de"
-version: "1998-11-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.421/versions/685/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.421/versions/4030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3911"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Tenniker Fluh - Sangeten», Tenniken
 
-Vom 15.09.1998 (Stand 01.11.1998)
+Vom 15.09.1998 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -44,7 +44,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>2</sup> Verboten sind insbesondere:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. Campieren, Lagern in Gruppen, Modellfliegen, Klettern sowie Durchführen von sportlichen Veranstaltungen abseits der Wege;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern sowie Durchführen von sportlichen Veranstaltungen abseits der Wege;
 - c. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - d. Laufenlassen von Hunden, Reiten sowie Befahren mit Mountainbikes abseits der Wege;
 - e. Verwenden von chemischen Schädlingsbekämpfungsmitteln sowie Ausbringen von Düngemitteln, an Gewässerufern und an Waldrändern;
@@ -56,6 +56,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>4</sup> Bauvorhaben für die Grundwassernutzung wie Trinkwasserreservoire oder Quellfassungen sind unter Beachtung der Schutzziele gestattet. Nutzung und Unterhalt des Rastplatzes mit Feuerstelle im Gebiet «Rosen» auf Parzelle Nr. 1354 in geordnetem Rahmen sowie der Unterhalt bestehender Wald- und Maschinenwege bleiben gewährleistet.
 
 <sup>5</sup> Ausbeutung und Auffüllung der «Sangetengrube» bleiben den vorliegenden Bewilligungen entsprechend gewährleistet.
+
+<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -108,12 +110,16 @@ GS 33.0246
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.09.1998 | 01.11.1998 | Erlass | Erstfassung | GS 33.0246 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.09.1998 | 01.11.1998 | Erstfassung | GS 33.0246 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 31.59, SGS 790
