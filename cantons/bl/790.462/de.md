@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.462"
 title: "Verordnung über das Naturschutzgebiet «Bürtenflue-Ängiberg», Lauwil und Reigoldswil"
 lang: "de"
-version: "2003-01-13"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.462/versions/1178/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.462/versions/4142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4078"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Bürtenflue-Ängiberg», Lauwil und Reigoldswil
 
-Vom 09.12.2002 (Stand 13.01.2003)
+Vom 09.12.2002 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,11 +23,11 @@ beschliesst:
 
 ###### § 1 Schutzgebiet
 
-<sup>1</sup> Das Gebiet «Bürtenflue-Ängiberg», bestehend aus den Parzellen Nr. 324 und 399 sowie einer Teilfläche von Parzelle Nr. 314, Gemeinde Lauwil, und einer Teilfläche von Parzelle Nr. 176, Gemeinde Reigoldswil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+<sup>1</sup> Das Naturschutzgebiet «Bürtenflue-Ängiberg», Gemeinden Lauwil und Reigoldswil, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 399 und 553 und Teilflächen der Parzellen Nr. 263, 314, 324 und 398, alle im Grundbuch Lauwil, sowie einer Teilfläche der Parzelle Nr. 176, im Grundbuch Reigoldswil. \*
 
-<sup>2</sup> Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher einen integralen Bestandteil dieser Verordnung bildet und auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 51,23 ha. \*
 
-<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 51,26 ha.
+<sup>3</sup> ... \*
 
 ###### § 2 Schutzziele
 
@@ -62,11 +62,14 @@ beschliesst:
 - i. Befahren mit Motorfahrzeugen ohne Berechtigung;
 - j. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
 - k. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- l. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind.
+- l. \* Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind;
+- m. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan. Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
 
 <sup>4</sup> Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. m bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -120,17 +123,35 @@ beschliesst:
 
 GS 34.0920
 
+# Anhänge
+
+- [Anhang 1: Perimeter Naturschutzgebiet «Bürtenflue-Ängiberg», Lauwil und Reigoldswil](https://bl.clex.ch/api/annex_document_dictionaries/22880)
+
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 09.12.2002 | 13.01.2003 | Erlass | Erstfassung | GS 34.0920 |
+| 27.08.2024 | 28.09.2024 | § 1 Abs. 1 | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 1 Abs. 2 | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 1 Abs. 3 | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. l. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. m. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | Anhang 1 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.12.2002 | 13.01.2003 | Erstfassung | GS 34.0920 |
+| § 1 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 1 Abs. 2 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 1 Abs. 3 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. l. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. m. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| Anhang 1 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
