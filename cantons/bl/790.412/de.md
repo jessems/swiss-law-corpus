@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.412"
 title: "Verordnung über das Naturschutzgebiet «Steingruebe», Wittinsburg"
 lang: "de"
-version: "1994-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.412/versions/676/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.412/versions/4040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Steingruebe», Wittinsburg
 
-Vom 21.12.1993 (Stand 01.02.1994)
+Vom 21.12.1993 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -49,9 +49,12 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - c. Entfachen von Feuer, Wegwerfen von Abfällen, Campieren, Lagern in Gruppen sowie Durchführen von Wettkämpfen;
 - d. Laufenlassen von Hunden;
 - e. Befahren ohne Berechtigung;
-- f. Pflücken, Ausgraben oder Ansiedeln von Pflanzen sowie Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung.
+- f. \* Pflücken, Ausgraben oder Ansiedeln von Pflanzen sowie Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
+- g. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegekonzept.
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Nutzung
 
@@ -84,11 +87,17 @@ GS 31.533
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.12.1993 | 01.02.1994 | Erlass | Erstfassung | GS 31.533 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. f. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.12.1993 | 01.02.1994 | Erstfassung | GS 31.533 |
+| § 3 Abs. 2, Bst. f. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
