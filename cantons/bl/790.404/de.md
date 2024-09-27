@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.404"
 title: "Verordnung über das Naturschutzgebiet «Andil», Liesberg"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/222330/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4003"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Andil», Liesberg
-Vom 8. August 2000 (Stand 1. Januar 2007)
+Vom 8. August 2000 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
@@ -24,7 +24,7 @@ Schutzgebiet
 1
 Das Gebiet «Andil», Liesberg, bestehend aus den Parzellen Nr. 1789, 1790,
 1792, 1794, 1795, 1797 - 1799, 1803 - 1805, 1841 - 1848, 1850 - 1857, 1859,
-1862 - 1865, 1867 - 1880, 1884 - 1888, 1890 - 1894, 2799, 2955, sowie Teilflä chen von Parzellen Nr. 1898 und 1899, wird als Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+1862 - 1865, 1867 - 1880, 1884 - 1888, 1890 - 1894, 2799, 2955, sowie Teilflächen von Parzellen Nr. 1898 und 1899, wird als Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
 2
 Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
 der kantonalen Naturschutzfachstelle eingesehen werden kann.
@@ -78,8 +78,9 @@ Verboten sind insbesondere:
 a.
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
 jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
+*
 b.
-Campieren, Lagern in Gruppen, Modellfliegen oder Klettern;
+Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 c.
 Durchführen von sportlichen Veranstaltungen oder Schiessübungen;
 d.
@@ -108,9 +109,6 @@ soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan.
 4
 Die Weiterführung der bestehenden Deponie gemäss den rechtskräftigen Bewilligungen sowie der Unterhalt der bestehenden Wege bleiben gewährleistet.
-5
-Nutzung und Unterhalt des bestehenden Gebäudes auf Parzelle Nr. 2799
-bleiben im bisherigen Rahmen gewährleistet.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1317
@@ -118,6 +116,14 @@ GS 33.1317
 3
 
 790.404
+
+Nutzung und Unterhalt des bestehenden Gebäudes auf Parzelle Nr. 2799
+bleiben im bisherigen Rahmen gewährleistet.
+6
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
+5
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -148,9 +154,6 @@ Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
 des naturnahen Waldbaus.
 2
 Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
-
 2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -160,6 +163,9 @@ GS 33.1317
 4
 
 790.404
+
+Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
+3
 
 § 7
 Jagd
@@ -225,6 +231,26 @@ geändert
 
 GS 35.1119
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. b.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 6
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1317
@@ -233,7 +259,7 @@ GS 33.1317
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -253,6 +279,26 @@ Erlass
 Erstfassung
 
 GS 33.1317
+
+§ 3 Abs. 2, Bst. b.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 6
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
