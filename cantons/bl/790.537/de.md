@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.537"
 title: "Verordnung über das Naturschutzgebiet «Eileten-Dumberg», Arisdorf"
 lang: "de"
-version: "2021-12-16"
-source: "https://www.lexfind.ch/tolv/237786/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33667"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Eileten-Dumberg», Arisdorf
-Vom 16. November 2021 (Stand 16. Dezember 2021)
+Vom 16. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -86,8 +86,7 @@ das Verlassen der Wege im Bereich der Totalwaldreservatsflächen und
 der Altholzinsel;
 f.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
-g.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+g. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 h.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -105,8 +104,7 @@ das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
 m. das Erstellen neuer Wald- und Maschinenwege.
 2
 Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
+
 2) SGS 570
 3) SR 921.0
 
@@ -118,10 +116,16 @@ GS 2021.096
 
 790.537
 
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
+4
 Nutzung und Unterhalt der bestehenden Wege, Bauten und Anlagen bleiben
 unter Beachtung der Schutzziele im bisherigen Rahmen gewährleistet. Die
 Rechte der Grundeigentümerschaft bezüglich Eigengebrauchs bleiben unter
 Beachtung der Schutzziele im bisherigen Rahmen gewährleistet.
+4bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 5
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald beider Basel
@@ -129,7 +133,7 @@ und der Grundeigentümerschaft vorgenommen werden.
 6
 Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
 Schutzbestimmungen bewilligen.
-4
+3
 
 § 4
 Bewilligungen
@@ -212,8 +216,8 @@ GS 2021.096
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -232,6 +236,26 @@ Erlass
 Erstfassung
 
 GS 2021.096
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 4bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -241,10 +265,10 @@ GS 2021.096
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -261,6 +285,26 @@ Erlass
 Erstfassung
 
 GS 2021.096
+
+§ 3 Abs. 1, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 4bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
