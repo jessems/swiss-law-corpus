@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.465"
 title: "Verordnung über das Naturschutzgebiet «Ermitage-Chilchholz», Arlesheim"
 lang: "de"
-version: "2015-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.465/versions/1145/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.465/versions/4145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4064"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Ermitage-Chilchholz», Arlesheim
 
-Vom 31.10.2006 (Stand 01.03.2015)
+Vom 31.10.2006 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -58,7 +58,7 @@ beschliesst:
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese im Parkpflegekonzept, im Nutzungs- und Pflegeplan oder im Nutz- und Schutzkonzept für das Waldnaturschutzgebiet nicht vorgesehen sind;
 - b. Freizeitaktivitäten mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächigen Störungen oder Schädigungen von Standorten geschützter Arten, oder solche, die gebietsspezifische Naturwerte gefährden;
 - c. Durchführen von nicht bewilligten Veranstaltungen;
-- d. Campieren oder Modellfliegen;
+- d. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - e. Lagern in Gruppen oder Entfachen von Feuer ausserhalb der bezeichneten Feuerstellen gemäss Konzept Natur, Erholung und Sport;
 - f. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - g. Verlassen der erlaubten Wege in den naturschützerisch empfindlichen Sperrgebieten und Wildruhegebieten gemäss Konzept Natur, Erholung und Sport;
@@ -71,6 +71,8 @@ beschliesst:
 - n. Nutzung der Gewässer als Fischaufzuchtgewässer.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Parkpflegekonzept, Pflege- und Nutzungsplan sowie Nutz- und Schutzkonzept für das Waldnaturschutzgebiet.
+
+<sup>3<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. d bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>4</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
@@ -153,6 +155,8 @@ GS 35.1016
 | 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. p. | geändert | GS 2015.007 |
 | 03.02.2015 | 01.03.2015 | § 2 Abs. 1, Bst. q. | eingefügt | GS 2015.007 |
 | 03.02.2015 | 01.03.2015 | § 4 Abs. 3 | geändert | GS 2015.007 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. d. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 3<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -170,6 +174,8 @@ GS 35.1016
 | § 2 Abs. 1, Bst. o. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
 | § 2 Abs. 1, Bst. p. | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
 | § 2 Abs. 1, Bst. q. | 03.02.2015 | 01.03.2015 | eingefügt | GS 2015.007 |
+| § 3 Abs. 2, Bst. d. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 3<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 4 Abs. 3 | 03.02.2015 | 01.03.2015 | geändert | GS 2015.007 |
 
 [^1]: SGS 790, GS 31.59
