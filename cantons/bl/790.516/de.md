@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.516"
 title: "Verordnung über das Naturschutzgebiet «Bilsteinflue-Nünbrunnen», Langenbruck und Waldenburg"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.516/versions/795/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.516/versions/4207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3968"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Bilsteinflue-Nünbrunnen», Langenbruck und Waldenburg
 
-Vom 11.12.2012 (Stand 01.01.2013)
+Vom 11.12.2012 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -49,7 +49,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - b. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
 - c. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen im Wald;
 - d. Durchführen von Veranstaltungen in der Naturwaldfläche;
-- e. Campieren oder Modellfliegen;
+- e. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - f. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - g. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - h. Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
@@ -63,13 +63,15 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 <sup>4</sup> Nutzung und Unterhalt der bestehenden Wege, Bauten und Anlagen im bisherigen Rahmen sowie die Rechte der Grundeigentümer bezüglich Eigengebrauchs bleiben gewährleistet.
 
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. e bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle, des Amtes für Wald und der Grundeigentümerin vorgenommen werden.
 
 <sup>6</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
 ###### § 4 Bewilligungen
 
-<sup>1</sup> Alle Veranstaltungen im Wald ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen im Wald unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
 
 <sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig.
 
@@ -128,12 +130,18 @@ GS 37.1201
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 11.12.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1201 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. e. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.12.2012 | 01.01.2013 | Erstfassung | GS 37.1201 |
+| § 3 Abs. 2, Bst. e. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 33.486, SGS 570
