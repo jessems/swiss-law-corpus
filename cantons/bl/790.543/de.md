@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.543"
 title: "Verordnung über das Naturschutzgebiet «Liesbergweid-Tannig», Liesberg"
 lang: "de"
-version: "2021-12-18"
-source: "https://www.lexfind.ch/tolv/248891/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Liesbergweid-Tannig»,
 Liesberg
-Vom 30. November 2021 (Stand 18. Dezember 2021)
+Vom 30. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -79,8 +79,9 @@ d.
 das Durchführen von Veranstaltungen jeglicher Art;
 e.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
+*
 f.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 g.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -115,6 +116,10 @@ GS 2022.006
 Als Ausnahme vom Veranstaltungsverbot gemäss § 3 Abs. 1 Bst. d können
 im Zeitraum von November bis Februar im ganzen Schutzgebiet innerhalb von
 3 Jahren maximal 2 bewilligungspflichtige Orientierungsläufe von hohem öffentlichem Interesse (nationaler OL, Weltcup OL u. ä.) im Rahmen einer Veranstaltungsbewilligung freigegeben werden.
+6bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. f bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 7
 Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
 Schutzbestimmungen bewilligen.
@@ -143,8 +148,6 @@ Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 2) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -154,6 +157,9 @@ GS 2022.006
 4
 
 790.543
+
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+2
 
 § 6
 Waldareal
@@ -185,8 +191,8 @@ GS 2022.006
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -205,6 +211,26 @@ Erlass
 Erstfassung
 
 GS 2022.006
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. f.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 6bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -214,10 +240,10 @@ GS 2022.006
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -234,6 +260,26 @@ Erlass
 Erstfassung
 
 GS 2022.006
+
+§ 3 Abs. 1, Bst. f.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 6bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
