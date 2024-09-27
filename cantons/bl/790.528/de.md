@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.528"
 title: "Verordnung über das Naturschutzgebiet «Schafmatt», Oltingen"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/248831/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4156"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Schafmatt», Oltingen
-Vom 19. September 2017 (Stand 1. Oktober 2017)
+Vom 19. September 2017 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -81,8 +81,10 @@ f.
 Campieren sowie unbewilligtes Entfachen von Feuer;
 g.
 Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
+*
 h.
-Befliegen mit Modellflugzeugen oder Drohnen;
+Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen;
 i.
 Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 j.
@@ -102,11 +104,10 @@ der Gasleitung bleiben unter Beachtung der Schutzziele gewährleistet.
 Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch sowie
 Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde
 bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
-6
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-7
-Die kantonale Naturschutzfachstelle kann in begründeten Fällen weitere Ausnahmen von den Schutzbestimmungen bewilligen.
+5bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. h bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -115,6 +116,12 @@ GS 2017.050
 3
 
 790.528
+
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+7
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen weitere Ausnahmen von den Schutzbestimmungen bewilligen.
+6
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -142,11 +149,6 @@ gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
-2
-Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
-verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
-Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
-durchführen zu lassen.
 
 2) SGS 790
 
@@ -154,30 +156,15 @@ durchführen zu lassen.
 
 GS 2017.050
 
-790.528
-
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+790.528
 
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-19.09.2017
-
-01.10.2017
-
-Erlass
-
-Erstfassung
-
-GS 2017.050
+Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
+verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
+Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
+durchführen zu lassen.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -187,10 +174,59 @@ GS 2017.050
 
 5
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+19.09.2017
+
+01.10.2017
+
+Erlass
+
+Erstfassung
+
+GS 2017.050
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. h.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5bis
+
+eingefügt
+
+GS 2024.057
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.050
+
+790.528
+
+6
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -207,6 +243,26 @@ Erlass
 Erstfassung
 
 GS 2017.050
+
+§ 3 Abs. 2, Bst. h.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
