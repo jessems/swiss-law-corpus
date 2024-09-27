@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.424"
 title: "Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/222331/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4013"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Fröschenegg», Muttenz
-Vom 15. Dezember 1998 (Stand 1. Januar 2007)
+Vom 15. Dezember 1998 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
@@ -75,11 +75,16 @@ g.
 Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
 h.
 Erstellen neuer Wald- und Maschinenwege;
-i.
-Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht
-vorgesehen ist.
+i. * Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht
+vorgesehen ist;
+j. * Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen.
 3
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutzungsund Pflegekonzept.
+4
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. j bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 2
 
 § 4
@@ -96,13 +101,7 @@ kantonalen Naturschutzfachstelle und dem Forstamt gemeinsam erarbeitete
 Pflege- und Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
 Das Pflege- und Nutzungskonzept ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
-5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden.
-§ 5
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
 2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -113,9 +112,16 @@ GS 33.473
 
 790.424
 
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-2
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden.
+5
 
+§ 5
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 6
 Waldareal
 1
@@ -145,6 +151,15 @@ Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
 Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.473
+
+4
+
+790.424
+
 § 10
 Inkrafttreten
 1
@@ -156,7 +171,7 @@ GS 33.473
 
 790.424
 
-4
+5
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -189,15 +204,45 @@ geändert
 
 GS 35.1119
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. i.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. j.
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 4
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.473
 
 790.424
 
-5
+6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -217,6 +262,36 @@ Erlass
 Erstfassung
 
 GS 33.473
+
+§ 3 Abs. 2, Bst. i.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 2, Bst. j.
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
+
+§ 3 Abs. 4
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
