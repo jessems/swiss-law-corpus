@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.448"
 title: "Verordnung über das Naturschutzgebiet «Wischberg», Ormalingen und Rothenfluh"
 lang: "de"
-version: "2010-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.448/versions/723/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.448/versions/4077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3996"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Wischberg», Ormalingen und Rothenfluh
 
-Vom 23.01.2001 (Stand 01.04.2010)
+Vom 23.01.2001 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -44,7 +44,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>2</sup> Verboten sind insbesondere:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen sind;
-- b. Campieren, Lagern in Gruppen oder Modellfliegen;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - c. Durchführen von sportlichen Veranstaltungen abseits der erlaubten Wege;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Verlassen der erlaubten Wege, Laufen lassen von Hunden sowie Reiten oder Befahren mit Mountainbikes abseits der erlaubten Wege;
@@ -64,6 +64,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>5</sup> Nutzung und Rekultivierung der Grube «Delleren» bleiben im Rahmen des Abbau-Konzeptes und den rechtskräftigen Bewilligungen gemäss gewährleistet.
 
 <sup>6</sup> Das Schneiden von Buchs-Sträuchern zu Dekorationszwecken bleibt im bisherigen, ortsüblichen Rahmen gewährleistet. Die Bewilligung dazu ist beim Revierförster oder beim Waldchef der Bürgergemeinde einzuholen.
+
+<sup>7</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -123,6 +125,8 @@ GS 34.0017
 | 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
 | 16.03.2010 | 01.04.2010 | § 1 | totalrevidiert | GS 37.39 |
 | 16.03.2010 | 01.04.2010 | § 2 Abs. 1, Bst. i. | geändert | GS 37.39 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 7 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -131,6 +135,8 @@ GS 34.0017
 | Erlass | 23.01.2001 | 01.03.2001 | Erstfassung | GS 34.0017 |
 | § 1 | 16.03.2010 | 01.04.2010 | totalrevidiert | GS 37.39 |
 | § 2 Abs. 1, Bst. i. | 16.03.2010 | 01.04.2010 | geändert | GS 37.39 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 7 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: GS 31.59, SGS 790
