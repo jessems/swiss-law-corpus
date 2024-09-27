@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.481"
 title: "Verordnung über das Naturschutzgebiet «Eital-Summerholden», Tecknau und Wenslingen"
 lang: "de"
-version: "2010-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.481/versions/1365/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.481/versions/4161/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4111"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Eital-Summerholden», Tecknau und Wenslingen
 
-Vom 01.12.2009 (Stand 01.01.2010)
+Vom 01.12.2009 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -50,7 +50,7 @@ beschliesst:
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen sind;
 - b. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten geschützter Arten;
 - c. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen;
-- d. Campieren oder Modellfliegen;
+- d. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - e. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - f. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - g. Klettern sowie Verlassen der bestehenden Wege in den Fels- und Felsfuss-Bereichen;
@@ -65,13 +65,15 @@ beschliesst:
 
 <sup>4</sup> Das Eisklettern ist unter Beachtung der Schutzziele im bisherigen Rahmen erlaubt.
 
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. d bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
 <sup>6</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
 ###### § 4 Bewilligungen
 
-<sup>1</sup> Alle Veranstaltungen ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
 
 <sup>2</sup> Veranstaltungen abseits der erlaubten Wege können nur in der Zeit zwischen Anfang August und Ende Februar bewilligt werden. Für die Erforschung der Höhlen ist eine Bewilligung der Kantonsarchäologie erforderlich.
 
@@ -132,12 +134,18 @@ GS 36.1260
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 01.12.2009 | 01.01.2010 | Erlass | Erstfassung | GS 36.1260 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. d. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 01.12.2009 | 01.01.2010 | Erstfassung | GS 36.1260 |
+| § 3 Abs. 2, Bst. d. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 570, GS 33.0486
