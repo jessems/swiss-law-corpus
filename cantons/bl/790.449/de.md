@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.449"
 title: "Verordnung über das Naturschutzgebiet «Zangenweidli», Gelterkinden"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.449/versions/724/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.449/versions/4078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4025"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Zangenweidli», Gelterkinden
 
-Vom 16.10.2001 (Stand 01.01.2007)
+Vom 16.10.2001 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -51,9 +51,12 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - h. Befahren ohne Berechtigung;
 - i. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
 - j. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- k. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind.
+- k. \* Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind;
+- l. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. l bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -113,12 +116,18 @@ GS 34.0321
 |---|---|---|---|---|
 | 16.10.2001 | 15.11.2001 | Erlass | Erstfassung | GS 34.0321 |
 | 19.12.2006 | 01.01.2007 | § 10 Abs. 1 | geändert | GS 35.1119 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. l. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.10.2001 | 15.11.2001 | Erstfassung | GS 34.0321 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. l. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 10 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: GS 31.59, SGS 790
