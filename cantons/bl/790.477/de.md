@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.477"
 title: "Verordnung über das Naturschutzgebiet «Dittinger Weide und Dittinger Wald», Dittingen"
 lang: "de"
-version: "2009-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.477/versions/1295/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.477/versions/4157/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Dittinger Weide und Dittinger Wald», Dittingen
 
-Vom 27.01.2009 (Stand 01.03.2009)
+Vom 27.01.2009 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -54,7 +54,7 @@ beschliesst:
 - b. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten geschützter Arten;
 - c. Durchführen von nicht bewilligten Veranstaltungen im Wald mit mehr als 50 Personen;
 - d. Durchführen von Veranstaltungen auf der Magerweide;
-- e. Campieren, Modellfliegen sowie Klettern ausserhalb der erlaubten Kletterstandorte;
+- e. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern ausserhalb der erlaubten Kletterstandorte;
 - f. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - g. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - h. Verlassen der erlaubten Wege auf der Magerweide;
@@ -70,6 +70,8 @@ beschliesst:
 <sup>4</sup> Der Unterhalt bestehender Wege, Bauten und Anlagen sowie die Rechte der Grundeigentümer und Bewirtschafter bezüglich Eigengebrauch bleiben gewährleistet.
 
 <sup>5</sup> Die Durchführung von OL-Veranstaltungen auf der Magerweide kann während des Winterhalbjahres bewilligt werden, sofern keine wertvollen Magerweiden-Bereiche tangiert werden und zum Zeitpunkt des Anlasses eine mindestens 10 cm dicke Schneedecke liegt.
+
+<sup>5<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. e bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>6</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
@@ -130,12 +132,16 @@ GS 36.0931
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 27.01.2009 | 01.03.2009 | Erlass | Erstfassung | GS 36.0931 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. e. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 27.01.2009 | 01.03.2009 | Erstfassung | GS 36.0931 |
+| § 3 Abs. 2, Bst. e. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
