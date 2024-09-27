@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.478"
 title: "Verordnung über das Naturschutzgebiet «Bogental-Geitenberg», Lauwil"
 lang: "de"
-version: "2009-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.478/versions/1355/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.478/versions/4158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4113"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Bogental-Geitenberg», Lauwil
 
-Vom 10.03.2009 (Stand 01.04.2009)
+Vom 10.03.2009 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -57,7 +57,7 @@ beschliesst:
 - b. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten geschützter Arten;
 - c. Durchführen von nicht bewilligten Veranstaltungen;
 - d. Campieren ohne Bewilligung;
-- e. Modellfliegen, Starten für Gleitschirmflüge oder Klettern;
+- e. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Starten für Gleitschirmflüge sowie Klettern;
 - f. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - g. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - h. Laufenlassen von Hunden;
@@ -73,6 +73,8 @@ beschliesst:
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept bzw. Pflege- und Nutzungsplänen. Der Unterhalt bestehender Wege bleibt gewährleistet.
 
 <sup>4</sup> Die Nutzung und der Unterhalt der bestehenden Gebäude im bisherigen Rahmen, die Rechte der Grundeigentümer und Bewirtschafter bezüglich Eigengebrauch sowie das Betreten der Naturwaldfläche «Geitenberg» durch die Grundeigentümer, Bewirtschafter und zuständigen kantonalen Fachstellen bleiben gewährleistet. Landwirtschaftliche Bauten unterliegen dem ordentlichen Bewilligungsverfahren.
+
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. e bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
@@ -157,12 +159,16 @@ GS 36.0966
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.03.2009 | 01.04.2009 | Erlass | Erstfassung | GS 36.0966 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. e. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.03.2009 | 01.04.2009 | Erstfassung | GS 36.0966 |
+| § 3 Abs. 2, Bst. e. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 570, GS 34.486
