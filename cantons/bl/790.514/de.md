@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.514"
 title: "Verordnung über das Naturschutzgebiet «Schlossberg», Burg"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.514/versions/793/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.514/versions/4205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Schlossberg», Burg
 
-Vom 20.11.2012 (Stand 01.01.2013)
+Vom 20.11.2012 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -50,7 +50,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - h. Radfahren, Biken und Reiten;
 - i. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
 - j. Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen sowie Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
-- k. Erstellen neuer Wald-, Maschinen- und Fusswege.
+- k. \* Erstellen neuer Wald-, Maschinen- und Fusswege;
+- l. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Bekämpfung von fremdländischen Problemarten.
 
@@ -58,13 +59,15 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 <sup>5</sup> Das Bouldern bleibt auf eigene Gefahr und auf eigenes Risiko an dem im Kletterführer Basler Jura «Fluebible» von 1997 als «Schlossgrotte» bezeichneten Standort im bisherigen Umfang weiterhin gewährleistet.
 
+<sup>5<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. l bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 <sup>6</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle, des Amtes für Wald und des Grundeigentümers vorgenommen werden.
 
 <sup>7</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
 ###### § 4 Bewilligungen
 
-<sup>1</sup> Alle Veranstaltungen ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
 
 <sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig.
 
@@ -119,12 +122,20 @@ GS 37.1122
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 20.11.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1122 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. l. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 20.11.2012 | 01.01.2013 | Erstfassung | GS 37.1122 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. l. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 5<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 31.59, SGS 790
