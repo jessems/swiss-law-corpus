@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.432"
 title: "Verordnung über das Naturschutzgebiet «Rutenrain», Diegten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/246817/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/247701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3981"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Rutenrain», Diegten
-Vom 17. August 1999 (Stand 1. Januar 2007)
+Vom 17. August 1999 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -61,10 +61,10 @@ GS 33.0758
 
 790.432
 
-b.
+b. *
 
-Campieren, Lagern in Gruppen, Modellfliegen sowie Durchführen von
-sportlichen Veranstaltungen;
+Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen,
+Durchführen von sportlichen Veranstaltungen;
 c.
 Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 d.
@@ -83,6 +83,10 @@ Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungsund Pflegeplan 
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan.
 4
 Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+5
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 § 4
 Aufsicht, Pflege und Unterhalt
 1
@@ -99,11 +103,7 @@ Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen
 und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
 5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-§ 5
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
 2) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -114,9 +114,13 @@ GS 33.0758
 
 790.432
 
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+§ 5
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 6
 Waldareal
 1
@@ -150,7 +154,6 @@ Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0758
@@ -190,6 +193,26 @@ geändert
 
 GS 35.1119
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, lit. b.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0758
@@ -218,6 +241,26 @@ Erlass
 Erstfassung
 
 GS 33.0758
+
+§ 3 Abs. 2, lit. b.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
