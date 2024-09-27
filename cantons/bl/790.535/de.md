@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.535"
 title: "Verordnung über das Naturschutzgebiet «Hümpeli», Füllinsdorf"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/237783/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Hümpeli», Füllinsdorf
-Vom 2. November 2021 (Stand 1. Dezember 2021)
+Vom 2. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -76,8 +76,7 @@ e.
 das Durchführen von Veranstaltungen jeglicher Art abseits der Wege;
 f.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
-g.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+g. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 h.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -104,7 +103,6 @@ Beachtung der Schutzziele im bisherigen Rahmen gewährleistet.
 5
 Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. e ist die Querung des Naturschutzgebiets in einem Korridor ausschliesslich für regionale und nationale
 Orientierungsläufe mit maximal 1 Anlass pro Jahr und total 2 Anlässen innerhalb von 3 Jahren im Rahmen einer Veranstaltungsbewilligung gewährleistet.
-
 2) SGS 570
 3) SR 921.0
 
@@ -116,21 +114,23 @@ GS 2021.090
 
 790.535
 
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
+6
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald beider Basel
 und der Grundeigentümerschaft vorgenommen werden.
 7
 Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
 Schutzbestimmungen bewilligen.
-6
+5bis
 
 § 4
 Bewilligungen
 1
-Alle Veranstaltungen im Wald ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden,
-soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen.
-Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen
-Bestimmungen.
+Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt
+werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. *
 2
 Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
 wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
@@ -147,16 +147,6 @@ Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
 2
 Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
 übertragen werden.
-3
-Das Nutz- und Schutzkonzept für die Wald-Naturschutzgebiete Füllinsdorf
-vom 28. August 2020 und die zugehörige Berechnung der Abgeltungen bilden
-die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. Die
-Schutzziele sind nach 25 Jahren von der kantonalen Naturschutzfachstelle und
-dem Amt für Wald gemeinsam mit der Grundeigentümerschaft zu überprüfen
-und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist
-die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die
-nächste Periode zu entrichten. Für die Reservatsfläche mit Nutzungsverzicht
-(Totalwaldreservat) gelten die Schutzziele mindestens 50 Jahre.
 
 4) SGS 790
 
@@ -168,8 +158,18 @@ GS 2021.090
 
 790.535
 
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+Das Nutz- und Schutzkonzept für die Wald-Naturschutzgebiete Füllinsdorf
+vom 28. August 2020 und die zugehörige Berechnung der Abgeltungen bilden
+die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. Die
+Schutzziele sind nach 25 Jahren von der kantonalen Naturschutzfachstelle und
+dem Amt für Wald gemeinsam mit der Grundeigentümerschaft zu überprüfen
+und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist
+die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die
+nächste Periode zu entrichten. Für die Reservatsfläche mit Nutzungsverzicht
+(Totalwaldreservat) gelten die Schutzziele mindestens 50 Jahre.
 4
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+3
 
 § 6
 Haftung
@@ -199,7 +199,6 @@ Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle 
 verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
 Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
 durchführen zu lassen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.090
@@ -208,8 +207,8 @@ GS 2021.090
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -228,6 +227,36 @@ Erlass
 Erstfassung
 
 GS 2021.090
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5bis
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -237,10 +266,10 @@ GS 2021.090
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -257,6 +286,36 @@ Erlass
 Erstfassung
 
 GS 2021.090
+
+§ 3 Abs. 1, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
+
+§ 4 Abs. 1
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
