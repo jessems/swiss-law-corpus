@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.453"
 title: "Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.453/versions/1126/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.453/versions/4133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3985"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil
 
-Vom 15.01.2002 (Stand 01.01.2015)
+Vom 15.01.2002 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -56,7 +56,7 @@ beschliesst:
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Laufen lassen von Hunden;
 - f. Reiten oder Befahren des Gebietes abseits der erlaubten Wege;
-- g. Starten oder Landen für Gleitschirmflüge sowie Modellfliegen;
+- g. \* Starten oder Landen für Gleitschirmflüge, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - h. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - i. Befahren mit Motorfahrzeugen ohne Berechtigung;
 - j. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln auf den Magerwiesen und -weiden;
@@ -66,6 +66,8 @@ beschliesst:
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege sowie die Untersuchung und Restaurierung archäologischer Stätten durch die Kantonsarchäologie bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
 <sup>4</sup> Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -130,6 +132,8 @@ GS 34.0420
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014.131 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2014.131 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 3 | aufgehoben | GS 2014.131 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -140,6 +144,8 @@ GS 34.0420
 | § 1 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.131 |
 | § 1 Abs. 2 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.131 |
 | § 1 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014.131 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: GS 31.59, SGS 790
