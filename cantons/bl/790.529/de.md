@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.529"
 title: "Verordnung über das Naturschutzgebiet «Blüemlisalp», Waldenburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/248834/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4160"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Blüemlisalp», Waldenburg
-Vom 12. Dezember 2017 (Stand 1. Januar 2018)
+Vom 12. Dezember 2017 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -76,8 +76,8 @@ e.
 Campieren sowie unbewilligtes Entfachen von Feuer;
 f.
 Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
-g.
-Befliegen mit Modellflugzeugen oder Drohnen;
+g. * Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen;
 h.
 Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 i.
@@ -96,11 +96,10 @@ Grundeigentümer bezüglich Eigengebrauch, Nutzung und Unterhalt der beiden
 bestehenden Kleinbauten (Freizeithäuser mit Gartenumgebung) sowie der
 Grundwasserfassung und Bodeneingriffe zur Dokumentation archäologischer
 Befunde.
-5
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-6
-Die kantonale Naturschutzfachstelle kann in begründeten Fällen weitere Ausnahmen von den Schutzbestimmungen bewilligen.
+4bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.073
@@ -108,6 +107,12 @@ GS 2017.073
 3
 
 790.529
+
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+6
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen weitere Ausnahmen von den Schutzbestimmungen bewilligen.
+5
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -137,11 +142,6 @@ gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
-2
-Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
-verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
-Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
-durchführen zu lassen.
 
 2) SGS 790
 
@@ -149,30 +149,15 @@ durchführen zu lassen.
 
 GS 2017.073
 
-790.529
-
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+790.529
 
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.12.2017
-
-01.01.2018
-
-Erlass
-
-Erstfassung
-
-GS 2017.073
+Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
+verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
+Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
+durchführen zu lassen.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -182,10 +167,59 @@ GS 2017.073
 
 5
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+12.12.2017
+
+01.01.2018
+
+Erlass
+
+Erstfassung
+
+GS 2017.073
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 4bis
+
+eingefügt
+
+GS 2024.057
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.073
+
+790.529
+
+6
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -202,6 +236,26 @@ Erlass
 Erstfassung
 
 GS 2017.073
+
+§ 3 Abs. 2, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 4bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
