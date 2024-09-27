@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.454"
 title: "Verordnung über das Naturschutzgebiet «Riedberg-Stierenberg», Bretzwil"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.454/versions/1127/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.454/versions/4134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3932"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Riedberg-Stierenberg», Bretzwil
 
-Vom 15.01.2002 (Stand 01.01.2015)
+Vom 15.01.2002 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -53,7 +53,7 @@ beschliesst:
 - c. Durchführen von nicht bewilligten Veranstaltungen;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Verlassen der erlaubten Wege in den Fels- und Felsfuss-Bereichen;
-- f. Laufen lassen von Hunden oder Modellfliegen;
+- f. \* Laufen lassen von Hunden, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - g. Reiten oder Befahren des Gebietes abseits der erlaubten Wege;
 - h. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - i. Befahren mit Motorfahrzeugen ohne Berechtigung;
@@ -62,6 +62,8 @@ beschliesst:
 - l. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. f bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -127,6 +129,8 @@ GS 34.0424
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014.132 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2014.132 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 3 | aufgehoben | GS 2014.132 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. f. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -137,6 +141,8 @@ GS 34.0424
 | § 1 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.132 |
 | § 1 Abs. 2 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.132 |
 | § 1 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014.132 |
+| § 3 Abs. 2, Bst. f. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 10 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: SGS 790, GS 31.59
