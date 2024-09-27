@@ -3,307 +3,128 @@ jurisdiction: "BL"
 number: "790.420"
 title: "Verordnung über das Naturschutzgebiet «Eichen», Bretzwil"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/222146/de"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.420/versions/4047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3936"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 790.420
 
-Verordnung
-über das Naturschutzgebiet «Eichen», Bretzwil
-Vom 16. Juni 1998 (Stand 1. Oktober 2014)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz
-beschliesst:
-§ 1*
-Schutzgebiet
-1
-Das Naturschutzgebiet «Eichen», Gemeinde Bretzwil, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus einer Teilfläche der Parzelle Nr. 1364 des Grundbuchs Bretzwil.
-2
-Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
-auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
-Die Gesamtfläche des Naturschutzgebiets beträgt 12.06 ha.
-§ 2
-Schutzziel
-1
-Für das Naturschutzgebiet gelten folgende Schutzziele:
-a.
-Erhaltung und Förderung der ungedüngten Magerwiesen, insbesondere
-der Pfeifengraswiese, mit ihren charakteristischen Lebensgemeinschaften;
-b.
-Förderung blumenreicher, extensiv genutzter Glatthaferwiesen;
-c.
-Erhaltung der kleinräumig gegliederten Landschaft mit Hecken und Feldgehölzen;
-d.
-Erhaltung und Förderung der Hecken und Feldgehölze mit ihren charakteristischen Lebensgemeinschaften sowie als Wildeinstände;
-e.
-Erhaltung der Lesesteinhaufen als Kulturelemente sowie als Lebensräume für Reptilien und andere Kleintiere;
-f.
-Förderung von stufig aufgebauten Gehölzrändern;
-g.
-Förderung von lichtliebenden und von seltenen Arten, insbesondere Orchideen und Reptilien.
+Verordnung<br>über das Naturschutzgebiet «Eichen», Bretzwil
 
-1) GS 31.59, SGS 790
+Vom 16.06.1998 (Stand 28.09.2024)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz beschliesst:
 
-GS 33.202
+###### § 1 \* Schutzgebiet
 
-2
+<sup>1</sup> Das Naturschutzgebiet «Eichen», Gemeinde Bretzwil, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus einer Teilfläche der Parzelle Nr. 1364 des Grundbuchs Bretzwil.
 
-790.420
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 12.06 ha.
 
-§ 3
-Schutzmassnahmen
-1
-Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
-Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-2
-Verboten sind insbesondere:
-a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen, sofern diese nicht im Nutzungs- und Pflegeplan vorgesehen sind;
-b.
-Entfachen von Feuer ohne Bewilligung;
-c.
-Campieren, Lagern in Gruppen, Modellfliegen sowie Durchführen von
-sportlichen Veranstaltungen;
-d.
-Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-e.
-Verlassen der Wege, Laufenlassen von Hunden oder Reiten abseits der
-Wege;
-f.
-Verwenden von chemischen Schädlingsbekämpfungsmitteln sowie Ausbringen von Düngemitteln auf Magerwiesen, Magerweiden, an Gewässerufern, an Hecken und an Waldrändern;
-g.
-Befahren mit Motorfahrzeugen ohne Berechtigung oder mit Mountainbikes abseits der Wege;
-h.
-Pflücken, Ausgraben oder Ansiedeln von Pflanzen, Sammeln von Pilzen
-sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-i.
-Erstellen neuer Wege oder Teeren bestehender Feldwege;
-j.
-Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neupflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
-sofern dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan.
-4
-Der Unterhalt bestehender Wege bleibt gewährleistet.
-§ 4
-Aufsicht, Pflege und Unterhalt
-1
-Aufsicht, Pflege und Unterhalt obliegen der Grundeigentümerin in Zusammenarbeit mit der kantonalen Naturschutzfachstelle.
-2
-Die Grundeigentümerin kann Pflege und Aufsicht auch geeigneten Dritten
-übertragen.
+###### § 2 Schutzziel
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
 
-GS 33.202
+- a. Erhaltung und Förderung der ungedüngten Magerwiesen, insbesondere der Pfeifengraswiese, mit ihren charakteristischen Lebensgemeinschaften;
+- b. Förderung blumenreicher, extensiv genutzter Glatthaferwiesen;
+- c. Erhaltung der kleinräumig gegliederten Landschaft mit Hecken und Feldgehölzen;
+- d. Erhaltung und Förderung der Hecken und Feldgehölze mit ihren charakteristischen Lebensgemeinschaften sowie als Wildeinstände;
+- e. Erhaltung der Lesesteinhaufen als Kulturelemente sowie als Lebensräume für Reptilien und andere Kleintiere;
+- f. Förderung von stufig aufgebauten Gehölzrändern;
+- g. Förderung von lichtliebenden und von seltenen Arten, insbesondere Orchideen und Reptilien.
 
-3
+###### § 3 Schutzmassnahmen
 
-790.420
+<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
 
-Der von der kantonalen Naturschutzfachstelle zusammen mit der Gemeinde
-erarbeitete Pflege- und Nutzungsplan vom 29. August 1997 sowie das Nutzund Schutzkonzept für die Wald-Naturschutzgebiete in der Gemeinde Bretzwil
-vom 30. Juni 2001 mit der dazugehörigen Abgeltungsberechnung bilden die
-Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. Die detaillierten Nutzungsauflagen sind im Offenland mit den Bewirtschaftern durch
-Bewirtschaftungsvereinbarungen verbindlich festzulegen. *
-4
-Der Pflege- und Nutzungsplan und das Nutz- und Schutzkonzept sind periodisch in Zusammenarbeit mit der Grundeigentümerin zu überprüfen und bei
-Bedarf in gegenseitigem Einvernehmen anzupassen. *
-5
-Holzhauerei- und Pflegearbeiten sind schonend und nur bei trockenen oder
-gefrorenen Bodenverhältnissen auszuführen.
-3
+<sup>2</sup> Verboten sind insbesondere:
 
-§ 5
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Nutzung und Pflege des Naturschutzgebietes sowie
-für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen des Naturschutzgebietes oder bei Gewässerverunreinigungen.
-§ 6
-Veränderungen im Schutzgebiet
-1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-§ 7
-Jagd
-1
-Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
-2
-Der Wildbestand ist so zu regulieren, dass sich die Waldungen ohne aufwendige Wildschutzmassnahmen natürlich verjüngen können.
-§ 8
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
-2
-Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist
-verfügen. Wird eine solche Anordnung nicht befolgt, so ist die Naturschutzfachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen, sofern diese nicht im Nutzungs- und Pflegeplan vorgesehen sind;
+- b. Entfachen von Feuer ohne Bewilligung;
+- c. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Durchführen von sportlichen Veranstaltungen;
+- d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+- e. Verlassen der Wege, Laufenlassen von Hunden oder Reiten abseits der Wege;
+- f. Verwenden von chemischen Schädlingsbekämpfungsmitteln sowie Ausbringen von Düngemitteln auf Magerwiesen, Magerweiden, an Gewässerufern, an Hecken und an Waldrändern;
+- g. Befahren mit Motorfahrzeugen ohne Berechtigung oder mit Mountainbikes abseits der Wege;
+- h. Pflücken, Ausgraben oder Ansiedeln von Pflanzen, Sammeln von Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
+- i. Erstellen neuer Wege oder Teeren bestehender Feldwege;
+- j. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neupflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, sofern dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan.
+
+<sup>4</sup> Der Unterhalt bestehender Wege bleibt gewährleistet.
+
+<sup>5</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. c bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
+###### § 4 Aufsicht, Pflege und Unterhalt
+
+<sup>1</sup> Aufsicht, Pflege und Unterhalt obliegen der Grundeigentümerin in Zusammenarbeit mit der kantonalen Naturschutzfachstelle.
+
+<sup>2</sup> Die Grundeigentümerin kann Pflege und Aufsicht auch geeigneten Dritten übertragen.
+
+<sup>3</sup> Der von der kantonalen Naturschutzfachstelle zusammen mit der Gemeinde erarbeitete Pflege- und Nutzungsplan vom 29. August 1997 sowie das Nutz- und Schutzkonzept für die Wald-Naturschutzgebiete in der Gemeinde Bretzwil vom 30. Juni 2001 mit der dazugehörigen Abgeltungsberechnung bilden die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets. Die detaillierten Nutzungsauflagen sind im Offenland mit den Bewirtschaftern durch Bewirtschaftungsvereinbarungen verbindlich festzulegen. \*
+
+<sup>4</sup> Der Pflege- und Nutzungsplan und das Nutz- und Schutzkonzept sind periodisch in Zusammenarbeit mit der Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. \*
+
+<sup>5</sup> Holzhauerei- und Pflegearbeiten sind schonend und nur bei trockenen oder gefrorenen Bodenverhältnissen auszuführen.
+
+###### § 5 Haftung
+
+<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Nutzung und Pflege des Naturschutzgebietes sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
+<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen des Naturschutzgebietes oder bei Gewässerverunreinigungen.
+
+###### § 6 Veränderungen im Schutzgebiet
+
+<sup>1</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+
+###### § 7 Jagd
+
+<sup>1</sup> Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
+
+<sup>2</sup> Der Wildbestand ist so zu regulieren, dass sich die Waldungen ohne aufwendige Wildschutzmassnahmen natürlich verjüngen können.
+
+###### § 8 Übertretungen
+
+<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. \*
+
+<sup>2</sup> Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die Naturschutzfachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+
+###### § 9 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Buchstabe b von § 1 der Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil vom 18. September 1979[^2] wird aufgehoben.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 1998 in Kraft.
 
 GS 33.202
 
-4
-
-790.420
-
-§ 9
-Aufhebung bisherigen Rechts
-1
-Buchstabe b von § 1 der Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil vom 18. September 19792) wird aufgehoben.
-§ 10
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 1998 in Kraft.
-
-2) GS 27.166, SGS 790.407
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.202
-
-790.420
-
-5
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-16.06.1998
-
-01.08.1998
-
-Erlass
-
-Erstfassung
-
-GS 33.202
-
-19.12.2006
-
-01.01.2007
-
-§ 8 Abs. 1
-
-geändert
-
-GS 35.1119
-
-16.09.2014
-
-01.10.2014
-
-§1
-
-totalrevidiert
-
-GS 2014.094
-
-16.09.2014
-
-01.10.2014
-
-§ 4 Abs. 3
-
-geändert
-
-GS 2014.094
-
-16.09.2014
-
-01.10.2014
-
-§ 4 Abs. 4
-
-geändert
-
-GS 2014.094
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.202
-
-790.420
-
-6
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-16.06.1998
-
-01.08.1998
-
-Erstfassung
-
-GS 33.202
-
-§1
-
-16.09.2014
-
-01.10.2014
-
-totalrevidiert
-
-GS 2014.094
-
-§ 4 Abs. 3
-
-16.09.2014
-
-01.10.2014
-
-geändert
-
-GS 2014.094
-
-§ 4 Abs. 4
-
-16.09.2014
-
-01.10.2014
-
-geändert
-
-GS 2014.094
-
-§ 8 Abs. 1
-
-19.12.2006
-
-01.01.2007
-
-geändert
-
-GS 35.1119
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.202
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 16.06.1998 | 01.08.1998 | Erlass | Erstfassung | GS 33.202 |
+| 19.12.2006 | 01.01.2007 | § 8 Abs. 1 | geändert | GS 35.1119 |
+| 16.09.2014 | 01.10.2014 | § 1 | totalrevidiert | GS 2014.094 |
+| 16.09.2014 | 01.10.2014 | § 4 Abs. 3 | geändert | GS 2014.094 |
+| 16.09.2014 | 01.10.2014 | § 4 Abs. 4 | geändert | GS 2014.094 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 16.06.1998 | 01.08.1998 | Erstfassung | GS 33.202 |
+| § 1 | 16.09.2014 | 01.10.2014 | totalrevidiert | GS 2014.094 |
+| § 3 Abs. 2, Bst. c. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 3 | 16.09.2014 | 01.10.2014 | geändert | GS 2014.094 |
+| § 4 Abs. 4 | 16.09.2014 | 01.10.2014 | geändert | GS 2014.094 |
+| § 8 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
+
+[^1]: GS 31.59, SGS 790
+[^2]: GS 27.166, SGS 790.407
