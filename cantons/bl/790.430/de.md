@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.430"
 title: "Verordnung über das Naturschutzgebiet «Chapfflüeli», Waldenburg"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/222160/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/247678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3963"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Chapfflüeli», Waldenburg
-Vom 5. Januar 1999 (Stand 1. April 2011)
+Vom 5. Januar 1999 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
 § 1*
 Schutzgebiet
@@ -62,8 +62,7 @@ Verboten sind insbesondere:
 a.
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
 jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-b.
-Campieren, Lagern in Gruppen, Modellfliegen oder Klettern;
+b. * Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 c.
 Durchführen von sportlichen Veranstaltungen;
 d.
@@ -80,6 +79,10 @@ i.
 Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungsund Pflegeplan nicht enthalten sind.
 3
 Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+4
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 2
 
 § 4
@@ -96,13 +99,7 @@ für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
 Der Pflege- und Nutzungsplan ist nach 25 Jahren von den beiden kantonalen
 Fachstellen gemeinsam mit der Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
-5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-§ 5
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
 2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -113,9 +110,16 @@ GS 33.0573
 
 790.430
 
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-2
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+5
 
+§ 5
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 6
 Waldareal
 1
@@ -141,10 +145,20 @@ Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0573
+
+4
+
+790.430
+
 Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
 Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+2
+
 § 10
 Inkrafttreten
 1
@@ -156,10 +170,10 @@ GS 33.0573
 
 790.430
 
-4
+5
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -199,18 +213,38 @@ totalrevidiert
 
 GS 37.0453
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, lit. b.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 4
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0573
 
 790.430
 
-5
+6
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -237,6 +271,26 @@ GS 33.0573
 totalrevidiert
 
 GS 37.0453
+
+§ 3 Abs. 2, lit. b.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 4
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
