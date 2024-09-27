@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.538"
 title: "Verordnung über das Naturschutzgebiet «Bärenfels», Arisdorf"
 lang: "de"
-version: "2021-12-16"
-source: "https://www.lexfind.ch/tolv/237787/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33668"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Bärenfels», Arisdorf
-Vom 16. November 2021 (Stand 16. Dezember 2021)
+Vom 16. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -93,8 +93,7 @@ e.
 das Verlassen der Wege im Bereich der Altholzinseln;
 f.
 das Campieren, Lagern in Gruppen sowie das Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
-g.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+g. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 h.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -110,7 +109,6 @@ l.
 das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen sowie
 das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
 m. das Erstellen neuer Wald- und Maschinenwege.
-
 2) SGS 570
 3) SR 921.0
 
@@ -134,6 +132,10 @@ Beachtung der Schutzziele im bisherigen Rahmen gewährleistet.
 Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. e werden im ganzen
 Schutzgebiet innerhalb von 3 Jahren maximal 2 bewilligungspflichtige Orientierungsläufe von hohem öffentlichem Interesse (nationaler OL, Weltcup OL, u.
 ä.) im Rahmen einer Veranstaltungsbewilligung gewährleistet.
+5bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 6
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald beider Basel
@@ -152,15 +154,6 @@ werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehe
 Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
 wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
 Basel zuständig.
-§ 5
-Aufsicht, Pflege und Unterhalt
-1
-Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der
-Einwohnergemeinde Arisdorf, dem Amt für Wald beider Basel, der Grundeigentümerschaft und den Bewirtschaftern für die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes über den Natur- und
-Landschaftsschutz vom 20. November 19914). Die verantwortlichen Stellen
-können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon
-Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
-4) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -170,6 +163,15 @@ GS 2021.112
 
 790.538
 
+§ 5
+Aufsicht, Pflege und Unterhalt
+1
+Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der
+Einwohnergemeinde Arisdorf, dem Amt für Wald beider Basel, der Grundeigentümerschaft und den Bewirtschaftern für die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes über den Natur- und
+Landschaftsschutz vom 20. November 19914). Die verantwortlichen Stellen
+können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon
+Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
+2
 Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
 übertragen werden.
 3
@@ -184,8 +186,6 @@ nächste Periode zu entrichten. Für die Reservatsflächen mit Nutzungsverzicht
 (Altholzinseln) gelten die Schutzziele mindestens 50 Jahre.
 4
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-2
-
 § 6
 Haftung
 1
@@ -202,13 +202,7 @@ Jagd
 1
 Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
 gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
-2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
-verjüngt werden können.
-§ 9
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+4) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -218,11 +212,19 @@ GS 2021.112
 
 790.538
 
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+2
+
+§ 9
+Übertretungen
+1
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+2
 Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
 verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
 Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
 durchführen zu lassen.
-2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -232,8 +234,8 @@ GS 2021.112
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -252,6 +254,26 @@ Erlass
 Erstfassung
 
 GS 2021.112
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -261,10 +283,10 @@ GS 2021.112
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -281,6 +303,26 @@ Erlass
 Erstfassung
 
 GS 2021.112
+
+§ 3 Abs. 1, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
