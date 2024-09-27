@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.479"
 title: "Verordnung über das Naturschutzgebiet «Neuligen», Anwil"
 lang: "de"
-version: "2009-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.479/versions/1356/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.479/versions/4159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Neuligen», Anwil
 
-Vom 16.06.2009 (Stand 01.07.2009)
+Vom 16.06.2009 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -51,7 +51,7 @@ beschliesst:
 - d. Umwandlung der Magerwiesen-Flächen in Dauerweiden ohne Bewilligung;
 - e. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten geschützter Arten;
 - f. Durchführen von nicht bewilligten Veranstaltungen;
-- g. Campieren oder Modellfliegen;
+- g. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - h. Entfachen von Feuer ohne Berechtigung;
 - i. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - j. Laufenlassen von Hunden;
@@ -66,6 +66,8 @@ beschliesst:
 <sup>4</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
 <sup>5</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+
+<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -120,12 +122,16 @@ beschliesst:
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 16.06.2009 | 01.07.2009 | Erlass | Erstfassung | 36.1133 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.06.2009 | 01.07.2009 | Erstfassung | 36.1133 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
