@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.521"
 title: "Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil"
 lang: "de"
-version: "2014-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.521/versions/1175/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.521/versions/4212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4069"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Allschwiler Wald», Allschwil
 
-Vom 21.01.2014 (Stand 01.02.2014)
+Vom 21.01.2014 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -56,7 +56,7 @@ beschliesst:
 - c. Freizeitaktivitäten mit übermässig starken Immissionen auf Fauna und Flora; übermässige Immissionen liegen vor, wenn Schäden durch frühere, gleichartige Aktivitäten hervorgerufen worden sind oder wenn Schäden nach fachlicher Einschätzung zu erwarten oder nicht auszuschliessen sind;
 - d. Durchführen von nicht bewilligten Veranstaltungen;
 - e. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-- f. Campieren oder Modellfliegen;
+- f. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - g. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
 - h. Laufenlassen von Hunden abseits der erlaubten Freilaufwege für Hunde;
 - i. Radfahren, Biken und Reiten abseits der erlaubten Wege;
@@ -73,6 +73,8 @@ beschliesst:
 <sup>5</sup> Die Nutzung und der Unterhalt der bestehenden Wege, Freizeit- und Erholungseinrichtungen im «Mülitäli» sowie der Schiessanlage und des Kugelfangs bleiben unter Beachtung der Schutzziele gewährleistet.
 
 <sup>6</sup> Der Unterhalt der befestigten Wege, der Einrichtungen sowie die Signalisation werden durch die Einwohnergemeinde Allschwil unter Beachtung der Sicherheits- und Gefährdungsaspekte besorgt.
+
+<sup>6<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. f bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>7</sup> Die Erholungs- und Freizeitnutzungen erfolgen im Rahmen der bestehenden Regelungen der Einwohnergemeinde Allschwil. Für die zum Schutz des Waldes besonderen Lenkungsmassnahmen und -infrastrukturen in den bezeichneten Schwerpunktgebieten Erholung ist die Einwohnergemeinde Allschwil zuständig. Sie koordiniert ihre Zuständigkeit mit den betroffenen kantonalen Fachstellen.
 
@@ -141,12 +143,16 @@ GS 2014.009
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.01.2014 | 01.02.2014 | Erlass | Erstfassung | GS 2014.009 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. f. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.01.2014 | 01.02.2014 | Erstfassung | GS 2014.009 |
+| § 3 Abs. 2, Bst. f. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 6<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
