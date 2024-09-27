@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.534"
 title: "Verordnung über das Naturschutzgebiet «Schellenberg», Langenbruck"
 lang: "de"
-version: "2020-12-15"
-source: "https://www.lexfind.ch/tolv/248874/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33223"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Schellenberg», Langenbruck
-Vom 15. Dezember 2020 (Stand 15. Dezember 2020)
+Vom 15. Dezember 2020 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
@@ -81,8 +81,7 @@ das Durchführen von Veranstaltungen jeder Art in der Naturwaldfläche
 abseits der Wege;
 f.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
-g.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+g. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 h.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -100,11 +99,10 @@ Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertun
 4
 Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauchs bleiben
 unter Beachtung der Schutzziele und in Absprache mit der kantonalen Naturschutzfachstelle im bisherigen Rahmen gewährleistet.
-5
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-6
-Die kantonale Naturschutzfachstelle kann in begründeten Fällen weitere Ausnahmen von den Schutzbestimmungen bewilligen.
+4bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -113,6 +111,12 @@ GS 2020.118
 3
 
 790.534
+
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+6
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen weitere Ausnahmen von den Schutzbestimmungen bewilligen.
+5
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -132,8 +136,9 @@ Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverh�
 § 5
 Bewilligungen
 1
-Alle Veranstaltungen ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit
-dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+Alle Veranstaltungen mit mehr als 50 Personen im Wald unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt
+werden und soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets
+entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. *
 2
 Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
 wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
@@ -143,12 +148,6 @@ Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 7
-Waldareal
-1
-Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
 2) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -159,6 +158,13 @@ GS 2020.118
 
 790.534
 
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+2
+
+§ 7
+Waldareal
+1
+Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
 § 8
 Jagd
 1
@@ -185,8 +191,8 @@ GS 2020.118
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -205,6 +211,36 @@ Erlass
 Erstfassung
 
 GS 2020.118
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 4bis
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -214,10 +250,10 @@ GS 2020.118
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -234,6 +270,36 @@ Erlass
 Erstfassung
 
 GS 2020.118
+
+§ 3 Abs. 2, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 4bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
+
+§ 5 Abs. 1
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
