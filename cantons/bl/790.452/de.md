@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.452"
 title: "Verordnung über das Naturschutzgebiet «Balsberg», Bretzwil"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.452/versions/1099/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.452/versions/4132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3987"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Balsberg», Bretzwil
 
-Vom 15.01.2002 (Stand 01.01.2015)
+Vom 15.01.2002 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -56,9 +56,12 @@ beschliesst:
 - h. Befahren mit Motorfahrzeugen ohne Berechtigung;
 - i. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
 - j. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- k. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind.
+- k. \* Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind;
+- l. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. l bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -122,6 +125,9 @@ GS 34.0416
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014.130 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2014.130 |
 | 16.12.2014 | 01.01.2015 | § 1 Abs. 3 | aufgehoben | GS 2014.130 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. l. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -132,6 +138,9 @@ GS 34.0416
 | § 1 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.130 |
 | § 1 Abs. 2 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.130 |
 | § 1 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014.130 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. l. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 10 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: SGS 790, GS 31.59
