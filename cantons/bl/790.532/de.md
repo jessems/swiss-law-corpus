@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.532"
 title: "Verordnung über das Naturschutzgebiet «Holznacht», Waldenburg und Langenbruck"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/248859/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4202"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Holznacht», Waldenburg
 und Langenbruck
-Vom 11. September 2018 (Stand 1. Oktober 2018)
+Vom 11. September 2018 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 19911) über den Natur- und
 Landschaftsschutz,
@@ -87,8 +87,7 @@ d.
 das Durchführen von Veranstaltungen jeglicher Art;
 e.
 das Campieren sowie unbewilligtes Entfachen von Feuer;
-f.
-dasBefliegen mit Modellflugzeugen oder Drohnen;
+f. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 g.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -114,6 +113,10 @@ Weiterhin gewährleistet bleiben unter Beachtung der Schutzziele und in Absprach
 Grundeigentümer bezüglich Eigengebrauch, insbesondere die Durchführung
 der 1.-August-Feier, Nutzung und Unterhalt der beiden benachbarten Gebäude
 als Ferienhäuser, der bestehenden Wege, der bestehenden und allenfalls neuer Grundwasserfassungen sowie Bodeneingriffe zur Dokumentation archäologischer Befunde.
+4bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. f bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 5
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
@@ -144,8 +147,6 @@ Abgeltungen für die Waldflächen des Naturschutzgebiets «Holznacht» vom
 des geschützten Gebiets. Die Schutzziele sind nach 25 Jahren von den beiden
 kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für
 die nächste Periode zu entrichten.
-5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 
 2) GS 31.59, SGS 790
 
@@ -156,6 +157,9 @@ GS 2018.059
 4
 
 790.532
+
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+5
 
 § 5
 Haftung
@@ -199,8 +203,8 @@ GS 2018.059
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -219,6 +223,26 @@ Erlass
 Erstfassung
 
 GS 2018.059
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. f.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 4bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -228,10 +252,10 @@ GS 2018.059
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -248,6 +272,26 @@ Erlass
 Erstfassung
 
 GS 2018.059
+
+§ 3 Abs. 2, Bst. f.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 4bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
