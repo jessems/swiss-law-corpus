@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.463"
 title: "Verordnung über das Naturschutzgebiet «Sonnenberg», Maisprach"
 lang: "de"
-version: "2003-04-14"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.463/versions/1179/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.463/versions/4143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4080"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Sonnenberg», Maisprach
 
-Vom 25.03.2003 (Stand 14.04.2003)
+Vom 25.03.2003 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -62,7 +62,8 @@ beschliesst:
 - h. Befahren mit Motorfahrzeugen ohne Berechtigung;
 - i. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
 - j. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- k. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind.
+- k. \* Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind;
+- l. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Der Unterhalt bestehender Wald- und Maschinenwege sowie der bestehenden Spazier- und Fusswege und weiterer Erholungseinrichtungen gemäss Nutz- und Schutzkonzept bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
@@ -73,6 +74,8 @@ beschliesst:
 <sup>6</sup> Archäologische Erhebungen durch das Amt für Kultur sind nach Absprache mit der kantonalen Naturschutzfachstelle und unter Gewährleistung der Schutzziele zulässig.
 
 <sup>7</sup> Die für Naturschutz resp. Wald zuständige Behörde kann das generelle Waldbetretungsrecht örtlich oder zeitlich einschränken, falls die Schutzziele anderweitig nicht erreicht werden können.
+
+<sup>8</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. l bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -127,12 +130,18 @@ GS 34.0892
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 25.03.2003 | 14.04.2003 | Erlass | Erstfassung | GS 34.0892 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. l. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 8 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 25.03.2003 | 14.04.2003 | Erstfassung | GS 34.0892 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. l. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 8 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
