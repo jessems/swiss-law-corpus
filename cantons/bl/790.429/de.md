@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.429"
 title: "Verordnung über das Naturschutzgebiet «Rehhag», Waldenburg, Oberdorf und Bennwil"
 lang: "de"
-version: "2014-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.429/versions/698/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.429/versions/4037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4018"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Rehhag», Waldenburg, Oberdorf und Bennwil \*
 
-Vom 05.01.1999 (Stand 01.05.2014)
+Vom 05.01.1999 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -44,8 +44,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>2</sup> Verboten sind insbesondere:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. ampieren, Lagern in Gruppen oder Modellfliegen;
-- c. \* Klettern während der Sperrzeiten im saisonalen Sperrgebiet sowie ausserhalb der bewilligten Routen gemäss Protokoll vom 22. Oktober 1999;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
+- c. \* Klettern ausserhalb der erlaubten Felsbereiche;
 - d. Durchführen von sportlichen Veranstaltungen abseits der Wege;
 - e. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - f. Entfachen von Feuer ausserhalb der bezeichneten Feuerstellen;
@@ -58,6 +58,10 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan sowie gemäss Waldbau-C Projekt.
 
 <sup>4</sup> Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+
+<sup>5</sup> Die erlaubten Kletterbereiche sowie die erlaubten Zugangswege sind auf dem Geoportal des Kantons Basel-Landschaft dargestellt und wo notwendig am Fels markiert. \*
+
+<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -75,7 +79,9 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 <sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 
-<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+<sup>2</sup> Die jeweilige Bewirtschafterin, Nutzerin oder Auftragnehmerin oder der jeweilige Bewirtschafter, Nutzer oder Auftragnehmer ist haftbar bei durch sie oder ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen. \*
+
+<sup>3</sup> Das Klettern geschieht auf eigenes Risiko. \*
 
 ###### § 6 Waldareal
 
@@ -121,6 +127,12 @@ GS 33.0569
 | 08.04.2014 | 01.05.2014 | § 1 | totalrevidiert | GS 2014.035 |
 | 08.04.2014 | 01.05.2014 | § 2 | totalrevidiert | GS 2014.035 |
 | 08.04.2014 | 01.05.2014 | § 4 Abs. 3 | geändert | GS 2014.035 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 5 | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 5 Abs. 2 | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 5 Abs. 3 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -130,11 +142,17 @@ GS 33.0569
 | Erlasstitel | 12.06.2012 | 01.07.2012 | geändert | GS 37.0962 |
 | § 1 | 08.04.2014 | 01.05.2014 | totalrevidiert | GS 2014.035 |
 | § 2 | 08.04.2014 | 01.05.2014 | totalrevidiert | GS 2014.035 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 | § 3 Abs. 2, Bst. c. | 12.06.2012 | 01.07.2012 | geändert | GS 37.0962 |
+| § 3 Abs. 2, Bst. c. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 5 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 4 Abs. 1 | 12.06.2012 | 01.07.2012 | geändert | GS 37.0962 |
 | § 4 Abs. 2 | 12.06.2012 | 01.07.2012 | geändert | GS 37.0962 |
 | § 4 Abs. 3 | 08.04.2014 | 01.05.2014 | geändert | GS 2014.035 |
 | § 4 Abs. 4 | 12.06.2012 | 01.07.2012 | geändert | GS 37.0962 |
+| § 5 Abs. 2 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 5 Abs. 3 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: GS 31.59, SGS 790
