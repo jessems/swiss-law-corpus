@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.417"
 title: "Verordnung über das Naturschutzgebiet «Wildenstein», Bubendorf"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.417/versions/681/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.417/versions/4045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4031"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Wildenstein», Bubendorf
 
-Vom 15.04.1997 (Stand 01.01.2007)
+Vom 15.04.1997 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf §12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz beschliesst:
 
@@ -46,7 +46,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf §12 des Gesetzes 
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen, sofern diese nicht im Nutzungs- und Pflegekonzept oder im Waldwirtschaftsplan vorgesehen sind;
 - b. Entfachen von Feuer ausserhalb der eingerichteten Feuerstellen;
-- c. Campieren, Lagern in Gruppen ausserhalb der Rastplätze, Modellfliegen, Klettern sowie Durchführen von sportlichen Veranstaltungen abseits der Wege;
+- c. \* Campieren, Lagern in Gruppen ausserhalb der Rastplätze, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern sowie Durchführen von sportlichen Veranstaltungen abseits der Wege;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Verlassen der markierten Wege, Laufenlassen von Hunden, Reiten abseits der Wege sowie Betreten des Eichen-Witwaldes zwischen 1. März und 30. September;
 - f. Befahren ohne Berechtigung;
@@ -62,6 +62,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf §12 des Gesetzes 
 - b. die landwirtschaftliche Nutzung des Offenlandes gemäss den bestehenden Bewirtschaftungsvereinbarungen;
 - c. die forstwirtschaftliche Nutzung des Waldareales gemäss Waldwirtschaftsplan sowie Nutzungs- und Pflegekonzept;
 - d. Unterhalt und Instandstellung bestehender Wald- und Maschinenwege.
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. c bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Pflege, Unterhalt und Aufsicht
 
@@ -123,12 +125,16 @@ GS 32.805
 |---|---|---|---|---|
 | 15.04.1997 | 01.05.1997 | Erlass | Erstfassung | GS 32.805 |
 | 19.12.2006 | 01.01.2007 | § 10 Abs. 1 | geändert | GS 35.1119 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.04.1997 | 01.05.1997 | Erstfassung | GS 32.805 |
+| § 3 Abs. 2, Bst. c. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 10 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: GS 31.59, SGS 790
