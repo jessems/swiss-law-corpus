@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.411"
 title: "Verordnung über das Naturschutzgebiet «Sulzgrube» in Muttenz"
 lang: "de"
-version: "1993-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.411/versions/675/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.411/versions/4039/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3923"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Sulzgrube» in Muttenz
 
-Vom 15.12.1992 (Stand 01.02.1993)
+Vom 15.12.1992 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -44,7 +44,10 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - c. Verlassen der markierten Wege, Betreten mit Hunden sowie Reiten;
 - d. Befahren mit Motorrädern und Mountain Bikes sowie Klettern und Abseilen;
 - e. Pflücken, Ausgraben oder Ansiedeln von Pflanzen sowie Stören, Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
-- f. Verwenden von chemischen Hilfsmitteln zur Schädlingsbekämpfung.
+- f. \* Verwenden von chemischen Hilfsmitteln zur Schädlingsbekämpfung;
+- g. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
+
+<sup>3</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Veränderungen im Schutzgebiet
 
@@ -71,11 +74,17 @@ GS 31.155
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.12.1992 | 01.02.1993 | Erlass | Erstfassung | GS 31.155 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. f. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 3 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.12.1992 | 01.02.1993 | Erstfassung | GS 31.155 |
+| § 3 Abs. 2, Bst. f. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 3 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
