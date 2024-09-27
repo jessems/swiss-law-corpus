@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.484"
 title: "Verordnung über das Naturschutzgebiet «Landschachen-Huppergruben», Bubendorf und Lausen"
 lang: "de"
-version: "2010-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.484/versions/1848/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.484/versions/4164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4146"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Landschachen-Huppergruben», Bubendorf und Lausen
 
-Vom 15.06.2010 (Stand 01.07.2010)
+Vom 15.06.2010 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -55,7 +55,7 @@ beschliesst:
 - d. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten geschützter Arten;
 - e. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen im Wald;
 - f. Durchführen von Veranstaltungen in den Magerwiesen und -weiden und in den «Huppergruben»;
-- g. Campieren, Modellfliegen oder Gleitschirmfliegen;
+- g. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Gleitschirmfliegen;
 - h. Entfachen von Feuer in den Magerwiesen und -weiden und in den «Huppergruben»;
 - i. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - j. Betreten der Magerwiesen und -weiden;
@@ -68,13 +68,15 @@ beschliesst:
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. Der Unterhalt bestehender Wege sowie die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet.
 
+<sup>3<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 <sup>4</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
 <sup>5</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
 ###### § 4 Bewilligungen
 
-<sup>1</sup> Alle Veranstaltungen ab 50 Personen im Wald unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen im Wald unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
 
 <sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig.
 
@@ -133,12 +135,18 @@ GS 37.0123
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.06.2010 | 01.07.2010 | Erlass | Erstfassung | GS 37.0123 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 3<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.06.2010 | 01.07.2010 | Erstfassung | GS 37.0123 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 3<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 34.486, SGS 570
