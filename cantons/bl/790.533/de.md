@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.533"
 title: "Verordnung über das Naturschutzgebiet «Hag», Dittingen"
 lang: "de"
-version: "2020-12-15"
-source: "https://www.lexfind.ch/tolv/237772/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33222"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Hag», Dittingen
-Vom 15. Dezember 2020 (Stand 15. Dezember 2020)
+Vom 15. Dezember 2020 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
@@ -74,8 +74,10 @@ e.
 Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
 f.
 Radfahren, Biken und Reiten abseits von Strassen und Feldwegen;
+*
 g.
-Fliegenlassen von Drohnen, ausgenommen für Wildhege- und Naturschutzzwecke;
+Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen;
 h.
 Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeder Art sowie Ausbringen von Düngemitteln an den
 Waldrändern sowie auf den Magerwiesen und -weiden;
@@ -94,10 +96,10 @@ sowie weitere Anlässe diverser Art der Gemeinde bleiben im bisherigen Rahmen ge
 5
 Ausnahmebewilligungen für das Fliegenlassen von Drohnen können durch
 den Leiter des Flugplatzes Dittingen gemäss Art. 9 VLK2) mit dem Einverständnis der kantonalen Naturschutzfachstelle erteilt werden.
-6
-Der Unterhalt bestehender Wege, Werkleitungen, Bauten und Anlagen bleibt
-gewährleistet.
-
+5bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen
+mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche
+Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 2) SR 748.941
 
 * Änderungstabellen am Schluss des Erlasses
@@ -108,6 +110,9 @@ GS 2020.117
 
 790.533
 
+Der Unterhalt bestehender Wege, Werkleitungen, Bauten und Anlagen bleibt
+gewährleistet.
+7
 Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 8
@@ -115,7 +120,7 @@ Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde
 sind in Absprache mit der kantonalen Naturschutzfachstelle zulässig.
 9
 Die kantonale Naturschutzfachstelle kann in begründeten Fällen weitere Ausnahmen von den Schutzbestimmungen bewilligen.
-7
+6
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -140,11 +145,7 @@ Das Bewilligungsverfahren richtet sich nach den kantonalen und kommunalen
 Verfahren. Für Bewilligungen von Veranstaltungen ist der Gemeinderat oder,
 wenn mehrere Einwohnergemeinden und Waldareal betroffen sind, das Amt für
 Wald beider Basel zuständig. Die Bewilligung der Dittinger Flugtage wird gemäss den Bestimmungen im Luftfahrtrecht erteilt und liegt nicht in der Zuständigkeit der Gemeinde.
-§ 6
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
 3) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -155,9 +156,13 @@ GS 2020.117
 
 790.533
 
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+§ 6
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 8
 Jagd
 1
@@ -181,8 +186,8 @@ GS 2020.117
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -201,6 +206,26 @@ Erlass
 Erstfassung
 
 GS 2020.117
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. g.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -210,10 +235,10 @@ GS 2020.117
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -230,6 +255,26 @@ Erlass
 Erstfassung
 
 GS 2020.117
+
+§ 3 Abs. 2, Bst. g.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
