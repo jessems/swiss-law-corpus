@@ -3,260 +3,136 @@ jurisdiction: "BL"
 number: "790.517"
 title: "Verordnung über das Naturschutzgebiet «Bärelöcher», Laufen und Röschenz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/248746/de"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.517/versions/4208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3954"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 790.517
 
-Verordnung
-über das Naturschutzgebiet «Bärelöcher», Laufen und
-Röschenz
-Vom 18. Dezember 2012 (Stand 1. Januar 2013)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
-§ 1
-Schutzgebiet
-1
-Das Naturschutzgebiet «Bärelöcher», Gemeinden Laufen und Röschenz,
-durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 53, 146, 2046 und einer Teilfläche der Parzelle Nr. 2028 des Grundbuchs Laufen sowie einer Teilfläche der Parzelle Nr.
-415 des Grundbuchs Röschenz.
-2
-Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
-auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
-Die Gesamtfläche des Naturschutzgebiets beträgt 10.56 ha.
-§ 2
-Schutzziele
-1
-Für das Naturschutzgebiet gelten folgende Schutzziele:
-a.
-Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
-ihrer typischen Fauna und Flora;
-b.
-Erhaltung und Förderung des Alt- und Totholz-Anteils;
-c.
-Erhaltung und Förderung unerschlossener und ungenutzter Waldgebiete
-als Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
-d.
-Erhaltung und Förderung von mehrschichtig aufgebauten DauerwaldBeständen (Plenterwald) mit Förderung von seltenen Laubbaumarten,
-Altholzgruppen und Höhlenbäumen;
-e.
-Erhaltung als intakter und ungestörter Felsstandort mit seinen charakteristischen Lebensgemeinschaften;
-f.
-Erhaltung des Fliessgewässers und der Uferbereiche in naturnahem Zustand, insbesondere als Lebensraum für Eisvogel, Wasseramsel und
-Bergstelze;
-1) GS 31.59, SGS 790
+Verordnung<br>über das Naturschutzgebiet «Bärelöcher», Laufen und Röschenz
 
-* Änderungstabellen am Schluss des Erlasses
+Vom 18.12.2012 (Stand 28.09.2024)
 
-GS 37.1232
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
-2
+###### § 1 Schutzgebiet
 
-790.517
+<sup>1</sup> Das Naturschutzgebiet «Bärelöcher», Gemeinden Laufen und Röschenz, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 53, 146, 2046 und einer Teilfläche der Parzelle Nr. 2028 des Grundbuchs Laufen sowie einer Teilfläche der Parzelle Nr. 415 des Grundbuchs Röschenz.
 
-g.
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 10.56 ha.
 
-Erhaltung und Förderung der seltenen und der geschützten Tier- und
-Pflanzenarten, insbesondere der Frühlingsgeophyten, Moose und Farne.
+###### § 2 Schutzziele
 
-§ 3
-Schutzmassnahmen
-1
-Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-2
-Verboten sind insbesondere:
-a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
-jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen
-sind;
-b.
-Aktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder
-solche mit übermässig starken Immissionen auf das Naturschutzgebiet
-wie Lärm, grossflächige Störungen oder Schädigungen von Standorten
-seltener oder geschützter Arten;
-c.
-Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen;
-d.
-Campieren;
-e.
-Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
-f.
-Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-g.
-Klettern und Bouldern;
-h.
-Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10
-kWaG2) und Motorfahrzeugverkehr gemäss Artikel 15 Absatz 2 WaG3);
-i.
-Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
-j.
-Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen sowie
-Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
-k.
-Erstellen neuer Wald-, Maschinen- und Fusswege.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und
-Schutzkonzept zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Gewährleistung der Sicherheit und zur Bekämpfung von
-fremdländischen Problemarten.
-4
-Der Unterhalt bestehender Wege sowie Bodeneingriffe und Begehungen zur
-Dokumentation archäologischer Befunde bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
 
-2) GS 33.486, SGS 570
-3) SR 921.0
+- a. Erhaltung und Förderung der standortgemässen Waldgesellschaften mit ihrer typischen Fauna und Flora;
+- b. Erhaltung und Förderung des Alt- und Totholz-Anteils;
+- c. Erhaltung und Förderung unerschlossener und ungenutzter Waldgebiete als Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
+- d. Erhaltung und Förderung von mehrschichtig aufgebauten Dauerwald-Beständen (Plenterwald) mit Förderung von seltenen Laubbaumarten, Altholzgruppen und Höhlenbäumen;
+- e. Erhaltung als intakter und ungestörter Felsstandort mit seinen charakteristischen Lebensgemeinschaften;
+- f. Erhaltung des Fliessgewässers und der Uferbereiche in naturnahem Zustand, insbesondere als Lebensraum für Eisvogel, Wasseramsel und Bergstelze;
+- g. Erhaltung und Förderung der seltenen und der geschützten Tier- und Pflanzenarten, insbesondere der Frühlingsgeophyten, Moose und Farne.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 3 Schutzmassnahmen
 
-GS 37.1232
+<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
 
-3
+<sup>2</sup> Verboten sind insbesondere:
 
-790.517
+- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen sind;
+- b. Aktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
+- c. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen;
+- d. Campieren;
+- e. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
+- f. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+- g. Klettern und Bouldern;
+- h. Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10 kWaG[^2] und Motorfahrzeugverkehr gemäss Artikel 15 Absatz 2 WaG[^3];
+- i. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
+- j. Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen sowie Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
+- k. \* Erstellen neuer Wald-, Maschinen- und Fusswege;
+- l. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle, des Amtes für Wald und der
-Grundeigentümerin vorgenommen werden.
-5
+<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Gewährleistung der Sicherheit und zur Bekämpfung von fremdländischen Problemarten.
 
-§ 4
-Bewilligungen
-1
-Alle Veranstaltungen ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit
-dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
-2
-Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
-wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
-Basel zuständig.
-§ 5
-Aufsicht, Pflege und Unterhalt
-1
-Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
-Amt für Wald beider Basel und der Grundeigentümerin für die Betreuung und
-Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes vom
-20.November 19914) über den Natur- und Landschaftsschutz.
-2
-Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
-übertragen werden.
-3
-Das Nutz- und Schutzkonzept vom 15. Februar 2012 für die Wald-Naturschutzgebiete «Bärelöcher, Gehren, Hüttenboden, Spangraben (Mittler Stürmen)», Gemeinde Laufen, mit der dazugehörigen Abgeltungsberechnung, bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets.
-4
-Die Schutzziele sind nach 25 Jahren von den beiden kantonalen Fachstellen
-gemeinsam mit der Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung
-allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten. Für die im Nutz- und Schutzkonzept festgelegten Teilflächen mit Nutzungsverzicht (Altholzinseln) gelten die Schutzziele mindestens 50 Jahre.
-5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+<sup>4</sup> Der Unterhalt bestehender Wege sowie Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
 
-4) GS 31.59, SGS 790
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. l bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle, des Amtes für Wald und der Grundeigentümerin vorgenommen werden.
+
+###### § 4 Bewilligungen
+
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
+
+<sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig.
+
+###### § 5 Aufsicht, Pflege und Unterhalt
+
+<sup>1</sup> Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem Amt für Wald beider Basel und der Grundeigentümerin für die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November 1991[^4] über den Natur- und Landschaftsschutz.
+
+<sup>2</sup> Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
+
+<sup>3</sup> Das Nutz- und Schutzkonzept vom 15. Februar 2012 für die Wald-Naturschutzgebiete «Bärelöcher, Gehren, Hüttenboden, Spangraben (Mittler Stürmen)», Gemeinde Laufen, mit der dazugehörigen Abgeltungsberechnung, bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets.
+
+<sup>4</sup> Die Schutzziele sind nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten. Für die im Nutz- und Schutzkonzept festgelegten Teilflächen mit Nutzungsverzicht (Altholzinseln) gelten die Schutzziele mindestens 50 Jahre.
+
+<sup>5</sup> Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+
+###### § 6 Haftung
+
+<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
+<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+
+###### § 7 Waldareal
+
+<sup>1</sup> Bei der forstwirtschaftlichen Nutzung des Waldareals gelten die Grundsätze des naturnahen Waldbaus.
+
+<sup>2</sup> Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplans in die forstliche Planung zu integrieren.
+
+<sup>3</sup> Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
+
+###### § 8 Jagd
+
+<sup>1</sup> Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
+
+<sup>2</sup> Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich verjüngt werden können.
+
+###### § 9 Übertretungen
+
+<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+
+<sup>2</sup> Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Amt für Wald beider Basel oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 GS 37.1232
 
-4
+# Änderungstabelle - Nach Beschlussdatum
 
-790.517
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 18.12.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1232 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. l. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
-§ 6
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 7
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareals gelten die Grundsätze
-des naturnahen Waldbaus.
-2
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplans in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
-§ 8
-Jagd
-1
-Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
-gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
-2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich
-verjüngt werden können.
-§ 9
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
-2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Amt
-für Wald beider Basel oder die kantonale Naturschutzfachstelle die Herstellung
-des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine
-solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die
-notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
-§ 10
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+# Änderungstabelle - Nach Paragraf
 
-* Änderungstabellen am Schluss des Erlasses
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 18.12.2012 | 01.01.2013 | Erstfassung | GS 37.1232 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. l. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
-GS 37.1232
-
-790.517
-
-5
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-18.12.2012
-
-01.01.2013
-
-Erlass
-
-Erstfassung
-
-GS 37.1232
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1232
-
-790.517
-
-6
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-18.12.2012
-
-01.01.2013
-
-Erstfassung
-
-GS 37.1232
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1232
+[^1]: GS 31.59, SGS 790
+[^2]: GS 33.486, SGS 570
+[^3]: SR 921.0
+[^4]: GS 31.59, SGS 790
