@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.407"
 title: "Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil"
 lang: "de"
-version: "1998-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.407/versions/671/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.407/versions/4024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4021"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil
 
-Vom 18.09.1979 (Stand 01.08.1998)
+Vom 18.09.1979 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnung vom 30. April 1964[^1] betreffend den Natur- und Heimatschutz, beschliesst:
 
@@ -41,6 +41,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 der Verordnun
 
 <sup>2</sup> Alle das Schutzziel beeinträchtigenden Massnahmen sind zu unterlassen, insbesondere die unbesonnene Verwendung von chemischen Schädlingsbekämpfungsmitteln und Kunstdüngern.
 
+<sup>3</sup> Das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen sind verboten. Als Ausnahme von diesem Verbot bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 ###### § 4 Unterhalt, Pflege und Aufsicht
 
 <sup>1</sup> Unterhalt, Pflege und Aufsicht obliegen dem Eigentümer, der jedoch die erwachsenden Aufgaben delegieren kann.
@@ -61,6 +63,7 @@ GS 27.166
 |---|---|---|---|---|
 | 18.09.1979 | 18.09.1979 | Erlass | Erstfassung | GS 27.166 |
 | 16.06.1998 | 01.08.1998 | § 1 Abs. 1, Bst. b. | aufgehoben | GS 33.202 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 3 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -68,5 +71,6 @@ GS 27.166
 |---|---|---|---|---|
 | Erlass | 18.09.1979 | 18.09.1979 | Erstfassung | GS 27.166 |
 | § 1 Abs. 1, Bst. b. | 16.06.1998 | 01.08.1998 | aufgehoben | GS 33.202 |
+| § 3 Abs. 3 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 22.641, SGS 790.1
