@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.531"
 title: "Verordnung über das Naturschutzgebiet «Holzmatt», Biel-Benken"
 lang: "de"
-version: "2018-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.531/versions/2249/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.531/versions/4222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4199"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Holzmatt», Biel-Benken
 
-Vom 19.06.2018 (Stand 01.08.2018)
+Vom 19.06.2018 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -48,7 +48,7 @@ beschliesst:
 - d. Durchführen von Veranstaltungen jeglicher Art;
 - e. Campieren sowie unbewilligtes Entfachen von Feuer;
 - f. Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
-- g. Befliegen mit Modellflugzeugen oder Drohnen;
+- g. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - h. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - i. Befahren mit Motorfahrzeugen ohne Berechtigung;
 - j. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeder Art sowie Ausbringen von Düngemitteln;
@@ -58,6 +58,8 @@ beschliesst:
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Besucherinformation und -lenkung, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von gebietsfremden und weiteren Problemarten.
 
 <sup>4</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
@@ -101,19 +103,23 @@ GS 2018.042
 
 # Anhänge
 
-- [Anhang 1: Perimeter Naturschutzgebiet «Holzmatt» Biel-Benken](https://bl.clex.ch/api/annex_document_dictionaries/4059)
+- [Anhang 1: Perimeter Naturschutzgebiet «Holzmatt» Biel-Benken](https://bl.clex.ch/api/annex_document_dictionaries/13568)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 19.06.2018 | 01.08.2018 | Erlass | Erstfassung | GS 2018.042 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 19.06.2018 | 01.08.2018 | Erstfassung | GS 2018.042 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 31.59, SGS 790
