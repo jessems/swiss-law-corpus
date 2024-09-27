@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.413"
 title: "Verordnung über das Naturschutzgebiet «Schöntal-Weiher», Langenbruck"
 lang: "de"
-version: "1994-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.413/versions/677/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.413/versions/4041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4043"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Schöntal-Weiher», Langenbruck
 
-Vom 12.04.1994 (Stand 01.05.1994)
+Vom 12.04.1994 (Stand 28.09.2024)
 
 Der Regierungsrat des Kanton Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -47,9 +47,12 @@ Der Regierungsrat des Kanton Basel-Landschaft, gestützt auf § 12 des Gesetzes 
 - d. Campieren, Lagern in Gruppen sowie Durchführen von Wettkämpfen;
 - e. Pflücken, Ausgraben oder Einbringen von Pflanzen sowie Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
 - f. Ausbringen von Düngemitteln sowie Verwendung von Schädlingsbekämpfungsmitteln;
-- g. Ablagern von Bauschutt oder Aushubmaterial sowie Bodenveränderungen, welche den Schutzzielen widersprechen.
+- g. \* Ablagern von Bauschutt oder Aushubmaterial sowie Bodenveränderungen, welche den Schutzzielen widersprechen;
+- h. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe, Massnahmen und Nutzungen gemäss Pflegekonzept.
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. h bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Veränderungen im Schutzgebiet
 
@@ -74,11 +77,17 @@ GS 31.624
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 12.04.1994 | 01.05.1994 | Erlass | Erstfassung | GS 31.624 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. h. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.04.1994 | 01.05.1994 | Erstfassung | GS 31.624 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. h. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
