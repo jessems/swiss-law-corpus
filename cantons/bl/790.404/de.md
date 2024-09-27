@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.404"
 title: "Verordnung über das Naturschutzgebiet «Andil», Liesberg"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.404/versions/1762/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.404/versions/4021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4003"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Andil», Liesberg
 
-Vom 08.08.2000 (Stand 01.01.2007)
+Vom 08.08.2000 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,7 +49,7 @@ beschliesst:
 <sup>2</sup> Verboten sind insbesondere:
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. Campieren, Lagern in Gruppen, Modellfliegen oder Klettern;
+- b. \* Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 - c. Durchführen von sportlichen Veranstaltungen oder Schiessübungen;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
@@ -66,6 +66,8 @@ beschliesst:
 <sup>4</sup> Die Weiterführung der bestehenden Deponie gemäss den rechtskräftigen Bewilligungen sowie der Unterhalt der bestehenden Wege bleiben gewährleistet.
 
 <sup>5</sup> Nutzung und Unterhalt des bestehenden Gebäudes auf Parzelle Nr. 2799 bleiben im bisherigen Rahmen gewährleistet.
+
+<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -121,12 +123,16 @@ GS 33.1317
 |---|---|---|---|---|
 | 08.08.2000 | 01.10.2000 | Erlass | Erstfassung | GS 33.1317 |
 | 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 08.08.2000 | 01.10.2000 | Erstfassung | GS 33.1317 |
+| § 3 Abs. 2, Bst. b. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
 [^1]: GS 31.59, SGS 790
