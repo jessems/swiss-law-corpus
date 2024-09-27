@@ -3,248 +3,130 @@ jurisdiction: "BL"
 number: "790.503"
 title: "Verordnung über das Naturschutzgebiet «Lange Rai», Röschenz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/248664/de"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.503/versions/4194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3948"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 790.503
 
-Verordnung
-über das Naturschutzgebiet «Lange Rai», Röschenz
-Vom 20. Dezember 2011 (Stand 1. Januar 2012)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
-§ 1
-Schutzgebiet
-1
-Das Naturschutzgebiet «Lange Rai», Gemeinde Röschenz, durch Regierungsratsbeschluss als Objekt von nationaler Bedeutung in das Inventar der
-geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 1284 und 1313 sowie Teilflächen der Parzellen Nr.
-1260, 1261, 1262, 1298 und 1300 des Grundbuchs Röschenz.
-2
-Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
-auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
-Die Gesamtfläche des Naturschutzgebiets beträgt 16.71 ha.
-§ 2
-Schutzziele
-1
-Für das Naturschutzgebiet gelten folgende Schutzziele:
-a.
-Erhaltung und Förderung der Magerwiese und -weide von nationaler Bedeutung mit ihren charakteristischen Lebensgemeinschaften;
-b.
-Förderung und Erhaltung von lichten Wäldern mit offenen Waldstrukturen
-und Totholz als Lebensraum für licht- und wärmeliebende Tier- und Pflanzenarten;
-c.
-Erhaltung und Förderung von extensiv bewirtschafteten, strukturreichen
-und stufig aufgebauten Waldbeständen mit gezielter Pflege und Förderung von seltenen Arten;
-d.
-Erhaltung und Förderung der ungestörten Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
-e.
-Erhaltung und Förderung der seltenen und der geschützten Tier- und
-Pflanzenarten.
+Verordnung<br>über das Naturschutzgebiet «Lange Rai», Röschenz
 
-1) GS 31.59, SGS 790
+Vom 20.12.2011 (Stand 28.09.2024)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
-GS 37.0788
+###### § 1 Schutzgebiet
 
-2
+<sup>1</sup> Das Naturschutzgebiet «Lange Rai», Gemeinde Röschenz, durch Regierungsratsbeschluss als Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 1284 und 1313 sowie Teilflächen der Parzellen Nr. 1260, 1261, 1262, 1298 und 1300 des Grundbuchs Röschenz.
 
-790.503
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 16.71 ha.
 
-§ 3
-Schutzmassnahmen
-1
-Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-2
-Verboten sind insbesondere:
-a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
-jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen
-sind;
-b.
-Aktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder
-solche mit übermässig starken Immissionen auf das Naturschutzgebiet
-wie Lärm, grossflächige Störungen oder Schädigungen von Standorten
-seltener oder geschützter Arten;
-c.
-Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen;
-d.
-Campieren sowie Entfachen von Feuer;
-e.
-Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-f.
-Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10
-kWaG2) und Motorfahrzeugverkehr gemäss Artikel 15 Absatz 2 WaG3);
-g.
-Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
-h.
-Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen sowie
-Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
-i.
-Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und
-Schutzkonzept nicht enthalten sind.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und
-Schutzkonzept zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Bekämpfung von fremdländischen Problemarten.
-4
-Der Unterhalt bestehender Wege und Anlagen sowie Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit
-der kantonalen Naturschutzfachstelle gewährleistet.
-5
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle, des Amtes für Wald und der
-Grundeigentümerin vorgenommen werden.
+###### § 2 Schutzziele
 
-2) GS 33.486, SGS 570
-3) SR 921.0
+<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. Erhaltung und Förderung der Magerwiese und -weide von nationaler Bedeutung mit ihren charakteristischen Lebensgemeinschaften;
+- b. Förderung und Erhaltung von lichten Wäldern mit offenen Waldstrukturen und Totholz als Lebensraum für licht- und wärmeliebende Tier- und Pflanzenarten;
+- c. Erhaltung und Förderung von extensiv bewirtschafteten, strukturreichen und stufig aufgebauten Waldbeständen mit gezielter Pflege und Förderung von seltenen Arten;
+- d. Erhaltung und Förderung der ungestörten Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
+- e. Erhaltung und Förderung der seltenen und der geschützten Tier- und Pflanzenarten.
 
-GS 37.0788
+###### § 3 Schutzmassnahmen
 
-3
+<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
 
-790.503
+<sup>2</sup> Verboten sind insbesondere:
 
-§ 4
-Bewilligungen
-1
-Alle Veranstaltungen ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit
-dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
-2
-Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
-wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider
-Basel zuständig.
-§ 5
-Aufsicht, Pflege und Unterhalt
-1
-Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
-Amt für Wald beider Basel und der Grundeigentümerin für die Betreuung und
-Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes vom
-20. November 19914) über den Natur- und Landschaftsschutz.
-2
-Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
-übertragen werden.
-3
-Das Nutz- und Schutzkonzept vom 26. April 2011 für die Wald-Naturschutzgebiete «Redelsflue, Challhollen, Lange Rai, Brunnhollen/Ammegärste»,
-Gemeinde Röschenz, mit der dazugehörigen Abgeltungsberechnung vom 30.
-November 2011, bildet die Grundlage für Nutzung, Pflege und Unterhalt des
-geschützten Gebiets.
-4
-Die Schutzziele sind nach 25 Jahren von den beiden kantonalen Fachstellen
-gemeinsam mit der Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung
-allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten.
-§ 6
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 7
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareals gelten die Grundsätze
-des naturnahen Waldbaus.
-4) GS 31.59, SGS 790
+- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen sind;
+- b. Aktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
+- c. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen;
+- d. Campieren sowie Entfachen von Feuer;
+- e. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+- f. Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10 kWaG[^2] und Motorfahrzeugverkehr gemäss Artikel 15 Absatz 2 WaG[^3];
+- g. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln;
+- h. Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen sowie Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren;
+- i. \* Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind;
+- j. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept zur Pflege und Aufwertung des Naturschutzgebiets, zur Besucherlenkung sowie zur Bekämpfung von fremdländischen Problemarten.
+
+<sup>4</sup> Der Unterhalt bestehender Wege und Anlagen sowie Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. j bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
+<sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle, des Amtes für Wald und der Grundeigentümerin vorgenommen werden.
+
+###### § 4 Bewilligungen
+
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
+
+<sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig.
+
+###### § 5 Aufsicht, Pflege und Unterhalt
+
+<sup>1</sup> Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem Amt für Wald beider Basel und der Grundeigentümerin für die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes vom 20. November 1991[^4] über den Natur- und Landschaftsschutz.
+
+<sup>2</sup> Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
+
+<sup>3</sup> Das Nutz- und Schutzkonzept vom 26. April 2011 für die Wald-Naturschutzgebiete «Redelsflue, Challhollen, Lange Rai, Brunnhollen/Ammegärste», Gemeinde Röschenz, mit der dazugehörigen Abgeltungsberechnung vom 30. November 2011, bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebiets.
+
+<sup>4</sup> Die Schutzziele sind nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten.
+
+###### § 6 Haftung
+
+<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
+<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+
+###### § 7 Waldareal
+
+<sup>1</sup> Bei der forstwirtschaftlichen Nutzung des Waldareals gelten die Grundsätze des naturnahen Waldbaus.
+
+<sup>2</sup> Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplans in die forstliche Planung zu integrieren.
+
+<sup>3</sup> Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
+
+###### § 8 Jagd
+
+<sup>1</sup> Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
+
+<sup>2</sup> Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich verjüngt werden können.
+
+###### § 9 Übertretungen
+
+<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+
+<sup>2</sup> Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Amt für Wald beider Basel oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 GS 37.0788
 
-4
+# Änderungstabelle - Nach Beschlussdatum
 
-790.503
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 20.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 37.0788 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. i. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. j. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 4 Abs. 1 | geändert | GS 2024.057 |
 
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplans in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
-2
+# Änderungstabelle - Nach Paragraf
 
-§ 8
-Jagd
-1
-Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
-gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
-2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich
-verjüngt werden können.
-§ 9
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
-2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Amt
-für Wald beider Basel oder die kantonale Naturschutzfachstelle die Herstellung
-des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine
-solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die
-notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
-§ 10
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 20.12.2011 | 01.01.2012 | Erstfassung | GS 37.0788 |
+| § 3 Abs. 2, Bst. i. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. j. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 4 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0788
-
-790.503
-
-5
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-20.12.2011
-
-01.01.2012
-
-Erlass
-
-Erstfassung
-
-GS 37.0788
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0788
-
-790.503
-
-6
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-20.12.2011
-
-01.01.2012
-
-Erstfassung
-
-GS 37.0788
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0788
+[^1]: GS 31.59, SGS 790
+[^2]: GS 33.486, SGS 570
+[^3]: SR 921.0
+[^4]: GS 31.59, SGS 790
