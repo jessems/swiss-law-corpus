@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.441"
 title: "Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/222333/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/259409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3961"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Meistelberg-Bohlberg»,
 Liesberg
-Vom 8. August 2000 (Stand 1. Januar 2007)
+Vom 8. August 2000 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
@@ -24,10 +24,10 @@ beschliesst:
 Schutzgebiet
 1
 Das Gebiet «Meistelberg-Bohlberg», Liesberg, bestehend aus den Parzellen
-Nr. 343 - 354, 401, 412 - 422, 454, 457, 895, 896, 2746, 2747, 2920 und 2921
+Nr. 343–354, 401, 412–422, 454, 457, 895, 896, 2746, 2747, 2920 und 2921
 sowie Teilflächen von Parzellen Nr. 340, 342, 410, 448, 451 und 453 wird als
 Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte
-des Kantons Basel-Landschaft aufgenommen.x
+des Kantons Basel-Landschaft aufgenommen.
 2
 Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
 der kantonalen Naturschutzfachstelle eingesehen werden kann.
@@ -40,12 +40,12 @@ Für das Naturschutzgebiet gelten folgende Schutzziele:
 a.
 Erhaltung und Förderung des Steinbruches als Amphibienlaichgebiet von
 nationaler Bedeutung, insbesondere der wertgebenden Populationen von
-Kreuzkröte, Gelbbauchunke und Geburtshelferkröte;x
+Kreuzkröte, Gelbbauchunke und Geburtshelferkröte;
 b.
-Förderung lichter Waldbestände am «Meistelberg» als Reptilien-Lebensräume;x
+Förderung lichter Waldbestände am «Meistelberg» als Reptilien-Lebensräume;
 c.
 Förderung strukturreicher, extensiv genutzter Waldbestände mit hohem
-Tot- und Altholzanteil;x
+Tot- und Altholzanteil;
 d.
 Erhaltung und Förderung der Fels- und Pionierstandorte mit ihren charakteristischen Lebensgemeinschaften;
 e.
@@ -79,14 +79,14 @@ Schutzmassnahmen
 Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
 Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
 2
-
+Verboten sind insbesondere:
 a.
-
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
 jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept oder im
 Rahmen des bewilligten Steinabbaus vorgesehen sind;
+*
 b.
-Campieren, Lagern in Gruppen, Modellfliegen oder Klettern;
+Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 c.
 Laufenlassen von Hunden, sowie Durchführen von Schiessübungen;
 d.
@@ -102,7 +102,7 @@ h.
 Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
 i.
 Ausbringen von Düngemitteln auf Magerwiesen, an Waldrändern oder an
-Gewässerufern;x
+Gewässerufern;
 j.
 Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen ohne Bewilligung;
 k.
@@ -111,21 +111,26 @@ l.
 Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungsund Pflegeplan nicht enthalten sind;
 m. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
 soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan und rechtskräftiger Abbaubewilligungen. Rodungsersatz ist
-innerhalb des Naturschutzgebietes in begrenztem Umfange möglich, sofern
-dadurch die Schutzziele nicht gefährdet werden und der Ersatz in Form von
-Massnahmen zu Gunsten des Natur- und Landschaftsschutzes erfolgt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1313
 
+3
+
 790.441
 
-3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan und rechtskräftiger Abbaubewilligungen. Rodungsersatz ist
+innerhalb des Naturschutzgebietes in begrenztem Umfange möglich, sofern
+dadurch die Schutzziele nicht gefährdet werden und der Ersatz in Form von
+Massnahmen zu Gunsten des Natur- und Landschaftsschutzes erfolgt.
 4
-
 Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+5
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. b bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
+3
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -153,15 +158,6 @@ Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
 Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 6
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
-des naturnahen Waldbaus.
-2
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
 
 2) GS 31.59, SGS 790
 
@@ -173,6 +169,15 @@ GS 33.1313
 
 790.441
 
+§ 6
+Waldareal
+1
+Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
+des naturnahen Waldbaus.
+2
+Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
+3
+Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
 § 7
 Jagd
 1
@@ -237,6 +242,26 @@ geändert
 
 GS 35.1119
 
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. b.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 5
+
+eingefügt
+
+GS 2024.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1313
@@ -245,7 +270,7 @@ GS 33.1313
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -265,6 +290,26 @@ Erlass
 Erstfassung
 
 GS 33.1313
+
+§ 3 Abs. 2, Bst. b.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 5
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 9 Abs. 1
 
