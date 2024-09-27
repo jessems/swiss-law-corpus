@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.490"
 title: "Verordnung über das Naturschutzgebiet «Löffelberg-Baanholz», Liesberg"
 lang: "de"
-version: "2011-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.490/versions/743/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.490/versions/4176/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4042"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Löffelberg-Baanholz», Liesberg
 
-Vom 01.03.2011 (Stand 01.04.2011)
+Vom 01.03.2011 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -46,7 +46,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese im Nutz- und Schutzkonzept nicht vorgesehen sind;
 - b. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten geschützter Arten;
 - c. Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen im Wald;
-- d. Campieren, Modellfliegen oder Gleitschirmfliegen;
+- d. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Gleitschirmfliegen;
 - e. sämtliche Kletteraktivitäten wie Felsklettern, Eisklettern oder Bouldern im ganzen Naturschutzgebiet, ausgenommen am «Rappenfels» in den Sektoren «Kapelle» und «Teufelswand», Routen 1 - 19;
 - f. Entfachen von Feuer;
 - g. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
@@ -60,6 +60,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 <sup>4</sup> Die Anlage der Wegverbindung vom Rohrbergbach zum Rohrbergweg bleibt unter grösstmöglicher Berücksichtigung der Schutzziele sowie nach Rücksprache mit der kantonalen Naturschutzfachstelle gewährleistet. Der bestehende Pfad, der nordöstlich des Rappenfelsens zur Fluematten führt, kann weiterhin als Wanderweg unterhalten werden.
 
+<sup>4<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. d bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+
 <sup>5</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
 <sup>6</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
@@ -72,7 +74,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 ###### § 5 Bewilligungen
 
-<sup>1</sup> Alle Veranstaltungen ab 50 Personen im Wald unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+<sup>1</sup> Alle Veranstaltungen mit mehr als 50 Personen im Wald unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen. \*
 
 <sup>2</sup> Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder, wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald beider Basel zuständig.
 
@@ -125,12 +127,18 @@ GS 37.0423
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 01.03.2011 | 01.04.2011 | Erlass | Erstfassung | GS 37.0423 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. d. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 5 Abs. 1 | geändert | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 01.03.2011 | 01.04.2011 | Erstfassung | GS 37.0423 |
+| § 3 Abs. 2, Bst. d. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 4<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 5 Abs. 1 | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 33.486, SGS 570
