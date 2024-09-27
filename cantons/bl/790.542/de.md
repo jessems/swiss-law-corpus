@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.542"
 title: "Verordnung über das Naturschutzgebiet «Hell», Liesberg"
 lang: "de"
-version: "2021-12-18"
-source: "https://www.lexfind.ch/tolv/248890/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/252962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33808"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Hell», Liesberg
-Vom 30. November 2021 (Stand 18. Dezember 2021)
+Vom 30. November 2021 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
 20. November 19911),
@@ -74,8 +74,7 @@ d.
 das Durchführen von Veranstaltungen jeglicher Art;
 e.
 das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
-f.
-das Befliegen mit Modellflugzeugen oder Drohnen;
+f. * das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
 g.
 das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
 Flüssigkeiten aller Art;
@@ -102,10 +101,10 @@ Nutzung der Wege erlaubt.
 Als Ausnahme vom Veranstaltungsverbot gemäss § 3 Abs. 1 Bst. d können
 im Zeitraum von November bis Februar im ganzen Schutzgebiet innerhalb von
 3 Jahren maximal 2 bewilligungspflichtige Orientierungsläufe von hohem öffentlichem Interesse (nationaler OL, Weltcup OL u. ä.) im Rahmen einer Veranstaltungsbewilligung freigegeben werden.
-7
-Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
-Schutzbestimmungen bewilligen.
-
+6bis
+Als Ausnahme vom Verbot gemäss § 3 Abs. 1 Bst. f bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.005
@@ -113,6 +112,10 @@ GS 2022.005
 3
 
 790.542
+
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
+Schutzbestimmungen bewilligen.
+7
 
 § 4
 Aufsicht, Pflege und Unterhalt
@@ -143,11 +146,6 @@ Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verurs
 Waldareal
 1
 Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
-§ 7
-Jagd
-1
-Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
-gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
 2) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -158,10 +156,14 @@ GS 2022.005
 
 790.542
 
+§ 7
+Jagd
+1
+Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
+gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
+2
 Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
 verjüngt werden können.
-2
-
 § 8
 Übertretungen
 1
@@ -180,8 +182,8 @@ GS 2022.005
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -200,6 +202,26 @@ Erlass
 Erstfassung
 
 GS 2022.005
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 1, Bst. f.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 6bis
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -209,10 +231,10 @@ GS 2022.005
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -229,6 +251,26 @@ Erlass
 Erstfassung
 
 GS 2022.005
+
+§ 3 Abs. 1, Bst. f.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 6bis
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
