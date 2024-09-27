@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.471"
 title: "Verordnung über das Naturschutzgebiet «Blauenweide», Blauen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.471/versions/3302/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.471/versions/4151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4090"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Blauenweide», Blauen
 
-Vom 11.12.2007 (Stand 01.01.2008)
+Vom 11.12.2007 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -52,7 +52,7 @@ beschliesst:
 - d. Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden, oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächigen Störungen oder Schädigungen von Standorten geschützter Arten;
 - e. Verlassen der erlaubten Wege sowie Laufenlassen von Hunden;
 - f. Durchführen von nicht bewilligten Veranstaltungen;
-- g. Campieren oder Modellfliegen;
+- g. \* Campieren, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen;
 - h. Entfachen von Feuer ausserhalb der bezeichneten Feuerstellen;
 - i. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialen und Flüssigkeiten aller Art;
 - j. Reiten oder Befahren des Gebietes mit Velos oder Mountainbikes abseits der erlaubten Wege sowie unbewilligtes Befahren mit Motorfahrzeugen;
@@ -63,6 +63,8 @@ beschliesst:
 - o. Veränderungen der Wald-Offenland-Verteilung durch Aufforstungen, Neupflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, soweit diese im Widerspruch zu den Schutzzielen stehen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen, welche der Pflege und Aufwertung des Naturschutzgebiets dienen.
+
+<sup>3<sup>bis</sup></sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. g bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 <sup>4</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 
@@ -129,12 +131,16 @@ GS 36.0444
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | GS 36.0444 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. g. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 3<sup>bis</sup> | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | GS 36.0444 |
+| § 3 Abs. 2, Bst. g. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 3<sup>bis</sup> | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790
 [^2]: SGS 790
