@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.458"
 title: "Verordnung über das Naturschutzgebiet «Rifenstein-Horniflue», Gemeinden Reigoldswil und Titterten"
 lang: "de"
-version: "2003-01-13"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.458/versions/1167/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.458/versions/4138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4071"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Rifenstein-Horniflue», Gemeinden Reigoldswil und Titterten
 
-Vom 09.12.2002 (Stand 13.01.2003)
+Vom 09.12.2002 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -61,9 +61,12 @@ beschliesst:
 - j. Befahren mit Motorfahrzeugen ohne Berechtigung;
 - k. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
 - l. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- m. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind.
+- m. \* Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und Schutzkonzept nicht enthalten sind;
+- n. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege sowie der Unterhalt, die Untersuchung und Restaurierung der archäologischen Stätten durch die Kantonsarchäologie bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+
+<sup>4</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. n bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Bewilligungen
 
@@ -124,12 +127,18 @@ GS 34.0905
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 09.12.2002 | 13.01.2003 | Erlass | Erstfassung | GS 34.0905 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. m. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. n. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 4 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.12.2002 | 13.01.2003 | Erstfassung | GS 34.0905 |
+| § 3 Abs. 2, Bst. m. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. n. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 4 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: SGS 790, GS 31.59
 [^2]: SGS 790, GS 31.59
