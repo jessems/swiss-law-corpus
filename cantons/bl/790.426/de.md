@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.426"
 title: "Verordnung über das Naturschutzgebiet «Rütihard-Rothallen», Muttenz"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.426/versions/692/show_as_json"
+version: "2024-09-28"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.426/versions/4029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3917"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Rütihard-Rothallen», Muttenz
 
-Vom 15.12.1998 (Stand 01.01.2007)
+Vom 15.12.1998 (Stand 28.09.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
 
@@ -46,20 +46,23 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 - a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
 - b. Campieren, Lagern in Gruppen ausserhalb der bezeichneten Bereiche und Open-Air-Veranstaltungen;
-- c. Durchführen von sportlichen Veranstaltungen abseits der bezeichneten Wege;
+- c. \* Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen ausserhalb der Sperrgebiete sowie Durchführen von Veranstaltungen innerhalb der Sperrgebiete gemäss Anhang;
 - d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 - e. Entfachen von Feuer ausserhalb der bewilligten Feuerstellen;
 - f. Laufenlassen von Hunden, Reiten sowie Befahren mit Mountainbikes abseits der bezeichneten Wege;
 - g. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
 - h. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
 - i. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungs- und Pflegekonzept nicht enthalten sind;
-- j. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
+- j. \* Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist;
+- k. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
 
 <sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutzungs- und Pflegekonzept.
 
 <sup>4</sup> Der Unterhalt rechtmässig bestehender Wald- und Maschinenwege bleibt gewährleistet.
 
 <sup>5</sup> Traditionelle kommunale Veranstaltungen bleiben im Rahmen der Schutzziele gewährleistet.
+
+<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
 
 ###### § 4 Aufsicht, Pflege und Unterhalt
 
@@ -107,19 +110,33 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 
 GS 33.0480
 
+# Anhänge
+
+- [Anhang 1: Sperrgebiete für Veranstaltungen](https://bl.clex.ch/api/annex_document_dictionaries/22580)
+
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.12.1998 | 01.02.1999 | Erlass | Erstfassung | GS 33.0480 |
 | 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. j. | geändert | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
+| 27.08.2024 | 28.09.2024 | Anhang 1 | eingefügt | GS 2024.057 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.12.1998 | 01.02.1999 | Erstfassung | GS 33.0480 |
+| § 3 Abs. 2, Bst. c. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. j. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
+| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
+| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
+| Anhang 1 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
 
 [^1]: GS 31.59, SGS 790
 [^2]: GS 31.59, SGS 790
