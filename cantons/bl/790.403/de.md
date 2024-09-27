@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.403"
 title: "Verordnung über das Naturschutzgebiet «Reinacherheide», Reinach und Arlesheim"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/222298/de"
+version: "2024-09-28"
+source: "https://www.lexfind.ch/tolv/248797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3970"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Reinacherheide», Reinach
 und Arlesheim *
-Vom 7. September 1993 (Stand 1. Januar 2009)
+Vom 7. September 1993 (Stand 28. September 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
 § 1*
 Schutzgebiet
@@ -96,8 +96,9 @@ g.
 Pflücken, Ausgraben und Einbringen von Pflanzen sowie Stören, Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
 h.
 Einsatz von chemischen Mitteln zur Schädlingsbekämpfung sowie Ausbringen von Düngemitteln;
-i.
-Befahren ohne Berechtigung, ausgenommen Veloverkehr auf dem Verbindungsweg zwischen Schwimmbad und Birsbrücke.
+i. * Befahren ohne Berechtigung, ausgenommen Veloverkehr auf dem Verbindungsweg zwischen Schwimmbad und Birsbrücke;
+k. * Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen.
 3
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegekonzept sowie im Zusammenhang mit der Grundwassernutzung.
 4
@@ -122,6 +123,10 @@ beim Forstamt beider Basel einzureichen. *
 6
 Der Unterhalt und die Nutzung der bestehenden Zufahrt zum Kraftwerk Dornachbrugg sowie die Rechte der privaten Grundeigentümerschaft bezüglich
 Eigengebrauch bleiben gewährleistet. *
+7
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
 5
 
 § 4
@@ -147,9 +152,6 @@ Die Kommission setzt sich aus 7 Mitgliedern zusammen. Aufgaben und Kompetenzen d
 3
 Die kantonale Naturschutzfachstelle erarbeitet in Zusammenarbeit mit der
 Kommission ein Schutz- und Pflegekonzept, welches periodisch zu überarbeiten ist.
-4
-Das Konzept dient als Grundlage für Schutz-, Pflege-, Unterhalts- und Gestaltungsmassnahmen im Naturschutzgebiet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.352
@@ -157,6 +159,9 @@ GS 31.352
 4
 
 790.403
+
+Das Konzept dient als Grundlage für Schutz-, Pflege-, Unterhalts- und Gestaltungsmassnahmen im Naturschutzgebiet.
+4
 
 § 7
 Jagd und Fischerei
@@ -181,7 +186,7 @@ Interesse des Schutzzieles zu erlassen und Fehlbare zu verzeigen (§ 28 Absatz 4
 § 9
 Aufhebung bisherigen Rechts
 1
-Die Regierungsratsverordnung vom 28. Mai 1974 2) über die Reinacherheide,
+Die Regierungsratsverordnung vom 28. Mai 19742) über die Reinacherheide,
 die Birs und die beidseitigen Birsufer wird aufgehoben.
 § 10
 Inkrafttreten
@@ -198,8 +203,8 @@ GS 31.352
 
 5
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -243,7 +248,7 @@ GS 36.841
 
 01.01.2009
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 geändert
 
@@ -253,7 +258,7 @@ GS 36.841
 
 01.01.2009
 
-§ 2 Abs. 1, lit. f.
+§ 2 Abs. 1, Bst. f.
 
 geändert
 
@@ -263,7 +268,7 @@ GS 36.841
 
 01.01.2009
 
-§ 2 Abs. 1, lit. g.
+§ 2 Abs. 1, Bst. g.
 
 geändert
 
@@ -273,7 +278,7 @@ GS 36.841
 
 01.01.2009
 
-§ 2 Abs. 1, lit. h.
+§ 2 Abs. 1, Bst. h.
 
 geändert
 
@@ -283,7 +288,7 @@ GS 36.841
 
 01.01.2009
 
-§ 2 Abs. 1, lit. i.
+§ 2 Abs. 1, Bst. i.
 
 eingefügt
 
@@ -293,7 +298,7 @@ GS 36.841
 
 01.01.2009
 
-§ 2 Abs. 1, lit. j.
+§ 2 Abs. 1, Bst. j.
 
 eingefügt
 
@@ -303,7 +308,7 @@ GS 36.841
 
 01.01.2009
 
-§ 2 Abs. 1, lit. k.
+§ 2 Abs. 1, Bst. k.
 
 eingefügt
 
@@ -313,7 +318,7 @@ GS 36.841
 
 01.01.2009
 
-§ 3 Abs. 2, lit. f.
+§ 3 Abs. 2, Bst. f.
 
 geändert
 
@@ -348,6 +353,36 @@ GS 36.841
 eingefügt
 
 GS 36.841
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. i.
+
+geändert
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 2, Bst. k.
+
+eingefügt
+
+GS 2024.057
+
+27.08.2024
+
+28.09.2024
+
+§ 3 Abs. 7
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -360,7 +395,7 @@ GS 31.352
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -398,7 +433,7 @@ totalrevidiert
 
 GGS 36.841
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 02.12.2008
 
@@ -408,7 +443,7 @@ geändert
 
 GS 36.841
 
-§ 2 Abs. 1, lit. f.
+§ 2 Abs. 1, Bst. f.
 
 02.12.2008
 
@@ -418,7 +453,7 @@ geändert
 
 GS 36.841
 
-§ 2 Abs. 1, lit. g.
+§ 2 Abs. 1, Bst. g.
 
 02.12.2008
 
@@ -428,7 +463,7 @@ geändert
 
 GS 36.841
 
-§ 2 Abs. 1, lit. h.
+§ 2 Abs. 1, Bst. h.
 
 02.12.2008
 
@@ -438,7 +473,7 @@ geändert
 
 GS 36.841
 
-§ 2 Abs. 1, lit. i.
+§ 2 Abs. 1, Bst. i.
 
 02.12.2008
 
@@ -448,7 +483,7 @@ eingefügt
 
 GS 36.841
 
-§ 2 Abs. 1, lit. j.
+§ 2 Abs. 1, Bst. j.
 
 02.12.2008
 
@@ -458,7 +493,7 @@ eingefügt
 
 GS 36.841
 
-§ 2 Abs. 1, lit. k.
+§ 2 Abs. 1, Bst. k.
 
 02.12.2008
 
@@ -468,7 +503,7 @@ eingefügt
 
 GS 36.841
 
-§ 3 Abs. 2, lit. f.
+§ 3 Abs. 2, Bst. f.
 
 02.12.2008
 
@@ -477,6 +512,26 @@ GS 36.841
 geändert
 
 GS 36.841
+
+§ 3 Abs. 2, Bst. i.
+
+27.08.2024
+
+28.09.2024
+
+geändert
+
+GS 2024.057
+
+§ 3 Abs. 2, Bst. k.
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 § 3 Abs. 4
 
@@ -507,6 +562,16 @@ GS 36.841
 eingefügt
 
 GS 36.841
+
+§ 3 Abs. 7
+
+27.08.2024
+
+28.09.2024
+
+eingefügt
+
+GS 2024.057
 
 * Änderungstabellen am Schluss des Erlasses
 
