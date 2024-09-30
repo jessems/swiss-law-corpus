@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordonnance du 14 juin 1999 sur l'organisation du Département fédéral de l'économie, de la formation et de la recherche (Org DEFR)"
 short: "Org DEFR"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-344-20220101-fr-xml-8.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-1999-344-20241001-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance sur l’organisation<br>du Département fédéral de l’économie, d
 
 (Org DEFR)[^1]
 
-du 14 juin 1999 (État le 1<sup>er</sup> janvier 2022)
+du 14 juin 1999 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -95,21 +95,23 @@ Il poursuit notamment les objectifs suivants:
 - i. contribuer à l’insertion ou à la réinsertion des demandeurs d’emploi et assurer aux chômeurs un revenu compensatoire convenable;
 - j. favoriser les relations entre les partenaires sociaux;
 - k.[^11] …
-- 1.[^12] faciliter l’adoption et la mise en oeuvre de mesures destinées à réduire la charge administrative et les coûts de la réglementation pesant sur les petites et moyennes entreprises (PME) ainsi qu’à assurer la cohérence de la politique fédérale en leur faveur.
+- l.[^12] faciliter l’adoption et la mise en oeuvre de mesures destinées à réduire la charge administrative et les coûts de la réglementation pesant sur les petites et moyennes entreprises (PME) ainsi qu’à assurer la cohérence de la politique fédérale en leur faveur.
 
 <sup>2bis</sup> Le SECO édite des publications périodiques sur la politique économique générale et les tendances conjoncturelles.[^13]
 
 <sup>2ter</sup> Le SECO est le service spécialisé dans l’analyse d’impact de la réglementation (AIR). Il fournit les bases méthodologiques des AIR, et conseille et épaule les autres unités administratives dans la réalisation de ces analyses.[^14]
 
-<sup>3</sup> Les tâches et compétences du SECO dans le domaine de la coopération au développement et de la coopération avec les pays de l’Est sont réglées dans des actes législatifs particuliers[^15].
+<sup>2quater</sup> Le SECO suit l’évolution de la charge réglementaire conformément à l’art. 6 de la loi fédérale du 29 septembre 2023 sur l’allégement des coûts de la réglementation pour les entreprises[^15].[^16]
+
+<sup>3</sup> Les tâches et compétences du SECO dans le domaine de la coopération au développement et de la coopération avec les pays de l’Est sont réglées dans des actes législatifs particuliers[^17].
 
 <sup>4</sup> Le SECO est compétent en matière de législation sur la politique économique; les tâches du Département fédéral de justice et police (DFJP) concernant la politique du marché du travail dans les domaines des étrangers et des réfugiés ainsi que la législation en matière de droit privé sont réservées.
 
-<sup>5</sup> Le SECO a qualité pour recourir devant le Tribunal fédéral dans le domaine de l’assurance-chômage.[^16]
+<sup>5</sup> Le SECO a qualité pour recourir devant le Tribunal fédéral dans le domaine de l’assurance-chômage.[^18]
 
-<sup>6</sup> Le Service d’accréditation suisse (SAS) est subordonné au SECO. Il accrédite les organismes d’essai et d’évaluation de la conformité publics et privés en Suisse dans le respect des prescriptions internationales reconnues.[^17]
+<sup>6</sup> Le Service d’accréditation suisse (SAS) est subordonné au SECO. Il accrédite les organismes d’essai et d’évaluation de la conformité publics et privés en Suisse dans le respect des prescriptions internationales reconnues.[^19]
 
-###### Art. 6[^18] Secrétariat d’État à la formation, à la recherche et à l’innovation
+###### Art. 6[^20] Secrétariat d’État à la formation, à la recherche et à l’innovation
 
 <sup>1</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) est le centre de compétence de la Confédération pour les questions de portée nationale ou internationale relevant de la politique de formation, de recherche et d’innovation. Il veille à l’excellence de l’espace de formation, de recherche et d’innovation suisse.
 
@@ -129,28 +131,28 @@ Le SEFRI poursuit notamment les objectifs suivants:
 
 <sup>4</sup> Il est l’interlocuteur des autorités et institutions nationales et internationales dans son domaine de compétences; il représente la Confédération dans les enceintes nationales et la Suisse dans les enceintes internationales.
 
-<sup>5</sup> Il est l’organe de contact national pour la reconnaissance des qualifications professionnelles étrangères et assure la coordination entre les organes compétents. Il est chargé de reconnaître les maturités cantonales et d’établir le niveau d’équivalence des qualifications professionnelles et des diplômes et certificats étrangers délivrés dans les domaines de la formation professionnelle et des hautes écoles spécialisées.[^19]
+<sup>5</sup> Il est l’organe de contact national pour la reconnaissance des qualifications professionnelles étrangères et assure la coordination entre les organes compétents. Il est chargé de reconnaître les maturités cantonales et d’établir le niveau d’équivalence des qualifications professionnelles et des diplômes et certificats étrangers délivrés dans les domaines de la formation professionnelle et des hautes écoles spécialisées.[^21]
 
 ###### Art. 7 Office fédéral de l’agriculture
 
-<sup>1</sup> L’Office fédéral de l’agriculture (OFAG) est le centre de compétence de la Confédération pour les questions relevant du secteur agricole, du droit foncier rural et du droit sur le bail à ferme agricole.[^20]
+<sup>1</sup> L’Office fédéral de l’agriculture (OFAG) est le centre de compétence de la Confédération pour les questions relevant du secteur agricole, du droit foncier rural et du droit sur le bail à ferme agricole.[^22]
 
 <sup>2</sup>
 
 Il poursuit notamment les objectifs suivants:
 
 - a. promouvoir dans le domaine économique intérieur et extérieur une agriculture multifonctionnelle appelée à apporter une contribution essentielle à la sécurité de l’approvisionnement de la population en denrées alimentaires, à la conservation des ressources naturelles, à l’entretien du paysage rural et à l’occupation décentralisée du territoire;
-- b.[^21] créer et garantir des conditions-cadre favorables permettant la production et l’écoulement de denrées agricoles en Suisse et à l’étranger, des prestations écologiques de l’agriculture au moyen d’une exploitation compatible avec l’environnement, un développement de l’agriculture acceptable du point de vue social, ainsi qu’une propriété foncière rurale.
+- b.[^23] créer et garantir des conditions-cadre favorables permettant la production et l’écoulement de denrées agricoles en Suisse et à l’étranger, des prestations écologiques de l’agriculture au moyen d’une exploitation compatible avec l’environnement, un développement de l’agriculture acceptable du point de vue social, ainsi qu’une propriété foncière rurale.
 
-<sup>3</sup> Agroscope est subordonné à l’OFAG. Il est le centre de compétence de la Confédération dans le domaine de la recherche agronomique et agroalimentaire. Il soutient les efforts de l’agriculture pour la production de denrées alimentaires de haute qualité et compétitives qui répondent aux exigences du développement durable. Son organisation et ses tâches sont régies par les art. 114 et 115 de la loi du 29 avril 1998 sur l’agriculture[^22] et par l’ordonnance du 23 mai 2012 sur la recherche agronomique[^23].[^24]
+<sup>3</sup> Agroscope est subordonné à l’OFAG. Il est le centre de compétence de la Confédération dans le domaine de la recherche agronomique et agroalimentaire. Il soutient les efforts de l’agriculture pour la production de denrées alimentaires de haute qualité et compétitives qui répondent aux exigences du développement durable. Son organisation et ses tâches sont régies par les art. 114 et 115 de la loi du 29 avril 1998 sur l’agriculture[^24] et par l’ordonnance du 23 mai 2012 sur la recherche agronomique[^25].[^26]
 
-<sup>4</sup> … [^25]
+<sup>4</sup> … [^27]
 
 <sup>5</sup> L’OFAG gère le secrétariat du comité national de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (comité suisse de la FAO).
 
-<sup>6</sup> Dans le domaine de la propriété intellectuelle, l’OFAG accomplit les tâches qui lui sont dévolues par la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^26].
+<sup>6</sup> Dans le domaine de la propriété intellectuelle, l’OFAG accomplit les tâches qui lui sont dévolues par la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^28].
 
-###### Art. 8[^27]
+###### Art. 8[^29]
 
 ###### Art. 9 Office fédéral pour l’approvisionnement économique du pays
 
@@ -164,11 +166,11 @@ En collaboration avec l’économie privée, l’OFAE poursuit notamment les obj
 - b. en cas de perturbation de l’approvisionnement en biens et services d’importance vitale, veiller conjointement avec l’économie privée à ce que les importations, les stocks, la consommation, les services et la logistique soient coordonnés au mieux grâce à des mesures de réglementation appropriées;
 - c. encourager la coopération et la solidarité internationales pour assurer la sécurité de l’approvisionnement.
 
-<sup>3</sup> L’organisation de l’approvisionnement économique du pays est réglée dans des actes législatifs particuliers[^28].
+<sup>3</sup> L’organisation de l’approvisionnement économique du pays est réglée dans des actes législatifs particuliers[^30].
 
 ###### Art. 10 Office fédéral du logement
 
-<sup>1</sup> L’Office fédéral du logement (OFL) est le centre de compétence de la Confédération en matière de politique du logement. Il est compétent en ce qui concerne les mesures d’aide à la construction et à l’accession à la propriété de logements et il accomplit des tâches relevant du droit du bail à loyer dans le respect de l’art. 109 de la Constitution[^29].[^30]
+<sup>1</sup> L’Office fédéral du logement (OFL) est le centre de compétence de la Confédération en matière de politique du logement. Il est compétent en ce qui concerne les mesures d’aide à la construction et à l’accession à la propriété de logements et il accomplit des tâches relevant du droit du bail à loyer dans le respect de l’art. 109 de la Constitution[^31].[^32]
 
 <sup>2</sup>
 
@@ -179,9 +181,9 @@ Il poursuit notamment les objectifs suivants:
 - c. empêcher que les contrats de bail ne donnent lieu à des prétentions abusives et veiller à l’équilibre des intérêts divergents des bailleurs et des locataires;
 - d. encourager les rapports contractuels paritaires entre bailleurs et locataires, notamment les contrats-cadres de baux à loyer et leur déclaration de force obligatoire générale.
 
-<sup>3</sup> …[^31]
+<sup>3</sup> …[^33]
 
-###### Art. 10a[^32] Office fédéral du service civil
+###### Art. 10a[^34] Office fédéral du service civil
 
 <sup>1</sup> L’Office fédéral du service civil (CIVI) est le centre de compétence de la Confédération pour le service civil. Il pourvoit au traitement rapide des demandes d’admission au service civil, assure l’organisation efficace de l’affectation des personnes astreintes au service civil (personnes astreintes) et veille à ce que l’utilité économique de ce service soit garantie.
 
@@ -193,7 +195,7 @@ Le CIVI assume notamment les tâches suivantes:
 - b. il reconnaît les établissements d’affectation;
 - c. il place les personnes astreintes.
 
-<sup>3</sup> L’organisation et les tâches précises du CIVI sont réglées dans la loi du 6 octobre 1995 sur le service civil[^33] et les ordonnances qui s’y rapportent.
+<sup>3</sup> L’organisation et les tâches précises du CIVI sont réglées dans la loi du 6 octobre 1995 sur le service civil[^35] et les ordonnances qui s’y rapportent.
 
 ## Section 3 Autres unités de l’administration fédérale centrale
 
@@ -203,23 +205,23 @@ Le CIVI assume notamment les tâches suivantes:
 
 <sup>2</sup> L’objectif de la Surveillance des prix est d’empêcher et d’éliminer les prix abusifs et d’instaurer la transparence en matière de prix.
 
-<sup>3</sup> L’organisation et les tâches de la Surveillance des prix sont réglées dans des actes législatifs particuliers[^34].
+<sup>3</sup> L’organisation et les tâches de la Surveillance des prix sont réglées dans des actes législatifs particuliers[^36].
 
 ###### Art. 12 Bureau de la consommation
 
 <sup>1</sup> Le Bureau de la consommation est le centre de compétence de la Confédération pour les questions qui concernent les consommateurs dans le cadre de la politique économique générale.
 
-<sup>2</sup> L’organisation et les tâches du Bureau de la consommation sont réglées dans des actes législatifs particuliers[^35].
+<sup>2</sup> L’organisation et les tâches du Bureau de la consommation sont réglées dans des actes législatifs particuliers[^37].
 
-###### Art. 13[^36]
+###### Art. 13[^38]
 
-###### Art. 14[^37]
+###### Art. 14[^39]
 
 # Chapitre 3 Unités de l’administration fédérale décentralisée
 
 ###### Art. 15 Commission de la concurrence
 
-<sup>1</sup> La Commission de la concurrence (COMCO) et son secrétariat sont le centre de compétence de la Confédération pour les questions de concurrence et les questions relevant de la loi sur le marché intérieur[^38].
+<sup>1</sup> La Commission de la concurrence (COMCO) et son secrétariat sont le centre de compétence de la Confédération pour les questions de concurrence et les questions relevant de la loi sur le marché intérieur[^40].
 
 <sup>2</sup>
 
@@ -228,58 +230,58 @@ La COMCO poursuit notamment les objectifs suivants:
 - a. favoriser la concurrence dans l’intérêt d’une économie de marché fondée sur un régime libéral;
 - b. favoriser l’accès sans discrimination au marché intérieur suisse.
 
-<sup>2bis</sup> …[^39]
+<sup>2bis</sup> …[^41]
 
-<sup>3</sup> L’organisation et les tâches de la COMCO sont réglées dans des actes législatifs particuliers[^40].
+<sup>3</sup> L’organisation et les tâches de la COMCO sont réglées dans des actes législatifs particuliers[^42].
 
-###### Art. 15a[^41] Domaine des EPF
+###### Art. 15a[^43] Domaine des EPF
 
 <sup>1</sup> Le domaine des écoles polytechniques fédérales (domaine des EPF) participe à la préparation et à la mise en œuvre de la politique fédérale des hautes écoles, de la recherche et de la technologie.
 
-<sup>2</sup> Les tâches et l’organisation du domaine des EPF sont régies par la loi du 4 octobre 1991 sur les EPF[^42] et par l’ordonnance du 19 novembre 2003 sur le domaine des EPF[^43].
+<sup>2</sup> Les tâches et l’organisation du domaine des EPF sont régies par la loi du 4 octobre 1991 sur les EPF[^44] et par l’ordonnance du 19 novembre 2003 sur le domaine des EPF[^45].
 
-###### Art. 15b[^44] École polytechnique fédérale de Zurich et École polytechnique fédérale de Lausanne
+###### Art. 15b[^46] École polytechnique fédérale de Zurich et École polytechnique fédérale de Lausanne
 
-Les tâches et l’organisation de l’École polytechnique fédérale de Zurich (EPFZ) et de l’École polytechnique fédérale de Lausanne (EPFL) sont régies par la loi du 4 octobre 1991 sur les EPF[^45] et par les ordonnances édictées par le Conseil fédéral et par le Conseil des EPF en exécution de cette loi.
+Les tâches et l’organisation de l’École polytechnique fédérale de Zurich (EPFZ) et de l’École polytechnique fédérale de Lausanne (EPFL) sont régies par la loi du 4 octobre 1991 sur les EPF[^47] et par les ordonnances édictées par le Conseil fédéral et par le Conseil des EPF en exécution de cette loi.
 
-###### Art. 15c[^46] Établissements de recherche du domaine des EPF
+###### Art. 15c[^48] Établissements de recherche du domaine des EPF
 
-Les tâches et l’organisation des quatre établissements de recherche du domaine des EPF ci-après sont régies par la loi du 4 octobre 1991 sur les EPF[^47] et par les ordonnances édictées par le Conseil fédéral et par le Conseil des EPF en exécution de cette loi:
+Les tâches et l’organisation des quatre établissements de recherche du domaine des EPF ci-après sont régies par la loi du 4 octobre 1991 sur les EPF[^49] et par les ordonnances édictées par le Conseil fédéral et par le Conseil des EPF en exécution de cette loi:
 
 - a. Institut Paul Scherrer (PSI);
 - b. Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL);
 - c. Laboratoire fédéral d’essai des matériaux et de recherche (EMPA);
 - d. Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG).
 
-###### Art. 15d[^48] Agence suisse pour l’encouragement de l’innovation
+###### Art. 15d[^50] Agence suisse pour l’encouragement de l’innovation
 
-<sup>1</sup> Innosuisse est l’organe de la Confédération chargé d’encourager l’innovation fondée sur la science dans toutes les disciplines représentées dans les établissements de recherche du domaine des hautes écoles selon l’art. 4, let. c, de la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation[^49].
+<sup>1</sup> Innosuisse est l’organe de la Confédération chargé d’encourager l’innovation fondée sur la science dans toutes les disciplines représentées dans les établissements de recherche du domaine des hautes écoles selon l’art. 4, let. c, de la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation[^51].
 
-<sup>2</sup> L’organisation et les tâches d’Innosuisse sont régies par la loi du 17 juin 2016 sur Innosuisse[^50].
+<sup>2</sup> L’organisation et les tâches d’Innosuisse sont régies par la loi du 17 juin 2016 sur Innosuisse[^52].
 
-###### Art. 15e[^51] Haute école fédérale en formation professionnelle
+###### Art. 15e[^53] Haute école fédérale en formation professionnelle
 
 <sup>1</sup> La HEFP est le centre de compétence de la Confédération pour l’enseignement et la recherche dans les domaines de la formation professionnelle, de la pédagogie professionnelle et du développement professionnel.
 
-<sup>2</sup> L’organisation et les tâches de l’école sont réglées dans l’ordonnance du 14 septembre 2005 sur l’Institut fédéral des hautes études en formation professionnelle[^52].
+<sup>2</sup> L’organisation et les tâches de l’école sont réglées dans l’ordonnance du 14 septembre 2005 sur l’Institut fédéral des hautes études en formation professionnelle[^54].
 
-###### Art. 15f[^53] Assurance suisse contre les risques à l’exportation
+###### Art. 15f[^55] Assurance suisse contre les risques à l’exportation
 
-L’organisation et les tâches de l’Assurance suisse contre les risques à l’exportation (ASRE) sont régies par la loi fédérale du 16 décembre 2005 sur l’Assurance suisse contre les risques à l’exportation[^54].
+L’organisation et les tâches de l’Assurance suisse contre les risques à l’exportation (ASRE) sont régies par la loi fédérale du 16 décembre 2005 sur l’Assurance suisse contre les risques à l’exportation[^56].
 
-###### Art. 15g[^55] Suisse Tourisme
+###### Art. 15g[^57] Suisse Tourisme
 
-L’organisation et les tâches de Suisse Tourisme (ST) sont régies par la loi du 21 décembre 1955 concernant Suisse Tourisme[^56].
+L’organisation et les tâches de Suisse Tourisme (ST) sont régies par la loi du 21 décembre 1955 concernant Suisse Tourisme[^58].
 
-###### Art. 15h[^57] Société suisse de crédit hôtelier
+###### Art. 15h[^59] Société suisse de crédit hôtelier
 
-L’organisation et les tâches de la Société suisse de crédit hôtelier (SCH) sont régies par la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement[^58].
+L’organisation et les tâches de la Société suisse de crédit hôtelier (SCH) sont régies par la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement[^60].
 
-###### Art. 15i[^59] SIFEM SA
+###### Art. 15i[^61] SIFEM SA
 
 <sup>1</sup> SIFEM SA est une société anonyme de la Confédération régie par le droit privé. Société financière de développement, elle investit dans des fonds locaux ou régionaux œuvrant en faveur des PME dans les pays en développement ou les pays émergents.
 
-<sup>2</sup> Les tâches et l’organisation de SIFEM SA sont régies par l’ordonnance du 12 décembre 1977 concernant la coopération au développement et l’aide humanitaire internationales[^60].
+<sup>2</sup> Les tâches et l’organisation de SIFEM SA sont régies par l’ordonnance du 12 décembre 1977 concernant la coopération au développement et l’aide humanitaire internationales[^62].
 
 # Chapitre 4 Dispositions finales
 
@@ -293,10 +295,10 @@ Le département édicte un règlement d’organisation au sens de l’art. 29 OL
 
 Sont abrogés:
 
-- a. l’arrêté du Conseil fédéral du 15 janvier 1946 sur l’organisation de l’Office fédéral de l’industrie, des arts et métiers et du travail[^61];
-- b. l’ordonnance du 1<sup>er</sup> juillet 1992 concernant l’Institut de virologie et d’immunoprophylaxie[^62].
+- a. l’arrêté du Conseil fédéral du 15 janvier 1946 sur l’organisation de l’Office fédéral de l’industrie, des arts et métiers et du travail[^63];
+- b. l’ordonnance du 1<sup>er</sup> juillet 1992 concernant l’Institut de virologie et d’immunoprophylaxie[^64].
 
-<sup>2</sup> à <sup>4</sup> …[^63]
+<sup>2</sup> à <sup>4</sup> …[^65]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -316,52 +318,54 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1999.
 [^12]: Introduite par l’art. 15 de l’O du 8 déc. 2006 sur la coordination de la politique de la Confédération en faveur des petites et moyennes entreprises (RO 2007 73). Nouvelle teneur le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 [^13]: Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 7).
 [^14]: Introduit par le ch. I de l’O du 6 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2019 4733).
-[^15]: O du 12 déc. 1977 sur la coopération au développement et l’aide humanitaire internationale (RS 974.01). O du 19 déc. 2018 sur la coopération avec les États d’Europe de l’Est (RS 974.11). O du 14 août 1991 concernant l’exécution, dans les pays en développement, de programmes et de projets en faveur de l’environnement global (RS 172.018).
-[^16]: Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^17]: Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^18]: Nouvelle teneur selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-[^19]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3175).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5391).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5391).
-[^22]: RS 910.1
-[^23]: RS 915.7
-[^24]: Nouvelle teneur selon l’art. 14, al. 2, de l’O du 23 mai 2012 sur la recherche agronomique, en vigueur depuis le 1er janv. 2013 (RO 2012 3431).
-[^25]: Abrogé par l’annexe 3 ch. 5 de l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
-[^26]: RS 232.16
-[^27]: Abrogé par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
-[^28]: L du 17 juin 2016 sur l’approvisionnement du pays (RS 531); O du 6 mai 2017 sur l’approvisionnement économique (RS 531.11).
-[^29]: RS 101
-[^30]: Nouvelle teneur selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-[^31]: Abrogé par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
-[^32]: Introduit par le ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4573).
-[^33]: RS 824.0
-[^34]: LF du 20 déc. 1985 concernant la surveillance des prix (RS 942.20).
-[^35]: LF du 5 oct. 1990 sur l’information des consommatrices et des consommateurs (RS 944.0).
-[^36]: Abrogé par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
-[^37]: Abrogé par le ch. I de l’O du 7 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4573).
-[^38]: LF du 6 oct. 1995 sur le marché intérieur (RS 943.02). Loi du 6 oct. 1995 sur les cartels (RS 251).
-[^39]: Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 1067). Abrogé par l’annexe 3 ch. 5 de l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
-[^40]: LF du 6 oct. 1995 sur le marché intérieur (RS 943.02).Loi du 6 oct. 1995 sur les cartels (RS 251). LF du 21 déc. 1948 sur l’aviation (RS 748.0).
-[^41]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-[^42]: RS 414.110
-[^43]: RS 414.110.3
-[^44]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-[^45]: RS 414.110
+[^15]: RS 930.31
+[^16]: Introduit par le ch. I de l’O du 15 mars 2024, en vigueur du 1er oct. 2024 au 30 sept. 2034 (RO 2024 121).
+[^17]: O du 12 déc. 1977 sur la coopération au développement et l’aide humanitaire internationale (RS 974.01). O du 19 déc. 2018 sur la coopération avec les États d’Europe de l’Est (RS 974.11). O du 14 août 1991 concernant l’exécution, dans les pays en développement, de programmes et de projets en faveur de l’environnement global (RS 172.018).
+[^18]: Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^19]: Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^20]: Nouvelle teneur selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+[^21]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3175).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5391).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5391).
+[^24]: RS 910.1
+[^25]: RS 915.7
+[^26]: Nouvelle teneur selon l’art. 14, al. 2, de l’O du 23 mai 2012 sur la recherche agronomique, en vigueur depuis le 1er janv. 2013 (RO 2012 3431).
+[^27]: Abrogé par l’annexe 3 ch. 5 de l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
+[^28]: RS 232.16
+[^29]: Abrogé par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
+[^30]: L du 17 juin 2016 sur l’approvisionnement du pays (RS 531); O du 6 mai 2017 sur l’approvisionnement économique (RS 531.11).
+[^31]: RS 101
+[^32]: Nouvelle teneur selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+[^33]: Abrogé par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
+[^34]: Introduit par le ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4573).
+[^35]: RS 824.0
+[^36]: LF du 20 déc. 1985 concernant la surveillance des prix (RS 942.20).
+[^37]: LF du 5 oct. 1990 sur l’information des consommatrices et des consommateurs (RS 944.0).
+[^38]: Abrogé par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
+[^39]: Abrogé par le ch. I de l’O du 7 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4573).
+[^40]: LF du 6 oct. 1995 sur le marché intérieur (RS 943.02). Loi du 6 oct. 1995 sur les cartels (RS 251).
+[^41]: Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 1067). Abrogé par l’annexe 3 ch. 5 de l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
+[^42]: LF du 6 oct. 1995 sur le marché intérieur (RS 943.02).Loi du 6 oct. 1995 sur les cartels (RS 251). LF du 21 déc. 1948 sur l’aviation (RS 748.0).
+[^43]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+[^44]: RS 414.110
+[^45]: RS 414.110.3
 [^46]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 [^47]: RS 414.110
-[^48]: Anciennement art. 15a. Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010 (RO 2010 3175). Nouvelle teneur selon l’annexe ch. 2 de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^49]: RS 420.1
-[^50]: RS 420.2
-[^51]: Anciennement art. 15a, puis 15b. Introduit par l’annexe ch. 1 de l’O du 14 sept. 2005 sur l’IFFP, en vigueur depuis le 1er janv. 2007 (RO 2005 4607).
-[^52]: [RO 2005 4607; 2006 4867; 2009 5933; 2011 1369; 2016 575. RO 2021 405 art. 5 al. 1]. Voir actuellement l’O du 18 juin 2021 sur la HEFP (RS 412.106.1).
-[^53]: Anciennement art. 15b, puis 15c. Introduit par l’art. 30 ch. 1 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RO 2006 4403).
-[^54]: RS 946.10
-[^55]: Anciennement art. 15d. Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^56]: RS 935.21
-[^57]: Anciennement art. 15e. Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^58]: RS 935.12
-[^59]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-[^60]: RS 974.01
-[^61]: [RS 1 397; RO 1948 115]
-[^62]: [RO 1992 1506]
-[^63]: Les mod. peuvent être consultées au RO 1999 2179.
+[^48]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+[^49]: RS 414.110
+[^50]: Anciennement art. 15a. Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010 (RO 2010 3175). Nouvelle teneur selon l’annexe ch. 2 de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^51]: RS 420.1
+[^52]: RS 420.2
+[^53]: Anciennement art. 15a, puis 15b. Introduit par l’annexe ch. 1 de l’O du 14 sept. 2005 sur l’IFFP, en vigueur depuis le 1er janv. 2007 (RO 2005 4607).
+[^54]: [RO 2005 4607; 2006 4867; 2009 5933; 2011 1369; 2016 575. RO 2021 405 art. 5 al. 1]. Voir actuellement l’O du 18 juin 2021 sur la HEFP (RS 412.106.1).
+[^55]: Anciennement art. 15b, puis 15c. Introduit par l’art. 30 ch. 1 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RO 2006 4403).
+[^56]: RS 946.10
+[^57]: Anciennement art. 15d. Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^58]: RS 935.21
+[^59]: Anciennement art. 15e. Introduit par l’annexe 3 ch. 5 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^60]: RS 935.12
+[^61]: Introduit par le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+[^62]: RS 974.01
+[^63]: [RS 1 397; RO 1948 115]
+[^64]: [RO 1992 1506]
+[^65]: Les mod. peuvent être consultées au RO 1999 2179.
