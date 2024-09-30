@@ -4,28 +4,22 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Accord international sur le cacao, 2010 du 25 juin 2010 (avec annexes)"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-690-20221001-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-690-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.916.118.1
 
-RO **2012** 5859; FF **2011** 1315
+<sup></sup>RO **2012** 5859; FF **2011** 1315
 
 Texte original
 
 Accord international sur le cacao, 2010
 
-Conclu à Genève le 25 juin 2010
+Conclu à Genève le 25 juin 2010<br>Approuvé par l’Assemblée fédérale le 8 mars 2011[^1]<br>Instrument de ratification suisse déposé le 12 mai 2011<br>Entré en vigueur pour la Suisse à titre provisoire le 1<sup>er</sup>octobre 2012
 
-Approuvé par l’Assemblée fédérale le 8 mars 2011[^1]
-
-Instrument de ratification suisse déposé le 12 mai 2011
-
-Entré en vigueur pour la Suisse à titre provisoire le 1<sup>er</sup> octobre 2012
-
-(Etat le 1<sup>er</sup> octobre 2022)
+(État le 1<sup>er</sup> octobre 2024)
 
 *Préambule*
 
@@ -789,5 +783,5 @@ L’Accord international sur le cacao, 2010 est entré en vigueur à titre provi
 [^6]: RO 1996 61
 [^7]: RO 2004 1311
 [^8]: Calculée selon les broyages de fèves de cacao plus les importations nettes de produits dérivés du cacao et de chocolat et produits chocolatés en équivalent fèves.
-[^9]: Ac. prorogé du 1er oct. 2022 au 30 sept. 2024 par la D du Cons. international du cacao des 6 et 8 juil. 2021 (RO 2022 418).
+[^9]: Ac. prorogé du 1er oct. 2022 au 30 sept. 2024 par la D du Cons. international du cacao du 8 juil. 2021 (RO 2022 418), puis du 1er oct. 2024 au 30 sept. 2026 par la D du Cons. international du cacao du 6 oct. 2023 (RO 2023 592).
 [^10]: Le champ d’application détaillé sera publié au moment de l’entrée en vigueur à titre définitif de l’accord.
