@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Verordnung des EJPD vom 15. November 2017 über die Durchführung der Überwachung des Post- und Fernmeldeverkehrs (VD-ÜPF)"
 short: "VD-ÜPF"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20240101-de-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20241001-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Durchführung der Überwachung<br>des Post- und
 
 (VD-ÜPF)
 
-vom 15. November 2017 (Stand am 1. Januar 2024)
+vom 15. November 2017 (Stand am 1. Oktober 2024)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -172,7 +172,9 @@ Die FDA mit reduzierten Überwachungspflichten müssen Auskunftsgesuche, nachdem
 
 ###### Art. 15 Ausführung
 
-1 Alle Typen von Echtzeitüberwachung (Art. 54–59 VÜPF), rückwirkender Überwachung (Art. 60–66 VÜPF), Notsuche (Art. 67 VÜPF), Fahndung (Art. 68 VÜPF) und Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder (Art. 68a VÜPF) sind wie folgt auszuführen:[^13]
+<sup>1</sup>
+
+Alle Typen von Echtzeitüberwachung (Art. 54–59 VÜPF), rückwirkender Überwachung (Art. 60–66 VÜPF), Notsuche (Art. 67 VÜPF), Fahndung (Art. 68 VÜPF) und Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder (Art. 68a VÜPF) sind wie folgt auszuführen:[^13]
 
 - a. Der Dienst übermittelt den Auftrag an die Anbieterin.
 - b. Die Anbieterin bestätigt dem Dienst ÜPF den Eingang des Auftrags.
@@ -308,7 +310,7 @@ Anhang 1
 
 (Art. 7 Abs. 3 Bst. a, 26 und 27*a*)
 
-# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 3.0)<sup>[^20]</sup>
+# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 3.1)<sup>[^20]</sup>
 
 Anhang 2
 
@@ -324,7 +326,7 @@ Anhang 2
 [^6]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
 [^7]: Eingefügt durch Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686).
 [^8]: Fassung gemäss Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686).
-[^9]: Die Weisung kann im Internet beim Staatssekretariat für Migration unter www.sem.admin.ch > Publikationen & Service > Weisungen und Kreisschreiben > I. Ausländerbereich > 3 Aufenthaltsregelung kostenlos abgerufen werden.
+[^9]: Die Weisung kann im Internet beim Staatssekretariat für Migration unter: www.sem.admin.ch > Publikationen & Service > Weisungen und Kreisschreiben > I. Ausländerbereich > 3 Aufenthaltsregelung kostenlos abgerufen werden.
 [^10]: Fassung gemäss Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686).
 [^11]: Fassung gemäss Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686).
 [^12]: Eingefügt durch Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686).
@@ -334,6 +336,6 @@ Anhang 2
 [^16]: Ausdruck gemäss Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^17]: Ausdruck gemäss Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^18]: Die Berichtigung vom 4. Dez. 2023 betrifft nur den französischen Text (AS 2023 730).
-[^19]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
-[^20]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/686 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^19]: Eingefügt durch Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
+[^20]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^21]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/686 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
