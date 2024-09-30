@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.1"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238794/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22620"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ gestützt auf §§ 14 Abs. 2, 15, 18 und 31 des Straf- und Justizvollzugsgesetze
 20103, §§ 14 Abs. 2 und 35 Abs. 1 des Polizeiorganisationsgesetzes vom
 29. November 20047, Art. 235 f. und 445 StPO14, Art. 75 ff. und 124 Abs. 2
 des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen
-und Ausländer und über die Integration (AIG)9 und Art. 49 des Bundesgesetzes vom 20. März 1981 über internationale Rechtshilfe in Strafsachen (Rechtshilfegesetz)16,33
+und Ausländer und über die Integration (AIG)9 und Art. 49 des Bundesgesetzes vom 20. März 1981 über internationale Rechtshilfe in Strafsachen (Rechtshilfegesetz),33
 beschliesst:
 § 1.33 Diese Verordnung regelt den Vollzug strafrechtlicher Sank- Gegenstand
 tionen und die Durchführung der Untersuchungs- und Sicherheitshaft,
@@ -42,7 +42,7 @@ und Führung
 chef und die Geschäftsleitung.
 2 Der Amtschefin oder dem Amtschef obliegt die Gesamtführung a. Amtsleitung
 des Amtes und seine Vertretung gegen aussen in wesentlichen Fragen.
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 1
 
@@ -150,7 +150,7 @@ oder anderer Behörden Berichte,
 f.
 rekrutieren, instruieren und begleiten freiwillige Mitarbeiterinnen
 und Mitarbeiter zur Betreuung verurteilter und inhaftierter Personen,
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 3
 
@@ -158,11 +158,9 @@ und Mitarbeiter zur Betreuung verurteilter und inhaftierter Personen,
 
 Justizvollzugsverordnung (JVV)
 
-g.
-
-betreiben die kantonale Koordinationsstelle für das automatisierte
-Strafregister sowie diejenige gemäss Art. 4 Abs. 2 des Bundesgesetzes vom 18. Dezember 2015 zum Internationalen Übereinkommen
-zum Schutz aller Personen vor dem Verschwindenlassen.
+g.38 betreiben die kantonale Koordinationsstelle für das StrafregisterInformationssystem VOSTRA sowie diejenige gemäss Art. 4 Abs. 2
+des Bundesgesetzes vom 18. Dezember 2015 zum Internationalen
+Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen16.
 2 In einzelnen Fällen können sie im Einverständnis mit der verurteilten Person Sozialberatungen und -betreuungen nach Beendigung des
 gesetzlichen Auftrags weiterführen, solange
 a. die Weiterführung die Resozialisierung sichert und
@@ -189,9 +187,10 @@ d. Forschung
 und Entwicklung
 
 § 9 a.28 1 Die Hauptabteilung Forschung und Entwicklung
-a.37 forscht zu den Themen, die für den Justizvollzug und die Wiedereingliederung von Bedeutung sind, insbesondere zu Anordnung
+a. forscht zu den Themen, die für den Justizvollzug und die Wiedereingliederung von Bedeutung sind, insbesondere zu Anordnung
 und Vollzug von strafrechtlichen Sanktionen, zu strafprozessualen und polizeirechtlichen Interventionen sowie zu Rekrutierung,
 Ausbildung und Führung geeigneten Personals,
+37
 
 4
 
@@ -230,7 +229,7 @@ Personen, für eine sinnvolle Beschäftigung und bei Bedarf für berufliche Ausb
 Zürich
 vollzogen werden. Die einzelnen Gefängnisse werden je von einer Leiterin oder einem Leiter geführt.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 5
 
@@ -304,7 +303,7 @@ Ausschaffungs- und Durchsetzungshaft besteht die Leistungserbringung in der Sich
 e. bei Inhaftierten in Auslieferungshaft wird das Auslieferungsverfahren nach Massgabe der Anweisungen der Bundesbehörden sichergestellt.
 2 Sie dürfen die Rechte verurteilter Personen nur so weit beschränken, als es der Vollzug der Sanktion erfordert.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 7
 
@@ -396,7 +395,7 @@ fest und regelt die Einstellung des vorzeitigen Vollzugs. Es beantragt
 der Verfahrensleitung gemäss Art. 61 StPO die Aufhebung des vorzeitigen Vollzugs. Die Verfahrensleitung trifft die erforderlichen Sicherungsmassnahmen.31
 4 Im Übrigen gelten die Bestimmungen über den vorzeitigen Strafvollzug.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 9
 
@@ -495,7 +494,7 @@ einer besonde2 Das Amt entscheidet über das Gesuch und legt bei Gutheissung
 ren Vollzugsden Vollzugsbeginn, die Vollzugsform sowie Bedingungen und Aufla- form
 gen fest.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 11
 
@@ -572,7 +571,7 @@ vorzulegen. Das Gesuch ist sofort nach Kenntnis des Verschiebungsgrundes zu stel
 sie unbekannten Aufenthalts, lässt das Amt sie zur Aufenthaltsnach- und Verhaftung
 forschung oder zur Verhaftung ausschreiben.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 13
 
@@ -671,7 +670,7 @@ die Halbgefangenschaft ohne vorangehende Ermahnung abbrechen.
 3 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der Halbgefangenschaft unterbrochen oder
 abgebrochen werden.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 15
 
@@ -767,7 +766,7 @@ die Gewährung des Arbeitsexternats und des Wohnexternats, die elektronische Üb
 bei einem privaten Arbeitgeber17.26
 3 Fluchtgefährliche Personen dürfen nicht ausserhalb der Vollzugseinrichtungen beschäftigt werden.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 17
 
@@ -862,7 +861,7 @@ Ostschweizer Strafvollzugskommission33 über den Vollzug von Freiheitsstrafen un
 a. sie nicht mehr gemeingefährlich sind oder
 b. Dritte vor einer verbleibenden Gefahr durch begleitende Massnahmen ausreichend geschützt werden können.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 19
 
@@ -942,7 +941,7 @@ Informationspflicht und der Entbindung von der beruflichen Schweigepflicht Kennt
 termin oder ist sie unbekannten Aufenthalts, kann das Amt sie zur Verhaftung
 Aufenthaltsnachforschung oder Verhaftung ausschreiben und polizeilich zuführen lassen.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 21
 
@@ -1040,7 +1039,7 @@ e. die Behandlung verweigert.
 2 In diesen Fällen wird der Vollzug der Massnahme nach vorgängiger
 Verwarnung eingestellt und die Massnahme im Sinne von Art. 62 c
 Abs. 1 StGB bzw. Art. 63 a Abs. 2 Bst. b StGB aufgehoben.26
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 23
 
@@ -1127,7 +1126,7 @@ durch medizinisches Fachpersonal abgeklärt.
 urteilte Person fotografiert, und es werden die erforderlichen Körpermerkmale festgehalten, namentlich Grösse, Gewicht und Augenfarbe.
 2 Beim Eintritt oder im Laufe des Aufenthalts können für die interne Identifikation der verurteilten Person weitere biometrische Daten erfasst werden.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 25
 
@@ -1214,7 +1213,7 @@ Vollzug
 werden vom Amt besondere Vorschriften erlassen. Diese sind von der
 Vorsteherin oder dem Vorsteher der Direktion der Justiz und des Innern zu genehmigen.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 27
 
@@ -1301,7 +1300,7 @@ b. Kosten, die unmittelbar mit der Durchführung des Straf- oder Massnahmevollzu
 aufkommt, die verurteilte Person oder die fürsorgerechtlich zuständige
 Behörde.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 29
 
@@ -1384,7 +1383,7 @@ informiert.
 3 Ist kein unzulässiger Inhalt zu vermuten, kann die Kontrolle der
 ein- und ausgehenden Korrespondenz auf Stichproben beschränkt werden.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 31
 
@@ -1471,7 +1470,7 @@ c. dem drohenden oder weiteren Missbrauch mit anderen verhältnismässigen Massn
 E. Sicherheit
 § 122. 1 Die Vollzugseinrichtungen erlassen die für die Sicherheit Sicherheitsmassnahmen
 notwendigen Vorschriften.
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 33
 
@@ -1556,7 +1555,7 @@ a. der Verfahrensleitung gemäss Art. 6131 StPO,
 b. des Zwangsmassnahmengerichts,
 c. des Amts.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 35
 
@@ -1648,7 +1647,7 @@ a. der zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter,
 b. der Vormundin oder dem Vormund,
 c. der Beiständin oder dem Beistand gemäss Art. 398 ZGB10,
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 37
 
@@ -1735,7 +1734,7 @@ getroffen werden.
 sung erfolgen auf schriftliche Anordnung der gemäss dem AIG und den Entlassung
 kantonalen Vorschriften dafür zuständigen Stelle.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 39
 
@@ -1824,7 +1823,7 @@ mit nicht dem Justizvollzug angehörenden Betreuungsorganisationen
 ermöglicht. Besuche von Mitarbeitenden solcher Organisationen unterliegen keinen zeitlichen Einschränkungen, soweit die Belegung der
 Besuchsräumlichkeiten dies zulässt.
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 41
 
@@ -1918,7 +1917,7 @@ Sie erhält eine beschränkte Auswahl von Lesestoff und darf weder
 Briefe schreiben noch empfangen. Vorbehalten bleibt der Verkehr mit
 Behörden und der Rechtsvertreterin oder dem Rechtsvertreter.20
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 43
 
@@ -2012,10 +2011,10 @@ LS 175.2.
 13 SR 311.1.
 14 SR 312.0.
 15 SR 312.1.
-16 SR 351.1.
+16 SR 0.103.3.
 2
 
-1. 4. 24 - 124
+1. 10. 24 - 126
 
 45
 
@@ -2065,6 +2064,8 @@ Kraft seit 1. Januar 2023.
 Kraft seit 1. April 2024.
 37 Fassung gemäss RRB vom 10. Januar 2024 (OS 79, 53; ABl 2024-01-19). In
 Kraft seit 1. April 2024.
+38 Fassung gemäss RRB vom 12. Juni 2024 (OS 79, 314; ABl 2024-06-28). In Kraft
+seit 1. Oktober 2024.
 18
 
 46
