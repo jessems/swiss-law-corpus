@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20241001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla Convenzione di Rotterdam sulla procedura<br>di assens
 
 (Ordinanza PIC, OPICChim)
 
-del 10 novembre 2004 (Stato 1° novembre 2023)
+del 10 novembre 2004 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -28,8 +28,9 @@ ordina:
 
 ###### Art. 1 Oggetto
 
-- [tab] <sup>1</sup> La presente ordinanza istituisce un sistema di notifica e d’informazione per l’importazione e l’esportazione di determinate sostanze e preparati, il cui impiego è vietato o soggetto a rigorose restrizioni a causa dei loro effetti sulla salute dell’essere umano o sull’ambiente.
-- [tab] <sup>2</sup> La presente ordinanza consente alla Svizzera di partecipare alla procedura internazionale di notifica e alla procedura internazionale d’assenso preliminare con conoscenza di causa (procedura PIC) per determinate sostanze e preparati pericolosi conformemente alla Convenzione PIC.
+<sup>1</sup> La presente ordinanza istituisce un sistema di notifica e d’informazione per l’importazione e l’esportazione di determinate sostanze e preparati, il cui impiego è vietato o soggetto a rigorose restrizioni a causa dei loro effetti sulla salute dell’essere umano o sull’ambiente.
+
+<sup>2</sup> La presente ordinanza consente alla Svizzera di partecipare alla procedura internazionale di notifica e alla procedura internazionale d’assenso preliminare con conoscenza di causa (procedura PIC) per determinate sostanze e preparati pericolosi conformemente alla Convenzione PIC.
 
 ###### Art. 2 Campo d’applicazione
 
@@ -413,9 +414,9 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Telodrina | 297-78-9 | Pesticida |
 | Temefos | 3383-96-8 | Pesticida |
 | Terbacil | 5902-51-2 | Pesticida |
-| Terbufos | 13071-79-9 | Pesticida |
+| Terbufos # | 13071-79-9 | Pesticida |
 | Terbutrina | 886-50-0 | Pesticida |
-| tetrabromodifeniletere C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O # | 40088-47-9 | Prodotto chimico <br>industriale |
+| tetrabromodifeniletere C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O | 40088-47-9 | Prodotto chimico <br>industriale |
 | Tetracloruro di carbonio | 56-23-5 | Prodotto chimico <br>industriale |
 | Tetraclorofenolo e i suoi sali nonché i composti di tetraclorofenossici |  |  |
 | Tetraclorvinfos | 22248-79-9 | Pesticida |
@@ -480,6 +481,7 @@ Appendice 2
 | Parathion | 56-38-2 | Pesticida |
 | Pentaclorofenolo e i suoi sali ed esteri | 87-86-5* | Pesticida |
 | Forate | 298-02-2 | Pesticida |
+| Terbufos | 13071-79-9 | Pesticida |
 | Toxafene | 8001-35-2 | Pesticida |
 | Triclorfone | 52-68-6 | Pesticida |
 | Formulati di polveri nebulizzabili che contengono una miscela: |  | Formulato pesticida altamente pericoloso |
