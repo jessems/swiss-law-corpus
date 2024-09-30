@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/238169/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14094"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur eidgenössischen
 Umweltschutzgesetzgebung
-vom 13. Dezember 2011 (Stand 1. Oktober 2021)
+vom 13. Dezember 2011 (Stand 1. Oktober 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -80,9 +80,10 @@ Art. 5
 
 e) Amt für Natur, Jagd und Fischerei*
 
-Das Amt für Natur, Jagd und Fischerei unterstützt und koordiniert Massnahmen
-zur Erfassung und Bekämpfung von verbotenen invasiven gebietsfremden Organismen nach der eidgenössischen Verordnung über den Umgang mit Organismen
-in der Umwelt vom 10. September 2008.5
+Das Amt für Natur, Jagd und Fischerei vollzieht die eidgenössische Verordnung
+über den Umgang mit Organismen in der Umwelt vom 10. September 20085 im
+Bereich der gebietsfremden Organismen, soweit nicht besondere Vorschriften eine
+andere Zuständigkeit festlegen.*
 1
 
 Art. 6
@@ -470,6 +471,7 @@ Art. 2a
 Art. 3
 Art. 4
 Art. 5
+Art. 5, Abs. 1
 Art. 6
 Art. 6, Abs. 1, e)
 Art. 7
@@ -504,6 +506,7 @@ eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
 Artikeltitel geändert
+geändert
 Artikeltitel geändert
 geändert
 Artikeltitel geändert
@@ -563,10 +566,13 @@ Vollzugsbeginn
 
 01.07.2017
 
+2024-031
 2017-041
 
+27.08.2024
 16.05.2017
 
+01.10.2024
 01.07.2017
 
 2016-014
@@ -763,6 +769,7 @@ Anhang 1
 29.06.2021
 29.06.2021
 29.06.2021
+27.08.2024
 
 01.10.2021
 01.10.2021
@@ -771,6 +778,7 @@ Anhang 1
 01.10.2021
 01.10.2021
 01.10.2021
+01.10.2024
 
 Art. 14, Abs. 1
 Art. 15, Abs. 1
@@ -779,6 +787,7 @@ Art. 17, Abs. 1
 Art. 18, Abs. 1
 Art. 19, Abs. 1
 Art. 20, Abs. 1
+Art. 5, Abs. 1
 
 10
 
@@ -808,6 +817,7 @@ geändert
 aufgehoben
 geändert
 Name und Inhalt geändert
+geändert
 geändert
 geändert
 geändert
@@ -849,6 +859,7 @@ nGS-Fundstelle
 2021-066
 2021-066
 2021-066
+2024-031
 
 672.11
 Anhang 1
