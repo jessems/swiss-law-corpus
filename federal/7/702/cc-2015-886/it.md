@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/886"
 title: "Legge federale del 20 marzo 2015 sulle abitazioni secondarie (Legge sulle abitazioni secondarie, LASec)"
 short: "LASec"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-886-20160101-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2015-886-20241001-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale*<br>*sulle abitazioni secondarie
 
 (Legge sulle abitazioni secondarie, LASec)
 
-del 20 marzo 2015 (Stato 1° gennaio 2016)
+del 20 marzo 2015 (Stato 1° ottobre 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -182,11 +182,11 @@ Ai sensi della presente legge, un’abitazione realizzata in virtù del diritto 
 
 <sup>1</sup> Fatte salve le limitazioni d’uso esistenti o future del diritto cantonale o comunale, il tipo di uso abitativo delle abitazioni realizzate in virtù del diritto anteriore è libero.
 
-<sup>2</sup> Queste abitazioni possono essere rinnovate, trasformate e ricostruite nei limiti della superficie utile principale preesistente. Se ne risultano abitazioni supplementari, queste possono essere autorizzate senza limitazione d’uso secondo l’articolo 7 capoverso 1. Sono fatte salve le altre condizioni previste dal diritto federale e cantonale.
+<sup>2</sup> Queste abitazioni possono essere rinnovate, trasformate nonché demolite e ricostruite senza limitazione d’uso secondo l’articolo 7 capoverso 1. All’interno delle zone edificabili la superficie utile principale può essere ampliata al massimo del 30 per cento della superficie utile principale che esisteva l’11 marzo 2012. Entro questi limiti è possibile realizzare abitazioni ed edifici supplementari.[^4]
 
-<sup>3</sup> Abitazioni realizzate in virtù del diritto anteriore possono essere ampliate, all’interno delle zone edificabili, al massimo del 30 per cento della superficie utile principale che esisteva l’11 marzo 2012 a condizione che non ne risultino abitazioni supplementari. Al di fuori delle zone edificabili, gli ampliamenti continuano ad essere ammessi nei limiti delle prescrizioni in materia di costruzione al di fuori delle zone edificabili.
+<sup>3</sup> L’ampliamento di un’abitazione esistente che supera i limiti previsti al capoverso 2 secondo periodo è ammesso se l’abitazione è dichiarata come abitazione primaria secondo l’articolo 7 capoverso 1 lettera a o come abitazione sfruttata a scopi turistici secondo l’articolo 7 capoverso 1 lettera b in combinato disposto con l’articolo 7 capoverso 2 lettere a o b, e se sono soddisfatte le condizioni per la relativa autorizzazione. Nelle autorizzazioni edilizie, l’autorità preposta al loro rilascio dispone la limitazione d’uso e, immediatamente dopo che l’autorizzazione edilizia è passata in giudicato, incarica l’ufficio del registro fondiario di menzionare nel registro fondiario la limitazione d’uso riguardante il fondo in questione.[^5]
 
-<sup>4</sup> Gli ampliamenti che superano i limiti previsti al capoverso 3 sono ammessi se le abitazioni sono dichiarate come abitazioni primarie secondo l’articolo 7 capoverso 1 lettera a o come abitazioni sfruttate a scopi turistici secondo l’articolo 7 capoverso 1 lettera b in combinato disposto con l’articolo 7 capoverso 2 lettere a o b, e se sono soddisfatte le condizioni per la relativa autorizzazione. Nelle autorizzazioni edilizie, l’autorità preposta al loro rilascio dispone la limitazione d’uso e, immediatamente dopo che l’autorizzazione edilizia è passata in giudicato, incarica l’ufficio del registro fondiario di menzionare nel registro fondiario la limitazione d’uso riguardante il fondo in questione.
+<sup>4</sup> Sono fatte salve le altre condizioni previste dal diritto federale e cantonale. Al di fuori delle zone edificabili l’ammissibilità delle modifiche edilizie e dei cambiamenti di destinazione è retta dalle disposizioni della legislazione in materia di pianificazione del territorio.[^6]
 
 ###### Art. 12 Abuso e sviluppi indesiderati
 
@@ -240,7 +240,7 @@ L’autorità preposta al controllo abitanti in un Comune in cui la quota di abi
 
 ###### Art. 17 Misure amministrative in caso di uso illecito
 
-<sup>1</sup> Se un’abitazione con una limitazione d’uso secondo l’articolo 7 capoverso 1 non è usata in maniera lecita, l’autorità competente impartisce al proprietario, con comminatoria dell’esecuzione sostitutiva e della pena prevista dall’articolo 292 del Codice penale[^4], un termine per ripristinare lo stato legale. In casi motivati può concedere, su richiesta del proprietario, un termine suppletorio.
+<sup>1</sup> Se un’abitazione con una limitazione d’uso secondo l’articolo 7 capoverso 1 non è usata in maniera lecita, l’autorità competente impartisce al proprietario, con comminatoria dell’esecuzione sostitutiva e della pena prevista dall’articolo 292 del Codice penale[^7], un termine per ripristinare lo stato legale. In casi motivati può concedere, su richiesta del proprietario, un termine suppletorio.
 
 <sup>2</sup> Se il proprietario non ripristina lo stato legale entro il termine stabilito, l’autorità competente vieta l’uso dell’abitazione e dispone l’apposizione dei sigilli.
 
@@ -264,9 +264,9 @@ L’autorità preposta al controllo abitanti in un Comune in cui la quota di abi
 
 ###### Art. 20 Competenza, procedura e tutela giurisdizionale
 
-<sup>1</sup> La pubblicazione delle domande di costruzione e la comunicazione delle decisioni sulle domande di costruzione sono rette esclusivamente dalle disposizioni cantonali in materia. È fatto salvo l’articolo 112 capoverso 4 della legge del 17 giugno 2005[^5] sul Tribunale federale.
+<sup>1</sup> La pubblicazione delle domande di costruzione e la comunicazione delle decisioni sulle domande di costruzione sono rette esclusivamente dalle disposizioni cantonali in materia. È fatto salvo l’articolo 112 capoverso 4 della legge del 17 giugno 2005[^8] sul Tribunale federale.
 
-<sup>2</sup> Fatte salve le disposizioni della presente legge, la competenza, la procedura e la tutela giurisdizionale sono rette dalla legge del 22 giugno 1979[^6] sulla pianificazione del territorio e dalle pertinenti disposizioni d’esecuzione dei Cantoni.
+<sup>2</sup> Fatte salve le disposizioni della presente legge, la competenza, la procedura e la tutela giurisdizionale sono rette dalla legge del 22 giugno 1979[^9] sulla pianificazione del territorio e dalle pertinenti disposizioni d’esecuzione dei Cantoni.
 
 # Capitolo 7: Disposizioni penali
 
@@ -296,7 +296,7 @@ Il Consiglio federale emana le disposizioni di esecuzione per quanto la legge no
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^7]
+...[^10]
 
 ###### Art. 25 Disposizioni transitorie
 
@@ -308,7 +308,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 
 <sup>4</sup> Le autorizzazioni edilizie rilasciate conformemente al diritto procedurale cantonale prima del 31 dicembre 2012 con decisione passata in giudicato restano valide.
 
-<sup>5</sup> Le autorizzazioni edilizie rilasciate e passate in giudicato conformemente al diritto procedurale cantonale dopo il 1° gennaio 2013 e fino all’entrata in vigore della presente legge restano valide a condizione che siano state rilasciate in base all’ordinanza del 22 agosto 2012[^8] sulle abitazioni secondarie.
+<sup>5</sup> Le autorizzazioni edilizie rilasciate e passate in giudicato conformemente al diritto procedurale cantonale dopo il 1° gennaio 2013 e fino all’entrata in vigore della presente legge restano valide a condizione che siano state rilasciate in base all’ordinanza del 22 agosto 2012[^11] sulle abitazioni secondarie.
 
 ###### Art. 26 Piani regolatori speciali inerenti a progetti
 
@@ -338,14 +338,17 @@ Indipendentemente dalle condizioni di cui all’articolo 7 capoverso 2 e agli ar
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^9]
+Data dell’entrata in vigore: 1° gennaio 2016[^12]
 
 [^1]: RS 101
 [^2]: FF 2014 2065
 [^3]: RS 431.02
-[^4]: RS 311.0
-[^5]: RS 173.110
-[^6]: RS 700
-[^7]: Le mod. possono essere consultate alla RU 2015 5657.
-[^8]: [RU 2012 4583, 2013 1257 3549, 2014 3567, 2015 4143]
-[^9]: DCF del 4 dic. 2015.
+[^4]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ott. 2024 (RU 2024 501; FF 2023 1480, 2025).
+[^5]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ott. 2024 (RU 2024 501; FF 2023 1480, 2025).
+[^6]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ott. 2024 (RU 2024 501; FF 2023 1480, 2025).
+[^7]: RS 311.0
+[^8]: RS 173.110
+[^9]: RS 700
+[^10]: Le mod. possono essere consultate alla RU 2015 5657.
+[^11]: [RU 2012 4583, 2013 1257 3549, 2014 3567, 2015 4143]
+[^12]: DCF del 4 dic. 2015.
