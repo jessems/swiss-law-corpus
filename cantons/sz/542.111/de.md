@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "542.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206655/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/255167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33221"
 format: "pdf-layout"
 ---
@@ -83,13 +83,13 @@ Das Finanzdepartement verwaltet den Spielsuchtpräventions- und den Lotteriefond
 
 ## C. Zuständigkeiten
 
-###### § 7 1. Prüfung von Beitragsgesuchen
+###### § 7[^3] 1. Prüfung von Beitragsgesuchen
 
 <sup>1</sup> Gesuche an den Lotteriefonds werden durch die folgenden Stellen geprüft:
 
 - a) Bereich Sportförderung: Sportfondskommission;
 - b) Bereich zeitgenössische Kulturförderung: Kulturkommission;
-- c) Bereich Denkmalpflege und Archäologie: Amt für Kultur;
+- c) Bereich Archäologie: Amt für Kultur;
 - d) Bereich Karitatives und Soziales: Amt für Gesundheit und Soziales;
 - e) übrige Bereiche: Finanzdepartement.
 
@@ -111,18 +111,7 @@ Das Finanzdepartement verwaltet den Spielsuchtpräventions- und den Lotteriefond
 
 <sup>3</sup> Das Bildungsdepartement kann die Zusicherungskompetenz für Beiträge an operative Kleingeschäfte bis höchstens Fr. 10 000.-- dem Amt für Kultur übertragen.
 
-###### § 10 c) Denkmalpflege
-
-<sup>1</sup> An die subventionsberechtigten Kosten von Schutzobjekten gelten folgende kantonalen Beitragssätze:
-
-| a) national eingestufte Schutzobjekte: | 25% |
-|---|---|
-| b) regional eingestufte Schutzobjekte: | 21% |
-| c) lokal eingestufte Schutzobjekte: | 18% |
-
-<sup>2</sup> Das Bildungsdepartement sichert Beiträge auf Antrag der prüfenden Stelle im Bereich Denkmalpflege zu.
-
-<sup>3</sup> Das Bildungsdepartement kann die Zusicherungskompetenz für Pauschalbeiträge bis und mit Fr. 5000.-- dem Amt für Kultur übertragen.
+###### § 10[^4]
 
 ###### § 11 d) Karitatives, Soziales und weitere Bereiche
 
@@ -147,7 +136,7 @@ Das Finanzdepartement verwaltet den Spielsuchtpräventions- und den Lotteriefond
 
 ## D. Verfahren und Kriterien der Beitragsgewährung
 
-###### § 14 1. Beiträge Lotteriefonds – a) Grundsätze
+###### § 14 Beiträge Lotteriefonds – a) Grundsätze
 
 <sup>1</sup> Beiträge können ausgerichtet werden an Personen, Organisationen, Projekte, Veranstaltungen oder Vorhaben:
 
@@ -174,13 +163,13 @@ Die Ausrichtung von Beiträgen ist ausgeschlossen für:
 
 <sup>3</sup> Die Beiträge werden gebührenfrei und ohne Rückzahlungspflicht gewährt.
 
-###### § 17 d) Vergabepraxis
+###### § 17[^5] d) Vergabepraxis
 
 <sup>1</sup> Die prüfende Stelle sorgt für eine einheitliche und unabhängige Prüfungs- und Vergabepraxis.
 
 <sup>2</sup> Mehrjährige oder wiederkehrende Beiträge können ausgerichtet werden, sofern eine periodische Überprüfung gewährleistet ist.
 
-<sup>3</sup> Mehrkosten werden nachträglich nicht berücksichtigt, mit Ausnahme in den Bereichen Denkmalpflege und Archäologie.
+<sup>3</sup> Mehrkosten werden nachträglich nicht berücksichtigt, mit Ausnahme im Bereich Archäologie.
 
 ###### § 18 e) Ausrichtung von Beiträgen
 
@@ -208,7 +197,7 @@ Bei der Zusicherung der Beiträge aus dem Spielsuchtpräventionsfonds sind der W
 
 <sup>3</sup> Das Finanzdepartement erstattet dem Regierungsrat, unter Einbezug des Prüfergebnisses der Finanzkontrolle, jährlich Bericht über die Verwendung der Lotterie- und Spielsuchtpräventionsfondsmittel.
 
-<sup>4</sup> Es legt die Mittelverwendung in geeigneter Form gemäss Art. 128 Abs. 2 des Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS)[^3] offen.
+<sup>4</sup> Es legt die Mittelverwendung in geeigneter Form gemäss Art. 128 Abs. 2 des Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS)[^6] offen.
 
 ###### § 22 3. Rückerstattungspflicht
 
@@ -283,15 +272,15 @@ Das Amt für Arbeit ist die Aufsichts- und Vollzugsbehörde gemäss § 10 Abs. 1
 
 ###### § 31 1. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^4] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^7] aufgehoben.
 
 ###### § 32 2. Änderung bisherigen Rechts
 
-Die Verordnung über die Förderung des Sports vom 18. Dezember 2018 (SFV)[^5] wird wie folgt geändert:
+Die Verordnung über die Förderung des Sports vom 18. Dezember 2018 (SFV)[^8] wird wie folgt geändert:
 
 ## Erlasstitel Verordnung über den Sport (Sportverordnung)
 
-Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf das Bundesgesetz über die die Förderung von Sport und Bewegung vom 17. Juni 2011[^6], beschliesst:
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf das Bundesgesetz über die die Förderung von Sport und Bewegung vom 17. Juni 2011[^9], beschliesst:
 
 | § 1 | Sportförderkonzept |
 |---|---|
@@ -330,14 +319,17 @@ Das Bildungsdepartement führt die Aufsicht über das Programm «Jugend+Sport».
 
 ###### § 33 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.[^7]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.[^10]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 26-26.
+[^1]: GS 26-26 mit Änderungen vom 20. August 2024 (DSV, GS 27-43a).
 [^2]: SRSZ 542.100.
-[^3]: SR 935.51.
-[^4]: GS 19-143.
-[^5]: SRSZ 681.211.
-[^6]: SR 415.0.
-[^7]: Abl 2020 2843.
+[^3]: Abs. 1 Bst. c in der Fassung vom 20. August 2024.
+[^4]: Aufgehoben am 20. August 2024.
+[^5]: Abs. 3 in der Fassung vom 20. August 2024.
+[^6]: SR 935.51.
+[^7]: GS 19-143.
+[^8]: SRSZ 681.211.
+[^9]: SR 415.0.
+[^10]: Abl 2020 2843; Änderungen vom 20. August 2024 am 1. Oktober 2024 (Abl 2024 2084) in Kraft getreten.
