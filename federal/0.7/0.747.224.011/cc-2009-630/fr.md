@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20240701-fr-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241001-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(État le 1<sup>er</sup> juillet 2024)
+(État le 1<sup>er</sup> octobre 2024)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -57,10 +57,11 @@ Aux fins de l’application de la présente Convention les termes suivants dési
 - m) «gazole»: carburant exempté de droits de douane et d’autres droits et destiné aux bateaux de navigation intérieure;
 - n) «station d’avitaillement»: station où les bâtiments s’approvisionnent en gazole;
 - nn)[^6] «exploitant d’une station de réception»: personne qui exploite à titre professionnel une station de réception;
-- o) «exploitant de l’installation de manutention»: personne effectuant à titre professionnel le chargement ou le déchargement de bâtiments;
-- p) «affréteur»: personne ayant donné l’ordre de transport;
-- q) «transporteur»[^7]: personne qui, à titre professionnel, prend en charge l’exécution du transport de marchandises;
-- r) «destinataire de la cargaison»: personne habilitée à prendre livraison de la cargaison.
+- o)[^7] «exploitant de l’installation de manutention»: personne effectuant à titre professionnel le chargement ou le déchargement de bâtiments;
+- p)[^8] «affréteur»: personne ayant donné l’ordre de transport;
+- q)[^9] «le transporteur»: personne qui, à titre professionnel, prend en charge l’exécution du transport de marchandises;
+- r)[^10] «destinataire de la cargaison»: personne habilitée à prendre livraison de la cargaison;
+- s)[^11] «libération de vapeurs»: tout dégagement de vapeurs d’une citerne à cargaison fermée, sauf lors de la détente de la citerne en vue de l’ouverture des écoutilles de cale et afin de réaliser des mesurages de la concentration de vapeurs, ainsi que lors du déclenchement des soupapes de sécurité.
 
 ###### Art. 2 Champ d’application géographique
 
@@ -72,7 +73,7 @@ La présente Convention s’applique sur les voies d’eau visées à l’annexe
 
 ###### Art. 3 Interdiction de déversement et de rejet
 
-<sup>(1)</sup> Il est interdit de jeter, de déverser ou de laisser s’écouler à partir des bâtiments, dans les voies d’eau visées à l’annexe 1, les déchets survenant à bord ainsi que des parties de cargaison.
+<sup>(1)</sup> Il est interdit de jeter, de déverser ou de laisser s’écouler à partir des bâtiments, dans les voies d’eau visées à l’annexe 1, les déchets survenant à bord ainsi que des parties de cargaison ou de libérer des vapeurs dans l’atmosphère sur les voies d’eau mentionnées dans l’annexe 1.[^12]
 
 <sup>(2)</sup> Les États contractants veillent à faire respecter l’interdiction visée au par. 1 du présent article.
 
@@ -118,7 +119,16 @@ Les rétributions d’élimination versées seront exclusivement affectées au f
 
 <sup>(1)</sup> L’affréteur ou le destinataire de la cargaison prend en charge les frais occasionnés par le déchargement des restes et le lavage du bâtiment ainsi que par la réception et l’élimination des déchets liés à la cargaison conformément au Règlement d’application, Partie B.
 
-<sup>(2)</sup> Si avant le chargement le bâtiment n’est pas conforme au standard de déchargement requis et si l’affréteur ou le destinataire de la cargaison concerné par le transport qui précédait a rempli ses obligations, le transporteur supporte les frais occasionnés par le déchargement des restes et le lavage du bâtiment et par la réception et l’élimination des déchets liés à la cargaison.
+(1*a*) L’affréteur prend en charge les frais du dégazage du bâtiment conformément au Règlement d’application, Partie B.[^13]
+
+<sup>(2)</sup>
+
+Si avant le chargement le bâtiment n’est pas conforme au standard de déchargement requis et si l’affréteur ou le destinataire de la cargaison concerné par le transport qui précédait a rempli ses obligations, le transporteur supporte les frais occasionnés par le déchargement des restes et:
+
+- a) en cas de lavage, les frais de lavage;
+- b) en cas de dégazage, les frais de dégazage,
+
+du bâtiment, ainsi que par la réception et l’élimination des déchets liés à la cargaison.[^14]
 
 ###### Art. 9 Institution nationale
 
@@ -156,21 +166,19 @@ Elle est composée de deux représentants de chaque institution nationale dont u
 
 ###### Art. 11 Devoir général de vigilance
 
-Le conducteur, les autres membres d’équipage, les autres personnes se trouvant à bord, l’affréteur, le transporteur, le destinataire de la cargaison, les exploitants des installations de manutention ainsi que les exploitants des stations de réception sont tenus de montrer toute la vigilance que commandent les circonstances, afin d’éviter la pollution de la voie d’eau, de limiter au maximum la quantité de déchets survenant à bord et d’éviter autant que possible tout mélange de différentes catégories de déchets.
+Le conducteur, les autres membres d’équipage, les autres personnes se trouvant à bord, l’affréteur, le transporteur, le destinataire de la cargaison, les exploitants des installations de manutention ainsi que les exploitants des stations de réception sont tenus de montrer toute la vigilance que commandent les circonstances, afin d’éviter la pollution de la voie d’eau et de l’atmosphère, de limiter au maximum la quantité de déchets survenant à bord et d’éviter autant que possible tout mélange de différentes catégories de déchets.[^15]
 
 ###### Art. 12 Obligations et droits du conducteur
 
 <sup>(1)</sup> Le conducteur peut déposer les déchets survenant à bord auprès des stations de réception dans chacun des États contractants dans les conditions prévues par le Règlement d’application.
 
-<sup>(2)</sup> Le conducteur est tenu de respecter les obligations prévues dans le Règlement d’application. En particulier, il devra se conformer à l’interdiction qui lui est faite, sauf exceptions prévues dans le Règlement d’application, de jeter, de déverser ou de laisser s’écouler dans la voie d’eau à partir du bâtiment tous déchets survenant à bord ainsi que des parties de cargaison.
+<sup>(2)</sup> Le conducteur est tenu de respecter les obligations prévues dans le Règlement d’application. En particulier, il devra se conformer à l’interdiction qui lui est faite, sauf exceptions prévues dans le Règlement d’application, de jeter, de déverser ou de laisser s’écouler dans la voie d’eau ou de libérer dans l’atmosphère à partir du bâtiment tous déchets survenant à bord ainsi que des parties de cargaison.[^16]
 
-(3)[^8] À défaut de responsabilité du conducteur, le transporteur, l’armateur ou le propriétaire du bâtiment sont dans cet ordre responsables de l’observation des obligations prévues par la présente Convention.
+<sup>(3)</sup> À défaut de responsabilité du conducteur, le transporteur, l’armateur ou le propriétaire du bâtiment sont dans cet ordre responsables de l’observation des obligations prévues par la présente Convention.[^17]
 
-###### Art. 13 Obligations du transporteur, de l’affréteur<br>et du destinataire de la cargaison ainsi que des exploitants<br>d’installations de manutention et de stations de réception
+###### Art. 13[^18] Obligations du transporteur, de l’affréteur et du destinataire de la cargaison ainsi que des exploitants d’installations de manutention et de stations de réception
 
-<sup>(1)</sup> Le transporteur, l’affréteur, le destinataire de la cargaison ainsi que les exploitants d’installations de manutention ou de stations de réception sont tenus de se conformer aux obligations qui leur sont imposées, chacun pour ce qui le concerne, dans les conditions déterminées par le Règlement d’application.
-
-<sup>(2)</sup> Le destinataire de la cargaison est tenu d’accepter les cargaisons restantes, les résidus de manutention et les déchets liés à la cargaison. Il peut mandater un tiers pour cette tâche.
+Le transporteur, l’affréteur, le destinataire de la cargaison ainsi que les exploitants d’installations de manutention ou de stations de réception sont tenus de se conformer aux obligations qui leur sont imposées, chacun pour ce qui le concerne, dans les conditions déterminées par le Règlement d’application. Ils peuvent recourir à un tiers pour se conformer à leurs obligations.
 
 ## Conférence des Parties contractantes
 
@@ -307,13 +315,14 @@ Annexe 2
 | Partie B | Collecte, dépôt et réception des déchets liés à la cargaison. |
 | Partie C | Collecte, dépôt et réception d’autres déchets survenant lors<br>de l’exploitation du bâtiment. |
 
-Appendices[^9]
+Appendices[^19]
 
 | I. | Modèle de carnet de contrôle des huiles usagées |
 |---|---|
 | II. | Exigences concernant le système d’assèchement |
-| III. | Standards de déchargement et prescriptions relatives au dépôt et à la réception en vue de l’autorisation de déversement des eaux de lavage,<br>de précipitation et de ballastage contenant des résidus de cargaison |
-| IV. | Modèle d’attestation de déchargement |
+| III. | Standards de déchargement et prescriptions relatives au dépôt et à la réception en vue de l’autorisation de déversement des eaux de lavage,<br>de précipitations et de ballastage contenant des résidus de cargaison |
+| III*a*. | Standards de dégazage |
+| IV. | Attestation de déchargement |
 | V. | Valeurs limites et de contrôle pour les stations d’épuration à bord de bateaux à passagers |
 
 ## Partie A Collecte, dépôt et réception des déchets huileux et graisseux<br>survenant lors de l’exploitation du bâtiment
@@ -364,16 +373,16 @@ Il est interdit:
 
 Aux fins de l’application du présent chapitre, les termes suivants désignent:
 
-- a) **«transporteur»** personne physique ou morale qui subvient aux dépenses courantes liées à l’exploitation du bâtiment et notamment à l’achat du carburant utilisé, ou à défaut, le propriétaire du bâtiment;
-- b) **«SPE-CDNI»** système de paiement électronique, comprenant des comptes (ECO-comptes), des cartes magnétiques (ECO-cartes) et des terminaux électroniques mobiles;
-- c) **«ECO-compte»**: un compte auprès d’une institution nationale, au nom de l’exploitant du bateau, destiné au paiement de la rétribution d’élimination visée à l’art. 3.03;
-- d) «ECO-ID»: un numéro d’identification unique lié à un bateau et à un ECO‑compte associé par l’exploitant d’un bateau qui donne accès à l’utilisation légitime de l’appli;
+- a) «**transporteur**» personne physique ou morale qui subvient aux dépenses courantes liées à l’exploitation du bâtiment et notamment à l’achat du carburant utilisé, ou à défaut, le propriétaire du bâtiment;
+- b) «**SPE-CDNI**» système de paiement électronique, comprenant des comptes (ECO-comptes), des cartes magnétiques (ECO-cartes) et des terminaux électroniques mobiles;
+- c) «**ECO-compte**»: un compte auprès d’une institution nationale, au nom de l’exploitant du bateau, destiné au paiement de la rétribution d’élimination visée à l’art. 3.03;
+- d) «**ECO-ID**»: un numéro d’identification unique lié à un bateau et à un ECO‑compte associé par l’exploitant d’un bateau qui donne accès à l’utilisation légitime de l’appli;
 - e)
-  «Application»: une application contenant un logiciel conçu pour le paiement de la rétribution d’élimination et disponible en tant qu’application via un appareil mobile ou via un site Internet et destinée à:
+  «**Application**»: une application contenant un logiciel conçu pour le paiement de la rétribution d’élimination et disponible en tant qu’application via un appareil mobile ou via un site Internet et destinée à:
   - – générer et afficher le code-barres 2D contenant l’ECO-ID,
   - – activer une transaction pour la rétribution d’élimination par la station d’avitaillement, et
   - – approuver le paiement de la rétribution d’élimination par le conducteur ou l’exploitant du bateau;
-- f) «2D Barcode»: un type unique de code-barres, destiné à permettre l’identification. Le code-barres 2D peut être affiché sur un smartphone, une tablette, un PC ou imprimé de manière analogique.
+- f) «**2D Barcode**»: un type unique de code-barres, destiné à permettre l’identification. Le code-barres 2D peut être affiché sur un smartphone, une tablette, un PC ou imprimé de manière analogique.
 
 ###### Art. 3.02 Institution nationale
 
@@ -436,7 +445,7 @@ Par dérogation au par. 4, la rétribution d’élimination est acquittée par l
 
 <sup>(8)</sup> Les modalités des procédures mentionnées au présent article sont à déterminer sur le plan national après coordination au sein de l’instance internationale de péréquation et de coordination.
 
-# Chapitre IV Péréquation financière internationale
+## Chapitre IV Péréquation financière internationale
 
 ###### Art. 4.01 Instance internationale de péréquation et de coordination
 
@@ -472,7 +481,7 @@ Les modalités de cette procédure sont arrêtées par l’instance internationa
 
 ###### Art. 4.04 Procédure de la péréquation financière
 
-La péréquation financière visée aux art. 4.02 et 4.03 ci-dessus est déterminée comme suit pour chaque institution nationale:
+<sup>(1)</sup> La péréquation financière visée aux art. 4.02 et 4.03 ci-dessus est déterminée comme suit pour chaque institution nationale:
 
 <sub>[Bild]</sub>
 
@@ -499,22 +508,25 @@ Aux fins de l’application de la présente partie les termes suivants signifien
 - aa) «transports compatibles»: transports successifs au cours desquels la même cargaison ou une autre cargaison dont l’acheminement n’exige pas le lavage ou le dégazage préalable des cales ou des citernes est transportée dans la cale ou la citerne du bâtiment, à condition que cela puisse être prouvé;
 - b) «cargaison restante»: cargaison liquide restant dans les citernes ou dans les tuyauteries après le déchargement sans utilisation d’un système d’assèchement ainsi que cargaison sèche restant dans les cales après le déchargement sans utilisation de balais, de balayeuses mécaniques ou d’installations d’aspiration;
 - c) «résidus de cargaison»: cargaison liquide qui ne peut être évacuée des citernes ou des tuyauteries par le système d’assèchement ainsi que cargaison sèche dont la cale ne peut être débarrassée par l’utilisation de balayeuses mécaniques, de balais ou d’installations d’aspiration;
-- d) «système d’assèchement»: système conforme à l’appendice II permettant de vider et d’assécher aussi complètement que possible les citernes et les tuyauteries sauf pour ce qui est des résidus de cargaison ne pouvant être évacués par assèchement;
+- d) «système d’assèchement»: système conforme à l’Appendice II permettant de vider et d’assécher aussi complètement que possible les citernes et les tuyauteries sauf pour ce qui est des résidus de cargaison ne pouvant être évacués par assèchement;
 - e) «résidus de manutention»: cargaison qui lors de la manutention tombe sur le bâtiment à l’extérieur de la cale;
 - f) «cale balayée»: cale débarrassée de la cargaison restante à l’aide de moyens de nettoyage tels que balais ou balayeuses, sans l’aide d’appareils d’aspiration ou de lavage et où ne subsistent que des résidus de cargaison;
 - g) «citerne asséchée»: citerne débarrassée de la cargaison restante à l’aide d’un système d’assèchement et où ne subsistent que des résidus de cargaison;
 - h) «cale aspirée»: cale débarrassée de la cargaison restante à l’aide de la technique d’aspiration et où subsistent nettement moins de résidus de cargaison que dans une cale balayée;
 - i)
   «déchargement des restes»: évacuation des cargaisons restantes hors des cales respectivement des citernes et tuyauteries à l’aide de moyens appropriés (par ex. balais, balayeuses, installation d’aspiration, système d’assèchement) qui permettent d’atteindre le standard de déchargement:
-  - – «balayé» ou «aspiré» pour la cale,
+  - – «balayé», ou
+  - – «aspiré» pour la cale,
   - – «asséché» pour la citerne,
-- ainsi qu’évacuation des résidus de manutention et des emballages et moyens d’arrimage;
+
+ainsi qu’évacuation des résidus de manutention et des emballages et moyens d’arrimage;
+
 - j) «lavage»: évacuation des résidus de cargaison hors des cales balayées ou aspirées et des citernes asséchées à l’aide de vapeur d’eau ou d’eau;
 - k) «cale ou citerne lavée»: cale ou citerne qui après lavage est en principe appropriée à recevoir toute catégorie de cargaison;
-- l) «eau de lavage»: eau survenant lors du lavage des cales balayées ou aspirées ou des citernes asséchées. En font partie également l’eau de ballastage et l’eau de précipitation provenant de ces cales ou citernes;
-- m) «dégazage»: l’élimination de vapeurs conformément à l’appendice IIIa provenant d’une citerne à cargaison asséchée, auprès d’une station de réception, par le recours à des procédures et techniques appropriées;
+- l) «eaux de lavage»: eaux survenant lors du lavage des cales balayées ou aspirées ou des citernes asséchées. En font partie également les eaux de ballastage et les eaux de précipitation provenant de ces cales ou citernes.
+- m) «dégazage»: l’élimination de vapeurs conformément à l’Appendice III*a* provenant d’une citerne à cargaison asséchée, auprès d’une station de réception, par le recours à des procédures et techniques appropriées;
 - n) «ventilation»: la libération directe dans l’atmosphère des vapeurs provenant de la citerne à cargaison;
-- o) «citerne à cargaison dégazée ou ventilée»: une citerne à cargaison dont les vapeurs ont été retirées conformément aux standards de dégazage visés à l’appendice IIIa.
+- o) «citerne à cargaison dégazée ou ventilée»: une citerne à cargaison dont les vapeurs ont été retirées conformément aux standards de dégazage visés à l’Appendice III*a*.
 
 ###### Art. 5.02 Obligation des États contractants
 
@@ -525,7 +537,7 @@ Les États contractants s’engagent à mettre ou à faire mettre en place les i
 La présente Partie B ne s’applique pas au chargement et déchargement de navires de mer:
 
 - a) dans les ports maritimes de voies de navigation maritime;
-- b) dans les ports intérieurs soumis à la directive européenne 2019/883/UE[^10].
+- b) dans les ports intérieurs soumis à la directive européenne 2019/883/UE[^20].
 
 ###### Art. 5.04 Application de la Partie B pour les vapeurs
 
@@ -533,14 +545,14 @@ La présente Partie B ne s’applique pas au chargement et déchargement de navi
 
 La Partie B s’applique sans préjudice:
 
-- a) des dispositions de l’Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN)[^11] en liaison avec la directive 2008/68/CE du Parlement européen et du Conseil du 24 septembre 2008 relative au transport intérieur des marchandises dangereuses;
-- b) de la directive 94/63/CE modifiée du Parlement européen et du Conseil, du 20 décembre 1994, relative à la lutte contre les émissions de composés organiques volatils (COV) résultant du stockage de l’essence et de sa distribution des terminaux aux stations-service,
+- a) des dispositions de l’Accord européen du 26 mai 2000[^21] relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) en liaison avec la directive 2008/68/CE du Parlement européen et du Conseil du 24 septembre 2008 relative au transport intérieur des marchandises dangereuses
+- b) de la directive 94/63/CE modifié du Parlement européen et du Conseil, du 20 décembre 1994, relative à la lutte contre les émissions de composés organiques volatils (COV) résultant du stockage de l’essence et de sa distribution des terminaux aux stations-service,
 
 dans leur version actuelle respective.
 
-<sup>(2)</sup> Les dispositions de l’appendice IIIa s’appliquent en complément aux dispositions de la directive visée au par. 1, let. b).
+<sup>(2)</sup> Les dispositions de l’Appendice III*a* s’appliquent en complément aux dispositions de la directive visée au par. 1, let. b).
 
-Les bâtiments pour lesquels il peut être justifié par écrit qu’ils ont dégazé conformément aux prescriptions hors champ d’application de la CDNI sont réputés être des bateaux dégazés au sens du présent règlement dès lors que les valeurs de l’appendice IIIa sont respectées. La Conférence des Parties Contractantes désigne, outre la directive 94/63/CE et l’ADN, les prescriptions réputées équivalentes en ce qui concerne les dispositions relatives au dégazage.
+Les bâtiments pour lesquels il peut être justifié par écrit qu’ils ont dégazé conformément aux prescriptions hors champ d’application de la CDNI sont réputés être des bateaux dégazés au sens du présent règlement dès lors que les valeurs de l’Appendice III*a* sont respectées. La Conférence des Parties Contractantes désigne, outre la directive 94/63/CE et l’ADN, les prescriptions réputées équivalentes en ce qui concerne les dispositions relatives au dégazage.
 
 ## Chapitre VI Obligations à charge des conducteurs
 
@@ -552,25 +564,27 @@ Les bâtiments pour lesquels il peut être justifié par écrit qu’ils ont dé
 
 Sont exceptées de l’interdiction du par. 1 ci-dessus:
 
-- a) les eaux de lavage comportant des résidus de cargaison dont le déversement dans la voie d’eau conformément à l’appendice III;
-- b) les vapeurs pour lesquelles une libération dans l’atmosphère par ventilation conformément à l’appendice IIIa sont explicitement autorisés, à condition que les dispositions desdits appendices aient été respectées.
+- a) les eaux de lavage comportant des résidus de cargaison dont le déversement dans la voie d’eau conformément à l’Appendice III
+- b) les vapeurs pour lesquelles une libération dans l’atmosphère par ventilation conformément à l’Appendice III*a*
+
+sont explicitement autorisés, à condition que les dispositions desdits appendices aient été respectées.
 
 <sup>(3)</sup>
 
 Si:
 
-- a) des matières pour lesquelles est prescrit à l’appendice III exclusivement un dépôt en vue d’un traitement spécial, ou
-- b) des vapeurs pour lesquelles est prescrit à l’appendice IIIa un dégazage,
+- a) des matières pour lesquelles est prescrit à l’Appendice III exclusivement un dépôt en vue d’un traitement spécial ou
+- b) des vapeurs pour lesquelles est prescrit à l’Appendice III*a* un dégazage
 
 ont été libérées ou menacent d’être libérées, le conducteur doit en aviser sans délai l’autorité compétente la plus proche.
 
 Il doit indiquer avec autant de précision que possible le lieu de l’incident ainsi que la nature et la quantité de la matière ou des vapeurs concernées.
 
-<sup>(4)</sup> L’autorité nationale compétente apprécie l’admissibilité du déversement de déchets liés à la cargaison provenant de marchandises qui ne figurent pas sur la liste des marchandises énumérées à l’appendice III du Règlement d’application et fixe un standard de déchargement provisoire.
+<sup>(4)</sup> L’autorité nationale compétente apprécie l’admissibilité du déversement de déchets liés à la cargaison provenant de marchandises qui ne figurent pas sur la liste des marchandises énumérées à l’Appendice III du Règlement d’application et fixe un standard de déchargement provisoire.
 
-La Conférence des Parties contractantes examine cette proposition et complète le cas échéant la liste des marchandises.
+La Conférence des Parties Contractantes examine cette proposition et complète le cas échéant la liste des marchandises.
 
-<sup>(5)</sup> Par dérogation à l’interdiction visée au par. 1, des vapeurs peuvent être libérées en cas de besoin lors d’un séjour imprévu au chantier naval ou d’une réparation imprévue sur place par un chantier naval ou une autre société spécialisée avec impossibilité d’évacuer les vapeurs dans une station de réception. À cet égard doivent être observées les dispositions de l’appendice IIIa, A. 4 et de la sous-section 7.2.3.7 ADN[^12].
+<sup>(5)</sup> Par dérogation à l’interdiction visée au par. 1, des vapeurs peuvent être libérées en cas de besoin lors d’un séjour imprévu au chantier naval ou d’une réparation imprévue sur place par un chantier naval ou une autre société spécialisée avec impossibilité d’évacuer les vapeurs dans une station de réception. À cet égard doivent être observées les dispositions de l’Appendice III*a*, A. 4 et de la sous-section 7.2.3.7 ADN[^22].
 
 ###### Art. 6.02
 
@@ -586,8 +600,8 @@ Lorsqu’il s’agit d’un bâtiment sans timonerie ni logement, l’attestatio
 
 (1*b*) Une attestation de déchargement au format électronique peut être utilisée dès lors:
 
-- a) que la protection des données est assurée conformément au règlement (UE) 2016/679[^13] (le règlement général sur la protection des données), dans sa version en vigueur, ou conformément aux prescriptions nationales comparables de la Confédération suisse;
-- b) qu’une signature infalsifiable est prévue conformément au règlement (UE) n<sup>o</sup> 910/2014 (eIDAS)[^14], dans sa version en vigueur, ou conformément aux prescriptions nationales comparables de la Confédération suisse;
+- a) que la protection des données est assurée conformément au règlement (UE) 2016/679[^23] (le règlement général sur la protection des données), dans sa version en vigueur, ou conformément aux prescriptions nationales comparables de la Confédération suisse;
+- b) qu’une signature infalsifiable est prévue conformément au règlement (UE) n<sup>o</sup> 910/2014 (eIDAS)[^24], dans sa version en vigueur, ou conformément aux prescriptions nationales comparables de la Confédération suisse;
 - c) que la sécurité des données est assurée par la mise en œuvre des exigences correspondantes des prescriptions mentionnées à la let. a) et que l’accès non autorisé est ainsi également empêché de manière sûre;
 - d) que la vérifiabilité de l’attestation de déchargement à bord ou dans les registres de l’exploitant du bâtiment est assurée;
 - e) que la vérifiabilité, dans les registres, de l’identité de la personne qui a établi l’attestation de déchargement et de l’exploitant de la station de réception est assurée.
@@ -598,12 +612,10 @@ L’attestation de déchargement doit pouvoir être mise à la disposition des a
 
 Lors du déchargement des restes ainsi que du dépôt et de la réception de déchets liés à la cargaison sont applicables:
 
-- a) en cas de lavage, les standards de déchargement et les prescriptions de l’appendice III relatives au dépôt et à la réception;
-- b) en cas de dégazage, les prescriptions et les standards de dégazage de l’appendice IIIa.
+- a) en cas de lavage, les standards de déchargement et les prescriptions de l’Appendice III relatives au dépôt et à la réception;
+- b) en cas de dégazage, les prescriptions et les standards de dégazage de l’Appendice III*a*.
 
 <sup>(3)</sup> Après le chargement le bâtiment ne peut poursuivre son voyage que lorsque le conducteur se sera assuré que les résidus de manutention ont été enlevés.
-
-<sup>(4)</sup> Le bâtiment ne peut poursuivre son voyage après le déchargement que lorsque le conducteur aura confirmé dans l’attestation de déchargement que la cargaison restante ainsi que les résidus de manutention ont été pris en charge.
 
 (4*a*) Le bâtiment ne peut poursuivre son voyage après le déchargement qu’aux conditions suivantes:
 
@@ -628,12 +640,12 @@ Si les cales ou les citernes à cargaison sont lavées et si l’eau de lavage p
 
 <sup>(7)</sup>
 
-Les paragraphes 1 et 4 ne s’appliquent pas aux bateaux qui sont utilisés pour:
+Les par. 1 et 4 ne s’appliquent pas aux bateaux qui sont utilisés pour:
 
 - a) le transport de conteneurs;
 - b) le transport de cargaisons mobiles (bateaux rouliers), de colis, de colis lourds et de grands appareils.
 
-Les chiffres 1 et 4 ne s’appliquent pas aux bateaux uniquement utilisés pour:
+Les ch. 1 et 4 ne s’appliquent pas aux bateaux uniquement utilisés pour:
 
 - a) la livraison de carburants, d’eau potable et d’avitaillements de bord à des navires de mer et bateaux de la navigation intérieure (bateaux avitailleurs);
 - b) la collecte de déchets huileux et graisseux provenant de navires de mer et bateaux de la navigation intérieure;
@@ -643,7 +655,7 @@ Les chiffres 1 et 4 ne s’appliquent pas aux bateaux uniquement utilisés pour:
 
 La présente disposition ne s’applique pas au transport de cargaisons mixtes à bord de tels bateaux.
 
-L’autorité compétente peut exonérer au cas par cas un bâtiment de l’application des paragraphes 1 et 4 dans le cadre de l’exécution de transports spécifiques si prévalent des conditions comparables. La preuve de cette exonération doit se trouver à bord du bâtiment.
+L’autorité compétente peut exonérer au cas par cas un bâtiment de l’application des par. 1 et 4 dans le cadre de l’exécution de transports spécifiques si prévalent des conditions comparables. La preuve de cette exonération doit se trouver à bord du bâtiment.
 
 <sup>(8)</sup> Les art. 1 et 4 ne sont pas non plus applicables au transport lorsqu’il s’agit d’un déchargement dans un navire de mer. Le conducteur est dans l’obligation de pouvoir justifier un tel déchargement sur la base des documents de transport concernés qu’il doit présenter sur demande aux autorités de surveillance.
 
@@ -653,7 +665,7 @@ L’autorité compétente peut exonérer au cas par cas un bâtiment de l’appl
 
 <sup>(1)</sup> Dans l’attestation de déchargement visée à l’art. 6.03 ci-dessus, le destinataire de la cargaison atteste au bâtiment le déchargement de la cargaison, le déchargement des restes et, dans la mesure où il lui incombe, le lavage des cales ou des citernes à cargaison ou le dégazage des citernes à cargaison, ainsi que la réception des déchets liés à la cargaison ou, le cas échéant, la désignation d’une station de réception. Il doit conserver au moins six mois après sa délivrance une copie de l’attestation de déchargement complétée et signée par lui et le conducteur.
 
-<sup>(2)</sup> Si le destinataire de la cargaison ne recueille pas lui-même les eaux de lavage qui ne peuvent être déversées dans la voie d’eau, l’exploitant de la station de réception atteste au bâtiment la réception des eaux de lavage. Il doit conserver au moins six mois après sa délivrance une copie de l’attestation de déchargement complétée et signée par lui, le destinataire de la cargaison et le conducteur.
+<sup>(2)</sup> Si le destinataire de la cargaison ne recueille pas lui-même les eaux de lavage qui ne peuvent être déversées dans la voie d’eau l’exploitant de la station de réception atteste au bâtiment la réception des eaux de lavage. Il doit conserver au moins six mois après sa délivrance une copie de l’attestation de déchargement complétée et signée par lui, le destinataire de la cargaison et le conducteur.
 
 <sup>(3)</sup> Si une station de réception pour le dégazage a été désignée au bâtiment, l’exploitant de la station confirme le dégazage du bâtiment dans l’attestation de déchargement. L’exploitant de la station doit conserver au moins six mois après sa délivrance une copie de l’attestation de déchargement complétée et signée par lui et le conducteur.
 
@@ -663,7 +675,7 @@ L’autorité compétente peut exonérer au cas par cas un bâtiment de l’appl
 
 <sup>(2)</sup> Un standard de déchargement supérieur, le lavage ou le dégazage peut être convenu au préalable par écrit. Une copie de cet accord doit être conservée à bord du bâtiment au moins jusqu’à ce que soit complétée l’attestation de déchargement après le déchargement et le nettoyage du bâtiment.
 
-<sup>(3)</sup> Avec le démarrage des opérations de chargement, le bâtiment est considéré avoir été mis à disposition par le transporteur dans un état correspondant aux exigences prévues par les par. 1 ou 2 ci‑dessous.
+<sup>(3)</sup> Avec le démarrage des opérations de chargement, le bâtiment est considéré avoir été mis à disposition par le transporteur dans un état correspondant aux exigences prévues par les par. 1 ou 2 ci-dessus.
 
 ###### Art. 7.03 Chargement et déchargement
 
@@ -671,7 +683,7 @@ L’autorité compétente peut exonérer au cas par cas un bâtiment de l’appl
 
 Le chargement et le déchargement d’un bâtiment comprennent également les mesures nécessaires au déchargement des restes:
 
-- a) en cas de lavage, pour le lavage, et
+- a) en cas de lavage, pour le lavage et
 - b) en cas de dégazage, pour le dégazage,
 
 prévues par les dispositions de la présente Partie B. Les cargaisons restantes doivent, dans la mesure du possible, être ajoutées à la cargaison.
@@ -680,40 +692,43 @@ prévues par les dispositions de la présente Partie B. Les cargaisons restantes
 
 <sup>(3)</sup> Lors du déchargement, le destinataire de la cargaison doit veiller à ce que le bâtiment reste libre de résidus de manutention. Si de tels résidus surviennent néanmoins, le destinataire de la cargaison veille à leur élimination. Les résidus de manutention doivent, dans la mesure du possible, être ajoutés à la cargaison.
 
-###### Art. 7.04[^15] Restitution du bâtiment
+###### Art. 7.04[^25] Restitution du bâtiment
 
-<sup>(1)</sup> Pour les cargaisons sèches, le destinataire de la cargaison doit veiller à ce qu’après le déchargement, la cale soit restituée dans un état balayé ou aspiré selon les standards de déchargement et les prescriptions relatives au dépôt et à la réception de l’appendice III. Il est tenu de recueillir toute cargaison restante ainsi que tout résidu de manutention survenus à bord du bâtiment déchargé.
+<sup>(1)</sup> Pour les cargaisons sèches, le destinataire de la cargaison doit veiller à ce qu’après le déchargement, la cale soit restituée dans un état balayé ou aspiré selon les standards de déchargement et les prescriptions relatives au dépôt et à la réception de l’Appendice III. Il est tenu de recueillir toute cargaison restante ainsi que tout résidu de manutention survenus à bord du bâtiment déchargé.
 
-Pour les cargaisons liquides, l’affréteur doit veiller à ce qu’après le déchargement, la citerne soit restituée dans un état asséché. Sauf disposition contraire du contrat de transport, le conducteur effectue le déchargement, y compris le déchargement des restes à l’aide d’un système d’assèchement. La tuyauterie destinée à la collecte de la cargaison restante doit être munie d’un système de raccordement conforme au modèle 1 de l’appendice II. Lors de l’utilisation du système d’assèchement de bord, la contre-pression dans le système de tuyauteries du destinataire de la cargaison, avant le début de l’opération d’assèchement, ne doit pas dépasser 3 bar. L’exploitant de l’installation de manutention est tenu de recueillir la cargaison restante.
+Pour les cargaisons liquides, l’affréteur doit veiller à ce qu’après le déchargement, la citerne soit restituée dans un état asséché. Sauf disposition contraire du contrat de transport, le conducteur effectue le déchargement, y compris le déchargement des restes à l’aide d’un système d’assèchement. La tuyauterie destinée à la collecte de la cargaison restante doit être munie d’un système de raccordement conforme au modèle 1 de l’Appendice II. Lors de l’utilisation du système d’assèchement de bord, la contre-pression dans le système de tuyauteries du destinataire de la cargaison, avant le début de l’opération d’assèchement, ne doit pas dépasser 3 bar. L’exploitant de l’installation de manutention est tenu de recueillir la cargaison restante.
 
 <sup>(2)</sup>
 
 Dans le cas:
 
-- a) de cargaison sèche, l’obligation de restituer la cale dans un état lavé incombe au destinataire de la cargaison, si le bâtiment a transporté des marchandises dont les résidus de cargaison mélangés aux eaux de lavage ne peuvent être déversés dans la voie d’eau en vertu des standards de déchargement et des prescriptions relatives au dépôt et à la réception visés à l’appendice III;
-- b)
-  de cargaison liquide, incombe à l’affréteur l’obligation de restituer la citerne à cargaison dans:
-  - aa) un état lavé, si le bâtiment a transporté des marchandises dont les résidus de cargaison mélangés aux eaux de lavage ne peuvent être déversés dans la voie d’eau en vertu des standards de déchargement et des prescriptions relatives au dépôt et à la réception visés à l’appendice III,
-  - bb) un état dégazé, si le bâtiment a transporté des marchandises dont les vapeurs ne peuvent être ventilées dans l’atmosphère en vertu des standards de dégazage et des prescriptions relatives au dépôt et à la réception visés à l’appendice IIIa.
+- a) de cargaison sèche, l’obligation de restituer la cale dans un état lavé incombe au destinataire de la cargaison, si le bâtiment a transporté des marchandises dont les résidus de cargaison mélangés aux eaux de lavage ne peuvent être déversés dans la voie d’eau en vertu des standards de déchargement et des prescriptions relatives au dépôt et à la réception visés à l’Appendice III;
+- b) de cargaison liquide, incombe à l’affréteur l’obligation de restituer la citerne à cargaison dans
+  - aa) un état lavé, si le bâtiment a transporté des marchandises dont les résidus de cargaison mélangés aux eaux de lavage ne peuvent être déversés dans la voie d’eau en vertu des standards de déchargement et des prescriptions relatives au dépôt et à la réception visés à l’Appendice III,
+  - bb) un état dégazé, si le bâtiment a transporté des marchandises dont les vapeurs ne peuvent être ventilées dans l’atmosphère en vertu des standards de dégazage et des prescriptions relatives au dépôt et à la réception visés à l’Appendice III*a*.
 
-En outre, les responsables visés dans la phrase 1 ci-avant doivent restituer une cale lavée ou une citerne à cargaison lavée et/ou dégazée, si celle‑ci était dans un état lavé ou dégazé avant le chargement, conformément à l’accord au sens de l’art. 7.02 par. 2.
+En outre, les responsables visés dans la phrase 1 ci-avant doivent restituer une cale lavée ou une citerne à cargaison lavée et/ou dégazée, si celle-ci était dans un état lavé ou dégazé avant le chargement, conformément à l’accord au sens de l’art.7.02 par. 2.
 
-- (3) a) Les par. 1 et 2 ci-dessus ne s’appliquent pas aux cales et citernes à cargaison de bâtiments effectuant des transports exclusifs pour autant que lors d’un chargement suivant, les vapeurs au sens de l’appendice III*a* soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit. Dans ce cas doit être cochée la case 6a) de l’attestation de déchargement. Le justificatif doit être conservé à bord.
-- b) Le paragraphe 2 ne s’applique pas aux cales et citernes à cargaison de bâtiments effectuant des transports compatibles pour autant que lors d’un chargement suivant, les vapeurs au sens de l’Appendice IIIa soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit. Dans ce cas doit être cochée la case 6b) de l’attestation de déchargement. Le justificatif doit être conservé à bord jusqu’au déchargement de la cargaison suivante compatible.
+<sup>(3)</sup>
+
+Les par. 1 et 2 ci-dessus s’appliquent avec les exceptions suivantes:
+
+- a) Les par. 1 et 2 ci-dessus ne s’appliquent pas aux cales et citernes à cargaison de bâtiments effectuant des transports exclusifs pour autant que lors d’un chargement suivant, les vapeurs au sens de l’appendice III*a* soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit. Dans ce cas doit être cochée la case 6a) de l’attestation de déchargement. Le justificatif doit être conservé à bord.
+- b) Le par. 2 ne s’applique pas aux cales et citernes à cargaison de bâtiments effectuant des transports compatibles pour autant que lors d’un chargement suivant, les vapeurs au sens de l’Appendice III*a* soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit. Dans ce cas doit être cochée la case 6b) de l’attestation de déchargement. Le justificatif doit être conservé à bord jusqu’au déchargement de la cargaison suivante compatible.
 -
-  Les dispositions de l’appendice IIIa ne s’appliquent plus si le conducteur peut, une fois le chargement terminé et avant de quitter l’installation de manutention, démontrer:
-  - – que, pour chaque citerne à cargaison séparée, les trois cargaisons suivantes étaient constituées d’un produit qui ne tombe pas sous l’interdiction énoncée à l’appendice IIIa, si ces citernes étaient remplies au moins à 50 %, ou
-  - – que chaque citerne à cargaison séparée était remplie au moins à 95 % d’un produit qui ne tombe pas sous une interdiction énoncée à l’appendice IIIa, ou
-  - – que les vapeurs ont été recueillies dans les conditions prévues à l’appendice IIIa.
-- c) Si la cargaison suivante n’est pas encore connue au moment du déchargement, mais qu’il s’agira selon toute vraisemblance d’une cargaison compatible, l’application du paragraphe 2 peut être reportée. L’affréteur (en cas de cargaison liquide) ou le destinataire de la cargaison (en cas de cargaison sèche) doit désigner à titre provisoire une station de réception pour l’eau de lavage ou pour un dégazage, qui doit être inscrite dans l’attestation de déchargement. En outre doit être cochée la case 6c) de l’attestation de déchargement. Si la compatibilité de la cargaison suivante est établie et peut être démontrée avant que le transporteur ou le conducteur ne gagne la station de réception indiquée dans l’attestation de déchargement, cela doit être indiqué au numéro 13 de l’attestation de déchargement. Et si, lors d’un chargement suivant, il est possible de recueillir les vapeurs dont la libération dans l’atmosphère est interdite conformément à l’appendice IIIa (tableaux I à III), le conducteur l’indique au numéro 13 de la partie 2 b) de l’attestation de déchargement. Dans ce cas, un lavage ou un dégazage n’est pas nécessaire. Si tel n’est pas le cas, les dispositions relatives au lavage ou au dégazage sont pleinement applicables.
+  Les dispositions de l’appendice III*a* ne s’appliquent plus si le conducteur peut, une fois le chargement terminé et avant de quitter l’installation de manutention, démontrer:
+  - – que, pour chaque citerne à cargaison séparée, les trois cargaisons suivantes étaient constituées d’un produit qui ne tombe pas sous l’interdiction énoncée à l’appendice III*a*, si ces citernes étaient remplies au moins à 50 %, ou
+  - – que chaque citerne à cargaison séparée était remplie au moins à 95 % d’un produit qui ne tombe pas sous une interdiction énoncée à l’appendice III*a*,
+  - – ou que les vapeurs ont été recueillies dans les conditions prévues à l’appendice III*a*.
+- c) Si la cargaison suivante n’est pas encore connue au moment du déchargement, mais qu’il s’agira selon toute vraisemblance d’une cargaison compatible, l’application du par, 2 peut être reportée. L’affréteur (en cas de cargaison liquide) ou le destinataire de la cargaison (en cas de cargaison sèche) doit désigner à titre provisoire une station de réception pour l’eau de lavage ou pour un dégazage, qui doit être inscrite dans l’attestation de déchargement. En outre doit être cochée la case 6c) de l’attestation de déchargement. Si la compatibilité de la cargaison suivante est établie et peut être démontrée avant que le transporteur ou le conducteur ne gagne la station de réception indiquée dans l’attestation de déchargement, cela doit être indiqué au numéro 13 de l’attestation de déchargement. Et si, lors d’un chargement suivant, il est possible de recueillir les vapeurs dont la libération dans l’atmosphère est interdite conformément à l’appendice III*a* (tableaux I à III), le conducteur l’indique au numéro 13 de la partie 2 b) de l’attestation de déchargement. Dans ce cas, un lavage ou un dégazage n’est pas nécessaire. Si tel n’est pas le cas, les dispositions relatives au lavage ou au dégazage sont pleinement applicables.
 - Le justificatif concernant la cargaison suivante compatible doit être conservé à bord jusqu’au déchargement de la cargaison suivante compatible.
 -
-  Les dispositions de l’appendice IIIa ne s’appliquent plus si le conducteur peut, une fois le chargement terminé et avant de quitter l’installation de manutention, démontrer:
-  - – que, pour chaque citerne à cargaison séparée, les trois cargaisons suivantes étaient constituées d’un produit qui ne tombe pas sous l’interdiction énoncée à l’appendice IIIa, si ces citernes étaient remplies au moins à 50 %, ou
-  - – que chaque citerne à cargaison séparée était remplie au moins à 95 % d’un produit qui ne tombe pas sous une interdiction énoncée à l’appendice IIIa, ou
-  - – que les vapeurs ont été recueillies dans les conditions prévues à l’appendice IIIa.
+  Les dispositions de l’appendice III*a* ne s’appliquent plus si le conducteur peut, une fois le chargement terminé et avant de quitter l’installation de manutention, démontrer:
+  - – que, pour chaque citerne à cargaison séparée, les trois cargaisons suivantes étaient constituées d’un produit qui ne tombe pas sous l’interdiction énoncée à l’appendice III*a*, si ces citernes étaient remplies au moins à 50 %, ou
+  - – que chaque citerne à cargaison séparée était remplie au moins à 95 % d’un produit qui ne tombe pas sous une interdiction énoncée à l’appendice III*a*, ou
+  - – que les vapeurs ont été recueillies dans les conditions prévues à l’appendice III*a*.
 
-<sup>(4)</sup> Si, à l’issue de la durée de déchargement ou des jours de staries convenus, le destinataire de la cargaison ou l’affréteur ne restitue pas le bâtiment conformément aux dispositions du présent article et de l’art. 7.03 ci‑dessus, le transporteur peut mettre ou faire mettre le bâtiment dans l’état prescrit. Tous les frais occasionnés, y compris notamment les frais de surestaries, pour autant qu’ils ne sont pas imputables au transporteur, sont à la charge du destinataire de la cargaison ou de l’affréteur.
+<sup>(4)</sup> Si, à l’issue de la durée de déchargement ou des jours de staries convenus, le destinataire de la cargaison ou l’affréteur ne restitue pas le bâtiment conformément aux dispositions du présent article et de l’art. 7.03 ci-dessus, le transporteur peut mettre ou faire mettre le bâtiment dans l’état prescrit. Tous les frais occasionnés, y compris notamment les frais de surestaries, pour autant qu’ils ne sont pas imputables au transporteur, sont à la charge du destinataire de la cargaison ou de l’affréteur.
 
 ###### Art. 7.05 Résidus de cargaison et eaux de lavage
 
@@ -735,11 +750,10 @@ En cas de transports exclusifs pour le même affréteur, celui-ci est tenu de re
 
 Pour les cargaisons liquides, les frais occasionnés par le déchargement des restes et en cas:
 
-- a)
-  de lavage, les frais:
-  - aa) de lavage des citernes selon l’art. 7.04, par. 2, et
-  - bb) de réception d’eaux de lavage selon l’art. 7.05, par. 2, ci-dessus;
-- b) de dégazage, les frais de dégazage des citernes selon l’art. 7.04, par. 2 en liaison avec l’art. 7.05, par. 2<sup>bis</sup>,
+- a) de lavage, les frais
+  - aa) de lavage des citernes selon l’art. 7.04, par. 2 et
+  - bb) de réception d’eaux de lavage selon l’art. 7.05, par. 2, ci-dessus,
+- b) de dégazage, les frais de dégazage des citernes selon l’art.7.04, par. 2 en liaison avec l’art. 7.05, par. 2, let. a)<sup>bis</sup>,
 
 y compris le cas échéant les frais d’attente et de détours qui en résultent, sont à la charge de l’affréteur.
 
@@ -757,8 +771,8 @@ Lorsque l’affréteur ou le destinataire de la cargaison fait appel aux service
 
 L’affréteur fournit les informations suivantes dans le contrat de transport et dans les documents de transport:
 
-- – le nom et le numéro à quatre chiffres selon l’appendice III de chaque catégorie de matières qu’il a remise au transport, et
-- – le numéro ONU selon l’appendice III*a*, et
+- – le nom et le numéro à quatre chiffres selon l’appendice III de chaque catégorie de matières qu’il a remise au transport et
+- – le numéro ONU selon l’appendice III*a*
 - – la valeur AVFL variable (en raison de la composition du mélange), si elle ne figure pas dans la colonne 3 des tableaux I à III de l’appendice III*a*.
 
 ## Partie C Collecte, dépôt et réception d’autres déchets survenant<br>lors de l’exploitation du bâtiment
@@ -809,11 +823,11 @@ Cette interdiction ne s’applique pas aux bateaux à passagers:
 - – non soumis aux prescriptions techniques relatives à l’obligation d’équipement soit de citernes de collecte des eaux usées domestiques, soit de stations d’épuration de bord, ou
 - – individuellement exemptés de cette obligation,
 
-conformément aux dispositions applicables du Règlement de visite des bateaux du Rhin ou de la directive (UE) 2016/1629[^16].
+conformément aux dispositions applicables du Règlement de visite des bateaux du Rhin ou de la directive (UE) 2016/1629[^26].
 
 <sup>(5)</sup> L’interdiction prévue au par. 3 ci-dessus ne s’applique pas aux navires de mer dans les ports maritimes situés sur des voies de navigation maritime pour autant qu’ils sont soumis aux dispositions de la Convention internationale pour la prévention de la pollution par les navires (Marpol).
 
-###### Art. 9.02[^17] Dérogations à l’interdiction de déversement des eaux usées<br>domestiques
+###### Art. 9.02[^27] Dérogations à l’interdiction de déversement des eaux usées<br>domestiques
 
 Les États contractants peuvent convenir, pour les bateaux visés à l’art. 9.01, par. 3, pour lesquels l’interdiction de déversement des eaux usées domestiques est difficilement réalisable dans la pratique ou entraînerait des dépenses déraisonnables, une procédure appropriée pour des possibilités de dérogations et fixer les conditions sous lesquelles ces dérogations peuvent être considérées comme équivalentes.
 
@@ -856,13 +870,11 @@ Pour l’application des dispositions de la présente annexe qui résultent de l
 
 - a) pour les vapeurs des marchandises mentionnées dans le tableau I de l’appendice IIIa, l’interdiction est applicable à compter de la date d’entrée en vigueur de la modification, fixée conformément à l’art. 19, par. 4, de la Convention;
 - b) pour les vapeurs des marchandises mentionnées dans le tableau II de l’appendice IIIa, l’interdiction est applicable à l’expiration d’un délai de deux ans à compter de la date mentionnée à la let. a);
-- c) pour les vapeurs des marchandises mentionnées dans le tableau III de l’appendice IIIa, l’interdiction est applicable à l’expiration d’un délai de trois ans à compter de la date mentionnée à la let. a)[^18].
+- c) pour les vapeurs des marchandises mentionnées dans le tableau III de l’appendice IIIa, l’interdiction est applicable à l’expiration d’un délai de trois ans à compter de la date mentionnée à la let. a)[^28].
 
 ###### Art. 11.02 Dérogations
 
 Les Parties contractantes peuvent convenir de dérogations aux dispositions de la présente annexe dans des cas individuels, pour autant que celles‑ci soient réputées équivalentes. Les dérogations doivent être approuvées par la Conférence des Parties Contractantes et peuvent être autorisées par les autorités compétentes avec effet immédiat pour le champ d’application défini et aux conditions définies.
-
-## Appendices[^19]
 
 Champ d’application le 13 octobre 2009
 
@@ -881,16 +893,25 @@ Champ d’application le 13 octobre 2009
 [^4]: Introduite par la mod. adoptée par la Conférence des États parties le 18 déc. 2019, en vigueur pour la Suisse depuis le 18 déc. 2019 (RO 2024 294; FF 2023 999).
 [^5]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 18 déc. 2019, en vigueur pour la Suisse depuis le 18 déc. 2019 (RO 2024 294; FF 2023 999).
 [^6]: Introduite par la mod. adoptée par la Conférence des États parties le 18 déc. 2019, en vigueur pour la Suisse depuis le 18 déc. 2019 (RO 2024 294; FF 2023 999).
-[^7]: RO 2012 1279. Il a été tenu compte du remplacement de cette expression dans tout le présent texte.
-[^8]: RO 2012 1279
-[^9]: Les appendices I à V ne sont pas publiés dans le RO. Des tirés à part peuvent être commandés à l’OFCL, Vente des publications fédérales, 3003 Berne.
-[^10]: Directive (UE) 2019/883 du Parlement européen et du Conseil du 17 avril 2019 relative aux installations de réception portuaires pour le dépôt des déchets des navires, modifiant la directive 2010/65/UE et abrogeant la directive 2000/59/CE (JO L 151 du 7.6.2019, p. 116–142).
-[^11]: RS 0.747.208
-[^12]: RS 0.747.208
-[^13]: Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données).
-[^14]: Règlement (UE) no 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE.
-[^15]: Cf. Résolution CDNI 2016-I-4.
-[^16]: Directive (UE) 2016/1629 du Parlement européen et du Conseil du 14 septembre 2016 établissant les prescriptions techniques applicables aux bateaux de navigation intérieure, modifiant la directive 2009/100/CE et abrogeant la directive 2006/87/CE.
-[^17]: Cf. Résolution CDNI 2013-II-5.
-[^18]: Pour autant qu’une évaluation effectuée à partir de la date mentionnée à la let. a) mène à la conclusion qu’il n’en résulte pas de problèmes. À défaut, l’interdiction est applicable à l’expiration d’une période de quatre ans à compter de la date visée à la let. a).
-[^19]: Les appendices I à V ne sont pas publiés dans le RO et le RS. Ils peuvent être consultés sur le site www.cdni-iwt.org > Documents > La Convention CDNI > Résolutions ou commandés auprès du dépositaire: Commission centrale pour la navigation du Rhin (CCNR), Palais du Rhin, 2 place de la République, F-67082 Strasbourg CEDEX.
+[^7]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^8]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^9]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^10]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^11]: Introduite par la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^12]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^13]: Introduit par la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^14]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^15]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^16]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^17]: RO 2012 1279
+[^18]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 22 juin 2017, en vigueur pour la Suisse depuis le 1er oct. 2024 (RO 2024 294; FF 2023 999).
+[^19]: Les appendices I à V ne sont pas publiés dans le RO et le RS. Ils peuvent être consultés sur le site www.cdni-iwt.org > Documents > La Convention CDNI > Convention consolidée ou commandés auprès du dépositaire: Commission centrale pour la navigation du Rhin (CCNR), Palais du Rhin, 2 place de la République, F-67082 Strasbourg CEDEX.
+[^20]: Directive (UE) 2019/883 du Parlement européen et du Conseil du 17 avril 2019 relative aux installations de réception portuaires pour le dépôt des déchets des navires, modifiant la directive 2010/65/UE et abrogeant la directive 2000/59/CE (J.O.L 151 du 7.6.2019, p. 116–142).
+[^21]: RS 0.747.208
+[^22]: RS 0.747.208
+[^23]: Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données).
+[^24]: Règlement (UE) no 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE.
+[^25]: Cf. Résolution CDNI 2016-I-4.
+[^26]: Directive (UE) 2016/1629 du Parlement européen et du Conseil du 14 septembre 2016 établissant les prescriptions techniques applicables aux bateaux de navigation intérieure, modifiant la directive 2009/100/CE et abrogeant la directive 2006/87/CE.
+[^27]: Cf. Résolution CDNI 2013-II-5.
+[^28]: Pour autant qu’une évaluation effectuée à partir de la date mentionnée à la let. a) mène à la conclusion qu’il n’en résulte pas de problèmes. À défaut, l’interdiction est applicable à l’expiration d’une période de quatre ans à compter de la date visée à la let. a).
