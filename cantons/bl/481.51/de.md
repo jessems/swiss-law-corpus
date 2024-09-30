@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.51"
 title: "Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/481.51/versions/3898/show_as_json"
+version: "2024-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/481.51/versions/3955/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2375"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel
 
-Vom 09.11.1993 (Stand 01.01.2018)
+Vom 09.11.1993 (Stand 01.10.2024)
 
 Die Regierungsräte der Kantone Basel-Stadt und Basel-Landschaft,
 
@@ -23,10 +23,10 @@ beschliessen:
 
 ###### § 1
 
-<sup>1</sup> Die Gebühren für die Dienstleistungen der amtlichen Verkehrsexperten und -expertinnen werden nach dem zeitlichen Aufwand festgesetzt. Der Ansatz pro Zeiteinheit à 20 Minuten beträgt: \*
+<sup>1</sup> Die Gebühren für die Dienstleistungen der amtlichen Verkehrsexpertinnen und -experten werden nach dem zeitlichen Aufwand festgesetzt. Der Ansatz pro Zeiteinheit à 20 Minuten beträgt: \*
 
 - a. \* für Fahrzeugprüfungen und technische Expertisen
-- b. für Prüfungen der Motorfahrräder
+- b. \* für Prüfungen der Motorfahrräder
 - c. \* für praktische Führerprüfungen und alle übrigen Dienstleistungen, soweit diese Vereinbarung nichts anderes bestimmt
 
 <sup>2</sup> Der mindestverrechenbare Zeitaufwand der Gebühren gemäss Abs. 1 Bst. a und b beträgt 1/4 Zeiteinheit.
@@ -39,15 +39,15 @@ beschliessen:
 
 <sup>1</sup> Für Theorieprüfungen sind folgende Gebühren zu entrichten:
 
-- a. Einzelprüfung nach Zeitaufwand pro Zeiteinheit
-- b. Gruppenprüfung
-- c. \* CZV-Theorie (gemäss Chauffeurzulassungsverordnung)
+- a. \* Einzelprüfung nach Zeitaufwand pro Zeiteinheit
+- b. \* Gruppenprüfung
+- c. \* CZV-Theorie (gemäss Chauffeurzulassungsverordnung[^2])
 
 ###### § 4
 
 <sup>1</sup> Bei auswärtigen Prüfungen sind die ordentlichen Prüfungsgebühren um folgende Zuschläge zu erhöhen:
 
-- a. Kilometerzuschlag entsprechend der Kilometerentschädigung gemäss § 7 Abs. 3 der basellandschaftlichen Spesenverordnung vom 13. Dezember 1983[^2];
+- a. \* Kilometerzuschlag entsprechend der Kilometerentschädigung gemäss § 7 Abs. 3 der basellandschaftlichen Verordnung über den Auslagenersatz vom 15. Juni 1999[^3];
 - b. \* Wegezeit nach Zeitaufwand pro Zeiteinheit
 - c. Gruppenprüfung
 
@@ -90,7 +90,7 @@ beträgt pauschal CHF 300.
 
 ###### § 9
 
-<sup>1</sup> Waagegebühren werden entsprechend den Ansätzen gemäss § 6 Abs. 2 und 3 des Dekrets zum Bundesgesetz über das Messwesen vom 21. März 1985[^3] erhoben. \*
+<sup>1</sup> Waagegebühren werden entsprechend den Ansätzen gemäss § 6 Abs. 2 und 3 des Dekrets zum Bundesgesetz über das Messwesen vom 21. März 1985[^4] erhoben. \*
 
 ###### § 10
 
@@ -106,7 +106,7 @@ beträgt pauschal CHF 300.
 
 ###### § 13
 
-<sup>1</sup> Die Vereinbarung über die Gebühren der Motorfahrzeug-Prüfstation beider Basel vom 3. Dezember 1991[^4] wird aufgehoben.
+<sup>1</sup> Die Vereinbarung über die Gebühren der Motorfahrzeug-Prüfstation beider Basel vom 3. Dezember 1991[^5] wird aufgehoben.
 
 ###### § 14
 
@@ -128,6 +128,15 @@ GS 31.403
 | 16.03.2010 | 01.04.2010 | § 3 Abs. 1, Bst. c. | eingefügt | GS 37.41 |
 | 05.12.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017.071 |
 | 05.12.2017 | 01.01.2018 | § 1 Abs. 1, Bst. a. | geändert | GS 2017.071 |
+| 13.08.2024 | 01.10.2024 | § 1 Abs. 1 | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 1 Abs. 1, Bst. a. | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 1 Abs. 1, Bst. b. | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 1 Abs. 1, Bst. c. | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 3 Abs. 1, Bst. a. | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 3 Abs. 1, Bst. b. | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 3 Abs. 1, Bst. c. | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 4 Abs. 1, Bst. a. | geändert | GS 2024.036 |
+| 13.08.2024 | 01.10.2024 | § 4 Abs. 1, Bst. b. | geändert | GS 2024.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -135,16 +144,26 @@ GS 31.403
 |---|---|---|---|---|
 | Erlass | 09.11.1993 | 01.01.1994 | Erstfassung | GS 31.403 |
 | § 1 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | GS 2017.071 |
+| § 1 Abs. 1 | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
 | § 1 Abs. 1, Bst. a. | 05.12.2017 | 01.01.2018 | geändert | GS 2017.071 |
+| § 1 Abs. 1, Bst. a. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
+| § 1 Abs. 1, Bst. b. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
 | § 1 Abs. 1, Bst. c. | 18.05.2004 | 01.06.2004 | geändert | GS 35.152 |
+| § 1 Abs. 1, Bst. c. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
 | § 3 | 18.05.2004 | 01.06.2004 | totalrevidiert | GS 35.152 |
+| § 3 Abs. 1, Bst. a. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
+| § 3 Abs. 1, Bst. b. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
 | § 3 Abs. 1, Bst. c. | 16.03.2010 | 01.04.2010 | eingefügt | GS 37.41 |
+| § 3 Abs. 1, Bst. c. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
+| § 4 Abs. 1, Bst. a. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
 | § 4 Abs. 1, Bst. b. | 18.05.2004 | 01.06.2004 | geändert | GS 35.152 |
+| § 4 Abs. 1, Bst. b. | 13.08.2024 | 01.10.2024 | geändert | GS 2024.036 |
 | § 5 Abs. 1, Bst. a. | 17.11.1998 | 01.01.1999 | geändert | GS 33.413 |
 | § 7 Abs. 2 | 14.12.2004 | 01.01.2005 | eingefügt | GS 35.416 |
 | § 9 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.108 |
 
 [^1]: SGS 481.5
-[^2]: GS 28.428
-[^3]: SGS 563.1
-[^4]: GS 30.720
+[^2]: SR 741.521
+[^3]: SGS 153.15
+[^4]: SGS 563.1
+[^5]: GS 30.720
