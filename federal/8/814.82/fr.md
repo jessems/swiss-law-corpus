@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20241001-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la Convention de Rotterdam sur la procédure de consen
 
 (Ordonnance PIC, OPICChim)
 
-du 10 novembre 2004 (État le 1<sup>er</sup> novembre 2023)
+du 10 novembre 2004 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -414,7 +414,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | Télodrine | 297-78-9 | Pesticide |
 | Téméphos | 3383-96-8 | Pesticide |
 | Terbacil | 5902-51-2 | Pesticide |
-| Terbufos | 13071-79-9 | Pesticide |
+| Terbufos# | 13071-79-9 | Pesticide |
 | Terbutryne | 886-50-0 | Pesticide |
 | Tétrabromodiphényléther C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O # | 40088-47-9 | Produit à usage industriel |
 | Tétrachlorure de carbone | 56-23-5 | Produit à usage industriel |
@@ -481,6 +481,7 @@ Annexe 2
 | Parathion | 56-38-2 | Pesticide |
 | Pentachlorophénol et ses sels et esters | 87-86-5* | Pesticide |
 | Phorate | 298-02-2 | Pesticide |
+| Terbufos | 13071-79-9 | Pesticide |
 | Toxaphène | 8001-35-2 | Pesticide |
 | Trichlorfon | 52-68-6 | Pesticide |
 | Formulations de poudres pour poudrage contenant un mélange: |  | Préparation pesticide extrêmement dangereuse |
