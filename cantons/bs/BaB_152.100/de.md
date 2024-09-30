@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.100"
 title: "Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/240825/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5000"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bürgergemeinderat: Geschäftsordnung
 BaB 152.100
 
 Geschäftsordnung des Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. September 2023)
+Vom 9. September 1986 (Stand 1. Oktober 2024)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22.
 Oktober 1985 1) folgende Geschäftsordnung:
@@ -362,8 +362,7 @@ kann er mit der Bitte um Prüfung überwiesen werden. Diesfalls muss der Bürger
 Aufträge, die einen Gegenstand in der Zuständigkeit des Bürgergemeinderats betreffen, können auch
 als Bitte um Prüfung überwiesen werden.
 5
-Der Bürgergemeinderat kann Aufträge beliebig abändern, bevor sie erheblich erklärt oder überwiesen
-werden.
+…*
 6
 Wird ein Auftrag erheblich erklärt oder überwiesen, legt der Bürgerrat das Geschäft oder den Bericht
 innert Jahresfrist der in der Sache zuständigen Kommission des Bürgergemeinderats vor. Diese stellt
@@ -1019,6 +1018,16 @@ geändert
 
 KB 24.06.2023
 
+18.06.2024
+
+01.10.2024
+
+§ 28 Abs. 5
+
+aufgehoben
+
+KB 22.06.2024
+
 9
 
 BaB 152.100
@@ -1145,6 +1154,16 @@ KB 24.06.2023
 totalrevidiert
 
 -
+
+§ 28 Abs. 5
+
+18.06.2024
+
+01.10.2024
+
+aufgehoben
+
+KB 22.06.2024
 
 § 29 Abs. 2
 
