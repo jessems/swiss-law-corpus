@@ -4,25 +4,25 @@ sr: "412.101.221.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/731"
 title: "Verordnung des SBFI vom 5. September 2011 über die berufliche Grundbildung Kleinmotorrad- und Fahrradmechanikerin/Kleinmotorrad- und Fahrradmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2011-731-20240401-de-xml-8.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2011-731-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.71
 
-Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kleinmotorrad- und Fahrradmechanikerin/<br>Kleinmotorrad- und Fahrradmechaniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kleinmotorrad- und Fahrradmechanikerin/<br>Kleinmotorrad- und Fahrradmechaniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)[^1]
 
-vom 5. September 2011 (Stand am 1. April 2024)
+vom 5. September 2011 (Stand am 1. Oktober 2024)
 
 | 46106 | Kleinmotorrad- und Fahrradmechanikerin EFZ/ Kleinmotorrad- und Fahrradmechaniker EFZ Mécanicienne en motocycles de petite cylindrée et cycles CFC/ Mécanicien en motocycles de petite cylindrée et cycles CFC Meccanica di motoleggere e biciclette AFC/ Meccanico di motoleggere e biciclette AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 4*a* Absatz 1[^4] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^5] (ArGV 5),
 
-verordnet:[^5]
+verordnet:[^6]
 
 # 1. Abschnitt: Gegenstand, und Dauer
 
@@ -113,7 +113,7 @@ Lernende im Beruf Kleinmotor- und Fahrradmechanikerin/Kleinmotorrad- und Fahrrad
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6[^6]
+###### Art. 6[^7]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -121,7 +121,7 @@ Lernende im Beruf Kleinmotor- und Fahrradmechanikerin/Kleinmotorrad- und Fahrrad
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^8] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -170,7 +170,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 10 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -247,7 +247,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -348,8 +348,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 31. Januar 2002[^10] über die Ausbildung und die Lehrabschlussprüfung der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder);
-- b. der Lehrplan vom 31. Januar 2002[^11] für den beruflichen Unterricht der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder).
+- a. das Reglement vom 31. Januar 2002[^11] über die Ausbildung und die Lehrabschlussprüfung der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder);
+- b. der Lehrplan vom 31. Januar 2002[^12] für den beruflichen Unterricht der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder).
 
 <sup>2</sup> Die Genehmigung des Reglements vom 9. Oktober 2002 über die Einführungskurse für Motorradmechanikerin/Motorradmechaniker, Zweiradmechanikerin/Zweiradmechaniker (Fahrräder) und Zweiradmechanikerin/Zweiradmechaniker (Kleinmotorräder) wird widerrufen.
 
@@ -365,14 +365,22 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) treten am 1. Januar 2015 in Kraft.
 
-[^1]: SR 412.10
-[^2]: SR 412.101
-[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^4]: SR 822.115
-[^5]: Fassung gemäss Ziff. I 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: Fassung gemäss Ziff. II 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^8]: SR 412.101.241
+# Übergangsbestimmungen zur Aufhebung vom 13. August 2024[^13]
+
+<sup>1</sup> Lernende, die ihre Ausbildung als Kleinmotorrad- und Fahrradmechanikerin/Kleinmotorrad- und Fahrradmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) vor dem 1. Oktober 2024 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss bis zum 31. Dezember 2029 erfolgt.
+
+<sup>2</sup> Das Qualifikationsverfahren kann bis zum 31. Dezember 2029 nach bisherigem Recht wiederholt werden.
+
+[^1]: Aufgehoben durch Ziff. I der V des SBFI vom 13. Aug. 2024 (AS 2024 430). Siehe jedoch die UeB am Schluss des Textes.
+[^2]: SR 412.10
+[^3]: SR 412.101
+[^4]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^5]: SR 822.115
+[^6]: Fassung gemäss Ziff. I 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Fassung gemäss Ziff. II 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^9]: SR 412.101.241
-[^10]: BBl 2002 4683
+[^10]: SR 412.101.241
 [^11]: BBl 2002 4683
+[^12]: BBl 2002 4683
+[^13]: Eingefügt durch Ziff. II der V des SBFI vom 13. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 430).
