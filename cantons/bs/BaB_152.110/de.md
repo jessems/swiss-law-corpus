@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.110"
 title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2021-12-16"
-source: "https://www.lexfind.ch/tolv/240827/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5104"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BaB 152.110
 
 Ausführungsbestimmungen zur Geschäftsordnung des
 Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 16. Dezember 2021)
+Vom 9. September 1986 (Stand 1. Oktober 2024)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 42 seiner Geschäftsordnung vom 9. September 1986 1) folgende Ausführungsbestimmungen:
 
@@ -333,7 +333,7 @@ Wird der Auftrag später oder während einer Sitzung eingereicht, so gibt die Pr
 der folgenden Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der Stimmen Behandlung
 in der gleichen Sitzung beschliessen.
 4
-Nach der Einreichung darf ein Auftrag materiell nicht mehr abgeändert werden. Zieht ihn der Erstunterzeichner vor oder während der Beratung zurück, so kann er von einem andern Ratsmitglied aufgenommen werden.
+Ein Auftrag kann von der erstunterzeichnenden Person während der Beratung im Wortlaut abgeändert werden. *
 1
 2
 
@@ -353,10 +353,12 @@ Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
 
 BaB 152.110
 
+Zieht ihn die erstunterzeichnende Person vor oder während der Beratung zurück, so kann er von einem anderen Ratsmitglied aufgenommen werden. *
+5
 Eine Diskussion findet nur statt, wenn der Auftrag bestritten ist. Nach einer Diskussion hat der Erst unterzeichner bzw. das vom Büro oder einer Kommission zur Vertretung des Auftrags bestimmte Mitglied das Schlusswort.
 6
 Der Auftrag ist erledigt, wenn er vom Bürgergemeinderat abgeschrieben worden ist.
-5
+4bis
 
 § 25
 
@@ -831,6 +833,28 @@ geändert
 
 KB 11.12.2021
 
+18.06.2024
+
+01.10.2024
+
+§ 24 Abs. 4
+
+geändert
+
+KB 27.07.2024
+
+18.06.2024
+
+01.10.2024
+
+§ 24 Abs. 4
+
+eingefügt
+
+KB 27.07.2024
+
+bis
+
 8
 
 BaB 152.110
@@ -987,6 +1011,26 @@ eingefügt
 totalrevidiert
 
 -
+
+§ 24 Abs. 4
+
+18.06.2024
+
+01.10.2024
+
+geändert
+
+KB 27.07.2024
+
+§ 24 Abs. 4bis
+
+18.06.2024
+
+01.10.2024
+
+eingefügt
+
+KB 27.07.2024
 
 § 25 Abs. 1
 
