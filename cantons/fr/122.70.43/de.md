@@ -1,270 +1,148 @@
 ---
 jurisdiction: "FR"
 number: "122.70.43"
-title: "Beschluss über die Anstellung invalider Personen"
+title: "Verordnung über die Wiedereingliederung von Menschen mit gesundheitlichen Einschränkungen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/220163/de"
+version: "2024-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.43/versions/8299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5360"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.70.43
-Beschluss über die Anstellung invalider Personen
-vom 25.02.1992 (Fassung in Kraft getreten am 01.01.2003)
+
+Verordnung über die Wiedereingliederung von Menschen mit gesundheitlichen Einschränkungen
+
+(WEV)
+
+vom 24.09.2024 (Fassung in Kraft getreten am 01.10.2024)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 4 Bst. h des Gesetzes vom 17. Oktober 2001 über das
-Staatspersonal (StPG);
-in Erwägung:
-Die berufliche Wiedereingliederung von Invaliden, vor allem der ehemaligen
-Mitarbeiter des Staates, die invalid geworden sind, soll gefördert werden.
-Auf Antrag der Finanzdirektion,
+
+gestützt auf Artikel 4 Abs. 1 Bst. h und i des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
+
+gestützt auf das Reglement vom 17. Dezember 2002 über das Staatspersonal (StPR);
+
+gestützt auf die Verordnung vom 18. Dezember 2018 über die Beratungsstelle Espace Gesundheit-Soziales;
+
+auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Geltungsbereich – Im Allgemeinen
-1
-Dieser Beschluss gilt für die Anstellung von:
-a) ehemaligen Mitarbeitern, die invalid geworden sind,
-b) anderen invaliden Personen.
-Art. 2
 
-Geltungsbereich – Ehemalige Mitarbeiter, die invalid geworden
-sind
-1
-Der ehemalige Mitarbeiter, der invalid geworden ist, kann gemäss diesem
-Beschluss angestellt werden, wenn:
-a) …
-b) er im Zeitpunkt, da er invalid wurde, im Dienst des Staates stand,
-c) seine Invalidität von der Pensionskasse des Staatspersonals anerkannt
-wird, und
-d) eine berufliche Wiedereingliederung beim Staat vom Vertrauensarzt des
-Staates günstig beurteilt wird.
-2
-Es muss ihm jedoch eine seinen Fähigkeiten entsprechende Arbeit angeboten werden können.
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Diese Verordnung bezweckt:
 
-122.70.43
+- a) die Förderung der Weiterbeschäftigung von Mitarbeiterinnen und Mitarbeitern des Staates Freiburg mit gesundheitlichen Einschränkungen;
+- b) die Wahrung der Anspruchsberechtigung auf Leistungen der Sozialversicherungen oder des Zugangs zum Sozialleistungsangebot des Arbeitgebers Staat;
+- c) das Angebot einer sozialen und beruflichen Eingliederung oder Wiedereingliederung;
+- d) die Unterstützung bestehender Eingliederungs- und Wiedereingliederungsprojekte;
+- e) die Intervention in Sonderfällen, in denen das schweizerische Sozialversicherungssystem nicht greift.
 
-Anstellung invalider Personen – B
+###### Art. 2 Geltungsbereich
 
-Art. 3
-Geltungsbereich – Andere invalide Personen
-1
-Gemäss diesem Beschluss können andere invalide Personen angestellt werden, wenn:
-a) die Person im Sinne der eidgenössischen Invalidenversicherung (IV) invalid ist,
-b) die Person sich gemäss Anordnung der Kantonalen Invalidenversicherungs-Stelle (die IV-Stelle) umschulen liess, und
-c) die Umschulung erfolgreich verlaufen ist und die IV-Stelle eine Tätigkeit beim Staat günstig beurteilt.
-2
-Es muss ihr jedoch eine ihren Fähigkeiten entsprechende Arbeit angeboten
-werden können.
-Art. 4
-Anstellungsverfahren – Stellengesuch
-1
-Der Invalide oder die IV-Stelle reicht das Stellengesuch beim Amt für Personal und Organisation (das Amt) ein.
-2
-Sind die in den Artikeln 2 Abs. 1 oder 3 Abs. 1 gestellten Bedingungen er füllt, so leitet das Amt das Gesuch an die Direktionen und Anstalten weiter,
-die eine den Fähigkeiten des Invaliden entsprechende Arbeit anbieten könnten.
-3
-Die Direktionen und Anstalten prüfen das Gesuch. Können sie keine den
-Fähigkeiten des Invaliden entsprechende Beschäftigung anbieten, so senden
-sie das Gesuch mit einer kurzen Erklärung an das Amt zurück.
-4
-Wird ein Gesuch abgelehnt, so setzt das Amt den Invaliden oder die IVStelle davon in Kenntnis.
-Art. 5
-Anstellungsverfahren – Anstellungsvertrag
-1
-Die Anstellung erfolgt durch Verfügung der Direktion oder der Anstalt, die
-den Invaliden beschäftigen wird, und im Einvernehmen mit der Finanzdirektion. Das Amt erklärt sein Einverständnis.
-Art. 6
-Dienstverhältnis des Mitarbeiters – Im Allgemeinen
-1
-Der invalide Mitarbeiter untersteht dem Gesetz über das Staatspersonal
-(StPG) und dem Reglement über das Staatspersonal (StPR).
-2
-Die Stelle eines invaliden Mitarbeiters im Sinne dieses Beschlusses zählt
-nicht zum Personalbestand des Staates.
+<sup>1</sup> Diese Verordnung gilt in erster Linie für Mitarbeitende des Staates Freiburg, die während einer Erwerbstätigkeit im Dienst des Staates im Sinne von Artikel 2 StPG[^1] von dauerhaften gesundheitlichen Einschränkungen betroffen werden.
 
-2
+<sup>2</sup> Sind ausreichende finanzielle Mittel vorhanden, so gilt sie auch für Personen, die eine Umschulung beim Staat Freiburg absolviert haben und für die es ein konkretes Projekt zur Eingliederung in Zusammenarbeit mit einer Anstellungsbehörde des Staates gibt.
 
-122.70.43
+###### Art. 3 Begriffe
 
-Anstellung invalider Personen – B
+<sup>1</sup> Unter Wiedereingliederung ist die Rückkehr einer Person an ihren bisherigen oder einen anderen angepassten Arbeitsplatz nach längerer Arbeitsunfähigkeit oder einer Arbeitsunfähigkeit aufgrund einer gesundheitlichen Einschränkung zu verstehen.
 
-Art. 7
-Dienstverhältnis des Mitarbeiters – Dauer und Verlängerung
-1
-Die Dauer der Anstellung kann höchstens auf zwei Jahre festgesetzt werden.
-Ist jedoch nach Ablauf dieser Zeit eine dauerhafte Ausübung der Tätigkeit zu
-befürworten, so wird der Vertrag auf unbestimmte Zeit verlängert. In diesem
-Fall ist das in Artikel 5 vorgesehene Verfahren anwendbar.
-2
-…
-Art. 8
+<sup>2</sup> Gesundheit ist ein Zustand des vollständigen körperlichen, geistigen und sozialen Wohlbefindens, und nicht nur das Fehlen von Krankheit oder Gebrechen. Das Zusammenspiel biologischer, psychologischer und sozialer Faktoren spielt sowohl bei der Erhaltung als auch bei der Beeinträchtigung der Gesundheit eine Rolle.
 
-Dienstverhältnis des Mitarbeiters – Tätigkeitsgrad und Besoldung
-1
-Der Tätigkeitsgrad wird unter Berücksichtigung des Invaliditätsgrades des
-Mitarbeiters und der mutmasslichen Leistungsfähigkeit festgesetzt. Nach der
-Anstellung kann er nach Massgabe der effektiven Leistungsfähigkeit abgeändert werden. Entspricht die geleistete Arbeitszeit nicht dem Tätigkeitsgrad, so
-kann sie angepasst werden.
-2
-Die Besoldung wird unter Berücksichtigung der Besonderheiten der Funktion des Mitarbeiters und seines Tätigkeitsgrades festgesetzt. Dabei dienen die
-Gehaltsskala sowie die Einreihung der Funktionen des Staatspersonals als
-Vergleichsgrundlage. Es kann jedoch ein fester Betrag vorgesehen werden.
-Art. 9
-Finanzierung
-1
-Die Finanzierung der Anstellung von invaliden Mitarbeitern wird durch
-zwei jährliche, im ordentlichen Voranschlag der Finanzdirektion einzustellende Pauschalbeträge gewährleistet.
-Art. 10
-Übergangsbestimmung
-1
-Die Finanzierung der Gehälter der invaliden Mitarbeiter, die bereits im
-Staatsdienst tätig sind, wird weiterhin von den Kostenstellen der betreffenden
-Direktionen und Anstalten übernommen.
-2
-…
-Art. 11
-Aufhebung bisherigen Rechts
-1
-Der Beschluss vom 3. April 1984 über die Bedingungen und das Verfahren
-für die Wiedereingliederung invalider Beamter wird aufgehoben.
-Art. 12
-Inkrafttreten
-1
-Dieser Beschluss tritt am 1. März 1992 in Kraft.
-2
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
-aufzunehmen und im Sonderdruck herauszugeben.
+<sup>3</sup> Schwierigkeiten bei der beruflichen Eingliederung oder Wiedereingliederung sind Situationen, in denen die Beschäftigungsfähigkeit einer Person, das heisst ihre Fähigkeit, einen Arbeitsplatz zu finden und zu behalten, beruflich weiterzukommen und sich während des gesamten Arbeitslebens auf Veränderungen einzustellen, problematisch ist.
 
-3
+###### Art. 4 Meldung
 
-122.70.43
+<sup>1</sup> Alle Mitarbeitenden mit gesundheitlichen Einschränkungen können sich gemäss der Verordnung über die Beratungsstelle Espace Gesundheit-Soziales bei der Beratungsstelle Espace Gesundheit-Soziales (CESS)[^2] melden und einen Anstellungsantrag stellen.
 
-Anstellung invalider Personen – B
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-25.02.1992
-14.11.2002
-14.11.2002
-03.12.2002
-03.12.2002
-28.01.2003
-28.01.2003
-28.01.2003
-28.01.2003
-28.01.2003
+<sup>2</sup> Jede Anstellungsbehörde, die bereit ist, Mitarbeitende mit gesundheitlichen Einschränkungen zur Wiedereingliederung anzustellen oder die den Anstellungsantrag einer Person, die in ihrer Einheit eine Umschulung absolviert, unterstützen möchten, kann sich bei der CESS melden.
 
-Berührtes Element
-Erlass
-Art. 4
-Art. 5
-Art. 3
-Art. 4
-Ingress
-Art. 2
-Art. 5
-Art. 6
-Art. 7
+###### Art. 5 Anstellungsantrag
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+<sup>1</sup> Der Anstellungsantrag kann von der Person mit einer gesundheitlichen Einschränkung selbst und/oder von einer Anstellungsbehörde bei der CESS eingereicht werden.
 
-Inkrafttreten
-01.03.1992
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
+<sup>2</sup> Der Anstellungsantrag ist Bestandteil des bei der CESS angelegten Dossiers. Er umfasst ein Bewerbungsdossier der Person mit einer gesundheitlichen Einschränkung mit:
 
-Quelle (ASF seit 2002)
-BL/AGS 1992 f 110 / d 114
-2002_120
-2002_120
-2002_132
-2002_132
-2003_027
-2003_027
-2003_027
-2003_027
-2003_027
+- a) Lebenslauf;
+- b) Motivationsschreiben;
+- c) ärztlichem Gutachten mit den Möglichkeiten und Einschränkungen;
+- d) Bestandsaufnahme der bis zum Zeitpunkt der Beantragung unternommenen Schritte zur Wiedereingliederung;
+- e) Unterstützung des Wiedereingliederungsprojekts durch eine Anstellungsbehörde.
 
-Inkrafttreten
-01.03.1992
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
+###### Art. 6 Anstellungsentscheid
 
-Quelle (ASF seit 2002)
-BL/AGS 1992 f 110 / d 114
-2003_027
-2003_027
-2002_132
-2002_120
-2002_132
-2002_120
-2003_027
-2003_027
-2003_027
+<sup>1</sup> Die CESS prüft vorab jeden einzelnen Antrag darauf hin, ob die Voraussetzungen nach dieser Verordnung eingehalten werden und ob er begründet ist. Dabei trägt sie insbesondere folgenden Punkten Rechnung:
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Ingress
-Art. 2
-Art. 3
-Art. 4
-Art. 4
-Art. 5
-Art. 5
-Art. 6
-Art. 7
+- a) Zugehörigkeit der Person zur Zielgruppe;
+- b) Budgetmittel für die Lohnkostenfinanzierung;
+- c) Gesundheitszustand der Person;
+- d) mögliche Arbeitsplatzanpassung an die Möglichkeiten der Person;
+- e) Beschäftigungsfähigkeit der Person;
+- f) familiäre, psychosoziale und finanzielle Situation der Person.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+<sup>2</sup> Anschliessend leitet die CESS den Finanzierungsantrag an die Vorsteherin oder den Vorsteher des Amts für Personal und Organisation (POA) weiter.
 
-Beschluss
-25.02.1992
-28.01.2003
-28.01.2003
-03.12.2002
-14.11.2002
-03.12.2002
-14.11.2002
-28.01.2003
-28.01.2003
-28.01.2003
+<sup>3</sup> Die Finanzierung muss von der Vorsteherin oder vom Vorsteher des POA validiert werden.
 
-4
+<sup>4</sup> Die CESS informiert die Person mit einer gesundheitlichen Einschränkung und/oder die antragstellende Anstellungsbehörde über die Genehmigung oder Ablehnung eines Antrags oder über das Fehlen der nötigen finanziellen Mittel.
+
+###### Art. 7 Fallverfolgung
+
+<sup>1</sup> Für jeden Anstellungsantrag wird ein elektronisches Dossier gemäss den Artikeln 12-16 der Verordnung über die CESS[^3] angelegt.
+
+<sup>2</sup> Die CESS zieht mindestens einmal pro Jahr Bilanz über die Wiedereingliederungsziele für jeden laufenden Fall.
+
+###### Art. 8 Anstellungsvertrag
+
+<sup>1</sup> Der Anstellungsvertrag wird von der Anstellungsbehörde ausgestellt. Die Finanzierungsquelle (Wiedereingliederungskredit) wird darin ausdrücklich angegeben.
+
+<sup>2</sup> Die Mitarbeitenden mit gesundheitlichen Einschränkungen sind der Gesetzgebung über das Staatspersonal unterstellt.
+
+<sup>3</sup> Die Entlöhnung richtet sich nach der Lohnskala und der Funktionseinreihung des Staatspersonals; das POA muss dazu Stellung nehmen.
+
+<sup>4</sup> In Ausnahmefällen kann der Lohn als fester Betrag oder Stundenlohn ausgezahlt werden.
+
+<sup>5</sup> Grundsätzlich wird der Beschäftigungsgrad unter Berücksichtigung des Invaliditätsgrades der Mitarbeiterin oder des Mitarbeiters, ihrer oder seiner Arbeitsfähigkeit und -einschränkungen sowie der Möglichkeiten der Anstellungsbehörde festgelegt.
+
+###### Art. 9 Anstellungsdauer
+
+<sup>1</sup> Mitarbeitende mit gesundheitlichen Einschränkungen werden mit einem befristeten Arbeitsvertrag angestellt.
+
+<sup>2</sup> Die Anstellungsbehörde verpflichtet sich, so weit wie möglich die natürliche Personalfluktuation, die Umwandlung oder die Schaffung von Stellen zu nutzen, um die nach Absatz 1 angestellte Person nach Ablauf ihres Vertrags im Stellenetat der Verwaltungseinheit anzustellen.
+
+<sup>3</sup> Eine nach Absatz 1 angestellte Person kann vor Ablauf des befristeten Arbeitsverhältnisses, grundsätzlich mit einer Frist von einem Monat zum Monatsende, freigestellt werden, wenn sie ein neues, unbefristetes Arbeitsverhältnis erhält.
+
+###### Art. 10 Finanzierung
+
+<sup>1</sup> Die Finanzierung der Anstellung von Mitarbeitenden mit einer gesundheitlichen Einschränkung erfolgt über einen jährlichen Kredit, der im ordentlichen Voranschlag eingestellt wird.
+
+<sup>2</sup> Die Lohnkosten für die Anstellung einer Mitarbeiterin oder eines Mitarbeiters mit einer gesundheitlichen Einschränkung werden in den Konten der betroffenen Verwaltungseinheit oder Anstalt verbucht.
+
+<sup>3</sup> Eine Stelle, die von einer Person mit einer gesundheitlichen Einschränkung im Sinne dieser Verordnung besetzt wird, zählt nicht zum Stellenetat des Staatspersonals.
+
+<sup>4</sup> Ist der entsprechende Kredit ausgeschöpft, so haben die Mitarbeitenden des Staates im Sinne der Artikel 2 und 3 StPG[^4] Vorrang vor allen anderen Personen im Sinne von Artikel 2 Abs. 2 dieser Verordnung.
+
+###### Art. 11 Übergangsbestimmung
+
+<sup>1</sup> Für die Mitarbeitenden, deren Lohn zum Zeitpunkt des Inkrafttretens dieser Verordnung in Anwendung des Beschlusses vom 25. Februar 1992 über die Anstellung invalider Personen finanziert wird, ändert sich nichts an den Anstellungsbedingungen bis zum Ende ihres Anstellungsverhältnisses.
+
+2024_065
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 24.09.2024 | Erlass | Grunderlass | 01.10.2024 | 2024_065 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 24.09.2024 | 01.10.2024 | 2024_065 |
+
+[^1]: SGF 122.70.1
+[^2]: SGF 122.70.15
+[^3]: SGF 122.70.15
+[^4]: SGF 122.70.1
