@@ -3,750 +3,486 @@ jurisdiction: "AI"
 number: "160.010"
 title: "Verordnung über die Urnenabstimmungen"
 lang: "de"
-version: "2018-12-03"
-source: "https://www.lexfind.ch/tolv/2315/de"
+version: "2024-10-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/160.010/versions/2420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/798"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Appenzell Innerrhoden
 
 160.010
 
 Verordnung über die Urnenabstimmungen
+
 (VUA)
-vom 23. Oktober 2017 (Stand 3. Dezember 2018)
+
+vom 23.10.2017 (Stand 01.10.2024)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf das Bundesgesetz vom 17. Dezember 1976 über die politischen
-Rechte sowie auf Art. 1 Abs. 3 der Kantonsverfassung vom 24. Wintermonat
-1872,
+
+gestützt auf das Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte sowie auf Art. 1 Abs. 3 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. Allgemeine Bestimmungen
 
-Geltung
+###### Art. 1 Geltung
 
-Diese Verordnung regelt die Urnenabstimmungen und -wahlen des
-Kantons, der Bezirke sowie der Schul- und der Kirchgemeinden.
-1
+<sup>1</sup> Diese Verordnung regelt die Urnenabstimmungen und -wahlen des Kantons, der Bezirke sowie der Schul- und der Kirchgemeinden.
 
-2
+<sup>2</sup> Für eidgenössische Urnengänge gilt sie ergänzend zum Bundesrecht.
 
-Für eidgenössische Urnengänge gilt sie ergänzend zum Bundesrecht.
+<sup>3</sup> Wo nichts anderes steht oder sich aus dem Zusammenhang nichts anderes ergibt, umfasst der Begriff der Abstimmung sowohl Sachabstimmungen als auch Wahlen und der Begriff Stimmzettel sowohl Stimmzettel für Sachabstimmungen als auch Wahlzettel. \*
 
-Wo nichts anderes steht, umfasst der Begriff der Abstimmung sowohl
-Wahlen als auch Sachabstimmungen.
-3
+<sup>4</sup> In der gesamten Durchführung von Abstimmungen ist das Stimmgeheimnis zu wahren.
 
-In der gesamten Durchführung von Abstimmungen ist das Stimmgeheimnis
-zu wahren.
-4
+###### Art. 2 Zuständigkeit
 
-Art. 2
-1
+<sup>1</sup> Die Aufsicht über die Abstimmungen obliegt der Standeskommission.
 
-Zuständigkeit
+<sup>2</sup> Für die Durchführung der Abstimmungen in den Bezirken und Gemeinden sind die Bezirks- und Gemeindebehörden zuständig.
 
-Die Aufsicht über die Abstimmungen obliegt der Standeskommission.
+<sup>3</sup> Für die eidgenössischen Abstimmungen und die Nationalratswahl ist die Ratskanzlei das kantonale Zählbüro. Sie trifft die von Bundesrechts wegen erforderlichen Massnahmen und ist mit Bezug auf die Auslandschweizer und Auslandschweizerinnen für die Durchführung zuständig. Im Übrigen erfolgt die Durchführung der eidgenössischen Urnengänge in den Bezirken.
 
-Für die Durchführung der Abstimmungen in den Bezirken und Gemeinden
-sind die Bezirks- und Gemeindebehörden zuständig.
-2
+<sup>4</sup> Die Standeskommission legt kantonale Beiträge an die Kosten der Bezirke für die Durchführung von eidgenössischen Abstimmungen fest.
 
-Für die eidgenössischen Abstimmungen und die Nationalratswahl ist die
-Ratskanzlei das kantonale Zählbüro. Sie trifft die von Bundesrechts wegen
-erforderlichen Massnahmen und ist mit Bezug auf die Auslandschweizer und
-Auslandschweizerinnen für die Durchführung zuständig. Im Übrigen erfolgt
-die Durchführung der eidgenössischen Urnengänge in den Bezirken.
-3
+<sup>5</sup> Sie kann Verfahrensfristen gemäss dieser Verordnung auf Gesuch der durchführenden Behörde angemessen anpassen. \*
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 3 Stimmrecht
 
-160.010
+<sup>1</sup> Das Stimmrecht für eidgenössische Urnengänge bestimmt sich nach der Bundesgesetzgebung, jenes für Bezirks- und Gemeindegeschäfte nach den Bestimmungen der Kantonsverfassung für die Landsgemeinde und die Gemeindeversammlungen.
 
-Kanton Appenzell Innerrhoden
+<sup>2</sup> In einer Kirchgemeinde wohnende Ausländer und Ausländerinnen mit Niederlassungsbewilligung können gemäss Kirchgemeindereglement für Kirchgemeindegeschäfte als stimmberechtigt erklärt werden.
 
-Die Standeskommission legt kantonale Beiträge an die Kosten der Bezirke
-für die Durchführung von eidgenössischen Abstimmungen fest.
-4
+<sup>3</sup> Die Stimmberechtigung beginnt nach erfolgter Eintragung in das Stimmregister.
 
-Art. 3
+<sup>4</sup> In ein durch Volkswahl besetztes Amt gewählt werden und ein solches Amt ausüben kann nur, wer in der entsprechenden Körperschaft das Stimmrecht hat.
 
-Stimmrecht
+###### Art. 4 Stimmregister
 
-Das Stimmrecht für eidgenössische Urnengänge bestimmt sich nach der
-Bundesgesetzgebung, jenes für Bezirks- und Gemeindegeschäfte nach den
-Bestimmungen der Kantonsverfassung für die Landsgemeinde und die
-Gemeindeversammlungen.
-1
+<sup>1</sup> Die Führung des Stimmregisters für im inneren Landesteil wohnhafte Stimmberechtigte, für Auslandschweizer und Auslandschweizerinnen sowie für in Kirchgemeinden stimmberechtigte ausländische Personen obliegt der Ratskanzlei, für im äusseren Landesteil wohnhafte Schweizer Stimmberechtigte der Bezirkskanzlei Oberegg.
 
-In einer Kirchgemeinde wohnende Ausländer und Ausländerinnen mit Niederlassungsbewilligung können gemäss Kirchgemeindereglement für Kirchgemeindegeschäfte als stimmberechtigt erklärt werden.
-2
+<sup>2</sup> Die Stimmregister stehen den Stimmberechtigten zur Einsicht offen.
 
-Die Stimmberechtigung beginnt nach erfolgter Eintragung in das Stimmregister.
-3
+<sup>3</sup> Alle massgeblichen Änderungen sind der für die Registerführung zuständigen Stelle zu melden.
 
-In ein durch Volkswahl besetztes Amt gewählt werden und ein solches Amt
-ausüben kann nur, wer in der entsprechenden Körperschaft das Stimmrecht
-hat.
-4
+<sup>4</sup> Eintragungen und Änderungen im Stimmregister werden von Amtes wegen vorgenommen. Fünf Tage vor einem Urnengang werden im Stimmregister keine Eintragungen oder Änderungen mehr vorgenommen.
 
-Art. 4
+<sup>5</sup> Die mit der Führung des Stimmregisters betraute Stelle fertigt die Stimmrechtsausweise aus. Die Zustellung der Ausweise samt allfälligem Abstimmungsmaterial wird durch die Bezirke und Gemeinden vorgenommen, für Auslandschweizer und Auslandschweizerinnen durch die Ratskanzlei.
 
-Stimmregister
+###### Art. 5 Stimmbüro
 
-Die Führung des Stimmregisters für im inneren Landesteil wohnhafte
-Stimmberechtigte, für Auslandschweizer und Auslandschweizerinnen sowie
-für in Kirchgemeinden stimmberechtigte ausländische Personen obliegt der
-Ratskanzlei, für im äusseren Landesteil wohnhafte Schweizer Stimmberechtigte der Bezirkskanzlei Oberegg.
-1
+<sup>1</sup> Jede Bezirks- und Gemeindebehörde bestellt zur Überwachung der Urnen und zur Ermittlung des Abstimmungsergebnisses ein Stimmbüro.
 
-2
+<sup>2</sup> Das Stimmbüro besteht aus
 
-Die Stimmregister stehen den Stimmberechtigten zur Einsicht offen.
+- a) dem oder der Vorsitzenden der Gemeinde- oder Bezirksbehörde als Präsident oder Präsidentin des Stimmbüros,
+- b) den von der Gemeinde- oder Bezirksbehörde ernannten Stimmenzählern und Stimmenzählerinnen,
+- c) einer von der Gemeinde- oder Bezirksbehörde bestellten Person für das Sekretariat.
 
-Alle massgeblichen Änderungen sind der für die Registerführung zuständigen Stelle zu melden.
-3
+<sup>3</sup> Die Mitglieder des Stimmbüros müssen in der betreffenden Körperschaft stimmberechtigt sein. In eigenen Angelegenheiten treten sie in den Ausstand.
 
-Eintragungen und Änderungen im Stimmregister werden von Amtes wegen
-vorgenommen. Fünf Tage vor einem Urnengang werden im Stimmregister
-keine Eintragungen oder Änderungen mehr vorgenommen.
-4
+<sup>4</sup> Wird die Gemeinde- oder Bezirksbehörde an der Urne gewählt, darf im Stimmbüro ausser dem Präsidenten oder der Präsidentin der Behörde und im Verhinderungsfall der Stellvertretung kein anderes Behördenmitglied mitwirken.
 
-Die mit der Führung des Stimmregisters betraute Stelle fertigt die Stimmrechtsausweise aus. Die Zustellung der Ausweise samt allfälligem Abstimmungsmaterial wird durch die Bezirke und Gemeinden vorgenommen, für
-Auslandschweizer und Auslandschweizerinnen durch die Ratskanzlei.
-5
+###### Art. 6 Bekanntgabe Abstimmungen und Wahlen \*
 
-2
+<sup>1</sup> Sachabstimmungen sind spätestens 30 Tage vor dem Durchführungstag im amtlichen Publikationsorgan öffentlich bekannt zu geben. \*
 
-Kanton Appenzell Innerrhoden
-Art. 5
+<sup>1a</sup> Für Wahlen legt die durchführende Behörde den Zeitpunkt für die Bekanntgabe im amtlichen Publikationsorgan fest. \*
 
-160.010
+<sup>2</sup> Die Bekanntgabe von Abstimmungen umfasst \*
 
-Stimmbüro
+- a) \* die Öffnungszeiten und Standorte der Urnen sowie
+- b) \* die allfällige Bezeichnung der Amtsstelle, wo Stimmen abgegeben werden können, samt den Öffnungszeiten.
 
-Jede Bezirks- und Gemeindebehörde bestellt zur Überwachung der Urnen
-und zur Ermittlung des Abstimmungsergebnisses ein Stimmbüro.
-1
+<sup>3</sup> Bei Sachabstimmungen umfasst die Bekanntgabe zusätzlich die Angabe des Abstimmungsgegenstands, bei Wahlen zusätzlich die Angabe, für welche Ämter die Wahl gilt, und eine kurze Darlegung des Anmeldeverfahrens sowie die Anmeldefrist. \*
 
-2
+<sup>4</sup> Für die Nationalratswahlen gelten zudem die Vorgaben gemäss Bundesrecht. \*
 
-Das Stimmbüro besteht aus
+###### Art. 7 Urnen
 
-a)
-b)
-c)
+<sup>1</sup> Am Abstimmungstag ist in jeder durchführenden Körperschaft mindestens eine Urne offen zu halten.
 
-dem oder der Vorsitzenden der Gemeinde- oder Bezirksbehörde als
-Präsident oder Präsidentin des Stimmbüros,
-den von der Gemeinde- oder Bezirksbehörde ernannten Stimmenzählern und Stimmenzählerinnen,
-einer von der Gemeinde- oder Bezirksbehörde bestellten Person für
-das Sekretariat.
+<sup>2</sup> An mindestens zwei der vier Vortage vor der Abstimmung sind ebenfalls je mindestens eine Urne offen zu halten oder die Möglichkeit zu bieten, dass Stimmen während mindestens einer Stunde pro Tag verschlossen auf einer Amtsstelle abgegeben werden können \*
 
-Die Mitglieder des Stimmbüros müssen in der betreffenden Körperschaft
-stimmberechtigt sein. In eigenen Angelegenheiten treten sie in den Ausstand.
-3
+<sup>3</sup> Es können Wanderurnen eingesetzt werden, am Abstimmungstag aber nur zusätzlich zu einer anderen Urne.
 
-Wird die Gemeinde- oder Bezirksbehörde an der Urne gewählt, darf im
-Stimmbüro ausser dem Präsidenten oder der Präsidentin der Behörde und
-im Verhinderungsfall der Stellvertretung kein anderes Behördenmitglied mitwirken.
-4
+###### Art. 8 Öffnungszeiten
 
-Art. 6
+<sup>1</sup> Die Urnen sind mindestens je eine Stunde offen zu halten. Wanderurnen können weniger lang offen sein.
 
-Öffentliche Bekanntgabe
+<sup>2</sup> Die Urnen sind am Abstimmungstag spätestens um 11.30 Uhr zu schliessen.
 
-Abstimmungen sind spätestens eine Woche vor dem Durchführungstag im
-amtlichen Publikationsorgan öffentlich bekannt zu geben.
-1
+###### Art. 9 Aufbewahrung der Urne
 
-Die Bekanntgabe umfasst den Gegenstand der Abstimmung, die Öffnungszeiten und Standorte der Urnen sowie die allfällige Bezeichnung der Amtsstelle, wo Stimmen abgegeben werden können, samt den Öffnungszeiten.
-2
+<sup>1</sup> Urnen sind zwischen den Einsätzen für die gleiche Abstimmung und nach dem letzten Einsatz so zu verschliessen, dass sie weder geöffnet noch weiter benützt werden können.
 
-Art. 7
+<sup>2</sup> Die Urnen sind, solange sie nicht benützt werden, an einem sicheren Ort aufzubewahren, zu welchem keine unbefugte Person Zutritt hat.
 
-Urnen
+###### Art. 10 Stimmabgabe
 
-Am Abstimmungstag ist in jeder durchführenden Körperschaft mindestens
-eine Urne offen zu halten.
-1
+<sup>1</sup> Das Recht zur Stimmabgabe gilt für die Körperschaft, in welcher der politische Wohnsitz liegt; für den politischen Wohnsitz gelten die Vorgaben gemäss Bundesrecht.
 
-An mindestens zwei der vier Vortage vor der Abstimmung sind ebenfalls je
-mindestens eine Urne offen zu halten oder die Möglichkeit zu bieten, dass
-Stimmen während mindestens einer Stunde pro Tag verschlossen auf einer
-Amtsstelle abgegeben werden können.
-2
+<sup>2</sup> Die Stimmberechtigten sind zur Stimmabgabe verpflichtet, soweit nicht ein wichtiger Hinderungsgrund besteht.
 
-Es können Wanderurnen eingesetzt werden, am Abstimmungstag aber nur
-zusätzlich zu einer anderen Urne.
-3
+<sup>3</sup> Das Stimmrecht ist persönlich auszuüben.
 
-3
+<sup>4</sup> Bei der Stimmabgabe darf sich jedoch jeder und jede Stimmberechtigte durch eine in der gleichen Körperschaft stimmberechtigte Person vertreten lassen, wobei niemand mehr als eine Stellvertretung übernehmen darf. Die Vertretung weist sich an der Urne mit dem eigenen Stimmrechtsausweis und jenem des oder der Vertretenen aus.
 
-160.010
-Art. 8
+###### Art. 11 Unterstützung
 
-Kanton Appenzell Innerrhoden
-Öffnungszeiten
+<sup>1</sup> Stimmberechtigte, die aufgrund eines Gebrechens oder aus anderen Gründen ihr Stimmrecht weder an der Urne noch brieflich ausüben können, dürfen sich durch eine Amtsperson unterstützen lassen, wozu sie sich bis zum drittletzten Tag vor dem Urnengang bei der die Abstimmung durchführenden Körperschaft melden.
 
-Die Urnen sind mindestens je eine Stunde offen zu halten. Wanderurnen
-können weniger lang offen sein.
-1
+<sup>2</sup> Die fragliche Körperschaft bestimmt eine Amtsperson, die bei der Stimmabgabe und nötigenfalls beim Ausfüllen der Stimmzettel behilflich ist.
 
-Die Urnen sind am Abstimmungstag spätestens um 11.30 Uhr zu schliessen.
-2
+<sup>3</sup> Schreibunfähige Stimmberechtigte können die Stimmzettel durch eine stimmberechtigte Person ihrer Wahl ausfüllen lassen.
 
-Art. 9
+<sup>4</sup> Die Amtsperson oder die zugezogene Person darf die Zettel nur soweit und in der Weise ausfüllen, als sie von der stimmberechtigten Person angewiesen ist, hat sich jeglicher Beeinflussung zu enthalten und ist über gemachte Wahrnehmungen zu Verschwiegenheit verpflichtet.
 
-Aufbewahrung der Urne
+###### Art. 12 Überwachung der Stimmabgabe
 
-Urnen sind zwischen den Einsätzen für die gleiche Abstimmung und nach
-dem letzten Einsatz so zu verschliessen, dass sie weder geöffnet noch weiter benützt werden können.
-1
+<sup>1</sup> Jede Urne und die Stimmabgabe sind während der Öffnungszeit ständig zu überwachen. \*
 
-Die Urnen sind, solange sie nicht benützt werden, an einem sicheren Ort
-aufzubewahren, zu welchem keine unbefugte Person Zutritt hat.
-2
+<sup>2</sup> Die Überwachung beinhaltet insbesondere, dass nur einmal gestimmt wird und die Urne zu Beginn leer ist sowie nach der Schliessung korrekt verwahrt wird.
 
-Art. 10
+<sup>3</sup> Die mit der Überwachung betrauten Personen dürfen weder nach dem Inhalt der Stimmzettel forschen noch bei der Stimmabgabe Einfluss nehmen oder beim Ausfüllen der Stimmzettel helfen.
 
-Stimmabgabe
+<sup>4</sup> Die Standeskommission kann für die Überwachung der Urnen und der Stimmabgabe in einer Behördenweisung nähere Vorgaben machen. \*
 
-Das Recht zur Stimmabgabe gilt für die Körperschaft, in welcher der politische Wohnsitz liegt; für den politischen Wohnsitz gelten die Vorgaben gemäss Bundesrecht.
-1
+###### Art. 13 Briefliche Stimmabgabe
 
-Die Stimmberechtigten sind zur Stimmabgabe verpflichtet, soweit nicht ein
-wichtiger Hinderungsgrund besteht.
-2
+<sup>1</sup> Jeder und jede Stimmberechtigte kann brieflich stimmen, sobald die Unterlagen eingegangen sind.
 
-3
+<sup>2</sup> Eine brieflich abgegebene Stimme wird gezählt, wenn sie vor dem Urnenschluss beim zuständigen Stimmbüro eintrifft.
 
-Das Stimmrecht ist persönlich auszuüben.
+###### Art. 14 Vorgehen bei brieflicher Stimmabgabe
 
-Bei der Stimmabgabe darf sich jedoch jeder und jede Stimmberechtigte
-durch eine in der gleichen Körperschaft stimmberechtigte Person vertreten
-lassen, wobei niemand mehr als eine Stellvertretung übernehmen darf. Die
-Vertretung weist sich an der Urne mit dem eigenen Stimmrechtsausweis und
-jenem des oder der Vertretenen aus.
-4
+<sup>1</sup> Bei der brieflichen Stimmabgabe ist wie folgt vorzugehen:
 
-Art. 11
+- a) Die ausgefüllten Stimmzettel sind in ein neutrales Couvert zu legen und zu verschliessen.
+- b) Es ist die auf dem Stimmrechtsausweis enthaltene Erklärung zu unterzeichnen, dass die Stimmabgabe dem Willen des oder der Stimmenden entspricht.
+- c) Das neutrale Couvert mit den Stimmzetteln und der Stimmrechtsausweis mit der unterzeichneten Erklärung sind in das Fenstercouvert zu legen, in welchem das Abstimmungsmaterial zugestellt wurde.
+- d) Das Fenstercouvert kann postalisch zugesandt, in den Briefkasten des Stimmbüros eingeworfen oder an der Urne abgegeben werden. Bei einer postalischen Zusendung innerhalb der Schweiz ist keine Frankatur nötig.
 
-Unterstützung
+###### Art. 15 Behandlung brieflicher Stimmen
 
-Stimmberechtigte, die aufgrund eines Gebrechens oder aus anderen Gründen ihr Stimmrecht weder an der Urne noch brieflich ausüben können, dürfen sich durch eine Amtsperson unterstützen lassen, wozu sie sich bis zum
-drittletzten Tag vor dem Urnengang bei der die Abstimmung durchführenden
-Körperschaft melden.
-1
+<sup>1</sup> Die Stimm- und Wahlcouverts werden auf der Bezirks-, Gemeinde- oder Ratskanzlei bis zur Auszählung aufbewahrt. Eine vorzeitige Öffnung ist nicht gestattet.
 
-Die fragliche Körperschaft bestimmt eine Amtsperson, die bei der Stimmabgabe und nötigenfalls beim Ausfüllen der Stimmzettel behilflich ist.
-2
+<sup>2</sup> Für die korrekte Aufbewahrung der Stimmzettel sind die Bezirks- oder Gemeindebehörden und auf kantonaler Ebene der Ratschreiber oder die Ratschreiberin verantwortlich.
 
-4
+###### Art. 16 Ablauf der Auszählung \*
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Mit der Auszählung der Stimmzettel darf erst am Abstimmungstag begonnen werden.
 
-160.010
+<sup>2</sup> Frühestens drei Tage vor dem Abstimmungstag dürfen in Anwesenheit von mindestens zwei Mitgliedern des Wahlbüros Vorbereitungen für die Auszählung getroffen werden, insbesondere:
 
-Schreibunfähige Stimmberechtigte können die Stimmzettel durch eine
-stimmberechtigte Person ihrer Wahl ausfüllen lassen.
-3
+- a) öffnen der brieflich eingegangen Sendungen;
+- b) überprüfen der Stimmrechtsausweise;
+- c) trennen von Stimmrechtsausweisen und Stimmzettelcouverts.
 
-Die Amtsperson oder die zugezogene Person darf die Zettel nur soweit und
-in der Weise ausfüllen, als sie von der stimmberechtigten Person angewiesen ist, hat sich jeglicher Beeinflussung zu enthalten und ist über gemachte
-Wahrnehmungen zu Verschwiegenheit verpflichtet.
-4
+<sup>3</sup> Das Stimmbüro nimmt die Auszählung aller Stimmzettel einheitlich und vollständig in einem zentralen Zählbüro vor.
 
-Art. 12
+<sup>4</sup> Ist ein Unterbruch der Auszählung unvermeidlich, ist das Zählbüro sicher abzuschliessen.
 
-Überwachung der Stimmabgabe
+###### Art. 16a \* Ermittlung der Ergebnisse
 
-Jede Urne und die Stimmabgabe sind während der Öffnungszeit ständig zu
-überwachen. *
-1
+<sup>1</sup> Bei Sachabstimmungen und bei einfachen Wahlen für ein Amt werden Stimmzettel gezählt, bei Mehrfachwahlen auf einem Wahlzettel die Einzelstimmen.
 
-Die Überwachung beinhaltet insbesondere, dass nur einmal gestimmt wird
-und die Urne zu Beginn leer ist sowie nach der Schliessung korrekt verwahrt
-wird.
-2
+<sup>2</sup> Für die Ermittlung des Abstimmungsergebnisses fallen die leeren oder ungültigen Stimmzettel ausser Betracht, bei der Auszählung von Einzelstimmen zudem die ungültigen Einzelstimmen.
 
-Die mit der Überwachung betrauten Personen dürfen weder nach dem Inhalt der Stimmzettel forschen noch bei der Stimmabgabe Einfluss nehmen
-oder beim Ausfüllen der Stimmzettel helfen.
-3
+###### Art. 17 \* … \*
 
-Die Standeskommission kann für die Überwachung der Urnen und der
-Stimmabgabe in einer Behördenweisung nähere Vorgaben machen. *
-4
+###### Art. 18 Ungültigkeit \*
 
-Art. 13
+<sup>1</sup> Stimmzettel sind ungültig, wenn sie
 
-Briefliche Stimmabgabe
+- a) nicht amtlich sind;
+- b) anders als handschriftlich ausgefüllt sind;
+- c) den Willen der stimmenden Person nicht eindeutig erkennen lassen;
+- d) \* zusätzliche Anmerkungen oder Zeichen enthalten;
+- e) \* bei Wahlen zusammengenommen mehr angekreuzte Kästchen und aufgeschriebene Namen enthalten als Ämter zu besetzen sind;
+- f) \* bei Sachabstimmungen mit einer Anschlussfrage keine Antwort auf die Haupt- oder die Anschlussfrage enthalten.
 
-Jeder und jede Stimmberechtigte kann brieflich stimmen, sobald die Unterlagen eingegangen sind.
-1
+<sup>2</sup> Brieflich abgegebene Stimmzettel sind zusätzlich ungültig, wenn
 
-Eine brieflich abgegebene Stimme wird gezählt, wenn sie vor dem Urnenschluss beim zuständigen Stimmbüro eintrifft.
-2
+- a) sie nach Urnenschluss beim Stimmbüro eingetroffen sind;
+- b) \* sich Stimmzettel mit anderen, nicht gleichlautenden Stimmzetteln zum gleichen Abstimmungsgegenstand im gleichen Couvert befinden;
+- c) die Erklärung, dass die Stimmabgabe dem Willen der stimmenden Person entspricht, nicht unterzeichnet ist.
 
-Art. 14
-1
+<sup>3</sup> Wahlzettel oder Einzelstimmen sind zudem ungültig, wenn \*
 
-Vorgehen bei brieflicher Stimmabgabe
+- a) der Name einer Person aufgeführt ist, die im betreffenden Wahlkreis nicht gewählt werden kann; oder
+- b) sich der aufgeführte Name nicht eindeutig einer wählbaren Person zuordnen lässt.
 
-Bei der brieflichen Stimmabgabe ist wie folgt vorzugehen:
+###### Art. 19 Gleichlautende Stimmzettel und Namen
 
-a)
-b)
-c)
+<sup>1</sup> Von mehreren gleichlautenden Stimmzetteln in einem Abstimmungscouvert ist nur einer gültig.
 
-Die ausgefüllten Stimmzettel sind in ein neutrales Couvert zu legen
-und zu verschliessen.
-Es ist die auf dem Stimmrechtsausweis enthaltene Erklärung zu unterzeichnen, dass die Stimmabgabe dem Willen des oder der Stimmenden entspricht.
-Das neutrale Couvert mit den Stimmzetteln und der Stimmrechtsausweis mit der unterzeichneten Erklärung sind in das Fenstercouvert zu
-legen, in welchem das Abstimmungsmaterial zugestellt wurde.
-5
+<sup>2</sup> Enthält ein Wahlzettel mehr als einmal den gleichen Namen, wird die Stimme nur einmal gezählt. \*
 
-160.010
-d)
+###### Art. 19a \* Abstimmungsergebnis
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Über das Ergebnis der Abstimmung wird in jedem Stimmbüro ein Protokoll mit folgenden Daten erstellt:
 
-Das Fenstercouvert kann postalisch zugesandt, in den Briefkasten
-des Stimmbüros eingeworfen oder an der Urne abgegeben werden.
-Bei einer postalischen Zusendung innerhalb der Schweiz ist keine
-Frankatur nötig.
+- a) Gegenstand der Abstimmung;
+- b) Zweck, Datum und Ort der Abstimmung;
+- c) Zahl der Stimmberechtigten;
+- d) Zahl der eingegangenen Stimmzettel;
+- e) Zahl der leeren und ungültigen sowie der in Betracht fallenden Stimmzettel;
+- f) Im Falle der Zählung von Einzelstimmen die Zahl der ungültigen und gültigen Stimmen;
+- g) Zahl der gültigen Stimmzettel oder Stimmen, geordnet nach Kandidaten und Kandidatinnen oder nach Zustimmung und Ablehnung einer Abstimmungsfrage.
 
-Art. 15
+<sup>2</sup> Die Richtigkeit des Protokolls ist durch die Unterschrift des Präsidenten oder der Präsidentin und des Sekretärs oder der Sekretärin des Stimmbüros und im Falle der Auslandschweizer und -schweizerinnen durch den Ratschreiber oder die Ratschreiberin zu bestätigen.
 
-Behandlung brieflicher Stimmen
+# II. Eidgenössische Abstimmungen und Wahlen
 
-Die Stimm- und Wahlcouverts werden auf der Bezirks-, Gemeinde- oder
-Ratskanzlei bis zur Auszählung aufbewahrt. Eine vorzeitige Öffnung ist nicht
-gestattet.
-1
+###### Art. 20 Zustellung der Unterlagen
 
-Für die korrekte Aufbewahrung der Stimmzettel sind die Bezirks- oder
-Gemeindebehörden und auf kantonaler Ebene der Ratschreiber oder die
-Ratschreiberin verantwortlich.
-2
+<sup>1</sup> Die Bezirke stellen den Stimmrechtsausweis und die Abstimmungsunterlagen spätestens drei Wochen vor dem Abstimmungstag zu.
 
-Art. 16
+<sup>2</sup> Für die Auslandschweizer und Auslandschweizerinnen besorgt die Ratskanzlei den Versand.
 
-Ermittlung der Ergebnisse
+###### Art. 21 Übermittlung der Resultate
 
-Mit der Auszählung der Stimmzettel darf erst am Abstimmungstag begonnen werden.
-1
+<sup>1</sup> Die Stimmbüros der Bezirke melden die Resultate der eidgenössischen Abstimmungen sowie der Nationalratswahlen unverzüglich der Ratskanzlei. Die Meldung ist stets mit zwei der von der Ratskanzlei im Voraus festgelegten Kommunikationsmittel vorzunehmen. \*
 
-Frühestens drei Tage vor dem Abstimmungstag dürfen in Anwesenheit von
-mindestens zwei Mitgliedern des Wahlbüros Vorbereitungen für die Auszählung getroffen werden, insbesondere:
-2
+<sup>2</sup> Am Tag nach der Abstimmung sind sämtliche Stimmzettel samt den Protokollen der Ratskanzlei abzuliefern.
 
-a)
-b)
-c)
+# III. Abstimmungen in den Bezirken und Gemeinden
 
-öffnen der brieflich eingegangen Sendungen;
-überprüfen der Stimmrechtsausweise;
-trennen von Stimmrechtsausweisen und Stimmzettelcouverts.
+###### Art. 22 Verfahren
 
-Das Stimmbüro nimmt die Auszählung aller Stimmzettel einheitlich und
-vollständig in einem zentralen Zählbüro vor.
-3
+<sup>1</sup> Den Bezirken und Gemeinden steht es frei, die Urnenabstimmung für Sachfragen und Wahlen einzuführen. Die Einführung der Urnenabstimmung ist an der Urne vorzunehmen.
 
-Ist ein Unterbruch der Auszählung unvermeidlich, ist das Zählbüro sicher
-abzuschliessen.
-4
+<sup>2</sup> Das Gemeindereglement kann vorsehen, dass eine einzelne Sachfrage oder Wahl durch einen geheimen Gemeindeversammlungsbeschluss der Urnenabstimmung unterstellt werden kann.
 
-Art. 17
+<sup>3</sup> Die Kirch- oder Schulgemeindebehörde kann die Durchführung von Urnengängen im Rahmen einer hierfür abzuschliessenden Vereinbarung einem Bezirk übertragen.
 
-Abstimmungsergebnis *
+###### Art. 22a \* Rücktritte
 
-Über das Ergebnis der Abstimmung wird in jedem Stimmbüro ein Protokoll
-mit folgenden Daten erstellt:
-1
+<sup>1</sup> Für Ämter, die an der Urne besetzt werden, legt die Bezirks- oder Gemeindebehörde die Rücktrittsfristen fest.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Bei Rücktritten von Personen, welche dem Amtszwang unterstehen, wird ohne förmliche Amtsentlassung eine Ersatzwahl durchgeführt. Die Stimmabgabe an eine andere Person wird als Zustimmung zur Amtsentlassung gewertet. Der Wahlzettel wird in diesen Fällen mit einem entsprechenden Hinweis versehen.
 
-6
+###### Art. 22b \* Anmeldeverfahren
 
-Zweck, Datum und Ort der Abstimmung;
-Zahl der Stimmberechtigten;
-Zahl der eingegangenen Stimmzettel;
-Zahl der leeren und ungültigen Stimmen;
+<sup>1</sup> Für die Wahlen können sich Kandidatinnen und Kandidaten unter Angabe ihres Namens und weiterer erforderlicher Daten anmelden. Die Anmeldung ist von der Kandidatin oder vom Kandidaten zu unterzeichnen.
 
-Kanton Appenzell Innerrhoden
-e)
+<sup>2</sup> Die Bezirks- oder Gemeindebehörde legt die Frist fest, bis zu welcher die Anmeldungen bei der Bezirks- oder Gemeindekanzlei eingegangen sein müssen.
 
-160.010
+<sup>3</sup> Innert der Anmeldefrist können bereits angemeldete Kandidatinnen und Kandidaten ihre Anmeldung schriftlich zurückziehen. Bei einem Versterben innert dieser Frist fällt die Anmeldung dahin.
 
-Zahl der gültigen Stimmzettel, geordnet nach Kandidaten und Kandidatinnen oder nach Zustimmung und Ablehnung einer Vorlage.
+<sup>4</sup> Die Bezirks- oder Gemeindekanzlei prüft die Anmeldungen und schaltet die gültigen Kandidaturen auf ihrer Website auf. Personen mit ungültigen Anmeldungen werden unverzüglich schriftlich über die Nichtberücksichtigung orientiert.
 
-Für die Ermittlung des Abstimmungsergebnisses fallen die leeren und ungültigen Stimmzettel ausser Betracht.
-2
+<sup>5</sup> Die Anmeldung gilt für den Wahltag sowie allfällige zweite Wahlgänge. Eine Nachmeldung für zweite Wahlgänge ist nicht möglich. Verzichten Angemeldete auf die Teilnahme an zweite Wahlgänge, teilen sie dies der Bezirks- oder Gemeindekanzlei innert dreier Tage nach dem Wahltag schriftlich mit.
 
-Die Richtigkeit des Protokolls ist durch die Unterschrift des Präsidenten
-oder der Präsidentin und des Sekretärs oder der Sekretärin des Stimmbüros
-und im Falle der Auslandschweizer durch den Ratschreiber oder die Ratschreiberin zu bestätigen.
-3
+###### Art. 23 Vorbereitung der Abstimmungen
 
-Art. 18
-1
+<sup>1</sup> Die Abstimmungsunterlagen und der Stimmrechtsausweis sind spätestens drei Wochen vor dem Urnengang zuzustellen. \*
 
-Stimmzettel sind ungültig, wenn sie
+<sup>2</sup> … \*
 
-a)
-b)
-c)
-d)
-2
+###### Art. 23a \* Stimmzettel für Sachabstimmungen
 
-Ungültige Stimmzettel
+<sup>1</sup> Für jedes Abstimmungsgeschäft ist ein separater Stimmzettel zu erstellen.
 
-nicht amtlich sind;
-anders als handschriftlich ausgefüllt sind;
-den Willen der stimmenden Person nicht eindeutig erkennen lassen;
-zusätzliche Anmerkungen oder Zeichen enthalten.
+<sup>2</sup> Der Stimmzettel enthält
 
-Brieflich abgegebene Stimmzettel sind zusätzlich ungültig, wenn
+- a) die Bezeichnung «Stimmzettel»,
+- b) die Bezeichnung der Körperschaft und des Abstimmungstags,
+- c) die notwendigen Angaben über das Geschäft,
+- d) die Abstimmungsfrage und die erforderlichen Kästchen für die Beantwortung.
 
-a)
-b)
-c)
+###### Art. 23b \* Wahlzettel
 
-sie nach Urnenschluss beim Stimmbüro eingetroffen sind;
-sich Stimmzettel mit anderen, nicht gleichlautenden Stimmzetteln der
-gleichen Abstimmung im gleichen Couvert befinden;
-die Erklärung, dass die Stimmabgabe dem Willen der stimmenden
-Person entspricht, nicht unterzeichnet ist.
+<sup>1</sup> Für jede Einzelwahl ist ein separater Wahlzettel zu erstellen, Wahlen für die Besetzung mehrerer Sitze der gleichen Behörde (Mehrfachwahlen) können auf einen Wahlzettel genommen werden.
 
-Art. 19
+<sup>2</sup> Der Wahlzettel enthält
 
-Gleichlautende Stimmzettel und Namen
+- a) die Bezeichnung «Wahlzettel»,
+- b) die Bezeichnung der Körperschaft und des Abstimmungstags,
+- c) die Nennung des Amts oder der Ämter, die mit der Wahl besetzt werden sollen,
+- d) bei mehreren Ämtern die Anzahl der zu besetzenden Ämter,
+- e) eine kurze Angabe dazu, wie korrekt gewählt wird; diese Angabe kann auch auf einem separaten Beiblatt vorgenommen werden.
 
-Von mehreren gleichlautenden Stimmzetteln in einem Abstimmungscouvert
-ist nur einer gültig.
-1
+<sup>3</sup> Der Wahlzettel enthält weiter
 
-Enthält ein Stimmzettel mehr als einmal den gleichen Namen, wird die
-Stimme nur einmal gezählt.
-2
+- a) die Namen und die weiteren zur Identifizierung erforderlichen Daten der angemeldeten Personen, zuerst die Daten der bisherigen Amtsinhaberinnen und -inhaber in alphabetischer Reihenfolge und mit dem Zusatz «bisher», danach jene der Neukandidierenden in alphabetischer Reihenfolge,
+- b) ein Kästchen zum Ankreuzen bei jedem Namen,
+- c) abschliessend leere Linien in der Anzahl der zu besetzenden Ämter.
 
-II. Eidgenössische Abstimmungen und Wahlen
-Art. 20
+<sup>4</sup> Werden keine Personen gemeldet, enthält der Zettel leere Linien in der Anzahl der zu besetzenden Ämter.
 
-Zustellung der Unterlagen
+###### Art. 23c \* Ausfüllen der Stimmzettel
 
-Die Bezirke stellen den Stimmrechtsausweis und die Abstimmungsunterlagen spätestens drei Wochen vor dem Abstimmungstag zu.
-1
+<sup>1</sup> Bei Sachabstimmungen werden die Kästchen je nach Fragestellung angekreuzt oder eigenhändig mit «Ja» oder «Nein» ausgefüllt.
 
-7
+<sup>2</sup> Wahlzettel sind wie folgt auszufüllen:
 
-160.010
+- a) Entweder wird das Kästchen neben dem vorgedruckten Namen einer Kandidatin oder eines Kandidaten angekreuzt oder der Name einer wählbaren Person samt den nötigen persönlichen Angaben eigenhändig auf eine leere Linie geschrieben.
+- b) Es dürfen zusammengenommen nur so viele Kreuzchen gesetzt und eigenhändige Einträge vorgenommen werden, wie Ämter zu besetzen sind.
 
-Kanton Appenzell Innerrhoden
+###### Art. 24 Erforderliches Mehr
 
-Für die Auslandschweizer und Auslandschweizerinnen besorgt die Ratskanzlei den Versand.
-2
+<sup>1</sup> Bei Sachabstimmungen und in ersten Wahlgängen gilt das einfache Mehr. Es ist erreicht, wenn eine Kandidatin oder ein Kandidat oder eine Vorlage mehr als die Hälfte der in Betracht fallenden Stimm- oder Wahlzettel auf sich vereint. \*
 
-Art. 21
+<sup>1a</sup> Bei Mehrfachwahlen ist in ersten Wahlgängen die Mehrheit der in Betracht fallenden Stimmen pro Sitz massgeblich, bei Sachabstimmungen mit mehreren angenommenen Abstimmungsfragen die Mehrheit der in Betracht fallenden Stimmen für die Stichfrage. \*
 
-Übermittlung der Resultate
+<sup>2</sup> In zweiten Wahlgängen gilt das relative Mehr. Gewählt sind die Person oder die Personen mit den höchsten Stimmenzahlen. Erreichen mehrere Personen das gleiche zur Wahl berechtigende Resultat und können sie nicht alle als gewählt bezeichnet werden, entscheidet das vom Präsidenten oder von der Präsidentin des Stimmbüros zu ziehende Los.
 
-Die Resultate der eidgenössischen Abstimmungen sowie der Nationalratswahlen sind unverzüglich der Ratskanzlei zu melden. Die Meldung ist stets
-mit zwei der von der Ratskanzlei im Voraus festgelegten Kommunikationsmittel vorzunehmen.
-1
+<sup>3</sup> Zweite Wahlgänge sind umgehend öffentlich auszuschreiben und durchzuführen. Die Bezirks- oder Gemeindebehörde legt den Zeitpunkt und die erforderlichen Fristen fest. \*
 
-Am Tag nach der Abstimmung sind sämtliche Stimmzettel samt den Protokollen der Ratskanzlei abzuliefern.
-2
+###### Art. 25 Besonderheiten für Wahlen
 
-III. Abstimmungen in den Bezirken und Gemeinden
-Art. 22
+<sup>1</sup> Enthält ein Gemeindereglement für Behörden, Kommissionen und Abordnungen eine Amtsdauer, die höchstens vier Jahre umfassen darf, werden in Zwischenjahren nur allfällige Ersatzwahlen vorgenommen.
 
-Verfahren
+<sup>2</sup> Wird jemand in verschiedene Ämter gewählt, die sich gegenseitig ausschliessen, hat sich der oder die Betroffene innert dreier Tage für ein Amt zu entscheiden. Für die durch Urnenwahl gewählten Exekutivbehörden gelten die Unvereinbarkeitsregeln für die Standeskommission gemäss Kantonsverfassung sinngemäss.
 
-Den Bezirken und Gemeinden steht es frei, die Urnenabstimmung für
-Sachfragen und Wahlen einzuführen. Die Einführung der Urnenabstimmung
-ist an der Urne vorzunehmen.
-1
+<sup>3</sup> Eine gewählte, dem Amtszwang nicht mehr unter-stehende Person kann innert gleicher Frist die Nichtannahme der Wahl erklären. Im Falle einer Wiederwahl gilt dieses Ablehnungsrecht nur, wenn ein fristgerechter Rücktritt erklärt wurde. \*
 
-Das Gemeindereglement kann vorsehen, dass eine einzelne Sachfrage
-oder Wahl durch einen geheimen Gemeindeversammlungsbeschluss der Urnenabstimmung unterstellt werden kann.
-2
+<sup>4</sup> Bei Personen, die sich für eine Wahl angemeldet haben, ist ein allfälliges Nichtannahmerecht verwirkt. \*
 
-Die Kirch- oder Schulgemeindebehörde kann die Durchführung von Urnengängen im Rahmen einer hierfür abzuschliessenden Vereinbarung einem
-Bezirk übertragen.
-3
+###### Art. 26 Nach- und Ersatzwahl
 
-Art. 23
+<sup>1</sup> Bleibt ein Amt wegen Nichtannahme einer Wahl oder aus anderen Gründen unbesetzt, hat eine Nachwahl stattzufinden.
 
-Vorbereitung der Abstimmungen
+<sup>2</sup> Wird ein Amt während des Amtsjahres frei, ist so bald als möglich eine Ersatzwahl durchzuführen. Aus wichtigen Gründen kann die Ersatzwahl ausnahmsweise mit Bewilligung der Standeskommission aufgeschoben werden, höchstens aber bis zur nächsten ordentlichen Wahl.
 
-Die Abstimmungsunterlagen und der Stimmrechtsausweis sind spätestens
-drei Wochen vor dem Urnengang zuzustellen. Die Standeskommission kann
-auf begründetes Gesuch eine kürzere Frist bewilligen.
-1
+###### Art. 27 Abschluss der Abstimmung \*
 
-Der amtliche Stimmzettel enthält die Bezeichnung „Stimmzettel“, die Bezeichnung der Körperschaft sowie die notwendigen Angaben über das Geschäft. Bei Wahlen enthält er für jede Einzelwahl eine Linie, bei Sachabstimmungen die Abstimmungsfrage und eine Linie für die Beantwortung.
-2
+<sup>1</sup> Die Ergebnisse der Urnenabstimmungen sind in angemessener Weise bekannt zu geben. Gewählten ist von der Wahl umgehend schriftlich Kenntnis zu geben.
 
-8
+<sup>2</sup> Nach Ablauf der Rechtsmittelfrist oder nach Erledigung der Rechtsmittel entscheidet die Bezirks- oder Gemeindebehörde über die Vernichtung der Stimmzettel. \*
 
-Kanton Appenzell Innerrhoden
-Art. 24
+###### Art. 28 Reglemente
 
-160.010
+<sup>1</sup> An der Urne genehmigte Reglemente unterliegen der Genehmigung der Standeskommission.
 
-Erforderliches Mehr
+<sup>2</sup> Sie sind der Standeskommission vorgängig zur Vorprüfung vorzulegen.
 
-Bei Sachabstimmungen und in ersten Wahlgängen gilt das einfache Mehr.
-Es ist erreicht, wenn ein Kandidat oder eine Kandidatin oder eine Vorlage
-von den eingegangenen Stimmzetteln, abzüglich der leeren, ungültigen und
-nicht mitgezählten Zettel, mehr als die Hälfte auf sich vereint.
-1
+# IV. Schlussbestimmungen
 
-In zweiten Wahlgängen gilt das relative Mehr. Gewählt sind die Person
-oder die Personen mit den höchsten Stimmenzahlen. Erreichen mehrere
-Personen das gleiche zur Wahl berechtigende Resultat und können sie nicht
-alle als gewählt bezeichnet werden, entscheidet das vom Präsidenten oder
-von der Präsidentin des Stimmbüros zu ziehende Los.
-2
+###### Art. 29 Änderung bestehenden Rechts
 
-Zweite Wahlgänge sind umgehend öffentlich auszuschreiben und finden
-frühestens eine Woche nach dem ersten Wahlgang statt.
-3
+<sup>1</sup> Die Verordnung über die Landsgemeinde und die Gemeindeversammlung vom 1. Dezember 2014 wird geändert:
 
-Art. 25
+- 1. Der Verordnungstitel erhält die Abkürzung VLGV.
+- 2. Art. 3 Abs. 2 lautet neu, Abs. 3 und 4 werden eingefügt:
+  -  In einer Kirchgemeinde wohnende Ausländer mit Niederlassungsbewilligung können gemäss Kirchgemeindereglement für Kirchgemeindegeschäfte als stimmberechtigt erklärt werden.
+  -  Die Stimmberechtigung beginnt nach erfolgter Eintragung in das örtliche Stimmregister.
+  -  In ein durch Volkswahl besetztes Amt gewählt werden und ein solches Amt ausüben kann nur, wer in der entsprechenden Körperschaft das Stimmrecht hat.
+- 3. Art. 7 Abs. 3 lautet neu:
+  -  Gilt eine bisherige Person als vorgeschlagen, und gibt es keine weiteren Vorschläge, ist sie gewählt; bei der Wahl des regierenden Landammanns und des Ständerates wird immer ausgemehrt.
+- 4. Art. 11 Abs. 2 lautet neu, Abs. 4 und 5 werden eingefügt:
+  -  Änderungsanträge sind nicht möglich, ausser bei der Festlegung von Steuerfüssen und -sätzen.
+  -  Rückweisungsanträge sind mit einem Auftrag zu verbinden. Über sie kann sofort, im Verlauf der Aussprache oder nach dieser abgestimmt werden.
+  -  Wird ein Rückweisungsantrag angenommen, ist die Behandlung des Geschäftes beendet; wird er abgelehnt, ist je nach gewähltem Abstimmungszeitpunkt die Aussprache fortzuführen, oder es ist die Sachabstimmung durchzuführen.
 
-Besonderheiten für Wahlen
+###### Art. 29a \* Übergangsrecht
 
-Enthält ein Gemeindereglement für Behörden, Kommissionen und Abordnungen eine Amtsdauer, die höchstens vier Jahre umfassen darf, werden in
-Zwischenjahren nur allfällige Ersatzwahlen vorgenommen.
-1
+<sup>1</sup> Wahlen, die vor dem Inkrafttreten der Revision vom 24. Juni 2024 öffentlich angekündigt wurden, werden nach bisherigem Recht abgewickelt.
 
-Wird jemand in verschiedene Ämter gewählt, die sich gegenseitig ausschliessen, hat sich der oder die Betroffene innert dreier Tage für ein Amt zu
-entscheiden. Für die durch Urnenwahl gewählten Exekutivbehörden gelten
-die Unvereinbarkeitsregeln für die Standeskommission gemäss Kantonsverfassung sinngemäss.
-2
+###### Art. 30 Aufhebung bestehenden Rechts
 
-Eine gewählte, dem Amtszwang nicht mehr unterstehende Person kann innert gleicher Frist die Nichtannahme der Wahl erklären. Im Falle einer Wiederwahl gilt dieses Ablehnungsrecht nur, wenn spätestens 60 Tage vor der
-Wahl der Rücktritt schriftlich erklärt worden ist.
-3
+<sup>1</sup> Die Verordnung über die politischen Rechte vom 11. Juni 1979 wird aufgehoben.
 
-Art. 26
+###### Art. 31 Inkrafttreten \*
 
-Nach- und Ersatzwahl
+<sup>1</sup> Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat am 1. Januar 2018 in Kraft.
 
-Bleibt ein Amt wegen Nichtannahme einer Wahl oder aus anderen Gründen unbesetzt, hat eine Nachwahl stattzufinden.
-1
+cGS -
 
-Wird ein Amt während des Amtsjahres frei, ist so bald als möglich eine
-Ersatzwahl durchzuführen. Aus wichtigen Gründen kann die Ersatzwahl ausnahmsweise mit Bewilligung der Standeskommission aufgeschoben werden,
-höchstens aber bis zur nächsten ordentlichen Wahl.
-2
+# Änderungstabelle – Nach Beschluss
 
-9
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 23.10.2017 | 01.01.2018 | Erlass | Erstfassung | - |
+| 03.12.2018 | 03.12.2018 | Art. 12 Abs. 1 | geändert | 2019-3 |
+| 03.12.2018 | 03.12.2018 | Art. 12 Abs. 4 | eingefügt | 2019-3 |
+| 03.12.2018 | 03.12.2018 | Art. 17 | Titel geändert | 2019-3 |
+| 24.06.2024 | 01.10.2024 | Art. 1 Abs. 3 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 2 Abs. 5 | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 | Titel geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 Abs. 1 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 Abs. 1a | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 Abs. 2 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 Abs. 2, a) | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 Abs. 2, b) | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 Abs. 3 | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 6 Abs. 4 | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 7 Abs. 2 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 16 | Titel geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 16a | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 17 | aufgehoben | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 18 | Titel geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 18 Abs. 1, d) | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 18 Abs. 1, e) | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 18 Abs. 1, f) | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 18 Abs. 2, b) | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 18 Abs. 3 | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 19 Abs. 2 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 19a | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 21 Abs. 1 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 22a | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 22b | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 23 Abs. 1 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 23 Abs. 2 | aufgehoben | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 23a | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 23b | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 23c | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 24 Abs. 1 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 24 Abs. 1a | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 24 Abs. 3 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 25 Abs. 3 | geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 25 Abs. 4 | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 27 | Titel geändert | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 27 Abs. 2 | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 29a | eingefügt | 2024-24 |
+| 24.06.2024 | 01.10.2024 | Art. 31 | Titel geändert | 2024-24 |
 
-160.010
-Art. 27
+# Änderungstabelle – Nach Artikel
 
-Kanton Appenzell Innerrhoden
-Veröffentlichung
-
-Die Ergebnisse der Urnenabstimmungen sind in angemessener Weise bekannt zu geben. Gewählten ist von der Wahl umgehend schriftlich Kenntnis
-zu geben.
-1
-
-Art. 28
-
-Reglemente
-
-An der Urne genehmigte Reglemente unterliegen der Genehmigung der
-Standeskommission.
-1
-
-2
-
-Sie sind der Standeskommission vorgängig zur Vorprüfung vorzulegen.
-
-IV. Schlussbestimmungen
-Art. 29
-
-Änderung bestehenden Rechts
-
-Die Verordnung über die Landsgemeinde und die Gemeindeversammlung
-vom 1. Dezember 2014 wird geändert:
-1
-
-1.
-2.
-
-3.
-
-4.
-
-10
-
-Der Verordnungstitel erhält die Abkürzung VLGV.
-Art. 3 Abs. 2 lautet neu, Abs. 3 und 4 werden eingefügt:
-2
-In einer Kirchgemeinde wohnende Ausländer mit Niederlassungsbewilligung können gemäss Kirchgemeindereglement
-für Kirchgemeindegeschäfte als stimmberechtigt erklärt werden.
-3
-Die Stimmberechtigung beginnt nach erfolgter Eintragung in
-das örtliche Stimmregister.
-4
-In ein durch Volkswahl besetztes Amt gewählt werden und ein
-solches Amt ausüben kann nur, wer in der entsprechenden
-Körperschaft das Stimmrecht hat.
-Art. 7 Abs. 3 lautet neu:
-3
-Gilt eine bisherige Person als vorgeschlagen, und gibt es keine weiteren Vorschläge, ist sie gewählt; bei der Wahl des regierenden Landammanns und des Ständerates wird immer
-ausgemehrt.
-Art. 11 Abs. 2 lautet neu, Abs. 4 und 5 werden eingefügt:
-2
-Änderungsanträge sind nicht möglich, ausser bei der Festlegung von Steuerfüssen und -sätzen.
-
-Kanton Appenzell Innerrhoden
-4
-5
-
-Art. 30
-
-160.010
-
-Rückweisungsanträge sind mit einem Auftrag zu verbinden.
-Über sie kann sofort, im Verlauf der Aussprache oder nach
-dieser abgestimmt werden.
-Wird ein Rückweisungsantrag angenommen, ist die Behandlung des Geschäftes beendet; wird er abgelehnt, ist je nach
-gewähltem Abstimmungszeitpunkt die Aussprache fortzuführen, oder es ist die Sachabstimmung durchzuführen.
-Aufhebung bestehenden Rechts
-
-Die Verordnung über die politischen Rechte vom 11. Juni 1979 wird aufgehoben.
-1
-
-Art. 31
-Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch den
-Bundesrat am 1. Januar 2018 in Kraft.
-1
-
-11
-
-160.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-23.10.2017
-
-01.01.2018
-
-Erlass
-
-Erstfassung
-
--
-
-03.12.2018
-
-03.12.2018
-
-Art. 12 Abs. 1
-
-geändert
-
-2019-3
-
-03.12.2018
-
-03.12.2018
-
-Art. 12 Abs. 4
-
-eingefügt
-
-2019-3
-
-03.12.2018
-
-03.12.2018
-
-Art. 17
-
-Titel geändert
-
-2019-3
-
-12
-
-160.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-23.10.2017
-
-01.01.2018
-
-Erstfassung
-
--
-
-Art. 12 Abs. 1
-
-03.12.2018
-
-03.12.2018
-
-geändert
-
-2019-3
-
-Art. 12 Abs. 4
-
-03.12.2018
-
-03.12.2018
-
-eingefügt
-
-2019-3
-
-Art. 17
-
-03.12.2018
-
-03.12.2018
-
-Titel geändert
-
-2019-3
-
-13
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 23.10.2017 | 01.01.2018 | Erstfassung | - |
+| Art. 1 Abs. 3 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 2 Abs. 5 | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 6 | 24.06.2024 | 01.10.2024 | Titel geändert | 2024-24 |
+| Art. 6 Abs. 1 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 6 Abs. 1a | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 6 Abs. 2 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 6 Abs. 2, a) | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 6 Abs. 2, b) | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 6 Abs. 3 | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 6 Abs. 4 | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 7 Abs. 2 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 12 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | 2019-3 |
+| Art. 12 Abs. 4 | 03.12.2018 | 03.12.2018 | eingefügt | 2019-3 |
+| Art. 16 | 24.06.2024 | 01.10.2024 | Titel geändert | 2024-24 |
+| Art. 16a | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 17 | 03.12.2018 | 03.12.2018 | Titel geändert | 2019-3 |
+| Art. 17 | 24.06.2024 | 01.10.2024 | aufgehoben | 2024-24 |
+| Art. 18 | 24.06.2024 | 01.10.2024 | Titel geändert | 2024-24 |
+| Art. 18 Abs. 1, d) | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 18 Abs. 1, e) | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 18 Abs. 1, f) | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 18 Abs. 2, b) | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 18 Abs. 3 | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 19 Abs. 2 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 19a | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 21 Abs. 1 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 22a | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 22b | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 23 Abs. 1 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 23 Abs. 2 | 24.06.2024 | 01.10.2024 | aufgehoben | 2024-24 |
+| Art. 23a | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 23b | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 23c | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 24 Abs. 1 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 24 Abs. 1a | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 24 Abs. 3 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 25 Abs. 3 | 24.06.2024 | 01.10.2024 | geändert | 2024-24 |
+| Art. 25 Abs. 4 | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 27 | 24.06.2024 | 01.10.2024 | Titel geändert | 2024-24 |
+| Art. 27 Abs. 2 | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 29a | 24.06.2024 | 01.10.2024 | eingefügt | 2024-24 |
+| Art. 31 | 24.06.2024 | 01.10.2024 | Titel geändert | 2024-24 |
