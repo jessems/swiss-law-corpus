@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordonnance du 14 octobre 2009 sur l'imposition du tabac (OITab)"
 short: "OITab"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-677-20220101-fr-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2009-677-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’imposition du tabac
 
 (OITab)
 
-du 14 octobre 2009 (Etat le 1<sup>er</sup> janvier 2022)
+du 14 octobre 2009 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -75,8 +75,8 @@ Est réputé tabac à coupe fine le tabac à fumer pour lequel:
 
 Ne sont pas réputés produits de substitution:
 
-- a. les cigarettes électroniques fonctionnant selon le principe de l’évaporateur ou selon le principe du vaporisateur, ainsi que leurs composantes;
-- b. les produits de désaccoutumance au tabac enregistrés auprès de Swissmedic.[^5]
+- a.[^5] …
+- b. les produits de désaccoutumance au tabac enregistrés auprès de Swissmedic.[^6]
 
 ###### Art. 4 Emballages d’assortiments et emballages spéciaux (art. 10, al. 2, LTab)
 
@@ -117,10 +117,10 @@ Le poids moyen:
 
 <sup>1</sup>
 
-Les fabricants de tabacs manufacturés et les exploitants d’entrepôts fiscaux agréés (exploitants) doivent déclarer à la Direction générale des douanes, pour le 8 du mois, les tabacs manufacturés qui, durant le mois précédent:[^6]
+Les fabricants de tabacs manufacturés et les exploitants d’entrepôts fiscaux agréés (exploitants) doivent déclarer à la Direction générale des douanes, pour le 8 du mois, les tabacs manufacturés qui, durant le mois précédent:[^7]
 
 - a. ont été emballés définitivement en vue de la remise au consommateur;
-- b.[^7] ont été mis à la consommation à partir d’un entrepôt fiscal agréé, ou
+- b.[^8] ont été mis à la consommation à partir d’un entrepôt fiscal agréé, ou
 - c. ont été utilisés dans un entrepôt fiscal agréé.
 
 <sup>2</sup> Si la déclaration ne concorde pas avec les pièces justificatives, si elle n’est pas remplie conformément aux prescriptions ou si elle contient des données insuffisantes ou équivoques, la Direction générale des douanes la rend à celui qui l’a établie afin qu’il la complète.
@@ -151,7 +151,7 @@ La déclaration en douane d’exportation des tabacs manufacturés pour lesquels
 
 La personne assujettie doit demander le remboursement de l’impôt fondé sur l’art. 24, al. 1, LTab à la Direction générale des douanes, sur formulaire officiel, dans les délais suivants:
 
-- a.[^8] tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1<sup>bis</sup>, de la loi du 18 mars 2005 sur les douanes[^9] sous surveillance douanière et via les bureaux de douane désignés par l’Office fédéral de la douane et de la sécurité des frontières[^10] : une année à compter de la taxation à l’exportation;
+- a.[^9] tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1<sup>bis</sup>, de la loi du 18 mars 2005 sur les douanes[^10] sous surveillance douanière et via les bureaux de douane désignés par l’Office fédéral de la douane et de la sécurité des frontières[^11] : une année à compter de la taxation à l’exportation;
 - b. tabacs manufacturés qui se trouvent encore chez le fabricant ou l’importateur ou que le fabricant, l’importateur ou l’exploitant retire du marché: délai de deux ans à compter du paiement de l’impôt;
 - c. tabacs manufacturés qui ont été manifestement détruits ou rendus inutilisables, par force majeure ou fortuitement: 30 jours à compter de la constatation du dégât.
 
@@ -335,11 +335,11 @@ La procédure prend fin:
 
 <sup>2</sup> La Direction générale des douanes peut en plus imposer cette obligation d’annoncer à l’entreposeur.
 
-###### Art. 29[^11] Entrepôts douaniers ouverts (art. 16, al. 4, LTab)
+###### Art. 29[^12] Entrepôts douaniers ouverts (art. 16, al. 4, LTab)
 
 <sup>1</sup> Quiconque souhaite traiter ou gérer des tabacs manufacturés dans un entrepôt douanier ouvert doit l’annoncer préalablement par écrit à la Direction générale des douanes.
 
-<sup>2</sup> L’entreposeur ou l’entrepositaire doit tenir un inventaire des tabacs manufacturés placés dans un entrepôt douanier ouvert. Cet inventaire est régi par l’art. 184 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^12]. Dans le cas particulier, l’Office fédéral de la douane et de la sécurité des frontières peut exiger que des indications supplémentaires y soient enregistrées si cela est nécessaire au contrôle des marchandises entreposées.
+<sup>2</sup> L’entreposeur ou l’entrepositaire doit tenir un inventaire des tabacs manufacturés placés dans un entrepôt douanier ouvert. Cet inventaire est régi par l’art. 184 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^13]. Dans le cas particulier, l’Office fédéral de la douane et de la sécurité des frontières peut exiger que des indications supplémentaires y soient enregistrées si cela est nécessaire au contrôle des marchandises entreposées.
 
 ###### Art. 30 Traitements non admis pour les tabacs manufacturés (art. 16, al. 4, LTab)
 
@@ -429,7 +429,7 @@ A l’issue de l’année de récolte, la SOTA envoie à la Direction générale
 
 ###### Art. 40 Emoluments
 
-La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^13].
+La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^14].
 
 ###### Art. 41 Exceptions à la perception de l’intérêt moratoire (art. 20, al. 3, LTab)
 
@@ -447,13 +447,13 @@ Pour son travail, l’Office fédéral de la douane et de la sécurité des fron
 
 ###### Art. 43 Abrogation du droit en vigueur
 
-L’ordonnance du 15 décembre 1969 sur l’imposition du tabac[^14] est abrogée.
+L’ordonnance du 15 décembre 1969 sur l’imposition du tabac[^15] est abrogée.
 
 ###### Art. 44 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^15]
+…[^16]
 
 ###### Art. 45 Dispositions transitoires (art. 11, al. 3, LTab)
 
@@ -466,17 +466,18 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
 
 [^1]: RS 641.31
-[^2]: RS 632.10 annexe. Selon l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le texte peut être consulté sur Internet à l’adresse www.ezv.admin.ch. Les mod. sont également reprises dans le tarif douanier, qui peut être consulté sur Internet à l’adresse www.tares.ch.
+[^2]: RS 632.10 annexe. Selon l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le texte peut être consulté sur Internet à l’adresse www.bazg.admin.ch. Les mod. sont également reprises dans le tarif douanier, qui peut être consulté sur Internet à l’adresse www.tares.ch.
 [^3]: Nouvelle teneur selon l’annexe 3 ch. 12 de l’O du 30 juin 2021 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2022 (RO 2021 445).
 [^4]: Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1249).
-[^5]: Introduit par le ch. I de lֹ’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477)
-[^6]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1751).
-[^9]: RS 631.0
-[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022. Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
-[^12]: RS 631.01
-[^13]: RS 631.035
-[^14]: [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
-[^15]: Les mod. peuvent être consultées au RO 2009 5577.
+[^5]: Abrogée par l’annexe 4 ch. II 3 de l’O du 28 août 2024 sur les produits du tabac, avec effet au 1er oct. 2024 (RO 2024 491).
+[^6]: Introduit par le ch. I de lֹ’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477)
+[^7]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1751).
+[^10]: RS 631.0
+[^11]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022. Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
+[^13]: RS 631.01
+[^14]: RS 631.035
+[^15]: [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
+[^16]: Les mod. peuvent être consultées au RO 2009 5577.
