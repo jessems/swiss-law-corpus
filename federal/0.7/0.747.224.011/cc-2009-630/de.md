@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (mit Anlagen)"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20240701-de-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241001-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Strassburg am 9. September 1996 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1997[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 1998 <br>In Kraft getreten für die Schweiz am 1. November 2009
 
-(Stand am 1. Juli 2024)
+(Stand am 1. Oktober 2024)
 
 Die Bundesrepublik Deutschland, <br>Das Königreich Belgien, <br>Die Französische Republik, <br>Das Grossherzogtum Luxemburg, <br>Das Königreich der Niederlande, <br>Die Schweizerische Eidgenossenschaft,
 
@@ -57,10 +57,11 @@ Im Sinne dieses Übereinkommens bedeutet der Ausdruck:
 - m) «Gasöl» den zoll- und abgabenrechtlich befreiten Treibstoff für Binnenschiffe;
 - n) «Bunkerstelle» eine Stelle, an der die Fahrzeuge das Gasöl beziehen;
 - nn)[^6] «Betreiber einer Annahmestelle» eine Person, die gewerbsmässig eine Annahmestelle betreibt;
-- o) «Betreiber der Umschlagsanlage» eine Person, die gewerbsmässig die Be- oder Entladung von Fahrzeugen ausführt;
-- p) «Befrachter» die Person, die den Beförderungsauftrag erteilt hat;
-- q) «Frachtführer» eine Person, die es gewerbsmässig übernimmt, die Beförderung von Gütern auszuführen;
-- r) «Ladungsempfänger» die Person, die berechtigt ist, das Ladungsgut in Empfang zu nehmen.
+- o)[^7] «Betreiber der Umschlagsanlage»: eine Person, die gewerbsmässig die Be- oder Entladung von Fahrzeugen ausführt;
+- p)[^8] «Befrachter»: die Person, die den Beförderungsauftrag erteilt hat;
+- q)[^9] «Frachtführer»: eine Person, die es gewerbsmäßig übernimmt, die Beförderung von Gütern auszuführen
+- r)[^10] «Ladungsempfänger»: die Person, die berechtigt ist, das Ladungsgut in Empfang zu nehmen;
+- s)[^11] «Freisetzung von Dämpfen» jegliches Ablassen von Dämpfen aus einem geschlossenen Ladetank ausser beim Entspannen des Tanks zum Zwecke der Öffnung der Ladeluke und zum Zwecke der Durchführung von Messungen der Dampfkonzentration sowie bei Ansprechen der Sicherheitsventile.
 
 ###### Art. 2 Räumlicher Geltungsbereich
 
@@ -72,7 +73,7 @@ Dieses Übereinkommen gilt auf den in Anlage 1 genannten Wasserstrassen.
 
 ###### Art. 3 Verbot der Einbringung und Einleitung
 
-<sup>(1)</sup> Es ist verboten, von Fahrzeugen aus Schiffsabfälle und Teile der Ladung in die in Anlage 1 genannten Wasserstrassen einzubringen oder einzuleiten.
+<sup>(1)</sup> Es ist verboten, von Fahrzeugen aus Schiffsabfälle und Teile der Ladung in die Anlage 1 genannte Wasserstrassen einzubringen oder einzuleiten oder auf den in Anlage 1 genannten Wasserstrassen Dämpfe in die Atmosphäre freizusetzen.[^12]
 
 <sup>(2)</sup> Die Vertragsstaaten tragen dafür Sorge, dass das in Absatz 1 genannte Verbot eingehalten wird.
 
@@ -118,7 +119,16 @@ Sämtliche entrichteten Entsorgungsgebühren sind ausschliesslich für die Finan
 
 <sup>(1)</sup> Der Befrachter oder der Ladungsempfänger trägt die Kosten für die Restentladung und das Waschen des Fahrzeugs sowie für die Annahme und Entsorgung der Abfälle aus dem Ladungsbereich entsprechend Teil B der Anwendungsbestimmung.
 
-<sup>(2)</sup> Wenn das Fahrzeug vor dem Beladen dem vorgeschriebenen Entladungsstandard nicht entspricht und wenn der von der vorangegangenen Beförderung betroffene Ladungsempfänger oder Befrachter seine Verpflichtungen erfüllt hat, trägt der Frachtführer die Kosten für die Restentladung und das Waschen des Fahrzeugs und für die Annahme und Entsorgung der Abfälle aus dem Ladungsbereich.
+(1*a*) Der Befrachter trägt die Kosten für das Entgasen des Fahrzeugs entsprechend Teil B der Anwendungsbestimmung.[^13]
+
+<sup>(2)</sup>
+
+Wenn das Fahrzeug vor dem Beladen dem vorgeschriebenen Entladungsstandard nicht entspricht und wenn der von der vorangegangenen Beförderung betroffene Ladungsempfänger oder Befrachter seine Verpflichtungen erfüllt hat, trägt der Frachtführer die Kosten für die Restentladung; und:
+
+- a) im Falle des Waschens die Kosten für das Waschen;
+- b) im Falle des Entgasens die Kosten für das Entgasen,
+
+des Fahrzeugs sowie für die Annahme und Entsorgung der Abfälle aus dem Ladungsbereich.[^14]
 
 ###### Art. 9 Innerstaatliche Institution
 
@@ -156,21 +166,19 @@ Sie setzt sich aus je zwei Vertretern der innerstaatlichen Institutionen zusamme
 
 ###### Art. 11 Allgemeine Sorgfaltspflicht
 
-Der Schiffsführer, die übrige Besatzung sowie sonstige Personen an Bord, der Befrachter, der Frachtführer, der Ladungsempfänger, die Betreiber der Umschlagsanlagen sowie die Betreiber der Annahmestellen müssen die nach den Umständen gebotene Sorgfalt anwenden, um eine Verschmutzung der Wasserstrasse zu vermeiden, die Menge des entstehenden Schiffsabfalls so gering wie möglich zu halten und eine Vermischung verschiedener Abfallarten soweit wie möglich zu vermeiden.
+Der Schiffsführer, die übrige Besatzung sowie sonstige Personen an Bord, der Befrachter, der Frachtführer, der Ladungsempfänger, die Betreiber der Umschlagsanlagen sowie die Betreiber der Annahmestellen müssen die nach den Umständen gebotene Sorgfalt anwenden, um eine Verschmutzung der Wasserstrasse und der Atmosphäre zu vermeiden, die Menge des entstehenden Schiffsabfalls so gering wie möglich zu halten und eine Vermischung verschiedener Abfallarten soweit wie möglich zu vermeiden.[^15]
 
 ###### Art. 12 Verpflichtungen und Rechte des Schiffsführers
 
 <sup>(1)</sup> Der Schiffsführer kann die Schiffsabfälle nach Massgabe der Anwendungsbestimmung an den Annahmestellen jedes Vertragsstaats abgeben.
 
-<sup>(2)</sup> Der Schiffsführer hat die in der Anwendungsbestimmung vorgesehenen Verpflichtungen einzuhalten. Insbesondere hat er, soweit in der Anwendungsbestimmung keine Ausnahme vorgesehen ist, das Verbot zu beachten, vom Fahrzeug aus Schiffsabfälle und Teile der Ladung in die Wasserstrasse einzubringen oder einzuleiten.
+<sup>(2)</sup> Der Schiffsführer hat die in der Anwendungsbestimmung vorgesehenen Verpflichtungen einzuhalten. Insbesondere hat er, soweit in der Anwendungsbestimmung keine Ausnahme vorgesehen ist, das Verbot zu beachten, vom Fahrzeug aus Schiffsabfälle und Teile der Ladung in die Wasserstrasse einzubringen oder einzuleiten oder in die Atmosphäre freizusetzen.[^16]
 
 <sup>(3)</sup> Ist kein Schiffsführer verantwortlich zu machen, so ist jeweils der Frachtführer, der Ausrüster oder der Schiffseigner in der genannten Reihenfolge für die Einhaltung der Verpflichtungen aus diesem Übereinkommen zur Verantwortung zu ziehen.
 
-###### Art. 13 Verpflichtungen des Frachtführers, des Befrachters <br>und des Ladungsempfängers sowie der Betreiber <br>von Umschlagsanlagen und Annahmestellen
+###### Art. 13[^17] Verpflichtungen des Frachtführers, des Befrachters und des Ladungsempfängers sowie der Betreiber von Umschlagsanlagen und Annahmestellen
 
-<sup>(1)</sup> Der Frachtführer, der Befrachter, der Ladungsempfänger sowie die Betreiber von Umschlagsanlagen und Annahmestellen haben ihre jeweiligen Verpflichtungen nach Massgabe der Anwendungsbestimmung zu erfüllen.
-
-<sup>(2)</sup> Der Ladungsempfänger ist verpflichtet, Restladungen, Umschlagsrückstände und Abfälle aus dem Ladungsbereich anzunehmen. Er kann hiermit einen Dritten beauftragen.
+Der Frachtführer, der Befrachter, der Ladungsempfänger sowie die Betreiber von Umschlagsanlagen und Annahmestellen haben ihre jeweiligen Verpflichtungen nach Massgabe der Anwendungsbestimmung zu erfüllen. Sie können sich zur Erfüllung ihrer Verpflichtungen eines Dritten bedienen.
 
 ## Konferenz der Vertragsparteien
 
@@ -213,11 +221,11 @@ Die Vertragsstaaten verfolgen die in ihrem Hoheitsgebiet begangenen Verstösse g
 
 ###### Art. 17 Unterzeichnung, Ratifikation und Beitritt
 
-(1) Dieses Übereinkommen liegt vom 1. Juni 1996 bis zum 30. September 1996 für die Bundesrepublik Deutschland, das Königreich Belgien, die Französische Republik, das Grossherzogtum Luxemburg, das Königreich der Niederlande und die Schweizerische Eidgenossenschaft zur Unterzeichnung auf.
+<sup>(1)</sup> Dieses Übereinkommen liegt vom 1. Juni 1996 bis zum 30. September 1996 für die Bundesrepublik Deutschland, das Königreich Belgien, die Französische Republik, das Grossherzogtum Luxemburg, das Königreich der Niederlande und die Schweizerische Eidgenossenschaft zur Unterzeichnung auf.
 
-(2) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung durch die Unterzeichnerstaaten. Die Ratifikations-, Annahme-, oder Genehmigungsurkunden werden beim Generalsekretär der Zentralkommission für die Rheinschifffahrt hinterlegt.
+<sup>(2)</sup> Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung durch die Unterzeichnerstaaten. Die Ratifikations-, Annahme-, oder Genehmigungsurkunden werden beim Generalsekretär der Zentralkommission für die Rheinschifffahrt hinterlegt.
 
-(3) Nach Inkrafttreten steht dieses Übereinkommen für alle Staaten zum Beitritt offen, deren Binnenwasserstrassen mit denen der Vertragsstaaten in Verbindung stehen. Die Beitrittsurkunden werden beim Generalsekretär der Zentralkommission für die Rheinschifffahrt hinterlegt.
+<sup>(3)</sup> Nach Inkrafttreten steht dieses Übereinkommen für alle Staaten zum Beitritt offen, deren Binnenwasserstrassen mit denen der Vertragsstaaten in Verbindung stehen. Die Beitrittsurkunden werden beim Generalsekretär der Zentralkommission für die Rheinschifffahrt hinterlegt.
 
 ###### Art. 18 Inkrafttreten
 
@@ -225,29 +233,31 @@ Dieses Übereinkommen tritt am ersten Tag des zweiten Monats nach Hinterlegung d
 
 ###### Art. 19 Änderungen des Übereinkommens und seiner Anlagen
 
-(1) Jede Vertragspartei kann Änderungen dieses Übereinkommens und seiner Anlagen vorschlagen. Änderungsvorschläge werden auf der Konferenz der Vertragsparteien geprüft.
+<sup>(1)</sup> Jede Vertragspartei kann Änderungen dieses Übereinkommens und seiner Anlagen vorschlagen. Änderungsvorschläge werden auf der Konferenz der Vertragsparteien geprüft.
 
-(2) Der Wortlaut jedes Änderungsvorschlags und die Begründung dafür werden dem Verwahrer vorgelegt, der den Vorschlag den Vertragsparteien spätestens drei Monate vor dem Beginn der Konferenz übermittelt. Alle zu einem solchen Vorschlag eingegangenen Stellungnahmen werden den Vertragsparteien durch den Verwahrer übermittelt.
+<sup>(2)</sup> Der Wortlaut jedes Änderungsvorschlags und die Begründung dafür werden dem Verwahrer vorgelegt, der den Vorschlag den Vertragsparteien spätestens drei Monate vor dem Beginn der Konferenz übermittelt. Alle zu einem solchen Vorschlag eingegangenen Stellungnahmen werden den Vertragsparteien durch den Verwahrer übermittelt.
 
-(3) Änderungen dieses Übereinkommens und seiner Anlagen werden einstimmig beschlossen.
+<sup>(3)</sup> Änderungen dieses Übereinkommens und seiner Anlagen werden einstimmig beschlossen.
 
-(4) Änderungen dieses Übereinkommens bedürfen der Ratifikation, Annahme oder Genehmigung durch die Vertragsparteien. Sie treten am ersten Tag des sechsten Monats nach der Hinterlegung der letzten Ratifikations-, Annahme- oder Genehmigungsurkunde beim Verwahrer in Kraft.
+<sup>(4)</sup> Änderungen dieses Übereinkommens bedürfen der Ratifikation, Annahme oder Genehmigung durch die Vertragsparteien. Sie treten am ersten Tag des sechsten Monats nach der Hinterlegung der letzten Ratifikations-, Annahme- oder Genehmigungsurkunde beim Verwahrer in Kraft.
 
-(5) Änderungen der Anlagen dieses Übereinkommens treten zu dem vereinbarten Zeitpunkt, spätestens neun Monate nach der Beschlussfassung, in Kraft, sofern nicht eine Vertragspartei dem Verwahrer binnen sechs Monaten mitteilt, dass sie diese Änderungen ablehnt.
+<sup>(5)</sup> Änderungen der Anlagen dieses Übereinkommens treten zu dem vereinbarten Zeitpunkt, spätestens neun Monate nach der Beschlussfassung, in Kraft, sofern nicht eine Vertragspartei dem Verwahrer binnen sechs Monaten mitteilt, dass sie diese Änderungen ablehnt.
 
 ###### Art. 20 Kündigung
 
-(1) Dieses Übereinkommen kann von einer Vertragspartei jederzeit nach Ablauf von fünf Jahren nach dem Tag, an dem das Übereinkommen für diese Vertragspartei in Kraft getreten ist, durch eine an den Verwahrer gerichtete Notifikation gekündigt werden.
+<sup>(1)</sup> Dieses Übereinkommen kann von einer Vertragspartei jederzeit nach Ablauf von fünf Jahren nach dem Tag, an dem das Übereinkommen für diese Vertragspartei in Kraft getreten ist, durch eine an den Verwahrer gerichtete Notifikation gekündigt werden.
 
-(2) Die Kündigung wird am ersten Tag des Monats, der auf den Ablauf eines Jahres nach Eingang der Notifikation folgt, frühestens aber nach Abschluss des jährlichen Finanzausgleichs für das vergangene Geschäftsjahr oder nach Ablauf eines in der Notifikation bestimmten längeren Zeitabschnitts wirksam.
+<sup>(2)</sup> Die Kündigung wird am ersten Tag des Monats, der auf den Ablauf eines Jahres nach Eingang der Notifikation folgt, frühestens aber nach Abschluss des jährlichen Finanzausgleichs für das vergangene Geschäftsjahr oder nach Ablauf eines in der Notifikation bestimmten längeren Zeitabschnitts wirksam.
 
 ###### Art. 21 Verwahrer
 
-(1) Der Generalsekretär der Zentralkommission für die Rheinschifffahrt ist Verwahrer dieses Übereinkommens. Er veranlasst die Aufnahme eines Protokolls über die Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden und übermittelt allen in Artikel 17 Absatz 1 genannten Parteien sowie allen Parteien, die diesem Übereinkommen beigetreten sind, eine beglaubigte Abschrift dieser Urkunden sowie des Hinterlegungsprotokolls.
+<sup>(1)</sup> Der Generalsekretär der Zentralkommission für die Rheinschifffahrt ist Verwahrer dieses Übereinkommens. Er veranlasst die Aufnahme eines Protokolls über die Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden und übermittelt allen in Artikel 17 Absatz 1 genannten Parteien sowie allen Parteien, die diesem Übereinkommen beigetreten sind, eine beglaubigte Abschrift dieser Urkunden sowie des Hinterlegungsprotokolls.
 
-(2) Der Verwahrer übermittelt allen in Artikel 17 Absatz 1 genannten Parteien sowie allen anderen Parteien, die diesem Übereinkommen beigetreten sind, beglaubigte Abschriften des Übereinkommens in den in Artikel 22 genannten Sprachen.
+<sup>(2)</sup> Der Verwahrer übermittelt allen in Artikel 17 Absatz 1 genannten Parteien sowie allen anderen Parteien, die diesem Übereinkommen beigetreten sind, beglaubigte Abschriften des Übereinkommens in den in Artikel 22 genannten Sprachen.
 
-(3) Der Verwahrer übermittelt unverzüglich den in Artikel 17 Absatz 1 genannten Parteien sowie allen Parteien, die diesem Übereinkommen beigetreten sind, beziehungsweise unterrichtet sie über:
+<sup>(3)</sup>
+
+Der Verwahrer übermittelt unverzüglich den in Artikel 17 Absatz 1 genannten Parteien sowie allen Parteien, die diesem Übereinkommen beigetreten sind, beziehungsweise unterrichtet sie über:
 
 - a) jede weitere Unterzeichnung sowie den Tag, an dem die Unterzeichnung stattgefunden hat;
 - b) die in Artikel 19 Absatz 2 genannten Dokumente;
@@ -305,14 +315,15 @@ Anlage 2
 | Teil B | Sammlung, Abgabe und Annahme von Abfällen aus dem Ladungsbereich. |
 | Teil C | Sammlung, Abgabe und Annahme von sonstigen Schiffsbetriebsabfällen. |
 
-Anhänge[^7]
+Anhänge[^18]
 
 | I. | Muster für ein Ölkontrollbuch |
 |---|---|
 | II. | Anforderungen an das Nachlenzsystem |
 | III. | Entladungsstandards und Abgabe-/Annahmevorschriften für <br>die Zulässigkeit der Einleitung von Wasch-, Niederschlags- und <br>Ballastwasser mit Ladungsrückständen |
-| IV. | Muster für eine Entladebescheinigung |
-| V. | Grenz- und Überwachungswerte für Bordkläranlagen von Fahrgastschiffen. |
+| III*a*. | Entgasungsstandards |
+| IV. | Entladebescheinigung |
+| V. | Grenz- und Überwachungswerte für Bordkläranlagen von Fahrgastschiffen |
 
 ## Teil A Sammlung, Abgabe und Annahme von öl- und fetthaltigen <br>Schiffsbetriebsabfällen
 
@@ -493,27 +504,29 @@ Darin bedeutet:
 
 Im Sinne dieses Teiles bedeutet der Ausdruck:
 
-- a) «Einheitstransporte» Transporte, bei denen im Laderaum oder Ladetank des Fahrzeugs ununterbrochen nachweislich das gleiche Ladegut befördert wird, dessen Beförderung kein vorherige Reinigung des Laderaums oder des Ladetanks erfordert;
-- aa) «kompatible Transporte» Transporte, bei denen während aufeinanderfolgender Fahrten im Laderaum oder Ladetank des Fahrzeugs nachweislich ein Ladegut befördert wird, dessen Beförderung kein vorheriges Waschen oder Entgasen des Laderaums oder des Ladetanks erfordert;
-- b) «Restladung» die flüssige Ladung, die nach dem Löschen ohne Einsatz eines Nachlenzsystems im Ladetank und im Leitungssystem verbleibt, sowie Trockenladung, die nach dem Löschen ohne den Einsatz von Besen, Kehrmaschinen oder Vakuumreinigern im Laderaum verbleibt;
-- c) «Ladungsrückstände» die flüssige Ladung, die nicht durch das Nachlenzsystem aus dem Ladetank und dem Leitungssystem entfernt werden kann, sowie trockene Ladung, die nicht durch den Einsatz von Kehrmaschinen, Besen oder Vakuumreinigern aus dem Laderaum entfernt werden kann;
-- d) «Nachlenzsystem» ein System nach Anhang II für das möglichst vollständige Entleeren der Ladetanks und des Leitungssystems bis auf nicht lenzbare Ladungsrückstände;
-- e) «Umschlagsrückstände» Ladung, die beim Umschlag ausserhalb des Laderaums auf das Schiff gelangt;
-- f) «besenreiner Laderaum» einen Laderaum, aus dem die Restladung mit Reinigungsgeräten wie Besen oder Kehrmaschinen ohne den Einsatz von saugenden oder spülenden Geräten entfernt worden ist und der nur noch Ladungsrückstände enthält;
-- g) «nachgelenzter Ladetank» einen Ladetank, aus dem die Restladung durch den Einsatz eines Nachlenzsystems entfernt worden ist und der nur noch Ladungsrückstände enthält;
-- h) «vakuumreiner Laderaum» einen Laderaum, aus dem die Restladung mittels Vakuumtechnik entfernt worden ist und der deutlich weniger Ladungsrückstände enthält als ein besenreiner Laderaum;
+- a) «Einheitstransporte»: Transporte, bei denen im Laderaum oder Ladetank des Fahrzeugs ununterbrochen nachweislich das gleiche Ladegut oder ein anderes Ladegut, dessen Beförderung keine vorherige Reinigung des Laderaums oder des Ladetanks erfordert, befördert wird;
+- aa) «kompatible Transporte»: Transporte, bei denen während aufeinanderfolgender Fahrten im Laderaum oder Ladetank des Fahrzeugs nachweislich ein Ladegut befördert wird, dessen Beförderung kein vorheriges Waschen oder Entgasen des Laderaums oder des Ladetanks erfordert;
+- b) «Restladung»: die flüssige Ladung, die nach dem Löschen ohne Einsatz eines Nachlenzsystems im Ladetank und im Leitungssystem verbleibt, sowie Trockenladung, die nach dem Löschen ohne den Einsatz von Besen, Kehrmaschinen oder Vakuumreinigern im Laderaum verbleibt;
+- c) «Ladungsrückstände»: die flüssige Ladung, die nicht durch das Nachlenzsystem aus dem Ladetank und dem Leitungssystem entfernt werden kann, sowie trockene Ladung, die nicht durch den Einsatz von Kehrmaschinen, Besen oder Vakuumreinigern aus dem Laderaum entfernt werden kann;
+- d) «Nachlenzsystem»: ein System nach Anhang II für das möglichst vollständige Entleeren der Ladetanks und des Leitungssystems bis auf nicht lenzbare Ladungsrückstände;
+- e) «Umschlagsrückstände»: Ladung, die beim Umschlag ausserhalb des Laderaums auf das Schiff gelangt;
+- f) «besenreiner Laderaum»: einen Laderaum, aus dem die Restladung mit Reinigungsgeräten wie Besen oder Kehrmaschinen ohne den Einsatz von saugenden oder spülenden Geräten entfernt worden ist und der nur noch Ladungsrückstände enthält;
+- g) «nachgelenzter Ladetank»: einen Ladetank, aus dem die Restladung durch den Einsatz eines Nachlenzsystems entfernt worden ist und der nur noch Ladungsrückstände enthält;
+- h) «vakuumreiner Laderaum»: einen Laderaum, aus dem die Restladung mittels Vakuumtechnik entfernt worden ist und der deutlich weniger Ladungsrückstände enthält als ein besenreiner Laderaum;
 - i)
   «Restentladung» die Beseitigung der Restladung aus den Laderäumen beziehungsweise Ladetanks und Leitungssystemen durch geeignete Mittel (z.B. Besen, Kehrmaschine, Vakuumtechnik, Nachlenzsystem), durch die der Entladungsstandard:
   - – «Laderaum besenrein», oder
   - – «Laderaum vakuumrein», oder
   - – «Ladetank nachgelenzt»,
-- erreicht wird, sowie die Beseitigung der Umschlagsrückstände und von Verpackungs- und Stauhilfsmitteln;
+
+erreicht wird, sowie die Beseitigung der Umschlagsrückstände und von Verpackungs- und Stauhilfsmitteln;
+
 - j) «Waschen» die Beseitigung der Ladungsrückstände aus dem besenreinen oder vakuumreinen Laderaum oder aus dem nachgelenzten Ladetank unter Einsatz von Wasserdampf oder Wasser;
 - k) «waschreiner Laderaum oder Ladetank» einen Laderaum oder Ladetank, der nach dem Waschen grundsätzlich für jede Ladungsart geeignet ist;
 - l) «Waschwasser» das Wasser, das beim Waschen von besenreinen oder vakuumreinen Laderäumen oder von nachgelenzten Ladetanks anfällt. Hierzu wird auch Ballastwasser und Niederschlagswasser gerechnet, das aus diesen Laderäumen oder Ladetanks stammt;
-- m) «Entgasen» die Beseitigung von Dämpfen nach Anhang III*a* aus einem nachgelenzten Ladetank bei einer Annahmestelle unter Einsatz geeigneter Verfahren und Techniken;
-- n) «Ventilieren» die direkte Freisetzung der Dämpfe aus dem Ladetank in die Atmosphäre;
-- o) «entgaster oder ventilierter Ladetank» ein gemäss den Entgasungsstandards nach Anhang III*a* von Dämpfen befreiter Ladetank.
+- m) «Entgasen»: die Beseitigung von Dämpfen nach Anhang III*a* aus einem nachgelenzten Ladetank bei einer Annahmestelle unter Einsatz geeigneter Verfahren und Techniken;
+- n) «Ventilieren»: die direkte Freisetzung der Dämpfe aus dem Ladetank in die Atmosphäre;
+- o) «entgaster oder ventilierter Ladetank»: ein gemäss den Entgasungsstandards nach Anhang III*a* von Dämpfen befreiter Ladetank.
 
 ###### Art. 5.02 Verpflichtung der Vertragsstaaten
 
@@ -524,7 +537,7 @@ Die Vertragsstaaten verpflichten sich, die infrastrukturellen und sonstigen Vora
 Dieser Teil B gilt nicht für das Laden und Löschen von Seeschiffen:
 
 - a) in Seehäfen an Seeschifffahrtsstrassen;
-- b) in Binnenhäfen, die der Europäischen Richtlinie 2019/883/EU[^8] unterliegen.
+- b) in Binnenhäfen, die der Europäischen Richtlinie (EU) 2019/883[^19] unterliegen.
 
 ###### Art. 5.04 Anwendung von Teil B bei Dämpfen
 
@@ -532,8 +545,8 @@ Dieser Teil B gilt nicht für das Laden und Löschen von Seeschiffen:
 
 Teil B findet unbeschadet:
 
-- a) der Bestimmungen des Europäischen Übereinkommens vom 26. Mai 2000[^9] über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) in Verbindung mit der Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland; und
-- b) der geänderten Richtlinie 94/63/EG des Europäischen Parlaments und des Rates vom 20. Dezember 1994 zur Begrenzung der Emissionen flüchtiger organischer Verbindungen (VOC-Emissionen) bei der Lagerung von Ottokraftstoff und seiner Verteilung von den Auslieferungslagern bis zu den Tankstellen,
+- a) der Bestimmungen des Europäischen Übereinkommens vom 26. Mai 2000[^20] über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) in Verbindung mit der Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland; und
+- b) der geänderten Richtlinie 94/63/EG des Europäischen Parlaments und des Rates vom 20. Dezember 1994 zur Begrenzung der Emissionen flüchtiger organischer Verbindungen (VOC-Emissionen) bei der Lagerung von Ottokraftstoff und seiner Verteilung von den Auslieferungslagern bis zu den Tankstellen;
 
 in ihrer jeweils aktuellen Fassung Anwendung.
 
@@ -552,14 +565,16 @@ Fahrzeuge, für die schriftlich nachgewiesen werden kann, dass sie ausserhalb de
 Ausgenommen von dem Verbot nach Absatz 1:
 
 - a) ist Waschwasser mit Ladungsrückständen von Gütern, für die das Einleiten in die Wasserstrasse nach Anhang III;
-- b) sind Dämpfe, für die eine Freisetzung in die Atmosphäre durch Ventilieren nach Anhang III*a* ausdrücklich gestattet ist, wenn die Bestimmungen dieser Anhänge eingehalten worden sind.
+- b) sind Dämpfe, für die eine Freisetzung in die Atmosphäre durch Ventilieren nach Anhang III*a*ausdrücklich gestattet ist;
+
+wenn die Bestimmungen dieser Anhänge eingehalten worden sind.
 
 <sup>(3)</sup>
 
 Sind:
 
 - a) Stoffe, für die in Anhang III ausschliesslich eine Abgabe zur Sonderbehandlung; oder
-- b) Dämpfe, für die in Anhang III*a* ein Entgasen,
+- b) Dämpfe, für die in Anhang III*a* ein Entgasen;
 
 vorgeschrieben ist, freigeworden oder drohen sie freizuwerden, muss der Schiffsführer unverzüglich die nächste zuständige Behörde darüber unterrichten.
 
@@ -569,7 +584,7 @@ Dabei hat er den Ort des Vorfalls sowie Menge und Art des Stoffes oder der Dämp
 
 Die Konferenz der Vertragsparteien prüft diesen Vorschlag und nimmt gegebenenfalls eine Ergänzung des Güterverzeichnisses vor.
 
-<sup>(5)</sup> Abweichend vom Verbot nach Absatz 1 dürfen Dämpfe freigesetzt werden, wenn dies durch einen unerwarteten Werftaufenthalt oder eine unerwartete Vor-Ort-Reparatur durch eine Werft oder eine andere Fachfirma erforderlich wird und die Dämpfe nicht einer Annahmestelle zugeführt werden können. Hierbei sind die Bestimmungen des Anhangs III*a* A 4 und des Unterabschnitts 7.2.3.7 des ADN[^10] zu beachten.
+<sup>(5)</sup> Abweichend vom Verbot nach Absatz 1 dürfen Dämpfe freigesetzt werden, wenn dies durch einen unerwarteten Werftaufenthalt oder eine unerwartete Vor-Ort-Reparatur durch eine Werft oder eine andere Fachfirma erforderlich wird und die Dämpfe nicht einer Annahmestelle zugeführt werden können. Hierbei sind die Bestimmungen des Anhangs III*a* A 4 und des Unterabschnitts 7.2.3.7 des ADN[^21] zu beachten.
 
 ###### Art. 6.02
 
@@ -585,8 +600,8 @@ Bei Fahrzeugen ohne Steuerhaus und Wohnung kann die Entladebescheinigung auch an
 
 (1*b*) Eine Entladebescheinigung in elektronischem Format kann verwendet werden, sofern:
 
-- a) der Datenschutz gemäss der Verordnung (EU) 2016/6791[^11] (Datenschutz-Grundverordnung) in der jeweils geltenden Fassung oder gemäss vergleichbaren nationalen Vorschriften der Schweizerischen Eidgenossenschaft gewährleistet ist;
-- b) eine fälschungssichere Signatur gemäss der Verordnung (EU) Nr. 910/2014 (eIDAS)[^12] in der jeweils geltenden Fassung oder gemäss vergleichbaren nationalen Vorschriften der Schweizerischen Eidgenossenschaft vorgesehen ist;
+- a) der Datenschutz gemäss der Verordnung (EU) 2016/679[^22] (Datenschutz-Grundverordnung) in der jeweils geltenden Fassung oder gemäss vergleichbaren nationalen Vorschriften der Schweizerischen Eidgenossenschaft gewährleistet ist;
+- b) eine fälschungssichere Signatur gemäss der Verordnung (EU) Nr. 910/2014[^23] (eIDAS) in der jeweils geltenden Fassung oder gemäss vergleichbaren nationalen Vorschriften der Schweizerischen Eidgenossenschaft vorgesehen ist;
 - c) die Datensicherheit durch Umsetzung entsprechender Vorgaben in den in Buchstabe a genannten Vorschriften gewährleistet ist und damit auch unberechtigter Zugang sicher unterbunden wird;
 - d) die Überprüfbarkeit der Entladebescheinigung an Bord oder in der Unternehmensbuchführung des Schiffsbetreibers gewährleistet ist;
 - e) die Überprüfbarkeit in der Unternehmensbuchführung der Identität der Person, die die Entladebescheinigung ausgestellt hat und der Person, die die Annahmestelle betreibt, gewährleistet ist.
@@ -598,20 +613,16 @@ Die Entladebescheinigung ist auf Verlangen den Bediensteten der zuständigen Beh
 Bei der Restentladung sowie bei der Abgabe und Annahme von Abfällen aus dem Ladungsbereich sind:
 
 - a) im Falle des Waschens die Entladungsstandards und Abgabe-/Annahmevorschriften des Anhangs III;
-- b) im Falle des Entgasens die Vorschriften und Entgasungsstandards des Anhangs III*a*,
-
-anzuwenden.
+- b) im Falle des Entgasens die Vorschriften und Entgasungsstandards des Anhangs III*a* anzuwenden.
 
 <sup>(3)</sup> Nach dem Beladen darf das Fahrzeug die Fahrt erst dann fortsetzen, wenn sich der Schiffsführer davon überzeugt hat, dass die Umschlagsrückstände entfernt worden sind.
 
-<sup>(4)</sup> Das Fahrzeug darf nach dem Entladen die Fahrt erst dann fortsetzen, wenn der Schiffsführer in der Entladebescheinigung bestätigt hat, dass die Restladung sowie Umschlagsrückstände übernommen worden sind.
-
-(4a) Das Fahrzeug darf nach dem Entladen die Fahrt nur unter folgenden Bedingungen fortsetzen:
+(4*a*) Das Fahrzeug darf nach dem Entladen die Fahrt nur unter folgenden Bedingungen fortsetzen:
 
 - – Der Ladungsempfänger oder, wenn sich der Ladungsempfänger oder der Befrachter einer Umschlagsanlage bedient, der Betreiber der Umschlagsanlage hat eine Entladebescheinigung vorgelegt (Artikel 7.08).
-- – Der Schiffsführer hat durch die Unterzeichnung von Teil 2 a) der Entladebescheinigung bestätigt, dass alle Maßnahmen im Zusammenhang mit dem Entladen des Fahrzeugs wie vom Ladungsempfänger oder der Umschlagsanlage in den Feldern 1 bis 10 angegeben durchgeführt wurden. Dies schließt die Zuweisung einer Annahmestelle für die Übernahme der Abfälle oder Dämpfe des Fahrzeugs ein (Artikel 7.01 Absatz 1).
+- – Der Schiffsführer hat durch die Unterzeichnung von Teil 2 a) der Entladebescheinigung bestätigt, dass alle Massnahmen im Zusammenhang mit dem Entladen des Fahrzeugs wie vom Ladungsempfänger oder der Umschlagsanlage in den Feldern 1 bis 10 angegeben durchgeführt wurden. Dies schliesst die Zuweisung einer Annahmestelle für die Übernahme der Abfälle oder Dämpfe des Fahrzeugs ein (Artikel 7.01 Absatz 1).
 
-(4b) Während der Fahrt ist der Schiffsführer verpflichtet, folgende Angaben in Teil 2 b) der Entladebescheinigung durch Unterzeichnung zu erklären:
+(4*b*) Während der Fahrt ist der Schiffsführer verpflichtet, folgende Angaben in Teil 2 b) der Entladebescheinigung durch Unterzeichnung zu erklären:
 
 - – ob Waschwasser entstanden ist (beim Waschen während der Fahrt);
 - – welche Menge Waschwasser an Bord entstanden ist und dessen Unterbringungsort;
@@ -621,7 +632,7 @@ anzuwenden.
 
 <sup>(6)</sup>
 
-Werden Laderäume oder Ladetanks gewaschen und darf das dabei entstandene Waschwasser gemäß den Entladungsstandards und den Abgabe- und Annahmevorschriften gemäß Anhang III nicht in das Gewässer eingeleitet werden, darf das Fahrzeug die Fahrt erst fortsetzen, nachdem in der Entladebescheinigung bestätigt wurde:
+Werden Laderäume oder Ladetanks gewaschen und darf das dabei entstandene Waschwasser gemäss den Entladungsstandards und den Abgabe- und Annahmevorschriften gemäss Anhang III nicht in das Gewässer eingeleitet werden, darf das Fahrzeug die Fahrt erst fortsetzen, nachdem in der Entladebescheinigung bestätigt wurde:
 
 - – dass die Umschlagsanlage das Waschwasser übernommen hat; oder
 - – dem Schiffsführer eine Annahmestelle zugewiesen wurde; und
@@ -637,14 +648,14 @@ Die Absätze 1 und 4 finden keine Anwendung für Schiffe, die eingesetzt werden 
 Die Absätze 1 und 4 finden keine Anwendung für Schiffe, die ausschliesslich eingesetzt werden für:
 
 - a) die Lieferung von Treibstoffen, Trinkwasser und Bordvorräten an See- und an Binnenschiffe (Bevorratungsschiffe);
-- b) die Sammlung öl- und fetthaltiger Abfälle der See- und Binnenschifffahrt;
+- b) die Sammlung öl- und fetthaltiger Abfälle der See- und Binnenschiffe;
 - c) den Transport von verflüssigten Gasen (ADN Typ G);
 - d) den Transport von flüssigem Schwefel (bei 180 °C), Zementpulver, Flugasche und vergleichbaren Gütern, die als Schüttgut oder pumpbare Ladung befördert werden, wobei von einem ausschliesslich für die betroffene Güterkategorie geeigneten System für Beladung, Entladung und Lagerung an Bord Gebrauch gemacht wird;
-- e) den Transport von Sand, Kies, oder Baggergut von der Baggerstelle zur Entladestelle.
+- e) den Transport von Sand, Kies und/oder Baggergut von der Baggerstelle zur Entladestelle.
 
-Diese Bestimmung findet keine Anwendung auf den Transport gemischter Ladungen mit solchen Fahrzeugen.
+Diese Bestimmung findet keine Anwendung auf den Transport gemischter Ladungen mit solchen Schiffen.
 
-Im Einzelfall kann die zuständige Behörde bei Vorlage vergleichbarer Voraussetzungen ein Fahrzeug im Rahmen der Durchführung von Sondertransporten von der Anwendung der Absätze 1 und 4 befreien. Der Nachweis dieser Befreiung ist an Bord mitzuführen.
+Im Einzelfall kann die zuständige Behörde bei Vorlage vergleichbarerer Voraussetzungen ein Fahrzeug im Rahmen der Durchführung von Sondertransporten von der Anwendung der Absätze 1 und 4 befreien. Der Nachweis dieser Befreiung ist an Bord des Fahrzeuges mitzuführen.
 
 <sup>(8)</sup> Die Absätze 1 und 4 finden auch keine Anwendung auf Transporte, bei denen die Entladung in ein Seeschiff erfolgt. Der Schiffsführer hat diese Entladung anhand der entsprechenden Beförderungspapiere nachzuweisen und die Papiere auf Verlangen den Aufsichtsbehörden vorzuzeigen.
 
@@ -673,7 +684,7 @@ Im Einzelfall kann die zuständige Behörde bei Vorlage vergleichbarer Vorausset
 Das Beladen und das Entladen eines Fahrzeugs schliessen auch die Massnahmen zur Restentladung sowie:
 
 - a) im Falle des Waschens für das Waschen;
-- b) im Falle des Entgasens für das Entgasen,
+- b) im Falle des Entgasens für das Entgasen;
 
 ein, die nach diesem Teil B erforderlich sind. Restladung ist soweit wie möglich der Ladung hinzuzufügen.
 
@@ -681,9 +692,9 @@ ein, die nach diesem Teil B erforderlich sind. Restladung ist soweit wie möglic
 
 <sup>(3)</sup> Beim Entladen sorgt der Ladungsempfänger dafür, dass das Fahrzeug frei von Umschlagsrückständen bleibt. Sind dennoch Umschlagsrückstände entstanden, sorgt der Ladungsempfänger für deren Beseitigung. Umschlagsrückstände sind soweit wie möglich der Ladung hinzuzufügen.
 
-###### Art. 7.04[^13] Ablieferung des Fahrzeuges
+###### Art. 7.04[^24] Ablieferung des Fahrzeuges
 
-<sup>(1)</sup> Bei trockener Ladung hat der Ladungsempfänger dafür zu sorgen, dass nach dem Entladen der Laderaum besenrein oder vakuumrein nach den Entladungsstandards und Abgabe-/Annahmevorschriften des Anhangs III übergeben wird. Er ist verpflichtet, vorhandene Restladungen sowie Umschlagsrückstände des entladenen Fahrzeugs anzunehmen.
+<sup>(1)</sup> Bei trockener Ladung hat der Ladungsempfänger dafür zu sorgen, dass nach dem Entladen der Laderaum besenrein oder vakuumrein nach den Entladungsstandards und Abgabe-/ Annahmevorschriften des Anhangs III übergeben wird. Er ist verpflichtet, vorhandene Restladungen sowie Umschlagsrückstände des entladenen Fahrzeugs anzunehmen.
 
 Bei flüssiger Ladung hat der Befrachter dafür zu sorgen, dass nach dem Entladen der Ladetank nachgelenzt übergeben wird. Die Entladung einschliesslich der Restentladung mit Hilfe eines Nachlenzsystems wird vom Schiffsführer durchgeführt, es sei denn, im Transportauftrag ist etwas anderes vereinbart worden. Die Leitung zur Annahme von Restladung muss mit einem Anschluss entsprechend Muster 1 des Anhangs II versehen sein. Bei Benutzung des bordeigenen Nachlenzsystems des Schiffes darf vor Beginn des Nachlenzvorgangs der Gegendruck in der Rohrleitungsanlage des Ladungsempfängers 3 bar nicht überschreiten. Der Betreiber der Umschlagsanlage ist verpflichtet, die Restladung anzunehmen.
 
@@ -699,20 +710,24 @@ Im Falle:
 
 Im Übrigen haben die Verantwortlichen nach Satz 1 für einen waschreinen Laderaum beziehungsweise einen waschreinen und/oder entgasten Ladetank zu sorgen, wenn dieser vor der Beladung gemäss einer Vereinbarung nach Artikel 7.02 Absatz 2 gewaschen oder entgast war.
 
-- (3) a) Die Absätze 1 und 2 finden keine Anwendung auf Laderäume und Ladetanks von Fahrzeugen, die Einheitstransporte durchführen, sofern bei einer folgenden Ladung die Dämpfe nach Anhang IIIa von der Umschlagsanlage erfasst und nicht in die Atmosphäre freigesetzt werden. Der Frachtführer muss dies schriftlich nachweisen können. In diesem Fall muss in der Entladebescheinigung das Feld 6a) angekreuzt werden. Der Nachweis ist an Bord mitzuführen.
-- b) Absatz 2 findet keine Anwendung auf Laderäume und Ladetanks von Fahrzeugen, die kompatible Transporte durchführen, sofern bei einer folgenden Ladung die Dämpfe nach Anhang IIIa von der Umschlagsanlage erfasst und nicht in die Atmosphäre freigesetzt werden. Der Frachtführer muss dies schriftlich nachweisen können. In diesem Fall muss in der Entladebescheinigung das Feld 6b) angekreuzt werden. Der Nachweis ist bis zur Entladung der kompatiblen Folgeladung an Bord mitzuführen.
+<sup>(3)</sup>
+
+Die Absätze 1 und 2 finden Anwendung mit folgenden Ausnahmen:
+
+- a) Die Absätze 1 und 2 finden keine Anwendung auf Laderäume und Ladetanks von Fahrzeugen, die Einheitstransporte durchführen, sofern bei einer folgenden Ladung die Dämpfe nach Anhang IIIa von der Umschlagsanlage erfasst und nicht in die Atmosphäre freigesetzt werden. Der Frachtführer muss dies schriftlich nachweisen können. In diesem Fall muss in der Entladebescheinigung das Feld 6a) angekreuzt werden. Der Nachweis ist an Bord mitzuführen.
+- b) Absatz 2 findet keine Anwendung auf Laderäume und Ladetanks von Fahrzeugen, die kompatible Transporte durchführen, sofern bei einer folgenden Ladung die Dämpfe nach Anhang III*a* von der Umschlagsanlage erfasst und nicht in die Atmosphäre freigesetzt werden. Der Frachtführer muss dies schriftlich nachweisen können. In diesem Fall muss in der Entladebescheinigung das Feld 6b) angekreuzt werden. Der Nachweis ist bis zur Entladung der kompatiblen Folgeladung an Bord mitzuführen.
 -
-  Die Bestimmungen von Anhang IIIa finden keine Anwendung mehr, wenn der Schiffsführer nachweisen kann, dass nach der Beladung und vor der Abfahrt von der Umschlagsanlage:
-  - – für jeden separaten Ladetank die drei nachfolgenden Ladungen aus einem Produkt bestanden, das nicht unter das Verbot von Anhang IIIa fällt, sofern diese Tanks zu mindestens 50 % beladen waren; oder
-  - – jeder separate Ladetank zu mindestens 95 % mit einem Produkt befüllt war, das nicht unter das Verbot von Anhang IIIa fällt; oder
-  - – die Dämpfe gemäss den in Anhang IIIa vorgesehenen Bedingungen erfasst wurden.
-- (c) Falls zum Zeitpunkt der Entladung die Folgeladung noch nicht bekannt ist, aber es sich voraussichtlich um eine kompatible Ladung handeln wird, kann die Anwendung von Absatz 2 hinausgeschoben werden. Der Befrachter (bei flüssiger Ladung) oder der Ladungsempfänger (bei trockener Ladung) muss vorläufig eine Annahmestelle für das Waschwasser oder für eine Entgasung bezeichnen, die in die Entladebescheinigung einzutragen ist. Zusätzlich muss in der Entladebescheinigung das Feld 6c) angekreuzt werden. Sofern vor Anlauf der in der Entladebescheinigung angegebenen Annahmestelle durch den Frachtführer/Schiffsführer nachweisbar feststeht, dass die Folgeladung kompatibel ist und es bei einer folgenden Ladung möglich ist, die Dämpfe, die nach Anhang IIIa (Tabellen I bis III) nicht in die Atmosphäre freigesetzt werden dürfen, zu erfassen, gibt der Schiffsführer dies in Feld 13 von Teil 2 b) der Entladebescheinigung an. In diesem Fall braucht nicht gewaschen oder entgast zu werden. Andernfalls gelten die Bestimmungen zum Waschen oder zum Entgasen uneingeschränkt.
+  Die Bestimmungen von Anhang III*a* finden keine Anwendung mehr, wenn der Schiffsführer nachweisen kann, dass nach der Beladung und vor der Abfahrt von der Umschlagsanlage:
+  - – für jeden separaten Ladetank die drei nachfolgenden Ladungen aus einem Produkt bestanden, das nicht unter das Verbot von Anhang III*a* fällt, sofern diese Tanks zu mindestens 50 % beladen waren; oder
+  - – jeder separate Ladetank zu mindestens 95 % mit einem Produkt befüllt war, das nicht unter das Verbot von Anhang III*a* fällt;
+  - – oder die Dämpfe gemäss den in Anhang III*a* vorgesehenen Bedingungen erfasst wurden.
+- c) Falls zum Zeitpunkt der Entladung die Folgeladung noch nicht bekannt ist, aber es sich voraussichtlich um eine kompatible Ladung handeln wird, kann die Anwendung von Absatz 2 hinausgeschoben werden. Der Befrachter (bei flüssiger Ladung) oder der Ladungsempfänger (bei trockener Ladung) muss vorläufig eine Annahmestelle für das Waschwasser oder für eine Entgasung bezeichnen, die in die Entladebescheinigung einzutragen ist. Zusätzlich muss in der Entladebescheinigung das Feld 6c) angekreuzt werden. Sofern vor Anlauf der in der Entladebescheinigung angegebenen Annahmestelle durch den Frachtführer / Schiffsführer nachweisbar feststeht, dass die Folgeladung kompatibel ist und es bei einer folgenden Ladung möglich ist, die Dämpfe, die nach Anhang III*a* (Tabellen I bis III) nicht in die Atmosphäre freigesetzt werden dürfen, zu erfassen, gibt der Schiffsführer dies in Feld 13 von Teil 2 b) der Entladebescheinigung an. In diesem Fall braucht nicht gewaschen oder entgast zu werden. Andernfalls gelten die Bestimmungen zum Waschen oder zum Entgasen uneingeschränkt.
 - Der Nachweis bezüglich der kompatiblen Folgeladung ist bis zur Entladung der kompatiblen Folgeladung an Bord mitzuführen.
 -
-  Die Bestimmungen von Anhang IIIa finden keine Anwendung mehr, wenn der Schiffsführer nachweisen kann, dass nach der Beladung und vor der Abfahrt von der Umschlagsanlage:
-  - – für jeden separaten Ladetank die drei nachfolgenden Ladungen aus einem Produkt bestanden, das nicht unter das Verbot von Anhang IIIa fällt, sofern diese Tanks zu mindestens 50 % beladen waren; oder
-  - – jeder separate Ladetank zu mindestens 95 % mit einem Produkt befüllt war, das nicht unter das Verbot von Anhang IIIa fällt; oder
-  - – die Dämpfe gemäss den in Anhang IIIa vorgesehenen Bedingungen erfasst wurden.
+  Die Bestimmungen von Anhang III*a* finden keine Anwendung mehr, wenn der Schiffsführer nachweisen kann, dass nach der Beladung und vor der Abfahrt von der Umschlagsanlage:
+  - – für jeden separaten Ladetank die drei nachfolgenden Ladungen aus einem Produkt bestanden, das nicht unter das Verbot von Anhang III*a* fällt, sofern diese Tanks zu mindestens 50 % beladen waren; oder
+  - – jeder separate Ladetank zu mindestens 95 % mit einem Produkt befüllt war, das nicht unter das Verbot von Anhang III*a* fällt;
+  - – oder die Dämpfe gemäss den in Anhang III*a* vorgesehenen Bedingungen erfasst wurden.
 
 <sup>(4)</sup> Wenn der Ladungsempfänger oder der Befrachter das Fahrzeug nach der vereinbarten Entladezeit oder den vereinbarten Liegetagen nicht entsprechend den Bestimmungen dieses Artikels sowie des Artikels 7.03 abliefert, kann der Frachtführer das Fahrzeug in den vorgeschriebenen Zustand bringen oder bringen lassen. Sämtliche Kosten einschliesslich der dadurch entstehenden Liegegelder, soweit diese nicht auf ein Verschulden des Frachtführers zurückzuführen sind, gehen zu Lasten des Ladungsempfängers oder des Befrachters.
 
@@ -740,7 +755,7 @@ Bei flüssiger Ladung hat der Befrachter die Kosten der Restentladung und im Fal
   Waschens die Kosten für:
   - aa) das Waschen der Ladetanks nach Artikel 7.04 Absatz 2, und
   - bb) die Annahme von Waschwasser nach Artikel 7.05 Absatz 2;
-- b) Entgasens die Kosten für das Entgasen der Ladetanks nach Artikel 7.04 Absatz 2 i.V.m. Artikel 7.05 Absatz 2*a*,
+- b) Entgasens die Kosten für das Entgasen der Ladetanks nach Artikel 7.04 Absatz 2 i.V.m. Artikel 7.05 Absatz 2*a*;
 
 einschliesslich der etwa dadurch entstehenden Kosten für Wartezeiten und Umwege, zu tragen.
 
@@ -750,7 +765,7 @@ einschliesslich der etwa dadurch entstehenden Kosten für Wartezeiten und Umwege
 
 Befrachter und Ladungsempfänger können untereinander auch eine Vereinbarung über eine Verteilung der Verpflichtungen treffen, die von der in dieser Anlage bestimmten Verteilung der Verpflichtungen abweicht, ohne dass dies Auswirkungen auf den Frachtführer haben darf.
 
-###### Art. 7.08 Übergang der Rechte und Verpflichtungen des Befrachters oder<br>des Ladungsempfängers auf den Betreiber der Umschlagsanlage
+###### Art. 7.08 Übergang der Rechte und Verpflichtungen des Befrachters oder <br>des Ladungsempfängers auf den Betreiber der Umschlagsanlage
 
 Bedient sich der Befrachter oder der Ladungsempfänger beim Beladen oder beim Entladen eines Fahrzeugs einer Umschlagsanlage, gehen die dem Befrachter oder dem Ladungsempfänger zustehenden Rechte und obliegenden Verpflichtungen nach den Artikeln 7.01 Absatz 1 sowie 7.03, 7.04 und 7.05 auf den Betreiber der Umschlagsanlage über. Bezüglich der Kosten nach Artikel 7.06 gilt dies nur für die Entfernung und Annahme der Umschlagsrückstände.
 
@@ -812,11 +827,11 @@ Dieses Verbot gilt nicht für Fahrgastschiffe, die:
 - – nicht den technischen Vorschriften über die Ausrüstungspflicht mit Sammeltanks für häusliche Abwässer oder Bordkläranlagen unterliegen; oder
 - – für diese Vorschrift über eine Einzelausnahmegenehmigung verfügen,
 
-in Übereinstimmung mit den geltenden Bestimmungen der Rheinschiffsuntersuchungsordnung oder der Richtlinie (EU) 2016/1629[^14].
+in Übereinstimmung mit den geltenden Bestimmungen der Rheinschiffsuntersuchungsordnung oder der Richtlinie (EU) 2016/1629[^25].
 
 <sup>(5)</sup> Das Verbot nach Absatz 3 gilt nicht für Seeschiffe in Seehäfen an Seeschifffahrtsstrassen, die den Bestimmungen des Internationalen Übereinkommens zur Verhütung der Meeresverschmutzung durch Schiffe (Marpol) unterliegen.
 
-###### Art. 9.02[^15] Abweichungen vom Einleiteverbot für häusliches Abwasser
+###### Art. 9.02[^26] Abweichungen vom Einleiteverbot für häusliches Abwasser
 
 Die Vertragsstaaten können für Schiffe nach Artikel 9.01 Absatz 3, für die die Einhaltung des Einleiteverbotes für häusliches Abwasser praktisch schwer durchführbar ist oder unzumutbar hohe Kosten verursacht, ein geeignetes Verfahren für Ausnahmemöglichkeiten vereinbaren und die Bedingungen festlegen, unter denen diese Ausnahmen als gleichwertig angesehen werden können.
 
@@ -843,7 +858,7 @@ abzugeben.
 
 <sup>(5)</sup> Die in Absatz 1 genannten gesammelten Abfälle sind an Bord in geeigneten Sammelbehältern zu lagern, die mit entsprechenden Piktogrammen gekennzeichnet sind.
 
-### Kapitel X Verpflichtungen des Betreibers der Annahmestelle
+## Kapitel X Verpflichtungen des Betreibers der Annahmestelle
 
 ###### Art. 10.01 Annahme durch die Annahmestellen
 
@@ -861,15 +876,13 @@ Für die Anwendung der Bestimmungen dieser Anlage, die sich aus der Änderung de
 
 - a) Für die Dämpfe der in der Tabelle I in Anhang III*a* aufgeführten Güter gilt das Verbot ab dem gemäss Artikel 19 Absatz 4 des Übereinkommens festgelegten Zeitpunkt des Inkrafttretens der Änderung;
 - b) Für die Dämpfe der in der Tabelle II in Anhang III*a* aufgeführten Güter gilt das Verbot mit Ablauf eines Zeitraums von zwei Jahren nach dem in Buchstabe a genannten Zeitpunkt;
-- c) Für die Dämpfe der in der Tabelle III in Anhang III*a* aufgeführten Güter gilt das Verbot mit Ablauf eines Zeitraums von drei Jahren nach dem in Buchstabe a genannten Zeitpunkt[^16].
+- c) Für die Dämpfe der in der Tabelle III in Anhang III*a* aufgeführten Güter gilt das Verbot mit Ablauf eines Zeitraums von drei Jahren nach dem in Buchstabe a genannten Zeitpunkt[^27].
 
 ###### Art. 11.02 Abweichungen
 
 Die Vertragsparteien können im Einzelfall Abweichungen von den Bestimmungen dieser Anlage vereinbaren, sofern diese als gleichwertig zu betrachten sind. Die Abweichungen müssen von der Konferenz der Vertragsparteien genehmigt werden und können für den festgelegten Anwendungsbereich und unter den festgelegten Bedingungen von den zuständigen Behörden mit sofortiger Wirkung zugelassen werden.
 
-# Anhänge[^17]
-
-## Geltungsbereich am 13. Oktober 2009
+Geltungsbereich am 13. Oktober 2009
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -886,14 +899,24 @@ Die Vertragsparteien können im Einzelfall Abweichungen von den Bestimmungen die
 [^4]: Eingefügt durch die von der Konferenz der Vertragsparteien am 18. Dez. 2019 angenommen Änderung, in Kraft getreten für die Schweiz am 18. Dez. 2019 (AS 2024 294; BBl 2023 999).
 [^5]: Fassung gemäss der von der Konferenz der Vertragsparteien am 18. Dez. 2019 angenommen Änderung, in Kraft getreten für die Schweiz am 18. Dez. 2019 (AS 2024 294; BBl 2023 999).
 [^6]: Eingefügt durch die von der Konferenz der Vertragsparteien am 18. Dez. 2019 angenommen Änderung, in Kraft getreten für die Schweiz am 18. Dez. 2019 (AS 2024 294; BBl 2023 999).
-[^7]: Der Text der Anhänge I–V wird in der AS nicht veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
-[^8]: Richtlinie (EU) 2019/883 des europäischen Parlamentes und des Rates vom 17. April 2019 über Hafenauffangeinrichtungen für die Entladung von Abfällen von Schiffen, zur Änderung der Richtlinie 2010/65 und zur Aufhebung der Richtlinie 2000/59/EG (ABl. L 151 vom 7.6.2019, S. 116–142).
-[^9]: SR 0.747.208
-[^10]: SR 0.747.208
-[^11]: Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung).
-[^12]: Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG.
-[^13]: Siehe Beschluss CDNI 2016-I-4
-[^14]: Richtlinie (EU) 2016/1629 des Europäischen Parlaments und des Rates vom 14. September 2016 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG.
-[^15]: Siehe Beschluss CDNI 2013-II-5
-[^16]: Sofern eine ab dem in Buchstabe a genannten Zeitpunkt durchgeführte Bewertung zu dem Ergebnis führt, dass dies keine Probleme bereitet. Andernfalls gilt das Verbot nach Ablauf eines Zeitraums von vier Jahren nach dem in Buchstabe a genannten Zeitpunkt.
-[^17]: Die Anhänge I–V werden in der AS und SR nicht veröffentlicht. Sie können unter www.cdni-iwt.org > Dokumente > Übereinkommen CDNI > Konsolidiertes Übereinkommen eingesehen werden oder beim Depositar: Zentralkommission für die Rheinschifffahrt (ZKR), Palais du Rhin, 2 place de la République, F-67082 Strasbourg CEDEX bezogen werden.
+[^7]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^8]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^9]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^10]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^11]: Eingefügt durch die von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^12]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^13]: Eingefügt durch die von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^14]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^15]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^16]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^17]: Fassung gemäss der von der Konferenz der Vertragsparteien am 22. Juni 2017 angenommen Änderung, in Kraft getreten für die Schweiz am 1. Okt. 2024 (AS 2024 294; BBl 2023 999).
+[^18]: Die Anhänge I–V werden in der AS und SR nicht veröffentlicht. Sie können unter https://www.cdni-iwt.org > Dokumente > Übereinkommen CDNI > Konsolidiertes Übereinkommen eingesehen werden oder beim Depositar: Zentralkommission für die Rheinschifffahrt (ZKR), Palais du Rhin, 2 place de la République, F-67082 Strasbourg CEDEX bezogen werden.
+[^19]: Richtlinie (EU) 2019/883 des europäischen Parlamentes und des Rates vom 17. April 2019 über Hafenauffangeinrichtungen für die Entladung von Abfällen von Schiffen, zur Änderung der Richtlinie 2010/65 und zur Aufhebung der Richtlinie 2000/59/EG (ABl. 151 vom 7.6.2019, S.116–142).
+[^20]: SR 0.747.208
+[^21]: SR 0.747.208
+[^22]: Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung).
+[^23]: Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG.
+[^24]: Siehe Beschluss CDNI 2016-I-4
+[^25]: Richtlinie (EU) 2016/1629 des Europäischen Parlaments und des Rates vom 14. September 2016 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG.
+[^26]: Siehe Beschluss CDNI 2013-II-5
+[^27]: Sofern eine ab dem in Buchstabe a genannten Zeitpunkt durchgeführte Bewertung zu dem Ergebnis führt, dass dies keine Probleme bereitet. Andernfalls gilt das Verbot nach Ablauf eines Zeitraums von vier Jahren nach dem in Buchstabe a genannten Zeitpunkt.
