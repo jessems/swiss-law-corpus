@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-251-20220101-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2007-251-20241001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les douanes
 
 (OD-DFF)
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 avril 2007 (État le 1<sup>er</sup> octobre 2024)
 
 Le Département fédéral des finances (DFF),
 
@@ -41,7 +41,7 @@ Sont exclus de la franchise-valeur visée à l’al. 1:
 
 ###### Art. 2[^5]
 
-###### Art. 3 ...[^6]
+###### Art. 3 …[^6]
 
 <sup>1</sup> Les marchandises passibles de droits de douane dans le trafic touristique sont soumises aux taux forfaitaires mentionnés dans l’annexe 1.
 
@@ -285,9 +285,12 @@ Annexe 1
 |  | – d’une teneur en alcool n’excédant pas 18 % vol. | 2.— par l |
 |  | – d’une teneur en alcool excédant 18 % vol. | 15.— par l |
 | 5 | Tabacs manufacturés: |  |
-|  | – cigarettes/cigares | 0.25 par pièce |
-|  | – autres tabacs manufacturés | 0.10 par gr |
-| 6 | Carburants | 0.75 par l |
+|  | – cigarettes/cigares/tabacs manufacturés destinés à être chauffés | –.25 par pièce |
+|  | – autres tabacs manufacturés | –.10 par gr |
+|  | – produits contenant de la nicotine destinés à être consommés au moyen de cigarettes électroniques | –.25 par ml |
+|  | – cartouches contenant de la nicotine | –.25 par pièce |
+|  | – cigarettes électroniques jetables | 2.50 par pièce |
+| 6 | Carburants | –.80 par l |
 | 7 | Autres marchandises | exemptes de droits |
 
 Annexe 2
