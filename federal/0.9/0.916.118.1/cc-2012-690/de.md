@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Internationales Kakao-Übereinkommen von 2010 vom 25. Juni 2010 (mit Anlagen)"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2012-690-20221001-de-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2012-690-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 2011
 
 Vorläufig in Kraft getreten für die Schweiz am 1. Oktober 2012
 
-(Stand am 1. Oktober 2022)
+(Stand am 1. Oktober 2024)
 
 *Präambel*
 
@@ -790,5 +790,5 @@ Das Internationale Kakao-Übereinkommen ist gemäss seinem Artikel 57 Absatz 3 s
 [^6]: AS 1996 61
 [^7]: AS 2004 1311
 [^8]: Berechnet als Kakaobohnenvermahlungen zuzüglich Nettoeinfuhren von Kakaoerzeugnissen, Schokolade und Schokoladeerzeugnisse in Bohnen-Äquivalenten.
-[^9]: Übereinkommen verlängert vom 1. Okt. 2022 bis zum 30. Sept. 2024 durch den Beschluss des Internationalen Kakaorats vom 6.–8. Juli 2021 (AS 2022 418).
+[^9]: Übereinkommen verlängert vom 1. Okt. 2022 bis zum 30. Sept. 2024 durch den Beschluss des Internationalen Kakaorats vom 8. Juli 2021 (AS 2022 418) und vom 1. Okt. 2024 bis zum 30. Sept. 2026 durch den Beschluss des Internationalen Kakaorats vom 6. Okt. 2023 (AS 2023 592).
 [^10]: Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses Übereinkommens veröffentlicht werden.
