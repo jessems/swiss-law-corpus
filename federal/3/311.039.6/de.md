@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/584"
 title: "Verordnung vom 9. Oktober 2019 über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen (VSMS)"
 short: "VSMS"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/584/20191101/de/xml/fedlex-data-admin-ch-eli-cc-2019-584-20191101-de-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/584/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2019-584-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Massnahmen zur Unterstützung der Sicherheit <br>von Minderh
 
 (VSMS)
 
-vom 9. Oktober 2019 (Stand am 1. November 2019)
+vom 9. Oktober 2019 (Stand am 1. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -135,6 +135,8 @@ In der Verfügung oder im Vertrag werden namentlich festgelegt:
 
 <sup>1</sup> Gesuche um Finanzhilfe sind beim Bundesamt für Polizei (fedpol) spätestens am 30. Juni des Jahres einzureichen, das dem Beginn der zu unterstützenden Massnahme vorausgeht.
 
+<sup>1bis</sup> Bestehen unvorhersehbare Sicherheitsrisiken, können Gesuche für bauliche und technische Massnahmen nach Artikel 4 Buchstabe a jederzeit eingereicht werden.[^6]
+
 <sup>2</sup>
 
 Die Gesuche müssen enthalten:
@@ -198,3 +200,4 @@ Diese Verordnung tritt am 1. November 2019 in Kraft.
 [^3]: SR 514.54
 [^4]: SR 616.1
 [^5]: SR 616.1
+[^6]: Eingefügt durch Ziff. I der V vom 21. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 451).

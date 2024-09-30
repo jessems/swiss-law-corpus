@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/584"
 title: "Ordinanza del 9 ottobre 2019 sulle misure a sostegno della sicurezza delle minoranze bisognose di particolare protezione (OMSM)"
 short: "OMSM"
 lang: "it"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/584/20191101/it/xml/fedlex-data-admin-ch-eli-cc-2019-584-20191101-it-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/584/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2019-584-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle misure a sostegno della sicurezza delle minoranze bisognose d
 
 (OMSM)
 
-del 9 ottobre 2019 (Stato 1° novembre 2019)
+del 9 ottobre 2019 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -135,6 +135,8 @@ Nella decisione formale o nel contratto sono stabiliti segnatamente:
 
 <sup>1</sup> Le domande di aiuto finanziario devono essere presentate all’Ufficio federale di polizia (fedpol) al più tardi il 30 giugno dell’anno che precede l’inizio della misura da sostenere.
 
+<sup>1bis</sup> Se sussistono rischi imprevedibili in materia di sicurezza, le domande per misure di natura edile e tecnica di cui all’articolo 4 lettera a possono essere presentate in qualsiasi momento.[^6]
+
 <sup>2</sup>
 
 Le domande devono contenere:
@@ -198,3 +200,4 @@ La presente ordinanza entra in vigore il 1° novembre 2019.
 [^3]: RS 514.54
 [^4]: RS 616.1
 [^5]: RS 616.1
+[^6]: Introdotto dal n. I dell’O del 21 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 451).
