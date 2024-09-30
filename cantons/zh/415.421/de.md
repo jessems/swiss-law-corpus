@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.421"
 title: "Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2021-04-01"
-source: "https://zh.odat.ch/cc/415.421-112.html"
+version: "2024-10-01"
+source: "https://zh.odat.ch/cc/415.421-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22282"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ beschliesst:
 
 - a. das Institut für Volkswirtschaftslehre,
 - b. das Institut für Betriebswirtschaftslehre,
-- c. das Institut für Banking und Finance,
+- c. [^4] das Institut für Finance,
 - d. das Institut für Informatik.
 
 <sup>2</sup> Die Fakultät kann weitere Organisationseinheiten bilden.
@@ -131,7 +131,7 @@ beschliesst:
 - u. Festsetzung der Pflichtenhefte der ständigen und nicht ständigen Kommissionen,
 - v. Anstellung der Geschäftsführerin oder des Geschäftsführers des Dekanats.
 
-<sup>4</sup> Sie oder er erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss UniG, UniO und Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^4].
+<sup>4</sup> Sie oder er erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss UniG, UniO und Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^5].
 
 <sup>5</sup> Sie oder er ist zuständig für alle Angelegenheiten, die keinem anderen Organ übertragen sind.
 
@@ -421,10 +421,11 @@ Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über 
 
 ###### § 36 Inkrafttreten und Aufhebung bisherigen Rechts
 
-Dieses Organisationsreglement tritt unter Vorbehalt der Genehmigung[^5] durch die Erweiterte Universitätsleitung am 1. April 2021 in Kraft. Auf diesen Zeitpunkt wird das Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 12. Januar 2000 aufgehoben.
+Dieses Organisationsreglement tritt unter Vorbehalt der Genehmigung[^6] durch die Erweiterte Universitätsleitung am 1. April 2021 in Kraft. Auf diesen Zeitpunkt wird das Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 12. Januar 2000 aufgehoben.
 
 [^1]: OS 76, 73; Begründung siehe ABl 2021-02-12.
 [^2]: LS 415.11.
 [^3]: LS 415.111.
-[^4]: LS 415.21.
-[^5]: Von der Erweiterten Universitätsleitung am 2. Februar 2021 genehmigt.
+[^4]: Fassung gemäss B vom 29. Mai 2024 (OS 79, 340; ABl 2024-08-02). In Kraft seit 1. Oktober 2024.
+[^5]: LS 415.21.
+[^6]: Von der Erweiterten Universitätsleitung am 2. Februar 2021 genehmigt.
