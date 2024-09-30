@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.51"
 title: "Verordnung über die öffentliche Beurkundung und die Beglaubigung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/151.51/versions/2868/show_as_json"
+version: "2024-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/151.51/versions/3680/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14537"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die öffentliche Beurkundung und die Beglaubigung
 
-vom 02.11.2005 (Stand 01.01.2020)
+vom 02.11.2005 (Stand 01.10.2024)
 
 Die Regierung des Kantons St.Gallen
 
@@ -95,6 +95,8 @@ als Verordnung:[^2]
 <sup>2</sup> Steht der Ablauf im Voraus fest, kann die Versammlung in gleichzeitiger Anwesenheit der Teilnehmenden wie eine Vertragsbeurkundung durchgeführt werden.
 
 <sup>3</sup> Andernfalls hält die Urkundsperson den Ablauf in geeigneter Weise fest und erstellt gleichzeitig oder zu einem späteren Zeitpunkt die öffentliche Urkunde. Verlangt das materielle Recht die Mitunterzeichnung durch bestimmte Personen, holt die Urkundsperson deren Unterschriften ein, bevor sie selber unterschreibt.
+
+<sup>4</sup> Bei der Beurkundung von Beschlüssen einer virtuellen Generalversammlung[^4] oder Beschlüssen des obersten Leitungs- und Verwaltungsorgans, die mit elektronischen Mitteln ohne Tagungsort gefasst werden,[^5] gilt die Urkundsperson als zugegen im Sinn von Art. 23 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911[^6], wenn sie während der Beratung und Abstimmung zu den beurkundungsbedürftigen Beschlüssen in gleicher Weise wie die weiteren Teilnehmer über einen elektronischen Zugang an der virtuellen Generalversammlung oder der virtuellen Sitzung des obersten Leitungs- und Verwaltungsorgans teilnimmt.\*
 
 ###### Art. 8 Tatsachen und Rechtsverhältnisse
 
@@ -185,7 +187,7 @@ als Verordnung:[^2]
 
 ###### Art. 18a\* Elektronische Beglaubigung
 
-<sup>1</sup> Für elektronische Beglaubigungen nach Art. 35<sup>ter</sup> Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911/22. Juni 1942[^4] verwenden Urkundspersonen eine qualifizierte elektronische Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinn des Bundesgesetzes über die elektronische Signatur vom 18. März 2016[^5] beruht.
+<sup>1</sup> Für elektronische Beglaubigungen nach Art. 35<sup>ter</sup> Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911/22. Juni 1942[^7] verwenden Urkundspersonen eine qualifizierte elektronische Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinn des Bundesgesetzes über die elektronische Signatur vom 18. März 2016[^8] beruht.
 
 ###### Art. 18b\* Eintrag von Urkundspersonen in das Schweizerische Register der Urkundspersonen
 
@@ -197,13 +199,13 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Rechtsanwältin oder der Rechtsanwalt erstellt über die Urkunden, die bei ihr bzw. bei ihm im Zeitpunkt des Inkrafttretens dieses Erlasses vorhanden sind, innert zwei Jahren die Register nach Art. 6 Abs. 1 dieses Erlasses.
 
-###### Art. 20 [^6]
+###### Art. 20 [^9]
 
-###### Art. 21 [^7]
+###### Art. 21 [^10]
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Beglaubigung privater Unterschriften vom 15. Januar 1938[^8] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Beglaubigung privater Unterschriften vom 15. Januar 1938[^11] wird aufgehoben.
 
 ###### Art. 23 Vollzugsbeginn
 
@@ -216,6 +218,7 @@ nGS 40–67
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 40–67 | 02.11.2005 | 01.01.2006 |
+| Art. 7, Abs. 4 | eingefügt | 2024-033 | 03.09.2024 | 01.10.2024 |
 | Art. 18a | eingefügt | 2019-097 | 03.12.2019 | 01.01.2020 |
 | Art. 18b | eingefügt | 2019-097 | 03.12.2019 | 01.01.2020 |
 
@@ -226,12 +229,16 @@ nGS 40–67
 | 02.11.2005 | 01.01.2006 | Erlass | Grunderlass | 40–67 |
 | 03.12.2019 | 01.01.2020 | Art. 18a | eingefügt | 2019-097 |
 | 03.12.2019 | 01.01.2020 | Art. 18b | eingefügt | 2019-097 |
+| 03.09.2024 | 01.10.2024 | Art. 7, Abs. 4 | eingefügt | 2024-033 |
 
 [^1]: sGS 911.1.
 [^2]: In Vollzug ab 1. Januar 2006.
 [^3]: Art. 1 der Verordnung über die Amtsnotariate, sGS 911.21.
-[^4]: sGS 911.1.
-[^5]: SR 943.03.
-[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^8]: nGS 13–84
+[^4]: Art. 701d des Obligationenrechts vom 30. März 2011, SR 220.
+[^5]: Art. 713 Abs. 2 Ziff. 2 und Art. 781 Abs. 2 des Obligationenrechts vom 30. März 2011, SR 220.
+[^6]: sGS 911.1.
+[^7]: sGS 911.1.
+[^8]: SR 943.03.
+[^9]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: nGS 13–84
