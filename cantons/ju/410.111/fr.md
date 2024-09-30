@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/241920/fr"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/246909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -44,31 +44,39 @@ Art. 3 1 L'enfant d'âge scolaire arrivant dans le Canton est inséré dans le
 degré scolaire correspondant à son âge et, à l'école secondaire, dans le
 niveau et l'option qui lui sont le plus favorables, compte tenu de sa scolarité
 antérieure.
-2 Il a droit à un enseignement d'appui de français lorsqu'il est de langue
+2
 
-maternelle étrangère.
+Il a droit à un enseignement d'appui de français lorsque sa langue
+maternelle n'est pas le français.83)
 3
 
 Durant une année scolaire pleine, exceptionnellement deux, les règles
 ordinaires de promotion peuvent être suspendues s'il apparaît qu'une nonpromotion ne sert pas le processus d'intégration en cours.
+abis) Structure
+pour allophones
+
+Art. 3a84) Le département auquel est rattaché le Service de l’enseignement
+(ci-après : "le Département") peut créer une structure pour allophones
+proposant un enseignement intensif du français sous une forme
+interdisciplinaire.
+1
+
+410.111
+
 b) Maintien de la
 culture d'origine
 
 Art. 4 1 Le Service de l'enseignement collabore avec les autorités scolaires
 étrangères qui organisent des cours de langue et de culture pour leurs
 ressortissants résidant dans le Canton.
-
-1
-
-410.111
 2 Il prend les mesures propres à favoriser la meilleure intégration possible de
 
 ces cours dans l'horaire scolaire des élèves concernés.
-3 Les cours reconnus par le Département de l'Education (dénommé ci-après
+3 Les cours reconnus par le Département sont réputés partie intégrante de
 
-: "Département") sont réputés partie intégrante de l'activité scolaire officielle.
-En particulier, ils sont couverts par l'assurance des élèves et les résultats
-obtenus par ces derniers figurent dans leur bulletin scolaire.
+l'activité scolaire officielle. En particulier, ils sont couverts par l'assurance des
+élèves et les résultats obtenus par ces derniers figurent dans leur bulletin
+scolaire.83)
 4
 
 Les communes mettent gratuitement à disposition les locaux et les
@@ -90,10 +98,9 @@ l'école publique à
 l'enseignement
 privé
 
-Art. 8 Les parents qui entendent donner ou faire donner à leur enfant un
-enseignement privé, conformément à la législation sur l'enseignement privé,
-communiquent leur décision par écrit au directeur ou, à défaut, à la
-commission d'école, à l'intention du conseiller pédagogique.
+Art. 883) Le passage de l’école publique à l’enseignement privé est réglé par
+la loi du 10 mai 1984 sur l’enseignement privé86) et l’ordonnance du
+18 décembre 1984 portant exécution de la loi sur l’enseignement privé87).
 Art. 9 et 1051)
 
 Début de la
@@ -106,6 +113,9 @@ générale
 Art. 1152) 1 L'âge d'entrée à l'école obligatoire est fixé à quatre ans révolus
 au 31 juillet.
 
+2
+
+410.111
 b) Dérogation
 
 2 Les parents peuvent demander le report d'un an de l'entrée en scolarité
@@ -115,10 +125,6 @@ obligatoire de leur enfant.
 
 anticipation de l'entrée en scolarité lorsque le changement de système
 scolaire aurait pour conséquence la répétition d'une classe.
-
-2
-
-410.111
 c) Procédure
 
 4 Ils adressent à cet effet une demande écrite au Service de l'enseignement
@@ -158,10 +164,15 @@ scolaire que celui de leur résidence.82)
 2. Procédure de
 reconnaissance
 
-Art. 14 1 Préalablement à l'organisation ou à la mise en œuvre du transport,
-la commission d'école du cercle scolaire dépose une demande de
-reconnaissance auprès du Service des transports et de l'énergie.37)
-2 Ce dernier reconnaît les transports scolaires qui remplissent les conditions
+Art. 1483) 1 Préalablement à l'organisation ou à la mise en œuvre du
+transport, la commission du cercle scolaire dépose une demande de
+reconnaissance auprès de la Section de la mobilité et des transports du
+Service du développement territorial.
+
+3
+
+410.111
+2 Celle-ci reconnaît les transports scolaires qui remplissent les conditions
 
 fixées aux articles 15 à 17.
 3. Nécessité du
@@ -171,9 +182,6 @@ Art. 15 1 La reconnaissance ne peut intervenir que pour les transports
 justifiés par la longueur ou le caractère particulièrement dangereux du trajet
 ou en raison d'autres circonstances.
 
-3
-
-410.111
 a) Longueur du
 trajet
 
@@ -229,16 +237,15 @@ leur domicile à l'arrêt le plus proche de l'école.
 
 Un transport d'élèves de l'école enfantine ou primaire reconnu peut
 également transporter des élèves de l'école secondaire.
+
+4
+
+410.111
 4
 
 Le Service de l'enseignement détermine les lieux à partir desquels les
 transports scolaires sont reconnus. Il peut délimiter le nombre des courses
 hebdomadaires admises.3)
-
-4
-
-410.111
-
 6. Indemnités de
 repas
 
@@ -250,6 +257,9 @@ de repas peut être versée aux parents.
 
 est fixée par le Département. Ce dernier édicte les prescriptions nécessaires
 à ce sujet.
+3 Pour les cercles scolaires gérant un restaurant scolaire, le versement de
+
+l'indemnité est lié à la consommation des repas dans ledit restaurant. 84)
 7. Administration
 et financement
 des transports
@@ -261,8 +271,7 @@ a) Organe
 responsable
 
 Art. 19 1 La commission du cercle scolaire est responsable de l'organisation
-des transports scolaires. Elle peut charger le directeur de l'école d'en assurer
-l'administration.
+des transports scolaires.83)
 
 b) Financement
 
@@ -299,6 +308,9 @@ les compléter et qui permettent, grâce à leur contenu, de suivre
 l'enseignement prévu par les plans d'études, de même que les fournitures
 scolaires, les cahiers et autres documents servant à recueillir les productions
 des élèves.
+5
+
+410.111
 
 Contributions
 pour certaines
@@ -311,9 +323,6 @@ Art. 23 1 Sans qu'il y ait entorse au principe de la gratuité, les communes ou
 circonstances suivantes :
 1. pour les frais de déplacement, de repas et d'hébergement lors des
 courses d'école, camps ou voyages d'étude;
-5
-
-410.111
 2. pour la participation à des spectacles, conférences et concerts organisés
 dans le cadre scolaire;
 3. pour des frais de denrées servant à la confection des repas dans
@@ -350,28 +359,29 @@ cercle scolaire
 
 Art. 2543) 1 Le Service de l'enseignement peut autoriser ou contraindre un
 élève à fréquenter l'école d'un autre cercle scolaire que celui de sa résidence
-habituelle, si cette mesure est de nature à favoriser notablement ses chances
-scolaires, à réduire sensiblement le chemin à parcourir ou si cela est justifié
-par des motifs importants d'ordre familial pour l'élève.
+habituelle, si cette mesure est de nature à faciliter l'organisation scolaire, à
+favoriser notablement ses chances scolaires, à réduire sensiblement le
+chemin à parcourir ou si cela est justifié par des motifs importants d'ordre
+familial pour l'élève.83)
 2 Le Service de l'enseignement statue sur requête du représentant légal de
 
-l'enfant, du directeur de l'école ou de l'Autorité de protection de l'enfant et de
-l'adulte. Il requiert l'avis des autorités scolaires concernées.54)
+l'enfant, de la direction de l'école ou de l'Autorité de protection de l'enfant et
+de l'adulte. Il requiert l'avis des autorités communales concernées.83)
 3 Lorsque la demande est fondée sur des motifs importants d'ordre familial
 
 pour l'élève, il est tenu compte des possibilités de prise en charge des élèves
 hors du cadre scolaire.
-4 Le transfert dans un autre cercle scolaire à titre de sanction disciplinaire
-
-(art. 83, al. 1, lettre d, LS) ou nécessité par le bon fonctionnement du cercle
-est décidé par le Service de l'enseignement, après consultation des parents
-et des autorités scolaires locales concernées et sur préavis du conseiller
-pédagogique et du psychologue scolaire.
-5 Le cercle d'accueil est lié par la décision du Service de l'enseignement.
 
 6
 
 410.111
+4 Le déplacement dans un autre cercle scolaire à titre de sanction disciplinaire
+
+(art. 83, al. 1, lettre g, de la loi sur l'école obligatoire9)) ou nécessité par le bon
+fonctionnement du cercle est décidé par le Service de l'enseignement, après
+consultation des parents et des autorités communales concernées et sur
+préavis de la direction et du psychologue scolaire.83)
+5 Le cercle d'accueil est lié par la décision du Service de l'enseignement.
 
 TITRE DEUXIEME : Structure de l'école
 CHAPITRE PREMIER : Degré primaire52)
@@ -386,9 +396,10 @@ couvre les quatre années scolaires suivantes.
 en quatre parties de deux ans : première et deuxième années, troisième et
 quatrième années, cinquième et sixième années, septième et huitième
 années primaires.
-3 Le Département, le Service de l'enseignement, les commissions d'école et
+3
 
-les enseignants appliquent ce principe dans le cadre de leurs compétences.
+Le Département, le Service de l'enseignement, les directions et les
+enseignants appliquent ce principe dans le cadre de leurs compétences. 83)
 Enseignement
 obligatoire à
 l'école primaire
@@ -402,55 +413,40 @@ Art. 28 1 Le programme de l'enseignement peut comporter une offre de cours
 facultatifs destinée à l'ensemble des élèves du degré primaire et permettant
 notamment de compléter les apprentissages scolaires et de développer des
 compétences dans les domaines culturels, sportifs, artistiques ainsi que des
-aptitudes manuelles.52)
-2 Le cercle scolaire dispose à cet effet d'un crédit maximal équivalant à une
+aptitudes manuelles.
+2 Le cas échéant, la direction utilise les ressources de l’enveloppe de leçons.
 
-leçon hebdomadaire par classe du cercle, mais au minimum quatre leçons.
 Les cours facultatifs sont organisés en procédant au regroupement d'élèves
-de classes et de degrés différents.
-3
+de classes et de degrés différents.83)
+3 L’organisation de cours facultatifs est soumise à la ratification du Service de
 
-L'enseignement facultatif peut être dispensé de manière concentrée et
-irrégulière au cours de l'année scolaire.
-4 L'organisation de cours facultatifs est soumise à la ratification du Service de
-
-l'enseignement.
-Répartition des
-classes au degré
-primaire
-
-Art. 2952) La commission d'école attribue l'enseignement des classes au
-degré primaire entre les enseignants après avoir consulté ces derniers. Elle
-assure une certaine mobilité dans l'attribution des années et, le cas échéant,
-des disciplines d'enseignement (enseignement partagé).
+l’enseignement.83)
+4 …85)
 
 7
 
 410.111
 
-Principe,
-enseignement
-par un seul
-titulaire (art. 15,
-al. 1, LS)
+Répartition des
+classes au degré
+primaire
 
-Art. 3043)52) En règle générale, chaque classe au degré primaire est confiée
-à un seul enseignant qui en assume la responsabilité administrative et
+Art. 2983) La direction attribue l'enseignement des classes au degré primaire
+aux enseignants après les avoir consultés. Elle assure une certaine mobilité
+dans l'attribution des années et, le cas échéant, des disciplines
+d'enseignement (enseignement partagé).
+Art. 3085)
+
+Enseignement
+partagé
+a) Principes
+
+Art. 3183) La responsabilité administrative et pédagogique d'une classe au
+degré primaire peut être confiée à un ou deux enseignants. Dans ce dernier
+cas, la cohérence et la continuité de l'action pédagogique doivent être
+assurées. En cas de besoin, la direction requiert l’avis du conseiller
 pédagogique.
 
-Exception,
-enseignement
-partagé (art. 15,
-al. 3, LS)
-a) Autorisation
-
-Art. 31 1 La conduite d'une classe au degré primaire par deux enseignants
-peut toutefois être autorisée dans la mesure où la cohérence et la continuité
-de l'action pédagogique sont assurées.52)
-2 Le Service de l'enseignement est compétent pour autoriser l'enseignement
-
-dans une même classe par deux titulaires. Il décide sur proposition de la
-commission d'école et après avoir pris l'avis du conseiller pédagogique.
 b) Engagement
 commun des
 deux
@@ -475,36 +471,15 @@ dans
 l'enseignement
 partagé
 
-Art. 34 1 Lorsque des difficultés relatives à l'unité pédagogique surviennent
-dans la conduite d'une classe par deux enseignants, le conseiller
-pédagogique tente de les aplanir.
-2 Si ces difficultés subsistent, le Service de l'enseignement peut, après avoir
-
-pris l'avis de la commission d'école concernée, rapporter sa décision
-d'autorisation d'enseignement partagé pour la fin de la période administrative
-en cours. La commission d'école dénonce les rapports de service des
-enseignants concernés pour ce moment-là.
-e) Démission de
-l'un des
-enseignants
-
-Art. 35 1 En cas de démission de l'un des deux enseignants, la place vacante
-est offerte en priorité et sans mise au concours à l'enseignant restant.
+Art. 3483) 1 Lorsque la responsabilité d'une classe est confiée à deux
+enseignants, la direction intervient si des difficultés relatives à l'unité
+pédagogique surviennent. Elle peut requérir l’appui du conseiller
+pédagogique.
 2
 
-Si l'enseignant restant le souhaite, la commission d'école s'efforce de
-maintenir l'enseignement partagé, conformément aux articles 31 à 33. Une
-nouvelle décision du Service de l'enseignement est nécessaire.
-
-8
-
-410.111
-3
-
-Si l'enseignement partagé ne peut être maintenu ou n'obtient pas
-l'autorisation du Service de l'enseignement, les rapports de service de
-l'enseignant restant sont dénoncés et le poste à plein temps est mis au
-concours.
+Si ces difficultés subsistent, la direction peut rapporter sa décision
+d'enseignement partagé pour la fin de l’année scolaire.
+Art. 3585)
 Nombre
 d'intervenants
 par classe
@@ -514,6 +489,11 @@ classe. Il édicte les directives à ce sujet.
 2 Les articles 32 et 33 s'appliquent à tous les intervenants. Le titulaire de la
 
 classe est garant de la cohérence et de la continuité de l'action pédagogique.
+
+8
+
+410.111
+
 Huitième année,
 orientation,
 observation (art.
@@ -553,11 +533,6 @@ année.52)
 
 Les écoles et les parents peuvent solliciter la collaboration du Centre
 d'orientation scolaire et professionnelle et de psychologie scolaire.
-
-9
-
-410.111
-
 CHAPITRE II : Degré secondaire52)
 Classe et
 module,
@@ -573,19 +548,23 @@ restriction au degré d'hétérogénéité des classes.
 des cours à niveaux. Il constitue le groupement à l'intérieur duquel les élèves
 vivent l'essentiel des contacts avec leurs pairs. Les tâches éducatives et
 administratives de l'école s'exercent essentiellement au sein du module.
+
+9
+
+410.111
+
 Cours communs
 (art. 21 et 22, al.
 3, LS)
 
-Art. 40 1 L'éducation générale et sociale, l'histoire biblique et religieuse,
-l'éducation physique, l'éducation musicale, l'éducation visuelle et l'économie
-familiale sont enseignées en cours communs, sans distinction de niveau et
-d'option.
+Art. 4083) 1 L’éducation générale et sociale, l’éducation physique, l’éducation
+musicale, l’éducation visuelle et l’économie familiale sont enseignées en
+cours communs, sans distinction de niveau et d’option.
+L’enseignement des sciences naturelles et humaines (histoire et
+géographie) est dispensé en cours communs au degré neuf et dans le cadre
+des options aux degrés dix et onze.
 2
 
-L'enseignement des sciences naturelles et humaines (histoire et
-géographie) est dispensé en cours communs au degré sept et dans le cadre
-des options aux degrés huit et neuf.
 Cours séparés
 (art. 22 LS)
 1. Cours à
@@ -615,27 +594,23 @@ sixième année primaire, selon les proportions générales suivantes pour
 l'ensemble du Canton : 40 % au niveau A, 35 % au niveau B et 25 % au
 niveau C.
 
-d) Constitution
-des groupes
-pour
-l'enseignement à
-niveaux
-(art. 24 LS)
-
-Art. 44 1 Les élèves d'un module sont en principe répartis en trois groupes
-pour les enseignements à niveaux.
-
 2 L'élève accède aux cours à niveaux pour lesquels il a les aptitudes et les
 
 connaissances nécessaires.
 
-10
+d) Constitution
+Art. 44 1 Les élèves d'un module sont en principe répartis en trois groupes
+des groupes
+pour les enseignements à niveaux.
+pour
+l'enseignement à
+2 Sous réserve de l’approbation du Service de l’enseignement, les élèves sont
+niveaux
+(art. 24 LS)
+répartis en deux groupes pour les enseignements à niveau lorsque l’on peut
 
-410.111
-2 Lorsque l'on peut prévoir que l'effectif des élèves d'un module sera inférieur
-
-à trente pour les trois ans de la durée du cycle secondaire, les élèves sont
-répartis en deux groupes pour les enseignements à niveaux.
+prévoir que l’effectif des élèves d’un module sera inférieur à trente pour les
+trois ans de la durée du cycle secondaire.83)
 2. Cours à option
 (art. 22, al. 3, LS)
 
@@ -649,10 +624,12 @@ l'option 2 caractérisée principalement par un enseignement renforcé
 des disciplines scientifiques;
 c)
 l'option 3 caractérisée par des langues modernes;
-63)68)
-d)
-l'option 4 caractérisée par l'enseignement d'activités créatrices et
+d)63)68) l'option 4 caractérisée par l'enseignement d'activités créatrices et
 techniques.
+
+10
+
+410.111
 2 L'enseignement d'une deuxième langue étrangère fait partie du programme
 
 des options 1, 2 et 3.
@@ -665,36 +642,23 @@ et 3 et 4, d'autre part.63)68)
 facultatifs
 (art. 23 LS)
 
-Art. 46 1 Les écoles secondaires offrent aux élèves un choix de cours
-facultatifs dans des activités culturelles, éducatives et sportives, à l'exclusion
-de disciplines inscrites comme telles au plan d'études (cours communs, à
-niveaux ou à option).
-2 A cet effet, les écoles disposent d'un crédit-cadre maximal équivalant à une
+Art. 4683) 1 Le programme de l'enseignement peut comporter une offre de
+cours facultatifs destinée à l'ensemble des élèves du degré secondaire et
+permettant notamment de compléter les apprentissages scolaires et de
+développer des compétences dans les domaines culturels, sportifs,
+artistiques ainsi que des aptitudes manuelles.
+2 Le cas échéant, la direction utilise les ressources de l’enveloppe de leçons.
 
-leçon hebdomadaire par classe, mais au minimum huit leçons.
+Les cours facultatifs sont organisés en procédant au regroupement d'élèves
+de classes et de degrés différents.
 3
 
 L'enseignement facultatif peut être dispensé de manière concentrée et
 irrégulière au cours de l'année scolaire.
-4 Les cours facultatifs sont organisés en procédant au regroupement d'élèves
+4 L’organisation de cours facultatifs est soumise à la ratification du Service de
 
-de classes, voire de degrés différents.
-5 L'organisation de cours facultatifs est soumise à la ratification du Service de
-
-l'enseignement.
-4. Enseignement
-du grec ancien
-
-Art. 47 1 Un enseignement du grec ancien est offert à l'école secondaire en
-dehors des options.
-2 Le Service de l'enseignement organise la collaboration entre les écoles afin
-
-d'assurer cette offre.
-
-11
-
-410.111
-
+l’enseignement.
+Art. 4785)
 Orientation
 continue
 a) Information
@@ -714,26 +678,31 @@ terme d'un semestre.77)
 3 Les conditions et modalités d'organisation des cours d'appui sont définies
 
 par le Département. Le directeur est chargé de leur organisation.
+
+11
+
+410.111
+
 CHAPITRE III : Prolongation de la scolarité
-10ème année
+12ème année
 dans le cadre du
 programme
 secondaire
 (art. 25 et 26 LS)
 
-Art. 50 1 L'élève qui a accompli neuf années de scolarité obligatoire à l'issue
-du huitième degré peut, sur simple demande de ses parents, compléter sa
-formation dans une classe du degré neuf de l'école secondaire. L'accès aux
-cours à niveaux et aux options est réglé selon les dispositions ordinaires.
-2 L'élève qui termine sa scolarité au degré neuf dans des cours à niveaux et
+Art. 50 1 L’élève qui a accompli onze années de scolarité obligatoire à l’issue
+du dixième degré peut, sur simple demande de ses parents, compléter sa
+formation dans une classe du degré onze. L’accès aux cours à niveaux et
+aux options est réglé selon les dispositions ordinaires.83)
+2 L’élève qui termine sa scolarité au degré onze dans des cours à niveaux et
 
-dans une option ne l'autorisant pas à accéder à la formation professionnelle
+dans une option ne l’autorisant pas à accéder à la formation professionnelle
 ou aux études auxquelles il aspire peut demander à accomplir une seconde
-fois le programme de neuvième année. Le conseiller pédagogique décide sur
-la base des résultats scolaires obtenus, de l'avis du directeur et de celui du
-conseiller d'orientation. Si les circonstances le justifient, le Service de
-l'enseignement peut accorder la même possibilité à un élève qui a effectué le
-degré neuf en vertu de l'alinéa 1.
+fois le programme de onzième année. Le Service de l’enseignement décide
+sur la base des résultats scolaires obtenus, de l’avis de la direction et de celui
+du conseiller d’orientation. Si les circonstances le justifient, le Service de
+l’enseignement peut accorder la même possibilité à un élève qui a effectué
+le degré onze en vertu de l’alinéa 1.83)
 3 Le Département arrête les dispositions de détail nécessaires.
 
 Dixième année
@@ -746,27 +715,7 @@ une classe du degré 9 dans une école d'un autre canton.
 2 Le Département règle les conditions et les modalités relatives à l'admission
 
 dans une dixième année linguistique.
-
-12
-
-410.111
-
-Classe d'accueil
-et de transition
-pour allophones
-
-Art. 51a44) 1 Le Département peut créer une classe d'accueil et de transition
-destinée aux élèves allophones des degrés 8 et 9 ou effectuant une dixième
-ou une onzième année scolaire. Cette classe propose un enseignement
-intensif du français sous une forme interdisciplinaire, une mise à niveau des
-mathématiques, une sensibilisation à l'environnement, des activités
-culturelles, manuelles et d'éducation physique. Elle vise à permettre aux
-élèves d'entreprendre une formation dans une filière du degré secondaire II.
-2
-
-Le Département arrête les conditions et les modalités relatives à
-l'admission, ainsi que le programme de la classe d'accueil et de transition
-pour allophones.
+Art. 51a85)
 Mesures de
 préparation à
 la formation
@@ -785,6 +734,11 @@ professionnelle.
 
 Ces mesures sont soumises à la législation sur l'enseignement et la
 formation des niveaux secondaire II et tertiaire.
+
+12
+
+410.111
+
 CHAPITRE IV : Mesures d'aides régulières82)
 SECTION 1 : Définitions et règles générales
 Art. 5281)
@@ -802,10 +756,6 @@ profit la classe ordinaire ou
 c) a été empêché de fréquenter l'école durant plusieurs semaines en raison
 de maladie ou d'hospitalisation.
 2 En règle générale, cet enseignement ne doit pas dépasser trois mois.
-
-13
-
-410.111
 
 Enseignement
 d'appui intégré
@@ -834,31 +784,73 @@ Art. 60 et 6181)
 SECTION 3 : …81)
 Art. 62 à 6581)
 SECTION 4 : …81)
+
+13
+
+410.111
+
 Art. 66 et 6781)
 Art. 6857)
 CHAPITRE V : …81)
 Art. 69 à 8181)
+TITRE TROISIEME : Fonctionnement général de l'école
+CHAPITRE PREMIER : Locaux et installations scolaires
+Locaux scolaires
+(art. 43 LS)
+a) Accès et
+usage des
+locaux scolaires
+
+Art. 8283) 1 L'accès aux classes, salles de cours ou autres emplacements où
+est dispensé l'enseignement est réservé exclusivement aux élèves, au
+personnel enseignant, à la direction et aux autres personnes dûment
+légitimées (conseiller pédagogique, médecin scolaire, etc.).
+2
+
+La direction peut interdire l'accès aux bâtiments scolaires et autres
+installations, ainsi qu'à leurs dépendances, à toute personne qui dérange
+l'enseignement ou menace la tranquillité ou la sécurité des usagers.
+3 En dehors des heures d’enseignement, la commune peut autoriser l’usage
+
+des locaux scolaires pour des activités sportives ou culturelles. Elle demande
+le préavis de la direction.
+4 Sauf cas particuliers, la commune met gratuitement à disposition, en dehors
+
+des heures d'utilisation, les locaux scolaires subventionnés notamment pour
+les besoins suivants :
+a) réunions convoquées par le Département;
+b) cours de perfectionnement et de formation continue organisés par la HEP
+ou sous la responsabilité de celle-ci;
+c) cours de l'Office des sports;
+d) cours de formation subventionnés par l'Etat, en particulier ceux de
+l'Université populaire et de l'Ecole jurassienne et Conservatoire de
+musique.
+b) Transformation des locaux
+scolaires
+
+Art. 82a84) Le Département doit être informé préalablement de tous les
+travaux de transformation touchant des bâtiments ou équipements scolaires.
 
 14
 
 410.111
 
-TITRE TROISIEME : Fonctionnement général de l'école
-CHAPITRE PREMIER : Locaux et installations scolaires
-Accès aux
-bâtiments et
+c) Besoins en
 locaux scolaires
-(art. 43 LS)
 
-Art. 82 1 L'accès aux classes, salles de cours ou autres emplacements où
-est dispensé l'enseignement est réservé exclusivement aux élèves, au
-personnel enseignant et aux autres personnes dûment légitimées (conseiller
-pédagogique, médecin scolaire, etc.).
-2 La commission d'école peut interdire l'accès aux bâtiments scolaires et
+Art. 82b84) Les communes, d’entente avec le Service de l’enseignement et
+les directions, planifient et mettent à disposition des écoles les locaux,
+installations, espaces, équipements et mobiliers nécessaires à
+l’accomplissement de leur mission.
 
-autres installations, ainsi qu'à leurs dépendances, à toute personne qui
-dérange l'enseignement ou menace la tranquillité ou la sécurité des usagers.
-En cas d'urgence, le directeur peut prendre les mesures qui s'imposent.
+d) Etat des
+locaux scolaires
+
+Art. 82c84) 1 La direction contrôle régulièrement si les locaux scolaires sont
+adaptés aux élèves et répondent aux normes usuelles de sécurité et
+d’hygiène. Elle peut solliciter la collaboration du Service de l’économie.
+2 Elle signale toute insuffisance à la commission du cercle scolaire.
+
 CHAPITRE II : Temps scolaire et congés spéciaux
 Année scolaire,
 semestres (art.
@@ -891,8 +883,8 @@ secondaire.
 Art. 87 et 8845)
 
 Durée des
-leçons
-(art. 48 LS)
+leçons (art. 48
+LS)
 
 Art. 89 La durée d'une leçon est de quarante-cinq minutes.
 
@@ -911,24 +903,22 @@ autre qu'en leçons de quarante-cinq minutes et de répartir le temps imparti à
 chaque discipline scolaire selon une autre articulation que celle fixée dans la
 grille horaire hebdomadaire.
 1bis …69)
-2 L'enseignant ou le groupe d'enseignants concernés informent le directeur
+2 L'enseignant ou le groupe d'enseignants concernés informent la direction
 
-de leur intention. Ce dernier peut prendre l'avis du conseiller pédagogique.
+de leur intention. Celle-ci peut prendre l'avis du conseiller pédagogique.83)
 3
 
-L'autorisation est accordée pour autant que le nouveau découpage ne
-touche pas l'horaire personnel des enseignants non concernés et que le
-nombre de leçons par discipline inscrit à la grille horaire soit respecté au
-terme de quatre semaines.
-4 A l'école primaire, chaque enseignant établit le décompte des heures dans
+La direction autorise un découpage particulier pour autant que ce
+découpage ne touche pas l'horaire personnel des enseignants non
+concernés et que le nombre de leçons par discipline inscrit à la grille horaire
+soit respecté.83)
+4 A l’école primaire, chaque enseignant établit le décompte des heures dans
 
-le journal de classe. A l'école secondaire, le décompte est remis au directeur
-de l'école.
-5
+le journal de classe. A l’école secondaire, le décompte est remis au directeur
+de l’école.83)
+5 La direction veille à ce que l'application de la présente disposition ne nuise
 
-Le conseiller pédagogique encourage l'application de la présente
-disposition pour autant que la qualité de l'enseignement soit garantie. Il peut
-toutefois limiter certaines pratiques.
+pas à la qualité de l'enseignement.83)
 Autres formes
 d'enseignement
 
@@ -943,274 +933,120 @@ une école ou une
 classe (art. 48
 LS)
 
-Art. 92 1 Sous réserve que l'activité scolaire s'étende sur cent quatre-vingtcinq jours au moins, la commission d'école peut octroyer des congés
-exceptionnels de quatre demi-journées au maximum par année scolaire à
-une classe ou à l'école entière si les circonstances locales le justifient. Le
-congé ne peut excéder un jour à la fois.
-2 L'octroi d'un congé pour un autre motif ou pour une durée supérieure à un
-
-jour, ainsi que l'octroi d'un congé à plusieurs écoles ou à l'ensemble des
-écoles du Canton, relève du Département.
+Art. 92 1 Sous réserve que l’activité scolaire s’étende sur cent quatre-vingtcinq jours, la commission du cercle scolaire peut octroyer des congés
+exceptionnels :
+a) de deux demi-journées au maximum par année scolaire à une classe ou
+à l’école pour des formations internes;
+b) de quatre demi-journées au maximum par année scolaire à une classe ou
+à l’école entière si les circonstances locales le justifient; un congé ne peut
+pas excéder un jour à la fois; les commissions des cercles scolaires
+secondaires se coordonnent avec celles des cercles scolaires primaires
+de provenance de leurs élèves pour accorder les mêmes congés; à défaut
+d’accord, le Service de l’enseignement décide.83)
 
 16
 
 410.111
+2 L'octroi d'un congé pour un autre motif ou pour une durée supérieure à un
 
+jour, ainsi que l'octroi d'un congé à plusieurs écoles ou à l'ensemble des
+écoles du Canton, relève du Département.
 Congé spécial à
 un élève (art. 48
 LS)
 
 Art. 93 1 Chaque élève peut bénéficier, sans justification, de deux demijournées de congé au maximum par année scolaire. Les parents et l'élève
 pourvoient eux-mêmes au rattrapage des leçons manquées. Le Département
-arrête les directives nécessaires.43)
+arrête les directives nécessaires.
 1bis Un congé spécial peut être octroyé à un élève pour des motifs justifiés.44)
-2 La demande de congé doit être présentée par le représentant légal de
+2 Le représentant légal de l'élève doit présenter une demande de congé écrite
 
-l'élève, en principe un mois à l'avance, par écrit et motivée, au directeur ou à
-l'enseignant.
-3 La commission d'école, ou le directeur sur délégation de cette dernière, est
+et motivée à la direction, en principe un mois à l'avance.83)
+3 La direction est compétente pour octroyer les congés d'une durée allant
 
-compétente pour les congés jusqu'à cinq jours. Pour les congés excédant
-cette durée, la compétence est dévolue au Service de l'enseignement.
+jusqu'à cinq jours. Pour les congés excédant cette durée, la compétence est
+dévolue au Service de l'enseignement.83)
 Horaires
 harmonisés
 
-Art. 93a44) La commission d'école veille à l'harmonisation des horaires
-scolaires des élèves du cercle sur la base d'horaires-blocs à l'école enfantine
-et à l'école primaire. Le Département édicte les directives nécessaires.
+Art. 93a83) La commission du cercle scolaire et la direction veillent à
+l'harmonisation des horaires-blocs à l'école primaire avec les horaires des
+transports.
 CHAPITRE III : Effectif, ouverture, fermeture et composition des classes
 SECTION 1 : Principes et normes relatifs au nombre de classes et de
 modules du cercle scolaire36)
 
-Principes
-(art. 49 LS)
+Indicateurs
+statistiques
 
-Art. 9434) 1 Les commissions et syndicats scolaires veillent à ce que le cercle
-scolaire dispose du nombre de classes et de modules correspondant aux
-normes fixées dans le présent chapitre.
-2 Le nombre de classes et de modules d'une école est déterminé en fonction
+Art. 9483) 1 Le Service de l’enseignement fournit aux directions les tendances
+quant à l’évolution de l’effectif des élèves.
+2 Les directions établissent les statistiques nécessaires à la planification du
 
-respectivement de l'effectif probable des élèves de l'ensemble du cercle
-scolaire ou du degré scolaire. Le besoin en classes doit être planifié à moyen
-terme, sur une période de quatre années. Le Service de l'enseignement
-fournit aux communes et aux autorités des cercles scolaires les informations
-statistiques nécessaires à cet effet.41)
-Nombre de
-classes du cercle
+nombre de classes et de modules des écoles.
+Art. 9585)
+Art. 9642)
+Effectifs
+a) du cercle
 scolaire
-a) Généralités
 
-Art. 95 1 Le nombre de classes du cercle scolaire est déterminé par l'effectif
-probable des élèves des quatre années à venir.41)
-2 …42)
-3 Lorsque l'effectif probable comprend un nombre d'élèves pouvant donner
-
-lieu à un nombre variable de classes selon les articles ci-après, les
-dispositions sur l'ouverture et la fermeture de classes s'appliquent.
+Art. 9783) L’effectif d’un cercle scolaire ne peut être inférieur à 56 élèves.
 
 17
 
 410.111
-4 Les dimensions minimales des cercles scolaires sont définies aux articles
 
-217 à 219.
-Art. 9642)
-b) Ecole primaire
+b) des classes
+au degré
+primaire
 
-Art. 9741)65) 1 Le nombre de classes du cercle d'école primaire est déterminé
-selon le tableau suivant :
-Effectif probable des élèves du cercle
+Art. 9883) 1 L’effectif d’une classe de degré primaire ne peut être inférieur à
+12 élèves, ni supérieur à 25 élèves.
+2 Si l’effectif probable d’une classe est inférieur à 12 élèves ou supérieur à
 
-Nombre maximal de classes du
-cercle71)
-
-56 à 74
-
-4
-
-75 à 95
-
-5
-
-96 à 114
-
-6
-
-115 à 137
-
-7
-
-138 à 160
-
-8
-
-161 à 189
-
-9
-
-190 à 210
-
-10
-
-211 à 231
-
-11
-
-232 à 252
-
-12
-
-2 Dès douze classes, le nombre de classes au tableau ci-dessus progresse
-
-d'une unité par tranche entamée ou entière de dix-neuf élèves, conformément
-à l'annexe.
-c) Ecole
+25 élèves, la direction soumet l’organisation générale des classes au Service
+de l’enseignement qui peut accorder une dérogation.
+c) des modules
+au degré
 secondaire
 
-Art. 9834) 1 Pour chaque degré du cercle scolaire secondaire, l'enseignement
-est organisé, en fonction de l'effectif des élèves, par modules de deux ou trois
-classes selon le tableau suivant :
-Effectif probable des élèves
-du degré considéré
-
-Nombre de modules du cercle
-pour le degré considéré
-
-jusqu'à 51
-
-1
-
-52 à 102
-
-2
-
-103 à 153
-
+Pour chaque degré du cercle scolaire secondaire, l’enseignement est
+organisé, en fonction de l’effectif des élèves, en un ou plusieurs modules de
+deux ou trois classes.
 3
 
-154 à 204
+4 Un module est composé au minimum de deux classes.
+5 En principe, un module de deux classes comprend au maximum 46 élèves
 
-4
-
-205 à 255
-
-5
-
-plus de 255
-
-6
-18
-
-410.111
-2 En principe, l'effectif d'un module de deux classes comprend au maximum
-
-quarante-six élèves et celui d'un module de trois classes cinquante et un
-élèves.
-3
-
-Le Département arrête chaque année l'organisation de détail de
-l'enseignement par modules pour chaque cercle, après avoir entendu les
-autorités scolaires locales.
-4
-
-Sous réserve de fluctuations importantes dans l'effectif des élèves,
-l'organisation de l'enseignement par modules arrêtée dans le cercle scolaire
-au début du septième degré est valable pour les trois années du cycle
+et un module de trois classes au maximum 51 élèves.
+Sous réserve de fluctuations importantes dans l’effectif des élèves,
+l’organisation de l’enseignement par modules arrêtée dans le cercle scolaire
+au début du neuvième degré est valable pour les trois années du cycle
 secondaire.
+6
+
 Art. 9981)
 SECTION 2 : Ouverture et fermeture de classes
-Procédure
-(art. 49 LS)
-
-Art. 100 1 Les démarches des communes ou des syndicats scolaires tendant
-à l'ouverture et à la fermeture de classes doivent être portées à la
-connaissance du Département six mois au moins avant l'entrée en vigueur
-possible de ces mesures. Les cas exceptionnels demeurent réservés.
-2 Les demandes et les décisions relatives à l'ouverture et à la fermeture de
-
-classes sont étayées par une analyse des effectifs de l'école et des
-perspectives d'admission à moyen terme (quatre années).41)
-3
-
-Avant toute demande et toute décision d'ouverture et de fermeture de
-classe, l'ensemble des possibilités d'aménagement tendant à améliorer l'offre
-d'enseignement au sein même du cercle scolaire doivent être examinées.
-Ouverture de
-classes
-(art. 49 LS)
-
-Art. 101 1 Le Département autorise l'ouverture d'une nouvelle classe lorsqu'il
-apparaît qu'un cercle scolaire aura un effectif total qui le situe durablement
-dans les limites admises pour un nombre de classes supérieur.
-2 En principe, le Département communique sa décision au moins trois mois
-
-avant l'entrée en vigueur de cette dernière.
-3
-
-Le Département peut autoriser une ouverture de classe provisoire afin
-d'absorber des surcroîts d'effectifs momentanés ou lorsque la répartition des
-élèves par classes d'un ou de deux degrés n'est pas possible. L'engagement
-de l'enseignant s'effectue alors sur la base d'un contrat de droit
-administratif.41)
-
-19
-
-410.111
-4 Lorsque, pour des raisons impérieuses, l'ouverture d'une nouvelle classe
-
-n'est pas possible (manque de locaux, pénurie d'enseignants), le Service de
-l'enseignement autorise l'enseignement en sections de classe ou sous forme
-de co-enseignement.41)
-Fermeture de
-classes
-(art. 49 LS)
-
-Art. 102 1 Le Département autorise la fermeture d'une classe lorsqu'il
-apparaît que les effectifs du cercle scolaire se situeront durablement en
-dessous des normes correspondant au nombre actuel de classes et dans les
-normes qui prévalent pour un nombre de classes inférieur.
-2 Sauf cas particulier, le Département communique sa décision au moins trois
-
-mois avant l'entrée en vigueur de cette dernière.
-3
-
-Le Département peut surseoir à une fermeture de classe lorsque la
-répartition des élèves par classes d'un ou de deux degrés n'est pas
-possible.41)
-4 Lorsque des raisons particulières le justifient, telles que l'impossibilité de
-
-procéder immédiatement à un regroupement scolaire ou la nécessité de tenir
-compte d'une situation difficile pour un enseignant dont l'emploi serait
-supprimé, le Département peut surseoir à la fermeture d'une classe pour une
-durée maximale de deux ans à partir du moment où la fermeture devrait
-normalement être ordonnée.42)
-Ouverture et
-Art. 103 1 Lorsqu'une commune ou une autorité scolaire n'a pas donné suite
-fermeture de
-à l'invitation du Département d'ouvrir ou de fermer une classe, ce dernier
-classe
-ordonnées par le ordonne lui-même la mesure en question.
-Département
-(art. 49, al. 2, LS) 2 Sauf cas particulier, il communique sa décision au moins trois mois avant
-
-l'entrée en vigueur de la mesure.
-3 L'article 102, alinéa 3, s'applique également en cas de fermeture.
-
+Art. 100 à 10385)
 SECTION 3 : Formation et composition des classes
 Formation des
 unités et
 organisation de
 l'enseignement
 
-Art. 104 1 La commission d'école arrête, sur proposition du directeur et sous
-réserve de ratification par le Service de l'enseignement, la formation des
-classes, sections de classe, groupes d'enseignement à niveaux, à option et
-des cours facultatifs.
-2 L'enseignement est organisé conformément aux dispositions de la présente
+Art. 10483) 1 La direction arrête la formation des classes, sections de classe,
+groupes d'enseignement à niveaux et à option, ainsi que l'organisation des
+devoirs accompagnés et des cours facultatifs dans la limite de l’enveloppe de
+leçons.
+2 Le Service de l'enseignement doit approuver l’organisation arrêtée par la
 
-section.
+direction.
+3 Si l’organisation n’épuise pas l’enveloppe de leçons, la direction peut en
 
-20
+consommer le solde en cours d’année en fonction des besoins pédagogiques
+et sous réserve des dispositions légales et réglementaires.
+
+18
 
 410.111
 
@@ -1231,75 +1067,42 @@ d'en améliorer l'efficacité.
 2 La section de classe est une norme spécifique d'effectif regroupant une
 
 partie des élèves d'une classe ou de plusieurs classes.
-3 En règle générale, la section de classe ne comptera pas moins de six élèves
+3 En règle générale, la section de classe ne comptera pas moins de sept
 
-et pas plus de treize élèves.
+élèves et pas plus de treize élèves.83)
 4 Peuvent être enseignées par sections de classe les disciplines ou parties
 
 de disciplines suivantes : les activités manuelles (ACM, ACT), l'économie
 familiale, les travaux pratiques de biologie, le laboratoire de sciences et
 techniques et l'informatique.63)68)
-b) A l'école
-enfantine
-
-Art. 107 1 Dans les classes comprenant des élèves de deuxième enfantine
-(enfants de cinq ans) et dont l'effectif est de quatorze au moins, deux demijournées sont dispensées par sections de classe.
-2 Le Service de l'enseignement précise les modalités d'application de cette
-
-disposition.
-Art. 108 1 L'enseignement du français, de la mathématique et de l'allemand
-peut être dispensé partiellement par sections de classe selon les modalités
-suivantes :
-
-c) A l'école
-primaire
-
-a) pour les classes ne comptant que des élèves du même degré, à raison
-de deux leçons de français et de deux leçons de mathématique en
-première primaire, et d'une leçon de français et d'une leçon de
-mathématique en deuxième primaire;
-b) pour les classes réunissant des élèves de première et deuxième primaire,
-une leçon de français et une leçon de mathématique pour chaque degré
-séparément; l'enseignement dispensé à un seul degré en raison d'un
-nombre de leçons supérieur dans le plan d'études n'est pas considéré
-comme enseignement par sections de classe;
-c) une leçon d'allemand pour les classes de quatrième, cinquième et sixième
-primaire réunissant des élèves de deux de ces degrés.
-2
-
-Le Service de l'enseignement précise les modalités d'application de la
-présente disposition.
-21
-
-410.111
-
+Art. 107 et 10885)
 Enseignement à
 niveaux
 
-Art. 109
-Pour l'enseignement à niveaux à l'école secondaire, le
-regroupement des élèves s'en tient, en règle générale, aux normes
-suivantes :
- niveau A : entre 15 et 23 élèves;
- niveau B : entre 13 et 21 élèves;
- niveau C : entre 9 et 14 élèves.
+Art. 10983) 1 Pour l'enseignement à niveaux à l'école secondaire, le
+regroupement des élèves s'en tient, en principe, aux normes suivantes :
+ niveau A : entre 13 et 25 élèves;
+ niveau B : entre 11 et 21 élèves;
+ niveau C : entre 8 et 15 élèves.
+2
 
-Cas particuliers
+Lorsque les effectifs ne sont pas atteints, la direction procède à des
+regroupements d’élèves de niveaux ou de degrés différents.
+3 Dans des situations particulières, le Service de l’enseignement peut décider
 
-Art. 110 Dans des situations de rigueur, en particulier dans des cas
-d'effectifs très élevés lorsque l'ouverture d'une classe supplémentaire n'est
-pas possible, le Service de l'enseignement peut autoriser, pour une durée
-n'excédant pas une année scolaire, un enseignement dispensé partiellement
-ou totalement par sections de classe, notamment en français, mathématique
-et allemand.
+de déroger à ces principes.
+Art. 11085)
 CHAPITRE IV : Plan d'études
-
 Publication
 (art. 50 LS)
 
 Art. 111 1 Le Département arrête la répartition du temps scolaire entre les
 disciplines du plan d'études (grilles horaires).
 2 Les plans d'études sont publiés.
+
+19
+
+410.111
 3
 
 Les plans publiés définissent les objectifs généraux et les principaux
@@ -1326,10 +1129,6 @@ leur entraînement ou de leur formation.
 3 Dans des cas exceptionnels, des élèves de moins de douze ans peuvent
 
 bénéficier de mesures limitées.
-22
-
-410.111
-
 Art. 114 et 11545)
 b) Renvoi
 
@@ -1360,6 +1159,9 @@ c) Forme
 Art. 119 Les écoles primaires et secondaires peuvent proposer un choix
 d'activités sportives relevant du sport scolaire facultatif dans le cadre des
 cours facultatifs.
+20
+
+410.111
 
 d) Contenu des
 activités
@@ -1390,9 +1192,6 @@ Art. 122 1 Le cours d'éducation sexuelle comprend :
 a) une information aux parents des élèves des classes enfantines;
 b) une intervention auprès des élèves de quatrième année scolaire,
 précédée d'une information complète aux parents;
-23
-
-410.111
 c) une intervention auprès des élèves de sixième et huitième années
 scolaires.
 2
@@ -1414,6 +1213,10 @@ c) Animateurs
 
 Art. 12467) Le cours d'éducation sexuelle est dispensé, hors de la présence
 de l'enseignant, par des animateurs formés à cet effet.
+
+21
+
+410.111
 
 Education aux
 médias
@@ -1440,22 +1243,23 @@ ultérieure. Cette activité est conduite par les enseignants, notamment dans
 le cadre de la discipline "éducation générale et sociale".
 2 Le Centre d'orientation scolaire et professionnelle et de psychologie scolaire
 
-collabore dans la préparation des élèves au choix professionnel; il assure leur
-information et leur documentation.
-3
+collabore, avec les parents et l'école, dans la préparation des élèves au choix
+professionnel; il assure leur information et leur documentation. 83)
+3 Les élèves de l'école secondaire peuvent effectuer, durant le temps scolaire
 
-Les élèves de l'école secondaire peuvent effectuer, durant le temps
-scolaire, des stages d'orientation professionnelle d'une durée maximale de
-cinq jours par année scolaire. Ces stages sont conçus pour l'information et
-sont gérés par le Centre d'orientation scolaire et professionnelle et de
-psychologie scolaire.
-24
-
-410.111
+et avec l'accord de la direction, des stages d'orientation professionnelle d'une
+durée maximale de huit jours par année scolaire. Cette durée ne comprend
+pas d’éventuels stages supplémentaires en vue de conclure un contrat
+d’apprentissage (stages de sélection).83)
 3bis En dérogation à l'alinéa 3, les élèves de l'option 4 peuvent effectuer,
 
 durant le temps scolaire, des stages d'orientation professionnelle d'une durée
 maximale de vingt jours par année scolaire.64)
+Avec l’accord de la direction, les élèves qui approchent du terme de leur
+scolarité obligatoire peuvent effectuer un stage de longue durée en
+entreprise.84)
+3ter
+
 4
 
 Les associations professionnelles, les entreprises, les écoles
@@ -1467,8 +1271,11 @@ culturelles
 (art. 63 LS)
 
 Art. 127 1 Le Service de l'enseignement encourage les écoles à mettre en
-place des cours facultatifs et des activités parascolaires à vocation culturelle
-et à organiser des contacts entre les artistes et les élèves.
+place des cours facultatifs et des activités extrascolaires à vocation culturelle
+et à organiser des contacts entre les artistes et les élèves.83)
+22
+
+410.111
 2
 
 Il peut adresser aux écoles des offres de tournées de spectacles, de
@@ -1476,9 +1283,9 @@ concerts, de conférences ou d'expositions adaptés au niveau des élèves.
 3 Les interventions d'artistes dans le cadre des classes et
 
 l'encadrement
-extérieur d'activités parascolaires reconnues par le Service de
-l'enseignement sont rétribués conformément aux normes définies par le
-Département et financés comme une rétribution d'enseignant.
+extérieur d'activités extrascolaires reconnus par le Service de l'enseignement
+sont rétribués conformément aux normes définies par le Département et
+financés comme une rétribution d'enseignant.83)
 4 Le Service de l'enseignement peut accorder une aide financière aux écoles
 
 afin d'abaisser le coût des activités culturelles, en particulier celles
@@ -1503,13 +1310,9 @@ en principe annuellement à de telles activités.
 CHAPITRE VI : Participation à la formation et au perfectionnement des
 enseignants
 Art. 13045)
-
-25
-
-410.111
-
 TITRE QUATRIEME : Parents et élèves
 CHAPITRE PREMIER : Parents
+
 Droits
 individuels,
 information
@@ -1523,6 +1326,10 @@ plus épisodique; il n'y a pas de bulletin.
 2 Les parents sont tenus de prendre connaissance du bulletin et du carnet et
 
 de les signer.
+
+23
+
+410.111
 3 Les parents peuvent en tout temps demander à être entendus ou reçus par
 
 le directeur de l'école ou l'enseignant. Le cas échéant, ils se conforment aux
@@ -1553,25 +1360,28 @@ de culture reconnus et organisés par les autorités des pays d'émigration
 comptent comme temps scolaire.82)
 Violation des
 obligations
-scolaires
+scolaires et
+absences non
+justifiées
 (art. 73 LS)
 
-Art. 134 1 En cas d'absences prolongées ou répétées non justifiées d'un
-élève et lorsqu'il apparaît que les parents ne respectent pas leur obligation
-d'envoyer leur enfant à l'école, le directeur les dénonce à la commission
-d'école.
+Art. 13483) 1 Lorsqu’il apparaît que les parents ne respectent pas leur
+obligation d’envoyer leur enfant dans une école publique ou privée ou de lui
+dispenser un enseignement à domicile, la direction les dénonce à la
+commission du cercle scolaire.
+2 Après enquête, la commission peut prononcer une amende.
+3 En cas d'absences non justifiées d’un élève imputables à un congé spécial
 
-26
+refusé, la direction peut prononcer une amende.
+4 L'amende tient notamment compte des raisons et de la durée de l'absence.
+
+Elle s'élève au maximum à 2 000 francs ou à 4 000 francs en cas de récidive.
+5 Les sommes perçues sont affectées à des activités scolaires.
+
+24
 
 410.111
-2 Après enquête, la commission peut prononcer une amende. L'amende est
 
-fixée en fonction des raisons et de la durée de l'absence; elle s'élève au
-maximum à 2 000 francs, 4 000 francs en cas de récidive.
-3 La commission d'école arrête les modalités d'encaissement des amendes
-
-et décide de l'affectation des sommes perçues; ces dernières doivent être
-réservées à des activités scolaires.
 CHAPITRE II : Elèves
 SECTION 1 : Généralités
 Liberté
@@ -1608,7 +1418,7 @@ dans la vie et l'organisation de la classe.
 2 Dans la mesure du possible, les élèves sont associés à la vie et à la gestion
 
 de la classe et de l'école, en fonction de leur âge, en particulier pour les
-activités parascolaires.
+activités extrascolaires.83)
 3
 
 Au besoin, le règlement scolaire local précise les modalités de cette
@@ -1623,10 +1433,6 @@ A l'école secondaire toutefois, l'enseignement de l'éducation physique peut
 être dispensé partiellement en classes séparées.
 2 Le Département précise les modalités.
 
-27
-
-410.111
-
 Aide aux élèves
 en difficulté
 (art. 75, al. 3, LS)
@@ -1635,30 +1441,25 @@ Art. 139 1 Chaque élève fait l'objet d'une attention particulière de la part 
 l'enseignant. Celui-ci apporte à chacun de ses élèves, individuellement ou en
 petits groupes, les encouragements et l'aide dont ils ont besoin pour la
 participation normale aux activités de la classe.
+
+25
+
+410.111
 2
 
 Au besoin, l'enseignant sollicite les mesures de pédagogie spécialisée
 appropriées.82)
-3 Les enseignants et la commission d'école collaborent avec les organes et
+3 Les enseignants et la direction collaborent avec les organes et institutions
 
-institutions chargés de la prévention et des services sociaux de la jeunesse.
-Etat des locaux
-scolaires
-(art. 77, al. 3, LS)
-
-Art. 140 1 Les directeurs d'école et les conseillers pédagogiques contrôlent
-régulièrement si les locaux scolaires sont salubres, adaptés aux élèves et
-répondent aux normes usuelles de sécurité.
-2 Ils signalent toute insuffisance aux autorités scolaires locales et requièrent
-
-au besoin l'intervention du Département.
+chargés de la prévention et des services sociaux de la jeunesse.83)
+Art. 14085)
 Occupations
-extrascolaires
-excessives
+excessives en
+dehors de l'école
 
-Art. 141 Lorsque le comportement ou les activités d'un élève en dehors de
-l'école nuisent à son travail scolaire, l'enseignant, le directeur ou la
-commission d'école interviennent auprès des parents.
+Art. 14183) Lorsque le comportement ou les activités d'un élève en dehors
+de l'école nuisent à son travail scolaire, l’enseignant ou la direction
+interviennent auprès des parents.
 
 Assurance des
 élèves
@@ -1673,11 +1474,6 @@ est complémentaire à l'assurance personnelle des élèves (assuranceaccidents 
 ses prestations à titre principal s'il n'existe pas d'assurance personnelle au
 jour de l'accident ou si la couverture de cette dernière est suspendue en
 raison du non-paiement des primes.
-
-28
-
-410.111
-
 b) Activités
 couvertes
 
@@ -1702,6 +1498,10 @@ suivantes :
  indemnité en cas d'invalidité : 100 000 francs;
  prestations pour soins et remboursement de frais : semblables à ceux
 prescrits par la loi fédérale sur l'assurance-accidents12).
+
+26
+
+410.111
 2
 
 L'indemnité en cas de décès ou d'invalidité est versée nonobstant
@@ -1728,11 +1528,6 @@ les contributeurs et pour les utilisateurs. Les contributeurs et les utilisateur
 n'ont accès qu'aux données qui les concernent, sur la base de listes établies
 préalablement par le Département. Pour les utilisateurs, les données sont
 rendues anonymes chaque fois que cela est possible.
-
-29
-
-410.111
-
 SECTION 2 : Admission et inscription des élèves
 Art. 14551)
 Admission et
@@ -1741,42 +1536,46 @@ inscription des
 a) Degré
 primaire
 
-Art. 14652) La commission d'école établit chaque année la liste des enfants
-devant entrer en scolarité obligatoire; elle informe les parents concernés
-jusqu'au 31 mars, par pli personnel ou par voie de presse.
+Art. 14683) La commission du cercle scolaire établit chaque année la liste
+des enfants devant entrer en scolarité obligatoire. Elle informe les parents
+concernés jusqu'à la fin du mois de février par pli personnel ou par voie de
+presse.
 
 b) Degré
 secondaire
 
-Art. 14752) 1 Les maîtres primaires concernés établissent chaque année la
-liste de leurs élèves qui accomplissent la huitième du degré primaire; ils
-adressent cette liste au conseiller pédagogique de l'école primaire jusqu'au
-10 juin avec l'indication des notes du deuxième semestre.
-2 Le conseiller pédagogique décide de la promotion des élèves du degré
+Art. 14783) 1 Sur la base de leurs résultats, la direction de l’école primaire
+décide, sur proposition de l’enseignant, de la promotion des élèves du degré
+primaire au degré secondaire ou du redoublement. Elle transmet la liste des
+élèves promus à la direction de l'école secondaire concernée.
+2 La direction de l’école secondaire décide de la répartition des élèves promus
 
-primaire au degré secondaire ou du redoublement. Il transmet la liste des
-élèves promus au directeur de l'école secondaire concerné.
-3 Le directeur décide de la répartition des élèves promus dans les cours à
-
-niveaux et dans les options du degré secondaire.
+dans les cours à niveaux et dans les options du degré secondaire.
 Changement de
 domicile ou de
 résidence
 
-Art. 148 Lorsqu'un élève change de domicile ou de résidence habituelle
+Art. 14883) 1 Lorsqu'un élève change de domicile ou de résidence habituelle
 durant sa scolarité obligatoire, ses parents sont tenus d'en aviser
-immédiatement la commission d'école du nouveau cercle scolaire.
+immédiatement la direction de l’école qu’il quitte.
+27
 
+410.111
+2 La direction de l’école que l’élève quitte informe immédiatement la direction
+
+de la nouvelle école de l’élève. Chaque direction informe la commission de
+son cercle scolaire.
+3 Dans la mesure du possible, les parents prennent contact avec la direction
+
+de la nouvelle école au moins un mois avant l’arrivée de l’élève.
 Arrivée en cours
 de scolarité
 d'enfants de
 l'extérieur
 
-Art. 149 En cas d'arrivée en cours de scolarité d'enfants provenant d'un autre
-canton ou d'un pays étranger, le conseiller pédagogique décide, sur
-proposition de la commission d'école, de l'affectation de l'élève à l'école
-enfantine et primaire; l'affectation à l'école secondaire est décidée par le
-Service de l'enseignement, sur proposition du directeur.
+Art. 14983) En cas d'arrivée en cours de scolarité obligatoire d’un enfant
+provenant d'un autre canton ou d'un autre pays, la direction décide de son
+affectation et des mesures d’appui nécessaires en vue de son intégration.
 SECTION 3 : Carrière scolaire des élèves
 Sous-section 1 : Généralités
 
@@ -1789,10 +1588,6 @@ Art. 150 1 Durant la scolarité obligatoire, le travail scolaire des élèves es
 2 Un bulletin officiel du Département est remis au terme de chaque semestre
 
 à tout élève durant la scolarité obligatoire.
-
-30
-
-410.111
 3
 
 Le Département édicte les dispositions nécessaires sur les méthodes
@@ -1824,6 +1619,9 @@ hebdomadaire
 Art. 152 1 Indépendamment du bulletin scolaire, l'enseignant renseigne
 régulièrement les parents sur le travail et le comportement des élèves en
 classe.
+28
+
+410.111
 2 Cette information intervient notamment par le carnet hebdomadaire et par
 
 des entretiens particuliers sollicités par les parents ou l'enseignant.
@@ -1846,11 +1644,7 @@ b) au moyen d'appréciations dans toutes les autres disciplines du plan
 d'études, à l'exception de l'éducation générale et sociale et des cours
 facultatifs;
 c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
-semestre de la cinquième année et pour les cours facultatifs.55)
-
-31
-
-410.111
+semestre de la cinquième année et pour les cours facultatifs. 55)
 3 Au degré secondaire, les disciplines qui déterminent l'orientation des élèves
 
 (cours à niveaux et cours à option) font l'objet d'une évaluation chiffrée; pour
@@ -1862,10 +1656,10 @@ avec l'accord du Département.43)55)
 plus mauvaise. Les demi-points sont utilisés. Les notes égales ou
 supérieures à 4 expriment des résultats suffisants, celles qui sont inférieures
 à 4 traduisent des résultats insuffisants.
-6
+6 Sont seules autorisées les appréciations suivantes : "objectifs largement
 
-Sont seules autorisées les appréciations suivantes : "maîtrisé",
-"partiellement maîtrisé" et "non maîtrisé".
+atteints", "objectifs atteints", "objectifs partiellement atteints" et "objectifs non
+atteints".83)
 7
 
 Le Département peut définir des méthodes d'évaluation particulière et
@@ -1876,6 +1670,10 @@ Définitions (art.
 
 Art. 154 1 La promotion est le passage d'une année scolaire à l'autre.52)
 2 Le redoublement est la répétition d'une année scolaire.
+
+29
+
+410.111
 
 I. Au degré
 primaire
@@ -1900,24 +1698,20 @@ redoublement.
 cinquième en sixième année et de septième en huitième année, à la
 demande des parents de l'élève ou moyennant leur accord; le consentement
 du conseiller pédagogique est nécessaire.
-
-32
-
-410.111
-
 2. Admission en
 cinquième année
 
-Art. 15652) L'élève doit au moins obtenir la mention "suffisant" en français et
-en mathématique au second bulletin de quatrième année pour être admis en
-cinquième année.
+Art. 15683) Pour être admis en cinquième année, l’élève doit au moins obtenir
+la mention "objectifs atteints" en français et en mathématique au second
+bulletin de quatrième année.
 
 3. Admission en
 septième année
 
-Art. 15752) Pour être admis en septième année, l'élève doit obtenir un total
+Art. 15783) Pour être admis en septième année, l’élève doit obtenir un total
 de huit points au moins par addition des notes de français et de
-mathématique du second bulletin de sixième année.
+mathématique du second bulletin de sixième année. Toutefois, aucune de
+ces notes ne doit être inférieure à 3.
 
 4. Redoublement
 
@@ -1937,6 +1731,10 @@ scolaire.
 
 que sur avis du Centre d'orientation scolaire et professionnelle et de
 psychologie scolaire. Le conseiller pédagogique décide.
+30
+
+410.111
+
 5. Promotion
 anticipée,
 possibilité de
@@ -1954,21 +1752,19 @@ et sur la base de la demande écrite des parents et des rapports du Centre
 d'orientation scolaire et professionnelle et de psychologie scolaire et du
 titulaire de la classe.
 II. Passage du
-Art. 16052) 1 Pour être admis au degré secondaire, l'élève doit obtenir en fin
 degré primaire
-de huitième année un total de huit points au moins par addition des notes de
 au degré
-français et de mathématique au second bulletin de huitième année.
 secondaire
 1. Admission au
-degré secondaire 2 L'élève qui par suite de redoublements a accompli dix années au degré
+degré secondaire
+
+Art. 16083) 1 Pour être admis au degré secondaire, l'élève doit obtenir en fin
+de huitième année un total de huit points au moins par addition des notes de
+français et de mathématique au second bulletin de huitième année. Toutefois,
+aucune de ces notes ne doit être inférieure à 3.
+2 L'élève qui, en raison de redoublements, a accompli dix années au degré
 
 primaire est admis au degré secondaire.
-
-33
-
-410.111
-
 2. Accès aux
 cours à niveaux
 
@@ -2005,6 +1801,9 @@ au degré secondaire des changements de niveaux et d'options appelés
 Le Département édicte un règlement précisant les conditions et les
 modalités de la promotion, du redoublement et des transitions à l'école
 secondaire.
+31
+
+410.111
 3 La promotion anticipée et la possibilité de sauter une année existent aux
 
 mêmes conditions et selon les mêmes modalités qu'à l'école primaire.
@@ -2022,11 +1821,6 @@ promotion.58)
 2 Demeure réservée la prise en compte des résultats obtenus aux épreuves
 
 cantonales.
-
-34
-
-410.111
-
 2bis. Notes
 d'orientation
 
@@ -2056,16 +1850,18 @@ de niveaux
 a) Principes et
 conditions
 
-Art. 166 1 L'accès aux cours d'un niveau supérieur est déterminé uniquement
-par la note obtenue dans le niveau de la discipline concernée.
-2 La transition dans un niveau inférieur tient compte des résultats obtenus
-
-dans les trois disciplines enseignées en cours à niveaux.
+Art. 166 1 L’accès aux cours d’un niveau supérieur ou la transition dans un
+niveau inférieur est déterminé uniquement par la note obtenue dans le niveau
+de la discipline concernée.83)
+2 …85)
 3 Le
 
 Département arrête les critères pour les transitions ascendantes ou
 descendantes d'un niveau à l'autre en tenant compte des échelles
 d'évaluation propres à l'enseignement de chaque niveau.
+32
+
+410.111
 4 A la demande des parents, le directeur peut autoriser un changement de
 
 niveau descendant, même si l'élève remplit les conditions de maintien du
@@ -2082,10 +1878,6 @@ l'école secondaire.79)
 
 Les transitions ascendantes peuvent avoir lieu au terme de chaque
 semestre. Elles sont facultatives; les parents de l'élève décident.
-
-35
-
-410.111
 3 Les transitions descendantes ont lieu au terme du degré neuf ainsi qu'au
 
 terme de chaque semestre des degrés dix et onze. Elles sont
@@ -2125,6 +1917,10 @@ bénéficier de cours d'appui conformément à l'article 49.
 Art. 171 1 L'élève est tenu de répéter l'année scolaire si ses résultats et son
 profil scolaires ne permettent plus d'autre issue, en dépit des règles sur les
 changements de niveaux et d'options.
+
+33
+
+410.111
 2 Les parents peuvent adresser une demande de redoublement au directeur
 
 si leur enfant n'a pas antérieurement redoublé une classe du cycle
@@ -2138,36 +1934,59 @@ Mesures
 éducatives
 préalables
 
-Art. 172 1 En cas d'écart de discipline ou de conduite de l'élève, l'enseignant
-prend à son égard les mesures éducatives appropriées. Il peut notamment
-rappeler l'élève à l'ordre, l'amener à expliquer, à comprendre les mobiles de
-son attitude et à en mesurer l'incidence.
+Art. 17283) 1 En cas d'écart de discipline de l'élève, l'enseignant prend à son
+égard les mesures éducatives appropriées. Il peut notamment rappeler
+l'élève à l'ordre, l'amener à expliquer, à comprendre les mobiles de son
+attitude et à en mesurer l'incidence.
+2 L’enseignant peut également assigner à l'élève un travail particulier assumé
 
-36
-
-410.111
-2 Il peut également assigner à l'élève une tâche légère assumée partiellement
-
-ou totalement en dehors du temps de classe.
+partiellement ou totalement en dehors du temps de classe. Il peut notamment
+lui demander de réparer le dommage ou lui imposer un travail l’incitant à
+mesurer les conséquences de ses actes.
 Sanctions
 disciplinaires
-(art. 83 LS)
+et modalités
+d'application
 
-Art. 173 1 Sont seules autorisées les sanctions disciplinaires suivantes :
-a) des travaux particuliers effectués à domicile et ne nécessitant pas plus
-d'une demi-journée de travail;
-b) des retenues jusqu'à l'équivalent d'une journée;
-c) la suspension des cours, jusqu'à cinq jours de classe;
-d) l'exclusion, en cas de prolongation de la scolarité (art. 25 LS);
-e) le déplacement.
-2 La
+Art. 17383) 1 Sont seules autorisées les sanctions disciplinaires suivantes :
+a) des travaux particuliers ou des devoirs supplémentaires effectués à
+domicile et ne nécessitant pas plus d’une demi-journée de travail;
+b) des retenues assorties de travaux particuliers jusqu’à l’équivalent d’une
+journée;
+c) la confiscation d'objets;
+d) la privation d'une activité extrascolaire;
+e) l’exclusion temporaire des cours jusqu’à un total cumulé de 20 jours de
+classe par année scolaire; une exclusion temporaire ne peut toutefois pas
+excéder cinq jours de classe;
+f) le placement en classe relais;
+g) le déplacement dans une autre classe, un autre bâtiment ou un autre
+cercle scolaire;
+h) l’exclusion définitive ou la scolarisation dans une institution.
+2 Les sanctions peuvent être cumulées.
+3 Sous réserve des dispositions du droit pénal, les objets confisqués sont
 
-suspension des cours, l'exclusion et le déplacement ne peuvent en
-principe être prononcés que si la mesure a été précédée d'un avertissement
-écrit au représentant légal de l'élève.
-3 Les sanctions disciplinaires ne peuvent être cumulées, sauf celles prévues
+rendus :
+a) aux parents lorsqu’il s’agit d’un objet dangereux ou susceptible de porter
+atteinte à la dignité ou à l’intégrité corporelle d’autrui;
+b) à l’élève ou à ses parents lorsqu’ils ont été confisqués pour d’autres
+motifs.
+34
 
-sous lettres a et c de l'alinéa 1.
+410.111
+4 L’exclusion temporaire, le placement en classe relais, le déplacement et
+
+l’exclusion définitive ou la scolarisation dans une institution ne peuvent en
+principe être prononcés que si la mesure a été précédée d’un avertissement
+adressé par écrit au représentant légal de l'élève.
+5 Sauf décision contraire, l’élève privé d’une activité extrascolaire effectue à
+
+la place des travaux scolaires à l’école.
+6 L’exclusion temporaire est assortie de travaux de rattrapage à effectuer à
+
+domicile.
+7 L’absence d’un élève due à une exclusion temporaire est réputée justifiée
+
+(art. 133).
 Détermination de
 la sanction
 (art. 82 LS)
@@ -2183,47 +2002,65 @@ Autorités
 disciplinaires
 (art. 83 LS)
 a) Enseignant et
-commission
-d'école
+direction
 
-Art. 175 1 L'enseignant est compétent pour charger l'élève de travaux
-particuliers effectués à domicile; il peut également décider de la retenue d'un
-élève, après en avoir informé le directeur.
-2 La commission d'école est compétente pour ordonner la suspension d'un
+Art. 17583) 1 L’enseignant est compétent pour charger l’élève de travaux
+particuliers effectués à domicile. Il peut également décider de la retenue d’un
+élève, après en avoir informé la direction, ainsi que confisquer les objets visés
+à l’article 83, alinéa 2, de la loi sur l’école obligatoire1).
+2 La direction est compétente pour priver un élève d'une activité extrascolaire,
 
-élève.
-b) Département
+ainsi que pour exclure temporairement un élève jusqu’à un total cumulé de
+10 jours. Avant de prononcer cette dernière sanction, elle requiert le préavis
+des enseignants dispensant des cours à l’élève.
+b) Service de
+l'enseignement
 
-Art. 176 L'exclusion et le déplacement sont du ressort exclusif du
-Département.
+Art. 175a84) Le Service de l'enseignement est compétent pour ordonner les
+sanctions disciplinaires suivantes :
+a) l’exclusion temporaire d’un élève lorsqu’il a déjà été exclu durant 10 jours
+au moins ou qu’au terme d’une nouvelle exclusion temporaire cette limite
+est dépassée;
+b) le placement en classe relais;
+c) le déplacement.
 
-c) Compétence
-d'ordonner des
-mesures moins
-graves et
-menace
+c) Département
 
-Art. 177 1 La commission d'école et le Département peuvent également
-infliger des sanctions moins graves que celles pour lesquelles ils sont
-compétents.
-2 La menace d'une sanction relève de l'autorité compétente pour prononcer
+Art. 17683) L’exclusion définitive ou la scolarisation dans une institution est
+du ressort du Département.
 
-la sanction elle-même.
-37
+35
 
 410.111
 
+d) Compétence
+d'ordonner des
+mesures moins
+lourdes et
+menace83)
+
+Art. 177 1 Une autorité disciplinaire peut également infliger des sanctions
+moins lourdes que celles pour lesquelles elle est compétente.83)
+2 La menace d'une sanction relève de l'autorité compétente pour prononcer
+
+la sanction elle-même.
 Procédure
 (art. 83 LS)
 
-Art. 178 1 L'autorité disciplinaire établit les faits et administre les preuves
-pertinentes. Dans tous les cas, elle donne à l'élève l'occasion de s'exprimer;
-sauf le cas de travaux particuliers, les parents sont également entendus.
+Art. 17883) 1 L’autorité compétente pour prononcer une sanction disciplinaire
+établit les faits et administre les preuves pertinentes. Dans tous les cas, elle
+donne à l’élève l’occasion de s’exprimer. Sauf en cas de travaux particuliers,
+de retenues et de confiscations, les parents sont également entendus.
+Le Département et le Service de l’enseignement peuvent déléguer les
+tâches prévues à l’alinéa 1 à une autorité disciplinaire de rang inférieur.
 2
 
-La décision disciplinaire est communiquée par écrit aux parents, avec
-l'indication des motifs. La sanction de travaux particuliers et la retenue sont
-communiquées aux parents par le carnet hebdomadaire.
+3 Les décisions prononçant une sanction disciplinaire sont communiquées
+
+aux parents de la manière suivante :
+a) par le carnet hebdomadaire, s'agissant des travaux particuliers, des
+devoirs supplémentaires et des retenues;
+b) par courrier, s'agissant des autres sanctions.
 TITRE CINQUIEME : Enseignants
 CHAPITRE PREMIER : Eligibilité et nomination
 Art. 179 à 19347)
@@ -2240,6 +2077,11 @@ de mesures d'appui et de soutien dans différentes écoles reçoivent les
 indemnités de déplacement prévues dans l'ordonnance concernant le
 remboursement des dépenses des magistrats, fonctionnaires et employés de
 la République et Canton du Jura15).
+
+36
+
+410.111
+
 b) Titulaire de
 poste partiel
 
@@ -2261,10 +2103,6 @@ l'enseignant.
 2 Le décompte est établi en règle générale à la fin du semestre scolaire, en
 
 février et en juillet.
-38
-
-410.111
-
 Art. 19947)
 CHAPITRE III : Devoirs de l'enseignant
 Tâches
@@ -2293,6 +2131,10 @@ suppléance
 Art. 201 1 En cas d'absence imprévisible ou de courte durée d'un enseignant,
 le directeur prend les dispositions nécessaires pour assurer la surveillance et
 veiller à l'occupation des élèves.
+
+37
+
+410.111
 2
 
 Dans la mesure où les circonstances le permettent, il sollicite la
@@ -2301,26 +2143,18 @@ du travail supplémentaire que cela représente.
 Excursions et
 manifestations
 scolaires ou
-parascolaires
+extrascolaires
 
-Art. 202 1 L'enseignant collabore avec ses collègues et les autorités
-scolaires locales pour l'organisation et l'animation des activités parascolaires
-telles que camps de sport, voyages d'étude, courses scolaires, semaines
-hors cadre, activités culturelles et sociales.
-2 Toute activité parascolaire fait l'objet d'une approbation de la commission
+Art. 20283) 1 L'enseignant collabore avec ses collègues et les autorités
+locales pour l'organisation et l'animation des activités extrascolaires.
+2 Toute activité extrascolaire fait l'objet d'une information aux parents.
+3 L’enseignant qui conduit une activité scolaire hors de l’école ou en dehors
 
-d'école et d'une information aux parents.
-3 L'enseignant qui conduit une activité scolaire hors de l'école en informe le
-
-directeur.
+des horaires scolaires habituels en informe la direction.
 4 Le Département arrête les instructions nécessaires concernant l'étendue,
 
 les prescriptions de sécurité, les exigences éducatives et l'organisation
 générale de ces manifestations.
-39
-
-410.111
-
 Attitude à l'égard
 de l'élève
 
@@ -2330,11 +2164,11 @@ l'enseignant veille au départ des enfants à la fin de chaque demi-journée.
 2
 
 Aucun élève ne peut être admis dans une classe ou transféré par
-l'enseignant dans une autre classe sans l'autorisation de la commission
-d'école ou du directeur.
-3 En cas d'accident survenant à l'un des élèves durant les heures d'école,
+l'enseignant dans une autre classe sans l'autorisation de la direction.83)
+Lorsqu’un élève est victime d’un accident durant les heures d’école,
+l’enseignant prend les mesures qui s’imposent et informe la direction. 83)
+3
 
-l'enseignant prend les mesures qui s'imposent et informe le directeur.
 Art. 20447)
 Devoirs
 particuliers du
@@ -2356,6 +2190,10 @@ classes dont il a la charge.
 5 Le Service de l'enseignement émet les directives nécessaires.
 
 Art. 20647)
+38
+
+410.111
+
 CHAPITRE IV : Droits des enseignants
 Appui aux jeunes
 enseignants
@@ -2367,11 +2205,6 @@ assumé par le conseiller pédagogique.
 
 conseiller pédagogique peut toutefois imposer ce dernier en cas de
 nécessité.
-
-40
-
-410.111
-
 Associations
 professionnelles
 (art. 100 LS)
@@ -2398,26 +2231,24 @@ Consultation des
 enseignants
 (art. 101 LS)
 
-Art. 209 1 Tout enseignant peut demander à être entendu par la commission
-d'école sur un objet qui le concerne personnellement.
+Art. 209 1 Tout enseignant peut demander à être entendu par la direction sur
+un objet qui le concerne personnellement.83)
 2 La consultation des enseignants s'effectue en principe par l'intermédiaire du
 
 collège des enseignants (art. 241).
-3 Le corps enseignant est représenté à la commission d'école, conformément
-
-à l'article 234.
+3 …85)
 4 La loi instituant le Conseil scolaire 16) règle la participation des enseignants
 
 à ce conseil.
 CHAPITRE V : Résiliation des rapports de service
 Art. 210 à 21247)
-CHAPITRE VI : Congés
-Art. 21347)
 
-41
+39
 
 410.111
 
+CHAPITRE VI : Congés
+Art. 21347)
 TITRE SIXIEME : Organisation de l'école
 CHAPITRE PREMIER : Dispositions générales
 Cercle scolaire
@@ -2468,100 +2299,45 @@ particulier afin de permettre la création de classes à degrés multiples.
 3 Une classe à degrés multiples s'entend comme une classe comprenant des
 
 élèves de plus de deux degrés différents.
+40
+
+410.111
+
 b) Ecole
 secondaire
 
-Art. 219 Le cercle d'école secondaire comporte au minimum deux classes
+Art. 21983) Le cercle d'école secondaire comporte au minimum un module
 par degré.
 Art. 22081)
-42
+Art. 221 à 22485)
 
-410.111
+Règlement
+scolaire
+a) Elaboration
 
-Création et
-gestion de
-classes
-d'orientation
-(art. 26 et 108,
-al. 3, LS)
+Art. 22583) 1 Le règlement scolaire définit les règles applicables à la vie
+quotidienne et au fonctionnement interne de l’école. Ce règlement s’applique
+aux professionnels et aux élèves dans le périmètre scolaire.
+2 La direction, en concertation avec les enseignants et autres professionnels
 
-Art. 221 1 Sur demande des autorités des cercles d'écoles secondaires, le
-Département autorise, en fonction des besoins, l'ouverture de classes
-d'orientation (dixième année).
-2
+de l’école, élabore le règlement scolaire. L'Etat tient à la disposition des
+directions un règlement-type.
+b) Ratification
+par le
+Département
 
-La classe d'orientation fait partie intégrante de l'école secondaire
-concernée.
 3
 
-Si une classe d'orientation accueille des élèves d'autres cercles, ces
-derniers sont redevables d'une part proportionnelle des dépenses
-d'exploitation au sens de l'article 152, chiffre 2, de la loi scolaire au cercle
-d'accueil.
-Locaux scolaires
-(art. 109 LS)
-a) Usage des
-locaux scolaires
+Sur le préavis du Service de l'enseignement, le Département ratifie le
+règlement scolaire.
+CHAPITRE II : Commission du cercle scolaire83)
 
-Art. 222 1 Sous réserve de dispositions contraires dans la réglementation
-communale, la commission d'école décide de l'utilisation des locaux de
-l'école à des fins non scolaires. Elle précise les restrictions à l'utilisation de
-ces locaux dans l'intérêt de l'école.
-2 L'autorité communale compétente ne peut autoriser l'occupation de locaux
-
-scolaires par la troupe qu'avec l'accord de la commission d'école. Si l'armée
-occupe des locaux scolaires ou des locaux situés à leurs abords, le conseil
-communal rend attentive l'autorité militaire concernée à l'interdiction de la
-garde armée (art. 43, al. 3, LS).
-3
-
-Sauf cas particuliers, les autorités compétentes mettent gratuitement à
-disposition, en dehors des heures d'utilisation, les locaux scolaires
-subventionnés notamment pour les besoins suivants : réunions convoquées
-par le Département, cours de perfectionnement et de formation continue
-organisés par l'Institut pédagogique ou sous la responsabilité de celui-ci,
-cours de l'Office des sports, cours de formation permanente subventionnés
-par l'Etat, en particulier ceux de l'Université populaire et de l'Ecole
-jurassienne et Conservatoire de musique.
-b) Transformation des locaux
-scolaires
-
-Art. 223 Le Département doit être informé préalablement à tous travaux
-entrepris à des bâtiments ou équipements scolaires. Son autorisation est
-nécessaire, même si aucune subvention cantonale n'est requise.
-
-c) Salubrité des
-locaux scolaires
-
-Art. 224 La commission d'école contrôle les conditions d'hygiène des locaux
-scolaires. Elle peut solliciter la collaboration du médecin scolaire. Le
-nettoyage des locaux scolaires doit être effectué régulièrement.
-
-43
-
-410.111
-
-Tâches du cercle Art. 225 1 L'autorité compétente du cercle scolaire édicte le règlement
-scolaire,
-scolaire local, sur proposition de la commission d'école.
-règlement
-scolaire local
-2 Le règlement scolaire local arrête les prescriptions laissées à la compétence
-(art. 109 LS)
-
-des autorités locales.
-3
-
-Le Département veille à la conformité du règlement scolaire local à la
-législation cantonale et, le cas échéant, donne sa ratification. Il tient à la
-disposition des commissions d'école un règlement-type.
-CHAPITRE II : Commission d'école
 Nombre de
 membres,
 principe
 
-Art. 226 Dans tous les cas, la commission d'école comprend un nombre
-impair de membres.
+Art. 22683) Dans tous les cas, la commission du cercle scolaire comprend un
+nombre impair de membres.
 Art. 22735)
 
 Désignation des
@@ -2569,133 +2345,40 @@ membres
 (art. 110, 111,
 112 et 114 LS)
 
-Art. 228 1 Les membres des commissions d'école des cercles d'école
-primaire et enfantine sont nommés ou élus par l'autorité désignée dans le
-règlement communal ou les statuts de l'entente intercommunale ou du
-syndicat scolaire.
+Art. 228 1 Les membres des commissions des cercles scolaires sont
+nommés ou élus par l'autorité désignée dans le règlement communal ou dans
+les statuts de l'entente intercommunale ou du syndicat scolaire. 83)
 2 …35)
 
 Période de
 fonction
 
-Art. 228a53) 1 Les membres de la commission d'école sont nommés pour la
-durée d'une législature. Ils exercent leurs fonctions dès la constitution de la
-commission d'école, jusqu'à la constitution de la nouvelle commission
-d'école.
-2 La commission d'école doit être constituée jusqu'au 31 mars de la première
+Art. 228a83) 1 Les membres des commissions des cercles scolaires sont
+nommés pour la durée d’une législature. Ils exercent leurs fonctions dès la
+constitution de la commission du cercle scolaire, jusqu’à la constitution de la
+nouvelle commission du cercle scolaire.
+2 La commission du cercle scolaire doit être constituée jusqu’au 31 mars de
 
-année de la législature.
+la première année de la législature.
+
+41
+
+410.111
+
 Constitution des
 commissions
 
-Art. 229 1 Sauf dispositions contraires dans la législation communale ou les
+Art. 22983) 1 Lorsqu’un cercle scolaire est composé de plusieurs communes,
+chacune d’elles dispose de représentants au sein de la commission du cercle
+scolaire.
+2 Sauf dispositions contraires dans la législation communale ou dans les
+
 statuts de l'entente intercommunale ou du syndicat scolaire, les commissions
-d'école désignent elles-mêmes leurs président et vice-président.
-2
+des cercles scolaires se constituent elles-mêmes.
+3 La présidence communique la composition de la commission du cercle
 
-Le directeur du cercle scolaire assure le secrétariat général de la
-commission; il s'occupe en particulier de la documentation, de l'information,
-de l'exécution et du suivi des décisions de la commission.
-
-44
-
-410.111
-3
-
-Le directeur communique la composition de la commission d'école au
-Service de l'enseignement. Il porte également cette composition à la
-connaissance des parents d'élèves.
-Délégation de
-compétences
-
-Art. 230 1 Lorsque la commission d'école est composée d'au moins onze
-membres, le règlement communal ou les statuts de l'entente intercommunale
-ou du syndicat scolaire peuvent prévoir la constitution de sous-commissions
-et la délégation à ces dernières de certaines tâches. Lorsqu'elle le juge
-opportun, la commission peut toutefois traiter elle-même une affaire
-ressortissant normalement à une sous-commission.
-2 Ne peuvent cependant pas être déléguées les attributions suivantes :
-
-a) la nomination des enseignants ainsi que les décisions relatives à toutes
-modifications des rapports de service du personnel de l'école;
-b) les propositions de règlement scolaire local et de modifications de ce
-dernier;
-c) les sanctions disciplinaires relevant de la compétence de la commission
-d'école.
-3 Un représentant des enseignants et un représentant des parents assistent
-
-aux travaux des sous-commissions.
-4
-
-Certaines tâches mineures peuvent être déléguées au bureau de la
-commission ou au président de cette dernière.
-Visites de l'école
-et des classes
-(art. 118 LS)
-
-Art. 231 1 La commission d'école entretient un contact régulier avec les
-enseignants; elle visite au moins une fois par année l'ensemble des classes,
-par délégation d'un ou de deux de ses membres.
-2 Les membres de la commission peuvent solliciter de la part de l'enseignant
-
-des explications sur son travail.
-3
-
-Les membres de la commission s'abstiennent d'intervenir dans le
-déroulement des leçons et de faire des observations à l'enseignant en
-présence des élèves.
-Surveillance des
-enseignants
-(art. 118 LS)
-
-Art. 232 La commission d'école exerce la surveillance des enseignants. La
-surveillance de nature pédagogique, en particulier l'appréciation de l'activité
-pédagogique de l'enseignant, relève cependant du Service de
-l'enseignement par l'intermédiaire du conseiller pédagogique; la commission
-d'école se limite à faire part de ses observations, le cas échéant.
-
-45
-
-410.111
-
-Conciliation
-(art. 119 LS)
-
-Art. 233 1 Lorsque des difficultés ne justifiant pas d'emblée une dénonciation
-surgissent entre parents ou élèves, d'une part, et enseignants, d'autre part,
-ou entre enseignants, la commission d'école s'efforce de clarifier la situation
-et d'amener les intéressés à un règlement à l'amiable, en principe
-verbalement.
-2 A cet effet, la commission d'école peut requérir la collaboration du directeur
-
-et, au besoin, celle du conseiller pédagogique.
-3
-
-Si les reproches formulés à l'encontre de l'enseignant paraissent
-suffisamment graves, la commission d'école dénonce l'intéressé au Service
-de l'enseignement; dans les autres cas, lorsque la conciliation a échoué, elle
-informe les parents de la possibilité d'une dénonciation.
-Participation des
-enseignants
-(art. 120 LS)
-a) Régulière
-
-Art. 234 1 Le collège des enseignants a droit à un représentant à la
-commission d'école lorsque le cercle scolaire compte moins de cinq classes,
-à deux représentants lorsqu'il en compte de cinq à dix et à trois représentants
-ou un représentant par bâtiment scolaire lorsque le cercle comprend plus de
-dix classes.
-2
-
-Le collège des enseignants du cercle scolaire ou, le cas échéant, de
-l'établissement ou du bâtiment, désigne ses représentants à la commission
-d'école. Le règlement scolaire local précise la durée du mandat qui est d'une
-année au moins et de cinq ans au plus.50)
-b) Occasionnelle
-
-Art. 235 La commission d'école entend tout enseignant personnellement
-concerné par un point de son ordre du jour.
-
+scolaire au Service de l'enseignement.
+Art. 230 à 23585)
 Participation des
 parents
 (art. 120 LS)
@@ -2703,53 +2386,51 @@ a) Nombre de
 représentants
 
 Art. 236 1 Les parents d'élèves ont droit à un représentant à la commission
-d'école lorsque le cercle compte moins de cinq classes, à deux lorsqu'il
-comprend de cinq à dix classes et à trois au-delà.
+du cercle scolaire lorsque le cercle compte moins de cinq classes, à deux
+lorsqu'il comprend de cinq à dix classes et à trois au-delà.83)
 2 Les représentants sont désignés selon les règles ci-après.
 
 b) Procédure de
 désignation
 
-Art. 237 1 La commission d'école veille à la désignation régulière des
-représentants des parents d'élèves.
+Art. 23783) 1 La commission du cercle scolaire veille à la désignation régulière
+des représentants des parents d'élèves.
 2 Lorsque les parents d'élèves sont organisés en une association, reconnue
 
 par le Département et dont les statuts permettent l'adhésion des parents de
-tout le cercle scolaire concerné, la commission d'école peut confier à
-l'association en question le soin de procéder à la désignation des
+tout le cercle scolaire concerné, la commission du cercle scolaire peut confier
+à l'association en question le soin de procéder à la désignation des
 représentants.
+3
 
-46
+Dans les autres cas, la commission du cercle scolaire organise la
+désignation des représentants lors d'une réunion de l'ensemble des parents
+du cercle.
+4 Les autorités communales définissent les modalités de la procédure de
 
-410.111
-3 Dans les autres cas, la commission d'école organise la désignation des
-
-représentants selon l'une des modalités suivantes :
-a) désignation des représentants lors d'une réunion de l'ensemble des
-parents du cercle;
-b) désignation d'un représentant d'un groupe de classes lors d'une réunion
-des parents des élèves de ce groupe;
-c) désignation d'un délégué par classe lors d'une réunion des parents des
-élèves de cette classe, puis désignation des représentants au cours d'une
-réunion des délégués.
-4 Le règlement scolaire local apporte les précisions nécessaires.
-
+désignation.
 Formation des
 membres des
-commissions
-d'école
+commissions des
+cercles scolaires
 
-Art. 238 Le Département organise, selon les besoins, des séances
-d'information à l'intention des membres des commissions d'école.
+Art. 23883) Le Département organise, selon les besoins, des séances
+d'information à l'intention des membres des commissions des cercles
+scolaires.
 
 Secret de
 fonction
 
-Art. 239 Les personnes qui participent aux séances de la commission
-d'école ou qui, en raison de leur fonction, ont connaissance des procèsverbaux de ses délibérations sont tenues au secret de fonction de la même
-manière que les fonctionnaires de l'Etat.
-CHAPITRE III : Collège des enseignants60)
+Art. 23983) Les personnes qui participent aux séances de la commission du
+cercle scolaire ou qui, en raison de leur fonction, ont connaissance des
+procès-verbaux de ses délibérations sont soumises au secret de fonction
+applicable aux employés de l'Etat.
 
+42
+
+410.111
+
+CHAPITRE III : Collège des enseignants60)
 Participation du
 corps enseignant
 (art. 101, al. 1 et
@@ -2778,10 +2459,6 @@ enseignants.
 Lorsque le cercle comprend plusieurs établissements indépendants ou
 plusieurs bâtiments d'une certaine importance, il peut être créé un collège
 par établissement ou bâtiment.
-
-47
-
-410.111
 3 Font partie du collège tous les enseignants du cercle ou, le cas échéant, de
 
 l'établissement ou du bâtiment, engagés pour une durée indéterminée ou
@@ -2789,25 +2466,17 @@ pour une durée d'une année au moins.60)
 b) Présidence et
 réunions
 
-Art. 242 1 Le collège des enseignants est présidé par le directeur ou le vicedirecteur de l'école.
-2 Il se réunit sur convocation du président ou à la demande d'au moins un
+Art. 24283)
+direction.
+
+1 Le collège des enseignants est présidé par un membre de la
+
+2 Il se réunit sur convocation de la direction ou à la demande d'au moins un
 
 cinquième de ses membres.
-c) Compétences
-
-Art. 243 Le collège des enseignants est l'organe de participation des
-enseignants à la gestion de l'école. Il a les attributions suivantes :
-a) il traite des objets relatifs à des questions d'éducation, de coordination de
-l'enseignement, d'animation de la vie scolaire et d'activités parascolaires
-que lui soumet la commission d'école ou le directeur, ainsi que de ceux
-dont il se saisit lui-même, dans les limites de ses attributions;
-b) il est consulté sur toutes les questions importantes ayant trait à
-l'organisation et à la mission de l'établissement;
-c) il émet des préavis et des propositions en matière de répartition des
-classes, d'organisation de cours facultatifs et de devoirs surveillés.
+Art. 24385)
 Art. 244 à 25061)
 CHAPITRE IV : Médiateur et autres fonctions
-
 Médiateur
 (art. 124 LS)
 
@@ -2815,6 +2484,9 @@ Art. 251 1 Le médiateur écoute et conseille les élèves en difficulté qui
 s'adressent à lui; à cet effet, il se tient à la disposition des élèves à des
 moments convenus; en cas de besoin, il les dirige vers les instances
 susceptibles de contribuer à la résolution de ces difficultés.
+43
+
+410.111
 2 Le médiateur est tenu à la confidentialité des informations individuelles
 
 concernant les élèves et leur milieu familial.
@@ -2826,10 +2498,6 @@ directeur, Service de l'enseignement), les services de la médecine et de la
 psychologie scolaires ainsi qu'avec les services sociaux.
 4 …75)
 5 …75)
-
-48
-
-410.111
 
 Art. 252 à 25575)
 CHAPITRE V : Formation et perfectionnement
@@ -2858,7 +2526,13 @@ santé scolaire.
 2 Les activités habituelles du service de santé scolaire se déroulent pendant
 
 l'horaire scolaire.
-CHAPITRE III : Devoirs scolaires et devoirs surveillés
+
+44
+
+410.111
+
+CHAPITRE III : Devoirs scolaires, devoirs accompagnés et autres
+prestations83)
 SECTION 1 : Devoirs à domicile
 Principes
 
@@ -2870,10 +2544,6 @@ Ils contribuent à développer chez l'élève le sens de l'effort et de
 l'organisation. Ils lui permettent de faire l'apprentissage du travail bien fait et
 de la responsabilité individuelle. Ils donnent progressivement à l'élève les
 moyens de prendre en charge sa propre formation.
-
-49
-
-410.111
 3 Il n'est pas autorisé de donner aux élèves des devoirs le matin pour l'après-
 
 midi, ainsi que pour le lundi, le lendemain d'un jour férié et durant les
@@ -2882,75 +2552,49 @@ vacances.
 
 Le Département peut réglementer la durée et la nature des devoirs à
 domicile ainsi que leur coordination.
-SECTION 2 : Devoirs surveillés
-Principe
+SECTION 2 : Devoirs accompagnés et autres prestations83)
+Devoirs
+accompagnés
+a) Organisation
 
-Art. 2604) 1 Le service de devoirs surveillés est organisé sur la base de
-groupes d'élèves constitués pour une année.
+Art. 26083) 1 La direction organise le service de devoirs accompagnés sur la
+base des propositions des enseignants.
 2
 
 Sauf circonstance particulière, un groupe créé pour une prestation de
-devoirs surveillés comprend au moins huit élèves.
-3 Les cercles scolaires bénéficient d'un crédit de devoirs surveillés exprimé
+devoirs accompagnés comprend au moins huit élèves.
+3 Les écoles utilisent les ressources allouées par l’enveloppe pédagogique
 
-en leçons hebdomadaires annuelles. Une leçon hebdomadaire annuelle
-équivaut à trente-neuf leçons effectives.
+pour organiser les devoirs accompagnés.
 4 Les écoles ont la faculté d'utiliser les leçons qui leur sont allouées de la
 
 manière qui leur paraît la plus judicieuse, en regroupant notamment des
 élèves de classes et de degrés différents.
-5 Le Département octroie les crédits annuels de devoirs surveillés en fonction
-
-du nombre de classes du cercle scolaire.80)
-6 L'organisation des devoirs surveillés est soumise à la ratification du Service
-
-de l'enseignement.
-Gratuité
-(art. 138, al. 4,
-LS)
-
-Art. 261 La fréquentation des devoirs surveillés est gratuite.
-
-Organisation
-(art. 139 LS)
-
-Art. 262 1 Un élève peut suivre au maximum trois prestations de devoirs
-surveillés par semaine.4)
-2 …31)
-3 Le directeur de l'école est responsable de l'organisation et de la surveillance
-
-générale des devoirs surveillés.
-Surveillance et
+Art. 26185)
+b) Surveillance et
 animation
-(art. 138 et
-139 LS)
 
-Art. 263 1 La classe de devoirs surveillés est animée par un enseignant dont
-la tâche consiste à s'assurer que les élèves effectuent leurs devoirs
-correctement et dans des conditions propices au travail scolaire; l'enseignant
-fournit aux élèves un appui ponctuel.
-50
+Art. 26283) 1 La direction est responsable de la surveillance générale des
+devoirs accompagnés.
+2 L’enseignant chargé d’animer un groupe de devoirs accompagnés s’assure
+
+que les élèves effectuent leurs devoirs correctement et dans des conditions
+propices au travail scolaire. Il fournit aux élèves un soutien ponctuel.
+45
 
 410.111
-2
 
-En l'absence d'une personne qualifiée pour assurer la surveillance et
-l'animation des classes de devoirs surveillés, il appartient aux enseignants
-de l'école de l'assumer. Le directeur veille à une répartition équitable.
-3 …31)
+Autres
+prestations
 
-Permanences
-
-Art. 263a3) 1 Le crédit de devoirs surveillés peut être utilisé en tout ou partie
-sous forme de surveillance des élèves, appelée permanence et organisée en
-période de quarante-cinq minutes.
-2 Le Département fixe les modalités d'organisation et de rémunération des
-
-permanences.
-3 L'organisation des permanences est soumise à la ratification du Service de
-
-l'enseignement.
+Art. 26383) La prise en charge des enfants entre l’école et les arrêts des
+transports scolaires ainsi que la surveillance durant les temps d’attente entre
+le départ ou l’arrivée des transports scolaires et le début ou la fin de l’école
+sont gratuites pour les parents, ainsi que, le cas échéant, l’organisation d’un
+service de patrouilleurs scolaires.
+Art. 263a85)
 CHAPITRE IV : Economat scolaire
+
 Collaboration
 entre le Service
 de l'enseignement et
@@ -2989,10 +2633,6 @@ Financement
 
 Art. 266 1 Les frais de recherche et de conception générale d'un moyen
 d'enseignement sont imputés au budget du Service de l'enseignement.
-
-51
-
-410.111
 2
 
 Les frais d'auteurs, plus généralement d'élaboration du manuscrit et
@@ -3006,6 +2646,10 @@ stocks
 1 L'Economat cantonal gère les réserves de moyens
 Art. 267
 d'enseignement; il en assure le renouvellement selon les besoins des écoles.
+
+46
+
+410.111
 2
 
 Il transmet annuellement un état des réserves au Service de
@@ -3056,15 +2700,17 @@ concernés.
 
 Le Département statue par écrit sur la dénonciation; la décision est
 brièvement motivée.
-52
-
-410.111
 3 La décision du Département est sujette à opposition puis à recours auprès
 
 du Gouvernement.
 4 Le Département informe le dénonciateur de la manière dont l'affaire a été
 
 traitée.
+
+47
+
+410.111
+
 TITRE NEUVIEME : Dispositions transitoires et finales
 CHAPITRE PREMIER : Dispositions d'exécution
 Exécution
@@ -3118,13 +2764,13 @@ Article premier
 …23)
 Article 6, alinéa 3
 Abrogé.
-53
-
-410.111
 CHAPITRE II/Section 1
 SECTION 1 : Les enseignants de l'Institut pédagogique
 Article 8a
 …23)
+48
+
+410.111
 SECTION 1 bis (anciennement section 1)
 SECTION 1 bis : Les enseignants des écoles moyennes
 Articles 9 et 9a
@@ -3149,11 +2795,6 @@ Article 17
 …23)
 CHAPITRE III (art. 18 et 19)
 Abrogé(s)
-
-54
-
-410.111
-
 Modification de
 l'ordonnance
 concernant
@@ -3176,9 +2817,12 @@ licenciement ou de non-reconduction consécutifs à une décision de
 fermeture de classe
 PREAMBULE
 …23)
+
+49
+
+410.111
 Articles 1er et 2
 …23)
-
 Modification de
 l'ordonnance
 concernant le
@@ -3211,10 +2855,6 @@ Art. 278 Le règlement des écoles moyennes du 6 décembre 1978 25) est
 modifié comme il suit :
 Articles 1er et 2
 …26)
-
-55
-
-410.111
 TITRE TROISIEME : Ecole supérieure de commerce et Ecole de
 culture générale
 Article 15
@@ -3227,6 +2867,10 @@ Article 42, alinéa 2
 …26)
 Article 43
 …26)
+
+50
+
+410.111
 Article 44
 Abrogé
 Article 46
@@ -3256,9 +2900,6 @@ Article 9
 …23)
 Article 10, alinéa 1
 …23)
-56
-
-410.111
 Article 11
 …23)
 Article 14, alinéa 2
@@ -3269,6 +2910,11 @@ Articles 21 et 22
 Abrogés
 Article 24, alinéa 2
 …23)
+
+51
+
+410.111
+
 Modification de
 l'ordonnance sur
 les bourses et
@@ -3307,9 +2953,6 @@ promotions dans les écoles primaires;
 des manifestations;
 10. le règlement du 6 décembre 1978 concernant les attributions des
 commissions d'écoles primaires (règlement des écoles primaires);
-57
-
-410.111
 11. le règlement du 6 décembre 1978 concernant les écoles d'ouvrages;
 12. l'ordonnance du 19 juin 1990 concernant les classes spéciales, l'appui et
 le soutien pédagogiques (mesures de pédagogie compensatoire);
@@ -3318,6 +2961,11 @@ le soutien pédagogiques (mesures de pédagogie compensatoire);
 physique;
 15. l'ordonnance du 6 décembre 1978 concernant la contribution cantonale
 pour enfants handicapés.
+
+52
+
+410.111
+
 CHAPITRE III : Dispositions transitoires
 Directives et
 mises au
@@ -3370,14 +3018,15 @@ Art. 285a70) 1 La discipline "projets", qui se caractérise par le regroupement
 de plusieurs disciplines et la conduite de projets, est mise en œuvre de
 manière expérimentale en onzième année de l'option 4 jusqu’au 31 juillet
 2023.74)
-58
-
-410.111
 2 Pour permettre la mise en œuvre de la discipline "projets", il est dérogé aux
 
 dispositions de la présente ordonnance de la manière suivante :
 a) les options 3 et 4 sont séparées en onzième année pour permettre la
 conduite de projets en option 4 (art. 45, al. 3);
+
+53
+
+410.111
 b) en onzième année et pour le durée de l'année scolaire, il est possible de
 procéder à un découpage de l'horaire scolaire en blocs de leçons pour
 permettre la conduite de projets. Une directive du Département en précise
@@ -3419,20 +3068,19 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le chancelier : Sigismond Jacquod
-
-59
-
-410.111
-
 Disposition transitoire de la modification du 7 mars 2006
 L'organisation de l'enseignement par modules selon l'article 98 déploie ses
 effets au septième degré de l'école secondaire dès l'année scolaire 20062007, aux septième et huitième degrés dès l'année scolaire 2007-2008 et
 pour l'ensemble du cycle secondaire dès l'année scolaire 2008-2009.
 
+54
+
+410.111
+
 Disposition finale et transitoire de la modification du 21 juin 2016
 …69)
 
-60
+55
 
 410.111
 
@@ -3539,7 +3187,7 @@ du cercle71)
 
 35
 
-61
+56
 
 410.111
 
@@ -3646,7 +3294,7 @@ du cercle71)
 Remarque : Dès 60 classes, le nombre de classes du tableau figurant cidessus progresse d’une unité par tranche entamée ou entière
 de dix-neuf élèves.
 
-62
+57
 
 410.111
 
@@ -3708,7 +3356,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 1er août 2009
 2)
 
-63
+58
 
 410.111
 
@@ -3773,7 +3421,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 71) Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2019, en vigueur depuis le
 1er août 2019
 
-64
+59
 
 410.111
 
@@ -3799,9 +3447,12 @@ programme accordés aux enseignants de la scolarité obligatoire, en vigueur dep
 spécialisée, en vigueur depuis le 1er août 2024 (RSJU 410.114)
 82) Nouvelle teneur selon l'article 74 de l'ordonnance du 30 avril 2024 concernant la
 pédagogie spécialisée, en vigueur depuis le 1er août 2024 (RSJU 410.114)
+83) Nouvelle teneur selon le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le
+1er octobre 2024
+84) Introduit par le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le 1 er octobre
+2024
+85) Abrogé par le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le 1er octobre 2024
+86) RSJU 417.1
+87) RSJU 417.11
 
-65
-
-410.111
-
-66
+60
