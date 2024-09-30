@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233471/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/254604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "pdf"
 ---
@@ -13,12 +13,14 @@ format: "pdf"
 Vollzugsverordnung
 zum Planungs- und Baugesetz1)
 (Planungs- und Bauverordnung, PBV)
-vom 25. November 2014 (Stand 1. Januar 2024)
+vom 25. November 2014 (Stand 1. Oktober 2024)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 173
-des Gesetzes vom 21. Mai 2014 über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz, PBG) 2),
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
+von Art. 173 des Gesetzes vom 21. Mai 2014 über die Raumplanung
+und das öffentliche Baurecht (Planungs- und Baugesetz, PBG)2), *
 beschliesst:
+
 1 Allgemeine Bestimmung
 § 1
 
@@ -43,7 +45,7 @@ Die Haushaltungen sind rechtzeitig über die öffentliche Auflage und
 über das Recht zur Erhebung von Einwendungen zu informieren.
 1
 
-Die mit ►◄ gekennzeichneten §§ treten gemäss NG 611.11 gemeindeweise in Kraft
+Die mit ►◄ gekennzeichneten §§ treten gemäss NG 611.111 gemeindeweise in Kraft
 NG 611.1
 3)
 SR 700
@@ -281,10 +283,8 @@ Verfahrens wie insbesondere eines Ideenwettbewerbs, einer Testplanung oder eines
 Klassifizierungen
 
 Die Häufigkeit eines Ereignisses wird bezeichnet als:
-1.
-häufig: bei einer Wahrscheinlichkeit bis 100 Jahre;
-2.
-mittel: bei einer Wahrscheinlichkeit bis 300 Jahre, oder;
+1. * häufig: bei einer Wahrscheinlichkeit bis 30 Jahre;
+2. * mittel: bei einer Wahrscheinlichkeit bis 100 Jahre, oder;
 3.
 selten: bei einer Wahrscheinlichkeit bis 300 Jahre, oder;
 4.
@@ -307,12 +307,12 @@ NG 611.1
 5
 
 611.11
-2.
-3.
+2. *
+3. *
 
-der Gefahrenzone 2: bei mittlerer Gefährdung sowie bei Wasserprozessen und spontanen Rutschungen mit mittlerer Häufigkeit
-unabhängig der Intensität;
-der Gefahrenzone 3: bei allen übrigen Gefährdungen.
+der Gefahrenzone 2: bei mittlerer Gefährdung in allen Prozessen,
+bei geringer Gefährdung in den Wasser- und Rutschprozessen;
+der Gefahrenzone 3: bei allen übrigen Gefährdungen einschliesslich Restgefährdung.
 
 § 15 *
 
@@ -330,10 +330,13 @@ die Gefährdung Dritter nicht wesentlich erhöhen.
 
 2. Nachweis Naturgefahren
 
-Der Nachweis Naturgefahren ist auf Verlangen der Gemeinde durch
-eine anerkannte Fachexpertin oder einen anerkannten Fachexperten zu
-erbringen.
+Die gesuchstellende Person hat den Nachweis Naturgefahren so einzureichen, dass die Elemente gemäss Art. 71 Abs. 2 PBG 7) bedarfsgerecht aufgezeigt werden. *
 1
+
+Werden diese Elemente im Nachweis Naturgefahren nicht bedarfsgerecht aufgezeigt, kann die Gemeinde verlangen, dass er verbessert
+oder durch eine anerkannte Expertin oder einen anerkannten Experten
+erbracht werden muss. *
+2
 
 § 17 *
 
@@ -359,6 +362,13 @@ Geringfügige, nicht schadenrelevante Umbauten (unwesentliche Umbauten) bei Geb�
 realisiert werden, sofern das Schadenpotential und der Kreis der gefährdeten Personen nicht erhöht wird.
 2
 
+7)
+
+6
+
+NG 611.1
+
+611.11
 § 19 *
 
 5. Geländeveränderungen, Einfriedungen
@@ -371,9 +381,6 @@ keine unerwünschte Aufstauung oder Ablenkung des Abflusses
 erfolgt.
 1
 
-6
-
-611.11
 § 20 *
 
 Gefahrenzone 1
@@ -420,6 +427,9 @@ Lichtschächte und dergleichen müssen über der massgebenden
 Schutzhöhe erstellt werden.
 3
 
+7
+
+611.11
 § 22 *
 
 2. Bauvorgaben
@@ -432,20 +442,19 @@ statischem oder dynamischem Druck;
 Auftrieb durch Einstau oder Grundwasseranstieg;
 3.
 Auflast durch flüssige oder feste Stoffe;
+4.
+Anprall von Einzelkomponenten;
+5.
+Unterkolkung;
+6.
+Rutschen des gesamten Geländes;
+7.
+partieller oder differentieller Rutschung.
 1
 
-7
-
-611.11
-4.
-5.
-6.
-7.
-
-Anprall von Einzelkomponenten;
-Unterkolkung;
-Rutschen des gesamten Geländes;
-partieller oder differentieller Rutschung.
+Die Gebäudehülle ist so zu realisieren, dass sie bei Belastungen durch
+Naturgefahren keinen erheblichen Schaden nimmt. *
+2
 
 § 23 *
 
@@ -456,11 +465,9 @@ Sind Bauten und Anlagen wasserhaltigen Prozessen ausgesetzt, sind
 die Aussenwände bis zur Überschwemmungshöhe bei seltenen Ereignissen in dichter Bauweise auszuführen.
 1
 
-Die Gebäudehülle ist so zu realisieren, dass sie durch den Wassereinstau keinen Schaden nimmt.
-2
+2–3
 
-Durchdringungen der Gebäudehülle sind bis auf die Überschwemmungshöhe bei seltenen Ereignissen dicht auszuführen.
-3
+…*
 
 § 24 *
 
@@ -481,24 +488,17 @@ Bei Bauten und Anlagen, die in Ufernähe einem erhöhten Wellenschlag ausgesetzt
 
 § 25 *
 
-c) Aawasser
-
-Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungshöhe bei seltenen Ereignissen des Aawassers kein Wasser in Gebäude
-eindringen kann.
-1
-
-Die Überflutungshöhen können bei der Gemeindeverwaltung eingesehen werden.
-2
-
 8
+
+…
 
 611.11
 § 26 *
 
-d) Wildbäche
+d) Fliessgewässer, Oberflächenabfluss *
 
-Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungsund Geschiebeablagerungshöhe bei seltenen Ereignissen der Wildbäche kein Wasser ins Gebäude eindringen kann. Die Lichtschächte sind
-über diese Höhe hochzuziehen.
+Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungsund Geschiebeablagerungshöhe bei seltenen Ereignissen kein Wasser
+ins Gebäude eindringen kann. *
 1
 
 Gefährdete Gebäudeseiten sind baulich dicht auszugestalten. Sofern
@@ -513,9 +513,9 @@ oder auf den angrenzenden Gebäudeseiten anzuordnen und gegen einströmendes Was
 Die Gebäude sind zum Schutz vor Unterkolkung ausreichend zu fundieren.
 4
 
-Die lokal massgebende Schutzhöhe ist im Nachweis Naturgefahren zu
-ermitteln und darzustellen.
 5
+
+…*
 
 § 27 *
 
@@ -628,7 +628,7 @@ besonders gefährdet sind.
 2
 
 Bei der Ausscheidung der Abflusskorridorzonen ist der Kataster der
-Gefahrengebiete und Abflusskorridore gemäss Art. 12a Wasserrechtsgesetz (WRG)25 zu berücksichtigen.
+Gefahrengebiete und Abflusskorridore gemäss Art. 9 des Gewässergesetzes8) zu berücksichtigen. *
 3
 
 § 30b *
@@ -664,6 +664,10 @@ Der Nachweis Naturgefahren hat aufzuzeigen, dass die Bestimmungen der Abflusskor
 
 Baubewilligungspflichtige Bauten und Anlagen innerhalb der Abflusskorridorzonen benötigen zusätzlich eine Stellungnahme der Fachkommission Naturgefahren.
 3
+
+8)
+
+NG 631.1
 
 11
 
@@ -720,17 +724,17 @@ der Zufahrt zum Baugrundstück anordnen.
 
 4
 
-Vorbehalten bleiben die Bestimmungen der Strassengesetzgebung 7).
+Vorbehalten bleiben die Bestimmungen der Strassengesetzgebung9).
 
 § 32
 
 ►Dachvorsprünge, Abgrabungen, Einfahrten◄
 
-Bei der Ausgestaltung von Dachvorsprüngen, Abgrabungen und Einfahrten im Sinne von Art. 102 PBG 8) sind die Skizzen im Anhang zu beachten.
+Bei der Ausgestaltung von Dachvorsprüngen, Abgrabungen und Einfahrten im Sinne von Art. 102 PBG 10) sind die Skizzen im Anhang zu beachten.
 1
 
-7)
-8)
+9)
+10)
 
 NG 622.1
 NG 611.1
@@ -742,7 +746,7 @@ NG 611.1
 
 ►Giebelbauten◄
 
-Die Bebaubarkeit eines Grundstücks wird gemäss Art. 103 PBG9)
+Die Bebaubarkeit eines Grundstücks wird gemäss Art. 103 PBG11)
 durch die direkten Verbindungen des höchsten Punktes des Giebels mit
 den Punkten an den Gebäudeseiten begrenzt (Anhang).
 1
@@ -793,7 +797,7 @@ a)
 mindestens aber 1 Abstellplatz je Betrieb;
 2
 
-9)
+11)
 
 NG 611.1
 
@@ -821,9 +825,7 @@ d)
 Betriebe, die abseits von für den Motorfahrzeugverkehr geöffneten Strassen liegen, kann der Gemeinderat von der
 Erstellungspflicht befreien;
 Übrige Bauten und Anlagen: für Schulen, Verkaufsgeschäfte,
-Einkaufszentren, Unterhaltungsstätten (Theater, Konzertsaal,
-Kino, Versammlungslokal usw.), Sportanlagen, Bahnstationen,
-Kirchen usw. gilt die VSS-Norm 10) als Richtlinie; der Gemeinderat
+Einkaufszentren, Unterhaltungsstätten (Theater, Konzertsaal, Kino, Versammlungslokal usw.), Sportanlagen, Bahnstationen, Kirchen usw. gilt die VSS-Norm12) als Richtlinie; der Gemeinderat
 kann die Anzahl unter Berücksichtigung der örtlichen Verhältnisse
 reduzieren.
 
@@ -856,7 +858,7 @@ Wohn- und Schlafräume sind mit Fenstern zu versehen, die unmittelbar ins Freie 
 Bodenfläche zu betragen.
 1
 
-10)
+12)
 
 Vereinigung Schweizerischer Strassenfachleute, 8005 Zürich
 
@@ -887,8 +889,7 @@ In abgeschrägten Räumen muss diese Höhe mindestens über der
 Hälfte der Bodenfläche eingehalten werden.
 2
 
-Der Gemeinderat kann in Zonen mit Ortsbildschutz ausnahmsweise
-eine lichte Höhe von mindestens 2.20 m bewilligen, wenn die Bebaubarkeit des Grundstückes mit der ordentlichen lichten Höhe erheblich beeinträchtigt würde.
+Der Gemeinderat kann in Zonen mit Ortsbildschutz ausnahmsweise eine lichte Höhe von mindestens 2.20 m bewilligen, wenn die Bebaubarkeit des Grundstückes mit der ordentlichen lichten Höhe erheblich beeinträchtigt würde.
 3
 
 Je Wohnung ist für Nebenräume wie Abstellräume, Keller und dergleichen eine Bodenfläche von mindestens 8 m² sicherzustellen; bei Wohnungen bis zu zwei Zimmer genügt eine Bodenfläche von 5 m².
@@ -933,7 +934,7 @@ kantonaler oder nationaler Bedeutung, im landschaftlich empfindlichen Siedlungsg
 6.
 die Erstellung von Verkehrsanlagen einschliesslich Abstell- und
 Verkehrsflächen für Fahrzeuge, sofern sich das Verfahren nicht
-nach der Strassengesetzgebung11) richtet;
+nach der Strassengesetzgebung13) richtet;
 7.
 die Anlage und Veränderung von Werk-, Lager- und Ablagerungsplätzen;
 8.
@@ -949,7 +950,7 @@ Bewilligungsfreiheit
 
 Keiner Baubewilligung bedürfen:
 1.
-Solaranlagen gemäss Art. 18a Abs. 1 RPG12);
+Solaranlagen gemäss Art. 18a Abs. 1 RPG14);
 2.
 kleine Nebenanlagen wie insbesondere:
 a)
@@ -967,8 +968,8 @@ Abgrabungen und Aufschüttungen von weniger als 1.0 m
 Tiefe beziehungsweise Höhe;
 1
 
-11)
-12)
+13)
+14)
 
 NG 622.1
 SR 700
@@ -1147,7 +1148,7 @@ Plangenehmigung eingereicht, sind die Bauten und Anlagen erneut auszustecken.
 Meldepflicht für Solaranlagen
 
 Bauvorhaben für bewilligungsfreie Solaranlagen gemäss Art. 18a
-Abs. 1 RPG13) und Art. 32a der eidgenössischen Raumplanungsverordnung (RPV)14) sind mindestens 30 Tage vor Baubeginn auf dem amtlichen Formular der Gemeinde zu melden. Es sind Ansichts- und Situationspläne beizulegen, welche die genügende Anpassung auf dem Dach
+Abs. 1 RPG15) und Art. 32a der eidgenössischen Raumplanungsverordnung (RPV)16) sind mindestens 30 Tage vor Baubeginn auf dem amtlichen Formular der Gemeinde zu melden. Es sind Ansichts- und Situationspläne beizulegen, welche die genügende Anpassung auf dem Dach
 belegen.
 1
 
@@ -1161,8 +1162,8 @@ hat der Gemeinderat spätestens fünf Arbeitstage vor Baubeginn ein
 Bauverbot für das gemeldete Bauvorhaben zu verfügen. Einem allfälligen Rechtsmittel kommt keine aufschiebende Wirkung zu.
 3
 
-13)
-14)
+15)
+16)
 
 SR 700
 NG 700.1
@@ -1309,7 +1310,7 @@ einem Bericht und bezeichnet das Gebiet in einem Plan.
 
 Fälligkeit von Ausgleichszahlungen
 
-Ausgleichszahlungen werden im Zeitpunkt des Inkrafttretens der neuen Rechtsverhältnisse gemäss Art. 84 Abs. 2 PBG 15) fällig und sind ab
+Ausgleichszahlungen werden im Zeitpunkt des Inkrafttretens der neuen Rechtsverhältnisse gemäss Art. 84 Abs. 2 PBG 17) fällig und sind ab
 diesem Zeitpunkt zu fünf Prozent zu verzinsen; abweichende Regelungen im Einvernehmen der Betroffenen bleiben vorbehalten.
 1
 
@@ -1321,7 +1322,7 @@ Ergeben sich bei der Vermessung Korrekturen im Landumlegungsplan, entscheidet de
 Kosten
 
 Die Zahlungsmodalitäten für die Kosten der Landumlegung richten
-sich nach der Gebührengesetzgebung16).
+sich nach der Gebührengesetzgebung18).
 1
 
 7 Amtliche Kosten
@@ -1330,7 +1331,7 @@ sich nach der Gebührengesetzgebung16).
 
 Gebühren
 
-Die Gebühren richten sich nach der Gebührengesetzgebung 17).
+Die Gebühren richten sich nach der Gebührengesetzgebung19).
 
 Weitere Gebühren gestützt auf die kantonale Spezialgesetzgebung
 werden zusätzlich in Rechnung gestellt.
@@ -1344,10 +1345,10 @@ Verursacherin oder dem Verursacher sind Auslagen gemäss der Gebührengesetzgebu
 
 NG 611.1
 NG 265.5
-17)
+19)
 NG 265.5
-15)
-16)
+17)
+18)
 
 22
 
@@ -1368,11 +1369,11 @@ Das Inkasso dieser amtlichen Kosten erfolgt durch die Gemeinde.
 8 Übergangs- und Schlussbestimmungen
 § 62a *
 
-►Übergangsbestimmung◄18)
+►Übergangsbestimmung◄20)
 
 Die Umrechnung der Ausnützungsübertragung gemäss Art. 176
-PBG19) wirkt sich beim begünstigten und beim belasteten Grundstück
-ausschliesslich auf den prozentualen Höchstanteil an Hauptbauten gemäss Art. 104a Abs. 2 PBG20) aus.
+PBG21) wirkt sich beim begünstigten und beim belasteten Grundstück
+ausschliesslich auf den prozentualen Höchstanteil an Hauptbauten gemäss Art. 104a Abs. 2 PBG22) aus.
 1
 
 Die auf das begünstigte Grundstück übertragenen anrechenbaren
@@ -1390,18 +1391,18 @@ durch die im Zeitpunkt der Übertragung zulässige Anzahl Vollgeschosse.
 1. Gegenstand
 
 Diese Übergangsbestimmungen regeln die Zuständigkeit und das Verfahren für die Bewilligung von Photovoltaik-Grossanlagen gemäss Art.
-71a des eidgenössischen Energiegesetzes (EnG) 21). Nicht erfasst sind
+71a des eidgenössischen Energiegesetzes (EnG)23). Nicht erfasst sind
 Anschlussleitungen und Anlagenteile, die eine Genehmigung des Bundes bedürfen.
 1
 
 Abs. 2 und 3 bereits in Kraft
 NG 611.1
-20)
+22)
 NG 611.1
-21)
+23)
 SR 730.0
-18)
-19)
+20)
+21)
 
 23
 
@@ -1410,7 +1411,7 @@ SR 730.0
 
 2. Zuständigkeit
 
-Der Regierungsrat ist Bewilligungsinstanz für Photovoltaik-Grossanlagen gemäss Art. 9g der eidgenössischen Energieverordnung (EnV) 22).
+Der Regierungsrat ist Bewilligungsinstanz für Photovoltaik-Grossanlagen gemäss Art. 9g der eidgenössischen Energieverordnung (EnV)24).
 1
 
 2
@@ -1427,7 +1428,7 @@ Das Baugesuch ist bei der Direktion einzureichen.
 Neben den Unterlagen gemäss § 42 f. muss das Baugesuch zusätzlich
 enthalten:
 1.
-die Angaben gemäss Art. 9h Abs. 2 EnV23);
+die Angaben gemäss Art. 9h Abs. 2 EnV25);
 2.
 ein Konzept einschliesslich einer Kostenschätzung zum vollständigen Rückbau und zur Wiederherstellung der Ausgangslage.
 2
@@ -1437,7 +1438,7 @@ Direktion als auch in den Standortgemeinden öffentlich auf.
 3
 
 Sie holt die Zustimmung der Standortgemeinde gemäss Art. 71a Abs.
-3 EnG24) ein.
+3 EnG26) ein.
 4
 
 § 63
@@ -1446,14 +1447,14 @@ Sie holt die Zustimmung der Standortgemeinde gemäss Art. 71a Abs.
 1. Regierungsratsverordnung
 
 Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz
-über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)25) wird wie folgt geändert: …
+über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)27) wird wie folgt geändert: …
 1
 
 § 64
 
 2. Gebührenverordnung
 
-Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung) 26) wird wie folgt
+Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung)28) wird wie folgt
 geändert: …
 1
 
@@ -1462,21 +1463,21 @@ geändert: …
 3. Landratsbeschluss Moorschutz
 
 Der Landratsbeschluss vom 15. Dezember 1999 über den Schutz der
-Moore von nationaler Bedeutung27) wird wie folgt geändert: …
+Moore von nationaler Bedeutung29) wird wie folgt geändert: …
 1
 
 SR 730.01
 SR 730.01
-24)
-SR 730.0
-25)
-NG 152.11
 26)
-NG 265.51
+SR 730.0
 27)
+NG 152.11
+28)
+NG 265.51
+29)
 NG 332.13
-22)
-23)
+24)
+25)
 
 24
 
@@ -1486,21 +1487,21 @@ NG 332.13
 4. Landschaftsschutzverordnung
 
 Die Verordnung vom 1. April 1998 über die Landschaftsschutzzonen
-(Landschaftsschutzverordnung)28) wird wie folgt geändert: …
+(Landschaftsschutzverordnung)30) wird wie folgt geändert: …
 1
 
 § 67
 
 5. Kantonale Energieverordnung
 
-Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)29) wird wie folgt geändert: …
+Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)31) wird wie folgt geändert: …
 1
 
 § 68
 
 6. Kantonale Umweltschutzverordnung
 
-Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV) 30) wird wie
+Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV)32) wird wie
 folgt geändert: …
 1
 
@@ -1508,7 +1509,7 @@ folgt geändert: …
 
 7. Kantonale Landwirtschaftsverordnung
 
-Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)31) wird wie folgt
+Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)33) wird wie folgt
 geändert: …
 1
 
@@ -1516,7 +1517,7 @@ geändert: …
 
 8. Kantonale Waldverordnung
 
-Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)32) wird wie folgt geändert: …
+Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)34) wird wie folgt geändert: …
 1
 
 § 71
@@ -1526,24 +1527,24 @@ Inkrafttreten
 
 Die §§ 1–5, 8 und 40–71 treten am 1. Januar 2015 in Kraft.
 
-Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG 33)
-gemeindeweise in Kraft34).
+Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG 35)
+gemeindeweise in Kraft36).
 2
 
 NG 332.21
 NG 641.11
-30)
-NG 721.11
-31)
-NG 821.11
 32)
-NG 831.11
+NG 721.11
 33)
-NG 611.1
+NG 821.11
 34)
+NG 831.11
+35)
+NG 611.1
+36)
 Gemeindeweises Inkrafttreten gemäss NG 611.111
-28)
-29)
+30)
+31)
 
 25
 
@@ -1584,6 +1585,7 @@ der Skizze nicht berücksichtigt.
 28
 
 611.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -2048,9 +2050,160 @@ eingefügt
 
 2023-048
 
+27.08.2024
+
+01.10.2024
+
+Ingress
+
+geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 13 Abs. 1, 1.
+
+geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 13 Abs. 1, 2.
+
+geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 14 Abs. 1, 2.
+
+geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 14 Abs. 1, 3.
+
+geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 16 Abs. 1
+
+geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 16 Abs. 2
+
+eingefügt
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 22 Abs. 2
+
+eingefügt
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 23 Abs. 2
+
+aufgehoben
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 23 Abs. 3
+
+aufgehoben
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 25
+
+aufgehoben
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 26
+
+Titel geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 26 Abs. 1
+
+geändert
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 26 Abs. 5
+
+aufgehoben
+
+2024-024
+
+27.08.2024
+
+01.10.2024
+
+§ 30a Abs. 3
+
+geändert
+
+2024-024
+
 30
 
 611.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2072,6 +2225,16 @@ Erstfassung
 
 A 2014, 2144
 
+Ingress
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
+
 § 10
 
 18.09.2018
@@ -2092,6 +2255,26 @@ eingefügt
 
 A 2014, 2144
 
+§ 13 Abs. 1, 1.
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
+
+§ 13 Abs. 1, 2.
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
+
 § 14
 
 25.11.2014
@@ -2101,6 +2284,26 @@ A 2014, 2144
 eingefügt
 
 A 2014, 2144
+
+§ 14 Abs. 1, 2.
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
+
+§ 14 Abs. 1, 3.
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
 
 § 15
 
@@ -2121,6 +2324,26 @@ A 2014, 2144
 eingefügt
 
 A 2014, 2144
+
+§ 16 Abs. 1
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
+
+§ 16 Abs. 2
+
+27.08.2024
+
+01.10.2024
+
+eingefügt
+
+2024-024
 
 § 17
 
@@ -2192,6 +2415,16 @@ eingefügt
 
 A 2014, 2144
 
+§ 22 Abs. 2
+
+27.08.2024
+
+01.10.2024
+
+eingefügt
+
+2024-024
+
 § 23
 
 25.11.2014
@@ -2201,6 +2434,26 @@ A 2014, 2144
 eingefügt
 
 A 2014, 2144
+
+§ 23 Abs. 2
+
+27.08.2024
+
+01.10.2024
+
+aufgehoben
+
+2024-024
+
+§ 23 Abs. 3
+
+27.08.2024
+
+01.10.2024
+
+aufgehoben
+
+2024-024
 
 § 24
 
@@ -2222,6 +2475,16 @@ eingefügt
 
 A 2014, 2144
 
+§ 25
+
+27.08.2024
+
+01.10.2024
+
+aufgehoben
+
+2024-024
+
 § 26
 
 25.11.2014
@@ -2231,6 +2494,36 @@ A 2014, 2144
 eingefügt
 
 A 2014, 2144
+
+§ 26
+
+27.08.2024
+
+01.10.2024
+
+Titel geändert
+
+2024-024
+
+§ 26 Abs. 1
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
+
+§ 26 Abs. 5
+
+27.08.2024
+
+01.10.2024
+
+aufgehoben
+
+2024-024
 
 § 27
 
@@ -2272,6 +2565,19 @@ eingefügt
 
 A 2018, 1611
 
+31
+
+611.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 30
 
 25.11.2014
@@ -2301,6 +2607,16 @@ A 2018, 1611
 eingefügt
 
 A 2018, 1611
+
+§ 30a Abs. 3
+
+27.08.2024
+
+01.10.2024
+
+geändert
+
+2024-024
 
 § 30b
 
@@ -2411,19 +2727,6 @@ A 2018, 1611
 geändert
 
 A 2018, 1611
-
-31
-
-611.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 41 Abs. 2
 
