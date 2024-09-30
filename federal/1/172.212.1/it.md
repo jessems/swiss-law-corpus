@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2000-282-20230101-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2000-282-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale dell’interno
 
 (OOrg-DFI)
 
-del 28 giugno 2000 (Stato 1° gennaio 2023)
+del 28 giugno 2000 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -227,7 +227,7 @@ Al fine di raggiungere questi obiettivi, l’UFSP assume le funzioni seguenti:
   - 4.[^31] medicina riproduttiva, fatte salve le competenze dell’Ufficio federale dello stato civile e dell’Ufficio federale di statistica,
   - 5.[^32] esami genetici sull’essere umano, fatte salve le competenze dell’Ufficio federale di polizia,
   - 6.[^33] ricerca sull’essere umano, inclusa la ricerca sulle cellule staminali embrionali umane,
-  - 7.[^34] impiego di farmaci, tabacco e altri articoli per fumatori, prodotti del tabacco, stupefacenti, organismi e sostanze chimiche,
+  - 7.[^34] impiego di farmaci, prodotti del tabacco e sigarette elettroniche, stupefacenti, organismi e sostanze chimiche,
   - 8.[^35] formazione, perfezionamento e aggiornamento nelle professioni mediche accademiche,
   - 9.[^36] assicurazione malattie, assicurazione infortuni e assicurazione militare;
 - b.[^37] indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed aggiornamento nelle professioni mediche accademiche;
@@ -402,7 +402,7 @@ La presente ordinanza entra in vigore il 1° agosto 20
 [^31]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
 [^32]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
 [^33]: Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^34]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^34]: Introdotto dal n. I dell’O dell’8 mag. 2013 (RU 2013 1447). Nuovo testo giusta l’all. 4 n. II 1 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
 [^35]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
 [^36]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
 [^37]: Nuovo testo giusta l’all. n. 3 dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
