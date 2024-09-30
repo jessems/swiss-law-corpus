@@ -1,579 +1,339 @@
 ---
 jurisdiction: "UR"
 number: "70.3917"
-title: "REGLEMENT über Geldspiele"
+title: "Reglement über Geldspiele"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/241376/de"
+version: "2024-10-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.3917/versions/1086/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18193"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.3917
-REGLEMENT
-über Geldspiele
-(Geldspielreglement; GSR)
-(vom 1. Dezember 20201; Stand am 1. Januar 2024)
+
+Reglement<br>über Geldspiele
+
+(Geldspielreglement, GSR)
+
+Vom 01.12.2020 (Stand 01.10.2024)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 2, 4, 5, 6, 9, 13, 14 und 15 der Verordnung vom
-18. Mai 2020 über Geldspie-le (Geldspielverordnung, GSV) 2,
+
+gestützt auf Artikel 2, 4, 5, 6, 9, 13, 14 und 15 der Verordnung vom 18. Mai 2020 über Geldspiele (Geldspielverordnung, GSV, RB 70.3915),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeines
+# 1 Allgemeines
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Reglement führt die Geldspielverordnung näher aus. Es regelt verschiedene Bewilligungsvoraussetzungen, Zuständigkeiten und Verfahren.
 
-1 Dieses Reglement führt die Geldspielverordnung näher aus. Es regelt
+<sup>2</sup> Soweit Reingewinne aus Grossspielen und deren Zinsen dem Sportfonds zugewiesen werden, gilt das Sportreglement (RB 10.4113).
 
-verschiedene Bewilligungsvoraussetzungen, Zuständigkeiten und
-Verfahren.
+# 2 Zuständige Behörden
 
-2 Soweit Reingewinne aus Grossspielen und deren Zinsen dem Sportfonds
+###### Artikel 2 Direktionssekretariat Sicherheitsdirektion
 
-zugewiesen werden, gilt das Sportreglement3.
-2. Abschnitt:
+<sup>1</sup> Das Direktionssekretariat der Sicherheitsdirektion ist die kantonale Aufsichts- und Vollzugsbehörde im Bereich der Kleinspiele.
 
-Zuständige Behörden
+<sup>2</sup> Es überwacht die Durchführung von Kleinspielen in Zusammenarbeit mit dem Amt für Kantonspolizei.
 
-Artikel 2
+<sup>3</sup> Es vollzieht die Geldspielgesetzgebung und ist, abgesehen von der Verwendung der Mittel des Lotteriefonds, für alle Entscheide zuständig, soweit nicht ausdrücklich etwas anderes geregelt ist.
 
-Direktionssekretariat Sicherheitsdirektion
+<sup>4</sup> Es kann für die Wahrnehmung der Aufsichts- und Vollzugsaufgaben Richtlinien erlassen.
 
-1 Das Direktionssekretariat der Sicherheitsdirektion ist die kantonale
+###### Artikel 3 Gesundheits-, Sozial- und Umweltdirektion
 
-Aufsichts- und Vollzugsbehörde im Bereich der Kleinspiele.
+<sup>1</sup> Die Gesundheits-, Sozial- und Umweltdirektion ergreift Massnahmen zur Prävention von exzessivem Geldspiel.
 
-2 Es überwacht die Durchführung von Kleinspielen in Zusammenarbeit mit
+<sup>2</sup> Sie stellt Beratungs- und Behandlungsangebote für spielsuchtgefährdete und spielsüchtige Personen und deren Umfeld zur Verfügung.
 
-dem Amt für Kantonspolizei.
+<sup>3</sup> Sie kann ihre Aufgaben ganz oder teilweise auf Dritte übertragen.
 
-3 Es vollzieht die Geldspielgesetzgebung und ist, abgesehen von der
+<sup>4</sup> Sie verteilt nach Rücksprache mit der Sicherheitsdirektion die Gelder aus der Spielsuchtabgabe.
 
-Verwendung der Mittel des Lotteriefonds, für alle Entscheide zuständig,
-soweit nicht ausdrücklich etwas anderes geregelt ist.
-4 Es kann für die Wahrnehmung der Aufsichts- und Vollzugsaufgaben Richt-
+# 3 Kleinlotterien
 
-linien erlassen.
+###### Artikel 4 Verfahren
 
-AB vom 11. Dezember 2020
-RB 70.3915
-3
-RB 10.4113
-1
-2
+<sup>1</sup> Für ein Gesuch um Bewilligung einer Kleinlotterie ist das amtliche Formular zu verwenden.
 
-1
+<sup>2</sup> Das Gesuch muss enthalten:
 
-70.3917
-Artikel 3
+- a) Name und Sitz der Veranstalterin oder des Veranstalters und die Namen der leitenden Organe
+- b) Bezeichnung des Lotteriezwecks und die vorgesehene Verwendung des Reingewinns
+- c) ein Gewinnplan, der die Anzahl der Lose, den Lospreis, die Anzahl und die Art der Gewinne sowie die Gewinnsumme enthält
+- d) Angaben über die Art und Weise, den Zeitpunkt und die Dauer des Losverkaufs, über das Ziehungsverfahren und dessen Durchführung
+- e) die Bezeichnung einer verantwortlichen Person
 
-Gesundheits-, Sozial- und Umweltdirektion
+###### Artikel 5 Bewilligungsvoraussetzungen
 
-1 Die Gesundheits-, Sozial- und Umweltdirektion ergreift Massnahmen zur
+<sup>1</sup> Eine Kleinlotterie wird ganz oder teilweise bewilligt, wenn ein Bedürfnis dafür nachgewiesen wird.
 
-Prävention von exzessivem Geldspiel.
+###### Artikel 6 Ziehung und Publikation
 
-2 Sie stellt Beratungs- und Behandlungsangebote für spielsuchtgefährdete
+<sup>1</sup> Die Ziehung ist unter Beizug eines Notars vorzunehmen.
 
-und spielsüchtige Personen und deren Umfeld zur Verfügung.
+<sup>2</sup> Die Veranstalterin oder der Veranstalter hat im Amtsblatt zu publizieren:
 
-3 Sie kann ihre Aufgaben ganz oder teilweise auf Dritte übertragen.
-4 Sie verteilt nach Rücksprache mit der Sicherheitsdirektion die Gelder aus
+- a) den Zeitpunkt der erfolgten Ziehung
+- b) die Bezugsquellen für Ziehungslisten
+- c) den Hinweis darauf, dass Gewinne, die nicht innert einem halben Jahr nach Publikation abgeholt werden, der Veranstalterin oder dem Veranstalter verfallen
 
-der Spielsuchtabgabe.
-3. Abschnitt:
+<sup>3</sup> Die Publikation im Amtsblatt hat innert 14 Tagen nach der Ziehung zu erfolgen.
 
-Kleinlotterien
+###### Artikel 7 Berichterstattung und Rechnungslegung
 
-Artikel 4
+<sup>1</sup> Innert 14 Tagen nach der Ziehung ist dem Direktionssekretariat der Sicherheitsdirektion ein Ziehungsprotokoll zuzustellen. Das Ziehungsprotokoll muss enthalten:
 
-Verfahren
+- a) Angaben über Ort, Zeitpunkt und Durchführung der Ziehung
+- b) Namen und Adressen aller mitwirkenden Personen, insbesondere des Notars
+- c) die Ziehungsliste mit den gezogenen Nummern und Treffern
 
-1 Für ein Gesuch um Bewilligung einer Kleinlotterie ist das amtliche
+<sup>2</sup> Innert 30 Tagen nach der Ausrichtung aller Gewinne oder nach deren Verfall gemäss Artikel 6 Absatz 2 Buchstabe c sind dem Direktionssekretariat der Sicherheitsdirektion ein Bericht sowie eine Abrechnung zuzustellen. Folgende Angaben müssen enthalten sein:
 
-Formular zu verwenden.
+- a) die Gesamtzahl der verkauften Lose und den Gesamterlös aus dem Losverkauf
+- b) die Unkosten der Lotteriedurchführung
+- c) die ausgerichtete Gewinnsumme
+- d) die der Veranstalterin oder dem Veranstalter zufallende Gewinnsumme
+- e) die Art der Verwendung des Reingewinns
+- f) Angaben über den Spielverlauf
 
-2 Das Gesuch muss enthalten:
+# 4 Kleinlotterien an einem Unterhaltungsanlass
 
-a) Name und Sitz der Veranstalterin oder des Veranstalters und die Namen
-der leitenden Organe;
-b) Bezeichnung des Lotteriezwecks und die vorgesehene Verwendung des
-Reingewinns;
-c) ein Gewinnplan, der die Anzahl der Lose, den Lospreis, die Anzahl und
-die Art der Gewinne sowie die Gewinnsumme enthält;
-d) Angaben über die Art und Weise, den Zeitpunkt und die Dauer des
-Losverkaufs, über das Ziehungsverfahren und dessen Durchführung;
-e) die Bezeichnung einer verantwortlichen Person.
-Artikel 5
+###### Artikel 8 Begriff
 
-Bewilligungsvoraussetzungen
+<sup>1</sup> Kleinlotterien an einem Unterhaltungsanlass sind Kleinlotterien, die an einem Unterhaltungsanlass veranstaltet werden, deren Gewinne ausschliesslich in Sachpreisen bestehen, bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne im unmittelbaren Zusammenhang mit dem Unterhaltungsanlass erfolgen und bei denen die maximale Summe aller Einsätze tief ist.
 
-Eine Kleinlotterie wird ganz oder teilweise bewilligt, wenn ein Bedürfnis
-dafür nachgewiesen wird.
-Artikel 6
+###### Artikel 9 Verfahren: Meldepflichtige Kleinlotterien an einem Unterhaltungsanlass
 
-Ziehung und Publikation
+<sup>1</sup> Nicht bewilligungs- aber meldepflichtige Kleinlotterien an einem Unterhaltungsanlass sind mindestens 14 Tage vor der Durchführung dem Direktionssekretariat der Sicherheitsdirektion zu melden. Es ist das amtliche Formular zu verwenden.
 
-1 Die Ziehung ist unter Beizug eines Notars vorzunehmen.
-2 Die Veranstalterin oder der Veranstalter hat im Amtsblatt zu publizieren:
+<sup>2</sup> Die Meldung muss enthalten:
 
-a) den Zeitpunkt der erfolgten Ziehung;
-b) die Bezugsquellen für Ziehungslisten;
+- a) Name und Sitz der Veranstalterin oder des Veranstalters
+- b) Angabe der Grössenordnung der vorgesehenen Lotteriesumme
+- c) Angaben über die Art und Weise, den Zeitpunkt und den Ort der Durchführung des Unterhaltungsanlasses
+- d) die Bezeichnung einer verantwortlichen Person
 
-2
+###### Artikel 10 Verfahren: Bewilligungspflichtige Kleinlotterien an einem Unterhaltungsanlass
 
-70.3917
-c) den Hinweis darauf, dass Gewinne, die nicht innert einem halben Jahr
-nach Publikation abgeholt werden, der Veranstalterin oder dem Veranstalter verfallen.
-3 Die Publikation im Amtsblatt hat innert 14 Tagen nach der Ziehung zu
+<sup>1</sup> Die Veranstalterin oder der Veranstalter von bewilligungspflichtigen Kleinlotterien an einem Unterhaltungsanlass hat für das Gesuch das amtliche Formular zu verwenden.
 
-erfolgen.
+<sup>2</sup> Das Gesuch muss enthalten:
 
-Artikel 7
+- a) Name und Sitz der Veranstalterin oder des Veranstalters
+- b) Angabe der Grössenordnung der vorgesehenen Lotteriesumme
+- c) Angaben über die Art und Weise, den Zeitpunkt und den Ort der Durchführung des Unterhaltungsanlasses
+- d) die Bezeichnung einer verantwortlichen Person
 
-Berichterstattung und Rechnungslegung
+###### Artikel 11 Bewilligungsvoraussetzungen: Veranstalterin und Veranstalter
 
-1 Innert 14 Tagen nach der Ziehung ist dem Direktionssekretariat der
+<sup>1</sup> Veranstalterinnen oder Veranstalter von Kleinlotterien an einem Unterhaltungsanlass können nur juristische Personen mit Sitz im Kanton Uri sein.
 
-Sicherheitsdirektion ein Ziehungsprotokoll zuzustellen. Das Ziehungsprotokoll muss enthalten:
-a) Angaben über Ort, Zeitpunkt und Durchführung der Ziehung;
-b) Namen und Adressen aller mitwirkenden Personen, insbesondere des
-Notars;
-c) die Ziehungsliste mit den gezogenen Nummern und Treffern.
-2 Innert 30 Tagen nach der Ausrichtung aller Gewinne oder nach deren
+<sup>2</sup> Die Bewilligung ist nicht übertragbar.
 
-Verfall gemäss Artikel 6 Absatz 2 Buchstabe c sind dem Direktionssekretariat der Sicherheitsdirektion ein Bericht sowie eine Abrechnung zuzustellen.
-Folgende Angaben müssen enthalten sein:
-a) die Gesamtzahl der verkauften Lose und den Gesamterlös aus dem
-Losverkauf;
-b) die Unkosten der Lotteriedurchführung;
-c) die ausgerichtete Gewinnsumme;
-d) die der Veranstalterin oder dem Veranstalter zufallende Gewinnsumme;
-e) die Art der Verwendung des Reingewinns;
-f) Angaben über den Spielverlauf.
-4. Abschnitt:
+###### Artikel 12 \* Bewilligungsvoraussetzungen: Zulässige Einsätze
 
-Kleinlotterien an einem Unterhaltungsanlass
+<sup>1</sup> Für Kleinlotterien an einem Unterhaltungsanlass gelten folgende Höchstbeträge:
 
-Artikel 8
+- a) für einen einzelnen Einsatz:
+- b) für Mehrfach- oder Tageskarten:
+- c) für die Summe aller Einsätze:
 
-Begriff
+###### Artikel 13 Bewilligungsvoraussetzungen: Minimale Gewinnmöglichkeit
 
-Kleinlotterien an einem Unterhaltungsanlass sind Kleinlotterien, die an
-einem Unterhaltungsanlass veranstaltet werden, deren Gewinne
-ausschliesslich in Sachpreisen bestehen, bei denen die Ausgabe der Lose,
-die Losziehung und die Ausrichtung der Gewinne im unmittelbaren
-Zusammenhang mit dem Unterhaltungsanlass erfolgen und bei denen die
-maximale Summe aller Einsätze tief ist.
+<sup>1</sup> Der Wert der Gewinne beträgt mindestens 40 Prozent der Summe aller Einsätze. Mindestens jedes zehnte Los weist einen Gewinn auf.
 
-3
+###### Artikel 14 Bewilligungsvoraussetzungen: Zahlenmässige Beschränkung
 
-70.3917
-Artikel 9
+<sup>1</sup> Der gleichen Gesuchstellerin oder dem gleichen Gesuchsteller werden pro Jahr höchstens zwei Bewilligungen für Kleinlotterien an einem Unterhaltungsanlass erteilt.
 
-Verfahren
-a) Meldepflichtige Kleinlotterien an einem Unterhaltungsanlass
+###### Artikel 15 Abrechnung
 
-1 Nicht bewilligungs- aber meldepflichtige Kleinlotterien an einem Unterhal-
+<sup>1</sup> Innert 30 Tagen nach Abschluss der bewilligungspflichtigen Kleinlotterie an einem Unterhaltungsanlass ist dem Direktionssekretariat der Sicherheitsdirektion eine Abrechnung einzureichen.
 
-tungsanlass sind mindestens 14 Tage vor der Durchführung dem Direktionssekretariat der Sicherheitsdirektion zu melden. Es ist das amtliche Formular
-zu verwenden.
-2 Die Meldung muss enthalten:
+<sup>2</sup> Die Abrechnung muss folgende Angaben enthalten:
 
-a) Name und Sitz der Veranstalterin oder des Veranstalters;
-b) Angabe der Grössenordnung der vorgesehenen Lotteriesumme;
-c) Angaben über die Art und Weise, den Zeitpunkt und den Ort der Durchführung des Unterhaltungsanlasses;
-d) die Bezeichnung einer verantwortlichen Person.
-Artikel 10
+- a) die Gesamtzahl der verkauften Lose und den Gesamterlös aus dem Losverkauf
+- b) die Unkosten der Durchführung der Kleinlotterie an einem Unterhaltungsanlass
+- c) die ausgerichtete Gewinnsumme
+- d) die der Veranstalterin oder dem Veranstalter zufallende Gewinnsumme
+- e) die Art der Verwendung des Reingewinns
 
-b) Bewilligungspflichtige Kleinlotterien an einem Unterhaltungsanlass
+# 5 Spiellokale
 
-1 Die Veranstalterin oder der Veranstalter von bewilligungspflichtigen Klein-
+###### Artikel 16 Verfahren
 
-lotterien an einem Unterhaltungsanlass hat für das Gesuch das amtliche
-Formular zu verwenden.
-2 Das Gesuch muss enthalten:
+<sup>1</sup> Das Gesuch um Bewilligung eines Spiellokals hat Angaben zu enthalten über:
 
-a) Name und Sitz der Veranstalterin oder des Veranstalters;
-b) Angabe der Grössenordnung der vorgesehenen Lotteriesumme;
-c) Angaben über die Art und Weise, den Zeitpunkt und den Ort der Durchführung des Unterhaltungsanlasses;
-d) die Bezeichnung einer verantwortlichen Person.
-Artikel 11
+- a) die Person der Gesuchstellerin oder des Gesuchstellers, bei juristischen Personen mit Handelsregisterauszug
+- b) die für den Betrieb verantwortliche Person
+- c) die Inhaberin oder den Inhaber der Veranstalterbewilligung
+- d) die Lage des Lokals
+- e) die Anzahl und Art der Spielgeräte
 
-Bewilligungsvoraussetzungen
-a) Veranstalterin und Veranstalter
+<sup>2</sup> Zur Prüfung der persönlichen Voraussetzungen der verantwortlichen Person sind dem Gesuch eine Wohnsitzbestätigung und ein Strafregisterauszug beizulegen.
 
-1 Veranstalterinnen oder Veranstalter von Kleinlotterien an einem Unterhal-
+<sup>3</sup> Das Direktionssekretariat der Sicherheitsdirektion leitet die Gesuchsunterlagen zur Stellungnahme an den Gemeinderat der Einwohnergemeinde weiter.
 
-tungsanlass können nur juristische Personen mit Sitz im Kanton Uri sein.
-2 Die Bewilligung ist nicht übertragbar.
+###### Artikel 17 Bewilligungsvoraussetzungen
 
-4
+<sup>1</sup> Die Spiellokalbewilligung wird nur an Personen erteilt, die einen einwandfreien Leumund geniessen, Wohnsitz im Kanton Uri haben und Gewähr für eine ordnungsgemässe Betriebsführung bieten.
 
-70.3917
-Artikel 124
+<sup>2</sup> Bau-, gesundheits- und feuerpolizeiliche Bewilligungen bleiben vorbehalten.
 
-b) Zulässige Einsätze
+<sup>3</sup> Mit der Bewilligung können Bedingungen und Auflagen verknüpft werden.
 
-Für Kleinlotterien an einem Unterhaltungsanlass gelten folgende Höchstbeträge:
-a) für einen einzelnen Einsatz
-5 Franken
-b) für Mehrfach- oder Tageskarten
-50 Franken
-c) für die Summe aller Einsätze
-50 000 Franken
-Artikel 13
+# 6 Verwendung der finanziellen Mittel des Lotteriefonds
 
-c) Minimale Gewinnmöglichkeit
+###### Artikel 18 Unterstützte Bereiche
 
-Der Wert der Gewinne beträgt mindestens 40 Prozent der Summe aller
-Einsätze. Mindestens jedes zehnte Los weist einen Gewinn auf.
-Artikel 14
+<sup>1</sup> Der Kanton unterstützt gemeinnützige Zwecke, namentlich wohltätige und kulturelle Aktionen, Veranstaltungen, Körperschaften und Organisationen.
 
-d) Zahlenmässige Beschränkung
+<sup>2</sup> Dazu gehören insbesondere Beiträge, die bezwecken:
 
-Der gleichen Gesuchstellerin oder dem gleichen Gesuchsteller werden pro
-Jahr höchstens zwei Bewilligungen für Kleinlotterien an einem Unterhaltungsanlass erteilt.
-Artikel 15
+- a) einheimische kulturelle Projekte, Veranstaltungen und Aktionen zu unterstützen
+- b) einheimische kulturelle Organisationen und Einrichtungen zu unterstützen
+- c) das einheimische kulturelle Erbe zu sammeln, zu erschliessen und zu erhalten
+- d) den Austausch mit anderen Kulturen zu pflegen
+- e) die einheimische Kultur in der Öffentlichkeit bekannt zu machen und das Interesse daran zu fördern
+- f) gemeinnützige und wohltätige Projekte und Veranstaltungen zu unterstützen
+- g) gemeinnützige und wohltätige Organisationen, Körperschaften und Einrichtungen zu unterstützen
+- h) Notlagen zu lindern und weitere humanitäre Hilfe zu leisten
+- i) die Entwicklungszusammenarbeit zu fördern
 
-Abrechnung
+<sup>3</sup> Beiträge aus dem Lotteriefonds an bauliche Massnahmen sind ausgeschlossen. Ausgenommen sind Beiträge an bauliche Massnahmen von Bauwerken, die von ausserordentlicher Bedeutung für den Kanton Uri sind, vorausgesetzt, die Standortgemeinde leistet einen substanziellen Beitrag. Zudem erlaubt sind Beiträge unter 10'000 Franken an bauliche Massnahmen, die für den Erhalt von mobilen oder immateriellen Kulturgütern notwendig sind. \*
 
-1 Innert 30 Tagen nach Abschluss der bewilligungspflichtigen Kleinlotterie
+###### Artikel 19 Unterstützte Personen, Körperschaften und Organisationen
 
-an einem Unterhaltungsanlass ist dem Direktionssekretariat der Sicherheitsdirektion eine Abrechnung einzureichen.
-2 Die Abrechnung muss folgende Angaben enthalten:
+<sup>1</sup> Beiträge aus dem Lotteriefonds werden in erster Linie Personen, Körperschaften und Organisationen gewährt, die im Kanton Uri wohnen oder ihren Sitz im Kanton haben.
 
-a) die Gesamtzahl der verkauften Lose und den Gesamterlös aus dem
-Losverkauf;
-b) die Unkosten der Durchführung der Kleinlotterie an einem Unterhaltungsanlass;
-c) die ausgerichtete Gewinnsumme;
-d) die der Veranstalterin oder dem Veranstalter zufallende Gewinnsumme;
-e) die Art der Verwendung des Reingewinns.
+<sup>2</sup> Andere Personen, Körperschaften oder Organisationen können unterstützt werden, wenn sie eine enge Beziehung zum Kanton Uri aufweisen oder wenn eine interkantonale oder internationale Unterstützung notwendig oder sinnvoll ist.
 
-Fassung gemäss RRB vom 12. Dezember 2023, in Kraft gesetzt auf den 1. Januar 2024
-(AB vom 15. Dezember 2023).
-4
+###### Artikel 20 Voraussetzungen, Bedingungen und Auflagen
 
-5
+<sup>1</sup> Die Personen, Körperschaften oder Organisationen, die ein Unterstützungsgesuch stellen, müssen nachweisen, dass:
 
-70.3917
-5. Abschnitt:
+- a) die Beiträge wirtschaftlich und zweckentsprechend eingesetzt werden
+- b) bei konkreten Projekten die Restfinanzierung oder bei Startbeiträgen die Folgefinanzierung gesichert ist und
+- c) eine zumutbare Eigenleistung erbracht wird
 
-Spiellokale
+<sup>2</sup> Die Beiträge können mit Bedingungen und Auflagen verbunden werden. Insbesondere kann der Regierungsrat verlangen, dass die unterstützte Person, Körperschaft oder Organisation dem Kanton einen Schlussbericht und eine Schlussabrechnung einreicht.
 
-Artikel 16
+<sup>3</sup> Zugesicherte Beiträge verfallen nach drei Jahren, falls sie innert dieser Frist nicht eingefordert werden oder das Projekt innert dieser Frist nicht verwirklicht oder gestartet und planmässig fortgesetzt wird. Das Gleiche gilt, wenn die verfügten Bedingungen und Auflagen nicht eingehalten werden.
 
-Verfahren
+<sup>4</sup> Bei Hilfsaktionen kann der Regierungsrat von den Bedingungen und Auflagen nach dieser Bestimmung ganz oder teilweise absehen.
 
-1 Das Gesuch um Bewilligung eines Spiellokals hat Angaben zu enthalten
+###### Artikel 21 Form der Beiträge
 
-über:
-a) die Person der Gesuchstellerin oder des Gesuchstellers, bei juristischen
-Personen mit Handelsregisterauszug;
-b) die für den Betrieb verantwortliche Person;
-c) die Inhaberin oder den Inhaber der Veranstalterbewilligung;
-d) die Lage des Lokals;
-e) die Anzahl und Art der Spielgeräte.
-2 Zur Prüfung der persönlichen Voraussetzungen der verantwortlichen
+<sup>1</sup> Beiträge werden als nicht rückzahlbare Beiträge, als Defizitdeckungsbeitrag oder als vergünstigte Darlehen oder Bürgschaften gewährt.
 
-Person sind dem Gesuch eine Wohnsitzbestätigung und ein Strafregisterauszug beizulegen.
-3 Das Direktionssekretariat der Sicherheitsdirektion leitet die Gesuchsunter-
+###### Artikel 22 Höhe der Beiträge
 
-lagen zur Stellungnahme an den Gemeinderat der Einwohnergemeinde
-weiter.
-Artikel 17
+<sup>1</sup> Die Höhe der Beiträge entspricht:
 
-Bewilligungsvoraussetzungen
+- a) bei gemeinnützigen und kulturellen Beiträgen dem gesellschaftlichen bzw. kulturellen Wert des Vorhabens
+- b) bei wohltätigen Beiträgen der Bedeutung des unterstützten Vorhabens
 
-1 Die Spiellokalbewilligung wird nur an Personen erteilt, die einen einwand-
+###### Artikel 23 Gesuch
 
-freien Leumund geniessen, Wohnsitz im Kanton Uri haben und Gewähr für
-eine ordnungsgemässe Betriebsführung bieten.
-2 Bau-, gesundheits- und feuerpolizeiliche Bewilligungen bleiben vorbe-
+<sup>1</sup> Das Gesuch um Beiträge aus dem Lotteriefonds ist dem Regierungsrat einzureichen.
 
-halten.
+<sup>2</sup> Es muss:
 
-3 Mit der Bewilligung können Bedingungen und Auflagen verknüpft werden.
+- a) Angaben zur Person bzw. zur Körperschaft oder Organisation enthalten, die das Gesuch stellt
+- b) das Projekt, die Veranstaltung oder die Organisation beschreiben, dem oder der der Betrag zufliessen soll
+- c) ein Konzept, einen Kostenvoranschlag, einen Finanzierungsplan sowie einen Terminplan für das Projekt oder die Veranstaltung enthalten
 
-6. Abschnitt:
+<sup>3</sup> Dem Gesuch sind alle erforderlichen Unterlagen beizulegen.
 
-Verwendung der finanziellen Mittel des Lotteriefonds
+<sup>4</sup> Gesuche um Projektbeiträge sind vor dem Projektstart einzureichen. Auf nachträglich eingereichte Gesuche tritt der Regierungsrat in der Regel nicht ein.
 
-Artikel 18
+<sup>5</sup> Auf Einreichung eines Gesuchs kann verzichtet werden, wenn das entsprechende Vorhaben auf Antrag einer Direktion oder auf Initiative des Regierungsrats erfolgt.
 
-Unterstützte Bereiche
+###### Artikel 24 Auszahlung
 
-1 Der Kanton unterstützt gemeinnützige Zwecke, namentlich wohltätige und
+<sup>1</sup> Zugesicherte Beiträge werden gemäss der Beitragsverfügung und im Rahmen der im Lotteriefonds verfügbaren Mittel ausbezahlt.
 
-kulturelle Aktionen, Veranstaltungen, Körperschaften und Organisationen.
-2 Dazu gehören insbesondere Beiträge, die bezwecken:
+###### Artikel 25 Abweichungen vom Reglement
 
-a) einheimische kulturelle Projekte, Veranstaltungen und Aktionen zu unterstützen;
-b) einheimische kulturelle Organisationen und Einrichtungen zu unterstützen;
+<sup>1</sup> Bei Beiträgen unter 1'000 Franken kann der Regierungsrat von den Voraussetzungen nach diesem Reglement abweichen.
 
-6
+# 7 Abgaben
 
-70.3917
-c) das einheimische kulturelle Erbe zu sammeln, zu erschliessen und zu
-erhalten;
-d) den Austausch mit anderen Kulturen zu pflegen;
-e) die einheimische Kultur in der Öffentlichkeit bekannt zu machen und das
-Interesse daran zu fördern;
-f) gemeinnützige und wohltätige Projekte und Veranstaltungen zu unterstützen;
-g) gemeinnützige und wohltätige Organisationen, Körperschaften und
-Einrichtungen zu unterstützen;
-h) Notlagen zu lindern und weitere humanitäre Hilfe zu leisten;
-i) die Entwicklungszusammenarbeit zu fördern.
-3 Beiträge aus dem Lotteriefonds an bauliche Massnahmen sind ausge-
+###### Artikel 26 Geschicklichkeitsspielautomaten
 
-schlossen. Der Regierungsrat kann bei Beiträgen unter 10 000 Franken von
-dieser Bestimmung abweichen, sofern es sich um Beiträge an bauliche
-Massnahmen handelt, die für den Erhalt von mobilen oder immateriellen
-Kulturgütern notwendig sind.5
-Artikel 19
+<sup>1</sup> Die Abgabe für das Aufstellen und den Betrieb von bewilligungspflichtigen Geschicklichkeitsautomaten beträgt für Automaten:
 
-Unterstützte Personen, Körperschaften und Organisationen
+- a) mit Geldgewinn oder geldwertem Vorteil, pro Jahr:
+- b) mit geringem Einsatz und Sachgewinn, pro Jahr:
 
-1 Beiträge aus dem Lotteriefonds werden in erster Linie Personen, Körper-
+<sup>2</sup> Die Abgaben werden jährlich erhoben. Die Rechnungstellung erfolgt an die Veranstalterin oder den Veranstalter. Werden Geschicklichkeitsspielautomaten während des Jahres in Betrieb genommen oder ausser Betrieb gesetzt, wird die Abgabe anteilsmässig in Rechnung gestellt oder zurückerstattet. Ein angebrochener Monat wird voll berechnet. \*
 
-schaften und Organisationen gewährt, die im Kanton Uri wohnen oder ihren
-Sitz im Kanton haben.
-2 Andere Personen, Körperschaften oder Organisationen können unterstützt
+###### Artikel 27 Spiellokale
 
-werden, wenn sie eine enge Beziehung zum Kanton Uri aufweisen oder
-wenn eine interkantonale oder internationale Unterstützung notwendig oder
-sinnvoll ist.
-Artikel 20
+<sup>1</sup> Die Abgabe wird jeweils am 1. Januar für das ganze Jahr fällig. Wird ein Spiellokal während des Jahrs in Betrieb genommen oder ausser Betrieb gesetzt, wird die Abgabe anteilmässig in Rechnung gestellt bzw. zurückerstattet. Ein angebrochener Monat wird voll berechnet.
 
-Voraussetzungen, Bedingungen und Auflagen
+###### Artikel 28 Kleinlotterien
 
-1 Die Personen, Körperschaften oder Organisationen, die ein Unterstüt-
+<sup>1</sup> Die Abgabe für das Veranstalten von Kleinlotterien beträgt 1 Prozent der Summe aller Einsätze.
 
-zungsgesuch stellen, müssen nachweisen, dass:
-a) die Beiträge wirtschaftlich und zweckentsprechend eingesetzt werden;
-b) bei konkreten Projekten die Restfinanzierung oder bei Startbeiträgen die
-Folgefinanzierung gesichert ist, und
-c) eine zumutbare Eigenleistung erbracht wird.
-2 Die Beiträge können mit Bedingungen und Auflagen verbunden werden.
+<sup>2</sup> Die Abgabe wird mit dem Beginn des Losverkaufs fällig. Eine Minderung aufgrund unbefriedigenden Abverkaufs wird nicht gewährt.
 
-Insbesondere kann der Regierungsrat verlangen, dass die unterstützte
+###### Artikel 29 Kleinlotterien an einem Unterhaltungsanlass
 
-Eingefügt durch RRB vom 12. Dezember 2023, in Kraft gesetzt auf den 1. Januar 2024
-(AB vom 15. Dezember 2023).
-5
+<sup>1</sup> Die Abgabe für das Veranstalten von bewilligungspflichtigen Kleinlotterien an einem Unterhaltungsanlass beträgt 1 Prozent der Summe aller Einsätze.
 
-7
+<sup>2</sup> Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 15 fällig.
 
-70.3917
-Person, Körperschaft oder Organisation dem Kanton einen Schlussbericht
-und eine Schlussabrechnung einreicht.
-3 Zugesicherte Beiträge verfallen nach drei Jahren, falls sie innert dieser
+###### Artikel 30 Lokale Sportwetten
 
-Frist nicht eingefordert werden oder das Projekt innert dieser Frist nicht
-verwirklicht oder gestartet und planmässig fortgesetzt wird. Das Gleiche gilt,
-wenn die verfügten Bedingungen und Auflagen nicht eingehalten werden.
-4 Bei Hilfsaktionen kann der Regierungsrat von den Bedingungen und
+<sup>1</sup> Die Abgabe für das Veranstalten von lokalen Sportwetten beträgt für Veranstaltungen:
 
-Auflagen nach dieser Bestimmung ganz oder teilweise absehen.
-Artikel 21
+- a) bis 500 Zuschauende, pro Wettkampftag:
+- b) von 501 bis 2'000 Zuschauenden, pro Wettkampftag:
+- c) ab 2'001 Zuschauenden, pro Wettkampftag:
 
-Form der Beiträge
+<sup>2</sup> Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 38 Geldspielgesetz (SR 935.51) fällig.
 
-Beiträge werden als nicht rückzahlbare Beiträge, als Defizitdeckungsbeitrag
-oder als vergünstigte Darlehen oder Bürgschaften gewährt.
-Artikel 22
+###### Artikel 31 Kleine Pokerturniere
 
-Höhe der Beiträge
+<sup>1</sup> Die Abgabe für das Veranstalten von kleinen Pokerturnieren beträgt für Turniere:
 
-Die Höhe der Beiträge entspricht:
-a) bei gemeinnützigen und kulturellen Beiträgen dem gesellschaftlichen
-bzw. kulturellen Wert des Vorhabens
-b) bei wohltätigen Beiträgen der Bedeutung des unterstützten Vorhabens.
-Artikel 23
+- a) bis 50 Teilnehmende, pro Turnier und Tag und Ort:
+- b) von 51 bis 100, Teilnehmenden pro Turnier und Tag und Ort:
+- c) ab 101 Teilnehmenden, pro Turnier und Tag und Ort:
 
-Gesuch
+<sup>2</sup> Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 38 Geldspielgesetz (SR 935.51) fällig.
 
-1 Das Gesuch um Beiträge aus dem Lotteriefonds ist dem Regierungsrat
+# 8 Schlussbestimmungen
 
-einzureichen.
-2 Es muss:
+###### Artikel 32 Aufhebung bisherigen Rechts
 
-a) Angaben zur Person bzw. zur Körperschaft oder Organisation enthalten,
-die das Gesuch stellt;
-b) das Projekt, die Veranstaltung oder die Organisation beschreiben, dem
-oder der der Betrag zufliessen soll;
-c) ein Konzept, einen Kostenvoranschlag, einen Finanzierungsplan sowie
-einen Terminplan für das Projekt oder die Veranstaltung enthalten.
-3 Dem Gesuch sind alle erforderlichen Unterlagen beizulegen.
-4 Gesuche um Projektbeiträge sind vor dem Projektstart einzureichen. Auf
+<sup>1</sup> Das Reglement vom 3. April 2007 über die Verwendung der finanziellen Mittel des Lotteriefonds wird aufgehoben.
 
-nachträglich eingereichte Gesuche tritt der Regierungsrat in der Regel nicht
-ein.
-5 Auf Einreichung eines Gesuchs kann verzichtet werden, wenn das
+###### Artikel 33 Inkrafttreten
 
-entsprechende Vorhaben auf Antrag einer Direktion oder auf Initiative des
-Regierungsrats erfolgt.
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2021 in Kraft.
 
-8
+AB 11.12.2020
 
-70.3917
-Artikel 24
+# Änderungstabelle - Nach Beschluss
 
-Auszahlung
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 01.12.2020 | 01.01.2021 | Erlass | Erstfassung | AB 11.12.2020 |
+| 12.12.2023 | 01.01.2024 | Artikel 12 | totalrevidiert | AB 15.12.2023 |
+| 12.12.2023 | 01.01.2024 | Artikel 26 Abs. 2 | geändert | AB 15.12.2023 |
+| 17.09.2024 | 01.10.2024 | Artikel 18 Abs. 3 | geändert | AB 27.09.2024 |
 
-Zugesicherte Beiträge werden gemäss der Beitragsverfügung und im
-Rahmen der im Lotteriefonds verfügbaren Mittel ausbezahlt.
-Artikel 25
+# Änderungstabelle - Nach Artikel
 
-Abweichungen vom Reglement
-
-Bei Beiträgen unter 1 000 Franken kann der Regierungsrat von den Voraussetzungen nach diesem Reglement abweichen.
-7. Abschnitt:
-
-Abgaben
-
-Artikel 26
-
-Geschicklichkeitsspielautomaten
-
-1 Die Abgabe für das Aufstellen und den Betrieb von bewilligungspflichtigen
-
-Geschicklichkeitsautomaten beträgt für Automaten:
-a) mit Geldgewinn oder geldwertem Vorteil pro Jahr
-b) mit geringem Einsatz und Sachgewinn
-
-pro Jahr
-
-1 000 Franken
-200 Franken
-
-2 Die Abgaben werden jährlich erhoben. Die Rechnungstellung erfolgt an
-
-die Veranstalterin oder den Veranstalter. Werden Geschicklichkeitsspielautomaten während des Jahres in Betrieb genommen oder ausser Betrieb
-gesetzt, wird die Abgabe anteilsmässig in Rechnung gestellt oder zurückerstattet. Ein angebrochener Monat wird voll berechnet. 6
-Artikel 27
-
-Spiellokale
-
-Die Abgabe wird jeweils am 1. Januar für das ganze Jahr fällig. Wird ein
-Spiellokal während des Jahrs in Betrieb genommen oder ausser Betrieb
-gesetzt, wird die Abgabe anteilmässig in Rechnung gestellt bzw. zurückerstattet. Ein angebrochener Monat wird voll berechnet.
-Artikel 28
-
-Kleinlotterien
-
-1 Die Abgabe für das Veranstalten von Kleinlotterien beträgt 1 Prozent der
-
-Summe aller Einsätze.
-
-2 Die Abgabe wird mit dem Beginn des Losverkaufs fällig. Eine Minderung
-
-aufgrund unbefriedigenden Abverkaufs wird nicht gewährt.
-
-Fassung gemäss RRB vom 12. Dezember 2023, in Kraft gesetzt auf den 1. Januar 2024
-(AB vom 15. Dezember 2023).
-6
-
-9
-
-70.3917
-Artikel 29
-
-Kleinlotterien an einem Unterhaltungsanlass
-
-1 Die Abgabe für das Veranstalten von bewilligungspflichtigen Kleinlotterien
-
-an einem Unterhaltungsanlass beträgt 1 Prozent der Summe aller Einsätze.
-2 Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 15 fällig.
-
-Artikel 30
-
-Lokale Sportwetten
-
-1 Die Abgabe für das Veranstalten von lokalen Sportwetten beträgt für
-
-Veranstaltungen:
-a) bis 500 Zuschauende
-
-pro Wettkampftag
-
-50 Franken
-
-b) von 501 bis 2'000 Zuschauenden pro Wettkampftag
-
-250 Franken
-
-c) ab 2'001 Zuschauenden
-
-200 Franken
-
-pro Wettkampftag
-
-2 Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 38
-
-Geldspielgesetz7 fällig.
-Artikel 31
-
-Kleine Pokerturniere
-
-1 Die Abgabe für das Veranstalten von kleinen Pokerturnieren beträgt für
-
-Turniere:
-a) bis 50 Teilnehmende
-
-pro Turnier und Tag
-und Ort
-
-50 Franken
-
-b) von 51 bis 100 Teilnehmenden pro Turnier und Tag
-und Ort
-
-250 Franken
-
-c) ab 101 Teilnehmenden
-
-200 Franken
-
-pro Turnier und Tag
-und Ort
-
-2 Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 38
-
-Geldspielgesetz8 fällig.
-8. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 32
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 3. April 2007 über die Verwendung der finanziellen
-Mittel des Lotteriefonds9 wird aufgehoben.
-
-SR 935.51
-SR 935.51
-9
-RB 70.3917
-7
-8
-
-10
-
-70.3917
-Artikel 33
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2021 in Kraft.
-
-Im Namen des Regierungsrats
-Der Landammann: Urban Camenzind
-Der Kanzleidirektor: Roman Balli
-
-11
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.2020 | 01.01.2021 | Erstfassung | AB 11.12.2020 |
+| Artikel 12 | 12.12.2023 | 01.01.2024 | totalrevidiert | AB 15.12.2023 |
+| Artikel 18 Abs. 3 | 17.09.2024 | 01.10.2024 | geändert | AB 27.09.2024 |
+| Artikel 26 Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | AB 15.12.2023 |
