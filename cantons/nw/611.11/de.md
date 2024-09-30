@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.11/versions/1223/show_as_json"
+version: "2024-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.11/versions/1402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Vollzugsverordnung<br>zum Planungs- und Baugesetz[^1]
 
 (Planungs- und Bauverordnung, PBV)
 
-vom 25.11.2014 (Stand 01.01.2024)
+vom 25.11.2014 (Stand 01.10.2024)
 
 Der Regierungsrat von Nidwalden,
 
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 173 des Gesetzes vom 21. Mai 2014 über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz, PBG)[^2],
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 173 des Gesetzes vom 21. Mai 2014 über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz, PBG)[^2], \*
 
 beschliesst:
 
@@ -152,8 +152,8 @@ beschliesst:
 
 <sup>1</sup> Die Häufigkeit eines Ereignisses wird bezeichnet als:
 
-- 1. häufig: bei einer Wahrscheinlichkeit bis 100 Jahre;
-- 2. mittel: bei einer Wahrscheinlichkeit bis 300 Jahre, oder;
+- 1. \* häufig: bei einer Wahrscheinlichkeit bis 30 Jahre;
+- 2. \* mittel: bei einer Wahrscheinlichkeit bis 100 Jahre, oder;
 - 3. selten: bei einer Wahrscheinlichkeit bis 300 Jahre, oder;
 - 4. sehr selten: bei einer Wahrscheinlichkeit über 300 Jahre.
 
@@ -162,8 +162,8 @@ beschliesst:
 <sup>1</sup> Die Gebiete sind zuzuweisen:
 
 - 1. der Gefahrenzone 1: bei erheblicher Gefährdung;
-- 2. der Gefahrenzone 2: bei mittlerer Gefährdung sowie bei Wasserprozessen und spontanen Rutschungen mit mittlerer Häufigkeit unabhängig der Intensität;
-- 3. der Gefahrenzone 3: bei allen übrigen Gefährdungen.
+- 2. \* der Gefahrenzone 2: bei mittlerer Gefährdung in allen Prozessen, bei geringer Gefährdung in den Wasser- und Rutschprozessen;
+- 3. \* der Gefahrenzone 3: bei allen übrigen Gefährdungen einschliesslich Restgefährdung.
 
 ###### § 15 \* Allgemeine Bestimmungen 1. Grundsatz
 
@@ -174,7 +174,9 @@ beschliesst:
 
 ###### § 16 \* 2. Nachweis Naturgefahren
 
-<sup>1</sup> Der Nachweis Naturgefahren ist auf Verlangen der Gemeinde durch eine anerkannte Fachexpertin oder einen anerkannten Fachexperten zu erbringen.
+<sup>1</sup> Die gesuchstellende Person hat den Nachweis Naturgefahren so einzureichen, dass die Elemente gemäss Art. 71 Abs. 2 PBG[^7] bedarfsgerecht aufgezeigt werden. \*
+
+<sup>2</sup> Werden diese Elemente im Nachweis Naturgefahren nicht bedarfsgerecht aufgezeigt, kann die Gemeinde verlangen, dass er verbessert oder durch eine anerkannte Expertin oder einen anerkannten Experten erbracht werden muss. \*
 
 ###### § 17 \* 3. Massnahmen gegen Umweltgefährdung
 
@@ -232,13 +234,13 @@ beschliesst:
 - 6. Rutschen des gesamten Geländes;
 - 7. partieller oder differentieller Rutschung.
 
+<sup>2</sup> Die Gebäudehülle ist so zu realisieren, dass sie bei Belastungen durch Naturgefahren keinen erheblichen Schaden nimmt. \*
+
 ###### § 23 \* 3. prozessspezifische Bauvorgaben a) wasserhaltige Prozesse im Allgemeinen
 
 <sup>1</sup> Sind Bauten und Anlagen wasserhaltigen Prozessen ausgesetzt, sind die Aussenwände bis zur Überschwemmungshöhe bei seltenen Ereignissen in dichter Bauweise auszuführen.
 
-<sup>2</sup> Die Gebäudehülle ist so zu realisieren, dass sie durch den Wassereinstau keinen Schaden nimmt.
-
-<sup>3</sup> Durchdringungen der Gebäudehülle sind bis auf die Überschwemmungshöhe bei seltenen Ereignissen dicht auszuführen.
+<sup>2–3</sup> … \*
 
 ###### § 24 \* b) Seehochwasser
 
@@ -248,15 +250,11 @@ beschliesst:
 
 <sup>3</sup> Bei Bauten und Anlagen, die in Ufernähe einem erhöhten Wellenschlag ausgesetzt sind, ist dieser Umstand zusätzlich zu den Überschwemmungshöhen angemessen zu berücksichtigen.
 
-###### § 25 \* c) Aawasser
+###### § 25 \* …
 
-<sup>1</sup> Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungshöhe bei seltenen Ereignissen des Aawassers kein Wasser in Gebäude eindringen kann.
+###### § 26 \* d) Fliessgewässer, Oberflächenabfluss \*
 
-<sup>2</sup> Die Überflutungshöhen können bei der Gemeindeverwaltung eingesehen werden.
-
-###### § 26 \* d) Wildbäche
-
-<sup>1</sup> Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungs- und Geschiebeablagerungshöhe bei seltenen Ereignissen der Wildbäche kein Wasser ins Gebäude eindringen kann. Die Lichtschächte sind über diese Höhe hochzuziehen.
+<sup>1</sup> Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungs- und Geschiebeablagerungshöhe bei seltenen Ereignissen kein Wasser ins Gebäude eindringen kann. \*
 
 <sup>2</sup> Gefährdete Gebäudeseiten sind baulich dicht auszugestalten. Sofern Öffnungen auf diesen Gebäudeseiten unabdingbar sind, sind sie mit dichten, druck- und schlagfesten Türen, Toren und Fenstern auszustatten.
 
@@ -264,7 +262,7 @@ beschliesst:
 
 <sup>4</sup> Die Gebäude sind zum Schutz vor Unterkolkung ausreichend zu fundieren.
 
-<sup>5</sup> Die lokal massgebende Schutzhöhe ist im Nachweis Naturgefahren zu ermitteln und darzustellen.
+<sup>5</sup> … \*
 
 ###### § 27 \* e) Rutschungen
 
@@ -319,7 +317,7 @@ beschliesst:
 - 1. bereits vor Inkrafttreten dieser Bestimmung als Bauzonen ausgeschieden waren; und
 - 2. besonders gefährdet sind.
 
-<sup>3</sup> Bei der Ausscheidung der Abflusskorridorzonen ist der Kataster der Gefahrengebiete und Abflusskorridore gemäss Art. 12a Wasserrechtsgesetz (WRG)25 zu berücksichtigen.
+<sup>3</sup> Bei der Ausscheidung der Abflusskorridorzonen ist der Kataster der Gefahrengebiete und Abflusskorridore gemäss Art. 9 des Gewässergesetzes[^8] zu berücksichtigen. \*
 
 ###### § 30b \* Abflussverändernde Bauten und Anlagen
 
@@ -365,15 +363,15 @@ beschliesst:
 
 <sup>3</sup> Der Gemeinderat kann ausnahmsweise in der Baubewilligung den Verhältnissen angepasste Auflagen über Breite und Art der Ausführung der Zufahrt zum Baugrundstück anordnen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen der Strassengesetzgebung[^7].
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen der Strassengesetzgebung[^9].
 
 ###### § 32 ►Dachvorsprünge, Abgrabungen, Einfahrten◄
 
-<sup>1</sup> Bei der Ausgestaltung von Dachvorsprüngen, Abgrabungen und Einfahrten im Sinne von Art. 102 PBG[^8] sind die Skizzen im Anhang zu beachten.
+<sup>1</sup> Bei der Ausgestaltung von Dachvorsprüngen, Abgrabungen und Einfahrten im Sinne von Art. 102 PBG[^10] sind die Skizzen im Anhang zu beachten.
 
 ###### § 33 ►Giebelbauten◄
 
-<sup>1</sup> Die Bebaubarkeit eines Grundstücks wird gemäss Art. 103 PBG[^9] durch die direkten Verbindungen des höchsten Punktes des Giebels mit den Punkten an den Gebäudeseiten begrenzt (Anhang).
+<sup>1</sup> Die Bebaubarkeit eines Grundstücks wird gemäss Art. 103 PBG[^11] durch die direkten Verbindungen des höchsten Punktes des Giebels mit den Punkten an den Gebäudeseiten begrenzt (Anhang).
 
 ###### § 34 \* …
 
@@ -404,7 +402,7 @@ beschliesst:
   -  1 Abstellplatz für je 3 Betten oder je Motelschlafraum;
   -  für Betriebe mit einem grösseren Saal kann der Gemeinderat Abweichungen bewilligen;
   -  Betriebe, die abseits von für den Motorfahrzeugverkehr geöffneten Strassen liegen, kann der Gemeinderat von der Erstellungspflicht befreien;
-- 7. Übrige Bauten und Anlagen: für Schulen, Verkaufsgeschäfte, Einkaufszentren, Unterhaltungsstätten (Theater, Konzertsaal, Kino, Versammlungslokal usw.), Sportanlagen, Bahnstationen, Kirchen usw. gilt die VSS-Norm[^10] als Richtlinie; der Gemeinderat kann die Anzahl unter Berücksichtigung der örtlichen Verhältnisse reduzieren.
+- 7. Übrige Bauten und Anlagen: für Schulen, Verkaufsgeschäfte, Einkaufszentren, Unterhaltungsstätten (Theater, Konzertsaal, Kino, Versammlungslokal usw.), Sportanlagen, Bahnstationen, Kirchen usw. gilt die VSS-Norm[^12] als Richtlinie; der Gemeinderat kann die Anzahl unter Berücksichtigung der örtlichen Verhältnisse reduzieren.
 
 ###### § 36 ►2. Lage◄
 
@@ -450,7 +448,7 @@ beschliesst:
 - 3. die nutzungsmässige Zweckänderung bestehender Bauten und Anlagen;
 - 4. die wesentliche Veränderung von Fassaden und Dachflächen in Gestaltung oder Farbe;
 - 5. \* der Bau von Solaranlagen auf Kultur- und Naturdenkmälern von kantonaler oder nationaler Bedeutung, im landschaftlich empfindlichen Siedlungsgebiet und in Ortsbildschutzzonen;
-- 6. die Erstellung von Verkehrsanlagen einschliesslich Abstell- und Verkehrsflächen für Fahrzeuge, sofern sich das Verfahren nicht nach der Strassengesetzgebung[^11] richtet;
+- 6. die Erstellung von Verkehrsanlagen einschliesslich Abstell- und Verkehrsflächen für Fahrzeuge, sofern sich das Verfahren nicht nach der Strassengesetzgebung[^13] richtet;
 - 7. die Anlage und Veränderung von Werk-, Lager- und Ablagerungsplätzen;
 - 8. die Anlage und Veränderung von Campingplätzen;
 - 9. die Erstellung von Schwimmbassins und ‑teichen, Aussenantennen, Wintergärten, Hundezwinger und dergleichen;
@@ -461,7 +459,7 @@ beschliesst:
 
 <sup>1</sup> Keiner Baubewilligung bedürfen:
 
-- 1. Solaranlagen gemäss Art. 18a Abs. 1 RPG[^12];
+- 1. Solaranlagen gemäss Art. 18a Abs. 1 RPG[^14];
 - 2. kleine Nebenanlagen wie insbesondere:
   -  freistehende Gartencheminées;
   -  unterirdisch verlegte Leitungen für Hausanschlüsse und zugehörige Schächte;
@@ -548,7 +546,7 @@ beschliesst:
 
 ###### § 47 Meldepflicht für Solaranlagen
 
-<sup>1</sup> Bauvorhaben für bewilligungsfreie Solaranlagen gemäss Art. 18a Abs. 1 RPG[^13] und Art. 32a der eidgenössischen Raumplanungsverordnung (RPV)[^14] sind mindestens 30 Tage vor Baubeginn auf dem amtlichen Formular der Gemeinde zu melden. Es sind Ansichts- und Situationspläne beizulegen, welche die genügende Anpassung auf dem Dach belegen.
+<sup>1</sup> Bauvorhaben für bewilligungsfreie Solaranlagen gemäss Art. 18a Abs. 1 RPG[^15] und Art. 32a der eidgenössischen Raumplanungsverordnung (RPV)[^16] sind mindestens 30 Tage vor Baubeginn auf dem amtlichen Formular der Gemeinde zu melden. Es sind Ansichts- und Situationspläne beizulegen, welche die genügende Anpassung auf dem Dach belegen.
 
 <sup>2</sup> Die Gemeinde hat die Meldung an die Nidwaldner Sachversicherung (NSV) sowie bei Bauvorhaben ausserhalb der Bauzone an die Direktion weiterzuleiten. \*
 
@@ -625,19 +623,19 @@ beschliesst:
 
 ###### § 57 Fälligkeit von Ausgleichszahlungen
 
-<sup>1</sup> Ausgleichszahlungen werden im Zeitpunkt des Inkrafttretens der neuen Rechtsverhältnisse gemäss Art. 84 Abs. 2 PBG[^15] fällig und sind ab diesem Zeitpunkt zu fünf Prozent zu verzinsen; abweichende Regelungen im Einvernehmen der Betroffenen bleiben vorbehalten.
+<sup>1</sup> Ausgleichszahlungen werden im Zeitpunkt des Inkrafttretens der neuen Rechtsverhältnisse gemäss Art. 84 Abs. 2 PBG[^17] fällig und sind ab diesem Zeitpunkt zu fünf Prozent zu verzinsen; abweichende Regelungen im Einvernehmen der Betroffenen bleiben vorbehalten.
 
 <sup>2</sup> Ergeben sich bei der Vermessung Korrekturen im Landumlegungsplan, entscheidet der Gemeinderat über Nach- und Rückforderungen.
 
 ###### § 58 Kosten
 
-<sup>1</sup> Die Zahlungsmodalitäten für die Kosten der Landumlegung richten sich nach der Gebührengesetzgebung[^16].
+<sup>1</sup> Die Zahlungsmodalitäten für die Kosten der Landumlegung richten sich nach der Gebührengesetzgebung[^18].
 
 # 7 Amtliche Kosten
 
 ###### § 59 \* Gebühren
 
-<sup>1</sup> Die Gebühren richten sich nach der Gebührengesetzgebung[^17].
+<sup>1</sup> Die Gebühren richten sich nach der Gebührengesetzgebung[^19].
 
 <sup>2</sup> Weitere Gebühren gestützt auf die kantonale Spezialgesetzgebung werden zusätzlich in Rechnung gestellt.
 
@@ -653,9 +651,9 @@ beschliesst:
 
 # 8 Übergangs- und Schlussbestimmungen
 
-###### § 62a \* ►Übergangsbestimmung◄[^18]
+###### § 62a \* ►Übergangsbestimmung◄[^20]
 
-<sup>1</sup> Die Umrechnung der Ausnützungsübertragung gemäss Art. 176 PBG[^19] wirkt sich beim begünstigten und beim belasteten Grundstück ausschliesslich auf den prozentualen Höchstanteil an Hauptbauten gemäss Art. 104a Abs. 2 PBG[^20] aus.
+<sup>1</sup> Die Umrechnung der Ausnützungsübertragung gemäss Art. 176 PBG[^21] wirkt sich beim begünstigten und beim belasteten Grundstück ausschliesslich auf den prozentualen Höchstanteil an Hauptbauten gemäss Art. 104a Abs. 2 PBG[^22] aus.
 
 <sup>2</sup> Die auf das begünstigte Grundstück übertragenen anrechenbaren Bruttogeschossflächen sind in übertragene anrechenbare Gebäudeflächen zugunsten von Gebäuden und Teilen von Gebäuden, die mehr als 4.5 m über das massgebende Terrain hinausragen dürfen, umzurechnen.
 
@@ -663,11 +661,11 @@ beschliesst:
 
 ###### § 62b \* Übergangsbestimmungen zur Änderung vom 12. Dezember 2023 betreffend die Bewilligung für Photovoltaik-Grossanlagen 1. Gegenstand
 
-<sup>1</sup> Diese Übergangsbestimmungen regeln die Zuständigkeit und das Verfahren für die Bewilligung von Photovoltaik-Grossanlagen gemäss Art. 71a des eidgenössischen Energiegesetzes (EnG)[^21]. Nicht erfasst sind Anschlussleitungen und Anlagenteile, die eine Genehmigung des Bundes bedürfen.
+<sup>1</sup> Diese Übergangsbestimmungen regeln die Zuständigkeit und das Verfahren für die Bewilligung von Photovoltaik-Grossanlagen gemäss Art. 71a des eidgenössischen Energiegesetzes (EnG)[^23]. Nicht erfasst sind Anschlussleitungen und Anlagenteile, die eine Genehmigung des Bundes bedürfen.
 
 ###### § 62c \* 2. Zuständigkeit
 
-<sup>1</sup> Der Regierungsrat ist Bewilligungsinstanz für Photovoltaik-Grossanlagen gemäss Art. 9g der eidgenössischen Energieverordnung (EnV)[^22].
+<sup>1</sup> Der Regierungsrat ist Bewilligungsinstanz für Photovoltaik-Grossanlagen gemäss Art. 9g der eidgenössischen Energieverordnung (EnV)[^24].
 
 <sup>2</sup> Die Direktion führt das Bewilligungsverfahren durch.
 
@@ -677,50 +675,50 @@ beschliesst:
 
 <sup>2</sup> Neben den Unterlagen gemäss § 42 f. muss das Baugesuch zusätzlich enthalten:
 
-- 1. die Angaben gemäss Art. 9h Abs. 2 EnV[^23];
+- 1. die Angaben gemäss Art. 9h Abs. 2 EnV[^25];
 - 2. ein Konzept einschliesslich einer Kostenschätzung zum vollständigen Rückbau und zur Wiederherstellung der Ausgangslage.
 
 <sup>3</sup> Die Direktion veröffentlicht das Baugesuch und legt es sowohl auf der Direktion als auch in den Standortgemeinden öffentlich auf.
 
-<sup>4</sup> Sie holt die Zustimmung der Standortgemeinde gemäss Art. 71a Abs. 3 EnG[^24] ein.
+<sup>4</sup> Sie holt die Zustimmung der Standortgemeinde gemäss Art. 71a Abs. 3 EnG[^26] ein.
 
 ###### § 63 Änderung bisherigen Rechts 1. Regierungsratsverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^25] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^27] wird wie folgt geändert: …
 
 ###### § 64 2. Gebührenverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung)[^26] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung)[^28] wird wie folgt geändert: …
 
 ###### § 65 3. Landratsbeschluss Moorschutz
 
-<sup>1</sup> Der Landratsbeschluss vom 15. Dezember 1999 über den Schutz der Moore von nationaler Bedeutung[^27] wird wie folgt geändert: …
+<sup>1</sup> Der Landratsbeschluss vom 15. Dezember 1999 über den Schutz der Moore von nationaler Bedeutung[^29] wird wie folgt geändert: …
 
 ###### § 66 4. Landschaftsschutzverordnung
 
-<sup>1</sup> Die Verordnung vom 1. April 1998 über die Landschaftsschutzzonen (Landschaftsschutzverordnung)[^28] wird wie folgt geändert: …
+<sup>1</sup> Die Verordnung vom 1. April 1998 über die Landschaftsschutzzonen (Landschaftsschutzverordnung)[^30] wird wie folgt geändert: …
 
 ###### § 67 5. Kantonale Energieverordnung
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)[^29] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)[^31] wird wie folgt geändert: …
 
 ###### § 68 6. Kantonale Umweltschutzverordnung
 
-<sup>1</sup> Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV)[^30] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV)[^32] wird wie folgt geändert: …
 
 ###### § 69 7. Kantonale Landwirtschaftsverordnung
 
-<sup>1</sup> Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)[^31] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)[^33] wird wie folgt geändert: …
 
 ###### § 70 8. Kantonale Waldverordnung
 
-<sup>1</sup> Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)[^32] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)[^34] wird wie folgt geändert: …
 
 ###### § 71 Inkrafttreten
 
 <sup>1</sup> Die §§ 1–5, 8 und 40–71 treten am 1. Januar 2015 in Kraft.
 
-<sup>2</sup> Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG[^33] gemeindeweise in Kraft[^34].
+<sup>2</sup> Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG[^35] gemeindeweise in Kraft[^36].
 
 # A1 Anhang
 
@@ -796,17 +794,39 @@ A 2014, 2144
 | 12.12.2023 | 01.01.2024 | § 62b | eingefügt | 2023-048 |
 | 12.12.2023 | 01.01.2024 | § 62c | eingefügt | 2023-048 |
 | 12.12.2023 | 01.01.2024 | § 62d | eingefügt | 2023-048 |
+| 27.08.2024 | 01.10.2024 | Ingress | geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 13 Abs. 1, 1. | geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 13 Abs. 1, 2. | geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 14 Abs. 1, 2. | geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 14 Abs. 1, 3. | geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 16 Abs. 1 | geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 16 Abs. 2 | eingefügt | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 22 Abs. 2 | eingefügt | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 23 Abs. 2 | aufgehoben | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 23 Abs. 3 | aufgehoben | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 25 | aufgehoben | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 26 | Titel geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 26 Abs. 1 | geändert | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 26 Abs. 5 | aufgehoben | 2024-024 |
+| 27.08.2024 | 01.10.2024 | § 30a Abs. 3 | geändert | 2024-024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | A 2014, 2144 |
+| Ingress | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
 | § 10 | 18.09.2018 | *keine Angabe* | totalrevidiert | A 2018, 1611 |
 | § 13 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 13 Abs. 1, 1. | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
+| § 13 Abs. 1, 2. | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
 | § 14 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 14 Abs. 1, 2. | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
+| § 14 Abs. 1, 3. | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
 | § 15 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 16 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 16 Abs. 1 | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
+| § 16 Abs. 2 | 27.08.2024 | 01.10.2024 | eingefügt | 2024-024 |
 | § 17 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 18 | 25.11.2014 | 01.04.2018 | totalrevidiert | A 2014, 2144 |
 | § 19 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
@@ -814,10 +834,17 @@ A 2014, 2144
 | § 20 | 20.03.2018 | 01.04.2018 | totalrevidiert | A 2018, 591 |
 | § 21 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 22 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 22 Abs. 2 | 27.08.2024 | 01.10.2024 | eingefügt | 2024-024 |
 | § 23 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 23 Abs. 2 | 27.08.2024 | 01.10.2024 | aufgehoben | 2024-024 |
+| § 23 Abs. 3 | 27.08.2024 | 01.10.2024 | aufgehoben | 2024-024 |
 | § 24 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 25 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 25 | 27.08.2024 | 01.10.2024 | aufgehoben | 2024-024 |
 | § 26 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 26 | 27.08.2024 | 01.10.2024 | Titel geändert | 2024-024 |
+| § 26 Abs. 1 | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
+| § 26 Abs. 5 | 27.08.2024 | 01.10.2024 | aufgehoben | 2024-024 |
 | § 27 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 28 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 29 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
@@ -825,6 +852,7 @@ A 2014, 2144
 | § 30 | 25.11.2014 | 01.04.2018 | totalrevidiert | A 2014, 2144 |
 | Titel 3.6 | 18.09.2018 | 01.10.2018 | eingefügt | A 2018, 1611 |
 | § 30a | 18.09.2018 | 01.10.2018 | eingefügt | A 2018, 1611 |
+| § 30a Abs. 3 | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
 | § 30b | 18.09.2018 | 01.10.2018 | eingefügt | A 2018, 1611 |
 | § 30c | 18.09.2018 | 01.10.2018 | eingefügt | A 2018, 1611 |
 | § 30d | 18.09.2018 | 01.10.2018 | eingefügt | A 2018, 1611 |
@@ -846,37 +874,39 @@ A 2014, 2144
 | § 62c | 12.12.2023 | 01.01.2024 | eingefügt | 2023-048 |
 | § 62d | 12.12.2023 | 01.01.2024 | eingefügt | 2023-048 |
 
-[^1]: Die mit ►◄ gekennzeichneten §§ treten gemäss NG 611.11 gemeindeweise in Kraft
+[^1]: Die mit ►◄ gekennzeichneten §§ treten gemäss NG 611.111 gemeindeweise in Kraft
 [^2]: NG 611.1
 [^3]: SR 700
 [^4]: NG 611.1
 [^5]: NG 611.1
 [^6]: NG 611.1
-[^7]: NG 622.1
-[^8]: NG 611.1
-[^9]: NG 611.1
-[^10]: Vereinigung Schweizerischer Strassenfachleute, 8005 Zürich
-[^11]: NG 622.1
-[^12]: SR 700
-[^13]: SR 700
-[^14]: NG 700.1
-[^15]: NG 611.1
-[^16]: NG 265.5
-[^17]: NG 265.5
-[^18]: Abs. 2 und 3 bereits in Kraft
-[^19]: NG 611.1
-[^20]: NG 611.1
-[^21]: SR 730.0
-[^22]: SR 730.01
-[^23]: SR 730.01
-[^24]: SR 730.0
-[^25]: NG 152.11
-[^26]: NG 265.51
-[^27]: NG 332.13
-[^28]: NG 332.21
-[^29]: NG 641.11
-[^30]: NG 721.11
-[^31]: NG 821.11
-[^32]: NG 831.11
-[^33]: NG 611.1
-[^34]: Gemeindeweises Inkrafttreten gemäss NG 611.111
+[^7]: NG 611.1
+[^8]: NG 631.1
+[^9]: NG 622.1
+[^10]: NG 611.1
+[^11]: NG 611.1
+[^12]: Vereinigung Schweizerischer Strassenfachleute, 8005 Zürich
+[^13]: NG 622.1
+[^14]: SR 700
+[^15]: SR 700
+[^16]: NG 700.1
+[^17]: NG 611.1
+[^18]: NG 265.5
+[^19]: NG 265.5
+[^20]: Abs. 2 und 3 bereits in Kraft
+[^21]: NG 611.1
+[^22]: NG 611.1
+[^23]: SR 730.0
+[^24]: SR 730.01
+[^25]: SR 730.01
+[^26]: SR 730.0
+[^27]: NG 152.11
+[^28]: NG 265.51
+[^29]: NG 332.13
+[^30]: NG 332.21
+[^31]: NG 641.11
+[^32]: NG 721.11
+[^33]: NG 821.11
+[^34]: NG 831.11
+[^35]: NG 611.1
+[^36]: Gemeindeweises Inkrafttreten gemäss NG 611.111
