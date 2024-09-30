@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239982/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. Juli 2024)
+Vom 7. November 2007 (Stand 1. Oktober 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 5a Abs. 2, 5b Abs. 2, 9 Abs. 3, 10 Abs. 1, 11
@@ -44,7 +44,6 @@ SAR 153.100
 SAR 165.170
 
 * Änderungstabellen am Schluss des Erlasses
-2007 S. 397
 
 1
 
@@ -101,8 +100,8 @@ darin für die Berufsfachschulen adaptierten Kontenrahmen des Harmonisierten Rec
 GAAP FER 21 und des Handbuchs für das Finanz- und Rechnungswesen gemäss Absatz 2 entspricht. *
 § 7a * Externe Revisionsstelle
 1 Die externe Revisionsstelle (natürliche Personen und Revisionsunternehmen) der
-gemäss § 15 GBW bezeichneten Berufsfachschulen muss über die entsprechende eidgenössische Zulassung gemäss den Bestimmungen des Bundesgesetzes über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) vom 16. Dezember 2005 1) verfügen.
-2 § 6 Abs. 1 des Unvereinbarkeitsgesetzes vom 29. November 1983 2) ist sinngemäss
+gemäss § 15 GBW bezeichneten Berufsfachschulen muss über die entsprechende eidgenössische Zulassung gemäss den Bestimmungen des Bundesgesetzes über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) vom 16. Dezember 2005 4) verfügen.
+2 § 6 Abs. 1 des Unvereinbarkeitsgesetzes vom 29. November 1983 5) ist sinngemäss
 anwendbar.
 3 Die Person, welche die Revision leitet, darf das Mandat längstens während sieben
 Jahren ausführen. Sie darf das gleiche Mandat erst nach einem Unterbruch von drei
@@ -124,8 +123,8 @@ Entscheide gemäss Absatz 1,
 b)
 Entscheide über die Erteilung von Diplomen.
 
-1)
-2)
+4)
+5)
 
 SR 221.302
 SAR 150.300
@@ -165,11 +164,11 @@ Praxis und die Berufsfachschule die notwendigen Massnahmen an. Die Abteilung Ber
 
 Anerkennung von Kursen für Berufsbildnerinnen und Berufsbildnern in
 Lehrbetrieben
-1 Der Kanton anerkennt Kurse von Institutionen, welche die bundesrechtlichen Vorschriften und den Lehrplan, Ausgabe 2016, der Schweizerischen Berufsbildungsämter-Konferenz (SBBK) 1) erfüllen. Dem Gesuch an die Abteilung Berufsbildung und
+1 Der Kanton anerkennt Kurse von Institutionen, welche die bundesrechtlichen Vorschriften und den Lehrplan, Ausgabe 2016, der Schweizerischen Berufsbildungsämter-Konferenz (SBBK) 6) erfüllen. Dem Gesuch an die Abteilung Berufsbildung und
 Mittelschule sind Kursprogramm, Kursinhalte, Kurskalkulation und Qualitätskonzept
 beizulegen. *
 
-1)
+6)
 
 4
 
@@ -402,7 +401,7 @@ Fr. 40.– pro Stunde verlangen.
 
 § 33
 Schulärztlicher Dienst
-1 Für den schulärztlichen Dienst gelten die §§ 19–27 der Verordnung über die Schuldienste vom 3. Mai 2017 1) sinngemäss. *
+1 Für den schulärztlichen Dienst gelten die §§ 19–27 der Verordnung über die Schuldienste vom 3. Mai 2017 7) sinngemäss. *
 2 Bei nicht kantonalen Berufsfachschulen kann der Schulvorstand, bei kantonalen Berufsfachschulen und bei der Kantonalen Schule für Berufsbildung die Abteilung Berufsbildung und Mittelschule eine oder mehrere Schulärztinnen beziehungsweise einen oder mehrere Schulärzte beauftragen. *
 
 3. Qualifikationsverfahren und Ausweise
@@ -415,7 +414,7 @@ und Mittelschule. *
 3 Für die Organisation der schulischen Qualifikationen sind die Schulleitungen der
 jeweiligen Schulen beziehungsweise die von den Schulen beauftragten Prüfungsleitungen zuständig. *
 
-1)
+7)
 
 10
 
@@ -602,11 +601,11 @@ Kosten- und Leistungsrechnungen der gemäss § 15 GBW bezeichneten Berufsfachsch
 Stationäre Einrichtungen und Anstalten *
 1 Stationäre Einrichtungen und Anstalten übernehmen für ihre Berufslernenden bei
 innerkantonalem Schulbesuch die Gemeindebeiträge der besuchten Schule und bei
-ausserkantonalem Schulbesuch die Beiträge gemäss den interkantonalen Vereinbarungen 1). *
+ausserkantonalem Schulbesuch die Beiträge gemäss den interkantonalen Vereinbarungen 8). *
 2 Bei externem Schulbesuch von Berufslernenden vergütet der Kanton den stationären
 Einrichtungen und Anstalten die Beiträge gemäss Absatz 1. *
 
-1)
+8)
 
 Zur Zeit kommen folgende Vereinbarungen in Frage: Das Regionale Schulabkommen über
 die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
@@ -634,7 +633,7 @@ Aargau wird unter Berücksichtigung der zumutbaren Eigenleistung festgelegt.
 kann der Kanton auf Gesuch hin Beiträge gewähren, wenn ein ausgewiesenes Bedürfnis besteht.
 § 62
 Überbetriebliche Kurse und vergleichbare Angebote
-1 Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den in der interkantonalen Berufsfachschulvereinbarung 1) festgelegten Tarifen. *
+1 Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den in der interkantonalen Berufsfachschulvereinbarung 9) festgelegten Tarifen. *
 1bis Die Kantonsbeiträge werden auf 120 % der in Absatz 1 genannten Tarife erhöht,
 wenn eine Leistungsvereinbarung gemäss § 58 GBW vorliegt und die Kantonsbeiträge zusammen mit den Beiträgen der Lehrbetriebe die Vollkosten der überbetrieblichen Kurse und vergleichbarer Angebote nicht übersteigen. *
 2 Die Anbietenden der beruflichen Praxis übernehmen die Kosten pro Lernende beziehungsweise Lernenden, welche nach Abzug der Kantonsbeiträge und weiterer Einnahmen verbleiben.
@@ -643,7 +642,7 @@ Absatz 1. *
 4 Die Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten verfügen den Beitrag gemäss Absatz 2 oder 3, wenn Anbietende der beruflichen Praxis
 oder Lernende ohne Lehrverhältnis dies verlangen oder den Beitrag nicht bezahlen. *
 
-1)
+9)
 
 16
 
@@ -662,14 +661,14 @@ Kanton anerkannt sind, anbieten, werden jährlich mit Fr. 100.– pro aargauisch
 Innerkantonale betriebliche Qualifikationsverfahren
 a) Entschädigung
 1 Die Entschädigung der Expertinnen und Experten wird pauschal nach Massgabe folgender Kriterien festgesetzt: *
-a) * Stundenansatz in der Höhe von Fr. 40.–,
+a) * Stundenansatz in der Höhe von Fr. 50.–,
 b) * Dauer des Qualifikationsverfahrens gemäss den einschlägigen Bundesregelungen für den jeweiligen Beruf,
 c) * zeitlicher Aufwand für die Administration, Vorbereitung und Bewertung des
 Qualifikationsverfahrens gemäss Vorgabe der Abteilung Berufsbildung und
 Mittelschule.
 2…*
 3 Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige
-Entschädigungen vom 14. März 2000 1) entschädigt. *
+Entschädigungen vom 14. März 2000 10) entschädigt. *
 § 65
 b) Ausnahmen *
 1
@@ -686,7 +685,7 @@ die Entschädigungen nach den Bestimmungen dieser Kantone.
 2 Für interkantonal ausgearbeitete Prüfungen und Prüfungsmodule kann der Kanton
 anteilsmässig Kostenbeiträge leisten.
 § 68 *
-1)
+10)
 
 …
 
@@ -696,10 +695,8 @@ SAR 165.170
 
 422.211
 § 69
-
-Zwischen- und Sonderprüfungen sowie Validierung nicht formal erworbener Bildung *
-1 Für die notwendige Dauer der Administration, für die Durchführung und Bewertung
-von Zwischen- und Sonderprüfungen sowie für die Validierung nicht formal erworbener Bildung werden Fr. 40.– pro Stunde vergütet. *
+Validierung nicht formal erworbener Bildung *
+1 Für die Validierung nicht formal erworbener Bildung werden den beauftragten Fachpersonen Fr. 50.– pro Stunde vergütet. *
 a) * …
 b) * …
 c) * …
@@ -715,7 +712,7 @@ b)
 Fr. 250.– pro Tag für nachgewiesenen Verdienstausfall,
 c)
 Reisespesen gemäss den §§ 4 ff. der Verordnung über Spesen, Sitzungsgelder
-und übrige Entschädigungen vom 31. Januar 2001 1).
+und übrige Entschädigungen vom 31. Januar 2001 11).
 2 Führt der Kanton selber Kurse für Expertinnen und Experten durch oder beauftragt
 er Organisationen der Arbeitswelt mit der Durchführung, werden die Teilnehmerinnen beziehungsweise Teilnehmer gemäss Absatz 1 entschädigt. Zusätzlich werden
 folgende Beträge ausgerichtet:
@@ -732,7 +729,7 @@ Weitere kursbedingte Aufwendungen, wie etwa die Miete von Unterrichtshilfen, bis
 1 Der Kanton übernimmt die Kosten von Prüfungen, die von einer Institution zentral
 erstellt wurden und von dieser zu beziehen sind.
 
-1)
+11)
 
 18
 
@@ -834,8 +831,7 @@ a)
 der Integration in die Gesellschaft, in die Arbeitswelt oder dem Erhalt der Arbeitsmarktfähigkeit dienen, und
 b)
 von längerfristigem Nutzen sind und nachhaltige Wirkung entfalten.
-2 Namentlich fördert der Kanton Angebote zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung
-(WeBiG) vom 20. Juni 2014 1). *
+2 Namentlich fördert der Kanton Angebote zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung (WeBiG) vom 20. Juni 2014 12). *
 3…*
 § 80a * Beiträge
 1 Beitragsgesuche sind an die Abteilung Berufsbildung und Mittelschule zu richten
@@ -844,7 +840,7 @@ Ausgaben und die Kostendeckung enthalten.
 2 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Ausrichtung von
 Beiträgen.
 
-1)
+12)
 
 SR 419.1
 
@@ -924,6 +920,7 @@ DR. GRÜNENFELDER
 422.211
 Änderungstabelle - Nach Beschluss
 Beschluss
+07.11.2007
 19.05.2010
 19.05.2010
 19.05.2010
@@ -987,11 +984,11 @@ Beschluss
 04.05.2016
 04.05.2016
 04.05.2016
-04.05.2016
 
 24
 
 Inkrafttreten
+01.01.2008
 01.08.2010
 01.08.2010
 01.08.2010
@@ -1055,9 +1052,9 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
 
 Element
+Erlass
 § 23
 § 30 Abs. 3
 § 33 Abs. 2
@@ -1121,9 +1118,9 @@ Ingress
 Titel 4.2.3.
 § 58 Abs. 1
 § 59
-§ 59 Abs. 1
 
 Änderung
+Erstfassung
 totalrevidiert
 geändert
 geändert
@@ -1187,9 +1184,9 @@ eingefügt
 geändert
 geändert
 Titel geändert
-geändert
 
 AGS Fundstelle
+2007 S. 397
 2010 S. 89
 2010 S. 89
 2010 S. 89
@@ -1253,7 +1250,6 @@ AGS Fundstelle
 2016/3-24
 2016/3-24
 2016/3-24
-2016/3-24
 
 422.211
 Beschluss
@@ -1269,12 +1265,12 @@ Beschluss
 04.05.2016
 04.05.2016
 04.05.2016
+04.05.2016
 09.11.2016
 09.11.2016
 09.11.2016
 03.05.2017
 03.05.2017
-18.03.2020
 18.03.2020
 18.03.2020
 18.03.2020
@@ -1338,12 +1334,12 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2016
 01.01.2017
 01.01.2017
 01.01.2017
 01.08.2018
 01.08.2018
-01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1395,6 +1391,7 @@ Inkrafttreten
 01.08.2020
 
 Element
+§ 59 Abs. 1
 § 62 Abs. 4
 Titel 4.3.1.
 § 71 Abs. 1
@@ -1461,9 +1458,9 @@ Titel 3.2.
 § 46 Abs. 1, lit. i)
 § 49 Abs. 2
 § 52
-§ 53
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -1529,7 +1526,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
 aufgehoben
 
 AGS Fundstelle
@@ -1545,12 +1541,12 @@ AGS Fundstelle
 2016/3-24
 2016/3-24
 2016/3-24
+2016/3-24
 2016/7-43
 2016/7-43
 2016/7-43
 2017/8-03
 2017/8-03
-2020/5-09
 2020/5-09
 2020/5-09
 2020/5-09
@@ -1610,6 +1606,7 @@ Beschluss
 18.03.2020
 18.03.2020
 18.03.2020
+18.03.2020
 21.09.2022
 21.09.2022
 21.09.2022
@@ -1620,6 +1617,9 @@ Beschluss
 13.03.2024
 13.03.2024
 13.03.2024
+03.07.2024
+03.07.2024
+03.07.2024
 
 26
 
@@ -1629,6 +1629,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2020
 01.01.2023
 01.01.2023
 01.01.2023
@@ -1639,8 +1640,12 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.10.2024
+01.10.2024
+01.10.2024
 
 Element
+§ 53
 § 59 Abs. 1
 § 59 Abs. 2
 § 60a
@@ -1656,8 +1661,12 @@ Element
 Ingress
 § 46
 § 48
+§ 64 Abs. 1, lit. a)
+§ 69
+§ 69 Abs. 1
 
 Änderung
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -1673,6 +1682,9 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+geändert
+Titel geändert
+geändert
 
 AGS Fundstelle
 2020/5-09
@@ -1680,6 +1692,7 @@ AGS Fundstelle
 2020/5-09
 2020/5-09
 2020/5-09
+2020/5-09
 2022/15-09
 2022/15-09
 2022/15-09
@@ -1690,10 +1703,14 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/04-03
+2024/07-05
+2024/07-05
+2024/07-05
 
 422.211
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 Ingress
 Ingress
@@ -1757,9 +1774,9 @@ Ingress
 § 36 Abs. 3
 § 41 Abs. 1
 § 42 Abs. 2
-Titel 3.2.
 
 Beschluss
+07.11.2007
 04.05.2016
 03.05.2017
 13.03.2024
@@ -1823,9 +1840,9 @@ Beschluss
 14.05.2014
 18.03.2020
 11.03.2015
-18.03.2020
 
 Inkrafttreten
+01.01.2008
 01.08.2016
 01.08.2018
 01.07.2024
@@ -1889,9 +1906,9 @@ Inkrafttreten
 01.08.2014
 01.08.2020
 01.05.2015
-01.08.2020
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -1955,9 +1972,9 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 AGS Fundstelle
+2007 S. 397
 2016/3-24
 2017/8-03
 2024/04-03
@@ -2021,12 +2038,12 @@ AGS Fundstelle
 2014/3-18
 2020/5-09
 2015/2-05
-2020/5-09
 
 27
 
 422.211
 Element
+Titel 3.2.
 § 42a
 § 43 Abs. 2
 § 46
@@ -2067,6 +2084,7 @@ Titel 4.2.3.
 § 62 Abs. 4
 § 64 Abs. 1
 § 64 Abs. 1, lit. a)
+§ 64 Abs. 1, lit. a)
 § 64 Abs. 1, lit. b)
 § 64 Abs. 1, lit. c)
 § 64 Abs. 2
@@ -2077,6 +2095,8 @@ Titel 4.2.3.
 § 65 Abs. 2
 § 68
 § 69
+§ 69
+§ 69 Abs. 1
 § 69 Abs. 1
 § 69 Abs. 1
 § 69 Abs. 1, lit. a)
@@ -2090,14 +2110,11 @@ Titel 4.3.1.
 § 71 Abs. 3
 § 72 Abs. 1
 § 72 Abs. 2, lit. d)
-§ 72 Abs. 2bis
-§ 73 Abs. 1
-§ 75 Abs. 1
-§ 75 Abs. 2
 
 28
 
 Beschluss
+18.03.2020
 18.03.2020
 19.05.2010
 19.05.2010
@@ -2138,6 +2155,7 @@ Beschluss
 04.05.2016
 14.05.2014
 14.05.2014
+03.07.2024
 14.05.2014
 14.05.2014
 14.05.2014
@@ -2148,18 +2166,16 @@ Beschluss
 14.05.2014
 14.05.2014
 19.05.2010
+03.07.2024
 19.05.2010
+14.05.2014
+03.07.2024
 14.05.2014
 14.05.2014
 14.05.2014
-14.05.2014
 19.05.2010
 19.05.2010
 19.05.2010
-04.05.2016
-04.05.2016
-04.05.2016
-04.05.2016
 04.05.2016
 04.05.2016
 04.05.2016
@@ -2167,6 +2183,7 @@ Beschluss
 04.05.2016
 
 Inkrafttreten
+01.08.2020
 01.08.2020
 01.08.2010
 01.08.2010
@@ -2207,6 +2224,7 @@ Inkrafttreten
 01.08.2016
 01.08.2014
 01.08.2014
+01.10.2024
 01.08.2014
 01.08.2014
 01.08.2014
@@ -2217,18 +2235,16 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2010
+01.10.2024
 01.08.2010
+01.08.2014
+01.10.2024
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
 01.08.2010
 01.08.2010
 01.08.2010
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2236,6 +2252,7 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+geändert
 eingefügt
 aufgehoben
 totalrevidiert
@@ -2276,6 +2293,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -2286,6 +2304,8 @@ aufgehoben
 geändert
 aufgehoben
 Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2296,15 +2316,12 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+2020/5-09
 2020/5-09
 2010 S. 89
 2010 S. 89
@@ -2345,6 +2362,7 @@ AGS Fundstelle
 2016/3-24
 2014/3-18
 2014/3-18
+2024/07-05
 2014/3-18
 2014/3-18
 2014/3-18
@@ -2355,18 +2373,16 @@ AGS Fundstelle
 2014/3-18
 2014/3-18
 2010 S. 89
+2024/07-05
 2010 S. 89
+2014/3-18
+2024/07-05
 2014/3-18
 2014/3-18
 2014/3-18
-2014/3-18
 2010 S. 89
 2010 S. 89
 2010 S. 89
-2016/3-24
-2016/3-24
-2016/3-24
-2016/3-24
 2016/3-24
 2016/3-24
 2016/3-24
@@ -2375,6 +2391,10 @@ AGS Fundstelle
 
 422.211
 Element
+§ 72 Abs. 2bis
+§ 73 Abs. 1
+§ 75 Abs. 1
+§ 75 Abs. 2
 § 76 Abs. 2
 § 77 Abs. 1
 § 78 Abs. 1
@@ -2394,6 +2414,10 @@ Element
 Beschluss
 04.05.2016
 04.05.2016
+04.05.2016
+04.05.2016
+04.05.2016
+04.05.2016
 05.12.2012
 25.11.2015
 14.03.2012
@@ -2411,6 +2435,10 @@ Beschluss
 Inkrafttreten
 01.08.2016
 01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2013
 01.01.2017
 01.08.2012
@@ -2426,6 +2454,10 @@ Inkrafttreten
 01.01.2023
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2443,6 +2475,10 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2016/3-24
+2016/3-24
+2016/3-24
+2016/3-24
 2016/3-24
 2016/3-24
 2013/1-17
