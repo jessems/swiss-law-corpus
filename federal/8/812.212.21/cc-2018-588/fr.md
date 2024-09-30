@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20240101-fr-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments
 
 (OMéd)
 
-du 21 septembre 2018 (État le 1<sup>er</sup> janvier 2024)
+du 21 septembre 2018 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -453,7 +453,8 @@ Les mentions suivantes doivent figurer, en caractères d’une taille d’au moi
 - b. médicaments visés à l’art. 9, al. 2, let. b, LPTh: «formule officinale»;
 - c. médicaments visés à l’art. 9, al. 2, let. c, LPTh: «formule propre»;
 - d. médicaments visés à l’art. 9, al. 2, let. c<sup>bis</sup>, LPTh: «formule hospitalière».
-- [tab] <sup>2</sup> Les autres textes et données ainsi que leurs aspects formels sont régis par la Pharmacopée.
+
+<sup>2</sup> Les autres textes et données ainsi que leurs aspects formels sont régis par la Pharmacopée.
 
 # Chapitre 3 Catégories de remise et remise
 
@@ -1199,7 +1200,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^43]: Nouvelle teneur selon le ch. III de l’O du 22 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 570).
 [^44]: RS 832.10
 [^45]: Dans la teneur du RO 2004 4037.
-[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/230 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/426 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^47]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^48]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^49]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
