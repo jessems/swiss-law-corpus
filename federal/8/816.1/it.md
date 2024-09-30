@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/203"
 title: "Legge federale del 19 giugno 2015 sulla cartella informatizzata del paziente (LCIP)"
 short: "LCIP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-203-20220101-it-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2017-203-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulla cartella informatizzata del paziente
 
 (LCIP)
 
-del 19 giugno 2015 (Stato 1° gennaio 2022)
+del 19 giugno 2015 (Stato 1° ottobre 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 95 capoverso 1 e 122 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 29 maggio 2013[^2],
+visti gli articoli 95 capoverso 1, 117 capoverso 1 e 122 capoverso 1 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 29 maggio 2013[^3],
 
 decreta:
 
@@ -32,7 +32,7 @@ decreta:
 
 <sup>2</sup> Essa stabilisce le misure atte a sostenere l’introduzione, la diffusione e lo sviluppo della cartella informatizzata del paziente.
 
-<sup>3</sup> La cartella informatizzata del paziente ha lo scopo di migliorare la qualità delle cure mediche e i processi di cura, accrescere la sicurezza dei pazienti, aumentare l’efficienza del sistema sanitario e promuovere l’alfabetizzazione sanitaria.
+<sup>3</sup> La cartella informatizzata del paziente ha lo scopo di migliorare la qualità delle cure mediche e i processi di cura, accrescere la sicurezza dei pazienti, aumentare l’efficienza del sistema sanitario e promuovere l’alfabetizzazione sanitaria. Essa contribuisce in tal modo anche a garantire un’assistenza sanitaria di qualità e a contenere i costi nell’ambito dell’assicurazione malattie.[^4]
 
 <sup>4</sup> La responsabilità delle comunità, delle comunità di riferimento, dei portali che consentono ai pazienti di accedere ai propri dati (portali d’accesso), degli emittenti di strumenti di identificazione, dei professionisti della salute e dei pazienti è retta dalle disposizioni loro applicabili.
 
@@ -48,9 +48,15 @@ Nella presente legge s’intende per:
 
 # Sezione 2: Costituzione della cartella informatizzata
 
+###### Art. 2a[^5] Scelta della comunità di riferimento
+
+Il paziente può costituire la cartella informatizzata presso una comunità di riferimento di sua scelta.
+
 ###### Art. 3 Consenso
 
-<sup>1</sup> La costituzione della cartella informatizzata richiede il consenso scritto del paziente. Il consenso è valido soltanto se espresso liberamente e dopo debita informazione sulle modalità di trattamento dei dati e sulle conseguenze di tale trattamento.
+<sup>1</sup> La costituzione della cartella informatizzata richiede il consenso esplicito del paziente. Il consenso è valido soltanto se espresso liberamente e dopo debita informazione sulle modalità e sulle conseguenze del trattamento dei dati. Il Consiglio federale disciplina le modalità del consenso.[^6]
+
+<sup>1bis</sup> Le comunità di riferimento devono poter attestare il consenso del paziente in qualsiasi momento.[^7]
 
 <sup>2</sup> Si presume che il paziente che ha acconsentito alla costituzione della cartella informatizzata accetti che i professionisti della salute vi registrino dati in caso di cura. I professionisti della salute di istituti di diritto pubblico o di istituti cui un Cantone o un Comune ha affidato l’esecuzione di un compito pubblico possono in tal caso registrare e trattare dati nella cartella informatizzata.
 
@@ -60,11 +66,11 @@ Nella presente legge s’intende per:
 
 ###### Art. 4 Caratteristica d’identificazione del paziente
 
-<sup>1</sup> Se il paziente ha dato il suo consenso ai sensi dell’articolo 3, può essere chiesto presso l’Ufficio centrale di compensazione di cui all’articolo 71 della legge federale del 20 dicembre 1946[^3] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) un numero che funge da caratteristica d’identificazione per la cartella informatizzata (numero d’identificazione del paziente). Il numero d’identificazione del paziente è generato in modo casuale.
+<sup>1</sup> Se il paziente ha dato il suo consenso ai sensi dell’articolo 3, può essere chiesto presso l’Ufficio centrale di compensazione di cui all’articolo 71 della legge federale del 20 dicembre 1946[^8] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) un numero che funge da caratteristica d’identificazione per la cartella informatizzata (numero d’identificazione del paziente). Il numero d’identificazione del paziente è generato in modo casuale.
 
 <sup>2</sup> Il numero d’identificazione del paziente è registrato nella banca dei dati d’identificazione dell’Ufficio centrale di compensazione.
 
-<sup>3</sup> Allo scopo di garantire la qualità, l’Ufficio centrale di compensazione può collegare il numero d’identificazione del paziente al numero AVS[^4] di cui all’articolo 50*c* LAVS.
+<sup>3</sup> Allo scopo di garantire la qualità, l’Ufficio centrale di compensazione può collegare il numero d’identificazione del paziente al numero AVS[^9] di cui all’articolo 50*c* LAVS.
 
 <sup>4</sup> L’Ufficio centrale di compensazione può riscuotere emolumenti per le spese connesse con l’assegnazione e la verifica del numero d’identificazione del paziente.
 
@@ -76,7 +82,7 @@ Nella presente legge s’intende per:
 
 <sup>2</sup>
 
-Possono utilizzare il numero AVS di cui all’articolo 50*c* LAVS[^5] per:
+Possono utilizzare il numero AVS di cui all’articolo 50*c* LAVS[^10] per:
 
 - a. domandare all’Ufficio centrale di compensazione un numero d’identificazione del paziente;
 - b. attribuire correttamente il numero d’identificazione del paziente.
@@ -172,7 +178,8 @@ Il Consiglio federale disciplina la procedura di certificazione, segnatamente:
 - b. la durata di validità della certificazione e le condizioni per il suo rinnovo;
 - c. le condizioni per la revoca della certificazione;
 - d. il riconoscimento di procedure di certificazione disciplinate da altre leggi.
-- [tab] <sup>2</sup> Può prevedere procedure di certificazione per singoli elementi dell’infrastruttura informatica necessari alla costituzione di comunità, comunità di riferimento o portali d’accesso.
+
+<sup>2</sup> Può prevedere procedure di certificazione per singoli elementi dell’infrastruttura informatica necessari alla costituzione di comunità, comunità di riferimento o portali d’accesso.
 
 # Sezione 6: Compiti della Confederazione
 
@@ -218,23 +225,57 @@ Il Consiglio federale può concludere trattati internazionali sulla partecipazio
 
 ###### Art. 20 a 23
 
+# Sezione 7a:[^11] Finanziamento transitorio
+
+###### Art. 23a Principi
+
+<sup>1</sup> La Confederazione può concedere alle comunità di riferimento aiuti finanziari per garantire il finanziamento della gestione e dello sviluppo della cartella informatizzata del paziente.
+
+<sup>2</sup> Gli aiuti finanziari sono corrisposti sotto forma di importo fisso per ciascuna cartella aperta. Il Consiglio federale stabilisce l’ammontare di questo importo.
+
+<sup>3</sup> Gli aiuti finanziari sono concessi soltanto se i Cantoni partecipano almeno nella stessa misura della Confederazione ai costi sostenuti annualmente dalla comunità di riferimento per la gestione e lo sviluppo della cartella informatizzata del paziente. La partecipazione dei Cantoni è erogata prima della presentazione delle domande di aiuti finanziari da parte delle comunità di riferimento.
+
+<sup>4</sup> Se per la gestione e lo sviluppo della cartella informatizzata del paziente possono essere richiesti altri sussidi federali, i fondi federali totali possono ammontare al massimo alla metà dei costi corrispondenti.
+
+###### Art. 23b Importo massimo
+
+L’Assemblea federale stabilisce con un limite di spesa l’importo massimo degli aiuti finanziari che la Confederazione può concedere.
+
+###### Art. 23c Procedura
+
+<sup>1</sup> Le domande di aiuti finanziari sono presentate all’UFSP.
+
+<sup>2</sup> L’UFSP concede gli aiuti finanziari mediante decisione.
+
 # Sezione 8: Disposizioni penali
 
 ###### Art. 24
 
-<sup>1</sup> Sempre che il Codice penale[^6] non commini una pena più severa, chiunque accede intenzionalmente e senza diritto d’accesso a una cartella informatizzata è punito con la multa fino a 100 000 franchi.
+<sup>1</sup> Sempre che il Codice penale[^12] non commini una pena più severa, chiunque accede intenzionalmente e senza diritto d’accesso a una cartella informatizzata è punito con la multa fino a 100 000 franchi.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 10 000 franchi.
 
 # Sezione 9: Disposizioni finali
 
+###### Art. 24a[^13] Esecuzione
+
+<sup>1</sup> Il Consiglio federale esegue la presente legge.
+
+<sup>2</sup> Emana le disposizioni di esecuzione.
+
 ###### Art. 25 Modifica di un altro atto normativo
 
-...[^7]
+...[^14]
 
 ###### Art. 26 Disposizione transitoria
 
 Gli articoli 20‒23 restano applicabili alle domande di aiuti finanziari presentate durante la durata di validità stabilita all’articolo 27 capoverso 3.
+
+###### Art. 26a[^15] Disposizioni transitorie della modifica del 15 marzo 2024
+
+<sup>1</sup> Gli aiuti finanziari di cui alla sezione 7*a* sono concessi anche per le cartelle informatizzate del paziente aperte prima dell’entrata in vigore della modifica del 15 marzo 2024.
+
+<sup>2</sup> In deroga all’articolo 23*a* capoverso 3 secondo periodo, nel primo anno dall’entrata in vigore della modifica del 15 marzo 2024 è sufficiente una garanzia della partecipazione dei Cantoni.
 
 ###### Art. 27 Referendum, entrata in vigore e durata di validità
 
@@ -244,13 +285,21 @@ Gli articoli 20‒23 restano applicabili alle domande di aiuti finanziari presen
 
 <sup>3</sup> Gli articoli 20‒23 hanno effetto per tre anni a decorrere dalla loro entrata in vigore.
 
-Data dell’entrata in vigore: 15 aprile 2017[^8]
+Data dell’entrata in vigore: 15 aprile 2017[^16]
 
 [^1]: RS 101
-[^2]: FF 2013 4559
-[^3]: RS 831.10
-[^4]: Nuova espr. giusta l’all. n. 25 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^5]: RS 831.10
-[^6]: RS 311.0
-[^7]: Le mod. possono essere consultate alla RU 2017 2201.
-[^8]: DCF del 22 mar. 2017.
+[^2]: Nuovo testo giusta il n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 (RU 2024 458; FF 2023 2181).
+[^3]: FF 2013 4559
+[^4]: Per. introdotto dal n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 (RU 2024 458; FF 2023 2181).
+[^5]: Introdotto dal n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 (RU 2024 458; FF 2023 2181).
+[^6]: Nuovo testo giusta il n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 (RU 2024 458; FF 2023 2181).
+[^7]: Introdotto dal n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 (RU 2024 458; FF 2023 2181).
+[^8]: RS 831.10
+[^9]: Nuova espressione giusta l’all. n. 25 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^10]: RS 831.10
+[^11]: Introdotta dal n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 al 30 set. 2029 (RU 2024 458; FF 2023 2181).
+[^12]: RS 311.0
+[^13]: Introdotto dal n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 (RU 2024 458; FF 2023 2181).
+[^14]: Le mod. possono essere consultate alla RU 2017 2201.
+[^15]: Introdotto dal n. I della LF del 15 mar. 2024 (Finanziamento transitorio, consenso, e accesso ai servizi di ricerca di dati), in vigore dal 1° ott. 2024 (RU 2024 458; FF 2023 2181).
+[^16]: DCF del 22 mar. 2017.
