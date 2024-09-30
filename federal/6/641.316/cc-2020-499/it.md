@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/499"
 title: "Ordinanza del 12 giugno 2020 sul fondo per la prevenzione del tabagismo (OFPT)"
 short: "OFPT"
 lang: "it"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/499/20200801/it/xml/fedlex-data-admin-ch-eli-cc-2020-499-20200801-it-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/499/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2020-499-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul fondo per la prevenzione del tabagismo
 
 (OFPT)
 
-del 12 giugno 2020 (Stato 1° agosto 2020)
+del 12 giugno 2020 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -38,9 +38,10 @@ Il fondo per la prevenzione del tabagismo (fondo) è un fondo giuridicamente non
 
 I provvedimenti di prevenzione devono essere finalizzati in particolare a:
 
-- a. ridurre il consumo di tabacco:
-- 1. impedendo l’iniziazione al fumo,
-- 2. promuovendone l’abbandono;
+- a.
+  ridurre il consumo di tabacco:
+  - 1. impedendo l’iniziazione al fumo,
+  - 2. promuovendone l’abbandono;
 - b. proteggere dal fumo passivo;
 - c. sensibilizzare e informare l’opinione pubblica sugli effetti del consumo di tabacco;
 - d. promuovere la cooperazione tra gli organi della Confederazione, dei Cantoni e dei Comuni e terzi attivi nella prevenzione del tabagismo;
@@ -64,6 +65,7 @@ Gli aiuti finanziari per provvedimenti di prevenzione del tabagismo sono concess
 La segreteria ha in particolare i compiti seguenti:
 
 - a. pianifica e avvia provvedimenti di prevenzione;
+- a<sup>bis</sup>.[^3] incarica terzi di realizzare provvedimenti di prevenzione;
 - b. decide in merito alla concessione di aiuti finanziari;
 - c. tiene informato il pubblico sulle proprie attività.
 
@@ -88,7 +90,7 @@ I contributi ai costi sono erogati a organizzazioni per la prevenzione del tabag
 
 <sup>2</sup> Non sussiste alcun diritto ai contributi ai costi.
 
-<sup>3</sup> Non sono erogati contributi ai costi agli assoggettati alla tassa di cui all’articolo 38 dell’ordinanza del 14 ottobre 2009[^3] sull’imposizione del tabacco (OImT), né alle persone che da essi ricevono un sostegno finanziario.
+<sup>3</sup> Non sono erogati contributi ai costi agli assoggettati alla tassa di cui all’articolo 38 dell’ordinanza del 14 ottobre 2009[^4] sull’imposizione del tabacco (OImT), né alle persone che da essi ricevono un sostegno finanziario.
 
 <sup>4</sup> Ai Cantoni che ricevono i contributi forfettari di cui all’articolo 10 sono erogati contributi ai costi solo per provvedimenti di prevenzione al di fuori del loro programma di prevenzione del tabagismo.
 
@@ -127,11 +129,12 @@ Le domande contengono in particolare:
 
 ###### Art. 8 Importo dei contributi ai costi
 
-<sup>1</sup> L’importo dei contributi ai costi tiene conto:
+<sup>1</sup>
 
-dell’interesse strategico del provvedimento di prevenzione;
+L’importo dei contributi ai costi tiene conto:
 
-della capacità economica del richiedente.
+- a. dell’interesse strategico del provvedimento di prevenzione;
+- b. della capacità economica del richiedente.
 
 <sup>2</sup> Il contributo ai costi corrisponde al massimo all’80 per cento dei costi preventivati.
 
@@ -183,7 +186,7 @@ I contributi forfettari sono versati nell’anno per il quale sono stati richies
 
 ###### Art. 16 Statuto
 
-La Commissione peritale per il fondo per la prevenzione del tabagismo è una commissione consultiva permanente ai sensi dell’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^4] sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
+La Commissione peritale per il fondo per la prevenzione del tabagismo è una commissione consultiva permanente ai sensi dell’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^5] sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
 
 ###### Art. 17 Istituzione, composizione e organizzazione
 
@@ -209,7 +212,7 @@ La Commissione peritale per il fondo per la prevenzione del tabagismo è una com
 
 ###### Art. 20 Altro diritto applicabile
 
-Per il rimanente si applicano le disposizioni di cui agli articoli 8*a*–8*i*<sup>ter</sup> OLOGA[^5].
+Per il rimanente si applicano le disposizioni di cui agli articoli 8*a*–8*i*<sup>ter</sup> OLOGA[^6].
 
 # Sezione 5: Finanze
 
@@ -217,7 +220,7 @@ Per il rimanente si applicano le disposizioni di cui agli articoli 8*a*–8*i*<s
 
 Il fondo si finanzia con:
 
-- a. le tasse di cui all’articolo 38 OImT[^6];
+- a. le tasse di cui all’articolo 38 OImT[^7];
 - b. devoluzioni dirette di terzi;
 - c. devoluzioni di terzi alla Confederazione che, in base alle loro condizioni, possono essere attribuite al fondo;
 - d. i proventi degli interessi e altri proventi realizzati con gli attivi.
@@ -226,13 +229,13 @@ Il fondo si finanzia con:
 
 <sup>1</sup> Il patrimonio del fondo è depositato presso l’Amministrazione federale delle finanze e amministrato nell’ambito della tesoreria centrale.
 
-<sup>2</sup> Al patrimonio si applicano i tassi d’interesse previsti nell’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^7] sulle finanze della Confederazione.
+<sup>2</sup> Al patrimonio si applicano i tassi d’interesse previsti nell’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^8] sulle finanze della Confederazione.
 
 <sup>3</sup> I proventi degli interessi e gli altri proventi sono accreditati ogni anno al fondo.
 
 ###### Art. 23 Impiego delle risorse
 
-<sup>1</sup> Per i contributi forfettari per programmi cantonali di prevenzione del tabagismo è previsto il 15 per cento delle entrate annuali derivanti dalle tasse di cui all’articolo 38 OImT[^8].
+<sup>1</sup> Per i contributi forfettari per programmi cantonali di prevenzione del tabagismo è previsto il 15 per cento delle entrate annuali derivanti dalle tasse di cui all’articolo 38 OImT[^9].
 
 <sup>2</sup> Per i provvedimenti preventivi nel settore dello sport e dell’attività fisica, l'obiettivo è di destinarvi il 20–30 per cento delle entrate annuali derivanti dalle tasse di cui all’articolo 38 OImT.
 
@@ -253,17 +256,18 @@ La segreteria elabora all’attenzione del DFI segnatamente i documenti seguenti
 - a. un programma annuale;
 - b. un rapporto annuale;
 - c. un consuntivo annuale.
-- [tab] <sup>3</sup> Il DFI emana una direttiva sulla vigilanza.
+
+<sup>3</sup> Il DFI emana una direttiva sulla vigilanza.
 
 ###### Art. 26 Vigilanza finanziaria
 
-Il Controllo federale delle finanze esercita la vigilanza finanziaria conformemente alla legge del 28 giugno 1967[^9] sul controllo delle finanze.
+Il Controllo federale delle finanze esercita la vigilanza finanziaria conformemente alla legge del 28 giugno 1967[^10] sul controllo delle finanze.
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 27 Abrogazione di un altro atto normativo
 
-## L’ordinanza del 5 marzo 2004<sup>[^10]</sup> sul fondo per la prevenzione del tabagismo è abrogata.
+L’ordinanza del 5 marzo 2004<sup>[^11]</sup> sul fondo per la prevenzione del tabagismo è abrogata.
 
 **Art. 28** Contributi forfettari per gli anni 2020 e 2021
 
@@ -296,11 +300,12 @@ I contributi forfettari per i programmi cantonali di prevenzione del tabagismo s
 
 [^1]: RU 2020 2759 RS 641.31
 [^2]: RS 611.0
-[^3]: RS 641.311
-[^4]: RS 172.010.1
+[^3]: Introdotta dall’all. 4 n. II 4 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^4]: RS 641.311
 [^5]: RS 172.010.1
-[^6]: RS 641.311
-[^7]: RS 611.01
-[^8]: RS 641.311
-[^9]: RS 614.0
-[^10]: [RU 2004 1591, 2008 3159, 2009 5577 art. 44 n. 2, 2011 5227 n. I 2.4]
+[^6]: RS 172.010.1
+[^7]: RS 641.311
+[^8]: RS 611.01
+[^9]: RS 641.311
+[^10]: RS 614.0
+[^11]: [RU 2004 1591; 2008 3159; 2009 5577 art. 44 n. 2; 2011 5227 n. I 2.4]

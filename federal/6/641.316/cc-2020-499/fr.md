@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/499"
 title: "Ordonnance du 12 juin 2020 sur le Fonds de prévention du tabagisme (OFPT)"
 short: "OFPT"
 lang: "fr"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/499/20200801/fr/xml/fedlex-data-admin-ch-eli-cc-2020-499-20200801-fr-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/499/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2020-499-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le Fonds de prévention du tabagisme
 
 (OFPT)
 
-du 12 juin 2020 (Etat le 1<sup>er</sup> août 2020)
+du 12 juin 2020 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -65,6 +65,7 @@ Les aides financières pour des mesures de prévention du tabagisme sont octroy�
 Ce service assume notamment les tâches suivantes:
 
 - a. planifier et lancer des mesures de prévention;
+- a<sup>bis</sup>.[^3] mandater des tiers pour la réalisation de mesures de prévention;
 - b. décider de l’octroi des aides financières;
 - c. informer le public sur ses activités.
 
@@ -89,7 +90,7 @@ Des contributions aux frais sont versées à des organisations actives dans la p
 
 <sup>2</sup> Nul ne peut se prévaloir d’un droit à des contributions aux frais.
 
-<sup>3</sup> Les entités soumises à la redevance selon l’art. 38 de l’ordonnance du 14 octobre 2009 sur l’imposition du tabac (OITab)[^3] et les personnes bénéficiant de leur soutien financier n’ont droit à aucune contribution aux frais.
+<sup>3</sup> Les entités soumises à la redevance selon l’art. 38 de l’ordonnance du 14 octobre 2009 sur l’imposition du tabac (OITab)[^4] et les personnes bénéficiant de leur soutien financier n’ont droit à aucune contribution aux frais.
 
 <sup>4</sup> Les cantons au bénéfice de contributions forfaitaires en vertu de l’art. 10 se voient verser des contributions aux frais uniquement pour les mesures de prévention qu’ils prennent en dehors de leur programme de prévention du tabagisme.
 
@@ -185,7 +186,7 @@ Les contributions forfaitaires sont versées durant l’année pour laquelle ell
 
 ###### Art. 16 Statut
 
-La Commission d’experts du Fonds de prévention du tabagisme est une commission consultative permanente au sens de l’art. 8*a*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^4].
+La Commission d’experts du Fonds de prévention du tabagisme est une commission consultative permanente au sens de l’art. 8*a*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^5].
 
 ###### Art. 17 Institution, composition et organisation
 
@@ -211,7 +212,7 @@ La Commission d’experts du Fonds de prévention du tabagisme est une commissio
 
 ###### Art. 20 Autre droit applicable
 
-Au surplus, les art. 8*a* à 8*i*<sup>ter</sup> OLOGA[^5] s’appliquent.
+Au surplus, les art. 8*a* à 8*i*<sup>ter</sup> OLOGA[^6] s’appliquent.
 
 # Section 5 Finances
 
@@ -219,7 +220,7 @@ Au surplus, les art. 8*a* à 8*i*<sup>ter</sup> OLOGA[^5] s’appliquent.
 
 Le fonds se finance par:
 
-- a. la redevance au sens de l’art. 38 OITab[^6];
+- a. la redevance au sens de l’art. 38 OITab[^7];
 - b. les donations directes de tiers;
 - c. les donations de tiers à la Confédération qui, en raison des charges dont elles sont assorties, peuvent être attribuées au fonds;
 - d. le produit des intérêts et autres produits provenant des actifs.
@@ -228,13 +229,13 @@ Le fonds se finance par:
 
 <sup>1</sup> Les biens du fonds sont placés par l’Administration fédérale des finances, qui les gère dans le cadre de la trésorerie centrale.
 
-<sup>2</sup> Le taux d’intérêt applicable aux biens est régi par l’art. 70, al. 2, de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^7].
+<sup>2</sup> Le taux d’intérêt applicable aux biens est régi par l’art. 70, al. 2, de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^8].
 
 <sup>3</sup> Le produit des intérêts et autres produits sont crédités chaque année au fonds.
 
 ###### Art. 23 Utilisation des ressources
 
-<sup>1</sup> La part des recettes annuelles des redevances prélevées en vertu de l’art. 38 OITab[^8] destinée aux contributions forfaitaires pour des programmes cantonaux de prévention du tabagisme s’élève à 15 % au plus.
+<sup>1</sup> La part des recettes annuelles des redevances prélevées en vertu de l’art. 38 OITab[^9] destinée aux contributions forfaitaires pour des programmes cantonaux de prévention du tabagisme s’élève à 15 % au plus.
 
 <sup>2</sup> La part des recettes annuelles des redevances prélevées en vertu de l’art. 38 OITab destinée aux mesures de prévention dans le domaine du sport et de l’activité physique se situe entre 20 et 30 %.
 
@@ -260,13 +261,13 @@ Le service établit en particulier les documents suivants à l’attention du DF
 
 ###### Art. 26 Contrôle des finances
 
-Le Contrôle fédéral des finances exerce la surveillance financière conformément à la loi du 28 juin 1967 sur le Contrôle des finances[^9].
+Le Contrôle fédéral des finances exerce la surveillance financière conformément à la loi du 28 juin 1967 sur le Contrôle des finances[^10].
 
 # Section 7 Dispositions finales
 
 ###### Art. 27 Abrogation d’un autre acte
 
-L’ordonnance du 5 mars 2004 sur le fonds de prévention du tabagisme[^10] est abrogée.
+L’ordonnance du 5 mars 2004 sur le fonds de prévention du tabagisme[^11] est abrogée.
 
 ###### Art. 28 Contributions forfaitaires pour les années 2020 et 2021
 
@@ -299,11 +300,12 @@ Les contributions forfaitaires pour des programmes cantonaux de prévention du t
 
 [^1]: RS 641.31
 [^2]: RS 611.0
-[^3]: RS 641.311
-[^4]: RS 172.010.1
+[^3]: Introduite par l’annexe 4 ch. II 4 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^4]: RS 641.311
 [^5]: RS 172.010.1
-[^6]: RS 641.311
-[^7]: RS 611.01
-[^8]: RS 641.311
-[^9]: RS 614.0
-[^10]: [RO 2004 1591, 2008 3159, 2009 5577 art. 44 ch. 2, 2011 5227 ch. I 2.4]
+[^6]: RS 172.010.1
+[^7]: RS 641.311
+[^8]: RS 611.01
+[^9]: RS 641.311
+[^10]: RS 614.0
+[^11]: [RO 2004 1591, 2008 3159, 2009 5577 art. 44 ch. 2, 2011 5227 ch. I 2.4]
