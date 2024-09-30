@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accordo del 3 dicembre 2015 fra il Consiglio federale svizzero e il Governo della Repubblica d'Austria sulla collaborazione in affari consolari (con all.)"
 lang: "it"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2016-199-20220901-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2016-199-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Accordo<br>fra il Consiglio federale svizzero e<br>il Governo della Repubblica d’Austria<br>sulla collaborazione in affari consolari
 
-Concluso il 3 dicembre 2015
+Concluso il 3 dicembre 2015 <br>Entrato in vigore mediante scambio di note il 1° aprile 2016
 
-Entrato in vigore mediante scambio di note il 1° aprile 2016
-
-(Stato 1° settembre 2022)
+(Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -224,24 +222,25 @@ Le Parti contraenti valutano la possibilità di cooperare nel settore del rileva
 
 Appendice II
 
-# Elenco dei paesi ospitanti in cui è assicurato il trasferimento <br>di funzioni consolari
+# Elenco dei paesi ospitanti in cui è assicurato il trasferimento di funzioni consolari.
 
 ## A) Preso in carica dall’Austria
 
 |  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/<br>Emergenza |
 |---|---|---|---|
-| Europa |  | Creta (Grecia) Parikia (Grecia) Volos (Grecia) | Chisinau (Moldavia) |
-| Africa |  | Banjul (Gambia) São Tomé <br>(São Tomé e Príncipe) |  |
+| Europa |  | Creta (Grecia)<br>Parikia (Grecia)<br>Volos (Grecia)<br>Patras (Grecia)<br>Trondheim (Norvegia)<br>Czernowitz (Ucraina) | Chisinau (Moldova) |
+| Africa |  | São Tomé <br>(São Tomé e Príncipe) |  |
 | America |  | Scarborough (Tobago) |  |
 
 ## B) Preso in carica dalla Svizzera
 
 |  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/<br>Emergenza |
 |---|---|---|---|
-| Africa |  | Bissau (Guinea Bissau) Freetown (Sierra Leone) Monrovia (Liberia) Douala (Camerun) | Praia (Cabo Verde) |
-| America |  |  | San José (Costa Rica) Port of Spain (Trinidad) Maracaibo (Venezuela)<br>Caracas (Venezuela) |
+| Europa |  |  | Digione (Francia) |
+| Africa |  | Bissau (Guinea Bissau)<br>Monrovia (Liberia)<br>Douala (Camerun) | Praia (Capo Verde) |
+| America |  |  | San José (Costa Rica)<br>Port of Spain (Trinidad)<br>Maracaibo (Venezuela)<br>Caracas (Venezuela) |
 | Asia |  |  | Bali (Indonesia) |
-| Oceania |  | Apia (Samoa) Papeete (Tahiti) Suva (Fidji) | Wellington <br>(Nuova Zelanda) |
+| Oceania |  | Apia (Samoa)<br>Papeete (Tahiti)<br>Suva (Figi) | Wellington <br>(Nuova Zelanda) |
 
 [^1]: RS 0.191.02
 [^2]: [RU 1980 593]

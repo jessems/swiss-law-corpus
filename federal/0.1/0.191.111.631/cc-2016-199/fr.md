@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accord du 3 décembre 2015 entre le Conseil fédéral suisse et le Gouvernement de la République d'Autriche sur la coopération en matière d'affaires consulaires (avec annexes)"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-199-20220901-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2016-199-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduction
 
 Accord<br>entre le Conseil fédéral suisse et le Gouvernement de la République d’Autriche sur la coopération en matière d’affaires consulaires
 
-Conclu le 3 décembre 2015
+Conclu le 3 décembre 2015<br>Entré en vigueur par échange de notes le 1<sup>er</sup> avril 2016
 
-Entré en vigueur par échange de notes le 1<sup>er</sup> avril 2016
-
-(Etat le 1<sup>er</sup> septembre 2022)
+(État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse, <br>représenté par le Chef du Département fédéral des affaires étrangères, <br>et <br>le Gouvernement de la République d’Autriche, <br>représenté par le Ministre fédéral pour l’Europe, l’intégration et les affaires étrangères,
 
@@ -216,24 +214,25 @@ Les Parties étudieront la possibilité d’une coopération dans le domaine de 
 
 Annexe II
 
-# Liste des pays d’accueil où le transfert des fonctions consulaires est assuré
+# Liste des pays d’accueil où le transfert des fonctions consulaires est assuré.
 
 ## A) Prise en charge par l’Autriche
 
 |  | Représentation par l’Ambassade | Représentation par CoH | Représentation ad-hoc/<br>d’urgence |
 |---|---|---|---|
-| Europe |  | Crète (Grèce) Parikia (Grèce) Volos (Grèce) | Chisinau (Moldavie) |
-| Afrique |  | Banjul (Gambie) São Tomé <br>(São Tomé-et-Príncipe) |  |
+| Europe |  | Crète (Grèce)<br>Parikia (Grèce)<br>Volos (Grèce)<br>Patras (Grèce)<br>Trondheim (Norvège)<br>Czernowitz (Ukraine) | Chisinau (Moldavie) |
+| Afrique |  | São Tomé <br>(São Tomé-et-Príncipe) |  |
 | Amérique |  | Scarborough (Tobago) |  |
 
 ## B) Prise en charge par la Suisse
 
-|  | Représentation par l’Ambassade | Représentation <br>par Consul honoraire | Ad-hoc/représentation d’urgence |
+|  | Représentation par l’Ambassade | Représentation <br>par Consul honoraire | Ad-hoc/représentation <br>d’urgence |
 |---|---|---|---|
-| Afrique |  | Bissau (Guinée-Bissau) Freetown (Sierra Leone) Monrovia (Liberia) Douala (Cameroun) | Praia (Cabo Verde) |
-| Amérique |  |  | San José (Costa Rica) Port-d’Espagne (Trinité) Maracaibo (Venezuela) Caracas (Venezuela) |
+| Europe |  |  | Dijon (France) |
+| Afrique |  | Bissau (Guinée-Bissau)<br>Monrovia (Liberia)<br>Douala (Cameroun) | Praia (Cabo Verde) |
+| Amérique |  |  | San José (Costa Rica)<br>Port-d’Espagne (Trinité)<br>Maracaibo (Venezuela)<br>Caracas (Venezuela) |
 | Asie |  |  | Bali (Indonésie) |
-| Océanie |  | Apia (Samoa) Papeete (Tahiti) Suva (Fidji) | Wellington <br>(Nouvelle-Zélande) |
+| Océanie |  | Apia (Samoa)<br>Papeete (Tahiti)<br>Suva (Fidji) | Wellington <br>(Nouvelle-Zélande) |
 
 [^1]: RS 0.191.02
 [^2]: [RO 1980 593]
