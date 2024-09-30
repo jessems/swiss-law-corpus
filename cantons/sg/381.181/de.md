@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/239349/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/247271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. April 2024)
+vom 20. Dezember 2011 (Stand 1. Oktober 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -119,9 +119,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -173,6 +175,7 @@ nGS-Fundstelle
 2023-058
 2023-073
 2024-007
+2024-032
 
 Erlassdatum
 20.12.2011
@@ -200,6 +203,7 @@ Erlassdatum
 29.08.2023
 29.11.2023
 05.03.2024
+03.09.2024
 
 Vollzugsbeginn
 01.01.2012
@@ -227,10 +231,10 @@ Vollzugsbeginn
 01.10.2023
 01.01.2024
 01.04.2024
+01.10.2024
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -250,7 +254,6 @@ nGS-Fundstelle
 2017-026
 2017-048
 2017-065
-2018-023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -263,7 +266,6 @@ Erlassdatum
 10.01.2017
 20.06.2017
 12.09.2017
-12.12.2017
 
 Vollzugsbeginn
 01.01.2012
@@ -275,11 +277,9 @@ Vollzugsbeginn
 01.02.2017
 01.07.2017
 01.10.2017
-01.02.2018
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,6 +293,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+12.12.2017
 06.03.2018
 14.08.2018
 30.04.2019
@@ -308,10 +309,12 @@ Erlassdatum
 29.08.2023
 29.11.2023
 05.03.2024
+03.09.2024
 
 4
 
 Vollzugsbeginn
+01.02.2018
 01.04.2018
 01.10.2018
 01.06.2019
@@ -327,8 +330,11 @@ Vollzugsbeginn
 01.10.2023
 01.01.2024
 01.04.2024
+01.10.2024
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -361,8 +367,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-023
 2018-035
 2018-066
 2019-041
@@ -378,6 +387,7 @@ nGS-Fundstelle
 2023-058
 2023-073
 2024-007
+2024-032
 
 381.181
 Anhang
@@ -581,7 +591,7 @@ St.Gallen
 12
 13
 
-Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
 Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
@@ -598,7 +608,7 @@ Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Plätze
 
 64
-44
+61
 87
 …
 117
@@ -627,27 +637,27 @@ Regionales Pflegeheim Sonnhalden
 «la vita» Seniorenzentrum
 2.032
 Seniorenzentrum Horn
-2.04
+2.043
 Altersheim der Stadt Rorschach
-2.058
+2.054
 Liebenau Helios
 2.06
 Betagtenheim «Haus zum Seeblick»
 2.07
 PeLago – Pflegeheim der Region
 Rorschach
-2.08 3
+2.08 5
 Lebensraum Gartenhof
-2.09 4
+2.09 6
 Altersheim Trüeterhof
-2.105
+2.107
 Alters- und Pflegeheim Hächleren AG
-2.116
+2.113
 Pflegewohnheim Thal-Rheineck
 GHG Maurini
-2.12 7
-2.139
+2.12 8
 HPV Rorschach
+2.139
 
 1
 2
@@ -673,7 +683,7 @@ Rorschacherberg
 8
 73
 4
-84
+75
 55
 56
 
@@ -689,18 +699,18 @@ Rorschach
 56
 31
 49
-36
+32
 65
 16
 
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
+Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
-Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
 Eingefügt durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
-Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
@@ -804,24 +814,23 @@ Name der Einrichtung
 4 Wahlkreis Werdenberg
 4.01
 Betagtenheim Wartau, Haus im Bongert
-4.02
-Haus Wieden, Wohnen und Pflege
-im Alter
-4.031
+4.021
+VitaBuchs AG
+4.032
 Alterswohnheim Möösli
-4.04 2
+4.04 3
 Stütlihus Grabs, Wohnen im Alter
-4.05 3
+4.05 4
 Pflegeheim Werdenberg
-4.05.014
+4.05.015
 Sterbehospiz Pflegeheim Werdenberg
 4.06
 Altersheim Forstegg
 4.076
 …
-4.08 5
+4.08 7
 Wiitsicht-Pflegewohngruppe
-4.097
+4.09 8
 Pflege- und Betreuungszentrum Büelriet
 – Leben im Alter
 
@@ -830,9 +839,6 @@ Standort
 Plätze
 
 Azmoos
-
-44
-
 Buchs
 Gams
 Grabs
@@ -840,6 +846,7 @@ Grabs
 Grabs
 Sennwald
 
+44
 100
 38
 84
@@ -854,17 +861,19 @@ Sevelen
 44
 
 1
-Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
 2
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
 3
-Geändert durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 4
-Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+Geändert durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 5
-Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 6	Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
 7
+Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+8
 Eingefügt durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
 
 381.181
@@ -988,7 +997,7 @@ RaJoVita Pflegezentrum Meienberg
 6.127
 …
 6.138
-Alters- und Pflegezentrum Kreuzstift
+Wohn- und Pflegezentrum Kreuzstift
 6.149
 Pension Obersee
 6.154
@@ -1054,7 +1063,7 @@ Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Aufgehoben durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
+Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
