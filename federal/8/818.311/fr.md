@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/767"
 title: "Ordonnance du 28 octobre 2009 sur la protection contre le tabagisme passif (Ordonnance concernant le tabagisme passif, OPTP)"
 short: "OPTP"
 lang: "fr"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/767/20100501/fr/xml/fedlex-data-admin-ch-eli-cc-2009-767-20100501-fr-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/767/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2009-767-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,29 +16,33 @@ Ordonnance<br>sur la protection contre le tabagisme passif
 
 (Ordonnance concernant le tabagisme passif, OPTP)
 
-du 28 octobre 2009 (État le 1<sup>er</sup> mai 2010)
+du 28 octobre 2009 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
-vu les art. 2, al. 3, et 6, al. 1, de la loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif[^1],
+vu les art. 2, al. 3, 5 et 6, al. 1, de la loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif[^1],[^2]
 
 arrête:
 
 # Section 1 Dispositions générales
 
-###### Art. 1 Champ d’application
+###### Art. 1[^3] Champ d’application
 
 La présente ordonnance règle:
 
-- a. l’interdiction de fumer dans les espaces fermés accessibles au public ou qui servent de lieu de travail à plusieurs personnes;
+- a.
+  l’interdiction, dans les espaces fermés accessibles au public ou qui servent de lieu de travail à plusieurs personnes:
+  - 1. de fumer des produits du tabac au sens de l’art. 3, let. a, de la loi du 1<sup>er</sup> octobre 2021 sur les produits du tabac (LPTab)[^4], y compris des produits sans tabac pour pipe à eau qui leur sont assimilés en vertu de l’art. 3, al. 3, de l’ordonnance du 28 août 2024 sur les produits du tabac (OPTab),[^5]
+  - 2. d’utiliser des produits du tabac à chauffer au sens de l’art. 3, let. c, LPTab, y compris des produits à chauffer à base de plantes qui leur sont assimilés en vertu de l’art. 3, al. 1, OPTab ainsi que des cigarettes électroniques au sens de l’art. 3, let. f, LPTab;
 - b. les exigences relatives aux locaux fumeurs et à leur ventilation;
-- c. les exigences concernant les établissements fumeurs et leur ventilation;
+- c. les exigences relatives aux établissements fumeurs et à leur ventilation;
 - d. les conditions relatives au travail dans les locaux fumeurs et les établissements fumeurs;
-- e. les exceptions à l’interdiction de fumer prévues pour les établissements de détention ainsi que pour les établissements de séjour permanent ou prolongé.
+- d<sup>bis</sup>. les exigences relatives aux zones de dégustation des produits visés à la let. a, ch. 2, dans les magasins spécialisés;
+- e. les exceptions à l’interdiction de fumer et d’utiliser des produits visés à la let. a, ch. 2, prévues pour les établissements de détention ainsi que pour les établissements de séjour permanent ou prolongé.
 
-###### Art. 2 Interdiction de fumer
+###### Art. 2 Interdiction de fumer et d’utiliser des produits à chauffer et des cigarettes électroniques[^6]
 
-<sup>1</sup> Sous réserve des art. 4 à 7, il est interdit de fumer dans les espaces fermés accessibles au public ou qui servent de lieu de travail à plusieurs personnes.
+<sup>1</sup> Sous réserve des art. 4 à 7, il est interdit de fumer et d’utiliser des produits visés à l’art. 1, let. a, ch. 2, dans les espaces fermés accessibles au public ou qui servent de lieu de travail à plusieurs personnes.[^7]
 
 <sup>2</sup> Sont considérés comme lieux de travail de plusieurs personnes tous les lieux où plusieurs travailleurs exercent, à titre permanent ou temporaire, leur activité.
 
@@ -57,9 +61,9 @@ L’exploitant ou la personne responsable du règlement de maison veille à ce q
 - a. soit séparé hermétiquement des autres pièces par des éléments de construction fixes, qu’il ne serve pas de lieu de passage vers d’autres pièces et qu’il dispose d’une porte à fermeture autonome;
 - b. soit équipé d’une ventilation adéquate.
 
-<sup>2</sup> A chacun des accès, les locaux fumeurs doivent être clairement désignés comme tels, à des endroits bien visibles.
+<sup>2</sup> À chacun des accès, les locaux fumeurs doivent être clairement désignés comme tels, à des endroits bien visibles.
 
-<sup>3</sup> A l’exception des articles et accessoires pour fumeurs, il est interdit d’y proposer des prestations qui ne sont pas offertes dans le reste de l’établissement.
+<sup>3</sup> À l’exception des articles et accessoires pour fumeurs, il est interdit d’y proposer des prestations qui ne sont pas offertes dans le reste de l’établissement.
 
 <sup>4</sup>
 
@@ -77,14 +81,14 @@ Sur requête, les autorités cantonales compétentes autorisent un établissemen
 - a. la surface totale des pièces accessibles au public, y compris la zone d’entrée, les vestiaires et les toilettes, ne dépasse pas 80 m<sup>2</sup>;
 - b. l’établissement est équipé d’une ventilation adéquate.
 
-<sup>2</sup> A chacun des accès, les établissements fumeurs doivent être clairement désignés comme tels, à des endroits bien visibles.
+<sup>2</sup> À chacun des accès, les établissements fumeurs doivent être clairement désignés comme tels, à des endroits bien visibles.
 
 <sup>3</sup>
 
 Ne peuvent pas être exploités comme établissements fumeurs:
 
 - a. les locaux ou les établissements servant principalement à la restauration sur le lieu de travail, tels que les restaurants du personnel ou les cantines;
-- b. les établissements dont l’activité principale ne relève pas de la restauration; sont exceptés les établissements exploités au titre d’une activité accessoire non agricole au sens de l’art. 24*b* de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^2].
+- b. les établissements dont l’activité principale ne relève pas de la restauration; sont exceptés les établissements exploités au titre d’une activité accessoire non agricole au sens de l’art. 24*b* de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^8].
 
 ###### Art. 6 Occupation des travailleurs dans les locaux fumeurs et établissements fumeurs
 
@@ -92,33 +96,63 @@ Ne peuvent pas être exploités comme établissements fumeurs:
 
 <sup>2</sup> Des travailleurs peuvent être employés à tester des produits du tabac dans des locaux fumeurs dans la mesure où ils ont consenti par écrit à exercer une telle activité.
 
-<sup>3</sup> Les règles spéciales de protection de la loi fédérale du 13 mars 1964 sur le travail[^3] et de ses dispositions d’exécution s’appliquent aux femmes enceintes, aux mères qui allaitent et aux jeunes de moins de 18 ans.
+<sup>3</sup> Les règles spéciales de protection de la loi fédérale du 13 mars 1964 sur le travail[^9] et de ses dispositions d’exécution s’appliquent aux femmes enceintes, aux mères qui allaitent et aux jeunes de moins de 18 ans.
 
-# Section 3 Etablissements spéciaux
+# Section 2a[^10] <br>Zones de dégustation de produits à chauffer et de cigarettes électroniques dans les magasins spécialisés
+
+###### Art. 6a Dégustation de produits
+
+<sup>1</sup> Les magasins spécialisés peuvent disposer d’une zone destinée à déguster des produits visés à l’art. 1, let. a, ch. 2.
+
+<sup>2</sup> Sont considérés comme des magasins spécialisés au sens de l’al. 1 les magasins qui proposent principalement des produits visés à l’art. 3, let. a à f, LPTab.
+
+###### Art. 6b Exigences relatives à la zone de dégustation
+
+La zone de dégustation remplit les exigences suivantes:
+
+- a. être équipée d’une ventilation adéquate;
+- b. être clairement désignée comme telle;
+- c. se situer en retrait de la zone principale de vente;
+- d. sa surface ne dépasse pas un tiers de la surface totale de vente du magasin.
+
+###### Art. 6c Occupation des travailleurs
+
+L’art. 6 s’applique par analogie aux employés des magasins spécialisés disposant d’une zone de dégustation.
+
+# Section 3 Établissements spéciaux
 
 ###### Art. 7
 
 <sup>1</sup>
 
-L’exploitant ou la personne responsable du règlement de maison peut prévoir qu’il soit permis de fumer dans des chambres:
+L’exploitant ou la personne responsable du règlement de maison peut prévoir qu’il soit permis de fumer et d’utiliser des produits visés à l’art. 1, let. a, ch. 2, dans des chambres:[^11]
 
 - a. d’établissements d’exécution des peines et des mesures ou d’établissements du même ordre;
 - b. de maisons de retraite, d’établissements médico-sociaux ou d’établissements du même ordre;
 - c. d’hôtels ou d’autres établissements d’hébergement.
 
-<sup>2</sup> Les personnes se trouvant dans un établissement au sens de l’al. 1, let. a ou b, peuvent exiger à être placées dans une chambre non-fumeurs.
+<sup>2</sup> Les personnes se trouvant dans un établissement au sens de l’al. 1, let. a ou b, peuvent exiger à être placées dans une chambre non-fumeurs ou sans émissions de produits visés à l’art. 1, let. a, ch. 2.[^12]
 
 # Section 4 Dispositions finales
 
 ###### Art. 8 Modification du droit en vigueur
 
-...[^4]
+...[^13]
 
 ###### Art. 9 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2010.
 
 [^1]: RS 818.31
-[^2]: RS 700
-[^3]: RS 822.11
-[^4]: La mod. peut être consultée au RO 2009 6289.
+[^2]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^3]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^4]: RS 818.32
+[^5]: RS 818.321
+[^6]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^7]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^8]: RS 700
+[^9]: RS 822.11
+[^10]: Introduite par l’annexe 4 ch. II 7 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^11]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^12]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^13]: La mod. peut être consultée au RO 2009 6289.
