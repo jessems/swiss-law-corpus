@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Gas"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/240486/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/246828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel betreffend Gas
 
 1)
 
-Vom 6. September 2010 (Stand 1. Oktober 2022)
+Vom 6. September 2010 (Stand 1. Oktober 2024)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -32,14 +32,14 @@ nicht aber für die Raumheizung einsetzen, gilt ein Kleinbezugstarif nach Massga
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem festen
 Grundpreis pro Zähler. Es gilt:
 a) *
-Einheitspreis = 25,65 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss
+Einheitspreis = 23,45 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss
 Bundesgesetz über die Reduktion der CO 2-Emissionen (CO2-Gesetz) vom 23. Dezember
-2011;
+2011 3);
 b) *
 Grundpreis = 60 Fr./Jahr.
 1
 
-Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. *
+Der Einheitspreis reduziert sich um 0,8 Rp./kWh, falls vom Wahlrecht gemäss § 2bis Abs. 1 lit. b Gebrauch gemacht wird. *
 a)
 …
 b)
@@ -57,18 +57,18 @@ der folgenden Absätze 2 und 3. Vorbehalten bleibt die Verrechnung nach § 3.
 Der Energiepreis ist abhängig von der Jahresarbeit in Kilowattstunden. Er besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der Netzbelastung der
 angeschlossenen Apparate richtet. Es gilt: *
 a) *
-Einheitspreis 0 bis < 99'999 kWh/Jahr = 13,70 Rp./kWh, zuzüglich der jeweils geltenden
+Einheitspreis 0 bis < 99'999 kWh/Jahr = 11,50 Rp./kWh, zuzüglich der jeweils geltenden
 CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember 2011;
 b) *
 Grundpreis 0 bis < 99'999 kWh/Jahr = 11,50 Fr./kW/Jahr, im Minimum 180 Fr./Jahr;
 c) *
-Einheitspreis 100'000 bis 499'999 kWh/Jahr = 13,35 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom
+Einheitspreis 100'000 bis 499'999 kWh/Jahr = 11,15 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom
 23. Dezember 2011;
 d) *
 Grundpreis 100'000 bis 499'999 kWh /Jahr = 15,50 Fr./kW/Jahr, im Minimum 900 Fr./
 Jahr;
 e) *
-Einheitspreis ab 500'000 kWh/Jahr = 13,05 Rp./kWh, zuzüglich der jeweils geltenden
+Einheitspreis ab 500'000 kWh/Jahr = 10,85 Rp./kWh, zuzüglich der jeweils geltenden
 CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011;
 f) *
 Grundpreis ab 500'000 kWh/Jahr = 17,50 Fr./kW/Jahr, im Minimum 2'160 Fr./Jahr.
@@ -76,9 +76,11 @@ Grundpreis ab 500'000 kWh/Jahr = 17,50 Fr./kW/Jahr, im Minimum 2'160 Fr./Jahr.
 
 1)
 2)
+3)
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
+SR 641.71
 
 1
 
@@ -86,7 +88,7 @@ Energie- und Wasserversorgung
 
 772.530
 
-Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. *
+Der Einheitspreis reduziert sich um 0,8 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b Gebrauch gemacht wird. *
 a)
 …
 b)
@@ -99,8 +101,8 @@ Lieferung, Wahlrecht und Abrechnung
 
 Für die Lieferung und Abrechnung von Erdgas an Kundinnen und Kunden mit Kleinbezugstarif gemäss § 1 oder allgemeinem Gastarif gemäss § 2 gilt:
 a) *
-Die IWB liefert ab 1. Oktober 2016 standardmässig Erdgas mit einem Biogasanteil von
-5%.
+Die IWB liefert ab 1. Oktober 2024 standardmässig Erdgas mit einem Biogasanteil von
+10%.
 b) *
 Die Benützerinnen und Benützer haben das Recht, die Lieferung von Erdgas ohne Biogasanteil zu beantragen (Wahlrecht). Ein entsprechender Antrag kann jederzeit mit einer
 Frist von 4 Wochen für die folgende Abrechnungsperiode gestellt werden. Der Antrag hat
@@ -164,9 +166,9 @@ mit der Tarifzuteilung kann eine Zuteilung in den richtigen Tarif unabhängig de
 Übergangs- und Schlussbestimmungen
 Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2010
 folgt, anzuwenden.
-Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 3)
+Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 4)
 
-3)
+4)
 
 Publiziert am 30. 10. 2010.
 
@@ -527,6 +529,86 @@ Inhalt geändert
 
 KB 28.09.2022
 
+06.09.2024
+
+01.10.2024
+
+§ 1 Abs. 2, lit. a)
+
+geändert
+
+KB 05.10.2024
+
+06.09.2024
+
+01.10.2024
+
+§ 1 Abs. 3
+
+geändert
+
+KB 05.10.2024
+
+06.09.2024
+
+01.10.2024
+
+§ 2 Abs. 2, lit. a)
+
+geändert
+
+KB 05.10.2024
+
+06.09.2024
+
+01.10.2024
+
+§ 2 Abs. 2, lit. c)
+
+geändert
+
+KB 05.10.2024
+
+06.09.2024
+
+01.10.2024
+
+§ 2 Abs. 2, lit. e)
+
+geändert
+
+KB 05.10.2024
+
+06.09.2024
+
+01.10.2024
+
+§ 2 Abs. 3
+
+geändert
+
+KB 05.10.2024
+
+06.09.2024
+
+01.10.2024
+
+§ 2bis Abs. 1, lit. a)
+
+geändert
+
+KB 05.10.2024
+
+06.09.2024
+
+01.10.2024
+
+Anhang 772.530 Anhang
+
+Inhalt geändert
+
+KB 05.10.2024
+
 bis
 
 4
@@ -586,6 +668,16 @@ geändert
 
 KB 28.09.2022
 
+§ 1 Abs. 2, lit. a)
+
+06.09.2024
+
+01.10.2024
+
+geändert
+
+KB 05.10.2024
+
 § 1 Abs. 2, lit. b)
 
 11.02.2021
@@ -605,6 +697,16 @@ KB 23.06.2021
 geändert
 
 KB 10.09.2016
+
+§ 1 Abs. 3
+
+06.09.2024
+
+01.10.2024
+
+geändert
+
+KB 05.10.2024
 
 § 2 Abs. 2
 
@@ -646,6 +748,16 @@ geändert
 
 KB 28.09.2022
 
+§ 2 Abs. 2, lit. a)
+
+06.09.2024
+
+01.10.2024
+
+geändert
+
+KB 05.10.2024
+
 § 2 Abs. 2, lit. b)
 
 11.02.2021
@@ -685,6 +797,16 @@ KB 15.12.2021
 geändert
 
 KB 28.09.2022
+
+§ 2 Abs. 2, lit. c)
+
+06.09.2024
+
+01.10.2024
+
+geändert
+
+KB 05.10.2024
 
 § 2 Abs. 2, lit. d)
 
@@ -726,6 +848,16 @@ geändert
 
 KB 28.09.2022
 
+§ 2 Abs. 2, lit. e)
+
+06.09.2024
+
+01.10.2024
+
+geändert
+
+KB 05.10.2024
+
 § 2 Abs. 2, lit. f)
 
 11.02.2021
@@ -745,6 +877,16 @@ keine Angabe
 geändert
 
 -
+
+§ 2 Abs. 3
+
+06.09.2024
+
+01.10.2024
+
+geändert
+
+KB 05.10.2024
 
 §2
 
@@ -766,7 +908,17 @@ geändert
 
 KB 10.09.2016
 
-§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. a)
+
+06.09.2024
+
+01.10.2024
+
+geändert
+
+KB 05.10.2024
+
+§ 2bis Abs. 1, lit. b)
 
 20.03.2017
 
@@ -866,6 +1018,16 @@ Inhalt geändert
 
 KB 23.06.2021
 
+Anhang 772.530 Anhang
+
+06.09.2024
+
+01.10.2024
+
+Inhalt geändert
+
+KB 05.10.2024
+
 Anhang 772.530 Anhang 2
 
 20.06.2018
@@ -916,7 +1078,7 @@ Fr./a
 
 60
 
-4,92
+5,87
 
 2
 
@@ -926,17 +1088,17 @@ Fr./a
 
 180
 
-2,52
+3,47
 
 3
 
 100’000
 
-499‘999
+499’999
 
 900
 
-1,80
+2,75
 
 4
 
@@ -946,7 +1108,7 @@ Fr./a
 
 2’160
 
-1,55
+2,5
 
 Zone
 
@@ -967,7 +1129,7 @@ Fr./kW
 
 550
 
-25,00
+22,30
 
 0
 
@@ -977,9 +1139,9 @@ Fr./kW
 
 1’500
 
-18,70
+14,30
 
-13’750
+12’265
 
 3
 
@@ -987,9 +1149,9 @@ Fr./kW
 
 5’000
 
-12,70
+11,30
 
-31’750
+25’850
 
 4
 
@@ -997,9 +1159,9 @@ Fr./kW
 
 25’000
 
-8,30
+9,30
 
-75’965
+65’400
 
 5
 
@@ -1007,19 +1169,16 @@ Fr./kW
 
 200’000
 
-7,00
+8,30
 
-241’965
+251’400
+
 Vorzonenentgelt
 Fr./a
 
 Zone
 
 Jahresarbeit
-
-Vorzonenentgelt
-Fr./a
-
 von [kWh]
 
 bis [kWh]
@@ -1033,7 +1192,7 @@ Rp./kWh
 
 1’000’000
 
-0,71
+0,64
 
 0
 
@@ -1043,9 +1202,9 @@ Rp./kWh
 
 3’000’000
 
-0,53
+0,40
 
-7’100
+6’400
 
 3
 
@@ -1053,9 +1212,9 @@ Rp./kWh
 
 10’000’000
 
-0,35
+0,31
 
-17’700
+14’400
 
 4
 
@@ -1063,9 +1222,9 @@ Rp./kWh
 
 50’000’000
 
-0,22
+0,25
 
-42’200
+36’100
 
 5
 
@@ -1073,13 +1232,18 @@ Rp./kWh
 
 500’000’000
 
-0,18
+0,22
 
-130’200
+136’100
 
 Zone
 
-1) Anhang in der Fassung des VR-Beschlusses der IWB vom 11. 2. 2021 (in Kraft seit 1. 7. 2021).
+1)
+
+Vorzonenentgelt
+Fr./a
+
+Anhang in der Fassung des VR-Beschlusses der IWB vom 6. 9. 2024 (in Kraft seit 1. 10. 2024).
 
 1
 
