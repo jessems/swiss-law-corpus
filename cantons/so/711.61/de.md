@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "711.61"
 title: "Kantonale Bauverordnung"
 lang: "de"
-version: "2021-07-07"
-source: "https://www.lexfind.ch/tolv/238839/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/246003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16075"
 format: "pdf"
 ---
 
 711.61
 Kantonale Bauverordnung* (KBV)
-Vom 3. Juli 1978 (Stand 7. Juli 2021)
+Vom 3. Juli 1978 (Stand 1. Oktober 2024)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 131 des Planungs- und Baugesetzes vom 3. Juli 1978 1) nach
@@ -81,7 +81,7 @@ Baugesuch
 1
 Für Bauten und bauliche Anlagen ist ein Baugesuch einzureichen.
 2
-Ein Baugesuch ist namentlich auch erforderlich für:
+Ein Baugesuch ist namentlich auch erforderlich für:*
 a)
 Umbauten, Anbauten und Aufbauten;
 b)
@@ -94,17 +94,17 @@ e)
 Heizungs- und Feuerungsanlagen;
 f)
 Sende- und Empfangsanlagen;
-g)
-unterirdische Bauten und bauliche Anlagen;
+g)* unterirdische Bauten und bauliche Anlagen sowie Unterniveaubauten;
 h)
 private Erschliessungsanlagen;
 i)
 öffentliche Erschliessungsanlagen, wenn die Ausführung der Anlage
 aus dem Nutzungsplan nicht genügend ersichtlich ist oder wesentliche Änderungen gegenüber dem Auflageplan erfolgen;
 j)*
-Terrainveränderungen, wie Abgrabungen, Aufschüttungen, Deponien, Steinbrüche, unter Vorbehalt von Absatz 3;
-k)
-Einfriedigungen und Stützmauern;
+Terrainveränderungen, wie Abgrabungen, Aufschüttungen, Deponien, Steinbrüche, unter Vorbehalt von Absatz 3 sowie § 3 ter Absatz 1
+Buchstabe c;
+k)*
+Einfriedigungen mit einer Höhe von mehr als 1,20 m und Stützmauern;
 l)
 Abstell- und Lagerplätze;
 m)
@@ -112,8 +112,8 @@ Plätze für Zelte, Wohnwagen und Mobilheime;
 n)
 Aufstellen von Wohnwagen und Mobilheimen ausserhalb der dafür
 vorgesehenen Plätze;
-o)
-Fahrnisbauten und Kleintierställe;
+o)* Fahrnisbauten, unter Vorbehalt von § 3ter Absatz 1 Buchstabe b, und
+Kleintierställe;
 p)
 Silos;
 q)
@@ -128,8 +128,7 @@ u)
 Krananlagen;
 v)
 Bootsstege und Bootsanlegestellen;
-w)
-Reklamen, Schaukästen und Warenautomaten.
+w)* Reklamen und Warenautomaten.
 
 2
 
@@ -141,10 +140,61 @@ Aufhumusierungen von landwirtschaftlichen Böden bis zu einer Höhe von
 § 3bis* Meldeverfahren
 1
 Bauvorhaben für Solaranlagen, welche nach Bundesrecht keiner Baubewilligung bedürfen, sind der Baubehörde mindestens 30 Tage vor Baubeginn zu melden. Der Meldung sind ein Baubeschrieb, ein Situationsplan sowie ein Fassadenplan beizulegen.
+2
+Bauvorhaben für vollständig im Gebäudeinnern aufgestellte Luft/WasserWärmepumpen sind der Baubehörde mindestens 30 Tage vor Baubeginn
+zu melden. Der Meldung sind die üblichen Baugesuchsunterlagen, insbesondere ein Lärmschutznachweis, beizulegen.*
+3
+Widerspricht ein Bauvorhaben nach Absatz 1 oder 2 den Vorschriften des
+materiellen Rechts, so stellt die Baubehörde dies innert der entsprechenden Frist mittels Verfügung fest und spricht ein Bauverbot aus. Im Übrigen
+gilt § 151 des Planungs- und Baugesetzes1).*
+§ 3ter* Ausnahmen von der Baubewilligungspflicht
+1
+Keiner Baubewilligung bedürfen innerhalb der Bauzone:
+a)
+Kandelaber, Verkehrssignale, Strassentafeln, Poller, Vermessungszeichen, Elektro-Ladestationen, Hydranten und einzelne Fahnenstangen;
+b)
+einzelne unbeheizte Bauten mit einer überdeckten Fläche bis 10 m²
+(inkl. Dachvorsprünge) und einer Fassadenhöhe bis 2,50 m, soweit
+sie weder bewohnt noch gewerblich genutzt werden;
+c)
+bauliche Anlagen der Garten- und Aussenraumgestaltung wie ungedeckte Sitzplätze, Fusswege, Brunnen, Sandkästen, einzelne Spielgeräte, Pflanzungen, Pflanzentröge und Hochbeete sowie damit einhergehende Terrainveränderungen bis zu 0,25 m;
+d)
+Einfriedigungen bis zu einer Höhe von 1,20 m;
+e)
+Schaukästen und Verteilkabinen mit bis zu zwei Kubikmeter Inhalt
+sowie kleine Behälter wie Robidogs, Abfalleimer und Kompostbehälter;
+f)
+die temporäre Errichtung von baubewilligungspflichtigen Bauten
+oder baulichen Anlagen bis zu maximal drei Monaten pro Kalenderjahr;
+g)
+bauliche Änderungen im Gebäudeinnern, die nicht sicherheitsrelevant sind, soweit die Anzahl Wohneinheiten nicht verändert wird;
+h)
+das Unterhalten von Bauten und baulichen Anlagen, wenn keine
+bau-, energie- oder umweltrechtlich relevanten Tatbestände betroffen sind.
+2
+Baubewilligungsfrei sind auch alle Vorhaben, die von gleicher oder geringerer Bedeutung sind als die in Absatz 1 genannten.
+3
+Betrifft ein Bauvorhaben nach Absatz 1 oder 2 den Gewässerraum, den
+Wald- oder Heckenabstand, eine Strassenbaulinie, eine Schutzzone oder
+ein Schutzobjekt, so ist es baubewilligungspflichtig.
+1)
+
+BGS 711.1.
+
+3
+
+711.61
+Die Befreiung von der Baubewilligungspflicht entbindet nicht von der
+Einhaltung sämtlicher Vorschriften des materiellen Rechts. Widerspricht ein
+Bauvorhaben nach Absatz 1 oder 2 den Vorschriften des materiellen
+Rechts, so stellt die Baubehörde dies mittels Verfügung fest. Im Übrigen
+gilt § 151 des Planungs- und Baugesetzes2).
+4
+
 § 4
 Anzeige
 1
-1 Eine Anzeige an die Baubehörde ist erforderlich für:
+Eine Anzeige an die Baubehörde ist erforderlich für:*
 a)
 Baubüros und Unterkunftsräume;
 b)
@@ -185,14 +235,19 @@ gewerbliche und industrielle Bauten: Genauer Beschrieb des vorgesehenen Betriebe
 Umgebung, Ausweis über Massnahmen gegen übermässige Einwirkungen, Angaben über die vorgesehene Vorbehandlung des Abwassers, soweit diese nötig ist;
 h)* soweit erforderlich: Angaben über Geschossflächen-, Baumassen-,
 Überbauungs- und Grünflächenziffer;
-3
-
-711.61
 i)
-
 Mehrfamilienhäuser und Wohnsiedlungen, zusätzlich: Angaben
 über die Anlage von Spielplätzen und Aufenthaltsräumen für Kinder;
+
+2)
+
+4
+
+BGS 711.1.
+
+711.61
 k)*
+
 Angabe über die Freiflächengestaltung bei Bauten mit mehr als 4
 Vollgeschossen sowie bei Wohnsiedlungen und Mehrfamilienhäusern ab 6 Wohnungen;
 l)*
@@ -242,17 +297,18 @@ der übrigen kantonalen Gesetzgebung.
 2
 Bei geringfügigen baulichen Veränderungen kann die Baubehörde eine
 vereinfachte Planeingabe gestatten oder sich mit einem Baubeschrieb begnügen.
-4
-
-711.61
+3
 Sie kann verlangen, dass die Planunterlagen ergänzt oder vervollständigt
 werden.
-4
+
+5
+
+711.61
 Sämtliche Pläne sind im Normalformat zu falten, vom verantwortlichen
 Planverfasser und vom Bauherrn zu datieren und zu unterzeichnen. Bei
 Mitarbeit eines Ingenieurs sind die von ihm eingereichten Unterlagen auch
 von diesem zu unterzeichnen.
-3
+4
 
 § 7
 Baugespann
@@ -272,11 +328,10 @@ Baupublikation
 Wenn das Baugesuch nicht offensichtlich den materiellen Bauvorschriften
 widerspricht, hat es die Baubehörde auf Kosten des Bauherrn im amtlichen
 Publikationsorgan der Gemeinde oder, wo ein solches nicht besteht, in den
-von ihr bestimmten Zeitungen zu publizieren und die Pläne während 14
-Tagen öffentlich aufzulegen. Während der Auflagefrist kann jedermann,
-der durch das Baugesuch besonders berührt ist und an dessen Inhalt ein
-schutzwürdiges Interesse hat, bei der Baubehörde Einsprache erheben. Einsprachen gegen das Bauvorhaben sind schriftlich und begründet im Doppel
-der Baubehörde einzureichen.*
+von ihr bestimmten Zeitungen und, soweit erforderlich, im kantonalen
+Amtsblatt zu publizieren und die Pläne während 20 Tagen öffentlich aufzulegen. Während der Auflagefrist kann jedermann, der durch das Baugesuch besonders berührt ist und an dessen Inhalt ein schutzwürdiges Interesse hat, bei der Baubehörde Einsprache erheben. Einsprachen gegen das
+Bauvorhaben sind schriftlich und im Doppel der Baubehörde einzureichen
+und sollen einen Antrag und eine Begründung enthalten.*
 2
 Die Publikation ist nicht erforderlich bei Bauvorhaben von untergeordneter Bedeutung, die keine erheblichen öffentlichen und nachbarlichen Interessen berühren, insbesondere bei Solaranlagen und Wärmepumpen sowie Fassadenisolationen bei bestehenden Gebäuden gemäss § 56bis. In solchen Fällen ist das Bauvorhaben betroffenen Nachbarn auf andere Weise
 zur Kenntnis zu bringen.*
@@ -293,7 +348,7 @@ Beschwerderecht mitzuteilen.*
 Die Baubehörde entscheidet über Einsprachen öffentlichrechtlicher Natur.
 Für privatrechtliche Einwendungen sind die Parteien an den Zivilrichter zu
 weisen.
-5
+6
 
 711.61
 Ist die Baubewilligung rechtskräftig, so ist dem Bauherrn ein von der Baubehörde unterzeichnetes Exemplar des Baugesuches auszuhändigen.
@@ -344,16 +399,14 @@ schriftliche Anordnung der Baubehörde hin sofort zu ändern. Die Entscheide der
 2
 Die Baubehörde kann zulasten der Bauherrschaft Fachleute zur Feststellung des Erdgeschossniveaus, der Grenzen, Baulinien und Abstände sowie
 zur Kontrolle der Schnurgerüste beiziehen.
-
-6
-
-711.61
+3
 Will der Bauherr von den genehmigten Plänen abweichen, so hat er die
 Baubehörde davon vor Ausführung der entsprechenden Arbeiten in Kenntnis zu setzen. Die Baubehörde entscheidet, ob die Änderung bewilligt
 wird. Bei wesentlicher Änderung ist das geänderte Baugesuch zu publizieren (§ 8). Andere Abweichungen, weIche den geltenden Bauvorschriften
 nicht widersprechen, kann die Baubehörde ohne erneute Publikation bewilligen.
-3
+7
 
+711.61
 § 13
 Gebühren
 1
@@ -372,7 +425,8 @@ erstatten. Die Baubehörde hat die erforderlichen Massnahmen zu treffen.
 § 14bis* Elektronische Baugesuchsverfahren
 1
 Der Regierungsrat kann durch Verordnung die Voraussetzungen für Baugesuchsverfahren auf elektronischem Weg regeln und Bestimmungen zu
-deren Ausgestaltung erlassen.
+deren Ausgestaltung erlassen. Darin kann - soweit erforderlich - von den
+Formvorschriften dieses Titels abgewichen werden.*
 § 15*
 
 …
@@ -393,10 +447,6 @@ sofern die Gemeinden in ihren Zonenreglementen nichts anderes bestimmen. Vorbeha
 4
 In der Zone für öffentliche Bauten und Anlagen können die Gemeinden
 statt die Geschosszahl nur die zulässige Fassadenhöhe festlegen.*
-
-7
-
-711.61
 § 16bis* Massgebendes Terrain
 1
 Als massgebendes Terrain gilt der natürlich gewachsene Geländeverlauf.
@@ -405,6 +455,9 @@ mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung ausz
 2
 Aus planerischen oder erschliessungstechnischen Gründen kann das
 massgebende Terrain in einem Planungs- oder im Baubewilligungsverfahren abweichend festgelegt werden.
+8
+
+711.61
 § 16ter* Vollgeschosse
 1
 Vollgeschosse sind alle Geschosse von Gebäuden ausser Unter-, Dach- und
@@ -448,9 +501,6 @@ in Zonen für eingeschossige Bauten 4,50 m;
 b)
 in Zonen für zweigeschossige Bauten und ausserhalb von Bauzonen
 7,50 m;
-8
-
-711.61
 c)
 in Zonen für dreigeschossige Bauten 10,50 m;
 d)
@@ -460,7 +510,10 @@ in Zonen für fünfgeschossige Bauten 16,50 m;
 f)
 in Zonen für sechsgeschossige Bauten 19,50 m.
 Die Gemeinden können zum Schutz des Orts- und Landschaftsbildes in ihren Zonenreglementen geringere maximale Fassadenhöhen festlegen.
-2
+
+9
+
+711.61
 Die Fassadenhöhe darf in keinem Punkt überschritten werden. Technisch
 bedingte Dachaufbauten werden nicht an die Fassadenhöhe angerechnet,
 sofern sie mindestens um das Mass ihrer Höhe von der Fassadenflucht zurückversetzt sind. Bei Brüstungen beträgt dieses Mindestmass 2 m.*
@@ -472,6 +525,8 @@ Diese Höhe darf durch die Brüstung auf dem obersten Vollgeschoss nicht
 …*
 5
 …*
+2
+
 § 18bis* Gesamthöhe
 1
 Die Gemeinden können eine maximale Gesamthöhe festlegen.
@@ -504,7 +559,8 @@ welches die projizierte Fassadenlinie umfasst (Anhang I, Figur 8).*
 3
 Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks,
 welches die projizierte Fassadenlinie umfasst (Anhang I, Figur 8).*
-9
+
+10
 
 711.61
 3.3. Grenz- und Gebäudeabstand, Baulinien und
@@ -542,6 +598,9 @@ Der Grenzabstand wird pro Fassade ermittelt und richtet sich nach der
 Anzahl Vollgeschosse sowie der Gebäudelänge respektive Gebäudebreite.
 Attikageschosse werden bei der Fassade, deren Rücksprung weniger als
 2,00 m beträgt, zur massgebenden Geschosszahl hinzugerechnet. Einzelheiten regelt der Anhang II.*
+2bis
+Die Gemeinden können in ihrem Baureglement nach § 1 Absatz 2 vorsehen, dass innerhalb von bestimmten Zonen, Teilgebieten oder im gesamten Gemeindegebiet die ordentlichen Grenz- und Gebäudeabstände
+nach Anhang II um einen Faktor von höchstens 0,5 reduziert werden, wobei der minimale Grenzabstand 2,00 m beträgt.*
 3
 Vorspringende Gebäudeteile nach § 21ter Absatz 4 werden beim Grenzabstand nicht berücksichtigt.*
 4
@@ -552,22 +611,26 @@ Der Grenzabstand für Bienenhäuser muss so gross sein, dass für den
 Eigentümer des Nachbargrundstücks keine Belästigung entsteht. Er muss
 mindestens 4m betragen. In bewohnten Gebieten muss der Abstand von
 den Fluglöchern mindestens 8m betragen.
-6
+11
+
+711.61
 Unterirdische Bauten und Unterniveaubauten dürfen bis an die Grenze
 gebaut werden, wenn dadurch keine nachbarlichen Interessen beeinträchtigt werden.*
+6
+
 § 23*
-10
 
 …
 
-711.61
 § 24* Grenzabstände für industrielle und gewerbliche Bauten
 1
 Bei industriellen und gewerblichen Bauten innerhalb der Industrie- oder
 Gewerbezone entspricht der Grenzabstand der Hälfte der Fassadenhöhe;
 er beträgt mindestens 2 m und höchstens 8 m.*
 2
-Gegenüber einer anderen Zone gilt der Grenzabstand nach § 22. Er beträgt mindestens 10 m. Dieser Abstand darf von auskragenden, nicht abgestützten Vordächern über Toren und Einfahrten um maximal 5 m unterschritten werden. Für die Bestimmung der Zahl der Vollgeschosse gelten
+Gegenüber einer anderen Zone gilt der Grenzabstand nach § 22. Er beträgt mindestens 10 m, soweit die Nutzung der entsprechenden Baute
+mehr als nicht-störend ist. Dieser Abstand darf von auskragenden, nicht
+abgestützten Vordächern über Toren und Einfahrten um maximal 5 m unterschritten werden. Für die Bestimmung der Zahl der Vollgeschosse gelten
 die Masse nach § 18 Absatz 1.*
 3
 Werden bestehende Industrie- und störende Gewerbebauten, die sich
@@ -596,6 +659,10 @@ dies im Interesse der Erhaltung schützenswerter Gebäudegruppen (z. B. in
 Kernzonen) liegt.
 2
 Der betroffene Nachbar ist anzuhören.
+
+12
+
+711.61
 § 28* Gebäudeabstand
 1
 Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude. Er entspricht der Summe der Grenzabstände
@@ -607,14 +674,10 @@ Nebenbauten kein Gebäudeabstand.*
 2
 Innerhalb der Industrie- oder Gewerbezone muss der Gebäudeabstand
 zweier industrieller oder gewerblicher Bauten dem Mittel der Fassadenhöhe der beiden Gebäude entsprechen und mindestens 4 m betragen.*
-11
-
-711.61
+3
 Die Gebäudeabstandsvorschriften gelten auch dann, wenn der Grenzabstand nach § 26 ungleich verteilt wird.
 4
 Befindet sich auf dem Nachbargrundstück ein Gebäude, dessen Grenzabstand nach altem Recht geringer ist als der durch die vorliegende Verordnung bestimmte, so kann der Neubau mit dem in der vorliegenden Verordnung bestimmten Grenzabstand errichtet werden, wenn keine öffentlichen Interessen entgegenstehen.
-3
-
 § 29* Reduktion des Gebäudeabstandes
 1
 Die Baubehörde kann eine Reduktion des Gebäudeabstandes gestatten,
@@ -642,17 +705,18 @@ Brandmauern
 1
 Verständigen sich die Nachbarn über die Erstellung von Doppel- oder Reihenhäusern, so hat der Erstbauende die Brandmauer an die Grundstücksgrenze zu stellen. Bis zum Anbau ist der Ersteller allein zum Unterhalt der
 Mauer verpflichtet. Bauen die Nachbarn gleichzeitig, so können sie vereinbaren, dass die Brandmauer auf die Grenze gestellt wird.
-2
+
+13
+
+711.61
 Solange der Nachbar nicht an die Brandmauer angebaut hat, kann die
 Baubehörde mit Zustimmung des Nachbars und der Solothurnischen Gebäudeversicherung den Einbau von Fenstern und Türen auf Zusehen hin
 gestatten. Beim Anbau des Nachbargebäudes sind die Öffnungen in der
 Brandmauer zu schliessen, sofern der Nachbar und die Solothurnische Gebäudeversicherung nicht einer Ausnahme zustimmen. Der Einbau von
 Fenstern und Türen darf nur bewilligt werden, wenn ein Ausweis über die
 Anmerkung eines entsprechenden Reverses im Grundbuch vorliegt.
+2
 
-12
-
-711.61
 § 33* Geschlossene Bauweise
 1
 In Gemeinden, die im Nutzungsplanverfahren die geschlossene Bauweise
@@ -687,20 +751,18 @@ Die Überbauungsziffer (ÜZ) ist das Verhältnis der anrechenbaren Gebäudefläc
 Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie (Anhang I, Figur 15).*
 3
 Die Gemeinde kann neben maximalen auch minimale Überbauungsziffern festlegen.*
+14
+
+711.61
 § 36* Grünflächenziffer
 1
 Die Grünflächenziffer (GZ) ist das Verhältnis der anrechenbaren Grünfläche (aGrF) zur anrechenbaren Grundstücksfläche.
 Grünflächenziffer = anrechenbare Grünfläche/anrechenbare Grundstücksfläche
 GZ = aGrF/aGSF*
-
-13
-
-711.61
+2
 Als anrechenbare Grünfläche gelten natürliche und/oder bepflanzte Bodenflächen eines Grundstücks, die nicht versiegelt sind und nicht als Abstellflächen dienen.*
 3
 Wo in den Zonenvorschriften keine Nutzungsziffern festgelegt sind, beträgt die Grünflächenziffer in Wohnzonen mindestens 0,4.*
-2
-
 § 37*
 
 …
@@ -739,6 +801,10 @@ Abschlüsse (beispielsweise Wände) umgrenzt sind, wird nicht angerechnet
 4
 Die Gemeinde kann neben maximalen auch minimale Baumassenziffern
 festlegen.
+
+15
+
+711.61
 § 38*
 
 Transport der Geschossflächen-, Überbauungs- und Baumassenziffer*
@@ -746,10 +812,7 @@ Transport der Geschossflächen-, Überbauungs- und Baumassenziffer*
 Bei der Überbauung eines Grundstückes kann die Geschossflächen-, Überbauungs- und Baumassenziffer unter Einbezug benachbarter, innerhalb
 der gleichen Zone liegender Grundstücke aufgrund der Gesamtfläche berechnet werden. Voraussetzung dafür ist, dass die Grundstücke demselben
 Eigentümer gehören oder sich die verschiedenen Eigentümer durch Abschluss eines Dienstbarkeitsvertrages verständigt haben.*
-
-14
-
-711.61
+2
 Die Geschossflächen-, Überbauungs- und Baumassenbeschränkung der
 benachbarten Grundstücke ist in Form einer Dienstbarkeit zu sichern. Die
 Baubehörde darf die Baubewilligung nur erteilen, wenn ein Ausweis dafür
@@ -760,8 +823,6 @@ Dienstbarkeitsvertrag im Grundbuch anmerken.*
 3
 Die minimalen Geschossflächen-, Überbauungs- und Baumassenziffern
 dürfen beim Transport nicht unterschritten werden.*
-2
-
 § 39* Nutzungsbonus*
 1
 Die Gemeinden können in ihren Reglementen vorsehen, dass insbesondere bei Arealüberbauungen und bei Quartiererneuerungen, die ein zusammenhängendes Gebiet umfassen, die Geschossflächen-, Überbauungs- und
@@ -784,15 +845,15 @@ Erdgeschoss und Wintergärten nicht angerechnet.*
 5
 Alle Boni bemessen sich ab der Grundnutzung und dürfen in der Summe
 die entsprechende Nutzungsziffer um maximal 20% überschreiten.*
-§ 40* Nutzungsziffern bei Parzellierung*
-1
-Soll ein bereits überbautes Grundstück geteilt werden, so hat das Grundbuchamt der Baubehörde davon Kenntnis zu geben. Diese stellt fest, in
-weIchem Mass die abgetrennte Parzelle bereits in die Berechnung der Geschossflächen-, Überbauungs- oder Baumassenziffer einbezogen war und
-passt die Fläche für die abgetrennte Parzelle entsprechend an. Die Baubehörde lässt das angepasste Flächenmass im Grundbuch anmerken. Gleichzeitig prüft sie die Einhaltung der Grünflächenziffer. Eine gegen die Grünflächenziffer verstossende Parzellierung darf nicht erfolgen.*
 
-15
+16
 
 711.61
+§ 40* Nutzungsziffern bei Parzellierung*
+1
+Soll ein Grundstück geteilt werden, so hat das Grundbuchamt der Baubehörde davon Kenntnis zu geben. Diese stellt bei bereits überbauten Grundstücken sowie bei Grundstücken mit baubewilligten Vorhaben fest, in weIchem Mass die abgetrennte Parzelle bereits in die Berechnung der Geschossflächen-, Überbauungs- oder Baumassenziffer einbezogen war und
+passt die Fläche für die abgetrennte Parzelle entsprechend an. Die Baubehörde lässt das angepasste Flächenmass im Grundbuch anmerken. Gleichzeitig prüft sie die Einhaltung der Grünflächenziffer. Eine gegen die Grünflächenziffer verstossende Parzellierung darf nicht erfolgen.*
+
 3.5. Gemeinschaftliche Anlagen, Abstellflächen für
 Motorfahrzeuge
 § 41
@@ -828,10 +889,20 @@ Gemeinde
 a)
 sich entweder an einem Gemeinschaftsunternehmen zur Schaffung
 von Parkraum zu beteiligen;
+
+1)
+
+Zur Zeit: SN 640.281, Ausgabe 01.02.2006.
+
+17
+
+711.61
 b)
-oder nach § 43 der Grundeigentümerbeitragsverordnung2) eine
+
+oder nach § 43 der Grundeigentümerbeitragsverordnung1) eine
 Ersatzabgabe zu entrichten, welche von der Gemeinde für öffentliche Abstellflächen und für Ausgaben des öffentlichen Verkehrs zu
 verwenden ist.
+
 § 43* Anlagen zur Abfallentsorgung
 1
 Beim Bau von Wohnsiedlungen und Mehrfamilienhäusern sind geeignete
@@ -841,15 +912,6 @@ Die Gemeinden können überdies in ihren Reglementen bestimmen, dass
 Anlagen zur Kompostierung von organischem Material erstellt werden
 müssen.
 
-1)
-2)
-
-16
-
-Zur Zeit: SN 640.281, Ausgabe 01.02.2006.
-GS 92, 406 (BGS 711.41).
-
-711.61
 3.6. Hochhäuser
 § 44*
 
@@ -881,6 +943,14 @@ An bestehenden oder im Nutzungsplan enthaltenen Strassen dürfen untergeordnete 
 bis 2 m über die Baulinie, jedoch nicht in den öffentlichen Strassenraum
 hineinragen. Dabei müssen die Verkehrssicherheit auf der Strasse und die
 Begehbarkeit der Trottoirs gewährleistet sein.*
+
+1)
+
+18
+
+GS 92, 406 (BGS 711.41).
+
+711.61
 § 49* Einfriedigungen und Stützmauern
 1
 Einfriedigungen dürfen nicht vor die künftige Grenze einer projektierten
@@ -896,13 +966,9 @@ darf die Böschungsneigung das Verhältnis 2:3 nicht übersteigen. Auf der
 Trottoirseite müssen 0,50 m und auf der Strassenseite 1 m für ein Bankett
 freigelassen werden. Die Höhe von Stützmauern wird im Einzelfall von der
 Baubehörde bestimmt (vgl. Anhang I, Figur 18).*
-17
-
-711.61
+4
 Einfriedigungen an öffentlichen Gewässern und Waldrändern dürfen die
 Begehbarkeit der Ufer und der Wälder nicht beeinträchtigen.
-4
-
 § 50
 Sichtzonen
 1
@@ -935,6 +1001,13 @@ Die Ausnahmebewilligungen können mit Auflagen und Bedingungen,
 insbesondere gegen Revers mit oder ohne Mehrwertsverzicht, erteilt werden, die auf Anmeldung der Behörde im Grundbuch angemerkt werden
 können. Im Übrigen gilt für die Anmerkung § 299 EG ZGB.*
 
+1)
+
+BGS 733.11.
+
+19
+
+711.61
 3.8. Zufahrt und Ausfahrt
 § 53* Verkehrserschliessung
 1
@@ -949,17 +1022,8 @@ Strasse her erschlossen wird.
 4
 Weisen Ausfahrten von Garagen und Parkplätzen, die auf öffentliche
 Strassen oder Plätze führen, eine Neigung auf, so sind die im Anhang I, Figur 19, enthaltenen Regeln zu beachten.*
-1)
-
-18
-
-BGS 733.11.
-
-711.61
 5
-
 …*
-
 § 53bis* Erschliessung auf Kantonsstrassen
 1
 Neue Ein- und Ausfahrten an Kantonsstrassen und deren Erweiterung
@@ -989,6 +1053,13 @@ ein statischer Nachweis vorgelegt wird.
 3
 Für Bauten im Gebiet von Grundwasservorkommen sind die Vorschriften
 der Wasserrechtsgesetzgebung1) massgebend.
+1)
+
+20
+
+BGS 712.11.
+
+711.61
 § 55
 Schneefänge
 1
@@ -1000,14 +1071,6 @@ Wo es aus Sicherheitsgründen nötig ist, sind auf Steildächern Schneefänge an
 Die Gestaltung und die Wärme- und Schallisolation der Bauten müssen
 Gewähr dafür bieten, dass der Verbrauch von Energie möglichst gering ist
 und Bewohner sowie Nachbarschaft nicht durch übermässigen Lärm gestört werden. Im einzelnen gelten die Vorschriften der Umweltschutzgesetzgebung und die Normen des SIA.
-
-1)
-
-BGS 712.11.
-
-19
-
-711.61
 § 56bis* Ausnahmen bei Umbauten
 1
 Die Baubehörde kann bei Umbauten, durch die eine verbesserte Energienutzung erreicht wird, insbesondere für Isolationen, Ausnahmen von den
@@ -1037,6 +1100,9 @@ Die lichte Höhe ist der Höhenunterschied zwischen der Oberkante des
 fertigen Bodens und der Unterkante der fertigen Decke bzw. Balkenlage,
 wenn die Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt
 wird (Anhang I, Figur 20).*
+21
+
+711.61
 § 58* Hindernisfreies Bauen*
 1
 Die Baubehörde prüft bei Baugesuchen für öffentlich zugängliche Bauten
@@ -1048,15 +1114,6 @@ Ergänzend zum Bundesrecht und zu den Bestimmungen des Planungsund Baugesetzes i
 3
 Die Baubehörde kann für die Beurteilung der Baugesuche die Fachstelle
 für hindernisfreies Bauen2) beiziehen.*
-1)
-2)
-
-20
-
-Zur Zeit: SN 521 500, Ausgabe 2009.
-Procap Fachstelle Hindernisfreies Bauen der Kantone Aargau / Solothurn, Froburgstrasse 4, Postfach, 4601 Olten.
-
-711.61
 § 59
 Bezug von Wohn-, Schlaf- und Arbeitsräumen*
 1
@@ -1069,7 +1126,7 @@ Bestehende Bauten und Anlagen
 Die Baubehörde kann Bauten und bauliche Anlagen, die eine Gefahr für
 die Gesundheit von Personen oder Tieren bilden, abändern oder entfernen
 lassen, sofern die Gefahr nicht auf andere Weise beseitigt werden kann.
-Anwendbar ist das Gesetz über den Rechtsschutz in Verwaltungssachen1).
+Anwendbar ist das Gesetz über den Rechtsschutz in Verwaltungssachen3).
 
 3.12. Schutz der Nachbarschaft
 § 61*
@@ -1092,6 +1149,17 @@ von der Grenze aus gezogenen Böschungslinie liegen (Anhang I, Figur
 3
 Ausnahmen sind mit schriftlicher Zustimmung des Nachbars zulässig.*
 
+1)
+2)
+3)
+
+22
+
+Zur Zeit: SN 521 500, Ausgabe 2009.
+Procap Fachstelle Hindernisfreies Bauen der Kantone Aargau / Solothurn, Froburgstrasse 4, Postfach, 4601 Olten.
+BGS 124.11.
+
+711.61
 3.13. Gestaltung*
 § 63* Allgemeines*
 1
@@ -1107,21 +1175,20 @@ Volumen, Gestaltung und Formgebung haben ästhetischen Anforderungen zu genügen
 Terrainveränderungen sind auf das absolut notwendige Minimum zu beschränken. Aufschüttungen dürfen das massgebende Terrain in der Ebene
 nicht mehr als 1,2 m und am Hang (über 8% Neigung) nicht mehr als 1,5 m
 überragen.
-
-1)
-
-BGS 124.11.
-
-21
-
-711.61
+2
 Ausgenommen von den Beschränkungen gemäss Absatz 1 sind kleinere
 Terrainvertiefungen entlang der Fassaden von Untergeschossen, wie einzelne Hauseingänge und Garageneinfahrten, Licht- und Lüftungsschächte.
 3
 Hauseingänge und Garageneinfahrten dürfen einen Drittel der jeweiligen Fassadenlänge nicht überschreiten. Ihre Länge darf insgesamt aber
 höchstens 6 m betragen. Im übrigen Bereich dürfen Fassaden von Untergeschossen unterhalb der Fassadenlinie nicht in Erscheinung treten.
+§ 63ter* Umgebungsgestaltung
+1
+Das Anlegen von Stein- und Schottergärten, die nicht als anrechenbare
+Grünfläche gelten, ist untersagt.
 2
-
+Das Anpflanzen von invasiven gebietsfremden Pflanzen gemäss Artikel 15
+Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 20081) ist untersagt. Der Regierungsrat bezeichnet in einer Verordnung weitere invasive gebietsfremde
+Pflanzen, deren Anpflanzung untersagt ist.
 § 64
 Dachaufbauten und -einschnitte
 1
@@ -1141,6 +1208,14 @@ nach § 57 Absatz 2 litera b) nicht übersteigen.*
 Für Sonnenkollektoren und Sonnenzellen gilt Absatz 2 nicht. Vorbehalten
 bleiben Einschränkungen der Flächen in Gebieten, die für das historische
 Ortsbild von Bedeutung sind.*
+
+1)
+
+SR 814.911.
+
+23
+
+711.61
 § 64bis* Reklamen
 1
 Reklamen, Anschlagstellen und Hinweise dürfen weder durch ihre Anzahl, Grösse oder Ausgestaltung das Orts-, Strassen- und Landschaftsbild
@@ -1165,17 +1240,13 @@ die Nachbarschaft durch Lärm, Staub, Erschütterungen usw. sowie die Gefährdun
 3
 Wenn es als nötig erscheint, kann die Baubehörde bereits im Baubewilligungsverfahren nähere Angaben und Unterlagen über die vorgesehene
 Baumethode verlangen.
-22
-
-711.61
+4
 Die Baubehörde kann die Ausführung lärmiger Bauarbeiten auf bestimmte Zeiten beschränken, soweit hierüber nicht bereits zwingende Vorschriften bestehen.
 5
 Die Baubehörde hat die Einhaltung dieser Vorschriften und der gestützt
 darauf erlassenen Verfügungen zu überwachen.
 6
 Die Absätze 1-5 gelten auch für Abbrucharbeiten.
-4
-
 § 66
 Benützung fremden Eigentums
 1
@@ -1190,6 +1261,9 @@ möglichst zu schonen. Für Schaden ist voller Ersatz zu leisten. Streitigkeiten
 über die Benützung des Nachbargrundstücks entscheidet der Zivilrichter.
 § 66bis* …
 
+24
+
+711.61
 5. Ausnahmen
 § 67* Ausnahmebewilligung
 1
@@ -1214,10 +1288,6 @@ Technische Vorschriften
 1
 Der Regierungsrat kann im Rahmen dieser Verordnung technische Vorschriften erlassen, welche der Vereinheitlichung der Bauvorschriften und
 der Rationalisierung im Bauwesen dienen.
-
-23
-
-711.61
 § 70* Verhältnis zum bisherigen Recht
 1
 Gemeindereglemente sind aufgehoben, soweit sie dieser Verordnung widersprechen.
@@ -1239,12 +1309,20 @@ so gilt sie weiterhin, auch wenn die bewilligte Baute oder Anlage den Vorschrift
 § 10 Absatz 1 dieser Verordnung ist anwendbar auf Baubewilligungen,
 welche im Zeitpunkt der Inkraftsetzung vom 7. Juli 2021 erteilt, aber gemäss § 10 Absatz 1 und 2 KBV in der Fassung vom 1. Juni 2018 noch nicht
 verwirkt waren.*
-2
+25
+
+711.61
 Ist bei Inkrafttreten dieser Verordnung über ein Baugesuch nicht
 rechtskräftig entschieden, so sind die Vorschriften dieser Verordnung anwendbar.
 3
 Der Regierungsrat ist ermächtigt, für die in den Absätzen 1 und 2 nicht
 geregelten Fälle eine übergangsrechtliche Ordnung zu treffen.
+4
+Die Auflage- und Einsprachefrist von 20 Tagen gemäss § 8 Absatz 1 findet
+auf diejenigen Baugesuche Anwendung, welche nach dem Inkrafttreten
+der Verordnungsänderung publiziert werden.*
+2
+
 § 72
 Genehmigung durch den Bundesrat
 1
@@ -1259,7 +1337,7 @@ Vom Schweizerischen Bundesrat am 28. Mai 1979 genehmigt.
 
 1)
 
-24
+26
 
 GS 81, 199.
 
@@ -1476,7 +1554,7 @@ aufgehoben
 GS Fundstelle
 -
 
-25
+27
 
 711.61
 Beschluss
@@ -1644,7 +1722,7 @@ b)
 
 § 18 Abs. 1
 
-26
+28
 
 Änderung
 geändert
@@ -2019,7 +2097,7 @@ GS 2012, 61
 GS 2012, 61
 GS 2012, 61
 
-27
+29
 
 711.61
 Beschluss
@@ -2184,7 +2262,7 @@ Anhang 3
 
 Anhang 4
 
-28
+30
 
 Änderung
 Sachüberschrift
@@ -2300,6 +2378,24 @@ Beschluss
 08.05.2018
 07.07.2021
 07.07.2021
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
 
 Inkrafttreten
 01.03.2013
@@ -2318,6 +2414,24 @@ Inkrafttreten
 01.06.2018
 07.07.2021
 07.07.2021
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
 
 Element
 Anhang 5
@@ -2336,6 +2450,24 @@ Anhang 8
 § 64 Abs. 1
 § 10 Abs. 1
 § 71 Abs. 1bis
+§ 3 Abs. 2
+§ 3 Abs. 2, g)
+§ 3 Abs. 2, j)
+§ 3 Abs. 2, k)
+§ 3 Abs. 2, o)
+§ 3 Abs. 2, w)
+§ 3bis Abs. 2
+§ 3bis Abs. 3
+§ 3ter
+§ 4 Abs. 1
+§ 8 Abs. 1
+§ 14bis Abs. 1
+§ 22 Abs. 2bis
+§ 24 Abs. 2
+§ 40 Abs. 1
+§ 63ter
+§ 71 Abs. 4
+Anhang 4
 
 Änderung
 aufgehoben
@@ -2354,6 +2486,24 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 61
@@ -2372,8 +2522,26 @@ GS 2018, 10
 GS 2018, 10
 GS 2021, 28
 GS 2021, 28
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
 
-29
+31
 
 711.61
 * Änderungstabelle - Nach Artikel
@@ -2396,9 +2564,19 @@ Inkrafttreten
 § 2 Abs. 2
 § 2 Abs. 3
 § 2 Abs. 5
+§ 3 Abs. 2
+§ 3 Abs. 2, g)
 § 3 Abs. 2, j)
+§ 3 Abs. 2, j)
+§ 3 Abs. 2, k)
+§ 3 Abs. 2, o)
+§ 3 Abs. 2, w)
 § 3 Abs. 3
 § 3bis
+§ 3bis Abs. 2
+§ 3bis Abs. 3
+§ 3ter
+§ 4 Abs. 1
 § 5 Abs. 1, b)
 § 5 Abs. 1, h)
 § 5 Abs. 1, k)
@@ -2412,6 +2590,7 @@ Inkrafttreten
 § 6 Abs. 1, a),
 3.
 § 8 Abs. 1
+§ 8 Abs. 1
 § 8 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 5
@@ -2421,25 +2600,29 @@ Inkrafttreten
 § 13 Abs. 1
 § 13 Abs. 2
 § 14bis
+§ 14bis Abs. 1
 § 15
 Titel 3.1.
 § 16
 § 16 Abs. 1
-§ 16 Abs. 3
-§ 16 Abs. 4
-§ 16bis
-§ 16ter
-§ 17
-§ 17 Abs. 1
-§ 17bis
 
 26.01.2005
 05.09.2012
 26.01.2005
 26.06.2007
+19.03.2024
+19.03.2024
+08.05.2018
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
 08.05.2018
 08.05.2018
-08.05.2018
+19.03.2024
+19.03.2024
+19.03.2024
+19.03.2024
 12.09.1990
 05.09.2012
 12.09.1990
@@ -2451,27 +2634,8 @@ Titel 3.1.
 05.09.2012
 12.09.1990
 05.09.2012
-
-01.01.2005
-01.03.2013
-01.01.2005
-01.01.2008
-01.06.2018
-01.06.2018
-01.06.2018
-01.01.1991
-01.03.2013
-01.01.1991
-01.03.2013
-01.01.1991
-01.03.2013
-01.09.1992
-01.03.2013
-01.03.2013
-01.01.1991
-01.03.2013
-
 05.09.2012
+19.03.2024
 05.09.2012
 12.09.1990
 24.08.2011
@@ -2481,54 +2645,45 @@ Titel 3.1.
 08.05.2018
 08.05.2018
 05.09.2012
+19.03.2024
 25.06.1996
 05.09.2012
 12.09.1990
 05.09.2012
-05.09.2012
-05.09.2012
-05.09.2012
-05.09.2012
-12.09.1990
-05.09.2012
-05.09.2012
 
+32
+
+GS Fundstelle
+GS 2012, 61
+
+01.01.2005
 01.03.2013
-01.03.2013
-01.01.1991
-01.01.2012
-01.01.1991
-01.03.2013
-07.07.2021
+01.01.2005
+01.01.2008
+01.10.2024
+01.10.2024
+01.06.2018
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
 01.06.2018
 01.06.2018
-01.03.2013
-01.01.1997
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.01.1991
 01.03.2013
 01.01.1991
 01.03.2013
-01.03.2013
-01.03.2013
-01.03.2013
-01.03.2013
 01.01.1991
 01.03.2013
-01.03.2013
-
-§ 17bis Abs. 1
-§ 17bis Abs. 1
-§ 17bis Abs. 1,
-a)
-
-26.02.1992
-05.09.2012
-05.09.2012
-
 01.09.1992
 01.03.2013
 01.03.2013
-
-30
+01.01.1991
+01.03.2013
 
 Änderung
 geändert
@@ -2540,8 +2695,18 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2554,8 +2719,22 @@ geändert
 aufgehoben
 geändert
 
-GS Fundstelle
-GS 2012, 61
+01.03.2013
+01.10.2024
+01.03.2013
+01.01.1991
+01.01.2012
+01.01.1991
+01.03.2013
+07.07.2021
+01.06.2018
+01.06.2018
+01.03.2013
+01.10.2024
+01.01.1997
+01.03.2013
+01.01.1991
+01.03.2013
 
 geändert
 geändert
@@ -2566,11 +2745,89 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 totalrevidiert
 geändert
+
+GS 2012, 61
+GS 2024, 5
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2021, 28
+GS 2018, 10
+GS 2018, 10
+GS 2012, 61
+GS 2024, 5
+GS 2012, 61
+GS 2012, 61
+
+GS 2012, 61
+GS 2024, 5
+GS 2024, 5
+GS 2018, 10
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2018, 10
+GS 2018, 10
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2024, 5
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+711.61
+Element
+§ 16 Abs. 3
+§ 16 Abs. 4
+§ 16bis
+§ 16ter
+§ 17
+§ 17 Abs. 1
+§ 17bis
+
+Beschluss
+05.09.2012
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+
+Inkrafttreten
+01.03.2013
+01.03.2013
+01.03.2013
+01.03.2013
+01.01.1991
+01.03.2013
+01.03.2013
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+01.09.1992
+01.03.2013
+01.03.2013
+
+Änderung
 geändert
 geändert
 eingefügt
@@ -2583,39 +2840,10 @@ geändert
 geändert
 aufgehoben
 
-GS 2012, 61
-GS 2012, 61
-GS 2011, 20
-GS 2012, 61
-GS 2021, 28
-GS 2018, 10
-GS 2018, 10
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-
-GS 2012, 61
-GS 2018, 10
-GS 2018, 10
-GS 2018, 10
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-
-GS 2012, 61
-GS 2012, 61
-
-711.61
-Element
+§ 17bis Abs. 1
+§ 17bis Abs. 1
+§ 17bis Abs. 1,
+a)
 § 17bis Abs. 1,
 b)
 § 17bis Abs. 1bis
@@ -2627,16 +2855,15 @@ b)
 § 18
 § 18
 
-Beschluss
+26.02.1992
+05.09.2012
+05.09.2012
 05.09.2012
 
-Inkrafttreten
 01.03.2013
 
-Änderung
 aufgehoben
 
-GS Fundstelle
 GS 2012, 61
 
 05.09.2012
@@ -2740,11 +2967,101 @@ Titel 3.3.
 
 § 22 Abs. 1
 § 22 Abs. 2
+§ 22 Abs. 2bis
 § 22 Abs. 3
 § 22 Abs. 6
 § 23
+
+05.09.2012
+05.09.2012
+19.03.2024
+05.09.2012
+05.09.2012
+12.09.1990
+
+01.03.2013
+01.03.2013
+01.10.2024
+01.03.2013
+01.03.2013
+01.01.1991
+
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+
+GS 2012, 61
+GS 2012, 61
+
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2024, 5
+GS 2012, 61
+GS 2012, 61
+-
+
+33
+
+711.61
+Element
 § 24
 § 24 Abs. 1
+§ 24 Abs. 2
 § 24 Abs. 2
 § 24 Abs. 3
 § 25
@@ -2756,15 +3073,19 @@ Titel 3.3.
 § 28 Abs. 2
 § 29
 § 30 Abs. 1
+§ 31 Abs. 1
+§ 33
+§ 33bis
+§ 33ter
+Titel 3.4.
+§ 34
+§ 34
 
-05.09.2012
-05.09.2012
-05.09.2012
-05.09.2012
-12.09.1990
+Beschluss
 12.09.1990
 05.09.2012
 05.09.2012
+19.03.2024
 05.09.2012
 12.09.1990
 05.09.2012
@@ -2775,15 +3096,19 @@ Titel 3.3.
 05.09.2012
 12.09.1990
 24.08.2011
+05.09.2012
+12.09.1990
+05.09.2012
+05.09.2012
+05.09.2012
+12.09.1990
+05.09.2012
 
-01.03.2013
-01.03.2013
-01.03.2013
-01.03.2013
-01.01.1991
+Inkrafttreten
 01.01.1991
 01.03.2013
 01.03.2013
+01.10.2024
 01.03.2013
 01.01.1991
 01.03.2013
@@ -2794,113 +3119,6 @@ Titel 3.3.
 01.03.2013
 01.01.1991
 01.01.2012
-
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2011, 20
-
-31
-
-711.61
-Element
-§ 31 Abs. 1
-§ 33
-§ 33bis
-§ 33ter
-Titel 3.4.
-§ 34
-§ 34
-
-Beschluss
-05.09.2012
-12.09.1990
-05.09.2012
-05.09.2012
-05.09.2012
-12.09.1990
-05.09.2012
-
-Inkrafttreten
 01.03.2013
 01.01.1991
 01.03.2013
@@ -2988,8 +3206,6 @@ Inkrafttreten
 § 39 Abs. 4
 § 39 Abs. 4
 § 39 Abs. 5
-§ 40
-§ 40
 
 05.09.2012
 05.09.2012
@@ -2998,19 +3214,126 @@ Inkrafttreten
 05.09.2012
 08.05.2018
 05.09.2012
+
+01.03.2013
+01.03.2013
+01.06.2018
+01.03.2013
+01.03.2013
+01.06.2018
+01.03.2013
+
+34
+
+Änderung
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2024, 5
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2018, 10
+GS 2012, 61
+GS 2012, 61
+GS 2018, 10
+GS 2012, 61
+
+711.61
+Element
+§ 40
+§ 40
+
+Beschluss
 12.09.1990
 05.09.2012
 
-01.03.2013
-01.03.2013
-01.06.2018
-01.03.2013
-01.03.2013
-01.06.2018
-01.03.2013
+Inkrafttreten
 01.01.1991
 01.03.2013
 
+§ 40 Abs. 1
 § 40 Abs. 1
 § 41 Abs. 2
 § 42
@@ -3022,8 +3345,12 @@ Inkrafttreten
 § 46 Abs. 1
 § 46 Abs. 1
 § 46 Abs. 1
+§ 47 Abs. 2
+§ 48
+§ 48
 
 05.09.2012
+19.03.2024
 05.09.2012
 26.06.2007
 05.09.2012
@@ -3034,8 +3361,12 @@ Inkrafttreten
 26.06.2007
 05.09.2012
 08.05.2018
+08.05.2018
+12.09.1990
+05.09.2012
 
 01.03.2013
+01.10.2024
 01.03.2013
 01.01.2008
 01.03.2013
@@ -3046,113 +3377,6 @@ Inkrafttreten
 01.01.2008
 01.03.2013
 01.06.2018
-
-32
-
-Änderung
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2018, 10
-GS 2012, 61
-GS 2012, 61
-GS 2018, 10
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2018, 10
-
-711.61
-Element
-§ 47 Abs. 2
-§ 48
-§ 48
-
-Beschluss
-08.05.2018
-12.09.1990
-05.09.2012
-
-Inkrafttreten
 01.06.2018
 01.01.1991
 01.03.2013
@@ -3260,9 +3484,107 @@ Titel 3.13.
 01.03.2013
 
 § 63 Abs. 1
+
+05.09.2012
+
+01.03.2013
+
+Änderung
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+eingefügt
+geändert
+totalrevidiert
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+totalrevidiert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 61
+GS 2012, 61
+GS 2024, 5
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2018, 10
+GS 2018, 10
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+
+35
+
+711.61
+Element
 § 63 Abs. 3
 § 63 Abs. 4
 § 63bis
+§ 63ter
 § 64 Abs. 1
 § 64 Abs. 1
 § 64 Abs. 2
@@ -3275,11 +3597,18 @@ Titel 3.13.
 § 66bis
 § 67
 § 67 Abs. 3
+§ 70
+§ 70 Abs. 2
+§ 70 Abs. 3
+§ 71 Abs. 1bis
+§ 71 Abs. 4
+Anhang 1
 
+Beschluss
 05.09.2012
 05.09.2012
 05.09.2012
-05.09.2012
+19.03.2024
 26.02.1992
 08.05.2018
 12.09.1990
@@ -3292,11 +3621,18 @@ Titel 3.13.
 27.09.1992
 25.06.1996
 24.08.2011
+12.09.1990
+05.09.2012
+05.09.2012
+07.07.2021
+19.03.2024
+05.09.2012
 
+Inkrafttreten
 01.03.2013
 01.03.2013
 01.03.2013
-01.03.2013
+01.10.2024
 01.09.1992
 01.06.2018
 01.01.1991
@@ -3309,118 +3645,11 @@ Titel 3.13.
 01.01.1993
 01.01.1997
 01.01.2012
-
-Änderung
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-geändert
-geändert
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-geändert
-
-GS Fundstelle
-GS 2018, 10
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2011, 20
-GS 2012, 61
-GS 2012, 61
-GS 2011, 20
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2018, 10
-GS 2012, 61
-GS 2012, 61
-GS 2012, 61
-GS 2011, 20
-
-33
-
-711.61
-Element
-§ 70
-§ 70 Abs. 2
-§ 70 Abs. 3
-§ 71 Abs. 1bis
-Anhang 1
-
-Beschluss
-12.09.1990
-05.09.2012
-05.09.2012
-07.07.2021
-05.09.2012
-
-Inkrafttreten
 01.01.1991
 01.03.2013
 01.03.2013
 07.07.2021
+01.10.2024
 01.03.2013
 
 Anhang 2
@@ -3441,6 +3670,12 @@ Anhang 4
 
 01.03.2013
 
+Anhang 4
+
+19.03.2024
+
+01.10.2024
+
 Anhang 5
 Anhang 6
 Anhang 7
@@ -3456,17 +3691,35 @@ Anhang 8
 01.03.2013
 01.03.2013
 
-34
+36
 
 Änderung
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+geändert
 totalrevidiert
 geändert
 geändert
+eingefügt
 eingefügt
 Name und Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3475,11 +3728,22 @@ aufgehoben
 GS Fundstelle
 GS 2012, 61
 GS 2012, 61
+GS 2012, 61
+GS 2024, 5
+GS 2018, 10
+GS 2012, 61
+GS 2012, 61
+GS 2012, 61
+GS 2011, 20
+GS 2012, 61
+GS 2012, 61
 GS 2021, 28
+GS 2024, 5
 GS 2012, 61
 GS 2012, 61
 GS 2012, 61
 GS 2012, 61
+GS 2024, 5
 GS 2012, 61
 GS 2012, 61
 GS 2012, 61
@@ -4016,6 +4280,7 @@ dürfen vorbehältlich der Bestimmungen der Baugesetzgebung nur in einem Abstand
 Eigentümer hat überdies auf seinem Grundstück die notwendigen Vorkehren zur Vermeidung von Schaden zu treffen.
 § 3 Abs. 2 (Einfriedigungen)
 § 262 EG ZGB
+1
 Wenn der Eigentümer sein Grundstück als Weide benützt, so hat er zum
 Schutze der Nachbargrundstücke die erforderlichen Einfriedigungen zu
 erstellen und zu unterhalten.
@@ -4030,13 +4295,12 @@ auf der Grundstückgrenze oder in einem Abstand von weniger als 3 m von
 der Grenze entfernt stehen, eine Höhe von höchstens 2 m erreichen. Der
 Regierungsrat kann im Interesse der Verkehrssicherheit über den Abstand
 von Bäumen und Sträuchern sowie über die zulässige Höhe von Einfriedigungen längs öffentlichen Strassen besondere Vorschriften aufstellen.
-1
 
 1)
 2)
 3)
 
-Anhang IV Fassung vom 5. September 2012.
+Anhang IV Fassung vom 19. März 2024.
 SR 210.
 BGS 211.1.
 
@@ -4044,10 +4308,10 @@ BGS 211.1.
 
 711.61
 4
-Die besonderen strassenpolizeilichen Vorschriften bleiben vorbehalten.
-(Für Einfriedigungen und Stützmauern längs öffentlichen Strassen vgl. § 49
-der kantonalen Bauverordnung.)
 
+Die besonderen strassenpolizeilichen Vorschriften bleiben vorbehalten.
+(Für Einfriedigungen und Stützmauern längs öffentlichen Strassen vgl.
+§ 49 der kantonalen Bauverordnung.)
 § 3 Abs. 2 (Skiliftanlagen und Luftseilbahnen)
 Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen
 und Skilifte vom 15. Oktober 19511)
@@ -4055,6 +4319,7 @@ und Skilifte vom 15. Oktober 19511)
 
 § 66 (Benützung fremden Eigentums)
 § 259 EG ZGB
+1
 Der Eigentümer muss sich das Betreten oder die vorübergehende Benützung seines Bodens gefallen lassen, wenn der Nachbar dieses Recht unbedingt in Anspruch nehmen muss, um ein Gebäude zu errichten oder zu
 unterhalten, an der Grenze gelegene Brunnen, Dünger-, Jauche- und Abtrittgruben und ähnliche Anlagen zu reinigen oder wieder herzustellen,
 Grenzmauern instand zu steIlen und an der Grenze stehende Grünhecken
@@ -4065,7 +4330,6 @@ Der Nachbar, der von diesem Rechte Gebrauch machen will, hat den Eigentümer vor
 Er haftet ihm für allen Schaden.
 4
 …3)
-1
 
 1)
 2)
@@ -4080,21 +4344,7 @@ Angepasst am 5. September 2012.
 711.61
 Allgemeine Hinweise
 Bauten an öffentlichen Gewässern1)
-Gesetz über Wasser, Boden und Abfall (GWBA) vom 4. März 20092)
-§ 25
-Bauverbot
-1
-Sofern Baulinien oder Schutzzonen nichts anderes vorsehen, besteht für
-Bauten und Anlagen innerhalb der Bauzone in und entlang von Gewässern
-ein Bauverbot in einer Breite von
-a) 5 Metern bei Kanälen;
-b) 7 Metern bei Bächen;
-c) 12 Metern bei der Dünnern, Lüssel, Lützel, Oesch und dem Russbach;
-d) 15 Metern bei Flüssen und Seen.
-2
-Ausserhalb der Bauzone beträgt der minimale Bauabstand 10 Meter bei
-Kanälen, 15 Meter bei Bächen sowie 30 Meter bei Flüssen und Seen. Wo
-landwirtschaftlich genutzte Flächen an Gewässer anstossen, dürfen unbefestigte Flurwege bis zu einem Drittel des Abstands errichtet werden.
+
 Tret- und Radwenderecht (§ 35 PBG)
 § 260 EG ZGB
 1
@@ -4116,41 +4366,35 @@ Für Bäume, ausgenommen Spalierbäume, muss in städtischen Verhältnissen ein 
 Bei Zuwiderhandlung kann innert 3 Jahren die Wegschaffung der Bäume
 verlangt werden.
 § 256 EG ZGB
+1
 Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von
-Waldungen von dem offenen Lande des Nachbarn ein Abstand von we-
-
-1
-
-1
-
-)
-
-2)
-
-Angepasst am 5. September 2012.
-712.15.
-
-3
-
-711.61
-nigstens 5 m und, wenn die Anpflanzungen auf der Südseite geschehen,
+Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenigstens 5 m und, wenn die Anpflanzungen auf der Südseite geschehen,
 von wenigstens 9 m zu beachten.
 2
 Die nämlichen Bestimmungen gelten für Waldungen, die an öffentlichen
 Strassen angelegt werden.
 3
 Bei der Wiederverjüngung bestehender Waldungen, die in geringern als
-den in Absatz 1 angegebenen Abständen angelegt sind, muss bei Anpflanzungen der bisherige Abstand, in allen Fällen jedoch ein solcher von wenigstens 2 m und, wo Wald an Wald grenzt, von wenigstens 1 m von der
-Grenze beachtet werden.
+den in Absatz 1 angegebenen Abständen angelegt sind, muss bei Anpflanzungen der bisherige Abstand, in allen Fällen jedoch ein solcher von
+wenigstens 2 m und, wo Wald an Wald grenzt, von wenigstens 1 m von
+der Grenze beachtet werden.
+
+1)
+
+Aufgehoben am 19. März 2024.
+
+3
+
+711.61
 § 257 EG ZGB
+1
 Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine
 angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur
-Anordnung ist bei Kantonsstrassen das Bau-und Justizdepartement und
+Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und
 bei Gemeindestrassen der Gemeinderat.
 2
 Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung
 zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt
 wird.
-1
 
 4
