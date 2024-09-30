@@ -4,8 +4,8 @@ sr: "412.101.221.64"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/645"
 title: "Ordinanza della SEFRI del 17 agosto 2011 sulla formazione professionale di base Cartaia/Cartaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-645-20240401-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2011-645-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Cartaia/Cartaio con <br>attestato federale di capacità (AFC)
 
-del 17 agosto 2011 (Stato 1° aprile 2024)
+del 17 agosto 2011 (Stato 1° ottobre 2024)
 
 | 33004 | Cartaia AFC/Cartaio AFC Papiertechnologin EFZ/Papiertechnologe EFZ Papetière CFC/Papetier CFC |
 |---|---|
@@ -50,7 +50,9 @@ I cartai di livello AFC svolgono, in particolare, le seguenti attività e si con
 Essa è disciplinata da:
 
 - a. l’ordinanza del Ministero Federale Tedesco per l’Economia e la Tecnologia del 20 aprile 2010[^6] sulla formazione professionale di cartaio (*Verordnung über die Berufsausbildung zum Papiertechnologen/zur Papiertechnologin*), compreso il programma quadro di formazione per la professione di cartaia/cartaio;
-- b. il programma quadro d’insegnamento della *Kultusministerkonferenz* del 25 marzo 2010[^7] per la professione di cartaia/cartaio.
+- b.[^7] la prima ordinanza del Ministero federale tedesco dell’economia e della tecnologia del 19 ottobre 2010[^8] che modifica l’ordinanza sulla formazione professionale di cartaio (*erste Verordnung zur Änderung der Verordnung über die Berufsausbildung zum Papiertechnologen / zur Papiertechnologin*);
+- c.[^9] la seconda ordinanza del Ministero federale tedesco dell’economia e della tecnologia del 5 luglio 2019[^10] che modifica l’ordinanza sulla formazione professionale di cartaio (*zweite Verordnung zur Änderung der Verordnung über die Berufsausbildung zum Papiertechnologen / zur Papiertechnologin*);
+- d.[^11] il programma quadro d’insegnamento della *Kultusministerkonferenz* del 25 marzo 2010[^12] per la professione di cartaio (*Rahmenlehrplan für den Ausbildungsberuf Papiertechnologe/Papiertechnologin*).
 
 <sup>3</sup> I Cantoni interessati stipulano una convenzione di prestazioni con la scuola di cui al capoverso 1.
 
@@ -60,13 +62,13 @@ Essa è disciplinata da:
 
 ###### Art. 4
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono disciplinati dall’ordinanza e dal programma quadro d’insegnamento di cui all’articolo 3 capoverso 2.
+<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono disciplinati dalle ordinanze e dal programma quadro d’insegnamento di cui all’articolo 3 capoverso 2.[^13]
 
 <sup>2</sup> Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione.
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5[^8]
+###### Art. 5[^14]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -74,9 +76,9 @@ Essa è disciplinata da:
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^9] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1 OLL 5[^15] è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione[^16].[^17]
 
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di cui al capoverso 4 presuppone che le persone in formazione siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo; tali precauzioni particolari sono fissate nell’allegato 2 del piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.[^18]
 
 # Sezione 4: Requisiti per gli operatori della formazione di base organizzata all’azienda
 
@@ -133,15 +135,15 @@ La scuola professionale di cui all’articolo 3 capoverso 1 documenta le prestaz
   - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del cartaio AFC; e
   - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 12).
 
-###### Art. 11 Oggetto
+###### Art. 11[^19] Oggetto
 
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative fissate nell’ordinanza sulla formazione.
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative fissate nelle ordinanze di cui all’articolo 3 capoverso 2 lettere a–c.
 
 ###### Art. 12 Svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup> L’esame finale è svolto da una commissione d’esame istituita dalla camera dell’industria e del commercio di Karlsruhe (Germania).
 
-<sup>2</sup> I dettagli relativi all’esame finale sono disciplinati nell’ordinanza di cui all’articolo 3 capoverso 2 lettera a.
+<sup>2</sup> I dettagli relativi all’esame finale sono disciplinati nelle ordinanze di cui all’articolo 3 capoverso 2 lettere a–c.[^20]
 
 <sup>3</sup> La valutazione avviene in base al sistema di note tedesco. Non viene convertita nel sistema di note svizzero.
 
@@ -157,22 +159,35 @@ La ripetizione della procedura di qualificazione è disciplinata dall’articolo
 
 <sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «cartaia AFC»/«cartaio AFC».
 
-# Sezione 8: Commissione per lo sviluppo professionale e la qualità della formazione di cartaio AFC
+# Sezione 8:[^21] Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei cartai AFC
 
 ###### Art. 15
 
 <sup>1</sup>
 
-La Commissione per lo sviluppo professionale e la qualità della formazione di cartaio AFC ha la seguente composizione:
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei cartai AFC è composta da:
 
-- a. complessivamente, da 3 a 5 rappresentanti dell’associazione *Schweizerische Zellstoff-, Papier- und Kartonindustrie* (ZPK) e dell’associazione Arbeitgeberverband Schweizerischer Papier-Industrieller (ASPI);
-- b. un rappresentante per ogni organizzazione dei lavoratori conformemente al contratto collettivo di lavoro;
-- c. almeno un rappresentante della scuola professionale competente;
-- d. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+- a. 3−5 rappresentanti dell’associazione *Schweizerische Papier-, Karton- und Folienhersteller*;
+- b. un rappresentante di ogni organizzazione dei lavoratori conformemente al contratto collettivo di lavoro;
+- c. un rappresentante della scuola professionale;
+- d. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.
 
-<sup>2</sup> La Commissione si autocostituisce.
+<sup>2</sup>
 
-<sup>3</sup> La Commissione richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI.
+Per la composizione della Commissione vale inoltre quanto segue:
+
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono equamente rappresentate.
+
+<sup>3</sup> La Commissione si autocostituisce.
+
+<sup>4</sup>
+
+Essa svolge in particolare i compiti seguenti:
+
+- a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione[^22] in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede alla competente organizzazione del mondo del lavoro di proporre alla SEFRI la corrispondente modifica;
+- c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta alla competente organizzazione del mondo del lavoro una proposta di adeguamento del piano di formazione.
 
 # Sezione 9: Disposizioni finali
 
@@ -180,9 +195,9 @@ La Commissione per lo sviluppo professionale e la qualità della formazione di c
 
 Sono abrogati:
 
-- a. il regolamento del 14 gennaio 2002[^10] (disposizioni per i germanofoni) concernente il tirocinio e l’esame finale di tirocinio per cartaio/cartaia;
-- b. il regolamento del 6 aprile 1989[^11] (disposizioni per i francofoni e gli italofoni) concernente il tirocinio e l’esame finale di tirocinio nella professione di cartaio.
-- c. il programma del 6 aprile 1989[^12] (disposizioni per i francofoni e gli italofoni) d’insegnamento professionale per gli apprendisti cartai.
+- a. il regolamento del 14 gennaio 2002[^23] (disposizioni per i germanofoni) concernente il tirocinio e l’esame finale di tirocinio per cartaio/cartaia;
+- b. il regolamento del 6 aprile 1989[^24] (disposizioni per i francofoni e gli italofoni) concernente il tirocinio e l’esame finale di tirocinio nella professione di cartaio.
+- c. il programma del 6 aprile 1989[^25] (disposizioni per i francofoni e gli italofoni) d’insegnamento professionale per gli apprendisti cartai.
 
 ###### Art. 17 Disposizioni transitorie
 
@@ -202,9 +217,22 @@ Sono abrogati:
 [^4]: RS 822.115
 [^5]: Nuovo testo giusta il n. I 117 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: Bundesgesetzblatt 2010 I 17 del 28 apr. 2010; l’O può essere consultata al seguente indirizzo web: www.bibb.de
-[^7]: Il programma quadro d’insegnamento può essere consultato al seguente indirizzo web: www.bibb.de
-[^8]: Nuovo testo giusta il n. II 117 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^10]: FF 2002 4170
-[^11]: FF 1989 II 1089
-[^12]: FF 1989 II 1089
+[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^8]: Bundesgesetzblatt 2010 parte I n. 52, Bonn, 27 ottobre 2010; l’ordinanza può essere consultata gratuitamente al seguente indirizzo: www.bibb.de > Die Themen > Berufe > Berufesuche > Papiertechnologe/Papiertechnologin (IH).
+[^9]: Introdotta dal n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^10]: Bundesgesetzblatt 2019 parte I n. 25, Bonn, 11 luglio 2019; l’ordinanza può essere consultata gratuitamente al seguente indirizzo: www.bibb.de > Die Themen > Berufe > Berufesuche > Papiertechnologe/Papiertechnologin (IH).
+[^11]: Introdotta dal n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^12]: Il programma quadro d’insegnamento può essere consultato gratuitamente al seguente indirizzo: www.bibb.de > Die Themen > Berufe > Berufesuche > Papiertechnologe/Papiertechnologin (IH).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^14]: Nuovo testo giusta il n. II 117 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^15]: RS 822.115
+[^16]: Il piano del 6 agosto 2024 dell’associazione Schweizerische Papier-, Karton- und Folienhersteller è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 6 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 448).
+[^22]: Il piano del 6 agosto 2024 dell’associazione Schweizerische Papier-, Karton- und Folienhersteller è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^23]: FF 2002 4170
+[^24]: FF 1989 II 1089
+[^25]: FF 1989 II 1089
