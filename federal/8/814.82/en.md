@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinance of 10 November 2004 on the Rotterdam Convention on the Prior Informed Consent Procedure for Certain Chemicals in International Trade (PIC Ordinance, ChemPICO)"
 short: "ChemPICO"
 lang: "en"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-en-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20241001/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20241001-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Rotterdam Convention on the Prior Informed Consent Procedure
 
 (PIC Ordinance, ChemPICO)
 
-of 10 November 2004 (Status as of 1 November 2023)
+of 10 November 2004 (Status as of 1 October 2024)
 
 The Swiss Federal Council,
 
@@ -233,79 +233,82 @@ Substances marked with the symbol # in this Annex are also substances or compone
 
 | Substance/preparation | Relevant CAS number(s) | Category |
 |---|---|---|
-| 1,1,1-trichloroethane | 71-55-6 | Industrial chemical |
-| 1,2-dibromoethane (Ethylene dibromide)# | 106-93-4 | Pesticide |
-| 1,2-dichloroethane (Ethylene dichloride) # | 107-06-2 |  |
-| 1,3-dichloropropene | 542-75-6 | Pesticide |
-| 2-naphthylamine and its salts | 91-59-8 | Industrial chemical |
-| 2,4,5-trichlorophenoxy acetic acid and its salts # | 93-76-5 | Pesticide |
-| 2,4,5-trichlorophenoxy acetyl compounds |  |  |
-| 2-(2,4,5-trichlorophenoxy) propionic acid and its salts |  |  |
-| 2-(2,4,5-trichlorophenoxy) propionyl compounds |  |  |
-| 2,4-dinitrotoluene (2,4-DNT) | 121-14-2 | Industrial chemical |
-| 4,4’-diaminodiphenylmethane (MDA) | 101-77-9 | Industrial chemical |
-| 4-aminobiphenyl and its salts | 92-67-1 | Industrial chemical |
-| 4-nitrobiphenyl | 92-93-3 | Industrial chemical |
-| 5-tert-Butyl-2,4,6-trinitro-m-xylene (musk xylene) | 81-15-2 | Industrial chemical |
-| Acephate | 30560-19-1 | Pesticide |
+| 1,1,1-Trichlorethan | 71-55-6 | Industrial chemical |
+| 1,2-Dibromethan (Ethylendibromid) # | 106-93-4 | Pesticide |
+| 1,2-Dichlorethan (Ethylendichlorid) # | 107-06-2 |  |
+| 1,3-Dichlorpropen | 542-75-6 | Pesticide |
+| 2-(2,4,5-Trichlorphenoxy)-propionsäure und ihre Salze |  |  |
+| 2-(2,4,5-Trichlorphenoxy)-propionyl-verbindungen |  |  |
+| 2,4,5-Trichlorphenoxyacetylverbindungen |  |  |
+| 2,4,5-Trichlorphenoxyessigsäure und ihre Salze # | 93-76-5 | Pesticide |
+| 2,4-Dinitrotoluol (2,4-DNT) | 121-14-2 | Industrial chemical |
+| 2-Naphthylamin und seine Salze | 91-59-8 | Industrial chemical |
+| 4,4’-Diaminodiphenylmethan (MDA) | 101-77-9 | Industrial chemical |
+| 4-Aminobiphenyl und seine Salze | 92-67-1 | Industrial chemical |
+| 4-Nitrobiphenyl | 92-93-3 | Industrial chemical |
+| 5-tert-Butyl-2,4,6-trinitro-m-xylol (Moschus‑Xylol) | 81-15-2 | Industrial chemical |
+| Acephat | 30560-19-1 | Pesticide |
 | Acetochlor | 34256-82-1 | Pesticide |
 | Alachlor # | 15972-60-8 | Pesticide |
 | Aldrin # | 309-00-2 | Pesticide |
-| Alkanes C<sub>10</sub>-C<sub>13</sub>, chloro # | 85535-84-8 | Industrial chemical |
+| Alkane C<sub>10</sub>-C<sub>13</sub>, Chlor # | 85535-84-8 | Industrial chemical |
 | Allethrin | 584-79-2 | Pesticide |
 | Ametryn | 834-12-8 | Pesticide |
 | Amitraz | 33089-61-1 | Pesticide |
-| Anthraquinone | 84-65-1 | Pesticide |
-| Arsenic and its compounds | 7440-38-2 and others | Pesticide |
-| Asbestos: | [tab] | Industrial chemical |
-| - Actinolite # | [tab]77536-66-4 |  |
-| - Anthophyllite # | [tab]77536-67-5 |  |
-| - Amosite # | [tab]12172-73-5 |  |
-| - Crocidolite # | [tab]12001-28-4 |  |
-| - Tremolite # | [tab]77536-68-6 |  |
-| - Chrysotile | 12001-29-5 |  |
-| Azinphos-methyl # | 86-50-0 | Pesticide |
+| Anthrachinon | 84-65-1 | Pesticide |
+| Arsen and Arsenverbindungen | 7440-38-2 und weitere | Pesticide |
+| Asbestos |  | Industrial chemical |
+| – Aktinolith # | 77536-66-4 |  |
+| – Anthophyllith # | 77536-67-5 |  |
+| – Amosit # | 12172-73-5 |  |
+| – Krokydolith # | 12001-28-4 |  |
+| – Tremolit # | 77536-68-6 |  |
+| – Chrysotil | 12001-29-5 |  |
+| alpha-Hexabromcyclododecan # | 134237-50-6 | Industrial chemical |
+| Azinphos-Methyl # | 86-50-0 | Pesticide |
 | Bendiocarb | 22781-23-3 | Pesticide |
-| Bensulide | 741-58-2 | Pesticide |
+| Bensulid | 741-58-2 | Pesticide |
 | Bensultap | 17606-31-4 | Pesticide |
-| Benzene[^39] | 71-43-2 | Industrial chemical |
-| Benzidine and its salts | 92-87-5 | Industrial chemical |
+| Benzidin und seine Salze | 92-87-5 | Industrial chemical |
+| Benzol[^39] | 71-43-2 | Industrial chemical |
+| beta-Hexabromcyclododecan # | 134237-51-7 | Industrial chemical |
 | Binapacryl # | 485-31-4 | Pesticide |
 | Bioallethrin | 584-79-2 | Pesticide |
 | Bioresmethrin | 28434-01-7 | Pesticide |
-| Bis(trichloromethyl)sulfone | 3064-70-8 | Pesticide |
+| Bis(trichlormethyl)sulfon | 3064-70-8 | Pesticide |
 | Bitertanol | 55179-31-2 | Pesticide |
+| Bleichromat | 7758-97-6 | Industrial chemical |
+| Bleichromatmolybdatsulfatrot (C.I. Pigment Red 104) | 12656-85-8 | Industrial chemical |
+| Bleisulfochromatgelb (C.I. Pigment Yellow 34) | 1344-37-2 | Industrial chemical |
 | Bromacil | 314-40-9 | Pesticide |
-| Bromomethane | 74-83-9 | Industrial chemical |
+| Brommethan | 74-83-9 | Industrial chemical |
 | Butafenacil | 134605-64-4 | Pesticide |
 | Butralin | 33629-47-9 | Pesticide |
-| Butylate | 2008-41-5 | Pesticide |
-| Cadmium and its compounds | 7440-43-9 and others | Industrial chemical |
+| Butylat | 2008-41-5 | Pesticide |
+| Cadmium and Cadmiumverbindungen | 7440-43-9 und weitere | Industrial chemical |
 | Cadusafos | 95465-99-9 | Pesticide |
 | Carbaryl | 63-25-2 | Pesticide |
 | Carbendazim | 10605-21-7 | Pesticide |
 | Carbofuran # | 1563-66-2 | Pesticide |
 | Carbosulfan | 55285-14-8 | Pesticide |
-| Carbon tetrachloride | 56-23-5 | Industrial chemical |
-| CFCs: all fully halogenated chlorofluorocarbons with up to 3 carbon atoms |  | Industrial chemical |
-| Chlordane # | 57-74-9 | Pesticide |
-| Chlordecone (Kepone) | 143-50-0 | Pesticide |
+| Chlordan # | 57-74-9 | Pesticide |
+| Chlordecon (Kepon) | 143-50-0 | Pesticide |
 | Chlorfenvinphos | 470-90-6 | Pesticide |
 | Chloroform | 67-66-3 | Industrial chemical |
-| Chloropicrin | 76-06-2 | Pesticide |
-| Chlorthal-dimethyl | 1861-32-1 | Pesticide |
-| Choline chloride | 67-48-1 | Pesticide |
-| Cinidon-ethyl | 142891-20-1 | Pesticide |
-| Creosote oil | 8001-58-9, 61789-28-4, 84650-04-4, 90640-84-9, 65996-91-0, 90640-80-5, 65996-85-2, 8021-39-4, 122384-78-5 | Industrial chemical |
-| Cyanamide | 420-04-2 | Pesticide |
-| Cyanazine | 21725-46-2 | Pesticide |
-| Cybutryne | 28159-98-0 | Pesticide |
+| Chlorpikrin | 76-06-2 | Pesticide |
+| Chlorthal-Dimethyl | 1861-32-1 | Pesticide |
+| Cholinchlorid | 67-48-1 | Pesticide |
+| Cinidon-Ethyl | 142891-20-1 | Pesticide |
+| Cyanamid | 420-04-2 | Pesticide |
+| Cyanazin | 21725-46-2 | Pesticide |
+| Cybutryn | 28159-98-0 | Pesticide |
 | Cyfluthrin | 68359-37-5 | Pesticide |
 | Cyhexatin | 13121-70-5 | Pesticide |
 | DDD | 72-54-8 |  |
 | DDE | 72-55-9 | Pesticide |
 | DDT # | 50-29-3 | Pesticide |
-| Decabromodiphenyl ether # | 1163-19-5 | Industrial chemical |
+| Decabromdiphenylether # | 1163-19-5 | Industrial chemical |
+| Di-µ-oxo-di-n-butyl-stannylhydroxoboran (DBB) | 75113-37-0 | Industrial chemical |
 | Diazinon | 333-41-5 | Pesticide |
 | Dichlobenil | 1194-65-6 | Pesticide |
 | Dichlorvos | 62-73-7 | Pesticide |
@@ -313,132 +316,129 @@ Substances marked with the symbol # in this Annex are also substances or compone
 | Dicofol | 115-32-2 | Pesticide |
 | Dicrotophos | 141-66-2 | Pesticide |
 | Dieldrin # | 60-57-1 | Pesticide |
-| Diisobutyl phtalate (DIBP) | 84-69-5 | Industrial chemical |
+| Diisobutylphthalat (DIBP) | 84-69-5 | Industrial chemical |
 | Dimethenamid | 87674-68-8 | Pesticide |
-| Diniconazole-M | 83657-18-5 | Pesticide |
+| Diniconazol-M | 83657-18-5 | Pesticide |
 | Dinitro-ortho-cresol (DNOC) and its salts (such as ammonium, potassium and sodium salts) # | 534-52-1 2980-64-5 5787-96-2 2312-76-7 | Pesticide |
 | Dinocap | 131-72-6 | Pesticide |
-| Di-μ-oxo-di-n-butyl-stannylhydroxoborane (DBB) | 75113-37-0 | Industrial chemical |
-| Dinoseb, its salts and esters # | 88-85-7 | Pesticide |
+| Dinoseb und seine Salze und Ester# | 88-85-7 | Pesticide |
 | Dinoterb | 1420-07-1 | Pesticide |
 | Endosulfan # | 115-29-7 | Pesticide |
 | Endrin | 72-20-8 | Pesticide |
 | Ethion | 563-12-2 | Pesticide |
 | Ethoxyquin | 91-53-2 | Pesticide |
-| Ethylene oxide # | 75-21-8 | Pesticide |
+| Ethylenoxid # | 75-21-8 | Pesticide |
 | Fenarimol | 60168-88-9 | Pesticide |
-| Fenbutatin oxide | 13356-08-6 | Pesticide |
+| Fenbutatinoxid | 13356-08-6 | Pesticide |
 | Fenitrothion | 122-14-5 | Pesticide |
 | Fenpropathrin | 39515-41-8 | Pesticide |
 | Fenthion | 55-38-9 | Pesticide |
-| Fentin hydroxide | 76-87-9 | Pesticide |
-| Fentin acetate | 900-95-8 | Pesticide |
-| Fenvalerate | 51630-58-1 | Pesticide |
+| Fentinacetat | 900-95-8 | Pesticide |
+| Fentinhydroxid | 76-87-9 | Pesticide |
+| Fenvalerat | 51630-58-1 | Pesticide |
 | Flurenol | 467-69-6 | Pesticide |
-| Flusilazole | 85509-19-9 | Pesticide |
+| Flusilazol | 85509-19-9 | Pesticide |
 | Furathiocarb | 65907-30-4 | Pesticide |
-| Guazatine | 108173-90-6 | Pesticide |
-| Halogenated naphthalenes (C<sub>10</sub>H<sub>n</sub>X<sub>8-n</sub> where X = halogen and 0 ≤ n ≤ 7) |  | Industrial chemical |
+| gamma-Hexabromcyclododecan # | 134237-52-8 | Industrial chemical |
+| Guazatin | 108173-90-6 | Pesticide |
+| Halogenierte Naphthaline (C<sub>10</sub>H<sub>n</sub>X<sub>8-n</sub> mit X=Halogen und 0 ≤ n ≤ 7) |  | Industrial chemical |
+| Halone: Alle vollständig halogenierten bromhaltigen Fluorkohlenwasserstoffe mit bis zu 3 C-Atomen |  | Industrial chemical |
 | Halons: all fully halogenated bromine-containing fluorocarbons with up to 3 carbon atoms |  | Industrial chemical |
-| HCH (mixed isomers) # | 608-73-1 | Pesticide |
-| Heptabromodiphenyl ether C<sub>12</sub>H<sub>3</sub>Br<sub>7</sub>O # | 68928-80-3 | Industrial chemical |
-| Heptachlor # | 76-44-8 | Pesticide |
-| Heptachlor epoxide | 1024-57-3 | Pesticide |
-| Hexabromocyclododecane (HBCDD) # | 3194-55-6 25637-99-4 | Industrial chemical |
-| alpha-Hexabromocyclododecane | 134237-50-6 | Industrial chemical |
-| beta-Hexabromocyclododecane # | 134237-51-7 | Industrial chemical |
-| gamma-Hexabromocyclododecan #e | 134237-52-8 | Industrial chemical |
-| Hexabromodiphenyl ether C<sub>12</sub>H<sub>4</sub>Br<sub>6</sub>O # | 36483-60-0 | Industrial chemical |
-| Hexachlorobenzene # | 118-74-1 | Pesticide |
-| Hexachlorobutadiene | 87-68-3 | Industrial chemical |
-| Hexaconazole | 79983-71-4 | Pesticide |
 | HBFCs: All partially halogenated brominecontaining fluorohydrocarbons with up to 3 carbon atoms |  | Industrial chemical |
 | HCFCs: All partially halogenated chlorofluorocarbons with up to 3 carbon atoms |  | Industrial chemical |
+| HCH (gemischte Isomere) # | 608-73-1 | Pesticide |
+| Heptabromdiphenylether C<sub>12</sub>H<sub>3</sub>Br<sub>7</sub>O # | 68928-80-3 | Industrial chemical |
+| Heptachlor # | 76-44-8 | Pesticide |
+| Heptachlorepoxid | 1024-57-3 | Pesticide, Industrial chemical |
+| Hexabromcyclododecane (HBCDD) # | 3194-55-6 25637-99-4 | Industrial chemical |
+| Hexabromdiphenylether C<sub>12</sub>H<sub>4</sub>Br<sub>6</sub>O # | 36483-60-0 | Industrial chemical |
+| Hexachlorbenzol # | 118-74-1 | Pesticide |
+| Hexachlorbutadien | 87-68-3 | Industrial chemical |
+| Hexaconazol | 79983-71-4 | Pesticide |
 | Hydramethylnon | 67485-29-4 | Pesticide |
 | Ioxynil | 1689-83-4 | Pesticide |
 | Isodrin | 465-73-6 | Pesticide |
 | Isoproturon | 34123-59-6 | Pesticide |
 | Kelevan | 4234-79-1 | Pesticide |
-| Lead chromate | 7758-97-6 | Industrial chemical |
-| Lead chromate molybdate sulfate red (C.I. Pigment Red 104) | 12656-85-8 | Industrial chemical |
-| Lead sulfochromate yellow (C.I. Pigment Yellow 34) | 1344-37-2 | Industrial chemical |
-| Lindane # | 58-89-9 | Pesticide |
+| Lindan # | 58-89-9 | Pesticide |
 | Malathion | 121-75-5 | Pesticide |
-| Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds and alkyloxyalkyl and aryl mercury compounds # |  | Pesticide |
+| Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds and alkyloxyalkyl and aryl mercury compounds |  | Pesticide, Industrial chemical |
 | Methabenzthiazuron | 18691-97-9 | Pesticide |
 | Methoxychlor | 72-43-5 | Pesticide |
-| Methyl-parathion # | 298-00-0 | Pesticide |
+| Methylparathion # | 298-00-0 | Pesticide |
 | Metoxuron | 19937-59-8 | Pesticide |
 | Mevinphos | 7786-34-7 | Pesticide |
-| Mirex | 2385-85-5 | Pesticide, industrial chemical |
-| Monolinuron | 1746-81-2 |  |
-| Monomethyl-dibromo-diphenyl methane | 99688-47-8 | Industrial chemical |
-| Monomethyl-dichloro-diphenyl methane |  | Industrial chemical |
-| Monomethyl-tetrachloro-diphenyl methane | 76253-60-6 | Industrial chemical |
+| Mirex | 2385-85-5 | Pesticide, Industrial chemical |
+| Monolinuron | 1746-81-2 | Pesticide |
+| Monomethyldibromdiphenylmethan | 99688-47-8 | Industrial chemical |
+| Monomethyldichlordiphenylmethan |  | Industrial chemical |
+| Monomethyltetrachlordiphenylmethan | 76253-60-6 | Industrial chemical |
 | Nabam | 142-59-6 | Pesticide |
 | Naled | 300-76-5 | Pesticide |
-| Nonylphenol |  | Pesticide, industrial chemical |
-| Nonylphenol ethoxylates |  | Pesticide, industrial chemical |
+| Nonylphenol |  | Pesticide, Industrial chemical |
+| Nonylphenolethoxylate |  | Pesticide, Industrial chemical |
 | Novaluron | 116714-46-6 | Pesticide |
-| Octabromodiphenyl ether C<sub>12</sub>H<sub>2</sub>Br<sub>8</sub>O | 32536-52-0 | Industrial chemical |
-| Octylphenol |  | Pesticide, industrial chemical |
-| Octylphenol ethoxylates |  | Pesticide, industrial chemical |
-| Omethoate | 1113-02-6 | Pesticide |
+| Octabromdiphenylether C<sub>12</sub>H<sub>2</sub>Br<sub>8</sub>O | 32536-52-0 | Industrial chemical |
+| Octylphenol |  | Pesticide, Industrial chemical |
+| Octylphenolethoxylate |  | Pesticide, Industrial chemical |
+| Omethoat | 1113-02-6 | Pesticide |
 | Oxadiargyl | 39807-15-3 | Pesticide |
 | Oxydemeton-methyl | 301-12-2 | Pesticide |
 | Parathion # | 56-38-2 | Pesticide |
-| Pebulate | 1114-71-2 | Pesticide |
-| Pentabromodiphenyl ether <br>C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 |  |
-| Pentachlorobenzene | 608-93-5 | Pesticide, Industrial chemical |
-| Pentachlorophenol and its salts as well as pentachlorophenoxy compounds # | 87-86-5 | Pesticide, industrial chemical |
+| Pebulat | 1114-71-2 | Pesticide |
+| Pentabromdiphenylether C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 | Industrial chemical |
+| Pentachlorbenzol | 608-93-5 | Pesticide, Industrial chemical |
+| Pentachlorphenol und seine Salze sowie Pentachlorphenoxyverbindungen # | 87-86-5 | Pesticide, Industrial chemical |
+| Perfluoroctansäure, <br>ihre Salze und Vorläuferverbindungen # | 335-67-1 und weitere | Industrial chemical |
 | Perfluorooctane sulfonates (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, Metal salt (O-M+), halide, amide, and other derivatives including polymers) # | 1763-23-1 2795‑39-3 and other | Industrial chemical |
-| Perfluorooctanoic acid, its salts and related compounds # | 335-67-1 and others | Industrial chemical |
 | Permethrin | 52645-53-1 | Pesticide |
-| Perthane | 72-56-0 | Pesticide |
-| Phorate # | 298-02-2 | Pesticide |
-| Phosalone | 2310-17-0 | Pesticide |
-| Polybrominated biphenyls (PBBs) # | 36355-01-8 (hexa-) 27858‑07-7 (octa-) 13654‑09-6 (deca-) | Industrial chemical |
-| Polychlorinated biphenyls (PCBs) # | 1336-36-3 | Industrial chemical |
-| Polychlorinated terphenyls (PCTs) # | 61788-33-8 | Industrial chemical |
-| Procymidone | 32809-16-8 | Pesticide |
+| Perthan | 72-56-0 | Pesticide |
+| Phorat # | 298-02-2 | Pesticide |
+| Phosalon | 2310-17-0 | Pesticide |
+| Polybromierte Biphenyle (PBB) # | 36355-01-8 (hexa-) 27858-07-7 (octa-) 13654-09-6 (deca-) | Industrial chemical |
+| Polychlorierte Biphenyle (PCB) # | 1336-36-3 | Industrial chemical |
+| Polychlorierte Terphenyle (PCT) # | 61788-33-8 | Industrial chemical |
+| Procymidon | 32809-16-8 | Pesticide |
 | Prometryn | 7287-19-6 | Pesticide |
 | Propachlor | 1918-16-7 | Pesticide |
 | Propanil | 709-98-8 | Pesticide |
-| Propargite | 2312-35-8 | Pesticide |
-| Propazine | 139-40-2 | Pesticide |
+| Propargit | 2312-35-8 | Pesticide |
+| Propazin | 139-40-2 | Pesticide |
 | Propham | 122-42-9 | Pesticide |
 | Propoxur | 114-26-1 | Pesticide |
-| Quintozene | 82-68-8 | Pesticide |
+| Quintozen | 82-68-8 | Pesticide |
 | Resmethrin | 10453-86-8 | Pesticide |
-| Rotenone | 83-79-4 | Pesticide |
+| Rotenon | 83-79-4 | Pesticide |
 | Siduron | 1982-49-6 | Pesticide |
-| Simazine | 122-34-9 | Pesticide |
-| Strobane | 8001-50-1 | Pesticide |
+| Simazin | 122-34-9 | Pesticide |
+| Stroban | 8001-50-1 | Pesticide |
+| Teeröle | 8001-58-9, 61789-28-4, 84650-04-4, 90640-84-9, 65996-91-0, 90640-80-5, 65996-85-2, 8021-39-4, 122384-78-5 | Industrial chemical |
 | Telodrin | 297-78-9 | Pesticide |
 | Temephos | 3383-96-8 | Pesticide |
 | Terbacil | 5902-51-2 | Pesticide |
-| Terbufos | 13071-79-9 | Pesticide |
+| Terbufos # | 13071-79-9 | Pesticide |
 | Terbutryn | 886-50-0 | Pesticide |
-| Tetrabromodiphenylether C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O # | 40088-47-9 | Industrial chemical |
-| Tetrachlorophenol and its salts as well as tetrachlorophenoxy compounds |  |  |
+| Tetrabromdiphenylether C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O # | 40088-47-9 | Industrial chemical |
+| Tetrachlorkohlenstoff | 56-23-5 | Industrial chemical |
+| Tetrachlorophenol and its salts as well as <br>tetrachlorophenoxy compounds |  |  |
 | Tetrachlorvinphos | 22248-79-9 | Pesticide |
 | Tetradifon | 116-29-0 | Pesticide |
 | Tetramethrin | 7696-12-0 | Pesticide |
-| Thiocyclam hydrogen oxalate | 31895-22-4 | Pesticide |
+| Thiocyclamhydrogenoxalat | 31895-22-4 | Pesticide |
 | Thiodicarb | 59669-26-0 | Pesticide |
 | Thiometon | 640-15-3 | Pesticide |
 | Tolylfluanid | 731-27-1 | Pesticide |
-| Toxaphene (Camphechlor) # | 8001-35-2 | Pesticide |
+| Toxaphen (Camphechlor) # | 8001-35-2 | Pesticide |
 | Triadimefon | 43121-43-3 | Pesticide |
 | Triasulfuron | 82097-50-5 | Pesticide |
 | Trichlorfon # | 52-68-6 | Pesticide |
 | Tridemorph | 24602-86-6 | Pesticide |
 | Triflumuron | 64628-44-0 | Pesticide |
 | Trifluralin | 1582-09-8 | Pesticide |
-| Triorganostannic compounds, including all tributyltin compounds # | 56-35-9 and others |  |
-| Tris(2,3-dibromopropyl) phosphate # | 126-72-7 | Industrial chemical |
-| Tris(2-chloroethyl) phosphate (TCEP) | 115-96-8 | Industrial chemical |
-| Tris-aziridinyl-phosphinoxide | 545-55-1 | Industrial chemical |
+| Triorganostannic compounds, including all tributyltin compounds # | 56-35-9 and <br>others | Pesticide |
+| Tris(2,3-dibrompropyl)phosphat # | 126-72-7 | Industrial chemical |
+| Tris(2-chlorethyl)-phosphat (TCEP) | 115-96-8 | Industrial chemical |
+| Tris-azidirinyl-phosphinoxid | 545-55-1 | Industrial chemical |
 | Vamidothion | 2275-23-2 | Pesticide |
 | Vinclozolin | 50471-44-8 | Pesticide |
 | Zineb | 12122-67-7 | Pesticide |
@@ -483,6 +483,7 @@ Annex 2
 | Parathion | 56-38-2 | Pesticide |
 | Pentachlorophenol and its salts and esters | 87-86-5* | Pesticide |
 | Phorate | 298-02-2 | Pesticide |
+| Terbufos | 13071-79-9 | Pesticide |
 | Toxaphene | 8001-35-2 | Pesticide |
 | Trichlorfon | 52-68-6 | Pesticide |
 | Dustable powder formulations (DP) containing a combination of: |  | Severely hazardous pesticide formulation |

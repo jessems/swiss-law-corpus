@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-de-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20241001-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Rotterdamer Übereinkommen über das Verfahren <br>der vorheri
 
 (PIC-Verordnung, ChemPICV)
 
-vom 10. November 2004 (Stand am 1. November 2023)
+vom 10. November 2004 (Stand am 1. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -117,7 +117,7 @@ Wer einen gefährlichen Stoff oder eine gefährliche Zubereitung im Sinne von Ar
   - 3. Aufschriften über die Gefahren für Mensch und Umwelt und über die entsprechenden Schutzmassnahmen;
 - b. jedem Empfänger ein Sicherheitsdatenblatt, das die neusten verfügbaren Informationen enthält, zur Verfügung stellen.[^19]
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> …[^20]
 
 <sup>3</sup> Die Kennzeichnung nach Absatz 1 und das Sicherheitsdatenblatt müssen in mindestens einer Amtssprache des Einfuhrlandes verfasst sein, soweit dies mit zumutbarem Aufwand zu erreichen ist. In den übrigen Fällen ist die im Einfuhrland am weitesten verbreitete Fremdsprache zu wählen.
 
@@ -316,7 +316,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | Diniconazol-M | 83657-18-5 | Pestizid |
 | Dinitro-ortho-cresol (DNOC) und seine Salze (wie Ammoniumsalz, Kaliumsalz und Natriumsalz) # | 534-52-1 2980-64-5 5787-96-2 2312-76-7 | Pestizid |
 | Dinocap | 131-72-6 | Pestizid |
-| Di-μ-oxo-di-n-butyl-stannylhydroxoboran (DBB) | 75113-37-0 | Industriechemikalie |
+| Di-µ-oxo-di-n-butyl-stannylhydroxoboran (DBB) | 75113-37-0 | Industriechemikalie |
 | Dinoseb und seine Salze und Ester# | 88-85-7 | Pestizid |
 | Dinoterb | 1420-07-1 | Pestizid |
 | Endosulfan # | 115-29-7 | Pestizid |
@@ -414,7 +414,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | Telodrin | 297-78-9 | Pestizid |
 | Temephos | 3383-96-8 | Pestizid |
 | Terbacil | 5902-51-2 | Pestizid |
-| Terbufos | 13071-79-9 | Pestizid |
+| Terbufos # | 13071-79-9 | Pestizid |
 | Terbutryn | 886-50-0 | Pestizid |
 | Tetrabromdiphenylether C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O # | 40088-47-9 | Industriechemikalie |
 | Tetrachlorkohlenstoff | 56-23-5 | Industriechemikalie |
@@ -481,6 +481,7 @@ Anhang 2
 | Parathion | 56-38-2 | Pestizid |
 | Pentachlorphenol und seine Salze und Ester | 87-86-5* | Pestizid |
 | Phorat | 298-02-2 | Pestizid |
+| Terbufos | 13071-79-9 | Pestizid |
 | Toxaphen | 8001-35-2 | Pestizid |
 | Trichlorfon | 52-68-6 | Pestizid |
 | Staubformulierungen (DP), die eine Kombination enthalten von: |  | sehr gefährliche Pestizidformulierung |
@@ -488,7 +489,7 @@ Anhang 2
 | – Carbofuran 10 % oder mehr | 1563-66-2 |  |
 | – Thiram 15 % oder mehr | 137-26-8 |  |
 | Phosphamidon (lösliche flüssige Formulierungen des Stoffes, deren Wirkstoffgehalt 1000 g/l übersteigt) | 13171-21-6 (Gemisch, [E] &<br>[Z]-Isomere) 23783-98-4 ([Z]-Isomer) 297-99-4 ([E]-Isomer) | sehr gefährliche Pestizidformulierung |
-| Methylparathion<br>(Emulsionskonzentrate (EC) mit einem Wirkstoffgehalt von 19,5 % oder mehr und Stäube mit einem Wirkstoffgehalt von 1,5 % oder mehr) | 298-00-0 | sehr gefährliche Pestizidformulierung |
+| Methylparathion <br>(Emulsionskonzentrate (EC) mit einem Wirkstoffgehalt von 19,5 % oder mehr und Stäube mit einem Wirkstoffgehalt von 1,5 % oder mehr) | 298-00-0 | sehr gefährliche Pestizidformulierung |
 | Asbest: |  | Industriechemikalie |
 | – Aktinolith | 77536-66-4 |  |
 | – Anthophyllith | 77536-67-5 |  |
@@ -516,7 +517,7 @@ Anhang 2
 | – N-Ethyl-N-(2-hydroxyethyl)-Perfluoroctansulfonamid | 1691-99-2 |  |
 | – N-(2-hydroxyethyl)-N-Methyl-Perfluoroctansulfonamid | 24448-09-7 |  |
 | – Perfluoroctansulfonylfluorid | 307-35-7 |  |
-| Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen<br>einschliesslich:– jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluorheptyl-Gruppe der Formel C<sub>7</sub>F<sub>15</sub>-, die als Strukturelement direkt an ein anderes Kohlenstoffatom gebunden ist,jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluoroctyl-Gruppe der Formel C<sub>8</sub>F<sub>17</sub>- als Strukturelement; ausgenommen sind:– Verbindungen mit der Formel C<sub>8</sub>F<sub>17</sub>-X, wobei X = F, Cl, oder Br,Verbindungen mit der Formel<br>C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ oder C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (wobei X′ jegliche Gruppe, einschliesslich Salze bedeutet),Perfluoroctansulfonsäure (PFOS) und ihre Derivate; als solche gelten Verbindungen mit der Summenformel C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (wobei X bedeutet: OH, Metallsalze (O-M<sup>+</sup>), Halogenide, Amide und andere Derivate, einschliesslich Polymere). | 335-67-1 | Industriechemikalie |
+| Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen <br>einschliesslich:– jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluorheptyl-Gruppe der Formel C<sub>7</sub>F<sub>15</sub>-, die als Strukturelement direkt an ein anderes Kohlenstoffatom gebunden ist,jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluoroctyl-Gruppe der Formel C<sub>8</sub>F<sub>17</sub>- als Strukturelement; ausgenommen sind:– Verbindungen mit der Formel C<sub>8</sub>F<sub>17</sub>-X, wobei X = F, Cl, oder Br,Verbindungen mit der Formel <br>C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ oder C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (wobei X′ jegliche Gruppe, einschliesslich Salze bedeutet),Perfluoroctansulfonsäure (PFOS) und ihre Derivate; als solche gelten Verbindungen mit der Summenformel C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (wobei X bedeutet: OH, Metallsalze (O-M<sup>+</sup>), Halogenide, Amide und andere Derivate, einschliesslich Polymere). | 335-67-1 | Industriechemikalie |
 | Polybromierte Biphenyle (PBB) | 36355-01-8 (hexa-) 27858-07-7 (octa-) 13654-09-6 (deca-) | Industriechemikalie |
 | Polychlorierte Biphenyle (PCB) | 1336-36-3 | Industriechemikalie |
 | Polychlorierte Terphenyle (PCT) | 61788-33-8 | Industriechemikalie |
@@ -568,4 +569,4 @@ Anhang 2
 [^37]: SR 813.153.1
 [^38]: Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 [^39]: Ausgenommen sind Benzine, deren Gehalt an Benzol höchstens 1 Volumenprozent beträgt, zur Verwendung als Kraftstoffe in Fahrzeugen und Luftfahrzeugen.
-[^40]: Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.pic.int > The Convention > Chemicals abgerufen werden.
+[^40]: Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse: www.pic.int > The Convention > Chemicals abgerufen werden.
