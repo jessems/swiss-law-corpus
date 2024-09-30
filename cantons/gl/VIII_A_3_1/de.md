@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/3/1"
 title: "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/3/1/versions/2265/show_as_json"
+version: "2024-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/3/1/versions/2501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7542"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung \*
 
 (Gesundheitsberufeverordnung, GesBV)
 
-Vom 12.08.2008 (Stand 01.01.2022)
+Vom 12.08.2008 (Stand 01.10.2024)
 
 Der Regierungsrat,
 
@@ -180,8 +180,8 @@ erlässt:
 
 <sup>1</sup> Es werden folgende Gebühren erhoben:
 
-- a. für die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung für Medizinalpersonen:
-- b. für die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung für die übrigen bewilligungspflichtigen Berufe des Gesundheitswesens:
+- a. \* für die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung für Medizinalpersonen:
+- b. \* für die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung für die übrigen bewilligungspflichtigen Berufe des Gesundheitswesens:
 - c. \* …
 - d. für die erstmalige Betriebsbewilligung:
 - e. für die Erneuerung der Betriebsbewilligung:
@@ -408,6 +408,10 @@ SBE XI/1 9
 | 21.12.2021 | 01.01.2022 | Art. 2 Abs. 1 | geändert | SBE 2021 42 |
 | 21.12.2021 | 01.01.2022 | Art. 13a Abs. 1, e1. | eingefügt | SBE 2021 42 |
 | 21.12.2021 | 01.01.2022 | Art. 13a Abs. 1, e2. | eingefügt | SBE 2021 42 |
+| 27.08.2024 | 01.10.2024 | Art. 13a Abs. 1, a. | geändert | SBE 2024 26 |
+| 27.08.2024 | 01.10.2024 | Art. 13a Abs. 1, b. | geändert | SBE 2024 26 |
+| 27.08.2024 | 01.10.2024 | Art. 13a Abs. 1, e1. | geändert | SBE 2024 26 |
+| 27.08.2024 | 01.10.2024 | Art. 13a Abs. 1, e2. | geändert | SBE 2024 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -497,9 +501,13 @@ SBE XI/1 9
 | Art. 13 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Art. 13 Abs. 2 | 19.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 34 |
 | Art. 13a | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
+| Art. 13a Abs. 1, a. | 27.08.2024 | 01.10.2024 | geändert | SBE 2024 26 |
+| Art. 13a Abs. 1, b. | 27.08.2024 | 01.10.2024 | geändert | SBE 2024 26 |
 | Art. 13a Abs. 1, c. | 21.01.2020 | 01.02.2020 | aufgehoben | SBE 2020 02 |
 | Art. 13a Abs. 1, e1. | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 42 |
+| Art. 13a Abs. 1, e1. | 27.08.2024 | 01.10.2024 | geändert | SBE 2024 26 |
 | Art. 13a Abs. 1, e2. | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 42 |
+| Art. 13a Abs. 1, e2. | 27.08.2024 | 01.10.2024 | geändert | SBE 2024 26 |
 | Art. 13a Abs. 1a | 21.01.2020 | 01.02.2020 | eingefügt | SBE 2020 02 |
 | Art. 15a | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
 | Art. 15b | 21.01.2020 | 01.02.2020 | eingefügt | SBE 2020 02 |
