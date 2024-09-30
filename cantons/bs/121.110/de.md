@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/240179/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bürgerrechtsgesetz: Verordnung
 
 Verordnung zum Bürgerrechtsgesetz
 (BüRV)
-Vom 12. Dezember 2017 (Stand 1. Januar 2021)
+Vom 12. Dezember 2017 (Stand 1. Oktober 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 26 Abs. 1 des Bürgerrechtsgesetzes (BüRG) vom 19. Oktober 2017 1), unter Verweis
 auf seine Erläuterungen Nr. P170632,
@@ -510,7 +510,7 @@ Familien:
 Fr. 950
 1
 
-Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürger recht folgende Gebühren (Einzelpersonen und Familien): Fr. 300. *
+Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürger recht folgende Gebühren (Einzelpersonen und Familien): Fr. 150. *
 3
 Die Gebühren können in Ausnahmefällen bis zum doppelten Betrag erhöht oder bis zur Hälfte reduziert werden, wenn die Behandlung des Geschäfts einen erheblich über oder unter dem Durchschnitt
 liegenden Arbeitsaufwand erfordert.
@@ -721,6 +721,16 @@ geändert
 
 KB 16.01.2021
 
+03.09.2024
+
+01.10.2024
+
+§ 30 Abs. 2
+
+geändert
+
+KB 07.09.2024
+
 9
 
 121.110
@@ -827,6 +837,16 @@ KB 16.01.2021
 geändert
 
 KB 16.01.2021
+
+§ 30 Abs. 2
+
+03.09.2024
+
+01.10.2024
+
+geändert
+
+KB 07.09.2024
 
 § 30 Abs. 4
 
