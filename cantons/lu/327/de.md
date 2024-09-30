@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2021-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/3760/show_as_json"
+version: "2024-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/4263/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Justizvollzug
 
 (JVV)
 
-vom 24.03.2016 (Stand 01.07.2021)
+vom 24.03.2016 (Stand 01.10.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -190,6 +190,8 @@ beschliesst:
 <sup>2</sup> Zieht der Vollzugs- und Bewährungsdienst eine Vollzugsöffnung in Betracht, gibt er der Staatsanwaltschaft oder dem Gericht Gelegenheit zur Stellungnahme. \*
 
 <sup>3</sup> Der Staatsanwalt oder die Staatsanwältin beziehungsweise der Präsident oder die Präsidentin des zuständigen Gerichtes entscheidet über Entlassungen. \*
+
+<sup>4</sup> Der Vollzugs- und Bewährungsdienst ist im vorzeitigen Strafvollzug zuständig für die Gewährung der Opferinformation im Sinn von Artikel 92a StGB. \*
 
 ###### § 18 Voraussetzungen und Vollzugseinrichtungen
 
@@ -461,15 +463,15 @@ nicht vollzogen werden kann.
 
 ###### § 55 Umgang mit Personen im Hungerstreik
 
-<sup>1</sup> Der Betreuer oder die Betreuerin orientiert die Leitung der Vollzugseinrichtung, wenn eine inhaftierte Person aus Protest fastet oder die Aufnahme von Essen und Trinken verweigert.
+<sup>1</sup> Der Betreuer oder die Betreuerin orientiert die Leitung der Vollzugseinrichtung, wenn eine eingewiesene Person aus Protest fastet oder die Aufnahme von Essen und Trinken verweigert. \*
 
-<sup>2</sup> Der Arzt oder die Ärztin der Vollzugseinrichtung klärt die inhaftierte Person mehrmals über die Risiken längeren Fastens auf. Können sich Arzt oder Ärztin und inhaftierte Person nicht klar und sicher verständigen, ist ein Übersetzer oder eine Übersetzerin oder eine andere geeignete Hilfsperson beizuziehen.
+<sup>2</sup> Der Arzt oder die Ärztin der Vollzugseinrichtung klärt die eingewiesene Person mehrmals über die Risiken längeren Fastens auf. Können sich der Arzt oder die Ärztin und die eingewiesene Person nicht klar und sicher verständigen, ist ein Übersetzer oder eine Übersetzerin oder eine andere geeignete Hilfsperson beizuziehen. \*
 
-<sup>3</sup> Trotz der geäusserten Absicht der inhaftierten Person zur Nahrungsverweigerung sind ihr dreimal täglich Mahlzeiten anzubieten. Der Zugang zu Getränken ist jederzeit sicherzustellen.
+<sup>3</sup> Trotz der geäusserten Absicht der eingewiesenen Person zur Nahrungsverweigerung sind ihr dreimal täglich Mahlzeiten anzubieten. Der Zugang zu Getränken ist jederzeit sicherzustellen. \*
 
-<sup>4</sup> Die Leitung der Vollzugseinrichtung lässt die Urteilsfähigkeit der inhaftierten Person durch einen forensischen Psychiater oder eine forensische Psychiaterin abklären und durch einen zweiten forensischen Psychiater oder eine zweite forensische Psychiaterin überprüfen und allenfalls bestätigen.
+<sup>4</sup> Die Leitung der Vollzugseinrichtung lässt die Urteilsfähigkeit der eingewiesenen Person durch einen forensischen Psychiater oder eine forensische Psychiaterin abklären. \*
 
-<sup>5</sup> Wird die Urteilsfähigkeit bestätigt, kann die inhaftierte Person in einer Patientenverfügung unterschriftlich bestätigen, dass sie die Zwangsernährung ausdrücklich ablehnt, selbst wenn dieses Fasten zum Tod führt.
+<sup>5</sup> Wird die Urteilsfähigkeit bestätigt, kann die eingewiesene Person in einer Patientenverfügung unterschriftlich bestätigen, dass sie die Zwangsernährung ausdrücklich ablehnt, selbst wenn dieses Fasten zum Tod führt. \*
 
 ###### § 56 Dokumentation
 
@@ -477,9 +479,9 @@ nicht vollzogen werden kann.
 
 <sup>2</sup> Zudem sind insbesondere Listen zu führen über:
 
-- a. die Zahl und die Art der Aufklärungen der inhaftierten Person durch den Arzt oder die Ärztin,
+- a. \* die Zahl und die Art der Aufklärungen der eingewiesenen Person durch den Arzt oder die Ärztin,
 - b. die Zahl und die Art der angebotenen Mahlzeiten,
-- c. die Zahl und das Resultat der vorgenommenen Gewichtskontrollen der inhaftierten Person.
+- c. \* die Zahl und das Resultat der vorgenommenen Gewichtskontrollen der eingewiesenen Person.
 
 # 7 Bewährungshilfe und freiwillige soziale Betreuung
 
@@ -576,11 +578,13 @@ nicht vollzogen werden kann.
 
 ###### § 71 Weitere Kommunikationsmittel
 
-<sup>1</sup> Den inhaftierten Personen sind das Telefonieren und das Benützen anderer Kommunikations- und Datenübermittlungsgeräte der Vollzugseinrichtung im Rahmen der Hausordnung gestattet.
+<sup>1</sup> Den eingewiesenen Personen sind das Telefonieren und das Benützen anderer Kommunikations- und Datenübermittlungsgeräte der Vollzugseinrichtung im Rahmen der Hausordnung gestattet. \*
 
 <sup>2</sup> Das Aufzeichnen und Abhören von Telefongesprächen richtet sich nach § 29 JVG.
 
-<sup>3</sup> Der Besitz und die Benützung von privaten Mobiltelefonen und Funkrufempfängern sowie von andern privaten Kommunikations- und Datenübermittlungsgeräten sind verboten.
+<sup>3</sup> Der Besitz und die Benützung von privaten Mobiltelefonen und Funkrufempfängern sowie von andern privaten Kommunikations- und Datenübermittlungsgeräten sind verboten. Vorbehalten bleibt Absatz 4. \*
+
+<sup>4</sup> Die Justizvollzugsanstalt Wauwilermoos kann im offenen Vollzug den Besitz und die Benützung von Kommunikations- und Datenübermittlungsgeräten, insbesondere von Mobiltelefonen, zum persönlichen Gebrauch der eingewiesenen Personen gestatten. Sie regelt das Nähere in der Hausordnung. \*
 
 ###### § 72 Besuche
 
@@ -640,7 +644,8 @@ nicht vollzogen werden kann.
 - b. die Kontrolle der Effekten, Wertgegenstände und Ausweise, deren Besitz in den Zellen sowie deren Hinterlegung,
 - c. die Rechte und Pflichten der eingewiesenen Personen,
 - d. die Zuständigkeiten in der Vollzugseinrichtung,
-- e. den Empfang und Versand von Briefen und Paketen und die Benützung von Telefonen,
+- e. \* den Empfang und Versand von Briefen und Paketen,
+- e<sup>bis</sup>. \* den Besitz und die Benützung von Kommunikations- und Datenübermittlungsgeräten, insbesondere von Festnetztelefonen, Mobiltelefonen, Computern, Laptops und Tablets,
 - f. den Empfang von Besuchen, den Besuchsausgang, die Aussen- sowie Freizeitaktivitäten,
 - g. den Sach- und den Beziehungsurlaub,
 - h. die Gesundheits- und Sozialbetreuung, Drogen, Alkohol und Medikamente,
@@ -699,11 +704,11 @@ nicht vollzogen werden kann.
 
 <sup>1</sup> Die Leitung der Vollzugseinrichtung klärt den Sachverhalt ab und hält ihn schriftlich fest.
 
-<sup>2</sup> Sie gibt der inhaftierten Person im Rahmen des rechtlichen Gehörs Gelegenheit, sich zum Vorfall zu äussern.
+<sup>2</sup> Sie gibt der eingewiesenen Person im Rahmen des rechtlichen Gehörs Gelegenheit, sich zum Vorfall zu äussern. \*
 
 ###### § 88 Eröffnung des Entscheides
 
-<sup>1</sup> Die Leitung der Vollzugseinrichtung eröffnet der inhaftierten Person den Disziplinarentscheid mündlich und händigt ihr gleichzeitig den schriftlichen Entscheid gegen Unterzeichnung aus.
+<sup>1</sup> Die Leitung der Vollzugseinrichtung eröffnet der eingewiesenen Person den Disziplinarentscheid mündlich und händigt ihr gleichzeitig den schriftlichen Entscheid gegen Unterzeichnung aus. \*
 
 <sup>2</sup> Der Disziplinarentscheid hat eine Rechtsmittelbelehrung zu enthalten.
 
@@ -792,6 +797,7 @@ G 2016 42
 | § 13a | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
 | § 17 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 17 Abs. 3 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
+| § 17 Abs. 4 | 27.08.2024 | 01.10.2024 | eingefügt | G 2024-053 |
 | Titel 3.2 | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
 | Titel 3.2.1 | 01.12.2017 | 01.01.2018 | aufgehoben | G 2017-111 |
 | § 22 Abs. 1 | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
@@ -828,11 +834,25 @@ G 2016 42
 | § 53 Abs. 1, b. | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
 | § 53<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
 | § 54<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
+| § 55 Abs. 1 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 55 Abs. 2 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 55 Abs. 3 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 55 Abs. 4 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 55 Abs. 5 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 56 Abs. 2, a. | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 56 Abs. 2, c. | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
 | § 68 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 69 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 71 Abs. 1 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 71 Abs. 3 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 71 Abs. 4 | 27.08.2024 | 01.10.2024 | eingefügt | G 2024-053 |
+| § 79 Abs. 1, e. | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 79 Abs. 1, e<sup>bis</sup>. | 27.08.2024 | 01.10.2024 | eingefügt | G 2024-053 |
 | § 79 Abs. 1, j. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 79 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 84 Abs. 2 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
+| § 87 Abs. 2 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
+| § 88 Abs. 1 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
 | § 93 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 93<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
 
@@ -910,6 +930,21 @@ G 2016 42
 | 15.06.2021 | 01.07.2021 | § 79 Abs. 2 | geändert | G 2021-042 |
 | 15.06.2021 | 01.07.2021 | § 84 Abs. 2 | eingefügt | G 2021-042 |
 | 15.06.2021 | 01.07.2021 | § 93 Abs. 1 | geändert | G 2021-042 |
+| 27.08.2024 | 01.10.2024 | § 17 Abs. 4 | eingefügt | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 55 Abs. 1 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 55 Abs. 2 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 55 Abs. 3 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 55 Abs. 4 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 55 Abs. 5 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 56 Abs. 2, a. | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 56 Abs. 2, c. | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 71 Abs. 1 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 71 Abs. 3 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 71 Abs. 4 | eingefügt | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 79 Abs. 1, e. | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 79 Abs. 1, e<sup>bis</sup>. | eingefügt | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 87 Abs. 2 | geändert | G 2024-053 |
+| 27.08.2024 | 01.10.2024 | § 88 Abs. 1 | geändert | G 2024-053 |
 
 [^1]: G 2016 21 (SRL Nr. 305)
 [^2]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
