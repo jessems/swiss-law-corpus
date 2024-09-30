@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/242834/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Sicherheitsdirektion für die zentralen
 Personendatensammlungen (PDS DV SID)
-vom 07.02.2022 (Stand 01.02.2024)
+vom 07.02.2022 (Stand 01.10.2024)
 
 Die Sicherheitsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -94,15 +94,18 @@ Beschluss
 25.04.2022
 22.11.2022
 18.12.2023
+29.08.2024
 
 Inkrafttreten
 01.03.2022
 01.05.2022
 01.01.2023
 01.02.2024
+01.10.2024
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -112,12 +115,14 @@ Erstfassung
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-006
 22-039
 22-112
 24-003
+24-041
 
 152.053.3
 
@@ -129,21 +134,25 @@ Erlass
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 07.02.2022
 25.04.2022
 22.11.2022
 18.12.2023
+29.08.2024
 
 Inkrafttreten
 01.03.2022
 01.05.2022
 01.01.2023
 01.02.2024
+01.10.2024
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -153,6 +162,7 @@ BAG-Fundstelle
 22-039
 22-112
 24-003
+24-041
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V1
@@ -230,7 +240,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.3-A1
 
-(Stand 01.02.2024)
+(Stand 01.10.2024)
 
 Berechtigungsregeln der SID für die GERES-Plattform
 
@@ -449,8 +459,9 @@ Standardprofil 1: AHV - Nummer
 Stab des AJV und deren Stellvertretung
 A. Bewährungs- und Vollzugsdienste (BVD)
 2.1.1 Leitung und Sachbearbeiter/in Vollzugskostenkontrolle (VKK)
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG1 und JVV2. Überprüfen, ob es sich um aktive
-Bernerinnen und Berner (Sozialdienst) oder um Kriminaltouristen etc. handelt, damit die Zuständigkeit bezüglich Kostenübernahme bzw. allfällige subsidiäre Kostenträger geklärt werden können / Zuweisung an Lastenausgleich.
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG1 und JVV2. Wohnsitzklärung zur Überprüfung, ob es sich um aktive Bernerinnen und Berner (Sozialdienst) oder um Kriminaltouristen etc. handelt, damit
+die Zuständigkeit bezüglich Kostenübernahme bzw. allfällige subsidiäre Kostenträger geklärt werden können /
+Zuweisung an Lastenausgleich.
 2.1.2 Leitung und Fallverantwortliche/r (FV) der Regionalstellen
 Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen abklären, um Ausschreibungen zur Verhaftung zu vermeiden. Beistandschaft
 
@@ -459,6 +470,14 @@ Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen ab
 
 BSG 341.1
 BSG 341.11
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -498,7 +517,7 @@ Alle
 
 Alle
 
-Aktiv
+Alle
 
 Alle
 
@@ -909,142 +928,6 @@ gemäss Justizvollzugsgesetzgebung.
 Eingabe und/oder Anpassung der aktuellen Datensätze
 (AHV-Nummer aus GERES) im Gina.
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Aktiv
-
-Alle
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Aktiv
-
-Alle
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Aktiv
-
-Alle
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
 C. Geschäftsfeld Haft: Regionalgefängnisse (RG)
 2.1.14 RG Burgdorf: Bereichsleitung und Stellvertretung
 Sicherheit, Loge
@@ -1060,9 +943,8 @@ Zweck: Kontrolle der aktuellen Datensätze im Gina. Bei
 Unklarheiten ist die Kontrolle über die aktuelle Wohnsitzsituation im GERES zu klären. Eingabe und/oder
 Anpassung der aktuellen Datensätze (AHV-Nummer
 aus GERES) im Gina im Zusammenhang mit der Krankenkasse.
-D. Fachbereich (FB) Finanzen im Stab des AJV
-2.1.17 Sachbearbeiter/in Vollzugskostenkontrolle AJV
-Zweck: Wohnsitzklärung (schweizerische und ausländische Staatsangehörige) zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
+D. …
+2.1.17 ...
 
 X
 
@@ -1071,6 +953,114 @@ X
 X
 
 X
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
 
 Historisierung
 
@@ -1129,27 +1119,7 @@ Alle
 
 Alle
 
-X
-
 Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-5 J.
 
 Kt.
 
@@ -1216,8 +1186,7 @@ Bereich der Ausweiserstellung
 (MIDI)
 Zweck: Dateneinsicht zur Erfüllung von Aufgaben im
 Bereich des Migrationsrechts inkl. Asyl
-3.1.4 Mitarbeiterinnen und Mitarbeiter Führungsunterstützung und Services (FUS)
-Zweck: Sicherstellen des Rechnungslaufs
+3.1.4 …
 
 X
 
@@ -1262,13 +1231,6 @@ X
 X
 
 X
-
-X
-
-X
-
-X
-
 X
 
 X
@@ -1748,44 +1710,79 @@ Basisprofil
 12
 152.053.3-A1
 
-GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
-GERES V
-
-6.1 Mitarbeiterinnen und Mitarbeiter des Geschäftsfelds
-Stabsdienste und Raum (S+R)
-Zweck: Sicherstellen des Rechnungslaufs sowie Zustellen von Verfügungen und Entscheiden in der Verwaltungsrechtspflege
-X
-X
-5 J.
-Kt.
-1599
-Alle
-Alle
-Alle
-Aktiv,
-weggezogen
-Alle
-
-Art. 14 KDSG, gesperrte Personen einsehen
+Personenstatus (aktiv, weggezogen, verstorben)
 
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
-6.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Geschäftsfeldverantwortliche sowie deren Stellvertretung
+Alle
 
-Personenstatus (aktiv, weggezogen, verstorben)
+Alle
+
+5 J.
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
 
 6 Generalsekretariat (GS)
+6.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Geschäftsfeldverantwortliche sowie deren Stellvertretung
+
+6.1 Mitarbeiterinnen und Mitarbeiter des Geschäftsfelds
+Stabsdienste und Raum (S+R)
+Zweck: Sicherstellen des Rechnungslaufs sowie Zustellen von Verfügungen und Entscheiden in der Verwaltungsrechtspflege
+6.2 Mitarbeiterinnen und Mitarbeiter Finanzen
+und Controlling des Dienstleistungszentrums (DLZ)
+Zweck: Sicherstellen des Rechnungslaufs, der Datenintegrität und der Qualitätssicherung
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Alle
+
+Art. 14 KDSG, gesperrte Personen einsehen
 
 Staatsangehörigkeit
 
+Alle
+
 Konfession
+
+Alle
 
 Geschlecht
 
+1599
+
 Alter
 
+Kt.
+
 Datenraum
+
+5 J.
+
+Aktiv,
+weggezogen
 
 Historisierung
 
@@ -1811,14 +1808,18 @@ Standardprofil 4: Bevölkerungsbewegung
 
 Standardprofil 3: Zivilstandsangaben
 
+Basisprofil
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
 Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+152.053.3-A1
 
 Standardprofil 1: AHV - Nummer
 
-Basisprofil
-
 13
-152.053.3-A1
 
 14
 
@@ -1830,12 +1831,14 @@ Datum Version
 01.05.2022
 01.01.2023
 01.02.2024
+01.10.2024
 
 Datum Stellungnahme
 06.02.2022
 07.04.2022
 22.11.2022
 05.12.2023
+28.08.2024
 
 1
 

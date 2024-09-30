@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/242834/fr"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de la sécurité (FDP OD DSE)
-du 07.02.2022 (état au 01.02.2024)
+du 07.02.2022 (état au 01.10.2024)
 
 La Direction de la sécurité du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -94,12 +94,14 @@ Décision
 25.04.2022
 22.11.2022
 18.12.2023
+29.08.2024
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
 01.01.2023
 01.02.2024
+01.10.2024
 
 Elément
 
@@ -111,8 +113,10 @@ Texte législatif
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -121,6 +125,7 @@ Contenu modifié
 22-039
 22-112
 24-003
+24-041
 
 152.053.3
 
@@ -135,17 +140,20 @@ Texte législatif
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 07.02.2022
 25.04.2022
 22.11.2022
 18.12.2023
+29.08.2024
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
 01.01.2023
 01.02.2024
+01.10.2024
 
 Modification
 
@@ -155,11 +163,13 @@ première version
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 22-006
 22-039
 22-112
 24-003
+24-041
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
@@ -243,7 +253,7 @@ Profil de base
 Annexe 1 à l'article 2, alinéa 2, lettre a
 152.053.3-A1
 
-(état au 01.02.2024)
+(état au 01.10.2024)
 
 Réglementation de la DSE des droits d'accès à la plateforme GERES
 
@@ -428,7 +438,7 @@ Toutes
 
 Toutes
 
-Active
+Tous
 
 Tous
 
@@ -455,22 +465,31 @@ sanctions pénales (SPESP)
 2.1.1 Contrôle des frais d'exécution: cheffe ou chef et
 collaboratrice spécialisée ou collaborateur spécialisé
 But: accomplir les tâches prévues par la LEJ1 et l'OEJ2;
-vérifier s'il s'agit de Bernoises et de Bernois actifs
-(service social) ou de touristes criminels, etc., afin de
-déterminer les compétences en matière de prise en
-charge des frais, y compris à titre subsidiaire, et
-l'imputation à la compensation des charges de l'aide
-sociale
+déterminer le domicile afin de vérifier s'il s'agit de
+Bernoises et de Bernois actifs (service social) ou de
+touristes criminels, etc., afin de déterminer les
+compétences en matière de prise en charge des frais, y
+compris à titre subsidiaire, et l'imputation à la
+compensation des charges de l'aide sociale
 2.1.2 Services régionaux: cheffe ou chef et responsable
 de dossier
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
 rechercher des adresses afin d'éviter le signalement de
+personnes condamnées en vue de leur arrestation;
 
 1
 2
 
 RSB 341.1
 RSB 341.11
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -550,7 +569,6 @@ Profil standard 1: numéro AVS
 4
 
 152.053.3-A1
-personnes condamnées en vue de leur arrestation;
 vérifier l'existence d'une curatelle et identifier la
 personne qui l'exerce, le cas échéant, afin de garantir
 un adressage correct des décisions; clarifier les
@@ -827,6 +845,7 @@ approfondis)
 But: contrôler les jeux de données dans Gina; saisir ou
 modifier des jeux de données (numéro AVS issu de
 GERES) dans Gina; déterminer le domicile
+(ressortissants suisses et étrangers) en vue de la prise
 
 X
 
@@ -999,7 +1018,6 @@ Tous
 7
 
 152.053.3-A1
-(ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
 2.1.13 EP Witzwil, exécution des peines en régime
@@ -1028,13 +1046,8 @@ d'incertitude, le domicile fait l'objet d'un contrôle sur la
 plateforme GERES; saisir ou modifier des jeux de
 données (numéro AVS issu de GERES) dans Gina en
 lien avec l'assurance-maladie
-D. État-major, Secteur des finances
-2.1.17 Contrôle des frais d'exécution: collaboratrice
-spécialisée ou collaborateur spécialisé
-But: déterminer le domicile (ressortissants suisses et
-étrangers) en vue de la prise en charge subsidiaire des
-dépenses personnelles conformément à la législation
-sur l'exécution judiciaire
+D. …
+2.1.17 …
 
 Max.
 
@@ -1114,34 +1127,6 @@ X
 
 X
 
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Toutes
-
-Tous
-
-Tous
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 X
 
 X
@@ -1190,28 +1175,7 @@ Tous
 
 Tous
 
-X
-
 Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Toutes
-
-Tous
-
-Tous
-
-X
-
-5
-ans
 
 Ct.
 
@@ -1311,15 +1275,7 @@ liées à l'établissement de documents d'identité
 3.1.3 Personnel du Service des migrations
 But: consulter des données pour accomplir les tâches
 liées au droit des migrations, y compris l'asile
-3.1.4 Personnel de la section Soutien à la direction et
-services
-But: garantir la facturation
-
-X
-
-X
-
-X
+3.1.4 …
 
 X
 
@@ -1867,6 +1823,16 @@ selon les annexes 1 et 2 O GERES
 But: garantir la facturation et notifier les ordonnances et
 les décisions dans le domaine de la justice
 administrative
+6.2 Personnel de la section Finances et controlling du
+Centre de prestations (CP)
+But: garantir la facturation, garantir l'intégrité des
+données et assurer la qualité
+X
+X
+
+X
+
+X
 X
 X
 5
@@ -1880,19 +1846,18 @@ Active,
 partie
 Tous
 
+5
+ans
+Ct.
+Tous
+Tous
+Toutes
+Toutes
+Tous
+Tous
+
 Art. 14 LCPD, accès aux données personnelles
 bloquées
-
-Relation d'annonce (établissement, séjour, autre
-domicile)
-
-6.1 Demande de droits pour le personnel: cheffes et chefs de service et suppléance
-
-Statut des personnes (active, partie, décédée)
-
-6 Secrétariat général (SG)
-
-Nationalité
 
 Confession
 
@@ -1905,6 +1870,19 @@ Sexe
 Historisation (nombre d'années)
 
 Droit de modification
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+6.1 Demande de droits pour le personnel: cheffes et chefs de service et suppléance
+
+Statut des personnes (active, partie, décédée)
+
+6 Secrétariat général (SG)
+
+Nationalité
+
+X
 
 Profil standard 12: saisie des documents d'identité
 et autres documents officiels
@@ -1946,12 +1924,14 @@ Date de la version
 01.05.2022
 01.01.2023
 01.02.2024
+01.10.2024
 
 Date de l'avis
 06.02.2022
 07.04.2022
 22.11.2022
 05.12.2023
+28.08.2024
 
 1
 
