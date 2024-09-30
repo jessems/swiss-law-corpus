@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordonnance du DFI du 22 mars 2017 sur le dossier électronique du patient (ODEP-DFI)"
 short: "ODEP-DFI"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-205-20240601-fr-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-205-20241001-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur le dossier électronique du patient
 
 (ODEP-DFI)
 
-du 22 mars 2017 (État le 1<sup>er</sup> juin 2024)
+du 22 mars 2017 (État le 1<sup>er</sup> octobre 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -311,7 +311,7 @@ Annexe 9
 [^9]: Introduit par le ch. I de l’O du DFI du 28 oct. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 657).
 [^10]: Introduit par le ch. I de l’O du DFI du 4 mai 2023, en vigueur depuis le 1er juin 2023 (RO 2023 221).
 [^11]: Introduit par le ch. I de l’O du DFI du 24 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 194).
-[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/460 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^13]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^14]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^15]: Integrating the Healthcare Enterprise.
