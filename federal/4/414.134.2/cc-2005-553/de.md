@@ -4,8 +4,8 @@ sr: "414.134.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/553"
 title: "Verordnung der Schulleitung der ETHL vom 27. Juni 2005 über die Weiterbildung und die Fortbildung an der Eidgenössischen Technischen Hochschule Lausanne (Weiterbildungsverordnung ETHL)"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/553/20170301/de/xml/fedlex-data-admin-ch-eli-cc-2005-553-20170301-de-xml-9.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/553/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2005-553-20241001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der Schulleitung der ETHL<br>über die Weiterbildung und die Fortbild
 
 (Weiterbildungsverordnung ETHL)
 
-vom 27. Juni 2005 (Stand am 1. März 2017)
+vom 27. Juni 2005 (Stand am 1. Oktober 2024)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 
@@ -63,27 +63,27 @@ Die Fortbildung umfasst:
 
 <sup>1</sup> Die Schule für Weiterbildung der ETHL (Ecole de la formation continue, EFC) koordiniert sämtliche in den Artikeln 3 und 4 genannten Weiterbildungs- und Fortbildungsaktivitäten an der ETHL.
 
-<sup>2</sup> Die EFC ist dem Vizepräsidenten oder der Vizepräsidentin für Ausbildung unter­ stellt.[^7]
+<sup>2</sup> Die EFC ist dem Vizepräsidenten oder der Vizepräsidentin für akademische Angelegenheiten[^7] unterstellt.[^8]
 
 <sup>3</sup> Die erste Auflage der MAS- und der EM-Programme unterliegt der Genehmigung der Schulleitung der ETHL.
 
 <sup>4</sup>
 
-Der Vizepräsident oder die Vizepräsidentin für Ausbildung:[^8]
+Der Vizepräsident oder die Vizepräsidentin für akademische Angelegenheiten:[^9]
 
 - a. genehmigt jährlich das Budget und die Jahresrechnung der EFC;
-- b.[^9] bestimmt die Leiterinnen und Leiter der MAS-, der EM-, der DAS-, der CAS- und der COS-Programme;
-- c.[^10] erteilt die Bewilligungen für die erste Auflage der DAS-, der CAS- und der COS-Programme;
-- d.[^11] genehmigt die Studienreglemente.
+- b.[^10] bestimmt die Leiterinnen und Leiter der MAS-, der EM-, der DAS-, der CAS- und der COS-Programme;
+- c.[^11] erteilt die Bewilligungen für die erste Auflage der DAS-, der CAS- und der COS-Programme;
+- d.[^12] genehmigt die Studienreglemente.
 
 <sup>5</sup>
 
-Der oder die Delegierte des Vizepräsidenten oder der Vizepräsidentin für Ausbildung:[^12]
+Der oder die Delegierte des Vizepräsidenten oder der Vizepräsidentin für akademische Angelegenheiten:[^13]
 
 - a. leitet die EFC;
-- b.[^13] erteilt die Bewilligungen für die Auflagen von Weiterbildungs- und Fortbildungsprogrammen und -veranstaltungen, die nicht in die Zuständigkeit der Schulleitung der ETHL oder des Vizepräsidenten oder der Vizepräsidentin für Ausbildung fallen;
+- b.[^14] erteilt die Bewilligungen für die Auflagen von Weiterbildungs- und Fortbildungsprogrammen und -veranstaltungen, die nicht in die Zuständigkeit der Schulleitung der ETHL oder des Vizepräsidenten oder der Vizepräsidentin für akademische Angelegenheiten fallen;
 - c. entscheidet über die Anerkennung und die Gleichwertigkeit der von den Kandidierenden vorgelegten Hochschulabschlüsse und über die Zulassungsberechtigung der Kandidierenden;
-- d.[^14] gibt die Entscheide über die Zulassungen zu den Weiterbildungs- und Fortbildungsprogrammen bekannt;
+- d.[^15] gibt die Entscheide über die Zulassungen zu den Weiterbildungs- und Fortbildungsprogrammen bekannt;
 - e. entwickelt im Rahmen der von der ETHL-Schulleitung vorgegebenen Grundzüge der Weiterbildung und der Fortbildung eine entsprechende Strategie;
 - f. sorgt für die Evaluation und die Qualitätskontrolle des Weiterbildungs- und des Fortbildungsangebots;
 - g. sorgt für die Bekanntmachung der Weiterbildung und der Fortbildung an der ETHL.
@@ -93,7 +93,7 @@ Der oder die Delegierte des Vizepräsidenten oder der Vizepräsidentin für Ausb
 Die Programmleiterinnen und Programmleiter:
 
 - a. sind zuständig für die Durchführung und die Administration des Programms in ihrer Verantwortung;
-- b.[^15] sorgen zusammen mit der EFC für die Bekanntmachung der Programme;
+- b.[^16] sorgen zusammen mit der EFC für die Bekanntmachung der Programme;
 - c. entscheiden über die Auswahl der zulassungsberechtigten Kandidierenden.
 
 # 2. Abschnitt: MAS- und EM-Programme in der Weiterbildung und<br>in der Fortbildung
@@ -137,11 +137,11 @@ Der Businessplan umfasst mindestens:
 
 <sup>3</sup> Dem Titel beigefügt wird ein Diplomzusatz *(«Diploma supplement»),* der Niveau, Kontext, Inhalt und Status des erfolgreich abgeschlossenen Studiengangs beschreibt.
 
-<sup>4</sup> Wer als regulärer Studierender oder reguläre Studierende zu einem MAS- oder EM-Programm zugelassen wurde und dieses ganz oder teilweise absolviert hat, ohne den entsprechenden Titel zu erwerben, erhalt von der Programmleiterin oder vom Programmleiter auf Wunsch eine Teilnahmebestätigung, die den besuchten Kurs bezeichnet und gegebenenfalls die erworbenen Kreditpunkte festhält.[^16]
+<sup>4</sup> Wer als regulärer Studierender oder reguläre Studierende zu einem MAS- oder EM-Programm zugelassen wurde und dieses ganz oder teilweise absolviert hat, ohne den entsprechenden Titel zu erwerben, erhalt von der Programmleiterin oder vom Programmleiter auf Wunsch eine Teilnahmebestätigung, die den besuchten Kurs bezeichnet und gegebenenfalls die erworbenen Kreditpunkte festhält.[^17]
 
-# 3. Abschnitt: DAS- und CAS-Weiterbildungs- und Fortbildungsprogramme[^17]
+# 3. Abschnitt: DAS- und CAS-Weiterbildungs- und Fortbildungsprogramme[^18]
 
-###### Art. 10[^18] Zweck, Umfang und Abschlüsse
+###### Art. 10[^19] Zweck, Umfang und Abschlüsse
 
 <sup>1</sup> Die DAS- und CAS- Weiterbildungs- und Fortbildungsprogramme verfolgen denselben Zweck wie die MAS- und EM-Programme (Art. 6 Abs. 1), sind aber auf eine besondere Fragestellung ausgerichtet.
 
@@ -157,13 +157,13 @@ Die Bestimmungen über den Businessplan und das Studienreglement der MAS- und EM
 
 ###### Art. 12 Zulassungsberechtigung und Auswahl
 
-<sup>1</sup> Zu den DAS- und CAS-Programmen wird aufgrund eines Dossiers zugelassen, wer über einen Bachelor der ETH oder eine andere als gleichwertig anerkannte Hochschulbildung verfügt.[^19]
+<sup>1</sup> Zu den DAS- und CAS-Programmen wird aufgrund eines Dossiers zugelassen, wer über einen Bachelor der ETH oder eine andere als gleichwertig anerkannte Hochschulbildung verfügt.[^20]
 
 <sup>2</sup> Ausnahmsweise können auch Kandidierende für zulassungsberechtigt erklärt werden, welche die Voraussetzungen nach Absatz 1 nicht erfüllen, aber auf Grund nachzuweisender beruflicher Vorkenntnisse und einer Berufserfahrung über die notwendige Qualifikation verfügen.
 
 <sup>3</sup> Sofern die Ausrichtung oder die Organisation eines Programms dies erfordert, kann die Zulassung von zusätzlichen Voraussetzungen abhängig gemacht werden, z.B. von besonderen nachzuweisenden Vorkenntnissen und Qualifikationen, logistischen Kapazitäten oder der gewünschten Zusammensetzung der Teilnehmenden hinsichtlich ihrer Berufsprofile und -laufbahnen.
 
-# 3a. Abschnitt:[^20] COS-Weiterbildungsprogramme
+# 3a. Abschnitt:[^21] COS-Weiterbildungsprogramme
 
 ###### Art. 12a Zweck, Umfang und Abschluss
 
@@ -205,11 +205,11 @@ Die Bewilligung jeder kürzeren Weiterbildungsveranstaltung erfolgt gestützt au
 
 ###### Art. 16 Schulgeld
 
-Schulgeld, Kostenbeiträge und allfällige Befreiungen werden durch die Verordnung vom 31. Mai 1995[^21] über die Gebühren im Bereich der ETH geregelt.
+Schulgeld, Kostenbeiträge und allfällige Befreiungen werden durch die Verordnung vom 31. Mai 1995[^22] über die Gebühren im Bereich der ETH geregelt.
 
-###### Art. 17[^22] Partnerschaften
+###### Art. 17[^23] Partnerschaften
 
-<sup>1</sup> Partnerschaften mit anderen universitäre Institutionen im Bereich der MAS-, EM-, DAS-, CAS- oder COS-Programme bedürfen besonderer, von den Leitungen der beteiligten Institutionen genehmigter Vereinbarungen.
+<sup>1</sup> Partnerschaften mit anderen Institutionen des Hochschulbereichs[^24] im Bereich der MAS-, EM-, DAS-, CAS- oder COS-Programme bedürfen besonderer, von den Leitungen der beteiligten Institutionen genehmigter Vereinbarungen.
 
 <sup>2</sup> Die gemeinsame Verleihung von Titeln oder Abschlüssen durch die ETHL und eine Partnerinstitution wird im Rahmen dieser Vereinbarungen geregelt.
 
@@ -221,15 +221,15 @@ Die ETHL unterstützt ihr Personal, damit es die Programme und Veranstaltungen d
 
 ###### Art. 19 Aufhebung und Änderung bisherigen Rechts
 
-### Die Verordnung vom 13. Dezember 1999[^23] über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne wird aufgehoben.
+### Die Verordnung vom 13. Dezember 1999[^25] über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne wird aufgehoben.
 
 ### und 3.
 
-…[^24]
+…[^26]
 
 ###### Art. 20 Übergangsbestimmung
 
-Die früheren Titel gemäss Artikel 10 der Verordnung vom 13. Dezember 1999[^25] über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne können im Rahmen der Nachdiplomausbildungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung im Gange sind, weiterhin verliehen werden.
+Die früheren Titel gemäss Artikel 10 der Verordnung vom 13. Dezember 1999[^27] über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne können im Rahmen der Nachdiplomausbildungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung im Gange sind, weiterhin verliehen werden.
 
 ###### Art. 21 Inkrafttreten
 
@@ -241,7 +241,7 @@ Diese Verordnung tritt am 1. September 2005 in Kraft.
 [^4]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
 [^5]: Ursprünglich: Bst. d
 [^6]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
-[^7]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
+[^7]: Ausdruck gemäss Ziff. I Abs. 1 der V der ETHL-Schulleitung vom 3. Sept. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 505). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^8]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
 [^9]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
 [^10]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
@@ -254,9 +254,11 @@ Diese Verordnung tritt am 1. September 2005 in Kraft.
 [^17]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
 [^18]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
 [^19]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
-[^20]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
-[^21]: SR 414.131.7
-[^22]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
-[^23]: [AS 2001 1499, 2002 2764, 2004 4335 Anhang II Ziff. 3]
-[^24]: Die Änderungen können unter AS 2005 4229 konsultiert werden.
-[^25]: AS 2001 1499
+[^20]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
+[^21]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
+[^22]: SR 414.131.7
+[^23]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 14. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 483).
+[^24]: Ausdruck gemäss Ziff. I Abs. 5 der V der ETHL-Schulleitung vom 3. Sept. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 505).
+[^25]: [AS 2001 1499; 2002 2764; 2004 4335 Anhang II Ziff. 3]
+[^26]: Die Änderungen können unter AS 2005 4229 konsultiert werden.
+[^27]: AS 2001 1499
