@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Ordinanza della SEFRI del 1° luglio 2019 sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-433-20240401-it-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2019-433-20241001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Lattoniera/Lattoniere<br>con attestato federale di capacità (AFC)
 
-del 1° luglio 2019 (Stato 1° aprile 2024)
+del 1° luglio 2019 (Stato 1° ottobre 2024)
 
 | 45405 | Lattoniera AFC / Lattoniere AFC Spenglerin EFZ / Spengler EFZ Ferblantière CFC / Ferblantier CFC |
 |---|---|
@@ -181,13 +181,14 @@ Il piano di formazione:
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 10 Requisiti professionali richiesti ai formatori
+###### Art. 10[^9] Requisiti professionali richiesti ai formatori
 
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
-- a. attestato professionale federale di capo lattoniere;
-- b. titolo della formazione professionale superiore in ambito pertinente;
-- c. diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
+- a. attestato federale di capacità di lattoniere AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- b. attestato professionale federale di capo lattoniere;
+- c. titolo della formazione professionale superiore in ambito pertinente;
+- d. diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
@@ -267,7 +268,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Esecuzione dei lavori di rifinitura | 10 % |
 | 4 | Colloquio professionale | 15 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -374,7 +375,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 12 dicembre 2007[^10] sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 12 dicembre 2007[^11] sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -394,7 +395,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2020
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Aggiornato dal n. I dell’O della SEFRI del 22 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 573).
+[^7]: Aggiornato dalla cifra I dell’O della SEFRI del 22 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 573).
 [^8]: Il piano del 1° luglio 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^9]: RS 412.101.241
-[^10]: [RU 2008 107; 2014 3625; 2017 7331 n. I 48, II 48, IV]
+[^9]: Nuovo testo giusta la cifra I dell’O della SEFRI del 15 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 474).
+[^10]: RS 412.101.241
+[^11]: [RU 2008 107; 2014 3625; 2017 7331 cifra I n. 48, cifra II n. 48, cifra IV]

@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> juillet 2019 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-433-20240401-fr-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-433-20241001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de<br>ferblantière/ferblantier<br>avec certificat fédéral de capacité (CFC)
 
-du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> octobre 2024)
 
 | 45405 | Ferblantière CFC / Ferblantier CFC Spenglerin EFZ / Spengler EFZ Lattoniera AFC / Lattoniere AFC |
 |---|---|
@@ -181,13 +181,14 @@ Le plan de formation:
 
 # Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10 Exigences posées aux formateurs
+###### Art. 10[^9] Exigences posées aux formateurs
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
-- a. les contremaîtres en ferblanterie avec brevet fédéral;
-- b. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
-- c. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
+- a. les ferblantiers CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les contremaîtres en ferblanterie avec brevet fédéral;
+- c. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
+- d. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
@@ -267,7 +268,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Exécution de travaux finaux | 10 % |
 | 4 | Entretien professionnel | 15 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -374,7 +375,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)[^10] est abrogée.
+L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -396,5 +397,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^6]: RS 412.101.241
 [^7]: Mis à jour par le ch. I de l’O du SEFRI du 22 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 573).
 [^8]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^9]: RS 412.101.241
-[^10]: [RO 2008 107, 2014 3625, 2017 7331 ch. I 48, II 48 et IV]
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 474).
+[^10]: RS 412.101.241
+[^11]: [RO 2008 107, 2014 3625, 2017 7331 ch. I 48, II 48 et IV]
