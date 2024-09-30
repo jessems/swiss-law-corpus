@@ -4,8 +4,8 @@ sr: "818.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/766"
 title: "Legge federale del 3 ottobre 2008 concernente la protezione contro il fumo passivo"
 lang: "it"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/766/20100501/it/xml/fedlex-data-admin-ch-eli-cc-2009-766-20100501-it-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/766/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2009-766-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>concernente la protezione contro il fumo passivo
 
-del 3 ottobre 2008 (Stato 1° maggio 2010)
+del 3 ottobre 2008 (Stato 1° ottobre 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -44,11 +44,20 @@ Sono luoghi accessibili al pubblico in particolare:
 
 ###### Art. 2 Divieto di fumare
 
-<sup>1</sup> È vietato fumare nei locali di cui all’articolo 1 capoversi 1 e 2.
+<sup>1</sup>
+
+Nei locali di cui all’articolo 1 capoversi 1 e 2 è vietato:
+
+- a. fumare prodotti del tabacco di cui all’articolo 3 lettera a della legge del 1° ottobre 2021[^5] sui prodotti del tabacco (LPTab);
+- b. usare prodotti del tabacco destinati a essere riscaldati nonché sigarette elettroniche di cui all’articolo 3 lettere c e f LPTab.[^6]
 
 <sup>2</sup> Il gerente o il responsabile dell’ordine interno può permettere di fumare in sale apposite e in cui non sono impiegati lavoratori, purché tali locali siano separati, designati come spazi per fumatori e dotati di sufficiente ventilazione (sale fumatori). Nelle sale fumatori delle imprese del settore alberghiero e della ristorazione possono essere impiegati lavoratori a titolo eccezionale e previo loro esplicito consenso. Tale consenso deve essere espresso nel contratto di lavoro.
 
 <sup>3</sup> Il Consiglio federale emana disposizioni speciali sul criterio qualitativo delle sale fumatori e sulle esigenze per la ventilazione. Emana pure disposizioni applicabili ai luoghi di detenzione e agli stabilimenti di soggiorno permanente o prolungato.
+
+<sup>4</sup> L’uso di sigarette elettroniche e di prodotti del tabacco destinati a essere riscaldati può essere autorizzato in determinate aree di negozi specializzati.[^7]
+
+<sup>5</sup> Il Consiglio federale disciplina i dettagli.[^8]
 
 ###### Art. 3 Strutture per fumatori
 
@@ -74,7 +83,7 @@ I Cantoni possono emanare prescrizioni più severe a tutela della salute.
 
 <sup>2</sup> Il perseguimento penale spetta ai Cantoni.
 
-<sup>3</sup> L’applicazione degli articoli 59–62 della legge sul lavoro del 13 marzo 1964[^5] esclude quella delle disposizioni penali di cui al capoverso 1 soltanto se si tratta di punire violazioni relative alla protezione della salute dei lavoratori.
+<sup>3</sup> L’applicazione degli articoli 59–62 della legge sul lavoro del 13 marzo 1964[^9] esclude quella delle disposizioni penali di cui al capoverso 1 soltanto se si tratta di punire violazioni relative alla protezione della salute dei lavoratori.
 
 ###### Art. 6 Esecuzione
 
@@ -88,11 +97,15 @@ I Cantoni possono emanare prescrizioni più severe a tutela della salute.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2010[^6]
+Data dell’entrata in vigore: 1° maggio 2010[^10]
 
 [^1]: RS 101
 [^2]: FF 2007 5639
 [^3]: FF 2007 5661
 [^4]: RS 700
-[^5]: RS 822.11
-[^6]: DCF del 28 ott. 2009 (RU 2009 6287).
+[^5]: RS 818.32
+[^6]: Nuovo testo giusta l’all. 3 n. 3 della L del 1° ott. 2021 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 457; FF 2019 837).
+[^7]: Introdotto dall’all. 3 n. 3 della L del 1° ott. 2021 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 457; FF 2019 837).
+[^8]: Introdotto dall’all. 3 n. 3 della L del 1° ott. 2021 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 457; FF 2019 837).
+[^9]: RS 822.11
+[^10]: DCF del 28 ott. 2009.
