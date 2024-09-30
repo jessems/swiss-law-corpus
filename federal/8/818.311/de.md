@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/767"
 title: "Verordnung vom 28. Oktober 2009 zum Schutz vor Passivrauchen (Passivrauchschutzverordnung, PaRV)"
 short: "PaRV"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/767/20100501/de/xml/fedlex-data-admin-ch-eli-cc-2009-767-20100501-de-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/767/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2009-767-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,29 +16,33 @@ Verordnung<br>zum Schutz vor Passivrauchen
 
 (Passivrauchschutzverordnung, PaRV<sup>[^1]</sup>)
 
-vom 28. Oktober 2009 (Stand am 1. Mai 2010)
+vom 28. Oktober 2009 (Stand am 1. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 2 Absatz 3 und 6 Absatz 1 des Bundesgesetzes<br>vom 3. Oktober 2008[^2] zum Schutz vor Passivrauchen,
+gestützt auf die Artikel 2 Absätze 3, 5 und 6 Absatz 1 des Bundesgesetzes vom 3. Oktober 2008[^2] zum Schutz vor Passivrauchen,[^3]
 
 verordnet:
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 1 Geltungsbereich
+###### Art. 1[^4] Geltungsbereich
 
 Diese Verordnung regelt:
 
-- a. das Rauchverbot in geschlossenen Räumen, die öffentlich zugänglich sind oder mehreren Personen als Arbeitsplatz dienen;
+- a.
+  das Verbot, in geschlossenen Räumen, die öffentlich zugänglich sind oder mehreren Personen als Arbeitsplatz dienen:
+  - 1. Tabakprodukte nach Artikel 3 Buchstabe a des Tabakproduktegesetzes vom 1. Oktober 2021[^5] (TabPG) zu rauchen, einschliesslich der Produkte ohne Tabak für Wasserpfeifen, die ihnen nach Artikel 3 Absatz 3 der Tabakprodukteverordnung vom 28. August 2024[^6] (TabPV) gleichgestellt sind,
+  - 2. Tabakprodukte zum Erhitzen nach Artikel 3 Buchstabe c TabPG, einschliesslich pflanzlicher Produkte zum Erhitzen, die ihnen nach Artikel 3 Absatz 1 TabPV gleichgestellt sind, sowie elektronische Zigaretten nach Artikel 3 Buchstabe f TabPG zu verwenden;
 - b. die Anforderungen an Raucherräume und an deren Belüftung;
 - c. die Anforderungen an Raucherlokale und an deren Belüftung;
 - d. die Voraussetzungen für die Beschäftigung von Arbeitnehmerinnen oder Arbeitnehmern in Raucherräumen und Raucherlokalen;
-- e. die Ausnahmen vom Rauchverbot für Zwangsaufenthaltsorte und Einrichtungen, die dem dauernden Verbleib oder einem längeren Aufenthalt dienen.
+- d<sup>bis</sup>. die Anforderungen an Zonen zur Degustation von Produkten nach Buchstabe a Ziffer 2 in spezialisierten Verkaufsgeschäften;
+- e. die Ausnahmen vom Rauchverbot und vom Verbot zur Verwendung von Produkten nach Buchstabe a Ziffer 2 für Zwangsaufenthaltsorte und Einrichtungen, die dem dauernden Verbleib oder einem längeren Aufenthalt dienen.
 
-###### Art. 2 Rauchverbot
+###### Art. 2 Rauchverbot und Verbot der Verwendung von Produkten zum Erhitzen und von elektronischen Zigaretten[^7]
 
-<sup>1</sup> Rauchen ist unter Vorbehalt der Artikel 4–7 untersagt in geschlossenen Räumen, die öffentlich zugänglich sind oder mehreren Personen als Arbeitsplatz dienen.
+<sup>1</sup> Das Rauchen und die Verwendung von Produkten nach Artikel 1 Buchstabe a Ziffer 2 ist unter Vorbehalt der Artikel 4–7 untersagt in geschlossenen Räumen, die öffentlich zugänglich sind oder mehreren Personen als Arbeitsplatz dienen.[^8]
 
 <sup>2</sup> Als Arbeitsplatz mehrerer Personen gilt jeder Ort, an dem sich mehrere Arbeitnehmerinnen oder Arbeitnehmer dauernd oder vorübergehend zur Ausführung der ihnen zugewiesenen Arbeit aufhalten müssen.
 
@@ -84,7 +88,7 @@ Ein Restaurationsbetrieb wird von der zuständigen kantonalen Behörde auf Gesuc
 Nicht als Raucherlokal dürfen geführt werden:
 
 - a. Räumlichkeiten oder Betriebe, die hauptsächlich der Verpflegung am Arbeitsplatz dienen wie Personalrestaurants oder Kantinen;
-- b. Betriebe, deren Haupttätigkeit nicht im Gastgewerbebereich liegt; ausgenommen sind nichtlandwirtschaftliche Nebenbetriebe nach Artikel 24*b* des Raumplanungsgesetzes vom 22. Juni 1979[^3].
+- b. Betriebe, deren Haupttätigkeit nicht im Gastgewerbebereich liegt; ausgenommen sind nichtlandwirtschaftliche Nebenbetriebe nach Artikel 24*b* des Raumplanungsgesetzes vom 22. Juni 1979[^9].
 
 ###### Art. 6 Beschäftigung von Arbeitnehmerinnen oder Arbeitnehmern in Raucherräumen und Raucherlokalen
 
@@ -92,7 +96,28 @@ Nicht als Raucherlokal dürfen geführt werden:
 
 <sup>2</sup> Arbeitnehmerinnen und Arbeitnehmer dürfen in Raucherräumen zum Testen von Tabakprodukten beschäftigt werden, sofern sie einer solchen Tätigkeit schriftlich zugestimmt haben.
 
-<sup>3</sup> Für schwangere Frauen, stillende Mütter und Jugendliche unter 18 Jahren gelten die Sonderschutzvorschriften des Arbeitsgesetzes vom 13. März 1964[^4] und seiner Ausführungsbestimmungen.
+<sup>3</sup> Für schwangere Frauen, stillende Mütter und Jugendliche unter 18 Jahren gelten die Sonderschutzvorschriften des Arbeitsgesetzes vom 13. März 1964[^10] und seiner Ausführungsbestimmungen.
+
+# 2a. Abschnitt :[^11]<br>Zonen zur Degustation von Produkten zum Erhitzen und elektronischen Zigaretten in spezialisierten Verkaufsgeschäften
+
+###### Art. 6a Degustation von Produkten
+
+<sup>1</sup> Spezialisierte Verkaufsgeschäfte können eine Zone zur Degustation von Produkten nach Artikel 1 Buchstabe a Ziffer 2 einrichten.
+
+<sup>2</sup> Als spezialisierte Verkaufsgeschäfte nach Absatz 1 gelten Geschäfte, die hauptsächlich die in Artikel 3 Buchstaben a–f TabPG aufgeführten Produkte anbieten.
+
+###### Art. 6b Anforderungen an die Degustationszone
+
+Die Degustationszone muss folgende Anforderungen erfüllen:
+
+- a. Sie muss mit einer ausreichenden Belüftung ausgestattet sein.
+- b. Sie muss klar als solche gekennzeichnet sein.
+- c. Sie muss sich am Rande des Hauptverkaufsbereichs befinden.
+- d. Ihre Fläche macht nicht mehr als einen Drittel der gesamten Verkaufsfläche des Geschäfts aus.
+
+###### Art. 6c Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern
+
+Artikel 6 gilt sinngemäss für Angestellte von spezialisierten Verkaufsgeschäften mit einer Degustationszone.
 
 # 3. Abschnitt: Spezielle Einrichtungen
 
@@ -100,19 +125,19 @@ Nicht als Raucherlokal dürfen geführt werden:
 
 <sup>1</sup>
 
-Der Betreiber oder die Betreiberin oder die für die Hausordnung verantwortliche Person kann vorsehen, dass geraucht werden darf in Zimmern:
+Der Betreiber oder die Betreiberin oder die für die Hausordnung verantwortliche Person kann vorsehen, dass das Rauchen und die Verwendung von Produkten nach Artikel 1 Buchstabe a Ziffer 2 erlaubt sind in Zimmern:[^12]
 
 - a. von Einrichtungen des Straf- und Massnahmenvollzugs oder vergleichbaren Einrichtungen;
 - b. von Alters- und Pflegeheimen oder vergleichbaren Einrichtungen;
 - c. von Hotels oder anderen Beherbergungsstätten.
 
-<sup>2</sup> Personen, die sich in einer Einrichtung nach Absatz 1 Buchstabe a oder b befinden, können verlangen, in einem Zimmer mit Rauchverbot untergebracht zu werden.
+<sup>2</sup> Personen, die sich in einer Einrichtung nach Absatz 1 Buchstabe a oder b befinden, können verlangen, in einem Zimmer mit Rauchverbot oder ohne Emissionen von Produkten nach Artikel 1 Buchstabe a Ziffer 2 untergebracht zu werden.[^13]
 
 # 4. Abschnitt: Schlussbestimmungen
 
 ###### Art. 8 Änderung bisherigen Rechts
 
-...[^5]
+…[^14]
 
 ###### Art. 9 Inkrafttreten
 
@@ -120,6 +145,15 @@ Diese Verordnung tritt am 1. Mai 2010 in Kraft.
 
 [^1]: Die Abkürzung wurde in Anwendung von Art. 16 Abs. 1 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 [^2]: SR 818.31
-[^3]: SR 700
-[^4]: SR 822.11
-[^5]: Die Änderung kann unter AS 2009 6289 konsultiert werden.
+[^3]: Fassung gemäss Anhang 4 Ziff. II 7 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^4]: Fassung gemäss Anhang 4 Ziff. II 7 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^5]: SR 818.32
+[^6]: SR 818.321
+[^7]: Fassung gemäss Anhang 4 Ziff. II 7 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^8]: Fassung gemäss Anhang 4 Ziff. II 7 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^9]: SR 700
+[^10]: SR 822.11
+[^11]: Eingefügt durch Anhang 4 Ziff. II 7 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^12]: Fassung gemäss Anhang 4 Ziff. II 7 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^13]: Fassung gemäss Anhang 4 Ziff. II 7 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^14]: Die Änderung kann unter AS 2009 6289 konsultiert werden.
