@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordonnance du DFJP du 15 novembre 2017 sur la mise en uvre de la surveillance de la correspondance par poste et télécommunication (OME-SCPT)"
 short: "OME-SCPT"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-35-20240101-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-35-20241001-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFJP<br>sur la mise en œuvre de la surveillance<br>de la correspo
 
 (OME-SCPT)
 
-du 15 novembre 2017 (État le 1<sup>er</sup> janvier 2024)
+du 15 novembre 2017 (État le 1<sup>er</sup> octobre 2024)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -109,7 +109,7 @@ Les parties concernées éliminent en étroite coopération les dérangements af
 
 <sup>2</sup> La transmission de données selon l’art. 16, let. b, OSCPT consiste en la communication en continu des données selon les ch. 1 à 4 de ladite disposition, sans interrompre le processus de distribution de l’envoi postal concerné.
 
-<sup>2</sup> <sup>bis</sup> Le Service SCPT transmet au fournisseur de services postaux le mandat d’exécution d’une surveillance en temps réel dans un délai d’une heure suivant la réception de l’ordre.[^6]
+<sup>2bis</sup> Le Service SCPT transmet au fournisseur de services postaux le mandat d’exécution d’une surveillance en temps réel dans un délai d’une heure suivant la réception de l’ordre.[^6]
 
 <sup>3</sup> Le fournisseur de services postaux dispose d’un jour ouvré suivant la réception du mandat pour mettre en place les surveillances en temps réel selon l’art. 16, let. a et b, OSCPT. La surveillance se poursuit aussi longtemps qu’elle n’est pas levée.
 
@@ -310,7 +310,7 @@ Annexe 1
 
 (art. 7, al. 3, let. a, 26 et 27*a*)
 
-# Prescriptions techniques relatives aux interfaces <br>pour la mise en œuvre de la surveillance de la correspondance par poste et télécommunications (version 3.0)<sup>[^19]</sup>
+# Prescriptions techniques relatives aux interfaces pour la mise en œuvre de la surveillance de la correspondance par poste et télécommunication (version 3.1)<sup>[^19]</sup>
 
 Annexe 2
 
@@ -336,5 +336,5 @@ Annexe 2
 [^16]: Nouvelle expression selon le ch. I de l’O du DFJP du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 686). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^17]: Erratum du 4 déc. 2023 (RO 2023 730).
 [^18]: Introduit par le ch. I de l’O du DFJP du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 302).
-[^19]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/686 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^19]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante https://fedlex.data.admin.ch/eli/oc/2024/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^20]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/686 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordinanza del DFGP del 15 novembre 2017 sull'esecuzione della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OE-SCPT)"
 short: "OE-SCPT"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20240101-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20241001-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>sull’esecuzione della sorveglianza della corrispondenza 
 
 (OE-SCPT)
 
-del 15 novembre 2017 (Stato 1° gennaio 2024)
+del 15 novembre 2017 (Stato 1° ottobre 2024)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -310,7 +310,7 @@ Allegato 1
 
 (art. 7 cpv. 3 lett. a, 26 e 27*a*)
 
-# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 3.0)[^19]
+# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 3.1)<sup>[^19]</sup>
 
 Allegato 2
 
@@ -336,5 +336,5 @@ Allegato 2
 [^16]: Nuova espr. giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
 [^17]: La correzione del 4 dic. 2023 concerne soltanto il testo francese (RU 2023 730).
 [^18]: Introdotto dal n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
-[^19]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/686 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^19]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^20]: Il testo del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/686 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
