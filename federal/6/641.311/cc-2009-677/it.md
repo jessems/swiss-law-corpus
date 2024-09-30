@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordinanza del 14 ottobre 2009 sull'imposizione del tabacco (OImT)"
 short: "OImT"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-677-20220101-it-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2009-677-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposizione del tabacco
 
 (OImT)
 
-del 14 ottobre 2009 (Stato 1° gennaio 2022)
+del 14 ottobre 2009 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -75,8 +75,8 @@ Per «tabacco trinciato fine» s’intende il tabacco da fumo contenente:
 
 Non sono considerati prodotti di sostituzione:
 
-- a. le sigarette elettroniche basate sul principio della vaporizzazione o dell’atomizzazione, nonché i loro componenti;
-- b. i prodotti per la disassuefazione dal fumo registrati da Swissmedic.[^5]
+- a.[^5] ...
+- b. i prodotti per la disassuefazione dal fumo registrati da Swissmedic.[^6]
 
 ###### Art. 4 Imballaggi d’assortimenti e imballaggi speciali (art. 10 cpv. 2 LImT)
 
@@ -117,10 +117,10 @@ Il peso medio:
 
 <sup>1</sup>
 
-I fabbricanti di tabacchi manufatti e i gestori di depositi fiscali autorizzati (gestori) devono dichiarare alla Direzione generale delle dogane, entro il giorno 8 del mese, i tabacchi manufatti che nel corso del mese precedente sono stati:[^6]
+I fabbricanti di tabacchi manufatti e i gestori di depositi fiscali autorizzati (gestori) devono dichiarare alla Direzione generale delle dogane, entro il giorno 8 del mese, i tabacchi manufatti che nel corso del mese precedente sono stati:[^7]
 
 - a. preparati per essere pronti al consumo;
-- b.[^7] immessi in consumo all’uscita da un deposito fiscale autorizzato; oppure
+- b.[^8] immessi in consumo all’uscita da un deposito fiscale autorizzato; oppure
 - c. impiegati in un deposito fiscale autorizzato.
 
 <sup>2</sup> Se la dichiarazione fiscale non coincide con i giustificativi, non è compilata secondo le prescrizioni o contiene indicazioni insufficienti o equivoche, la Direzione generale delle dogane la restituisce alla persona che l’ha compilata affinché la completi.
@@ -151,7 +151,7 @@ La dichiarazione d’esportazione per tabacchi manufatti, per i quali viene rich
 
 Il contribuente deve presentare le domande di rimborso dell’imposta conformemente all’articolo 24 capoverso 1 LImT alla Direzione generale delle dogane utilizzando il modulo ufficiale e rispettando i seguenti termini:
 
-- a.[^8] per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1<sup>bis</sup> della legge del 18 marzo 2005[^9] sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^10], entro un anno dall’imposizione all’esportazione;
+- a.[^9] per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1<sup>bis</sup> della legge del 18 marzo 2005[^10] sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^11], entro un anno dall’imposizione all’esportazione;
 - b. per i tabacchi manufatti rimasti presso il fabbricante o l’importatore oppure ritirati dal mercato dal fabbricante, dall’importatore o dal gestore di un deposito fiscale autorizzato, entro due anni dal versamento dell’imposta;
 - c. per i tabacchi manufatti per i quali è provato che sono stati distrutti o resi inutilizzabili, accidentalmente o per forza maggiore, nell’azienda del fabbricante o dell’importatore, entro 30 giorni dalla determinazione del danno.
 
@@ -335,11 +335,11 @@ La procedura termina:
 
 <sup>2</sup> La Direzione generale delle dogane può inoltre imporre l’obbligo di notifica anche al depositario.
 
-###### Art. 29[^11] Depositi doganali aperti (art. 16 cpv. 4 LImT)
+###### Art. 29[^12] Depositi doganali aperti (art. 16 cpv. 4 LImT)
 
 <sup>1</sup> La lavorazione e la gestione di tabacchi manufatti in un deposito doganale aperto devono essere previamente notificate per scritto alla Direzione generale delle dogane.
 
-<sup>2</sup> Il depositario o il depositante deve tenere un inventario dei tabacchi manufatti che si trovano in un deposito doganale aperto. Questo inventario si fonda sull’articolo 184 dell’ordinanza del 1° novembre 2006[^12] sulle dogane. In singoli casi l’UDSC può esigere il rilevamento di ulteriori indicazioni, se necessario per il controllo della merce immagazzinata..
+<sup>2</sup> Il depositario o il depositante deve tenere un inventario dei tabacchi manufatti che si trovano in un deposito doganale aperto. Questo inventario si fonda sull’articolo 184 dell’ordinanza del 1° novembre 2006[^13] sulle dogane. In singoli casi l’UDSC può esigere il rilevamento di ulteriori indicazioni, se necessario per il controllo della merce immagazzinata..
 
 ###### Art. 30 Trattamenti non ammessi di tabacchi manufatti (art. 16 cpv. 4 LImT)
 
@@ -429,7 +429,7 @@ Al termine dell’annata di raccolta, la SOTA deve trasmettere alla Direzione ge
 
 ###### Art. 40 Emolumenti
 
-La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 2007[^13] sugli emolumenti dell’UDSC.
+La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 2007[^14] sugli emolumenti dell’UDSC.
 
 ###### Art. 41 Eccezioni all’obbligo di pagamento dell’interesse di mora (art. 20 cpv. 3 LImT)
 
@@ -447,11 +447,11 @@ Per le proprie spese l’UDSC riceve un’indennità pari al 2,5 per cento delle
 
 ###### Art. 43 Abrogazione del diritto vigente
 
-L’ordinanza del 15 dicembre 1969[^14] sull’imposizione del tabacco è abrogata.
+L’ordinanza del 15 dicembre 1969[^15] sull’imposizione del tabacco è abrogata.
 
 ###### Art. 44 Modifica del diritto vigente
 
-...[^15]
+...[^16]
 
 ###### Art. 45 Disposizioni transitorie (art. 11 cpv. 3 LImT)
 
@@ -464,17 +464,18 @@ L’ordinanza del 15 dicembre 1969[^14] sull’imposizione del tabacco è abroga
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
 [^1]: RS 641.31
-[^2]: RS 632.10, all. Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue mod. non sono pubblicate nella RU. Il testo può essere consultato su Internet all’indirizzo www.dogana.admin.ch Le mod. saranno parimenti riprese nella tariffa doganale, consultabile su Internet all’indirizzo www.tares.ch
+[^2]: RS 632.10, all. Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue mod. non sono pubblicate nella RU. Il testo può essere consultato su Internet all’indirizzo www.bazg.admin.ch Le mod. saranno parimenti riprese nella tariffa doganale, consultabile su Internet all’indirizzo www.tares.ch
 [^3]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
 [^4]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° mag. 2015 (RU 2015 1249).
-[^5]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1477).
-[^6]: Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2779).
-[^7]: Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1477).
-[^8]: Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1751).
-[^9]: RS 631.0
-[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022. Di detta mod. è tenuto conto in tutto il testo.
-[^11]: Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2779).
-[^12]: RS 631.01
-[^13]: RS 631.035
-[^14]: [RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
-[^15]: Le mod. possono essere consultate alla RU 2009 5577.
+[^5]: Abrogata dall’all. 4 n. II 3 dell’O del 28 ago. 2024 sui prodotti del tabacco, con effetto dal 1° ott. 2024 (RU 2024 491).
+[^6]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1477).
+[^7]: Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2779).
+[^8]: Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1477).
+[^9]: Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1751).
+[^10]: RS 631.0
+[^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022. Di detta mod. è tenuto conto in tutto il testo.
+[^12]: Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2779).
+[^13]: RS 631.01
+[^14]: RS 631.035
+[^15]: [RU 1969 1286; 1974 1021 art. 4 cpv. 1; 1987 2321; 1993 331 n. I 5; 1996 590; 1997 376; 2003 2465; 2007 1469 all. 4 n. 25; 2008 3159].
+[^16]: Le mod. possono essere consultate alla RU 2009 5577.
