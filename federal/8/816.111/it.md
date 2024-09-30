@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20240601-it-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20241001-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulla cartella informatizzata del paziente
 
 (OCIP-DFI)
 
-del 22 marzo 2017 (Stato 1° giugno 2024)
+del 22 marzo 2017 (Stato 1° ottobre 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -301,17 +301,17 @@ Allegato 9
 # Metadati per il servizio di ricerca di dati delle strutture sanitarie e dei professionisti della salute[^25]
 
 [^1]: RS 816.11
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
-[^5]: Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
-[^6]: Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
-[^7]: Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
+[^5]: Introdotto dalla cifra I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
+[^6]: Introdotto dalla cifra I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
+[^7]: Introdotto dalla cifra I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
 [^8]: RS 431.903
-[^9]: Introdotto dal n. I dell’O del DFI del 28 ott. 2022, in vigore dal 1° dic. 2022 (RU 2022 657).
-[^10]: Introdotto dal n. I dell’O del DFI del 4 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 221).
-[^11]: Introdotto dal n. I dell’O del DFI del 24 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 194).
-[^12]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^9]: Introdotto dalla cifra I dell’O del DFI del 28 ott. 2022, in vigore dal 1° dic. 2022 (RU 2022 657).
+[^10]: Introdotto dalla cifra I dell’O del DFI del 4 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 221).
+[^11]: Introdotto dalla cifra I dell’O del DFI del 24 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 194).
+[^12]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/460 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^13]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^14]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^15]: Integrating the Healthcare Enterprise.

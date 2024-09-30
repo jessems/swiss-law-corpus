@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Verordnung des EDI vom 22. März 2017 über das elektronische Patientendossier (EPDV-EDI)"
 short: "EPDV-EDI"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2017-205-20240601-de-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2017-205-20241001-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über das elektronische Patientendossier
 
 (EPDV-EDI)
 
-vom 22. März 2017 (Stand am 1. Juni 2024)
+vom 22. März 2017 (Stand am 1. Oktober 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -311,7 +311,7 @@ Anhang 9
 [^9]: Eingefügt durch Ziff. I der V des EDI vom 28. Okt. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 657).
 [^10]: Eingefügt durch Ziff. I der V des EDI vom 4. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 221).
 [^11]: Eingefügt durch Ziff. I der V des EDI vom 24. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 194).
-[^12]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^12]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/460 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^13]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^14]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^15]: Integrating the Healthcare Enterprise.
