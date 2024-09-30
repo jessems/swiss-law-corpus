@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "654.11"
 title: "Vollzugsverordnung zum Schifffahrtsgesetz"
 lang: "de"
-version: "2018-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/654.11/versions/758/show_as_json"
+version: "2024-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/654.11/versions/1301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12470"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Schifffahrtsgesetz
 
 (Schifffahrtsverordnung)
 
-vom 16.05.2000 (Stand 01.03.2018)
+vom 16.05.2000 (Stand 01.10.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 - 1. die Bewilligung von Startgassen und Wasserflächen in den Uferzonen für das Wasserskifahren (Art. 54 Abs. 2 Verordnung über die Schifffahrt auf schweizerischen Gewässern, Binnenschifffahrtsverordnung, BSV)[^2];
 - 2. die Bezeichnung der für das Fahren mit Drachensegelbrettern freigegebenen Wasserflächen (Art. 54 Abs. 2<sup>bis</sup> BSV);
-- 3. die Verleihung oder die Bewilligung für die Erstellung von Hafenanlagen, Bootssteganlagen, Bootshäusern, Bojen, Wasserungs- und Anlegestellen sowie anderen Bootsstandplätzen (Art. 8 Abs. 1 des Bundesgesetzes über die Binnenschifffahrt, BSG[^3] und Art. 160 Abs. 1 BSV) gemäss den Bestimmungen der Wasserrechtsgesetzgebung[^4].
+- 3. \* die Verleihung oder die Bewilligung für die Erstellung von Hafenanlagen, Bootssteganlagen, Bootshäusern, Bojen, Wasserungs- und Anlegestellen sowie anderen Bootsstandplätzen (Art. 8 Abs. 1 des Bundesgesetzes über die Binnenschifffahrt, BSG[^3] und Art. 160 Abs. 1 BSV) gemäss den Bestimmungen der Gewässergesetzgebung[^4].
 
 ###### § 2 Direktion
 
@@ -184,6 +184,7 @@ A 2000, 811
 | 18.11.2008 | 01.01.2009 | § 11 Abs. 2 | geändert | A 2008, 2313 |
 | 18.11.2008 | 01.01.2009 | § 11 Abs. 3 | geändert | A 2008, 2313 |
 | 12.12.2017 | 01.03.2018 | § 13 | aufgehoben | A 2018, 16 |
+| 27.08.2024 | 01.10.2024 | § 1 Abs. 1, 3. | geändert | 2024-024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -191,6 +192,7 @@ A 2000, 811
 |---|---|---|---|---|
 | Erlass | 16.05.2000 | 01.08.2000 | Erstfassung | A 2000, 811 |
 | § 1 | 18.11.2008 | 01.01.2009 | totalrevidiert | A 2008, 2313 |
+| § 1 Abs. 1, 3. | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
 | § 2 Abs. 1 | 18.11.2008 | 01.01.2009 | geändert | A 2008, 2313 |
 | § 2 Abs. 1, 5. | 18.11.2008 | 01.01.2009 | geändert | A 2008, 2313 |
 | § 3 | 18.11.2008 | 01.01.2009 | totalrevidiert | A 2008, 2313 |
@@ -206,7 +208,7 @@ A 2000, 811
 [^1]: NG 654.1
 [^2]: SR 747.201.1
 [^3]: SR 747.201
-[^4]: NG 631
+[^4]: NG 631.1
 [^5]: SR 747.201
 [^6]: SR 747.201.1
 [^7]: SR 741.01
