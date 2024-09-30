@@ -4,8 +4,8 @@ sr: "412.101.221.64"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/645"
 title: "Ordonnance du SEFRI du 17 août 2011 sur la formation professionnelle initiale de papetière/papetier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-645-20240401-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-645-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de papetière/papetier<br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 17 août 2011 (État le 1<sup>er</sup> avril 2024)
+du 17 août 2011 (État le 1<sup>er</sup> octobre 2024)
 
 | 33004 | Papetière CFC/Papetier CFC Papiertechnologin EFZ/Papiertechnologe EFZ Cartaia AFC/Cartaio AFC |
 |---|---|
@@ -50,7 +50,9 @@ Les papetiers de niveau CFC maîtrisent notamment les activités suivantes et se
 Elle est régie par:
 
 - a. la *Verordnung des deutschen Bundesministeriums für Wirtschaft und Technologie**vom 20. April 2010**über die Berufsausbildung**zum Papiertechnologen/zur Papiertechnologin*[^7], y compris le *Ausbildungsrahmenplan für die Berufsausbildung zum Papiertechnologen/zur Papiertechnologin*;
-- b. le *Rahmenlehrplan der Kultusministerkonferenz vom 25. März 2010 für den Ausbildungsberuf Papiertechnologe/Papiertechnologin*[^8].
+- b.[^8] la *Erste* *Verordnung des deutschen Bundesministeriums für Wirtschaft und Technologie vom 19. Oktober 2010 zur Änderung der Verordnung über die Berufsausbildung zum Papiertechnologen/zur Papiertechnologin*[^9];
+- c.[^10] la *Zweite Verordnung des deutschen Bundesministeriums für Wirtschaft und Energie vom 5. Juli 2019 zur Änderung der Verordnung über die Berufs**ausbildung zum Papiertechnologen/zur Papiertechnologin*[^11];
+- d.[^12] le *Rahmenlehrplan* *der Kultusministerkonferenz vom 25. März 2010 für den Ausbildungsberuf Papiertechnologe/Papiertechnologin*[^13].
 
 <sup>3</sup> Les cantons intéressés concluent un contrat de prestations avec l’école visée à l’al. 1.
 
@@ -60,13 +62,13 @@ Elle est régie par:
 
 ###### Art. 4
 
-<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont régis par la *Verordnung* et le *Rahmenlehrplan* visés à l’art. 3, al. 2.
+<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont régis par les *Verordnungen* et le *Rahmenlehrplan* visés à l’art. 3, al. 2.[^14]
 
 <sup>2</sup> Ils s’appliquent à tous les lieux de formation.
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^9]
+###### Art. 5[^15]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -74,9 +76,9 @@ Elle est régie par:
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^10], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1, OLT 5[^16], il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation[^17].[^18]
 
-<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.[^19]
 
 # Section 4 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -133,15 +135,15 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
   - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des papetiers CFC, et
   - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 12).
 
-###### Art. 11 Objet des procédures de qualification
+###### Art. 11[^20] Objet des procédures de qualification
 
-Les procédures de qualification visent à démontrer que les compétences opérationnelles mentionnées dans la *Ausbildungsordnung* ont été acquises.
+Les procédures de qualification visent à démontrer que les compétences opérationnelles mentionnées dans les *Verordnungen*visées à l’art. 3, al. 2, let. a à c, ont été acquises.
 
 ###### Art. 12 Organisation de la procédure de qualification avec examen final
 
 <sup>1</sup> L’examen final est organisé par une commission d’examen instituée par la Chambre de commerce et d’industrie de Karlsruhe (Allemagne).
 
-<sup>2</sup> Les modalités de l’examen final sont régies par la *Verordnung* visée à l’art. 3, al. 2, let. a.
+<sup>2</sup> Les modalités de l’examen final sont régies par les *Verordnungen* visées à l’art. 3, al. 2, let. a à c.[^21]
 
 <sup>3</sup> L’évaluation est réalisée selon le système de notes allemand. Les notes obtenues ne sont pas converties en notes correspondant au système suisse.
 
@@ -157,22 +159,35 @@ La répétition de la procédure de qualification est régie par l’art. 33 OFP
 
 <sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «papetière CFC»/«papetier CFC».
 
-# Section 8 Commission pour le développement professionnel et la qualité de la formation des papetiers CFC
+# Section 8[^22] Commission suisse pour le développement de la profession et la qualité de la formation des papetiers CFC
 
 ###### Art. 15
 
 <sup>1</sup>
 
-La Commission pour le développement professionnel et la qualité de la formation des papetiers CFC (commission) comprend:
+La Commission suisse pour le développement de la profession et la qualité de la formation des papetiers CFC (commission) comprend:
 
-- a. au total trois à cinq représentants de l’Association de l’industrie suisse de la cellulose, du papier et du carton (ZPK) et de l’Association patronale suisse des fabricants de papier (ASPI);
-- b. un représentant par organisation d’employés conformément à la convention collective de travail;
-- c. au moins un représentant de l’école professionnelle compétente;
-- d. au moins un représentant de la Confédération et au moins un représentant des cantons.
+- a. 3 à 5 représentants de l’Association suisse des fabricants de papier, carton et film plastique (SPKF);
+- b. 1 représentant par organisation d’employés conformément à la convention collective de travail;
+- c. 1 représentant de l’école professionnelle;
+- d. au moins 1 représentant de la Confédération et au moins 1 représentant des cantons.
 
-<sup>2</sup> La commission s’auto-constitue.
+<sup>2</sup>
 
-<sup>3</sup> Elle propose au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI.
+La composition de la commission doit également:
+
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques.
+
+<sup>3</sup> La commission se constitue elle-même.
+
+<sup>4</sup>
+
+Elle est notamment chargée des tâches suivantes:
+
+- a. examiner la présente ordonnance et le plan de formation[^23] au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
+- c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues.
 
 # Section 9 Dispositions finales
 
@@ -180,9 +195,9 @@ La Commission pour le développement professionnel et la qualité de la formatio
 
 Sont abrogés:
 
-- a. le règlement du 14 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis germanophones)[^11];
-- b. le règlement du 6 avril 1989 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis francophones et pour les apprentis italophones)[^12];
-- c. le programme d’enseignement professionnel du 6 avril 1989 pour les apprentis papetiers (règlement pour les apprentis francophones et pour les apprentis italophones)[^13].
+- a. le règlement du 14 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis germanophones)[^24];
+- b. le règlement du 6 avril 1989 concernant l’apprentissage et l’examen de fin d’apprentissage de papetier (règlement pour les apprentis francophones et pour les apprentis italophones)[^25];
+- c. le programme d’enseignement professionnel du 6 avril 1989 pour les apprentis papetiers (règlement pour les apprentis francophones et pour les apprentis italophones)[^26].
 
 ###### Art. 17 Dispositions transitoires
 
@@ -203,9 +218,22 @@ Sont abrogés:
 [^5]: RS 822.115
 [^6]: Nouvelle teneur selon le ch. I 117 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Bundesgesetzblatt 2010 I 17 vom 28. April 2010; cette Verordnung peut être téléchargée sur le site www.bibb.de.
-[^8]: Le Rahmenlehrplan peut être téléchargé sur le site www.bibb.de.
-[^9]: Nouvelle teneur selon le ch. II 117 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^11]: FF 2002 4355
-[^12]: FF 1989 II 1242
-[^13]: FF 1989 II 1242
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^9]: Bundesgesetzblatt Jahrgang 2010 Teil I Nr. 52, ausgegeben zu Bonn am 27. Oktober 2010; cette Verordnung peut être téléchargée gratuitement sur www.bibb.de > Die Themen > Berufe > Berufesuche > Papiertechnologe/Papiertechnologin (IH).
+[^10]: Introduite par le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^11]: Bundesgesetzblatt Jahrgang 2019 Teil I Nr. 25, ausgegeben zu Bonn am 11. Juli 2019; cette Verordnung peut être téléchargée gratuitement sur www.bibb.de > Die Themen > Berufe > Berufesuche > Papiertechnologe/Papiertechnologin (IH).
+[^12]: Introduite par le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^13]: Le Rahmenlehrplan peut être téléchargé gratuitement sur www.bibb.de > Die Themen > Berufe > Berufesuche > Papiertechnologe/Papiertechnologin (IH).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^15]: Nouvelle teneur selon le ch. II 117 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^16]: RS 822.115
+[^17]: Le plan de formation de l’Association suisse des fabricants de papier, carton et film plastique (SPKF) du 6 août 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 6 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 448).
+[^23]: Le plan de formation de l’Association suisse des fabricants de papier, carton et film plastique (SPKF) du 6 août 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^24]: FF 2002 4355
+[^25]: FF 1989 II 1242
+[^26]: FF 1989 II 1242
