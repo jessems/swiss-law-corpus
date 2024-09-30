@@ -4,8 +4,8 @@ sr: "818.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/766"
 title: "Loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif"
 lang: "fr"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/766/20100501/fr/xml/fedlex-data-admin-ch-eli-cc-2009-766-20100501-fr-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/766/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2009-766-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale<br>sur la protection contre le tabagisme passif
 
-du 3 octobre 2008 (État le 1<sup>er</sup> mai 2010)
+du 3 octobre 2008 (État le 1<sup>er</sup> octobre 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -44,11 +44,20 @@ Sont notamment considérés comme des espaces accessibles au public:
 
 ###### Art. 2 Interdiction de fumer
 
-<sup>1</sup> Il est interdit de fumer dans les espaces définis à l’art. 1, al. 1 et 2.
+<sup>1</sup>
+
+Dans les espaces définis à l’art. 1, al. 1 et 2, il est interdit:
+
+- a. de fumer des produits du tabac au sens de l’art. 3, let. a, de la loi du 1<sup>er</sup> octobre 2021 sur les produits du tabac (LPTab)[^5];
+- b. d’utiliser des produits du tabac à chauffer ainsi que des cigarettes électroniques au sens de l’art. 3, let. c et f, LPTab.[^6]
 
 <sup>2</sup> L’exploitant ou la personne responsable du règlement de maison peut autoriser à fumer dans des locaux spécialement aménagés dans lesquels aucun employé ne travaille, pour autant qu’ils soient isolés des autres espaces, désignés comme tels et dotés d’une ventilation adéquate. A titre exceptionnel et sous réserve de leur accord explicite, des employés peuvent travailler dans les locaux fumeurs des établissements d’hôtellerie ou de restauration. Un tel accord doit faire partie intégrante du contrat de travail.
 
 <sup>3</sup> Le Conseil fédéral édicte des dispositions spéciales relatives à la conception des locaux fumeurs et aux exigences concernant la ventilation. Il règle également la situation dans les établissements de détention ainsi que dans les établissements de séjour permanent ou prolongé.
+
+<sup>4</sup> L’usage de la cigarette électronique et des produits du tabac à chauffer peut être autorisé dans des zones déterminées des magasins de vente spécialisés.[^7]
+
+<sup>5</sup> Le Conseil fédéral règle les modalités.[^8]
 
 ###### Art. 3 Etablissements fumeurs
 
@@ -74,7 +83,7 @@ Est puni d’une amende de 1000 francs au plus quiconque, intentionnellement ou 
 
 <sup>2</sup> La poursuite pénale incombe aux cantons.
 
-<sup>3</sup> L’application des art. 59 à 62 de la loi du 13 mars 1964 sur le travail[^5] n’exclut pas l’application de l’al. 1, sauf s’il s’agit de punir des infractions relatives à la protection de la santé des employés.
+<sup>3</sup> L’application des art. 59 à 62 de la loi du 13 mars 1964 sur le travail[^9] n’exclut pas l’application de l’al. 1, sauf s’il s’agit de punir des infractions relatives à la protection de la santé des employés.
 
 ###### Art. 6 Exécution
 
@@ -88,11 +97,15 @@ Est puni d’une amende de 1000 francs au plus quiconque, intentionnellement ou 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mai 2010[^6]
+Date de l’entrée en vigueur: 1<sup>er</sup> mai 2010[^10]
 
 [^1]: RS 101
 [^2]: FF 2007 5853
 [^3]: FF 2007 5877
 [^4]: RS 700
-[^5]: RS 822.11
-[^6]: ACF du 28 oct. 2009 (RO 2009 6287).
+[^5]: RS 818.32
+[^6]: Nouvelle teneur selon l’annexe 3 ch. 3 de la L du 1er oct. 2021 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 457; FF 2019 899).
+[^7]: Introduit par l’annexe 3 ch. 3 de la L du 1er oct. 2021 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 457; FF 2019 899).
+[^8]: Introduit par l’annexe 3 ch. 3 de la L du 1er oct. 2021 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 457; FF 2019 899).
+[^9]: RS 822.11
+[^10]: ACF du 28 oct. 2009 (RO 2009 6287).

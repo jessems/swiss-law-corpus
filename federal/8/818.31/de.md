@@ -4,8 +4,8 @@ sr: "818.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/766"
 title: "Bundesgesetz vom 3. Oktober 2008 zum Schutz vor Passivrauchen"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/766/20100501/de/xml/fedlex-data-admin-ch-eli-cc-2009-766-20100501-de-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/766/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2009-766-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Bundesgesetz<br>zum Schutz vor Passivrauchen
 
-vom 3. Oktober 2008 (Stand am 1. Mai 2010)
+vom 3. Oktober 2008 (Stand am 1. Oktober 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 110 Absatz 1 Buchstabe a und 118 Absatz 2 Buchstabe b der Bundesverfassung[^1],<br>nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 1. Juni 2007[^2]<br>und in die Stellungnahme des Bundesrates vom 22. August 2007[^3],
+gestützt auf die Artikel 110 Absatz 1 Buchstabe a und 118 Absatz 2 Buchstabe b der Bundesverfassung[^1], <br>nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 1. Juni 2007[^2] <br>und in die Stellungnahme des Bundesrates vom 22. August 2007[^3],
 
 beschliesst:
 
@@ -44,11 +44,20 @@ beschliesst:
 
 ###### Art. 2 Rauchverbot
 
-<sup>1</sup> Rauchen ist in Räumen nach Artikel 1 Absätze 1 und 2 untersagt.
+<sup>1</sup>
+
+In Räumen nach Artikel 1 Absätze 1 und 2 ist untersagt:
+
+- a. das Rauchen von Tabakprodukten nach Artikel 3 Buchstabe a des Tabakproduktegesetzes vom 1. Oktober 2021[^5] (TabPG);
+- b. die Verwendung von Tabakprodukten zum Erhitzen und von elektronischen Zigaretten nach Artikel 3 Buchstaben c und f TabPG.[^6]
 
 <sup>2</sup> Der Betreiber oder die Betreiberin oder die für die Hausordnung verantwortliche Person kann in besonderen Räumen, in denen keine Arbeitnehmerinnen oder Arbeitnehmer beschäftigt werden, das Rauchen gestatten, sofern sie abgetrennt, besonders gekennzeichnet und mit ausreichender Belüftung versehen sind (Raucherräume). Ausnahmsweise dürfen in Raucherräumen von Restaurations- und Hotelbetrieben Arbeitnehmerinnen oder Arbeitnehmer mit deren ausdrücklicher Zustimmung beschäftigt werden. Das Einverständnis hat im Rahmen des Arbeitsvertrages zu erfolgen.
 
 <sup>3</sup> Der Bundesrat erlässt besondere Vorschriften über die Beschaffenheit von Raucherräumen und die Anforderungen an die Belüftung. Er trifft ebenfalls eine Regelung für Zwangsaufenthaltsorte und Einrichtungen, die dem dauernden Verbleib oder einem längeren Aufenthalt dienen.
+
+<sup>4</sup> Die Verwendung von elektronischen Zigaretten und von Tabakprodukten zum Erhitzen kann in bestimmten Zonen spezialisierter Verkaufsgeschäfte gestattet werden.[^7]
+
+<sup>5</sup> Der Bundesrat regelt die Einzelheiten.[^8]
 
 ###### Art. 3 Raucherbetriebe
 
@@ -74,7 +83,7 @@ Mit Busse bis zu 1000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:
 
 <sup>2</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>3</sup> Die Anwendung der Artikel 59–62 des Arbeitsgesetzes vom 13. März 1964[^5] schliesst die Anwendung der Strafbestimmungen nach Absatz 1 nur aus, wenn es um die Bestrafung von Verstössen gegen den Gesundheitsschutz der Angestellten geht.
+<sup>3</sup> Die Anwendung der Artikel 59–62 des Arbeitsgesetzes vom 13. März 1964[^9] schliesst die Anwendung der Strafbestimmungen nach Absatz 1 nur aus, wenn es um die Bestrafung von Verstössen gegen den Gesundheitsschutz der Angestellten geht.
 
 ###### Art. 6 Vollzug
 
@@ -88,11 +97,15 @@ Mit Busse bis zu 1000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2010[^6]
+Datum des Inkrafttretens: 1. Mai 2010[^10]
 
 [^1]: SR 101
 [^2]: BBl 2007 6185
 [^3]: BBl 2007 6207
 [^4]: SR 700
-[^5]: SR 822.11
-[^6]: BRB vom 28. Okt. 2009
+[^5]: SR 818.32
+[^6]: Fassung gemäss Anhang 3 Ziff. 3 des Tabakproduktegesetzes vom 1. Okt. 2021, in Kraft seit 1. Okt. 2024 (AS 2024 457; BBl 2019 919).
+[^7]: Eingefügt durch Anhang 3 Ziff. 3 des Tabakproduktegesetzes vom 1. Okt. 2021, in Kraft seit 1. Okt. 2024 (AS 2024 457; BBl 2019 919).
+[^8]: Eingefügt durch Anhang 3 Ziff. 3 des Tabakproduktegesetzes vom 1. Okt. 2021, in Kraft seit 1. Okt. 2024 (AS 2024 457; BBl 2019 919).
+[^9]: SR 822.11
+[^10]: BRB vom 28. Okt. 2009
