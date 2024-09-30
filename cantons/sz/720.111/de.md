@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "720.111"
 title: "Verordnung über die Denkmalpflege und Archäologie"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188186/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/263571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17557"
 format: "pdf-layout"
 ---
@@ -17,18 +17,18 @@ Der Regierungsrat des Kantons Schwyz,
 
 gestützt auf § 20 des Gesetzes über die Denkmalpflege und Archäologie vom 6. Februar 2019 (Denkmalschutzgesetz, DSG)[^2],
 
-beschliesst,
+beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Zuständigkeiten – a) Bildungsdepartement
+###### § 1[^3] Zuständigkeiten – a) Bildungsdepartement
 
 <sup>1</sup> Das Bildungsdepartement ist das zuständige Departement gemäss Denkmalschutzgesetz.
 
 <sup>2</sup> Es nimmt insbesondere die folgenden Aufgaben wahr:
 
 - a) Ausübung der unmittelbaren Aufsicht über die Denkmalpflege und die Archäologie;
-- b) Zusicherung der Restaurierungsbeiträge im Rahmen der verfügbaren Mittel aus dem Lotteriefonds;
+- b) Zusicherung des Kantonsbeitrages an ein Schutzobjekt bis und mit Fr. 800 000.--;
 - c) Information der betroffenen Grundeigentümer über die Schutzwürdigkeit ihrer Bauten im Rahmen der Inventarbereinigung.
 
 ###### § 2 b) Amt für Kultur
@@ -51,7 +51,7 @@ beschliesst,
 - b) Aufsicht über die Einhaltung der angeordneten Schutzbestimmungen, Bedingungen und Auflagen;
 - c) Beurteilung von Bauvorhaben in ISOS-A-Gebieten im Sinne von § 9 Abs. 3 DSG;
 - d) Verfassen von Fachberichten im Baubewilligungs- oder im Planungsverfahren;
-- e) Beurteilung des Umgebungsschutzes im Sinne von § 56 des Planungs- und Baugesetzes vom 14. Mai 1987[^3] und von kommunalen Baureglementen;
+- e) Beurteilung des Umgebungsschutzes im Sinne von § 56 des Planungs- und Baugesetzes vom 14. Mai 1987[^4] und von kommunalen Baureglementen;
 - f) Überprüfung der Schutzwürdigkeit eines Objekts im Einzelfall;
 - g) Nachführung des kantonalen Schutzinventars;
 - h) Beratung der vorgesetzten Stellen sowie der Gemeindebehörden in denkmalpflegerischen Belangen;
@@ -82,8 +82,8 @@ beschliesst,
 Es werden die folgenden Schutzziele unterschieden:
 
 - a) Schutzziel I: Pflicht zur ungeschmälerten Erhaltung der äusseren und inneren Bauteile, Raumstrukturen und festen Ausstattungen;
-- h) Schutzziel II: Pflicht zur Erhaltung des äusseren Erscheinungsbildes, Bewahrung der Raumstrukturen;
-- i) Schutzziel III: Pflicht zur Erhaltung des Charakters.
+- b) Schutzziel II: Pflicht zur Erhaltung des äusseren Erscheinungsbildes, Bewahrung der Raumstrukturen;
+- c) Schutzziel III: Pflicht zur Erhaltung des Charakters.
 
 ###### § 6 Aufnahmekriterien
 
@@ -110,6 +110,74 @@ Die Schutzobjekte werden ihrer Bedeutung entsprechend in die Kategorien «nation
 <sup>2</sup> Im Baubewilligungsverfahren ist ein Schutzobjekt als solches zu deklarieren.
 
 <sup>3</sup> Die Kantonale Denkmalpflege ist vor Beginn der Planung von Restaurierungen oder Veränderungen zu kontaktieren und mit den entsprechenden Unterlagen zu bedienen.
+
+###### § 8a[^5] Beitragsverfahren – a) Gesuchseinreichung
+
+<sup>1</sup> Das Gesuch um einen Kantonsbeitrag ist der Kantonalen Denkmalpflege mit dem vollständig ausgefüllten offiziellen Gesuchsformular und allen nötigen Beilagen einzureichen.
+
+<sup>2</sup> Die Kantonale Denkmalpflege:
+
+- a) prüft, ob das Gesuch vollständig ist und die zeitlichen Bestimmungen nach § 16c Abs. 1 und 2 DSG eingehalten sind;
+- b) kann das Gesuch zur Verbesserung zurückweisen, wenn die Anforderungen an Form und Inhalt nicht erfüllt sind;
+- c) kann weitere erforderliche Unterlagen einverlangen und eine Nachfrist zur Nachreichung von Unterlagen gewähren.
+
+<sup>3</sup> Das Bildungsdepartement trifft einen Nichteintretensentscheid, wenn:
+
+- a) das betroffene Schutzobjekt nicht im kantonalen Schutzinventar aufgenommen ist;
+- b) das Beitragsgesuch die Anforderungen an Form und Inhalt nicht erfüllt.
+
+###### § 8b[^6] b) Berechnung, beitragsberechtigte Kosten
+
+<sup>1</sup> Die Kantonale Denkmalpflege berechnet den Kantonsbeitrag aufgrund der beitragsberechtigten Kosten.
+
+<sup>2</sup> Beitragsberechtigt sind Kosten, die im direkten Zusammenhang mit der schutzwürdigen Substanz stehen, der Erreichung des Schutzzieles dienen und tatsächlich anfallen. Darunter fallen insbesondere:
+
+- a) Abklärungen verschiedener Art im Zusammenhang mit dem Restaurierungsziel;
+- b) die Restaurierung des künstlerisch oder historisch relevanten Bestandes inklusive Ausstattung;
+- c) Umgebungsarbeiten in direktem Zusammenhang mit den Restaurierungsmassnahmen;
+- d) Ergänzungen und Nachbildungen, ausgenommen freie Nach- und Neuschöpfungen.
+
+<sup>3</sup> Nicht beitragsberechtigt sind insbesondere Kosten für:
+
+- a) wert- oder komfortvermehrende Massnahmen;
+- b) Massnahmen, die unabhängig von der Denkmaleigenschaft anfallen;
+- c) Unterhaltsarbeiten;
+- d) Kapitalzinsen und Gebühren.
+
+<sup>4</sup> Die Kantonale Denkmalpflege legt für die einzelnen Arbeitsgattungen die Anteile zur Ermittlung der beitragsberechtigten Kosten fest und veröffentlicht diese.
+
+###### § 8c[^7] c) Zusicherung
+
+<sup>1</sup> Erfüllt das Schutzobjekt die Voraussetzungen für den Erhalt von Kantonsbeiträgen, sichert die zuständige Behörde gestützt auf die Berechnung nach § 8b den voraussichtlichen Kantonsbeitrag zu.
+
+<sup>2</sup> Mit dem Beitragsentscheid können Auflagen und Bedingungen verbunden werden, insbesondere, dass:
+
+- a) eine Abschlussdokumentation zuhanden der Kantonalen Denkmalpflege erstellt wird;
+- b) der Kantonalen Denkmalpflege Handänderungen oder andere rechtliche Veränderungen unverzüglich gemeldet werden.
+
+<sup>3</sup> Sind die Voraussetzungen für einen Kantonsbeitrag nicht gegeben, lehnt das Bildungsdepartement das Beitragsgesuch ab.
+
+###### § 8d[^8] d) Meldepflicht, Begleitung
+
+<sup>1</sup> Der Empfänger von Kantonsbeiträgen meldet der Kantonalen Denkmalpflege insbesondere:
+
+- a) den Beginn der Arbeiten;
+- b) Kostenart und Umfang von Eigenleistungen;
+- c) erhebliche Mehrkosten;
+- d) Versicherungsleistungen aus Schadenfällen;
+- e) Subventionszahlungen von Bund, Bezirk oder Gemeinde.
+
+<sup>2</sup> Treten im Rahmen der Bau- und Restaurierungsarbeiten bisher unbekannte Bauteile, Oberflächen oder Ausstattungen zu Tage, ist die Kantonale Denkmalpflege unverzüglich zu informieren.
+
+<sup>3</sup> Die Kantonale Denkmalpflege begleitet die Ausführung der bewilligten Bau- und Restaurierungsarbeiten und überprüft die Einhaltung der Auflagen und Bedingungen. Bei der Meldung von Mehrkosten teilt sie dem Empfänger mit, ob ein Ergänzungsgesuch einzureichen ist.
+
+###### § 8e[^9] e) Auszahlung
+
+<sup>1</sup> Nach Abschluss der Arbeiten reicht der Empfänger der Kantonalen Denkmalpflege die Schlussabrechnung ein. Diese kann weitere Unterlagen verlangen.
+
+<sup>2</sup> Die Berechnung des definitiven Kantonsbeitrages erfolgt anhand der effektiven beitragsberechtigten Kosten.
+
+<sup>3</sup> Nach der Prüfung und Genehmigung der Abrechnung sowie der Abnahme der Arbeiten veranlasst die Kantonale Denkmalpflege die Auszahlung des Kantonsbeitrags. In besonderen Fällen, hauptsächlich bei langen und teuren Bauarbeiten, kann der Kantonsbeitrag nach Massgabe des Baufortschritts in Raten ausbezahlt werden.
 
 # III. Ortsbildschutz
 
@@ -149,11 +217,17 @@ Archäologische Funde sind unverzüglich dem Staatsarchiv zu melden.
 
 ###### § 14 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2020 in Kraft.[^4]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2020 in Kraft.[^10]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 25-65.
+[^1]: GS 25-65 mit Änderungen vom 20. August 2024 (GS 27-43).
 [^2]: SRSZ 720.100.
-[^3]: SRSZ 400.100.
-[^4]: 1. Januar 2020 (Abl 2019 2998).
+[^3]: Abs. 2 Bst. b in der Fassung vom 20. August 2024.
+[^4]: SRSZ 400.100.
+[^5]: Neu eingefügt am 20. August 2024.
+[^6]: Neu eingefügt am 20. August 2024.
+[^7]: Neu eingefügt am 20. August 2024.
+[^8]: Neu eingefügt am 20. August 2024.
+[^9]: Neu eingefügt am 20. August 2024.
+[^10]: 1. Januar 2020 (Abl 2019 2998); Änderungen vom 20. August 2024 am 1. Oktober 2024 (Abl 2024 2084) in Kraft getreten.
