@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.100"
 title: "Verordnung über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.100/versions/3013/show_as_json"
+version: "2024-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.100/versions/3381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur l'intégration et l'aide sociale
 
 (OLIAS)
 
-du 21.04.2021 (état 01.07.2021)
+du 21.04.2021 (état 01.10.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -170,8 +170,8 @@ ordonne[^1]:
 
 <sup>3</sup> Il a un domicile indépendant:
 
-- a) au siège de l’autorité de protection de l’enfant qui exerce la tutelle;
-- b) au lieu fixé à l'article 15, lorsqu'il exerce une activité lucrative et qu'il est normalement capable de pourvoir à son entretien;
+- a) \* dans la commune dans laquelle l'enfant ou ses parents habitent ou habitaient au moment du prononcé de la tutelle ou de sa modification;
+- b) \* au lieu fixé à l'article 15, lorsqu'il exerce une activité lucrative et qu'il est normalement capable de pourvoir à son entretien;
 - c) au dernier domicile fixé selon les alinéas 1 et 2, lorsqu'il ne vit pas avec ses parents ou l'un d'eux de façon durable;
 - d) à son lieu de séjour dans les autres cas.
 
@@ -363,7 +363,7 @@ ordonne[^1]:
 
 <sup>4</sup> Le service remet à la fin de chaque année comptable les comptes du fonds à l'inspectorat cantonal des finances en qualité d'organe de contrôle.
 
-<sup>5</sup> Le Conseil d’Etat renonce à édicter un règlement sur le fonds, le domaine étant exhaustivement réglé par l’article 27 LIAS et le présent article.
+<sup>5</sup> Le Conseil d’Etat précise dans un règlement les modalités d'utilisation du fonds. \*
 
 # 8 Aide matérielle
 
@@ -379,7 +379,10 @@ ordonne[^1]:
 
 ###### Art. 38 Notion d'unité d'assistance (art. 29 LIAS)
 
-<sup>1</sup> Les enfants compris dans l’unité d’assistance sont les enfants mineurs ainsi que les enfants majeurs de moins de 25 ans révolus, qui n'ont pas achevé de formation appropriée, font ménage commun avec le demandeur et ne sont pas autonomes financièrement.
+<sup>1</sup> Les enfants compris dans l’unité d’assistance sont les enfants qui ne sont pas autonomes financièrement et qui sont: \*
+
+- a) \* mineurs, ou
+- b) \* majeurs de moins de 25 ans révolus, en cours de formation sans avoir achevé une formation appropriée.
 
 <sup>2</sup> Les enfants à charge qui sont momentanément absents du domicile du demandeur pour raisons d'études ou de formation sont considérés comme faisant ménage commun avec celui-ci. Le montant du forfait d’entretien est toutefois adapté en conséquence.
 
@@ -645,6 +648,8 @@ ordonne[^1]:
 <sup>3</sup> Le département édicte une directive sur les conditions, le calcul et les modalités des remboursements.
 
 <sup>4</sup> L’autorité d’aide sociale peut accorder une remise, d’office ou sur demande, après préavis du service.
+
+<sup>5</sup> Les personnes visées par l'article 52 alinéa 4 LIAS ne sont pas non plus tenues au remboursement en cas de reprise d'une activité lucrative au sens de l'article 52 alinéa 1 lettre f LIAS. \*
 
 ###### Art. 62 Délai de prescription (art. 53 LIAS)
 
@@ -927,11 +932,25 @@ RCV RO/AGS 2021-047
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 21.04.2021 | 01.07.2021 | Acte législatif | première version | RO/AGS 2021-047 |
+| 09.10.2024 | 01.10.2024 | Art. 16 al. 3, a) | modifié | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 16 al. 3, b) | modifié | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 36 al. 5 | modifié | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 38 al. 1 | modifié | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 38 al. 1, a) | introduit | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 38 al. 1, b) | introduit | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 61 al. 5 | introduit | RO/AGS 2024-110 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.04.2021 | 01.07.2021 | première version | RO/AGS 2021-047 |
+| Art. 16 al. 3, a) | 09.10.2024 | 01.10.2024 | modifié | RO/AGS 2024-110 |
+| Art. 16 al. 3, b) | 09.10.2024 | 01.10.2024 | modifié | RO/AGS 2024-110 |
+| Art. 36 al. 5 | 09.10.2024 | 01.10.2024 | modifié | RO/AGS 2024-110 |
+| Art. 38 al. 1 | 09.10.2024 | 01.10.2024 | modifié | RO/AGS 2024-110 |
+| Art. 38 al. 1, a) | 09.10.2024 | 01.10.2024 | introduit | RO/AGS 2024-110 |
+| Art. 38 al. 1, b) | 09.10.2024 | 01.10.2024 | introduit | RO/AGS 2024-110 |
+| Art. 61 al. 5 | 09.10.2024 | 01.10.2024 | introduit | RO/AGS 2024-110 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment la femme ou l’homme

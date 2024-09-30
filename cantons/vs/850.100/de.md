@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.100"
 title: "Verordnung über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.100/versions/3013/show_as_json"
+version: "2024-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.100/versions/3381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Eingliederung und die Sozialhilfe
 
 (VES)
 
-vom 21.04.2021 (Stand 01.07.2021)
+vom 21.04.2021 (Stand 01.10.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -170,8 +170,8 @@ verordnet[^1]:
 
 <sup>3</sup> Es hat einen eigenständigen Wohnsitz:
 
-- a) am Sitz der Kindesschutzbehörde, die die Vormundschaft ausübt;
-- b) aam in Artikel 15 festgelegten Ort, wenn es einer Erwerbstätigkeit nachgeht und normalerweise seinen Lebensunterhalt bestreiten kann;
+- a) \* in der Gemeinde, in der das Kind oder seine Eltern zum Zeitpunkt der Entscheidung über die Vormundschaft oder deren Änderung wohnen oder wohnten;
+- b) \* am in Artikel 15 festgelegten Ort, wenn es einer Erwerbstätigkeit nachgeht und normalerweise seinen Lebensunterhalt bestreiten kann;
 - c) am letzten gemäss den Absätzen 1 und 2 festgelegten Wohnsitz, wenn es nicht dauerhaft bei seinen Eltern oder einem Elternteil lebt;
 - d) in den übrigen Fällen an seinem Aufenthaltsort.
 
@@ -363,7 +363,7 @@ verordnet[^1]:
 
 <sup>4</sup> Die Dienststelle reicht am Ende jedes Rechnungsjahres dem kantonalen Finanzinspektorat als Kontrollorgan die Abrechnung des Fonds ein.
 
-<sup>5</sup> Der Staatsrat verzichtet auf den Erlass eines Reglements zum Fonds, da dieser Bereich in Artikel 27 GES und diesem Artikel umfassend geregelt ist.
+<sup>5</sup> Der Staatsrat legt in einem Reglement die Modalitäten für die Verwendung des Fonds fest. \*
 
 # 8 Materielle Hilfe
 
@@ -379,7 +379,10 @@ verordnet[^1]:
 
 ###### Art. 38 Begriff der Unterstützungseinheit (Art. 29 GES)
 
-<sup>1</sup> Bei den zur Unterstützungseinheit gehörenden Kindern handelt es sich um minderjährige Kinder sowie um junge Erwachsene, die ihr 25. Lebensjahr noch nicht vollendet und noch keine angemessene Ausbildung abgeschlossen haben, mit dem Hilfesuchenden im gemeinsamen Haushalt leben sowie nicht finanziell selbstständig sind.
+<sup>1</sup> Die zur Unterstützungseinheit gehörenden Kinder, sind die Kinder, die nicht finanziell selbstständig sind und die: \*
+
+- a) \* minderjährig sind, oder
+- b) \* volljährig sind, das 25. Lebensjahr noch nicht vollendet haben und sich in Ausbildung befinden, ohne eine angemessene Ausbildung abgeschlossen zu haben.
 
 <sup>2</sup> Die zu unterstützenden Kinder, die sich aufgrund eines Studiums oder einer Ausbildung vorübergehend nicht am Wohnsitz des Hilfesuchenden aufhalten, werden als mit dem Hilfesuchenden im gemeinsamen Haushalt lebende Personen betrachtet. Der Betrag für den Grundbedarf wird jedoch entsprechend angepasst.
 
@@ -645,6 +648,8 @@ verordnet[^1]:
 <sup>3</sup> Das Departement erlässt eine Weisung über die Bedingungen, die Berechnung und die Modalitäten der Rückerstattungen.
 
 <sup>4</sup> Die Sozialhilfebehörde kann nach Vormeinung der Dienststelle von Amtes wegen oder auf Gesuch hin einen teilweisen oder vollständigen Erlass gewähren.
+
+<sup>5</sup> Die in Artikel 52 Absatz 4 GES genannten Personen sind auch bei Wiederaufnahme einer Erwerbstätigkeit im Sinne von Artikel 52 Absatz 1 Buchstabe f GES nicht zur Rückerstattung verpflichtet. \*
 
 ###### Art. 62 Verjährungsfrist (Art. 53 GES)
 
@@ -927,11 +932,25 @@ CSW RO/AGS 2021-047
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 21.04.2021 | 01.07.2021 | Erlass | Erstfassung | RO/AGS 2021-047 |
+| 09.10.2024 | 01.10.2024 | Art. 16 Abs. 3, a) | geändert | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 16 Abs. 3, b) | geändert | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 36 Abs. 5 | geändert | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 38 Abs. 1 | geändert | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 38 Abs. 1, a) | eingefügt | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 38 Abs. 1, b) | eingefügt | RO/AGS 2024-110 |
+| 09.10.2024 | 01.10.2024 | Art. 61 Abs. 5 | eingefügt | RO/AGS 2024-110 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 21.04.2021 | 01.07.2021 | Erstfassung | RO/AGS 2021-047 |
+| Art. 16 Abs. 3, a) | 09.10.2024 | 01.10.2024 | geändert | RO/AGS 2024-110 |
+| Art. 16 Abs. 3, b) | 09.10.2024 | 01.10.2024 | geändert | RO/AGS 2024-110 |
+| Art. 36 Abs. 5 | 09.10.2024 | 01.10.2024 | geändert | RO/AGS 2024-110 |
+| Art. 38 Abs. 1 | 09.10.2024 | 01.10.2024 | geändert | RO/AGS 2024-110 |
+| Art. 38 Abs. 1, a) | 09.10.2024 | 01.10.2024 | eingefügt | RO/AGS 2024-110 |
+| Art. 38 Abs. 1, b) | 09.10.2024 | 01.10.2024 | eingefügt | RO/AGS 2024-110 |
+| Art. 61 Abs. 5 | 09.10.2024 | 01.10.2024 | eingefügt | RO/AGS 2024-110 |
 
 [^1]: In der vorliegenden Verordnung, gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann und Frau
