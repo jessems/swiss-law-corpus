@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238164/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über die
 Krankenversicherung
-vom 12. Dezember 1995 (Stand 1. Januar 2024)
+vom 12. Dezember 1995 (Stand 1. Oktober 2024)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -845,38 +845,46 @@ Der Anteil der politischen Gemeinden am Verwaltungskostenbeitrag wird nach
 der neuesten definitiven Statistik der ständigen Wohnbevölkerung per 31. Dezember berechnet.
 3
 
-III. Schlussbestimmungen
-Art. 39
-
-36
-
-Art. 40
-
-37
+Art. 38sexies* Übernahme der ausstehenden Forderungen
+Die politischen Gemeinden teilen der Sozialversicherungsanstalt in der von ihr
+vorgegebenen Form jeweils bis zum 31. Oktober mit, wenn sie zusätzlich 5 Prozent
+der Forderungen übernehmen möchten, die im Folgejahr Gegenstand einer Meldung nach Art. 64a Abs. 3 und 3bis des Bundesgesetzes über die Krankenversicherung vom 18. März 199436 sein werden. Die Mitteilung gilt für ein Kalenderjahr.
+1
 
 34
 35
 36
-37
 
 14
 
 sGS 331.11.
 sGS 331.11.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-(3.)
+SR 832.10.
 
 331.111
+Die Sozialversicherungsanstalt übernimmt die zusätzlichen 5 Prozent der Forderungen, wenn dies von allen politischen Gemeinden verlangt wird. Sie informiert
+die politischen Gemeinden über die Übernahme.
+2
+
+III. Schlussbestimmungen
+Art. 39
+
+37
+
+Art. 40
+
+38
+
 Art. 41
 
 Aufhebung bisherigen Rechts
 
+(3.)
+
 Aufgehoben werden:
 a) die Vollzugsverordnung zur Gesetzgebung über die Krankenversicherung
-vom 3. Januar 1967;38
-b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.39
+vom 3. Januar 1967;39
+b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.40
 1
 
 Art. 42
@@ -907,6 +915,19 @@ Abgestellt wird auf die rechtskräftige Veranlagung, die am 31. Dezember 1994
 Gültigkeit hatte. Fehlt eine rechtskräftige definitive Veranlagung, kann auf die vorläufige Rechnungstellung abgestellt werden.
 2
 
+37
+38
+39
+40
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 27–12 (sGS 331.111).
+nGS 13–43 (sGS 381.15).
+
+15
+
+331.111
 Art. 44
 1
 
@@ -925,15 +946,6 @@ b) Fr. 950.– für eine in Ausbildung stehende Person bis zum vollendeten 25. A
 c) Fr. 450.– für ein Kind.
 1
 
-38
-39
-
-nGS 27–12 (sGS 331.111).
-nGS 13–43 (sGS 381.15).
-
-15
-
-331.111
 Art. 46
 
 e) Selbstbehalt
@@ -1675,6 +1687,7 @@ Art. 38bis
 Art. 38ter
 Art. 38quater
 Art. 38quinquies
+Art. 38sexies
 
 Änderungstyp
 aufgehoben
@@ -1709,6 +1722,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -1809,6 +1823,7 @@ keine Angabe
 47-9
 2015-033
 2023-015
+2024-034
 
 04.12.2001
 04.12.2001
@@ -1817,6 +1832,7 @@ keine Angabe
 13.12.2011
 16.12.2014
 24.01.2023
+10.09.2024
 
 keine Angabe
 keine Angabe
@@ -1825,37 +1841,30 @@ keine Angabe
 keine Angabe
 01.01.2015
 01.01.2023
+01.10.2024
 
 Änderungstyp
 Grunderlass
 geändert
-eingefügt
 
 nGS-Fundstelle
 31–8
 37–8
-37–8
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 12.12.1995
+01.01.1996
+Erlass
 04.12.2001
-04.12.2001
+keine Angabe
+Art. 5
 
 20
 
-Vollzugsbeginn
-01.01.1996
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 5
-Art. 5bis
-
 331.111
 Erlassdatum
+04.12.2001
 04.12.2001
 04.12.2001
 04.12.2001
@@ -1938,12 +1947,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2014
 01.01.2014
 01.01.2014
 
 Bestimmung
+Art. 5bis
 Art. 6
 Art. 12ter
 Art. 16
@@ -1987,13 +1998,8 @@ Art. 4, Abs. 2
 Art. 5bis, Abs. 1
 Art. 9
 
-02.07.2013
-
-01.01.2014
-
-Art. 9, Abs. 2
-
 Änderungstyp
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -2036,9 +2042,9 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-aufgehoben
 
 nGS-Fundstelle
+37–8
 37–8
 37-8
 37-8
@@ -2081,12 +2087,12 @@ nGS-Fundstelle
 2014-014
 2014-014
 2014-014
-2014-014
 
 21
 
 331.111
 Erlassdatum
+02.07.2013
 02.07.2013
 02.07.2013
 02.07.2013
@@ -2097,8 +2103,10 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
 
 Bestimmung
+Art. 9, Abs. 2
 Art. 9, Abs. 3
 Art. 9, Abs. 4
 Art. 9a
@@ -2172,9 +2180,7 @@ Art. 12ter
 02.07.2013
 02.07.2013
 02.07.2013
-02.07.2013
 
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2222,11 +2228,11 @@ Art. 27, Abs. 1
 Art. 27, Abs. 1bis
 Art. 27, Abs. 2
 Art. 29
-Art. 30
 
 22
 
 Änderungstyp
+aufgehoben
 geändert
 aufgehoben
 eingefügt
@@ -2265,7 +2271,6 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -2314,6 +2319,9 @@ nGS-Fundstelle
 
 331.111
 Erlassdatum Vollzugsbeginn Bestimmung
+02.07.2013
+01.01.2014
+Art. 30
 02.07.2013
 01.01.2014
 Art. 31
@@ -2430,13 +2438,11 @@ Art. 12bis
 11.08.2015
 11.08.2015
 06.09.2016
-06.09.2016
 
 01.01.2016
 01.01.2016
 01.01.2017
 01.01.2016
-01.01.2017
 01.01.2017
 
 Art. 12bis, Abs. 5
@@ -2444,9 +2450,9 @@ Art. 12ter
 Art. 13, Abs. 2
 Art. 22, Abs. 2
 Art. 12c, Abs. 1
-Art. 12c, Abs. 2
 
 Änderungstyp
+aufgehoben
 Artikeltitel geändert
 geändert
 geändert
@@ -2483,7 +2489,6 @@ Artikeltitel geändert
 Artikeltitel geändert
 eingefügt
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2496,6 +2501,7 @@ nGS-Fundstelle
 2014-014
 2014-014
 2014-014
+2014-014
 2014-015
 2014-015
 2014-015
@@ -2527,13 +2533,13 @@ nGS-Fundstelle
 2015-083
 2015-083
 2015-083
-2016-092
 2016-092
 
 23
 
 331.111
 Erlassdatum
+06.09.2016
 06.09.2016
 06.09.2016
 20.06.2017
@@ -2565,6 +2571,7 @@ Erlassdatum
 Vollzugsbeginn
 01.01.2017
 01.01.2017
+01.01.2017
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2592,6 +2599,7 @@ Vollzugsbeginn
 01.01.2023
 
 Bestimmung
+Art. 12c, Abs. 2
 Art. 12c, Abs. 3
 Art. 12bis, Abs. 6
 Art. 12, Abs. 2, 5quater.
@@ -2621,14 +2629,18 @@ Art. 27, Abs. 1bis
 Art. 35
 
 24.01.2023
+10.09.2024
 
 01.01.2023
+01.10.2024
 
 Art. 38quinquies
+Art. 38sexies
 
 24
 
 Änderungstyp
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -2657,8 +2669,10 @@ eingefügt
 geändert
 Artikeltitel geändert
 eingefügt
+eingefügt
 
 nGS-Fundstelle
+2016-092
 2016-092
 2016-092
 2017-062
@@ -2687,3 +2701,4 @@ nGS-Fundstelle
 2023-015
 2023-015
 2023-015
+2024-034
