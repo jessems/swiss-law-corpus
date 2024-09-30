@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/886"
 title: "Loi fédérale du 20 mars 2015 sur les résidences secondaires (LRS)"
 short: "LRS"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-886-20160101-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-886-20241001-fr-xml-7.xml"
 format: "akn"
 ---
 
 702
 
-Loi fédérale<br>sur les résidences secondaires[^1]∗
+Loi fédérale<br>sur les résidences secondaires[^1]*
 
 (LRS)
 
-du 20 mars 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 20 mars 2015 (État le 1<sup>er</sup> octobre 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -39,7 +39,7 @@ Est un logement au sens de la présente loi un ensemble de locaux qui remplit le
 - a. être propre à un usage d’habitation;
 - b. former une unité de construction;
 - c. disposer d’un accès soit depuis l’extérieur, soit depuis un espace commun à plusieurs logements à l’intérieur du bâtiment;
-- d. être équipé d’une installation de cuisine; et
+- d. être équipé d’une installation de cuisine, et
 - e. ne pas constituer un bien meuble.
 
 <sup>2</sup> Est une résidence principale au sens de la présente loi un logement occupé par une personne au moins ayant comme commune d’établissement au sens de l’art. 3, let. b, de la loi du 23 juin 2006 sur l’harmonisation de registres[^4] la commune dans laquelle se trouve le logement.
@@ -105,7 +105,7 @@ Est assimilé à une résidence principale un logement qui remplit l’une des c
 
 Dans les communes qui comptent une proportion de résidences secondaires supé- rieure à 20 %, de nouveaux logements ne peuvent être autorisés qu’à la condition d’être utilisés:
 
-- a. comme résidence principale ou comme logement assimilé à une résidence principale au sens de l’art. 2, al. 3; ou
+- a. comme résidence principale ou comme logement assimilé à une résidence principale au sens de l’art. 2, al. 3, ou
 - b. comme logement affecté à l’hébergement touristique.
 
 <sup>2</sup>
@@ -182,17 +182,17 @@ Au sens de la présente loi, un logement créé selon l’ancien droit est un lo
 
 <sup>1</sup> Sous réserve de restrictions d’utilisation existantes ou futures du droit cantonal ou communal, le mode d’habitation des logements créés selon l’ancien droit est libre.
 
-<sup>2</sup> De tels logements peuvent, dans les limites des surfaces utiles principales préexistantes, être rénovés, transformés et reconstruits. Lorsque des logements supplémentaires en résultent, ceux-ci peuvent être autorisés sans restriction d’utilisation selon l’art. 7, al. 1. Demeurent réservées les autres conditions du droit fédéral et du droit cantonal.
+<sup>2</sup> De tels logements peuvent être rénovés, transformés ainsi que démolis et reconstruits sans que des restrictions d’utilisation selon l’art. 7, al. 1, doivent être imposées. À l’intérieur des zones à bâtir, la surface utile principale peut être augmentée de 30 % au maximum de la surface utile principale existante au 11 mars 2012. Dans ce cadre, des logements et des bâtiments supplémentaires peuvent être créés.[^5]
 
-<sup>3</sup> L’agrandissement des logements créés selon l’ancien droit au sein de la zone à bâtir ne peut excéder 30 % des surfaces utiles principales qui existaient le 11 mars 2012 dans la mesure où il n’en résulte aucun logement supplémentaire. Hors de la zone à bâtir, les agrandissements restent autorisés dans les limites des prescriptions relatives à la construction hors de la zone à bâtir.
+<sup>3</sup> Lorsque l’agrandissement d’un logement existant dépasse le plafond fixé à l’al. 2, 2<sup>e</sup> phrase, il est autorisé pour autant que le logement soit déclaré en tant que résidence principale au sens de l’art. 7, al. 1, let. a, ou en tant que logement affecté à l’hébergement touristique au sens de l’art. 7, al. 1, let. b, en relation avec l’art. 7, al. 2, let. a ou b, et que les conditions d’autorisation y relatives soient remplies. L’autorité compétente pour les autorisations de construire assortit son autorisation d’une restriction d’utilisation correspondante et, immédiatement après l’entrée en force de l’autorisation de construire, ordonne à l’office du registre foncier de mentionner au registre la restriction d’utilisation relative au bien-fonds concerné.[^6]
 
-<sup>4</sup> Lorsque les agrandissements dépassent le plafond fixé à l’al. 3, ils sont autorisés pour autant que le logement soit déclaré en tant que résidence principale au sens de l’art. 7, al. 1, let. a, ou en tant que logement affecté à l’hébergement touristique au sens de l’art. 7, al. 1, let. b, en relation avec l’art. 7, al. 2, let. a ou b, et que les conditions d’autorisation y relatives soient remplies. L’autorité compétente pour les autorisations de construire assortit son autorisation d’une restriction d’utilisation correspondante et, immédiatement après l’entrée en force de l’autorisation de construire, ordonne à l’office du registre foncier de mentionner au registre la restriction d’utilisation relative au bien-fonds concerné.
+<sup>4</sup> Les autres conditions du droit fédéral et du droit cantonal demeurent réservées. En dehors des zones à bâtir, l’admissibilité des modifications de la construction et de l’affectation est déterminée par les dispositions de la législation sur l’aménagement du territoire.[^7]
 
 ###### Art. 12 Abus et évolutions indésirables
 
 <sup>1</sup> Au besoin, les cantons et les communes prennent les mesures nécessaires pour empêcher des abus et des évolutions indésirables qui pourraient résulter d’une utilisation sans limites de logements créés selon l’ancien droit en tant que résidences secondaires.
 
-<sup>2</sup> A cette fin, les cantons peuvent limiter davantage que la présente loi la réaffectation en résidence secondaire d’un logement utilisé jusqu’ici comme résidence principale et les modifications prévues à l’art. 11, al. 2 à 4. Pour autant que les modifications de la construction et de l’utilisation ne soient pas soumises à autorisation de construire, les cantons peuvent les y soumettre.
+<sup>2</sup> À cette fin, les cantons peuvent limiter davantage que la présente loi la réaffectation en résidence secondaire d’un logement utilisé jusqu’ici comme résidence principale et les modifications prévues à l’art. 11, al. 2 à 4. Pour autant que les modifications de la construction et de l’utilisation ne soient pas soumises à autorisation de construire, les cantons peuvent les y soumettre.
 
 ## Section 2 Modification et suspension des restrictions d’utilisation
 
@@ -240,7 +240,7 @@ L’autorité chargée du contrôle des habitants dans une commune qui compte un
 
 ###### Art. 17 Mesures administratives en cas d’utilisation illicite
 
-<sup>1</sup> Si un logement soumis à une restriction d’utilisation au sens de l’art. 7, al. 1, n’est pas utilisé conformément à la loi, l’autorité compétente impartit au propriétaire, sous la menace d’une exécution d’office et de la peine prévue à l’art. 292 du code pénal[^5], un délai pour le rétablissement d’un état conforme au droit. Sur requête du propriétaire, elle peut accorder un délai supplémentaire lorsque cela se justifie.
+<sup>1</sup> Si un logement soumis à une restriction d’utilisation au sens de l’art. 7, al. 1, n’est pas utilisé conformément à la loi, l’autorité compétente impartit au propriétaire, sous la menace d’une exécution d’office et de la peine prévue à l’art. 292 du code pénal[^8], un délai pour le rétablissement d’un état conforme au droit. Sur requête du propriétaire, elle peut accorder un délai supplémentaire lorsque cela se justifie.
 
 <sup>2</sup> Si le propriétaire ne met pas fin à l’état contraire au droit dans le délai imparti, l’autorité compétente interdit l’utilisation du logement et ordonne sa mise sous scellés.
 
@@ -258,15 +258,15 @@ L’autorité chargée du contrôle des habitants dans une commune qui compte un
 
 ###### Art. 19 Contrôle des effets et proposition de mesures
 
-<sup>1</sup> L’Office fédéral du développement territorial analyse régulièrement les effets de la présente loi, en collaboration avec le Secrétariat d’Etat à l’économie. Son analyse tient notamment compte des effets de la loi sur le développement touristique et économique des régions concernées.
+<sup>1</sup> L’Office fédéral du développement territorial analyse régulièrement les effets de la présente loi, en collaboration avec le Secrétariat d’État à l’économie. Son analyse tient notamment compte des effets de la loi sur le développement touristique et économique des régions concernées.
 
 <sup>2</sup> Les départements concernés présentent périodiquement un rapport au Conseil fédéral. Si nécessaire, ce rapport propose des mesures, notamment dans le domaine de la promotion économique. Il est élaboré pour la première fois quatre ans après l’entrée en vigueur de la présente loi.
 
 ###### Art. 20 Compétence, procédure et voies de droit
 
-<sup>1</sup> La mise à l’enquête de demandes d’autorisation de construire et la communication des décisions d’autorisation de construire sont entièrement régies par les prescriptions cantonales. L’art. 112, al. 4, de la loi du 17 juin 2005 sur le Tribunal fédéral[^6] est réservé.
+<sup>1</sup> La mise à l’enquête de demandes d’autorisation de construire et la communication des décisions d’autorisation de construire sont entièrement régies par les prescriptions cantonales. L’art. 112, al. 4, de la loi du 17 juin 2005 sur le Tribunal fédéral[^9] est réservé.
 
-<sup>2</sup> Sous réserve des dispositions de la présente loi, la compétence, la procédure et les voies de droit sont régies par la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^7] et par les dispositions d’exécution correspondantes des cantons.
+<sup>2</sup> Sous réserve des dispositions de la présente loi, la compétence, la procédure et les voies de droit sont régies par la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^10] et par les dispositions d’exécution correspondantes des cantons.
 
 # Chapitre 7 Dispositions pénales
 
@@ -296,7 +296,7 @@ Le Conseil fédéral édicte les dispositions d’exécution, pour autant que la
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^8]
+…[^11]
 
 ###### Art. 25 Dispositions transitoires
 
@@ -308,7 +308,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 <sup>4</sup> Les autorisations de construire entrées en force avant le 31 décembre 2012 conformément au droit cantonal en matière de procédure restent valables.
 
-<sup>5</sup> Les autorisations de construire entrées en force conformément au droit cantonal en matière de procédure après le 1<sup>er</sup> janvier 2013 et jusqu’à l’entrée en vigueur de la présente loi restent valables, pour autant qu’elles aient été accordées sur la base de l’ordonnance du 22 août 2012 sur les résidences secondaires[^9].
+<sup>5</sup> Les autorisations de construire entrées en force conformément au droit cantonal en matière de procédure après le 1<sup>er</sup> janvier 2013 et jusqu’à l’entrée en vigueur de la présente loi restent valables, pour autant qu’elles aient été accordées sur la base de l’ordonnance du 22 août 2012 sur les résidences secondaires[^12].
 
 ###### Art. 26 Plans d’affectation spéciaux liés à un projet
 
@@ -316,7 +316,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 Dans les communes comptant une proportion de résidences secondaires supérieure à 20 %, les logements qui sont prévus par un plan d’affectation spécial lié à un projet et destiné pour une part essentielle au moins à la construction de résidences secondaires peuvent être autorisés sans restriction d’utilisation au sens de l’art. 7, al. 1, si ce plan:
 
-- a. est entré en force avant le 11 mars 2012; et
+- a. est entré en force avant le 11 mars 2012, et
 - b. règle les éléments essentiels de l’autorisation de construire tels que l’emplacement, la disposition, les dimensions et l’aspect des constructions et des installations, ainsi que leurs mode et indice d’utilisation.
 
 <sup>2</sup> Des modifications peuvent être apportées à un plan d’affectation spécial au sens de l’al. 1, pour autant que cela n’entraîne d’augmentation ni de la proportion des logements sans restriction d’utilisation au sens de l’art. 7, al. 1, ni de la proportion des surfaces utiles principales liées à de tels logements.
@@ -338,15 +338,18 @@ Indépendamment des conditions posées à l’art. 7, al. 2, et aux art. 8, 9 ou
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^10]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^13]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2014 2209
 [^4]: RS 431.02
-[^5]: RS 311.0
-[^6]: RS 173.110
-[^7]: RS 700
-[^8]: Les mod. peuvent être consultées au RO 2015 5657.
-[^9]: [RO 2012 4583,2013 12573549,2014 3567,2015 4143]
-[^10]: ACF du 4 déc. 2015
+[^5]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 501; FF 2023 1480, 2025).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 501; FF 2023 1480, 2025).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 501; FF 2023 1480, 2025).
+[^8]: RS 311.0
+[^9]: RS 173.110
+[^10]: RS 700
+[^11]: Les mod. peuvent être consultées au RO 2015 5657.
+[^12]: [RO 2012 4583,2013 12573549,2014 3567,2015 4143]
+[^13]: ACF du 4 déc. 2015
