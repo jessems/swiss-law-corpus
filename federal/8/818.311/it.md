@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/767"
 title: "Ordinanza del 28 ottobre 2009 concernente la protezione contro il fumo passivo (Ordinanza concernente il fumo passivo, OPFP)"
 short: "OPFP"
 lang: "it"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/767/20100501/it/xml/fedlex-data-admin-ch-eli-cc-2009-767-20100501-it-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/767/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2009-767-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,29 +16,33 @@ Ordinanza<br>concernente la protezione contro il fumo passivo
 
 (Ordinanza concernente il fumo passivo, OPFP)
 
-del 28 ottobre 2009 (Stato 1° maggio 2010)
+del 28 ottobre 2009 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 2 capoverso 3 e 6 capoverso 1 della legge federale<br>del 3 ottobre 2008[^1] concernente la protezione contro il fumo passivo,
+visti gli articoli 2 capoverso 3, 5 nonché 6 capoverso 1 della legge federale del 3 ottobre 2008[^1] concernente la protezione contro il fumo passivo,[^2]
 
 ordina:
 
 # Sezione 1: Disposizioni generali
 
-###### Art. 1 Campo d’applicazione
+###### Art. 1[^3] Campo d’applicazione
 
 La presente ordinanza disciplina:
 
-- a. il divieto di fumare nei locali chiusi accessibili al pubblico o adibiti a luoghi di lavoro per più persone;
+- a.
+  il divieto, nei locali chiusi accessibili al pubblico o adibiti a luoghi di lavoro per più persone:
+  - 1. di fumare prodotti del tabacco di cui all’articolo 3 lettera a della legge del 1° ottobre 2021[^4] sui prodotti del tabacco (LPTab), inclusi i prodotti senza tabacco per pipe ad acqua ad essi equiparati in virtù dell’articolo 3 capoverso 3 dell’ordinanza del 28 agosto 2024[^5] sui prodotti del tabacco (OPTab),
+  - 2. di utilizzare prodotti del tabacco destinati a essere riscaldati di cui all’articolo 3 lettera c LPTab, inclusi i prodotti a base di erbe destinati a essere riscaldati ad essi equiparati in virtù dell’articolo 3 capoverso 1 OPTab nonché sigarette elettroniche di cui all’articolo 3 lettera f LPTab;
 - b. i requisiti relativi alle sale fumatori e alla loro ventilazione;
 - c. i requisiti relativi ai locali per fumatori e alla loro ventilazione;
 - d. le condizioni per l’impiego di lavoratori in sale fumatori e in locali per fumatori;
-- e. le deroghe al divieto di fumare per i luoghi di detenzione e gli stabilimenti di soggiorno permanente o prolungato.
+- d<sup>bis</sup>. i requisiti relativi alle zone di degustazione di prodotti di cui alla lettera a numero 2 nei negozi specializzati;
+- e. le deroghe al divieto di fumare e di utilizzare prodotti di cui alla lettera a numero 2 per i luoghi di detenzione e gli stabilimenti di soggiorno permanente o prolungato.
 
-###### Art. 2 Divieto di fumare
+###### Art. 2 Divieto di fumare e di utilizzare prodotti destinati a essere riscaldati e sigarette elettroniche[^6]
 
-<sup>1</sup> Fatti salvi gli articoli 4–7, è vietato fumare nei locali chiusi accessibili al pubblico o adibiti a luoghi di lavoro per più persone.
+<sup>1</sup> Fatti salvi gli articoli 4–7, è vietato fumare e utilizzare prodotti di cui all’articolo 1 lettera a numero 2 nei locali chiusi accessibili al pubblico o adibiti a luoghi di lavoro per più persone.[^7]
 
 <sup>2</sup> Sono considerati luoghi di lavoro per più persone i luoghi nei quali più lavoratori esercitano permanentemente o temporaneamente la loro attività.
 
@@ -84,7 +88,7 @@ Se ne fanno richiesta, le imprese del settore della ristorazione possono essere 
 Non possono essere autorizzati quali locali per fumatori:
 
 - a. le sale o le imprese adibite prevalentemente alla ristorazione nel luogo di lavoro, come i ristoranti per il personale o le mense;
-- b. le imprese la cui attività principale non rientra nel settore della ristorazione; sono fatte salve le aziende accessorie non agricole ai sensi dell’articolo 24*b*della legge del 22 giugno 1979[^2] sulla pianificazione del territorio.
+- b. le imprese la cui attività principale non rientra nel settore della ristorazione; sono fatte salve le aziende accessorie non agricole ai sensi dell’articolo 24*b*della legge del 22 giugno 1979[^8] sulla pianificazione del territorio.
 
 ###### Art. 6 Impiego di lavoratori in sale fumatori e in locali per fumatori
 
@@ -92,7 +96,28 @@ Non possono essere autorizzati quali locali per fumatori:
 
 <sup>2</sup> I lavoratori che vi hanno acconsentito per scritto possono essere impiegati nelle sale fumatori per testare prodotti del tabacco.
 
-<sup>3</sup> Alle donne incinte, alle madri che allattano e ai minori di 18 anni si applicano le disposizioni di protezione speciale della legge del 13 marzo 1964[^3] sul lavoro e le sue disposizioni esecutive.
+<sup>3</sup> Alle donne incinte, alle madri che allattano e ai minori di 18 anni si applicano le disposizioni di protezione speciale della legge del 13 marzo 1964[^9] sul lavoro e le sue disposizioni esecutive.
+
+# Sezione 2a:[^10] Zone di degustazione di prodotti destinati a essere riscaldati e di sigarette elettroniche nei negozi specializzati
+
+###### Art. 6a Degustazione di prodotti
+
+<sup>1</sup> I negozi specializzati possono disporre di una zona per la degustazione dei prodotti di cui all’articolo 1 lettera a numero 2.
+
+<sup>2</sup> Sono considerati negozi specializzati ai sensi del capoverso 1 i negozi che propongono principalmente prodotti di cui all’articolo 3 lettere a–f LPTab.
+
+###### Art. 6b Requisiti relativi alle zone di degustazione
+
+La zona di degustazione soddisfa i requisiti seguenti:
+
+- a. essere dotata di sufficiente ventilazione;
+- b. essere designata chiaramente in quanto tale;
+- c. trovarsi in posizione appartata rispetto alla zona di vendita principale;
+- d. la sua superficie non supera un terzo della superficie di vendita totale del negozio.
+
+###### Art. 6c Impiego di lavoratori
+
+L’articolo 6 si applica per analogia ai lavoratori dei negozi specializzati che dispongono di una zona di degustazione.
 
 # Sezione 3: Stabilimenti speciali
 
@@ -100,28 +125,37 @@ Non possono essere autorizzati quali locali per fumatori:
 
 <sup>1</sup>
 
-Il gerente o il responsabile dell’ordine interno può prevedere il permesso di fumare nelle camere:
+Il gerente o il responsabile dell’ordine interno può prevedere il permesso di fumare e di utilizzare i prodotti di cui all’articolo 1 lettera a numero 2 nelle camere:[^11]
 
 - a. di istituzioni per l’esecuzione delle pene e delle misure o di stabilimenti analoghi;
 - b. di case per anziani e case di cura o di stabilimenti analoghi;
 - c. di alberghi o di altre strutture di alloggio.
 
-<sup>2</sup> Chi soggiorna in uno degli stabilimenti di cui al capoverso 1 lettere a o b può esigere di essere alloggiato in una camera in cui è vietato fumare.
+<sup>2</sup> Chi soggiorna in uno degli stabilimenti di cui al capoverso 1 lettere a o b può esigere di essere alloggiato in una camera in cui è vietato fumare o senza emissioni di prodotti di cui all’articolo 1 lettera a numero 2.[^12]
 
 # Sezione 4: Disposizioni finali
 
 ###### Art. 8 Modifica del diritto vigente
 
-L’ordinanza 3 del 18 agosto 1993[^4] concernente la legge sul lavoro è modificata come segue:
+L’ordinanza 3 del 18 agosto 1993[^13] concernente la legge sul lavoro è modificata come segue:
 
-...[^5]
+...[^14]
 
 ###### Art. 9 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2010.
 
 [^1]: RS 818.31
-[^2]: RS 700
-[^3]: RS 822.11
-[^4]: RS 822.113
-[^5]: La modifica può essere consultata alla RU 2009 6289.
+[^2]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^3]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^4]: RS 818.32
+[^5]: RS 818.321
+[^6]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^7]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^8]: RS 700
+[^9]: RS 822.11
+[^10]: Introdotta dall’all. 4 n. II 7 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^11]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^12]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^13]: RS 822.113
+[^14]: La mod. può essere consultata alla RU 2009 6289.
