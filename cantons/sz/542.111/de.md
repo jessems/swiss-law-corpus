@@ -3,25 +3,21 @@ jurisdiction: "SZ"
 number: "542.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206655/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/255167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33221"
 format: "pdf"
 ---
 
 542.111
-Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele (Geldspielverordnung, GSV) 1
-
+Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele (Geldspiel­
+verordnung, GSV) 1
 (Vom 10. November 2020)
-
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf das Einführungsgesetz zum Bundesgesetz über Geldspiele vom
 18. Dezember 2019 (EGzBGS)2,
 beschliesst:
-I.
-
-Lotterie- und Spielsuchtpräventionsfonds
-
+I. Lotterie- und Spielsuchtpräventionsfonds
 A. Allgemeine Bestimmungen
 §1
 
@@ -58,7 +54,8 @@ B. Sportfonds- und Kulturkommission
 1 Der Vorsteher des Bildungsdepartements präsidiert die Sportfonds- und die Kul-
 
 turkommission von Amtes wegen.
-SRSZ 1.2.2021
+
+SRSZ 1.2.2025
 
 1
 
@@ -67,7 +64,9 @@ SRSZ 1.2.2021
 
 a) die Sportfondskommission besteht aus zehn Mitgliedern;
 b) die Kulturkommission besteht aus sieben Mitgliedern.
-3 Die Kommissionen konstituieren sich im Übrigen selbst und erlassen für ihre Tätigkeit ein Reglement, welches dem Regierungsrat zur Genehmigung vorzulegen ist.
+3 Die Kommissionen konstituieren sich im Übrigen selbst und erlassen für ihre
+Tätigkeit ein Reglement, welches dem Regierungsrat zur Genehmigung vorzulegen
+ist.
 §5
 
 2.Aufgaben
@@ -80,12 +79,14 @@ a)
 b)
 c)
 d)
-§6
 
 führt die Geschäftsstelle der Sportfondskommission;
 nimmt mit beratender Stimme an den Kommissionssitzungen teil;
 verwaltet den Sportfonds;
 richtet nach der Zusicherung Beiträge aus.
+
+§6
+
 b) Kulturkommission
 
 1 Die Kulturkommission prüft und sichert Beiträge aus dem Kulturförderfonds zu.
@@ -102,7 +103,7 @@ verwaltet den Kulturförderfonds;
 richtet nach der Zusicherung Beiträge aus.
 
 C. Zuständigkeiten
-§7
+§ 73
 
 1. Prüfung von Beitragsgesuchen
 
@@ -110,7 +111,7 @@ C. Zuständigkeiten
 
 a) Bereich Sportförderung: Sportfondskommission;
 b) Bereich zeitgenössische Kulturförderung: Kulturkommission;
-c) Bereich Denkmalpflege und Archäologie: Amt für Kultur;
+c) Bereich Archäologie: Amt für Kultur;
 d) Bereich Karitatives und Soziales: Amt für Gesundheit und Soziales;
 e) übrige Bereiche: Finanzdepartement.
 2 Gesuche an den Spielsuchtpräventionsfonds werden vom Amt für Gesundheit
@@ -143,22 +144,7 @@ Stelle zu.
 3 Das Bildungsdepartement kann die Zusicherungskompetenz für Beiträge an ope-
 
 rative Kleingeschäfte bis höchstens Fr. 10 000.-- dem Amt für Kultur übertragen.
-§ 10
-
-c) Denkmalpflege
-
-1 An die subventionsberechtigten Kosten von Schutzobjekten gelten folgende kan-
-
-tonalen Beitragssätze:
-a) national eingestufte Schutzobjekte:
-25%
-b) regional eingestufte Schutzobjekte:
-21%
-c) lokal eingestufte Schutzobjekte:
-18%
-2 Das Bildungsdepartement sichert Beiträge auf Antrag der prüfenden Stelle im
-Bereich Denkmalpflege zu.
-3 Das Bildungsdepartement kann die Zusicherungskompetenz für Pauschalbeiträge bis und mit Fr. 5000.-- dem Amt für Kultur übertragen.
+§ 10 4
 § 11
 
 d) Karitatives, Soziales und weitere Bereiche
@@ -189,7 +175,7 @@ Stelle zu.
 D. Verfahren und Kriterien der Beitragsgewährung
 § 14
 
-1. Beiträge Lotteriefonds
+Beiträge Lotteriefonds
 a) Grundsätze
 
 1 Beiträge
@@ -199,18 +185,9 @@ Veranstaltungen oder Vorhaben:
 a) im Kanton Schwyz;
 b) mit einem Bezug zum Kanton Schwyz oder
 c) um der Solidarität des Kantons Schwyz Ausdruck zu verleihen.
-
-SRSZ 1.2.2021
-
-3
-
-542.111
 2 Es werden in der Regel Gesuche berücksichtigt, mit denen eine nachhaltige,
-
 gesellschaftsrelevante oder impulssetzende Wirkung verfolgt wird.
-3 Die prüfende Stelle kann in ihrem Bereich weitere Kriterien zur Beitragsgewäh-
-
-rung definieren.
+3 Die prüfende Stelle kann in ihrem Bereich weitere Kriterien zur Beitragsgewährung definieren.
 § 15
 
 b) Ausschluss von Beiträgen
@@ -218,6 +195,11 @@ b) Ausschluss von Beiträgen
 Die Ausrichtung von Beiträgen ist ausgeschlossen für:
 a) die Erfüllung gesetzlicher Verpflichtungen;
 b) für politische Zwecke oder den Kultus.
+SRSZ 1.2.2025
+
+3
+
+542.111
 § 16
 
 c) Beitragsgewährung
@@ -228,7 +210,7 @@ Gesuchstellers abhängig gemacht.
 2 Sie richtet sich nach den verfügbaren Mitteln.
 3 Die Beiträge werden gebührenfrei und ohne Rückzahlungspflicht gewährt.
 
-§ 17
+§ 17 5
 
 d) Vergabepraxis
 
@@ -238,9 +220,9 @@ Vergabepraxis.
 2 Mehrjährige oder wiederkehrende Beiträge können ausgerichtet werden, sofern
 
 eine periodische Überprüfung gewährleistet ist.
-3 Mehrkosten werden nachträglich nicht berücksichtigt, mit Ausnahme in den Be-
+3 Mehrkosten werden nachträglich nicht berücksichtigt, mit Ausnahme im Bereich
 
-reichen Denkmalpflege und Archäologie.
+Archäologie.
 § 18
 
 e) Ausrichtung von Beiträgen
@@ -266,9 +248,6 @@ E. Kontrolle, Aufsicht, Sanktionen
 
 messen.
 2 Die Beitragsempfänger sind zur Mitwirkung verpflichtet.
-4
-
-542.111
 § 21
 
 2. Aufsicht
@@ -279,7 +258,11 @@ messen.
 partement.
 3 Das Finanzdepartement erstattet dem Regierungsrat, unter Einbezug des Prüfergebnisses der Finanzkontrolle, jährlich Bericht über die Verwendung der Lotterie- und Spielsuchtpräventionsfondsmittel.
 4 Es legt die Mittelverwendung in geeigneter Form gemäss Art. 128 Abs. 2 des
-Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS)3 offen.
+Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS)6 offen.
+
+4
+
+542.111
 § 22
 
 3. Rückerstattungspflicht
@@ -296,7 +279,6 @@ der ausgerichtete Betrag samt Zinsen dem betreffenden Fonds zurückzuerstatten.
 Wer im Beitragsverfahren seiner Wahrheitspflicht nicht nachkommt, Auflagen oder
 Bedingungen verletzt oder Beiträge zweckentfremdet, kann von der prüfenden
 Stelle bis zu drei Jahren von der Gewährung von Beiträgen aus dem Fonds ausgeschlossen werden.
-
 II. Kleinspiele
 § 24
 
@@ -322,11 +304,6 @@ d) Ort, Zeit, Dauer und Art der Veranstaltung;
 e) Art der Bekanntmachung des Ziehergebnisses und Frist, innert welcher die
 Gewinne verfallen.
 2 Das Amt für Arbeit kann weitere zweckdienliche Auskünfte verlangen.
-SRSZ 1.2.2021
-
-5
-
-542.111
 § 26
 
 b) Bewilligungsverfahren
@@ -337,6 +314,12 @@ gungsbehörde neben den Angaben gemäss § 25 die schriftliche Vereinbarung
 über die Entschädigung mit dem externen Organisator oder Lottier beizubringen.
 2 Die Entschädigungen der externen Organisatoren oder Lottiers gelten als Durchführungskosten gemäss Art. 34 Abs. 2 BGS und müssen in einem angemessenen
 Verhältnis zu den für gemeinnützige Zwecke vorgesehenen Mittel stehen.
+
+SRSZ 1.2.2025
+
+5
+
+542.111
 § 27
 
 c) Abrechnung
@@ -356,9 +339,9 @@ d) Lospreise
 1 Die Lospreise dürfen folgende Kaufpreise nicht übersteigen:
 
 a) Lotto-Dauerkarten
-Fr. 25.-b) Lotto-Einzelkarten
-Fr.   3.-c) Tombola-Lose
-Fr. 10.-2 Die Kaufpreise für Dauerkarten sowie die Anzahl der dafür spielberechtigten
+Fr. 	25.-b) Lotto-Einzelkarten
+Fr. 3.-c) Tombola-Lose
+Fr. 	10.-2 Die Kaufpreise für Dauerkarten sowie die Anzahl der dafür spielberechtigten
 Durchgänge sind an der Kasse deutlich anzuschreiben.
 3 Jeder Verkauf ist mit einem von der Vollzugsbehörde abgegebenen Beleg gegenüber dem Käufer und der Vollzugsbehörde zu quittieren.
 § 29
@@ -380,28 +363,28 @@ Einsatz vollumfänglich zurückzuerstatten.
 tung Einsicht in sämtliche Kontrollunterlagen zu gewähren.
 2 Bei Widerhandlungen gegen die bundes- oder kantonalrechtlichen Bestimmungen zum Geldspiel oder bei Nichtbefolgen von Weisungen der Aufsichts- und
 Vollzugsbehörde, kann die Kleinlotterie an einem Unterhaltungsanlass insbesondere unterbrochen oder abgebrochen werden. Diesfalls sind sämtliche eingenommenen Einsätze umgehend zurückzuerstatten.
-6
-
-542.111
 III. Schlussbestimmungen
 § 31
 
 1. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über den Fonds zur
-Förderung der Kultur vom 25. Juni 19964 aufgehoben.
+Förderung der Kultur vom 25. Juni 19967 aufgehoben.
 § 32
 
 2. Änderung bisherigen Rechts
 
-Die Verordnung über die Förderung des Sports vom 18. Dezember 2018 (SFV)5
+Die Verordnung über die Förderung des Sports vom 18. Dezember 2018 (SFV)8
 wird wie folgt geändert:
+6
+
+542.111
 Erlasstitel
 Verordnung über den Sport (Sportverordnung)
 Ingress
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf das Bundesgesetz über die die Förderung von Sport und Bewegung
-vom 17. Juni 20116,
+vom 17. Juni 20119,
 beschliesst:
 §1
 
@@ -412,53 +395,60 @@ Sportförderkonzept
 2 Dieses umschreibt die Sportförderung in den Bereichen Breitensport, Leistungs-
 
 sport und Sportinfrastruktur.
-
 §2
+
 Schulsport
-1 Der Erziehungsrat erlässt im Schulbereich die für den Vollzug der Bundesgesetzgebung über die Förderung von Sport und Bewegung erforderlichen Weisungen.
+
+1 Der Erziehungsrat erlässt im Schulbereich die für den Vollzug der Bundesgesetz-
+
+gebung über die Förderung von Sport und Bewegung erforderlichen Weisungen.
 2 Das Bildungsdepartement führt die Aufsicht über den Bewegungs- und Sportunterricht in der Schule.
-§3
+§ 3
 
 Jugend + Sport
 a) Kommission
-1 Der Regierungsrat wählt eine «Jugend+Sport»-Kommission mit höchstens elf
+
+1 Der
+
+Regierungsrat wählt eine «Jugend+Sport»-Kommission mit höchstens elf
 Mitgliedern, in der interessierte Verbände und Institutionen vertreten sind und die
 beratend tätig ist.
 2 Das Bildungsdepartement erlässt Richtlinien über den Geschäftsgang und den
 Aufgabenbereich der «Jugend+Sport»-Kommission.
-§4
 b) Aufsicht
+§ 4
 Das Bildungsdepartement führt die Aufsicht über das Programm «Jugend+Sport».
-§5
-
 c) Durchführung
-
+§ 5
 1 Die Durchführung des Programms «Jugend+Sport» sowie die Leitung der «Ju-
 
 gend+Sport»-Kommission obliegen dem Amt für Volksschulen und Sport.
-SRSZ 1.2.2021
-
-7
-
-542.111
-2 Lagerung, Wartung und Versand des «Jugend+Sport»-Materials besorgt die Re-
-
-tablierungsstelle des Amtes für Militär, Feuer- und Zivilschutz. Sie kontrolliert
+2 Lagerung, Wartung und Versand des «Jugend+Sport»-Materials besorgt die Retablierungsstelle des Amtes für Militär, Feuer- und Zivilschutz. Sie kontrolliert
 auch den Rückschub.
 §§ 6 bis 16 werden aufgehoben.
 § 33
 
 Veröffentlichung, Inkrafttreten
 
-1 Diese Verordnung tritt am 1. Januar 2021 in Kraft.7
+1 Diese Verordnung tritt am 1. Januar 2021 in Kraft.10
 2 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-1 GS 26-26.
-2 SRSZ 542.100.
-3 SR 935.51.
-4 GS 19-143.
-5 SRSZ 681.211.
-6 SR 415.0.
-7 Abl 2020 2843.
+SRSZ 1.2.2025
+
+7
+
+542.111
+﻿1 GS 26-26 mit Änderungen vom 20. August 2024 (DSV, GS 27-43a).
+﻿2 SRSZ 542.100.
+﻿3 Abs. 1 Bst. c in der Fassung vom 20. August 2024.
+﻿4 Aufgehoben am 20. August 2024.
+﻿5 Abs. 3 in der Fassung vom 20. August 2024.
+﻿6 SR 935.51.
+﻿7 GS 19-143.
+﻿8 SRSZ 681.211.
+﻿9 SR 415.0.
+﻿10 Abl 2020 2843; Änderungen vom 20. August 2024 am 1. Oktober 2024 (Abl 2024 2084) in
+
+Kraft getreten.
 
 8
