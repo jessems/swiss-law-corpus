@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/499"
 title: "Verordnung vom 12. Juni 2020 über den Tabakpräventionsfonds (TPFV)"
 short: "TPFV"
 lang: "de"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/499/20200801/de/xml/fedlex-data-admin-ch-eli-cc-2020-499-20200801-de-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/499/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2020-499-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Tabakpräventionsfonds
 
 (TPFV)
 
-vom 12. Juni 2020 (Stand am 1. August 2020)
+vom 12. Juni 2020 (Stand am 1. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -65,6 +65,7 @@ Finanzhilfen für Tabakpräventionsmassnahmen werden gewährt als:
 Die Geschäftsstelle hat insbesondere folgende Aufgaben:
 
 - a. Sie plant und initiiert Präventionsmassnahmen.
+- a<sup>bis</sup>.[^3] Sie kann Dritte mit der Durchführung von Präventionsmassnahmen beauftragen.
 - b. Sie entscheidet über die Gewährung von Finanzhilfen.
 - c. Sie informiert die Öffentlichkeit über ihre Aktivitäten.
 
@@ -89,7 +90,7 @@ Kostenbeiträge werden Organisationen der Tabakprävention und anderen Rechtstr�
 
 <sup>2</sup> Es besteht kein Anspruch auf Kostenbeiträge.
 
-<sup>3</sup> Abgabepflichtigen nach Artikel 38 der Tabaksteuerverordnung vom 14. Oktober 2009[^3] (TStV) und von ihnen finanziell unterstützten Personen werden keine Kostenbeiträge ausgerichtet.
+<sup>3</sup> Abgabepflichtigen nach Artikel 38 der Tabaksteuerverordnung vom 14. Oktober 2009[^4] (TStV) und von ihnen finanziell unterstützten Personen werden keine Kostenbeiträge ausgerichtet.
 
 <sup>4</sup> Kantonen, die Pauschalbeiträge nach Artikel 10 erhalten, werden Kostenbeiträge nur für Präventionsmassnahmen ausgerichtet, die sie ausserhalb ihres Tabakpräventionsprogramms treffen.
 
@@ -185,7 +186,7 @@ Die Pauschalbeiträge werden im Jahr ausbezahlt, für das die Pauschalbeiträge 
 
 ###### Art. 16 Stellung
 
-Die Fachkommission für den Tabakpräventionsfonds ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^4] (RVOV).
+Die Fachkommission für den Tabakpräventionsfonds ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^5] (RVOV).
 
 ###### Art. 17 Einsetzung, Zusammensetzung und Organisation
 
@@ -211,7 +212,7 @@ Die Fachkommission für den Tabakpräventionsfonds ist eine ständige Verwaltung
 
 ###### Art. 20 Übriges anwendbares Recht
 
-Im Übrigen gelten die Artikel 8*a*–8*i*<sup>ter</sup> RVOV[^5].
+Im Übrigen gelten die Artikel 8*a*–8*i*<sup>ter</sup> RVOV[^6].
 
 # 5. Abschnitt: Finanzen
 
@@ -219,7 +220,7 @@ Im Übrigen gelten die Artikel 8*a*–8*i*<sup>ter</sup> RVOV[^5].
 
 Der Fonds finanziert sich aus:
 
-- a. Abgaben nach Artikel 38 TStV[^6];
+- a. Abgaben nach Artikel 38 TStV[^7];
 - b. direkten Zuwendungen Dritter;
 - c. Zuwendungen Dritter an die Eidgenossenschaft, die aufgrund ihrer Auflagen dem Fonds zugewiesen werden können;
 - d. Zinserträgen und übrigen Erträgen aus den Aktiven.
@@ -228,13 +229,13 @@ Der Fonds finanziert sich aus:
 
 <sup>1</sup> Das Vermögen des Fonds wird bei der Eidgenössischen Finanzverwaltung angelegt und im Rahmen der zentralen Tresorerie verwaltet.
 
-<sup>2</sup> Die Verzinsung des Vermögens richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung vom 5. April 2006[^7].
+<sup>2</sup> Die Verzinsung des Vermögens richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung vom 5. April 2006[^8].
 
 <sup>3</sup> Die Zinserträge und die übrigen Erträge werden dem Fonds jährlich gutgeschrieben.
 
 ###### Art. 23 Mittelverwendung
 
-<sup>1</sup> Für die Pauschalbeiträge für kantonale Tabakpräventionsprogramme sind 15 Prozent der jährlichen Einnahmen aus den Abgaben nach Artikel 38 TStV[^8] vorgesehen.
+<sup>1</sup> Für die Pauschalbeiträge für kantonale Tabakpräventionsprogramme sind 15 Prozent der jährlichen Einnahmen aus den Abgaben nach Artikel 38 TStV[^9] vorgesehen.
 
 <sup>2</sup> Für Präventionsmassnahmen im Bereich Sport und Bewegung wird die Verwendung von 20–30 Prozent der jährlichen Einnahmen aus den Abgaben nach Artikel 38 TStV angestrebt.
 
@@ -260,13 +261,13 @@ Die Geschäftsstelle erstellt zuhanden des EDI insbesondere folgende Dokumente:
 
 ###### Art. 26 Finanzaufsicht
 
-Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 1967[^9] wahr.
+Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 1967[^10] wahr.
 
 # 7. Abschnitt: Schlussbestimmungen
 
 ###### Art. 27 Aufhebung eines anderen Erlasses
 
-Die Verordnung über den Tabakpräventionsfonds vom 5. März 2004[^10] wird aufgehoben.
+Die Verordnung über den Tabakpräventionsfonds vom 5. März 2004[^11] wird aufgehoben.
 
 ###### Art. 28 Pauschalbeiträge für die Jahre 2020 und 2021
 
@@ -299,11 +300,12 @@ Die Pauschalbeiträge für kantonale Tabakpräventionsprogramme werden nach dem 
 
 [^1]: SR 641.31
 [^2]: SR 611.0
-[^3]: SR 641.311
-[^4]: SR 172.010.1
+[^3]: Eingefügt durch Anhang 4 Ziff. II 4 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^4]: SR 641.311
 [^5]: SR 172.010.1
-[^6]: SR 641.311
-[^7]: SR 611.01
-[^8]: SR 641.311
-[^9]: SR 614.0
-[^10]: [AS 2004 1591, 2008 3159, 2009 5577 Art. 44 Ziff. 2, 2011 5227 Ziff. I 2.4, 2019 155 Anhang Ziff. 2]
+[^6]: SR 172.010.1
+[^7]: SR 641.311
+[^8]: SR 611.01
+[^9]: SR 641.311
+[^10]: SR 614.0
+[^11]: [AS 2004 1591; 2008 3159; 2009 5577 Art. 44 Ziff. 2; 2011 5227 Ziff. I 2.4; 2019 155 Anhang Ziff. 2]
