@@ -3,164 +3,113 @@ jurisdiction: "BL"
 number: "490.1"
 title: "Dekret zum Energiegesetz"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/222336/de"
+version: "2024-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/490.1/versions/4017/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4152"
-format: "pdf"
+format: "lexwork"
 ---
 
 490.1
 
-1
+Dekret<br>zum Energiegesetz
 
-Dekret
-zum Energiegesetz
-Vom 26. Januar 2017 (Stand 1. Juli 2017)
+Vom 26.01.2017 (Stand 01.10.2024)
+
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf §§ 8 und 10 des Energiegesetzes vom 16. Juni 2016 1),
+
+gestützt auf §§ 8 und 10 des Energiegesetzes vom 16. Juni 2016[^1],
+
 beschliesst:
 
-1 Erneuerbare Energie
-§ 1
-Anteil erneuerbarer Energie – Brauchwarmwassererwärmung
-1
-Das Brauchwarmwasser in neuen Wohnbauten, Schulen, Restaurants, Spitälern, Sportbauten, Hallenbädern und weiteren grossen Warmwasserverbrauchern muss zu mindestens 50% mit erneuerbarer Energie oder mit Abwärme
-erwärmt werden.
-2
-Absatz 1 gilt auch beim Ersatz eines zentralen Brauchwarmwassererwärmers.
-3
-Ist dies technisch nicht möglich, muss die Bauherrschaft beim Amt für Umweltschutz und Energie eine Ausnahmebewilligung beantragen. Im Gesuch
-muss nachvollziehbar dargelegt werden, weshalb keine bzw. nicht genügend
-erneuerbare Energie eingesetzt werden kann.
-§ 2
-Erneuerbare Energie
-1
-Als erneuerbare Energie gelten:
-a.
-Sonnenenergie thermisch oder elektrisch;
-b.
-Biomasse wie z.B. Holz;
-c.
-Geothermie wie z.B. Erdwärmesonden;
-d.
-Grundwasser;
-e.
-Umweltwärme.
-2
-Bei der Ermittlung eines Anteils erneuerbarer Energie kann die Wärme aus
-Wärmekraftkopplungsanlagen (auch aus fossil betriebenen) ebenfalls angerechnet werden.
+# 1 Erneuerbare Energie
 
-1) GS 2016.045, SGS 490
+###### § 1 Anteil erneuerbarer Energie – Wassererwärmer \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Das Warmwasser in neuen Wohnbauten, Schulen, Restaurants, Spitälern, Sportbauten, Hallenbädern und weiteren grossen Warmwasserverbrauchern muss zu mindestens 50 % mit erneuerbarer Energie oder mit Abwärme erwärmt werden. \*
 
-GS 2017.012
+<sup>2</sup> Abs. 1 gilt auch beim Ersatz eines zentralen Wassererwärmers oder wenn dieser mit zusätzlichen Wassererwärmern ergänzt wird. \*
 
-2
+<sup>3</sup> Ist dies technisch nicht möglich, muss die Bauherrschaft beim Amt für Umweltschutz und Energie eine Ausnahmebewilligung beantragen. Im Gesuch muss nachvollziehbar dargelegt werden, weshalb keine bzw. nicht genügend erneuerbare Energie eingesetzt werden kann.
 
-490.1
+###### § 1a \* Anteil erneuerbarer Energie – Heizwärmeerzeuger
 
-2 Gebäudeenergieausweis
-§ 3
-Gebäudeenergieausweis der Kantone (GEAK)
-1
-Bei Förderbeiträgen für Massnahmen bei der Wärmedämmung von Gebäuden ab einer Fördersumme des Bundes von CHF 10‘000 muss ein GEAK erstellt werden.
-2
-Setzt der Bund für einen solchen Förderbeitrag einen GEAK Plus voraus, so
-ist ein solcher, als Voraussetzung für den Förderbeitrag, zu erstellen.
-3
-Der GEAK hat dem aktuellen energetischen Zustand der Liegenschaft zu ent sprechen.
-4
-Förderbeiträge des Kantons sind von dieser Regelung nicht betroffen.
+<sup>1</sup> Bei Neubauten und ab 1. Januar 2026 auch beim Kesselersatz eines Heizwärmeerzeugers in bestehenden Bauten oder beim Brennerersatz eines Heizwärmeerzeugers, welcher älter als 15 Jahre ist, ist ein auf erneuerbaren Energien basierendes System einzusetzen, soweit es technisch möglich und über die Lebensdauer der Anlage wirtschaftlich ist.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Ist dies technisch nicht möglich oder über die Lebensdauer der Anlage nicht wirtschaftlich, so erteilt das Amt für Umweltschutz und Energie auf begründetes Gesuch hin eine Ausnahmebewilligung.
+
+###### § 2 Erneuerbare Energie
+
+<sup>1</sup> Als erneuerbare Energie gelten:
+
+- a. Sonnenenergie thermisch oder elektrisch;
+- b. Biomasse wie z.B. Holz;
+- c. Geothermie wie z.B. Erdwärmesonden;
+- d. Grundwasser;
+- e. \* Umweltwärme;
+- f. \* Anschluss an Fern- und Nahwärmenetze;
+- g. \* Abwärme aus z. B. industriellen Prozessen oder Abwasserreinigungsanlagen;
+- h \* erneuerbare flüssige, gasförmige und mit erneuerbarer Energie synthetisch hergestellte Brennstoffe.
+
+<sup>2</sup> Bei der Ermittlung eines Anteils erneuerbarer Energie kann die Wärme aus Wärmekraftkopplungsanlagen ebenfalls angerechnet werden, jedoch nicht aus fossil betriebenen. \*
+
+# 2 … \*
+
+###### § 3 \* …
+
+# 3 Ausnahmebestimmung \*
+
+###### § 4 \* Ausnahmebestimmung
+
+<sup>1</sup> Die Bestimmungen dieses Dekrets gelten auch dann, wenn keine Bewilligung notwendig ist (Eigenverantwortung).
+
+<sup>2</sup> Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Bestimmungen dieses Dekrets eine unverhältnismässige Härte, so kann die zuständige Behörde von sich aus oder auf Antrag der Eigentümerin oder des Eigentümers Ausnahmen gewähren, wenn dadurch keine öffentlichen Interessen wesentlich verletzt werden.
+
+<sup>3</sup> Die Ausnahmebewilligung, auf die kein Anspruch auf Gewährung besteht, kann mit Bedingungen und/oder Auflagen verknüpft werden.
 
 GS 2017.012
 
-490.1
+# Anhänge
 
-3
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/22154)
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+# Änderungstabelle - Nach Beschlussdatum
 
-Inkraft seit
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 26.01.2017 | 01.07.2017 | Erlass | Erstfassung | GS 2017.012 |
+| 19.10.2023 | 01.10.2024 | § 1 | Titel geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 1 Abs. 1 | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 1 Abs. 2 | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 1a | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. e. | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. f. | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. g. | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. h | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 2 | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | Titel 2 | aufgehoben | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 3 | aufgehoben | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | Titel 3 | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 4 | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | Anhang 1 | Inhalt geändert | GS 2024.039 |
 
-Element
+# Änderungstabelle - Nach Paragraf
 
-Wirkung
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 26.01.2017 | 01.07.2017 | Erstfassung | GS 2017.012 |
+| § 1 | 19.10.2023 | 01.10.2024 | Titel geändert | GS 2024.039 |
+| § 1 Abs. 1 | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| § 1 Abs. 2 | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| § 1a | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 1, Bst. e. | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| § 2 Abs. 1, Bst. f. | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 1, Bst. g. | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 1, Bst. h | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 2 | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| Titel 2 | 19.10.2023 | 01.10.2024 | aufgehoben | GS 2024.039 |
+| § 3 | 19.10.2023 | 01.10.2024 | aufgehoben | GS 2024.039 |
+| Titel 3 | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 4 | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| Anhang 1 | 19.10.2023 | 01.10.2024 | Inhalt geändert | GS 2024.039 |
 
-Publiziert mit
-
-26.01.2017
-
-01.07.2017
-
-Erlass
-
-Erstfassung
-
-GS 2017.012
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.012
-
-490.1
-
-4
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-26.01.2017
-
-01.07.2017
-
-Erstfassung
-
-GS 2017.012
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.012
-
-Erlasstitel
-
-Dekret zum Energiegesetz
-
-SGS-Nr.
-
-490.1
-
-GS-Nr.
-
-2017.012
-
-Erlassdatum 26. Januar 2017 (Landratsgeschäft 2016-294)
-In Kraft seit
-
-1. Juli 2017
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
+[^1]: GS 2016.045, SGS 490
