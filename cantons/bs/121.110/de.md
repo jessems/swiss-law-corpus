@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/5170/show_as_json"
+version: "2024-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/6403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Bürgerrechtsgesetz
 
 (BüRV)
 
-Vom 12. Dezember 2017 (Stand 1. Januar 2021)
+Vom 12. Dezember 2017 (Stand 1. Oktober 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -306,7 +306,7 @@ beschliesst:
 - b) Personen über 25 Jahre:
 - c) Familien:
 
-<sup>2</sup> Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürgerrecht folgende Gebühren (Einzelpersonen und Familien): Fr. 300. \*
+<sup>2</sup> Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürgerrecht folgende Gebühren (Einzelpersonen und Familien): Fr. 150. \*
 
 <sup>3</sup> Die Gebühren können in Ausnahmefällen bis zum doppelten Betrag erhöht oder bis zur Hälfte reduziert werden, wenn die Behandlung des Geschäfts einen erheblich über oder unter dem Durchschnitt liegenden Arbeitsaufwand erfordert.
 
@@ -361,6 +361,7 @@ KB 16.12.2017
 | 12.01.2021 | 01.01.2021 | § 30 Abs. 5 | aufgehoben | KB 16.01.2021 |
 | 12.01.2021 | 01.01.2021 | § 30a | eingefügt | KB 16.01.2021 |
 | 12.01.2021 | 01.01.2021 | § 31 Abs. 1 | geändert | KB 16.01.2021 |
+| 03.09.2024 | 01.10.2024 | § 30 Abs. 2 | geändert | KB 07.09.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -375,6 +376,7 @@ KB 16.12.2017
 | § 11 Abs. 3 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
 | § 15 Abs. 2 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
 | § 30 Abs. 2 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 30 Abs. 2 | 03.09.2024 | 01.10.2024 | geändert | KB 07.09.2024 |
 | § 30 Abs. 4 | 12.01.2021 | 01.01.2021 | aufgehoben | KB 16.01.2021 |
 | § 30 Abs. 5 | 12.01.2021 | 01.01.2021 | aufgehoben | KB 16.01.2021 |
 | § 30a | 12.01.2021 | 01.01.2021 | eingefügt | KB 16.01.2021 |
