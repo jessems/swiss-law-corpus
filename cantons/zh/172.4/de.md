@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.4"
 title: "Verordnung zum Bundesgesetz über die wirtschaftliche Landesversorgung"
 lang: "de"
-version: "2018-10-01"
-source: "https://zh.odat.ch/cc/172.4-102.html"
+version: "2024-10-01"
+source: "https://zh.odat.ch/cc/172.4-126.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23804"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>2</sup> Bei Bedarf stellt er der oder dem KDWL auf Antrag der Volkswirtschaftsdirektion Personal, Räumlichkeiten, Material und weitere Mittel zur Verfügung.[^5]
 
-###### § 3[^5] Volkswirtschaftsdirektion
+###### § 3[^6] Volkswirtschaftsdirektion
 
-Die Volkswirtschaftsdirektion bezeichnet die oder den KDWL und erlässt das Pflichtenheft.
+Die Volkswirtschaftsdirektion bezeichnet die oder den KDWL und legt deren oder dessen Pflichtenheft fest.
 
 ###### § 4[^5] KDWL
 
@@ -50,10 +50,10 @@ Die Volkswirtschaftsdirektion bezeichnet die oder den KDWL und erlässt das Pfli
 - c. informiert die Bevölkerung,
 - d. beaufsichtigt die GWL.
 
-<sup>2</sup> Sie oder er bezeichnet die Leiterinnen und Leiter
+<sup>2</sup> Sie oder er bezeichnet die Leiterinnen und Leiter der folgenden Einheiten und legt deren Pflichtenhefte fest:[^6]
 
-- a. der Fachbereiche Energie, Betriebe, Ernährung, Heilmittel, Logistik sowie Informations- und Kommunikationstechnologie (IKT),
-- b. der Stabsfunktionen Rechtsdienst, Information Bevölkerung und Geschäftsstelle.
+- a. Fachbereiche Energie, Betriebe, Ernährung, Heilmittel, Logistik sowie Informations- und Kommunikationstechnologie (IKT),
+- b. Stabsfunktionen Rechtsdienst, Information Bevölkerung und Geschäftsstelle.
 
 <sup>3</sup> Sie oder er sorgt dabei für eine angemessene Vertretung der Wirtschaft.
 
@@ -61,15 +61,13 @@ Die Volkswirtschaftsdirektion bezeichnet die oder den KDWL und erlässt das Pfli
 
 <sup>1</sup> Die Fachbereiche sind im Auftrag und nach Weisung der oder des KDWL tätig. Sie
 
-- a. nehmen die periodische Lagebeurteilung und Risikoanalyse vor,
-- b. erstellen Massnahmenpläne in ihren Bereichen und passen diese an,
-- c. vollziehen Vorschriften und Massnahmen,
-- d. bringen Fachwissen und Erfahrung aus der Wirtschaft oder der Verwaltung ein und vermitteln diese,
-- e. vernetzen sich mit den entsprechenden Organisationen der Wirtschaft und der Verwaltung.
+- a. erfüllen die Aufgaben gemäss ihrem Pflichtenheft,
+- b. bringen Fachwissen und Erfahrung aus der Wirtschaft oder der Verwaltung ein und vermitteln diese,
+- c. vernetzen sich mit den entsprechenden Organisationen der Wirtschaft und der Verwaltung.
 
-<sup>2</sup> Sie arbeiten mit den Geschäftsstellen des Bundes zusammen.
+<sup>2</sup> Sie sind in fachlicher Hinsicht Ansprechpartner der Geschäftsstellen des Bundes.
 
-###### § 4b[^6] Stabsfunktionen
+###### § 4b[^7] Stabsfunktionen
 
 <sup>1</sup> Die Stabsfunktionen Rechtsdienst, Information Bevölkerung und Geschäftsstelle sind im Auftrag und nach Weisung der oder des KDWL tätig.
 
@@ -83,13 +81,13 @@ Die Volkswirtschaftsdirektion bezeichnet die oder den KDWL und erlässt das Pfli
 
 <sup>1</sup> Die Gemeinden bezeichnen die GWL und legen deren Pflichtenhefte nach Weisung der oder des KDWL fest.
 
-<sup>2</sup> Die GWL erarbeiten nach Weisung der Leiterinnen und Leiter der Fachbereiche Verteilkonzepte und vollziehen die von der oder dem KDWL angeordneten Massnahmen.
+<sup>2</sup> Die GWL sorgen dafür, dass Mangellagen im Zuständigkeitsbereich der Gemeinden bewältigt und die von der oder dem KDWL angeordneten Massnahmen umgesetzt werden.[^6]
 
 ###### § 6[^5] Kosten
 
 <sup>1</sup> Der Kanton trägt die Kosten für die oder den KDWL, die Fachbereiche und Stabsfunktionen sowie die Ausbildung der Mitarbeiterinnen und Mitarbeiter der GWL.
 
-<sup>2</sup> Leiterinnen und Leiter der Fachbereiche und der Stabsfunktionen, die nicht beim Kanton angestellt sind, werden nach § 55 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^7] entschädigt.
+<sup>2</sup> Leiterinnen und Leiter der Fachbereiche und der Stabsfunktionen, die nicht beim Kanton angestellt sind, werden nach § 55 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^8] entschädigt.
 
 <sup>3</sup> Die Gemeinden tragen die übrigen Kosten der GWL.
 
@@ -98,5 +96,6 @@ Die Volkswirtschaftsdirektion bezeichnet die oder den KDWL und erlässt das Pfli
 [^3]: SR 531.
 [^4]: SR 531.11.
 [^5]: Fassung gemäss RRB vom 11. Juli 2018 (OS 73, 351; ABl 2018-07-27). In Kraft seit 1. Oktober 2018.
-[^6]: Eingefügt durch RRB vom 11. Juli 2018 (OS 73, 351; ABl 2018-07-27). In Kraft seit 1. Oktober 2018.
-[^7]: LS 177.111.
+[^6]: Fassung gemäss RRB vom 3. Juli 2024 (OS 79, 301; ABl 2024-07-19). In Kraft seit 1. Oktober 2024.
+[^7]: Eingefügt durch RRB vom 11. Juli 2018 (OS 73, 351; ABl 2018-07-27). In Kraft seit 1. Oktober 2018.
+[^8]: LS 177.111.
