@@ -4,8 +4,8 @@ sr: "412.101.220.73"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/434"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> juillet 2019 sur la formation professionnelle initiale d'installatrice sanitaire/installateur sanitaire avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/434/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-434-20240401-fr-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/434/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-434-20241001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’installatrice sanitaire / installateur sanitaire <br>avec certificat fédéral de capacité (CFC)
 
-du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> octobre 2024)
 
 | 47706 | Installatrice sanitaire CFC / Installateur sanitaire CFC Sanitärinstallateurin EFZ / Sanitärinstallateur EFZ Installatrice di impianti sanitari AFC /<br>Installatore di impianti sanitari AFC |
 |---|---|
@@ -192,13 +192,15 @@ Le plan de formation:
 
 # Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10 Exigences posées aux formateurs
+###### Art. 10[^8] Exigences posées aux formateurs
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
-- a. les contremaîtres sanitaires avec brevet fédéral;
-- b. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
-- c. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
+- a. les installateurs sanitaires CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les titulaires d’un certificat fédéral de capacité dans une profession apparentée justifiant des connaissances professionnelles requises propres aux installateurs sanitaires CFC et d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- c. les contremaîtres sanitaires avec brevet fédéral;
+- d. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
+- e. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
@@ -278,7 +280,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Mettre des conduites d’eau potable en service (CO b.6) Procéder à des travaux d’entretien (CO f.6) Procéder à des travaux de réparation (CO f.7) | 10 % |
 | 4 | Entretien professionnel | 15 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -385,7 +387,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d’installatrice sanitaire / installateur sanitaire avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d’installatrice sanitaire / installateur sanitaire avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -406,5 +408,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^6]: RS 412.101.241
 [^7]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2008 109, 2017 7331 ch. I 49 et II 49]
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 475).
+[^9]: RS 412.101.241
+[^10]: [RO 2008 109, 2017 7331 ch. I 49 et II 49]
