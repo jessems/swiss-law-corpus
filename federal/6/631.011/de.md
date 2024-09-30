@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-251-20220101-de-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2007-251-20241001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zollverordnung des EFD
 
 (ZV-EFD)
 
-vom 4. April 2007 (Stand am 1. Januar 2022)
+vom 4. April 2007 (Stand am 1. Oktober 2024)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -274,21 +274,24 @@ Anhang 1
 
 # Zolltarif für den Reiseverkehr
 
-| Zolltarifgruppe | Warenbezeichnung |  | Pauschalansatz <br>in Franken |
-|---|---|---|---|
-| 1 | Fleisch und Fleischzubereitungen, mit Ausnahme <br>von Wild |  |  |
-|  | – bis 10 kg pro Person |  | 17.– je kg |
-|  | – mehr als 10 kg pro Person |  | 23.– je kg |
-| 2 | Butter, Rahm |  | 16.– je kg/l |
-| 3 | Öle, Fette, Margarine zu Speisezwecken |  | 2.– je kg/l |
-| 4 | Alkoholische Getränke: |  |  |
-|  | – mit einem Alkoholgehalt bis 18 % Vol. |  | 2.– je l |
-|  | – mit einem Alkoholgehalt von über 18 % Vol. |  | 15.– je l |
-| 5 | Tabakfabrikate: |  |  |
-|  | – Zigaretten/Zigarren |  | –.25 je Stück |
-|  | – andere Tabakfabrikate |  | –.10 je Gramm |
-| 6 | Treibstoffe |  | –.75 je l |
-| 7 | Andere Waren |  | zollfrei |
+| Zolltarifgruppe | Warenbezeichnung | Pauschalansatz <br>in Franken |
+|---|---|---|
+| 1 | Fleisch und Fleischzubereitungen, mit Ausnahme <br>von Wild |  |
+| [tab] | – bis 10 kg pro Person | [tab]17.– je kg |
+| [tab] | – mehr als 10 kg pro Person | [tab]23.– je kg |
+| 2 | Butter, Rahm | 16.– je kg/l |
+| 3 | Öle, Fette, Margarine zu Speisezwecken | 2.– je kg/l |
+| 4 | Alkoholische Getränke: |  |
+| [tab] | – mit einem Alkoholgehalt bis 18 % Vol. | [tab] 2.– je l |
+| [tab] | – mit einem Alkoholgehalt von über 18 % Vol. | [tab]15.– je l |
+| 5 | Tabakfabrikate: |  |
+| [tab] | – Zigaretten/Zigarren/Tabakfabrikate zum Erhitzen | [tab]–.25 je Stück |
+| [tab] | – andere Tabakfabrikate | [tab]–.10 je Gramm |
+| [tab] | – nikotinhaltige Erzeugnisse zur Verwendung in elektronischen Zigaretten | [tab]–.25 je Milliliter |
+| [tab] | – nikotinhaltige Kartuschen | [tab]–.25 je Stück |
+| [tab] | – elektronische Einwegzigaretten | [tab]2.50 je Stück |
+| 6 | Treibstoffe | –.80 je l |
+| 7 | Andere Waren | zollfrei |
 
 Anhang 2
 
