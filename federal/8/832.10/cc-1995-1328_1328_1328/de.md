@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20240701-de-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20241001/de/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Krankenversicherung
 
 (KVG)
 
-vom 18. März 1994 (Stand am 1. Juli 2024)
+vom 18. März 1994 (Stand am 1. Oktober 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -488,7 +488,7 @@ Die Kantone können Leistungserbringer nach Artikel 35 Absatz 2 Buchstabe a, die
 
 <sup>2</sup> Die Einrichtungen nach Artikel 35 Absatz 2 Buchstabe n werden nur zugelassen, wenn die dort tätigen Ärzte und Ärztinnen die Voraussetzungen nach den Absätzen 1 und 1<sup>bis</sup> erfüllen.[^113]
 
-<sup>3</sup> Leistungserbringer nach den Absätzen 1, 1<sup>bis</sup> und 2 müssen sich einer zertifizierten Gemeinschaft oder Stammgemeinschaft nach Artikel 11 Buchstabe a des Bundesgesetzes vom 19. Juni 2015[^114] über das elektronische Patientendossier anschliessen.[^115]
+<sup>3</sup> Leistungserbringer nach den Absätzen 1, 1<sup>bis</sup> und 2 müssen sich einer zertifizierten Gemeinschaft oder Stammgemeinschaft nach Artikel 11 Buchstabe a des Bundesgesetzes vom 19. Juni 2015[^114] über das elektronische Patientendossier (EPDG) anschliessen.[^115]
 
 ###### Art. 38[^116] Ärzte und Ärztinnen sowie weitere Leistungserbringer: Aufsicht
 
@@ -516,7 +516,7 @@ Anstalten oder deren Abteilungen, die der stationären Behandlung akuter Krankhe
 - c. über zweckentsprechende medizinische Einrichtungen verfügen und eine zweckentsprechende pharmazeutische Versorgung gewährleisten;
 - d. der von einem oder mehreren Kantonen gemeinsam aufgestellten Planung für eine bedarfsgerechte Spitalversorgung entsprechen, wobei private Trägerschaften angemessen in die Planung einzubeziehen sind;
 - e. auf der nach Leistungsaufträgen in Kategorien gegliederten Spitalliste des Kantons aufgeführt sind;
-- f.[^117] sich einer zertifizierten Gemeinschaft oder Stammgemeinschaft nach Artikel 11 Buchstabe a des Bundesgesetzes vom 19. Juni 2015[^118] über das elektronische Patientendossier anschliessen.
+- f.[^117] sich einer zertifizierten Gemeinschaft oder Stammgemeinschaft nach Artikel 11 Buchstabe a EPDG[^118] anschliessen.
 
 <sup>1bis</sup> Der Kanton legt im Leistungsauftrag nach Absatz 1 Buchstabe e insbesondere die zu erbringenden Ausbildungsleistungen im Bereich der praktischen Ausbildung von Pflegefachpersonen fest. Er berücksichtigt dabei die Kriterien nach Artikel 3 des Bundesgesetzes vom 16. Dezember 2022[^119] über die Förderung der Ausbildung im Bereich der Pflege und das Ausbildungskonzept nach Artikel 4 des genannten Gesetzes.[^120]
 
@@ -599,7 +599,7 @@ Medizinische Gründe nach den Absätzen 2 und 3 liegen bei einem Notfall vor ode
 
 <sup>2</sup> Diese Karte mit Benutzerschnittstelle wird für die Rechnungsstellung der Leistungen nach diesem Gesetz verwendet.
 
-<sup>2bis</sup> Sie kann als Identifikationsmittel nach Artikel 7 Absatz 2 des Bundesgesetzes vom 19. Juni 2015[^151] über das elektronische Patientendossier verwendet werden.[^152]
+<sup>2bis</sup> Sie kann als Identifikationsmittel nach Artikel 7 Absatz 2 EPDG[^151] verwendet werden.[^152]
 
 <sup>3</sup> Der Bundesrat regelt nach Anhören der interessierten Kreise die Einführung der Karte durch die Versicherer und die anzuwendenden technischen Standards.
 
@@ -1100,7 +1100,14 @@ Die Leistungserbringer sind verpflichtet, den zuständigen Bundesbehörden die D
 
 <sup>4</sup> Der Bundesrat erlässt nähere Vorschriften zur Erhebung, Bearbeitung, Weitergabe und Veröffentlichung der Daten unter Wahrung des Verhältnismässigkeitsprinzips.
 
-## 4a. Kapitel:[^214] Pilotprojekte zur Eindämmung der Kostenentwicklung
+###### Art. 59a<sup>bis</sup>[^214] Elektronisches Patientendossier
+
+Die folgenden Behörden können auf die Abfragedienste nach Artikel 14 Absatz 1 EPDG[^215] zugreifen, soweit dies für die Kontrolle der Einhaltung der Pflicht der jeweiligen Leistungserbringer zum Anschluss an eine zertifizierte Gemeinschaft oder Stammgemeinschaft nach Artikel 11 Buchstabe a EPDG notwendig ist:
+
+- a. die Aufsichtsbehörde nach Artikel 38 Absatz 1;
+- b. die für die Aufsicht über die Leistungserbringer nach Artikel 35 Absatz 2 Buchstaben h−k zuständige kantonale Behörde.
+
+## 4a. Kapitel:[^216] Pilotprojekte zur Eindämmung der Kostenentwicklung
 
 ###### Art. 59b
 
@@ -1132,7 +1139,7 @@ Pilotprojekte, die einen der folgenden Bereiche betreffen, dürfen von Bestimmun
 
 ### 1. Abschnitt: …
 
-###### Art. 60[^215]
+###### Art. 60[^217]
 
 ### 2. Abschnitt: Prämien der Versicherten
 
@@ -1140,19 +1147,19 @@ Pilotprojekte, die einen der folgenden Bereiche betreffen, dürfen von Bestimmun
 
 <sup>1</sup> Der Versicherer legt die Prämien für seine Versicherten fest. Soweit dieses Gesetz keine Ausnahme vorsieht, erhebt der Versicherer von seinen Versicherten die gleichen Prämien.
 
-<sup>2</sup> Der Versicherer stuft die Prämien gemäss den kantonalen Kostenunterschieden ab. Für sehr kleine kantonale Versichertenbestände kann davon abgewichen werden. Massgebend ist der Wohnort der versicherten Person.[^216]
+<sup>2</sup> Der Versicherer stuft die Prämien gemäss den kantonalen Kostenunterschieden ab. Für sehr kleine kantonale Versichertenbestände kann davon abgewichen werden. Massgebend ist der Wohnort der versicherten Person.[^218]
 
-<sup>2bis</sup> Der Versicherer kann die Prämien regional abstufen. Das EDI legt die Regionen sowie die basierend auf den Kostenunterschieden zwischen den Regionen maximal zulässigen Prämienunterschiede einheitlich fest.[^217]
+<sup>2bis</sup> Der Versicherer kann die Prämien regional abstufen. Das EDI legt die Regionen sowie die basierend auf den Kostenunterschieden zwischen den Regionen maximal zulässigen Prämienunterschiede einheitlich fest.[^219]
 
-<sup>3</sup> Für Kinder und für junge Erwachsene setzt der Versicherer eine tiefere Prämie fest als für die übrigen Versicherten; die Prämie für Kinder muss tiefer sein als diejenige für junge Erwachsene.[^218]
+<sup>3</sup> Für Kinder und für junge Erwachsene setzt der Versicherer eine tiefere Prämie fest als für die übrigen Versicherten; die Prämie für Kinder muss tiefer sein als diejenige für junge Erwachsene.[^220]
 
-<sup>3bis</sup> Der Bundesrat kann die Prämienermässigungen nach Absatz 3 festlegen.[^219]
+<sup>3bis</sup> Der Bundesrat kann die Prämienermässigungen nach Absatz 3 festlegen.[^221]
 
-<sup>4</sup> Für Versicherte,die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen, sind die Prämien je Wohnsitzstaat zu berechnen. Der Bundesrat erlässt Vorschriften, wie die Prämien dieser Versicherten und das Inkasso zu gestalten sind.[^220]
+<sup>4</sup> Für Versicherte,die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen, sind die Prämien je Wohnsitzstaat zu berechnen. Der Bundesrat erlässt Vorschriften, wie die Prämien dieser Versicherten und das Inkasso zu gestalten sind.[^222]
 
-<sup>5</sup> …[^221]
+<sup>5</sup> …[^223]
 
-###### Art. 61a[^222] Prämienschuldnerin und -schuldner bei Kindern
+###### Art. 61a[^224] Prämienschuldnerin und -schuldner bei Kindern
 
 <sup>1</sup> Die Prämien für das Kind sind bis zum Ende des Monats, in dem dieses volljährig wird, ausschliesslich von dessen Eltern geschuldet. Das Kind kann für diese Prämien auch nach Eintritt der Volljährigkeit nicht belangt werden; eine dazu eingeleitete Betreibung ist nichtig.
 
@@ -1165,7 +1172,7 @@ Der eine Elternteil schuldet die Prämien allein, wenn der andere Elternteil nac
 - a. gemäss einem Unterhaltsvertrag oder einem gerichtlichen Entscheid verpflichtet ist, Unterhaltsbeiträge für das Kind zu bezahlen, welche die Prämien enthalten; und
 - b. diese Unterhaltsbeiträge bezahlt hat.
 
-###### Art. 61b[^223] Prämienerhebung für Versicherte mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich
+###### Art. 61b[^225] Prämienerhebung für Versicherte mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich
 
 Die Prämien der Familienangehörigen einer auf Grund einer Erwerbstätigkeit in der Schweiz, des Bezugs einer schweizerischen Rente oder einer Leistung der schweizerischen Arbeitslosenversicherung versicherten Person werden bei dieser Person erhoben.
 
@@ -1180,13 +1187,13 @@ Der Bundesrat kann weitere Versicherungsformen zulassen, namentlich solche, bei 
 - a. die Versicherten die Möglichkeit erhalten, sich gegen eine Prämienermässigung stärker als nach Artikel 64 an den Kosten zu beteiligen;
 - b. die Höhe der Prämie der Versicherten sich danach richtet, ob sie während einer bestimmten Zeit Leistungen in Anspruch genommen haben oder nicht.
 
-<sup>2bis</sup> Die Kostenbeteiligung wie auch der Verlust der Prämienermässigung bei Versicherungsformen nach Absatz 2 dürfen weder bei einer Krankenkasse noch bei einer privaten Versicherungseinrichtung versichert werden. Ebenso ist es Vereinen, Stiftungen oder anderen Institutionen verboten, die Übernahme der Kosten, die sich aus diesen Versicherungsformen ergeben, vorzusehen. Von diesem Verbot ausgenommen ist die Übernahme von Kostenbeteiligungen auf Grund öffentlich-rechtlicher Vorschriften des Bundes oder der Kantone.[^224]
+<sup>2bis</sup> Die Kostenbeteiligung wie auch der Verlust der Prämienermässigung bei Versicherungsformen nach Absatz 2 dürfen weder bei einer Krankenkasse noch bei einer privaten Versicherungseinrichtung versichert werden. Ebenso ist es Vereinen, Stiftungen oder anderen Institutionen verboten, die Übernahme der Kosten, die sich aus diesen Versicherungsformen ergeben, vorzusehen. Von diesem Verbot ausgenommen ist die Übernahme von Kostenbeteiligungen auf Grund öffentlich-rechtlicher Vorschriften des Bundes oder der Kantone.[^226]
 
-<sup>3</sup> Der Bundesrat regelt die besonderen Versicherungsformen näher. Er legt insbesondere aufgrund versicherungsmässiger Erfordernisse Höchstgrenzen für die Prämienermässigungen und Mindestgrenzen für die Prämienzuschläge fest. Der Risikoausgleich nach den Artikeln 16–17*a* bleibt in jedem Fall vorbehalten.[^225]
+<sup>3</sup> Der Bundesrat regelt die besonderen Versicherungsformen näher. Er legt insbesondere aufgrund versicherungsmässiger Erfordernisse Höchstgrenzen für die Prämienermässigungen und Mindestgrenzen für die Prämienzuschläge fest. Der Risikoausgleich nach den Artikeln 16–17*a* bleibt in jedem Fall vorbehalten.[^227]
 
 ###### Art. 63 Entschädigungen an Dritte
 
-<sup>1</sup> Übernimmt ein Arbeitgeberverband, ein Arbeitnehmerverband oder eine Fürsorgebehörde Aufgaben zur Durchführung der Krankenversicherung, so hat ihnen der Versicherer dafür eine angemessene Entschädigung auszurichten. Dies gilt in Abweichung von Artikel 28 Absatz 1 ATSG[^226] auch, wenn ein Arbeitgeber solche Aufgaben übernimmt.[^227]
+<sup>1</sup> Übernimmt ein Arbeitgeberverband, ein Arbeitnehmerverband oder eine Fürsorgebehörde Aufgaben zur Durchführung der Krankenversicherung, so hat ihnen der Versicherer dafür eine angemessene Entschädigung auszurichten. Dies gilt in Abweichung von Artikel 28 Absatz 1 ATSG[^228] auch, wenn ein Arbeitgeber solche Aufgaben übernimmt.[^229]
 
 <sup>2</sup> Der Bundesrat legt Höchstgrenzen für die Entschädigungen fest.
 
@@ -1196,7 +1203,7 @@ Der Bundesrat kann weitere Versicherungsformen zulassen, namentlich solche, bei 
 
 <sup>1</sup> Die Versicherten beteiligen sich an den Kosten der für sie erbrachten Leistungen.
 
-<sup>1bis</sup> Die Kostenbeteiligung für das Kind ist bis zum Ende des Monats, in dem dieses volljährig wird, ausschliesslich von den Personen geschuldet, die die Prämien schulden. Das Kind kann für diese Kostenbeteiligung auch nach Eintritt der Volljährigkeit nicht belangt werden; eine dazu eingeleitete Betreibung ist nichtig.[^228]
+<sup>1bis</sup> Die Kostenbeteiligung für das Kind ist bis zum Ende des Monats, in dem dieses volljährig wird, ausschliesslich von den Personen geschuldet, die die Prämien schulden. Das Kind kann für diese Kostenbeteiligung auch nach Eintritt der Volljährigkeit nicht belangt werden; eine dazu eingeleitete Betreibung ist nichtig.[^230]
 
 <sup>2</sup>
 
@@ -1218,66 +1225,66 @@ Der Bundesrat kann:
 - a. für bestimmte Leistungen eine höhere Kostenbeteiligung vorsehen;
 - b. für Dauerbehandlungen sowie für Behandlungen schwerer Krankheiten die Kostenbeteiligung herabsetzen oder aufheben;
 - c. die Kostenbeteiligung bei einer Versicherung mit eingeschränkter Wahl des Leistungserbringers nach Artikel 41 Absatz 4 aufheben, wenn sie sich als nicht zweckmässig erweist;
-- d.[^229] einzelne Leistungen der medizinischen Prävention von der Franchise ausnehmen. Dabei handelt es sich um Leistungen, die im Rahmen von national oder kantonal organisierten Präventionsprogrammen durchgeführt werden.
+- d.[^231] einzelne Leistungen der medizinischen Prävention von der Franchise ausnehmen. Dabei handelt es sich um Leistungen, die im Rahmen von national oder kantonal organisierten Präventionsprogrammen durchgeführt werden.
 
 <sup>7</sup>
 
 Für folgende Leistungen darf der Versicherer keine Kostenbeteiligung erheben:
 
 - a. Leistungen nach Artikel 29 Absatz 2;
-- b. Leistungen nach den Artikeln 25 und 25*a*, die ab der 13. Schwangerschaftswoche, während der Niederkunft und bis acht Wochen nach der Niederkunft erbracht werden.[^230]
+- b. Leistungen nach den Artikeln 25 und 25*a*, die ab der 13. Schwangerschaftswoche, während der Niederkunft und bis acht Wochen nach der Niederkunft erbracht werden.[^232]
 
-<sup>8</sup> Kostenbeteiligungen dürfen weder bei einer Krankenkasse noch bei einer privaten Versicherungseinrichtung versichert werden. Ebenso ist es Vereinen, Stiftungen oder anderen Institutionen verboten, die Übernahme dieser Kosten vorzusehen. Von diesem Verbot ausgenommen ist die Übernahme von Kostenbeteiligungen auf Grund öffentlich-rechtlicher Vorschriften des Bundes oder der Kantone.[^231]
+<sup>8</sup> Kostenbeteiligungen dürfen weder bei einer Krankenkasse noch bei einer privaten Versicherungseinrichtung versichert werden. Ebenso ist es Vereinen, Stiftungen oder anderen Institutionen verboten, die Übernahme dieser Kosten vorzusehen. Von diesem Verbot ausgenommen ist die Übernahme von Kostenbeteiligungen auf Grund öffentlich-rechtlicher Vorschriften des Bundes oder der Kantone.[^233]
 
-### 3a. Abschnitt:[^232] Nichtbezahlung von Prämien und Kostenbeteiligungen
+### 3a. Abschnitt:[^234] Nichtbezahlung von Prämien und Kostenbeteiligungen
 
-###### Art. 64a[^233]
+###### Art. 64a[^235]
 
 <sup>1</sup> Bezahlt die versicherte Person fällige Prämien oder Kostenbeteiligungen nicht, so hat der Versicherer ihr, nach mindestens einer schriftlichen Mahnung, eine Zahlungsaufforderung zuzustellen, ihr eine Nachfrist von 30 Tagen einzuräumen und sie auf die Folgen des Zahlungsverzuges (Abs. 2) hinzuweisen.
 
-<sup>1bis</sup> Ist die versicherte Person minderjährig, so sind die Bestimmungen über die Nichtbezahlung von Prämien und Kostenbeteiligungen auf ihre Eltern oder den Elternteil, der die Prämien schuldet, anzuwenden.[^234]
+<sup>1bis</sup> Ist die versicherte Person minderjährig, so sind die Bestimmungen über die Nichtbezahlung von Prämien und Kostenbeteiligungen auf ihre Eltern oder den Elternteil, der die Prämien schuldet, anzuwenden.[^236]
 
 <sup>2</sup> Bezahlt die versicherte Person trotz Zahlungsaufforderung die Prämien, Kostenbeteiligungen und Verzugszinse nicht innert der gesetzten Frist, so muss der Versicherer die Betreibung anheben. Der Kanton kann verlangen, dass der Versicherer der zuständigen kantonalen Behörde die Schuldnerinnen und Schuldner, die betrieben werden, bekannt gibt.
 
 <sup>3</sup> Der Versicherer gibt der zuständigen kantonalen Behörde die betroffenen Versicherten sowie, pro Schuldner und Schuldnerin, den Gesamtbetrag der Forderungen aus der obligatorischen Krankenpflegeversicherung (ausstehende Prämien und Kostenbeteiligungen sowie Verzugszinse und Betreibungskosten) bekannt, die während des berücksichtigten Zeitraumes zur Ausstellung eines Verlustscheines oder eines gleichwertigen Rechtstitels geführt haben. Er ersucht die vom Kanton bezeichnete Revisionsstelle, die Richtigkeit der Daten, die er dem Kanton bekannt gegeben hat, zu bestätigen und übermittelt die Bestätigung dem Kanton.
 
-<sup>4</sup> Der Kanton übernimmt 85 Prozent der Forderungen, die Gegenstand der Bekanntgabe nach Absatz 3 waren.[^235]
+<sup>4</sup> Der Kanton übernimmt 85 Prozent der Forderungen, die Gegenstand der Bekanntgabe nach Absatz 3 waren.[^237]
 
 <sup>5</sup> Der Versicherer bewahrt die Verlustscheine und die gleichwertigen Rechtstitel bis zur vollständigen Bezahlung der ausstehenden Forderungen auf. Sobald die versicherte Person ihre Schuld vollständig oder teilweise gegenüber dem Versicherer beglichen hat, erstattet dieser 50 Prozent des von der versicherten Person erhaltenen Betrages an den Kanton zurück.
 
-<sup>6</sup> In Abweichung von Artikel 7 kann die säumige versicherte Person den Versicherer nicht wechseln, solange die ausstehenden Prämien, Kostenbeteiligungen, Verzugszinse und Betreibungskosten nicht vollständig bezahlt sind. Kinder können den Versicherer nicht wechseln, wenn solche Ausstände für sie bestehen. Versicherte, die nur Ausstände für ihre Kinder haben, dürfen den Versicherer trotzdem wechseln. Artikel 7 Absätze 3 und 4 bleibt vorbehalten.[^236]
+<sup>6</sup> In Abweichung von Artikel 7 kann die säumige versicherte Person den Versicherer nicht wechseln, solange die ausstehenden Prämien, Kostenbeteiligungen, Verzugszinse und Betreibungskosten nicht vollständig bezahlt sind. Kinder können den Versicherer nicht wechseln, wenn solche Ausstände für sie bestehen. Versicherte, die nur Ausstände für ihre Kinder haben, dürfen den Versicherer trotzdem wechseln. Artikel 7 Absätze 3 und 4 bleibt vorbehalten.[^238]
 
-<sup>7</sup> Die Kantone können versicherte Personen, die ihrer Prämienpflicht trotz Betreibung nicht nachkommen, auf einer Liste erfassen, welche nur den Leistungserbringern, der Gemeinde und dem Kanton zugänglich ist. Die Versicherer schieben für diese Versicherten auf Meldung des Kantons die Übernahme der Kosten für Leistungen mit Ausnahme der Notfallbehandlungen auf und erstatten der zuständigen kantonalen Behörde Meldung über den Leistungsaufschub und dessen Aufhebung nach Begleichung der ausstehenden Forderungen. Eine Notfallbehandlung liegt vor, wenn die Behandlung nicht aufgeschoben werden kann. Dies ist der Fall, wenn die versicherte Person ohne sofortige Behandlung gesundheitliche Schäden oder den Tod befürchten muss oder die Gesundheit anderer Personen gefährden kann.[^237]
+<sup>7</sup> Die Kantone können versicherte Personen, die ihrer Prämienpflicht trotz Betreibung nicht nachkommen, auf einer Liste erfassen, welche nur den Leistungserbringern, der Gemeinde und dem Kanton zugänglich ist. Die Versicherer schieben für diese Versicherten auf Meldung des Kantons die Übernahme der Kosten für Leistungen mit Ausnahme der Notfallbehandlungen auf und erstatten der zuständigen kantonalen Behörde Meldung über den Leistungsaufschub und dessen Aufhebung nach Begleichung der ausstehenden Forderungen. Eine Notfallbehandlung liegt vor, wenn die Behandlung nicht aufgeschoben werden kann. Dies ist der Fall, wenn die versicherte Person ohne sofortige Behandlung gesundheitliche Schäden oder den Tod befürchten muss oder die Gesundheit anderer Personen gefährden kann.[^239]
 
-<sup>7bis</sup> Versicherte, die volljährig geworden sind, können den Versicherer in Abweichung von Absatz 6 auf das Ende des Kalenderjahres auch wechseln, wenn Prämien, Kostenbeteiligungen, Verzugszinse oder Betreibungskosten aus der Zeit ihrer Minderjährigkeit ausstehen. Bei versicherungspflichtigen Familienangehörigen mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, Norwegen oder im Vereinigten Königreich geht Artikel 4*a*vor.[^238]
+<sup>7bis</sup> Versicherte, die volljährig geworden sind, können den Versicherer in Abweichung von Absatz 6 auf das Ende des Kalenderjahres auch wechseln, wenn Prämien, Kostenbeteiligungen, Verzugszinse oder Betreibungskosten aus der Zeit ihrer Minderjährigkeit ausstehen. Bei versicherungspflichtigen Familienangehörigen mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, Norwegen oder im Vereinigten Königreich geht Artikel 4*a*vor.[^240]
 
-<sup>7ter</sup> Die Kantone und die Versicherer tauschen ihre Daten nach einem einheitlichen Standard aus. Der Bundesrat regelt die Einzelheiten, nachdem er die Kantone und die Versicherer angehört hat.[^239]
+<sup>7ter</sup> Die Kantone und die Versicherer tauschen ihre Daten nach einem einheitlichen Standard aus. Der Bundesrat regelt die Einzelheiten, nachdem er die Kantone und die Versicherer angehört hat.[^241]
 
-<sup>8</sup> Der Bundesrat legt die Aufgaben der Revisionsstelle fest und bezeichnet die einem Verlustschein gleichzusetzenden Rechtstitel. Er regelt zudem die Gebühren für Mahnungen und Zahlungsaufforderungen, die Einzelheiten des Mahn- und Betreibungsverfahrens sowie der Zahlungen der Kantone an die Versicherer.[^240]
+<sup>8</sup> Der Bundesrat legt die Aufgaben der Revisionsstelle fest und bezeichnet die einem Verlustschein gleichzusetzenden Rechtstitel. Er regelt zudem die Gebühren für Mahnungen und Zahlungsaufforderungen, die Einzelheiten des Mahn- und Betreibungsverfahrens sowie der Zahlungen der Kantone an die Versicherer.[^242]
 
-<sup>9</sup> Der Bundesrat erlässt Bestimmungen über die Nichtbezahlung von Prämien und Kostenbeteiligungen der versicherungspflichtigen Personen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen. Ist es nach dem Recht des betreffenden Staates möglich, dass der Versicherer die unbezahlten Prämien und Kostenbeteiligungen einbringt, so kann der Bundesrat die Kantone zur Übernahme von 85 Prozent der Forderungen, die Gegenstand der Bekanntgabe nach Absatz 3 waren, verpflichten. Ist es nach dem Recht des betreffenden Staates nicht möglich, so kann der Bundesrat den Versicherern das Recht gewähren, die Übernahme der Kosten für die Leistungen aufzuschieben.[^241]
+<sup>9</sup> Der Bundesrat erlässt Bestimmungen über die Nichtbezahlung von Prämien und Kostenbeteiligungen der versicherungspflichtigen Personen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen. Ist es nach dem Recht des betreffenden Staates möglich, dass der Versicherer die unbezahlten Prämien und Kostenbeteiligungen einbringt, so kann der Bundesrat die Kantone zur Übernahme von 85 Prozent der Forderungen, die Gegenstand der Bekanntgabe nach Absatz 3 waren, verpflichten. Ist es nach dem Recht des betreffenden Staates nicht möglich, so kann der Bundesrat den Versicherern das Recht gewähren, die Übernahme der Kosten für die Leistungen aufzuschieben.[^243]
 
 ### 4. Abschnitt: Prämienverbilligung durch Beiträge der öffentlichen Hand
 
-###### Art. 65[^242] Prämienverbilligung durch die Kantone
+###### Art. 65[^244] Prämienverbilligung durch die Kantone
 
-<sup>1</sup> Die Kantone gewähren den Versicherten in bescheidenen wirtschaftlichen Verhältnissen Prämienverbilligungen. Sie bezahlen den Beitrag für die Prämienverbilligung direkt an die Versicherer, bei denen diese Personen versichert sind. Der Bundesrat kann die Anspruchsberechtigung auf versicherungspflichtige Personen ohne Wohnsitz in der Schweiz ausdehnen, die sich längere Zeit in der Schweiz aufhalten.[^243]
+<sup>1</sup> Die Kantone gewähren den Versicherten in bescheidenen wirtschaftlichen Verhältnissen Prämienverbilligungen. Sie bezahlen den Beitrag für die Prämienverbilligung direkt an die Versicherer, bei denen diese Personen versichert sind. Der Bundesrat kann die Anspruchsberechtigung auf versicherungspflichtige Personen ohne Wohnsitz in der Schweiz ausdehnen, die sich längere Zeit in der Schweiz aufhalten.[^245]
 
-<sup>1bis</sup> Für untere und mittlere Einkommen verbilligen die Kantone die Prämien der Kinder um mindestens 80 Prozent und die Prämien der jungen Erwachsenen in Ausbildung um mindestens 50 Prozent.[^244]
+<sup>1bis</sup> Für untere und mittlere Einkommen verbilligen die Kantone die Prämien der Kinder um mindestens 80 Prozent und die Prämien der jungen Erwachsenen in Ausbildung um mindestens 50 Prozent.[^246]
 
-<sup>2</sup> Der Datenaustausch zwischen den Kantonen und den Versicherern erfolgt nach einem einheitlichen Standard. Der Bundesrat regelt die Einzelheiten nach Anhörung der Kantone und der Versicherer.[^245]
+<sup>2</sup> Der Datenaustausch zwischen den Kantonen und den Versicherern erfolgt nach einem einheitlichen Standard. Der Bundesrat regelt die Einzelheiten nach Anhörung der Kantone und der Versicherer.[^247]
 
 <sup>3</sup> Die Kantone sorgen dafür, dass bei der Überprüfung der Anspruchsvoraussetzungen, insbesondere auf Antrag der versicherten Person, die aktuellsten Einkommens- und Familienverhältnisse berücksichtigt werden. Nach der Feststellung der Bezugsberechtigung sorgen die Kantone zudem dafür, dass die Auszahlung der Prämienverbilligung so erfolgt, dass die anspruchsberechtigten Personen ihrer Prämienzahlungspflicht nicht vorschussweise nachkommen müssen.
 
 <sup>4</sup> Die Kantone informieren die Versicherten regelmässig über das Recht auf Prämienverbilligung.
 
-<sup>4bis</sup> Der Kanton meldet dem Versicherer die Versicherten, die Anspruch auf eine Prämienverbilligung haben, und die Höhe der Verbilligung so früh, dass der Versicherer die Prämienverbilligung bei der Prämienfakturierung berücksichtigen kann. Der Versicherer informiert die anspruchsberechtigte Person spätestens bei der nächsten Fakturierung über die tatsächliche Prämienverbilligung.[^246]
+<sup>4bis</sup> Der Kanton meldet dem Versicherer die Versicherten, die Anspruch auf eine Prämienverbilligung haben, und die Höhe der Verbilligung so früh, dass der Versicherer die Prämienverbilligung bei der Prämienfakturierung berücksichtigen kann. Der Versicherer informiert die anspruchsberechtigte Person spätestens bei der nächsten Fakturierung über die tatsächliche Prämienverbilligung.[^248]
 
-<sup>5</sup> Die Versicherer sind verpflichtet, bei der Prämienverbilligung über die Bestimmungen betreffend die Amts- und Verwaltungshilfe nach Artikel 82 hinaus mitzuwirken.[^247]
+<sup>5</sup> Die Versicherer sind verpflichtet, bei der Prämienverbilligung über die Bestimmungen betreffend die Amts- und Verwaltungshilfe nach Artikel 82 hinaus mitzuwirken.[^249]
 
-<sup>6</sup> Die Kantone machen dem Bund zur Überprüfung der sozial- und familienpolitischen Ziele anonymisierte Angaben über die begünstigten Versicherten. Der Bundesrat erlässt die notwendigen Vorschriften dazu.[^248]
+<sup>6</sup> Die Kantone machen dem Bund zur Überprüfung der sozial- und familienpolitischen Ziele anonymisierte Angaben über die begünstigten Versicherten. Der Bundesrat erlässt die notwendigen Vorschriften dazu.[^250]
 
-###### Art. 65a[^249] Prämienverbilligung durch die Kantone für Versicherte, <br>die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen
+###### Art. 65a[^251] Prämienverbilligung durch die Kantone für Versicherte, <br>die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen
 
 Die Kantone gewähren folgenden Versicherten in bescheidenen wirtschaftlichen Verhältnissen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen, Prämienverbilligungen:
 
@@ -1285,7 +1292,7 @@ Die Kantone gewähren folgenden Versicherten in bescheidenen wirtschaftlichen Ve
 - b. den Familienangehörigen von Kurzaufenthaltern und ‑aufenthalterinnen, von Aufenthaltern und Aufenthalterinnen und von Niedergelassenen;
 - c. den Bezügern und Bezügerinnen einer Leistung der schweizerischen Arbeitslosenversicherung sowie deren Familienangehörigen.
 
-###### Art. 66[^250] Bundesbeitrag
+###### Art. 66[^252] Bundesbeitrag
 
 <sup>1</sup> Der Bund gewährt den Kantonen jährlich einen Beitrag zur Verbilligung der Prämien im Sinne der Artikel 65 und 65*a*.
 
@@ -1293,9 +1300,9 @@ Die Kantone gewähren folgenden Versicherten in bescheidenen wirtschaftlichen Ve
 
 <sup>3</sup> Der Bundesrat setzt die Anteile der einzelnen Kantone am Bundesbeitrag nach deren Wohnbevölkerung sowie nach der Anzahl der Versicherten nach Artikel 65*a* Buchstabe a fest.
 
-###### Art. 66a[^251] Prämienverbilligung durch den Bund für Versicherte, <br>die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen[^252]
+###### Art. 66a[^253] Prämienverbilligung durch den Bund für Versicherte, <br>die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen[^254]
 
-<sup>1</sup> Der Bund gewährt den Versicherten in bescheidenen wirtschaftlichen Verhältnissen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen und eine schweizerische Rente beziehen, Prämienverbilligungen; die Verbilligung wird auch ihren in der Schweiz versicherten Familienangehörigen gewährt.[^253]
+<sup>1</sup> Der Bund gewährt den Versicherten in bescheidenen wirtschaftlichen Verhältnissen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen und eine schweizerische Rente beziehen, Prämienverbilligungen; die Verbilligung wird auch ihren in der Schweiz versicherten Familienangehörigen gewährt.[^255]
 
 <sup>2</sup> Die Finanzierung der Beiträge zur Prämienverbilligung an die Versicherten nach Absatz 1 erfolgt durch den Bund.
 
@@ -1305,7 +1312,7 @@ Die Kantone gewähren folgenden Versicherten in bescheidenen wirtschaftlichen Ve
 
 ###### Art. 67 Beitritt
 
-<sup>1</sup> Wer in der Schweiz Wohnsitz hat oder erwerbstätig ist und das 15., aber noch nicht das 65. Altersjahr vollendet hat, kann bei einem Versicherer nach Artikel 2 Absatz 1 KVAG[^254] oder Artikel 3 KVAG eine Taggeldversicherung abschliessen.[^255]
+<sup>1</sup> Wer in der Schweiz Wohnsitz hat oder erwerbstätig ist und das 15., aber noch nicht das 65. Altersjahr vollendet hat, kann bei einem Versicherer nach Artikel 2 Absatz 1 KVAG[^256] oder Artikel 3 KVAG eine Taggeldversicherung abschliessen.[^257]
 
 <sup>2</sup> Er kann hiefür einen anderen Versicherer wählen als für die obligatorische Krankenpflegeversicherung.
 
@@ -1317,7 +1324,7 @@ Die Taggeldversicherung kann als Kollektivversicherung abgeschlossen werden. Kol
 - b. Arbeitgeberorganisationen und Berufsverbänden für ihre Mitglieder und die Arbeitnehmer und Arbeitnehmerinnen ihrer Mitglieder;
 - c. Arbeitnehmerorganisationen für ihre Mitglieder.
 
-###### Art. 68[^256]
+###### Art. 68[^258]
 
 ###### Art. 69 Versicherungsvorbehalt
 
@@ -1355,21 +1362,21 @@ Der neue Versicherer darf keine neuen Vorbehalte anbringen, wenn die versicherte
 
 <sup>1</sup> Der Versicherer vereinbart mit dem Versicherungsnehmer das versicherte Taggeld. Sie können die Deckung auf Krankheit und Mutterschaft beschränken.
 
-<sup>1bis</sup> Die übernommenen Leistungen werden der Periode der Arbeitsunfähigkeit zugeordnet.[^257]
+<sup>1bis</sup> Die übernommenen Leistungen werden der Periode der Arbeitsunfähigkeit zugeordnet.[^259]
 
-<sup>2</sup> Der Taggeldanspruch entsteht, wenn die versicherte Person mindestens zur Hälfte arbeitsunfähig (Art. 6 ATSG[^258]) ist.[^259] Ist nichts anderes vereinbart, so entsteht der Anspruch am dritten Tag nach der Erkrankung. Der Leistungsbeginn kann gegen eine entsprechende Herabsetzung der Prämie aufgeschoben werden. Wird für den Anspruch auf Taggeld eine Wartefrist vereinbart, während welcher der Arbeitgeber zur Lohnfortzahlung verpflichtet ist, so kann die Mindestbezugsdauer des Taggeldes um diese Frist verkürzt werden.
+<sup>2</sup> Der Taggeldanspruch entsteht, wenn die versicherte Person mindestens zur Hälfte arbeitsunfähig (Art. 6 ATSG[^260]) ist.[^261] Ist nichts anderes vereinbart, so entsteht der Anspruch am dritten Tag nach der Erkrankung. Der Leistungsbeginn kann gegen eine entsprechende Herabsetzung der Prämie aufgeschoben werden. Wird für den Anspruch auf Taggeld eine Wartefrist vereinbart, während welcher der Arbeitgeber zur Lohnfortzahlung verpflichtet ist, so kann die Mindestbezugsdauer des Taggeldes um diese Frist verkürzt werden.
 
-<sup>3</sup> Das Taggeld ist für eine oder mehrere Erkrankungen während mindestens 720 Tagen innerhalb von 900 Tagen zu leisten. Artikel 67 ATSG ist nicht anwendbar.[^260]
+<sup>3</sup> Das Taggeld ist für eine oder mehrere Erkrankungen während mindestens 720 Tagen innerhalb von 900 Tagen zu leisten. Artikel 67 ATSG ist nicht anwendbar.[^262]
 
 <sup>4</sup> Bei teilweiser Arbeitsunfähigkeit wird ein entsprechend gekürztes Taggeld während der in Absatz 3 vorgesehenen Dauer geleistet. Der Versicherungsschutz für die restliche Arbeitsfähigkeit bleibt erhalten.
 
-<sup>5</sup> Bei Kürzung des Taggeldes infolge Überentschädigung nach Artikel 78 dieses Gesetzes und Artikel 69 ATSG hat die arbeitsunfähige versicherte Person Anspruch auf den Gegenwert von 720 vollen Taggeldern.[^261] Die Fristen für den Bezug des Taggeldes verlängern sich entsprechend der Kürzung.
+<sup>5</sup> Bei Kürzung des Taggeldes infolge Überentschädigung nach Artikel 78 dieses Gesetzes und Artikel 69 ATSG hat die arbeitsunfähige versicherte Person Anspruch auf den Gegenwert von 720 vollen Taggeldern.[^263] Die Fristen für den Bezug des Taggeldes verlängern sich entsprechend der Kürzung.
 
-<sup>6</sup> Artikel 19 Absatz 2 ATSG kommt nur zur Anwendung, wenn der Arbeitgeber die Taggeldversicherung mitfinanziert hat. Vorbehalten bleiben andere vertragliche Abreden.[^262]
+<sup>6</sup> Artikel 19 Absatz 2 ATSG kommt nur zur Anwendung, wenn der Arbeitgeber die Taggeldversicherung mitfinanziert hat. Vorbehalten bleiben andere vertragliche Abreden.[^264]
 
 ###### Art. 73 Koordination mit der Arbeitslosenversicherung
 
-<sup>1</sup> Arbeitslosen ist bei einer Arbeitsunfähigkeit (Art. 6 ATSG[^263]) von mehr als 50 Prozent das volle Taggeld und bei einer Arbeitsunfähigkeit von mehr als 25, aber höchstens 50 Prozent das halbe Taggeld auszurichten, sofern die Versicherer auf Grund ihrer Versicherungsbedingungen oder vertraglicher Vereinbarungen bei einem entsprechenden Grad der Arbeitsunfähigkeit grundsätzlich Leistungen erbringen.[^264]
+<sup>1</sup> Arbeitslosen ist bei einer Arbeitsunfähigkeit (Art. 6 ATSG[^265]) von mehr als 50 Prozent das volle Taggeld und bei einer Arbeitsunfähigkeit von mehr als 25, aber höchstens 50 Prozent das halbe Taggeld auszurichten, sofern die Versicherer auf Grund ihrer Versicherungsbedingungen oder vertraglicher Vereinbarungen bei einem entsprechenden Grad der Arbeitsunfähigkeit grundsätzlich Leistungen erbringen.[^266]
 
 <sup>2</sup> Arbeitslose Versicherte haben gegen angemessene Prämienanpassung Anspruch auf Änderung ihrer bisherigen Versicherung in eine Versicherung mit Leistungsbeginn ab dem 31. Tag unter Beibehaltung der bisherigen Taggeldhöhe und ohne Berücksichtigung des Gesundheitszustandes im Zeitpunkt der Änderung.
 
@@ -1379,7 +1386,7 @@ Der neue Versicherer darf keine neuen Vorbehalte anbringen, wenn die versicherte
 
 <sup>2</sup> Das Taggeld ist während 16 Wochen zu leisten, wovon mindestens acht Wochen nach der Niederkunft liegen müssen. Es darf nicht auf die Dauer der Bezugsberechtigung nach Artikel 72 Absatz 3 angerechnet werden und ist auch nach deren Ausschöpfung zu leisten.
 
-###### Art. 75[^265]
+###### Art. 75[^267]
 
 ###### Art. 76 Prämien der Versicherten
 
@@ -1389,7 +1396,7 @@ Der neue Versicherer darf keine neuen Vorbehalte anbringen, wenn die versicherte
 
 <sup>3</sup> Der Versicherer kann die Prämien nach dem Eintrittsalter und nach Regionen abstufen.
 
-<sup>4</sup> Artikel 61 Absätze 2 und 4[^266] gelten sinngemäss.
+<sup>4</sup> Artikel 61 Absätze 2 und 4[^268] gelten sinngemäss.
 
 <sup>5</sup> Der Bundesrat kann für die Prämienreduktion nach Absatz 2 und für die Prämienabstufungen nach Absatz 3 nähere Vorschriften erlassen.
 
@@ -1397,7 +1404,7 @@ Der neue Versicherer darf keine neuen Vorbehalte anbringen, wenn die versicherte
 
 Die Versicherer können in der Kollektivversicherung von der Einzelversicherung abweichende Prämien vorsehen. Diese sind so festzusetzen, dass die Kollektivversicherung mindestens selbsttragend ist.
 
-# 4. Titel:[^267] Besondere Bestimmungen zur Koordination, zur Haftung <br>und zum Rückgriff
+# 4. Titel:[^269] Besondere Bestimmungen zur Koordination, zur Haftung <br>und zum Rückgriff
 
 ###### Art. 78 Leistungskoordination
 
@@ -1405,101 +1412,101 @@ Der Bundesrat kann die Koordination des Taggeldes regeln und sorgt dafür, dass 
 
 ###### Art. 78a Haftung für Schäden
 
-Ersatzansprüche der gemeinsamen Einrichtung, von Versicherten und Dritten nach Artikel 78 ATSG[^268] sind beim Versicherer geltend zu machen; dieser entscheidet darüber durch Verfügung.
+Ersatzansprüche der gemeinsamen Einrichtung, von Versicherten und Dritten nach Artikel 78 ATSG[^270] sind beim Versicherer geltend zu machen; dieser entscheidet darüber durch Verfügung.
 
 ###### Art. 79 Einschränkung des Rückgriffs
 
-Die Einschränkung des Rückgriffs nach Artikel 75 Absatz 2 ATSG[^269] ist nicht anwendbar.
+Die Einschränkung des Rückgriffs nach Artikel 75 Absatz 2 ATSG[^271] ist nicht anwendbar.
 
-###### Art. 79a[^270] Rückgriffsrecht der Kantone
+###### Art. 79a[^272] Rückgriffsrecht der Kantone
 
 <sup>1</sup>
 
-Das Rückgriffsrecht nach Artikel 72 ATSG[^271] gilt sinngemäss:
+Das Rückgriffsrecht nach Artikel 72 ATSG[^273] gilt sinngemäss:
 
 - a. für den Wohnkanton für die Beiträge, die er nach den Artikeln 25*a*, 41 und 49*a* geleistet hat;
 - b. für die Kantone für die Beiträge, die sie nach Artikel 49*a* Absatz 3<sup>bis</sup> in Verbindung mit Artikel 41 gemeinsam geleistet haben.
 
 <sup>2</sup> Die gemeinsame Einrichtung macht das Rückgriffsrecht für die Kantone nach Absatz 1 Buchstabe b geltend.
 
-# 5. Titel: Besondere Bestimmungen zum Verfahren und zur Rechtspflege, <br>Strafbestimmungen[^272]
+# 5. Titel: Besondere Bestimmungen zum Verfahren und zur Rechtspflege, <br>Strafbestimmungen[^274]
 
-###### Art. 80 Formloses Verfahren[^273]
+###### Art. 80 Formloses Verfahren[^275]
 
-<sup>1</sup> Versicherungsleistungen werden im formlosen Verfahren nach Artikel 51 ATSG[^274] gewährt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Leistungen.[^275]
+<sup>1</sup> Versicherungsleistungen werden im formlosen Verfahren nach Artikel 51 ATSG[^276] gewährt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Leistungen.[^277]
 
-<sup>2</sup> …[^276]
+<sup>2</sup> …[^278]
 
 <sup>3</sup> Der Versicherer darf den Erlass einer Verfügung nicht von der Erschöpfung eines internen Instanzenzuges abhängig machen.
 
-###### Art. 81[^277]
+###### Art. 81[^279]
 
-###### Art. 82[^278] Besondere Amts- und Verwaltungshilfe
+###### Art. 82[^280] Besondere Amts- und Verwaltungshilfe
 
-In Abweichung von Artikel 33 ATSG[^279] geben die Versicherer den zuständigen Behörden auf Anfrage kostenlos die notwendigen Auskünfte und Unterlagen für:
+In Abweichung von Artikel 33 ATSG[^281] geben die Versicherer den zuständigen Behörden auf Anfrage kostenlos die notwendigen Auskünfte und Unterlagen für:
 
-- a.[^280] die Ausübung des Rückgriffsrechts nach Artikel 79*a*;
+- a.[^282] die Ausübung des Rückgriffsrechts nach Artikel 79*a*;
 - b. die Festsetzung der Prämienverbilligung.
 
-###### Art. 82a[^281] Kontrolle der Weitergabe von Vergünstigungen
+###### Art. 82a[^283] Kontrolle der Weitergabe von Vergünstigungen
 
 Das BAG kontrolliert, ob die Leistungserbringer Vergünstigungen nach Artikel 56 Absatz 3 Buchstabe b unter Berücksichtigung von Artikel 56 Absatz 3<sup>bis</sup> an den Schuldner der Vergütung und an die Versicherer weitergeben beziehungsweise zur Verbesserung der Qualität der Behandlung einsetzen. Es ist befugt, bei Versicherern und Leistungserbringern sowie deren Lieferanten sämtliche dafür notwendigen Angaben zu erheben und die Weitergabe von Vergünstigungen zu verfügen.
 
-###### Art. 83[^282] AHV-Nummer
+###### Art. 83[^284] AHV-Nummer
 
-Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die AHV-Nummer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^283] über die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
+Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die AHV-Nummer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^285] über die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
 
-###### Art. 84[^284] Bearbeiten von Personendaten
+###### Art. 84[^286] Bearbeiten von Personendaten
 
 <sup>1</sup>
 
-Die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchführung dieses Gesetzes oder des KVAG[^285] betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz oder nach dem KVAG übertragenen Aufgaben zu erfüllen, namentlich um:[^286]
+Die mit der Durchführung oder mit der Kontrolle oder Beaufsichtigung der Durchführung dieses Gesetzes oder des KVAG[^287] betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz oder nach dem KVAG übertragenen Aufgaben zu erfüllen, namentlich um:[^288]
 
 - a. für die Einhaltung der Versicherungspflicht zu sorgen;
 - b. die Prämien zu berechnen und zu erheben;
 - c. Leistungsansprüche zu beurteilen sowie Leistungen zu berechnen, zu gewähren und mit Leistungen anderer Sozialversicherungen zu koordinieren;
-- d. den Anspruch auf Prämienverbilligungen nach Artikel 65[^287] zu beurteilen sowie die Verbilligungen zu berechnen und zu gewähren;
+- d. den Anspruch auf Prämienverbilligungen nach Artikel 65[^289] zu beurteilen sowie die Verbilligungen zu berechnen und zu gewähren;
 - e. ein Rückgriffsrecht gegenüber einem haftpflichtigen Dritten geltend zu machen;
 - f. die Aufsicht über die Durchführung dieses Gesetzes auszuüben;
 - g. Statistiken zu führen;
-- h.[^288] die AHV-Nummer zuzuweisen oder zu verifizieren;
-- i.[^289] den Risikoausgleich zu berechnen.
+- h.[^290] die AHV-Nummer zuzuweisen oder zu verifizieren;
+- i.[^291] den Risikoausgleich zu berechnen.
 
-<sup>2</sup> Zur Erfüllung dieser Aufgaben sind sie darüber hinaus befugt, Personendaten, die namentlich die Beurteilung der Gesundheit, der Schwere des physischen oder psychischen Leidens, der Bedürfnisse und der wirtschaftlichen Situation der versicherten Person erlauben, zu bearbeiten oder bearbeiten zu lassen.[^290]
+<sup>2</sup> Zur Erfüllung dieser Aufgaben sind sie darüber hinaus befugt, Personendaten, die namentlich die Beurteilung der Gesundheit, der Schwere des physischen oder psychischen Leidens, der Bedürfnisse und der wirtschaftlichen Situation der versicherten Person erlauben, zu bearbeiten oder bearbeiten zu lassen.[^292]
 
-###### Art. 84a[^291] Datenbekanntgabe
+###### Art. 84a[^293] Datenbekanntgabe
 
 <sup>1</sup>
 
-Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes oder des KVAG[^292] betraut sind, Daten in Abweichung von Artikel 33 ATSG[^293] bekannt geben:[^294]
+Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes oder des KVAG[^294] betraut sind, Daten in Abweichung von Artikel 33 ATSG[^295] bekannt geben:[^296]
 
-- a.[^295] anderen mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes oder des KVAG betrauten Organen, wenn die Daten für die Erfüllung der ihnen nach diesem Gesetz oder dem KVAG übertragenen Aufgaben erforderlich sind;
+- a.[^297] anderen mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes oder des KVAG betrauten Organen, wenn die Daten für die Erfüllung der ihnen nach diesem Gesetz oder dem KVAG übertragenen Aufgaben erforderlich sind;
 - b. Organen einer anderen Sozialversicherung, wenn sich in Abweichung von Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
-- [tab] b<sup>bis</sup>.[^296]Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der AHV-Nummer;
-- c. den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und 100 des Bundesgesetzes vom 14. Dezember 1990[^297] über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
-- d. den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^298];
+- [tab] b<sup>bis</sup>.[^298]Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der AHV-Nummer;
+- c. den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und 100 des Bundesgesetzes vom 14. Dezember 1990[^299] über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+- d. den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^300];
 - e. Stellen, die mit der Führung von Statistiken zur Durchführung dieses Gesetzes betraut sind, wenn die Daten für die Erfüllung dieser Aufgabe erforderlich sind und die Anonymität der Versicherten gewahrt bleibt;
-- f.[^299] den zuständigen kantonalen Behörden, wenn es sich um Daten nach Artikel 22*a* handelt und diese für die Planung der Spitäler und Pflegeheime sowie für die Beurteilung der Tarife erforderlich sind;
+- f.[^301] den zuständigen kantonalen Behörden, wenn es sich um Daten nach Artikel 22*a* handelt und diese für die Planung der Spitäler und Pflegeheime sowie für die Beurteilung der Tarife erforderlich sind;
 - g. den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung eines Verbrechens die Datenbekanntgabe erfordert;
-- [tab] g<sup>bis</sup>.[^300] dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^301] gegeben ist;
+- [tab] g<sup>bis</sup>.[^302] dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^303] gegeben ist;
 - h.
   im Einzelfall und auf schriftlich begründetes Gesuch hin:
   - 1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
   - 2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder erbrechtlichen Streitfalles erforderlich sind,
   - 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
-  - 4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889[^302] über Schuldbetreibung und Konkurs,
-  - 5.[^303] den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB[^304],
-  - 6.[^305] …[^306]
+  - 4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889[^304] über Schuldbetreibung und Konkurs,
+  - 5.[^305] den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB[^306],
+  - 6.[^307] …[^308]
 
-<sup>2</sup> …[^307]
+<sup>2</sup> …[^309]
 
-<sup>3</sup> Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht werden. Die Anonymität der Versicherten muss gewahrt bleiben.[^308]
+<sup>3</sup> Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht werden. Die Anonymität der Versicherten muss gewahrt bleiben.[^310]
 
-<sup>4</sup> Die Versicherer sind in Abweichung von Artikel 33 ATSG befugt, den Sozialhilfebehörden oder anderen für Zahlungsausstände der Versicherten zuständigen kantonalen Stellen die erforderlichen Daten bekannt zu geben, wenn Versicherte fällige Prämien oder Kostenbeteiligungen nach erfolgloser Mahnung nicht bezahlen.[^309]
+<sup>4</sup> Die Versicherer sind in Abweichung von Artikel 33 ATSG befugt, den Sozialhilfebehörden oder anderen für Zahlungsausstände der Versicherten zuständigen kantonalen Stellen die erforderlichen Daten bekannt zu geben, wenn Versicherte fällige Prämien oder Kostenbeteiligungen nach erfolgloser Mahnung nicht bezahlen.[^311]
 
 <sup>5</sup>
 
-In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritte wie folgt bekannt gegeben werden:[^310]
+In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritte wie folgt bekannt gegeben werden:[^312]
 
 - a. nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
 - b. Personendaten, sofern die betroffene Person im Einzelfall schriftlich eingewilligt hat oder, wenn das Einholen der Einwilligung nicht möglich ist, diese nach den Umständen als im Interesse der versicherten Person vorausgesetzt werden darf.
@@ -1510,23 +1517,23 @@ In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritt
 
 <sup>8</sup> Die Daten werden in der Regel schriftlich und kostenlos bekannt gegeben. Der Bundesrat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige Arbeiten erforderlich sind.
 
-###### Art. 84b[^311] Sicherstellung des Datenschutzes durch die Versicherer
+###### Art. 84b[^313] Sicherstellung des Datenschutzes durch die Versicherer
 
-Die Versicherer treffen die erforderlichen technischen und organisatorischen Massnahmen zur Sicherstellung des Datenschutzes; sie erstellen insbesondere die gemäss Datenschutzverordnung vom 31. August 2022[^312] notwendigen Bearbeitungsreglemente. Diese werden dem oder der Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zur Beurteilung vorgelegt und sind öffentlich zugänglich.
+Die Versicherer treffen die erforderlichen technischen und organisatorischen Massnahmen zur Sicherstellung des Datenschutzes; sie erstellen insbesondere die gemäss Datenschutzverordnung vom 31. August 2022[^314] notwendigen Bearbeitungsreglemente. Diese werden dem oder der Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zur Beurteilung vorgelegt und sind öffentlich zugänglich.
 
-###### Art. 85[^313] Einsprache (Art. 52 ATSG[^314])
+###### Art. 85[^315] Einsprache (Art. 52 ATSG[^316])
 
 Der Versicherer darf den Erlass eines Einspracheentscheides nicht von der Erschöpfung eines internen Instanzenzuges abhängig machen.
 
-###### Art. 86[^315] Beschwerde (Art. 56 ATSG[^316])
+###### Art. 86[^317] Beschwerde (Art. 56 ATSG[^318])
 
 Die Versicherer dürfen das Recht der Versicherten, Beschwerde bei einem kantonalen Versicherungsgericht zu erheben, nicht von der Erschöpfung eines internen Instanzenzuges abhängig machen.
 
-###### Art. 87[^317] Streitigkeiten unter Versicherern
+###### Art. 87[^319] Streitigkeiten unter Versicherern
 
 Bei Streitigkeiten der Versicherer unter sich ist das Versicherungsgericht desjenigen Kantons zuständig, in dem der beklagte Versicherer seinen Sitz hat.
 
-###### Art. 88[^318]
+###### Art. 88[^320]
 
 ###### Art. 89 Kantonales Schiedsgericht
 
@@ -1542,55 +1549,55 @@ Bei Streitigkeiten der Versicherer unter sich ist das Versicherungsgericht desje
 
 <sup>6</sup> Die Entscheide werden, versehen mit einer Begründung und einer Rechtsmittelbelehrung sowie mit den Namen der Mitglieder des Gerichts, schriftlich eröffnet.
 
-###### Art. 90[^319]
+###### Art. 90[^321]
 
-###### Art. 90a[^320] Bundesverwaltungsgericht
+###### Art. 90a[^322] Bundesverwaltungsgericht
 
-<sup>1</sup> Über Beschwerden gegen die auf Grund von Artikel 18 Absätze 2<sup>bis</sup> und 2<sup>ter</sup> erlassenen Verfügungen und Einspracheentscheide der gemeinsamen Einrichtung entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG[^321] das Bundesverwaltungsgericht. Es entscheidet auch über Beschwerden gegen die auf Grund von Artikel 18 Absatz 2<sup>quinquies</sup>erlassenen Verfügungen der gemeinsamen Einrichtung.
+<sup>1</sup> Über Beschwerden gegen die auf Grund von Artikel 18 Absätze 2<sup>bis</sup> und 2<sup>ter</sup> erlassenen Verfügungen und Einspracheentscheide der gemeinsamen Einrichtung entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG[^323] das Bundesverwaltungsgericht. Es entscheidet auch über Beschwerden gegen die auf Grund von Artikel 18 Absatz 2<sup>quinquies</sup>erlassenen Verfügungen der gemeinsamen Einrichtung.
 
-<sup>2</sup> Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Beschlüsse der Kantonsregierungen nach Artikel 53.[^322]
+<sup>2</sup> Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Beschlüsse der Kantonsregierungen nach Artikel 53.[^324]
 
-###### Art. 91[^323] Bundesgericht
+###### Art. 91[^325] Bundesgericht
 
-Gegen Entscheide des kantonalen Schiedsgerichts kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^324] beim Bundesgericht Beschwerde geführt werden.
+Gegen Entscheide des kantonalen Schiedsgerichts kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^326] beim Bundesgericht Beschwerde geführt werden.
 
 ###### Art. 92 Vergehen
 
 <sup>1</sup>
 
-Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches[^325] vorliegt, wird bestraft wer:[^326]
+Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches[^327] vorliegt, wird bestraft wer:[^328]
 
 - a. sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Versicherungspflicht ganz oder teilweise entzieht;
 - b. durch unwahre oder unvollständige Angaben oder in anderer Weise für sich oder andere Leistungen nach diesem Gesetz, die ihm nicht zukommen, erwirkt;
-- c.[^327] …
-- d.[^328] Vergünstigungen nach Artikel 56 Absatz 3 nicht weitergibt.
+- c.[^329] …
+- d.[^330] Vergünstigungen nach Artikel 56 Absatz 3 nicht weitergibt.
 
-<sup>2</sup> In Abweichung von Artikel 79 Absatz 2 ATSG[^329] verfolgt und beurteilt das BAG die Widerhandlungen gegen Artikel 56 Absatz 3 Buchstabe b in Verbindung mit Artikel 92 Absatz 1 Buchstabe d.[^330]
+<sup>2</sup> In Abweichung von Artikel 79 Absatz 2 ATSG[^331] verfolgt und beurteilt das BAG die Widerhandlungen gegen Artikel 56 Absatz 3 Buchstabe b in Verbindung mit Artikel 92 Absatz 1 Buchstabe d.[^332]
 
-###### Art. 93[^331]
+###### Art. 93[^333]
 
-###### Art. 93a[^332]
+###### Art. 93a[^334]
 
-###### Art. 94[^333]
+###### Art. 94[^335]
 
-###### Art. 95[^334]
+###### Art. 95[^336]
 
-# 6. Titel:[^335] Verhältnis zum europäischen Recht
+# 6. Titel:[^337] Verhältnis zum europäischen Recht
 
-###### Art. 95a[^336]
+###### Art. 95a[^338]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^337] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^339] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^338];
-- b. Verordnung (EG) Nr. 987/2009[^339];
-- c. Verordnung (EWG) Nr. 1408/71[^340];
-- d. Verordnung (EWG) Nr. 574/72[^341].
+- a. Verordnung (EG) Nr. 883/2004[^340];
+- b. Verordnung (EG) Nr. 987/2009[^341];
+- c. Verordnung (EWG) Nr. 1408/71[^342];
+- d. Verordnung (EWG) Nr. 574/72[^343].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten, und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 Anhang K des Übereinkommens vom 4. Januar 1960[^342] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten, und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 Anhang K des Übereinkommens vom 4. Januar 1960[^344] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -1601,7 +1608,7 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 <sup>4</sup> Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die das Freizügigkeitsabkommen gilt.
 
-# 7. Titel:[^343] Schlussbestimmungen
+# 7. Titel:[^345] Schlussbestimmungen
 
 ## 1. Kapitel: Vollzug
 
@@ -1619,7 +1626,7 @@ Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Au
 
 ###### Art. 98 Fortführung der Versicherung durch anerkannte Krankenkassen
 
-<sup>1</sup> Die nach dem Bundesgesetz vom 13. Juni 1911[^344] anerkannten Krankenkassen, welche die Krankenversicherung nach dem vorliegenden Gesetz fortführen wollen, haben dies dem BAG spätestens sechs Monate vor dem Inkrafttreten dieses Gesetzes mitzuteilen. Gleichzeitig haben sie die Prämientarife für die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung zur Genehmigung nach den Artikeln 61 Absatz 4 und 76 Absatz 4[^345] einzureichen.
+<sup>1</sup> Die nach dem Bundesgesetz vom 13. Juni 1911[^346] anerkannten Krankenkassen, welche die Krankenversicherung nach dem vorliegenden Gesetz fortführen wollen, haben dies dem BAG spätestens sechs Monate vor dem Inkrafttreten dieses Gesetzes mitzuteilen. Gleichzeitig haben sie die Prämientarife für die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung zur Genehmigung nach den Artikeln 61 Absatz 4 und 76 Absatz 4[^347] einzureichen.
 
 <sup>2</sup> Krankenkassen, deren Tätigkeitsbereich sich nach bisherigem Recht auf einen Betrieb oder einen Berufsverband beschränkte, können die Taggeldversicherung weiterhin in diesem beschränkten Rahmen durchführen. Sie haben dies in der Mitteilung nach Absatz 1 anzuführen.
 
@@ -1629,11 +1636,11 @@ Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Au
 
 <sup>1</sup> Krankenkassen, welche die Krankenversicherung nicht nach diesem Gesetz fortführen, verlieren mit dem Zeitpunkt des Inkrafttretens dieses Gesetzes ihre Anerkennung. Sie haben dies ihren Mitgliedern und dem BAG spätestens sechs Monate vor Inkrafttreten dieses Gesetzes schriftlich mitzuteilen.
 
-<sup>2</sup> Sind diese Krankenkassen bei Inkrafttreten dieses Gesetzes nicht im Besitze einer Bewilligung zum Betrieb von Versicherungen im Sinne des VAG[^346], so haben sie sich aufzulösen. Vorbehalten bleibt die auf einen Betrieb oder Berufsverband beschränkte Durchführung einer Krankengeldversicherung. Das BAG entscheidet nach Rücksprache mit der FINMA, welcher Teil des Vermögens dieser Krankenkassen nach Absatz 3 zu verwenden ist.[^347]
+<sup>2</sup> Sind diese Krankenkassen bei Inkrafttreten dieses Gesetzes nicht im Besitze einer Bewilligung zum Betrieb von Versicherungen im Sinne des VAG[^348], so haben sie sich aufzulösen. Vorbehalten bleibt die auf einen Betrieb oder Berufsverband beschränkte Durchführung einer Krankengeldversicherung. Das BAG entscheidet nach Rücksprache mit der FINMA, welcher Teil des Vermögens dieser Krankenkassen nach Absatz 3 zu verwenden ist.[^349]
 
 <sup>3</sup> Wird das Vermögen einer aufgelösten Krankenkasse nicht durch Fusion auf einen anderen Versicherer im Sinne von Artikel 11 dieses Gesetzes übertragen, so fällt ein allfälliger Vermögensüberschuss bei privatrechtlich organisierten Krankenkassen in den Insolvenzfonds der gemeinsamen Einrichtung (Art. 18).
 
-###### Art. 100[^348]
+###### Art. 100[^350]
 
 ###### Art. 101 Leistungserbringer, Vertrauensärzte und Vertrauensärztinnen
 
@@ -1649,7 +1656,7 @@ Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Au
 
 <sup>2</sup> Bestimmungen der Krankenkassen über Leistungen bei Krankenpflege, die über den Leistungsumfang nach Artikel 34 Absatz 1 hinausgehen (statutarische Leistungen, Zusatzversicherungen), sind innert eines Jahres nach Inkrafttreten dieses Gesetzes dem neuen Recht anzupassen. Bis zur Anpassung richten sich Rechte und Pflichten der Versicherten nach dem bisherigen Recht. Die Krankenkasse ist verpflichtet, ihren Versicherten Versicherungsverträge anzubieten, die mindestens den bisherigen Umfang des Versicherungsschutzes gewähren. Die unter dem früheren Recht zurückgelegten Versicherungszeiten sind bei der Festsetzung der Prämien anzurechnen.
 
-<sup>3</sup> Nach bisherigem Recht bestehende Versicherungsverhältnisse bei Krankenkassen, die ihre Anerkennung verlieren und das Versicherungsgeschäft als Versicherungseinrichtung im Sinne des VAG[^349] fortführen (Art. 99), fallen mit Inkrafttreten dieses Gesetzes dahin. Die Versicherten können jedoch ihre Fortführung verlangen, wenn die Versicherungseinrichtung die entsprechende Versicherung weiterhin anbietet.
+<sup>3</sup> Nach bisherigem Recht bestehende Versicherungsverhältnisse bei Krankenkassen, die ihre Anerkennung verlieren und das Versicherungsgeschäft als Versicherungseinrichtung im Sinne des VAG[^351] fortführen (Art. 99), fallen mit Inkrafttreten dieses Gesetzes dahin. Die Versicherten können jedoch ihre Fortführung verlangen, wenn die Versicherungseinrichtung die entsprechende Versicherung weiterhin anbietet.
 
 <sup>4</sup> Nach bisherigem Recht bestehende Versicherungsverträge mit anderen Versicherern als anerkannten Krankenkassen für Risiken, die nach diesem Gesetz aus der obligatorischen Krankenpflegeversicherung gedeckt werden, fallen mit dessen Inkrafttreten dahin. Über diesen Zeitpunkt hinaus bezahlte Prämien werden zurückerstattet. Versicherungsleistungen für Unfälle, die sich vor dem Inkrafttreten ereignet haben, sind jedoch nach den bisherigen Verträgen zu gewähren.
 
@@ -1669,11 +1676,11 @@ Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Au
 
 <sup>3</sup> Der Bundesrat bestimmt den Zeitpunkt, von dem an Spitäler und Pflegeheime Artikel 49 Absätze 6 und 7 einzuhalten haben.
 
-###### Art. 104a[^350]
+###### Art. 104a[^352]
 
-###### Art. 105[^351]
+###### Art. 105[^353]
 
-###### Art. 105a[^352] Versichertenbestand im Risikoausgleich
+###### Art. 105a[^354] Versichertenbestand im Risikoausgleich
 
 <sup>1</sup> Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige ohne Aufenthaltsbewilligung, welche sich in der Schweiz aufhalten und Sozialhilfe beziehen, sind vom massgebenden Versichertenbestand für den Risikoausgleich ausgenommen.
 
@@ -1681,9 +1688,9 @@ Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Au
 
 <sup>3</sup> Zur Erfüllung seiner Aufgaben nach diesem Gesetz kann das BAG von den Versicherern Daten zu den Versicherten nach Absatz 1 verlangen.
 
-###### Art. 106[^353]
+###### Art. 106[^355]
 
-###### Art. 106a–106c[^354]
+###### Art. 106a–106c[^356]
 
 ## 3. Kapitel: Referendum und Inkrafttreten
 
@@ -1693,21 +1700,21 @@ Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Au
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Er kann die Fristen in den Artikeln 98 Absatz 1, 99 Absatz 1 und 100 verkürzen.
 
-Datum des Inkrafttretens: 1. Januar 1996[^355] <br>Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995[^356]
+Datum des Inkrafttretens: 1. Januar 1996[^357] <br>Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995[^358]
 
-# Schlussbestimmungen der Änderung vom 24. März 2000<sup>[^357]</sup>
+# Schlussbestimmungen der Änderung vom 24. März 2000<sup>[^359]</sup>
 
 <sup>1</sup> Soweit die in den Artikeln 7 Absatz 7, 62 Absatz 2<sup>bis</sup> und 64 Absatz 8 erwähnten Verträge, Vereinbarungen oder statutarischen Ansprüche von der vorliegenden Änderung betroffen sind, fallen sie mit deren Inkrafttreten dahin.
 
 <sup>2</sup> Die Kantone erlassen bis zum Inkrafttreten dieser Änderung die Ausführungsbestimmungen zu Artikel 65. Ist der Erlass der definitiven Regelung zu Artikel 65 nicht fristgerecht möglich, so kann die Kantonsregierung eine provisorische Regelung treffen.
 
-# Übergangsbestimmung der Änderung vom 8. Oktober 2004 (Pflegetarife)<sup>[^358]</sup>
+# Übergangsbestimmung der Änderung vom 8. Oktober 2004 (Pflegetarife)<sup>[^360]</sup>
 
-# Schlussbestimmungen zur Änderung vom 18. März 2005 (Prämienverbilligung)[^359]
+# Schlussbestimmungen zur Änderung vom 18. März 2005 (Prämienverbilligung)[^361]
 
-# Übergangsbestimmungen der Änderung vom 20. Dezember 2006 (Pflegetarife)<sup>[^360]</sup>
+# Übergangsbestimmungen der Änderung vom 20. Dezember 2006 (Pflegetarife)<sup>[^362]</sup>
 
-# Übergangsbestimmungen zur Änderung vom 21. Dezember 2007 <br>(Spitalfinanzierung)<sup>[^361]</sup>
+# Übergangsbestimmungen zur Änderung vom 21. Dezember 2007 <br>(Spitalfinanzierung)<sup>[^363]</sup>
 
 <sup>1</sup> Die Einführung der leistungsbezogenen Pauschalen nach Artikel 49 Absatz 1 sowie die Anwendung der Finanzierungsregelung nach Artikel 49*a* mit Einschluss der Investitionskosten müssen spätestens am 31. Dezember 2011 abgeschlossen sein.
 
@@ -1724,17 +1731,17 @@ Datum des Inkrafttretens: 1. Januar 1996[^355] <br>Art. 11–14, 18, 61 Abs. 4, 
 
 <sup>6</sup> Die Umsetzung der Regelung nach Artikel 41 Absatz 1<sup>bis</sup> erfolgt ebenfalls im Einführungszeitpunkt nach Absatz 1.
 
-# Übergangsbestimmungen zur Änderung vom 21. Dezember 2007 (Risikoausgleich)<sup>[^362]</sup>
+# Übergangsbestimmungen zur Änderung vom 21. Dezember 2007 (Risikoausgleich)<sup>[^364]</sup>
 
-# Übergangsbestimmungen zur Änderung vom 13. Juni 2008 <br>(Pflegefinanzierung)<sup>[^363]</sup>
+# Übergangsbestimmungen zur Änderung vom 13. Juni 2008 <br>(Pflegefinanzierung)<sup>[^365]</sup>
 
 <sup>1</sup> Die Beiträge an die Pflegeleistungen gemäss Artikel 25*a* Absatz 1 sind erstmals so festzulegen, dass sie der Summe der Vergütungen für die im dem Inkrafttreten vorangehenden Jahr ambulant und im Pflegeheim erbrachten Pflegeleistungen entsprechen. Kann diese Regelung im ersten Jahr nach Inkrafttreten dieser Gesetzesänderung nicht eingehalten werden, so nimmt der Bundesrat in den nachfolgenden Jahren die erforderlichen Anpassungen vor.
 
 <sup>2</sup> Die bei Inkrafttreten dieser Änderung geltenden Tarife und Tarifverträge sind innert drei Jahren an die vom Bundesrat festgesetzten Beiträge an die Pflegeleistungen anzugleichen. Die Kantonsregierungen regeln die Angleichung.
 
-# Übergangsbestimmung zur Änderung vom 12. Juni 2009[^364]
+# Übergangsbestimmung zur Änderung vom 12. Juni 2009[^366]
 
-# Übergangsbestimmungen zur Änderung vom 19. März 2010<sup>[^365]</sup>
+# Übergangsbestimmungen zur Änderung vom 19. März 2010<sup>[^367]</sup>
 
 <sup>1</sup> Der Versicherer vergütet die Leistungen an die versicherte Person (tiers garant), an den Leistungserbringer (tiers payant) oder an den Kanton, wenn der Kanton folgende Kosten übernimmt:
 
@@ -1745,55 +1752,55 @@ Datum des Inkrafttretens: 1. Januar 1996[^355] <br>Art. 11–14, 18, 61 Abs. 4, 
 
 <sup>3</sup> Die Kantone führen innerhalb von zwei Jahren ab Inkrafttreten dieser Änderung das System der Prämienverbilligung nach Artikel 65 Absatz 1 ein. Solange die Prämienverbilligung direkt an die versicherte Person ausgerichtet wird, übernimmt der Kanton anstatt 85 Prozent 87 Prozent der Forderungen nach Artikel 64*a* Absatz 4.
 
-# Übergangsbestimmung zur Änderung vom 23. Dezember 2011<sup>[^366]</sup>
+# Übergangsbestimmung zur Änderung vom 23. Dezember 2011<sup>[^368]</sup>
 
 Für die Leistungserbringer nach Artikel 35 Absatz 2 Buchstabe a legt der Bundesrat die Methode zur Kontrolle der Wirtschaftlichkeit nach Artikel 56 Absatz 6 fest, wenn Versicherer und Leistungserbringer sich nicht innert 12 Monaten nach Inkrafttreten der vorliegenden Änderung vertraglich auf eine Methode geeinigt haben.
 
-# Übergangsbestimmungen zur Änderung vom 21. Juni 2013[^367]<br>(Vorübergehende Wiedereinführung der bedarfsabhängigen Zulassung)
+# Übergangsbestimmungen zur Änderung vom 21. Juni 2013[^369]<br>(Vorübergehende Wiedereinführung der bedarfsabhängigen Zulassung)
 
-# Übergangsbestimmung zur Änderung vom 19. Juni 2015 <br>(Elektronisches Patientendossier)[^368]
+# Übergangsbestimmung zur Änderung vom 19. Juni 2015 <br>(Elektronisches Patientendossier)[^370]
 
 <sup>1</sup> Spitäler, einschliesslich solcher, die Verträge nach Artikel 49*a*Absatz 4 abschliessen, haben Artikel 39 Absatz 1 Buchstabe f nach einer Übergangsfrist von drei Jahren nach Inkrafttreten der Änderung vom 19. Juni 2015 zu erfüllen.
 
 <sup>2</sup> Geburtshäuser, einschliesslich solcher, die Verträge nach Artikel 49*a*Absatz 4 abschliessen, sowie Pflegeheime haben Artikel 39 Absatz 1 Buchstabe f nach einer Übergangsfrist von fünf Jahren nach Inkrafttreten der Änderung vom 19. Juni 2015 zu erfüllen.
 
-# Übergangsbestimmungen zur Änderung vom 17. Juni 2016 <br>(Verlängerung der Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung)[^369]
+# Übergangsbestimmungen zur Änderung vom 17. Juni 2016 <br>(Verlängerung der Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung)[^371]
 
-# Übergangsbestimmung zur Änderung vom 17. März 2017[^370]
+# Übergangsbestimmung zur Änderung vom 17. März 2017[^372]
 
 Die Kantone setzen das in Artikel 65 Absatz 1<sup>bis</sup> festgelegte System der Prämienverbilligung für Kinder innert zwei Jahren nach Inkrafttreten der Änderung vom 17. März 2017 um.
 
-# Übergangsbestimmungen zur Änderung vom 14. Dezember 2018 (Verlängerung der Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung)[^371]
+# Übergangsbestimmungen zur Änderung vom 14. Dezember 2018 (Verlängerung der Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung)[^373]
 
-# Übergangsbestimmung zur Änderung vom 21. Juni 2019[^372]
+# Übergangsbestimmung zur Änderung vom 21. Juni 2019[^374]
 
 Die Verbände der Leistungserbringer und der Versicherer müssen dem Bundesrat die Verträge über die Qualitätsentwicklung erstmalig ein Jahr nach Inkrafttreten der Änderung vom 21. Juni 2019 zur Genehmigung einreichen.
 
-# Übergangsbestimmungen zur Änderung vom 19. Juni 2020[^373]
+# Übergangsbestimmungen zur Änderung vom 19. Juni 2020[^375]
 
 <sup>1</sup> Die kantonalen Regelungen zur Einschränkung der Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung sind innerhalb von zwei Jahren nach Inkrafttreten der Änderung 19. Juni 2020 anzupassen. Bis die kantonale Regelung angepasst ist, längstens aber während zweier Jahre, gilt für die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung im jeweiligen Kanton das bisherige Recht.
 
 <sup>2</sup> Leistungserbringer nach Artikel 35 Absatz 2 Buchstaben a–g, m und n, die nach bisherigem Recht zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen waren, gelten als nach Artikel 36 des neuen Rechts vom Kanton zugelassen, auf dessen Gebiet sie die Tätigkeit beim Inkrafttreten dieses Artikels ausgeübt haben.
 
-# Übergangsbestimmung zur Änderung vom 18. Dezember 2020 <br>(Vergütung des Pflegematerials)[^374]
+# Übergangsbestimmung zur Änderung vom 18. Dezember 2020 <br>(Vergütung des Pflegematerials)[^376]
 
 Während eines Jahres ab Inkrafttreten der Änderung vom 18. Dezember 2020 erfolgt die Vergütung der der Untersuchung oder Behandlung dienenden Mittel und Gegenstände, die nach Artikel 25*a* Absätze 1 und 2 verwendet werden und für die das Departement noch keine Bestimmung über die Leistungspflicht und den Umfang der Vergütung nach Artikel 52 Absatz 1 Buchstabe a Ziffer 3 erlassen hat, weiterhin nach dem bisherigen Recht.
 
-# Übergangsbestimmung zur Änderung vom 18. Juni 2021[^375]
+# Übergangsbestimmung zur Änderung vom 18. Juni 2021[^377]
 
 Die Organisation nach Artikel 47*a* ist innerhalb von zwei Jahren nach dem Inkrafttreten der Änderung vom 18. Juni 2021 einzusetzen.
 
-# Übergangsbestimmungen zur Änderung vom 18. März 2022[^376]
+# Übergangsbestimmungen zur Änderung vom 18. März 2022[^378]
 
-<sup>1</sup> …[^377]
+<sup>1</sup> …[^379]
 
 <sup>2</sup> Die Artikel 61*a* und 64 Absatz 1<sup>bis</sup> sind auf die Versicherten anzuwenden, die beim Inkrafttreten der Änderung vom 18. März 2022 minderjährig sind. Sie gelten auch für die Prämien, Kostenbeteiligungen, Verzugszinse und Betreibungskosten dieser Versicherten, die vor dem Inkrafttreten unbezahlt waren.
 
-# Übergangsbestimmung zur Änderung vom 30. September 2022[^378]
+# Übergangsbestimmung zur Änderung vom 30. September 2022[^380]
 
 Die Verträge über das Kostenmonitoring und die Korrekturmassnahmen nach Artikel 47*c* Absatz 2 sind der zuständigen Behörde innerhalb von zwei Jahren ab Inkrafttreten der Änderung vom 30. September 2022 zur Genehmigung vorzulegen.
 
-# Übergangsbestimmung zur Änderung vom 16. Dezember 2022[^379]
+# Übergangsbestimmung zur Änderung vom 16. Dezember 2022[^381]
 
 Der Bundesrat evaluiert die Auswirkungen der Änderung vom 16. Dezember 2022 auf die Entwicklung der Pflege und erstattet dem Parlament spätestens fünf Jahre nach Inkrafttreten dieser Änderung Bericht.
 
@@ -1801,8 +1808,8 @@ Anhang
 
 # Aufhebung und Änderung von Bundesgesetzen
 
-- 1. Das Bundesgesetz vom 13. Juni 1911[^380] über die Krankenversicherung wird aufgehoben.
-- 2.‒6. …[^381]
+- 1. Das Bundesgesetz vom 13. Juni 1911[^382] über die Krankenversicherung wird aufgehoben.
+- 2.‒6. …[^383]
 
 [^1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 117 der Bundesverfassung vom 18. April 1999 (SR 101).
 [^2]: Fassung gemäss Ziff. I 9 des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
@@ -1918,9 +1925,9 @@ Anhang
 [^112]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Ausnahmen von der Pflicht einer dreijährigen Tätigkeit), in Kraft vom 18. März 2023 bis zum 31. Dez. 2027 (AS 2023 134; BBl 2022 3125; 2023 343).
 [^113]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Ausnahmen von der Pflicht einer dreijährigen Tätigkeit), in Kraft vom 18. März 2023 bis zum 31. Dez. 2027 (AS 2023 134; BBl 2022 3125; 2023 343).
 [^114]: SR 816.1
-[^115]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Ausnahmen von der Pflicht einer dreijährigen Tätigkeit), in Kraft vom 18. März 2023 bis zum 31. Dez. 2027 (AS 2023 134; BBl 2022 3125; 2023 343).
+[^115]: Fassung gemäss Ziff. II des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
 [^116]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Zulassung von Leistungserbringern), in Kraft seit 1. Jan. 2022 (AS 2021 413; BBl 2018 3125).
-[^117]: Eingefügt durch Art. 25 des BG vom 19. Juni 2015 über das elektronische Patientendossier, in Kraft seit 15. April 2017 (AS 2017 2201; BBl 2013 5321). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^117]: Eingefügt durch Art. 25 des BG vom 19. Juni 2015 über das elektronische Patientendossier (AS 2017 2201; BBl 2013 5321). Fassung gemäss Ziff. II des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
 [^118]: SR 816.1
 [^119]: SR 811.22
 [^120]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 2022 über die Förderung der Ausbildung im Bereich der Pflege, in Kraft vom 1. Juli 2024 bis zum 30. Juni 2032 (AS 2024 212; BBl 2022 1498).
@@ -1955,7 +1962,7 @@ Anhang
 [^149]: Ausdruck gemäss Anhang Ziff. 31 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^150]: Fassung des zweiten Satzes gemäss Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 [^151]: SR 816.1
-[^152]: Eingefügt durch Art. 25 des BG vom 19. Juni 2015 über das elektronische Patientendossier, in Kraft seit 15. April 2017 (AS 2017 2201; BBl 2013 5321). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^152]: Eingefügt durch Art. 25 des BG vom 19. Juni 2015 über das elektronische Patientendossier (AS 2017 2201; BBl 2013 5321). Fassung gemäss Ziff. II des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
 [^153]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019 (Stärkung von Qualität und Wirtschaftlichkeit), in Kraft seit 1. April 2021 (AS 2021 151; BBl 2016 257).
 [^154]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Massnahmen zur Kostendämpfung – Paket 1a), in Kraft seit 1. Jan. 2023 (AS 2021 837; 2022 808; BBl 2019 6071).
 [^155]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013 (AS 2012 4085; BBl 2011 7385 7393).
@@ -2017,171 +2024,173 @@ Anhang
 [^211]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Massnahmen zur Kostendämpfung – Paket 1a), in Kraft seit 1. Jan. 2022 (AS 2021 837; BBl 2019 6071).
 [^212]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019 (Stärkung von Qualität und Wirtschaftlichkeit) (AS 2021 151; BBl 2016 257). Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Massnahmen zur Kostendämpfung – Paket 1a), in Kraft seit 1. Jan. 2022 (AS 2021 837; BBl 2019 6071).
 [^213]: Eingefügt durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^214]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Massnahmen zur Kostendämpfung – Paket 1a), in Kraft seit 1. Jan. 2023 (AS 2021 837; 2022 808; BBl 2019 6071).
-[^215]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^216]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^217]: Eingefügt durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^218]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2019 (AS 2018 1843; BBl 2016 7213 7943).
-[^219]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793).
-[^220]: Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-[^221]: Eingefügt durch Ziff. I des BG vom 18. Dez. 1998 (AS 1999 2041; BBl 1998 1335 1342). Ursprünglich Abs. 4. Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^222]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^223]: Ursprünglich: Art. 61a. Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083). Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-[^224]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^225]: Fassung des driten Satzes gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2017 (AS 2014 3345; BBl 2013 7801 8387).
-[^226]: SR 830.1
-[^227]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^228]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^229]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793).
-[^230]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. März 2014 (AS 2014 387; BBl 2013 2459 2469).
-[^231]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^232]: Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit 1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
-[^233]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631).
-[^234]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^235]: Siehe auch die UeB Änd. 19.3.2010 am Schluss dieses Textes.
-[^236]: Fassung gemäss Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
-[^237]: Dritter und vierter Satz eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
-[^238]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Fassung gemäss Anhang Ziff. 1 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweiz und dem Vereinigten Königreich, in Kraft seit 1. März 2024 (AS 2024 74; BBl 2022 1180).
-[^239]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
-[^240]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
-[^241]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 30. Sept. 2016 (Anpassung von Bestimmungen mit internationalem Bezug), in Kraft seit 1. Jan. 2018 (AS 2017 6717; BBl 2016 1).
-[^242]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^243]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^244]: Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung (AS 2005 3587; BBl 2004 4327). Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2019 (AS 2018 1843; BBl 2016 7213 7943). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^245]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631).
-[^246]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631).
+[^214]: Eingefügt durch Ziff. II des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^215]: SR 816.1
+[^216]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Massnahmen zur Kostendämpfung – Paket 1a), in Kraft seit 1. Jan. 2023 (AS 2021 837; 2022 808; BBl 2019 6071).
+[^217]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^218]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^219]: Eingefügt durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^220]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2019 (AS 2018 1843; BBl 2016 7213 7943).
+[^221]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793).
+[^222]: Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+[^223]: Eingefügt durch Ziff. I des BG vom 18. Dez. 1998 (AS 1999 2041; BBl 1998 1335 1342). Ursprünglich Abs. 4. Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^224]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^225]: Ursprünglich: Art. 61a. Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083). Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+[^226]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^227]: Fassung des driten Satzes gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2017 (AS 2014 3345; BBl 2013 7801 8387).
+[^228]: SR 830.1
+[^229]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^230]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^231]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793).
+[^232]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. März 2014 (AS 2014 387; BBl 2013 2459 2469).
+[^233]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^234]: Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit 1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
+[^235]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631).
+[^236]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^237]: Siehe auch die UeB Änd. 19.3.2010 am Schluss dieses Textes.
+[^238]: Fassung gemäss Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
+[^239]: Dritter und vierter Satz eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
+[^240]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058). Fassung gemäss Anhang Ziff. 1 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweiz und dem Vereinigten Königreich, in Kraft seit 1. März 2024 (AS 2024 74; BBl 2022 1180).
+[^241]: Eingefügt durch Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
+[^242]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2022 (Vollstreckung der Prämienzahlungspflicht), in Kraft seit 1. Jan. 2024 (AS 2023 678; BBl 2021 745, 1058).
+[^243]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 30. Sept. 2016 (Anpassung von Bestimmungen mit internationalem Bezug), in Kraft seit 1. Jan. 2018 (AS 2017 6717; BBl 2016 1).
+[^244]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^245]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^246]: Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung (AS 2005 3587; BBl 2004 4327). Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2019 (AS 2018 1843; BBl 2016 7213 7943). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 [^247]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631).
-[^248]: Fassung gemäss Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit 1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
-[^249]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083). Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-[^250]: Fassung gemäss Ziff. II 26 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^251]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Juni 2002 (AS 2002 858; BBl 2000 4083).
-[^252]: Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-[^253]: Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-[^254]: SR 832.12
-[^255]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^256]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^257]: Eingefügt durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^258]: SR 830.1
-[^259]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^260]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^248]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631).
+[^249]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3523; BBl 2009 6617 6631).
+[^250]: Fassung gemäss Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit 1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
+[^251]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083). Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+[^252]: Fassung gemäss Ziff. II 26 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^253]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Juni 2002 (AS 2002 858; BBl 2000 4083).
+[^254]: Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+[^255]: Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+[^256]: SR 832.12
+[^257]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^258]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^259]: Eingefügt durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^260]: SR 830.1
 [^261]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^262]: Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^263]: SR 830.1
-[^264]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^265]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^266]: Heute: Art. 61 Abs. 2 und 5.
-[^267]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^268]: SR 830.1
-[^269]: SR 830.1
-[^270]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung) (AS 2008 2049; BBl 2004 5551). Fassung gemäss Ziff. I des BG vom 30. Sept. 2016 (Anpassung von Bestimmungen mit internationalem Bezug), in Kraft seit 1. Jan. 2019 (AS 2017 6717; BBl 2016 1).
+[^262]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^263]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^264]: Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^265]: SR 830.1
+[^266]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^267]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^268]: Heute: Art. 61 Abs. 2 und 5.
+[^269]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^270]: SR 830.1
 [^271]: SR 830.1
-[^272]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^273]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^274]: SR 830.1
+[^272]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung) (AS 2008 2049; BBl 2004 5551). Fassung gemäss Ziff. I des BG vom 30. Sept. 2016 (Anpassung von Bestimmungen mit internationalem Bezug), in Kraft seit 1. Jan. 2019 (AS 2017 6717; BBl 2016 1).
+[^273]: SR 830.1
+[^274]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^275]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^276]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^277]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^278]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^279]: SR 830.1
-[^280]: Fassung gemäss Anhang Ziff. 6 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^281]: Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^282]: Fassung gemäss Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^283]: SR 831.10
-[^284]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2755; BBl 2000 255).
-[^285]: SR 832.12
-[^286]: Fassung gemäss Anhang 1 Ziff. II 82 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^287]: Heute: nach Art. 65 und 65a.
-[^288]: Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^289]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit 1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
-[^290]: Eingefügt durch Anhang 1 Ziff. II 82 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^291]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2755; BBl 2000 255).
-[^292]: SR 832.12
-[^293]: SR 830.1
-[^294]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^295]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^296]: Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^297]: SR 642.11
-[^298]: SR 431.01
-[^299]: Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-[^300]: Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 17 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^301]: SR 121
-[^302]: SR 281.1
-[^303]: Eingefügt durch Anhang Ziff. 28 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^304]: SR 210
-[^305]: Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 17 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^306]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^307]: Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^276]: SR 830.1
+[^277]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^278]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^279]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^280]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^281]: SR 830.1
+[^282]: Fassung gemäss Anhang Ziff. 6 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^283]: Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^284]: Fassung gemäss Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^285]: SR 831.10
+[^286]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2755; BBl 2000 255).
+[^287]: SR 832.12
+[^288]: Fassung gemäss Anhang 1 Ziff. II 82 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^289]: Heute: nach Art. 65 und 65a.
+[^290]: Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^291]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit 1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
+[^292]: Eingefügt durch Anhang 1 Ziff. II 82 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^293]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2755; BBl 2000 255).
+[^294]: SR 832.12
+[^295]: SR 830.1
+[^296]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^297]: Fassung gemäss Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^298]: Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^299]: SR 642.11
+[^300]: SR 431.01
+[^301]: Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+[^302]: Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 17 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^303]: SR 121
+[^304]: SR 281.1
+[^305]: Eingefügt durch Anhang Ziff. 28 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^306]: SR 210
+[^307]: Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 17 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 [^308]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^309]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^309]: Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^310]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^311]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit 1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
-[^312]: SR 235.11. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Sept. 2023 angepasst.
-[^313]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^314]: SR 830.1
+[^311]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^312]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^313]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit 1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
+[^314]: SR 235.11. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Sept. 2023 angepasst.
 [^315]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^316]: SR 830.1
 [^317]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^318]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrecht , mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^319]: Aufgehoben durch Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
-[^320]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083). Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
-[^321]: SR 830.1
-[^322]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-[^323]: Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
-[^324]: SR 173.110
-[^325]: SR 311.0
-[^326]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^327]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^328]: Eingefügt durch Anhang Ziff. II 8 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
-[^329]: SR 830.1
-[^330]: Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^331]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^332]: Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793). Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^318]: SR 830.1
+[^319]: Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^320]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrecht , mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^321]: Aufgehoben durch Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
+[^322]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083). Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
+[^323]: SR 830.1
+[^324]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+[^325]: Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
+[^326]: SR 173.110
+[^327]: SR 311.0
+[^328]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^329]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^330]: Eingefügt durch Anhang Ziff. II 8 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
+[^331]: SR 830.1
+[^332]: Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
 [^333]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^334]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^335]: Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
-[^336]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016 (Anpassung von Bestimmungen mit internationalem Bezug), in Kraft seit 1. Jan. 2018 (AS 2017 6717; BBl 2016 1).
-[^337]: SR 0.142.112.681
-[^338]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
-[^339]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
-[^340]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^341]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^342]: SR 0.632.31
-[^343]: Ursprünglich 6. Tit.
-[^344]: [BS 8 281]
-[^345]: Heute: den Art. 61 Abs. 5 und 76 Abs. 4.
-[^346]: SR 961.01
-[^347]: Fassung des dritten Satzes gemäss Anhang Ziff. 12 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^348]: Aufgehoben durch Ziff. II 43 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3427; BBl 2007 6121).
-[^349]: Siehe heute: das BG vom 17. Dez. 2004 (SR 961.01).
-[^350]: Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793). Aufgehoben durch Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, mit Wirkung seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
-[^351]: Aufgehoben durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), mit Wirkung seit 1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
-[^352]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 4823; BBl 2002 6845).
-[^353]: Fassung gemäss Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom 1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
-[^354]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom 1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
-[^355]: Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom 18. März 1994 über die Krankenversicherung (AS 1995 1367).
-[^356]: Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom 18. März 1994 über die Krankenversicherung (AS 1995 1367).
-[^357]: AS 2000 2305; BBl 1999 793
-[^358]: AS 2004 4375; BBl 2004 4259. Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006 (Pflegetarife), mit Wirkung seit 21. Dez. 2006 (AS 2006 5767; BBl 2006 7555 7563).
-[^359]: AS 2005 3587; BBl 2004 4327. Aufgehoben durch Ziff. I des BG vom 17. März 2017, mit Wirkung seit 1. Jan. 2019 (AS 2018 1843; BBl 2016 7213 7943).
-[^360]: AS 2006 5767; BBl 2006 7555 7563. In Kraft bis zum 31. Dez. 2008.
-[^361]: AS 2008 2049; BBl 2004 5551
-[^362]: AS 2009 4755; BBl 2004 5551. Aufgehoben durch Ziff. I des BG vom 21. März 2014, mit Wirkung seit 1. Jan. 2017 (AS 2014 3345; BBl 2013 7801 8387).
-[^363]: AS 2009 3517 6487 Ziff. I; BBl 2005 2033
-[^364]: AS 2009 5265; BBl 2009 3413 3423. In Kraft bis 31. Dez. 2011.
-[^365]: AS 2011 3523; BBl 2009 6617 6631
-[^366]: AS 2012 4087; BBl 2011 2519 2529
-[^367]: AS 2013 2065; BBl 2012 9439. In Kraft bis 30. Juni 2016.
-[^368]: AS 2017 2201; BBl 2013 5321
-[^369]: AS 2016 2265; BBl 2016 3515 3525. In Kraft bis 30. Juni 2019.
-[^370]: AS 2018 1843; BBl 2016 7213 7943
-[^371]: AS 2019 1211; BBl 2018 6357 6741. In Kraft bis 30. Juni 2021.
-[^372]: AS 2021 151; BBl 2016 257
-[^373]: AS 2021 413; BBl 2018 3125
-[^374]: AS 2021 345; BBl 2020 4825
-[^375]: AS 2021 837; BBl 2019 6071
-[^376]: AS 2023 678; BBl 2021 745, 1058
-[^377]: Tritt am 1. Juli 2025 in Kraft.
-[^378]: AS 2023 630; BBl 2019 6071
-[^379]: AS 2024 212; BBl 2022 1498
-[^380]: [BS 8 281; AS 1959 858; 1964 965; 1968 64; 1971 1465 II Art. 6 Ziff. 2; 1977 2249 Ziff. I, 611; 1978 1836 Anhang Ziff. 4; 1982 196, 1676 Anhang Ziff. 1, 2184 Art. 114; 1990 1091; 1991 362 Ziff. II, 412; 1992 288 Anhang Ziff. 37; 1995 511]
-[^381]: Die Änderungen können unter AS 1995 1328 konsultiert werden.
+[^334]: Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793). Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^335]: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^336]: Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^337]: Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
+[^338]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016 (Anpassung von Bestimmungen mit internationalem Bezug), in Kraft seit 1. Jan. 2018 (AS 2017 6717; BBl 2016 1).
+[^339]: SR 0.142.112.681
+[^340]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
+[^341]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
+[^342]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^343]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^344]: SR 0.632.31
+[^345]: Ursprünglich 6. Tit.
+[^346]: [BS 8 281]
+[^347]: Heute: den Art. 61 Abs. 5 und 76 Abs. 4.
+[^348]: SR 961.01
+[^349]: Fassung des dritten Satzes gemäss Anhang Ziff. 12 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^350]: Aufgehoben durch Ziff. II 43 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3427; BBl 2007 6121).
+[^351]: Siehe heute: das BG vom 17. Dez. 2004 (SR 961.01).
+[^352]: Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793). Aufgehoben durch Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, mit Wirkung seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
+[^353]: Aufgehoben durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), mit Wirkung seit 1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
+[^354]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 4823; BBl 2002 6845).
+[^355]: Fassung gemäss Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom 1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
+[^356]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom 1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
+[^357]: Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom 18. März 1994 über die Krankenversicherung (AS 1995 1367).
+[^358]: Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom 18. März 1994 über die Krankenversicherung (AS 1995 1367).
+[^359]: AS 2000 2305; BBl 1999 793
+[^360]: AS 2004 4375; BBl 2004 4259. Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006 (Pflegetarife), mit Wirkung seit 21. Dez. 2006 (AS 2006 5767; BBl 2006 7555 7563).
+[^361]: AS 2005 3587; BBl 2004 4327. Aufgehoben durch Ziff. I des BG vom 17. März 2017, mit Wirkung seit 1. Jan. 2019 (AS 2018 1843; BBl 2016 7213 7943).
+[^362]: AS 2006 5767; BBl 2006 7555 7563. In Kraft bis zum 31. Dez. 2008.
+[^363]: AS 2008 2049; BBl 2004 5551
+[^364]: AS 2009 4755; BBl 2004 5551. Aufgehoben durch Ziff. I des BG vom 21. März 2014, mit Wirkung seit 1. Jan. 2017 (AS 2014 3345; BBl 2013 7801 8387).
+[^365]: AS 2009 3517 6487 Ziff. I; BBl 2005 2033
+[^366]: AS 2009 5265; BBl 2009 3413 3423. In Kraft bis 31. Dez. 2011.
+[^367]: AS 2011 3523; BBl 2009 6617 6631
+[^368]: AS 2012 4087; BBl 2011 2519 2529
+[^369]: AS 2013 2065; BBl 2012 9439. In Kraft bis 30. Juni 2016.
+[^370]: AS 2017 2201; BBl 2013 5321
+[^371]: AS 2016 2265; BBl 2016 3515 3525. In Kraft bis 30. Juni 2019.
+[^372]: AS 2018 1843; BBl 2016 7213 7943
+[^373]: AS 2019 1211; BBl 2018 6357 6741. In Kraft bis 30. Juni 2021.
+[^374]: AS 2021 151; BBl 2016 257
+[^375]: AS 2021 413; BBl 2018 3125
+[^376]: AS 2021 345; BBl 2020 4825
+[^377]: AS 2021 837; BBl 2019 6071
+[^378]: AS 2023 678; BBl 2021 745, 1058
+[^379]: Tritt am 1. Juli 2025 in Kraft.
+[^380]: AS 2023 630; BBl 2019 6071
+[^381]: AS 2024 212; BBl 2022 1498
+[^382]: [BS 8 281; AS 1959 858; 1964 965; 1968 64; 1971 1465 II Art. 6 Ziff. 2; 1977 2249 Ziff. I, 611; 1978 1836 Anhang Ziff. 4; 1982 196, 1676 Anhang Ziff. 1, 2184 Art. 114; 1990 1091; 1991 362 Ziff. II, 412; 1992 288 Anhang Ziff. 37; 1995 511]
+[^383]: Die Änderungen können unter AS 1995 1328 konsultiert werden.
