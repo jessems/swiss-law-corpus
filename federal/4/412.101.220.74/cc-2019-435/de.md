@@ -4,8 +4,8 @@ sr: "412.101.220.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/435"
 title: "Verordnung des SBFI vom 1. Juli 2019 über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/435/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2019-435-20240401-de-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/435/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2019-435-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Heizungsinstallateurin/Heizungsinstallateur <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. Juli 2019 (Stand am 1. April 2024)
+vom 1. Juli 2019 (Stand am 1. Oktober 2024)
 
 | 47605 | Heizungsinstallateurin EFZ / <br>Heizungsinstallateur EFZ Installatrice en chauffage CFC /<br>Installateur en chauffage CFC Installatrice di riscaldamenti AFC /<br>Installatore di riscaldamenti AFC |
 |---|---|
@@ -182,17 +182,15 @@ Der Bildungsplan hat folgenden Inhalt:
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
-
-<sup>1</sup>
+###### Art. 10[^8] Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
 
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-- a. Chefmonteurin Heizung oder Chefmonteur Heizung mit eidgenössischem Fachausweis;
-- b. einschlägiger Abschluss der höheren Berufsbildung;
-- c. einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
-
-<sup>2</sup> Berufsbildnerinnen und Berufsbildner, die bei Inkrafttreten dieser Verordnung über keinen Abschluss der höheren Berufsbildung verfügen, können weiterhin ausbilden, wenn sie die Anforderungen nach Artikel 44 BBV erfüllen.
+- a. Heizungsinstallateurin oder Heizungsinstallateur EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Heizungsinstallateurin und des Heizungsinstallateurs EFZ und mit mindestens vier Jahren beruflicher Praxis im Lehrgebiet;
+- c. Chefmonteurin Heizung oder Chefmonteur Heizung mit eidgenössischem Fachausweis;
+- d. einschlägiger Abschluss der höheren Berufsbildung;
+- e. einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
 
 ###### Art. 11 Höchstzahl der Lernenden
 
@@ -272,7 +270,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Inbetriebnehmen von wärmetechnischen Anlagen | 10 % |
 | 4 | Fachgespräch | 15 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -379,7 +377,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 12. Dezember 2007[^9] über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 12. Dezember 2007[^10] über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -400,5 +398,6 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
 [^7]: Der Bildungsplan vom 1. Juli 2019 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2008 111, 2017 7331 Ziff. I 50 und II 50]
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 15. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 476).
+[^9]: SR 412.101.241
+[^10]: [AS 2008 111, 2017 7331 Ziff. I 50 und II 50]
