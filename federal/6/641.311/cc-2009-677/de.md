@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Verordnung vom 14. Oktober 2009 über die Tabakbesteuerung (Tabaksteuerverordnung, TStV)"
 short: "TStV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-677-20220101-de-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2009-677-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Tabakbesteuerung
 
 (Tabaksteuerverordnung, TStV)
 
-vom 14. Oktober 2009 (Stand am 1. Januar 2022)
+vom 14. Oktober 2009 (Stand am 1. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -75,8 +75,8 @@ Als Feinschnitttabak gilt Rauchtabak, wenn bei diesem:
 
 Nicht als Ersatzprodukte gelten:
 
-- a. elektronische Zigaretten, die nach dem Verdampfer- oder Zerstäuberprinzip funktionieren, sowie deren Bestandteile;
-- b. bei der Swissmedic registrierte Produkte zur Rauchentwöhnung.[^5]
+- a.[^5] …
+- b. bei der Swissmedic registrierte Produkte zur Rauchentwöhnung.[^6]
 
 ###### Art. 4 Sortiments- und Spezialpackungen (Art. 10 Abs. 2 TStG)
 
@@ -117,10 +117,10 @@ Das Durchschnittsgewicht:
 
 <sup>1</sup>
 
-Die Hersteller von Tabakfabrikaten und die Betreiber zugelassener Steuerlager (Betreiber) müssen der Oberzolldirektion bis zum 8. Tag des Monats die Tabakfabrikate deklarieren, die im Vormonat:[^6]
+Die Hersteller von Tabakfabrikaten und die Betreiber zugelassener Steuerlager (Betreiber) müssen der Oberzolldirektion bis zum 8. Tag des Monats die Tabakfabrikate deklarieren, die im Vormonat:[^7]
 
 - a. verbrauchsfertig hergerichtet wurden;
-- b.[^7] aus einem zugelassenen Steuerlager in den steuerrechtlich freien Verkehr übergeführt wurden; oder
+- b.[^8] aus einem zugelassenen Steuerlager in den steuerrechtlich freien Verkehr übergeführt wurden; oder
 - c. in einem zugelassenen Steuerlager verwendet wurden.
 
 <sup>2</sup> Stimmt die Steuerdeklaration nicht mit den Belegen überein, ist sie nicht vorschriftsgemäss abgefasst oder enthält sie ungenügende oder zweideutige Angaben, so weist die Oberzolldirektion sie an die ausstellende Person zur Ergänzung zurück.
@@ -151,7 +151,7 @@ Die Ausfuhrzollanmeldung für Tabakfabrikate, für welche die Rückerstattung de
 
 Die steuerpflichtige Person muss Gesuche um Rückerstattung der Steuer nach Artikel 24 Absatz 1 TStG auf amtlichem Formular innerhalb folgender Fristen bei der Oberzolldirektion einreichen:
 
-- a.[^8] für Tabakfabrikate, die unter Zollüberwachung über die von dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^9] bestimmten Zollstellen ins Zollausland ausgeführt oder in einen inländischen Zollfreiladen nach Artikel 17 Absatz 1<sup>bis</sup> des Zollgesetzes vom 18. März 2005[^10] verbracht werden, innerhalb eines Jahres nach der Ausfuhrveranlagung;
+- a.[^9] für Tabakfabrikate, die unter Zollüberwachung über die von dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^10] bestimmten Zollstellen ins Zollausland ausgeführt oder in einen inländischen Zollfreiladen nach Artikel 17 Absatz 1<sup>bis</sup> des Zollgesetzes vom 18. März 2005[^11] verbracht werden, innerhalb eines Jahres nach der Ausfuhrveranlagung;
 - b. für Tabakfabrikate, die sich noch beim Hersteller oder Importeur befinden oder die der Hersteller, der Importeur oder der Betreiber vom Tabakwarenhandel zurücknimmt, innerhalb von zwei Jahren nach der Entrichtung der Steuer;
 - c. für Tabakfabrikate, die nachweislich im Betrieb des Herstellers oder des Importeurs durch höhere Gewalt oder durch Zufall vernichtet worden oder unbrauchbar geworden sind, innerhalb von 30 Tagen ab der Feststellung des Schadens.
 
@@ -335,11 +335,11 @@ Das Verfahren endet:
 
 <sup>2</sup> Die Oberzolldirektion kann die Meldepflicht zusätzlich der Lagerhalterin oder dem Lagerhalter auferlegen.
 
-###### Art. 29[^11] Offene Zolllager (Art. 16 Abs. 4 TStG)
+###### Art. 29[^12] Offene Zolllager (Art. 16 Abs. 4 TStG)
 
 <sup>1</sup> Wer Tabakfabrikate in einem offenen Zolllager bearbeiten und bewirtschaften will, muss dies der Oberzolldirektion vorgängig schriftlich melden.
 
-<sup>2</sup> Die Lagerhalterin oder der Lagerhalter oder die Einlagererin oder der Einlagerer muss für Tabakfabrikate in einem offenen Zolllager Bestandesaufzeichnungen führen. Diese richten sich nach Artikel 184 der Zollverordnung vom 1. November 2006[^12]. Das BAZG kann im Einzelfall die Aufzeichnung weiterer Angaben verlangen, soweit dies für die Kontrolle der eingelagerten Waren erforderlich ist.
+<sup>2</sup> Die Lagerhalterin oder der Lagerhalter oder die Einlagererin oder der Einlagerer muss für Tabakfabrikate in einem offenen Zolllager Bestandesaufzeichnungen führen. Diese richten sich nach Artikel 184 der Zollverordnung vom 1. November 2006[^13]. Das BAZG kann im Einzelfall die Aufzeichnung weiterer Angaben verlangen, soweit dies für die Kontrolle der eingelagerten Waren erforderlich ist.
 
 ###### Art. 30 Unzulässige Behandlungen von Tabakfabrikaten (Art. 16 Abs. 4 TStG)
 
@@ -429,7 +429,7 @@ Nach Abschluss des Erntejahrs muss die SOTA der Oberzolldirektion einen Jahresbe
 
 ###### Art. 40 Gebühren
 
-Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 2007[^13] über die Gebühren des BAZG.
+Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 2007[^14] über die Gebühren des BAZG.
 
 ###### Art. 41 Ausnahmen von der Verzugszinspflicht (Art. 20 Abs. 3 TStG)
 
@@ -447,13 +447,13 @@ Das BAZG wird für ihren Aufwand mit 2,5 Prozent der Gesamteinnahmen (Bruttoertr
 
 ###### Art. 43 Aufhebung bisherigen Rechts
 
-Die Tabaksteuerverordnung vom 15. Dezember 1969[^14] wird aufgehoben.
+Die Tabaksteuerverordnung vom 15. Dezember 1969[^15] wird aufgehoben.
 
 ###### Art. 44 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^15]
+…[^16]
 
 ###### Art. 45 Übergangsbestimmungen (Art. 11 Abs. 3 TStG)
 
@@ -466,17 +466,18 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 [^1]: SR 641.31
-[^2]: SR 632.10 Anhang. Der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann im Internet unter www.ezv.admin.ch eingesehen werden. Die Änderungen werden ebenfalls in den Zolltarif übernommen, der im Internet unter www.tares.ch konsultiert werden kann.
+[^2]: SR 632.10 Anhang. Der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann im Internet unter: www.zoll.ch/ eingesehen werden. Die Änderungen werden ebenfalls in den Zolltarif übernommen, der im Internet unter: www.tares.ch konsultiert werden kann.
 [^3]: Fassung gemäss Anhang 3 Ziff. 12 der V vom 30. Juni 2021 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2022 (AS 2021 445).
 [^4]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Mai 2015 (AS 2015 1249).
-[^5]: Eingefügt durch Ziff. I der V vom 21. März 2012, in Kraft seit 1. April 2012 (AS 2012 1477).
-[^6]: Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2779).
-[^7]: Fassung gemäss Ziff. I der V vom 21. März 2012, in Kraft seit 1. April 2012 (AS 2012 1477).
-[^8]: Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011 (AS 2011 1751).
-[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst. Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^10]: SR 631.0
-[^11]: Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2779).
-[^12]: SR 631.01
-[^13]: SR 631.035
-[^14]: [AS 1969 1274; 1974 1021 Art. 4 Abs. 1, 1987 2474; 1993 331 Ziff. I 5; 1996 590; 1997 376; 2003 2465; 2007 1469 Anhang 4 Ziff. 25; 2008 3159 Ziff. II]
-[^15]: Die Änderungen können unter AS 2009 5577 konsultiert werden.
+[^5]: Aufgehoben durch Anhang 4 Ziff. II 3 der Tabakprodukteverordnung vom 28. Aug. 2024, mit Wirkung seit 1. Okt. 2024 (AS 2024 491).
+[^6]: Eingefügt durch Ziff. I der V vom 21. März 2012, in Kraft seit 1. April 2012 (AS 2012 1477).
+[^7]: Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2779).
+[^8]: Fassung gemäss Ziff. I der V vom 21. März 2012, in Kraft seit 1. April 2012 (AS 2012 1477).
+[^9]: Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011 (AS 2011 1751).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst. Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^11]: SR 631.0
+[^12]: Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2779).
+[^13]: SR 631.01
+[^14]: SR 631.035
+[^15]: [AS 1969 1274; 1974 1021 Art. 4 Abs. 1, 1987 2474; 1993 331 Ziff. I 5; 1996 590; 1997 376; 2003 2465; 2007 1469 Anhang 4 Ziff. 25; 2008 3159 Ziff. II]
+[^16]: Die Änderungen können unter AS 2009 5577 konsultiert werden.
