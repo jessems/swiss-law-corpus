@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.255"
 title: "Reglement über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzbehörden"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3237/show_as_json"
+version: "2024-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzb
 
 (ReKK)
 
-vom 28.09.2022 (Stand 01.01.2024)
+vom 28.09.2022 (Stand 01.10.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -52,6 +52,8 @@ verordnet:
 ###### Art. 3 Gebühr
 
 <sup>1</sup> Die Gebühr ist eine Abgabe als Gegenleistung für die Intervention der KESB, die zudem global die Kosten der Kanzlei und andere ähnliche Kosten deckt.
+
+<sup>1<sup>bis</sup></sup> Wenn die KESB einen Beisitzer hinzuzieht, wird die Gebühr, die dem Honorar des Beisitzers entspricht, zusätzlich zu den in Artikel 4 festgelegten Gebühren erhoben. \*
 
 <sup>2</sup> Die Stempelabgabe wird zusätzlich zur Gebühr erhoben.
 
@@ -124,12 +126,14 @@ CSW RO/AGS 2022-072
 | 04.10.2023 | 01.01.2024 | Art. 4 Abs. 1, f) | geändert | RO/AGS 2023-098 |
 | 04.10.2023 | 01.01.2024 | Art. 4 Abs. 1, m) | geändert | RO/AGS 2023-098 |
 | 04.10.2023 | 01.01.2024 | Art. 4 Abs. 1, s) | geändert | RO/AGS 2023-098 |
+| 21.08.2024 | 01.10.2024 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2024-091 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 28.09.2022 | 01.01.2023 | Erstfassung | RO/AGS 2022-072 |
+| Art. 3 Abs. 1<sup>bis</sup> | 21.08.2024 | 01.10.2024 | eingefügt | RO/AGS 2024-091 |
 | Art. 4 Abs. 1, f) | 04.10.2023 | 01.01.2024 | geändert | RO/AGS 2023-098 |
 | Art. 4 Abs. 1, m) | 04.10.2023 | 01.01.2024 | geändert | RO/AGS 2023-098 |
 | Art. 4 Abs. 1, s) | 04.10.2023 | 01.01.2024 | geändert | RO/AGS 2023-098 |

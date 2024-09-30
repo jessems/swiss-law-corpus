@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.255"
 title: "Reglement über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzbehörden"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3237/show_as_json"
+version: "2024-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>fixant les frais perçus par les autorités de protection de l'enf
 
 (ReFA)
 
-du 28.09.2022 (état 01.01.2024)
+du 28.09.2022 (état 01.10.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -52,6 +52,8 @@ ordonne:
 ###### Art. 3 Emolument
 
 <sup>1</sup> L'émolument est la taxe perçue en contrepartie de l'intervention de l'APEA, couvrant en outre, forfaitairement, les frais de chancellerie et autres frais analogues.
+
+<sup>1<sup>bis</sup></sup> Lorsque l’APEA fait appel à un assesseur, le montant de l’émolument équivalant aux honoraires de l’assesseur est perçu en sus des émoluments fixés à l’article 4. \*
 
 <sup>2</sup> Le droit de timbre est perçu en sus de l'émolument.
 
@@ -124,12 +126,14 @@ RCV RO/AGS 2022-072
 | 04.10.2023 | 01.01.2024 | Art. 4 al. 1, f) | modifié | RO/AGS 2023-098 |
 | 04.10.2023 | 01.01.2024 | Art. 4 al. 1, m) | modifié | RO/AGS 2023-098 |
 | 04.10.2023 | 01.01.2024 | Art. 4 al. 1, s) | modifié | RO/AGS 2023-098 |
+| 21.08.2024 | 01.10.2024 | Art. 3 al. 1<sup>bis</sup> | introduit | RO/AGS 2024-091 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 28.09.2022 | 01.01.2023 | première version | RO/AGS 2022-072 |
+| Art. 3 al. 1<sup>bis</sup> | 21.08.2024 | 01.10.2024 | introduit | RO/AGS 2024-091 |
 | Art. 4 al. 1, f) | 04.10.2023 | 01.01.2024 | modifié | RO/AGS 2023-098 |
 | Art. 4 al. 1, m) | 04.10.2023 | 01.01.2024 | modifié | RO/AGS 2023-098 |
 | Art. 4 al. 1, s) | 04.10.2023 | 01.01.2024 | modifié | RO/AGS 2023-098 |
