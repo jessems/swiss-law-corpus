@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/203"
 title: "Bundesgesetz vom 19. Juni 2015 über das elektronische Patientendossier (EPDG)"
 short: "EPDG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-203-20220101-de-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2017-203-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über das elektronische Patientendossier
 
 (EPDG)
 
-vom 19. Juni 2015 (Stand am 1. Januar 2022)
+vom 19. Juni 2015 (Stand am 1. Oktober 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 95 Absatz 1 und 122 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrats vom 29. Mai 2013[^2],
+gestützt auf die Artikel 95 Absatz 1, 117 Absatz 1 und 122 Absatz 1 der Bundesverfassung[^1],[^2] <br>nach Einsicht in die Botschaft des Bundesrats vom 29. Mai 2013[^3],
 
 beschliesst:
 
@@ -32,7 +32,7 @@ beschliesst:
 
 <sup>2</sup> Es legt die Massnahmen fest, die die Einführung, Verbreitung und Weiterentwicklung des elektronischen Patientendossiers unterstützen.
 
-<sup>3</sup> Mit dem elektronischen Patientendossier sollen die Qualität der medizinischen Behandlung gestärkt, die Behandlungsprozesse verbessert, die Patientensicherheit erhöht und die Effizienz des Gesundheitssystems gesteigert sowie die Gesundheitskompetenz der Patientinnen und Patienten gefördert werden.
+<sup>3</sup> Mit dem elektronischen Patientendossier sollen die Qualität der medizinischen Behandlung gestärkt, die Behandlungsprozesse verbessert, die Patientensicherheit <br>erhöht und die Effizienz des Gesundheitssystems gesteigert sowie die Gesundheitskompetenz der Patientinnen und Patienten gefördert werden. Das elektronische Patientendossier soll damit auch zu einer qualitativ hochstehenden Gesundheitsversorgung sowie zur Kosteneindämmung im Bereich der Krankenversicherung beitragen.[^4]
 
 <sup>4</sup> Die Haftung der Gemeinschaften, der Stammgemeinschaften, der Portale für den Zugang der Patientinnen und Patienten zu ihren Daten (Zugangsportale), der Herausgeber von Identifikationsmitteln, der Gesundheitsfachpersonen sowie der Patientinnen und Patienten richtet sich nach den auf sie anwendbaren Vorschriften.
 
@@ -48,9 +48,15 @@ In diesem Gesetz gelten als:
 
 # 2. Abschnitt: Erstellung eines elektronischen Patientendossiers
 
+###### Art. 2a[^5] Wahl der Stammgemeinschaft
+
+Die Patientin oder der Patient kann das elektronische Patientendossier bei einer Stammgemeinschaft ihrer oder seiner Wahl erstellen.
+
 ###### Art. 3 Einwilligung
 
-<sup>1</sup> Für die Erstellung eines elektronischen Patientendossiers ist die schriftliche Einwilligung der Patientin oder des Patienten erforderlich. Die Einwilligung ist nur gültig, sofern die betroffene Person sie nach angemessener Information über die Art und Weise der Datenbearbeitung und deren Auswirkungen freiwillig erteilt.
+<sup>1</sup> Für die Erstellung eines elektronischen Patientendossiers ist die ausdrückliche Einwilligung der Patientin oder des Patienten erforderlich. Die Einwilligung ist nur gültig, sofern die betroffene Person sie nach angemessener Information über die Art und Weise der Datenbearbeitung und deren Auswirkungen freiwillig erteilt. Der Bundesrat regelt die Modalitäten der Einwilligung.[^6]
+
+<sup>1bis</sup> Die Stammgemeinschaften müssen die Einwilligung der Patientin oder des Patienten jederzeit nachweisen können.[^7]
 
 <sup>2</sup> Liegt die Einwilligung vor, so wird im Behandlungsfall vermutet, dass die betroffene Person damit einverstanden ist, dass die Gesundheitsfachpersonen Daten im elektronischen Patientendossier erfassen. Gesundheitsfachpersonen öffentlich-rechtlicher Einrichtungen sowie von Einrichtungen, denen von einem Kanton oder einer Gemeinde die Erfüllung einer öffentlichen Aufgabe übertragen wurde, sind in diesem Fall berechtigt, Daten im elektronischen Patientendossier zu erfassen und zu bearbeiten.
 
@@ -60,11 +66,11 @@ In diesem Gesetz gelten als:
 
 ###### Art. 4 Patientenidentifikationsmerkmal
 
-<sup>1</sup> Liegt die Einwilligung nach Artikel 3 vor, so kann bei der zentralen Ausgleichsstelle nach Artikel 71 des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung (AHVG) eine Nummer als Identifikationsmerkmal für das elektronische Patientendossier (Patientenidentifikationsnummer) beantragt werden. Die Patientenidentifikationsnummer wird zufällig generiert.
+<sup>1</sup> Liegt die Einwilligung nach Artikel 3 vor, so kann bei der zentralen Ausgleichsstelle nach Artikel 71 des Bundesgesetzes vom 20. Dezember 1946[^8] über die Alters- und Hinterlassenenversicherung (AHVG) eine Nummer als Identifikationsmerkmal für das elektronische Patientendossier (Patientenidentifikationsnummer) beantragt werden. Die Patientenidentifikationsnummer wird zufällig generiert.
 
 <sup>2</sup> Die Patientenidentifikationsnummer wird in der Identifikationsdatenbank der zentralen Ausgleichsstelle gespeichert.
 
-<sup>3</sup> Die zentrale Ausgleichsstelle darf zur Qualitätssicherung die Patientenidentifikationsnummer mit der AHV-Nummer[^4] nach Artikel 50*c* AHVG verknüpfen.
+<sup>3</sup> Die zentrale Ausgleichsstelle darf zur Qualitätssicherung die Patientenidentifikationsnummer mit der AHV-Nummer[^9] nach Artikel 50*c* AHVG verknüpfen.
 
 <sup>4</sup> Sie kann für den Aufwand, der ihr im Zusammenhang mit der Vergabe und der Verifizierung der Patientenidentifikationsnummer entsteht, Gebühren erheben.
 
@@ -76,7 +82,7 @@ In diesem Gesetz gelten als:
 
 <sup>2</sup>
 
-Sie können die AHV-Nummer nach Artikel 50*c* AHVG[^5] verwenden für:
+Sie können die AHV-Nummer nach Artikel 50*c* AHVG[^10] verwenden für:
 
 - a. die Abfrage der Patientenidentifikationsnummer bei der zentralen Ausgleichsstelle;
 - b. die korrekte Zuordnung der Patientenidentifikationsnummer.
@@ -219,23 +225,57 @@ Der Bundesrat kann internationale Vereinbarungen abschliessen über die Teilnahm
 
 ###### Art. 20–23
 
+# 7a. Abschnitt:[^11] Übergangsfinanzierung
+
+###### Art. 23a Grundsätze
+
+<sup>1</sup> Der Bund kann Stammgemeinschaften Finanzhilfen für die Sicherstellung der Finanzierung des Betriebs und der Weiterentwicklung des elektronischen Patientendossiers gewähren.
+
+<sup>2</sup> Die Finanzhilfen werden in Form eines festen Betrags pro eröffnetes Patientendossier ausgerichtet. Der Bundesrat legt dessen Höhe fest.
+
+<sup>3</sup> Die Finanzhilfen werden nur gewährt, wenn sich die Kantone in mindestens gleichem Umfang wie der Bund an den jährlichen Kosten der Stammgemeinschaft für den Betrieb und die Weiterentwicklung des elektronischen Patientendossiers beteiligen. Die Beteiligung der Kantone muss vor der Einreichung der Gesuche um Finanzhilfen durch die Stammgemeinschaften erfolgt sein.
+
+<sup>4</sup> Können für den Betrieb und die Weiterentwicklung des elektronischen Patientendossiers auch andere Bundessubventionen beansprucht werden, so dürfen die gesamten Bundesmittel höchstens die Hälfte der entsprechenden Kosten betragen.
+
+###### Art. 23b Höchstbetrag
+
+Die Bundesversammlung legt mit einem Zahlungsrahmen den Höchstbetrag fest, bis zu dem der Bund Finanzhilfen gewähren darf.
+
+###### Art. 23c Verfahren
+
+<sup>1</sup> Gesuche um Finanzhilfen sind beim BAG einzureichen.
+
+<sup>2</sup> Das BAG gewährt Finanzhilfen mittels Verfügung.
+
 # 8. Abschnitt: Strafbestimmungen
 
 ###### Art. 24
 
-<sup>1</sup> Sofern das Strafgesetzbuch[^6] nicht eine schwerere Strafe vorsieht, wird mit Busse bis zu 100 000 Franken bestraft, wer vorsätzlich ohne Zugriffsrecht auf ein elektronisches Patientendossier zugreift.
+<sup>1</sup> Sofern das Strafgesetzbuch[^12] nicht eine schwerere Strafe vorsieht, wird mit Busse bis zu 100 000 Franken bestraft, wer vorsätzlich ohne Zugriffsrecht auf ein elektronisches Patientendossier zugreift.
 
 <sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
 
 # 9. Abschnitt: Schlussbestimmungen
 
+###### Art. 24a[^13] Vollzug
+
+<sup>1</sup> Der Bundesrat vollzieht dieses Gesetz.
+
+<sup>2</sup> Er erlässt die Ausführungsbestimmungen.
+
 ###### Art. 25 Änderung eines anderen Erlasses
 
-...[^7]
+…[^14]
 
 ###### Art. 26 Übergangsbestimmung
 
 Die Artikel 20–23 bleiben auf die während ihrer Geltungsdauer nach Artikel 27 Absatz 3 eingereichten Gesuche anwendbar.
+
+###### Art. 26a[^15] Übergangsbestimmungen zur Änderung vom 15. März 2024
+
+<sup>1</sup> Die Finanzhilfen nach dem 7*a*. Abschnitt werden auch für elektronische Patientendossiers gewährt, die vor dem Inkrafttreten der Änderung vom 15. März 2024 eröffnet wurden.
+
+<sup>2</sup> Im ersten Jahr nach Inkrafttreten dieser Änderung genügt in Abweichung von Artikel 23*a* Absatz 3 zweiter Satz eine Zusicherung der Beteiligung der Kantone.
 
 ###### Art. 27 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -245,13 +285,21 @@ Die Artikel 20–23 bleiben auf die während ihrer Geltungsdauer nach Artikel 27
 
 <sup>3</sup> Die Artikel 20–23 gelten während drei Jahren ab ihrem Inkrafttreten.
 
-Datum des Inkrafttretens: 15. April 2017[^8]
+Datum des Inkrafttretens: 15. April 2017[^16]
 
 [^1]: SR 101
-[^2]: BBl 2013 5321
-[^3]: SR 831.10
-[^4]: Ausdruck gemäss Anhang Ziff. 25 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^5]: SR 831.10
-[^6]: SR 311.0
-[^7]: Die Änderung kann unter AS 2017 2201 konsultiert werden.
-[^8]: BRB vom 22. März 2017
+[^2]: Fassung gemäss Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^3]: BBl 2013 5321
+[^4]: Zweiter Satz eingefügt durch Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^5]: Eingefügt durch Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^6]: Fassung gemäss Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^7]: Eingefügt durch Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^8]: SR 831.10
+[^9]: Ausdruck gemäss Anhang Ziff. 25 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^10]: SR 831.10
+[^11]: Eingefügt durch Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft vom 1. Okt. 2024 bis zum 30. Sept. 2029 (AS 2024 458; BBl 2023 2181).
+[^12]: SR 311.0
+[^13]: Eingefügt durch Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^14]: Die Änderung kann unter AS 2017 2201 konsultiert werden.
+[^15]: Eingefügt durch Ziff. I des BG vom 15. März 2024 (Übergangsfinanzierung, Einwilligung und Zugriff auf Abfragedienste), in Kraft seit 1. Okt. 2024 (AS 2024 458; BBl 2023 2181).
+[^16]: BRB vom 22. März 2017

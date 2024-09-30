@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/203"
 title: "Loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)"
 short: "LDEP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-203-20220101-fr-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-203-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur le dossier électronique du patient[^1]*
 
 (LDEP)
 
-du 19 juin 2015 (État le 1<sup>er</sup> janvier 2022)
+du 19 juin 2015 (État le 1<sup>er</sup> octobre 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 95, al. 1, et 122, al. 1, de la Constitution[^2],<br>vu le message du Conseil fédéral du 29 mai 2013[^3],
+vu les art. 95, al. 1, 117, al. 1, et 122, al. 1, de la Constitution[^2],[^3]<br>vu le message du Conseil fédéral du 29 mai 2013[^4],
 
 arrête:
 
@@ -32,7 +32,7 @@ arrête:
 
 <sup>2</sup> Elle détermine les mesures qui soutiennent l’introduction, la diffusion et le développement du dossier électronique du patient.
 
-<sup>3</sup> Le dossier électronique du patient vise à améliorer la qualité de la prise en charge médicale et des processus thérapeutiques, à augmenter la sécurité des patients, à accroître l’efficacité du système de santé ainsi qu’à encourager le développement des compétences des patients en matière de santé.
+<sup>3</sup> Le dossier électronique du patient vise à améliorer la qualité de la prise en charge médicale et des processus thérapeutiques, à augmenter la sécurité des patients, à accroître l’efficacité du système de santé ainsi qu’à encourager le développement des compétences des patients en matière de santé. Il doit par là même contribuer à assurer des prestations de santé de qualité et à maîtriser les coûts dans le domaine de l’assurance maladie.[^5]
 
 <sup>4</sup> La responsabilité des communautés, des communautés de référence, des portails permettant aux patients d’accéder à leurs données (portails d’accès), des éditeurs de moyens d’identification, des professionnels de la santé ainsi que des patients est régie par les dispositions qui leur sont applicables.
 
@@ -48,9 +48,15 @@ On entend par:
 
 # Section 2 Constitution du dossier électronique
 
+###### Art. 2a[^6] Choix de la communauté de référence
+
+Le patient peut constituer le dossier électronique auprès de la communauté de référence de son choix.
+
 ###### Art. 3 Consentement
 
-<sup>1</sup> La constitution d’un dossier électronique requiert le consentement écrit du patient. Le patient ne consent valablement que s’il exprime sa volonté librement et après avoir été dûment informé sur la manière dont les données sont traitées et sur les conséquences qui en résultent.
+<sup>1</sup> La constitution d’un dossier électronique requiert le consentement explicite du patient. Ce consentement n’est valable que si la personne concernée le donne de son plein gré après avoir été dûment informée sur la manière dont les données sont traitées et sur les conséquences qui en résultent. Le Conseil fédéral règle les modalités du consentement.[^7]
+
+<sup>1bis</sup> Les communautés de référence doivent en tout temps être en mesure de prouver le consentement du patient.[^8]
 
 <sup>2</sup> Le patient qui a donné son consentement à la constitution d’un dossier électronique est présumé accepter que les professionnels de la santé y saisissent des données en cas de traitement médical. Les professionnels de la santé travaillant pour des institutions de droit public ou pour des institutions qui assument une tâche publique qui leur a été confiée par un canton ou une commune sont, dans ce cas, autorisés à saisir et à traiter des données dans le dossier électronique du patient.
 
@@ -60,11 +66,11 @@ On entend par:
 
 ###### Art. 4 Caractéristique d’identification du patient
 
-<sup>1</sup> Lorsqu’un patient a donné son consentement au sens de l’art. 3, un numéro servant de caractéristique d’identification pour le dossier électronique (numéro d’identification du patient) peut être demandé auprès de la centrale de compensation visée à l’art. 71 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^4]. Le numéro d’identification du patient est généré de manière aléatoire.
+<sup>1</sup> Lorsqu’un patient a donné son consentement au sens de l’art. 3, un numéro servant de caractéristique d’identification pour le dossier électronique (numéro d’identification du patient) peut être demandé auprès de la centrale de compensation visée à l’art. 71 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^9]. Le numéro d’identification du patient est généré de manière aléatoire.
 
 <sup>2</sup> Le numéro d’identification du patient est enregistré dans la banque de données d’identification de la centrale de compensation.
 
-<sup>3</sup> La centrale de compensation peut lier le numéro d’identification du patient au numéro AVS[^5] au sens de l’art. 50*c* LAVS à des fins d’assurance de la qualité.
+<sup>3</sup> La centrale de compensation peut lier le numéro d’identification du patient au numéro AVS[^10] au sens de l’art. 50*c* LAVS à des fins d’assurance de la qualité.
 
 <sup>4</sup> Elle peut percevoir des émoluments pour les frais liés à l’attribution et à la vérification du numéro d’identification du patient.
 
@@ -76,7 +82,7 @@ On entend par:
 
 <sup>2</sup>
 
-Ils peuvent utiliser le numéro AVS au sens de l’art. 50*c* LAVS[^6] pour:
+Ils peuvent utiliser le numéro AVS au sens de l’art. 50*c* LAVS[^11] pour:
 
 - a. demander un numéro d’identification du patient auprès de la centrale de compensation;
 - b. attribuer correctement le numéro d’identification du patient.
@@ -219,23 +225,57 @@ Le Conseil fédéral peut conclure des accords internationaux prévoyant la part
 
 ###### Art. 20 à 23
 
+# Section 7a[^12] Financement transitoire
+
+###### Art. 23a Principes
+
+<sup>1</sup> La Confédération peut allouer aux communautés de référence des aides financières afin de garantir le financement de l’exploitation et du développement du dossier électronique du patient.
+
+<sup>2</sup> Les aides financières prennent la forme d’un montant fixe par ouverture d’un dossier électronique du patient. Le Conseil fédéral fixe ce montant.
+
+<sup>3</sup> Les aides financières sont allouées uniquement si les cantons participent au moins dans la même mesure que la Confédération aux coûts annuels de la communauté de référence pour l’exploitation et le développement du dossier électronique du patient. La participation des cantons doit être réalisée avant le dépôt des demandes d’aides financières par les communautés de référence.
+
+<sup>4</sup> Lorsque d’autres subventions fédérales peuvent être demandées au même titre, l’ensemble des aides financières allouées par la Confédération ne peut dépasser la moitié des coûts en question.
+
+###### Art. 23b Montant maximal
+
+L’Assemblée fédérale fixe le montant maximal des aides financières de la Confédération en définissant un plafond des dépenses.
+
+###### Art. 23c Procédure
+
+<sup>1</sup> Les demandes d’aides financières doivent être adressées à l’OFSP.
+
+<sup>2</sup> L’OFSP alloue les aides financières par voie de décision.
+
 # Section 8 Dispositions pénales
 
 ###### Art. 24
 
-<sup>1</sup> Est puni d’une amende de 100 000 francs au plus, pour autant que le code pénal[^7] ne prévoie pas une peine plus sévère, quiconque accède intentionnellement et sans droit au dossier électronique d’un patient.
+<sup>1</sup> Est puni d’une amende de 100 000 francs au plus, pour autant que le code pénal[^13] ne prévoie pas une peine plus sévère, quiconque accède intentionnellement et sans droit au dossier électronique d’un patient.
 
 <sup>2</sup> Si l’auteur agit par négligence, l’amende est de 10 000 francs au plus.
 
 # Section 9 Dispositions finales
 
+###### Art. 24a[^14] Exécution
+
+<sup>1</sup> Le Conseil fédéral est chargé de l’exécution de la présente loi.
+
+<sup>2</sup> Il édicte les dispositions d’exécution.
+
 ###### Art. 25 Modification d’un autre acte
 
-…[^8]
+…[^15]
 
 ###### Art. 26 Disposition transitoire
 
 Les art. 20 à 23 demeurent applicables aux demandes d’aide financière déposées pendant la durée de validité fixée à l’art. 27, al. 3.
+
+###### Art. 26a[^16] Dispositions transitoires relatives à la modification du 15 mars 2024
+
+<sup>1</sup> Les aides financières visées à la section 7*a* sont également allouées pour les dossiers électroniques ouverts avant l’entrée en vigueur de la modification du 15 mars 2024.
+
+<sup>2</sup> Durant la première année qui suit l’entrée en vigueur de cette modification, une garantie de la participation des cantons suffit, en dérogation à l’art. 23*a*, al. 3, 2<sup>e</sup> phrase.
 
 ###### Art. 27 Référendum, entrée en vigueur et durée de validité
 
@@ -245,14 +285,22 @@ Les art. 20 à 23 demeurent applicables aux demandes d’aide financière dépos
 
 <sup>3</sup> Les art. 20 à 23 ont effet trois ans à compter de leur entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 avril 2017[^9]
+Date de l’entrée en vigueur: 15 avril 2017[^17]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
-[^3]: FF 2013 4747
-[^4]: RS 831.10
-[^5]: Nouvelle expression selon l’annexe ch. 25 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^6]: RS 831.10
-[^7]: RS 311.0
-[^8]: Les mod. peuvent être consultées au RO 2017 2201.
-[^9]: ACF du 22 mars 2017
+[^3]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur depuis le 1er oct. 2024 (RO 2024 458; FF 2023 2181).
+[^4]: FF 2013 4747
+[^5]: Phrase introduite par le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur depuis le 1er oct. 2024 (RO 2024 458; FF 2023 2181).
+[^6]: Introduit par le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur depuis le 1er oct. 2024 (RO 2024 458; FF 2023 2181).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur depuis le 1er oct. 2024 (RO 2024 458; FF 2023 2181).
+[^8]: Introduit par le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur depuis le 1er oct. 2024 (RO 2024 458; FF 2023 2181).
+[^9]: RS 831.10
+[^10]: Nouvelle expression selon l’annexe ch. 25 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^11]: RS 831.10
+[^12]: Introduite par le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur du 1er oct. 2024 au 30 sept. 2029 (RO 2024 458; FF 2023 2181).
+[^13]: RS 311.0
+[^14]: Introduit par le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur depuis le 1er oct. 2024 (RO 2024 458; FF 2023 2181).
+[^15]: Les mod. peuvent être consultées au RO 2017 2201.
+[^16]: Introduit par le ch. I de la LF du 15 mars 2024 (Financement transitoire, consentement et accès aux services de recherche de données), en vigueur depuis le 1er oct. 2024 (RO 2024 458; FF 2023 2181).
+[^17]: ACF du 22 mars 2017
