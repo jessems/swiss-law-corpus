@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordinanza del 1° novembre 2006 sulle dogane (OD)"
 short: "OD"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2007-250-20240201-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2007-250-20241001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle dogane
 
 (OD)
 
-del 1° novembre 2006 (Stato 1° febbraio 2024)
+del 1° novembre 2006 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -665,7 +665,7 @@ Le merci, che sono tassate per un determinato impiego a un’aliquota di dazio r
 
 ###### Art. 54 Misure di controllo e sicurezza (art. 14 LD)
 
-Il DEFR disciplina le misure di controllo e di sicurezza ai fini del rispetto dello scopo d’impiego, come pure la dichiarazione doganale e il versamento successivo o la restituzione di tributi doganali in caso di cambiamento dello scopo d’impiego di cui all’articolo 14 capoversi 4 e 5 LD.
+Il DFF disciplina le misure di controllo e di sicurezza ai fini del rispetto dello scopo d’impiego, come pure la dichiarazione doganale e il versamento successivo o la restituzione di tributi doganali in caso di cambiamento dello scopo d’impiego di cui all’articolo 14 capoversi 4 e 5 LD.
 
 ### Sezione 7: Prodotti agricoli
 
@@ -750,11 +750,16 @@ La quantità di derrate alimentari e di bevande analcoliche pronte per l’uso c
 | d. bevande alcoliche: |  |
 | 1. con tenore alcolico fino a 18 % vol. | 5 l, e |
 | 2. con tenore alcolico superiore a 18 % vol. | 1 l |
-| e. tabacchi manufatti: |  |
-| 1. sigarette/sigari2. altri tabacchi manufatti3. una scelta di questi prodotti in quantità proporzionale | [tab]250 pezzi, o[tab][tab]250 grammi, o |
-| f. carburanti importati nei bidoni di scorta di un veicolo conformemente all’articolo 34 capoverso 2 dell’ordinanza del 20 novembre 1996[^37] sull’imposizione degli oli minerali | 25 l |
+| e.[^37] tabacchi manufatti: |  |
+| 1. sigarette/sigari/tabacchi manufatti destinati <br>a essere riscaldati | 250 pezzi, o |
+| 2. altri tabacchi manufatti | 250 grammi, o |
+| 3. prodotti contenenti nicotina da utilizzare nelle sigarette elettroniche | 250 millilitri, o |
+| 4. cartucce contenenti nicotina | 250 pezzi, o |
+| 5. sigarette elettroniche monouso | 25 pezzi, o |
+| 6. una scelta di questi prodotti in quantità proporzionale |  |
+| f. carburanti importati nei bidoni di scorta di un veicolo conformemente all’articolo 34 capoverso 2 dell’ordinanza del 20 novembre 1996[^38] sull’imposizione degli oli minerali | 25 l |
 
-###### Art. 66[^38] Concessione delle quantità ammesse in franchigia (art. 16 cpv. 1 LD)
+###### Art. 66[^39] Concessione delle quantità ammesse in franchigia (art. 16 cpv. 1 LD)
 
 <sup>1</sup> Le quantità ammesse in franchigia di cui all’articolo 65 capoverso 2 lettere a–e sono concesse solo per le merci del traffico turistico importate per uso privato o come regali.
 
@@ -764,28 +769,28 @@ La quantità di derrate alimentari e di bevande analcoliche pronte per l’uso c
 
 <sup>4</sup> La quantità ammessa in franchigia di cui all’articolo 65 capoverso 2 lettera f è concessa per veicolo.
 
-###### Art. 67[^39]
+###### Art. 67[^40]
 
 ###### Art. 68 Aliquote forfetarie (art. 16 cpv. 1 LD)
 
-<sup>1</sup> Se le condizioni per la concessione delle quantità ammesse in franchigia non sono adempiute, le merci di cui agli articoli 63–65 sono soggette a dazio secondo le aliquote forfetarie.[^40]
+<sup>1</sup> Se le condizioni per la concessione delle quantità ammesse in franchigia non sono adempiute, le merci di cui agli articoli 63–65 sono soggette a dazio secondo le aliquote forfetarie.[^41]
 
 <sup>2</sup> Le aliquote forfetarie comprendono tutti i dazi calcolati sulla stessa base applicata ai dazi doganali.
 
-<sup>3</sup> Il DEFR fissa le aliquote di dazio forfetarie.
+<sup>3</sup> Il DFF fissa le aliquote di dazio forfetarie.
 
 ### Sezione 9: Negozi in zona franca di tasse e ristoranti di bordo
 
-###### Art. 69 Negozi in zona franca di tasse nel traffico aereo (art. 17 cpv. 1 e 1<sup>bis</sup> LD)[^41]
+###### Art. 69 Negozi in zona franca di tasse nel traffico aereo (art. 17 cpv. 1 e 1<sup>bis</sup> LD)[^42]
 
 <sup>1</sup>
 
-Nei negozi in zona franca di tasse le seguenti merci possono essere vendute in esenzione di dazio a viaggiatori in volo verso il territorio doganale estero o in arrivo da quest’ultimo:[^42]
+Nei negozi in zona franca di tasse le seguenti merci possono essere vendute in esenzione di dazio a viaggiatori in volo verso il territorio doganale estero o in arrivo da quest’ultimo:[^43]
 
 - a. bevande spiritose;
 - b. vino spumante;
 - c. prodotti di bellezza e per la cura del corpo;
-- d. tabacchi manufatti[^43].
+- d. tabacchi manufatti[^44].
 
 <sup>2</sup> L’immagazzinamento è retto dalle disposizioni sul deposito doganale aperto.
 
@@ -806,7 +811,7 @@ Per scorte destinate ai ristoranti di bordo s’intendono:
 
 ###### Art. 71 Classificazione tariffale (art. 20 cpv. 1 LD)
 
-<sup>1</sup> Base della classificazione nella tariffa doganale è l’allegato 1 della legge del 9 ottobre 1986[^44] sulla tariffa delle dogane.
+<sup>1</sup> Base della classificazione nella tariffa doganale è l’allegato 1 della legge del 9 ottobre 1986[^45] sulla tariffa delle dogane.
 
 <sup>2</sup> Per l’interpretazione dell’allegato 1 della legge 9 ottobre 1986 sulla tariffa delle dogane ci si riferisce alle spiegazioni relative alla tariffa doganale e alle decisioni sulla tariffazione delle merci pubblicate dall’UDSC.
 
@@ -814,8 +819,8 @@ Per scorte destinate ai ristoranti di bordo s’intendono:
 
 Base per la determinazione dell’origine preferenziale sono le disposizioni:
 
-- a.[^45] degli accordi internazionali elencati nell’allegato 1 dell’ordinanza del 18 giugno 2008[^46] sul libero scambio 1 e nell’allegato 1 dell’ordinanza del 27 giugno 1995[^47] sul libero scambio 2;
-- b.[^48] dell’ordinanza del 30 marzo 2011[^49] sulle regole d’origine.
+- a.[^46] degli accordi internazionali elencati nell’allegato 1 dell’ordinanza del 18 giugno 2008[^47] sul libero scambio 1 e nell’allegato 1 dell’ordinanza del 27 giugno 1995[^48] sul libero scambio 2;
+- b.[^49] dell’ordinanza del 30 marzo 2011[^50] sulle regole d’origine.
 
 ###### Art. 73 Requisiti per informazioni in materia di tariffa e di origine (art. 20 cpv. 1 LD)
 
@@ -839,7 +844,7 @@ Ai fini di un’informazione in materia di origine, la richiesta deve contenere 
 
 <sup>4</sup> In caso di richieste insufficientemente documentate, l’UDSC invita il richiedente a porvi rimedio entro un adeguato termine. Se, nonostante tale esortazione, la richiesta è ancora incompleta, l’UDSC può rinunciare a rilasciare l’informazione in materia di tariffa e di origine.
 
-<sup>4</sup> <sup>bis</sup> L’UDSC fornisce l’informazione in materia di tariffa e di origine al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^50]
+<sup>4bis</sup> L’UDSC fornisce l’informazione in materia di tariffa e di origine al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^51]
 
 <sup>5</sup> Essa può trattenere la documentazione inoltrata senza obbligo d’indennità.
 
@@ -892,7 +897,7 @@ Oltre alle indicazioni usuali prescritte, nella dichiarazione doganale la person
 - a. chiedere la riduzione dei tributi doganali, la franchigia doganale, l’agevolazione doganale, la restituzione dei tributi doganali o l’imposizione provvisoria;
 - b. fornire le indicazioni necessarie all’esecuzione di disposti federali di natura non doganale;
 - c. stabilire la destinazione doganale delle merci;
-- d.[^51] indicare l’acquirente delle merci da esportare nonché il depositante se le merci si trovano nel regime d’esportazione e prima di essere trasportate nel territorio doganale estero sono immagazzinate in un deposito doganale aperto o un deposito franco doganale.
+- d.[^52] indicare l’acquirente delle merci da esportare nonché il depositante se le merci si trovano nel regime d’esportazione e prima di essere trasportate nel territorio doganale estero sono immagazzinate in un deposito doganale aperto o un deposito franco doganale.
 
 <sup>2</sup> In caso di procedura di dichiarazione doganale a due fasi, essa deve fornire queste indicazioni nella prima dichiarazione.
 
@@ -902,11 +907,11 @@ Oltre alle indicazioni usuali prescritte, nella dichiarazione doganale la person
 
 <sup>2</sup> Se una persona soggetta all’obbligo di dichiarazione non inoltra entro il termine fissato dall’UDSC i necessari documenti di scorta, l’ufficio doganale procede all’imposizione definitiva delle merci, per le quali è chiesta la riduzione dei tributi, la franchigia doganale o l’agevolazione doganale all’aliquota di dazio massima applicabile in funzione della loro natura.
 
-###### Art. 80a[^52] Rinuncia alla presentazione di una prova dell’origine
+###### Art. 80a[^53] Rinuncia alla presentazione di una prova dell’origine
 
 <sup>1</sup>
 
-Per prodotti originari, l’UDSC concede l’imposizione all’aliquota preferenziale, conformemente a uno degli accordi di libero scambio di cui all’allegato 1 dell’ordinanza del 18 giugno 2008[^53] sul libero scambio 1 o all’allegato 1 dell’ordinanza del 27 giugno 1995[^54] sul libero scambio 2, senza la presentazione di una prova dell’origine se:
+Per prodotti originari, l’UDSC concede l’imposizione all’aliquota preferenziale, conformemente a uno degli accordi di libero scambio di cui all’allegato 1 dell’ordinanza del 18 giugno 2008[^54] sul libero scambio 1 o all’allegato 1 dell’ordinanza del 27 giugno 1995[^55] sul libero scambio 2, senza la presentazione di una prova dell’origine se:
 
 - a. si tratta di un invio da privato a privato;
 - b. il valore complessivo dei prodotti originari contenuti nell’invio non supera 1000 franchi;
@@ -914,7 +919,7 @@ Per prodotti originari, l’UDSC concede l’imposizione all’aliquota preferen
 - d. la persona soggetta all’obbligo di dichiarazione dichiara che le condizioni per la concessione delle preferenze tariffali sono soddisfatte e che non sussiste alcun dubbio circa la veridicità di tale dichiarazione; e
 - e. il relativo accordo di libero scambio non prevede altrimenti.
 
-<sup>2</sup> La rinuncia alla presentazione di prove dell’origine per prodotti originari di un Paese o territorio di cui all’allegato 1 dell’ordinanza del 16 marzo 2007[^55] sulle preferenze tariffali si fonda sull’ordinanza del 30 marzo 2011[^56] sulle regole d’origine.
+<sup>2</sup> La rinuncia alla presentazione di prove dell’origine per prodotti originari di un Paese o territorio di cui all’allegato 1 dell’ordinanza del 16 marzo 2007[^56] sulle preferenze tariffali si fonda sull’ordinanza del 30 marzo 2011[^57] sulle regole d’origine.
 
 ###### Art. 81 Diritti della persona soggetta all’obbligo di dichiarazione prima della consegna della dichiarazione doganale (art. 25 cpv. 4 LD)
 
@@ -1021,7 +1026,7 @@ Possono essere dati motivi per un’imposizione provvisoria, segnatamente quando
 
 - a. mancano documenti di scorta per la concessione di una riduzione dei tributi doganali o di una franchigia doganale;
 - b. non è stato ancora depositato presso la Direzione generale delle dogane l’impegno d’impiego di cui all’articolo 51;
-- c. la base di computo dei dazi ai sensi dell’articolo 2 della legge del 9 ottobre 1986[^57] sulla tariffa delle dogane è sconosciuta o non è stata determinata definitivamente;
+- c. la base di computo dei dazi ai sensi dell’articolo 2 della legge del 9 ottobre 1986[^58] sulla tariffa delle dogane è sconosciuta o non è stata determinata definitivamente;
 - d. in caso di richiesta di riduzione dei tributi doganali o di franchigia doganale, l’ufficio doganale ha dubbi circa l’origine delle merci;
 - e. l’ufficio doganale ha dubbi circa la classificazione tariffale.
 
@@ -1061,8 +1066,8 @@ Occorre conservare:
 
 - a. i dati trasmessi all’UDSC per via elettronica: durante almeno tre mesi dall’avvenuta trasmissione;
 - b. i dati e documenti in relazione a merci del traffico turistico: durante almeno un anno;
-- c.[^58] i documenti giustificativi relativi alle prove dell’origine: durante almeno tre anni;
-- d.[^59] i dati e documenti negli altri casi, segnatamente la contabilità delle merci e i documenti di fabbricazione concernenti il traffico di perfezionamento e le merci con agevolazioni doganali in funzione dello scopo d’impiego: durante almeno cinque anni.
+- c.[^59] i documenti giustificativi relativi alle prove dell’origine: durante almeno tre anni;
+- d.[^60] i dati e documenti negli altri casi, segnatamente la contabilità delle merci e i documenti di fabbricazione concernenti il traffico di perfezionamento e le merci con agevolazioni doganali in funzione dello scopo d’impiego: durante almeno cinque anni.
 
 ###### Art. 97 Forma della conservazione (art. 41 LD)
 
@@ -1086,7 +1091,7 @@ La persona soggetta all’obbligo di conservazione deve:
 
 <sup>2</sup> L’accesso, la leggibilità e la valutazione dei dati e documenti nel territorio doganale o nell’enclave doganale svizzera devono essere garantiti in ogni momento.
 
-<sup>3</sup> Gli articoli 9 e 10 dell’ordinanza del 24 aprile 2002[^60] sui libri di commercio sono applicabili per analogia.
+<sup>3</sup> Gli articoli 9 e 10 dell’ordinanza del 24 aprile 2002[^61] sui libri di commercio sono applicabili per analogia.
 
 ###### Art. 99 Correzione di decisioni d’imposizione (art. 41 LD)
 
@@ -1135,11 +1140,11 @@ L’UDSC può rilasciare a una persona soggetta all’obbligo di dichiarazione u
 L’UDSC rifiuta l’autorizzazione se il richiedente:
 
 - a. non offre garanzie per uno svolgimento regolare della procedura; o
-- b. ha commesso una grave infrazione o ripetute infrazioni contro il diritto federale, sempre che la relativa esecuzione spetti all’UDSC.[^61]
+- b. ha commesso una grave infrazione o ripetute infrazioni contro il diritto federale, sempre che la relativa esecuzione spetti all’UDSC.[^62]
 
-<sup>5</sup> L’UDSC decide in merito all’autorizzazione al più tardi entro 60 giorni dalla ricezione della documentazione completa.[^62]
+<sup>5</sup> L’UDSC decide in merito all’autorizzazione al più tardi entro 60 giorni dalla ricezione della documentazione completa.[^63]
 
-<sup>6</sup> Il titolare dell’autorizzazione deve comunicare all’UDSC tutte le modifiche che riguardano i requisiti per l’autorizzazione.[^63]
+<sup>6</sup> Il titolare dell’autorizzazione deve comunicare all’UDSC tutte le modifiche che riguardano i requisiti per l’autorizzazione.[^64]
 
 ###### Art. 104 Revoca dell’autorizzazione (art. 42 cpv. 1 lett. a e d LD)
 
@@ -1153,7 +1158,7 @@ L’UDSC revoca l’autorizzazione se il titolare della stessa:
 
 La dichiarazione doganale è effettuata elettronicamente.
 
-###### Art. 105a[^64] Dichiarazione doganale semplificata (art. 42 cpv. 1 lett. a e d LD)
+###### Art. 105a[^65] Dichiarazione doganale semplificata (art. 42 cpv. 1 lett. a e d LD)
 
 <sup>1</sup>
 
@@ -1180,14 +1185,14 @@ Per un invio è possibile presentare più dichiarazioni doganali purché:
 
 <sup>4</sup> L’UDSC può negare o ritirare l’autorizzazione ad avvalersi della dichiarazione doganale semplificata qualora vengano pregiudicati la riscossione dei tributi o l’osservanza di disposti di natura non doganale oppure non siano rispettate le condizioni e gli oneri fissati nell’autorizzazione di cui all’articolo 103.
 
-###### Art. 105b[^65] Obbligo di ricorrere alla dichiarazione doganale semplificata (art. 42 cpv. 1 lett. a e d LD)
+###### Art. 105b[^66] Obbligo di ricorrere alla dichiarazione doganale semplificata (art. 42 cpv. 1 lett. a e d LD)
 
 L’UDSC obbliga il destinatario autorizzato ad avvalersi della dichiarazione doganale semplificata se la Sorveglianza dei prezzi:
 
 - a. constata che il destinatario autorizzato richiede per lo sdoganamento una controprestazione sproporzionatamente alta rispetto ad altri offerenti; e
 - b. presenta una relativa domanda all’UDSC.
 
-###### Art. 105c[^66] Rinuncia alla decisione d’imposizione (art. 38 e 42 LD)
+###### Art. 105c[^67] Rinuncia alla decisione d’imposizione (art. 38 e 42 LD)
 
 Nell’autorizzazione ai sensi dell’articolo 103 l’UDSC può stabilire che per gli invii di cui all’articolo 105*a* capoverso 2 non venga emessa alcuna decisione d’imposizione.
 
@@ -1244,9 +1249,9 @@ La procedura della ricezione autorizzata si applica a merci che sono portate al 
 
 <sup>4</sup> Se l’ufficio doganale di controllo lascia trascorrere il periodo d’intervento inutilizzato, le merci sono considerate liberate.
 
-### Sezione 3a:[^67] Disposizioni concernenti gli operatori economici autorizzati
+### Sezione 3a:[^68] Disposizioni concernenti gli operatori economici autorizzati
 
-###### Art. 112a[^68] Operatori economici autorizzati (art. 42a LD)
+###### Art. 112a[^69] Operatori economici autorizzati (art. 42a LD)
 
 <sup>1</sup> La qualifica di operatore economico autorizzato («Authorised Economic Operator», AEO) è concessa dall’UDSC.
 
@@ -1254,7 +1259,7 @@ La procedura della ricezione autorizzata si applica a merci che sono portate al 
 
 <sup>3</sup> Un AEO beneficia di agevolazioni per quanto riguarda la procedura d’imposizione doganale e i controlli doganali di sicurezza.
 
-###### Art. 112b[^69] Condizioni formali (art. 42a LD)
+###### Art. 112b[^70] Condizioni formali (art. 42a LD)
 
 <sup>1</sup>
 
@@ -1268,11 +1273,11 @@ Possono richiedere la qualifica di AEO le persone che:
 
 <sup>2</sup> Le persone che disponevano di una qualifica di AEO, revocata sulla base dell’articolo 112*s* capoverso 1 lettere a o b, possono presentare una nuova domanda al più presto tre anni dopo la revoca.
 
-###### Art. 112c[^70] Condizioni materiali (art. 42a LD)
+###### Art. 112c[^71] Condizioni materiali (art. 42a LD)
 
 La qualifica di AEO è concessa, su richiesta, alle persone che soddisfano i criteri di cui agli articoli 112*d*–112*g*.
 
-###### Art. 112d[^71] Osservanza delle prescrizioni doganali (art. 42a LD)
+###### Art. 112d[^72] Osservanza delle prescrizioni doganali (art. 42a LD)
 
 Le prescrizioni doganali sono considerate rispettate se, nei tre anni precedenti la presentazione della domanda, le seguenti persone non hanno commesso né un’infrazione penale grave né infrazioni penali ripetute contro il diritto federale, la cui esecuzione spetta all’UDSC:
 
@@ -1281,11 +1286,11 @@ Le prescrizioni doganali sono considerate rispettate se, nei tre anni precedenti
 - c. la persona responsabile delle questioni doganali nell’impresa richiedente; e
 - d. la persona che rappresenta il richiedente o l’impresa richiedente nelle questioni doganali.
 
-###### Art. 112e[^72] Tenuta dei libri contabili e dei documenti relativi ai trasporti (art. 42a LD)
+###### Art. 112e[^73] Tenuta dei libri contabili e dei documenti relativi ai trasporti (art. 42a LD)
 
 Il sistema di tenuta dei libri contabili e, se del caso, dei documenti relativi ai trasporti consente di effettuare adeguati controlli doganali di sicurezza se il richiedente:
 
-- a. tiene i libri contabili secondo i principi ammessi dalla pratica commerciale ai sensi degli articoli 662–670 e 957–963 del Codice delle obbligazioni[^73] o dell’ordinanza del 24 aprile 2002[^74] sui libri di commercio;
+- a. tiene i libri contabili secondo i principi ammessi dalla pratica commerciale ai sensi degli articoli 662–670 e 957–963 del Codice delle obbligazioni[^74] o dell’ordinanza del 24 aprile 2002[^75] sui libri di commercio;
 - b. utilizza un sistema contabile nel quale tutte le operazioni sono registrate in modo progressivo, cronologico e completo e che facilita i controlli doganali;
 - c. osserva le disposizioni relative alla durata e alla forma della conservazione, alle misure di sicurezza e all’accesso a dati e documenti (art. 96–98);
 - d. dispone di un’organizzazione amministrativa che corrisponde al tipo e alla dimensione dell’impresa e che è adatta alla gestione dei movimenti di merci nonché di un sistema di controllo interno che permette di evitare, riconoscere e correggere gli errori e di individuare le operazioni illegali o irregolari;
@@ -1294,15 +1299,15 @@ Il sistema di tenuta dei libri contabili e, se del caso, dei documenti relativi 
 - g. garantisce che l’UDSC venga informato se l’impresa ha dubbi sull’applicazione di una prescrizione;
 - h. ha adottato misure di sicurezza di tecnologia dell’informazione al fine di tutelare il sistema informatico dell’impresa da intrusioni non autorizzate e proteggere i dati.
 
-###### Art. 112f Solvibilità finanziaria (art. 42a LD)[^75]
+###### Art. 112f Solvibilità finanziaria (art. 42a LD)[^76]
 
 La solvibilità finanziaria è considerata comprovata se il richiedente:
 
 - a. può dimostrare, per i tre anni precedenti la presentazione della domanda, una situazione finanziaria sana, sufficiente per permettergli di adempiere ai propri obblighi tenendo conto del tipo di attività commerciale;
-- a<sup>bis</sup>.[^76] nei tre anni precedenti la presentazione della domanda ha versato i dazi e tutte le altre imposte, tributi ed emolumenti dovuti;
-- b. nei tre anni precedenti la presentazione della domanda non ha inoltrato alcuna domanda di concordato ai sensi dell’articolo 293 della legge federale dell’11 aprile 1889[^77] sulla esecuzione e sul fallimento (LEF) e se contro di lui non è stata avanzata alcuna domanda di fallimento ai sensi degli articoli 166 e 190–193 LEF.
+- a<sup>bis</sup>.[^77] nei tre anni precedenti la presentazione della domanda ha versato i dazi e tutte le altre imposte, tributi ed emolumenti dovuti;
+- b. nei tre anni precedenti la presentazione della domanda non ha inoltrato alcuna domanda di concordato ai sensi dell’articolo 293 della legge federale dell’11 aprile 1889[^78] sulla esecuzione e sul fallimento (LEF) e se contro di lui non è stata avanzata alcuna domanda di fallimento ai sensi degli articoli 166 e 190–193 LEF.
 
-###### Art. 112g[^78] Standard di sicurezza adeguati (art. 42a LD)
+###### Art. 112g[^79] Standard di sicurezza adeguati (art. 42a LD)
 
 Gli standard di sicurezza sono considerati adeguati se il richiedente comprova che le seguenti condizioni sono adempiute:
 
@@ -1315,13 +1320,13 @@ Gli standard di sicurezza sono considerati adeguati se il richiedente comprova c
 - g. il richiedente ha adottato misure di sicurezza adeguate nei confronti dei fornitori di servizio cui fa capo;
 - h. il richiedente garantisce che i dipendenti di cui alla lettera f sono regolarmente formati in materia di sicurezza.
 
-###### Art. 112h Richiedenti del Principato del Liechtenstein (art. 42a LD)[^79]
+###### Art. 112h Richiedenti del Principato del Liechtenstein (art. 42a LD)[^80]
 
 <sup>1</sup> I richiedenti del Principato del Liechtenstein devono attenersi alle disposizioni vigenti nel loro diritto nazionale.
 
 <sup>2</sup> Le corrispondenti disposizioni sono elencate nell’allegato 5.
 
-###### Art. 112i Procedura (art. 42a LD)[^80]
+###### Art. 112i Procedura (art. 42a LD)[^81]
 
 <sup>1</sup> La domanda per la concessione della qualifica di AEO deve essere presentata all’UDSC tramite modulo ufficiale.
 
@@ -1334,20 +1339,20 @@ Alla domanda devono essere allegati i seguenti documenti:
 
 <sup>3</sup> L’UDSC pubblica in modo adeguato la lista della documentazione richiesta di cui al capoverso 2 lettera b.
 
-###### Art. 112j Esame formale della domanda (art. 42a LD)[^81]
+###### Art. 112j Esame formale della domanda (art. 42a LD)[^82]
 
 <sup>1</sup>
 
 Al più tardi entro 30 giorni dalla ricezione della documentazione, l’UDSC verifica se:
 
 - a. le condizioni formali di cui all’articolo 112*b* sono adempiute; e
-- b. la documentazione richiesta di cui all’articolo 112*i* è stata presentata.[^82]
+- b. la documentazione richiesta di cui all’articolo 112*i* è stata presentata.[^83]
 
 <sup>2</sup> Se il richiedente non adempie le condizioni, l’UDSC lo informa con una decisione di non entrata nel merito.
 
 <sup>3</sup> La decisione di non entrata nel merito può essere impugnata mediante ricorso amministrativo conformemente all’articolo 116 LD.
 
-###### Art. 112k Esame materiale della domanda (art. 42a LD)[^83]
+###### Art. 112k Esame materiale della domanda (art. 42a LD)[^84]
 
 <sup>1</sup> L’UDSC verifica l’osservanza dei criteri di cui agli articoli 112*c*–112*h*. L’esame avviene in base alla documentazione inviata e ai controlli eseguiti al domicilio del richiedente.
 
@@ -1359,48 +1364,48 @@ Al più tardi entro 30 giorni dalla ricezione della documentazione, l’UDSC ver
 
 <sup>5</sup> Se il risultato dell’esame comporta la reiezione della domanda, l’UDSC accorda al richiedente la facoltà di prendere posizione in merito entro un termine fissato e di adottare misure correttive.
 
-<sup>6</sup> L’UDSC decide in merito alla concessione della qualifica di AEO al più tardi entro 180 giorni dall’esame formale della domanda ai sensi dell’articolo 112j.[^84]
+<sup>6</sup> L’UDSC decide in merito alla concessione della qualifica di AEO al più tardi entro 180 giorni dall’esame formale della domanda ai sensi dell’articolo 112j.[^85]
 
-<sup>7</sup> Se contro una persona di cui all’articolo 112*d* è pendente un procedimento penale per un’infrazione grave o per infrazioni ripetute ai sensi dell’articolo 112*d* o 112*g* lettera a e l’esito del procedimento è importante per valutare se le condizioni per la concessione della qualifica di AEO sono adempiute, l’UDSC sospende l’esame materiale della domanda.[^85]
+<sup>7</sup> Se contro una persona di cui all’articolo 112*d* è pendente un procedimento penale per un’infrazione grave o per infrazioni ripetute ai sensi dell’articolo 112*d* o 112*g* lettera a e l’esito del procedimento è importante per valutare se le condizioni per la concessione della qualifica di AEO sono adempiute, l’UDSC sospende l’esame materiale della domanda.[^86]
 
-###### Art. 112l Riconoscimento di altri controlli di sicurezza (art. 42a LD)[^86]
+###### Art. 112l Riconoscimento di altri controlli di sicurezza (art. 42a LD)[^87]
 
-<sup>1</sup> L’idoneità degli standard di sicurezza di cui all’articolo 112*g* può essere comprovata anche con un certificato di sicurezza riconosciuto su scala mondiale o con un’altra certificazione riconosciuta oppure con un controllo di sicurezza da parte di un’autorità federale svizzera.[^87]
+<sup>1</sup> L’idoneità degli standard di sicurezza di cui all’articolo 112*g* può essere comprovata anche con un certificato di sicurezza riconosciuto su scala mondiale o con un’altra certificazione riconosciuta oppure con un controllo di sicurezza da parte di un’autorità federale svizzera.[^88]
 
 <sup>2</sup>
 
-L’UDSC riconosce le seguenti prove:[^88]
+L’UDSC riconosce le seguenti prove:[^89]
 
 - a. un certificato di sicurezza riconosciuto su scala mondiale, rilasciato sulla base di una convenzione internazionale;
 - b. un certificato di sicurezza europeo, rilasciato sulla base della normativa comunitaria;
 - c. un certificato rilasciato sulla base di una norma internazionale dell’Organizzazione internazionale di normalizzazione;
 - d. un certificato rilasciato sulla base di una norma europea dell’organismo di normalizzazione europeo;
 - e. un certificato rilasciato sulla base di un’altra norma riconosciuta;
-- f.[^89] un certificato di sicurezza rilasciato da un’autorità federale svizzera.
+- f.[^90] un certificato di sicurezza rilasciato da un’autorità federale svizzera.
 
-###### Art. 112m[^90] Accettazione della domanda (art. 42a LD)
+###### Art. 112m[^91] Accettazione della domanda (art. 42a LD)
 
 <sup>1</sup> I diritti e gli obblighi derivanti dalla qualifica di AEO sorgono il giorno della notifica della decisione.
 
 <sup>2</sup> La validità della qualifica di AEO è illimitata.
 
-###### Art. 112n Reiezione della domanda (art. 42a LD)[^91]
+###### Art. 112n Reiezione della domanda (art. 42a LD)[^92]
 
 Se respinge la domanda, l’UDSC ne dà comunicazione al richiedente mediante decisione.
 
-###### Art. 112o Obbligo di informare dell’AEO (art. 42a LD)[^92]
+###### Art. 112o Obbligo di informare dell’AEO (art. 42a LD)[^93]
 
 <sup>1</sup> L’AEO è tenuto a informare immediatamente l’UDSC in merito a modifiche verificatesi nell’ambito della qualifica di AEO o che potrebbero compromettere il mantenimento di tale qualifica.
 
 <sup>2</sup> Su richiesta dell’UDSC, l’AEO deve fornire tutte le informazioni e i documenti che possono essere rilevanti ai fini dell’esecuzione delle prescrizioni.
 
-###### Art. 112p Controlli dell’impresa (art. 42a LD)[^93]
+###### Art. 112p Controlli dell’impresa (art. 42a LD)[^94]
 
 <sup>1</sup> L’UDSC può effettuare controlli dell’impresa del richiedente o dell’AEO.
 
 <sup>2</sup> Essa può controllare costruzioni e impianti, richiedere informazioni, esaminare dati e documenti nonché sistemi e informazioni che possono essere rilevanti ai fini dell’esecuzione delle prescrizioni.
 
-###### Art. 112q Controllo della qualifica di AEO (art. 42a LD)[^94]
+###### Art. 112q Controllo della qualifica di AEO (art. 42a LD)[^95]
 
 <sup>1</sup> L’UDSC è autorizzata a controllare che le condizioni e i criteri relativi alla qualifica di AEO continuino a essere adempiuti.
 
@@ -1411,9 +1416,9 @@ Essa procede a un riesame delle condizioni e dei criteri in particolare se:
 - a. le basi giuridiche cambiano in modo determinante; oppure
 - b. sussiste un sospetto fondato in base al quale l’AEO non soddisfa più le condizioni né i criteri.
 
-<sup>3</sup> ...[^95]
+<sup>3</sup> ...[^96]
 
-###### Art. 112r[^96] Sospensione della qualifica di AEO (art. 42a LD)
+###### Art. 112r[^97] Sospensione della qualifica di AEO (art. 42a LD)
 
 <sup>1</sup>
 
@@ -1437,7 +1442,7 @@ L’UDSC sospende la qualifica di AEO se constata o ha sufficienti motivi di rit
 
 <sup>6</sup> Se l’AEO adempie nuovamente le condizioni, l’UDSC revoca la sospensione.
 
-###### Art. 112s[^97] Revoca della qualifica di AEO (art. 42a LD)
+###### Art. 112s[^98] Revoca della qualifica di AEO (art. 42a LD)
 
 <sup>1</sup>
 
@@ -1448,7 +1453,7 @@ L’UDSC revoca la qualifica di AEO se una persona di cui all’articolo 112*d*:
 
 <sup>2</sup> Essa revoca inoltre la qualifica di AEO se l’AEO ne fa richiesta.
 
-### Sezione 3b:[^98] Dichiarazione sommaria di entrata e di uscita ai fini della sicurezza (art. 2 cpv. 2 LD)
+### Sezione 3b:[^99] Dichiarazione sommaria di entrata e di uscita ai fini della sicurezza (art. 2 cpv. 2 LD)
 
 ###### Art. 112t
 
@@ -1478,9 +1483,9 @@ Riguardo alla visita delle merci dichiarate nel traffico turistico, l’ufficio 
 
 Nel traffico turistico, l’ufficio doganale emette la decisione d’imposizione solo per merci soggette a tributi.
 
-### Sezione 5: Dichiarazione collettiva periodica ...[^99]
+### Sezione 5: Dichiarazione collettiva periodica ...[^100]
 
-###### Art. 116 Autorizzazione (art. 42 cpv. 1 lett. c LD)[^100]
+###### Art. 116 Autorizzazione (art. 42 cpv. 1 lett. c LD)[^101]
 
 <sup>1</sup>
 
@@ -1489,7 +1494,7 @@ Nel traffico regionale, l’UDSC può autorizzare, su richiesta scritta, per car
 - a. l’importazione o l’esportazione ha luogo regolarmente e attraverso lo stesso ufficio doganale; e
 - b. la gestione degli affari dell’ufficio doganale la consentono.
 
-<sup>1</sup> <sup>bis</sup> L’UDSC decide in merito all’autorizzazione al più tardi entro 30 giorni dalla ricezione della documentazione completa.[^101]
+<sup>1bis</sup> L’UDSC decide in merito all’autorizzazione al più tardi entro 30 giorni dalla ricezione della documentazione completa.[^102]
 
 <sup>2</sup> Essa designa nell’autorizzazione le merci alle quali è applicabile la dichiarazione collettiva periodica.
 
@@ -1525,13 +1530,13 @@ Il gestore che intende sollecitare la franchigia doganale o la riduzione dei tri
 
 <sup>3</sup> Il certificato di reddito è valido solo per l’anno corrente e per i prodotti e i quantitativi ivi indicati.
 
-<sup>4</sup> Il gestore deve dichiarare ogni importazione di merci secondo la forma prescritta dall’UDSC.[^102]
+<sup>4</sup> Il gestore deve dichiarare ogni importazione di merci secondo la forma prescritta dall’UDSC.[^103]
 
 ###### Art. 119 Mezzi di produzione agricoli (art. 43 cpv. 1 lett. a LD)
 
 <sup>1</sup> Gli animali, le macchine agricole e gli apparecchi, nonché altri oggetti, che servono alla gestione di fondi situati nella zona di confine svizzera o estera, devono essere dichiarati per il regime di ammissione temporanea.
 
-<sup>2</sup> Il DEFR disciplina il passaggio transfrontaliero di animali per il pascolo.
+<sup>2</sup> Il DFF disciplina il passaggio transfrontaliero di animali per il pascolo.
 
 <sup>3</sup> L’ufficio doganale può prevedere agevolazioni procedurali e rinunciare alla garanzia dei tributi.
 
@@ -1682,7 +1687,7 @@ Il personale attivo in aerodromi doganali deve sostenere il personale dell’UDS
 
 ###### Art. 142 Atterraggio e decollo (art. 44 cpv. 1 LD)
 
-<sup>1</sup> Atterraggio e decollo possono aver luogo nel traffico aereo transfrontaliero solo su aerodromi doganali. I voli a destinazione di o in partenza da un’enclave doganale sono considerati voli transfrontalieri. L’UDSC può autorizzare atterraggi e decolli anche al di fuori degli aerodromi doganali. Essa fissa le condizioni nell’autorizzazione.[^103]
+<sup>1</sup> Atterraggio e decollo possono aver luogo nel traffico aereo transfrontaliero solo su aerodromi doganali. I voli a destinazione di o in partenza da un’enclave doganale sono considerati voli transfrontalieri. L’UDSC può autorizzare atterraggi e decolli anche al di fuori degli aerodromi doganali. Essa fissa le condizioni nell’autorizzazione.[^104]
 
 <sup>2</sup> Qualora un aeromobile debba atterrare in un aerodromo che non è un aerodromo doganale, la direzione dell’aerodromo o, in sua assenza, il comandante deve informare l’ufficio doganale più vicino e seguire le istruzioni di quest’ultimo.
 
@@ -1699,15 +1704,15 @@ Gli aeromobili e le merci trasportate non devono essere né presentate né dichi
 - a. sorvolano il territorio doganale senza atterraggio intermedio; o
 - b. circolano senza atterraggio nel territorio doganale estero da un aerodromo nazionale verso lo stesso di ritorno o verso un altro aerodromo nazionale.
 
-<sup>2</sup> Le merci trasportate in aeromobili devono essere presentate ma non dichiarate se, dopo un unico atterraggio, lasciano nuovamente il territorio doganale intatte.[^104]
+<sup>2</sup> Le merci trasportate in aeromobili devono essere presentate ma non dichiarate se, dopo un unico atterraggio, lasciano nuovamente il territorio doganale intatte.[^105]
 
 ###### Art. 144 Regime di transito (art. 44 cpv. 1 LD)
 
-Nel traffico aereo di linea, la dichiarazione per il regime di transito nel territorio doganale può aver luogo sulla base del manifesto conformemente all’articolo 111 della Convenzione del 20 maggio 1987[^105] relativa ad un regime comune di transito.
+Nel traffico aereo di linea, la dichiarazione per il regime di transito nel territorio doganale può aver luogo sulla base del manifesto conformemente all’articolo 111 della Convenzione del 20 maggio 1987[^106] relativa ad un regime comune di transito.
 
-###### Art. 145 a 150[^106]
+###### Art. 145 a 150[^107]
 
-### Sezione 11: Liste di passeggeri e merci[^107] (art. 44 cpv. 2 LD)
+### Sezione 11: Liste di passeggeri e merci[^108] (art. 44 cpv. 2 LD)
 
 ###### Art. 151
 
@@ -1715,7 +1720,7 @@ Nel traffico aereo di linea, la dichiarazione per il regime di transito nel terr
 
 Ai fini della sorveglianza e del controllo del traffico delle persone e delle merci attraverso il confine doganale, ai fini della lotta e del perseguimento di infrazioni doganali come pure ai fini dell’esecuzione di disposti federali di natura non doganale, su richiesta dell’UDSC:
 
-- a.[^108] le imprese che trasportano persone o merci nel traffico transfrontaliero per ferrovia, autobus, battello e per via aerea; e
+- a.[^109] le imprese che trasportano persone o merci nel traffico transfrontaliero per ferrovia, autobus, battello e per via aerea; e
 - b. gli esercenti di aerodromi
 
 devono mettere a disposizione liste di passeggeri e di merci, sempre che vengano tenute.
@@ -1766,7 +1771,7 @@ I regimi internazionali di transito, che si applicano alla Svizzera sulla base d
 
 Se il depositario deposita merci per proprio conto, è considerato depositante.
 
-###### Art. 157[^109] Termini d’esportazione (art. 53 cpv. 3 LD)
+###### Art. 157[^110] Termini d’esportazione (art. 53 cpv. 3 LD)
 
 <sup>1</sup> Le merci imposte per l’esportazione definitiva devono essere portate nel territorio doganale estero entro sei mesi dall’accettazione della dichiarazione doganale.
 
@@ -1816,7 +1821,7 @@ Non sono ammesse lavorazioni che:
 
 ### Sezione 3: Regime di ammissione temporanea
 
-###### Art. 162[^110] Disposizioni procedurali (art. 58 cpv. 1 LD)
+###### Art. 162[^111] Disposizioni procedurali (art. 58 cpv. 1 LD)
 
 <sup>1</sup> La persona soggetta all’obbligo di dichiarazione deve indicare, al momento della dichiarazione doganale, lo scopo d’impiego delle merci nonché l’utilizzatore.
 
@@ -1856,15 +1861,15 @@ L’autorizzazione per il regime del perfezionamento attivo è rilasciata a pers
 
 <sup>2</sup> L’autorizzazione può essere rilasciata anche a comunità di persone, se più persone eseguono perfezionamenti sulla stessa merce.
 
-<sup>3</sup> L’autorizzazione è rilasciata, su richiesta, dalla Direzione generale delle dogane o dagli uffici doganali da essa autorizzati al più tardi entro 30 giorni dalla ricezione della documentazione completa.[^111]
+<sup>3</sup> L’autorizzazione è rilasciata, su richiesta, dalla Direzione generale delle dogane o dagli uffici doganali da essa autorizzati al più tardi entro 30 giorni dalla ricezione della documentazione completa.[^112]
 
 <sup>4</sup> La Direzione generale delle dogane sottopone, per parere, una domanda di rilascio di un’autorizzazione alle organizzazioni interessate e agli uffici federali, se ciò è necessario per valutare le condizioni di cui all’articolo 12 capoverso 3 LD o all’articolo 41 capoverso 2 della presente ordinanza.
 
-###### Art. 165a[^112] Autorizzazione per il perfezionamento attivo di latticini e cereali di base (art. 59 cpv. 2 LD)
+###### Art. 165a[^113] Autorizzazione per il perfezionamento attivo di latticini e cereali di base (art. 59 cpv. 2 LD)
 
 <sup>1</sup>
 
-Se riceve una domanda di rilascio di un’autorizzazione per il perfezionamento attivo di latticini e cereali di base di cui all’allegato 6 per la produzione di derrate alimentari dei capitoli 15–22 dell’allegato 1 alla legge del 9 ottobre 1986[^113] sulla tariffa delle dogane, la Direzione generale delle dogane rinuncia a sottoporre la domanda per parere. Essa informa contemporaneamente:
+Se riceve una domanda di rilascio di un’autorizzazione per il perfezionamento attivo di latticini e cereali di base di cui all’allegato 6 per la produzione di derrate alimentari dei capitoli 15–22 dell’allegato 1 alla legge del 9 ottobre 1986[^114] sulla tariffa delle dogane, la Direzione generale delle dogane rinuncia a sottoporre la domanda per parere. Essa informa contemporaneamente:
 
 - a. per scritto le organizzazioni interessate in merito al contenuto della domanda e al nome e all’indirizzo del richiedente;
 - b. il richiedente sull’avvenuta informazione delle organizzazioni interessate.
@@ -1902,7 +1907,7 @@ All’organo di sorveglianza designato nell’autorizzazione il titolare dell’
 - b. provare secondo la forma prescritta che le merci trasportate nel territorio doganale o le merci indigene ammesse nel regime d’equivalenza sono state riesportate entro il termine prescritto quali prodotti perfezionati; e
 - c. comprovare la quantità di merci perfezionate e di scarti o prodotti secondari risultanti dietro presentazione di ricette, rapporti di fabbricazione e documenti simili.
 
-<sup>3</sup> Il DEFR può prevedere agevolazioni procedurali.
+<sup>3</sup> Il DFF può prevedere agevolazioni procedurali.
 
 ###### Art. 169 Scarti e prodotti secondari (art. 59 cpv. 4 LD)
 
@@ -1916,7 +1921,7 @@ All’organo di sorveglianza designato nell’autorizzazione il titolare dell’
 
 <sup>2</sup> Il perfezionamento attivo di queste merci è considerato autorizzato.
 
-<sup>3</sup> Il DEFR disciplina il regime di restituzione.
+<sup>3</sup> Il DFF disciplina il regime di restituzione.
 
 ### Sezione 5: Regime del perfezionamento passivo
 
@@ -1929,7 +1934,7 @@ L’autorizzazione per il regime del perfezionamento passivo è rilasciata a per
 - a. hanno sede o domicilio nel territorio doganale; e
 - b. offrono garanzie per uno svolgimento regolare del regime.
 
-<sup>2</sup> L’autorizzazione è rilasciata, su richiesta, dalla Direzione generale delle dogane o dagli uffici doganali da essa autorizzati al più tardi entro 30 giorni dalla ricezione della documentazione completa.[^114]
+<sup>2</sup> L’autorizzazione è rilasciata, su richiesta, dalla Direzione generale delle dogane o dagli uffici doganali da essa autorizzati al più tardi entro 30 giorni dalla ricezione della documentazione completa.[^115]
 
 ###### Art. 172 Contenuto dell’autorizzazione (art. 60 cpv. 2 LD)
 
@@ -1956,15 +1961,15 @@ All’organo di sorveglianza designato nell’autorizzazione il titolare dell’
 - b. provare secondo la forma prescritta che le merci esportate per il perfezionamento passivo o le merci estere ammesse nel regime d’equivalenza sono state nuovamente trasportate in territorio doganale entro il termine prescritto quali prodotti perfezionati; e
 - c. comprovare la quantità di merci perfezionate e di scarti o prodotti secondari risultanti dietro presentazione di ricette, rapporti di fabbricazione e documenti simili.
 
-<sup>3</sup> Il DEFR può prevedere agevolazioni procedurali.
+<sup>3</sup> Il DFF può prevedere agevolazioni procedurali.
 
-### Sezione 6: Regime d’esportazione[^115]
+### Sezione 6: Regime d’esportazione[^116]
 
-###### Art. 173a[^116] Sede o domicilio dell’acquirente in caso di immagazzinamento in depositi doganali aperti o depositi franchi doganali (art. 53 cpv. 3, 61 cpv. 1, 62 cpv. 2 e 65 cpv. 2 LD)
+###### Art. 173a[^117] Sede o domicilio dell’acquirente in caso di immagazzinamento in depositi doganali aperti o depositi franchi doganali (art. 53 cpv. 3, 61 cpv. 1, 62 cpv. 2 e 65 cpv. 2 LD)
 
 Le merci possono essere imposte all’esportazione e successivamente immagazzinate in un deposito doganale aperto o in un deposito franco doganale solo se l’acquirente delle merci ha la propria sede o il proprio domicilio fuori dal territorio doganale.
 
-###### Art. 174 Conclusione non regolare del regime d’esportazione (art. 61 cpv. 4 LD)[^117]
+###### Art. 174 Conclusione non regolare del regime d’esportazione (art. 61 cpv. 4 LD)[^118]
 
 Se il regime d’esportazione non è concluso regolarmente, la persona soggetta all’obbligo di dichiarazione deve restituire senza indugio la decisione d’imposizione all’ufficio doganale che ha tassato la merce esportata.
 
@@ -1992,13 +1997,13 @@ L’UDSC revoca l’autorizzazione, se il titolare del deposito:
 - b. non rispetta le condizioni e gli oneri fissati nell’autorizzazione; o
 - c. commette ripetutamente infrazioni contro il diritto federale, sempre che la relativa esecuzione spetti all’UDSC.
 
-###### Art. 178a[^118] Dichiarazione doganale per merci sensibili (art. 65 cpv. 1 LD)
+###### Art. 178a[^119] Dichiarazione doganale per merci sensibili (art. 65 cpv. 1 LD)
 
 <sup>1</sup> La persona soggetta all’obbligo di dichiarazione deve dichiarare le merci sensibili per via elettronica all’atto dell’immagazzinamento nel deposito franco doganale. Se prima dell’immagazzinamento le merci sono state imposte per l’esportazione, non è necessaria una dichiarazione supplementare per l’immagazzinamento.
 
 <sup>2</sup> La dichiarazione doganale deve contenere le indicazioni di cui all’articolo 184 capoverso 1 lettere a–f nonché il nome e l’indirizzo del depositante.
 
-###### Art. 179[^119] Termini d’esportazione (art. 65 cpv. 2 LD)
+###### Art. 179[^120] Termini d’esportazione (art. 65 cpv. 2 LD)
 
 Per i termini d’esportazione si applica l’articolo 157.
 
@@ -2027,19 +2032,19 @@ Non sono ammesse lavorazioni che:
 
 <sup>2</sup> Egli deve inoltre tenere un inventario delle merci sensibili. Le merci sensibili sono elencate nell’allegato 2.
 
-###### Art. 183 Elenco dei locatari, dei sottolocatari e dei depositanti (art. 66 cpv. 1 e 2 LD)[^120]
+###### Art. 183 Elenco dei locatari, dei sottolocatari e dei depositanti (art. 66 cpv. 1 e 2 LD)[^121]
 
 <sup>1</sup>
 
-L’elenco deve contenere le seguenti indicazioni:[^121]
+L’elenco deve contenere le seguenti indicazioni:[^122]
 
 - a. nomi, indirizzi e ramo d’attività dei locatari e sottolocatari di locali in depositi franchi doganali, nonché dei depositanti;
 - b. recapito in Svizzera, sempre che la sede o il domicilio di queste persone si trovi all’estero;
-- c.[^122] nome e indirizzo della persona che tiene l’inventario.
+- c.[^123] nome e indirizzo della persona che tiene l’inventario.
 
-<sup>1bis</sup> L’elenco deve essere tenuto elettronicamente.[^123]
+<sup>1bis</sup> L’elenco deve essere tenuto elettronicamente.[^124]
 
-<sup>2</sup> Su richiesta, il depositario deve presentare senza indugio l’elenco all’UDSC per via elettronica. L’UDSC definisce lo standard minimo per il formato dei file.[^124]
+<sup>2</sup> Su richiesta, il depositario deve presentare senza indugio l’elenco all’UDSC per via elettronica. L’UDSC definisce lo standard minimo per il formato dei file.[^125]
 
 ###### Art. 184 Inventari ordinari per merci sensibili (art. 66 cpv. 1 LD)
 
@@ -2049,7 +2054,7 @@ L’inventario deve contenere le seguenti indicazioni:
 
 - a. genere del documento doganale precedente con la data dell’accettazione, l’ufficio doganale che lo ha rilasciato e il numero;
 - b. data dell’immissione in deposito;
-- c.[^125] nome e indirizzo del proprietario delle merci depositate;
+- c.[^126] nome e indirizzo del proprietario delle merci depositate;
 - d. Paese d’origine o, per merci d’esportazione, il Paese di destinazione;
 - e. designazione delle merci;
 - f. indicazioni necessarie per l’esecuzione di disposti federali di natura non doganale;
@@ -2057,25 +2062,25 @@ L’inventario deve contenere le seguenti indicazioni:
 - h. valore della merce depositata;
 - i. genere del documento doganale successivo con la data dell’accettazione, l’ufficio doganale che lo ha rilasciato e il numero;
 - j. segni, numeri, quantità di pezzi d’imballaggio;
-- k.[^126] massa lorda e massa netta; l’UDSC può, su richiesta, dispensare il depositario dall’obbligo di rilevare la massa lorda o la massa netta;
+- k.[^127] massa lorda e massa netta; l’UDSC può, su richiesta, dispensare il depositario dall’obbligo di rilevare la massa lorda o la massa netta;
 - l. precedente prova dell’origine;
-- m. eventualmente carattere comune T-2 ai sensi della Convenzione del 20 maggio 1987[^127] relativa ad un regime comune di transito;
+- m. eventualmente carattere comune T-2 ai sensi della Convenzione del 20 maggio 1987[^128] relativa ad un regime comune di transito;
 - n. trattamenti ai quali è sottoposta la merce;
 - o. luogo di deposito;
 - p. data dell’uscita dal deposito;
-- q.[^128] nome e indirizzo del depositante originario se all’interno di un deposito franco doganale la merce è ripresa da un altro depositante per l’immagazzinamento.
+- q.[^129] nome e indirizzo del depositante originario se all’interno di un deposito franco doganale la merce è ripresa da un altro depositante per l’immagazzinamento.
 
-<sup>2</sup> L’inventario deve essere tenuto elettronicamente.[^129]
+<sup>2</sup> L’inventario deve essere tenuto elettronicamente.[^130]
 
 <sup>3</sup> Dall’inventario deve poter essere accertato in ogni momento l’attuale effettivo di merci sensibili che si trovano nel deposito franco doganale. Su richiesta dell’UDSC, il depositario deve presentare l’inventario senza indugio.
 
-<sup>3bis</sup> Su richiesta, il depositario deve presentare l’inventario all’UDSC. L’UDSC definisce la forma e lo standard minimo per il formato dei file.[^130]
+<sup>3bis</sup> Su richiesta, il depositario deve presentare l’inventario all’UDSC. L’UDSC definisce la forma e lo standard minimo per il formato dei file.[^131]
 
 <sup>4</sup> Se il depositario non tiene o non tiene in maniera regolare gli inventari oppure non può presentare l’inventario senza indugio, i locali sono posti sotto sigillo e ulteriori immissioni o uscite di merci sono vietate sino al momento in cui è presentato un inventario tenuto in maniera regolare.
 
 <sup>5</sup> I capoversi 1–4 si applicano anche ai depositanti ai quali spetta l’obbligo di tenere l’inventario.
 
-###### Art. 185[^131] Inventario per depositante (art. 66 cpv. 1 LD)
+###### Art. 185[^132] Inventario per depositante (art. 66 cpv. 1 LD)
 
 Deve essere tenuto un inventario per merci sensibili per ciascun depositante. Se le merci dello stesso depositante sono immagazzinate in diversi locali, è possibile tenere un inventario per locale.
 
@@ -2098,7 +2103,7 @@ L’obbligo di pagare l’interesse di mora inizia in caso di:
 
 ###### Art. 187 Eccezione all’interesse di mora (art. 74 cpv. 2 LD)
 
-<sup>1</sup> Il DEFR determina l’importo entro il quale non è riscosso alcun interesse di mora.
+<sup>1</sup> Il DFF determina l’importo entro il quale non è riscosso alcun interesse di mora.
 
 <sup>2</sup> L’Amministrazione delle dogane può, su richiesta, rinunciare alla riscossione dell’interesse di mora se, a causa della situazione del debitore doganale, il pagamento comporterebbe notevoli difficoltà economiche o sociali.
 
@@ -2106,7 +2111,7 @@ L’obbligo di pagare l’interesse di mora inizia in caso di:
 
 <sup>1</sup> Per importi indebitamente riscossi o indebitamente restituiti s’intendono importi che non sono stati riscossi conformemente al diritto doganale.
 
-<sup>2</sup> Il DEFR determina l’importo entro il quale non è riscosso alcun interesse rimunerativo.
+<sup>2</sup> Il DFF determina l’importo entro il quale non è riscosso alcun interesse rimunerativo.
 
 <sup>3</sup>
 
@@ -2127,7 +2132,7 @@ Non è versato alcun interesse rimunerativo per:
 
 ###### Art. 189 Diritto determinante
 
-Per quanto le disposizioni seguenti non contengano prescrizioni deroganti, è applicabile l’articolo 49 dell’ordinanza del 5 aprile 2006[^132] sulle finanze della Confederazione.
+Per quanto le disposizioni seguenti non contengano prescrizioni deroganti, è applicabile l’articolo 49 dell’ordinanza del 5 aprile 2006[^133] sulle finanze della Confederazione.
 
 ###### Art. 190 Deposito in contanti (art. 76 cpv. 1 LD)
 
@@ -2170,14 +2175,14 @@ Una garanzia è necessaria nei seguenti regimi:
 La garanzia ammonta:
 
 - a. per merci di gran consumo depositate: al 100 per cento dei tributi doganali;
-- a<sup>bis</sup>.[^133] per l’AEO: al massimo al 10 per cento dei tributi doganali;
+- a<sup>bis</sup>.[^134] per l’AEO: al massimo al 10 per cento dei tributi doganali;
 - b. negli altri casi: al 25 per cento almeno dei tributi doganali.
 
 <sup>2</sup> Per transiti internazionali, l’ammontare della garanzia è determinato conformemente ai trattati internazionali.
 
 ###### Art. 195 Rinuncia alla garanzia (art. 76 cpv. 4 LD)
 
-<sup>1</sup> Non è necessaria una garanzia nel regime dell’ammissione temporanea secondo l’articolo 34 capoverso 2<sup>bis</sup>[^134], nella procedura di non riscossione nel regime del perfezionamento attivo e nel regime del perfezionamento passivo.[^135]
+<sup>1</sup> Non è necessaria una garanzia nel regime dell’ammissione temporanea secondo l’articolo 34 capoverso 2<sup>bis</sup>[^135], nella procedura di non riscossione nel regime del perfezionamento attivo e nel regime del perfezionamento passivo.[^136]
 
 <sup>2</sup> L’UDSC decide se, in altri casi, si può rinunciare alla garanzia.
 
@@ -2197,7 +2202,7 @@ La garanzia ammonta:
 
 Quale fideiussore generale o fideiussore singolo può essere riconosciuta:
 
-- a. una banca con sede in Svizzera, sottoposta alla vigilanza dell’Autorità di vigilanza dei mercati finanziari[^136]; o
+- a. una banca con sede in Svizzera, sottoposta alla vigilanza dell’Autorità di vigilanza dei mercati finanziari[^137]; o
 - b. un’assicurazione con sede in Svizzera, sottoposta alla vigilanza della Confederazione.
 
 <sup>2</sup> L’UDSC può riconoscere quale fideiussore singolo una persona giuridica con sede in Svizzera o, eccezionalmente, una persona fisica con domicilio in Svizzera, che prova di essere in grado di rispondere per un singolo credito doganale.
@@ -2317,7 +2322,7 @@ L’ordine di prestare garanzia deve contenere quanto segue:
 - f. designazione esatta degli oggetti da sequestrare e del luogo in cui si trovano (luogo del sequestro);
 - g. termine per prestare la garanzia;
 - h. ufficio competente di ricezione della garanzia;
-- i. indicazione che le condizioni dell’obbligo di risarcimento dell’UDSC sono rette dalle disposizioni della legge del 14 marzo 1958[^137] sulla responsabilità;
+- i. indicazione che le condizioni dell’obbligo di risarcimento dell’UDSC sono rette dalle disposizioni della legge del 14 marzo 1958[^138] sulla responsabilità;
 - j. rimedi giuridici.
 
 ###### Art. 210 Procedura (art. 81 LD)
@@ -2331,9 +2336,9 @@ L’ordine di prestare garanzia è rivolto:
 
 <sup>2</sup> L’ordine di prestare garanzia è immediatamente eseguibile.
 
-<sup>3</sup> L’UDSC presenta entro dieci giorni dalla consegna del verbale di sequestro una domanda di esecuzione all’ufficio d’esecuzione competente nel luogo di sequestro.[^138]
+<sup>3</sup> L’UDSC presenta entro dieci giorni dalla consegna del verbale di sequestro una domanda di esecuzione all’ufficio d’esecuzione competente nel luogo di sequestro.[^139]
 
-<sup>4</sup> Sono applicabili le corrispondenti disposizioni della LEF[^139].
+<sup>4</sup> Sono applicabili le corrispondenti disposizioni della LEF[^140].
 
 <sup>5</sup> In casi particolari si può rinunciare al sequestro di valori patrimoniali. I capoversi 1 lettera b, 3 e 4 nonché l’articolo 209 lettere f e i non sono applicabili in questi casi.
 
@@ -2419,9 +2424,9 @@ La prova della distruzione totale o parziale può essere fornita mediante l’at
 - b. un’autorità federale, cantonale o comunale; o
 - c. una persona od organizzazione incaricata di compiti di diritto pubblico.
 
-## Capitolo 4: Realizzazione del pegno doganale e vendita di titoli ...[^140]
+## Capitolo 4: Realizzazione del pegno doganale e vendita di titoli ...[^141]
 
-###### Art. 221[^141] Realizzazione immediata (art. 87 cpv. 2 LD)
+###### Art. 221[^142] Realizzazione immediata (art. 87 cpv. 2 LD)
 
 <sup>1</sup> Una realizzazione immediata è possibile anche se il credito doganale non è ancora esigibile.
 
@@ -2431,7 +2436,7 @@ La prova della distruzione totale o parziale può essere fornita mediante l’at
 
 <sup>4</sup> La merce o la cosa è consegnata al maggior offerente dietro pagamento immediato dell’intero prezzo d’acquisto.
 
-###### Art. 221a[^142] Vendita a trattativa privata (art. 87 cpv. 4 LD)
+###### Art. 221a[^143] Vendita a trattativa privata (art. 87 cpv. 4 LD)
 
 <sup>1</sup>
 
@@ -2439,7 +2444,7 @@ Invece dell’incanto l’UDSC può procedere alla vendita a trattativa privata 
 
 - a. con il consenso del proprietario;
 - b. senza il consenso del proprietario se il pegno doganale non viene venduto in occasione dell’incanto;
-- c.[^143] per merci e cose il cui valore non supera 5000 franchi e il cui proprietario non è conosciuto.
+- c.[^144] per merci e cose il cui valore non supera 5000 franchi e il cui proprietario non è conosciuto.
 
 <sup>2</sup> Il consenso del proprietario è irrevocabile. Esso deve essere dato per scritto e non può essere vincolato a condizioni od oneri.
 
@@ -2449,7 +2454,7 @@ Invece dell’incanto l’UDSC può procedere alla vendita a trattativa privata 
 
 <sup>5</sup> L’UDSC redige un verbale della vendita a trattativa privata.
 
-###### Art. 221b[^144] Impiego del ricavato (art. 82 cpv. 2 e 87 LD)
+###### Art. 221b[^145] Impiego del ricavato (art. 82 cpv. 2 e 87 LD)
 
 <sup>1</sup> Il ricavato della realizzazione di un pegno doganale o della vendita di titoli serve innanzitutto a coprire i costi per la conservazione nonché per la realizzazione del pegno doganale e la vendita dei titoli. La parte rimanente serve a soddisfare l’obbligazione doganale.
 
@@ -2464,20 +2469,20 @@ Un’eventuale eccedenza del ricavato:
 
 <sup>4</sup> L’UDSC allestisce un conto finale scritto circa l’impiego del ricavato.
 
-###### Art. 221c[^145] Rinuncia alla realizzazione del pegno doganale (art. 87 LD)
+###### Art. 221c[^146] Rinuncia alla realizzazione del pegno doganale (art. 87 LD)
 
 L’UDSC può rinunciare alla realizzazione di un pegno doganale e consegnare la merce o la cosa a organizzazioni riconosciute di utilità pubblica, opere assistenziali o persone nel bisogno se:
 
 - a. il suo valore non supera 1000 franchi; e
 - b. il suo proprietario non è conosciuto.
 
-###### Art. 221d[^146] Incanto e vendita di titoli (art. 87 cpv. 3 e 5 LD)
+###### Art. 221d[^147] Incanto e vendita di titoli (art. 87 cpv. 3 e 5 LD)
 
-Il DEFR disciplina la procedura dell’incanto di pegni doganali e della vendita di titoli.
+Il DFF disciplina la procedura dell’incanto di pegni doganali e della vendita di titoli.
 
 # Titolo 4: UDSC
 
-###### Art. 221e[^147] Circondari doganali, regioni guardie di confine, nonché funzioni e gradi del Corpo delle guardie di confine (art. 91 cpv. 2 LD)
+###### Art. 221e[^148] Circondari doganali, regioni guardie di confine, nonché funzioni e gradi del Corpo delle guardie di confine (art. 91 cpv. 2 LD)
 
 <sup>1</sup> Il territorio svizzero è suddiviso in circondari doganali e regioni guardie di confine.
 
@@ -2485,7 +2490,7 @@ Il DEFR disciplina la procedura dell’incanto di pegni doganali e della vendita
 
 <sup>3</sup> Il DFF disciplina le funzioni e i gradi del Corpo delle guardie di confine.
 
-###### Art. 221f[^148] Agenti di collegamento all’estero (art. 92 LD)
+###### Art. 221f[^149] Agenti di collegamento all’estero (art. 92 LD)
 
 <sup>1</sup>
 
@@ -2495,7 +2500,7 @@ L’UDSC può impiegare all’estero i propri agenti di collegamento e assegnare
 - b. lo scambio di queste informazioni con le autorità partner nello Stato ospitante e con altre autorità;
 - c. la promozione della cooperazione giudiziaria e di polizia.
 
-<sup>2</sup> ...[^149]
+<sup>2</sup> ...[^150]
 
 ###### Art. 222 Perquisizione di veicoli e contenitori (art. 100 cpv. 1 lett. a-c LD)
 
@@ -2509,7 +2514,7 @@ L’Amministrazione delle dogane mette al sicuro gli oggetti che scopre nell’a
 - b. hanno presumibilmente origine illegale; o
 - c. sono stati utilizzati per reati o si presume lo saranno.
 
-###### Art. 223a[^150]
+###### Art. 223a[^151]
 
 ###### Art. 224 Intercettazione (art. 101 cpv. 1 LD)
 
@@ -2544,21 +2549,21 @@ La persona intercettata può essere portata a un ufficio doganale o a un altro s
 
 <sup>2</sup>
 
-Essa può constatare i dati personali e l’identità della persona sulla base dell’immagine del viso, del colore, degli occhi, della statura, del colore dei capelli, delle impronte delle due dita e di altre caratteristiche personali, se:[^151]
+Essa può constatare i dati personali e l’identità della persona sulla base dell’immagine del viso, del colore, degli occhi, della statura, del colore dei capelli, delle impronte delle due dita e di altre caratteristiche personali, se:[^152]
 
 - a. una persona non può legittimare la propria identità conformemente al capoverso 1; o
 - b. i compiti attribuiti all’Amministrazione delle dogane lo richiedono.
 
-<sup>2bis</sup> Le impronte delle due dita di cui al capoverso 2 possono essere registrate nel sistema automatico d’identificazione delle impronte digitali (AFIS) dell’Ufficio federale di polizia. Sono cancellate non appena l’identità è accertata, ma al più tardi due anni dopo il rilevamento segnaletico.[^152]
+<sup>2bis</sup> Le impronte delle due dita di cui al capoverso 2 possono essere registrate nel sistema automatico d’identificazione delle impronte digitali (AFIS) dell’Ufficio federale di polizia. Sono cancellate non appena l’identità è accertata, ma al più tardi due anni dopo il rilevamento segnaletico.[^153]
 
 <sup>3</sup>
 
-L’AFD può accertare o completare i dati concernenti l’identità di una persona fotografandola o rilevandone dati biometrici se:[^153]
+L’AFD può accertare o completare i dati concernenti l’identità di una persona fotografandola o rilevandone dati biometrici se:[^154]
 
-- a.[^154] nei casi previsti dall’articolo 103 capoverso 1 lettere a e b LD, mediante dati dattiloscopici; il trattamento dei dati è disciplinato dall’ordinanza del 6 dicembre 2013[^155] sul trattamento dei dati segnaletici di natura biometrica;
-- b.[^156] nei casi previsti dall’articolo 103 capoverso 1 lettera a LD mediante le immagini del viso; il trattamento dei dati è disciplinato dall’ordinanza del 23 agosto 2017[^157] sul trattamento dei dati nell’UDSC.
+- a.[^155] nei casi previsti dall’articolo 103 capoverso 1 lettere a e b LD, mediante dati dattiloscopici; il trattamento dei dati è disciplinato dall’ordinanza del 6 dicembre 2013[^156] sul trattamento dei dati segnaletici di natura biometrica;
+- b.[^157] nei casi previsti dall’articolo 103 capoverso 1 lettera a LD mediante le immagini del viso; il trattamento dei dati è disciplinato dall’ordinanza del 23 agosto 2017[^158] sul trattamento dei dati nell’UDSC.
 
-<sup>4</sup> Essa deve cancellare i dati rilevati non appena sono stati memorizzati nella corrispondente banca dati conformemente al capoverso 3.[^158]
+<sup>4</sup> Essa deve cancellare i dati rilevati non appena sono stati memorizzati nella corrispondente banca dati conformemente al capoverso 3.[^159]
 
 <sup>5</sup> Se l’Amministrazione delle dogane rileva dati biometrici conformemente al capoverso 3, senza essere un’autorità preposta all’accertamento, è tenuta a presentare le domande di cancellazione di questi dati, non appena ciò si renda necessario secondo i pertinenti disposti di natura non doganale.
 
@@ -2571,7 +2576,7 @@ Nell’uso dell’arma secondo l’articolo 106 LD o nell’impiego della coerci
 - a. manganelli e bastoni di difesa;
 - b. sostanze irritanti;
 - c. armi da fuoco;
-- d.[^159] dispositivi inabilitanti non letali.
+- d.[^160] dispositivi inabilitanti non letali.
 
 <sup>2</sup>
 
@@ -2583,9 +2588,9 @@ Quali mezzi di autodifesa e coattivi possono essere impiegati segnatamente:
 - d. idranti;
 - e. cani di servizio.
 
-<sup>3</sup> Il DEFR disciplina l’impiego di altri mezzi di autodifesa e coattivi equivalenti.
+<sup>3</sup> Il DFF disciplina l’impiego di altri mezzi di autodifesa e coattivi equivalenti.
 
-###### Art. 228[^160] Dotazione di armi al personale dell’UDSC al di fuori del Corpo delle guardie di confine (art. 106 cpv. 2 lett. a e b LD)
+###### Art. 228[^161] Dotazione di armi al personale dell’UDSC al di fuori del Corpo delle guardie di confine (art. 106 cpv. 2 lett. a e b LD)
 
 <sup>1</sup>
 
@@ -2601,7 +2606,7 @@ Se le seguenti condizioni sono soddisfatte, il direttore dell’UDSC rilascia ai
 
 - a. il collaboratore interessato è esposto a particolari pericoli nel quadro dell’adempimento dei suoi compiti;
 - b. non vi sono motivi d’impedimento per il porto di armi e altri mezzi di autodifesa e coattivi; sono considerati motivi d’impedimento segnatamente gli indizi che lasciano supporre che il collaboratore possa mettere in pericolo se stesso o terzi;
-- c. il collaboratore interessato dispone di una formazione specifica ai sensi dell’articolo 8 della legge del 20 marzo 2008[^161] sulla coercizione (LCoe).
+- c. il collaboratore interessato dispone di una formazione specifica ai sensi dell’articolo 8 della legge del 20 marzo 2008[^162] sulla coercizione (LCoe).
 
 <sup>3</sup> Per i collaboratori che il 31 dicembre 2021 erano impiegati presso l’UDSC quali specialisti doganali o revisori non vige alcun obbligo di porto di armi da fuoco. L’UDSC garantisce ai collaboratori che non desiderano portare un’arma da fuoco di poter assumere compiti il cui adempimento non li espone a particolari pericoli.
 
@@ -2613,14 +2618,14 @@ Se le seguenti condizioni sono soddisfatte, il direttore dell’UDSC rilascia ai
 
 <sup>1</sup>
 
-Per l’uso di armi e di altri mezzi di autodifesa e coattivi da parte del personale del Corpo delle guardie di confine e del personale di cui all’articolo 228 capoverso 1 si applicano i seguenti principi:[^162]
+Per l’uso di armi e di altri mezzi di autodifesa e coattivi da parte del personale del Corpo delle guardie di confine e del personale di cui all’articolo 228 capoverso 1 si applicano i seguenti principi:[^163]
 
 - a. l’impiego dev’essere annunciato preventivamente, sempre che lo scopo e le circostanze lo consentano;
 - b. l’impiego deve rendersi necessario per lo scopo previsto e non dev’essere sproporzionato.
 
 <sup>2</sup> Trattamenti crudeli, umilianti od offensivi sono vietati.
 
-###### Art. 229a[^163] Custodia e ritiro delle armi
+###### Art. 229a[^164] Custodia e ritiro delle armi
 
 <sup>1</sup> L’UDSC garantisce la custodia sicura di armi e munizioni.
 
@@ -2644,11 +2649,11 @@ Il Corpo delle guardie di confine e il personale di cui all’articolo 228 posso
 - h. per proteggere le autorità, gli edifici e le installazioni della Confederazione;
 - i. quando vi è da temere che la persona possa uccidersi o ferirsi.
 
-###### Art. 232 Condizioni per l’uso di armi da fuoco (art. 106 cpv. 1 lett. c e cpv. 2 LD)[^164]
+###### Art. 232 Condizioni per l’uso di armi da fuoco (art. 106 cpv. 1 lett. c e cpv. 2 LD)[^165]
 
 <sup>1</sup>
 
-Il personale del Corpo delle guardie di confine e il personale di cui all’articolo 228 capoverso 1 possono far uso dell’arma da fuoco nel caso di cui all’articolo 106 capoverso 1 lettera c LD, soltanto:[^165]
+Il personale del Corpo delle guardie di confine e il personale di cui all’articolo 228 capoverso 1 possono far uso dell’arma da fuoco nel caso di cui all’articolo 106 capoverso 1 lettera c LD, soltanto:[^166]
 
 - a. quando persone che hanno commesso una grave infrazione o che sono sospettati di averla commessa, tentano di sottrarsi con la fuga al fermo o a un arresto già eseguito;
 - b. quando, sulla base di informazioni o constatazioni personali, si può o si deve ritenere che determinate persone rappresentino un pericolo incombente per l’incolumità e la vita di altri e tentino di sottrarsi con la fuga al fermo o a un arresto già eseguito;
@@ -2677,7 +2682,7 @@ Se una persona, alla quale si riferisce la richiesta di assistenza amministrativ
 
 ###### Art. 235 Formazione professionale superiore (art. 130 LD e art. 37 cpv. 3 LPers)
 
-<sup>1</sup> La Direzione generale delle dogane è considerata per la formazione professionale superiore del personale dell’UDSC quale organizzazione del mondo del lavoro ai sensi dell’articolo 28 capoverso 2 della legge del 13 dicembre 2002[^166] sulla formazione professionale.
+<sup>1</sup> La Direzione generale delle dogane è considerata per la formazione professionale superiore del personale dell’UDSC quale organizzazione del mondo del lavoro ai sensi dell’articolo 28 capoverso 2 della legge del 13 dicembre 2002[^167] sulla formazione professionale.
 
 <sup>2</sup> Essa è competente per l’emanazione di corrispondenti disposizioni e disciplina, segnatamente per quanto riguarda gli esami federali di professione e gli esami professionali federali superiori per il personale dell’UDSC, le condizioni d’ammissione, i contenuti, le procedure di qualifica, gli attestati e i titoli.
 
@@ -2693,13 +2698,13 @@ Le infrazioni doganali perpetrate presso un ufficio doganale svizzero all’este
 
 ###### Art. 238 Decisione circa l’obbligo di pagamento (art. 117 LD)
 
-<sup>1</sup> Se i tributi doganali e i tributi risultanti da leggi federali di natura non doganale (art. 90 LD) e oggetto di un’infrazione non sono già stati determinati in occasione di un’imposizione doganale, è deciso l’obbligo di pagamento secondo gli articoli 12 capoversi 1 e 2 e 63 della legge federale del 22 marzo 1974[^167] sul diritto penale amministrativo (DPA).
+<sup>1</sup> Se i tributi doganali e i tributi risultanti da leggi federali di natura non doganale (art. 90 LD) e oggetto di un’infrazione non sono già stati determinati in occasione di un’imposizione doganale, è deciso l’obbligo di pagamento secondo gli articoli 12 capoversi 1 e 2 e 63 della legge federale del 22 marzo 1974[^168] sul diritto penale amministrativo (DPA).
 
 <sup>2</sup> La decisione circa l’obbligo di pagamento è intimata di regola all’imputato contemporaneamente al processo verbale finale.
 
 ###### Art. 239 Decisione di constatazione (art. 117 LD)
 
-<sup>1</sup> Se l’imputato non è stato dichiarato soggetto all’obbligo di pagamento conformemente all’articolo 12 capoversi 1 e 2 DPA[^168] o, in caso di semplice infrazione dei divieti o di semplice inosservanza di prescrizioni d’ordine, non riconosce la classificazione tariffale, la quantità o il valore indicati nel processo verbale finale, egli può chiedere entro il termine determinante ai sensi dell’articolo 61 capoverso 3 DPA una decisione di constatazione.
+<sup>1</sup> Se l’imputato non è stato dichiarato soggetto all’obbligo di pagamento conformemente all’articolo 12 capoversi 1 e 2 DPA[^169] o, in caso di semplice infrazione dei divieti o di semplice inosservanza di prescrizioni d’ordine, non riconosce la classificazione tariffale, la quantità o il valore indicati nel processo verbale finale, egli può chiedere entro il termine determinante ai sensi dell’articolo 61 capoverso 3 DPA una decisione di constatazione.
 
 <sup>2</sup> Se entra in considerazione un obbligo di pagamento solidale dell’imputato conformemente all’articolo 12 capoverso 3 DPA, è emessa d’ufficio una decisione di constatazione.
 
@@ -2707,7 +2712,7 @@ Le infrazioni doganali perpetrate presso un ufficio doganale svizzero all’este
 
 Se l’infrazione dei divieti è scoperta dopo l’imposizione doganale della merce e quest’ultima è ritirata o distrutta in seguito a un ordine delle autorità, i tributi doganali già pagati sono restituiti.
 
-###### Art. 240a[^169] Inosservanza di prescrizioni d’ordine (art. 127 cpv. 1 lett. a LD)
+###### Art. 240a[^170] Inosservanza di prescrizioni d’ordine (art. 127 cpv. 1 lett. a LD)
 
 Sempre che non sia adempiuta la fattispecie legale di un’infrazione doganale, è punito ai sensi dell’articolo 127 capoverso 1 lettera a LD chiunque:
 
@@ -2715,48 +2720,48 @@ Sempre che non sia adempiuta la fattispecie legale di un’infrazione doganale, 
 - b. dichiara merci soggette a dazio a voci di tariffa errate, se la corretta voce di tariffa comporta tributi doganali per importi uguali o inferiori;
 - c. nel traffico aereo transfrontaliero impiega un aerodromo per il cui utilizzo l’UDSC non ha rilasciato alcuna autorizzazione;
 - d. attraversa il confine doganale con un veicolo senza utilizzare una strada doganale autorizzata per tale corsa dall’UDSC;
-- e. non osserva le prescrizioni di cui agli articoli 5–12 dell’ordinanza del 12 ottobre 2011[^170] sulla statistica del commercio esterno;
+- e. non osserva le prescrizioni di cui agli articoli 5–12 dell’ordinanza del 12 ottobre 2011[^171] sulla statistica del commercio esterno;
 - f. non rispetta i termini stabiliti dall’UDSC;
 - g. non osserva l’obbligo di menzione di cui all’articolo 61;
 - h. non rispetta le prescrizioni relative alla conservazione di dati e documenti di cui agli articoli 94–98;
 - i. esegue lavorazioni non ammesse di merci in depositi doganali aperti o depositi franchi doganali (art. 161 e 181);
 - j. non rispetta le condizioni e gli oneri fissati in autorizzazioni, accordi o impegni d’impiego in base alla presente ordinanza.
 
-###### Art. 240b[^171] Competenze (art. 128 LD)
+###### Art. 240b[^172] Competenze (art. 128 LD)
 
 <sup>1</sup> La divisione principale Antifrode doganale è competente per il perseguimento penale.
 
-<sup>2</sup> Ogni servizio dell’UDSC è responsabile, nel proprio settore di compiti, di emanare decreti penali nella procedura abbreviata secondo l’articolo 65 capoverso 1 DPA[^172].
+<sup>2</sup> Ogni servizio dell’UDSC è responsabile, nel proprio settore di compiti, di emanare decreti penali nella procedura abbreviata secondo l’articolo 65 capoverso 1 DPA[^173].
 
 # Titolo 6: Disposizioni finali
 
-###### Art. 241 Modifica di allegati e appendici di trattati internazionali (art. 48a cpv. 1 LOGA[^173])
+###### Art. 241 Modifica di allegati e appendici di trattati internazionali (art. 48a cpv. 1 LOGA[^174])
 
-Il DEFR è autorizzato ad approvare le modifiche di allegati e appendici dei seguenti trattati internazionali:
+Il DFF è autorizzato ad approvare le modifiche di allegati e appendici dei seguenti trattati internazionali:
 
-- 1. Convenzione internazionale del 21 ottobre 1982[^174] sull’armonizzazione dei controlli delle merci alle frontiere;
-- 2. Convenzione internazionale del 18 maggio 1973[^175] per la semplificazione e l’armonizzazione dei sistemi doganali;
-- 3. Convenzione del 26 giugno 1990[^176] relativa all’ammissione temporanea;
-- 4. Convenzione doganale del 6 dicembre 1961[^177] concernente libretti A.T.A. per l’ammissione temporanea delle merci;
-- 5. Convenzione doganale del 2 dicembre 1972[^178] concernente i contenitori;
-- 6. Convenzione doganale del 4 giugno 1954[^179] concernente l’importazione temporanea dei veicoli stradali privati;
-- 7. Convenzione doganale del 18 maggio 1956[^180] concernente l’importazione temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili;
-- 8. Convenzione doganale del 14 novembre 1975[^181] concernente il trasporto internazionale di merci con libretti TIR;
-- 9. Convenzione doganale del 18 maggio 1956[^182] concernente l’importazione temporanea di veicoli stradali commerciali;
-- 10. Protocollo d’emendamento del 26 giugno 1999[^183] della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei sistemi doganali.
+- 1. Convenzione internazionale del 21 ottobre 1982[^175] sull’armonizzazione dei controlli delle merci alle frontiere;
+- 2. Convenzione internazionale del 18 maggio 1973[^176] per la semplificazione e l’armonizzazione dei sistemi doganali;
+- 3. Convenzione del 26 giugno 1990[^177] relativa all’ammissione temporanea;
+- 4. Convenzione doganale del 6 dicembre 1961[^178] concernente libretti A.T.A. per l’ammissione temporanea delle merci;
+- 5. Convenzione doganale del 2 dicembre 1972[^179] concernente i contenitori;
+- 6. Convenzione doganale del 4 giugno 1954[^180] concernente l’importazione temporanea dei veicoli stradali privati;
+- 7. Convenzione doganale del 18 maggio 1956[^181] concernente l’importazione temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili;
+- 8. Convenzione doganale del 14 novembre 1975[^182] concernente il trasporto internazionale di merci con libretti TIR;
+- 9. Convenzione doganale del 18 maggio 1956[^183] concernente l’importazione temporanea di veicoli stradali commerciali;
+- 10. Protocollo d’emendamento del 26 giugno 1999[^184] della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei sistemi doganali.
 
-###### Art. 242 Approvazione di convenzioni su uffici a controlli nazionali abbinati (art. 48a cpv. 1 LOGA[^184])
+###### Art. 242 Approvazione di convenzioni su uffici a controlli nazionali abbinati (art. 48a cpv. 1 LOGA[^185])
 
 Il DFF è autorizzato ad approvare convenzioni riguardanti uffici a controlli nazionali abbinati conformemente ai seguenti accordi internazionali:
 
-- 1. Convenzione del 1° giugno 1961[^185] tra la Confederazione Svizzera e la Repubblica federale di Germania relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio;
-- 2. Convenzione del 2 settembre 1963[^186] tra la Confederazione Svizzera e la Repubblica d’Austria relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio;
-- 3. Convenzione del 28 settembre 1960[^187] tra la Confederazione Svizzera e la Francia concernente gli uffici a controlli nazionali abbinati e i controlli in corso di viaggio;
-- 4. Convenzione dell’11 marzo 1961[^188] tra la Confederazione Svizzera e la Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio.
+- 1. Convenzione del 1° giugno 1961[^186] tra la Confederazione Svizzera e la Repubblica federale di Germania relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio;
+- 2. Convenzione del 2 settembre 1963[^187] tra la Confederazione Svizzera e la Repubblica d’Austria relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio;
+- 3. Convenzione del 28 settembre 1960[^188] tra la Confederazione Svizzera e la Francia concernente gli uffici a controlli nazionali abbinati e i controlli in corso di viaggio;
+- 4. Convenzione dell’11 marzo 1961[^189] tra la Confederazione Svizzera e la Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio.
 
-###### Art. 242a[^189] Disposizioni d’esecuzione (art. 130 LD)
+###### Art. 242a[^190] Disposizioni d’esecuzione (art. 130 LD)
 
-Il DEFR è autorizzato a emanare disposizioni d’esecuzione della presente ordinanza.
+Il DFF è autorizzato a emanare disposizioni d’esecuzione della presente ordinanza.
 
 ###### Art. 243 Riscossione posticipata dell’Ufficio federale dell’agricoltura (art. 130 LD)
 
@@ -2770,15 +2775,15 @@ In caso di importazioni di prodotti agricoli, per i quali sono fissate aliquote 
 
 ###### Art. 245 Disposizioni transitorie relative al perfezionamento passivo di prodotti agricoli e prodotti di base (art. 132 cpv. 7 LD)
 
-<sup>1</sup> Per prodotti agricoli e prodotti di base di cui all’articolo 132 capoverso 7 LD s’intendono prodotti valorizzabili della produzione vegetale e della detenzione di animali da reddito nel territorio doganale ai sensi dell’articolo 3 capoverso 1 lettera a della legge del 29 aprile 1998[^190] sull’agricoltura.
+<sup>1</sup> Per prodotti agricoli e prodotti di base di cui all’articolo 132 capoverso 7 LD s’intendono prodotti valorizzabili della produzione vegetale e della detenzione di animali da reddito nel territorio doganale ai sensi dell’articolo 3 capoverso 1 lettera a della legge del 29 aprile 1998[^191] sull’agricoltura.
 
 <sup>2</sup> La Direzione generale delle dogane presenta, per parere, una domanda per il rilascio di un’autorizzazione alle organizzazioni e agli uffici federali interessati, se ciò è necessario per valutare le condizioni conformemente all’articolo 132 capoverso 7 LD o all’articolo 46 capoverso 2 della presente ordinanza.
 
-###### Art. 246[^191] Disposizione transitoria per la Posta Svizzera e i concessionari concernente la modifica del 27 giugno 2012
+###### Art. 246[^192] Disposizione transitoria per la Posta Svizzera e i concessionari concernente la modifica del 27 giugno 2012
 
-Gli invii della postalettere e i pacchi che sono trasportati dalla Posta Svizzera nel quadro del servizio universale (art. 3 e 4 della legge del 30 apr. 1997[^192] sulle poste) o da operatori privati nell’ambito della loro concessione possono essere dichiarati in base al diritto previgente fino al 30 giugno 2013.
+Gli invii della postalettere e i pacchi che sono trasportati dalla Posta Svizzera nel quadro del servizio universale (art. 3 e 4 della legge del 30 apr. 1997[^193] sulle poste) o da operatori privati nell’ambito della loro concessione possono essere dichiarati in base al diritto previgente fino al 30 giugno 2013.
 
-###### Art. 246a[^193] Disposizioni transitorie della modifica del 18 novembre 2015
+###### Art. 246a[^194] Disposizioni transitorie della modifica del 18 novembre 2015
 
 <sup>1</sup> Alle domande di qualifica di AEO presentate prima dell’entrata in vigore della modifica del 18 novembre 2015 si applica il nuovo diritto.
 
@@ -2800,7 +2805,7 @@ Il depositario deve soddisfare i seguenti requisiti al più tardi un anno dopo l
 
 ###### Art. 247 Entrata in vigore
 
-La presente ordinanza entra in vigore simultaneamente alla legge del 18 marzo 2005[^194] sulle dogane.
+La presente ordinanza entra in vigore simultaneamente alla legge del 18 marzo 2005[^195] sulle dogane.
 
 Allegato 1
 
@@ -2843,11 +2848,11 @@ Allegato 2
 Per merci sensibili s’intendono:
 
 - 1. ...
-- 2. animali e piante, parti di tali animali o piante, nonché loro derivati ai sensi dell’articolo 1 dell’ordinanza del 4 settembre 2013[^195] sulla circolazione delle specie di fauna e di flora protette;
-- 3. materiale bellico conformemente all’articolo 5 della legge federale del 13 dicembre 1996[^196] sul materiale bellico;
-- 4. armi, accessori di armi e munizione conformemente all’articolo 4 della legge del 20 giugno 1997[^197] sulle armi;
+- 2. animali e piante, parti di tali animali o piante, nonché loro derivati ai sensi dell’articolo 1 dell’ordinanza del 4 settembre 2013[^196] sulla circolazione delle specie di fauna e di flora protette;
+- 3. materiale bellico conformemente all’articolo 5 della legge federale del 13 dicembre 1996[^197] sul materiale bellico;
+- 4. armi, accessori di armi e munizione conformemente all’articolo 4 della legge del 20 giugno 1997[^198] sulle armi;
 - 5.
-  le seguenti merci conformemente alla legge del 9 ottobre 1986[^198] sulla tariffa delle dogane:
+  le seguenti merci conformemente alla legge del 9 ottobre 1986[^199] sulla tariffa delle dogane:
   - – bevande alcoliche delle voci di tariffa 2204–2208,
   - – tabacchi manufatti delle voci di tariffa 2402 e 2403,
   - – biglietti di banca e titoli della voce di tariffa 4907,
@@ -2860,14 +2865,14 @@ Per merci sensibili s’intendono:
   - – mobili delle voci di tariffa 9401 e 9403,
   - – oggetti d’arte, da collezione e di antichità delle voci di tariffa 9701–9706;
 - 6. merci tassate all’esportazione conformemente all’articolo 65 capoverso 2 LD;
-- 7. materiali nucleari e scorie radioattive conformemente all’articolo 3 lettere h e i della legge federale del 21 marzo 2003[^199] sull’energia nucleare;
-- 8. stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951[^200] sugli stupefacenti;
-- 9. precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996[^201] sui precursori;
-- 10. medicamenti conformemente all’articolo 4 capoverso 1 lettera a della legge del 15 dicembre 2000[^202] sugli agenti terapeutici;
-- 11. materie esplosive, mezzi d’innesco, pezzi pirotecnici e polvere da fuoco conformemente agli articoli 5, 6, 7 e 7*a* della legge federale del 25 marzo 1977[^203] sugli esplosivi;
-- 12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997[^204] sul controllo dei beni a duplice impiego;
-- 13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale[^205] e all’articolo 2 della legge del 22 marzo 2002[^206] sugli embarghi;
-- 14. beni culturali conformemente all’articolo 2 capoverso 1 della legge del 20 giugno 2003[^207] sul trasferimento dei beni culturali.
+- 7. materiali nucleari e scorie radioattive conformemente all’articolo 3 lettere h e i della legge federale del 21 marzo 2003[^200] sull’energia nucleare;
+- 8. stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951[^201] sugli stupefacenti;
+- 9. precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996[^202] sui precursori;
+- 10. medicamenti conformemente all’articolo 4 capoverso 1 lettera a della legge del 15 dicembre 2000[^203] sugli agenti terapeutici;
+- 11. materie esplosive, mezzi d’innesco, pezzi pirotecnici e polvere da fuoco conformemente agli articoli 5, 6, 7 e 7*a* della legge federale del 25 marzo 1977[^204] sugli esplosivi;
+- 12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997[^205] sul controllo dei beni a duplice impiego;
+- 13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale[^206] e all’articolo 2 della legge del 22 marzo 2002[^207] sugli embarghi;
+- 14. beni culturali conformemente all’articolo 2 capoverso 1 della legge del 20 giugno 2003[^208] sul trasferimento dei beni culturali.
 
 Allegato 3
 
@@ -2877,24 +2882,24 @@ Allegato 3
 
 I seguenti atti sono abrogati:
 
-- 1. Ordinanza del 10 luglio 1926[^208] della legge sulle dogane
-- 2. Ordinanza del 3 febbraio 1999[^209] concernente lo sdoganamento con trasmissione elettronica di dati
-- 3. Decreti del Consiglio federale del 29 aprile 1892[^210], del 15 giugno 1892[^211] e del 3 marzo 1911[^212] concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
-- 4. Decreto del Consiglio federale del 21 luglio 1942[^213] che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe merci dei dazi differenziali
-- 5. Ordinanza del 13 gennaio 1993[^214] concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
-- 6. Ordinanza del 17 maggio 1995[^215] concernente la procedura doganale applicabile ai depositi doganali aperti
-- 7. Ordinanza del 30 gennaio 2002[^216] concernente le agevolazioni tributarie nel traffico viaggiatori
-- 8. Ordinanza del 19 luglio 1960[^217] concernente lo sdoganamento intermedio di veicoli stradali
-- 9. Ordinanza del 6 dicembre 1926[^218] sullo sdoganamento degli invii per ferrovia
-- 10. Ordinanza del 1° novembre 1940[^219] sul trattamento doganale degli invii per via d’acqua
-- 11. Ordinanza doganale del 7 luglio 1950[^220] sulla navigazione aerea
-- 12. Ordinanza del 2 febbraio 1972[^221] concernente lo sdoganamento degli invii postali
-- 13. Decreto del Consiglio federale del 28 settembre 1962[^222] che istituisce delle agevolezze doganali a favore del latte fresco proveniente dalla zona economica estera
-- 14. Decreto del Consiglio federale del 26 agosto 1958[^223] concernente l’importazione di gas illuminante nella zona economica svizzera
-- 15. Decreto del Consiglio federale del 21 febbraio 1968[^224] concernente il deposito in transito di merci, esente da interesse, nei porti renani
-- 16. Ordinanza del 9 maggio 1990[^225] sulle semplificazioni nelle operazioni doganali
-- 17. Ordinanza del 18 maggio 2005[^226] concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’UDSC
-- 18. Decreto del Consiglio federale del 31 maggio 1966[^227] concernente l’esenzione dal dazio sui carburanti impiegati per compiere voli non professionali a destinazione dell’estero.
+- 1. Ordinanza del 10 luglio 1926[^209] della legge sulle dogane
+- 2. Ordinanza del 3 febbraio 1999[^210] concernente lo sdoganamento con trasmissione elettronica di dati
+- 3. Decreti del Consiglio federale del 29 aprile 1892[^211], del 15 giugno 1892[^212] e del 3 marzo 1911[^213] concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
+- 4. Decreto del Consiglio federale del 21 luglio 1942[^214] che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe merci dei dazi differenziali
+- 5. Ordinanza del 13 gennaio 1993[^215] concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
+- 6. Ordinanza del 17 maggio 1995[^216] concernente la procedura doganale applicabile ai depositi doganali aperti
+- 7. Ordinanza del 30 gennaio 2002[^217] concernente le agevolazioni tributarie nel traffico viaggiatori
+- 8. Ordinanza del 19 luglio 1960[^218] concernente lo sdoganamento intermedio di veicoli stradali
+- 9. Ordinanza del 6 dicembre 1926[^219] sullo sdoganamento degli invii per ferrovia
+- 10. Ordinanza del 1° novembre 1940[^220] sul trattamento doganale degli invii per via d’acqua
+- 11. Ordinanza doganale del 7 luglio 1950[^221] sulla navigazione aerea
+- 12. Ordinanza del 2 febbraio 1972[^222] concernente lo sdoganamento degli invii postali
+- 13. Decreto del Consiglio federale del 28 settembre 1962[^223] che istituisce delle agevolezze doganali a favore del latte fresco proveniente dalla zona economica estera
+- 14. Decreto del Consiglio federale del 26 agosto 1958[^224] concernente l’importazione di gas illuminante nella zona economica svizzera
+- 15. Decreto del Consiglio federale del 21 febbraio 1968[^225] concernente il deposito in transito di merci, esente da interesse, nei porti renani
+- 16. Ordinanza del 9 maggio 1990[^226] sulle semplificazioni nelle operazioni doganali
+- 17. Ordinanza del 18 maggio 2005[^227] concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’UDSC
+- 18. Decreto del Consiglio federale del 31 maggio 1966[^228] concernente l’esenzione dal dazio sui carburanti impiegati per compiere voli non professionali a destinazione dell’estero.
 
 Allegato 4
 
@@ -2904,7 +2909,7 @@ Allegato 4
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^228]
+...[^229]
 
 Allegato 5
 
@@ -2914,12 +2919,12 @@ Allegato 5
 
 | Diritto svizzero | Diritto del Principato del Liechtenstein |
 |---|---|
-| Art. 662–670 Codice delle obbligazioni[^229] | Art. 1048–1121 Personen- und Gesellschaftsrecht[^230] |
+| Art. 662–670 Codice delle obbligazioni[^230] | Art. 1048–1121 Personen- und Gesellschaftsrecht[^231] |
 | Art. 957–963 Codice delle obbligazioni | Art. 1045–1062*a* Personen- und Gesellschaftsrecht |
-| Ordinanza del 24 aprile 2002[^231] sui libri di commercio | Art. 5–15 Verordnung zum Personen- und Gesellschaftsrecht[^232] |
-| Art. 166 e 190–193 LEF[^233] | Art. 6–9 Konkursordnung[^234] |
-| Art. 293 LEF | Art. 1–3 Nachlassvertragsgesetz[^235] |
-| Art. 96–98 OD | Art. 2*a* Kundmachungsgesetz[^236] i. V. m. Art. 96–98 ZV |
+| Ordinanza del 24 aprile 2002[^232] sui libri di commercio | Art. 5–15 Verordnung zum Personen- und Gesellschaftsrecht[^233] |
+| Art. 166 e 190–193 LEF[^234] | Art. 6–9 Konkursordnung[^235] |
+| Art. 293 LEF | Art. 1–3 Nachlassvertragsgesetz[^236] |
+| Art. 96–98 OD | Art. 2*a* Kundmachungsgesetz[^237] i. V. m. Art. 96–98 ZV |
 
 Allegato 6
 
@@ -2945,237 +2950,238 @@ Allegato 6
 
 [^1]: RS 631.0
 [^2]: RS 172.220.1
-[^3]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^4]: Nuovo testo giusta il n. II 2 dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
-[^5]: Nuova espr. giusta il n. II 2 dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741). Di detta mod. è tenuto conto in tutto il presente testo.
+[^3]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^4]: Nuovo testo giusta la cifra II n. 2 dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
+[^5]: Nuova espr. giusta la cifra II n. 2 dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741). Di detta mod. è tenuto conto in tutto il presente testo.
 [^6]: RS 192.12
 [^7]: RS 631.144.0
 [^8]: RS 631.145.0
 [^9]: Nuovo testo giusta l’all. n. 7 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^10]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^10]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
 [^11]: RS 211.231
-[^12]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^12]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
 [^13]: RS 851.1
-[^14]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^14]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
 [^15]: RS 831.20
-[^16]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^18]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^19]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^20]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^21]: Nuovo testo giusta il n. III 2 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-[^22]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^23]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^16]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^17]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^18]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^19]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^20]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^21]: Nuovo testo giusta la cifra III n. 2 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+[^22]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^23]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
 [^24]: RS 0.631.250.112
 [^25]: RS 910.1
 [^26]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^27]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^27]: Nuovo testo giusta la cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
 [^28]: RS 916.121.10
 [^29]: RS 916.121.10
 [^30]: RS 916.121.10
-[^31]: Abrogato dal n. II dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6265).
+[^31]: Abrogato dalla cifra II dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6265).
 [^32]: RS 916.121.10
-[^33]: Nuovo testo giusta il n. II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6265).
+[^33]: Nuovo testo giusta la cifra II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6265).
 [^34]: RS 916.121.10
-[^35]: Nuovo testo giusta il n. II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6265).
-[^36]: Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
-[^37]: RS 641.611
-[^38]: Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
-[^39]: Abrogato dal n. I dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
-[^40]: Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
-[^41]: Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1747).
-[^42]: Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1747).
-[^43]: Nuova espr. giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
-[^44]: RS 632.10
-[^45]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^46]: RS 632.421.0
-[^47]: RS 632.319
-[^48]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^49]: RS 946.39
-[^50]: Introdotto dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^51]: Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^52]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^53]: RS 632.421.0
-[^54]: RS 632.319
-[^55]: RS 632.911
-[^56]: RS 946.39
-[^57]: RS 632.10
-[^58]: Nuovo testo giusta l’all. n. 1 dell’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
-[^59]: Introdotta dall’all. n. 1 dell’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
-[^60]: RS 221.431
-[^61]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^62]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^63]: Introdotto dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^64]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^65]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^66]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^67]: Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6233).
-[^68]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^69]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^70]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^71]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^72]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^73]: RS 220
-[^74]: RS 221.431
-[^75]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^76]: Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^77]: RS 281.1
-[^78]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^79]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^80]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^81]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^82]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^83]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^84]: Introdotto dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^85]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^86]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^87]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^88]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^89]: Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^90]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^91]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^92]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^93]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^94]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^95]: Abrogato dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4917).
-[^96]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^97]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^98]: Introdotta dal n. I dell’O del 27 giu. 2012, (RU 2012 3837). Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^99]: Referenza abrogata dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, con effetto dal 1° set. 2014 (RU 2014 2051).
-[^100]: Introdotta dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^101]: Introdotto dal n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^102]: Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^103]: Nuovo testo giusta l’all. n. 2 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
-[^104]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^105]: RS 0.631.242.04
-[^106]: Abrogati dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3837).
-[^107]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^108]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^109]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^110]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^111]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^112]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3929).
-[^113]: RS 632.10
-[^114]: Nuovo testo giusta il n. I 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^115]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^116]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^117]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^118]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^119]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^120]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^121]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^122]: Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^123]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^124]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^125]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^126]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^127]: RS 0.631.242.04
-[^128]: Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^129]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^130]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^131]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^132]: RS 611.01
-[^133]: Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^134]: Ora: secondo l’art. 34 cpv. 3.
-[^135]: Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^136]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^137]: RS 170.32
-[^138]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^139]: RS 281.1
-[^140]: Rimando abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3837).
-[^141]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^142]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^143]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2443).
-[^144]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^145]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^146]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^147]: Originario art. 221a. Introdotto dal n. 3 dell’all. all’O del 17 feb. 2010 sull’organizzazione del Dipartimento federale delle finanze, in vigore dal 1° mar. 2010 (RU 2010 635).
-[^148]: Introdotto n. I 3 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^149]: Abrogato dal n. I 11 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
-[^150]: Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3837). Abrogato dal n. I dell’O del 3 giu. 2016, con effetto dal 1° ago. 2016 (RU 2016 2443).
-[^151]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^152]: Introdotto dall’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^153]: Nuovo testo giusta l’all. 2 n. II 69 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^154]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^155]: RS 361.3
-[^156]: Nuovo testo giusta l’all. 2 n. II 69 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^157]: RS 631.061
-[^158]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^159]: Introdotta dall’all. n. 2 dell’O del 12 nov. 2008 concernente i poteri di polizia dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
-[^160]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
-[^161]: RS 364
-[^162]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
-[^163]: Introdotto dal n. I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
-[^164]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
-[^165]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
-[^166]: RS 412.10
-[^167]: RS 313.0
+[^35]: Nuovo testo giusta la cifra II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6265).
+[^36]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
+[^37]: Nuovo testo giusta l’all. 4 cifra II n. 2 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^38]: RS 641.611
+[^39]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
+[^40]: Abrogato dalla cifra I dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
+[^41]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
+[^42]: Nuovo testo giusta la cifra I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1747).
+[^43]: Nuovo testo giusta la cifra I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1747).
+[^44]: Nuova espr. giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
+[^45]: RS 632.10
+[^46]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^47]: RS 632.421.0
+[^48]: RS 632.319
+[^49]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^50]: RS 946.39
+[^51]: Introdotto dalla cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^52]: Introdotta dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^53]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^54]: RS 632.421.0
+[^55]: RS 632.319
+[^56]: RS 632.911
+[^57]: RS 946.39
+[^58]: RS 632.10
+[^59]: Nuovo testo giusta l’all. n. 1 dell’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
+[^60]: Introdotta dall’all. n. 1 dell’O del 23 mag. 2012 sul rilascio di prove dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
+[^61]: RS 221.431
+[^62]: Nuovo testo giusta la cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^63]: Nuovo testo giusta la cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^64]: Introdotto dalla cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^65]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^66]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^67]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^68]: Introdotta dalla cifra I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6233).
+[^69]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^70]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^71]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^72]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^73]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^74]: RS 220
+[^75]: RS 221.431
+[^76]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^77]: Introdotta dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^78]: RS 281.1
+[^79]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^80]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^81]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^82]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^83]: Nuovo testo giusta la cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^84]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^85]: Introdotto dalla cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^86]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^87]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^88]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^89]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^90]: Introdotta dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^91]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^92]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^93]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^94]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^95]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^96]: Abrogato dalla cifra I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4917).
+[^97]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^98]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^99]: Introdotta dalla cifra I dell’O del 27 giu. 2012, (RU 2012 3837). Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^100]: Referenza abrogata dalla cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, con effetto dal 1° set. 2014 (RU 2014 2051).
+[^101]: Introdotta dalla cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^102]: Introdotto dalla cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^103]: Introdotto dalla cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^104]: Nuovo testo giusta l’all. n. 2 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
+[^105]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^106]: RS 0.631.242.04
+[^107]: Abrogati dalla cifra I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3837).
+[^108]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^109]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^110]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^111]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^112]: Nuovo testo giusta la cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^113]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3929).
+[^114]: RS 632.10
+[^115]: Nuovo testo giusta la cifra I n. 6 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^116]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^117]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^118]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^119]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^120]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^121]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^122]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^123]: Introdotta dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^124]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^125]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^126]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^127]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^128]: RS 0.631.242.04
+[^129]: Introdotta dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^130]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^131]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^132]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^133]: RS 611.01
+[^134]: Introdotta dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^135]: Ora: secondo l’art. 34 cpv. 3.
+[^136]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^137]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^138]: RS 170.32
+[^139]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^140]: RS 281.1
+[^141]: Rimando abrogato dalla cifra I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3837).
+[^142]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^143]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^144]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2443).
+[^145]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^146]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^147]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^148]: Originario art. 221a. Introdotto dal n. 3 dell’all. all’O del 17 feb. 2010 sull’organizzazione del Dipartimento federale delle finanze, in vigore dal 1° mar. 2010 (RU 2010 635).
+[^149]: Introdotto cifra I n. 3 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^150]: Abrogato dalla cifra I n. 11 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^151]: Introdotto dalla cifra I dell’O del 27 giu. 2012 (RU 2012 3837). Abrogato dalla cifra I dell’O del 3 giu. 2016, con effetto dal 1° ago. 2016 (RU 2016 2443).
+[^152]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^153]: Introdotto dall’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^154]: Nuovo testo giusta l’all. 2 cifra II n. 69 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^155]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^156]: RS 361.3
+[^157]: Nuovo testo giusta l’all. 2 cifra II n. 69 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^158]: RS 631.061
+[^159]: Nuovo testo giusta l’all. n. 3 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^160]: Introdotta dall’all. n. 2 dell’O del 12 nov. 2008 concernente i poteri di polizia dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
+[^161]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
+[^162]: RS 364
+[^163]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
+[^164]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
+[^165]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
+[^166]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 12).
+[^167]: RS 412.10
 [^168]: RS 313.0
-[^169]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^170]: RS 632.14
-[^171]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
-[^172]: RS 313.0
-[^173]: L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
-[^174]: RS 0.631.122
-[^175]: RS 0.631.20
-[^176]: RS 0.631.24
-[^177]: RS 0.631.244.57
-[^178]: RS 0.631.250.112
-[^179]: RS 0.631.251.4
-[^180]: RS 0.631.251.7
-[^181]: RS 0.631.252.512
-[^182]: RS 0.631.252.52
-[^183]: RS 0.631.21
-[^184]: RS 172.010
-[^185]: RS 0.631.252.913.690
-[^186]: RS 0.631.252.916.320
-[^187]: RS 0.631.252.934.95
-[^188]: RS 0.631.252.945.460
-[^189]: Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
-[^190]: RS 910.1
-[^191]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
-[^192]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645. RU 2012 4993 all. n. I]. Vedi ora la LF del 17 dic. 2010 (RS 783.0).
-[^193]: Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^194]: Entra in vigore il 1° mag. 2007.
-[^195]: RS 453.0
-[^196]: RS 514.51
-[^197]: RS 514.54
-[^198]: RS 632.10
-[^199]: RS 732.1
-[^200]: RS 812.121
-[^201]: [RU 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. RU 2011 2561 art. 86]. Vedi ora l’O del 25 mag. 2011 sul controllo degli stupefacenti (RS 812.121.1).
-[^202]: RS 812.21
-[^203]: RS 941.41
-[^204]: RS 946.202.1
-[^205]: RS 101
-[^206]: RS 946.231
-[^207]: RS 444.1
-[^208]: [CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974 1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35, 1999 704 n. II 15, 2001 267 art. 33 n. 3, 2002 326 328 all. 2 n. 1]
-[^209]: [RU 1999 1300]
-[^210]: Non pubblicato nella RU.
+[^169]: RS 313.0
+[^170]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^171]: RS 632.14
+[^172]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
+[^173]: RS 313.0
+[^174]: L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
+[^175]: RS 0.631.122
+[^176]: RS 0.631.20
+[^177]: RS 0.631.24
+[^178]: RS 0.631.244.57
+[^179]: RS 0.631.250.112
+[^180]: RS 0.631.251.4
+[^181]: RS 0.631.251.7
+[^182]: RS 0.631.252.512
+[^183]: RS 0.631.252.52
+[^184]: RS 0.631.21
+[^185]: RS 172.010
+[^186]: RS 0.631.252.913.690
+[^187]: RS 0.631.252.916.320
+[^188]: RS 0.631.252.934.95
+[^189]: RS 0.631.252.945.460
+[^190]: Introdotto dalla cifra I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1661).
+[^191]: RS 910.1
+[^192]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3837).
+[^193]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645. RU 2012 4993 all. cifra I]. Vedi ora la LF del 17 dic. 2010 (RS 783.0).
+[^194]: Introdotto dalla cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
+[^195]: Entra in vigore il 1° mag. 2007.
+[^196]: RS 453.0
+[^197]: RS 514.51
+[^198]: RS 514.54
+[^199]: RS 632.10
+[^200]: RS 732.1
+[^201]: RS 812.121
+[^202]: [RU 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. RU 2011 2561 art. 86]. Vedi ora l’O del 25 mag. 2011 sul controllo degli stupefacenti (RS 812.121.1).
+[^203]: RS 812.21
+[^204]: RS 941.41
+[^205]: RS 946.202.1
+[^206]: RS 101
+[^207]: RS 946.231
+[^208]: RS 444.1
+[^209]: [CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974 1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 cifra II n. 35, 1999 704 cifra II n. 15, 2001 267 art. 33 n. 3, 2002 326 328 all. 2 n. 1]
+[^210]: [RU 1999 1300]
 [^211]: Non pubblicato nella RU.
 [^212]: Non pubblicato nella RU.
-[^213]: [CS 6 615; RU 1951 996 art. 4]
-[^214]: [RU 1993 393]
-[^215]: [RU 1995 1821]
-[^216]: [RU 2002 328]
-[^217]: [RU 1960 953, 2002 1365]
-[^218]: [CS 6 646; RU 1972 809, 1978 1913, 1999 704 n. II 16]
-[^219]: [CS 6 690; RU 1951 996 art. 3, 4, 1965 1248]
-[^220]: [RU 1950 635, 1951 996 art. 3, 1961 339, 1990 1645, 1998 1533]
-[^221]: [RU 1972 342, 1981 621, 1997 2779 n. II 36, 2002 1366]
-[^222]: [RU 1962 1156]
-[^223]: [RU 1958 616]
-[^224]: [RU 1968 378]
-[^225]: [RU 1990 846]
-[^226]: [RU 2005 2205]
-[^227]: [RU 1966 773, 1987 2367]
-[^228]: Le mod. possono essere consultate alla RU 2007 1469.
-[^229]: RS 220
-[^230]: LR 216.0
-[^231]: RS 221.431
-[^232]: LR 216.01
-[^233]: RS 281.1
-[^234]: LR 282.0
-[^235]: LR 284.0
-[^236]: LR 170.550
+[^213]: Non pubblicato nella RU.
+[^214]: [CS 6 615; RU 1951 996 art. 4]
+[^215]: [RU 1993 393]
+[^216]: [RU 1995 1821]
+[^217]: [RU 2002 328]
+[^218]: [RU 1960 953, 2002 1365]
+[^219]: [CS 6 646; RU 1972 809, 1978 1913, 1999 704 cifra II n. 16]
+[^220]: [CS 6 690; RU 1951 996 art. 3, 4, 1965 1248]
+[^221]: [RU 1950 635, 1951 996 art. 3, 1961 339, 1990 1645, 1998 1533]
+[^222]: [RU 1972 342, 1981 621, 1997 2779 cifra II n. 36, 2002 1366]
+[^223]: [RU 1962 1156]
+[^224]: [RU 1958 616]
+[^225]: [RU 1968 378]
+[^226]: [RU 1990 846]
+[^227]: [RU 2005 2205]
+[^228]: [RU 1966 773, 1987 2367]
+[^229]: Le mod. possono essere consultate alla RU 2007 1469.
+[^230]: RS 220
+[^231]: LR 216.0
+[^232]: RS 221.431
+[^233]: LR 216.01
+[^234]: RS 281.1
+[^235]: LR 282.0
+[^236]: LR 284.0
+[^237]: LR 170.550

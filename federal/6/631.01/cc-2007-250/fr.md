@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD)"
 short: "OD"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-250-20240201-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2007-250-20241001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les douanes
 
 (OD)
 
-du 1<sup>er</sup> novembre 2006 (État le 1<sup>er</sup> février 2024)
+du 1<sup>er</sup> novembre 2006 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -748,10 +748,16 @@ Les denrées alimentaires prêtes à la consommation et les boissons non alcooli
 | b. le beurre et la crème: | 1 l/kg |
 | c. les huiles, les graisses et la margarine pour l’alimentation humaine: | 5 l/kg |
 | d. les boissons alcoolisées:1. d’une teneur en alcool n’excédant pas 18 % vol.2. d’une teneur en alcool excédant 18 % vol. | 5 l, et 1 l |
-| e. les tabacs manufacturés:1. cigarettes/cigares2. autres tabacs manufacturés3. un assortiment proportionnel de ces produits | 250 pièces, ou 250 grammes, ou |
-| f. les carburants importés dans le jerrycan de réserve d’un véhicule conformément à l’art. 34, al. 2, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^37] | 25 l |
+| e.[^37] les tabacs manufacturés: |  |
+| 1. cigarettes/cigares/tabacs manufacturés destinés à être chauffés | 250 pièces, ou |
+| 2. autres tabacs manufacturés | 250 grammes, ou |
+| 3. produits contenant de la nicotine destinés à être consommés au moyen de cigarettes électroniques | 250 millilitres, ou |
+| 4. cartouches contenant de la nicotine | 250 pièces, ou |
+| 5. cigarettes électroniques jetables | 25 pièces, ou |
+| 6. un assortiment proportionnel de ces produits |  |
+| f. les carburants importés dans le jerrycan de réserve d’un véhicule conformément à l’art. 34, al. 2, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^38] | 25 l |
 
-###### Art. 66[^38] Octroi des franchises quantitatives (art. 16, al. 1, LD)
+###### Art. 66[^39] Octroi des franchises quantitatives (art. 16, al. 1, LD)
 
 <sup>1</sup> Les franchises prévues à l’art. 65, al. 2, let. a à e, ne sont accordées que pour les marchandises du trafic touristique que les personnes importent pour leurs besoins personnels ou pour en faire cadeau.
 
@@ -761,11 +767,11 @@ Les denrées alimentaires prêtes à la consommation et les boissons non alcooli
 
 <sup>4</sup> La franchise prévue à l’art. 65, al. 2, let. f, est accordée par véhicule.
 
-###### Art. 67[^39]
+###### Art. 67[^40]
 
 ###### Art. 68 Taux forfaitaires (art. 16, al. 1, LD)
 
-<sup>1</sup> Si les conditions d’octroi des franchises ne sont pas remplies, les marchandises visées aux art. 63 à 65 sont soumises aux droits calculés selon les taux forfaitaires.[^40]
+<sup>1</sup> Si les conditions d’octroi des franchises ne sont pas remplies, les marchandises visées aux art. 63 à 65 sont soumises aux droits calculés selon les taux forfaitaires.[^41]
 
 <sup>2</sup> Les taux forfaitaires comprennent toutes les redevances calculées sur la même base que les droits de douane.
 
@@ -773,11 +779,11 @@ Les denrées alimentaires prêtes à la consommation et les boissons non alcooli
 
 ### Section 9 Boutiques hors taxes et buffets de bord
 
-###### Art. 69 Boutiques hors taxes dans le trafic aérien (art. 17, al. 1 et 1<sup>bis</sup>, LD)[^41]
+###### Art. 69 Boutiques hors taxes dans le trafic aérien (art. 17, al. 1 et 1<sup>bis</sup>, LD)[^42]
 
 <sup>1</sup>
 
-Dans les boutiques hors taxes, les marchandises suivantes peuvent être vendues en franchise aux voyageurs qui prennent un vol à destination du territoire douanier étranger ou qui arrivent du territoire douanier étranger: [^42]
+Dans les boutiques hors taxes, les marchandises suivantes peuvent être vendues en franchise aux voyageurs qui prennent un vol à destination du territoire douanier étranger ou qui arrivent du territoire douanier étranger: [^43]
 
 - a. les boissons spiritueuses;
 - b. les vins mousseux;
@@ -803,7 +809,7 @@ Sont réputées réserves de marchandises pour les buffets de bord:
 
 ###### Art. 71 Classement tarifaire (art. 20, al. 1, LD)
 
-<sup>1</sup> Le classement tarifaire se fonde sur l’annexe 1 de la loi du 9 octobre 1986 sur le tarif des douanes (LTaD)[^43].
+<sup>1</sup> Le classement tarifaire se fonde sur l’annexe 1 de la loi du 9 octobre 1986 sur le tarif des douanes (LTaD)[^44].
 
 <sup>2</sup> L’interprétation de l’annexe 1 de la loi du 9 octobre 1986 sur le tarif des douanes doit se faire sur la base des notes explicatives du tarif des douanes et des décisions de classement des marchandises publiées par l’OFDF.
 
@@ -811,8 +817,8 @@ Sont réputées réserves de marchandises pour les buffets de bord:
 
 La détermination de l’origine préférentielle se fonde sur:
 
-- a.[^44] les accords internationaux mentionnés dans l’annexe 1 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^45] et dans l’annexe 1 de l’ordonnance du 27 juin 1995 sur le libre-échange 2[^46];
-- b.[^47] lʼordonnance du 30 mars 2011 relative aux règles dʼorigine[^48].
+- a.[^45] les accords internationaux mentionnés dans l’annexe 1 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^46] et dans l’annexe 1 de l’ordonnance du 27 juin 1995 sur le libre-échange 2[^47];
+- b.[^48] lʼordonnance du 30 mars 2011 relative aux règles dʼorigine[^49].
 
 ###### Art. 73 Exigences en termes de renseignements en matière de tarif et d’origine (art. 20, al. 1, LD)
 
@@ -836,7 +842,7 @@ Pour l’obtention d’un renseignement en matière d’origine, les données su
 
 <sup>4</sup> L’OFDF exige du requérant qu’il complète la demande dans un délai approprié si elle est insuffisamment documentée. Il peut refuser de fournir le renseignement en matière de tarif ou d’origine si la demande reste incomplète malgré la mise en demeure.
 
-<sup>4bis</sup> L’OFDF fournit le renseignement en matière de tarif ou d’origine au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^49]
+<sup>4bis</sup> L’OFDF fournit le renseignement en matière de tarif ou d’origine au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^50]
 
 <sup>5</sup> Il peut conserver la documentation fournie sans obligation de dédommagement.
 
@@ -889,7 +895,7 @@ Dans la déclaration en douane, la personne assujettie à l’obligation de déc
 - a. déposer une demande de réduction des droits de douane, d’exonération des droit de douane, d’allégement douanier, de remboursement ou de taxation provisoire;
 - b. fournir les indications nécessaires à l’exécution des actes législatifs de la Confédération autres que douaniers;
 - c. consigner la destination douanière des marchandises;
-- d.[^50] indiquer, lorsque la marchandise se trouve sous le régime de l’exportation ou est entreposée dans un entrepôt douanier ouvert ou dans un dépôt franc sous douane avant l’acheminement sur territoire douanier étranger, l’identité de l’acquéreur de la marchandise à exporter ainsi que celle de l’entrepositaire.
+- d.[^51] indiquer, lorsque la marchandise se trouve sous le régime de l’exportation ou est entreposée dans un entrepôt douanier ouvert ou dans un dépôt franc sous douane avant l’acheminement sur territoire douanier étranger, l’identité de l’acquéreur de la marchandise à exporter ainsi que celle de l’entrepositaire.
 
 <sup>2</sup> Dans une procédure de déclaration à deux phases, elle doit le faire dans la première déclaration en douane.
 
@@ -899,11 +905,11 @@ Dans la déclaration en douane, la personne assujettie à l’obligation de déc
 
 <sup>2</sup> Si la personne assujettie à l’obligation de déclarer ne présente pas les documents d’accompagnement nécessaires dans le délai fixé par l’OFDF, le bureau de douane taxe définitivement, au taux le plus élevé applicable à leur genre, les marchandises pour lesquelles une réduction ou une exonération des droits de douane ou un allégement douanier est demandé.
 
-###### Art. 80a[^51] Renonciation à la présentation dʼune preuve dʼorigine
+###### Art. 80a[^52] Renonciation à la présentation dʼune preuve dʼorigine
 
 <sup>1</sup>
 
-LʼOFDF accorde à des produits originaires, sans présentation de preuves d’origine, la taxation préférentielle au sens d’un des accords de libre-échange cités à lʼannexe 1 à lʼordonnance du 18 juin 2008 sur le libre-échange 1[^52] ou à lʼannexe 1 à lʼordonnance du 27 juin 1995 sur le libre-échange 2[^53]:
+LʼOFDF accorde à des produits originaires, sans présentation de preuves d’origine, la taxation préférentielle au sens d’un des accords de libre-échange cités à lʼannexe 1 à lʼordonnance du 18 juin 2008 sur le libre-échange 1[^53] ou à lʼannexe 1 à lʼordonnance du 27 juin 1995 sur le libre-échange 2[^54]:
 
 - a. s’il s’agit d’un envoi de particulier à particulier;
 - b. si la valeur totale des produits originaires faisant partie de lʼenvoi n’excède pas 1000 francs;
@@ -911,7 +917,7 @@ LʼOFDF accorde à des produits originaires, sans présentation de preuves d’o
 - d. si la personne assujettie à lʼobligation de déclarer affirme que les conditions de l’octroi de préférences tarifaires sont réunies et qu’il n’existe aucun doute quant à la véracité de cette déclaration, et
 - e. si l’accord de libre-échange concerné n’en dispose pas autrement.
 
-<sup>2</sup> La renonciation à la présentation dʼune preuve dʼorigine pour les produits originaires dʼun des pays ou des territoires cités à lʼannexe 1 à lʼordonnance du 16 mars 2007 sur les préférences tarifaires[^54] est régie par lʼordonnance du 30 mars 2011 relative aux règles dʼorigine[^55].
+<sup>2</sup> La renonciation à la présentation dʼune preuve dʼorigine pour les produits originaires dʼun des pays ou des territoires cités à lʼannexe 1 à lʼordonnance du 16 mars 2007 sur les préférences tarifaires[^55] est régie par lʼordonnance du 30 mars 2011 relative aux règles dʼorigine[^56].
 
 ###### Art. 81 Droits de la personne assujettie à l’obligation de déclarer avant la remise de la déclaration en douane (art. 25, al. 4, LD)
 
@@ -1018,7 +1024,7 @@ Une taxation provisoire est notamment justifiée:
 
 - a. si des documents d’accompagnement pour l’octroi d’une réduction ou d’une exonération des droits de douane font défaut;
 - b. si l’engagement d’emploi prévu à l’art. 51 n’a pas encore été déposé à la Direction générale des douanes;
-- c. si la base de calcul des droits de douane au sens de l’art. 2 de la loi fédérale du 9 octobre 1986 sur le tarif des douanes[^56] n’est pas connue ou pas encore définitivement déterminée;
+- c. si la base de calcul des droits de douane au sens de l’art. 2 de la loi fédérale du 9 octobre 1986 sur le tarif des douanes[^57] n’est pas connue ou pas encore définitivement déterminée;
 - d. si le bureau de douane a des doutes quant à l’origine des marchandises en cas de demande de réduction ou d’exonération des droits de douane;
 - e. si le bureau de douane a des doutes quant au classement tarifaire.
 
@@ -1058,8 +1064,8 @@ Les durées de conservation sont:
 
 - a. de trois mois au moins, à compter de la transmission réussie, pour les données transmises à l’OFDF par voie électronique;
 - b. d’un an au moins pour les données et les documents en rapport avec les marchandises dans le trafic touristique;
-- c.[^57] de trois ans au moins pour les justificatifs relatifs aux preuves d’origine;
-- d.[^58] de cinq ans au moins dans les autres cas pour les données et les documents, notamment pour la comptabilité-matières et les documents de fabrication relatifs au trafic de perfectionnement et aux marchandises bénéficiant d’allégements douaniers selon l’emploi.
+- c.[^58] de trois ans au moins pour les justificatifs relatifs aux preuves d’origine;
+- d.[^59] de cinq ans au moins dans les autres cas pour les données et les documents, notamment pour la comptabilité-matières et les documents de fabrication relatifs au trafic de perfectionnement et aux marchandises bénéficiant d’allégements douaniers selon l’emploi.
 
 ###### Art. 97 Formes de conservation (art. 41 LD)
 
@@ -1083,7 +1089,7 @@ La personne assujettie à l’obligation de conserver doit:
 
 <sup>2</sup> L’accès, la lisibilité et l’exploitation des données et des documents doivent être garantis à tout moment sur le territoire douanier ou dans une enclave douanière suisse.
 
-<sup>3</sup> Les art. 9 et 10 de l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^59] sont applicables par analogie.
+<sup>3</sup> Les art. 9 et 10 de l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^60] sont applicables par analogie.
 
 ###### Art. 99 Correction de décisions de taxation (art. 41 LD)
 
@@ -1132,11 +1138,11 @@ L’OFDF peut accorder à une personne assujettie à l’obligation de déclarer
 L’OFDF refuse l’autorisation:
 
 - a. si le requérant n’offre pas la garantie d’un déroulement réglementaire de la procédure, ou
-- b. s’il a commis une infraction grave ou des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’OFDF.[^60]
+- b. s’il a commis une infraction grave ou des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’OFDF.[^61]
 
-<sup>5</sup> Il rend sa décision sur l’autorisation au plus tard 60 jours après réception de l’intégralité des pièces justificatives.[^61]
+<sup>5</sup> Il rend sa décision sur l’autorisation au plus tard 60 jours après réception de l’intégralité des pièces justificatives.[^62]
 
-<sup>6</sup> Le titulaire de l’autorisation doit communiquer à l’OFDF toutes les modifications des conditions sur lesquelles se fonde l’autorisation.[^62]
+<sup>6</sup> Le titulaire de l’autorisation doit communiquer à l’OFDF toutes les modifications des conditions sur lesquelles se fonde l’autorisation.[^63]
 
 ###### Art. 104 Retrait de l’autorisation (art. 42, al. 1, let. a et d, LD)
 
@@ -1150,7 +1156,7 @@ L’OFDF retire l’autorisation si son titulaire:
 
 La déclaration en douane a lieu par voie électronique.
 
-###### Art. 105a[^63] Déclaration en douane simplifiée (art. 42, al. 1, let. a et d, LD)
+###### Art. 105a[^64] Déclaration en douane simplifiée (art. 42, al. 1, let. a et d, LD)
 
 <sup>1</sup>
 
@@ -1177,14 +1183,14 @@ Plusieurs déclarations en douane peuvent être remises pour un envoi aux condit
 
 <sup>4</sup> L’OFDF peut refuser lʼautorisation de recourir à la déclaration en douane simplifiée, ou retirer lʼautorisation en ce sens, lorsque la perception des redevances ou l’observation d’actes législatifs autres que douaniers est en péril ou lorsque les conditions et les charges fixées dans l’autorisation visée à l’art. 103 ne sont pas observées.
 
-###### Art. 105b[^64] Obligation dʼutiliser la déclaration en douane simplifiée (art. 42, al. 1, let. a et d, LD)
+###### Art. 105b[^65] Obligation dʼutiliser la déclaration en douane simplifiée (art. 42, al. 1, let. a et d, LD)
 
 LʼOFDF oblige le destinataire agréé à utiliser la déclaration en douane simplifiée si le Surveillant des prix:
 
 - a. constate que le destinataire agréé exige, pour le dédouanement, une contre-prestation disproportionnée par rapport aux autres prestataires, et
 - b. dépose une demande en ce sens à lʼOFDF.
 
-###### Art. 105c[^65] Renonciation à la décision de taxation (art. 38 et 42 LD)
+###### Art. 105c[^66] Renonciation à la décision de taxation (art. 38 et 42 LD)
 
 L’OFDF peut préciser, dans l’autorisation au sens de l’art. 103, qu’aucune décision de taxation n’est établie pour les envois visés à l’art. 105*a*, al. 2.
 
@@ -1241,9 +1247,9 @@ La procédure du destinataire agréé est applicable aux marchandises qui sont c
 
 <sup>4</sup> Si le bureau de contrôle laisse expirer le délai d’intervention sans le mettre à profit, les marchandises sont réputées libérées.
 
-### Section 3a[^66] Dispositions relatives aux opérateurs économiques agréés
+### Section 3a[^67] Dispositions relatives aux opérateurs économiques agréés
 
-###### Art. 112a[^67] Opérateur économique agréé (art. 42a LD)
+###### Art. 112a[^68] Opérateur économique agréé (art. 42a LD)
 
 <sup>1</sup> L’OFDF décide de l’octroi du statut d’opérateur économique agréé (*Authorised Economic Operator*, AEO).
 
@@ -1251,7 +1257,7 @@ La procédure du destinataire agréé est applicable aux marchandises qui sont c
 
 <sup>3</sup> Il bénéficie de facilités dans le domaine de la procédure douanière et dans celui des contrôles douaniers de sécurité.
 
-###### Art. 112b[^68] Conditions formelles (art. 42a LD)
+###### Art. 112b[^69] Conditions formelles (art. 42a LD)
 
 <sup>1</sup>
 
@@ -1265,11 +1271,11 @@ Les personnes peuvent demander le statut d’AEO si elles:
 
 <sup>2</sup> Les personnes dont le statut d’AEO a été révoqué sur la base de l’art. 112*s*, al. 1, let. a ou b, peuvent déposer une nouvelle demande au plus tôt trois ans après la révocation.
 
-###### Art. 112c[^69] Conditions matérielles (art. 42a LD)
+###### Art. 112c[^70] Conditions matérielles (art. 42a LD)
 
 Les personnes obtiennent sur demande le statut d’AEO si elles remplissent les critères énoncés aux art. 112*d* à 112*g*.
 
-###### Art. 112d[^70] Respect des exigences douanières (art. 42a LD)
+###### Art. 112d[^71] Respect des exigences douanières (art. 42a LD)
 
 Les exigences douanières sont réputées respectées lorsque, au cours des trois années précédant la présentation de la demande, les personnes suivantes n’ont commis ni infraction grave poursuivie pénalement ni infractions répétées poursuivies pénalement au droit fédéral, dans la mesure où l’exécution incombe à l’OFDF:
 
@@ -1278,11 +1284,11 @@ Les exigences douanières sont réputées respectées lorsque, au cours des troi
 - c. la personne responsable des questions douanières dans l’entreprise requérante, et
 - d. la personne qui représente le requérant ou l’entreprise requérante dans les questions douanières.
 
-###### Art. 112e[^71] Gestion des écritures commerciales et des écritures de transport (art. 42a LD)
+###### Art. 112e[^72] Gestion des écritures commerciales et des écritures de transport (art. 42a LD)
 
 Le système de gestion des écritures commerciales et, le cas échéant, des écritures de transport permet d’effectuer des contrôles douaniers de sécurité appropriés lorsque le requérant:
 
-- a. gère ses écritures commerciales de façon réglementaire, conformément aux principes commerciaux reconnus énoncés aux art. 662 à 670 et 957 à 963 du code des obligations[^72] ou dans l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^73];
+- a. gère ses écritures commerciales de façon réglementaire, conformément aux principes commerciaux reconnus énoncés aux art. 662 à 670 et 957 à 963 du code des obligations[^73] ou dans l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^74];
 - b. utilise un système comptable dans lequel toutes les opérations sont enregistrées de façon suivie, chronologiquement et sans lacunes, et qui permet les contrôles douaniers;
 - c. respecte les dispositions concernant la durée de conservation, la forme de conservation, les mesures de sécurité et l’accès aux données et aux documents (art. 96 à 98);
 - d. dispose d’une organisation administrative correspondant au type et à la taille de l’entreprise et adaptée à la gestion des flux de marchandises, ainsi que d’un système de contrôle interne permettant d’empêcher les erreurs, de les déceler et de les corriger, ainsi que de déceler les transactions illégales ou irrégulières;
@@ -1291,15 +1297,15 @@ Le système de gestion des écritures commerciales et, le cas échéant, des éc
 - g. s’assure que l’OFDF est informé lorsque la manière d’appliquer une prescription est source d’incertitude au sein de l’entreprise;
 - h. a pris des mesures de sécurité des technologies de l’information protégeant son système informatique contre toute intrusion non autorisée et sécurisant les données de ce dernier.
 
-###### Art. 112f Solvabilité financière (art. 42a LD)[^74]
+###### Art. 112f Solvabilité financière (art. 42a LD)[^75]
 
 La solvabilité financière est réputée prouvée lorsque le requérant:
 
 - a. peut justifier, pour les trois années précédant la présentation de la demande, d’une situation financière saine lui permettant de remplir les obligations prises en charge, compte tenu du type d’activité commerciale;
-- a<sup>bis</sup>.[^75] s’est acquitté, pendant les trois années précédant la présentation de la demande, des droits de douane dus et de tous les autres impôts, redevances et émoluments dus;
-- b. n’a pas présenté de demande de concordat au sens de l’art. 293 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^76] ni fait l’objet d’une réquisition de faillite au sens des art. 166 et 190 à 193 LP pendant les trois années précédant la présentation de la demande.
+- a<sup>bis</sup>.[^76] s’est acquitté, pendant les trois années précédant la présentation de la demande, des droits de douane dus et de tous les autres impôts, redevances et émoluments dus;
+- b. n’a pas présenté de demande de concordat au sens de l’art. 293 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^77] ni fait l’objet d’une réquisition de faillite au sens des art. 166 et 190 à 193 LP pendant les trois années précédant la présentation de la demande.
 
-###### Art. 112g[^77] Normes de sécurité et de sûreté appropriées (art. 42a LD)
+###### Art. 112g[^78] Normes de sécurité et de sûreté appropriées (art. 42a LD)
 
 Les normes de sécurité et de sûreté sont réputées appropriées lorsque le requérant prouve que les conditions suivantes sont remplies:
 
@@ -1312,13 +1318,13 @@ Les normes de sécurité et de sûreté sont réputées appropriées lorsque le 
 - g. il a pris des mesures de sécurité appropriées pour les prestataires externes auxquels il fait appel;
 - h. il veille à ce que les employés visés à la let. f soient régulièrement instruits dans les questions de sécurité.
 
-###### Art. 112h Requérants de la Principauté de Liechtenstein (art. 42a LD)[^78]
+###### Art. 112h Requérants de la Principauté de Liechtenstein (art. 42a LD)[^79]
 
 <sup>1</sup> Les requérants de la Principauté de Liechtenstein doivent respecter les dispositions du droit liechtensteinois.
 
 <sup>2</sup> Les dispositions correspondantes sont énoncées à l’annexe 5.
 
-###### Art. 112i Procédure (art. 42a LD)[^79]
+###### Art. 112i Procédure (art. 42a LD)[^80]
 
 <sup>1</sup> La demande d’octroi du statut d’AEO doit être présentée à l’OFDF au moyen du formulaire officiel.
 
@@ -1331,20 +1337,20 @@ Les documents suivants doivent être joints à la demande:
 
 <sup>3</sup> L’OFDF publie de manière appropriée la liste des pièces visées à l’al. 2, let. b.
 
-###### Art. 112j Examen formel de la demande (art. 42a LD)[^80]
+###### Art. 112j Examen formel de la demande (art. 42a LD)[^81]
 
 <sup>1</sup>
 
 L’OFDF examine dans un délai de 30 jours à compter de la réception des pièces justificatives:
 
 - a. si les conditions formelles énumérées à l’art. 112*b* sont remplies, et
-- b. si les pièces justificatives nécessaires pour le traitement de la demande énumérées à l’art. 112*i* ont été présentées.[^81]
+- b. si les pièces justificatives nécessaires pour le traitement de la demande énumérées à l’art. 112*i* ont été présentées.[^82]
 
 <sup>2</sup> Si le requérant ne remplit pas ces conditions, l’OFDF le lui notifie au moyen d’une décision de non-entrée en matière.
 
 <sup>3</sup> La décision de non-entrée en matière peut faire l’objet d’un recours au sens de l’art. 116 LD.
 
-###### Art. 112k Examen matériel de la demande (art. 42a LD)[^82]
+###### Art. 112k Examen matériel de la demande (art. 42a LD)[^83]
 
 <sup>1</sup> L’OFDF examine le respect des critères énoncés aux art. 112*c* à 112*h*. L’examen a lieu sur la base des pièces fournies et de contrôles effectués au domicile du requérant.
 
@@ -1356,48 +1362,48 @@ L’OFDF examine dans un délai de 30 jours à compter de la réception des piè
 
 <sup>5</sup> Si le résultat de l’examen conduit à un rejet de la demande, l’OFDF donne au requérant l’occasion de s’exprimer et de prendre des mesures correctives dans un délai déterminé.
 
-<sup>6</sup> L’OFDF décide de l’octroi du statut d’AEO dans un délai de 180 jours à compter de l’examen formel de la demande visé à l’art. 112*j*.[^83]
+<sup>6</sup> L’OFDF décide de l’octroi du statut d’AEO dans un délai de 180 jours à compter de l’examen formel de la demande visé à l’art. 112*j*.[^84]
 
-<sup>7</sup> Si une procédure pénale due à une infraction grave ou à des infractions répétées au sens de l’art. 112*d* ou 112*g*, let. a, est en suspens à l’encontre d’une personne visée à l’art. 112*d* et si l’issue de cette procédure est déterminante pour juger si les conditions d’octroi du statut d’AEO sont remplies, l’OFDF suspend l’examen matériel de la demande.[^84]
+<sup>7</sup> Si une procédure pénale due à une infraction grave ou à des infractions répétées au sens de l’art. 112*d* ou 112*g*, let. a, est en suspens à l’encontre d’une personne visée à l’art. 112*d* et si l’issue de cette procédure est déterminante pour juger si les conditions d’octroi du statut d’AEO sont remplies, l’OFDF suspend l’examen matériel de la demande.[^85]
 
-###### Art. 112l Reconnaissance d’autres examens en matière de sécurité (art. 42a LD)[^85]
+###### Art. 112l Reconnaissance d’autres examens en matière de sécurité (art. 42a LD)[^86]
 
-<sup>1</sup> L’aptitude en matière de normes de sécurité et de sûreté au sens de l’art. 112*g* peut également être prouvée au moyen d’un certificat de sécurité ou de sûreté reconnu sur le plan international ou d’un contrôle de sécurité effectué par une autorité fédérale suisse.[^86]
+<sup>1</sup> L’aptitude en matière de normes de sécurité et de sûreté au sens de l’art. 112*g* peut également être prouvée au moyen d’un certificat de sécurité ou de sûreté reconnu sur le plan international ou d’un contrôle de sécurité effectué par une autorité fédérale suisse.[^87]
 
 <sup>2</sup>
 
-L’OFDF reconnaît les preuves suivantes:[^87]
+L’OFDF reconnaît les preuves suivantes:[^88]
 
 - a. un certificat de sécurité ou de sûreté reconnu au niveau international, délivré sur la base d’une convention internationale;
 - b. un certificat de sécurité ou de sûreté européen, délivré sur la base de la législation communautaire;
 - c. un certificat délivré sur la base d’une norme internationale de l’Organisation internationale de normalisation;
 - d. un certificat délivré sur la base d’une norme européenne de l’Organisme de normalisation européen;
 - e. un certificat délivré sur la base d’une autre norme reconnue;
-- f.[^88] un certificat de sécurité ou de sûreté établi par une autorité fédérale suisse.
+- f.[^89] un certificat de sécurité ou de sûreté établi par une autorité fédérale suisse.
 
-###### Art. 112m[^89] Approbation de la demande (art. 42a LD)
+###### Art. 112m[^90] Approbation de la demande (art. 42a LD)
 
 <sup>1</sup> Les droits et obligations liés au statut d’AEO naissent le jour de la notification de la décision.
 
 <sup>2</sup> La durée de validité du statut d’AEO n’est pas limitée.
 
-###### Art. 112n Rejet de la demande (art. 42a LD)[^90]
+###### Art. 112n Rejet de la demande (art. 42a LD)[^91]
 
 Si la demande est rejetée, l’OFDF en informe le requérant par voie de décision.
 
-###### Art. 112o Obligation d’informer de l’AEO (art. 42a LD)[^91]
+###### Art. 112o Obligation d’informer de l’AEO (art. 42a LD)[^92]
 
 <sup>1</sup> L’AEO signale immédiatement à l’OFDF tout changement qui survient dans le domaine touché par le statut d’AEO ou qui pourrait compromettre le maintien de ce statut.
 
 <sup>2</sup> Il fournit à l’OFDF, sur demande de ce dernier, tous les renseignements et toutes les pièces justificatives susceptibles de revêtir de l’importance pour l’exécution des prescriptions.
 
-###### Art. 112p Contrôles de l’exploitation commerciale (art. 42a LD)[^92]
+###### Art. 112p Contrôles de l’exploitation commerciale (art. 42a LD)[^93]
 
 <sup>1</sup> L’OFDF peut procéder à des contrôles de l’exploitation commerciale du requérant ou de l’AEO.
 
 <sup>2</sup> Il peut contrôler les constructions et installations, exiger des renseignements et vérifier les données, les documents, les systèmes et les informations susceptibles de revêtir de l’importance pour l’exécution des prescriptions.
 
-###### Art. 112q Contrôle du statut d’AEO (art. 42a LD)[^93]
+###### Art. 112q Contrôle du statut d’AEO (art. 42a LD)[^94]
 
 <sup>1</sup> L’OFDF est habilité à contrôler si l’AEO continue de remplir les conditions et les critères rattachés au statut d’AEO.
 
@@ -1408,9 +1414,9 @@ Il procède notamment à un réexamen:
 - a. si les bases juridiques changent de façon déterminante, ou
 - b. s’il existe un soupçon fondé que l’AEO ne remplit plus les conditions et les critères.
 
-<sup>3</sup> …[^94]
+<sup>3</sup> …[^95]
 
-###### Art. 112r[^95] Suspension du statut d’AEO (art. 42a LD)
+###### Art. 112r[^96] Suspension du statut d’AEO (art. 42a LD)
 
 <sup>1</sup>
 
@@ -1434,7 +1440,7 @@ L’OFDF suspend le statut d’AEO lorsqu’il constate ou a des motifs suffisan
 
 <sup>6</sup> Lorsque l’AEO remplit de nouveau les conditions, l’OFDF annule la suspension.
 
-###### Art. 112s[^96] Révocation du statut d’AEO (art. 42a LD)
+###### Art. 112s[^97] Révocation du statut d’AEO (art. 42a LD)
 
 <sup>1</sup>
 
@@ -1445,7 +1451,7 @@ L’OFDF révoque le statut d’AEO lorsqu’une personne visée à l’art. 112
 
 <sup>2</sup> Il révoque en outre le statut d’AEO lorsque l’AEO en a fait la demande.
 
-### Section 3b[^97] Déclaration sommaire d’entrée et de sortie à des fins de sécurité (art. 2, al. 2, LD)
+### Section 3b[^98] Déclaration sommaire d’entrée et de sortie à des fins de sécurité (art. 2, al. 2, LD)
 
 ###### Art. 112t
 
@@ -1475,9 +1481,9 @@ Le bureau de douane peut renoncer à consigner par écrit les résultats de la v
 
 Dans le trafic touristique, le bureau de douane n’établit de décision de taxation que pour les marchandises passibles de redevances.
 
-### Section 5 Déclaration collective périodique …[^98]
+### Section 5 Déclaration collective périodique …[^99]
 
-###### Art. 116 Autorisation (art. 42, al. 1, let. c, LD)[^99]
+###### Art. 116 Autorisation (art. 42, al. 1, let. c, LD)[^100]
 
 <sup>1</sup>
 
@@ -1486,7 +1492,7 @@ Dans le trafic régional, l’OFDF peut, sur demande écrite, autoriser une déc
 - a. si l’importation ou l’exportation ont lieu régulièrement et par le même bureau de douane, et
 - b. si les conditions d’exploitation du bureau de douane le permettent.
 
-<sup>1bis</sup> Il rend sa décision sur l’autorisation au plus tard 30 jours après réception de l’intégralité des pièces justificatives.[^100]
+<sup>1bis</sup> Il rend sa décision sur l’autorisation au plus tard 30 jours après réception de l’intégralité des pièces justificatives.[^101]
 
 <sup>2</sup> Il désigne dans l’autorisation les marchandises pour lesquelles la déclaration collective périodique est applicable.
 
@@ -1522,7 +1528,7 @@ L’exploitant qui demande l’exonération ou la réduction des droits de douan
 
 <sup>3</sup> La pièce justificative n’est valable que pour l’année en cours et que pour les produits et les quantités qui y sont indiqués.
 
-<sup>4</sup> L’exploitant doit annoncer toute importation de marchandises sous la forme prescrite par l’OFDF. [^101]
+<sup>4</sup> L’exploitant doit annoncer toute importation de marchandises sous la forme prescrite par l’OFDF. [^102]
 
 ###### Art. 119 Moyens de production agricoles (art. 43, al. 1, let. a, LD)
 
@@ -1679,7 +1685,7 @@ Le personnel des aérodromes douaniers est tenu de prêter son concours au perso
 
 ###### Art. 142 Atterrissage et décollage (art. 44, al. 1, LD)
 
-<sup>1</sup> Dans le trafic aérien transfrontalier, l’atterrissage et le décollage ne peuvent avoir lieu que sur des aérodromes douaniers. Les vols à destination ou au départ d’une enclave douanière suisse sont réputés vols transfrontaliers. L’OFDF peut également autoriser les atterrissages et les décollages en dehors des aérodromes douaniers. Il fixe les conditions dans l’autorisation.[^102]
+<sup>1</sup> Dans le trafic aérien transfrontalier, l’atterrissage et le décollage ne peuvent avoir lieu que sur des aérodromes douaniers. Les vols à destination ou au départ d’une enclave douanière suisse sont réputés vols transfrontaliers. L’OFDF peut également autoriser les atterrissages et les décollages en dehors des aérodromes douaniers. Il fixe les conditions dans l’autorisation.[^103]
 
 <sup>2</sup> Si un aéronef doit atterrir sur un aérodrome qui n’est pas un aérodrome douanier, la direction de l’aérodrome ou, en son absence, le commandant doit en informer le bureau de douane le plus proche et suivre ses instructions.
 
@@ -1696,15 +1702,15 @@ Les aéronefs et les marchandises transportées ne doivent être ni présentés 
 - a. s’ils survolent le territoire douanier sans atterrissage intermédiaire, ou
 - b. s’ils effectuent, sans atterrissage sur le territoire douanier étranger, un vol circulaire à partir d’un aérodrome suisse ou un vol d’un aérodrome suisse à un autre aérodrome suisse.
 
-<sup>2</sup> Les marchandises transportées par aéronef doivent être présentées mais non déclarées si elles quittent le territoire douanier en l’état après un seul atterrissage de l’aéronef.[^103]
+<sup>2</sup> Les marchandises transportées par aéronef doivent être présentées mais non déclarées si elles quittent le territoire douanier en l’état après un seul atterrissage de l’aéronef.[^104]
 
 ###### Art. 144 Régime du transit (art. 44, al. 1, LD)
 
-Dans le trafic aérien de ligne, la déclaration pour le régime du transit sur le territoire douanier peut avoir lieu sur la base du manifeste visé à l’art. 111 de la Convention du 20 mai 1987 relative à un régime de transit commun[^104].
+Dans le trafic aérien de ligne, la déclaration pour le régime du transit sur le territoire douanier peut avoir lieu sur la base du manifeste visé à l’art. 111 de la Convention du 20 mai 1987 relative à un régime de transit commun[^105].
 
-###### Art. 145 à 150[^105]
+###### Art. 145 à 150[^106]
 
-### Section 11 Listes de passagers et de marchandises[^106] (art. 44, al. 2, LD)
+### Section 11 Listes de passagers et de marchandises[^107] (art. 44, al. 2, LD)
 
 ###### Art. 151
 
@@ -1712,7 +1718,7 @@ Dans le trafic aérien de ligne, la déclaration pour le régime du transit sur 
 
 Afin que l’OFDF puisse surveiller et contrôler le trafic des personnes et des marchandises à travers la frontière douanière, lutter contre les infractions douanières, poursuivre ces dernières et exécuter les actes législatifs de la Confédération autres que douaniers, des listes de passagers et de marchandises doivent lui être remises sur demande:
 
-- a.[^107] par les entreprises qui effectuent des transports transfrontaliers de personnes ou de marchandises dans le trafic par rail, le trafic par bus, le trafic par bateau et le trafic par air, pour autant qu’elles établissent de telles listes;
+- a.[^108] par les entreprises qui effectuent des transports transfrontaliers de personnes ou de marchandises dans le trafic par rail, le trafic par bus, le trafic par bateau et le trafic par air, pour autant qu’elles établissent de telles listes;
 - b. par l’exploitant d’un aérodrome, pour autant qu’il établisse de telles listes.
 
 <sup>2</sup>
@@ -1761,7 +1767,7 @@ Les régimes de transit internationaux applicables à la Suisse en vertu d’un 
 
 Si l’entreposeur entrepose des marchandises pour son propre compte, il est réputé être aussi entrepositaire.
 
-###### Art. 157[^108] Délai d’exportation (art. 53, al. 3, LD)
+###### Art. 157[^109] Délai d’exportation (art. 53, al. 3, LD)
 
 <sup>1</sup> Les marchandises placées sous le régime de l’exportation définitive doivent être acheminées vers le territoire douanier étranger dans un délai de six mois à compter de l’acceptation de la déclaration en douane.
 
@@ -1811,7 +1817,7 @@ Ne sont pas admises les ouvraisons:
 
 ### Section 3 Régime de l’admission temporaire
 
-###### Art. 162[^109] Dispositions de procédure (art. 58, al. 1, LD)
+###### Art. 162[^110] Dispositions de procédure (art. 58, al. 1, LD)
 
 <sup>1</sup> La personne assujettie à l’obligation de déclarer doit indiquer lors de la déclaration en douane l’emploi de la marchandise et son utilisateur.
 
@@ -1851,15 +1857,15 @@ Une autorisation pour le trafic de perfectionnement actif est accordée aux pers
 
 <sup>2</sup> Lorsque plusieurs personnes effectuent des perfectionnements sur la même marchandise, l’autorisation peut également être accordée à des communautés de personnes.
 
-<sup>3</sup> L’autorisation est accordée sur demande par la Direction générale des douanes ou par les bureaux de douane habilités par cette dernière au plus tard 30 jours après réception de l’intégralité des pièces justificatives.[^110]
+<sup>3</sup> L’autorisation est accordée sur demande par la Direction générale des douanes ou par les bureaux de douane habilités par cette dernière au plus tard 30 jours après réception de l’intégralité des pièces justificatives.[^111]
 
 <sup>4</sup> La Direction générale des douanes soumet pour avis une demande d’octroi d’une autorisation aux organisations et aux services fédéraux concernés si cela est nécessaire pour juger si les conditions visées à l’art. 12, al. 3, LD ou à l’art. 41, al. 2, de la présente ordonnance sont remplies.
 
-###### Art. 165a[^111] Autorisation pour le perfectionnement actif de produits laitiers de base et de produits céréaliers de base (art. 59, al. 2, LD)
+###### Art. 165a[^112] Autorisation pour le perfectionnement actif de produits laitiers de base et de produits céréaliers de base (art. 59, al. 2, LD)
 
 <sup>1</sup>
 
-Si la Direction générale des douanes reçoit une demande d’octroi d’une autorisation de perfectionnement actif de produits laitiers de base et de produits céréaliers de base visés à l’annexe 6 en denrées alimentaires des chapitres 15 à 22 de l’annexe 1 LTaD[^112], elle renonce à soumettre la demande pour avis. Elle communique simultanément:
+Si la Direction générale des douanes reçoit une demande d’octroi d’une autorisation de perfectionnement actif de produits laitiers de base et de produits céréaliers de base visés à l’annexe 6 en denrées alimentaires des chapitres 15 à 22 de l’annexe 1 LTaD[^113], elle renonce à soumettre la demande pour avis. Elle communique simultanément:
 
 - a. aux organisations concernées, par écrit, le contenu de la demande ainsi que le nom et l’adresse du requérant;
 - b. au requérant que les organisations concernées ont été informées.
@@ -1924,7 +1930,7 @@ Une autorisation pour le trafic de perfectionnement passif est accordée aux per
 - a. qui ont leur siège ou leur domicile sur le territoire douanier, et
 - b. qui offrent les garanties d’un déroulement réglementaire de la procédure.
 
-<sup>2</sup> L’autorisation est accordée sur demande par la Direction générale des douanes ou par les bureaux de douane habilités par cette dernière au plus tard 30 jours après réception de l’intégralité des pièces justificatives.[^113]
+<sup>2</sup> L’autorisation est accordée sur demande par la Direction générale des douanes ou par les bureaux de douane habilités par cette dernière au plus tard 30 jours après réception de l’intégralité des pièces justificatives.[^114]
 
 ###### Art. 172 Contenu de l’autorisation (art. 60, al. 2, LD)
 
@@ -1953,13 +1959,13 @@ Le titulaire de l’autorisation doit:
 
 <sup>3</sup> Le DFF peut prévoir des facilités de procédure.
 
-### Section 6 Régime de l’exportation[^114]
+### Section 6 Régime de l’exportation[^115]
 
-###### Art. 173a[^115] Siège ou domicile de l’acquéreur en cas d’entreposage dans un entrepôt douanier ouvert ou un dépôt franc sous douane (art. 53, al. 3, 61, al. 1, 62, al. 2, et 65, al. 2, LD)
+###### Art. 173a[^116] Siège ou domicile de l’acquéreur en cas d’entreposage dans un entrepôt douanier ouvert ou un dépôt franc sous douane (art. 53, al. 3, 61, al. 1, 62, al. 2, et 65, al. 2, LD)
 
 Des marchandises ne peuvent être placées sous le régime de l’exportation puis entreposées dans un entrepôt douanier ouvert ou un dépôt franc sous douane que si l’acquéreur a son siège ou son domicile en dehors du territoire douanier.
 
-###### Art. 174 Non-apurement du régime de l’exportation (art. 61, al. 4, LD)[^116]
+###### Art. 174 Non-apurement du régime de l’exportation (art. 61, al. 4, LD)[^117]
 
 Si le régime de l’exportation n’est pas apuré, la personne assujettie à l’obligation de déclarer doit immédiatement restituer la décision de taxation au bureau de douane qui a effectué la taxation de la marchandise exportée.
 
@@ -1979,7 +1985,7 @@ Si l’entreposeur entrepose des marchandises pour son propre compte, il est ré
 
 La condition d’exploitation conforme n’est pas remplie notamment si le requérant a commis une infraction grave ou des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’OFDF.
 
-###### Art. 178[^117] Retrait de l’autorisation (art. 64, al. 1, LD)
+###### Art. 178[^118] Retrait de l’autorisation (art. 64, al. 1, LD)
 
 L’OFDF retire l’autorisation si l’entreposeur:
 
@@ -1987,13 +1993,13 @@ L’OFDF retire l’autorisation si l’entreposeur:
 - b. n’observe pas les conditions et les charges fixées dans l’autorisation, ou
 - c. commet des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’OFDF.
 
-###### Art. 178a[^118] Déclaration en douane pour marchandises sensibles (art. 65, al. 1, LD)
+###### Art. 178a[^119] Déclaration en douane pour marchandises sensibles (art. 65, al. 1, LD)
 
 <sup>1</sup> La personne assujettie à l’obligation de déclarer doit déclarer les marchandises sensibles par voie électronique lors de leur entreposage dans le dépôt franc sous douane. Si la marchandise a été placée sous le régime de l’exportation avant l’entreposage, une déclaration supplémentaire pour entreposage n’est pas nécessaire.
 
 <sup>2</sup> La déclaration en douane doit contenir les indications mentionnées à l’art. 184, al. 1, let. a à f, ainsi que le nom et l’adresse de l’entrepositaire.
 
-###### Art. 179[^119] Délais d’exportation (art. 65, al. 2, LD)
+###### Art. 179[^120] Délais d’exportation (art. 65, al. 2, LD)
 
 Les délais d’exportation sont régis par l’art. 157.
 
@@ -2022,19 +2028,19 @@ Ne sont pas admises les ouvraisons:
 
 <sup>2</sup> Il doit en outre tenir un inventaire des marchandises sensibles. Les marchandises sensibles sont énumérées à l’annexe 2.
 
-###### Art. 183 Liste des locataires, des sous-locataires et des entrepositaires (art. 66, al. 1 et 2, LD)[^120]
+###### Art. 183 Liste des locataires, des sous-locataires et des entrepositaires (art. 66, al. 1 et 2, LD)[^121]
 
 <sup>1</sup>
 
-La liste doit contenir les indications suivantes:[^121]
+La liste doit contenir les indications suivantes:[^122]
 
 - a. les noms, les adresses et les secteurs d’activité de tous les locataires et sous-locataires de locaux situés dans le dépôt franc sous douane et de tous les entrepositaires;
 - b. un domicile de notification en Suisse, si le siège ou le domicile de ces personnes se trouve à l’étranger;
-- c.[^122] le nom et l’adresse de la personne qui tient l’inventaire.
+- c.[^123] le nom et l’adresse de la personne qui tient l’inventaire.
 
-<sup>1bis</sup> Elle doit être tenue sous forme électronique.[^123]
+<sup>1bis</sup> Elle doit être tenue sous forme électronique.[^124]
 
-<sup>2</sup> Sur demande, l’entreposeur doit immédiatement présenter la liste sous forme électronique à l’OFDF. L’OFDF désigne la norme minimale pour le format de fichier.[^124]
+<sup>2</sup> Sur demande, l’entreposeur doit immédiatement présenter la liste sous forme électronique à l’OFDF. L’OFDF désigne la norme minimale pour le format de fichier.[^125]
 
 ###### Art. 184 Inventaire réglementaire des marchandises sensibles (art. 66, al. 1, LD)
 
@@ -2044,7 +2050,7 @@ L’inventaire doit contenir les indications suivantes:
 
 - a. le genre du document douanier précédent, avec la date d’acceptation, le bureau de douane émetteur et le numéro;
 - b. la date de l’entreposage;
-- c.[^125] le nom et l’adresse du propriétaire des marchandises entreposées;
+- c.[^126] le nom et l’adresse du propriétaire des marchandises entreposées;
 - d. le pays de provenance ou, pour les marchandises destinées à l’exportation, le pays de destination;
 - e. la désignation de la marchandise;
 - f. les indications nécessaires à l’exécution des actes législatifs de la Confédération autres que douaniers;
@@ -2052,25 +2058,25 @@ L’inventaire doit contenir les indications suivantes:
 - h. la valeur de la marchandise entreposée;
 - i. le genre du document douanier suivant, avec la date d’acceptation, le bureau de douane émetteur et le numéro;
 - j. les marques, les numéros et le nombre de colis;
-- k.[^126] la masse brute et la masse nette; sur demande, l’OFDF peut dispenser l’entrepositaire de l’obligation de saisir la masse brute ou la masse nette;
+- k.[^127] la masse brute et la masse nette; sur demande, l’OFDF peut dispenser l’entrepositaire de l’obligation de saisir la masse brute ou la masse nette;
 - l. la preuve d’origine précédente;
-- m. le cas échéant, le caractère communautaire T2 au sens de la Convention du 20 mai 1987 relative à un régime de transit commun[^127];
+- m. le cas échéant, le caractère communautaire T2 au sens de la Convention du 20 mai 1987 relative à un régime de transit commun[^128];
 - n. les traitements auxquels les marchandises sont soumises;
 - o. la place d’entreposage;
 - p. la date de la sortie de l’entrepôt;
-- q.[^128] le nom et l’adresse de l’entrepositaire initial, lorsqu’il reprend pour entreposage une marchandise d’un autre entrepositaire au sein d’un dépôt franc sous douane.
+- q.[^129] le nom et l’adresse de l’entrepositaire initial, lorsqu’il reprend pour entreposage une marchandise d’un autre entrepositaire au sein d’un dépôt franc sous douane.
 
-<sup>2</sup> Il doit être tenu sous forme électronique.[^129]
+<sup>2</sup> Il doit être tenu sous forme électronique.[^130]
 
 <sup>3</sup> Le stock des marchandises sensibles se trouvant dans le dépôt franc sous douane doit ressortir à tout moment de l’inventaire. Sur demande de l’OFDF, l’entreposeur doit immédiatement présenter l’inventaire.
 
-<sup>3bis</sup> Sur demande, l’entrepositaire doit présenter l’inventaire à l’OFDF. L’OFDF désigne la forme de présentation et la norme minimale pour le format de fichier.[^130]
+<sup>3bis</sup> Sur demande, l’entrepositaire doit présenter l’inventaire à l’OFDF. L’OFDF désigne la forme de présentation et la norme minimale pour le format de fichier.[^131]
 
 <sup>4</sup> Si l’entreposeur ne tient pas d’inventaire, s’il le tient d’une façon non réglementaire ou s’il n’est pas en mesure de le présenter immédiatement, les locaux sont placés sous scellements, et tout nouveau mouvement d’entreposage ou de sortie de l’entrepôt est interdit jusqu’à ce qu’un inventaire tenu de façon réglementaire soit disponible.
 
 <sup>5</sup> Les al. 1 à 4 s’appliquent également aux entrepositaires si l’obligation de tenir un inventaire leur incombe.
 
-###### Art. 185[^131] Inventaire par entrepositaire (art. 66, al. 1, LD)
+###### Art. 185[^132] Inventaire par entrepositaire (art. 66, al. 1, LD)
 
 L’inventaire des marchandises sensibles doit être tenu pour chaque entrepositaire. Si des marchandises d’un même entrepositaire sont entreposées dans plusieurs locaux, il est possible de tenir un inventaire par local.
 
@@ -2122,7 +2128,7 @@ Aucun intérêt rémunératoire n’est versé:
 
 ###### Art. 189 Droit déterminant
 
-L’art. 49 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^132] est applicable pour autant que les dispositions ci-après n’y dérogent pas.
+L’art. 49 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^133] est applicable pour autant que les dispositions ci-après n’y dérogent pas.
 
 ###### Art. 190 Dépôt d’espèces (art. 76, al. 1, LD)
 
@@ -2165,14 +2171,14 @@ La fourniture d’une sûreté est nécessaire dans les régimes suivants:
 Le montant de la sûreté s’élève:
 
 - a. à 100 % des droits de douane dans le cas des entrepôts de marchandises de grande consommation;
-- a<sup>bis</sup>.[^133] à 10 % des droits de douane au maximum pour un AEO;
+- a<sup>bis</sup>.[^134] à 10 % des droits de douane au maximum pour un AEO;
 - b. à 25 % des droits de douane au minimum dans les autres cas.
 
 <sup>2</sup> Pour le transit international, le montant de la sûreté est régi par les traités internationaux.
 
 ###### Art. 195 Renonciation à la sûreté (art. 76, al. 4, LD)
 
-<sup>1</sup> La fourniture d’une sûreté n’est pas nécessaire dans le régime de l’admission temporaire selon l’art. 34, al. 2<sup>bis</sup>[^134], ni dans le système de la suspension pour les régimes du perfectionnement actif et du perfectionnement passif. [^135]
+<sup>1</sup> La fourniture d’une sûreté n’est pas nécessaire dans le régime de l’admission temporaire selon l’art. 34, al. 2<sup>bis</sup>[^135], ni dans le système de la suspension pour les régimes du perfectionnement actif et du perfectionnement passif. [^136]
 
 <sup>2</sup> L’OFDF décide si, dans d’autres cas, il peut être renoncé à la fourniture d’une sûreté.
 
@@ -2192,7 +2198,7 @@ Le montant de la sûreté s’élève:
 
 Peut être reconnue comme caution générale ou individuelle:
 
-- a. une banque sous surveillance de l’Autorité fédérale de surveillance des marchés financiers[^136] ayant son siège en Suisse, ou
+- a. une banque sous surveillance de l’Autorité fédérale de surveillance des marchés financiers[^137] ayant son siège en Suisse, ou
 - b. une compagnie d’assurances sous surveillance de la Confédération ayant son siège en Suisse.
 
 <sup>2</sup> L’OFDF peut reconnaître comme caution individuelle une personne morale ayant son siège en Suisse ou, exceptionnellement, une personne physique ayant son domicile en Suisse dont il est prouvé qu’elle est en mesure de répondre d’une créance douanière individuelle.
@@ -2312,7 +2318,7 @@ La décision de réquisition de sûretés doit contenir:
 - f. la désignation exacte des objets mis sous séquestre et du lieu où ils se trouvent (lieu du séquestre);
 - g. le délai pour fournir la sûreté;
 - h. l’office compétent pour la réception de la sûreté;
-- i. l’indication que les conditions d’assujettissement de l’OFDF au versement de dommages-intérêts sont régies par les dispositions de la loi du 14 mars 1958 sur la responsabilité[^137];
+- i. l’indication que les conditions d’assujettissement de l’OFDF au versement de dommages-intérêts sont régies par les dispositions de la loi du 14 mars 1958 sur la responsabilité[^138];
 - j. l’indication des voies de droit.
 
 ###### Art. 210 Procédure (art. 81 LD)
@@ -2326,9 +2332,9 @@ La décision de réquisition de sûretés s’adresse:
 
 <sup>2</sup> La décision de réquisition de sûretés est exécutable immédiatement.
 
-<sup>3</sup> L’OFDF présente une réquisition de poursuite à l’office des poursuites du lieu du séquestre dans les dix jours suivant la notification du procès-verbal de séquestre.[^138]
+<sup>3</sup> L’OFDF présente une réquisition de poursuite à l’office des poursuites du lieu du séquestre dans les dix jours suivant la notification du procès-verbal de séquestre.[^139]
 
-<sup>4</sup> Les dispositions pertinentes de la LP[^139] sont applicables.
+<sup>4</sup> Les dispositions pertinentes de la LP[^140] sont applicables.
 
 <sup>5</sup> Dans des cas particuliers, il peut être renoncé au séquestre de biens. Les al. 1, let. b, 3 et 4 ainsi que l’art. 209, let. f et i, ne sont pas applicables dans ces cas.
 
@@ -2414,9 +2420,9 @@ La preuve de la destruction totale ou partielle peut être apportée par une att
 - b. par une autorité fédérale, cantonale ou communale, ou
 - c. par une personne ou une organisation chargée de tâches de droit public.
 
-## Chapitre 4 Réalisation du gage douanier et vente des titres …[^140]
+## Chapitre 4 Réalisation du gage douanier et vente des titres …[^141]
 
-###### Art. 221[^141] Réalisation immédiate (art. 87, al. 2, LD)
+###### Art. 221[^142] Réalisation immédiate (art. 87, al. 2, LD)
 
 <sup>1</sup> Une réalisation immédiate est possible même si la créance douanière n’est pas encore exécutoire.
 
@@ -2426,7 +2432,7 @@ La preuve de la destruction totale ou partielle peut être apportée par une att
 
 <sup>4</sup> La marchandise ou la chose est délivrée au plus offrant contre paiement immédiat de l’intégralité du prix d’achat.
 
-###### Art. 221a[^142] Vente de gré à gré (art. 87, al. 4, LD)
+###### Art. 221a[^143] Vente de gré à gré (art. 87, al. 4, LD)
 
 <sup>1</sup>
 
@@ -2434,7 +2440,7 @@ L’OFDF peut vendre de gré à gré un gage douanier au lieu de le mettre aux e
 
 - a. avec l’accord du propriétaire;
 - b. sans l’accord du propriétaire lorsque le gage douanier n’est pas vendu à l’issue des enchères;
-- c.[^143] pour des marchandises ou des choses dont la valeur n’excède pas 5000 francs et dont la propriété n'est pas attribuée.
+- c.[^144] pour des marchandises ou des choses dont la valeur n’excède pas 5000 francs et dont la propriété n’est pas attribuée.
 
 <sup>2</sup> L’accord du propriétaire est irrévocable. Il doit être donné par écrit et ne peut être assorti de conditions et de charges.
 
@@ -2444,7 +2450,7 @@ L’OFDF peut vendre de gré à gré un gage douanier au lieu de le mettre aux e
 
 <sup>5</sup> L’OFDF dresse un procès-verbal de la vente de gré à gré.
 
-###### Art. 221b[^144] Utilisation du produit de la réalisation (art. 82, al. 2, et 87 LD)
+###### Art. 221b[^145] Utilisation du produit de la réalisation (art. 82, al. 2, et 87 LD)
 
 <sup>1</sup> Le produit de la réalisation du gage douanier ou de la vente des titres sert en priorité à la couverture des coûts de conservation et de réalisation du gage douanier ou de la vente des titres. Le solde sert à l’extinction de la dette douanière.
 
@@ -2459,20 +2465,20 @@ Un excédent éventuel à l’issue de la réalisation:
 
 <sup>4</sup> L’OFDF établit un décompte écrit de l’utilisation du produit de la réalisation.
 
-###### Art. 221c[^145] Renonciation à la réalisation d’un gage douanier (art. 87 LD)
+###### Art. 221c[^146] Renonciation à la réalisation d’un gage douanier (art. 87 LD)
 
 L’OFDF peut renoncer à réaliser un gage douanier et remettre la marchandise ou la chose à des organisations ou œuvres d’entraide d’utilité publique reconnues ou à des indigents lorsque:
 
 - a. leur valeur n’excède pas 1000 francs, et que
 - b. leur propriétaire n’est pas connu.
 
-###### Art. 221d[^146] Mise aux enchères et vente de titres (art. 87, al. 3 et 5, LD)
+###### Art. 221d[^147] Mise aux enchères et vente de titres (art. 87, al. 3 et 5, LD)
 
 Le DFF règle la procédure de mise aux enchères de gages douaniers et de vente de titres.
 
 # Titre 4 OFDF
 
-###### Art. 221e[^147] Arrondissements, régions gardes-frontière ainsi que fonctions et grades du Corps des gardes-frontière (art. 91, al. 2, LD)
+###### Art. 221e[^148] Arrondissements, régions gardes-frontière ainsi que fonctions et grades du Corps des gardes-frontière (art. 91, al. 2, LD)
 
 <sup>1</sup> Le territoire suisse est divisé en arrondissements douaniers et en régions gardes-frontière.
 
@@ -2480,7 +2486,7 @@ Le DFF règle la procédure de mise aux enchères de gages douaniers et de vente
 
 <sup>3</sup> Il règle les fonctions et les grades du Corps des gardes-frontière.
 
-###### Art. 221f[^148] Agents de liaison à l’étranger (art. 92 LD)
+###### Art. 221f[^149] Agents de liaison à l’étranger (art. 92 LD)
 
 <sup>1</sup>
 
@@ -2490,7 +2496,7 @@ Le DFF règle la procédure de mise aux enchères de gages douaniers et de vente
 - b. échanger ces informations avec les autorités partenaires de l’État accréditaire et avec d’autres autorités;
 - c. favoriser la coopération policière et judiciaire.
 
-<sup>2</sup> …[^149]
+<sup>2</sup> …[^150]
 
 ###### Art. 222 Fouille de véhicules et de contenants (art. 100, al. 1, let. a à c, LD)
 
@@ -2504,7 +2510,7 @@ L’OFDF met en sûreté les objets découverts lors de ses contrôles si ceux-c
 - b. sont probablement de provenance illégale, ou
 - c. ont été utilisés ou sont probablement utilisés pour commettre des actes illicites.
 
-###### Art. 223a[^150]
+###### Art. 223a[^151]
 
 ###### Art. 224 Interrogatoire (art. 101, al. 1, LD)
 
@@ -2544,16 +2550,16 @@ Il peut constater l’identité de la personne en se fondant sur la physionomie,
 - a. si une personne ne peut justifier de son identité conformément à l’al. 1, ou
 - b. si les tâches confiées à l’OFDF le requièrent.
 
-<sup>2bis</sup> Les empreintes des deux doigts mentionnées à l’al. 2 peuvent être enregistrées dans le système automatique d’identification des empreintes digitales (AFIS) de l’Office fédéral de la police. Elles sont effacées dès que l’identité a été établie, mais au plus tard deux ans après la saisie signalétique.[^151]
+<sup>2bis</sup> Les empreintes des deux doigts mentionnées à l’al. 2 peuvent être enregistrées dans le système automatique d’identification des empreintes digitales (AFIS) de l’Office fédéral de la police. Elles sont effacées dès que l’identité a été établie, mais au plus tard deux ans après la saisie signalétique.[^152]
 
 <sup>3</sup>
 
 Il peut consigner ou compléter les données relatives à l’identité d’une personne en recueillant des données biométriques:
 
-- a. dans les cas visés à l’art. 103, al. 1, let. a et b, LD, au moyen des données dactyloscopiques; le traitement des données est régi par l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques[^152];[^153]
-- b.[^154] dans les cas visés à l’art. 103, al. 1, let. a, LD, au moyen d’images du visage: le traitement des données est régi par l’ordonnance du 23 août 2017 sur le traitement des données dans l’OFDF[^155].
+- a. dans les cas visés à l’art. 103, al. 1, let. a et b, LD, au moyen des données dactyloscopiques; le traitement des données est régi par l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques[^153];[^154]
+- b.[^155] dans les cas visés à l’art. 103, al. 1, let. a, LD, au moyen d’images du visage: le traitement des données est régi par l’ordonnance du 23 août 2017 sur le traitement des données dans l’OFDF[^156].
 
-<sup>4</sup> Il doit effacer les données recueillies dès que les données ont été sauvegardées dans les banques de données visées à l’al. 3.[^156]
+<sup>4</sup> Il doit effacer les données recueillies dès que les données ont été sauvegardées dans les banques de données visées à l’al. 3.[^157]
 
 <sup>5</sup> Si l’OFDF recueille des données biométriques visées à l’al. 3 sans être autorité d’enquête, il est tenu de présenter les demandes d’effacement de ces données si cela est nécessaire au sens des actes législatifs autres que douaniers déterminants.
 
@@ -2566,7 +2572,7 @@ En cas d’usage de l’arme au sens de l’art. 106 LD ou en cas d’usage de l
 - a. les matraques et les bâtons de défense;
 - b. les substances irritantes;
 - c. les armes à feu;
-- d.[^157] Les dispositifs incapacitants n’ayant pas d’effet létal.
+- d.[^158] Les dispositifs incapacitants n’ayant pas d’effet létal.
 
 <sup>2</sup>
 
@@ -2580,7 +2586,7 @@ Peuvent notamment être utilisés comme moyens d’autodéfense ou de contrainte
 
 <sup>3</sup> Le DFF règle l’utilisation d’autres moyens d’autodéfense ou de contrainte comparables.
 
-###### Art. 228[^158] Armement du personnel de l’OFDF autre que le personnel du Corps des gardes-frontière (art. 106, al. 2, let. a et b, LD)
+###### Art. 228[^159] Armement du personnel de l’OFDF autre que le personnel du Corps des gardes-frontière (art. 106, al. 2, let. a et b, LD)
 
 <sup>1</sup>
 
@@ -2596,7 +2602,7 @@ Le directeur de l’OFDF autorise tout membre du personnel visé à l’al. 1 à
 
 - a. la personne concernée peut être exposée à un danger particulier lors de l’accomplissement de ses tâches;
 - b. il n’existe aucun motif empêchant le port d’armes et d’autres moyens d’autodéfense ou de contrainte; constitue notamment un tel motif tout indice laissant présumer que la personne concernée présente une menace pour elle-même ou des tiers;
-- c. la personne concernée a suivi une formation spécifique au sens de l’art. 8 de la loi du 20 mars 2008 sur l’usage de la contrainte (LUsC)[^159].
+- c. la personne concernée a suivi une formation spécifique au sens de l’art. 8 de la loi du 20 mars 2008 sur l’usage de la contrainte (LUsC)[^160].
 
 <sup>3</sup> Les personnes qui, au 31 décembre 2021, étaient employées par l’OFDF en tant que spécialistes de douane ou en tant que réviseurs ne sont pas tenues de porter une arme à feu. L’OFDF veille à ce que les personnes qui ne souhaitent pas porter d’arme à feu puissent assumer des tâches qui ne les exposent pas à un danger particulier.
 
@@ -2608,14 +2614,14 @@ Le directeur de l’OFDF autorise tout membre du personnel visé à l’al. 1 à
 
 <sup>1</sup>
 
-L’usage d’armes et d’autres moyens d’autodéfense ou de contrainte par le personnel du Corps des gardes-frontière et le personnel visé à l’art. 228, al. 1, est régi par les principes suivants:[^160]
+L’usage d’armes et d’autres moyens d’autodéfense ou de contrainte par le personnel du Corps des gardes-frontière et le personnel visé à l’art. 228, al. 1, est régi par les principes suivants:[^161]
 
 - a. l’usage doit être annoncé préalablement, pour autant que le but et les circonstances le permettent;
 - b. l’usage doit être nécessaire pour atteindre l’objectif visé et ne doit pas être disproportionné par rapport à ce dernier.
 
 <sup>2</sup> Les traitements cruels, dégradants ou humiliants sont interdits.
 
-###### Art. 229a[^161] Conservation et retrait d’armes
+###### Art. 229a[^162] Conservation et retrait d’armes
 
 <sup>1</sup> L’OFDF veille à ce que les armes et les munitions soient conservées en lieu sûr.
 
@@ -2639,11 +2645,11 @@ Le Corps des gardes-frontière et le personnel visé à l’art. 228 sont autori
 - h. pour protéger les autorités, les bâtiments et les installations de la Confédération;
 - i. lorsqu’il est à craindre que la personne ne se suicide ou ne se blesse.
 
-###### Art. 232 Conditions régissant l’usage de l’arme à feu (art. 106, al. 1, let. c, et 2, LD)[^162]
+###### Art. 232 Conditions régissant l’usage de l’arme à feu (art. 106, al. 1, let. c, et 2, LD)[^163]
 
 <sup>1</sup>
 
-Le personnel du Corps des gardes-frontière et le personnel visé à l’art. 228, al. 1, ne peuvent faire usage de l’arme à feu dans le cas visé à l’art. 106, al. 1, let. c, LD que:[^163]
+Le personnel du Corps des gardes-frontière et le personnel visé à l’art. 228, al. 1, ne peuvent faire usage de l’arme à feu dans le cas visé à l’art. 106, al. 1, let. c, LD que:[^164]
 
 - a. lorsque des personnes ayant commis une infraction grave ou fortement soupçonnées d’avoir commis une telle infraction tentent de se soustraire par la fuite à une arrestation ou à une détention déjà réalisée;
 - b. lorsque, compte tenu d’informations ou de constatations personnelles, il peut ou doit admettre que des personnes représentent une menace immédiate pour la vie et l’intégrité corporelle d’autrui et tentent de se soustraire par la fuite à une arrestation;
@@ -2672,7 +2678,7 @@ Si une personne sur laquelle porte une demande d’assistance administrative pr�
 
 ###### Art. 235 Formation professionnelle supérieure (art. 130 LD et art. 37, al. 3, LPers)
 
-<sup>1</sup> En ce qui concerne la formation professionnelle supérieure du personnel de l’OFDF, la Direction générale des douanes est réputée organisation du monde du travail au sens de l’art. 28, al. 2, de la loi du 13 décembre 2002 sur la formation professionnelle[^164].
+<sup>1</sup> En ce qui concerne la formation professionnelle supérieure du personnel de l’OFDF, la Direction générale des douanes est réputée organisation du monde du travail au sens de l’art. 28, al. 2, de la loi du 13 décembre 2002 sur la formation professionnelle[^165].
 
 <sup>2</sup> Elle est compétente pour l’édiction des dispositions correspondantes et elle définit notamment les conditions d’admission, le niveau exigé, les procédures de qualification, les certificats délivrés et les titres décernés en ce qui concerne les examens professionnels fédéraux et les examens professionnels fédéraux supérieurs pour le personnel de l’OFDF.
 
@@ -2688,13 +2694,13 @@ Les infractions douanières commises dans un bureau de douane suisse sis à l’
 
 ###### Art. 238 Décision d’assujettissement à la prestation (art. 117 LD)
 
-<sup>1</sup> Si les droits de douane et les redevances dues en vertu de lois fédérales autres que douanières (art. 90 LD) n’ont pas déjà été fixés lors du placement sous un régime douanier du fait d’une infraction, une décision d’assujettissement à la prestation est rendue conformément aux art. 12, al. 1 et 2, et 63 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^165].
+<sup>1</sup> Si les droits de douane et les redevances dues en vertu de lois fédérales autres que douanières (art. 90 LD) n’ont pas déjà été fixés lors du placement sous un régime douanier du fait d’une infraction, une décision d’assujettissement à la prestation est rendue conformément aux art. 12, al. 1 et 2, et 63 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^166].
 
 <sup>2</sup> En règle générale, la décision d’assujettissement à la prestation est notifiée à l’inculpé en même temps que le procès-verbal final.
 
 ###### Art. 239 Décision de constatation (art. 117 LD)
 
-<sup>1</sup> Si l’inculpé n’a pas été déclaré assujetti à la prestation au sens de l’art. 12, al. 1 et 2, DPA[^166], ou si, en cas de trafic prohibé ou d’inobservation de prescriptions d’ordre, il n’admet pas le classement tarifaire, la quantité ou la valeur mentionnés dans le procès-verbal final, il peut demander une décision de constatation dans le délai prévu à l’art. 61, al. 3, DPA.
+<sup>1</sup> Si l’inculpé n’a pas été déclaré assujetti à la prestation au sens de l’art. 12, al. 1 et 2, DPA[^167], ou si, en cas de trafic prohibé ou d’inobservation de prescriptions d’ordre, il n’admet pas le classement tarifaire, la quantité ou la valeur mentionnés dans le procès-verbal final, il peut demander une décision de constatation dans le délai prévu à l’art. 61, al. 3, DPA.
 
 <sup>2</sup> Si un assujettissement à la prestation solidaire de l’inculpé conforme à l’art. 12, al. 3, DPA entre en ligne de compte, une décision de constatation est établie d’office.
 
@@ -2702,7 +2708,7 @@ Les infractions douanières commises dans un bureau de douane suisse sis à l’
 
 Si le trafic prohibé est constaté après le placement de la marchandise sous un régime douanier et si cette dernière est refoulée ou détruite sur ordre de l’autorité, les droits de douane déjà payés sont remboursés.
 
-###### Art. 240a[^167] Inobservation des prescriptions d’ordre (art. 127, al. 1, let. a, LD)
+###### Art. 240a[^168] Inobservation des prescriptions d’ordre (art. 127, al. 1, let. a, LD)
 
 Pour autant que le fait constitutif d’une infraction douanière ne soit pas réalisé, est puni au sens de l’art. 127, al. 1, let. a, LD quiconque:
 
@@ -2710,46 +2716,46 @@ Pour autant que le fait constitutif d’une infraction douanière ne soit pas r�
 - b. déclare des marchandises soumises aux droits de douane sous un faux numéro de tarif, lorsque le numéro correct conduit à un droit de douane égal ou inférieur;
 - c. utilise dans le trafic aérien transfrontalier un aérodrome pour lequel l’OFDF n’a pas délivré d’autorisation;
 - d. traverse la frontière douanière avec un véhicule sans emprunter une route douanière désignée comme autorisée pour cette course par l’OFDF;
-- e. contrevient aux dispositions des art. 5 à 12 de l’ordonnance du 12 octobre 2011 sur la statistique du commerce extérieur[^168];
+- e. contrevient aux dispositions des art. 5 à 12 de l’ordonnance du 12 octobre 2011 sur la statistique du commerce extérieur[^169];
 - f. n’observe pas les délais fixés par l’OFDF;
 - g. omet de mentionner l’obligation de présenter une nouvelle déclaration en douane au sens de l’art. 61;
 - h. ne respecte pas les dispositions en matière de conservation de données et de documents au sens des art. 94 à 98;
 - i. procède à l’ouvraison non admise de marchandises dans des entrepôts douaniers ouverts ou dans des dépôts francs sous douane (art. 161 et 181);
 - j. n’observe pas les conditions et charges fixées dans des autorisations, des accords ou des engagements d’emploi en vertu de la présente ordonnance.
 
-###### Art. 240b[^169] Compétences (art. 128 LD)
+###### Art. 240b[^170] Compétences (art. 128 LD)
 
 <sup>1</sup> La division principale Antifraude douanière est compétente pour la poursuite pénale.
 
-<sup>2</sup> Chaque service de l’OFDF est compétent, dans le cadre de ses activités, pour décerner les mandats de répression en procédure simplifiée selon l’art. 65, al. 1, DPA[^170].
+<sup>2</sup> Chaque service de l’OFDF est compétent, dans le cadre de ses activités, pour décerner les mandats de répression en procédure simplifiée selon l’art. 65, al. 1, DPA[^171].
 
 # Titre 6 Dispositions finales
 
-###### Art. 241 Modification d’annexes et d’appendices de traités internationaux (art. 48a, al. 1, LOGA[^171])
+###### Art. 241 Modification d’annexes et d’appendices de traités internationaux (art. 48a, al. 1, LOGA[^172])
 
 Le DFF est habilité à approuver les modifications des annexes et des appendices des traités internationaux suivants:
 
-- 1. Convention internationale du 21 octobre 1982 sur l’harmonisation des contrôles des marchandises aux frontières[^172];
-- 2. Convention internationale du 18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers[^173];
-- 3. Convention du 26 juin 1990 relative à l’admission temporaire[^174];
-- 4. Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour l’admission temporaire de marchandises[^175];
-- 5. Convention douanière du 2 décembre 1972 relative aux conteneurs 1972[^176];
-- 6. Convention douanière du 4 juin 1954 relative à l’importation temporaire de véhicules routiers privés[^177];
-- 7. Convention douanière du 18 mai 1956 relative à l’importation temporaire pour usage privé des embarcations de plaisance et des aéronefs[^178];
-- 8. Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR[^179];
-- 9. Convention douanière du 18 mai 1956 relative à l’importation temporaire de véhicules routiers commerciaux[^180];
-- 10. Protocole d’amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers[^181].
+- 1. Convention internationale du 21 octobre 1982 sur l’harmonisation des contrôles des marchandises aux frontières[^173];
+- 2. Convention internationale du 18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers[^174];
+- 3. Convention du 26 juin 1990 relative à l’admission temporaire[^175];
+- 4. Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour l’admission temporaire de marchandises[^176];
+- 5. Convention douanière du 2 décembre 1972 relative aux conteneurs 1972[^177];
+- 6. Convention douanière du 4 juin 1954 relative à l’importation temporaire de véhicules routiers privés[^178];
+- 7. Convention douanière du 18 mai 1956 relative à l’importation temporaire pour usage privé des embarcations de plaisance et des aéronefs[^179];
+- 8. Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR[^180];
+- 9. Convention douanière du 18 mai 1956 relative à l’importation temporaire de véhicules routiers commerciaux[^181];
+- 10. Protocole d’amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers[^182].
 
-###### Art. 242 Approbation d’arrangements relatifs à des bureaux à contrôles nationaux juxtaposés (art. 48a, al. 1, LOGA[^182])
+###### Art. 242 Approbation d’arrangements relatifs à des bureaux à contrôles nationaux juxtaposés (art. 48a, al. 1, LOGA[^183])
 
 Le DFF est habilité à approuver des arrangements relatifs à des bureaux à contrôles nationaux juxtaposés en se fondant sur les traités internationaux suivants:
 
-- 1. Convention du 1<sup>er</sup> juin 1961 entre la Confédération suisse et la République fédérale d’Allemagne relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route[^183];
-- 2. Convention du 2 septembre 1963 entre la Confédération suisse et la République d’Autriche relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route[^184];
-- 3. Convention du 28 septembre 1960 entre la Suisse et la France relative aux bureaux à contrôles nationaux juxtaposés et aux contrôles en cours de route[^185];
-- 4. Convention du 11 mars 1961 entre la Confédération suisse et la République italienne relative aux bureaux à contrôles nationaux juxtaposés et au contrôle en cours de route[^186].
+- 1. Convention du 1<sup>er</sup> juin 1961 entre la Confédération suisse et la République fédérale d’Allemagne relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route[^184];
+- 2. Convention du 2 septembre 1963 entre la Confédération suisse et la République d’Autriche relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route[^185];
+- 3. Convention du 28 septembre 1960 entre la Suisse et la France relative aux bureaux à contrôles nationaux juxtaposés et aux contrôles en cours de route[^186];
+- 4. Convention du 11 mars 1961 entre la Confédération suisse et la République italienne relative aux bureaux à contrôles nationaux juxtaposés et au contrôle en cours de route[^187].
 
-###### Art. 242a[^187] Dispositions d’exécution (art. 130 LD)
+###### Art. 242a[^188] Dispositions d’exécution (art. 130 LD)
 
 Le DFF est habilité à édicter les dispositions d’exécution de la présente ordonnance.
 
@@ -2765,15 +2771,15 @@ Lorsque des produits agricoles pour lesquels des taux du contingent tarifaire so
 
 ###### Art. 245 Dispositions transitoires relatives au perfectionnement passif de produits agricoles et de produits agricoles de base (art. 132, al. 7, LD)
 
-<sup>1</sup> Sont réputées produits agricoles et produits agricoles de base au sens de l’art. 132, al. 7, LD les denrées se prêtant à la consommation et à la transformation et provenant de la culture de végétaux et de la garde d’animaux de rente, au sens de l’art. 3, al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture[^188], qui sont produites sur le territoire douanier.
+<sup>1</sup> Sont réputées produits agricoles et produits agricoles de base au sens de l’art. 132, al. 7, LD les denrées se prêtant à la consommation et à la transformation et provenant de la culture de végétaux et de la garde d’animaux de rente, au sens de l’art. 3, al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture[^189], qui sont produites sur le territoire douanier.
 
 <sup>2</sup> La Direction générale des douanes soumet pour avis une demande d’octroi d’une autorisation aux organisations et aux services fédéraux concernés si cela est nécessaire pour juger si les conditions visées à l’art. 132, al. 7, LD ou à l’art. 46, al. 2, de la présente ordonnance sont remplies.
 
-###### Art. 246[^189] Disposition transitoire de la modification du 27 juin 2012 pour La Poste suisse et les concessionnaires
+###### Art. 246[^190] Disposition transitoire de la modification du 27 juin 2012 pour La Poste suisse et les concessionnaires
 
-Les envois de la poste aux lettres et les colis acheminés par La Poste suisse dans le cadre du service universel (art. 3 et 4 de la loi du 30 avril 1997 sur la poste[^190]) ou par des opérateurs privés dans le cadre de leur concession peuvent être déclarés selon le droit en vigueur jusqu’au 30 juin 2013.
+Les envois de la poste aux lettres et les colis acheminés par La Poste suisse dans le cadre du service universel (art. 3 et 4 de la loi du 30 avril 1997 sur la poste[^191]) ou par des opérateurs privés dans le cadre de leur concession peuvent être déclarés selon le droit en vigueur jusqu’au 30 juin 2013.
 
-###### Art. 246a[^191] Dispositions transitoires de la modification du 18 novembre 2015
+###### Art. 246a[^192] Dispositions transitoires de la modification du 18 novembre 2015
 
 <sup>1</sup> Les demandes d’octroi du statut d’AEO déposées avant l’entrée en vigueur de la modification du 18 novembre 2015 sont régies par le nouveau droit.
 
@@ -2795,7 +2801,7 @@ Il doit respecter les exigences suivantes au plus tard un an après l’entrée 
 
 ###### Art. 247 Entrée en vigueur
 
-La présente ordonnance entre en vigueur en même temps que la loi du 18 mars 2005 sur les douanes[^192].
+La présente ordonnance entre en vigueur en même temps que la loi du 18 mars 2005 sur les douanes[^193].
 
 Annexe 1
 
@@ -2838,11 +2844,11 @@ Annexe 2
 Sont réputés marchandises sensibles:
 
 - 1. …
-- 2. les animaux et les plantes, leurs parties et les produits obtenus à partir de ces animaux et de ces plantes, au sens de l’art. 1 de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées[^193].
-- 3. le matériel de guerre défini à l’art. 5 de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^194];
-- 4. les armes**,**les accessoires d’armes et les munitions définis à l’art. 4 de la loi fédérale du 20 juin 1997 sur les armes[^195];
+- 2. les animaux et les plantes, leurs parties et les produits obtenus à partir de ces animaux et de ces plantes, au sens de l’art. 1 de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées[^194].
+- 3. le matériel de guerre défini à l’art. 5 de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^195];
+- 4. les armes**,**les accessoires d’armes et les munitions définis à l’art. 4 de la loi fédérale du 20 juin 1997 sur les armes[^196];
 - 5.
-  les marchandises ci-après au sens de la LTaD[^196]:
+  les marchandises ci-après au sens de la LTaD[^197]:
   - – les boissons alcooliques des numéros 2204 à 2208 du tarif
   - – les tabacs manufacturés des numéros 2402 et 2403 du tarif
   - – les billets de banque et les titres du numéro 4907 du tarif
@@ -2855,14 +2861,14 @@ Sont réputés marchandises sensibles:
   - – les meubles des numéros 9401 et 9403 du tarif
   - – les objets d’art, de collection ou d’antiquité des numéros 9701 à 9706 du tarif
 - 6. les marchandises taxées à l’exportation au sens de l’art. 65, al. 2, LD;
-- 7. les articles nucléaires et les déchets radioactifs définis à l’art. 3, let. h et i, de la loi du 21 mars 2003 sur l’énergie nucléaire[^197];
-- 8. les stupéfiants énumérés à l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants[^198];
-- 9. les précurseurs et les autres produits chimiques au sens des art. 1 et 2 de l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs[^199];
-- 10. les médicaments définis à l’art. 4, al. 1, let. a, de la loi du 15 décembre 2000 sur les produits thérapeutiques[^200];
-- 11. les explosifs, les moyens d’allumage, les engins pyrotechniques et la poudre de guerre au sens des art. 5, 6, 7 et 7*a* de la loi du 25 mars 1977 sur les explosifs[^201];
-- 12. les biens visés à l’art. 3 de l’ordonnance du 25 juin 1997 sur le contrôle des biens[^202];
-- 13. les marchandises pour lesquelles le Conseil fédéral a édicté des mesures de coercition conformément à l’art. 184, al. 3, de la Constitution[^203] et à l’art. 2 de la loi du 22 mars 2002 sur les embargos [^204];
-- 14. les biens culturels définis à l’art. 2, al. 1, de la loi fédérale du 20 juin 2003 sur le transfert des biens culturels[^205].
+- 7. les articles nucléaires et les déchets radioactifs définis à l’art. 3, let. h et i, de la loi du 21 mars 2003 sur l’énergie nucléaire[^198];
+- 8. les stupéfiants énumérés à l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants[^199];
+- 9. les précurseurs et les autres produits chimiques au sens des art. 1 et 2 de l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs[^200];
+- 10. les médicaments définis à l’art. 4, al. 1, let. a, de la loi du 15 décembre 2000 sur les produits thérapeutiques[^201];
+- 11. les explosifs, les moyens d’allumage, les engins pyrotechniques et la poudre de guerre au sens des art. 5, 6, 7 et 7*a* de la loi du 25 mars 1977 sur les explosifs[^202];
+- 12. les biens visés à l’art. 3 de l’ordonnance du 25 juin 1997 sur le contrôle des biens[^203];
+- 13. les marchandises pour lesquelles le Conseil fédéral a édicté des mesures de coercition conformément à l’art. 184, al. 3, de la Constitution[^204] et à l’art. 2 de la loi du 22 mars 2002 sur les embargos [^205];
+- 14. les biens culturels définis à l’art. 2, al. 1, de la loi fédérale du 20 juin 2003 sur le transfert des biens culturels[^206].
 
 Annexe 3
 
@@ -2872,24 +2878,24 @@ Annexe 3
 
 Sont abrogés:
 
-- 1. l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes[^206];
-- 2. l’ordonnance du 3 février 1999 relative au dédouanement par transmission électronique des données[^207];
-- 3. les arrêtés du Conseil fédéral des 29 avril 1892[^208], 15 juin 1892[^209] et 3 mars 1911[^210] relatifs à l’exclusion de Samnaun et de Sampuoir de la ligne des douanes;
-- 4. l’arrêté du Conseil fédéral du 21 juillet 1942 déléguant au Département fédéral des finances et des douanes le droit d’assigner à certaines marchandises des taux différentiels[^211];
-- 5. l’ordonnance du 13 janvier 1993 relative à la procédure douanière applicable aux expéditeurs et aux destinataires agréés[^212];
-- 6. l’ordonnance du 17 mai 1995 relative à la procédure douanière applicable aux entrepôts douaniers ouverts[^213];
-- 7. l’ordonnance du 30 janvier 2002 concernant les allégements en matière de redevances dans le trafic des voyageurs[^214];
-- 8. l’ordonnance du 19 juillet 1960 concernant le dédouanement intérimaire de véhicules routiers[^215];
-- 9. l’ordonnance douanière du 6 décembre 1926 pour le trafic des chemins de fer[^216];
-- 10. l’ordonnance douanière du 1<sup>er</sup> novembre 1940 sur le trafic par eau[^217];
-- 11. l’ordonnance douanière du 7 juillet 1950 sur la navigation aérienne[^218];
-- 12. l’ordonnance douanière du 2 février 1972 réglant le trafic postal[^219];
-- 13. l’arrêté du Conseil fédéral du 28 septembre 1962 instituant des allégements douaniers en faveur du lait frais provenant de la zone limitrophe étrangère[^220];
-- 14. l’arrêté du Conseil fédéral du 26 août 1958 concernant l’importation de gaz d’éclairage dans la zone limitrophe suisse[^221];
-- 15. l’arrêté du Conseil fédéral du 21 février 1968 concernant l’entreposage en transit, exempt d’intérêt, de marchandises dans les entrepôts des ports rhénans[^222];
-- 16. l’ordonnance du 9 mai 1990 instituant des simplifications dans les opérations douanières[^223];
-- 17. l’ordonnance du 18 mai 2005 sur la compétence de la Direction générale des douanes dans le domaine de la formation professionnelle supérieure pour le personnel de l’OFDF[^224];
-- 18. l’arrêté du Conseil fédéral du 31 mai 1966 concernant l’exonération des droits d’entrée grevant les carburants pour les aéronefs qui exécutent des vols non professionnels à destination de l’étranger[^225].
+- 1. l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes[^207];
+- 2. l’ordonnance du 3 février 1999 relative au dédouanement par transmission électronique des données[^208];
+- 3. les arrêtés du Conseil fédéral des 29 avril 1892[^209], 15 juin 1892[^210] et 3 mars 1911[^211] relatifs à l’exclusion de Samnaun et de Sampuoir de la ligne des douanes;
+- 4. l’arrêté du Conseil fédéral du 21 juillet 1942 déléguant au Département fédéral des finances et des douanes le droit d’assigner à certaines marchandises des taux différentiels[^212];
+- 5. l’ordonnance du 13 janvier 1993 relative à la procédure douanière applicable aux expéditeurs et aux destinataires agréés[^213];
+- 6. l’ordonnance du 17 mai 1995 relative à la procédure douanière applicable aux entrepôts douaniers ouverts[^214];
+- 7. l’ordonnance du 30 janvier 2002 concernant les allégements en matière de redevances dans le trafic des voyageurs[^215];
+- 8. l’ordonnance du 19 juillet 1960 concernant le dédouanement intérimaire de véhicules routiers[^216];
+- 9. l’ordonnance douanière du 6 décembre 1926 pour le trafic des chemins de fer[^217];
+- 10. l’ordonnance douanière du 1<sup>er</sup> novembre 1940 sur le trafic par eau[^218];
+- 11. l’ordonnance douanière du 7 juillet 1950 sur la navigation aérienne[^219];
+- 12. l’ordonnance douanière du 2 février 1972 réglant le trafic postal[^220];
+- 13. l’arrêté du Conseil fédéral du 28 septembre 1962 instituant des allégements douaniers en faveur du lait frais provenant de la zone limitrophe étrangère[^221];
+- 14. l’arrêté du Conseil fédéral du 26 août 1958 concernant l’importation de gaz d’éclairage dans la zone limitrophe suisse[^222];
+- 15. l’arrêté du Conseil fédéral du 21 février 1968 concernant l’entreposage en transit, exempt d’intérêt, de marchandises dans les entrepôts des ports rhénans[^223];
+- 16. l’ordonnance du 9 mai 1990 instituant des simplifications dans les opérations douanières[^224];
+- 17. l’ordonnance du 18 mai 2005 sur la compétence de la Direction générale des douanes dans le domaine de la formation professionnelle supérieure pour le personnel de l’OFDF[^225];
+- 18. l’arrêté du Conseil fédéral du 31 mai 1966 concernant l’exonération des droits d’entrée grevant les carburants pour les aéronefs qui exécutent des vols non professionnels à destination de l’étranger[^226].
 
 Annexe 4
 
@@ -2899,7 +2905,7 @@ Annexe 4
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^226]
+…[^227]
 
 Annexe 5
 
@@ -2909,12 +2915,12 @@ Annexe 5
 
 | droit suisse | droit liechtensteinois |
 |---|---|
-| art. 662 à 670 du code des obligations[^227] | art. 1048 à 1121 Personen- und Gesellschaftsrecht[^228] |
+| art. 662 à 670 du code des obligations[^228] | art. 1048 à 1121 Personen- und Gesellschaftsrecht[^229] |
 | art. 957 à 963 du code des obligations | art. 1045 à 1062*a* Personen- und Gesellschaftsrecht |
-| ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^229] | art. 5 à 15 Verordnung zum Personen- und Gesellschaftsrecht[^230] |
-| art. 166 et 190 à 193 LP[^231] | art. 6 à 9 Konkursordnung[^232] |
-| art. 293 LP | art. 1 à 3 Nachlassvertragsgesetz[^233] |
-| art. 96 à 98 OD | art. 2*a* Kundmachungsgesetz[^234] en relation avec art. 96 à 98 OD |
+| ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^230] | art. 5 à 15 Verordnung zum Personen- und Gesellschaftsrecht[^231] |
+| art. 166 et 190 à 193 LP[^232] | art. 6 à 9 Konkursordnung[^233] |
+| art. 293 LP | art. 1 à 3 Nachlassvertragsgesetz[^234] |
+| art. 96 à 98 OD | art. 2*a* Kundmachungsgesetz[^235] en relation avec art. 96 à 98 OD |
 
 Annexe 6
 
@@ -2974,201 +2980,202 @@ Annexe 6
 [^34]: RS 916.121.10
 [^35]: Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6265).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
-[^37]: RS 641.611
-[^38]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
-[^39]: Abrogé par le ch. I de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1747).
+[^37]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
+[^38]: RS 641.611
+[^39]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
+[^40]: Abrogé par le ch. I de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 979).
 [^42]: Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1747).
-[^43]: RS 632.10
-[^44]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
-[^45]: RS 632.421.0
-[^46]: RS 632.319
-[^47]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^48]: RS 946.39
-[^49]: Introduit par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^50]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^51]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^52]: RS 632.421.0
-[^53]: RS 632.319
-[^54]: RS 632.911
-[^55]: RS 946.39
-[^56]: RS 632.10
-[^57]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 mai 2012 sur la délivrance des preuves d’origine, en vigueur depuis le 1er juil. 2012 (RO 2012 3477).
-[^58]: Introduit par l’annexe ch. 1 de l’O du 23 mai 2012 sur la délivrance des preuves d’origine, en vigueur depuis le 1er juil. 2012 (RO 2012 3477).
-[^59]: RS 221.431
-[^60]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1747).
+[^44]: RS 632.10
+[^45]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
+[^46]: RS 632.421.0
+[^47]: RS 632.319
+[^48]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^49]: RS 946.39
+[^50]: Introduit par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^51]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^52]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^53]: RS 632.421.0
+[^54]: RS 632.319
+[^55]: RS 632.911
+[^56]: RS 946.39
+[^57]: RS 632.10
+[^58]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 mai 2012 sur la délivrance des preuves d’origine, en vigueur depuis le 1er juil. 2012 (RO 2012 3477).
+[^59]: Introduit par l’annexe ch. 1 de l’O du 23 mai 2012 sur la délivrance des preuves d’origine, en vigueur depuis le 1er juil. 2012 (RO 2012 3477).
+[^60]: RS 221.431
 [^61]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^62]: Introduit par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^63]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^62]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^63]: Introduit par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
 [^64]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
 [^65]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^66]: Introduite par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6233).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^66]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^67]: Introduite par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6233).
 [^68]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^69]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^72]: RS 220
-[^73]: RS 221.431
-[^74]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^75]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^76]: RS 281.1
-[^77]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^73]: RS 220
+[^74]: RS 221.431
+[^75]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^76]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^77]: RS 281.1
 [^78]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^79]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^80]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^81]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^83]: Introduit par le ch. I 1 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^84]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^82]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^84]: Introduit par le ch. I 1 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^85]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^87]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^88]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^89]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^90]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^91]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^92]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^93]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^94]: Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4917).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^96]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^97]: Introduite par le ch. I de l’O du 27 juin 2012 (RO 2012 3837). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^98]: Référence abrogée par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, avec effet au 1er sept. 2014 (RO 2014 2051).
-[^99]: Introduit par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^95]: Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4917).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^97]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^98]: Introduite par le ch. I de l’O du 27 juin 2012 (RO 2012 3837). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^99]: Référence abrogée par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, avec effet au 1er sept. 2014 (RO 2014 2051).
 [^100]: Introduit par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^101]: Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
-[^102]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^104]: RS 0.631.242.04
-[^105]: Abrogés par le ch. I de l’O du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3837).
-[^106]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^101]: Introduit par le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^102]: Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
+[^103]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^105]: RS 0.631.242.04
+[^106]: Abrogés par le ch. I de l’O du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3837).
 [^107]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^108]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^108]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
 [^109]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^110]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^111]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3929).
-[^112]: RS 632.10
-[^113]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^114]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^115]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^111]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^112]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3929).
+[^113]: RS 632.10
+[^114]: Nouvelle teneur selon le ch. I 6 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’AFD, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^115]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^116]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^118]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^117]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^119]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^120]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^121]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^122]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^123]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^124]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^122]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^123]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^124]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^125]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
 [^126]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^127]: RS 0.631.242.04
-[^128]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^129]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^130]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^131]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^132]: RS 611.01
-[^133]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^134]: Actuellement «selon l’art. 34, al. 3».
-[^135]: Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
-[^136]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^137]: RS 170.32
-[^138]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^139]: RS 281.1
-[^140]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^127]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^128]: RS 0.631.242.04
+[^129]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^130]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^131]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^133]: RS 611.01
+[^134]: Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^135]: Actuellement «selon l’art. 34, al. 3».
+[^136]: Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
+[^137]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^138]: RS 170.32
+[^139]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^140]: RS 281.1
 [^141]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^142]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^143]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2443).
-[^144]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^143]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2443).
 [^145]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
 [^146]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^147]: Anciennement art. 221a. Introduit par l’annexe ch. 3 de l’O du 17 fév. 2010 sur l’organisation du DFF, en vigueur depuis le 1er mars 2010 (RO 2010 635).
-[^148]: Introduit par le ch. I 3 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de fedpol d’une part, par des agents de liaison de l’AFD d’autre part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^149]: Abrogé par le ch. I 11 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1erer juin 2022 (RO 2022 301).
-[^150]: Introduit par le ch. I de l’O du 27 juin 2012 (RO 2012 3837). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er août 2016 (RO 2016 2443).
-[^151]: Introduit par l’annexe ch. 3 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-[^152]: RS 361.3
-[^153]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-[^154]: Nouvelle teneur selon l’annexe 2 ch. II 69 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^155]: RS 631.061
-[^156]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-[^157]: Introduite par l’annexe ch. 2 de l’O du 12 nov. 2008 sur l’usage de la contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5475).
-[^158]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
-[^159]: RS 364
-[^160]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
-[^161]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
-[^162]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
+[^147]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^148]: Anciennement art. 221a. Introduit par l’annexe ch. 3 de l’O du 17 fév. 2010 sur l’organisation du DFF, en vigueur depuis le 1er mars 2010 (RO 2010 635).
+[^149]: Introduit par le ch. I 3 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de fedpol d’une part, par des agents de liaison de l’AFD d’autre part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+[^150]: Abrogé par le ch. I 11 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1erer juin 2022 (RO 2022 301).
+[^151]: Introduit par le ch. I de l’O du 27 juin 2012 (RO 2012 3837). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er août 2016 (RO 2016 2443).
+[^152]: Introduit par l’annexe ch. 3 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+[^153]: RS 361.3
+[^154]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+[^155]: Nouvelle teneur selon l’annexe 2 ch. II 69 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^156]: RS 631.061
+[^157]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+[^158]: Introduite par l’annexe ch. 2 de l’O du 12 nov. 2008 sur l’usage de la contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5475).
+[^159]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
+[^160]: RS 364
+[^161]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
+[^162]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
 [^163]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
-[^164]: RS 412.10
-[^165]: RS 313.0
+[^164]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 12).
+[^165]: RS 412.10
 [^166]: RS 313.0
-[^167]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
-[^168]: RS 632.14
-[^169]: Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
-[^170]: RS 313.0
-[^171]: LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (RS 172.010).
-[^172]: RS 0.631.122
-[^173]: RS 0.631.20
-[^174]: RS 0.631.24
-[^175]: RS 0.631.244.57
-[^176]: RS 0.631.250.112
-[^177]: RS 0.631.251.4
-[^178]: RS 0.631.251.7
-[^179]: RS 0.631.252.512
-[^180]: RS 0.631.252.52
-[^181]: RS 0.631.21
-[^182]: RS 172.010
-[^183]: RS 0.631.252.913.690
-[^184]: RS 0.631.252.916.320
-[^185]: RS 0.631.252.934.95
-[^186]: RS 0.631.252.945.460
-[^187]: Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
-[^188]: RS 910.1
-[^189]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645. RO 2012 4993 annexe ch. I]. Voir actuellement la LF du 17 déc. 2010 (RS 783.0).
-[^190]: RS 783.0
-[^191]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
-[^192]: En vigueur depuis le 1er mai 2007.
-[^193]: RS 453.0
-[^194]: RS 514.51
-[^195]: RS 514.54
-[^196]: RS 632.10
-[^197]: RS 732.1
-[^198]: RS 812.121
-[^199]: [RO 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. RO 2011 2561 art. 86]. Voir actuellement l’O du 25 mai 2011 sur le contrôle des stupéfiants (RS 812.121.1).
-[^200]: RS 812.21
-[^201]: RS 941.41
-[^202]: RS 946.202.1
-[^203]: RS 101
-[^204]: RS 946.231
-[^205]: RS 444.1
-[^206]: [RS 6 517; RO 1957 1016; 1960 272; 1961 1200; 1965 923; 1972 160; 1973 650; 1974 1949; 1976 2086; 1993 1054; 1995 1818; 1997 1630, 2779 ch. II 35; 1999 704 ch. II 15; 2001 267 art. 33 ch. 3; 2002 326, 328 annexe 2 ch. 1]
-[^207]: [RO 1999 1300]
-[^208]: Non publié dans le RO.
+[^167]: RS 313.0
+[^168]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3837).
+[^169]: RS 632.14
+[^170]: Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
+[^171]: RS 313.0
+[^172]: LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (RS 172.010).
+[^173]: RS 0.631.122
+[^174]: RS 0.631.20
+[^175]: RS 0.631.24
+[^176]: RS 0.631.244.57
+[^177]: RS 0.631.250.112
+[^178]: RS 0.631.251.4
+[^179]: RS 0.631.251.7
+[^180]: RS 0.631.252.512
+[^181]: RS 0.631.252.52
+[^182]: RS 0.631.21
+[^183]: RS 172.010
+[^184]: RS 0.631.252.913.690
+[^185]: RS 0.631.252.916.320
+[^186]: RS 0.631.252.934.95
+[^187]: RS 0.631.252.945.460
+[^188]: Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1661).
+[^189]: RS 910.1
+[^190]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645. RO 2012 4993 annexe ch. I]. Voir actuellement la LF du 17 déc. 2010 (RS 783.0).
+[^191]: RS 783.0
+[^192]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4917).
+[^193]: En vigueur depuis le 1er mai 2007.
+[^194]: RS 453.0
+[^195]: RS 514.51
+[^196]: RS 514.54
+[^197]: RS 632.10
+[^198]: RS 732.1
+[^199]: RS 812.121
+[^200]: [RO 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. RO 2011 2561 art. 86]. Voir actuellement l’O du 25 mai 2011 sur le contrôle des stupéfiants (RS 812.121.1).
+[^201]: RS 812.21
+[^202]: RS 941.41
+[^203]: RS 946.202.1
+[^204]: RS 101
+[^205]: RS 946.231
+[^206]: RS 444.1
+[^207]: [RS 6 517; RO 1957 1016; 1960 272; 1961 1200; 1965 923; 1972 160; 1973 650; 1974 1949; 1976 2086; 1993 1054; 1995 1818; 1997 1630, 2779 ch. II 35; 1999 704 ch. II 15; 2001 267 art. 33 ch. 3; 2002 326, 328 annexe 2 ch. 1]
+[^208]: [RO 1999 1300]
 [^209]: Non publié dans le RO.
 [^210]: Non publié dans le RO.
-[^211]: [RS 6 610; RO 1951 970 art. 4]
-[^212]: [RO 1993 393]
-[^213]: [RO 1995 1821]
-[^214]: [RO 2002 328]
-[^215]: [RO 1960 961, 2002 1365]
-[^216]: [RS 6 640; RO 1972 889; 1978 1913; 1999 704 ch. II 16]
-[^217]: [RS 6 684; RO 1951 970 art. 3, 4; 1965 1260]
-[^218]: [RO 1950 647; 1951 970 art. 3; 1961 332; 1990 1645; 1998 1533]
-[^219]: [RO 1972 341; 1981 621; 1997 2779 ch. II 36; 2002 1366]
-[^220]: [RO 1962 1153]
-[^221]: [RO 1958 615]
-[^222]: [RO 1968 378]
-[^223]: [RO 1990 846]
-[^224]: [RO 2005 2205]
-[^225]: [RO 1966 781; 1987 2367]
-[^226]: Les mod. peuvent être consultées au RO 2007 1469.
-[^227]: RS 220
-[^228]: LR 216.0
-[^229]: RS 221.431
-[^230]: LR 216.01
-[^231]: RS 281.1
-[^232]: LR 282.0
-[^233]: LR 284.0
-[^234]: LR 170.550
+[^211]: Non publié dans le RO.
+[^212]: [RS 6 610; RO 1951 970 art. 4]
+[^213]: [RO 1993 393]
+[^214]: [RO 1995 1821]
+[^215]: [RO 2002 328]
+[^216]: [RO 1960 961, 2002 1365]
+[^217]: [RS 6 640; RO 1972 889; 1978 1913; 1999 704 ch. II 16]
+[^218]: [RS 6 684; RO 1951 970 art. 3, 4; 1965 1260]
+[^219]: [RO 1950 647; 1951 970 art. 3; 1961 332; 1990 1645; 1998 1533]
+[^220]: [RO 1972 341; 1981 621; 1997 2779 ch. II 36; 2002 1366]
+[^221]: [RO 1962 1153]
+[^222]: [RO 1958 615]
+[^223]: [RO 1968 378]
+[^224]: [RO 1990 846]
+[^225]: [RO 2005 2205]
+[^226]: [RO 1966 781; 1987 2367]
+[^227]: Les mod. peuvent être consultées au RO 2007 1469.
+[^228]: RS 220
+[^229]: LR 216.0
+[^230]: RS 221.431
+[^231]: LR 216.01
+[^232]: RS 281.1
+[^233]: LR 282.0
+[^234]: LR 284.0
+[^235]: LR 170.550
