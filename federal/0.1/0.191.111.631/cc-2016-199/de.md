@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Abkommen vom 3. Dezember 2015 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Österreich über die Zusammenarbeit in konsularischen Angelegenheiten (mit Anhängen)"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2016-199-20220901-de-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2016-199-20241001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 3. Dezember 2015
 
 In Kraft getreten durch Notenaustausch am 1. April 2016
 
-(Stand am 1. September 2022)
+(Stand am 1. Oktober 2024)
 
 Der Schweizerische Bundesrat, <br>vertreten durch den Vorsteher des Eidgenössischen Departements für auswärtige Angelegenheiten, <br>und <br>die Regierung der Republik Österreich, <br>vertreten durch den Bundesminister für Europa, Integration und Äusseres,
 
@@ -222,18 +222,19 @@ Anhang II
 
 |  | Vertretung durch Botschaft | Vertretung durch HK | Ad-hoc/Notfall Vertretung |
 |---|---|---|---|
-| Europa |  | Kreta (Griechenland) Parikia (Griechenland) Volos (Griechenland) | Kischinau (Moldau) |
-| Afrika |  | Banjul (Gambia) São Tomé <br>(São Tomé und Príncipe) |  |
+| Europa |  | Kreta (Griechenland)<br>Parikia (Griechenland)<br>Volos (Griechenland)<br>Patras (Griechenland)<br>Trondheim (Norwegen)<br>Czernowitz (Ukraine) | Kischinau (Moldau) |
+| Afrika |  | São Tomé <br>(São Tomé und Príncipe) |  |
 | Amerika |  | Scarborough (Tobago) |  |
 
 ## B) Übernahme durch die Schweiz
 
 |  | Vertretung durch Botschaft | Vertretung durch HK | Ad-hoc/Notfall Vertretung |
 |---|---|---|---|
-| Afrika |  | Bissau (Guinea-Bissau) Freetown (Sierra Leone) Monrovia (Liberia) Douala (Kamerun) | Praia (Kapverden) |
-| Amerika |  |  | San José (Costa Rica) Port of Spain (Trinidad) Maracaibo (Venezuela) Caracas (Venezuela) |
+| Europa |  |  | Dijon (Frankreich) |
+| Afrika |  | Bissau (Guinea-Bissau)<br>Monrovia (Liberia)<br>Douala (Kamerun) | Praia (Kapverden) |
+| Amerika |  |  | San José (Costa Rica)<br>Port of Spain (Trinidad)<br>Maracaibo (Venezuela)<br>Caracas (Venezuela) |
 | Asien |  |  | Bali (Indonesien) |
-| Ozeanien |  | Apia (Samoa) Papeete (Tahiti) Suva (Fidschi) | Wellington (Neuseeland) |
+| Ozeanien |  | Apia (Samoa)<br>Papeete (Tahiti)<br>Suva (Fidschi) | Wellington (Neuseeland) |
 
 [^1]: SR 0.191.02
 [^2]: AS 1980 593
