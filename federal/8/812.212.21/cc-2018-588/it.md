@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20240101-it-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti
 
 (OM)
 
-del 21 settembre 2018 (Stato 1° gennaio 2024)
+del 21 settembre 2018 (Stato 1° ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -960,7 +960,7 @@ Swissmedic può specificare i requisiti tecnici e i dettagli necessari all’ese
 
 <sup>3</sup> Per l’esecuzione di disposizioni relative a medicamenti contenenti OGM, la collaborazione è retta dall’ordinanza del 10 settembre 2008[^42] sull’emissione deliberata nell’ambiente.
 
-**Art. 82**[^43]Comunicazione di dati
+###### Art. 82[^43] Comunicazione di dati
 
 <sup>1</sup>
 
@@ -1109,8 +1109,7 @@ Un rapporto sui risultati di una sperimentazione clinica deve contenere almeno i
 
 - a. nome dell’azienda / nome dello sponsor;
 - b. nome del preparato, compresi dosaggio e forma farmaceutica;
-- c. nel caso di omologazioni svizzere: la data di omologazione
-- e il/i numero/i di omologazione;
+- c. nel caso di omologazioni svizzere: la data di omologazione e il/i numero/i di omologazione;
 - d. nome del principio attivo;
 - e. numero della sperimentazione / numero di protocollo / numero EudraCT;
 - f. titolo della sperimentazione conformemente all’ultima versione del protocollo, incluse tutte le modifiche e una breve descrizione;
@@ -1197,7 +1196,7 @@ I seguenti atti normativi sono modificati come segue:
 [^43]: Nuovo testo giusta il n. III dell’O del 22 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 570).
 [^44]: RS 832.10
 [^45]: Nel tenore della RU 2004 4037.
-[^46]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/230 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^46]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/426 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^47]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch
 [^48]: Regolamento di esecuzione (UE) 2021/1281 della Commissione del 2 agosto 2021 recante modalità di applicazione del regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio per quanto riguarda la buona pratica di farmacovigilanza e il formato, il contenuto e la sintesi del fascicolo di riferimento del sistema di farmacovigilanza per i medicinali veterinari, versione della GU L 279 del 3.8.2021, pag. 15.
 [^49]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch
