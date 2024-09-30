@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/118"
 title: "Bundesgesetz vom 29. September 2023 über die Entlastung der Unternehmen von Regulierungskosten (Unternehmensentlastungsgesetz, UEG)"
 short: "UEG"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/118/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2024-118-20240401-de-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/118/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2024-118-20241001-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die Entlastung der Unternehmen von Regulierungskosten
 
 (Unternehmensentlastungsgesetz, UEG)
 
-vom 29. September 2023 (Stand am 1. April 2024)
+vom 29. September 2023 (Stand am 1. Oktober 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,23 +23,98 @@ gestützt auf Artikel 173 Absatz 2 der Bundesverfassung[^1], <br>nach Einsicht i
 
 beschliesst:
 
-# 1. Abschnitt: …
+# 1. Abschnitt: Regulierungsgrundsätze
 
-###### Art. 1–3[^3]
+###### Art. 1 Rechtsetzung
 
-# 2. Abschnitt: …
+Der Bund wirkt bei seinen rechtsetzenden Erlassen darauf hin, dass die Regulierung volkswirtschaftlich effizient ist und die Unternehmen wenig belastet. Er beachtet dabei insbesondere die folgenden Grundsätze:
 
-###### Art. 4 und 5[^4]
+- a. Es wird diejenige Regulierungsvariante mit dem besten Kosten-Nutzen-Verhältnis für die Volkswirtschaft gewählt.
+- b. Die Belastung von Unternehmen durch Regulierungskosten wird frühzeitig im Rechtsetzungsprozess analysiert und transparent ausgewiesen.
+- c. Kleine und mittlere Unternehmen werden nicht übermässig belastet.
+- d. Die Regulierungen werden innovationsfreundlich und technologieneutral ausgestaltet.
+- e. Die Regulierungen werden wettbewerbsneutral ausgestaltet; tatsächliche oder potenzielle Wettbewerbsverzerrungen zwischen Unternehmen werden vermieden.
+- f. Die Erlasse werden sachgerecht, klar und bürgerfreundlich formuliert.
 
-# 3. Abschnitt: …
+###### Art. 2 Vollzug
 
-###### Art. 6–8[^5]
+Der Bund gestaltet den Vollzug seiner rechtsetzenden Erlasse so aus, dass die Unternehmen administrativ möglichst wenig belastet werden. Er beachtet dabei insbesondere die folgenden Grundsätze:
+
+- a. Die Anzahl der Stellen, an die sich die Unternehmen wenden müssen, wird möglichst gering gehalten.
+- b. Die Regelungen werden den Unternehmen in einer sachgerechten, klaren und bürgerfreundlichen Form vermittelt.
+- c. Erstinstanzliche wirtschaftsrechtliche Verfahren werden schnell und einfach durchgeführt; die Verfahrensdauer wird durch Ordnungsfristen beschränkt.
+- d. Bei den Behördenkontakten werden die Möglichkeiten elektronischer Mittel vollumfänglich genutzt.
+- e. Formulare werden einheitlich und einfach ausgestaltet.
+- f. Unternehmen werden risikobasiert kontrolliert.
+
+###### Art. 3 Überprüfung
+
+<sup>1</sup> Das geltende Recht und sein Vollzug werden regelmässig auf Möglichkeiten der Entlastung der Unternehmen von Regulierungskosten überprüft.
+
+<sup>2</sup> Bei Überprüfungen des geltenden Rechts wird auch dessen Wirtschaftlichkeit berücksichtigt.
+
+# 2. Abschnitt: Ausarbeitung von Erlassen
+
+###### Art. 4 Prüfpflichten
+
+<sup>1</sup>
+
+Die verantwortlichen Einheiten der Bundesverwaltung prüfen bei der Ausarbeitung von rechtsetzenden Erlassen des Bundes, ob:
+
+- a. für die kleinen und mittleren Unternehmen vereinfachte oder kostengünstigere Regelungen vorgesehen werden können;
+- b. höhere regulatorische Anforderungen als bei vergleichbaren Regulierungen im Ausland vermieden werden können;
+- c. der Vollzug der Regulierungen mit elektronischen Mitteln vereinfacht werden kann;
+- d. die betroffenen Unternehmen durch die Aufhebung von Regulierungen im gleichen Bereich entlastet werden können.
+
+<sup>2</sup> Die Ergebnisse dieser Prüfungen sind im erläuternden Bericht zur Vernehmlassung und in der Botschaft des Bundesrates festzuhalten. Werden in Absatz 1 genannte Möglichkeiten zur Entlastung der Unternehmen nicht genutzt, so ist dies im Bericht und in der Botschaft zu begründen.
+
+###### Art. 5 Regulierungskostenschätzung
+
+<sup>1</sup> Die verantwortlichen Einheiten der Bundesverwaltung schätzen bei der Ausarbeitung von rechtsetzenden Erlassen des Bundes die einmaligen und wiederkehrenden Kosten, die den Unternehmen als Folge der Auferlegung von Handlungs-, Duldungs- oder Unterlassungspflichten entstehen. Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung stellt die methodischen Grundlagen zur Verfügung.
+
+<sup>2</sup> Die geschätzten Kosten werden im Antrag an den Bundesrat, im erläuternden Bericht zur Vernehmlassung und in der Botschaft des Bundesrates ausgewiesen. Sie werden soweit möglich dem erwarteten Nutzen der Regulierung gegenübergestellt.
+
+<sup>3</sup> Die geschätzten Kosten werden soweit möglich in Zahlen dargestellt. Wenn dies nicht möglich ist, so müssen die Gründe dafür angegeben und die betreffenden Kosten beschrieben werden.
+
+<sup>4</sup> Die verantwortlichen Einheiten aktualisieren die Ergebnisse der Regulierungskostenschätzung im Verlauf des Rechtsetzungsprozesses. Sie melden die Ergebnisse der Aktualisierungen der Stelle, die für das Monitoring der Belastung durch Regulierungskosten verantwortlich ist.
+
+# 3. Abschnitt: Monitoring und Bereichsstudien
+
+###### Art. 6 Monitoring der Belastung durch Regulierungskosten
+
+<sup>1</sup> Der Bundesrat überwacht die Entwicklung der Belastung von Unternehmen durch Regulierungskosten.
+
+<sup>2</sup> Er bezeichnet die für das Monitoring verantwortliche Stelle.
+
+###### Art. 7 Bereichsstudien
+
+<sup>1</sup> Der Bundesrat bezeichnet in seinen Jahreszielen drei bis fünf Regulierungsbereiche, die im Rahmen einer externen Studie daraufhin überprüft werden, ob sie Entlastungspotenzial für Unternehmen aufweisen (Bereichsstudie).
+
+<sup>2</sup> Die Departemente schlagen dem Bundesrat jährlich mindestens einen Regulierungsbereich, für den sie zuständig sind, für eine Bereichsstudie vor.
+
+<sup>3</sup> Die Kantone und die gesamtschweizerischen Wirtschaftsdachverbände können dem Bundesrat Regulierungsbereiche vorschlagen, die überprüft werden sollen.
+
+<sup>4</sup> Die Bereichsstudien zeigen mögliche Verbesserungsmassnahmen und deren volkswirtschaftliche Auswirkungen auf. Sie werden veröffentlicht.
+
+<sup>5</sup> Die Departemente legen die Ergebnisse der Bereichsstudien dem Bundesrat vor und stellen ihm Antrag über das weitere Vorgehen.
+
+###### Art. 8 Berichterstattung
+
+<sup>1</sup> Der Bundesrat unterbreitet der Bundesversammlung alle vier Jahre einen Bericht zur Entlastung der Unternehmen von Regulierungskosten.
+
+<sup>2</sup>
+
+Der Bericht des Bundesrates enthält:
+
+- a. die Ergebnisse des Monitorings der Belastung von Unternehmen durch Regulierungskosten;
+- b. die Entlastungsvorschläge aus den durchgeführten Bereichsstudien;
+- c. eine Zusammenfassung der Massnahmen des Bundesrates zur Entlastung von Unternehmen von Regulierungskosten.
 
 # 4. Abschnitt: Elektronische Plattform zur Erbringung von Behördenleistungen
 
 ###### Art. 9 Zweck
 
-<sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO) betreibt eine zentrale elektronische Plattform zur erleichterten Erbringung von Behördenleistungen für Unternehmen und andere UID-Einheiten nach dem Bundesgesetz vom 18. Juni 2010[^6] über die Unternehmens-Identifikationsnummer.
+<sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO) betreibt eine zentrale elektronische Plattform zur erleichterten Erbringung von Behördenleistungen für Unternehmen und andere UID-Einheiten nach dem Bundesgesetz vom 18. Juni 2010[^3] über die Unternehmens-Identifikationsnummer.
 
 <sup>2</sup> Es kann die Plattform auch für Einzelpersonen öffnen, soweit die ihnen angebotenen Behördenleistungen mit denjenigen für Unternehmen und andere UID-Einheiten vergleichbar sind.
 
@@ -57,7 +132,7 @@ Sie bietet den Benutzerinnen und Benutzern die folgenden Möglichkeiten, soweit 
 
 <sup>3</sup> Sie stellt den Behörden Schnittstellen für die Anbindung ihrer Systeme zur Verfügung.
 
-###### Art. 11[^7]
+###### Art. 11[^4]
 
 ###### Art. 12 Verwendung zum Vollzug von kantonalem Recht
 
@@ -107,7 +182,7 @@ Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung regelt di
 
 ###### Art. 18 Öffentlichkeitsprinzip
 
-<sup>1</sup> Die auf der Plattform gespeicherten Daten gelten nicht als amtliche Dokumente des SECO im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^8].
+<sup>1</sup> Die auf der Plattform gespeicherten Daten gelten nicht als amtliche Dokumente des SECO im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^5].
 
 <sup>2</sup> Dokumente an oder von Behörden, die über die Plattform übermittelt werden, gelten als amtliche Dokumente der betreffenden Behörden.
 
@@ -123,7 +198,9 @@ Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung regelt di
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-###### Art. 21[^9]
+###### Art. 21 Änderung eines anderen Erlasses
+
+…[^6]
 
 ###### Art. 22 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -131,18 +208,15 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-<sup>3</sup> …[^10]
+<sup>3</sup> Der 3. Abschnitt (Art. 6–8) gilt während zehn Jahren ab Inkrafttreten.[^7]
 
-Datum des Inkrafttretens:[^11] Art. 9, 10, 12–20 und 22 Abs. 1 und 2: 1. April 2024 <br>Art. 1–8, 21 und 22 Abs. 3: 1. Okober 2024 <br>Art. 11: zu einem späteren Zeitpunkt
+Datum des Inkrafttretens:[^8] <br>Art. 9, 10, 12–20 und 22 Abs. 1 und 2: 1. April 2024 <br>Art. 1–8, 21 und 22 Abs. 3: 1. Oktober 2024 <br>Art. 11: zu einem späteren Zeitpunkt
 
 [^1]: SR 101
 [^2]: BBl 2023 166
-[^3]: Treten am 1. Okt. 2024 in Kraft.
-[^4]: Treten am 1. Okt. 2024 in Kraft.
-[^5]: Treten am 1. Okt. 2024 in Kraft.
-[^6]: SR 431.03
-[^7]: Tritt zu einem späteren Zeitpunkt in Kraft.
-[^8]: SR 152.3
-[^9]: Tritt am 1. Okt. 2024 in Kraft.
-[^10]: Tritt am 1. Okt. 2024 in Kraft.
-[^11]: BRB vom 15. März 2024
+[^3]: SR 431.03
+[^4]: Tritt zu einem späteren Zeitpunkt in Kraft.
+[^5]: SR 152.3
+[^6]: Die Änderung kann unter AS 2024 118 konsultiert werden.
+[^7]: Bis zum 30. Sept. 2034.
+[^8]: BRB vom 15. März 2024

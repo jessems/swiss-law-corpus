@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/118"
 title: "Loi fédérale du 29 septembre 2023 sur l’allégement des coûts de la réglementation pour les entreprises (LACRE)"
 short: "LACRE"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/118/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2024-118-20240401-fr-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/118/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2024-118-20241001-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur l’allégement des coûts de la réglementation pour les 
 
 (LACRE)
 
-du 29 septembre 2023 (État le 1<sup>er</sup> avril 2024)
+du 29 septembre 2023 (État le 1<sup>er</sup> octobre 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,23 +23,98 @@ vu l’art. 173, al. 2, de la Constitution[^1],<br>vu le message du Conseil féd
 
 arrête:
 
-# Section 1 …
+# Section 1 Principes de bonne réglementation
 
-###### Art. 1 à 3[^3]
+###### Art. 1 Législation
 
-# Section 2 …
+La Confédération veille à ce que les actes normatifs fédéraux soient efficients sous l’angle économique et entraînent une faible charge pour les entreprises. Elle respecte notamment les principes suivants:
 
-###### Art. 4 et 5[^4]
+- a. retenir l’option qui offre le meilleur rapport coût-utilité pour l’économie dans son ensemble;
+- b. analyser de manière transparente, à un stade précoce du processus législatif, les coûts de la réglementation pesant sur les entreprises (charge réglementaire);
+- c. ne pas faire peser une charge disproportionnée sur les petites et moyennes entreprises;
+- d. concevoir une réglementation qui soit favorable à l’innovation et technologiquement neutre;
+- e. concevoir une réglementation qui soit neutre du point de vue de la concurrence et évite les distorsions, effectives ou potentielles;
+- f. formuler les actes de façon adéquate, claire et compréhensible.
 
-# Section 3 …
+###### Art. 2 Exécution
 
-###### Art. 6 à 8[^5]
+La Confédération conçoit l’exécution des actes normatifs fédéraux de façon à limiter le plus possible la charge administrative pour les entreprises. Elle respecte notamment les principes suivants:
+
+- a. limiter autant que possible le nombre d’interlocuteurs auxquels les entreprises doivent s’adresser;
+- b. communiquer aux entreprises les règles applicables de façon adéquate, claire et compréhensible;
+- c. exécuter simplement et rapidement les procédures de première instance de droit de l’économie et limiter leur durée au moyen de délais d’ordre;
+- d. exploiter pleinement les possibilités qu’offrent les moyens électroniques dans les interactions avec les autorités;
+- e. concevoir des formulaires simples et uniformes;
+- f. contrôler les entreprises en fonction des risques.
+
+###### Art. 3 Évaluation
+
+<sup>1</sup> Le droit en vigueur et son exécution sont régulièrement évalués en vue d’identifier les possibilités d’alléger les coûts de la réglementation pour les entreprises.
+
+<sup>2</sup> L’évaluation du droit en vigueur doit tenir compte de son caractère économique.
+
+# Section 2 Élaboration des actes
+
+###### Art. 4 Vérifications préalables
+
+<sup>1</sup>
+
+Les unités responsables de l’administration fédérale vérifient lors de l’élaboration des actes normatifs fédéraux:
+
+- a. si les petites et moyennes entreprises peuvent être soumises à des règles simplifiées ou engendrant moins de coûts;
+- b. si la réglementation n’impose pas des exigences plus élevées aux entreprises que les réglementations étrangères comparables;
+- c. si des moyens électroniques peuvent simplifier l’exécution de la réglementation;
+- d. si l’abrogation d’autres réglementations dans le même domaine peut alléger la charge réglementaire.
+
+<sup>2</sup> Les résultats de ces vérifications sont présentés dans le rapport explicatif destiné à la consultation et dans le message du Conseil fédéral. Si les possibilités d’allégement de la charge réglementaire visées à l’al. 1 ne sont pas exploitées, le rapport explicatif et le message doivent le justifier.
+
+###### Art. 5 Estimation des coûts de la réglementation
+
+<sup>1</sup> Lors de l’élaboration des actes normatifs fédéraux, les unités responsables de l’administration fédérale estiment les coûts uniques et les coûts récurrents que les entreprises devront assumer parce qu’elles seront contraintes à agir, à tolérer une action ou à s’abstenir d’une action. Le Département fédéral de l’économie, de la formation et de la recherche fournit les bases méthodologiques utiles.
+
+<sup>2</sup> Les unités responsables de l’administration fédérale présentent les coûts estimés dans la proposition au Conseil fédéral, dans le rapport explicatif destiné à la consultation et dans le message du Conseil fédéral. Dans la mesure du possible, elles mettent les coûts en relation avec l’utilité attendue de la réglementation.
+
+<sup>3</sup> Elles chiffrent autant que possible les coûts estimés. Si cela n’est pas possible, elles doivent en indiquer les raisons et décrire les coûts concernés.
+
+<sup>4</sup> Elles mettent à jour les résultats de l’estimation au cours du processus législatif. Elles informent l’unité responsable du suivi de la charge réglementaire des résultats de ces mises à jour.
+
+# Section 3 Suivi et études sectorielles
+
+###### Art. 6 Suivi de la charge réglementaire
+
+<sup>1</sup> Le Conseil fédéral suit l’évolution de la charge réglementaire.
+
+<sup>2</sup> Il désigne l’unité responsable du suivi.
+
+###### Art. 7 Études sectorielles
+
+<sup>1</sup> Le Conseil fédéral désigne dans ses objectifs annuels trois à cinq domaines qui sont soumis à une évaluation externe en vue de déterminer le potentiel d’allégement des coûts de la réglementation pour les entreprises (étude sectorielle).
+
+<sup>2</sup> Les départements proposent chaque année au Conseil fédéral au moins un domaine relevant de leur compétence pour une étude sectorielle.
+
+<sup>3</sup> Les cantons et les associations faîtières de l’économie qui œuvrent au niveau national peuvent aussi faire des propositions au Conseil fédéral.
+
+<sup>4</sup> Les études sectorielles présentent les améliorations possibles et leurs conséquences pour l’économie dans son ensemble. Elles sont publiées.
+
+<sup>5</sup> Les départements soumettent les résultats des études sectorielles au Conseil fédéral et lui font une proposition sur les suites à donner.
+
+###### Art. 8 Rapport
+
+<sup>1</sup> Le Conseil fédéral remet tous les quatre ans à l’Assemblée fédérale un rapport sur l’allégement des coûts de la réglementation pour les entreprises.
+
+<sup>2</sup>
+
+Le rapport contient:
+
+- a. les résultats du suivi de la charge réglementaire;
+- b. les propositions d’allégement formulées dans les études sectorielles;
+- c. une synthèse des mesures prises par le Conseil fédéral en matière d’allégement des coûts de la réglementation pour les entreprises.
 
 # Section 4 Guichet virtuel pour les prestations administratives
 
 ###### Art. 9 But
 
-<sup>1</sup> Le Secrétariat d’État à l’économie (SECO) exploite un guichet virtuel central permettant aux entreprises et autres entités IDE au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^6] un accès facilité aux prestations administratives.
+<sup>1</sup> Le Secrétariat d’État à l’économie (SECO) exploite un guichet virtuel central permettant aux entreprises et autres entités IDE au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^3] un accès facilité aux prestations administratives.
 
 <sup>2</sup> Il peut ouvrir le guichet aux particuliers si les prestations administratives qui leur sont proposées sont comparables à celles destinées aux entreprises et autres entités IDE.
 
@@ -57,7 +132,7 @@ Il offre aux utilisateurs les possibilités suivantes, pour autant que le droit 
 
 <sup>3</sup> Il met à la disposition des autorités des interfaces leur permettant d’y raccorder leurs systèmes.
 
-###### Art. 11[^7]
+###### Art. 11[^4]
 
 ###### Art. 12 Utilisation dans l’exécution du droit cantonal
 
@@ -107,7 +182,7 @@ Le Département fédéral de l’économie, de la formation et de la recherche �
 
 ###### Art. 18 Principe de la transparence
 
-<sup>1</sup> Les données enregistrées via le guichet ne sont pas considérées comme des documents officiels du SECO au sens de la loi du 17 décembre 2004 sur la transparence[^8].
+<sup>1</sup> Les données enregistrées via le guichet ne sont pas considérées comme des documents officiels du SECO au sens de la loi du 17 décembre 2004 sur la transparence[^5].
 
 <sup>2</sup> Les documents transmis aux autorités ou par les autorités via le guichet sont considérés comme des documents officiels des autorités concernées.
 
@@ -123,7 +198,9 @@ Le Département fédéral de l’économie, de la formation et de la recherche �
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-###### Art. 21[^9]
+###### Art. 21 Modification d’un autre acte
+
+…[^6]
 
 ###### Art. 22 Référendum, entrée en vigueur et durée de validité
 
@@ -131,18 +208,15 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-<sup>3</sup> …[^10]
+<sup>3</sup> La section 3 (art. 6 à 8) a effet pendant dix ans à compter de l’entrée en vigueur.[^7]
 
-Date de l’entrée en vigueur[^11]: <br>Art. 9, 10, 12 à 20 et 22, al. 1 et 2: 1<sup>er</sup> avril 2024<br>Art. 1 à 8, 21 et 22, al. 3: 1<sup>er</sup> octobre 2024<br>Art. 11: entre en vigueur ultérieurement
+Date de l’entrée en vigueur[^8]: <br>Art. 9, 10, 12 à 20 et 22, al. 1 et 2: 1<sup>er</sup> avril 2024<br>Art. 1 à 8, 21 et 22, al. 3: 1<sup>er</sup> octobre 2024<br>Art. 11: entre en vigueur ultérieurement
 
 [^1]: RS 101
 [^2]: FF 2023 166
-[^3]: Entrent en vigueur le 1er oct. 2024.
-[^4]: Entrent en vigueur le 1er oct. 2024.
-[^5]: Entrent en vigueur le 1er oct. 2024.
-[^6]: RS 431.03
-[^7]: Entre en vigueur ultérieurement.
-[^8]: RS 152.3
-[^9]: Entre en vigueur le 1er oct. 2024.
-[^10]: Entre en vigueur le 1er oct. 2024.
-[^11]: ACF du 15 mars 2024
+[^3]: RS 431.03
+[^4]: Entre en vigueur ultérieurement.
+[^5]: RS 152.3
+[^6]: La mod. peut être consultée au RO 2024 118.
+[^7]: En vigueur jusqu’au 30 sept. 2034.
+[^8]: ACF du 15 mars 2024
