@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/296"
 title: "Verordnung des EJPD vom 22. April 2011 über Abgasmessmittel für Feuerungsanlagen (VAMF)"
 short: "VAMF"
 lang: "de"
-version: "2019-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20190315/de/xml/fedlex-data-admin-ch-eli-cc-2011-296-20190315-de-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2011-296-20241001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über Abgasmessmittel für Feuerungsanlagen
 
 (VAMF)
 
-vom 22. April 2011 (Stand am 15. März 2019)
+vom 22. April 2011 (Stand am 1. Oktober 2024)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -39,7 +39,7 @@ Diese Verordnung regelt:
 Dieser Verordnung unterstehen Messmittel, die für Emissionsmessungen und ‑kontrollen nach Artikel 13 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^3] (LRV) verwendet werden bei:
 
 - a. Öl- und Gasfeuerungen mit einer Feuerungswärmeleistung bis 1 MW;
-- b. Holz- und Kohlefeuerungen[^4] mit einer Feuerungswärmeleistung bis 70 kW.
+- b.[^4] Holz- und Kohlefeuerungen mit einer Feuerungswärmeleistung bis 500 kW.
 
 ###### Art. 3 Begriffe
 
@@ -87,7 +87,7 @@ Abgasmessmittel für Öl- und Gasfeuerungen müssen folgenden Verfahren zur Erha
 
 <sup>2</sup> Das METAS kann die Fristen für einzelne Bauarten bestimmter Herstellerinnen verlängern oder verkürzen, wenn die messtechnischen Eigenschaften der verwendeten Messmittel dies erlauben oder verlangen.
 
-# 3. Abschnitt: Abgasmessmittel für Holz- und Kohlefeuerungen
+# 3. Abschnitt: Abgasmessmittel für Holz- und Kohlefeuerungen[^11]
 
 ###### Art. 7 Grundlegende Anforderungen
 
@@ -117,7 +117,7 @@ Abgasmessmittel für Holz- und Kohlefeuerungen müssen folgenden Verfahren zur E
 
 <sup>2</sup> Abgasmessmittel für Öl- und Gasfeuerungen, die nach bisherigem Recht in Verkehr gebracht wurden, können unbefristet gemäss den Anforderungen und Eichfehlergrenzen nach bisherigem Recht nachgeeicht werden.
 
-###### Art. 10a[^11] Übergangsbestimmung zur Änderung vom 13. Februar 2019
+###### Art. 10a[^12] Übergangsbestimmung zur Änderung vom 13. Februar 2019
 
 Die vor Inkrafttreten dieser Änderung zugelassenen Abgasmessmittel für Holzfeuerungen gelten auch als zugelassen für die Gasmessung von Kohlefeuerungen.
 
@@ -133,7 +133,7 @@ Anhang 1
 
 ## A Massgebende Normen
 
-- Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:2012[^12] und SN EN 50379-2:2012[^13].
+- Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:2012[^13] und SN EN 50379-2:2012[^14].
 
 ## B Messtechnische Anforderungen
 
@@ -150,7 +150,7 @@ Anhang 1
 | gegebenenfalls Kohlendioxid (CO<sub>2</sub>) | von 0 bis 20 % |
 
 - 1.2 Russzahl
-  - – Die Russzahl bestimmt sich nach Anhang A der Norm SN EN 267+A1:2011[^14]. Sie umfasst den Bereich von 0–9 und wird durch Vergleich mit einer Skala in ganzen Zahlen angegeben.
+  - – Die Russzahl bestimmt sich nach Anhang A der Norm SN EN 267:2020[^15]. Sie umfasst den Bereich von 0–9 und wird durch Vergleich mit einer Skala in ganzen Zahlen angegeben.
   - – Das Abgasvolumen zur Russzahlbestimmung beträgt 5,7 dm<sup>3</sup> bei Umgebungsbedingungen pro cm<sup>2</sup> wirksame Filterfläche.
 - 1.3 Abgas- und Verbrennungslufttemperatur
   - – Die Abgastemperatur umfasst den Bereich von 0 bis 400 °C;
@@ -246,7 +246,7 @@ Anhang 3
 
 ## A Massgebende Normen
 
-- Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:2012[^15], SN EN 50379-2:2012[^16] und VDI 4206 Blatt 2:2015[^17].
+- Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:2012[^16], SN EN 50379-2:2012[^17] und VDI 4206 Blatt 2:2015[^18].
 
 ## B Messtechnische Anforderungen
 
@@ -268,7 +268,7 @@ Anhang 3
   - – Umgebungstemperatur von +5 °C bis +40 °C;
   - – Umgebungsdruck von 860 hPa bis 1060 hPa;
   - – mechanische Umgebungsklasse M1;
-  - – elektromagnetische Umgebungsklasse E2.
+  - – elektromagnetische Umgebungsklasse E2; das METAS kann für eine einzelne Komponente eines Messmittels die elektromagnetische Umgebungsklasse E1 zulassen, sofern der Einsatzort dies erlaubt.
 - 2.2
   Für die elektrische Spannung:
   - – Spannungs- und Frequenzbereich bei Wechselspannungsversorgung;
@@ -288,7 +288,7 @@ Anhang 3
 ### 4 Sonstige Anforderungen
 
 - 4.1 Die Eigenschaften der Abgasmessmittel dürfen durch zusätzliche Messmodule nicht beeinflusst werden.
-- 4.2 Die in der Norm SN EN 50379-1:2012[^18] vermerkten Ansprechzeiten gelten für sprunghafte positive und negative Änderungen der Volumenkonzentration.
+- 4.2 Die in der Norm SN EN 50379-1:2012[^19] vermerkten Ansprechzeiten gelten für sprunghafte positive und negative Änderungen der Volumenkonzentration.
 - 4.3 Die Abgasmessmittel müssen eine Berechnung von Mittelwerten über einen variablen Zeitraum erlauben.
 - Während der Dauer der Mittelwertbildung darf kein Nullabgleich erfolgen.
 - Die Messfrequenz für die Mittelwertbildung beträgt 1/s.
@@ -330,20 +330,21 @@ Anhang 4
 - 3.4 Falls die Bauart dies vorsieht und die Sicherung des Abgasmessmittels nicht verletzt werden muss, können auch einzelne Sensoren justiert werden und nachträglich vom Verwender oder von der Verwenderin eingebaut werden. Diese Sensoren tragen als Zeichen der Justierung eine Markierung der Fachperson, die zur Sicherung der Messmittel ermächtigt ist.
 
 [^1]: SR 941.210
-[^2]: Fassung gemäss Ziff. I 4 der V des EJPD vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Januar 2013 (AS 2012 7183).
+[^2]: Fassung gemäss Ziff. I 4 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 [^3]: SR 814.318.142.1
-[^4]: Ausdruck gemäss Ziff. I der V des EJPD vom 13. Februar 2019, in Kraft seit 15. März 2019 (AS 2019 823). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^4]: Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 486).
 [^5]: SR 814.318.142.1
 [^6]: Eingefügt durch Ziff. I der V des EJPD vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 823).
 [^7]: Fassung gemäss Ziff. I der V des EJPD vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 823).
 [^8]: Eingefügt durch Ziff. I der V des EJPD vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 823).
 [^9]: Eingefügt durch Ziff. I der V des EJPD vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 823).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (AS 2004 4937) auf den 1. Januar 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^11]: Eingefügt durch Ziff. I der V des EJPD vom 13. Februar 2019, in Kraft seit 15. März 2019 (AS 2019 823).
-[^12]: SN EN 50379-1:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^13]: SN EN 50379-2:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^14]: SN EN 267+A1: 2011, Automatische Brenner mit Gebläse für flüssige Brennstoffe. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^15]: SN EN 50379-1:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^16]: SN EN 50379-2:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^17]: VDI 4206 Blatt 2:2015, Mindestanforderungen und Prüfpläne für Messgeräte zur Überwachung der Emissionen an Kleinfeuerungsanlagen: Messgeräte zur Ermittlung von partikelförmigen Emissionen. Die Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen oder beim Verein Deutscher Ingenieure (VDI), Postfach 10 11 39, 40002 Düsseldorf, www.vdi.de, gegen Bezahlung bezogen werden.
-[^18]: SN EN 50379-1:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^11]: Ausdruck gemäss Ziff. I der V des EJPD vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 823). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^12]: Eingefügt durch Ziff. I der V des EJPD vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 823).
+[^13]: SN EN 50379-1:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^14]: SN EN 50379-2:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^15]: SN EN 267:2020, Gebläsebrenner für flüssige Brennstoffe. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: SN EN 50379-1:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^17]: SN EN 50379-2:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^18]: VDI 4206 Blatt 2:2015, Mindestanforderungen und Prüfpläne für Messgeräte zur Überwachung der Emissionen an Kleinfeuerungsanlagen: Messgeräte zur Ermittlung von partikelförmigen Emissionen. Die Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen oder beim Verein Deutscher Ingenieure (VDI), Postfach 10 11 39, 40002 Düsseldorf, www.vdi.de, gegen Bezahlung bezogen werden.
+[^19]: SN EN 50379-1:2012, Anforderungen an tragbare elektrische Geräte zur Messung von Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Eidgenössischen Institut für Metrologie, 3003 Bern oder kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.

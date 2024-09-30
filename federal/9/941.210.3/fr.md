@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/296"
 title: "Ordonnance du DFJP du 22 avril 2011 sur les instruments de mesure des effluents par les installations de chauffage (OIMEC)"
 short: "OIMEC"
 lang: "fr"
-version: "2019-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20190315/fr/xml/fedlex-data-admin-ch-eli-cc-2011-296-20190315-fr-xml-5.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-296-20241001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFJP<br>sur les instruments de mesure des effluents par les instal
 
 (OIMEC)
 
-du 22 avril 2011 (État le 15 mars 2019)
+du 22 avril 2011 (État le 1<sup>er</sup> octobre 2024)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -39,7 +39,7 @@ La présente ordonnance régit:
 Les instruments utilisés pour les mesures et les contrôles des émissions par les installations de chauffage conformément à l’art. 13 de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^3] sont soumis aux dispositions de la présente ordonnance pour:
 
 - a. les chauffages à l’huile et au gaz dont la puissance ne dépasse pas 1 MW;
-- b. les chauffages au bois et les chauffages au charbon[^4] dont la puissance ne dépasse pas 70 kW.
+- b.[^4] les chauffages au bois et les chauffages au charbon dont la puissance ne dépasse pas 500 kW.
 
 ###### Art. 3 Définitions
 
@@ -87,7 +87,7 @@ Les instruments de mesure des effluents par les installations de chauffage à l�
 
 <sup>2</sup> METAS peut raccourcir ou allonger les délais pour certains modèles d’un fabricant spécifique, lorsque les propriétés métrologiques des instruments de mesure utilisés le permettent ou l’exigent.
 
-# Section 3 Instruments de mesure des effluents par les installations de chauffage au bois et chauffage au charbon
+# Section 3 Instruments de mesure des effluents par les installations de chauffage au bois et chauffage au charbon[^11]
 
 ###### Art. 7 Exigences de base
 
@@ -117,7 +117,7 @@ Les instruments de mesure des effluents par les installations de chauffage au bo
 
 <sup>2</sup> Les instruments de mesure des effluents par des chauffages à l’huile et au gaz qui ont été mis sur le marché conformément à l’ancien droit peuvent faire l’objet d’une vérification ultérieure, sans limitation dans le temps, conformément aux exigences et aux erreurs maximales tolérées définies par l’ancien droit.
 
-###### Art. 10a[^11] Disposition transitoire relative à la modification du 13 février 2019
+###### Art. 10a[^12] Disposition transitoire relative à la modification du 13 février 2019
 
 Les instruments de mesure des effluents par les chauffages au bois et les chauffages au charbon approuvés avant l’entrée en vigueur de la présente modification sont considérés comme approuvés pour la mesure des gaz des chauffages au charbon également.
 
@@ -133,7 +133,7 @@ Annexe 1
 
 ## A Normes applicables
 
-- Si aucune exigence spécifique n’est indiquée, les exigences définies par les normes SN EN 50379-1:2012[^12] et SN EN 50379-2:2012[^13] s’appliquent.
+- Si aucune exigence spécifique n’est indiquée, les exigences définies par les normes SN EN 50379-1:2012[^13] et SN EN 50379-2:2012[^14] s’appliquent.
 
 ## B Exigences métrologiques
 
@@ -150,7 +150,7 @@ Annexe 1
 | Le cas échéant, dioxyde de carbone (CO<sub>2</sub>) | de 0 à 20 % |
 
 - 1.2 Indice de suie
-  - – L’indice de suie est déterminé conformément à l’annexe A de la norme SN EN 267+A1:2011[^14]. Compris entre 0 et 9, cet indice est généré par comparaison avec une échelle et est exprimé en chiffres entiers.
+  - – L’indice de suie est déterminé conformément à l’annexe A de la norme SN EN 267: 2020[^15]. Compris entre 0 et 9, cet indice est généré par comparaison avec une échelle et est exprimé en chiffres entiers.
   - – Le volume des effluents gazeux utilisé pour la détermination de l’indice de suie s’élève à 5,7 dm<sup>3</sup> dans des conditions ambiantes par cm<sup>2</sup> de surface utile de filtre.
 - 1.3 Température des effluents et de l’air comburant
   - – La température des effluents est comprise entre 0 et 400 °C
@@ -175,7 +175,7 @@ Annexe 1
 - Les erreurs maximales tolérées suivantes s’appliquent:
 - 3.1 Concentrations volumiques pour les composants des effluents gazeux
 
-| Composants (analyte) | Ecart maximal toléré |
+| Composants (analyte) | Écart maximal toléré |
 |---|---|
 | Monoxyde de carbone (CO) | ±0,10 ∙ affichage ou ±12 ppm; La plus grande des valeurs fait foi |
 | Monoxyde d’azote (NO) | ±0,10 ∙ affichage ou ±10 ppm; La plus grande des valeurs fait foi |
@@ -215,7 +215,7 @@ Annexe 2
 - Les instruments de mesure des effluents par les chauffages à l’huile et au gaz sont vérifiés dans des conditions de laboratoire. METAS définit la procédure de vérification dans le cas individuel.
 - En ce qui concerne la mesure des gaz, les erreurs maximales tolérées suivantes s’appliquent dans le cadre de la vérification:
 
-| Composants (analyte) | Ecart maximal toléré |
+| Composants (analyte) | Écart maximal toléré |
 |---|---|
 | Monoxyde de carbone (CO) | ±0,07 ∙ affichage ou ±8 ppm; La plus grande des valeurs fait foi |
 | Monoxyde d’azote (NO) | ±0,07 ∙ affichage ou ±6 ppm; La plus grande des valeurs fait foi |
@@ -246,7 +246,7 @@ Annexe 3
 
 ## A Normes applicables
 
-- Si aucune exigence spécifique n’est indiquée, les exigences définies par les normes SN EN 50379-1:2012[^15], SN EN 50379-2:2012[^16] et VDI 4206/F2:2015[^17] s’appliquent.
+- Si aucune exigence spécifique n’est indiquée, les exigences définies par les normes SN EN 50379-1:2012[^16], SN EN 50379-2:2012[^17] et VDI 4206/F2:2015[^18] s’appliquent.
 
 ## B Exigences métrologiques
 
@@ -266,9 +266,9 @@ Annexe 3
 - 2.1
   Pour les grandeurs d’influence climatiques, mécaniques et électromagnétiques:
   - – température ambiante comprise entre +5 °C et +40 °C;
-  - – pression ambiante comprise entre 860 hPa et 1’060 hPa;
-  - – environnement mécanique classe M1.
-  - – environnement électromagnétique classe E2.
+  - – pression ambiante comprise entre 860 hPa et 1060 hPa;
+  - – environnement mécanique classe M1;
+  - – environnement électromagnétique classe E2; pour un composant individuel d’un instrument de mesure, METAS peut autoriser un environnement électromagnétique classe E1, pour autant que le lieu d’utilisation le permette.
 - 2.2
   Pour la tension électrique:
   - – plage de tension et de fréquence dans les cas d’une alimentation en courant alternatif;
@@ -288,7 +288,7 @@ Annexe 3
 ### 4 Exigences particulières
 
 - 4.1 Les propriétés des instruments de mesure des effluents ne doivent pas être altérées par des modules de mesure supplémentaires.
-- 4.2 Les temps de réponse spécifiés dans la norme SN EN 50379-1:2012[^18] s’appliquent aux changements positifs et aux changements négatifs brutaux de la concentration volumique.
+- 4.2 Les temps de réponse spécifiés dans la norme SN EN 50379-1:2012[^19] s’appliquent aux changements positifs et aux changements négatifs brutaux de la concentration volumique.
 - 4.3 Les instruments de mesure des effluents doivent permettre le calcul de valeurs moyennes dans un intervalle variable.
 - Pendant toute la durée du calcul des valeurs moyennes, aucune égalisation à zéro ne doit survenir.
 - La fréquence de mesure permettant de calculer les valeurs moyennes correspond à 1/s.
@@ -332,18 +332,19 @@ Annexe 4
 [^1]: RS 941.210
 [^2]: Nouvelle teneur selon le ch. I 4 de l’O du DFJP du 7 décembre 2012 (Nouvelles bases légales en métrologie), en vigueur depuis le 1er janvier. 2013 (RO 2012 7183).
 [^3]: RS 814.318.142.1
-[^4]: Nouvelle expression selon le ch. I de l’O du DFJP du 13 février 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 486).
 [^5]: RS 814.318.142.1
 [^6]: Introduite par le ch. I de l’O du DFJP du 13 février 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823).
 [^7]: Nouvelle teneur selon le ch. I de l’O du DFJP du 13 février 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823).
 [^8]: Introduite par le ch. I de l’O du DFJP du 13 février 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823).
 [^9]: Introduite par le ch. I de l’O du DFJP du 13 février. 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823).
 [^10]: La désignation de l’unité administrative a été adaptée au 1er janvier 2013 en application de l’art. 16 al. 3 de l’O du 17 novembre 2004 sur les publications officielles (AS 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: Introduit par le ch. I de l’O du DFJP du 13 février 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823).
-[^12]: SN EN 50379-1:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 1: prescriptions générales et méthodes d’essai. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
-[^13]: SN EN 50379-2:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 2: prescription des caractéristiques des appareils utilisés au cours des inspections et évaluations réglementaires. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
-[^14]: SN EN 267+A1: 2011, «Brûleurs automatiques à air soufflé pour combustibles liquides». La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
-[^15]: SN EN 50379-1:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 1: prescriptions générales et méthodes d’essai. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
-[^16]: SN EN 50379-2:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 2: prescriptions des caractéristiques des appareils utilisés au cours des inspections et évaluations réglementaires. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
-[^17]: VDI 4206/F2:2015 (allemand/anglais) Performance criteria and test procedures for measuring devices for monitoring emissions at small firing installations - Measuring devices for the determination of particulate emissions. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne. Elle peut être également obtenue contre paiement auprès de l’Association des ingénieurs allemands (VDI), Postfach 10 11 39, 40002 Düsseldorf, www.vdi.de.
-[^18]: SN EN 50379-1:2012, Spécifications pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 1: prescriptions générales et méthodes d’essai. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
+[^11]: Nouvelle expression selon le ch. I de l’O du DFJP du 13 février 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823). Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: Introduit par le ch. I de l’O du DFJP du 13 février 2019, en vigueur depuis le 15 mars 2019 (RO 2019 823).
+[^13]: SN EN 50379-1:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 1: prescriptions générales et méthodes d’essai. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
+[^14]: SN EN 50379-2:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 2: prescription des caractéristiques des appareils utilisés au cours des inspections et évaluations réglementaires. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
+[^15]: SN EN 267: 2020, «Brûleurs à air soufflé pour combustibles liquides». La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
+[^16]: SN EN 50379-1:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 1: prescriptions générales et méthodes d’essai. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
+[^17]: SN EN 50379-2:2012, Spécification pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 2: prescriptions des caractéristiques des appareils utilisés au cours des inspections et évaluations réglementaires. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
+[^18]: VDI 4206/F2:2015 (allemand/anglais) Performance criteria and test procedures for measuring devices for monitoring emissions at small firing installations - Measuring devices for the determination of particulate emissions. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne. Elle peut être également obtenue contre paiement auprès de l’Association des ingénieurs allemands (VDI), Postfach 10 11 39, 40002 Düsseldorf, www.vdi.de.
+[^19]: SN EN 50379-1:2012, Spécifications pour les appareils électriques portatifs conçus pour mesurer les paramètres des gaz de combustion dans les conduits d’évacuation des appareils de chauffage. Partie 1: prescriptions générales et méthodes d’essai. La norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne, ou auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. Elle peut être également obtenue contre paiement auprès de la SNV.
