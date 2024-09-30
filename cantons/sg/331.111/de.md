@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3450/show_as_json"
+version: "2024-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 01.01.2024)
+vom 12.12.1995 (Stand 01.10.2024)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -393,18 +393,24 @@ als Verordnung:[^2]
 
 <sup>3</sup> Der Anteil der politischen Gemeinden am Verwaltungskostenbeitrag wird nach der neuesten definitiven Statistik der ständigen Wohnbevölkerung per 31. Dezember berechnet.
 
+###### Art. 38<sup>sexies</sup>\* Übernahme der ausstehenden Forderungen
+
+<sup>1</sup> Die politischen Gemeinden teilen der Sozialversicherungsanstalt in der von ihr vorgegebenen Form jeweils bis zum 31. Oktober mit, wenn sie zusätzlich 5 Prozent der Forderungen übernehmen möchten, die im Folgejahr Gegenstand einer Meldung nach Art. 64a Abs. 3 und 3<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^36] sein werden. Die Mitteilung gilt für ein Kalenderjahr.
+
+<sup>2</sup> Die Sozialversicherungsanstalt übernimmt die zusätzlichen 5 Prozent der Forderungen, wenn dies von allen politischen Gemeinden verlangt wird. Sie informiert die politischen Gemeinden über die Übernahme.
+
 # (3.) III. Schlussbestimmungen
 
-###### Art. 39 [^36]
+###### Art. 39 [^37]
 
-###### Art. 40 [^37]
+###### Art. 40 [^38]
 
 ###### Art. 41 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) die Vollzugsverordnung zur Gesetzgebung über die Krankenversicherung vom 3. Januar 1967;[^38]
-- b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.[^39]
+- a) die Vollzugsverordnung zur Gesetzgebung über die Krankenversicherung vom 3. Januar 1967;[^39]
+- b) Art. 16 Abs. 2 der Verordnung über die Vergütungen ärztlicher und verwandter Leistungen an Unterstützte vom 21. November 1967.[^40]
 
 ###### Art. 42 Übergangsbestimmungen a) Kontrolle und Zuweisung der Versicherten
 
@@ -613,6 +619,7 @@ nGS 31–8
 | Art. 38<sup>ter</sup> | geändert | 47-9 | 13.12.2011 | *keine Angabe* |
 | Art. 38<sup>quater</sup> | eingefügt | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 38<sup>quinquies</sup> | eingefügt | 2023-015 | 24.01.2023 | 01.01.2023 |
+| Art. 38<sup>sexies</sup> | eingefügt | 2024-034 | 10.09.2024 | 01.10.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -773,6 +780,7 @@ nGS 31–8
 | 24.01.2023 | 01.01.2023 | Art. 27, Abs. 1<sup>bis</sup> | geändert | 2023-015 |
 | 24.01.2023 | 01.01.2023 | Art. 35 | Artikeltitel geändert | 2023-015 |
 | 24.01.2023 | 01.01.2023 | Art. 38<sup>quinquies</sup> | eingefügt | 2023-015 |
+| 10.09.2024 | 01.10.2024 | Art. 38<sup>sexies</sup> | eingefügt | 2024-034 |
 
 [^1]: sGS 331.11.
 [^2]: nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab 1. Januar 1996.
@@ -809,7 +817,8 @@ nGS 31–8
 [^33]: sGS 331.111.
 [^34]: sGS 331.11.
 [^35]: sGS 331.11.
-[^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^36]: SR 832.10.
 [^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^38]: nGS 27–12 (sGS 331.111).
-[^39]: nGS 13–43 (sGS 381.15).
+[^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^39]: nGS 27–12 (sGS 331.111).
+[^40]: nGS 13–43 (sGS 381.15).
