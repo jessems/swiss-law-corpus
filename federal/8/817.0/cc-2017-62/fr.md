@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAl)"
 short: "LDAl"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-62-20220101-fr-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-62-20241001-fr-xml-5.xml"
 format: "akn"
 ---
 
 817.0
 
-Loi fédérale<br>sur les denrées alimentaires et les objets usuels
+Loi fédérale<br>sur les denrées alimentaires et les objets usuels[^1]*
 
-(Loi sur les denrées alimentaires, LDAl)[^1]
+(Loi sur les denrées alimentaires, LDAl)[^2]
 
-du 20 juin 2014 (État le 1<sup>er</sup> janvier 2022)
+du 20 juin 2014 (État le 1<sup>er</sup> octobre 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 97, al. 1, 105 et 118, al. 2, let. a, de la Constitution[^2], <br>vu le message du Conseil fédéral du 25 mai 2011[^3],
+vu les art. 97, al. 1, 105 et 118, al. 2, let. a, de la Constitution[^3], <br>vu le message du Conseil fédéral du 25 mai 2011[^4],
 
 arrête:
 
@@ -258,8 +258,37 @@ Il règle:
 
 Les restrictions imposées par les lois suivantes en matière de remise d’alcool et de publicité pour l’alcool sont réservées:
 
-- a. loi fédérale du 24 mars 2006 sur la radio et la télévision[^4];
-- b. loi fédérale du 21 juin 1932 sur l’alcool[^5].
+- a. loi fédérale du 24 mars 2006 sur la radio et la télévision[^5];
+- b. loi fédérale du 21 juin 1932 sur l’alcool[^6].
+
+###### Art. 14a[^7] Achats tests d’alcool
+
+<sup>1</sup> Afin de contrôler le respect de la limite d’âge prévue pour la remise de boissons alcooliques, l’autorité cantonale compétente peut effectuer ou ordonner des achats tests.
+
+<sup>2</sup> Un achat test est un achat ou une tentative d’achat d’une boisson alcoolique effectué sur mandat par un mineur.
+
+<sup>3</sup>
+
+Les informations obtenues lors des achats tests ne peuvent être utilisées dans des procédures pénales ou administratives que si les conditions suivantes sont réunies:
+
+- a. les achats tests ont été effectués par l’autorité cantonale ou par une organisation spécialisée reconnue;
+- b. le mineur et une personne qui détient l’autorité parentale sur celui-ci ont donné leur accord écrit quant à sa participation aux achats tests;
+- c.
+  l’autorité cantonale ou une organisation spécialisée reconnue a constaté:
+  - 1. que le mineur convient pour l’engagement prévu, et
+  - 2. qu’il y a été dûment préparé;
+- d. le mineur a rempli sa tâche de manière anonyme et a été accompagné par un adulte;
+- e. aucune mesure n’a été prise pour dissimuler son âge réel;
+- f. un procès-verbal des achats tests, étayé de documents, a été dressé sans délai.
+
+<sup>4</sup>
+
+Le Conseil fédéral règle en particulier:
+
+- a. la reconnaissance et la surveillance des organisations spécialisées impliquées;
+- b. les modalités concernant l’engagement, l’instruction, l’accompagnement et la protection de la personnalité des mineurs;
+- c. les exigences liées au procès-verbal et à la documentation des achats tests effectués;
+- d. la communication des résultats aux points de vente concernés.
 
 ## Section 2 Objets usuels
 
@@ -308,7 +337,7 @@ Le Conseil fédéral peut soumettre les entreprises actives dans le domaine des 
 
 <sup>1</sup> Toute indication concernant des denrées alimentaires, des objets et matériaux au sens de l’art. 5, let. a, ou des produits cosmétiques doit être conforme à la réalité.
 
-<sup>2</sup> La présentation, l’étiquetage et l’emballage des produits visés à l’al. 1 ainsi que la publicité pour ces produits ne doivent induire le consommateur en erreur. Les dispositions de la loi du 28 août 1992 sur la protection des marques[^6] qui régissent les indications de provenance suisse sont réservées.
+<sup>2</sup> La présentation, l’étiquetage et l’emballage des produits visés à l’al. 1 ainsi que la publicité pour ces produits ne doivent induire le consommateur en erreur. Les dispositions de la loi du 28 août 1992 sur la protection des marques[^8] qui régissent les indications de provenance suisse sont réservées.
 
 <sup>3</sup> Sont notamment réputés trompeurs les présentations, les étiquetages, les emballages et les publicités de nature à induire le consommateur en erreur sur la fabrication, la composition, la nature, le mode de production, la durée de conservation, le pays de production, l’origine des matières premières ou des composants, les effets spéciaux ou la valeur particulière du produit.
 
@@ -331,7 +360,7 @@ Pour garantir la protection contre la tromperie, le Conseil fédéral peut:
 
 ###### Art. 20 Restriction des procédés de fabrication et de traitement
 
-<sup>1</sup> Le Conseil fédéral peut restreindre ou interdire l’emploi de procédés physiques, chimiques, microbiologiques ou biotechnologiques appliqués à la fabrication ou au traitement de denrées alimentaires ou d’objets usuels si l’état des connaissances scientifiques ne permet pas d’exclure tout danger pour la santé du consommateur. Il veille à ce que les exigences de la loi du 21 mars 2003 sur le génie génétique[^7] soient respectées.
+<sup>1</sup> Le Conseil fédéral peut restreindre ou interdire l’emploi de procédés physiques, chimiques, microbiologiques ou biotechnologiques appliqués à la fabrication ou au traitement de denrées alimentaires ou d’objets usuels si l’état des connaissances scientifiques ne permet pas d’exclure tout danger pour la santé du consommateur. Il veille à ce que les exigences de la loi du 21 mars 2003 sur le génie génétique[^9] soient respectées.
 
 <sup>2</sup> Le Conseil fédéral peut restreindre ou interdire certaines méthodes d’élevage des animaux destinés à la fabrication de denrées alimentaires. Si des procédés permettant d’attester le recours à ces méthodes existent, ils doivent être appliqués.
 
@@ -611,18 +640,18 @@ L’autorité fédérale compétente peut:
 
 Le Conseil fédéral coordonne l’exécution de la présente loi notamment avec celle des lois suivantes:
 
-- a. loi fédérale du 16 décembre 2005 sur la protection des animaux[^8];
-- b. loi du 15 décembre 2000 sur les produits thérapeutiques[^9];
-- c. loi du 21 mars 2003 sur le génie génétique[^10];
-- d. loi du 28 septembre 2012 sur les épidémies[^11];
-- e. loi du 29 avril 1998 sur l’agriculture[^12];
-- f. loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^13].
+- a. loi fédérale du 16 décembre 2005 sur la protection des animaux[^10];
+- b. loi du 15 décembre 2000 sur les produits thérapeutiques[^11];
+- c. loi du 21 mars 2003 sur le génie génétique[^12];
+- d. loi du 28 septembre 2012 sur les épidémies[^13];
+- e. loi du 29 avril 1998 sur l’agriculture[^14];
+- f. loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^15].
 
 ###### Art. 43 Laboratoires nationaux de référence
 
 <sup>1</sup> La Confédération gère des laboratoires nationaux de référence.
 
-<sup>2</sup> Lorsque l’autorité fédérale compétente ne peut pas assumer elle-même l’exploitation des laboratoires de référence, elle mandate des tiers pour cette tâche. Si le seuil fixé à l’art. 6, al. 1, de la loi fédérale du 16 décembre 1994 sur les marchés publics[^14] est dépassé, elle adjuge le mandat au préalable.
+<sup>2</sup> Lorsque l’autorité fédérale compétente ne peut pas assumer elle-même l’exploitation des laboratoires de référence, elle mandate des tiers pour cette tâche. Si le seuil fixé à l’art. 6, al. 1, de la loi fédérale du 16 décembre 1994 sur les marchés publics[^16] est dépassé, elle adjuge le mandat au préalable.
 
 <sup>3</sup> Le Conseil fédéral définit les domaines de compétence des laboratoires et règle leurs tâches.
 
@@ -644,7 +673,7 @@ Les laboratoires doivent répondre aux exigences suivantes:
 
 <sup>1</sup> Les autorités fédérales collaborent avec les institutions et organes spécialisés étrangers et internationaux et elles remplissent les tâches que la Suisse doit assumer en vertu de traités internationaux.
 
-<sup>2</sup> L’assistance administrative internationale est régie par l’art. 22 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^15].
+<sup>2</sup> L’assistance administrative internationale est régie par l’art. 22 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^17].
 
 <sup>3</sup> Le Conseil fédéral peut conclure de son propre chef des traités internationaux sur la participation de la Suisse à des systèmes internationaux visant à garantir la sécurité des denrées alimentaires et des objets usuels.
 
@@ -842,7 +871,7 @@ Le Conseil fédéral règle:
 - a. les modalités de l’échange des données;
 - b. la forme sous laquelle les données sont transmises;
 - c. l’échange de données avec les tiers auxquels des tâches officielles sont confiées en vertu de l’art. 55;
-- d. l’échange de données avec les tiers chargés des tâches visées aux art. 14 à 16, 18, 64 et 180 de la loi du 29 avril 1998 sur l’agriculture[^16].
+- d. l’échange de données avec les tiers chargés des tâches visées aux art. 14 à 16, 18, 64 et 180 de la loi du 29 avril 1998 sur l’agriculture[^18].
 
 ###### Art. 61 Échange de données avec des autorités ou des institutions étrangères et avec des organisations internationales
 
@@ -882,19 +911,20 @@ Dans le cadre des tâches qui leur sont assignées par la loi, les autorités ci
 
 - a. OSAV: en vue de garantir la sécurité et l’hygiène des denrées alimentaires et des objets usuels, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux ainsi qu’une production primaire irréprochable;
 - b. OFAG: en vue de garantir la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux et la protection des animaux ainsi qu’une production primaire irréprochable;
-- c.[^17] Office fédéral de la douane et de la sécurité des frontières (OFDF): en vue d’exécuter les tâches visées à l’art. 38, al. 1;
+- c.[^19] Office fédéral de la douane et de la sécurité des frontières (OFDF): en vue d’exécuter les tâches visées à l’art. 38, al. 1;
 - d. autorités cantonales d’exécution: afin de remplir les tâches qui leur sont attribuées dans leurs domaines de compétence respectifs.
 
-<sup>5</sup> Pour accomplir les tâches qui leur sont confiées, les autorités et organes ci-après peuvent consulter en ligne les données suivantes dans le système d’information de l’OSAV:
+<sup>5</sup>
 
-a. OSAV: données sur la sécurité et l’hygiène des denrées alimentaires et des objets usuels, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et la production primaire;
+Pour accomplir les tâches qui leur sont confiées, les autorités et organes ci-après peuvent consulter en ligne les données suivantes dans le système d’information de l’OSAV:
 
+- a. OSAV: données sur la sécurité et l’hygiène des denrées alimentaires et des objets usuels, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et la production primaire;
 - b. OFAG: données sur la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et la production primaire;
-- c.[^18] OFDF: données permettant d’accomplir les tâches d’exécution visées à l’art. 38, al. 1;
+- c.[^20] OFDF: données permettant d’accomplir les tâches d’exécution visées à l’art. 38, al. 1;
 - d. autres services fédéraux chargés de tâches relevant de la mise en œuvre de la présente loi: données nécessaires à l’accomplissement des tâches qui leur sont assignées dans la mesure où le Conseil fédéral le prévoit;
 - e. autorités d’exécution cantonales: données sur la sécurité et l’hygiène des denrées alimentaires et des objets usuels, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et la production primaire;
 - f. tiers auxquels des tâches publiques sont confiées en vertu de l’art. 55: données nécessaires à l’accomplissement de ces tâches;
-- g. tiers auxquels des tâches sont confiées en vertu des art. 14 à 16, 18, 64 et 180 de la loi du 29 avril 1998 sur l’agriculture[^19]: données nécessaires à l’accomplissement de ces tâches.
+- g. tiers auxquels des tâches sont confiées en vertu des art. 14 à 16, 18, 64 et 180 de la loi du 29 avril 1998 sur l’agriculture[^21]: données nécessaires à l’accomplissement de ces tâches.
 
 <sup>6</sup>
 
@@ -958,7 +988,7 @@ Est puni d’une amende de 40 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 65 Infractions commises dans une entreprise, faux dans les titres
 
-Les dispositions pénales relatives aux infractions commises dans une entreprise et aux faux dans les titres fixées aux art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^20] s’appliquent également aux autorités cantonales dans le domaine régi par le droit sur les denrées alimentaires.
+Les dispositions pénales relatives aux infractions commises dans une entreprise et aux faux dans les titres fixées aux art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22] s’appliquent également aux autorités cantonales dans le domaine régi par le droit sur les denrées alimentaires.
 
 ###### Art. 66 Poursuite pénale
 
@@ -966,9 +996,9 @@ Les dispositions pénales relatives aux infractions commises dans une entreprise
 
 <sup>2</sup> L’office fédéral qui assume la surveillance dévolue à la Confédération peut obliger les autorités d’instruction cantonales à engager une poursuite.
 
-<sup>3</sup> L’OFDF et l’OSAV poursuivent et jugent, dans leurs domaines de compétences respectifs, les infractions aux prescriptions sur l’importation, l’exportation et le transit fixées dans la présente loi ou dans ses dispositions d’exécution.[^21]
+<sup>3</sup> L’OFDF et l’OSAV poursuivent et jugent, dans leurs domaines de compétences respectifs, les infractions aux prescriptions sur l’importation, l’exportation et le transit fixées dans la présente loi ou dans ses dispositions d’exécution.[^23]
 
-<sup>4</sup> Si un acte constitue à la fois une infraction relevant de l’al. 3 poursuivie par l’OFDF et une autre infraction poursuivie par ce même office, l’OFDF applique la peine encourue pour l’infraction la plus grave; il peut augmenter cette peine dans une juste mesure.[^22]
+<sup>4</sup> Si un acte constitue à la fois une infraction relevant de l’al. 3 poursuivie par l’OFDF et une autre infraction poursuivie par ce même office, l’OFDF applique la peine encourue pour l’infraction la plus grave; il peut augmenter cette peine dans une juste mesure.[^24]
 
 ## Section 2 Voies de droit
 
@@ -1004,9 +1034,9 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 73 Disposition transitoire
 
-<sup>1</sup> Tant qu’aucune loi particulière régissant le tabac, les autres produits destinés à être fumés et les produits du tabac n’est édictée, les art. 2 à 4, 6, 10, 12, 13, 15, 18, 20 à 25, 27 à 34, 36 à 43, 44, 45 et 47 à 57 de la loi du 9 octobre 1992 sur les denrées alimentaires[^23] dans sa version antérieure à la présente loi sont applicables dans un délai de quatre ans au plus suivant l’entrée en vigueur de la présente loi.
+<sup>1</sup> Tant qu’aucune loi particulière régissant le tabac, les autres produits destinés à être fumés et les produits du tabac n’est édictée, les art. 2 à 4, 6, 10, 12, 13, 15, 18, 20 à 25, 27 à 34, 36 à 43, 44, 45 et 47 à 57 de la loi du 9 octobre 1992 sur les denrées alimentaires[^25] dans sa version antérieure à la présente loi sont applicables dans un délai de quatre ans au plus suivant l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Le délai fixé à l’al. 1 est prolongé jusqu’au 30 avril 2025.[^24]
+<sup>2</sup> Le délai fixé à l’al. 1 est prolongé jusqu’au 30 avril 2025.[^26]
 
 ###### Art. 74 Référendum et entrée en vigueur
 
@@ -1014,7 +1044,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur: 1<sup>er</sup> mai 2017[^25]
+Entrée en vigueur: 1<sup>er</sup> mai 2017[^27]
 
 Annexe
 
@@ -1024,38 +1054,40 @@ Annexe
 
 I
 
-La loi du 9 octobre 1992 sur les denrées alimentaires[^26] est abrogée, sous réserve de l’art. 73 de la loi du 20 juin 2014 sur les denrées alimentaires.
+La loi du 9 octobre 1992 sur les denrées alimentaires[^28] est abrogée, sous réserve de l’art. 73 de la loi du 20 juin 2014 sur les denrées alimentaires.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^27]
+…[^29]
 
-[^1]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^2]: RS 101
-[^3]: FF 2011 5181
-[^4]: RS 784.40
-[^5]: RS 680
-[^6]: RS 232.11
-[^7]: RS 814.91
-[^8]: RS 455
-[^9]: RS 812.21
-[^10]: RS 814.91
-[^11]: RS 818.101
-[^12]: RS 910.1
-[^13]: RS 916.40
-[^14]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1. RO 2020 641 annexe 7 ch. I]. Voir actuellement la LF du 21 juin 2019 (RS 172.056.1).
-[^15]: RS 946.51
-[^16]: RS 910.1
-[^17]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^18]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^19]: RS 910.1
-[^20]: RS 313.0
-[^21]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^22]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^23]: RO 1995 1469; 1996 1725; 1998 3033; 2001 2790; 2002 775; 2003 4803; 2005 971; 2006 2197, 2363; 2008 785; 2011 5227; 2013 3095
-[^24]: Introduit par le ch. I de la LF du 18 déc. 2020 (Prolongation de la réglementation provisoire sur les produits du tabac), en vigueur depuis le 1er mai 2021 (RO 2021 240; FF 2020 8441, 9011).
-[^25]: ACF du 16 déc. 2016
-[^26]: [RO 1995 1469; 1996 1725 annexe ch. 3; 1998 3033 annexe ch. 5; 2001 2790 annexe ch. 5; 2002 775; 2003 4803 annexe ch. 6; 2005 971; 2006 2197 annexe ch. 94 2363 ch. II; 2008 785, 2011 5227 ch. I 2.8; 2013 3095 annexe 1 ch. 3]
-[^27]: La mod peut être consultée au RO 2017 249.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^3]: RS 101
+[^4]: FF 2011 5181
+[^5]: RS 784.40
+[^6]: RS 680
+[^7]: Introduit par l’annexe 3 ch. 2 de la L du 1er oct. 2021 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 457; FF 2019 899).
+[^8]: RS 232.11
+[^9]: RS 814.91
+[^10]: RS 455
+[^11]: RS 812.21
+[^12]: RS 814.91
+[^13]: RS 818.101
+[^14]: RS 910.1
+[^15]: RS 916.40
+[^16]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1. RO 2020 641 annexe 7 ch. I]. Voir actuellement la LF du 21 juin 2019 (RS 172.056.1).
+[^17]: RS 946.51
+[^18]: RS 910.1
+[^19]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^20]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^21]: RS 910.1
+[^22]: RS 313.0
+[^23]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^24]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^25]: RO 1995 1469; 1996 1725; 1998 3033; 2001 2790; 2002 775; 2003 4803; 2005 971; 2006 2197, 2363; 2008 785; 2011 5227; 2013 3095
+[^26]: Introduit par le ch. I de la LF du 18 déc. 2020 (Prolongation de la réglementation provisoire sur les produits du tabac), en vigueur depuis le 1er mai 2021 (RO 2021 240; FF 2020 8441, 9011).
+[^27]: ACF du 16 déc. 2016
+[^28]: [RO 1995 1469; 1996 1725 annexe ch. 3; 1998 3033 annexe ch. 5; 2001 2790 annexe ch. 5; 2002 775; 2003 4803 annexe ch. 6; 2005 971; 2006 2197 annexe ch. 94 2363 ch. II; 2008 785, 2011 5227 ch. I 2.8; 2013 3095 annexe 1 ch. 3]
+[^29]: La mod peut être consultée au RO 2017 249.

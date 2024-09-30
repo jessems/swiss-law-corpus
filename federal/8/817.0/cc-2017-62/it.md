@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Legge federale del 20 giugno 2014 sulle derrate alimentari e gli oggetti d'uso (Legge sulle derrate alimentari, LDerr)"
 short: "LDerr"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-62-20220101-it-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2017-62-20241001-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle derrate alimentari e gli oggetti d’uso
 
 (Legge sulle derrate alimentari, LDerr)
 
-del 20 giugno 2014 (Stato 1° gennaio 2022)
+del 20 giugno 2014 (Stato 1° ottobre 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -261,6 +261,35 @@ Sono fatte salve le restrizioni alla consegna e alla pubblicità stabilite dalle
 - a. legge federale del 24 marzo 2006[^3] sulla radiotelevisione;
 - b. legge del 21 giugno 1932[^4] sull’alcool.
 
+###### Art. 14a[^5] Test d’acquisto di alcol
+
+<sup>1</sup> Al fine di verificare il rispetto del limite d’età per la consegna di bevande alcoliche, l’autorità cantonale competente può svolgere od ordinare test d’acquisto.
+
+<sup>2</sup> Un test d’acquisto è un acquisto o un tentativo di acquisto di una bevanda alcolica da parte di un minorenne appositamente incaricato.
+
+<sup>3</sup>
+
+Le informazioni ottenute nell’ambito dei test d’acquisto possono essere utilizzate in procedimenti penali o amministrativi soltanto se sono soddisfatte le seguenti condizioni:
+
+- a. i test d’acquisto sono stati svolti dall’autorità cantonale o da un’organizzazione specializzata riconosciuta;
+- b. il minorenne e un detentore dell’autorità parentale hanno dato il loro consenso scritto alla partecipazione al test d’acquisto;
+- c.
+  l’autorità cantonale o un’organizzazione specializzata riconosciuta ha constatato che:
+  - 1. il minorenne era idoneo all’incarico previsto, e
+  - 2. è stato debitamente preparato a svolgerlo;
+- d. il minorenne ha svolto il suo incarico in forma anonima ed è stato accompagnato da una persona adulta;
+- e. non sono stati adottati accorgimenti per nascondere l’età reale del minorenne;
+- f. il test d’acquisto è stato immediatamente verbalizzato e documentato.
+
+<sup>4</sup>
+
+Il Consiglio federale disciplina in particolare:
+
+- a. il riconoscimento delle organizzazioni specializzate impiegate e la vigilanza su queste ultime;
+- b. le modalità riguardanti il reclutamento, l’istruzione, l’accompagnamento e la protezione della personalità dei minorenni;
+- c. i requisiti per la verbalizzazione e la documentazione del test d’acquisto svolto;
+- d. la comunicazione dei risultati dei test d’acquisto ai punti di vendita interessati.
+
 ## Sezione 2: Oggetti d’uso
 
 ###### Art. 15 Sicurezza degli oggetti d’uso
@@ -308,7 +337,7 @@ Il Consiglio federale può prevedere un obbligo di annuncio per le aziende che i
 
 <sup>1</sup> Tutte le indicazioni sulle derrate alimentari, su materiali e oggetti ai sensi dell’articolo 5 lettera a, nonché sui cosmetici devono corrispondere alla realtà.
 
-<sup>2</sup> La presentazione, la caratterizzazione e l’imballaggio dei prodotti di cui al capoverso 1 e la loro pubblicità non devono ingannare i consumatori. Sono fatte salve le disposizioni della legge del 28 agosto 1992[^5] sulla protezione dei marchi relative alle indicazioni sulla provenienza svizzera.
+<sup>2</sup> La presentazione, la caratterizzazione e l’imballaggio dei prodotti di cui al capoverso 1 e la loro pubblicità non devono ingannare i consumatori. Sono fatte salve le disposizioni della legge del 28 agosto 1992[^6] sulla protezione dei marchi relative alle indicazioni sulla provenienza svizzera.
 
 <sup>3</sup> Sono considerate ingannevoli segnatamente le presentazioni, le caratterizzazioni, gli imballaggi e le pubblicità atti a suscitare nel consumatore idee sbagliate circa la fabbricazione, la composizione, la qualità, il metodo di produzione, la durata di conservazione, il Paese di produzione, l’origine delle materie prime o delle componenti, gli effetti particolari o il valore particolare del prodotto.
 
@@ -331,7 +360,7 @@ Per garantire la protezione dagli inganni il Consiglio federale può:
 
 ###### Art. 20 Limitazione dei processi di fabbricazione e di trattamento
 
-<sup>1</sup> Il Consiglio federale può limitare o vietare processi fisici, chimici, microbiologici o biotecnologici per la fabbricazione o il trattamento di derrate alimentari o di oggetti d’uso se lo stato attuale della scienza non permette di escludere un pericolo per la salute dei consumatori. Tiene conto delle esigenze della legge del 21 marzo 2003[^6] sull’ingegneria genetica.
+<sup>1</sup> Il Consiglio federale può limitare o vietare processi fisici, chimici, microbiologici o biotecnologici per la fabbricazione o il trattamento di derrate alimentari o di oggetti d’uso se lo stato attuale della scienza non permette di escludere un pericolo per la salute dei consumatori. Tiene conto delle esigenze della legge del 21 marzo 2003[^7] sull’ingegneria genetica.
 
 <sup>2</sup> Può limitare o vietare determinati metodi di allevamento per la produzione di animali destinati alla fabbricazione di derrate alimentari. Se esistono procedimenti che permettono di accertare il ricorso a questi metodi, tali procedimenti vanno applicati.
 
@@ -611,18 +640,18 @@ L’autorità federale competente può:
 
 Il Consiglio federale coordina l’esecuzione della presente legge segnatamente con l’esecuzione delle leggi seguenti:
 
-- a. legge federale del 16 dicembre 2005[^7] sulla protezione degli animali;
-- b. legge del 15 dicembre 2000[^8] sugli agenti terapeutici;
-- c. legge del 21 marzo 2003[^9] sull’ingegneria genetica;
-- d. legge del 28 settembre 2012[^10] sulle epidemie;
-- e. legge del 29 aprile 1998[^11] sull’agricoltura;
-- f. legge del 1° luglio 1966[^12] sulle epizoozie.
+- a. legge federale del 16 dicembre 2005[^8] sulla protezione degli animali;
+- b. legge del 15 dicembre 2000[^9] sugli agenti terapeutici;
+- c. legge del 21 marzo 2003[^10] sull’ingegneria genetica;
+- d. legge del 28 settembre 2012[^11] sulle epidemie;
+- e. legge del 29 aprile 1998[^12] sull’agricoltura;
+- f. legge del 1° luglio 1966[^13] sulle epizoozie.
 
 ###### Art. 43 Laboratori nazionali di riferimento
 
 <sup>1</sup> La Confederazione gestisce laboratori nazionali di riferimento.
 
-<sup>2</sup> Qualora non riesca a occuparsi da sé della gestione dei laboratori nazionali di riferimento, l’autorità federale competente conferisce questo mandato a terzi. Se è superato il valore soglia di cui all’articolo 6 capoverso 1 della legge federale del 16 dicembre 1994[^13] sugli acquisti pubblici, l’autorità federale competente mette prima a concorso il mandato.
+<sup>2</sup> Qualora non riesca a occuparsi da sé della gestione dei laboratori nazionali di riferimento, l’autorità federale competente conferisce questo mandato a terzi. Se è superato il valore soglia di cui all’articolo 6 capoverso 1 della legge federale del 16 dicembre 1994[^14] sugli acquisti pubblici, l’autorità federale competente mette prima a concorso il mandato.
 
 <sup>3</sup> Il Consiglio federale determina i settori di competenza dei laboratori e disciplina i loro compiti.
 
@@ -644,7 +673,7 @@ I laboratori devono:
 
 <sup>1</sup> Le autorità federali collaborano con organi specializzati e istituzioni esteri e internazionali e assumono i compiti derivanti dai trattati internazionali.
 
-<sup>2</sup> L’assistenza amministrativa internazionale è retta dall’articolo 22 della legge federale del 6 ottobre 1995[^14] sugli ostacoli tecnici al commercio (LOTC).
+<sup>2</sup> L’assistenza amministrativa internazionale è retta dall’articolo 22 della legge federale del 6 ottobre 1995[^15] sugli ostacoli tecnici al commercio (LOTC).
 
 <sup>3</sup> Il Consiglio federale può concludere autonomamente trattati internazionali sulla partecipazione della Svizzera a sistemi internazionali per la garanzia della sicurezza di derrate alimentari e oggetti d’uso.
 
@@ -842,7 +871,7 @@ Il Consiglio federale disciplina:
 - a. le modalità dello scambio di dati;
 - b. la forma nella quale mettere a disposizione tali dati;
 - c. lo scambio di dati con terzi cui sono stati affidati compiti ufficiali secondo l’articolo 55;
-- d. lo scambio di dati con terzi cui sono stati affidati compiti secondo gli articoli 14–16, 18, 64 e 180 della legge del 29 aprile 1998[^15] sull’agricoltura.
+- d. lo scambio di dati con terzi cui sono stati affidati compiti secondo gli articoli 14–16, 18, 64 e 180 della legge del 29 aprile 1998[^16] sull’agricoltura.
 
 ###### Art. 61 Scambio di dati con l’estero e con organizzazioni internazionali
 
@@ -882,7 +911,7 @@ Nell’ambito dei loro compiti legali, le autorità seguenti possono trattare on
 
 - a. l’USAV: al fine di garantire la sicurezza e l’igiene delle derrate alimentari e degli oggetti d’uso, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché una produzione primaria ineccepibile;
 - b. l’UFAG: al fine di garantire la sicurezza e l’igiene delle derrate alimentari, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché una produzione primaria ineccepibile;
-- c.[^16] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC): ai fini dell’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
+- c.[^17] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC): ai fini dell’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
 - d. le autorità cantonali di esecuzione: al fine di adempiere i loro compiti nei loro rispettivi settori di competenza.
 
 <sup>5</sup>
@@ -891,11 +920,11 @@ Per adempiere i loro compiti legali, le autorità e i servizi qui appresso posso
 
 - a. l’USAV: i dati concernenti la sicurezza e l’igiene delle derrate alimentari e degli oggetti d’uso, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché la produzione primaria;
 - b. l’UFAG: i dati concernenti la sicurezza e l’igiene delle derrate alimentari, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché la produzione primaria;
-- c.[^17] l’UDSC: i dati per l’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
+- c.[^18] l’UDSC: i dati per l’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
 - d. altri servizi federali incaricati di compiti per l’attuazione della presente legge: i dati necessari all’adempimento dei compiti conferiti loro, per quanto il Consiglio federale lo preveda;
 - e. le autorità cantonali di esecuzione: i dati concernenti la sicurezza e l’igiene delle derrate alimentari e degli oggetti d’uso, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché la produzione primaria;
 - f. terzi cui sono stati affidati compiti ufficiali secondo l’articolo 55: i dati necessari all’adempimento dei loro compiti;
-- g. terzi cui sono stati affidati compiti secondo gli articoli 14–16, 18, 64 e 180 della legge del 29 aprile 1998[^18] sull’agricoltura: i dati necessari all’adempimento dei loro compiti.
+- g. terzi cui sono stati affidati compiti secondo gli articoli 14–16, 18, 64 e 180 della legge del 29 aprile 1998[^19] sull’agricoltura: i dati necessari all’adempimento dei loro compiti.
 
 <sup>6</sup>
 
@@ -959,7 +988,7 @@ Per il sistema d’informazione dell’USAV il Consiglio federale disciplina:
 
 ###### Art. 65 Infrazioni commesse nell’azienda, falsità in documenti
 
-Nel settore disciplinato dal diritto sulle derrate alimentari, le disposizioni penali concernenti le infrazioni commesse nell’azienda e la falsità in documenti di cui agli articoli 6, 7 e 15 della legge federale del 22 marzo 1974[^19] sul diritto penale amministrativo sono applicabili anche alle autorità cantonali.
+Nel settore disciplinato dal diritto sulle derrate alimentari, le disposizioni penali concernenti le infrazioni commesse nell’azienda e la falsità in documenti di cui agli articoli 6, 7 e 15 della legge federale del 22 marzo 1974[^20] sul diritto penale amministrativo sono applicabili anche alle autorità cantonali.
 
 ###### Art. 66 Perseguimento penale
 
@@ -967,9 +996,9 @@ Nel settore disciplinato dal diritto sulle derrate alimentari, le disposizioni p
 
 <sup>2</sup> L’ufficio federale cui compete la vigilanza conferita alla Confederazione può obbligare le autorità istruttorie cantonali ad avviare un procedimento.
 
-<sup>3</sup> L’UDSC e l’USAV perseguono e giudicano, nei loro ambiti di competenza, le infrazioni alle prescrizioni concernenti l’importazione, l’esportazione e il transito previste dalla presente legge e dalle sue disposizioni di esecuzione.[^20]
+<sup>3</sup> L’UDSC e l’USAV perseguono e giudicano, nei loro ambiti di competenza, le infrazioni alle prescrizioni concernenti l’importazione, l’esportazione e il transito previste dalla presente legge e dalle sue disposizioni di esecuzione.[^21]
 
-<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 3 e un’altra infrazione perseguibile dall’UDSC, è applicata la pena comminata per l’infrazione più grave; l’UDSC può aumentare la pena adeguatamente.[^21]
+<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 3 e un’altra infrazione perseguibile dall’UDSC, è applicata la pena comminata per l’infrazione più grave; l’UDSC può aumentare la pena adeguatamente.[^22]
 
 ## Sezione 2: Tutela giurisdizionale
 
@@ -1005,9 +1034,9 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 73 Disposizione transitoria
 
-<sup>1</sup> Fino all’emanazione di una legge federale specifica, ma al più tardi fino a quattro anni dopo l’entrata in vigore della presente legge, al tabacco e agli altri articoli per fumatori, nonché ai prodotti del tabacco, si applicano gli articoli 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 e 47–57 della legge del 9 ottobre 1992[^22] sulle derrate alimentari nella versione precedente all’entrata in vigore della presente legge.
+<sup>1</sup> Fino all’emanazione di una legge federale specifica, ma al più tardi fino a quattro anni dopo l’entrata in vigore della presente legge, al tabacco e agli altri articoli per fumatori, nonché ai prodotti del tabacco, si applicano gli articoli 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 e 47–57 della legge del 9 ottobre 1992[^23] sulle derrate alimentari nella versione precedente all’entrata in vigore della presente legge.
 
-<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 30 aprile 2025.[^23]
+<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 30 aprile 2025.[^24]
 
 ###### Art. 74 Referendum ed entrata in vigore
 
@@ -1015,7 +1044,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2017[^24]
+Data dell’entrata in vigore: 1° maggio 2017[^25]
 
 Allegato
 
@@ -1025,37 +1054,38 @@ Allegato
 
 I
 
-La legge del 9 ottobre 1992[^25] sulle derrate alimentari è abrogata, fatto salvo l’articolo 73 della legge del 20 giugno 2014 sulle derrate alimentari.
+La legge del 9 ottobre 1992[^26] sulle derrate alimentari è abrogata, fatto salvo l’articolo 73 della legge del 20 giugno 2014 sulle derrate alimentari.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^26]
+…[^27]
 
 [^1]: RS 101
 [^2]: FF 2011 5017
 [^3]: RS 784.40
 [^4]: RS 680
-[^5]: RS 232.11
-[^6]: RS 814.91
-[^7]: RS 455
-[^8]: RS 812.21
-[^9]: RS 814.91
-[^10]: RS 818.101
-[^11]: RS 910.1
-[^12]: RS 916.40
-[^13]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 n. I 2; 2015 773; 2017 7563 all. n. II 1; 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
-[^14]: RS 946.51
-[^15]: RS 910.1
-[^16]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^5]: Introdotto dall’all. 3 n. 2 della L del 1° ott. 2021 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 457; FF 2019 837).
+[^6]: RS 232.11
+[^7]: RS 814.91
+[^8]: RS 455
+[^9]: RS 812.21
+[^10]: RS 814.91
+[^11]: RS 818.101
+[^12]: RS 910.1
+[^13]: RS 916.40
+[^14]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 n. I 2; 2015 773; 2017 7563 all. n. II 1; 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
+[^15]: RS 946.51
+[^16]: RS 910.1
 [^17]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^18]: RS 910.1
-[^19]: RS 313.0
-[^20]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^18]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^19]: RS 910.1
+[^20]: RS 313.0
 [^21]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^22]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3.]
-[^23]: Introdotto dal n. I della LF del 18 dic. 2020 (Proroga della disposizione transitoria sui prodotti del tabacco), in vigore dal 1° mag. 2021 (RU 2021 240; FF 2020 7669, 8159).
-[^24]: DCF del 16 dic. 2016.
-[^25]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3.]
-[^26]: Le mod. possono essere consultate alla RU 2017 249.
+[^22]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^23]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3.]
+[^24]: Introdotto dal n. I della LF del 18 dic. 2020 (Proroga della disposizione transitoria sui prodotti del tabacco), in vigore dal 1° mag. 2021 (RU 2021 240; FF 2020 7669, 8159).
+[^25]: DCF del 16 dic. 2016.
+[^26]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3.]
+[^27]: Le mod. possono essere consultate alla RU 2017 249.
