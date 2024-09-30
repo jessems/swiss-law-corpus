@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.1"
 title: "Dekret zum Energiegesetz"
 lang: "de"
-version: "2017-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/490.1/versions/1772/show_as_json"
+version: "2024-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/490.1/versions/4017/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4152"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>zum Energiegesetz
 
-Vom 26.01.2017 (Stand 01.07.2017)
+Vom 26.01.2017 (Stand 01.10.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,13 +23,19 @@ beschliesst:
 
 # 1 Erneuerbare Energie
 
-###### § 1 Anteil erneuerbarer Energie – Brauchwarmwassererwärmung
+###### § 1 Anteil erneuerbarer Energie – Wassererwärmer \*
 
-<sup>1</sup> Das Brauchwarmwasser in neuen Wohnbauten, Schulen, Restaurants, Spitälern, Sportbauten, Hallenbädern und weiteren grossen Warmwasserverbrauchern muss zu mindestens 50% mit erneuerbarer Energie oder mit Abwärme erwärmt werden.
+<sup>1</sup> Das Warmwasser in neuen Wohnbauten, Schulen, Restaurants, Spitälern, Sportbauten, Hallenbädern und weiteren grossen Warmwasserverbrauchern muss zu mindestens 50 % mit erneuerbarer Energie oder mit Abwärme erwärmt werden. \*
 
-<sup>2</sup> Absatz 1 gilt auch beim Ersatz eines zentralen Brauchwarmwassererwärmers.
+<sup>2</sup> Abs. 1 gilt auch beim Ersatz eines zentralen Wassererwärmers oder wenn dieser mit zusätzlichen Wassererwärmern ergänzt wird. \*
 
 <sup>3</sup> Ist dies technisch nicht möglich, muss die Bauherrschaft beim Amt für Umweltschutz und Energie eine Ausnahmebewilligung beantragen. Im Gesuch muss nachvollziehbar dargelegt werden, weshalb keine bzw. nicht genügend erneuerbare Energie eingesetzt werden kann.
+
+###### § 1a \* Anteil erneuerbarer Energie – Heizwärmeerzeuger
+
+<sup>1</sup> Bei Neubauten und ab 1. Januar 2026 auch beim Kesselersatz eines Heizwärmeerzeugers in bestehenden Bauten oder beim Brennerersatz eines Heizwärmeerzeugers, welcher älter als 15 Jahre ist, ist ein auf erneuerbaren Energien basierendes System einzusetzen, soweit es technisch möglich und über die Lebensdauer der Anlage wirtschaftlich ist.
+
+<sup>2</sup> Ist dies technisch nicht möglich oder über die Lebensdauer der Anlage nicht wirtschaftlich, so erteilt das Amt für Umweltschutz und Energie auf begründetes Gesuch hin eine Ausnahmebewilligung.
 
 ###### § 2 Erneuerbare Energie
 
@@ -39,38 +45,71 @@ beschliesst:
 - b. Biomasse wie z.B. Holz;
 - c. Geothermie wie z.B. Erdwärmesonden;
 - d. Grundwasser;
-- e. Umweltwärme.
+- e. \* Umweltwärme;
+- f. \* Anschluss an Fern- und Nahwärmenetze;
+- g. \* Abwärme aus z. B. industriellen Prozessen oder Abwasserreinigungsanlagen;
+- h \* erneuerbare flüssige, gasförmige und mit erneuerbarer Energie synthetisch hergestellte Brennstoffe.
 
-<sup>2</sup> Bei der Ermittlung eines Anteils erneuerbarer Energie kann die Wärme aus Wärmekraftkopplungsanlagen (auch aus fossil betriebenen) ebenfalls angerechnet werden.
+<sup>2</sup> Bei der Ermittlung eines Anteils erneuerbarer Energie kann die Wärme aus Wärmekraftkopplungsanlagen ebenfalls angerechnet werden, jedoch nicht aus fossil betriebenen. \*
 
-# 2 Gebäudeenergieausweis
+# 2 … \*
 
-###### § 3 Gebäudeenergieausweis der Kantone (GEAK)
+###### § 3 \* …
 
-<sup>1</sup> Bei Förderbeiträgen für Massnahmen bei der Wärmedämmung von Gebäuden ab einer Fördersumme des Bundes von CHF 10‘000 muss ein GEAK erstellt werden.
+# 3 Ausnahmebestimmung \*
 
-<sup>2</sup> Setzt der Bund für einen solchen Förderbeitrag einen GEAK Plus voraus, so ist ein solcher, als Voraussetzung für den Förderbeitrag, zu erstellen.
+###### § 4 \* Ausnahmebestimmung
 
-<sup>3</sup> Der GEAK hat dem aktuellen energetischen Zustand der Liegenschaft zu entsprechen.
+<sup>1</sup> Die Bestimmungen dieses Dekrets gelten auch dann, wenn keine Bewilligung notwendig ist (Eigenverantwortung).
 
-<sup>4</sup> Förderbeiträge des Kantons sind von dieser Regelung nicht betroffen.
+<sup>2</sup> Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Bestimmungen dieses Dekrets eine unverhältnismässige Härte, so kann die zuständige Behörde von sich aus oder auf Antrag der Eigentümerin oder des Eigentümers Ausnahmen gewähren, wenn dadurch keine öffentlichen Interessen wesentlich verletzt werden.
+
+<sup>3</sup> Die Ausnahmebewilligung, auf die kein Anspruch auf Gewährung besteht, kann mit Bedingungen und/oder Auflagen verknüpft werden.
 
 GS 2017.012
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2219)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/22154)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 26.01.2017 | 01.07.2017 | Erlass | Erstfassung | GS 2017.012 |
+| 19.10.2023 | 01.10.2024 | § 1 | Titel geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 1 Abs. 1 | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 1 Abs. 2 | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 1a | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. e. | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. f. | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. g. | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 1, Bst. h | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 2 Abs. 2 | geändert | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | Titel 2 | aufgehoben | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 3 | aufgehoben | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | Titel 3 | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | § 4 | eingefügt | GS 2024.039 |
+| 19.10.2023 | 01.10.2024 | Anhang 1 | Inhalt geändert | GS 2024.039 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 26.01.2017 | 01.07.2017 | Erstfassung | GS 2017.012 |
+| § 1 | 19.10.2023 | 01.10.2024 | Titel geändert | GS 2024.039 |
+| § 1 Abs. 1 | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| § 1 Abs. 2 | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| § 1a | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 1, Bst. e. | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| § 2 Abs. 1, Bst. f. | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 1, Bst. g. | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 1, Bst. h | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 2 Abs. 2 | 19.10.2023 | 01.10.2024 | geändert | GS 2024.039 |
+| Titel 2 | 19.10.2023 | 01.10.2024 | aufgehoben | GS 2024.039 |
+| § 3 | 19.10.2023 | 01.10.2024 | aufgehoben | GS 2024.039 |
+| Titel 3 | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| § 4 | 19.10.2023 | 01.10.2024 | eingefügt | GS 2024.039 |
+| Anhang 1 | 19.10.2023 | 01.10.2024 | Inhalt geändert | GS 2024.039 |
 
 [^1]: GS 2016.045, SGS 490
