@@ -4,8 +4,8 @@ sr: "414.134.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/553"
 title: "Ordinanza della direzione del PFL del 27 giugno 2005 sulla formazione continua e sulla formazione approfondita al Politecnico federale di Losanna (Ordinanza sulla formazione continua al PFL)"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/553/20170301/it/xml/fedlex-data-admin-ch-eli-cc-2005-553-20170301-it-xml-9.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/553/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2005-553-20241001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della direzione del PFL<br>sulla formazione continua e sulla formazion
 
 (Ordinanza sulla formazione continua al PFL)
 
-del 27 giugno 2005 (Stato 1° marzo 2017)
+del 27 giugno 2005 (Stato 1° ottobre 2024)
 
 La direzione del Politecnico federale di Losanna (PFL),
 
@@ -63,27 +63,27 @@ Rientrano nella formazione approfondita:
 
 <sup>1</sup> La scuola di formazione continua (SFC) del PFL coordina tutte le attività di formazione continua e di formazione approfondita del PFL di cui agli articoli 3 e 4.
 
-<sup>2</sup> La SFC è subordinata al vicepresidente per l’educazione.[^7]
+<sup>2</sup> La SFC è subordinata al vicepresidente per gli affari accademici[^7].[^8]
 
 <sup>3</sup> La prima edizione di programmi di MAS e EM è subordinata all’autorizzazione della direzione del PFL.
 
 <sup>4</sup>
 
-Il vicepresidente per l’educazione:[^8]
+Il vicepresidente per gli affari accademici:[^9]
 
 - a. approva ogni anno il budget e i conti della SFC;
-- b.[^9] nomina i direttori dei programmi di MAS, EM, DAS, CAS e COS;
-- c.[^10] rilascia le autorizzazioni per la prima edizione di programmi di DAS, CAS e COS;
-- d.[^11] approva i regolamenti di studio.
+- b.[^10] nomina i direttori dei programmi di MAS, EM, DAS, CAS e COS;
+- c.[^11] rilascia le autorizzazioni per la prima edizione di programmi di DAS, CAS e COS;
+- d.[^12] approva i regolamenti di studio.
 
 <sup>5</sup>
 
-Il delegato del vicepresidente per l’educazione:[^12]
+Il delegato del vicepresidente per gli affari accademici:[^13]
 
 - a. dirige la SFC;
-- b.[^13] rilascia le autorizzazioni per le edizioni di programmi e le sessioni di formazione che non rientrano nella competenza della direzione del PFL o del vicepresidente per l’educazione;
-- c. decide sul riconoscimento e l’equipollenza dei titoli universitari presentati dai candidati all’ammissione ai programmi come pure sull’ammissibilità dei candidati;
-- d.[^14] notifica le decisioni sull’ammissione ai programmi;
+- b.[^14] rilascia le autorizzazioni per le edizioni di programmi e le sessioni di formazione che non rientrano nella competenza della direzione del PFL o del vicepresidente per gli affari accademici;
+- c. decide sul riconoscimento e l’equipollenza dei titoli ...[^15] presentati dai candidati all’ammissione ai programmi come pure sull’ammissibilità dei candidati;
+- d.[^16] notifica le decisioni sull’ammissione ai programmi;
 - e. sviluppa una strategia nel quadro dei principi di base della formazione continua e della formazione approfondita stabiliti dalla direzione del PFL;
 - f. provvede alla valutazione e al controllo della qualità delle attività di formazione continua e di formazione approfondita;
 - g. provvede a promuovere la formazione continua e la formazione approfondita del PFL.
@@ -93,7 +93,7 @@ Il delegato del vicepresidente per l’educazione:[^12]
 I direttori di programma:
 
 - a. rispondono del buon svolgimento e della gestione del programma di cui sono responsabili;
-- b.[^15] assicurano il promovimento del programma di concerto con la SFC;
+- b.[^17] assicurano il promovimento del programma di concerto con la SFC;
 - c. decidono sull’ammissione dei candidati dichiarati ammissibili.
 
 # Sezione 2: Programmi MAS e EM in formazione continua e in formazione approfondita
@@ -123,7 +123,7 @@ Il business plan comprende almeno:
 
 ###### Art. 8 Ammissibilità e ammissione
 
-<sup>1</sup> Ai programmi di MAS o EM sono ammissibili, sulla base di un dossier, i titolari di un master o di un diploma del PFL o di un altro titolo universitario riconosciuto come equipollente.
+<sup>1</sup> Ai programmi di MAS o EM sono ammissibili, sulla base di un dossier, i titolari di un master o di un diploma del PFL o di un altro titolo di una scuola universitaria[^18] riconosciuto come equipollente.
 
 <sup>2</sup> In casi eccezionali i candidati che non soddisfano la condizione di cui al capoverso 1, ma che sulla base delle conoscenze acquisite e dell’esperienza professionale maturata possiedono un livello di qualificazione adeguato, possono essere dichiarati ammissibili.
 
@@ -137,11 +137,11 @@ Il business plan comprende almeno:
 
 <sup>3</sup> Il titolo è corredato di un «Diploma supplement» in cui sono specificati il livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo.
 
-<sup>4</sup> Chi è stato ammesso come studente regolare e ha seguito interamente o parzialmente un programma di MAS o EM senza conseguire il titolo corrispondente può ricevere dal direttore del programma un attestato di partecipazione in cui sono specificati i corsi seguiti ed eventuali crediti acquisiti.[^16]
+<sup>4</sup> Chi è stato ammesso come studente regolare e ha seguito interamente o parzialmente un programma di MAS o EM senza conseguire il titolo corrispondente può ricevere dal direttore del programma un attestato di partecipazione in cui sono specificati i corsi seguiti ed eventuali crediti acquisiti.[^19]
 
-# Sezione 3: Programmi DAS e CAS in formazione continua e in formazione approfondita[^17]
+# Sezione 3: Programmi DAS e CAS in formazione continua e in formazione approfondita[^20]
 
-###### Art. 10[^18] Scopi, entità e certificati
+###### Art. 10[^21] Scopi, entità e certificati
 
 <sup>1</sup> I programmi di DAS e CAS in formazione continua e in formazione approfondita perseguono gli stessi obiettivi dei programmi di MAS e EM (art. 6 cpv. 1), ma sono incentrati su una problematica specifica.
 
@@ -157,13 +157,13 @@ Le disposizioni concernenti il business plan e il regolamento di studio dei prog
 
 ###### Art. 12 Ammissibilità e ammissione
 
-<sup>1</sup> Ai programmi di DAS e CAS sono ammissibili, sulla base di un dossier, i titolari di un bachelor del PFL o le persone con un livello universitario riconosciuto come equipollente.[^19]
+<sup>1</sup> Ai programmi di DAS e CAS sono ammissibili, sulla base di un dossier, i titolari di un bachelor del PFL o le persone con un titolo di scuola universitaria riconosciuto come equipollente[^22].[^23]
 
 <sup>2</sup> In casi eccezionali i candidati che non soddisfano la condizione di cui al capoverso 1 ma che, sulla base delle conoscenze acquisite e dell’esperienza professionale maturata, possiedono un livello di qualificazione adeguato possono essere dichiarati ammissibili.
 
 <sup>3</sup> Se l’indirizzo o l’organizzazione del programma lo esige, l’ammissione può essere subordinata a condizioni supplementari quali l’acquisizione preliminare di conoscenze o qualifiche particolari, le capacità logistiche disponibili o la composizione dell’assistenza in funzione dei profili e dei percorsi professionali dei candidati.
 
-# Sezione 3a :[^20] Programmi COS in formazione continua
+# Sezione 3a :[^24] Programmi COS in formazione continua
 
 ###### Art. 12a Scopi, entità e certificato
 
@@ -179,7 +179,7 @@ Le disposizioni concernenti il business plan e il regolamento di studio dei prog
 
 ###### Art. 12c Ammissibilità e ammissione
 
-<sup>1</sup> Ai programmi di formazione continua aperta sono ammissibili anche i candidati che non sono in possesso di un titolo universitario.
+<sup>1</sup> Ai programmi di formazione continua aperta sono ammissibili anche i candidati che non sono in possesso di un titolo di una scuola universitaria.
 
 <sup>2</sup> Se l’indirizzo o l’organizzazione del programma lo esige, l’ammissione può essere subordinata a condizioni quali l’acquisizione preliminare di conoscenze o qualifiche particolari da parte dei candidati, le capacità logistiche disponibili o la composizione dell’assistenza in funzione dei profili e dei curricoli professionali dei candidati.
 
@@ -189,7 +189,7 @@ Le disposizioni concernenti il business plan e il regolamento di studio dei prog
 
 <sup>1</sup> Le sessioni di formazione continua breve (corsi, seminari, atelier, giornate di formazione) sono finalizzate all’aggiornamento delle conoscenze e allo sviluppo, l’approfondimento, il trasferimento o lo scambio del patrimonio conoscitivo nei diversi campi della pratica. Le sessioni si basano sulle attività di ricerca condotte nelle unità organizzatrici.
 
-<sup>2</sup> La frequenza alle sessioni di formazione è comprovata da un attestato di partecipazione.[^21]
+<sup>2</sup> La frequenza alle sessioni di formazione è comprovata da un attestato di partecipazione.[^25]
 
 ###### Art. 14 Organizzazione
 
@@ -197,7 +197,7 @@ L’autorizzazione per ciascuna sessione di formazione continua breve si fonda s
 
 ###### Art. 15 Ammissibilità e ammissione
 
-<sup>1</sup> Alle sessioni di formazione continua breve sono ammissibili i titolari di un titolo universitario, gli specialisti qualificati e i professionisti che dimostrano di avere un livello di qualificazione adeguato.
+<sup>1</sup> Alle sessioni di formazione continua breve sono ammissibili i titolari di un titolo di una scuola universitaria, gli specialisti qualificati e i professionisti che dimostrano di avere un livello di qualificazione adeguato.
 
 <sup>2</sup> L’organizzatore della sessione decide sull’ammissione dei candidati, di cui può limitare il numero. Comunica l’elenco dei partecipanti alla SFC.
 
@@ -205,11 +205,11 @@ L’autorizzazione per ciascuna sessione di formazione continua breve si fonda s
 
 ###### Art. 16 Tasse d’iscrizione
 
-Le tasse d’iscrizione, i contributi ai costi e le eventuali esenzioni sono disciplinati dall’ordinanza del 31 maggio 1995[^22] sulle tasse nel settore dei PF.
+Le tasse d’iscrizione, i contributi ai costi e le eventuali esenzioni sono disciplinati dall’ordinanza del 31 maggio 1995[^26] sulle tasse nel settore dei PF.
 
-###### Art. 17[^23] Partenariati
+###### Art. 17[^27] Partenariati
 
-<sup>1</sup> I partenariati con altri istituti universitari per programmi di MAS, EM, DAS, CAS o COS richiedono accordi specifici approvati dalle direzioni degli istituti partner.
+<sup>1</sup> I partenariati con altri istituti del settore universitario[^28] per programmi di MAS, EM, DAS, CAS o COS richiedono accordi specifici approvati dalle direzioni degli istituti partner.
 
 Il conferimento di titoli o certificati congiunti da parte del PFL e di un istituto partner è retto da tali accordi.
 
@@ -221,43 +221,48 @@ IL PFL incoraggia il proprio personale a seguire programmi e sessioni di formazi
 
 ###### Art. 19 Abrogazione e modifica del diritto vigente
 
-### L’ordinanza del 13 dicembre 1999[^24] sulla postformazione presso il Politecnico federale di Losanna è abrogata.
+### L’ordinanza del 13 dicembre 1999[^29] sulla postformazione presso il Politecnico federale di Losanna è abrogata.
 
 ### e 3.
 
-...[^25]
+...[^30]
 
 ###### Art. 20 Disposizione transitoria
 
-I titoli di cui all’articolo 10 dell’ordinanza 13 dicembre 1999[^26] sulla postformazione presso il Politecnico federale di Losanna possono ancora essere conferiti nel quadro di edizioni di programmi di postformazione in corso al momento dell’entrata in vigore della presente ordinanza.
+I titoli di cui all’articolo 10 dell’ordinanza 13 dicembre 1999[^31] sulla postformazione presso il Politecnico federale di Losanna possono ancora essere conferiti nel quadro di edizioni di programmi di postformazione in corso al momento dell’entrata in vigore della presente ordinanza.
 
 ###### Art. 21 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2005.
 
 [^1]: RS 414.110.37
-[^2]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^3]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^4]: Introdotta dal n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^2]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^3]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^4]: Introdotta dalla cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
 [^5]: Originaria lett. d.
-[^6]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^7]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^8]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^9]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^10]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^11]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^12]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^13]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^14]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^15]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^16]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^17]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^18]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^19]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^20]: Introdotta dal n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^21]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^22]: RS 414.131.7
-[^23]: Nuovo testo giusta il n. I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
-[^24]: [RU 2001 1499, 2002 2764, 2004 4335 all. II n. 3]
-[^25]: Le mod. possono essere consultate alla RU 2005 4229.
-[^26]: [RU 2001 1499]
+[^6]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^7]: Nuova espr. giusta la cifra I cpv. 1 dell’O della direzione del PFL del 3 set. 2024, in vigore dal 1° ott. 2024 (RU 2024 505). Di detta mod. é tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^9]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^10]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^11]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^12]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^13]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^14]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^15]: Termine abrogato dalla cifra I cpv. 4 dell’O della direzione del PFL del 3 set. 2024, con effetto dal 1° ott. 2024 (RU 2024 505).
+[^16]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^17]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^18]: Nuova espr. giusta la cifra I cpv. 2 dell’O della direzione del PFL del 3 set. 2024, in vigore dal 1° ott. 2024 (RU 2024 505). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^19]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^20]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^21]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^22]: Nuova espr. giusta la cifra I cpv. 3 dell’O della direzione del PFL del 3 set. 2024, in vigore dal 1° ott. 2024 (RU 2024 505).
+[^23]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^24]: Introdotta dalla cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^25]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^26]: RS 414.131.7
+[^27]: Nuovo testo giusta la cifra I dell’O della direzione del PFL del 14 dic. 2016, in vigore dal 1° mar. 2017 (RU 2017 483).
+[^28]: Nuova espr. giusta la cifra I cpv. 5 dell’O della direzione del PFL del 3 set. 2024, in vigore dal 1° ott. 2024 (RU 2024 505).
+[^29]: [RU 2001 1499, 2002 2764, 2004 4335 all. II n. 3]
+[^30]: Le mod. possono essere consultate alla RU 2005 4229.
+[^31]: [RU 2001 1499]
