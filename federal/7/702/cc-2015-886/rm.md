@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/886"
 title: "Lescha federala dals 20 da mars 2015 davart las abitaziuns secundaras (Lescha davart las abitaziuns secundaras, LAS)"
 short: "LAS"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20160101/rm/xml/fedlex-data-admin-ch-eli-cc-2015-886-20160101-rm-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20241001/rm/xml/fedlex-data-admin-ch-eli-cc-2015-886-20241001-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart las abitaziuns secundaras
 
 (Lescha davart las abitaziuns secundaras, LAS)
 
-dals 20 da mars 2015 (stadi dal 1. da schaner 2016)
+dals 20 da mars 2015 (stadi dal 1. d’october 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -184,11 +184,11 @@ In’abitaziun tenor il dretg vegl en il senn da questa lescha è in’abitaziun
 
 <sup>1</sup> Cun resalva da restricziuns d’utilisaziun existentas u futuras dal dretg chantunal u communal è libra la moda e maniera da l’utilisaziun d’abitaziuns tenor il dretg vegl.
 
-<sup>2</sup> En il rom da la surfatscha utilisada principala preexistenta dastgan talas abitaziuns vegnir renovadas, transfurmadas e reconstruidas danovamain. Sch’i vegnan stgaffidas abitaziuns supplementaras en quest rom, pon quellas vegnir permessas senza ina restricziun d’utilisaziun tenor l’artitgel 7 alinea 1. Las ulteriuras premissas dal dretg federal e dal dretg chantunal restan resalvadas.
+2 Talas abitaziuns dastgan vegnir renovadas, transfurmadas sco er disfatgas e reconstruidas, senza ch’i stoppian vegnir adossadas restricziuns d’utilisaziun tenor l’artitgel 7 alinea 1. En quest connex dastga la surfatscha d’utilisaziun principala vegnir engrondida entaifer las zonas da construcziun per maximalmain 30 pertschient da la surfatscha d’utilisaziun principala che existiva gia avant ils 11 da mars 2012. En quest rom dastgan vegnir stgaffidas abitaziuns ed edifizis supplementars.[^4]
 
-<sup>3</sup> Entaifer las zonas da construcziun dastgan abitaziuns tenor il dretg vegl vegnir engrondidas per maximalmain 30 pertschient da la surfatscha utilisada principala che preexistiva ils 11 da mars 2012, premess ch’i na vegnian stgaffidas naginas abitaziuns supplementaras. Ordaifer las zonas da construcziun èn engrondiments admess en il rom da las prescripziuns davart il construir ordaifer las zonas da construcziun.
+<sup>3</sup> Sche l’engrondiment d’ina abitaziun existenta surpassa la dimensiun tenor l’alinea 2 segunda frasa, è el admess, sche l’abitaziun vegn declerada sco emprima abitaziun en il senn da l’artitgel 7 alinea1 litera a u sco abitaziun explotada turisticamain en il senn da l’artitgel 7 alinea 1 litera b en cumbinaziun cun l’artitgel 7 alinea 2 litera a u b e sche las premissas correspundentas per la permissiun èn ademplidas. L’autoritad che conceda las permissiuns da construcziun ordinescha en la permissiun da construcziun ina restricziun d’utilisaziun correspundenta ed incumbensescha, immediatamain suenter che la permissiun da construcziun è entrada en vigur, l’Uffizi dal register funsil da menziunar en il register funsil la restricziun d’utilisaziun che pertutga il bain immobigliar respectiv.[^5]
 
-<sup>4</sup> Sch’ils engrondiments surpassan la dimensiun tenor l’alinea 3 èn els admess, sche l’abitaziun vegn declerada sco emprima abitaziun en il senn da l’artitgel 7 alinea1 litera a u sco abitaziun explotada turisticamain en il senn da l’artitgel 7 alinea 1 litera b en cumbinaziun cun l’artitgel 7 alinea 2 litera a u b e sche las premissas correspundentas per la permissiun èn ademplidas. L’autoritad che conceda las permissiuns da construcziun ordinescha en la permissiun da construcziun ina restricziun d’utilisaziun correspundenta ed incumbensescha immediatamain suenter che la permissiun da construcziun è entrada en vigur l’Uffizi dal register funsil da menziunar en il register funsil la restricziun d’utilisaziun che pertutga il bain immobigliar respectiv.
+<sup>4</sup> Las ulteriuras premissas dal dretg federal e dal dretg chantunal restan resalvadas. Ordaifer las zonas da construcziun vegn l’admissibladad da midadas architectonicas e da l’utilisaziun giuditgada tenor las disposiziuns da la legislaziun davart la planisaziun dal territori.[^6]
 
 ###### Art. 12 Abus e svilups nungiavischads
 
@@ -218,7 +218,7 @@ L’autoritad che conceda las permissiuns da construcziun sistescha – sin dumo
 
 <sup>3</sup> Ensemen cun la sistida tenor l’alinea 1 litera b ed en cas da mintga prolungaziun ordinescha ella sin custs dal petent che la valur uffiziala da l’abitaziun vegnia stimada da nov.
 
-<sup>4</sup> Il Cusseglier federal regla la durada da la sistida e da sias prolungaziuns sco er ils detagls da la cumprova tenor l’alinea 1 litera b, en spezial las pretensiuns a la publicaziun da l’abitaziun.
+<sup>4</sup> Il Cussegl federal regla la durada da la sistida e da sias prolungaziuns sco er ils detagls da la cumprova tenor l’alinea 1 litera b, en spezial las pretensiuns a la publicaziun da l’abitaziun.
 
 # 6. chapitel Execuziun
 
@@ -242,7 +242,7 @@ L’autoritad ch’è responsabla per la controlla d’abitants en ina vischnanc
 
 ###### Art. 17 Mesiras uffizialas en cas d’ina utilisaziun illegala
 
-<sup>1</sup> Sch’ina abitaziun cun ina restricziun d’utilisaziun tenor l’artitgel 7 alinea 1 na vegn betg duvrada en moda legala, fixescha l’autoritad cumpetenta in termin per il proprietari per restabilir il stadi legal, e quai cun smanatschar cun l’execuziun d’uffizi e cun in chasti tenor l’artitgel 292 dal Cudesch penal[^4]. Sin dumonda dal proprietari po ella conceder ina prolungaziun dal termin en cas motivads.
+<sup>1</sup> Sch’ina abitaziun cun ina restricziun d’utilisaziun tenor l’artitgel 7 alinea 1 na vegn betg duvrada en moda legala, fixescha l’autoritad cumpetenta in termin per il proprietari per restabilir il stadi legal, e quai cun smanatschar cun l’execuziun d’uffizi e cun in chasti tenor l’artitgel 292 dal Cudesch penal[^7]. Sin dumonda dal proprietari po ella conceder ina prolungaziun dal termin en cas motivads.
 
 <sup>2</sup> Sch’il proprietari n’eliminescha betg il stadi illegal entaifer il termin fixà, scumonda l’autoritad cumpetenta l’utilisaziun da l’abitaziun ed ordinescha sia sigillada.
 
@@ -266,9 +266,9 @@ L’autoritad ch’è responsabla per la controlla d’abitants en ina vischnanc
 
 ###### Art. 20 Cumpetenza, procedura e protecziun giuridica
 
-<sup>1</sup> La publicaziun da las dumondas da construcziun e la communicaziun da las decisiuns da construcziun sa drizza definitivamain tenor las prescripziuns chantunalas. Resalvà resta l’artitgel 112 alinea 4 da la Lescha dals 17 da zercladur 2005[^5] davart il Tribunal federal.
+<sup>1</sup> La publicaziun da las dumondas da construcziun e la communicaziun da las decisiuns da construcziun sa drizza definitivamain tenor las prescripziuns chantunalas. Resalvà resta l’artitgel 112 alinea 4 da la Lescha dals 17 da zercladur 2005[^8] davart il Tribunal federal.
 
-<sup>2</sup> Plinavant sa drizzan la cumpetenza, la procedura e la protecziun giuridica – cun resalva da las disposiziuns da questa lescha – tenor la Lescha dals 22 da zercladur 1979[^6] davart la planisaziun dal territori e tenor las disposiziuns executivas respectivas dals chantuns.
+<sup>2</sup> Plinavant sa drizzan la cumpetenza, la procedura e la protecziun giuridica – cun resalva da las disposiziuns da questa lescha – tenor la Lescha dals 22 da zercladur 1979[^9] davart la planisaziun dal territori e tenor las disposiziuns executivas respectivas dals chantuns.
 
 # 7. chapitel Disposiziuns penalas
 
@@ -298,7 +298,7 @@ Il Cussegl federal decretescha las disposiziuns executivas, nun che la lescha de
 
 Las leschas qua sutvart vegnan midadas sco suonda:
 
-…[^7]
+...[^10]
 
 ###### Art. 25 Disposiziuns transitoricas
 
@@ -310,7 +310,7 @@ Las leschas qua sutvart vegnan midadas sco suonda:
 
 <sup>4</sup> Las permissiuns da construcziun ch’èn vegnidas concedidas cun vigur legala avant ils 31 da december 2012 tenor il dretg processual chantunal respectiv restan valaivlas.
 
-<sup>5</sup> Las permissiuns da construcziun ch’èn vegnidas concedidas e ch’èn entradas en vigur tenor il dretg processual chantunal respectiv suenter il 1. da schaner 2013 e fin il mument da l’entrada en vigur da questa lescha restan valaivlas, uschenavant ch’ellas èn vegnidas concedidas sin basa da l’Ordinaziun dals 22 d’avust 2012[^8] davart las abitaziuns secundaras.
+<sup>5</sup> Las permissiuns da construcziun ch’èn vegnidas concedidas e ch’èn entradas en vigur tenor il dretg processual chantunal respectiv suenter il 1. da schaner 2013 e fin il mument da l’entrada en vigur da questa lescha restan valaivlas, uschenavant ch’ellas èn vegnidas concedidas sin basa da l’Ordinaziun dals 22 d’avust 2012[^11] davart las abitaziuns secundaras.
 
 ###### Art. 26 Plans d’utilisaziun speziala che sa refereschan ad in project
 
@@ -340,14 +340,17 @@ Independentamain da las premissas da l’artitgel 7 alinea 2 e dals artitgels 8,
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2016[^9]
+Data da l’entrada en vigur: 1. da schaner 2016[^12]
 
 [^1]: SR 101
 [^2]: BBl 2014 2287
 [^3]: SR 431.02
-[^4]: SR 311.0
-[^5]: SR 173.110
-[^6]: SR 700
-[^7]: Las midadas pon vegnir consultadas en la AS 2015 5657.
-[^8]: [AS 2012 4583, 2013 1257 3549, 2014 3567, 2015 4143]
-[^9]: Conclus dal Cussegl federal dals 4 da dec. 2015.
+[^4]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. d'oct. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^5]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. d'oct. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^6]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. d'oct. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^7]: SR 311.0
+[^8]: SR 173.110
+[^9]: SR 700
+[^10]: Las midadas pon vegnir consultadas en la AS 2015 5657.
+[^11]: [AS 2012 4583; 2013 1257, 3549; 2014 3567; 2015 4143]
+[^12]: Conclus dal Cussegl federal dals 4 da dec. 2015.

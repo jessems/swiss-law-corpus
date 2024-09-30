@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/886"
 title: "Bundesgesetz vom 20. März 2015 über Zweitwohnungen (Zweitwohnungsgesetz, ZWG)"
 short: "ZWG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2015-886-20160101-de-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2015-886-20241001-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über Zweitwohnungen
 
 (Zweitwohnungsgesetz, ZWG)
 
-vom 20. März 2015 (Stand am 1. Januar 2016)
+vom 20. März 2015 (Stand am 1. Oktober 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -182,11 +182,11 @@ Eine altrechtliche Wohnung im Sinne dieses Gesetzes ist eine Wohnung, die am 11.
 
 <sup>1</sup> Altrechtliche Wohnungen sind unter Vorbehalt bestehender oder künftiger Nutzungsbeschränkungen des kantonalen oder kommunalen Rechts in der Art der Wohnnutzung frei.
 
-<sup>2</sup> Solche Wohnungen dürfen im Rahmen der vorbestandenen Hauptnutzfläche erneuert, umgebaut und wieder aufgebaut werden. Werden in diesem Rahmen zusätzliche Wohnungen geschaffen, so können diese bewilligt werden, ohne dass eine Nutzungsbeschränkung nach Artikel 7 Absatz 1 auferlegt werden muss. Die übrigen Voraussetzungen des Bundesrechts und des kantonalen Rechts bleiben vorbehalten.
+<sup>2</sup> Solche Wohnungen dürfen, ohne dass Nutzungsbeschränkungen nach Artikel 7 Absatz 1 auferlegt werden müssen, erneuert, umgebaut sowie abgebrochen und neu aufgebaut werden. Innerhalb der Bauzonen darf dabei die Hauptnutzfläche um maximal 30 Prozent der am 11. März 2012 vorbestehenden Hauptnutzfläche erweitert werden. In diesem Rahmen dürfen zusätzliche Wohnungen und Gebäude geschaffen werden.[^4]
 
-<sup>3</sup> Altrechtliche Wohnungen dürfen innerhalb der Bauzonen um maximal 30 Prozent der am 11. März 2012 vorbestehenden Hauptnutzfläche erweitert werden, sofern keine zusätzlichen Wohnungen geschaffen werden. Ausserhalb der Bauzonen bleiben Erweiterungen im Rahmen der Vorschriften über das Bauen ausserhalb der Bauzonen zulässig.
+<sup>3</sup> Übersteigt die Erweiterung einer bestehenden Wohnung das Mass von Absatz 2 zweiter Satz, so ist sie zulässig, wenn die Wohnung als Erstwohnung im Sinne von Artikel 7 Absatz 1 Buchstabe a oder als touristisch bewirtschaftete Wohnung im Sinne von Artikel 7 Absatz 1 Buchstabe b in Verbindung mit Artikel 7 Absatz 2 Buchstabe a oder b deklariert wird und die entsprechenden Bewilligungsvoraussetzungen erfüllt sind. Die Baubewilligungsbehörde ordnet in der Baubewilligung eine entsprechende Nutzungsbeschränkung an und weist unmittelbar nach Rechtskraft der Baubewilligung das Grundbuchamt an, die Nutzungsbeschränkung zum betreffenden Grundstück im Grundbuch anzumerken.[^5]
 
-<sup>4</sup> Übersteigen Erweiterungen das Mass nach Absatz 3, so sind sie zulässig, wenn die Wohnung als Erstwohnung im Sinne von Artikel 7 Absatz 1 Buchstabe a oder als touristisch bewirtschaftete Wohnung im Sinne von Artikel 7 Absatz 1 Buchstabe b in Verbindung mit Artikel 7 Absatz 2 Buchstabe a oder b deklariert wird und die entsprechenden Bewilligungsvoraussetzungen erfüllt sind. Die Baubewilligungsbehörde ordnet in der Baubewilligung eine entsprechende Nutzungsbeschränkung an und weist unmittelbar nach Rechtskraft der Baubewilligung das Grundbuchamt an, die Nutzungsbeschränkung zum betreffenden Grundstück im Grundbuch anzumerken.
+<sup>4</sup> Die übrigen Voraussetzungen des Bundesrechts und des kantonalen Rechts bleiben vorbehalten. Ausserhalb der Bauzonen beurteilt sich die Zulässigkeit von baulichen und nutzungsmässigen Änderungen nach den Bestimmungen der Raumplanungsgesetzgebung.[^6]
 
 ###### Art. 12 Missbrauch und unerwünschte Entwicklungen
 
@@ -240,7 +240,7 @@ Die Behörde, die für die Einwohnerkontrolle in einer Gemeinde mit einem Zweitw
 
 ###### Art. 17 Amtliche Massnahmen bei unrechtmässiger Nutzung
 
-<sup>1</sup> Wird eine Wohnung mit einer Nutzungsbeschränkung nach Artikel 7 Absatz 1 nicht rechtmässig genutzt, so setzt die zuständige Behörde der Eigentümerin oder dem Eigentümer unter Androhung der Ersatzvornahme und der Strafe nach Artikel 292 des Strafgesetzbuches[^4] eine Frist zur Wiederherstellung des rechtmässigen Zustands. Sie kann auf Antrag der Eigentümerin oder des Eigentümers in begründeten Fällen eine Nachfrist ansetzen.
+<sup>1</sup> Wird eine Wohnung mit einer Nutzungsbeschränkung nach Artikel 7 Absatz 1 nicht rechtmässig genutzt, so setzt die zuständige Behörde der Eigentümerin oder dem Eigentümer unter Androhung der Ersatzvornahme und der Strafe nach Artikel 292 des Strafgesetzbuches[^7] eine Frist zur Wiederherstellung des rechtmässigen Zustands. Sie kann auf Antrag der Eigentümerin oder des Eigentümers in begründeten Fällen eine Nachfrist ansetzen.
 
 <sup>2</sup> Behebt die Eigentümerin oder der Eigentümer den rechtswidrigen Zustand nicht fristgerecht, so untersagt die zuständige Behörde die Benutzung der Wohnung und ordnet deren Versiegelung an.
 
@@ -264,9 +264,9 @@ Die Behörde, die für die Einwohnerkontrolle in einer Gemeinde mit einem Zweitw
 
 ###### Art. 20 Zuständigkeit, Verfahren und Rechtsschutz
 
-<sup>1</sup> Die Ausschreibung von Baugesuchen und die Mitteilung von Bauentscheiden richten sich abschliessend nach den jeweiligen kantonalen Vorgaben. Artikel 112 Absatz 4 des Bundesgerichtsgesetzes vom 17. Juni 2005[^5] bleibt vorbehalten.
+<sup>1</sup> Die Ausschreibung von Baugesuchen und die Mitteilung von Bauentscheiden richten sich abschliessend nach den jeweiligen kantonalen Vorgaben. Artikel 112 Absatz 4 des Bundesgerichtsgesetzes vom 17. Juni 2005[^8] bleibt vorbehalten.
 
-<sup>2</sup> Im Weiteren richten sich die Zuständigkeit, das Verfahren und der Rechtsschutz unter Vorbehalt der Bestimmungen dieses Gesetzes nach dem Raumplanungsgesetz vom 22. Juni 1979[^6] und den dazugehörigen Ausführungsbestimmungen der Kantone.
+<sup>2</sup> Im Weiteren richten sich die Zuständigkeit, das Verfahren und der Rechtsschutz unter Vorbehalt der Bestimmungen dieses Gesetzes nach dem Raumplanungsgesetz vom 22. Juni 1979[^9] und den dazugehörigen Ausführungsbestimmungen der Kantone.
 
 # 7. Kapitel: Strafbestimmungen
 
@@ -296,7 +296,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen, soweit das Gesetz nicht die
 
 Die nachstehenden Gesetze werden wir folgt geändert:
 
-…[^7]
+…[^10]
 
 ###### Art. 25 Übergangsbestimmungen
 
@@ -308,7 +308,7 @@ Die nachstehenden Gesetze werden wir folgt geändert:
 
 <sup>4</sup> Die vor dem 31. Dezember 2012 gemäss jeweiligem kantonalem Verfahrensrecht rechtskräftig erteilten Baubewilligungen bleiben gültig.
 
-<sup>5</sup> Die nach dem 1. Januar 2013 gemäss jeweiligem kantonalem Verfahrensrecht bis zum Inkrafttreten dieses Gesetzes erteilten, rechtskräftig gewordenen Baubewilligungen bleiben gültig, soweit sie sich auf die Verordnung vom 22. August 2012[^8] über Zweitwohnungen abstützen.
+<sup>5</sup> Die nach dem 1. Januar 2013 gemäss jeweiligem kantonalem Verfahrensrecht bis zum Inkrafttreten dieses Gesetzes erteilten, rechtskräftig gewordenen Baubewilligungen bleiben gültig, soweit sie sich auf die Verordnung vom 22. August 2012[^11] über Zweitwohnungen abstützen.
 
 ###### Art. 26 Projektbezogene Sondernutzungspläne
 
@@ -338,14 +338,17 @@ Unabhängig von den Voraussetzungen nach Artikel 7 Absatz 2, Artikel 8, 9 oder 2
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2016[^9]
+Datum des Inkrafttretens: 1. Januar 2016[^12]
 
 [^1]: SR 101
 [^2]: BBl 2014 2287
 [^3]: SR 431.02
-[^4]: SR 311.0
-[^5]: SR 173.110
-[^6]: SR 700
-[^7]: Die Änderungen können unter AS 2015 5657 konsultiert werden.
-[^8]: [AS 2012 4583, 2013 1257 3549, 2014 3567, 2015 4143]
-[^9]: BRB vom 4. Dez. 2015
+[^4]: Fassung gemäss Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Okt. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^5]: Fassung gemäss Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Okt. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^6]: Fassung gemäss Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Okt. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^7]: SR 311.0
+[^8]: SR 173.110
+[^9]: SR 700
+[^10]: Die Änderungen können unter AS 2015 5657 konsultiert werden.
+[^11]: [AS 2012 4583, 2013 1257 3549, 2014 3567, 2015 4143]
+[^12]: BRB vom 4. Dez. 2015

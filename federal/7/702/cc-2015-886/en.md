@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/886"
 title: "Federal Act of 20 March 2015 on Second Homes (Second Homes Act, SHA)"
 short: "SHA"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20160101/en/xml/fedlex-data-admin-ch-eli-cc-2015-886-20160101-en-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20241001/en/xml/fedlex-data-admin-ch-eli-cc-2015-886-20241001-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act*<br>*on Second Homes
 
 (Second Homes Act, SHA)
 
-of 20 March 2015 (Status as of 1 January 2016)
+of 20 March 2015 (Status as of 1 October 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -30,7 +30,7 @@ decrees:
 
 ###### Art. 1 Subject matter
 
-This Act regulates the permissibility of building new homes together with changes to the structure and use of existing homes in communes with a proportion of second homes exceeding 20 per cent.
+This Act regulates the permissibility of building new homes and of making changes to the structure and use of existing homes in communes with a proportion of second homes exceeding 20 per cent.
 
 ###### Art. 2 Definitions
 
@@ -184,11 +184,11 @@ A home subject to the previous law under this Act is a home that lawfully existe
 
 <sup>1</sup> Homes subject to the previous law are not subject to any restrictions on residential use; existing or future restrictions on use under the cantonal or communal law are reserved.
 
-<sup>2</sup> Such homes may be renovated, converted or rebuilt within the limits of their pre-existing main usable area. If by doing so additional homes are created, these may be authorised without any requirement to impose a restriction on use under Article 7 paragraph 1, subject to any other requirements of federal and cantonal law.
+<sup>2</sup> Such homes may be renovated, converted, or demolished and rebuilt without any requirement to impose restrictions on use under Article 7 paragraph 1. Within building zones, the main useable area may be extended by a maximum of 30 per cent of the main usable area existing on 11 March 2012. Within these limits, additional homes and buildings may be created.[^4]
 
-<sup>3</sup> Homes subject to the previous law within building zones may be extended by a maximum of 30 per cent of the main usable area existing on 11 March 2012, provided no additional homes are created. Outside building zones, extensions are permitted in accordance with the regulations on building outside building zones.
+<sup>3</sup> If the extension of an existing home exceeds the area mentioned in the second sentence of paragraph 2, the extension shall be permitted provided the home is declared to be a principal home as defined in Article 7 paragraph 1 letter a or a home intended as managed tourist accommodation as defined in Article 7 paragraph 1 letter b in conjunction with Article 7 paragraph 2 letter a or b and the relevant authorisation requirements are met. The building authority shall order a corresponding restriction on use in the building permit and instruct the land registry to note the restriction on use in the land register as soon as the building permit becomes legally effective.[^5]
 
-<sup>4</sup> Extensions that exceed the dimensions mentioned in paragraph 3 are permitted if the home is declared to be a principal home as defined in Article 7 paragraph 1 letter a or a home intended as managed tourist accommodation as defined in Article 7 paragraph 1 letter b in conjunction with Article 7 paragraph 2 letter a or b and the relevant authorisation requirements are met. The building authority shall order a corresponding restriction on use in the building permit and instruct the land registry to note the restriction on use in the land register as soon as the building permit becomes legally effective.
+<sup>4</sup> The foregoing is subject to any other requirements of federal and cantonal law. Outside building zones, the permissibility of changes to structure and use shall be determined in accordance with the provisions of the spatial planning legislation.[^6]
 
 ###### Art. 12 Abuse and undesirable developments
 
@@ -200,7 +200,7 @@ A home subject to the previous law under this Act is a home that lawfully existe
 
 ###### Art. 13 Amendment
 
-The amendment of the following restrictions on use require a building permit:
+The amendment of the following restrictions on use requires a building permit:
 
 - a. a change in use under Article 7 paragraph 1 letter a to use as a home intended as managed tourist accommodation;
 - b. a change in use within the categories of use under Article 7 paragraph 2.
@@ -242,13 +242,13 @@ The authority responsible for the residents’ register office in a commune with
 
 ###### Art. 17 Official measures in the case of unlawful use
 
-<sup>1</sup> If a home with a restriction on use under Article 7 paragraph 1 is not used in accordance with the law, the competent authority shall set a deadline for the owner to restore the lawful position under notice of substitute performance and the penalty under Article 292 of the Criminal Code[^4] in the event of failure to do so. The authority may extend the deadline at the request of the owner in justified cases.
+<sup>1</sup> If a home with a restriction on use under Article 7 paragraph 1 is not used in accordance with the law, the competent authority shall set a deadline for the owner to restore the lawful position under notice of substitute performance and the penalty under Article 292 of the Criminal Code[^7] in the event of failure to do so. The authority may extend the deadline at the request of the owner in justified cases.
 
 <sup>2</sup> If the owner fails to restore the lawful position within the relevant deadline, the competent authority shall prohibit the use of the home and order it to be sealed.
 
 <sup>3</sup> The competent authority shall take the measures required to restore the lawful position. In particular, it may rent out the home subject to compliance with the restriction on use under Article 7 paragraph 1.
 
-<sup>4</sup> If members of the competent building authorities or their employees become aware of offences in the course of their official activities, they are required to report the same immediately to the the supervisory authority in accordance with Article 15.
+<sup>4</sup> If members of the competent building authorities or their employees become aware of offences in the course of their official activities, they are required to report the same immediately to the supervisory authority in accordance with Article 15.
 
 ###### Art. 18 Official measures in the event of unlawful use
 
@@ -266,9 +266,9 @@ The authority responsible for the residents’ register office in a commune with
 
 ###### Art. 20 Jurisdiction, procedure and rights of appeal
 
-<sup>1</sup> The assessment of applications for building permits and notification of decisions on building permits shall be governed exclusively by the relevant cantonal provisions. Article 112 paragraph 4 of the Federal Supreme Court Act of 17 June 2005[^5] is reserved.
+<sup>1</sup> The assessment of applications for building permits and notification of decisions on building permits shall be governed exclusively by the relevant cantonal provisions. Article 112 paragraph 4 of the Federal Supreme Court Act of 17 June 2005[^8] is reserved.
 
-<sup>2</sup> In addition and subject to the provisions of this Act, jurisdiction, procedures and rights of appeal are governed by the Spatial Planning Act of 22 June 1979[^6] and the related cantonal implementing provisions.
+<sup>2</sup> In addition and subject to the provisions of this Act, jurisdiction, procedures and rights of appeal are governed by the Spatial Planning Act of 22 June 1979[^9] and the related cantonal implementing provisions.
 
 # Chapter 7 Criminal Provisions
 
@@ -292,13 +292,13 @@ The authority responsible for the residents’ register office in a commune with
 
 ###### Art. 23 Implementing provisions
 
-The Federal Council shall shall issue the implementing provisions unless the law declares the cantons to be responsible therefor.
+The Federal Council shall issue the implementing provisions unless the law declares the cantons to be responsible therefor.
 
 ###### Art. 24 Amendment of other legislation
 
 The following acts are amended as follows:
 
-…[^7]
+…[^10]
 
 ###### Art. 25 Transitional provisions
 
@@ -310,7 +310,7 @@ The following acts are amended as follows:
 
 <sup>4</sup> Building permits that were granted and took legal effect before 31 December 2012 under the relevant cantonal procedural law shall remain valid.
 
-<sup>5</sup> Building permits that were granted and took legal effect in accordance with relevant cantonal procedural law after 1 January 2013 but before this Act came into force shall remain valid provided they are based on the Ordinance of 22 August 2012[^8] on Second Homes.
+<sup>5</sup> Building permits that were granted and took legal effect in accordance with relevant cantonal procedural law after 1 January 2013 but before this Act came into force shall remain valid provided they are based on the Ordinance of 22 August 2012[^11] on Second Homes.
 
 ###### Art. 26 Project-related special land use plans
 
@@ -340,14 +340,17 @@ Irrespective of the requirements of Article 7 paragraph 2 and Articles 8, 9 or 2
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2016[^9]
+Commencement date: 1 January 2016[^12]
 
 [^1]: SR 101
 [^2]: BBl 2014 2287
 [^3]: SR 431.02
-[^4]: SR 311.0
-[^5]: SR 173.110
-[^6]: SR 700
-[^7]: The amendments may be consulted under AS 2015 5657.
-[^8]: [AS 2012 4583; 2013 1257, 3549; 2014 3567; 2015 4143]
-[^9]: FCD of 4 Dec. 2015.
+[^4]: Amended by No I of the FA of 15 March 2024, in force since 1 Oct. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^5]: Amended by No I of the FA of 15 March 2024, in force since 1 Oct. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^6]: Amended by No I of the FA of 15 March 2024, in force since 1 Oct. 2024 (AS 2024 501; BBl 2023 1480, 2025).
+[^7]: SR 311.0
+[^8]: SR 173.110
+[^9]: SR 700
+[^10]: The amendments may be consulted under AS 2015 5657.
+[^11]: [AS 2012 4583; 2013 1257, 3549; 2014 3567; 2015 4143]
+[^12]: FCD of 4 Dec. 2015.
