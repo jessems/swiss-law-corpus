@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/118"
 title: "Legge federale del 29 settembre 2023 sullo sgravio delle imprese dai costi della regolamentazione (Legge sullo sgravio delle imprese, LSgrI)"
 short: "LSgrI"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/118/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2024-118-20240401-it-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/118/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2024-118-20241001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale <br>sullo sgravio delle imprese dai costi della regolamentazione
 
 (Legge sullo sgravio delle imprese, LSgrI)
 
-del 29 settembre 2023 (Stato 1° aprile 2024)
+del 29 settembre 2023 (Stato 1° ottobre 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,23 +23,98 @@ visto l’articolo 173 capoverso 2 della Costituzione federale[^1]; <br>visto il
 
 decreta:
 
-# Sezione 1: ...
+# Sezione 1: Emanazione di norme: principi
 
-###### Art. 1 a 3[^3]
+###### Art. 1 Legislazione
 
-# Sezione 2: ...
+La Confederazione si adopera affinché nei suoi atti normativi la regolamentazione sia efficiente per l’economia nel suo insieme e poco onerosa per le imprese. In particolare, osserva i seguenti principi:
 
-###### Art. 4 e 5[^4]
+- a. la scelta ricade sulla variante normativa che presenta il miglior rapporto costi-benefici per l’economia nel suo insieme;
+- b. l’onere dei costi della regolamentazione per le imprese è analizzato in modo trasparente nella fase iniziale del processo legislativo;
+- c. l’onere per le piccole e medie imprese non è sproporzionato;
+- d. la regolamentazione è concepita in modo da favorire l’innovazione ed essere tecnologicamente neutrale;
+- e. la regolamentazione è concepita in modo da non influire sulla concorrenza e da non produrre distorsioni della stessa, siano esse effettive o potenziali, tra le imprese;
+- f. gli atti normativi sono redatti in modo appropriato, chiaro e conforme alle esigenze dei destinatari.
 
-# Sezione 3: ...
+###### Art. 2 Esecuzione
 
-###### Art. 6 a 8[^5]
+La Confederazione imposta l’esecuzione dei suoi atti normativi in modo da ridurre al minimo l’onere amministrativo per le imprese. In particolare, osserva i seguenti principi:
+
+- a. il numero di enti a cui le imprese devono rivolgersi è ridotto al minimo;
+- b. le norme sono comunicate alle imprese in modo appropriato, chiaro e conforme alle esigenze dei destinatari;
+- c. le procedure di primo grado del diritto dell’economia sono eseguite in modo rapido e semplice; la loro durata è limitata mediante termini ordinatori;
+- d. per i contatti con le autorità sono sfruttate tutte le possibilità offerte dai mezzi elettronici;
+- e. i moduli sono uniformi e semplici;
+- f. il controllo sulle imprese è esercitato in funzione dei rischi.
+
+###### Art. 3 Valutazione
+
+<sup>1</sup> Il diritto vigente e la sua esecuzione sono periodicamente sottoposti a verifica per individuare le possibilità di sgravio delle imprese dai costi della regolamentazione.
+
+<sup>2</sup> Le verifiche del diritto vigente esaminano anche l’economicità.
+
+# Sezione 2: Elaborazione degli atti normativi
+
+###### Art. 4 Obblighi di verifica
+
+<sup>1</sup>
+
+Nell’elaborazione degli atti normativi federali, le unità responsabili dell’Amministrazione federale verificano se:
+
+- a. per le piccole e medie imprese possano essere previste norme semplificate o comportanti costi inferiori;
+- b. si possa fare a meno di prevedere requisiti più severi rispetto a quelli previsti da regolamentazioni comparabili di altri Paesi;
+- c. l’esecuzione della regolamentazione possa essere semplificata con l’ausilio di mezzi elettronici;
+- d. l’abrogazione di una regolamentazione nello stesso settore consenta lo sgravio delle imprese interessate.
+
+<sup>2</sup> I risultati di tali verifiche sono riportati nel rapporto esplicativo posto in consultazione e nel messaggio del Consiglio federale. Se le possibilità di sgravio delle imprese di cui al capoverso 1 non vengono sfruttate, nel rapporto esplicativo e nel messaggio occorre indicarne i motivi.
+
+###### Art. 5 Stima dei costi della regolamentazione
+
+<sup>1</sup> Nell’elaborazione degli atti normativi federali, le unità responsabili dell’Amministrazione federale stimano i costi unici e i costi ricorrenti a carico delle imprese derivanti dagli obblighi di fare, tollerare o astenersi. Il Dipartimento federale dell’economia, della formazione e della ricerca fornisce le basi metodologiche.
+
+<sup>2</sup> I costi stimati sono riportati nella proposta al Consiglio federale, nel rapporto esplicativo posto in consultazione e nel messaggio del Consiglio federale. Per quanto possibile, i costi sono rapportati ai benefici attesi dalla regolamentazione.
+
+<sup>3</sup> I costi stimati sono per quanto possibile espressi in cifre. Se ciò non è fattibile, sono esposti in forma descrittiva e indicando il motivo per cui non possono essere espressi in cifre.
+
+<sup>4</sup> Nel corso del processo legislativo le unità responsabili aggiornano i risultati della stima dei costi della regolamentazione. Riferiscono l’esito degli aggiornamenti al servizio cui compete il monitoraggio dell’onere derivante dalla regolamentazione.
+
+# Sezione 3: Monitoraggio e studi settoriali
+
+###### Art. 6 Monitoraggio dell’onere derivante dai costi della regolamentazione
+
+<sup>1</sup> Il Consiglio federale monitora l’evoluzione dei costi della regolamentazione per le imprese.
+
+<sup>2</sup> Designa il servizio responsabile del monitoraggio.
+
+###### Art. 7 Studi settoriali
+
+<sup>1</sup> Nei suoi obiettivi annuali, il Consiglio federale designa da tre a cinque settori da sottoporre a una valutazione esterna finalizzata a determinare se sussista un potenziale di sgravio per le imprese (studi settoriali).
+
+<sup>2</sup> Ogni anno i dipartimenti propongono al Consiglio federale lo svolgimento di uno studio settoriale in almeno un settore di loro competenza.
+
+<sup>3</sup> I Cantoni e le associazioni mantello nazionali dell’economia possono proporre al Consiglio federale settori da sottoporre a valutazione.
+
+<sup>4</sup> Gli studi settoriali presentano le possibili misure di miglioramento e ne descrivono l’impatto sull’economia nel suo insieme. Sono pubblicati.
+
+<sup>5</sup> I dipartimenti sottopongono i risultati degli studi settoriali al Consiglio federale e presentano una proposta sul seguito da darvi.
+
+###### Art. 8 Rapporto
+
+<sup>1</sup> Ogni quattro anni il Consiglio federale sottopone all’Assemblea federale un rapporto sullo sgravio delle imprese dai costi della regolamentazione.
+
+<sup>2</sup>
+
+Il rapporto contiene:
+
+- a. i risultati del monitoraggio dei costi della regolamentazione per le imprese;
+- b. le proposte di sgravio formulate negli studi settoriali;
+- c. un riepilogo delle misure adottate dal Consiglio federale per sgravare le imprese dai costi della regolamentazione.
 
 # Sezione 4: Piattaforma elettronica per i servizi offerti dalle autorità
 
 ###### Art. 9 Scopo
 
-<sup>1</sup> La Segreteria di Stato dell’economia (SECO) gestisce una piattaforma elettronica centralizzata per facilitare l’accesso ai servizi offerti dalle autorità alle imprese e alle altre unità IDI ai sensi della legge federale del 18 giugno 2010[^6] sul numero d’identificazione delle imprese.
+<sup>1</sup> La Segreteria di Stato dell’economia (SECO) gestisce una piattaforma elettronica centralizzata per facilitare l’accesso ai servizi offerti dalle autorità alle imprese e alle altre unità IDI ai sensi della legge federale del 18 giugno 2010[^3] sul numero d’identificazione delle imprese.
 
 <sup>2</sup> Può consentire l’accesso alla piattaforma anche ai privati, sempre che i servizi loro offerti dalle autorità siano paragonabili a quelli offerti alle imprese e alle altre unità IDI.
 
@@ -57,7 +132,7 @@ Offre loro le seguenti possibilità, sempre che il diritto applicabile non vi si
 
 <sup>3</sup> Fornisce alle autorità le interfacce per collegare i loro sistemi alla piattaforma.
 
-###### Art. 11[^7]
+###### Art. 11[^4]
 
 ###### Art. 12 Utilizzo per l’esecuzione del diritto cantonale
 
@@ -107,7 +182,7 @@ Il Dipartimento federale dell’economia, della formazione e della ricerca disci
 
 ###### Art. 18 Principio di trasparenza
 
-<sup>1</sup> I dati memorizzati sulla piattaforma non sono considerati documenti ufficiali della SECO ai sensi della legge del 17 dicembre 2004[^8] sulla trasparenza.
+<sup>1</sup> I dati memorizzati sulla piattaforma non sono considerati documenti ufficiali della SECO ai sensi della legge del 17 dicembre 2004[^5] sulla trasparenza.
 
 <sup>2</sup> I documenti trasmessi alle autorità o dalle autorità attraverso la piattaforma sono considerati documenti ufficiali delle autorità in questione.
 
@@ -123,7 +198,9 @@ Il Dipartimento federale dell’economia, della formazione e della ricerca disci
 
 Il Consiglio federale emana le disposizioni di esecuzione.
 
-###### Art. 21[^9]
+###### Art. 21
+
+...[^6]
 
 ###### Art. 22 Referendum, entrata in vigore e durata di validità
 
@@ -131,18 +208,15 @@ Il Consiglio federale emana le disposizioni di esecuzione.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> ... [^10]
+<sup>3</sup> La sezione 3 (art. 6–8) ha effetto per i dieci anni successivi all’entrata in vigore.[^7]
 
-Data dell’entrata in vigore[^11] <br>Art. 9, 10, 12-20 e 22 cpv. 1 e 2: 1° aprile 2024<br>Art. 1-8 e 22 cpv. 3: 1° ottobre 2024<br>Art 11: in un secondo tempo
+Data dell’entrata in vigore[^8] <br>Art. 9, 10, 12-20 e 22 cpv. 1 e 2: 1° aprile 2024<br>Art. 1-8 , 21 e 22 cpv. 3: 1° ottobre 2024<br>Art 11: in un secondo tempo
 
 [^1]: RS 101
 [^2]: FF 2023 166
-[^3]: In vigore dal 1° ott. 2024.
-[^4]: In vigore dal 1° ott. 2024.
-[^5]: In vigore dal 1° ott. 2024.
-[^6]: RS 431.03
-[^7]: In vigore in un secondo tempo.
-[^8]: RS 152.3
-[^9]: In vigore dal 1° ott. 2024.
-[^10]: In vigore dal 1° ott. 2024.
-[^11]: DCF del 15 mar. 2024.
+[^3]: RS 431.03
+[^4]: In vigore in un secondo tempo.
+[^5]: RS 152.3
+[^6]: La mod. può essere consultata alla RU 2024 118.
+[^7]: In vigore fino al 30 set. 2034.
+[^8]: DCF del 15 mar. 2024.
