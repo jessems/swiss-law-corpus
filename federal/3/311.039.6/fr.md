@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/584"
 title: "Ordonnance du 9 octobre 2019 sur les mesures visant à promouvoir la sécurité des minorités ayant un besoin de protection particulier (OSMP)"
 short: "OSMP"
 lang: "fr"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/584/20191101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-584-20191101-fr-xml-6.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/584/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-584-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les mesures visant à promouvoir la sécurité des minorités
 
 (OSMP)
 
-du 9 octobre 2019 (État le 1<sup>er</sup> novembre 2019)
+du 9 octobre 2019 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -135,6 +135,8 @@ La décision ou le contrat fixe notamment:
 
 <sup>1</sup> Les demandes d’aides financières sont déposées auprès de l’Office fédéral de la police (fedpol) au plus tard le 30 juin de l’année précédant le début de la mesure à soutenir.
 
+<sup>1bis</sup> S’il subsiste des risques imprévisibles en matière de sécurité, des demandes de mesures architectoniques et techniques au sens de l’art. 4, let. a, peuvent être déposées en tout temps.[^6]
+
 <sup>2</sup>
 
 Les demandes contiennent:
@@ -198,3 +200,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2019.
 [^3]: RS 514.54
 [^4]: RS 616.1
 [^5]: RS 616.1
+[^6]: Introduit par le ch. I de l’O du 21 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 451).
