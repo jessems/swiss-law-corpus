@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/237037/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 327
 Verordnung
 über den Justizvollzug
 (JVV)
-vom 24. März 2016 (Stand 1. Juli 2021)
+vom 24. März 2016 (Stand 1. Oktober 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 53 des Gesetzes über den Justizvollzug vom 14. September 20151,
@@ -392,6 +392,10 @@ der Staatsanwaltschaft oder dem Gericht Gelegenheit zur Stellungnahme. *
 3
 
 Der Staatsanwalt oder die Staatsanwältin beziehungsweise der Präsident oder die Präsidentin des zuständigen Gerichtes entscheidet über Entlassungen. *
+4
+
+Der Vollzugs- und Bewährungsdienst ist im vorzeitigen Strafvollzug zuständig für die
+Gewährung der Opferinformation im Sinn von Artikel 92a StGB. *
 
 § 18
 
@@ -428,13 +432,13 @@ Vollzugsunterbrechung
 Der Vollzugs- und Bewährungsdienst kann im Sinn von Artikel 92 StGB eine Unterbrechung des Vollzuges aus wichtigen Gründen bewilligen.
 1
 
-2
-
-Die Bewilligung einer Unterbrechung kann mit Auflagen, insbesondere über das Verhalten, über die Beschäftigung, über den Aufenthaltsort oder über die Meldepflicht, sowie mit der Anordnung einer Beaufsichtigung oder Betreuung verbunden werden.
-
 8
 
 Nr. 327
+
+2
+
+Die Bewilligung einer Unterbrechung kann mit Auflagen, insbesondere über das Verhalten, über die Beschäftigung, über den Aufenthaltsort oder über die Meldepflicht, sowie mit der Anordnung einer Beaufsichtigung oder Betreuung verbunden werden.
 
 § 21
 
@@ -482,18 +486,16 @@ h.
 den Abbruch des Vollzuges,
 i.
 die Beendigung des Vollzuges.
-
-§ 23 *
-
 18
-
-…
 
 https://www.konkordate.ch/konkordatliche-erlasse-ssed
 
 Nr. 327
 
+§ 23 *
+
 9
+…
 
 § 24
 
@@ -871,31 +873,26 @@ zur Einhaltung einer Tagesstruktur.
 
 Umgang mit Personen im Hungerstreik
 Der Betreuer oder die Betreuerin orientiert die Leitung der Vollzugseinrichtung, wenn
-eine inhaftierte Person aus Protest fastet oder die Aufnahme von Essen und Trinken verweigert.
+eine eingewiesene Person aus Protest fastet oder die Aufnahme von Essen und Trinken
+verweigert. *
 1
 
 2
 
-Der Arzt oder die Ärztin der Vollzugseinrichtung klärt die inhaftierte Person mehrmals
-über die Risiken längeren Fastens auf. Können sich Arzt oder Ärztin und inhaftierte Person nicht klar und sicher verständigen, ist ein Übersetzer oder eine Übersetzerin oder eine andere geeignete Hilfsperson beizuziehen.
+Der Arzt oder die Ärztin der Vollzugseinrichtung klärt die eingewiesene Person mehrmals über die Risiken längeren Fastens auf. Können sich der Arzt oder die Ärztin und
+die eingewiesene Person nicht klar und sicher verständigen, ist ein Übersetzer oder eine
+Übersetzerin oder eine andere geeignete Hilfsperson beizuziehen. *
 3
 
-Trotz der geäusserten Absicht der inhaftierten Person zur Nahrungsverweigerung sind
-ihr dreimal täglich Mahlzeiten anzubieten. Der Zugang zu Getränken ist jederzeit sicherzustellen.
+Trotz der geäusserten Absicht der eingewiesenen Person zur Nahrungsverweigerung
+sind ihr dreimal täglich Mahlzeiten anzubieten. Der Zugang zu Getränken ist jederzeit
+sicherzustellen. *
 4
 
-Die Leitung der Vollzugseinrichtung lässt die Urteilsfähigkeit der inhaftierten Person
-durch einen forensischen Psychiater oder eine forensische Psychiaterin abklären und
-durch einen zweiten forensischen Psychiater oder eine zweite forensische Psychiaterin
-überprüfen und allenfalls bestätigen.
+Die Leitung der Vollzugseinrichtung lässt die Urteilsfähigkeit der eingewiesenen Person durch einen forensischen Psychiater oder eine forensische Psychiaterin abklären. *
 5
 
-Wird die Urteilsfähigkeit bestätigt, kann die inhaftierte Person in einer Patientenverfügung unterschriftlich bestätigen, dass sie die Zwangsernährung ausdrücklich ablehnt,
-selbst wenn dieses Fasten zum Tod führt.
-
-16
-
-Nr. 327
+Wird die Urteilsfähigkeit bestätigt, kann die eingewiesene Person in einer Patientenverfügung unterschriftlich bestätigen, dass sie die Zwangsernährung ausdrücklich ablehnt, selbst wenn dieses Fasten zum Tod führt. *
 
 § 56
 
@@ -904,16 +901,18 @@ Alle im Sinn von § 55 getroffenen Massnahmen sind in einem Dossier chronologisc
 und vollständig zu dokumentieren.
 1
 
+16
+
+Nr. 327
+
 2
 
 Zudem sind insbesondere Listen zu führen über:
-a.
-die Zahl und die Art der Aufklärungen der inhaftierten Person durch den Arzt oder
-die Ärztin,
+a. * die Zahl und die Art der Aufklärungen der eingewiesenen Person durch den Arzt
+oder die Ärztin,
 b.
 die Zahl und die Art der angebotenen Mahlzeiten,
-c.
-die Zahl und das Resultat der vorgenommenen Gewichtskontrollen der inhaftierten Person.
+c. * die Zahl und das Resultat der vorgenommenen Gewichtskontrollen der eingewiesenen Person.
 
 7 Bewährungshilfe und freiwillige soziale Betreuung
 § 57
@@ -949,10 +948,6 @@ Die soziale Betreuung auf freiwilliger Basis ist während des Strafverfahrens un
 Strafvollzuges zu gewährleisten. Bei Personen, die in Vollzugseinrichtungen eingewiesen sind, wird die soziale Betreuung von deren Sozialdienst wahrgenommen, in den übrigen Fällen vom Vollzugs- und Bewährungsdienst.
 1
 
-Nr. 327
-
-17
-
 § 60
 
 Berichterstattung
@@ -960,6 +955,10 @@ Die Bewährungshelferinnen und -helfer erstellen bei aussergewöhnlichen Vorfäl
 oder auf Begehren der Staatsanwaltschaft, der Gerichte oder der Vollzugsbehörde einen
 Bericht über die betreute beschuldigte oder verurteilte Person.
 1
+
+Nr. 327
+
+17
 
 2
 
@@ -1007,10 +1006,6 @@ bei der Direktorin der Vollzugseinrichtung, bei den Seelsorgerinnen und Seelsorg
 und den Mitgliedern der Aufsichtskommission anmelden.
 1
 
-18
-
-Nr. 327
-
 § 64
 
 Aufenthalt im Freien
@@ -1020,6 +1015,10 @@ Die eingewiesene Person kann sich im Rahmen der Anordnungen der Leitung der Voll
 2
 
 Die Leitung der Vollzugseinrichtung kann dieses Recht aus Sicherheits- oder disziplinarischen Gründen einschränken.
+
+18
+
+Nr. 327
 
 § 65
 
@@ -1068,11 +1067,6 @@ Die Leitung der Vollzugseinrichtung ermöglicht den eingewiesenen Personen die T
 2
 
 Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die seelsorgerische Betreuung der eingewiesenen Personen. Sie kann Leistungsvereinbarungen mit Dritten abschliessen. *
-
-Nr. 327
-
-19
-
 3
 
 Sie wählt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der reformierten Konfession, die mit den eingewiesenen Personen frei verkehren können.
@@ -1080,6 +1074,10 @@ Sie wählt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der
 
 Seelsorgerinnen und Seelsorger anderer Bekenntnisse können von der Leitung der
 Vollzugsanstalt zugelassen werden.
+
+Nr. 327
+
+19
 
 § 70
 
@@ -1098,7 +1096,7 @@ Der Empfang von Paketen und der Versand von Briefen sind im Rahmen der Hausordnu
 § 71
 
 Weitere Kommunikationsmittel
-Den inhaftierten Personen sind das Telefonieren und das Benützen anderer Kommunikations- und Datenübermittlungsgeräte der Vollzugseinrichtung im Rahmen der Hausordnung gestattet.
+Den eingewiesenen Personen sind das Telefonieren und das Benützen anderer Kommunikations- und Datenübermittlungsgeräte der Vollzugseinrichtung im Rahmen der Hausordnung gestattet. *
 1
 
 2
@@ -1108,7 +1106,13 @@ Das Aufzeichnen und Abhören von Telefongesprächen richtet sich nach § 29 JVG.
 3
 
 Der Besitz und die Benützung von privaten Mobiltelefonen und Funkrufempfängern
-sowie von andern privaten Kommunikations- und Datenübermittlungsgeräten sind verboten.
+sowie von andern privaten Kommunikations- und Datenübermittlungsgeräten sind verboten. Vorbehalten bleibt Absatz 4. *
+4
+
+Die Justizvollzugsanstalt Wauwilermoos kann im offenen Vollzug den Besitz und die
+Benützung von Kommunikations- und Datenübermittlungsgeräten, insbesondere von
+Mobiltelefonen, zum persönlichen Gebrauch der eingewiesenen Personen gestatten. Sie
+regelt das Nähere in der Hausordnung. *
 
 § 72
 
@@ -1131,17 +1135,17 @@ einer Kontrolle unterziehen. Sie kann bestimmte Besucherinnen und Besucher von B
 
 § 73
 1
+2
 
 Urlaub
 Es besteht kein Rechtsanspruch auf Urlaub.
+
+Urlaub kann zur Erhaltung der persönlichen Beziehungen zur Aussenwelt gewährt werden, insbesondere zur Familie, sowie aus zwingenden beruflichen Gründen und zur Vorbereitung der Entlassung.
 
 20
 
 Nr. 327
 
-2
-
-Urlaub kann zur Erhaltung der persönlichen Beziehungen zur Aussenwelt gewährt werden, insbesondere zur Familie, sowie aus zwingenden beruflichen Gründen und zur Vorbereitung der Entlassung.
 3
 
 Zuständig für die Gewährung von Urlaub ist die Vollzugsbehörde. Diese kann diese
@@ -1227,8 +1231,9 @@ c.
 die Rechte und Pflichten der eingewiesenen Personen,
 d.
 die Zuständigkeiten in der Vollzugseinrichtung,
-e.
-den Empfang und Versand von Briefen und Paketen und die Benützung von Telefonen,
+e. * den Empfang und Versand von Briefen und Paketen,
+ebis. * den Besitz und die Benützung von Kommunikations- und Datenübermittlungsgeräten, insbesondere von Festnetztelefonen, Mobiltelefonen, Computern, Laptops
+und Tablets,
 f.
 den Empfang von Besuchen, den Besuchsausgang, die Aussen- sowie Freizeitaktivitäten,
 g.
@@ -1340,13 +1345,14 @@ fest.
 
 2
 
-Sie gibt der inhaftierten Person im Rahmen des rechtlichen Gehörs Gelegenheit, sich
-zum Vorfall zu äussern.
+Sie gibt der eingewiesenen Person im Rahmen des rechtlichen Gehörs Gelegenheit,
+sich zum Vorfall zu äussern. *
 
 § 88
 
 Eröffnung des Entscheides
-Die Leitung der Vollzugseinrichtung eröffnet der inhaftierten Person den Disziplinarentscheid mündlich und händigt ihr gleichzeitig den schriftlichen Entscheid gegen Unterzeichnung aus.
+Die Leitung der Vollzugseinrichtung eröffnet der eingewiesenen Person den Disziplinarentscheid mündlich und händigt ihr gleichzeitig den schriftlichen Entscheid gegen
+Unterzeichnung aus. *
 1
 
 2
@@ -1486,6 +1492,7 @@ Erlass
 § 13a
 § 17 Abs. 2
 § 17 Abs. 3
+§ 17 Abs. 4
 Titel 3.2
 Titel 3.2.1
 § 22 Abs. 1
@@ -1518,7 +1525,6 @@ Titel 4
 § 37
 Titel 5.5
 § 51bis
-§ 53
 
 Beschlussdatum
 24.03.2016
@@ -1548,7 +1554,7 @@ Beschlussdatum
 15.06.2021
 15.06.2021
 15.06.2021
-01.12.2017
+27.08.2024
 01.12.2017
 01.12.2017
 01.12.2017
@@ -1610,7 +1616,7 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
-01.01.2018
+01.10.2024
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1672,6 +1678,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -1704,7 +1711,6 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-Titel geändert
 
 Fundstelle G
 G 2016 42
@@ -1734,7 +1740,7 @@ G 2021-042
 G 2021-042
 G 2021-042
 G 2021-042
-G 2017-111
+G 2024-053
 G 2017-111
 G 2017-111
 G 2017-111
@@ -1770,14 +1776,29 @@ G 2017-111
 
 Nr. 327
 Element
+§ 53
 § 53 Abs. 1, b.
 § 53bis
 § 54bis
+§ 55 Abs. 1
+§ 55 Abs. 2
+§ 55 Abs. 3
+§ 55 Abs. 4
+§ 55 Abs. 5
+§ 56 Abs. 2, a.
+§ 56 Abs. 2, c.
 § 68 Abs. 1
 § 69 Abs. 2
+§ 71 Abs. 1
+§ 71 Abs. 3
+§ 71 Abs. 4
+§ 79 Abs. 1, e.
+§ 79 Abs. 1, ebis.
 § 79 Abs. 1, j.
 § 79 Abs. 2
 § 84 Abs. 2
+§ 87 Abs. 2
+§ 88 Abs. 1
 § 93 Abs. 1
 § 93bis
 
@@ -1786,11 +1807,26 @@ Beschlussdatum
 01.12.2017
 01.12.2017
 01.12.2017
+01.12.2017
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+15.06.2021
+15.06.2021
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
 15.06.2021
 15.06.2021
 15.06.2021
-15.06.2021
-15.06.2021
+27.08.2024
+27.08.2024
 15.06.2021
 01.12.2017
 
@@ -1798,15 +1834,31 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2018
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.07.2021
+01.07.2021
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
+01.10.2024
+01.10.2024
 01.07.2021
 01.01.2018
 
 Änderung
+Titel geändert
 geändert
 eingefügt
 eingefügt
@@ -1814,7 +1866,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 
@@ -1822,11 +1888,26 @@ Fundstelle G
 G 2017-111
 G 2017-111
 G 2017-111
+G 2017-111
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2021-042
+G 2021-042
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
 G 2021-042
 G 2021-042
 G 2021-042
-G 2021-042
-G 2021-042
+G 2024-053
+G 2024-053
 G 2021-042
 G 2017-111
 
@@ -2157,6 +2238,21 @@ Beschlussdatum
 15.06.2021
 15.06.2021
 15.06.2021
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
 
 29
 Inkrafttreten
@@ -2170,6 +2266,21 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
+01.10.2024
 
 Element
 § 11 Abs. 2
@@ -2182,6 +2293,21 @@ Element
 § 79 Abs. 2
 § 84 Abs. 2
 § 93 Abs. 1
+§ 17 Abs. 4
+§ 55 Abs. 1
+§ 55 Abs. 2
+§ 55 Abs. 3
+§ 55 Abs. 4
+§ 55 Abs. 5
+§ 56 Abs. 2, a.
+§ 56 Abs. 2, c.
+§ 71 Abs. 1
+§ 71 Abs. 3
+§ 71 Abs. 4
+§ 79 Abs. 1, e.
+§ 79 Abs. 1, ebis.
+§ 87 Abs. 2
+§ 88 Abs. 1
 
 Änderung
 geändert
@@ -2193,6 +2319,21 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -2206,3 +2347,18 @@ G 2021-042
 G 2021-042
 G 2021-042
 G 2021-042
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
+G 2024-053
