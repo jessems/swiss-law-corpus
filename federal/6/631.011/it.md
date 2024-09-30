@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-251-20220101-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2007-251-20241001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle dogane
 
 (OD-DFF)
 
-del 4 aprile 2007 (Stato 1° gennaio 2022)
+del 4 aprile 2007 (Stato 1° ottobre 2024)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -282,8 +282,13 @@ Allegato 1
 | 2 | Burro, crema di latte | 16.– il kg/l |
 | 3 | Oli, grassi, margarina per l’alimentazione umana | 2.– il kg/l |
 | 4 | Bevande alcoliche:– con tenore alcolico fino a 18 % vol.– con tenore alcolico superiore a 18 % vol. | 2.– il l 15.– il l |
-| 5 | Tabacchi manufatti:– sigarette/sigari– altri tabacchi manufatti | 0.25 il pezzo 0.10 il g |
-| 6 | Carburanti | 0.75 il l |
+| 5 | Tabacchi manufatti: |  |
+| [tab] | – sigarette/sigari/tabacchi manufatti da riscaldare | [tab]0.25 il pezzo |
+| [tab] | – altri tabacchi manufatti | [tab]0.10 il g |
+| [tab] | – prodotti contenenti nicotina da utilizzare nelle sigarette elettroniche | [tab]0.25 il ml |
+| [tab] | – cartucce contenenti nicotina | [tab]0.25 il pezzo |
+| [tab] | – sigarette elettroniche monouso | [tab]2.50 il pezzo |
+| 6 | Carburanti | 0.80 il l |
 | 7 | Altre merci | esenti |
 
 Allegato 2
@@ -326,32 +331,32 @@ I seguenti atti normativi sono abrogati:
 
 [^1]: RS 631.0
 [^2]: RS 631.01
-[^3]: [RU 2001 267; 2003 1801 art. 19, 2122, 3687 all. n. II 1; 2007 1409; 2008 2181 n. II 1; 5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l’O del 17 feb. 2010 (RS 172.215.1).
-[^4]: Nuovo testo giusta il n. I dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 983).
-[^5]: Abrogato dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
-[^6]: Abrogata dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
-[^7]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
+[^3]: [RU 2001 267; 2003 1801 art. 19, 2122, 3687 all. cifra II n. 1; 2007 1409; 2008 2181 cifra II n. 1; 5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l’O del 17 feb. 2010 (RS 172.215.1).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 983).
+[^5]: Abrogato dalla cifra I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
+[^6]: Abrogata dalla cifra I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
+[^7]: Nuovo testo giusta la cifra I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
 [^8]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
-[^10]: Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
 [^11]: RS 641.207.1
-[^12]: Abrogato dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
-[^13]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
-[^14]: Nuovo testo giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
-[^15]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^12]: Abrogato dalla cifra I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
+[^13]: Nuovo testo del rimando giusta la cifra I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^15]: Nuovo testo del rimando giusta la cifra I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
 [^16]: RS 220
-[^17]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^17]: Nuovo testo del rimando giusta la cifra I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
 [^18]: RS 220
-[^19]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^19]: Nuovo testo del rimando giusta la cifra I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
 [^20]: RS 220
-[^21]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
-[^22]: Abrogati dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
-[^23]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
-[^24]: Nuovo testo giusta il n. I dell’O del DFF I dell’8 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 858).
-[^25]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
-[^26]: Abrogato dal n. I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3681).
-[^27]: Nuovo testo giusta il n. I dell’O del DFF del 25 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2135).
-[^28]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011 (RU 2011 1073). Abrogato dal n. I dell’O del DFF del 25 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2135).
+[^21]: Nuovo testo del rimando giusta la cifra I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^22]: Abrogati dalla cifra I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
+[^23]: Nuovo testo del rimando giusta la cifra I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^24]: Nuovo testo giusta la cifra I dell’O del DFF I dell’8 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 858).
+[^25]: Introdotto dalla cifra I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
+[^26]: Abrogato dalla cifra I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3681).
+[^27]: Nuovo testo giusta la cifra I dell’O del DFF del 25 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2135).
+[^28]: Introdotto dalla cifra I dell’O del DFF del 25 feb. 2011 (RU 2011 1073). Abrogato dalla cifra I dell’O del DFF del 25 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2135).
 [^29]: [RU 1959 895]
 [^30]: [RU 1973 1389]
 [^31]: [RU 1968 379]
