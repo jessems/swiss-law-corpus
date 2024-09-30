@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Verordnung des SBFI vom 1. Juli 2019 über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2019-433-20240401-de-xml-2.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2019-433-20241001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Spenglerin/Spengler <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. Juli 2019 (Stand am 1. April 2024)
+vom 1. Juli 2019 (Stand am 1. Oktober 2024)
 
 | 45405 | Spenglerin EFZ / Spengler EFZ Ferblantière CFC / <br>Ferblantier CFC Lattoniera AFC / Lattoniere AFC |
 |---|---|
@@ -181,13 +181,14 @@ Der Bildungsplan hat folgenden Inhalt:
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
+###### Art. 10[^9] Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
 
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-- a. Spenglerpolierin oder Spenglerpolier mit eidgenössischem Fachausweis;
-- b. einschlägiger Abschluss der höheren Berufsbildung;
-- c. einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
+- a. Spenglerin oder Spengler EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. Spenglerpolierin oder Spenglerpolier mit eidgenössischem Fachausweis;
+- c. einschlägiger Abschluss der höheren Berufsbildung;
+- d. einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
 
 ###### Art. 11 Höchstzahl der Lernenden
 
@@ -267,7 +268,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Durchführen von Abschlussarbeiten | 10 % |
 | 4 | Fachgespräch | 15 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -374,7 +375,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 12. Dezember 2007[^10] über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 12. Dezember 2007[^11] über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -396,5 +397,6 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 [^6]: SR 412.101.241
 [^7]: Bereinigt gemäss Ziff. I der V des SBFI vom 22. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 573).
 [^8]: Der Bildungsplan vom 1. Juli 2019 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^9]: SR 412.101.241
-[^10]: [AS 2008 107, 2014 3625, 2017 7331 Ziff. I 48, II 48 und IV]
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 15. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 474).
+[^10]: SR 412.101.241
+[^11]: [AS 2008 107; 2014 3625; 2017 7331 Ziff. I 48, II 48 und IV]
