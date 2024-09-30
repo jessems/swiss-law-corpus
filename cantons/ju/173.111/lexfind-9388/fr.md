@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239708/fr"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/246907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -461,21 +461,23 @@ g) l'invitation à indiquer les éventuelles occupations accessoires exercées p
 le candidat.
 
 Offres de
-Art. 29 1 La commission d’école du cercle scolaire concerné recueille les
 services et
-postulations pour les enseignants dépendant du Service de l'enseignement.
 examen des
 candidatures
 a) Service de
-2 La commission d’école procède à l’examen des candidatures, ainsi qu’aux
 l'enseignement23)
 
-présélections et aux auditions.
+Art. 29 1 Sous réserve de l'alinéa 3, le Service de l'enseignement recueille les
+postulations pour les enseignants de la scolarité obligatoire et transmet les
+dossiers aux directions des cercles scolaires concernés.42)
+Les directions procèdent à l’examen des candidatures, ainsi qu’aux
+présélections et aux auditions.42)
+2
 
 3 Le Service de l'enseignement recueille les postulations pour les enseignants
 
 de la pédagogie spécialisée et pour les autres postes dans l'enseignement. Il
-procède à l'examen des candidatures, aux présélections et aux auditions.23)
+procède à l'examen des candidatures, aux présélections et aux auditions. 23)
 b) Service de la
 formation
 postobligatoire
@@ -497,9 +499,8 @@ Proposition
 d'engagement
 
 Art. 32 1 A l’issue de la procédure d'évaluation des candidatures pour
-l'enseignement de la scolarité obligatoire, la commission d’école adresse une
-proposition motivée d'engagement au Service de l'enseignement. 23)
-
+l'enseignement de la scolarité obligatoire, la direction adresse une proposition
+motivée d'engagement au Service de l'enseignement. 42)
 9
 
 173.111
@@ -549,12 +550,11 @@ b) il donne aux employés les instructions utiles à l'exercice de leurs tâches
 c) il s'assure du respect des dispositions légales et réglementaires, ainsi que
 de ses instructions;
 d) il soutient et motive les employés dans l'accomplissement de leurs tâches;
-
+e) il contrôle l'exécution du travail;
+f) il procède aux entretiens de développement et d'évaluation des employés;
 10
 
 173.111
-e) il contrôle l'exécution du travail;
-f) il procède aux entretiens de développement et d'évaluation des employés;
 g) il veille à l'accueil des nouveaux employés;
 h) il organise son unité de manière à fournir les prestations qui lui incombent;
 au besoin, il met en place une permanence et affecte les ressources
@@ -608,6 +608,7 @@ programme de formation en relation avec leur fonction.
 Les correspondants en matière de ressources humaines donnent les
 informations complémentaires et s'assurent de la bonne intégration des
 nouveaux employés.
+
 11
 
 173.111
@@ -1928,9 +1929,9 @@ Non-ingérence
 Art. 128 1 Les membres du groupe de confiance s'abstiennent d'intervenir si
 une procédure impliquant la personne plaignante est en cours auprès du
 supérieur hiérarchique ou du Service des ressources humaines.
-2 Lorsque la bonne marche de
+2 Lorsque la bonne marche de l'administration ou de l'école ne risque
 
-l'administration ou de l'école ne risque pas
+pas
 d'être compromise, l'autorité compétente s'abstient d'intervenir par l'ouverture
 d'une procédure tant et aussi longtemps qu'une procédure de médiation est
 en cours.26)
@@ -2045,10 +2046,10 @@ scolaires sont tenus, au besoin, avec l'aide de spécialistes en matière de
 santé et de sécurité au travail, de prendre ou de faire prendre toutes les
 mesures nécessaires pour protéger la vie et la santé du personnel ainsi que
 des élèves et des étudiants.
-5 Les employés de l'Etat sont tenus de collaborer à la mise en œuvre des
-
+œuvre des
 prescriptions sur l'hygiène, la protection de la santé et la prévention des
 accidents et maladies professionnels.
+5 Les employés de l'Etat sont tenus de collaborer à la mise en
 
 36
 
@@ -2448,10 +2449,9 @@ les enseignants
 Art. 156 1 Lorsque l’organisation de l’enseignement l’exige, le Service de
 l'enseignement et le Service de la formation postobligatoire peuvent transférer
 leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement. 23)
-2
+2 L'enseignant ainsi que les directions des cercles scolaires et les directions
 
-L'enseignant ainsi que les commissions d'écoles et les directions de
-divisions concernées sont préalablement entendus.
+de divisions concernées sont préalablement entendus.42)
 Art. 15718)
 
 43
@@ -3003,6 +3003,8 @@ le 15 juillet 2019
 40) Nouvelle teneur selon le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le
 1er juin 2024
 41) RSJU 170.41
+42) Nouvelle teneur selon le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le
+1er octobre 2024
 11)
 
 53
