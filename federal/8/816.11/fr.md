@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP)"
 short: "ODEP"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-204-20230901-fr-xml-4.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-204-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le dossier électronique du patient
 
 (ODEP)
 
-du 22 mars 2017 (État le 1<sup>er</sup> septembre 2023)
+du 22 mars 2017 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -199,9 +199,12 @@ Avant d’ouvrir un dossier électronique, la communauté de référence est ten
 
 <sup>2</sup> Elle doit recommander au patient des mesures de protection et de sécurité des données.
 
-###### Art. 16 Consentement
+###### Art. 16[^4] Consentement
 
-La communauté de référence doit obtenir le consentement du patient à la tenue d’un dossier électronique. La déclaration de consentement doit porter la signature du patient.
+La communauté de référence doit obtenir le consentement du patient à la constitution d’un dossier électronique. La déclaration de consentement doit:
+
+- a. porter la signature manuscrite du patient ou sa signature électronique qualifiée arborant un horodatage qualifié au sens de la loi du 18 mars 2016 sur la signature électronique[^5], ou
+- b. être confirmée par le patient à l’aide d’un moyen d’identification émis par un éditeur certifié au sens de l’art. 31.
 
 ###### Art. 17 Gestion
 
@@ -260,14 +263,14 @@ Les communautés de référence doivent désigner un service d’assistance char
 
 Le moyen d’identification doit:
 
-- a. satisfaire au niveau de confiance 3 de la norme ISO/IEC 29115:2013(E)[^4];
+- a. satisfaire au niveau de confiance 3 de la norme ISO/IEC 29115:2013(E)[^6];
 - b. être conçu de manière à ce que seule la personne autorisée puisse l’utiliser;
 - c. utiliser une procédure d’authentification conforme aux progrès techniques comportant au moins deux facteurs d’authentification;
 - d. avoir une durée de validité de cinq ans au maximum.
 
 ###### Art. 24 Vérification d’identité
 
-<sup>1</sup> L’éditeur est tenu de vérifier l’identité de la personne qui demande un moyen d’identification. Pour établir son identité, le demandeur doit présenter un document d’identité au sens de la loi du 22 juin 2001 sur les documents d’identité[^5] ou un titre de séjour au sens des art. 41 à 41*b* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^6] ou encore déposer par voie électronique une demande sur laquelle est apposée une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^7].
+<sup>1</sup> L’éditeur est tenu de vérifier l’identité de la personne qui demande un moyen d’identification. Pour établir son identité, le demandeur doit présenter un document d’identité au sens de la loi du 22 juin 2001 sur les documents d’identité[^7] ou un titre de séjour au sens des art. 41 à 41*b* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^8] ou encore déposer par voie électronique une demande sur laquelle est apposée une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^9].
 
 <sup>2</sup> La vérification de l’identité des demandeurs peut être déléguée à des tiers.
 
@@ -289,7 +292,7 @@ Il assigne au demandeur les données suivantes en se fondant sur la pièce d’i
 
 Si le moyen d’identification est également utilisé comme preuve des qualifications professionnelles, l’éditeur doit assigner au professionnel de la santé concerné les données supplémentaires suivantes:
 
-- a. le numéro d’identification (GLN[^8]) univoque;
+- a. le numéro d’identification (GLN[^10]) univoque;
 - b. les qualifications professionnelles contrôlées à l’aide d’un registre fédéral ou cantonal.
 
 <sup>4</sup> Il peut transmettre les données visées aux al. 1, 2, let. a à d, et 3 à des fins d’identification aux communautés et aux communautés de référence.
@@ -316,11 +319,11 @@ Le titulaire d’un moyen d’identification peut à tout moment ordonner le blo
 
 L’organisme de certification d’une communauté, d’une communauté de référence ou d’un portail d’accès doit être reconnu apte à l’audit et à la certification de systèmes de management par l’un des organismes suivants:
 
-- a. le Service d’accréditation suisse au sens de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^9];
+- a. le Service d’accréditation suisse au sens de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^11];
 - b. un organisme d’accréditation étranger membre de l’organisation European co-operation for Accreditation;
-- c. un organisme d’accréditation reconnu par la Suisse en vertu d’un traité international.[^10]
+- c. un organisme d’accréditation reconnu par la Suisse en vertu d’un traité international.[^12]
 
-<sup>2</sup> L’organisme de certification des éditeurs de moyens d'identification doit être reconnu apte à l’audit et à la certification de produits, de procédures et de services par un des organismes visés à l’al. 1, let. a, b ou c.[^11]
+<sup>2</sup> L’organisme de certification des éditeurs de moyens d’identification doit être reconnu apte à l’audit et à la certification de produits, de procédures et de services par un des organismes visés à l’al. 1, let. a, b ou c.[^13]
 
 <sup>3</sup>
 
@@ -465,11 +468,11 @@ Les communautés et les communautés de référence saisissent les données suiv
   pour les institutions de santé et les groupes de professionnels de la santé:
   - 1. leur désignation et leur adresse,
   - 2. leur OID,
-  - 3.[^12] …
+  - 3.[^14] …
 - b.
   pour les professionnels de la santé:
   - 1. leur identité,
-  - 2.[^13] le GLN,
+  - 2.[^15] le GLN,
   - 3. la désignation et l’adresse des institutions de santé dans lesquelles ils travaillent ou des groupes de professionnels de la santé auxquels ils appartiennent.
 
 <sup>2</sup> Le DFI peut définir des données supplémentaires que les communautés et les communautés de référence doivent saisir dans le service de recherche.
@@ -482,7 +485,7 @@ Le service de recherche de l’OID gère l’OID des communautés, des communaut
 
 <sup>1</sup> L’OFSP perçoit un émolument forfaitaire annuel de 40 000 francs auprès des communautés et des communautés de référence pour la mise à disposition des services de recherche.
 
-<sup>2</sup> Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^14] sont applicables.
+<sup>2</sup> Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^16] sont applicables.
 
 # Chapitre 8 Entrée en vigueur
 
@@ -493,14 +496,16 @@ La présente ordonnance entre en vigueur le 15 avril 2017.
 [^1]: RS 816.1
 [^2]: Nouvelle teneur selon l’annexe ch. II 32 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^3]: Nouvelle teneur selon l’annexe 2 ch. II 106 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^4]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (www.snv.ch) ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
-[^5]: RS 143.1
-[^6]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^7]: RS 943.03
-[^8]: GLN est l’acronyme de Global Location Number (numéro d’identification mondial).
-[^9]: RS 946.512
-[^10]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
-[^12]: Abrogé par le ch. I de l’O du 8 mars 2019, avec effet au 1er avr. 2019 (RO 2019 937).
+[^4]: Nouvelle teneur selon l’art. 8 ch. 1 de l’O du 28 août 2024 sur les aides financières pour le dossier électronique du patient, en vigueur depuis le 1er oct. 2024 (RO 2024 461).
+[^5]: RS 943.03
+[^6]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (www.snv.ch) ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
+[^7]: RS 143.1
+[^8]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^9]: RS 943.03
+[^10]: GLN est l’acronyme de Global Location Number (numéro d’identification mondial).
+[^11]: RS 946.512
+[^12]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
-[^14]: RS 172.041.1
+[^14]: Abrogé par le ch. I de l’O du 8 mars 2019, avec effet au 1er avr. 2019 (RO 2019 937).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
+[^16]: RS 172.041.1
