@@ -3,31 +3,25 @@ jurisdiction: "TI"
 number: "811.100"
 title: "Legge sull’EOC (Ente ospedaliero cantonale)"
 lang: "it"
-version: "2018-06-05"
-source: "https://www.lexfind.ch/tolv/120060/it"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245857/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21737"
 format: "pdf"
 ---
 
 811.100
-
 Legge
 sull’EOC (Ente ospedaliero cantonale)
-(del 19 dicembre 2000)
+del 19 dicembre 2000 (stato 1° ottobre 2024)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
-
-vista la Legge sugli ospedali pubblici del 20 dicembre 1982;
-visto il messaggio 19 gennaio 2000 no. 4965 del Consiglio di Stato;
-visto il rapporto 5 dicembre 2000 no. 4965 R della Commissione della gestione e delle
-finanze,
+vista la legge sugli ospedali pubblici del 20 dicembre 1982;
+visto il messaggio del Consiglio di Stato n. 4965 del 19 gennaio 2000;
+visto il rapporto della Commissione della gestione e delle finanze n. 4965R del 5 dicembre 2000,
 decreta:
 TITOLO I
 Generalità
-
-Ragione sociale,
-personalità giuridica, sede
+Ragione sociale, personalità giuridica, sede
 Art. 1
 Sotto la denominazione “EOC” è istituita una azienda cantonale, indipendente
 dall’Amministrazione dello Stato, avente personalità giuridica propria di diritto pubblico e sede a
@@ -58,6 +52,31 @@ rispetto della propria dignità e libertà e nell’ossequio del principio dell�
 consenso;
 c) in casi urgenti il diritto di essere curato nelle strutture stazionarie e ambulatoriali degli ospedali
 pubblici.
+Assistenza sanitaria negli ospedali di zona
+Art. 5a1 1Gli ospedali di zona, accessibili 24 ore su 24, dispongono di
+a) un reparto di medicina interna generale e di un’offerta di cure stazionarie in ambito riabilitativo
+o di cure post e sub-acute;
+b) un servizio di Primo Soccorso aperto 7 giorni su 7 gestito in maniera complementare ai servizi
+della rete sanitaria del territorio;
+c) un’offerta di consultazioni specialistiche a cadenza settimanale a complemento dell’offerta
+ambulatoriale esistente nella regione.
+2I comparti di cura di cui al capoverso 1 lettera a) sono dimensionati in modo tale da garantire
+un’adeguata copertura del fabbisogno e il rispetto dei criteri di qualità e di economicità.
+3Il medico responsabile dell’ospedale di zona è presente in loco e assicura la necessaria
+compenetrabilità tra i reparti di cura dei pazienti degenti.
+1
+
+Art. introdotto dalla L 13.12.2023; in vigore dal 1.10.2024 - BU 2024, 190.
+1
+
+811.100
+
+Formazione
+Art. 5b2 1L’EOC organizza, promuove e assicura la formazione in ambito sanitario universitario e
+non universitario in tutte le sue sedi.
+2In particolare, l’EOC favorisce il perfezionamento in medicina interna generale dei medici in
+formazione post-diploma negli ospedali di zona, al fine di incoraggiare un possibile futuro
+professionale nell’ambito della medicina di famiglia.
 Patrimonio
 1Il patrimonio dell’EOC è costituito dai beni di sua proprietà.
 Art. 6
@@ -68,17 +87,11 @@ L’EOC è esente da imposte e tasse cantonali e comunali.
 Rapporti di lavoro
 1I rapporti di lavoro dell’EOC con i medici e il personale sono retti dal diritto privato.
 Art. 8
-
-1
-
-811.100
-2Nell’assunzione
-
-del personale, l’EOC, a parità di requisiti e qualifiche e salvaguardando gli
-obiettivi aziendali, dà la precedenza alle persone residenti, purché idonee a occupare il posto di
-lavoro offerto.
+2Nell’assunzione del personale, l’EOC, a parità di requisiti e qualifiche e salvaguardando gli obiettivi
+aziendali, dà la precedenza alle persone residenti, purché idonee a occupare il posto di lavoro
+offerto.
 Esso tiene in debita considerazione candidature di chi si trova in disoccupazione o al beneficio
-dell’assistenza.1
+dell’assistenza.3
 TITOLO II
 Organizzazione
 Capitolo I
@@ -91,9 +104,9 @@ b) la Direzione generale;
 c) le Direzioni locali.
 A. Il Consiglio di amministrazione
 Composizione
-1Il Consiglio di amministrazione si compone di 7 membri tra i quali un rappresentante
+1Il Consiglio di amministrazione si compone di 7 membri tra i quali un rappresentante del
 Art. 10
-del Consiglio di Stato.
+Consiglio di Stato.
 2Il Consiglio di amministrazione elegge tra i suoi membri il presidente e il vice-presidente.
 Incompatibilità
 Art. 11
@@ -103,21 +116,31 @@ b) i funzionari dello Stato;
 c) gli amministratori, gli azionisti, i proprietari di stabili, i medici e il personale di strutture
 ospedaliere concorrenti;
 d) i rappresentanti dei grossi fornitori;
-e) i membri del Gran Consiglio.2
+e) i membri del Gran Consiglio.4
 Collisione d’interesse
 Art. 12
-Un membro del Consiglio di amministrazione non può essere presente alle discussioni
-e al voto su oggetti che riguardano il suo interesse personale, quello dei suoi parenti, ai sensi della
+Un membro del Consiglio di amministrazione non può essere presente alle discussioni e
+al voto su oggetti che riguardano il suo interesse personale, quello dei suoi parenti, ai sensi della
 LOC, o quello di persone giuridiche di cui è proprietario, amministratore o dipendente.
 Nomina e durata
-1I membri del Consiglio di amministrazione sono nominati dal Gran Consiglio su
+1I membri del Consiglio di amministrazione sono nominati dal Gran Consiglio su proposta
 Art. 13
-proposta del Consiglio di Stato per un periodo di quattro anni.
+del Consiglio di Stato per un periodo di quattro anni.
+Art. introdotto dalla L 13.12.2023; in vigore dal 1.10.2024 - BU 2024, 190.
+Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 118.
+4 Lett. introdotta dalla L 9.4.2018; in vigore dal 5.6.2018 - BU 2018, 200.
+2
+3
+
+2
+
+811.100
 2Il mandato scade entro sei mesi dal rinnovo dei poteri cantonali e può essere riconfermato al
+
 massimo due volte.
 Art. 14
 
-…3
+…5
 
 Competenze
 Art. 15
@@ -131,16 +154,6 @@ a) decide la politica e la strategia dell’EOC;
 b) adotta i regolamenti relativi all’organizzazione e alla gestione dell’EOC;
 c) stabilisce le deleghe di competenza e le attribuzioni alla Direzione generale e agli altri organi;
 d) stabilisce i diritti di firma.
-Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 118.
-Lett. introdotta dalla L 9.4.2018; in vigore dal 5.6.2018 - BU 2018, 200.
-3 Art. abrogato dalla L 6.11.2012; in vigore dal 1.2.2013 - BU 2013, 13.
-1
-2
-
-2
-
-811.100
-
 Compiti amministrativi
 Art. 17
 Il Consiglio di amministrazione in particolare:
@@ -152,8 +165,7 @@ Compiti finanziari
 Art. 18
 Il Consiglio di amministrazione in particolare:
 a) stipula con il Consiglio di Stato i mandati di prestazione;
-b) stipula con il Consiglio di Stato il contratto relativo all’ammontare annuale del contributo
-globale;
+b) stipula con il Consiglio di Stato il contratto relativo all’ammontare annuale del contributo globale;
 c) elabora la relazione annuale sulla gestione all’attenzione del Gran Consiglio;
 d) contrae i prestiti necessari;
 e) decide circa l’alienazione di beni;
@@ -161,16 +173,16 @@ f) decide l’accettazione di donazioni.
 Convocazione e sedute
 1Il Consiglio di amministrazione si riunisce, su convocazione del Presidente, ogni
 Art. 19
-qualvolta gli affari lo richiedono o a seguito di una richiesta scritta e motivata di almeno due
-membri del Consiglio o del Direttore.
+qualvolta gli affari lo richiedono o a seguito di una richiesta scritta e motivata di almeno due membri
+del Consiglio o del Direttore.
 2Il Consiglio può validamente deliberare se sono presenti almeno quattro membri.
 3Il Consiglio decide a maggioranza dei presenti.
 4In caso di parità decide il voto del Presidente.
 5Le deliberazioni del Consiglio sono consegnate in un verbale.
 Responsabilità
 Art. 20
-In deroga alla Legge sulla responsabilità civile degli agenti dello Stato gli artt. 752 a 761
-CO sono applicabili a titolo di diritto pubblico suppletivo.
+In deroga alla legge sulla responsabilità civile degli agenti dello Stato gli articoli da 752
+a 761 CO sono applicabili a titolo di diritto pubblico suppletivo.
 B. La Direzione generale
 Compiti
 1La Direzione generale provvede alla gestione operativa dell’EOC e assume le funzioni
@@ -184,8 +196,15 @@ Compiti
 1La Direzione locale esegue i compiti che le sono assegnati dal Consiglio di
 Art. 22
 amministrazione e dalla Direzione generale dell’EOC.
+5
+
+Art. abrogato dalla L 6.11.2012; in vigore dal 1.2.2013 - BU 2013, 13.
+3
+
+811.100
 2La Direzione locale dipende dalla Direzione generale dell’EOC.
 3La Direzione locale consulta regolarmente i rappresentanti del personale.
+
 Capitolo II
 Revisione dei conti
 Competenze
@@ -196,10 +215,6 @@ disposizioni vigenti in materia;
 b) presenta annualmente il suo rapporto al Gran Consiglio parallelamente ai conti consuntivi.
 TITOLO III
 Autorità superiori
-
-3
-
-811.100
 Autorità
 Art. 24
 Le autorità superiori dell’EOC sono:
@@ -209,11 +224,10 @@ Competenze del Gran Consiglio
 Art. 25
 Il Gran Consiglio, su proposta del Consiglio di Stato:
 a) nomina i membri del Consiglio di amministrazione dell’EOC;
-b) approva l’ammontare del contributo globale ai sensi dell’art. 66d della Legge di applicazione
-della Legge federale sull’assicurazione malattie (LCAMal).4
+b) approva l’ammontare del contributo globale ai sensi dell’articolo 66d della legge di applicazione
+della legge federale sull’assicurazione malattie del 26 giugno 1997 (LCAMal).6
 c) approva la relazione annuale sulla gestione dell’EOC.
-Competenze del Consiglio di Stato
-- Generali
+Competenze del Consiglio di Stato - Generali
 Art. 26
 Il Consiglio di Stato:
 a) vigila sull’attività dell’EOC;
@@ -231,57 +245,58 @@ Il Consiglio di Stato:
 a) designa l’organo di revisione;
 b) designa l’organo del Dipartimento preposto al controlling dei mandati di prestazione;
 c) fissa gli emolumenti e le indennità dei membri del Consiglio di amministrazione.
-TITOLO IIIA5
+TITOLO IIIA7
 Rimedi di diritto
 Autorità di ricorso
-Art. 28a6 Contro le decisioni di diritto amministrativo dell’EOC è dato ricorso al Tribunale
-cantonale amministrativo.
+Art. 28a8 Contro le decisioni di diritto amministrativo dell’EOC è dato ricorso al Tribunale cantonale
+amministrativo.
 TITOLO IV
 Finanziamento
 Principi
-Art. 297 1Il finanziamento delle prestazioni dell’EOC ai sensi dell’art. 66c della LCAMal, è
+Lett. modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
+Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
+8 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
+6
+7
+
+4
+
+811.100
+Art. 299 1Il finanziamento delle prestazioni dell’EOC ai sensi dell’articolo 66c LCAMal è
 assicurato da tutte le entrate d’esercizio connesse ai mandati e dal contributo globale dello Stato.
 2Il finanziamento delle altre attività dell’EOC, in ambito stazionario e ambulatoriale, è assicurato
 dalle entrate d’esercizio ad esse relative, compresi gli utili delle gestioni estranee.
 Art. 30
 
-...8
+...10
 TITOLO V
 Disposizioni finali
 
 Abrogazione
 Art. 31
-La Legge sugli ospedali pubblici del 20 dicembre 1982, il Decreto legislativo
-concernente le assunzioni di ospedali da parte dell’Ente ospedaliero cantonale del 20 dicembre
-Lett. modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
-Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
-6 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
-7 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
-8 Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
-4
-5
-
-4
-
-811.100
-1983, il Decreto legislativo concernente l’organico del personale dell’Ente ospedaliero cantonale
-del 20 dicembre 1993 e il Decreto legislativo concernente i contratti con i medici e l’organico del
-personale dell’Ente ospedaliero cantonale del 22 aprile 1986 sono abrogati.
+La legge sugli ospedali pubblici del 20 dicembre 1982, il decreto legislativo concernente
+le assunzioni di ospedali da parte dell’Ente ospedaliero cantonale del 20 dicembre 1983, il decreto
+legislativo concernente l’organico del personale dell’Ente ospedaliero cantonale del 20 dicembre
+1993 e il decreto legislativo concernente i contratti con i medici e l’organico del personale dell’Ente
+ospedaliero cantonale del 22 aprile 1986 sono abrogati.
 Art. 32
 
-...9
+...11
 
 Entrata in vigore
-1Decorsi i termini per l’esercizio del diritto di referendum, questa Legge è pubblicata nel
+1Decorsi i termini per l’esercizio del diritto di referendum, questa legge è pubblicata nel
 Art. 33
-Bollettino ufficiale delle Leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.10
-
+Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.12
 Pubblicata nel BU 2001, 33 e 50.
 
-Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307; precedente modifica: BU 2001,
+Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
+Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
+11 Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307; precedente modifica: BU 2001,
 33.
-10 Entrata in vigore: 13 febbraio 2001 - BU 2001, 37.
+12 Entrata in vigore: 13 febbraio 2001 - BU 2001, 37.
 9
+
+10
 
 5
