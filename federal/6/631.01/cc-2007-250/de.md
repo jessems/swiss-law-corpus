@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Zollverordnung vom 1. November 2006 (ZV)"
 short: "ZV"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2007-250-20240201-de-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2007-250-20241001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zollverordnung
 
 (ZV)
 
-vom 1. November 2006 (Stand am 1. Februar 2024)
+vom 1. November 2006 (Stand am 1. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -750,13 +750,16 @@ Genussfertige Nahrungsmittel und alkoholfreie Getränke sind in der Menge, die d
 | d. alkoholische Getränke: |  |
 | 1. mit einem Alkoholgehalt bis 18 % Vol. | 5 l, und |
 | 2. mit einem Alkoholgehalt von über 18 % Vol. | 1 l |
-| e. Tabakfabrikate: |  |
-| 1. Zigaretten/Zigarren | 250 Stück, oder |
+| e.[^37] Tabakfabrikate: |  |
+| 1. Zigaretten/Zigarren/Tabakfabrikate zum Erhitzen | 250 Stück, oder |
 | 2. andere Tabakfabrikate | 250 Gramm, oder |
-| 3. eine anteilmässige Auswahl dieser Erzeugnisse |  |
-| f. Treibstoffe, die nach Artikel 34 Absatz 2 der Mineralölsteuerverordnung vom 20. November 1996[^37] im <br>Reservekanister eines Fahrzeugs eingeführt werden | <br><br>25 l |
+| 3. nikotinhaltige Erzeugnisse zur Verwendung in elektronischen Zigaretten | 250 Milliliter, oder |
+| 4. nikotinhaltige Kartuschen | 250 Stück, oder |
+| 5. elektronische Einwegzigaretten | 25 Stück, oder |
+| 6. eine anteilmässige Auswahl dieser Erzeugnisse |  |
+| f. Treibstoffe, die nach Artikel 34 Absatz 2 der <br>Mineralölsteuerverordnung vom 20. November 1996[^38] <br>im Reservekanister eines Fahrzeugs eingeführt werden | <br><br>25 l |
 
-###### Art. 66[^38] Gewährung der Freimengen (Art. 16 Abs. 1 ZG)
+###### Art. 66[^39] Gewährung der Freimengen (Art. 16 Abs. 1 ZG)
 
 <sup>1</sup> Die Freimengen nach Artikel 65 Absatz 2 Buchstaben a–e werden nur für Waren des Reiseverkehrs gewährt, die die reisende Person zu ihrem privaten Gebrauch oder zum Verschenken einführt.
 
@@ -766,11 +769,11 @@ Genussfertige Nahrungsmittel und alkoholfreie Getränke sind in der Menge, die d
 
 <sup>4</sup> Die Freimenge nach Artikel 65 Absatz 2 Buchstabe f wird pro Fahrzeug gewährt.
 
-###### Art. 67[^39]
+###### Art. 67[^40]
 
 ###### Art. 68 Pauschalansätze (Art. 16 Abs. 1 ZG)
 
-<sup>1</sup> Sind bei Waren nach den Artikeln 63–65 die Voraussetzungen für die Zollbefreiung nicht erfüllt, so sind sie nach Pauschalansätzen zollpflichtig.[^40]
+<sup>1</sup> Sind bei Waren nach den Artikeln 63–65 die Voraussetzungen für die Zollbefreiung nicht erfüllt, so sind sie nach Pauschalansätzen zollpflichtig.[^41]
 
 <sup>2</sup> Die Pauschalansätze umfassen alle auf der gleichen Grundlage wie die Zollabgaben bemessenen Abgaben.
 
@@ -778,11 +781,11 @@ Genussfertige Nahrungsmittel und alkoholfreie Getränke sind in der Menge, die d
 
 ### 9. Abschnitt: Zollfreiläden und Bordbuffetdienste
 
-###### Art. 69 Zollfreiläden im Flugverkehr (Art. 17 Abs. 1 und 1<sup>bis</sup> ZG)[^41]
+###### Art. 69 Zollfreiläden im Flugverkehr (Art. 17 Abs. 1 und 1<sup>bis</sup> ZG)[^42]
 
 <sup>1</sup>
 
-In Zollfreiläden dürfen folgende Waren zollfrei an ins Zollausland abfliegende oder aus dem Zollausland ankommende Reisende verkauft werden:[^42]
+In Zollfreiläden dürfen folgende Waren zollfrei an ins Zollausland abfliegende oder aus dem Zollausland ankommende Reisende verkauft werden:[^43]
 
 - a. Spirituosen;
 - b. Schaumwein;
@@ -808,7 +811,7 @@ Als Vorräte für Bordbuffetdienste gelten:
 
 ###### Art. 71 Zolltarifarische Einreihung (Art. 20 Abs. 1 ZG)
 
-<sup>1</sup> Grundlage für die zolltarifarische Einreihung ist Anhang 1 des Zolltarifgesetzes vom 9. Oktober 1986[^43] (ZTG).
+<sup>1</sup> Grundlage für die zolltarifarische Einreihung ist Anhang 1 des Zolltarifgesetzes vom 9. Oktober 1986[^44] (ZTG).
 
 <sup>2</sup> Zur Auslegung von Anhang 1 ZTG werden die vom BAZG veröffentlichten Erläuterungen zum Zolltarif und Entscheide über Warentarifierungen herangezogen.
 
@@ -816,8 +819,8 @@ Als Vorräte für Bordbuffetdienste gelten:
 
 Grundlage für die Bestimmung des präferenziellen Ursprungs sind:
 
-- a.[^44] die in Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 2008[^45] und in Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 1995[^46] aufgeführten internationalen Abkommen;
-- b.[^47] die Ursprungsregelnverordnung vom 30. März 2011[^48].
+- a.[^45] die in Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 2008[^46] und in Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 1995[^47] aufgeführten internationalen Abkommen;
+- b.[^48] die Ursprungsregelnverordnung vom 30. März 2011[^49].
 
 ###### Art. 73 Erfordernisse für Zolltarif- und Ursprungsauskünfte (Art. 20 Abs. 1 ZG)
 
@@ -841,7 +844,7 @@ Für eine Ursprungsauskunft muss die Anfrage zusätzlich folgende Angaben enthal
 
 <sup>4</sup> Das BAZG fordert die anfragende Person bei ungenügend dokumentierten Anfragen auf, diese innerhalb einer angemessenen Frist nachzubessern. Ist die Anfrage trotz Aufforderung unvollständig, so kann das BAZG auf die Zolltarif- oder Ursprungsauskunft verzichten.
 
-<sup>4</sup> <sup>bis</sup> Das BAZG erteilt die Zolltarif- oder Ursprungsauskunft spätestens 40 Tage nach Erhalt der vollständigen Unterlagen.[^49]
+<sup>4bis</sup> Das BAZG erteilt die Zolltarif- oder Ursprungsauskunft spätestens 40 Tage nach Erhalt der vollständigen Unterlagen.[^50]
 
 <sup>5</sup> Es kann eingereichte Dokumentationen ohne Entschädigungspflicht zurückbehalten.
 
@@ -894,7 +897,7 @@ Die anmeldepflichtige Person muss in der Zollanmeldung zusätzlich zu den sonsti
 - a. eine Zollermässigung, Zollbefreiung, Zollerleichterung, Rückerstattung oder provisorische Veranlagung beantragen;
 - b. Angaben machen, die zum Vollzug nichtzollrechtlicher Erlasse des Bundes notwendig sind; und
 - c. die zollrechtliche Bestimmung der Waren festlegen;
-- d.[^50] die Erwerberin oder den Erwerber der auszuführenden Ware sowie die Einlagererin oder den Einlagerer angeben, wenn sich die Ware im Ausfuhrverfahren befindet und sie vor dem Verbringen ins Zollausland in einem offenen Zolllager oder in einem Zollfreilager gelagert wird.
+- d.[^51] die Erwerberin oder den Erwerber der auszuführenden Ware sowie die Einlagererin oder den Einlagerer angeben, wenn sich die Ware im Ausfuhrverfahren befindet und sie vor dem Verbringen ins Zollausland in einem offenen Zolllager oder in einem Zollfreilager gelagert wird.
 
 <sup>2</sup> Bei einem zweistufigen Zollanmeldeverfahren muss sie dies in der ersten Zollanmeldung tun.
 
@@ -904,11 +907,11 @@ Die anmeldepflichtige Person muss in der Zollanmeldung zusätzlich zu den sonsti
 
 <sup>2</sup> Reicht die anmeldepflichtige Person innerhalb der vom BAZG festgesetzten Frist die erforderlichen Begleitdokumente nicht ein, so veranlagt die Zollstelle die Waren, für die eine Zollermässigung, Zollbefreiung oder Zollerleichterung beantragt wird, zum höchsten Zollansatz, der nach ihrer Art anwendbar ist, definitiv.
 
-###### Art. 80a[^51] Verzicht auf Vorlage eines Ursprungsnachweises
+###### Art. 80a[^52] Verzicht auf Vorlage eines Ursprungsnachweises
 
 <sup>1</sup>
 
-Für Ursprungserzeugnisse gewährt das BAZG die präferenzielle Veranlagung nach einem Freihandelsabkommen nach Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 2008[^52] oder Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 1995[^53] ohne Vorlage eines Ursprungsnachweises, wenn:
+Für Ursprungserzeugnisse gewährt das BAZG die präferenzielle Veranlagung nach einem Freihandelsabkommen nach Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 2008[^53] oder Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 1995[^54] ohne Vorlage eines Ursprungsnachweises, wenn:
 
 - a. es sich um eine Sendung von Privatperson an Privatperson handelt;
 - b. der Gesamtwert der in der Sendung enthaltenen Ursprungserzeugnisse nicht mehr als 1000 Franken beträgt;
@@ -916,7 +919,7 @@ Für Ursprungserzeugnisse gewährt das BAZG die präferenzielle Veranlagung nach
 - d. die anmeldepflichtige Person erklärt, dass die Voraussetzungen für die Gewährung der Zollpräferenzen erfüllt sind und an der Richtigkeit dieser Erklärung kein Zweifel besteht; und
 - e. im entsprechenden Freihandelsabkommen nichts anderes vorgesehen ist.
 
-<sup>2</sup> Der Verzicht auf Ursprungsnachweise für Ursprungserzeugnisse eines Landes oder Gebiets nach Anhang 1 der Zollpräferenzenverordnung vom 16. März 2007[^54] richtet sich nach der Ursprungsregelnverordnung vom 30. März 2011[^55].
+<sup>2</sup> Der Verzicht auf Ursprungsnachweise für Ursprungserzeugnisse eines Landes oder Gebiets nach Anhang 1 der Zollpräferenzenverordnung vom 16. März 2007[^55] richtet sich nach der Ursprungsregelnverordnung vom 30. März 2011[^56].
 
 ###### Art. 81 Rechte der anmeldepflichtigen Person vor Abgabe<br>der Zollanmeldung (Art. 25 Abs. 4 ZG)
 
@@ -1023,7 +1026,7 @@ Gründe für eine provisorische Veranlagung können namentlich vorliegen, wenn:
 
 - a. Begleitdokumente für die Gewährung einer Zollermässigung oder einer Zollbefreiung fehlen;
 - b. die Verwendungsverpflichtung nach Artikel 51 noch nicht bei der Oberzolldirektion hinterlegt wurde;
-- c. die Zollbemessungsgrundlage im Sinne von Artikel 2 ZTG[^56] unbekannt oder nicht endgültig bestimmt ist;
+- c. die Zollbemessungsgrundlage im Sinne von Artikel 2 ZTG[^57] unbekannt oder nicht endgültig bestimmt ist;
 - d. die Zollstelle im Fall eines Antrags um Zollermässigung oder Zollbefreiung Zweifel am Ursprung der Waren hat;
 - e. die Zollstelle Zweifel über die zolltarifarische Einreihung hat.
 
@@ -1063,8 +1066,8 @@ Es müssen aufbewahrt werden:
 
 - a. im elektronischen Verkehr an das BAZG übermittelte Daten: während mindestens dreier Monate ab der erfolgreichen Übermittlung;
 - b. Daten und Dokumente im Zusammenhang mit Waren des Reiseverkehrs: während mindestens eines Jahres;
-- c.[^57] Belege zu Ursprungsnachweisen: während mindestens drei Jahren;
-- d.[^58] Daten und Dokumente in den übrigen Fällen, namentlich die Warenbuchhaltung sowie die Fabrikationsunterlagen über den Veredelungsverkehr und über Waren mit Zollerleichterungen je nach Verwendungszweck: während mindestens fünf Jahren.
+- c.[^58] Belege zu Ursprungsnachweisen: während mindestens drei Jahren;
+- d.[^59] Daten und Dokumente in den übrigen Fällen, namentlich die Warenbuchhaltung sowie die Fabrikationsunterlagen über den Veredelungsverkehr und über Waren mit Zollerleichterungen je nach Verwendungszweck: während mindestens fünf Jahren.
 
 ###### Art. 97 Aufbewahrungsform (Art. 41 ZG)
 
@@ -1088,7 +1091,7 @@ Die aufbewahrungspflichtige Person muss:
 
 <sup>2</sup> Der Zugriff, die Lesbarmachung und die Auswertung der Daten und Dokumente im Zollgebiet oder im schweizerischen Zollausschlussgebiet müssen jederzeit gewährleistet bleiben.
 
-<sup>3</sup> Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 2002[^59] gelten sinngemäss.
+<sup>3</sup> Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 2002[^60] gelten sinngemäss.
 
 ###### Art. 99 Korrektur von Veranlagungsverfügungen (Art. 41 ZG)
 
@@ -1137,11 +1140,11 @@ Das BAZG kann einer anmeldepflichtigen Person eine Bewilligung als zugelassene V
 Das BAZG verweigert die Bewilligung, wenn die gesuchstellende Person:
 
 - a. keine Gewähr für einen ordnungsgemässen Ablauf des Verfahrens bietet; oder
-- b. eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug dem BAZG obliegt.[^60]
+- b. eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug dem BAZG obliegt.[^61]
 
-<sup>5</sup> Es entscheidet spätestens 60 Tage nach Erhalt der vollständigen Unterlagen über die Bewilligung.[^61]
+<sup>5</sup> Es entscheidet spätestens 60 Tage nach Erhalt der vollständigen Unterlagen über die Bewilligung.[^62]
 
-<sup>6</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss dem BAZG alle Änderungen mitteilen, die die Voraussetzungen für die Bewilligung betreffen.[^62]
+<sup>6</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss dem BAZG alle Änderungen mitteilen, die die Voraussetzungen für die Bewilligung betreffen.[^63]
 
 ###### Art. 104 Entzug der Bewilligung (Art. 42 Abs. 1 Bst. a und d ZG)
 
@@ -1155,7 +1158,7 @@ Das BAZG entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder der Bewil
 
 Die Zollanmeldung erfolgt elektronisch.
 
-###### Art. 105a[^63] Vereinfachte Zollanmeldung (Art. 42 Abs. 1 Bst. a und d ZG)
+###### Art. 105a[^64] Vereinfachte Zollanmeldung (Art. 42 Abs. 1 Bst. a und d ZG)
 
 <sup>1</sup>
 
@@ -1182,14 +1185,14 @@ Für eine Sendung können mehrere Zollanmeldungen eingereicht werden, sofern dad
 
 <sup>4</sup> Das BAZG kann die Bewilligung für die Anwendung der vereinfachten Zollanmeldung verweigern oder entziehen, wenn die Abgabenerhebung oder die Einhaltung nichtzollrechtlicher Erlasse gefährdet ist oder wenn die in der Bewilligung nach Artikel 103 festgelegten Bedingungen und Auflagen nicht eingehalten werden.
 
-###### Art. 105b[^64] Verpflichtung zur vereinfachten Zollanmeldung (Art. 42 Abs. 1 Bst. a und d ZG)
+###### Art. 105b[^65] Verpflichtung zur vereinfachten Zollanmeldung (Art. 42 Abs. 1 Bst. a und d ZG)
 
 Das BAZG verpflichtet die zugelassene Empfängerin oder den zugelassenen Empfänger, die vereinfachte Zollanmeldung anzuwenden, wenn die Preisüberwachung:
 
 - a. feststellt, dass die zugelassene Empfängerin oder der zugelassene Empfänger ein im Vergleich zu anderen Anbieterinnen und Anbietern unverhältnismässig hohes Entgelt für die Verzollung verlangt; und
 - b. dem BAZG einen entsprechenden Antrag stellt.
 
-###### Art. 105c[^65] Verzicht auf Veranlagungsverfügung (Art. 38 und 42 ZG)
+###### Art. 105c[^66] Verzicht auf Veranlagungsverfügung (Art. 38 und 42 ZG)
 
 Das BAZG kann in der Bewilligung nach Artikel 103 festlegen, dass für Sendungen nach Artikel 105*a* Absatz 2 keine Veranlagungsverfügung ausgestellt wird.
 
@@ -1246,9 +1249,9 @@ Das Verfahren des zugelassenen Empfangs findet Anwendung auf Waren, die im Trans
 
 <sup>4</sup> Lässt die Kontrollzollstelle die Interventionszeit ungenutzt verstreichen, so gelten die Waren als freigegeben.
 
-### 3a. Abschnitt:[^66] Bestimmungen über zugelassene Wirtschaftsbeteiligte
+### 3a. Abschnitt:[^67] Bestimmungen über zugelassene Wirtschaftsbeteiligte
 
-###### Art. 112a[^67] Zugelassener Wirtschaftsbeteiligter (Art. 42a ZG)
+###### Art. 112a[^68] Zugelassener Wirtschaftsbeteiligter (Art. 42a ZG)
 
 <sup>1</sup> Der Status des zugelassenen Wirtschaftsbeteiligten («Authorised Economic Operator», AEO) wird vom BAZG erteilt.
 
@@ -1256,7 +1259,7 @@ Das Verfahren des zugelassenen Empfangs findet Anwendung auf Waren, die im Trans
 
 <sup>3</sup> Einem AEO werden Erleichterungen im Zollveranlagungsverfahren und bei sicherheitsrelevanten Zollkontrollen gewährt.
 
-###### Art. 112b[^68] Formelle Voraussetzungen (Art. 42a ZG)
+###### Art. 112b[^69] Formelle Voraussetzungen (Art. 42a ZG)
 
 <sup>1</sup>
 
@@ -1270,11 +1273,11 @@ Personen können den AEO-Status beantragen, wenn sie:
 
 <sup>2</sup> Personen, die bereits einmal über einen AEO-Status verfügt hatten, der ihnen jedoch wegen eines Widerrufs nach Artikel 112*s* Absatz 1 Buchstabe a oder b entzogen wurde, dürfen frühestens drei Jahre nach dem Widerruf einen neuen Antrag stellen.
 
-###### Art. 112c[^69] Materielle Voraussetzungen (Art. 42a ZG)
+###### Art. 112c[^70] Materielle Voraussetzungen (Art. 42a ZG)
 
 Personen erhalten auf Antrag den AEO-Status, wenn sie die Kriterien nach den Artikeln 112*d*–112*g* erfüllen.
 
-###### Art. 112d[^70] Einhaltung der Zollvorschriften (Art. 42a ZG)
+###### Art. 112d[^71] Einhaltung der Zollvorschriften (Art. 42a ZG)
 
 Die Zollvorschriften gelten als eingehalten, wenn die folgenden Personen in den drei Jahren vor der Antragstellung weder eine schwere strafrechtliche Widerhandlung noch wiederholte strafrechtliche Widerhandlungen gegen Bundesrecht, dessen Vollzug dem BAZG obliegt, begangen haben:
 
@@ -1283,11 +1286,11 @@ Die Zollvorschriften gelten als eingehalten, wenn die folgenden Personen in den 
 - c. die Person, die im antragstellenden Unternehmen für Zollangelegenheiten verantwortlich ist; und
 - d. die Person, die die antragstellende Person oder das antragstellende Unternehmen in Zollangelegenheiten vertritt.
 
-###### Art. 112e[^71] Führung der Geschäftsbücher und der Beförderungsunterlagen (Art. 42a ZG)
+###### Art. 112e[^72] Führung der Geschäftsbücher und der Beförderungsunterlagen (Art. 42a ZG)
 
 Das System zur Führung der Geschäftsbücher und gegebenenfalls der Beförderungsunterlagen ermöglicht geeignete sicherheitsrelevante Zollkontrollen, wenn die antragstellende Person:
 
-- a. die Geschäftsbücher nach den anerkannten kaufmännischen Grundsätzen nach den Artikeln 662–670 und 957–963 des Obligationenrechts[^72] oder nach der Geschäftsbücherverordnung vom 24. April 2002[^73] führt;
+- a. die Geschäftsbücher nach den anerkannten kaufmännischen Grundsätzen nach den Artikeln 662–670 und 957–963 des Obligationenrechts[^73] oder nach der Geschäftsbücherverordnung vom 24. April 2002[^74] führt;
 - b. ein Buchführungssystem verwendet, in dem alle Geschäftsfälle fortlaufend, chronologisch und lückenlos aufgezeichnet werden und das die Zollkontrollen erleichtert;
 - c. die Bestimmungen betreffend Aufbewahrungsdauer, Aufbewahrungsform, Sicherheitsmassnahmen und Zugriff auf Daten und Dokumente (Art. 96–98) einhält;
 - d. über eine der Art und Grösse des Unternehmens entsprechende und für die Verwaltung der Warenbewegungen geeignete Verwaltungsorganisation sowie über ein internes Kontrollsystem verfügt, das ermöglicht, Fehler zu verhindern, zu erkennen und zu korrigieren sowie illegale oder nicht ordnungsgemässe Geschäfte zu erkennen;
@@ -1296,15 +1299,15 @@ Das System zur Führung der Geschäftsbücher und gegebenenfalls der Beförderun
 - g. sicherstellt, dass das BAZG informiert wird, wenn im Unternehmen Unsicherheit darüber besteht, wie eine Vorschrift anzuwenden ist;
 - h. informationstechnische Schutzmassnahmen ergriffen hat, mit denen das Computersystem des Unternehmens vor unbefugtem Eindringen geschützt und dessen Daten gesichert werden.
 
-###### Art. 112f Zahlungsfähigkeit (Art. 42a ZG)[^74]
+###### Art. 112f Zahlungsfähigkeit (Art. 42a ZG)[^75]
 
 Die Zahlungsfähigkeit gilt als nachgewiesen, wenn die antragstellende Person:
 
 - a. für die drei Jahre vor der Antragstellung eine gesicherte finanzielle Lage belegen kann, die es ihr unter Berücksichtigung der Art der Geschäftstätigkeit ermöglicht, die übernommenen Pflichten zu erfüllen;
-- a<sup>bis</sup>.[^75] während drei Jahren vor der Antragstellung die geschuldeten Zölle und alle anderen geschuldeten Steuern, Abgaben und Gebühren entrichtet hat;
-- b. während drei Jahren vor der Antragstellung kein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 des Bundesgesetzes vom 11. April 1889[^76] über Schuldbetreibung und Konkurs (SchKG) gestellt hat und wenn gegen sie keine Konkursbegehren im Sinne der Artikel 166 und 190–193 SchKG gestellt worden sind.
+- a<sup>bis</sup>.[^76] während drei Jahren vor der Antragstellung die geschuldeten Zölle und alle anderen geschuldeten Steuern, Abgaben und Gebühren entrichtet hat;
+- b. während drei Jahren vor der Antragstellung kein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 des Bundesgesetzes vom 11. April 1889[^77] über Schuldbetreibung und Konkurs (SchKG) gestellt hat und wenn gegen sie keine Konkursbegehren im Sinne der Artikel 166 und 190–193 SchKG gestellt worden sind.
 
-###### Art. 112g[^77] Geeignete Sicherheitsstandards (Art. 42a ZG)
+###### Art. 112g[^78] Geeignete Sicherheitsstandards (Art. 42a ZG)
 
 Die Sicherheitsstandards gelten als geeignet, wenn die antragstellende Person nachweist, dass die folgenden Voraussetzungen erfüllt sind:
 
@@ -1317,13 +1320,13 @@ Die Sicherheitsstandards gelten als geeignet, wenn die antragstellende Person na
 - g. Sie hat gegenüber den von ihr beigezogenen Dienstleisterinnen und Dienstleistern geeignete Sicherheitsmassnahmen getroffen.
 - h. Sie stellt sicher, dass die Angestellten nach Buchstabe f regelmässig in Sicherheitsfragen geschult werden.
 
-###### Art. 112h Antragstellende Personen aus dem Fürstentum Liechtenstein (Art. 42a ZG)[^78]
+###### Art. 112h Antragstellende Personen aus dem Fürstentum Liechtenstein (Art. 42a ZG)[^79]
 
 <sup>1</sup> Antragstellende Personen aus dem Fürstentum Liechtenstein müssen die Bestimmungen des liechtensteinischen Rechts einhalten.
 
 <sup>2</sup> Die entsprechenden Bestimmungen sind in Anhang 5 aufgeführt.
 
-###### Art. 112i Verfahren (Art. 42a ZG)[^79]
+###### Art. 112i Verfahren (Art. 42a ZG)[^80]
 
 <sup>1</sup> Der Antrag auf Verleihung des AEO-Status muss mit dem offiziellen Formular beim BAZG eingereicht werden.
 
@@ -1336,20 +1339,20 @@ Dem Antrag müssen folgende Dokumente beigelegt werden:
 
 <sup>3</sup> Das BAZG veröffentlicht die Liste der erforderlichen Unterlagen nach Absatz 2 Buchstabe b in geeigneter Weise.
 
-###### Art. 112j Formelle Prüfung des Antrags (Art. 42a ZG)[^80]
+###### Art. 112j Formelle Prüfung des Antrags (Art. 42a ZG)[^81]
 
 <sup>1</sup>
 
 Das BAZG prüft innerhalb von 30 Tagen nach Erhalt der Unterlagen, ob:
 
 - a. die formellen Voraussetzungen nach Artikel 112*b* erfüllt sind; und
-- b. die erforderlichen Unterlagen nach Artikel 112*i* eingereicht wurden.[^81]
+- b. die erforderlichen Unterlagen nach Artikel 112*i* eingereicht wurden.[^82]
 
 <sup>2</sup> Erfüllt die antragstellende Person die Voraussetzungen nicht, so eröffnet das BAZG ihr dies mit einem Nichteintretensentscheid.
 
 <sup>3</sup> Gegen den Nichteintretensentscheid kann Beschwerde nach Artikel 116 ZG geführt werden.
 
-###### Art. 112k Materielle Prüfung des Antrags (Art. 42a ZG)[^82]
+###### Art. 112k Materielle Prüfung des Antrags (Art. 42a ZG)[^83]
 
 <sup>1</sup> Das BAZG prüft die Einhaltung der Kriterien nach den Artikeln 112*c*–112*h*. Die Prüfung erfolgt aufgrund der eingereichten Unterlagen sowie von Kontrollen am Domizil der antragstellenden Person.
 
@@ -1361,48 +1364,48 @@ Das BAZG prüft innerhalb von 30 Tagen nach Erhalt der Unterlagen, ob:
 
 <sup>5</sup> Wenn das Ergebnis der Prüfung zur Ablehnung des Antrags führt, gibt das BAZG der antragstellenden Person Gelegenheit, innerhalb einer festgesetzten Frist Stellung zu nehmen und korrigierende Massnahmen zu ergreifen.
 
-<sup>6</sup> Das BAZG entscheidet innerhalb von 180 Tagen nach der formellen Prüfung des Antrags nach Artikel 112*j* über die Verleihung des AEO-Status.[^83]
+<sup>6</sup> Das BAZG entscheidet innerhalb von 180 Tagen nach der formellen Prüfung des Antrags nach Artikel 112*j* über die Verleihung des AEO-Status.[^84]
 
-<sup>7</sup> Ist gegen eine Person nach Artikel 112*d* ein Strafverfahren wegen einer schweren Widerhandlung oder wegen wiederholter Widerhandlungen im Sinne von Artikel 112*d* oder 112*g* Buchstabe a hängig und ist der Ausgang des Verfahrens relevant für die Beurteilung, ob die Voraussetzungen für die Erteilung des AEO-Status erfüllt sind, so sistiert das BAZG die materielle Prüfung des Antrags.[^84]
+<sup>7</sup> Ist gegen eine Person nach Artikel 112*d* ein Strafverfahren wegen einer schweren Widerhandlung oder wegen wiederholter Widerhandlungen im Sinne von Artikel 112*d* oder 112*g* Buchstabe a hängig und ist der Ausgang des Verfahrens relevant für die Beurteilung, ob die Voraussetzungen für die Erteilung des AEO-Status erfüllt sind, so sistiert das BAZG die materielle Prüfung des Antrags.[^85]
 
-###### Art. 112l Anerkennung anderer Sicherheitsprüfungen (Art. 42a ZG)[^85]
+###### Art. 112l Anerkennung anderer Sicherheitsprüfungen (Art. 42a ZG)[^86]
 
-<sup>1</sup> Die Eignung von Sicherheitsstandards nach Artikel 112*g* kann auch mit einem international anerkannten Sicherheitszeugnis oder Zertifikat oder einer Sicherheitsprüfung einer schweizerischen Bundesbehörde nachgewiesen werden.[^86]
+<sup>1</sup> Die Eignung von Sicherheitsstandards nach Artikel 112*g* kann auch mit einem international anerkannten Sicherheitszeugnis oder Zertifikat oder einer Sicherheitsprüfung einer schweizerischen Bundesbehörde nachgewiesen werden.[^87]
 
 <sup>2</sup>
 
-Das BAZG anerkennt folgende Nachweise:[^87]
+Das BAZG anerkennt folgende Nachweise:[^88]
 
 - a. ein auf der Grundlage einer internationalen Übereinkunft ausgestelltes international anerkanntes Sicherheitszeugnis;
 - b. ein auf der Grundlage des Gemeinschaftsrechts ausgestelltes europäisches Sicherheitszeugnis;
 - c. ein auf der Grundlage einer internationalen Norm der Internationalen Organisation für Normung ausgestelltes Zertifikat;
 - d. ein auf der Grundlage einer europäischen Norm der Europäischen Normenorganisation ausgestelltes Zertifikat;
 - e. ein auf der Grundlage einer anderen anerkannten Norm ausgestelltes Zertifikat;
-- f.[^88] ein von einer schweizerischen Bundesbehörde ausgestelltes Sicherheitszeugnis.
+- f.[^89] ein von einer schweizerischen Bundesbehörde ausgestelltes Sicherheitszeugnis.
 
-###### Art. 112m[^89] Gutheissung des Antrags (Art. 42a ZG)
+###### Art. 112m[^90] Gutheissung des Antrags (Art. 42a ZG)
 
 <sup>1</sup> Die mit dem AEO-Status verbundenen Rechte und Pflichten entstehen am Tag der Eröffnung der Verfügung.
 
 <sup>2</sup> Die Geltungsdauer des AEO-Status ist nicht befristet.
 
-###### Art. 112n Ablehnung des Antrags (Art. 42a ZG)[^90]
+###### Art. 112n Ablehnung des Antrags (Art. 42a ZG)[^91]
 
 Lehnt das BAZG den Antrag ab, so teilt es dies der antragstellenden Person mit Verfügung mit.
 
-###### Art. 112o Informationspflicht des AEO (Art. 42a ZG)[^91]
+###### Art. 112o Informationspflicht des AEO (Art. 42a ZG)[^92]
 
 <sup>1</sup> Der AEO muss das BAZG umgehend über Änderungen informieren, die sich in dem vom AEO-Status erfassten Bereich ergeben oder seine Aufrechterhaltung gefährden könnten.
 
 <sup>2</sup> Er muss dem BAZG auf Verlangen alle Auskünfte erteilen und alle Unterlagen vorlegen, die für den Vollzug der Vorschriften von Bedeutung sein können.
 
-###### Art. 112p Kontrolle des Geschäftsbetriebs (Art. 42a ZG)[^92]
+###### Art. 112p Kontrolle des Geschäftsbetriebs (Art. 42a ZG)[^93]
 
 <sup>1</sup> Das BAZG kann Kontrollen des Geschäftsbetriebs der antragstellenden Person beziehungsweise des AEO vornehmen.
 
 <sup>2</sup> Sie kann Bauten und Anlagen kontrollieren, Auskünfte verlangen, Daten und Dokumente sowie Systeme und Informationen überprüfen, die für den Vollzug der Vorschriften von Bedeutung sein können.
 
-###### Art. 112q Kontrolle, Sistierung und Widerruf des AEO-Status (Art. 42a ZG)[^93]
+###### Art. 112q Kontrolle, Sistierung und Widerruf des AEO-Status (Art. 42a ZG)[^94]
 
 <sup>1</sup> Das BAZG ist befugt zu kontrollieren, ob der AEO die Voraussetzungen und Kriterien weiterhin erfüllt.
 
@@ -1413,9 +1416,9 @@ Es nimmt eine erneute Überprüfung insbesondere dann vor, wenn:
 - a. sich die Rechtsgrundlagen massgebend ändern; oder
 - b. ein begründeter Verdacht vorliegt, dass der AEO die Voraussetzungen und Kriterien nicht mehr erfüllt.
 
-<sup>3</sup> …[^94]
+<sup>3</sup> …[^95]
 
-###### Art. 112r[^95] Sistierung des AEO-Status (Art. 42a ZG)
+###### Art. 112r[^96] Sistierung des AEO-Status (Art. 42a ZG)
 
 <sup>1</sup>
 
@@ -1439,7 +1442,7 @@ Das BAZG sistiert den AEO-Status, wenn es feststellt oder hinreichenden Grund zu
 
 <sup>6</sup> Erfüllt der AEO die Voraussetzungen erneut, so hebt das BAZG die Sistierung auf.
 
-###### Art. 112s[^96] Widerruf des AEO-Status (Art. 42a ZG)
+###### Art. 112s[^97] Widerruf des AEO-Status (Art. 42a ZG)
 
 <sup>1</sup>
 
@@ -1450,7 +1453,7 @@ Das BAZG widerruft den AEO-Status, wenn eine Person nach Artikel 112*d*:
 
 <sup>2</sup> Es widerruft den AEO-Status zudem, wenn der AEO darum ersucht.
 
-### 3b. Abschnitt:[^97] Summarische Ein -und Ausgangsanmeldung zu Sicherheitszwecken (Art. 2 Abs. 2 ZG)
+### 3b. Abschnitt:[^98] Summarische Ein -und Ausgangsanmeldung zu Sicherheitszwecken (Art. 2 Abs. 2 ZG)
 
 ###### Art. 112t
 
@@ -1480,9 +1483,9 @@ Die Zollstelle kann bei der Beschau von im Reiseverkehr angemeldeter Ware auf da
 
 Die Zollstelle stellt im Reiseverkehr die Veranlagungsverfügung nur für abgabepflichtige Waren aus.
 
-### 5. Abschnitt: Periodische Sammelanmeldung …[^98]
+### 5. Abschnitt: Periodische Sammelanmeldung …[^99]
 
-###### Art. 116 Bewilligung (Art. 42 Abs. 1 Bst. c ZG)<sup>[^99]</sup>
+###### Art. 116 Bewilligung (Art. 42 Abs. 1 Bst. c ZG)<sup>[^100]</sup>
 
 <sup>1</sup>
 
@@ -1491,7 +1494,7 @@ Das BAZG kann im Regionalverkehr für Ladungen einheitlicher Warengattungen wie 
 - a. die Ein- oder Ausfuhr regelmässig und über die gleiche Zollstelle erfolgt; und
 - b. es die betrieblichen Verhältnisse der Zollstelle erlauben.
 
-<sup>1</sup> <sup>bis</sup> Es entscheidet spätestens 30 Tage nach Erhalt der vollständigen Unterlagen über die Bewilligung.[^100]
+<sup>1bis</sup> Es entscheidet spätestens 30 Tage nach Erhalt der vollständigen Unterlagen über die Bewilligung.[^101]
 
 <sup>2</sup> Es bezeichnet in der Bewilligung die Waren, auf welche die periodische Sammelanmeldung anwendbar ist.
 
@@ -1527,7 +1530,7 @@ Die bewirtschaftende Person, die für rohe Bodenerzeugnisse, Trauben und Wein Zo
 
 <sup>3</sup> Der Ertragsausweis ist nur für das laufende Jahr und für die darin angegebenen Erzeugnisse und Mengen gültig.
 
-<sup>4</sup> Die bewirtschaftende Person muss jede Einfuhr von Waren in der vom BAZG vorgeschriebenen Form anmelden.[^101]
+<sup>4</sup> Die bewirtschaftende Person muss jede Einfuhr von Waren in der vom BAZG vorgeschriebenen Form anmelden.[^102]
 
 ###### Art. 119 Landwirtschaftliche Produktionsmittel (Art. 43 Abs. 1 Bst. a ZG)
 
@@ -1684,7 +1687,7 @@ Das auf Zollflugplätzen tätige Personal muss das Personal des BAZG in der von 
 
 ###### Art. 142 Landung und Abflug (Art. 44 Abs. 1 ZG)
 
-<sup>1</sup> Landung und Abflug dürfen im grenzüberschreitenden Luftverkehr nur auf Zollflugplätzen erfolgen. Flüge in ein oder aus einem Zollausschlussgebiet gelten als grenzüberschreitende Flüge. Das BAZG kann Landungen und Abflüge auch ausserhalb von Zollflugplätzen bewilligen. Es legt in der Bewilligung die Bedingungen fest.[^102]
+<sup>1</sup> Landung und Abflug dürfen im grenzüberschreitenden Luftverkehr nur auf Zollflugplätzen erfolgen. Flüge in ein oder aus einem Zollausschlussgebiet gelten als grenzüberschreitende Flüge. Das BAZG kann Landungen und Abflüge auch ausserhalb von Zollflugplätzen bewilligen. Es legt in der Bewilligung die Bedingungen fest.[^103]
 
 <sup>2</sup> Muss ein Luftfahrzeug auf einem Flugplatz landen, der kein Zollflugplatz ist, so muss die Flugplatzleitung oder in deren Abwesenheit die Kommandantin oder der Kommandant die nächste Zollstelle benachrichtigen und deren Weisungen befolgen.
 
@@ -1701,15 +1704,15 @@ Luftfahrzeuge und mitgeführte Waren müssen weder gestellt noch angemeldet werd
 - a. das Zollgebiet ohne Zwischenlandung überfliegen; oder
 - b. ohne Landung im Zollausland von einem inländischen Flugplatz zu diesem zurück oder nach einem anderen inländischen Flugplatz verkehren.
 
-<sup>2</sup> In Luftfahrzeugen mitgeführte Waren müssen gestellt, aber nicht angemeldet werden, wenn sie nach einer einzigen Landung des Luftfahrzeugs das Zollgebiet unverändert wieder verlassen.[^103]
+<sup>2</sup> In Luftfahrzeugen mitgeführte Waren müssen gestellt, aber nicht angemeldet werden, wenn sie nach einer einzigen Landung des Luftfahrzeugs das Zollgebiet unverändert wieder verlassen.[^104]
 
 ###### Art. 144 Transitverfahren (Art. 44 Abs. 1 ZG)
 
-Im Linienluftverkehr kann die Anmeldung zum Transitverfahren im Zollgebiet auf Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 1987[^104] über ein gemeinsames Versandverfahren erfolgen.
+Im Linienluftverkehr kann die Anmeldung zum Transitverfahren im Zollgebiet auf Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 1987[^105] über ein gemeinsames Versandverfahren erfolgen.
 
-###### Art. 145–150[^105]
+###### Art. 145–150[^106]
 
-### 11. Abschnitt : Passagier- und Warenlisten[^106] (Art. 44 Abs. 2 ZG)
+### 11. Abschnitt : Passagier- und Warenlisten[^107] (Art. 44 Abs. 2 ZG)
 
 ###### Art. 151
 
@@ -1717,7 +1720,7 @@ Im Linienluftverkehr kann die Anmeldung zum Transitverfahren im Zollgebiet auf G
 
 Für die Überwachung und die Kontrolle des Personen- und Warenverkehrs über die Zollgrenze, für die Bekämpfung und Verfolgung von Zollwiderhandlungen sowie für den Vollzug nichtzollrechtlicher Erlasse des Bundes müssen auf Verlangen dem BAZG zur Verfügung stellen:
 
-- a.[^107] die Unternehmen, die im Eisenbahnverkehr, im Busverkehr, im Schiffsverkehr sowie im Flugverkehr grenzüberschreitend Personen oder Waren befördern: Passagier- und Warenlisten, soweit diese überhaupt geführt werden;
+- a.[^108] die Unternehmen, die im Eisenbahnverkehr, im Busverkehr, im Schiffsverkehr sowie im Flugverkehr grenzüberschreitend Personen oder Waren befördern: Passagier- und Warenlisten, soweit diese überhaupt geführt werden;
 - b. die Flugplatzhalterin oder der Flugplatzhalter: Passagier- und Warenlisten, soweit diese überhaupt geführt werden.
 
 <sup>2</sup>
@@ -1766,7 +1769,7 @@ Internationale Transitverfahren, die für die Schweiz auf Grund eines völkerrec
 
 Lagert die Lagerhalterin oder der Lagerhalter Waren auf eigene Rechnung, so gilt sie oder er als Einlagererin oder Einlagerer.
 
-###### Art. 157[^108] Ausfuhrfristen (Art. 53 Abs. 3 ZG)
+###### Art. 157[^109] Ausfuhrfristen (Art. 53 Abs. 3 ZG)
 
 <sup>1</sup> Zur definitiven Ausfuhr veranlagte Waren sind innerhalb von sechs Monaten nach Annahme der Zollanmeldung ins Zollausland zu verbringen.
 
@@ -1816,7 +1819,7 @@ Nicht zulässig sind Bearbeitungen, die:
 
 ### 3. Abschnitt: Verfahren der vorübergehenden Verwendung
 
-###### Art. 162[^109] Verfahrensbestimmungen (Art. 58 Abs. 1 ZG)
+###### Art. 162[^110] Verfahrensbestimmungen (Art. 58 Abs. 1 ZG)
 
 <sup>1</sup> Die anmeldepflichtige Person muss den Verwendungszweck der Ware und deren Verwenderin oder Verwender bei der Zollanmeldung angeben.
 
@@ -1856,15 +1859,15 @@ Eine Bewilligung für den aktiven Veredelungsverkehr wird Personen erteilt, die:
 
 <sup>2</sup> Nehmen an derselben Ware mehrere Personen Veredelungen vor, so kann die Bewilligung auch an Personengemeinschaften erteilt werden.
 
-<sup>3</sup> Die Bewilligung wird auf Gesuch hin von der Oberzolldirektion oder durch sie ermächtigte Zollstellen spätestens 30 Tage nach Erhalt der vollständigen Unterlagen erteilt.[^110]
+<sup>3</sup> Die Bewilligung wird auf Gesuch hin von der Oberzolldirektion oder durch sie ermächtigte Zollstellen spätestens 30 Tage nach Erhalt der vollständigen Unterlagen erteilt.[^111]
 
 <sup>4</sup> Die Oberzolldirektion unterbreitet ein Gesuch um Erteilung einer Bewilligung den betroffenen Organisationen und Bundesstellen zur Stellungnahme, wenn es für die Beurteilung der Voraussetzungen nach Artikel 12 Absatz 3 ZG oder nach Artikel 41 Absatz 2 dieser Verordnung erforderlich ist.
 
-###### Art. 165a[^111] Bewilligung für die aktive Veredelung von Milch- und Getreidegrundstoffen (Art. 59 Abs. 2 ZG)
+###### Art. 165a[^112] Bewilligung für die aktive Veredelung von Milch- und Getreidegrundstoffen (Art. 59 Abs. 2 ZG)
 
 <sup>1</sup>
 
-Erhält die Oberzolldirektion ein Gesuch um Erteilung einer Bewilligung für die aktive Veredelung von Milchgrundstoffen und Getreidegrundstoffen nach Anhang 6 zu Nahrungsmitteln der Kapitel 15–22 von Anhang 1 ZTG[^112], so verzichtet sie auf eine Unterbreitung des Gesuchs zur Stellungnahme. Sie informiert gleichzeitig:
+Erhält die Oberzolldirektion ein Gesuch um Erteilung einer Bewilligung für die aktive Veredelung von Milchgrundstoffen und Getreidegrundstoffen nach Anhang 6 zu Nahrungsmitteln der Kapitel 15–22 von Anhang 1 ZTG[^113], so verzichtet sie auf eine Unterbreitung des Gesuchs zur Stellungnahme. Sie informiert gleichzeitig:
 
 - a. die betroffenen Organisationen schriftlich über den Inhalt des Gesuchs und über Name und Adresse der Gesuchstellerin oder des Gesuchstellers;
 - b. die Gesuchstellerin oder den Gesuchsteller über die Informierung der betroffenen Organisationen.
@@ -1929,7 +1932,7 @@ Eine Bewilligung für den passiven Veredelungsverkehr wird Personen erteilt, die
 - a. ihren Sitz oder Wohnsitz im Zollgebiet haben; und
 - b. Gewähr für den ordnungsgemässen Ablauf des Verfahrens bieten.
 
-<sup>2</sup> Die Bewilligung wird auf Gesuch hin von der Oberzolldirektion oder durch sie ermächtigte Zollstellen spätestens 30 Tage nach Erhalt der vollständigen Unterlagen erteilt.[^113]
+<sup>2</sup> Die Bewilligung wird auf Gesuch hin von der Oberzolldirektion oder durch sie ermächtigte Zollstellen spätestens 30 Tage nach Erhalt der vollständigen Unterlagen erteilt.[^114]
 
 ###### Art. 172 Inhalt der Bewilligung (Art. 60 Abs. 2 ZG)
 
@@ -1958,13 +1961,13 @@ Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss bei der in der Bewil
 
 <sup>3</sup> Das EFD kann Verfahrenserleichterungen vorsehen.
 
-### 6. Abschnitt: Ausfuhrverfahren[^114]
+### 6. Abschnitt: Ausfuhrverfahren[^115]
 
-###### Art. 173a[^115] Sitz oder Wohnsitz der Erwerberinnen und Erwerber bei Einlagerungen in offenen Zolllagern oder Zollfreilagern (Art. 53 Abs. 3, 61 Abs. 1, 62 Abs. 2 und 65 Abs. 2 ZG)
+###### Art. 173a[^116] Sitz oder Wohnsitz der Erwerberinnen und Erwerber bei Einlagerungen in offenen Zolllagern oder Zollfreilagern (Art. 53 Abs. 3, 61 Abs. 1, 62 Abs. 2 und 65 Abs. 2 ZG)
 
 Waren können nur zur Ausfuhr veranlagt und anschliessend in einem offenen Zolllager oder in einem Zollfreilager eingelagert werden, wenn die Erwerberin oder der Erwerber der Ware ihren oder seinen Sitz oder Wohnsitz ausserhalb des Zollgebiets hat.
 
-###### Art. 174 Nicht ordnungsgemässer Abschluss des Ausfuhrverfahrens (Art. 61 Abs. 4 ZG)[^116]
+###### Art. 174 Nicht ordnungsgemässer Abschluss des Ausfuhrverfahrens (Art. 61 Abs. 4 ZG)[^117]
 
 Wird das Ausfuhrverfahren nicht ordnungsgemäss abgeschlossen, so muss die anmeldepflichtige Person die Veranlagungsverfügung unverzüglich der Zollstelle zurückgeben, die die ausgeführte Ware veranlagt hat.
 
@@ -1992,13 +1995,13 @@ Das BAZG entzieht die Bewilligung, wenn die Lagerhalterin oder der Lagerhalter:
 - b. die in der Bewilligung festgelegten Bedingungen und Auflagen nicht einhält; oder
 - c. wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen Vollzug dem BAZG obliegt.
 
-###### Art. 178a[^117] Zollanmeldung für sensible Waren (Art. 65 Abs. 1 ZG)
+###### Art. 178a[^118] Zollanmeldung für sensible Waren (Art. 65 Abs. 1 ZG)
 
 <sup>1</sup> Die anmeldepflichtige Person muss sensible Waren bei der Einlagerung ins Zollfreilager elektronisch anmelden. Wurde die Ware vor der Einlagerung zur Ausfuhr veranlagt, so ist eine zusätzliche Anmeldung zur Einlagerung nicht erforderlich.
 
 <sup>2</sup> Die Zollanmeldung muss die Angaben nach Artikel 184 Absatz 1 Buchstaben a–f sowie Name und Adresse der Einlagererin oder des Einlagerers enthalten.
 
-###### Art. 179[^118] Ausfuhrfristen (Art. 65 Abs. 2 ZG)
+###### Art. 179[^119] Ausfuhrfristen (Art. 65 Abs. 2 ZG)
 
 Für die Ausfuhrfristen gilt Artikel 157.
 
@@ -2025,21 +2028,21 @@ Nicht zulässig sind Bearbeitungen, die:
 
 <sup>1</sup> Die Lagerhalterin oder der Lagerhalter muss ein Verzeichnis der Mieterinnen und Mieter und der Untermieterinnen und Untermieter von Räumlichkeiten im Zollfreilager sowie der Einlagererinnen und Einlagerer führen.
 
-<sup>2</sup> Sie oder er muss zudem für sensible Waren eine Bestandesaufzeichnung führen. Die sensiblen Waren sind in Anhang 2 aufgeführt.[^119]
+<sup>2</sup> Sie oder er muss zudem für sensible Waren eine Bestandesaufzeichnung führen. Die sensiblen Waren sind in Anhang 2 aufgeführt.[^120]
 
-###### Art. 183 Verzeichnis der Mieterinnen und Mieter, der Untermieterinnen und Untermieter sowie der Einlagererinnen und Einlagerer (Art. 66 Abs. 1 und 2 ZG)[^120]
+###### Art. 183 Verzeichnis der Mieterinnen und Mieter, der Untermieterinnen und Untermieter sowie der Einlagererinnen und Einlagerer (Art. 66 Abs. 1 und 2 ZG)[^121]
 
 <sup>1</sup>
 
-Das Verzeichnis muss folgende Angaben enthalten:[^121]
+Das Verzeichnis muss folgende Angaben enthalten:[^122]
 
 - a. Namen, Adressen und Geschäftszweig der Mieterinnen und Mieter und der Untermieterinnen und Untermieter von Räumlichkeiten im Zollfreilager sowie der Einlagererinnen und Einlagerer;
 - b. Zustelldomizil in der Schweiz, sofern sich der Sitz oder Wohnsitz dieser Personen im Ausland befindet;
-- c.[^122] Name und Adresse der Person, die die Bestandesaufzeichnung führt.
+- c.[^123] Name und Adresse der Person, die die Bestandesaufzeichnung führt.
 
-<sup>1bis</sup> Es muss elektronisch geführt werden.[^123]
+<sup>1bis</sup> Es muss elektronisch geführt werden.[^124]
 
-<sup>2</sup> Auf Verlangen muss die Lagerhalterin oder der Lagerhalter dem BAZG das Verzeichnis unverzüglich in elektronischer Form einreichen. Das BAZG bezeichnet den Minimalstandard für das Dateiformat.[^124]
+<sup>2</sup> Auf Verlangen muss die Lagerhalterin oder der Lagerhalter dem BAZG das Verzeichnis unverzüglich in elektronischer Form einreichen. Das BAZG bezeichnet den Minimalstandard für das Dateiformat.[^125]
 
 ###### Art. 184 OrdentlicheBestandesaufzeichnungen für sensible Waren (Art. 66 Abs. 1 ZG)
 
@@ -2049,7 +2052,7 @@ Die Bestandesaufzeichnung muss folgende Angaben enthalten:
 
 - a. Art des vorangegangenen Zolldokuments mit dem Datum der Annahme, der ausstellenden Zollstelle und der Nummer;
 - b. Datum der Einlagerung;
-- c.[^125] Name und Adresse der Eigentümerin oder des Eigentümers der eingelagerten Waren;
+- c.[^126] Name und Adresse der Eigentümerin oder des Eigentümers der eingelagerten Waren;
 - d. Herkunftsland oder für Ausfuhrwaren das Bestimmungsland;
 - e. Warenbezeichnung;
 - f. Angaben, die für den Vollzug nichtzollrechtlicher Erlasse des Bundes notwendig sind;
@@ -2057,25 +2060,25 @@ Die Bestandesaufzeichnung muss folgende Angaben enthalten:
 - h. Wert der eingelagerten Ware;
 - i. Art des nachfolgenden Zolldokuments mit dem Datum der Annahme, der ausstellenden Zollstelle und der Nummer;
 - j. Zeichen, Nummern, Anzahl der Verpackungsstücke;
-- k.[^126] Rohmasse und Eigenmasse; das BAZG kann auf Gesuch hin die Lagerhalterin oder den Lagerhalter von der Pflicht entbinden, die Rohmasse oder die Eigenmasse zu erfassen;
+- k.[^127] Rohmasse und Eigenmasse; das BAZG kann auf Gesuch hin die Lagerhalterin oder den Lagerhalter von der Pflicht entbinden, die Rohmasse oder die Eigenmasse zu erfassen;
 - l. vorangegangener Ursprungsnachweis;
-- m. gegebenenfalls Gemeinschaftscharakter T-2 im Sinne des Übereinkommens vom 20. Mai 1987[^127] über ein gemeinsames Versandverfahren;
+- m. gegebenenfalls Gemeinschaftscharakter T-2 im Sinne des Übereinkommens vom 20. Mai 1987[^128] über ein gemeinsames Versandverfahren;
 - n. Behandlungen, denen die Waren unterzogen werden;
 - o. Lagerplatz;
 - p. Datum der Auslagerung;
-- q.[^128] Name und Adresse der ursprünglichen Einlagererin oder des ursprünglichen Einlagerers, wenn die Ware innerhalb eines Zollfreilagers von einer anderen Einlagererin oder einem anderen Einlagerer zur Lagerung übernommen wird.
+- q.[^129] Name und Adresse der ursprünglichen Einlagererin oder des ursprünglichen Einlagerers, wenn die Ware innerhalb eines Zollfreilagers von einer anderen Einlagererin oder einem anderen Einlagerer zur Lagerung übernommen wird.
 
-<sup>2</sup> Sie muss elektronisch geführt werden.[^129]
+<sup>2</sup> Sie muss elektronisch geführt werden.[^130]
 
 <sup>3</sup> Aus der Bestandesaufzeichnung muss jederzeit der gegenwärtige Bestand der im Zollfreilager befindlichen sensiblen Waren ersichtlich sein. Auf Verlangen des BAZG muss die Lagerhalterin oder der Lagerhalter die Bestandesaufzeichnung unverzüglich vorlegen.
 
-<sup>3bis</sup> Auf Verlangen muss die Lagerhalterin oder der Lagerhalter dem BAZG die Bestandesaufzeichnung einreichen. Das BAZG bezeichnet die Form und den Minimalstandard für das Dateiformat.[^130]
+<sup>3bis</sup> Auf Verlangen muss die Lagerhalterin oder der Lagerhalter dem BAZG die Bestandesaufzeichnung einreichen. Das BAZG bezeichnet die Form und den Minimalstandard für das Dateiformat.[^131]
 
 <sup>4</sup> Führt die Lagerhalterin oder der Lagerhalter die Bestandesaufzeichnungen nicht oder nicht ordnungsgemäss oder kann sie oder er die Bestandesaufzeichnung nicht unverzüglich vorlegen, so werden die Räumlichkeiten unter Verschluss gelegt und weitere Ein- oder Auslagerungen bis zum Vorliegen einer ordnungsgemäss geführten Bestandesaufzeichnung untersagt.
 
 <sup>5</sup> Die Absätze 1–4 gelten auch für Einlagererinnen oder Einlagerer, sofern diesen die Pflicht Bestandesaufzeichnungen zu führen, obliegt.
 
-###### Art. 185[^131] Bestandesaufzeichnung je Einlagererin oder je Einlagerer (Art. 66 Abs. 1 ZG)
+###### Art. 185[^132] Bestandesaufzeichnung je Einlagererin oder je Einlagerer (Art. 66 Abs. 1 ZG)
 
 Die Bestandesaufzeichnung für sensible Waren ist je Einlagererin oder je Einlagerer zu führen. Werden Waren derselben Einlagererin oder desselben Einlagerers in mehreren Räumlichkeiten eingelagert, so kann eine Bestandesaufzeichnung je Räumlichkeit geführt werden.
 
@@ -2127,7 +2130,7 @@ Kein Vergütungszins wird ausbezahlt:
 
 ###### Art. 189 Massgebendes Recht
 
-Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 2006[^132].
+Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 2006[^133].
 
 ###### Art. 190 Barhinterlage (Art. 76 Abs. 1 ZG)
 
@@ -2170,14 +2173,14 @@ Eine Sicherheitsleistung ist in den folgenden Verfahren erforderlich:
 Die Sicherheit beträgt:
 
 - a. bei Lagern von Massengüter: 100 Prozent der Zollabgaben;
-- a<sup>bis</sup>.[^133] für den AEO: höchstens 10 Prozent der Zollabgaben;
+- a<sup>bis</sup>.[^134] für den AEO: höchstens 10 Prozent der Zollabgaben;
 - b. in den übrigen Fällen: mindestens 25 Prozent der Zollabgaben.
 
 <sup>2</sup> Bei internationalen Transiten richtet sich die Höhe der Sicherheit nach den völkerrechtlichen Verträgen.
 
 ###### Art. 195 Verzicht auf Sicherstellung (Art. 76 Abs. 4 ZG)
 
-<sup>1</sup> Keine Sicherheitsleistung ist erforderlich im Verfahren der vorübergehenden Verwendung nach Artikel 34 Absatz 2<sup>bis</sup>[^134], im Nichterhebungsverfahren im Verfahren der aktiven Veredelung und im Verfahren der passiven Veredelung.[^135]
+<sup>1</sup> Keine Sicherheitsleistung ist erforderlich im Verfahren der vorübergehenden Verwendung nach Artikel 34 Absatz 2<sup>bis</sup>[^135], im Nichterhebungsverfahren im Verfahren der aktiven Veredelung und im Verfahren der passiven Veredelung.[^136]
 
 <sup>2</sup> Das BAZG entscheidet, ob in weiteren Fällen auf die Sicherstellung verzichtet werden kann.
 
@@ -2197,7 +2200,7 @@ Die Sicherheit beträgt:
 
 Als General- oder Einzelbürgin oder -bürge kann anerkannt werden:
 
-- a. eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht[^136] stehende Bank mit Sitz in der Schweiz; oder
+- a. eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht[^137] stehende Bank mit Sitz in der Schweiz; oder
 - b. eine unter Bundesaufsicht stehende Versicherung mit Sitz in der Schweiz.
 
 <sup>2</sup> Das BAZG kann als Einzelbürgin oder Einzelbürgen eine juristische Person mit Sitz in der Schweiz oder ausnahmsweise eine natürliche Person mit Wohnsitz in der Schweiz anerkennen, die erwiesenermassen in der Lage ist, für eine einzelne Zollforderung zu haften.
@@ -2317,7 +2320,7 @@ Die Sicherstellungsverfügung muss enthalten:
 - f. genaue Bezeichnung der mit Arrest zu belegenden Gegenstände und des Orts, an dem sich diese befinden (Arrestort);
 - g. Frist zur Leistung der Sicherheit;
 - h. für die Entgegennahme der Sicherheit zuständige Stelle;
-- i. Hinweis, dass sich die Voraussetzungen der Schadenersatzpflicht des BAZG nach den Bestimmungen des Verantwortlichkeitsgesetzes vom 14. März 1958[^137] richten;
+- i. Hinweis, dass sich die Voraussetzungen der Schadenersatzpflicht des BAZG nach den Bestimmungen des Verantwortlichkeitsgesetzes vom 14. März 1958[^138] richten;
 - j. Rechtsmittelbelehrung.
 
 ###### Art. 210 Verfahren (Art. 81 ZG)
@@ -2333,7 +2336,7 @@ Die Sicherstellungsverfügung richtet sich an:
 
 <sup>3</sup> Das BAZG stellt innerhalb von zehn Tagen nach Zustellung der Arresturkunde beim zuständigen Betreibungsamt am Arrestort ein Betreibungsbegehren.
 
-<sup>4</sup> Die entsprechenden Bestimmungen des SchKG[^138] sind anwendbar.
+<sup>4</sup> Die entsprechenden Bestimmungen des SchKG[^139] sind anwendbar.
 
 <sup>5</sup> In besonderen Fällen kann auf die Verarrestierung von Vermögenswerten verzichtet werden. Die Absätze 1 Buchstabe b, 3 und 4 sowie Artikel 209 Buchstaben f und i sind in diesen Fällen nicht anwendbar.
 
@@ -2419,9 +2422,9 @@ Der Nachweis der vollständigen oder teilweisen Vernichtung kann erbracht werden
 - b. einer Behörde des Bundes, der Kantone oder der Gemeinden; oder
 - c. einer mit öffentlich-rechtlichen Aufgaben betrauten Person oder Organisation.
 
-## 4. Kapitel: Zollpfandverwertung und Verwertung von Wertpapieren …[^139]
+## 4. Kapitel: Zollpfandverwertung und Verwertung von Wertpapieren …[^140]
 
-###### Art. 221[^140] Sofortverwertung (Art. 87 Abs. 2 ZG)
+###### Art. 221[^141] Sofortverwertung (Art. 87 Abs. 2 ZG)
 
 <sup>1</sup> Eine Sofortverwertung ist möglich, auch wenn die Zollforderung noch nicht vollstreckbar ist.
 
@@ -2431,7 +2434,7 @@ Der Nachweis der vollständigen oder teilweisen Vernichtung kann erbracht werden
 
 <sup>4</sup> Die Ware oder Sache wird der meistbietenden Person gegen sofortige Bezahlung des gesamten Kaufpreises ausgehändigt.
 
-###### Art. 221a[^141] Freihandverkauf (Art. 87 Abs. 4 ZG)
+###### Art. 221a[^142] Freihandverkauf (Art. 87 Abs. 4 ZG)
 
 <sup>1</sup>
 
@@ -2439,7 +2442,7 @@ Das BAZG kann anstelle der Versteigerung den Freihandverkauf eines Zollpfands du
 
 - a. mit dem Einverständnis der Eigentümerin oder des Eigentümers;
 - b. ohne das Einverständnis der Eigentümerin oder des Eigentümers, wenn das Zollpfand bei der Versteigerung nicht verkauft wird;
-- c.[^142] für Waren und Sachen, deren Wert 5000 Franken nicht übersteigt und deren Eigentümerin oder Eigentümer nicht feststeht.
+- c.[^143] für Waren und Sachen, deren Wert 5000 Franken nicht übersteigt und deren Eigentümerin oder Eigentümer nicht feststeht.
 
 <sup>2</sup> Das Einverständnis der Eigentümerin oder des Eigentümers ist unwiderruflich. Es muss schriftlich erfolgen und darf nicht an Bedingungen geknüpft oder mit Auflagen versehen sein.
 
@@ -2449,7 +2452,7 @@ Das BAZG kann anstelle der Versteigerung den Freihandverkauf eines Zollpfands du
 
 <sup>5</sup> Das BAZG führt ein Protokoll über den Freihandverkauf.
 
-###### Art. 221b[^143] Verwendung des Erlöses (Art. 82 Abs. 2 und 87 ZG)
+###### Art. 221b[^144] Verwendung des Erlöses (Art. 82 Abs. 2 und 87 ZG)
 
 <sup>1</sup> Der Erlös aus der Verwertung eines Zollpfands oder von Wertpapieren dient zunächst der Deckung der Kosten für die Aufbewahrung und die Verwertung des Zollpfands und der Wertpapiere. Der Rest dient zur Befriedigung der Zollschuld.
 
@@ -2464,20 +2467,20 @@ Ein allfälliger Überschuss des Erlöses:
 
 <sup>4</sup> Das BAZG erstellt über die Verwendung des Erlöses eine schriftliche Abrechnung.
 
-###### Art. 221c[^144] Verzicht auf Zollpfandverwertung (Art. 87 ZG)
+###### Art. 221c[^145] Verzicht auf Zollpfandverwertung (Art. 87 ZG)
 
 Das BAZG kann auf die Verwertung eines Zollpfands verzichten und die Ware oder Sache an anerkannte gemeinnützige Organisationen und Hilfswerke oder an bedürftige Personen abgeben, wenn:
 
 - a. deren Wert 1000 Franken nicht übersteigt; und
 - b. deren Eigentümerin oder Eigentümer nicht feststeht.
 
-###### Art. 221d[^145] Versteigerung und Verwertung von Wertpapieren (Art. 87 Abs. 3 und 5 ZG)
+###### Art. 221d[^146] Versteigerung und Verwertung von Wertpapieren (Art. 87 Abs. 3 und 5 ZG)
 
 Das EFD regelt das Verfahren der Versteigerung von Zollpfändern und der Verwertung von Wertpapieren.
 
 # 4. Titel: BAZG
 
-###### Art. 221e[^146] Zollkreise, Grenzwachtregionen sowie Funktionen und <br>Grade des Grenzwachtkorps (Art. 91 Abs. 2 ZG)
+###### Art. 221e[^147] Zollkreise, Grenzwachtregionen sowie Funktionen und <br>Grade des Grenzwachtkorps (Art. 91 Abs. 2 ZG)
 
 <sup>1</sup> Das Gebiet der Schweiz ist in Zollkreise und Grenzwachtregionen gegliedert.
 
@@ -2485,7 +2488,7 @@ Das EFD regelt das Verfahren der Versteigerung von Zollpfändern und der Verwert
 
 <sup>3</sup> Es regelt die Funktionen und Grade des Grenzwachtkorps.
 
-###### Art. 221f[^147] Verbindungsleute im Ausland (Art. 92 ZG)
+###### Art. 221f[^148] Verbindungsleute im Ausland (Art. 92 ZG)
 
 <sup>1</sup>
 
@@ -2495,7 +2498,7 @@ Das BAZG kann im Ausland eigene Verbindungsleute einsetzen und mit folgenden Auf
 - b. dem Austausch dieser Informationen mit den Partnerbehörden im Empfangsstaat sowie weiteren Behörden;
 - c. der Förderung der polizeilichen und justiziellen Zusammenarbeit.
 
-<sup>2</sup> …[^148]
+<sup>2</sup> …[^149]
 
 ###### Art. 222 Durchsuchung von Fahrzeugen und Behältnissen (Art. 100 Abs. 1 Bst. a-c ZG)
 
@@ -2509,7 +2512,7 @@ Das BAZG stellt bei seinen Kontrollen entdeckte Gegenstände sicher, wenn diese:
 - b. voraussichtlich illegaler Herkunft sind; oder
 - c. für widerrechtliche Handlungen verwendet worden sind oder voraussichtlich verwendet werden.
 
-###### Art. 223a[^149]
+###### Art. 223a[^150]
 
 ###### Art. 224 Anhalten (Art. 101 Abs. 1 ZG)
 
@@ -2549,16 +2552,16 @@ Es kann die Personalien und die Identität der Person mit Gesichtsbild, Augenfar
 - a. eine Person sich nicht nach Absatz 1 ausweisen kann; oder
 - b. die dem BAZG übertragenen Aufgaben dies erfordern.
 
-<sup>2bis</sup> Die Zwei-Finger-Abdrücke nach Absatz 2 können in das automatisierte Fingerabdruck-Identifikationssystem (AFIS) des Bundesamtes für Polizei aufgenommen werden. Sie werden gelöscht, sobald die Identität festgestellt ist, spätestens aber zwei Jahre nach der erkennungsdienstlichen Erfassung.[^150]
+<sup>2bis</sup> Die Zwei-Finger-Abdrücke nach Absatz 2 können in das automatisierte Fingerabdruck-Identifikationssystem (AFIS) des Bundesamtes für Polizei aufgenommen werden. Sie werden gelöscht, sobald die Identität festgestellt ist, spätestens aber zwei Jahre nach der erkennungsdienstlichen Erfassung.[^151]
 
 <sup>3</sup>
 
 Es kann die Daten über die Identität einer Person durch Abnahme biometrischer Daten festhalten oder ergänzen:
 
-- a.[^151] in den Fällen von Artikel 103 Absatz 1 Buchstaben a und b ZG durch daktyloskopische Daten; die Bearbeitung der Daten richtet sich nach der Verordnung vom 6. Dezember 2013[^152] über die Bearbeitung biometrischer erkennungsdienstlicher Daten;
-- b.[^153] in den Fällen von Artikel 103 Absatz 1 Buchstabe a ZG durch Gesichtsbilder; die Bearbeitung der Daten richtet sich nach der Datenbearbeitungsverordnung für das BAZG vom 23. August 2017[^154].
+- a.[^152] in den Fällen von Artikel 103 Absatz 1 Buchstaben a und b ZG durch daktyloskopische Daten; die Bearbeitung der Daten richtet sich nach der Verordnung vom 6. Dezember 2013[^153] über die Bearbeitung biometrischer erkennungsdienstlicher Daten;
+- b.[^154] in den Fällen von Artikel 103 Absatz 1 Buchstabe a ZG durch Gesichtsbilder; die Bearbeitung der Daten richtet sich nach der Datenbearbeitungsverordnung für das BAZG vom 23. August 2017[^155].
 
-<sup>4</sup> Sie muss die erhobenen Daten löschen, sobald die Daten in der entsprechenden Datenbank nach Absatz 3 gespeichert worden sind.[^155]
+<sup>4</sup> Sie muss die erhobenen Daten löschen, sobald die Daten in der entsprechenden Datenbank nach Absatz 3 gespeichert worden sind.[^156]
 
 <sup>5</sup> Erhebt das BAZG biometrische Daten nach Absatz 3, ohne ermittelnde Behörde zu sein, ist es verpflichtet, die Löschungsanträge für diese Daten zu stellen, sobald dies nach den massgeblichen nichtzollrechtlichen Erlassen erforderlich ist.
 
@@ -2571,7 +2574,7 @@ Beim Waffengebrauch nach Artikel 106 ZG oder bei der Anwendung polizeilichen Zwa
 - a. Schlag- und Abwehrstöcke;
 - b. Reizstoffe;
 - c. Schusswaffen;
-- d.[^156] nicht tödlich wirkende Destabilisierungsgeräte.
+- d.[^157] nicht tödlich wirkende Destabilisierungsgeräte.
 
 <sup>2</sup>
 
@@ -2585,7 +2588,7 @@ Als Selbstverteidigungs- und Zwangsmittel dürfen namentlich eingesetzt werden:
 
 <sup>3</sup> Das EFD regelt den Einsatz weiterer vergleichbarer Selbstverteidigungs- und Zwangsmittel.
 
-###### Art. 228[^157] Bewaffnung des Personals des BAZG ausserhalb des Grenzwachtkorps (Art. 106 Abs. 2 Bst. a und b ZG)
+###### Art. 228[^158] Bewaffnung des Personals des BAZG ausserhalb des Grenzwachtkorps (Art. 106 Abs. 2 Bst. a und b ZG)
 
 <sup>1</sup>
 
@@ -2601,7 +2604,7 @@ Gehört eine Mitarbeiterin oder ein Mitarbeiter zum Personal nach Absatz 1 und s
 
 - a. Sie oder er kann im Rahmen der Erfüllung ihrer oder seiner Aufgaben besonderen Gefährdungen ausgesetzt sein.
 - b. Es liegen keine Hinderungsgründe zum Tragen von Waffen und anderen Selbstverteidigungs- und Zwangsmitteln vor; als Hinderungsgründe gelten insbesondere Anhaltspunkte, die auf eine mögliche Selbst- oder Drittgefährdung schliessen lassen.
-- c. Die betreffende Mitarbeiterin oder der betreffende Mitarbeiter verfügt über eine besondere Ausbildung nach Artikel 8 des Zwangsanwendungsgesetzes vom 20. März 2008[^158] (ZAG).
+- c. Die betreffende Mitarbeiterin oder der betreffende Mitarbeiter verfügt über eine besondere Ausbildung nach Artikel 8 des Zwangsanwendungsgesetzes vom 20. März 2008[^159] (ZAG).
 
 <sup>3</sup> Für Mitarbeiterinnen und Mitarbeiter, die am 31. Dezember 2021 als Zollfachleute oder als Revisor oder Revisorin beim BAZG angestellt waren, besteht keine Verpflichtung zum Tragen von Schusswaffen. Das BAZG stellt sicher, dass Mitarbeiterinnen und Mitarbeiter, die keine Schusswaffen tragen möchten, Aufgaben übernehmen können, bei deren Erfüllung sie keinen besonderen Gefährdungen ausgesetzt sind.
 
@@ -2613,14 +2616,14 @@ Gehört eine Mitarbeiterin oder ein Mitarbeiter zum Personal nach Absatz 1 und s
 
 <sup>1</sup>
 
-Für den Einsatz von Waffen und anderen Selbstverteidigungs- und Zwangsmitteln durch das Personal des Grenzwachtkorps und das Personal nach Artikel 228 Absatz 1 gelten folgende Grundsätze:[^159]
+Für den Einsatz von Waffen und anderen Selbstverteidigungs- und Zwangsmitteln durch das Personal des Grenzwachtkorps und das Personal nach Artikel 228 Absatz 1 gelten folgende Grundsätze:[^160]
 
 - a. Der Einsatz muss vorgängig angekündigt werden, sofern der Zweck und die Umstände es zulassen.
 - b. Der Einsatz muss für das angestrebte Ziel erforderlich sein und darf nicht in einem Missverhältnis dazu stehen.
 
 <sup>2</sup> Grausame, erniedrigende oder beleidigende Behandlungen sind verboten.
 
-###### Art. 229a[^160] Aufbewahrung und Einzug von Waffen
+###### Art. 229a[^161] Aufbewahrung und Einzug von Waffen
 
 <sup>1</sup> Das BAZG sorgt für die sichere Aufbewahrung der Waffen und der Munition.
 
@@ -2644,11 +2647,11 @@ Das Grenzwachtkorps und das Personal nach Artikel 228 dürfen zur Erfüllung ihr
 - h. zum Schutz von Behörden, Gebäuden und Einrichtungen des Bundes;
 - i. wenn zu befürchten ist, dass sich die Person töten oder verletzen kann.
 
-###### Art. 232 Voraussetzungen für den Schusswaffengebrauch (Art. 106 Abs. 1 Bst. c und Abs. 2 ZG)[^161]
+###### Art. 232 Voraussetzungen für den Schusswaffengebrauch (Art. 106 Abs. 1 Bst. c und Abs. 2 ZG)[^162]
 
 <sup>1</sup>
 
-Das Personal des Grenzwachtkorps und das Personal nach Artikel 228 Absatz 1 dürfen im Fall nach Artikel 106 Absatz 1 Buchstabe c ZG von der Schusswaffe nur dann Gebrauch machen:[^162]
+Das Personal des Grenzwachtkorps und das Personal nach Artikel 228 Absatz 1 dürfen im Fall nach Artikel 106 Absatz 1 Buchstabe c ZG von der Schusswaffe nur dann Gebrauch machen:[^163]
 
 - a. wenn Personen, die eine schwere Widerhandlung begangen haben oder einer solchen dringend verdächtigt werden, sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen;
 - b. wenn es auf Grund von Informationen oder persönlichen Feststellungen annehmen darf oder muss, dass Personen eine unmittelbar drohende Gefahr für Leib und Leben anderer darstellen und sich der Festnahme durch Flucht zu entziehen versuchen;
@@ -2677,7 +2680,7 @@ Weigert sich eine Person, auf die sich ein Ersuchen einer ausländischen Behörd
 
 ###### Art. 235 Höhere Berufsbildung (Art. 130 ZG und Art. 37 Abs. 3 BPG)
 
-<sup>1</sup> Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal des BAZG als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom 13. Dezember 2002[^163].
+<sup>1</sup> Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal des BAZG als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom 13. Dezember 2002[^164].
 
 <sup>2</sup> Sie ist zuständig für den Erlass entsprechender Bestimmungen und regelt namentlich hinsichtlich der eidgenössischen Berufsprüfungen und der eidgenössischen höheren Fachprüfungen für das Personal des BAZG die Zulassungsbedingungen, Lerninhalte, Qualifikationsverfahren, Ausweise und Titel.
 
@@ -2693,13 +2696,13 @@ Zollwiderhandlungen, die bei einer schweizerischen Zollstelle im Ausland verübt
 
 ###### Art. 238 Verfügung über die Leistungspflicht (Art. 117 ZG)
 
-<sup>1</sup> Sind die von einer Widerhandlung betroffenen Zollabgaben und Abgaben nach nichtzollrechtlichen Bundesgesetzen (Art. 90 ZG) nicht bereits anlässlich einer Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 1974[^164] über das Verwaltungsstrafrecht (VStrR) verfügt.
+<sup>1</sup> Sind die von einer Widerhandlung betroffenen Zollabgaben und Abgaben nach nichtzollrechtlichen Bundesgesetzen (Art. 90 ZG) nicht bereits anlässlich einer Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 1974[^165] über das Verwaltungsstrafrecht (VStrR) verfügt.
 
 <sup>2</sup> Der oder dem Beschuldigten wird die Verfügung über die Leistungspflicht in der Regel gleichzeitig mit dem Schlussprotokoll eröffnet.
 
 ###### Art. 239 Feststellungsverfügung (Art. 117 ZG)
 
-<sup>1</sup> Ist die oder der Beschuldigte nicht als leistungspflichtig gemäss Artikel 12 Absätze 1 und 2 VStrR[^165] erklärt worden oder anerkennt er oder sie im Falle von blossem Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angegebene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
+<sup>1</sup> Ist die oder der Beschuldigte nicht als leistungspflichtig gemäss Artikel 12 Absätze 1 und 2 VStrR[^166] erklärt worden oder anerkennt er oder sie im Falle von blossem Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angegebene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
 
 <sup>2</sup> Fällt eine solidarische Leistungspflicht der oder des Beschuldigten nach Artikel 12 Absatz 3 VStrR in Betracht, so wird von Amtes wegen eine Feststellungsverfügung erlassen.
 
@@ -2707,7 +2710,7 @@ Zollwiderhandlungen, die bei einer schweizerischen Zollstelle im Ausland verübt
 
 Wird der Bannbruch nach der Zollveranlagung der Ware festgestellt und wird diese auf behördliche Anordnung zurückgewiesen oder vernichtet, so werden die bereits bezahlten Zollabgaben zurückerstattet.
 
-###### Art. 240a[^166] Ordnungswidrigkeiten (Art. 127 Abs. 1 Bst. a ZG)
+###### Art. 240a[^167] Ordnungswidrigkeiten (Art. 127 Abs. 1 Bst. a ZG)
 
 Sofern nicht der Tatbestand einer Zollwiderhandlung erfüllt ist, wird nach Artikel 127 Absatz 1 Buchstabe a ZG bestraft, wer:
 
@@ -2715,46 +2718,46 @@ Sofern nicht der Tatbestand einer Zollwiderhandlung erfüllt ist, wird nach Arti
 - b. zollpflichtige Waren mit einer falschen Tarifnummer anmeldet, wenn die richtige Tarifnummer zu einer gleichen oder tieferen Zollabgabe führt;
 - c. im grenzüberschreitenden Luftverkehr einen Flugplatz benutzt, für dessen Benutzung das BAZG keine Bewilligung ausgestellt hat;
 - d. mit einem Fahrzeug die Zollgrenze nicht über eine vom BAZG für diese Fahrt als zulässig bezeichnete Zollstrasse überquert;
-- e. die Vorschriften der Artikel 5–12 der Verordnung vom 12. Oktober 2011[^167] über die Statistik des Aussenhandels missachtet;
+- e. die Vorschriften der Artikel 5–12 der Verordnung vom 12. Oktober 2011[^168] über die Statistik des Aussenhandels missachtet;
 - f. die vom BAZG gesetzten Fristen nicht einhält;
 - g. die Hinweispflicht nach Artikel 61 missachtet;
 - h. die Aufbewahrungsvorschriften für Daten und Dokumente nach den Artikeln 94–98 nicht einhält;
 - i. Waren in offenen Zolllagern oder Zollfreilagern in unzulässiger Weise bearbeitet (Art. 161 und 181);
 - j. die nach dieser Verordnung in Bewilligungen, Vereinbarungen oder Verwendungsverpflichtungen festgesetzten Bedingungen und Auflagen nicht einhält.
 
-###### Art. 240b[^168] Zuständigkeiten (Art. 128 ZG)
+###### Art. 240b[^169] Zuständigkeiten (Art. 128 ZG)
 
 <sup>1</sup> Zuständig für die Strafverfolgung ist die Hauptabteilung Zollfahndung.
 
-<sup>2</sup> Jede Dienststelle des BAZG ist in ihrem Aufgabenbereich zuständig für den Erlass von Strafbescheiden im abgekürzten Verfahren nach Artikel 65 Absatz 1 VStrR[^169].
+<sup>2</sup> Jede Dienststelle des BAZG ist in ihrem Aufgabenbereich zuständig für den Erlass von Strafbescheiden im abgekürzten Verfahren nach Artikel 65 Absatz 1 VStrR[^170].
 
 # 6. Titel: Schlussbestimmungen
 
-###### Art. 241 Änderung von Anhängen, Anlagen und Beilagen völkerrechtlicher Verträge (Art. 48a Abs. 1 RVOG<sup>[^170]</sup>)
+###### Art. 241 Änderung von Anhängen, Anlagen und Beilagen völkerrechtlicher Verträge (Art. 48a Abs. 1 RVOG<sup>[^171]</sup>)
 
 Das EFD ist ermächtigt, die Änderungen bestehender Anhänge, Anlagen und Beilagen folgender völkerrechtlicher Verträge zu genehmigen:
 
-- 1. Internationales Übereinkommen vom 21. Oktober 1982[^171] zur Harmonisierung der Warenkontrollen an den Grenzen;
-- 2. Internationales Übereinkommen vom 18. Mai 1973[^172] zur Vereinfachung und Harmonisierung der Zollverfahren;
-- 3. Übereinkommen vom 26. Juni 1990[^173] über die vorübergehende Verwendung;
-- 4. Zollabkommen vom 6. Dezember 1961[^174] über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
-- 5. Zollabkommen vom 2. Dezember 1972[^175] über Behälter von 1972;
-- 6. Zollabkommen vom 4. Juni 1954[^176] über die vorübergehende Einfuhr privater Strassenfahrzeuge;
-- 7. Zollabkommen vom 18. Mai 1956[^177] über die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch;
-- 8. Zollabkommen vom 14. November 1975[^178] über den internationalen Warentransport mit Carnets TIR;
-- 9. Zollabkommen vom 18. Mai 1956[^179] über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
-- 10. Protokoll vom 26. Juni 1999[^180] zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren.
+- 1. Internationales Übereinkommen vom 21. Oktober 1982[^172] zur Harmonisierung der Warenkontrollen an den Grenzen;
+- 2. Internationales Übereinkommen vom 18. Mai 1973[^173] zur Vereinfachung und Harmonisierung der Zollverfahren;
+- 3. Übereinkommen vom 26. Juni 1990[^174] über die vorübergehende Verwendung;
+- 4. Zollabkommen vom 6. Dezember 1961[^175] über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
+- 5. Zollabkommen vom 2. Dezember 1972[^176] über Behälter von 1972;
+- 6. Zollabkommen vom 4. Juni 1954[^177] über die vorübergehende Einfuhr privater Strassenfahrzeuge;
+- 7. Zollabkommen vom 18. Mai 1956[^178] über die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch;
+- 8. Zollabkommen vom 14. November 1975[^179] über den internationalen Warentransport mit Carnets TIR;
+- 9. Zollabkommen vom 18. Mai 1956[^180] über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
+- 10. Protokoll vom 26. Juni 1999[^181] zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren.
 
-###### Art. 242 Genehmigung von Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen (Art. 48a Abs. 1 RVOG<sup>[^181]</sup>)
+###### Art. 242 Genehmigung von Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen (Art. 48a Abs. 1 RVOG<sup>[^182]</sup>)
 
 Das EFD ist ermächtigt, Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen gestützt auf die folgenden völkerrechtlichen Verträge zu genehmigen:
 
-- 1. Abkommen vom 1. Juni 1961[^182] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
-- 2. Abkommen vom 2. September 1963[^183] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
-- 3. Abkommen vom 28. September 1960[^184] zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt;
-- 4. Abkommen vom 11. März 1961[^185] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt.
+- 1. Abkommen vom 1. Juni 1961[^183] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+- 2. Abkommen vom 2. September 1963[^184] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+- 3. Abkommen vom 28. September 1960[^185] zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt;
+- 4. Abkommen vom 11. März 1961[^186] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt.
 
-###### Art. 242a[^186] Vollzugsbestimmungen (Art. 130 ZG)
+###### Art. 242a[^187] Vollzugsbestimmungen (Art. 130 ZG)
 
 Das EFD ist ermächtigt, Vollzugsbestimmungen zu dieser Verordnung zu erlassen.
 
@@ -2770,15 +2773,15 @@ Bei Einfuhren landwirtschaftlicher Erzeugnisse, für die Kontingentszollansätze
 
 ###### Art. 245 Übergangsbestimmungen zur passiven Veredelung von <br>landwirtschaftlichen Erzeugnissen und Grundstoffen (Art. 132 Abs. 7 ZG)
 
-<sup>1</sup> Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 132 Absatz 7 ZG gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 1998[^187].
+<sup>1</sup> Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 132 Absatz 7 ZG gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 1998[^188].
 
 <sup>2</sup> Die Oberzolldirektion unterbreitet ein Gesuch um Erteilung einer Bewilligung den betroffenen Organisationen und Bundesstellen zur Stellungnahme, wenn es für die Beurteilung der Voraussetzungen nach Artikel 132 Absatz 7 ZG oder nach Artikel 46 Absatz 2 dieser Verordnung erforderlich ist.
 
-###### Art. 246[^188] Übergangsbestimmung zur Änderung vom 27. Juni 2012 <br>für die Schweizerische Post und die Konzessionäre
+###### Art. 246[^189] Übergangsbestimmung zur Änderung vom 27. Juni 2012 <br>für die Schweizerische Post und die Konzessionäre
 
-Briefpostsendungen und Pakete, die von der Schweizerischen Post im Rahmen des Universaldienstes (Art. 3 und 4 des Postgesetzes vom 30. April 1997[^189]) oder von privaten Anbieterinnen und Anbietern im Rahmen ihrer Konzession befördert werden, dürfen bis zum 30. Juni 2013 nach dem bisherigen Recht angemeldet werden.
+Briefpostsendungen und Pakete, die von der Schweizerischen Post im Rahmen des Universaldienstes (Art. 3 und 4 des Postgesetzes vom 30. April 1997[^190]) oder von privaten Anbieterinnen und Anbietern im Rahmen ihrer Konzession befördert werden, dürfen bis zum 30. Juni 2013 nach dem bisherigen Recht angemeldet werden.
 
-###### Art. 246a[^190] Übergangsbestimmungen zur Änderung vom 18. November 2015
+###### Art. 246a[^191] Übergangsbestimmungen zur Änderung vom 18. November 2015
 
 <sup>1</sup> Auf Anträge auf Erteilung des AEO-Status, die vor Inkrafttreten der Änderung vom 18. November 2015 eingereicht wurden, findet das neue Recht Anwendung.
 
@@ -2800,7 +2803,7 @@ Die Lagerhalterin oder der Lagerhalter muss die folgenden Anforderungen spätest
 
 ###### Art. 247 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Zollgesetz vom 18. März 2005 in Kraft.[^191]
+Diese Verordnung tritt zusammen mit dem Zollgesetz vom 18. März 2005 in Kraft.[^192]
 
 Anhang 1
 
@@ -2843,11 +2846,11 @@ Anhang 2
 Als sensible Waren gelten:
 
 - 1. …
-- 2. Tiere und Pflanzen, Teile solcher Tiere und Pflanzen sowie Erzeugnisse, die daraus hergestellt sind, nach Artikel 1 der Verordnung vom 4. September 2013[^192] über den Verkehr mit Tieren und Pflanzen geschützter Arten
-- 3. Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996[^193]
-- 4. Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes vom 20. Juni 1997[^194]
+- 2. Tiere und Pflanzen, Teile solcher Tiere und Pflanzen sowie Erzeugnisse, die daraus hergestellt sind, nach Artikel 1 der Verordnung vom 4. September 2013[^193] über den Verkehr mit Tieren und Pflanzen geschützter Arten
+- 3. Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996[^194]
+- 4. Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes vom 20. Juni 1997[^195]
 - 5.
-  folgende Waren im Sinne des ZTG[^195]:
+  folgende Waren im Sinne des ZTG[^196]:
   - – alkoholische Getränke der Tarifnummern 2204–2208
   - – Tabakfabrikate der Tarifnummern 2402 und 2403
   - – Banknoten und Wertpapiere der Tarifnummer 4907
@@ -2860,14 +2863,14 @@ Als sensible Waren gelten:
   - – Möbel der Tarifnummern 9401 und 9403
   - – Kunstgegenstände, Sammlungsstücke und Antiquitäten der Tarifnummern 9701–9706
 - 6. Zur Ausfuhr veranlagte Waren nach Artikel 65 Absatz 2 ZG
-- 7. Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i des Kernenergiegesetzes vom 21. März 2003[^196]
-- 8. Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^197]
-- 9. Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2 der Vorläuferverordnung Swissmedic vom 8. November 1996[^198]
-- 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes vom 15. Dezember 2000[^199]
-- 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver nach den Artikeln 5, 6, 7 und 7*a* des Sprengstoffgesetzes vom 25. März 1977[^200]
-- 12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997[^201]
-- 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz 3 der Bundesverfassung[^202] und nach Artikel 2 des Embargogesetzes vom 22. März 2002[^203] erlassen hat
-- 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^204]
+- 7. Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i des Kernenergiegesetzes vom 21. März 2003[^197]
+- 8. Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^198]
+- 9. Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2 der Vorläuferverordnung Swissmedic vom 8. November 1996[^199]
+- 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes vom 15. Dezember 2000[^200]
+- 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver nach den Artikeln 5, 6, 7 und 7*a* des Sprengstoffgesetzes vom 25. März 1977[^201]
+- 12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997[^202]
+- 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz 3 der Bundesverfassung[^203] und nach Artikel 2 des Embargogesetzes vom 22. März 2002[^204] erlassen hat
+- 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^205]
 
 Anhang 3
 
@@ -2877,24 +2880,24 @@ Anhang 3
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 10. Juli 1926[^205] zum Zollgesetz
-- 2. Verordnung vom 3. Februar 1999[^206] über die Zollabfertigung mit elektronischer Datenübermittlung
-- 3. Bundesratsbeschlüsse vom 29. April 1892[^207], 15. Juni 1892[^208] und 3. März 1911[^209] über den Ausschluss von Samnaun und Sampuoir aus der Zolllinie
-- 4. Bundesratsbeschluss vom 21. Juli 1942[^210] betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher Ansätze für gewisse Waren
-- 5. Verordnung vom 13. Januar 1993[^211] über das Zollverfahren für zugelassene Versender und Empfänger
-- 6. Verordnung vom 17. Mai 1995[^212] über das Zollverfahren für offene Zolllager
-- 7. Verordnung vom 30. Januar 2002[^213] über Abgabenerleichterungen im Reisendenverkehr
-- 8. Verordnung vom 19. Juli 1960[^214] über die Zwischenabfertigung von Strassenfahrzeugen
-- 9. Eisenbahnzollordnung vom 6. Dezember 1926[^215]
-- 10. Schiffszollordnung vom 1. November 1940[^216]
-- 11. Luftzollordnung vom 7. Juli 1950[^217]
-- 12. Postzollordnung vom 2. Februar 1972[^218]
-- 13. Bundesratsbeschluss vom 28. September 1962[^219] über Zollerleichterungen für frische Milch aus der ausländischen Wirtschaftszone
-- 14. Bundesratsbeschluss vom 26. August 1958[^220] über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
-- 15. Bundesratsbeschluss vom 21. Februar 1968[^221] über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
-- 16. Verordnung vom 9. Mai 1990[^222] über Vereinfachungen im Zollverfahren
-- 17. Verordnung vom 18. Mai 2005[^223] über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der EZV
-- 18. Bundesratsbeschluss vom 31. Mai 1966[^224] über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
+- 1. Verordnung vom 10. Juli 1926[^206] zum Zollgesetz
+- 2. Verordnung vom 3. Februar 1999[^207] über die Zollabfertigung mit elektronischer Datenübermittlung
+- 3. Bundesratsbeschlüsse vom 29. April 1892[^208], 15. Juni 1892[^209] und 3. März 1911[^210] über den Ausschluss von Samnaun und Sampuoir aus der Zolllinie
+- 4. Bundesratsbeschluss vom 21. Juli 1942[^211] betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher Ansätze für gewisse Waren
+- 5. Verordnung vom 13. Januar 1993[^212] über das Zollverfahren für zugelassene Versender und Empfänger
+- 6. Verordnung vom 17. Mai 1995[^213] über das Zollverfahren für offene Zolllager
+- 7. Verordnung vom 30. Januar 2002[^214] über Abgabenerleichterungen im Reisendenverkehr
+- 8. Verordnung vom 19. Juli 1960[^215] über die Zwischenabfertigung von Strassenfahrzeugen
+- 9. Eisenbahnzollordnung vom 6. Dezember 1926[^216]
+- 10. Schiffszollordnung vom 1. November 1940[^217]
+- 11. Luftzollordnung vom 7. Juli 1950[^218]
+- 12. Postzollordnung vom 2. Februar 1972[^219]
+- 13. Bundesratsbeschluss vom 28. September 1962[^220] über Zollerleichterungen für frische Milch aus der ausländischen Wirtschaftszone
+- 14. Bundesratsbeschluss vom 26. August 1958[^221] über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
+- 15. Bundesratsbeschluss vom 21. Februar 1968[^222] über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
+- 16. Verordnung vom 9. Mai 1990[^223] über Vereinfachungen im Zollverfahren
+- 17. Verordnung vom 18. Mai 2005[^224] über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der EZV
+- 18. Bundesratsbeschluss vom 31. Mai 1966[^225] über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
 
 Anhang 4
 
@@ -2904,7 +2907,7 @@ Anhang 4
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^225]
+…[^226]
 
 Anhang 5
 
@@ -2914,12 +2917,12 @@ Anhang 5
 
 | schweizerisches Recht | liechtensteinisches Recht |
 |---|---|
-| Art. 662–670 Obligationenrecht[^226] | Art. 1048–1121 Personen- und <br>Gesellschaftsrecht[^227] |
+| Art. 662–670 Obligationenrecht[^227] | Art. 1048–1121 Personen- und <br>Gesellschaftsrecht[^228] |
 | Art. 957–963 Obligationenrecht | Art. 1045–1062*a* Personen- und <br>Gesellschaftsrecht |
-| Geschäftsbücherverordnung <br>vom 24. April 2002[^228] | Art. 5–15 Verordnung zum Personen- und Gesellschaftsrecht[^229] |
-| Art. 166 und 190–193 SchKG[^230] | Art. 6–9 Konkursordnung[^231] |
-| Art. 293 SchKG | Art. 1–3 Nachlassvertragsgesetz[^232] |
-| Art. 96–98 ZV | Art. 2*a* Kundmachungsgesetz[^233] i. V. m. Art. 96–98 ZV |
+| Geschäftsbücherverordnung <br>vom 24. April 2002[^229] | Art. 5–15 Verordnung zum Personen- und Gesellschaftsrecht[^230] |
+| Art. 166 und 190–193 SchKG[^231] | Art. 6–9 Konkursordnung[^232] |
+| Art. 293 SchKG | Art. 1–3 Nachlassvertragsgesetz[^233] |
+| Art. 96–98 ZV | Art. 2*a* Kundmachungsgesetz[^234] i. V. m. Art. 96–98 ZV |
 
 Anhang 6
 
@@ -2981,200 +2984,201 @@ Anhang 6
 [^34]: SR 916.121.10
 [^35]: Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6265).
 [^36]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-[^37]: SR 641.611
-[^38]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-[^39]: Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 979).
-[^40]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-[^41]: Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011 (AS 2011 1747).
+[^37]: Fassung gemäss Anhang 4 Ziff. II 2 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491).
+[^38]: SR 641.611
+[^39]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
+[^40]: Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 979).
+[^41]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
 [^42]: Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011 (AS 2011 1747).
-[^43]: SR 632.10
-[^44]: Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
-[^45]: SR 632.421.0
-[^46]: SR 632.319
-[^47]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^48]: SR 946.39
-[^49]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^50]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^51]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^52]: SR 632.421.0
-[^53]: SR 632.319
-[^54]: SR 632.911
-[^55]: SR 946.39
-[^56]: SR 632.10
-[^57]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
-[^58]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
-[^59]: SR 221.431
-[^60]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^43]: Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011 (AS 2011 1747).
+[^44]: SR 632.10
+[^45]: Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
+[^46]: SR 632.421.0
+[^47]: SR 632.319
+[^48]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^49]: SR 946.39
+[^50]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^51]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^52]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^53]: SR 632.421.0
+[^54]: SR 632.319
+[^55]: SR 632.911
+[^56]: SR 946.39
+[^57]: SR 632.10
+[^58]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
+[^59]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
+[^60]: SR 221.431
 [^61]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^62]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^63]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^62]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^63]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
 [^64]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
 [^65]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^66]: Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6233).
-[^67]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^66]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^67]: Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6233).
 [^68]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^69]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^70]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^71]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^72]: SR 220
-[^73]: SR 221.431
-[^74]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^75]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^76]: SR 281.1
-[^77]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^72]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^73]: SR 220
+[^74]: SR 221.431
+[^75]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^76]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^77]: SR 281.1
 [^78]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^79]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^80]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^81]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^82]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^83]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^84]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^85]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^81]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^82]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^83]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^84]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^85]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^86]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^87]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^88]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^89]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^88]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^89]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^90]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^91]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^92]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^93]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^94]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4917).
-[^95]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^96]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^97]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3837). Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^98]: Referenz aufgehoben durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, mit Wirkung seit 1. Sept. 2014 (AS 2014 2051).
-[^99]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^94]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^95]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4917).
+[^96]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^97]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^98]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3837). Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^99]: Referenz aufgehoben durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, mit Wirkung seit 1. Sept. 2014 (AS 2014 2051).
 [^100]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^101]: Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
-[^102]: Fassung gemäss Anhang Ziff. 2 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
-[^103]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^104]: SR 0.631.242.04
-[^105]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3837).
-[^106]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^101]: Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^102]: Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
+[^103]: Fassung gemäss Anhang Ziff. 2 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
+[^104]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^105]: SR 0.631.242.04
+[^106]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3837).
 [^107]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^108]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^108]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
 [^109]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^110]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^111]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3929).
-[^112]: SR 632.10
-[^113]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^114]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^115]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^110]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^111]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^112]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3929).
+[^113]: SR 632.10
+[^114]: Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^115]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^116]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^117]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^118]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^119]: Siehe auch die UeB der Änd. vom 18. Nov. 2015 am Schluss dieses Textes.
-[^120]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^118]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^119]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^120]: Siehe auch die UeB der Änd. vom 18. Nov. 2015 am Schluss dieses Textes.
 [^121]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^122]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^122]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^123]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^124]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^124]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^125]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^126]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^127]: SR 0.631.242.04
-[^128]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^129]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^130]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^131]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^132]: SR 611.01
-[^133]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^134]: Heute: nach Art. 34 Abs. 3.
-[^135]: Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
-[^136]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^137]: SR 170.32
-[^138]: SR 281.1
-[^139]: Verweis aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3837).
-[^140]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^141]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^142]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2443).
-[^143]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^127]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^128]: SR 0.631.242.04
+[^129]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^130]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^131]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^132]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^133]: SR 611.01
+[^134]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^135]: Heute: nach Art. 34 Abs. 3.
+[^136]: Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
+[^137]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^138]: SR 170.32
+[^139]: SR 281.1
+[^140]: Verweis aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3837).
+[^141]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^142]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^143]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2443).
 [^144]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
 [^145]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^146]: Ursprünglich Art. 221a. Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 635).
-[^147]: Eingefügt durch Ziff. I 3 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^148]: Aufgehoben durch Ziff. I 11 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^149]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3837). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2443).
-[^150]: Eingefügt durch Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^151]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^152]: SR 361.3
-[^153]: Fassung gemäss Anhang 2 Ziff. II 69 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^154]: SR 631.061
-[^155]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^156]: Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5475).
-[^157]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
-[^158]: SR 364
-[^159]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
-[^160]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
-[^161]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
+[^146]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^147]: Ursprünglich Art. 221a. Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 635).
+[^148]: Eingefügt durch Ziff. I 3 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^149]: Aufgehoben durch Ziff. I 11 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
+[^150]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3837). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2443).
+[^151]: Eingefügt durch Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^152]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^153]: SR 361.3
+[^154]: Fassung gemäss Anhang 2 Ziff. II 69 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^155]: SR 631.061
+[^156]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^157]: Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5475).
+[^158]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
+[^159]: SR 364
+[^160]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
+[^161]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
 [^162]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
-[^163]: SR 412.10
-[^164]: SR 313.0
+[^163]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 12).
+[^164]: SR 412.10
 [^165]: SR 313.0
-[^166]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^167]: SR 632.14
-[^168]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
-[^169]: SR 313.0
-[^170]: Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010)
-[^171]: SR 0.631.122
-[^172]: SR 0.631.20
-[^173]: SR 0.631.24
-[^174]: SR 0.631.244.57
-[^175]: SR 0.631.250.112
-[^176]: SR 0.631.251.4
-[^177]: SR 0.631.251.7
-[^178]: SR 0.631.252.512
-[^179]: SR 0.631.252.52
-[^180]: SR 0.631.21
-[^181]: SR 172.010
-[^182]: SR 0.631.252.913.690
-[^183]: SR 0.631.252.916.320
-[^184]: SR 0.631.252.934.95
-[^185]: SR 0.631.252.945.460
-[^186]: Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
-[^187]: SR 910.1
-[^188]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
-[^189]: [AS 1997 2452; 2000 2355 Anhang Ziff. 23; 2003 4297, 2006 2197 Anhang Ziff. 85; 2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom 17. Dez. 2010 (SR 783.1).
-[^190]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^191]: Am 1. Mai 2007.
-[^192]: SR 453.0
-[^193]: SR 514.51
-[^194]: SR 514.54
-[^195]: SR 632.10
-[^196]: SR 732.1
-[^197]: SR 812.121
-[^198]: [AS 1997 211; 2001 3159, 3160; 2005 4839; 2010 1239. AS 2011 2561 Art. 86]. Siehe heute: die V vom 25. Mai 2011 über die Betäubungsmittelkontrolle (SR 812.121.1).
-[^199]: SR 812.21
-[^200]: SR 941.41
-[^201]: SR 946.202.1
-[^202]: SR 101
-[^203]: SR 946.231
-[^204]: SR 444.1
-[^205]: [BS 6 514; AS 1957 1002; 1960 261; 1961 1178; 1965 915; 1972 156; 1973 651; 1974 1949; 1993 1054; 1995 1818; 1997 1630, 2779 Ziff. II 35; 1999 704 Ziff. II 15; 2001 267 Art. 33 Ziff. 3; 2002 326, 328 Anhang 2 Ziff. 1]
-[^206]: [AS 1999 1300]
-[^207]: In der AS nicht veröffentlicht.
+[^166]: SR 313.0
+[^167]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^168]: SR 632.14
+[^169]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
+[^170]: SR 313.0
+[^171]: Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010)
+[^172]: SR 0.631.122
+[^173]: SR 0.631.20
+[^174]: SR 0.631.24
+[^175]: SR 0.631.244.57
+[^176]: SR 0.631.250.112
+[^177]: SR 0.631.251.4
+[^178]: SR 0.631.251.7
+[^179]: SR 0.631.252.512
+[^180]: SR 0.631.252.52
+[^181]: SR 0.631.21
+[^182]: SR 172.010
+[^183]: SR 0.631.252.913.690
+[^184]: SR 0.631.252.916.320
+[^185]: SR 0.631.252.934.95
+[^186]: SR 0.631.252.945.460
+[^187]: Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1661).
+[^188]: SR 910.1
+[^189]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3837).
+[^190]: [AS 1997 2452; 2000 2355 Anhang Ziff. 23; 2003 4297, 2006 2197 Anhang Ziff. 85; 2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom 17. Dez. 2010 (SR 783.1).
+[^191]: Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+[^192]: Am 1. Mai 2007.
+[^193]: SR 453.0
+[^194]: SR 514.51
+[^195]: SR 514.54
+[^196]: SR 632.10
+[^197]: SR 732.1
+[^198]: SR 812.121
+[^199]: [AS 1997 211; 2001 3159, 3160; 2005 4839; 2010 1239. AS 2011 2561 Art. 86]. Siehe heute: die V vom 25. Mai 2011 über die Betäubungsmittelkontrolle (SR 812.121.1).
+[^200]: SR 812.21
+[^201]: SR 941.41
+[^202]: SR 946.202.1
+[^203]: SR 101
+[^204]: SR 946.231
+[^205]: SR 444.1
+[^206]: [BS 6 514; AS 1957 1002; 1960 261; 1961 1178; 1965 915; 1972 156; 1973 651; 1974 1949; 1993 1054; 1995 1818; 1997 1630, 2779 Ziff. II 35; 1999 704 Ziff. II 15; 2001 267 Art. 33 Ziff. 3; 2002 326, 328 Anhang 2 Ziff. 1]
+[^207]: [AS 1999 1300]
 [^208]: In der AS nicht veröffentlicht.
 [^209]: In der AS nicht veröffentlicht.
-[^210]: [BS 6 612; AS 1951 968 Art. 4]
-[^211]: [AS 1993 393]
-[^212]: [AS 1995 1821]
-[^213]: [AS 2002 328]
-[^214]: [AS 1960 921; 2002 1365]
-[^215]: [BS 6 643; AS 1972 877; 1978 1913; 1999 704 Ziff. II 16]
-[^216]: [BS 6 685; AS 1951 968 Art. 3, 4, 1965 1246]
-[^217]: [AS 1950 623; 1951 968 Art. 3; 1961 326; 1990 1645; 1998 1533]
-[^218]: [AS 1972 337; 1981 621; 1997 2779 Ziff. II 36; 2002 1366]
-[^219]: [AS 1962 1113]
-[^220]: [AS 1958 590]
-[^221]: [AS 1968 354]
-[^222]: [AS 1990 846]
-[^223]: [AS 2005 2205]
-[^224]: [AS 1966 753; 1987 2367]
-[^225]: Die Änderungen können unter AS 2007 1469 konsultiert werden.
-[^226]: SR 220
-[^227]: LR 216.0
-[^228]: SR 221.431
-[^229]: LR 216.01
-[^230]: SR 281.1
-[^231]: LR 282.0
-[^232]: LR 284.0
-[^233]: LR 170.550
+[^210]: In der AS nicht veröffentlicht.
+[^211]: [BS 6 612; AS 1951 968 Art. 4]
+[^212]: [AS 1993 393]
+[^213]: [AS 1995 1821]
+[^214]: [AS 2002 328]
+[^215]: [AS 1960 921; 2002 1365]
+[^216]: [BS 6 643; AS 1972 877; 1978 1913; 1999 704 Ziff. II 16]
+[^217]: [BS 6 685; AS 1951 968 Art. 3, 4, 1965 1246]
+[^218]: [AS 1950 623; 1951 968 Art. 3; 1961 326; 1990 1645; 1998 1533]
+[^219]: [AS 1972 337; 1981 621; 1997 2779 Ziff. II 36; 2002 1366]
+[^220]: [AS 1962 1113]
+[^221]: [AS 1958 590]
+[^222]: [AS 1968 354]
+[^223]: [AS 1990 846]
+[^224]: [AS 2005 2205]
+[^225]: [AS 1966 753; 1987 2367]
+[^226]: Die Änderungen können unter AS 2007 1469 konsultiert werden.
+[^227]: SR 220
+[^228]: LR 216.0
+[^229]: SR 221.431
+[^230]: LR 216.01
+[^231]: SR 281.1
+[^232]: LR 282.0
+[^233]: LR 284.0
+[^234]: LR 170.550
