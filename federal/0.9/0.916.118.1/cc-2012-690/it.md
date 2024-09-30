@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Accordo internazionale del 2010 sul cacao del 25 giugno 2010 (con allegati)"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2012-690-20221001-it-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2012-690-20241001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo internazionale del 2010 sul cacao
 
-Concluso a Ginevra il 25 giugno 2010
+Concluso a Ginevra il 25 giugno 2010<br>Approvato dall’Assemblea federale l’8 marzo 2011[^1]<br>Strumento di ratifica depositato il 12 maggio 2011<br>Entrato in vigore provvisoriamente per la Svizzera il 1° ottobre 2012
 
-Approvato dall’Assemblea federale l’8 marzo 2011[^1]
-
-Strumento di ratifica depositato il 12 maggio 2011
-
-Entrato in vigore provvisoriamente per la Svizzera il 1° ottobre 2012
-
-(Stato 1° ottobre 2022)
+(Stato 1° ottobre 2024)
 
 *Preambolo*
 
@@ -796,5 +790,5 @@ Il 1° ottobre 2012 l’Accordo è entrato in vigore interamente e a titolo prov
 [^6]: RU 1996 61
 [^7]: RU 2004 1311
 [^8]: Calcolato in termini di frantumazioni di grani di cacao maggiorate delle importazioni nette di prodotti derivati dal cacao e di cioccolato e prodotti del cioccolato convertiti nell’equivalente in grani.
-[^9]: Validità dell’Acc. prorogata dal 1° ott. 2022 al 30 set. 2024, dalla Dec. del Consiglio internazionale del cacao del 6/8 lug. 2021 (RU 2022 418).
+[^9]: Validità dell’Acc. prorogata dal 1° ott. 2022 al 30 set. 2024, dalla Dec. del Consiglio internazionale del cacao del 8 lug. 2021 (RU 2022 418) e dal 1° ott. 2024 al 30 set. 2026, dalla Dec. del Consiglio internazionale del cacao del 6 ott. 2023 (RU 2023 592).
 [^10]: Il campo d’applicazione dettagliato sarà pubblicato al momento dell’entrata in vigore definitiva dell’Acc.
