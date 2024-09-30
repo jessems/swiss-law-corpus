@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-282-20230101-fr-xml-3.xml"
+version: "2024-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2000-282-20241001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de l’intérieur
 
 (Org DFI)
 
-du 28 juin 2000 (État le 1<sup>er</sup> janvier 2023)
+du 28 juin 2000 (État le 1<sup>er</sup> octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -227,7 +227,7 @@ Dans ce cadre, l’OFSP exerce les fonctions suivantes:
   - 4.[^30] la procréation médicalement assistée sous réserve des compétences de l’Office fédéral de l’état civil et de l’Office fédéral de la statistique,
   - 5.[^31] l’analyse génétique humaine sous réserve des compétences de l’Office fédéral de la police,
   - 6.[^32] la recherche sur l’être humain, y compris la recherche sur les cellules souches embryonnaires humaines,
-  - 7.[^33] les produits thérapeutiques, le tabac, les autres produits destinés à être fumés et les produits du tabac, les stupéfiants, les organismes et les produits chimiques,
+  - 7.[^33] les produits thérapeutiques, les produits du tabac et les cigarettes électroniques, les stupéfiants, les organismes et les produits chimiques,
   - 8.[^34] la formation, la formation postgrade et la formation continue dans les filières médicales universitaires,
   - 9.[^35] l’assurance-maladie, l’assurance-accidents et l’assurance militaire;
 - b.[^36] piloter la recherche dans le domaine sanitaire, dans le domaine de l’assurance-maladie, de l’assurance-accidents et de l’assurance militaire, et dans les domaines de la formation, de la formation postgrade et de la formation continue dans les filières médicales universitaires;
@@ -401,7 +401,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^30]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
 [^32]: Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^33]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^33]: Introduit par le ch. I de l’O du 8 mai 2013 (RO 2013 1447). Nouvelle teneur selon l’annexe 4 ch. II 1 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
 [^34]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
 [^35]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
 [^36]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
@@ -421,7 +421,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^50]: Introduit par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
 [^51]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
 [^52]: Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
-[^53]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 19 nov. 2003 sur le domaine des EPF (RO 2004 305). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+[^53]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2013 (RO 2012 3631, 2013 199).
 [^54]: Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
 [^55]: Introduits par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogés par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
 [^56]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
