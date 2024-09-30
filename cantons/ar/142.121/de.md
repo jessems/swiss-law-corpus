@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/244333/de"
+version: "2024-10-01"
+source: "https://www.lexfind.ch/tolv/245878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Februar 2024)
+vom 31. Mai 2005 (Stand 1. Oktober 2024)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1993,6 +1993,7 @@ Beschluss
 02.05.2023
 20.06.2023
 09.01.2024
+13.08.2024
 
 Inkrafttreten
 01.01.2016
@@ -2021,6 +2022,7 @@ Inkrafttreten
 01.05.2023
 01.07.2023
 01.02.2024
+01.10.2024
 
 Element
 Art. 45 Abs. 1, f)
@@ -2049,6 +2051,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2066,6 +2069,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2106,6 +2110,7 @@ Lf. Nr. / Abl.
 1481 / 05.05.2023
 1486 / 22.06.2023
 1499 / 12.01.2024
+1510 / 23.08.2024
 
 23
 
@@ -2967,6 +2972,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -2995,6 +3001,7 @@ Beschluss
 02.05.2023
 20.06.2023
 09.01.2024
+13.08.2024
 
 Inkrafttreten
 01.01.2016
@@ -3023,6 +3030,7 @@ Inkrafttreten
 01.05.2023
 01.07.2023
 01.02.2024
+01.10.2024
 
 Änderung
 eingefügt
@@ -3040,6 +3048,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3080,6 +3089,7 @@ Lf. Nr. / Abl.
 1481 / 05.05.2023
 1486 / 22.06.2023
 1499 / 12.01.2024
+1510 / 23.08.2024
 
 27
 
@@ -3110,21 +3120,15 @@ Empfangs-, Telefonvermittlungs- und Postdienst;
 Betrieb einer Druckzentrale; Büromaterialverwaltung
 
 1100 Rechtsdienst (RD)
+1200 Kommunikationsdienst (KomD)
+1300 Staatsarchiv (StAAR)
+1400 Parlamentsdienst (PD)
 
 Rechtsberatung von Regierungsrat und Kantonsrat; begleitende
 Rechtsetzung; Beschwerde- und Rekursverfahren
-
-1200 Kommunikationsdienst (KomD)
-
 interne und externe Kommunikation; Sicherstellung eines einheitlichen
 Gesamtauftritts (CD/CI, Internet); Radio- und Fernsehwesen
-
-1300 Staatsarchiv (StAAR)
-
 Vollzug der Archivgesetzgebung
-
-1400 Parlamentsdienst (PD)
-
 Vorbereitung der Ratssitzungen; Aktuariate des Büros und der Kommissionen; Protokollführung im Rat; Information und Dokumentation
 des Rates und seiner Organe
 
@@ -3164,18 +3168,16 @@ Gemeinden; Gerichtskasse
 
 2200 Kantonale Steuerverwaltung (KSTV)
 2201 Abteilung Veranlagung USE und NE
+2202 Abteilung Veranlagung SE und JP
 
 Vollzug des Steuerrechts von Bund und Kanton
 Veranlagung unselbständiger und nichterwerbstätiger Personen;
 Quellensteuern; Abrechnung der Verrechnungssteuer
+Veranlagung von Selbständigerwerbenden und juristischen Personen
 
 Anhang zur Organisationsverordnung
 
 142.121
-
-2202 Abteilung Veranlagung SE und JP
-
-Veranlagung von Selbständigerwerbenden und juristischen Personen
 
 2203 Abteilung Administration und Finanzen
 
@@ -3209,31 +3211,29 @@ sowie für Gemeinden; baulicher Zivilschutz; Bewirtschaftung des kantonalen Mobi
 Pensionskasse AR (PKAR)
 AR Informatik AG (ARI)
 
+3 Departement Bildung und Kultur (DBK)
+3000 Departementssekretariat (DS DBK)
+3100 Amt für Volksschule und Sport (AVS)
+3102 Abteilung Sport (AS)
+
+Vollzug der Volksschulgesetzgebung
+Jugend+Sport; Sportförderung; Verwaltung des Sportfonds
+
 Anhang zur Organisationsverordnung
 
 142.121
 
-3 Departement Bildung und Kultur (DBK)
-3000 Departementssekretariat (DS DBK)
-3100 Amt für Volksschule und Sport (AVS)
-
-Vollzug der Volksschulgesetzgebung
-
-3102 Abteilung Sport (AS)
-
-Jugend+Sport; Sportförderung; Verwaltung des Sportfonds
-
-3105 Abteilung Regelpädagogik (ARP)
-
-Mitwirkung beim Vollzug der Volksschulgesetzgebung; Privatschulen;
-häuslicher Unterricht; Schulentwicklung, Schulqualität und Beratung
-Regelschule; schulpsychologische Abklärungen und Dienste; Krisenintervention
-
-3106 Abteilung Sonderpädagogik (ASP)
+3105 Abteilung Entwicklung und Aufsicht (AEA)
 
 Mitwirkung beim Vollzug der Volksschulgesetzgebung;
-Sonderschulung; Verstärkte Massnahmen; therapeutische
-Dienste; heilpädagogische Früherziehung
+Privatschulen; Privatunterricht; Schulentwicklung, Schulqualität und Evaluation (Aufsicht); Prüfung Kostengutsprache
+Verstärkte Massnahmen; Sonderschulung
+
+3106 Abteilung Beratung und Unterstützung (ABU)
+
+Mitwirkung beim Vollzug der Volksschulgesetzgebung;
+Unterstützung der Volksschulen im Förderprozess; Begleitung Verstärkter Massnahmen; schulpsychologische Abklärungen und Dienste; Krisenintervention; therapeutische
+Aufgaben; heilpädagogische Früherziehung
 
 3200 Amt für Mittel- und Hochschulen und Berufsbildung (AMBH)
 3201 Abteilung Berufsbildung (ABB)
@@ -3246,13 +3246,9 @@ höhere Berufsbildung)
 3202 Berufs-, Studien- und Laufbahnberatung (BSLB)
 3203 Abteilung Ausbildungs- und Studienbeiträge (AAS)
 
-Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel- und Hochschulen)
-
-Anhang zur Organisationsverordnung
 3300 Amt für Kultur (AfK)
 
-142.121
-
+Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel- und Hochschulen)
 Vollzug der Kulturförderungsgesetzgebung; Museumskoordination;
 Verwaltung des Kulturfonds
 
@@ -3275,31 +3271,26 @@ Berufsbildungszentrum (BBZ)
 
 Berufliche Grundbildung; Berufsmaturität; Brücken- und Integrationsangebote
 
-4 Departement Gesundheit und Soziales (DGS)
-4000 Departementssekretariat (DS DGS)
-
-Individuelle Prämienverbilligungen; Ergänzungsleistungen; Aufsicht
-über die Krankenversicherungspflicht; Opferhilfe; Familienausgleichskassen; Schweigepflichtentbindungen bei Gesundheitsfachpersonen
-
-4100 Amt für Gesundheit (AfG)
-
-Gesundheitsplanung; Planung der ambulanten und stationären Gesundheitsversorgung
-
-4101 Abteilung Spitalversorgung (ASV)
-
-Spitalplanung und -finanzierung; Aufsicht über die Spitäler; Genehmigung und Festlegung der stationären und ambulanten Tarife
-
-4102 Abteilung Medizinische Dienste (AMD)
-
-Kantonsärztliche und kantonszahnärztliche Aufgaben; Aufsicht über die
-Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten
-Gesundheitsbereich; Vollzug der Heilmittelgesetzgebung
-
 Anhang zur Organisationsverordnung
-4103 Abteilung Gesundheitsförderung (AGF)
 
 142.121
 
+4 Departement Gesundheit und Soziales (DGS)
+4000 Departementssekretariat (DS DGS)
+
+4100 Amt für Gesundheit (AfG)
+4101 Abteilung Spitalversorgung (ASV)
+4102 Abteilung Medizinische Dienste (AMD)
+
+4103 Abteilung Gesundheitsförderung (AGF)
+
+Individuelle Prämienverbilligungen; Ergänzungsleistungen; Aufsicht
+über die Krankenversicherungspflicht; Opferhilfe; Familienausgleichskassen; Schweigepflichtentbindungen bei Gesundheitsfachpersonen
+Gesundheitsplanung; Planung der ambulanten und stationären Gesundheitsversorgung
+Spitalplanung und -finanzierung; Aufsicht über die Spitäler; Genehmigung und Festlegung der stationären und ambulanten Tarife
+Kantonsärztliche und kantonszahnärztliche Aufgaben; Aufsicht über die
+Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten
+Gesundheitsbereich; Vollzug der Heilmittelgesetzgebung
 Monitoring und Gesundheitsberichterstattung; Gesundheitsförderung
 und Prävention; Suchtberatung und Suchtprävention
 
@@ -3319,10 +3310,13 @@ Aufsicht über die sozialen Einrichtungen; Angebotsplanung von Einrichtungen fü
 4302 Abteilung Pflegeheime und Spitex (APS)
 
 Aufsicht über die Einrichtungen der ambulanten und stationären Langzeitpflege; Pflegeheimplanung; Pflegefinanzierung
+Beratung der Sozialhilfebehörden; Koordinations-und Administrationsaufgaben im Asylwesen; Erstunterbringung von Asylpersonen; ZUGVerbindungsstelle
 
 4303 Abteilung Sozialhilfe und Asyl (ASA)
 
-Beratung der Sozialhilfebehörden; Koordinations-und Administrationsaufgaben im Asylwesen; Erstunterbringung von Asylpersonen; ZUGVerbindungsstelle
+Anhang zur Organisationsverordnung
+
+142.121
 
 4304 Abteilung Chancengleichheit (ACG)
 
@@ -3337,10 +3331,6 @@ Pflegefamilien
 Ausgleichskasse/IV-Stelle (AK)
 Interkantonales Labor (IKL)
 Spitalverbund AR (SVAR)
-
-Anhang zur Organisationsverordnung
-
-142.121
 
 5 Departement Bau und Volkswirtschaft (DBV)
 5000 Departementssekretariat (DS DBV)
@@ -3372,24 +3362,23 @@ Hochwasserschutz; Revitalisierung der Gewässer; Wasserbaupolizei
 Geoinformation; Führung des ÖREB-Katasters; Amtliche Vermessung
 
 5201 Abteilung Raumentwicklung
-
-Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
-
 5202 Abteilung Wald und Naturgefahren
 
+Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
 Forstwesen; gravitative Naturgefahren; Staatswald
 
-5203 Abteilung Natur und Wildtiere
-
-Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
-
 Anhang zur Organisationsverordnung
+
+5203 Abteilung Natur und Wildtiere
 5300 Amt für Umwelt (AfU)
-5301 Abteilung Wasser und Stoffe
 
 142.121
 
+Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 Überwachung des Umweltzustandes; Umwelt-Schadendienst; Umweltverträglichkeitsprüfung
+
+5301 Abteilung Wasser und Stoffe
+
 Gewässerschutz; Gewässernutzung; Fischerei; Nutzung des Untergrundes; Chemikalien; Störfallwesen; Abfälle und Altlasten; Lageranlagen; Deponien; Neobiota; Koordinationsstelle Wasser; Strahlenschutz
 
 5302 Abteilung Energie
@@ -3468,7 +3457,6 @@ Einbürgerungen; Aufsicht über die Zivilstandsämter; Namensänderungen; Prüfu
 
 Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche Zwangsmassnahmen
 
-Anhang zur Organisationsverordnung
 6200 Strassenverkehrsamt (STVA)
 
 Verkehrszulassungen
@@ -3483,9 +3471,11 @@ Führerprüfungen; Fahrzeugprüfungen
 
 6300 Amt für Militär und Bevölkerungsschutz (MBS)
 
-142.121
-
 Kantonaler Führungsstab
+
+Anhang zur Organisationsverordnung
+
+142.121
 
 6301 Abteilung Militär (AM)
 
@@ -3495,11 +3485,9 @@ Militärverwaltung; Wehrpflichtersatzabgabe
 
 Zivilschutz; Zivilschutzräume und -anlagen; Tierseuchengruppe;
 Kulturgüterschutz; Koordination der Verbundsaufgaben
-
-6303 Abteilung Bevölkerungsschutz (AB)
-
 Bevölkerungsschutz; wirtschaftliche Landesversorgung; Care Team
 
+6303 Abteilung Bevölkerungsschutz (AB)
 6400 Kantonspolizei (KAPO)
 
 Vollzug der Polizeigesetzgebung
@@ -3524,10 +3512,7 @@ Ordnungsdienst; Vollzug der Waffengesetzgebung; Bewilligungen für
 private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
 Sprengmittelerwerbsscheine
 
-Anhang zur Organisationsverordnung
 6500 Staatsanwaltschaft (LeiSta)
-
-142.121
 
 Rechtshilfe
 
