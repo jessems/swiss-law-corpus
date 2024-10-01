@@ -4,28 +4,22 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2022-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220715/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220715-fr-xml-4.xml"
+version: "2024-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20241002/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20241002-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.741.10
 
-RO **1993** 402; FF **1978** I 1440
+<sup></sup>RO **1993** 402; FF **1978** I 1440
 
 Texte original
 
 Convention<br>sur la circulation routière
 
-Conclue à Vienne le 8 novembre 1968
+Conclue à Vienne le 8 novembre 1968<br>Approuvée par l’Assemblée fédérale le 15 décembre 1978[^1]<br>Instrument de ratification déposé par la Suisse le 11 décembre 1991<br>Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-Approuvée par l’Assemblée fédérale le 15 décembre 1978[^1]
-
-Instrument de ratification déposé par la Suisse le 11 décembre 1991
-
-Entrée en vigueur pour la Suisse le 11 décembre 1992
-
-(Etat le 15 juillet 2022)
+(État le 2 octobre 2024)
 
 Les Parties contractantes,
 
@@ -50,7 +44,7 @@ Pour l’application des dispositions de la présente Convention, les termes ci-
 - toute Partie contractante restant libre, toutefois, de refuser de considérer comme étant en «circulation internationale» tout véhicule qui serait resté sur son territoire pendant plus d’un an sans une interruption importante, dont cette Partie contractante peut fixer la durée.
 - Un ensemble de véhicules est dit en «circulation internationale» si l’un au moins des véhicules qui le composent répond à la définition.
 - c)[^4] le terme «agglomération» désigne un espace qui comprend des immeubles bâtis et dont les entrées et les sorties sont spécialement désignées comme telles, ou qui est défini de quelque autre manière dans la législation nationale;
-- [tab] ...[^5]
+- [tab] …[^5]
 - d) le terme «route» désigne toute l’emprise de tout chemin ou rue ouvert à la circulation publique;
 - e) le terme «chaussée» désigne la partie de la route normalement utilisée pour la circulation des véhicules; une route peut comporter plusieurs chaussées nettement séparées l’une de l’autre, notamment par un terre-plein central ou une différence de niveau;
 - f) sur les chaussées où une voie latérale ou une piste ou des voies latérales ou des pistes sont réservées à la circulation de certains véhicules, le terme «bord de la chaussée» désigne, pour les autres usagers de la route, le bord du reste de la chaussée;
@@ -85,7 +79,7 @@ Pour l’application des dispositions de la présente Convention, les termes ci-
 - y) le terme «masse en charge» désigne la masse effective du véhicule tel qu’il est chargé, l’équipage et les passagers restant à bord;
 - z) les termes «sens de la circulation» et «correspondant au sens de la circulation» désignent la droite lorsque, d’après la législation nationale, le conducteur d’un véhicule doit croiser un autre véhicule en laissant ce véhicule à sa gauche; ils désignent la gauche dans le cas contraire;
 - aa) l’obligation pour le conducteur d’un véhicule de «céder le passage» à d’autres véhicules signifie que ce conducteur ne doit pas continuer sa marche ou sa manoeuvre ou la reprendre si cela risque d’obliger les conducteurs d’autres véhicules à modifier brusquement la direction ou la vitesse de leurs véhicules.
-- [tab] ...[^10]
+- [tab] …[^10]
 
 ###### Art. 2 Annexes de la Convention
 
@@ -172,7 +166,7 @@ Les Parties contractantes à la présente Convention qui ne seraient pas Parties
 
 <sup>5.</sup> Le port d’une ceinture de sécurité est obligatoire pour les conducteurs et les passagers des automobiles qui occupent les sièges équipés de ces ceintures, sauf dans les cas d’exemption prévus par la législation nationale.[^22]
 
-...[^23]
+…[^23]
 
 ###### Art. 8 Conducteurs
 
@@ -186,7 +180,7 @@ Les Parties contractantes à la présente Convention qui ne seraient pas Parties
 
 5.[^25] Tout conducteur doit constamment avoir le contrôle de son véhicule ou pouvoir guider ses animaux.
 
-...[^26]
+…[^26]
 
 5<sup>bis</sup>. Les systèmes embarqués ayant une incidence sur la conduite du véhicule sont réputés conformes au par. 5 du présent article et au premier paragraphe de l’art. 13 s’ils sont conformes aux prescriptions en matière de construction, de montage et d’utilisation énoncées dans les instruments juridiques internationaux relatifs aux véhicules à roues et aux équipements et pièces susceptibles d’être montés et/ou utilisés sur un véhicule à roues.[^27]
 
@@ -202,7 +196,7 @@ Il est recommandé que les législations nationales prévoient que, sauf déroga
 
 <sup>1.</sup> Le sens de la circulation doit être le même sur toutes les routes d’un État, réserve faite, le cas échéant, des routes servant exclusivement ou principalement au transit entre deux autres États.
 
-...[^32]
+…[^32]
 
 <sup>2.</sup> Les animaux circulant sur la chaussée doivent être maintenus, dans toute la mesure possible, près du bord de la chaussée correspondant au sens de la circulation.
 
@@ -339,9 +333,9 @@ Sous réserve des dispositions du paragraphe 7 du présent article:
 
 <sup>6.</sup> Tout conducteur engagé dans une intersection où la circulation est réglée par des signaux lumineux de circulation peut évacuer l’intersection sans attendre que la circulation soit ouverte dans le sens où il va s’engager, mais à condition de ne pas gêner la circulation des autres usagers de la route qui avancent dans le sens où la circulation est ouverte.
 
-7 ...[^51] Les conducteurs de véhicules ne se déplaçant pas sur rails ont l’obligation de céder le passage aux véhicules se déplaçant sur rails.
+7 …[^51] Les conducteurs de véhicules ne se déplaçant pas sur rails ont l’obligation de céder le passage aux véhicules se déplaçant sur rails.
 
-...[^52]
+…[^52]
 
 ###### Art. 19 Passages à niveau
 
@@ -363,7 +357,7 @@ S’il existe, en bordure de la chaussée, des trottoirs ou des accotements prat
 
 - a) les piétons qui poussent ou qui portent des objets encombrants peuvent emprunter la chaussée si leur circulation sur le trottoir ou l’accotement devait causer une gêne importante aux autres piétons;
 - b) les groupes de piétons conduits par un moniteur, ou formant un cortège, peuvent circuler sur la chaussée.
-- [tab] ...[^56]
+- [tab] …[^56]
 
 <sup>3.</sup> S’il n’est pas possible d’utiliser les trottoirs ou les accotements ou en l’absence de ceux-ci, les piétons peuvent circuler sur la chaussée; lorsqu’il existe une piste cyclable et lorsque la densité de la circulation le leur permet, ils peuvent circuler sur cette piste cyclable, mais sans gêner le passage des cyclistes et des cyclomotoristes.
 
@@ -400,7 +394,7 @@ Sans préjudice des dispositions du paragraphe 1 de l’article 7, du paragraphe
 
 <sup>4.</sup> Les conducteurs ayant l’intention de dépasser, du côté correspondant au sens de la circulation, un véhicule de transport public à un arrêt signalé comme tel doivent réduire leur vitesse et au besoin s’arrêter pour permettre aux voyageurs de monter dans ce véhicule ou d’en descendre.
 
-...[^62]
+…[^62]
 
 ###### Art. 22 Refuges sur la chaussée
 
@@ -423,7 +417,7 @@ Sans préjudice des dispositions de l’article 10 de la présente Convention, t
   Tout arrêt et tout stationnement d’un véhicule sont interdits sur la chaussée:
   - i) sur les passages pour piétons, sur les passages pour cyclistes et sur les passages à niveau;
   - ii) sur les voies de tramways ou de trains sur route ou si près de ces voies que la circulation de ces tramways ou de ces trains pourrait se trouver entravée, ainsi que, sous réserve de la possibilité pour les Parties contractantes ou leurs subdivisions de prévoir des dispositions contraires, sur les trottoirs et les pistes cyclables.
-  - [tab] ...[^67]
+  - [tab] …[^67]
 - b)
   Tout arrêt et tout stationnement d’un véhicule sont interdits en tout endroit où ils constitueraient un danger, en particulier:
   - i) sous les passages supérieurs et dans les tunnels, sauf éventuellement à des emplacements spécialement indiqués;
@@ -437,7 +431,7 @@ Sans préjudice des dispositions de l’article 10 de la présente Convention, t
   - ii) devant les entrées carrossables des propriétés;
   - iii) à tout emplacement où le véhicule en stationnement empêcherait l’accès à un autre véhicule régulièrement stationné ou le dégagement d’un tel véhicule;
   - iv) sur la chaussée centrale des routes à trois chaussées et, en dehors des agglomérations, sur les chaussées des routes indiquées comme prioritaires par une signalisation appropriée.
-  - v) ...[^71]
+  - v) …[^71]
 
 <sup>4.</sup> Un conducteur ne doit pas quitter son véhicule ou ses animaux sans avoir pris toutes les précautions utiles pour éviter tout accident et, dans le cas d’une automobile, pour éviter qu’elle ne soit utilisée sans autorisation.
 
@@ -448,7 +442,7 @@ Sans préjudice des dispositions de l’article 10 de la présente Convention, t
 
 <sup>6.</sup> Rien dans le présent article ne saurait être interprété comme empêchant les Parties contractantes ou leurs subdivisions d’introduire d’autres dispositions en matière de stationnement et d’arrêt ou d’adopter des dispositions distinctes pour le stationnement et l’arrêt des cycles et des cyclomoteurs.[^73]
 
-...[^74]
+…[^74]
 
 ###### Art. 24 Ouverture des portières
 
@@ -463,13 +457,13 @@ Il est interdit d’ouvrir la portière d’un véhicule, de la laisser ouverte 
   il est interdit aux conducteurs:
   - i) d’arrêter leurs véhicules ou de stationner ailleurs qu’aux places de stationnement signalées; en cas d’immobilisation forcée d’un véhicule, son conducteur doit s’efforcer de l’amener hors de la chaussée et aussi hors de la bande d’urgence et, s’il ne peut le faire, signaler immédiatement à distance la présence du véhicule, pour avertir suffisamment à temps les autres conducteurs qui s’approchent,
   - ii) de faire demi-tour ou marche arrière ou de pénétrer sur la bande de terrain centrale, y compris les raccordements transversaux reliant entre elles les deux chaussées.
-  - [tab] ...[^76]
+  - [tab] …[^76]
 
 <sup>2.</sup> Les conducteurs débouchant sur une autoroute doivent céder le passage aux véhicules qui y circulent. S’il existe une voie d’accélération, ils doivent l’emprunter.[^77]
 
 <sup>3.</sup> Le conducteur qui quitte l’autoroute doit, suffisamment à temps, emprunter la voie de circulation correspondant à la sortie de l’autoroute et s’engager au plus tôt sur la voie de décélération si une telle voie existe.
 
-...[^78]
+…[^78]
 
 4.[^79] Pour l’application des paragraphes 1, 2 et 3 du présent article, sont assimilées aux autoroutes les autres routes réservées à la circulation automobile dûment signalées comme telles et ne desservant pas les propriétés riveraines.
 
@@ -483,7 +477,7 @@ Il est interdit à tout conducteur:
 
 - a) de faire marche arrière;
 - b) de faire demi-tour;
-- c)[^81] ...
+- c)[^81] …
 
 <sup>2.</sup> Même si le tunnel est éclairé, tout conducteur doit allumer ses feux de route ou ses feux de croisement.
 
@@ -507,7 +501,7 @@ Il est interdit à tout conducteur:
 
 4.[^85] Lorsqu’il existe une voie cyclable ou une piste cyclable, les Parties contractantes ou leurs subdivisions peuvent interdire aux cyclistes de circuler sur le reste de la chaussée. Dans le même cas, elles peuvent autoriser les cyclomotoristes à circuler sur la voie cyclable ou la piste cyclable et, si elles le jugent opportun, leur interdire de circuler sur le reste de la chaussée. La législation nationale doit préciser dans quelles conditions d’autres usagers de la route peuvent utiliser la voie cyclable ou la piste cyclable ou les traverser, de telle manière que la sécurité des cyclistes soit tout le temps assurée.[^86]
 
-...[^87]
+…[^87]
 
 ###### Art. 27<sup>bis</sup> à 27<sup>quater</sup>[^88]
 
@@ -532,7 +526,7 @@ L’émission de sons par les avertisseurs sonores ne doit pas se prolonger plus
 
 2.[^90] Les Parties contractantes ou leurs subdivisions peuvent adopter pour la circulation sur route des véhicules se déplaçant sur rails et pour le croisement ou le dépassement de ces véhicules des règles spéciales différentes de celles qui sont définies au présent chapitre. Toutefois, les Parties contractantes ou leurs subdivisions ne peuvent adopter de dispositions contraires à celles du paragraphe 7 de l’article 18 de la présente Convention.
 
-...[^91]
+…[^91]
 
 ###### Art. 30 Chargement des véhicules
 
@@ -570,7 +564,7 @@ Sans préjudice des dispositions des législations nationales en ce qui concerne
 - b) s’efforcer d’assurer la sécurité de la circulation au lieu de l’accident et , si une personne a été tuée ou grièvement blessée dans l’accident, d’éviter, dans la mesure où cela n’affecte pas la sécurité de la circulation, la modification de l’état des lieux et la disparition des traces qui peuvent être utiles pour établir les responsabilités;
 - c) si d’autres personnes impliquées dans l’accident le lui demandent, leur communiquer son identité;
 - d) si une personne a été blessée ou tuée dans l’accident, avertir la police et rester ou revenir sur le lieu de l’accident jusqu’à l’arrivée de celle-ci, à moins qu’il n’ait été autorisé par elle à quitter les lieux ou qu’il ne doive porter secours aux blessés ou être lui-même soigné.
-- [tab] ...[^94]
+- [tab] …[^94]
 
 <sup>2.</sup> Les Parties contractantes ou leurs subdivisions peuvent, dans leur législation nationale, s’abstenir d’imposer la prescription prévue à l’alinéa d du paragraphe 1 du présent article, lorsqu’aucune blessure grave n’a été causée et qu’aucune des personnes impliquées dans l’accident n’exige que la police soit avertie.
 
@@ -777,7 +771,7 @@ Les dispositions du présent article n’obligent pas les Parties contractantes:
 - a) à reconnaître la validité des permis nationaux qui auraient été délivrés sur le territoire d’une autre Partie contractante à des personnes qui avaient leur résidence normale sur leur territoire au moment de cette délivrance ou dont la résidence normale a été transférée sur leurterritoire depuis cette délivrance;
 - b) à reconnaître la validité des permis nationaux qui auraient été délivrés à des conducteurs dont la résidence normale au moment de la délivrance ne se trouvait pas sur le territoire dans lequel le permis a été délivré ou dont la résidence a été transférée depuis cette délivrance sur un autre territoire.[^118]
 
-<sup>7.</sup> ... [^119]
+<sup>7.</sup> … [^119]
 
 ###### Art. 42 Suspension de la validité des permis de conduire
 
@@ -811,7 +805,7 @@ Les cycles sans moteur en circulation internationale doivent:
 - a) avoir un frein efficace;
 - b) être munis d’un timbre susceptible d’être entendu à une distance suffisante et ne porter aucun autre avertisseur sonore;
 - c) être munis d’un dispositif réfléchissant rouge vers l’arrière et de dispositifs permettant de montrer un feu blanc ou jaune sélectif vers l’avant et un feu rouge vers l’arrière.
-- [tab] ...[^121]
+- [tab] …[^121]
 
 <sup>2.</sup>
 
@@ -822,7 +816,7 @@ Sur le territoire des Parties contractantes qui n’ont pas, conformément au pa
 - c) être munis d’un dispositif d’échappement silencieux efficace;
 - d)[^122] être munis de dispositifs permettant de montrer un feu blanc ou jaune sélectif à l’avant, ainsi qu’un feu rouge et un dispositif réfléchissant rouge à l’arrière;
 - e) porter la marque d’identification définie à l’annexe 4 de la présente Convention.
-- [tab] ...[^123]
+- [tab] …[^123]
 
 <sup>3.</sup> Sur le territoire des Parties contractantes qui ont, conformément au paragraphe 2 de l’article 54 de la présente Convention, fait une déclaration assimilant les cyclomoteurs aux motocycles, les conditions à remplir par les cyclomoteurs pour être admis en circulation internationale sont celles qui sont définies pour les motocycles à l’annexe 5 de la présente Convention.
 
@@ -960,7 +954,7 @@ Annexe 1
 
 7. Les Parties contractantes peuvent subordonner l’admission en circulation internationale, sur certaines routes difficiles ou dans certaines régions à relief difficile de leur territoire, des automobiles dont la masse maximale autorisée dépasse 3500 kg (7700 livres) au respect des prescriptions spéciales imposées par leur législation nationale pour l’admission sur ces routes ou dans ces régions des véhicules de même masse maximale autorisée qu’elles immatriculent.
 
-7<sup>bis</sup> ...[^127]
+7<sup>bis</sup> …[^127]
 
 8. Les Parties contractantes peuvent ne pas admettre en circulation internationale sur leur territoire toute automobile munie de feux-croisement à faisceau asymétrique lorsque le réglage des faisceaux n’est pas adapté au sens de circulation sur leur territoire.
 
@@ -1156,7 +1150,7 @@ Cependant, cette condition n’est pas imposée pour les feux-route ou les feux-
 
 - a) tout motocycle à deux roues avec ou sans side-car doit être muni d’un ou de deux feux-croisement satisfaisant aux dispositions de couleur et de visibilité fixées au paragraphe 22 ci-dessus;
 - b) tout motocycle à deux roues avec ou sans side-car, susceptible de dépasser en palier la vitesse de 40 km (25 miles) à l’heure doit être muni, en plus du feu-croisement, d’au moins un feu-route satisfaisant aux dispositions de couleur et de visibilité fixées au paragraphe 21 ci-dessus. Si ce motocycle comporte plusieurs feux-route, ces feux doivent être situés le plus près possible l’un de l’autre;
-- c) ...
+- c) …
 
 33. Tout motocycle à deux roues sans side-car peut être muni à l’avant d’un ou de deux feux-position avant satisfaisant aux conditions de couleur et de visibilité fixées au paragraphe 23 ci-dessus. Si ce motocycle comporte deux feux-position avant, ceux-ci doivent être situés le plus près possible l’un de l’autre.
 
@@ -1418,7 +1412,7 @@ Annexe 7
 |---|---|---|
 |  | Circulation automobile internationale |  |
 |  | Permis international de conduire |  |
-|  | N<sup>o</sup> ............... |  |
+|  | N<sup>o</sup> …………… |  |
 |  | Convention sur la circulation routière du huit novembre 1968 |  |
 |  | Valable jusqu’au <sup>2)</sup> |  |
 |  | Délivré par |  |
@@ -1446,13 +1440,14 @@ Modèle 3 (page de droite)
 
 [Bild]
 
-Champ d’application le 15 juillet 2022
+Champ d’application le 2 octobre 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 1<sup>er</sup> novembre | 1977 A | 1<sup>er</sup> novembre | 1978 |
 | Albanie | 29 juin | 2000 A | 29 juin | 2001 |
 | Allemagne* | 3 août | 1978 | 3 août | 1979 |
+| Andorre | 25 septembre | 2024 A | 25 septembre | 2025 |
 | Arabie Saoudite* | 12 mai | 2016 A | 12 mai | 2017 |
 | Arménie | 8 février | 2005 A | 8 février | 2006 |
 | Autriche | 11 août | 1981 | 11 août | 1982 |
@@ -1465,18 +1460,20 @@ Champ d’application le 15 juillet 2022
 | Bosnie et Herzégovine | 1<sup>er</sup> septembre | 1993 S | 6 mars | 1992 |
 | Brésil* | 29 octobre | 1980 | 29 octobre | 1981 |
 | Bulgarie* | 28 décembre | 1978 | 28 décembre | 1979 |
-| Cabo Verde | 12 juin | 2018 A | 12 juin | 2019 |
+| Cap-Vert | 12 juin | 2018 A | 12 juin | 2019 |
 | Congo (Kinshasa) * | 25 juillet | 1977 A | 25 juillet | 1978 |
 | Côte d’Ivoire* | 24 juillet | 1985 A | 24 juillet | 1986 |
 | Croatie | 23 novembre | 1992 S | 8 octobre | 1991 |
 | Cuba* | 30 septembre | 1977 A | 30 septembre | 1978 |
 | Danemark* <sup>a</sup> | 3 novembre | 1986 | 3 novembre | 1987 |
+| Égypte | 15 décembre | 2023 A | 15 décembre | 2024 |
+| El Salvador* | 27 août | 2024 A | 27 août | 2025 |
 | émirats arabes unis | 10 janvier | 2007 A | 10 janvier | 2008 |
 | Estonie* | 24 août | 1992 A | 24 août | 1993 |
 | Éthiopie | 25 août | 2021 A | 25 août | 2022 |
 | Finlande* | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
 | France | 9 décembre | 1971 | 21 mai | 1977 |
-| [tab] Territoires d’outre-mer | 9 décembre | 1971 | 21 mai | 1977 |
+| Territoires d’outre-mer | 9 décembre | 1971 | 21 mai | 1977 |
 | Géorgie | 23 juillet | 1993 A | 23 juillet | 1994 |
 | Grèce | 18 décembre | 1986 A | 18 décembre | 1987 |
 | Guyana | 31 janvier | 1973 A | 21 mai | 1977 |
@@ -1496,6 +1493,7 @@ Champ d’application le 15 juillet 2022
 | Lituanie* | 20 novembre | 1991 A | 20 novembre | 1992 |
 | Luxembourg | 25 novembre | 1975 | 21 mai | 1977 |
 | Macédoine du Nord | 18 août | 1993 S | 17 novembre | 1991 |
+| Maldives | 9 janvier | 2023 A | 9 janvier | 2024 |
 | Maroc* | 29 décembre | 1982 A | 29 décembre | 1983 |
 | Moldova | 26 mai | 1993 A | 26 mai | 1994 |
 | Monaco* | 6 juin | 1978 A | 6 juin | 1979 |
@@ -1506,6 +1504,7 @@ Champ d’application le 15 juillet 2022
 | Nigéria | 18 octobre | 2018 A | 18 octobre | 2019 |
 | Norvège* | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
 | Oman* | 9 juin | 2020 A | 9 juin | 2021 |
+| Ouganda | 23 août | 2022 A | 23 août | 2023 |
 | Ouzbékistan | 17 janvier | 1995 A | 17 janvier | 1996 |
 | Pakistan | 19 mars | 1986 A | 19 mars | 1987 |
 | Palestine | 11 novembre | 2019 A | 11 novembre | 2020 |
@@ -1540,7 +1539,7 @@ Champ d’application le 15 juillet 2022
 | Uruguay* | 8 avril | 1981 A | 8 avril | 1982 |
 | Vietnam* | 20 août | 2014 A | 20 août | 2015 |
 | Zimbabwe* | 31 juillet | 1981 A | 31 juillet | 1982 |
-| * Réserves et déclarations.(les * de tous les États parties concernant le signe distinctif des véhicules en circulation internationale, selon l’art. 45, par. 4, ne figurent pas dans le champ d’application ci-dessus).Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.(les * de tous les États parties concernant le signe distinctif des véhicules en circulation internationale, selon l’art. 45, par. 4, ne figurent pas dans le champ d’application ci-dessus).Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -1548,7 +1547,7 @@ Suisse
 
 Réserves
 
-...[^129]
+…[^129]
 
 Ad article 18, paragraphe 3
 
@@ -1568,10 +1567,11 @@ Signe distinctif des véhicules en circulation internationale
 
 (par. 4 de l’art. 45)
 
-| Afrique du Sud | ZA | Moldova | MD |
+| Afrique du Sud | ZA | Maroc | MA |
 |---|---|---|---|
-| Albanie | AL | Monaco | MC |
-| Allemagne | D | Mongolie | MGL |
+| Albanie | AL | Moldova | MD |
+| Allemagne | D | Monaco | MC |
+| Andorre | AND | Mongolie | MGL |
 | Arménie | AM | Monténégro | MNE |
 | Autriche | A | Myanmar | MYA |
 | Azerbaïdjan | AZ | Niger | RN |
@@ -1586,26 +1586,26 @@ Signe distinctif des véhicules en circulation internationale
 | Côte d’Ivoire | CI | République tchèque | CZ |
 | Croatie | HR | Roumanie | RO |
 | Danemark | DK | Royaume-Uni | UK |
-| Estonie | EST | Gibraltar | GBZ |
-| Finlande | FIN | Guernesey | GBG |
-| France (également applicable aux territoires d’outre-mer) | F | Jersey | GBJ |
-| Géorgie | GE | Russie | RUS |
-| Grèce | GR | Saint-Marin | RSM |
-| Guyana | GUY | Sénégal | SN |
-| Hongrie | H | Serbie | SRB |
-| Iran | IR | Seychelles | SY |
-| Israël | IL | Slovaquie | SK |
-| Italie | I | Slovénie | SLO |
-| Kazakhstan | KZ | Suède | S |
-| Kenya | E.A.K. | Suisse | CH |
-| Kirghizistan | KG | Tadjikistan | TJ |
-| Koweït | KWT | Thaïlande | T |
-| Lettonie | LV | Tunisie | TN |
-| Liechtenstein | FL | Turkménistan | TM |
-| Lituanie | LT | Ukraine | UA |
-| Luxembourg | L | Uruguay | ROU |
-| Macédoine du Nord | MK | Vietnam | VN |
-| Maroc | MA | Zimbabwe | ZW |
+| Égypte | EG | Gibraltar | GBZ |
+| Estonie | EST | Guernesey | GBG |
+| Finlande | FIN | Jersey | GBJ |
+| France (également applicable aux territoires d’outre-mer) | F | Russie | RUS |
+| Géorgie | GE | Saint-Marin | RSM |
+| Grèce | GR | Sénégal | SN |
+| Guyana | GUY | Serbie | SRB |
+| Hongrie | H | Seychelles | SY |
+| Iran | IR | Slovaquie | SK |
+| Israël | IL | Slovénie | SLO |
+| Italie | I | Suède | S |
+| Kazakhstan | KZ | Suisse | CH |
+| Kenya | E.A.K. | Tadjikistan | TJ |
+| Kirghizistan | KG | Thaïlande | T |
+| Koweït | KWT | Tunisie | TN |
+| Lettonie | LV | Turkménistan | TM |
+| Liechtenstein | FL | Ukraine | UA |
+| Lituanie | LT | Uruguay | ROU |
+| Luxembourg | L | Vietnam | VN |
+| Macédoine du Nord | MK | Zimbabwe | ZW |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 15 déc. 1978 (RO 1993 400).
 [^2]: Introduite par les Am. du 14 déc. 2020, en vigueur depuis le 14 juil. 2022 (RO 2022 51).

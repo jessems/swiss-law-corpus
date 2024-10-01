@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Übereinkommen vom 8. November 1968 über den Strassenverkehr (mit Anhängen)"
 lang: "de"
-version: "2022-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220715/de/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220715-de-xml-4.xml"
+version: "2024-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20241002/de/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20241002-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1993** 402; BBl **1978** I 1440
 
 Abgeschlossen in Wien am 8. November 1968 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 15. Juli 2022)
+(Stand am 2. Oktober 2024)
 
 **Vorbemerkung**
 
@@ -101,7 +101,7 @@ Im Sinne dieses Übereinkommens haben die nachstehenden Begriffe die ihnen in di
 Miteinander verbundene Fahrzeuge gelten als «im internationalen Verkehr», wenn wenigstens eines dieser Fahrzeuge der Begriffsbestimmung entspricht;
 
 - c)[^4] «Ortschaft» ist ein Gebiet, das bebaute Grundstücke umfasst und dessen Ein- und Ausfahrten als solche besonders gekennzeichnet sind oder das in den innerstaatlichen Rechtsvorschriften in anderer Weise bestimmt ist;
-- ...[^5]
+- …[^5]
 - d) «Strasse» ist die gesamte Fläche jedes dem öffentlichen Verkehr dienenden Weges;
 - e) «Fahrbahn» ist der Teil der Strasse, der üblicherweise von den Fahrzeugen benutzt wird; eine Strasse kann mehrere Fahrbahnen haben, die insbesondere durch einen Mittelstreifen oder einen Höhenunterschied deutlich voneinander getrennt sind;
 - f) auf Fahrbahnen, wo ein seitlicher Fahrstreifen oder ein Weg oder mehrere seitliche Fahrstreifen oder Wege dem Verkehr bestimmter Fahrzeuge vorbehalten sind, ist «Fahrbahnrand» für die anderen Verkehrsteilnehmer der Rand des übrigen Teils der Fahrbahn;
@@ -138,7 +138,7 @@ Die Vertragsparteien können jedoch die nach Ziffer ii stillstehenden Fahrzeuge 
 - y) «Gesamtmasse» ist die tatsächliche Masse des beladenen Fahrzeugs einschliesslich der Besatzung und der Fahrgäste;
 - z) «Verkehrsrichtung» und «entsprechend der Verkehrsrichtung» bedeuten rechts, wenn nach den innerstaatlichen Rechtsvorschriften der Fahrzeugführer ein entgegenkommendes Fahrzeug links vorbeilassen muss; im umgekehrten Falle bedeuten diese Ausdrücke links;
 - aa) die Pflicht für den Fahrzeugführer, anderen Fahrzeugen «die Vorfahrt zu gewähren» bedeutet, dass er seine Fahrt oder seine Fahrbewegung nicht fortsetzen oder wiederaufnehmen darf, wenn dies andere Fahrzeugführer dazu zwingen könnte, die Richtung oder die Geschwindigkeit ihrer Fahrzeuge unvermittelt zu ändern.
-- ...[^12]
+- [tab] …[^12]
 
 ###### Art. 2 Anhänge zu dem Übereinkommen
 
@@ -223,7 +223,7 @@ Die Vertragsparteien dieses Übereinkommens, die nicht Vertragsparteien des Übe
 
 <sup>5.</sup> Das Anlegen des Sicherheitsgurtes ist für die Fahrzeugführer und die Fahrzeuginsassen auf den mit Gurten ausgerüsteten Sitzen vorgeschrieben, ausgenommen sind Fälle, in denen die innerstaatlichen Rechtsvorschriften Ausnahmen zulassen.[^24]
 
-...[^25]
+…[^25]
 
 ###### Art. 8 Führer
 
@@ -237,7 +237,7 @@ Die Vertragsparteien dieses Übereinkommens, die nicht Vertragsparteien des Übe
 
 <sup>5.</sup> Jeder Führer muss dauernd sein Fahrzeug beherrschen oder seine Tiere führen können.[^27]
 
-...[^28]
+…[^28]
 
 5<sup>bis</sup>. Fahrzeugsysteme, die einen Einfluss auf das Führen des Fahrzeugs haben, gelten mit Absatz 5 dieses Artikels und mit Absatz 1 des Artikels 13 als konform, sofern sie den Vorschriften bezüglich Bauweise, Montage und Benutzung nach Massgabe der internationalen Rechtsvorschriften für Kraftfahrzeuge, Ausrüstungsgegenstände und Teile, die in Kraftfahrzeuge eingebaut und/oder dafür verwendet werden können, entsprechen;[^29]
 
@@ -253,7 +253,7 @@ Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass V
 
 <sup>1.</sup> Die Verkehrsrichtung muss auf allen Strassen desselben Staates gleich sein, mit Ausnahme gegebenenfalls der Strassen, die ausschliesslich oder überwiegend dem Durchgangsverkehr zwischen zwei anderen Staaten dienen.
 
-...[^34]
+…[^34]
 
 <sup>2.</sup> Tiere auf der Fahrbahn müssen so nahe wie möglich an dem der Verkehrsrichtung entsprechenden Fahrbahnrand geführt werden.
 
@@ -331,7 +331,7 @@ Unbeschadet des Absatzes 2 und sonstiger Einschränkungen, die die Vertragsparte
 
 <sup>5.</sup> Der Führer eines Fahrzeugs, der hinter einem anderen Fahrzeug fährt, muss einen ausreichenden Sicherheitsabstand von diesem wahren, um bei dessen plötzlichem Bremsen oder Anhalten einen Zusammenstoss zu vermeiden.
 
-6.[^45] Um das Überholen zu erleichtern, müssen ausserhalb von Ortschaften die Führer von Fahrzeugen oder von miteinander verbundenen Fahrzeugen mit mehr als 3500 kg (7700 Pfund) höchster zulässiger Gesamtmasse oder mehr als 10 m (33 Fuss) Gesamtlänge – ausser wenn sie überholen oder sich anschicken, dies zu tun – zwischen ihren Fahrzeugen zu vorausfahrenden Kraftfahrzeugen einen so grossen Abstand halten, dass sich ein überholendes Fahrzeug gefahrlos vor das überholte einordnen kann. Dies gilt jedoch nicht, wenn der Verkehr sehr dicht oder das Überholen verboten ist. Ausserdem
+6.[^45] Um das Überholen zu erleichtern, müssen ausserhalb von Ortschaften die Führer von Fahrzeugen oder von miteinander verbundenen Fahrzeugen mit mehr als 3500 kg (7700 Pfund) höchster zulässiger Gesamtmasse oder mehr als 10 m (33 Fuss) Gesamtlänge – ausser wenn sie überholen oder sich anschicken, dies zu tun – zwischen ihren Fahrzeugen zu vorausfahrenden Kraftfahrzeugen einen so grossen Abstand halten, dass sich ein überholendes Fahrzeug gefahrlos vor das überholte einordnen kann. Dies gilt jedoch nicht, wenn der Verkehr sehr dicht oder das Überholen verboten ist. Ausserdem:
 
 - a) können die zuständigen Behörden für bestimmte Fahrzeugkolonnen Abweichungen von dieser Bestimmung zulassen oder sie auch auf Strassen, auf denen dem Verkehr in der betreffenden Richtung zwei Fahrstreifen zur Verfügung stehen, für unanwendbar erklären;
 - b) können die Vertragsparteien oder ihre Teilgebiete andere Werte als die in diesem Absatz genannten für die betroffenen Fahrzeuge bestimmen.
@@ -350,7 +350,9 @@ Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass i
 
 ###### Art. 16 Fahrtrichtungsänderung
 
-<sup>1.</sup> Ein Führer, der nach rechts oder links in eine andere Strasse oder in ein angrenzendes Grundstück abbiegen will, muss unbeschadet des Artikels 7 Absatz 1 und des Artikels 14,
+<sup>1.</sup>
+
+Ein Führer, der nach rechts oder links in eine andere Strasse oder in ein angrenzendes Grundstück abbiegen will, muss unbeschadet des Artikels 7 Absatz 1 und des Artikels 14:
 
 - a) wenn er die Strasse nach der der Verkehrsrichtung entsprechenden Seite verlassen will, sich so nahe wie möglich an den dieser Richtung entsprechenden Fahrbahnrand halten und seine Fahrbewegung in einem kleinstmöglichen Raum ausführen;
 - b)[^48] wenn er die Strasse nach der anderen Seite verlassen will, vorbehaltlich der Möglichkeit für die Vertragsparteien oder ihre Teilgebiete, abweichende Bestimmungen für Fahrräder und Motorfahrräder zu erlassen, die diesen insbesondere eine Fahrtrichtungsänderung durch ein Überqueren der Kreuzung in zwei Einzelphasen ermöglichen, sich auf Strassen mit Gegenverkehr so nahe wie möglich an die Mittellinie der Fahrbahn und auf Einbahnstrassen an den der Verkehrsrichtung entgegen gesetzten Fahrbahnrand halten; wenn er in eine andere Strasse mit Gegenverkehr abbiegen will sich an den der Verkehrsrichtung entsprechenden Fahrbahnrand halten.
@@ -371,7 +373,9 @@ Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass i
 
 3.[^50] Jeder Fahrzeugführer, der aus einem angrenzenden Grundstück auf eine Strasse einfährt, muss den auf dieser Strasse fahrenden Fahrzeugen die Vorfahrt gewähren.
 
-<sup>4.</sup> Vorbehaltlich des Absatzes 7
+<sup>4.</sup>
+
+Vorbehaltlich des Absatzes 7:
 
 - a) muss in Staaten mit Rechtsverkehr an anderen Kreuzungen als denen nach Absatz 2 und nach Artikel 25 Absätze 2 und 4 der Führer eines Fahrzeuges den von rechts kommenden Fahrzeugen die Vorfahrt gewähren;
 - b)[^51] steht es den Vertragsparteien oder ihren Teilgebieten, auf deren Gebiet Linksverkehr besteht, frei, die Vorfahrtregeln an Kreuzungen nach Belieben festzulegen.
@@ -382,11 +386,11 @@ Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass i
 
 <sup>7.</sup> ...[^52] Die Führer nicht schienengebundener Fahrzeuge müssen den Schienenfahrzeugen die Vorfahrt gewähren.
 
-...[^53]
+…[^53]
 
 ###### Art. 19 Bahnübergänge
 
-Jeder Verkehrsteilnehmer muss bei der Annäherung an einen Bahnübergang und bei dessen Überquerung besondere Vorsicht walten lassen. Insbesondere
+Jeder Verkehrsteilnehmer muss bei der Annäherung an einen Bahnübergang und bei dessen Überquerung besondere Vorsicht walten lassen. Insbesondere:
 
 - a) muss jeder Fahrzeugführer mit mässiger Geschwindigkeit fahren;
 - b) darf unbeschadet der Verpflichtung, das durch ein Verkehrslichtzeichen oder ein akustisches Zeichen gegebene Haltgebot zu befolgen, sich kein Verkehrsteilnehmer auf einen Bahnübergang begeben, dessen Schranken oder Halbschranken geschlossen sind oder sich senken oder dessen Halbschranken sich heben;
@@ -403,7 +407,7 @@ Jeder Verkehrsteilnehmer muss bei der Annäherung an einen Bahnübergang und bei
 - a) dürfen Fussgänger, die sperrige Gegenstände schieben oder tragen, die Fahrbahn benutzen, wenn die Benutzung des Gehweges oder des Seitenstreifens andere Fussgänger erheblich behindern würde;
 - b) dürfen Fussgängergruppen, die von einer Aufsichtsperson geführt werden oder einen Umzug bilden, auf der Fahrbahn gehen.
 
-...[^57]
+…[^57]
 
 <sup>3.</sup> Wenn es nicht möglich ist, Gehwege oder Seitenstreifen benutzen, oder wenn solche fehlen, dürfen die Fussgänger auf der Fahrbahn gehen; wenn ein Radweg vorhanden ist und die Verkehrsdichte es ihnen erlaubt, dürfen sie auf dem Radweg gehen, aber ohne den Verkehr der Radfahrer und der Führer von Motorfahrrädern zu behindern.
 
@@ -437,7 +441,7 @@ Jeder Verkehrsteilnehmer muss bei der Annäherung an einen Bahnübergang und bei
 
 <sup>4.</sup> Fahrzeugführer, die auf der der Verkehrsrichtung entsprechenden Seite an einer als solche gekennzeichneten Haltestelle an einem öffentlichen Verkehrsmittel vorbeifahren wollen, müssen ihre Geschwindigkeit vermindern und nötigenfalls anhalten, um den Fahrgästen das Ein‑ und Aussteigen zu ermöglichen.
 
-...[^63]
+…[^63]
 
 ###### Art. 22 Verkehrsinseln auf der Fahrbahn
 
@@ -459,7 +463,7 @@ Unbeschadet des Artikels 10 darf jeder Führer Verkehrsinseln, Pfosten und ander
 - 3. a)[^67] Jedes Halten und Parken eines Fahrzeugs auf der Fahrbahn ist verboten
   - i) auf Fussgängerüberwegen, auf Radfahrüberwegen und auf Bahnübergängen;
   - ii) auf den Schienen von Strassenbahnen oder Eisenbahnen auf der Strasse oder so dicht an den Schienen, dass der Verkehr dieser Schienenbahnen oder Eisenbahnen behindert werden könnte, sowie, vorbehaltlich der Möglichkeit für die Vertragsparteien oder ihre Teilgebiete, gegenteilige Bestimmungen zu erlassen, auf Gehwegen und Radwegen;
-- [tab] ...[^68]
+- [tab] …[^68]
 - b) Jedes Halten und Parken eines Fahrzeuges ist an allen Stellen verboten, wo es eine Gefahr bilden könnte, insbesondere
   - i) unter Überführungen oder in Tunneln ausser an besonders gekennzeichneten Stellen;
   - ii) auf der Fahrbahn in der Nähe der Scheitelpunkte von Kuppen sowie in Kurven, wenn die Sicht zur völlig sicheren Vorbeifahrt an dem Fahrzeug unter Berücksichtigung der Geschwindigkeit der Fahrzeuge auf dem betreffenden Strassenabschnitt unzureichend ist;
@@ -472,7 +476,7 @@ Unbeschadet des Artikels 10 darf jeder Führer Verkehrsinseln, Pfosten und ander
   - ii) vor Grundstückseinfahrten;
   - iii) an jeder Stelle, wo das parkende Fahrzeug den Zugang zu einem anderen ordnungsgemäss parkenden Fahrzeug oder das Herausfahren eines solchen Fahrzeugs verhindern würde;
   - iv) auf der mittleren Fahrbahn der Strassen mit drei Fahrbahnen und ausserhalb von Ortschaften auf den Fahrbahnen der Strassen, die durch ein geeignetes Zeichen als Vorfahrtstrassen gekennzeichnet sind;
-  - v) ...[^72]
+  - v) …[^72]
 
 <sup>4.</sup> Ein Führer darf sein Fahrzeug oder seine Tiere nicht verlassen, ohne alle zweckdienlichen Vorkehrungen getroffen zu haben, um jeden Unfall, und sofern es sich um ein Kraftfahrzeug (Art. 1 Bst. p) handelt, dessen unerlaubte Verwendung zu verhüten.
 
@@ -483,7 +487,7 @@ Unbeschadet des Artikels 10 darf jeder Führer Verkehrsinseln, Pfosten und ander
 
 6.[^74] Nichts in diesem Artikel ist so auszulegen, als hindere es die Vertragsparteien oder ihre Teilgebiete, andere Park- und Haltbestimmungen oder gesonderte Park- und Haltebestimmungen für Fahrräder und Motorfahrräder zu erlassen.
 
-...[^75]
+…[^75]
 
 ###### Art. 24 Öffnen der Fahrzeugtüren
 
@@ -498,13 +502,13 @@ Es ist verboten, die Tür eines Fahrzeugs zu öffnen, sie offenzulassen oder aus
   - i) mit ihren Fahrzeugen anderswo als auf den gekennzeichneten Parkplätzen zu halten oder zu parken; der Führer eines liegen gebliebenen Fahrzeugs muss sich bemühen, sein Fahrzeug von der Fahrbahn und auch von dem befestigten Seitenstreifen zu entfernen, und, wenn er dies nicht tun kann, sofort das Fahrzeug in ausreichender Entfernung zu kennzeichnen, um herankommende Führer rechtzeitig zu warnen;
   - ii) zu wenden, rückwärts zu fahren oder den Mittelstreifen einschliesslich der die beiden Fahrbahnen verbindenden Überfahrten zu benutzen.
 
-...[^77]
+…[^77]
 
 2.[^78] Bei der Einfahrt in eine Autobahn müssen die Führer den auf der Autobahn verkehrenden Fahrzeugen die Vorfahrt gewähren. Wenn ein Beschleunigungsstreifen vorhanden ist, müssen sie diesen benutzen.
 
 <sup>3.</sup> Ein Führer, der die Autobahn verlässt, muss rechtzeitig den Fahrstreifen, der der Autobahnausfahrt entspricht, benutzen und so bald wie möglich auf den Verzögerungsstreifen fahren, wenn einer vorhanden ist.
 
-...[^79]
+…[^79]
 
 4.[^80] Hinsichtlich der Anwendung der Absätze 1, 2 und 3 sind den Autobahnen die anderen dem Verkehr mit Kraftfahrzeugen vorbehaltenen Strassen gleichgestellt, die als solche ordnungsmässig gekennzeichnet sind und zu denen von den angrenzenden Grundstücken aus keine Zufahrt besteht.
 
@@ -518,7 +522,7 @@ Den Fahrzeugführern ist verboten:
 
 - a) rückwärts zu fahren;
 - b) zu wenden;
-- c) ...[^82]
+- c) …[^82]
 
 <sup>2.</sup> Selbst wenn der Tunnel beleuchtet ist, muss jeder Führer sein Fern‑ oder Abblendlicht einschalten.
 
@@ -542,7 +546,7 @@ Den Fahrzeugführern ist verboten:
 
 4.[^86] [^87] Die Vertragsparteien oder ihre Teilgebiete können den Radfahrern verbieten, wenn ein Radstreifen oder ein Radweg vorhanden ist, den übrigen Teil der Fahrbahn zu benutzen. Im selben Falle können sie den Führern von Motorfahrrädern erlauben, den Radstreifen oder den Radweg zu benutzen und, wenn sie es für zweckmässig halten, ihnen verbieten, den übrigen Teil der Fahrbahn zu benutzen. Die innerstaatlichen Rechtsvorschriften sehen vor, unter welchen Umständen andere Verkehrsteilnehmer Radstreifen oder den Radwege benutzen oder queren dürfen, wobei zu keiner Zeit die Sicherheit der Radfahrer beeinträchtigt werden darf.
 
-...[^88]
+…[^88]
 
 ## Art. 27<sup>bis</sup>−27<sup>quater</sup>[^89]
 
@@ -565,7 +569,7 @@ Akustische Warnzeichen dürfen nicht länger als nötig dauern.
 
 2.[^91] Die Vertragsparteien oder ihre Teilgebiete können von diesem Kapitel abweichende besondere Verkehrsvorschriften für Schienenfahrzeuge auf der Strasse sowie darüber erlassen, wie ihnen auszuweichen ist und wie sie zu überholen sind. Die Vertragsparteien oder ihre Teilgebiete können jedoch keine Vorschriften erlassen, die den in Artikel 18 Absatz 7 enthaltenen zuwiderlaufen.
 
-...[^92]
+…[^92]
 
 ###### Art. 30 Ladung der Fahrzeuge
 
@@ -599,7 +603,7 @@ Die Zahl der Fahrgäste oder die Art und Weise ihrer Beförderung dürfen weder 
 - b) sich bemühen, die Sicherheit des Verkehrs an der Unfallstelle zu gewährleisten und, wenn durch den Unfall eine Person getötet oder schwer verletzt wurde, eine Veränderung des Zustandes an der Unfallstelle und die Beseitigung von Spuren, die zur Feststellung der Verantwortlichkeit nützlich sein können, zu vermeiden, sofern dies die Verkehrssicherheit nicht beeinträchtigt;
 - c) auf Verlangen anderer am Unfall beteiligter Personen ihnen die zur Feststellung seiner Person erforderlichen Angaben machen;
 - d) wenn durch den Unfall eine Person verletzt oder getötet wurde, die Polizei benachrichtigen und bis zu ihrem Eintreffen an Ort und Stelle bleiben oder dorthin zurückkehren und die Ankunft der Polizei abwarten, sofern diese ihm nicht erlaubt hat, die Unfallstelle zu verlassen oder er dem Verletzten Hilfe leisten oder selbst behandelt werden muss.
-- [tab] ...[^95]
+- [tab] …[^95]
 
 <sup>2.</sup> Die Vertragsparteien oder ihre Teilgebiete können in ihren innerstaatlichen Rechtsvorschriften davon absehen, Absatz 1 Buchstabe d anzuwenden, wenn keine schwere Verletzung verursacht wurde und keiner der am Unfall Beteiligten die Benachrichtigung der Polizei verlangt.
 
@@ -793,7 +797,7 @@ Jedes Kraftfahrzeug (Art. 1 Bst. p) und jeder Anhänger im internationalen Verke
 - a) nationale Führerscheine anzuerkennen, die im Hoheitsgebiet einer anderen Vertragspartei für Personen ausgestellt worden sind, die zum Zeitpunkt dieser Ausstellung ihren ordentlichen Wohnsitz in ihrem Hoheitsgebiet hatten oder deren ordentlicher Wohnsitz seit dieser Ausstellung in ihr Hoheitsgebiet verlegt worden ist;
 - b) nationale Führerscheine anzuerkennen, die für Personen ausgestellt worden sind, die zum Zeitpunkt der Ausstellung ihren ordentlichen Wohnsitz nicht im Hoheitsgebiet hatten, in dem der Führerschein ausgestellt wurde oder deren Wohnsitz seit dieser Ausstellung in ein anderes Hoheitsgebiet verlegt worden ist.
 
-<sup>7.</sup> ...[^120]
+<sup>7.</sup> …[^120]
 
 ###### Art. 42 Vorübergehende Aufhebung der Geltung der Führerscheine
 
@@ -825,7 +829,7 @@ Fahrräder ohne Motor im internationalen Verkehr müssen:
 - a) eine wirksame Bremse haben;
 - b) mit einer Klingel versehen sein, die auf ausreichende Entfernung zu hören ist, und dürfen keine andere akustische Warnvorrichtung haben;
 - c) mit einer roten Rückstrahlvorrichtung nach hinten und mit Vorrichtungen versehen sein, die es ermöglichen, ein weisses oder hellgelbes Licht nach vorn und ein rotes Licht nach hinten zu zeigen.
-- [tab] ...[^122]
+- [tab] …[^122]
 
 <sup>2.</sup>
 
@@ -836,7 +840,7 @@ Im Hoheitsgebiet der Vertragsparteien, die nicht nach Artikel 54 Absatz 2 eine E
 - c) mit einem wirksamen Auspuffschalldämpfer versehen sein;
 - d)[^123] mit Vorrichtungen versehen sein, die es ermöglichen, ein weisses oder hellgelbes Licht nach vom und ein rotes Licht nach hinten zu zeigen, sowie hinten einen roten Rückstrahler haben;
 - e) das in Anhang 4 bestimmte Erkennungsmerkmal tragen.
-- [tab] ...[^124]
+- [tab] …[^124]
 
 <sup>3.</sup> Im Hoheitsgebiet der Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen, müssen die Motorfahrräder für die Zulassung zum internationalen Verkehr den Bestimmungen genügen, die in Anhang 5 für die Krafträder festgelegt sind.
 
@@ -975,7 +979,7 @@ Anhang 1
 
 7. Die Vertragsparteien können die Zulassung von Kraftfahrzeugen (Art. 1 Bst. p), deren höchste zulässige Gesamtmasse 3500 kg (7700 Pfund) übersteigt, zum internationalen Verkehr auf bestimmten schwierigen Strassen oder in bestimmten Gegenden ihres Hoheitsgebietes mit schwierigem Gelände davon abhängig machen, dass diese den durch ihre innerstaatlichen Rechtsvorschriften für die Zulassung der von ihnen zugelassenen Fahrzeugen der gleichen höchsten zulässigen Gesamtmasse zum Verkehr auf diesen Strassen oder in diesen Gegenden bestimmten Sondervorschriften entsprechen.
 
-7<sup>bis</sup>. ...[^127]
+7<sup>bis</sup>. …[^127]
 
 8. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Kraftfahrzeuge (Art. 1 Bst. p) zum internationalen Verkehr zuzulassen, die mit Scheinwerfern für asymmetrisches Abblendlicht versehen sind, wenn deren Einstellung nicht der Verkehrsrichtung in ihrem Lande entspricht.
 
@@ -1145,7 +1149,7 @@ Beleuchtungs‑ und lichttechnische Einrichtungen für Fahrzeuge
 
 20. Die in diesem Kapitel angeführten Farben des Lichtes müssen soweit wie möglich den in der Anlage dieses Anhangs angeführten Begriffsbestimmungen entsprechen.
 
-21. Jedes Kraftfahrzeug (Art. 1 Bst. p), das auf ebener Strasse eine Geschwindigkeit von 40 km (25 Meilen) in der Stunde überschreiten kann – ausgenommen Krafträder – muss vom eine gerade Zahl von Scheinwerfern für weisses oder hellgelbes Fernlicht haben, die nachts bei klarem Wetter die Strasse ... wirksam beleuchten können. Die äusseren Ränder der Lichtaustrittsflächen der Scheinwerfer für Fernlicht dürfen in keinem Falle näher der breitesten Stelle des Fahrzeugumrisses liegen als die äusseren Ränder der Lichtaustrittsflächen der Scheinwerfer für Abblendlicht.
+21. Jedes Kraftfahrzeug (Art. 1 Bst. p), das auf ebener Strasse eine Geschwindigkeit von 40 km (25 Meilen) in der Stunde überschreiten kann – ausgenommen Krafträder – muss vom eine gerade Zahl von Scheinwerfern für weisses oder hellgelbes Fernlicht haben, die nachts bei klarem Wetter die Strasse … wirksam beleuchten können. Die äusseren Ränder der Lichtaustrittsflächen der Scheinwerfer für Fernlicht dürfen in keinem Falle näher der breitesten Stelle des Fahrzeugumrisses liegen als die äusseren Ränder der Lichtaustrittsflächen der Scheinwerfer für Abblendlicht.
 
 22. Jedes Kraftfahrzeug, das auf ebener Strasse eine Geschwindigkeit von 10 km (6 Meilen) in der Stunde überschreiten kann – ausgenommen Krafträder – muss vorn eine gerade Zahl von Scheinwerfern für weisses oder hellgelbes Abblendlicht haben, die nachts bei klarem Wetter die Strasse vor dem Fahrzeug wirksam beleuchten können. Ein Kraftfahrzeug muss so ausgerüstet sein, dass nicht mehr als zwei Scheinwerfer für Abblendlicht gleichzeitig eingeschaltet werden können. Die Scheinwerfer für Abblendlicht müssen so eingestellt sein, dass sie der Begriffsbestimmung in Absatz 19 entsprechen.
 
@@ -1166,7 +1170,7 @@ Das gilt jedoch nicht für Scheinwerfer für Fern‑ oder für Abblendlicht, wen
 
 28. Jeder Anhänger muss hinten mindestens zwei rote Rückstrahler haben. Diese Rückstrahler müssen die Form eines gleichseitigen Dreiecks haben, von dem eine Spitze nach oben zeigt und eine Seite waagerecht liegt; im Dreieck darf keine Beleuchtungseinrichtung sein. Diese Rückstrahler müssen den Sichtbarkeitsbestimmungen nach Absatz 27 genügen. Jedoch brauchen Anhänger, deren Gesamtbreite 0,80 m nicht übersteigt, nur einen Rückstrahler zu haben, wenn sie mit einem zweirädrigen Kraftrad ohne Beiwagen verbunden sind.
 
-29. Jeder Anhänger muss vorn zwei weisse, nicht dreieckige Rückstrahler haben. Diese Rückstrahler müssen den ... Sichtbarkeitsbestimmungen nach Absatz 27 genügen.
+29. Jeder Anhänger muss vorn zwei weisse, nicht dreieckige Rückstrahler haben. Diese Rückstrahler müssen den … Sichtbarkeitsbestimmungen nach Absatz 27 genügen.
 
 30. Anhänger, deren Breite 1,60 m übersteigt, müssen vorn zwei Begrenzungsleuchten haben. Diese müssen möglichst nahe am Seitenrand des Anhängers angebracht sein.
 
@@ -1176,9 +1180,9 @@ Das gilt jedoch nicht für Scheinwerfer für Fern‑ oder für Abblendlicht, wen
 
 - a) muss jedes zweirädrige Kraftrad mit oder ohne Beiwagen einen oder zwei Scheinwerfer für Abblendlicht haben, die den Farb- und Sichtbarkeitsbestimmungen nach Absatz 22 genügen;
 - b) muss jedes zweirädrige Kraftrad mit oder ohne Beiwagen, das auf ebener Strasse eine Geschwindigkeit von 40 km (25 Meilen) in der Stunde überschreiten kann, zusätzlich zum Scheinwerfer für Abblendlicht mindestens einen Scheinwerfer für Fernlicht haben, das den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 21 genügt. Haben solche Krafträder mehr als einen Scheinwerfer für Fernlicht, so müssen diese so nahe wie möglich beieinander liegen;
-- c) ...
+- c) …
 
-33. Jedes zweirädrige Kraftrad ohne Beiwagen darf vorn eine oder zwei Begrenzungsleuchten haben, deren Licht den Farb‑ und Sicherheitsbestimmungen nach Absatz 23 genügt. Haben solche Krafträder zwei Begrenzungsleuchten, so müssen diese so nahe wie möglich beieinander liegen. ...
+33. Jedes zweirädrige Kraftrad ohne Beiwagen darf vorn eine oder zwei Begrenzungsleuchten haben, deren Licht den Farb‑ und Sicherheitsbestimmungen nach Absatz 23 genügt. Haben solche Krafträder zwei Begrenzungsleuchten, so müssen diese so nahe wie möglich beieinander liegen. …
 
 34. Jedes zweirädrige Kraftrad ohne Beiwagen muss hinten eine Schlussleuchte haben, deren Licht den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 24 Buchstabe a genügt.
 
@@ -1186,7 +1190,7 @@ Das gilt jedoch nicht für Scheinwerfer für Fern‑ oder für Abblendlicht, wen
 
 36. Vorbehaltlich des Rechts der Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen, die zweirädrigen Motorfahrräder mit oder ohne Beiwagen von dieser Vorschrift zu befreien, muss jedes zweirädrige Kraftrad mit oder ohne Beiwagen eine Bremsleuchte haben, die den Bestimmungen nach Absatz 31 genügt.
 
-37. Unbeschadet der Bestimmungen über die Beleuchtungseinrichtungen und Rückstrahler für Krafträder ohne Beiwagen muss jeder mit einem zweirädrigen Kraftrad verbundene Beiwagen vorn eine Begrenzungsleuchte haben, deren Licht den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 23 genügt, und hinten eine Schlussleuchte, deren Licht den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 24 Buchstabe a genügt, sowie einen Rückstrahler, der den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 27 genügt. Die elektrische Schaltung muss so sein, dass die Begrenzungsleuchte und die Schlussleuchte des Kraftrades gleichzeitig eingeschaltet sind. ...
+37. Unbeschadet der Bestimmungen über die Beleuchtungseinrichtungen und Rückstrahler für Krafträder ohne Beiwagen muss jeder mit einem zweirädrigen Kraftrad verbundene Beiwagen vorn eine Begrenzungsleuchte haben, deren Licht den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 23 genügt, und hinten eine Schlussleuchte, deren Licht den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 24 Buchstabe a genügt, sowie einen Rückstrahler, der den Farb‑ und Sichtbarkeitsbestimmungen nach Absatz 27 genügt. Die elektrische Schaltung muss so sein, dass die Begrenzungsleuchte und die Schlussleuchte des Kraftrades gleichzeitig eingeschaltet sind. …
 
 38. Kraftfahrzeuge (Art. 1 Bst. p) mit drei symmetrisch zur Längsmittelebene des Fahrzeugs angeordneten Rädern, die nach Artikel 1 Buchstaben den Krafträdern gleichgestellt sind, müssen die in den Absätzen 21, 22, 23, 24 Buchstabe a, 27 und 31 vorgeschriebenen Einrichtungen haben. Jedoch genügen bei einem Elektrofahrzeug, dessen Breite 1,30 m nicht übersteigt und dessen Geschwindigkeit 40 km (25 Meilen) in der Stunde nicht überschreitet, ein einziger Scheinwerfer für Fernlicht und ein einziger Scheinwerfer für Abblendlicht.
 
@@ -1198,7 +1202,7 @@ Das gilt jedoch nicht für Scheinwerfer für Fern‑ oder für Abblendlicht, wen
 
 42. Keine Beleuchtungseinrichtung, ausgenommen Blinkleuchten und Warnleuchten, darf ein Blink‑ oder Rundumlicht ausstrahlen. Die Seitenbegrenzungsleuchten können zusammen mit den Begrenzungsleuchten aufblinken.
 
-42<sup>bi</sup><sup>s</sup>. Die Warnleuchten müssen ein Blink‑ oder Rundumlicht ausstrahlen; die Farbe des ausgestrahlten Lichts muss den Bestimmungen nach Artikel 32 Absatz 14 genügen.
+42<sup>bis</sup>. Die Warnleuchten müssen ein Blink‑ oder Rundumlicht ausstrahlen; die Farbe des ausgestrahlten Lichts muss den Bestimmungen nach Artikel 32 Absatz 14 genügen.
 
 42<sup>ter</sup>. Jedes Kraftfahrzeug, ausgenommen Krafträder, und jeder Anhänger muss eine Warnblinkanlage haben.
 
@@ -1235,7 +1239,7 @@ Das gilt jedoch nicht für Scheinwerfer für Fern‑ oder für Abblendlicht, wen
 
 ### Scheibenwischer
 
-49. Jedes Kraftfahrzeug (Art. 1 Bst. p) mit so grossen und so gestalteten Windschutzscheiben, dass der Führer ... die Strasse nur durch die durchsichtigen Teile dieser Scheibe nach vorn überblicken kann, muss mindestens einen wirksamen und widerstandsfähigen, an geeigneter Stelle angebrachten Scheibenwischer haben, der keine dauernde Bedienung durch den Führer erfordert.
+49. Jedes Kraftfahrzeug (Art. 1 Bst. p) mit so grossen und so gestalteten Windschutzscheiben, dass der Führer … die Strasse nur durch die durchsichtigen Teile dieser Scheibe nach vorn überblicken kann, muss mindestens einen wirksamen und widerstandsfähigen, an geeigneter Stelle angebrachten Scheibenwischer haben, der keine dauernde Bedienung durch den Führer erfordert.
 
 ### Scheibenwaschanlage
 
@@ -1476,7 +1480,7 @@ Anhang 7
 |  | Geburtsdatum |  | 4. |  |  |
 |  | Ordentlicher Wohnsitz<sup>2)</sup> | <br> | <br>5. |  |  |
 |  | FAHRZEUGKLASSEN UND UNTERKLASSEN, FÜR DIE DER FÜHRERSCHEIN GILT, MIT DEN ENTSPRECHENDEN BEZEICHNUNGEN |  |  |  |  |
-|  | **Bezeichnung der Fahrzeu****g****-<br>klasse / Piktogramm** | **Bezeichnung der Unte****r****klasse / Pikt****o****gramm** |  |  |  |
+|  | **Bezeichnung der Fahrzeug-****<br>klasse / Piktogramm** | **Bezeichnung der Unterklasse / Piktogramm** |  |  |  |
 |  | **A** | [Bild] | **A1** | [Bild] |  |
 |  | **B** | [Bild] | **B1** | [Bild] |  |
 |  | **C** | [Bild] | **C1** | [Bild] |  |
@@ -1488,7 +1492,7 @@ Anhang 7
 
 - <sup>1)</sup> Der Geburtsort kann durch andere in den innerstaatlichen Rechtsvorschriften festgelegte Eintragungen ersetzt werden.
 - <sup>2)</sup> Auszufüllen, wenn die innerstaatlichen Rechtsvorschriften dies verlangen
-- <sup>3)</sup> Z.B. «Muss Brille tragen», «Nur gültig für das Führen von Fahrzeug Nr. ...», «Vorbehaltlich der Ausrüstung des Fahrzeugs für das Führen durch einen Beinamputierten».
+- <sup>3)</sup> Z.B. «Muss Brille tragen», «Nur gültig für das Führen von Fahrzeug Nr. …», «Vorbehaltlich der Ausrüstung des Fahrzeugs für das Führen durch einen Beinamputierten».
 
 Muster 3
 
@@ -1515,11 +1519,13 @@ Muster 3
 - <sup>5)</sup> Name des Staates.
 - <sup>6)</sup> Siegel oder Stempel der Behörde, welche den Führerschein für ihr Hoheitsgebiet als ungültig erklärt hat. Falls die auf dieser Seite für die Ungültigkeitserklärungen<br> vorgesehenen Felder nicht ausreichen, können weitere Ungültigkeitserklärungen auf der Rückseite eingetragen werden.
 
-Geltungsbereich am 15. Juli 2022
+Geltungsbereich am 2. Oktober 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Ägypten | 15. Dezember | 2023 B | 15. Dezember | 2024 |
 | Albanien | 29. Juni | 2000 B | 29. Juni | 2001 |
+| Andorra | 25. September | 2024 B | 25. September | 2025 |
 | Armenien | 8. Februar | 2005 B | 8. Februar | 2006 |
 | Aserbaidschan | 3. Juli | 2002 B | 3. Juli | 2003 |
 | Äthiopien | 25. August | 2021 B | 25. August | 2022 |
@@ -1534,6 +1540,7 @@ Geltungsbereich am 15. Juli 2022
 | Côte d’Ivoire* | 24. Juli | 1985 B | 24. Juli | 1986 |
 | Dänemark* <sup>a</sup> | 3. November | 1986 | 3. November | 1987 |
 | Deutschland* | 3. August | 1978 | 3. August | 1979 |
+| El Salvador* | 27. August | 2024 B | 27. August | 2025 |
 | Estland* | 24. August | 1992 B | 24. August | 1993 |
 | Finnland* | 1. April | 1985 | 1. April | 1986 |
 | Frankreich | 9. Dezember | 1971 | 21. Mai | 1977 |
@@ -1560,6 +1567,7 @@ Geltungsbereich am 15. Juli 2022
 | Liechtenstein* | 2. März | 2020 B | 2. März | 2021 |
 | Litauen* | 20. November | 1991 B | 20. November | 1992 |
 | Luxemburg | 25. November | 1975 | 21. Mai | 1977 |
+| Malediven | 9. Januar | 2023 B | 9. Januar | 2024 |
 | Marokko* | 29. Dezember | 1982 B | 29. Dezember | 1983 |
 | Moldau | 26. Mai | 1993 B | 26. Mai | 1994 |
 | Monaco* | 6. Juni | 1978 B | 6. Juni | 1979 |
@@ -1598,6 +1606,7 @@ Geltungsbereich am 15. Juli 2022
 | Tunesien* | 5. Januar | 2004 B | 5. Januar | 2005 |
 | Türkei* | 22. Januar | 2013 B | 22. Januar | 2014 |
 | Turkmenistan | 14. Juni | 1993 B | 14. Juni | 1994 |
+| Uganda | 23. August | 2022 B | 23. August | 2023 |
 | Ukraine* | 12. Juli | 1974 | 21. Mai | 1977 |
 | Ungarn* | 16. März | 1976 | 21. Mai | 1977 |
 | Uruguay* | 8. April | 1981 B | 8. April | 1982 |
@@ -1609,7 +1618,7 @@ Geltungsbereich am 15. Juli 2022
 | Jersey* | 26. Februar | 2019 | 31. März | 2019 |
 | Vietnam* | 20. August | 2014 B | 20. August | 2015 |
 | Zentralafrikanische Republik | 3. Februar | 1988 B | 3. Februar | 1989 |
-| * Vorbehalte und Erklärungen.(Die Erklärungen aller Vertragsstaaten über das gewählte Unterscheidungszeichen der Fahrzeuge im internationalen Verkehr, gemäss Artikel 45 Absatz 4 sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.a Das Übereink. findet keine Anwendung auf die Föröer und Grönland.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.(Die Erklärungen aller Vertragsstaaten über das gewählte Unterscheidungszeichen der Fahrzeuge im internationalen Verkehr, gemäss Artikel 45 Absatz 4 sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. findet keine Anwendung auf die Föröer und Grönland.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -1617,7 +1626,7 @@ Vorbehalte und Erklärungen
 
 Vorbehalte
 
-...[^129]
+…[^129]
 
 Zu Artikel 18 Absatz 3
 
@@ -1637,7 +1646,11 @@ Unterscheidungszeichen der Fahrzeuge im internationalen Verkehr
 
 (Art. 45 Abs. 4)
 
+Ägypten EG
+
 Albanien AL
+
+Andorra AND
 
 Armenien AM
 
