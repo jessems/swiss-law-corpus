@@ -4,8 +4,8 @@ sr: "0.458"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/982_982_982"
 title: "Europäisches Übereinkommen vom 10. Mai 1979 über den Schutz von Schlachttieren"
 lang: "de"
-version: "2012-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20120809/de/xml/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20120809-de-xml-2.xml"
+version: "2024-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20241002/de/xml/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20241002-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1994** 982; BBl **1992** V 1003
 
-Übersetzung*[^1]*
+Übersetzung
 
 Europäisches Übereinkommen <br>über den Schutz von Schlachttieren
 
-Abgeschlossen in Strassburg am 10. Mai 1979 <br>Von der Bundesversammlung genehmigt am 17. Juni 1993[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993 <br>Inkrafttreten für die Schweiz am 4. Mai 1994
+Abgeschlossen in Strassburg am 10. Mai 1979 <br>Von der Bundesversammlung genehmigt am 17. Juni 1993[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993 <br>Inkrafttreten für die Schweiz am 4. Mai 1994
 
-(Stand am 9. August 2012)
+(Stand am 2. Oktober 2024)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
 
@@ -67,7 +67,7 @@ sind wie folgt übereingekommen:
 
 <sup>2.</sup> Das mit dem Verbringen und der Unterbringung der Tiere betraute Personal muss die erforderlichen Kenntnisse und Fähigkeiten besitzen und die Anforderungen dieses Übereinkommens beachten.
 
-# Abschnitt I Verbringen der Tiere innerhalb der Schlachtanlagen
+## Abschnitt I Verbringen der Tiere innerhalb der Schlachtanlagen
 
 ###### Art. 4
 
@@ -95,7 +95,7 @@ sind wie folgt übereingekommen:
 
 <sup>2.</sup> Tiere, die nicht unmittelbar nach ihrer Ankunft geschlachtet werden, sind unterzubringen.
 
-# Abschnitt II Unterbringung der Tiere
+## Abschnitt II Unterbringung der Tiere
 
 ###### Art. 7
 
@@ -115,7 +115,7 @@ sind wie folgt übereingekommen:
 
 <sup>8.</sup> Wenn die klimatischen Verhältnisse – z.B. hohe Luftfeuchte, niedrige Temperaturen – es erfordern, sind die Tiere in gut belüfteten Ställen unterzubringen. Diese sind während der Fütterung ausreichend zu beleuchten.
 
-# Abschnitt III Pflege der Tiere
+## Abschnitt III Pflege der Tiere
 
 ###### Art. 8
 
@@ -131,7 +131,7 @@ sind wie folgt übereingekommen:
 
 <sup>2.</sup> Kranke, geschwächte oder verletzte Tiere sind sofort zu schlachten. Ist dies nicht möglich, so sind sie abzusondern, um sie so bald wie möglich zu schlachten.
 
-# Abschnitt IV Sonstige Bestimmungen
+## Abschnitt IV Sonstige Bestimmungen
 
 ###### Art. 10
 
@@ -177,7 +177,9 @@ Für Einhufer, Wiederkäuer und Schweine sind nur folgende Betäubungsverfahren 
 
 ###### Art. 17
 
-<sup>1.</sup> Jede Vertragspartei kann Ausnahmen von den Bestimmungen über das vorherige Betäuben zulassen für
+<sup>1.</sup>
+
+Jede Vertragspartei kann Ausnahmen von den Bestimmungen über das vorherige Betäuben zulassen für:
 
 - – rituelles Schlachten;
 - – Notschlachten, wenn ein Betäuben nicht möglich ist;
@@ -243,13 +245,13 @@ Geschehen zu Strassburg am 10. Mai 1979 in englischer und französischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. August 2012
+Geltungsbereich am 2. Oktober 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Bosnien und Herzegowina | 29. Dezember | 1994 B | 30. Juni | 1995 |
 | Bulgarien | 20. Juli | 2004 | 21. Januar | 2005 |
-| Dänemark<sup>a</sup> | 23. Februar | 1981 | 11. Juni | 1982 |
+| Dänemark <sup>a</sup> | 23. Februar | 1981 | 11. Juni | 1982 |
 | Deutschland | 24. Februar | 1984 | 25. August | 1984 |
 | Estland | 16. Mai | 2008 | 17. November | 2008 |
 | Finnland | 2. Dezember | 1991 | 3. Juni | 1992 |
@@ -260,13 +262,13 @@ Geltungsbereich am 9. August 2012
 | Lettland | 6. März | 2008 | 7. September | 2008 |
 | Litauen | 2. März | 2004 | 3. September | 2004 |
 | Luxemburg | 24. Juli | 1980 | 11. Juni | 1982 |
-| Mazedonien | 30. März | 1994 B | 1. Oktober | 1994 |
 | Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Niederlande | 27. Juni | 1986 | 28. Dezember | 1986 |
 | Aruba | 27. Juni | 1986 | 28. Dezember | 1986 |
 | Curaçao | 27. Juni | 1986 | 28. Dezember | 1986 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 27. Juni | 1986 | 28. Dezember | 1986 |
 | Sint Maarten | 27. Juni | 1986 | 28. Dezember | 1986 |
+| Nordmazedonien | 30. März | 1994 B | 1. Oktober | 1994 |
 | Norwegen | 12. Mai | 1982 | 13. November | 1982 |
 | Polen | 3. April | 2008 | 4. Oktober | 2008 |
 | Portugal | 3. November | 1981 | 11. Juni | 1982 |
@@ -275,8 +277,8 @@ Geltungsbereich am 9. August 2012
 | Serbien | 28. Februar | 2001 B | 29. August | 2001 |
 | Slowenien | 20. Oktober | 1992 B | 21. April | 1993 |
 | Tschechische Republik | 20. März | 2003 | 21. September | 2003 |
+| Ungarn | 18. Februar | 2021 | 19. August | 2021 |
 | Zypern | 23. Juni | 2005 | 24. Dezember | 2005 |
-| <sup>a</sup> | Das Übereinkommen gilt weder für Grönland noch für die Färöer-Inseln. |  |  |  |
+| <sup>a</sup> Das Übereinkommen gilt weder für Grönland noch für die Färöer-Inseln. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 17. Juni 1993 (AS 1994 918)
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 17. Juni 1993 (AS 1994 918)

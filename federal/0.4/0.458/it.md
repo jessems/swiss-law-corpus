@@ -4,22 +4,22 @@ sr: "0.458"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/982_982_982"
 title: "Convenzione europea del 10 maggio 1979 sulla protezione degli animali da macello"
 lang: "it"
-version: "2012-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20120809/it/xml/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20120809-it-xml-2.xml"
+version: "2024-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20241002/it/xml/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20241002-it-xml-4.xml"
 format: "akn"
 ---
 
 0.458
 
-RU **1994** 982; FF **1992** V 778
+<sup></sup>RU **1994** 982; FF **1992** V 778
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione europea<br>sulla protezione degli animali da macello
 
-Conclusa a Strasburgo il 10 maggio 1979<br>Approvata dall’Assemblea federale il 17 giugno 1993[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993<br>Entrata in vigore per la Svizzera il 4 maggio 1994
+Conclusa a Strasburgo il 10 maggio 1979<br>Approvata dall’Assemblea federale il 17 giugno 1993[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993<br>Entrata in vigore per la Svizzera il 4 maggio 1994
 
-(Stato 9 agosto 2012)
+(Stato 2 ottobre 2024)
 
 Gli Stati Membri del Consiglio d’Europa, firmatari della presente Convenzione,
 
@@ -247,7 +247,7 @@ Fatto a Strasburgo il 10 agosto 1979, in francese ed inglese, i due testi facent
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 agosto 2012
+Campo d’applicazione il 2 ottobre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -256,7 +256,7 @@ Campo d’applicazione il 9 agosto 2012
 | Ceca, Repubblica | 20 marzo | 2003 | 21 settembre | 2003 |
 | Cipro | 23 giugno | 2005 | 24 dicembre | 2005 |
 | Croazia | 14 settembre | 1994 A | 15 marzo | 1995 |
-| Danimarca<sup>a</sup> | 23 febbraio | 1981 | 11 giugno | 1982 |
+| Danimarca <sup>a</sup> | 23 febbraio | 1981 | 11 giugno | 1982 |
 | Estonia | 16 maggio | 2008 | 17 novembre | 2008 |
 | Finlandia | 2 dicembre | 1991 | 3 giugno | 1992 |
 | Germania | 24 febbraio | 1984 | 25 agosto | 1984 |
@@ -266,7 +266,7 @@ Campo d’applicazione il 9 agosto 2012
 | Lettonia | 6 marzo | 2008 | 7 settembre | 2008 |
 | Lituania | 2 marzo | 2004 | 3 settembre | 2004 |
 | Lussemburgo | 24 luglio | 1980 | 11 giugno | 1982 |
-| Macedonia | 30 marzo | 1994 A | 1° ottobre | 1994 |
+| Macedonia del Nord | 30 marzo | 1994 A | 1° ottobre | 1994 |
 | Montenegro | 6 giugno | 2006 S | 6 giugno | 2006 |
 | Norvegia | 12 maggio | 1982 | 13 novembre | 1982 |
 | Paesi Bassi | 27 giugno | 1986 | 28 dicembre | 1986 |
@@ -280,7 +280,7 @@ Campo d’applicazione il 9 agosto 2012
 | Slovenia | 20 ottobre | 1992 A | 21 aprile | 1993 |
 | Svezia | 26 febbraio | 1982 | 27 agosto | 1982 |
 | Svizzera | 3 novembre | 1993 | 4 maggio | 1994 |
-| <sup>a</sup> | La Conv. non si applica né alla Groenlandia né alle Isole Färöer. |  |  |  |
+| Ungheria | 18 febbraio | 2021 | 19 agosto | 2021 |
+| <sup>a</sup> La Conv. non si applica né alla Groenlandia né alle Isole Färöer. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 lett. a del DF del 17 giu. 1993 (RU 1994 918).
+[^1]: Art. 1 cpv. 1 lett. a del DF del 17 giu. 1993 (RU 1994 918).
