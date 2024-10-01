@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convenzione dell'8 novembre 1968 sulla circolazione stradale (con All.)"
 lang: "it"
-version: "2022-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20220715/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20220715-it-xml-4.xml"
+version: "2024-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20241002/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20241002-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla circolazione stradale
 
 Conclusa a Vienna l’8 novembre 1968<br>Approvata dall’Assemblea federale il 15 dicembre 1978[^1]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991<br>Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 15 luglio 2022)
+(Stato 2 ottobre 2024)
 
 Le Parti contraenti,
 
@@ -49,8 +49,8 @@ Ai fini dell’applicazione delle disposizioni della presente Convenzione, i ter
 - e) il termine «carreggiata» indica la parte di strada normalmente destinata alla circolazione dei veicoli; una strada può comprendere più carreggiate nettamente separate l’una dall’altra, in particolare a mezzo di uno spartitraffico centrale o di una differenza di livello;
 - f) sulle carreggiate nelle quali sono riservate alla circolazione di determinati veicoli una corsia laterale o una pista oppure delle corsie laterali o delle piste, il termine «bordo della carreggiata» indica, per gli altri utenti della strada, il bordo della restante carreggiata;
 - g) il termine «corsia» indica una qualsiasi delle suddivisioni longitudinali, delimitate o no da segnaletica stradale orizzontale, ma aventi larghezza sufficiente per consentire lo scorrimento di una fila di autoveicoli diversi dai motocicli, nelle quali può esser suddivisa la carreggiata;
-- [tab] g<sup>bis</sup>)[^6] il termine «corsia per velocipedi» indica la parte di carreggiata riservata ai velocipedi. Una corsia per velocipedi è delimitata dalla restante carreggiata da segnaletica stradale orizzontale;
-- [tab] g<sup>ter</sup>)[^7] il termine «pista per velocipedi» indica una strada indipendente o la parte di strada riservata ai ciclisti e contrassegnata da appositi segnali stradali. Una pista per velocipedi è delimitata dalle altre strade o dalle altre parti della medesima strada da dotazioni infrastrutturali;
+- g<sup>bis</sup>)[^6] il termine «corsia per velocipedi» indica la parte di carreggiata riservata ai velocipedi. Una corsia per velocipedi è delimitata dalla restante carreggiata da segnaletica stradale orizzontale;
+- g<sup>ter</sup>)[^7] il termine «pista per velocipedi» indica una strada indipendente o la parte di strada riservata ai ciclisti e contrassegnata da appositi segnali stradali. Una pista per velocipedi è delimitata dalle altre strade o dalle altre parti della medesima strada da dotazioni infrastrutturali;
 - h) il termine «intersezione» indica ogni incrocio a livello, confluenza o biforcazione di strade, comprese le piazze formate da tali incroci, confluenze o biforcazioni;
 - i) il termine «passaggio a livello» indica ogni incrocio a livello tra una strada ed una linea ferroviaria o tranviaria a piattaforma indipendente;
 - j)
@@ -1443,13 +1443,13 @@ Allegato 7
 |  | il |  |
 |  | Numero della patente nazionale di guida <sup>3)</sup> |  |
 
-<sup>1)</sup>Nome dello Stato che ha rilasciato la patente e sigla distintiva di tale Paese, definita all’allegato 3.
+<sup>1)</sup> Nome dello Stato che ha rilasciato la patente e sigla distintiva di tale Paese, definita all’allegato 3.
 
-<sup>2)</sup>Tre anni al massimo dalla data di rilascio o fino alla data di scadenza della patente nazionale, se quest’ultima scade prima.
+<sup>2)</sup> Tre anni al massimo dalla data di rilascio o fino alla data di scadenza della patente nazionale, se quest’ultima scade prima.
 
-<sup>3)</sup>Firma dell’autorità o dell’associazione che rilascia la patente.
+<sup>3)</sup> Firma dell’autorità o dell’associazione che rilascia la patente.
 
-<sup>4)</sup>Sigillo o timbro dell’autorità o dell’associazione che rilascia la patente.
+<sup>4)</sup> Sigillo o timbro dell’autorità o dell’associazione che rilascia la patente.
 
 **Pagina modello n. 2**
 
@@ -1461,21 +1461,21 @@ Allegato 7
 |  | <sup>2)</sup> |  |
 |  | Questa patente cesserà di essere valida sul territorio di un’altra Parte contraente se il relativo titolare vi stabilisce la propria residenza abituale. |  |
 
-<sup>1)</sup>Indicare in questo spazio il nome della Parte contraente in cui il titolare ha la propria residenza abituale.
+<sup>1)</sup> Indicare in questo spazio il nome della Parte contraente in cui il titolare ha la propria residenza abituale.
 
-<sup>2)</sup>Spazio riservato a una lista facoltativa delle Parti contraenti.
+<sup>2)</sup> Spazio riservato a una lista facoltativa delle Parti contraenti.
 
 **Modello 3** (pagina di sinistra)
 
 |  | INDICAZIONI RELATIVE AL CONDUCENTE |  |  |  |  |
 |---|---|---|---|---|---|
 |  | Cognome: |  | 1. |  |  |
-|  | Nome/i o altro/i cognomi (*c**o**gnomi?*): |  | 2. |  |  |
+|  | Nome/i o altro/i cognomi (*cognomi?*): |  | 2. |  |  |
 |  | Luogo di nascita:<sup>1)</sup> |  | 3. |  |  |
 |  | Data di <br>nascita: |  | 4. |  |  |
 |  | Luogo di residenza abituale <sup>2)</sup> |  | 5. |  |  |
 | CATEGORIE E SOTTOCATEGORIE DI VEICOLI, CON I CORRISPONDENTI CODICI, PER LE QUALI È VALIDA LA PATENTE |  |  |  |  |  |
-|  | **Codice della categoria/** **Pitt****o****gramma** | **Codice della sottocategoria/ Pitt****o****gramma** |  |  |  |
+|  | **Codice della categoria/** **Pittogramma** | **Codice della sottocategoria/ Pittogramma** |  |  |  |
 |  | **A** | [Bild] | **A1** | [Bild] |  |
 |  | **B** | [Bild] | **B1** | [Bild] |  |
 |  | **C** | [Bild] | **C1** | [Bild] |  |
@@ -1485,11 +1485,11 @@ Allegato 7
 |  | **DE** | [Bild] | **D1E** | [Bild] |  |
 |  | RESTRIZIONI DI UTILIZZAZIONE<sup>3</sup><sup>)</sup> |  |  |  |  |
 
-<sup>1)</sup>Il luogo di nascita può essere sostituito con altre precisazioni stabilite dalla legislazione nazionale.
+<sup>1)</sup> Il luogo di nascita può essere sostituito con altre precisazioni stabilite dalla legislazione nazionale.
 
-<sup>2)</sup>Da compilare se richiesto dalla legislazione nazionale.
+<sup>2)</sup> Da compilare se richiesto dalla legislazione nazionale.
 
-<sup>3)</sup>Per esempio «Obbligo di lenti», «Valido soltanto per la guida del veicolo n. ...»,<br>«Con riserva che il veicolo sia adattato per la guida da parte di una persona cui è stata amputata una gamba»
+<sup>3)</sup> Per esempio «Obbligo di lenti», «Valido soltanto per la guida del veicolo n. ...»,<br>«Con riserva che il veicolo sia adattato per la guida da parte di una persona cui è stata amputata una gamba»
 
 Modello 3 (pagina di destra)
 
@@ -1510,17 +1510,18 @@ Modello 3 (pagina di destra)
 | **ESCLUSIONI:**<br>Il titolare è privato del diritto di guidare sul territorio di ...................................... <sup>5)</sup>*<br>*A................................................ | <br> fino al............................***<br>***il .................................***<br>***............................. <sup>6)</sup> |  |
 | Il titolare è privato del diritto di guidare sul territorio di ..........................................<sup>5)</sup>*<br>*A................................................ | fino al..........................*<br>*il .................................***<br>***.............................. <sup>6)</sup> |  |
 
-<sup>4)</sup>Sigillo o timbro dell’autorità o dell’associazione che rilascia la patente. Tale sigillo o timbro deve essere apposto accanto alle categorie o sottocategorie di veicoli soltanto se il titolare ha il diritto di guidare i veicoli in questione.
+<sup>4)</sup> Sigillo o timbro dell’autorità o dell’associazione che rilascia la patente. Tale sigillo o timbro deve essere apposto accanto alle categorie o sottocategorie di veicoli soltanto se il titolare ha il diritto di guidare i veicoli in questione.
 
-<sup>5)</sup>Nome dello Stato.
+<sup>5)</sup> Nome dello Stato.
 
-<sup>6)</sup>Firma e sigillo o timbro dell’autorità che ha annullato la validità della patente sul proprio territorio. Se tutti gli spazi previsti per le esclusioni su questa pagina sono già utilizzati, ogni altra esclusione dovrebbe essere scritta sul retro.
+<sup>6)</sup> Firma e sigillo o timbro dell’autorità che ha annullato la validità della patente sul proprio territorio. Se tutti gli spazi previsti per le esclusioni su questa pagina sono già utilizzati, ogni altra esclusione dovrebbe essere scritta sul retro.
 
-Campo d’applicazione il 15 luglio 2022
+Campo d’applicazione il 2 ottobre 2024
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 29 giugno | 2000 A | 29 giugno | 2001 |
+| Andorra | 25 settembre | 2024 A | 25 settembre | 2025 |
 | Arabia Saudita<sup>*</sup> | 12 maggio | 2016 A | 12 maggio | 2017 |
 | Armenia | 8 febbraio | 2005 A | 8 febbraio | 2006 |
 | Austria | 11 agosto | 1981 | 11 agosto | 1982 |
@@ -1541,6 +1542,8 @@ Campo d’applicazione il 15 luglio 2022
 | Croazia | 23 novembre | 1992 S | 8 ottobre | 1991 |
 | Cuba<sup>*</sup> | 30 settembre | 1977 A | 30 settembre | 1978 |
 | Danimarca<sup>*</sup> <sup>a</sup> | 3 novembre | 1986 | 3 novembre | 1987 |
+| Egitto | 15 dicembre | 2023 A | 15 dicembre | 2024 |
+| El Salvador<sup>*</sup> | 27 agosto | 2024 A | 27 agosto | 2025 |
 | Emirati Arabi Uniti | 10 gennaio | 2007 A | 10 gennaio | 2008 |
 | Estonia<sup>*</sup> | 24 agosto | 1992 A | 24 agosto | 1993 |
 | Etiopia | 25 agosto | 2021 A | 25 agosto | 2022 |
@@ -1567,6 +1570,7 @@ Campo d’applicazione il 15 luglio 2022
 | Lituania<sup>*</sup> | 20 novembre | 1991 A | 20 novembre | 1992 |
 | Lussemburgo | 25 novembre | 1975 | 21 maggio | 1977 |
 | Macedonia del Nord | 18 agosto | 1993 S | 17 novembre | 1991 |
+| Maldive | 9 gennaio | 2023 A | 9 gennaio | 2023 |
 | Marocco<sup>*</sup> | 29 dicembre | 1982 A | 29 dicembre | 1983 |
 | Moldova | 26 maggio | 1993 A | 26 maggio | 1994 |
 | Monaco<sup>*</sup> | 6 giugno | 1978 A | 6 giugno | 1979 |
@@ -1605,14 +1609,13 @@ Campo d’applicazione il 15 luglio 2022
 | Turchia<sup>*</sup> | 22 gennaio | 2013 A | 22 gennaio | 2014 |
 | Turkmenistan | 14 giugno | 1993 A | 14 giugno | 1994 |
 | Ucraina<sup>*</sup> | 12 luglio | 1974 | 21 maggio | 1977 |
+| Uganda | 23 agosto | 2022 A | 23 agosto | 2023 |
 | Ungheria<sup>*</sup> | 16 marzo | 1976 | 21 maggio | 1977 |
 | Uruguay<sup>*</sup> | 8 aprile | 1981 A | 8 aprile | 1982 |
 | Uzbekistan | 17 gennaio | 1995 A | 17 gennaio | 1996 |
 | Vietnam<sup>*</sup> | 20 agosto | 2014 A | 20 agosto | 2015 |
 | Zimbabwe<sup>*</sup> | 31 luglio | 1981 A | 31 luglio | 1982 |
-| * Riserve e dichiarazioni.(gli * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati parte relative al segno distintivo dei veicoli in circolazione internazionale, conformemente all’art. 45 par. 4).Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. non si applica alle Isole Faeröer, né alla Groenlandia. |  |  |  |  |
-| <sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.(gli * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati parte relative al segno distintivo dei veicoli in circolazione internazionale, conformemente all’art. 45 par. 4).Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer, né alla Groenlandia<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -1642,42 +1645,44 @@ Segni distintivi dei veicoli in circolazione internazionale
 
 | Albania | AL | Monaco | MC |
 |---|---|---|---|
-| Armenia | AM | Moldova | MD |
-| Austria | A | Mongolia | MGL |
-| Azerbaigian | AZ | Montenegro | MNE |
-| Bahrein | BRN | Myanmar | MYA |
-| Bielorussia | BY | Niger | RN |
-| Belgio | B | Norvegia | N |
-| Bosnia ed Erzegovina | BIH | Paesi Bassi | NL |
-| Brasile | BR | Pakistan | PK |
-| Bulgaria | BG | Palestina | PS |
-| Capo Verde | CV | Polonia | PL |
-| Ceca, Repubblica | CZ | Regno Unito | UK |
-| Congo (Kinshasa) | ZRE | Gibilterra | GBZ |
-| Croazia | HR | Guernesey | GBG |
-| Costa d’Avorio | CI | Jersey | GBJ |
-| Danimarca | DK | Rep. Centrafricana | RCA |
-| Estonia | EST | Romania | RO |
-| Filippine | RP | Russia | RUS |
-| Finlandia | FIN | San Marino | RSM |
-| Francia (Francia-Territori d’oltre mare) | F | Seicelle | SY |
-| Georgia | GE | Senegal | SN |
-| Germania | D | Serbia | SRB |
-| Grecia | GR | Slovacchia | SK |
-| Guyana | GUY | Slovenia | SLO |
-| Iran | IR | Sudafrica | ZA |
-| Israele | IL | Svezia | S |
-| Italia | I | Svizzera | CH |
-| Kazakistan | KZ | Tagikistan | TJ |
-| Kenya | E.A.K. | Thailandia | T |
-| Kirghizistan | KG | Tunisia | TN |
-| Kuwait | KWT | Turkmenistan | TM |
-| Lettonia | LV | Ucraina | UA |
-| Liechtenstein | FL | Ungheria | H |
-| Lituania | LT | Uruguay | ROU |
-| Lussemburgo | L | Uzbekistan | UZ |
-| Macedonia del Nord | MK | Vietnam | VN |
-| Marocco | MA | Zimbabwe | ZW |
+| Andorra | AND | Moldova | MD |
+| Armenia | AM | Mongolia | MGL |
+| Austria | A | Montenegro | MNE |
+| Azerbaigian | AZ | Myanmar | MYA |
+| Bahrein | BRN | Niger | RN |
+| Bielorussia | BY | Norvegia | N |
+| Belgio | B | Paesi Bassi | NL |
+| Bosnia ed Erzegovina | BIH | Pakistan | PK |
+| Brasile | BR | Palestina | PS |
+| Bulgaria | BG | Polonia | PL |
+| Capo Verde | CV | Regno Unito | UK |
+| Ceca, Repubblica | CZ | Gibilterra | GBZ |
+| Congo (Kinshasa) | ZRE | Guernesey | GBG |
+| Croazia | HR | Jersey | GBJ |
+| Costa d’Avorio | CI | Rep. Centrafricana | RCA |
+| Danimarca | DK | Romania | RO |
+| Egitto | EG | Russia | RUS |
+| Estonia | EST | San Marino | RSM |
+| Filippine | RP | Seicelle | SY |
+| Finlandia | FIN | Senegal | SN |
+| Francia (Francia-Territori d’oltre mare) | F | Serbia | SRB |
+| Georgia | GE | Slovacchia | SK |
+| Germania | D | Slovenia | SLO |
+| Grecia | GR | Sudafrica | ZA |
+| Guyana | GUY | Svezia | S |
+| Iran | IR | Svizzera | CH |
+| Israele | IL | Tagikistan | TJ |
+| Italia | I | Thailandia | T |
+| Kazakistan | KZ | Tunisia | TN |
+| Kenya | E.A.K. | Turkmenistan | TM |
+| Kirghizistan | KG | Ucraina | UA |
+| Kuwait | KWT | Ungheria | H |
+| Lettonia | LV | Uruguay | ROU |
+| Liechtenstein | FL | Uzbekistan | UZ |
+| Lituania | LT | Vietnam | VN |
+| Lussemburgo | L | Zimbabwe | ZW |
+| Macedonia del Nord | MK |  |  |
+| Marocco | MA |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 15 dic. 1978 (RU 1993 400).
 [^2]: Introdotta dagli emendamenti del 14 dic. 2020, in vigore dal 14 lug. 2022 (RU 2022 51).
@@ -1713,7 +1718,7 @@ Segni distintivi dei veicoli in circolazione internazionale
 [^32]: Per il par. integrativo vedi la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 9).
 [^33]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
 [^34]: Introdotto dagli emendamenti del 28 set. 2004, in vigore dal 28 mar. 2006 (RU 2007 3599).
-[^35]: Introdotto dagli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
+[^35]: Nuovo testo giusta gli emendamenti entrati in vigore per la Svizzera il 3 set. 1993 (RU 1993 3402).
 [^36]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
 [^37]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
 [^38]: Vedi anche la mod. dell’Acc. del 1° mag. 1971 completante la Conv. (RS 0.741.101, annesso, n. 10).
