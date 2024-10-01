@@ -4,30 +4,30 @@ sr: "0.458"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/982_982_982"
 title: "Convention européenne du 10 mai 1979 sur la protection des animaux d'abattage"
 lang: "fr"
-version: "2012-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20120809/fr/xml/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20120809-fr-xml-2.xml"
+version: "2024-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20241002/fr/xml/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20241002-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.458
 
-RO **1994** 982; FF **1992** V 953
+<sup></sup>RO **1994** 982; FF **1992** V 953
 
 Convention européenne<br>sur la protection des animaux d’abattage
 
 Conclue à Strasbourg le 10 mai 1979<br>Approuvée par l’Assemblée fédérale le 17 juin 1993[^1]<br>Instrument de ratification déposé par la Suisse le 3 novembre 1993<br>Entrée en vigueur pour la Suisse le 4 mai 1994
 
-(Etat le 9 août 2012)
+(État le 2 octobre 2024)
 
-Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
+Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
-Considérant qu’il est opportun d’assurer la protection des animaux destinés à l’abattage;
+considérant qu’il est opportun d’assurer la protection des animaux destinés à l’abattage,
 
-Considérant que les méthodes d’abattage épargnant aux animaux des souffrances et des douleurs dans la mesure du possible doivent être d’application uniforme dans leurs pays;
+considérant que les méthodes d’abattage épargnant aux animaux des souffrances et des douleurs dans la mesure du possible doivent être d’application uniforme dans leurs pays,
 
-Considérant que la crainte, l’angoisse, les douleurs et les souffrances d’un animal lors de l’abattage risquent d’influencer la qualité de la viande,
+considérant que la crainte, l’angoisse, les douleurs et les souffrances d’un animal lors de l’abattage risquent d’influencer la qualité de la viande,
 
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 # Chapitre I Principes généraux
 
@@ -45,7 +45,7 @@ Sont convenus de ce qui suit:
 
 *Immobilisation:*L’application à un animal de tout procédé conforme aux dispositions de la présente Convention pour limiter ses mouvements en vue de faciliter l’étourdissement ou l’abattage;
 
-*Etourdissement:*Tout procédé conforme aux dispositions de la présente Convention qui, lorsqu’il est appliqué à un animal, le plonge dans un état d’inconscience où il est maintenu jusqu’à l’intervention de la mort. Lors de l’étourdissement, il faut exclure en tout état de cause toute souffrance évitable aux animaux;
+*Étourdissement:*Tout procédé conforme aux dispositions de la présente Convention qui, lorsqu’il est appliqué à un animal, le plonge dans un état d’inconscience où il est maintenu jusqu’à l’intervention de la mort. Lors de l’étourdissement, il faut exclure en tout état de cause toute souffrance évitable aux animaux;
 
 *Abattage*: Le fait de mettre à mort un animal après immobilisation, étourdissement et saignée, sauf exceptions prévues au Chapitre III de la présente Convention.
 
@@ -67,7 +67,7 @@ Sont convenus de ce qui suit:
 
 <sup>2.</sup> Le personnel commis à l’acheminement et à l’hébergement des animaux doit avoir les connaissances et capacités requises et respecter les exigences énoncées dans la présente Convention.
 
-# Section I Acheminement des animaux dans l’enceinte des abattoirs
+## Section I Acheminement des animaux dans l’enceinte des abattoirs
 
 ###### Art. 4
 
@@ -95,7 +95,7 @@ Sont convenus de ce qui suit:
 
 <sup>2.</sup> Si les animaux ne sont pas abattus immédiatement après leur arrivée, ils doivent être hébergés.
 
-# Section II Hébergement des animaux
+## Section II Hébergement des animaux
 
 ###### Art. 7
 
@@ -115,13 +115,13 @@ Sont convenus de ce qui suit:
 
 <sup>8.</sup> Lorsque les conditions climatiques l’exigent (par exemple forte humidité, basses températures), les animaux doivent être mis en stabulation. Les étables doivent être aérées. Pendant l’affouragement, les étables doivent être suffisamment éclairées.
 
-# Section III Soins aux animaux
+## Section III Soins aux animaux
 
 ###### Art. 8
 
 <sup>1.</sup> De l’eau doit être mise à la disposition des animaux, à moins qu’ils ne soient conduits dans les locaux d’abattage aussitôt que possible.
 
-<sup>2.</sup> A l’exception de ceux qui seront abattus dans les douze heures qui suivent leur arrivée, les animaux doivent être modérément affouragés et abreuvés à intervalles appropriés.
+<sup>2.</sup> À l’exception de ceux qui seront abattus dans les douze heures qui suivent leur arrivée, les animaux doivent être modérément affouragés et abreuvés à intervalles appropriés.
 
 <sup>3.</sup> Si les animaux ne sont pas à l’attache, ils doivent disposer de mangeoires leur permettant de s’alimenter sans perturbation.
 
@@ -131,7 +131,7 @@ Sont convenus de ce qui suit:
 
 <sup>2.</sup> Les animaux malades, affaiblis ou blessés doivent être immédiatement abattus. Si l’abattage immédiat n’est pas possible, ils doivent être séparés en vue d’être abattus.
 
-# Section IV Autres dispositions
+## Section IV Autres dispositions
 
 ###### Art. 10
 
@@ -202,23 +202,23 @@ Chaque Partie Contractante qui autorise les abattages selon des rites religieux 
 
 ###### Art. 20
 
-<sup>1.</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe ainsi qu’à celle de la Communauté Economique Européenne. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+<sup>1.</sup> La présente Convention est ouverte à la signature des États membres du Conseil de l’Europe ainsi qu’à celle de la Communauté Économique Européenne. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> La présente Convention entrera en vigueur six mois après la date du dépôt du quatrième instrument de ratification, d’acceptation ou d’approbation d’un Etat membre du Conseil de l’Europe.
+<sup>2.</sup> La présente Convention entrera en vigueur six mois après la date du dépôt du quatrième instrument de ratification, d’acceptation ou d’approbation d’un État membre du Conseil de l’Europe.
 
 <sup>3.</sup> Elle entrera en vigueur à l’égard de toute Partie signataire qui la ratifiera, l’acceptera ou l’approuvera après la date visée au par. 2 du présent article, six mois après la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 21
 
-<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter, selon les modalités qu’il jugera opportunes, tout Etat non membre du Conseil de l’Europe à adhérer à la présente Convention.
+<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter, selon les modalités qu’il jugera opportunes, tout État non membre du Conseil de l’Europe à adhérer à la présente Convention.
 
 <sup>2.</sup> L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de l’Europe, d’un instrument d’adhésion qui prendra effet six mois après la date de son dépôt.
 
 ###### Art. 22
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
+<sup>1.</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
 
-<sup>2.</sup> Tout Etat peut, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite, étendre l’application de la présente Convention, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont il assure les relations internationales ou pour lequel il est habilité à stipuler.
+<sup>2.</sup> Tout État peut, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite, étendre l’application de la présente Convention, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont il assure les relations internationales ou pour lequel il est habilité à stipuler.
 
 <sup>3.</sup> Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet six mois après la date de réception de la notification par le Secrétaire Général.
 
@@ -230,7 +230,7 @@ Chaque Partie Contractante qui autorise les abattages selon des rites religieux 
 
 ###### Art. 24
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à toute Partie Contractante non membre du Conseil:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil et à toute Partie Contractante non membre du Conseil:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -245,29 +245,29 @@ Fait à Strasbourg, le 10 mai 1979, en français et en anglais, les deux textes 
 
 (Suivent les signatures)
 
-Champ d’application le 9 août 2012
+Champ d’application le 2 octobre 2024
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 24 février | 1984 | 25 août | 1984 |
 | Bosnie et Herzégovine | 29 décembre | 1994 A | 30 juin | 1995 |
 | Bulgarie | 20 juillet | 2004 | 21 janvier | 2005 |
 | Chypre | 23 juin | 2005 | 24 décembre | 2005 |
 | Croatie | 14 septembre | 1994 A | 15 mars | 1995 |
-| Danemark | 23 février | 1981 | 11 juin | 1982 |
+| Danemark <sup>a</sup> | 23 février | 1981 | 11 juin | 1982 |
 | Finlande | 2 décembre | 1991 | 3 juin | 1992 |
 | Estonie | 16 mai | 2008 | 17 novembre | 2008 |
 | Grèce | 12 novembre | 1984 | 13 mai | 1985 |
+| Hongrie | 18 février | 2021 | 19 août | 2021 |
 | Irlande | 10 décembre | 1981 | 11 juin | 1982 |
 | Italie | 7 février | 1986 | 8 août | 1986 |
 | Lettonie | 6 mars | 2008 | 7 septembre | 2008 |
 | Lituanie | 2 mars | 2004 | 3 septembre | 2004 |
 | Luxembourg | 24 juillet | 1980 | 11 juin | 1982 |
-| Macédoine | 30 mars | 1994 A | 1<sup>er</sup> octobre | 1994 |
+| Macédoine du Nord | 30 mars | 1994 A | 1<sup>er</sup> octobre | 1994 |
 | Monténégro | 6 juin | 2006 S | 6 juin | 2006 |
 | Norvège | 12 mai | 1982 | 13 novembre | 1982 |
 | Pays-Bas | 27 juin | 1986 | 28 décembre | 1986 |
-| [tab]Antilles néerlandaises | 27 juin | 1986 | 28 décembre | 1986 |
 | Aruba | 27 juin | 1986 | 28 décembre | 1986 |
 | Curaçao | 27 juin | 1986 | 28 décembre | 1986 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 27 juin | 1986 | 28 décembre | 1986 |
@@ -279,6 +279,6 @@ Champ d’application le 9 août 2012
 | Slovénie | 20 octobre | 1992 A | 21 avril | 1993 |
 | Suède | 26 février | 1982 | 27 août | 1982 |
 | Suisse | 3 novembre | 1993 | 4 mai | 1994 |
-| <sup>a</sup> | [tab]La convention n’est pas applicable au Groenland ni aux Iles Féroé. |  |  |  |
+| <sup>a</sup> La convention n’est pas applicable au Groenland ni aux Îles Féroé. |  |  |  |  |
 
 [^1]: Art. 1er al. 1 let. a de l’AF du 17 juin 1993 (RO 1994 918).
