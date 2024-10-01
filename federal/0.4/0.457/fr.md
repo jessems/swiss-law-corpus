@@ -4,36 +4,36 @@ sr: "0.457"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/930_930_930"
 title: "Convention européenne du 18 mars 1986 sur la protection des animaux vertébrés utilisés à des fins expérimentales ou à d'autres fins scientifiques (avec annexes)"
 lang: "fr"
-version: "2013-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20130411/fr/xml/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20130411-fr-xml-2.xml"
+version: "2024-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/930_930_930/20241002/fr/xml/fedlex-data-admin-ch-eli-cc-1994-930_930_930-20241002-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.457
 
-RO **1994** 930; FF **1992** V 953
+<sup></sup>RO **1994** 930; FF **1992** V 953
 
 Texte original
 
-Convention européenne<br>sur la protection des animaux vertébrés utilisés<br>à des fins expérimentales ou à d’autres fins scientifiques[^1]
+Convention européenne<br>sur la protection des animaux vertébrés utilisés<br>à des fins expérimentales ou à d’autres fins scientifiques<sup>[^1]</sup>
 
 Conclue à Strasbourg le 18 mars 1986<br>Approuvée par l’Assemblée fédérale le 17 juin 1993[^2]<br>Instrument de ratification déposé par la Suisse le 3 novembre 1993<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> juin 1994
 
-(Etat le 11 avril 2013)
+(État le 2 octobre 2024)
 
-Préambule
+*Préambule*
 
-Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
+Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
-Rappelant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, et qu’il souhaite coopérer avec d’autres Etats dans la protection des animaux vivants utilisés à des fins expérimentales ou à d’autres fins scientifiques;
+rappelant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, et qu’il souhaite coopérer avec d’autres États dans la protection des animaux vivants utilisés à des fins expérimentales ou à d’autres fins scientifiques,
 
-Reconnaissant que l’homme a l’obligation morale de respecter tous les animaux et de prendre dûment en considération leur aptitude à souffrir et à se souvenir;
+reconnaissant que l’homme a l’obligation morale de respecter tous les animaux et de prendre dûment en considération leur aptitude à souffrir et à se souvenir,
 
-Reconnaissant toutefois que l’homme, dans sa quête de connaissance, de santé et de sécurité, a besoin d’utiliser des animaux lorsqu’on peut raisonnablement espérer que cela fera progresser la connaissance, ou produira des résultats utiles d’une façon générale pour l’homme ou pour l’animal, au même titre qu’il utilise les animaux pour se nourrir, pour se vêtir et comme bêtes de somme;
+reconnaissant toutefois que l’homme, dans sa quête de connaissance, de santé et de sécurité, a besoin d’utiliser des animaux lorsqu’on peut raisonnablement espérer que cela fera progresser la connaissance, ou produira des résultats utiles d’une façon générale pour l’homme ou pour l’animal, au même titre qu’il utilise les animaux pour se nourrir, pour se vêtir et comme bêtes de somme,
 
-Résolus à limiter l’utilisation des animaux à des fins expérimentales ou à d’autres fins scientifiques, avec pour finalité de remplacer cette utilisation partout où cela est possible, notamment en recherchant des méthodes de substitution et en encourageant le recours à ces méthodes de substitution;
+résolus à limiter l’utilisation des animaux à des fins expérimentales ou à d’autres fins scientifiques, avec pour finalité de remplacer cette utilisation partout où cela est possible, notamment en recherchant des méthodes de substitution et en encourageant le recours à ces méthodes de substitution,
 
-Souhaitant adopter des dispositions communes, afin de protéger les animaux utilisés dans des procédures susceptibles de provoquer des dommages durables, des douleurs, des souffrances ou de l’angoisse et d’assurer que ceux-ci, lorsqu’ils sont inévitables, soient réduits au minimum,
+souhaitant adopter des dispositions communes, afin de protéger les animaux utilisés dans des procédures susceptibles de provoquer des dommages durables, des douleurs, des souffrances ou de l’angoisse et d’assurer que ceux-ci, lorsqu’ils sont inévitables, soient réduits au minimum,
 
 sont convenus de ce qui suit:
 
@@ -126,7 +126,7 @@ Au cours d’une procédure, tout animal utilisé continue à relever des dispos
 
 ###### Art. 11
 
-<sup>1.</sup> A la fin de toute procédure, il est décidé si l’animal doit être gardé en vie ou sacrifié par une méthode humanitaire. Un animal n’est pas gardé en vie si, quand bien même son état de santé serait redevenu normal à tous autres égards, il est probable qu’il continue à subir des douleurs ou une angoisse permanentes.
+<sup>1.</sup> À la fin de toute procédure, il est décidé si l’animal doit être gardé en vie ou sacrifié par une méthode humanitaire. Un animal n’est pas gardé en vie si, quand bien même son état de santé serait redevenu normal à tous autres égards, il est probable qu’il continue à subir des douleurs ou une angoisse permanentes.
 
 <sup>2.</sup> Les décisions visées au par. 1 du présent article sont prises par une personne compétente, notamment un vétérinaire ou la personne qui, conformément à l’art. 13, est responsable de la procédure, ou qui l’a conduite.
 
@@ -141,7 +141,7 @@ Lorsque, à l’issue d’une procédure:
 
 Aucun animal utilisé dans une procédure qui lui a causé une douleur ou une souffrance intenses ou durables, que l’anesthésie ou l’analgésie ait été ou non employée, ne peut être utilisé dans une nouvelle procédure à moins que son état de santé et de bien-être ne soit redevenu normal, et à condition que:
 
-- a. pendant toute la durée de cette nouvelle procédure, l’animal soit soumis à une anesthésie générale qui sera maintenue jusqu’au sacrifice; ou que
+- a. pendant toute la durée de cette nouvelle procédure, l’animal soit soumis à une anesthésie générale qui sera maintenue jusqu’au sacrifice, ou que
 - b. la nouvelle procédure n’implique que des interventions mineures.
 
 ###### Art. 12
@@ -154,7 +154,7 @@ Nonobstant les autres dispositions de la présente Convention, lorsque les buts 
 
 Une procédure dans les buts visés à l’art. 2 ne peut être effectuée que par des personnes autorisées, ou sous la responsabilité directe d’une personne autorisée, ou si le projet expérimental ou autre projet scientifique visé est autorisé conformément aux dispositions de la législation nationale. Cette autorisation n’est accordée qu’aux personnes jugées compétentes par l’autorité responsable.
 
-# Titre V Etablissements d’élevage ou établissements fournisseurs
+# Titre V Établissements d’élevage ou établissements fournisseurs
 
 ###### Art. 14
 
@@ -182,7 +182,7 @@ L’enregistrement prévu à l’art. 14 mentionne la personne responsable de l�
 
 <sup>4.</sup> Les caractéristiques de l’identité et de l’origine de chaque chien ou chat doivent figurer sur les registres de l’établissement.
 
-# Titre VI Etablissements utilisateurs
+# Titre VI Établissements utilisateurs
 
 ###### Art. 18
 
@@ -272,7 +272,7 @@ Ces adresses figureront dans les publications de statistiques établies par le S
 
 <sup>1.</sup> En vue d’éviter des répétitions inutiles de procédures exigées par la législation en matière de santé et de sécurité, chaque Partie reconnaît, lorsque cela est possible, les résultats des procédures effectuées sur le territoire d’une autre Partie.
 
-<sup>2.</sup> A cette fin, les Parties s’engagent à s’accorder mutuellement assistance, notamment en fournissant des informations sur leur droit et sur leur pratique administrative concernant les exigences des procédures requises pour appuyer les demandes d’enregistrement des produits, ainsi que des informations factuelles concernant les procédures effectuées sur leur territoire et les autorisations ou tout autre détail administratif portant sur de telles procédures.
+<sup>2.</sup> À cette fin, les Parties s’engagent à s’accorder mutuellement assistance, notamment en fournissant des informations sur leur droit et sur leur pratique administrative concernant les exigences des procédures requises pour appuyer les demandes d’enregistrement des produits, ainsi que des informations factuelles concernant les procédures effectuées sur leur territoire et les autorisations ou tout autre détail administratif portant sur de telles procédures.
 
 # Titre X Consultations multilatérales
 
@@ -284,19 +284,19 @@ Les Parties procèdent, dans les cinq ans qui suivent l’entrée en vigueur de 
 
 ###### Art. 31
 
-La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe et à celle des Communautés européennes. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+La présente Convention est ouverte à la signature des États membres du Conseil de l’Europe et à celle des Communautés européennes. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
 ###### Art. 32
 
-<sup>1.</sup> La présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de six mois après la date à laquelle quatre Etats membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’art. 31.
+<sup>1.</sup> La présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de six mois après la date à laquelle quatre États membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’art. 31.
 
 <sup>2.</sup> Pour tout Signataire qui exprimera ultérieurement son consentement à être lié par la Convention, celle-ci entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de six mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 33
 
-<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter tout Etat non membre du Conseil à adhérer à la présente Convention, par une décision prise à la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe[^3], et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
+<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter tout État non membre du Conseil à adhérer à la présente Convention, par une décision prise à la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe[^3], et à l’unanimité des représentants des États contractants ayant le droit de siéger au Comité.
 
-<sup>2.</sup> Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de six mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
+<sup>2.</sup> Pour tout État adhérent, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de six mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 
 ###### Art. 34
 
@@ -322,7 +322,7 @@ La présente Convention est ouverte à la signature des Etats membres du Conseil
 
 ###### Art. 37
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, aux Communautés européennes et à tout Etat ayant adhéré à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe, aux Communautés européennes et à tout État ayant adhéré à la présente Convention:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -331,7 +331,7 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-Fait à Strasbourg, le 18 mars 1986, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe et aux Communautés européennes, ainsi qu’à tout Etat invité à adhérer à la présente Convention.
+Fait à Strasbourg, le 18 mars 1986, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe et aux Communautés européennes, ainsi qu’à tout État invité à adhérer à la présente Convention.
 
 (Suivent les signatures)
 
@@ -343,7 +343,7 @@ Annexe A
 
 ## Introduction
 
-1. Les Etats membres du Conseil de l’Europe ont décidé qu’ils se proposaient de protéger les animaux vivants utilisés à des fins expérimentales et à d’autres fins scientifiques, pour veiller à ce que les dommages durables, les douleurs, les souffrances ou l’angoisse qu’ils subissent comme conséquences de procédures faites sur eux soient limités au strict minimum.
+1. Les États membres du Conseil de l’Europe ont décidé qu’ils se proposaient de protéger les animaux vivants utilisés à des fins expérimentales et à d’autres fins scientifiques, pour veiller à ce que les dommages durables, les douleurs, les souffrances ou l’angoisse qu’ils subissent comme conséquences de procédures faites sur eux soient limités au strict minimum.
 
 2. Il est vrai que certaines procédures sont menées sur le terrain avec des animaux sauvages vivant en liberté et assurant leur propre subsistance, mais elles sont cependant en nombre très limité. La grande majorité des animaux utilisés dans les procédures doit, pour des raisons pratiques, être maintenue sous un contrôle physique quelconque dans des installations qui vont du parc extérieur aux cages pour petits animaux d’une animalerie de laboratoire. Dans cette situation, de nombreux intérêts sont en conflit. Il y a d’un côté l’animal, dont les besoins de mouvement, de relations sociales et d’autres manifestations de vie doivent être restreints, de l’autre, l’expérimentateur et ses assistants, qui exigent un contrôle total de l’animal et de son environnement. Dans ce conflit d’intérêts, il peut parfois n’être prêté qu’un intérêt secondaire à l’animal.
 
@@ -353,7 +353,7 @@ Annexe A
 
 5. Le mot «soins», employé en relation avec les animaux servant ou devant servir à des procédures, couvre tous les aspects de la relation entre l’animal et l’homme. Il recouvre toutes les ressources matérielles et autres mobilisées par l’homme pour obtenir et maintenir un animal dans un état physique et mental où il souffre le moins possible et supporte le mieux les procédures. Les soins durent depuis le moment où l’animal est choisi pour être utilisé dans les procédures jusqu’à celui où il est sacrifié par une méthode humanitaire ou écarté d’une autre manière par l’établissement, à la fin de la procédure, conformément aux dispositions de l’art. 11 de la Convention.
 
-6. L’annexe a pour but de donner des conseils sur la structure des locaux destinés aux animaux. Il existe toutefois plusieurs méthodes d’élevage et de maintien des animaux de laboratoire qui diffèrent essentiellement par le degré de contrôle de l’environnement microbiologique. Il faut garder présent à l’esprit que le personnel concerné devra parfois être à même de juger du caractère et des conditions des animaux lorsque les normes recommandées d’espace pourraient s’avérer insuffisantes, par exemple avec des animaux particulièrement agressifs. L’application des lignes directrices de cette annexe devrait tenir compte des impératifs de ces différentes situations. En outre, il convient de préciser le statut de ces lignes directrices. A la différence des dispositions de la Convention, elles ne sont pas contraignantes: il s’agit de recommandations à usage discrétionnaire destinées à servir de guide en matière de pratiques et de normes auxquelles toutes les personnes concernées devraient s’efforcer en conscience de parvenir. C’est pour cette raison que le mot «devrai(en)t» a dû être utilisé dans tout le texte, même lorsque le mot «doit (doivent)» eût semblé plus approprié. Il est évident, par exemple, que nourriture et eau *doivent* être fournies (voir 3.7.2 et 3.8).
+6. L’annexe a pour but de donner des conseils sur la structure des locaux destinés aux animaux. Il existe toutefois plusieurs méthodes d’élevage et de maintien des animaux de laboratoire qui diffèrent essentiellement par le degré de contrôle de l’environnement microbiologique. Il faut garder présent à l’esprit que le personnel concerné devra parfois être à même de juger du caractère et des conditions des animaux lorsque les normes recommandées d’espace pourraient s’avérer insuffisantes, par exemple avec des animaux particulièrement agressifs. L’application des lignes directrices de cette annexe devrait tenir compte des impératifs de ces différentes situations. En outre, il convient de préciser le statut de ces lignes directrices. À la différence des dispositions de la Convention, elles ne sont pas contraignantes: il s’agit de recommandations à usage discrétionnaire destinées à servir de guide en matière de pratiques et de normes auxquelles toutes les personnes concernées devraient s’efforcer en conscience de parvenir. C’est pour cette raison que le mot «devrai(en)t» a dû être utilisé dans tout le texte, même lorsque le mot «doit (doivent)» eût semblé plus approprié. Il est évident, par exemple, que nourriture et eau *doivent* être fournies (voir 3.7.2 et 3.8).
 
 7. Finalement, pour des raisons pratiques et financières, des installations existantes d’animaleries ne devraient pas être remplacées tant qu’elles sont en bon état ou qu’elles ne sont pas devenues inutiles d’une autre manière. En attendant le remplacement par des installations conformes aux lignes directrices suggérées, celles-ci devraient autant que possible être observées en adaptant le nombre et la taille des animaux aux cages et enclos existants.
 
@@ -437,7 +437,7 @@ Les installations qui sont intégrées dans un bâtiment plus important devraien
 
 Les variations extrêmes de l’humidité relative (HR) ont un effet néfaste sur la santé et le bien-être des animaux. Il est recommandé par conséquent que le niveau de HR dans les locaux soit approprié aux espèces hébergées et soit normalement maintenu à 55 % +/– 10 %. Des valeurs inférieures à 40 % ou supérieures à 70 % devraient être évitées pendant une période prolongée.
 
-2.4. Eclairage
+2.4. Éclairage
 
 Dans les locaux dépourvus de fenêtres, il est nécessaire d’assurer un éclairage artificiel contrôlé pour, à la fois, satisfaire aux exigences biologiques des animaux et fournir un environnement de travail satisfaisant. Il est également nécessaire d’exercer un contrôle de l’intensité lumineuse et du cycle lumière-obscurité. Lorsqu’on élève des animaux albinos, il devrait être tenu compte de leur sensibilité à la lumière (voir aussi 2.6.).
 
@@ -463,7 +463,7 @@ Les animaux sauvages ou issus d’animaux errants ne devraient être capturés q
 
 3.3. Conditions d’emballage et de transport
 
-Tout transport est sans aucun doute pour les animaux une épreuve pénible qu’il faudrait atténuer dans la mesure du possible. Les animaux devraient être en bonne santé pour pouvoir être transportés et l’expéditeur a le devoir de contrôler qu’ils le sont. Des animaux malades ou en mauvaise condition ne devraient jamais être transportés, sauf pour des raisons thérapeutiques ou diagnostiques. Il convient de donner des soins particuliers aux femelles en état de gestation avancée. Les femelles risquant de mettre bas en cours de route ou celles ayant mis bas au cours des précédentes quarante-huit heures, ainsi que leur progéniture, ne devraient pas être transportées. L’expéditeur et le transporteur devraient prendre toutes les précautions nécessaires au cours de l’emballage, du chargement et du transit, en vue d’éviter les souffrances inutiles causées par une ventilation inadéquate, l’exposition à des températures extrêmes, le manque de nourriture et d’eau, de longs retards, etc. Le destinataire devrait être correctement informé des détails du transport et des caractéristiques des documents de transport afin de garantir une manutention et une livraison rapides au lieu de destination. Même dans le cas d’Etats non parties à la Convention européenne sur la protection des animaux en transport international[^5], il est recommandé de respecter strictement les dispositions de celle-ci. Il est également recommandé de respecter strictement les lois et règlements nationaux, ainsi que les règlements relatifs aux animaux vivants de l’Association internationale des transports aériens et de l’Association pour le transport aérien des animaux *(Animal Air Transport Associ**a**tion)*.
+Tout transport est sans aucun doute pour les animaux une épreuve pénible qu’il faudrait atténuer dans la mesure du possible. Les animaux devraient être en bonne santé pour pouvoir être transportés et l’expéditeur a le devoir de contrôler qu’ils le sont. Des animaux malades ou en mauvaise condition ne devraient jamais être transportés, sauf pour des raisons thérapeutiques ou diagnostiques. Il convient de donner des soins particuliers aux femelles en état de gestation avancée. Les femelles risquant de mettre bas en cours de route ou celles ayant mis bas au cours des précédentes quarante-huit heures, ainsi que leur progéniture, ne devraient pas être transportées. L’expéditeur et le transporteur devraient prendre toutes les précautions nécessaires au cours de l’emballage, du chargement et du transit, en vue d’éviter les souffrances inutiles causées par une ventilation inadéquate, l’exposition à des températures extrêmes, le manque de nourriture et d’eau, de longs retards, etc. Le destinataire devrait être correctement informé des détails du transport et des caractéristiques des documents de transport afin de garantir une manutention et une livraison rapides au lieu de destination. Même dans le cas d’États non parties à la Convention européenne sur la protection des animaux en transport international[^5], il est recommandé de respecter strictement les dispositions de celle-ci. Il est également recommandé de respecter strictement les lois et règlements nationaux, ainsi que les règlements relatifs aux animaux vivants de l’Association internationale des transports aériens et de l’Association pour le transport aérien des animaux *(Animal Air Transport Association)*.
 
 3.4. Réception et déballage
 
@@ -474,10 +474,10 @@ Les colis contenant des animaux devraient être récupérés et déballés sans 
 3.5.1. Les buts de la quarantaine sont:
 
 - a. de protéger les autres animaux de l’établissement;
-- b. de protéger l’homme contre des infections zoonotiques; et
+- b. de protéger l’homme contre des infections zoonotiques, et
 - c. de développer une bonne pratique scientifique.
 
-A moins que l’état de santé des animaux introduits dans un établissement ne soit satisfaisant, il est recommandé de les mettre en quarantaine. Dans certains cas, par exemple celui de la rage, la durée peut en être fixée par la législation nationale de la Partie. Dans d’autres cas, elle sera variable et devrait être déterminée en fonction des circonstances par une personne compétente, normalement le vétérinaire engagé par l’établissement (voir aussi tableau 2).
+À moins que l’état de santé des animaux introduits dans un établissement ne soit satisfaisant, il est recommandé de les mettre en quarantaine. Dans certains cas, par exemple celui de la rage, la durée peut en être fixée par la législation nationale de la Partie. Dans d’autres cas, elle sera variable et devrait être déterminée en fonction des circonstances par une personne compétente, normalement le vétérinaire engagé par l’établissement (voir aussi tableau 2).
 
 Les animaux pourront être utilisés pour des procédures pendant la période de quarantaine dans la mesure où ils se sont acclimatés à leur nouvel environnement et où ils ne présentent aucun risque important pour d’autres animaux ou pour l’homme.
 
@@ -565,9 +565,9 @@ Tableau 9Lignes directrices pour la mise en cage de primates non humains(stockag
 
 Tableau 10Lignes directrices pour la mise en cage de porcs(stockage et procédures)Poids du porc<br><br><br>kgSurface au sol<br>minimale de la cage<br>par porc<br>m<sup>2</sup>Hauteur<br>minimale<br>de la cage<br>cm 5–150,355015–250,556025–400,8080*Note:* Ce tableau s’appliquerait également aux porcelets. Les porcs ne devraient pas être gardés dans des cages sauf nécessité absolue pour le but de la procédure et, dans ce cas, seulement pour une période de temps minimale.Pour la définition de la «hauteur de la cage», voir la note du tableau 6.
 
-Tableau 11Lignes directrices pour l’hébergement des animaux de ferme en enclos(stockage et procédures dans des établissements utilisateurs)Espèces et poids<br><br><br><br>kgSurface au sol<br>minimale de<br>l’enclos<br><br>m<sup>2</sup>Longueur<br>minimale<br>de l’enclos<br><br>mHauteur minimale<br>de la séparation<br>entre les enclos<br><br>mSurface au sol<br>minimale de<br>l’enclos pour<br>les groupes m<sup>2</sup>/animalHauteur minimale<br>de mangeoire<br>par tête<br><br>m*Porcs* 10–30 21,60,80,20,20 30–50 21,81,00,30,25 50–100 32,11,20,80,30100–150 52,51,41,20,35 >150 52,51,42,50,40*Moutons* <70 1,41,81,20,70,35*Chèvres* <70 1,61,82,00,80,35*Bovins* <60 2,01,11,00,80,30 60–100 2,21,81,01,00,30100–150 2,41,81,01,20,35150–200 2,52,01,21,40,40200–400 2,62,21,41,60,55 >400 2,82,21,41,80,65*Chevaux<br>adultes*<br>13,5<br>4,5<br>1,8<br>–
+Tableau 11Lignes directrices pour l’hébergement des animaux de ferme en enclos(stockage et procédures dans des établissements utilisateurs)Espèces et poids<br><br><br><br>kgSurface au sol<br>minimale de<br>l’enclos<br><br>m<sup>2</sup>Longueur<br>minimale<br>de l’enclos<br><br>mHauteur minimale<br>de la séparation<br>entre les enclos<br><br>mSurface au sol<br>minimale de<br>l’enclos pour<br>les groupes m<sup>2</sup>/animalHauteur minimale<br>de mangeoire<br>par tête<br><br>m*Porcs* 10–30 21,60,80,20,20 30–50 21,81,00,30,25 50–100 32,11,20,80,30100–150 52,51,41,20,35 >150 52,51,42,50,40*Moutons* <70 1,41,81,20,70,35*Chèvres* <70 1,61,82,00,80,35*Bovins* <60 2,01,11,00,80,30 60–100 2,21,81,01,00,30100–150 2,41,81,01,20,35150–200 2,52,01,21,40,40200–400 2,62,21,41,60,55 >400 2,82,21,41,80,65*Chevaux**<br>adultes*<br>13,5<br>4,5<br>1,8<br>–
 
-Tableau 12Lignes directrices pour l’hébergement des animaux de ferme en stalles(stockage et procédures dans des établissements utilisateurs)Espèces et poids<br><br><br>kgSurface minimale<br>de la stalle<br><br>m<sup>2</sup>Longueur minimale<br>de la stalle<br><br>mHauteur minimale<br>de la séparation<br>entre les stalles<br>m*Porcs*100–1501,22,00,9 >1502,52,51,4Moutons < 700,71,00,9Chèvres < 700,81,00,9Bovins 60–1000,61,00,9100–1500,91,40,9150–2001,21,61,4200–3501,81,81,4350–5002,11,91,4 >5002,62,21,4*Chevaux<br>adultes*<br>4,0<br>2,5<br>1,6*Note:* Les stalles devraient être suffisamment larges pour permettre aux animaux de s’étendre confortablement.
+Tableau 12Lignes directrices pour l’hébergement des animaux de ferme en stalles(stockage et procédures dans des établissements utilisateurs)Espèces et poids<br><br><br>kgSurface minimale<br>de la stalle<br><br>m<sup>2</sup>Longueur minimale<br>de la stalle<br><br>mHauteur minimale<br>de la séparation<br>entre les stalles<br>m*Porcs*100–1501,22,00,9 >1502,52,51,4Moutons < 700,71,00,9Chèvres < 700,81,00,9Bovins 60–1000,61,00,9100–1500,91,40,9150–2001,21,61,4200–3501,81,81,4350–5002,11,91,4 >5002,62,21,4*Chevaux**<br>adultes*<br>4,0<br>2,5<br>1,6*Note:* Les stalles devraient être suffisamment larges pour permettre aux animaux de s’étendre confortablement.
 
 Tableau 13Lignes directrices pour la mise en cage d’oiseaux(stockage et procédures dans des établissements utilisateurs)Espèces et poids<br><br><br><br>gSurface<br>minimale<br>par oiseau<br><br>cm<sup>2</sup>Surface<br>minimale<br>pour 2 oiseaux<br><br>cm<sup>2</sup>Surface <br>minimale<br>pour 3 oiseaux ou<br>plus<br>cm<sup>2</sup>/oiseauHauteur<br>minimale<br>de la cage<br><br>cmLongueur<br>minimale de<br>mangeoire par<br>oiseau<br>cm*Poulets* 100– 300 250 200 15025 3 300– 600 500 400 30035 7 600–12001000 600 45045101200–18001200 700 55045121800–24001400 850 6504512*(Mâles adultes)* >24001800120010006015*Cailles*<br>120– 140<br>350<br>250<br>200<br>15<br> 4*Note:* Par «surface», on entend le produit de la longueur et de la largeur de la cage mesurée de l’intérieur et horizontalement, NON le produit de la longueur et de la largeur du sol de la cage.Pour la définition de la «hauteur de la cage», voir la note du tableau 6.Les ouvertures des mailles dans des sols grillagés ne devraient pas dépasser 10 x 10 mm pour les poussins et 25 x 25 mm pour les jeunes volailles et les adultes. Le diamètre du fil de fer devrait être d’au moins 2 mm. L’inclinaison du sol ne devrait pas dépasser 14 % (8°). Les abreuvoirs devraient avoir la même longueur que les mangeoires. Lorsque des abreuvoirs à tétine ou des coupes sont utilisés, chaque oiseau devrait avoir accès à deux abreuvoirs à tétine ou à deux coupes. Les cages devraient être équipées de perchoirs et permettre aux oiseaux dans des cages séparées de se voir.
 
@@ -579,7 +579,7 @@ Souris
 
 Surface au sol minimale de la cage
 
-Etant donné le poids d’une souris, la ligne pleine, EU–EU, donne la surface minimale dont la souris devrait disposer.
+Étant donné le poids d’une souris, la ligne pleine, EU–EU, donne la surface minimale dont la souris devrait disposer.
 
 [Bild]
 
@@ -591,7 +591,7 @@ Rats
 
 Surface au sol minimale de la cage
 
-Etant donné le poids d’un rat, la ligne pleine, EU–EU, donne la surface minimale dont le rat devrait disposer.
+Étant donné le poids d’un rat, la ligne pleine, EU–EU, donne la surface minimale dont le rat devrait disposer.
 
 [Bild]
 
@@ -603,7 +603,7 @@ Hamsters de Syrie
 
 Surface au sol minimale de la cage
 
-Etant donné le poids d’un hamster de Syrie, la ligne pleine, EU–EU, donne la surface minimale dont le hamster de Syrie devrait disposer.
+Étant donné le poids d’un hamster de Syrie, la ligne pleine, EU–EU, donne la surface minimale dont le hamster de Syrie devrait disposer.
 
 [Bild]
 
@@ -615,7 +615,7 @@ Cobayes
 
 *Surface au sol minimale de la cage*
 
-Etant donné le poids d’un cobaye, la ligne pleine, EU–EU, donne la surface minimale dont le cobaye devrait disposer.
+Étant donné le poids d’un cobaye, la ligne pleine, EU–EU, donne la surface minimale dont le cobaye devrait disposer.
 
 [Bild]
 
@@ -627,7 +627,7 @@ Lapins
 
 Surface au sol minimale de la cage
 
-Etant donné le poids d’un lapin, la ligne pleine, EU–EU, donne la surface minimale dont le lapin devrait disposer.
+Étant donné le poids d’un lapin, la ligne pleine, EU–EU, donne la surface minimale dont le lapin devrait disposer.
 
 [Bild]
 
@@ -639,7 +639,7 @@ Lapins
 
 Surface au sol minimale de la cage pour une lapine avec sa portée non sevrée
 
-Etant donné le poids d’une lapine, la ligne pleine, EU–EU, donne la surface minimale dont la lapine devrait disposer.
+Étant donné le poids d’une lapine, la ligne pleine, EU–EU, donne la surface minimale dont la lapine devrait disposer.
 
 [Bild]
 
@@ -651,7 +651,7 @@ Chats
 
 Surface au sol minimale de la cage
 
-Etant donné le poids d’un chat, la ligne pleine, EU–EU, donne la surface minimale dont le chat devrait disposer.
+Étant donné le poids d’un chat, la ligne pleine, EU–EU, donne la surface minimale dont le chat devrait disposer.
 
 [Bild]
 
@@ -731,11 +731,11 @@ Tableau 3Nombre d’animaux utilisés dans des procédures à des fins sélectio
 
 Tableau 4Nombre d’animaux utilisés dans des procédures portant sur des maladies ou des troublesCe tableau a pour objet d’indiquer le nombre d’animaux utilisés à des fins médicales, y compris la médecine vétérinaire, en faisant spécialement référence à trois domaines de maladies humaines qui préoccupent particulièrement l’opinion publique.
 
-Tableau 5Nombre d’animaux utilisés dans des procédures exigées par la législationLa colonne «Partie concernée seulement» n’est remplie que lorsque la procédure est exigée par la législation de la Partie dans laquelle la procédure est effectuée, y compris les obligations internationales auxquelles cette Partie est soumise (par exemple en tant que Partie à la Convention relative à l’élaboration d’une Pharmacopée européenne[^6] ou en tant qu’Etat membre des Communautés européennes).La colonne «Autres Parties seulement» est remplie si la procédure est spécialement destinée à satisfaire les exigences de pays autres que la Partie, y compris les exigences du commerce et celles de conventions, auxquelles elle n’est pas partie.La rubrique «Les deux» est utilisée lorsque la procédure est destinée à satisfaire des exigences des deux groupes; dans ce cas, aucune mention n’est portée dans les deux autres colonnes.
+Tableau 5Nombre d’animaux utilisés dans des procédures exigées par la législationLa colonne «Partie concernée seulement» n’est remplie que lorsque la procédure est exigée par la législation de la Partie dans laquelle la procédure est effectuée, y compris les obligations internationales auxquelles cette Partie est soumise (par exemple en tant que Partie à la Convention relative à l’élaboration d’une Pharmacopée européenne[^6] ou en tant qu’État membre des Communautés européennes).La colonne «Autres Parties seulement» est remplie si la procédure est spécialement destinée à satisfaire les exigences de pays autres que la Partie, y compris les exigences du commerce et celles de conventions, auxquelles elle n’est pas partie.La rubrique «Les deux» est utilisée lorsque la procédure est destinée à satisfaire des exigences des deux groupes; dans ce cas, aucune mention n’est portée dans les deux autres colonnes.
 
 Tableau 1Nombre et sortes d’animaux utilisés dans des procédures en … (année) en … (Partie)Souris *(Mus musculus)*Rats*(Rattus norvegicus)*Cobayes*(Cavia porcellus)*Autres rongeurs (altri*Rodentia)*Lapins *(Oryctolagus cuniculus)*Singes anthropoïdes *(Hominoidea)*Autres simiens*(Cercopithecoidea e Ceboidea)*Prosimiens *(Prosimia)*Chiens*(Canis Familiaris)*Chats *(Felis Catus)*Autres carnivores (altri*Carnivora)*Chevaux, ânes et croisements *(Equidae)*Porcs*(Sus)*Caprins et ovins*(Capra e Ovis)*Bovins*(Bos)*Autres mammifères (altri*Mammalia)*Oiseaux*(Aves)*Reptiles*(Reptilia)*Amphibiens*(Amphibia)*Poissons *(Pisces)*Total
 
-Tableau 2Nombre d’animaux utilisés dans des procédures à des fins sélectionnées en<br>… (année) en … (Partie)Toutes espècesEspèces sélectionnéesRongeurs<br>et lapinsChiens<br>et chatsPrimates1Etudes biologiques (y compris<br>médicales) de nature fondamentale2Découverte, développement<br>et contrôle de qualité<br>(y compris les tests d’innocuité)<br>des produits ou des appareils<br>en médecine humaine<br>et vétérinaire3Diagnostic des maladies4Protection de l’homme,<br>de l’animal et de l’environnement<br>par des tests de toxicologie<br>ou autres tests d’innocuité5Enseignement et formation
+Tableau 2Nombre d’animaux utilisés dans des procédures à des fins sélectionnées en<br>… (année) en … (Partie)Toutes espècesEspèces sélectionnéesRongeurs<br>et lapinsChiens<br>et chatsPrimates1Études biologiques (y compris<br>médicales) de nature fondamentale2Découverte, développement<br>et contrôle de qualité<br>(y compris les tests d’innocuité)<br>des produits ou des appareils<br>en médecine humaine<br>et vétérinaire3Diagnostic des maladies4Protection de l’homme,<br>de l’animal et de l’environnement<br>par des tests de toxicologie<br>ou autres tests d’innocuité5Enseignement et formation
 
 Tableau 3Nombre d’animaux utilisés dans des procédures à des fins sélectionnées<br>pour la protection de l’homme, de l’animal et de l’environnement<br>au moyen de tests de toxicologie ou outres tests d’innocuité effectués<br>en … (année) en … (Partie)Classification détaillée du point 4 du tableau 2Toutes espècesEspèces sélectionnéesRongeurs<br>et lapinsChiens<br>et chatsPrimates1Substances utilisées ou destinées à<br>être utilisées principalement en<br>agriculture2Substances utilisées ou destinées à<br>être utilisées principalement dans<br>l’industrie3Substances utilisées ou destinées à<br>être utilisées principalement comme<br>cosmétiques ou produits d’hygiène<br>corporelle4Substances utilisées ou destinées à<br>être utilisées principalement comme cosmétiques ou produits d’hygiène corporelle5Substances utilisées ou destinées à<br>être utilisées comme additifs<br>alimentaires à l’usage de la<br>consommation humaine6Risques potentiels réels des<br>contaminants dans l’environnement général
 
@@ -743,9 +743,9 @@ Tableau 4Nombre d’animaux utilisés dans des procédures portant sur des malad
 
 Tableau 5Nombre d’animaux utilisés dans des procédures exigées par la législation<br>en … (année) en … (Partie)Toutes espècesEspèces sélectionnéesRongeurs<br>et lapinsChiens<br>et chatsPrimatesPartie concernée seulementAutres Parties seulementLes deux
 
-## Champ d’application le 11 avril 2013[^7]
+Champ d’application le 2 octobre 2024
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne* | 19 avril | 1991 | 1<sup>er</sup> novembre | 1991 |
 | Belgique | 20 décembre | 1991 | 1<sup>er</sup> juillet | 1992 |
@@ -756,22 +756,21 @@ Tableau 5Nombre d’animaux utilisés dans des procédures exigées par la légi
 | Finlande | 14 juin | 1990 | 1<sup>er</sup> janvier | 1991 |
 | France* | 5 juin | 2000 | 1<sup>er</sup> décembre | 2000 |
 | Grèce | 27 mai | 1992 | 1<sup>er</sup> décembre | 1992 |
-| Lettonie<sup>*</sup> | 5 octobre | 2010 | 1<sup>er</sup> mai | 2011 |
+| Hongrie | 18 février | 2021 | 1<sup>er</sup> septembre | 2021 |
+| Lettonie* | 5 octobre | 2010 | 1<sup>er</sup> mai | 2011 |
 | Lituanie | 14 juin | 2007 | 1<sup>er</sup> janvier | 2008 |
-| Macédoine* | 22 janvier | 2004 | 1<sup>er</sup> août | 2004 |
+| Macédoine du Nord* | 22 janvier | 2004 | 1<sup>er</sup> août | 2004 |
 | Norvège | 9 juillet | 1986 | 1<sup>er</sup> janvier | 1991 |
 | Pays-Bas* <sup>a</sup> | 21 janvier | 1997 | 1<sup>er</sup> août | 1997 |
 | République tchèque* | 20 mars | 2003 | 1<sup>er</sup> octobre | 2003 |
 | Roumanie | 16 novembre | 2006 | 1<sup>er</sup> juin | 2007 |
 | Royaume-Uni* | 17 décembre | 1999 | 1<sup>er</sup> juillet | 2000 |
 | Serbie | 2 décembre | 2010 | 1<sup>er</sup> juillet | 2011 |
-| Slovénie<sup>*</sup> | 15 décembre | 2006 | 1<sup>er</sup> juillet | 2007 |
+| Slovénie* | 15 décembre | 2006 | 1<sup>er</sup> juillet | 2007 |
 | Suède | 15 septembre | 1988 | 1<sup>er</sup> janvier | 1991 |
 | Suisse | 3 novembre | 1993 | 1<sup>er</sup> juin | 1994 |
 | [tab]Union européenne* | 30 avril | 1998 | 1<sup>er</sup> novembre | 1998 |
-| * | Réserves et déclarations. |  |  |  |
-|  | Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Pour le Royaume en Europe. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: <br>http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Voir aussi les art. 30 à 38 modifiés par les art. 1 à 3 du prot. d’amendement du 22 juin 1998, en vigueur pour la Suisse depuis le 2 déc. 2005 (RS 0.457.1).
 [^2]: Art. 1 al. 1 let. b de l’AF du 17 juin 1993 (RO 1994 918).
@@ -779,4 +778,3 @@ Tableau 5Nombre d’animaux utilisés dans des procédures exigées par la légi
 [^4]: RS 0.454
 [^5]: RS 0.452
 [^6]: RS 0.812.21
-[^7]: RO 1994 981, 2004 5001, 2010 3255, 2013 1241. Une version du champ d’application mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
