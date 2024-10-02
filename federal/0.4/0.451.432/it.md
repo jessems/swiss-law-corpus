@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2022-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220714/it/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220714-it-xml-3.xml"
+version: "2024-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20241003/it/xml/fedlex-data-admin-ch-eli-cc-2014-532-20241003-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo di Nagoya<br>sull’accesso alle risorse genetiche e la giusta ed equ
 
 Concluso a Nagoya il 29 ottobre 2010<br>Approvato dall’Assemblea federale il 21 marzo 2014[^1]<br>Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014<br>Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 14 luglio 2022)
+(Stato 3 ottobre 2024)
 
 Le Parti del presente Protocollo,
 
@@ -503,9 +503,9 @@ Allegato
 - p) il riconoscimento sociale;
 - q) la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
-Campo d’applicazione il 14 luglio 2022
+Campo d’applicazione il 3 ottobre 2024
 
-| Stati partecipanti | Ratificazione Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratificazione<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 6 giugno | 2018 A | 4 settembre | 2018 |
 | Albania | 29 gennaio | 2013 A | 12 ottobre | 2014 |
@@ -518,6 +518,7 @@ Campo d’applicazione il 14 luglio 2022
 | Bahrein | 22 febbraio | 2022 A | 23 maggio | 2022 |
 | Belarus | 26 giugno | 2014 A | 12 ottobre | 2014 |
 | Belgio<sup>*</sup> | 9 agosto | 2016 | 7 novembre | 2016 |
+| Bangladesh | 10 gennaio | 2023 | 10 aprile | 2023 |
 | Benin | 22 gennaio | 2014 | 12 ottobre | 2014 |
 | Bhutan | 30 settembre | 2013 | 12 ottobre | 2014 |
 | Bolivia | 6 ottobre | 2016 A | 4 gennaio | 2017 |
@@ -535,8 +536,10 @@ Campo d’applicazione il 14 luglio 2022
 | Comore | 28 maggio | 2013 A | 12 ottobre | 2014 |
 | Congo (Brazzaville) | 14 maggio | 2015 | 12 agosto | 2015 |
 | Congo (Kinshasa) | 4 febbraio | 2015 | 5 maggio | 2015 |
+| Corea del Nord | 1° ottobre | 2019 A | 30 dicembre | 2019 |
 | Corea del Sud | 19 maggio | 2017 | 17 agosto | 2017 |
 | Costa d’Avorio | 24 settembre | 2013 | 12 ottobre | 2014 |
+| Costa Rica | 25 settembre | 2024 | 24 dicembre | 2024 |
 | Croazia | 2 settembre | 2015 A | 1° dicembre | 2015 |
 | Cuba | 17 settembre | 2015 A | 16 dicembre | 2015 |
 | Danimarca <sup>b</sup> | 1° maggio | 2014 | 12 ottobre | 2014 |
@@ -550,7 +553,6 @@ Campo d’applicazione il 14 luglio 2022
 | Etiopia | 16 novembre | 2012 A | 12 ottobre | 2014 |
 | Figi | 24 ottobre | 2012 A | 12 ottobre | 2014 |
 | Filippine | 29 settembre | 2015 A | 28 dicembre | 2015 |
-| Corea del Nord | 1° ottobre | 2019 A | 30 dicembre | 2019 |
 | Finlandia | 3 giugno | 2016 | 1° settembre | 2016 |
 | Francia<sup>*</sup> | 31 agosto | 2016 | 29 novembre | 2016 |
 | Gabon | 11 novembre | 2011 | 12 ottobre | 2014 |
@@ -564,10 +566,12 @@ Campo d’applicazione il 14 luglio 2022
 | Guatemala | 18 giugno | 2014 | 12 ottobre | 2014 |
 | Guinea | 7 ottobre | 2014 | 5 gennaio | 2015 |
 | Guinea-Bissau | 24 settembre | 2013 | 12 ottobre | 2014 |
+| Guinea equatoriale | 4 ottobre | 2023 A | 2 gennaio | 2024 |
 | Guyana | 22 aprile | 2014 A | 12 ottobre | 2014 |
 | Honduras | 12 agosto | 2013 | 12 ottobre | 2014 |
 | India | 9 ottobre | 2012 | 12 ottobre | 2014 |
 | Indonesia | 24 settembre | 2013 | 12 ottobre | 2014 |
+| Irlanda | 28 aprile | 2023 | 27 luglio | 2023 |
 | Kazakistan | 17 giugno | 2015 A | 15 settembre | 2015 |
 | Kenya | 7 aprile | 2014 | 12 ottobre | 2014 |
 | Kirghizistan | 15 giugno | 2015 A | 13 settembre | 2015 |
@@ -602,7 +606,7 @@ Campo d’applicazione il 14 luglio 2022
 | Norvegia | 1° ottobre | 2013 | 12 ottobre | 2014 |
 | Oman | 23 giugno | 2020 A | 21 settembre | 2020 |
 | Paesi Bassi | 19 agosto | 2016 | 17 novembre | 2016 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 19 agosto | 2016 | 17 novembre | 2016 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 19 agosto | 2016 | 17 novembre | 2016 |
 | Pakistan | 23 novembre | 2015 A | 21 febbraio | 2016 |
 | Palau | 13 giugno | 2018 | 11 settembre | 2018 |
 | Panama | 12 dicembre | 2012 | 12 ottobre | 2014 |
@@ -645,7 +649,7 @@ Campo d’applicazione il 14 luglio 2022
 | Vietnam | 23 aprile | 2014 A | 12 ottobre | 2014 |
 | Zambia | 20 maggio | 2016 A | 18 agosto | 2016 |
 | Zimbabwe | 1° settembre | 2017 A | 30 novembre | 2017 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna<sup>a</sup> Il Prot. non si applica a Hong Kong e Macao.<sup>b</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna<sup>a</sup> Il Prot. non si applica a Hong Kong e Macao.<sup>b</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
 
 [^1]: RU 2014 2629
 [^2]: RS 0.451.43
