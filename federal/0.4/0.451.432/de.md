@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2022-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220714/de/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220714-de-xml-3.xml"
+version: "2024-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20241003/de/xml/fedlex-data-admin-ch-eli-cc-2014-532-20241003-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,19 +15,11 @@ AS **2014** 3141; BBl **2013** 3009
 
 Übersetzung
 
-Protokoll von Nagoya
+Protokoll von Nagoya<br>über den Zugang zu genetischen Ressourcen und die ausgewogene <br>und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden <br>Vorteile zum Übereinkommen über die biologische Vielfalt
 
-über den Zugang zu genetischen Ressourcen und die ausgewogene <br>und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden <br>Vorteile zum Übereinkommen über die biologische Vielfalt
+Abgeschlossen in Nagoya am 29. Oktober 2010<br>Von der Bundesversammlung genehmigt am 21. März 2014[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014<br>In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-Abgeschlossen in Nagoya am 29. Oktober 2010
-
-Von der Bundesversammlung genehmigt am 21. März 2014[^1]
-
-Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
-
-In Kraft getreten für die Schweiz am 12. Oktober 2014
-
-(Stand am 14. Juli 2022)
+(Stand am 3. Oktober 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -509,19 +501,21 @@ Anlage
 - p) soziale Anerkennung;
 - q) gemeinschaftliche Inhaberschaft an einschlägigen Rechten des geistigen Eigentums.
 
-Geltungsbereich am 14. Juli 2022
+Geltungsbereich am 3. Oktober 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 6. Juni | 2018 B | 4. September | 2018 |
 | Ägypten | 28. Oktober | 2013 | 12. Oktober | 2014 |
 | Albanien | 29. Januar | 2013 B | 12. Oktober | 2014 |
 | Angola | 6. Februar | 2017 B | 7. Mai | 2017 |
 | Antigua und Barbuda | 12. Dezember | 2016 | 12. März | 2017 |
+| Äquatorialguinea | 4. Oktober | 2023 B | 2. Januar | 2024 |
 | Argentinien* | 9. Dezember | 2016 | 9. März | 2017 |
 | Äthiopien | 16. November | 2012 B | 12. Oktober | 2014 |
 | Bahamas | 30. Dezember | 2021 B | 30. März | 2022 |
 | Bahrain | 22. Februar | 2022 B | 23. Mai | 2022 |
+| Bangladesch | 10. Januar | 2023 | 10. April | 2023 |
 | Belarus | 26. Juni | 2014 B | 12. Oktober | 2014 |
 | Belgien* | 9. August | 2016 | 7. November | 2016 |
 | Benin | 22. Januar | 2014 | 12. Oktober | 2014 |
@@ -533,6 +527,7 @@ Geltungsbereich am 14. Juli 2022
 | Burkina Faso | 10. Januar | 2014 | 12. Oktober | 2014 |
 | Burundi | 3. Juli | 2014 B | 12. Oktober | 2014 |
 | China <sup>a</sup> | 8. Juni | 2016 B | 6. September | 2016 |
+| Costa Rica | 25. September | 2024 | 24. Dezember | 2024 |
 | Côte d’Ivoire | 24. September | 2013 | 12. Oktober | 2014 |
 | Dänemark <sup>b</sup> | 1. Mai | 2014 | 12. Oktober | 2014 |
 | Deutschland | 21. April | 2016 | 20. Juli | 2016 |
@@ -557,6 +552,7 @@ Geltungsbereich am 14. Juli 2022
 | Honduras | 12. August | 2013 | 12. Oktober | 2014 |
 | Indien | 9. Oktober | 2012 | 12. Oktober | 2014 |
 | Indonesien | 24. September | 2013 | 12. Oktober | 2014 |
+| Irland | 28. April | 2023 | 27. Juli | 2023 |
 | Japan | 22. Mai | 2017 | 20. August | 2017 |
 | Jordanien | 10. Januar | 2012 | 12. Oktober | 2014 |
 | Kambodscha | 19. Januar | 2015 | 19. April | 2015 |
@@ -599,7 +595,7 @@ Geltungsbereich am 14. Juli 2022
 | Nepal | 28. Dezember | 2018 B | 28. März | 2019 |
 | Nicaragua | 12. Juni | 2020 B | 10. September | 2020 |
 | Niederlande | 19. August | 2016 | 17. November | 2016 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 19. August | 2016 | 17. November | 2016 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 19. August | 2016 | 17. November | 2016 |
 | Niger | 2. Juli | 2014 | 12. Oktober | 2014 |
 | Nigeria | 29. Juni | 2022 | 27. September | 2022 |
 | Norwegen | 1. Oktober | 2013 | 12. Oktober | 2014 |
@@ -651,7 +647,7 @@ Geltungsbereich am 14. Juli 2022
 | Vereinigtes Königreich | 22. Februar | 2016 | 22. Mai | 2016 |
 | Vietnam | 23. April | 2014 B | 12. Oktober | 2014 |
 | Zentralafrikanische Republik | 27. Juli | 2018 | 25. Oktober | 2018 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Hongkong und Macao.<sup>b</sup> Das Protokoll gilt nicht für Grönland und die Färöer. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Hongkong und Macao.<sup>b</sup> Das Protokoll gilt nicht für Grönland und die Färöer. |  |  |  |  |
 
 [^1]: AS 2014 2629
 [^2]: SR 0.451.43

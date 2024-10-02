@@ -4,28 +4,22 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2022-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220714/fr/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220714-fr-xml-3.xml"
+version: "2024-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20241003/fr/xml/fedlex-data-admin-ch-eli-cc-2014-532-20241003-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.451.432
 
-RO **2014** 3141; FF **2013** 2659
+<sup></sup>RO **2014** 3141; FF **2013** 2659
 
 Texte original
 
 Protocole de Nagoya<br>sur l’accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique
 
-Conclu à Nagoya le 29 octobre 2010
+Conclu à Nagoya le 29 octobre 2010<br>Approuvé par l’Assemblée fédérale le 21 mars 2014[^1]<br>Instrument de ratification déposé par la Suisse le 11 juillet 2014<br>Entré en vigueur pour la Suisse le 12 octobre 2014
 
-Approuvé par l’Assemblée fédérale le 21 mars 2014[^1]
-
-Instrument de ratification déposé par la Suisse le 11 juillet 2014
-
-Entré en vigueur pour la Suisse le 12 octobre 2014
-
-(Etat le 14 juillet 2022)
+(État le 3 octobre 2024)
 
 Les Parties au présent Protocole,
 
@@ -381,7 +375,7 @@ Les Parties encouragent les non-Parties à respecter le présent Protocole et à
 
 <sup>4.</sup> Dans le cadre du par. 1 ci-dessus, les Parties tiennent également compte des besoins des pays en développement Parties, en particulier ceux des pays les moins avancés et des petits États insulaires en développement parmi eux, ainsi que ceux des Parties à économie en transition, lorsqu’elles s’efforcent de déterminer et satisfaire leurs besoins en matière de création et de renforcement de capacités aux fins de l’application du présent Protocole.
 
-<sup>5.</sup> Les orientations fournies au mécanisme de financement de la Convention dans les décisions pertinentes de la Conférence des Parties, y compris celles qui ont été approuvées avant l’adoption du présent Protocole, s’appliquent, *mutatis muta**n**dis*, aux dispositions du présent article.
+<sup>5.</sup> Les orientations fournies au mécanisme de financement de la Convention dans les décisions pertinentes de la Conférence des Parties, y compris celles qui ont été approuvées avant l’adoption du présent Protocole, s’appliquent, *mutatis mutandis*, aux dispositions du présent article.
 
 <sup>6.</sup> Les pays développés Parties peuvent aussi fournir des ressources financières et autres ressources pour l’application des dispositions du présent Protocole, par des voies bilatérales, régionales et multilatérales, dont les pays en développement Parties et les Parties à économie en transition pourront user.
 
@@ -509,9 +503,9 @@ Annexe
 - p) reconnaissance sociale;
 - q) copropriété et droits de propriété intellectuelle pertinents.
 
-Champ d’application le 14 juillet 2022
+Champ d’application le 3 octobre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 6 juin | 2018 A | 4 septembre | 2018 |
 | Afrique du Sud | 10 janvier | 2013 | 12 octobre | 2014 |
@@ -524,11 +518,12 @@ Champ d’application le 14 juillet 2022
 | Autriche | 20 juillet | 2018 | 18 octobre | 2018 |
 | Bahamas | 30 décembre | 2021 A | 30 mars | 2022 |
 | Bahreïn | 22 février | 2022 A | 23 mai | 2022 |
+| Bangladesh | 10 janvier | 2023 | 10 avril | 2023 |
 | Bélarus | 26 juin | 2014 A | 12 octobre | 2014 |
 | Belgique* | 9 août | 2016 | 7 novembre | 2016 |
 | Bénin | 22 janvier | 2014 | 12 octobre | 2014 |
 | Bhoutan | 30 septembre | 2013 | 12 octobre | 2014 |
-| Bolivie | 6 octobre | 2016 A | 4 janvier |  |
+| Bolivie | 6 octobre | 2016 A | 4 janvier | 2017 |
 | Botswana | 21 février | 2013 A | 12 octobre | 2014 |
 | Brésil* | 4 mars | 2021 | 2 juin | 2021 |
 | Bulgarie | 11 août | 2016 | 9 novembre | 2016 |
@@ -542,6 +537,7 @@ Champ d’application le 14 juillet 2022
 | Congo (Kinshasa) | 4 février | 2015 | 5 mai | 2015 |
 | Corée (Nord) | 1<sup>er</sup> octobre | 2019 A | 30 décembre | 2019 |
 | Corée (Sud) | 19 mai | 2017 | 17 août | 2017 |
+| Costa Rica | 25 septembre | 2024 | 24 décembre | 2024 |
 | Côte d’Ivoire | 24 septembre | 2013 | 12 octobre | 2014 |
 | Croatie | 2 septembre | 2015 A | 1<sup>er</sup> décembre | 2015 |
 | Cuba | 17 septembre | 2015 A | 16 décembre | 2015 |
@@ -565,6 +561,7 @@ Champ d’application le 14 juillet 2022
 | Guatemala | 18 juin | 2014 | 12 octobre | 2014 |
 | Guinée | 7 octobre | 2014 | 5 janvier | 2015 |
 | Guinée-Bissau | 24 septembre | 2013 | 12 octobre | 2014 |
+| Guinée équatoriale | 4 octobre | 2023 A | 2 janvier | 2024 |
 | Guyana | 22 avril | 2014 A | 12 octobre | 2014 |
 | Honduras | 12 août | 2013 | 12 octobre | 2014 |
 | Hongrie | 29 avril | 2014 | 12 octobre | 2014 |
@@ -572,6 +569,7 @@ Champ d’application le 14 juillet 2022
 | Îles Salomon | 24 octobre | 2019 A | 22 janvier | 2020 |
 | Inde | 9 octobre | 2012 | 12 octobre | 2014 |
 | Indonésie | 24 septembre | 2013 | 12 octobre | 2014 |
+| Irlande | 28 avril | 2023 | 27 juillet | 2023 |
 | Japon | 22 mai | 2017 | 20 août | 2017 |
 | Jordanie | 10 janvier | 2012 | 12 octobre | 2014 |
 | Kazakhstan | 17 juin | 2015 A | 15 septembre | 2015 |
@@ -611,7 +609,7 @@ Champ d’application le 14 juillet 2022
 | Palaos | 13 juin | 2018 | 11 septembre | 2018 |
 | Panama | 12 décembre | 2012 | 12 octobre | 2014 |
 | Pays-Bas | 19 août | 2016 | 17 novembre | 2016 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 19 août | 2016 | 17 novembre | 2016 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 19 août | 2016 | 17 novembre | 2016 |
 | Pérou | 8 juillet | 2014 | 12 octobre | 2014 |
 | Philippines | 29 septembre | 2015 A | 28 décembre | 2015 |
 | Portugal | 11 avril | 2017 | 10 juillet | 2017 |
@@ -651,7 +649,7 @@ Champ d’application le 14 juillet 2022
 | Vietnam | 23 avril | 2014 A | 12 octobre | 2014 |
 | Zambie | 20 mai | 2016 A | 18 août | 2016 |
 | Zimbabwe | 1<sup>er</sup> septembre | 2017 A | 30 novembre | 2017 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Le Protocole ne s’applique pas à Hong Kong et Macao.<sup>b</sup> Le Protocole ne s’applique ni au Groenland ni aux îles Féroé. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas à Hong Kong et Macao.<sup>b</sup> Le Protocole ne s’applique ni au Groenland ni aux îles Féroé. |  |  |  |  |
 
 [^1]: RO 2014 2629
 [^2]: RS 0.451.43
