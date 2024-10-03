@@ -4,12 +4,14 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Convenzione dell'8 novembre 1968 sulla segnaletica stradale (con All.)"
 lang: "it"
-version: "2023-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20230620/it/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20230620-it-xml-20.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20241004/it/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20241004-it-xml-1.xml"
 format: "akn"
 ---
 
 0.741.20
+
+RU **1993** 498; FF **1978** I 1356
 
 Traduzione
 
@@ -17,7 +19,7 @@ Convenzione<br>sulla segnaletica stradale<sup>[^1]</sup>
 
 Conclusa a Vienna l’8 novembre 1968<br>Approvata dall’Assemblea federale il 15 dicembre 1978[^2]<br>Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 
-(Stato 20 giugno 2023)
+(Stato 4 ottobre 2024)
 
 Le Parti contraenti,
 
@@ -1658,11 +1660,12 @@ Legenda dei colori
 
 [Bild]
 
-Campo d’applicazione il 20 giugno 2023
+Campo d’applicazione il 4 ottobre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 febbraio | 2004 A | 6 febbraio | 2005 |
+| Andorra | 25 settembre | 2024 A | 25 settembre | 2025 |
 | Arabia Saudita<sup>*</sup> | 31 marzo | 2022 A | 31 marzo | 2023 |
 | Armenia** | 28 giugno | 2018 A | 28 giugno | 2019 |
 | Austria* | 11 agosto | 1981 | 11 agosto | 1982 |
@@ -1675,12 +1678,13 @@ Campo d’applicazione il 20 giugno 2023
 | Bulgaria* | 28 dicembre | 1978 | 28 dicembre | 1979 |
 | Ceca, Repubblica | 2 giugno | 1993 S | 1° gennaio | 1993 |
 | Cile | 27 dicembre | 1974 | 6 giugno | 1978 |
-| Cipro* | 16 agosto | 2016 A | 16 agosto | 2017 |
+| Cipro* ** | 16 agosto | 2016 A | 16 agosto | 2017 |
 | Congo (Kinshasa)* | 25 luglio | 1977 A | 25 luglio | 1978 |
 | Côte d’Ivoire* | 24 luglio | 1985 A | 24 luglio | 1986 |
 | Croazia | 2 novembre | 1993 S | 8 ottobre | 1991 |
 | Cuba* | 30 settembre | 1977 A | 30 settembre | 1978 |
 | Danimarca* | 3 novembre | 1986 | 3 novembre | 1987 |
+| Egitto | 15 dicembre | 2023 A | 15 dicembre | 2024 |
 | Emirati Arabi Uniti | 10 gennaio | 2007 A | 10 gennaio | 2008 |
 | Estonia* | 24 agosto | 1992 A | 24 agosto | 1993 |
 | Filippine | 27 dicembre | 1973 | 6 giugno | 1978 |
@@ -1688,7 +1692,7 @@ Campo d’applicazione il 20 giugno 2023
 | Francia* | 9 dicembre | 1971 | 6 giugno | 1978 |
 | Georgia | 15 maggio | 2001 A | 15 maggio | 2002 |
 | Germania* | 3 agosto | 1978 | 3 agosto | 1979 |
-| Grecia* | 18 dicembre | 1986 A | 18 dicembre | 1987 |
+| Grecia* ** | 18 dicembre | 1986 A | 18 dicembre | 1987 |
 | Guyana | 25 settembre | 2008 A | 25 settembre | 2009 |
 | India* | 10 marzo | 1980 A | 10 marzo | 1981 |
 | Iran | 21 maggio | 1976 | 6 giugno | 1978 |
@@ -1735,7 +1739,7 @@ Campo d’applicazione il 20 giugno 2023
 | Ungheria* | 16 marzo | 1976 | 6 giugno | 1978 |
 | Uzbekistan | 17 gennaio | 1995 | 17 gennaio | 1996 |
 | Vietnam* | 20 agosto | 2014 A | 20 agosto | 2015 |
-| * Riserve e dichiarazioni.** Obiezioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in francese e inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.<br>Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e <br>inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 Designazioni in applicazione dell’articolo 46 paragrafo 2 della Convenzione
 

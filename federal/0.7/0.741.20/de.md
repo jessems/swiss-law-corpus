@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Übereinkommen vom 8. November 1968 über Strassenverkehrszeichen (mit Anhängen)"
 lang: "de"
-version: "2023-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20230620/de/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20230620-de-xml-20.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20241004/de/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20241004-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1993** 498; BBl **1978** I 1440
 
 Abgeschlossen in Wien am 8. November 1968<br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991<br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 20. Juni 2023)
+(Stand am 4. Oktober 2024)
 
 Die Vertragsparteien,
 
@@ -129,7 +129,7 @@ Das in diesem Übereinkommen vorgeschriebene System umfasst folgende Gruppen von
 - c)[^10]
   Hinweiszeichen: Diese Zeichen sollen die Verkehrsteilnehmer leiten oder ihnen andere nützliche Hinweise geben; sie werden unterteilt in:
   - i) Zeichen der Unterrichtung und Hinweise auf Hilfseinrichtungen
-  - ii) Weg- und Vorwegweiser sowie Hinweiszeichen:<br> Vorwegweiser<br> Wegweiser<br> Strassenbezeichnungsschilder<br> Ortstafeln<br> Bestätigungszeichen<br> Hinweiszeichen
+  - ii) Weg- und Vorwegweiser sowie Hinweiszeichen: <br> Vorwegweiser <br> Wegweiser <br> Strassenbezeichnungsschilder <br> Ortstafeln <br> Bestätigungszeichen <br> Hinweiszeichen
   - iii) Zusatzschilder.
 - 2. Wo dieses Übereinkommen zwischen mehreren Zeichen oder mehreren Symbolen die Wahl lässt:
 - a) verpflichten sich die Vertragsparteien, für ihr gesamtes Hoheitsgebiet nur eines dieser Zeichen oder dieser Symbole anzunehmen;
@@ -1107,7 +1107,7 @@ Die in den einzelnen Staaten üblichen Symbole für Hilfsposten sind zu verwende
 
 #### 2. Verschiedene Symbole
 
-F 2 «Pannenhilfe»<br>F 3 «Fernsprecher»<br>F 4 «Tankstelle»<br>F 5 «Hotel» oder «Motel» <br>F 6 «Gasthaus»<br>F 7 «Erfrischungen»<br>F 8 «Rastplatz»<br>F 9 «Ausgangspunkt für Fusswanderungen» <br>F 10 «Zeltplatz»<br>F 11 «Wohnwagenplatz»<br>F 12 «Zelt- und Wohnwagenplatz» <br>F 13 «Jugendherberge»<br>F 14 «Notfalltelefon»<br>F 15 «Feuerlöscher»
+F 2 «Pannenhilfe» <br>F 3 «Fernsprecher» <br>F 4 «Tankstelle» <br>F 5 «Hotel» oder «Motel» <br>F 6 «Gasthaus» <br>F 7 «Erfrischungen» <br>F 8 «Rastplatz» <br>F 9 «Ausgangspunkt für Fusswanderungen» <br>F 10 «Zeltplatz» <br>F 11 «Wohnwagenplatz» <br>F 12 «Zelt- und Wohnwagenplatz» <br>F 13 «Jugendherberge» <br>F 14 «Notfalltelefon» <br>F 15 «Feuerlöscher»
 
 ## Abschnitt G Wegweiser sowie Verhaltenshinweise
 
@@ -1603,11 +1603,13 @@ Farben
 
 [Bild]
 
-Geltungsbereich am 20. Juni 2023
+Geltungsbereich am 4. Oktober 2024
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Ägypten | 15. Dezember | 2023 B | 15. Dezember | 2024 |
 | Albanien | 6. Februar | 2004 B | 6. Februar | 2005 |
+| Andorra | 25. September | 2024 B | 25. September | 2025 |
 | Armenien** | 28. Juni | 2018 B | 28. Juni | 2019 |
 | Aserbaidschan* | 22. Februar | 2011 B | 22. Februar | 2012 |
 | Bahrain | 4. Mai | 1973 B | 6. Juni | 1978 |
@@ -1624,7 +1626,7 @@ Geltungsbereich am 20. Juni 2023
 | Finnland* | 1. April | 1985 | 1. April | 1986 |
 | Frankreich* | 9. Dezember | 1971 | 6. Juni | 1978 |
 | Georgien | 15. Mai | 2001 B | 15. Mai | 2002 |
-| Griechenland* | 18. Dezember | 1986 B | 18. Dezember | 1987 |
+| Griechenland* ** | 18. Dezember | 1986 B | 18. Dezember | 1987 |
 | Guyana | 25. September | 2008 B | 25. September | 2009 |
 | Indien* | 10. März | 1980 B | 10. März | 1981 |
 | Irak* | 18. Dezember | 1988 B | 18. Dezember | 1989 |
@@ -1679,8 +1681,8 @@ Geltungsbereich am 20. Juni 2023
 | Vereinigte Arabische Emirate | 10. Januar | 2007 B | 10. Januar | 2008 |
 | Vietnam<sup>*</sup> | 20. August | 2014 B | 20. August | 2015 |
 | Zentralafrikanische Republik | 3. Februar | 1988 B | 3. Februar | 1989 |
-| Zypern<sup>*</sup> | 16. August | 2016 B | 16. August | 2017 |
-| * Vorbehalte und Erklärungen. ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| Zypern* * | 16. August | 2016 B | 16. August | 2017 |
+| * Vorbehalte und Erklärungen. ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Bezeichnung in Anwendung von Artikel 46 Absatz 2 des Übereinkommens
 
