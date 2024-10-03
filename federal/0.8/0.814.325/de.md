@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend persistente organische Schadstoffe (mit Anhängen)"
 lang: "de"
-version: "2023-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20230226/de/xml/fedlex-data-admin-ch-eli-cc-2003-664-20230226-de-xml-3.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20241004/de/xml/fedlex-data-admin-ch-eli-cc-2003-664-20241004-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>zu dem Übereinkommen von 1979 über weiträumige grenzüberschrei
 
 Abgeschlossen in Aarhus am 24. Juni 1998 <br>Von der Bundesversammlung genehmigt am 19. September 2000[^1] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 14. November 2000 <br>In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 26. Februar 2023)
+(Stand am 4. Oktober 2024)
 
 *Die Vertragsparteien,*
 
@@ -63,31 +63,49 @@ sind wie folgt übereingekommen:
 
 Im Sinne dieses Protokolls:
 
-- 1. bedeutet «Übereinkommen» das am 13. November 1979 in Genf geschlossene Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung;
-- 2. bedeutet «EMEP» das Programm über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa;
-- 3. bedeutet «Exekutivorgan» das gemäss Artikel 10 Absatz 1 des Übereinkommens gebildete Exekutivorgan für das Übereinkommen;
-- 4. bedeutet «Kommission» die Wirtschaftskommission der Vereinten Nationen für Europa;
-- 5. bedeutet «Vertragsparteien» die Vertragsparteien dieses Protokolls, soweit der Zusammenhang nichts anderes erfordert;
-- 6. bedeutet «geografischer Anwendungsbereich des EMEP» das Gebiet, das in Artikel 1 Absatz 4 des am 28. September 1984[^5] in Genf angenommenen Protokolls zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) festgelegt ist;
-- 7.
-  bedeutet «persistente organische Schadstoffe» (POP – persistent organic pollutants) organische Stoffe, die:
-  - i) toxische Merkmale besitzen,
-  - ii) persistent sind,
-  - iii) bioakkumulieren,
-  - iv) zu weiträumigem grenzüberschreitendem atmosphärischem Transport und Ablagerung neigen, und
-  - v) wahrscheinlich signifikante nachteilige Wirkungen auf die menschliche Gesundheit oder die Umwelt nahe bei und entfernt von ihren Quellen ausüben;
-- 8.
-  bedeutet «Stoff» ein einzelner chemischer Stoff oder eine Reihe von chemischen Stoffen, die eine spezielle Gruppe bilden, da sie:
-  - a) ähnliche Eigenschaften aufweisen und zusammen in die Umgebung emittiert werden, oder
-  - b) ein normalerweise als ein einzelner Artikel vermarktetes Gemisch bilden;
-- 9. bedeutet «Emission» die Freisetzung eines Stoffes aus einer Punktquelle oder einer diffusen Quelle in die Atmosphäre;
-- 10. bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste Einrichtung, Anlage oder Ausrüstung, das bzw. die einen persistenten organischen Schadstoff direkt oder indirekt in die Atmosphäre freisetzt oder freisetzen kann;
-- 11. bedeutet «Kategorie grösserer ortsfester Quellen» jede in Anhang VIII aufgeführte Kategorie ortsfester Quellen;
-- 12.
-  bedeutet ‹neue ortsfeste Quelle› jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation begonnen wurde nach Ablauf von zwei Jahren nach dem Inkrafttreten für eine Vertragspartei:
-  - a) des vorliegenden Protokolls; oder
-  - b) einer Änderung des vorliegenden Protokolls, die für eine ortsfeste Quelle entweder neue Grenzwerte in Anhang IV Teil II einführt oder die Kategorie, unter die diese Quelle fällt, in Anhang VIII aufnimmt.
-- Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist.[^6]
+<sup>1.</sup> bedeutet «Übereinkommen» das am 13. November 1979 in Genf geschlossene Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung;
+
+<sup>2.</sup> bedeutet «EMEP» das Programm über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa;
+
+<sup>3.</sup> bedeutet «Exekutivorgan» das gemäss Artikel 10 Absatz 1 des Übereinkommens gebildete Exekutivorgan für das Übereinkommen;
+
+<sup>4.</sup> bedeutet «Kommission» die Wirtschaftskommission der Vereinten Nationen für Europa;
+
+<sup>5.</sup> bedeutet «Vertragsparteien» die Vertragsparteien dieses Protokolls, soweit der Zusammenhang nichts anderes erfordert;
+
+<sup>6.</sup> bedeutet «geografischer Anwendungsbereich des EMEP» das Gebiet, das in Artikel 1 Absatz 4 des am 28. September 1984[^5] in Genf angenommenen Protokolls zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) festgelegt ist;
+
+<sup>7.</sup>
+
+bedeutet «persistente organische Schadstoffe» (POP – persistent organic pollutants) organische Stoffe, die:
+
+- i) toxische Merkmale besitzen,
+- ii) persistent sind,
+- iii) bioakkumulieren,
+- iv) zu weiträumigem grenzüberschreitendem atmosphärischem Transport und Ablagerung neigen, und
+- v) wahrscheinlich signifikante nachteilige Wirkungen auf die menschliche Gesundheit oder die Umwelt nahe bei und entfernt von ihren Quellen ausüben;
+
+<sup>8.</sup>
+
+bedeutet «Stoff» ein einzelner chemischer Stoff oder eine Reihe von chemischen Stoffen, die eine spezielle Gruppe bilden, da sie:
+
+- a) ähnliche Eigenschaften aufweisen und zusammen in die Umgebung emittiert werden, oder
+- b) ein normalerweise als ein einzelner Artikel vermarktetes Gemisch bilden;
+
+<sup>9.</sup> bedeutet «Emission» die Freisetzung eines Stoffes aus einer Punktquelle oder einer diffusen Quelle in die Atmosphäre;
+
+<sup>10.</sup> bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste Einrichtung, Anlage oder Ausrüstung, das bzw. die einen persistenten organischen Schadstoff direkt oder indirekt in die Atmosphäre freisetzt oder freisetzen kann;
+
+<sup>11.</sup> bedeutet «Kategorie grösserer ortsfester Quellen» jede in Anhang VIII aufgeführte Kategorie ortsfester Quellen;
+
+<sup>12.</sup>
+
+bedeutet ‹neue ortsfeste Quelle› jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation begonnen wurde nach Ablauf von zwei Jahren nach dem Inkrafttreten für eine Vertragspartei:
+
+- a) des vorliegenden Protokolls; oder
+- b) einer Änderung des vorliegenden Protokolls, die für eine ortsfeste Quelle entweder neue Grenzwerte in Anhang IV Teil II einführt oder die Kategorie, unter die diese Quelle fällt, in Anhang VIII aufnimmt.
+
+Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist.[^6]
 
 ###### Art. 2 Ziel
 
@@ -494,7 +512,7 @@ Einschlägige Definitionen befinden sich im Anhang III dieses Protokolls.
 
 ## II. Grössere ortsfeste Quellen von POP-Emissionen
 
-7. PCDD/F werden bei thermischen Prozessen, bei denen organische Stoffe und Chlor eine Rolle spielen, als Ergebnis einer unvollständigen Verbrennung oder chemischen Reaktion emittiert. Grössere ortsfeste Quellen von PCDD/F können unter anderem sein
+7. PCDD/F werden bei thermischen Prozessen, bei denen organische Stoffe und Chlor eine Rolle spielen, als Ergebnis einer unvollständigen Verbrennung oder chemischen Reaktion emittiert. Grössere ortsfeste Quellen von PCDD/F können unter anderem sein:
 
 - a) Abfallverbrennung einschliesslich Abfallmitverbrennung;
 - b) thermische metallurgische Verfahren, z. B. Herstellung von Aluminium und anderen Nichteisenmetallen, Eisen und Stahl;
@@ -535,7 +553,6 @@ Anhang VI
   für bestehende ortsfeste Quellen:
   - i) acht Jahre ab dem Zeitpunkt des Inkrafttretens der betreffenden Änderung für eine Vertragspartei, oder
   - ii) für eine Vertragspartei, die ein Staat im Übergang zur Marktwirtschaft ist, bis zu fünfzehn Jahre ab dem Zeitpunkt des Inkrafttretens der betreffenden Änderung für diese Vertragspartei.
-- [tab]
 
 Anhang VII
 
@@ -566,9 +583,9 @@ Nicht in diesem Verzeichnis inbegriffen sind Anlagen oder Teile von Anlagen für
 | 13 | Spezifische chemische Produktionsprozesse, bei denen unbeabsichtigt gebildete persistente organische Schadstoffe freigesetzt werden, insbesondere Produktion von Chlorphenolen und Chloranil |
 | 14 | Thermische Prozesse in der Metallindustrie, Verfahren auf Chlorbasis. |
 
-Geltungsbereich am 20. Januar 2022
+Geltungsbereich am 4. Oktober 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Belgien | 25. Mai | 2006 | 23. August | 2006 |
 | Bulgarien | 5. Dezember | 2001 | 23. Oktober | 2003 |
@@ -578,6 +595,7 @@ Geltungsbereich am 20. Januar 2022
 | Europäische Union | 30. April | 2004 | 29. Juli | 2004 |
 | Finnland* | 3. September | 2002 | 23. Oktober | 2003 |
 | Frankreich | 25. Juli | 2003 | 23. Oktober | 2003 |
+| Irland | 9. März | 2021 | 7. Juni | 2021 |
 | Island | 29. Mai | 2003 | 23. Oktober | 2003 |
 | Italien | 20. Juni | 2006 | 18. September | 2006 |
 | Kanada | 18. Dezember | 1998 | 23. Oktober | 2003 |
@@ -603,7 +621,7 @@ Geltungsbereich am 20. Januar 2022
 | Ungarn | 7. Januar | 2004 | 6. April | 2004 |
 | Vereinigtes Königreich | 2. September | 2005 | 1. Dezember | 2005 |
 | Zypern | 2. September | 2004 | 1. Dezember | 2004 |
-| <sup>*</sup> Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärung
 

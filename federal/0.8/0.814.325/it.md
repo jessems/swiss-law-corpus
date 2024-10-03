@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocollo del 24 giugno 1998 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo agli inquinanti organici persistenti (con Allegati)"
 lang: "it"
-version: "2023-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20230226/it/xml/fedlex-data-admin-ch-eli-cc-2003-664-20230226-it-xml-3.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20241004/it/xml/fedlex-data-admin-ch-eli-cc-2003-664-20241004-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo<br>alla Convenzione del 1979 sull’inquinamento atmosferico <br>attr
 
 Concluso a Aarhus il 24 giugno 1998<br>Approvato dall’Assemblea federale il 19 settembre 2000[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 14 novembre 2000<br>Entrato in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 26 febbraio 2023)
+(Stato 4 ottobre 2024)
 
 Le Parti,
 
@@ -63,31 +63,49 @@ hanno convenuto quanto segue:
 
 Ai fini del presente Protocollo:
 
-- 1. Per «Convenzione» s’intende la Convenzione sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, adottata a Ginevra il 13 novembre 1979.
-- 2. Per «EMEP» s’intende il Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa.
-- 3. Per «Organo esecutivo» s’intende l’organo esecutivo della Convenzione, istituito in attuazione del paragrafo uno dell’articolo 10 della Convenzione.
-- 4. Per «Commissione» s’intende la Commissione economica delle Nazioni Unite per l’Europa.
-- 5. Per «Parti» salvo che il contesto si opponga a tale interpretazione, s’intendono le «Parti al presente Protocollo».
-- 6. Per «zona geografica delle attività dell’EMEP» s’intende la zona definita al paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 1984[^5].
-- 7.
-  Per «inquinanti organici persistenti» (POP) s’intendono le sostanze organiche che:
-  - i) possiedono caratteristiche tossiche;
-  - ii) sono persistenti;
-  - ii) sono suscettibili di bio-accumulazione;
-  - iv) possono con facilità essere trasportate nell’atmosfera al di là delle frontiere per lunghe distanze e depositarsi lontano dal luogo di emissione;
-  - v) rischiano di avere rilevanti effetti nocivi per la salute e l’ambiente sia in prossimità che a grande distanza dalla fonte.
-- 8.
-  Per «materia» s’intende una specie chimica unica, o più specie chimiche costituenti un gruppo particolare, per il fatto:
-  - a) che hanno proprietà analoghe o che sono emesse congiuntamente nell’ambiente; oppure
-  - b) che formano una miscela generalmente commercializzata in quanto articolo unico.
-- 9. Per «emissione» s’intende lo scarico nell’atmosfera di una materia in provenienza da una fonte precisa o diffusa.
-- 10. Per «fonte fissa» s’intende ogni fabbricato, struttura, dispositivo, impianto o attrezzatura che emette o può emettere direttamente o indirettamente nell’atmosfera un inquinante organico persistente.
-- 11. Per «categoria di grandi fonti fisse» s’intende ogni categoria di fonti fisse di cui all’annesso VIII.
-- 12.
-  per ‹fonte fissa nuova› s’intende qualsiasi fonte fissa la cui costruzione o modifica sostanziale sia iniziata trascorsi due anni dall’entrata in vigore per una Parte:
-  - a) del presente protocollo; oppure
-  - b) di un emendamento del presente protocollo che, per quanto riguarda una fonte fissa, introduce nuovi valori limite nella parte II dell’allegato IV, oppure introduce nell’allegato VIII la categoria nella quale tale fonte rientra.
-  - [tab] Spetta alle autorità nazionali competenti stabilire se una modifica sia sostanziale o meno, tenendo conto di fattori quali i benefici ambientali derivanti da tale modifica.[^6]
+<sup>1.</sup> Per «Convenzione» s’intende la Convenzione sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, adottata a Ginevra il 13 novembre 1979.
+
+<sup>2.</sup> Per «EMEP» s’intende il Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa.
+
+<sup>3.</sup> Per «Organo esecutivo» s’intende l’organo esecutivo della Convenzione, istituito in attuazione del paragrafo uno dell’articolo 10 della Convenzione.
+
+<sup>4.</sup> Per «Commissione» s’intende la Commissione economica delle Nazioni Unite per l’Europa.
+
+<sup>5.</sup> Per «Parti» salvo che il contesto si opponga a tale interpretazione, s’intendono le «Parti al presente Protocollo».
+
+<sup>6.</sup> Per «zona geografica delle attività dell’EMEP» s’intende la zona definita al paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 1984[^5].
+
+<sup>7.</sup>
+
+Per «inquinanti organici persistenti» (POP) s’intendono le sostanze organiche che:
+
+- i) possiedono caratteristiche tossiche;
+- ii) sono persistenti;
+- ii) sono suscettibili di bio-accumulazione;
+- iv) possono con facilità essere trasportate nell’atmosfera al di là delle frontiere per lunghe distanze e depositarsi lontano dal luogo di emissione;
+- v) rischiano di avere rilevanti effetti nocivi per la salute e l’ambiente sia in prossimità che a grande distanza dalla fonte.
+
+<sup>8.</sup>
+
+Per «materia» s’intende una specie chimica unica, o più specie chimiche costituenti un gruppo particolare, per il fatto:
+
+- a) che hanno proprietà analoghe o che sono emesse congiuntamente nell’ambiente; oppure
+- b) che formano una miscela generalmente commercializzata in quanto articolo unico.
+
+<sup>9.</sup> Per «emissione» s’intende lo scarico nell’atmosfera di una materia in provenienza da una fonte precisa o diffusa.
+
+<sup>10.</sup> Per «fonte fissa» s’intende ogni fabbricato, struttura, dispositivo, impianto o attrezzatura che emette o può emettere direttamente o indirettamente nell’atmosfera un inquinante organico persistente.
+
+<sup>11.</sup> Per «categoria di grandi fonti fisse» s’intende ogni categoria di fonti fisse di cui all’annesso VIII.
+
+<sup>12.</sup>
+
+Per ‹fonte fissa nuova› s’intende qualsiasi fonte fissa la cui costruzione o modifica sostanziale sia iniziata trascorsi due anni dall’entrata in vigore per una Parte:
+
+- a) del presente protocollo; oppure
+- b) di un emendamento del presente protocollo che, per quanto riguarda una fonte fissa, introduce nuovi valori limite nella parte II dell’allegato IV, oppure introduce nell’allegato VIII la categoria nella quale tale fonte rientra.
+
+Spetta alle autorità nazionali competenti stabilire se una modifica sia sostanziale o meno, tenendo conto di fattori quali i benefici ambientali derivanti da tale modifica.[^6]
 
 ###### Art. 2 Oggetto
 
@@ -491,7 +509,8 @@ Il concetto di migliore tecnologia disponibile non intende stabilire una partico
 - a) i policlorodibenzo-p-diossine/furanni (PCDD/PCDF);
 - b) l’esaclorobenzene (HCB);
 - c) gli idrocarburi aromatici policiclici (HAP).
-- [tab] Le definizioni corrispondenti sono fornite all’annesso III del presente Protocollo.
+
+Le definizioni corrispondenti sono fornite all’annesso III del presente Protocollo.
 
 ## II. Grandi fonti fisse di emissioni di POP
 
@@ -566,7 +585,7 @@ La presente lista non comprende gli impianti o parti d’impianti utilizzati per
 | 13 | Processi specifici di produzione di sostanze chimiche con formazione ed emissione non intenzionale di inquinanti organici persistenti, e in particolare la produzione di clorofenoli e cloranile. |
 | 14 | Processi termici nell’industria metallurgica, metodi a base di cloro. |
 
-Campo d’applicazione il 20 gennaio 2022
+Campo d’applicazione il 4 ottobre 2024
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -582,6 +601,7 @@ Campo d’applicazione il 20 gennaio 2022
 | Finlandia<sup>*</sup> | 3 settembre | 2002 | 23 ottobre | 2003 |
 | Francia | 25 luglio | 2003 | 23 ottobre | 2003 |
 | Germania | 25 aprile | 2002 | 23 ottobre | 2003 |
+| Irlanda | 9 marzo | 2021 | 7 giugno | 2021 |
 | Islanda | 29 maggio | 2003 | 23 ottobre | 2003 |
 | Italia | 20 giugno | 2006 | 18 settembre | 2006 |
 | Lettonia | 28 ottobre | 2004 | 26 gennaio | 2005 |
@@ -603,7 +623,7 @@ Campo d’applicazione il 20 gennaio 2022
 | Svizzera | 14 novembre | 2000 | 23 ottobre | 2003 |
 | Ungheria | 7 gennaio | 2004 | 6 aprile | 2004 |
 | Unione europea | 30 aprile | 2004 | 29 luglio | 2004 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/> Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 Dichiarazione
 
