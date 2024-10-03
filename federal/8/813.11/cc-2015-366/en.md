@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinance of 5 June 2015 on Protection against Dangerous Substances and Preparations (Chemicals Ordinance, ChemO)"
 short: "ChemO"
 lang: "en"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241001/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241001-en-xml-2.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241004/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241004-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Dangerous Substances and Preparations
 
 (Chemicals Ordinance, ChemO)
 
-of 5 June 2015 (Status as of 1 October 2024)
+of 5 June 2015 (Status as of 4 October 2024)
 
 The Swiss Federal Council,
 
@@ -222,7 +222,7 @@ In the case of substances or preparations imported from a member state of the EE
 
 ###### Art. 10a[^50] Official languages
 
-- [tab] The official languages are German, French and Italian.
+The official languages are German, French and Italian.
 
 ###### Art. 11 Labelling of aerosol dispensers
 
@@ -348,7 +348,7 @@ Paragraph 2 does not apply in cases where:
 
 The exposure scenarios must be prepared in accordance with the provisions of Section 5.1 of Annex I to the REACH Regulation[^65].
 
-###### Art. 18 Purpose of the data safety sheet
+###### Art. 18 Purpose of the safety data sheet
 
 Safety data sheets are designed to enable professional users or traders to take the measures required for health protection, occupational safety and environmental protection.
 
@@ -834,7 +834,7 @@ The reporting requirements specified in this Chapter do not apply to:
   - 2. do not leave the manufacturing site, or
   - 3. are placed on the market in quantities less than 100kg per year;
 - b.[^109] substances and preparations which are placed on the market solely for the purposes of analysis, research or development;
-- [tab] b<sup>bis</sup>.[^110] substances that are placed on the market solely for training purposes;
+- b<sup>bis</sup>.[^110] substances that are placed on the market solely for training purposes;
 - c. substances and preparations used exclusively for foodstuffs, therapeutic products or animal feedingstuffs;
 - d.[^111] …
 - e. explosives and pyrotechnic devices which require authorisation under the Explosives Ordinance of 27 November 2000[^112];
@@ -1811,7 +1811,7 @@ The substances “Pigment Red 3100 (TKP 50106)”, “Fadex (MU05004) AS PK” a
 [^21]: SR 814.82
 [^22]: Inserted by No III 1 of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 [^23]: Amended by No I of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
-[^24]: Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
+[^24]: Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801). The correction of 4 Oct. 2024 relates to the French text only (AS 2024 536).
 [^25]: Amended by No I of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
 [^26]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Regulation (EU) No (EU) 2021/2204, OJ L 446 of 14.12.2021, p. 34.
 [^27]: The correction of 5 May 2022 concerns the French text only (AS 2022 273).
@@ -1975,8 +1975,8 @@ The substances “Pigment Red 3100 (TKP 50106)”, “Fadex (MU05004) AS PK” a
 [^185]: SR 941.20
 [^186]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2024/197, OJ. L, 2024/197 of 5.1.2024.
 [^187]: Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) 2023/464, OJ. L 68 of 6.3.2023, p. 37.
-[^188]: The OECD Guidelines for the Testing of Chemicals are available online free of charge at: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en.
-[^189]: The Manual (eighth revised edition 2023) is available free of charge online at: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023.
+[^188]: The OECD Guidelines for the Testing of Chemicals are available online free of charge at: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en .
+[^189]: The Manual (eighth revised edition 2023) is available free of charge online at: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023 .
 [^190]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Commission Regulation (EU) 2015/830, OJ L 132 of 29.5.2015, p. 8.
 [^191]: Commission Regulation (EU) No 286/2011 of 10 March 2011 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 83 of 30.3.2011, p. 1.
 [^192]: Commission Regulation (EU) No 487/2013 of 8 May 2013 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 149 of 1.6.2013, p. 1.
@@ -2004,4 +2004,4 @@ The substances “Pigment Red 3100 (TKP 50106)”, “Fadex (MU05004) AS PK” a
 [^214]: The number of the R phrase need not appear in the labelling.
 [^215]: The amendments may be consulted under AS 2015 1903.
 [^216]: This Annex is not published in the AS or the SR. Its content is available free of charge at https://fedlex.data.admin.ch/eli/oc/2022/444 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The list of substances for which no notification is required has been updated to 1 Sept 2022 and contains 0 substances.
-[^217]: The content of the list may be inspected free of charge in accordance with the previous law at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Chemicals Ordinance. Until the Amendment of 9 August 2022, the list applies in its version of 1 May 2022 and contains the 3 substances mentioned.
+[^217]: The content of the list may be inspected free of charge in accordance with the previous law at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Chemicals Ordinance. Until the Amendment of 9 August 2022, the list applies in its version of 1 May 2022 and contains the 3 substances mentioned..
