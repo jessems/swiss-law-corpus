@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Convention du 8 novembre 1968 sur la signalisation routière (avec annexes)"
 lang: "fr"
-version: "2023-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20230620/fr/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20230620-fr-xml-20.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20241004/fr/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20241004-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur la signalisation routière<sup>[^1]</sup>
 
 Conclue à Vienne le 8 novembre 1968<br>Approuvée par l’Assemblée fédérale le 15 décembre 1978[^2]<br>Instrument de ratification déposé par la Suisse le 11 décembre 1991<br>Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(État le 20 juin 2023)
+(État le 4 octobre 2024)
 
 Les Parties contractantes,
 
@@ -1639,12 +1639,13 @@ Légende des couleurs
 
 [Bild]
 
-Champ d’application le 20 juin 2023
+Champ d’application le 4 octobre 2024
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 6 février | 2004 A | 6 février | 2005 |
 | Allemagne* | 3 août | 1978 | 3 août | 1979 |
+| Andorre | 25 septembre | 2024 A | 25 septembre | 2025 |
 | Arabie Saoudite* | 31 mars | 2022 A | 31 mars | 2023 |
 | Arménie** | 28 juin | 2018 A | 28 juin | 2019 |
 | Autriche* | 11 août | 1981 | 11 août | 1982 |
@@ -1656,18 +1657,19 @@ Champ d’application le 20 juin 2023
 | Bosnie et Herzégovine | 12 janvier | 1994 S | 6 mars | 1992 |
 | Bulgarie* | 28 décembre | 1978 | 28 décembre | 1979 |
 | Chili | 27 décembre | 1974 | 6 juin | 1978 |
-| Chypre* | 16 août | 2016 A | 16 août | 2017 |
+| Chypre* ** | 16 août | 2016 A | 16 août | 2017 |
 | Congo (Kinshasa)* | 25 juillet | 1977 A | 25 juillet | 1978 |
 | Côte d’Ivoire* | 24 juillet | 1985 A | 24 juillet | 1986 |
 | Croatie | 2 novembre | 1993 S | 8 octobre | 1991 |
 | Cuba* | 30 septembre | 1977 A | 30 septembre | 1978 |
 | Danemark* | 3 novembre | 1986 | 3 novembre | 1987 |
 | Émirats arabes unis | 10 janvier | 2007 A | 10 janvier | 2008 |
+| Égypte | 15 décembre | 2023 A | 15 décembre | 2024 |
 | Estonie* | 24 août | 1992 A | 24 août | 1993 |
 | Finlande* | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
 | France* | 9 décembre | 1971 | 6 juin | 1978 |
 | Géorgie | 15 mai | 2001 A | 15 mai | 2002 |
-| Grèce* | 18 décembre | 1986 A | 18 décembre | 1987 |
+| Grèce* ** | 18 décembre | 1986 A | 18 décembre | 1987 |
 | Guyana | 25 septembre | 2008 A | 25 septembre | 2009 |
 | Hongrie* | 16 mars | 1976 | 6 juin | 1978 |
 | Inde* | 10 mars | 1980 A | 10 mars | 1981 |
@@ -1715,8 +1717,8 @@ Champ d’application le 20 juin 2023
 | Turkménistan | 14 juin | 1993 A | 14 juin | 1994 |
 | Turquie<sup>*</sup> | 17 mai | 2023 A | 17 mai | 2024 |
 | Ukraine* | 12 juillet | 1974 | 6 juin | 1978 |
-| Vietnam<sup>*</sup> | 20 août | 2014 A | 20 août | 2015 |
-| * Réserves et déclarations.** Objections.<br>Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| Vietnam* | 20 août | 2014 A | 20 août | 2015 |
+| * Réserves et déclarations.** Objections.<br>Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Désignations en application de l’art. 46, par. 2, de la convention
 
