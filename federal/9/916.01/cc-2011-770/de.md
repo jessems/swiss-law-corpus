@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241001-de-xml-1.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241004/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241004-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Oktober 2024)
+vom 26. Oktober 2011 (Stand am 4. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -2817,7 +2817,7 @@ Anhang 4
 | 10 000 t brutto | 5. März – 31. Dezember |
 | 10 000 t brutto | 7. Mai – 31. Dezember |
 | 15 000 t brutto | 3. September – 31. Dezember |
-| 15 000 t brutto | 5. November – 31. Dezember |
+| 15 000 t brutto | 4. Oktober – 31. Dezember |
 
 Anhang 5
 
