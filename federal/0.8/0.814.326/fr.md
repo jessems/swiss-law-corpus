@@ -4,14 +4,14 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux métaux lourds (avec annexes)"
 lang: "fr"
-version: "2022-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20220208/fr/xml/fedlex-data-admin-ch-eli-cc-2004-141-20220208-fr-xml-2.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20241004/fr/xml/fedlex-data-admin-ch-eli-cc-2004-141-20241004-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.814.326
 
-RO **2004** 1191; FF **2000** 2903
+<sup></sup>RO **2004** 1191; FF **2000** 2903
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 14 novembre 2000
 
 Entré en vigueur pour la Suisse le 29 décembre 2003
 
-(Etat le 8 février 2022)
+(État le 4 octobre 2024)
 
 Les Parties,
 
@@ -426,7 +426,7 @@ Annexe V
 
 7. La surveillance des substances polluantes pertinentes et les mesures des paramètres de fonctionnement, ainsi que l’assurance qualité des systèmes automatisés de mesure et les mesures de référence pour l’étalonnage de ces systèmes, sont conformes aux normes fixées par le Comité européen de normalisation (CEN). A défaut de celles-ci, ce sont les normes de l’Organisation internationale de normalisation (ISO) ou des normes nationales ou internationales garantissant la communication de données d’une qualité scientifique équivalente qui s’appliquent.
 
-Installations de combustion (chaudières et récupérateurs<br>de chaleur industrielle) d’une puissance thermique nominale supérieure<br>à 50 MWth**[^29]** (annexe II, catégorie 1)
+Installations de combustion (chaudières et récupérateurs<br>de chaleur industrielle) d’une puissance thermique nominale supérieure<br>à 50 MWth[^29] (annexe II, catégorie 1)
 
 8. Valeurs limites pour les émissions de poussières provenant de la combustion de combustibles solides et liquides, autres que la biomasse et la tourbe[^30]:
 
@@ -629,9 +629,9 @@ Annexe VII
 - f) Peintures contenant du mercure (les mesures prises comprennent l’interdiction de toutes ces peintures, l’interdiction de ces peintures pour une utilisation intérieure ou sur les jouets destinés aux enfants et l’interdiction de l’utilisation du mercure dans les peintures anticorrosion); et
 - g) Piles et accumulateurs contenant du mercure autres que ceux visés à l’annexe VI (les mesures prises comprennent la diminution de la teneur en mercure grâce à des programmes tant volontaires que réglementaires, la perception de taxes et redevances environnementales et des programmes volontaires de recyclage).
 
-Champ d’application le 10 mai 2017
+Champ d’application le 4 octobre 2024
 
-| États parties | Adhésion (A) Ratification |  | Entrée en vigueur |  |
+| États parties | Adhésion (A)<br>Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 30 septembre | 2003 | 29 décembre | 2003 |
 | Autriche* | 17 décembre | 2003 | 16 mars | 2004 |
@@ -641,12 +641,13 @@ Champ d’application le 10 mai 2017
 | Chypre | 2 septembre | 2004 | 1<sup>er</sup> décembre | 2004 |
 | Croatie | 6 septembre | 2007 | 5 décembre | 2007 |
 | Danemark | 12 juillet | 2001 | 29 décembre | 2003 |
-| Espagne | 21 septembre | 2011 | 20 décembre | 2011 |
+| Espagne* | 21 septembre | 2011 | 20 décembre | 2011 |
 | Estonie* | 24 mars | 2006 A | 22 juin | 2006 |
 | États-Unis | 10 janvier | 2001 | 29 décembre | 2003 |
 | Finlande* | 20 juin | 2000 | 29 décembre | 2003 |
 | France | 26 juillet | 2002 | 29 décembre | 2003 |
 | Hongrie | 19 avril | 2005 | 18 juillet | 2005 |
+| Irlande | 9 mars | 2021 | 7 juin | 2021 |
 | Lettonie | 9 juin | 2005 | 7 septembre | 2005 |
 | Liechtenstein* | 23 décembre | 2003 | 22 mars | 2004 |
 | Lituanie | 28 octobre | 2004 | 26 janvier | 2005 |
@@ -661,14 +662,14 @@ Champ d’application le 10 mai 2017
 | République tchèque | 6 août | 2002 | 29 décembre | 2003 |
 | Roumanie* | 5 septembre | 2003 | 29 décembre | 2003 |
 | Royaume-Uni | 6 juillet | 2005 | 4 octobre | 2005 |
-| Serbie | 26 mars | 2012 A | 24 juin | 2012 |
+| Serbie* | 26 mars | 2012 A | 24 juin | 2012 |
 | Slovaquie* | 30 décembre | 2002 | 29 décembre | 2003 |
 | Slovénie | 9 février | 2004 | 9 mai | 2004 |
 | Suède | 19 janvier | 2000 | 29 décembre | 2003 |
 | Suisse | 14 novembre | 2000 | 29 décembre | 2003 |
 | Union européenne (UE) | 3 mai | 2001 | 29 décembre | 2003 |
-| * Réserves et déclarations.Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 # Déclaration
 
