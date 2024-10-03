@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241001-it-xml-1.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20241004/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20241004-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° ottobre 2024)
+del 26 ottobre 2011 (Stato 4 ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -2830,7 +2830,7 @@ Allegato 4
 | 10 000 t lorde | 5 marzo – 31 dicembre |
 | 10 000 t lorde | 7 maggio – 31 dicembre |
 | 15 000 t lorde | 3 settembre – 31 dicembre |
-| 15 000 t lorde | 5 novembre – 31 dicembre |
+| 15 000 t lorde | 4 ottobre – 31 dicembre |
 
 Allegato 5
 
