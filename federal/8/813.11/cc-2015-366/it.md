@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinanza del 5 giugno 2015 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241001-it-xml-5.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241004/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241004-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione contro le sostanze e i preparati pericolosi
 
 (Ordinanza sui prodotti chimici, OPChim)
 
-del 5 giugno 2015 (Stato 1° ottobre 2024)
+del 5 giugno 2015 (Stato 4 ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -1782,137 +1782,137 @@ Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-
 [^3]: RS 814.01
 [^4]: RS 814.20
 [^5]: RS 946.51
-[^6]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^6]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^7]: RS 813.12
 [^8]: RS 916.161
 [^9]: RS 818.32
 [^10]: RS 818.32
-[^11]: Introdotto dall’all. 4 n. II 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^11]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
 [^12]: RS 817.02
-[^13]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^14]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^15]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^13]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^14]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^15]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^16]: RS 817.0
 [^17]: RS 812.21
 [^18]: RS 916.307
 [^19]: RS 514.54
-[^20]: Nuovo testo giusta il n. III 1 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^20]: Nuovo testo giusta la cifra III n. 1 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^21]: RS 814.82
-[^22]: Introdotto dal n. III 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
-[^23]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^24]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^25]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^22]: Introdotto dalla cifra III n. 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+[^23]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^24]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). La correzione del 4 ott. 2024 concerne soltanto il testo francese (RU 2024 536).
+[^25]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^26]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2021/2204, GU L 446 del 14.12.2021, pag. 34.
 [^27]: La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 273).
-[^28]: Introdotta dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^28]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^29]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1962, GU L 400 del 12.11.2021, pag. 16.
 [^30]: Direttiva 75/324/CEE del Consiglio, del 20 maggio 1975, per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata da ultimo dalla direttiva (UE) 2016/2037, GU L 314 del 22.11.2016, pag. 11.
-[^31]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^31]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^32]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^33]: RS 451.61
 [^34]: Introdotto dall’all. n. 2 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^35]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f. Nuova espressione giusta l’all. 5 n. II 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711). Di questa mod. è tenuto conto unicamente nelle disp. menzionate nella RU.
+[^35]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f. Nuova espressione giusta l’all. 5 cifra II n. 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711). Di questa mod. è tenuto conto unicamente nelle disp. menzionate nella RU.
 [^36]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^37]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^37]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^38]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^39]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^40]: RS 817.0
 [^41]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^42]: Correzione del 24 apr. 2023 (RU 2023 193).
 [^43]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^44]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^45]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^46]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^47]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^44]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^45]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^46]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^47]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^48]: Sistema di denominazione delle sostanze chimiche secondo l’Unione internazionale di chimica pura e applicata (IUPAC): https://iupac.org
-[^49]: Introdotto dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^49]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^50]: RS 817.0
 [^51]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^52]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^52]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^53]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^54]: Abrogato dal n. III 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+[^54]: Abrogato dalla cifra III n. 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
 [^55]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^56]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
 [^57]: Introdotto dall’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^58]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^59]: Introdotto dall’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^60]: Il numero CAS può essere consultato gratuitamente nel sito Internet dell’Agenzia europea delle sostanze chimiche (ECHA) all’indirizzo www.echa.europa.eu > Informazioni sulle sostanze chimiche > EC Inventory.
-[^61]: Introdotto dal n. I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^61]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
 [^62]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^63]: Nuova espressione giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
+[^63]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
 [^64]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
 [^65]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
 [^66]: La mod. del 4 giu. 2019 concerne soltanto il testo tedesco (RU 2019 1647).
-[^67]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^67]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^68]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^69]: Direttiva 2000/39/CE della Commissione, dell’8 giugno 2000, relativa alla messa a punto di un primo elenco di valori limite indicativi in applicazione della direttiva 98/24/CE del Consiglio sulla protezione dei lavoratori contro i rischi derivanti dall’esportazione ad agenti chimici sul luogo di lavoro, GU L 142 del 16.6.2000, pag. 47; modificata da ultimo dalla direttiva 2009/161/UE, GU L 338 del 19.12.2009, pag. 87.
 [^70]: Direttiva 2006/15/CE della Commissione, del 7 febbraio 2006, che definisce un secondo elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica le direttive 91/322/CEE e 2000/39/CE, versione della GU L 38 del 9.2.2006, pag. 36.
 [^71]: Direttiva 2009/161/UE della Commissione, del 17 dicembre 2009, che definisce un terzo elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica la direttiva 2000/39/CE della Commissione, versione della GU L 338 del 19.12.2009, pag. 87.
 [^72]: Direttiva (UE) 2017/164 della Commissione, del 31 gennaio 2017, che definisce un quarto elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica le direttive 91/322/CEE, 2000/39/CE e 2009/161/UE della Commissione, versione della GU L 27 dell’1.2.2017, pag. 115.
 [^73]: Direttiva (UE) 2019/1831 della Commissione, del 24 ottobre 2019, che definisce un quinto elenco di valori limite indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica la direttiva 2000/39/CE della Commissione, versione della GU L 279 del 31.10.2019, pag. 31.
-[^74]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220). La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 273).
+[^74]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220). La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 273).
 [^75]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^76]: Abrogata dal n. I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
-[^77]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^76]: Abrogata dalla cifra I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
+[^77]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^78]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^79]: Introdotta dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^80]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^81]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^82]: Nuova espressione giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
-[^83]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^79]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^80]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^81]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^82]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
+[^83]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^84]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^85]: Abrogato dal n. I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 801).
+[^85]: Abrogato dalla cifra I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 801).
 [^86]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^87]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^87]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^88]: Originario cpv. 1.
-[^89]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^90]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^91]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^92]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^89]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^90]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^91]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^92]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^93]: RS 272
-[^94]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^95]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^94]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^95]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^96]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
 [^97]: RS 813.112.1
 [^98]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mar. 2018.
-[^99]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^99]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^100]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^101]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^102]: Introdotto dal n. I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^101]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^102]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
 [^103]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^104]: Introdotto dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^105]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^104]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^105]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^106]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
 [^107]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
-[^108]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^109]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^110]: Introdotta dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^111]: Abrogata dall’all. 5 n. II 1 dell’O del 1° nov. 2023 sui concimi, con effetto dal 1° gen. 2024 (RU 2023 711).
+[^108]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^109]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^110]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^111]: Abrogata dall’all. 5 n. II n. 1 dell’O del 1° nov. 2023 sui concimi, con effetto dal 1° gen. 2024 (RU 2023 711).
 [^112]: RS 941.411
 [^113]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^114]: Introdotta dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^115]: Introdotta dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^116]: Introdotta dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^114]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^115]: Introdotta dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^116]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^117]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^118]: Introdotta dal n. I dell’O dell’11 mar. 2022 (RU 2022 220). Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^119]: Introdotto dal n. I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^118]: Introdotta dalla cifra I dell’O dell’11 mar. 2022 (RU 2022 220). Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^119]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^120]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^121]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^122]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^123]: RS 814.81
-[^124]: Nuova espressione giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
+[^124]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
 [^125]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
 [^126]: RS 814.81
 [^127]: RS 814.81
 [^128]: RS 813.12
 [^129]: RS 916.161
-[^130]: Introdotta dall’all. 5 n. II 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711).
+[^130]: Introdotta dall’all. 5 cifra II n. 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711).
 [^131]: RS 916.171
-[^132]: Introdotto dall’all. 4 n. II 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
-[^133]: Nuovo testo giusta l’all. 4 n. II 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^132]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^133]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
 [^134]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
-[^135]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^136]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^135]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^136]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^137]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^138]: RS 916.171
 [^139]: RS 916.307
@@ -1923,29 +1923,29 @@ Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-
 [^144]: RS 814.81
 [^145]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^146]: Introdotta dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^147]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^147]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^148]: RS 172.010
 [^149]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^150]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^151]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1.
 [^152]: Il manuale può essere consultato gratuitamente sul sito Internet dell’ONU all’indirizzo Internet: www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations > UN Manual of Tests and Criteria.
 [^153]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^154]: Introdotta dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^154]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^155]: RS 813.153.1
-[^156]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^157]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^158]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^159]: Abrogato dal n. I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
-[^160]: Introdotto dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^161]: Introdotto dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^162]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857]
-[^163]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857]
+[^156]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^157]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^158]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^159]: Abrogato dalla cifra I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
+[^160]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^161]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^162]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n. 3, 2014 2073 all. 11 n. 1 3857]
+[^163]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n.3, 2014 2073 all. 11 n. 1 3857]
 [^164]: Regolamento (UE) n. 1297/2014 della Commissione, del 5 dicembre 2014, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 350 del 6.12.2014, pag. 1.
 [^165]: RS 817.0
-[^166]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^166]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^167]: Abrogato dall’all. n. 1 dell’O del 18 nov. 2020, con effetto dal 1° gen. 2022 (RU 2020 5125).
 [^168]: Introdotto dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
-[^169]: Introdotto dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^169]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^170]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^171]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
 [^172]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.

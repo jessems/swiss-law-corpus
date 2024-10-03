@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordonnance du 5 juin 2015 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241001-fr-xml-5.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241004/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241004-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les substances et<br>les préparations da
 
 (Ordonnance sur les produits chimiques, OChim)
 
-du 5 juin 2015 (État le 1<sup>er</sup> octobre 2024)
+du 5 juin 2015 (État le 4 octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -80,7 +80,7 @@ La présente ordonnance ne s’applique pas:
     - – dans un emballage différent de celui prévu par le fabricant d’origine
     - – pour un usage différent, ou
     - – en un lieu dont la langue officielle n’est pas couverte par l’étiquetage visé à l’art. 10, al. 3, let. b, prévu par le fabricant d’origine,
-  - 3.[^24] est réputée fabricant à part entière la personne qui fait fabriquer en Suisse une substance, une préparation ou un objet par un tiers et qui a son domicile, son siège social ou une succursale en Suisse; le tiers est réputé fabricant à part entière s’il n’a ni son domicile, ni son siège social ni une succursale en Suisse.
+  - 3.[^24] est réputée fabricant à part entière la personne qui fait fabriquer en Suisse une substance, une préparation ou un objet par un tiers et qui a son domicile, son siège social ou une succursale en Suisse; si cette personne n’a ni son domicile, ni son siège social, ni une succursale en Suisse, le tiers est réputé fabricant à part entière.
 
 <sup>2</sup>
 
@@ -1800,7 +1800,7 @@ Les substances «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» et «
 [^21]: RS 814.82
 [^22]: Introduit par le ch. III 1 de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801). Erratum du 4 oct. 2024 (RO 2024 536).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
 [^26]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2021/2204, JO L 446 du 14.12.2021, p. 34.
 [^27]: Erratum du 5 mai 2022 (RO 2022 273).
