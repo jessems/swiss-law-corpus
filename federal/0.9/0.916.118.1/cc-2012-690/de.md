@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Internationales Kakao-Übereinkommen von 2010 vom 25. Juni 2010 (mit Anlagen)"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2012-690-20241001-de-xml-2.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20241004/de/xml/fedlex-data-admin-ch-eli-cc-2012-690-20241004-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 2011
 
 Vorläufig in Kraft getreten für die Schweiz am 1. Oktober 2012
 
-(Stand am 1. Oktober 2024)
+(Stand am 4. Oktober 2024)
 
 *Präambel*
 
@@ -757,7 +757,7 @@ Anlage C
 | Indonesien | Bolivarische Republik Venezuela |
 | Jamaika |  |
 
-Geltungsbereich am 11.August 2020
+Geltungsbereich am 4. Oktober 2024
 
 Das Internationale Kakao-Übereinkommen ist gemäss seinem Artikel 57 Absatz 3 seit dem 1. Oktober 2012 zwischen den Staaten und der Europäischen Union untereinander ganz und vorläufig in Kraft getreten. Für weitere Staaten ist das Übereinkommen gemäss seinem Artikel 57 Absatz 4 ebenfalls ganz und vorläufig in Kraft getreten[^10]:
 
@@ -772,7 +772,9 @@ Das Internationale Kakao-Übereinkommen ist gemäss seinem Artikel 57 Absatz 3 s
 | Guinea |  |
 | Indonesien |  |
 | Kamerun |  |
+| Kolumbien |  |
 | Kongo (Kinshasa) |  |
+| Liberia |  |
 | Madagaskar |  |
 | Malaysia |  |
 | Nicaragua |  |

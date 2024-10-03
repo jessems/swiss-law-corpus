@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Accord international sur le cacao, 2010 du 25 juin 2010 (avec annexes)"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-690-20241001-fr-xml-2.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20241004/fr/xml/fedlex-data-admin-ch-eli-cc-2012-690-20241004-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord international sur le cacao, 2010
 
 Conclu à Genève le 25 juin 2010<br>Approuvé par l’Assemblée fédérale le 8 mars 2011[^1]<br>Instrument de ratification suisse déposé le 12 mai 2011<br>Entré en vigueur pour la Suisse à titre provisoire le 1<sup>er</sup>octobre 2012
 
-(État le 1<sup>er</sup> octobre 2024)
+(État le 4 octobre 2024)
 
 *Préambule*
 
@@ -573,7 +573,7 @@ Annexes
 
 Annexe A
 
-# Exportations de cacao<sup>a</sup>calculées aux fins de l’art. 57 (Entrée en vigueur)
+# Exportations de cacao<sup>a</sup> calculées aux fins de l’art. 57 (Entrée en vigueur)
 
 | Pays | b | 2005/06 | 2006/07 | 2007/08 | Moyenne sur trois ans 2005/06–2007/08 |  |
 |---|---|---|---|---|---|---|
@@ -750,7 +750,7 @@ Annexe C
 | Indonésie | République bolivarienne du Venezuela |
 | Jamaïque |  |
 
-Champ d’application le 11 août 2020
+Champ d’application le 4 octobre 2024
 
 L’Accord international sur le cacao, 2010 est entré en vigueur à titre provisoire et en totalité conformément à son art. 57, par. 3 entre certains États et l’Union européenne à compter du 1<sup>er</sup> octobre 2012. Conformément à l’art. 57, par 4 de l’accord, celui-ci est également entré en vigueur pour certains autres États à titre provisoire entre eux et en totalité[^10]:
 
@@ -758,13 +758,15 @@ L’Accord international sur le cacao, 2010 est entré en vigueur à titre provi
 |---|---|
 | Brésil | Russie |
 | Cameroun | Suisse |
-| Congo (Kinshasa) | Union européenne |
+| Colombie | Union européenne |
+| Congo (Kinshasa) |  |
 | Côte d’Ivoire |  |
 | Équateur |  |
 | Gabon |  |
 | Ghana |  |
 | Guinée |  |
 | Indonésie |  |
+| Libéria |  |
 | Madagascar |  |
 | Malaisie |  |
 | Nicaragua |  |
