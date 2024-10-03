@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend Schwermetalle"
 lang: "de"
-version: "2022-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20220208/de/xml/fedlex-data-admin-ch-eli-cc-2004-141-20220208-de-xml-2.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20241004/de/xml/fedlex-data-admin-ch-eli-cc-2004-141-20241004-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>zu dem Übereinkommen von 1979 über weiträumige <br>grenzübersc
 
 Abgeschlossen in Aarhus am 24. Juni 1998 <br>Von der Bundesversammlung genehmigt am 19. September 2000[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 14. November 2000 <br>In Kraft getreten für die Schweiz am 29. Dezember 2003
 
-(Stand am 8. Februar 2022)
+(Stand am 4. Oktober 2024)
 
 Die Vertragsparteien,
 
@@ -57,18 +57,29 @@ sind wie folgt übereingekommen:
 
 Im Sinne dieses Protokolls
 
-- 1. bedeutet «Übereinkommen» das am 13. November 1979[^4] in Genf geschlossene Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung;
-- 2. bedeutet «EMEP» das Programm über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von Luft verunreinigenden Stoffen in Europa;
-- 3. bedeutet «Exekutivorgan» das gemäss Artikel 10 Absatz 1 des Übereinkommens gebildete Exekutivorgan für das Übereinkommen;
-- 4. bedeutet «Kommission» die Wirtschaftskommission der Vereinten Nationen für Europa;
-- 5. bedeutet «Vertragsparteien» die Vertragsparteien dieses Protokolls, soweit der Zusammenhang nichts anderes erfordert;
-- 6. bedeutet «geografischer Anwendungsbereich des EMEP» das Gebiet, das in Artikel 1 Absatz 4 des am 28. September 1984 in Genf angenommenen Protokolls zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von Luft verunreinigenden Stoffen in Europa[^5] (EMEP) festgelegt ist;
-- 7. bedeutet «Schwermetalle» die Metalle bzw. in einigen Fällen Metalloide, die beständig sind und eine Dichte grösser als 4,5 g/cm<sup>3</sup> aufweisen, sowie ihre Verbindungen;
-- 8. bedeutet «Emission» die Freisetzung aus einer Punktquelle oder einer diffusen Quelle in die Atmosphäre;
-- 9. bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste Einrichtung, Anlage oder Ausrüstung, das bzw. die ein in Anhang I aufgeführtes Schwermetall direkt oder indirekt in die Atmosphäre freisetzt oder freisetzen kann;
-- 10.[^6] bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten für eine Partei des vorliegenden Protokolls begonnen wurde. Eine Vertragspartei kann beschliessen, eine ortsfeste Quelle, die zum Zeitpunkt des Inkrafttretens des Protokolls für diese Vertragspartei bereits von den zuständigen nationalen Behörden genehmigt wurde, nicht als neue ortsfeste Quelle zu betrachten, vorausgesetzt, mit dem Bau oder der wesentlichen Veränderung wird innerhalb von fünf Jahren ab diesem Zeitpunkt begonnen. Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist;
-- 11. bedeutet «Kategorie grösserer ortsfester Quellen» jede Kategorie ortsfester Quellen, die in Anhang II aufgeführt ist und mindestens mit einem Prozent an den Gesamtemissionen eines in Anhang I aufgeführten Schwermetalls aus ortsfesten Quellen einer Vertragspartei für das gemäss Anhang I festgelegte Bezugsjahr beteiligt ist;
-- [tab] 12.[^7] «dieses Protokoll», «das Protokoll» bzw. «das vorliegende Protokoll» das Protokoll von 1998 betreffend Schwermetalle in seiner jeweils geltenden Fassung.
+<sup>1.</sup> bedeutet «Übereinkommen» das am 13. November 1979[^4] in Genf geschlossene Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung;
+
+<sup>2.</sup> bedeutet «EMEP» das Programm über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von Luft verunreinigenden Stoffen in Europa;
+
+<sup>3.</sup> bedeutet «Exekutivorgan» das gemäss Artikel 10 Absatz 1 des Übereinkommens gebildete Exekutivorgan für das Übereinkommen;
+
+<sup>4.</sup> bedeutet «Kommission» die Wirtschaftskommission der Vereinten Nationen für Europa;
+
+<sup>5.</sup> bedeutet «Vertragsparteien» die Vertragsparteien dieses Protokolls, soweit der Zusammenhang nichts anderes erfordert;
+
+<sup>6.</sup> bedeutet «geografischer Anwendungsbereich des EMEP» das Gebiet, das in Artikel 1 Absatz 4 des am 28. September 1984 in Genf angenommenen Protokolls zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von Luft verunreinigenden Stoffen in Europa[^5] (EMEP) festgelegt ist;
+
+<sup>7.</sup> bedeutet «Schwermetalle» die Metalle bzw. in einigen Fällen Metalloide, die beständig sind und eine Dichte grösser als 4,5 g/cm<sup>3</sup> aufweisen, sowie ihre Verbindungen;
+
+<sup>8.</sup> bedeutet «Emission» die Freisetzung aus einer Punktquelle oder einer diffusen Quelle in die Atmosphäre;
+
+<sup>9.</sup> bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste Einrichtung, Anlage oder Ausrüstung, das bzw. die ein in Anhang I aufgeführtes Schwermetall direkt oder indirekt in die Atmosphäre freisetzt oder freisetzen kann;
+
+10.[^6] bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten für eine Partei des vorliegenden Protokolls begonnen wurde. Eine Vertragspartei kann beschliessen, eine ortsfeste Quelle, die zum Zeitpunkt des Inkrafttretens des Protokolls für diese Vertragspartei bereits von den zuständigen nationalen Behörden genehmigt wurde, nicht als neue ortsfeste Quelle zu betrachten, vorausgesetzt, mit dem Bau oder der wesentlichen Veränderung wird innerhalb von fünf Jahren ab diesem Zeitpunkt begonnen. Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist;
+
+<sup>11.</sup> bedeutet «Kategorie grösserer ortsfester Quellen» jede Kategorie ortsfester Quellen, die in Anhang II aufgeführt ist und mindestens mit einem Prozent an den Gesamtemissionen eines in Anhang I aufgeführten Schwermetalls aus ortsfesten Quellen einer Vertragspartei für das gemäss Anhang I festgelegte Bezugsjahr beteiligt ist;
+
+12.[^7] «dieses Protokoll», «das Protokoll» bzw. «das vorliegende Protokoll» das Protokoll von 1998 betreffend Schwermetalle in seiner jeweils geltenden Fassung.
 
 ###### Art. 2 Ziel
 
@@ -200,7 +211,9 @@ Die Einhaltung der Verpflichtungen der Vertragsparteien im Rahmen dieses Protoko
 
 <sup>2.</sup> Die Vertragsparteien überprüfen auf Tagungen des Exekutivorgans, welche Fortschritte auf dem Weg zur Erfüllung der Verpflichtungen aus diesem Protokoll gemacht worden sind.
 
-<sup>3.</sup> Die Vertragsparteien überprüfen auf Tagungen des Exekutivorgans, ob die in diesem Protokoll festgelegten Verpflichtungen ausreichend und wirksam sind.
+<sup>3.</sup>
+
+Die Vertragsparteien überprüfen auf Tagungen des Exekutivorgans, ob die in diesem Protokoll festgelegten Verpflichtungen ausreichend und wirksam sind:
 
 - a) Bei diesen Überprüfungen werden die besten verfügbaren wissenschaftlichen Informationen über die Auswirkungen der Deposition von Schwermetallen, Bewertungen technologischer Entwicklungen und sich verändernde wirtschaftliche Bedingungen berücksichtigt;
 - b) Bei diesen Überprüfungen wird vor dem Hintergrund der Forschung, Entwicklung, Überwachung und Zusammenarbeit im Rahmen dieses Protokolls
@@ -258,7 +271,9 @@ Die Anhänge dieses Protokolls sind Bestandteil dieses Protokolls. Die Anhänge 
   - i) eine Notifikation gemäss Buchstabe a eingereicht haben, oder
   - ii) das in diesem Absatz vorgesehene Verfahren nicht angenommen und noch keine Annahmeurkunde gemäss Absatz 3 hinterlegt haben.[^27]
 
-<sup>6.</sup> Im Falle eines Vorschlags zur Änderung von Anhang I, VI oder VII durch Hinzufügen eines Schwermetalls, einer Produktkontrollmassnahme oder eines Produkts bzw. einer Produktkategorie zu diesem Protokoll
+<sup>6.</sup>
+
+Im Falle eines Vorschlags zur Änderung von Anhang I, VI oder VII durch Hinzufügen eines Schwermetalls, einer Produktkontrollmassnahme oder eines Produkts bzw. einer Produktkategorie zu diesem Protokoll:
 
 - a) legt der Antragsteller dem Exekutivorgan die Informationen entsprechend dem Beschluss des Exekutivorgans 1998/2, einschliesslich aller Änderungen, vor; und
 - b) beurteilen die Vertragsparteien den Vorschlag nach den im Beschluss des Exekutivorgans 1998/2 festgelegten Verfahren einschliesslich aller Änderungen.
@@ -406,7 +421,7 @@ Anhang V
 
 7. Die Überwachung der relevanten Schadstoffe und die Messungen von Prozessparametern sowie die Qualitätssicherung von automatisierten Messsystemen und die Referenzmessungen zur Kalibrierung dieser Systeme erfolgen nach den CEN-Normen. Stehen CEN-Normen nicht zur Verfügung, so werden ISO-Normen, nationale Normen oder andere internationale Normen zugrunde gelegt, die gewährleisten, dass Daten von gleichwertiger wissenschaftlicher Qualität erhoben werden.
 
-Feuerungsanlagen (Kessel und Prozessfeuerungen) mit einer berechneten Feuerungswärmeleistung von über 50 MWth**[^29]** (Anhang II Kategorie 1)
+Feuerungsanlagen (Kessel und Prozessfeuerungen) mit einer berechneten Feuerungswärmeleistung von über 50 MWth[^29] (Anhang II Kategorie 1)
 
 8. Grenzwerte für Staubmissionen aus der Verbrennung anderer fester und flüssiger Brennstoffe als Biomasse und Torf:[^30]
 
@@ -609,7 +624,7 @@ Anhang VII
 - f) quecksilberhaltige Farben (Massnahmen sind unter anderem Verbote für alle derartigen Farben, Verbote für die Verwendung derartiger Farben im Innenbereich und für Kinderspielzeug sowie Verbote für die Verwendung in Antifouling); und
 - g) quecksilberhaltige ausser den in Anhang VI aufgeführten Batterien (Massnahmen sind unter anderem die Verringerung des Quecksilbergehalts durch freiwillige und ordnungspolitische Programme sowie Umweltabgaben und freiwillige Recyclingprogramme).
 
-Geltungsbereich am 10. Mai 2017
+Geltungsbereich am 4. Oktober 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -621,6 +636,7 @@ Geltungsbereich am 10. Mai 2017
 | Europäische Union | 3. Mai | 2001 | 29. Dezember | 2003 |
 | Finnland* | 20. Juni | 2000 | 29. Dezember | 2003 |
 | Frankreich | 26. Juli | 2002 | 29. Dezember | 2003 |
+| Irland | 9. März | 2021 | 7. Juni | 2021 |
 | Kanada* | 18. Dezember | 1998 | 29. Dezember | 2003 |
 | Kroatien | 6. September | 2007 | 5. Dezember | 2007 |
 | Lettland | 9. Juni | 2005 | 7. September | 2005 |
@@ -648,7 +664,7 @@ Geltungsbereich am 10. Mai 2017
 | Vereinigtes Königreich | 6. Juli | 2005 | 4. Oktober | 2005 |
 | Zypern | 2. September | 2004 | 1. Dezember | 2004 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 # Erklärung
