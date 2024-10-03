@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux polluants organiques persistants (avec annexes)"
 lang: "fr"
-version: "2023-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20230226/fr/xml/fedlex-data-admin-ch-eli-cc-2003-664-20230226-fr-xml-3.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20241004/fr/xml/fedlex-data-admin-ch-eli-cc-2003-664-20241004-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 14 novembre 2000
 
 Entré en vigueur pour la Suisse le 23 octobre 2003
 
-(État le 26 février 2023)
+(État le 4 octobre 2024)
 
 Les Parties,
 
@@ -396,7 +396,7 @@ Sauf indication contraire dans le présent Protocole, la présente annexe ne s�
 |  | l’utilisation | Aucune, sauf pour les utilisations suivantes et les utilisations a) à e) indiquées à l’annexe II:a) Électrodéposition du chrome, anodisation au chrome et gravure inversée jusqu’en 2014;b) Dépôt anélectrolytique de nickel-polytétrafluoroéthylène jusqu’en 2014;c) Gravure des substrats plastiques avant la métallisation jusqu’en 2014;d) Mousses extinctrices, mais uniquement si elles ont été fabriquées ou étaient utilisées au 18 décembre 2009.[tab]S’agissant des mousses extinctrices:i) Les Parties devraient s’efforcer d’éliminer d’ici à 2014 les mousses extinctrices contenant des SPFO qui étaient fabriquées ou utilisées au 18 décembre 2009 et elles rendront compte de leurs progrès à l’Organe exécutif en 2014;ii) Sur la base des rapports des Parties et du par. i), l’Organe exécutif déterminera en 2015 si l’utilisation de mousses extinctrices contenant des SPFO qui étaient fabriquées ou utilisées au 18 décembre 2009 devrait faire l’objet de restrictions supplémentaires. |
 | Tétrabromodiphényléther<sup>d</sup> et pentabromodiphényléther<sup>d</sup> | la production l’utilisation | Aucune 1. Une Partie peut autoriser le recyclage d’articles qui contiennent ou sont susceptibles de contenir l’une quelconque de ces substances, ainsi que l’utilisation et l’élimination finale d’articles fabriqués à partir de matériaux recyclés qui contiennent ou sont susceptibles de contenir l’une quelconque de ces substances, à condition que le recyclage et l’élimination finale soient effectués de manière écologiquement rationnelle et n’aboutissent pas à la récupération de l’une ou l’autre de ces substances en vue de leur réutilisation.2. À partir de 2013 et tous les quatre ans par la suite jusqu’à ce que la condition ci-dessus soit supprimée ou devienne caduque de quelque autre manière, l’Organe exécutif évaluera les progrès accomplis par les Parties vers la réalisation de leur objectif ultime d’élimination de ces substances contenues dans des articles et déterminera s’il est nécessaire de maintenir cette condition, qui en tout état de cause expirera au plus tard en 2030. |
 | Toxaphène CAS: 8001-35-2 | la production l’utilisation | Aucune Aucune |
-| <sup>a</sup> Les termes «hexabromodiphényléther et heptabromodiphényléther» s’entendent des substances suivantes: 2,2’,4,4’,5,5’-hexabromodiphényléther (BDE-153, CAS n<sup>o</sup>: 68631-49-2), 2, 2’,4,4’,5,6’-hexabromodiphényléther (BDE-154, CAS n<sup>o</sup>: 207122-15-4), 2,2’,3,3’,4,5’,6-heptabromodiphényléther (BDE-175, CAS n<sup>o</sup>: 446255-22-7), 2,2’,3,4,4’,5’,6-heptabromodiphényléther (BDE-183, CAS n<sup>o</sup>: 207122-16-5) et autres hexa- et heptabromodiphényléthers présents dans l’octabromodiphényléther du commerce.<sup>b</sup> Le terme «polychlorobiphényles» s’entend des composés aromatiques dont la structure est telle que les atomes d’hydrogène de la molécule de biphényle (deux cycles benzéniques reliés par un seul lien carbone-carbone) peuvent être remplacés par un nombre d’atomes de chlore allant jusqu’à 10.<sup>c</sup> Les termes sulfonates de perfluorooctane (SPFO) s’entendent des substances définies par la formule moléculaire C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, où X = OH, sel métallique, halogénure, amide ou autres dérivés, y compris les polymères.<sup>d</sup> Les termes «tétrabromodiphényléther et pentabromodiphényléther» s’entendent des substances suivantes: 2,2’,4,4’-tétrabromodiphényléther (BDE-47, CAS n<sup>o</sup>: 40088-47-9) et 2,2’,4,4’,5-pentabromodiphényléther (BDE-99, CAS n<sup>o</sup>: 32534-81-9) et autres tètra- et pentabromodiphényléthers présents dans le pentabromodiphényléther du commerce.<sup>e</sup> Le terme «paraffines chlorées à chaîne courte» s’entend de chloroalcanes ayant une longueur de chaîne carbonée comprise entre 10 et 13 atomes de carbone et un degré de chloration de plus de 48 % en poids.[tab] |  |  |
+| <sup>a</sup> Les termes «hexabromodiphényléther et heptabromodiphényléther» s’entendent des substances suivantes: 2,2’,4,4’,5,5’-hexabromodiphényléther (BDE-153, CAS n<sup>o</sup>: 68631-49-2), 2, 2’,4,4’,5,6’-hexabromodiphényléther (BDE-154, CAS n<sup>o</sup>: 207122-15-4), 2,2’,3,3’,4,5’,6-heptabromodiphényléther (BDE-175, CAS n<sup>o</sup>: 446255-22-7), 2,2’,3,4,4’,5’,6-heptabromodiphényléther (BDE-183, CAS n<sup>o</sup>: 207122-16-5) et autres hexa- et heptabromodiphényléthers présents dans l’octabromodiphényléther du commerce.<sup>b</sup> Le terme «polychlorobiphényles» s’entend des composés aromatiques dont la structure est telle que les atomes d’hydrogène de la molécule de biphényle (deux cycles benzéniques reliés par un seul lien carbone-carbone) peuvent être remplacés par un nombre d’atomes de chlore allant jusqu’à 10.<sup>c</sup> Les termes sulfonates de perfluorooctane (SPFO) s’entendent des substances définies par la formule moléculaire C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, où X = OH, sel métallique, halogénure, amide ou autres dérivés, y compris les polymères.<sup>d</sup> Les termes «tétrabromodiphényléther et pentabromodiphényléther» s’entendent des substances suivantes: 2,2’,4,4’-tétrabromodiphényléther (BDE-47, CAS n<sup>o</sup>: 40088-47-9) et 2,2’,4,4’,5-pentabromodiphényléther (BDE-99, CAS n<sup>o</sup>: 32534-81-9) et autres tètra- et pentabromodiphényléthers présents dans le pentabromodiphényléther du commerce.<sup>e</sup> Le terme «paraffines chlorées à chaîne courte» s’entend de chloroalcanes ayant une longueur de chaîne carbonée comprise entre 10 et 13 atomes de carbone et un degré de chloration de plus de 48 % en poids. |  |  |
 
 Annexe II
 
@@ -590,9 +590,9 @@ Les installations ou parties d’installations utilisées pour les activités de
 | 13 | Procédés de production chimique spécifiques émettant involontairement des polluants organiques persistants, en particulier la production de chlorophénols et de chloranil. |
 | 14 | Procédés thermiques utilisés dans l’industrie métallurgique, méthodes utilisant du chlore. |
 
-Champ d’application le 20 janvier 2022
+Champ d’application le 4 octobre 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 25 avril | 2002 | 23 octobre | 2003 |
 | Autriche* | 27 août | 2002 | 23 octobre | 2003 |
@@ -607,6 +607,7 @@ Champ d’application le 20 janvier 2022
 | Finlande* | 3 septembre | 2002 | 23 octobre | 2003 |
 | France | 25 juillet | 2003 | 23 octobre | 2003 |
 | Hongrie | 7 janvier | 2004 | 6 avril | 2004 |
+| Irlande | 9 mars | 2021 | 7 juin | 2021 |
 | Islande | 29 mai | 2003 | 23 octobre | 2003 |
 | Italie | 20 juin | 2006 | 18 septembre | 2006 |
 | Lettonie | 28 octobre | 2004 | 26 janvier | 2005 |
@@ -621,13 +622,13 @@ Champ d’application le 20 janvier 2022
 | République tchèque | 6 août | 2002 | 23 octobre | 2003 |
 | Roumanie* | 5 septembre | 2003 | 23 octobre | 2003 |
 | Royaume-Uni | 2 septembre | 2005 | 1<sup>er</sup> décembre | 2005 |
-| Serbie<sup>*</sup> | 26 mars | 2012 A | 24 juin | 2012 |
+| Serbie* | 26 mars | 2012 A | 24 juin | 2012 |
 | Slovaquie* | 30 décembre | 2002 | 23 octobre | 2003 |
 | Slovénie | 15 novembre | 2005 | 13 février | 2006 |
 | Suède | 19 janvier | 2000 | 23 octobre | 2003 |
 | Suisse* | 14 novembre | 2000 | 23 octobre | 2003 |
 | Union européenne | 30 avril | 2004 | 29 juillet | 2004 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Déclaration
 
@@ -635,7 +636,7 @@ Suisse
 
 Lors du dépôt de son instrument d’acceptation la Suisse a formulé la déclaration suivante:
 
-La Suisse approuvera les modifications a venir du protocole dans le cadre d’une procédure ordinaire de ratification, comme jusqu’ ici, en se fondant sur l’art. 16, par. 3, du protocole.
+La Suisse approuvera les modifications a venir du protocole dans le cadre d’une procédure ordinaire de ratification, comme jusqu’ici, en se fondant sur l’art. 16, par. 3, du protocole.
 
 [^1]: RO 2003 4423
 [^2]: RS 0.814.32
