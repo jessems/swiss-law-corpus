@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocollo del 24 giugno 1998 della Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo ai metalli pesanti (con annessi)"
 lang: "it"
-version: "2022-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20220208/it/xml/fedlex-data-admin-ch-eli-cc-2004-141-20220208-it-xml-2.xml"
+version: "2024-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20241004/it/xml/fedlex-data-admin-ch-eli-cc-2004-141-20241004-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Aarhus il 24 giugno 1998<br>Approvato dall’Assemblea federale il 19
 
 Strumento di ratifica depositato dalla Svizzera il 14 novembre 2000<br>Entrato in vigore per la Svizzera il 29 dicembre 2003
 
-(Stato 8 febbraio 2022)
+(Stato 4 ottobre 2024)
 
 Le Parti,
 
@@ -321,7 +321,7 @@ Fatto a Aarhus (Danimarca), il ventiquattro giugno millenovecento novantotto.
 
 (Seguono le firme)
 
-Annesso 1
+Annesso I
 
 # Metalli pesanti di cui al paragrafo 1 dell’articolo 3 e anno di riferimento per l’obbligo
 
@@ -335,13 +335,13 @@ Annesso II
 
 # Categorie di fonti fisse
 
-I. Introduzione
+## I. Introduzione
 
 1. Il presente annesso non concerne gli impianti o parti d’impianti utilizzati per la ricerca-sviluppo o per le prove di nuovi prodotti o procedimenti.
 
 2. I valori limite indicati in appresso si riferiscono in generale alle capacità di produzione o alla produzione effettiva. Quando un gestore esercita svariate attività che rientrano nella stessa sotto-rubrica, nello stesso impianto o sullo stesso sito, vengono sommate le capacità corrispondenti a tali attività.
 
-II. Lista delle categorie
+## II. Lista delle categorie
 
 | Categoria | Descrizione della categoria |
 |---|---|
@@ -424,7 +424,7 @@ Annesso V
 
 7. La sorveglianza delle sostanze inquinanti pertinenti e le misurazioni dei parametri di processo, nonché l’assicurazione di qualità dei sistemi automatici di misurazione e i metodi di misurazione di riferimento per calibrare tali sistemi, sono effettuati conformemente alle norme CEN. Qualora non siano disponibili norme CEN, si applicano norme ISO, norme nazionali o norme internazionali in grado di assicurare la disponibilità di dati di qualità scientifica equivalente.
 
-Impianti di combustione (bruciatori e riscaldatori di processo) con una potenza termica nominale superiore a 50 Mwth**[^29]** (annesso II, categoria 1)
+Impianti di combustione (bruciatori e riscaldatori di processo) con una potenza termica nominale superiore a 50 Mwth[^29] (annesso II, categoria 1)
 
 8. Valori limite per le emissioni di polveri prodotte dai processi di combustione di combustibili solidi e liquidi, diversi da biomassa e torba[^30]:
 
@@ -627,7 +627,7 @@ Annesso VII
 - f) pitture contenenti mercurio (le misure adottate comprendono il divieto di tutte queste pitture, il divieto di questo pitture per uso interno o sui giocattoli destinati ai bambini, ed il divieto di usare mercurio nelle pitture anti-corrosive);
 - g) pile ed accumulatori contenenti mercurio diverse da quelle di cui all’annesso VI (le misure adottate comprendono la diminuzione del tenore di mercurio mediante programmi sia volontari che regolamentari, la riscossione di tasse e dazi ambientali, e programmi volontari di riciclaggio).
 
-Campo d’applicazione il 10 maggio 2017
+Campo d’applicazione il 4 ottobre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -643,6 +643,7 @@ Campo d’applicazione il 10 maggio 2017
 | Finlandia<sup>*</sup> | 20 giugno | 2000 | 29 dicembre | 2003 |
 | Francia | 26 luglio | 2002 | 29 dicembre | 2003 |
 | Germania | 30 settembre | 2003 | 29 dicembre | 2003 |
+| Irlanda | 9 marzo | 2021 | 7 giugno | 2021 |
 | Lettonia | 9 giugno | 2005 | 7 settembre | 2005 |
 | Liechtenstein<sup>*</sup> | 23 dicembre | 2003 | 22 marzo | 2004 |
 | Lituania | 28 ottobre | 2004 | 26 gennaio | 2005 |
@@ -666,11 +667,11 @@ Campo d’applicazione il 10 maggio 2017
 | Ungheria | 19 aprile | 2005 | 18 luglio | 2005 |
 | Unione Europea | 3 maggio | 2001 | 29 dicembre | 2003 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni , ad eccezione di quelle delal Svizzera, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
-# Dichiarazione
+Dichiarazione
 
-## Svizzera
+Svizzera
 
 La Svizzera formula la seguente dichiarazione in occasione dell’accettazione, conformemente all’articolo 13 paragrafo 3 del Protocollo:
 
