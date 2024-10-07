@@ -4,8 +4,8 @@ sr: "0.812.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/87"
 title: "Übereinkommen des Europarats vom 28. Oktober 2011 über die Fälschung von Arzneimitteln und Medizinprodukten und über ähnliche die öffentliche Gesundheit gefährdende Straftaten (Medicrime-Konvention)"
 lang: "de"
-version: "2020-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20201118/de/xml/fedlex-data-admin-ch-eli-cc-2019-87-20201118-de-xml-2.xml"
+version: "2024-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20241008/de/xml/fedlex-data-admin-ch-eli-cc-2019-87-20241008-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,11 +27,11 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. Oktober 2018
 
 In Kraft getreten für die Schweiz am 1. Februar 2019
 
-(Stand am 18. November 2020)
+(Stand am 8. Oktober 2024)
 
 *Präambel*
 
-Die Mitgliedstaaten des Europarats und<br>die anderen Unterzeichner dieses Übereinkommens,
+Die Mitgliedstaaten des Europarats und <br>die anderen Unterzeichner dieses Übereinkommens,
 
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
 
@@ -438,7 +438,7 @@ Geschehen zu Moskau am 28. Oktober 2011 in englischer und französischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. November 2020
+Geltungsbereich am 8. Oktober 2024
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -449,18 +449,23 @@ Geltungsbereich am 18. November 2020
 | Benin | 29. Mai | 2018 | 1. September | 2018 |
 | Bosnien und Herzegowina | 18. September | 2020 | 1. Januar | 2021 |
 | Burkina Faso | 27. Juli | 2017 | 1. November | 2017 |
+| Côte d’Ivoire | 20. Juli | 2023 | 1. November | 2023 |
 | Frankreich* | 21. September | 2016 | 1. Januar | 2017 |
 | Guinea | 24. September | 2015 | 1. Januar | 2016 |
 | Kroatien* | 20. September | 2019 | 1. Januar | 2020 |
+| Marokko | 19. April | 2022 | 1. August | 2022 |
 | Moldau | 14. August | 2014 | 1. Januar | 2016 |
+| Niger | 10. März | 2022 | 1. Juli | 2022 |
 | Portugal | 18. Dezember | 2018 | 1. April | 2019 |
 | Russland* | 20. März | 2018 | 1. Juli | 2018 |
 | Schweiz* | 25. Oktober | 2018 | 1. Februar | 2019 |
+| Slowenien* | 3. Mai | 2022 | 1. September | 2022 |
 | Spanien* | 5. August | 2013 | 1. Januar | 2016 |
 | Türkei* | 21. September | 2017 | 1. Januar | 2018 |
 | Ukraine | 20. August | 2012 | 1. Januar | 2016 |
 | Ungarn* | 9. Januar | 2014 | 1. Januar | 2016 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Zypern | 5. September | 2023 | 1. Januar | 2024 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalt
 

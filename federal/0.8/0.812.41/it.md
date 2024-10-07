@@ -4,8 +4,8 @@ sr: "0.812.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/87"
 title: "Convenzione del Consiglio d'Europa del 28 ottobre 2011 sulla contraffazione di agenti terapeutici e reati simili che comportano una minaccia per la salute pubblica (Convenzione Medicrime)"
 lang: "it"
-version: "2020-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20201118/it/xml/fedlex-data-admin-ch-eli-cc-2019-87-20201118-it-xml-2.xml"
+version: "2024-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20241008/it/xml/fedlex-data-admin-ch-eli-cc-2019-87-20241008-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Strumento di ratifica depositato dalla Svizzera il 25 ottobre 2018
 
 Entrata in vigore per la Svizzera il 1° febbraio 2019
 
-(Stato 18 novembre 2020)
+(Stato 8 ottobre 2024)
 
 *Preambolo*
 
@@ -438,7 +438,7 @@ Fatto a Mosca, il 28 ottobre 2011, in inglese e francese, entrambi i testi facen
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 novembre 2020
+Campo d’applicazione l’8 ottobre 2024, complemento
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -449,18 +449,23 @@ Campo d’applicazione il 18 novembre 2020
 | Bielorussia | 28 settembre | 2020 | 1° gennaio | 2021 |
 | Bosnia ed Erzegovina | 18 settembre | 2020 | 1° gennaio | 2021 |
 | Burkina Faso | 27 luglio | 2017 | 1° novembre | 2017 |
+| Cipro | 5 settembre | 2023 | 1° gennaio | 2024 |
+| Costa d'Avorio | 20 luglio | 2023 | 1° novembre | 2023 |
 | Croazia<sup>*</sup> | 20 settembre | 2019 | 1° gennaio | 2020 |
 | Francia<sup>*</sup> | 21 settembre | 2016 | 1° gennaio | 2017 |
 | Guinea | 24 settembre | 2015 | 1° gennaio | 2016 |
+| Marocco | 19 aprile | 2022 | 1° agosto | 2023 |
 | Moldova | 14 agosto | 2014 | 1° gennaio | 2016 |
+| Niger | 10 marzo | 2022 | 1° luglio | 2022 |
 | Portogallo | 18 dicembre | 2018 | 1° aprile | 2019 |
 | Russia<sup>*</sup> | 20 marzo | 2018 | 1° luglio | 2018 |
+| Slovenia<sup>*</sup> | 3 maggio | 2022 | 1° settembre | 2022 |
 | Spagna<sup>*</sup> | 5 agosto | 2013 | 1° gennaio | 2016 |
 | Svizzera<sup>*</sup> | 25 ottobre | 2018 | 1° febbraio | 2019 |
 | Turchia<sup>*</sup> | 21 settembre | 2017 | 1° gennaio | 2018 |
 | Ucraina | 20 agosto | 2012 | 1° gennaio | 2016 |
 | Ungheria<sup>*</sup> | 9 gennaio | 2014 | 1° gennaio | 2016 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserva
 
