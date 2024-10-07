@@ -4,14 +4,14 @@ sr: "0.812.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/87"
 title: "Convention du Conseil de l'Europe du 28 octobre 2011 sur la contrefaçon des produits médicaux et les infractions similaires menaçant la santé publique (Convention Médicrime)"
 lang: "fr"
-version: "2020-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20201118/fr/xml/fedlex-data-admin-ch-eli-cc-2019-87-20201118-fr-xml-2.xml"
+version: "2024-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20241008/fr/xml/fedlex-data-admin-ch-eli-cc-2019-87-20241008-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.812.41
 
-RO **2019**497; FF **2017** 2945
+<sup></sup>RO **2019** 497; FF **2017** 2945
 
 Texte original
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 25 octobre 2018
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> février 2019
 
-(Etat le 18 novembre 2020)
+(État le 8 octobre 2024)
 
 *Préambule*
 
@@ -438,7 +438,7 @@ Fait à Moscou, le 28 octobre 2011, en français et en anglais, les deux textes 
 
 (Suivent les signatures)
 
-Champ d’application le 18 novembre 2020
+Champ d’application le 8 octobre 2024
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -449,18 +449,23 @@ Champ d’application le 18 novembre 2020
 | Bénin | 29 mai | 2018 | 1<sup>er</sup> septembre | 2018 |
 | Bosnie et Herzégovine | 18 septembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Burkina Faso | 27 juillet | 2017 | 1<sup>er</sup> novembre | 2017 |
+| Chypre | 5 septembre | 2023 | 1<sup>er</sup> janvier | 2024 |
+| Côte d’Ivoire | 20 juillet | 2023 | 1<sup>er</sup> novembre | 2023 |
 | Croatie<sup>*</sup> | 20 septembre | 2019 | 1<sup>er</sup> janvier | 2020 |
-| Espagne<sup>*</sup> | 5 août | 2013 | 1<sup>er</sup> janvier | 2016 |
-| France<sup>*</sup> | 21 septembre | 2016 | 1<sup>er</sup> janvier | 2017 |
+| Espagne* | 5 août | 2013 | 1<sup>er</sup> janvier | 2016 |
+| France* | 21 septembre | 2016 | 1<sup>er</sup> janvier | 2017 |
 | Guinée | 24 septembre | 2015 | 1<sup>er</sup> janvier | 2016 |
-| Hongrie<sup>*</sup> | 9 janvier | 2014 | 1<sup>er</sup> janvier | 2016 |
+| Hongrie* | 9 janvier | 2014 | 1<sup>er</sup> janvier | 2016 |
+| Maroc | 19 avril | 2022 | 1<sup>er</sup> août | 2022 |
 | Moldova | 14 août | 2014 | 1<sup>er</sup> janvier | 2016 |
+| Niger | 10 mars | 2022 | 1<sup>er</sup> juillet | 2022 |
 | Portugal | 18 décembre | 2018 | 1<sup>er</sup> avril | 2019 |
-| Russie<sup>*</sup> | 20 mars | 2018 | 1<sup>er</sup> juillet | 2018 |
-| Suisse<sup>*</sup> | 25 octobre | 2018 | 1<sup>er</sup> février | 2019 |
-| Turquie<sup>*</sup> | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2018 |
+| Russie* | 20 mars | 2018 | 1<sup>er</sup> juillet | 2018 |
+| Slovénie* | 3 mai | 2022 | 1<sup>er</sup> septembre | 2022 |
+| Suisse* | 25 octobre | 2018 | 1<sup>er</sup> février | 2019 |
+| Turquie* | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2018 |
 | Ukraine | 20 août | 2012 | 1<sup>er</sup> janvier | 2016 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserve
 
