@@ -4,14 +4,14 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convention n<sup>o</sup> 87 du 9 juillet 1948 concernant la liberté syndicale et la protection du droit syndical"
 lang: "fr"
-version: "2018-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20180807/fr/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20180807-fr-xml-2.xml"
+version: "2024-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20241008/fr/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20241008-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.822.719.7
 
-RO **1976** 6899; FF **1974** I 1577
+<sup></sup>RO **1976** 689; FF **1974** I 1577
 
 *Texte original*
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 87<br>concernant la liberté syndicale<br>et la protect
 
 Conclue à San Francisco le 9 juillet 1948<br>Approuvée par l’Assemblée fédérale le 26 novembre 1974[^1]<br>Instrument de ratification déposé par la Suisse le 25 mars 1975<br>Entrée en vigueur pour la Suisse le 25 mars 1976
 
-(Etat le 7 août 2018)
+(État le 8 octobre 2024)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -159,7 +159,7 @@ Le Directeur général du Bureau international du Travail communiquera au Secré
 
 ###### Art. 19
 
-A l’expiration de chaque période de dix années à compter de l’entrée en vigueur de la présente convention, le Conseil d’administration du Bureau international du Travail devra présenter à la Conférence générale un rapport sur l’application de la présente convention et décidera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa revision totale ou partielle.
+À l’expiration de chaque période de dix années à compter de l’entrée en vigueur de la présente convention, le Conseil d’administration du Bureau international du Travail devra présenter à la Conférence générale un rapport sur l’application de la présente convention et décidera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa revision totale ou partielle.
 
 ###### Art. 20
 
@@ -178,9 +178,9 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 *(Suivent les signatures)*
 
-Champ d’application le 7 août 2018
+Champ d’application le 8 octobre 2024
 
-| Etats parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 19 février | 1996 | 19 février | 1997 |
 | Albanie | 3 juin | 1957 | 3 juin | 1958 |
@@ -191,7 +191,7 @@ Champ d’application le 7 août 2018
 | Argentine | 18 janvier | 1960 | 18 janvier | 1961 |
 | Arménie | 2 janvier | 2006 | 2 janvier | 2007 |
 | Australie | 28 février | 1973 | 28 février | 1974 |
-| Ile Norfolk | 15 juin | 1973 | 28 février | 1974 |
+| Île Norfolk | 15 juin | 1973 | 28 février | 1974 |
 | Autriche | 18 octobre | 1950 | 18 octobre | 1951 |
 | Azerbaïdjan | 19 mai | 1992 S | 19 mai | 1992 |
 | Bahamas | 14 juin | 2001 | 14 juin | 2002 |
@@ -219,28 +219,33 @@ Champ d’application le 7 août 2018
 | Comores | 23 octobre | 1978 S | 23 octobre | 1978 |
 | Congo (Brazzaville) | 10 novembre | 1960 S | 10 novembre | 1960 |
 | Congo (Kinshasa) | 20 juin | 2001 | 20 juin | 2002 |
+| Corée (Sud) | 20 avril | 2021 A | 20 avril | 2022 |
 | Costa Rica | 2 juin | 1960 | 2 juin | 1961 |
 | Côte d’Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Cuba | 25 juin | 1952 | 25 juin | 1953 |
 | Danemark | 13 juin | 1951 | 13 juin | 1952 |
 | Groenland | 31 mai | 1954 | 31 mai | 1954 |
-| Iles Féroé | 28 septembre | 1960 | 28 septembre | 1960 |
+| Îles Féroé | 28 septembre | 1960 | 28 septembre | 1960 |
 | Djibouti | 3 août | 1978 S | 3 août | 1978 |
 | Dominique | 28 février | 1983 S | 28 février | 1983 |
-| Egypte | 6 novembre | 1957 | 6 novembre | 1958 |
+| Égypte | 6 novembre | 1957 | 6 novembre | 1958 |
 | El Salvador | 6 septembre | 2006 | 6 septembre | 2007 |
-| Equateur | 29 mai | 1967 | 29 mai | 1968 |
-| Erythrée | 22 février | 2000 | 22 février | 2001 |
+| Équateur | 29 mai | 1967 | 29 mai | 1968 |
+| Érythrée | 22 février | 2000 | 22 février | 2001 |
 | Espagne | 20 avril | 1977 | 20 avril | 1978 |
 | Estonie | 22 mars | 1994 | 22 mars | 1995 |
-| Ethiopie | 4 juin | 1963 | 4 juin | 1964 |
+| Eswatini | 26 avril | 1978 S | 26 avril | 1978 |
+| Éthiopie | 4 juin | 1963 | 4 juin | 1964 |
 | Fidji | 17 avril | 2002 | 17 avril | 2003 |
 | Finlande | 20 janvier | 1950 | 20 janvier | 1951 |
 | France | 28 juin | 1951 | 28 juin | 1952 |
 | Guadeloupe | 27 avril | 1955 | 27 avril | 1955 |
+| Guyana (française) | 27 avril | 1955 | 27 avril | 1955 |
 | Martinique | 27 avril | 1955 | 27 avril | 1955 |
+| Nouvelle-Calédonie | 19 mars | 1954 | 19 mars | 1954 |
 | Polynésie française | 19 mars | 1954 | 19 mars | 1954 |
+| Réunion | 27 avril | 1955 | 27 avril | 1955 |
 | Saint-Pierre-et-Miquelon | 19 mars | 1954 | 19 mars | 1954 |
 | Terres australes et <br> antarctiques françaises | 13 mars | 1990 | 13 mars | 1990 |
 | Gabon | 14 octobre | 1960 S | 14 octobre | 1960 |
@@ -252,6 +257,7 @@ Champ d’application le 7 août 2018
 | Guatemala | 13 février | 1952 | 13 février | 1953 |
 | Guinée | 21 janvier | 1959 S | 21 janvier | 1959 |
 | Guinée équatoriale | 13 août | 2001 | 13 août | 2002 |
+| Guinée-Bissau | 9 juin | 2023 | 9 juin | 2024 |
 | Guyana | 25 septembre | 1967 | 25 septembre | 1968 |
 | Haïti | 5 juin | 1979 | 5 juin | 1980 |
 | Honduras | 27 juin | 1956 | 27 juin | 1957 |
@@ -274,7 +280,7 @@ Champ d’application le 7 août 2018
 | Libye | 4 octobre | 2000 | 4 octobre | 2001 |
 | Lituanie | 26 septembre | 1994 | 26 septembre | 1995 |
 | Luxembourg | 3 mars | 1958 | 3 mars | 1959 |
-| Macédoine | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macédoine du Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Madagascar | 1<sup>er</sup> novembre | 1960 S | 1<sup>er</sup> novembre | 1960 |
 | Malawi | 19 novembre | 1999 | 19 novembre | 2000 |
 | Maldives | 4 janvier | 2013 | 4 janvier | 2014 |
@@ -315,18 +321,18 @@ Champ d’application le 7 août 2018
 | Bermudes | 10 janvier | 1962 | 10 janvier | 1962 |
 | Gibraltar* | 19 juin | 1958 | 19 juin | 1958 |
 | Guernesey | 27 juin | 1949 | 4 juillet | 1950 |
-| Iles Falkland | 5 juillet | 1962 | 5 juillet | 1962 |
-| Ile de Man | 27 juin | 1949 | 4 juillet | 1950 |
-| Iles Vierges britanniques | 12 juin | 1964 | 12 juin | 1964 |
+| Île de Man | 27 juin | 1949 | 4 juillet | 1950 |
+| Îles Falkland | 5 juillet | 1962 | 5 juillet | 1962 |
+| Îles Vierges britanniques | 12 juin | 1964 | 12 juin | 1964 |
 | Jersey | 27 juin | 1949 | 4 juillet | 1950 |
 | Montserrat | 26 novembre | 1962 | 26 novembre | 1962 |
 | Sainte-Hélène* | 26 mai | 1966 | 26 mai | 1966 |
 | Russie | 10 août | 1956 | 10 août | 1957 |
 | Rwanda | 8 novembre | 1988 | 8 novembre | 1989 |
-| Sainte-Lucie | 14 mai | 1980 S | 14 mai | 1980 |
 | Saint-Kitts-et-Nevis | 25 août | 2000 | 25 août | 2001 |
 | Saint-Marin | 19 décembre | 1986 | 19 décembre | 1987 |
 | Saint-Vincent-et-les Grenadines | 9 novembre | 2001 | 9 novembre | 2002 |
+| Sainte-Lucie | 14 mai | 1980 S | 14 mai | 1980 |
 | Samoa | 30 juin | 2008 | 30 juin | 2009 |
 | Sao Tomé-et-Principe | 17 juin | 1992 | 17 juin | 1993 |
 | Sénégal | 4 novembre | 1960 S | 4 novembre | 1960 |
@@ -335,11 +341,11 @@ Champ d’application le 7 août 2018
 | Sierra Leone | 15 juin | 1961 | 15 juin | 1962 |
 | Slovaquie | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 29 mai | 1992 S | 29 mai | 1992 |
+| Soudan | 17 mars | 2021 A | 17 mars | 2022 |
 | Sri Lanka | 15 septembre | 1995 | 15 septembre | 1996 |
 | Suède | 25 novembre | 1949 | 25 novembre | 1950 |
 | Suisse | 25 mars | 1975 | 25 mars | 1976 |
 | Suriname | 15 juin | 1976 S | 15 juin | 1976 |
-| Swaziland | 26 avril | 1978 S | 26 avril | 1978 |
 | Syrie | 26 juillet | 1960 S | 26 juillet | 1961 |
 | Tadjikistan | 26 novembre | 1993 S | 26 novembre | 1993 |
 | Tanzanie | 18 avril | 2000 | 18 avril | 2001 |
@@ -357,9 +363,9 @@ Champ d’application le 7 août 2018
 | Yémen | 29 juillet | 1976 | 29 juillet | 1977 |
 | Zambie | 2 septembre | 1996 | 2 septembre | 1997 |
 | Zimbabwe | 9 avril | 2003 | 9 avril | 2004 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en <br>anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du travail: www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Du 15 oct. 1963 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni.<br>Le 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir dudit 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup>La ratification n'est pas applicable à l’Irlande du Nord. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes > NORMLEX > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> Du 15 oct. 1963 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni.<br>Le 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir dudit 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| <sup>b</sup> La ratification n'est pas applicable à l’Irlande du Nord. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 26 nov. 1974 (RO 1976 687)
 [^2]: RS 0.820.1

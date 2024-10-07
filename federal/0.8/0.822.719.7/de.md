@@ -4,26 +4,28 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Übereinkommen Nr. 87 vom 9. Juli 1948 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes"
 lang: "de"
-version: "2018-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20180807/de/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20180807-de-xml-2.xml"
+version: "2024-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20241008/de/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20241008-de-xml-3.xml"
 format: "akn"
 ---
 
 0.822.719.7
 
-[^1]as Übersetzung
+AS **1976** 689; BBl **1974** I 1633
+
+Übersetzung
 
 Übereinkommen Nr. 87 <br>über die Vereinigungsfreiheit <br>und den Schutz des Vereinigungsrechtes
 
 Abgeschlossen in San Francisco am 9. Juli 1948
 
-Von der Bundesversammlung genehmigt am 26. November 1974[^2]
+Von der Bundesversammlung genehmigt am 26. November 1974[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 25. März 1975
 
 In Kraft getreten für die Schweiz am 25. März 1976
 
-(Stand am 7. August 2018)
+(Stand am 8. Oktober 2024)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -83,7 +85,7 @@ Der Erwerb der Rechtspersönlichkeit durch Organisationen der Arbeitnehmer und d
 
 <sup>1.</sup> Die Gesetzgebung bestimmt, inwieweit die in diesem Übereinkommen vorgesehenen Rechte auf das Heer und die Polizei Anwendung finden.
 
-<sup>2.</sup> Die Ratifikation dieses Übereinkommens durch ein Mitglied lässt bereits bestehende Gesetze, Entscheidungen, Gewohnheiten oder Vereinbarungen, die den Angehörigen des Heeres und der Polizei irgendwelche in diesem Übereinkommen vorgesehene Rechte einräumen, gemäss dem Grundsatz des Artikels 19 Absatz 8 der Verfassung der Internationalen Arbeitsorganisation[^3] unberührt.
+<sup>2.</sup> Die Ratifikation dieses Übereinkommens durch ein Mitglied lässt bereits bestehende Gesetze, Entscheidungen, Gewohnheiten oder Vereinbarungen, die den Angehörigen des Heeres und der Polizei irgendwelche in diesem Übereinkommen vorgesehene Rechte einräumen, gemäss dem Grundsatz des Artikels 19 Absatz 8 der Verfassung der Internationalen Arbeitsorganisation[^2] unberührt.
 
 ###### Art. 10
 
@@ -99,7 +101,9 @@ Jedes Mitglied der Internationalen Arbeitsorganisation, für das dieses Überein
 
 ###### Art. 12
 
-<sup>1.</sup> Für die in Artikel 35 der Verfassung der Internationalen Arbeitsorganisation[^4] in der Fassung der Abänderungsurkunde von 1946 bezeichneten Gebiete, mit Ausnahme der Gebiete nach den Absätzen 4 und 5 des genannten Artikels in seiner neuen Fassung, hat jedes Mitglied der Organisation, das dieses Übereinkommen ratifiziert, dem Generaldirektor des Internationalen Arbeitsamtes mit seiner Ratifikation oder so bald wie möglich nach der Ratifikation eine Erklärung zu übermitteln, welche die Gebiete bekanntgibt.
+<sup>1.</sup>
+
+Für die in Artikel 35 der Verfassung der Internationalen Arbeitsorganisation[^3] in der Fassung der Abänderungsurkunde von 1946 bezeichneten Gebiete, mit Ausnahme der Gebiete nach den Absätzen 4 und 5 des genannten Artikels in seiner neuen Fassung, hat jedes Mitglied der Organisation, das dieses Übereinkommen ratifiziert, dem Generaldirektor des Internationalen Arbeitsamtes mit seiner Ratifikation oder so bald wie möglich nach der Ratifikation eine Erklärung zu übermitteln, welche die Gebiete bekanntgibt:
 
 - a) für die es die Verpflichtung zur unveränderten Durchführung des Übereinkommens übernimmt,
 - b) für die es die Verpflichtung zur Durchführung der Bestimmungen des Übereinkommens mit Abweichungen übernimmt, unter Angabe der Einzelheiten dieser Abweichungen,
@@ -116,10 +120,12 @@ Jedes Mitglied der Internationalen Arbeitsorganisation, für das dieses Überein
 
 <sup>1.</sup> Fällt der Gegenstand dieses Übereinkommens unter die Selbstregierungsbefugnisse eines ausserhalb des Mutterlandes gelegenen Gebietes, so kann das für die internationalen Beziehungen dieses Gebietes verantwortliche Mitglied im Benehmen mit dessen Regierung dem Generaldirektor des Internationalen Arbeitsamtes eine Erklärung übermitteln, durch die es die Verpflichtungen aus diesem Übereinkommen im Namen des betreffenden Gebietes übernimmt.
 
-<sup>2.</sup> Eine Erklärung betreffend die Übernahme der Verpflichtungen aus diesem Übereinkommen kann dem Generaldirektor des Internationalen Arbeitsamtes übermittelt werden
+<sup>2.</sup>
+
+Eine Erklärung betreffend die Übernahme der Verpflichtungen aus diesem Übereinkommen kann dem Generaldirektor des Internationalen Arbeitsamtes übermittelt werden:
 
 - a) von zwei oder mehr Mitgliedern der Organisation für ein ihnen gemeinsam unterstelltes Gebiet,
-- b) von jeder nach der Charta der Vereinten Nationen[^5] oder auf Grund einer anderen Bestimmung für die Verwaltung eines Gebietes verantwortlichen internationalen Behörde, und zwar für das betreffende Gebiet.
+- b) von jeder nach der Charta der Vereinten Nationen[^4] oder auf Grund einer anderen Bestimmung für die Verwaltung eines Gebietes verantwortlichen internationalen Behörde, und zwar für das betreffende Gebiet.
 
 <sup>3.</sup> In den dem Generaldirektor des Internationalen Arbeitsamtes nach den vorstehenden Absätzen dieses Artikels übermittelten Erklärungen ist anzugeben, ob das Übereinkommen in dem betreffenden Gebiete mit oder ohne Abweichungen durchgeführt wird; teilt die Erklärung mit, dass die Durchführung des Übereinkommens mit Abweichungen erfolgt, so sind die Einzelheiten dieser Abweichungen anzugeben.
 
@@ -155,7 +161,7 @@ Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor d
 
 ###### Art. 18
 
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^6] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen, Erklärungen und Kündigungen.
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^5] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen, Erklärungen und Kündigungen.
 
 ###### Art. 19
 
@@ -178,9 +184,9 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. August 2018
+Geltungsbereich am 8. Oktober 2024
 
-| Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 6. November | 1957 | 6. November | 1958 |
 | Albanien | 3. Juni | 1957 | 3. Juni | 1958 |
@@ -223,6 +229,7 @@ Geltungsbereich am 7. August 2018
 | El Salvador | 6. September | 2006 | 6. September | 2007 |
 | Eritrea | 22. Februar | 2000 | 22. Februar | 2001 |
 | Estland | 22. März | 1994 | 22. März | 1995 |
+| Eswatini | 26. April | 1978 N | 26. April | 1978 |
 | Fidschi | 17. April | 2002 | 17. April | 2003 |
 | Finnland | 20. Januar | 1950 | 20. Januar | 1951 |
 | Frankreich | 28. Juni | 1951 | 28. Juni | 1952 |
@@ -242,6 +249,7 @@ Geltungsbereich am 7. August 2018
 | Griechenland | 30. März | 1962 | 30. März | 1963 |
 | Guatemala | 13. Februar | 1952 | 13. Februar | 1953 |
 | Guinea | 21. Januar | 1959 N | 21. Januar | 1959 |
+| Guinea-Bissau | 9. Juni | 2023 | 9. Juni | 2024 |
 | Guyana | 25. September | 1967 | 25. September | 1968 |
 | Haiti | 5. Juni | 1979 | 5. Juni | 1980 |
 | Honduras | 27. Juni | 1956 | 27. Juni | 1957 |
@@ -265,6 +273,7 @@ Geltungsbereich am 7. August 2018
 | Komoren | 23. Oktober | 1978 N | 23. Oktober | 1978 |
 | Kongo (Brazzaville) | 10. November | 1960 N | 10. November | 1960 |
 | Kongo (Kinshasa) | 20. Juni | 2001 | 20. Juni | 2002 |
+| Korea (Süd-) | 20. April | 2021 B | 20. April | 2022 |
 | Kroatien | 8. Oktober | 1991 N | 8. Oktober | 1991 |
 | Kuba | 25. Juni | 1952 | 25. Juni | 1953 |
 | Kuwait | 21. September | 1961 | 21. September | 1962 |
@@ -281,7 +290,6 @@ Geltungsbereich am 7. August 2018
 | Malta | 4. Januar | 1965 | 4. Januar | 1966 |
 | Mauretanien | 20. Juni | 1961 N | 20. Juni | 1961 |
 | Mauritius | 1. April | 2005 | 1. April | 2006 |
-| Mazedonien | 17. November | 1991 N | 17. November | 1991 |
 | Mexiko | 1. April | 1950 | 1. April | 1951 |
 | Moldau | 12. August | 1996 | 12. August | 1997 |
 | Mongolei | 3. Juni | 1969 | 3. Juni | 1970 |
@@ -293,11 +301,11 @@ Geltungsbereich am 7. August 2018
 | Niederlande | 7. März | 1950 | 7. März | 1951 |
 | Aruba | 1. Januar | 1986 | 1. Januar | 1986 |
 | Curaçao | 25. Juni | 1951 | 25. Juni | 1951 |
-| Niederländische Antillen | 25. Juni | 1951 | 25. Juni | 1951 |
-| Karibische Gebiete <br> (Bonaire, Sint Eustatius und <br> Saba) | 25. Juni | 1951 | 25. Juni | 1951 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 25. Juni | 1951 | 25. Juni | 1951 |
 | Sint Maarten | 25. Juni | 1951 | 25. Juni | 1951 |
 | Niger | 27. Februar | 1961 N | 27. Februar | 1961 |
 | Nigeria | 17. Oktober | 1960 N | 17. Oktober | 1960 |
+| Nordmazedonien | 17. November | 1991 N | 17. November | 1991 |
 | Norwegen | 4. Juli | 1949 | 4. Juli | 1950 |
 | Österreich | 18. Oktober | 1950 | 18. Oktober | 1951 |
 | Pakistan | 14. Februar | 1951 | 14. Februar | 1952 |
@@ -330,8 +338,8 @@ Geltungsbereich am 7. August 2018
 | St. Lucia | 14. Mai | 1980 N | 14. Mai | 1980 |
 | St. Vincent und die Grenadinen | 9. November | 2001 | 9. November | 2002 |
 | Südafrika | 19. Februar | 1996 | 19. Februar | 1997 |
+| Sudan | 17. März | 2021 B | 17. März | 2022 |
 | Suriname | 15. Juni | 1976 N | 15. Juni | 1976 |
-| Swasiland | 26. April | 1978 N | 26. April | 1978 |
 | Syrien | 26. Juli | 1960 N | 26. Juli | 1961 |
 | Tadschikistan | 26. November | 1993 N | 26. November | 1993 |
 | Tansania | 18. April | 2000 | 18. April | 2001 |
@@ -362,13 +370,12 @@ Geltungsbereich am 7. August 2018
 | Zentralafrikanische Republik | 27. Oktober | 1960 N | 27. Oktober | 1960 |
 | Zypern | 24. Mai | 1966 | 24. Mai | 1967 |
 | * Vorbehalte und Erklärungen |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlich. <br>Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlich. <br>Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 15. Oktober 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Die Ratifikation gilt nicht für Nordirland. |  |  |  |  |
 
-[^1]: AS 1976 689; BBl 1974 I 1633
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 26. Nov. 1974 (AS 1976 687).
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 26. Nov. 1974 (AS 1976 687).
+[^2]: SR 0.820.1
 [^3]: SR 0.820.1
-[^4]: SR 0.820.1
+[^4]: SR 0.120
 [^5]: SR 0.120
-[^6]: SR 0.120
