@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordinanza del 1° giugno 2012 che istituisce provvedimenti nei confronti della Guinea-Bissau"
 lang: "it"
-version: "2024-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2012-374-20240315-it-xml-2.xml"
+version: "2024-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20241008/it/xml/fedlex-data-admin-ch-eli-cc-2012-374-20241008-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Guinea-Bissau
 
-del 1° giugno 2012 (Stato 15 marzo 2024)
+del 1° giugno 2012 (Stato 8 ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -122,18 +122,18 @@ Allegato 2
 # Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^16]
 
 [^1]: RS 946.231
-[^2]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 giu. 2012 (RU 2012 3589).
-[^3]: Nuova espressione giusta il n. I 7 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
+[^2]: Nuovo testo giusta la cifra I dell’O del 15 giu. 2012, in vigore dal 16 giu. 2012 (RU 2012 3589).
+[^3]: Nuova espressione giusta la cifra I n. 7 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
 [^4]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^5]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 giu. 2012 (RU 2012 3589).
+[^5]: Nuovo testo giusta la cifra I dell’O del 15 giu. 2012, in vigore dal 16 giu. 2012 (RU 2012 3589).
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 [^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^8]: N. 7 della correzione del 15 mar. 2024 (RU 2024 107).
-[^9]: Nuovo testo giusta il n. I 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^10]: Introdotto dal n. I 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^11]: Introdotto dal n. I 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^12]: Introdotta dal n. I 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^13]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/23 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^9]: Nuovo testo giusta la cifra I n. 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^10]: Introdotto dalla cifra I n. 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I n. 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^11]: Introdotto dal n. I n. 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^12]: Introdotta dalla cifra I n. 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^13]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/539 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^14]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Guinea-Bissau Sanctions Committee > Sanctions List Materials.
 [^15]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch/ > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^16]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/23 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^16]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/539 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
