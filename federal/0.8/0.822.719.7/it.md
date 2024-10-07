@@ -4,12 +4,14 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convenzione n. 87 del 9 luglio 1948 concernente la libertà sindacale e la protezione del diritto sindacale"
 lang: "it"
-version: "2018-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20180807/it/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20180807-it-xml-2.xml"
+version: "2024-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20241008/it/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20241008-it-xml-3.xml"
 format: "akn"
 ---
 
 0.822.719.7
+
+<sup></sup>RU **1976** 689; FF **1974** I 1537
 
 Traduzione
 
@@ -23,7 +25,7 @@ Ratificata dalla Svizzera con strumento depositato il 25 marzo 1975
 
 Entrata in vigore per la Svizzera il 25 marzo 1976
 
-(Stato 7 agosto 2018)
+(Stato 8 ottobre 2024)
 
 La Conferenza internazionale dell’Organizzazione internazionale del Lavoro,
 
@@ -182,9 +184,9 @@ Le versioni francese e inglese del testo della presente convenzione fanno parime
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 7 agosto 2018
+Campo d’applicazione l’8 ottobre 2024, complemento
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Adesione (A) Dichiarazione<br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 3 giugno | 1957 | 3 giugno | 1958 |
 | Algeria | 19 ottobre | 1962 S | 19 ottobre | 1962 |
@@ -223,6 +225,7 @@ Campo d’applicazione il 7 agosto 2018
 | Comore | 23 ottobre | 1978 S | 23 ottobre | 1978 |
 | Congo (Brazzaville) | 10 novembre | 1960 S | 10 novembre | 1960 |
 | Congo (Kinshasa) | 20 giugno | 2001 | 20 giugno | 2002 |
+| Corea del Sud | 20 aprile | 2021 A | 20 aprile | 2022 |
 | Costa Rica | 2 giugno | 1960 | 2 giugno | 1961 |
 | Côte d'Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
 | Croazia | 8 ottobre | 1991 S | 8 ottobre | 1991 |
@@ -237,6 +240,7 @@ Campo d’applicazione il 7 agosto 2018
 | El Salvador | 6 settembre | 2006 | 6 settembre | 2007 |
 | Eritrea | 22 febbraio | 2000 | 22 febbraio | 2001 |
 | Estonia | 22 marzo | 1994 | 22 marzo | 1995 |
+| Eswatini | 26 aprile | 1978 S | 26 aprile | 1978 |
 | Etiopia | 4 giugno | 1963 | 4 giugno | 1964 |
 | Figi | 17 aprile | 2002 | 17 aprile | 2003 |
 | Filippine | 29 dicembre | 1953 | 29 dicembre | 1954 |
@@ -262,6 +266,7 @@ Campo d’applicazione il 7 agosto 2018
 | Grenada | 25 ottobre | 1994 | 25 ottobre | 1995 |
 | Guatemala | 13 febbraio | 1952 | 13 febbraio | 1953 |
 | Guinea | 21 gennaio | 1959 S | 21 gennaio | 1959 |
+| Giunea-Bissau | 9 giugno | 2023 | 9 giugno | 2024 |
 | Guinea equatoriale | 13 agosto | 2001 | 13 agosto | 2002 |
 | Guyana | 25 settembre | 1967 | 25 settembre | 1968 |
 | Haiti | 5 giugno | 1979 | 5 giugno | 1980 |
@@ -282,7 +287,7 @@ Campo d’applicazione il 7 agosto 2018
 | Libia | 4 ottobre | 2000 | 4 ottobre | 2001 |
 | Lituania | 26 settembre | 1994 | 26 settembre | 1995 |
 | Lussemburgo | 3 marzo | 1958 | 3 marzo | 1959 |
-| Macedonia | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macedonia del Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Madagascar | 1° novembre | 1960 S | 1° novembre | 1960 |
 | Malawi | 19 novembre | 1999 | 19 novembre | 2000 |
 | Maldive | 4 gennaio | 2013 | 4 gennaio | 2014 |
@@ -343,10 +348,10 @@ Campo d’applicazione il 7 agosto 2018
 | Spagna | 20 aprile | 1977 | 20 aprile | 1978 |
 | Sri Lanka | 15 settembre | 1995 | 15 settembre | 1996 |
 | Sudafrica | 19 febbraio | 1996 | 19 febbraio | 1997 |
+| Sudan | 17 marzo | 2021 A | 17 marzo | 2022 |
 | Suriname | 15 giugno | 1976 S | 15 giugno | 1976 |
 | Svezia | 25 novembre | 1949 | 25 novembre | 1950 |
 | Svizzera | 25 marzo | 1975 | 25 marzo | 1976 |
-| Swaziland | 26 aprile | 1978 S | 26 aprile | 1978 |
 | Tagikistan | 26 novembre | 1993 S | 26 novembre | 1993 |
 | Tanzania | 18 aprile | 2000 | 18 aprile | 2001 |
 | Timor-Leste | 16 giugno | 2009 | 16 giugno | 2010 |
@@ -364,11 +369,9 @@ Campo d’applicazione il 7 agosto 2018
 | Yemen | 29 luglio | 1976 | 29 luglio | 1977 |
 | Zambia | 2 settembre | 1996 | 2 settembre | 1997 |
 | Zimbabwe | 9 aprile | 2003 | 9 aprile | 2004 |
-| * Riserve e dichiarazioniLe riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 15 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup>La ratificazione non si applica nell’Irlanda del nord. |  |  |  |  |
+| * Riserve e dichiarazioniLe riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 15 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> La ratificazione non si applica nell’Irlanda del nord. |  |  |  |  |
 
-[^1]: RU 1976 689; FF 1974 I 1537 Art. 1 cpv. 1 lett. a del DF del 26 nov. 1974 (RU 1976 687).
+[^1]: Art. 1 cpv. 1 lett. a del DF del 26 nov. 1974 (RU 1976 687).
 [^2]: RS 0.820.1
 [^3]: RS 0.120
 [^4]: RS 0.120
