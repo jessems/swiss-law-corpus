@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235905/fr"
+version: "2024-10-09"
+source: "https://www.lexfind.ch/tolv/246893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 9 octobre 2024
 
 Règlement sur les professions de
 la santé
@@ -1034,6 +1034,12 @@ Modification du 26 mai 2021
 7 Les institutions de santé, les professionnelles ou professionnels de la santé responsables du domaine
 d’activité concerné ou les entités requérantes visés à l'article 81B ont 2 ans à compter de l’entrée en vigueur
 de la modification du 26 mai 2021 pour se conformer aux exigences de cette disposition.(3)
+Modification du 2 octobre 2024
+8 L'office cantonal de la santé peut accorder un délai supplémentaire pour la formation des auxiliaires de soins
+des établissements accueillant des personnes handicapées au sens de la loi sur l'intégration des personnes
+handicapées, du 16 mai 2003. Il tient compte de l'obligation de présenter une planification appropriée de la
+formation du personnel concerné et du respect des autres dispositions du présent règlement, en particulier des
+articles 81B et 81C.(5)
 
 RSG
 
@@ -1073,3 +1079,12 @@ vigueur
 27.02.2024
 
 Source SILGENEVE PUBLIC, 15
+
+rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+5. n. : 84/8
+
+02.10.2024
+
+09.10.2024
+
+Source SILGENEVE PUBLIC, 16
