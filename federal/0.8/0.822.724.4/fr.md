@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail"
 lang: "fr"
-version: "2020-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20200908/fr/xml/fedlex-data-admin-ch-eli-cc-2003-253-20200908-fr-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20241010/fr/xml/fedlex-data-admin-ch-eli-cc-2003-253-20241010-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 juin 2000
 
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 8 septembre 2020)
+(État le 10 octobre 2024)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -128,9 +128,9 @@ Les versions française et anglaise du texte de la présente Convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 8 septembre 2020
+Champ d’application le 10 octobre 2024
 
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 7 avril | 2010 | 7 avril | 2011 |
 | Afrique du Sud | 18 février | 2003 | 18 février | 2004 |
@@ -210,7 +210,6 @@ Champ d’application le 8 septembre 2020
 | Guyana | 10 janvier | 1983 S | 10 janvier | 1983 |
 | Honduras | 12 juin | 2012 | 12 juin | 2013 |
 | Hongrie | 4 janvier | 1994 | 4 janvier | 1995 |
-| Îles Cook | 15 août | 2018 | 15 août | 2019 |
 | Inde | 27 février | 1978 | 27 février | 1979 |
 | Indonésie | 17 octobre | 1990 | 17 octobre | 1991 |
 | Iraq | 11 septembre | 1978 | 11 septembre | 1979 |
@@ -251,6 +250,7 @@ Champ d’application le 8 septembre 2020
 | Nigéria | 3 mai | 1994 | 3 mai | 1995 |
 | Norvège | 9 août | 1977 | 9 août | 1978 |
 | Nouvelle-Zélande<sup>*</sup> | 5 juin | 1987 | 5 juin | 1988 |
+| Îles Cook | 15 août | 2018 | 15 août | 2019 |
 | Ouganda | 13 janvier | 1994 | 13 janvier | 1995 |
 | Ouzbékistan | 13 août | 2019 | 13 août | 2020 |
 | Pakistan | 25 octobre | 1994 | 25 octobre | 1995 |
@@ -280,6 +280,7 @@ Champ d’application le 8 septembre 2020
 | Singapour | 4 octobre | 2010 | 4 octobre | 2011 |
 | Slovaquie | 10 février | 1997 | 10 février | 1998 |
 | Slovénie | 29 juin | 2011 | 29 juin | 2012 |
+| Soudan | 17 mars | 2021 A | 17 mars | 2022 |
 | Sri Lanka | 17 mars | 1994 | 17 mars | 1995 |
 | Suède | 16 mai | 1977 | 16 mai | 1978 |
 | Suisse | 28 juin | 2000 | 28 juin | 2001 |
@@ -288,6 +289,7 @@ Champ d’application le 8 septembre 2020
 | Tadjikistan | 23 janvier | 2014 | 23 janvier | 2015 |
 | Tanzanie | 30 mai | 1983 | 30 mai | 1984 |
 | Tchad | 7 janvier | 1998 | 7 janvier | 1999 |
+| Thaïlande | 12 juin | 2024 | 12 juin | 2025 |
 | Togo | 8 novembre | 1983 | 8 novembre | 1984 |
 | Trinité-et-Tobago | 7 juin | 1995 | 7 juin | 1996 |
 | Turkménistan | 9 septembre | 2019 | 9 septembre | 2020 |
@@ -299,7 +301,7 @@ Champ d’application le 8 septembre 2020
 | Yémen | 15 juin | 2000 | 15 juin | 2001 |
 | Zambie | 4 décembre | 1978 | 4 décembre | 1979 |
 | Zimbabwe | 14 décembre | 1989 | 14 décembre | 1990 |
-| <sup>*</sup> Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Applicable avec modifications.<sup>b</sup> Applicable sans modification. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Applicable avec modifications.<sup>b</sup> Applicable sans modification. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 9 mars 2000 (RO 2003 926)
 [^2]: RS 0.822.719.7

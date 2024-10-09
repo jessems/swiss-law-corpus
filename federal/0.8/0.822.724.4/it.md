@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2020-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20200908/it/xml/fedlex-data-admin-ch-eli-cc-2003-253-20200908-it-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20241010/it/xml/fedlex-data-admin-ch-eli-cc-2003-253-20241010-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione n. 144<br>concernente le consultazioni tripartite destinate<br>a promuovere l’attuazione di norme internazionali<br>del lavoro
 
-Conclusa a Ginevra il 21 giugno 1976
+Conclusa a Ginevra il 21 giugno 1976<br>Approvata dall’Assemblea federale il 9 marzo 2000[^1]<br>Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000<br>Entrata in vigore per la Svizzera il 28 giugno 2001
 
-Approvata dall’Assemblea federale il 9 marzo 2000[^1]
-
-Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
-
-Entrata in vigore per la Svizzera il 28 giugno 2001
-
-(Stato 8 settembre 2020)
+(Stato 10 ottobre 2024)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -128,9 +122,9 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 (Seguono le firme)
 
-Campo d’applicazione l’8 settembre 2020
+Campo d’applicazione il 10 ottobre 2024
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 7 aprile | 2010 | 7 aprile | 2011 |
 | Albania | 30 giugno | 1999 | 30 giugno | 2000 |
@@ -169,7 +163,6 @@ Campo d’applicazione l’8 settembre 2020
 | Comore | 6 giugno | 2014 | 6 giugno | 2015 |
 | Congo (Brazzaville) | 26 novembre | 1999 | 26 novembre | 2000 |
 | Congo (Kinshasa) | 20 giugno | 2001 | 20 giugno | 2002 |
-| Cook, Isole | 15 agosto | 2018 | 15 agosto | 2019 |
 | Corea (Sud) | 15 novembre | 1999 | 15 novembre | 2000 |
 | Costa Rica | 29 luglio | 1981 | 29 luglio | 1982 |
 | Côte d’Ivoire | 5 giugno | 1987 | 5 giugno | 1988 |
@@ -245,6 +238,7 @@ Campo d’applicazione l’8 settembre 2020
 | Nigeria | 3 maggio | 1994 | 3 maggio | 1995 |
 | Norvegia | 9 agosto | 1977 | 9 agosto | 1978 |
 | Nuova Zelanda<sup>*</sup> | 5 giugno | 1987 | 5 giugno | 1988 |
+| Cook, Isole | 15 agosto | 2018 | 15 agosto | 2019 |
 | Paesi Bassi | 27 luglio | 1978 | 27 luglio | 1979 |
 | Aruba | 6 agosto | 1986 | 6 agosto | 1986 |
 | Pakistan | 25 ottobre | 1994 | 25 ottobre | 1995 |
@@ -280,11 +274,13 @@ Campo d’applicazione l’8 settembre 2020
 | Samoa americane <sup>b</sup> | 28 febbraio | 1989 | 15 giugno | 1989 |
 | Territorio sotto tutela delle<br> Isole del Pacifico <sup>b</sup> | 28 febbraio | 1989 | 15 giugno | 1989 |
 | Sudafrica | 18 febbraio | 2003 | 18 febbraio | 2004 |
+| Sudan | 17 marzo | 2021 A | 17 marzo | 2022 |
 | Suriname | 16 novembre | 1979 | 16 novembre | 1980 |
 | Svezia | 16 maggio | 1977 | 16 maggio | 1978 |
 | Svizzera | 28 giugno | 2000 | 28 giugno | 2001 |
 | Tagikistan | 23 gennaio | 2014 | 23 gennaio | 2015 |
 | Tanzania | 30 maggio | 1983 | 30 maggio | 1984 |
+| Thailandia | 12 giugno | 2024 | 12 giugno | 2025 |
 | Togo | 8 novembre | 1983 | 8 novembre | 1984 |
 | Trinidad e Tobago | 7 giugno | 1995 | 7 giugno | 1996 |
 | Turchia | 12 luglio | 1993 | 12 luglio | 1994 |
@@ -299,7 +295,7 @@ Campo d’applicazione l’8 settembre 2020
 | Yemen | 15 giugno | 2000 | 15 giugno | 2001 |
 | Zambia | 4 dicembre | 1978 | 4 dicembre | 1979 |
 | Zimbabwe | 14 dicembre | 1989 | 14 dicembre | 1990 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell' Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> Applicabile con mod. |  |  |  |  |
 | <sup>b</sup> Applicabile senza mod. |  |  |  |  |
 
