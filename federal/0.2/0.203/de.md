@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protokoll vom 25. September 1950 über die Internationale Kommission für das Zivilstandswesen (mit Zusatzprotokoll)"
 lang: "de"
-version: "2024-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20240926/de/xml/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20240926-de-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20241010/de/xml/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20241010-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>über die Internationale Kommission für <br>das Zivilstandswesen
 
 Abgeschlossen in Bern am 25. September 1950 <br>In Kraft getreten für die Schweiz am 1. Oktober 1950
 
-(Stand am 26. September 2024)
+(Stand am 10. Oktober 2024)
 
 Die Hohen Vertragsparteien,
 
@@ -51,10 +51,11 @@ Geschehen zu Bern am 25. September 1950.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. September 2024
+Geltungsbereich am 10. Oktober 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Belgien | 14. Juni | 2017 U | 14. Dezember | 2017 |
 | Luxemburg | 25. September | 1950 U | 1. Oktober | 1950 |
 | Schweiz | 25. September | 1950 U | 1. Oktober | 1950 |
 | Spanien | 13. September | 1974 B | 13. Oktober | 1974 |
