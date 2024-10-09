@@ -4,8 +4,8 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Convention n<sup>o</sup> 189 du 16 juin 2011 concernant le travail décent des travailleuses et travailleurs domestiques (avec recommandation)"
 lang: "fr"
-version: "2020-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20201005/fr/xml/fedlex-data-admin-ch-eli-cc-2015-686-20201005-fr-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20241010/fr/xml/fedlex-data-admin-ch-eli-cc-2015-686-20241010-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 novembre 2014
 
 Entrée en vigueur pour la Suisse le 12 novembre 2015
 
-(Etat le 5 octobre 2020)
+(État le 10 octobre 2024)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -390,13 +390,15 @@ c) le taux auquel les heures de disponibilité devraient être rémunérées.
   - a) d’adopter pour le personnel diplomatique des politiques et des codes de conduite destinés à prévenir la violation des droits des travailleurs domestiques;
   - b) de coopérer entre eux aux niveaux bilatéral, régional et multilatéral pour aborder la question des pratiques abusives à l’encontre des travailleurs domestiques et prévenir ces pratiques.
 
-Champ d’application le 5 octobre 2020
+Champ d’application le 10 octobre 2024
 
-| États parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 20 juin | 2013 | 20 juin | 2014 |
 | Allemagne | 20 septembre | 2012 | 20 septembre | 2014 |
+| Antigua-et-Barbuda | 28 juillet | 2021 A | 28 juillet | 2022 |
 | Argentine | 24 mars | 2014 | 24 mars | 2015 |
+| Barbade | 24 mai | 2024 | 24 mai | 2025 |
 | Belgique | 10 juin | 2015 | 10 juin | 2016 |
 | Bolivie | 15 avril | 2013 | 15 avril | 2014 |
 | Brésil | 31 janvier | 2018 | 31 janvier | 2019 |
@@ -404,6 +406,7 @@ Champ d’application le 5 octobre 2020
 | Colombie | 9 mai | 2014 | 9 mai | 2015 |
 | Costa Rica | 20 janvier | 2014 | 20 janvier | 2015 |
 | Équateur | 18 décembre | 2013 | 18 décembre | 2014 |
+| Espagne | 28 février | 2023 | 28 février | 2024 |
 | Finlande | 8 janvier | 2015 | 8 janvier | 2016 |
 | Grenade | 12 novembre | 2018 | 12 novembre | 2019 |
 | Guinée | 25 avril | 2017 | 25 avril | 2018 |
@@ -412,15 +415,18 @@ Champ d’application le 5 octobre 2020
 | Italie | 22 janvier | 2013 | 22 janvier | 2014 |
 | Jamaïque | 11 octobre | 2016 | 11 octobre | 2017 |
 | Madagascar | 11 juin | 2019 | 11 juin | 2019 |
+| Malte | 14 mai | 2021 A | 14 mai | 2021 |
 | Maurice | 13 septembre | 2012 | 13 septembre | 2013 |
 | Mexique | 3 juillet | 2020 | 3 juillet | 2021 |
+| Namibie | 9 septembre | 2020 A | 9 septembre | 2020 |
 | Nicaragua | 10 janvier | 2013 | 10 janvier | 2014 |
 | Panama | 11 juin | 2015 | 11 juin | 2016 |
 | Paraguay | 7 mai | 2013 | 7 mai | 2014 |
 | Pérou | 26 novembre | 2018 | 26 novembre | 2019 |
-| Portugal | 17 juillet | 2015 | 17 juillet | 2016 |
 | Philippines | 5 septembre | 2012 | 5 septembre | 2013 |
+| Portugal | 17 juillet | 2015 | 17 juillet | 2016 |
 | République dominicaine | 15 mai | 2015 | 15 mai | 2016 |
+| Seychelles | 22 janvier | 2024 | 22 février | 2025 |
 | Suède | 4 avril | 2019 | 4 avril | 2020 |
 | Suisse | 12 novembre | 2014 | 12 novembre | 2015 |
 | Uruguay | 14 juin | 2012 | 5 septembre | 2013 |

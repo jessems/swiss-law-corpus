@@ -4,14 +4,14 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Convenzione n. 189 del 16 giugno 2011 sul lavoro dignitoso per le lavoratrici e i lavoratori domestici (con raccomandazione)"
 lang: "it"
-version: "2020-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20201005/it/xml/fedlex-data-admin-ch-eli-cc-2015-686-20201005-it-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20241010/it/xml/fedlex-data-admin-ch-eli-cc-2015-686-20241010-it-xml-1.xml"
 format: "akn"
 ---
 
 0.822.728.9
 
-RU **2015**4075; FF **2013** 5969
+<sup></sup>RU **2015**4075; FF **2013** 5969
 
 *Traduzione*
 
@@ -19,13 +19,9 @@ Convenzione n. 189<br>sul lavoro dignitoso per le lavoratrici<br>e i lavoratori 
 
 Conclusa a Ginevra il 16 giugno 2011
 
-Approvata dall’Assemblea federale il 20 giugno 2014[^1]
+Approvata dall’Assemblea federale il 20 giugno 2014[^1]<br>Strumento di ratifica depositato dalla Svizzera il 12 novembre 2014<br>Entrata in vigore per la Svizzera il 12 novembre 2015
 
-Strumento di ratifica depositato dalla Svizzera il 12 novembre 2014
-
-Entrata in vigore per la Svizzera il 12 novembre 2015
-
-(Stato 5 ottobre 2020)
+(Stato 10 ottobre 2024)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -391,11 +387,13 @@ adotta, oggi sedici giugno duemilaundici, la seguente raccomandazione che sarà 
   - a) adottare per il personale diplomatico politiche e codici di condotta destinati a prevenire la violazione dei diritti dei lavoratori domestici;
   - b) cooperare tra loro a livello bilaterale, regionale e multilaterale per affrontare la questione delle pratiche abusive nei confronti dei lavoratori domestici e per prevenire tali pratiche.
 
-Campo d’applicazione il 5 ottobre 2020
+Campo d’applicazione il 10 ottobre 2024
 
-| Stati parte | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Antigua e Barbuda | 28 luglio | 2021 A | 28 luglio | 2022 |
 | Argentina | 24 marzo | 2014 | 24 marzo | 2015 |
+| Barbados | 24 maggio | 2024 | 24 maggio | 2025 |
 | Belgio | 10 giugno | 2015 | 10 giugno | 2016 |
 | Bolivia | 15 aprile | 2013 | 15 aprile | 2014 |
 | Brasile | 31 gennaio | 2018 | 31 gennaio | 2019 |
@@ -414,13 +412,17 @@ Campo d’applicazione il 5 ottobre 2020
 | Irlanda | 28 agosto | 2014 | 28 agosto | 2015 |
 | Italia | 22 gennaio | 2013 | 22 gennaio | 2014 |
 | Madagascar | 11 giugno | 2019 | 11 giugno | 2019 |
+| Malta | 14 maggio | 2021 A | 14 maggio | 2021 |
 | Maurizio | 13 settembre | 2012 | 13 settembre | 2013 |
 | Messico | 3 luglio | 2020 | 3 luglio | 2021 |
+| Namibia | 9 settembre | 2020 A | 9 settembre | 2020 |
 | Nicaragua | 10 gennaio | 2013 | 10 gennaio | 2014 |
 | Panama | 11 giugno | 2015 | 11 giugno | 2016 |
 | Paraguay | 7 maggio | 2013 | 7 maggio | 2014 |
 | Perù | 26 novembre | 2018 | 26 novembre | 2019 |
 | Portogallo | 17 luglio | 2015 | 17 luglio | 2016 |
+| Seycelles | 22 gennaio | 2024 | 22 febbraio | 2025 |
+| Spagna | 28 febbraio | 2023 | 28 febbraio | 2024 |
 | Sudafrica | 20 giugno | 2013 | 20 giugno | 2014 |
 | Svezia | 4 aprile | 2019 | 4 aprile | 2020 |
 | Svizzera | 12 novembre | 2014 | 12 novembre | 2015 |
