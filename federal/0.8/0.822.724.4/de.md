@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2020-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20200908/de/xml/fedlex-data-admin-ch-eli-cc-2003-253-20200908-de-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20241010/de/xml/fedlex-data-admin-ch-eli-cc-2003-253-20241010-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 8. September 2020)
+(Stand am 10. Oktober 2024)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -126,9 +126,9 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in <br>
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. September 2020
+Geltungsbereich am 10. Oktober 2024
 
-| Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 7. April | 2010 | 7. April | 2011 |
 | Ägypten | 25. März | 1982 | 25. März | 1983 |
@@ -158,7 +158,6 @@ Geltungsbereich am 8. September 2020
 | China | 2. November | 1990 | 2. November | 1991 |
 | Hongkong* <sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Macau <sup>b</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 15. August | 2018 | 15. August | 2019 |
 | Costa Rica | 29. Juli | 1981 | 29. Juli | 1982 |
 | Côte d’Ivoire | 5. Juni | 1987 | 5. Juni | 1988 |
 | Dänemark* | 6. Juni | 1978 | 6. Juni | 1979 |
@@ -234,6 +233,7 @@ Geltungsbereich am 8. September 2020
 | Namibia | 3. Januar | 1995 | 3. Januar | 1996 |
 | Nepal | 21. März | 1995 | 21. März | 1996 |
 | Neuseeland* | 5. Juni | 1987 | 5. Juni | 1988 |
+| Cook-Inseln | 15. August | 2018 | 15. August | 2019 |
 | Nicaragua | 1. Oktober | 1981 | 1. Oktober | 1982 |
 | Niederlande | 27. Juli | 1978 | 27. Juli | 1979 |
 | Aruba | 6. August | 1986 | 6. August | 1986 |
@@ -270,10 +270,12 @@ Geltungsbereich am 8. September 2020
 | St. Kitts und Nevis | 12. Oktober | 2000 | 12. Oktober | 2001 |
 | St. Vincent und die Grenadinen | 9. November | 2010 | 9. November | 2011 |
 | Südafrika | 18. Februar | 2003 | 18. Februar | 2004 |
+| Sudan | 17. März | 2021 B | 17. März | 2022 |
 | Suriname | 16. November | 1979 | 16. November | 1980 |
 | Syrien | 28. Mai | 1985 | 28. Mai | 1986 |
 | Tadschikistan | 23. Januar | 2014 | 23. Januar | 2015 |
 | Tansania | 30. Mai | 1983 | 30. Mai | 1984 |
+| Thailand | 12. Juni | 2024 | 12. Juni | 2025 |
 | Togo | 8. November | 1983 | 8. November | 1984 |
 | Trinidad und Tobago | 7. Juni | 1995 | 7. Juni | 1996 |
 | Tschad | 7. Januar | 1998 | 7. Januar | 1999 |
