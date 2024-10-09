@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocollo del 25 settembre 1950 relativo alla Commissione internazionale dello Stato civile (con Protocollo add.)"
 lang: "it"
-version: "2024-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20240926/it/xml/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20240926-it-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20241010/it/xml/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20241010-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo <br>relativo alla Commissione internazionale <br>dello stato civile
 
 Concluso a Berna il 25 settembre 1950 <br>Entrato in vigore per la Svizzera il 1° ottobre 1950
 
-(Stato 26 settembre 2024)
+(Stato 10 ottobre 2024)
 
 Le Alte Parti Contraenti,
 
@@ -51,10 +51,11 @@ Fatto a Berna, il 25 settembre 1950.
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 settembre 2024
+Campo d’applicazione il 10 ottobre 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Belgio | 14 giugno | 2017 F | 14 dicembre | 2017 |
 | Lussemburgo | 25 settembre | 1950 F | 1° ottobre | 1950 |
 | Spagna | 13 settembre | 1974 A | 13 ottobre | 1974 |
 | Svizzera | 25 settembre | 1950 F | 1° ottobre | 1950 |

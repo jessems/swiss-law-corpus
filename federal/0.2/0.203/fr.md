@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocole du 25 septembre 1950 relatif à la Commission internationale de l'état civil (avec prot. add.)"
 lang: "fr"
-version: "2024-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20240926/fr/xml/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20240926-fr-xml-2.xml"
+version: "2024-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20241010/fr/xml/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20241010-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole<br>relatif à la Commission internationale<br>de l’état civil
 
 Conclu à Berne le 25 septembre 1950<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> octobre 1950
 
-(État le 26 septembre 2024)
+(État le 10 octobre 2024)
 
 Les Hautes Parties Contractantes,
 
@@ -51,10 +51,11 @@ Fait à Berne, le 25 septembre 1950.
 
 (Suivent les signatures)
 
-Champ d’application le 26 septembre 2024
+Champ d’application le 10 octobre 2024
 
 | États parties | Ratification Signature sans réserve <br>de ratification (Si) Adhésion (A) | Entrée en vigueur |  |  |
 |---|---|---|---|---|
+| Belgique | 25 septembre | 1950 Si | 1<sup>er</sup> octobre | 1950 |
 | Espagne | 13 septembre | 1974 A | 13 octobre | 1974 |
 | Luxembourg | 25 septembre | 1950 Si | 1<sup>er</sup> octobre | 1950 |
 | Suisse | 25 septembre | 1950 Si | 1<sup>er</sup> octobre | 1950 |
