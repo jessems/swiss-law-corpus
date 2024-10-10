@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.12"
 title: "Verordnung über die Kosten im Verfahren vor dem Verwaltungsgericht"
 lang: "de"
-version: "2017-11-11"
-source: "https://www.lexfind.ch/tolv/243207/de"
+version: "2024-10-11"
+source: "https://www.lexfind.ch/tolv/246952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20593"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ Kanton Zug
 162.12
 
 Verordnung
-über die Kosten im Verfahren vor dem Verwaltungsgericht
-Vom 30. August 1977 (Stand 11. November 2017)
+über die Kosten im Verfahren vor dem
+Verwaltungsgericht *
+(KostenVO)
+Vom 30. August 1977 (Stand 11. Oktober 2024)
 
 Das Verwaltungsgericht des Kantons Zug,
-gestützt auf § 22 Absatz 2 des Verwaltungsrechtspflegegesetzes vom
-1. April 19761), *
+gestützt auf § 22 Abs. 2 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19761), *
 beschliesst:
 
 1. Verfahrenskosten
@@ -43,7 +44,6 @@ Bemessungsgrenze gebunden zu sein. *
 4
 Das Gericht erlässt Richtlinien zur Festlegung der Gerichtskosten in den
 verschiedenen Rechtsgebieten. Diese werden auf der Internetseite des Verwaltungsgerichts publiziert. *
-
 1)
 
 BGS 162.1
@@ -155,8 +155,8 @@ berücksichtigen sind.
 3
 In ausserordentlichen Fällen setzt das Gericht das Honorar nach den Bemessungsgrundsätzen des Absatzes 2 fest, ohne an die obere Bemessungsgrenze gebunden zu sein.
 4
-Das Honorar der unentgeltlichen Rechtsbeiständin oder des unentgeltlichen Rechtsbeistandes wird bei patentierten Anwältinnen und Anwälten in
-der Regel nach einem Stundenansatz von Fr. 200.– (inklusive Mehrwertsteuer und Barauslagen) berechnet. *
+Das Honorar (inklusive Mehrwertsteuer und Barauslagen) der unentgeltlichen Rechtsbeiständin oder des unentgeltlichen Rechtsbeistandes wird bei
+patentierten Anwältinnen und Anwälten in der Regel nach einem Stundenansatz von Fr. 220.– berechnet. *
 
 2a. Kanzleigebühren *
 § 9a *
@@ -194,12 +194,9 @@ Vorbehalt des Bundesrechts
 1
 Die Vorschriften des Bundesrechts, insbesondere soweit sie für bestimmte
 Streitigkeiten ein kostenloses Verfahren vorsehen, bleiben vorbehalten.
-§ 11
-Inkrafttreten und Veröffentlichung
-1
-Diese Verordnung tritt sofort in Kraft. Sie gilt auch für die bereits hängigen Verfahren.
-2
-Sie ist in die Gesetzessammlung aufzunehmen.
+§ 11 *
+
+…
 
 5
 
@@ -234,6 +231,10 @@ Beschluss
 25.10.2017
 25.10.2017
 25.10.2017
+28.06.2023
+28.06.2023
+28.06.2023
+28.06.2023
 
 6
 
@@ -265,6 +266,10 @@ Inkrafttreten
 11.11.2017
 11.11.2017
 11.11.2017
+11.10.2024
+11.10.2024
+11.10.2024
+11.10.2024
 
 Element
 Erlass
@@ -294,6 +299,10 @@ Ingress
 § 9 Abs. 4
 Titel 2a.
 § 9a
+Erlasstitel
+Ingress
+§ 9 Abs. 4
+§ 11
 
 Änderung
 Erstfassung
@@ -323,6 +332,10 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 21, 61
@@ -352,12 +365,18 @@ GS 2017/045
 GS 2017/045
 GS 2017/045
 GS 2017/045
+GS 2024/055
+GS 2024/055
+GS 2024/055
+GS 2024/055
 
 162.12
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
 Ingress
 § 1 Abs. 1
 § 1 Abs. 1
@@ -382,12 +401,16 @@ Ingress
 § 9 Abs. 1
 § 9 Abs. 4
 § 9 Abs. 4
+§ 9 Abs. 4
 Titel 2a.
 § 9a
+§ 11
 
 Beschluss
 30.08.1977
+28.06.2023
 04.12.2006
+28.06.2023
 04.12.2006
 25.10.2017
 25.10.2017
@@ -411,12 +434,16 @@ Beschluss
 25.10.2017
 04.12.2006
 25.10.2017
+28.06.2023
 25.10.2017
 25.10.2017
+28.06.2023
 
 Inkrafttreten
 30.08.1977
+11.10.2024
 01.01.2007
+11.10.2024
 01.01.2007
 11.11.2017
 11.11.2017
@@ -440,8 +467,10 @@ Inkrafttreten
 11.11.2017
 01.01.2007
 11.11.2017
+11.10.2024
 11.11.2017
 11.11.2017
+11.10.2024
 
 Änderung
 Erstfassung
@@ -449,11 +478,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -462,6 +486,13 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -469,12 +500,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 21, 61
+GS 2024/055
 GS 28, 961
+GS 2024/055
 GS 28, 961
 GS 2017/045
 GS 2017/045
@@ -498,7 +533,9 @@ GS 28, 961
 GS 2017/045
 GS 28, 961
 GS 2017/045
+GS 2024/055
 GS 2017/045
 GS 2017/045
+GS 2024/055
 
 7
