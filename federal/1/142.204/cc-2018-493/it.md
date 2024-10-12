@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2024-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20240823/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20240823-it-xml-2.xml"
+version: "2024-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20241013/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20241013-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’entrata e il rilascio del visto
 
 (OEV)
 
-del 15 agosto 2018 (Stato 23 agosto 2024)
+del 15 agosto 2018 (Stato 13 ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -160,7 +160,7 @@ In casi motivati, in particolare per motivi umanitari o per salvaguardare intere
 
 ###### Art. 8 Obbligo del visto per soggiorni di breve durata
 
-<sup>1</sup> I cittadini di uno degli Stati di cui all’allegato I del regolamento (UE) 2018/1806<sup>[^46]</sup> sono soggetti all’obbligo del visto per soggiorni di breve durata.[^47]
+<sup>1</sup> I cittadini di uno degli Stati di cui all’allegato I del regolamento (UE) 2018/1806[^46] sono soggetti all’obbligo del visto per soggiorni di breve durata.[^47]
 
 <sup>2</sup>
 
@@ -1013,169 +1013,169 @@ Regolamento delegato (UE) 2024/2059 della Commissione del 31 maggio 2024 che mod
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^3]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^3]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^4]: Regolamento (UE) n. 514/2014 del Parlamento europeo e del Consiglio, del 16 apr. 2014, recante disposizioni generali sul Fondo asilo, migrazione e integrazione e sullo strumento di sostegno finanziario per la cooperazione di polizia, la prevenzione e la lotta alla criminalità e la gestione delle crisi, versione della GU L 150 del 20.5.2014, pag. 112.
 [^5]: Regolamento (UE) n. 515/2014 del Parlamento europeo e del Consiglio, del 16 apr. 2014, che istituisce, nell’ambito del Fondo sicurezza interna, lo strumento di sostegno finanziario per le frontiere esterne e i visti e che abroga la decisione n. 574/2007/CE, versione della GU L 150 del 20.5.2014, pag. 143.
-[^6]: Introdotta dal n. I dell’O dell’11 ago. 2021 (RU 2021 503). Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^6]: Introdotta dalla cifra I dell’O dell’11 ago. 2021 (RU 2021 503). Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
 [^7]: Regolamento (UE) 2017/2226 del Parlamento europeo e del Consiglio, del 30 nov. 2017, che istituisce un sistema di ingressi/uscite per la registrazione dei dati di ingresso e di uscita e dei dati relativi al respingimento dei cittadini di paesi terzi che attraversano le frontiere esterne degli Stati membri e che determina le condizioni di accesso al sistema di ingressi/uscite a fini di contrasto e che modifica la Convenzione di applicazione dell’Accordo di Schengen e i regolamenti (CE) n. 767/2008 e (UE) n. 1077/2011, GU L 327 del 9.12.2017, pag. 20; modificato da ultimo dal regolamento (UE) 2021/1134, GU L 248 del 13.7.2021, pag. 11.
-[^8]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^8]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
 [^9]: Regolamento (UE) 2018/1240 del Parlamento europeo e del Consiglio, del 12 settembre 2018, che istituisce un sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) e che modifica i regolamenti (UE) n. 1077/2011, (UE) n. 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226, GU L 236 del 19.9.2018, pag. 1; modificato da ultimo dal regolamento (EU) 2021/1152, GU L 249 del 14.7.2021, pag. 15.
-[^10]: Nuovo testo giusta il n. II 1 dell’O del 7 giu. 2024, in vigore dall’11 giu. 2024 (RU 2024 258).
+[^10]: Nuovo testo giusta la cifra II 1 dell’O del 7 giu. 2024, in vigore dall’11 giu. 2024 (RU 2024 258).
 [^11]: Regolamento (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, che istituisce un codice comunitario dei visti (codice dei visti), GU L 243 del 15.9.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1415, GU L, 2024/1415, 22.05.2024.
-[^12]: Introdotta dal n. I dell’O del 13 mag. 2020 (RU 2020 1837). Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^12]: Introdotta dalla cifra I dell’O del 13 mag. 2020 (RU 2020 1837). Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
 [^13]: Regolamento (UE) 2019/817 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore delle frontiere e dei visti e che modifica i regolamenti (CE) n. 767/2008, (UE) n. 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 e (UE) 2018/1861 del Parlamento europeo e del Consiglio e le decisioni 2004/512/CE e 2008/633/GAI del Consiglio, GU L 135 del 22.5.2019, pag. 27; modificato da ultimo dal regolamento (UE) 2021/1152, GU L 249 del 14.7.2021, pag. 15.
-[^14]: Introdotta dal n. I dell’O del 13 mag. 2020 (RU 2020 1837). Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^14]: Introdotta dalla cifra I dell’O del 13 mag. 2020 (RU 2020 1837). Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
 [^15]: Regolamento (UE) 2019/818 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore della cooperazione di polizia e giudiziaria, asilo e migrazione, e che modifica i regolamenti (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816, GU L 135 del 22.5.2019, pag. 85; modificato da ultimo dal regolamento (UE) 2021/1150, GU L 249 del 14.7.2021, pag. 1.
-[^16]: Introdotta dal n. I dell’O del 13 mag. 2020 (RU 2020 1837). Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
+[^16]: Introdotta dalla cifra I dell’O del 13 mag. 2020 (RU 2020 1837). Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
 [^17]: Regolamento (CE) n. 1683/95 del Consiglio, del 29 maggio 1995, che istituisce un modello uniforme per i visti, GU L 164 del 14.7.1995, pag. 1; modificato da ultimo dal regolamento (UE) 2023/2685, GU L, 2023/2685, 7.12.2023.
-[^18]: Introdotta dal n. I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
+[^18]: Introdotta dalla cifra I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
 [^19]: Regolamento (CE) n. 1030/2002 del Consiglio, del 13 giugno 2002, che istituisce un modello uniforme per i permessi di soggiorno rilasciati a cittadini di paesi terzi, GU L 157 del 15.6.2002, pag. 1; da ultimo modificato dal regolamento (UE) 2017/1954, GU L 286 dell’1.11.2017, pag. 9.
-[^20]: Introdotta dal n. I dell’O del 17 dic. 2021 (RU 2021 913). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^20]: Introdotta dalla cifra I dell’O del 17 dic. 2021 (RU 2021 913). Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
 [^21]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 lug. 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60; modificato da ultimo dal regolamento (UE) 2023/2667, GU L, 2023/2667, del 7.12.2023.
-[^22]: Introdotta dal n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^22]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
 [^23]: Regolamento (UE) 2021/1148 del Parlamento europeo e del Consiglio del 7 lug. 2021 che istituisce, nell’ambito del Fondo per la gestione integrata delle frontiere, lo Strumento di sostegno finanziario per la gestione delle frontiere e la politica dei visti, GU L 251, del 15.7.2021, pag. 48.
-[^24]: Introdotta dal n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^24]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
 [^25]: Regolamento (UE) 2021/1060 del Parlamento europeo e del Consiglio del 24 giu. 2021 recante le disposizioni comuni applicabili al Fondo europeo di sviluppo regionale, al Fondo sociale europeo Plus, al Fondo di coesione, al Fondo per una transizione giusta, al Fondo europeo per gli affari marittimi, la pesca e l’acquacoltura, e le regole finanziarie applicabili a tali fondi e al Fondo Asilo, migrazione e integrazione, al Fondo Sicurezza interna e allo Strumento di sostegno finanziario per la gestione delle frontiere e la politica dei visti, GU L 231 del 30.6.2021, pag. 159.
-[^26]: Introdotta dal n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^26]: Introdotta dalla cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^27]: Decisione n. 1105/2011/UE del Parlamento europeo e del Consiglio, del 25 ottobre 2011, relativa all’elenco dei documenti di viaggio che consentono di attraversare le frontiere esterne e sui quali può essere apposto un visto e relativa alla creazione di un meccanismo per stabilire tale elenco, versione della GU L 287 del 4.11.2011, pag. 9.
-[^28]: Introdotta dal n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^28]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
 [^29]: Regolamento (CE) n. 694/2003 del Consiglio, del 14 apr. 2003 che stabilisce modelli uniformi per il documento di transito agevolato (FTD) e per il documento di transito ferroviario agevolato (FRTD) di cui al regolamento (CE) n. 693/2003, GU L 99 del 17.4.2003, pag. 15; modificato da ultimo dal regolamento (UE) 2023/2667, GU L, 2023/2667, del 7.12.2023.
-[^30]: Introdotta dal n. I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^30]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
 [^31]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 mar. 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1717, GU L 2024/1717, 20.06.2024.
-[^32]: Nuovo testo giusta il n. I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
+[^32]: Nuovo testo giusta la cifra I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
 [^33]: Gli Acc. di associazione a Schengen sono menzionati nell’all. 1.
-[^34]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
-[^35]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
-[^36]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
-[^37]: Introdotta dal n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^34]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
+[^35]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
+[^36]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
+[^37]: Introdotta dalla cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^38]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 mar. 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, pag. 1.
-[^39]: Nuovo testo giusta il n. I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^39]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
 [^40]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^41]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
-[^42]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^43]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
-[^44]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^42]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^43]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^44]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^45]: RS 0.748.0
-[^46]: Regolamento (UE) 2018/1806 del Parlamento europeo e del Consiglio, del 14 novembre 2018, che adotta l’elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo, GU L 303 del 28.11.2018, pag. 39; modificato da ultimo dal regolamento (UE) 2023/850, GU L 110 del 25.4.2023, pag. 1.
-[^47]: Nuovo testo giusta il n. I dell’O del 17 mag. 2023, in vigore dal 1° gen. 2024 (RU 2023 262).
+[^46]: Regolamento (UE) 2018/1806 del Parlamento europeo e del Consiglio, del 14 novembre 2018, che adotta l’elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo, GU L 303 del 28.11.2018, pag. 39; modificato da ultimo dal regolamento (UE) 2024/2495, GU L, 2024/2495, 23.9.2024.
+[^47]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 13 nov. 2024 (RU 2024 555).
 [^48]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 [^49]: Decisione del Consiglio, del 30 nov. 1994, relativa a un’azione comune adottata dal Consiglio sulla base dell’art. K.3, par. 2, lett. b) del trattato sull’Unione europea in materia di agevolazioni per i viaggi compiuti da scolari di paesi terzi residenti in uno Stato membro (94/795/GAI), versione della GU L 327 del 19.12.1994, pag. 1.
-[^50]: Nuovo testo giusta il n. I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6415).
+[^50]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6415).
 [^51]: RS 0.142.37
 [^52]: RS 0.142.30
-[^53]: Nuovo testo giusta il n. I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6415).
+[^53]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6415).
 [^54]: RS 0.142.40
-[^55]: Introdotta dal n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^55]: Introdotta dalla cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^56]: RS 0.510.1, allegato
-[^57]: Nuovo testo giusta il n. I dell’O del 10 giu. 2022, in vigore dal 10 giu. 2022 alle 18.00 (RU 2022 344).
-[^58]: Nuovo testo giusta il n. I dell’O del 16 gen. 2019, in vigore dal 15 feb. 2019 (RU 2019 431).
-[^59]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^60]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 602).
+[^57]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2022, in vigore dal 10 giu. 2022 alle 18.00 (RU 2022 344).
+[^58]: Nuovo testo giusta la cifra I dell’O del 16 gen. 2019, in vigore dal 15 feb. 2019 (RU 2019 431).
+[^59]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^60]: Nuovo testo giusta la cifra I dell’O del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 602).
 [^61]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
-[^62]: Nuovo testo giusta il n. I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
-[^63]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 23 ago. 2024 (RU 2024 434).
-[^64]: Nuovo testo giusta il n. I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
-[^65]: Nuovo testo giusta il n. I dell’O del 21 ago. 2024, in vigore dal 23 ago. 2024 (RU 2024 434).
+[^62]: Nuovo testo giusta la cifra I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
+[^63]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 23 ago. 2024 (RU 2024 434).
+[^64]: Nuovo testo giusta la cifra I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
+[^65]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 23 ago. 2024 (RU 2024 434).
 [^66]: RS 0.142.112.681
 [^67]: RS 0.142.113.672
 [^68]: RS 0.748.0
-[^69]: Introdotto dal n. I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
+[^69]: Introdotto dalla cifra I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
 [^70]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^71]: RS 142.512
 [^72]: RS 0.142.112.681
 [^73]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^74]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^75]: RS 142.209
-[^76]: Abrogato dal n. I dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 549).
+[^76]: Abrogato dalla cifra I dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 549).
 [^77]: RS 143.5
-[^78]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
-[^79]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^78]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^79]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^80]: RS 142.209
 [^81]: Convenzione, del 14 giu. 1985, di applicazione dell’Accordo di Schengen tra i governi degli Stati dell’Unione economica Benelux, della Repubblica federale di Germania e della Repubblica francese relativo all’eliminazione graduale dei controlli alle frontiere comuni; GU L 239 del 22.09.2000 pag. 19.
 [^82]: RS 142.201
 [^83]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 [^84]: RS 631.0
-[^85]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^85]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^86]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
-[^87]: Introdotto dal n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^87]: Introdotto dalla cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^88]: RS 631.0
 [^89]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 [^90]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
-[^91]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^91]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^92]: RS 631.0
-[^93]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^94]: Abrogato dal n. I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1435).
-[^95]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^96]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
-[^97]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
+[^93]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^94]: Abrogato dalla cifra I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1435).
+[^95]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^96]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^97]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
 [^98]: Cfr. la nota a piè di pagina relativa all’art. 1 cpv. 4 lett. bbis.
 [^99]: RS 172.010
-[^100]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
-[^101]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
-[^102]: Introdotta dal n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
-[^103]: Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^100]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^101]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^102]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^103]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
 [^104]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. b.
-[^105]: Introdotto dal n. I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^105]: Introdotto dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
 [^106]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. a.
-[^107]: Nuovo testo gisuta il n. I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
-[^108]: Introdotta dal n. I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
-[^109]: Introdotta dal n. I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
-[^110]: Introdotta dal n. I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
-[^111]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
+[^107]: Nuovo testo gisuta la cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^108]: Introdotta dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^109]: Introdotta dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^110]: Introdotta dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^111]: Introdotto dalla cifra I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
 [^112]: Regolamento (UE) 2018/1240 del Parlamento europeo e del Consiglio, del 12 set. 2018, che istituisce un sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) e che modifica i regolamenti (UE) n. 1077/2011, (UE) n. 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226, versione della GU L 236 del 19.9.2018, pag. 1.
 [^113]: RS 172.010
-[^114]: Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^115]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^116]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^117]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^118]: Introdotto dal n. I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
+[^114]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^115]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^116]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^117]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^118]: Introdotto dalla cifra I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
 [^119]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^120]: RS 172.010
-[^121]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
-[^122]: Introdotta dal n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^123]: Nuovo testo giusta il n. I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
-[^124]: Nuovo testo giusta il n. I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
-[^125]: Introdotto dal n. I dell’O del 14 feb. 2024, in vigore dal 1° mar. 2024 (RU 2024 75).
-[^126]: Introdotto dal n. I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
+[^121]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
+[^122]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^123]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^124]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^125]: Introdotto dalla cifra I dell’O del 14 feb. 2024, in vigore dal 1° mar. 2024 (RU 2024 75).
+[^126]: Introdotto dalla cifra I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
 [^127]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. d.
 [^128]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. e.
 [^129]: RS 172.010
-[^130]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^131]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^132]: Introdotto dal n. I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
+[^130]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^131]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^132]: Introdotto dalla cifra I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
 [^133]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. f.
 [^134]: RS 172.010
-[^135]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^135]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
 [^136]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. g.
-[^137]: Introdotta dal n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^137]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
 [^138]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. h.
 [^139]: RS 172.010
-[^140]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^141]: Introdotta dal n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^142]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^143]: Introdotta dal n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^144]: Introdotta dal n. I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^140]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^141]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^142]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^143]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^144]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
 [^145]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. i.
 [^146]: RS 172.010
 [^147]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. j.
-[^148]: Introdotto dal n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^148]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^149]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. k.
 [^150]: RS 172.010
-[^151]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^151]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
 [^152]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. l.
 [^153]: RS 172.010
-[^154]: Introdotto dal n. I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^154]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
 [^155]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. m.
 [^156]: RS 172.010
 [^157]: RS 192.12
-[^158]: Introdotto dal n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^158]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^159]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett c.
 [^160]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^161]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^162]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
-[^163]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^163]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^164]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
-[^165]: [RU 2008 5441, 6273 n. III; 2009 5097, 6937 all. 4 n. II 6; 2010 1205, 5763, 5767; 2011 3317; 2012 3817, 4891; 2013 2733; 2014 1393; 2015 1849 n. I 2, 1867, 3035, 3723, 4237 n. III; 2016 1283, 3721; 2017 563 n. I 2, 1683, 2549, 3273]
+[^165]: [RU 2008 5441, 6273 cifra III; 2009 5097, 6937 all. 4 cifra II n. 6; 2010 1205, 5763, 5767; 2011 3317; 2012 3817, 4891; 2013 2733; 2014 1393; 2015 1849 cifra I n. 2, 1867, 3035, 3723, 4237 cifra III; 2016 1283, 3721; 2017 563 cifra I n. 2, 1683, 2549, 3273]
 [^166]: Le mod. possono essere consultate alla RU 2018 3087.
 [^167]: RS 0.362.31
 [^168]: RS 0.362.1
