@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240701-it-xml-4.xml"
+version: "2024-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20241015/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20241015-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell'utilizzazione di determina
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° luglio 2024)
+del 18 maggio 2005 (Stato 15 ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -2474,7 +2474,7 @@ Allegato 2.2
 | Nome (Nomenclatura IUPAC<sup>[^116]</sup>) | N. EINECS o <br>N. ELINCS | N. CAS | Limitazioni |
 |---|---|---|---|
 
-<sup>1bis</sup> I detersivi per lavastoviglie domestiche non possono essere immessi sul mercato se il loro contenuto complessivo in massa di fosforo è pari o superiore allo 0,3 per cento del dosaggio standard secondo il numero 4 capoverso 1.
+<sup>1bis</sup> I detersivi per lavastoviglie domestiche non possono essere immessi sul mercato se il loro contenuto complessivo in massa di fosforo è pari o superiore a 0,3 grammi per dosaggio standard secondo il numero 4 capoverso 1.
 
 <sup>2</sup> L’UFAM adegua le disposizioni di cui al capoverso 1 lettera f alle modifiche del regolamento (CE) n. 648/2004.
 
