@@ -4,26 +4,22 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Accordo del 13 febbraio 1969 istitutivo della Conferenza europea di biologia molecolare (con All.)"
 lang: "it"
-version: "2019-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20190311/it/xml/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20190311-it-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20241016/it/xml/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20241016-it-xml-8.xml"
 format: "akn"
 ---
 
 0.421.09
 
+RU **1970** 563, FF **1969** I 737
+
 Traduzione
 
 Accordo<br>istitutivo della Conferenza europea<br>di biologia molecolare
 
-Conchiuso a Ginevra il 13 febbraio 1969
+Conchiuso a Ginevra il 13 febbraio 1969<br>Approvato dall’Assemblea federale il 2 ottobre 1969[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 24 novembre 1969<br>Entrato in vigore per la Svizzera il 2 aprile 1970
 
-Approvato dall’Assemblea federale il 2 ottobre 1969[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 24 novembre 1969
-
-Entrato in vigore per la Svizzera il 2 aprile 1970
-
-(Stato 11 marzo 2019)
+(Stato 16 ottobre 2024)
 
 Gli Stati partecipi del presente Accordo,
 
@@ -226,7 +222,7 @@ Il presente piano di ripartizione è stato accluso esclusivamente per l’applic
 | Svizzera | 3,07 |
 |  | 100,00 |
 
-Campo d’applicazione l’11 marzo 2019
+Campo d’applicazione il 16 ottobre 2024
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -244,6 +240,7 @@ Campo d’applicazione l’11 marzo 2019
 | Islanda | 20 febbraio | 1978 A | 20 febbraio | 1978 |
 | Israele | 1° settembre | 1970 A | 1° settembre | 1970 |
 | Italia<sup>*</sup> | 20 giugno | 1972 | 20 giugno | 1972 |
+| Lettonia | 16 novembre | 2023 A | 16 novembre | 2023 |
 | Lituania | 13 maggio | 2016 A | 13 maggio | 2016 |
 | Lussemburgo | 25 ottobre | 2007 A | 25 ottobre | 2007 |
 | Malta | 15 marzo | 2016 A | 15 marzo | 2016 |
@@ -264,7 +261,7 @@ Campo d’applicazione l’11 marzo 2019
 | Svizzera | 24 novembre | 1969 | 2 aprile | 1970 |
 | Turchia | 15 luglio | 1993 A | 15 luglio | 1993 |
 | Ungheria | 6 maggio | 1992 A | 6 maggio | 1992 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Queste possono essere consultate sul sito www.dfae.admin.ch > Politica estera > Diritto internazionale pubblico > Trattati internazionali > Depositario > Altre convenzioni, oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Queste possono essere consultate sul sito https://www.dfae.admin.ch> Politica estera > Diritto internazionale pubblico > Trattati internazionali > Depositario > Altre convenzioni, oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: RU 1970 563, FF 1969 I 737 RU 1970 562
+[^1]: RU 1970 562
 [^2]: RS 0.120
