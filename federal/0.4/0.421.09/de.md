@@ -4,8 +4,8 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Übereinkommen vom 13. Februar 1969 zur Gründung einer Europäischen Konferenz für Molekularbiologie (mit Anlage)"
 lang: "de"
-version: "2019-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20190311/de/xml/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20190311-de-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20241016/de/xml/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20241016-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1970** 562; BBl **1969** I 1033
 
 Originaltext
 
-Übereinkommen<br>zur Gründung einer Europäischen Konferenz<br>für Molekularbiologie
+Übereinkommen <br>zur Gründung einer Europäischen Konferenz <br>für Molekularbiologie
 
-Abgeschlossen in Genf am 13. Februar 1969<br>Von der Bundesversammlung genehmigt am 2. Oktober 1969[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 24. November 1969<br>In Kraft getreten für die Schweiz am 2. April 1970
+Abgeschlossen in Genf am 13. Februar 1969 <br>Von der Bundesversammlung genehmigt am 2. Oktober 1969[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. November 1969 <br>In Kraft getreten für die Schweiz am 2. April 1970
 
-(Stand am 11. März 2019)
+(Stand am 16. Oktober 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -41,7 +41,9 @@ Hiermit wird eine Europäische Konferenz für Molekularbiologie gegründet (im f
 
 <sup>1.</sup> Die Konferenz sorgt für die Zusammenarbeit europäischer Staaten auf dem Gebiete der Grundlagenforschung in der Molekularbiologie und in anderen hiermit eng zusammenhängenden Forschungsbereichen.
 
-<sup>2.</sup> Das Allgemeine Programm, das unter der Verantwortung der Konferenz durchzuführen ist, umfasst in erster Linie
+<sup>2.</sup>
+
+Das Allgemeine Programm, das unter der Verantwortung der Konferenz durchzuführen ist, umfasst in erster Linie:
 
 - a) die Vergabe von Ausbildungs‑, Lehr‑ und Forschungsstipendien;
 - b) die Unterstützung von Universitäten und sonstigen nationalen Hochschul‑ und Forschungseinrichtungen, welche Gastprofessoren aufzunehmen wünschen;
@@ -67,7 +69,9 @@ Das Allgemeine Programm sowie die Modalitäten seiner Durchführung können durc
 
 <sup>2.</sup> Jeder Mitgliedstaat wird durch höchstens zwei Delegierte vertreten, die von Beratern begleitet sein können. Die Konferenz wählt einen Präsidenten und zwei Vizepräsidenten, deren Amtszeit bis zur nächsten ordentlichen Tagung währt.
 
-<sup>3.</sup> Die Konferenz
+<sup>3.</sup>
+
+Die Konferenz:
 
 - a) fasst die erforderlichen Beschlüsse, um die in Artikel II bezeichneten Ziele zu erreichen;
 - b) beschliesst über ihren Tagungsort;
@@ -80,7 +84,7 @@ Das Allgemeine Programm sowie die Modalitäten seiner Durchführung können durc
 - i) nimmt in bezug auf jedes Sondervorhaben die diesem eigenen Finanzbestimmungen zur Kenntnis, nachdem es von den an dem Sondervorhaben teilnehmenden Mitgliedstaaten genehmigt worden ist;
 - j) beschliesst mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitgliedstaaten eine Finanzordnung;
 - k) genehmigt und veröffentlicht ihre geprüften Jahresabrechnungen;
-- 1) genehmigt den vom Generalsekretär vorgelegten Jahresbericht.
+- l) genehmigt den vom Generalsekretär vorgelegten Jahresbericht.
 - 4. a) (i) Jeder Mitgliedstaat hat in der Konferenz eine Stimme.
   - (ii) Ein Mitgliedstaat ist jedoch in bezug auf die Durchführung eines Sondervorhabens nur dann stimmberechtigt, wenn er sich bereit erklärt hat, an diesem Vorhaben teilzunehmen.
   - (iii) Staaten, die dieses Übereinkommen unterzeichnet, aber noch nicht ratifiziert, angenommen oder genehmigt haben, können sich nach seinem Inkrafttreten noch zwei Jahre lang ohne Stimmrecht in der Konferenz vertreten lassen und an ihren Arbeiten teilnehmen.
@@ -92,7 +96,9 @@ Das Allgemeine Programm sowie die Modalitäten seiner Durchführung können durc
 
 <sup>1.</sup> Die Konferenz ernennt mit Zweidrittelmehrheit aller Mitgliedstaaten einen Generalsekretär für eine bestimmte Amtszeit. Er bleibt bis zur Ernennung seines Nachfolgers im Amt. Der Generalsekretär unterstützt den Präsidenten der Konferenz und gewährleistet die Stetigkeit der Geschäftsführung zwischen den Tagungen. Er kann alle Massnahmen treffen, die für die Führung der laufenden Geschäfte der Konferenz erforderlich sind.
 
-<sup>2.</sup> Der Generalsekretär unterbreitet der Konferenz
+<sup>2.</sup>
+
+Der Generalsekretär unterbreitet der Konferenz:
 
 - a) den Entwurf des in Artikel IV Absatz 3f) erwähnten Rahmenplans;
 - b) das in Artikel IV Absatz 3g) und h) vorgesehene ordentliche Jahresbudget und den Voranschlag;
@@ -214,7 +220,7 @@ Dieser Schlüssel dient lediglich der Anwendung des Artikels XI Absatz 4 a). Er 
 | Vereinigtes Königreich von Grossbritannien und Nordirland | 21,84 |
 |  | 100,00 |
 
-Geltungsbereich am 11. März 2019
+Geltungsbereich am 16. Oktober 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -230,6 +236,7 @@ Geltungsbereich am 11. März 2019
 | Israel | 1. September | 1970 B | 1. September | 1970 |
 | Italien* | 20. Juni | 1972 | 20. Juni | 1972 |
 | Kroatien | 2. März | 1998 B | 2. März | 1998 |
+| Lettland | 16. November | 2023 B | 16. November | 2023 |
 | Litauen | 13. Mai | 2016 B | 13. Mai | 2016 |
 | Luxemburg | 25. Oktober | 2007 B | 25. Oktober | 2007 |
 | Malta | 15. März | 2016 B | 15. März | 2016 |
@@ -237,7 +244,7 @@ Geltungsbereich am 11. März 2019
 | Niederlande | 10. Februar | 1970 | 2. April | 1970 |
 | Aruba | 10. Februar | 1970 | 2. April | 1970 |
 | Curaçao | 10. Februar | 1970 | 2. April | 1970 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 10. Februar | 1970 | 2. April | 1970 |
+| Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 10. Februar | 1970 | 2. April | 1970 |
 | Sint Maarten | 10. Februar | 1970 | 2. April | 1970 |
 | Norwegen | 27. Januar | 1970 | 2. April | 1970 |
 | Österreich | 8. April | 1970 | 8. April | 1970 |
@@ -252,7 +259,7 @@ Geltungsbereich am 11. März 2019
 | Türkei | 15. Juli | 1993 B | 15. Juli | 1993 |
 | Ungarn | 6. Mai | 1992 B | 6. Mai | 1992 |
 | Vereinigtes Königreich* | 2. April | 1970 | 2. April | 1970 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Diese können auf der Internetseite www.eda.admin.ch > Aussenpolitik > Völkerrecht > Internationale Verträge > Depositar > Andere Abkommen eingesehen, oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Diese können auf der Internetseite: www.eda.admin.ch > Aussenpolitik > Völkerrecht > Internationale Verträge > Depositar > Andere Abkommen eingesehen, oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1970 561
 [^2]: SR 0.120
