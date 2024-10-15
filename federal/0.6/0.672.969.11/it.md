@@ -4,8 +4,8 @@ sr: "0.672.969.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/358"
 title: "Convenzione del 12 giugno 1996 tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio e per prevenire l’evasione e l’elusione fiscali (con prot. add.)"
 lang: "it"
-version: "2013-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/358/20131127/it/xml/fedlex-data-admin-ch-eli-cc-2000-358-20131127-it-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/358/20241016/it/xml/fedlex-data-admin-ch-eli-cc-2000-358-20241016-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,21 @@ format: "akn"
 
 RU **2000**2250; FF **1996** IV 1185
 
-Traduzione *[^1]*
+Traduzione
 
-Convenzione<br>tra il Consiglio federale svizzero <br>e il Governo della Repubblica di Slovenia <br>per evitare le doppie imposizioni in materia di imposte <br>sul reddito e sul patrimonio
+Convenzione <br>tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio e per prevenire l’evasione e l’elusione fiscali[^1]
 
 Conclusa il 12 giugno 1996 <br>Approvata dall’Assemblea federale il 19 giugno 1997 [^2] <br>Ratificata con strumento depositato dalla Svizzera il 15 settembre 1997 <br>Entrata in vigore il 1° dicembre 1997
 
-(Stato 14 ottobre 2013)
+(Stato 16 ottobre 2024)
 
 Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica di Slovenia,
 
-desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
+desiderosi di sviluppare ulteriormente le loro relazioni economiche e di migliorare la cooperazione in materia fiscale;
 
-hanno convenuto quanto segue:
+nell’intento di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio, senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali [«treaty-shopping»] finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti di Giurisdizioni terze),
+
+hanno convenuto quanto segue:[^3]
 
 ###### Art. 1 Soggetti
 
@@ -46,11 +48,11 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
   - (i) l’imposta sugli utili delle persone giuridiche,
   - (ii) l’imposta sul reddito delle persone fisiche, compreso il reddito da salari e stipendi, sul reddito da attività agricola, sul reddito industriale e commerciale, sui guadagni di capitale e sul reddito da patrimonio mobiliare e immobiliare;
   - (iii) l’imposta sul patrimonio
-- (qui di seguito indicate quali «imposta slovena»);
+  - [tab] (qui di seguito indicate quali «imposta slovena»);
 - b) per quanto concerne la Svizzera: le imposte federali, cantonali e comunali
   - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, guadagni di capitale e altri redditi); e
   - (ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare ed immobiliare, patrimonio industriale e commerciale, capitale e riserve ed altri elementi del patrimonio)
-- (qui di seguito indicate quali «imposta svizzera»).
+  - [tab] (qui di seguito indicate quali «imposta svizzera»).
 
 <sup>4.</sup> La Convenzione si applicherà anche alle imposte di natura identica o analoga che verranno istituite dopo la firma della Convenzione in aggiunta o in sostituzione delle imposte attuali. Le autorità competenti degli Stati contraenti si comunicheranno le modifiche importanti apportate alle loro rispettive legislazioni fiscali.
 
@@ -79,7 +81,7 @@ Ai fini della presente Convenzione, a meno che il contesto non richieda una dive
 
 <sup>2.</sup> Per l’applicazione della Convenzione da parte di uno Stato contraente, le espressioni non diversamente definite hanno il significato che ad esse è attribuito dalla legislazione di detto Stato relativa alle imposte oggetto della Convenzione, a meno che il contesto non richieda una diversa interpretazione.
 
-###### Art. 4[^3] Residenza
+###### Art. 4[^4] Residenza
 
 <sup>1.</sup> Ai fini della presente Convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettata a imposta nello stesso Stato a motivo del suo domicilio, della sua residenza permanente, della sede della sua direzione o di ogni altro criterio di natura analoga e comprende pure questo Stato e le sue suddivisioni politiche e i suoi enti locali. Tuttavia, questa espressione non comprende le persone che sono assoggettate a imposta in questo Stato soltanto per i redditi da fonti situate in detto Stato o per il patrimonio ivi situato.
 
@@ -140,7 +142,7 @@ Nonostante le precedenti disposizioni del presente articolo non si considera che
 
 <sup>4.</sup> Le disposizioni dei paragrafi 1 e 3 si applicano anche ai redditi derivanti da beni immobili di un’impresa nonché ai redditi dei beni immobili utilizzati per l’esercizio di una libera professione.
 
-###### Art. 7[^4] Utili delle imprese
+###### Art. 7[^5] Utili delle imprese
 
 <sup>1.</sup> Gli utili di un’impresa di uno Stato contraente sono imponibili soltanto in detto Stato, a meno che l’impresa non eserciti la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la sua attività, gli utili dell’impresa sono imponibili nell’altro Stato ma soltanto nella misura in cui detti utili siano attribuibili alla stabile organizzazione conformemente alle disposizioni del paragrafo 2.
 
@@ -167,11 +169,11 @@ Nonostante le precedenti disposizioni del presente articolo non si considera che
 - b) le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di un’impresa dell’altro Stato contraente,
 - e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese, ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati in conseguenza.
 
-2.[^5] Quando uno Stato contraente include negli utili di un’impresa di questo Stato – e impone di conseguenza – utili per i quali un’impresa dell’altro Stato contraente è imponibile in questo altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle fissate tra imprese indipendenti, l’altro Stato procede ad un adeguato aggiustamento dell’ammontare d’imposta prelevato su questi utili. Per determinare questo aggiustamento occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti potranno consultarsi.
+2.[^6] Quando uno Stato contraente include negli utili di un’impresa di questo Stato – e impone di conseguenza – utili per i quali un’impresa dell’altro Stato contraente è imponibile in questo altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle fissate tra imprese indipendenti, l’altro Stato procede ad un adeguato aggiustamento dell’ammontare d’imposta prelevato su questi utili. Per determinare questo aggiustamento occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti potranno consultarsi.
 
-3.[^6] ...
+3.[^7] ...
 
-###### Art. 10[^7] Dividendi
+###### Art. 10[^8] Dividendi
 
 <sup>1.</sup> I dividendi pagati da una società residente di uno Stato contraente a un residente dell’altro Stato contraente sono imponibili in detto altro Stato.
 
@@ -192,7 +194,7 @@ Nonostante le disposizioni del paragrafo 2, i dividendi non sono imponibili nell
 
 <sup>7.</sup> Qualora una società residente di uno Stato contraente ritragga utili o redditi dall’altro Stato contraente, detto altro Stato non può applicare alcuna imposta sui dividendi pagati dalla società, a meno che tali dividendi siano pagati ad un residente di detto altro Stato o la partecipazione generatrice dei dividendi si ricolleghi effettivamente ad una stabile organizzazione o ad una base fissa situata in detto altro Stato, né prelevare alcuna imposta, a titolo di imposizione degli utili non distribuiti, sugli utili non distribuiti della società, anche se i dividendi pagati o gli utili non distribuiti costituiscano in tutto o in parte utili o redditi realizzati in detto altro Stato.
 
-###### Art. 11[^8] Interessi
+###### Art. 11[^9] Interessi
 
 <sup>1.</sup> Gli interessi provenienti da uno Stato contraente pagati ad un residente dell’altro Stato contraente sono imponibili in detto altro Stato.
 
@@ -219,7 +221,7 @@ Nonostante le disposizioni del paragrafo 2, gli interessi provenienti da uno Sta
 
 <sup>8.</sup> Se, in conseguenza di particolari relazioni esistenti tra debitore e beneficiario effettivo o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato convenuto tra debitore e beneficiario effettivo in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.
 
-###### Art. 12[^9] Canoni
+###### Art. 12[^10] Canoni
 
 <sup>1.</sup> I canoni provenienti da uno Stato contraente e pagati ad un residente dell’altro Stato contraente sono imponibili in detto altro Stato.
 
@@ -245,12 +247,12 @@ Nonostante le disposizioni del paragrafo 2, gli interessi provenienti da uno Sta
 
 <sup>3.</sup> Gli utili derivanti dall’alienazione di navi o aeromobili impiegati nel traffico internazionale o di beni mobili adibiti al loro esercizio, sono imponibili soltanto nello Stato contraente in cui è situata la sede della direzione effettiva dell’impresa.
 
-4.[^10] Gli utili che un residente di uno Stato contraente ritrae dall’alienazione di azioni o di diritti analoghi il cui valore proviene, direttamente o indirettamente, per oltre il 50 per cento da beni immobili situati nell’altro Stato contraente, sono imponibili in questo altro Stato contraente. Le disposizioni del periodo precedente non si applicano agli utili:
+4.[^11] Gli utili che un residente di uno Stato contraente ritrae dall’alienazione di azioni o di diritti analoghi il cui valore proviene, direttamente o indirettamente, per oltre il 50 per cento da beni immobili situati nell’altro Stato contraente, sono imponibili in questo altro Stato contraente. Le disposizioni del periodo precedente non si applicano agli utili:
 
 - a) derivanti dall’alienazione di azioni quotate in una borsa di uno Stato contraente o riconosciuta dalle autorità competenti degli Stati contraenti;
 - b) derivanti dall’alienazione di azioni di una società i cui attivi consistono direttamente per oltre il 50 per cento in beni immobili in cui l’impresa esercita la propria attività commerciale.
 
-5.[^11] Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati nei paragrafi 1–4 sono imponibili soltanto nello Stato contraente di cui l’alienante è residente.
+5.[^12] Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati nei paragrafi 1–4 sono imponibili soltanto nello Stato contraente di cui l’alienante è residente.
 
 ###### Art. 14 Professioni indipendenti
 
@@ -294,9 +296,7 @@ Fatte salve le disposizioni del paragrafo 2 dell’articolo 19, le pensioni e le
 - b) Tuttavia, tali rimunerazioni sono imponibili soltanto nell’altro Stato contraente qualora i servizi siano resi in detto Stato e la persona fisica sia un residente di detto altro Stato contraente e
   - (i) abbia la cittadinanza di detto Stato, o
   - (ii) non sia divenuto residente di detto Stato al solo scopo di rendervi i servizi.
-
-<sup>2.</sup> a) Le pensioni corrisposte da uno Stato contraente, da una sua suddivisione politica o da un suo ente locale o mediante prelevamento da fondi da essi costituiti, ad una persona fisica in corrispettivo di servizi resi a tale Stato, suddivisione o ente locale, sono imponibili soltanto in questo Stato.
-
+- 2. a) Le pensioni corrisposte da uno Stato contraente, da una sua suddivisione politica o da un suo ente locale o mediante prelevamento da fondi da essi costituiti, ad una persona fisica in corrispettivo di servizi resi a tale Stato, suddivisione o ente locale, sono imponibili soltanto in questo Stato.
 - b) Tuttavia, tali pensioni sono imponibili soltanto nell’altro Stato contraente qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
 
 <sup>3.</sup> Le disposizioni degli articoli 15, 16 e 18 si applicano a rimunerazioni e a pensioni pagate in corrispettivo di servizi resi nell’ambito di un’attività industriale o commerciale esercitata da uno Stato contraente, da una sua suddivisione politica o da un suo ente locale.
@@ -338,7 +338,7 @@ La somma così computata non può, tuttavia, in entrambi i casi eccedere la fraz
 
 Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo seguente:
 
-- a)[^12] Qualora un residente di Svizzera ritragga redditi o possieda un patrimonio che, giusta le disposizioni della presente Convenzione, sono imponibili in Slovenia, la Svizzera esenta da imposta detti redditi o detto patrimonio, salve le disposizioni della lettera b), ma può, per determinare l’imposta afferente al rimanente reddito o al rimanente patrimonio di questo residente, applicare l’aliquota corrispondente all’intero reddito o all’intero patrimonio, senza tener conto dell’esenzione. Tuttavia, per gli utili di cui al paragrafo 4 dell’articolo 13 questa esenzione viene applicata unicamente se è comprovata la loro effettiva imposizione in Slovenia.
+- a)[^13] Qualora un residente di Svizzera ritragga redditi o possieda un patrimonio che, giusta le disposizioni della presente Convenzione, sono imponibili in Slovenia, la Svizzera esenta da imposta detti redditi o detto patrimonio, salve le disposizioni della lettera b), ma può, per determinare l’imposta afferente al rimanente reddito o al rimanente patrimonio di questo residente, applicare l’aliquota corrispondente all’intero reddito o all’intero patrimonio, senza tener conto dell’esenzione. Tuttavia, per gli utili di cui al paragrafo 4 dell’articolo 13 questa esenzione viene applicata unicamente se è comprovata la loro effettiva imposizione in Slovenia.
 - b)
   Qualora un residente di Svizzera riceva dividendi, interessi o canoni che secondo le disposizioni degli articoli 10, 11 o 12 sono imponibili in Slovenia, la Svizzera accorda, su domanda del residente, uno sgravio che può avere le seguenti forme:
   - (i) computo dell’imposta pagata in Slovenia, giusta le disposizioni degli articoli 10, 11 e 12, sull’imposta svizzera sul reddito di suddetto residente; l’ammontare computato non può tuttavia eccedere la frazione dell’imposta svizzera, calcolata prima del computo, che corrisponde al reddito imponibile in Slovenia; o
@@ -346,6 +346,7 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
   - (iii) esenzione parziale dall’imposta svizzera dei dividendi, degli interessi o dei canoni di cui si tratta, pari almeno all’imposta prelevata in Slovenia sull’ammontare lordo dei dividendi, degli interessi o dei canoni.
 - La Svizzera determina il tipo di sgravio applicabile e regola la procedura conformemente alle prescrizioni svizzere sull’applicazione delle convenzioni internazionali stipulate dalla Confederazione Svizzera per evitare le doppie imposizioni.
 - c) Qualora una società residente di Svizzera riceva dividendi da una società residente di Slovenia, fruisce, per quanto concerne la riscossione dell’imposta svizzera afferente a detti dividendi, dei medesimi vantaggi di cui beneficerebbe se la società che paga i dividendi fosse un residente di Svizzera.
+- d)[^14] Le disposizioni della lettera a del paragrafo 2 non si applicano ai redditi o al patrimonio di un residente di Svizzera se la Slovenia applica le disposizioni della presente Convenzione per esentare questi redditi o questo patrimonio dall’imposta oppure applica a questi redditi le disposizioni di cui al paragrafo 2 dell’articolo 10, al paragrafo 2 dell’articolo 11 o al paragrafo 2 dell’articolo 12.
 
 ###### Art. 24 Non discriminazione
 
@@ -353,7 +354,7 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
 
 <sup>2.</sup> L’imposizione di una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato contraente non può essere in questo altro Stato meno favorevole dell’imposizione a carico delle imprese di detto altro Stato che svolgono la medesima attività. La presente disposizione non può essere interpretata nel senso che faccia obbligo a uno Stato contraente di accordare ai residenti dell’altro Stato contraente le deduzioni personali, le esenzioni e le deduzioni d’imposta che esso accorda ai propri residenti in relazione alla loro situazione o ai loro carichi di famiglia.
 
-<sup>3.</sup> Fatta salva l’applicazione delle disposizioni del paragrafo 1 dell’articolo 9, del paragrafo 8 dell’articolo 11 e al paragrafo 8 dell’articolo 12[^13], gli interessi, i canoni ed altre spese pagati da un’impresa di uno Stato contraente ad un residente dell’altro Stato contraente sono deducibili ai fini della determinazione degli utili imponibili di detta impresa, alle stesse condizioni in cui sarebbero deducibili se fossero pagati ad un residente del primo Stato. Allo stesso modo, i debiti di un’impresa di uno Stato contraente nei confronti di un residente dell’altro Stato contraente sono deducibili, ai fini della determinazione del patrimonio imponibile di tale impresa, alle stesse condizioni in cui sarebbero deducibili se fossero contratti nei confronti di un residente del primo Stato.
+<sup>3.</sup> Fatta salva l’applicazione delle disposizioni del paragrafo 1 dell’articolo 9, del paragrafo 8 dell’articolo 11 e al paragrafo 8 dell’articolo 12[^15], gli interessi, i canoni ed altre spese pagati da un’impresa di uno Stato contraente ad un residente dell’altro Stato contraente sono deducibili ai fini della determinazione degli utili imponibili di detta impresa, alle stesse condizioni in cui sarebbero deducibili se fossero pagati ad un residente del primo Stato. Allo stesso modo, i debiti di un’impresa di uno Stato contraente nei confronti di un residente dell’altro Stato contraente sono deducibili, ai fini della determinazione del patrimonio imponibile di tale impresa, alle stesse condizioni in cui sarebbero deducibili se fossero contratti nei confronti di un residente del primo Stato.
 
 <sup>4.</sup> Le imprese di uno Stato contraente, il cui capitale è, in tutto o in parte, direttamente o indirettamente, posseduto o controllato da uno o più residenti dell’altro Stato contraente, non sono assoggettate nel primo Stato contraente ad alcuna imposizione o ad alcun obbligo ad essa relativo, diversi o più onerosi di quelli cui sono o potranno essere assoggettate le altre imprese della stessa natura del primo Stato.
 
@@ -369,7 +370,7 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
 
 <sup>4.</sup> Le autorità competenti degli Stati contraenti potranno comunicare direttamente fra di loro al fine di pervenire ad un accordo ai sensi dei paragrafi precedenti. Qualora possa facilitare tale accordo, esse potranno ricorrere ad uno scambio orale di opinioni.
 
-5.[^14] Se:
+5.[^16] Se:
 
 - a) una persona ha sottoposto, ai sensi del paragrafo 1, un caso all’autorità competente di uno Stato contraente adducendo che le misure adottate da uno o da entrambi gli Stati contraenti hanno comportato per lei un’imposizione non conforme alla presente Convenzione; e
 - b) le autorità competenti non sono in grado di risolvere il caso in via di amichevole composizione ai sensi del paragrafo 2 entro tre anni dalla presentazione del caso all’autorità competente dell’altro Stato contraente,
@@ -378,7 +379,7 @@ le controversie irrisolte di questo caso devono essere sottoposte a un arbitrato
 
 Gli Stati contraenti possono mettere a disposizione del tribunale arbitrale costituito secondo il presente paragrafo le informazioni necessarie per l’esecuzione della procedura d’arbitrato. I membri di questo tribunale sono vincolati alle prescrizioni del segreto d’ufficio menzionate nel paragrafo 2 dell’articolo 26 della Convenzione.
 
-###### Art. 26[^15] Scambio di informazioni
+###### Art. 26[^17] Scambio di informazioni
 
 <sup>1.</sup> Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente Convenzione oppure per l’applicazione o l’esecuzione del diritto interno relativo alle imposte di ogni natura o denominazione percepite per conto degli Stati contraenti, delle loro suddivisioni politiche o dei loro enti locali, nella misura in cui l’imposizione prevista non sia contraria alla Convenzione. Lo scambio di informazioni non è limitato dagli articoli 1 e 2.
 
@@ -409,13 +410,17 @@ Ai fini della presente Convenzione, nonostante le disposizioni dell’articolo 4
 
 <sup>3.</sup> La presente Convenzione non si applica alle organizzazioni internazionali, ai loro organi o ai loro funzionari, né ai membri di una missione diplomatica, di una rappresentanza consolare o di una delegazione permanente di uno Stato terzo, che soggiornano sul territorio di uno Stato contraente e non sono trattati in materia d’imposta sul reddito o sul patrimonio come residenti dell’uno o dell’altro Stato contraente.
 
+###### Art. 27A[^18] Diritto ai benefici
+
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.»
+
 ###### Art. 28 Entrata in vigore
 
 <sup>1.</sup> La presente Convenzione sarà ratificata e gli strumenti di ratifica saranno scambiati a Berna appena possibile.
 
 <sup>2.</sup> La presente Convenzione entrerà in vigore il primo giorno del terzo mese successivo a quello nel corso del quale è avvenuto lo scambio degli strumenti di ratifica e le sue disposizioni si applicheranno alle imposte sul reddito e sul patrimonio per gli anni fiscali che cominciano dopo il 31 dicembre dell’anno nel corso del quale è avvenuto lo scambio degli strumenti di ratifica.
 
-<sup>3.</sup> L’accordo fra la Svizzera e la Jugoslavia, concernente l’imposizione delle imprese di navigazione marittima e aerea[^16], concluso a Belgrado con lo scambio delle note diplomatiche del 4 novembre e 29 dicembre 1964 sarà abrogato per quanto concerne le relazioni tra la Slovenia e la Svizzera alla data dell’entrata in vigore della presente Convenzione.
+<sup>3.</sup> L’accordo fra la Svizzera e la Jugoslavia, concernente l’imposizione delle imprese di navigazione marittima e aerea[^19], concluso a Belgrado con lo scambio delle note diplomatiche del 4 novembre e 29 dicembre 1964 sarà abrogato per quanto concerne le relazioni tra la Slovenia e la Svizzera alla data dell’entrata in vigore della presente Convenzione.
 
 ###### Art. 29 Denuncia
 
@@ -425,9 +430,8 @@ La presente Convenzione rimarrà in vigore sino alla denuncia da parte di uno de
 
 Fatto a Lubiana, il 12 giugno 1996, in due esemplari in lingua tedesca, slovena e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione farà stato il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il Governo <br>della Repubblica di Slovenia: |
+| Per il <br>Consiglio federale svizzero: Jakob Kellenberger | Per il Governo <br>della Repubblica di Slovenia: Milojka Kolar |
 |---|---|
-| Jakob Kellenberger | Milojka Kolar |
 
 Protocollo addizionale
 
@@ -446,10 +450,10 @@ Resta inteso che l’espressione «istituzione di previdenza» designa l’insie
   - (iii) la legge sulle pensioni collettive supplementari per gli impiegati pubblici del 18 dicembre 2003;
 - b)
   in Svizzera, tutti i piani e modelli secondo:
-  - (i) la legge federale del 20 dicembre 1946[^17] su l’assicurazione per la vecchiaia e per i superstiti,
-  - (ii) la legge federale del 19 giugno 1959[^18] su l’assicurazione per l’invalidità,
-  - (iii) la legge federale del 6 ottobre 2006[^19] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
-  - (iv) legge federale del 25 giugno 1982[^20] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e
+  - (i) la legge federale del 20 dicembre 1946[^20] su l’assicurazione per la vecchiaia e per i superstiti,
+  - (ii) la legge federale del 19 giugno 1959[^21] su l’assicurazione per l’invalidità,
+  - (iii) la legge federale del 6 ottobre 2006[^22] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
+  - (iv) legge federale del 25 giugno 1982[^23] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e
   - (v) le forme previdenziali riconosciute della previdenza individuale vincolata secondo l’articolo 82 della legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità,
 
 nonché tutte le istituzioni simili, costituite sulla base delle leggi emanate dopo la firma del Protocollo e conformemente all’accordo concluso tra le autorità competenti degli Stati contraenti.
@@ -465,19 +469,15 @@ Con riferimento al paragrafo 1 dell’articolo 4, resta inteso che l’espressio
 
 Resta inteso che è possibile procedere a un aggiustamento di cui al paragrafo 3 dell’articolo 7 e al paragrafo 2 dell’articolo 9 se quest’ultimo risulta giustificato.
 
-4. Ad art. 10, 11 e 12
-
-Gli articoli 10, 11 e 12 non si applicano ai dividendi, interessi o canoni pagati conformemente a un sistema di fruizione abusiva di benefici oppure facenti parte di un simile sistema. L’espressione «sistema di fruizione abusiva dei benefici» designa un’operazione o una sequenza di operazioni strutturata in modo che un residente di uno Stato contraente, avente diritto ai vantaggi della presente Convenzione, percepisca redditi provenienti dall’altro Stato contraente e li trasmetta integralmente o quasi integralmente (in qualsiasi momento o forma), direttamente o indirettamente a una persona non residente di uno Stato contraente, la quale, se ottenesse tali redditi direttamente in provenienza dall’altro Stato contraente, non avrebbe diritto, in base a una convenzione di doppia imposizione tra il suo Stato di residenza e lo Stato da cui provengono i redditi oppure in altro modo, a vantaggi in relazione a tali redditi equivalenti o più favorevoli rispetto ai vantaggi di cui gode un residente di uno Stato contraente della presente Convenzione; inoltre, lo scopo principale di un tale sistema scelto consiste nel beneficiare dei vantaggi della presente Convenzione.
-
-5. Ad art. 18 e 19
+4. Ad art. 18 e 19
 
 Resta inteso che il termine «pensioni» di cui agli articoli 18 e 19 non comprende soltanto pagamenti ricorrenti, ma anche prestazioni in capitale.
 
-6. Ad art. 18 e 24
+5. Ad art. 18 e 24
 
 Con riferimento agli articoli 18 e 24 resta inteso che i contributi pagati da o per conto di una persona che esercita un’attività in uno Stato contraente a un’istituzione di previdenza costituita e riconosciuta ai fini fiscali nell’altro Stato contraente, sono trattati, per la determinazione dell’imposta dovuta da tale persona fisica in questo primo Stato menzionato e per la determinazione degli utili aziendali ivi imponibili, secondo le stesse condizioni e limitazioni dei contributi pagati a un’istituzione di previdenza riconosciuta ai fini fiscali nel primo Stato contraente, se la persona fisica non era residente di questo Stato immediatamente prima di iniziarvi la sua attività e già allora era affiliata a questa istituzione di previdenza.
 
-7. Ad art. 26
+6. Ad art. 26
 
 - a) Resta inteso che lo Stato richiedente domanda uno scambio di informazioni solo dopo aver esaurito le fonti abituali di informazioni previste nella sua procedura fiscale interna.
 - b)
@@ -491,7 +491,7 @@ Con riferimento agli articoli 18 e 24 resta inteso che i contributi pagati da o 
 - d) Resta inteso che, sulla base dell’articolo 26 della Convenzione, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.
 - e) Resta inteso che, nel caso di uno scambio di informazioni, si applicano nello Stato richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
 
-**Art. XIII par. 2 del Prot. di mod. del 7 settembre 2012**[^21]
+**Art. XIII para. 2 del Prot. di mod. del 7 settembre 2012**[^24]
 
 2. Il Protocollo è integrante della Convenzione ed entra in vigore alla data di ricezione dell’ultima di queste notificazioni. Le disposizioni del Protocollo si applicheranno:
 
@@ -503,24 +503,35 @@ Con riferimento agli articoli 18 e 24 resta inteso che i contributi pagati da o 
   - (ii) avviate dopo tale data;
 - d) con riferimento all’articolo 26, lo scambio di informazioni si applica a domande presentate dopo l’entrata in vigore del Protocollo, relativamente a informazioni che si riferiscono a un periodo che inizia il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della Convenzione, o dopo tale data.
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
+**Art. IV para. 2 del Prot. di mod. del 30 maggio 2023**[^25]
+
+2. Il presente Protocollo entrerà in vigore alla data di ricezione dell’ultima di queste notifiche. Le sue disposizioni si applicano:
+
+- a) con riferimento alle imposte prelevate alla fonte sui redditi pagati o accreditati il 1° gennaio dell’anno civile successivo all’entrata in vigore del presente Protocollo, o dopo tale data;
+- b) con riferimento alle altre imposte, per gli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo all’entrata in vigore del presente Protocollo, o dopo tale data.
+
+[^1]: Nuovo testo giusta l’art. I del Prot. del 30 mag. 2023 approvato dall’AF il 14 giu. 2024, in vigore dal 16 ott. 2024 (RU 2024 603, 602; FF 2023 2712).
 [^2]: RU 2000 2249
-[^3]: Nuovo testo giusta l’art. I del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^4]: Nuovo testo giusta l’art. II del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^5]: Nuovo testo giusta l’art. III del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^6]: Abrogato dall’art. III del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, con effetto dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^7]: Nuovo testo giusta l’art. IV del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^8]: Nuovo testo giusta l’art. V del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^9]: Nuovo testo giusta l’art. VI del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^10]: Nuovo testo giusta l’art. VII del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^11]: Introdotto dall’art. VII del del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^12]: Nuovo testo giusta l’art. VIII del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^13]: Nuovi riferimenti giusta l’art. IX del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
-[^14]: Introdotto dall’art. X del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).Vedi anche l’art. XIII cpv. 2 lett. c del Prot. di mod. alla fine del presente testo.
-[^15]: Nuovo testo giusta l’art. XI del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407). Vedi anche l’art. XIII cpv. 2 lett. c del Prot. di mod. alla fine del presente testo.
-[^16]: RS 0.672.981.85
-[^17]: RS 831.10
-[^18]: RS 831.20
-[^19]: RS 831.30
-[^20]: RS 831.40
-[^21]: RU 2013 3589 3587; FF 2012 8407
+[^3]: Nuovo testo giusta l’art. I del Prot. del 30 mag. 2023 approvato dall’AF il 14 giu. 2024, in vigore dal 16 ott. 2024 (RU 2024 603, 602; FF 2023 2712).
+[^4]: Nuovo testo giusta l’art. I del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^5]: Nuovo testo giusta l’art. II del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^6]: Nuovo testo giusta l’art. III del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^7]: Abrogato dall’art. III del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, con effetto dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^8]: Nuovo testo giusta l’art. IV del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^9]: Nuovo testo giusta l’art. V del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^10]: Nuovo testo giusta l’art. VI del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^11]: Nuovo testo giusta l’art. VII del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^12]: Introdotto dall’art. VII del del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^13]: Nuovo testo giusta l’art. VIII del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^14]: Introdotta dall’art. II del Prot. del 30 mag. 2023 approvato dall’AF il 14 giu. 2024, in vigore dal 16 ott. 2024 (RU 2024 603, 602; FF 2023 2712).
+[^15]: Nuovi riferimenti giusta l’art. IX del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).
+[^16]: Introdotto dall’art. X del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407).Vedi anche l’art. XIII cpv. 2 lett. c del Prot. di mod. alla fine del presente testo.
+[^17]: Nuovo testo giusta l’art. XI del Prot. del 7 set. 2012 approvato dall’AF il 21 giu. 2013, in vigore dal 14 ott. 2013 (RU 2013 3589 3587; FF 2012 8407). Vedi anche l’art. XIII cpv. 2 lett. c del Prot. di mod. alla fine del presente testo.
+[^18]: Introdotta dall’art. III cpv. 1 del Prot. del 30 mag. 2023 approvato dall’AF il 14 giu. 2024, in vigore dal 16 ott. 2024 (RU 2024 603, 602; FF 2023 2712).
+[^19]: RS 0.672.981.85
+[^20]: RS 831.10
+[^21]: RS 831.20
+[^22]: RS 831.30
+[^23]: RS 831.40
+[^24]: RU 2013 3589 3587; FF 2012 8407
+[^25]: RU 2024 603 602; FF 2024 1460
