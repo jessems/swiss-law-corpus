@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocollo del 21 maggio 2003 sui registri delle emissioni e dei trasferimenti di sostanze inquinanti (con all.)"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20200706/it/xml/fedlex-data-admin-ch-eli-cc-2009-603-20200706-it-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20241016/it/xml/fedlex-data-admin-ch-eli-cc-2009-603-20241016-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Strumento di ratifica depositato dalla Svizzera il 27 aprile 2007
 
 Entrato in vigore per la Svizzera l’8 ottobre 2009
 
-(Stato 6 luglio 2020)
+(Stato 16 ottobre 2024)
 
 Le Parti del presente Protocollo,
 
@@ -641,8 +641,8 @@ Allegato II
 | 85 | 74-90-8 | Acido cianidrico (HCN) | 200 | – | – | – | 10 000 |
 | 86 |  | Particolato (PM<sub>10</sub>) | 50 000 | – | – | – | * |
 | <sup>a</sup> Occorre comunicare i dati relativi alle singole sostanze inquinanti se viene superata la soglia per i BTEX (parametro globale che fa riferimento a benzene, toluene, etilbenzene e xilene). |  |  |  |  |  |  |  |
-| <sup>b</sup>Per quanto riguarda gli idrocarburi policiclici aromatici (IPA), vanno misurati il benzo(a)pirene (50-32-8), il benzo(b)fluorantene (205-99-2), il benzo(k)fluorantene (207-08-9) e l’indeno(1,2,3-cd)pirene (193-39-5) (ai sensi del Protocollo sugli inquinanti organici persistenti alla Convenzione sull’inquinamento atmosferico transfrontaliero a grande distanza). |  |  |  |  |  |  |  |
-| <sup>c</sup>Espressi come composti inorganici. |  |  |  |  |  |  |  |
+| <sup>b</sup> Per quanto riguarda gli idrocarburi policiclici aromatici (IPA), vanno misurati il benzo(a)pirene (50-32-8), il benzo(b)fluorantene (205-99-2), il benzo(k)fluorantene (207-08-9) e l’indeno(1,2,3-cd)pirene (193-39-5) (ai sensi del Protocollo sugli inquinanti organici persistenti alla Convenzione sull’inquinamento atmosferico transfrontaliero a grande distanza). |  |  |  |  |  |  |  |
+| <sup>c</sup> Espressi come composti inorganici. |  |  |  |  |  |  |  |
 
 Note esplicative:
 
@@ -743,7 +743,7 @@ Allegato IV
 
 18. Qualsiasi controversia tra le parti in merito all’interpretazione o all’esecuzione della decisione finale può essere sottoposta da una di esse al tribunale arbitrale che l’ha emessa, o se questo non può essere investito della questione, ad un altro tribunale costituito a tal fine nello stesso modo del primo.
 
-Campo d’applicazione il 6 luglio 2020
+Campo d’applicazione il 16 ottobre 2024, complemento
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -761,6 +761,7 @@ Campo d’applicazione il 6 luglio 2020
 | Germania | 28 agosto | 2007 | 8 ottobre | 2009 |
 | Irlanda | 20 giugno | 2012 | 18 settembre | 2012 |
 | Israele* | 14 gennaio | 2013 A | 14 aprile | 2013 |
+| Italia | 23 novembre | 2020 | 21 febbraio | 2021 |
 | Kazakistan | 24 gennaio | 2020 A | 23 aprile | 2020 |
 | Lettonia | 24 aprile | 2008 | 8 ottobre | 2009 |
 | Lituania | 5 marzo | 2009 | 8 ottobre | 2009 |
@@ -784,8 +785,8 @@ Campo d’applicazione il 6 luglio 2020
 | Ucraina | 2 maggio | 2016 | 31 luglio | 2016 |
 | Ungheria | 13 luglio | 2009 | 11 ottobre | 2009 |
 | Unione europea* | 21 febbraio | 2006 | 8 ottobre | 2009 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Il Prot. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org> Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
 
 [^1]: RS 0.814.03
 [^2]: RS 0.814.05
