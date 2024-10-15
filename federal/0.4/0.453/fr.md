@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction (avec annexes I à IV)"
 lang: "fr"
-version: "2023-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20230223/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20230223-fr-xml-8.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20241016/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20241016-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le commerce international des espèces de faune et de flore sa
 
 Conclue à Washington le 3 mars 1973<br>Approuvée par l’Assemblée fédérale le 11 juin 1974[^1]<br>Instrument de ratification déposé par la Suisse le 9 juillet 1974<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 1975
 
-(État le 23 février 2023)
+(État le 16 octobre 2024)
 
 Les États contractants
 
@@ -2446,7 +2446,7 @@ Cachets des autorités ayant procédé à l’inspection:
 | * | Ce cachet rend ce permis inutilisable à toute fin commerciale ultérieure et ce permis sera remis à l’organe de gestion |
 |---|---|
 
-Champ d’application de la Convention le 24 avril 2017
+Champ d’application de la Convention le 16 octobre 2024
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -2455,6 +2455,7 @@ Champ d’application de la Convention le 24 avril 2017
 | Albanie | 27 juin | 2003 A | 25 septembre | 2003 |
 | Algérie | 23 novembre | 1983 A | 21 février | 1984 |
 | Allemagne* | 22 mars | 1976 | 20 juin | 1976 |
+| Andorre | 6 octobre | 2021 A | 4 janvier | 2022 |
 | Angola | 2 octobre | 2013 A | 31 décembre | 2013 |
 | Antigua-et-Barbuda | 8 juillet | 1997 A | 6 octobre | 1997 |
 | Arabie Saoudite* | 12 mars | 1996 A | 10 juin | 1996 |
