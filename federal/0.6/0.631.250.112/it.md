@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convenzione doganale del 2 dicembre 1972 concernente i contenitori, 1972 (con alllegati e protocollo di firma)"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20201101/it/xml/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20201101-it-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20241016/it/xml/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20241016-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione doganale <br>concernente i contenitori, 1972
 
-Conchiusa a Ginevra il 2 dicembre 1972
+Conchiusa a Ginevra il 2 dicembre 1972<br>Approvata dall’Assemblea federale il 17 marzo 1976[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 12 ottobre 1976<br>Entrata in vigore per la Svizzera il 12 aprile 1977
 
-Approvata dall’Assemblea federale il 17 marzo 1976[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 12 ottobre 1976
-
-Entrata in vigore per la Svizzera il 12 aprile 1977
-
-(Stato 1° novembre 2020)
+(Stato 16 ottobre 2024)
 
 *Preambolo*
 
@@ -283,11 +277,7 @@ L’originale della presente Convenzione, le cui versioni in lingua cinese, fran
 
 Fatto a Ginevra, il due dicembre millenovecentosettantadue.
 
-(
-
-Seguono le firme
-
-)
+(Seguono le firme)
 
 Allegato 1
 
@@ -875,9 +865,9 @@ Allegato 7
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 febbraio 2019
+Campo d’applicazione il 16 ottobre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 14 dicembre | 1978 A | 14 giugno | 1979 |
 | Arabia Saudita | 23 dicembre | 2008 A | 23 giugno | 2009 |
@@ -917,10 +907,11 @@ Campo d’applicazione il 20 febbraio 2019
 | Trinidad e Tobago | 23 marzo | 1990 A | 23 settembre | 1990 |
 | Tunisia | 11 marzo | 2009 A | 11 settembre | 2009 |
 | Turchia<sup>*</sup> | 13 luglio | 1994 | 13 gennaio | 1995 |
+| Turkmenistan | 14 giugno | 2021 A | 14 dicembre | 2021 |
 | Ucraina<sup>*</sup> | 1° settembre | 1976 | 1° marzo | 1977 |
 | Ungheria | 12 dicembre | 1973 | 6 dicembre | 1975 |
 | Uzbekistan | 27 novembre | 1996 A | 27 maggio | 1997 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup>Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 Riserve e dichiarazioni
 

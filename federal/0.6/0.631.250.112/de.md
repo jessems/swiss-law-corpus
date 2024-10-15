@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Zollabkommen vom 2. Dezember 1972 über Behälter von 1972 (mit Anlagen und Unterzeichnungsprotokoll)"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20201101/de/xml/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20201101-de-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20241016/de/xml/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20241016-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Zollabkommen <br>über Behälter von 1972
 
 Abgeschlossen in Genf am 2. Dezember 1972 <br>Von der Bundesversammlung genehmigt am 17. März 1976[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. Oktober 1976 <br>In Kraft getreten für die Schweiz am 12. April 1977
 
-(Stand am 1. November 2020)
+(Stand am 16. Oktober 2024)
 
 *Präambel*
 
@@ -33,7 +33,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 1
 
-Im Sinne dieses Abkommens bedeutet der Begriff
+Im Sinne dieses Abkommens bedeutet der Begriff:
 
 - a) «Eingangsabgaben» die Zölle und alle anderen Abgaben, Steuern, Gebühren und sonstigen Belastungen, die anlässlich oder im Zusammenhang mit der Einfuhr von Waren erhoben werden, ohne die Gebühren und Belastungen, die dem Betrag nach ungefähr auf die Kosten der erbrachten Dienstleistungen beschränkt sind.
 - b) «Vorübergehende Einfuhr» das vorübergehende Einbringen ohne Entrichtung der Eingangsabgaben und frei von Einfuhrverboten und Einfuhrbeschränkungen mit der Verpflichtung zur Wiederausfuhr.
@@ -71,7 +71,9 @@ Um die Erleichterungen nach diesem Abkommen in Anspruch nehmen zu können, müss
 
 ###### Art. 5
 
-<sup>1.</sup> Ungeachtet der Wiederausfuhrpflicht nach Artikel 4 Absatz 1 brauchen schwer beschädigte Behälter nicht wieder ausgeführt zu werden, wenn sie mit Zustimmung der Zollbehörden des betreffenden Landes nach dessen Vorschriften
+<sup>1.</sup>
+
+Ungeachtet der Wiederausfuhrpflicht nach Artikel 4 Absatz 1 brauchen schwer beschädigte Behälter nicht wieder ausgeführt zu werden, wenn sie mit Zustimmung der Zollbehörden des betreffenden Landes nach dessen Vorschriften:
 
 - a) den Eingangsabgaben unterworfen werden, die für sie in dem Zeitpunkt und in dem Zustand, in dem sie gestellt werden, zu entrichten sind, oder
 - b) kostenlos den zuständigen Behörden des Landes überlassen werden oder
@@ -107,7 +109,9 @@ Jede Vertragspartei ist, wenn Artikel 6 nicht anwendbar ist, berechtigt, die Lei
 
 <sup>1.</sup> Ersatzteile, die zur Instandsetzung vorübergehend eingeführter Behälter bestimmt sind, werden zur vorübergehenden Einfuhr zugelassen.
 
-<sup>2.</sup> Ersetzte, nicht wiederausgeführte Teile werden mit der Zustimmung der Zollbehörden des betreffenden Landes nach dessen Vorschriften
+<sup>2.</sup>
+
+Ersetzte, nicht wiederausgeführte Teile werden mit der Zustimmung der Zollbehörden des betreffenden Landes nach dessen Vorschriften:
 
 - a) den Eingangsabgaben unterworfen, die für sie in dem Zeitpunkt und in dem Zustand, in dem sie gestellt werden, zu entrichten sind, oder
 - b) kostenlos den zuständigen Behörden des Landes überlassen oder
@@ -245,7 +249,9 @@ Dieses Abkommen tritt ausser Kraft, wenn die Zahl der Vertragsparteien zwölf Mo
 
 <sup>1.</sup> Vorbehalte zu diesem Abkommen sind zulässig, wobei jedoch die Artikel 1‑8, 12‑17, 20, 25 und dieser Artikel sowie die Anlagen ausgenommen sind; die Vorbehalte müssen schriftlich mitgeteilt und, falls dies vor der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde geschieht, in dieser Urkunde bestätigt werden. Der Generalsekretär der Vereinten Nationen teilt diese Vorbehalte allen in Artikel 18 bezeichneten Staaten mit.
 
-<sup>2.</sup> Jeder nach Absatz 1 mitgeteilte Vorbehalt
+<sup>2.</sup>
+
+Jeder nach Absatz 1 mitgeteilte Vorbehalt:
 
 - a) ändert die Bestimmungen dieses Abkommens, auf die er sich bezieht, für die Vertragspartei, die den Vorbehalt gemacht hat, nach Massgabe des Vorbehalts und
 - b) ändert diese Bestimmungen für die anderen Vertragsparteien in ihren Beziehungen zu der Vertragspartei, die den Vorbehalt gemacht hat, in demselben Masse.
@@ -254,7 +260,7 @@ Dieses Abkommen tritt ausser Kraft, wenn die Zahl der Vertragsparteien zwölf Mo
 
 ###### Art. 27 Notifikation
 
-Ausser den Notifikationen und Mitteilungen nach den Artikeln 21, 22 und 26 notifiziert der Generalsekretär der Vereinten Nationen allen in Artikel 18 bezeichneten Staaten
+Ausser den Notifikationen und Mitteilungen nach den Artikeln 21, 22 und 26 notifiziert der Generalsekretär der Vereinten Nationen allen in Artikel 18 bezeichneten Staaten:
 
 - a) die Unterzeichnungen, Ratifikationen, Annahmen, Genehmigungen und Beitritte nach Artikel 18;
 - b) die Zeitpunkte des Inkrafttretens dieses Abkommens nach Artikel 19;
@@ -272,9 +278,9 @@ Geschehen in Genf am zweiten Dezember neunzehnhundertzweiundsiebzig.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. Februar 2019
+Geltungsbereich am 16. Oktober 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 14. Dezember | 1978 B | 14. Juni | 1979 |
 | Armenien | 9. Juni | 2006 B | 9. Dezember | 2006 |
@@ -284,7 +290,7 @@ Geltungsbereich am 20. Februar 2019
 | Bulgarien | 22. Februar | 1977 | 22. August | 1977 |
 | Burundi | 4. September | 1998 B | 4. März | 1999 |
 | China | 22. Januar | 1986 B | 22. Juli | 1986 |
-| Hongkong<sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong <sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Finnland | 22. Februar | 1983 | 22. August | 1983 |
 | Georgien | 2. Juni | 1999 B | 2. Dezember | 1999 |
 | Indonesien | 11. Oktober | 1989 B | 11. April | 1990 |
@@ -313,16 +319,17 @@ Geltungsbereich am 20. Februar 2019
 | Tschechische Republik | 2. Juni | 1993 N | 1. Januar | 1993 |
 | Tunesien | 11. März | 2009 B | 11. September | 2009 |
 | Türkei* | 13. Juli | 1994 | 13. Januar | 1995 |
+| Turkmenistan | 14. Juni | 2021 B | 14. Dezember | 2021 |
 | Ukraine* | 1. September | 1976 | 1. März | 1977 |
 | Ungarn | 12. Dezember | 1973 | 6. Dezember | 1975 |
 | Usbekistan | 27. November | 1996 A | 27. Mai | 1997 |
 | Vereinigte Staaten | 12. November | 1984 | 12. Mai | 1985 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Bis zum 30. Juni 1997 war das Abkommen auf Basis der Gebietserweiterung des Vereinigten Königreichs auch auf Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Abkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-Schweiz
+**Schweiz**
 
 a) Die Schweiz lässt die vorübergehende Einfuhr von Behältern nach dem in Artikel 6 des Abkommens bestimmten Verfahren zu;
 
@@ -686,7 +693,7 @@ Buchstabe c) – Zubehör und Ausrüstung des Behälters
   - b) Kleingerät (z.B. Temperatur- oder Stossregistriergerät), das Veränderungen und Stösse anzeigt oder registriert;
   - c) Trennwände, Paletten, Regale, Gestelle, Haken und ähnliche Vorrichtungen zur Warenunterbringung.
 
-Buchstabe c) – Abnehmbare Karosserien*[^8]*
+Buchstabe c) – Abnehmbare Karosserien[^8]
 
 - 0.1.c)-2[^9] Unter einer «abnehmbaren Karosserie» ist ein Laderaum ohne Fortbewegungsvorrichtung zu verstehen, der insbesondere für den Transport auf einem Strassenfahrzeug bestimmt ist, wobei das Fahrgestell des Strassenfahrzeugs und der untere Rahmen der Karosserie eigens für diesen Zweck hergerichtet sind. Diese Begriffsumschreibung gilt auch für Wechselbehälter, die als besondere Transportbehältnisse für den kombinierten Verkehr Schiene-Strasse hergerichtet sind.
 
@@ -733,7 +740,8 @@ Absatz 1 Buchstabe c) – Lüftungsöffnungen
 
 - [tab] 4.2.1.c)-1
   - a) Ihre grösste Weite darf grundsätzlich 400 mm nicht überschreiten.
-  - b)[^23] Öffnungen, die einen unmittelbaren Zugang zum Inneren des Behälters gestatten, müssen
+  - b)[^23]
+    Öffnungen, die einen unmittelbaren Zugang zum Inneren des Behälters gestatten, müssen:
     - i) mit Drahtgeflecht oder durchlochten Blechen (grösste Weite der Maschen oder Löcher 3 mm) versperrt und durch ein geschweisstes Metallgitter (grösste Weite der Maschen 10 mm) geschützt oder
     - ii) mit ausreichend starkem, durchlochtem Blech (grösste Weite der Löcher 3 mm; Stärke des Blechs mindestens 1 mm) versperrt sein.
   - c)[^24] Öffnungen, die keinen unmittelbaren Zugang zum Inneren des Behälters gestatten (z. B. bei Verwendung von Lüftungskanälen, die aus gebogenen Rohren bestehen oder Sperreinrichtungen besitzen), müssen mit Vorrichtungen nach Buchstabe b) versehen sein, wobei aber die Loch- oder Maschenweite 10 mm (bei Drahtgeflecht oder Blech) bzw. 20 mm (bei Metallgitter) betragen darf.
@@ -764,25 +772,25 @@ Absatz 6 Buchstabe a) – Behälter mit Schutzdecken und Gleitringen[^27]
   - b) die Ringe aus einer Doppelschleife bestehen oder mit einem Mittelsteg versehen und in einem Stück ohne Schweissung hergestellt sind;
   - c) die Schutzdecke am Behälter in einer Weise befestigt ist, die genau der in Artikel 1 Buchstabe a) der Anlage 4 festgelegten Bedingung entspricht.
 
-Absatz 6a)i)*[^29]* – Behälter mit Schutzdecken mit drehbaren Befestigungsringen
+Absatz 6a)i)[^29] – Behälter mit Schutzdecken mit drehbaren Befestigungsringen
 
 - 4.4.6.a)-3[^30] Befestigungsringe aus Metall, die einzeln in einem am Behälter befestigten Metallbügel drehbar sind, sind für die Zwecke dieses Absatzes zulässig (siehe Zeichnung 6 im Anhang), sofern
   - a) jeder Bügel in der Weise am Behälter befestigt ist, dass er nicht entfernt und wieder angebracht werden kann, ohne sichtbare Spuren zu hinterlassen;
   - b) die Druckfeder jedes Bügels vollständig mit einer glockenförmigen Abdeckkappe aus Metall abgedeckt ist.
 
-Absatz 6 Buchstabe b)*[^31]* – Bleibend befestigte Schutzdecken
+Absatz 6 Buchstabe b)[^31] – Bleibend befestigte Schutzdecken
 
 - 4.4.6.b)-1[^32] Ist ein Rand oder sind mehrere Ränder der Schutzdecke auf Dauer am Behälter selbst befestigt, so muss die Schutzdecke mit einem Band oder Bändern aus Metall oder einem anderen geeigneten Material gehalten werden, wobei das Band durch Verbindungsteile, die den Bedingungen des Buchstabens a) der Erläuterung 4.2.1a)-1 entsprechen, mit dem Behälter selbst verbunden ist.
 
-Absatz 8*[^33]* – Zwischenraum zwischen den Ringen und zwischen den Ösen
+Absatz 8[^33] – Zwischenraum zwischen den Ringen und zwischen den Ösen
 
 - 4.4.8-1[^34] Ein Zwischenraum von mehr als 200 mm, der jedoch 300 mm nicht übersteigen darf, kann zugelassen werden, wenn die Ringe beidseitig von den Pfosten vertieft an den Seitenwänden angebracht sind und wenn die Ösen oval und gerade gross genug sind, um über die Ringe gestreift werden zu können.
 
-Absatz 9*[^35]* – Befestigungsseile mit Textilseele
+Absatz 9[^35] – Befestigungsseile mit Textilseele
 
 - 4.4.9-1[^36] Zulässig sind auch die Seile mit einer Textilseele, die von mindestens vier Litzen[^37] aus Stahldraht so umwunden ist, dass die Seele vollständig bedeckt ist, sofern der Durchmesser des Seils (ohne einen etwa vorhandenen durchsichtigen Kunststoffüberzug) mindestens 3 mm beträgt.
 
-Absatz 11 Buchstabe a)i)*[^38]* – Spannüberfall bei Schutzdecken
+Absatz 11 Buchstabe a)i)[^38] – Spannüberfall bei Schutzdecken
 
 - 4.4.11.a)-1[^39] Bei vielen Behältern hat die Schutzdecke an der Aussenseite einen horizontalen Überfall mit Ösen, der sich entlang der Seitenwand des Behälters erstreckt. Dieser Überfall, der als Spannüberfall bezeichnet wird, ermöglicht es, die Schutzdecke mit Seilen oder ähnlichen Vorrichtungen zu spannen.
   -
@@ -791,7 +799,7 @@ Absatz 11 Buchstabe a)i)*[^38]* – Spannüberfall bei Schutzdecken
     - b) kleine einzelne Überfälle mit je einer Öse, die an der Aussenseite der Schutzdecke befestigt werden, und zwar in Abständen, die ein zufriedenstellendes Spannen der Schutzdecke gewährleisten.
     - In gewissen Fällen lässt sich die Verwendung von Spannüberfällen bei Schutzdecken auch ganz vermeiden.
 
-Absatz 11 Buchstabe a)iii)*[^40]* – Schutzdecken-Riemen
+Absatz 11 Buchstabe a)iii)[^40] – Schutzdecken-Riemen
 
 - 4.4.11.a)2[^41]
   Für die Herstellung der Riemen werden folgende Stoffe als geeignet angesehen:
@@ -915,7 +923,7 @@ Bei Unterzeichnung dieses Abkommens, das das Datum des heutigen Tages trägt, ge
 
 4. Hinsichtlich der Verfahren der vorübergehenden Einfuhr von Behältern nach den Artikeln 6‑8 dieses Abkommens erkennen die Vertragsparteien an, dass der Wegfall der Zollpapiere und der Sicherheitsleistung die Verwirklichung eines der Hauptziele dieses Abkommens ihnen ermöglichen wird; in diesem Sinne werden sie sich bemühen.
 
-## (Es folgen die Unterschriften)
+(Es folgen die Unterschriften)
 
 [^1]: AS 1977 645
 [^2]: Letzter Satz eingefügt durch die vom Bundesrat (BR) am 30. Aug. 1989 angenommene Änderung, in Kraft seit 1. März 1990 (AS 1990 468).

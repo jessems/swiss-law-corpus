@@ -4,14 +4,14 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convention douanière du 2 décembre 1972 relative aux conteneurs 1972 (avec annexes et protocole de signature)"
 lang: "fr"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20201101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20201101-fr-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20241016/fr/xml/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20241016-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.631.250.112
 
-RO **1977** 647; FF **1975** II 821
+<sup></sup>RO **1977** 647; FF **1975** II 821
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 octobre 1976
 
 Entrée en vigueur pour la Suisse le 12 avril 1977
 
-(Etat le 1<sup>er</sup> novembre 2020)
+(État le 16 octobre 2024)
 
 *Préambule*
 
@@ -78,7 +78,9 @@ Pour bénéficier des facilités prévues par la présente Convention, les conte
 
 ###### Art. 5
 
-<sup>1.</sup> Nonobstant l’obligation de réexportation prescrite au par. 1 de l’art. 4, la réexportation des conteneurs gravement endommagés ne sera pas exigée, pourvu qu’ils soient, conformément à la réglementation du pays intéressé et selon ce que les autorités douanières de ce pays permettent: ou
+<sup>1.</sup>
+
+Nonobstant l’obligation de réexportation prescrite au par. 1 de l’art. 4, la réexportation des conteneurs gravement endommagés ne sera pas exigée, pourvu qu’ils soient, conformément à la réglementation du pays intéressé et selon ce que les autorités douanières de ce pays permettent, ou:
 
 - a) soumis aux droits et taxes à l’importation dus à la date et selon l’état dans lequel ils sont présentés, ou
 - b) abandonnés francs de tous frais aux autorités compétentes de ce pays, ou
@@ -114,7 +116,9 @@ Chacune des Parties Contractantes conservera le droit, dans le cas où les dispo
 
 <sup>1.</sup> L’admission temporaire sera accordée aux pièces détachées destinées à la réparation des conteneurs admis temporairement.
 
-<sup>2.</sup> Les pièces remplacées non réexportées seront, conformément à la réglementation du pays intéressé et selon ce que les autorités douanières de ce pays permettent: ou
+<sup>2.</sup>
+
+Les pièces remplacées non réexportées seront, conformément à la réglementation du pays intéressé et selon ce que les autorités douanières de ce pays permettent, ou:
 
 - a) soumises aux droits et taxes à l’importation dus à la date et selon l’état dans lequel les pièces sont présentées, ou
 - b) abandonnées franches de tous frais aux autorités compétentes de ce pays, ou
@@ -909,9 +913,9 @@ Au moment de procéder à la signature de la présente Convention portant la dat
 
 (Suivent les signatures)
 
-Champ d’application le 20 février 2019
+Champ d’application le 16 octobre 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 14 décembre | 1978 A | 14 juin | 1979 |
 | Arabie Saoudite | 23 décembre | 2008 A | 23 juin | 2009 |
@@ -952,9 +956,10 @@ Champ d’application le 20 février 2019
 | Suisse<sup>*</sup> | 12 octobre | 1976 | 12 avril | 1977 |
 | Trinité-et-Tobago | 23 mars | 1990 A | 23 septembre | 1990 |
 | Tunisie | 11 mars | 2009 A | 11 septembre | 2009 |
+| Turkménistan | 14 juin | 2021 A | 14 décembre | 2021 |
 | Turquie<sup>*</sup> | 13 juillet | 1994 | 13 janvier | 1995 |
-| Ukraine<sup>*</sup> | 1<sup>er</sup> septembre | 1976 | 1<sup>er</sup> mars | 1977 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 20 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| Ukraine* | 1er septembre | 1976 | 1er mars | 1977 |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 20 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 Réserves et déclarations
 
