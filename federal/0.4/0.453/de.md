@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Übereinkommen vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen (mit Anhängen I-IV)"
 lang: "de"
-version: "2023-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20230223/de/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20230223-de-xml-8.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20241016/de/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20241016-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ format: "akn"
 
 Abgeschlossen in Washington am 3. März 1973 <br>Von der Bundesversammlung genehmigt am 11. Juni 1974[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 1974 <br>In Kraft getreten für die Schweiz am 1. Juli 1975
 
-(Stand am 23. Februar 2023)
+(Stand am 16. Oktober 2024)
 
 Die Vertragsstaaten,
 
@@ -2439,7 +2439,7 @@ Stempel der abfertigenden Stellen
 | [tab]a) bei der Ausfuhr | b) bei der Einfuhr[^82] |
 |---|---|
 
-Geltungsbereich des Übereinkommens am 24. April 2017
+Geltungsbereich des Übereinkommens am 16. Oktober 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -2447,6 +2447,7 @@ Geltungsbereich des Übereinkommens am 24. April 2017
 | Ägypten | 4. Januar | 1978 | 4. April | 1978 |
 | Albanien | 27. Juni | 2003 B | 25. September | 2003 |
 | Algerien | 23. November | 1983 B | 21. Februar | 1984 |
+| Andorra | 6. Oktober | 2021 B | 4. Januar | 2022 |
 | Angola | 2. Oktober | 2013 B | 31. Dezember | 2013 |
 | Antigua und Barbuda | 8. Juli | 1997 B | 6. Oktober | 1997 |
 | Äquatorialguinea | 10. März | 1992 B | 8. Juni | 1992 |
