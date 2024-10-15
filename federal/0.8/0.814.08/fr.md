@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocole du 21 mai 2003 sur les registres des rejets et transferts de polluants (avec annexes)"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20200706/fr/xml/fedlex-data-admin-ch-eli-cc-2009-603-20200706-fr-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20241016/fr/xml/fedlex-data-admin-ch-eli-cc-2009-603-20241016-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 27 avril 2007
 
 Entré en vigueur pour la Suisse le 8 octobre 2009
 
-(Etat le 6 juillet 2020)
+(État le 16 octobre 2024)
 
 Les Parties au présent Protocole,
 
@@ -640,9 +640,9 @@ Annexe II
 | 84 |  | Fluor et composés inorganiques (en HF) | 5 000 | – | – | – | 10 000 |
 | 85 | 74-90-8 | Acide cyanhydrique (HCN) | 200 | – | – | – | 10 000 |
 | 86 |  | Particules (MP<sub>10</sub>) | 50 000 | – | – | – | * |
-| <sup>a</sup>Chacun des polluants est soumis à notification si le seuil fixé pour les substances BTEX (somme des rejets de benzène, toluène, éthylbenzène et xylène) est dépassé. |  |  |  |  |  |  |  |
-| <sup>b</sup>Les hydrocarbures aromatiques polycycliques (HAP) à mesurer sont le benzo(a)pyrène (50-32-8), le benzo(b)fluoranthène (205-99-2),<br>le benzo(k)fluorenthène (207-08-9) et l’indeno(1,2,3-cd)pyrène (193-39-5) (comme indiqué dans le Protocole relatif aux polluants organiques persistants à la Convention sur la pollution atmosphérique transfrontière à longue distance). |  |  |  |  |  |  |  |
-| <sup>c</sup>Exprimé en composés inorganiques. |  |  |  |  |  |  |  |
+| <sup>a</sup> Chacun des polluants est soumis à notification si le seuil fixé pour les substances BTEX (somme des rejets de benzène, toluène, éthylbenzène et xylène) est dépassé. |  |  |  |  |  |  |  |
+| <sup>b</sup> Les hydrocarbures aromatiques polycycliques (HAP) à mesurer sont le benzo(a)pyrène (50-32-8), le benzo(b)fluoranthène (205-99-2),<br>le benzo(k)fluorenthène (207-08-9) et l’indeno(1,2,3-cd)pyrène (193-39-5) (comme indiqué dans le Protocole relatif aux polluants organiques persistants à la Convention sur la pollution atmosphérique transfrontière à longue distance). |  |  |  |  |  |  |  |
+| <sup>c</sup> Exprimé en composés inorganiques. |  |  |  |  |  |  |  |
 
 Notes explicatives:
 
@@ -743,9 +743,9 @@ Annexe IV
 
 18. Tout différend qui peut survenir entre les parties au sujet de l’interprétation ou de l’exécution de la sentence peut être soumis par l’une ou l’autre des parties au tribunal arbitral qui l’a prononcée ou, si ce dernier ne peut en être saisi, à un autre tribunal constitué à cet effet de la même façon que le premier.
 
-Champ d’application le 6 juillet 2020
+Champ d’application le 16 octobre 2024
 
-| États parties | Ratification Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 16 juin | 2009 A | 8 octobre | 2009 |
 | Allemagne | 28 août | 2007 | 8 octobre | 2009 |
@@ -762,6 +762,7 @@ Champ d’application le 6 juillet 2020
 | Hongrie | 13 juillet | 2009 | 11 octobre | 2009 |
 | Irlande | 20 juin | 2012 | 18 septembre | 2012 |
 | Israël* | 14 janvier | 2013 A | 14 avril | 2013 |
+| Italie | 23 novembre | 2020 | 21 février | 2021 |
 | Kazakhstan | 24 janvier | 2020 A | 23 avril | 2020 |
 | Lettonie | 24 avril | 2008 | 8 octobre | 2009 |
 | Lituanie | 5 mars | 2009 | 8 octobre | 2009 |
@@ -784,7 +785,7 @@ Champ d’application le 6 juillet 2020
 | Suisse | 27 avril | 2007 | 8 octobre | 2009 |
 | Ukraine | 2 mai | 2016 | 31 juillet | 2016 |
 | Union européenne* | 21 février | 2006 | 8 octobre | 2009 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Le Protocole ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
 
 [^1]: RS 0.814.03
 [^2]: RS 0.814.05

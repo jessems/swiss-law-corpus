@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protokoll vom 21. Mai 2003 über Schadstofffreisetzungs- und -transferregister (mit Anhängen)"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20200706/de/xml/fedlex-data-admin-ch-eli-cc-2009-603-20200706-de-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20241016/de/xml/fedlex-data-admin-ch-eli-cc-2009-603-20241016-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **2009** 5133
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Protokoll<br>über Schadstofffreisetzungs- und -transferregister
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
 
 In Kraft getreten für die Schweiz am 8. Oktober 2009
 
-(Stand am 6. Juli 2020)
+(Stand am 16. Oktober 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -77,7 +77,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 1 Ziel
 
-Ziel dieses Protokolls ist die Verbesserung des öffentlichen Zugangs zu Informationen durch die Einrichtung von zusammenhängenden und integrierten landesweiten Schadstofffreisetzungs‑ und ‑transferregistern (PRTR – *Pollutant Release and Tran**s**fer Registers*) nach Massgabe dieses Protokolls, wodurch die Beteiligung der Öffentlichkeit an umweltbezogenen Entscheidungsverfahren erleichtert und ein Beitrag zur Vermeidung und Verminderung der Umweltbelastung geleistet werden könnte.
+Ziel dieses Protokolls ist die Verbesserung des öffentlichen Zugangs zu Informationen durch die Einrichtung von zusammenhängenden und integrierten landesweiten Schadstofffreisetzungs‑ und ‑transferregistern (PRTR – *Pollutant Release and Transfer Registers*) nach Massgabe dieses Protokolls, wodurch die Beteiligung der Öffentlichkeit an umweltbezogenen Entscheidungsverfahren erleichtert und ein Beitrag zur Vermeidung und Verminderung der Umweltbelastung geleistet werden könnte.
 
 ###### Art. 2 Begriffsbestimmungen
 
@@ -103,7 +103,9 @@ Im Sinne dieses Protokolls:
 
 <sup>10.</sup> sind die Begriffe «national», «innerstaatlich» und «landesweit» im Zusammenhang mit den Verpflichtungen von Organisationen der regionalen Wirtschaftsintegration aus diesem Protokoll dahin gehend auszulegen, dass sie für die betreffende Region gelten, sofern nichts anderes angegeben ist;
 
-<sup>11.</sup> bedeutet «Abfall» Stoffe oder Gegenstände, die
+<sup>11.</sup>
+
+bedeutet «Abfall» Stoffe oder Gegenstände, die:
 
 - a) beseitigt oder verwertet werden,
 - b) zur Beseitigung oder Verwertung bestimmt sind, oder
@@ -637,7 +639,7 @@ Anhang II
 | 84 |  | Fluor und anorganische Verbindungen (als HF) | 5 000 | – | – | – | 10 000 |
 | 85 | 74-90-8 | Cyanwasserstoff (HCN) | 200 | – | – | – | 10 000 |
 | 86 |  | Feinstaub (PM<sub>10</sub>) | 50 000 | – | – | – | * |
-| <sup>a</sup>Einzelschadstoffe sind zu melden, wenn der Schwellenwert für BTEX (der Summenparameter von Benzol, Toluol, Ethylbenzol, Xylol) überschritten wird.<sup>b</sup>Polyzyklische aromatische Kohlenwasserstoffe (PAKs) sind als Benzo(a)pyren (50-32-8), Benzo(b)fluoranthen (205-99-2), Benzo(k)fluoranthen (207-08-9), Indeno(1,2,3-cd)pyren (193-39-5) zu messen (hergeleitet aus dem Protokoll zum Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung betreffend persistente organische Schadstoffe).<sup>c</sup>Als anorganische Verbindungen. |  |  |  |  |  |  |  |
+| <sup>a</sup> Einzelschadstoffe sind zu melden, wenn der Schwellenwert für BTEX (der Summenparameter von Benzol, Toluol, Ethylbenzol, Xylol) überschritten wird.<sup>b</sup> Polyzyklische aromatische Kohlenwasserstoffe (PAKs) sind als Benzo(a)pyren (50-32-8), Benzo(b)fluoranthen (205-99-2), Benzo(k)fluoranthen (207-08-9), Indeno(1,2,3-cd)pyren (193-39-5) zu messen (hergeleitet aus dem Protokoll zum Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung betreffend persistente organische Schadstoffe).<sup>c</sup> Als anorganische Verbindungen. |  |  |  |  |  |  |  |
 
 Erläuternde Anmerkungen:
 
@@ -739,7 +741,7 @@ Anhang IV
 
 18. Streitigkeiten zwischen den Parteien über die Auslegung oder Vollstreckung des Schiedsspruchs können von jeder Partei dem Schiedsgericht, das den Schiedsspruch gefällt hat, oder, falls dieses Gericht nicht befasst werden kann, einem anderen Gericht, das zu diesem Zweck auf die gleiche Weise gebildet wird wie das erste, unterbreitet werden.
 
-Geltungsbereich am 6. Juli 2020
+Geltungsbereich am 16. Oktober 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -754,6 +756,7 @@ Geltungsbereich am 6. Juli 2020
 | Frankreich* | 10. Juli | 2009 | 8. Oktober | 2009 |
 | Irland | 20. Juni | 2012 | 18. September | 2012 |
 | Israel* | 14. Januar | 2013 B | 14. April | 2013 |
+| Italien | 23. November | 2020 | 21. Februar | 2021 |
 | Kasachstan | 24. Januar | 2020 B | 23. April | 2020 |
 | Kroatien | 14. Juli | 2008 | 8. Oktober | 2009 |
 | Lettland | 24. April | 2008 | 8. Oktober | 2009 |
@@ -780,7 +783,7 @@ Geltungsbereich am 6. Juli 2020
 | Ungarn | 13. Juli | 2009 | 11. Oktober | 2009 |
 | Vereinigtes Königreich | 31. Juli | 2009 | 29. Oktober | 2009 |
 | Zypern | 5. November | 2012 | 3. Februar | 2012 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
 [^1]: Zwischen Deutschland, Österreich und der Schweiz abgestimmte Übersetzung.
 [^2]: Im gegenseitigen Einvernehmen mit Deutschland und Österreich verwendet die Schweiz in Abweichung von der abgestimmten Übersetzung durchgehend «Transfer» bzw. «transferieren» statt «Verbringung» bzw. «verbringen».
