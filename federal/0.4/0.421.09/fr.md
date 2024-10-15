@@ -4,8 +4,8 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Accord du 13 février 1969 instituant la Conférence européenne de biologie moléculaire (avec annexe)"
 lang: "fr"
-version: "2019-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20190311/fr/xml/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20190311-fr-xml-2.xml"
+version: "2024-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20241016/fr/xml/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20241016-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Instrument de ratification déposé par la Suisse le 24 novembre 1969
 
 Entré en vigueur pour la Suisse le 2 avril 1970
 
-(Etat le 11 mars 2019)
+(État le 16 octobre 2024)
 
-Les Etats parties au présent Accord,
+Les États parties au présent Accord,
 
 conscients du rôle important joué par la biologie moléculaire pour le progrès de la science et le bien‑être de l’humanité,
 
@@ -45,7 +45,7 @@ Il est institué une Conférence européenne de biologie moléculaire, appelée 
 
 ###### Art. II Buts
 
-<sup>1.</sup> La Conférence assure la coopération entre Etats européens pour les recherches en biologie moléculaire de caractère fondamental ainsi que pour d’autres domaines de recherche qui leur sont étroitement liés.
+<sup>1.</sup> La Conférence assure la coopération entre États européens pour les recherches en biologie moléculaire de caractère fondamental ainsi que pour d’autres domaines de recherche qui leur sont étroitement liés.
 
 <sup>2.</sup>
 
@@ -63,11 +63,11 @@ Le Programme Général ou les conditions de sa mise en œuvre pourront être mod
 
 ###### Art. III La Conférence
 
-<sup>1.</sup> Les Membres de la Conférence sont les Etats parties au présent Accord.
+<sup>1.</sup> Les Membres de la Conférence sont les États parties au présent Accord.
 
-<sup>2.</sup> La Conférence peut, par une décision prise à l’unanimité des Membres présents et votants, permettre à d’autres Etats européens, ainsi qu’aux Etats ayant apporté une contribution importante aux travaux de l’OEBM dès sa fondation, de devenir Membres en adhérant au présent Accord après son entrée en vigueur.
+<sup>2.</sup> La Conférence peut, par une décision prise à l’unanimité des Membres présents et votants, permettre à d’autres États européens, ainsi qu’aux États ayant apporté une contribution importante aux travaux de l’OEBM dès sa fondation, de devenir Membres en adhérant au présent Accord après son entrée en vigueur.
 
-<sup>3.</sup> La Conférence peut, par une décision prise à l’unanimité des Membres présents et votants, établir une coopération avec des Etats non Membres, des organisations nationales ou des organisations internationales gouvernementales ou non gouvernementales. Les conditions et les modalités d’une telle coopération sont définies par la Conférence, à l’unanimité des Membres présents et votants, dans chaque cas selon les circonstances.
+<sup>3.</sup> La Conférence peut, par une décision prise à l’unanimité des Membres présents et votants, établir une coopération avec des États non Membres, des organisations nationales ou des organisations internationales gouvernementales ou non gouvernementales. Les conditions et les modalités d’une telle coopération sont définies par la Conférence, à l’unanimité des Membres présents et votants, dans chaque cas selon les circonstances.
 
 ###### Art. IV Fonctionnement et compétences de la Conférence
 
@@ -90,10 +90,10 @@ La Conférence:
 - i) prend connaissance des dispositions financières particulières relatives à chaque Projet Spécial préalablement adopté par les Membres qui participent à ce Projet;
 - j) adopte son Règlement financier à la majorité des deux tiers des Membres présents et votants;
 - k) approuve et publie ses comptes annuels vérifiés;
-- 1) approuve le rapport annuel présenté par le Secrétaire Général.
+- l) approuve le rapport annuel présenté par le Secrétaire Général.
 - 4. a) (i) Chaque Membre dispose d’une voix à la Conférence.
   - (ii) Un Membre ne peut toutefois voter sur les modalités d’exécution d’un Projet Spécial que s’il participe à ce Projet.
-  - (iii) Les Etats qui ont signé mais non encore ratifié, accepté ou approuvé le présent Accord pourront se faire représenter à la Conférence et participer à ses travaux, sans droit de vote, pendant un délai de deux ans après l’entrée en vigueur de l’Accord.
+  - (iii) Les États qui ont signé mais non encore ratifié, accepté ou approuvé le présent Accord pourront se faire représenter à la Conférence et participer à ses travaux, sans droit de vote, pendant un délai de deux ans après l’entrée en vigueur de l’Accord.
   - (iv) Un Membre n’a pas le droit de vote à la Conférence s’il n’a pas versé ses contributions pendant deux exercices financiers consécutifs.
 - b) Sauf dispositions contraires du présent Accord, les décisions de la Conférence sont prises à la majorité des Membres présents et votants.
 - c) La présence de délégués de la majorité de tous les Membres est nécessaire pour que la Conférence délibère et vote valablement.
@@ -129,9 +129,9 @@ Le budget ordinaire est alimenté par:
 
 <sup>1.</sup> Chaque Membre contribue aux dépenses résultant tant de l’exécution du Programme Général que des frais inhérents au fonctionnement de la Conférence selon un barème fixé tous les trois ans par la Conférence à la majorité des deux tiers de. tous les Membres et basé sur la moyenne du revenu national net au coût des facteurs de chaque Membre pendant les trois dernières années pour lesquelles on dispose de statistiques.
 
-<sup>2.</sup> La Conférence peut décider, à la majorité des deux tiers de tous les Membres, de tenir compte de circonstances spéciales à un Membre et modifier sa contribution en conséquence. Pour l’application de la présente disposition, on considère notamment qu’il y a «circonstances spéciales» lorsque le revenu national par habitant dans un Etat Membre est inférieur à un montant qui sera déterminé par la Conférence à la même majorité.
+<sup>2.</sup> La Conférence peut décider, à la majorité des deux tiers de tous les Membres, de tenir compte de circonstances spéciales à un Membre et modifier sa contribution en conséquence. Pour l’application de la présente disposition, on considère notamment qu’il y a «circonstances spéciales» lorsque le revenu national par habitant dans un État Membre est inférieur à un montant qui sera déterminé par la Conférence à la même majorité.
 
-<sup>3.</sup> Lorsqu’un Etat devient partie à l’Accord ou cesse de l’être, le barème des contributions mentionné au par. 1 est modifié. Le nouveau barème prend effet au début de l’exercice financier suivant.
+<sup>3.</sup> Lorsqu’un État devient partie à l’Accord ou cesse de l’être, le barème des contributions mentionné au par. 1 est modifié. Le nouveau barème prend effet au début de l’exercice financier suivant.
 
 <sup>4.</sup> Le Secrétaire Général informe les Membres du montant de leurs contributions en unités de compte, définies par un poids de 0,88867088 gramme d’or fin, et des dates de versement.
 
@@ -157,34 +157,34 @@ Sous réserve de tout accord qui pourrait être conclu entre les Membres au suje
 
 ###### Art. XI Clauses finales
 
-<sup>1.</sup> Le présent Accord sera ouvert à la signature des Etats qui l’ont établi.
+<sup>1.</sup> Le présent Accord sera ouvert à la signature des États qui l’ont établi.
 
 <sup>2.</sup> Le présent Accord est soumis à ratification, acceptation ou approbation. Les instruments correspondants sont déposés auprès du Gouvernement suisse.
 
-<sup>3.</sup> Tout Etat non signataire du présent Accord peut y adhérer s’il remplit les conditions fixées à l’art. III, 2. Les instruments d’adhésion sont déposés auprès du Gouvernement suisse.
+<sup>3.</sup> Tout État non signataire du présent Accord peut y adhérer s’il remplit les conditions fixées à l’art. III, 2. Les instruments d’adhésion sont déposés auprès du Gouvernement suisse.
 
-- 4. a) Le présent Accord entrera en vigueur quand la majorité des Etats qui l’ont établi l’aura ratifié, accepté ou approuvé et à condition que l’ensemble des contributions de ces Etats représente au moins 70 % du total des contributions figurant au barème annexé au présent Accord.
-- b) Pour tout autre Etat signataire ou adhérent l’Accord entrera en vigueur à la date du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+- 4. a) Le présent Accord entrera en vigueur quand la majorité des États qui l’ont établi l’aura ratifié, accepté ou approuvé et à condition que l’ensemble des contributions de ces États représente au moins 70 % du total des contributions figurant au barème annexé au présent Accord.
+- b) Pour tout autre État signataire ou adhérent l’Accord entrera en vigueur à la date du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 - c) Le présent Accord demeurera tout d’abord en vigueur pendant une durée de cinq ans. Un an au moins avant cette échéance, la Conférence se réunira afin de décider, à la majorité des deux tiers de tous les Membres, soit de reconduire l’Accord tel quel, soit d’amender cet Accord, soit de renoncer à la poursuite de la coopération européenne en matière de biologie moléculaire dans le cadre de cet Accord.
 
 <sup>5.</sup>
 
-Après que le présent Accord aura été en vigueur pendant cinq années, tout Etat partie à l’Accord pourra le dénoncer en donnant notification à cet effet au Gouvernement suisse. Cette dénonciation prend effet:
+Après que le présent Accord aura été en vigueur pendant cinq années, tout État partie à l’Accord pourra le dénoncer en donnant notification à cet effet au Gouvernement suisse. Cette dénonciation prend effet:
 
 - a) à la fin de l’exercice financier en cours, si la notification a été faite au cours des neuf premiers mois de cet exercice financier;
 - b) à la fin de l’exercice financier suivant, si la notification a eu lieu dans les trois derniers mois d’un exercice financier.
 
-<sup>6.</sup> Tout Membre qui ne remplit pas ses obligations découlant du présent Accord peut être privé de sa qualité de Membre par une décision de la Conférence prise à la majorité des deux tiers de tous les Membres. Cette décision sera notifiée aux Etats signataires et adhérents par le Secrétaire Général.
+<sup>6.</sup> Tout Membre qui ne remplit pas ses obligations découlant du présent Accord peut être privé de sa qualité de Membre par une décision de la Conférence prise à la majorité des deux tiers de tous les Membres. Cette décision sera notifiée aux États signataires et adhérents par le Secrétaire Général.
 
 <sup>7.</sup>
 
-Le Gouvernement suisse notifiera aux Etats signataires ou adhérents:
+Le Gouvernement suisse notifiera aux États signataires ou adhérents:
 
 - a) toute signature;
 - b) le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
 - c) l’entrée en vigueur du présent Accord;
 - d) toute acceptation écrite notifiée en vertu de l’art. IX, 3;
-- e) l’entrée en vigueur de tout amendement; et
+- e) l’entrée en vigueur de tout amendement, et
 - f) toute dénonciation faite en vertu de l’art. XI, 5.
 
 <sup>8.</sup> Dès l’entrée en vigueur du présent Accord, le Gouvernement suisse le fera enregistrer auprès du Secrétaire Général des Nations Unies, conformément à l’art. 102 de la Charte des Nations Unies[^2].
@@ -193,13 +193,13 @@ Le Gouvernement suisse notifiera aux Etats signataires ou adhérents:
 
 <sup>1.</sup> Pour la période commençant à la date de l’entrée en vigueur de l’Accord et prenant fin le 31 décembre suivant, la Conférence prendra des dispositions budgétaires et les dépenses seront couvertes par des contributions des Membres, fixées conformément aux deux paragraphes suivants.
 
-<sup>2.</sup> Les Etats qui seront parties à l’Accord à la date de son entrée en vigueur et ceux qui pourront y devenir parties au cours de la période qui prendra fin le 31 décembre suivant supporteront ensemble la totalité des dépenses prévues par les arrangements budgétaires que la Conférence pourra adopter conformément au par. 1 du présent article.
+<sup>2.</sup> Les États qui seront parties à l’Accord à la date de son entrée en vigueur et ceux qui pourront y devenir parties au cours de la période qui prendra fin le 31 décembre suivant supporteront ensemble la totalité des dépenses prévues par les arrangements budgétaires que la Conférence pourra adopter conformément au par. 1 du présent article.
 
-<sup>3.</sup> Les contributions des Etats visés au par. 2 du présent article seront d’abord fixées à titre provisoire, selon les besoins, conformément à l’art. VII, 1. A la fin de la période visée au par. 1 du présent article, une répartition définitive aura lieu entre ces Etats sur la base des dépenses effectives. Toute somme versée par un Membre en plus du montant ainsi fixé rétroactivement sera portée à son crédit.
+<sup>3.</sup> Les contributions des États visés au par. 2 du présent article seront d’abord fixées à titre provisoire, selon les besoins, conformément à l’art. VII, 1. À la fin de la période visée au par. 1 du présent article, une répartition définitive aura lieu entre ces États sur la base des dépenses effectives. Toute somme versée par un Membre en plus du montant ainsi fixé rétroactivement sera portée à son crédit.
 
 *En foi de quoi,* les plénipotentiaires soussignés, dûment autorisés à cet effet, ont signé le présent Accord.
 
-Fait à Genève, ce 13 février 1969, dans les langues française, anglaise et allemande, les trois textes faisant également foi, en un exemplaire unique qui sera déposé dans les archives du Gouvernement suisse, lequel en délivrera des copies certifiées conformes aux Etats signataires et adhérents.
+Fait à Genève, ce 13 février 1969, dans les langues française, anglaise et allemande, les trois textes faisant également foi, en un exemplaire unique qui sera déposé dans les archives du Gouvernement suisse, lequel en délivrera des copies certifiées conformes aux États signataires et adhérents.
 
 (Suivent les signatures)
 
@@ -226,9 +226,9 @@ Ce barème est mentionné ici exclusivement aux fins de l’al. a) du par. 4 de 
 | Suisse |  | 3,07 |
 |  |  | 100,00 |
 
-Champ d’application le 11 mars 2019
+Champ d’application le 16 octobre 2024
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 30 juin | 1969 | 2 avril | 1970 |
 | Autriche | 8 avril | 1970 | 8 avril | 1970 |
@@ -245,6 +245,7 @@ Champ d’application le 11 mars 2019
 | Islande | 20 février | 1978 A | 20 février | 1978 |
 | Israël | 1<sup>er</sup> septembre | 1970 A | 1<sup>er</sup> septembre | 1970 |
 | Italie* | 20 juin | 1972 | 20 juin | 1972 |
+| Lettonie | 16 novembre | 2023 A | 16 novembre | 2023 |
 | Lituanie | 13 mai | 2016 A | 13 mai | 2016 |
 | Luxembourg | 25 octobre | 2007 A | 25 octobre | 2007 |
 | Malte | 15 mars | 2016 A | 15 mars | 2016 |
@@ -264,7 +265,7 @@ Champ d’application le 11 mars 2019
 | Suède | 13 février | 1969 | 2 avril | 1970 |
 | Suisse | 24 novembre | 1969 | 2 avril | 1970 |
 | Turquie | 15 juillet | 1993 A | 15 juillet | 1993 |
-| * | [tab]Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Celles-ci peuvent être consultées à l’adresse www.dfae.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Autres conventions, ou obtenues auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Celles-ci peuvent être consultées à l’adresse du site Internet du Département fédéral des affaires étrangères : www.dfae.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Autres conventions, ou obtenues auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1970 562
 [^2]: RS 0.120
