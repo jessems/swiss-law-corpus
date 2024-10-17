@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2023-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20231013/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20231013-fr-xml-3.xml"
+version: "2024-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20241018/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20241018-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convention douanière<br>relative au transport international de marchandises sou
 
 Conclue à Genève le 14 novembre 1975<br>Approuvée par l’Assemblée fédérale le 27 septembre 1977[^1]<br>Instrument de ratification déposé par la Suisse le 3 février 1978<br>Entrée en vigueur pour la Suisse le 3 août 1978
 
-(État le 13 octobre 2023)
+(État le 18 octobre 2024)
 
 Les Parties contractantes,
 
@@ -2003,7 +2003,7 @@ Réponse du bureau de douane de destination
 | <br><br><br><br>Date: | Tampon et/ou <br>signature<br><br><br> |  |  |  |  |  |  |
 | * | Veuillez noter que ces données se réfèrent au **bureau de douane de destination** où l’opération TIR s’est terminée.» |  |  |  |  |  |  |
 
-Champ d’application le 13 octobre 2023
+Champ d’application le 18 octobre 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -2065,11 +2065,7 @@ Champ d’application le 13 octobre 2023
 | Ouzbékistan | 28 septembre | 1995 A | 28 mars | 1996 |
 | Pakistan* | 21 juillet | 2015 A | 21 janvier | 2016 |
 | Palestine | 29 décembre | 2017 A | 29 juin | 2018 |
-| Pays-Bas* ** | 20 décembre | 1982 | 20 juin | 1983 |
-| Aruba | 20 décembre | 1982 | 20 juin | 1983 |
-| Curaçao | 20 décembre | 1982 | 20 juin | 1983 |
-| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 20 décembre | 1982 | 20 juin | 1983 |
-| Sint Maarten | 20 décembre | 1982 | 20 juin | 1983 |
+| Pays-Bas* ** <sup>b</sup> | 20 décembre | 1982 | 20 juin | 1983 |
 | Pologne* | 23 décembre | 1980 A | 23 juin | 1981 |
 | Portugal | 13 février | 1979 A | 13 août | 1979 |
 | Qatar | 25 janvier | 2018 A | 25 juillet | 2018 |
@@ -2094,7 +2090,7 @@ Champ d’application le 13 octobre 2023
 | Ukraine | 11 octobre | 1994 S | 12 septembre | 1991 |
 | Union européenne<br> (CE/UE/CEE)** | 20 décembre | 1982 | 20 juin | 1983 |
 | Uruguay | 24 décembre | 1980 A | 24 juin | 1981 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao. |  |  |  |  |
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1978 1280
 [^2]: Nouvelle expression selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915). Il a été tenu compte de cette mod. dans tout le texte.

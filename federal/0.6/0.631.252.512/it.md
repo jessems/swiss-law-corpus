@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2023-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20231013/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20231013-it-xml-3.xml"
+version: "2024-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20241018/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20241018-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione doganale<br>concernente il trasporto internazionale di merci con lib
 
 Conchiusa a Ginevra il 14 novembre 1975<br>Approvata dall’Assemblea federale il 27 settembre 1977[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978<br>Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 13 ottobre 2023)
+(Stato 18 ottobre 2024)
 
 Le Parti Contraenti,
 
@@ -1957,7 +1957,7 @@ Risposta dell’ufficio doganale di destinazione
 | Data: | Timbro e/o<br>firma |  |  |  |  |  |  |
 | * I dati si riferiscono all’**ufficio doganale di destinazione** nel quale si è conclusa l’operazione TIR. |  |  |  |  |  |  |  |
 
-Campo d’applicazione il 13 ottobre 2023
+Campo d’applicazione il 18 ottobre 2024
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -2015,11 +2015,7 @@ Campo d’applicazione il 13 ottobre 2023
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Norvegia | 11 gennaio | 1980 A | 11 luglio | 1980 |
 | Oman* | 29 novembre | 2018 A | 29 maggio | 2019 |
-| Paesi Bassi* ** | 20 dicembre | 1982 | 20 giugno | 1982 |
-| Aruba | 20 dicembre | 1982 | 20 giugno | 1983 |
-| Curaçao | 20 dicembre | 1982 | 20 giugno | 1983 |
-| Parte caraibica <br> (Bonaire, Sant’Eustachio <br> e Saba) | 20 dicembre | 1982 | 20 giugno | 1983 |
-| Sint Maarten | 20 dicembre | 1982 | 20 giugno | 1983 |
+| Paesi Bassi* ** | 20 dicembre | 1982 | 20 giugno | 1983 |
 | Pakistan* | 21 luglio | 2015 A | 21 gennaio | 2016 |
 | Palestina | 29 dicembre | 2017 A | 29 giugno | 2018 |
 | Polonia* | 23 dicembre | 1980 A | 23 giugno | 1981 |
