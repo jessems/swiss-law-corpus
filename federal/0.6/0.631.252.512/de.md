@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen)"
 lang: "de"
-version: "2023-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20231013/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20231013-de-xml-3.xml"
+version: "2024-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20241018/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20241018-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Zollabkommen über den internationalen <br>Warentransport mit Carnets TIR
 
 Abgeschlossen in Genf am 14. November 1975 <br>Von der Bundesversammlung genehmigt am 27. September 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Februar 1978 <br>In Kraft getreten für die Schweiz am 3. August 1978
 
-(Stand am 13. Oktober 2023)
+(Stand am 18. Oktober 2024)
 
 Die Vertragsparteien,
 
@@ -1959,7 +1959,7 @@ Antwort der Bestimmungszollstelle
 | <br><br><br><br>Datum: | Stempel und/oder <br>Unterschrift<br><br><br> |  |  |  |  |  |  |
 | * Bitte beachten: Es handelt sich um Angaben zu der Bestimmungszollstelle, bei der der TIR‑Versand beendet wurde.» |  |  |  |  |  |  |  |
 
-Geltungsbereich am 13. Oktober 2023
+Geltungsbereich am 18. Oktober 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -2011,10 +2011,6 @@ Geltungsbereich am 13. Oktober 2023
 | Mongolei | 1. Oktober | 2002 B | 1. April | 2003 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Niederlande* ** | 20. Dezember | 1982 | 20. Juni | 1983 |
-| Aruba | 20. Dezember | 1982 | 20. Juni | 1983 |
-| Curaçao | 20. Dezember | 1982 | 20. Juni | 1983 |
-| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 20. Dezember | 1982 | 20. Juni | 1983 |
-| Sint Maarten | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Nordmazedonien | 2. Dezember | 1993 N | 17. November | 1991 |
 | Norwegen | 11. Januar | 1980 B | 11. Juli | 1980 |
 | Oman* | 29. November | 2018 B | 29. Mai | 2019 |
