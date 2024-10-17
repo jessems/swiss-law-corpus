@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20221001/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20221001-de-xml-3.xml"
+version: "2024-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20241018/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20241018-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen am 20. Mai 1987 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987 <br>In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Oktober 2022)
+(Stand am 18. Oktober 2024)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island, <br>das Königreich Norwegen, das Königreich Schweden und die Schweizerische <br>Eidgenossenschaft (nachstehend «EFTA-Länder» genannt) und die Europäische Wirtschaftsgemeinschaft (nachstehend «Gemeinschaft» genannt),
 
@@ -344,14 +344,14 @@ Das gemeinsame Versandverfahren ist auf Postsendungen (einschliesslich Postpaket
 
 Im Sinne dieses Übereinkommens gelten als:
 
-- a) «Zollbehörden»:
+- (a) «Zollbehörden»:
 - die für die Anwendung des Übereinkommens zuständigen Zollverwaltungen sowie jede andere Behörde, die nach nationalem Recht mit der Anwendung des Übereinkommens beauftragt wurde;
 - (b) «Person»:
 - eine natürliche Person, eine juristische Person oder eine Personenvereinigung, die keine juristische Person ist, der jedoch nach dem Unionsrecht, dem nationalen Recht oder dem Recht eines Landes des gemeinsamen Versandverfahrens Rechtsfähigkeit zuerkannt wurde;
 - (c) «Versandanmeldung»:
 - der Akt, durch den eine Person in der vorgeschriebenen Form und nach den vorgeschriebenen Modalitäten den Willen zur Überführung einer Ware in das gemeinsame Versandverfahren bekundet;
 - (d) «Versandbegleitdokument»:
-- das mit Mitteln der elektronischen Datenverarbeitung gedruckte Dokument, das die Waren begleitet und auf den Angaben in der Versandanmeldung beruht;
+- das mit Mitteln der elektronischen Datenverarbeitung erstellte Dokument, das die Waren begleitet und auf den Angaben in der Versandanmeldung beruht;
 - (e) «Anmelder»:
 - die Person, die eine Versandanmeldung im eigenen Namen abgibt, oder in deren Namen eine solche Anmeldung abgegeben wird;
 - (f) «Inhaber des Verfahrens»:
@@ -628,7 +628,7 @@ Eine Versandanmeldung kann jedoch Waren enthalten, die in mehr als einem Behält
 
 Die Einzelheiten und die Struktur der Daten der Versandanmeldung sind in den Anhängen A1, A2 und B6 der Anlage III dargelegt.
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 sind die Einzelheiten und die Struktur der Daten der Versandanmeldung in Anhang A1a der Anlage IIIa dargelegt.
+Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission[^65] angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des Neuen EDV-gestützten Versandverfahrens (NCTS) gelten die in Anhang A1a der Anlage IIIa dargelegten Einzelheiten und die dort dargelegte Struktur der Daten der Versandanmeldung.
 
 ###### Art. 26 Papiergestützte Versandanmeldungen
 
@@ -652,7 +652,7 @@ Die Zollbehörden nehmen eine papiergestützte Versandanmeldung in den folgenden
 
 In den Fällen gemäss Artikel 26 Absatz 1 Buchstabe a erstellt der Reisende die papiergestützte Versandanmeldung im Einklang mit den Artikeln 5 und 6 sowie Anhang B6 der Anlage III.
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 erstellt der Reisende in den Fällen gemäss Artikel 26 Absatz 1 Buchstabe a die papiergestützte Versandanmeldung im Einklang mit den Artikeln 5 und 6 sowie in Anhang A1a der Anlage IIIa.
+Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 erstellt der Reisende in den Fällen gemäss Artikel 26 Absatz 1 Buchstabe a die papiergestützte Versandanmeldung im Einklang mit den Artikeln 5 und 6 sowie in Anhang A1a der Anlage IIIa.
 
 ###### Art. 28 Gemischte Sendungen
 
@@ -672,7 +672,7 @@ Reicht der Inhaber des Verfahrens bei den Zollbehörden eine Versandanmeldung ei
 
 ###### Art. 29a Abgabe einer Versandanmeldung vor der Gestellung der Waren
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 kann vor der voraussichtlichen Gestellung der Waren bei der Abgangszollstelle eine Versandanmeldung abgegeben werden. Werden die Waren nicht innerhalb von 30 Tagen nach Abgabe der Versandanmeldung gestellt, so gilt die Versandanmeldung als nicht abgegeben.
+Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 kann vor der voraussichtlichen Gestellung der Waren bei der Abgangszollstelle eine Versandanmeldung abgegeben werden. Werden die Waren nicht innerhalb von 30 Tagen nach Abgabe der Versandanmeldung gestellt, so gilt die Versandanmeldung als nicht abgegeben.
 
 ### Kapitel III: Förmlichkeiten bei der Abgangszollstelle
 
@@ -830,25 +830,33 @@ Diese Angaben stützen sich auf die Daten aus der Versandanmeldung und werden ge
 
 ###### Art. 41 Versandbegleitdokument und Liste der Warenpositionen
 
-<sup>1.</sup> Die Abgangszollstelle stellt dem Anmelder ein Versandbegleitdokument aus. Das Versandbegleitdokument wird unter Verwendung des Formulars in Anhang A3 der Anlage III erstellt und enthält die Angaben gemäß Anhang A4 der Anlage III.
+<sup>1.</sup> Die Abgangszollstelle stellt dem Anmelder oder der Person, die die Waren bei der Abgangsstelle gestellt hat, auf deren Ersuchen ein Versandbegleitdokument aus. Das Versandbegleitdokument wird unter Verwendung des Formulars in Anhang A3 der Anlage III erstellt und enthält die Angaben gemäss Anhang A4 der Anlage III.
 
 <sup>2.</sup> Das Versandbegleitdokument wird erforderlichenfalls durch eine Liste der Warenpositionen ergänzt, die unter Verwendung des Formulars in Anhang A5 der Anlage III erstellt wird, und enthält die Angaben gemäß Anhang A6 der Anlage III. Die Liste der Warenpositionen ist ein Bestandteil des Versandbegleitdokuments.
 
-<sup>3.</sup> Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS stellt die Abgangszollstelle dem Anmelder ein Versandbegleitdokument, ergänzt durch eine Liste der Warenpositionen, aus. Die Liste der Warenpositionen ist ein Bestandteil des Versandbegleitdokuments.
+<sup>3.</sup> Ab dem im Anhang des Durchführungsbeschlusses (EU) 2023/2879 genannten Zeitpunkt der Inbetriebnahme der aufgerüsteten Version des NCTS stellt die Abgangszollstelle dem Anmelder oder der Person, die die Waren bei der Abgangsstelle gestellt hat, auf deren Ersuchen ein Versandbegleitdokument aus, das durch eine Liste der Warenpositionen ergänzt wird. Die Liste der Warenpositionen ist ein fester Bestandteil des Versandbegleitdokuments.
 
 Das Versandbegleitdokument wird unter Verwendung des Formulars in Anhang A3a der Anlage IIIa erstellt und enthält die Angaben gemäß Anhang A4a der Anlage IIIa. Die Liste der Warenpositionen unter Verwendung des Formulars in Anhang A5a der Anlage IIIa erstellt und enthält die Angaben gemäß Anhang A6a der Anlage IIIa.
 
-Das Versandbegleitdokument und die Liste der Warenpositionen werden in gedruckter Form erstellt.
-
 ### Kapitel IV: Förmlichkeiten während der Beförderung
 
-###### Art. 42 Vorlage des Versandbegleitdokuments
+###### Art. 42 Vorlage des Versandbegleitdokuments oder der MRN der Versandanmeldung
 
-Das Versandbegleitdokument mit der MRN der Versandanmeldung und die übrigen die Waren begleitenden Dokumente sind den Zollbehörden auf Verlangen vorzulegen.
+Das Versandbegleitdokument mit der MRN der Versandanmeldung oder die MRN der Versandanmeldung und die übrigen die Waren begleitenden Dokumente sind vorzulegen, wenn die Vorlage vorgeschrieben ist oder von den Zollbehörden verlangt wird.
+
+Bis zur Inbetriebnahme der im Anhang des Durchführungsbeschlusses (EU) 2023/2879 genannten aufgerüsteten Version des NCTS sind das Versandbegleitdokument und die Liste der Warenpositionen in gedruckter Form vorzulegen.
+
+###### Art. 42a Mittel zur Übermittlung der MRN eines Versandvorgangs an die Zollbehörden
+
+Die MRN der Versandanmeldung wird den Zollbehörden ausschliesslich mit Mitteln der elektronischen Datenverarbeitung übermittelt.
+
+Ist die Übermittlung der MRN durch Mittel der elektronischen Datenverarbeitung nicht möglich, so akzeptiert die auskunftserhaltende Zollbehörde die Übermittlung der MRN mittels eines Versandbegleitdokuments oder eines Strichcodes und kann andere Mittel zur Übermittlung der MRN zulassen.
+
+Bis zu den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS ist die MRN einer Versandanmeldung den Zollbehörden anhand eines Versandbegleitdokuments vorzulegen.
 
 ###### Art. 43 Vorführung der im gemeinsamen Versandverfahren beförderten Waren bei der Durchgangszollstelle
 
-<sup>1.</sup> Die Waren sind jeder Durchgangszollstelle zusammen mit dem Versandbegleitdokument unter Angabe der MRN vorzuführen.
+<sup>1.</sup> Die Waren sind jeder Durchgangszollstelle zusammen mit der MRN der Versandanmeldung gemäss Artikel 42*a* vorzuführen.
 
 <sup>2.</sup> Die Durchgangszollstelle erfasst den Grenzübergang der Waren anhand der Angaben zu dem Vorgang des gemeinsamen Versandverfahrens, die sie von der Abgangszollstelle erhalten hat. Die Durchgangszollstelle unterrichtet die Abgangszollstelle von dem Grenzübertritt.
 
@@ -871,9 +879,13 @@ Der Beförderer ist verpflichtet, die erforderlichen Angaben im Versandbegleitdo
 - (e) ein Ereignis vorliegt, das die Fähigkeit des Inhabers des Verfahrens oder des Beförderers zur Einhaltung seiner Verpflichtungen beeinträchtigen könnte;
 - (f) eines der Elemente, die ein einziges Beförderungsmittel gemäss Artikel 24 Absatz 2 darstellen, ausgetauscht wird.
 
+In den in Unterabsatz 1 Buchstaben c und f genannten Fällen gilt der Wechsel der Beförderungsart nicht als Ereignis im Sinne von Unterabsatz 1, wenn die Waren in ein und derselben intermodalen Beförderungseinheit befördert werden, die Beförderungsart ohne Behandlung der Waren selbst gewechselt wird und die intermodale Beförderungseinheit eine eindeutige Identifikationsnummer trägt.
+
+Für die Zwecke von Unterabsatz 2 gelten als intermodale Beförderungseinheiten beispielsweise Container, Wechselbehälter oder Sattelanhänger. Unterabsatz 2 gilt auch für ein beladenes Fahrzeug, das seinerseits auf einem aktiven Beförderungsmittel befördert wird.
+
 Sind die Zollbehörden, in deren Gebiet sich das Beförderungsmittel befindet, der Auffassung, dass der betreffende Vorgang des gemeinsamen Versandverfahrens fortgesetzt werden kann, sobald sie alle erforderlichen Massnahmen getroffen haben, so versehen sie die Angaben des Beförderers im Versandbegleitdokument mit einem Sichtvermerk.
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 führt der Beförderer bei einem Ereignis gemäss Unterabsatz 1 Buchstaben a bis f die Waren nach dem Ereignis zusammen mit dem Versandbegleitdokument mit der MRN der Versandanmeldung der nächstgelegenen Zollbehörde des Landes vor, in dessen Hoheitsgebiet sich das Beförderungsmittel befindet.
+Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS führt der Beförderer bei einem Ereignis gemäss Unterabsatz 1 Buchstaben a bis f die Waren unverzüglich nach dem Ereignis zusammen mit der MRN der Versandanmeldung der nächstgelegenen Zollbehörde des Landes vor, in dessen Hoheitsgebiet sich das in Unterabsatz 1 Buchstaben a bis f genannte Beförderungsmittel befindet.
 
 Sind die Zollbehörden, in deren Gebiet sich das Beförderungsmittel befindet, der Auffassung, dass der betreffende Vorgang des gemeinsamen Versandverfahrens fortgesetzt werden kann, leiten sie alle Massnahmen ein, die sie für erforderlich halten, und erfassen die massgeblichen Informationen über die Ereignisse gemäss Unterabsatz 1 dieses Absatzes im elektronischen Versandsystem gemäss Artikel 4.
 
@@ -885,7 +897,7 @@ In den folgenden Fällen ist es nicht erforderlich, dass der Beförderer der in 
 - b) bei Ereignissen gemäss Absatz 1 Buchstabe f, wenn wegen technischer Probleme ein oder mehrere Eisenbahnwagen von einem Zug mit mehreren Eisenbahnwagen abgekoppelt werden;
 - c) bei Ereignissen gemäss Absatz 1 Buchstabe f, wenn die Zugmaschine eines Strassenfahrzeugs ausgetauscht wird, nicht aber ihre Anhänger oder Sattelanhänger.
 
-Sofern der Inhaber des Verfahrens oder der Beförderer im Auftrag des Inhabers des Verfahrens der Zollbehörde die massgeblichen Informationen über das Ereignis übermittelt, ist es ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 in den folgenden Fällen nicht erforderlich, dass der Beförderer, wie in Absatz 1 dargelegt, die Waren zusammen mit dem Versandbegleitdokument mit der MRN der Versandanmeldung dieser Zollbehörde vorführt:
+Sofern der Inhaber des Verfahrens oder der Beförderer im Auftrag des Inhabers des Verfahrens der Zollbehörde gemäss Absatz 1 die massgeblichen Informationen über das Ereignis übermittelt, ist es ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS in den folgenden Fällen nicht erforderlich, dass der Beförderer dieser Zollbehörde die Waren vorführt und die MRN der Versandanmeldung vorlegt:
 
 - a) bei Ereignissen gemäss Absatz 1 Buchstabe c, wenn die Waren von einem Beförderungsmittel ohne Zollverschluss umgeladen werden;
 - b) bei Ereignissen gemäss Absatz 1 Buchstabe f, wenn wegen technischer Probleme ein oder mehrere Eisenbahnwagen von einem Zug mit mehreren Eisenbahnwagen abgekoppelt werden;
@@ -893,7 +905,7 @@ Sofern der Inhaber des Verfahrens oder der Beförderer im Auftrag des Inhabers d
 
 <sup>3.</sup> Die massgeblichen Informationen im Versandbegleitdokument über die Ereignisse gemäss Absatz 1 werden von den Zollbehörden, je nach Fall von der Durchgangszollstelle oder der Bestimmungszollstelle, im elektronischen Versandsystem erfasst.
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 werden die massgeblichen Informationen über die Ereignisse gemäss Absatz 1 von der nächstgelegenen Zollbehörde des Landes, in dessen Hoheitsgebiet sich das Beförderungsmittel befindet, im elektronischen Versandsystem erfasst.
+Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 werden die massgeblichen Informationen über die Ereignisse gemäss Absatz 1 von der nächstgelegenen Zollbehörde des Landes, in dessen Hoheitsgebiet sich das Beförderungsmittel befindet, im elektronischen Versandsystem erfasst.
 
 ### Kapitel V: Förmlichkeiten bei der Bestimmungszollstelle
 
@@ -904,14 +916,14 @@ Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 
 Treffen in ein gemeinsames Versandverfahren übergeführte Waren bei der Bestimmungszollstelle ein, ist dieser Zollstelle Folgendes vorzulegen bzw. zu gestellen:
 
 - (a) die Waren;
-- (b) das Versandbegleitdokument;
+- (b) die MRN der Versandanmeldung gemäss Artikel 42*a*;
 - (c) alle von der Bestimmungszollstelle benötigten Informationen.
 
 Die Vorlage bzw. Gestellung erfolgt während der offiziellen Öffnungszeiten. Die Bestimmungszollstelle kann jedoch auf Antrag des Beteiligten zulassen, dass die Vorlage bzw. Gestellung ausserhalb der offiziellen Öffnungszeiten oder an einem anderen Ort stattfindet.
 
 <sup>2.</sup> Hat die Vorlage bzw. Gestellung nach Ablauf der Frist stattgefunden, welche die Abgangszollstelle gemäss Artikel 34 Absatz 1 gesetzt hat, gilt die Frist als eingehalten, wenn der Inhaber des Verfahrens oder der Beförderer der Bestimmungszollstelle gegenüber nachweist, dass er nicht für die Verspätung verantwortlich ist.
 
-<sup>3.</sup> Die Bestimmungszollstelle behält das Versandbegleitdokument ein.
+<sup>3.</sup> Wird der Bestimmungszollstelle ein Versandbegleitdokument auf Papier vorgelegt, so behält sie es ein.
 
 Die Bestimmungszollstelle führt in der Regel anhand der Angaben der Anmeldung zum gemeinsamen Versandverfahren, die sie von der Abgangszollstelle erhalten hat, Zollkontrollen durch.
 
@@ -925,9 +937,9 @@ Wird das gemeinsame Versandverfahren beendet, ohne dass die Bestimmungszollstell
 
 ###### Art. 46 Eingangsbescheinigung
 
-<sup>1.</sup> Auf Verlangen der Person, die der Bestimmungszollstelle die Waren gestellt, versieht diese Zollstelle eine Bescheinigung, mit der die Gestellung der Waren und die Vorlage des Versandbegleitdokuments bei dieser Zollstelle bestätigt wird, mit einem Sichtvermerk.
+<sup>1.</sup> Auf Verlangen der Person, die der Bestimmungszollstelle die Waren gestellt, versieht diese Zollstelle eine Bescheinigung, mit der die Gestellung der Waren bei dieser Zollstelle bestätigt wird.
 
-Die Bescheinigung enthält eine Bezugnahme auf die MRN der Versandanmeldung.
+Diese Bescheinigung enthält eine Bezugnahme auf die MRN der Versandanmeldung.
 
 <sup>2.</sup> Die Bescheinigung wird unter Verwendung des Formulars in Anhang B10 der Anlage III ausgestellt und ist von der betreffenden Person im Voraus auszufüllen.
 
@@ -935,13 +947,9 @@ Die Bescheinigung enthält eine Bezugnahme auf die MRN der Versandanmeldung.
 
 ###### Art. 47 Wareneingangsmeldung im gemeinsamen Versandverfahren und Kontrollergebnisse
 
-<sup>1.</sup> Die Bestimmungszollstelle setzt die Abgangszollstelle am Tag der Gestellung der Waren und der Vorlage des Versandbegleitdokuments gemäss Artikel 45 Absatz 1 vom Eintreffen der Waren in Kenntnis.
+<sup>1.</sup> Die Bestimmungszollstelle setzt die Abgangszollstelle am Tag der Gestellung der Waren unter Angabe der MRN der Versandanmeldung gemäss Artikel 45 Absatz 1 vom Eintreffen der Waren in Kenntnis.
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 setzt die Bestimmungszollstelle die Abgangszollstelle am Tag der Gestellung der Waren und der Vorlage des Versandbegleitdokuments mit der MRN der Versandanmeldung gemäss Artikel 45 Absatz 1 vom Eintreffen der Waren in Kenntnis.
-
-<sup>2.</sup> Endet der Vorgang des gemeinsamen Versandverfahrens bei einer anderen Zollstelle als in der Versandanmeldung angegeben, setzt die gemäss Artikel 45 Absatz 5 als Bestimmungszollstelle geltende Zollstelle die Abgangszollstelle am Tag der Gestellung der Waren und der Vorlage des Versandbegleitdokuments gemäss Artikel 45 Absatz 1 vom Eintreffen der Waren in Kenntnis.
-
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 setzt die gemäss Artikel 45 Absatz 5 als Bestimmungszollstelle geltende Zollstelle die Abgangszollstelle am Tag der Gestellung der Waren und der Vorlage des Versandbegleitdokuments mit der MRN der Versandanmeldung gemäss Artikel 45 Absatz 1 vom Eintreffen der Waren in Kenntnis, wenn der Vorgang des gemeinsamen Versandverfahrens bei einer anderen Zollstelle endet als in der Versandanmeldung angegeben.
+<sup>2.</sup> Endet der Vorgang des gemeinsamen Versandverfahrens bei einer anderen Zollstelle als in der Versandanmeldung angegeben, so setzt die gemäss Artikel 45 Absatz 5 als Bestimmungszollstelle geltende Zollstelle die Abgangszollstelle am Tag der Gestellung der Waren unter Angabe der MRN der Versandanmeldung gemäss Artikel 45 Absatz 1 vom Eintreffen der Waren in Kenntnis.
 
 Die Abgangszollstelle setzt die in der Versandanmeldung angegebene Bestimmungszollstelle vom Eintreffen der Waren in Kenntnis.
 
@@ -951,7 +959,7 @@ Die Abgangszollstelle setzt die in der Versandanmeldung angegebene Bestimmungszo
 
 <sup>5.</sup> Werden die Waren von einem zugelassenen Empfänger gemäss Artikel 87 empfangen, so ist die Abgangszollstelle abweichend von Absatz 4 dieses Artikels spätestens am sechsten Tag nach dem Tag der Lieferung der Waren an den zugelassenen Empfänger zu unterrichten.
 
-Werden bei der Warenbeförderung im Eisenbahnverkehr wegen technischer Probleme ein oder mehrere Eisenbahnwagen gemäss Artikel 44 Absatz 2 Buchstabe b von einem Zug mit mehreren Eisenbahnwagen abgekoppelt, so wird ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 die Abgangszollstelle spätestens am zwölften Tag nach dem Tag, an dem der erste Teil der Waren gestellt wurde, unterrichtet.
+Werden bei der Warenbeförderung im Eisenbahnverkehr wegen technischer Probleme ein oder mehrere Eisenbahnwagen gemäss Artikel 44 Absatz 2 Buchstabe b von einem Zug mit mehreren Eisenbahnwagen abgekoppelt, so wird ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 die Abgangszollstelle spätestens am zwölften Tag nach dem Tag, an dem der erste Teil der Waren gestellt wurde, unterrichtet.
 
 ### Kapitel VI: Förmlichkeiten im Zusammenhang mit der Beendigung des Verfahrens
 
@@ -983,7 +991,7 @@ Erhält die Zollbehörde des Abgangslandes jedoch vor Ablauf dieser Fristen Info
 
 <sup>5.</sup> Hat die Bestimmungszollstelle nach einem Ersuchen gemäss Absatz 2 keine ausreichenden Informationen für die Erledigung des gemeinsamen Versandverfahrens erhalten, so ersucht die Zollbehörde des Abgangslandes spätestens 28 Tage nach Einleitung des Suchverfahrens den Inhaber des Verfahrens um diese Informationen.
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 ersucht die Zollbehörde des Abgangslandes spätestens 35 Tage nach Einleitung des Suchverfahrens den Inhaber des Verfahrens um Informationen, wenn die Bestimmungszollstelle nach einem Ersuchen gemäss Absatz 2 keine ausreichenden Informationen für die Erledigung des gemeinsamen Versandverfahrens erhalten hat.
+Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 ersucht die Zollbehörde des Abgangslandes spätestens 35 Tage nach Einleitung des Suchverfahrens den Inhaber des Verfahrens um Informationen, wenn die Bestimmungszollstelle nach einem Ersuchen gemäss Absatz 2 keine ausreichenden Informationen für die Erledigung des gemeinsamen Versandverfahrens erhalten hat.
 
 Der Inhaber des Verfahrens muss dieses Ersuchen innerhalb von 28 Tagen nach seiner Übermittlung beantworten.
 
@@ -1086,11 +1094,9 @@ Die Bewilligungen gemäss Artikel 1 Buchstabe i zur Verwendung einer Zollanmeldu
 - a) Warenbeförderungen im Eisenbahnverkehr;
 - b) Warenbeförderungen im Luftverkehr, wenn als Versandanmeldung kein elektronisches Beförderungsdokument verwendet wird.
 
-<sup>3.</sup> Bis zu den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 gilt das papiergestützte gemeinsame Versandverfahren für auf dem Luftweg beförderte Waren gemäss Absatz 1 Buchstabe e oder das papiergestützte gemeinsame Versandverfahren speziell für im Eisenbahnverkehr beförderte Waren gemäss Absatz 1 Buchstabe f. Nach diesen Zeitpunkten finden diese gemeinsamen Versandverfahren keine Anwendung mehr.
+<sup>3.</sup> Bis zu den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 gilt das papiergestützte gemeinsame Versandverfahren für auf dem Luftweg beförderte Waren gemäss Absatz 1 Buchstabe e oder das papiergestützte gemeinsame Versandverfahren speziell für im Eisenbahnverkehr beförderte Waren gemäss Absatz 1 Buchstabe f. Nach diesen Zeitpunkten finden diese gemeinsamen Versandverfahren keine Anwendung mehr.
 
-…
-
-Bis zu den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 findet die Vereinfachung gemäss Absatz 1 Buchstabe i keine Anwendung.
+Bis zu den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 findet die Vereinfachung gemäss Absatz 1 Buchstabe i keine Anwendung.
 
 ###### Art. 56 Räumlicher Geltungsbereich von Bewilligungen für Vereinfachungen
 
@@ -1329,7 +1335,7 @@ Liegen der Zollstelle der Sicherheitsleistung die zur Ermittlung des Referenzbet
 
 Sollte der Referenzbetrag zur Absicherung der Vorgänge dieser Person nicht mehr ausreichen, unterrichtet sie die Zollstelle der Sicherheitsleistung hiervon.
 
-<sup>6.</sup> Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 überwachen die Zollbehörden die Sicherheitsleistung.
+<sup>6.</sup> Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 überwachen die Zollbehörden die Sicherheitsleistung.
 
 Die Überwachung des Referenzbetrags, der den Betrag der Schuld absichert, die möglicherweise im Zusammenhang mit in das gemeinsame Versandverfahren übergeführten Waren zu zahlen ist, wird für jeden Vorgang des gemeinsamen Versandverfahrens mit Mitteln des elektronischen Systems gemäss Artikel 4 Absatz 1 zu dem Zeitpunkt gewährleistet, zu dem die Waren in das gemeinsame Versandverfahren übergeführt werden.
 
@@ -1345,35 +1351,32 @@ Der Betrag der Gesamtsicherheit wird verringert auf:
 
 - (a)
   50 Prozent des gemäss Artikel 74 festgesetzten Betrags, wenn die folgenden Voraussetzungen erfüllt sind:
-  - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht;
-  - ii) der Antragsteller verfügt über eine Verwaltungsorganisation, die Art und Grösse des Unternehmens entspricht und für die Verwaltung der Warenbewegungen geeignet ist, sowie über interne Kontrollen, mit denen Fehler verhindert, erkannt und korrigiert sowie illegale oder nicht ordnungsgemässe Geschäfte verhindert und erkannt werden können;
-  - iii) der Antragsteller befindet sich nicht in einem Insolvenzverfahren;
-  - iv) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder der Ausfuhr von Waren erhoben wurden, nachgekommen;
+  - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht,
+  - ii) der Antragsteller verfügt über eine Verwaltungsorganisation, die Art und Grösse des Unternehmens entspricht und für die Verwaltung der Warenbewegungen geeignet ist, sowie über interne Kontrollen, mit denen Fehler verhindert, erkannt und korrigiert sowie illegale oder nicht ordnungsgemässe Geschäfte verhindert und erkannt werden können,
+  - iii) der Antragsteller befindet sich nicht in einem Insolvenzverfahren,
+  - iv) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder der Ausfuhr von Waren erhoben wurden, nachgekommen,
   - v) der Antragsteller weist anhand von Aufzeichnungen und Daten der letzten drei Jahre vor Antragstellung nach, dass er über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen in Bezug auf Art und Umfang seiner Geschäftstätigkeit nachzukommen, und vor allem keinen Negativsaldo bei den Aktiva ausweist, es sei denn, dieser kann ausgeglichen werden;
-  - vi) …
 - (b)
   30 Prozent des gemäss Artikel 74 festgesetzten Betrags, wenn die folgenden Voraussetzungen erfüllt sind:
-  - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht;
-  - ii) der Antragsteller verfügt über eine Verwaltungsorganisation, die Art und Grösse des Unternehmens entspricht und für die Verwaltung der Warenbewegungen geeignet ist, sowie über interne Kontrollen, mit denen Fehler verhindert, erkannt und korrigiert sowie illegale oder nicht ordnungsgemässe Geschäfte verhindert und erkannt werden können;
-  - iii) der Antragsteller trägt dafür Sorge, dass das betreffende Personal angewiesen ist, die Zollbehörden über jegliches Problem hinsichtlich der Einhaltung der Vorschriften zu unterrichten, und legt Verfahren für diese Unterrichtung fest;
-  - iv) der Antragsteller befindet sich nicht in einem Insolvenzverfahren;
-  - v) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder Ausfuhr von Waren erhoben wurden, nachgekommen;
+  - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht,
+  - ii) der Antragsteller verfügt über eine Verwaltungsorganisation, die Art und Grösse des Unternehmens entspricht und für die Verwaltung der Warenbewegungen geeignet ist, sowie über interne Kontrollen, mit denen Fehler verhindert, erkannt und korrigiert sowie illegale oder nicht ordnungsgemässe Geschäfte verhindert und erkannt werden können,
+  - iii) der Antragsteller trägt dafür Sorge, dass das betreffende Personal angewiesen ist, die Zollbehörden über jegliches Problem hinsichtlich der Einhaltung der Vorschriften zu unterrichten, und legt Verfahren für diese Unterrichtung fest,
+  - iv) der Antragsteller befindet sich nicht in einem Insolvenzverfahren,
+  - v) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder Ausfuhr von Waren erhoben wurden, nachgekommen,
   - vi) der Antragsteller weist anhand von Aufzeichnungen und Daten der letzten drei Jahre vor Antragstellung nach, dass er über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen in Bezug auf Art und Umfang seiner Geschäftstätigkeit nachzukommen, und vor allem keinen Negativsaldo bei den Aktiva ausweist, es sei denn, dieser kann ausgeglichen werden;
-  - vii) …
 - (c)
   0 Prozent des gemäss Artikel 74 festgesetzten Betrags, wenn die folgenden Voraussetzungen erfüllt sind:
-  - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht;
-  - ii) der Antragsteller gestattet der Zollbehörde den physischen Zugang zu seinen Buchführungssystemen sowie gegebenenfalls zu seinen Geschäftsbüchern und Beförderungsunterlagen;
-  - iii) der Antragsteller verfügt über ein Logistiksystem, das eine Unterscheidung zwischen Waren im freien Verkehr in der Vertragspartei und Nicht-Unionswaren zulässt und gegebenenfalls deren Lokalisierung ermöglicht;
-  - iv) der Antragsteller verfügt über eine Verwaltungsorganisation, die Art und Grösse des Unternehmens entspricht und für die Verwaltung der Warenbewegungen geeignet ist, sowie über interne Kontrollen, mit denen Fehler verhindert, erkannt und korrigiert sowie illegale oder nicht ordnungsgemässe Geschäfte verhindert und erkannt werden können;
-  - v) der Antragsteller verfügt gegebenenfalls über ausreichende Verfahren für die Bearbeitung von Lizenzen und Genehmigungen, die auf der Grundlage handelspolitischer Massnahmen erteilt wurden oder sich auf den Handel mit landwirtschaftlichen Erzeugnissen beziehen;
-  - vi) der Antragsteller verfügt über ausreichende Verfahren für die Archivierung seiner Aufzeichnungen und Informationen und für den Schutz vor Informationsverlust;
-  - vii) der Antragsteller trägt dafür Sorge, dass das betreffende Personal angewiesen ist, die Zollbehörden über jegliches Problem hinsichtlich der Einhaltung der Vorschriften zu unterrichten, und legt Verfahren für diese Unterrichtung fest;
-  - viii) der Antragsteller verfügt über geeignete Sicherheitsmassnahmen zum Schutz seines Computersystems vor unbefugtem Eindringen und zur Sicherung seiner Unterlagen;
-  - ix) der Antragsteller befindet sich nicht in einem Insolvenzverfahren;
-  - x) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder Ausfuhr von Waren erhoben wurden, nachgekommen;
-  - xi) der Antragsteller weist anhand von Aufzeichnungen und Daten der letzten drei Jahre vor Antragstellung nach, dass er über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen in Bezug auf Art und Umfang seiner Geschäftstätigkeit nachzukommen, und vor allem keinen Negativsaldo bei den Aktiva ausweist, es sei denn, dieser kann ausgeglichen werden;
-  - xii) …
+  - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht,
+  - ii) der Antragsteller gestattet der Zollbehörde den physischen Zugang zu seinen Buchführungssystemen sowie gegebenenfalls zu seinen Geschäftsbüchern und Beförderungsunterlagen,
+  - iii) der Antragsteller verfügt über ein Logistiksystem, das eine Unterscheidung zwischen Waren im freien Verkehr in der Vertragspartei und Nicht-Unionswaren zulässt und gegebenenfalls deren Lokalisierung ermöglicht,
+  - iv) der Antragsteller verfügt über eine Verwaltungsorganisation, die Art und Grösse des Unternehmens entspricht und für die Verwaltung der Warenbewegungen geeignet ist, sowie über interne Kontrollen, mit denen Fehler verhindert, erkannt und korrigiert sowie illegale oder nicht ordnungsgemässe Geschäfte verhindert und erkannt werden können,
+  - v) der Antragsteller verfügt gegebenenfalls über ausreichende Verfahren für die Bearbeitung von Lizenzen und Genehmigungen, die auf der Grundlage handelspolitischer Massnahmen erteilt wurden oder sich auf den Handel mit landwirtschaftlichen Erzeugnissen beziehen,
+  - vi) der Antragsteller verfügt über ausreichende Verfahren für die Archivierung seiner Aufzeichnungen und Informationen und für den Schutz vor Informationsverlust,
+  - vii) der Antragsteller trägt dafür Sorge, dass das betreffende Personal angewiesen ist, die Zollbehörden über jegliches Problem hinsichtlich der Einhaltung der Vorschriften zu unterrichten, und legt Verfahren für diese Unterrichtung fest,
+  - viii) der Antragsteller verfügt über geeignete Sicherheitsmassnahmen zum Schutz seines Computersystems vor unbefugtem Eindringen und zur Sicherung seiner Unterlagen,
+  - ix) der Antragsteller befindet sich nicht in einem Insolvenzverfahren,
+  - x) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder Ausfuhr von Waren erhoben wurden, nachgekommen,
+  - xi) der Antragsteller weist anhand von Aufzeichnungen und Daten der letzten drei Jahre vor Antragstellung nach, dass er über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen in Bezug auf Art und Umfang seiner Geschäftstätigkeit nachzukommen, und vor allem keinen Negativsaldo bei den Aktiva ausweist, es sei denn, dieser kann ausgeglichen werden.
 
 <sup>3.</sup> Bei der Prüfung, ob der Antragsteller über eine ausreichende finanzielle Leistungsfähigkeit verfügt, sodass eine Bewilligung für die Anwendung einer Gesamtsicherheit mit verringertem Betrag oder eine Befreiung von der Sicherheitsleistung gemäss Absatz 2 Buchstabe a Ziffer v, Absatz 2 Buchstabe b Ziffer vi und Absatz 2 Buchstabe c Ziffer xi erteilt werden kann, berücksichtigen die Zollbehörden, ob der Antragsteller seinen Verpflichtungen zur Begleichung seiner Schulden und anderer Abgaben, die möglicherweise entstehen und von der Sicherheitsleistung nicht abgedeckt sind, nachkommen kann.
 
@@ -1405,7 +1408,7 @@ Die besonderen Umstände, umfangreicher Betrug und die Verfahrensregeln für das
 
 ###### Art. 79 Gesamtsicherheitsbescheinigung und Bescheinigung über die Befreiung von der Sicherheitsleistung
 
-<sup>1.</sup> Auf der Grundlage der Bewilligung erhält der Inhaber des Verfahrens von der Zollstelle der Sicherheitsleistung eine oder mehrere unter Verwendung des Formulars in Anhang C5 der Anlage III ausgestellte Gesamtsicherheitsbescheinigung oder eine oder mehrere nach dem Formular in Anhang C6 der Anlage III ausgestellte Bescheinigungen über die Befreiung von der Sicherheitsleistung, anhand deren der Inhaber des Verfahrens die Leistung einer Gesamtsicherheit oder die Befreiung von der Sicherheitsleistung gemäss Artikel 26 Absatz 1 Buchstabe b nachweisen kann.
+<sup>1.</sup> Auf der Grundlage der Bewilligung und auf Ersuchen des Inhabers des Verfahrens erhält dieser von der Zollstelle der Sicherheitsleistung eine oder mehrere unter Verwendung des Formulars in Anhang C5 der Anlage III ausgestellte Gesamtsicherheitsbescheinigung(en) oder eine oder mehrere nach dem Formular in Anhang C6 der Anlage III ausgestellte Bescheinigung(en) über die Befreiung von der Sicherheitsleistung, anhand deren der Inhaber des Verfahrens die Leistung einer Gesamtsicherheit oder die Befreiung von der Sicherheitsleistung gemäss Artikel 26 Absatz 1 Buchstabe b nachweisen kann.
 
 <sup>2.</sup> Die Geltungsdauer einer Bescheinigung ist auf zwei Jahre befristet. Sie kann jedoch von der Zollstelle der Sicherheitsleistung einmal um höchstens zwei Jahre verlängert werden.
 
@@ -1487,7 +1490,7 @@ Der zugelassene Versender gibt folgende Angaben in das elektronische Versandsyst
 
 <sup>3.</sup> Der zugelassene Versender darf erst dann ein Versandbegleitdokument ausdrucken, wenn die Abgangszollstelle ihm mitgeteilt hat, dass die Waren in das gemeinsame Versandverfahren übergeführt sind.
 
-Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 druckt der zugelassene Versender ein Versandbegleitdokument aus, sofern die Abgangszollstelle ihm mitgeteilt hat, dass die Waren in das gemeinsame Versandverfahren übergeführt sind.
+Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS darf der zugelassene Versender ein Versandbegleitdokument ausdrucken, sofern die Abgangszollstelle ihm mitgeteilt hat, dass die Waren in das gemeinsame Versandverfahren übergeführt sind.
 
 ### Kapitel V: Status eines zugelassenen Empfängers
 
@@ -1709,7 +1712,7 @@ Das Exemplar Nr. 2 des Frachtbriefs CIM ist ferner mit dem Sichtvermerk des Eise
 
 ###### Art. 108 Verwendung eines Manifests als Versandanmeldung für die Inanspruchnahme des papiergestützten gemeinsamen Versandverfahrens für auf dem Luftweg beförderte Waren
 
-<sup>1.</sup> Einer Luftverkehrsgesellschaft kann bewilligt werden, das Warenmanifest als Versandanmeldung zu verwenden, wenn es inhaltlich dem Vordruck in Anhang 9 Anlage 3 des am 7. Dezember 1944[^65] in Chicago geschlossenen Abkommens über die internationale Zivilluftfahrt entspricht.
+<sup>1.</sup> Einer Luftverkehrsgesellschaft kann bewilligt werden, das Warenmanifest als Versandanmeldung zu verwenden, wenn es inhaltlich dem Vordruck in Anhang 9 Anlage 3 des am 7. Dezember 1944[^66] in Chicago geschlossenen Abkommens über die internationale Zivilluftfahrt entspricht.
 
 <sup>2.</sup> In der Bewilligung gemäss Artikel 55 Absatz 1 Buchstabe e für die Inanspruchnahme des papiergestützten gemeinsamen Versandverfahrens für auf dem Luftweg beförderte Waren sind die Form des Manifests sowie die Abgangs- und Bestimmungsflughäfen für gemeinsame Versandvorgänge anzugeben. Die Luftverkehrsgesellschaft, der die Bewilligung gemäss Artikel 55 Absatz 1 Buchstabe e für dieses Verfahren erteilt wurde, übermittelt den zuständigen Zollbehörden jedes betroffenen Flughafens eine beglaubigte Kopie der Bewilligung.
 
@@ -1767,7 +1770,7 @@ Aufgehoben
 
 ###### Art. 111a Konsultation vor der Bewilligung zur Verwendung eines elektronischen Beförderungsdokuments als Versandanmeldung für den Luftverkehr
 
-<sup>1.</sup> Die für die Erteilung der Bewilligung zuständige Zollbehörde prüft, ob die in Artikel 57 Absatz 4 festgelegten Voraussetzungen für die Erteilung der Bewilligung zur Verwendung eines elektronischen Beförderungsdokuments als Versandanmeldung für den Luftverkehr gemäss Artikel 55 Absatz 1 Buchstabe h erfüllt sind und konsultiert die Zollbehörden am Abgangs- und am Bestimmungsflughafen.
+<sup>1.</sup> Die für die Erteilung der Bewilligung zuständige Zollbehörde prüft, ob die in Artikel Artikel 57 Absatz 5 festgelegten Voraussetzungen für die Erteilung der Bewilligung zur Verwendung eines elektronischen Beförderungsdokuments als Versandanmeldung für den Luftverkehr gemäss Artikel 55 Absatz 1 Buchstabe h erfüllt sind und konsultiert die Zollbehörden am Abgangs- und am Bestimmungsflughafen.
 
 Stellt die konsultierte Zollbehörde nach der in Unterabsatz 1 genannten Prüfung fest, dass der Antragsteller eine oder mehrere der Voraussetzungen und Kriterien für die Erteilung der Bewilligung nicht erfüllt, so wird das ordnungsgemäss dokumentierte und begründete Ergebnis der für die Erteilung der Bewilligung zuständigen Zollbehörde übermittelt.
 
@@ -1794,7 +1797,7 @@ Sollen Waren in das gemeinsame Versandverfahren übergeführt werden, so trägt 
 
 - a) «T1» – Waren ohne den zollrechtlichen Status von Unionswaren, die in das gemeinsame Versandverfahren übergeführt werden;
 - b) «T2» – Waren mit dem zollrechtlichen Status von Unionswaren, die in das gemeinsame Versandverfahren übergeführt werden;
-- c) «T2F» – Waren mit dem zollrechtlichen Status von Unionswaren, die zwischen einem Teil des Zollgebiets der Union, in dem die Bestimmungen der Richtlinie 2006/112/EG des Rates[^66] oder der Richtlinie 2008/118/EG des Rates[^67] keine Anwendung finden, und einem Land des gemeinsamen Versandverfahrens befördert werden;
+- c) «T2F» – Waren mit dem zollrechtlichen Status von Unionswaren, die zwischen einem Teil des Zollgebiets der Union, in dem die Bestimmungen der Richtlinie 2006/112/EG des Rates[^67] oder der Richtlinie 2008/118/EG des Rates[^68] keine Anwendung finden, und einem Land des gemeinsamen Versandverfahrens befördert werden;
 - d) «C» – Nicht in ein Versandverfahren übergeführte Unionswaren;
 - e) «TD» – Waren, die bereits in ein Versandverfahren übergeführt wurden;
 - f) «X» – Unionswaren, deren Ausfuhr beendet und deren Ausgang bestätigt wurde und die nicht in ein Versandverfahren übergeführt werden.
@@ -1969,13 +1972,13 @@ zu Anlage I
   Die für das Betriebskontinuitätsverfahren verwendete Versandanmeldung muss von allen an dem Versandvorgang beteiligten Parteien erkennbar sein, um Probleme bei der Durchgangszollstelle, der Bestimmungszollstelle und beim Eintreffen der Waren beim zugelassenen Empfänger zu vermeiden. Aus diesem Grund werden dafür nur die folgenden Unterlagen verwendet:
   - – das Einheitspapier oder
   - – das vom EDV-System des Wirtschaftsbeteiligten formlos auf Papier gedruckte Einheitspapier, wie in Anhang B6 der Anlage III vorgesehen, oder
-  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS das vom EDV-System des Wirtschaftsbeteiligten formlos auf Papier gedruckte Einheitspapier, wie in Anhang B6a der Anlage III vorgesehen, oder
+  - ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS das vom EDV-System des Wirtschaftsbeteiligten formlos auf Papier gedruckte Einheitspapier, wie in Anhang B6a der Anlage III vorgesehen, oder
   - – ein Versandbegleitdokument, erforderlichenfalls ergänzt durch die Liste der Warenpositionen;
-  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS ein Versandbegleitdokument, erforderlichenfalls ergänzt durch die Liste der Warenpositionen.
+  - ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS ein Versandbegleitdokument, erforderlichenfalls ergänzt durch die Liste der Warenpositionen.
 - 2.2 Die papiergestützte Versandanmeldung kann durch einen oder mehrere Ergänzungsformulare gemäss Anhang I Anlage 3 des am 20. Mai 1987 in Interlaken geschlossenen Übereinkommens über die Vereinfachung der Förmlichkeiten im Warenverkehr (im Folgenden «Übereinkommen über das Einheitspapier») ergänzt werden. Die Formulare sind Bestandteil der Anmeldung. Anstelle von Ergänzungsformularen können als beschreibender Teil einer schriftlichen Versandanmeldung Ladelisten gemäss Anhang B5 der Anlage III verwendet werden, die unter Verwendung des Formulars in Anhang B4 der Anlage III zu erstellen und Bestandteil der Anmeldung sind.
-- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS können anstelle von Ergänzungsformularen als beschreibender Teil einer schriftlichen Versandanmeldung Ladelisten gemäss Anhang B5a der Anlage III verwendet werden, die unter Verwendung des Formulars in Anhang B4a der Anlage III zu erstellen und Bestandteil der Anmeldung sind.
+- Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS können anstelle von Ergänzungsformularen als beschreibender Teil einer schriftlichen Versandanmeldung Ladelisten gemäss Anhang B5a der Anlage III verwendet werden, die unter Verwendung des Formulars in Anhang B4a der Anlage III zu erstellen und Bestandteil der Anmeldung sind.
 - 2.3 Für die Anwendung der Nummer 2.1 dieses Anhangs wird die Versandanmeldung gemäss Anhang B6 der Anlage III ausgefüllt.
-- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS wird für die Anwendung der Nummer 2.1 dieses Anhangs die Versandanmeldung gemäss Anhang B6a der Anlage III ausgefüllt.
+- Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS wird für die Anwendung der Nummer 2.1 dieses Anhangs die Versandanmeldung gemäss Anhang B6a der Anlage III ausgefüllt.
 
 ### Kapitel II: Durchführungsvorschriften
 
@@ -1983,7 +1986,7 @@ zu Anlage I
 - 3.1
   Die Vorschriften werden wie folgt umgesetzt:
   - – Die Versandanmeldung wird bei der Abgangszollstelle in den Exemplaren Nr. 1, 4 und 5 des Einheitspapiers gemäss dem Übereinkommen über das Einheitspapier oder in zwei Exemplaren des Versandbegleitdokuments, gegebenenfalls ergänzt durch die Liste der Warenpositionen, gemäss den Anhängen A3, A4, A5 und A6 der Anlage III abgegeben.
-  - Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS wird die Versandanmeldung bei der Abgangszollstelle in den Exemplaren Nr. 1, 4 und 5 des Einheitspapiers gemäss dem Übereinkommen über das Einheitspapier oder in zwei Exemplaren des Versandbegleitdokuments, gegebenenfalls ergänzt durch die Liste der Warenpositionen, gemäss den Anhängen A3a, A4a, A5a und A6a der Anlage III ausgefüllt und abgegeben.
+  - Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS wird die Versandanmeldung bei der Abgangszollstelle in den Exemplaren Nr. 1, 4 und 5 des Einheitspapiers gemäss dem Übereinkommen über das Einheitspapier oder in zwei Exemplaren des Versandbegleitdokuments, gegebenenfalls ergänzt durch die Liste der Warenpositionen, gemäss den Anhängen A3a, A4a, A5a und A6a der Anlage III ausgefüllt und abgegeben.
   - – Die Versandanmeldung wird in Feld C unter Verwendung eines Nummerierungssystem registriert, das sich von dem bei der Registrierung im elektronischen Versandsystem unterscheidet.
   - – Auf das Betriebskontinuitätsverfahren wird auf den Exemplaren der Versandanmeldung in Feld A des Einheitspapiers mit einem der Stempel unter Verwendung der Muster in Anhang B7 der Anlage III oder auf dem Versandbegleitdokument anstelle der MRN und des Strichcodes hingewiesen.
   - – Der zugelassene Versender erfüllt alle Bedingungen und Auflagen für die Eintragungen in die Anmeldung und die Verwendung des unter den Nummern 22 bis 25 dieses Anhangs genannten Sonderstempels unter Verwendung der Felder C und D.
@@ -2059,13 +2062,13 @@ zu Anlage I
 - 19.5 Jedes Land teilt der Europäischen Kommission die näheren Angaben zur Identifizierung der weiterhin gültigen Bescheinigungen mit, die noch nicht zurückgegeben oder als gestohlen, abhandengekommen oder gefälscht gemeldet worden sind. Die Kommission setzt die anderen Länder davon in Kenntnis.
 - 20. Besondere Ladelisten
 - 20.1 Die Zollbehörde kann Versandanmeldungen annehmen, denen Ladelisten beigefügt sind, die nicht alle in Anhang B5 der Anlage III aufgeführten Voraussetzungen erfüllen.
-- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS kann die Zollbehörde Versandanmeldungen annehmen, denen Ladelisten beigefügt sind, die nicht alle in Anhang B5a der Anlage III aufgeführten Voraussetzungen erfüllen.
+- Ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS kann die Zollbehörde Versandanmeldungen annehmen, denen Ladelisten beigefügt sind, die nicht alle in Anhang B5a der Anlage III aufgeführten Voraussetzungen erfüllen.
 -
   Solche Listen dürfen nur verwendet werden, wenn sie:
   - – von Unternehmen ausgestellt werden, deren Geschäftsunterlagen mit einem elektronischen Datenverarbeitungssystem erstellt werden;
   - – so gestaltet sind und ausgefüllt werden, dass sie ohne Schwierigkeiten von der Zollbehörde ausgewertet werden können;
   - – für jede Warenposition die Angaben gemäss Anhang B5 der Anlage III enthalten;
-  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS für jede Warenposition die Angaben gemäss Anhang B5a der Anlage III enthalten.
+  - ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS für jede Warenposition die Angaben gemäss Anhang B5a der Anlage III enthalten.
 - 20.2 Als Ladelisten nach Nummer 20.1 dieses Anhangs können auch zur Erfüllung der Versand- oder Ausfuhrförmlichkeiten verwendete Listen mit einer Beschreibung der Waren zugelassen werden, auch wenn diese Listen von Unternehmen ausgestellt werden, deren Geschäftsunterlagen nicht mit einem elektronischen Datenverarbeitungssystem erstellt werden.
 - 20.3 Verwendet ein Inhaber des Verfahrens, dessen Geschäftsunterlagen mit einem elektronischen Datenverarbeitungssystem erstellt werden, bereits besondere Ladelisten, kann er diese Listen auch für gemeinsame Versandverfahren verwenden, die nur eine Warenart betreffen, sofern das System des Inhabers des Verfahrens dies erforderlich macht.
 - 21. Verwendung besonderer Verschlüsse
@@ -5482,7 +5485,7 @@ Anlage IIIa
 
 # Versandanmeldungen, Versandbegleitdokumente und sonstige Papiere
 
-Diese Anlage gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.
+Diese Anlage gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission[^69] angegebenen Zeitpunkt der Anpassung des NCTS.
 
 ###### Art. 1
 
@@ -5595,31 +5598,31 @@ Anhang A1a zu Anlage IIIa
 
 # Gemeinsame Datenanforderungen für Versandanmeldungen
 
-Dieser Anhang gilt ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS, mit Ausnahme der Bestimmungen über Datenelemente, die sich auf ein elektronisches Beförderungsdokument als Versandanmeldung gemäss Artikel 55 Absatz 1 Buchstabe h der Anlage I beziehen, die spätestens ab dem 1. Mai 2018 gelten.
+Dieser Anhang gilt ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 oder in jeglicher späteren Aktualisierung dieses Beschlusses angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS, mit Ausnahme der Bestimmungen über Datenelemente, die sich auf ein elektronisches Beförderungsdokument als Versandanmeldung gemäss Artikel 55 Absatz 1 Buchstabe h der Anlage I beziehen, die spätestens ab dem 1. Mai 2018 gelten.
 
 ## Titel I: Datenanforderungen
 
-### Kapitel I: Einleitende Bemerkungen zur Tabelle mit den Datenanforderungen
+### Kapitel I Einleitende Bemerkungen zur Tabelle mit den Datenanforderungen
 
-(1) Die Datenelemente, Formate, Codes und gegebenenfalls die Struktur der Datenelemente in diesem Anhang gelten für Versandanmeldungen, die mit Mitteln der elektronischen Datenverarbeitung erstellt werden sowie für papiergestützte Anmeldungen.
+1. Die Datenelemente, Formate und Codes sowie gegebenenfalls die Struktur der Datenelemente im Sinne dieses Anhangs gelten für Versandanmeldungen, die mit Mitteln der elektronischen Datenverarbeitung erstellt werden, sowie für papiergestützte Anmeldungen.
 
-(2) Die Datenelemente, die für jedes Versandverfahren angegeben werden können, und die Formate der Datenelemente gehen aus der Tabelle mit den Datenanforderungen in Titel II hervor. Der Status der in der Tabelle mit den Datenanforderungen festgelegten Datenelemente wird durch die in Titel III näher erläuterten spezifischen Vorschriften zu den einzelnen Datenelementen nicht berührt.
+2. Die Datenelemente, die für jedes Versandverfahren angegeben werden können, und die Formate der Datenelemente gehen aus der Tabelle mit den Datenanforderungen in Titel II hervor. Der Status der in der Tabelle mit den Datenanforderungen festgelegten Datenelemente wird durch die in Titel III festgelegten spezifischen Vorschriften zu den einzelnen Datenelementen nicht berührt.
 
 Die Datenelemente sind in der Reihenfolge ihrer Datenelementnummer aufgeführt.
 
-(3) Die Zeichen «A», «B» oder «C» in der Tabelle in Titel II haben keinen Einfluss auf die Tatsache, dass bestimmte Daten nur erhoben werden, wenn die Umstände es erfordern. So wird beispielsweise das D.E. 18 09 057 000 Code der Kombinierten Nomenklatur (Status «A») nur erhoben, wenn dies in den Rechtsvorschriften der Vertragsparteien vorgesehen ist.
+3. Die Zeichen «A», «B» oder «C» in der Tabelle in Titel II haben keinen Einfluss auf die Tatsache, dass bestimmte Daten nur erhoben werden, wenn die Umstände es erfordern. So wird beispielsweise der Code D.E. 18 09 057 000 der Kombinierten Nomenklatur (Status «A») nur erhoben, wenn dies in den Rechtsvorschriften der Vertragsparteien vorgesehen ist.
 
 Sie können um Bedingungen oder Präzisierungen ergänzt werden, die in den nummerierten Anmerkungen zu den Datenanforderungen in Titel II Kapitel II und in den Anmerkungen in Titel III aufgelistet sind.
 
-(4) Ohne die Verpflichtungen zur Bereitstellung von Informationen gemäss diesem Anhang zu berühren und unbeschadet des Artikels 29 der Anlage I basiert der Inhalt der den Zollbehörden für eine bestimmte Anforderung übermittelten Daten auf den dem Wirtschaftsbeteiligten zum Zeitpunkt der Übermittlung an die Zollbehörden bekannten Informationen.
+4. Ohne die Verpflichtungen zur Bereitstellung von Informationen gemäss diesem Anhang zu berühren und unbeschadet des Artikels 29 der Anlage I basiert der Inhalt der den Zollbehörden für eine bestimmte Datenanforderung übermittelten Daten auf den dem Wirtschaftsbeteiligten zum Zeitpunkt der Übermittlung an die Zollbehörden bekannten Informationen.
 
-(5) Nehmen die Informationen in einer Versandanmeldung gemäss diesem Anhang die Form von Codes an, werden die Codeliste in Titel III oder, sofern vorgesehen, nationale Codes angewendet.
+5. Nehmen die Informationen in einer Versandanmeldung gemäss diesem Anhang die Form von Codes an, werden die Codeliste in Titel III oder, sofern vorgesehen, nationale Codes angewendet.
 
-(6) Die Länder können nationale Codes für die Datenelemente 12 01 000 000 Vorpapier (Unterelement 12 01 005 000 Masseinheit und Qualifikator), 12 02 000 000 Zusätzliche Informationen (Unterelement 12 02 008 000 Code), 12 03 000 000 Unterlage (Unterelemente 12 03 002 000 Art), 12 04 000 000 Sonstiger Verweis (Unterelement 12 04 002 000 Art), Bescheinigungen und Bewilligungen verwenden.
+6. Die Länder können nationale Codes für die Datenelemente verwenden: 12 01 000 000 Vorpapier (Unterelement 12 01 002 000 Art und Unterelement 12 01 005 000 Masseinheit und Qualifikator), 12 02 000 000 Zusätzliche Informationen (Unterelement 12 02 008 000 Code), 12 03 000 000 Unterlage (Unterelement 12 03 002 000 Art), 12 04 000 000 Zusätzliche Referenz (Unterelement 12 04 002 000 Art), Bescheinigungen und Bewilligungen.
 
 Mitgliedstaaten der Europäischen Union teilen der Kommission die Liste der für diese Datenelemente verwendeten nationalen Codes mit. Die Liste dieser Codes wird von der Kommission veröffentlicht.
 
-(7) Maximale Kardinalitäten für jedes Versandverfahren:
+7. Maximale Kardinalitäten für jedes Versandverfahren:
 
 D 1x
 
@@ -5629,47 +5632,44 @@ HC 999x (pro MC für den Versand)
 
 HI 9,999x (pro HC)
 
-(8) Es werden folgende Verweise auf Codelisten, die in internationalen Normen oder in den Rechtsakten der Vertragsparteien festgelegt sind, verwendet:
+8. Es werden folgende Verweise auf Codelisten, die in internationalen Normen oder in den Rechtsakten der Vertragsparteien festgelegt sind, verwendet:
 
 |  | Kurzbezeichnung | Quelle | Begriffsbestimmung |
 |---|---|---|---|
-| 1. | Code für die Art der Packstücke | UN/ECE-Empfehlung Nr. 21 | Code für die Arten der Packstücke gemäss der aktuellen Fassung des Anhangs IV der UN/ECE-Empfehlung Nr. 21 |
+| 1. | Code für die Art der Verpackung | UN/ECE-Empfehlung Nr. 21 | Code für die Arten der Verpackung gemäss der aktuellen Fassung des Anhangs IV der UN/ECE-Empfehlung Nr. 21 |
 | 2. | Währungscode | ISO 4217 | Dreistelliger alphabetischer Code gemäss der Internationalen Norm ISO 4217 |
-| 3. | Ländercode | ISO-Alpha-2-Ländercode (ISO 3166) | Im Zusammenhang mit Versandverfahren ist der ISO-Alpha-2-Ländercode (ISO 3166) zu verwenden; für Nordirland ist der Code «XI» zu verwenden |
+| 3. | Ländercode | ISO-Alpha-2-Ländercode (ISO 3166) | Im Zusammenhang mit Versandverfahren ist der ISO-Alpha-2-Ländercode (ISO 3166) zu verwenden; der Ländercode für Nordirland lautet «XI» |
 | 4. | UN/LOCODE | UN/ECE-Empfehlung Nr. 16 | UN/LOCODE gemäss der Definition in der UN/ECE-Empfehlung Nr. 16 |
 | 6. | Codes für Arten von Beförderungsmitteln | UN/ECE-Empfehlung Nr. 28 | Codes für Arten von Beförderungsmitteln gemäss der UN/ECE-Empfehlung Nr. 28 |
-| 9. | CUS-Nummern | ECICS<br> (Europäisches <br>Zollinventar chemischer Substanzen) | Hauptsächlich chemischen Stoffen und Zubereitungen im Rahmen des Europäischen Zollinventars chemischer Erzeugnisse (ECICS) zugewiesene Kennung (CUS – Customs Union and Statistics) |
+| 9. | CUS-Nummern | ECICS (Europäisches Zollinventar chemischer Substanzen) | Hauptsächlich chemischen Stoffen und Zubereitungen im Rahmen des Europäischen Zollinventars chemischer Erzeugnisse (ECICS) zugewiesene Kennung (CUS – Customs Union and Statistics) |
 
-(9) Die in Titel III angegebenen Codes, die in der TARIC-Datenbank enthalten sind, werden im Einvernehmen mit den Vertragsparteien festgelegt.
+9. Die in Titel III angegebenen Codes, die in der TARIC-Datenbank enthalten sind, werden im Einvernehmen mit den Vertragsparteien festgelegt.
 
 ### Kapitel II: Tabelle – Legende
 
 #### Abschnitt 1: Spaltenüberschriften
 
-| Spalten | Anmeldungen/Mitteilungen/<br>Nachweis des zollrechtlichen Status von Unionswaren | Rechtsgrundlage |
+| Spalten | Anmeldungen/Mitteilungen/Nachweis <br>des zollrechtlichen Status von Unionswaren | Rechtsgrundlage |
 |---|---|---|
 | D.E. Nr. | Laufende Nummer für das betreffende Datenelement |  |
-| Alte Feldnr. | Feldnummer in ANHANG B6 der Anlage III gemäss dem Beschluss Nr. 1/2008 des Gemischten Ausschusses EG-EFTA über ein gemeinsames Versandverfahren vom 16. Juni 2008 |  |
-| Datenelement/<br>Klassenbezeichnung | Bezeichnung des betreffenden Datenelements/der betreffenden Datenklasse |  |
-| Datenunterelement/<br>Bezeichnung der Datenunterklasse | Bezeichnung des betreffenden Datenunterelements/der betreffenden Datenunterklasse |  |
+| Alte Feldnr. | Feldnummer in Anhang B6 der Anlage III gemäss dem Beschluss Nr. 1/2008 des Gemischten Ausschusses EG‑EFTA über ein gemeinsames Versandverfahren vom 16. Juni 2008 |  |
+| Datenelement / Klassenbezeichnung | Bezeichnung des betreffenden Datenelements / der betreffenden Datenklasse |  |
+| Datenunterelement / Bezeichnung der Datenunterklasse | Bezeichnung des betreffenden Datenunterelements / der betreffenden Datenunterklasse |  |
 | Bezeichnung des Datenunterelements | Bezeichnung des betreffenden Datenunterelements |  |
 | D1 | Versandanmeldung | Artikel 25 und Artikel 26 der Anlage I |
-| D2 | Anmeldung zum Versandverfahren mit verringertem Datensatz — (Eisenbahn-, <br>Luft- und Seeverkehr) | Artikel 55 Absatz 1 Buchstabe i der Anlage I |
+| D2 | Anmeldung zum Versandverfahren mit verringertem Datensatz – (Eisenbahn-, Luft- und Seeverkehr) | Artikel 55 Absatz 1 Buchstabe i der Anlage I |
 | D3 | Versand – Verwendung eines elektronischen Beförderungspapiers als Zollanmeldung – (Beförderung im Luftverkehr) | Artikel 55 Absatz 1 Buchstabe h der Anlage I |
 | D4 | Gestellungsmitteilung in Bezug auf die vorab eingereichte Anmeldung zum Versandverfahren | Artikel 29*a* der Anlage I |
 | D | Die Kardinalität gibt an, wie oft das Datenelement auf Ebene der Kopfdaten innerhalb einer Versandanmeldung verwendet werden darf. |  |
-| MC | Die Kardinalität gibt an, wie oft das Datenelement auf Ebene der Sammelbeförderung (Master Consignment – MC) verwendet werden darf. |  |
-| HC | Die Kardinalität gibt an, wie oft das Datenelement auf Ebene der Einzelsendung (House Consignment – HC) verwendet werden darf. |  |
-| HI | Die Kardinalität gibt an, wie oft das Datenelement auf Ebene der Warenposition in der Einzelsendung (House Consignment Goods Item – HI) verwendet werden darf. |  |
 | Format | Datenart und Datenlänge |  |
-| Codes <br>in Titel III | Gibt an, ob ergänzende Anmerkungen zum Format und zu den Codes in Titel III verfügbar sind. |  |
+| Codes in Titel III | Gibt an, ob ergänzende Anmerkungen zum Format und zu den Codes in Titel III verfügbar sind. |  |
 
 #### Abschnitt 2: Spaltenüberschriften
 
 | Gruppe | Bezeichnung der Gruppe |
 |---|---|
 | Gruppe 11 | Informationsanzeige (einschliesslich Verfahrenscodes) |
-| Gruppe 12 | Informationsanzeige (einschliesslich Verfahrenscodes) |
+| Gruppe 12 | Bezugnahmen auf Nachrichten, Dokumente, Bescheinigungen, Bewilligungen |
 | Gruppe 13 | Beteiligte |
 | Gruppe 16 | Orte/Länder/Regionen |
 | Gruppe 17 | Zollstellen |
@@ -5683,25 +5683,30 @@ HI 9,999x (pro HC)
 |---|---|
 | A | Obligatorisch: von jedem Land verlangte Daten, unbeschadet der einleitenden Bemerkung 3. |
 | B | Fakultativ für die Länder: Es liegt im Ermessen der Länder, ob sie diese Angaben verlangen oder nicht. |
-| C | Fakultativ für Wirtschaftsbeteiligte: Diese Angaben können die Wirtschaftsbeteiligten von sich aus machen, dürfen von den Ländern jedoch nicht verlangt werden. Beschliesst ein Wirtschaftsteilnehmer, diese Angaben zu machen, müssen alle erforderlichen Unterelemente angegeben werden. Wird für ein Datenelement/eine Datenklasse «C» verwendet, so sind alle Datenunterelemente/Datenunterklassen, die zu diesem Datenelement/dieser Datenklasse gehören, obligatorisch, wenn der Anmelder beschliesst, diese Angaben zu machen, es sei denn, dies ist in Titel II Kapitel 1 anders angegeben. |
+| C | Fakultativ für Wirtschaftsbeteiligte: Diese Angaben können die Wirtschaftsbeteiligten von sich aus machen, dürfen von den Ländern jedoch nicht verlangt werden. Beschliesst ein Wirtschaftsteilnehmer, diese Angaben zu machen, müssen alle erforderlichen Unterelemente angegeben werden. Wird für ein Datenelement / eine Datenklasse «C» verwendet, so sind alle Datenunterelemente/Datenunterklassen, die zu diesem Datenelement / dieser Datenklasse gehören, obligatorisch, wenn der Anmelder beschliesst, diese Angaben zu machen, es sei denn, dies ist in Titel II Kapitel 1 anders angegeben. |
 | D | Auf Ebene der Kopfdaten der Versandanmeldung erforderliches Datenelement. Die Datenelemente auf der Ebene der Anmeldung enthalten Angaben, die für die gesamte Anmeldung gelten. |
-| MC | Auf Ebene der Sammelbeförderung erforderliches Datenelement. Die Datenelemente auf der Ebene der Sammelbeförderung enthalten Angaben, die für einen Beförderungsvertrag gelten, der von einem Beförderer und einer direkten Vertragspartei ausgestellt wurde. Diese Angaben auf Ebene der Kopfdaten gelten für jede Sammelsendungsposition bei den Anmeldungen und Mitteilungen, auf die in Titel II Kapitel I Bezug genommen wird. |
+| MC | Auf Ebene der Sammelsendung erforderliches Datenelement. Die Datenelemente auf der Ebene der Sammelsendung enthalten Angaben, die für einen Beförderungsvertrag gelten, der von einem Beförderer und einer direkten Vertragspartei ausgestellt wurde. Diese Angaben auf Ebene der Kopfdaten gelten für jede Sammelsendungsposition bei den Anmeldungen und Mitteilungen, auf die in Titel II Kapitel I Bezug genommen wird. |
 | HC | Auf Ebene der Einzelsendung erforderliches Datenelement. Die Datenelemente der Einzelsendungsebene enthalten Angaben, die für den untersten Beförderungsvertrag gelten, der von einem Spediteur, einem schiffs- oder luftfahrzeugbuchenden Verfrachter oder seinem Agenten oder einem Anbieter von Postdiensten ausgestellt wird. Diese Angaben auf Ebene der Kopfdaten gelten für jede Einzelsendungsposition bei den Anmeldungen und Mitteilungen, auf die Titel II Kapitel I Bezug genommen wird. |
-| HI | Auf Ebene der Warenposition in der Einzelsendung erforderliches Datenelement. Die Ebene der Warenposition in der Einzelsendung ist eine Unterebene zur Einzelsendungsebene. Die Datenelemente auf Ebene der Warenposition in der Einzelsendung enthalten Angaben, die aus unterschiedlichen Positionen in dem Beförderungspapier stammen, auf das in der aktuellen Einzelsendung Bezug genommen wird. Diese Positionsangaben gelten für Anmeldungen und Mitteilungen, auf die Titel II Kapitel I Bezug genommen wird. |
+| HI | Auf Ebene der Warenposition in der Einzelsendung erforderliches Datenelement. Die Ebene der Warenposition in der Einzelsendung ist eine Unterebene zur Einzelsendungsebene. Die Datenelemente auf Ebene der Warenposition in der Einzelsendung enthalten Angaben, die aus unterschiedlichen Positionen in dem Beförderungspapier stammen, auf das in der aktuellen Einzelsendung Bezug genommen wird. Diese Positionsangaben gelten für Anmeldungen und Mitteilungen, auf die in Titel II Kapitel I Bezug genommen wird. |
+| * | Anwendbar ab dem 21. Januar 2025 |
+| *** | Gilt ab dem 1. März 2027 |
+| ° | Ab dem 21. Januar 2025 nicht mehr anwendbar |
+| °°° | Ab dem 1. März 2027 nicht mehr anwendbar |
+| *^) | Die Kardinalität der Zahl der Verschlüsse ist in Bezug auf die Beförderungsausrüstung zu sehen, d. h. 1x pro Container. |
 
 #### Abschnitt 4: Zeichen in der Spalte «Format»
 
-Der Begriff «Art/Länge» in den Erläuterungen zu den Attributen beschreibt die Anforderungen an Datenart und Datenlänge. Die Codes für die Datentypen sind:
+Der Begriff «Art/Länge» in den Erläuterungen zu einem Attribut zeigt die Anforderungen für Datenart und Datenlänge an. Die Codes für die Datenarten sind:
 
 a alphabetisch
 
 n numerisch
 
-an alphanumerisch.
+an alphanumerisch
 
 Die auf den Code folgende Zahl zeigt die zulässige Datenlänge an. Hierfür gilt Folgendes:
 
-Die beiden fakultativen Punkte vor der Längenkennung zeigen an, dass die Daten keine festgelegte, jedoch höchstens die in der Längenkennung angegebene Anzahl Ziffern haben. Ein Komma in der Längenkennung bedeutet, dass das Attribut Dezimalstellen enthalten kann, wobei die Ziffer vor dem Komma die Gesamtlänge des Attributs und die Ziffer nach dem Komma die Höchstzahl der Ziffern nach dem Dezimalzeichen anzeigt.
+Die beiden fakultativen Punkte vor der Längenkennung zeigen an, dass die Daten keine festgelegte Länge, jedoch höchstens die in der Längenkennung angegebene Anzahl Zeichen haben. Ein Komma in der Längenkennung bedeutet, dass das Attribut Dezimalstellen enthalten kann, wobei die Ziffer vor dem Komma die Gesamtlänge des Attributs und die Ziffer nach dem Komma die Höchstzahl der Ziffern nach dem Dezimalzeichen anzeigt.
 
 Beispiele für Feldlängen und Formate:
 
@@ -5711,364 +5716,377 @@ n2 2 numerische Zeichen, festgelegte Länge
 
 an3 3 alphanumerische Zeichen, festgelegte Länge
 
-a..4 bis zu 4 Buchstaben des Alphabets
+a..4 bis zu 4 Buchstaben
 
-n..5 bis zu 5 numerische Zeichen
+n..5 bis zu 5 Ziffern
 
 an..6 bis zu 6 alphanumerische Zeichen
 
-n..7,2 bis zu 7 numerische Zeichen, einschliesslich höchstens 2 Dezimalstellen, <br>ein Trennzeichen mit nicht festgelegter Position
+n..7,2 bis zu 7 numerische Zeichen, einschliesslich höchstens 2 Dezimalstellen, ein Trennzeichen mit nicht festgelegter Position
 
 ## Titel II: Tabelle der gemeinsamen Datenanforderungen für Versandanmeldungen
 
 ### Kapitel I: Tabelle
 
-| D.E. Nr. | Alte Feldnr. | Bezeichnung des Datenelements/<br>der Datenklasse | Bezeichnung des Datenunterelements/der Datenunterklasse | Bezeichnung des Datenunterelements | Anmeldung |  |  |  | Kardinalität |  |  |  | Format | Codes in Titel III |
+| D.E. Nr. | Alte Feldnr. | Bezeichnung des Datenelements / <br>der Datenklasse | Bezeichnung des Datenunterelements / <br>der Datenunterklasse | Bezeichnung <br>des Datenunterelements | Anmeldung | Kardinalität | Format | Codes in Titel III |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  | D1 | D2 | D3 | D4 | D | MC | HC | HI |  |  |
-| Gruppe 11 — Informationsanzeige (einschliesslich Verfahrenscodes) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11 01 000 000 | 1 | Art der Anmeldung |  |  | A | A | A |  | 1x |  |  | 1x | an..5 | Ja |
-|  |  |  |  |  | D <br>HI | D <br>HI | D <br>HI |  |  |  |  |  |  |  |
-| 11 02 000 000 | Neu | Zusätzliche Art der Anmeldung |  |  | A | A | A |  | 1x |  |  |  | a1 | Ja |
+| Gruppe 11 – Informationsanzeige (einschliesslich Verfahrenscodes) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11 01 000 000 | 1 | Art der Anmeldung |  |  | A | A | A |  | 1x |  |  | 1x | an..5 | J |
+|  |  |  |  |  | D<br>HI | D<br>HI | D<br>HI |  |  |  |  |  |  |  |
+| 11 02 000 000 | Neu | Zusätzliche Art der Anmeldung |  |  | A | A | A |  | 1x |  |  |  | a1 | J |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 11 03 000 000 | 32 | Positionsnummer |  |  | A | A |  |  |  |  |  | 1x | n..5 | Nein |
+| 11 03 000 000 | 32 | Positionsnummer |  |  | A | A |  |  |  |  |  | 1x | n..5 | N |
 |  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
-| 11 07 000 000 | Neu | Sicherheit |  |  | A | A |  |  | 1x |  |  |  | n1 | Ja |
+| 11 07 000 000 | Neu | Sicherheit |  |  | A | A |  |  | 1x |  |  |  | n1 | J |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 11 08 000 000 | Neu | Indikator für einen verringerten Datensatz |  |  | A | A |  |  | 1x |  |  |  | n1 | Ja |
-|  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| Gruppe 12 — Bezugnahmen auf Nachrichten, Dokumente, Bescheinigungen, Bewilligungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12 01 000 000 | 40 | Vorpapier |  |  | A | A | A |  |  | 9,999x | 99x | 99x |  | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 01 001 000 |  |  | Referenznummer |  | A | A | A |  |  | 1x | 1x | 1x | an..70 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 01 002 000 |  |  | Art |  | A | A | A |  |  | 1x | 1x | 1x | an4 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 01 003 000 |  |  | Art der Packstücke |  | A | A | A |  |  |  |  | 1x | an..2 | Ja |
+| 11 08 000 000 | Neu | Indikator für einen verringerten Datensatz |  |  | A | A |  | A | 1x |  |  |  | n1 | J |
+|  |  |  |  |  | D | D |  | D |  |  |  |  |  |  |
+| 11 11 000 000 | Neu | Positionsnummer gemäss Anmeldung |  |  | A | A |  | A |  |  |  | 1x | n.5 | N |
+|  |  |  |  |  | HI | HI |  | HI |  |  |  |  |  |  |
+| Gruppe 12 – Bezugnahmen auf Nachrichten, Dokumente, Bescheinigungen, Bewilligungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 12 01 000 000 | 40 | Vorpapier |  |  | A | A | A |  |  | 9,999x | 99x | 99x |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 01 001 000 |  |  | Referenznummer |  | A | A | A |  |  | 1x | 1x | 1x | an..70 | J |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 01 002 000 |  |  | Art |  | A | A | A |  |  | 1x | 1x | 1x | an4 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 01 003 000 |  |  | Art der Verpackung |  | A | A | A |  |  |  |  | 1x | an..2 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 004 000 |  |  | Anzahl der Packstücke |  | A | A | A |  |  |  |  | 1x | n..8 | Nein |
+| 12 01 004 000 |  |  | Anzahl der Packstücke |  | A | A | A |  |  |  |  | 1x | n..8 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 005 000 |  |  | Masseinheit und Qualifikator |  | A | A | A |  |  |  |  | 1x | an..4 | Ja |
+| 12 01 005 000 |  |  | Masseinheit und Qualifikator |  | A | A | A |  |  |  |  | 1x | an..4 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 006 000 |  |  | Menge |  | A | A | A |  |  |  |  | 1x | n..16,6 | Nein |
+| 12 01 006 000 |  |  | Menge |  | A | A | A |  |  |  |  | 1x | n..16,6 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 007 000 |  |  | Positionsnummer |  | A | A | A |  |  |  |  | 1x | n..5 | Nein |
+| 12 01 007 000 |  |  | Positionskennung°°° Positionsnummer*** |  | A | A | A |  |  |  |  | 1x | n..5 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 079 000 |  |  | Zusätzliche Angaben |  | C | C |  |  |  | 1x | 1x | 1x | an..35 | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |  |
-| 12 02 000 000 | 44 | Zusätzliche Informationen |  |  | C | C | C |  |  | 99x |  | 99x |  | Nein |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 02 008 000 |  |  | Code |  | A | A | A |  |  | 1x |  | 1x | an5 | Ja |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 02 009 000 |  |  | Text |  | A | A | A |  |  | 1x |  | 1x | an..512 | Nein |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 03 000 000 | 44 | Unterlage |  |  | A | A | A |  |  | 99x |  | 99x |  | Nein |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 03 001 000 |  |  | Referenznummer |  | A | A | A |  |  | 1x |  | 1x | an..70 | Nein |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 03 002 000 |  |  | Art |  | A | A | A |  |  | 1x |  | 1x | an4 | Ja |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 03 013 000 |  |  | Zeilen-/Positionsnummer im Dokument |  | C | C | C |  |  | 1x |  | 1x | n..5 | Nein |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 03 079 000 |  |  | Zusätzliche Angaben |  | C |  |  |  |  | 1x |  | 1x | an..35 | Nein |
-|  |  |  |  |  | MC <br>HI |  |  |  |  |  |  |  |  |  |
-| 12 04 000 000 | 44<br>Neu | Sonstiger Verweis |  |  | A | A | A |  |  | 99x | 99x | 99x |  | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 04 001 000 |  |  | Referenznummer |  | C | C | C |  |  | 1x | 1x | 1x | an..70 | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 04 002 000 |  |  | Art |  | A | A | A |  |  | 1x | 1x | 1x | an4 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 05 000 000 | 44<br>Neu | Beförderungspapier |  |  | A <br>[8] | A <br>[8] | A <br>[8] |  |  | 99x | 99x |  |  | Nein |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 12 05 001 000 |  |  | Referenznummer |  | A | A | A |  |  | 1x | 1x |  | an..70 | Nein |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 12 05 002 000 |  |  | Art |  | A | A | A |  |  | 1x | 1x |  | an4 | Ja |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 12 08 000 000 |  | Referenznummer/UCR |  |  | C | C | C |  |  | 1x | 1x | 1x | an..35 | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 09 000 000 | Neu | LRN |  |  | A | A | A | A | 1x |  |  |  | an..22 | Nein |
+| 12 01 079 000 |  |  | Zusätzliche Angaben |  | C | C |  |  |  | 1x | 1x | 1x | an..35 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |  |
+| 12 02 000 000 | 44 | Zusätzliche Informationen |  |  | C | C | C |  |  | 99x |  | 99x |  | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 02 008 000 |  |  | Code |  | A | A | A |  |  | 1x |  | 1x | an5 | J |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 02 009 000 |  |  | Text |  | A | A | A |  |  | 1x |  | 1x | an..512 | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 03 000 000 | 44 | Unterlage |  |  | A | A | A |  |  | 99x |  | 99x |  | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 03 001 000 |  |  | Referenznummer |  | A | A | A |  |  | 1x |  | 1x | an..70 | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 03 002 000 |  |  | Art |  | A | A | A |  |  | 1x |  | 1x | an4 | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 03 013 000 |  |  | Zeilen-/Positionsnummer im Dokument |  | C | C | C |  |  | 1x |  | 1x | n..5 | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 03 079 000 |  |  | Zusätzliche Angaben |  | C |  |  |  |  | 1x |  | 1x | an..35 | N |
+|  |  |  |  |  | MC<br>HI |  |  |  |  |  |  |  |  |  |
+| 12 04 000 000 | 44 <br>Neu | Zusätzliche Referenz |  |  | A | A | A |  |  | 99x | 99x | 99x |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 04 001 000 |  |  | Referenznummer |  | C | C | C |  |  | 1x | 1x | 1x | an..70 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 04 002 000 |  |  | Art |  | A | A | A |  |  | 1x | 1x | 1x | an4 | J |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 05 000 000 | 44 <br>Neu | Beförderungspapier |  |  | A<br>[8] | A<br>[8] | A<br>[8] |  |  | 99x | 99x |  |  | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |  |
+| 12 05 001 000 |  |  | Referenznummer |  | A | A | A |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |  |
+| 12 05 002 000 |  |  | Art |  | A | A | A |  |  | 1x | 1x |  | an4 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |  |
+| 12 08 000 000 |  | Referenznummer/UCR |  |  | C | C | C |  |  | 1x | 1x | 1x | an..35 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 09 000 000 | Neu | LRN |  |  | A | A | A | A | 1x |  |  |  | an..22 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 12 12 000 000 | 44<br>Neu | Bewilligung |  |  | A <br>[60] | A <br>[60] | A <br>[60] |  | 9x |  |  |  |  | Nein |
+| 12 12 000 000 | 44<br>Neu | Bewilligung |  |  | A<br>[60] | A<br>[60] | A<br>[60] |  | 9x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 12 12 001 000 |  |  | Referenznummer |  | A <br>[60] | A <br>[60] | A <br>[60] |  | 1x |  |  |  | an..35 | Nein |
+| 12 12 001 000 |  |  | Referenznummer |  | A | A | A |  | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 12 12 002 000 |  |  | Art |  | A | A | A |  | 1x |  |  |  | an..4 | Ja |
+| 12 12 002 000 |  |  | Art |  | A | A | A |  | 1x |  |  |  | an..4 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| Gruppe 13 — Beteiligte |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 13 02 000 000 | 2 | Versender |  |  | C |  |  |  |  | 1x | 1x |  |  | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 016 000 |  |  | Name |  | A <br>[6] |  |  |  |  | 1x | 1x |  | an..70 | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 017 000 | 2 (Nr.) |  | Kennnummer |  | A |  |  |  |  | 1x | 1x |  | an..17 | Ja |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 000 |  |  | Anschrift |  | A <br>[6] |  |  |  |  | 1x | 1x |  |  | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 019 |  |  |  | Strasse und Hausnummer | A |  |  |  |  | 1x | 1x |  | an..70 | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 020 |  |  |  | Land | A |  |  |  |  | 1x | 1x |  | a2 | Ja |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 021 |  |  |  | Postleitzahl | A |  |  |  |  | 1x | 1x |  | an..17 | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 022 |  |  |  | Ort | A |  |  |  |  | 1x | 1x |  | an..35 | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 074 000 |  |  | Kontaktperson |  | C |  |  |  |  | 9x | 9x |  |  | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 074 016 |  |  |  | Name | A |  |  |  |  | 1x | 1x |  | an..70 | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 074 075 |  |  |  | Telefonnummer | A |  |  |  |  | 1x | 1x |  | an..35 | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 074 076 |  |  |  | E-Mail-<br>Adresse | A |  |  |  |  | 1x | 1x |  | an..256 | Nein |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 03 000 000 | 8 | Empfänger |  |  | A | A | A |  |  | 1x | 1x | 1x |  | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 016 000 |  |  | Name |  | A <br>[6] | A <br>[6] | A <br>[6] |  |  | 1x | 1x | 1x | an..70 | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 017 000 | 8 (Nr.) |  | Kennnummer |  | A <br>[8] | A <br>[8] | A <br>[8] |  |  | 1x | 1x | 1x | an..17 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 018 000 |  |  | Anschrift |  | A <br>[6] | A <br>[6] | A <br>[6] |  |  | 1x | 1x | 1x |  | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 018 019 |  |  |  | Strasse und Hausnummer | A | A | A |  |  | 1x | 1x | 1x | an..70 | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 018 020 |  |  |  | Land | A | A | A |  |  | 1x | 1x | 1x | a2 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 018 021 |  |  |  | Postleitzahl | A | A | A |  |  | 1x | 1x | 1x | an..17 | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 018 022 |  |  |  | Ort | A | A | A |  |  | 1x | 1x | 1x | an..35 | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 06 000 000 | 14 | Vertreter |  |  | A | A | A | A | 1x |  |  |  |  | Nein |
+| Gruppe 13 – Beteiligte |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 13 02 000 000 | 2 | Versender |  |  | C |  |  |  |  | 1x | 1x |  |  | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 016 000 |  |  | Name |  | A<br>[6] |  |  |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 017 000 | 2 (Nr.) |  | Identifikationsnummer |  | A |  |  |  |  | 1x | 1x |  | an..17 | J |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 000 |  |  | Anschrift |  | A<br>[6] |  |  |  |  | 1x | 1x |  |  | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 019 |  |  |  | Strasse und Hausnummer | A |  |  |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 020 |  |  |  | Land | A |  |  |  |  | 1x | 1x |  | a2 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 021 |  |  |  | Postleitzahl | A |  |  |  |  | 1x | 1x |  | an..17 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 022 |  |  |  | Ort | A |  |  |  |  | 1x | 1x |  | an..35 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 074 000 |  |  | Kontaktperson |  | C |  |  |  |  | 9x | 9x |  |  | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 074 016 |  |  |  | Name | A |  |  |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 074 075 |  |  |  | Telefonnummer | A |  |  |  |  | 1x | 1x |  | an..35 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 074 076 |  |  |  | E‑Mail-Adresse | C |  |  |  |  | 1x | 1x |  | an..256 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 03 000 000 | 8 | Empfänger |  |  | A | A | A |  | 1x | 1x | 1x |  |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 016 000 |  |  | Name |  | A<br>[6] | A<br>[6] | A<br>[6] |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 017 000 | 8 (Nr.) |  | Identifikationsnummer |  | A<br>[8] | A<br>[8] | A<br>[8] |  |  | 1x | 1x |  | an..17 | J |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 018 000 |  |  | Anschrift |  | A<br>[6] | A<br>[6] | A<br>[6] |  |  | 1x | 1x |  |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 018 019 |  |  |  | Strasse und Hausnummer | A | A | A |  |  | 1x | 1x | 1x | an..70 | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 018 020 |  |  |  | Land | A | A | A |  |  | 1x | 1x | 1x | a2 | J |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 018 021 |  |  |  | Postleitzahl | A | A | A |  |  | 1x | 1x | 1x | an..17 | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 018 022 |  |  |  | Ort | A | A | A |  |  | 1x | 1x | 1x | an..35 | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 06 000 000 | 14 | Vertreter |  |  | A | A | A | A | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 017 000 | 4 (Nr.) |  | Kennnummer |  | A | A | A | A | 1x |  |  |  | an..17 | Ja |
+| 13 06 017 000 | 4 (Nr.) |  | Identifikationsnummer |  | A | A | A | A | 1x |  |  |  | an..17 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 030 000 | 14 |  | Status |  | A | A | A | A | 1x |  |  |  | n1 | Ja |
+| 13 06 030 000 | 14 |  | Status |  | A | A | A | A | 1x |  |  |  | n1 | J |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 074 000 |  |  | Kontaktperson |  | C | C | C | C | 9x |  |  |  |  | Nein |
+| 13 06 074 000 |  |  | Kontaktperson |  | C | C | C | C | 9x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 074 016 |  |  |  | Name | A | A | A | A | 1x |  |  |  | an..70 | Nein |
+| 13 06 074 016 |  |  |  | Name | A | A | A | A | 1x |  |  |  | an..70 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 074 075 |  |  |  | Telefonnummer | A | A | A | A | 1x |  |  |  | an..35 | Nein |
+| 13 06 074 075 |  |  |  | Telefonnummer | A | A | A | A | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 074 076 |  |  |  | E-Mail-<br>Adresse | A | A | A | A | 1x |  |  |  | an..256 | Nein |
+| 13 06 074 076 |  |  |  | E‑Mail-Adresse | C | C | C | C | 1x |  |  |  | an..256 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 07 000 000 | 50 | Inhaber des Versandverfahrens |  |  | A | A | A | A | 1x |  |  |  |  | Nein |
+| 13 07 000 000 | 50 | Inhaber des Versandverfahrens |  |  | A | A | A | A | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 07 016 000 |  |  | Name |  | A <br>[6] | A <br>[6] | A <br>[6] |  | 1x |  |  |  | an..70 | Nein |
+| 13 07 016 000 |  |  | Name |  | A<br>[6]<br>[7] | A<br>[6]<br>[7] | A<br>[6]<br>[7] |  | 1x |  |  |  | an..70 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 017 000 | 50 (Nr.) |  | Kennnummer |  | A | A | A | A | 1x |  |  |  | an..17 | Ja |
+| 13 07 017 000 | 50 (Nr.) |  | Identifikationsnummer |  | A | A | A | A | 1x |  |  |  | an..17 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 07 018 000 |  |  | Anschrift |  | A <br>[6] | A <br>[6] | A <br>[6] |  | 1x |  |  |  |  | Nein |
+| 13 07 018 000 |  |  | Anschrift |  | A<br>[6]<br>[7] | A<br>[6]<br>[7] | A<br>[6]<br>[7] |  | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 018 019 |  |  |  | Strasse und Hausnummer | A | A | A |  | 1x |  |  |  | an..70 | Nein |
+| 13 07 018 019 |  |  |  | Strasse und Hausnummer | A | A | A |  | 1x |  |  |  | an..70 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 018 020 |  |  |  | Land | A | A | A |  | 1x |  |  |  | a2 | Ja |
+| 13 07 018 020 |  |  |  | Land | A | A | A |  | 1x |  |  |  | a2 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 018 021 |  |  |  | Postleitzahl | A | A | A |  | 1x |  |  |  | an..17 | Nein |
+| 13 07 018 021 |  |  |  | Postleitzahl | A | A | A |  | 1x |  |  |  | an..17 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 018 022 |  |  |  | Ort | A | A | A |  | 1x |  |  |  | an..35 | Nein |
+| 13 07 018 022 |  |  |  | Ort | A | A | A |  | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 074 000 |  |  | Kontaktperson |  | C | C | C |  | 1x |  |  |  |  | Nein |
+| 13 07 074 000 |  |  | Kontaktperson |  | C | C | C |  | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 074 016 |  |  |  | Name | A | A | A |  | 1x |  |  |  | an..70 | Nein |
+| 13 07 074 016 |  |  |  | Name | A | A | A |  | 1x |  |  |  | an..70 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 074 075 |  |  |  | Telefonnummer | A | A | A |  | 1x |  |  |  | an..35 | Nein |
+| 13 07 074 075 |  |  |  | Telefonnummer | A | A | A |  | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 074 076 |  |  |  | E-Mail-<br>Adresse | A | A | A |  | 1x |  |  |  | an..256 | Nein |
+| 13 07 074 076 |  |  |  | E‑Mail-Adresse | C | C | C |  | 1x |  |  |  | an..256 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 14 000 000 | 44 | Zusätzlicher Wirtschaftsbeteiligter in der Lieferkette |  |  | C | C | C |  |  | 99x | 99x | 99x |  | Nein |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 14 017 000 |  |  | Kennnummer |  | A | A | A |  |  | 1x | 1x | 1x | an..17 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 14 031 000 |  |  | Funktion |  | A | A | A |  |  | 1x | 1x | 1x | a..3 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| Gruppe 16 — Orte/Länder/Regionen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 16 03 000 000 | 17a | Bestimmungsland |  |  | A | A | A |  |  | 1x | 1x | 1x | a2 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 16 06 000 000 | 15 | Versendungsland |  |  | A | C |  |  |  | 1x | 1x | 1x | a2 | Ja |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |  |
-| 16 12 000 000 | Neu | Von der Sendung zu durchquerendes Land |  |  | A | A |  |  |  | 99x |  |  |  | Nein |
+| 13 14 000 000 | 44 | Zusätzlicher Wirtschaftsbeteiligter in der Lieferkette |  |  | C | C | C |  |  | 99x | 99x | 99x |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 13 14 017 000 |  |  | Identifikationsnummer |  | A | A | A |  |  | 1x | 1x | 1x | an..17 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 13 14 031 000 |  |  | Funktion |  | A | A | A |  |  | 1x | 1x | 1x | a..3 | J |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| Gruppe 15 – Daten/Fristen/Zeiträume |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15 11 000 000 | Neu | Datum der Frist |  |  | A<br>[82] | A<br>[82] |  | A<br>[82] | 1x |  |  |  | an..19 | N |
+|  |  |  |  |  | D | D |  | D |  |  |  |  |  |  |
+| Gruppe 16 – Orte/Länder/Regionen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 16 03 000 000 | 17a | Bestimmungsland |  |  | A | A | A |  |  | 1x | 1x* | 1x | a2 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 16 06 000 000 | 15 | Versendungsland |  |  | A | C |  |  |  | 1x | 1x | 1x | a2 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |  |
+| 16 12 000 000 | Neu | Von der Sendung zu durchquerendes Land |  |  | A | A |  |  |  | 99x |  |  |  | N |
 |  |  |  |  |  | MC | MC |  |  |  |  |  |  |  |  |
-| 16 12 020 000 |  |  | Land |  | A | A |  |  |  | 1x |  |  | a2 | Ja |
+| 16 12 020 000 |  |  | Land |  | A | A |  |  |  | 1x |  |  | a2 | J |
 |  |  |  |  |  | MC | MC |  |  |  |  |  |  |  |  |
-| 16 13 000 000 | 27 | Ladeort |  |  | B <br>[61] | B <br> | B <br> | B <br> |  | 1x |  |  |  | Nein |
+| 16 13 000 000 | 27 | Ladeort |  |  | A<br>[61] | A<br>[61] | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 13 020 000 |  |  | Land |  | A | A | A | A |  | 1x |  |  | a2 | Ja |
+| 16 13 020 000 |  |  | Land |  | A | A | A | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 13 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | Ja |
+| 16 13 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 13 037 000 |  |  | Ort |  | A | A | A | A |  | 1x |  |  | an..35 | Nein |
+| 16 13 037 000 |  |  | Ort |  | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 000 000 | 30 | Warenort |  |  | A <br>[75] | A <br>[75] | A <br>[75] | A <br>[75] |  | 1x |  |  |  | Nein |
+| 16 15 000 000 | 30 | Warenort |  |  | A<br>[61]<br>[75] | A<br>[61]<br>[75] | A<br>[61]<br>[75] | A<br>[61]<br>[75] |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | Ja |
+| 16 15 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 045 000 |  |  | Art des Ortes |  | A | A | A | A |  | 1x |  |  | a1 | Ja |
+| 16 15 045 000 |  |  | Art des Ortes |  | A | A | A | A |  | 1x |  |  | a1 | J |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 046 000 |  |  | Qualifikator der Identifizierung |  | A | A | A | A |  | 1x |  |  | a1 | Ja |
+| 16 15 046 000 |  |  | Qualifikator der Ortsbestimmung |  | A | A | A | A |  | 1x |  |  | a1 | J |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 047 000 |  |  | Zollstelle |  | A | A | A | A |  | 1x |  |  |  | Nein |
+| 16 15 047 000 |  |  | Zollstelle |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 047 001 |  |  |  | Referenznummer | A | A | A | A |  | 1x |  |  | an8 | Ja |
+| 16 15 047 001 |  |  |  | Referenznummer | A | A | A | A |  | 1x |  |  | an8 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 048 000 |  |  | GNSS |  | A | A | A | A |  | 1x |  |  |  | Nein |
+| 16 15 048 000 |  |  | GNSS |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 048 049 |  |  |  | Breitengrad | A | A | A | A |  | 1x |  |  | an..17 | Nein |
+| 16 15 048 049 |  |  |  | Breitengrad | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 048 050 |  |  |  | Längengrad | A | A | A | A |  | 1x |  |  | an..17 | Nein |
+| 16 15 048 050 |  |  |  | Längengrad | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 051 000 |  |  | Wirtschaftsbeteiligter |  | A | A | A | A |  | 1x |  |  |  | Nein |
+| 16 15 051 000 |  |  | Wirtschaftsbeteiligter |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 051 017 |  |  |  | Kennnummer | A | A | A | A |  | 1x |  |  | an..17 | Ja |
+| 16 15 051 017 |  |  |  | Identifikationsnummer | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 052 000 |  |  | Bewilligungsnummer |  | A | A | A | A |  | 1x |  |  | an..35 | Nein |
+| 16 15 052 000 |  |  | Bewilligungsnummer |  | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 053 000 |  |  | Zusätzliche Kennung |  | A | A | A | A |  | 1x |  |  | an..4 | Nein |
+| 16 15 053 000 |  |  | Zusätzliche Kennung |  | A | A | A | A |  | 1x |  |  | an..4°°°<br>an..8*** | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 018 000 |  |  | Anschrift |  | A | A | A | A |  | 1x |  |  |  | Nein |
+| 16 15 018 000 |  |  | Anschrift |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 018 019 |  |  |  | Strasse und Hausnummer | A | A | A | A |  | 1x |  |  | an..70 | Nein |
+| 16 15 018 019 |  |  |  | Strasse und Hausnummer | A | A | A | A |  | 1x |  |  | an..70 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 018 020 |  |  |  | Land | A | A | A | A |  | 1x |  |  | a2 | Ja |
+| 16 15 018 020 |  |  |  | Land | A | A | A | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 018 021 |  |  |  | Postleitzahl | A | A | A | A |  | 1x |  |  | an..17 | Nein |
+| 16 15 018 021 |  |  |  | Postleitzahl | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 018 022 |  |  |  | Ort | A | A | A | A |  | 1x |  |  | an..35 | Nein |
+| 16 15 018 022 |  |  |  | Ort | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 081 000 |  |  | PLZ-Adresse |  | A | A | A | A |  | 1x |  |  |  | Nein |
+| 16 15 081 000 |  |  | PLZ-Adresse |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 081 020 |  |  |  | Land | A | A | A | A |  | 1x |  |  | a2 | Ja |
+| 16 15 081 020 |  |  |  | Land | A | A | A | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 081 021 |  |  |  | Postleitzahl | A | A | A | A |  | 1x |  |  | an..17 | Nein |
+| 16 15 081 021 |  |  |  | Postleitzahl | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 081 025 |  |  |  | Hausnummer | A | A | A | A |  | 1x |  |  | an..35 | Nein |
+| 16 15 081 025 |  |  |  | Hausnummer | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 074 000 |  |  | Kontaktperson |  | C | C | C | C |  | 9x |  |  |  | Nein |
+| 16 15 074 000 |  |  | Kontaktperson |  | C | C | C | C |  | 9x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 074 016 |  |  |  | Name | A | A | A | A |  | 1x |  |  | an..70 | Nein |
+| 16 15 074 016 |  |  |  | Name | A | A | A | A |  | 1x |  |  | an..70 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 074 075 |  |  |  | Telefonnummer | A | A | A | A |  | 1x |  |  | an..35 | Nein |
+| 16 15 074 075 |  |  |  | Telefonnummer | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 074 076 |  |  |  | E-Mail-<br>Adresse | A | A | A | A |  | 1x |  |  | an..256 | Nein |
+| 16 15 074 076 |  |  |  | E‑Mail-Adresse | C | C | C | C |  | 1x |  |  | an..256 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 17 000 000 | Neu | Vorgeschriebene Beförderungsroute |  |  | A | A |  |  | 1x |  |  |  | n1 | Ja |
+| 16 17 000 000 | Neu | Vorgeschriebene Beförderungsstrecke*** |  |  | A | A |  |  | 1x |  |  |  | n1 | J |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| Gruppe 17 — Zollstellen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 17 03 000 000 | NEU | Abgangszollstelle |  |  | A | A | A | A | 1x |  |  |  |  | Nein |
+| Gruppe 17 – Zollstellen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 17 03 000 000 | Neu | Abgangszollstelle |  |  | A | A | A | A | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 17 03 001 000 |  |  | Referenznummer |  | A | A | A | A | 1x |  |  |  | an8 | Ja |
+| 17 03 001 000 |  |  | Referenznummer |  | A | A | A | A | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 17 04 000 000 | 51 | Durchgangszollstelle |  |  | A | A |  |  | 9x |  |  |  |  | Nein |
+| 17 04 000 000 | 51 | Durchgangszollstelle |  |  | A | A |  |  | 9x |  |  |  |  | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 17 04 001 000 |  |  | Referenznummer |  | A | A |  |  | 1x |  |  |  | an8 | Ja |
+| 17 04 001 000 |  |  | Referenznummer |  | A | A |  |  | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 17 05 000 000 | 53 | Bestimmungszollstelle |  |  | A | A | A |  | 1x |  |  |  |  | Nein |
+| 17 05 000 000 | 53 | Bestimmungszollstelle |  |  | A | A | A |  | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 17 05 001 000 |  |  | Referenznummer |  | A | A | A |  | 1x |  |  |  | an8 | Ja |
+| 17 05 001 000 |  |  | Referenznummer |  | A | A | A |  | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 17 06 000 000 | Neu | Ausgangszollstelle für das Versandverfahren |  |  | A | A |  |  | 9x |  |  |  |  | Nein |
+| 17 06 000 000 |  | Ausgangszollstelle für das Versandverfahren |  |  | A | A |  |  | 9x |  |  |  |  | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 17 06 001 000 |  |  | Referenznummer |  | A | A |  |  | 1x |  |  |  | an8 | Ja |
+| 17 06 001 000 |  |  | Referenznummer |  | A | A |  |  | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| Gruppe 18 — Nämlichkeit der Waren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 18 01 000 000 | 38 | Eigenmasse |  |  | A |  |  |  |  |  |  | 1x | n..16,6 | Nein |
+| Gruppe 18 – Nämlichkeit der Waren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 18 01 000 000 | 38 | Eigenmasse |  |  | A |  |  |  |  |  |  | 1x | n..16,6 | N |
 |  |  |  |  |  | HI |  |  |  |  |  |  |  |  |  |
-| 18 04 000 000 | 35 | Rohmasse |  |  | A | A | A |  |  |  | 1x | 1x | n..16,6 | Nein |
-|  |  |  |  |  | HC <br>HI | HC <br>HI | HC <br>HI |  |  |  |  |  |  |  |
-| 18 05 000 000 | 31 | Warenbezeichnung |  |  | A | A | A |  |  |  |  | 1x | an..512 | Nein |
+| 18 02 000 000 |  | Besondere Masseinheiten°°° Besondere Masseinheit*** |  |  |  | C |  |  |  |  |  | 1x | n..16,6 | N |
+|  |  |  |  |  |  | HI |  |  |  |  |  |  |  |  |
+| 18 04 000 000 | 35 | Rohmasse |  |  | A | A | A |  |  | 1x | 1x | 1x | n..16,6 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 18 05 000 000 | 31 | Warenbezeichnung |  |  | A | A | A |  |  |  |  | 1x | an..512 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 06 000 000 | Neu | Verpackung |  |  | A | A | A |  |  |  |  | 99x |  | Nein |
+| 18 06 000 000 | Neu | Verpackung |  |  | A | A | A |  |  |  |  | 99x |  | N |
+|  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
+| 18 06 003 000 | 31 |  | Art der Verpackung |  | A | A | A |  |  |  |  | 1x | an2 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 06 003 000 | 31 |  | Art der Packstücke |  | A | A | A |  |  |  |  | 1x | an2 | Ja |
+| 18 06 004 000 | 31 |  | Anzahl der Packstücke |  | A | A | A |  |  |  |  | 1x | n..8 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 06 004 000 | 31 |  | Anzahl der Packstücke |  | A | A | A |  |  |  |  | 1x | n..8 | Nein |
+| 18 06 054 000 | 31 |  | Versandzeichen |  | A<br>[8] | A<br>[8] | A<br>[8] |  |  |  |  | 1x | an..512 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 06 054 000 | 31 |  | Versandzeichen |  | A <br>[8] | A <br>[8] | A <br>[8] |  |  |  |  | 1x | an..512 | Nein |
+| 18 07 000 000 |  | Gefahrgut |  |  | C | C |  |  |  |  |  | 99x |  | N |
+|  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
+| 18 07 055 000 |  |  | UN-Nummer für Gefahrgut |  | A | A |  |  |  |  |  | 1x | an.4 | N |
+|  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
+| 18 08 000 000 | 31 | CUS-Nummer |  |  | C | C | C |  |  |  |  | 1x | an..512 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 08 000 000 | 31 | CUS-Nummer |  |  | C | C | C |  |  |  |  | 1x | an9 | Ja |
+| 18 09 000 000 |  | Warennummer |  |  | A | A | C |  |  |  |  | 1x |  | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 09 000 000 |  | Warennummer |  |  | A | A | C |  |  |  |  | 1x |  | Nein |
+| 18 09 056 000 | Neu |  | Code der Unterposition des Harmonisierten Systems* |  | A | A | A |  |  |  |  | 1x | an6 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 09 056 000 | Neu |  | Code der Unterpositionen des Harmonisierten Systems |  | A | A | C |  |  |  |  | 1x | an6 | Ja |
+| 18 09 057 000 | 33 |  | Code der Kombinierten Nomenklatur |  | B | B | C |  |  |  |  | 1x | an2 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 09 057 000 | 33 |  | Code der Kombinierten Nomenklatur |  | B | B | C |  |  |  |  | 1x | an2 | Ja |
-|  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| Gruppe 19 — Angaben zur Beförderung (Art, Mittel und Ausrüstung) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 19 01 000 000 | 19 | Container-Kennnummer |  |  | A [61] | A | A | A |  | 1x |  |  | n1 | Ja |
+| Gruppe 19 – Angaben zur Beförderung (Art, Mittel und Ausrüstung) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 19 01 000 000 | 19 | Container-Indikator |  |  | A<br>[61] | A<br>[61] | A | A |  | 1x |  |  | n1 | J |
 |  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 03 000 000 | 25 | Verkehrszweig an der Grenze |  |  | A <br>[30] [61] | A <br>[30] |  | A |  | 1x |  |  | n1 | Ja |
+| 19 02 000 000 |  | Nummer der Beförderung |  |  | B | B |  | B |  | 9x | 9x |  | an..17 | N |
+|  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
+| 19 03 000 000 | 25 | Verkehrszweig an der Grenze |  |  | A<br>[30] | A<br>[30] |  |  |  | 1x |  |  | n1 | J |
 |  |  |  |  |  | MC | MC |  |  |  |  |  |  |  |  |
-| 19 04 000 000 | 26 | Inländischer Verkehrszweig |  |  | B <br> |  |  |  |  | 1x |  |  | n1 | Ja |
-|  |  |  |  |  | MC |  |  |  |  |  |  |  |  |  |
-| 19 05 000 000 | 18 (1) | Beförderungsmittel beim Abgang |  |  | A <br>[34] <br>[35] <br>[36] | A <br>[34] <br>[35] <br>[36] | A <br>[34] <br>[35] <br>[36] |  |  | 999x | 999x |  |  | Nein |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 05 017 000 |  |  | Kennnummer |  | A | A | A |  |  | 1x | 1x |  | an..35 | Nein |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 05 061 000 |  |  | Art der Identifizierung |  | A | A | A |  |  | 1x | 1x |  | n2 | Ja |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 05 062 000 | 18 (2) |  | Staatszugehörigkeit |  | A | A | A |  |  | 1x | 1x |  | a2 | Ja |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 07 000 000 | Neu | Beförderungsausrüstung |  |  | A | A | A |  |  | 9,999x |  |  |  | Nein |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 07 044 000 |  |  | Warenreferenz |  | A | A | A |  |  | 9,999x |  |  | n..5 | Nein |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 07 063 000 | 31 |  | Containernummer |  | A | A | A |  |  | 1x |  |  | an..17 | Nein |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 08 000 000 | Neu | Aktives Grenzverkehrsmittel |  |  | A <br>[34] <br>[35] <br>[36] <br>[61] <br>[70] <br>[71] | A <br>[34] <br>[35] <br>[36] [61] <br>[70] <br>[71] |  | A <br>[34] <br>[35] [36] <br>[70] <br>[71] |  | 9x |  |  |  | Nein |
+| 19 04 000 000 | 26 | Inländischer Verkehrszweig |  |  | B | B |  | B |  | 1x |  |  | n1 | J |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 08 000 047 |  |  | Referenznummer der Zollstelle an der Grenze |  | A | A |  | A |  | 1x |  |  | an8 | Ja |
+| 19 05 000 000 | 18(1) | Beförderungsmittel beim Abgang |  |  | A<br>[34]<br>[35]<br>[36]<br>[61] | A<br>[34]<br>[35]<br>[36]<br>[61] | A<br>[34]<br>[35]<br>[36] | A<br>[34]<br>[35]<br>[36] |  | 999x | 999x |  |  | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 05 017 000 |  |  | Identifikationsnummer |  | A | A | A | A |  | 1x | 1x |  | an..35 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 05 061 000 |  |  | Art der Identifikation |  | A | A | A | A |  | 1x | 1x |  | n2 | J |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 05 062 000 | 18(2) |  | Staatszugehörigkeit |  | A | A | A | A |  | 1x | 1x |  | a2 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 07 000 000 | Neu | Beförderungsausrüstung |  |  | A<br>[61] | A<br>[61] | A | A |  | 9 999x |  |  |  | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 07 044 000 |  |  | Warenreferenz |  | A | A |  | A |  | 9 999x |  |  | n..5 | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 08 017 000 | 21 (1) |  | Kennnummer |  | A | A |  | A |  | 1x |  |  | an..35 | Nein |
+| 19 07 063 000 | 31 |  | Containernummer |  | A | A | A | A |  | 1x |  |  | an..17 | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 08 000 000 | Neu | Grenzüberschreitendes aktives Beförderungsmittel |  |  | A<br>[34]<br>[35]<br>[36]<br>[61]<br>[70]<br>[71] | A<br>[34]<br>[35]<br>[36]<br>[61]<br>[70]<br>[71] |  | A<br>[34]<br>[35]<br>[36]<br>[70]<br>[71] |  | 9x |  |  |  | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 08 061 000 |  |  | Art der Identifizierung |  | A | A |  | A |  | 1x |  |  | n2 | Ja |
+| 19 08 017 000 | 21(1) |  | Kennzeichen |  | A | A |  | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 08 062 000 | 21 (2) |  | Staatszugehörigkeit |  | A | A |  | A |  | 1x |  |  | a2 | Ja |
+| 19 08 061 000 |  |  | Art der Identifikation |  | A | A |  | A |  | 1x |  |  | n2 | J |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 02 000 000 |  |  | Nummer der Beförderung |  | B | B |  | B |  | 1x |  |  | an..17 | Nein |
+| 19 08 062 000 | 21(2) |  | Staatszugehörigkeit |  | A | A |  | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 10 000 000 | D | Verschluss |  |  | A | A | A <br>[65] |  |  | 99x |  |  |  | Nein |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 10 068 000 |  |  | Anzahl der Verschlüsse |  | A | A | A |  |  | 1x *) |  |  | n..4 | Nein |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 10 015 000 |  |  | Kennung |  | A | A | A |  |  | 1x |  |  | an..20 | Nein |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| Gruppe 99 — Sonstige Datenelemente (statistische Daten, Sicherheitsleistungen, Daten im Zusammenhang mit dem Zolltarif) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 99 02 000 000 | 52 | Art der Sicherheitsleistung |  |  | A | A |  |  | 9x |  |  |  | an1 | Ja |
+| 19 08 084 000 | Neu |  | Zollstelle an der Grenze |  | A | A |  | A |  | 1x |  |  | an8 | N |
+|  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
+| 19 10 000 000 | D | Verschluss |  |  | A<br>[61] | A<br>[61] | A<br>[65] | A |  | 99x |  |  |  | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 10 068 000 |  |  | Anzahl der Verschlüsse |  | A | A | A | A |  | 1x***^**) |  |  | n..4 | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 10 015 000 |  |  | Verschlusskennzeichen |  | A | A | A | A |  | 1x |  |  | an..20 | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| Gruppe 99 – Sonstige Datenelemente (statistische Daten, Sicherheitsleistungen, Daten im Zusammenhang mit dem Zolltarif) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 99 02 000 000 | 52 | Art der Sicherheitsleistung |  |  | A | A |  |  | 9x |  |  |  | an1 | J |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 000 000 | 52 | Referenznummer der Sicherheitsleistung |  |  | A | A |  |  | 99x |  |  |  |  | Nein |
+| 99 03 000 000 | 52 | Referenz der Sicherheitsleistung |  |  | A | A |  |  | 99x |  |  |  |  | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 069 000 |  |  | Referenznummer der Sicherheitsleistung |  | A | A |  |  | 1x |  |  |  | an..24 | Nein |
+| 99 03 069 000 |  |  | GRN |  | A | A |  |  | 1x |  |  |  | an..24 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 070 000 |  |  | Zugriffscode |  | A | A |  |  | 1x |  |  |  | an..4 | Nein |
+| 99 03 070 000 |  |  | Zugriffscode |  | A | A |  |  | 1x |  |  |  | an..4 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 012 000 |  |  | Währung |  | A | A |  |  | 1x |  |  |  | a3 | Ja |
+| 99 03 012 000 |  |  | Währung |  | A | A |  |  | 1x |  |  |  | a3 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 071 000 |  |  | Zu deckender Betrag |  | A | A |  |  | 1x |  |  |  | n..16,2 | Nein |
+| 99 03 071 000 |  |  | Zu deckender Betrag |  | A | A |  |  | 1x |  |  |  | n..16,2 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 073 000 |  | Zeichen andere Form der Sicherheit |  |  | A | A |  |  | 9x |  |  |  | an..35 | Nein |
+| 99 04 000 000 | Neu | Spezifische Referenz der Sicherheitsleistung |  |  | A | A |  |  | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
 
-*) Die Kardinalität der Zahl der Verschlüsse ist in Bezug auf die Beförderungsausrüstung zu sehen, d. h. 1x pro Container.
+^*) Die Kardinalität der Zahl der Verschlüsse ist in Bezug auf die Beförderungsausrüstung zu sehen, d. h. 1x pro Container.
 
 ### Kapitel II: Anmerkungen
 
-| Nummer <br>der Anmerkung Beschreibung der Anmerkung |  |
+| Nummer <br>der Anmerkung | Beschreibung der Anmerkung |
 |---|---|
-| [6] | Wird die EORI-Kennnummer oder eine eindeutige Kennnummer eines Landes des gemeinsamen Versandverfahrens oder eines Drittlands angegeben, die von der Abgangszollstelle anerkannt ist, so sind Name und Anschrift nicht anzugeben. |
+| [6] | Wird die Registrierungs- und Identifizierungsnummer für Wirtschaftsbeteiligte (EORI) oder ein Land des gemeinsamen Versandverfahrens oder die von der Abgangszollstelle anerkannte eindeutige Drittlandsidentifikationsnummer angegeben, sind Name und Anschrift nicht anzugeben. |
+| [7] | Die Identifikationsnummer des Inhabers des Versandverfahrens ist nur dann obligatorisch, wenn die EORI-Nummer oder eine von der Union anerkannte eindeutige Drittlandsidentifikationsnummer der betreffenden Person nicht angegeben ist. Wird die EORI-Nummer oder die von der Union anerkannte eindeutige Drittlandsidentifikationsnummer angegeben, sind Name und Anschrift nicht anzugeben. |
 | [8] | Diese Angabe ist nur zu übermitteln, wenn sie vorliegt. |
 | [30] | Die Länder können bei anderen Verkehrsträgern als der Eisenbahn von dieser Anforderung absehen, wenn der Versandvorgang die Aussengrenze der Vertragsparteien nicht überschreitet. |
 | [34] | Nicht zu verwenden bei Postsendungen oder Beförderung durch festinstallierte Transporteinrichtungen. |
-| [35] | Bei multimodalen Beförderungseinheiten, beispielsweise Containern, Wechselbehältern und Sattelanhängern, können die Zollbehörden zulassen, dass der Inhaber des Versandverfahrens diese Angaben nicht bereitstellt, wenn aus logistischen Gründen bei der Abgangszollstelle zum Zeitpunkt der Überführung in das Versandverfahren Identität und Staatszugehörigkeit des Beförderungsmittels nicht bekannt sind, sofern die multimodalen Beförderungseinheiten eindeutige Kennnummern aufweisen und diese Nummern im D.E. 19 07 063 000 «Containernummer» verzeichnet sind. |
-| [36] | In folgenden Fällen sehen die Länder von der Verpflichtung ab, diese Angaben in einer Versandanmeldung bei der Abgangszollstelle im Zusammenhang mit dem Beförderungsmittel, auf das die Waren unmittelbar verladen wurden, anzugeben: wenn dieses Datenelement aus logistischen Gründen nicht angegeben werden kann und der Inhaber des Versandverfahrens den AEO-C-Status in der Union oder einen ähnlichen Status in einem Land des gemeinsamen Versandverfahrens hat und wenn die sachdienlichen Angaben von den Zollbehörden über die Buchführung des Inhabers des Versandverfahrens ermittelt werden können. |
+| [35] | Bei intermodalen Transporteinheiten, beispielsweise Containern, Wechselbehältern und Sattelanhängern, muss der Inhaber des Versandverfahrens diese Angaben nicht bereitstellen, wenn aus logistischen Gründen bei der Abgangszollstelle zum Zeitpunkt der Überführung in das Versandverfahren Identität und Staatszugehörigkeit des Beförderungsmittels nicht bekannt sind. Die intermodalen Transporteinheiten müssen eindeutige Identifikationsnummern aufweisen, und diese Nummern sind in D.E. 19 07 063 000 «Containernummer» anzugeben. |
+| [36] | In folgenden Fällen sehen die Länder von der Verpflichtung ab, diese Angaben in einer Versandanmeldung bei der Abgangszollstelle im Zusammenhang mit dem Beförderungsmittel, auf das die Waren unmittelbar verladen wurden, zu übermitteln:– wenn dieses Datenelement aus logistischen Gründen nicht angegeben werden kann und der Inhaber des Versandverfahrens den AEO-C-Status in der Union oder einen ähnlichen Status in einem Land des gemeinsamen Versandverfahrens hat und– wenn die sachdienlichen Angaben von den Zollbehörden über die Buchführung des Inhabers des Versandverfahrens ermittelt werden können. |
 | [60] | Dieses Datenelement ist anzugeben, wenn eine Bewilligung gemäss Artikel 55 der Anlage I vorliegt. |
 | [61] | Dieses Datenelement ist fakultativ, wenn die Anmeldung vor der Gestellung der Waren eingereicht wird. |
 | [65] | Diese Angaben sind nur erforderlich, wenn die Zollbehörde beschlossen hat, die Waren mit einem Verschluss zu versehen. |
-| [70] | Nicht zu verwenden, wenn keine Durchgangszollstelle (D.E. 17 04 000 000) angemeldet wurde. |
-| [71] | Diese Angaben sind nicht erforderlich, wenn sie mit dem Beförderungsmittel beim Abgang (D.E. 19 05 000 000) identisch sind. |
+| [70] | Nicht zu verwenden, wenn keine Durchgangszollstelle (D.E. 1704000000) angemeldet wurde. |
+| [71] | Diese Angaben sind nicht erforderlich, wenn sie mit dem Beförderungsmittel beim Abgang (D.E. 1905000000) identisch sind. |
 | [75] | Nur auszufüllen, wenn dies in den Rechtsvorschriften der Vertragsparteien vorgesehen ist. |
+| [82] | Diese Angaben sind nur dann zu liefern, wenn für die betreffende Anmeldung ein zugelassener Versender verwendet wird. |
 
 ## Titel III: Anmerkungen und Codes betreffend die gemeinsamen Datenanforderungen für Versandanmeldungen
 
-Der Begriff «Art/Länge» in den Erläuterungen zu den Attributen beschreibt die Anforderungen an Datenart und Datenlänge. Die Codes für die Datenarten sind nachstehend aufgeführt:
+Der Begriff «Art/Länge» in den Erläuterungen zu einem Attribut zeigt die Anforderungen für Datenart und Datenlänge an. Die Codes für die Datenarten sind nachstehend aufgeführt.
 
-Gruppe 11 — Informationsanzeige (einschliesslich Verfahrenscodes)
+Gruppe 11 – Informationsanzeige (einschliesslich Verfahrenscodes)
 
 11 01 000 000 Art der Anmeldung
 
@@ -6076,15 +6094,15 @@ Anzugeben ist der entsprechende Code.
 
 Die zu verwendenden Codes sind:
 
-| Code | Beschreibung | Datensatz in der Tabelle mit den Datenanforderungen in Titel II dieses Anhangs |
+| Code | Beschreibung | Datensatz in der Tabelle <br>mit den Datenanforderungen <br>in Titel II dieses Anhangs |
 |---|---|---|
 | C | Unionswaren, die im Rahmen der Anwendung des Artikels 55 Absatz 1 Buchstabe h der Anlage I nicht in ein Versandverfahren übergeführt werden. | D3 |
-| T | Gemischte Sendungen, die sowohl Waren, die in das T1-Verfahren zu überführen sind, als auch Waren, die in das T2-Verfahren zu überführen sind, enthalten, gemäss Artikel 28 der Anlage I. | D1, D2 |
+| T | Gemischte Sendungen, die sowohl Waren enthalten, die in das T1-Verfahren übergeführt werden sollen, als auch Waren, die in das T2-Verfahren gemäss Artikel 28 der Anlage I übergeführt werden sollen. | D1, D2 |
 | T1 | Waren ohne den zollrechtlichen Status von Unionswaren, die in das gemeinsame Versandverfahren übergeführt werden. | D1, D2, D3 |
 | T2 | Waren mit dem zollrechtlichen Status von Unionswaren, die in das Versandverfahren übergeführt werden. | D1, D2, D3 |
 | T2F | Waren mit dem zollrechtlichen Status von Unionswaren, die zwischen einem Teil des Zollgebiets der Union, in dem die Bestimmungen der Richtlinie 2006/112/EG oder der Richtlinie 2008/118/EG keine Anwendung finden, und einem Land des gemeinsamen Versandverfahrens befördert werden. | D1, D2, D3 |
 | TD | Waren, die im Rahmen der Anwendung des Artikels 55 Absatz 1 Buchstabe h der Anlage I bereits in ein Versandverfahren übergeführt wurden. | D3 |
-| X | Unionswaren, deren Ausfuhr beendet und deren Ausgang bestätigt wurde und die nicht im Rahmen der Anwendung des Artikels 55 Absatz 1 Buchstabe h der Anlage I in ein Versandverfahren übergeführt werden. | D3 |
+| X | Unionswaren, deren Ausfuhr abgeschlossen und deren Ausgang bestätigt wurde und die nicht im Zusammenhang mit Artikel 55 Absatz 1 Buchstabe h der Anlage I in ein Versandverfahren übergeführt wurden. | D3 |
 
 11 02 000 000 Zusätzliche Art der Anmeldung
 
@@ -6098,7 +6116,7 @@ Die zu verwendenden Codes sind:
 
 11 03 000 000 Positionsnummer
 
-Laufende Nummer der Warenposition, die Gegenstand der Anmeldung ist, wenn es sich um mehr als eine Warenposition handelt.
+Nummer der in der Anmeldung auf Einzelsendungsebene, der summarischen Anmeldung, der Meldung oder des Nachweises des zollrechtlichen Status von Unionswaren enthaltenen Warenposition. Es handelt sich um eine für die gesamte Einzelsendung eindeutige Nummer. Die Positionen sind fortlaufend zu nummerieren, beginnend mit 1 für die erste Position, wobei die Nummerierung für jede folgende Position pro Einzelsendung um 1 erhöht wird.
 
 11 07 000 000 Sicherheit
 
@@ -6123,7 +6141,13 @@ Die zu verwendenden Codes sind:
 |---|---|
 | 1 | Ja (Waren werden mit einem verringerten Datensatz angemeldet) |
 
-Gruppe 12 — Bezugnahmen auf Nachrichten, Dokumente, Bescheinigungen, Bewilligungen
+11 11 000 000 Positionsnummer gemäss Anmeldung
+
+Alle verwendeten relevanten Spalten der Datenanforderungstabelle:
+
+Es handelt sich um eine in der gesamten Anmeldung eindeutige Nummer. Die Positionen sind fortlaufend zu nummerieren, beginnend mit 1 für die erste Position, wobei die Nummerierung für jede folgende Position um 1 erhöht wird.
+
+Gruppe 12 – Bezugnahmen auf Nachrichten, Dokumente, Bescheinigungen, Bewilligungen
 
 12 01 000 000 Vorpapier
 
@@ -6133,13 +6157,13 @@ Für Mitgliedstaaten der Europäischen Union: Anzugeben sind die Einzelheiten zu
 
 12 01 001 000 Referenznummer
 
-Anzugeben ist die Referenz auf die vorübergehende Verwahrung oder das vorangegangene Zollverfahren oder die entsprechenden Zollpapiere.
+Anzugeben ist die Referenz für die vorübergehende Verwahrung oder das vorangegangene Zollverfahren oder die entsprechenden Zollpapiere.
 
 Für Mitgliedstaaten der Europäischen Union: Im Falle einer Ausfuhr mit anschliessendem Versand ist die MRN der Ausfuhranmeldung anzugeben.
 
 Die zu verwendenden Codes sind:
 
-Hier ist die Kennnummer oder ein sonstiger eindeutiger Hinweis anzugeben, anhand deren das Dokument zu erkennen ist.
+Die Identifikationsnummer oder ein sonstiger eindeutiger Hinweis des Dokuments wird in Datenelement 12 01 001 00 angegeben.
 
 Wird die MRN als Vorpapier ausgewiesen, muss die Referenznummer wie folgt strukturiert sein:
 
@@ -6185,19 +6209,19 @@ In Feld Nr. 4 «Verfahrenskennung» zu verwendende Codes:
 
 12 01 002 000 Art
 
-Unter Verwendung des entsprechenden Codes ist die Art des Dokuments anzugeben.
+Anzugeben ist die Art des Dokuments unter Verwendung des entsprechenden Codes.
 
 Die zu verwendenden Codes sind:
 
 Die Codes sind in der TARIC-Datenbank enthalten.
 
-12 01 003 000 Art der Packstücke
+12 01 003 000 Art der Verpackung
 
 Anzugeben ist der Code der für die Abschreibung der Anzahl der Packstücke relevanten Packstückart.
 
 Die zu verwendenden Codes sind:
 
-Code für die Art der Packstücke gemäss einleitender Bemerkung 8 Nummer 1.
+Code für die Art der Verpackung gemäss einleitender Bemerkung 8 Nummer 1.
 
 12 01 004 000 Anzahl der Packstücke
 
@@ -6205,7 +6229,7 @@ Anzugeben ist die relevante Zahl der Packstückabschreibungen.
 
 12 01 005 000 Masseinheit und Qualifikator
 
-Anzugeben ist die entsprechende Masseinheit und der Qualifikator für die Abschreibung.
+Anzugeben sind die entsprechende Masseinheit und der Qualifikator für die Abschreibung.
 
 Die zu verwendenden Codes und Formate sind:
 
@@ -6217,23 +6241,23 @@ Sind keine solchen Masseinheiten und Qualifikatoren im TARIC verfügbar, können
 
 Anzugeben ist die entsprechende Menge für die Abschreibung.
 
-12 01 007 000 Positionskennung
+12 01 007 000Positionskennung °°°Positionsnummer***
 
-Anzugeben ist die im Vorpapier gemeldete Positionsnummer.
+Anzugeben ist die im Vorpapier angegebene Positionsnummer.
 
 12 01 079 000 Zusätzliche Angaben
 
 Anzugeben sind ergänzende Informationen zum Vorpapier.
 
-Dieses Datenelement ermöglicht es dem Wirtschaftsteilnehmer, ergänzende Angaben in Bezug auf das Vorpapier zu machen.
+Dieses Datenelement ermöglicht es dem Wirtschaftsbeteiligten, ergänzende Angaben in Bezug auf das Vorpapier zu machen.
 
-12 02 000 000 Zusätzliche Informationen:
+12 02 000 000 Zusätzliche Informationen
 
-Dieses Datenelement ist in Bezug auf Informationen zu verwenden, für die in den Rechtsvorschriften der Vertragsparteien nicht festgelegt wird, in welchem Feld sie einzugeben sind.
+Dieses Datenelement ist in Bezug auf Informationen zu verwenden, für die in den Rechtsvorschriften der Vertragsparteien nicht festgelegt wird, welchem Feld sie einzugeben sind.
 
 12 02 008 000 Code
 
-Anzugeben ist der entsprechende Code und gegebenenfalls der von dem betreffenden Land vorgesehene Code.
+Anzugeben sind der entsprechende Code und gegebenenfalls der von dem betreffenden Land vorgesehene Code.
 
 Die zu verwendenden Codes und Formate sind:
 
@@ -6247,7 +6271,7 @@ Die Codes «00200», «20100», «20200» und «20300» werden, sofern zutreffen
 
 | Code | Rechtsgrundlage | Sachverhalt | Zusätzliche Informationen |
 |---|---|---|---|
-| 00200 | Anhang A1a Titel III | Mehrere Unterlagen und Parteien | «Verschiedene» |
+| 00200 | Anhang A1*a* Titel III | Mehrere Unterlagen und Parteien | «Verschiedene» |
 | 20100 | Artikel 18 des Übereinkommens | Beschränkungen unterliegende Ausfuhr aus einem Land einer Vertragspartei oder Beschränkungen unterliegende Ausfuhr aus der Union |  |
 | 20200 | Artikel 18 des Übereinkommens | Abgabenpflichtige Ausfuhr aus einem Land einer Vertragspartei oder abgabenpflichtige Ausfuhr aus der Union |  |
 | 20300 | Artikel 18 des Übereinkommens | Ausfuhr | «Ausfuhr» |
@@ -6264,11 +6288,11 @@ Bei Bedarf können Erläuterungen zu dem angemeldeten Code gegeben werden.
 
 12 03 001 000 Referenznummer
 
-Kennnummer oder Referenznummer von Unterlagen oder Bescheinigungen der Vertragsparteien oder von internationalen Unterlagen oder Bescheinigungen, die zusammen mit der Anmeldung vorgelegt werden.
+Identifikations- oder Referenznummer von Unterlagen oder Bescheinigungen der Vertragsparteien oder von internationalen Unterlagen oder Bescheinigungen, die zusammen mit der Anmeldung vorgelegt werden.
 
 Unter Verwendung der vorgesehenen Codes sind die für spezifische Regelungen vorgeschriebenen Angaben und die Referenzdaten der zusammen mit der Anmeldung vorgelegten Unterlagen anzugeben.
 
-Kennnummer oder Referenznummer der nationalen Dokumente oder Bescheinigungen, die zusammen mit der Erklärung vorgelegt werden.
+Identifikations- oder Referenznummer der nationalen Dokumente oder Bescheinigungen, die zusammen mit der Erklärung vorgelegt werden.
 
 12 03 002 000 Art
 
@@ -6280,9 +6304,9 @@ Die zu verwendenden Codes und Formate sind:
 
 Die zusammen mit der Versandanmeldung vorgelegten Unterlagen, Bescheinigungen oder Bewilligungen der Vertragsparteien oder internationalen Unterlagen, Bescheinigungen oder Bewilligungen sind im Format a1an3 anzugeben. Das Verzeichnis der Unterlagen, Bescheinigungen und Bewilligungen mit den entsprechenden Codes ist in der TARIC-Datenbank enthalten.
 
-Nationale Unterlagen, Bescheinigungen und Bewilligungen, die zusammen mit der Anmeldung vorgelegt werden, sind im Format n1an3 anzugeben (z. B. 2123, 34d5). Die vier Zeichen des Codes ergeben sich aus der Nomenklatur des jeweiligen Landes.
+Nationale Unterlagen, Bescheinigungen und Bewilligungen, die zusammen mit der Anmeldung vorgelegt werden, sind im Format n1an3 anzugeben. Die vier Zeichen des Codes ergeben sich aus der Nomenklatur des jeweiligen Landes.
 
-12 03 013 000 Zeilen-/Positionsnummer im Dokument:
+12 03 013 000 Zeilen-/Positionsnummer im Dokument
 
 Anzugeben ist die laufende Nummer der Warenposition in der Unterlage (z. B. Bescheinigung, Lizenz, Genehmigung, Einfuhrdokument usw.), die der betreffenden Warenposition entspricht.
 
@@ -6292,11 +6316,11 @@ Anzugeben sind ergänzende Informationen zur Unterlage.
 
 Dieses Datenelement ermöglicht es dem Wirtschaftsteilnehmer, ergänzende Angaben in Bezug auf die Unterlage zu machen.
 
-12 04 000 000 Sonstiger Verweis
+12 04 000 000 Zusätzliche Referenz
 
 12 04 001 000 Referenznummer
 
-Referenznummer etwaiger zusätzlicher Anmeldungen, die nicht durch eine Unterlage, ein Beförderungspapier oder zusätzliche Informationen abgedeckt sind.
+Referenznummer oder sonstige eindeutige Referenznummer, die nicht unter Unterlage, Beförderungspapier oder Zusätzliche Informationen angegeben ist.
 
 12 04 002 000 Art
 
@@ -6306,13 +6330,17 @@ Die zu verwendenden Codes und Formate sind:
 
 Die Codes der Vertragsparteien für sonstige Verweise sind im Format a1an3 anzugeben. Das Verzeichnis der sonstigen Verweise mit den entsprechenden Codes ist in der TARIC-Datenbank enthalten.
 
-Die Länder können nationale Codes festlegen. Nationale Codes für sonstige Verweise sind im Format n1an3 anzugeben, gegebenenfalls gefolgt von einer Kennnummer oder einem anderen erkennbaren Verweis. Die vier Zeichen des Codes ergeben sich aus der Nomenklatur des jeweiligen Landes.
+Die Länder können nationale Codes festlegen. Nationale Codes für zusätzliche Referenzen sind im Format n1an3 anzugeben, gegebenenfalls gefolgt von einer Identifikationsnummer oder einer anderen erkennbaren Referenz. Die vier Zeichen des Codes ergeben sich aus der Nomenklatur des jeweiligen Landes.
 
 12 05 000 000 Beförderungspapier
 
 Dieses Datenelement enthält die Art und die Referenznummer des Beförderungspapiers.
 
 12 05 001 000 Referenznummer
+
+Tabelle mit den Datenanforderungen – Spalten D1 und D2:
+
+Dieses Datenelement umfasst die Referenznummer des Beförderungspapiers/der Beförderungspapiere für die Beförderung von Waren im Versand.
 
 Für Spalte D3:
 
@@ -6328,7 +6356,7 @@ Die Codes sind in der TARIC-Datenbank enthalten.
 
 12 08 000 000 Referenznummer/UCR
 
-Bei dieser Angabe handelt es sich um die eindeutige Kennnummer, die der Beteiligte der betreffenden Sendung gegeben hat.
+Bei dieser Angabe handelt es sich um die Kennnummer der Sendung, die der Beteiligte der betreffenden Sendung zugewiesen hat.
 
 Diese Angabe kann die Form von Codes der WZO (ISO 15459) oder gleichwertigen Codes annehmen. Sie bietet Zugang zu grundlegenden gewerblichen Daten, die für die Zollbehörden von Interesse sind.
 
@@ -6350,7 +6378,7 @@ Die zu verwendenden Codes sind:
 
 Die Codes sind in der TARIC-Datenbank enthalten.
 
-Gruppe 13 — Beteiligte
+Gruppe 13 – Beteiligte
 
 13 02 000 000 Versender
 
@@ -6362,24 +6390,24 @@ Diese Angabe ist erforderlich, wenn sie sich vom Anmelder unterscheidet.
 
 Anzugeben sind der vollständige Name und gegebenenfalls die Rechtsform des Beteiligten.
 
-13 02 017 000 Kennnummer:
+13 02 017 000 Identifikationsnummer
 
-Anzugeben ist die EORI-Nummer des Versenders oder die Kennnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
+Anzugeben ist die EORI-Nummer des Versenders oder die Identifikationsnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
 
-Werden Erleichterungen im Rahmen eines von der betroffenen Vertragspartei anerkannten Partnerschaftsprogramms für Drittlandsbeteiligte gewährt, kann diese Angabe in Form einer eindeutigen Drittlandskennnummer gemacht werden, die das betreffende Drittland der betroffenen Vertragspartei mitgeteilt hat. Diese Nummer kann, sofern sie dem Anmelder bekannt ist, verwendet werden.
+Werden Erleichterungen im Rahmen eines von der betroffenen Vertragspartei anerkannten Partnerschaftsprogramms für Drittlandsbeteiligte gewährt, kann diese Angabe in Form einer eindeutigen Drittlandsidentifikationsnummer gemacht werden, die das betreffende Drittland der betroffenen Vertragspartei mitgeteilt hat. Diese Nummer kann verwendet werden, sofern sie dem Anmelder bekannt ist.
 
 Die zu verwendenden Codes sind:
 
-Eine eindeutige Drittlandskennnummer, die der betreffenden Vertragspartei mitgeteilt wurde, hat folgende Struktur:
+Eine eindeutige Drittlandsidentifikationsnummer, die der betreffenden Vertragspartei mitgeteilt wurde, hat folgende Struktur:
 
 | Feld | Inhalt | Format |
 |---|---|---|
 | 1 | Ländercode | a2 |
-| 2 | Eindeutige Kennnummer in einem Drittland | an..15 |
+| 2 | Eindeutige Identifikationsnummer in einem Drittland | an..15 |
 
 Ländercode: Ländercode gemäss einleitender Bemerkung 8 Nummer 3.
 
-13 02 018 000 Anschrift:
+13 02 018 000 Anschrift
 
 13 02 018 019 Strasse und Hausnummer
 
@@ -6393,9 +6421,9 @@ Die zu verwendenden Codes sind:
 
 Ländercode gemäss einleitender Bemerkung 8 Nummer 3.
 
-13 02 018 021 Postleitzahl:
+13 02 018 021 Postleitzahl
 
-Anzugeben ist die Postleitzahl für die entsprechende Anschrift.
+Anzugeben ist die massgebliche Postleitzahl für die entsprechende Anschrift.
 
 13 02 018 022 Ort
 
@@ -6419,23 +6447,23 @@ Anzugeben ist die E-Mail-Adresse der Kontaktperson.
 
 Die Partei, der die Waren tatsächlich geliefert werden.
 
-Dieses Datenelement und seine Unterelemente können bis zur Aktualisierung des NCTS gemäss dem Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission durch alle Vertragsparteien auf HI-Ebene angemeldet werden.
+Dieses Datenelement und seine Unterelemente können bis zur Aktualisierung des NCTS gemäss dem Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission durch alle Vertragsparteien auf HI-Ebene angemeldet werden.
 
 13 03 016 000 Name
 
 Anzugeben sind der vollständige Name und gegebenenfalls die Rechtsform des Beteiligten.
 
-13 03 017 000 Kennnummer
+13 03 017 000 Identifikationsnummer
 
-Anzugeben ist die EORI-Nummer oder die Kennnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
+Anzugeben ist die EORI-Nummer oder die Identifikationsnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
 
-Werden Erleichterungen im Rahmen eines von der betroffenen Vertragspartei anerkannten Partnerschaftsprogramms für Drittlandsbeteiligte gewährt, kann diese Angabe in Form einer eindeutigen Drittlandskennnummer gemacht werden, die das betreffende Drittland der betroffenen Vertragspartei mitgeteilt hat. Diese Nummer kann, sofern sie dem Anmelder bekannt ist, verwendet werden.
+Werden Erleichterungen im Rahmen eines von der betroffenen Vertragspartei anerkannten Partnerschaftsprogramms für Drittlandsbeteiligte gewährt, kann diese Angabe in Form einer eindeutigen Drittlandsidentifikationsnummer gemacht werden, die das betreffende Drittland der betroffenen Vertragspartei mitgeteilt hat. Diese Nummer kann verwendet werden, sofern sie dem Anmelder bekannt ist.
 
 Die zu verwendenden Codes sind:
 
-Die für D.E. 13 02 017 000 Versender/Kennnummer festgelegte Kennnummer ist zu verwenden.
+Zu verwenden ist die für D.E. 13 02 017 000 Versender/Identifikationsnummer festgelegte Identifikationsnummer.
 
-13 03 018 000 Anschrift:
+13 03 018 000 Anschrift
 
 13 03 018 019 Strasse und Hausnummer
 
@@ -6453,9 +6481,9 @@ Für Länder des gemeinsamen Versandverfahrens ist der Code XI fakultativ.
 
 13 03 018 021 Postleitzahl
 
-Anzugeben ist die Postleitzahl für die entsprechende Anschrift.
+Anzugeben ist die massgebliche Postleitzahl für die entsprechende Anschrift.
 
-13 03 018 022 Ort:
+13 03 018 022 Ort
 
 Anzugeben ist Bezeichnung des Orts in der Anschrift des Beteiligten.
 
@@ -6463,13 +6491,13 @@ Anzugeben ist Bezeichnung des Orts in der Anschrift des Beteiligten.
 
 Diese Angaben sind erforderlich, falls nicht identisch mit D.E. 13 05 000 000 Anmelder oder ggf. D.E. 13 07 000 000 Inhaber des Versandverfahrens.
 
-13 06 017 000 Kennnummer
+13 06 017 000 Identifikationsnummer
 
-Anzugeben ist die EORI-Nummer des Beteiligten oder die Kennnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
+Anzugeben ist die EORI-Nummer des Beteiligten oder die Identifikationsnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
 
 Die zu verwendenden Codes sind:
 
-Die für D.E. 13 02 017 000 Versender/Kennnummer festgelegte Kennnummer ist zu verwenden.
+Zu verwenden ist die für D.E. 13 02 017 000 Versender/Identifikationsnummer festgelegte Identifikationsnummer.
 
 13 06 030 000 Status
 
@@ -6485,7 +6513,7 @@ Für den Status des Vertreters ist einer der folgenden Codes vor den Namen zu se
 
 Der Code 3 ist für das Versandverfahren nicht relevant.
 
-13 06 074 000 Kontaktperson:
+13 06 074 000 Kontaktperson
 
 13 06 074 016 Name
 
@@ -6499,21 +6527,21 @@ Anzugeben ist die Telefonnummer der Kontaktperson.
 
 Anzugeben ist die E-Mail-Adresse der Kontaktperson.
 
-13 07 000 000 Inhaber des Versandverfahrens:
+13 07 000 000 Inhaber des Versandverfahrens
 
-13 07 016 000 Name:
+13 07 016 000 Name
 
 Anzugeben sind Name und Vorname bzw. Firma und vollständige Anschrift des Inhabers des Versandverfahrens. Anzugeben sind gegebenenfalls Name und Vorname bzw. Firma des bevollmächtigten Vertreters, der die Versandanmeldung im Auftrag des Inhabers des Verfahrens vorlegt.
 
-13 07 017 000 Kennnummer
+13 07 017 000 Identifikationsnummer
 
-Anzugeben ist die EORI-Nummer des Inhabers des Versandverfahrens oder die Kennnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
+Anzugeben ist die EORI-Nummer des Inhabers des Versandverfahrens oder die Identifikationsnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
 
 Die zu verwendenden Codes sind:
 
-Die für D.E. 13 02 017 000 Versender/Kennnummer festgelegte Kennnummer ist zu verwenden.
+Zu verwenden ist die für D.E. 13 02 017 000 Versender/Identifikationsnummer festgelegte Identifikationsnummer.
 
-13 07 018 000 Anschrift:
+13 07 018 000 Anschrift
 
 13 07 018 019 Strasse und Hausnummer
 
@@ -6529,13 +6557,13 @@ Ländercode gemäss einleitender Bemerkung 8 Nummer 3.
 
 13 07 018 021 Postleitzahl
 
-Anzugeben ist die Postleitzahl für die entsprechende Anschrift.
+Anzugeben ist die massgebliche Postleitzahl für die entsprechende Anschrift.
 
 13 07 018 022 Ort
 
 Anzugeben ist Bezeichnung des Orts in der Anschrift des Beteiligten.
 
-13 07 074 000 Kontaktperson:
+13 07 074 000 Kontaktperson
 
 13 07 074 016 Name
 
@@ -6553,15 +6581,15 @@ Anzugeben ist die E-Mail-Adresse der Kontaktperson.
 
 Weitere Wirtschaftsbeteiligte in der Lieferkette können hier angegeben werden, um nachzuweisen, dass die gesamte Lieferkette von den Wirtschaftsbeteiligten abgedeckt wurde, die den AEO-Status innehatten.
 
-Wird diese Datenklasse verwendet, ist die Funktion und Kennnummer anzugeben, andernfalls ist dieses Datenelement fakultativ.
+Wird diese Datenklasse verwendet, ist die Funktion und Identifikationsnummer anzugeben, andernfalls ist dieses Datenelement fakultativ.
 
-13 14 017 000 Kennnummer
+13 14 017 000 Identifikationsnummer
 
-Die EORI-Nummer oder die eindeutige Drittlandskennnummer ist anzugeben, wenn dem Beteiligten eine solche Nummer zugeteilt wurde.
+Die EORI-Nummer oder die eindeutige Drittlandsidentifikationsnummer ist anzugeben, wenn dem Beteiligten eine solche Nummer zugeteilt wurde.
 
 Die zu verwendenden Codes sind:
 
-Die für D.E. 13 02 017 000 Versender/Kennnummer festgelegte Kennnummer ist zu verwenden.
+Zu verwenden ist die für D.E. 13 02 017 000 Versender/Identifikationsnummer festgelegte Identifikationsnummer.
 
 13 14 031 000 Funktion
 
@@ -6578,7 +6606,15 @@ Folgende Parteien können angegeben werden:
 | MF | Hersteller | Partei, die Waren herstellt |
 | WH | Lagerhalter | Partei, die die Verantwortung für eingelagerte Waren übernimmt |
 
-Gruppe 16 — Orte/Länder/Regionen
+Gruppe 15 – Daten/Fristen/Zeiträume
+
+15 11 000 000 Datum der Frist
+
+Alle verwendeten relevanten Spalten der Datenanforderungstabelle:
+
+Datum, bis zu dem die Waren der Bestimmungszollstelle zu gestellen sind.
+
+Gruppe 16 – Orte/Länder/Regionen
 
 16 03 000 000 Bestimmungsland
 
@@ -6594,7 +6630,7 @@ Für Länder des gemeinsamen Versandverfahrens ist der Code XI fakultativ.
 
 16 06 000 000 Versendungsland
 
-Anzugeben ist der entsprechende Code des Landes, aus dem die Waren versendet/ausgeführt werden.
+Unter Verwendung des entsprechenden Codes ist das Land anzugeben, aus dem die Waren versandt/ausgeführt werden oder in dem der Versandvorgang begonnen hat und die Versandanmeldung eingereicht wurde.***
 
 Die zu verwendenden Codes sind:
 
@@ -6602,9 +6638,9 @@ Ländercode gemäss einleitender Bemerkung 8 Nummer 3.
 
 16 12 000 000 Von der Sendung zu durchquerendes Land
 
-Dieses Datenelement ist erforderlich, wenn eine vorgeschriebene Beförderungsstrecke von der Abgangszollstelle festgelegt wird (siehe 16 17 000 000 Vorgeschriebene Beförderungsstrecke).
+Dieses Datenelement ist erforderlich, wenn eine feste Beförderungsstrecke von der Abgangszollstelle vorgeschrieben wird (siehe 16 17 000 000 Vorgeschriebene Beförderungsstrecke). ***
 
-Kennung der Länder, die auf der Strecke des Beförderungsmittels zwischen dem Abgangsland und dem Bestimmungsland liegen (in chronologischer Reihenfolge). Dazu gehören auch das Abgangsland und das Land der Endbestimmung der Waren.
+Kennung der Länder, die auf der Beförderungsstrecke zwischen dem Abgangsland und dem Bestimmungsland liegen (in chronologischer Reihenfolge). Dazu gehören auch das Abgangsland und das Land der Endbestimmung der Waren.
 
 16 12 020 000 Land
 
@@ -6668,7 +6704,7 @@ Für die Art des Ortes sind die folgenden Codes zu verwenden:
 | C | Zugelassener Ort |
 | D | Sonstige |
 
-16 15 046 000 Qualifikator der Identifizierung
+16 15 046 000 Qualifikator der Ortsbestimmung
 
 Anzugeben ist der entsprechende Code für die Identifizierung des Ortes. Je nach verwendetem Qualifikator ist nur die massgebliche Kennung anzugeben.
 
@@ -6678,15 +6714,15 @@ Zur Kennzeichnung des Orts ist eine der folgenden Kennungen zu verwenden:
 
 | Qualifikator | Kennung | Beschreibung |
 |---|---|---|
-| T | PLZ-Adresse | Die Postleitzahl mit oder ohne Hausnummer für den betreffenden Ort ist zu verwenden. |
+| T | PLZ-Adresse | Zu verwenden ist die Postleitzahl mit oder ohne Hausnummer für den betreffenden Ort. |
 | U | UN/LOCODE | UN/LOCODE gemäss einleitender Bemerkung 8 Nummer 4. |
-| V | Kennung der Zollstelle | Die unter D.E. 17 05 001 000 Bestimmungszollstelle/Referenznummer festgelegten Struktur. |
-| W | GNSS-Koordinaten | Dezimalgrade mit negativen Zahlen für den Süden und Westen. Beispiele: 44.424896°/8.774792° oder 50.838068°/4.381508° |
-| X | EORI-Nummer | Die für D.E. 13 02 017 000 Versender/Kennnummer festgelegte Kennnummer ist zu verwenden. Unterhält der Wirtschaftsbeteiligte Räumlichkeiten an mehr als einem Ort, wird die Nummer durch eine eindeutige Kennung des betreffenden Orts ergänzt. |
+| V | Kennung der Zollstelle | Zu verwenden ist die unter D.E. 17 05 001 000 Bestimmungszollstelle/Referenznummer festgelegte Struktur. |
+| W | GNSS-Koordinaten | Dezimalgrade mit negativen Zahlen für den Süden und Westen. Beispiele: 44.424896°/ 8.774792° oder 50.838068°/ 4.381508° |
+| X | EORI-Nummer | Zu verwenden ist die für D.E. 13 02 017 000 Versender/Identifikationsnummer festgelegte Identifikationsnummer. Unterhält der Wirtschaftsbeteiligte Räumlichkeiten an mehr als einem Ort, wird die Nummer durch eine eindeutige Kennung des betreffenden Orts ergänzt. |
 | Y | Bewilligungsnummer | Anzugeben ist die Bewilligungsnummer des betreffenden Orts, d. h. der Bewilligung in Bezug auf den Status eines zugelassenen Versenders. Gilt die Bewilligung für Räumlichkeiten an mehr als einem Ort, wird die Bewilligungsnummer durch eine eindeutige Kennung des betreffenden Orts ergänzt. |
 | Z | Anschrift | Anzugeben ist die Anschrift des betreffenden Orts. |
 
-Wird Code «X» (EORI-Nummer) oder Code «Y» (Bewilligungsnummer) zur Kennzeichnung des Orts verwendet und sind mehrere Orte mit der EORI-Nummer oder der Bewilligungsnummer verbunden, kann zur eindeutigen Kennzeichnung des Orts eine zusätzliche Kennung verwendet werden.
+Wird der Code «X» (EORI-Nummer) oder der Code «Y» (Nummer der Bewilligung) zur Kennzeichnung des Ortes verwendet und sind mehrere Orte mit der betreffenden EORI-Nummer oder der betreffenden Bewilligungsnummer verbunden, so kann zur eindeutigen Identifikation des Orts eine zusätzliche Kennung verwendet werden.
 
 16 15 047 000 Zollstelle
 
@@ -6714,15 +6750,15 @@ Anzugeben ist der Längengrad des Ortes, an dem die Waren zur Verfügung stehen.
 
 16 15 051 000 Wirtschaftsbeteiligter
 
-Zu verwenden ist die Kennnummer des Wirtschaftsbeteiligten, in dessen Räumlichkeiten die Waren kontrolliert werden können.
+Zu verwenden ist die Identifikationsnummer des Wirtschaftsbeteiligten, in dessen Räumlichkeiten die Waren kontrolliert werden können.
 
-16 15 051 017 Kennnummer
+16 15 051 017 Identifikationsnummer
 
-Anzugeben ist die EORI-Nummer des Bewilligungsinhabers oder die Kennnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
+Anzugeben ist die EORI-Nummer des Bewilligungsinhabers oder die Identifikationsnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens.
 
 Die zu verwendenden Codes sind:
 
-Die für D.E. 13 02 017 000 Versender/Kennnummer festgelegte Kennnummer ist zu verwenden.
+Zu verwenden ist die für D.E. 13 02 017 000 Versender/Identifikationsnummer festgelegte Identifikationsnummer.
 
 16 15 052 000 Bewilligungsnummer
 
@@ -6730,9 +6766,9 @@ Anzugeben ist die Bewilligungsnummer des betreffenden Ortes.
 
 16 15 053 000 Zusätzliche Kennung
 
-Damit der Ort, auf den sich eine EORI-Nummer, eine Kennnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens oder eine Bewilligung bezieht, genauer angegeben werden kann ist, soweit verfügbar, bei mehreren Räumlichkeiten der entsprechende Code anzugeben.
+Damit der Ort, auf den sich eine EORI-Nummer, eine Identifikationsnummer des Wirtschaftsbeteiligten in einem Land des gemeinsamen Versandverfahrens oder eine Bewilligung bezieht, genauer angegeben werden kann, ist bei mehreren Räumlichkeiten der entsprechende Code anzugeben, soweit verfügbar.
 
-16 15 018 000 Anschrift:
+16 15 018 000 Anschrift
 
 16 15 018 019 Strasse und Hausnummer
 
@@ -6748,7 +6784,7 @@ Ländercode gemäss einleitender Bemerkung 8 Nummer 3.
 
 16 15 018 021 Postleitzahl
 
-Anzugeben ist die Postleitzahl für die entsprechende Anschrift.
+Anzugeben ist die massgebliche Postleitzahl für die entsprechende Anschrift.
 
 16 15 018 022 Ort
 
@@ -6788,7 +6824,7 @@ Anzugeben ist die Telefonnummer der Kontaktperson.
 
 Anzugeben ist die E-Mail-Adresse der Kontaktperson.
 
-16 17 000 000 Vorgeschriebene Beförderungsstrecke
+16 17 000 000 Vorgeschriebene Beförderungsstrecke***
 
 Unter Verwendung der entsprechenden Codes ist anzugeben, ob die vorgeschriebene Beförderungsstrecke angewendet wird.
 
@@ -6800,15 +6836,15 @@ Die folgenden Codes sind zu verwenden:
 
 | 0 | Die Waren müssen nicht auf einer vorgeschriebenen Beförderungsstrecke von der Abgangszollstelle zur Bestimmungszollstelle befördert werden. |
 |---|---|
-| 1 | Die Waren müssen auf einer vorgeschriebenen Beförderungsstrecke von der Abgangszollstelle zur Bestimmungszollstelle befördert. |
+| 1 | Die Waren müssen auf einer vorgeschriebenen Beförderungsstrecke von der Abgangszollstelle zur Bestimmungszollstelle befördert werden. |
 
-Gruppe 17 — Zollstellen
+Gruppe 17 – Zollstellen
 
 17 03 000 000 Abgangszollstelle
 
 17 03 001 000 Referenznummer
 
-Unter Verwendung der entsprechenden Codes ist die Kennnummer der Zollstelle anzugeben, an der das Versandverfahren beginnen soll.
+Unter Verwendung der entsprechenden Codes ist die Referenznummer der Zollstelle anzugeben, an der das Versandverfahren beginnen soll.
 
 Die zu verwendenden Codes sind:
 
@@ -6818,9 +6854,9 @@ Die Kennung der Zollstelle richtet sich nach der für D.E. 17 05 001 000 Bestimm
 
 17 04 001 000 Referenznummer
 
-Anzugeben ist der Code für die Zollstelle, die für den Eingangsort in das Zollgebiet einer Vertragspartei zuständig ist, wenn die Waren im Versandverfahren befördert werden, oder die Zollstelle, die für den Ausgangsort aus dem Zollgebiet einer Vertragspartei zuständig ist, wenn die Waren dieses Zollgebiet im Verlauf eines Versandverfahrens über eine Grenze zwischen dieser Vertragspartei und einem Drittland verlassen.
+Anzugeben ist der Code für die Zollstelle, die für den Eingangsort in das Zollgebiet einer Vertragspartei zuständig ist, wenn die Waren im Versandverfahren befördert werden, oder die Zollstelle, die für den Ort des Ausgangs aus dem Zollgebiet einer Vertragspartei zuständig ist, wenn die Waren dieses Zollgebiet im Verlauf eines Versandverfahrens über eine Grenze zwischen dieser Vertragspartei und einem Drittland verlassen.
 
-Unter Verwendung des entsprechenden Codes ist die Kennnummer der betreffenden Zollstelle anzugeben.
+Unter Verwendung des entsprechenden Codes ist die Referenznummer der betreffenden Zollstelle anzugeben.
 
 Die zu verwendenden Codes sind:
 
@@ -6830,17 +6866,16 @@ Die Kennung der Zollstelle richtet sich nach der für D.E. 17 05 001 000 Bestimm
 
 17 05 001 000 Referenznummer
 
-Unter Verwendung der entsprechenden Codes ist die Kennnummer der Zollstelle anzugeben, bei der das Versandverfahren endet.
+Unter Verwendung der entsprechenden Codes ist die Identifikationsnummer der Zollstelle anzugeben, bei der das Versandverfahren endet.
 
 Die zu verwendenden Codes und Formate sind:
 
 Die Codes (an8) haben folgende Struktur:
 
-Die ersten beiden Zeichen (a2) geben mittels des Ländercodes gemäss einleitender Bemerkung 8 Nummer 3 das Land an,
-
-die nächsten sechs Zeichen (an6) stehen für die betreffende Zollstelle in dem Land. Hierfür wird folgende Struktur empfohlen:
-
-Die ersten drei Zeichen (an3) stehen für den UN/LOCODE (Ortsbezeichnung) gefolgt von einer dreistelligen nationalen alphanumerischen Unterteilung (an3). Wird die Unterteilung nicht in Anspruch genommen, ist «000» anzugeben.
+- – Die ersten beiden Zeichen (a2) geben mittels des Ländercodes gemäss einleitender Bemerkung 8 Nummer 3 das Land an;
+- –
+  die nächsten sechs Zeichen (an6) stehen für die betreffende Zollstelle in dem Land. Hierfür wird folgende Struktur empfohlen:
+  - – Die ersten drei Zeichen (an3) stehen für den UN/LOCODE (Ortsbezeichnung) gefolgt von einer dreistelligen nationalen alphanumerischen Unterteilung (an3). Wird die Unterteilung nicht in Anspruch genommen, ist «000» anzugeben.
 
 Beispiel: BEBRU000: BE = ISO 3166 für Belgien, BRU = UN/LOCODE für die Stadt Brüssel, 000 für die nicht in Anspruch genommene Unterteilung.
 
@@ -6848,7 +6883,7 @@ Beispiel: BEBRU000: BE = ISO 3166 für Belgien, BRU = UN/LOCODE für die Stadt B
 
 17 06 001 000 Referenznummer
 
-Unter Verwendung des entsprechenden Codes ist die Kennnummer der betreffenden Zollstelle anzugeben.
+Unter Verwendung des entsprechenden Codes ist die Identifikationsnummer der betreffenden Zollstelle anzugeben.
 
 Dieses Datenelement ist erforderlich, wenn die Anmeldung zum Versandverfahren mit der summarischen Ausgangsanmeldung kombiniert wird. Anzugeben ist der Code der vorgesehenen Zollstelle, an der der Versandvorgang den Sicherheitsbereich verlässt.
 
@@ -6858,7 +6893,7 @@ Die zu verwendenden Codes sind:
 
 Die Kennung der Zollstelle richtet sich nach der für D.E. 17 05 001 000 Bestimmungszollstelle/Referenznummer festgelegten Struktur.
 
-Gruppe 18 — Nämlichkeit der Waren
+Gruppe 18 – Nämlichkeit der Waren
 
 18 01 000 000 Eigenmasse
 
@@ -6866,11 +6901,14 @@ Anzugeben ist die Eigenmasse der in der entsprechenden Warenposition beschrieben
 
 Wenn die Eigenmasse mehr als 1 kg beträgt und einen Bruchteil der Masseinheit (kg) umfasst, kann wie folgt ab- oder aufgerundet werden:
 
-von 0,001 bis 0,499: abrunden auf das niedrigere ganze Kilogramm;
-
-von 0,5 bis 0,999: aufrunden auf das höhere ganze Kilogramm.
+- – von 0,001 bis 0,499: abrunden auf das ganze Kilogramm;
+- – von 0,5 bis 0,999: aufrunden auf das ganze Kilogramm.
 
 Beträgt die Eigenmasse weniger als 1 kg, so ist «0,» gefolgt von maximal sechs Dezimalstellen anzugeben, wobei alle Nullen am Ende der Menge weggelassen werden (z. B. 0,123 für ein Packstück von 123 Gramm, 0,00304 für ein Packstück von 3 Gramm und 40 Milligramm oder 0,000654 für ein Packstück von 654 Milligramm).
+
+18 02 000 000 Besondere Masseinheiten°°° Besondere Masseinheit***
+
+Sofern erforderlich ist die Menge der betreffenden Position in der Masseinheit anzugeben, die in den Unionsvorschriften, wie im TARIC veröffentlicht, vorgesehen ist.
 
 18 04 000 000 Rohmasse
 
@@ -6878,9 +6916,8 @@ Die Rohmasse ist das Gewicht der Ware einschliesslich Verpackung, ausgenommen je
 
 Wenn die Rohmasse mehr als 1 kg beträgt und einen Bruchteil der Masseinheit (kg) umfasst, kann wie folgt ab- oder aufgerundet werden:
 
-von 0,001 bis 0,499: abrunden auf das niedrigere ganze Kilogramm;
-
-von 0,5 bis 0,999: aufrunden auf das höhere ganze Kilogramm.
+- – von 0,001 bis 0,499: abrunden auf das ganze Kilogramm;
+- – von 0,5 bis 0,999: aufrunden auf das ganze Kilogramm.
 
 Beträgt die Rohmasse weniger als 1 kg, so ist «0,» gefolgt von maximal sechs Dezimalstellen anzugeben, wobei alle Nullen am Ende der Menge weggelassen werden (z. B. 0,123 für ein Packstück von 123 Gramm, 0,00304 für ein Packstück von 3 Gramm und 40 Milligramm oder 0,000654 für ein Packstück von 654 Milligramm).
 
@@ -6890,7 +6927,7 @@ Betrifft die Anmeldung mehrere Warenpositionen, die sich auf Waren beziehen, die
 
 18 05 000 000 Warenbezeichnung
 
-Legt der Anmelder die CUS-Nummer für chemische Stoffe und Zubereitungen vor, können die Länder davon absehen, eine genaue Beschreibung der Waren zu verlangen.
+Legt der Anmelder oder der Inhaber des Versandverfahrens die CUS-Nummer für chemische Stoffe und Zubereitungen vor, können die Länder davon absehen, eine genaue Beschreibung der Waren zu verlangen.
 
 Es handelt sich um die übliche Handelsbezeichnung. Ist die Warennummer anzugeben, so muss diese Bezeichnung so genau sein, dass sie die Einreihung der Ware ermöglicht.
 
@@ -6898,13 +6935,13 @@ Es handelt sich um die übliche Handelsbezeichnung. Ist die Warennummer anzugebe
 
 Dieses Datenelement bezieht sich auf Einzelheiten der Verpackung der Waren, die Gegenstand der Anmeldung oder Mitteilung sind.
 
-18 06 003 000 Art der Packstücke
+18 06 003 000 Art der Verpackung
 
-Code für die Art der Packstücke.
+Code für die Art der Verpackung.
 
 Die zu verwendenden Codes sind:
 
-Code für die Art der Packstücke gemäss einleitender Bemerkung 8 Nummer 1.
+Code für die Art der Verpackung gemäss einleitender Bemerkung 8 Nummer 1.
 
 18 06 004 000 Anzahl der Packstücke
 
@@ -6916,11 +6953,15 @@ Bei Schüttgut ist diese Angabe nicht erforderlich.
 
 Angabe der Zeichen und Nummern auf Beförderungseinheiten oder Verpackungen in freier Form.
 
+18 07 000 000 Gefahrgut
+
+18 07 055 000 UN-Nummer für Gefahrgut
+
+Die UN-Gefahrgutnummer (UNDG) ist eine Seriennummer, die die Vereinten Nationen den in einer Liste der am häufigsten beförderten Gefahrgüter enthaltenen Stoffen und Artikeln zuweist.
+
 18 08 000 000 CUS-Nummer
 
-Die CUS-Nummer (Customs Union and Statistics) ist eine Kennung, die chemischen Stoffen und Zubereitungen im Rahmen des Europäischen Zollinventars chemischer Erzeugnisse (ECICS) zugewiesen wird.
-
-Ist für die betreffenden Waren in den Rechtsvorschriften der Vertragsparteien keine Massnahme festgelegt, kann der Anmelder diese Nummer auf freiwilliger Basis angeben, d. h. wenn die Vorlage dieser Nummer einen geringeren Aufwand bedeuten würde als eine vollständige Beschreibung der Ware.
+Anzugeben ist die CUS-Nummer (Customs Union and Statistics), die im Rahmen des Europäischen Zollinventars chemischer Erzeugnisse (ECICS) zugewiesen wird.
 
 Die zu verwendenden Codes sind:
 
@@ -6928,9 +6969,9 @@ CUS-Nummer gemäss einleitender Bemerkung 8 Nummer 9.
 
 18 09 000 000 Warennummer
 
-Es ist mindestens der Code der Unterposition des Harmonisierten Systems zu verwenden.
+Erforderlichenfalls ist mindestens der Code der Unterposition des Harmonisierten Systems zu verwenden.
 
-18 09 056 000 Code der Unterpositionen des Harmonisierten Systems
+18 09 056 000 Code der Unterposition des Harmonisierten Systems*
 
 Anzugeben ist der Code der Unterposition des Harmonisierten Systems (sechsstelliger HS-Code).
 
@@ -6946,9 +6987,9 @@ Die zu verwendenden Codes sind:
 
 Die Codes sind in der TARIC-Datenbank enthalten.
 
-Gruppe 19 — Angaben zur Beförderung (Art, Mittel und Ausrüstung)
+Gruppe 19 – Angaben zur Beförderung (Art, Mittel und Ausrüstung)
 
-19 01 000 000 Container-Kennnummer
+19 01 000 000 Container-Indikator
 
 Unter Verwendung des entsprechenden Codes ist die voraussichtliche Situation beim Überschreiten der Aussengrenze der Vertragspartei anzugeben, und zwar auf der Grundlage der Informationen, die zum Zeitpunkt der Erfüllung der Förmlichkeiten des Versandverfahrens verfügbar sind.
 
@@ -6959,6 +7000,12 @@ Folgende Codes sind zu verwenden:
 | 0 | Nicht in Containern beförderte Waren |
 |---|---|
 | 1 | In Containern beförderte Waren |
+
+19 02 000 000 Nummer der Beförderung
+
+Fahrtkennung des Beförderungsmittels, z. B. Reisenummer, die IATA-Flugnummer oder Fahrtnummer, soweit anwendbar.
+
+Werden bei der Beförderung auf dem Luftweg Waren von dem Luftfahrtunternehmen im Rahmen einer Code-Sharing-Vereinbarung oder einer ähnlichen vertraglichen Vereinbarung mit Partnern befördert, so ist die Flugnummer der Partner zu verwenden.
 
 19 03 000 000 Verkehrszweig an der Grenze
 
@@ -6975,8 +7022,8 @@ Folgende Codes sind zu verwenden:
 | 3 | Strassenverkehr |
 | 4 | Luftverkehr |
 | 5 | Postverkehr (aktiver Verkehrszweig unbekannt) |
-| 7 | Fest installierte Transporteinrichtungen |
-| 8 | Binnenschifffahrt |
+| 7 | Feste Transporteinrichtungen |
+| 8 | Beförderung auf Binnenwasserstrassen |
 | 9 | Sonstiger Verkehrszweig (d. h. Eigenantrieb) |
 
 19 04 000 000 Inländischer Verkehrszweig
@@ -6985,11 +7032,11 @@ Unter Verwendung des entsprechenden Codes ist der beim Abgang benutzte Verkehrsz
 
 Die zu verwendenden Codes sind:
 
-Die in diesem Titel für D.E. 19 03 000 000 Verkehrszweig an der Grenze vorgesehenen Codes sind zu verwenden.
+Zu verwenden sind die in diesem Titel für D.E. 19 03 000 000 Verkehrszweig an der Grenze vorgesehenen Codes.
 
 19 05 000 000 Beförderungsmittel beim Abgang
 
-19 05 017 000 Kennnummer
+19 05 017 000 Identifikationsnummer
 
 Anzugeben ist bei der Beförderung auf dem Seeweg oder auf Binnenwasserstrassen die IMO-Schiffsnummer bzw. die einheitliche europäische Schiffsnummer (ENI-Nummer).
 
@@ -6997,16 +7044,16 @@ Für andere Beförderungsarten gilt folgende Kennzeichnung:
 
 | Beförderungsmittel | Kennzeichnung |
 |---|---|
-| Beförderung auf Binnenwasserstrassen | Schiffsname |
+| Beförderung auf Binnenwasserstrassen | IMO-Schiffsnummer oder einheitliche europäische Schiffsnummer (ENI) |
 | Beförderung auf dem Luftweg | Nummer und Datum des Fluges (liegt die Flugnummer nicht vor, so ist die Zulassungsnummer des Flugzeuges anzugeben) |
 | Beförderung auf der Strasse | Kennzeichen des Fahrzeugs/Aufliegers |
 | Beförderung im Eisenbahnverkehr | Wagennummer |
 
 Erfolgt die Beförderung der Waren durch eine Zugmaschine und einen Auflieger, so sind die Kennzeichen von Zugmaschine und Auflieger anzugeben. Ist das Kennzeichen der Zugmaschine nicht bekannt, so ist das Kennzeichen des Aufliegers anzugeben.
 
-19 05 061 000 Art der Identifizierung
+19 05 061 000 Art der Identifikation
 
-Unter Verwendung des entsprechenden Codes ist die Art der Kennnummer anzugeben.
+Unter Verwendung des entsprechenden Codes ist die Art der Identifikationsnummer anzugeben.
 
 Die zu verwendenden Codes sind:
 
@@ -7055,9 +7102,9 @@ Falls zutreffend ist bei Containern, die der Norm ISO 6346 unterliegen, die vom 
 
 Bei Wechselbehältern und Sattelanhängern ist der durch die Europäische Norm EN 13044 eingeführte ILU-Code (Code zur Identifizierung intermodaler Ladeeinheiten) zu verwenden.
 
-19 08 000 000 Aktives Grenzverkehrsmittel
+19 08 000 000 Grenzüberschreitendes aktives Beförderungsmittel
 
-19 08 000 047 Referenznummer der Zollstelle an der Grenze
+19 08 084 000 Zollstelle an der Grenze
 
 Unter Verwendung des entsprechenden Codes ist die Referenznummer der Zollstelle anzugeben, bei der das aktive Beförderungsmittel die Grenze der Vertragspartei überschreitet.
 
@@ -7065,32 +7112,32 @@ Die zu verwendenden Codes sind:
 
 Die Kennung der Zollstelle richtet sich nach der für D.E. 17 05 001 000 Bestimmungszollstelle/Referenznummer festgelegten Struktur.
 
-19 08 017 000 Kennnummer
+19 08 017 000 Identifikationsnummer
 
 Anzugeben ist das Kennzeichen des aktiven Beförderungsmittels beim Überschreiten der Grenze der Vertragspartei.
 
-Handelt es sich um Huckepackverkehr oder werden mehrere Beförderungsmittel benutzt, so ist das aktive Beförderungsmittel dasjenige, das für den Antrieb der Zusammenstellung sorgt. Beispiel: Im Falle «Lastkraftwagen auf Seeschiff» ist das Schiff das aktive Beförderungsmittel. Im Falle «Zugmaschine mit Auflieger» ist die Zugmaschine das aktive Beförderungsmittel. Je nach Beförderungsmittel sind zur Kennzeichnung folgende Angaben zu machen:
+Handelt es sich um Huckepackverkehr oder werden mehrere Beförderungsmittel benutzt, so ist das aktive Beförderungsmittel dasjenige, das für den Antrieb der Zusammenstellung sorgt. Beispiel: Im Falle «Lastkraftwagen auf Seeschiff» ist das Schiff das aktive Beförderungsmittel. Im Falle «Zugmaschine mit Auflieger» ist die Zugmaschine das aktive Beförderungsmittel. Je nach Beförderungsmittel sind zur Kennzeichnung folgende Angaben zu machen: Beförderungsmittel:
 
 | Beförderungsmittel | Kennzeichnung |
 |---|---|
-| Beförderung auf dem Seeweg <br>und auf Binnenwasserstrassen | Schiffsname |
+| Beförderung auf dem Seeweg und auf Binnenwasserstrassen | Schiffsname |
 | Beförderung auf dem Luftweg | Nummer und Datum des Fluges (liegt die Flugnummer nicht vor, so ist die Zulassungsnummer des Flugzeuges anzugeben) |
 | Beförderung auf der Strasse | Kennzeichen des Fahrzeugs/Aufliegers |
 | Beförderung im Eisenbahnverkehr | Wagennummer |
 
-19 08 061 000 Art der Identifizierung
+19 08 061 000 Art der Identifikation
 
-Unter Verwendung des entsprechenden Codes ist die Art der Kennnummer anzugeben.
+Unter Verwendung des entsprechenden Codes ist die Art der Identifikationsnummer anzugeben.
 
 Die zu verwendenden Codes sind:
 
-Die in diesem Titel für D.E. 19 05 061 000 Beförderungsmittel beim Abgang/Art der Identifizierung festgelegten Codes sind zu verwenden.
+Die in diesem Titel für D.E. 19 05 061 000 Beförderungsmittel beim Abgang/Art der Identifikation festgelegten Codes sind zu verwenden.
 
 19 08 062 000 Staatszugehörigkeit
 
 Unter Verwendung des entsprechenden Codes ist die Staatszugehörigkeit des beim Überschreiten der Grenze der Vertragspartei benutzten aktiven Beförderungsmittels anzugeben.
 
-Handelt es sich um Huckepackverkehr oder werden mehrere Beförderungsmittel benutzt, so ist das aktive Beförderungsmittel dasjenige, das für den Antrieb der Zusammenstellung sorgt. Beispiel: Im Falle «Lastkraftwagen auf Seeschiff» ist das Schiff das aktive Beförderungsmittel. Im Falle «Zugmaschine mit Auflieger» ist die Zugmaschine das aktive Beförderungsmittel.
+Handelt es sich um Huckepackverkehr oder werden mehrere Beförderungsmittel benutzt, so ist das aktive Beförderungsmittel dasjenige, das für den Antrieb der Zusammenstellung sorgt. Beispiel: Im Falle ‚Lastkraftwagen auf Seeschiff’ ist das Schiff das aktive Beförderungsmittel. Im Falle ‚Zugmaschine mit Auflieger’ ist die Zugmaschine das aktive Beförderungsmittel.
 
 Die zu verwendenden Codes sind:
 
@@ -7102,7 +7149,7 @@ Fahrtkennung des Beförderungsmittels, z. B. Reisenummer, die IATA-Flugnummer od
 
 Werden bei der Beförderung auf dem Luftweg Waren von dem Luftfahrtunternehmen im Rahmen einer Code-Sharing-Vereinbarung oder einer ähnlichen vertraglichen Vereinbarung mit Partnern befördert, so ist die Flugnummer der Partner zu verwenden.
 
-19 10 000 000 Verschluss:
+19 10 000 000 Verschluss
 
 19 10 068 000 Anzahl der Verschlüsse
 
@@ -7112,7 +7159,7 @@ Anzugeben ist die Anzahl der gegebenenfalls an der Beförderungsausrüstung ange
 
 Die Angabe ist zu machen, wenn die Anmeldung von einem zugelassenen Versender abgegeben wird, sofern die ihm erteilte Bewilligung die Verwendung von besonderen Verschlüssen vorsieht oder wenn einem Inhaber des Versandverfahrens eine Bewilligung zur Verwendung von besonderen Verschlüssen erteilt worden ist.
 
-Gruppe 99 — Sonstige Datenelemente (statistische Daten, Sicherheitsleistungen, Daten im Zusammenhang mit dem Zolltarif)
+Gruppe 99 – Sonstige Datenelemente (statistische Daten, Sicherheitsleistungen, Daten im Zusammenhang mit dem Zolltarif)
 
 99 02 000 000 Art der Sicherheitsleistung
 
@@ -7126,7 +7173,7 @@ Folgende Codes sind zu verwenden:
 |---|---|
 | 0 | Befreiung von der Sicherheitsleistung (Artikel 75 Absatz 2 Buchstabe c der Anlage I) |
 | 1 | Gesamtsicherheit (Artikel 75 Absatz 1 und Absatz 2 Buchstaben a und b der Anlage I) |
-| 2 | Einzelsicherheit mit Verpflichtungserklärung eines Bürgen (Artikel 20 der Anlage I). |
+| 2 | Einzelsicherheit mit Verpflichtungserklärung eines Bürgen (Artikel 20 der Anlage I) |
 | 3 | Einzelsicherheit in bar oder einem anderen von den Zollbehörden der Barsicherheit gleichgestellten Zahlungsmittel in Euro oder der Währung des Landes, in dem die Sicherheit verlangt wird (Artikel 19 der Anlage I) |
 | 4 | Einzelsicherheit mit Sicherheitstiteln (Artikel 21 der Anlage I) |
 | 8 | Befreiung von der Sicherheitsleistung für bestimmte öffentliche Einrichtungen* |
@@ -7139,9 +7186,9 @@ Folgende Codes sind zu verwenden:
 
 * Für Mitgliedstaaten der Europäischen Union.
 
-99 03 000 000 Referenznummer der Sicherheitsleistung
+99 03 000 000 Referenz der Sicherheitsleistung
 
-99 03 069 000 Sicherheits-Referenznummer
+99 03 069 000 GRN
 
 Anzugeben ist die Referenznummer der Sicherheitsleistung.
 
@@ -7161,397 +7208,40 @@ Währungscode gemäss einleitender Bemerkung 8 Nummer 2.
 
 Anzugeben ist der Betrag der Zollschuld, der im Zusammenhang mit der betreffenden Anmeldung entstehen kann oder entstanden ist und somit durch die Sicherheitsleistung gedeckt werden muss.
 
-99 03 073 000 Andere Zeichen der Sicherheitsleistung
+99 03 073 000 Andere Referenz der Sicherheitsleistung
 
-Anzugeben ist die Referenznummer der anderen Sicherheitsleistung, die für den Vorgang verwendet wurde.
+Anzugeben ist eine Referenz für die Sicherheitsleistung, bei der es sich nicht um die Referenznummer der Sicherheitsleistung (GRN) handelt.
+
+99 04 000 000 Spezifische Referenz der Sicherheitsleistung
+
+Alle verwendeten relevanten Spalten der Datenanforderungstabelle:
+
+Anzugeben ist eine Referenz für die Sicherheitsleistung, bei der es sich nicht um die Referenznummer der Sicherheitsleistung (GRN) handelt.
 
 ## Titel IV: Sprachenvermerke und entsprechende Codes
 
-| Sprachenvermerke | Beschreibung |  |
-|---|---|---|
-| BG | Ограничена валидност | Beschränkte Geltung – 99200 |
-| CS | Omezená platnost |  |
-| DA | Begrænset gyldighed |  |
-| DE | Beschränkte Geltung |  |
-| EE | Piiratud kehtivus |  |
-| EL | Περιορισμένη ισχύς |  |
-| EN | Limited validity |  |
-| ES | Validez limitada |  |
-| FI | Voimassa rajoitetusti |  |
-| FR | Validité limitée |  |
-| GA | Bailíocht theoranta |  |
-| HR | Ograničena valjanost |  |
-| HU | Korlátozott érvényű |  |
-| IS | Takmarkað gildissvið |  |
-| IT | Validità limitata |  |
-| LT | Galiojimas apribotas |  |
-| LV | Ierobežots derīgums |  |
-| MK | Ограничено важење |  |
-| MT | Validità limitata |  |
-| NL | Beperkte geldigheid |  |
-| NO | Begrenset gyldighet |  |
-| PL | Ograniczona ważność |  |
-| PT | Validade limitada |  |
-| RO | Validitate limitată |  |
-| RS | Ограничена важност |  |
-| SK | Obmedzená platnosť |  |
-| SL | Omejena veljavnost |  |
-| SV | Begränsad giltighet |  |
-| TR | Sınırlı Geçerli |  |
-| BG | Освободено | Befreiung – 99201 |
-| CS | Osvobození |  |
-| DA | Fritaget |  |
-| DE | Befreiung |  |
-| EE | Loobutud |  |
-| EL | Απαλλαγή |  |
-| EN | Waiver |  |
-| ES | Dispensa |  |
-| FI | Vapautettu |  |
-| FR | Dispense |  |
-| GA | Tarscaoileadh |  |
-| HR | Oslobođeno |  |
-| HU | Mentesség |  |
-| IS | Undanþegið |  |
-| IT | Dispensa |  |
-| LT | Leista neplombuoti |  |
-| LV | Derīgs bez zīmoga |  |
-| MK | Изземање |  |
-| MT | Tneħħija |  |
-| NL | Vrijstelling |  |
-| NO | Fritak |  |
-| PL | Zwolnienie |  |
-| PT | Dispensa |  |
-| RO | Derogarea |  |
-| RS | Ослобођење |  |
-| SK | Upustenie |  |
-| SL | Opustitev |  |
-| SV | Befrielse |  |
-| TR | Vazgeçme |  |
-| BG | Алтернативно доказателство | Alternativnachweis – 99202 |
-| CS | Alternativní důkaz |  |
-| DA | Alternativt bevis |  |
-| DE | Alternativnachweis |  |
-| EE | Alternatiivsed tõendid |  |
-| EL | Εναλλακτική απόδειξη |  |
-| EN | Alternative proof |  |
-| ES | Prueba alternativa |  |
-| FI | Vaihtoehtoinen todiste |  |
-| FR | Preuve alternative |  |
-| GA | Cruthúnas malartach |  |
-| HR | Alternativni dokaz |  |
-| HU | Alternatív igazolás |  |
-| IS | Önnur sönnun |  |
-| IT | Prova alternativa |  |
-| LT | Alternatyvusis įrodymas |  |
-| LV | Alternatīvs pierādījums |  |
-| MK | Алтернативен доказ |  |
-| MT | Prova alternattiva |  |
-| NL | Alternatief bewijs |  |
-| NO | Alternativt bevis |  |
-| PL | Alternatywny dowód |  |
-| PT | Prova alternativa |  |
-| RO | Probă alternativă |  |
-| RS | Алтернативни доказ |  |
-| SK | Alternatívny dôkaz |  |
-| SL | Alternativno dokazilo |  |
-| SV | Alternativt bevis |  |
-| TR | Alternatif Kanıt |  |
-| BG | Различия: митническо учреждение, където <br>стоките са представени ……………… <br>(наименование и страна) | Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte … (Name und Land) – 99203 |
-| CS | Nesrovnalosti: úřad, kterému bylo zboží předloženo ……………… (název a země) |  |
-| DA | Forskelle: det sted, hvor varerne blev frembudt …………………….. (navn og land) |  |
-| DE | Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ……. (Name und Land) |  |
-| EE | Erinevused: asutus, kuhu kaup esitati ……………………………………… (nimi ja riik) |  |
-| EL | Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο …….. (Όνομα και χώρα) |  |
-| EN | Differences: office where goods were presented …………….. (name and country) |  |
-| ES | Diferencias: mercancías presentadas en la oficina ………………… (nombre y país) |  |
-| FI | Muutos: toimipaikka, jossa tavarat esitetty …………………………….. (nimi ja maa) |  |
-| FR | Différences: marchandises présentées au bureau ……………………… (nom et pays) |  |
-| GA | Difríochtaí: oifig inár cuireadh na hearraí i láthair … (ainm agus tír) |  |
-| HR | Razlike: Carinarnica kojoj je roba podnesena ……………………….. (naziv i zemlja) |  |
-| HU | Eltérések: hivatal, ahol az áruk bemutatása megtörtént ………….. (név és ország) |  |
-| IS | Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ……… (nafn og land) |  |
-| IT | Differenze: ufficio al quale sono state presentate le merci …….. (nome e paese) |  |
-| LT | Skirtumai: įstaiga, kuriai pateiktos prekės ……………… (pavadinimas ir valstybė) |  |
-| LV | Atšķirības: muitas iestāde, kurā preces tika uzrādītas ……………… (nosaukums un valsts) |  |
-| MK | Разлики: Испостава каде стоките се ставени на увид ………. (назив и земја) |  |
-| MT | Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż) |  |
-| NL | Verschillen: kantoor waar de goederen zijn aangebracht ……….. (naam en land) |  |
-| NO | Forskjell: det tollsted hvor varene ble fremlagt ……………………… (navn og land) |  |
-| PL | Niezgodności: urząd, w którym przedstawiono towar ……………… (nazwa i kraj) |  |
-| PT | Diferenças: mercadorias apresentadas na estância …………………… (nome e país) |  |
-| RO | Diferențe: mărfuri prezentate la biroul vamal ………………………… (nume și țara) |  |
-| RS | Разлике: царински орган којем је предата роба ……………… (назив и земља) |  |
-| SK | Rozdiely: úrad, ktorému bol tovar predložený …………………… (názov a krajina) |  |
-| SL | Razlike: urad, pri katerem je bilo blago predloženo …………… (naziv in država) |  |
-| SV | Avvikelse: tullkontor där varorna anmäldes ………………………… (namn och land) |  |
-| TR | Değişiklikler: Eşyanın sunulduğu idare ……………………………….. (adı ve ülkesi). |  |
-| BG | Излизането от …………………… подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …, | Ausgang aus … gemäss Verordnung/Richtlinie/ Beschluss Nr. … Beschränkungen oder Abgaben unterworfen – 99204 |
-| CS | Výstup ze ……………………………………… podléhá omezením nebo dávkám podle nařízení/směrnice/<br>rozhodnutí č. … |  |
-| DA | Udpassage fra …………………… undergivet restriktioner eller afgifter i henhold til forordning/direktiv/<br>afgørelse nr. … |  |
-| DE | Ausgang aus …………………… — gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen. |  |
-| EE | ………………….. territooriumilt väljumise suhtes kohaldatakse piiranguid ja makse vastavalt määrusele/direktiivile/otsusele nr … |  |
-| EL | Η έξοδος από ……………………. υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. … |  |
-| EN | Exit from ……………………………………….. subject to restrictions or charges under Regulation/Directive/<br>Decision N<sup>o</sup> … |  |
-| ES | Salida de ………… sometida a restricciones o imposiciones en virtud del (de la) Reglamento/<br>Directiva/Decisión n<sup>o</sup> … |  |
-| FI | ……… …….. vientiin sovelletaan asetuksen/<br>direktiivin/päätöksen N:o … mukaisia rajoituksia tai maksuja |  |
-| FR | Sortie de …… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> … |  |
-| GA | Scoir faoi réir srianta nó muirir faoin Uimhir Rialachán/ Treoir/Cinneadh … |  |
-| HR | Izlaz iz …………………………….. podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br … |  |
-| HU | A kilépés ……………. területéről a …………….. rendelet/irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esik |  |
-| IS | Útflutningur frá …………………………. háð takmörkunum eða gjöldum samkvæmt reglugerð/fyrirmælum/ákvörðun nr. …. |  |
-| IT | Uscita dal ………………… soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/<br>decisione n. … |  |
-| LT | Išvežimui iš …………………………… taikomi apribojimai arba mokesčiai, nustatyti Reglamentu/Direktyva/Sprendimu Nr. … |  |
-| LV | Izvešana no ………………. , piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/Direktīvu/Lēmumu Nr. … |  |
-| MK | Излез од ……………………….. предмет на ограничувања или давачки согласно Уредба/Директива/Решение № …. |  |
-| MT | Ħruġ mill-……………………………….. suġġett għal restrizzjonijiet jew ħlasijiet taħt Regola/Direttiva/Deċiżjoni Nru … |  |
-| NL | Bij uitgang uit de …………………………….. zijn de beperkingen of heffingen van Verordening/Richtlijn/<br>Besluit nr. … van toepassing. |  |
-| NO | Utførsel fra ………………………. underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/vedtak nr. …. |  |
-| PL | Wyprowadzenie z …………………. podlega ograniczeniom lub opłatom zgodnie z rozporządzeniem/dyrektywą/decyzją nr … |  |
-| PT | Saída da …………………………………… sujeita a restrições ou a imposições pelo(a) Regulamento/Directiva/<br>Decisão n.° … |  |
-| RO | Ieșire din ………………………………. supusă restricțiilor sau impunerilor în temeiul Regulamentului/Directivei/Deciziei nr … |  |
-| RS | Излаз из ……………………. подлеже ограничењима или дажбинама на основу Уредбе/Директиве/Одлуке бр … |  |
-| SK | Výstup z ………………………………… podlieha obmedzeniam alebo platbám podľa nariadenia/smernice/rozhodnutia č. …. |  |
-| SL | Iznos iz …………………….. zavezan omejitvam ali obveznim dajatvam na podlagi Uredbe/Direktive/<br>Odločbe št. … |  |
-| SV | Utförsel från ………………. underkastad restriktioner eller avgifter i enlighet med förordning/direktiv/beslut nr … |  |
-| TR | Eşyanın ………….. 'dan çıkışı…………… . No.lu Tüzük/Direktif/Karar kapsamında kısıtlamalara veya mali yükümlülüklere tabidir |  |
-| BG | Одобрен изпращач | Zugelassener Versender – 99206 |
-| CS | Schválený odesílatel |  |
-| DA | Godkendt afsender |  |
-| DE | Zugelassener Versender |  |
-| EE | Volitatud kaubasaatja |  |
-| EL | Εγκεκριμένος αποστολέας |  |
-| EN | Authorised consignor |  |
-| ES | Expedidor autorizado |  |
-| FI | Valtuutettu lähettäjä |  |
-| FR | Expéditeur agréé |  |
-| GA | Coinsíneoir údaraithe |  |
-| HR | Ovlašteni pošiljatelj |  |
-| HU | Engedélyezett feladó |  |
-| IS | Viðurkenndur sendandi |  |
-| IT | Speditore autorizzato |  |
-| LT | Įgaliotas siuntėjas |  |
-| LV | Atzītais nosūtītājs |  |
-| MK | Овластен испраќач |  |
-| MT | Awtorizzat li jibgħat |  |
-| NL | Toegelaten afzender |  |
-| NO | Autorisert avsender |  |
-| PL | Upoważniony nadawca |  |
-| PT | Expedidor autorizado |  |
-| RO | Expeditor agreat |  |
-| RS | Овлашћени пошиљалац |  |
-| SK | Schválený odosielateľ |  |
-| SL | Pooblaščeni pošiljatelj |  |
-| SV | Godkänd avsändare |  |
-| TR | İzinli Gönderici |  |
-| BG | Освободен от подпис | Freistellung von der Unterschriftsleistung – 99207 |
-| CS | Podpis se nevyžaduje |  |
-| DA | Fritaget for underskrift |  |
-| DE | Freistellung von der Unterschriftsleistung |  |
-| EE | Allkirjanõudest loobutud |  |
-| EL | Δεν απαιτείται υπογραφή |  |
-| EN | Signature waived |  |
-| ES | Dispensa de firma |  |
-| FI | Vapautettu allekirjoituksesta |  |
-| FR | Dispense de signature |  |
-| GA | Tharscaoileadh an síniú |  |
-| HR | Oslobođeno potpisa |  |
-| HU | Aláírás alól mentesítve |  |
-| IS | Undanþegið undirskrift |  |
-| IT | Dispensa dalla firma |  |
-| LT | Leista nepasirašyti |  |
-| LV | Derīgs bez paraksta |  |
-| MK | Изземање од потпис |  |
-| MT | Firma mhux meħtieġa |  |
-| NL | Van ondertekening vrijgesteld |  |
-| NO | Fritatt for underskrift |  |
-| PL | Zwolniony ze składania podpisu |  |
-| PT | Dispensada a assinatura |  |
-| RO | Dispensă de semnătură |  |
-| RS | Ослобођено од потписа |  |
-| SK | Upustenie od podpisu |  |
-| SL | Opustitev podpisa |  |
-| SV | Befrielse från underskrift |  |
-| TR | İmzadan Vazgeçme |  |
-| BG | ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕ | Gesamtbürgschaft untersagt – 99208 |
-| CS | ZÁKAZ SOUBORNÉ JISTOTY |  |
-| DA | FORBUD MOD SAMLET SIKKERHEDSSTILLELSE |  |
-| DE | GESAMTBÜRGSCHAFT UNTERSAGT |  |
-| EE | ÜLDTAGATISE KASUTAMINE KEELATUD |  |
-| EL | ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗ |  |
-| EN | COMPREHENSIVE GUARANTEE PROHIBITED |  |
-| ES | GARANTÍA GLOBAL PROHIBIDA |  |
-| FI | YLEISVAKUUDEN KÄYTTÖ KIELLETTY |  |
-| FR | GARANTIE GLOBALE INTERDITE |  |
-| GA | RATHAÍOCHT CHUIMSITHEACH COISCTHE |  |
-| HR | ZABRANJENO ZAJEDNIČKO JAMSTVO |  |
-| HU | ÖSSZKEZESSÉG TILOS |  |
-| IS | ALLSHERJARTRYGGING BÖNNUÐ |  |
-| IT | GARANZIA GLOBALE VIETATA |  |
-| LT | NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTA |  |
-| LV | VISPĀRĒJS GALVOJUMS AIZLIEGTS |  |
-| MK | ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈА |  |
-| MT | MHUX PERMESSA GARANZIJA KOMPRENSIVA |  |
-| NL | DOORLOPENDE ZEKERHEID VERBODEN |  |
-| NO | FORBUD MOT BRUK AV UNIVERSALGARANTI |  |
-| PL | ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJ |  |
-| PT | GARANTIA GLOBAL PROIBIDA |  |
-| RO | GARANŢIA GLOBALĂ INTERZISĂ |  |
-| RS | ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕ |  |
-| SK | ZÁKAZ CELKOVEJ ZÁRUKY |  |
-| SL | PREPOVEDANO SPLOŠNO ZAVAROVANJE |  |
-| SV | SAMLAD SÄKERHET FÖRBJUDEN |  |
-| TR | KAPSAMLI TEMİNAT YASAKLANMIȘTIR. |  |
-| BG | ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯ | Unbeschränkte Verwendung – 99209 |
-| CS | NEOMEZENÉ POUŽITÍ |  |
-| DA | UBEGRÆNSET ANVENDELSE |  |
-| DE | UNBESCHRÄNKTE VERWENDUNG |  |
-| EE | PIIRAMATU KASUTAMINE |  |
-| EL | ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗ |  |
-| EN | UNRESTRICTED USE |  |
-| ES | UTILIZACIÓN NO LIMITADA |  |
-| FI | KÄYTTÖÄ EI RAJOITETTU |  |
-| FR | UTILISATION NON LIMITÉE |  |
-| GA | ÚSÁID NEAMHSHRIANTA |  |
-| HR | NEOGRANIČENA UPORABA |  |
-| HU | KORLÁTOZÁS ALÁ NEM ESŐ HASZNÁLAT |  |
-| IS | ÓTAKMÖRKUÐ NOTKUN |  |
-| IT | UTILIZZAZIONE NON LIMITATA |  |
-| LT | NEAPRIBOTAS NAUDOJIMAS |  |
-| LV | NEIEROBEŽOTS IZMANTOJUMS |  |
-| MK | УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕ |  |
-| MT | UŻU MHUX RISTRETT |  |
-| NL | GEBRUIK ONBEPERKT |  |
-| NO | UBEGRENSET BRUK |  |
-| PL | NIEOGRANICZONE KORZYSTANIE |  |
-| PT | UTILIZAÇÃO ILIMITADA |  |
-| RO | UTILIZARE NELIMITATĂ |  |
-| RS | НЕОГРАНИЧЕНА УПОТРЕБА |  |
-| SK | NEOBMEDZENÉ POUŽITIE |  |
-| SL | NEOMEJENA UPORABA |  |
-| SV | OBEGRÄNSAD ANVÄNDNING |  |
-| TR | KISITLANMAMIȘ KULLANIM |  |
-| BG | Издаден впоследствие | Nachträglich ausgestellt – 99210 |
-| CS | Vystaveno dodatečně |  |
-| DA | Udstedt efterfølgende |  |
-| DE | Nachträglich ausgestellt |  |
-| EE | Välja antud tagasiulatuvalt |  |
-| EL | Εκδοθέν εκ των υστέρων |  |
-| EN | Issued retroactively |  |
-| ES | Expedido a posteriori |  |
-| FI | Annettu jälkikäteen |  |
-| FR | Délivré a posteriori |  |
-| GA | Eisithe go haisghníomhach |  |
-| HR | Izdano naknadno |  |
-| HU | Kiadva visszamenőleges hatállyal |  |
-| IS | Útgefið eftir á |  |
-| IT | Rilasciato a posteriori |  |
-| LT | Retrospektyvusis išdavimas |  |
-| LV | Izsniegts retrospektīvi |  |
-| MK | Дополнително издадено |  |
-| MT | Maħruġ b'mod retrospettiv |  |
-| NL | Achteraf afgegeven |  |
-| NO | Utstedt i etterhånd |  |
-| PL | Wystawione retrospektywnie |  |
-| PT | Emitido a posteriori |  |
-| RO | Eliberat ulterior |  |
-| RS | Накнадно издато |  |
-| SK | Vyhotovené dodatočne |  |
-| SL | Izdano naknadno |  |
-| SV | Utfärdat i efterhand |  |
-| TR | Sonradan Düzenlenmiştir |  |
-| BG | Разни | Verschiedene – 99211 |
-| CS | Různí |  |
-| DA | Diverse |  |
-| DE | Verschiedene |  |
-| EE | Erinevad |  |
-| EL | Διάφορα |  |
-| EN | Various |  |
-| ES | Varios |  |
-| FI | Useita |  |
-| FR | Divers |  |
-| GA | Éagsúil |  |
-| HR | Razni |  |
-| HU | Többféle |  |
-| IS | Ýmis |  |
-| IT | Vari |  |
-| LT | Įvairūs |  |
-| LV | Dažādi |  |
-| MK | Различни |  |
-| MT | Diversi |  |
-| NL | Diversen |  |
-| NO | Diverse |  |
-| PL | Różne |  |
-| PT | Diversos |  |
-| RO | Diverse |  |
-| RS | Разно |  |
-| SK | Rôzne |  |
-| SL | Razno |  |
-| SV | Flera |  |
-| TR | Çeșitli |  |
-| BG | Насипно | Lose – 99212 |
-| CS | Volně loženo |  |
-| DA | Bulk |  |
-| DE | Lose |  |
-| EE | Pakendamata |  |
-| EL | Χύμα |  |
-| EN | Bulk |  |
-| ES | A granel |  |
-| FI | Irtotavaraa |  |
-| FR | Vrac |  |
-| GA | Bulc |  |
-| HR | Rasuto |  |
-| HU | Ömlesztett |  |
-| IS | Vara í lausu |  |
-| IT | Alla rinfusa |  |
-| LT | Nesupakuota |  |
-| LV | Berams |  |
-| MK | Рефус |  |
-| MT | Bil-kwantitá |  |
-| NL | Los gestort |  |
-| NO | Bulk |  |
-| PL | Luzem |  |
-| PT | A granel |  |
-| RO | Vrac |  |
-| RS | Расуто |  |
-| SK | Voľne ložené |  |
-| SL | Razsuto |  |
-| SV | Bulk |  |
-| TR | Dökme |  |
-| BG | Изпращач | Versender – 99213 |
-| CS | Odesílatel |  |
-| DA | Afsender |  |
-| DE | Versender |  |
-| EE | Saatja |  |
-| EL | Αποστολέας |  |
-| EN | Consignor |  |
-| ES | Expedidor |  |
-| FI | Lähettäjä |  |
-| FR | Expéditeur |  |
-| GA | Coinsíneoir |  |
-| HR | Pošiljatelj |  |
-| HU | Feladó |  |
-| IS | Sendandi |  |
-| IT | Speditore |  |
-| LT | Siuntėjas |  |
-| LV | Nosūtītājs |  |
-| MK | Испраќач |  |
-| MT | Min jikkonsenja |  |
-| NL | Afzender |  |
-| NO | Avsender |  |
-| PL | Nadawca |  |
-| PT | Expedidor |  |
-| RO | Expeditor |  |
-| RS | Пошиљалац |  |
-| SK | Odosielateľ |  |
-| SL | Pošiljatelj |  |
-| SV | Avsändare |  |
-| TR | Gönderici |  |
+| Sprachenvermerke | Beschreibung |
+|---|---|
+| BG опаковка NCS obal NDA N-emballagerDE N-UmschliessungenEE N-pakendamineEL Συσκευασία NEN N packagingES envases NFI N-pakkausFR emballages NGA N - pacáistíochtHR N pakiranjeHU N csomagolásIS N umbúðirIT imballaggi NLT N pakuotéLV N iepakojumsMK N пакувањеMT ippakkjar NNL N-verpakkingenNO N-emballasjePL opakowania NPT embalagens NRO ambalaj NRS N паковањеSI N embalažaSK N - obalSV N förpackningTR N KaplarUA N паковання | N-Umschliessungen – 98200 |
+| BG Ограничена валидностCS Omezená platnostDA Begrænset gyldighedDE Beschränkte GeltungEE Piiratud kehtivusEL Περιορισμένη ισχύςEN Limited validityES Validez limitadaFI Voimassa rajoitetustiFR Validité limitéeGA Bailíocht theorantaHR Ograničena valjanostHU Korlátozott érvényűIS Takmarkað gildissviðIT Validità limitataLT Galiojimas apribotasLV Ierobežots derīgumsMK Ограничено важењеMT Validità limitataNL Beperkte geldigheidNO Begrenset gyldighetPL Ograniczona ważnośćPT Validade limitadaRO Validitate limitatăRS Ограничена важностSK Obmedzená platnosťSL Omejena veljavnostSV Begränsad giltighetTR Sınırlı GeçerliUA Дія обмежена | Beschränkte Geltung – 99200 |
+| BG ОсвободеноCS OsvobozeníDA FritagetDE BefreiungEE LoobutudEL ΑπαλλαγήEN WaiverES DispensaFI VapautettuFR DispenseGA TarscaoileadhHR OslobođenoHU MentességIS UndanþegiðIT DispensaLT Leista neplombuotiLV Derīgs bez zīmogaMK ИзземањеMT TneħħijaNL VrijstellingNO FritakPL ZwolnieniePT DispensaRO DerogareaRS ОслобођењеSK UpustenieSL OpustitevSV BefrielseTR VazgeçmeUA Звільнення | Befreiung – 99201 |
+| BG Алтернативно доказателствоCS Alternativní důkazDA Alternativt bevisDE AlternativnachweisEE Alternatiivsed tõendidEL Εναλλακτική απόδειξηEN Alternative proofES Prueba alternativaFI Vaihtoehtoinen todisteFR Preuve alternativeGA Cruthúnas malartachHR Alternativni dokazHU Alternatív igazolásIS Önnur sönnunIT Prova alternativaLT Alternatyvusis įrodymasLV Alternatīvs pierādījumsMK Алтернативен доказMT Prova alternattivaNL Alternatief bewijsNO Alternativt bevisPL Alternatywny dowódPT Prova alternativaRO Probă alternativăRS Алтернативни доказSK Alternatívny dôkazSL Alternativno dokaziloSV Alternativt bevisTR Alternatif KanıtUA Альтернативне підтвердження | Alternativnachweis – 99202 |
+| BG Различия: митническо учреждение, където стоките са представени…………….. .................. (наименование и страна)CS Nesrovnalosti: úřad, kterému bylo zboží předloženo ..................... (název a země)DA Forskelle: det sted, hvor varerne blev frembudt ............................. (navn og land)DE Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ......... ……(Name und Land)EE Erinevused: asutus, kuhu kaup esitati ……............................................. (nimi ja riik)EL Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ........ (Όνομα και χώρα)EN Differences: office where goods were presented .......................... (name and country)ES Diferencias: mercancías presentadas en la oficina ..................... (nombre y país)FI Muutos: toimipaikka, jossa tavarat esitetty ................................... (nimi ja maa)FR Différences: marchandises présentées au bureau ........................... (nom et pays)GA Difríochtaí: oifig inár cuireadh na hearraí i láthair …...... (ainm agus tír)HR Razlike: Carinarnica kojoj je roba podnesena ............................. (naziv i zemlja)HU Eltérések: hivatal, ahol az áruk bemutatása megtörtént .............. (név és ország)IS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte … (Name und Land) – 99203 |
+| BG Излизането от ........................ подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …,CS Výstup ze ............................................. podléhá omezením nebo dávkám podle nařízení/směrnice/<br>rozhodnutí č. …DA Udpassage fra ........................ undergivet restriktioner eller afgifter i henhold til forordning/direktiv/<br>afgørelse nr. …DE Ausgang aus ........................ – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.EE ....................... territooriumilt väljumise suhtes kohaldatakse piiranguid ja makse vastavalt määrusele/<br>direktiivile/otsusele nr …EL Η έξοδος από ......................... υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. …EN Exit from ............................................... subject to restrictions or charges under Regulation/Directive/<br>Decision No …ES Salida de ............ sometida a restricciones o imposiciones en virtud del (de la) Reglamento/Directiva/<br>Decisión no …FI ......... ........ vientiin sovelletaan asetuksen/direktiivin/<br>päätöksen N:o … mukaisia rajoituksia tai maksujaFR Sortie de ...... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> …GA Scoir faoi réir srianta nó muirir faoin Uimhir Rialachán/Treoir/Cinneadh …HR Izlaz iz ................................... podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br …HU A kilépés ................ területéről a ................. rendelet/<br>irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esikIS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Ausgang aus … – gemäss Verordnung/ Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen – 99204 |
+| BG Одобрен изпращачCS Schválený odesílatelDA Godkendt afsenderDE Zugelassener VersenderEE Volitatud kaubasaatjaEL Εγκεκριμένος αποστολέαςEN Authorised consignorES Expedidor autorizadoFI Valtuutettu lähettäjäFR Expéditeur agrééGA Coinsíneoir údaraitheHR Ovlašteni pošiljateljHU Engedélyezett feladóIS Viðurkenndur sendandiIT Speditore autorizzatoLT Įgaliotas gavėjasLV Atzītais nosūtītājsMK Овластен испраќачMT Awtorizzat li jibgħatNL Toegelaten afzenderNO Autorisert avsenderPL Upoważniony nadawcaPT Expedidor autorizadoRO Expeditor agreatRS Овлашћени пошиљалацSK Schválený odosielateľSL Pooblaščeni pošiljateljSV Godkänd avsändareTR İzinli GöndericiUA Авторизований вантажовідправник | Zugelassener Versender – 99206 |
+| BG Освободен от подписCS Podpis se nevyžadujeDA Fritaget for underskriftDE Freistellung von der UnterschriftsleistungEE Allkirjanõudest loobutudEL Δεν απαιτείται υπογραφήEN Signature waivedES Dispensa de firmaFI Vapautettu allekirjoituksestaFR Dispense de signatureGA Tharscaoileadh an síniúHR Oslobođeno potpisaHU Aláírás alól mentesítveIS Undanþegið undirskriftIT Dispensa dalla firmaLT Leista nepasirašytiLV Derīgs bez parakstaMK Изземање од потписMT Firma mhux meħtieġaNL Van ondertekening vrijgesteldNO Fritatt for underskriftPL Zwolniony ze składania podpisuPT Dispensada a assinaturaRO Dispensă de semnăturăRS Ослобођено од потписаSK Upustenie od podpisuSL Opustitev podpisaSV Befrielse från underskriftTR İmzadan VazgeçmeUA Звільнено від підпису | Freistellung von der Unterschriftsleistung – 99207 |
+| BG ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕCS ZÁKAZ SOUBORNÉ JISTOTYDA FORBUD MOD SAMLET SIKKERHEDSSTILLELSEDE GESAMTSICHERHEIT UNTERSAGTEE ÜLDTAGATISE KASUTAMINE KEELATUDEL ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗEN COMPREHENSIVE GUARANTEE PROHIBITEDES GARANTÍA GLOBAL PROHIBIDAFI YLEISVAKUUDEN KÄYTTÖ KIELLETTYFR GARANTIE GLOBALE INTERDITEGA RATHAÍOCHT CHUIMSITHEACH COISCTHEHR ZABRANJENO ZAJEDNIČKO JAMSTVOHU ÖSSZKEZESSÉG TILOSIS ALLSHERJARTRYGGING BÖNNUÐIT GARANZIA GLOBALE VIETATALT NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTALV VISPĀRĒJS GALVOJUMS AIZLIEGTSMK ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈАMT MHUX PERMESSA GARANZIJA KOMPRENSIVANL DOORLOPENDE ZEKERHEID VERBODENNO FORBUD MOT BRUK AV UNIVERSALGARANTIPL ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJPT GARANTIA GLOBAL PROIBIDARO GARANŢIA GLOBALĂ INTERZISĂRS ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕSK ZÁKAZ CELKOVEJ ZÁRUKYSL PREPOVEDANO SPLOŠNO ZAVAROVANJESV SAMLAD SÄKERHET FÖRBJUDENTR KAPSAMLI TEMİNAT YASAKLANMIȘTIRUA ЗАГАЛЬНА ГАРАНТІЯ ЗАБОРОНЕНА | Gesamtsicherheit untersagt – 99208 |
+| BG ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯCS NEOMEZENÉ POUŽITÍDA UBEGRÆNSET ANVENDELSEDE UNBESCHRÄNKTE VERWENDUNGEE PIIRAMATU KASUTAMINEEL ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗEN UNRESTRICTED USEES UTILIZACIÓN NO LIMITADAFI KÄYTTÖÄ EI RAJOITETTUFR UTILISATION NON LIMITÉEGA ÚSÁID NEAMHSHRIANTAHR NEOGRANIČENA UPORABAHU KORLÁTOZÁS ALÁ NEM ESŐ HASZNÁLATIS ÓTAKMÖRKUÐ NOTKUNIT UTILIZZAZIONE NON LIMITATALT NEAPRIBOTAS NAUDOJIMASLV NEIEROBEŽOTS IZMANTOJUMSMK УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕMT UŻU MHUX RISTRETTNL GEBRUIK ONBEPERKTNO UBEGRENSET BRUKPL NIEOGRANICZONE KORZYSTANIEPT UTILIZAÇÃO ILIMITADARO UTILIZARE NELIMITATĂRS НЕОГРАНИЧЕНА УПОТРЕБАSK NEOBMEDZENÉ POUŽITIESL NEOMEJENA UPORABASV OBEGRÄNSAD ANVÄNDNINGTR KISITLANMAMIȘ KULLANIMUA ВИКОРИСТАННЯ БЕЗ ОБМЕЖЕНЬ | Unbeschränkte Verwendung – 99209 |
+| BG Издаден впоследствиеCS Vystaveno dodatečněDA Udstedt efterfølgendeDE Nachträglich ausgestelltEE Välja antud tagasiulatuvaltEL Εκδοθέν εκ των υστέρωνEN Issued retroactivelyES Expedido a posterioriFI Annettu jälkikäteenFR Délivré a posterioriGA Eisithe go haisghníomhachHR Izdano naknadnoHU Kiadva visszamenőleges hatállyalIS Útgefið eftir áIT Rilasciato a posterioriLT Retrospektyvusis išdavimasLV Izsniegts retrospektīviMK Дополнително издаденоMT Maħruġ b’mod retrospettivNL Achteraf afgegevenNO Utstedt i etterhåndPL Wystawione retrospektywniePT Emitido a posterioriRO Eliberat ulteriorRS Накнадно издатоSK Vyhotovené dodatočneSL Izdano naknadnoSV Utfärdat i efterhandTR Sonradan DüzenlenmiştirUA Видано згодом | Nachträglich ausgestellt – 99210 |
+| BG РазниCS RůzníDA DiverseDE VerschiedeneEE ErinevadEL ΔιάφοραEN VariousES VariosFI UseitaFR DiversGA ÉagsúilHR RazniHU TöbbféleIS ÝmisIT VariLT ĮvairūsLV DažādiMK РазличниMT DiversiNL DiversenNO DiversePL RóżnePT DiversosRO DiverseRS РазноSK RôzneSL RaznoSV FleraTR ÇeșitliUA Різне | Verschiedene – 99211 |
+| BG НасипноCS Volně loženoDA BulkDE LoseEE PakendamataEL ΧύμαEN BulkES A granelFI IrtotavaraaFR VracGA BulcHR RasutoHU ÖmlesztettIS Vara í lausuIT Alla rinfusaLT NesupakuotaLV BeramsMK РефусMT Bil-kwantitáNL Los gestortNO BulkPL LuzemPT A granelRO VracRS РасутоSK Voľne loženéSL RazsutoSV BulkTR DökmeUA Навалювальний вантаж | Lose – 99212 |
+| BG ИзпращачCS OdesílatelDA AfsenderDE VersenderEE SaatjaEL ΑποστολέαςEN ConsignorES ExpedidorFI LähettäjäFR ExpéditeurGA CoinsíneoirHR PošiljateljHU FeladóIS SendandiIT SpeditoreLT SiuntėjasLV NosūtītājsMK ИспраќачMT Min jikkonsenjaNL AfzenderNO AvsenderPL NadawcaPT ExpedidorRO ExpeditorRS ПошиљалацSK OdosielateľSL PošiljateljSV AvsändareTR GöndericiUA Вантажовідправник | Versender – 99213 |
 
 Anhang A3a zu Anlage IIIa
 
 # Versandbegleitdokument
 
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.
+Dieser Anhang gilt ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 oder in jeglicher späteren Aktualisierung dieses Beschlusses angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS.
 
 Muster des Versandbegleitdokuments
 
@@ -7561,112 +7251,110 @@ Anhang A4a zu Anlage IIIa
 
 # Anmerkungen und besondere Angaben (Daten) zum Versandbegleitdokument
 
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.
+Dieser Anhang gilt ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 oder in jeglicher späteren Aktualisierung solcher Beschlüsse angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS.
 
-Die in diesem Anhang verwendete Kurzform «BKP» («Betriebskontinuitätsplan») bezieht sich auf Situationen, in denen das Betriebskontinuitätsverfahren nach Artikel 26 Anlage I angewandt wird.
+Die in diesem Anhang verwendete Kurzform «BKP» («Betriebskontinuitätsplan») bezieht sich auf das in Anlage I Artikel 26 beschriebene Betriebskontinuitätsverfahren.
 
-Das Versandbegleitdokument kann auf grünem Papier gedruckt werden.
+Das Versandbegleitdokument kann auf normalem Papier gedruckt werden.
 
-Das Versandbegleitdokument wird ausgedruckt auf der Grundlage der Angaben in der Versandanmeldung, die gegebenenfalls vom Inhaber des Versandverfahrens geändert und/oder von der Abgangszollstelle geprüft und wie folgt vervollständigt wurden:
+Das Versandbegleitdokument wird erstellt auf der Grundlage der Angaben in der Versandanmeldung, die gegebenenfalls vom Inhaber des Versandverfahrens geändert und/oder von der Abgangszollstelle geprüft und wie folgt vervollständigt wurden:
 
 ## 1. Feld MRN
 
-Die MRN ist auf der ersten Seite und auf allen Listen der Warenpositionen aufzudrucken, es sei denn, die Vordrucke werden im Rahmen des BKP verwendet, bei dem keine MRN zugewiesen wird.
+Die MRN ist auf der ersten Seite und auf allen Listen der Warenpositionen anzugeben, es sei denn, die Vordrucke werden im Rahmen des BKP verwendet, bei dem keine MRN zugewiesen wird.
 
-Die MRN wird ausserdem als Strichcode nach dem Muster «Code 128», Schriftzeichensatz «B», aufgedruckt.
+Die MRN wird ausserdem als Strichcode nach dem Muster «Code 128», Schriftzeichensatz «B», erstellt.
 
-## 2. Feld Vordrucke (1/4)
+## 2. Feld Vordrucke
 
-- – erstes Unterfeld: laufende Nummer des ausgedruckten Blattes;
-- – zweites Unterfeld: Gesamtzahl der ausgedruckten Blätter (einschliesslich Liste der Warenpositionen);
-- – wird bei nur einer Warenposition nicht verwendet.
+- – erstes Unterfeld: laufende Nummer des ausgedruckten Exemplars
+- – zweites Unterfeld: Gesamtzahl der ausgedruckten Exemplare (einschliesslich Liste der Warenpositionen)
 
-## 3. Unter dem Feld Referenznummer/UCR (2/4)
+## 3. Feld Sicherheit [11 07]
 
-Name und Anschrift der Zollstelle, der ein Exemplar des Versandbegleitdokuments zu übersenden ist, falls der BKP Anwendung findet.
+Enthält das Dokument keine sicherheitsrelevanten Angaben, bleibt das Feld frei.
 
-## 4. Feld Abgangszollstelle (C)
+## 4. Feld Positionen insg.
 
-- – Bezeichnung der Abgangszollstelle;
-- – Kennnummer der Abgangszollstelle;
-- – Datum der Annahme der Versandanmeldung;
-- – gegebenenfalls Name und Bewilligungsnummer des zugelassenen Versenders.
+Die Summe aller in einer Anmeldung enthaltenen Warenpositionen.
 
-## 5. Feld Kontrolle durch Abgangszollstelle (D)
+## 5. Feld Packstücke insg.
 
-- – Kontrollergebnisse;
-- – die angelegten Verschlüsse oder die Angabe «– –» für den Vermerk «Befreiung – 99201»;
-- – gegebenenfalls der Vermerk «verbindliche Beförderungsroute».
+Die Summe aller in einer Anmeldung enthaltenen Packstücke.
 
-Sofern im Übereinkommen nichts anderes festgelegt ist, sind Änderungen des Versandbegleitdokuments sowie Zusätze oder Streichungen nicht zulässig.
+## 6. Feld «BKP – Rückschein an folgende Zollstelle»
 
-## 6. Förmlichkeiten im Zusammenhang mit Ereignissen während der Beförderung von Waren
+Name, Anschrift und Identifikationsnummer der Zollstelle, der ein Exemplar des Versandbegleitdokuments zu übersenden ist, falls der BKP Anwendung findet.
 
-Dieses Verfahren wird angewendet, bis es den Zollbehörden möglich sein wird, diese Informationen direkt im System zu erfassen.
+## 7. Feld Sicherheit nicht gültig für:
 
-Möglicherweise sind zwischen dem Zeitpunkt des Abgangs der Waren von der Abgangszollstelle und dem Zeitpunkt ihres Eintreffens bei der Bestimmungszollstelle bestimmte Eintragungen auf den die Waren begleitenden Exemplaren des Versandpapiers hinzuzufügen. Diese die Beförderung betreffenden Eintragungen sind im Verlauf des Versandverfahrens von dem Beförderer vorzunehmen, der für das Beförderungsmittel verantwortlich ist, auf das die Waren verladen wurden. Diese Eintragungen können leserlich handschriftlich vorgenommen werden. In diesem Fall sind die Exemplare in Blockschrift mit Tinte auszufüllen.
+Findet der BKP Anwendung, so ist der Ländercode für die Länder anzugeben, in denen die gestellte Sicherheit nicht verwendet werden kann.
 
-Der Beförderer darf eine Umladung nur vornehmen, wenn ihm die Zollbehörden des Landes, in dem die Umladung stattfinden soll, eine entsprechende Bewilligung erteilt haben.
+## 8. Ereignisse während der Beförderung (BKP)
 
-Sind die Zollbehörden der Auffassung, dass das gemeinsame Versandverfahren ohne Weiteres fortgesetzt werden kann, versehen sie, nachdem sie gegebenenfalls die erforderlichen Massnahmen getroffen haben, das Versandbegleitdokument mit ihrem Sichtvermerk.
+Dieser Abschnitt ist zu verwenden, wenn der BKP Anwendung findet und es während der Beförderung zu Ereignissen gekommen ist.
 
-Die Zollbehörden der Durchgangszollstelle oder gegebenenfalls der Bestimmungszollstelle sind verpflichtet, die dem Versandbegleitdokument hinzugefügten Eintragungen in das EDV-System einzugeben. Dies kann auch durch den zugelassenen Empfänger geschehen.
+Möglicherweise sind zwischen dem Zeitpunkt des Abgangs der Waren von der Abgangszollstelle und dem Zeitpunkt ihres Eintreffens bei der Bestimmungszollstelle bestimmte Eintragungen auf den die Waren begleitenden Exemplaren des Versandpapiers vorzunehmen. Diese die Beförderung betreffenden Eintragungen sind im Verlauf des Versandverfahrens von dem Beförderer vorzunehmen, der für das Beförderungsmittel verantwortlich ist, auf das die Waren verladen wurden. Diese Eintragungen können lesbar in Handschrift vorgenommen werden. In diesem Fall sind die Exemplare in Blockschrift mit Tinte auszufüllen.
 
-Diese Eintragungen betreffen folgende Felder und Vorgänge:
+Unbeschadet der in Artikel 44 Anlage I vorgesehenen/festgelegten Ausnahmen darf der Beförderer eine Umladung nur vornehmen, wenn ihm die Zollbehörden des Landes, in dem die Umladung stattfinden soll, eine entsprechende Bewilligung erteilt haben.
 
-- – Umladungen: Auszufüllen ist das Feld 7/1.
+Bei intermodalen Transporteinheiten, beispielsweise Containern, Wechselbehältern und Sattelanhängern, muss der Inhaber des Versandverfahrens diese Angaben nicht bereitstellen, wenn aus logistischen Gründen bei der Abgangszollstelle zum Zeitpunkt der Überführung in das Versandverfahren Identität und Staatszugehörigkeit des Beförderungsmittels nicht bekannt sind. Die intermodalen Transporteinheiten müssen eindeutige Identifikationsnummern aufweisen, und diese Nummern sind in D.E. 19 07 063 000 «Containernummer» anzugeben; die Waren dürfen beim Wechsel des Verkehrszweigs selbst nicht behandelt werden.
 
-Feld Umladungen (7/1)
+Sind die Zollbehörden der Auffassung, dass das Unionsversandverfahren ohne Weiteres fortgesetzt werden kann, versehen sie, nachdem sie gegebenenfalls die erforderlichen Massnahmen getroffen haben, das Versandbegleitdokument mit ihrem Sichtvermerk.
 
-Die ersten drei Zeilen dieses Feldes sind vom Beförderer auszufüllen, wenn die Waren im Verlauf des betreffenden Versandverfahrens von einem Beförderungsmittel auf ein anderes oder aus einem Container in einen anderen umgeladen werden.
+Diese Eintragungen betreffen folgende Felder und Fälle:
 
-Bei Warenbeförderungen in Containern, die von Strassenfahrzeugen befördert werden sollen, können die Zollbehörden den Inhaber des Versandverfahrens ermächtigen, das Feld 7/7-/7/8 beim Abgang nicht auszufüllen, wenn aus logistischen Gründen bei der Abgangszollstelle zum Zeitpunkt der Erstellung der Versandanmeldung Kennzeichen und Staatszugehörigkeit nicht bekannt sind, sofern sie sicherstellen können, dass die erforderlichen Angaben zum Beförderungsmittel nachträglich in Feld 7/1 eingetragen werden.
+Feld Zollstelle, die die Registrierung des Ereignisses vorgenommen hat:
 
-- – Andere Ereignisse: Auszufüllen ist das Feld 7/19.
+Referenznummer der Zollstelle, bei der das Ereignis registriert wurde.
 
-Feld Andere Ereignisse bei der Beförderung (7/19)
+Feld Code Ereignis:
 
-Dieses Feld ist unter Beachtung der Verpflichtungen im Rahmen des Versandverfahrens auszufüllen.
+Angabe der Art des Ereignisses gemäss Anlage I Artikel 44 Absatz 1.
 
-Wurden die Waren auf einen Auflieger verladen und wird während der Beförderung die Zugmaschine (ohne Behandlung oder Umladung der Waren) ausgewechselt, so sind in diesem Feld Kennzeichen und Staatszugehörigkeit der neuen Zugmaschine anzugeben. In derartigen Fällen ist ein Sichtvermerk der Zollbehörden nicht erforderlich.
+## 9. Feld Abgangszollstelle [17 03]
+
+Gegebenenfalls sind auch der Name des zugelassenen Versenders und die Bewilligungsnummer in diesem Feld anzugeben.
+
+Sofern in dieser Verordnung nichts anderes festgelegt ist, sind Änderungen des Versandbegleitdokuments sowie Zusätze oder Streichungen nicht zulässig.
 
 Anhang A5a zu Anlage IIIa
 
 # Liste der Warenpositionen
 
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.»
+Dieser Anhang gilt ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS.
 
 Muster der Liste der Warenpositionen
 
-[Bild]
+[Bild]»
 
 Anhang A6a zu Anlage IIIa
 
 # Anmerkungen zur Liste der Warenpositionen mit den erforderlichen Angaben (Daten)
 
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.
+Dieser Anhang gilt ab den im Anhang des Durchführungsbeschlusses (EU) 2023/2879 oder in jeglichem späteren Beschluss angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS.
 
 Die in diesem Anhang verwendete Kurzform «BKP» («Betriebskontinuitätsplan») bezieht sich auf Situationen, in denen das Betriebskontinuitätsverfahren nach Artikel 26 Anlage I angewandt wird.
 
-Die Felder der Liste der Warenpositionen sind vertikal erweiterbar. Abgesehen von den Bestimmungen in den Erläuterungen zu den Anhängen A1a und B6a gilt, dass die Daten wie folgt aufzudrucken sind, gegebenenfalls unter Verwendung von Codes:
+Die Felder der Liste der Warenpositionen sind vertikal erweiterbar. Abgesehen von den Bestimmungen in den Erläuterungen zu den Anhängen A1*a* und B6a gilt, dass die Daten wie folgt aufzudrucken sind, gegebenenfalls unter Verwendung von Codes:
 
-1. Feld MRN – gemäss der Festlegung in Anhang A3a. Die MRN ist auf der ersten Seite und auf allen Listen der Warenpositionen aufzudrucken, es sei denn, die Vordrucke werden im Rahmen des BKP verwendet, bei dem keine MRN zugewiesen wird.
+Die Felder der Liste der Warenpositionen sind vertikal erweiterbar. Abgesehen von den Bestimmungen in den Erläuterungen zu Anhang A1a gilt, dass die Daten wie folgt aufzudrucken sind, gegebenenfalls unter Verwendung von Codes:
+
+1. Feld MRN – gemäss der Festlegung in Anhang A3*a*. Die MRN ist auf der ersten Seite und auf allen Listen der Warenpositionen aufzudrucken, es sei denn, die Vordrucke werden im Rahmen des BKP verwendet, bei dem keine MRN zugewiesen wird.
 
 2. In den einzelnen Feldern sind die Daten zu den jeweiligen Positionen wie folgt aufzudrucken:
 
-- a) Feld Art der Anmeldung (1/3) – dieses Feld ist nicht zu verwenden, wenn alle Waren der Anmeldung denselben Status haben, bei gemischten Sendungen ist der tatsächliche Status T1, T2 oder T2F anzugeben;
+- a) Feld Art [11 01] – Dieses Feld wird nur bei gemischten Sendungen verwendet. Hier ist der tatsächliche Status jeder Position (T1, T2 oder T2F) anzugeben.
 - b)
-  Feld Vordrucke (1/4):
-  - – Erstes Unterfeld: laufende Nummer des ausgedruckten Blattes,
-  - – Zweites Unterfeld: Gesamtzahl der ausgedruckten Blätter;
-- c) Feld Positionsnummer (1/6) – laufende Nummer der jeweiligen Ware;
-- d) Feld Beförderungskosten, Code für die Zahlungsweise (4/2) – Code für die Zahlungsweise der Beförderungskosten eintragen.
+  Feld Vordrucke:
+  - – Erstes Unterfeld: laufende Nummer des ausgedruckten Blattes;
+  - – Zweites Unterfeld: Gesamtzahl der ausgedruckten Blätter (Liste der Warenpositionen).
 
 Anhang B2a zu Anlage IIIa
 
 # Gemeinsame Datenanforderungen für T2L/T2LF als Nachweise des zollrechtlichen Status von Unionswaren
 
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) festgelegten Zeitpunkt der Inbetriebnahme des PoUS.
+Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission festgelegten Zeitpunkt der Inbetriebnahme des PoUS.
 
 ## Titel I: Allgemeines
 
@@ -7929,7 +7617,7 @@ Anhang B3a zu Anlage IIIa
 
 # Formate und Codes der gemeinsamen Datenanforderungen für T2L/T2LF als Nachweise des zollrechtlichen Status von Unionswaren
 
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) festgelegten Zeitpunkt der Inbetriebnahme des PoUS.
+Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission estgelegten Zeitpunkt der Inbetriebnahme des PoUS.
 
 ## Titel I: Allgemeines
 
@@ -8104,7 +7792,7 @@ Anhang B5a zu Anlage IIIa
 
 # Merkblatt zur Ladeliste
 
-Sofern nichts anderes festgelegt wurde, gilt dieser Anhang ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.
+Sofern nichts anderes festgelegt wurde, gilt dieser Anhang ab dem im Anhang des Durchführungsbeschlusses (EU) 2023/2879 der Kommission angegebenen Zeitpunkt der Anpassung des NCTS.
 
 ## Titel I: Allgemeines
 
@@ -8765,6 +8453,8 @@ Geltungsbereich am 25. Februar 2021
 [^62]: [AS 1978 235]
 [^63]: [AS 1986 2035], [AS 1986 2042], [AS 1986 2028]
 [^64]: Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1).
-[^65]: SR 0.748.0
-[^66]: Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1).
-[^67]: Richtlinie 2008/118/EG des Rates vom 16. Dezember 2008 über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. L 9 vom 14.1.2009, S. 12).
+[^65]: Durchführungsbeschluss (EU) 2023/2879 der Kommission vom 15. Dezember 2023 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der im Zollkodex der Union vorgesehenen elektronischen Systeme (ABl. L, 2023/2879, 22.12.2023, ELI: http://data.europa.eu/eli/dec_impl/2023/2879/oj ).
+[^66]: SR 0.748.0
+[^67]: Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1).
+[^68]: Richtlinie 2008/118/EG des Rates vom 16. Dezember 2008 über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. L 9 vom 14.1.2009, S. 12).
+[^69]: Durchführungsbeschluss (EU) 2023/2879 der Kommission vom 15. Dezember 2023 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der im Zollkodex der Union vorgesehenen elektronischen Systeme (ABl. L, 2023/2879, 22.12.2023, ELI: http://data.europa.eu/eli/dec_impl/2023/2879/oj ).
