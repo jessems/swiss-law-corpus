@@ -4,14 +4,14 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20221001/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20221001-it-xml-3.xml"
+version: "2024-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20241018/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20241018-it-xml.xml"
 format: "akn"
 ---
 
 0.631.242.04
 
-RU **1988** 308; FF **1987** II 1218
+<sup></sup>RU **1988** 308; FF **1987** II 1218
 
 Testo originale
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa ad un regime comune di transito[^1]
 
 Conclusa il 20 maggio 1987<br>Approvata dall’Assemblea federale l’8 ottobre 1987[^2]<br>Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987<br>Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° ottobre 2022)
+(Stato 18 ottobre 2024)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,<br>il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito <br>denominati «Paesi AELS») e la Comunità economica europea (in seguito denominata «Comunità»),
 
@@ -357,7 +357,7 @@ Ai fini della Convenzione si intende per:
 - c) «dichiarazione di transito»:
 - l’atto con cui una persona manifesta, nelle forme e modalità prescritte, la volontà di vincolare una merce al regime di transito comune;
 - d) «documento di accompagnamento transito»:
-- il documento stampato mediante procedimenti informatici per accompagnare le merci e basato sui dati della dichiarazione di transito;
+- il documento prodotto mediante procedimenti informatici per accompagnare le merci e basato sui dati della dichiarazione di transito;
 - e) «dichiarante»:
 - la persona che presenta una dichiarazione di transito a nome proprio ovvero la persona a nome della quale tale dichiarazione è presentata;
 - f) «titolare del regime»:
@@ -636,7 +636,7 @@ Ai fini del presente articolo sono considerati un mezzo di trasporto unico i mez
 
 Le indicazioni e la struttura dei dati della dichiarazione di transito sono definiti nell’appendice III, allegati A1, A2 e B6.
 
-A decorrere dalla data di introduzione dell’aggiornamento del nuovo sistema di transito elettronico («NCTS») di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), le indicazioni e la struttura dei dati della dichiarazione di transito definiti nell’allegato A1 *bis* dell’appendice III *bis* si applicano.
+A decorrere dalla data di introduzione dell’aggiornamento del nuovo sistema di transito elettronico («NCTS»), di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione[^66], si applicano le indicazioni e la struttura dei dati della dichiarazione di transito definiti nell’allegato A1 bis dell’appendice III bis.
 
 ###### Art. 26 Dichiarazioni di transito su supporto cartaceo
 
@@ -660,7 +660,7 @@ L’autorità doganale accetta una dichiarazione di transito su supporto cartace
 
 Nei casi di cui all’articolo 26, paragrafo 1, lettera a), il viaggiatore compila la dichiarazione di transito su supporto cartaceo conformemente agli articoli 5 e 6 e all’appendice III, allegato B6.
 
-A decorrere dalla data di aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), nei casi di cui all’articolo 26, paragrafo 1, lettera a) il viaggiatore redige la dichiarazione di transito su supporto cartaceo conformemente agli articoli 5 e 6 e all’allegato A1 *bis* dell’appendice III *bis*.
+A decorrere dalla data di aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), nei casi di cui all’articolo 26, paragrafo 1, lettera a) il viaggiatore redige la dichiarazione di transito su supporto cartaceo conformemente agli articoli 5 e 6 e all’allegato A1 *bis* dell’appendice III *bis*.
 
 ###### Art. 28 Spedizioni miste
 
@@ -680,7 +680,7 @@ La presentazione, da parte del titolare del regime, di una dichiarazione di tran
 
 ###### Art. 29<sup>bis</sup> Presentazione di una dichiarazione di transito prima della presentazione delle merci
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578, della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), una dichiarazione di transito può essere presentata prima della presentazione prevista delle merci all’ufficio doganale di partenza. Se le merci non sono presentate entro 30 giorni dalla presentazione della dichiarazione di transito, si considera che detta dichiarazione non sia stata presentata.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2023/2879, della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), una dichiarazione di transito può essere presentata prima della presentazione prevista delle merci all’ufficio doganale di partenza. Se le merci non sono presentate entro 30 giorni dalla presentazione della dichiarazione di transito, si considera che detta dichiarazione non sia stata presentata.
 
 ### Capitolo III: Formalità da espletare presso l’ufficio doganale di partenza
 
@@ -840,25 +840,33 @@ Tali indicazioni si basano sui dati, all’occorrenza rettificati, figuranti nel
 
 ###### Art. 41 Documento di accompagnamento transito ed elenco degli articoli
 
-<sup>1.</sup> L’ufficio doganale di partenza fornisce al dichiarante un documento di accompagnamento transito. Il documento di accompagnamento transito è fornito usando il formulario di cui all’allegato A3 dell’appendice III e comprende i dati di cui all’allegato A4 dell’appendice III:
+<sup>1.</sup> 1. L’ufficio doganale di partenza fornisce un documento di accompagnamento transito al dichiarante o alla persona che ha presentato le merci al suddetto ufficio, su richiesta della persona in questione. Il documento di accompagnamento transito è fornito usando il formulario di cui all’allegato A3 dell’appendice III e include i dettagli di cui all’allegato A4 della medesima appendice.
 
 <sup>2.</sup> Se necessario, il documento di accompagnamento transito è integrato da un elenco degli articoli stabiliti usando il formulario di cui all’allegato A5 dell’appendice III e comprende i dati di cui all’allegato A6 dell’appendice III. L’elenco degli articoli fa parte integrante del documento di accompagnamento transito.
 
-<sup>3.</sup> A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, l’ufficio doganale di partenza fornisce al dichiarante un documento di accompagnamento transito integrato da un elenco degli articoli. Tale elenco fa parte integrante del documento di accompagnamento transito.
+<sup>3.</sup> A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, l’ufficio doganale di partenza fornisce al dichiarante o alla persona che ha presentato le merci al suddetto ufficio un documento di accompagnamento transito su richiesta della persona in questione, integrato da un elenco di articoli. L’elenco di articoli fa parte integrante del documento di accompagnamento transito.
 
 Il documento di accompagnamento transito è redatto utilizzando il formulario di cui all’allegato A3 *bis* dell’appendice III *bis* e comprende i dati di cui all’allegato A4 *bis* dell’appendice III *bis*. L’elenco degli articoli è redatto utilizzando il formulario di cui all’allegato A5 *bis* dell’appendice III *bis* e comprende i dati di cui all’allegato A6 *bis*dell’ appendice III *bis.*
 
-Il documento di accompagnamento transito e l’elenco degli articoli sono forniti in forma stampata.
-
 ### Capitolo IV: Formalità da espletare durante il trasporto
 
-###### Art. 42 Presentazione del documento di accompagnamento transito
+###### Art. 42 Presentazione del documento di accompagnamento transito o dell’MRN della dichiarazione di transito
 
-Il documento di accompagnamento transito con l’MRN della dichiarazione di transito e altri documenti che accompagnano le merci sono esibiti a ogni richiesta delle autorità doganali.
+Il documento di accompagnamento transito con l’MRN della dichiarazione di transito o l’MRN della dichiarazione di transito e altri documenti che accompagnano le merci sono presentati quando prescritto o qualora lo richiedano le autorità doganali.
+
+Fino al potenziamento dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, il documento di accompagnamento transito e l’elenco di articoli sono presentati in forma stampata.
+
+###### Art. 42bis Mezzi di comunicazione dell’MRN di un’operazione di transito alle autorità doganali
+
+L’MRN della dichiarazione di transito è presentato alle autorità doganali esclusivamente attraverso procedimenti informatici.
+
+Se la presentazione dell’MRN attraverso procedimenti informatici non è possibile, l’autorità doganale destinataria accetta la presentazione dell’MRN attraverso un documento di accompagnamento transito o un codice a barre e può ammettere altri mezzi di comunicazione per l’MRN.
+
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, l’MRN di una dichiarazione di transito è presentato alle autorità doganali per mezzo di un documento di accompagnamento transito.
 
 ###### Art. 43 Presentazione di merci che circolano in regime di transito comune all’ufficio doganale di passaggio
 
-<sup>1.</sup> Le merci e il documento di accompagnamento transito con il corrispondente MRN sono presentati a ogni ufficio doganale di passaggio.
+<sup>1.</sup> Le merci e l’MRN della dichiarazione di transito sono presentati ad ogni ufficio doganale di transito in conformità dell’articolo 42 *bis*.
 
 <sup>2.</sup> L’ufficio doganale di passaggio registra il passaggio delle merci alla frontiera sulla base delle indicazioni relative all’operazione di transito comune ricevute dall’ufficio doganale di partenza. Tale passaggio deve essere notificato dagli uffici doganali di passaggio all’ufficio doganale di partenza.
 
@@ -881,9 +889,13 @@ Il trasportatore è tenuto ad annotare il documento di accompagnamento transito 
 - e) se si verifica un incidente che può condizionare la capacità del titolare del regime o del trasportatore di adempiere ai propri obblighi;
 - f) se uno degli elementi che costituiscono un mezzo di trasporto unico ai sensi dell’articolo 24, paragrafo 2, è modificato.
 
+Nei casi di cui al primo comma, lettere c) e f), quando le merci sono trasportate in una stessa unità di trasporto intermodale, il modo di trasporto è modificato senza movimentare le merci stesse e l’unità di trasporto intermodale reca un numero identificativo unico, tale modifica non è considerata come un incidente ai fini del primo comma.
+
+Ai fini del secondo comma un’unità di trasporto intermodale è, per esempio, un container, una cassa mobile o un semirimorchio. Il secondo comma si applica anche a un veicolo caricato esso stesso trasportato con un mezzo di trasporto attivo.
+
 Se ritengono che l’operazione di transito comune possa proseguire, le autorità doganali nel cui territorio si trova il mezzo di trasporto, dopo aver adottato le misure eventualmente necessarie, vistano le annotazioni apportate dal trasportatore nel documento di accompagnamento transito.
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), il trasportatore presenta, senza indebito ritardo dopo l’incidente, le merci e il documento di accompagnamento transito con l’MRN della dichiarazione di transito all’autorità doganale più vicina del paese sul cui territorio si trova il mezzo di trasporto nei casi di cui al primo comma, lettere da a) a f).
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, il trasportatore presenta, senza indebito ritardo dopo l’incidente, le merci e l’MRN della dichiarazione di transito all’autorità doganale più vicina del Paese sul cui territorio si trova il mezzo di trasporto nei casi di cui al primo comma, lettere da a) a f).
 
 Se ritengono che l’operazione di transito comune possa proseguire, le autorità doganali nel cui territorio si trova il mezzo di trasporto adottano le misure che ritengono necessarie e registrano le informazioni pertinenti relative agli incidenti di cui al primo comma del presente paragrafo nel sistema di transito elettronico di cui all’articolo 4.
 
@@ -895,7 +907,7 @@ Il trasportatore non è obbligato a presentare le merci e il documento di accomp
 - b) incidenti di cui al paragrafo 1, lettera f), se una o più carrozze o vagoni ferroviari sono ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di problemi tecnici;
 - c) incidenti di cui al paragrafo 1, lettera f), se la motrice di un veicolo stradale viene sostituita senza che siano sostituiti i suoi rimorchi o semirimorchi.
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), il trasportatore non è obbligato a presentare le merci e il documento di accompagnamento transito con l’MRN della dichiarazione di transito all’autorità doganale di cui al paragrafo 1, a condizione che il titolare del regime o il trasportatore per conto del titolare del regime, fornisca le informazioni pertinenti relative all’incidente a tale autorità doganale nei casi seguenti:
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, il trasportatore non è obbligato a presentare le merci e l’MRN della dichiarazione di transito all’autorità doganale di cui al paragrafo 1, a condizione che il titolare del regime o il trasportatore per conto del titolare del regime fornisca le informazioni pertinenti relative all’incidente a tale autorità doganale nei seguenti casi:
 
 - a) incidenti di cui al paragrafo 1, lettera c), se le merci sono trasferite da un mezzo di trasporto non sigillato;
 - b) incidenti di cui al paragrafo 1, lettera f), se una o più carrozze o vagoni ferroviari sono ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di problemi tecnici;
@@ -903,7 +915,7 @@ A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all
 
 <sup>3.</sup> Le pertinenti informazioni del documento di accompagnamento transito relative agli incidenti di cui al paragrafo 1 sono introdotte nel sistema di transito elettronico dalle autorità doganali dell’ufficio doganale di passaggio o dell’ufficio doganale di destinazione, a seconda del caso.
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), le pertinenti informazioni relative agli incidenti di cui al paragrafo 1 sono introdotte nel sistema di transito elettronico dall’autorità doganale più vicina del paese sul cui territorio si trova il mezzo di trasporto.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), le pertinenti informazioni relative agli incidenti di cui al paragrafo 1 sono introdotte nel sistema di transito elettronico dall’autorità doganale più vicina del paese sul cui territorio si trova il mezzo di trasporto.
 
 ### Capitolo V: Formalità da espletare presso l’ufficio doganale di destinazione
 
@@ -914,14 +926,14 @@ A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all
 Quando le merci vincolate a un regime di transito comune arrivano all’ufficio doganale di destinazione, sono presentati a tale ufficio doganale:
 
 - a) le merci;
-- b) il documento di accompagnamento transito;
+- b) l’MRN della dichiarazione di transito in conformità dell’articolo 42 bis;
 - c) qualsiasi informazione richiesta dall’ufficio doganale di destinazione.
 
 La presentazione deve avvenire durante l’orario ufficiale di apertura. Tuttavia, l’ufficio doganale di destinazione può, su richiesta dell’interessato, permettere che la presentazione abbia luogo al di fuori dell’orario ufficiale di apertura o in qualsiasi altro luogo.
 
 <sup>2.</sup> Se la presentazione ha luogo dopo la scadenza del termine fissato dall’ufficio doganale di partenza in conformità dell’articolo 34, paragrafo 1, si considera che il titolare del regime abbia rispettato il termine se egli stesso o il trasportatore è in grado di dimostrare, con soddisfazione dell’ufficio doganale di destinazione, che il ritardo non gli è imputabile.
 
-<sup>3.</sup> L’ufficio doganale di destinazione conserva il documento di accompagnamento transito.
+<sup>3.</sup> Se un documento di accompagnamento transito su supporto cartaceo è presentato all’ufficio doganale di destinazione, quest’ultimo lo conserva.
 
 L’ufficio doganale di destinazione effettua controlli doganali in generale sulla base delle indicazioni contenute nella dichiarazione di transito comune ricevuta dall’ufficio doganale di partenza.
 
@@ -935,7 +947,7 @@ Se, alla conclusione del regime di transito comune, non è stata individuata alc
 
 ###### Art. 46 Ricevute
 
-<sup>1.</sup> Su richiesta della persona che presenta le merci all’ufficio doganale di destinazione, tale ufficio doganale vista una ricevuta che certifica la presentazione delle merci e del documento di accompagnamento transito presso tale ufficio doganale.
+<sup>1.</sup> Su richiesta della persona che presenta le merci all’ufficio doganale di destinazione, tale ufficio doganale vista una ricevuta che certifica la presentazione delle merci presso tale ufficio doganale.
 
 La ricevuta contiene un riferimento all’MRN della dichiarazione di transito.
 
@@ -945,13 +957,9 @@ La ricevuta contiene un riferimento all’MRN della dichiarazione di transito.
 
 ###### Art. 47 Notifica dell’arrivo di merci in regime di transito comune e risultati del controllo
 
-<sup>1.</sup> L’ufficio doganale di destinazione informa l’ufficio doganale di partenza dell’arrivo delle merci il giorno in cui le merci e il documento di accompagnamento transito sono presentati in conformità dell’articolo 45, paragrafo 1.
+<sup>1.</sup> L’ufficio doganale di destinazione informa l’ufficio doganale di partenza dell’arrivo delle merci il giorno in cui le merci e l’MRN della dichiarazione di transito sono presentati in conformità dell’articolo 45, paragrafo 1.
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), l’ufficio doganale di destinazione notifica all’ufficio doganale di partenza l’arrivo delle merci il giorno in cui le merci e il documento di accompagnamento transito con l’MRN della dichiarazione di transito sono presentati in conformità all’articolo 45, paragrafo 1.
-
-<sup>2.</sup> Qualora l’operazione di transito comune si concluda presso un ufficio doganale diverso da quello indicato nella dichiarazione di transito, l’ufficio doganale considerato equivalente all’ufficio doganale di destinazione in conformità dell’articolo 45, paragrafo 5, notifica l’arrivo all’ufficio doganale di partenza il giorno in cui le merci e il documento di accompagnamento transito sono presentati in conformità dell’articolo 45, paragrafo 1.
-
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), se l’operazione di transito comune si è conclusa presso un ufficio doganale diverso da quello dichiarato nella dichiarazione di transito, l’ufficio doganale considerato ufficio doganale di destinazione a norma dell’articolo 45, paragrafo 5, notifica l’arrivo all’ufficio doganale di partenza il giorno in cui le merci e il documento di accompagnamento transito con l’MRN della dichiarazione di transito sono presentati in conformità all’articolo 45, paragrafo 1.
+<sup>2.</sup> Qualora l’operazione di transito comune si concluda presso un ufficio doganale diverso da quello indicato nella dichiarazione di transito, l’ufficio doganale considerato equivalente all’ufficio doganale di destinazione in conformità dell’articolo 45, paragrafo 5, notifica l’arrivo all’ufficio doganale di partenza il giorno in cui le merci e l’MRN della dichiarazione di transito sono presentati in conformità dell’articolo 45, paragrafo 1.
 
 L’ufficio doganale di partenza notifica l’arrivo all’ufficio doganale di destinazione indicato nella dichiarazione di transito.
 
@@ -961,7 +969,7 @@ L’ufficio doganale di partenza notifica l’arrivo all’ufficio doganale di d
 
 <sup>5.</sup> In deroga al paragrafo 4 del presente articolo, se le merci sono ricevute da un destinatario autorizzato di cui all’articolo 87, l’ufficio doganale di partenza è informato entro il sesto giorno successivo al giorno in cui le merci sono state consegnate al destinatario autorizzato.
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), quando le merci sono trasportate per ferrovia e una o più carrozze o vagoni ferroviari sono ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di problemi tecnici, come previsto all’articolo 44, paragrafo 2, lettera b), l’ufficio doganale di partenza è informato entro il 12° giorno successivo al giorno in cui la prima parte delle merci è stata presentata.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), quando le merci sono trasportate per ferrovia e una o più carrozze o vagoni ferroviari sono ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di problemi tecnici, come previsto all’articolo 44, paragrafo 2, lettera b), l’ufficio doganale di partenza è informato entro il 12° giorno successivo al giorno in cui la prima parte delle merci è stata presentata.
 
 ### Capitolo VI: Formalità relative alla conclusione del regime
 
@@ -993,7 +1001,7 @@ Tuttavia, se prima della scadenza di tali termini l’autorità doganale del Pae
 
 <sup>5.</sup> Qualora, in seguito a una richiesta a norma del paragrafo 2, l’ufficio doganale di destinazione non abbia fornito informazioni sufficienti per l’appuramento del regime di transito comune, l’autorità doganale del Paese di partenza chiede al titolare del regime di fornire tali informazioni, al massimo entro 28 giorni dall’avvio della procedura di ricerca.
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), qualora, a seguito di una richiesta in conformità del paragrafo 2, l’ufficio doganale di destinazione non abbia fornito informazioni sufficienti per l’appuramento del regime di transito comune, l’autorità doganale del paese di partenza chiede al titolare del regime di fornire tali informazioni, al massimo entro 35 giorni dall’avvio della procedura di ricerca.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), qualora, a seguito di una richiesta in conformità del paragrafo 2, l’ufficio doganale di destinazione non abbia fornito informazioni sufficienti per l’appuramento del regime di transito comune, l’autorità doganale del paese di partenza chiede al titolare del regime di fornire tali informazioni, al massimo entro 35 giorni dall’avvio della procedura di ricerca.
 
 Il titolare del regime risponde alla richiesta entro 28 giorni dalla data in cui essa è stata inviata.
 
@@ -1096,11 +1104,9 @@ Le autorizzazioni a norma dell’articolo 1, lettera i), a utilizzare una dichia
 - a) il trasporto ferroviario di merci;
 - b) il trasporto di merci per via aerea se un documento di trasporto elettronico non è utilizzato come dichiarazione di transito.
 
-<sup>3.</sup> A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), si applicano il regime di transito comune su supporto cartaceo per le merci trasportate per via aerea di cui al paragrafo 1, lettera e), e il regime di transito comune su supporto cartaceo specifico per le merci trasportate per ferrovia di cui al paragrafo 1, lettera f).
+<sup>3.</sup> A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), si applicano il regime di transito comune su supporto cartaceo per le merci trasportate per via aerea di cui al paragrafo 1, lettera e), e il regime di transito comune su supporto cartaceo specifico per le merci trasportate per ferrovia di cui al paragrafo 1, lettera f).
 
-...
-
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), la semplificazione di cui al paragrafo 1, lettera i), non si applica.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2023/2879della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), la semplificazione di cui al paragrafo 1, lettera i), non si applica.
 
 ###### Art. 56 Campo di applicazione territoriale delle autorizzazioni di semplificazioni
 
@@ -1343,11 +1349,11 @@ Qualora l’ufficio doganale di garanzia non disponga delle informazioni necessa
 
 Tale persona informa l’ufficio doganale di garanzia quando l’importo di riferimento non è più a un livello sufficiente a coprire le sue operazioni.
 
-<sup>6.</sup> A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), le autorità doganali effettuano il monitoraggio della garanzia.
+<sup>6.</sup> A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), le autorità doganali effettuano il monitoraggio della garanzia.
 
 Il monitoraggio dell’importo di riferimento a copertura dell’importo dell’obbligazione che può diventare esigibile con riguardo alle merci vincolate al regime di transito comune è garantito tramite il sistema elettronico di cui all’articolo 4, paragrafo 1, per ciascuna operazione di transito al momento del vincolo delle merci al regime di transito comune.
 
-<sup>7.</sup> Il monitoraggio della garanzia per le merci vincolate al regime di transito comune facendo ricorso alla semplificazione di cui all’articolo 55, paragrafo 1, lettera f), durante il periodo che intercorre tra la scadenza dell’esonero di cui all’articolo 13, paragrafo 2, e la data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, è assicurato da audit regolari e appropriati.
+<sup>7.</sup> Il monitoraggio della garanzia per le merci vincolate al regime di transito comune facendo ricorso alla semplificazione di cui all’articolo 55, paragrafo 1, lettera f), durante il periodo che intercorre tra la scadenza dell’esonero di cui all’articolo 13, paragrafo 2, e la data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, è assicurato da audit regolari e appropriati.
 
 ###### Art. 75 Livello della garanzia globale
 
@@ -1364,7 +1370,6 @@ L’importo della garanzia globale può essere ridotto:
   - iii) il richiedente non è oggetto di una procedura fallimentare,
   - iv) nei tre anni precedenti la presentazione della domanda il richiedente ha ottemperato ai propri obblighi finanziari per quanto riguarda il pagamento di obbligazioni riscosse per o in relazione all’importazione o all’esportazione di merci,
   - v) il richiedente dimostra, sulla base delle scritture e delle informazioni disponibili per gli ultimi tre anni precedenti la presentazione della domanda, che dispone di sufficiente capacità finanziaria per ottemperare ai propri obblighi e adempiere ai propri impegni tenuto conto del tipo e del volume di attività commerciale, incluso il fatto di non aver registrato un attivo netto negativo, salvo nei casi in cui questo può essere coperto,
-  - vi) ...;
 - b)
   al 30 per cento dell’importo di riferimento determinato a norma dell’articolo 74, qualora siano soddisfatte le condizioni seguenti:
   - i) il richiedente tiene un sistema contabile compatibile con i principi contabili generalmente accettati applicati nella parte contraente in cui è tenuta la contabilità, consente i controlli doganali mediante audit e conserva una documentazione cronologica dei dati che fornisce una pista di controllo dal momento dell’inserimento dei dati nel fascicolo,
@@ -1373,7 +1378,6 @@ L’importo della garanzia globale può essere ridotto:
   - iv) il richiedente non è oggetto di una procedura fallimentare,
   - v) nei tre anni precedenti la presentazione della domanda il richiedente ha ottemperato ai propri obblighi finanziari per quanto riguarda il pagamento di obbligazioni riscosse per o in relazione all’importazione o all’esportazione di merci,
   - vi) il richiedente dimostra, sulla base delle scritture e delle informazioni disponibili per gli ultimi tre anni precedenti la presentazione della domanda, che dispone di sufficiente capacità finanziaria per ottemperare ai propri obblighi e adempiere ai propri impegni tenuto conto del tipo e del volume di attività commerciale, incluso il fatto di non aver registrato un attivo netto negativo, salvo nei casi in cui questo può essere coperto,
-  - vii) ...;
 - c)
   allo 0 per cento dell’importo di riferimento determinato a norma dell’articolo 74, qualora siano soddisfatte le condizioni seguenti:
   - i) il richiedente tiene un sistema contabile compatibile con i principi contabili generalmente accettati applicati nella parte contraente in cui è tenuta la contabilità, consente i controlli doganali mediante audit e conserva una documentazione cronologica dei dati che fornisce una pista di controllo dal momento dell’inserimento dei dati nel fascicolo,
@@ -1387,7 +1391,6 @@ L’importo della garanzia globale può essere ridotto:
   - ix) il richiedente non è oggetto di una procedura fallimentare,
   - x) nei tre anni precedenti la presentazione della domanda il richiedente ha ottemperato ai propri obblighi finanziari per quanto riguarda il pagamento di obbligazioni riscosse per o in relazione all’importazione o all’esportazione di merci,
   - xi) il richiedente dimostra, sulla base delle scritture e delle informazioni disponibili per gli ultimi tre anni precedenti la presentazione della domanda, che dispone di sufficiente capacità finanziaria per ottemperare ai propri obblighi e adempiere ai propri impegni tenuto conto del tipo e del volume di attività commerciale, incluso il fatto di non aver registrato un attivo netto negativo, salvo nei casi in cui questo può essere coperto,
-  - xii) ...
 
 <sup>3.</sup> Quando verificano se il richiedente dispone di una capacità finanziaria sufficiente ai fini di concedere un’autorizzazione a utilizzare una garanzia globale con un importo ridotto o a beneficiare di un esonero dalla garanzia ai sensi del paragrafo 2, lettera a), punto v), del paragrafo 2, lettera b), punto vi), e del paragrafo 2, lettera c), punto xi), le autorità doganali tengono in considerazione la capacità del richiedente di ottemperare ai propri obblighi di pagamento delle obbligazioni e di altri oneri che potrebbero insorgere, non coperti da detta garanzia.
 
@@ -1419,7 +1422,7 @@ Le circostanze particolari, le frodi quantitativamente rilevanti e le norme proc
 
 ###### Art. 79 Certificati di garanzia globale e di esonero dalla garanzia
 
-<sup>1.</sup> Sulla base dell’autorizzazione, l’ufficio doganale di garanzia rilascia al titolare del regime uno o più certificati di garanzia globale redatti utilizzando il formulario di cui all’appendice III, allegato C5, o uno o più certificati di esonero dalla garanzia redatti utilizzando il formulario di cui all’appendice III, allegato C6, al fine di consentire al titolare del regime di fornire la prova di una garanzia globale o di un esonero dalla garanzia nell’ambito dell’articolo 26, paragrafo 1, lettera b).
+<sup>1.</sup> Sulla base dell’autorizzazione e su richiesta del titolare del regime, l’ufficio doganale di garanzia rilascia a questi uno o più certificati di garanzia globale redatti conformemente al formulario di cui all’appendice III, allegato C5, oppure uno o più certificati di esonero dalla garanzia redatti conformemente al formulario di cui all’appendice III, allegato C6, al fine di consentire al titolare del regime di fornire la prova di una garanzia globale o di un esonero dalla garanzia nell’ambito dell’articolo 26, paragrafo 1, lettera b).
 
 <sup>2.</sup> La validità di un certificato è limitata a due anni. Tuttavia tale durata può essere prorogata dall’ufficio doganale di garanzia una sola volta per un periodo non superiore a due anni.
 
@@ -1501,7 +1504,7 @@ Lo speditore autorizzato inserisce le seguenti informazioni nel sistema di trans
 
 <sup>3.</sup> Lo speditore autorizzato stampa un documento di accompagnamento transito solo dopo aver ricevuto la notifica dello svincolo delle merci per il regime di transito comune dall’ufficio doganale di partenza.
 
-A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), lo speditore autorizzato stampa un documento di accompagnamento transito, a condizione che abbia ricevuto la notifica dello svincolo delle merci per il regime di transito comune dall’ufficio doganale di partenza.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, lo speditore autorizzato può stampare un documento di accompagnamento transito, a condizione che abbia ricevuto la notifica dello svincolo delle merci per il regime di transito comune dall’ufficio doganale di partenza.
 
 ### Capitolo V: Qualifica di destinatario autorizzato
 
@@ -1723,7 +1726,7 @@ Inoltre l’esemplare 2 della lettera di vettura CIM è autenticato dall’azien
 
 ###### Art. 108 Manifesto come dichiarazione di transito ai fini dell’utilizzo del regime di transito comune su supporto cartaceo per le merci trasportate per via aerea
 
-<sup>1.</sup> Una compagnia aerea può essere autorizzata a utilizzare come dichiarazione di transito il manifesto delle merci il cui contenuto corrisponda al formulario di cui all’allegato 9, appendice 3, della Convenzione sull’aviazione civile internazionale, firmata a Chicago il 7 dicembre 1944[^66].
+<sup>1.</sup> Una compagnia aerea può essere autorizzata a utilizzare come dichiarazione di transito il manifesto delle merci il cui contenuto corrisponda al formulario di cui all’allegato 9, appendice 3, della Convenzione sull’aviazione civile internazionale, firmata a Chicago il 7 dicembre 1944[^67].
 
 <sup>2.</sup> L’autorizzazione di cui all’articolo 55, paragrafo 1, lettera e), relativa al regime di transito comune su supporto cartaceo per merci trasportate per via aerea indica la forma del manifesto e gli aeroporti di partenza e di destinazione delle operazioni di transito comune. La compagnia aerea autorizzata per tale regime a norma dell’articolo 55, lettera e), invia una copia autenticata dell’autorizzazione alle autorità doganali competenti di ciascun aeroporto interessato.
 
@@ -1783,7 +1786,7 @@ Abrogato
 
 ###### Art. 111<sup>bis</sup> Consultazione preliminare all’autorizzazione di utilizzare un documento di trasporto elettronico come dichiarazione di transito per il trasporto aereo
 
-<sup>1.</sup> Dopo aver esaminato se le condizioni di cui all’articolo 57, paragrafo 4, per l’autorizzazione relativa all’uso di un documento di trasporto elettronico come dichiarazione di transito per il trasporto aereo di cui all’articolo 55, paragrafo 1, lettera h), sono soddisfatte, l’autorità doganale competente a concedere l’autorizzazione consulta l’autorità doganale presso gli aeroporti di partenza e di destinazione.
+<sup>1.</sup> Dopo aver esaminato se le condizioni di cui all’articolo 57, paragrafo 5, per l’autorizzazione relativa all’uso di un documento di trasporto elettronico come dichiarazione di transito per il trasporto aereo di cui all’articolo 55, paragrafo 1, lettera h), sono soddisfatte, l’autorità doganale competente a concedere l’autorizzazione consulta l’autorità doganale presso gli aeroporti di partenza e di destinazione.
 
 Se, a seguito dell’esame di cui al primo comma, l’autorità doganale consultata stabilisce che il richiedente non soddisfa uno o più dei criteri e delle condizioni previsti per la concessione di tale autorizzazione, i risultati debitamente documentati e giustificati di tale esame sono trasmessi all’autorità doganale competente a concedere l’autorizzazione.
 
@@ -1810,7 +1813,7 @@ Se le merci devono essere vincolate al regime di transito comune, il titolare de
 
 - a) «T1» – merci non aventi la posizione doganale di merci unionali che sono vincolate al regime di transito comune;
 - b) «T2» – merci aventi la posizione doganale di merci unionali che sono vincolate al regime di transito comune;
-- c) «T2F» – merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui non si applicano le disposizioni della direttiva 2006/112/CE del Consiglio[^67] o della direttiva 2008/118/CE del Consiglio[^68] a un paese di transito comune;
+- c) «T2F» – merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui non si applicano le disposizioni della direttiva 2006/112/CE del Consiglio[^68] o della direttiva 2008/118/CE del Consiglio[^69] a un paese di transito comune;
 - d) «C» – merci unionali non vincolate ad un regime di transito;
 - e) «TD» – merci già vincolate a un regime di transito;
 - f) «X» – merci unionali la cui esportazione è stata conclusa e l’uscita confermata e che non sono vincolate a un regime di transito.
@@ -1985,13 +1988,13 @@ dell’appendice I
   La dichiarazione di transito utilizzata per la procedura di continuità operativa deve essere riconoscibile da tutte le parti interessate dall’operazione di transito al fine di evitare problemi all’ufficio doganale di passaggio, all’ufficio doganale di destinazione e al momento dell’arrivo presso il destinatario autorizzato. Pertanto l’utilizzazione dei documenti è limitata nel modo seguente:
   - – un documento amministrativo unico (DAU); o
   - – un DAU stampato su carta normale dal sistema informatico dell’operatore economico, come previsto nell’appendice III, allegato B6, o
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, un DAU stampato su carta normale dal sistema informatico dell’operatore economico, come previsto nell’appendice III, allegato B6 *bis*; o
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, un DAU stampato su carta normale dal sistema informatico dell’operatore economico, come previsto nell’appendice III, allegato B6 *bis*; o
   - – un documento di accompagnamento transito (DAT), integrato, se necessario, dall’elenco degli articoli (EdA),
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, un documento di accompagnamento transito (DAT) integrato dall’elenco degli articoli (EdA).
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, un documento di accompagnamento transito (DAT) integrato dall’elenco degli articoli (EdA).
 - 2.2. La dichiarazione di transito può essere completata con uno o più formulari complementari, utilizzando il formulario di cui all’allegato I, appendice 3, della Convenzione relativa alla semplificazione delle formalità negli scambi di merci, firmata a Interlaken il 20 maggio 1987 («Convenzione DAU»). I formulari costituiscono parte integrante della dichiarazione. Distinte di carico conformi all’appendice III, allegato B5, e fornite utilizzando il modello di cui all’appendice III, allegato B4, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
-- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, distinte di carico conformi all’appendice III, allegato B5 *bis*, e redatte utilizzando il modello che figura nell’appendice III, allegato B4 *bis*, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
+- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, distinte di carico conformi all’appendice III, allegato B5 *bis*, e redatte utilizzando il modello che figura nell’appendice III, allegato B4 *bis*, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
 - 2.3. Ai fini dell’applicazione del punto 2.1 del presente allegato, la dichiarazione di transito è compilata conformemente all’appendice III, allegato B6.
-- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, ai fini dell’applicazione del punto 2.1 del presente allegato, la dichiarazione di transito è compilata conformemente all’appendice III, allegato B6 *bis*.
+- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, ai fini dell’applicazione del punto 2.1 del presente allegato, la dichiarazione di transito è compilata conformemente all’appendice III, allegato B6 *bis*.
 
 ## Capitolo II: Modalità di applicazione
 
@@ -1999,7 +2002,7 @@ dell’appendice I
 - 3.1.
   Le modalità di applicazione sono le seguenti:
   - – la dichiarazione di transito è compilata e presentata all’ufficio doganale di partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario, dall’elenco degli articoli, in conformità dell’appendice III, allegati A3, A4, A5 e A6;
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, la dichiarazione di transito è compilata e presentata all’ufficio doganale di partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario, dall’elenco degli articoli, in conformità dell’appendice III, allegati A3 *bis*, A4 *bis*, A5 *bis* e A6 *bis*;
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, la dichiarazione di transito è compilata e presentata all’ufficio doganale di partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario, dall’elenco degli articoli, in conformità dell’appendice III, allegati A3 *bis*, A4 *bis*, A5 *bis* e A6 *bis*;
   - – la dichiarazione di transito è registrata nella casella C con un sistema di numerazione diverso da quello del sistema di transito elettronico;
   - – la procedura di continuità operativa è indicata sugli esemplari della dichiarazione di transito con uno dei timbri di cui all’appendice III, allegato B7, nella casella A del DAU o al posto dell’MRN e del codice a barre nel DAT;
   - – lo speditore autorizzato rispetta tutti gli obblighi e le condizioni relativi alle diciture da riportare nella dichiarazione e all’uso del timbro speciale di cui ai punti 22-25 del presente allegato, utilizzando rispettivamente le caselle C e D;
@@ -2076,13 +2079,13 @@ dell’appendice I
 - 19.5 Ciascun paese trasmette alla Commissione informazioni sugli elementi identificativi dei certificati in corso di validità che non sono stati restituiti o che sono stati dichiarati rubati, perduti o falsificati. La Commissione ne dà di conseguenza notizia agli altri paesi.
 - 20. Distinte di carico speciali
 - 20.1. L’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5.
-- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 *bis*.
+- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 *bis*.
 -
   Tali distinte possono essere utilizzate unicamente:
   - – se sono stilate da imprese le cui scritture sono basate su un sistema di trattamento elettronico dei dati;
   - – se sono concepite e compilate in modo da poter essere utilizzate senza difficoltà dall’autorità doganale;
   - – se citano, per ogni articolo, le informazioni richieste nell’appendice III, allegato B5;
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 *bis*.
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 *bis*.
 - 20.2. Può inoltre essere autorizzato l’uso, come distinte di carico di cui al punto 20.1 del presente allegato, di elenchi descrittivi stilati ai fini dell’espletamento delle formalità di spedizione/esportazione, anche se tali elenchi sono stilati dalle imprese le cui scritture non sono basate su un sistema di trattamento elettronico dei dati.
 - 20.3. Il titolare del regime le cui scritture sono basate su un sistema di trattamento elettronico dei dati e che già utilizza distinte di carico speciali può essere autorizzato a utilizzare tali distinte anche per le operazioni di transito comune concernenti un solo tipo di merci, nella misura in cui tale semplificazione sia necessaria in funzione del sistema informatico del suddetto titolare.
 - 21. Utilizzazione di sigilli di un modello speciale.
@@ -5241,7 +5244,7 @@ Ufficio di garanzia di
 
 Impegno del fideiussore accettato il .................. a copertura dell’operazione doganale che ha dato luogo alla dichiarazione doganale/dichiarazione di custodia temporanea n. .................................... del ...........................<sup>11</sup>
 
-(Timbro e firma)»
+(Timbro e firma)
 
 - 1 Cognome e nome, o ragione sociale.
 - 2 Indirizzo completo.
@@ -5309,7 +5312,7 @@ Ufficio di garanzia di
 
 Impegno del fideiussore accettato il
 
-(Timbro e firma)»
+(Timbro e firma)
 
 - Cognome e nome o ragione sociale.
 - 2 Indirizzo completo.
@@ -5411,7 +5414,7 @@ Ufficio di garanzia di
 
 Impegno del fideiussore accettato il
 
-(Timbro e firma)»
+(Timbro e firma)
 
 - 1 Cognome e nome o ragione sociale.
 - 2 Indirizzo completo.
@@ -5505,7 +5508,7 @@ Appendice III bis
 
 # Dichiarazioni di transito, documenti di accompagnamento transito e altri documenti
 
-La presente appendice si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+La presente appendice si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione[^70], dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
 
 ###### Art. 1
 
@@ -5618,31 +5621,31 @@ Allegato A1 bis dell’appendice III bis
 
 # Requisiti comuni in materia di dati per una dichiarazione di transito
 
-Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578, ad eccezione delle disposizioni relative ai dati connessi a un documento di trasporto elettronico come dichiarazione di transito di cui all’articolo 55, paragrafo 1, lettera h), dell’appendice I, che si applicano al più tardi a decorrere dal 1° maggio 2018.
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879, o di eventuali successivi aggiornamenti di detta decisione, ad eccezione delle disposizioni relative ai dati connessi a un documento di trasporto elettronico come dichiarazione di transito di cui all’articolo 55, paragrafo 1, lettera h), dell’appendice I, che si applicano al più tardi a decorrere dal 1° maggio 2018.
 
 ## Titolo I: Requisiti in materia di dati
 
 ### Capo I: Note introduttive alle tabelle dei requisiti in materia di dati
 
-(1) I dati, i formati, i codici e, se del caso, la struttura dei dati definiti nel presente allegato si applicano sia alle dichiarazioni di transito presentate utilizzando procedimenti informatici che alle dichiarazioni su supporto cartaceo.
+1. I dati, i formati e i codici e, se del caso, la struttura dei dati, quali definiti nel presente allegato, si applicano sia alle dichiarazioni di transito presentate utilizzando un procedimento informatico, sia alle dichiarazioni su supporto cartaceo.
 
-(2) I dati che possono essere forniti per ciascun regime di transito e i formati dei dati sono stabiliti nella tabella dei requisiti in materia di dati del titolo II. L’applicazione delle disposizioni specifiche relative a ciascun dato, come da descrizione di cui al titolo III, lascia impregiudicato lo stato dei dati quale definito nelle tabelle dei requisiti in materia di dati.
+2. I dati che possono essere forniti per ciascun regime di transito e i formati dei dati sono stabiliti nella tabella dei requisiti in materia di dati del titolo II. L’applicazione delle disposizioni specifiche relative a ciascun dato, come da descrizione di cui al titolo III, lascia impregiudicato lo stato dei dati quale definito nelle tabelle dei requisiti in materia di dati.
 
 I dati sono elencati nell’ordine del numero del dato.
 
-(3) I simboli «A», «B» o «C» nella tabella del titolo II non incidono sul fatto che taluni dati sono raccolti soltanto quando le circostanze lo richiedono. Ad esempio il dato 18 09 057 000 codice della nomenclatura combinata (status «A») sarà raccolto se richiesto dalla legislazione delle parti contraenti.
+3. I simboli «A», «B» o «C» nella tabella del titolo II non incidono sul fatto che taluni dati sono raccolti soltanto quando le circostanze lo richiedono. Ad esempio il dato 18 09 057 000 Codice della nomenclatura combinata (status «A») sarà raccolto solo se richiesto dalla legislazione delle parti contraenti.
 
-Possono essere integrati da condizioni o chiarimenti elencati nelle note numerate relative ai requisiti in materia di dati di cui al capo II, titolo II, e nelle note del titolo III.
+Possono essere integrati da condizioni o chiarimenti elencati nelle note numerate relative ai requisiti in materia di dati di cui al titolo II, capo II, e nelle note del titolo III.
 
-(4) Lasciando del tutto impregiudicato l’obbligo di fornire dati a norma del presente allegato, e fatto salvo l’articolo 29 dell’appendice I, il contenuto dei dati forniti alle dogane per adempiere a un dato requisito sarà basato sulle informazioni in possesso dell’operatore economico che fornisce i dati nel momento in cui li fornisce alla dogana.
+4. Lasciando del tutto impregiudicato l’obbligo di fornire dati a norma del presente allegato, e fatto salvo l’articolo 29 dell’appendice I, il contenuto dei dati forniti alle dogane per adempiere a un dato requisito sarà basato sulle informazioni in possesso dell’operatore economico che fornisce i dati nel momento in cui li fornisce alla dogana.
 
-(5) Quando le informazioni contenute in una dichiarazione di transito di cui al presente allegato assumono la forma di codici, si applica l’elenco dei codici di cui al titolo III o i codici nazionali, ove previsti.
+5. Quando le informazioni contenute in una dichiarazione di transito di cui al presente allegato assumono la forma di codici, si applica l’elenco dei codici di cui al titolo III o i codici nazionali, ove previsti.
 
-(6) I codici nazionali possono essere utilizzati dai paesi per i dati 12 01 000 000 Documento precedente (sottodato 12 01 005 000 Unità di misura e qualificatore), 12 02 000 000 Menzioni speciali (sottodato 12 02 008 000 Codice), 12 03 000 000 Documento giustificativo (sottodato 12 03 002 000 Tipo), 12 04 000 000 Riferimento complementare (sottodato 12 04 002 000 Tipo), certificati e autorizzazioni.
+6. I codici nazionali possono essere utilizzati dai Paesi per i dati: 12 01 000 000 Documento precedente (sottodato 12 01 002 000 Tipo e sottodato 12 01 005 000 Unità di misura e qualificatore), 12 02 000 000 Menzioni speciali (sottodato 12 02 008 000 Codice), 12 03 000 000 Documento giustificativo (sottodato 12 03 002 000 Tipo), 12 04 000 000 Riferimento aggiuntivo (sottodato 12 04 002 000 Tipo), certificati e autorizzazioni.
 
 Gli Stati membri dell’Unione europea comunicano alla Commissione l’elenco dei codici nazionali utilizzati per questi dati. La Commissione pubblica l’elenco di tali codici.
 
-(7) Cardinalità massime per ciascun regime di transito:
+7. Cardinalità massime per ciascun regime di transito:
 
 D 1x
 
@@ -5652,38 +5655,35 @@ HC 999x (per MC per il transito)
 
 HI 9,999x (per HC)
 
-(8) Si utilizzano i seguenti riferimenti agli elenchi di codici definiti nelle norme internazionali o negli atti giuridici delle parti contraenti:
+8. Si utilizzano i seguenti riferimenti agli elenchi di codici definiti nelle norme internazionali o negli atti giuridici delle parti contraenti:
 
 |  | Nome abbreviato | Fonte | Definizione |
 |---|---|---|---|
-| 1. | Codice del tipo di imballaggio | Raccomandazione 21 dell’UN/ECE | Codice del tipo di imballaggio quale definito nell’ultima versione dell’allegato IV della raccomandazione 21 UN/ECE |
+| 1. | Codice del tipo di imballaggio | Raccomandazione 21 dell’UNECE | Codice del tipo di imballaggio quale definito nell’ultima versione dell’allegato IV della raccomandazione 21 dell’UNECE |
 | 2. | Codice valuta | ISO 4217 | Codice alfabetico di tre lettere definito dalla norma internazionale ISO 4217 |
-| 3. | Codice paese | Codice ISO 3166-1 alpha-2 del paese | Nel contesto delle operazioni di transito si deve utilizzare il codice paese ISO 3166-alpha-2 e per l’Irlanda del Nord il codice «XI». |
+| 3. | Codice Paese | Codice ISO 3166-1-alpha-2 del Paese | Nel contesto delle operazioni di transito si deve utilizzare il codice Paese ISO 3166-alpha-2 e per l’Irlanda del Nord il codice «XI». |
 | 4. | UN/LOCODE | Raccomandazione 16 dell’UNECE | UN/LOCODE quale definito nella raccomandazione 16 dell’UNECE |
 | 6. | Codice delle tipologie dei mezzi di trasporto | Raccomandazione 28 dell’UNECE | Codice delle tipologie dei mezzi di trasporto quale definito nella raccomandazione 28 dell’UNECE |
 | 9. | Codici CUS | ECICS (inventario doganale europeo delle sostanze chimiche) | Numero CUS (Customs Union and Statistics) assegnato nell’ambito dell’inventario doganale europeo delle sostanze chimiche (ECICS) alle principali sostanze e preparati chimici. |
 
-(9) I codici specificati nel titolo III che si possono trovare nella banca dati TARIC sono definiti di comune accordo con le parti contraenti.
+9. I codici specificati nel titolo III che si possono trovare nella banca dati TARIC sono definiti di comune accordo con le parti contraenti.
 
 ### Capo II: Legenda della tabella
 
 #### Sezione 1: Titoli delle colonne
 
-| Colonne | Dichiarazioni/notifiche/<br>prova della posizione doganale di merci unionali | Base giuridica |
+| Colonne | Dichiarazioni/notifiche/prova della posizione doganale <br>di merci unionali | Base giuridica |
 |---|---|---|
-| Numero del dato No. | Numero d’ordine assegnato al dato in questione |  |
-| Vecchio numero della casella | Numero della casella nell’ALLEGATO B6 dell’appendice III quale stabilito dalla decisione n. 1/2008 del Comitato congiunto UE-EFTA sul transito comune del 16 giugno 2008. |  |
-| Denominazione del dato/<br>della categoria | Denominazione del dato/<br>della categoria in questione |  |
-| Denominazione del sottodato/<br>della sottocategoria | Denominazione del sottodato/<br>della sottocategoria in questione |  |
-| Denominazione del sottodato | Denominazione del sottodato in questione |  |
+| Numero del dato | Numero d’ordine assegnato al dato in questione |  |
+| Vecchio numero della casella | Numero della casella nell’allegato B6 dell’appendice III quale stabilito dalla decisione n. 1/2008 del comitato congiunto UE‑EFTA sul transito comune del 16 giugno 2008. |  |
+| Nome del dato / della categoria | Nome del dato / della categoria in questione |  |
+| Nome del sottodato / della sottocategoria | Nome del sottodato / della sottocategoria in questione |  |
+| Nome del sottodato | Nome del sottodato in questione |  |
 | D1 | Dichiarazione di transito | Articoli 25 e 26 dell’appendice I |
 | D2 | Dichiarazione di transito con serie di dati ridotta (trasporto per ferrovia, trasporto aereo e marittimo) | Articolo 55, paragrafo 1, lettera i), dell’appendice I |
 | D3 | Transito – Uso di un documento di trasporto elettronico come dichiarazione doganale (trasporto aereo) | Articolo 55, paragrafo 1, lettera h), dell’appendice I |
-| D4 | Notifica di presentazione in relazione alla dichiarazione di transito presentata prima della presentazione delle merci | Articolo 29 *bis* dell’appendice I |
+| D4 | Notifica di presentazione in relazione alla dichiarazione di transito presentata prima della presentazione delle merci | Articolo 29 bis dell’appendice I |
 | D | La cardinalità indica quante volte il dato può essere utilizzato a livello di intestazione della dichiarazione in una dichiarazione di transito |  |
-| MC | La cardinalità indica quante volte il dato può essere utilizzato a livello di spedizione master |  |
-| HC | La cardinalità indica quante volte il dato può essere utilizzato a livello di spedizione house |  |
-| HI | La cardinalità indica quante volte il dato può essere utilizzato a livello di articolo della spedizione house |  |
 | Formato | Tipo e lunghezza del dato |  |
 | Codici nel titolo III | Indica se nel titolo III sono presenti note complementari sul formato e sui codici. |  |
 
@@ -5704,17 +5704,22 @@ HI 9,999x (per HC)
 
 | Simbolo | Descrizione del simbolo |
 |---|---|
-| A | Obbligatori: dati richiesti da tutti i paesi, fatta salva la nota introduttiva 3. |
-| B | A discrezione del paese: dati che i singoli paesi possono decidere se richiedere o no. |
-| C | A discrezione degli operatori economici: dati che gli operatori economici possono fornire ma che i paesi non possono esigere. Se un operatore economico decide di fornire le informazioni, devono essere dichiarati tutti i sottodati richiesti. Se il simbolo «C» è utilizzato per un dato/una categoria di dati, tutti i sottodati/tutte le sottocategorie di dati appartenenti a tale dato/categoria di dati sono obbligatori qualora il dichiarante decida di fornire le informazioni, salvo diversa indicazione del titolo II, capo I. |
+| A | Obbligatorio: dati richiesti da tutti i Paesi, fatta salva la nota introduttiva 3. |
+| B | A discrezione del Paese: dati che i singoli Paesi possono decidere se richiedere o no. |
+| C | A discrezione degli operatori economici: dati che gli operatori economici possono fornire ma che i Paesi non possono esigere. Se un operatore economico decide di fornire le informazioni, devono essere dichiarati tutti i sottodati richiesti. Se il simbolo «C» è utilizzato per un dato / una categoria di dati, tutti i sottodati / tutte le sottocategorie di dati appartenenti a tale dato/categoria di dati sono obbligatori qualora il dichiarante decida di fornire le informazioni, salvo diversa indicazione del titolo II, capo I. |
 | D | Dato richiesto a livello di intestazione della dichiarazione di transito. I dati del livello della dichiarazione contengono informazioni che si applicano all’intera dichiarazione. |
-| MC | Dato richiesto al livello di spedizione master. I dati del livello della spedizione master contengono informazioni che si applicano a un contratto di trasporto emesso da un vettore e da un contraente diretto. Queste informazioni a livello di intestazione sono applicabili per tutti gli articoli delle spedizioni master nel caso delle dichiarazioni e notifiche di cui al capo I, titolo II. |
-| HC | Dato richiesto al livello di spedizione house. I dati del livello di spedizione house contengono informazioni applicabili al contratto di trasporto di livello più basso rilasciato da uno spedizioniere, da un vettore comune che non utilizza navi o aeromobili o da un suo agente o da un operatore postale. Queste informazioni a livello di intestazione sono applicabili per tutti gli articoli delle spedizioni house nel caso delle dichiarazioni e notifiche di cui al titolo II, capo I. |
-| HI | Dato richiesto a livello di articolo della spedizione house. Il livello di articolo della spedizione house è un sottolivello rispetto al livello della spedizione house. I dati del livello di articolo della spedizione house contengono informazioni provenienti da diverse voci del documento di trasporto indicato nella spedizione house. Queste informazioni a livello di articolo sono applicabili nel caso delle dichiarazioni e notifiche di cui al c titolo II, capo I. |
+| MC | Dato richiesto al livello di spedizione master. I dati del livello della spedizione master contengono informazioni che si applicano a un contratto di trasporto emesso da un trasportatore e da un contraente diretto. Queste informazioni a livello di intestazione sono applicabili per tutti gli articoli delle spedizioni master nel caso delle dichiarazioni e notifiche di cui al capo I, titolo II. |
+| HC | Dato richiesto al livello di spedizione house. I dati del livello di spedizione house contengono informazioni applicabili al contratto di trasporto di livello più basso rilasciato da uno spedizioniere, da un trasportatore comune che non utilizza navi o aeromobili o da un suo agente o da un operatore postale. Queste informazioni a livello di intestazione sono applicabili per tutti gli articoli delle spedizioni house nel caso delle dichiarazioni e notifiche di cui al capo I, titolo II. |
+| HI | Dato richiesto a livello di articolo della spedizione house. Il livello di articolo della spedizione house è un sottolivello rispetto al livello della spedizione house. I dati del livello di articolo della spedizione house contengono informazioni provenienti da diverse voci del documento di trasporto indicato nella spedizione house. Queste informazioni a livello di articolo sono applicabili nel caso delle dichiarazioni e notifiche di cui al capo I, titolo II. |
+| * | Applicabile a decorrere dal 21 gennaio 2025 |
+| *** | Si applica a decorrere dal 1° marzo 2027 |
+| ° | Non applicabile a decorrere dal 21 gennaio 2025 |
+| °°° | Non applicabile a decorrere dal 1° marzo 2027 |
+| *^) | La cardinalità per il numero di sigilli deve essere intesa in relazione al materiale di trasporto, vale a dire 1x per container. |
 
 #### Sezione 4: Simboli nella colonna Formato
 
-Il termine «tipo/lunghezza» nella spiegazione relativa a un attributo precisa le prescrizioni in materia di tipo e di lunghezza del dato. I codici relativi al tipo di dato sono i seguenti:
+Il termine «tipo/lunghezza» nella spiegazione relativa a un attributo precisa le esigenze in materia di tipo e di lunghezza del dato. I codici relativi al tipo di dato sono i seguenti:
 
 a alfabetico
 
@@ -5722,9 +5727,9 @@ n numerico
 
 an alfanumerico
 
-Il numero che segue il codice indica la lunghezza del dato autorizzata. Si applicano le seguenti convenzioni:
+Il numero che segue il codice indica la lunghezza del dato autorizzata. Si applicano le seguenti convenzioni.
 
-I due puntini facoltativi prima dell’indicazione della lunghezza indicano che il dato non ha una lunghezza fissa: in tal caso l’indicazione concerne il numero massimo di caratteri utilizzabile. Una virgola nella lunghezza del dato indica che l’attributo può contenere decimali, nel qual caso la cifra prima della virgola indica la lunghezza totale dell’attributo e la cifra che segue la virgola indica il numero massimo di decimali.
+I due puntini facoltativi prima dell’indicazione della lunghezza indicano che il dato non ha una lunghezza fissa: in tal caso l’indicazione concerne il numero massimo di caratteri utilizzabile. Una virgola nella lunghezza del dato indica che l’attributo può contenere decimali, nel qual caso la cifra prima della virgola indica la lunghezza totale dell’attributo e la cifra che segue la virgola indica il numero massimo dei decimali.
 
 Esempi di lunghezze e formati del campo:
 
@@ -5742,125 +5747,127 @@ an..6 fino a 6 caratteri alfanumerici
 
 n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la fluttuazione di un separatore.
 
-# Titolo II: Tabella dei requisiti comuni in materia di dati per le dichiarazioni di transito
+## Titolo II: Tabella dei requisiti comuni in materia di dati per le dichiarazioni di transito
 
-## Capo I: Tabella
+### Capo I: Tabella
 
-| Numero del dato | Vecchio numero della casella Box No | Denominazione del dato/<br>della categoria | Denominazione del sottodato/<br>della sottocategoria | Denominazione del sottodato | Dichiarazione |  |  |  | Cardinalità |  |  |  | Formato | Codici nel titolo III |
+| Numero <br>del dato | Vecchio numero <br>della casella | Nome del dato/<br>della categoria | Nome del sottodato/<br>della sottocategoria | Nome <br>del sottodato | Dichiarazione | Cardinalità | Formato | Codici nel titolo III |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  | D1 | D2 | D3 | D4 | D | MC | HC | HI |  |  |
 | Gruppo 11 – Informazioni del messaggio (inclusi i codici dei regimi) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 11 01 000 000 | 1 | Tipo di dichiarazione |  |  | A | A | A |  | 1x |  |  | 1x | an..5 | S |
-|  |  |  |  |  | D <br>HI | D <br>HI | D <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | D<br>HI | D<br>HI | D<br>HI |  |  |  |  |  |  |  |
 | 11 02 000 000 | Nuovo | Tipo di dichiarazione supplementare |  |  | A | A | A |  | 1x |  |  |  | a1 | S |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
 | 11 03 000 000 | 32 | Numero di articolo |  |  | A | A |  |  |  |  |  | 1x | n..5 | N |
 |  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
-| 11 07 000 000 | Nuovo | Garanzia |  |  | A | A |  |  | 1x |  |  |  | n1 | S |
+| 11 07 000 000 | Nuovo | Sicurezza |  |  | A | A |  |  | 1x |  |  |  | n1 | S |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 11 08 000 000 | Nuovo | Indicatore di serie di dati ridotta |  |  | A | A |  |  | 1x |  |  |  | n1 | S |
-|  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
+| 11 08 000 000 | Nuovo | Indicatore di serie di dati ridotta |  |  | A | A |  | A | 1x |  |  |  | n1 | S |
+|  |  |  |  |  | D | D |  | D |  |  |  |  |  |  |
+| 11 11 000 000 | Nuovo | Numero di articolo della dichiarazione |  |  | A | A |  | A |  |  |  | 1x | n.5 | N |
+|  |  |  |  |  | HI | HI |  | HI |  |  |  |  |  |  |
 | Gruppo 12 – Riferimenti a messaggi, documenti, certificati e autorizzazioni |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12 01 000 000 | 40 | Documento precedente |  |  | A | A | A |  |  | 9 999x | 99x | 99x |  | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+| 12 01 000 000 | 40 | Documento precedente |  |  | A | A | A |  |  | 9,999x | 99x | 99x |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
 | 12 01 001 000 |  |  | Numero di riferimento |  | A | A | A |  |  | 1x | 1x | 1x | an..70 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 01 002 000 |  |  | Tipo |  | A | A | A |  |  | 1x | 1x | 1x | an4 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 01 003 000 |  |  | Tipo di colli |  | A | A | A |  |  |  |  | 1x | an..2 | S |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 01 002 000 |  |  | Tipo |  | A | A | A |  |  | 1x | 1x | 1x | an4 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 01 003 000 |  |  | Tipo di imballaggio |  | A | A | A |  |  |  |  | 1x | an..2 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
 | 12 01 004 000 |  |  | Numero di colli |  | A | A | A |  |  |  |  | 1x | n..8 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 005 000 |  |  | Unità di misura e qualificatore |  | A | A | A |  |  |  |  | 1x | an..4 | S |
+| 12 01 005 000 |  |  | Unità di misura e qualificatore |  | A | A | A |  |  |  |  | 1x | an..4 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
 | 12 01 006 000 |  |  | Quantità |  | A | A | A |  |  |  |  | 1x | n..16,6 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 007 000 |  |  | Identificatore dell’articolo |  | A | A | A |  |  |  |  | 1x | n..5 | N |
+| 12 01 007 000 |  |  | Identificatore dell’articolo°°° Numero di articolo*** |  | A | A | A |  |  |  |  | 1x | n..5 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 12 01 079 000 |  |  | Menzioni speciali |  | C | C |  |  |  | 1x | 1x | 1x | an..35 | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |  |
-| 12 02 000 000 | 44 | Informazioni supplementari |  |  | C | C | C |  |  | 99x |  | 99x |  | N |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
+| 12 01 079 000 |  |  | Informazioni aggiuntive |  | C | C |  |  |  | 1x | 1x | 1x | an..35 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |  |
+| 12 02 000 000 | 44 | Menzioni speciali |  |  | C | C | C |  |  | 99x |  | 99x |  | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
 | 12 02 008 000 |  |  | Codice |  | A | A | A |  |  | 1x |  | 1x | an5 | S |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
 | 12 02 009 000 |  |  | Testo |  | A | A | A |  |  | 1x |  | 1x | an..512 | N |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
 | 12 03 000 000 | 44 | Documento giustificativo |  |  | A | A | A |  |  | 99x |  | 99x |  | N |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
 | 12 03 001 000 |  |  | Numero di riferimento |  | A | A | A |  |  | 1x |  | 1x | an..70 | N |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 03 002 000 |  |  | Tipo |  | A | A | A |  |  | 1x |  | 1x | an4 | S |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 03 002 000 |  |  | Tipo |  | A | A | A |  |  | 1x |  | 1x | an4 | N |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
 | 12 03 013 000 |  |  | Numero di riga dell’articolo nel documento |  | C | C | C |  |  | 1x |  | 1x | n..5 | N |
-|  |  |  |  |  | MC <br>HI | MC <br>HI | MC <br>HI |  |  |  |  |  |  |  |
-| 12 03 079 000 |  |  | Menzioni speciali |  | C |  |  |  |  | 1x |  | 1x | an..35 | N |
-|  |  |  |  |  | MC <br>HI |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HI | MC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 12 03 079 000 |  |  | Informazioni aggiuntive |  | C |  |  |  |  | 1x |  | 1x | an..35 | N |
+|  |  |  |  |  | MC<br>HI |  |  |  |  |  |  |  |  |  |
 | 12 04 000 000 | 44<br>Nuovo | Riferimento aggiuntivo |  |  | A | A | A |  |  | 99x | 99x | 99x |  | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
 | 12 04 001 000 |  |  | Numero di riferimento |  | C | C | C |  |  | 1x | 1x | 1x | an..70 | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
 | 12 04 002 000 |  |  | Tipo |  | A | A | A |  |  | 1x | 1x | 1x | an4 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 05 000 000 | 44<br>Nuovo | Documenti di trasporto |  |  | A <br>[8] | A <br>[8] | A <br>[8] |  |  | 99x | 99x |  |  | N |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 05 000 000 | 44<br>Nuovo | Documento di trasporto |  |  | A<br>[8] | A<br>[8] | A<br>[8] |  |  | 99x | 99x |  |  | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |  |
 | 12 05 001 000 |  |  | Numero di riferimento |  | A | A | A |  |  | 1x | 1x |  | an..70 | N |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 12 05 002 000 |  |  | Tipo |  | A | A | A |  |  | 1x | 1x |  | an4 | S |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 12 08 000 000 |  | Numero di riferimento/UCR |  |  | C | C | C |  |  | 1x | 1x | 1x | an..35 | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 12 09 000 000 | Nuovo | LRN (Numero di riferimento locale) |  |  | A | A | A | A | 1x |  |  |  | an..22 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |  |
+| 12 05 002 000 |  |  | Tipo |  | A | A | A |  |  | 1x | 1x |  | an4 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |  |
+| 12 08 000 000 |  | Numero di riferimento<sup></sup>/ UCR |  |  | C | C | C |  |  | 1x | 1x | 1x | an..35 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 12 09 000 000 | Nuovo | LRN |  |  | A | A | A | A | 1x |  |  |  | an..22 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 12 12 000 000 | 44<br>Nuovo | Autorizzazione |  |  | A <br>[60] | A <br>[60] | A <br>[60] |  | 9x |  |  |  |  | N |
+| 12 12 000 000 | 44<br>Nuovo | Autorizzazione |  |  | A<br>[60] | A<br>[60] | A<br>[60] |  | 9x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 12 12 001 000 |  |  | Numero di riferimento |  | A <br>[60] | A <br>[60] | A <br>[60] |  | 1x |  |  |  | an..35 | N |
+| 12 12 001 000 |  |  | Numero di riferimento |  | A | A | A |  | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 12 12 002 000 |  |  | Tipo |  | A | A | A |  | 1x |  |  |  | an..4 | S |
+| 12 12 002 000 |  |  | Tipo |  | A | A | A |  | 1x |  |  |  | an..4 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
 | Gruppo 13 – Parti |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 13 02 000 000 | 2 | Speditore |  |  | C |  |  |  |  | 1x | 1x |  |  | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 016 000 |  |  | Nome |  | A <br>[6] |  |  |  |  | 1x | 1x |  | an..70 | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 016 000 |  |  | Nome |  | A<br>[6] |  |  |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
 | 13 02 017 000 | 2 (n.) |  | Numero di identificazione |  | A |  |  |  |  | 1x | 1x |  | an..17 | S |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 000 |  |  | Indirizzo |  | A <br>[6] |  |  |  |  | 1x | 1x |  |  | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 019 |  |  |  | Via e numero civico | A |  |  |  |  | 1x | 1x |  | an..70 | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 018 020 |  |  |  | Paese | A |  |  |  |  | 1x | 1x |  | a2 | S |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 000 |  |  | Indirizzo |  | A<br>[6] |  |  |  |  | 1x | 1x |  |  | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 019 |  |  |  | Via e numero | A |  |  |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 018 020 |  |  |  | Paese | A |  |  |  |  | 1x | 1x |  | a2 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
 | 13 02 018 021 |  |  |  | Codice postale | A |  |  |  |  | 1x | 1x |  | an..17 | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
 | 13 02 018 022 |  |  |  | Città | A |  |  |  |  | 1x | 1x |  | an..35 | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
 | 13 02 074 000 |  |  | Persona di contatto |  | C |  |  |  |  | 9x | 9x |  |  | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
 | 13 02 074 016 |  |  |  | Nome | A |  |  |  |  | 1x | 1x |  | an..70 | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
 | 13 02 074 075 |  |  |  | Numero di telefono | A |  |  |  |  | 1x | 1x |  | an..35 | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 02 074 076 |  |  |  | Indirizzo di posta elettronica | A |  |  |  |  | 1x | 1x |  | an..256 | N |
-|  |  |  |  |  | MC <br>HC |  |  |  |  |  |  |  |  |  |
-| 13 03 000 000 | 8 | Destinatario |  |  | A | A | A |  |  | 1x | 1x | 1x |  | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 016 000 |  |  | Nome |  | A <br>[6] | A <br>[6] | A <br>[6] |  |  | 1x | 1x | 1x | an..70 | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 017 000 | 8 (n.) |  | Numero di identificazione |  | A <br>[8] | A <br>[8] | A <br>[8] |  |  | 1x | 1x | 1x | an..17 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 018 000 |  |  | Indirizzo |  | A <br>[6] | A <br>[6] | A <br>[6] |  |  | 1x | 1x | 1x |  | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 03 018 019 |  |  |  | Via e numero civico | A | A | A |  |  | 1x | 1x | 1x | an..70 | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 02 074 076 |  |  |  | Indirizzo di posta elettronica | C |  |  |  |  | 1x | 1x |  | an..256 | N |
+|  |  |  |  |  | MC<br>HC |  |  |  |  |  |  |  |  |  |
+| 13 03 000 000 | 8 | Destinatario |  |  | A | A | A |  | 1x | 1x | 1x |  |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 016 000 |  |  | Nome |  | A<br>[6] | A<br>[6] | A<br>[6] |  |  | 1x | 1x |  | an..70 | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 017 000 | 8 (n.) |  | Numero di identificazione |  | A<br>[8] | A<br>[8] | A<br>[8] |  |  | 1x | 1x |  | an..17 | S |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 018 000 |  |  | Indirizzo |  | A<br>[6] | A<br>[6] | A<br>[6] |  |  | 1x | 1x |  |  | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
+| 13 03 018 019 |  |  |  | Via e numero | A | A | A |  |  | 1x | 1x | 1x | an..70 | N |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
 | 13 03 018 020 |  |  |  | Paese | A | A | A |  |  | 1x | 1x | 1x | a2 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
 | 13 03 018 021 |  |  |  | Codice postale | A | A | A |  |  | 1x | 1x | 1x | an..17 | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
 | 13 03 018 022 |  |  |  | Città | A | A | A |  |  | 1x | 1x | 1x | an..35 | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI° | MC<br>HC<br>HI° | MC<br>HC<br>HI° |  |  |  |  |  |  |  |
 | 13 06 000 000 | 14 | Rappresentante |  |  | A | A | A | A | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 017 000 | 4 (n.) |  | Numero di identificazione |  | A | A | A | A | 1x |  |  |  | an..17 | S |
+| 13 06 017 000 | 4 (n.) |  | Numero di identificazione |  | A | A | A | A | 1x |  |  |  | an..17 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
 | 13 06 030 000 | 14 |  | Status |  | A | A | A | A | 1x |  |  |  | n1 | S |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
@@ -5870,19 +5877,19 @@ n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
 | 13 06 074 075 |  |  |  | Numero di telefono | A | A | A | A | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 06 074 076 |  |  |  | Indirizzo di posta elettronica | A | A | A | A | 1x |  |  |  | an..256 | N |
+| 13 06 074 076 |  |  |  | Indirizzo di posta elettronica | C | C | C | C | 1x |  |  |  | an..256 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
 | 13 07 000 000 | 50 | Titolare del regime di transito |  |  | A | A | A | A | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 07 016 000 |  |  | Nome |  | A <br>[6] | A <br>[6] | A <br>[6] |  | 1x |  |  |  | an..70 | N |
+| 13 07 016 000 |  |  | Nome |  | A<br>[6]<br>[7] | A<br>[6]<br>[7] | A<br>[6]<br>[7] |  | 1x |  |  |  | an..70 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 017 000 | 50 (n.) |  | Numero di identificazione |  | A | A | A | A | 1x |  |  |  | an..17 | S |
+| 13 07 017 000 | 50 (n.) |  | Numero di identificazione |  | A | A | A | A | 1x |  |  |  | an..17 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 13 07 018 000 |  |  | Indirizzo |  | A <br>[6] | A <br>[6] | A <br>[6] |  | 1x |  |  |  |  | N |
+| 13 07 018 000 |  |  | Indirizzo |  | A<br>[6]<br>[7] | A<br>[6]<br>[7] | A<br>[6]<br>[7] |  | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 018 019 |  |  |  | Via e numero civico | A | A | A |  | 1x |  |  |  | an..70 | N |
+| 13 07 018 019 |  |  |  | Via e numero | A | A | A |  | 1x |  |  |  | an..70 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 018 020 |  |  |  | Paese | A | A | A |  | 1x |  |  |  | a2 | S |
+| 13 07 018 020 |  |  |  | Paese | A | A | A |  | 1x |  |  |  | a2 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
 | 13 07 018 021 |  |  |  | Codice postale | A | A | A |  | 1x |  |  |  | an..17 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
@@ -5894,34 +5901,37 @@ n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
 | 13 07 074 075 |  |  |  | Numero di telefono | A | A | A |  | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 13 07 074 076 |  |  |  | Indirizzo di posta elettronica | A | A | A |  | 1x |  |  |  | an..256 | N |
+| 13 07 074 076 |  |  |  | Indirizzo di posta elettronica | C | C | C |  | 1x |  |  |  | an..256 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
 | 13 14 000 000 | 44 | Attore supplementare della catena di approvvigionamento |  |  | C | C | C |  |  | 99x | 99x | 99x |  | N |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 13 14 017 000 |  |  | Numero di identificazione |  | A | A | A |  |  | 1x | 1x | 1x | an..17 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| 13 14 017 000 |  |  | Numero di identificazione |  | A | A | A |  |  | 1x | 1x | 1x | an..17 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
 | 13 14 031 000 |  |  | Ruolo |  | A | A | A |  |  | 1x | 1x | 1x | a..3 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
+| Gruppo 15 – Date/Ore/Periodi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15 11 000 000 | Nuovo | Data limite |  |  | A<br>[82] | A<br>[82] |  | A<br>[82] | 1x |  |  |  | an..19 | N |
+|  |  |  |  |  | D | D |  | D |  |  |  |  |  |  |
 | Gruppo 16 – Luoghi/Paesi/Regioni |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 16 03 000 000 | 17 a | Paese di destinazione |  |  | A | A | A |  |  | 1x | 1x | 1x | a2 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |
-| 16 06 000 000 | 15 | Paese di spedizione |  |  | A | C |  |  |  | 1x | 1x | 1x | a2 | S |
-|  |  |  |  |  | MC <br>HC <br>HI | MC <br>HC <br>HI |  |  |  |  |  |  |  |  |
+| 16 03 000 000 | 17 a | Paese di destinazione |  |  | A | A | A |  |  | 1x | 1x* | 1x | a2 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HI |  |  |  |  |  |  |  |
+| 16 06 000 000 | 15 | Paese di spedizione |  |  | A | C |  |  |  | 1x | 1x | 1x | a2 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |  |
 | 16 12 000 000 | Nuovo | Paese di transito della spedizione |  |  | A | A |  |  |  | 99x |  |  |  | N |
 |  |  |  |  |  | MC | MC |  |  |  |  |  |  |  |  |
 | 16 12 020 000 |  |  | Paese |  | A | A |  |  |  | 1x |  |  | a2 | S |
 |  |  |  |  |  | MC | MC |  |  |  |  |  |  |  |  |
-| 16 13 000 000 | 27 | Luogo di carico |  |  | B <br>[61] | B <br> | B <br> | B <br> |  | 1x |  |  |  | N |
+| 16 13 000 000 | 27 | Luogo di carico |  |  | A<br>[61] | A<br>[61] | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 13 020 000 |  |  | Paese |  | A | A | A | A |  | 1x |  |  | a2 | S |
+| 16 13 020 000 |  |  | Paese |  | A | A | A | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 13 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | S |
+| 16 13 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 13 037 000 |  |  | Luogo |  | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 000 000 | 30 | Ubicazione delle merci |  |  | A <br>[75] | A <br>[75] | A <br>[75] | A <br>[75] |  | 1x |  |  |  | N |
+| 16 15 000 000 | 30 | Ubicazione delle merci |  |  | A<br>[61]<br>[75] | A<br>[61]<br>[75] | A<br>[61]<br>[75] | A<br>[61]<br>[75] |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | S |
+| 16 15 036 000 |  |  | UN/LOCODE |  | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 045 000 |  |  | Tipo di ubicazione |  | A | A | A | A |  | 1x |  |  | a1 | S |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
@@ -5929,7 +5939,7 @@ n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 047 000 |  |  | Ufficio doganale |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 047 001 |  |  |  | Numero di riferimento | A | A | A | A |  | 1x |  |  | an8 | S |
+| 16 15 047 001 |  |  |  | Numero di riferimento | A | A | A | A |  | 1x |  |  | an8 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 048 000 |  |  | GNSS |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
@@ -5939,25 +5949,25 @@ n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 051 000 |  |  | Operatore economico |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 051 017 |  |  |  | Numero di identificazione | A | A | A | A |  | 1x |  |  | an..17 | S |
+| 16 15 051 017 |  |  |  | Numero di identificazione | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 052 000 |  |  | Numero di autorizzazione |  | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 053 000 |  |  | Identificativo supplementare |  | A | A | A | A |  | 1x |  |  | an..4 | N |
+| 16 15 053 000 |  |  | Identificativo supplementare |  | A | A | A | A |  | 1x |  |  | an..4°°°<br>an..8*** | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 018 000 |  |  | Indirizzo |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 018 019 |  |  |  | Via e numero civico | A | A | A | A |  | 1x |  |  | an..70 | N |
+| 16 15 018 019 |  |  |  | Via e numero | A | A | A | A |  | 1x |  |  | an..70 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 018 020 |  |  |  | Paese | A | A | A | A |  | 1x |  |  | a2 | S |
+| 16 15 018 020 |  |  |  | Paese | A | A | A | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 018 021 |  |  |  | Codice postale | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 018 022 |  |  |  | Città | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 081 000 |  |  | Indirizzo codice postale |  | A | A | A | A |  | 1x |  |  |  | N |
+| 16 15 081 000 |  |  | Indirizzo postale |  | A | A | A | A |  | 1x |  |  |  | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 081 020 |  |  |  | Paese | A | A | A | A |  | 1x |  |  | a2 | S |
+| 16 15 081 020 |  |  |  | Paese | A | A | A | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 081 021 |  |  |  | Codice postale | A | A | A | A |  | 1x |  |  | an..17 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
@@ -5969,89 +5979,95 @@ n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | 16 15 074 075 |  |  |  | Numero di telefono | A | A | A | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 15 074 076 |  |  |  | Indirizzo di posta elettronica | A | A | A | A |  | 1x |  |  | an..256 | N |
+| 16 15 074 076 |  |  |  | Indirizzo di posta elettronica | C | C | C | C |  | 1x |  |  | an..256 | N |
 |  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
-| 16 17 000 000 | Nuovo | Itinerario vincolante |  |  | A | A |  |  | 1x |  |  |  | n1 | S |
+| 16 17 000 000 | Nuovo | Itinerario vincolante*** |  |  | A | A |  |  | 1x |  |  |  | n1 | S |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
 | Gruppo 17 – Uffici doganali |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 17 03 000 000 | NUOVO | Ufficio doganale di partenza |  |  | A | A | A | A | 1x |  |  |  |  | N |
+| 17 03 000 000 | Nuovo | Ufficio doganale di partenza |  |  | A | A | A | A | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
-| 17 03 001 000 |  |  | Numero di riferimento |  | A | A | A | A | 1x |  |  |  | an8 | S |
+| 17 03 001 000 |  |  | Numero di riferimento |  | A | A | A | A | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D | D | D |  |  |  |  |  |  |
 | 17 04 000 000 | 51 | Ufficio doganale di transito |  |  | A | A |  |  | 9x |  |  |  |  | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 17 04 001 000 |  |  | Numero di riferimento |  | A | A |  |  | 1x |  |  |  | an8 | S |
+| 17 04 001 000 |  |  | Numero di riferimento |  | A | A |  |  | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
 | 17 05 000 000 | 53 | Ufficio doganale di destinazione |  |  | A | A | A |  | 1x |  |  |  |  | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 17 05 001 000 |  |  | Numero di riferimento |  | A | A | A |  | 1x |  |  |  | an8 | S |
+| 17 05 001 000 |  |  | Numero di riferimento |  | A | A | A |  | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D | D |  |  |  |  |  |  |  |
-| 17 06 000 000 | Nuovo | Ufficio doganale di uscita per il transito |  |  | A | A |  |  | 9x |  |  |  |  | N |
+| 17 06 000 000 |  | Ufficio doganale di uscita per il transito |  |  | A | A |  |  | 9x |  |  |  |  | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 17 06 001 000 |  |  | Numero di riferimento |  | A | A |  |  | 1x |  |  |  | an8 | S |
+| 17 06 001 000 |  |  | Numero di riferimento |  | A | A |  |  | 1x |  |  |  | an8 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
 | Gruppo 18 – Identificazione delle merci |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 18 01 000 000 | 38 | Massa netta |  |  | A |  |  |  |  |  |  | 1x | n..16,6 | N |
 |  |  |  |  |  | HI |  |  |  |  |  |  |  |  |  |
-| 18 04 000 000 | 35 | Massa lorda |  |  | A | A | A |  |  |  | 1x | 1x | n..16,6 | N |
-|  |  |  |  |  | HC <br>HI | HC <br>HI | HC <br>HI |  |  |  |  |  |  |  |
+| 18 02 000 000 |  | Unità supplementari°°° Unità supplementare*** |  |  |  | C |  |  |  |  |  | 1x | n..16,6 | N |
+|  |  |  |  |  |  | HI |  |  |  |  |  |  |  |  |
+| 18 04 000 000 | 35 | Massa lorda |  |  | A | A | A |  |  | 1x | 1x | 1x | n..16,6 | N |
+|  |  |  |  |  | MC<br>HC<br>HI | MC<br>HC<br>HI | MC<br>HC<br>HI |  |  |  |  |  |  |  |
 | 18 05 000 000 | 31 | Descrizione delle merci |  |  | A | A | A |  |  |  |  | 1x | an..512 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
 | 18 06 000 000 | Nuovo | Imballaggio |  |  | A | A | A |  |  |  |  | 99x |  | N |
-|  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 06 003 000 | 31 |  | Tipo di colli |  | A | A | A |  |  |  |  | 1x | an2 | S |
+|  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
+| 18 06 003 000 | 31 |  | Tipo di imballaggio |  | A | A | A |  |  |  |  | 1x | an2 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
 | 18 06 004 000 | 31 |  | Numero di colli |  | A | A | A |  |  |  |  | 1x | n..8 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 06 054 000 | 31 |  | Marchi di spedizione |  | A <br>[8] | A <br>[8] | A <br>[8] |  |  |  |  | 1x | an..512 | N |
+| 18 06 054 000 | 31 |  | Marchi di spedizione |  | A<br>[8] | A<br>[8] | A<br>[8] |  |  |  |  | 1x | an..512 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 08 000 000 | 31 | Codice CUS |  |  | C | C | C |  |  |  |  | 1x | an9 | S |
+| 18 07 000 000 |  | Merci pericolose |  |  | C | C |  |  |  |  |  | 99x |  | N |
+|  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
+| 18 07 055 000 |  |  | Codice di identificazione delle merci pericolose delle Nazioni Unite |  | A | A |  |  |  |  |  | 1x | an.4 | N |
+|  |  |  |  |  | HI | HI |  |  |  |  |  |  |  |  |
+| 18 08 000 000 | 31 | Codice CUS |  |  | C | C | C |  |  |  |  | 1x | an..512 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
 | 18 09 000 000 |  | Codice delle merci |  |  | A | A | C |  |  |  |  | 1x |  | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 09 056 000 | Nuovo |  | Codice della sottovoce del sistema armonizzato |  | A | A | C |  |  |  |  | 1x | an6 | S |
+| 18 09 056 000 | Nuovo |  | Codice della sottovoce del sistema armonizzato* |  | A | A | A |  |  |  |  | 1x | an6 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
-| 18 09 057 000 | 33 |  | Codice della nomenclatura combinata |  | B | B | C |  |  |  |  | 1x | an2 | S |
+| 18 09 057 000 | 33 |  | Codice della nomenclatura combinata |  | B | B | C |  |  |  |  | 1x | an2 | N |
 |  |  |  |  |  | HI | HI | HI |  |  |  |  |  |  |  |
 | Gruppo 19 – Informazioni sui trasporti (modi, mezzi e apparecchiature) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 19 01 000 000 | 19 | Indicatore del container |  |  | A [61] | A | A | A |  | 1x |  |  | n1 | S |
+| 19 01 000 000 | 19 | Indicatore del container |  |  | A<br>[61] | A<br>[61] | A | A |  | 1x |  |  | n1 | S |
 |  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 03 000 000 | 25 | Modo di trasporto fino alla frontiera |  |  | A <br>[30] [61] | A <br>[30] |  | A |  | 1x |  |  | n1 | S |
+| 19 02 000 000 |  | Numero di riferimento del trasporto |  |  | B | B |  | B |  | 9x | 9x |  | an..17 | N |
+|  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
+| 19 03 000 000 | 25 | Modo di trasporto fino alla frontiera |  |  | A<br>[30] | A<br>[30] |  |  |  | 1x |  |  | n1 | S |
 |  |  |  |  |  | MC | MC |  |  |  |  |  |  |  |  |
-| 19 04 000 000 | 26 | Modo di trasporto interno |  |  | B <br> |  |  |  |  | 1x |  |  | n1 | S |
-|  |  |  |  |  | MC |  |  |  |  |  |  |  |  |  |
-| 19 05 000 000 | 18(1) | Mezzo di trasporto alla partenza |  |  | A <br>[34] <br>[35] <br>[36] | A <br>[34] <br>[35] <br>[36] | A <br>[34] <br>[35] <br>[36] |  |  | 999x | 999x |  |  | N |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 05 017 000 |  |  | Numero di identificazione |  | A | A | A |  |  | 1x | 1x |  | an..35 | N |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 05 061 000 |  |  | Tipo di identificazione |  | A | A | A |  |  | 1x | 1x |  | n2 | S |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 05 062 000 | 18(2) |  | Nazionalità |  | A | A | A |  |  | 1x | 1x |  | a2 | S |
-|  |  |  |  |  | MC <br>HC | MC <br>HC | MC <br>HC |  |  |  |  |  |  |  |
-| 19 07 000 000 | Nuovo | Materiale di trasporto |  |  | A | A | A |  |  | 9 999x |  |  |  | N |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 07 044 000 |  |  | Riferimento delle merci |  | A | A | A |  |  | 9 999x |  |  | n..5 | N |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 07 063 000 | 31 |  | Numero di identificazione del container |  | A | A | A |  |  | 1x |  |  | an..17 | N |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 08 000 000 | Nuovo | Mezzo di trasporto attivo alla frontiera |  |  | A <br>[34] <br>[35] <br>[36] <br>[61] <br>[70] <br>[71] | A <br>[34] <br>[35] <br>[36] [61] <br>[70] <br>[71] |  | A <br>[34] <br>[35] [36] <br>[70] <br>[71] |  | 9x |  |  |  | N |
+| 19 04 000 000 | 26 | Modo di trasporto interno |  |  | B | B |  | B |  | 1x |  |  | n1 | S |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 08 000 047 |  |  | Numero di riferimento dell’ufficio doganale alla frontiera |  | A | A |  | A |  | 1x |  |  | an8 | S |
+| 19 05 000 000 | 18, paragrafo 1 | Mezzo di trasporto alla partenza |  |  | A<br>[34]<br>[35]<br>[36]<br>[61] | A<br>[34]<br>[35]<br>[36]<br>[61] | A<br>[34]<br>[35]<br>[36]<br> | A<br>[34]<br>[35]<br>[36]<br> |  | 999x | 999x |  |  | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 05 017 000 |  |  | Numero di identificazione |  | A | A | A | A |  | 1x | 1x |  | an..35 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 05 061 000 |  |  | Tipo di identificazione |  | A | A | A | A |  | 1x | 1x |  | n2 | S |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 05 062 000 | 18, paragrafo 2 |  | Nazionalità |  | A | A | A | A |  | 1x | 1x |  | a2 | N |
+|  |  |  |  |  | MC<br>HC | MC<br>HC | MC<br>HC | MC<br>HC |  |  |  |  |  |  |
+| 19 07 000 000 | Nuovo | Materiale di trasporto |  |  | A<br>[61] | A<br>[61] | A | A |  | 9,999x |  |  |  | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 07 044 000 |  |  | Riferimento delle merci |  | A | A |  | A |  | 9,999x |  |  | n..5 | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 08 017 000 | 21(1) |  | Numero di identificazione |  | A | A |  | A |  | 1x |  |  | an..35 | N |
+| 19 07 063 000 | 31 |  | Numero di identificazione del container |  | A | A | A | A |  | 1x |  |  | an..17 | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 08 000 000 | Nuovo | Mezzo di trasporto attivo alla frontiera |  |  | A<br>[34]<br>[35]<br>[36]<br>[61]<br>[70]<br>[71] | A<br>[34]<br>[35]<br>[36]<br>[61]<br>[70]<br>[71] |  | A<br>[34]<br>[35]<br>[36]<br>[70]<br>[71] |  | 9x |  |  |  | N |
+|  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
+| 19 08 017 000 | 21, paragrafo 1 |  | Numero di identificazione |  | A | A |  | A |  | 1x |  |  | an..35 | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
 | 19 08 061 000 |  |  | Tipo di identificazione |  | A | A |  | A |  | 1x |  |  | n2 | S |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 08 062 000 | 21(2) |  | Nazionalità |  | A | A |  | A |  | 1x |  |  | a2 | S |
+| 19 08 062 000 | 21, paragrafo 2 |  | Nazionalità |  | A | A |  | A |  | 1x |  |  | a2 | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 02 000 000 |  |  | Numero di riferimento del trasporto |  | B | B |  | B |  | 1x |  |  | an..17 | N |
+| 19 08 084 000 | Nuovo |  | Ufficio doganale alla frontiera |  | A | A |  | A |  | 1x |  |  | an8 | N |
 |  |  |  |  |  | MC | MC |  | MC |  |  |  |  |  |  |
-| 19 10 000 000 | D | Sigilli |  |  | A | A | A <br>[65] |  |  | 99x |  |  |  | N |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 10 068 000 |  |  | Numero di sigilli |  | A | A | A |  |  | 1x *) |  |  | n..4 | N |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
-| 19 10 015 000 |  |  | Identificativo |  | A | A | A |  |  | 1x |  |  | an..20 | N |
-|  |  |  |  |  | MC | MC | MC |  |  |  |  |  |  |  |
+| 19 10 000 000 | D | Sigillo |  |  | A<br>[61] | A<br>[61] | A<br>[65] | A |  | 99x |  |  |  | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 10 068 000 |  |  | Numero di sigilli |  | A | A | A | A |  | 1x*^) |  |  | n..4 | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
+| 19 10 015 000 |  |  | Identificativo |  | A | A | A | A |  | 1x |  |  | an..20 | N |
+|  |  |  |  |  | MC | MC | MC | MC |  |  |  |  |  |  |
 | Gruppo 99 – Altri dati (dati statistici, garanzie, dati relativi alle tariffe) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 99 02 000 000 | 52 | Tipo di garanzia |  |  | A | A |  |  | 9x |  |  |  | an1 | S |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
@@ -6061,69 +6077,71 @@ n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
 | 99 03 070 000 |  |  | Codice di accesso |  | A | A |  |  | 1x |  |  |  | an..4 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 012 000 |  |  | Valuta |  | A | A |  |  | 1x |  |  |  | a3 | S |
+| 99 03 012 000 |  |  | Valuta |  | A | A |  |  | 1x |  |  |  | a3 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
 | 99 03 071 000 |  |  | Importo da coprire |  | A | A |  |  | 1x |  |  |  | n..16,2 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
-| 99 03 073 000 |  | Altro riferimento della garanzia |  |  | A | A |  |  | 9x |  |  |  | an..35 | N |
+| 99 04 000 000 | Nuovo | Riferimento specifico della garanzia |  |  | A | A |  |  | 1x |  |  |  | an..35 | N |
 |  |  |  |  |  | D | D |  |  |  |  |  |  |  |  |
 
-*) La cardinalità per il numero di sigilli deve essere intesa in relazione al materiale di trasporto, vale a dire 1x per container.
+^*) La cardinalità per il numero di sigilli deve essere intesa in relazione al materiale di trasporto, vale a dire 1x per container.
 
 ### Capo II: Note
 
-| Numero della nota | Descrizione della nota |
+| Numero <br>della nota | Descrizione della nota |
 |---|---|
-| [6] | Nei casi in cui è fornito il numero EORI o il numero di identificazione unico di un paese di transito comune o di un paese terzo riconosciuto dall’ufficio doganale di partenza non è necessario fornire nome e indirizzo. |
+| [6] | Nei casi in cui è fornito il numero di registrazione e identificazione degli operatori economici (Economic Operators Registration and Identification – EORI) o il numero di identificazione unico di un Paese di transito comune o di un Paese terzo riconosciuto dall’ufficio doganale di partenza non è necessario fornire nome e indirizzo. |
+| [7] | Il numero di identificazione del titolare del regime di transito è obbligatorio solo nei casi in cui per la persona interessata non è fornito il numero EORI o il numero di identificazione unico di un Paese terzo riconosciuto dall’Unione. Nei casi in cui è fornito il numero EORI o il numero di identificazione unico di un Paese terzo riconosciuto dall’Unione non è necessario fornire nome e indirizzo. |
 | [8] | Questa informazione è comunicata solo se disponibile. |
-| [30] | I paesi possono derogare a tale requisito per i modi di trasporto diversi dalla ferrovia nel caso in cui il movimento di transito non attraversi la frontiera esterna delle parti contraenti. |
-| [34] | Non utilizzare in caso di spedizione mediante installazioni fisse. |
-| [35] | Se le merci sono trasportate con unità di trasporto multimodale, quali container, casse mobili e semirimorchi, le autorità doganali possono autorizzare il titolare del regime di transito a non fornire questa informazione se la situazione logistica relativa al punto di partenza non permette di fornire l’identità e la nazionalità del mezzo di trasporto al momento in cui le merci sono svincolate per il transito, a condizione che le unità di trasporto multimodale rechino numeri unici e che tali numeri siano indicati nel dato 19 07 063 000 Numero di identificazione del container |
-| [36] | Nei seguenti casi i paesi esonerano dall’obbligo di inserire tale informazione nella dichiarazione di transito presentata all’ufficio doganale di partenza in relazione ai mezzi di trasporto sui quali le merci sono caricate direttamente: quando la situazione logistica non consente di fornire tale dato e il titolare del regime di transito ha lo status di AEOC nell’Unione o uno status analogo in un paese di transito comune, e quando le pertinenti informazioni possono essere rintracciate se necessario dalle autorità doganali mediante le scritture del titolare del regime di transito. |
+| [30] | I Paesi possono derogare a tale requisito per i modi di trasporto diversi dalla ferrovia nel caso in cui il movimento di transito non attraversi la frontiera esterna delle parti contraenti. |
+| [34] | Non utilizzare in caso di spedizione a mezzo posta o mediante installazioni fisse. |
+| [35] | Se le merci sono trasportate con unità di trasporto intermodale, quali ad esempio container, casse mobili e semirimorchi, il titolare del regime di transito non è tenuto a fornire queste informazioni se la situazione logistica relativa al punto di partenza non permette di fornire l’identità e la nazionalità del mezzo di trasporto al momento in cui le merci sono svincolate per il transito. Le unità di trasporto intermodale recano numeri di identificazione unici e tali numeri sono indicati nel dato 19 07 063 000 Numero di identificazione del container. |
+| [36] | Nei seguenti casi i Paesi esonerano dall’obbligo di trasmettere tale informazione nella dichiarazione di transito presentata all’ufficio doganale di partenza in relazione ai mezzi di trasporto sui quali le merci sono caricate direttamente:– quando la situazione logistica non consente di fornire tale dato e il titolare del regime di transito ha lo status di AEOC nell’Unione o uno status analogo in un Paese di transito comune, e– quando le pertinenti informazioni possono essere rintracciate se necessario dalle autorità doganali mediante le scritture del titolare del regime di transito. |
 | [60] | Questo dato deve essere fornito quando esiste un’autorizzazione a norma dell’articolo 55 dell’appendice I. |
 | [61] | Questo dato è facoltativo se la dichiarazione è presentata prima della presentazione delle merci. |
 | [65] | Tali informazioni sono fornite soltanto se l’autorità doganale ha deciso di sigillare le merci. |
 | [70] | Da non utilizzare nel caso in cui non sia dichiarato nessun ufficio doganale di transito (dato 17 04 000 000). |
 | [71] | Tali informazioni non sono fornite se sono uguali a quelle indicate per il mezzo di trasporto alla partenza (dato 19 05 000 000). |
 | [75] | Deve essere compilato solamente se lo prevede la legislazione delle parti contraenti. |
+| [82] | Tali informazioni sono comunicate solo nel caso sia utilizzato uno speditore autorizzato per la dichiarazione in questione. |
 
-## Titolo III: Note e codici relativi ai requisiti comuni in materia di dati per una dichiarazione di transito
+## Titolo III Note e codici relativi ai requisiti comuni in materia di dati per una dichiarazione di transito
 
-Il termine «tipo/lunghezza» nella spiegazione relativa a un attributo precisa le prescrizioni in materia di tipo e di lunghezza del dato. I codici relativi al tipo di dato sono i seguenti:
+Il termine «tipo/lunghezza» nella spiegazione relativa a un attributo precisa le esigenze in materia di tipo e di lunghezza del dato. I codici relativi al tipo di dato sono i seguenti:
 
 Gruppo 11 – Informazioni del messaggio (inclusi i codici dei regimi)
 
 11 01 000 000 Tipo di dichiarazione
 
-Inserire il codice pertinente
+Inserire il codice pertinente.
 
 I codici da utilizzare sono:
 
-| Codice | Descrizione | Serie di dati nella tabella relativa ai requisiti in materia di dati nel titolo II del presente allegato |
+| Codice | Descrizione | Serie di dati nella tabella <br>relativa ai requisiti <br>in materia di dati nel titolo II <br>del presente allegato |
 |---|---|---|
 | C | Merci unionali non vincolate a un regime di transito nell’ambito dell’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I. | D3 |
 | T | Spedizioni miste comprendenti merci che devono essere vincolate al regime T1 e merci che devono essere vincolate al regime T2, disciplinate dall’articolo 28 dell’appendice I. | D1, D2 |
 | T1 | Merci non aventi la posizione doganale di merci unionali che sono vincolate al regime di transito. | D1, D2, D3 |
 | T2 | Merci aventi la posizione doganale di merci unionali che sono vincolate al regime di transito. | D1, D2, D3 |
-| T2F | Merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui non si applicano le disposizioni della direttiva 2006/112/CE o della direttiva 2008/118/CE a un paese di transito comune. | D1, D2, D3 |
+| T2F | Merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui non si applicano le disposizioni della direttiva 2006/112/CE o della direttiva 2008/118/CE a un Paese di transito comune. | D1, D2, D3 |
 | TD | Merci già vincolate a un regime di transito nell’ambito dell’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I. | D3 |
-| X | Merci unionali la cui esportazione è stata conclusa e l’uscita confermata e che non sono vincolate a un regime di transito nell’ambito dell’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I. | D3 |
+| X | Merci unionali la cui esportazione è stata conclusa e l’uscita confermata e che non sono vincolate a un regime di transito correlato all’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I. | D3 |
 
 11 02 000 000 Tipo di dichiarazione supplementare
 
-Inserire il codice pertinente
+Inserire il codice pertinente.
 
 I codici da utilizzare sono:
 
 | A | per una dichiarazione doganale normale (ai sensi degli articoli 25 e 26 dell’appendice I) |
 |---|---|
-| D | per la presentazione di una dichiarazione doganale normale (del tipo classificabile come A) conformemente all’articolo 29 *bis* dell’appendice I |
+| D | per la presentazione di una dichiarazione doganale normale (del tipo classificabile come A) conformemente all’articolo 29 bis dell’appendice I |
 
 11 03 000 000 Numero di articolo
 
-Numero dell’articolo contenuto nella dichiarazione, qualora vi sia più di un articolo.
+Numero dell’articolo riportato nella spedizione house della dichiarazione, nella dichiarazione sommaria, nella notifica o nella prova della posizione doganale di merci unionali. Numero unico per ogni spedizione house. Gli articoli sono numerati in modo sequenziale partendo da 1 per il primo articolo e aumentando la numerazione di 1 per ciascun articolo successivo per spedizione house.
 
-11 07 000 000 Garanzia
+11 07 000 000 Sicurezza
 
 Utilizzando i codici pertinenti indicare se la dichiarazione è combinata con una dichiarazione sommaria di uscita (EXS) o una dichiarazione sommaria di entrata (ENS) in conformità della normativa sulle misure di sicurezza delle rispettive parti contraenti.
 
@@ -6131,8 +6149,8 @@ I codici da utilizzare sono:
 
 | Codice | Descrizione | Spiegazione |
 |---|---|---|
-| 0 | No | La dichiarazione non è combinata con una dichiarazione sommaria di uscita o una dichiarazione sommaria di entrata. |
-| 1 | ENS | La dichiarazione è combinata con una dichiarazione sommaria di entrata |
+| 0 | N. | La dichiarazione non è combinata con una dichiarazione sommaria di uscita o una dichiarazione sommaria di entrata. |
+| 1 | ENS | La dichiarazione è combinata con una dichiarazione sommaria di entrata. |
 | 2 | EXS | La dichiarazione è combinata con una dichiarazione sommaria di uscita. |
 | 3 | ENS e EXS | La dichiarazione è combinata con una dichiarazione sommaria di uscita e una dichiarazione sommaria di entrata. |
 
@@ -6146,13 +6164,19 @@ I codici da utilizzare sono:
 |---|---|
 | 1 | Sì (le merci sono dichiarate utilizzando una serie di dati ridotta) |
 
+11 11 000 000 Numero di articolo della dichiarazione
+
+Sono utilizzate tutte le colonne pertinenti della tabella sui requisiti in materia di dati:
+
+Numero unico per tutta la dichiarazione. Gli articoli sono numerati in modo sequenziale partendo da 1 per il primo articolo, aumentando la numerazione di 1 per ciascun articolo successivo.
+
 Gruppo 12 – Riferimenti a messaggi, documenti, certificati e autorizzazioni
 
 12 01 000 000 Documento precedente
 
 Indicare le informazioni relative al documento precedente.
 
-Per gli Stati membri dell’Unione europea – Inserire informazioni sulla cancellazione delle merci riportate nella dichiarazione interessata in relazione alla conclusione della custodia temporanea. Tra le informazioni devono figurare i quantitativi cancellati e la rispettiva unità di misura.
+Per gli Stati membri dell’Unione europea - Inserire informazioni sulla cancellazione delle merci riportate nella dichiarazione interessata in relazione alla conclusione della custodia temporanea. Tra le informazioni devono figurare i quantitativi cancellati e la rispettiva unità di misura.
 
 12 01 001 000 Numero di riferimento
 
@@ -6162,21 +6186,21 @@ Per gli Stati membri dell’Unione europea – Se l’esportazione è seguita da
 
 I codici da utilizzare sono:
 
-Inserire il numero di identificazione del documento o altro riferimento riconoscibile.
+Inserire il numero di identificazione del documento o altro riferimento riconoscibile nel dato 12 01 001 000.
 
 Se l’MRN è indicato come documento precedente, il numero di riferimento deve presentare la seguente struttura:
 
 | Campo | Contenuto | Formato | Esempi |
 |---|---|---|---|
 | 1 | Ultime due cifre dell’anno di accettazione formale della dichiarazione (AA) | n2 | 21 |
-| 2 | Identificativo del paese nel quale è stata presentata la dichiarazione/notifica (codice paese di cui alla nota introduttiva 8 numero 3) | a2 | RO |
-| 3 | Identificativo unico del messaggio per anno e per paese | an 12 | 9876AB889012 |
+| 2 | Identificativo del Paese nel quale è stata presentata la dichiarazione/notifica (codice Paese di cui alla nota introduttiva 8 numero 3) | a2 | RO |
+| 3 | Identificativo unico del messaggio per anno e per Paese | an 12 | 9876AB889012 |
 | 4 | Identificativo del regime | a1 | B |
 | 5 | Cifra di controllo | an1 | 1 |
 
 Campi 1 e 2 come illustrato sopra.
 
-Nel campo 3 deve figurare un identificativo del messaggio di cui trattasi. Le modalità di compilazione di tale campo sono stabilite dalle singole amministrazioni nazionali; tuttavia ad ogni messaggio trattato nell’anno nel paese interessato deve essere attribuito un numero unico in relazione al regime in questione.
+Nel campo 3 deve figurare un identificativo del messaggio di cui trattasi. Le modalità di compilazione di tale campo sono stabilite dalle singole amministrazioni nazionali; tuttavia ad ogni messaggio trattato nell’anno nel Paese interessato deve essere attribuito un numero unico in relazione al regime in questione.
 
 Le amministrazioni nazionali che desiderino includere nell’MRN il numero di riferimento dell’ufficio doganale competente possono utilizzare sino ai primi 6 caratteri per rappresentarlo.
 
@@ -6184,12 +6208,12 @@ Il campo 4 deve essere compilato con l’identificativo del regime stabilito nel
 
 Nel campo 5 deve essere inserita una cifra di controllo per l’MRN. Questo campo permette di individuare eventuali errori nell’acquisizione dell’intero MRN.
 
-Codici da utilizzare nel campo 4 Identificativo del regime:
+Codici da utilizzare nel campo 4 – Identificativo del regime:
 
 | Codice | Regime |
 |---|---|
 | A | Solo esportazione |
-| B | Dichiarazione sommaria di esportazione e di uscita |
+| B | Dichiarazione di esportazione e dichiarazione sommaria di uscita |
 | C | Solo dichiarazione sommaria di uscita |
 | D | Notifica di riesportazione |
 | E | Spedizione di merci concernente territori fiscali speciali |
@@ -6214,13 +6238,13 @@ I codici da utilizzare sono:
 
 I codici sono reperibili nella banca dati TARIC.
 
-12 01 003 000 Tipo di colli
+12 01 003 000 Tipo di imballaggio
 
 Indicare il codice che specifica il tipo di colli pertinente per la cancellazione del numero di colli.
 
 I codici da utilizzare sono:
 
-Codice del tipo di collo di cui alla nota introduttiva 8 numero 1.
+Codice del tipo di imballaggio di cui alla nota introduttiva 8 numero 1.
 
 12 01 004 000 Numero di colli
 
@@ -6232,35 +6256,35 @@ Indicare il qualificatore e l’unità di misura di cancellazione pertinenti.
 
 I codici e i relativi formati da utilizzare sono:
 
-Devono essere utilizzati le unità di misura e i qualificatori definiti nella TARIC. In tal caso il formato delle unità di misura e dei qualificatori è an..4, ma non sarà mai un formato n. 4, riservato alle unità di misura e ai qualificatori nazionali.
+Devono essere utilizzati le unità di misura e i qualificatori definiti nella TARIC. In tal caso il formato delle unità di misura e dei qualificatori è an..4, ma non sarà mai un formato n..4, riservato alle unità di misura e ai qualificatori nazionali.
 
-Se nella TARIC non esistono tali unità di misura e qualificatori, possono essere utilizzati unità di misura e qualificatori nazionali. Il loro formato è n. 4.
+Se nella TARIC non esistono tali unità di misura e qualificatori, possono essere utilizzati unità di misura e qualificatori nazionali. Il loro formato è n..4.
 
 12 01 006 000 Quantità
 
 Indicare i quantitativi cancellati pertinenti.
 
-12 01 007 000 Identificatore dell’articolo
+12 01 007 000 Identificatore dell’articolo °°°Numero dell’articolo di merci***
 
 Inserire il numero dell’articolo di merci come dichiarato nel documento precedente.
 
-12 01 079 000 Menzioni speciali
+12 01 079 000 Informazioni aggiuntive
 
 Inserire informazioni complementari concernenti il documento precedente.
 
 Questo dato consente all’operatore economico di fornire eventuali informazioni complementari relative al documento precedente.
 
-12 02 000 000 Informazioni supplementari:
+12 02 000 000 Menzioni speciali
 
 Utilizzare questo dato per informazioni per le quali la legislazione delle parti contraenti non specifica il campo di inserimento.
 
 12 02 008 000 Codice
 
-Indicare il codice pertinente e, se del caso, il codice fornito dal paese interessato.
+Indicare il codice pertinente e, se del caso, il codice fornito dal Paese interessato.
 
 I codici e i relativi formati da utilizzare sono:
 
-Le informazioni supplementari che riguardano l’ambito doganale sono codificate con un codice numerico a cinque cifre:
+Le menzioni speciali che riguardano l’ambito doganale sono codificate con un codice numerico a cinque cifre:
 
 Codice 0xxxx – categoria generale
 
@@ -6268,14 +6292,14 @@ Codice 2xxxx – transito
 
 I codici «00200», «20100», «20200» e «20300» sono utilizzati per le dichiarazioni di transito su supporto cartaceo e in formato elettronico, se del caso.
 
-| Codice | Base giuridica | Oggetto | Informazioni supplementari |
+| Codice | Base giuridica | Oggetto | Menzioni speciali |
 |---|---|---|---|
-| 00200 | Allegato A1 *bis*, titolo III | Numerosi documenti e parti | «Vari» |
-| 20100 | Articolo 18 della convenzione | Esportazione da una parte contraente o dall’Unione soggetta a restrizioni. |  |
-| 20200 | Articolo 18 della convenzione | Esportazione da una parte contraente o dall’Unione soggetta a dazi. |  |
+| 00200 | Allegato A1 bis, titolo III | Numerosi documenti e parti | «Vari» |
+| 20100 | Articolo 18 della convenzione | Esportazione da una parte contraente o dall’Unione soggetta a restrizioni |  |
+| 20200 | Articolo 18 della convenzione | Esportazione da una parte contraente o dall’Unione soggetta a dazi |  |
 | 20300 | Articolo 18 della convenzione | Esportazione | «Esportazione» |
 
-I paesi possono definire codici nazionali.
+I Paesi possono definire codici nazionali.
 
 I codici nazionali devono avere il formato a1an4.
 
@@ -6303,13 +6327,13 @@ I codici e i relativi formati da utilizzare sono:
 
 Documenti, certificati e autorizzazioni internazionali delle parti contraenti prodotti a supporto della dichiarazione di transito devono essere inseriti nel formato a1an3. L’elenco di documenti, certificati, autorizzazioni e i rispettivi codici figurano nella banca dati TARIC.
 
-Documenti, certificati e autorizzazioni nazionali prodotti a supporto della dichiarazione di transito devono essere inseriti nel formato n1an3 (es. 2123, 34d5). I quattro caratteri che formano il codice corrispondono alla nomenclatura propria di tale paese.
+I documenti, i certificati e le autorizzazioni nazionali prodotti a supporto della dichiarazione di transito devono essere inseriti nel formato n1an3. I quattro caratteri che formano il codice corrispondono alla nomenclatura propria di tale Paese.
 
-12 03 013 000 Numero di riga dell’articolo nel documento:
+12 03 013 000 Numero di riga dell’articolo nel documento
 
 Indicare il numero progressivo dell’articolo nel documento giustificativo (ad esempio certificato, titolo, permesso, documento di entrata, ecc.) corrispondente all’articolo in questione.
 
-12 03 079 000 Menzioni speciali
+12 03 079 000 Informazioni aggiuntive
 
 Inserire informazioni complementari concernenti il documento giustificativo.
 
@@ -6319,7 +6343,7 @@ Questo dato consente all’operatore economico di fornire eventuali informazioni
 
 12 04 001 000 Numero di riferimento
 
-Numero di riferimento per eventuali dichiarazioni supplementari effettuate non coperte dal documento giustificativo, dal documento di trasporto o da informazioni aggiuntive.
+Numero di riferimento o altro numero di riferimento riconoscibile non coperto dal documento giustificativo, dal documento di trasporto o da informazioni aggiuntive.
 
 12 04 002 000 Tipo
 
@@ -6329,13 +6353,17 @@ I codici e i relativi formati da utilizzare sono:
 
 I codici delle parti contraenti per i riferimenti aggiuntivi devono essere inseriti nel formato a1an3. L’elenco dei riferimenti aggiuntivi e i rispettivi codici figurano nella banca dati TARIC.
 
-I paesi possono definire codici nazionali. I codici nazionali dei riferimenti aggiuntivi devono essere inseriti nel formato n1an3, eventualmente seguito da un numero di identificazione o da un altro riferimento riconoscibile. I quattro caratteri che formano il codice corrispondono alla nomenclatura propria di tale paese.
+I Paesi possono definire codici nazionali. I codici nazionali dei riferimenti aggiuntivi devono essere inseriti nel formato n1an3, eventualmente seguito da un numero di identificazione o da un altro riferimento riconoscibile. I quattro caratteri che formano il codice corrispondono alla nomenclatura propria di tale Paese.
 
-12 05 000 000 Documenti di trasporto
+12 05 000 000 Documento di trasporto
 
 Questo dato comprende il tipo e il riferimento del documento di trasporto.
 
 12 05 001 000 Numero di riferimento
+
+Colonne D1 e D2 della tabella dei requisiti in materia di dati:
+
+Questo dato comprende il riferimento al documento o ai documenti di trasporto che accompagnano le merci in transito.
 
 Per la colonna D3:
 
@@ -6377,7 +6405,7 @@ Gruppo 13 – Parti
 
 13 02 000 000 Speditore
 
-La parte che spedisce le merci come stipulato nel contratto di trasporto dalla persona che ha ordinato il trasporto.
+La parte che spedisce le merci come stipulato nel contratto di trasporto dalla persona che lo ha firmato.
 
 Questo dato deve essere fornito quando si tratta di una persona diversa dal dichiarante.
 
@@ -6387,38 +6415,36 @@ Indicare il nome completo e, se applicabile, la forma giuridica della parte.
 
 13 02 017 000 Numero di identificazione
 
-Inserire il numero EORI dello speditore o il numero di identificazione dell’operatore in un paese di transito comune.
+Inserire il numero EORI dello speditore o il numero di identificazione dell’operatore in un Paese di transito comune.
 
-Se le agevolazioni sono concesse nell’ambito di un programma, riconosciuto dalla parte contraente interessata, di partenariato commerciale di un paese terzo, si indica il numero di identificazione unico del paese terzo che quest’ultimo ha comunicato alla parte contraente interessata. Tale numero può essere utilizzato ogniqualvolta il dichiarante ne è in possesso.
+Se le agevolazioni sono concesse nell’ambito di un programma, riconosciuto dalla parte contraente interessata, di partenariato commerciale di un Paese terzo, si indica il numero di identificazione unico del Paese terzo che quest’ultimo ha comunicato alla parte contraente interessata. Tale numero può essere utilizzato ogniqualvolta è in possesso del dichiarante.
 
 I codici da utilizzare sono:
 
-La struttura del numero di identificazione unico del paese terzo comunicato alla parte contraente interessata è la seguente:
+La struttura del numero di identificazione unico del Paese terzo comunicato alla parte contraente interessata è la seguente:
 
 | Campo | Contenuto | Formato |
 |---|---|---|
-| 1 | Codice paese | a2 |
-| 2 | Numero di identificazione unico rilasciato in un paese terzo | an..15 |
+| 1 | Codice Paese | a2 |
+| 2 | Numero di identificazione unico rilasciato in un Paese terzo | an..15 |
 
-Codice paese: il codice paese di cui alla nota introduttiva 8 numero 3.
+Codice Paese: il codice Paese di cui alla nota introduttiva 8 numero 3.
 
-13 02 018 000 Indirizzo:
+13 02 018 000 Indirizzo
 
-13 02 018 019 Via e numero civico
+13 02 018 019 Via e numero
 
 Indicare il nome della via dell’indirizzo della parte e il numero dell’edificio o della struttura.
 
 13 02 018 020 Paese
 
-Inserire il codice del paese.
+Inserire il codice del Paese.
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+Il codice Paese di cui alla nota introduttiva 8 numero 3.
 
-Per i paesi di transito comune il codice XI è facoltativo.
-
-13 02 018 021 Codice postale:
+13 02 018 021 Codice postale
 
 Indicare il codice postale pertinente per il relativo indirizzo.
 
@@ -6442,9 +6468,9 @@ Indicare l’indirizzo di posta elettronica della persona di contatto.
 
 13 03 000 000 Destinatario
 
-La parte a cui le merci sono effettivamente destinate.
+La parte cui le merci sono effettivamente destinate.
 
-Questo dato e i relativi sottodati possono essere dichiarati a livello di HI fino all’aggiornamento dell’NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 da tutte le parti contraenti.
+Questo dato e i relativi sottodati possono essere dichiarati a livello di HI fino all’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 da tutte le parti contraenti.
 
 13 03 016 000 Nome
 
@@ -6452,35 +6478,35 @@ Indicare il nome completo e, se applicabile, la forma giuridica della parte.
 
 13 03 017 000 Numero di identificazione
 
-Inserire il numero EORI o il numero di identificazione dell’operatore in un paese di transito comune.
+Inserire il numero EORI o il numero di identificazione dell’operatore in un Paese di transito comune.
 
-Se le agevolazioni sono concesse nell’ambito di un programma, riconosciuto dalla parte contraente interessata, di partenariato commerciale di un paese terzo, si indica il numero di identificazione unico del paese terzo che quest’ultimo ha comunicato alla parte contraente interessata. Tale numero può essere utilizzato ogniqualvolta il dichiarante ne è in possesso.
+Se le agevolazioni sono concesse nell’ambito di un programma, riconosciuto dalla parte contraente interessata, di partenariato commerciale di un Paese terzo, si indica il numero di identificazione unico del Paese terzo che quest’ultimo ha comunicato alla parte contraente interessata. Tale numero può essere utilizzato ogniqualvolta è in possesso del dichiarante.
 
 I codici da utilizzare sono:
 
 Deve essere utilizzato il numero di identificazione quale definito nel dato 13 02 017 000 Speditore/Numero di identificazione.
 
-13 03 018 000 Indirizzo:
+13 03 018 000 Indirizzo
 
-13 03 018 019 Via e numero civico
+13 03 018 019 Via e numero
 
 Indicare il nome della via dell’indirizzo della parte e il numero dell’edificio o della struttura.
 
 13 03 018 020 Paese
 
-Inserire il codice del paese.
+Inserire il codice del Paese.
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+Il codice Paese di cui alla nota introduttiva 8 numero 3.
 
-Per i paesi di transito comune il codice XI è facoltativo.
+Per i Paesi di transito comune il codice XI è facoltativo.
 
 13 03 018 021 Codice postale
 
 Indicare il codice postale pertinente per il relativo indirizzo.
 
-13 03 018 022 Città:
+13 03 018 022 Città
 
 Indicare il nome della città dell’indirizzo della parte.
 
@@ -6490,7 +6516,7 @@ Questa informazione è richiesta se diversa dal dato 13 05 000 000 Dichiarante o
 
 13 06 017 000 Numero di identificazione
 
-Inserire il numero EORI della persona interessata o il numero di identificazione dell’operatore in un paese di transito comune.
+Inserire il numero EORI della persona interessata o il numero di identificazione dell’operatore in un Paese di transito comune.
 
 I codici da utilizzare sono:
 
@@ -6498,7 +6524,7 @@ Deve essere utilizzato il numero di identificazione quale definito nel dato 13 0
 
 13 06 030 000 Status
 
-Indicare il codice pertinente relativo alla qualifica del rappresentante.
+Indicare il codice pertinente relativo allo status del rappresentante.
 
 I codici da utilizzare sono:
 
@@ -6532,25 +6558,25 @@ Indicare il nome completo (persona o società) e l’indirizzo del titolare del 
 
 13 07 017 000 Numero di identificazione
 
-Inserire il numero EORI del titolare del regime di transito o il numero di identificazione dell’operatore in un paese di transito comune.
+Inserire il numero EORI del titolare del regime di transito o il numero di identificazione dell’operatore in un Paese di transito comune.
 
 I codici da utilizzare sono:
 
 Deve essere utilizzato il numero di identificazione quale definito nel dato 13 02 017 000 Speditore/Numero di identificazione.
 
-13 07 018 000 Indirizzo:
+13 07 018 000 Indirizzo
 
-13 07 018 019 Via e numero civico
+13 07 018 019 Via e numero
 
 Indicare il nome della via dell’indirizzo della parte e il numero dell’edificio o della struttura.
 
 13 07 018 020 Paese
 
-Inserire il codice del paese.
+Inserire il codice del Paese.
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 13 07 018 021 Codice postale
 
@@ -6576,13 +6602,13 @@ Indicare l’indirizzo di posta elettronica della persona di contatto.
 
 13 14 000 000 Attore supplementare della catena di approvvigionamento
 
-È possibile indicare qui altri attori della catena di approvvigionamento al fine di dimostrare che l’intera catena di approvvigionamento è stata coperta da operatori economici titolari dello status di AEO.
+È possibile indicare qui attori supplementari della catena di approvvigionamento al fine di dimostrare che l’intera catena di approvvigionamento è stata coperta da operatori economici titolari dello status di AEO.
 
 Se è utilizzata questa categoria di dati, occorre indicare il ruolo e il numero di identificazione, altrimenti questo dato è facoltativo.
 
 13 14 017 000 Numero di identificazione
 
-Il numero EORI o il numero di identificazione unico del paese terzo deve essere dichiarato quando tale numero è stato assegnato alla parte.
+Il numero EORI o il numero di identificazione unico del Paese terzo deve essere dichiarato quando tale numero è stato assegnato alla parte.
 
 I codici da utilizzare sono:
 
@@ -6594,7 +6620,7 @@ Indicare il pertinente codice ruolo che specifica il ruolo degli attori suppleme
 
 I codici da utilizzare sono:
 
-Possono essere dichiarate le seguenti parti:
+Le seguenti parti possono essere dichiarate:
 
 | Codice ruolo | Parte | Descrizione |
 |---|---|---|
@@ -6603,55 +6629,63 @@ Possono essere dichiarate le seguenti parti:
 | MF | Fabbricante | Parte che fabbrica le merci |
 | WH | Depositario | Parte che si assume la responsabilità delle merci entrate in un deposito |
 
+Gruppo 15 – Date/Ore/Periodi
+
+15 11 000 000 Data limite
+
+Sono utilizzate tutte le colonne pertinenti della tabella sui requisiti in materia di dati:
+
+la data alla quale le merci devono essere presentate all’ufficio doganale di destinazione.
+
 Gruppo 16 – Luoghi/Paesi/Regioni
 
 16 03 000 000 Paese di destinazione
 
-Indicare, mediante il codice pertinente, l’ultimo paese di destinazione delle merci.
+Indicare, mediante il codice pertinente, l’ultimo Paese di destinazione delle merci.
 
-Il paese di ultima destinazione conosciuta è definito come l’ultimo paese nel quale devono essere consegnate le merci quale è noto al momento dello svincolo nell’ambito del regime doganale.
+Il Paese di ultima destinazione conosciuta è definito come l’ultimo Paese nel quale devono essere consegnate le merci quale è noto al momento dello svincolo nell’ambito del regime doganale.
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+il codice Paese di cui alla nota introduttiva 8 numero 3.
 
-Per i paesi di transito comune il codice XI è facoltativo.
+Per i Paesi di transito comune il codice XI è facoltativo.
 
 16 06 000 000 Paese di spedizione
 
-Utilizzando il codice pertinente, indicare il paese dal quale le merci sono spedite/esportate.
+Avvalendosi del codice pertinente, indicare il Paese da cui sono spedite/esportate le merci o dove è iniziato il movimento di transito ed è stata presentata la dichiarazione di transito.***
 
 I codici da utilizzare sono:
 
-il codice paese di cui alla nota introduttiva 8 numero 3.
+il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 16 12 000 000 Paese di transito della spedizione
 
-Questo dato è richiesto quando un itinerario vincolante è definito dall’ufficio doganale di partenza (si veda 16 17 000 000 Itinerario vincolante).
+Questo dato è richiesto quando un itinerario vincolante è definito dall’ufficio doganale di partenza (si veda 16 17 000 000 Itinerario vincolante).***
 
-Identificazione in ordine cronologico dei paesi attraverso i quali le merci transitano dal paese di partenza a quello di destinazione. Sono compresi anche il paese di partenza e quello di destinazione delle merci.
+Identificazione in ordine cronologico dei Paesi attraverso i quali le merci transitano dal Paese di partenza a quello di destinazione. Sono compresi anche il Paese di partenza e quello di destinazione delle merci.
 
 16 12 020 000 Paese
 
-Inserire il o i codici paese pertinenti nella corretta sequenza del transito della spedizione.
+Inserire il o i codici Paese pertinenti nella corretta sequenza del transito della spedizione.
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 16 13 000 000 Luogo di carico
 
-Nome del porto marittimo, aeroporto, terminale merci, stazione ferroviaria o altro luogo in cui le merci sono caricate sul mezzo utilizzato per il loro trasporto, compreso il paese in cui è situato. Se disponibili, devono essere fornite informazioni codificate che permettano l’identificazione del luogo.
+Nome del porto marittimo, aeroporto, terminale merci, stazione ferroviaria o altro luogo in cui le merci sono caricate sul mezzo utilizzato per il loro trasporto, compreso il Paese in cui è situato. Se disponibili, devono essere fornite informazioni codificate che permettano l’identificazione del luogo.
 
-Qualora non sia disponibile un codice UN/LOCODE per il luogo di cui trattasi, il codice paese è seguito dal nome del luogo con il massimo livello di precisione disponibile.
+Qualora non sia disponibile un codice UN/LOCODE per il luogo di cui trattasi, il codice Paese è seguito dal nome del luogo con il massimo livello di precisione disponibile.
 
 16 13 020 000 Paese
 
-Se il codice UN/LOCODE non è disponibile, indicare il codice paese del luogo in cui le merci sono caricate sul mezzo di trasporto utilizzato per attraversare la frontiera della parte contraente.
+Se il codice UN/LOCODE non è disponibile, indicare il codice Paese del luogo in cui le merci sono caricate sul mezzo di trasporto utilizzato per attraversare la frontiera della parte contraente.
 
 I codici da utilizzare sono:
 
-Se il luogo di carico non è codificato secondo il codice UN/LOCODE, il paese in cui è situato il luogo di carico è identificato con il codice paese di cui alla nota introduttiva 8 numero 3.
+se il luogo di carico non è codificato secondo il codice UN/LOCODE, il Paese in cui è situato il luogo di carico è identificato con il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 16 13 036 000 UN/LOCODE
 
@@ -6659,7 +6693,7 @@ Indicare il codice UN/LOCODE del luogo in cui le merci sono caricate sul mezzo d
 
 I codici da utilizzare sono:
 
-Codice UN/LOCODE di cui alla nota introduttiva 8 numero 4.
+codice UN/LOCODE di cui alla nota introduttiva 8 numero 4.
 
 16 13 037 000 Luogo
 
@@ -6673,11 +6707,11 @@ In un dato momento deve essere utilizzato un solo tipo di ubicazione.
 
 16 15 036 000 UN/LOCODE
 
-Utilizzare i codici definiti nell’elenco di codici paese UN/LOCODE.
+Utilizzare i codici definiti nell’elenco di codici Paese UN/LOCODE.
 
 I codici da utilizzare sono:
 
-Codice UN/LOCODE di cui alla nota introduttiva 8 numero 4.
+codice UN/LOCODE di cui alla nota introduttiva 8 numero 4.
 
 16 15 045 000 Tipo di ubicazione
 
@@ -6685,7 +6719,7 @@ Indicare il codice pertinente specifico per il tipo di ubicazione.
 
 I codici da utilizzare sono:
 
-Per il tipo di ubicazione, utilizzare i codici indicati di seguito:
+per il tipo di ubicazione, utilizzare i codici indicati di seguito:
 
 | A | Luogo designato |
 |---|---|
@@ -6703,13 +6737,13 @@ Per l’identificazione del luogo utilizzare uno degli identificativi indicati d
 
 | Qualificatore | Identificativo | Descrizione |
 |---|---|---|
-| T | Indirizzo – codice postale | Utilizzare il codice postale, con o senza numero civico, del luogo in questione. |
+| T | Indirizzo codice postale | Utilizzare il codice postale, con o senza numero civico, del luogo in questione. |
 | U | UN/LOCODE | Codice UN/LOCODE di cui alla nota introduttiva 8 numero 4. |
-| V | Identificativo dell’ufficio doganale | Utilizzare i codici specificati nel dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento. |
-| W | Coordinate GNSS | Gradi decimali con numeri negativi per sud e ovest. Esempi: 44,424896°/8,774792° o <br>50,838068°/4,381508° |
-| X | Numero EORI | Deve essere utilizzato il numero di identificazione quale definito nel dato 13 02 017 000 Speditore/Numero di identificazione. Se l’operatore economico dispone di più locali, il numero è completato con un identificativo unico per il sito in questione. |
-| Y | Numero di autorizzazione | Indicare il numero di autorizzazione del luogo in questione, vale a dire l’autorizzazione per la qualifica di speditore autorizzato. Se l’autorizzazione riguarda più locali, il numero di autorizzazione è completato con un identificativo unico per il sito in questione. |
-| Z | Indirizzo | Indicare l’indirizzo del luogo interessato. |
+| V | Identificativo dell’ufficio doganale | Utilizzare i codici specificati nel dato 17 05 001 000 Ufficio doganale di destinazione / Numero di riferimento. |
+| W | Coordinate GNSS | Gradi decimali con numeri negativi per sud e ovest. Esempi: 44,424896°/ 8,774792° o 50,838068°/ 4,381508° |
+| X | Codice EORI | Utilizzare il codice Paese definito per il dato 13 02 017 000 Speditore/Numero di identificazione. Se l’operatore economico dispone di più siti, il numero è completato con un identificativo unico per il luogo in questione. |
+| Y | Numero di autorizzazione | Indicare il numero di autorizzazione del luogo in questione, vale a dire l’autorizzazione per la qualifica di speditore autorizzato. Se l’autorizzazione riguarda più siti, il numero di autorizzazione deve essere completato con un identificativo unico per il luogo in questione. |
+| Z | Indirizzo | Indicare l’indirizzo del luogo in questione. |
 
 Se il codice «X» (codice EORI) o «Y» (numero di autorizzazione) è utilizzato per l’identificazione del luogo e vi sono numerosi siti associati al codice EORI o al numero di autorizzazione, si può utilizzare un identificativo supplementare per consentire l’identificazione univoca del luogo.
 
@@ -6743,11 +6777,11 @@ Utilizzare il numero di identificazione dell’operatore economico nella cui sed
 
 16 15 051 017 Numero di identificazione
 
-Inserire il numero EORI o il numero di identificazione dell’operatore in un paese di transito comune del titolare dell’autorizzazione.
+Inserire il numero EORI o il numero di identificazione dell’operatore in un Paese di transito comune del titolare dell’autorizzazione.
 
 I codici da utilizzare sono:
 
-Deve essere utilizzato il numero di identificazione quale definito nel dato 13 02 017 000 Speditore/Numero di identificazione.
+utilizzare il codice Paese definito per il dato 13 02 017 000 Speditore/Numero di identificazione.
 
 16 15 052 000 Numero di autorizzazione
 
@@ -6755,21 +6789,21 @@ Indicare il numero di autorizzazione della persona interessata.
 
 16 15 053 000 Identificativo supplementare
 
-Nel caso di diverse sedi, al fine di indicare più precisamente l’ubicazione in relazione a un EORI, all’identificazione di un operatore in un paese di transito comune o a un’autorizzazione, inserire il codice pertinente, se disponibile.
+Nel caso di diverse sedi, al fine di indicare più precisamente l’ubicazione in relazione a un EORI, all’identificazione di un operatore in un Paese di transito comune o a un’autorizzazione, inserire il codice pertinente, se disponibile.
 
-16 15 018 000 Indirizzo:
+16 15 018 000 Indirizzo
 
-16 15 018 019 Via e numero civico
+16 15 018 019 Via e numero
 
 Indicare la via e il numero pertinenti.
 
 16 15 018 020 Paese
 
-Inserire il codice del paese.
+Inserire il codice del Paese.
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+Il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 16 15 018 021 Codice postale
 
@@ -6785,11 +6819,11 @@ Questa sottocategoria può essere utilizzata quando è possibile determinare l�
 
 16 15 081 020 Paese
 
-Inserire il codice del paese.
+Inserire il codice del Paese.
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+Il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 16 15 081 021 Codice postale
 
@@ -6813,7 +6847,7 @@ Indicare il numero di telefono della persona di contatto.
 
 Indicare l’indirizzo di posta elettronica della persona di contatto.
 
-16 17 000 000 Itinerario vincolante
+16 17 000 000 Itinerario vincolante***
 
 Utilizzando i codici pertinenti, indicare se l’itinerario vincolante è applicato.
 
@@ -6837,19 +6871,19 @@ Indicare, mediante il codice pertinente, il numero di riferimento dell’ufficio
 
 I codici da utilizzare sono:
 
-L’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
+l’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
 
 17 04 000 000 Ufficio doganale di transito
 
 17 04 001 000 Numero di riferimento
 
-Indicare il codice dell’ufficio doganale competente per il punto di entrata nel territorio di una parte contraente quando le merci circolano vincolate al regime di transito o l’ufficio doganale competente per il punto di uscita dal territorio di una parte contraente quando le merci lasciano tale territorio nel corso di un’operazione di transito effettuata attraversando una frontiera fra tale parte contraente e un paese terzo.
+Indicare il codice dell’ufficio doganale competente per il punto di entrata nel territorio di una parte contraente quando le merci circolano vincolate al regime di transito o l’ufficio doganale competente per il punto di uscita dal territorio di una parte contraente quando le merci lasciano tale territorio nel corso di un’operazione di transito effettuata attraversando una frontiera fra tale parte contraente e un Paese terzo.
 
 Utilizzando il codice pertinente, indicare il numero di riferimento dell’ufficio doganale interessato.
 
 I codici da utilizzare sono:
 
-L’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
+l’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
 
 17 05 000 000 Ufficio doganale di destinazione
 
@@ -6861,11 +6895,10 @@ I codici e i relativi formati da utilizzare sono:
 
 I codici da utilizzare (an8) hanno la seguente struttura:
 
-I primi due caratteri (a2) servono a identificare il paese mediante il codice paese di cui alla nota introduttiva 8 numero 3;
-
-I sei caratteri seguenti (an6) individuano l’ufficio del paese considerato. Si propone di adottare la struttura seguente:
-
-i primi tre caratteri (an3) rappresentano il codice UN/LOCODE del nome del luogo, seguiti da una suddivisione alfanumerica nazionale (an3). Se non si utilizza questa suddivisione, è opportuno inserire «000».
+- – i primi due caratteri (a2) servono a identificare il Paese mediante il codice Paese di cui alla nota introduttiva 8 numero 3;
+- –
+  i sei caratteri seguenti (an6) individuano l’ufficio interessato in tale Paese. Si propone di adottare la struttura seguente:
+  - – i primi tre caratteri (an3) rappresentano il codice UN/LOCODE del nome del luogo, seguiti da una suddivisione alfanumerica nazionale (an3). Se non si utilizza questa suddivisione, è opportuno inserire «000».
 
 Esempio: BEBRU000: BE = ISO 3166 per Belgio; BRU = codice UN/LOCODE del nome del luogo per Bruxelles; 000 se la suddivisione non viene utilizzata.
 
@@ -6881,31 +6914,33 @@ Per gli Stati membri dell’Unione europea: questo dato non è richiesto quando 
 
 I codici da utilizzare sono:
 
-L’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
+l’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
 
 Gruppo 18 – Identificazione delle merci
 
 18 01 000 000 Massa netta
 
-Indicare la massa netta, in chilogrammi, delle merci interessate dall’articolo pertinente della dichiarazione. Per massa netta si intende la massa delle merci senza alcun imballaggio.
+Indicare la massa netta, in chilogrammi, delle merci interessate dall’articolo pertinente della dichiarazione. La massa netta corrisponde alla massa propria delle merci prive di tutti i loro imballaggi.
 
 Quando una massa netta superiore a 1 kg comporta una frazione di unità (kg), si procede al seguente arrotondamento:
 
-da 0,001 a 0,499: arrotondamento all’unità inferiore (kg);
-
-da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
+- – da 0,001 a 0,499: arrotondamento all’unità inferiore (kg);
+- – da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
 
 Una massa netta inferiore a 1 kg deve essere indicata come «0,» seguito da un numero di decimali fino a 6, eliminando tutti gli «0» alla fine della quantità (ad esempio, 0,123 per un imballaggio di 123 grammi, 0,00304 per un imballaggio di 3 grammi e 40 milligrammi o 0,000654 per un imballaggio di 654 milligrammi).
 
+18 02 000 000 Unità supplementari °°° Unità supplementare***
+
+Se necessario, indicare la quantità dell’articolo in questione espressa nell’unità prevista dalla legislazione dell’Unione e pubblicata nella TARIC.
+
 18 04 000 000 Massa lorda
 
-La massa lorda è il peso delle merci compreso l’imballaggio ma escluso il materiale di trasporto.
+La massa lorda è il peso delle merci corrispondente alla dichiarazione, compreso l’imballaggio, ma escluso il materiale di trasporto.
 
-Se la massa lorda è superiore a 1 kg e comporta una frazione di unità (kg), si procede al seguente arrotondamento:
+Quando la massa lorda è superiore a 1 kg e comporta una frazione di unità (kg), si procede al seguente arrotondamento:
 
-da 0,001 a 0,499: arrotondamento all’unità inferiore (kg);
-
-da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
+- – da 0,001 a 0,499: arrotondamento all’unità inferiore (kg);
+- – da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
 
 Una massa lorda inferiore a 1 kg deve essere indicata come «0,» seguito da un numero di decimali fino a 6, eliminando tutti gli «0» alla fine della quantità (ad esempio, 0,123 per un imballaggio di 123 grammi, 0,00304 per un imballaggio di 3 grammi e 40 milligrammi o 0,000654 per un imballaggio di 654 milligrammi).
 
@@ -6915,21 +6950,21 @@ Se la dichiarazione comprende diversi articoli che riguardano merci imballate in
 
 18 05 000 000 Descrizione delle merci
 
-Quando il dichiarante fornisce il codice CUS per le sostanze e i preparati chimici, i paesi possono esonerarlo dall’obbligo di fornire una descrizione precisa delle merci.
+Quando il dichiarante o il titolare del regime di transito fornisce il codice CUS per le sostanze e i preparati chimici, i Paesi possono esonerarlo dall’obbligo di fornire una descrizione precisa delle merci.
 
-Si tratta della descrizione commerciale abituale. Se deve essere fornito il codice delle merci, la descrizione deve essere sufficientemente precisa per consentire la classificazione delle merci.
+Si tratta della descrizione commerciale abituale. Se deve essere fornito il codice delle merci, la descrizione deve sufficientemente precisa per consentire la classificazione delle merci.
 
 18 06 000 000 Imballaggio
 
 Questo dato si riferisce alle caratteristiche dell’imballaggio delle merci oggetto della dichiarazione o della notifica.
 
-18 06 003 000 Tipo di colli
+18 06 003 000 Tipo di imballaggio
 
-Codice che specifica il tipo di colli.
+Codice che specifica il tipo di imballaggio.
 
 I codici da utilizzare sono:
 
-Codice del tipo di collo di cui alla nota introduttiva 8 numero 1.
+Codice del tipo di imballaggio di cui alla nota introduttiva 8 numero 1.
 
 18 06 004 000 Numero di colli
 
@@ -6939,29 +6974,33 @@ Questo dato non deve essere fornito nel caso di merci alla rinfusa.
 
 18 06 054 000 Marchi di spedizione
 
-Descrizione libera dei marchi e dei numeri sulle unità di trasporto o sui colli.
+Descrizione libera dei marchi e dei numeri sulle unità di trasporto o sugli imballaggi.
+
+18 07 000 000 Merci pericolose
+
+18 07 055 000 Codice di identificazione delle merci pericolose delle Nazioni Unite
+
+Il codice di identificazione delle merci pericolose delle Nazioni Unite (UNDG) è il numero di serie attribuito nell’ambito delle Nazioni Unite alle sostanze e agli articoli contenuti in un elenco delle merci pericolose più comunemente trasportate.
 
 18 08 000 000 Codice CUS
 
-Il numero CUS (Customs Union and Statistics) è l’identificativo assegnato nell’ambito dell’inventario doganale europeo delle sostanze chimiche (ECICS) alle sostanze e ai preparati chimici.
-
-Il dichiarante può fornire volontariamente tale codice se per le merci di cui trattasi non esiste una misura stabilita nella legislazione delle parti contraenti, ovvero se il fatto di dichiarare questo codice comporta oneri minori rispetto a una descrizione testuale completa del prodotto.
+Il numero CUS (Customs Union and Statistics) è assegnato nell’ambito dell’inventario doganale europeo delle sostanze chimiche (ECICS).
 
 I codici da utilizzare sono:
 
-Codice CUS di cui alla nota introduttiva 8 numero 9.
+codice CUS di cui alla nota introduttiva 8 numero 9.
 
 18 09 000 000 Codice delle merci
 
-Deve essere utilizzato almeno il codice della sottovoce del sistema armonizzato.
+Ove necessario deve essere utilizzato almeno il codice della sottovoce del sistema armonizzato.
 
-18 09 056 000 Codice della sottovoce del sistema armonizzato
+18 09 056 000 Codice della sottovoce del sistema armonizzato*
 
 Indicare il codice della sottovoce del sistema armonizzato (codice SA a sei cifre).
 
 I codici da utilizzare sono:
 
-I codici sono reperibili nella banca dati TARIC.
+i codici sono reperibili nella banca dati TARIC.
 
 18 09 057 000 Codice della nomenclatura combinata
 
@@ -6969,7 +7008,7 @@ Inserire le due cifre supplementari del codice della nomenclatura combinata ove 
 
 I codici da utilizzare sono:
 
-I codici sono reperibili nella banca dati TARIC.
+i codici sono reperibili nella banca dati TARIC.
 
 Gruppo 19 – Informazioni sui trasporti (modi, mezzi e apparecchiature)
 
@@ -6979,11 +7018,17 @@ Indicare, mediante il codice pertinente, la situazione presunta al passaggio del
 
 I codici da utilizzare sono:
 
-I codici applicabili sono i seguenti:
+I codici applicabili sono:
 
 | 0 | Merci non trasportate in container |
 |---|---|
 | 1 | Merci trasportate in container |
+
+19 02 000 000 Numero di riferimento del trasporto
+
+Identificazione dell’itinerario compiuto dal mezzo di trasporto, ad esempio numero del viaggio, numero del volo IATA o numero dell’uscita, se pertinenti.
+
+Per il trasporto aereo, nei casi in cui l’operatore dell’aeromobile trasporta merci nell’ambito di un accordo di code-sharing o di un analogo accordo contrattuale con altri partner, si utilizzano i numeri di volo dei partner.
 
 19 03 000 000 Modo di trasporto fino alla frontiera
 
@@ -6991,17 +7036,17 @@ Indicare, mediante il codice pertinente, il modo di trasporto corrispondente al 
 
 I codici da utilizzare sono:
 
-I codici applicabili sono i seguenti:
+I codici applicabili sono:
 
 | Codice | Descrizione |
 |---|---|
-| 1 | Trasporto marittimo |
+| 1 | Trasporto via mare |
 | 2 | Trasporto per ferrovia |
 | 3 | Trasporto su strada |
 | 4 | Trasporto aereo |
 | 5 | Spedizioni postali (modo di trasporto attivo sconosciuto) |
 | 7 | Installazioni di trasporto fisse |
-| 8 | Trasporto per vie navigabili interne |
+| 8 | Trasporto per via navigabile interna |
 | 9 | Altro modo di trasporto (propulsione propria) |
 
 19 04 000 000 Modo di trasporto interno
@@ -7022,10 +7067,10 @@ Per gli altri modi di trasporto il metodo di identificazione è il seguente:
 
 | Mezzo di trasporto | Metodo di identificazione |
 |---|---|
-| Trasporto per vie navigabili interne | Nome della nave |
+| Trasporto per via navigabile interna | Numero IMO di identificazione della nave o numero unico europeo di identificazione delle navi (ENI) |
 | Trasporto aereo | Numero e data del volo (in caso di mancanza del numero del volo, indicare il numero di immatricolazione dell’aeromobile) |
 | Trasporto su strada | Numero di immatricolazione del veicolo e/o rimorchio |
-| Trasporto per ferrovia | Numero del vagone |
+| Trasporto ferroviario | Numero del vagone |
 
 Se le merci sono trasportate utilizzando una motrice e un rimorchio, indicare i rispettivi numeri di immatricolazione. Se non si conosce il numero di immatricolazione della motrice, indicare il numero di immatricolazione del rimorchio.
 
@@ -7035,7 +7080,7 @@ Utilizzando il codice pertinente, indicare il tipo di numero di identificazione.
 
 I codici da utilizzare sono:
 
-I codici applicabili sono i seguenti:
+I codici applicabili sono:
 
 | Codice | Descrizione |
 |---|---|
@@ -7046,7 +7091,7 @@ I codici applicabili sono i seguenti:
 | 30 | Numero di immatricolazione del veicolo stradale |
 | 31 | Numero di immatricolazione del rimorchio stradale |
 | 40 | Numero del volo IATA |
-| 41 | Numero di immatricolazione dell’aeromobile |
+| 41 | Numero di registrazione dell’aeromobile |
 | 80 | Numero europeo di identificazione delle navi (codice ENI) |
 | 81 | Nome dell’imbarcazione utilizzata per la navigazione interna |
 
@@ -7058,7 +7103,7 @@ Se le merci sono trasportate utilizzando una motrice e un rimorchio, indicare le
 
 I codici da utilizzare sono:
 
-I codice paese di cui alla nota introduttiva 8 numero 3.
+il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 19 07 000 000 Materiale di trasporto
 
@@ -7068,27 +7113,27 @@ Per ogni container indicare il numero o i numeri di articolo per le merci traspo
 
 19 07 063 000 Numero di identificazione del container
 
-Marchi (lettere e/o numeri) che identificano il contenitore.
+Marchi (lettere e/o numeri) che identificano il container.
 
 Per modi di trasporto diversi da quello aereo, il container è una cassa speciale per il trasporto di merci, rafforzata e sovrapponibile, che consente la movimentazione orizzontale o verticale.
 
-Nel trasporto aereo il container è una cassa speciale per il trasporto di merci, rafforzata, che consente la movimentazione orizzontale o verticale.
+Nel trasporto aereo, il container è una cassa speciale per il trasporto di merci, rafforzata, che consente la movimentazione orizzontale o verticale.
 
 Ai fini del presente dato le casse mobili e i semirimorchi utilizzati per il trasporto stradale e ferroviario sono considerati container.
 
-Se del caso, per i container contemplati dalla norma ISO 6346, l’identificativo (prefisso) assegnato dall’Ufficio internazionale dei contenitori e del trasporto intermodale (Bureau international des containers – BIC) è fornito in aggiunta al numero di identificazione del container.
+Se del caso, per i container contemplati dalla norma ISO 6346 l’identificativo (prefisso) assegnato dall’Ufficio internazionale dei contenitori e del trasporto intermodale (Bureau international des containers – BIC) viene fornito in aggiunta al numero di identificazione del container.
 
 Per le casse mobili e i semirimorchi si utilizza il codice ILU (Intermodal Loading Units) quale introdotto dalla norma europea EN 13044.
 
 19 08 000 000 Mezzo di trasporto attivo alla frontiera
 
-19 08 000 047 Numero di riferimento dell’ufficio doganale alla frontiera
+19 08 084 000 Ufficio doganale alla frontiera
 
 Indicare, mediante il codice pertinente, il numero di riferimento dell’ufficio presso il quale il mezzo di trasporto attivo attraversa la frontiera della parte contraente.
 
 I codici da utilizzare sono:
 
-L’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
+l’identificativo dell’ufficio doganale deve seguire la struttura definita per il dato 17 05 001 000 Ufficio doganale di destinazione/Numero di riferimento.
 
 19 08 017 000 Numero di identificazione
 
@@ -7098,10 +7143,10 @@ In caso di trasporto combinato o quando ci si avvale di vari mezzi di trasporto,
 
 | Mezzo di trasporto | Metodo di identificazione |
 |---|---|
-| Trasporto via mare e <br>per vie navigabili interne | Nome della nave |
+| Trasporto via mare e per vie navigabili interne | Nome dell’imbarcazione |
 | Trasporto aereo | Numero e data del volo (in caso di mancanza del numero del volo, indicare il numero di immatricolazione dell’aeromobile) |
 | Trasporto su strada | Numero di immatricolazione del veicolo e/o rimorchio |
-| Trasporto per ferrovia | Numero del vagone |
+| Trasporto ferroviario | Numero del vagone |
 
 19 08 061 000 Tipo di identificazione
 
@@ -7109,7 +7154,7 @@ Utilizzando il codice pertinente, indicare il tipo di numero di identificazione.
 
 I codici da utilizzare sono:
 
-Per il tipo di identificazione devono essere utilizzati i codici indicati nel presente titolo per il dato 19 05 061 000 Mezzo di trasporto alla partenza/Tipo di identificazione.
+per il tipo di identificazione devono essere utilizzati i codici indicati nel presente titolo per il dato 19 05 061 000 Mezzo di trasporto alla partenza/Tipo di identificazione.
 
 19 08 062 000 Nazionalità
 
@@ -7119,7 +7164,7 @@ In caso di trasporto combinato o quando ci si avvale di vari mezzi di trasporto,
 
 I codici da utilizzare sono:
 
-Il codice paese di cui alla nota introduttiva 8 numero 3.
+il codice Paese di cui alla nota introduttiva 8 numero 3.
 
 19 02 000 000 Numero di riferimento del trasporto
 
@@ -7145,18 +7190,18 @@ Indicare, mediante il codice pertinente, il tipo di garanzia utilizzato per l’
 
 I codici da utilizzare sono:
 
-I codici applicabili sono i seguenti:
+I codici applicabili sono:
 
 | Codice | Descrizione |
 |---|---|
 | 0 | Esonero dalla garanzia (articolo 75, paragrafo 2, lettera c), dell’appendice I) |
 | 1 | Garanzia globale (articolo 75, paragrafo 1, e paragrafo 2, lettere a) e b), dell’appendice I) |
 | 2 | Garanzia isolata in forma di impegno da parte di un fideiussore (articolo 20 dell’appendice I) |
-| 3 | Garanzia isolata in contanti o qualsiasi altro mezzo di pagamento riconosciuto dalle autorità doganali come equivalente a un deposito in contanti, in euro o nella moneta del paese in cui viene richiesta la garanzia (articolo 19 dell’appendice I) |
+| 3 | Garanzia isolata in contanti o qualsiasi altro mezzo di pagamento riconosciuto dalle autorità doganali come equivalente a un deposito in contanti, in euro o nella moneta del Paese in cui viene richiesta la garanzia (articolo 19 dell’appendice I) |
 | 4 | Garanzia isolata a mezzo di certificati (articolo 21 dell’appendice I) |
 | 8 | Garanzia non richiesta per alcuni organismi pubblici* |
 | 9 | Garanzia isolata del tipo di cui all’allegato I, punto 3, dell’appendice I |
-| A | Esonero dalla garanzia sulla base di una Convenzione <br>(articolo 10, paragrafo 2, lettera a), della convenzione) |
+| A | Esonero dalla garanzia sulla base di una convenzione (articolo 10, paragrafo 2, lettera a), della convenzione) |
 | R | Garanzia non richiesta per le merci trasportate sul Reno, sulle vie navigabili del Reno, sul Danubio o sulle vie navigabili del Danubio (articolo 13, paragrafo 1, lettera b), dell’appendice I) |
 | C | Garanzia non richiesta per le merci trasportate mediante installazioni di trasporto fisse (articolo 13, paragrafo 1, lettera c), dell’appendice I) |
 | H | Garanzia non richiesta per le merci vincolate al regime di transito comune a norma dell’articolo 13, paragrafo 1, lettera a), dell’appendice I |
@@ -7180,7 +7225,7 @@ Utilizzando il codice pertinente, indicare la valuta in cui è espresso l’impo
 
 I codici da utilizzare sono:
 
-Codice della valuta di cui alla nota introduttiva 8 numero 2.
+codice della valuta di cui alla nota introduttiva 8 numero 2.
 
 99 03 071 000 Importo da coprire
 
@@ -7188,395 +7233,38 @@ Indicare l’importo dell’obbligazione doganale che può sorgere o è sorta in
 
 99 03 073 000 Altro riferimento della garanzia
 
-Indicare il numero di riferimento dell’altra garanzia utilizzata per l’operazione.
+Inserire il riferimento della garanzia diverso dal numero di riferimento della garanzia (NRG).
+
+99 04 000 000 Riferimento specifico della garanzia
+
+Sono utilizzate tutte le colonne pertinenti della tabella sui requisiti in materia di dati:
+
+inserire il riferimento della garanzia diverso dal numero di riferimento della garanzia (NRG).
 
 ## Titolo IV: Versioni linguistiche e relativi codici
 
-| Versione linguistica | Descrizione |  |
-|---|---|---|
-| BG | Ограничена валидност | Validità limitata — 99200 |
-| CS | Omezená platnost |  |
-| DA | Begrænset gyldighed |  |
-| DE | Beschränkte Geltung |  |
-| EE | Piiratud kehtivus |  |
-| EL | Περιορισμένη ισχύς |  |
-| EN | Limited validity |  |
-| ES | Validez limitada |  |
-| FI | Voimassa rajoitetusti |  |
-| FR | Validité limitée |  |
-| GA | Bailíocht theoranta |  |
-| HR | Ograničena valjanost |  |
-| HU | Korlátozott érvényű |  |
-| IS | Takmarkað gildissvið |  |
-| IT | Validità limitata |  |
-| LT | Galiojimas apribotas |  |
-| LV | Ierobežots derīgums |  |
-| MK | Ограничено важење |  |
-| MT | Validità limitata |  |
-| NL | Beperkte geldigheid |  |
-| NO | Begrenset gyldighet |  |
-| PL | Ograniczona ważność |  |
-| PT | Validade limitada |  |
-| RO | Validitate limitată |  |
-| RS | Ограничена важност |  |
-| SK | Obmedzená platnosť |  |
-| SL | Omejena veljavnost |  |
-| SV | Begränsad giltighet |  |
-| TR | Sınırlı Geçerli |  |
-| BG | Освободено | Dispensa — 99201 |
-| CS | Osvobození |  |
-| DA | Fritaget |  |
-| DE | Befreiung |  |
-| EE | Loobutud |  |
-| EL | Απαλλαγή |  |
-| EN | Waiver |  |
-| ES | Dispensa |  |
-| FI | Vapautettu |  |
-| FR | Dispense |  |
-| GA | Tarscaoileadh |  |
-| HR | Oslobođeno |  |
-| HU | Mentesség |  |
-| IS | Undanþegið |  |
-| IT | Dispensa |  |
-| LT | Leista neplombuoti |  |
-| LV | Derīgs bez zīmoga |  |
-| MK | Изземање |  |
-| MT | Tneħħija |  |
-| NL | Vrijstelling |  |
-| NO | Fritak |  |
-| PL | Zwolnienie |  |
-| PT | Dispensa |  |
-| RO | Derogarea |  |
-| RS | Ослобођење |  |
-| SK | Upustenie |  |
-| SL | Opustitev |  |
-| SV | Befrielse |  |
-| TR | Vazgeçme |  |
-| BG | Алтернативно доказателство | Prova alternativa – 99202 |
-| CS | Alternativní důkaz |  |
-| DA | Alternativt bevis |  |
-| DE | Alternativnachweis |  |
-| EE | Alternatiivsed tõendid |  |
-| EL | Εναλλακτική απόδειξη |  |
-| EN | Alternative proof |  |
-| ES | Prueba alternativa |  |
-| FI | Vaihtoehtoinen todiste |  |
-| FR | Preuve alternative |  |
-| GA | Cruthúnas malartach |  |
-| HR | Alternativni dokaz |  |
-| HU | Alternatív igazolás |  |
-| IS | Önnur sönnun |  |
-| IT | Prova alternativa |  |
-| LT | Alternatyvusis įrodymas |  |
-| LV | Alternatīvs pierādījums |  |
-| MK | Алтернативен доказ |  |
-| MT | Prova alternattiva |  |
-| NL | Alternatief bewijs |  |
-| NO | Alternativt bevis |  |
-| PL | Alternatywny dowód |  |
-| PT | Prova alternativa |  |
-| RO | Probă alternativă |  |
-| RS | Алтернативни доказ |  |
-| SK | Alternatívny dôkaz |  |
-| SL | Alternativno dokazilo |  |
-| SV | Alternativt bevis |  |
-| TR | Alternatif Kanıt |  |
-| BG | Различия: митническо учреждение, където стоките са представени .................. (наименование и страна) | Differenze: ufficio al quale sono state presentate le merci .......... (nome e paese) – 99203 |
-| CS | Nesrovnalosti: úřad, kterému bylo zboží předloženo .................. (název a země) |  |
-| DA | Forskelle: det sted, hvor varerne blev frembudt .......................... (navn og land) |  |
-| DE | Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ....... (Name und Land) |  |
-| EE | Erinevused: asutus, kuhu kaup esitati ............................................. (nimi ja riik) |  |
-| EL | Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ........ (Όνομα και χώρα) |  |
-| EN | Differences: office where goods were presented ................. (name and country) |  |
-| ES | Diferencias: mercancías presentadas en la oficina ..................... (nombre y país) |  |
-| FI | Muutos: toimipaikka, jossa tavarat esitetty ................................... (nimi ja maa) |  |
-| FR | Différences: marchandises présentées au bureau ........................... (nom et pays) |  |
-| GA | Difríochtaí: oifig inár cuireadh na hearraí i láthair ... (ainm agus tír) |  |
-| HR | Razlike: Carinarnica kojoj je roba podnesena ............................. (naziv i zemlja) |  |
-| HU | Eltérések: hivatal, ahol az áruk bemutatása megtörtént .............. (név és ország) |  |
-| IS | Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land) |  |
-| IT | Differenze: ufficio al quale sono state presentate le merci ........ (nome e paese) |  |
-| LT | Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė) |  |
-| LV | Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts) |  |
-| MK | Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја) |  |
-| MT | Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati <br>(isem u pajjiż) |  |
-| NL | Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land) |  |
-| NO | Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land) |  |
-| PL | Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj) |  |
-| PT | Diferenças: mercadorias apresentadas na estância ........................ (nome e país) |  |
-| RO | Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara) |  |
-| RS | Разлике: царински орган којем је предата роба .................. (назив и земља) |  |
-| SK | Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina) |  |
-| SL | Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država) |  |
-| SV | Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land) |  |
-| TR | Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi). |  |
-| BG | Излизането от ........................ подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …, | Uscita dal ..................... soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/<br>direttiva/decisione n. … – 99204 |
-| CS | Výstup ze ............................................. podléhá omezením nebo dávkám podle nařízení/směrnice/<br>rozhodnutí č. … |  |
-| DA | Udpassage fra ........................ undergivet restriktioner eller afgifter i henhold til forordning/direktiv/<br>afgørelse nr. … |  |
-| DE | Ausgang aus ........................ — gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen. |  |
-| EE | ....................... territooriumilt väljumise suhtes kohaldatakse piiranguid ja makse vastavalt määrusele/direktiivile/otsusele nr … |  |
-| EL | Η έξοδος από ......................... υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. … |  |
-| EN | Exit from ............................................... subject to restrictions or charges under Regulation/Directive/Decision No … |  |
-| ES | Salida de ............ sometida a restricciones o imposiciones en virtud del (de la) Reglamento/<br>Directiva/Decisión no … |  |
-| FI | ......... ........ vientiin sovelletaan asetuksen/<br>direktiivin/päätöksen N:o … mukaisia rajoituksia tai maksuja |  |
-| FR | Sortie de ...... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n. … |  |
-| GA | Scoir faoi réir srianta nó muirir faoin Uimhir Rialachán/ Treoir/Cinneadh … |  |
-| HR | Izlaz iz ................................... podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/<br>Odluke br … |  |
-| HU | A kilépés ................ területéről a ................. rendelet/irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esik |  |
-| IS | Útflutningur frá ............................... háð takmörkunum eða gjöldum samkvæmt reglugerð/<br>fyrirmælum/ákvörðun nr. …. |  |
-| IT | Uscita dal ..................... soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/<br>decisione n. … |  |
-| LT | Išvežimui iš ................................. taikomi apribojimai arba mokesčiai, nustatyti Reglamentu/Direktyva/Sprendimu Nr. … |  |
-| LV | Izvešana no ................... , piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/<br>Direktīvu/Lēmumu Nr. … |  |
-| MK | Излез од ............................. предмет на ограничувања или давачки согласно Уредба/Директива/Решение № …. |  |
-| MT | Ħruġ mill-...................................... suġġett għal restrizzjonijiet jew ħlasijiet taħt Regola/<br>Direttiva/Deċiżjoni Nru … |  |
-| NL | Bij uitgang uit de ................................... zijn de beperkingen of heffingen van Verordening/<br>Richtlijn/Besluit nr. … van toepassing. |  |
-| NO | Utførsel fra ............................ underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/<br>vedtak nr. …. |  |
-| PL | Wyprowadzenie z ...................... podlega ograniczeniom lub opłatom zgodnie z rozporządzeniem/<br>dyrektywą/decyzją nr … |  |
-| PT | Saída da .......................................... sujeita a restrições ou a imposições pelo(a) Regulamento/<br>Directiva/Decisão n.° … |  |
-| RO | Ieșire din ..................................... supusă restricțiilor sau impunerilor în temeiul Regulamentului/<br>Directivei/Deciziei nr … |  |
-| RS | Излаз из ......................... подлеже ограничењима или дажбинама на основу Уредбе/Директиве/Одлуке бр … |  |
-| SK | Výstup z ....................................... podlieha obmedzeniam alebo platbám podľa nariadenia/<br>smernice/rozhodnutia č. …. |  |
-| SL | Iznos iz .......................... zavezan omejitvam ali obveznim dajatvam na podlagi Uredbe/Direktive/<br>Odločbe št. … |  |
-| SV | Utförsel från ................... underkastad restriktioner eller avgifter i enlighet med förordning/direktiv/<br>beslut nr … |  |
-| TR | Eşyanın .............. ’dan çıkışı............... . No.lu Tüzük/Direktif/Karar kapsamında kısıtlamalara veya mali yükümlülüklere tabidir |  |
-| BG | Одобрен изпращач | Speditore autorizzato – 99206 |
-| CS | Schválený odesílatel |  |
-| DA | Godkendt afsender |  |
-| DE | Zugelassener Versender |  |
-| EE | Volitatud kaubasaatja |  |
-| EL | Εγκεκριμένος αποστολέας |  |
-| EN | Authorised consignor |  |
-| ES | Expedidor autorizado |  |
-| FI | Valtuutettu lähettäjä |  |
-| FR | Expéditeur agréé |  |
-| GA | Coinsíneoir údaraithe |  |
-| HR | Ovlašteni pošiljatelj |  |
-| HU | Engedélyezett feladó |  |
-| IS | Viðurkenndur sendandi |  |
-| IT | Speditore autorizzato |  |
-| LT | Įgaliotas siuntėjas |  |
-| LV | Atzītais nosūtītājs |  |
-| MK | Овластен испраќач |  |
-| MT | Awtorizzat li jibgħat |  |
-| NL | Toegelaten afzender |  |
-| NO | Autorisert avsender |  |
-| PL | Upoważniony nadawca |  |
-| PT | Expedidor autorizado |  |
-| RO | Expeditor agreat |  |
-| RS | Овлашћени пошиљалац |  |
-| SK | Schválený odosielateľ |  |
-| SL | Pooblaščeni pošiljatelj |  |
-| SV | Godkänd avsändare |  |
-| TR | İzinli Gönderici |  |
-| BG | Освободен от подпис | Dispensa dalla firma – 99207 |
-| CS | Podpis se nevyžaduje |  |
-| DA | Fritaget for underskrift |  |
-| DE | Freistellung von der Unterschriftsleistung |  |
-| EE | Allkirjanõudest loobutud |  |
-| EL | Δεν απαιτείται υπογραφή |  |
-| EN | Signature waived |  |
-| ES | Dispensa de firma |  |
-| FI | Vapautettu allekirjoituksesta |  |
-| FR | Dispense de signature |  |
-| GA | Tharscaoileadh an síniú |  |
-| HR | Oslobođeno potpisa |  |
-| HU | Aláírás alól mentesítve |  |
-| IS | Undanþegið undirskrift |  |
-| IT | Dispensa dalla firma |  |
-| LT | Leista nepasirašyti |  |
-| LV | Derīgs bez paraksta |  |
-| MK | Изземање од потпис |  |
-| MT | Firma mhux meħtieġa |  |
-| NL | Van ondertekening vrijgesteld |  |
-| NO | Fritatt for underskrift |  |
-| PL | Zwolniony ze składania podpisu |  |
-| PT | Dispensada a assinatura |  |
-| RO | Dispensă de semnătură |  |
-| RS | Ослобођено од потписа |  |
-| SK | Upustenie od podpisu |  |
-| SL | Opustitev podpisa |  |
-| SV | Befrielse från underskrift |  |
-| TR | İmzadan Vazgeçme |  |
-| BG | ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕ | Garanzia globale vietata – 99208 |
-| CS | ZÁKAZ SOUBORNÉ JISTOTY |  |
-| DA | FORBUD MOD SAMLET SIKKERHEDSSTILLELSE |  |
-| DE | GESAMTBÜRGSCHAFT UNTERSAGT |  |
-| EE | ÜLDTAGATISE KASUTAMINE KEELATUD |  |
-| EL | ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗ |  |
-| EN | COMPREHENSIVE GUARANTEE PROHIBITED |  |
-| ES | GARANTÍA GLOBAL PROHIBIDA |  |
-| FI | YLEISVAKUUDEN KÄYTTÖ KIELLETTY |  |
-| FR | GARANTIE GLOBALE INTERDITE |  |
-| GA | RATHAÍOCHT CHUIMSITHEACH COISCTHE |  |
-| HR | ZABRANJENO ZAJEDNIČKO JAMSTVO |  |
-| HU | ÖSSZKEZESSÉG TILOS |  |
-| IS | ALLSHERJARTRYGGING BÖNNUÐ |  |
-| IT | GARANZIA GLOBALE VIETATA |  |
-| LT | NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTA |  |
-| LV | VISPĀRĒJS GALVOJUMS AIZLIEGTS |  |
-| MK | ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈА |  |
-| MT | MHUX PERMESSA GARANZIJA KOMPRENSIVA |  |
-| NL | DOORLOPENDE ZEKERHEID VERBODEN |  |
-| NO | FORBUD MOT BRUK AV UNIVERSALGARANTI |  |
-| PL | ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJ |  |
-| PT | GARANTIA GLOBAL PROIBIDA |  |
-| RO | GARANŢIA GLOBALĂ INTERZISĂ |  |
-| RS | ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕ |  |
-| SK | ZÁKAZ CELKOVEJ ZÁRUKY |  |
-| SL | PREPOVEDANO SPLOŠNO ZAVAROVANJE |  |
-| SV | SAMLAD SÄKERHET FÖRBJUDEN |  |
-| TR | KAPSAMLI TEMİNAT YASAKLANMIȘTIR. |  |
-| BG | ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯ | Utilizzazione non limitata – 99209 |
-| CS | NEOMEZENÉ POUŽITÍ |  |
-| DA | UBEGRÆNSET ANVENDELSE |  |
-| DE | UNBESCHRÄNKTE VERWENDUNG |  |
-| EE | PIIRAMATU KASUTAMINE |  |
-| EL | ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗ |  |
-| EN | UNRESTRICTED USE |  |
-| ES | UTILIZACIÓN NO LIMITADA |  |
-| FI | KÄYTTÖÄ EI RAJOITETTU |  |
-| FR | UTILISATION NON LIMITÉE |  |
-| GA | ÚSÁID NEAMHSHRIANTA |  |
-| HR | NEOGRANIČENA UPORABA |  |
-| HU | KORLÁTOZÁS ALÁ NEM ESŐ HASZNÁLAT |  |
-| IS | ÓTAKMÖRKUÐ NOTKUN |  |
-| IT | UTILIZZAZIONE NON LIMITATA |  |
-| LT | NEAPRIBOTAS NAUDOJIMAS |  |
-| LV | NEIEROBEŽOTS IZMANTOJUMS |  |
-| MK | УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕ |  |
-| MT | UŻU MHUX RISTRETT |  |
-| NL | GEBRUIK ONBEPERKT |  |
-| NO | UBEGRENSET BRUK |  |
-| PL | NIEOGRANICZONE KORZYSTANIE |  |
-| PT | UTILIZAÇÃO ILIMITADA |  |
-| RO | UTILIZARE NELIMITATĂ |  |
-| RS | НЕОГРАНИЧЕНА УПОТРЕБА |  |
-| SK | NEOBMEDZENÉ POUŽITIE |  |
-| SL | NEOMEJENA UPORABA |  |
-| SV | OBEGRÄNSAD ANVÄNDNING |  |
-| TR | KISITLANMAMIȘ KULLANIM |  |
-| BG | Издаден впоследствие | Rilasciato a posteriori – 99210 |
-| CS | Vystaveno dodatečně |  |
-| DA | Udstedt efterfølgende |  |
-| DE | Nachträglich ausgestellt |  |
-| EE | Välja antud tagasiulatuvalt |  |
-| EL | Εκδοθέν εκ των υστέρων |  |
-| EN | Issued retrospectively |  |
-| ES | Expedido a posteriori |  |
-| FI | Annettu jälkikäteen |  |
-| FR | Délivré a posteriori |  |
-| GA | Eisithe go haisghníomhach |  |
-| HR | Izdano naknadno |  |
-| HU | Kiadva visszamenőleges hatállyal |  |
-| IS | Útgefið eftir á |  |
-| IT | Rilasciato a posteriori |  |
-| LT | Retrospektyvusis išdavimas |  |
-| LV | Izsniegts retrospektīvi |  |
-| MK | Дополнително издадено |  |
-| MT | Maħruġ b’mod retrospettiv |  |
-| NL | Achteraf afgegeven |  |
-| NO | Utstedt i etterhånd |  |
-| PL | Wystawione retrospektywnie |  |
-| PT | Emitido a posteriori |  |
-| RO | Eliberat ulterior |  |
-| RS | Накнадно издато |  |
-| SK | Vyhotovené dodatočne |  |
-| SL | Izdano naknadno |  |
-| SV | Utfärdat i efterhand |  |
-| TR | Sonradan Düzenlenmiştir |  |
-| BG | Разни | Vari – 99211 |
-| CS | Různí |  |
-| DA | Diverse |  |
-| DE | Verschiedene |  |
-| EE | Erinevad |  |
-| EL | Διάφορα |  |
-| EN | Various |  |
-| ES | Varios |  |
-| FI | Useita |  |
-| FR | Divers |  |
-| GA | Éagsúil |  |
-| HR | Razni |  |
-| HU | Többféle |  |
-| IS | Ýmis |  |
-| IT | Vari |  |
-| LT | Įvairūs |  |
-| LV | Dažādi |  |
-| MK | Различни |  |
-| MT | Diversi |  |
-| NL | Diversen |  |
-| NO | Diverse |  |
-| PL | Różne |  |
-| PT | Diversos |  |
-| RO | Diverse |  |
-| RS | Разно |  |
-| SK | Rôzne |  |
-| SL | Razno |  |
-| SV | Flera |  |
-| TR | Çeșitli |  |
-| BG | Насипно | Alla rinfusa – 99212 |
-| CS | Volně loženo |  |
-| DA | Bulk |  |
-| DE | Lose |  |
-| EE | Pakendamata |  |
-| EL | Χύμα |  |
-| EN | Bulk |  |
-| ES | A granel |  |
-| FI | Irtotavaraa |  |
-| FR | Vrac |  |
-| GA | Bulc |  |
-| HR | Rasuto |  |
-| HU | Ömlesztett |  |
-| IS | Vara í lausu |  |
-| IT | Alla rinfusa |  |
-| LT | Nesupakuota |  |
-| LV | Berams |  |
-| MK | Рефус |  |
-| MT | Bil-kwantitá |  |
-| NL | Los gestort |  |
-| NO | Bulk |  |
-| PL | Luzem |  |
-| PT | A granel |  |
-| RO | Vrac |  |
-| RS | Расуто |  |
-| SK | Voľne ložené |  |
-| SL | Razsuto |  |
-| SV | Bulk |  |
-| TR | Dökme |  |
-| BG | Изпращач | Speditore – 99213 |
-| CS | Odesílatel |  |
-| DA | Afsender |  |
-| DE | Versender |  |
-| EE | Saatja |  |
-| EL | Αποστολέας |  |
-| EN | Consignor |  |
-| ES | Expedidor |  |
-| FI | Lähettäjä |  |
-| FR | Expéditeur |  |
-| GA | Coinsíneoir |  |
-| HR | Pošiljatelj |  |
-| HU | Feladó |  |
-| IS | Sendandi |  |
-| IT | Speditore |  |
-| LT | Siuntėjas |  |
-| LV | Nosūtītājs |  |
-| MK | Испраќач |  |
-| MT | Min jikkonsenja |  |
-| NL | Afzender |  |
-| NO | Avsender |  |
-| PL | Nadawca |  |
-| PT | Expedidor |  |
-| RO | Expeditor |  |
-| RS | Пошиљалац |  |
-| SK | Odosielateľ |  |
-| SL | Pošiljatelj |  |
-| SV | Avsändare |  |
-| TR | Gönderici |  |
+| Versione linguistica | Descrizione |
+|---|---|
+| BG опаковка NCS obal NDA N-emballagerDE N-UmschließungenEE N-pakendamineEL Συσκευασία NEN N packagingES envases NFI N-pakkausFR emballages NGA N - pacáistíochtHR N pakiranjeHU N csomagolásIS N umbúðirIT imballaggi NLT N pakuotéLV N iepakojumsMK N пакувањеMT ippakkjar NNL N-verpakkingenNO N-emballasjePL opakowania NPT embalagens NRO ambalaj NRS N паковањеSI N embalažaSK N - obalSV N förpackningTR N KaplarUA N паковання | Imballaggi N – 98200 |
+| BG Ограничена валидностCS Omezená platnostDA Begrænset gyldighedDE Beschränkte GeltungEE Piiratud kehtivusEL Περιορισμένη ισχύςEN Limited validityES Validez limitadaFI Voimassa rajoitetustiFR Validité limitéeGA Bailíocht theorantaHR Ograničena valjanostHU Korlátozott érvényűIS Takmarkað gildissviðIT Validità limitataLT Galiojimas apribotasLV Ierobežots derīgumsMK Ограничено важењеMT Validità limitataNL Beperkte geldigheidNO Begrenset gyldighetPL Ograniczona ważnośćPT Validade limitadaRO Validitate limitatăRS Ограничена важностSK Obmedzená platnosťSL Omejena veljavnostSV Begränsad giltighetTR Sınırlı GeçerliUA Дія обмежена | Validità limitata – 99200 |
+| BG ОсвободеноCS OsvobozeníDA FritagetDE BefreiungEE LoobutudEL ΑπαλλαγήEN WaiverES DispensaFI VapautettuFR DispenseGA TarscaoileadhHR OslobođenoHU MentességIS UndanþegiðIT DispensaLT Leista neplombuotiLV Derīgs bez zīmogaMK ИзземањеMT TneħħijaNL VrijstellingNO FritakPL ZwolnieniePT DispensaRO DerogareaRS ОслобођењеSK UpustenieSL OpustitevSV BefrielseTR VazgeçmeUA Звільнення | Dispensa – 99201 |
+| BG Алтернативно доказателствоCS Alternativní důkazDA Alternativt bevisDE AlternativnachweisEE Alternatiivsed tõendidEL Εναλλακτική απόδειξηEN Alternative proofES Prueba alternativaFI Vaihtoehtoinen todisteFR Preuve alternativeGA Cruthúnas malartachHR Alternativni dokazHU Alternatív igazolásIS Önnur sönnunIT Prova alternativaLT Alternatyvusis įrodymasLV Alternatīvs pierādījumsMK Алтернативен доказMT Prova alternattivaNL Alternatief bewijsNO Alternativt bevisPL Alternatywny dowódPT Prova alternativaRO Probă alternativăRS Алтернативни доказSK Alternatívny dôkazSL Alternativno dokaziloSV Alternativt bevisTR Alternatif KanıtUA Альтернативне підтвердження | Prova alternativa – 99202 |
+| BG Различия: митническо учреждение, където стоките са представени…………….. .................. (наименование и страна)CS Nesrovnalosti: úřad, kterému bylo zboží předloženo ..................... (název a země)DA Forskelle: det sted, hvor varerne blev frembudt ............................. (navn og land)DE Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ......... ……(Name und Land)EE Erinevused: asutus, kuhu kaup esitati ……............................................. (nimi ja riik)EL Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ........ (Όνομα και χώρα)EN Differences: office where goods were presented .......................... (name and country)ES Diferencias: mercancías presentadas en la oficina ..................... (nombre y país)FI Muutos: toimipaikka, jossa tavarat esitetty ................................... (nimi ja maa)FR Différences: marchandises présentées au bureau ........................... (nom et pays)GA Difríochtaí: oifig inár cuireadh na hearraí i láthair …...... (ainm agus tír)HR Razlike: Carinarnica kojoj je roba podnesena ............................. (naziv i zemlja)HU Eltérések: hivatal, ahol az áruk bemutatása megtörtént .............. (név és ország)IS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e Paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Differenze: ufficio al quale sono state presentate le merci … (nome e Paese) – 99203 |
+| BG Излизането от ........................ подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …,CS Výstup ze ............................................. podléhá omezením nebo dávkám podle nařízení/směrnice/rozhodnutí č. …DA Udpassage fra ........................ undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. …DE Ausgang aus ........................ – gemäß Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.EE ....................... territooriumilt väljumise suhtes kohaldatakse piiranguid ja makse vastavalt määrusele/direktiivile/otsusele nr …EL Η έξοδος από ......................... υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. …EN Exit from ............................................... subject to restrictions or charges under Regulation/Directive/Decision No …ES Salida de ............ sometida a restricciones o imposiciones en virtud del (de la) Reglamento/Directiva/Decisión no …FI ......... ........ vientiin sovelletaan asetuksen/direktiivin/päätöksen N:o … mukaisia rajoituksia tai maksujaFR Sortie de ...... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> …GA Scoir faoi réir srianta nó muirir faoin Uimhir Rialachán/ Treoir/Cinneadh …HR Izlaz iz ................................... podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br …HU A kilépés ................ területéről a ................. rendelet/irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esikIS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e Paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Uscita da …soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. … – 99204 |
+| BG Одобрен изпращачCS Schválený odesílatelDA Godkendt afsenderDE Zugelassener VersenderEE Volitatud kaubasaatjaEL Εγκεκριμένος αποστολέαςEN Authorised consignorES Expedidor autorizadoFI Valtuutettu lähettäjäFR Expéditeur agrééGA Coinsíneoir údaraitheHR Ovlašteni pošiljateljHU Engedélyezett feladóIS Viðurkenndur sendandiIT Speditore autorizzatoLT Įgaliotas gavėjasLV Atzītais nosūtītājsMK Овластен испраќачMT Awtorizzat li jibgħatNL Toegelaten afzenderNO Autorisert avsenderPL Upoważniony nadawcaPT Expedidor autorizadoRO Expeditor agreatRS Овлашћени пошиљалацSK Schválený odosielateľSL Pooblaščeni pošiljateljSV Godkänd avsändareTR İzinli GöndericiUA Авторизований вантажовідправник | Speditore autorizzato – 99206 |
+| BG Освободен от подписCS Podpis se nevyžadujeDA Fritaget for underskriftDE Freistellung von der UnterschriftsleistungEE Allkirjanõudest loobutudEL Δεν απαιτείται υπογραφήEN Signature waivedES Dispensa de firmaFI Vapautettu allekirjoituksestaFR Dispense de signatureGA Tharscaoileadh an síniúHR Oslobođeno potpisaHU Aláírás alól mentesítveIS Undanþegið undirskriftIT Dispensa dalla firmaLT Leista nepasirašytiLV Derīgs bez parakstaMK Изземање од потписMT Firma mhux meħtieġaNL Van ondertekening vrijgesteldNO Fritatt for underskriftPL Zwolniony ze składania podpisuPT Dispensada a assinaturaRO Dispensă de semnăturăRS Ослобођено од потписаSK Upustenie od podpisuSL Opustitev podpisaSV Befrielse från underskriftTR İmzadan VazgeçmeUA Звільнено від підпису | Dispensa dalla firma – 99207 |
+| BG ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕCS ZÁKAZ SOUBORNÉ JISTOTYDA FORBUD MOD SAMLET SIKKERHEDSSTILLELSEDE GESAMTSICHERHEIT UNTERSAGTEE ÜLDTAGATISE KASUTAMINE KEELATUDEL ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗEN COMPREHENSIVE GUARANTEE PROHIBITEDES GARANTÍA GLOBAL PROHIBIDAFI YLEISVAKUUDEN KÄYTTÖ KIELLETTYFR GARANTIE GLOBALE INTERDITEGA RATHAÍOCHT CHUIMSITHEACH COISCTHEHR ZABRANJENO ZAJEDNIČKO JAMSTVOHU ÖSSZKEZESSÉG TILOSIS ALLSHERJARTRYGGING BÖNNUÐIT GARANZIA GLOBALE VIETATALT NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTALV VISPĀRĒJS GALVOJUMS AIZLIEGTSMK ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈАMT MHUX PERMESSA GARANZIJA KOMPRENSIVANL DOORLOPENDE ZEKERHEID VERBODENNO FORBUD MOT BRUK AV UNIVERSALGARANTIPL ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJPT GARANTIA GLOBAL PROIBIDARO GARANŢIA GLOBALĂ INTERZISĂRS ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕSK ZÁKAZ CELKOVEJ ZÁRUKYSL PREPOVEDANO SPLOŠNO ZAVAROVANJESV SAMLAD SÄKERHET FÖRBJUDENTR KAPSAMLI TEMİNAT YASAKLANMIȘTIRUA ЗАГАЛЬНА ГАРАНТІЯ ЗАБОРОНЕНА | GARANZIA GLOBALE VIETATA – 99208 |
+| BG ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯCS NEOMEZENÉ POUŽITÍDA UBEGRÆNSET ANVENDELSEDE UNBESCHRÄNKTE VERWENDUNGEE PIIRAMATU KASUTAMINEEL ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗEN UNRESTRICTED USEES UTILIZACIÓN NO LIMITADAFI KÄYTTÖÄ EI RAJOITETTUFR UTILISATION NON LIMITÉEGA ÚSÁID NEAMHSHRIANTAHR NEOGRANIČENA UPORABAHU KORLÁTOZÁS ALÁ NEM ESŐ HASZNÁLATIS ÓTAKMÖRKUÐ NOTKUNIT UTILIZZAZIONE NON LIMITATALT NEAPRIBOTAS NAUDOJIMASLV NEIEROBEŽOTS IZMANTOJUMSMK УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕMT UŻU MHUX RISTRETTNL GEBRUIK ONBEPERKTNO UBEGRENSET BRUKPL NIEOGRANICZONE KORZYSTANIEPT UTILIZAÇÃO ILIMITADARO UTILIZARE NELIMITATĂRS НЕОГРАНИЧЕНА УПОТРЕБАSK NEOBMEDZENÉ POUŽITIESL NEOMEJENA UPORABASV OBEGRÄNSAD ANVÄNDNINGTR KISITLANMAMIȘ KULLANIMUA ВИКОРИСТАННЯ БЕЗ ОБМЕЖЕНЬ | UTILIZZAZIONE NON LIMITATA – 99209 |
+| BG Издаден впоследствиеCS Vystaveno dodatečněDA Udstedt efterfølgendeDE Nachträglich ausgestelltEE Välja antud tagasiulatuvaltEL Εκδοθέν εκ των υστέρωνEN Issued retroactivelyES Expedido a posterioriFI Annettu jälkikäteenFR Délivré a posterioriGA Eisithe go haisghníomhachHR Izdano naknadnoHU Kiadva visszamenőleges hatállyalIS Útgefið eftir áIT Rilasciato a posterioriLT Retrospektyvusis išdavimasLV Izsniegts retrospektīviMK Дополнително издаденоMT Maħruġ b’mod retrospettivNL Achteraf afgegevenNO Utstedt i etterhåndPL Wystawione retrospektywniePT Emitido a posterioriRO Eliberat ulteriorRS Накнадно издатоSK Vyhotovené dodatočneSL Izdano naknadnoSV Utfärdat i efterhandTR Sonradan DüzenlenmiştirUA Видано згодом | Rilasciato a posteriori – 99210 |
+| BG РазниCS RůzníDA DiverseDE VerschiedeneEE ErinevadEL ΔιάφοραEN VariousES VariosFI UseitaFR DiversGA ÉagsúilHR RazniHU TöbbféleIS ÝmisIT VariLT ĮvairūsLV DažādiMK РазличниMT DiversiNL DiversenNO DiversePL RóżnePT DiversosRO DiverseRS РазноSK RôzneSL RaznoSV FleraTR ÇeșitliUA Різне | Vari – 99211 |
+| BG НасипноCS Volně loženoDA BulkDE LoseEE PakendamataEL ΧύμαEN BulkES A granelFI IrtotavaraaFR VracGA BulcHR RasutoHU ÖmlesztettIS Vara í lausuIT Alla rinfusaLT NesupakuotaLV BeramsMK РефусMT Bil-kwantitáNL Los gestortNO BulkPL LuzemPT A granelRO VracRS РасутоSK Voľne loženéSL RazsutoSV BulkTR DökmeUA Навалювальний вантаж | Alla rinfusa – 99212 |
+| BG ИзпращачCS OdesílatelDA AfsenderDE VersenderEE SaatjaEL ΑποστολέαςEN ConsignorES ExpedidorFI LähettäjäFR ExpéditeurGA CoinsíneoirHR PošiljateljHU FeladóIS SendandiIT SpeditoreLT SiuntėjasLV NosūtītājsMK ИспраќачMT Min jikkonsenjaNL AfzenderNO AvsenderPL NadawcaPT ExpedidorRO ExpeditorRS ПошиљалацSK OdosielateľSL PošiljateljSV AvsändareTR GöndericiUA Вантажовідправник | Speditore – 99213 |
 
 Allegato A3 bis dell’appendice III bis
 
 # Documento di accompagnamento transito
 
-Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).»
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 o a ogni successivo aggiornamento di detta decisione.
 
 Modello di documento di accompagnamento transito
 
@@ -7584,84 +7272,82 @@ Modello di documento di accompagnamento transito
 
 Allegato A4 bis dell’appendice III bis
 
-# Note e elementi di informazione (dati) del documento di accompagnamento transito
+# Note e elementi d’informazione (dati) del documento di accompagnamento transito
 
-Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 o a ogni successivo aggiornamento di tali decisioni.
 
-L’acronimo «BCP» (*Business continuity plan* – «piano di continuità operativa») utilizzato in questo allegato riguarda situazioni in cui si applica la procedura di continuità operativa di cui all’articolo 26 dell’appendice I.
+L’acronimo «BCP» («Business continuity plan» – «piano di continuità operativa») utilizzato in questo allegato riguarda la procedura di continuità operativa di cui all’articolo 26 dell’appendice I.
 
-La carta da utilizzare per il documento d’accompagnamento transito può essere di colore verde.
+Il documento di accompagnamento transito può essere stampato su carta semplice.
 
-Il documento di accompagnamento transito è stampato sulla base dei dati ricavati dalla dichiarazione di transito, eventualmente rettificata dal titolare del regime di transito e/o verificata dall’ufficio doganale di partenza, completati come segue:
+Il documento di accompagnamento transito viene prodotto sulla base dei dati forniti dalla dichiarazione di transito, eventualmente rettificata dal titolare del regime di transito o verificata dall’ufficio doganale di partenza, completati come segue:
 
 ## 1. Casella MRN
 
-L’MRN deve essere stampato sulla prima pagina e su tutti gli elenchi di articoli, fatta eccezione per i casi in cui questi formulari sono utilizzati nel contesto del BCP, nel qual caso non viene assegnato un MRN.
+L’MRN deve essere indicato sulla prima pagina e su tutti gli elenchi di articoli, fatta eccezione per i casi in cui questi formulari sono utilizzati nel contesto del BCP, nel qual caso non viene assegnato un MRN.
 
-L’MRN viene stampato anche sotto forma di codice a barre utilizzando il «codice 128» standard, set di caratteri «B».
+L’MRN viene prodotto anche sotto forma di codice a barre utilizzando il «codice 128» standard, set di caratteri «B».
 
-## 2. Casella formulari (1/4)
+## 2. Casella formulari
 
-- – prima suddivisione: numero d’ordine del foglio stampato,
-- – seconda suddivisione: numero totale di fogli stampati (compresi gli elenchi degli articoli),
-- – non deve essere usata in presenza di un solo articolo.
+- – Prima suddivisione: numero d’ordine del foglio stampato
+- – Seconda suddivisione: numero totale di fogli stampati (compresi gli elenchi degli articoli)
 
-## 3. Nello spazio sotto la casella Numero di riferimento/UCR (2/4)
+## 3. Casella sicurezza (11 07)
 
-Nome e indirizzo dell’ufficio doganale al quale trasmettere la copia del documento di accompagnamento transito qualora sia utilizzato il BCP.
+Se il documento non contiene informazioni di sicurezza, la casella viene lasciata vuota.
 
-## 4. Casella Ufficio di partenza (C)
+## 4. Casella totale articoli
 
-- – nome dell’ufficio doganale di partenza,
-- – numero di riferimento dell’ufficio doganale di partenza,
-- – data di accettazione della dichiarazione di transito,
-- – nome e numero di autorizzazione dello speditore autorizzato (se del caso).
+La somma di tutti gli articoli contenuti in una dichiarazione.
 
-## 5. Casella Controllo dell’ufficio di partenza (D)
+## 5. Casella totale dei colli
 
-- – risultati del controllo,
-- – sigilli apposti o indicazione «– –» che identifica la «Dispensa – 99201»,
-- – eventualmente, la dicitura «itinerario vincolante».
+La somma di tutti i colli contenuti in una dichiarazione.
 
-Il documento di accompagnamento transito non può essere oggetto di alcuna modifica, aggiunta o soppressione, salvo indicazione contraria contenuta nella convenzione.
+## 6. Casella «BCP – Esemplare di rinvio da inviare all’ufficio doganale»
 
-## 6. Formalità in caso di incidenti durante la circolazione delle merci
+Nome, indirizzo e numero di identificazione dell’ufficio doganale al quale trasmettere la copia del documento di accompagnamento transito qualora sia utilizzato il BCP.
 
-La seguente procedura è applicabile fino a quando il sistema NCTS consente alle autorità doganali di registrare tale informazione direttamente nel sistema.
+## 7. Casella garanzia non valida
 
-Tra il momento in cui le merci lasciano l’ufficio doganale di partenza e quello in cui arrivano all’ufficio doganale di destinazione può essere necessario aggiungere alcune menzioni sul documento di accompagnamento transito che accompagna le merci. Tali menzioni riguardano l’operazione di trasporto e sono annotate dal trasportatore responsabile del mezzo di trasporto su cui le merci sono caricate, man mano che si svolgono le operazioni. Le menzioni possono essere annotate a mano in modo leggibile; in tal caso, l’esemplare deve essere compilato a penna e in stampatello.
+In caso di ricorso al BCP, si indicano i codici Paese dei Paesi ove non è possibile utilizzare la garanzia fornita.
 
-Il trasportatore può procedere al trasbordo soltanto dopo aver ottenuto l’autorizzazione delle autorità doganali del paese in cui deve avvenire il trasbordo.
+## 8. Incidenti durante il trasporto (BCP)
 
-Se ritengono che l’operazione di transito comune possa proseguire normalmente, tali autorità, dopo aver adottato le misure eventualmente necessarie, vistano il documento di accompagnamento transito.
+Questa sezione è utilizzata quando si ricorre al BCP e si sono verificati incidenti durante un trasporto.
 
-Le autorità doganali dell’ufficio doganale di transito o dell’ufficio doganale di destinazione, secondo il caso, sono tenute a inserire nel sistema i dati aggiunti sul documento di accompagnamento transito. I dati possono essere inseriti anche dal destinatario autorizzato.
+Tra il momento in cui le merci lasciano l’ufficio doganale di partenza e quello in cui arrivano all’ufficio di destinazione può essere necessario aggiungere alcune menzioni sul documento di accompagnamento transito che accompagna le merci. Tali menzioni riguardano l’operazione di trasporto e devono essere annotate dal trasportatore responsabile del mezzo di trasporto su cui le merci sono caricate, man mano che si svolgono le operazioni. Le menzioni possono essere annotate a mano in modo leggibile; in tal caso, l’esemplare deve essere compilato a penna e in stampatello.
 
-Tali menzioni si riferiscono alle caselle e alle attività seguenti:
+Si rammenta ai trasportatori che le merci possono essere trasbordate unicamente con l’autorizzazione delle autorità doganali del Paese nel cui territorio è effettuato il trasbordo, fatte salve le eccezioni previste/definite all’articolo 44 dell’appendice I.
 
-- – Trasbordo: utilizzare la casella 7/1.
+Se le merci sono trasportate con unità di trasporto intermodale, quali ad esempio container, casse mobili e semirimorchi, il titolare del regime di transito non è tenuto a fornire queste informazioni se la situazione logistica relativa al punto di partenza non permette di fornire l’identità e la nazionalità del mezzo di trasporto al momento in cui le merci sono svincolate per il transito. Le unità di trasporto intermodale recano numeri di identificazione unici, indicati nel dato 19 07 063 000 (Numero di identificazione del container), senza manipolazione delle merci stesse durante il cambiamento modale.
 
-Casella Trasbordo (7/1)
+Se ritengono che l’operazione di transito unionale possa proseguire normalmente, le autorità doganali, dopo aver adottato le misure eventualmente necessarie, vistano il documento di accompagnamento transito.
 
-Le prime tre righe della casella sono compilate dal trasportatore quando, durante l’operazione considerata, le merci vengono trasbordate da un mezzo di trasporto a un altro o da un contenitore a un altro.
+Tali menzioni si riferiscono alle caselle seguenti:
 
-Tuttavia, nel caso di merci collocate in contenitori destinati a essere trasportati mediante veicoli stradali, le autorità doganali possono autorizzare il titolare del regime di transito a non compilare la casella 7/7-7/8 qualora la situazione logistica al punto di partenza impedisca di fornire l’identità e la nazionalità del mezzo di trasporto all’atto della compilazione della dichiarazione di transito e qualora esse siano in grado di garantire che le informazioni relative a tali mezzi di trasporto saranno inserite successivamente nella casella 7/1.
+Casella ufficio doganale di registrazione dell’incidente:
 
-- – Altri incidenti: utilizzare la casella 7/19.
+Numero di riferimento dell’ufficio doganale dove è registrato l’incidente.
 
-Casella Altri incidenti durante il trasporto (7/19)
+Casella codice incidente:
 
-La casella va compilata conformemente agli obblighi esistenti in materia di transito.
+Indicare la natura dell’incidente verificatosi ai sensi dell’articolo 44, paragrafo 1, dell’appendice I.
 
-Inoltre, se le merci sono caricate su un semirimorchio e durante il trasporto viene cambiata solo la motrice (senza che vi siano manipolazioni o trasbordi di merci), vanno indicati in questa casella il numero di immatricolazione e la nazionalità della nuova motrice. In tal caso, il visto delle autorità doganali non è necessario.
+## 9. Casella Ufficio doganale di partenza (17 03)
+
+In questa casella si indicano se del caso anche il nome e il numero di autorizzazione dello speditore autorizzato.
+
+Il documento d’accompagnamento transito non può essere oggetto di alcuna modifica, aggiunta o soppressione, salvo indicazione contraria contenuta nel presente regolamento.
 
 Allegato A5 bis dell’appendice III bis
 
 # Elenco degli articoli
 
-Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).»
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879.
 
-Modello di elenco degli articoli
+Modello di elenco di articoli
 
 [Bild]
 
@@ -7669,23 +7355,23 @@ Allegato A6 bis dell’appendice III bis
 
 # Note e elementi informativi (dati) dell’elenco degli articoli
 
-Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 o a ogni successivo aggiornamento.
 
-L’acronimo «BCP» (*Business continuity plan* – «piano di continuità operativa») utilizzato in questo allegato riguarda situazioni in cui si applica la procedura di continuità operativa di cui all’articolo 26 dell’appendice I.
+L’acronimo «BCP» («Business continuity plan» – «piano di continuità operativa») utilizzato in questo allegato riguarda situazioni in cui si applica la procedura di continuità operativa di cui all’articolo 26 dell’appendice I.
 
-Le caselle dell’elenco degli articoli possono essere ingrandite in senso verticale. Oltre alle disposizioni delle note esplicative degli allegati A1 *bis* e B6 *bis*, i dati devono essere stampati come segue, se del caso utilizzando codici:
+Le caselle dell’elenco degli articoli possono essere ingrandite in senso verticale. Oltre alle disposizioni delle note esplicative degli allegati A1 bis e B6 bis, gli elementi devono essere stampati come segue, se del caso utilizzando codici:
 
-1. Casella MRN – quale definita nell’allegato A3 *bis*. L’MRN deve essere stampato sulla prima pagina e su tutti gli elenchi di articoli, fatta eccezione per i casi in cui questi formulari sono utilizzati nel contesto del BCP, nel qual caso non viene assegnato un MRN.
+Le caselle dell’elenco degli articoli possono essere ingrandite in senso verticale. Oltre alle disposizioni delle note esplicative dell’allegato A1 bis, gli elementi devono essere stampati come segue, se del caso utilizzando codici:
+
+1. Casella MRN — quale definita nell’allegato A3 bis. L’MRN deve essere stampato sulla prima pagina e su tutti gli elenchi di articoli, fatta eccezione per i casi in cui questi formulari sono utilizzati nel contesto del BCP, nel qual caso non viene assegnato un MRN.
 
 2. Nelle varie caselle, a livello di ciascun articolo, devono essere stampati i seguenti dati:
 
-- a) Casella Tipo di dichiarazione (1/3) – se la posizione di tutte le merci comprese nella dichiarazione è la stessa, questa casella non è utilizzata; in caso di spedizione mista viene stampata la posizione effettiva delle merci, T1, T2 o T2F.
-- b)
-  Casella formulari (1/4):
-  - – prima suddivisione: numero d’ordine del foglio stampato,
-  - – seconda suddivisione: numero totale di fogli stampati
-- c) Casella articolo (1/6) – numero d’ordine dell’articolo corrente;
-- d) Casella Codice metodo pagamento spese di trasporto(4/2) – inserire il codice del metodo di pagamento delle spese di trasporto.
+- a Casella tipo (11 01) – Da utilizzarsi solo in caso di spedizioni miste. Indicare la posizione effettiva delle merci (T1, T2 o T2F).
+- b.
+  Casella formulari:
+  - – Prima suddivisione: numero d’ordine del foglio stampato.
+  - – Seconda suddivisione numero totale di fogli stampati (elenchi degli articoli).
 
 Allegato B2 bis dell’appendice III
 
@@ -7693,7 +7379,7 @@ bis
 
 # Requisiti comuni in materia di dati per T2L/T2LF come prova della posizione doganale di merci unionali
 
-Il presente allegato si applica a decorrere dalla data di introduzione del sistema relativo alla prova della posizione unionale delle merci di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+Il presente allegato si applica a decorrere dalla data di introduzione del sistema relativo alla prova della posizione unionale delle merci di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
 
 ## Titolo I: Generalità
 
@@ -7958,7 +7644,7 @@ bis
 
 # Formato e codici dei requisiti comuni in materia di dati per T2L/T2LF come prova della posizione doganale di merci unionali
 
-Il presente allegato si applica a decorrere dalla data di introduzione del sistema relativo alla prova della posizione unionale delle merci di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+Il presente allegato si applica a decorrere dalla data di introduzione del sistema relativo alla prova della posizione unionale delle merci di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
 
 ## Titolo I: Generalità
 
@@ -7994,7 +7680,7 @@ Esempi di lunghezze e formati del campo:
 
 7. La cardinalità a livello di articolo nella tabella di cui al titolo II del presente allegato indica il numero di volte in cui il dato può essere ripetuto in relazione all’articolo nella prova della posizione doganale di merci unionali in questione.
 
-# Titolo II: Formati e cardinalità dei requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
+## Titolo II: Formati e cardinalità dei requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
 
 | Numero d’ordine del dato | Denominazione del dato | Formato del dato (tipo/lunghezza) | Elenco dei codici nel titolo III (S/N) | Cardinalità a livello di intestazione | Cardinalità a livello di articolo | Note |
 |---|---|---|---|---|---|---|
@@ -8133,7 +7819,7 @@ Allegato B5 bis dell’appendice III bis
 
 # Nota esplicativa sull’uso della distinta di carico
 
-Salvo se diversamente specificato, il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+Salvo se diversamente specificato, il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2023/2879 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
 
 ## Titolo I: Generalità
 
@@ -8799,6 +8485,8 @@ Campo d’applicazione il 25 febbraio 2021
 [^63]: [RU 1978 235]
 [^64]: [RU 1986 2035], [RU 1986 2042], [RU 1986 2028]
 [^65]: Regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati e che abroga la direttiva 95/46/CE (regolamento generale sulla protezione dei dati) (GU L 119 del 4.5.2016, pag. 1).
-[^66]: RS 0.748.0
-[^67]: Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
-[^68]: Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
+[^66]: Decisione di esecuzione (UE) 2023/2879 della Commissione, del 15 dicembre 2023, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L, 2023/2879, 22.12.2023, ELI: http://data .europa.eu/eli/dec_impl/2023/2879/oj ).
+[^67]: RS 0.748.0
+[^68]: Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
+[^69]: Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
+[^70]: Decisione di esecuzione (UE) 2023/2879 della Commissione, del 15 dicembre 2023, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L, 2023/2879, 22.12.2023, ELI: http://data .europa.eu/eli/dec_impl/2023/2879/oj ).
