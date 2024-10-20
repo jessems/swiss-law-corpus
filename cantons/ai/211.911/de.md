@@ -1,170 +1,46 @@
 ---
 jurisdiction: "AI"
 number: "211.911"
-title: "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht"
+title: "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA)"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/5983/de"
+version: "2024-10-21"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.911/versions/2405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1569"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 211.911
 
-Grossratsbeschluss betreffend Beitritt zur
-Interkantonalen Vereinbarung über die
-Ostschweizer BVG- und Stiftungsaufsicht
-vom 26. Februar 2007 (Stand 1. Dezember 2014)
-Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 27 Abs. 3 der Kantonsverfassung vom 24. Wintermonat
-1872, *
-beschliesst:
-Art. 1
-Der Kanton Appenzell I.Rh. tritt im Bereich der BVG-Aufsicht der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht
-vom 26. September 2005 bei.
-1
+Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA)
 
-Die Aufsicht über die klassischen Stiftungen gemäss Art. 80 ff. des Schweizerischen Zivilgesetzbuches verbleibt beim Volkswirtschaftsdepartement des
-Kantons Appenzell I.Rh.
-2
+vom 21.10.2024 (Stand 21.10.2024)
 
-Art. 2
-1
+###### Art. 1
 
-Der Vollzug dieser Vereinbarung obliegt der Standeskommission.
+<sup>1</sup> Der Kanton Appenzell I.Rh. tritt im Bereich der BVG-Aufsicht der Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA) vom 22. Mai 2024 bei.
 
-Bei geringfügigen Änderungen der Vereinbarung hat die Standeskommission den Beitrittsbeschluss nicht durch den Grossen Rat erneut überprüfen zu
-lassen.
-2
+<sup>2</sup> Die Aufsicht über die klassischen Stiftungen gemäss Art. 80 ff. des Schweizerischen Zivilgesetzbuches verbleibt beim Volkswirtschaftsdepartement des Kantons Appenzell I.Rh.
 
-Art. 3
-1
+###### Art. 2
 
-Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
+<sup>1</sup> Der Vollzug dieser Vereinbarung obliegt der Standeskommission.
 
-2
+<sup>2</sup> Bei geringfügigen Änderungen der Vereinbarung hat die Standeskommission den Beitrittsbeschluss nicht durch den Grossen Rat erneut überprüfen zu lassen.
 
-…*
+###### Art. 3
 
-3
+<sup>1</sup> Dieser Beschluss tritt mit der Annahme durch den Grossen Rat in Kraft.
 
-…*
+cGS 2025-38
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+# Änderungstabelle – Nach Beschluss
 
-211.911
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 21.10.2024 | 21.10.2024 | Erlass | Erstfassung | 2025-38 |
 
-Kanton Appenzell Innerrhoden
+# Änderungstabelle – Nach Artikel
 
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-26.02.2007
-
-26.02.2007
-
-Erlass
-
-Erstfassung
-
--
-
-11.03.2014
-
-11.03.2014
-
-Art. 3 Abs. 2
-
-aufgehoben
-
--
-
-11.03.2014
-
-11.03.2014
-
-Art. 3 Abs. 3
-
-aufgehoben
-
--
-
-01.12.2014
-
-01.12.2014
-
-Ingress
-
-geändert
-
--
-
-2
-
-211.911
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-26.02.2007
-
-26.02.2007
-
-Erstfassung
-
--
-
-Ingress
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 3 Abs. 2
-
-11.03.2014
-
-11.03.2014
-
-aufgehoben
-
--
-
-Art. 3 Abs. 3
-
-11.03.2014
-
-11.03.2014
-
-aufgehoben
-
--
-
-3
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 21.10.2024 | 21.10.2024 | Erstfassung | 2025-38 |
