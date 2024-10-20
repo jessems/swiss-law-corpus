@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/849"
 title: "Convenzione del 5 ottobre 1973 sul brevetto europeo, riveduta a Monaco il 29 novembre 2000 (CBE 2000)"
 short: "CBE 2000"
 lang: "it"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20130503/it/xml/fedlex-data-admin-ch-eli-cc-2007-849-20130503-it-xml-2.xml"
+version: "2024-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20241021/it/xml/fedlex-data-admin-ch-eli-cc-2007-849-20241021-it-xml-4.xml"
 format: "akn"
 ---
 
 0.232.142.2
 
-RU **1977** 1711; FF **1976**II 1
+<sup></sup>RU **1977** 1711; FF **1976**II 1
 
 Traduzione
 
@@ -20,23 +20,11 @@ Convenzione sul brevetto europeo, <br>riveduta a Monaco il 29 novembre 2000
 
 (CBE 2000)
 
-Conclusa a Monaco il 5 ottobre 1973
+Conclusa a Monaco il 5 ottobre 1973<br>Approvata dall’Assemblea federale il 29 novembre 1976[^1]<br>Strumento di ratifica depositato dalla Svizzera il 20 aprile 1977<br>Entrata in vigore per la Svizzera il 7 ottobre 1977
 
-Approvata dall’Assemblea federale il 29 novembre 1976[^1]
+Riveduta a Monaco il 29 novembre 2000[^2]<br>Approvata dall’Assemblea federale il 16 dicembre 2005[^3]<br>Strumento di ratifica depositato dalla Svizzera il 12 giugno 2006<br>Entrata in vigore per la Svizzera il 13 dicembre 2007
 
-Strumento di ratifica depositato dalla Svizzera il 20 aprile 1977
-
-Entrata in vigore per la Svizzera il 7 ottobre 1977
-
-Riveduta a Monaco il 29 novembre 2000[^2]
-
-Approvata dall’Assemblea federale il 16 dicembre 2005[^3]
-
-Strumento di ratifica depositato dalla Svizzera il 12 giugno 2006
-
-Entrata in vigore per la Svizzera il 13 dicembre 2007
-
-(Stato 3 maggio 2013)
+(Stato 21 ottobre 2024)
 
 # Parte prima Disposizioni generali e istituzionali
 
@@ -623,7 +611,9 @@ L’inventore ha il diritto, nei riguardi del titolare della domanda di brevetto
 
 <sup>(1)</sup> La durata del brevetto europeo è di venti anni a decorrere dalla data di deposito della domanda.
 
-<sup>(2)</sup> Il paragrafo 1 non pregiudica il diritto di uno Stato contraente di prorogare la durata di un brevetto europeo o di concedergli corrispondente protezione alla stessa stregua di quella dei brevetti nazionali allo scadere di detto termine,
+<sup>(2)</sup>
+
+Il paragrafo 1 non pregiudica il diritto di uno Stato contraente di prorogare la durata di un brevetto europeo o di concedergli corrispondente protezione alla stessa stregua di quella dei brevetti nazionali allo scadere di detto termine:
 
 - a) per tenere conto di un caso di guerra o di crisi simile di questo Stato;
 - b) se l’oggetto del brevetto europeo è un prodotti o un procedimento di fabbricazione o un’utilizzazione di un prodotto che prima della sua messa in circolazione in questo Stato sottostà a una procedura amministrativa di autorizzazione perscritta per legge.
@@ -768,7 +758,7 @@ La domanda di brevetto europeo deve soddisfare le condizioni previste dal regola
 
 ###### Art. 80 Data di deposito
 
-- [tab] La data di deposito della domanda di brevetto europeo è quella in cui le condizioni previste dal regolamento di esecuzione sono adempiute.
+La data di deposito della domanda di brevetto europeo è quella in cui le condizioni previste dal regolamento di esecuzione sono adempiute.
 
 ###### Art. 81 Designazione dell’inventore
 
@@ -800,7 +790,9 @@ L’estratto serve esclusivamente a fini d’informazione tecnica; esso non può
 
 ###### Art. 87 Diritto di priorità
 
-<sup>(1)</sup> Chiunque ha regolarmente depositato una domanda di brevetto d’invenzione, di modello di utilità o di certificato di utilità, in o con effetto per
+<sup>(1)</sup>
+
+Chiunque ha regolarmente depositato una domanda di brevetto d’invenzione, di modello di utilità o di certificato di utilità, in o con effetto per:
 
 - a) uno Stato parte della Convenzione di Parigi per la protezione della proprietà industriale[^8], oppure
 - b) uno Stato membro dell’Organizzazione mondiale del commercio, o il suo avente causa, fruisce, durante dodici mesi a decorrere dal giorno di deposito della prima domanda, di un diritto di priorità per effettuare il deposito di una domanda di brevetto europeo per la medesima invenzione.
@@ -1161,7 +1153,7 @@ L’Ufficio europeo dei brevetti tiene un Registro europeo dei brevetti, nel qua
 
 <sup>(4)</sup> Dopo la pubblicazione della domanda di brevetto europeo, gli inserti di tale domanda e del brevetto concesso in base alla medesima possono, su richiesta, essere aperti alla consultazione pubblica, fatte salve le restrizioni previste dal regolamento di esecuzione.
 
-- [tab] (5) L’Ufficio europeo dei brevetti può, già prima della pubblicazione della domanda di brevetto europeo, comunicare a terzi o pubblicare le indicazioni specificate nel regolamento di esecuzione.
+<sup>(5)</sup> L’Ufficio europeo dei brevetti può, già prima della pubblicazione della domanda di brevetto europeo, comunicare a terzi o pubblicare le indicazioni specificate nel regolamento di esecuzione.
 
 ###### Art. 129 Pubblicazioni periodiche
 
@@ -1253,7 +1245,8 @@ Il Consiglio d’amministrazione è competente a emanare e modificare le disposi
 - b) alla qualificazione e alla formazione richieste per l’ammissione all’esame europeo di idoneità, e all’organizzazione delle prove di tale esame;
 - c) al potere disciplinare esercitato dall’Istituto o dell’Ufficio europeo dei brevetti sui mandatari abilitati;
 - d) all’obbligo di riservatezza del mandatario abilitato e al suo diritto di rifiutarsi di divulgare, nelle procedure dinanzi all’Ufficio europeo dei brevetti, le comunicazioni con il suo cliente o con altre persone.
-- [tab] (2) Tutte le persone iscritte nella lista dei mandatari abilitati di cui all’articolo 134 paragrafo 1 sono membri dell’Istituto.
+
+<sup>(2)</sup> Tutte le persone iscritte nella lista dei mandatari abilitati di cui all’articolo 134 paragrafo 1 sono membri dell’Istituto.
 
 # Parte ottava Incidenze sul diritto nazionale
 
@@ -1563,7 +1556,7 @@ Il governo della Repubblica federale di Germania notifica ai governi degli Stati
 
 <sup>(3)</sup> Il governo della Repubblica federale di Germania fa registrare la presente convenzione presso la Segreteria dell’Organizzazione delle Nazioni Unite.
 
-Decisione del Consiglio d’amministrazione del 28 luglio 2001**[^18]**
+# Decisione del Consiglio d’amministrazione del 28 luglio 2001[^18]
 
 in vigore dal 13 dicembre 2007
 
@@ -1582,7 +1575,7 @@ Conformemente all’articolo 7 capoverso 1 secondo periodo dell’atto di revisi
 
 La presente decisione entra in vigore al momento dell’entrata in vigore del testo riveduto della convenzione conformemente all’articolo 8 dell’atto di revisione.
 
-Campo d’applicazione il 3 maggio 2013
+Campo d’applicazione il 21 ottobre 2024
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1606,9 +1599,10 @@ Campo d’applicazione il 3 maggio 2013
 | Liechtenstein | 23 novembre | 2006 | 13 dicembre | 2007 |
 | Lituania | 3 settembre | 2004 A | 13 dicembre | 2007 |
 | Lussemburgo | 18 settembre | 2007 | 13 dicembre | 2007 |
-| Macedonia | 28 ottobre | 2008 A | 1° gennaio | 2009 |
+| Macedonia del Nord | 28 ottobre | 2008 A | 1° gennaio | 2009 |
 | Malta | 1° dicembre | 2006 A | 13 dicembre | 2007 |
 | Monaco | 12 novembre | 2003 | 13 dicembre | 2007 |
+| Montenegro | 15 ottobre | 2022 A | 1° ottobre | 2022 |
 | Norvegia | 5 ottobre | 2007 A | 1°gennaio | 2008 |
 | Paesi Bassi | 4 ottobre | 2006 | 13 dicembre | 2007 |
 | Polonia | 30 dicembre | 2003 A | 13 dicembre | 2007 |
