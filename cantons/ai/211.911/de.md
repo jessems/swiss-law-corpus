@@ -1,29 +1,23 @@
 ---
 jurisdiction: "AI"
 number: "211.911"
-title: "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht"
+title: "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA)"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.911/versions/1165/show_as_json"
+version: "2024-10-21"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.911/versions/2405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1569"
 format: "lexwork"
 ---
 
 211.911
 
-Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht
+Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA)
 
-vom 26.02.2007 (Stand 01.12.2014)
-
-Der Grosse Rat des Kantons Appenzell I.Rh.,
-
-gestützt auf Art. 27 Abs. 3 der Kantonsverfassung vom 24. Wintermonat 1872, \*
-
-beschliesst:
+vom 21.10.2024 (Stand 21.10.2024)
 
 ###### Art. 1
 
-<sup>1</sup> Der Kanton Appenzell I.Rh. tritt im Bereich der BVG-Aufsicht der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 2005 bei.
+<sup>1</sup> Der Kanton Appenzell I.Rh. tritt im Bereich der BVG-Aufsicht der Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA) vom 22. Mai 2024 bei.
 
 <sup>2</sup> Die Aufsicht über die klassischen Stiftungen gemäss Art. 80 ff. des Schweizerischen Zivilgesetzbuches verbleibt beim Volkswirtschaftsdepartement des Kantons Appenzell I.Rh.
 
@@ -35,28 +29,18 @@ beschliesst:
 
 ###### Art. 3
 
-<sup>1</sup> Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
+<sup>1</sup> Dieser Beschluss tritt mit der Annahme durch den Grossen Rat in Kraft.
 
-<sup>2</sup> … \*
-
-<sup>3</sup> … \*
-
-cGS -
+cGS 2025-38
 
 # Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| 26.02.2007 | 26.02.2007 | Erlass | Erstfassung | - |
-| 11.03.2014 | 11.03.2014 | Art. 3 Abs. 2 | aufgehoben | - |
-| 11.03.2014 | 11.03.2014 | Art. 3 Abs. 3 | aufgehoben | - |
-| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 21.10.2024 | 21.10.2024 | Erlass | Erstfassung | 2025-38 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| Erlass | 26.02.2007 | 26.02.2007 | Erstfassung | - |
-| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
-| Art. 3 Abs. 2 | 11.03.2014 | 11.03.2014 | aufgehoben | - |
-| Art. 3 Abs. 3 | 11.03.2014 | 11.03.2014 | aufgehoben | - |
+| Erlass | 21.10.2024 | 21.10.2024 | Erstfassung | 2025-38 |
