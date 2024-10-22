@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2024-03-13"
-source: "https://www.lexfind.ch/tolv/238410/fr"
+version: "2024-10-23"
+source: "https://www.lexfind.ch/tolv/247235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personne
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 13 mars 2024
+Dernières modifications au 23 octobre 2024
 
 Règlement d'application de la loi
 sur l'imposition des personnes
@@ -40,7 +40,7 @@ Art. 1(9)
 Art. 2
 Déductions dans le cadre du calcul de l'impôt visé à l’article 14, alinéa 6, LIPP(10)
 1 Le calcul de l’impôt visé à l’article 14, alinéa 6, LIPP permet de déduire :(10)
-a) les frais d’entretien des immeubles, conformément à l’article 34, lettres d et e, LIPP; (22)
+a) les frais d’entretien des immeubles, conformément à l’article 34, lettres d et e, LIPP;(22)
 b) les frais usuels d’administration des capitaux mobiliers (art. 34, lettre c, LIPP), pour autant que leur
 rendement soit imposé.
 2 D’autres déductions, notamment les intérêts passifs, les rentes et les charges durables, ne sont pas
@@ -823,26 +823,26 @@ Principes(2)
 50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur le marché immobilier entre le 1 er janvier
 de l’année précédant l’année fiscale et le 30 juin de l’année fiscale. Une période d'observation plus longue peut
 être prise en considération notamment lorsque le nombre de transactions constatées durant la période est très
-faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
+faible ou que certaines d'entre elles présentent un caractère exceptionnel. (4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi
 générale sur le logement et la protection des locataires, du 4 décembre 1977, pour lesquels le taux de
 capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du
 logement et de la planification foncière.(6)
-Année fiscale 2023
-3 Pour l'année fiscale 2023, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 3,31% pour les immeubles de logements;
+Année fiscale 2024
+3 Pour l'année fiscale 2024, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 3,83% pour les immeubles de logements;
 b) 5,35% pour les immeubles HBM, HLM, HCM et HM;
-c) 3,20% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
+c) 2,87% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
 sol 1;
-d) 3,30% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
+d) 3,55% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
 sol 2;
-e) 4,99% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (21)
+e) 5,53% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (23)
 Commission d'experts
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le
 Conseil d'Etat. Elle comprend :
 a) 4 représentants de l'administration fiscale;
 b) 4 personnes spécialement qualifiées en matière de propriétés immobilières et désignées par le
-département des finances, des ressources humaines et des affaires extérieures(20).
+département des finances, des ressources humaines et des affaires extérieures (20).
 
 Chapitre IV
 
@@ -918,6 +918,7 @@ a. : 2°cons.
 22. n.t. : cons., 2/1a, sous-section 1 de la
 section 2 du chap. II;
 a. : 20
+23. n.t. : 25/3
 
 Date
 d'adoption
@@ -982,5 +983,9 @@ vigueur
 
 25.10.2023
 13.03.2024
+
+16.10.2024
+
+23.10.2024
 
 Source SILGENEVE PUBLIC, 8
