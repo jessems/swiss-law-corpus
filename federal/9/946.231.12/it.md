@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2024-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20240816/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20240816-it-xml-2.xml"
+version: "2024-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20241023/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20241023-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della <br>Repubblica democratica del Congo
 
-del 22 giugno 2005 (Stato 16 agosto 2024)
+del 22 giugno 2005 (Stato 23 ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -148,25 +148,25 @@ Allegato 2
 # Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^23]
 
 [^1]: RS 946.231
-[^2]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
-[^3]: Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
-[^4]: Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
+[^2]: Nuovo testo giusta la cifra I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
+[^3]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
+[^4]: Introdotto dalla cifra I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
 [^5]: RS 946.202
 [^6]: RS 514.51
-[^7]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
-[^8]: Nuovo testo giusta il n. I 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^9]: Introdotto dal n. I 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^10]: Introdotto dal n. I 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^7]: Nuovo testo giusta la cifra I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
+[^8]: Nuovo testo giusta la cifra I n. 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^9]: Introdotto dalla cifra I n. 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^10]: Introdotto dalla cifra I n. 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^11]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^12]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
-[^13]: Nuova espressione giusta il n. I 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
+[^12]: Nuovo testo giusta la cifra I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
+[^13]: Nuova espressione giusta la cifra I n. 4 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
 [^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 [^16]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^17]: N. 3 della correzione del 15 mar. 2024 (RU 2024 107).
-[^18]: Nuovo testo giusta il n. I 4 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^19]: Introdotto dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
-[^20]: Introdotta dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^18]: Nuovo testo giusta la cifra I n. 4 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^19]: Introdotto dalla cifra I n. 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
+[^20]: Introdotta dalla cifra I n. 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^21]: La lista è consultabile al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Democratic Republic of Congo Sanctions Committee > Sanctions List Materials.
 [^22]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/421 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/588> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
