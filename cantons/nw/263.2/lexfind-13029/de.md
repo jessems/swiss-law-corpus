@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "263.2"
 title: "Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/263.2/versions/1264/show_as_json"
+version: "2024-10-23"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/263.2/versions/1313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13029"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung<br>über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten
 
-vom 12.10.2010 (Stand 01.01.2020)
+vom 12.10.2010 (Stand 23.10.2024)
 
 Die Kantone Obwalden, Nidwalden und Uri
 
@@ -116,10 +116,10 @@ vereinbaren:
 
 ###### Art. A1-1 \*
 
-<sup>1</sup> Der Kostenteiler für den Grundbeitrag gemäss Art. 11 Abs. 1 der Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten wird auf den 1. Januar 2020 wie folgt festgelegt:
+<sup>1</sup> Der Kostenteiler für den Grundbeitrag gemäss Art. 11 Abs. 1 der Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten wird auf den 1. Januar 2024 wie folgt festgelegt: \*
 
-- 1. Kanton Nidwalden:
-- 2. Kanton Obwalden:
+- 1. \* Kanton Nidwalden:
+- 2. \* Kanton Obwalden:
 - 3. Kanton Uri:
 
 ###### Art. A1-2 \*
@@ -139,6 +139,9 @@ A 2010, 2097, A 2011, 324
 | 20.04.2020 | 01.01.2020 | Titel A1 | eingefügt | A 2020, 961 |
 | 20.04.2020 | 01.01.2020 | Art. A1-1 | eingefügt | A 2020, 961 |
 | 20.04.2020 | 01.01.2020 | Art. A1-2 | eingefügt | A 2020, 961 |
+| 23.10.2024 | 23.10.2024 | Art. A1-1 Abs. 1 | geändert | 2024-034 |
+| 23.10.2024 | 23.10.2024 | Art. A1-1 Abs. 1, 1. | geändert | 2024-034 |
+| 23.10.2024 | 23.10.2024 | Art. A1-1 Abs. 1, 2. | geändert | 2024-034 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -150,6 +153,9 @@ A 2010, 2097, A 2011, 324
 | Art. 11 Abs. 1, 3. | 20.04.2020 | 01.01.2020 | geändert | A 2020, 961 |
 | Titel A1 | 20.04.2020 | 01.01.2020 | eingefügt | A 2020, 961 |
 | Art. A1-1 | 20.04.2020 | 01.01.2020 | eingefügt | A 2020, 961 |
+| Art. A1-1 Abs. 1 | 23.10.2024 | 23.10.2024 | geändert | 2024-034 |
+| Art. A1-1 Abs. 1, 1. | 23.10.2024 | 23.10.2024 | geändert | 2024-034 |
+| Art. A1-1 Abs. 1, 2. | 23.10.2024 | 23.10.2024 | geändert | 2024-034 |
 | Art. A1-2 | 20.04.2020 | 01.01.2020 | eingefügt | A 2020, 961 |
 
 [^1]: A 1995, 1645
