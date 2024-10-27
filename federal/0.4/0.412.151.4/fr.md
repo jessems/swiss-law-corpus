@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20240101-fr-xml-6.xml"
+version: "2024-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20241028/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20241028-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>entre le Conseil fédéral suisse et le gouvernement de la Principaut�
 
 Conclu le 30 octobre 2014<br>Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2015
 
-(État le 1<sup>er</sup> janvier 2024)
+(État le 28 octobre 2024)
 
 Le Conseil fédéral suisse<br>et<br>le gouvernement de la Principauté du Liechtenstein,
 
