@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accordo del 30 ottobre 2014 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul riconoscimento reciproco di attestati di capacità e certificati di formazione pratica della formazione professionale di base (con all.)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20240101-it-xml-6.xml"
+version: "2024-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20241028/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20241028-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra il Consiglio federale svizzero e il Governo <br>del Principato de
 
 Concluso il 30 ottobre 2014<br>Entrato in vigore mediante scambio di note il 1° gennaio 2015
 
-(Stato 1° gennaio 2024)
+(Stato 28 ottobre 2024)
 
 Il Consiglio federale svizzero
 

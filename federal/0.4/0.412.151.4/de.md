@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Abkommen vom 30. Oktober 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die gegenseitige Anerkennung von Fähigkeitszeugnissen und Berufsattesten der beruflichen Grundbildung (mit Anhang)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20240101-de-xml-6.xml"
+version: "2024-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20241028/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20241028-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 30. Oktober 2014
 
 In Kraft getreten durch Notenaustausch am 1. Januar 2015
 
-(Stand am 1. Januar 2024)
+(Stand am 28. Oktober 2024)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -497,7 +497,7 @@ Anhang
 | 64404 | Metallbaukonstrukteur EFZ / <br>Metallbaukonstrukteur FZ | Metallbaukonstrukteurin EFZ / <br>Metallbaukonstrukteurin FZ |  |
 | 44506 | Metallbaupraktiker EBA / <br>Metallbaupraktiker BA | Metallbaupraktikerin EBA / <br>Metallbaupraktikerin BA |  |
 | 21604 | Milchpraktiker EBA / <br>Milchpraktiker BA | Milchpraktikerin EBA / <br>Milchpraktikerin BA |  |
-| 21607 | Milchpraktiker EFZ / <br>Milchpraktiker FZ | Milchpraktikerin EFZ / <br>Milchpraktikerin FZ |  |
+| 21607 | Milchpraktiker EBA / <br>Milchpraktiker BA | Milchpraktikerin EBA / <br>Milchpraktikerin BA |  |
 | 21605 | Milchtechnologe EFZ / <br>Milchtechnologe FZ | Milchtechnologin EFZ / <br>Milchtechnologin FZ |  |
 | 21606 | Milchtechnologe EFZ / <br>Milchtechnologe FZ | Milchtechnologin EFZ / <br>Milchtechnologin FZ |  |
 | 47414 | Montage-Elektriker EFZ / <br>Montage-Elektriker FZ | Montage-Elektrikerin EFZ / <br>Montage-Elektrikerin FZ |  |
@@ -574,7 +574,7 @@ Anhang
 | 36104 | Schuhmacher EFZ / <br>Schuhmacher FZ | Schuhmacherin EFZ / <br>Schuhmacherin FZ |  |
 | 36106 | Schuhreparateur EBA / <br>Schuhreparateur BA | Schuhreparateurin EBA / <br>Schuhreparateurin BA |  |
 | 56503 | Seilbahner EBA / Seilbahner BA | Seilbahnerin EBA / Seilbahnerin BA |  |
-| 56505 | Seilbahner EFZ / <br>Seilbahner FZ | Seilbahnerin EFZ / <br>Seilbahnerin FZ |  |
+| 56505 | Seilbahner EBA /<br>Seilbahner BA | Seilbahnerin EBA / <br>Seilbahnerin BA |  |
 | 56502 | Seilbahnmechatroniker EFZ / Seilbahnmechatroniker FZ | Seilbahnmechatronikerin EFZ / Seilbahnmechatronikerin FZ |  |
 | 56504 | Seilbahn-Mechatroniker EFZ / Seilbahn-Mechatroniker FZ | Seilbahn-Mechatronikerin EFZ / Seilbahn-Mechatronikerin FZ |  |
 | 45404 | Spengler EFZ / Spengler FZ | Spenglerin EFZ / Spenglerin FZ |  |
@@ -621,4 +621,4 @@ Anhang
 | 64012 | Zeichner EFZ / Zeichner FZ | Zeichnerin EFZ / Zeichnerin FZ | Fachrichtung Raumplanung |
 | 30303 | Zimmermann EFZ / <br>Zimmermann FZ | Zimmerin EFZ / Zimmerin FZ |  |
 
-[^1]: Für jeden Berufstitel wird eine entsprechende Verordnung in der Amtlichen Sammlung des Bundesrechts (AS) veröffentlicht und in der Systematischen Sammlung (SR) aufgenommen. Diese für die gegenseitig anerkannten Ausweise massgebenden schweizerischen Verordnungen können auf der öffentlich zugänglichen Publikationsplattform des Bundes unter www.fedlex.admin.ch abgerufen werden. Für jeden Berufstitel wird im Liechtensteinischen Landesgesetzblatt eine entsprechende Verordnung publiziert. Diese für die gegenseitig anerkannten Ausweise massgebenden liechtensteinischen Verordnungen können im Internet unter www.gesetze.li abgerufen werden.
+[^1]: Für jeden Berufstitel wird eine entsprechende Verordnung in der Amtlichen Sammlung des Bundesrechts (AS) veröffentlicht und in der Systematischen Sammlung (SR) aufgenommen. Diese für die gegenseitig anerkannten Ausweise massgebenden schweizerischen Verordnungen können auf der öffentlich zugänglichen Publikationsplattform des Bundes unter www.fedlex.admin.ch abgerufen werden. Für jeden Berufstitel wird im Liechtensteinischen Landesgesetzblatt eine entsprechende Verordnung publiziert. Diese für die gegenseitig anerkannten Ausweise massgebenden liechtensteinischen Verordnungen können im Internet unter: www.gesetze.li abgerufen werden.
