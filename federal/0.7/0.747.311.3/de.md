@@ -4,20 +4,22 @@ sr: "0.747.311.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/40/459_440_454"
 title: "Erklärung vom 20. April 1921 über die Anerkennung des Flaggenrechtes der Staaten ohne Meeresküste"
 lang: "de"
-version: "2005-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/459_440_454/20050714/de/xml/fedlex-data-admin-ch-eli-cc-40-459_440_454-20050714-de-xml-2.xml"
+version: "2024-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/459_440_454/20241029/de/xml/fedlex-data-admin-ch-eli-cc-40-459_440_454-20241029-de-xml-2.xml"
 format: "akn"
 ---
 
 0.747.311.3
 
-Übersetzung*[^1]*
+BS **13** 543
 
-Erklärung<br>über die Anerkennung des Flaggenrechtes<br>der Staaten ohne Meeresküste**<sup>[^2]</sup>**
+Übersetzung
 
-Unterzeichnet in Barcelona am 20. April 1921<br>Vom Bundesrat unterzeichnet am 30. November 1921<br>Von der Bundesversammlung genehmigt am 21. Juni 1924[^3]<br>Schweizerische Ratifikationsurkunde hinterlegt am 14. Juli 1924<br>In Kraft getreten für die Schweiz am 14. Juli 1924
+Erklärung<br>über die Anerkennung des Flaggenrechtes <br>der Staaten ohne Meeresküste<sup>[^1]</sup>
 
-(Stand am 16. August 2005)
+Unterzeichnet in Barcelona am 20. April 1921<br>Vom Bundesrat unterzeichnet am 30. November 1921<br>Von der Bundesversammlung genehmigt am 21. Juni 1924[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 14. Juli 1924<br>In Kraft getreten für die Schweiz am 14. Juli 1924
+
+(Stand am 29. Oktober 2024)
 
 Die Unterzeichneten, die hierzu gehörig bevollmächtigt sind,
 
@@ -27,9 +29,9 @@ Geschehen in Barcelona, am 20. April 1921, in einem einzigen Exemplar, wobei der
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. Juli 2005
+Geltungsbereich am 29. Oktober 2024
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | In-Kraft-Treten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | In-Kraft-Treten |  |
 |---|---|---|---|---|
 | Albanien | 8. Oktober | 1921 | 8. Oktober | 1921 |
 | Antigua und Barbuda | 25. Oktober | 1988 N | 1. November | 1981 |
@@ -38,10 +40,11 @@ Geltungsbereich am 14. Juli 2005
 | Bulgarien | 11. Juli | 1922 | 11. Juli | 1922 |
 | Chile | 19. März | 1928 | 19. März | 1928 |
 | China |  |  |  |  |
-| [tab]Hongkong<sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
+| [tab]Hongkong <sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 13. November | 1922 | 13. November | 1922 |
 | Deutschland | 10. November | 1931 B | 10. November | 1931 |
 | Estland | 30. August | 1929 | 30. August | 1929 |
+| Eswatini | 16. Oktober | 1970 B | 16. Oktober | 1970 |
 | Fidschi | 15. März | 1972 N | 10. Oktober | 1970 |
 | Finnland | 22. September | 1922 B | 22. September | 1922 |
 | Frankreich | 20. April | 1921 U | 20. April | 1921 |
@@ -61,8 +64,7 @@ Geltungsbereich am 14. Juli 2005
 | Mongolei | 15. Oktober | 1976 B | 15. Oktober | 1976 |
 | Neuseeland | 9. Oktober | 1922 | 9. Oktober | 1922 |
 | Niederlande | 28. November | 1921 | 28. November | 1921 |
-| [tab]Aruba | 1. Januar | 1986 | 28. November | 1921 |
-| [tab]Niederländische Antillen | 26. November | 1921 | 26. November | 1921 |
+| Curaçao | 28. November | 1921 | 26. November | 1921 |
 | Norwegen | 4. September | 1923 | 4. September | 1923 |
 | Österreich | 10. Juli | 1924 | 10. Juli | 1924 |
 | Polen | 20. Dezember | 1924 | 20. Dezember | 1924 |
@@ -73,19 +75,17 @@ Geltungsbereich am 14. Juli 2005
 | Salomoninseln | 3. September | 1981 N | 7. Juli | 1978 |
 | Schweden | 19. Januar | 1925 | 19. Januar | 1925 |
 | Schweiz | 14. Juli | 1924 | 14. Juli | 1924 |
-| Serbien und Montenegro | 4. Februar | 2003 N | 7. Mai | 1930 |
+| Serbien | 4. Februar | 2003 N | 7. Mai | 1930 |
 | Simbabwe | 1. Dezember | 1998 N | 18. April | 1980 |
 | Slowakei | 28. Mai | 1993 N | 1. Januar | 1993 |
 | Spanien | 1. Juli | 1929 | 1. Juli | 1929 |
 | Südafrika | 31. Oktober | 1922 B | 31. Oktober | 1922 |
-| Swasiland | 16. Oktober | 1970 B | 16. Oktober | 1970 |
 | Thailand | 29. November | 1922 B | 29. November | 1922 |
 | Tschechische Republik | 9. Februar | 1996 N | 1. Januar | 1993 |
 | Türkei | 27. Juni | 1933 B | 27. Juni | 1933 |
 | Ungarn | 18. Mai | 1928 B | 18. Mai | 1928 |
 | Vereinigtes Königreich | 9. Oktober | 1922 | 9. Oktober | 1922 |
-| <sup>a</sup> | Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 6. Juni 1997 ist das <br>Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
+| <sup>a</sup> Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 6. Juni 1997 ist das <br>Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
-[^1]: BS 13 543 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Diese Erkl. wurde auf der auf die Einladung des Völkerbundes zusammengetretenen Konferenz von Barcelona ausgearbeitet. Vgl. den Ingress des Übereink. vom 20. April 1921 über die Freiheit des Durchgangsverkehrs (SR 0.740.4) und die Schlussakte der Konferenz (BBl 1923 III 220).
-[^3]: AS 40 441
+[^1]: Diese Erkl. wurde auf der auf die Einladung des Völkerbundes zusammengetretenen Konferenz von Barcelona ausgearbeitet. Vgl. den Ingress des Übereink. vom 20. April 1921 über die Freiheit des Durchgangsverkehrs (SR 0.740.4) und die Schlussakte der Konferenz (BBl 1923 III 220).
+[^2]: AS 40 441
