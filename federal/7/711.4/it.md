@@ -4,8 +4,8 @@ sr: "711.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/750"
 title: "Ordinanza del 19 agosto 2020 sulle indennità delle commissioni federali di stima"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/750/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-750-20210101-it-xml-2.xml"
+version: "2024-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/750/20241031/it/xml/fedlex-data-admin-ch-eli-cc-2020-750-20241031-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulle indennità delle commissioni federali di stima
 
-del 19 agosto 2020 (Stato 1° gennaio 2021)
+del 19 agosto 2020 (Stato 31 ottobre 2024)
 
 Il Consiglio federale svizzero,
 
@@ -43,13 +43,13 @@ Nella presente ordinanza s’intende per:
 |---|---|
 | a. per la presidenza delle commissioni federali di stima: | 160.– |
 | b. per gli altri membri delle commissioni federali di stima: | 130–240.– |
-| c. per il segretario: | 120.– |
+| c.[^2] per il segretario: | 130.– |
 
 <sup>3</sup> L’indennità per un’ora di lavoro prestata dagli altri membri delle commissioni federali di stima è stabilita dal presidente entro i limiti stabiliti dal capoverso 2 lettera b in base alle conoscenze specialistiche richieste dall’attività della commissione e alle tariffe in uso a livello regionale. Il Tribunale amministrativo federale può emanare istruzioni pertinenti.
 
 <sup>4</sup> L’indennità per i membri delle commissioni federali di stima occupati a titolo principale è determinata in base alle disposizioni di esecuzione emanate dal Tribunale federale in virtù dell’articolo 59<sup>bis</sup> capoverso 3 LEspr.
 
-<sup>5</sup> L’indennità del personale delle segreterie permanenti è determinata in base all’ordinanza del 26 settembre 2003[^2] sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti.
+<sup>5</sup> L’indennità del personale delle segreterie permanenti è determinata in base all’ordinanza del 26 settembre 2003[^3] sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti.
 
 ###### Art. 4 Supplemento per l’infrastruttura o costi effettivi per le postazioni di lavoro
 
@@ -106,10 +106,10 @@ I conteggi dei membri delle commissioni federali di stima e del segretario di cu
 
 ###### Art. 7 Previdenza professionale
 
-Se sono adempiute le condizioni relative all’obbligo assicurativo secondo la legge federale del 25 giugno 1982[^3] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità sono assicurate:
+Se sono adempiute le condizioni relative all’obbligo assicurativo secondo la legge federale del 25 giugno 1982[^4] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità sono assicurate:
 
-- a. le persone occupate a titolo principale conformemente al regolamento di previdenza del 15 giugno 2007[^4] per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione;
-- b. le persone occupate a titolo accessorio conformemente al regolamento di previdenza dell’11 gennaio 2012[^5] per i beneficiari di onorari della Cassa di previdenza della Confederazione.
+- a. le persone occupate a titolo principale conformemente al regolamento di previdenza del 15 giugno 2007[^5] per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione;
+- b. le persone occupate a titolo accessorio conformemente al regolamento di previdenza dell’11 gennaio 2012[^6] per i beneficiari di onorari della Cassa di previdenza della Confederazione.
 
 ###### Art. 8 Anticipo delle spese
 
@@ -117,15 +117,16 @@ In casi giustificati, in particolare nell’imminenza di spese straordinariament
 
 ###### Art. 9 Disposizione transitoria
 
-Nei casi di cui all’articolo 4 dell’ordinanza del 19 agosto 2020[^6] sulle tasse relative alla procedura di espropriazione, l’attività della commissione è indennizzata secondo il diritto previgente.
+Nei casi di cui all’articolo 4 dell’ordinanza del 19 agosto 2020[^7] sulle tasse relative alla procedura di espropriazione, l’attività della commissione è indennizzata secondo il diritto previgente.
 
 ###### Art. 10 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2021.
 
 [^1]: RS 711
-[^2]: RS 172.220.117
-[^3]: RS 831.40
-[^4]: RS 172.220.141.1
-[^5]: RS 172.220.141.2
-[^6]: RS 711.3
+[^2]: Correzione del 31 ott. 2024 (RU 2024 601).
+[^3]: RS 172.220.117
+[^4]: RS 831.40
+[^5]: RS 172.220.141.1
+[^6]: RS 172.220.141.2
+[^7]: RS 711.3
