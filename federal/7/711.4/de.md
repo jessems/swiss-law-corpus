@@ -4,8 +4,8 @@ sr: "711.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/750"
 title: "Verordnung vom 19. August 2020 über die Entschädigungen der eidgenössischen Schätzungskommissionen"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/750/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-750-20210101-de-xml-2.xml"
+version: "2024-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/750/20241031/de/xml/fedlex-data-admin-ch-eli-cc-2020-750-20241031-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Entschädigungen der eidgenössischen Schätzungskommissionen
 
-vom 19. August 2020 (Stand am 1. Januar 2021)
+vom 19. August 2020 (Stand am 31. Oktober 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -43,13 +43,13 @@ In dieser Verordnung bedeuten:
 |---|---|
 | a. für das Präsidium der eidgenössischen Schätzungskommissionen: | <br>160.– |
 | b. für die übrigen Mitglieder der eidgenössischen Schätzungskommissionen: | <br>130–240.– |
-| c. für die Sekretärin oder den Sekretär: | 130.– |
+| c.[^2] für die Sekretärin oder den Sekretär: | 130.– |
 
 <sup>3</sup> Die Entschädigung für eine Arbeitsstunde der übrigen Mitglieder der eidgenössischen Schätzungskommissionen wird von der Präsidentin oder vom Präsidenten innerhalb des Rahmens von Absatz 2 Buchstabe b nach der für die Kommissionstätigkeit erforderlichen Fachkenntnis und nach den regional üblichen Ansätzen festgesetzt. Das Bundesverwaltungsgericht kann Weisungen erlassen.
 
 <sup>4</sup> Für die Mitglieder der Schätzungskommissionen mit hauptamtlicher Beschäftigung richtet sich die Entschädigung nach den vom Bundesgericht gestützt auf Artikel 59<sup>bis</sup> Absatz 3 EntG erlassenen Ausführungsbestimmungen.
 
-<sup>5</sup> Für das Personal der ständigen Sekretariate richtet sich die Entschädigung nach der Verordnung vom 26. September 2003[^2] über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts.
+<sup>5</sup> Für das Personal der ständigen Sekretariate richtet sich die Entschädigung nach der Verordnung vom 26. September 2003[^3] über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts.
 
 ###### Art. 4 Infrastrukturzuschlag oder effektive Arbeitsplatzkosten
 
@@ -106,10 +106,10 @@ Die Rechnungen der Mitglieder der eidgenössischen Schätzungskommissionen sowie
 
 ###### Art. 7 Berufliche Vorsorge
 
-Sind die Voraussetzungen für die Versicherungspflicht nach dem Bundesgesetz vom 25. Juni 1982[^3] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge erfüllt, so werden versichert:
+Sind die Voraussetzungen für die Versicherungspflicht nach dem Bundesgesetz vom 25. Juni 1982[^4] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge erfüllt, so werden versichert:
 
-- a. Personen mit hauptamtlicher Beschäftigung gemäss Vorsorgereglement für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund vom 15. Juni 2007[^4];
-- b. Personen mit nebenamtlicher Beschäftigung gemäss Vorsorgereglement für Honorarbeziehende im Vorsorgewerk Bund vom 11. Januar 2012[^5].
+- a. Personen mit hauptamtlicher Beschäftigung gemäss Vorsorgereglement für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund vom 15. Juni 2007[^5];
+- b. Personen mit nebenamtlicher Beschäftigung gemäss Vorsorgereglement für Honorarbeziehende im Vorsorgewerk Bund vom 11. Januar 2012[^6].
 
 ###### Art. 8 Kostenvorschuss
 
@@ -117,15 +117,16 @@ In begründeten Fällen, namentlich wenn ausserordentlich hohe Ausgaben bevorste
 
 ###### Art. 9 Übergangsbestimmung
 
-In den Fällen nach Artikel 4 der Verordnung vom 19. August 2020[^6] über die Gebühren im Enteignungsverfahren gilt für die Entschädigung der Kommissionstätigkeit das bisherige Recht.
+In den Fällen nach Artikel 4 der Verordnung vom 19. August 2020[^7] über die Gebühren im Enteignungsverfahren gilt für die Entschädigung der Kommissionstätigkeit das bisherige Recht.
 
 ###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 
 [^1]: SR 711
-[^2]: SR 172.220.117
-[^3]: SR 831.40
-[^4]: SR 172.220.141.1
-[^5]: SR 172.220.141.2
-[^6]: SR 711.3
+[^2]: Die Berichtigung vom 31. Okt. 2024 betrifft nur den italienischen Text (AS 2024 601).
+[^3]: SR 172.220.117
+[^4]: SR 831.40
+[^5]: SR 172.220.141.1
+[^6]: SR 172.220.141.2
+[^7]: SR 711.3

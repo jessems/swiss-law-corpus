@@ -4,8 +4,8 @@ sr: "711.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/750"
 title: "Ordonnance du 19 août 2020 sur les indemnités des commissions fédérales d'estimation"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/750/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-750-20210101-fr-xml-2.xml"
+version: "2024-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/750/20241031/fr/xml/fedlex-data-admin-ch-eli-cc-2020-750-20241031-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les indemnités des commissions fédérales <br>d’estimation
 
-du 19 août 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 19 août 2020 (État le 31 octobre 2024)
 
 Le Conseil fédéral suisse,
 
@@ -43,13 +43,13 @@ Dans la présente ordonnance on entend par:
 |---|---|
 | a. pour le président de la commission fédérale d’estimation: | 160.– |
 | b. pour les autres membres des commissions fédérales d’estimation: | 130 à 240.– |
-| c. pour le secrétaire: | 130.– |
+| c.[^2] pour le secrétaire: | 130.– |
 
 <sup>3</sup> Le président fixe l’indemnité horaire des autres membres des commissions fédérales d’estimation, dans le cadre prévu à l’al. 2, let. b, en fonction des connaissances spécialisées requises pour l’activité de la commission et selon les taux usuels dans la région. Le Tribunal administratif fédéral peut édicter des directives.
 
 <sup>4</sup> En ce qui concerne les membres des commissions d’estimation engagés à titre principal, l’indemnité est régie par les dispositions d’exécution édictées par le Tribunal fédéral en vertu de l’art. 59<sup>bis</sup>, al. 3, LEx.
 
-<sup>5</sup> En ce qui concerne le personnel des secrétariats permanents, l’indemnité est fixée conformément aux dispositions de l’ordonnance du 26 septembre 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, du Tribunal administratif fédéral et du Tribunal fédéral des brevets[^2].
+<sup>5</sup> En ce qui concerne le personnel des secrétariats permanents, l’indemnité est fixée conformément aux dispositions de l’ordonnance du 26 septembre 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, du Tribunal administratif fédéral et du Tribunal fédéral des brevets[^3].
 
 ###### Art. 4 Supplément d’infrastructure ou coûts effectifs des postes de travail
 
@@ -106,10 +106,10 @@ Les factures des membres des commissions fédérales d’estimation et celles du
 
 ###### Art. 7 Prévoyance professionnelle
 
-Si les conditions d’assujettissement à l’assurance prévues par la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^3] sont remplies, sont assurées:
+Si les conditions d’assujettissement à l’assurance prévues par la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^4] sont remplies, sont assurées:
 
-- a. les personnes engagées à titre principal conformément au règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération[^4];
-- b. les personnes engagées à titre accessoire conformément au règlement de prévoyance du 11 janvier 2012 pour les bénéficiaires d’honoraires de la Caisse de prévoyance de la Confédération[^5].
+- a. les personnes engagées à titre principal conformément au règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération[^5];
+- b. les personnes engagées à titre accessoire conformément au règlement de prévoyance du 11 janvier 2012 pour les bénéficiaires d’honoraires de la Caisse de prévoyance de la Confédération[^6].
 
 ###### Art. 8 Avance de frais
 
@@ -117,15 +117,16 @@ Dans les cas justifiés, notamment si des dépenses extraordinairement élevées
 
 ###### Art. 9 Dispositions transitoires
 
-Dans les cas visés à l’art. 4 de l’ordonnance du 19 août 2020 sur les émoluments à percevoir dans les procédures d’expropriation[^6], l’ancien droit s’applique à l’indemnisation des activités de la commission.
+Dans les cas visés à l’art. 4 de l’ordonnance du 19 août 2020 sur les émoluments à percevoir dans les procédures d’expropriation[^7], l’ancien droit s’applique à l’indemnisation des activités de la commission.
 
 ###### Art 10 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 
 [^1]: RS 711
-[^2]: RS 172.220.117
-[^3]: RS 831.40
-[^4]: RS 172.220.141.1
-[^5]: RS 172.220.141.2
-[^6]: RS 711.3
+[^2]: Erratum du 31 oct. 2024, ne concerne que le texte italien (RO 2024 601).
+[^3]: RS 172.220.117
+[^4]: RS 831.40
+[^5]: RS 172.220.141.1
+[^6]: RS 172.220.141.2
+[^7]: RS 711.3
