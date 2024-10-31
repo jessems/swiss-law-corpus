@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.11"
 title: "Vollzugsverordnung zum Gewässergesetz"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231893/de"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12584"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ format: "pdf"
 Vollzugsverordnung
 zum Gewässergesetz
 (Gewässerverordnung, GewV)
-vom 13. Oktober 2020 (Stand 1. September 2023)
+vom 13. Oktober 2020 (Stand 1. November 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Gesetzes vom 12. Februar 2020 über die Gewässer (Gewässergesetz,
 GewG)1),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 § 1
 
@@ -168,9 +169,7 @@ Das Amt für Umwelt und Energie berät bei wichtigen Anliegen zu
 Oberflächengewässern das Amt für Wald und Naturgefahren. *
 1
 
-Das Amt für Wald und Naturgefahren holt bei Wasserbauprojekten
-eine Stellungnahme des Amtes für Umwelt und Energie; dieses kann
-Anträge stellen. *
+Das Amt für Wald und Naturgefahren holt bei Wasserbauprojekten eine Stellungnahme des Amtes für Umwelt und Energie; dieses kann Anträge stellen. *
 2
 
 § 8
@@ -488,10 +487,10 @@ Sie ist für alle kantonalen Aufgaben in der Gewässernutzung zuständig, sofern
 
 2. Amt für Umwelt und Energie *
 
-Das Amt für Umwelt und Energie ist unter Vorbehalt von § 24 das für
-die Belange der Gewässernutzung zuständige Amt. *
+Das Amt für Umwelt und Energie ist das für die Belange der Gewässernutzung zuständige Amt. *
 1
 
+§ 24 *
 13)
 14)
 
@@ -500,15 +499,9 @@ die Belange der Gewässernutzung zuständige Amt. *
 NG 631.1
 NG 631.1
 
+…*
+
 631.11
-§ 24
-
-3. Amt für Wald und Naturgefahren *
-
-Das Amt für Wald und Naturgefahren ist zuständig für die Belange der
-Wasserkraftnutzung. *
-1
-
 § 25
 
 Konzessionen
@@ -564,22 +557,20 @@ Wassermenge zwischen 50 und 1'000 Litern pro Minute liegt;
 5.
 der Wasserbezug aus öffentlichen Gewässern, wenn das Wasser
 unverändert und unmittelbar wieder zurückgegeben wird;
+6.
+alle kurzzeitigen konzessionspflichtigen Nutzungen;
+7.
+alle unbekannten Nutzungsarten.
 2
 
 9
 
 631.11
-6.
-7.
-
-alle kurzzeitigen konzessionspflichtigen Nutzungen;
-alle unbekannten Nutzungsarten.
-
 § 27
 
 2. Ausschreibung
 
-Unterliegt die Übertragung des Gewässernutzungsrechts der Ausschreibungspflicht gemäss der Binnenmarktgesetzgebung 15), hat die
+Unterliegt die Übertragung des Gewässernutzungsrechts der Ausschreibungspflicht gemäss der Binnenmarktgesetzgebung15), hat die
 entsprechende Veröffentlichung vor Erteilung der Projektierungsbewilligung zu erfolgen.
 1
 
@@ -633,6 +624,8 @@ die im Interesse der Öffentlichkeit oder anderer Berechtigter festgesetzten Auf
 die Regelung von Rückkauf und Heimfall;
 7.
 die öffentlich-rechtlichen Eigentumsbeschränkungen;
+8.
+die Konzessionsgebühren und amtlichen Kosten.
 1
 
 15)
@@ -642,10 +635,6 @@ SR 943.02
 10
 
 631.11
-8.
-
-die Konzessionsgebühren und amtlichen Kosten.
-
 § 31
 
 b) längere Konzessionsdauer
@@ -735,7 +724,7 @@ die für die Belange der Wasserversorgung zuständige Direktion.
 
 2. Justiz- und Sicherheitsdirektion
 
-Die Justiz- und Sicherheitsdirektion ist die für den Vollzug der eidgenössischen Verordnung über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen (VTM) 20) zuständige Direktion; ausgenommen sind die Aufgaben gemäss Art. 4 Abs. 1 und 4 sowie Art. 9
+Die Justiz- und Sicherheitsdirektion ist die für den Vollzug der eidgenössischen Verordnung über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen (VTM)20) zuständige Direktion; ausgenommen sind die Aufgaben gemäss Art. 4 Abs. 1 und 4 sowie Art. 9
 Abs. 2 VTM.
 1
 
@@ -784,7 +773,7 @@ die Trinkwasserversorgung in Notlagen.
 1. Kantonale Ordnungsbussenverordnung
 
 Die Vollzugsverordnung über die kantonalrechtlichen Ordnungsbussen
-(Kantonale Ordnungsbussenverordnung, kOBV) 21) wird wie folgt geändert: …
+(Kantonale Ordnungsbussenverordnung, kOBV)21) wird wie folgt geändert: …
 1
 
 § 40
@@ -801,7 +790,7 @@ GebV)22) wird wie folgt geändert:
 3. Planungs- und Bauverordnung
 
 Die Vollzugsverordnung vom 25. November 2014 zum Planungs- und
-Baugesetz (Planungs- und Bauverordnung, PBV) 23) wird wie folgt geändert: …
+Baugesetz (Planungs- und Bauverordnung, PBV)23) wird wie folgt geändert: …
 1
 
 § 42
@@ -828,7 +817,7 @@ NG 831.11
 
 5. Kantonale Umweltschutzverordnung
 
-Der Anhang der Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV) 25)
+Der Anhang der Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV)25)
 wird wie folgt geändert: …
 1
 
@@ -836,7 +825,7 @@ wird wie folgt geändert: …
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung vom 16. Juni 2009 zum kantonalen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung, kGSchV) 26)
+Die Vollzugsverordnung vom 16. Juni 2009 zum kantonalen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung, kGSchV)26)
 wird aufgehoben.
 1
 
@@ -856,6 +845,7 @@ A 2009, 1109
 14
 
 631.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1117,9 +1107,30 @@ geändert
 
 2023-018
 
+15.10.2024
+
+01.11.2024
+
+§ 23 Abs. 1
+
+geändert
+
+2024-029
+
+15.10.2024
+
+01.11.2024
+
+§ 24
+
+aufgehoben
+
+2024-029
+
 15
 
 631.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1341,6 +1352,16 @@ geändert
 
 2023-018
 
+§ 23 Abs. 1
+
+15.10.2024
+
+01.11.2024
+
+geändert
+
+2024-029
+
 § 24
 
 16.05.2023
@@ -1350,6 +1371,16 @@ geändert
 Titel geändert
 
 2023-018
+
+§ 24
+
+15.10.2024
+
+01.11.2024
+
+aufgehoben
+
+2024-029
 
 § 24 Abs. 1
 
