@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241764/it"
+version: "2024-11-01"
+source: "https://www.lexfind.ch/tolv/247530/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 1° luglio 2024)
+dell’11 luglio 2017 (stato 1° novembre 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -447,9 +447,8 @@ Gestore/trice fallimentare II
 Consulente telefonico/a
 Ufficio dell’incasso e delle pene alternative
 Capo ufficio V
-Esattore/trice I
+Ispettore/trice (UIPA)
 Segretario/a II
-Esattore/trice II
 Strutture carcerarie
 Direttore/trice Strutture carcerarie
 Aggiunto/a e sostituto/a direttore/trice
@@ -503,6 +502,7 @@ Responsabile del centro di formazione
 Collaboratore/trice scientifico/a I
 Giurista I
 Specialista in scienze forensi I
+Responsabile servizio tecnico
 
 4
 
@@ -528,7 +528,6 @@ FD
 10
 5
 4
-3
 
 FD
 FD
@@ -590,9 +589,9 @@ FD
 10
 10
 10
+10
 
 173.310
-Responsabile servizio tecnico
 Commissario capo
 Aiutante capo
 Responsabile servizio reperti
@@ -667,7 +666,6 @@ Collaboratore/trice di direzione
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
-10
 10
 10
 9
@@ -745,7 +743,6 @@ contratto speciale
 5
 
 173.310
-
 ISTITUTO DELLE ASSICURAZIONI SOCIALI
 Direzione
 Servizi centrali
@@ -864,6 +861,7 @@ Segretario/a II
 Organizzazione Sociopsichiatrica Cantonale
 Direttore/trice Organizzazione sociopsichiatrica cantonale
 Vicedirettore/trice Organizzazione sociopsichiatrica cantonale
+Medico psichiatra direttore/trice di settore
 
 6
 
@@ -902,12 +900,13 @@ FD
 
 FD
 FD
+FD
 
 15
 12
+contratto speciale
 
 173.310
-Medico psichiatra direttore/trice di settore
 Direttore/trice Centro abitativo, ricreativo e di lavoro
 Direttore/trice medico Clinica Pischiatrica Cantonale
 Direttore/trice delle cure
@@ -981,14 +980,13 @@ Capo area IV
 Medico assistente
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
+Controllore/a di gestione
 
 FD
 FD
 FD
 FD
-FD
 
-contratto speciale
 11
 contratto speciale
 11
@@ -1067,11 +1065,12 @@ FD
 contratto speciale
 10
 9
+6
 
 7
 
 173.310
-Controllore/a di gestione
+
 Ufficio di sanità
 Capo ufficio III
 Collaboratore/trice scientifico/a I
@@ -1141,10 +1140,10 @@ Operatore/trice sociale II
 Ufficio degli invalidi
 Capo ufficio II
 Collaboratore/trice scientifico/a I
+Responsabile dell’accertamento professionale
 
 8
 
-6
 FD
 
 12
@@ -1222,9 +1221,9 @@ FD
 
 13
 10
+10
 
 173.310
-Responsabile dell’accertamento professionale
 Collaboratore/trice scientifico/a II
 Capo struttura
 Orientatore/trice scolastico/a e professionale
@@ -1239,7 +1238,6 @@ Governante
 Vegliatore/trice
 Personale ai servizi alberghieri
 
-10
 9
 9
 9
@@ -1352,6 +1350,7 @@ Collaboratore/trice tecnico amministrativo/a
 Documentalista - redattore/trice
 Capo servizio III
 Segretario/a I
+Tecnico/a specialista
 
 FD * 18
 FD
@@ -1372,11 +1371,11 @@ FD
 6
 6
 5
+5
 
 9
 
 173.310
-Tecnico/a specialista
 Responsabile amministrativo/a
 Segretario/a II
 Centro di risorse didattiche e digitali
@@ -1453,7 +1452,6 @@ Custode
 
 10
 
-5
 5
 4
 
@@ -1538,7 +1536,6 @@ FD
 FD
 
 173.310
-
 Sezione dell’insegnamento medio superiore
 Licei
 Scuola cantonale di commercio
@@ -1688,10 +1685,11 @@ secondo funzione di nomina
 4
 3
 
+Sezione della formazione industriale, agraria, artigianale e artistica
+
 11
 
 173.310
-Sezione della formazione industriale, agraria, artigianale e artistica
 Scuole specializzate superiori d’arte applicata
 Scuole specializzate superiori tecniche
 Scuola d’arte applicata
@@ -1766,6 +1764,7 @@ Vicedirettore/trice di centro professionale
 Docente SSS con titolo accademico (BA o MA)
 Capo settore I
 Docente SSS con titolo terziario B
+Docente SP con titolo accademico (BA o MA)
 
 12
 
@@ -1835,9 +1834,9 @@ FD
 10
 10
 9
+9
 
 173.310
-Docente SP con titolo accademico (BA o MA)
 Capo settore II
 Docente SP con titolo terziario B
 Docente SSS senza titolo
@@ -1906,7 +1905,6 @@ Collaboratore/trice di direzione
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
-9
 9
 8
 8
@@ -1980,11 +1978,11 @@ contratto speciale
 
 SERVIZI GENERALI
 Ufficio giuridico
+Ufficio del controlling e dei servizi centrali
 
 13
 
 173.310
-Ufficio del controlling e dei servizi centrali
 Ufficio di consulenza tecnica e dei lavori sussidiati
 Ufficio di vigilanza sulle commesse pubbliche
 Ufficio delle domande di costruzione
@@ -2058,6 +2056,7 @@ Guarda caccia e pesca
 Operatore/trice di produzione
 Tecnico/a specialista
 Capo operai/e
+Segretario/a II
 
 14
 
@@ -2139,9 +2138,9 @@ FD
 5
 5
 4
+4
 
 173.310
-Segretario/a II
 Tecnico/a di museo
 Custode
 Responsabile chiosco
@@ -2150,7 +2149,6 @@ Aiuto chiosco
 Guida I
 Guida II
 
-4
 4
 3
 3
@@ -2284,10 +2282,11 @@ FD
 4
 3
 
+Sezione dello sviluppo territoriale
+
 15
 
 173.310
-Sezione dello sviluppo territoriale
 Ufficio del piano direttore
 Ufficio della pianificazione locale
 Ufficio dei beni culturali
@@ -2361,6 +2360,7 @@ Ufficio della direzione lavori del Sopraceneri
 Ufficio della direzione lavori del Sottoceneri
 Capo area II
 Capo ufficio III
+Collaboratore/trice scientifico/a I
 
 16
 
@@ -2436,9 +2436,9 @@ FD
 
 14
 12
+10
 
 173.310
-Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Direttore/trice dei lavori Divisione delle costruzioni
@@ -2493,7 +2493,6 @@ Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 
-10
 9
 9
 8
@@ -2589,10 +2588,11 @@ FD
 7
 4
 
+Ufficio di statistica
+
 17
 
 173.310
-Ufficio di statistica
 Capo ufficio II
 Responsabile di settore
 Collaboratore/trice scientifico/a I
@@ -2666,6 +2666,7 @@ Capo settore produzione
 Capo servizio III
 Specialista di produzione
 Consulente informatico/a IV
+Programmatore/trice I
 
 18
 
@@ -2745,9 +2746,9 @@ FD
 6
 6
 6
+6
 
 173.310
-Programmatore/trice I
 Operatore/trice di produzione
 Tecnico/a delle telecomunicazioni
 Tecnico/a informatico/a
@@ -2821,7 +2822,6 @@ Operaio/a specialista
 Operaio/a
 Addetto/a alle pulizie
 
-6
 5
 5
 5
@@ -2896,11 +2896,11 @@ FD
 1
 
 DIVISIONE DELLE CONTRIBUZIONI
+Cancelleria
 
 19
 
 173.310
-Cancelleria
 Ufficio esazione e condoni
 Ufficio giuridico
 Ufficio delle procedure speciali
@@ -3011,6 +3011,7 @@ Collaboratore/trice scientifico/a II
 Ispettore/trice cantonale del lavoro I
 Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice cantonale del lavoro II
+Ispettore/trice cantonale del lavoro III
 
 20
 
@@ -3052,9 +3053,9 @@ FD
 9
 7
 6
+5
 
 173.310
-Ispettore/trice cantonale del lavoro III
 Segretario/a I
 Segretario/a II
 Sezione dell’agricoltura
@@ -3070,7 +3071,7 @@ Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Capo azienda
+Capo servizio II
 Collaboratore/trice tecnico-amministrativo/a
 Segretario/a I
 Responsabile amministrativo/a
@@ -3108,7 +3109,7 @@ Collaboratore/trice scientifico/a I
 Giurista I
 Collaboratore/trice scientifico/a II
 Giurista II
-Aggiunto/a al capo ufficio III
+Capo servizio I
 Capo gruppo consulenti del personale
 Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
@@ -3117,15 +3118,7 @@ Ispettore/trice cantonale del lavoro II
 Job mentor
 Tecnico/a informatico/a
 Segretario/a II
-CONTROLLO CANTONALE DELLE FINANZE
-Direttore/trice Controllo cantonale delle finanze
-Capo settore e aggiunto/a di direzione
-Capo settore (Controllo cantonale finanze)
-Perito/a revisore/a
-Revisore/a
-Segretario/a II
 
-5
 5
 4
 
@@ -3194,6 +3187,14 @@ FD
 5
 4
 
+CONTROLLO CANTONALE DELLE FINANZE
+Direttore/trice Controllo cantonale delle finanze
+Capo settore e aggiunto/a di direzione
+Capo settore (Controllo cantonale finanze)
+Perito/a revisore/a
+Revisore/a
+Segretario/a II
+
 FD * 16
 12
 11
@@ -3202,11 +3203,15 @@ FD * 16
 4
 
 SERVIZI DEL GRAN CONSIGLIO
+Segretario/a generale del Gran Consiglio
+
+FD
+
+17
 
 21
 
 173.310
-Segretario/a generale del Gran Consiglio
 Consulente giuridico del Gran Consiglio
 Collaboratore/trice scientifico/a I
 Segretario/a di commissione e redattore/trice I
@@ -3218,7 +3223,6 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
-FD
 FD
 
 MAGISTRATURA
@@ -3250,7 +3254,6 @@ Segretario/a II
 
 22
 
-17
 15
 10
 10
@@ -3352,7 +3355,6 @@ Segretario/a II
 4
 
 173.310
-
 PRETURA PENALE
 Cancelliere/a Pretura penale
 Vice-cancelliere/a I
@@ -3391,6 +3393,6 @@ Pubblicato nel BU 2017, 253.
 Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66, 142, 317,
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
-259, 293, 317, 371 e 424; BU 2024, 24, 73, 126 e 168.
+259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168 e 263.
 
 23
